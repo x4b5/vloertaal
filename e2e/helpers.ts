@@ -71,14 +71,17 @@ export async function lessonPlace(page: Page): Promise<number> {
 
 /**
  * One step of a lesson, whatever is on screen: Continue when it is there, otherwise an answer
- * (the first option, a guided match, a sentence built tile by tile, speaking said out loud, the
- * speaker of a sound card).
+ * (the first option, a guided match, a sentence built tile by tile, a typed word, speaking said
+ * out loud, the speaker of a sound card).
  * Right or wrong does not matter: a mistake comes back once, then the lesson ends.
  */
 export async function lessonStep(page: Page): Promise<void> {
   const body = page.locator('.player-body > .ex-slide');
   const go = page.locator('.player-foot .btn-go:not([disabled])');
   if (await go.isVisible()) return tapUntilChanged(page, go);
+  // "Schrijf wat je hoort": a word typed (right or wrong, as above); then Check is Continue's button.
+  const typing = body.locator('input.type-input:not([readonly])');
+  if ((await typing.isVisible()) && !(await typing.inputValue())) return typing.fill('x');
   // "Hoe zeg je het?" in a Klanken lesson: Continue comes after the word's speaker is played.
   for (const sel of ['.say-aloud-instead', '.situation-show', '.klank-step .klank-word .speak']) {
     const b = body.locator(sel);

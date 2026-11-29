@@ -6,6 +6,8 @@ import type { HelpLanguageSource } from '../types';
 export interface LanguagePack {
   base: HelpLanguageSource;
   culture: CultureTranslation;
+  /** The work translations (src/i18n/work/<lang>.ts). In the build only their core: each sector's own texts are a file of
+   *  their own that the core names (scripts/workSectors.ts, src/i18n/workSectors.ts, ensureWorkSectors). */
   work: CultureTranslation;
   about: CultureTranslation;
   learn: CultureTranslation;

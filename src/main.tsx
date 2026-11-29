@@ -16,7 +16,8 @@ import { applyTextSize } from './lib/textSize';
 import { applyCalm } from './lib/calm';
 import { applyEnglish } from './lib/english';
 import { refreshOfflineShell, warmLanguageCache, warmPhrases } from './lib/offline';
-import { ensureLanguage, ensureRegionTexts, LANG_CODES } from './i18n';
+import { ensureLanguage, ensureRegionTexts, ensureWorkSectors, LANG_CODES } from './i18n';
+import { startWorkSectors } from './lib/workNeed';
 import { ensureRegion } from './content/regio';
 import { ensureRegionFor } from './lib/region';
 import type { UiCode } from './i18n/types';
@@ -52,6 +53,10 @@ applyCalm(import.meta.env.DEV && params.get('shot') ? (params.get('calm') as 'on
 applyEnglish(import.meta.env.DEV && params.get('shot') ? params.get('lang') : loadProgress().helpLang, import.meta.env.DEV && params.get('shot') ? params.get('en') === '1' : undefined);
 
 const langBoot = ensureLanguage(loadProgress().helpLang).catch(() => {});
+// With it the work translations of the learner's own sector and of the sectors of the lessons they
+// finished (a file per sector, scripts/workSectors.ts): the home shows them (src/lib/workNeed.ts).
+// The other sectors' files load after the first screen (App.tsx).
+const workBoot = loadProgress().onboarded ? ensureWorkSectors(loadProgress().helpLang, startWorkSectors(loadProgress())).catch(() => {}) : null;
 // The learner's region's file and texts (only while the regions are on and a region is chosen:
 // src/lib/region.ts), so a returning learner of a region has its unit and map on the first screen.
 const regionBoot = ensureRegionFor(loadProgress().region, loadProgress().helpLang).catch(() => {});
@@ -122,7 +127,7 @@ if (import.meta.env.DEV && params.get('shot')) {
   const screensBoot = Promise.race([startScreens(), new Promise<void>((done) => window.setTimeout(done, 2500))]);
   // The help language's file, the region and the pictures wait at most 8 s (a connection that hangs):
   // then App draws its own splash, which offers "Try again" and goes on when the file comes.
-  const filesBoot = Promise.race([Promise.all([langBoot, regionBoot, loadProgress().onboarded ? picsBoot : null, newsBoot]), new Promise<void>((done) => window.setTimeout(done, 8000))]);
+  const filesBoot = Promise.race([Promise.all([langBoot, workBoot, regionBoot, loadProgress().onboarded ? picsBoot : null, newsBoot]), new Promise<void>((done) => window.setTimeout(done, 8000))]);
   // (With the note for when saving the progress fails: src/components/SaveFailedNote.tsx.)
   void Promise.all([cssBoot, filesBoot, screensBoot]).then(([css]) => (css ? render(<><App /><SaveFailedNote /></>) : cssFailed())).catch(bootFailed);
 }
@@ -133,7 +138,7 @@ if (import.meta.env.PROD && 'serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
     // Units saved for offline use get the app files of this version (src/lib/offline.ts).
     // (After the help language's file is here: it is part of the app saved with them.)
-    void Promise.all([langBoot, regionBoot, picsBoot]).then(() => window.setTimeout(() => { refreshOfflineShell(); }, 3000));
+    void Promise.all([langBoot, workBoot, regionBoot, picsBoot]).then(() => window.setTimeout(() => { refreshOfflineShell(); }, 3000));
     // The help language's file may have loaded before the service worker ran: let it keep a copy.
     navigator.serviceWorker.ready.then(() => window.setTimeout(warmLanguageCache, 1500)).catch(() => {});
     // The emergency phrases of the language course, for offline (not in the work-rules track).

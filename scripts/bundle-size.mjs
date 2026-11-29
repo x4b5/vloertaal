@@ -91,6 +91,25 @@ import { gzipSync } from 'node:zlib';
  * the basis units at four lessons (46 lessons, 203 pictures, 46 tips in 15 languages) put dist at
  * 5530.3 kB and the tip pages at 11112.5 kB. About 10% room again; the start grew only by the new
  * lessons' skeleton (382.0 kB).
+ * A help language's file in parts, and the long voice index out of dist (29 November 2026, the
+ * owner's request "een eerste scherm wacht alleen op wat het nodig heeft"; measured on a clean
+ * checkout). About 70% of a help language's file was its work translations, every sector's own
+ * units included (assets/ti-*.js 310.3 kB, ar 274.5, pl 209.9), while a learner works in one
+ * sector at most. The build now cuts src/i18n/work/<lang>.ts (scripts/workSectors.ts): the core
+ * (every title, every basis unit's texts) stays in the language's file, the words, sentences, chats
+ * and tips that only one sector's units use go in a file per sector (assets/ti-care-*.js, 3 to
+ * 17 kB). The first screen waits for the core and the learner's own sector (and the sectors of the
+ * lessons they finished); a lesson, a list or a review waits for every sector file, which load in
+ * the background as soon as the first screen is up (src/lib/workNeed.ts, App.tsx). Downloaded at
+ * the first screen: ti 310.3 -> 196.0 kB plus the own sector (Productie 16.7, Bouw 12.6, Zorg 7.3;
+ * without a sector nothing more), ar 274.5 -> 176.6 (+3.6 to 14.8), pl 209.9 -> 144.3 (+2.8 to
+ * 11.2). The start file had to stay as it was with the new loading code: "why this reply fits" after
+ * a wrong chat pick (src/content/chatWhy.ts, 7 kB gz of English, only needed in a lesson) now comes
+ * with the tips (src/lib/tips.ts), so start file 263.7 -> 257.2 kB, start 386.3 -> 379.8 kB.
+ * dist 5855.2 -> 5781.5 kB: the sector files, zipped one by one, add about 13 kB per language
+ * (190 kB in all), and public/audio-el/voices.json (the long voice index, 263 kB gz, which no app
+ * since 8 November reads: vite.config.ts voicesIndexFile) is no longer copied into dist. The
+ * limits stay; a checkout with the generated public/audio/clips.json measures about 64 kB more dist.
  */
 export const LIMITS = {
   'start file': 280,

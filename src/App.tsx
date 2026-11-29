@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { findLesson, playLesson, taalCourseUnits } from './content/curriculum';
-import { ensureLanguage, getHelpLanguage, isLanguageLoaded, langTag } from './i18n';
+import { ensureLanguage, ensureWorkSectors, getHelpLanguage, isLanguageLoaded, isWorkSectorsLoaded, langTag } from './i18n';
 import { setRulesCountry } from './content/rulesCourse';
 import { Splash } from './components/Splash';
 import { loadPictures, usePicturesLoaded } from './pictures';
 import { loadTips, useTipsLoaded } from './lib/tips';
 import { loadLessonTexts, useLessonTextsLoaded } from './content/lessonTexts';
+import { workNeedFor } from './lib/workNeed';
+import { warmLanguageCache } from './lib/offline';
 import type { UiCode } from './i18n/types';
 import { isPlayable, learnedItems, rulesTwinHere } from './content/courses';
 import { dutchUi, trackOfId } from './lib/track';
@@ -36,11 +38,11 @@ import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
 // Screens in files of their own (loaded when needed, and in the background after the start).
-import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, SceneScreen, Settings, StreakStopped, needAtStart, warmScreensLater } from './lazyScreens';
+import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, SceneScreen, Settings, StreakStopped, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
 import { keepOffered } from './lib/keepOffered';
 import { Gate } from './components/Gate';
 import { SectorScreen } from './components/Sector';
-import type { SectorChoice } from './content/sectors';
+import type { SectorChoice, SectorId } from './content/sectors';
 import { isMixLesson } from './content/review';
 import { restedYesterday } from './lib/greeting';
 import { accessFromIntro, higherAccess, type Access, lessonAllowed, loadAccess, saveAccess, unitAllowed } from './lib/access';
@@ -573,11 +575,37 @@ export default function App() {
     setLangFailed(false);
     loadLessonTexts().catch((e: unknown) => { void recoverFromLoadError(e).then((reloading) => { if (!reloading) setLangFailed(true); }); });
   }, [textsReady, langTry]);
+  // The work translations of the sectors' own units (a file per sector in the build,
+  // scripts/workSectors.ts): the home waits for the learner's own sector and the sectors of the
+  // lessons they finished (loaded with the first screen, src/main.tsx), a lesson, a list or a
+  // review for every sector (src/lib/workNeed.ts). The splash shows meanwhile, never English where
+  // the help language belongs. Not on the first-run pages (step): they show none of these texts.
+  const workNeed = progress.onboarded && step === 'done' ? workNeedFor(view.name, progress) : [];
+  const workNeedKey = workNeed === 'all' ? 'all' : workNeed.join(' ');
+  const [, setWorkTry] = useState(0);
+  const workReady = isWorkSectorsLoaded(progress.helpLang, workNeed);
+  useEffect(() => {
+    if (workReady) return;
+    let live = true;
+    setLangFailed(false);
+    ensureWorkSectors(progress.helpLang, workNeedKey === 'all' ? 'all' : (workNeedKey.split(' ').filter(Boolean) as SectorId[])).then(
+      () => { if (live) setWorkTry((n) => n + 1); },
+      (e: unknown) => { void recoverFromLoadError(e).then((reloading) => { if (live && !reloading) setLangFailed(true); }); },
+    );
+    return () => { live = false; };
+  }, [progress.helpLang, workNeedKey, workReady, langTry]);
+  // Every other sector file in the background once the first screen is up and the phone is idle,
+  // so after a few seconds no screen waits any more (and, kept by the service worker, they are
+  // there offline too: warmLanguageCache lets it keep the ones that came before it ran).
+  useEffect(() => {
+    if (!langReady || !workReady || isWorkSectorsLoaded(progress.helpLang, 'all')) return;
+    return whenIdle(() => { ensureWorkSectors(progress.helpLang, 'all').then(() => { if (import.meta.env.PROD) warmLanguageCache(); }, () => {}); }, 300);
+  }, [progress.helpLang, langReady, workReady]);
   // A file that neither comes nor fails (a connection that hangs): after a while the splash offers
   // "Try again" too (a reload), and still goes on by itself if the file comes after all.
   // Only a button: no reload when the connection comes back (that is for a file that failed), and
   // nothing left behind once the file is here.
-  const waiting = !langReady || !textsReady || (progress.onboarded && (!picsReady || !tipsReady));
+  const waiting = !langReady || !textsReady || (progress.onboarded && (!picsReady || !tipsReady)) || !workReady;
   const [stalled, setStalled] = useState(false);
   useEffect(() => {
     if (!waiting || langFailed) return;
@@ -888,6 +916,8 @@ export default function App() {
   if (view.name === 'home' && me.learnsRules && !progress.rulesNotice) {
     return <RulesNoticeScreen country={progress.country} lang={lang} onDone={() => setProgress((p) => ({ ...p, rulesNotice: true }))} />;
   }
+  // The sector files of the work translations this screen shows (workNeed above): the splash until they are here.
+  if (!workReady) return <Splash failed={langFailed || stalled} onRetry={() => location.reload()} lang={progress.helpLang} />;
   // From here on there is access (a code, or the sneak preview without one).
   const acc: Access = access ?? 'preview';
 
