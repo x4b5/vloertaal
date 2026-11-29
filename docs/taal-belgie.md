@@ -63,7 +63,10 @@ vinden de Nederlandse tweeling van beide sporen op dezelfde manier. `r.be.` (Wer
    de Belgische cursus wordt alleen die zin vervangen door de Belgische (justitiehuis, Payoke),
    in het Engels en in de hulptaal (`src/lib/tipText.ts`, de Nederlandse en Belgische regel per
    taal in `src/i18n/be/base.ts`). Een tip waarvan dat het enige verschil is, is **A**. Een test
-   controleert dat elke vertaling de bekende slotregel heeft.
+   controleert dat elke vertaling de bekende slotregel heeft. In het Arabisch en Tigrinya staat de
+   slotregel per gender (m, f en een neutrale x voor "Zeg ik liever niet"): de Nederlandse regel
+   wordt in elke vorm herkend en de Belgische komt in de vorm van de leerling
+   (`tests/closingGender.test.ts`).
 
 ### De cursus per land
 

@@ -1,6 +1,7 @@
 import { Component, lazy, Suspense, type ComponentType, type ReactNode } from 'react';
 import { Splash } from './components/Splash';
 import { recoverFromLoadError } from './lib/appUpdate';
+import { LOAD_ERROR } from './lib/errors';
 
 /**
  * Screens a learner does not need on the first open, each in a file of its own, so the app's
@@ -60,7 +61,7 @@ function Waiting() {
 /** A file that did not come (offline, not saved, or an old file name after an update), as the browsers word it. */
 export function isLoadError(e: unknown): boolean {
   const text = e instanceof Error ? `${e.name} ${e.message}` : String(e);
-  return /dynamically imported module|Importing a module script failed|error loading dynamically imported|Failed to fetch|ChunkLoadError|Loading chunk/i.test(text);
+  return LOAD_ERROR.test(text);
 }
 
 /**

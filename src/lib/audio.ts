@@ -152,6 +152,7 @@ function textCode(text: string): string {
 
 /** The address a clip plays from: its file with its version (src/lib/audio.ts versions). */
 export function clipSrc(path: string): string {
+  unpackIndex();
   let v = versions.get(path);
   if (v === undefined) {
     const m = CLIP_PATH.exec(path);
@@ -173,6 +174,8 @@ const recordedListeners = new Set<() => void>();
 /** Voices recorded ahead of time: ElevenLabs first, then Piper (built in CI). Empty when none. */
 export function recordedVoices(): RecordedVoice[] {
   // The Flemish voices come with the country (src/lib/voices.ts), not as a choice in Settings.
+  // Not unpacked yet: the voices it will give, no need to unpack (packedIndex).
+  if (packedIndex?.voices.length) return packedIndex.voices.filter((v) => !v.country).map(voiceOf);
   return recorded.filter((r) => !r.voice.country).map((r) => r.voice);
 }
 
@@ -190,8 +193,22 @@ async function loadJson<T>(url: string): Promise<T | null> {
   }
 }
 
-/** Puts the recorded voices in place (ElevenLabs first, then Piper). Also used by tests. */
-export function setRecordedIndex(eleven: ElevenIndex | null, piper: RecordedIndex | null): void {
+/** The fields of an index's voice that are about its clips (src/lib/voicesIndex.ts), not the voice. */
+const CLIP_FIELDS = new Set(['said', 'takes', 'without', 'only', 'withoutRuns', 'onlyRuns', 'differs', 'ownTakes', 'last', 'full']);
+/** A recorded voice as recordedVoices gives it: an index's voice without its clips, by ElevenLabs. */
+function voiceOf(v: RecordedVoice | PackedVoices['voices'][number]): RecordedVoice {
+  const voice: Record<string, unknown> = {};
+  for (const [k, x] of Object.entries(v)) if (!CLIP_FIELDS.has(k)) voice[k] = x;
+  return { ...(voice as unknown as RecordedVoice), engine: 'ElevenLabs' };
+}
+
+/**
+ * Puts the recorded voices in place (ElevenLabs first, then Piper). Also used by tests. `tell`:
+ * let the screens know (not for an index unpacked later: they were told when it came).
+ */
+export function setRecordedIndex(eleven: ElevenIndex | null, piper: RecordedIndex | null, tell = true): void {
+  // An index that came before this one goes first (newest last).
+  unpackIndex();
   // (Plain loops, and each text's minTake and plain form once for all voices: the index has some
   // 19 000 clips, and this ran in one go on the main thread while the app starts.)
   for (const v of eleven?.voices ?? []) {
@@ -204,16 +221,17 @@ export function setRecordedIndex(eleven: ElevenIndex | null, piper: RecordedInde
   const minTakes = new Map<string, number>();
   const plains = new Map<string, string>();
   const list: Recorded[] = [
-    ...(eleven?.voices ?? []).map(({ said, ...voice }) => {
+    ...(eleven?.voices ?? []).map((v) => {
+      const { said, takes } = v;
       const clips: Record<string, string> = {};
       for (const id in said) {
         const text = said[id];
         let min = minTakes.get(text);
         if (min === undefined) minTakes.set(text, (min = minTake(text)));
         // A take known to be said wrong ("cao" as one word, sayAs.ts minTake) is not played.
-        if ((voice.takes?.[id] ?? 1) >= min) clips[text.trim()] = id;
+        if ((takes?.[id] ?? 1) >= min) clips[text.trim()] = id;
       }
-      return withPlain({ voice: { ...voice, engine: 'ElevenLabs' as const }, base: './audio-el', clips }, plains);
+      return withPlain({ voice: voiceOf(v), base: './audio-el', clips }, plains);
     }),
     ...(piper?.voices ?? []).map((voice) =>
       withPlain({ voice: { ...voice, engine: 'Piper' as const }, base: './audio', clips: piper!.clips }, plains),
@@ -221,12 +239,40 @@ export function setRecordedIndex(eleven: ElevenIndex | null, piper: RecordedInde
   ];
   if (list.length) {
     recorded = list;
-    recordedListeners.forEach((fn) => fn());
+    if (tell) recordedListeners.forEach((fn) => fn());
   }
 }
 
 /** Settles once the recorded-voice index has loaded (or failed to load). */
 let indexLoaded: Promise<void> = Promise.resolve();
+/**
+ * The index as it came, not unpacked yet. Unpacking it (some 19 000 clips) takes ~140 ms on the
+ * main thread of a cheap phone (5x CPU throttle), and it ran while the first screen was being made:
+ * that screen came ~130 ms later (29 November 2026). Now it is unpacked when anything first asks
+ * for a clip (every reader of `recorded` here calls unpackIndex first), or when the phone is idle
+ * after the first screen (unpackIndexSoon, from App.tsx), whichever comes first: the same index,
+ * the same answers. Which voices there are (recordedVoices, hasRecordedVoice) it says as it is.
+ * The file itself still comes at the start, as before (offline: the service worker keeps it).
+ */
+let packedIndex: PackedVoices | ElevenIndex | null = null;
+/** Unpacks the index that came, if it has not been yet (see packedIndex). */
+function unpackIndex(): void {
+  const data = packedIndex;
+  if (!data) return;
+  packedIndex = null;
+  setRecordedIndex(unpackVoices(data), null, false);
+}
+/** The index came (null: it did not), kept as it came (packedIndex). Also used by tests. */
+export function indexCame(data: PackedVoices | ElevenIndex | null): void {
+  // One that came before and was not unpacked yet goes first (newest last: clipSrc).
+  unpackIndex();
+  indexArrived = Boolean(data);
+  packedIndex = data;
+}
+/** After the first screen, when the phone is idle: the index unpacked before anything asks for it. */
+export function unpackIndexSoon(): void {
+  void indexLoaded.then(unpackIndex);
+}
 /** The index came (so a line without a clip really has none). */
 let indexArrived = false;
 
@@ -248,11 +294,7 @@ export function voicesIndexUrl(): string {
 if (typeof window !== 'undefined' && typeof fetch === 'function') {
   // Only the ElevenLabs index: the old Piper voices (./audio/voices.json, built in CI) are no
   // longer made, so asking for that file only failed, on every load and offline.
-  indexLoaded = loadJson<PackedVoices | ElevenIndex>(voicesIndexUrl()).then((data) => {
-    const eleven = data && unpackVoices(data);
-    indexArrived = Boolean(eleven);
-    setRecordedIndex(eleven, null);
-  }).finally(() => {
+  indexLoaded = loadJson<PackedVoices | ElevenIndex>(voicesIndexUrl()).then(indexCame).finally(() => {
     indexSettled = true;
     // Also when it failed: a screen waiting for it (Settings › Voice) can say there is none.
     recordedListeners.forEach((fn) => fn());
@@ -325,11 +367,14 @@ function soundNeedsInternet(): void {
 
 /** Whether a recorded voice with this key has been loaded. */
 export function hasRecordedVoice(key: string): boolean {
+  // Not unpacked yet: its voices are the ones there will be (setRecordedIndex), no need to unpack.
+  if (packedIndex?.voices.length) return packedIndex.voices.some((v) => v.key === key);
   return recorded.some((r) => r.voice.key === key);
 }
 
 /** Which recorded voice (if any) a reference resolves to. */
 function recordedFor(ref: VoiceRef): Recorded | undefined {
+  unpackIndex();
   if (!recorded.length) return undefined;
   if (ref === null) return recorded[0];
   if (ref.startsWith('piper:')) {
@@ -703,6 +748,7 @@ const FIRST_WORD = { text: 'hallo', url: './audio-el/thijmen/w.hallo.mp3' };
  * Bram's own voice says it, never another recorded voice.
  */
 export function bramHelloUrl(): string | undefined {
+  unpackIndex();
   const bram = recorded.find((r) => r.voice.key === BRAM_VOICE);
   const id = bram && clipIn(bram, BRAM_HELLO);
   return bram && id ? clipPath(bram, id) : undefined;

@@ -91,6 +91,12 @@ Daarnaast is een verbeterde vaste slotzin onder de tips overal doorgezet:
 
 De slotzin moet in elke tip gelijk zijn aan `be.closing.*`, anders wisselt de app hem niet voor de Belgische versie.
 
+Nog na te lezen (29 november 2026): de neutrale x-vorm van de Nederlandse misbruikregel
+(`be.closing.abuse.nl`) in het Arabisch ("للوضع الشخصي: يمكن سؤال النقابة أو Juridisch Loket أو FairWork")
+en Tigrinya ("ብዛዕባ ኩነታትኩም፡ … ሕተቱ"), en daarmee het einde van de x-vorm van zes tips
+(`c.deductions`, `c.agencyhome`, `c.latepay`, `c.debt`, `c.inspection`, `c.discrimination`). Die
+eindigden met de mannelijke regel.
+
 **Wat vaak terugkwam (let hierop bij nieuwe teksten):**
 - *De Engelse bron was dubbelzinnig.* "I can repeat a task" (`kjn.u.tools.2`) werd in elf talen "een taak opnieuw doen", terwijl de opdracht terugzeggen bedoeld is. "Under 18? Then you may work fewer hours" las als een keuze, niet als een grens. Beide bronnen zijn aangepast en de vertalingen ook.
 - *Eén begrip, meerdere woorden.* De lezer denkt dan dat het om iets anders gaat. Voorbeelden:

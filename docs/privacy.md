@@ -40,3 +40,9 @@ De privacyverklaring op vloertaal.nl/privacy (`src/lib/privacyPage.ts`) zegt pre
 - als titel het bestand en een korte, opgeschoonde melding.
 
 Dezelfde fout krijgt altijd dezelfde code. Zo zie je hoe vaak hij voorkomt.
+
+Niet geteld (ruis, `NOISE` in `src/lib/errors.ts`): geen verbinding of een bestand van de app dat
+niet kwam (in elke browser; de app vangt dat zelf op), browserextensies, een geluid dat werd
+gestopt of niet mocht spelen. Iets wat geen foutmelding is (een tekst of getal waarmee iets
+mislukte) gaat alleen als soort mee ("Not an error (string)"), en van een melding valt alles weg
+vanaf het eerste tot het laatste aanhalingsteken. Er wordt niets op het toestel bewaard.

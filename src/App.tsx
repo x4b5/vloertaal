@@ -11,7 +11,7 @@ import { warmLanguageCache } from './lib/offline';
 import type { UiCode } from './i18n/types';
 import { isPlayable, learnedItems, rulesTwinHere } from './content/courses';
 import { dutchUi, trackOfId } from './lib/track';
-import { playSounds, setDeviceRate, setPreferredVoice, setQuietAudio, setTempo } from './lib/audio';
+import { playSounds, setDeviceRate, setPreferredVoice, setQuietAudio, setTempo, unpackIndexSoon } from './lib/audio';
 import { tempoOf } from './lib/tempo';
 import { lessonPace, paceAfterLesson, reviewSoon, setFaster } from './lib/pace';
 import { lessonMinutes } from './lib/lessonTime';
@@ -840,6 +840,12 @@ export default function App() {
   // The other screens' files, a few seconds after the start (each then opens at once, also offline later).
   useEffect(() => {
     const cancel = warmScreensLater();
+    return cancel;
+  }, []);
+  // The recorded-voice index, unpacked once the first screen is up and the phone is idle (or at
+  // once when a sound asks for it first): src/lib/audio.ts packedIndex.
+  useEffect(() => {
+    const cancel = whenIdle(unpackIndexSoon, 300);
     return cancel;
   }, []);
 

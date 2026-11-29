@@ -27,7 +27,7 @@ export const ar: CultureTranslation = {
     'be.closing.abuse': { m: 'معلومات عامة. لوضعك أنت: اسأل النقابة أو justitiehuis (استشارة قانونية مجانية) أو Payoke.', f: 'معلومات عامة. لوضعك أنت: اسألي النقابة أو justitiehuis (استشارة قانونية مجانية) أو Payoke.', x: 'معلومات عامة. للوضع الشخصي: يمكن سؤال النقابة أو justitiehuis (استشارة قانونية مجانية) أو Payoke.' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
     'be.closing.advice.nl': { m: 'معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو Juridisch Loket.', f: 'معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو Juridisch Loket.' }, // nagelezen AI ronde 3
     'be.closing.advice.nl2': 'معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو Juridisch Loket.', // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.closing.abuse.nl': { m: 'معلومات عامة. لوضعك أنت: اسأل النقابة أو Juridisch Loket أو FairWork.', f: 'معلومات عامة. لوضعك أنت: اسألي النقابة أو Juridisch Loket أو FairWork.' }, // nagelezen AI ronde 3
+    'be.closing.abuse.nl': { m: 'معلومات عامة. لوضعك أنت: اسأل النقابة أو Juridisch Loket أو FairWork.', f: 'معلومات عامة. لوضعك أنت: اسألي النقابة أو Juridisch Loket أو FairWork.', x: 'معلومات عامة. للوضع الشخصي: يمكن سؤال النقابة أو Juridisch Loket أو FairWork.' }, // nagelezen AI ronde 3 // x: nieuw, nalezen
   },
 };
 
@@ -47,7 +47,7 @@ export const ti: CultureTranslation = {
     'be.closing.abuse': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተቲ።', x: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተቱ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
     'be.closing.advice.nl': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቲ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
     'be.closing.advice.nl2': 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቱ።', // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.closing.abuse.nl': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተቲ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
+    'be.closing.abuse.nl': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተቲ።', x: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተቱ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // x: nieuw, nalezen
   },
 };
 
