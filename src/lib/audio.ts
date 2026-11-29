@@ -114,10 +114,16 @@ interface Recorded {
 }
 
 const plainText = (t: string) => t.trim().toLowerCase().replace(/[.!?…,]+$/, '');
-const withPlain = (r: Omit<Recorded, 'plain'>): Recorded => ({
-  ...r,
-  plain: Object.fromEntries(Object.entries(r.clips).map(([text, id]) => [plainText(text), id])),
-});
+/** `memo`: the plain form of each text worked out once for every voice (they share most texts). */
+const withPlain = (r: Omit<Recorded, 'plain'>, memo = new Map<string, string>()): Recorded => {
+  const plain: Record<string, string> = {};
+  for (const text in r.clips) {
+    let p = memo.get(text);
+    if (p === undefined) memo.set(text, (p = plainText(text)));
+    plain[p] = r.clips[text];
+  }
+  return { ...r, plain };
+};
 
 let recorded: Recorded[] = [];
 
@@ -129,6 +135,13 @@ let recorded: Recorded[] = [];
  * File path (as clipPath writes it) → version.
  */
 const versions = new Map<string, string>();
+/**
+ * The recorded voices' texts and takes as each index gave them, newest last, per voice key: the
+ * version of a clip is worked out when it is first asked for (clipSrc), not for all 19 000 clips
+ * while the app starts (29 November 2026: that was a third of the index's time on the main thread).
+ */
+const recordedSaid = new Map<string, { said: Record<string, string>; takes?: Record<string, number> }[]>();
+const CLIP_PATH = /^\.\/audio-el\/([^/]+)\/(.+)\.mp3$/;
 
 /** A short, stable code for a text (FNV-1a, base 36). */
 function textCode(text: string): string {
@@ -139,7 +152,20 @@ function textCode(text: string): string {
 
 /** The address a clip plays from: its file with its version (src/lib/audio.ts versions). */
 export function clipSrc(path: string): string {
-  const v = versions.get(path);
+  let v = versions.get(path);
+  if (v === undefined) {
+    const m = CLIP_PATH.exec(path);
+    const layers = m ? recordedSaid.get(m[1]) : undefined;
+    v = '';
+    for (let i = (layers?.length ?? 0) - 1; i >= 0; i--) {
+      const text = layers![i].said[m![2]];
+      if (typeof text === 'string' && Object.prototype.hasOwnProperty.call(layers![i].said, m![2])) {
+        v = `${layers![i].takes?.[m![2]] ?? 1}.${textCode(text)}`;
+        break;
+      }
+    }
+    versions.set(path, v);
+  }
   return v ? `${path}?v=${v}` : path;
 }
 const recordedListeners = new Set<() => void>();
@@ -166,20 +192,31 @@ async function loadJson<T>(url: string): Promise<T | null> {
 
 /** Puts the recorded voices in place (ElevenLabs first, then Piper). Also used by tests. */
 export function setRecordedIndex(eleven: ElevenIndex | null, piper: RecordedIndex | null): void {
+  // (Plain loops, and each text's minTake and plain form once for all voices: the index has some
+  // 19 000 clips, and this ran in one go on the main thread while the app starts.)
   for (const v of eleven?.voices ?? []) {
-    for (const [id, text] of Object.entries(v.said)) versions.set(`./audio-el/${v.key}/${id}.mp3`, `${v.takes?.[id] ?? 1}.${textCode(text)}`);
+    const layers = recordedSaid.get(v.key) ?? [];
+    layers.push({ said: v.said, takes: v.takes });
+    recordedSaid.set(v.key, layers);
   }
+  // A version worked out before (clipSrc) is worked out again from the newest index.
+  if (eleven?.voices.length) versions.clear();
+  const minTakes = new Map<string, number>();
+  const plains = new Map<string, string>();
   const list: Recorded[] = [
-    ...(eleven?.voices ?? []).map(({ said, ...voice }) =>
-      withPlain({
-        voice: { ...voice, engine: 'ElevenLabs' as const },
-        base: './audio-el',
+    ...(eleven?.voices ?? []).map(({ said, ...voice }) => {
+      const clips: Record<string, string> = {};
+      for (const id in said) {
+        const text = said[id];
+        let min = minTakes.get(text);
+        if (min === undefined) minTakes.set(text, (min = minTake(text)));
         // A take known to be said wrong ("cao" as one word, sayAs.ts minTake) is not played.
-        clips: Object.fromEntries(Object.entries(said).filter(([id, text]) => (voice.takes?.[id] ?? 1) >= minTake(text)).map(([id, text]) => [text.trim(), id])),
-      }),
-    ),
+        if ((voice.takes?.[id] ?? 1) >= min) clips[text.trim()] = id;
+      }
+      return withPlain({ voice: { ...voice, engine: 'ElevenLabs' as const }, base: './audio-el', clips }, plains);
+    }),
     ...(piper?.voices ?? []).map((voice) =>
-      withPlain({ voice: { ...voice, engine: 'Piper' as const }, base: './audio', clips: piper!.clips }),
+      withPlain({ voice: { ...voice, engine: 'Piper' as const }, base: './audio', clips: piper!.clips }, plains),
     ),
   ];
   if (list.length) {

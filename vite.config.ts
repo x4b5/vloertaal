@@ -1,7 +1,7 @@
 /// <reference types="vitest/config" />
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, rmdirSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { defineConfig, type Plugin, type Rolldown } from 'vite';
 import react from '@vitejs/plugin-react';
@@ -27,6 +27,8 @@ import { sitemap } from './src/lib/sitemap';
 import { TIP_PAGES, tipPage, tipsIndexPage } from './src/lib/tipPages';
 import { TOPIC_PAGES, topicPage, topicsIndexPage } from './src/lib/topicPages';
 import { packVoices } from './src/lib/voicesIndex';
+import { langTag, languageMeta, NL_META } from './src/i18n/meta';
+import { uiEn } from './src/i18n/types';
 
 /**
  * The app's stylesheet does not block the first paint: index.html's inline splash (logo, ink on
@@ -41,6 +43,35 @@ function nonBlockingCss(): Plugin {
       handler: (html) =>
         html.replace(/<link rel="stylesheet"((?:(?!>)[^])*?) href="(\.\/assets\/[^"]+\.css)"([^>]*)>/g,
           (_m, a: string, href: string, b: string) => `<link rel="stylesheet"${a} href="${href}"${b} data-app-css media="print" onload="this.media='all'" onerror="this.dataset.failed='1'"><noscript><link rel="stylesheet" href="${href}"></noscript>`),
+    },
+  };
+}
+
+/**
+ * The app's start file did not come (assets/index-*.js or a file it imports, e.g. the vendor file:
+ * a connection that drops right after the page came, a page from the network whose files the
+ * phone does not have): nothing of React runs, so until 29 November 2026 index.html's splash
+ * stayed up without a word or a button. Now the splash says so as src/components/Splash.tsx does
+ * ("Niet geladen. Is er internet?" in Dutch and the help language, from src/i18n/meta.ts) with its
+ * "Try again" button, and reloads by itself when the phone is back online. A few lines in
+ * index.html, run only when the start file fails (the script's onerror).
+ */
+export function bootRetryScript(): string {
+  const t = (m: { code: string; dir: string; ui: { loadFailed: string; retry: string } }) => [m.ui.loadFailed, m.ui.retry, langTag(m.code), m.dir];
+  const texts = Object.fromEntries([...languageMeta, NL_META].map((m) => [m.code, t(m)]));
+  texts.en = [uiEn.loadFailed, uiEn.retry, 'en', 'ltr'];
+  // Splash.tsx: the RestartIcon (src/components/Icons.tsx) at 28 px.
+  const icon = '<svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.6 12a7.4 7.4 0 1 0 2.2-5.3M6.4 2.8v4.4h4.4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  return `<script>function vloertaalBootFailed(){try{var s=document.querySelector('.boot-splash');if(!s||s.querySelector('.boot-retry'))return;var p=null;try{p=JSON.parse(localStorage.getItem('vloertaal:v1')||'null')}catch(e){}var T=${JSON.stringify(texts)},c=p&&p.helpLang,n=T.nl,h=c==='nl'?null:T[c]||T.en,q=document.createElement('p'),b=document.createElement('button'),l=n[1]+(h?' · '+h[1]:''),r=function(){location.reload()},line=function(x){var e=document.createElement('span');e.lang=x[2];e.dir=x[3];e.textContent=x[0];q.appendChild(e)};s.removeAttribute('aria-busy');q.className='boot-failed';q.setAttribute('role','alert');line(n);if(h)line(h);b.type='button';b.className='boot-retry';b.setAttribute('aria-label',l);b.title=l;b.innerHTML=${JSON.stringify(icon)};b.onclick=r;s.appendChild(q);s.appendChild(b);window.addEventListener('online',r)}catch(e){}}</script>`;
+}
+
+function bootRetry(): Plugin {
+  return {
+    name: 'vloertaal-boot-retry',
+    apply: 'build',
+    transformIndexHtml: {
+      order: 'post',
+      handler: (html) => html.replace(/<script type="module" crossorigin src="\.\/assets\/index-[\w-]+\.js"><\/script>/, (tag) => `${bootRetryScript()}${tag.replace('></script>', ' onerror="vloertaalBootFailed()"></script>')}`),
     },
   };
 }
@@ -217,6 +248,33 @@ function voicesIndexFile(): Plugin {
 }
 
 /**
+ * Files of public/ that are there for the scripts and tests only, so no page asks for them: out of
+ * dist after the public folder is copied (as voicesIndexFile does with the long voice index). The
+ * lists of lines to record (public/audio/clips.json, made by `npm run clips` and by the tests on a
+ * developer's checkout: 64 kB gz more dist there; scripts/list-help-clips.ts's
+ * audio-help/clips.json, while the app reads audio-help/manifest.json), and the sources of the
+ * icons (scripts/icons/make-icons.cjs; the pages and the manifest name icon.svg and the PNGs).
+ * 29 November 2026.
+ */
+export const NOT_IN_DIST = ['audio/clips.json', 'audio-help/clips.json', 'icon-full.svg', 'icon-maskable.svg'];
+
+function notInDist(): Plugin {
+  let outDir = 'dist';
+  return {
+    name: 'vloertaal-not-in-dist',
+    apply: 'build',
+    configResolved(config) {
+      outDir = resolve(config.root, config.build.outDir);
+    },
+    closeBundle() {
+      for (const f of NOT_IN_DIST) rmSync(resolve(outDir, f), { force: true });
+      // (public/audio/ holds nothing else: no empty folder left behind.)
+      try { rmdirSync(resolve(outDir, 'audio')); } catch { /* not there, or not empty */ }
+    },
+  };
+}
+
+/**
  * The service worker of this build (public/sw.js): its BUILD (a hash of every file the build
  * writes, so the same code gives the same worker) and FILES (the hashed files under assets/). So
  * sw.js changes with each deploy that changes the app: the browser installs the new worker, which
@@ -340,7 +398,7 @@ export default defineConfig({
   // 14.4 s), and the build on statichost.eu runs `npm test` first on a slower one: a test over its
   // time stops the build, and the site stays at the old version (from #398 on, the site did not update).
   test: { exclude: ['.claude/**', 'node_modules/**', 'dist/**'], testTimeout: 60000, setupFiles: ['tests/setup.tips.ts'] },
-  plugins: [react(), beLangSplit(), workSectorSplit(), nonBlockingCss(), lazyScreenLinks(), voicesIndexFile(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile()],
+  plugins: [react(), beLangSplit(), workSectorSplit(), nonBlockingCss(), bootRetry(), lazyScreenLinks(), voicesIndexFile(), notInDist(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile()],
   build: {
     // Old, cheap phones (Android 7–10 with an old Chrome or Samsung Internet, iPhones on iOS 13–15):
     // Vite's own default is 'baseline-widely-available' (Chrome 111, iOS 16.4), whose ?. ?? ??= and

@@ -207,32 +207,63 @@ export function wordSize(nl: string): string {
 }
 
 /**
- * A text's sentences. One ends with . ! ? (also the Arabic ؟ and the Ethiopic ። ፧ ፨) and a space,
- * and the next one does not start with a small letter, and the dot is not an abbreviation's
- * ("np. w pracy", "напр. так", "bv. een", "(np. FNV)" go on in the same sentence). A sentence
- * may also end in a bracket ("… apply.) Do not …") or, before a capital, a closing quote ("… eerst
- * …?" This …"): a quoted Dutch phrase inside a sentence ("Say «Gefeliciteerd!» to …") does not
- * end it.
+ * A text's sentences, in every help language. One ends with . ! ? … (also the Arabic ؟ and the
+ * Ethiopic ። ፧ ፨, which always end one) and a space, and the next one does not start with a small
+ * letter. Not where the dot is an abbreviation's ("np. w pracy", "напр. так", "bv. een", "z. B.
+ * Lebensmittel", "Nr. 5", "(np. FNV)" go on in the same sentence), nor in a German date ("am 1.
+ * Mai"). In a script without capitals (Arabic, Persian, Dari, Tigrinya) the next word's case says
+ * nothing: after a word in that script, a stop ends the sentence even before a small Latin word
+ * ("… الآن. cao …"). A sentence may also end in a bracket ("… apply.) Do not …") or, before a
+ * capital or a Spanish ¿ ¡, a closing quote ("… eerst …?" This …", «Hola.» ¿Qué …?, French « Bon. »
+ * Puis …): a quoted Dutch phrase inside a sentence ("Say «Gefeliciteerd!» to …", and in Tigrinya or
+ * Persian the verb after it: «Dit kan beter.» ትብል።) does not end it. tests/sentences.test.ts has
+ * examples in every script.
  */
 /*
  * The places between sentences: a run of white space, by what comes just before it and just after.
  * Written without lookbehind, which iOS before 16.4 cannot make: the text before
- * the run is tested with patterns that end in $ instead (tests/oldPhones.test.ts has the old
- * single regex, and checks this gives the same).
+ * the run is tested with patterns that end in $ instead (tests/oldPhones.test.ts has the same
+ * rules as one regex with lookbehind, and checks this gives the same).
  */
 const SPACE_RUN = /\s+/gu;
 /** The Ethiopic and Arabic stops always end a sentence ("… rijksoverheid.nl። cao …"). */
 const AFTER_STOP_ALWAYS = /[؟።፧፨]$/u;
 /** . ! ? … end one when the next does not start with a small letter, */
 const AFTER_STOP = /[.!?…]$/u;
-/** unless the dot is an abbreviation's. */
-const AFTER_ABBREVIATION = /(?:^|[^\p{L}])(?:np|bv|vb|vs|ca|bijv|örn|напр|т\.е|e\.g|i\.e|z\.B|d\.h)\.$/u;
+/**
+ * What may stand before an abbreviation: not a letter, and not a hyphen or an apostrophe either
+ * (the Romanian article of "BSN-ul." or "cao-ul." is no abbreviation "ul.").
+ */
+const WORD_START = "[^\\p{L}\\-‐'’]";
+/**
+ * unless the dot is an abbreviation's: one of these (written so, capitals as here), or two single
+ * letters ("z.B.", "z. B.", "d. h.", "u. a.", "т. е.", "e.g.").
+ */
+const ABBREVIATIONS = [
+  'np', 'bv', 'vb', 'vs', 'ca', 'bijv', 'örn', 'напр', 'т\\.е', 'e\\.g', 'i\\.e', 'z\\.B', 'd\\.h',
+  'bzw', 'ggf', 'evtl', 'inkl', 'vgl', 'Nr', 'nr', 'tzn', 'tj', 'm\\.in', 'ul', 'godz', 'bkz',
+  'ex', 'ej', 'Dr', 'Mr', 'Mrs', 'Ms', 'Sr', 'Sra', 'Srta', 'Dra', 'Hr', 'Prof', 'approx', 'incl',
+  'т\\. ?нар', 'ул', 'вул', 'бул', '\\p{L}\\. ?\\p{L}',
+];
+const AFTER_ABBREVIATION = new RegExp(`(?:^|${WORD_START})(?:${ABBREVIATIONS.join('|')})\\.$`, 'u');
+/** Abbreviations that are one before a number only ("Nr. 5", "ok. 5 euro", "tel. 112"; "It is ok. Then …" ends). */
+const NUMBER_ABBREVIATIONS = ['no', 'No', 'ok', 'tel', 'Tel', 'art', 'Art', 'núm', 'pág', 'blz', 'str', 'p', 'pp'];
+const AFTER_NUMBER_ABBREVIATION = new RegExp(`(?:^|${WORD_START})(?:${NUMBER_ABBREVIATIONS.join('|')})\\.$`, 'u');
+const DIGIT = /^\p{N}/u;
+/** A German date ("am 1. Mai", "vom 6. März"): the day's dot before a month is no full stop. */
+const AFTER_DAY = /(?:^|[^\p{L}\p{N}])\d{1,2}\.$/u;
+const MONTH = /^(?:Januar|Jänner|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)(?!\p{L})/u;
+/**
+ * The last letter before the stop is of a script without capitals (Arabic, Ethiopic …; not the
+ * ordinal º ª of "n.º"), with only digits, signs or spaces after it ("بـ112.").
+ */
+const AFTER_CASELESS = /(?![ºª])\p{Lo}[^\p{Lu}\p{Ll}\p{Lt}\p{Lo}]{0,10}[.!?…]$/u;
 /** A stop and a closing bracket, before no small letter. */
 const AFTER_BRACKET = /[.؟።]\)$/u;
-/** A stop and a closing quote, before a capital. */
-const AFTER_QUOTE = /[.!?…]["”’»“]$/u;
+/** A stop and a closing quote (in French with a space between: « Bonjour. »), before a capital or ¿ ¡. */
+const AFTER_QUOTE = /[.!?…]\s?["”’»“]$/u;
 const SMALL_LETTER = /^\p{Ll}/u;
-const CAPITAL = /^\p{Lu}/u;
+const QUOTE_NEXT = /^[\p{Lu}¿¡]/u;
 
 /**
  * How much of the white space at t[at, end) is a sentence break (0: none). Mostly all of it; but
@@ -240,17 +271,30 @@ const CAPITAL = /^\p{Lu}/u;
  * space character out (the next character is then white space), as the one regex this was did.
  */
 function breakLength(t: string, at: number, end: number): number {
-  // The few characters before are enough (the longest pattern: a character and "bijv."), and a
+  // The few characters before are enough (the longest pattern: a character and "approx."), and a
   // window that starts later than the text cannot make the abbreviation's ^ match.
   const before = t.slice(Math.max(0, at - 12), at);
   const all = end - at;
   if (AFTER_STOP_ALWAYS.test(before)) return all;
-  const next = t.slice(end, end + 2);
+  // Enough of what follows for the longest month ("September").
+  const next = t.slice(end, end + 12);
   const noSmallNext = end < t.length && !SMALL_LETTER.test(next) ? all : all > 1 ? all - 1 : 0;
-  if (AFTER_STOP.test(before) && !AFTER_ABBREVIATION.test(before)) return noSmallNext;
+  if (AFTER_STOP.test(before) && !abbreviated(before, next)) return AFTER_CASELESS.test(before) ? all : noSmallNext;
   if (AFTER_BRACKET.test(before)) return noSmallNext;
-  if (AFTER_QUOTE.test(before) && CAPITAL.test(next)) return all;
+  if (AFTER_QUOTE.test(before) && QUOTE_NEXT.test(next)) return all;
   return 0;
+}
+
+/** The first letter of two single-letter abbreviations ("z." of "z. B."), before the second. */
+const AFTER_LETTER = new RegExp(`(?:^|${WORD_START})\\p{L}\\.$`, 'u');
+const LETTER_NEXT = /^\p{L}\./u;
+
+/** Is the dot at the end of `before` (the text before a space, `next` the text after it) an abbreviation's or a date's? */
+function abbreviated(before: string, next: string): boolean {
+  return AFTER_ABBREVIATION.test(before)
+    || (AFTER_LETTER.test(before) && LETTER_NEXT.test(next))
+    || (DIGIT.test(next) && AFTER_NUMBER_ABBREVIATION.test(before))
+    || (MONTH.test(next) && AFTER_DAY.test(before));
 }
 
 /**

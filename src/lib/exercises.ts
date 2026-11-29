@@ -302,10 +302,20 @@ function distractors(word: Word, pools: readonly (readonly Word[])[], n: number,
  * Words the learner met before this lesson: those of the lessons before it in the course
  * (empty for the first lesson, and for lessons outside the course such as today's review).
  */
-export function wordsBefore(lesson: Lesson): Word[] {
-  const at = teachingLessons.findIndex((l) => l.id === lesson.id);
-  return at > 0 ? teachingLessons.slice(0, at).flatMap((l) => l.words) : [];
+export function wordsBefore(lesson: Lesson): readonly Word[] {
+  // Kept per lesson: every question of a lesson asks for them (made again once the lesson texts
+  // fill allWords; before that a lesson's words are not there yet).
+  if (beforeWith !== allWords.length) { beforeByLesson.clear(); beforeWith = allWords.length; }
+  let before = beforeByLesson.get(lesson.id);
+  if (!before) {
+    const at = teachingLessons.findIndex((l) => l.id === lesson.id);
+    before = at > 0 ? teachingLessons.slice(0, at).flatMap((l) => l.words) : [];
+    beforeByLesson.set(lesson.id, before);
+  }
+  return before;
 }
+const beforeByLesson = new Map<string, readonly Word[]>();
+let beforeWith = -1;
 
 /**
  * The words still to come after this lesson, one pool per lesson, the nearest lesson first: the
@@ -440,6 +450,31 @@ const plain = (s: string) => {
   return p;
 };
 
+/** The first two words of a line, lower case ("Kun je zaterdag …?" → "kun je"). Cached, as firstWord. */
+const openings = new Map<string, string>();
+const opening = (s: string) => {
+  let o = openings.get(s);
+  if (o === undefined) { o = tokenize(s).slice(0, 2).join(' ').toLowerCase(); openings.set(s, o); }
+  return o;
+};
+
+/**
+ * The colleague's line a reply answers (of the first chat of the course with that reply), '' for
+ * a reply of no course chat. chatOptions asks it for every reply of the course: a lookup instead
+ * of a search through every chat each time (that was half the time of building a lesson). Made
+ * again when the chats are filled (allDialogues grows once, with the lesson texts).
+ */
+let promptsByReply: Map<string, string> | null = null;
+let promptsWith = -1;
+function promptOfReply(id: string): string {
+  if (!promptsByReply || promptsWith !== allDialogues.length) {
+    promptsByReply = new Map();
+    for (const d of allDialogues) if (!promptsByReply.has(d.reply.id)) promptsByReply.set(d.reply.id, d.prompt.nl);
+    promptsWith = allDialogues.length;
+  }
+  return promptsByReply.get(id) ?? '';
+}
+
 /** About as long as the right reply (a much longer line stands out, and reads above the level). */
 export function similarLength(a: string, b: string): boolean {
   return Math.abs(a.length - b.length) <= Math.max(8, Math.round(b.length * 0.6));
@@ -468,9 +503,8 @@ export function chatOptions(dialogue: Dialogue, rng: () => number, n = 3, lesson
   const { reply } = dialogue;
   const first = firstWord(reply.nl);
   // A reply to a question that starts the same way ("Kun je zaterdag …?") could be right here too.
-  const opening = (s: string) => tokenize(s).slice(0, 2).join(' ').toLowerCase();
   const asked = opening(dialogue.prompt.nl);
-  const promptOf = (r: ChatLine) => allDialogues.find((d) => d.reply.id === r.id)?.prompt.nl ?? '';
+  const promptOf = (r: ChatLine) => promptOfReply(r.id);
   const other = (r: ChatLine) => r.id !== reply.id && r.nl !== reply.nl;
   const fair = (r: ChatLine) => other(r) && !ANY_LINE_REPLIES.has(r.id);
   const clear = (r: ChatLine) =>
@@ -480,16 +514,21 @@ export function chatOptions(dialogue: Dialogue, rng: () => number, n = 3, lesson
   const taught = taughtReplies(dialogue, lesson).filter(clear);
   const seen = new Set(taught.map((r) => r.id));
   const picked: ChatLine[] = [];
-  const pools: ChatLine[][] = [
-    shuffle(taught.filter(short), rng),
-    shuffle(taught, rng),
+  // The fill-ins are only made when the replies taught run out (the first lessons): they look at
+  // every reply of the course. Both shuffles stay first, so the seed gives the same lesson.
+  const shortTaught = shuffle(taught.filter(short), rng);
+  const anyTaught = shuffle(taught, rng);
+  const pools: (() => ChatLine[])[] = [
+    () => shortTaught,
+    () => anyTaught,
     // Still to come, the best fill-in first (nearReplies is in that order).
-    nearReplies(at, reply).filter((r) => !seen.has(r.id) && clear(r)),
-    allReplies.filter((r) => fair(r) && !avoid?.has(r.id)),
-    allReplies.filter(other),
+    () => nearReplies(at, reply).filter((r) => !seen.has(r.id) && clear(r)),
+    () => allReplies.filter((r) => fair(r) && !avoid?.has(r.id)),
+    () => allReplies.filter(other),
   ];
   for (const pool of pools) {
-    for (const r of pool) {
+    if (picked.length >= n - 1) break;
+    for (const r of pool()) {
       if (picked.length >= n - 1) break;
       if (picked.some((p) => p.id === r.id || p.nl === r.nl || firstWord(p.nl) === firstWord(r.nl) || plain(p.en) === plain(r.en))) continue;
       picked.push(r);
@@ -535,6 +574,14 @@ export function chatPromptOptions(dialogue: Dialogue, rng: () => number, n = 3, 
   return shuffle([prompt, ...picked], rng);
 }
 
+/** A tile's stem for nearMiss: doubled vowels single, -en/-e/-t off ("draag" → "drag"). Cached: every tile of a lesson is compared with every word of its sentence. */
+const stems = new Map<string, string>();
+const stem = (s: string) => {
+  let st = stems.get(s);
+  if (st === undefined) { st = s.replace(/(aa|ee|oo|uu)/g, (m) => m[0]).replace(/(en|e|t)$/, ''); stems.set(s, st); }
+  return st;
+};
+
 /**
  * One letter apart in a way that is easy to mix up: one vowel swapped for another ("je" / "ja",
  * "dat" / "dit") or one letter added or left out ("u" / "uw"). A different consonant ("ik" /
@@ -561,7 +608,6 @@ export function nearMiss(tile: string, word: string): boolean {
   if (oneLetterApart(a, b)) return true;
   if (Math.min(a.length, b.length) >= 3 && (a.includes(b) || b.includes(a))) return true;
   // Same stem: a shared start of 3 letters or more once doubled vowels and -en/-e/-t are gone.
-  const stem = (s: string) => s.replace(/(aa|ee|oo|uu)/g, (m) => m[0]).replace(/(en|e|t)$/, '');
   const sa = stem(a);
   const sb = stem(b);
   let k = 0;
@@ -1448,9 +1494,20 @@ export function sentencePicture(sentence: Sentence, words: readonly Word[] = all
   let bestLen = 0;
   for (const w of words) {
     if (!hasPicture(w)) continue;
-    const part = tokenize(w.nl).map((t) => t.toLowerCase()).filter((t) => !ARTICLES.has(t));
-    const len = part.join(' ').length;
+    const { part, len } = pictureParts(w.nl);
     if (len >= 3 && len > bestLen && has(part)) { best = w; bestLen = len; }
   }
   return best;
+}
+
+/** A word's Dutch as sentencePicture matches it: lower-case tokens without articles, and their length. Cached: each call looks at every word of the course. */
+const partsOf = new Map<string, { part: string[]; len: number }>();
+function pictureParts(nl: string): { part: string[]; len: number } {
+  let p = partsOf.get(nl);
+  if (!p) {
+    const part = tokenize(nl).map((t) => t.toLowerCase()).filter((t) => !ARTICLES.has(t));
+    p = { part, len: part.join(' ').length };
+    partsOf.set(nl, p);
+  }
+  return p;
 }

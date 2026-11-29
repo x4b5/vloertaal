@@ -123,7 +123,14 @@ export function watchForUpdates(): void {
   // After a deploy the page usually is the version before (it opens from the phone, public/sw.js);
   // but it may already be the new one (a reload asks the network first): only a server version
   // other than the running one counts, so such a session does not reload once more for nothing.
-  if (sw?.controller) sw.addEventListener('controllerchange', () => { void serverVersion(running, serverPage).then((v) => { waiting = waiting ?? v; }); });
+  // On a first visit the page starts without a worker: its own first one takes over (not counted),
+  // and a deploy during that visit is the next one. (Until 29 November 2026 such a visit only
+  // noticed it with the check every GAP.)
+  let first = !sw?.controller;
+  sw?.addEventListener('controllerchange', () => {
+    if (first) { first = false; return; }
+    void serverVersion(running, serverPage).then((v) => { waiting = waiting ?? v; });
+  });
 }
 
 /** Another screen opened: a known new version loads now if the moment is calm (see setReloadWhen). */

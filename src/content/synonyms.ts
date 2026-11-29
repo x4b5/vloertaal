@@ -81,5 +81,13 @@ for (const group of NEAR_SYNONYMS) {
  * ("de baas" and "Leidinggevende" are).
  */
 export function nearSynonyms(a: string, b: string): boolean {
-  return near.get(key(a))?.has(key(b)) ?? false;
+  return near.get(cachedKey(a))?.has(cachedKey(b)) ?? false;
+}
+
+/** key() of the course's lines, kept: a lesson compares every reply of the course with the right one. */
+const keys = new Map<string, string>();
+function cachedKey(nl: string): string {
+  let k = keys.get(nl);
+  if (k === undefined) { k = key(nl); keys.set(nl, k); }
+  return k;
 }

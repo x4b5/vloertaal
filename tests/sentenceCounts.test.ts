@@ -51,6 +51,13 @@ const NOT_PAIRED = new Set(aboutIds);
 const formsOf = (code: string): (Gender | undefined)[] => (GENDERED_LANGS.includes(code as LangCode) ? ['m', 'f', 'x'] : [undefined]);
 
 const count = (text: string) => sentences(text).length;
+/** The English counts, made once (every language and gender form compares with them). */
+const englishCounts = new Map<string, number>();
+const countEnglish = (key: string, en: string) => {
+  let n = englishCounts.get(key);
+  if (n === undefined) { n = count(en); englishCounts.set(key, n); }
+  return n;
+};
 
 describe('sentence counts: every tip text has as many sentences as the English', () => {
   it('knows the English of every key ending in .b, .s, .w or .why that the help languages translate', () => {
@@ -73,7 +80,7 @@ describe('sentence counts: every tip text has as many sentences as the English',
           const help = lang.gloss[key];
           if (help === undefined) continue; // a missing translation is tests/i18n.test.ts's business
           checked++;
-          const [h, e] = [count(help), count(en)];
+          const [h, e] = [count(help), countEnglish(key, en)];
           if (h !== e) off.push(`${src.code} ${g ?? '-'} ${key}: ${h} sentences, English ${e}`);
         }
       }

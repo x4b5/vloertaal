@@ -70,7 +70,7 @@ const t: CultureTranslation = {
     'c.diploma.a.why': "Ja zur Ausbildung sagen und fragen, wer zahlt, ist normal.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.doctor.a.why': "Der Hausarzt-Notdienst muss wissen, wer krank ist und was los ist.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.insurance.a.why': "Der Name der Versicherung steht auf der Krankenversicherungskarte.",
-    'c.letters.a.why': "Die Steuererklärung muss bis zum 1.Mai gemacht sein.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.letters.a.why': "Die Steuererklärung muss bis zum 1. Mai gemacht sein.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.scams.a.why': "Eine Bank fragt nie nach der PIN. Auflegen ist richtig.",
     'c.bike.a.why': "Wie? Diese Antwort nennt das Verkehrsmittel und die Zeit.",
     'c.transit.a.why': "Nicht der Zug: Diese Antwort nennt stattdessen den Bus.",

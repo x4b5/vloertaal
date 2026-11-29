@@ -109,7 +109,8 @@ import { gzipSync } from 'node:zlib';
  * dist 5855.2 -> 5781.5 kB: the sector files, zipped one by one, add about 13 kB per language
  * (190 kB in all), and public/audio-el/voices.json (the long voice index, 263 kB gz, which no app
  * since 8 November reads: vite.config.ts voicesIndexFile) is no longer copied into dist. The
- * limits stay; a checkout with the generated public/audio/clips.json measures about 64 kB more dist.
+ * limits stay; a checkout with the generated public/audio/clips.json measured about 64 kB more
+ * dist (no longer: vite.config.ts NOT_IN_DIST keeps it out of dist, 29 November 2026).
  */
 export const LIMITS = {
   'start file': 280,

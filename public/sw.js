@@ -172,9 +172,21 @@ function keep(req, res, name = CACHE) {
   return res;
 }
 
+/**
+ * A kept copy of a request. A page: this build's copy first. Any cache would find the first one
+ * made, and "Lessen bewaren" keeps a copy of the start page too (src/lib/offline.ts, OFFLINE):
+ * until the page renews it, that is the version before, and an update followed by a reload
+ * offline (or on a stalled line) opened the old version again (29 November 2026).
+ */
+async function cached(req) {
+  const navigate = req.mode === 'navigate';
+  const own = navigate ? await caches.open(CACHE).then((c) => c.match(req.url, { ignoreSearch: true })).catch(() => undefined) : undefined;
+  return own || caches.match(req.url, { ignoreSearch: navigate });
+}
+
 async function fromCache(req) {
   const navigate = req.mode === 'navigate';
-  const hit = await caches.match(req.url, { ignoreSearch: navigate });
+  const hit = await cached(req);
   if (hit) return hit;
   if (navigate) {
     // Another page of the site (/bouw/, /pl/ …) that is not kept: to the app. Its page can't stand
@@ -236,7 +248,7 @@ function orCopy(net, copy) {
  */
 async function stallCopy(req, url) {
   const navigate = req.mode === 'navigate';
-  const hit = await caches.match(req.url, { ignoreSearch: navigate });
+  const hit = await cached(req);
   if (hit || !navigate || url.pathname !== new URL(scope()).pathname) return hit;
   return fromCache(req);
 }
