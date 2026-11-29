@@ -4813,17 +4813,17 @@ const t: CultureTranslation = {
     'c.vog.q': "La agencia pide un VOG. ¿Ya lo tienes?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "No. Todavía espero el correo de Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Las señales de seguridad", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "la señal de prohibición (un círculo rojo con una raya que lo cruza: no puedes hacer esto)", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'w.gebodsbord': "la señal de obligación (un círculo azul con un dibujo blanco: tienes que hacer esto)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "la señal de advertencia (un triángulo amarillo con borde negro: cuidado, peligro)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "la señal de salvamento (un rectángulo verde: el camino de salida, o los primeros auxilios)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "la señal de equipos contra incendios (un cuadrado rojo: aquí hay un extintor o una manguera contra incendios)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "prohibido el paso (una señal redonda roja en una puerta o una valla: no puedes entrar)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "los tapones para los oídos (una señal redonda azul con orejas dice: póntelos aquí)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "alta tensión (una señal amarilla con un rayo negro: peligro, electricidad)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "la flecha (en una señal verde muestra el camino de salida)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "solo para el personal (un cartel en una puerta: solo entran las personas que trabajan aquí)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "el pictograma (un dibujo sencillo que dice algo sin palabras)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Una señal redonda roja significa: eso no está permitido.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Una señal azul dice lo que tienes que hacer.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Sigue las señales verdes hasta la salida de emergencia.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "Sigue las flechas verdes hasta la salida de emergencia.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "¿Qué significa esta señal amarilla?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Cuidado, peligro. Es una señal de advertencia.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "Cuidado, alta tensión. No toques.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "Las sustancias peligrosas", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "la mascarilla contra el polvo (te tapa la nariz y la boca)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "tóxico, venenoso", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4837,7 +4837,7 @@ const t: CultureTranslation = {
     'c.substances.q': "¿Este producto es tóxico?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "Eso viene en la ficha de seguridad. Lo voy a mirar.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'l.firefight': "El fuego", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "el triángulo del fuego (el fuego necesita combustible, aire y calor; quita uno y el fuego se apaga)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "oler (por ejemplo, humo)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "el oxígeno (está en el aire; el fuego lo necesita)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "apagar (un fuego)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "la manta ignífuga", // nieuw, nalezen // nagelezen AI 28 nov

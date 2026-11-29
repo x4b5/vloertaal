@@ -2565,7 +2565,7 @@ ______________________________________________________________
 **Feiten in de andere tips en zinnen (graag ook nakijken):**
 - De kleur en vorm van de veiligheidsborden (verbod: rode cirkel met streep; gebod: blauwe cirkel; waarschuwing: gele driehoek; redding: groene rechthoek; brandmiddelen: rood vierkant): Arbobesluit art. 8.1 en bijlage XVIII; EU-richtlijn 92/58/EEG, bijlage II; NEN-EN-ISO 7010. In België hetzelfde (codex boek III titel 6).
 - De rode ruit met een zwart symbool op het etiket (c.substances): CLP-verordening (EG) nr. 1272/2008, art. 17 en 19, bijlage V. Etiket en veiligheidsinformatieblad zeggen hoe je veilig werkt: CLP art. 17 en 22, REACH art. 31 en bijlage II, Arbobesluit art. 4.2 en 4.3. Niet in een drinkfles, niet eten, drinken of roken, handen wassen: Arbobesluit art. 4.4 en 4.7 en het veiligheidsblad.
-- De branddriehoek; nooit water op brandende olie of op elektrische apparaten; de blusser zegt waarvoor hij is; schuim en poeder voor veel branden, CO2 voor elektrische branden; alleen een klein brandje zelf blussen (c.firefight): brandweer.nl („Vlam in de pan”, „Brandblusser”), NEN-EN 3-7 (het etiket met de brandklassen), NEN-EN 2; BHV: Arbowet art. 15.
+- De branddriehoek (in de tip; sinds 29 november 2026 geen woord van de les meer, daar staat nu „ruiken”); nooit water op brandende olie of op elektrische apparaten; de blusser zegt waarvoor hij is; schuim en poeder voor veel branden, CO2 voor elektrische branden; alleen een klein brandje zelf blussen (c.firefight): brandweer.nl („Vlam in de pan”, „Brandblusser”), NEN-EN 3-7 (het etiket met de brandklassen), NEN-EN 2; BHV: Arbowet art. 15.
 - De werkvergunning voor gevaarlijk werk, de gasmeting en de mangatwacht bij een besloten ruimte, niet zonder bescherming naar binnen om te redden, één signaalgever bij hijsen en nooit onder een hangende last (c.permitwork): VCA-checklist (werkvergunningensysteem, ssvv.nl); Arbobesluit art. 3.5g en 4.1 (besloten ruimten), art. 7.20 en 7.23d (hijsen) en de handseinen van bijlage IX bij richtlijn 92/58/EEG; nlarbeidsinspectie.nl („Besloten ruimten”).
 - „In de zorg vragen ze bijna altijd een VOG.” (`s.vog.1`): Wkkgz art. 4 lid 1 onder c (een VOG voor een nieuwe zorgverlener met cliëntcontact; „bijna altijd” omdat er uitzonderingen zijn).
 - „Ik heb een VOG en ik sta in het personenregister.” (`s.vog.2`): Wet kinderopvang art. 1.48d en 1.50 lid 2; hetzelfde als de Werkregels-les r.l.kinderopvang.1.
@@ -2573,7 +2573,7 @@ ______________________________________________________________
 - België: geen VOG maar een uittreksel uit het strafregister (Wetboek van strafvordering art. 595 en 596; model 2 voor werk met kinderen); in de bewaking de identificatiekaart (wet van 2 oktober 2017, vigilis.be). De VOG-les is in België „alleen Nederland” (het hele onderwerp „Werken via een uitzendbureau” is dat nog).
 
 **Onze eigen vraag hierbij:**
-- Klopt de kleur en vorm van het reddingsbord („groene rechthoek”) en het brandbord („rood vierkant”) als eenvoudige regel, ook al zijn beide soms rechthoekig of vierkant?
+- ~~Klopt de kleur en vorm van het reddingsbord en het brandbord als eenvoudige regel?~~ Vervallen op 29 november 2026: de les leert de namen van de soorten borden niet meer (feedback van een begeleider van MaastrichtMaakt: die woorden zegt niemand op de vloer). Nieuw in de les: verboden toegang, de oordoppen (blauw bord), hoogspanning (geel bord met bliksem, ISO 7010 W012), de pijl (groen bord) en alleen voor personeel. De zinnen over rood rond (mag niet) en blauw (moet) blijven.
 - Is „CO2 is good for electrical fires” een juiste eenvoudige samenvatting?
 
 **Oordeel deskundige:**
@@ -2609,7 +2609,7 @@ ______________________________________________________________
 **Goede antwoord:** Ask who pays, and get it in writing.  
 **Uitleg na het antwoord (`c.safetysigns.w`):** Often the employer or the agency pays for VCA. If you must pay something, you want to know it before, on paper.
 
-**Uitleg bij het gesprekje (`c.safetysigns.a.why`):** „Wat betekent dit gele bord?” → „Pas op, gevaar. Het is een waarschuwingsbord.”: Asked what a sign means: watch out, and which sign it is.
+**Uitleg bij het gesprekje (`c.safetysigns.a.why`):** „Wat betekent dit gele bord?” → „Pas op, hoogspanning. Niet aankomen.”: Asked what a sign means: watch out, the danger, and what not to do. (Tot 29 november 2026: „Pas op, gevaar. Het is een waarschuwingsbord.”)
 
 **⚠ Getallen en termijnen:** 10 jaar (geldigheid van het diploma).
 

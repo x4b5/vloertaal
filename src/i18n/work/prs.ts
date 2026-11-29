@@ -4813,17 +4813,17 @@ const t: CultureTranslation = {
     'c.vog.q': "دفتر کاریابی VOG می‌خواهد. شما آن را گرفته‌اید؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "نی. هنوز منتظر ایمیل Justis هستم.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "تابلوهای مصئونیت", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "تابلوی منع (دایرهٔ سرخ با یک خط بالای آن: اجازه ندارید این کار را بکنید)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "تابلوی الزامی (دایرهٔ آبی با یک عکس سفید: این کار را باید بکنید)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "تابلوی هشدار (مثلث زرد با کنارهٔ سیاه: هوش کنید، خطر)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "تابلوی نجات (مستطیل سبز: راه بیرون رفتن، یا کمک‌های اولیه)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "تابلوی وسایل آتش‌نشانی (مربع سرخ: اینجا کپسول آتش‌خاموش‌کن یا پیپ آتش‌نشانی است)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "ورود منع است (تابلوی گرد سرخ روی دروازه یا کتاره: داخل شده نمی‌توانید)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "گوش‌بندها (تابلوی گرد آبی با تصویر گوش می‌گوید: اینجا آن‌ها را بگذارید)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "برق فشار بلند (تابلوی زرد با نشان سیاه برق: خطر، برق)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "فلش (روی تابلوی سبز راه بیرون رفتن را نشان می‌دهد)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "فقط برای کارمندان (نوشته‌ای روی دروازه: تنها کسانی که اینجا کار می‌کنند داخل می‌شوند)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "پیکتوگرام (یک عکس ساده که بدون کلمه چیزی را می‌گوید)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "یک تابلوی گرد سرخ یعنی: این کار اجازه نیست.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "یک تابلوی آبی می‌گوید که چه باید بکنید.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "تابلوهای سبز را تا راه خروج عاجل دنبال کنید.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "فلش‌های سبز را تا راه خروج عاجل دنبال کنید.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "این تابلوی زرد چه معنی دارد؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "هوش کنید، خطر. این یک تابلوی هشدار است.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "هوش کنید، برق فشار بلند. دست نزنید.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "مواد خطرناک", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "ماسک گرد و خاک (بینی و دهان شما را می‌پوشاند)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "زهری", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4837,7 +4837,7 @@ const t: CultureTranslation = {
     'c.substances.q': "این ماده زهری است؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "این در ورق معلومات مصئونیت نوشته است. من آن را نگاه می‌کنم.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "آتش", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "مثلث آتش (آتش به سوخت، هوا و گرمی ضرورت دارد؛ یکی را دور کنید و آتش خاموش می‌شود)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "بوی چیزی را حس کردن (مثلاً بوی دود)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "اکسیجن (در هوا است؛ آتش به آن ضرورت دارد)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "خاموش کردن (آتش)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "کمپل آتش‌نشانی", // nieuw, nalezen // nagelezen AI 28 nov

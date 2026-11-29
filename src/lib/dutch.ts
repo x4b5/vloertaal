@@ -136,7 +136,6 @@ const SEAMS: [whole: string, at: number | number[]][] = [
   ['belastingtelefoon', 9],
   ['armbeschermers', 3],
   // Veiligheid op het werk and the VOG lesson (23 November 2026).
-  ['waarschuwingsbord', 13],
   ['personenregister', 8],
   ['beveiligerspas', 11],
   // Operator in de procesindustrie (u.process, 23 November 2026).

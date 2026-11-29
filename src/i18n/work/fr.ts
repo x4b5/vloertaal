@@ -4813,17 +4813,17 @@ const t: CultureTranslation = {
     'c.vog.q': "L’agence demande une VOG. Tu l’as déjà ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Non. J’attends encore l’e-mail de Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Les panneaux de sécurité", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "le panneau d’interdiction (un cercle rouge barré d’un trait : tu ne peux pas faire ça)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "le panneau d’obligation (un cercle bleu avec un dessin blanc : tu dois faire ça)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "le panneau d’avertissement (un triangle jaune avec un bord noir : attention, danger)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "le panneau de sauvetage (un rectangle vert : la sortie, ou les premiers secours)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "le panneau incendie (un carré rouge : ici il y a un extincteur ou un tuyau d’incendie)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "accès interdit (un panneau rond rouge sur une porte ou une clôture : tu ne peux pas entrer)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "les bouchons d’oreilles (un panneau rond bleu avec des oreilles dit : porte-les ici)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "haute tension (un panneau jaune avec un éclair noir : danger, électricité)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "la flèche (sur un panneau vert, elle montre le chemin vers la sortie)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "réservé au personnel (un panneau sur une porte : seules les personnes qui travaillent ici peuvent entrer)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "le pictogramme (un dessin simple qui dit quelque chose sans mots)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Un panneau rond et rouge veut dire : c’est interdit.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Un panneau bleu dit ce que tu dois faire.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Suis les panneaux verts jusqu’à la sortie de secours.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "Suis les flèches vertes jusqu’à la sortie de secours.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "Qu’est-ce que ce panneau jaune veut dire ?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Attention, danger. C’est un panneau d’avertissement.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "Attention, haute tension. Ne touche pas.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "Les produits dangereux", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "le masque anti-poussière (il couvre ton nez et ta bouche)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "toxique (c’est du poison)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4837,7 +4837,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Ce produit est toxique ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "C’est sur la fiche de données de sécurité. Je vais regarder.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "Le feu", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "le triangle du feu (le feu a besoin de combustible, d’air et de chaleur ; enlève une des trois choses et le feu s’éteint)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "sentir (par exemple de la fumée)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "l’oxygène (dans l’air ; le feu en a besoin)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "éteindre (un feu)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "la couverture anti-feu", // nieuw, nalezen // nagelezen AI 28 nov

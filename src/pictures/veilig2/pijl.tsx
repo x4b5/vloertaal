@@ -2,10 +2,10 @@ import type { JSX } from 'react';
 import { PAL, Shine } from '../kit';
 
 export default {
-  // "het reddingsbord": the safe condition sign — a green rectangle as in ISO 7010 (E001, emergency exit):
-  // a white running figure going into a white door frame on the right, and a white arrow pointing that way
-  // on the left. No text.
-  'w.reddingsbord': () => (
+  // "de pijl": the arrow on a green sign — a green rectangle as in ISO 7010 (E001, emergency exit): a
+  // white running figure going into a white door frame on the right, and a white arrow pointing that way
+  // on the left. No text. (Until 29 November 2026 this was the drawing of "het reddingsbord".)
+  'w.pijl': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The depth edge and the green plate */}
       <rect x="10" y="30" width="100" height="64" rx="5" fill={PAL.okShade} transform="translate(0 4)" />

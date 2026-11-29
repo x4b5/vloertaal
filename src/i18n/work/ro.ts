@@ -4814,17 +4814,17 @@ const t: CultureTranslation = {
     'c.vog.q': "Agenția cere un VOG. Îl ai deja?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Nu. Încă aștept e-mailul de la Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Indicatoare de siguranță", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "indicatorul de interzicere (un cerc roșu cu o linie peste el: nu ai voie să faci asta)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "indicatorul de obligativitate (un cerc albastru cu un desen alb: trebuie să faci asta)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "indicatorul de avertizare (un triunghi galben cu margine neagră: atenție, pericol)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "indicatorul de salvare (un dreptunghi verde: drumul spre ieșire sau primul ajutor)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "indicatorul pentru echipamentul de incendiu (un pătrat roșu: aici e un extinctor sau un furtun de incendiu)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "accesul interzis (un indicator rotund roșu pe o ușă sau un gard: nu ai voie să intri)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "dopurile de urechi (un indicator rotund albastru cu urechi spune: poartă-le aici)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "înaltă tensiune (un indicator galben cu un fulger negru: pericol, curent)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "săgeata (pe un indicator verde arată drumul spre ieșire)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "doar pentru personal (un anunț pe o ușă: intră doar oamenii care lucrează aici)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "pictograma (un desen simplu care spune ceva fără cuvinte)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Un indicator rotund roșu înseamnă: asta nu ai voie.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Un indicator albastru spune ce trebuie să faci.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Urmează indicatoarele verzi până la ieșirea de urgență.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "Urmează săgețile verzi până la ieșirea de urgență.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "Ce înseamnă indicatorul ăsta galben?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Atenție, pericol. E un indicator de avertizare.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "Atenție, înaltă tensiune. Nu atinge.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "Substanțe periculoase", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "masca de praf (îți acoperă nasul și gura)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "toxic, otrăvitor", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4838,7 +4838,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Produsul ăsta e toxic?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "Asta scrie în fișa cu date de securitate. Mă uit acum.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "Focul", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "triunghiul focului (focul are nevoie de combustibil, aer și căldură; dacă iei unul, focul se stinge)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "a mirosi (de exemplu fum)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "oxigenul (e în aer; focul are nevoie de el)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "a stinge (un foc)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "pătura antiincendiu", // nieuw, nalezen // nagelezen AI 28 nov

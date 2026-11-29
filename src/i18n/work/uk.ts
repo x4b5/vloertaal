@@ -4814,17 +4814,17 @@ const t: CultureTranslation = {
     'c.vog.q': "Агентство просить VOG. У тебе він уже є?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Ні. Я ще чекаю на лист від Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Знаки безпеки", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "заборонний знак (червоне коло з рискою: цього робити не можна)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "наказовий знак (синє коло з білим малюнком: це треба робити)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "попереджувальний знак (жовтий трикутник із чорним краєм: обережно, небезпека)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "евакуаційний знак (зелений прямокутник: шлях виходу або перша допомога)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "знак пожежної безпеки (червоний квадрат: тут є вогнегасник або пожежний рукав)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "вхід заборонено (червоний круглий знак на дверях або паркані: заходити не можна)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "беруші (синій круглий знак з вухами каже: тут їх треба носити)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "висока напруга (жовтий знак з чорною блискавкою: небезпека, струм)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "стрілка (на зеленому знаку вона показує шлях назовні)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "тільки для персоналу (напис на дверях: заходять лише ті, хто тут працює)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "піктограма (простий малюнок, який щось каже без слів)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Червоний круглий знак означає: це заборонено.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Синій знак каже, що ти маєш робити.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Іди за зеленими знаками до аварійного виходу.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "Іди за зеленими стрілками до аварійного виходу.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "Що означає цей жовтий знак?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Обережно, небезпека. Це попереджувальний знак.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "Обережно, висока напруга. Не чіпай.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "Небезпечні речовини", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "пилозахисна маска (закриває ніс і рот)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "отруйний, токсичний", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4838,7 +4838,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Цей засіб отруйний?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "Це написано в паспорті безпеки. Я подивлюся.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "Пожежа", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "трикутник горіння (вогню потрібні пальне, повітря й тепло; прибери одне, і вогонь згасне)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "відчувати запах, нюхати (наприклад, дим)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "кисень (є в повітрі; вогню він потрібен)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "гасити (вогонь)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "протипожежне покривало", // nieuw, nalezen // nagelezen AI 28 nov

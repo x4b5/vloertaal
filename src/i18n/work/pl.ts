@@ -4815,17 +4815,17 @@ const t: CultureTranslation = {
     'c.vog.q': "Agencja prosi o VOG. Masz już?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Nie. Jeszcze czekam na e-mail od Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Znaki bezpieczeństwa", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "znak zakazu (czerwone koło z przekreśleniem: tego nie wolno robić)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "znak nakazu (niebieskie koło z białym obrazkiem: to musisz robić)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "znak ostrzegawczy (żółty trójkąt z czarną krawędzią: uwaga, niebezpieczeństwo)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "znak ewakuacyjny (zielony prostokąt: droga wyjścia albo pierwsza pomoc)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "znak ochrony przeciwpożarowej (czerwony kwadrat: tu jest gaśnica albo wąż pożarniczy)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "zakaz wstępu (okrągły czerwony znak na drzwiach albo ogrodzeniu: nie wolno wejść)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "zatyczki do uszu (okrągły niebieski znak z uszami mówi: noś je tutaj)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "wysokie napięcie (żółty znak z czarną błyskawicą: niebezpieczeństwo, prąd)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "strzałka (na zielonym znaku pokazuje drogę wyjścia)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "tylko dla personelu (napis na drzwiach: wchodzą tylko osoby, które tu pracują)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "piktogram (prosty obrazek, który mówi coś bez słów)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Czerwony okrągły znak oznacza: tego nie wolno.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Niebieski znak mówi, co musisz robić.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Idź za zielonymi znakami do wyjścia ewakuacyjnego.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "Idź za zielonymi strzałkami do wyjścia ewakuacyjnego.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "Co oznacza ten żółty znak?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Uwaga, niebezpieczeństwo. To znak ostrzegawczy.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "Uwaga, wysokie napięcie. Nie dotykaj.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "Substancje niebezpieczne", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "maska przeciwpyłowa (zakrywa nos i usta)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "toksyczny, trujący", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4839,7 +4839,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Czy ten środek jest toksyczny?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "To jest w karcie charakterystyki. Sprawdzę to.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "Pożar", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "trójkąt spalania (ogień potrzebuje paliwa, powietrza i ciepła; zabierz jedno, a ogień zgaśnie)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "czuć zapach, wąchać (na przykład dym)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "tlen (jest w powietrzu; ogień go potrzebuje)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "gasić (ogień)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "koc gaśniczy", // nieuw, nalezen // nagelezen AI 28 nov

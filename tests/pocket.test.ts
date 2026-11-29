@@ -2309,7 +2309,7 @@ describe('pocket card phrases', () => {
       'In de zorg vragen ze bijna altijd een VOG.',
       'Een rood rond bord betekent: dat mag niet.',
       'Een blauw bord zegt wat je moet doen.',
-      'Volg de groene borden naar de nooduitgang.',
+      'Volg de groene pijlen naar de nooduitgang.',
       'Kijk eerst naar het gevarensymbool op het etiket.',
       'Giet het nooit in een drinkfles.',
       'Hier moet je een stofmasker dragen.',

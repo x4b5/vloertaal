@@ -4814,17 +4814,17 @@ const t: CultureTranslation = {
     'c.vog.q': { m: "ኤጀንሲ ስራሕ VOG ይሓትት ኣሎ። ድሮ ኣሎካ ድዩ?", f: "ኤጀንሲ ስራሕ VOG ይሓትት ኣሎ። ድሮ ኣሎኪ ድዩ?", x: "ኤጀንሲ ስራሕ VOG ይሓትት ኣሎ። ድሮ ኣሎኩም ድዩ?" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "ኣይፋል። ገና ካብ Justis ኢመይል እጽበ ኣለኹ።", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "ምልክታት ድሕንነት", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': { m: "ሰሌዳ ክልከላ (መስመር ዘለዎ ቀይሕ ክቢ፡ ነዚ ክትገብሮ ኣይፍቀደልካን)", f: "ሰሌዳ ክልከላ (መስመር ዘለዎ ቀይሕ ክቢ፡ ነዚ ክትገብርዮ ኣይፍቀደልክን)", x: "ሰሌዳ ክልከላ (መስመር ዘለዎ ቀይሕ ክቢ፡ ነዚ ክትገብርዎ ኣይፍቀደልኩምን)" }, // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': { m: "ሰሌዳ ግዴታ (ጻዕዳ ስእሊ ዘለዎ ሰማያዊ ክቢ፡ ነዚ ክትገብሮ ኣለካ)", f: "ሰሌዳ ግዴታ (ጻዕዳ ስእሊ ዘለዎ ሰማያዊ ክቢ፡ ነዚ ክትገብርዮ ኣለኪ)", x: "ሰሌዳ ግዴታ (ጻዕዳ ስእሊ ዘለዎ ሰማያዊ ክቢ፡ ነዚ ክትገብርዎ ኣለኩም)" }, // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "ሰሌዳ መጠንቀቕታ (ጸሊም ደረት ዘለዎ ብጫ ሰለስተ ኩርናዕ፡ ጥንቃቐ፡ ሓደጋ)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "ሰሌዳ ምድሓን (ቀጠልያ ነዊሕ ርብዒ ኩርናዕ፡ መገዲ ናብ ደገ፡ ወይ ቀዳማይ ረድኤት)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "ሰሌዳ መሳርሒ ሓዊ (ቀይሕ ማዕረ ርብዒ ኩርናዕ፡ ኣብዚ መጥፍኢ ሓዊ ወይ ቱቦ ማይ መጥፍኢ ሓዊ ኣሎ)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "ምእታው ክልኩል እዩ (ቀይሕ ክቢ ሰሌዳ ኣብ ማዕጾ ወይ ሓጹር፡ ምእታው ኣይፍቀድን)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "መዕጸዊ እዝኒ (ሰማያዊ ክቢ ሰሌዳ ምስ ኣእዛን፡ ኣብዚ ግድን እዩ ይብል)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "ልዑል ሓይሊ ኤሌክትሪክ (ብጫ ሰሌዳ ምስ ጸሊም በርቂ፡ ሓደጋ፡ ኤሌክትሪክ)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "ፍላጻ (ኣብ ቀጠልያ ሰሌዳ መገዲ ናብ ደገ የርኢ)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "ንሰራሕተኛታት ጥራይ (ጽሑፍ ኣብ ማዕጾ፡ ኣብዚ ዝሰርሑ ሰባት ጥራይ ይኣትዉ)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "ፒክቶግራም (ብዘይ ቃላት ገለ ዝነግር ቀሊል ስእሊ)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "ቀይሕ ክቢ ሰሌዳ ማለት፡ እዚ ኣይፍቀድን እዩ።", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': { m: "ሰማያዊ ሰሌዳ እንታይ ክትገብር ከም ዘለካ ይነግር።", f: "ሰማያዊ ሰሌዳ እንታይ ክትገብሪ ከም ዘለኪ ይነግር።", x: "ሰማያዊ ሰሌዳ እንታይ ክትገብሩ ከም ዘለኩም ይነግር።" }, // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': { m: "ነቶም ቀጠልያ ሰሌዳታት ስዒብካ ናብ መውጽኢ ህጹጽ ግዜ ኪድ።", f: "ነቶም ቀጠልያ ሰሌዳታት ስዒብኪ ናብ መውጽኢ ህጹጽ ግዜ ኪዲ።", x: "ነቶም ቀጠልያ ሰሌዳታት ስዒብኩም ናብ መውጽኢ ህጹጽ ግዜ ኪዱ።" }, // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': { m: "ነቶም ቀጠልያ ፍላጻታት ስዒብካ ናብ መውጽኢ ህጹጽ ግዜ ኪድ።", f: "ነቶም ቀጠልያ ፍላጻታት ስዒብኪ ናብ መውጽኢ ህጹጽ ግዜ ኪዲ።", x: "ነቶም ቀጠልያ ፍላጻታት ስዒብኩም ናብ መውጽኢ ህጹጽ ግዜ ኪዱ።" }, // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "እዚ ብጫ ሰሌዳ እንታይ ማለት እዩ?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "ጥንቃቐ፡ ሓደጋ። ሰሌዳ መጠንቀቕታ እዩ።", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "ጥንቃቐ፡ ልዑል ሓይሊ ኤሌክትሪክ። ምትንካፍ ክልኩል እዩ።", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "ሓደገኛ ኬሚካላት", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': { m: "ማስክ ሓመድ (ኣፍንጫኻን ኣፍካን ይሽፍን)", f: "ማስክ ሓመድ (ኣፍንጫኺን ኣፍኪን ይሽፍን)", x: "ማስክ ሓመድ (ኣፍንጫኹምን ኣፍኩምን ይሽፍን)" }, // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "መርዛም", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4838,7 +4838,7 @@ const t: CultureTranslation = {
     'c.substances.q': "እዚ ፍርያት መርዛም ድዩ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "ኣብ ወረቐት ድሕንነት ተጻሒፉ ኣሎ። ክርእዮ እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "ሓዊ", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "ሰለስተ ኩርናዕ ሓዊ (ሓዊ ነዳዲ፡ ኣየርን ሙቐትን የድልዮ፡ ሓደ ምስ ዝእለ ሓዊ ይጠፍእ)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "ምሽታት (ንኣብነት ትኪ)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "ኦክስጅን (ኣብ ኣየር ኣሎ፡ ሓዊ የድልዮ)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "ምጥፋእ (ሓዊ)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "ኮቦርታ መጥፍኢ ሓዊ", // nieuw, nalezen // nagelezen AI 28 nov

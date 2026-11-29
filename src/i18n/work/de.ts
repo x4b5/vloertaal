@@ -4813,17 +4813,17 @@ const t: CultureTranslation = {
     'c.vog.q': "Die Zeitarbeitsfirma fragt nach einem VOG. Hast du schon eins?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Nein. Ich warte noch auf die E-Mail von Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Sicherheitsschilder", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "das Verbotsschild (ein roter Kreis mit einem Strich: Das darfst du nicht tun)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "das Gebotsschild (ein blauer Kreis mit einem weißen Bild: Das musst du tun)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "das Warnschild (ein gelbes Dreieck mit einem schwarzen Rand: Vorsicht, Gefahr)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "das Rettungszeichen (ein grünes Rechteck: der Weg nach draußen, oder Erste Hilfe)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "das Brandschutzzeichen (ein rotes Quadrat: Hier ist ein Feuerlöscher oder ein Löschschlauch)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "Zutritt verboten (ein rotes rundes Schild an einer Tür oder einem Zaun: Du darfst nicht hinein)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "die Ohrstöpsel (ein blaues rundes Schild mit Ohren sagt: Trag sie hier)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "Hochspannung (ein gelbes Schild mit einem schwarzen Blitz: Gefahr, Strom)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "der Pfeil (auf einem grünen Schild zeigt er den Weg nach draußen)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "nur für Personal (ein Schild an einer Tür: Nur Leute, die hier arbeiten, dürfen hinein)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "das Piktogramm (ein einfaches Bild, das etwas ohne Worte sagt)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Ein rotes rundes Schild bedeutet: Das ist verboten.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Ein blaues Schild sagt, was du tun musst.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Folge den grünen Schildern zum Notausgang.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "Folge den grünen Pfeilen zum Notausgang.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "Was bedeutet dieses gelbe Schild?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Vorsicht, Gefahr. Es ist ein Warnschild.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "Vorsicht, Hochspannung. Nicht anfassen.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "Gefährliche Stoffe", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "die Staubmaske (sie bedeckt deine Nase und deinen Mund)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "giftig", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4837,7 +4837,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Ist dieses Mittel giftig?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "Das steht auf dem Sicherheitsdatenblatt. Ich schaue nach.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "Feuer", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "das Branddreieck (Feuer braucht Brennstoff, Luft und Hitze; nimm eins weg, und das Feuer geht aus)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "riechen (zum Beispiel Rauch)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "der Sauerstoff (in der Luft; Feuer braucht ihn)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "löschen (ein Feuer)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "die Löschdecke", // nieuw, nalezen // nagelezen AI 28 nov
