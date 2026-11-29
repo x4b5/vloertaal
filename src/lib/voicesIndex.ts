@@ -63,16 +63,20 @@ const mostCommon = <T>(values: T[]): T => {
 };
 
 /** One voice's clips from the short form, in the order that picks the same clip per text. */
-function voiceSaid(p: PackedVoices, v: PackedVoice): Record<string, string> {
+function voiceSaid(p: PackedVoices, v: PackedVoice, ids: string[] = Object.keys(p.said)): Record<string, string> {
   if (v.full) return v.full;
-  const ids = Object.keys(p.said);
   const fromRuns = (r: number[]) => r.flatMap((first, i) => (i % 2 ? [] : ids.slice(first, first + r[i + 1])));
   const without = new Set(v.withoutRuns ? fromRuns(v.withoutRuns) : (v.without ?? []));
   const only = v.onlyRuns ? new Set(fromRuns(v.onlyRuns)) : v.only ? new Set(v.only) : null;
   const last = new Set(v.last ?? []);
   const said: Record<string, string> = {};
-  const text = (id: string) => v.differs?.[id] ?? p.said[id];
-  for (const id of Object.keys(p.said)) if ((only ? only.has(id) : !without.has(id)) && !last.has(id)) said[id] = text(id);
+  const differs = v.differs;
+  const text = differs ? (id: string) => differs[id] ?? p.said[id] : (id: string) => p.said[id];
+  // (A plain loop: this runs for every voice while the app starts, some 19 000 clips in all.)
+  for (let i = 0; i < ids.length; i++) {
+    const id = ids[i];
+    if ((only ? only.has(id) : !without.has(id)) && !last.has(id)) said[id] = text(id);
+  }
   for (const id of v.last ?? []) said[id] = text(id);
   return said;
 }
@@ -146,11 +150,13 @@ export function packVoices(index: ElevenIndex): PackedVoices {
 /** The index the app works with, from the short form (or the long one as it is: development). */
 export function unpackVoices(data: PackedVoices | ElevenIndex): ElevenIndex {
   if (!('packed' in data)) return data;
+  const ids = Object.keys(data.said);
   return {
     voices: data.voices.map((v) => {
       const { without: _w, only: _o, withoutRuns: _wr, onlyRuns: _or, differs: _d, ownTakes, last: _l, full: _f, ...fields } = v;
-      const said = voiceSaid(data, v);
-      const takes = Object.fromEntries(Object.keys(said).map((id) => [id, ownTakes?.[id] ?? data.takes[id] ?? data.take]));
+      const said = voiceSaid(data, v, ids);
+      const takes: Record<string, number> = {};
+      for (const id in said) takes[id] = ownTakes?.[id] ?? data.takes[id] ?? data.take;
       return { ...fields, said, takes };
     }),
   };
