@@ -4815,17 +4815,17 @@ const t: CultureTranslation = {
     'c.vog.q': "الوكالة تطلب شهادة VOG. هل هي عندك؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "لا. ما زلت أنتظر الإيميل من Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "لافتات السلامة", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "لافتة المنع (دائرة حمراء عليها خط: لا يجوز فعل هذا)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "لافتة الإلزام (دائرة زرقاء فيها صورة بيضاء: يجب فعل هذا)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "لافتة التحذير (مثلث أصفر بحافة سوداء: انتباه، خطر)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "لافتة الإنقاذ (مستطيل أخضر: طريق الخروج، أو الإسعافات الأولية)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "لافتة معدات الحريق (مربع أحمر: هنا طفاية حريق أو خرطوم حريق)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "الدخول ممنوع (لافتة حمراء مستديرة على باب أو سياج: لا يجوز الدخول)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "سدادات الأذن (لافتة زرقاء مستديرة عليها أذنان تقول: يجب وضعها هنا)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "جهد كهربائي عالٍ (لافتة صفراء عليها برق أسود: خطر، كهرباء)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "السهم (على لافتة خضراء يدلّ على طريق الخروج)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "للموظفين فقط (لافتة على باب: يدخل فقط من يعمل هنا)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "الرمز المصوّر (صورة بسيطة تقول شيئاً بدون كلمات)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "اللافتة الحمراء المستديرة تعني: هذا غير مسموح.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': { m: "اللافتة الزرقاء تقول ما يجب أن تفعله.", f: "اللافتة الزرقاء تقول ما يجب أن تفعليه.", x: "اللافتة الزرقاء تقول ما يجب فعله." }, // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': { m: "اتبع اللافتات الخضراء إلى مخرج الطوارئ.", f: "اتبعي اللافتات الخضراء إلى مخرج الطوارئ.", x: "اللافتات الخضراء تقود إلى مخرج الطوارئ." }, // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': { m: "اتبع الأسهم الخضراء إلى مخرج الطوارئ.", f: "اتبعي الأسهم الخضراء إلى مخرج الطوارئ.", x: "الأسهم الخضراء تقود إلى مخرج الطوارئ." }, // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "ماذا تعني هذه اللافتة الصفراء؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "انتباه، خطر. إنها لافتة تحذير.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "انتباه، جهد عالٍ. ممنوع اللمس.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "المواد الخطرة", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "كمّامة الغبار (تغطي الأنف والفم)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "سامّ", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4839,7 +4839,7 @@ const t: CultureTranslation = {
     'c.substances.q': "هل هذه المادة سامّة؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "هذا مكتوب في صحيفة بيانات السلامة. سأبحث عنه.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "الحريق", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "مثلث الحريق (النار تحتاج إلى وقود وهواء وحرارة؛ إزالة واحد منها تطفئ النار)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "يشمّ (مثلاً رائحة دخان)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "الأكسجين (في الهواء؛ النار تحتاج إليه)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "يطفئ (حريقاً)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "بطانية الحريق", // nieuw, nalezen // nagelezen AI 28 nov

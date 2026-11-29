@@ -4814,17 +4814,17 @@ const t: CultureTranslation = {
     'c.vog.q': "Агенцията иска VOG. Имаш ли вече?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Не. Още чакам имейла от Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Знаци за безопасност", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "забранителният знак (червен кръг с черта през него: това не бива да го правиш)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "задължителният знак (син кръг с бяла картинка: това трябва да го правиш)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "предупредителният знак (жълт триъгълник с черен ръб: внимание, опасност)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "евакуационният знак (зелен правоъгълник: пътят навън или първа помощ)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "знакът за пожарна безопасност (червен квадрат: тук има пожарогасител или пожарен маркуч)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "влизането забранено (кръгъл червен знак на врата или ограда: не можеш да влизаш)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "тапите за уши (син кръгъл знак с уши казва: носи ги тук)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "високо напрежение (жълт знак с черна мълния: опасност, ток)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "стрелката (на зелен знак показва пътя навън)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "само за персонала (табела на врата: влизат само хората, които работят тук)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "пиктограмата (проста картинка, която казва нещо без думи)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Червен кръгъл знак означава: това е забранено.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Синият знак казва какво трябва да правиш.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Следвай зелените знаци до аварийния изход.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "Следвай зелените стрелки до аварийния изход.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "Какво означава този жълт знак?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Внимание, опасност. Това е предупредителен знак.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "Внимание, високо напрежение. Не пипай.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "Опасни вещества", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "противопрашната маска (покрива носа и устата)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "отровен, токсичен", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4838,7 +4838,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Този препарат отровен ли е?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "Това пише в информационния лист за безопасност. Ще проверя.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "Пожар", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "триъгълникът на горенето (огънят има нужда от гориво, въздух и топлина; махнеш ли едното, огънят угасва)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "мириша, подушвам (например дим)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "кислородът (във въздуха; огънят има нужда от него)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "гася (пожар)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "противопожарното одеяло", // nieuw, nalezen // nagelezen AI 28 nov

@@ -4813,17 +4813,17 @@ const t: CultureTranslation = {
     'c.vog.q': "A agência pede um VOG. Já tens?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Não. Ainda estou à espera do e-mail da Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Os sinais de segurança", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "o sinal de proibição (um círculo vermelho com uma barra por cima: não podes fazer isto)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "o sinal de obrigação (um círculo azul com um desenho branco: tens de fazer isto)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "o sinal de aviso (um triângulo amarelo com uma borda preta: cuidado, perigo)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "o sinal de salvamento (um retângulo verde: o caminho para a saída, ou os primeiros socorros)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "o sinal de equipamento de incêndio (um quadrado vermelho: aqui há um extintor ou uma mangueira de incêndio)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "entrada proibida (um sinal redondo vermelho numa porta ou numa vedação: não podes entrar)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "os tampões para os ouvidos (um sinal redondo azul com orelhas diz: usa-os aqui)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "alta tensão (um sinal amarelo com um raio preto: perigo, eletricidade)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "a seta (num sinal verde mostra o caminho para a saída)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "reservado ao pessoal (um aviso numa porta: só entram as pessoas que trabalham aqui)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "o pictograma (um desenho simples que diz uma coisa sem palavras)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Um sinal redondo vermelho quer dizer: isso não é permitido.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Um sinal azul diz o que tens de fazer.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Segue os sinais verdes até à saída de emergência.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "Segue as setas verdes até à saída de emergência.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "O que quer dizer este sinal amarelo?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Cuidado, perigo. É um sinal de aviso.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "Cuidado, alta tensão. Não toques.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "As substâncias perigosas", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "a máscara contra o pó (tapa-te o nariz e a boca)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "tóxico, venenoso", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4837,7 +4837,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Este produto é tóxico?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "Isso está na ficha de dados de segurança. Vou ver.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "O fogo", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "o triângulo do fogo (o fogo precisa de combustível, ar e calor; tira um e o fogo apaga-se)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "cheirar (por exemplo, fumo)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "o oxigénio (está no ar; o fogo precisa dele)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "apagar (um fogo)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "a manta ignífuga", // nieuw, nalezen // nagelezen AI 28 nov

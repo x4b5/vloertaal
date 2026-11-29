@@ -4814,17 +4814,17 @@ const t: CultureTranslation = {
     'c.vog.q': "Ajans bir VOG istiyor. Onu aldın mı?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Hayır. Hâlâ Justis’ten gelecek e-postayı bekliyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Güvenlik işaretleri", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "yasak işareti (üzerinde çizgi olan kırmızı bir daire: bunu yapamazsın)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "zorunluluk işareti (beyaz resimli mavi bir daire: bunu yapmak zorundasın)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "uyarı işareti (siyah kenarlı sarı bir üçgen: dikkat, tehlike)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "kurtarma işareti (yeşil bir dikdörtgen: çıkış yolu ya da ilk yardım)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "yangın ekipmanı işareti (kırmızı bir kare: burada bir yangın söndürücü ya da yangın hortumu var)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "girmek yasak (bir kapı ya da çit üzerinde kırmızı yuvarlak bir işaret: içeri giremezsin)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "kulak tıkaçları (kulaklı mavi yuvarlak bir işaret der ki: burada tak)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "yüksek gerilim (siyah şimşekli sarı bir işaret: tehlike, elektrik)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "ok (yeşil bir işarette dışarı çıkış yolunu gösterir)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "sadece personel (kapıda bir yazı: yalnızca burada çalışanlar girebilir)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "piktogram (kelimeler olmadan bir şey söyleyen basit bir resim)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Kırmızı yuvarlak bir işaret şu demektir: buna izin yok.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Mavi bir işaret ne yapman gerektiğini söyler.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Acil çıkışa kadar yeşil işaretleri takip et.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "Acil çıkışa kadar yeşil okları takip et.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "Bu sarı işaret ne demek?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Dikkat, tehlike. Bu bir uyarı işareti.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "Dikkat, yüksek gerilim. Dokunma.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "Tehlikeli maddeler", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "toz maskesi (burnunu ve ağzını kapatır)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "zehirli", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4838,7 +4838,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Bu ürün zehirli mi?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "Bu, güvenlik bilgi formunda yazıyor. Ona bakacağım.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "Yangın", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "yangın üçgeni (yangının yakıta, havaya ve ısıya ihtiyacı vardır; birini ortadan kaldırırsan yangın söner)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "koklamak, kokusunu almak (örneğin duman)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "oksijen (havada bulunur; yangının ona ihtiyacı vardır)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "söndürmek (bir yangını)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "yangın battaniyesi", // nieuw, nalezen // nagelezen AI 28 nov

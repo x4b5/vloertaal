@@ -287,7 +287,7 @@ const reasons: Record<string, string> = {
   'c.workphotos.a': 'Asked for a photo for the internet: a polite no.',
   'c.device.a': 'Asked about a new app: ask the IT department first.',
   // "Veiligheid op het werk" and the VOG lesson of "Werken via een uitzendbureau" (23 November 2026).
-  'c.safetysigns.a': 'Asked what a sign means: watch out, and which sign it is.',
+  'c.safetysigns.a': 'Asked what a sign means: watch out, the danger, and what not to do.',
   'c.substances.a': 'Asked if it is toxic: you do not guess, you look it up.',
   'c.firefight.a': 'Told there is a fire: it is small, so you get the extinguisher.',
   'c.permitwork.a': 'Asked who stays outside: you, and your task.',

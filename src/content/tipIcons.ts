@@ -145,7 +145,7 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '💾': 'w.usbstick',
   // "Veiligheid op het werk" and the VOG lesson (23 November 2026): each new tip shows a word of its
   // own lesson (placeholder drawings for now); c.permitwork keeps the clipboard of 📋.
-  '🪧': 'w.waarschuwingsbord',
+  '🪧': 'w.hoogspanning',
   '😷': 'w.stofmasker',
   '🧣': 'w.blusdeken',
   '📁': 'w.vog',

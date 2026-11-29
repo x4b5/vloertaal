@@ -4813,17 +4813,17 @@ const t: CultureTranslation = {
     'c.vog.q': "Xafiiska shaqo-qoristu wuxuu weydiinayaa VOG. Weli ma haysataa?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Maya. Weli waxaan sugayaa iimaylka Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Calaamadaha badbaadada", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodsbord': "calaamadda mamnuucidda (goobaabin cas oo xariiq ka gudubto: tan lama samayn karo)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.gebodsbord': "calaamadda waajibka (goobaabin buluug ah oo sawir cad leh: tan waa inaad samaysaa)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.waarschuwingsbord': "calaamadda digniinta (saddex-xagal jaalle ah oo gees madow leh: taxaddar, khatar)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.reddingsbord': "calaamadda badbaadinta (laydi cagaar ah: jidka bannaanka loo baxo, ama gargaarka degdegga ah)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.brandbord': "calaamadda qalabka dabka (afargees cas: halkan waxaa yaal qalabka dab-demiska ama tuubada dabka)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.verbodentoegang': "gelitaanka waa mamnuuc (calaamad wareegsan oo casaan ah oo saaran albaab ama xayndaab: ma geli kartid)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.oordoppen': "xirayaasha dhegaha (calaamad wareegsan oo buluug ah oo dhego leh ayaa leh: halkan ku xiro)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.hoogspanning': "koronto sare (calaamad jaale ah oo leh hillaac madow: khatar, koronto)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.pijl': "fallaarta (calaamad cagaaran oo ay ku taal waxay tusaysaa jidka bannaanka loo baxo)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.alleenpersoneel': "shaqaalaha oo keliya (qoraal albaab ku yaal: kaliya dadka halkan ka shaqeeya ayaa geli kara)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "sawir-calaamadeedka (sawir fudud oo wax sheega erayo la'aan)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Calaamad cas oo wareegsan waxay ka dhigan tahay: tan lama oggola.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Calaamad buluug ah waxay sheegtaa waxa ay tahay inaad samayso.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Raac calaamadaha cagaaran ilaa albaabka gurmadka.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.3': "Raac fallaarayaasha cagaaran ilaa albaabka gurmadka.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "Calaamaddan jaallaha ah maxay ka dhigan tahay?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Taxaddar, khatar. Waa calaamad digniin.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a': "Taxaddar, koronto sare. Ha taaban.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'l.substances': "Walxaha khatarta ah", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "maaskarada boodhka (waxay daboolaa sankaaga iyo afkaaga)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "sun ah", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4837,7 +4837,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Alaabtani ma sun baa?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "Taas waxay ku qoran tahay warqadda badbaadada. Waan eegayaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "Dab", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.branddriehoek': "saddex-xagalka dabka (dabku wuxuu u baahan yahay shidaal, hawo iyo kulayl; mid ka qaad, dabkuna wuu demayaa)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.ruiken': "urin (tusaale ahaan qiiq)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.zuurstof': "ogsijiinta (waxay ku jirtaa hawada; dabku wuu u baahan yahay)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "demin (dab)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "bustaha dab-demiska", // nieuw, nalezen // nagelezen AI 28 nov

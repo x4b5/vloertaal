@@ -3447,25 +3447,32 @@ const uitzendUnit = unit('uitzend', 'Temp agency work', 'Werken via een uitzendb
 // dangerous work (w.werkvergunningveilig): its English says it is not your papers. The signs are the
 // same all over the EU, so the unit is A in Belgium (src/content/taalBe/inventory.ts). The drawings
 // (placeholders for now): src/pictures/groupVeilig2.tsx.
+// 29 November 2026 (feedback of a coach of MaastrichtMaakt, 26 November): l.safetysigns no longer
+// teaches the names of the kinds of sign (verbodsbord, gebodsbord, waarschuwingsbord, reddingsbord,
+// brandbord), which nobody says on the work floor, but words a learner sees on the signs and hears:
+// verboden toegang, de oordoppen, hoogspanning, de pijl, alleen voor personeel. The words of the
+// green signs (de nooduitgang, de EHBO, de AED, de verzamelplaats, de oogdouche) are already words of
+// other lessons. In l.firefight "ruiken" ("Ik ruik brand.") replaced "de branddriehoek", a VCA-exam
+// word; the tip still explains the fire triangle.
 
 const safeworkUnit = unit('safework', 'Safety at work', 'Veiligheid op het werk', '⚠️', '#b7791f', [
   lesson(
     'safetysigns',
     'Safety signs',
     [
-      ['verbodsbord', 'het verbodsbord', 'the prohibition sign (a red circle with a line through it: you may not do this)', '🚫'],
-      ['gebodsbord', 'het gebodsbord', 'the mandatory sign (a blue circle with a white picture: you must do this)', '🔵'],
-      ['waarschuwingsbord', 'het waarschuwingsbord', 'the warning sign (a yellow triangle with a black edge: watch out, danger)', '⚠️'],
-      ['reddingsbord', 'het reddingsbord', 'the safe condition sign (a green rectangle: the way out, or first aid)', '🟩'],
-      ['brandbord', 'het brandbord', 'the fire equipment sign (a red square: here is a fire extinguisher or a fire hose)', '🟥'],
+      ['verbodentoegang', 'verboden toegang', 'no entry (a red round sign on a door or a fence: you may not go in)', '⛔'],
+      ['oordoppen', 'de oordoppen', 'the earplugs (a blue round sign with ears says: wear them here)', '🔇'],
+      ['hoogspanning', 'hoogspanning', 'high voltage (a yellow sign with a black lightning bolt: danger, electricity)', '⚡'],
+      ['pijl', 'de pijl', 'the arrow (on a green sign it shows the way out)', '➡️'],
+      ['alleenpersoneel', 'alleen voor personeel', 'staff only (a sign on a door: only people who work here may go in)', '🚪', false],
       ['pictogram', 'het pictogram', 'the pictogram (a simple picture that says something without words)', '🖼️', false],
     ],
     [
       ['Een rood rond bord betekent: dat mag niet.', 'A red round sign means: that is not allowed.'],
       ['Een blauw bord zegt wat je moet doen.', 'A blue sign says what you must do.'],
-      ['Volg de groene borden naar de nooduitgang.', 'Follow the green signs to the emergency exit.'],
+      ['Volg de groene pijlen naar de nooduitgang.', 'Follow the green arrows to the emergency exit.'],
     ],
-    [['Wat betekent dit gele bord?', 'What does this yellow sign mean?'], ['Pas op, gevaar. Het is een waarschuwingsbord.', 'Watch out, danger. It is a warning sign.']],
+    [['Wat betekent dit gele bord?', 'What does this yellow sign mean?'], ['Pas op, hoogspanning. Niet aankomen.', 'Watch out, high voltage. Do not touch.']],
   ),
   lesson(
     'substances',
@@ -3489,7 +3496,7 @@ const safeworkUnit = unit('safework', 'Safety at work', 'Veiligheid op het werk'
     'firefight',
     'Fire',
     [
-      ['branddriehoek', 'de branddriehoek', 'the fire triangle (fire needs fuel, air and heat; take one away and the fire goes out)', '🔺'],
+      ['ruiken', 'ruiken', 'to smell (for example smoke)', '👃'],
       ['zuurstof', 'de zuurstof', 'the oxygen (in the air; fire needs it)', '🫧', false],
       ['blussen', 'blussen', 'to put out (a fire)', '💦'],
       ['blusdeken', 'de blusdeken', 'the fire blanket', '🧣'],

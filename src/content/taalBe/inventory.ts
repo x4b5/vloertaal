@@ -537,7 +537,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   // 10 years); the tips name no Dutch place or law, and the closing line is swapped by itself.
   // Flemish words to check.
   'u.safework': { kind: 'A', lessons: {
-    'l.safetysigns': L('A', 'A', 'nakijken: het reddingsbord ("het reddingsbord" of "het nooduitgangsbord"), het brandbord; de tip over VCA geldt ook in België (BeSaCC-VCA)'),
+    'l.safetysigns': L('A', 'A', 'nakijken: verboden toegang, alleen voor personeel, de oordoppen, hoogspanning, de pijl (29 nov 2026: de namen van de soorten borden eruit); de tip over VCA geldt ook in België (BeSaCC-VCA)'),
     'l.substances': L('A', 'A', 'nakijken: het veiligheidsblad ("de veiligheidsinformatiefiche", VIB), de drinkfles ("de drinkbus"), de dop'),
     'l.firefight': L('A', 'A', 'nakijken: de blusdeken, de brandslang ("de brandhaspel"), de prullenbak ("de vuilbak")'),
     'l.permitwork': L('A', 'A', 'nakijken: de werkvergunning (in België ook de vergunning om als buitenlander te werken: de Engelse uitleg zegt "permit to work"), de mangatwacht, de signaalgever'),
