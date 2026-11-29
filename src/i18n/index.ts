@@ -6,7 +6,7 @@ import type { CultureTranslation } from './culture/types';
 import type { SectorId } from '../content/sectors';
 import { workSectorFiles } from './workSectors';
 import type { Gender, HelpLanguage, HelpLanguageSource, LangCode, LangText, PluralCategory, PluralForms, UiCode, UiKey, UiText } from './types';
-import { forGender, GENDERED_LANGS, isPlural, PLURAL_CATEGORIES, uiEn } from './types';
+import { allForms, forGender, GENDERED_LANGS, isPlural, PLURAL_CATEGORIES, uiEn } from './types';
 
 export { languageMeta, langMeta, langTag, languageMark, metaLanguage, LANG_CODES, NL_META, NL_MORE, type LangMeta } from './meta';
 
@@ -213,6 +213,11 @@ export function loadedPackUrls(): string[] {
 /** The loaded help languages' sources, in picker order (checks and tests; see src/i18n/all.ts). */
 export function loadedSources(): HelpLanguageSource[] {
   return languageMeta.flatMap((m) => sources.get(m.code) ?? []);
+}
+
+/** Every form of a gloss as written (m, f and x where it is by gender), for a loaded help language. */
+export function glossForms(code: UiCode, id: string): string[] {
+  return allForms(sources.get(code)?.gloss[id]);
 }
 
 const resolveAll = (texts: Record<string, LangText | undefined>, gender?: Gender): Record<string, string> =>

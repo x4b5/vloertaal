@@ -4,7 +4,7 @@ import { taalBeActive } from '../content/taalBe';
 import { isTaalBeId } from '../content/taalBe/ids';
 import { dateLocale } from '../content/updateDate';
 import { ABUSE_LINE, ADVICE_LINE } from '../content/adviceLine';
-import { gloss, ui, type Bilingual } from '../i18n';
+import { gloss, glossForms, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 
 /**
@@ -25,12 +25,28 @@ const swaps: [nl: string, be: string, glossNl: string[], glossBe: string][] = [
   [ABUSE_LINE, BE_ABUSE_LINE, ['be.closing.abuse.nl'], 'be.closing.abuse'],
 ];
 
-/** A text with its Dutch closing line swapped for the Belgian one (the same text when it has none). */
+/**
+ * The help-language closing line that `help` ends with: one of these gloss ids, in any gender form
+ * (the learner's own first). A gendered help language (ar, ti) writes the closing line by gender
+ * ({ m, f, x }), and a tip that has no form of its own for the learner shows another one (no x
+ * form: the masculine), so the line is found in whichever form the text has.
+ */
+function closingIn(help: string | undefined, ids: string[], lang?: HelpLanguage): string | undefined {
+  if (!help || !lang) return undefined;
+  const forms = [...ids.map((id) => lang.gloss[id]), ...ids.flatMap((id) => glossForms(lang.code, id))];
+  return forms.find((x): x is string => Boolean(x && help.endsWith(x)));
+}
+
+/**
+ * A text with its Dutch closing line swapped for the Belgian one (the same text when it has none).
+ * The Belgian line is in the learner's gender (lang is resolved for it), whatever form the Dutch
+ * line had: "Zeg ik liever niet" gets the neutral x form.
+ */
 export function beClosing(en: string, help: string | undefined, lang?: HelpLanguage): { en: string; help?: string } {
   for (const [nl, be, glossNl, glossBe] of swaps) {
     if (!en.endsWith(nl)) continue;
     const beHelp = lang?.gloss[glossBe];
-    const from = glossNl.map((id) => lang?.gloss[id]).find((x): x is string => Boolean(x && help?.endsWith(x)));
+    const from = closingIn(help, glossNl, lang);
     return { en: en.slice(0, en.length - nl.length) + be, help: help && from && beHelp ? help.slice(0, help.length - from.length) + beHelp : help };
   }
   return { en, help };
@@ -60,7 +76,7 @@ const CLOSINGS: [en: string, glossIds: string[]][] = [
 export function splitClosing(text: Bilingual, lang?: HelpLanguage): { body: Bilingual; closing?: Bilingual } {
   for (const [en, ids] of CLOSINGS) {
     if (!text.en.endsWith(en)) continue;
-    const helpEnd = ids.map((id) => lang?.gloss[id]).find((x): x is string => Boolean(x && text.help?.endsWith(x)));
+    const helpEnd = closingIn(text.help, ids, lang);
     if (text.help !== undefined && !helpEnd) return { body: text };
     const body: Bilingual = { ...text, en: text.en.slice(0, text.en.length - en.length).trimEnd() };
     if (text.help !== undefined && helpEnd) body.help = text.help.slice(0, text.help.length - helpEnd.length).trimEnd();
