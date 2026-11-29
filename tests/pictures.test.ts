@@ -8,14 +8,24 @@ import { createRng } from '../src/lib/random';
 import { hasPicture, lookKey, looksAlike, samePicture } from '../src/lib/wordPicture';
 
 const SEEDS = [1, 2, 3, 7, 42, 99, 2026, 31337];
+/**
+ * Every lesson built 32 ways, once for the three checks that walk them (buildLesson gives the same
+ * lesson for the same options, and the checks only read it): built anew for each check, this file
+ * took some 50 s of the suite.
+ */
+let built: { exercises: Exercise[]; label: string }[] | undefined;
 const runs = (fn: (exercises: Exercise[], label: string) => void) => {
-  for (const lesson of allLessons) {
-    for (const review of [false, true]) {
-      for (const quiet of [false, true]) {
-        for (const seed of SEEDS) fn(buildLesson(lesson, { review, seed, quiet }), `${lesson.id} review=${review} quiet=${quiet} seed=${seed}`);
+  if (!built) {
+    built = [];
+    for (const lesson of allLessons) {
+      for (const review of [false, true]) {
+        for (const quiet of [false, true]) {
+          for (const seed of SEEDS) built.push({ exercises: buildLesson(lesson, { review, seed, quiet }), label: `${lesson.id} review=${review} quiet=${quiet} seed=${seed}` });
+        }
       }
     }
   }
+  for (const { exercises, label } of built) fn(exercises, label);
 };
 
 // Each check builds every lesson 32 times: room for a busy machine.

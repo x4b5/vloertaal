@@ -58,6 +58,8 @@ const fakeCaches = {
 };
 const fetched: string[] = [];
 let fetchFails = false;
+/** vi.waitFor's own 1 s is short on a busy machine (the whole suite at once): the same wait, more time. */
+const WAIT = { timeout: 10_000 };
 const fakeFetch = vi.fn(async (url: string) => {
   if (fetchFails) throw new TypeError('Failed to fetch');
   fetched.push(url);
@@ -194,7 +196,7 @@ describe('fetching a lesson\'s sound ahead', () => {
     cached.add(`${BASE}audio-el/thijmen/w.hallo.mp3?v=old`);
     const checked = vi.fn();
     const stop = clipsLib.prepareLessonSound([{ text: 'hallo' }, { text: 'ja' }], checked, 0);
-    await vi.waitFor(() => expect(checked).toHaveBeenCalled());
+    await vi.waitFor(() => expect(checked).toHaveBeenCalled(), WAIT);
     await new Promise((r) => setTimeout(r, 20));
     stop();
     expect(fetched).toEqual([]);
@@ -206,7 +208,7 @@ describe('fetching a lesson\'s sound ahead', () => {
   it('online it fetches the lesson\'s clips after a moment, and says so again', async () => {
     const checked = vi.fn();
     clipsLib.prepareLessonSound([{ text: 'ja' }, { text: 'nee' }], checked, 0);
-    await vi.waitFor(() => expect(checked).toHaveBeenCalledTimes(2));
+    await vi.waitFor(() => expect(checked).toHaveBeenCalledTimes(2), WAIT);
     expect(fetched.map((u) => u.split('?')[0].replace(BASE, './'))).toEqual(['./audio-el/thijmen/w.ja.mp3', './audio-el/thijmen/w.nee.mp3']);
   });
 });

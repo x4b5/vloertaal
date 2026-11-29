@@ -101,11 +101,24 @@ function oldSayNumbers(text: string): string {
   return out.replace(OLD_DIGITS, 'één één twee').replace(/ {2,}/g, ' ');
 }
 
+/*
+ * The sentence rules of src/lib/dutch.ts (sentences) as one regex with lookbehind, written apart
+ * from it: since 29 November 2026 with the abbreviations, the German date ("1. Mai"), the scripts
+ * without capitals and the ¿ ¡ after a quote (tests/sentences.test.ts has examples of each).
+ */
+const OLD_WORD_START = "(?:^|[^\\p{L}\\-‐'’])";
+const OLD_ABBREVIATIONS = 'np|bv|vb|vs|ca|bijv|örn|напр|т\\.е|e\\.g|i\\.e|z\\.B|d\\.h|bzw|ggf|evtl|inkl|vgl|Nr|nr|tzn|tj|m\\.in|ul|godz|bkz|ex|ej|Dr|Mr|Mrs|Ms|Sr|Sra|Srta|Dra|Hr|Prof|approx|incl|т\\. ?нар|ул|вул|бул|\\p{L}\\. ?\\p{L}';
+const OLD_NUMBER_ABBREVIATIONS = 'no|No|ok|tel|Tel|art|Art|núm|pág|blz|str|p|pp';
+const OLD_MONTHS = 'Januar|Jänner|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember';
+/** Not after an abbreviation's dot, nor a German day's before its month. */
+const OLD_NOT_ABBREVIATED = `(?!(?<=${OLD_WORD_START}(?:${OLD_ABBREVIATIONS})\\.)|(?<=${OLD_WORD_START}\\p{L}\\.)(?=\\s+\\p{L}\\.)|(?<=${OLD_WORD_START}(?:${OLD_NUMBER_ABBREVIATIONS})\\.)(?=\\s+\\p{N})|(?<=(?:^|[^\\p{L}\\p{N}])\\d{1,2}\\.)(?=\\s+(?:${OLD_MONTHS})(?!\\p{L})))`;
 const OLD_SENTENCE_SPLIT = new RegExp([
   '(?<=[؟።፧፨])\\s+',
-  '(?<=[.!?…])(?<!(?:^|[^\\p{L}])(?:np|bv|vb|vs|ca|bijv|örn|напр|т\\.е|e\\.g|i\\.e|z\\.B|d\\.h)\\.)\\s+(?=\\P{Ll})',
+  // After a word in a script without capitals: before any next word.
+  `(?<=(?![ºª])\\p{Lo}[^\\p{Lu}\\p{Ll}\\p{Lt}\\p{Lo}]{0,10}[.!?…])${OLD_NOT_ABBREVIATED}\\s+`,
+  `(?<=[.!?…])${OLD_NOT_ABBREVIATED}\\s+(?=\\P{Ll})`,
   '(?<=[.؟።]\\))\\s+(?=\\P{Ll})',
-  '(?<=[.!?…]["”’»“])\\s+(?=\\p{Lu})',
+  '(?<=[.!?…]\\s?["”’»“])\\s+(?=[\\p{Lu}¿¡])',
 ].join('|'), 'gu');
 function oldQuoteDepths(text: string): number[] | null {
   const open: string[] = [];
@@ -169,9 +182,18 @@ describe('the voice says numbers as before, without lookbehind (src/lib/sayNumbe
   });
 });
 
-describe('a text is cut into the same sentences as before, without lookbehind (src/lib/dutch.ts)', () => {
+/** Edge cases of the sentence rules of 29 November 2026 (and their neighbours that must still end a sentence). */
+const SENTENCE_EDGE_TEXTS = [
+  'Am 1. Mai frei. Am 1. Juni nicht.', 'Vom 6. März bis zum 6. Mai.', 'Ruf 112. Was dann?', 'Seite 2. Viele', '13. Monatsgehalt', 'Im Jahr 2026. Mai kommt.',
+  'z. B. Lebensmittel. d. h. Gut. u. a. Brot.', 'z.B. Brot, bzw. Milch. Nr. 5 kommt. No. 3 ok. 5 euro. It is ok. Then.', 'np. Ali. tzn. Jan. tel. 112. art. 7.',
+  'BSN-ul. Ce faci? cao-ul. Multe. O bancă nu cere PIN-ul. Închiderea', 'Mr. Jansen. Dr. Smit. Sr. García. Sra. López.', 'T. е. так. т. нар. «так». ул. Витоша.',
+  'العمل الآن. cao مهم. VCA. تدفع', 'بـ112. cao هنا', 'ኣብ ስራሕ። cao ኣሎ. ok ሓደ? እወ', 'کار می‌کنی. iDIN هم', '«Hola.» ¿Qué haces? ¡Bien! «Adiós.» Luego.',
+  'Dis « Bonjour. » Puis pars.', 'Il dit « Stop ! » et part.', 'Il dit « Stop ! » Puis il part.', '«Dit kan beter.» ትብል። እንታይ?', 'Plan B. Then.', 'n.º 5. Sigue. 1.º lugar. Bien.',
+];
+
+describe('a text is cut into the same sentences as by the rules written with lookbehind (src/lib/dutch.ts)', () => {
   it('on the edge cases', () => {
-    for (const t of EDGE_TEXTS) expect(sentences(t), t).toEqual(oldSentences(t));
+    for (const t of [...EDGE_TEXTS, ...SENTENCE_EDGE_TEXTS]) expect(sentences(t), t).toEqual(oldSentences(t));
   });
   it(`on every text of the course and the help languages (${CORPUS.length})`, () => {
     const differ = CORPUS.filter((t) => JSON.stringify(sentences(t)) !== JSON.stringify(oldSentences(t)));

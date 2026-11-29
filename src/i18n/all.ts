@@ -33,9 +33,11 @@ import type { HelpLanguage, HelpLanguageSource } from './types';
  * Every help language loaded at once, with its region texts, for tests and checks (never imported
  * by the app, which loads one pack on demand: src/i18n/index.ts ensureLanguage).
  */
-for (const pack of [ar, ti, fa, prs, so, uk, tr, pl, ro, bg, es, pt, fr, de]) registerPack(pack);
-// With the region texts (in the app their own files, loaded only for a learner of a region).
+// With the region texts (in the app their own files, loaded only for a learner of a region). Those
+// first: each pack is then merged once, with them (registerPack), not twice (every test file that
+// imports this file pays for it).
 for (const pack of [arRegio, tiRegio, faRegio, prsRegio, soRegio, ukRegio, trRegio, plRegio, roRegio, bgRegio, esRegio, ptRegio, frRegio, deRegio]) registerRegionTexts(pack);
+for (const pack of [ar, ti, fa, prs, so, uk, tr, pl, ro, bg, es, pt, fr, de]) registerPack(pack);
 
 export * from './index';
 
