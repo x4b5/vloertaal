@@ -265,7 +265,6 @@ const PENDING_RECORDING = new Set<string>([
   'Nee, liever niet. Ik wil niet online.',
   'Vraag het eerst aan de ICT-afdeling.',
   // "Veiligheid op het werk" and the VOG lesson (23 November 2026).
-  'Pas op, hoogspanning. Niet aankomen.',
   'Dat staat op het veiligheidsblad. Ik zoek het op.',
   'Het is klein. Ik pak de brandblusser.',
   'Ik. Ik ben de mangatwacht.',
