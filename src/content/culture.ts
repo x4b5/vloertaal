@@ -15,6 +15,9 @@ export { tipGender } from './tipTypes';
 // The culture units, for the files that read units and tips together (tests, the review script).
 // The app itself takes them from ./cultureUnits, so the tips stay out of its first screen.
 export { communicateUnit, feedbackUnit, teamworkUnit } from './cultureUnits';
+// Why the right reply of a chat fits (shown after a wrong pick in a lesson): with the tips, out of
+// the start file like them (src/lib/tips.ts chatWhy; 7 kB gz of English, needed only in a lesson).
+export { chatWhy } from './chatWhy';
 
 /** The "Smart tools" unit sits right after "Asking for help" (l.understand), so its tips do too. */
 const isToolsTip = (t: CultureTip) => [doUnit, toolsUnit].some((u) => u.lessons.some((l) => l.id === t.lessonId));

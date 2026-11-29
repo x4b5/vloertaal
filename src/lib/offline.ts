@@ -14,7 +14,7 @@ import { clipSrc, clipUrl, recordedIndexReady, voicesIndexUrl } from './audio';
 import { castVoices, type VoiceRef } from './voices';
 import { persistStorage } from './install';
 import { dataSaverOn } from './dataSaver';
-import { ensureLanguage, ensureRegionTexts, isLanguageLoaded, isRegionTextsLoaded, LANG_CODES, loadedPackUrls } from '../i18n';
+import { ensureRegionTexts, ensureWorkSectors, isRegionTextsLoaded, isWorkSectorsLoaded, LANG_CODES, loadedPackUrls } from '../i18n';
 import { anyRegionLoaded, loadedRegionUrls } from '../content/regio';
 import { loadedPicturesUrl } from '../pictures';
 
@@ -466,14 +466,15 @@ let everyLanguage: Promise<void> | null = null;
 /** The files kept for switching without internet: the nine help languages, plus the Dutch work-rules track while it is offered. */
 const keptCodes = (): readonly UiCode[] => (rulesTrackOn() ? [...LANG_CODES, 'nl'] : LANG_CODES);
 
-/** A help language's files are here: its pack, and its region texts while a region's file is (a learner of a region). */
-const languageHere = (c: UiCode): boolean => isLanguageLoaded(c) && (!anyRegionLoaded() || isRegionTextsLoaded(c));
+/** A help language's files are here: its pack with every sector file of its work translations (src/i18n/workSectors.ts),
+ *  and its region texts while a region's file is (a learner of a region). */
+const languageHere = (c: UiCode): boolean => isWorkSectorsLoaded(c, 'all') && (!anyRegionLoaded() || isRegionTextsLoaded(c));
 
 export function loadEveryLanguage(): Promise<void> {
   const codes = keptCodes();
   if (codes.every(languageHere)) return Promise.resolve();
   const region = anyRegionLoaded();
-  everyLanguage ??= Promise.all(codes.flatMap((c) => [ensureLanguage(c).catch(() => {}), region ? ensureRegionTexts(c).catch(() => {}) : null])).then(() => { everyLanguage = null; });
+  everyLanguage ??= Promise.all(codes.flatMap((c) => [ensureWorkSectors(c, 'all').catch(() => {}), region ? ensureRegionTexts(c).catch(() => {}) : null])).then(() => { everyLanguage = null; });
   return everyLanguage;
 }
 

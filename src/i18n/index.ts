@@ -3,16 +3,20 @@ import { beTaalUnitIds } from '../content/taalBe';
 import { langMeta, languageMeta, langTag } from './meta';
 import type { LanguagePack, RegionTextPack } from './packs/types';
 import type { CultureTranslation } from './culture/types';
+import type { SectorId } from '../content/sectors';
+import { workSectorFiles } from './workSectors';
 import type { Gender, HelpLanguage, HelpLanguageSource, LangCode, LangText, PluralCategory, PluralForms, UiCode, UiKey, UiText } from './types';
 import { forGender, GENDERED_LANGS, isPlural, PLURAL_CATEGORIES, uiEn } from './types';
 
 export { languageMeta, langMeta, langTag, languageMark, metaLanguage, LANG_CODES, NL_META, NL_MORE, type LangMeta } from './meta';
 
 /**
- * The help languages are loaded on demand: each is its own file (src/i18n/packs), about 50 kB
- * zipped, so the first screen does not wait for all nine. ensureLanguage(code) loads one (the app
- * waits for it at start and when the language changes, showing the splash); getHelpLanguage then
- * returns it straight away. The language list and the guess page need only src/i18n/meta.ts.
+ * The help languages are loaded on demand: each is its own file (src/i18n/packs), so the first
+ * screen does not wait for all of them. ensureLanguage(code) loads one (the app waits for it at
+ * start and when the language changes, showing the splash); getHelpLanguage then returns it
+ * straight away. The language list and the guess page need only src/i18n/meta.ts. In the build a
+ * language's file holds the core of its work translations; each sector's own texts are a small
+ * file of their own (ensureWorkSectors below, scripts/workSectors.ts).
  */
 const loaders: Record<UiCode, () => Promise<{ default: LanguagePack }>> = {
   ar: () => import('./packs/ar'),
@@ -63,16 +67,21 @@ const pending = new Map<UiCode, Promise<void>>();
 const regionTexts = new Map<UiCode, RegionTextPack>();
 const regionPending = new Map<UiCode, Promise<void>>();
 const NO_TEXTS: CultureTranslation = { ui: {}, gloss: {} };
+/** The sector files of the work translations loaded so far, per help language (see ensureWorkSectors). */
+const sectorTexts = new Map<UiCode, Map<SectorId, CultureTranslation>>();
+const sectorUrls = new Map<string, string>();
+const sectorPending = new Map<string, Promise<void>>();
 
-/** Workplace-culture, work-and-rights, About, learning and (once loaded) region texts live in their own files; merge them in. */
-function merge(p: LanguagePack, r: CultureTranslation = NO_TEXTS): HelpLanguageSource {
+/** Workplace-culture, work-and-rights, About, learning and (once loaded) region texts live in their own files; merge them in.
+ *  So do the work translations of the sectors loaded so far (`w`, see ensureWorkSectors). */
+function merge(p: LanguagePack, r: CultureTranslation = NO_TEXTS, w: CultureTranslation[] = []): HelpLanguageSource {
   const l = p.base;
   const mix = l.ui.mixLesson ?? uiEn.mixLesson;
   return {
     ...l,
     ui: { ...l.ui, ...p.culture.ui, ...p.work.ui, ...p.about.ui, ...p.learn.ui, ...p.sayings.ui, ...p.sounds.ui, ...p.kunJeNu.ui, ...p.be.ui, ...p.notices.ui, ...r.ui },
     gloss: {
-      ...l.gloss, ...p.culture.gloss, ...p.work.gloss, ...p.about.gloss, ...p.learn.gloss, ...p.sayings.gloss, ...p.sounds.gloss, ...p.kunJeNu.gloss, ...p.be.gloss, ...p.notices.gloss, ...r.gloss,
+      ...l.gloss, ...p.culture.gloss, ...p.work.gloss, ...Object.assign({}, ...w.map((t) => t.gloss)), ...p.about.gloss, ...p.learn.gloss, ...p.sayings.gloss, ...p.sounds.gloss, ...p.kunJeNu.gloss, ...p.be.gloss, ...p.notices.gloss, ...r.gloss,
       // Every unit's "Mixed review" lesson shares one title.
       ...Object.fromEntries([...Object.keys(relatedUnits), ...beTaalUnitIds].map((id) => [mixLessonId(id), isPlural(mix) ? mix.other : mix])),
     },
@@ -96,7 +105,7 @@ export function registerRegionTexts(pack: RegionTextPack): void {
 function rebuild(code: UiCode): void {
   const pack = packs.get(code);
   if (!pack) return;
-  sources.set(code, merge(pack, regionTexts.get(code)?.texts));
+  sources.set(code, merge(pack, regionTexts.get(code)?.texts, [...(sectorTexts.get(code)?.values() ?? [])]));
   for (const key of [...cache.keys()]) if (key.startsWith(`${code}:`)) cache.delete(key);
 }
 
@@ -116,6 +125,63 @@ export function ensureLanguage(code: UiCode | null | undefined): Promise<void> {
     pending.set(code, p);
   }
   return p;
+}
+
+/**
+ * A help language's work translations of the sectors' own units are files of their own in the build
+ * (scripts/workSectors.ts): its main file names them once loaded (src/i18n/workSectors.ts). `need`:
+ * some sectors, or 'all'. In development and the tests there are none: everything is in the main file.
+ */
+export type WorkSectorNeed = readonly SectorId[] | 'all';
+
+/** The sector files of `need` that this help language has (none before its main file is here). */
+function sectorFilesOf(code: UiCode, need: WorkSectorNeed): SectorId[] {
+  const files = workSectorFiles[code] ?? {};
+  const own = Object.keys(files) as SectorId[];
+  return need === 'all' ? own : need.filter((s) => own.includes(s));
+}
+
+/** Puts a sector file of a help language's work translations in place (merged into its pack). */
+export function registerWorkSector(code: UiCode, sector: SectorId, texts: CultureTranslation, url?: string): void {
+  let map = sectorTexts.get(code);
+  if (!map) sectorTexts.set(code, (map = new Map()));
+  map.set(sector, texts);
+  if (url) sectorUrls.set(`${code}:${sector}`, url);
+  rebuild(code);
+}
+
+/**
+ * Are the help language's work translations of `need` here: its main file, and the sector files
+ * of those sectors? (True for English only, and for a language without sector files.)
+ */
+export function isWorkSectorsLoaded(code: UiCode | null | undefined, need: WorkSectorNeed): boolean {
+  if (!code || !loaders[code]) return true;
+  if (!sources.has(code)) return false;
+  const here = sectorTexts.get(code);
+  return sectorFilesOf(code, need).every((s) => here?.has(s));
+}
+
+/**
+ * Loads the help language's main file (ensureLanguage) and then its sector files of `need` (each
+ * once; again after a failure). The main file names them, so they are asked for once it is here:
+ * at start a small file right after the big one (src/main.tsx), from the phone once the service
+ * worker keeps them.
+ */
+export function ensureWorkSectors(code: UiCode | null | undefined, need: WorkSectorNeed): Promise<void> {
+  if (!code || !loaders[code]) return Promise.resolve();
+  return ensureLanguage(code).then(() => {
+    const here = sectorTexts.get(code);
+    const files = workSectorFiles[code] ?? {};
+    return Promise.all(sectorFilesOf(code, need).filter((s) => !here?.has(s)).map((s) => {
+      const key = `${code}:${s}`;
+      let p = sectorPending.get(key);
+      if (!p) {
+        p = files[s]!().then((m) => registerWorkSector(code, s, m.default, m.url)).finally(() => sectorPending.delete(key));
+        sectorPending.set(key, p);
+      }
+      return p;
+    })).then(() => {});
+  });
 }
 
 /** Are a help language's region texts here (or does it have none: English only, the Dutch track)? */
@@ -139,9 +205,9 @@ export function ensureRegionTexts(code: UiCode | null | undefined): Promise<void
 }
 
 /** The files of the packs loaded on this visit: saved with the app for offline use (src/lib/offline.ts).
- *  The region texts loaded on this visit too (each is a file of its own). */
+ *  The region texts and the sector files of the work translations loaded on this visit too (each is a file of its own). */
 export function loadedPackUrls(): string[] {
-  return [...packUrls.values(), ...[...regionTexts.values()].map((r) => r.url)].filter((u) => /^https?:/.test(u));
+  return [...packUrls.values(), ...sectorUrls.values(), ...[...regionTexts.values()].map((r) => r.url)].filter((u) => /^https?:/.test(u));
 }
 
 /** The loaded help languages' sources, in picker order (checks and tests; see src/i18n/all.ts). */

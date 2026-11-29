@@ -164,15 +164,20 @@ export function warmScreens(): Promise<void> {
   return Promise.all(PARTS.map((p) => p.load().catch(() => {}))).then(() => {});
 }
 
-/** After the start, when the phone is idle: every screen's file, so each opens at once. Returns a cancel. */
-export function warmScreensLater(delay = 3000): () => void {
+/** `fn` after `delay` ms, once the phone is idle (at most 5 s later). Returns a cancel. */
+export function whenIdle(fn: () => void, delay = 3000): () => void {
   let idle: number | undefined;
   const timer = window.setTimeout(() => {
-    if (typeof window.requestIdleCallback === 'function') idle = window.requestIdleCallback(() => { void warmScreens(); }, { timeout: 5000 });
-    else void warmScreens();
+    if (typeof window.requestIdleCallback === 'function') idle = window.requestIdleCallback(fn, { timeout: 5000 });
+    else fn();
   }, delay);
   return () => {
     window.clearTimeout(timer);
     if (idle !== undefined) window.cancelIdleCallback?.(idle);
   };
+}
+
+/** After the start, when the phone is idle: every screen's file, so each opens at once. Returns a cancel. */
+export function warmScreensLater(delay = 3000): () => void {
+  return whenIdle(() => { void warmScreens(); }, delay);
 }

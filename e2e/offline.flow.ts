@@ -48,3 +48,19 @@ test('the current topic is on the phone by default: offline its lesson still has
   for (let i = 0; i < 6; i++) await lessonStep(page);
   await expect(page.locator('.sound-note-net')).toHaveCount(0);
 });
+
+test('offline after a first visit, a lesson of another sector opens too, in the help language', async ({ page, context }) => {
+  // A Productie learner; the greenhouse lesson (Tuinbouw) needs that sector's file of the help
+  // language's work translations (scripts/workSectors.ts), which comes after the first screen.
+  await openAsLearner(page, { sector: 'production' });
+  await expect(page.locator('.home3 button.bay-card')).toBeVisible();
+  // Every sector file of Turkish (one per sector of src/content/sectors.ts) loaded in the background.
+  await expect.poll(() => page.evaluate(() => new Set(performance.getEntriesByType('resource').map((e) => e.name).filter((u) => /\/assets\/tr-[a-z]+-[\w-]{8}\.js$/.test(u))).size), { timeout: 30_000 }).toBeGreaterThanOrEqual(16);
+  await appKept(page);
+  await context.setOffline(true);
+  await page.goto('/?les=harvest');
+  await expect(page.locator('.player .lbar')).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('lang', /^tr/);
+  // No help text in English: the lesson's Turkish came from the phone.
+  await expect(page.locator('.player .bi > .bi-en[lang="en"]')).toHaveCount(0);
+});

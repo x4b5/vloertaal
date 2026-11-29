@@ -1,13 +1,14 @@
 /// <reference types="vitest/config" />
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { defineConfig, type Plugin, type Rolldown } from 'vite';
 import react from '@vitejs/plugin-react';
 // The lesson texts before any file of the course: the site pages read them (src/content/lessonTextsNode.ts).
 import './src/content/lessonTextsNode';
 import { beLangSplit } from './scripts/beLangSplit';
+import { workSectorSplit } from './scripts/workSectors';
 import { UPCOMING, UPDATES } from './src/content/updates';
 import { updatesPage } from './src/lib/updatesPage';
 import { INTRO_QUESTIONS } from './src/content/intro';
@@ -178,15 +179,28 @@ function langPagesPlugin(): Plugin {
  * it (`<link rel="vloertaal-voices" …>`, which the browser does not fetch by itself): the app reads
  * it from there (src/lib/audio.ts voicesIndexUrl) and the service worker keeps it with the app (every
  * href of the page). public/audio-el/voices.json stays as it is: the long form, for the scripts that
- * record the voices, the tests, and an app of before.
+ * record the voices, the tests, and the development server (voicesIndexUrl without the link).
+ *
+ * The long form is no longer copied into dist (29 November 2026): 1.1 MB (263 kB gz) that no build
+ * since 8 November asks for. Only an app of before then read it; such an app updates itself when it
+ * opens (public/sw.js: the new worker installs and takes over, src/lib/appUpdate.ts reloads into the
+ * new version at the first calm moment), and until then a line without its index is read by the
+ * phone's own voice, as a line not recorded yet. Nothing else on the site reads it (the scripts and
+ * tests read public/).
  */
 function voicesIndexFile(): Plugin {
   let publicDir = 'public';
+  let outDir = 'dist';
   return {
     name: 'vloertaal-voices-index',
     apply: 'build',
     configResolved(config) {
       publicDir = config.publicDir;
+      outDir = resolve(config.root, config.build.outDir);
+    },
+    // After the public folder is copied (as swBuild): the long form out of dist again.
+    closeBundle() {
+      rmSync(resolve(outDir, 'audio-el/voices.json'), { force: true });
     },
     buildStart() {
       const file = resolve(publicDir, 'audio-el/voices.json');
@@ -326,7 +340,7 @@ export default defineConfig({
   // 14.4 s), and the build on statichost.eu runs `npm test` first on a slower one: a test over its
   // time stops the build, and the site stays at the old version (from #398 on, the site did not update).
   test: { exclude: ['.claude/**', 'node_modules/**', 'dist/**'], testTimeout: 60000, setupFiles: ['tests/setup.tips.ts'] },
-  plugins: [react(), beLangSplit(), nonBlockingCss(), lazyScreenLinks(), voicesIndexFile(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile()],
+  plugins: [react(), beLangSplit(), workSectorSplit(), nonBlockingCss(), lazyScreenLinks(), voicesIndexFile(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile()],
   build: {
     // Old, cheap phones (Android 7–10 with an old Chrome or Samsung Internet, iPhones on iOS 13–15):
     // Vite's own default is 'baseline-widely-available' (Chrome 111, iOS 16.4), whose ?. ?? ??= and

@@ -67,3 +67,11 @@ export function tipForLesson(lessonId: string): CultureTip | undefined {
 export function taalTips(): CultureTip[] {
   return register?.taalTips() ?? [];
 }
+
+/**
+ * Why the right reply of a chat fits (src/content/chatWhy.ts), shown after a wrong pick: it comes
+ * with the tips, which every lesson waits for (29 November 2026, out of the start file).
+ */
+export function chatWhy(replyId: string): { id: string; en: string } | undefined {
+  return register?.chatWhy(replyId);
+}
