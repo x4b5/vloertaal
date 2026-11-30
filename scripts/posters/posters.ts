@@ -29,6 +29,9 @@ export interface Poster {
   kind: 'general' | 'sector' | 'topic';
   /** The PDF's name: the Dutch set's name, with the language (… - Bouw (AR)). */
   file: string;
+  /** For the coach, in Dutch, top right: which poster this is ("Sector Bouw") and its language. */
+  label: string;
+  language: string;
   /** The QR code's file name in out/qr, and the link it holds. */
   qr: string;
   target: string;
@@ -51,6 +54,9 @@ const SECTOR_FILL = ['u.help', 'u.firstday', 'u.time', 'u.pay'];
 const SECTOR_TOPICS = 6;
 export const TOPICS = ['u.safety', 'u.teamwork', 'u.do', 'u.help', 'u.emergency'];
 const WORDS_PER_POSTER = 8;
+
+/** The language's Dutch name ("Arabisch"), from the platform, so nothing is translated here. */
+export const dutchName = (lang: LangCode): string => new Intl.DisplayNames('nl', { type: 'language' }).of(lang) ?? lang;
 
 /** The app opens in this language (?taal=), at this unit if one is given (?unit=). */
 export function qrTarget(lang: LangCode, unitSlug?: string): string {
@@ -94,9 +100,9 @@ const unitTopics = (ids: string[], t: PosterTexts) => ids.map((id) => ({ label: 
 function general(lang: LangCode, t: PosterTexts, tag: string): Poster {
   const topics = unitTopics(GENERAL_TOPICS, t);
   return {
-    lang, kind: 'general', file: `Vloertaal poster - Algemeen (${tag})`, qr: `algemeen-${lang}`, target: qrTarget(lang),
+    lang, kind: 'general', file: `Vloertaal poster - Algemeen (${tag})`, label: 'Algemeen', language: dutchName(lang), qr: `algemeen-${lang}`, target: qrTarget(lang),
     title: t.title, card: t.learn, topics, words: [],
-    shown: [t.title, t.sub, ...t.points, t.scan, t.learn, ...topics.map((x) => x.label)],
+    shown: ['Algemeen', t.title, t.sub, ...t.points, t.scan, t.learn, ...topics.map((x) => x.label)],
   };
 }
 
@@ -107,9 +113,9 @@ function sectorPosters(lang: LangCode, t: PosterTexts, tag: string): Poster[] {
     const topics = unitTopics([...new Set([...s.units, ...s.focus, ...SECTOR_FILL])].slice(0, SECTOR_TOPICS), t);
     const title = t.ui(s.key);
     return {
-      lang, kind: 'sector', file: `Vloertaal poster - ${sp.name} (${tag})`, qr: `${s.id}-${lang}`, target: qrTarget(lang, s.units[0].slice(2)),
+      lang, kind: 'sector', file: `Vloertaal poster - ${sp.name} (${tag})`, label: `Sector ${sp.name}`, language: dutchName(lang), qr: `${s.id}-${lang}`, target: qrTarget(lang, s.units[0].slice(2)),
       kicker: t.kicker, title, hero: unitPicture(s.units[0]), card: t.learn, topics, words: [],
-      shown: [t.kicker, title, t.sub, ...t.points, t.scan, t.learn, ...topics.map((x) => x.label)],
+      shown: [`Sector ${sp.name}`, t.kicker, title, t.sub, ...t.points, t.scan, t.learn, ...topics.map((x) => x.label)],
     };
   });
 }
@@ -120,9 +126,9 @@ function topicPosters(lang: LangCode, t: PosterTexts, tag: string): Poster[] {
     const words = pickWords(id, t);
     const title = t.gloss(id);
     return {
-      lang, kind: 'topic', file: `Vloertaal poster - Onderwerp ${unitById(id).titleNl} (${tag})`, qr: `unit-${slug}-${lang}`, target: qrTarget(lang, slug),
+      lang, kind: 'topic', file: `Vloertaal poster - Onderwerp ${unitById(id).titleNl} (${tag})`, label: `Onderwerp ${unitById(id).titleNl}`, language: dutchName(lang), qr: `unit-${slug}-${lang}`, target: qrTarget(lang, slug),
       kicker: t.kicker, title, hero: unitPicture(id), card: t.newWords, topics: [], words,
-      shown: [t.kicker, title, t.sub, ...t.points, t.scan, t.newWords, ...words.map((w) => w.gloss)],
+      shown: [`Onderwerp ${unitById(id).titleNl}`, t.kicker, title, t.sub, ...t.points, t.scan, t.newWords, ...words.map((w) => w.gloss)],
     };
   });
 }

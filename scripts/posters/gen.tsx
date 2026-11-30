@@ -85,6 +85,7 @@ ${FONTS}
   <header class="brand">
     <img src="../../../../public/icon.svg" alt="">
     <div><div class="word">vloertaal<span>.</span></div><div class="tag" lang="nl">Nederlands voor op de werkvloer</div></div>
+    <div class="label" lang="nl"><b>${esc(p.label)}</b><span>${esc(p.language)}</span></div>
   </header>
   ${head(p, t.sub)}
   <section class="main">
