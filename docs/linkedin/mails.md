@@ -14,9 +14,9 @@ een week een bericht stuurt (mail 5).
 een mail aan hoi@vloertaal.nl met de plek al ingevuld: les, stap, het woord of de zin, hulptaal,
 telefoon en versie. De tester schrijft er alleen bij wat er mis is (en voegt een schermfoto toe).
 
-Het vlaggetje staat **standaard uit** (sinds 31 oktober 2026). De link **vloertaal.nl/?test** in
-de mails hieronder zet het aan. Het kan ook onderaan **Over** ("Knop Melden staat uit. Tik om aan
-te zetten"); met **vloertaal.nl/?test=0** gaat het weer uit. De schakelaar onder Over werkt ook in
+Het vlaggetje staat **standaard aan** (weer sinds 30 november 2026). De link **vloertaal.nl/?test**
+in de mails hieronder zet het aan voor wie het eerder uitzette. Uitzetten kan onderaan **Over**
+("Knop Melden staat aan in de lessen. Tik om uit te zetten") of met **vloertaal.nl/?test=0**. De schakelaar onder Over werkt ook in
 een app op het beginscherm van een iPhone (die heeft een eigen geheugen, los van Safari: daar
 helpt de link niet).
 

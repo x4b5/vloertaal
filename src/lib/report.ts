@@ -8,10 +8,12 @@ import { type Exercise, isRuleExercise } from './exercises';
  * hoi@vloertaal.nl with the place already filled in (lesson, step, the word or sentence, help
  * language, phone, deploy). The tester only writes what they saw (and adds a screenshot).
  *
- * Off by default (since 31 October 2026): for a learner it was a fourth button in every lesson, in
- * Dutch only, that jumps to the mail app. A tester or coach switches it on:
- *  - by opening vloertaal.nl/?test (or ?test=1; ?test=0 switches it off again);
- *  - or with the switch at the bottom of Over ("Tik om aan te zetten"), remembered on this phone. In
+ * On by default again (the owner, 30 November 2026): while coaches test the app, every report
+ * counts, and a tester should not have to find a switch first. From 31 October to 30 November it was
+ * off by default: for a learner it was a fourth button in every lesson, in Dutch only, that jumps to
+ * the mail app; turn the default back once learners use the app on their own. It goes off:
+ *  - by opening vloertaal.nl/?test=0 (?test or ?test=1 switches it on again);
+ *  - or with the switch at the bottom of Over ("Tik om uit te zetten"), remembered on this phone. In
  *    the app itself, because an app on an iPhone's home screen keeps its own storage, apart from
  *    Safari: a link opened in Safari does not reach it.
  * Questions and mistakes still reach us through Over › "Vraag of fout?" (the mail address).
@@ -27,12 +29,12 @@ export function readTesterParam(search: string): void {
   setTesterSwitch(v !== '0');
 }
 
-/** Is the flag on on this phone? Only when switched on ('1'); off by default and when storage is blocked. */
+/** Is the flag on on this phone? On unless switched off ('0'); on too when storage is blocked (the default). */
 export function testerSwitch(): boolean {
   try {
-    return localStorage.getItem(KEY) === '1';
+    return localStorage.getItem(KEY) !== '0';
   } catch {
-    return false;
+    return true;
   }
 }
 
@@ -47,7 +49,7 @@ export function setTesterSwitch(on: boolean): boolean {
 }
 
 /**
- * Does this phone show "Iets melden"? The switch decides (off by default), for every version: the
+ * Does this phone show "Iets melden"? The switch decides (on by default), for every version: the
  * sneak preview needs no code, so 'sample' says nothing about who is testing. `access` stays for
  * the callers.
  */

@@ -278,9 +278,9 @@ controle van de vertaling.
 
 ## Fouten in de vertaling melden
 
-De knop **Melden** staat standaard uit (sinds 31 oktober 2026, `src/lib/report.ts`): voor een
-leerling was het een extra knop in elke les. Een coach of tester kan hem aanzetten met
-`vloertaal.nl/?test` of onderaan **Over**. Voor de leerlingen in de pilot loopt het zo:
+De knop **Melden** staat standaard aan (weer sinds 30 november 2026, `src/lib/report.ts`): zolang
+begeleiders testen, telt elke melding. Wie hem niet wil, zet hem uit onderaan **Over** of met
+`vloertaal.nl/?test=0`. Voor de leerlingen in de pilot loopt het zo:
 
 1. **Leerling → coach.** De leerling laat het de coach zien of zegt het in het gesprek. Een foto
    van het scherm is het handigst.
