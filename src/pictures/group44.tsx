@@ -211,11 +211,11 @@ export default {
   ),
 
   // "heet": hot — a dark pot with red heat waves above it and a yellow warning triangle on it
-  // On the intro card the heat waves rise out of the pot, three rounds.
+  // On the intro card the heat waves rise out of the pot: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.heet': () => (
     <g>
       <Ground cx={60} cy={104} rx={44} ry={5} />
-      <Move kind="from" dy={22}>
+      <Move kind="rise" dy={14}>
         <path d="M38 48Q30 40 38 31Q46 22 38 13M60 48Q52 40 60 31Q68 22 60 13M82 48Q74 40 82 31Q90 22 82 13" fill="none" stroke={PAL.red} strokeWidth="6.4" strokeLinecap="round" />
       </Move>
       <rect x="10" y="68" width="18" height="8" rx="4" fill={PAL.slateDark} />

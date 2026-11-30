@@ -20,7 +20,7 @@ export default {
       <circle cx="86" cy="34" r="3" fill={PAL.red} />
       <Shine d="M28 30V40" width={2.6} opacity={0.9} />
       {/* The smoke rising */}
-      <Move kind="from" dy={22}>
+      <Move kind="rise" dy={14}>
         <g fill={PAL.line}>
           <circle cx="46" cy="94" r="11" />
           <circle cx="62" cy="96" r="10" />

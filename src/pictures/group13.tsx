@@ -219,7 +219,7 @@ export default {
   ),
 
   // "roken": to smoke — a lit cigarette (orange filter, glowing tip) with curling smoke
-  // On the intro card the smoke rises from the glowing tip (three rounds: smoke keeps rising).
+  // On the intro card the smoke rises from the glowing tip: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.roken': () => (
     <g>
       <g transform="rotate(-18 60 78)">
@@ -237,7 +237,7 @@ export default {
         <path d="M96 71H100Q104 71 104 75V84Q104 88 100 88H96Z" fill={PAL.red} />
         <path d="M98 74H101V85H98Z" fill={PAL.orangeLight} />
       </g>
-      <Move kind="sag" grow={0.3}>
+      <Move kind="rise" dy={12}>
         {/* Smoke */}
         <path d="M100 56Q90 46 100 36Q110 26 100 16" fill="none" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" opacity=".75" />
         <path d="M84 50Q78 42 84 34" fill="none" stroke={PAL.steel} strokeWidth="4.5" strokeLinecap="round" opacity=".55" />

@@ -382,12 +382,12 @@ const pictures: Record<string, () => JSX.Element> = {
   ),
 
   // "de damp": the fumes — green-grey vapour curls up from a bucket; Amina holds her nose shut
-  // On the intro card the fumes rise from the bucket (three rounds: fumes keep rising).
+  // On the intro card the fumes rise from the bucket: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.damp': () => (
     <g>
       <Ground cx={38} cy={106} rx={24} ry={4} />
       <Bucket x={38} y={104} s={1} />
-      <Move kind="sag" grow={0.3}>
+      <Move kind="rise" dy={12}>
         <g fill="none" stroke={PAL.lime} strokeWidth="6" strokeLinecap="round" opacity=".95">
           <path d="M28 52Q20 44 28 36T28 18" />
           <path d="M40 52Q48 42 40 32T42 12" />
@@ -512,7 +512,7 @@ const pictures: Record<string, () => JSX.Element> = {
   },
 
   // "de rookplek": the smoking area — an outdoor bench next to a standing ashtray with a smoking cigarette
-  // On the intro card the smoke rises from the cigarette (three rounds: smoke keeps rising).
+  // On the intro card the smoke rises from the cigarette: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.rookplek': () => (
     <g>
       <Ground cx={56} cy={105} rx={48} ry={4.5} />
@@ -530,7 +530,7 @@ const pictures: Record<string, () => JSX.Element> = {
       {/* Cigarette and smoke */}
       <rect x="76" y="44" width="20" height="5" rx="2.5" fill={PAL.white} transform="rotate(-14 86 46)" />
       <rect x="76" y="46" width="6" height="5" rx="2" fill={PAL.clay} transform="rotate(-14 86 46)" />
-      <Move kind="sag" grow={0.3}>
+      <Move kind="rise" dy={12}>
         <circle cx="96" cy="43" r="2.4" fill={PAL.red} />
         <path d="M98 38Q92 30 100 24T98 10" fill="none" stroke={PAL.mist} strokeWidth="4.5" strokeLinecap="round" />
       </Move>

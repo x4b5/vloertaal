@@ -53,11 +53,11 @@ export default {
   ),
 
   // "welkom terug": welcome back — Henk, the supervisor, waves with a big smile; next to him an
-  // arrow turns round and comes back. On the intro card his hand waves once.
+  // arrow turns round and comes back. On the intro card his hand waves to and fro (the owner, 30 November 2026).
   'w.welkomterug': () => (
     <g>
       <Bust who="henk" x={54} y={120} scale={0.7} expr="joy" squint />
-      <Move kind="turn" turn={-26} at={[100, 80]}>
+      <Move kind="wave" turn={-18} at={[100, 80]}>
         <Hand pose="open" x={100} y={80} rotate={14} scale={0.72} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       </Move>
       <Motion x={104} y={33} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />

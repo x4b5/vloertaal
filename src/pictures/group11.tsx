@@ -713,14 +713,14 @@ export default {
   },
 
   // "de rust": the rest (break) — Jada leans back with her eyes calmly closed and a hot cup of coffee.
-  // On the intro card: the steam rises from the coffee (three rounds: it keeps steaming). The steam is
+  // On the intro card: the steam rises from the coffee: it dissolves as it rises, then comes again (the owner, 30 November 2026). The steam is
   // drawn under the mug, so it comes up from behind it.
   'w.rust': () => (
     <g>
       <g transform="rotate(-7 50 122)">
         <Bust who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold />
       </g>
-      <Move kind="slow" dy={22}>
+      <Move kind="rise" dy={14}>
         <path d="M80 72Q76 66 80 60Q84 54 80 48M90 70Q86 64 90 58Q94 52 90 46" fill="none" stroke={PAL.mist} strokeWidth="3.4" strokeLinecap="round" />
       </Move>
       {/* Mug */}

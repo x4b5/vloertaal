@@ -4,7 +4,7 @@ import { Ground, Move, PAL, Shade, Shine } from '../kit';
 export default {
   // "piepen": to beep — the back of the bin lorry, close up: the dark hopper with a black beeper box under it
   // and its white reversing light; orange sound waves go out of the beeper to the right.
-  // On the intro card the sound waves come again and again (three rounds: it keeps beeping).
+  // On the intro card the sound waves go out in pulses, each fading as it goes (it keeps beeping; the owner, 30 November 2026).
   'w.piepen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={36} cy={104} rx={32} ry={4} />
@@ -25,7 +25,7 @@ export default {
       <circle cx="56" cy="78" r="5" fill={PAL.slate} />
       <path d="M53 78H59M56 75V81" stroke={PAL.ink} strokeWidth="1.4" />
       {/* The sound waves */}
-      <Move kind="show">
+      <Move kind="pulse" dx={-10}>
         <path d="M74 68Q80 78 74 88" fill="none" stroke={PAL.orange} strokeWidth="5" />
         <path d="M84 60Q94 78 84 96" fill="none" stroke={PAL.orange} strokeWidth="5" />
         <path d="M94 52Q108 78 94 104" fill="none" stroke={PAL.orange} strokeWidth="5" />

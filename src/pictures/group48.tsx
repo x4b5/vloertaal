@@ -203,13 +203,13 @@ export default {
   ),
 
   // "de rook": the smoke — grey clouds that rise from a glowing lump and grow bigger on the way up.
-  // Moves: the clouds rise from the lump (three rounds: it keeps going). The lump is drawn after
+  // Moves: the clouds rise from the lump: it dissolves as it rises, then comes again (the owner, 30 November 2026). The lump is drawn after
   // the smoke, so it hides the clouds at the start; the still picture is the same.
   'w.rook': () => (
     <g>
       <Ground cx={60} cy={106} rx={24} ry={3.5} />
       <circle cx="58" cy="87" r="7" fill={PAL.steel} />
-      <Move kind="slow" dy={24}>
+      <Move kind="rise" dy={14}>
       <circle cx="50" cy="73" r="10" fill={PAL.steel} />
       <circle cx="63" cy="70" r="9" fill={PAL.steel} />
       <Shade color={PAL.steel} opacity={1} at={[76, 62, 40, 16]}>
@@ -240,7 +240,7 @@ export default {
       <rect x="33" y="55" width="66" height="7" rx="3" fill={PAL.slate} />
       {/* The smoke of the work: on the intro card it rises out of the work up to the hood (it is
           drawn first, so the bench and the work hide it at the start) */}
-      <Move kind="slow" dy={18}>
+      <Move kind="rise" dy={14}>
         <circle cx="72" cy="83" r="5" fill={PAL.line} />
         <circle cx="76" cy="73" r="6.5" fill={PAL.line} />
         <circle cx="68" cy="68" r="5.5" fill={PAL.line} />

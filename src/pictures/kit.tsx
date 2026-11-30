@@ -403,7 +403,7 @@ export function Motion({ x, y, dir = -90, spread = 60, n = 3, len = 9, gap = 6, 
 }
 
 /** How a moving part moves (styles.css "Moving word pictures"): each is one CSS animation. */
-export type MoveKind = 'from' | 'slow' | 'fast' | 'drop' | 'then' | 'steps' | 'turn' | 'tip' | 'grow' | 'sag' | 'show';
+export type MoveKind = 'from' | 'slow' | 'fast' | 'drop' | 'then' | 'steps' | 'turn' | 'tip' | 'grow' | 'sag' | 'show' | 'wave' | 'rise' | 'pulse';
 
 /**
  * A moving part of a word picture (the owner's trial, 5 November 2026; docs/tekenstijl.md
@@ -422,10 +422,21 @@ export type MoveKind = 'from' | 'slow' | 'fast' | 'drop' | 'then' | 'steps' | 't
  *    it sinks (a tyre going flat, the sand in the top of an hourglass), below 1 it rises (the
  *    heap of sand, an arrow going up);
  *  - 'show': it appears at the end of the motion (a tick, a mark: one fade, never a flash).
+ * To and fro (the owner, 30 November 2026: a move that repeats must look like the real thing, never
+ * jump back to its start), one round each:
+ *  - 'wave': a hand waves, `turn` degrees to one side and the other around `at` (the wrist), and
+ *    comes to rest where it is drawn;
+ *  - 'rise': steam or smoke comes up from `dy` units below, out of sight, and dissolves as it rises
+ *    `dy` units above; then it comes again and stays where it is drawn. `late` starts it a moment
+ *    later: two wisps, one `late`, keep the steam going instead of all starting again at once;
+ *  - 'pulse': a sound goes out in three pulses: each wave starts out of sight at (dx, dy), at its
+ *    source, and fades as it goes out half that far the other way; the last one stays where it is drawn.
  * The <g> carries no transform attribute of its own (the animation would replace it): nest it.
  */
-export function Move({ kind, dx = 0, dy = 0, turn = 0, at, grow = 0.1, once = false, children }: {
+export function Move({ kind, dx = 0, dy = 0, turn = 0, at, grow = 0.1, once = false, late = false, children }: {
   kind: MoveKind; dx?: number; dy?: number; turn?: number; at?: Pt; grow?: number;
+  /** 'rise': start a moment later than the other wisp. */
+  late?: boolean;
   /**
    * The whole picture plays its movement once, slowly, instead of three rounds (styles.css,
    * docs/tekenstijl.md "Eén keer of drie keer"): for an event that happens once (the sun comes up,
@@ -436,11 +447,11 @@ export function Move({ kind, dx = 0, dy = 0, turn = 0, at, grow = 0.1, once = fa
   children: ReactNode;
 }) {
   const style: Record<string, string> = {};
-  if (kind === 'from' || kind === 'slow' || kind === 'fast' || kind === 'drop' || kind === 'then' || kind === 'steps') Object.assign(style, { '--mv-dx': `${dx}px`, '--mv-dy': `${dy}px` });
-  if (kind === 'turn' || kind === 'tip') Object.assign(style, { '--mv-turn': `${turn}deg`, transformOrigin: `${at?.[0] ?? 60}px ${at?.[1] ?? 60}px` });
+  if (kind === 'from' || kind === 'slow' || kind === 'fast' || kind === 'drop' || kind === 'then' || kind === 'steps' || kind === 'rise' || kind === 'pulse') Object.assign(style, { '--mv-dx': `${dx}px`, '--mv-dy': `${dy}px` });
+  if (kind === 'turn' || kind === 'tip' || kind === 'wave') Object.assign(style, { '--mv-turn': `${turn}deg`, transformOrigin: `${at?.[0] ?? 60}px ${at?.[1] ?? 60}px` });
   if (kind === 'grow') style['--mv-grow'] = String(grow);
   if (kind === 'sag') style['--mv-sag'] = String(grow);
-  return <g className={`mv-${kind}${once ? ' mv-once' : ''}`} style={style}>{children}</g>;
+  return <g className={`mv-${kind}${once ? ' mv-once' : ''}${late ? ' mv-late' : ''}`} style={style}>{children}</g>;
 }
 
 /**

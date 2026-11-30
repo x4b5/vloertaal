@@ -5,7 +5,7 @@ export default {
   // "de spoelkeuken": the dish room (where the washing-up is done) — a steel washing-up counter: on the left a
   // deep sink with the tall pre-rinse tap and its coiled hose, on the right the hood dishwasher with a rack of
   // plates going in, steam rising from it.
-  // On the intro card the steam rises from the machine (three rounds: steam goes on).
+  // On the intro card the steam rises from the machine: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.spoelkeuken': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={54} ry={4} />
@@ -19,7 +19,7 @@ export default {
       <path d="M14 68L17 65H50L48 68Z" fill={PAL.slateDark} />
       <Shine d="M10 76V96" width={2.4} opacity={0.6} />
       {/* The steam */}
-      <Move kind="from" dy={24}>
+      <Move kind="rise" dy={14}>
         <path d="M70 18Q64 12 70 6M86 18Q80 12 86 6M102 18Q96 12 102 6" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
       </Move>
       {/* The hood dishwasher */}

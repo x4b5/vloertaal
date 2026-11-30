@@ -7,12 +7,12 @@ const PUFFS: [number, number, number][] = [[53, 54, 11], [40, 42, 14], [64, 40, 
 export default {
   // "de stoom": the steam — a thick white cloud of steam pouring up out of the open end of a vent pipe that
   // rises from a steel pipe with a red hand wheel; small red heat waves beside it.
-  // On the intro card the steam keeps rising out of the vent (three rounds).
+  // On the intro card the steam keeps rising out of the vent: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.stoom': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={105} rx={48} ry={3.5} />
       {/* The steam cloud, rising out of the vent */}
-      <Move kind="from" dy={22}>
+      <Move kind="rise" dy={14}>
         <g fill={PAL.mist} transform="translate(3 4)">
           {PUFFS.map(([x, y, r]) => <circle key={`${x}${y}`} cx={x} cy={y} r={r} />)}
         </g>
