@@ -36,7 +36,7 @@ body {
 
 .head { margin-top: 9mm; display: flex; align-items: center; gap: 6mm; }
 h1 { font-size: calc(14.5mm * var(--fit)); font-weight: 800; line-height: 1.02; letter-spacing: -0.025em; }
-.has-hero h1 { font-size: 12mm; line-height: 1.05; }
+.has-hero h1 { font-size: calc(12mm * var(--fit)); line-height: 1.05; }
 .sub { font-size: calc(6mm * var(--soft)); line-height: 1.4; margin-top: 5mm; }
 .has-hero .sub { font-size: 5.6mm; margin-top: 4mm; }
 .hero {
@@ -86,8 +86,32 @@ h1 { font-size: calc(14.5mm * var(--fit)); font-weight: 800; line-height: 1.02; 
   background: repeating-linear-gradient(-45deg, var(--yellow) 0 7mm, var(--ink) 7mm 14mm);
 }
 
+/* Sector and topic posters: a small "Learn Dutch" over the name, a picture beside it. */
+.kicker { font-size: calc(5.4mm * var(--soft)); font-weight: 500; color: var(--muted); }
+.has-hero h1 { margin-top: 1mm; }
+
+/* Topic posters: room for eight words, so the QR is a little smaller and the head a little lower. */
+.topic .brand img { width: 20mm; height: 20mm; }
+.topic .word { font-size: 12mm; }
+.topic .tag { font-size: 4.6mm; }
+.topic .head { margin-top: 6mm; }
+.topic.has-hero h1 { font-size: calc(14mm * var(--fit)); line-height: 1.05; }
+.topic .sub { font-size: calc(5.2mm * var(--soft)); margin-top: 3mm; }
+.topic .main { margin-top: 6mm; }
+.topic .qr { width: 56mm; height: 56mm; padding: 5mm; }
+.topic .points { gap: 3.5mm; }
+.topic .card { margin-top: 5mm; }
+.topic .langs { margin-top: 3mm; font-size: 3.9mm; }
+.twords { margin-top: 3.5mm; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm 4mm; }
+.twords div { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1mm; }
+.twords img { width: 17mm; height: 17mm; }
+.twords span { display: flex; flex-direction: column; line-height: 1.15; }
+.twords b { font-size: calc(4.8mm * var(--soft)); font-weight: 500; }
+.twords i { font-size: calc(3.9mm * var(--soft)); font-style: normal; color: var(--muted); }
+
 /* Arabic and Ethiopic script read small next to Latin at the same size (as in the app: 10% bigger). */
 :lang(ar) h1, :lang(ti) h1 { font-size: calc(12.5mm * var(--fit)); line-height: 1.25; }
 :lang(ar) .sub, :lang(ti) .sub,
 :lang(ar) .point, :lang(ti) .point { font-size: calc(6.6mm * var(--soft)); }
 :lang(ar) .topics div, :lang(ti) .topics div { font-size: calc(5.6mm * var(--soft)); }
+:lang(ar) .twords i, :lang(ti) .twords i { font-size: calc(4.3mm * var(--soft)); }

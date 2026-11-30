@@ -20,8 +20,14 @@ export interface PosterTexts {
   scan: string;
   /** Over the list of topics: "What do you want to learn?" */
   learn: string;
-  /** A unit's title (u.firstday …) in this language. */
-  unit: (id: string) => string;
+  /** Small over a sector's or topic's name: "Learn Dutch". */
+  kicker: string;
+  /** Over a topic's words: "New words". */
+  newWords: string;
+  /** Any UI string by key (a sector's name). */
+  ui: (key: string) => string;
+  /** A gloss by id: a unit's title (u.firstday …) or a word's meaning, in this language. */
+  gloss: (id: string) => string;
 }
 
 /** The first n sentences of a text ("No account. No name."), for Latin, Arabic and Ethiopic stops. */
@@ -54,6 +60,9 @@ export function posterTexts(code: LangCode): PosterTexts {
     ],
     scan: p.ui('start'),
     learn: p.ui('routeTitle'),
-    unit: gloss,
+    kicker: p.ui('routeLearnShort'),
+    newWords: p.ui('newWords'),
+    ui: p.ui,
+    gloss,
   };
 }

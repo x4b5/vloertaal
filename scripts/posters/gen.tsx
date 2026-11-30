@@ -1,8 +1,8 @@
 /**
  * A4 posters with a QR code, in a help language: `npx tsx scripts/posters/gen.tsx ar ti so`.
- * Writes HTML to scripts/posters/out/<lang>/ and out/lijst.tsv (file, QR name, link); then
- * render.ts prints the PDFs and check.sh checks each one (no missing glyphs, QR reads right).
- * Texts come from the app (texts.ts), pictures from src/pictures: nothing is translated here.
+ * Writes HTML to scripts/posters/out/<lang>/ and out/lijst.tsv (lang, file, QR name, link); then
+ * render.ts prints the PDFs and make.sh checks each one (no missing glyphs, QR reads right).
+ * What is on each poster comes from posters.ts (the app's own texts); this file only draws it.
  */
 import { createElement, type ComponentType } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
@@ -11,49 +11,25 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import words from '../../src/pictures/words';
 import icons from '../../src/pictures/icons';
-import { unitIcons } from '../../src/content/unitIcons';
-import { LANG_CODES } from '../../src/i18n/meta';
-import { languageMeta } from '../../src/i18n/meta';
+import { LANG_CODES, languageMeta } from '../../src/i18n/meta';
 import type { LangCode } from '../../src/i18n/types';
 import { esc } from '../../src/lib/plainPage';
 import { posterTexts, type PosterTexts } from './texts';
+import { postersFor, type Poster, type PosterWord } from './posters';
 
-const HERE = dirname(fileURLToPath(import.meta.url));
-const OUT = join(HERE, 'out');
-const SITE = 'https://vloertaal.nl/';
+const OUT = join(dirname(fileURLToPath(import.meta.url)), 'out');
 const pictures = { ...icons, ...words } as Record<string, ComponentType>;
 
-/** A poster: its file name, the QR's name and where the QR goes, and its topics. */
-export interface Poster {
-  lang: LangCode;
-  file: string;
-  qr: string;
-  target: string;
-  topics: string[];
-}
-
-/** The general poster's eight topics, as on the Dutch and English posters. */
-const GENERAL_TOPICS = ['u.firstday', 'u.time', 'u.help', 'u.pay', 'u.safety', 'u.house', 'u.teamwork', 'u.leave'];
-
-/** A unit's picture as an SVG file in out/icons (made once), as a path from a poster's folder. */
-function iconFile(unitId: string): string {
-  const id = unitIcons[unitId];
-  const draw = id ? pictures[id] : undefined;
-  if (!draw) throw new Error(`posters: no picture for ${unitId}`);
+/** A picture as an SVG file in out/icons (made once), as a path from a poster's folder. */
+function pictureFile(id: string): string {
   const file = join(OUT, 'icons', `${id}.svg`);
   if (!existsSync(file)) {
+    const draw = pictures[id];
+    if (!draw) throw new Error(`posters: no picture ${id}`);
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, renderToStaticMarkup(createElement('svg', { xmlns: 'http://www.w3.org/2000/svg', viewBox: '0 0 120 120' }, createElement(draw))));
   }
   return `../icons/${id}.svg`;
-}
-
-/** The app opens in this language (?taal=), at this unit if one is given (?unit=). */
-export function qrTarget(lang: LangCode, unitSlug?: string): string {
-  const q = new URLSearchParams();
-  if (unitSlug) q.set('unit', unitSlug);
-  q.set('taal', lang);
-  return `${SITE}?${q.toString()}`;
 }
 
 const li = (body: string) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</svg>`;
@@ -72,29 +48,45 @@ const FONTS = [
   '<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700;800&family=Noto+Sans+Ethiopic:wght@400;500;700;800&display=block" rel="stylesheet">',
 ].join('\n');
 
+/** Long Dutch compounds break only where their parts meet. */
+const BREAKS: Record<string, string> = {
+  veiligheidsschoenen: 'veiligheids&shy;schoenen', handschoenen: 'hand&shy;schoenen', veiligheidsbril: 'veiligheids&shy;bril',
+  huisnummer: 'huis&shy;nummer', straatnaam: 'straat&shy;naam', verzamelplaats: 'verzamel&shy;plaats', brandblusser: 'brand&shy;blusser',
+  vluchtroute: 'vlucht&shy;route', nooduitgang: 'nood&shy;uitgang',
+};
+const dutch = (nl: string) => esc(nl).split(' ').map((w) => BREAKS[w] ?? w).join(' ');
+
+function head(p: Poster, sub: string): string {
+  const kicker = p.kicker ? `<p class="kicker">${esc(p.kicker)}</p>` : '';
+  const hero = p.hero ? `<img class="hero" src="${pictureFile(p.hero)}" alt="">` : '';
+  return `<div class="head"><div>${kicker}<h1>${esc(p.title)}</h1><p class="sub">${esc(sub)}</p></div>${hero}</div>`;
+}
+
+function card(p: Poster): string {
+  const word = (w: PosterWord) => `<div><img src="${pictureFile(w.picture)}" alt=""><span><b lang="nl" dir="ltr">${dutch(w.nl)}</b><i>${esc(w.gloss)}</i></span></div>`;
+  const body = p.words.length
+    ? `<div class="twords">${p.words.map(word).join('\n')}</div>`
+    : `<div class="topics">${p.topics.map((x) => `<div><img src="${pictureFile(x.picture)}" alt="">${esc(x.label)}</div>`).join('\n')}</div>`;
+  return `<section class="card"><h2>${esc(p.card)}</h2>${body}</section>`;
+}
+
 function page(p: Poster, t: PosterTexts): string {
   const dir = languageMeta.find((l) => l.code === p.lang)?.dir ?? 'ltr';
   return `<!doctype html>
 <html lang="${p.lang}" dir="${dir}">
 <head>
 <meta charset="utf-8">
-<title>Vloertaal poster</title>
+<title>${esc(p.file)}</title>
 ${FONTS}
 <link rel="stylesheet" href="../../poster.css">
 </head>
 <body>
-<main class="page">
+<main class="page ${p.kind}${p.hero ? ' has-hero' : ''}">
   <header class="brand">
     <img src="../../../../public/icon.svg" alt="">
-    <div>
-      <div class="word">vloertaal<span>.</span></div>
-      <div class="tag" lang="nl">Nederlands voor op de werkvloer</div>
-    </div>
+    <div><div class="word">vloertaal<span>.</span></div><div class="tag" lang="nl">Nederlands voor op de werkvloer</div></div>
   </header>
-  <div class="head"><div>
-    <h1>${esc(t.title)}</h1>
-    <p class="sub">${esc(t.sub)}</p>
-  </div></div>
+  ${head(p, t.sub)}
   <section class="main">
     <div class="qr"><img src="../qr/${p.qr}.svg" alt="QR"></div>
     <div class="points">
@@ -102,24 +94,13 @@ ${FONTS}
     </div>
   </section>
   <div class="scan"><span class="arrow">↑</span> ${esc(t.scan)} <span class="url" dir="ltr">vloertaal.nl</span></div>
-  <section class="card">
-    <h2>${esc(t.learn)}</h2>
-    <div class="topics">
-      ${p.topics.map((id) => `<div><img src="${iconFile(id)}" alt="">${esc(t.unit(id))}</div>`).join('\n      ')}
-    </div>
-  </section>
+  ${card(p)}
   <p class="langs" dir="ltr">${esc(LANGS)}</p>
   <div class="stripe" aria-hidden="true"></div>
 </main>
 </body>
 </html>
 `;
-}
-
-/** The posters of one language. For now the general one; sectors and topics follow. */
-function postersFor(lang: LangCode): Poster[] {
-  const tag = lang.toUpperCase();
-  return [{ lang, file: `Vloertaal poster - Algemeen (${tag})`, qr: `algemeen-${lang}`, target: qrTarget(lang), topics: GENERAL_TOPICS }];
 }
 
 function main(args: string[]): void {

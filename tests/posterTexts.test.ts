@@ -9,8 +9,8 @@ import { posterTexts, sentences } from '../scripts/posters/texts';
 describe('poster texts', () => {
   it.each(LANG_CODES)('%s has every poster string', (code) => {
     const t = posterTexts(code);
-    for (const s of [t.title, t.sub, ...t.points, t.scan, t.learn]) expect(s.trim()).not.toBe('');
-    expect(t.unit('u.firstday').trim()).not.toBe('');
+    for (const s of [t.title, t.sub, ...t.points, t.scan, t.learn, t.kicker, t.newWords]) expect(s.trim()).not.toBe('');
+    expect(t.gloss('u.firstday').trim()).not.toBe('');
   });
 
   it('takes the first sentences, also with Arabic and Ethiopic stops', () => {
