@@ -1,4 +1,5 @@
-import { guessMs } from './wordLight';
+import { guessMs, type MeasuredPairs } from './wordLight';
+import { wordTimes } from './clipWordTimes';
 import { BRAM_HELLO, BRAM_VOICE, DEVICE, type VoiceRef } from './voices';
 import { minTake, sayAs } from './sayAs';
 import { sentences } from './dutch';
@@ -458,7 +459,8 @@ export function onSpeech(fn: SpeechListener): () => void {
  * seconds and the rate it plays at. "Hoe zeg je het?" (src/components/Mouth.tsx) times the mouth
  * of a whole word by it. The phone's own voice has no length up front: it reports nothing.
  */
-type SpeechLengthListener = (text: string, clipSeconds: number, rate: number) => void;
+/** `measured`: the times measured in this recording, per word (src/lib/clipWordTimes.ts), when its voice's file came. */
+type SpeechLengthListener = (text: string, clipSeconds: number, rate: number, measured?: MeasuredPairs) => void;
 const lengthListeners = new Set<SpeechLengthListener>();
 
 export function onSpeechLength(fn: SpeechLengthListener): () => void {
@@ -695,6 +697,8 @@ let clipGuard: ReturnType<typeof setTimeout> | undefined;
 function playClip(url: string, text: string, slow: boolean, lang: 'nl' | 'en', voicePace = 1, onFail?: (noNet: boolean) => void, pace: Pace = slow ? 'slow' : 'calm'): void {
   stopAll();
   const audio = new Audio(clipSrc(url));
+  // The word light's measured times: fetched once per voice, mostly there before the clip is.
+  wordTimes.prepare(url);
   const rate = recordedRateFor(pace) * voicePace;
   // Both: some WebKit versions reset playbackRate to the default while the clip loads.
   audio.defaultPlaybackRate = audio.playbackRate = rate;
@@ -731,7 +735,10 @@ function playClip(url: string, text: string, slow: boolean, lang: 'nl' | 'en', v
     clearTimeout(clipGuard);
     const length = Number.isFinite(audio.duration) && audio.duration > 0 ? (audio.duration / (rate || 1)) * 1000 + CLIP_END_SLACK_MS : CLIP_LONGEST_MS;
     clipGuard = setTimeout(end, length);
-    if (Number.isFinite(audio.duration) && audio.duration > 0) lengthListeners.forEach((fn) => fn(text, audio.duration, rate || 1));
+    if (Number.isFinite(audio.duration) && audio.duration > 0) {
+      const measured = wordTimes.pairsFor(url);
+      lengthListeners.forEach((fn) => fn(text, audio.duration, rate || 1, measured));
+    }
   }, () => {
     if (turn === speechTurn) clearTimeout(clipGuard);
     end();

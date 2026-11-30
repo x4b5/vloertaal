@@ -74,6 +74,30 @@ export function wordTimes(text: string, totalMs: number): readonly WordTime[] {
   });
 }
 
+/** Per word [startMs, endMs] in a recording as made (rate 1): public/audio-el/<voice>/word-times.json. */
+export type MeasuredPairs = readonly (readonly number[])[];
+
+/**
+ * When each word of `text` is said, from the times measured in the recording itself
+ * (scripts/voices/word-times.py, 30 November 2026: the guess above lit "ik" of "Hallo, ik ben nieuw."
+ * a quarter of a second early, because the voice breathes after the comma). A word stays lit through
+ * the breath after it, until the next word starts, so the light never flickers off mid-line.
+ * `rate`: the speed the recording plays at (0.5 is half as fast, so every moment twice as late).
+ * Undefined when the pairs do not fit the line (another number of words, or broken numbers):
+ * then the light guesses, as before.
+ */
+export function measuredWordTimes(text: string, pairs: MeasuredPairs, rate: number): readonly WordTime[] | undefined {
+  const words = wordsOf(text);
+  if (!words.length || pairs.length !== words.length || !(rate > 0)) return undefined;
+  const starts = pairs.map((p) => p[0]);
+  const last = pairs[pairs.length - 1][1];
+  const sound = [...starts, last];
+  const numbers = pairs.every((p) => p.length === 2 && p.every((ms) => Number.isFinite(ms) && ms >= 0));
+  const fine = numbers && sound.every((ms, i) => i === 0 || ms >= sound[i - 1]);
+  if (!fine) return undefined;
+  return words.map((word, i) => ({ text: word, start: starts[i] / rate, end: sound[i + 1] / rate }));
+}
+
 /**
  * Do the tiles of a built sentence (written without punctuation: src/lib/answers.ts tokenize) follow
  * the words of the line that is said, one for one? Then the lit word of the line is the tile at the

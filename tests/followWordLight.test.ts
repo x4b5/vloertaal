@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { followWordLight, type WordLightEnv } from '../src/lib/followWordLight';
 import { CLIP_TAIL_S } from '../src/lib/clipTime';
-import { wordTimes } from '../src/lib/wordLight';
+import { wordAt, wordTimes, type MeasuredPairs } from '../src/lib/wordLight';
 import { setSpeakSpeed } from '../src/lib/speakSpeed';
 
 /*
@@ -13,7 +13,7 @@ import { setSpeakSpeed } from '../src/lib/speakSpeed';
 const TEXT = 'Staat de proeftijd in mijn contract?';
 
 type SpeechFn = (text: string, speaking: boolean, slow: boolean, speed?: number) => void;
-type LengthFn = (text: string, seconds: number, rate: number) => void;
+type LengthFn = (text: string, seconds: number, rate: number, measured?: MeasuredPairs) => void;
 
 /** `speed`: the speed the sound was really given (the speech event carries it). */
 function world(speed = 1) {
@@ -37,6 +37,8 @@ function world(speed = 1) {
     end: (text = TEXT) => speech.forEach((fn) => fn(text, false, false)),
     /** The clip reports it plays, `ms` long once its silent end is taken off (rate 1). */
     length: (ms: number, text = TEXT) => length.forEach((fn) => fn(text, ms / 1000 + CLIP_TAIL_S, 1)),
+    /** The clip reports it plays, with the times measured in it (src/lib/clipWordTimes.ts), at `rate`. */
+    measured: (pairs: MeasuredPairs, text: string, rate = 1) => length.forEach((fn) => fn(text, 2 + CLIP_TAIL_S, rate, pairs)),
     /** Time passes: the clock moves on and every waiting frame runs once. */
     advance: (ms: number) => { now += ms; const run = frames; frames = []; run.forEach((f) => f()); },
     waiting: () => frames.length,
@@ -230,5 +232,50 @@ describe('followWordLight', () => {
     const times = wordTimes(TEXT, 3000);
     w.advance(times[2].start + 1);
     expect(w.lit[w.lit.length - 1]).toBe(2);
+  });
+
+  describe('with times measured in the recording (30 November 2026)', () => {
+    // Thijmen: a long breath after "Hallo,"; the guess lit "ik" a quarter of a second early.
+    const HELLO = 'Hallo, ik ben nieuw.';
+    const PAIRS = [[0, 280], [860, 940], [940, 1080], [1080, 1500]];
+    const litAt = (ms: number, rate = 1) => {
+      const w = world();
+      followWordLight(HELLO, w.on, w.env);
+      w.start(HELLO);
+      w.measured(PAIRS, HELLO, rate);
+      w.advance(ms);
+      return w.lit[w.lit.length - 1];
+    };
+
+    it('keeps "Hallo," lit through the breath, where the guess had moved on to "ik"', () => {
+      const guess = wordTimes(HELLO, 2000);
+      // At 845 ms the guess (over the 2 s the made-up clip reports) is on "ik"; the voice still breathes.
+      expect(wordAt(guess, 845)).toBe(1);
+      expect(litAt(845)).toBe(0);
+    });
+
+    it('lights "ik" when the voice says it', () => {
+      expect(litAt(870)).toBe(1);
+    });
+
+    it('lights the last word, and turns out when the voice ends it', () => {
+      expect(litAt(1200)).toBe(3);
+      expect(litAt(1510)).toBe(-1);
+    });
+
+    it('follows the rate the recording plays at', () => {
+      expect(litAt(870, 0.5)).toBe(0);
+      expect(litAt(1730, 0.5)).toBe(1);
+    });
+
+    it('falls back to the guess when the times do not fit the line', () => {
+      const w = world();
+      followWordLight(HELLO, w.on, w.env);
+      w.start(HELLO);
+      w.measured(PAIRS.slice(0, 2), HELLO);
+      const guess = wordTimes(HELLO, 2000);
+      w.advance(guess[1].start + 1);
+      expect(w.lit[w.lit.length - 1]).toBe(1);
+    });
   });
 });
