@@ -1,0 +1,93 @@
+/* A4 posters (scripts/posters/gen.tsx). Logical sides (inline-start/end), so an Arabic poster
+   mirrors by itself; the brand stays left to right. Arabic and Ethiopic come from Noto. */
+:root {
+  --ink: #1e2226;
+  --concrete: #e7e3dc;
+  --paper: #fffdf8;
+  --yellow: #ffc414;
+  --yellow-dark: #e0a800;
+  --kraft-light: #ebd6b5;
+  --muted: #5a5f64;
+}
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--concrete); }
+body {
+  font-family: 'Lexend Variable', 'Lexend', 'Noto Sans Arabic', 'Noto Sans Ethiopic', system-ui, sans-serif;
+  color: var(--ink);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.page {
+  /* render.ts lowers --fit until everything fits above the stripe; body text shrinks half as much. */
+  --fit: 1;
+  --soft: calc(0.5 + var(--fit) / 2);
+  width: 210mm; height: 297mm;
+  position: relative; overflow: hidden;
+  background: var(--concrete);
+  padding: 15mm 18mm 0;
+  display: flex; flex-direction: column;
+}
+.brand { display: flex; align-items: center; gap: 5mm; direction: ltr; }
+.brand img { width: 24mm; height: 24mm; }
+.word { font-size: 14mm; font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
+.word span { color: var(--yellow-dark); }
+.tag { font-size: 5.2mm; font-weight: 500; margin-top: 1.5mm; }
+
+.head { margin-top: 9mm; display: flex; align-items: center; gap: 6mm; }
+h1 { font-size: calc(14.5mm * var(--fit)); font-weight: 800; line-height: 1.02; letter-spacing: -0.025em; }
+.has-hero h1 { font-size: 12mm; line-height: 1.05; }
+.sub { font-size: calc(6mm * var(--soft)); line-height: 1.4; margin-top: 5mm; }
+.has-hero .sub { font-size: 5.6mm; margin-top: 4mm; }
+.hero {
+  flex: none; width: 46mm; height: 46mm;
+  background: var(--paper); border: 0.9mm solid var(--ink); border-radius: 50%;
+  padding: 5mm;
+}
+
+.main { margin-top: 7mm; display: flex; gap: 9mm; align-items: stretch; }
+.qr {
+  width: 74mm; height: 74mm; flex: none;
+  background: var(--paper);
+  border: 0.9mm solid var(--ink);
+  border-radius: 4mm;
+  padding: 6mm;
+}
+.qr img { width: 100%; height: 100%; display: block; }
+.points { display: flex; flex-direction: column; justify-content: center; gap: 5mm; }
+.point { display: flex; align-items: center; gap: 4mm; font-size: calc(6.2mm * var(--soft)); line-height: 1.25; font-weight: 500; }
+.point .ic {
+  flex: none; width: 13mm; height: 13mm; border-radius: 50%;
+  background: var(--yellow); border: 0.7mm solid var(--ink);
+  display: grid; place-items: center; color: var(--ink);
+}
+.point .ic svg { width: 7mm; height: 7mm; }
+
+.scan { margin-top: 5mm; font-size: 6.6mm; font-weight: 700; display: flex; align-items: center; gap: 3mm; }
+.scan .arrow { font-size: 8mm; line-height: 1; }
+.scan .url { font-weight: 400; color: var(--muted); font-size: 5mm; margin-inline-start: auto; }
+
+.card {
+  margin-top: 6mm;
+  background: var(--kraft-light);
+  border: 0.8mm solid var(--ink);
+  border-radius: 4mm;
+  padding: 6mm 8mm 6.5mm;
+}
+.card h2 { font-size: 6.4mm; font-weight: 700; }
+.topics { margin-top: 3.5mm; display: grid; grid-template-columns: 1fr 1fr; gap: 1.6mm 6mm; }
+.topics div { font-size: calc(5.2mm * var(--soft)); line-height: 1.2; display: flex; align-items: center; gap: 3mm; }
+.topics img { width: 10mm; height: 10mm; flex: none; }
+
+.langs { margin-top: 4mm; font-size: 4.1mm; line-height: 1.5; color: var(--muted); text-align: center; }
+
+.stripe {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 9mm;
+  background: repeating-linear-gradient(-45deg, var(--yellow) 0 7mm, var(--ink) 7mm 14mm);
+}
+
+/* Arabic and Ethiopic script read small next to Latin at the same size (as in the app: 10% bigger). */
+:lang(ar) h1, :lang(ti) h1 { font-size: calc(12.5mm * var(--fit)); line-height: 1.25; }
+:lang(ar) .sub, :lang(ti) .sub,
+:lang(ar) .point, :lang(ti) .point { font-size: calc(6.6mm * var(--soft)); }
+:lang(ar) .topics div, :lang(ti) .topics div { font-size: calc(5.6mm * var(--soft)); }

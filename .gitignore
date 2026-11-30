@@ -13,3 +13,6 @@ public/audio-scenes/geluid/
 # Flow tests (npm run e2e): what Playwright leaves behind
 /test-results/
 /playwright-report/
+
+# Posters (scripts/posters): made, not kept
+scripts/posters/out/
