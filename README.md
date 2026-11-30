@@ -129,10 +129,10 @@ slot (daar staat ook het mailadres om een code te vragen).
 
   Zet de hash met het niveau in `PASSWORD_HASHES` en pas `tests/access.test.ts` aan.
 - Wie een code al invulde, houdt het niveau van toen: dat staat op de telefoon.
-- **Melden** (voor testers en begeleiders): staat **standaard uit** (sinds 31 oktober 2026,
-  `src/lib/report.ts`). Aanzetten kan met `vloertaal.nl/?test`, of met de schakelaar onderaan
-  **Over** (die werkt ook in een app op het beginscherm van een iPhone); met `?test=0` gaat hij weer
-  uit. Staat hij aan, dan staat in elke les rechtsboven een knop **Melden** met een vlaggetje (de
+- **Melden** (voor testers en begeleiders): staat **standaard aan** (weer sinds 30 november 2026,
+  `src/lib/report.ts`; van 31 oktober tot 30 november stond hij uit). Uitzetten kan met
+  `vloertaal.nl/?test=0`, of met de schakelaar onderaan **Over** (die werkt ook in een app op het
+  beginscherm van een iPhone); met `?test` gaat hij weer aan. Staat hij aan, dan staat in elke les rechtsboven een knop **Melden** met een vlaggetje (de
   eerste keer met een korte uitleg in het Nederlands). Een tik opent een mail met de plek al
   ingevuld (les, stap, woord, telefoon, versie).
 

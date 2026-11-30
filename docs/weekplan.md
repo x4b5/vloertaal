@@ -65,6 +65,6 @@ zonder toets. De begeleiderskaart werkt ook daar, met de onderwerpen en lessen v
 ## Na vier weken
 
 Ga gewoon door met hetzelfde ritme, of kies samen een paar onderwerpen die bij het werk passen.
-Fouten in een les of vertaling? Mail naar hoi@vloertaal.nl. Of zet de knop **Melden** aan (open
-`vloertaal.nl/?test`, of tik onderaan **Over** op de regel over Melden) en tik in de les op het
-vlaggetje: dan staat de plek in de app al in de mail. De knop staat standaard uit.
+Fouten in een les of vertaling? Mail naar hoi@vloertaal.nl. Of tik in de les op het vlaggetje
+**Melden**: dan staat de plek in de app al in de mail. De knop staat standaard aan (uitzetten kan
+onderaan **Over**).
