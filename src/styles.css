@@ -1733,6 +1733,34 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 @keyframes mvB-late { 0%, 30% { transform: translate(var(--mv-dx, 0px), var(--mv-dy, 0px)); } 62%, 100% { transform: none; } }
 @keyframes mvB-late-turn { 0%, 30% { transform: rotate(var(--mv-turn, 0deg)); } 62%, 100% { transform: none; } }
 @keyframes mvB-show { 0%, 54% { opacity: 0; } 74%, 100% { opacity: 1; } }
+/* To and fro (the owner, 30 November 2026: "zo natuurgetrouw mogelijk"; src/pictures/kit.tsx Move).
+   A one-way move played three times jumps back to its start between rounds: a waving hand then
+   snaps back to the side, steam drops back into the cup. These two go to and fro instead, in one
+   round, and end on the still picture like every other move; no swing shorter than 0.4 s.
+   - wave: from rest, a swing to one side and the other, smaller at the end, back to rest (2.6 s);
+   - rise: a wisp comes up from below, out of sight, and dissolves as it rises; it comes again
+     unseen and rises into the still picture (3.6 s). A second wisp (.mv-late) starts 0.8 s later,
+     so the steam goes on. With "less motion" or "Rustig scherm" they stand still (animation: none). */
+.word-pic .mv-wave { transform-box: view-box; }
+.intro-card .word-pic .mv-wave { animation: mvW-wave 2.6s ease-in-out 0.4s 1 backwards; }
+.intro-card .word-pic .mv-rise { animation: mvW-rise 3.6s linear 0.4s 1 backwards; }
+.intro-card .word-pic .mv-rise.mv-late { animation: mvW-rise 3.6s linear 1.2s 1 backwards; }
+@keyframes mvW-wave {
+  0% { transform: none; }
+  16% { transform: rotate(var(--mv-turn, 18deg)); }
+  38% { transform: rotate(calc(var(--mv-turn, 18deg) * -1)); }
+  60% { transform: rotate(var(--mv-turn, 18deg)); }
+  82% { transform: rotate(calc(var(--mv-turn, 18deg) * -0.6)); }
+  100% { transform: none; }
+}
+@keyframes mvW-rise {
+  0% { transform: translateY(var(--mv-dy, 12px)); opacity: 0; }
+  14% { opacity: 1; }
+  46% { transform: translateY(calc(var(--mv-dy, 12px) * -1)); opacity: 0; }
+  48% { transform: translateY(var(--mv-dy, 12px)); opacity: 0; }
+  62% { opacity: 1; }
+  100% { transform: none; opacity: 1; }
+}
 .word-emoji { display: inline-flex; align-items: center; justify-content: center; }
 
 /* Dev page /?shot=pictures */

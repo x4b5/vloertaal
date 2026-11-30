@@ -86,7 +86,11 @@ describe('moving word pictures stand still with less motion and "Rustig scherm"'
   it('switched off, a picture is its still self: every round ends on the still picture (no transform, full opacity)', () => {
     for (const m of mv) {
       const name = /animation\s*:\s*([\w-]+)/.exec(m[2])![1];
-      expect(keyframes.get(name)?.trim(), name).toMatch(/^0%[^{}]*\{[^{}]*\}\s*[\d%,\s]*100%\s*\{\s*(transform: none|opacity: 1);?\s*\}$/);
+      // A one-way move has two stops; a to-and-fro (mvW-: a wave, rising steam, 30 November 2026) has
+      // more. Either way the last stop is the still picture: no transform, full opacity.
+      const body = keyframes.get(name)?.trim();
+      if (name.startsWith('mvW-')) expect(body, name).toMatch(/^0%[\s\S]*\b100%\s*\{\s*transform: none;?(\s*opacity: 1;?)?\s*\}$/);
+      else expect(body, name).toMatch(/^0%[^{}]*\{[^{}]*\}\s*[\d%,\s]*100%\s*\{\s*(transform: none|opacity: 1);?\s*\}$/);
     }
   });
 });

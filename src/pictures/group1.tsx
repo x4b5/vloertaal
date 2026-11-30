@@ -53,11 +53,12 @@ function NewHat({ x = 60, y = 70, s = 1 }: { x?: number; y?: number; s?: number 
 }
 
 export default {
-  // "hallo": Bram smiles and waves. On the intro card his hand waves once (it turns in from the side).
+  // "hallo": Bram smiles and waves. On the intro card his hand waves to and fro around the wrist,
+  // as a real wave (the owner, 30 November 2026: it used to snap back to the side between rounds).
   'w.hallo': () => (
     <g>
       <Bust who="bram" x={48} y={112} scale={0.72} expr="joy" />
-      <Move kind="turn" turn={-30} at={[92, 100]}>
+      <Move kind="wave" turn={-18} at={[92, 100]}>
         <Hand pose="open" x={95} y={74} rotate={14} scale={0.78} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       </Move>
       <Motion x={100} y={26} dir={-40} spread={70} len={8} gap={8} color={PAL.sky} width={3.8} />
@@ -78,16 +79,19 @@ export default {
   ),
 
   // "dank je wel": Bram hands Jada a hot coffee; she takes it with a big smile and a hand on her heart.
-  // On the intro card: the steam rises from the coffee (three rounds: it keeps steaming; it comes up
-  // from behind the cup).
+  // On the intro card: the steam comes up from behind the cup and dissolves as it rises, two wisps
+  // one after the other, so it keeps steaming (the owner, 30 November 2026: "de damp moet oplossen").
   'w.dankjewel': () => (
     <g>
       <Bust who="jada" x={40} y={118} scale={0.66} expr="joy" squint />
       {/* Jada's hand on her heart */}
       <Hand pose="open" x={34} y={124} rotate={28} scale={0.46} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} />
       {/* The coffee, held out by Bram's hand */}
-      <Move kind="slow" dy={22}>
-        <path d="M80 44Q76 38 80 32Q84 26 80 20M92 44Q88 38 92 32Q96 26 92 22" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
+      <Move kind="rise" dy={12}>
+        <path d="M80 44Q76 38 80 32Q84 26 80 20" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
+      </Move>
+      <Move kind="rise" dy={12} late>
+        <path d="M92 44Q88 38 92 32Q96 26 92 22" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
       </Move>
       <path d="M74 62Q66 62 66 70Q66 78 74 78" fill="none" stroke={PAL.skyShade} strokeWidth="5" strokeLinecap="round" />
       <Shade color={PAL.skyShade} opacity={1} at={[102, 70, 9, 30]}>
@@ -121,13 +125,13 @@ export default {
   ),
 
   // "tot morgen": a hand waves goodbye; the moon goes over to the next day's sun. On the intro
-  // card the hand waves once (it turns in from the side).
+  // card the hand waves to and fro around the wrist (the owner, 30 November 2026).
   'w.totmorgen': () => (
     <g>
       <Moon x={76} y={26} r={13} />
       <CurveArrow from={[94, 22]} to={[102, 64]} bend={12} color={PAL.sky} width={6.5} head={11} />
       <Sun cx={86} cy={88} r={11} />
-      <Move kind="turn" turn={28} at={[38, 110]}>
+      <Move kind="wave" turn={18} at={[38, 110]}>
         <Hand pose="open" x={38} y={116} rotate={-12} scale={1.08} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
       </Move>
       <Motion x={22} y={36} dir={-130} spread={70} len={8} gap={10} color={PAL.sky} width={3.8} />
