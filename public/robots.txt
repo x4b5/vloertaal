@@ -2,6 +2,7 @@
 # who learn Dutch for work. What it is, in short: https://vloertaal.nl/llms.txt
 User-agent: *
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 # AI search and assistants, named so their owners see they are welcome.
 User-agent: OAI-SearchBot

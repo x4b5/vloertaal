@@ -6,6 +6,7 @@
     Strict-Transport-Security: max-age=63072000; includeSubDomains
     Content-Security-Policy: object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'
     Cache-Control: no-cache
+    Link: </llms.txt>; rel="describedby", </sitemap.xml>; rel="sitemap"
 /assets/*
     Cache-Control: public, max-age=31536000, immutable
 /fonts/*
