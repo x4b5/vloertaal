@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { guessMs, tilesMatchLine, wordAt, wordsOf, wordTimes } from '../src/lib/wordLight';
+import { guessMs, measuredWordTimes, tilesMatchLine, wordAt, wordsOf, wordTimes } from '../src/lib/wordLight';
 
 /*
  * Word by word light (the owner's request, 17 November 2026): while a Dutch line is said, the word
@@ -143,5 +143,43 @@ describe('the line of the order built', () => {
     expect(tilesMatchLine(['Ik', 'ben', 'vandaag', 'ziek'], orderLine(s, ['Ik', 'ben', 'vandaag', 'ziek']))).toBe(true);
     // Not one of its orders: the sentence itself.
     expect(orderLine(s, ['ziek', 'ik'])).toBe('Vandaag ben ik ziek.');
+  });
+});
+
+describe('measuredWordTimes: the light on the times measured in the recording (30 November 2026)', () => {
+  // "Hallo, ik ben nieuw." by Thijmen, measured with scripts/voices/word-times.py: a long breath after the comma.
+  const LINE = 'Hallo, ik ben nieuw.';
+  const PAIRS = [[0, 280], [860, 940], [940, 1080], [1080, 1500]];
+
+  it('starts each word when the voice says it', () => {
+    expect(measuredWordTimes(LINE, PAIRS, 1)?.map((w) => w.start)).toEqual([0, 860, 940, 1080]);
+  });
+
+  it('keeps a word lit through the breath after it, until the next word starts (no flicker)', () => {
+    const times = measuredWordTimes(LINE, PAIRS, 1)!;
+    expect(times[0].end).toBe(860);
+    expect(wordAt(times, 500)).toBe(0);
+  });
+
+  it('ends the last word where the voice ends it', () => {
+    expect(measuredWordTimes(LINE, PAIRS, 1)?.at(-1)?.end).toBe(1500);
+  });
+
+  it('follows the rate the recording plays at: at half speed every moment is twice as late', () => {
+    expect(measuredWordTimes(LINE, PAIRS, 0.5)?.map((w) => w.start)).toEqual([0, 1720, 1880, 2160]);
+  });
+
+  it('keeps the written words, punctuation and all', () => {
+    expect(measuredWordTimes(LINE, PAIRS, 1)?.map((w) => w.text)).toEqual(wordsOf(LINE));
+  });
+
+  it('gives nothing when the measured words are not the words of the line (the text changed since): the light guesses then', () => {
+    expect(measuredWordTimes(LINE, PAIRS.slice(0, 3), 1)).toBeUndefined();
+    expect(measuredWordTimes(LINE, [], 1)).toBeUndefined();
+  });
+
+  it('gives nothing for broken numbers, rather than a light that jumps about', () => {
+    expect(measuredWordTimes(LINE, [[0, 280], [860, 940], [940, Number.NaN], [1080, 1500]], 1)).toBeUndefined();
+    expect(measuredWordTimes(LINE, [[0, 280], [900, 940], [860, 1080], [1080, 1500]], 1)).toBeUndefined();
   });
 });

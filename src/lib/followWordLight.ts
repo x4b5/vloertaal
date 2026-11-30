@@ -1,7 +1,7 @@
 import { onSpeech, onSpeechLength } from './audio';
 import { spokenMs } from './clipTime';
 import { SPEED_MIN } from './speakSpeed';
-import { guessMs, wordAt, wordsOf, wordTimes, type WordTime } from './wordLight';
+import { guessMs, measuredWordTimes, wordAt, wordsOf, wordTimes, type WordTime } from './wordLight';
 
 /**
  * Follows one Dutch line while it is said and reports which word is lit (the owner's request,
@@ -14,6 +14,8 @@ import { guessMs, wordAt, wordsOf, wordTimes, type WordTime } from './wordLight'
  *    words follow that length (src/lib/wordLight.ts wordTimes). The phone's voice reports nothing:
  *    its light goes on at a guess (guessMs, slowed by the speed the sound was given: the speech event
  *    carries it, so a card without a slider is never slowed by a slider left elsewhere) until the sound ends.
+ *    A recording whose words were measured (src/lib/clipWordTimes.ts, 30 November 2026) brings those
+ *    times along: the light then follows the real voice, breaths and all, instead of sharing the length out.
  * The light also goes out by itself when the time is over, in case the end never comes.
  *
  * `on(index)` is told only when the lit word changes; -1 is "no word". Returns a stop (the card
@@ -64,12 +66,12 @@ export function followWordLight(text: string, on: (index: number) => void, env: 
     show(wordAt(times, ms));
     waiting = e.frame(tick);
   };
-  /** The words over `totalMs`, counted from now. */
-  const begin = (totalMs: number) => {
+  /** The words at `words` (or shared out over `totalMs`), counted from now. */
+  const begin = (totalMs: number, words?: readonly WordTime[]) => {
     cancel();
     running = true;
-    total = totalMs;
-    times = wordTimes(text, totalMs);
+    times = words ?? wordTimes(text, totalMs);
+    total = words?.length ? words[words.length - 1].end : totalMs;
     startedAt = e.now();
     show(wordAt(times, 0));
     waiting = e.frame(tick);
@@ -90,11 +92,11 @@ export function followWordLight(text: string, on: (index: number) => void, env: 
       begin(guessMs(text, slow) / Math.max(SPEED_MIN, speed));
     } else stopLight();
   });
-  const offLength = e.onSpeechLength((said, seconds, rate) => {
+  const offLength = e.onSpeechLength((said, seconds, rate, measured) => {
     // Not `running`: a clip that starts later than the guess lasts (one short word) has put the light out already.
     if (said !== text || !sounding) return;
-    // The sound really starts now: count from here, over the length of the recording.
-    begin(spokenMs(seconds, rate));
+    // The sound really starts now: count from here, at the measured times, else over the length of the recording.
+    begin(spokenMs(seconds, rate), measured && measuredWordTimes(text, measured, rate || 1));
   });
   return () => {
     offSpeech();
