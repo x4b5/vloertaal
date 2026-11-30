@@ -444,11 +444,11 @@ export default {
 
   // "de storing": the breakdown — the same machine stopped: grey (off), a red flashing light, a
   // grey gear, smoke, and a big yellow warning sign in front
-  // On the intro card the smoke rises from the broken machine (three rounds: smoke keeps rising).
+  // On the intro card the smoke rises from the broken machine: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.storing': () => (
     <g>
       <Machine fault />
-      <Move kind="sag" grow={0.3}>
+      <Move kind="rise" dy={12}>
         {/* Smoke */}
         <g fill={PAL.mist}>
           <circle cx="30" cy="24" r="9" />

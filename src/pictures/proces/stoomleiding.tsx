@@ -8,7 +8,7 @@ export default {
   // "de stoomleiding": the steam pipe — a thick pipe in silver insulation (with clamping bands) hung from
   // the ceiling on two dark brackets; no steam to see, but red heat waves rise from it, and a yellow hot-surface
   // warning triangle (wavy lines over a bar) hangs on it. On the intro card the heat waves keep rising
-  // (three rounds: it is always hot).
+  //: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.stoomleiding': () => (
     <g strokeLinejoin="round" strokeLinecap="round" transform="translate(0 10)">
       {/* The ceiling brackets */}
@@ -16,7 +16,7 @@ export default {
       <rect x="100" y="14" width="14" height="5" rx="1.5" fill={PAL.slate} />
       <path d="M13 18V52M107 18V52" stroke={PAL.slate} strokeWidth="3.4" />
       {/* The heat waves over the pipe */}
-      <Move kind="from" dy={14}>
+      <Move kind="rise" dy={14}>
         <path d={`${wave(28, 42)}${wave(40, 38)}${wave(80, 38)}${wave(92, 42)}`} fill="none" stroke={PAL.red} strokeWidth="3.4" />
       </Move>
       {/* The insulated pipe, running off both sides */}

@@ -4,12 +4,12 @@ import { Ground, Move, PAL, Shine } from '../kit';
 export default {
   // "volcontinu": around the clock — a big clock face cut in two: the left half night (dark blue with the
   // moon), the right half day (light, with the sun), one hand; beside it a factory chimney with a little
-  // smoke: the plant runs day and night. On the intro card the smoke keeps rising (three rounds).
+  // smoke: the plant runs day and night. On the intro card the smoke keeps rising: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.volcontinu': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={92} cy={105} rx={18} ry={3} />
       {/* The chimney with its smoke */}
-      <Move kind="from" dy={18}>
+      <Move kind="rise" dy={14}>
         <circle cx="96" cy="36" r="6" fill={PAL.mist} />
         <circle cx="102" cy="26" r="7.5" fill={PAL.mist} />
         <circle cx="96" cy="16" r="5" fill={PAL.mist} />

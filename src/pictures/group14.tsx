@@ -550,11 +550,11 @@ export default {
 
   // "het eten": the food — a hot plate of food: potatoes, vegetables and meat, steaming, with a
   // fork and knife
-  // On the intro card the steam rises up from behind the plate (three rounds).
+  // On the intro card the steam rises up from behind the plate: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.eten': () => (
     <g>
       <Ground cx={60} cy={96} rx={50} ry={6} />
-      <Move kind="from" dy={22}>
+      <Move kind="rise" dy={14}>
         <path d="M44 34Q38 26 44 18M60 32Q54 24 60 14M76 34Q70 26 76 18" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
       </Move>
       <ellipse cx="60" cy="74" rx="46" ry="22" fill={PAL.steel} />

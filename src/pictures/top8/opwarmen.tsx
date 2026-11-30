@@ -9,7 +9,7 @@ export default {
   // "opwarmen": to warm up (in a warm place, after working in the cold) — Jada in her thick navy thermal
   // jacket and a red knitted hat holds a hot drink in both hands, steam rising from it, in the warm
   // break room; behind her a window white with frost: outside it is freezing. On the intro card the steam
-  // keeps rising (three rounds).
+  // keeps rising: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.opwarmen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The frosted window behind her */}
@@ -34,7 +34,7 @@ export default {
       <path d="M58 37V43M64 37V43M70 37V43M76 37V43M82 37V43" stroke={PAL.red} strokeWidth="1.6" />
       <circle cx="70" cy="16" r="5" fill={PAL.redLight} />
       {/* The steam from the drink */}
-      <Move kind="from" dy={14}>
+      <Move kind="rise" dy={14}>
         <path d={`${steam(84, 70)}${steam(94, 68)}`} fill="none" stroke={PAL.line} strokeWidth="3" />
       </Move>
       {/* The mug in both hands */}

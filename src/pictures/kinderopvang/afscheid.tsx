@@ -24,7 +24,7 @@ function ChildHead({ x, y, r = 12, skin = SKIN.bram, hair = PAL.brown }: { x: nu
 export default {
   // "het afscheid": the goodbye — at the open door of the group, the parent (Henk) goes and waves; the
   // toddler in the room waves back with its hand up high.
-  // On the intro card both hands wave (waving: three rounds).
+  // On the intro card both hands wave to and fro (the owner, 30 November 2026).
   'w.afscheid': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={105} rx={50} ry={4} />
@@ -36,7 +36,7 @@ export default {
       {/* The parent (Henk) in the doorway, waving */}
       <rect x="20" y="64" width="26" height="41" rx="9" fill={PAL.navy} />
       <rect x="38" y="64" width="8" height="41" rx="4" fill={PAL.navyShade} />
-      <Move kind="turn" turn={-30} at={[24, 70]}>
+      <Move kind="wave" turn={-18} at={[24, 70]}>
         <path d="M24 70L18 50" stroke={PAL.navy} strokeWidth="7" />
         <circle cx="17" cy="46" r="5" fill={SKIN.henk[0]} />
       </Move>
@@ -51,7 +51,7 @@ export default {
         <rect x="76" y="68" width="22" height="28" rx="9" fill={PAL.purple} />
       </Shade>
       <path d="M95 74L100 88" stroke={PAL.purple} strokeWidth="6" />
-      <Move kind="turn" turn={30} at={[79, 74]}>
+      <Move kind="wave" turn={18} at={[79, 74]}>
         <path d="M79 74L72 56" stroke={PAL.purple} strokeWidth="6" />
         <circle cx="71" cy="52" r="4.6" fill={SKIN.amina[0]} />
       </Move>

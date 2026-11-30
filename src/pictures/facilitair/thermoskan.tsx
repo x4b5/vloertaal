@@ -5,12 +5,12 @@ export default {
   // "de thermoskan": the thermos jug — a tall, slim steel pump jug: a black pump top with a red push
   // button and a spout sticking out to the left, a black handle on the right, and steam from the spout
   // (the coffee stays hot).
-  // On the intro card the steam rises out of the spout (three rounds).
+  // On the intro card the steam rises out of the spout: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.thermoskan': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={28} ry={4} />
       {/* Steam from the spout (drawn first, so it comes up from behind the spout) */}
-      <Move kind="from" dy={22}>
+      <Move kind="rise" dy={14}>
         <path d="M14 26Q10 20 14 14Q18 8 14 2" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" opacity=".7" />
         <path d="M24 22Q20 16 24 10" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" opacity=".7" />
       </Move>

@@ -110,13 +110,13 @@ export default {
   },
 
   // "de pauze": the break — a hot mug of coffee, the hard hat put down beside it.
-  // Moves: the steam rises out of the coffee (three rounds: it keeps going).
+  // Moves: the steam rises out of the coffee: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.pauze': () => (
     <g>
       <Ground cx={58} cy={104} rx={44} ry={5} />
       <HardHat x={30} y={94} s={0.3} />
       {/* Steam: drawn before the mug, so the mug hides it as it rises out of the coffee */}
-      <Move kind="slow" dy={22}>
+      <Move kind="rise" dy={14}>
         <path d="M58 40Q52 32 58 24Q64 16 58 8M74 40Q68 32 74 24Q80 16 74 10" fill="none" stroke={PAL.mist} strokeWidth="4.5" strokeLinecap="round" />
       </Move>
       {/* Handle */}

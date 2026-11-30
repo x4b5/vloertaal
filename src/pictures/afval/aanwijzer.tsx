@@ -6,7 +6,7 @@ export default {
   // "de aanwijzer": the banksman (the person who guides the driver) — Bram in his hi-vis vest behind the back
   // of a bin lorry (the dark hopper and its reversing light, on the left), one hand raised, waving the driver
   // back towards him, with motion lines.
-  // On the intro card his hand waves (three rounds: he keeps guiding).
+  // On the intro card his hand waves to and fro: he keeps guiding (the owner, 30 November 2026).
   'w.aanwijzer': () => (
     <g strokeLinejoin="round">
       <Ground cx={26} cy={105} rx={20} ry={3.5} />
@@ -22,7 +22,7 @@ export default {
       {/* Bram, guiding */}
       <Bust who="bram" x={84} y={120} scale={0.74} expr="neutral" />
       <Motion x={42} y={38} dir={-120} spread={60} n={3} len={8} gap={20} color={PAL.line} />
-      <Move kind="turn" turn={-30} at={[60, 96]}>
+      <Move kind="wave" turn={-18} at={[60, 96]}>
         <Hand pose="open" x={46} y={68} rotate={-25} scale={0.68} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       </Move>
     </g>

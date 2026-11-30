@@ -4,7 +4,7 @@ import { Ground, Move, PAL, Shade, Shine } from '../kit';
 export default {
   // "het kopje": the cup — one white cup with a blue band and an ear-shaped handle, full of coffee, on
   // its saucer (no jug: that is "de koffie" and "de thermoskan").
-  // On the intro card the steam rises out of the coffee, three rounds (it is drawn behind the cup).
+  // On the intro card the steam rises out of the coffee: it dissolves as it rises, then comes again (the owner, 30 November 2026) (it is drawn behind the cup).
   'w.kopje': () => (
     <g strokeLinejoin="round">
       <Ground cx={58} cy={104} rx={48} ry={4} />
@@ -13,7 +13,7 @@ export default {
       <ellipse cx="58" cy="93" rx="48" ry="10" fill={PAL.white} />
       <ellipse cx="58" cy="93" rx="30" ry="5.4" fill={PAL.paper} />
       {/* A little steam (behind the cup, so it rises out of it) */}
-      <Move kind="from" dy={22}>
+      <Move kind="rise" dy={14}>
         <path d="M48 30Q44 24 48 18M66 30Q62 24 66 18" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" opacity=".6" />
       </Move>
       {/* The handle */}

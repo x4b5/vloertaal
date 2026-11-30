@@ -211,7 +211,7 @@ export default {
   ),
 
   // "de hitte": the heat — a hot sun over a thermometer that is red to the top
-  // On the intro card the heat waves rise from the ground, three rounds.
+  // On the intro card the heat waves rise from the ground: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.hitte': () => (
     <g>
       {/* The sun */}
@@ -234,7 +234,7 @@ export default {
       <circle cx="88" cy="90" r="10" fill={PAL.red} />
       <path d="M78 40H84M78 52H84M78 64H84" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
       {/* Heat waves */}
-      <Move kind="from" dy={22}>
+      <Move kind="rise" dy={14}>
         <g fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" opacity=".8">
           <path d="M18 92Q23 86 28 92T38 92T48 92" />
           <path d="M24 104Q29 98 34 104T44 104T54 104" />
