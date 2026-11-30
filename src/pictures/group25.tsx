@@ -448,11 +448,11 @@ export default {
   ),
 
   // "het lawaai": the noise — a loudspeaker blasting big red sound waves
-  // On the intro card the sound waves go out of the speaker, three rounds.
+  // On the intro card the sound waves go out of the speaker in pulses, each fading as it goes (the owner, 30 November 2026).
   'w.lawaai': () => (
     <g>
       {/* The sound waves (behind the speaker, so they come out of it) */}
-      <Move kind="from" dx={-22}>
+      <Move kind="pulse" dx={-10}>
         <g fill="none" stroke={PAL.red} strokeLinecap="round">
           <path d="M68 44Q76 60 68 76" strokeWidth="7" />
           <path d="M80 34Q94 60 80 86" strokeWidth="7" />

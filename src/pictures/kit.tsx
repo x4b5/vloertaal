@@ -403,7 +403,7 @@ export function Motion({ x, y, dir = -90, spread = 60, n = 3, len = 9, gap = 6, 
 }
 
 /** How a moving part moves (styles.css "Moving word pictures"): each is one CSS animation. */
-export type MoveKind = 'from' | 'slow' | 'fast' | 'drop' | 'then' | 'steps' | 'turn' | 'tip' | 'grow' | 'sag' | 'show' | 'wave' | 'rise';
+export type MoveKind = 'from' | 'slow' | 'fast' | 'drop' | 'then' | 'steps' | 'turn' | 'tip' | 'grow' | 'sag' | 'show' | 'wave' | 'rise' | 'pulse';
 
 /**
  * A moving part of a word picture (the owner's trial, 5 November 2026; docs/tekenstijl.md
@@ -428,7 +428,9 @@ export type MoveKind = 'from' | 'slow' | 'fast' | 'drop' | 'then' | 'steps' | 't
  *    comes to rest where it is drawn;
  *  - 'rise': steam or smoke comes up from `dy` units below, out of sight, and dissolves as it rises
  *    `dy` units above; then it comes again and stays where it is drawn. `late` starts it a moment
- *    later: two wisps, one `late`, keep the steam going instead of all starting again at once.
+ *    later: two wisps, one `late`, keep the steam going instead of all starting again at once;
+ *  - 'pulse': a sound goes out in three pulses: each wave starts out of sight at (dx, dy), at its
+ *    source, and fades as it goes out half that far the other way; the last one stays where it is drawn.
  * The <g> carries no transform attribute of its own (the animation would replace it): nest it.
  */
 export function Move({ kind, dx = 0, dy = 0, turn = 0, at, grow = 0.1, once = false, late = false, children }: {
@@ -445,7 +447,7 @@ export function Move({ kind, dx = 0, dy = 0, turn = 0, at, grow = 0.1, once = fa
   children: ReactNode;
 }) {
   const style: Record<string, string> = {};
-  if (kind === 'from' || kind === 'slow' || kind === 'fast' || kind === 'drop' || kind === 'then' || kind === 'steps' || kind === 'rise') Object.assign(style, { '--mv-dx': `${dx}px`, '--mv-dy': `${dy}px` });
+  if (kind === 'from' || kind === 'slow' || kind === 'fast' || kind === 'drop' || kind === 'then' || kind === 'steps' || kind === 'rise' || kind === 'pulse') Object.assign(style, { '--mv-dx': `${dx}px`, '--mv-dy': `${dy}px` });
   if (kind === 'turn' || kind === 'tip' || kind === 'wave') Object.assign(style, { '--mv-turn': `${turn}deg`, transformOrigin: `${at?.[0] ?? 60}px ${at?.[1] ?? 60}px` });
   if (kind === 'grow') style['--mv-grow'] = String(grow);
   if (kind === 'sag') style['--mv-sag'] = String(grow);

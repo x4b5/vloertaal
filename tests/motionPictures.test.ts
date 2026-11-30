@@ -178,7 +178,7 @@ describe('moving word pictures: the trial', () => {
   it('each moving word has a picture with a moving part', () => {
     for (const id of MOVING) {
       expect(words[id], id).toBeDefined();
-      expect(renderToStaticMarkup(createElement(words[id])), id).toMatch(/class="mv-(from|slow|fast|drop|then|steps|turn|tip|grow|sag|show|wave|rise)( mv-once)?( mv-late)?"/);
+      expect(renderToStaticMarkup(createElement(words[id])), id).toMatch(/class="mv-(from|slow|fast|drop|then|steps|turn|tip|grow|sag|show|wave|rise|pulse)( mv-once)?( mv-late)?"/);
     }
   });
 
@@ -257,7 +257,7 @@ describe('moving word pictures: the motion (styles.css)', () => {
   });
 
   it('every kind of moving part has its rule', () => {
-    for (const kind of ['from', 'slow', 'fast', 'drop', 'then', 'steps', 'turn', 'tip', 'grow', 'sag', 'show', 'wave', 'rise']) {
+    for (const kind of ['from', 'slow', 'fast', 'drop', 'then', 'steps', 'turn', 'tip', 'grow', 'sag', 'show', 'wave', 'rise', 'pulse']) {
       expect(animating.some((r) => r.sel.includes(`.mv-${kind}`)), kind).toBe(true);
     }
   });
@@ -307,9 +307,10 @@ describe('moving word pictures: the motion (styles.css)', () => {
       .flatMap((m) => m[1].split(',').map((x) => [parseFloat(x), m[2].trim()] as const));
     const hidden = (decl: string) => /opacity:\s*0(?![.\d])/.test(decl);
 
-    it('there is a wave and a rise', () => {
+    it('there is a wave, a rise and a pulse', () => {
       expect(cyclic.some((r) => r.sel.includes('.mv-wave'))).toBe(true);
       expect(cyclic.some((r) => r.sel.includes('.mv-rise'))).toBe(true);
+      expect(cyclic.some((r) => r.sel.includes('.mv-pulse'))).toBe(true);
     });
 
     it('plays one round, under 5 s with its start, never loops, ends on the still picture', () => {
@@ -346,6 +347,22 @@ describe('moving word pictures: the motion (styles.css)', () => {
       const signs = stops.slice(1, -1).map(([, d]) => (/calc\(var\(--mv-turn[^)]*\)\s*\*\s*-/.test(d) ? -1 : 1));
       expect(signs, name).toContain(1);
       expect(signs, name).toContain(-1);
+    });
+
+    it('a sound goes out in pulses: each wave starts out of sight at its source and fades as it goes out', () => {
+      const name = /animation\s*:\s*([\w-]+)/.exec(cyclic.find((r) => r.sel.includes('.mv-pulse'))!.body)![1];
+      const stops = stopsOf(name);
+      expect(hidden(stops[0][1]), name).toBe(true);
+      // Three pulses: out of sight at the start and between them.
+      expect(stops.filter(([, d]) => hidden(d)).length, name).toBeGreaterThanOrEqual(5);
+    });
+
+    it('a beep, a noise and a message to listen to come in pulses (the owner, 30 November 2026)', async () => {
+      const { IntroCard } = await import('../src/components/Exercises');
+      for (const id of ['w.piepen', 'w.piep', 'w.lawaai', 'w.beluisteren']) {
+        const html = renderToStaticMarkup(createElement(IntroCard as never, { ex: { kind: 'intro', word: allWords.find((x) => x.id === id)! }, onAnswer: () => {} } as never));
+        expect(html, id).toContain('class="mv-pulse');
+      }
     });
 
     it('steam comes up out of sight and dissolves as it rises: never seen to jump back down', () => {

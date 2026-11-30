@@ -6,12 +6,12 @@ export default {
   // "beluisteren": to listen to (a message) — Bram holds his phone up to his ear and listens, his head
   // tilted to it; the phone's screen shows the voicemail sign (two rings joined by a line) and the
   // sound waves go from the phone to his ear.
-  // On the intro card the waves come from the phone to his ear (three rounds: he listens).
+  // On the intro card the waves go from the phone to his ear in pulses, each fading as it goes (he listens; the owner, 30 November 2026).
   'w.beluisteren': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="bram" x={44} y={126} scale={0.74} expr="thinking" tilt={8} bold />
       {/* The sound, from the phone to his ear */}
-      <Move kind="from" dx={18}>
+      <Move kind="pulse" dx={10}>
         <path d="M74 44A12 12 0 0 0 74 62M67 38A20 20 0 0 0 67 68" fill="none" stroke={PAL.sky} strokeWidth="4" />
       </Move>
       {/* His hand holding the phone up beside his head */}

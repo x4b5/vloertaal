@@ -1745,6 +1745,9 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .intro-card .word-pic .mv-wave { animation: mvW-wave 2.6s ease-in-out 0.4s 1 backwards; }
 .intro-card .word-pic .mv-rise { animation: mvW-rise 3.6s linear 0.4s 1 backwards; }
 .intro-card .word-pic .mv-rise.mv-late { animation: mvW-rise 3.6s linear 1.2s 1 backwards; }
+/* - pulse: a sound in three pulses: a wave starts unseen at its source, goes out and fades; the
+     third stays (3.6 s). */
+.intro-card .word-pic .mv-pulse { animation: mvW-pulse 3.6s ease-out 0.4s 1 backwards; }
 @keyframes mvW-wave {
   0% { transform: none; }
   16% { transform: rotate(var(--mv-turn, 18deg)); }
@@ -1752,6 +1755,17 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   60% { transform: rotate(var(--mv-turn, 18deg)); }
   82% { transform: rotate(calc(var(--mv-turn, 18deg) * -0.6)); }
   100% { transform: none; }
+}
+@keyframes mvW-pulse {
+  0% { transform: translate(var(--mv-dx, 0px), var(--mv-dy, 0px)); opacity: 0; }
+  12% { opacity: 1; }
+  30% { transform: translate(calc(var(--mv-dx, 0px) * -0.5), calc(var(--mv-dy, 0px) * -0.5)); opacity: 0; }
+  31% { transform: translate(var(--mv-dx, 0px), var(--mv-dy, 0px)); opacity: 0; }
+  43% { opacity: 1; }
+  61% { transform: translate(calc(var(--mv-dx, 0px) * -0.5), calc(var(--mv-dy, 0px) * -0.5)); opacity: 0; }
+  62% { transform: translate(var(--mv-dx, 0px), var(--mv-dy, 0px)); opacity: 0; }
+  74% { opacity: 1; }
+  100% { transform: none; opacity: 1; }
 }
 @keyframes mvW-rise {
   0% { transform: translateY(var(--mv-dy, 12px)); opacity: 0; }
