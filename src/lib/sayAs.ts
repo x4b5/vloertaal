@@ -12,8 +12,9 @@ const ALONE: Record<string, string> = { tot: 'tot!', wc: 'wee cee', digid: 'die-
 // A tile fixed again later gets a higher take: "wee-cee" still came out English (take 7).
 const TILE_TAKE: Record<string, number> = { wc: 8 };
 // Tiles whose recording came out wrong by chance ("ben", or English "trap"): recorded again as
-// they are written (the owner listened, 8 November 2026).
-const REDO = new Set(['ben', 'heb', 'per', 'trap', 'band']);
+// they are written (the owner listened, 8 November 2026). "de" too (1 December 2026): Daniel said
+// it as the letter D ("dee"); the same word recorded again as written came out right.
+const REDO = new Set(['ben', 'heb', 'per', 'trap', 'band', 'de']);
 
 const APP = /\b(groeps|vertaal)?app(en|e|je|jes|t|te|s)?\b/gi;
 

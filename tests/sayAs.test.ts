@@ -74,7 +74,7 @@ describe('a word that reads as an abbreviation when it stands alone (the owner, 
   });
 
   it('records again the tiles that came out wrong, as they are written', () => {
-    for (const t of ['ben', 'heb', 'per', 'trap', 'band']) {
+    for (const t of ['ben', 'heb', 'per', 'trap', 'band', 'de']) {
       expect(sayAs(t)).toBe(t);
       expect(minTake(t)).toBe(ALONE_TAKE);
     }
