@@ -94,6 +94,9 @@ let root: Root | null = null;
 const render = (node: ReactNode) => {
   // The links for search engines under the splash (src/lib/siteLinks.ts): the app has its own ways.
   document.getElementById('site-links')?.remove();
+  // From here on the app's own screens handle what breaks (Crashed, BootFailed): index.html's
+  // splash no longer turns an error of a start file into its own "Er ging iets mis" (vite.config.ts bootRetry).
+  (window as { vloertaalDrawn?: boolean }).vloertaalDrawn = true;
   root ??= createRoot(document.getElementById('root')!);
   // A coach's demonstration: its bar above every screen, also above a screen that broke (src/lib/demo.ts).
   root.render(<StrictMode>{demoOn() && <DemoBar />}<Crashed>{node}</Crashed></StrictMode>);
