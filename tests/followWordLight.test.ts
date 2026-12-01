@@ -249,9 +249,10 @@ describe('followWordLight', () => {
 
     it('keeps "Hallo," lit through the breath, where the guess had moved on to "ik"', () => {
       const guess = wordTimes(HELLO, 2000);
-      // At 845 ms the guess (over the 2 s the made-up clip reports) is on "ik"; the voice still breathes.
-      expect(wordAt(guess, 845)).toBe(1);
-      expect(litAt(845)).toBe(0);
+      // At 850 ms the guess (over the 2 s the made-up clip reports) is on "ik"; the voice still breathes.
+      // (The guess counts a breath after a comma since 1 December 2026 and is close: ik at ~847 ms.)
+      expect(wordAt(guess, 850)).toBe(1);
+      expect(litAt(850)).toBe(0);
     });
 
     it('lights "ik" when the voice says it', () => {

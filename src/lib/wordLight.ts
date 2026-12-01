@@ -25,13 +25,26 @@ const VOWEL_RUN = /[aeiouyáàâäéèêëíìîïóòôöúùûü]+/giu;
 /** A word before one of these is followed by a pause of the voice. */
 const PAUSE_AFTER = /[,.;:!?…]$/u;
 
-/** How long that pause is, in beats (a word is at least one beat). */
+/** How long that pause is, in beats (a word is at least one beat), for guessing a line's length. */
 const PAUSE_BEATS = 0.5;
 
+/**
+ * The pauses as the recordings really make them (1 December 2026, fitted on 1800 lines of Daniel
+ * and Thijmen measured by scripts/voices/word-times.py, checked on Hans): a breath after a comma is
+ * about two beats, after a full stop or question mark inside a line about one and a half. With the
+ * old half beat for both, a word started on average 131 ms off; with these 78 ms (Hans: 152 → 87).
+ */
+const COMMA_BEATS = 2;
+const STOP_BEATS = 1.5;
+const COMMA_AFTER = /[,;:]$/u;
+
+/** A recording ends with a little silence after its last word: this long, at most 15% of the line. */
+const TAIL_MS = 200;
+
 /** The beats of one word: its vowel runs (at least 1, so "3" and "st" count) plus the pause after it. */
-function beatsOf(word: string): number {
+function beatsOf(word: string, comma = PAUSE_BEATS, stop = PAUSE_BEATS): number {
   const runs = word.match(VOWEL_RUN)?.length ?? 0;
-  return Math.max(1, runs) + (PAUSE_AFTER.test(word) ? PAUSE_BEATS : 0);
+  return Math.max(1, runs) + (!PAUSE_AFTER.test(word) ? 0 : COMMA_AFTER.test(word) ? comma : stop);
 }
 
 /** The words of a line, as they are lit: split on spaces, punctuation kept on the word. */
@@ -61,9 +74,10 @@ export function guessMs(text: string, slow: boolean): number {
 export function wordTimes(text: string, totalMs: number): readonly WordTime[] {
   const words = wordsOf(text);
   if (!words.length) return [];
-  const beats = words.map(beatsOf);
+  const beats = words.map((word) => beatsOf(word, COMMA_BEATS, STOP_BEATS));
   const all = beats.reduce((sum, b) => sum + b, 0);
-  const perBeat = totalMs / all;
+  // The words are shared out over the line without its closing silence; the last word stays lit through it.
+  const perBeat = (totalMs - Math.min(TAIL_MS, totalMs * 0.15)) / all;
   let before = 0;
   return words.map((word, i) => {
     const start = before * perBeat;

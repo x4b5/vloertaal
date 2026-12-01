@@ -40,18 +40,26 @@ describe('wordTimes: when each word is said', () => {
   });
 
   it('is slower when the sound is longer: the same shares, stretched over the longer time', () => {
+    // The words share the line without its closing silence (200 ms); the last word stays lit through it.
     const fast = wordTimes(SENTENCE, 2000);
     const slow = wordTimes(SENTENCE, 4000);
     fast.forEach((w, i) => {
-      expect(slow[i].start).toBeCloseTo(w.start * 2, 5);
-      expect(slow[i].end).toBeCloseTo(w.end * 2, 5);
+      expect(slow[i].start / 3800).toBeCloseTo(w.start / 1800, 5);
+      if (i < fast.length - 1) expect(slow[i].end / 3800).toBeCloseTo(w.end / 1800, 5);
     });
+    expect(slow[slow.length - 1].end).toBe(4000);
   });
 
   it('counts a Dutch word by its sounds, not its letters (ij, oe, aa are one beat each)', () => {
     const [kort, lang] = wordTimes('mijn proeftijd', 2000);
-    // "mijn" is one beat, "proeftijd" two: the long word gets about twice the time.
-    expect((lang.end - lang.start) / (kort.end - kort.start)).toBeCloseTo(2, 1);
+    // "mijn" is one beat, "proeftijd" two: the long word gets about twice the time (its closing silence aside).
+    expect((lang.end - 200 - lang.start) / (kort.end - kort.start)).toBeCloseTo(2, 1);
+  });
+
+  it('counts the breath after a comma longer than after a full stop inside a line (measured, 1 December 2026)', () => {
+    const comma = wordTimes('Ja, ik kom', 2000)[1].start;
+    const stop = wordTimes('Ja. Ik kom', 2000)[1].start;
+    expect(comma).toBeGreaterThan(stop);
   });
 
   it('gives nothing for an empty line, and never a word of zero length', () => {
