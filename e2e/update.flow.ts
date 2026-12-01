@@ -170,6 +170,18 @@ test('the start file does not come: the splash says so, with Try again', async (
   await expect(page.locator('.home3 button.bay-card')).toBeVisible();
 });
 
+test('the start file comes but breaks while it runs: "Er ging iets mis", with Try again', async ({ page, context }) => {
+  // An old browser that cannot read the file, a module that throws at load: React never draws.
+  await context.route(/\/assets\/index-[\w-]+\.js$/, (route) => route.fulfill({ contentType: 'text/javascript', body: 'throw new Error("e2e: broken start file");' }));
+  await openAsLearner(page);
+  await expect(page.locator('.boot-splash .boot-retry')).toBeVisible();
+  await expect(page.locator('.boot-splash .boot-failed')).toContainText('Er ging iets mis');
+  await expect(page.locator('.boot-splash .boot-failed [lang="tr"]')).toBeVisible();
+  await context.unroute(/\/assets\/index-[\w-]+\.js$/);
+  await page.locator('.boot-splash .boot-retry').click();
+  await expect(page.locator('.home3 button.bay-card')).toBeVisible();
+});
+
 test('a help-language sector file that does not come: Try again, not a blank page', async ({ page, context }) => {
   // The greenhouse lesson needs every sector file of the help language (src/lib/workNeed.ts).
   await context.route(/\/assets\/tr-horticulture-[\w-]+\.js$/, (route) => route.abort());

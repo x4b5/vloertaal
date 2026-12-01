@@ -28,7 +28,8 @@ import { TIP_PAGES, tipPage, tipsIndexPage } from './src/lib/tipPages';
 import { TOPIC_PAGES, topicPage, topicsIndexPage } from './src/lib/topicPages';
 import { packVoices } from './src/lib/voicesIndex';
 import { langTag, languageMeta, NL_META } from './src/i18n/meta';
-import { uiEn } from './src/i18n/types';
+import { uiEn, type LangCode } from './src/i18n/types';
+import { packText } from './src/lib/pageTexts';
 
 /**
  * The app's stylesheet does not block the first paint: index.html's inline splash (logo, ink on
@@ -55,14 +56,23 @@ function nonBlockingCss(): Plugin {
  * ("Niet geladen. Is er internet?" in Dutch and the help language, from src/i18n/meta.ts) with its
  * "Try again" button, and reloads by itself when the phone is back online. A few lines in
  * index.html, run only when the start file fails (the script's onerror).
+ *
+ * The start file came but broke while it ran, before React drew anything (1 December 2026: an old
+ * browser that cannot read a line of it, a module that throws at load): the same splash with
+ * "Er ging iets mis. Je voortgang is bewaard." (src/components/Splash.tsx CrashedScreen) and the
+ * same button. Only an error of one of the app's own files (/assets/) counts, and only until
+ * src/main.tsx draws its first screen (window.vloertaalDrawn): after that its own screens take over.
  */
 export function bootRetryScript(): string {
-  const t = (m: { code: string; dir: string; ui: { loadFailed: string; retry: string } }) => [m.ui.loadFailed, m.ui.retry, langTag(m.code), m.dir];
-  const texts = Object.fromEntries([...languageMeta, NL_META].map((m) => [m.code, t(m)]));
-  texts.en = [uiEn.loadFailed, uiEn.retry, 'en', 'ltr'];
+  const t = (m: { code: string; dir: string; ui: { loadFailed: string; retry: string } }, crashed: string) => [m.ui.loadFailed, m.ui.retry, langTag(m.code), m.dir, crashed];
+  const texts = Object.fromEntries([
+    ...languageMeta.map((m) => [m.code, t(m, packText(m.code as LangCode).ui('crashed'))]),
+    [NL_META.code, t(NL_META, 'Er ging iets mis. Je voortgang is bewaard.')],
+  ]);
+  texts.en = [uiEn.loadFailed, uiEn.retry, 'en', 'ltr', uiEn.crashed];
   // Splash.tsx: the RestartIcon (src/components/Icons.tsx) at 28 px.
   const icon = '<svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.6 12a7.4 7.4 0 1 0 2.2-5.3M6.4 2.8v4.4h4.4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  return `<script>function vloertaalBootFailed(){try{var s=document.querySelector('.boot-splash');if(!s||s.querySelector('.boot-retry'))return;var p=null;try{p=JSON.parse(localStorage.getItem('vloertaal:v1')||'null')}catch(e){}var T=${JSON.stringify(texts)},c=p&&p.helpLang,n=T.nl,h=c==='nl'?null:T[c]||T.en,q=document.createElement('p'),b=document.createElement('button'),l=n[1]+(h?' · '+h[1]:''),r=function(){location.reload()},line=function(x){var e=document.createElement('span');e.lang=x[2];e.dir=x[3];e.textContent=x[0];q.appendChild(e)};s.removeAttribute('aria-busy');q.className='boot-failed';q.setAttribute('role','alert');line(n);if(h)line(h);b.type='button';b.className='boot-retry';b.setAttribute('aria-label',l);b.title=l;b.innerHTML=${JSON.stringify(icon)};b.onclick=r;s.appendChild(q);s.appendChild(b);window.addEventListener('online',r)}catch(e){}}</script>`;
+  return `<script>function vloertaalBootFailed(k){try{var s=document.querySelector('.boot-splash');if(!s||s.querySelector('.boot-retry'))return;var p=null;try{p=JSON.parse(localStorage.getItem('vloertaal:v1')||'null')}catch(e){}var T=${JSON.stringify(texts)},c=p&&p.helpLang,n=T.nl,h=c==='nl'?null:T[c]||T.en,q=document.createElement('p'),b=document.createElement('button'),l=n[1]+(h?' · '+h[1]:''),r=function(){location.reload()},line=function(x){var e=document.createElement('span');e.lang=x[2];e.dir=x[3];e.textContent=x[k?4:0];q.appendChild(e)};s.removeAttribute('aria-busy');q.className='boot-failed';q.setAttribute('role','alert');line(n);if(h)line(h);b.type='button';b.className='boot-retry';b.setAttribute('aria-label',l);b.title=l;b.innerHTML=${JSON.stringify(icon)};b.onclick=r;s.appendChild(q);s.appendChild(b);window.addEventListener('online',r)}catch(e){}}window.addEventListener('error',function(e){if(!window.vloertaalDrawn&&/\\/assets\\//.test(e&&e.filename||''))vloertaalBootFailed(1)})</script>`;
 }
 
 function bootRetry(): Plugin {
