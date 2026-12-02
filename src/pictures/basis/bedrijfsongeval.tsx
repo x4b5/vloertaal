@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, Ground, Move, PAL, Shine } from '../kit';
+import { ExclaimMark, Ground, Move, PAL } from '../kit';
+import { HardHat } from '../gear';
 
 export default {
   // "het bedrijfsongeval": the accident at work — a yellow warning triangle with an exclamation mark,
@@ -13,12 +14,7 @@ export default {
       <ExclaimMark x={72} y={52} size={30} color={PAL.ink} />
       <Ground cx={58} cy={104} rx={50} ry={4.5} />
       {/* The hard hat, lying on the floor */}
-      <g transform="rotate(-16 92 92)">
-        <path d="M76 98Q76 78 92 78Q108 78 108 98Z" fill={PAL.yellow} />
-        <path d="M96 79Q108 82 108 98H98Z" fill={PAL.yellowShade} />
-        <rect x="72" y="96" width="40" height="6" rx="3" fill={PAL.yellowShade} />
-        <Shine d="M81 92Q82 84 89 82" color={PAL.yellowShine} width={3} opacity={0.9} />
-      </g>
+      <HardHat x={92} y={96} s={0.43} rotate={-16} />
       {/* The ladder: it falls over from standing (pivot on its foot) */}
       <Move kind="tip" turn={-75} at={[14, 100]} once>
         <g transform="rotate(-8 14 100)">

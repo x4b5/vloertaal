@@ -1,16 +1,27 @@
 import type { JSX } from 'react';
-import { CastHead } from '../components/Characters';
-import { Arrow, Box, Ground, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow, Box, Ground, Move, PAL, SKIN, Shade, Shine, limb, r1, type Pt } from './kit';
+import { Forklift } from './gear';
 
 /** Word pictures, group 4 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
-/** The cast's head in its 120 x 140 box, neck base placed at (x, y). */
-function Head({ who, x, y, s }: { who: 'bram'; x: number; y: number; s: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -92)`}>
-      <CastHead who={who} expr="pleased" />
-    </g>
-  );
+/*
+ * "tillen" in style B: a worker seen from the side, facing right, in the safe lifting pose. The
+ * torso is a straight slab leaning 20 degrees forward from the hip; `T(t, s)` is a point `t` units
+ * up the spine from the hip and `s` units to the front of the body.
+ */
+const LIFT_HIP: Pt = [45, 70];
+const LIFT_LEAN = (20 * Math.PI) / 180;
+const LIFT_TORSO = 29;
+const T = (t: number, s: number): Pt => [
+  LIFT_HIP[0] + Math.sin(LIFT_LEAN) * t + Math.cos(LIFT_LEAN) * s,
+  LIFT_HIP[1] - Math.cos(LIFT_LEAN) * t + Math.sin(LIFT_LEAN) * s,
+];
+const pt = (p: Pt) => `${r1(p[0])} ${r1(p[1])}`;
+/** The torso between t0 and t1 up the spine, from s0 (back) to s1 (front, a little narrower at the top). */
+function Slab({ t0, t1, fill, s0 = -5.5, s1 = 6.5 }: { t0: number; t1: number; fill: string; s0?: number; s1?: number }) {
+  const f = (t: number) => s1 - 0.5 * (t / LIFT_TORSO);
+  const d = `M${[T(t0, s0), T(t1, s0), T(t1, f(t1)), T(t0, f(t0))].map(pt).join('L')}Z`;
+  return <path d={d} fill={fill} stroke={fill} strokeWidth="1.6" strokeLinejoin="round" />;
 }
 
 /** A flat cardboard box seen from the front (for on a shelf): front, shade side, tape. */
@@ -123,40 +134,14 @@ export default {
     </g>
   ),
 
-  // "de heftruck": the forklift — a yellow forklift carrying a box on its forks
+  // "de heftruck": the forklift — a yellow counterbalance forklift with a box on a pallet on its
+  // forks; the mast with its chain, the overhead guard with a beacon and the heavy counterweight say
+  // "forklift", not "toy truck". On the intro card the forks come down the mast with the load.
   // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
   'w.heftruck': () => (
     <g>
-      <Ground cx={60} cy={106} rx={50} ry={4.5} />
-      {/* Overhead guard (light steel so it reads on the dark card too) */}
-      <path d="M53 64L57 24M94 56V24" stroke={PAL.steel} strokeWidth="5.5" strokeLinecap="round" />
-      <rect x="50" y="18" width="50" height="8" rx="3.5" fill={PAL.mist} />
-      <rect x="50" y="23" width="50" height="3" rx="1.5" fill={PAL.steel} />
-      {/* Seat and steering */}
-      <path d="M74 64V48Q74 44 78 44H84Q88 44 88 48V58" fill={PAL.blue} />
-      <path d="M62 66L60 52" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />
-      <rect x="52" y="48" width="14" height="5" rx="2.5" fill={PAL.steel} transform="rotate(-15 59 50)" />
-      {/* Body and counterweight */}
-      <Shade color={PAL.yellowShade} opacity={1} at={[112, 80, 16, 40]}>
-        <path d="M42 70Q42 64 48 64H84V56Q84 52 90 52H100Q106 52 106 58V90Q106 96 100 96H48Q42 96 42 90Z" fill={PAL.yellow} />
-      </Shade>
-      <Shine d="M48 70H78" color={PAL.yellowShine} width={3.5} opacity={0.9} />
-      {/* Mast and forks (light steel, shade on the right) */}
-      <rect x="31" y="14" width="11" height="86" rx="3" fill={PAL.mist} />
-      <rect x="37" y="14" width="5" height="86" rx="2.5" fill={PAL.steel} />
-      {/* On the intro card the forks come down the mast with the load (docs/tekenstijl.md "Beweging") */}
-      <Move kind="from" dy={-40} once>
-        <rect x="26" y="64" width="9" height="36" rx="2.5" fill={PAL.steel} />
-        <rect x="7" y="94" width="29" height="6" rx="3" fill={PAL.steel} />
-        {/* The load */}
-        <Box x={9} y={68} w={22} h={27} depth={0} tape={false} />
-        <rect x="18" y="68" width="5" height="10" fill="#f6dcae" />
-      </Move>
-      {/* Wheels: dark tyres with big light hubs */}
-      <circle cx="56" cy="94" r="12" fill={PAL.slateDark} />
-      <circle cx="56" cy="94" r="6.5" fill={PAL.mist} />
-      <circle cx="94" cy="96" r="10" fill={PAL.slateDark} />
-      <circle cx="94" cy="96" r="5.5" fill={PAL.mist} />
+      <Ground cx={62} cy={104} rx={52} ry={4} />
+      <Forklift lift />
     </g>
   ),
 
@@ -261,52 +246,65 @@ export default {
     </g>
   ),
 
-  // "tillen": to lift — the safe way (the owner's request, 5 November 2026; until then Bram held
-  // the box high above his head, a risky way to lift): Bram, seen from the side, stands up
-  // straight with the box close to his body, at his hips; grey lines under the box say it came up.
-  // On the intro card (docs/tekenstijl.md "Beweging") he lifts it: from a squat, knees bent, back
-  // straight, hands at the box on the floor, up to standing. Each joint turns back into this
-  // standing pose around its own point (ankle, knee, hip, shoulder, neck), the parts nested so
-  // that they stay joined.
-  // Once and slowly (standing up: it happens once).
-  'w.tillen': () => (
-    <g>
-      <Ground cx={66} cy={105} rx={34} ry={3.5} />
-      <Move kind="show" once>
-        <path d="M70 78V84M76 78V87M82 78V84" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" opacity=".75" />
-      </Move>
-      {/* Ankle → shin → knee → thigh → hip → back → shoulder → arm and box; and the head */}
-      <Move kind="turn" turn={60} at={[52, 100]}>
-        <path d="M52 100L52 80" stroke={PAL.navy} strokeWidth="11" strokeLinecap="round" />
-        <Move kind="turn" turn={-145} at={[52, 80]}>
-          <Move kind="turn" turn={125} at={[52, 60]}>
-            <Move kind="turn" turn={-25} at={[52, 34]}>
-              <path d="M52 26V36" stroke={SKIN.bram[1]} strokeWidth="8" strokeLinecap="round" />
-              <Head who="bram" x={52} y={33} s={0.34} />
-            </Move>
-            <Shade color={PAL.orangeShade} opacity={1} at={[64, 48, 6, 22]}>
-              <rect x="42" y="31" width="20" height="33" rx="9" fill={PAL.orange} />
-            </Shade>
-            <path d="M43 52H61" stroke={PAL.paper} strokeWidth="3.4" />
-            <Move kind="turn" turn={-40} at={[54, 40]}>
-              <Box x={63} y={50} w={26} h={20} depth={8} />
-              <path d="M54 40L53 58L66 68" stroke={PAL.orange} strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-              <path d="M56 46L55.4 56" stroke={PAL.orangeShade} strokeWidth="2" strokeLinecap="round" opacity=".7" />
-              <circle cx="68" cy="68" r="4.6" fill={SKIN.bram[0]} />
-            </Move>
+  // "tillen": to lift — the safe way (the owner's request, 5 November 2026; redrawn in style B on
+  // 2 December 2026): a worker in a blue shirt and a hi-vis vest, seen from the side, squats with the
+  // knees bent and the back straight, the box close to the body, and lifts it with the legs: the up
+  // arrow. On the intro card the arrow goes up beside him, once and slowly (it happens once).
+  'w.tillen': () => {
+    const [skin, shade] = SKIN.bram;
+    const shoulder = T(LIFT_TORSO - 3, 0.5);
+    const elbow: Pt = [59.5, 58.5];
+    const hand: Pt = [65.5, 70.5];
+    return (
+      <g>
+        <Ground cx={64} cy={105} rx={34} ry={3.5} />
+        <g transform="translate(64 105) scale(1.1) translate(-64 -105)">
+          {/* The far leg and shoe */}
+          <path d={limb([49.5, 99], [62.5, 81.6], 6.2, 6.6)} fill={PAL.navyShade} />
+          <path d={limb([43, 70.5], [62.5, 81.6], 8.6, 6.6)} fill={PAL.navyShade} />
+          <path d="M46 98.6H57.6Q62 98.6 62.6 102.4V105H46Z" fill={PAL.slateDark} />
+          {/* The torso: blue shirt, hi-vis vest with a silver band, the back straight */}
+          <Slab t0={0} t1={LIFT_TORSO + 1.5} fill={PAL.blue} s0={-5} s1={6.2} />
+          <Slab t0={0} t1={LIFT_TORSO - 5} fill={PAL.orange} />
+          <Slab t0={0} t1={LIFT_TORSO - 5} fill={PAL.orangeShade} s0={2.8} s1={6.5} />
+          <Slab t0={8} t1={11.4} fill={PAL.silver} />
+          <Slab t0={8} t1={9.2} fill={PAL.silverShade} />
+          {/* Neck and head (about 1 : 6.5), looking ahead */}
+          <path d={limb(T(LIFT_TORSO - 1, 1.5), [58.6, 39], 4.6, 4.6)} fill={shade} />
+          <g transform="translate(-2 6.4)">
+            <path d="M55.4 27.6Q55 21 61.4 20.8Q67.2 21 67.6 26.4L68.2 29.2L69 30.8L67.8 31.4Q67.6 35.4 64.2 35.8L60.4 36Q56 35.2 55.6 31Z" fill={skin} />
+            <path d="M55.2 28.6Q54.6 20 61.6 20Q67.6 20.2 67.8 25.2Q64.2 23.8 61.2 24.6L60.4 28.6Q58.6 27.2 57.4 31Z" fill={PAL.brown} />
+            <ellipse cx="59.2" cy="29.6" rx="1.3" ry="1.9" fill={shade} />
+            <ellipse cx="64.8" cy="28.4" rx=".85" ry="1" fill={PAL.ink} />
+            <path d="M63.4 26.4L66.2 26.2" stroke={PAL.brown} strokeWidth="1.2" strokeLinecap="round" />
+            <path d="M65.2 33H66.8" stroke={shade} strokeWidth="1.2" strokeLinecap="round" />
+          </g>
+          {/* The box, close to the body */}
+          <rect x="58" y="53" width="27" height="22" rx="1" fill={PAL.card} />
+          <rect x="77" y="53" width="8" height="22" fill={PAL.cardShade} />
+          <rect x="67.5" y="53" width="5" height="8" fill={PAL.tape} />
+          {/* The near leg: work trousers with a knee-pad pocket and a thigh pocket */}
+          <path d={limb([52.5, 99], [66, 81], 6.6, 7.2)} fill={PAL.navy} />
+          <path d={limb(LIFT_HIP, [66, 81], 9.4, 7.4)} fill={PAL.navy} />
+          <rect x="62" y="78" width="7.4" height="9.4" rx="1.4" fill={PAL.navyShade} transform="rotate(-36 65.7 82.7)" />
+          <path d="M49.6 74.4L57.6 78.6" stroke={PAL.navyShade} strokeWidth="1.3" strokeLinecap="round" />
+          {/* Safety shoe: toe cap and thick sole */}
+          <path d="M48.6 98.4H60.2Q66.8 98.4 67.4 102.2V103.4H48.6Z" fill={PAL.slate} />
+          <rect x="48" y="102.6" width="20" height="2.8" rx="1" fill={PAL.slateDark} />
+          {/* The near arm: sleeve with a seam, a gloved hand at the box */}
+          <path d={limb(shoulder, elbow, 5.6, 5.2)} fill={PAL.blue} />
+          <path d={limb(elbow, hand, 5.2, 4.8)} fill={PAL.blue} />
+          <path d={`M${pt(T(LIFT_TORSO - 6, 4))}L58.8 55`} stroke={PAL.blueShade} strokeWidth="1.3" strokeLinecap="round" />
+          <rect x="63" y="69" width="7.4" height="6.2" rx="2" fill={PAL.coat} transform="rotate(-14 66.7 72.1)" />
+          {/* Up: lift with the legs */}
+          <Move kind="from" dy={22} once>
+            <path d="M97 80V56" stroke={PAL.sky} strokeWidth="4.6" strokeLinecap="round" />
+            <path d="M90.6 61L97 52.6L103.4 61Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="2.6" strokeLinejoin="round" />
           </Move>
-        </Move>
-      </Move>
-      {/* The thigh once more, on top (the same joints): in the squat it lies in front of the body */}
-      <Move kind="turn" turn={60} at={[52, 100]}>
-        <Move kind="turn" turn={-145} at={[52, 80]}>
-          <path d="M52 80L52 63" stroke={PAL.navy} strokeWidth="12" strokeLinecap="round" />
-        </Move>
-      </Move>
-      {/* The shoe stays on the floor */}
-      <rect x="47" y="98" width="20" height="8" rx="4" fill={PAL.slateDark} />
-    </g>
-  ),
+        </g>
+      </g>
+    );
+  },
 
   // "pakken": to take — a hand grabs one tomato and takes it out of a full crate
   // On the intro card: the hand lifts the tomato up out of the crate.

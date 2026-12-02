@@ -1,6 +1,26 @@
 # Tekenstijl: word pictures
 
-Every word gets an original flat-vector picture that looks as if it came out of the same box as the cast (Bram, Amina, Henk, Jada; `src/components/Characters.tsx`). Build pictures from the blocks in `src/pictures/kit.tsx` wherever possible. Check them on the review page `/?shot=pictures` (dev server), in light and dark mode.
+Every word gets an original flat-vector picture that looks as if it came out of the same box as the cast (Bram, Amina, Henk, Jada; `src/components/Characters.tsx`). Build pictures from the blocks in `src/pictures/kit.tsx` and the work gear in `src/pictures/gear.tsx` wherever possible. Check them on the review page `/?shot=pictures` (dev server), in light and dark mode.
+
+## Style B "Volwassener" (2 December 2026)
+
+The owner found the pictures too cartoony. A style study compared three directions (now, "Strakker",
+"Volwassener"); the owner chose **B · Volwassener**. The goal is **recognisability**: a learner must see
+at once, also at 48 px, *which* object or action a picture shows (a helmet, not a cap; work gloves, not
+oven mitts; a forklift, not a toy truck; lifting, not carrying). So:
+
+- **De-puffed shapes**: corner radius 1–2 (a little more only where the real thing is round), no pill
+  shapes (no `rx` of half the height on a bar, a finger or a brim). Realistic proportions.
+- **Slightly calmer colours**: the same families as before, a little less saturated (the palette below).
+- **The detail that identifies the thing, nothing that only decorates.** Ask "what tells this apart
+  from its look-alike?" and draw that: the harness and ratchet under a hard hat, the grip coating on a
+  glove's palm, the steel toe cap and thick sole of a safety boot, the silver bands and ID holder of a
+  hi-vis vest, the mast chain and counterweight of a forklift, bent knees and a straight back for
+  lifting. Leave out what the eye does not need to name it (logos, stitching everywhere, texture).
+
+Rolled out in steps: first the palette and the shared work gear (`gear.tsx`) with the pictures of the
+study (de helm, de handschoenen, het hesje, de heftruck, tillen); the cast (`Characters.tsx`, `Bust`)
+follows later and keeps its own colours until then.
 
 ## Canvas
 
@@ -8,34 +28,57 @@ Every word gets an original flat-vector picture that looks as if it came out of 
 - **Safe area: x 10–110, y 10–110.** Keep everything that matters inside it. Only a sleeve or a body cut off at the bottom may run to the edge.
 - **Ground line at y ≈ 104–106.** Things standing on the floor get `<Ground />` (black, opacity .14) under them, drawn first.
 - One subject, large: it fills about 70–85 % of the safe area. Centre it optically and leave about 8 units of air around it.
-- Pictures sit on a **white card (light mode) or a dark-grey card (dark mode)**. They must read on both. Never let a white shape carry the silhouette alone. Give white objects (paper, a mug, a bubble) a grey shade side or depth edge (`#dfe6ec`), or use a light tint (`#e3f5ff`).
+- Pictures sit on a **white card (light mode) or a dark-grey card (dark mode, about `#1f2b33`)**. They must read on both. Never let a white shape carry the silhouette alone. Give white objects (paper, a mug, a bubble) a grey shade side or depth edge (`PAL.paperShade`), or use a light tint (`#e3f5ff`).
+- **Reflective tape is silver** (`PAL.silver` with a `PAL.silverShade` edge), never white: white tape vanishes on the light card and glares on the dark one.
 
 ## Must read at 48 px and at 160 px
 
-- Think chunky: no detail lines thinner than 1.2 units, no parts smaller than about 4 units, and at most about 12 shapes that carry meaning.
-- Check the 48 px version on the review page. If you can't tell what it is, remove detail, make the subject bigger, or make the contrast stronger.
+- No detail lines thinner than 1.2 units (in the shape's own shade colour), no parts smaller than about 4 units, and at most about **20 shapes that carry meaning** (was 12 before style B: the extra ones are for identifying details, not decoration).
+- Check the 48 px version on the review page. If you can't tell what it is, first ask whether the *identifying* detail is there and big enough; remove decoration, make the subject bigger, or make the contrast stronger.
+- Gear blocks drop their finest details by themselves below about 40 % of their full size (a hard hat as a small icon on a card keeps its ridge, brim and harness, not its vents).
 
-## Palette (from the cast; tokens in `PAL` and `SKIN`)
+## Palette (tokens in `PAL` and `SKIN`, `src/pictures/kit.tsx`)
+
+Style B: the cast's colour families, a little calmer. Use the tokens, not hex values.
 
 | Role | Base | Shade | Light / highlight |
 |---|---|---|---|
-| Hard-hat yellow | `#ffc800` | `#e5a400` | `#ffd94d` / `#fff3b0` |
-| Hi-vis orange | `#ff7a00` | `#d96500` | `#ff9600` |
-| Work-shirt blue | `#1a86d8` | `#126bb0` | `#5fb8f5` |
-| Sky blue (UI) | `#1cb0f6` | `#1899d6` | `#8fdcff` |
-| Navy (Henk) | `#244a7d` | `#1a3860` | – |
-| Fleece green | `#3fa34d` | `#2f7d3a` | `#c6f06b` |
-| Leaf / OK green | `#7ac70c` / `#58cc02` | `#58a700` / `#46a302` | – |
-| Headscarf purple | `#8e44c9` | `#6f2fa6` | `#b07ae6` |
-| Alarm red | `#ff4b4b` | `#ea2b2b` | `#ffb3b3` |
-| Terracotta | `#e0703f` | `#c0552a` | `#ef8a57` |
-| Cardboard / wood | `#e0a86b` | `#c98a4b`, `#a86d3a` | `#f0c48a` |
-| Paper / metal | `#f4f7f9`, `#cfd8de` | `#dfe6ec`, `#8a96a0` | `#fff` |
-| Dark metal / plastic | `#3c4a56` | `#26313a` | – |
-| Coffee / hair brown | `#6b3f22` | – | – |
-| Ink (eyes, clock hands) | `#2f2a28` | – | – |
+| Hard-hat yellow | `yellow` `#f0bb22` | `yellowShade` `#cc9914`, `yellowDark` `#a87c0e` (a seam on a shade side) | `yellowLight` `#f6d064` / `yellowShine` `#fbeab0` |
+| Hi-vis orange | `orange` `#f2781c` | `orangeShade` `#c95f12` | `orangeLight` `#f6944a` |
+| Reflective tape | `silver` `#d0d7db` | `silverShade` `#a6b0b7` | – |
+| Work-shirt blue | `blue` `#2f78b4` | `blueShade` `#245f90` | `blueLight` `#6aa8da` |
+| Sky blue (arrows, UI things) | `sky` `#2a8fd0` | `skyShade` `#2274aa` | `ice` `#8fdcff` |
+| Navy (work jacket, trousers) | `navy` `#2a4466` | `navyShade` `#1d3350` | `navyLight` `#3d5a80` |
+| Glove grip coating, pads | `coat` `#6b7884` | `coatShade` `#55616c` | `coatLight` `#8793a0` |
+| Fleece green | `green` `#3fa34d` | `greenShade` `#2f7d3a` | `lime` `#c6f06b` |
+| Leaf / OK green | `leaf` `#7ac70c` / `ok` `#137a55` | `leafShade` `#58a700` / `okShade` `#0d5a3f` | – |
+| Headscarf purple | `purple` `#8e44c9` | `purpleShade` `#6f2fa6` | `purpleLight` `#b07ae6` |
+| Alarm red | `red` `#e0452f` | `redShade` `#b5341f` | `redLight` `#f0b8ab` |
+| Terracotta | `clay` `#e0703f` | `clayShade` `#c0552a` | `clayLight` `#ef8a57` |
+| Cardboard | `card` `#d9a56c` | `cardShade` `#b98650`, `cardDark` `#9b6b3e` | `tape` `#eed3a6` (packing tape) |
+| Pallet wood | `wood` `#b98a57` | `woodShade` `#946a3f` | – |
+| Paper / metal | `paper` `#eef2f4`, `mist` `#cfd8de` | `paperShade` `#d6dee3`, `steel` `#8a96a0`, `steelDark` `#5d6a75` (forks, chain) | `white` |
+| Dark metal / plastic, tyres | `slate` `#3c4a56`, `tyre` `#38444f` | `slateDark` `#26313a` | – |
+| Coffee / hair brown | `brown` `#6b3f22` | – | – |
+| Ink (eyes, clock hands) | `ink` `#2f2a28` | – | – |
 
-Skin `[base, shade]`: Bram `#f7c49b/#e2a376`, Amina `#b97a52/#9c6141`, Henk `#f0b791/#d9946c`, Jada `#8d5536/#6e3f25`. Vary the skin tones across pictures. Don't add new hues. If you need another tone, mix a lighter or darker step of a palette colour.
+Skin `[base, shade]` (`SKIN`): Bram `#f0c19c/#d8a079`, Amina `#b47b55/#976244`, Henk `#ebb590/#cf9470`, Jada `#8a5739/#6b4129`. Vary the skin tones across pictures. Don't add new hues. If you need another tone, mix a lighter or darker step of a palette colour.
+
+The cast (`src/components/Characters.tsx`) and the busts' clothes and arms (`Bust`, `BUST_TORSO`; the kit's private `CAST` colours) keep the cast's own, brighter colours until the people are redrawn in style B. So a hand with a sleeve next to a bust can be a shade calmer than the bust itself; that difference goes when the cast follows.
+
+## Work gear (`src/pictures/gear.tsx`)
+
+One drawing per piece of gear, so a helmet is the same helmet in every picture. Never draw your own. Import them all from `./gear` (the hard hat itself is drawn in `kit.tsx`, because the "Safety first" unit banner on the first screen needs it and the kit is in the file that stays the same between deploys; `gear.tsx` re-exports it, and the rest of the gear only loads with the word pictures).
+
+| Block | What identifies it | Props |
+|---|---|---|
+| `HardHat` | raised centre ridge, side ribs, vents, brim with rain gutter, the harness and ratchet knob under the brim | `x, y` (middle of the brim), `s` (94 wide at 1), `rotate`, `strap` (chin strap and buckle), `worn` (no harness/strap: on a head, or sitting on something that fills it), `color` (`'yellow'` or `'white'`, the leader's helmet) |
+| `Glove` | orange knit with grey grip coating: dipped fingertips and knuckle pads on the back, a coated palm with a clear edge, a ribbed navy cuff | `x, y` (wrist), `rotate`, `s` (31 × 77 at 1), `side` (`'back'` or `'palm'`), `mirror` (thumb on the right; a pair is one back, one palm, mirrored) |
+| `Boot` | side view, toe right: silver steel toe cap, yellow welt, thick sole with heel and tread, laces in eyelets, padded collar and pull tab | `x, y, s` (in the 120 box, 90 × 81 at 1), `dark` (the second boot of a pair) |
+| `Vest` | orange hi-vis: silver braces and two bands, zip with pull, bound edges, lower pockets, a clear ID holder on the chest | `x, y` (top of the neckline), `s` (74 × 92 at 1) |
+| `Forklift` | side view, forks left: mast with lift chain over a roller, overhead guard with an amber beacon, seat and wheel, heavy counterweight with tow pin, wheels with rims | `load` (box on a pallet on the forks), `lift` (the forks and load come down the mast on the intro card, once), `detail` (`false`: no chain or tow pin, for a small forklift); place it with a transform |
+
+The kit also has `limb(p, q, w1, w2)`: a tapered limb (thigh thicker than shin, upper arm than forearm) as a path, for style-B figures such as the worker in "tillen".
 
 ## Outlines: none
 
@@ -49,7 +92,7 @@ Light comes from the **top left**.
 
 1. **Base**: the silhouette in its base colour.
 2. **Shade**: a darker tone on the **right side** (and the underside), as one soft-edged shape. Either draw a darker shape (the hard hat's right third, the side of a box), or wrap the silhouette in `<Shade color={shade} opacity={…} at={[cx, cy, rx, ry]}>`, which lays an ellipse over the right side, clipped to the shape. This is what the cast's faces do. One shade step per object, no gradients.
-3. **Highlight**: one short curved stroke on the **top left**, following the form, with `<Shine d="…" />` (white, or `#fff3b0` on yellow, opacity about .5–.7, 3–5 wide, round caps). Use at most one or two per picture.
+3. **Highlight**: one short curved stroke on the **top left**, following the form, with `<Shine d="…" />` (white, or `PAL.yellowShine` on yellow, opacity about .5–.7, 3–5 wide, round caps). Use at most one or two per picture.
 4. **Depth edge** for flat items such as badges, bubbles and paper: the same shape again in the shade colour, 3–4 units lower, behind it.
 5. **Ground shadow** for objects standing on something: `<Ground />`.
 
@@ -78,14 +121,14 @@ Light comes from the **top left**.
 
 ## Do / don't
 
-- Do reuse kit blocks and `PAL` tokens. Keep the light from the top left. Keep shapes rounded (corner radius ≥ 2). Keep pictures still, with one exception: a moving picture on the word's intro card, only where the meaning is a movement (see "Beweging" below).
+- Do reuse kit and gear blocks and `PAL` tokens. Keep the light from the top left. Keep corners softened but crisp: **corner radius 1–2, no pill shapes** (style B; before 2 December 2026 the rule was "radius ≥ 2", which made things puffy). Keep pictures still, with one exception: a moving picture on the word's intro card, only where the meaning is a movement (see "Beweging" below).
 - Don't copy emoji designs or other icon sets. Don't use gradients, filters, drop shadows, outlines, photos, `<text>`, `<image>` or external files.
 
 ## Beweging: a moving picture on the intro card (trial, 5 November 2026)
 
 Pictures stand still. The one exception (the owner's "yes" to a trial, 5 November 2026):
 **movement only where the meaning is a movement.** "glad" is the foot that slides away, "tillen" is
-going up from the knees, "te laat" is the hand running past the start time. A still picture shows
+going up from the knees (since style B the still picture is the squat itself and the arrow goes up), "te laat" is the hand running past the start time. A still picture shows
 only the end of that; a short movement shows the meaning itself. Where the meaning is not a movement
 (a thing, a right, a feeling), a movement only distracts from the word and its sound.
 
@@ -113,7 +156,7 @@ The limits:
   see "tellen"), `turn` and `tip` (turn `turn` degrees back into place around the point `at`, in
   picture units: 1.4 s, or 0.7 s speeding up as a fall), `grow` (from its left edge, 1.6 s), `sag`
   (sinks onto its bottom edge from `grow` times its height, 2 s: see "lek"), `show` (fades in at the
-  end: a tick, a mark). A joint chain nests: ankle → knee → hip → shoulder (see "tillen"). A pose
+  end: a tick, a mark). A joint chain nests: ankle → knee → hip → shoulder (each `turn` inside the one before; "tillen" did this until style B). A pose
   that is bent in the still picture bends from straight with `Bend` (group24, see "bukken"); a
   part that goes round another (two shift cards swapping) turns around the middle and back around
   its own centre (`Arc`, group37, see "ruilen").
@@ -123,7 +166,8 @@ The limits:
   its intro card only, never in a picture choice or a match (like `'hook'`).
 
 The trial words (tests/motionPictures.test.ts): glad, tillen (redrawn: the safe way, knees bent and
-the box close to the body, no longer above the head), ontruimen (`'motion'`), inchecken and
+the box close to the body, no longer above the head; in style B, 2 December 2026, a worker in that squat
+with the up arrow, which rises once), ontruimen (`'motion'`), inchecken and
 uitchecken (one slide: to the reader, away from it), bijna (`'motion'`, next to the full bar of
 afmaken), langzaam and snel (one slide: 2 s for the snail, 0.5 s for the shoe; each keeps its own
 still picture so the two stay apart in a picture choice) and te laat (the hands run on from 8:00,
@@ -287,14 +331,22 @@ zou knipperen. 63 tekeningen bewegen sinds deze ronde (MOTION_ROUND4 in tests/mo
 ```tsx
 import type { JSX } from 'react';
 import { Box, Arrow, Ground, PAL } from './kit';
+import { HardHat } from './gear';
 
 export default {
-  // "tillen": to lift — a box going up
-  'w.tillen': () => (
+  // "omhoog": up — a box going up
+  'w.omhoog': () => (
     <g>
       <Ground cy={104} rx={30} />
       <Box x={30} y={52} w={48} h={40} depth={14} />
       <Arrow from={[96, 92]} to={[96, 26]} color={PAL.sky} />
+    </g>
+  ),
+  // "de helm": the helmet — the shared hard hat, never a drawing of your own
+  'w.helm': () => (
+    <g>
+      <Ground cy={103} rx={42} ry={4.5} />
+      <HardHat x={60} y={81} s={1.06} strap />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

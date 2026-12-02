@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { PAL, Shade } from '../kit';
+import { HardHat } from '../gear';
 
 export default {
   // "de advertentie": the ad (a text that offers a job or a thing) — a newspaper page in grey
@@ -18,9 +19,7 @@ export default {
         {/* The ad box */}
         <rect x="58" y="34" width="38" height="44" rx="2" fill={PAL.white} />
         <rect x="58" y="34" width="38" height="44" rx="2" fill="none" stroke={PAL.slate} strokeWidth="2" />
-        <path d="M66 58Q66 44 77 43Q88 44 88 58Z" fill={PAL.yellow} />
-        <path d="M84 46Q88 50 88 58H83Z" fill={PAL.yellowShade} />
-        <rect x="63" y="57" width="28" height="4" rx="2" fill={PAL.yellowShade} />
+        <HardHat x={77} y={58.5} s={0.3} />
         <path d="M64 67H90M64 72H84" stroke={PAL.slate} strokeWidth="2.4" />
       </g>
       {/* The red marker ring round the ad */}

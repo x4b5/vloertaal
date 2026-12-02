@@ -1,5 +1,6 @@
 import { useId, type JSX } from 'react';
 import { Arrow, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { HardHat } from './gear';
 import { Bust } from './bust';
 
 /**
@@ -657,11 +658,7 @@ export default {
       <rect x="36" y="74" width="48" height="7" rx="3.5" fill={PAL.purpleLight} />
       <Shine d="M31 60Q32 52 38 50" opacity={0.5} />
       {/* The hard hat on top */}
-      <path d="M36 46Q36 18 60 18Q84 18 84 46Z" fill={PAL.yellow} />
-      <path d="M68 20Q84 26 84 46H70Z" fill={PAL.yellowShade} />
-      <rect x="30" y="42" width="60" height="7" rx="3.5" fill={PAL.yellowShade} />
-      <rect x="56" y="18" width="8" height="26" rx="3" fill={PAL.yellowLight} />
-      <Shine d="M42 38Q43 28 50 24" color={PAL.yellowShine} opacity={0.8} />
+      <HardHat x={60} y={46.6} s={0.64} worn />
     </g>
   ),
 

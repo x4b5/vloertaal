@@ -1,81 +1,9 @@
 import type { JSX } from 'react';
 import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
 import { Bust } from './bust';
+import { Boot, Glove, HardHat, Vest } from './gear';
 
 /** Word pictures, group 3 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-/** A yellow hard hat seen from the front, about 96 wide at s = 1, brim centred on (x, y). */
-function HardHat({ x = 60, y = 70, s = 1, strap = false }: { x?: number; y?: number; s?: number; strap?: boolean }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -70)`}>
-      {strap && (
-        <path d="M30 72Q34 100 60 100Q86 100 90 72" fill="none" stroke={PAL.steel} strokeWidth="4.5" strokeLinecap="round" />
-      )}
-      <Shade color={PAL.yellowShade} opacity={0.75} at={[96, 46, 18, 40]}>
-        <path d="M22 66C22 34 38 16 60 16C82 16 98 34 98 66Z" fill={PAL.yellow} />
-      </Shade>
-      <rect x="53" y="16" width="14" height="48" rx="7" fill={PAL.yellowLight} />
-      <Shine d="M32 54Q34 36 48 26" color={PAL.yellowShine} width={5} opacity={1} />
-      <rect x="12" y="60" width="96" height="13" rx="6.5" fill={PAL.yellowShade} />
-      <rect x="12" y="60" width="96" height="4.5" rx="2.25" fill={PAL.yellowLight} opacity=".7" />
-    </g>
-  );
-}
-
-/** A work glove, wrist at (x, y), fingers up: orange knit with dark rubber-dipped fingertips. */
-function Glove({ x, y, rotate = 0, scale = 1, mirror = false }: { x: number; y: number; rotate?: number; scale?: number; mirror?: boolean }) {
-  const fingers: [number, number][] = [[-10.5, -50], [-3.5, -55], [3.5, -53], [10.5, -45]];
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${mirror ? -scale : scale} ${scale})`}>
-      <Shade color={PAL.orangeShade} opacity={1} at={[22, -24, 10, 40]}>
-        <g>
-          {fingers.map(([fx, top]) => (
-            <g key={fx}>
-              <rect x={fx - 4.4} y={top} width="8.8" height={-20 - top} rx="4.4" fill={PAL.slate} />
-              <rect x={fx - 4.4} y={top + 10} width="8.8" height={-20 - top - 10} rx="1.5" fill={PAL.orange} />
-            </g>
-          ))}
-          <rect x="-15" y="-30" width="30" height="32" rx="10" fill={PAL.orange} />
-          <g transform="rotate(-38 -13 -8)">
-            <rect x="-17.5" y="-28" width="9.5" height="24" rx="4.75" fill={PAL.slate} />
-            <rect x="-17.5" y="-19" width="9.5" height="15" rx="1.5" fill={PAL.orange} />
-          </g>
-        </g>
-      </Shade>
-      <path d="M-7 -29V-22M0 -30V-22M7 -29V-22" stroke={PAL.orangeShade} strokeWidth="1.6" strokeLinecap="round" />
-      {/* Ribbed cuff */}
-      <rect x="-16" y="-2" width="32" height="17" rx="5" fill={PAL.navy} />
-      <path d="M-9 1V12M-3 1V12M3 1V12M9 1V12" stroke={PAL.navyShade} strokeWidth="2" strokeLinecap="round" />
-      <Shine d="M-11 -42V-30" width={2.6} opacity={0.5} />
-    </g>
-  );
-}
-
-/** A safety boot seen from the side, toe to the right: leather upper, steel toe cap, thick sole. */
-function Boot({ x = 0, y = 0, s = 1, dark = false }: { x?: number; y?: number; s?: number; dark?: boolean }) {
-  const upper = dark ? PAL.brown : PAL.cardDark;
-  const upperShade = dark ? '#4f2e18' : PAL.brown;
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      {/* Upper */}
-      <path d="M22 30H52L56 58Q58 64 68 64L84 66Q98 68 98 84V92H18V36Q18 30 22 30Z" fill={upper} />
-      <path d="M18 64H40V92H18Z" fill={upperShade} opacity=".45" />
-      {/* Padded collar */}
-      <rect x="18" y="26" width="38" height="10" rx="5" fill={upperShade} />
-      {/* Laces */}
-      <path d="M50 40L42 44M52 48L44 52M54 56L46 60" stroke={PAL.yellow} strokeWidth="3" strokeLinecap="round" />
-      {/* Steel toe cap */}
-      <path d="M76 65L84 66Q98 68 98 84V88H72Q70 74 76 65Z" fill={PAL.mist} />
-      <path d="M90 70Q98 75 98 84V88H88Q92 78 90 70Z" fill={PAL.steel} />
-      <Shine d="M77 72Q80 68 86 68" width={2.6} opacity={0.9} />
-      {/* Sole with tread */}
-      <rect x="14" y="88" width="88" height="12" rx="5" fill={PAL.slate} />
-      <path d="M24 100V96M36 100V96M48 100V96M60 100V96M72 100V96M84 100V96" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />
-      <rect x="16" y="88" width="84" height="3" rx="1.5" fill={PAL.yellow} />
-      <Shine d="M24 40V56" width={3} opacity={0.35} />
-    </g>
-  );
-}
 
 /** A flame (red outside, orange, yellow core), standing on (cx, base), `h` tall. */
 function Flame({ cx = 60, base = 72, h = 64 }: { cx?: number; base?: number; h?: number }) {
@@ -106,19 +34,21 @@ function burst(cx: number, cy: number, r: number, ri: number, n: number) {
 }
 
 export default {
-  // "de helm": the helmet — a yellow hard hat with its chin strap
+  // "de helm": the helmet — a yellow hard hat with its chin strap; the ridge, ribs, vents, the
+  // harness and the ratchet knob under the brim say "helmet", not "cap"
   'w.helm': () => (
     <g>
-      <Ground cx={60} cy={102} rx={40} ry={5} />
-      <HardHat x={60} y={76} s={1} strap />
+      <Ground cx={60} cy={103} rx={42} ry={4.5} />
+      <HardHat x={60} y={81.1} s={1.06} strap />
     </g>
   ),
 
-  // "de handschoenen": the gloves — a pair of orange work gloves with dipped fingertips
+  // "de handschoenen": the gloves — a pair of orange knitted work gloves: the left one shows its
+  // back (dipped fingertips, knuckle pads), the right one its palm with the grey grip coating
   'w.handschoenen': () => (
     <g>
-      <Glove x={40} y={96} rotate={-14} scale={1.12} />
-      <Glove x={80} y={96} rotate={14} scale={1.12} mirror />
+      <Glove x={39} y={100} rotate={-12} s={1.2} />
+      <Glove x={81} y={100} rotate={12} s={1.2} side="palm" mirror />
     </g>
   ),
 
@@ -131,24 +61,11 @@ export default {
     </g>
   ),
 
-  // "het hesje": the safety vest — an orange hi-vis vest with reflective stripes
+  // "het hesje": the safety vest — an orange hi-vis vest with silver reflective bands, a zip and an
+  // ID holder on the chest
   'w.hesje': () => (
     <g>
-      {/* Back collar seen through the V */}
-      <path d="M48 14H72L60 34Z" fill={PAL.orangeShade} />
-      <Shade color={PAL.orangeShade} opacity={1} at={[106, 64, 22, 60]}>
-        <path d="M37 12H49L60 56L71 12H83Q85 30 98 36V100Q98 106 92 106H28Q22 106 22 100V36Q35 30 37 12Z" fill={PAL.orange} />
-      </Shade>
-      {/* Zip */}
-      <path d="M60 58V104" stroke={PAL.orangeShade} strokeWidth="2.4" strokeLinecap="round" />
-      {/* Reflective stripes: braces and two bands */}
-      <path d="M36 16L33 66M84 16L87 66" stroke={PAL.paper} strokeWidth="7" strokeLinecap="round" />
-      <rect x="22" y="66" width="76" height="9" fill={PAL.paper} />
-      <rect x="22" y="72" width="76" height="3" fill={PAL.paperShade} />
-      <rect x="22" y="84" width="76" height="9" fill={PAL.paper} />
-      <rect x="22" y="90" width="76" height="3" fill={PAL.paperShade} />
-      <path d="M59 66V93" stroke={PAL.orangeShade} strokeWidth="2.4" />
-      <Shine d="M27 42Q30 36 34 34" color={PAL.yellowShine} width={3.5} opacity={0.8} />
+      <Vest x={60} y={12} s={1} />
     </g>
   ),
 
@@ -184,7 +101,7 @@ export default {
         <path d="M24 122H53M67 122H96" stroke={PAL.paper} strokeWidth="7" />
         <path d="M24 125H53M67 125H96" stroke={PAL.paperShade} strokeWidth="2" />
       </g>
-      <HardHat x={56} y={45} s={0.42} />
+      <HardHat x={56} y={43} s={0.42} worn />
       <Tick x={96} y={84} r={14} />
     </g>
   ),

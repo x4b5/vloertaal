@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
 import { Arrow, Bubble, Clock, CurveArrow, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { HardHat, Vest } from './gear';
 import { Bust } from './bust';
 
 /** Word pictures, group 11 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -81,21 +82,6 @@ function BlockScript({ x, y, w, color, size = 7 }: { x: number; y: number; w: nu
   );
 }
 
-/** A glossy yellow hard hat seen from the front, about 96 wide at s = 1, brim centred on (x, y). */
-function HardHat({ x = 60, y = 70, s = 1, rotate = 0 }: { x?: number; y?: number; s?: number; rotate?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${s}) translate(-60 -70)`}>
-      <Shade color={PAL.yellowShade} opacity={0.75} at={[96, 46, 18, 40]}>
-        <path d="M22 66C22 34 38 16 60 16C82 16 98 34 98 66Z" fill={PAL.yellow} />
-      </Shade>
-      <rect x="53" y="16" width="14" height="48" rx="7" fill={PAL.yellowLight} />
-      <Shine d="M32 54Q34 36 48 26" color={PAL.yellowShine} width={5} opacity={1} />
-      <rect x="12" y="60" width="96" height="13" rx="6.5" fill={PAL.yellowShade} />
-      <rect x="12" y="60" width="96" height="4.5" rx="2.25" fill={PAL.yellowLight} opacity=".7" />
-    </g>
-  );
-}
-
 /** A sheet of paper with a darker depth edge; `children` draw on it. */
 function Sheet({ x, y, w, h, rx = 5, children }: { x: number; y: number; w: number; h: number; rx?: number; children?: ReactNode }) {
   return (
@@ -159,22 +145,6 @@ function CalPage({ x = 14, y = 22, w = 92, h = 80, cell }: {
         const own = cell?.(i, cx, cy, r);
         return own ? <g key={i}>{own}</g> : <rect key={i} x={cx - cw * 0.3} y={cy - ch * 0.24} width={cw * 0.6} height={ch * 0.48} rx="2.5" fill={PAL.mist} />;
       })}
-    </g>
-  );
-}
-
-/** A hi-vis work vest seen from the front, about 64 wide at s = 1, centred on x, top at y. */
-function Vest({ x = 60, y = 24, s = 1 }: { x?: number; y?: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -24)`}>
-      <path d="M44 24L60 54L76 24Z" fill={PAL.orangeShade} />
-      <Shade color={PAL.orangeShade} opacity={0.9} at={[100, 70, 14, 50]}>
-        <path d="M30 32Q36 24 46 24L60 54L74 24Q84 24 90 32Q84 46 92 62V100Q92 106 86 106H34Q28 106 28 100V62Q36 46 30 32Z" fill={PAL.orange} />
-      </Shade>
-      <path d="M28 72H92M28 88H92" stroke={PAL.paper} strokeWidth="7" />
-      <path d="M28 74.5H92M28 90.5H92" stroke={PAL.paperShade} strokeWidth="2" />
-      <path d="M60 54V106" stroke={PAL.orangeShade} strokeWidth="2.4" strokeLinecap="round" />
-      <Shine d="M34 40Q36 50 32 60" width={3.4} opacity={0.5} />
     </g>
   );
 }
@@ -416,7 +386,7 @@ export default {
     <g>
       <Ground cy={106} rx={30} />
       <Clock cx={60} cy={68} r={36} hour={8} minute={0} />
-      <HardHat x={60} y={38} s={0.56} rotate={-8} />
+      <HardHat x={60} y={37} s={0.56} rotate={-8} worn />
     </g>
   ),
 
@@ -787,7 +757,7 @@ export default {
         <rect x={74} y={56} width={36} height={48} rx="4" fill={PAL.cardDark} />
         <rect x={78} y={62} width={28} height={38} rx="2" fill={PAL.white} />
         <rect x={85} y={52} width={14} height={8} rx="2.5" fill={PAL.steel} />
-        <HardHat x={92} y={78} s={0.24} />
+        <HardHat x={92} y={76} s={0.26} />
         <path d="M82 88H102M82 94H96" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
       </g>
     </g>
@@ -813,7 +783,7 @@ export default {
   // "de dienst": the shift — the hi-vis work vest and the clock: your time in work clothes.
   'w.dienst': () => (
     <g>
-      <Vest x={48} y={22} s={1} />
+      <Vest x={48} y={22} s={0.9} />
       <Clock cx={90} cy={34} r={22} hour={7} minute={0} />
     </g>
   ),
@@ -843,7 +813,7 @@ export default {
   'w.nieuw': () => (
     <g>
       <Ground cy={104} rx={36} />
-      <HardHat x={56} y={92} s={0.8} />
+      <HardHat x={56} y={83.2} s={0.8} />
       {/* Tag on a string */}
       <path d="M86 86Q96 88 98 76" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
       <g transform="rotate(18 100 66)">
