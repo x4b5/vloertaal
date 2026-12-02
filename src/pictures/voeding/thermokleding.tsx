@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { PAL, Shade, Shine } from '../kit';
+import { Glove } from '../gear';
 
 /** A small snowflake: three crossing bars. */
 const flake = (x: number, y: number, r: number) =>
@@ -29,6 +30,9 @@ export default {
       <path d="M60 34V104" stroke={PAL.slateDark} strokeWidth="2.6" strokeLinecap="round" />
       <rect x="57.5" y="38" width="5" height="8" rx="1.5" fill={PAL.mist} />
       <Shine d="M30 40Q34 34 42 31" width={3.5} opacity={0.6} />
+      {/* The pair of thick insulated gloves in front (the gear's freezer glove) */}
+      <Glove kind="thermo" x={79} y={107} rotate={-10} s={0.44} />
+      <Glove kind="thermo" x={99} y={107} rotate={10} s={0.44} mirror />
       {/* The snowflake: for the cold */}
       <path d={flake(104, 18, 9)} stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
       <circle cx="104" cy="18" r="2.6" fill={PAL.sky} />

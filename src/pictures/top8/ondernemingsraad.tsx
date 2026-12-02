@@ -15,7 +15,7 @@ const member = (who: CharacterId, x: number, y: number) => (
     <Shade color={PAL.orangeShade} opacity={1} at={[x + 11, y + 14, 5, 20]}>
       <rect x={x - 10} y={y - 2} width="20" height="30" rx="7" fill={PAL.orange} />
     </Shade>
-    <path d={`M${x - 10} ${y + 14}H${x + 10}`} stroke="#eef5f7" strokeWidth="2.8" />
+    <path d={`M${x - 10} ${y + 14}H${x + 10}`} stroke={PAL.silver} strokeWidth="2.8" />
     {head(who, x, y)}
   </g>
 );

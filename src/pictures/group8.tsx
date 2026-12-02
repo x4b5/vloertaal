@@ -290,7 +290,7 @@ const pictures: Record<string, () => JSX.Element> = {
         <path d="M28.5 41L32.5 50" stroke={SKIN.bram[1]} strokeWidth="6.5" strokeLinecap="round" />
         <path d="M32 50Q30 66 40 76L48 70Q42 60 44 50Z" fill={PAL.orange} />
         <rect x="28" y="48" width="18" height="28" rx="8" fill={PAL.orange} transform="rotate(-24 37 62)" />
-        <path d="M33 54L41 74" stroke="#eef5f7" strokeWidth="3.4" strokeLinecap="round" />
+        <path d="M33 54L41 74" stroke={PAL.silver} strokeWidth="3.4" strokeLinecap="round" />
         <Head who="bram" x={26} y={32} s={0.32} expr="disappointed" />
       </Move>
       <Move kind="show">
@@ -725,11 +725,11 @@ const pictures: Record<string, () => JSX.Element> = {
       <path d="M60 40V74" stroke={PAL.blueShade} strokeWidth="2" />
       <rect x="40" y="50" width="12" height="10" rx="2" fill={PAL.blueShade} />
       <rect x="34" y="66" width="52" height="5" fill={PAL.navy} />
-      {/* Reflective stripes */}
-      <rect x="34" y="92" width="22" height="5" fill={PAL.yellow} />
-      <rect x="64" y="92" width="22" height="5" fill={PAL.yellow} />
-      <rect x="34" y="100" width="22" height="3" fill={PAL.mist} />
-      <rect x="64" y="100" width="22" height="3" fill={PAL.mist} />
+      {/* Reflective stripes: silver tape round the legs */}
+      <rect x="34" y="92" width="22" height="5" fill={PAL.silver} />
+      <rect x="64" y="92" width="22" height="5" fill={PAL.silver} />
+      <rect x="34" y="96" width="22" height="1.4" fill={PAL.silverShade} />
+      <rect x="64" y="96" width="22" height="1.4" fill={PAL.silverShade} />
       <Shine d="M30 36L24 52" opacity={0.5} />
     </g>
   ),

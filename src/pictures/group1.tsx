@@ -153,7 +153,8 @@ export default {
       {/* Hi-vis vest over the jacket */}
       <g transform="translate(50 120) scale(0.7) translate(-60 -134)">
         <path d="M22 134C22 112 30 100 44 96L54 134Z M98 134C98 112 90 100 76 96L66 134Z" fill={PAL.orange} />
-        <path d="M24 118H51M69 118H96" stroke={PAL.paper} strokeWidth="7" />
+        <path d="M24 118H51M69 118H96" stroke={PAL.silver} strokeWidth="7" />
+        <path d="M24 121H51M69 121H96" stroke={PAL.silverShade} strokeWidth="1.6" />
         <path d="M86 102C94 108 98 120 98 134H86Z" fill={PAL.orangeShade} opacity=".7" />
       </g>
       {/* White leader's helmet */}

@@ -1,5 +1,6 @@
-import { useId, type JSX, type ReactNode } from 'react';
+import type { JSX } from 'react';
 import { Arrow, Box, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Glove } from './gear';
 
 /**
  * Word pictures, group 36 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -22,17 +23,6 @@ import { Arrow, Box, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from 
  */
 
 const TINT = '#e3f5ff';
-
-/** Draws `children` only inside `shape` (an alpha mask: a pattern inside a silhouette). */
-function Inside({ shape, children }: { shape: ReactNode; children: ReactNode }) {
-  const id = `g36-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  return (
-    <g>
-      <mask id={id} style={{ maskType: 'alpha' }}>{shape}</mask>
-      <g mask={`url(#${id})`}>{children}</g>
-    </g>
-  );
-}
 
 /** A wheel seen from the side. */
 function Wheel({ cx, cy, r = 11 }: { cx: number; cy: number; r?: number }) {
@@ -278,38 +268,14 @@ export default {
     </g>
   ),
 
-  // "de snijhandschoen": the cut-resistant glove — a glove of steel mesh with a strap at the wrist
-  'w.snijhandschoen': () => {
-    const glove = (
-      <g>
-        {([[-15, -60], [-5, -68], [5, -66], [15, -56]] as const).map(([fx, top]) => (
-          <rect key={fx} x={fx - 5.2} y={top} width="10.4" height={-20 - top} rx="5.2" />
-        ))}
-        <rect x="-21" y="-34" width="42" height="40" rx="12" />
-        <rect x="-26" y="-34" width="12" height="30" rx="6" transform="rotate(-36 -20 -10)" />
-      </g>
-    );
-    return (
-      <g>
-        <g transform="translate(60 92)">
-          <g fill={PAL.mist}>{glove}</g>
-          <Inside shape={glove}>
-            <path
-              d={Array.from({ length: 12 }, (_, i) => `M-40 ${-76 + i * 7.5}H40`).join('') + Array.from({ length: 12 }, (_, i) => `M${-40 + i * 7.5} -80V10`).join('')}
-              stroke={PAL.steel}
-              strokeWidth="2"
-            />
-            <path d="M-10 -40V-22M0 -44V-22M10 -42V-24" stroke={PAL.slate} strokeWidth="2.2" strokeLinecap="round" />
-            <ellipse cx="26" cy="-30" rx="14" ry="50" fill={PAL.steel} opacity=".45" />
-          </Inside>
-          <rect x="-22" y="2" width="44" height="14" rx="4" fill={PAL.red} />
-          <rect x="-22" y="12" width="44" height="4" rx="2" fill={PAL.redShade} />
-          <rect x="10" y="4" width="8" height="10" rx="2" fill={PAL.slate} />
-        </g>
-        <Shine d="M44 30V44" opacity={0.8} width={3} />
-      </g>
-    );
-  },
+  // "de snijhandschoen": the cut-resistant glove — the shared work glove (./gear.tsx), made of steel
+  // mesh, with a red strap and buckle at the wrist
+  'w.snijhandschoen': () => (
+    <g>
+      <Ground cx={60} cy={108} rx={26} ry={3.5} />
+      <Glove kind="mesh" x={58} y={96} rotate={6} s={1.2} />
+    </g>
+  ),
 
   // "de vriescel": the freezer room — a thick ice-blue door with icicles along the top, a big
   // snowflake and frost at the bottom

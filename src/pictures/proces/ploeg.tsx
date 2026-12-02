@@ -19,7 +19,7 @@ const worker = (x: number, y: number, who: CharacterId) => (
     <Shade color={PAL.orangeShade} opacity={1} at={[x + 13, y + 14, 6, 22]}>
       <rect x={x - 12} y={y - 2} width="24" height="34" rx="8.5" fill={PAL.orange} />
     </Shade>
-    <path d={`M${x - 12} ${y + 22}H${x + 12}`} stroke="#eef5f7" strokeWidth="3.2" strokeLinecap="butt" />
+    <path d={`M${x - 12} ${y + 22}H${x + 12}`} stroke={PAL.silver} strokeWidth="3.2" strokeLinecap="butt" />
     {head(who, x, y)}
   </g>
 );

@@ -25,7 +25,7 @@ export default {
       {/* Upper body and head sink back round the hip */}
       <Move kind="turn" turn={65} at={[72, 94]} once>
         <path d="M42 84Q42 80 48 80H72Q76 80 76 86V98Q76 104 70 104H48Q42 104 42 98Z" fill={PAL.orange} />
-        <rect x="54" y="80" width="5" height="24" fill="#ffe066" />
+        <rect x="54" y="80" width="5" height="24" fill={PAL.silver} />
         <path d="M42 98Q42 104 48 104H70Q76 104 76 98Z" fill={PAL.orangeShade} />
         {limb([50, 100], [68, 104], 9, PAL.blue)}
         <circle cx="71" cy="104" r="5" fill={SK[0]} />

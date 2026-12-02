@@ -26,7 +26,7 @@ export default {
       <Shade color={PAL.orangeShade} opacity={1} at={[92, 56, 6, 22]}>
         <rect x="66" y="36" width="24" height="38" rx="8.5" fill={PAL.orange} />
       </Shade>
-      <path d="M66 60H90" stroke="#eef5f7" strokeWidth="3.2" />
+      <path d="M66 60H90" stroke={PAL.silver} strokeWidth="3.2" />
       <g transform="translate(78 38) scale(0.4) translate(-60 -96)">
         <CastHead who="bram" expr="pleased" gaze={[0, 0]} bold />
       </g>

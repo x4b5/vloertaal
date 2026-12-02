@@ -50,8 +50,9 @@ function BackView() {
       <Shade color={PAL.orangeShade} opacity={1} at={[96, 76, 12, 40]}>
         <path d="M32 64Q32 50 46 48H74Q88 50 88 64L86 100H34Z" fill={PAL.orange} />
       </Shade>
-      <path d="M46 50V70M74 50V70" stroke="#eef5f7" strokeWidth="4.4" />
-      <rect x="33" y="68" width="54" height="5" fill="#eef5f7" />
+      <path d="M46 50V70M74 50V70" stroke={PAL.silver} strokeWidth="4.4" />
+      <rect x="33" y="68" width="54" height="5" fill={PAL.silver} />
+      <rect x="33" y="71.6" width="54" height="1.4" fill={PAL.silverShade} />
       <rect x="34" y="94" width="52" height="6" rx="2" fill={PAL.slateDark} />
       {/* The sore spot */}
       <ellipse cx="60" cy="88" rx="12" ry="8" fill={PAL.redShade} opacity=".8" />

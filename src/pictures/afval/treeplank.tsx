@@ -29,7 +29,7 @@ export default {
         <path d="M98 54L97 70L98 84" fill="none" stroke={PAL.navy} strokeWidth="10" />
         <rect x="92" y="80" width="17" height="7" rx="3.5" fill={PAL.slateDark} />
         <path d="M99 32L98 54" stroke={PAL.orange} strokeWidth="15" />
-        <path d="M95 32L92 50" stroke={PAL.yellowLight} strokeWidth="2" opacity=".9" />
+        <path d="M95 32L92 50" stroke={PAL.silver} strokeWidth="2.4" />
         <path d="M99 34L88 44L86 42" fill="none" stroke={PAL.orangeShade} strokeWidth="6" />
         <circle cx="86" cy="42" r="4" fill={s} />
         <circle cx="101" cy="18" r="9" fill={s} />
