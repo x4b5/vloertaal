@@ -1,4 +1,4 @@
-import type { JSX, ReactNode } from 'react';
+import { useId, type JSX, type ReactNode } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import { Bubble, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
@@ -530,27 +530,37 @@ export default {
     </g>
   ),
 
-  // "kijken": to look, to check — a big pair of eyes, looking to the side
+  // "kijken": to look, to check — a pair of grown-up eyes under their brows, looking to the side
   // On the intro card: the pupils move from the left to the side they look at.
   // On the intro card it plays once and slowly (it happens once: the eyes turn to one side).
-  'w.kijken': () => (
-    <g>
-      {[36, 84].map((cx) => (
-        <g key={cx}>
-          <ellipse cx={cx} cy={64} rx="22" ry="30" fill={PAL.mist} />
-          <Shade color={PAL.paperShade} opacity={1} at={[cx + 26, 66, 12, 34]}>
-            <ellipse cx={cx} cy={60} rx="22" ry="30" fill={PAL.white} />
-          </Shade>
-          <Move kind="from" dx={-16} once>
-            <circle cx={cx + 9} cy={62} r="12" fill={PAL.brown} />
-            <circle cx={cx + 10} cy={62} r="7" fill={PAL.ink} />
-            <circle cx={cx + 6} cy={57} r="3.2" fill={PAL.white} />
-          </Move>
-        </g>
-      ))}
-      <Shine d="M20 50Q22 40 30 36" width={3} opacity={0.9} color={PAL.ice} />
-    </g>
-  ),
+  'w.kijken': () => {
+    // Style B (2 December 2026): a pair of grown-up eyes (almond shapes, a lid line, brows) that
+    // look to the right, no longer round cartoon eyes.
+    const id = `kk-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+    const eye = (cx: number) => `M${cx - 21} 64Q${cx - 2} 44 ${cx + 21} 62Q${cx + 2} 80 ${cx - 21} 64Z`;
+    return (
+      <g strokeLinecap="round" strokeLinejoin="round">
+        {[34, 86].map((cx) => (
+          <g key={cx}>
+            <clipPath id={`${id}-${cx}`}><path d={eye(cx)} /></clipPath>
+            <path d={eye(cx)} fill={PAL.paperShade} transform="translate(0 2.4)" />
+            <path d={eye(cx)} fill={PAL.white} />
+            <g clipPath={`url(#${id}-${cx})`}>
+              <Move kind="from" dx={-14} once>
+                <circle cx={cx + 7} cy={62} r="11" fill={PAL.brown} />
+                <circle cx={cx + 7.6} cy={62} r="5.2" fill={PAL.ink} />
+                <circle cx={cx + 4} cy={58.4} r="2.6" fill={PAL.white} />
+              </Move>
+              <path d={`M${cx - 22} 64Q${cx - 2} 44 ${cx + 22} 62V40H${cx - 22}Z`} fill={PAL.paperShade} opacity=".6" transform="translate(0 2)" />
+            </g>
+            {/* The upper lid line, and the brow */}
+            <path d={`M${cx - 21} 64Q${cx - 2} 44 ${cx + 21} 62`} fill="none" stroke={PAL.ink} strokeWidth="2.6" />
+            <path d={`M${cx - 19} 38Q${cx} 30 ${cx + 20} 36`} fill="none" stroke={PAL.brown} strokeWidth="4.4" />
+          </g>
+        ))}
+      </g>
+    );
+  },
 
   // "het diploma": the diploma — a rolled-up certificate tied with a red ribbon and a
   // graduation cap

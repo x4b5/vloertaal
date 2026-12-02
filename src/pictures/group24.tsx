@@ -1,8 +1,8 @@
 import { useId, type JSX, type ReactNode } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Emotion, Expr } from '../components/Faces';
-import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, type Pt } from './kit';
-import { Bust } from './bust';
+import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb, type Pt } from './kit';
+import { Bust, Figure } from './bust';
 
 /**
  * Word pictures, group 24 (keyed by id): words that had only their emoji, from nine lessons.
@@ -180,18 +180,6 @@ function Letter({ ch, x, y, color = PAL.navy }: { ch: 'A' | 'B' | 'C'; x: number
   return <path d={d} transform={`translate(${x} ${y})`} fill="none" stroke={color} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />;
 }
 
-/** A pen lying at an angle, its tip at (x, y). */
-function Pen({ x, y, rot = 35, color = PAL.blue, shade = PAL.blueShade }: { x: number; y: number; rot?: number; color?: string; shade?: string }) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rot})`}>
-      <rect x="-4.5" y="-44" width="9" height="34" rx="2.5" fill={color} />
-      <rect x="0.5" y="-44" width="4" height="34" rx="2" fill={shade} />
-      <path d="M-4.5 -10L0 0L4.5 -10Z" fill={PAL.paperShade} stroke={PAL.paperShade} strokeWidth="1.2" strokeLinejoin="round" />
-      <path d="M-1.4 -3.2L0 0L1.4 -3.2Z" fill={PAL.ink} />
-      <rect x="-4.5" y="-48" width="9" height="7" rx="2.5" fill={PAL.slate} />
-    </g>
-  );
-}
 
 /** A thermometer, bulb at (x, y), leaning `rot` degrees, the red column high (fever). */
 function Thermometer({ x, y, rot = 18, len = 40 }: { x: number; y: number; rot?: number; len?: number }) {
@@ -296,7 +284,7 @@ export default {
           </g>
         ))}
       </Bubble>
-      <Bust who="bram" x={36} y={124} scale={0.6} talk bold />
+      <Bust who="bram" x={37.4} y={124} scale={0.6} talk bold />
     </g>
   ),
 
@@ -319,21 +307,29 @@ export default {
     </g>
   ),
 
-  // "het formulier": the form — a sheet with empty fields to fill in, the first one filled, and a pen
+  // "het formulier": the form — a sheet with its empty fields and tick boxes, no pen ("invullen" is
+  // the pen writing in a field)
   'w.formulier': () => (
     <g>
-      <Sheet x={20} y={10} w={68} h={94}>
-        <rect x="28" y="18" width="30" height="7" rx="2.5" fill={PAL.navy} />
-        {[34, 54, 74].map((y, i) => (
+      {/* Style B (2 December 2026): the form on its own, every field still empty and no pen, so it
+          is not "invullen" (the pen writing in a field) of the same lesson */}
+      <Sheet x={22} y={8} w={76} h={98}>
+        <rect x="30" y="16" width="36" height="7" rx="1.4" fill={PAL.navy} />
+        <rect x="80" y="15" width="10" height="10" rx="1" fill={PAL.mist} />
+        {[32, 50, 68].map((y, i) => (
           <g key={y}>
-            <path d={`M28 ${y}H${i === 1 ? 44 : 50}`} stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
-            <rect x="28" y={y + 4} width="52" height="11" rx="2.5" fill={TINT} />
-            <rect x="28" y={y + 13} width="52" height="2" rx="1" fill={PAL.ice} />
+            <path d={`M30 ${y}H${i === 1 ? 46 : 54}`} stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+            <rect x="30" y={y + 4} width="60" height="9" rx="1.2" fill={TINT} />
+            <rect x="30" y={y + 11.4} width="60" height="1.6" fill={PAL.ice} />
           </g>
         ))}
-        <path d="M32 43.5Q36 39 39 43.5T46 43.5T53 43.5" fill="none" stroke={PAL.blueShade} strokeWidth="2.2" strokeLinecap="round" />
+        {[86, 95].map((y) => (
+          <g key={y}>
+            <rect x="30" y={y - 3.4} width="6.8" height="6.8" rx="1" fill="none" stroke={PAL.steel} strokeWidth="1.6" />
+            <path d={`M41 ${y}H${y === 86 ? 62 : 56}`} stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
+          </g>
+        ))}
       </Sheet>
-      <Pen x={70} y={86} rot={34} />
     </g>
   ),
 
@@ -392,28 +388,18 @@ export default {
     </g>
   ),
 
-  // "zwanger": pregnant — Amina side on, both hands round her big round belly (a bigger bump
-  // than before, a hand on top and one under it, and a small heart)
+  // "zwanger": pregnant — Amina side on (her whole figure), her big round belly under the long
+  // fleece, a hand on top and one under it, and a small heart
   'w.zwanger': () => (
     <g>
-      <Ground cy={106} rx={30} ry={4} />
-      {/* Legs and shoes */}
-      <rect x="45" y="90" width="9" height="16" rx="3" fill={TROUSERS} />
-      <rect x="57" y="90" width="9" height="16" rx="3" fill={TROUSERS} />
-      <ellipse cx="48" cy="105" rx="7" ry="3.6" fill={PAL.slateDark} />
-      <ellipse cx="63" cy="105" rx="7" ry="3.6" fill={PAL.slateDark} />
-      {/* Long top over the big round belly: one shape, the bump well to the front */}
-      <Shade color={PAL.greenShade} opacity={1} at={[102, 86, 12, 26]}>
-        <path d="M44 50H66Q72 50 73 57Q97 62 97 80Q97 98 76 98H44Q39 98 39 92V58Q39 50 44 50Z" fill={PAL.green} />
-      </Shade>
-      <path d="M74 62Q90 66 92 80" fill="none" stroke={PAL.white} strokeWidth="3.6" strokeLinecap="round" opacity=".45" />
-      <path d="M46 50L58 58L70 50" fill={PAL.purple} />
-      {/* Her arm round the top of the belly, the other hand under it */}
-      <path d="M44 58Q42 74 66 68" fill="none" stroke={PAL.greenShade} strokeWidth="8" strokeLinecap="round" />
-      <ellipse cx="72" cy="66" rx="8" ry="5.4" fill={SKIN.amina[0]} transform="rotate(-18 72 66)" />
-      <path d="M71 64.4H78M71 68H77" stroke={SKIN.amina[1]} strokeWidth="1.3" strokeLinecap="round" />
-      <ellipse cx="82" cy="97" rx="8" ry="5" fill={SKIN.amina[0]} transform="rotate(12 82 97)" />
-      <Head who="amina" x={57} y={52} s={0.48} expr="pleased" />
+      <Ground cx={58} cy={106} rx={30} ry={4} />
+      <Figure who="amina" x={54} y={105} s={0.96} step={0.12} expr="pleased" near={[[14.5, -61], [17.5, -55.5]]} far={[[-7, -58], [12, -46]]}>
+        {/* The big round belly under the long fleece, well to the front */}
+        <path d="M8 -70Q26 -66 27 -52Q27.6 -40 12 -37L-6 -37L-8 -47Z" fill={PAL.green} />
+        <path d="M18 -66Q27 -61 27 -52Q27.6 -40 12 -37H6Q20 -42 20 -52Q20 -60 14 -67Z" fill={PAL.greenShade} />
+        <path d="M-8 -45.6Q2 -36 12 -37" fill="none" stroke={PAL.greenShade} strokeWidth="1.3" />
+        <path d="M11 -64Q19 -61 21 -55" fill="none" stroke={PAL.white} strokeWidth="1.8" strokeLinecap="round" opacity=".4" />
+      </Figure>
       {/* A small heart */}
       <path d="M104 40C104 34 96 32 96 38C96 32 88 34 88 40C88 46 96 50 96 52C96 50 104 46 104 40Z" fill={PAL.red} />
     </g>
@@ -473,28 +459,20 @@ export default {
       <Ground cx={56} cy={106} rx={48} ry={4} />
       <House x={88} y={104} w={22} />
       <Move kind="from" dx={-40} once>
-        {/* The parent (Jada): legs mid-step, body, her hand down to the child's */}
-        <path d="M38 78L32 103M46 78L52 103" stroke={TROUSERS} strokeWidth="8.5" strokeLinecap="round" />
-        <ellipse cx="30" cy="104" rx="6" ry="3.2" fill={PAL.slateDark} />
-        <ellipse cx="55" cy="104" rx="6" ry="3.2" fill={PAL.slateDark} />
-        <path d="M32 48L30 66" stroke={SKIN.jada[1]} strokeWidth="7" strokeLinecap="round" />
-        <Shade color={PAL.yellowShade} opacity={1} at={[58, 64, 7, 24]}>
-          <rect x="30" y="44" width="26" height="38" rx="9" fill="#f0bb22" />
-        </Shade>
-        <path d="M53 50Q62 62 64 74" fill="none" stroke={SKIN.jada[0]} strokeWidth="7" strokeLinecap="round" />
-        <Head who="jada" x={43} y={46} s={0.44} expr="pleased" />
-        <circle cx="64" cy="75" r="4.6" fill={SKIN.jada[0]} />
+        {/* The parent (Jada), walking, her near hand down to the child's */}
+        <Figure who="jada" x={40} y={105} s={0.8} step={0.6} near={[[16, -57], [24.5, -46]]} />
       </Move>
       {/* The child, a school bag on the back, its hand up in hers */}
-      <path d="M70 92L68 103M77 92L79 103" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" />
-      <ellipse cx="67" cy="104" rx="4.6" ry="2.6" fill={PAL.slateDark} />
-      <ellipse cx="80" cy="104" rx="4.6" ry="2.6" fill={PAL.slateDark} />
-      <rect x="78" y="72" width="10" height="16" rx="3" fill={PAL.red} />
-      <rect x="65" y="70" width="17" height="24" rx="6" fill={PAL.sky} />
-      <path d="M67 74L64 76" stroke={SKIN.amina[0]} strokeWidth="5.6" strokeLinecap="round" />
-      <ChildHead x={73} y={60} r={10} skin={SKIN.amina} hair="#2e201a" />
+      <path d={limb([71, 91], [68.6, 102.4], 5.4, 4.4)} fill={PAL.slate} />
+      <path d={limb([77, 91], [79.4, 102.4], 5.4, 4.4)} fill={PAL.slate} />
+      <path d="M64.4 101.6H71.4Q72.6 101.8 72.6 103.6V104.4H64.4ZM77 101.6H84Q85.2 101.8 85.2 103.6V104.4H77Z" fill={PAL.slateDark} />
+      <path d="M79 72.6H86.4Q88 72.6 88 74.2V86Q88 87.6 86.4 87.6H79Z" fill={PAL.red} />
+      <path d="M67.8 70.6H80.2Q82 70.6 82.2 72.4L83 92.4H65L65.8 72.4Q66 70.6 67.8 70.6Z" fill={PAL.sky} />
+      <path d={limb([68, 73.4], [61.6, 70.2], 4.6, 3.8)} fill={PAL.sky} />
+      <path d={limb([61.6, 70.2], [59, 68.4], 4, 3.4)} fill={SKIN.amina[0]} />
+      <ChildHead x={73.6} y={60} r={9.6} skin={SKIN.amina} hair="#2e201a" />
       <Move kind="show">
-        <Motion x={20} y={66} dir={180} spread={50} len={7} gap={2} />
+        <Motion x={18} y={66} dir={180} spread={50} len={7} gap={2} />
       </Move>
     </g>
   ),
@@ -537,27 +515,23 @@ export default {
     </g>
   ),
 
-  // "de arm": the arm — a strong bent arm (shirt sleeve at the shoulder, fist up)
+  // "de arm": the arm — a bent arm out of the fleece sleeve, the fist up
   'w.arm': () => {
+    // Style B (2 December 2026): a grown-up arm, not a cartoon muscle: out of the green fleece
+    // sleeve, a tapered upper arm to the elbow, the forearm up to the kit's fist.
     const [s, sh] = SKIN.amina;
     return (
       <g>
-        {/* Upper arm out from the sleeve to the elbow, forearm up to the fist */}
-        <path d="M30 80L80 86" stroke={s} strokeWidth="24" strokeLinecap="round" />
-        <path d="M82 84L86 42" stroke={s} strokeWidth="21" strokeLinecap="round" />
-        <ellipse cx="54" cy="72" rx="20" ry="13" fill={s} />
-        <path d="M38 88Q60 96 80 92" fill="none" stroke={sh} strokeWidth="6" strokeLinecap="round" opacity=".8" />
-        <path d="M90 50L92 76" stroke={sh} strokeWidth="6" strokeLinecap="round" opacity=".8" />
-        <path d="M42 64Q52 58 64 61" fill="none" stroke={PAL.white} strokeWidth="3.4" strokeLinecap="round" opacity=".4" />
-        {/* Fist */}
-        <rect x="72" y="18" width="28" height="26" rx="8" fill={s} />
-        <path d="M79 21V33M86 20V33M93 21V33" stroke={sh} strokeWidth="1.8" strokeLinecap="round" />
-        <rect x="68" y="30" width="22" height="9" rx="4.5" fill={s} />
-        <path d="M72 34.6H84" stroke={sh} strokeWidth="1.6" strokeLinecap="round" opacity=".7" />
-        {/* Sleeve */}
-        <path d="M8 62Q8 58 12 58H30Q34 58 35 62L38 98Q38 102 34 102H12Q8 102 8 98Z" fill={PAL.green} />
-        <path d="M30 58L38 98H30Z" fill={PAL.greenShade} />
-        <rect x="31" y="59" width="7" height="42" rx="3" fill={PAL.greenShade} transform="rotate(-6 34 80)" />
+        <path d={limb([22, 84], [78, 88], 25, 19)} fill={s} />
+        <path d={limb([78, 88], [84, 40], 19, 15)} fill={s} />
+        <path d="M88 50L90 86" fill="none" stroke={sh} strokeWidth="4" strokeLinecap="round" opacity=".6" />
+        <path d="M34 95Q56 100 76 97" fill="none" stroke={sh} strokeWidth="1.8" strokeLinecap="round" />
+        <path d="M38 76Q52 72 64 74" fill="none" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" opacity=".35" />
+        <Hand pose="fist" x={84} y={46} scale={0.86} skin={SKIN.amina} />
+        {/* The sleeve, pushed up: the fleece with its cuff */}
+        <path d="M8 66Q8 63 11 63H28Q31 63 32 66L35 100Q35 103 32 103H11Q8 103 8 100Z" fill={PAL.green} />
+        <path d="M27 63H28Q31 63 32 66L35 100Q35 103 32 103H30Z" fill={PAL.greenShade} />
+        <path d={limb([33, 64], [36, 102], 7, 7)} fill={PAL.greenShade} />
       </g>
     );
   },
@@ -629,25 +603,11 @@ export default {
   // card she walks in from the left.
   'w.bewegen': () => (
     <g>
-      <Ground cy={106} rx={30} ry={4} />
+      <Ground cy={106} rx={32} ry={4} />
       <Move kind="from" dx={-26}>
-      {/* Back arm and back leg */}
-      <path d="M54 50L44 70" stroke={SKIN.jada[1]} strokeWidth="7" strokeLinecap="round" />
-      <path d="M58 76L42 102" stroke={PAL.navy} strokeWidth="10" strokeLinecap="round" />
-      <ellipse cx="40" cy="103" rx="7" ry="3.6" fill={PAL.white} />
-      {/* Front leg */}
-      <path d="M62 76L80 100" stroke={TROUSERS} strokeWidth="10" strokeLinecap="round" />
-      <ellipse cx="84" cy="102" rx="7.4" ry="3.8" fill={PAL.white} />
-      <path d="M78 104H91" stroke={PAL.mist} strokeWidth="2" strokeLinecap="round" />
-      {/* Body */}
-      <Shade color={PAL.skyShade} opacity={1} at={[74, 60, 7, 24]}>
-        <rect x="48" y="44" width="25" height="36" rx="9" fill={PAL.sky} transform="rotate(8 60 62)" />
-      </Shade>
-      {/* Front arm swinging forward */}
-      <path d="M68 50L80 64L90 56" fill="none" stroke={SKIN.jada[0]} strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-      <Head who="jada" x={62} y={46} s={0.44} expr="joy" />
+        <Figure who="jada" x={58} y={105} s={0.94} step={1} expr="joy" near={[[16.4, -62], [24.4, -56]]} far={[[-14.6, -61], [-21, -50.6]]} />
       </Move>
-      <Motion x={30} y={62} dir={180} spread={50} len={9} gap={2} />
+      <Motion x={24} y={62} dir={180} spread={50} len={9} gap={2} />
     </g>
   ),
 
@@ -801,7 +761,7 @@ export default {
       <Tomato x={100} y={44} r={7} />
       <Tomato x={98} y={92} r={7} ripe={false} />
       <path d="M92 54L84 62" stroke={PAL.greenShade} strokeWidth="2.4" strokeLinecap="round" />
-      <Bust who="amina" x={38} y={126} scale={0.64} expr="pleased" bold />
+      <Bust who="amina" x={39.2} y={126} scale={0.64} expr="pleased" bold />
       {/* Her hand, holding the tomato she just picked */}
       <Move kind="from" dx={8} dy={-20}>
         <Hand pose="hold" x={74} y={98} rotate={14} scale={0.6} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />

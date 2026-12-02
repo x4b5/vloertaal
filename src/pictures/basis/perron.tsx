@@ -1,4 +1,5 @@
 import type { JSX } from 'react';
+import { Figure } from '../bust';
 import { PAL, Shade, Shine } from '../kit';
 
 export default {
@@ -25,16 +26,14 @@ export default {
       <Shine d="M22 22H50" width={2.6} opacity={0.5} />
       {/* The hanging sign */}
       <path d="M52 34V40M68 34V40" stroke={PAL.slate} strokeWidth="2" />
-      <rect x="46" y="40" width="28" height="20" rx="4" fill={PAL.skyShade} transform="translate(0 2)" />
-      <rect x="46" y="40" width="28" height="20" rx="4" fill={PAL.sky} />
+      <rect x="46" y="40" width="28" height="20" rx="2" fill={PAL.skyShade} transform="translate(0 2)" />
+      <rect x="46" y="40" width="28" height="20" rx="2" fill={PAL.sky} />
       <path d="M54 55V47Q54 44 57 44H63Q66 44 66 47V55Z" fill={PAL.white} />
       <rect x="56" y="46.5" width="8" height="4" rx="1.2" fill={PAL.sky} />
-      {/* The traveller and her bag */}
-      <rect x="92" y="62" width="12" height="10" rx="3" fill={PAL.navy} />
-      <path d="M84 72V58Q84 50 90 50Q96 50 96 58V72Z" fill={PAL.purple} />
-      <circle cx="90" cy="44" r="6.4" fill="#b47b55" />
-      <path d="M83.4 44Q83 36.6 90 36.6Q97 36.6 96.6 44Q93 39.6 83.4 44Z" fill={PAL.ink} />
-      <path d="M86 72V75M94 72V75" stroke={PAL.navyShade} strokeWidth="4" />
+      {/* The traveller waits with her bag */}
+      <Figure who="amina" x={90} y={74} s={0.4} step={0.1} />
+      <path d="M99.4 64H106.6Q108 64 108 65.4V73.6H98V65.4Q98 64 99.4 64Z" fill={PAL.navy} />
+      <path d="M100.6 64V61.6H105.4V64" fill="none" stroke={PAL.navyShade} strokeWidth="1.4" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

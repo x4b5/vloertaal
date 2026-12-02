@@ -191,7 +191,7 @@ export default {
   // Once and slowly (one drink: it happens once).
   'w.drinken': () => (
     <g>
-      <Bust who="amina" x={46} y={120} scale={0.84} />
+      <Bust who="amina" x={49.9} y={120} scale={0.84} />
       {/* Her forearm comes up from below */}
       <Move kind="from" dx={10} dy={28} once>
       <path d="M108 130L84 58" stroke="#357646" strokeWidth="13" strokeLinecap="round" />
@@ -820,7 +820,7 @@ export default {
   // "de afzender": the sender — Bram sends an envelope off (the e-mail comes from him)
   'w.afzender': () => (
     <g>
-      <Bust who="bram" x={34} y={118} scale={0.6} expr="pleased" />
+      <Bust who="bram" x={37.8} y={118} scale={0.6} expr="pleased" />
       <CurveArrow from={[56, 64]} to={[70, 40]} bend={-6} color={PAL.sky} width={5} head={9} />
       <g transform="rotate(-12 86 32)">
         <Envelope x={64} y={14} w={44} h={32} />

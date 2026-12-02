@@ -8,8 +8,8 @@ export default {
   'w.ploegleider': () => (
     <g strokeLinejoin="round">
       {/* His team, behind him */}
-      <Bust who="bram" x={26} y={96} scale={0.44} expr="pleased" bold />
-      <Bust who="jada" x={94} y={96} scale={0.44} expr="pleased" bold />
+      <Bust who="bram" x={29.7} y={96} scale={0.44} expr="pleased" bold />
+      <Bust who="jada" x={90.3} y={96} scale={0.44} expr="pleased" bold />
       {/* The shift leader */}
       <Bust who="henk" x={60} y={124} scale={0.74} expr="pleased" bold />
       {/* His leader's badge */}

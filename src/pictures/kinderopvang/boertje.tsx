@@ -27,7 +27,7 @@ export default {
   // On the intro card her hand pats the baby's back, then the puff appears (three rounds: pat, pat, pat).
   'w.boertje': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="amina" x={42} y={128} scale={0.84} expr="pleased" bold />
+      <Bust who="amina" x={49.2} y={128} scale={0.84} expr="pleased" bold />
       {/* The baby against her shoulder: its romper, then its head over her shoulder */}
       <rect x="56" y="58" width="32" height="50" rx="15" fill={PAL.ice} />
       <rect x="76" y="58" width="12" height="50" rx="6" fill={PAL.sky} opacity=".55" />

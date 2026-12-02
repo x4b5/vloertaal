@@ -9,8 +9,8 @@ export default {
   // instead of the brief's thumbs-up: that gesture is rude in some cultures, see "het compliment".)
   'w.functioneringsgesprek': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bust who="jada" x={25} y={98} scale={0.54} expr="pleased" bold />
-      <Bust who="henk" x={95} y={98} scale={0.54} expr="pleased" talk bold flip />
+      <Bust who="jada" x={33} y={98} scale={0.5} expr="pleased" bold />
+      <Bust who="henk" x={87} y={98} scale={0.5} expr="pleased" talk bold flip />
       {/* The table */}
       <rect x="14" y="94" width="7" height="14" rx="2" fill={PAL.cardDark} />
       <rect x="99" y="94" width="7" height="14" rx="2" fill={PAL.cardDark} />

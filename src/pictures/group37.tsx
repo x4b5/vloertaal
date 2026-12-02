@@ -1,8 +1,9 @@
-import type { JSX } from 'react';
+import { useId, type JSX } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
-import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, Cross, type Pt } from './kit';
+import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, Cross, limb, type Pt } from './kit';
 import { HardHat } from './gear';
+import { BUST_TORSO } from './kit';
 
 /**
  * Word pictures, group 36 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -16,21 +17,22 @@ import { HardHat } from './gear';
  */
 
 /** A cast member's head, centred on (x, y), `s` times its own size. */
-function Head({ who, x, y, s, expr = 'pleased' }: { who: CharacterId; x: number; y: number; s: number; expr?: Expr }) {
+function Head({ who, x, y, s, expr = 'pleased', collar = false }: { who: CharacterId; x: number; y: number; s: number; expr?: Expr; collar?: boolean }) {
   return (
     <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -58)`}>
-      <CastHead who={who} expr={expr} gaze={[0, 0]} />
+      <CastHead who={who} expr={expr} gaze={[0, 0]} collar={collar} />
     </g>
   );
 }
 
-/** Shoulders in work clothes under a head centred on (x, y) (scale 0.32). */
-function Shoulders({ x, y, color, shade }: { x: number; y: number; color: string; shade: string }) {
-  return (
-    <Shade color={shade} opacity={1} at={[x + 18, y + 30, 6, 14]}>
-      <path d={`M${x - 20} ${y + 40}Q${x - 20} ${y + 18} ${x} ${y + 18}Q${x + 20} ${y + 18} ${x + 20} ${y + 40}Z`} fill={color} />
-    </Shade>
-  );
+/**
+ * The cast member's own shoulders and clothes (style B, the same as on a bust) under a head centred
+ * on (x, y) at scale `s` (give the head `collar`). Not a `Bust`, so the word's voice stays the
+ * default one (pictureCast).
+ */
+function Shoulders({ who, x, y, s }: { who: CharacterId; x: number; y: number; s: number }) {
+  const id = `sh-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  return <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -58)`}>{BUST_TORSO[who](id)}</g>;
 }
 
 /** A shift card, centred on (x, y): a day shift (a sun) or an evening shift (a moon). */
@@ -101,10 +103,10 @@ export default {
   // On the intro card it plays once and slowly (it happens once: one swap).
   'w.ruilen': () => (
     <g>
-      <Shoulders x={30} y={30} color={PAL.orange} shade={PAL.orangeShade} />
-      <Head who="bram" x={30} y={30} s={0.32} />
-      <Shoulders x={90} y={30} color={PAL.sky} shade={PAL.skyShade} />
-      <Head who="jada" x={90} y={30} s={0.32} />
+      <Shoulders who="bram" x={30} y={30} s={0.32} />
+      <Head who="bram" x={30} y={30} s={0.32} collar />
+      <Shoulders who="jada" x={90} y={30} s={0.32} />
+      <Head who="jada" x={90} y={30} s={0.32} collar />
       <Move kind="show" once>
         <CurveArrow from={[46, 98]} to={[74, 98]} bend={-8} color={PAL.sky} width={4.6} head={8} />
         <CurveArrow from={[74, 64]} to={[48, 64]} bend={-8} color={PAL.sky} width={4.6} head={8} />
@@ -149,14 +151,16 @@ export default {
   'w.doorgeven': () => (
     <g>
       <Ground cy={108} rx={50} ry={3.5} />
-      <Shoulders x={26} y={52} color={PAL.sky} shade={PAL.skyShade} />
-      <Head who="jada" x={26} y={52} s={0.36} />
-      <Shoulders x={94} y={52} color={PAL.navy} shade={PAL.navyShade} />
-      <Head who="henk" x={94} y={52} s={0.36} />
+      <Shoulders who="jada" x={29} y={52} s={0.36} />
+      <Head who="jada" x={29} y={52} s={0.36} collar />
+      <Shoulders who="henk" x={91} y={52} s={0.36} />
+      <Head who="henk" x={91} y={52} s={0.36} collar />
       {/* Their arms, to the middle */}
-      <path d="M38 80Q46 88 52 84" fill="none" stroke={PAL.sky} strokeWidth="7" strokeLinecap="round" />
-      <circle cx="54" cy="83" r="4.4" fill={SKIN.jada[0]} />
-      <path d="M82 80Q74 88 70 84" fill="none" stroke={PAL.navy} strokeWidth="7" strokeLinecap="round" />
+      <path d={limb([36, 70], [43, 85], 7.4, 6.2)} fill={PAL.yellow} />
+      <path d={limb([43, 85], [53, 84], 6.2, 5)} fill={SKIN.jada[0]} />
+      <path d={limb([52, 84], [57.4, 83.2], 5.4, 4)} fill={SKIN.jada[0]} />
+      <path d={limb([84, 70], [77, 85], 7.4, 6.2)} fill={PAL.navyLight} />
+      <path d={limb([77, 85], [70.6, 84.6], 6.2, 5.4)} fill={PAL.navyLight} />
       <Move kind="from" dx={-22} dy={2} once>
         <g transform="rotate(8 70 76)">
           <rect x="60" y="64" width="20" height="24" rx="2.5" fill={PAL.paperShade} />
@@ -164,7 +168,7 @@ export default {
           <path d="M64 69H76M64 75H76M64 81H72" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
         </g>
       </Move>
-      <circle cx="69" cy="84" r="4.4" fill={SKIN.henk[0]} />
+      <path d={limb([71.4, 84.6], [65.6, 83.6], 5.4, 4)} fill={SKIN.henk[0]} />
     </g>
   ),
 
@@ -272,10 +276,10 @@ export default {
   'w.voordoen': () => (
     <g>
       <Ground cx={60} cy={106} rx={54} ry={3.5} />
-      <Shoulders x={30} y={26} color={PAL.navy} shade={PAL.navyShade} />
-      <Head who="henk" x={30} y={26} s={0.32} />
-      <Shoulders x={90} y={26} color={PAL.sky} shade={PAL.skyShade} />
-      <Head who="jada" x={90} y={26} s={0.32} expr="thinking" />
+      <Shoulders who="henk" x={30} y={26} s={0.32} />
+      <Head who="henk" x={30} y={26} s={0.32} collar />
+      <Shoulders who="jada" x={90} y={26} s={0.32} />
+      <Head who="jada" x={90} y={26} s={0.32} expr="thinking" collar />
       <Box x={14} y={84} w={26} h={20} depth={8} />
       <Move kind="from" dy={-22} once>
         <Box x={14} y={64} w={26} h={20} depth={8} />

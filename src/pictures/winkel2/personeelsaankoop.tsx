@@ -9,7 +9,7 @@ export default {
   // buys here. A person and her bag: it stays still.
   'w.personeelsaankoop': () => (
     <g strokeLinejoin="round">
-      <Bust who="jada" x={42} y={118} scale={0.8} expr="pleased" />
+      <Bust who="jada" x={47.9} y={118} scale={0.8} expr="pleased" />
       {/* The staff badge on her chest */}
       <rect x="44" y="94" width="18" height="12" rx="2" fill={PAL.blueShade} />
       <rect x="44" y="92" width="18" height="12" rx="2" fill={PAL.blue} />

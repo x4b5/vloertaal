@@ -8,8 +8,8 @@ export default {
   // desk between them lies the form she fills in, with a pen.
   'w.intakegesprek': () => (
     <g strokeLinejoin="round">
-      <Bust who="amina" x={30} y={100} scale={0.62} expr="pleased" talk bold />
-      <Bust who="bram" x={90} y={100} scale={0.62} expr="neutral" flip bold />
+      <Bust who="amina" x={35.8} y={100} scale={0.56} expr="pleased" talk bold />
+      <Bust who="bram" x={84.2} y={100} scale={0.56} expr="neutral" flip bold />
       <Bubble x={42} y={6} w={40} h={22} tail="left">
         <Dots cx={62} cy={17} gap={10} r={3.4} />
       </Bubble>

@@ -9,7 +9,7 @@ export default {
   // On the intro card the syringe comes to her arm, once.
   'w.tetanusprik': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="jada" x={46} y={114} scale={0.8} expr="neutral" />
+      <Bust who="jada" x={47.9} y={114} scale={0.8} expr="neutral" />
       {/* The syringe, its needle at her shoulder */}
       <Move kind="from" dx={24} dy={-8} once>
         <g transform="translate(-6 2) rotate(-24 74 90)">

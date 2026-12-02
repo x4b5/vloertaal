@@ -8,7 +8,7 @@ export default {
   // On the intro card the brush goes back and forth along his teeth (three rounds).
   'w.tandenpoetsen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="henk" x={50} y={150} scale={1.05} expr="pleased" bold />
+      <Bust who="henk" x={57.2} y={150} scale={1.05} expr="pleased" bold />
       {/* Foam at the mouth */}
       {[[38, 86, 3.4], [61, 87, 3.2], [34, 90, 2.4], [65, 82, 2.2]].map(([cx, cy, r], i) => (
         <circle key={i} cx={cx} cy={cy} r={r} fill={PAL.white} stroke={PAL.ice} strokeWidth="1.4" />

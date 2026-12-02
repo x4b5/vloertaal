@@ -130,8 +130,8 @@ export default {
   // friendly way; both smile.
   'e.aanspreken': () => (
     <g>
-      <Bust who="jada" x={34} y={124} scale={0.68} expr="pleased" talk />
-      <Bust who="henk" x={88} y={124} scale={0.68} expr="pleased" flip />
+      <Bust who="jada" x={35.8} y={124} scale={0.56} expr="pleased" talk />
+      <Bust who="henk" x={84.2} y={124} scale={0.56} expr="pleased" flip />
       <Bubble x={10} y={8} w={50} h={26} tail="left">
         <Dots cx={35} cy={21} gap={11} r={3.8} />
       </Bubble>
@@ -195,8 +195,8 @@ export default {
   // 🫂 "respect voor iedereen": Amina and Bram lean in to each other, a heart above them.
   'e.respect': () => (
     <g>
-      <Bust who="amina" x={36} y={124} scale={0.66} expr="pleased" tilt={8} />
-      <Bust who="bram" x={86} y={124} scale={0.66} expr="pleased" tilt={-8} flip />
+      <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" tilt={8} />
+      <Bust who="bram" x={84.2} y={124} scale={0.56} expr="pleased" tilt={-8} flip />
       <Heart cx={60} cy={22} r={12} />
     </g>
   ),
@@ -234,8 +234,8 @@ export default {
   // 👥 "met een groep" (use it with a group): three of the cast side by side.
   'e.groep': () => (
     <g>
-      <Bust who="amina" x={28} y={114} scale={0.56} expr="pleased" />
-      <Bust who="jada" x={92} y={114} scale={0.56} expr="pleased" flip />
+      <Bust who="amina" x={35.8} y={114} scale={0.56} expr="pleased" />
+      <Bust who="jada" x={84.2} y={114} scale={0.56} expr="pleased" flip />
       <Bust who="henk" x={60} y={124} scale={0.64} expr="pleased" />
     </g>
   ),

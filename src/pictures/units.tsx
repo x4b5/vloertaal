@@ -66,8 +66,8 @@ const unitPictures: Record<string, () => JSX.Element> = {
   'u.teamwork': () => (
     <g>
       <Halo />
-      <Bust who="jada" x={82} y={114} scale={0.62} expr="pleased" flip />
-      <Bust who="amina" x={38} y={114} scale={0.62} expr="pleased" />
+      <Bust who="jada" x={84.2} y={114} scale={0.56} expr="pleased" flip />
+      <Bust who="amina" x={35.8} y={114} scale={0.56} expr="pleased" />
       <Sparkle x={60} y={18} r={9} color={PAL.white} />
       <Sparkle x={16} y={30} r={5} color={PAL.white} />
       <Sparkle x={104} y={30} r={5} color={PAL.white} />

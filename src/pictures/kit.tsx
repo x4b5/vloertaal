@@ -61,6 +61,9 @@ export const PAL = {
   navy: '#2a4466',
   navyShade: '#1d3350',
   navyLight: '#3d5a80',
+  // The edge of navy that meets the background (Henk's jacket): one clear value step lighter, so
+  // the silhouette also reads on the dark card (#1f2b33); on the light card it hardly shows
+  navyRim: '#4a6890',
   // Fleece green and seedling green (style B: a step calmer, 2 December 2026)
   green: '#46955a',
   greenShade: '#357646',
@@ -301,6 +304,47 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
       <Shade color={sh} opacity={0.75} at={[20, -18, 9, 40]}>
         <g>{body}</g>
       </Shade>
+    </g>
+  );
+}
+
+/**
+ * Two hands shaking, seen from the side (style B, 2 December 2026), centred on (x, y), about 100
+ * wide at s = 1: the left person's hand in front (the back of the hand, the four fingers wrapped
+ * round the other hand, their gaps as lines), the right person's hand behind it with its thumb over
+ * the front hand. Forearms with a sleeve and a darker cuff from both sides. No pill fingers.
+ */
+export function Handshake({ x = 60, y = 70, s = 1, rotate = 0, left = SKIN.henk, right = SKIN.jada, leftSleeve, rightSleeve }: {
+  x?: number; y?: number; s?: number; rotate?: number;
+  /** Skin [base, shade] of the hand from the left (in front) and from the right (behind). */
+  left?: [string, string]; right?: [string, string];
+  /** Sleeve [cloth, cuff] of each arm; omitted = a bare forearm. */
+  leftSleeve?: [string, string]; rightSleeve?: [string, string];
+}) {
+  const crease = (d: string, c: string, w = 1.3) => <path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" />;
+  const arm = (a: Pt, b: Pt, skin: [string, string], sleeve?: [string, string]) => (
+    <>
+      <path d={limb(a, b, 17, 14.6)} fill={sleeve ? sleeve[0] : skin[0]} />
+      {sleeve && <path d={limb([b[0] + (a[0] - b[0]) * 0.18, b[1] + (a[1] - b[1]) * 0.18], b, 15.6, 15)} fill={sleeve[1]} />}
+    </>
+  );
+  return (
+    <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${rotate}) scale(${s})`}>
+      {/* The right arm and hand (behind): the palm, its fingers out of sight round the front hand */}
+      {arm([54, 12], [22, 4], right, rightSleeve)}
+      <path d="M24 -6L6 -8Q0 -8 0 -2L0.6 7.4Q1 10.4 4.4 10.4L24 11Z" fill={right[0]} />
+      <path d="M24 3L6 4.6Q2 5 1.6 8.6Q1.6 10.4 4.4 10.4L24 11Z" fill={right[1]} opacity=".7" />
+      {/* The left arm and the back of its hand (in front) */}
+      {arm([-54, 12], [-22, 4], left, leftSleeve)}
+      <Shade color={left[1]} opacity={0.8} at={[8, 12, 30, 6]}>
+        <path d="M-24 -6.6L-4 -9.6Q1 -10.2 3 -8.4L16 -8.2Q19.6 -8 19.6 -4.6V6.8Q19.6 10.2 16 10.2L-24 10.4Z" fill={left[0]} />
+      </Shade>
+      {/* The four fingers wrapped round the other hand: their gaps, and the knuckles */}
+      {crease('M5 -3.6H18.6M5 0.8H18.6M5 5.4H18.2', left[1])}
+      {crease('M-2.6 -8.6Q-0.4 1 -2.6 9.6', left[1], 1.2)}
+      {/* The right hand's thumb, laid over the back of the front hand */}
+      <path d={limb([7, -7.4], [-11, -9.6], 6.4, 5.2)} fill={right[0]} />
+      {crease('M-9 -7.2Q-4 -6.4 2 -5.8', right[1], 1.2)}
     </g>
   );
 }
@@ -790,7 +834,11 @@ export const BUST_TORSO: Record<CharacterId, (id: string) => ReactNode> = {
       <path d="M42.7 127.3V119.8M42.7 121.9L39.3 119.1M42.7 121.1L46.2 118" fill="none" stroke={PAL.lime} strokeWidth="1.7" strokeLinecap="round" />
     </>
   )),
-  henk: (id) => bustClip(id, (
+  henk: (id) => (
+    <>
+      {/* The navy jacket's rim: a stroke under the fill, half of it outside the edge (as Jada's curls) */}
+      <path d={BUST} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" strokeLinejoin="round" />
+      {bustClip(id, (
     <>
       <path d={BUST} fill={PAL.navy} />
       {bustShade(PAL.navyShade)}
@@ -801,7 +849,9 @@ export const BUST_TORSO: Record<CharacterId, (id: string) => ReactNode> = {
       <rect x="68.6" y="106.8" width="15.1" height="4.3" rx="1.1" fill={PAL.navyLight} />
       <rect x="71.9" y="102.9" width="2.2" height="7.1" rx=".9" fill="#c2412d" />
     </>
-  )),
+      ))}
+    </>
+  ),
   jada: (id) => bustClip(id, (
     <>
       <path d={BUST} fill={PAL.yellow} />

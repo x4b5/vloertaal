@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, Bubble, Dots, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Bubble, Dots, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Tick, twinkle } from './kit';
 import { Bust } from './bust';
 
 /**
@@ -19,28 +19,6 @@ import { Bust } from './bust';
  * the roster grid (w.rooster) and the scanner (w.scanner). See docs/tekenstijl.md and ./kit.tsx.
  */
 
-/** A friendly robot head: rounded sky-blue head, dark visor with two glowing eyes and a smile. */
-function RobotHead({ cx, cy, s = 1 }: { cx: number; cy: number; s?: number }) {
-  return (
-    <g transform={`translate(${cx} ${cy}) scale(${s})`}>
-      {/* Antenna */}
-      <path d="M0 -30V-40" stroke={PAL.slate} strokeWidth="3.4" strokeLinecap="round" />
-      <circle cx="0" cy="-43" r="5.4" fill={PAL.yellow} />
-      {/* Ears */}
-      <rect x="-37" y="-10" width="9" height="20" rx="4" fill={PAL.blueShade} />
-      <rect x="28" y="-10" width="9" height="20" rx="4" fill={PAL.blueShade} />
-      <Shade color={PAL.skyShade} opacity={1} at={[40, 0, 14, 40]}>
-        <rect x="-31" y="-30" width="62" height="56" rx="18" fill={PAL.sky} />
-      </Shade>
-      {/* Visor */}
-      <rect x="-23" y="-19" width="46" height="31" rx="12" fill={PAL.slateDark} />
-      <circle cx="-10" cy="-6" r="5.2" fill={PAL.ice} />
-      <circle cx="10" cy="-6" r="5.2" fill={PAL.ice} />
-      <path d="M-8 4Q0 9.5 8 4" fill="none" stroke={PAL.ice} strokeWidth="2.8" strokeLinecap="round" />
-      <Shine d="M-24 -18Q-22 -26 -12 -27" opacity={0.55} />
-    </g>
-  );
-}
 
 /** A plain sheet of paper with grey text lines, top-left (x, y). */
 function Paper({ x, y, w, h, lines = 4 }: { x: number; y: number; w: number; h: number; lines?: number }) {
@@ -112,16 +90,30 @@ function Handset({ x, y, k = 1, color = PAL.white }: { x: number; y: number; k?:
 }
 
 export default {
-  // "de AI": a friendly robot head with a sparkle (smart, not scary)
+  // "de AI": artificial intelligence — a computer chip with the AI sparkle on it (style B, 2 December
+  // 2026: no longer a toy robot; "de chatbot" keeps the robot face in its chat bubble)
   'w.ai': () => (
     <g>
-      <Ground cy={104} rx={30} />
-      {/* Neck */}
-      <rect x="49" y="86" width="22" height="12" rx="3" fill={PAL.slate} />
-      <rect x="40" y="95" width="40" height="9" rx="4" fill={PAL.slateDark} />
-      <RobotHead cx={60} cy={60} s={1.12} />
-      <Sparkle x={98} y={26} r={9} />
-      <Sparkle x={18} y={36} r={5.5} color={PAL.yellowLight} />
+      {/* Style B (2 December 2026): a computer chip with the AI sparkle on it, not a toy robot */}
+      <Ground cy={106} rx={34} ry={4} />
+      <g fill={PAL.steel}>
+        {[38, 50, 62, 74, 86].map((p) => (
+          <g key={p}>
+            <rect x={p - 2.2} y="16" width="4.4" height="12" rx="1" />
+            <rect x={p - 2.2} y="92" width="4.4" height="12" rx="1" />
+            <rect x="16" y={p - 2.2} width="12" height="4.4" rx="1" />
+            <rect x="92" y={p - 2.2} width="12" height="4.4" rx="1" />
+          </g>
+        ))}
+      </g>
+      <rect x="25" y="25" width="70" height="70" rx="3" fill={PAL.blueShade} transform="translate(0 2.6)" />
+      <Shade color={PAL.blueShade} opacity={1} at={[100, 60, 14, 50]}>
+        <rect x="25" y="25" width="70" height="70" rx="3" fill={PAL.blue} />
+      </Shade>
+      <rect x="37" y="37" width="46" height="46" rx="2" fill={PAL.navy} />
+      <path d={twinkle(58, 61, 16)} fill={PAL.yellow} />
+      <path d={twinkle(74, 45, 6)} fill={PAL.ice} />
+      <circle cx="31" cy="31" r="2" fill={PAL.blueLight} />
     </g>
   ),
 

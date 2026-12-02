@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Figure } from '../bust';
+import { CurveArrow, Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "overstappen": to change (to another train or bus) — on the left a yellow train, on the right a red
@@ -21,29 +22,24 @@ export default {
       <Shine d="M13 46Q15 39 21 38" width={2.6} opacity={0.5} />
       {/* The bus (right) */}
       <Shade color={PAL.redShade} opacity={1} at={[114, 66, 8, 40]}>
-        <rect x="74" y="30" width="38" height="68" rx="7" fill={PAL.red} />
+        <rect x="74" y="30" width="38" height="68" rx="3" fill={PAL.red} />
       </Shade>
       <rect x="78" y="38" width="30" height="24" rx="3" fill={PAL.slateDark} />
-      <rect x="80" y="32" width="26" height="4" rx="2" fill={PAL.yellowLight} />
+      <rect x="80" y="32" width="26" height="4" rx="1" fill={PAL.yellowLight} />
       <circle cx="81" cy="84" r="3.6" fill={PAL.white} />
       <circle cx="105" cy="84" r="3.6" fill={PAL.white} />
-      <rect x="86" y="80" width="14" height="6" rx="2" fill={PAL.redShade} />
+      <rect x="86" y="80" width="14" height="6" rx="1" fill={PAL.redShade} />
       <rect x="76" y="96" width="9" height="8" rx="2" fill={PAL.slateDark} />
       <rect x="101" y="96" width="9" height="8" rx="2" fill={PAL.slateDark} />
       {/* The arrow from the train to the bus */}
       <CurveArrow from={[30, 26]} to={[92, 24]} bend={-14} color={PAL.sky} width={6} head={11} />
-      {/* The traveller, walking to the right */}
+      {/* The traveller with her bag, walking to the right */}
       <Move kind="slow" dx={-24} once>
-        <g>
-          <path d="M57 86L52 102M63 86L68 102" stroke={PAL.navy} strokeWidth="6" />
-          <ellipse cx="51" cy="103" rx="4.4" ry="2.6" fill={PAL.slateDark} />
-          <ellipse cx="70" cy="103" rx="4.4" ry="2.6" fill={PAL.slateDark} />
-          <path d="M53 88V70Q53 62 60 62Q67 62 67 70V88Z" fill={PAL.green} />
-          <rect x="64" y="74" width="11" height="12" rx="3" fill={PAL.orange} />
-          <path d="M66 76L64 68" stroke={PAL.greenShade} strokeWidth="4" />
-          <circle cx="60" cy="54" r="7" fill={SKIN.jada[0]} />
-          <path d="M53 54Q52.6 46 60 46Q67.4 46 67 54Q63 49 53 54Z" fill={PAL.brown} />
-        </g>
+        <Figure who="jada" x={60} y={104} s={0.64} step={0.75} near={[[13.6, -59], [14.2, -46]]}>
+          <path d="M15 -46Q17 -51 20 -46" fill="none" stroke={PAL.orangeShade} strokeWidth="1.6" />
+          <path d="M11.4 -46H23.6Q25 -46 25 -44.6V-32.4Q25 -31 23.6 -31H11.4Q10 -31 10 -32.4V-44.6Q10 -46 11.4 -46Z" fill={PAL.orange} />
+          <path d="M20 -46H23.6Q25 -46 25 -44.6V-32.4Q25 -31 23.6 -31H20Z" fill={PAL.orangeShade} />
+        </Figure>
       </Move>
     </g>
   ),

@@ -208,8 +208,8 @@ export default {
   // "de bedrijfsleider": the store manager — Amina with a name badge, holding up the key of the shop.
   'w.bedrijfsleider': () => (
     <g>
-      <Bust who="amina" x={42} y={122} scale={0.9} expr="pleased" />
-      <OnBust x={42} y={122} scale={0.9}>
+      <Bust who="amina" x={49} y={122} scale={0.82} expr="pleased" />
+      <OnBust x={49} y={122} scale={0.82}>
         <rect x="64" y="113" width="22" height="15" rx="2.5" fill={PAL.paperShade} />
         <rect x="64" y="111" width="22" height="15" rx="2.5" fill={PAL.white} />
         <rect x="64" y="111" width="22" height="5" rx="2" fill={PAL.red} />
@@ -283,7 +283,7 @@ export default {
   // On the intro card the jagged lines shoot out from her mouth.
   'w.schreeuwen': () => (
     <g>
-      <Bust who="jada" x={40} y={124} scale={0.74} emotion="angry" bold />
+      <Bust who="jada" x={44.4} y={124} scale={0.74} emotion="angry" bold />
       <ellipse cx="40" cy="82.4" rx="5.4" ry="6.4" fill={PAL.mouth} />
       <Move kind="from" dx={-18}>
       <g fill="none" stroke={PAL.red} strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round">

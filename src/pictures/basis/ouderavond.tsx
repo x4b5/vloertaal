@@ -11,8 +11,8 @@ export default {
       {/* The evening: a crescent moon and a star */}
       <path d="M66 10A13 13 0 1 0 74 34A10 10 0 1 1 66 10Z" fill={PAL.yellow} />
       <Sparkle x={84} y={14} r={5} color={PAL.yellowLight} />
-      <Bust who="amina" x={28} y={104} scale={0.6} expr="pleased" bold />
-      <Bust who="henk" x={92} y={104} scale={0.6} expr="pleased" talk flip bold />
+      <Bust who="amina" x={36} y={104} scale={0.56} expr="pleased" bold />
+      <Bust who="henk" x={84} y={104} scale={0.56} expr="pleased" talk flip bold />
       {/* The table */}
       <rect x="6" y="92" width="108" height="14" rx="3" fill={PAL.card} />
       <rect x="6" y="100" width="108" height="6" rx="2" fill={PAL.cardShade} />

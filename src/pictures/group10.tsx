@@ -285,8 +285,8 @@ export default {
   // table; Henk has her CV in front of him.
   'w.sollicitatiegesprek': () => (
     <g>
-      <Bust who="amina" x={30} y={98} scale={0.52} expr="pleased" />
-      <Bust who="henk" x={90} y={98} scale={0.52} expr="neutral" flip />
+      <Bust who="amina" x={33.8} y={98} scale={0.52} expr="pleased" />
+      <Bust who="henk" x={86.2} y={98} scale={0.52} expr="neutral" flip />
       <CvSheet x={64} y={56} w={30} h={36} who="amina" rot={-8} id="g10-gesprek-cv" />
       <Table x0={6} x1={114} y={86} />
     </g>
@@ -303,8 +303,8 @@ export default {
   // On the intro card the lines of his story fill the bubble from left to right.
   'w.vertellen': () => (
     <g>
-      <Bust who="bram" x={34} y={122} scale={0.62} expr="pleased" talk />
-      <Bust who="jada" x={96} y={122} scale={0.4} expr="neutral" flip />
+      <Bust who="bram" x={38.6} y={122} scale={0.62} expr="pleased" talk />
+      <Bust who="jada" x={92.5} y={122} scale={0.4} expr="neutral" flip />
       <Bubble x={50} y={10} w={60} h={42} tail="left">
         <Move kind="grow" grow={0.1}>
           <Lines x={60} y0={22} widths={[40, 32, 22]} gap={9} color={PAL.skyShade} width={4} />
@@ -358,16 +358,21 @@ export default {
     </g>
   ),
 
-  // "het contract": a contract — lines of text, a signature on the line, and the pen.
+  // "het contract": a contract — two pages clipped together, lines of text, signed on the lines; no
+  // pen ("tekenen" is the hand that signs).
   'w.contract': () => (
     <g>
-      <Paper x={22} y={10} w={66} h={94} rot={-3}>
-        <path d="M32 24H62" stroke={PAL.navy} strokeWidth="5" strokeLinecap="round" />
-        <Lines x={32} y0={36} widths={[46, 42, 46, 36, 44]} gap={8} />
-        <Signature x={36} y={88} />
-        <path d="M32 92H76" stroke={PAL.steel} strokeWidth="2.4" strokeLinecap="round" />
+      {/* Style B (2 December 2026): two pages clipped together, signed by both (two signatures on
+          their lines) and no pen, so it is not "tekenen" (the hand signing) of the same lesson */}
+      <Paper x={28} y={8} w={66} h={92} rot={4} fill={PAL.mist} />
+      <Paper x={20} y={12} w={66} h={94} rot={-3}>
+        <path d="M30 26H60" stroke={PAL.navy} strokeWidth="5" strokeLinecap="round" />
+        <Lines x={30} y0={38} widths={[46, 42, 46, 36]} gap={8} />
+        <Signature x={28} y={84} />
+        <Signature x={58} y={86} color={PAL.blueShade} />
+        <path d="M28 92H48M58 93H78" stroke={PAL.steel} strokeWidth="2.2" strokeLinecap="round" />
       </Paper>
-      <Pen x={76} y={86} angle={-58} len={44} />
+      <path d="M38 6V20Q38 24 42 24Q46 24 46 20V9" fill="none" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
     </g>
   ),
 
@@ -383,24 +388,18 @@ export default {
         [0, 1, 2].map((c) => <rect key={`${r}${c}`} x={56 + c * 17} y={36 + r * 18} width="11" height="11" rx="2" fill={PAL.sky} />),
       )}
       <rect x="84" y="88" width="16" height="18" rx="2" fill={PAL.slate} />
-      <Bust who="henk" x={38} y={120} scale={0.64} expr="pleased" />
+      <Bust who="henk" x={39.8} y={120} scale={0.64} expr="pleased" />
     </g>
   ),
 
-  // "de uren": the hours — a time sheet on a clipboard with bars for each day, and a clock.
+  // "de uren": the hours — a big clock with the working hours (eight to four) marked orange ("het
+  // urenbriefje" is the time sheet).
   'w.uren': () => (
     <g>
-      <rect x="18" y="16" width="66" height="90" rx="7" fill={PAL.cardDark} transform="translate(0 3)" />
-      <rect x="18" y="16" width="66" height="90" rx="7" fill={PAL.wood} />
-      <rect x="25" y="26" width="52" height="74" rx="3" fill={PAL.paper} />
-      <rect x="38" y="10" width="26" height="12" rx="4" fill={PAL.slate} />
-      {[0, 1, 2, 3, 4].map((i) => (
-        <g key={i}>
-          <rect x="30" y={34 + i * 12} width="8" height="7" rx="2" fill={PAL.mist} />
-          <rect x="42" y={34 + i * 12} width={[28, 28, 20, 28, 14][i]} height="7" rx="2" fill={PAL.sky} />
-        </g>
-      ))}
-      <Clock cx={88} cy={82} r={21} hour={4} minute={0} />
+      {/* Style B (2 December 2026): the hours of the working day marked on a big clock (eight to
+          four, in orange), so it is not "het urenbriefje" (the timesheet) of the same unit */}
+      <Ground cy={108} rx={32} ry={3.5} />
+      <Clock cx={60} cy={58} r={46} hour={4} minute={0} face={<path d="M60 58L29.7 75.5A35 35 0 1 1 90.3 75.5Z" fill={PAL.orangeLight} opacity=".55" />} />
     </g>
   ),
 
@@ -408,7 +407,7 @@ export default {
   // On the intro card the phone in his hand rocks: it buzzes (three rounds).
   'w.oproepkracht': () => (
     <g>
-      <Bust who="bram" x={36} y={122} scale={0.64} expr="pleased" />
+      <Bust who="bram" x={39.6} y={122} scale={0.64} expr="pleased" />
       <Move kind="turn" turn={-25} at={[59, 84]}>
         <g transform="rotate(14 62 72)">
           <Phone x={54} y={54} w={16} h={30} />
@@ -671,7 +670,7 @@ export default {
       <rect x="58" y="10" width="54" height="62" rx="5" fill={PAL.card} />
       <JobCard x={62} y={16} icon="box" rot={-3} />
       <JobCard x={84} y={34} icon="hat" rot={4} />
-      <Bust who="amina" x={34} y={122} scale={0.6} expr="thinking" />
+      <Bust who="amina" x={37.6} y={122} scale={0.6} expr="thinking" />
       <path d="M66 86L76 72" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
       <circle cx="84" cy="58" r="16" fill={TINT} opacity=".55" />
       <circle cx="84" cy="58" r="16" fill="none" stroke={PAL.slate} strokeWidth="5" />
@@ -688,10 +687,10 @@ export default {
       <rect x="54" y="30" width="18" height="16" rx="1.5" fill={PAL.card} />
       <Arrow from={[64, 26]} to={[64, 16]} color={PAL.sky} width={4} head={7} />
       <Tick x={92} y={35} r={9} />
-      <Bust who="henk" x={22} y={88} scale={0.42} expr="pleased" />
+      <Bust who="henk" x={28.7} y={88} scale={0.42} expr="pleased" />
       <path d="M32 66L52 42" stroke={PAL.cardDark} strokeWidth="3" strokeLinecap="round" />
       <Bust who="amina" x={62} y={122} scale={0.36} expr="neutral" />
-      <Bust who="bram" x={96} y={122} scale={0.36} expr="neutral" flip />
+      <Bust who="bram" x={94.5} y={122} scale={0.36} expr="neutral" flip />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

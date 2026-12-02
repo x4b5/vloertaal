@@ -1,6 +1,6 @@
 import { createElement, isValidElement, useSyncExternalStore, type CSSProperties, type JSX } from 'react';
 import type { CharacterId } from '../components/Characters';
-import { Bust } from './bust';
+import { Bust, Figure } from './bust';
 import units from './units';
 import icons from './icons';
 import { pictureIdOf } from '../content/taalBe/ids';
@@ -103,7 +103,8 @@ export function WordPicture({ id, emoji, size = 96, className }: {
 }
 
 /**
- * The cast member a picture shows (the biggest bust in it), or undefined when it shows none.
+ * The cast member a picture shows (the biggest bust or whole figure in it), or undefined when it
+ * shows none.
  * Used so a speaker matches the face in the picture (the speaking exercise's model voice).
  * Reads the picture's element tree only; nothing is rendered.
  */
@@ -114,11 +115,10 @@ export function pictureCast(id: string): CharacterId | undefined {
   const walk = (node: unknown): void => {
     if (Array.isArray(node)) { node.forEach(walk); return; }
     if (!isValidElement(node)) return;
-    const props = node.props as { who?: CharacterId; scale?: number; children?: unknown };
-    if (node.type === Bust && props.who) {
-      const scale = props.scale ?? 0.7;
-      if (!best || scale > best.scale) best = { who: props.who, scale };
-    }
+    const props = node.props as { who?: CharacterId | 'stranger'; scale?: number; s?: number; children?: unknown };
+    // A whole figure (Figure, style B) counts as a bust of about half its scale: the same person.
+    const scale = node.type === Bust ? props.scale ?? 0.7 : node.type === Figure ? (props.s ?? 1) / 2 : 0;
+    if (scale && props.who && props.who !== 'stranger' && (!best || scale > best.scale)) best = { who: props.who, scale };
     walk(props.children);
   };
   try {

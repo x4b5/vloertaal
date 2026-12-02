@@ -188,7 +188,7 @@ export default {
     <g>
       <Ground cx={78} cy={108} rx={32} ry={4} />
       <ShopShelf x={58} y={16} w={50} h={90} full={false} />
-      <Bust who="jada" x={36} y={128} scale={0.6} expr="pleased" />
+      <Bust who="jada" x={37.1} y={128} scale={0.6} expr="pleased" />
       {/* The tin held up to the gap on the middle board */}
       <Move kind="from" dx={-20} dy={16}>
         <Hand pose="hold" x={70} y={92} rotate={8} scale={0.62} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} />

@@ -18,7 +18,7 @@ export default {
       <circle cx="58" cy="36" r="8" fill="none" stroke={PAL.white} strokeWidth="2.6" opacity=".9" />
       <path d="M50 52H72M50 58H64" stroke={PAL.white} strokeWidth="2.4" opacity=".75" />
       {/* Bram, pointing at the board */}
-      <Bust who="henk" x={84} y={120} scale={0.72} expr="pleased" flip bold />
+      <Bust who="henk" x={76.2} y={120} scale={0.72} expr="pleased" flip bold />
       <path d="M70 110L56 84" stroke={PAL.navy} strokeWidth="10" />
       <Hand pose="point" x={56} y={86} rotate={-40} scale={0.56} skin={SKIN.henk} />
     </g>

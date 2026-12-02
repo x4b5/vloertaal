@@ -7,7 +7,7 @@ export default {
   // a big red exclamation mark: he reports that something is wrong.
   'w.melding': () => (
     <g strokeLinejoin="round">
-      <Bust who="bram" x={36} y={112} scale={0.64} talk bold />
+      <Bust who="bram" x={39.8} y={112} scale={0.64} talk bold />
       <Bubble x={54} y={10} w={56} h={50} tail="left" fill="#ffe9e4" depth={PAL.redLight}>
         <ExclaimMark x={82} y={35} size={38} color={PAL.red} />
       </Bubble>

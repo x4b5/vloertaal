@@ -30,7 +30,7 @@ export default {
       <Ground cx={74} cy={106} rx={38} ry={3.5} />
       {/* Her field of view */}
       <path d="M40 40L112 74V106H52Z" fill={PAL.ice} opacity=".45" />
-      <Bust who="amina" x={30} y={112} scale={0.72} expr="pleased" bold />
+      <Bust who="amina" x={38} y={112} scale={0.6} expr="pleased" bold />
       {/* The first toddler, with a ball */}
       <rect x="58" y="86" width="22" height="20" rx="8" fill={PAL.orange} />
       <ChildHead x={69} y={76} r={11} skin={SKIN.bram} hair={PAL.cardDark} />

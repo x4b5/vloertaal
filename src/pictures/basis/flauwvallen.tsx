@@ -16,7 +16,7 @@ export default {
     <g>
       <Ground cx={60} cy={104} rx={52} ry={4} />
       {/* The helper, bent over him (behind) */}
-      <Bust who="amina" x={90} y={80} scale={0.5} emotion="worried" tilt={-14} flip />
+      <Bust who="amina" x={87.2} y={80} scale={0.5} emotion="worried" tilt={-14} flip />
       {/* Legs, flat on the floor */}
       {limb([70, 90], [102, 92], 12, '#2d4f78')}
       {limb([70, 98], [98, 99], 12, '#26446a')}

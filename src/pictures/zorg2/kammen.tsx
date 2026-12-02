@@ -8,7 +8,7 @@ export default {
   // On the intro card the comb goes through his hair from the left (three rounds).
   'w.kammen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="henk" x={56} y={150} scale={1.05} expr="pleased" bold />
+      <Bust who="henk" x={57.2} y={150} scale={1.05} expr="pleased" bold />
       <Move kind="from" dx={-24}>
         <g transform="translate(0 4)">
         {/* The comb: teeth down into the hair, a long handle */}

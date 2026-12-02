@@ -1,27 +1,12 @@
 import type { JSX } from 'react';
-import { CastHead, type CharacterId } from '../../components/Characters';
-import { Box, Ground, Move, PAL, SKIN, Shade } from '../kit';
-
-/** A cast member walking, mid-step, neck at (x, y): legs, shoes, a top and a head that looks `gaze`. */
-const walker = (who: CharacterId, x: number, y: number, top: string, topShade: string, gaze: [number, number]) => (
-  <g>
-    <path d={`M${x - 4} ${y + 34}L${x - 11} ${y + 56}M${x + 4} ${y + 34}L${x + 10} ${y + 56}`} stroke={PAL.navy} strokeWidth="8" />
-    <ellipse cx={x - 13} cy={y + 57} rx="6" ry="3" fill={PAL.slateDark} />
-    <ellipse cx={x + 13} cy={y + 57} rx="6" ry="3" fill={PAL.slateDark} />
-    <Shade color={topShade} opacity={1} at={[x + 14, y + 18, 6, 22]}>
-      <rect x={x - 12} y={y - 2} width="24" height="38" rx="8.5" fill={top} />
-    </Shade>
-    <g transform={`translate(${x} ${y + 1}) scale(0.4) translate(-60 -96)`}>
-      <CastHead who={who} expr="pleased" gaze={gaze} bold />
-    </g>
-  </g>
-);
+import { Figure } from '../bust';
+import { Box, Ground, Move, PAL } from '../kit';
 
 export default {
   // "meelopen": to go along with a colleague (and watch how they work) — in the warehouse, in front of a
   // blue rack with boxes, Bram walks with a box in his arms and Jada, the new one, walks right beside
   // him and looks at what he does. On the intro card the two walk in together from the left (once:
-  // they come along).
+  // they come along). Style B (2 December 2026): the shared whole figures of the cast (Figure).
   'w.meelopen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The rack behind them */}
@@ -33,14 +18,12 @@ export default {
       <rect x="14" y="50" width="20" height="14" rx="1.6" fill={PAL.cardShade} />
       <Ground cx={60} cy={106} rx={44} ry={4} />
       <Move kind="from" dx={-34} once>
-        {/* Jada, the new one, looking at Bram */}
-        {walker('jada', 40, 48, '#f0bb22', PAL.yellowShade, [1, 0])}
-        {/* Bram with a box */}
-        {walker('bram', 76, 46, PAL.orange, PAL.orangeShade, [0, 0])}
-        <path d="M64 58L66 70" stroke={PAL.blue} strokeWidth="7" />
-        <Box x={62} y={66} w={26} h={18} depth={8} />
-        <circle cx="66" cy="74" r="4" fill={SKIN.bram[0]} />
-        <circle cx="88" cy="74" r="4" fill={SKIN.bram[1]} />
+        {/* Jada, the new one, walks beside him and looks at what he does */}
+        <Figure who="jada" x={34} y={105} s={0.8} step={0.75} />
+        {/* Bram with a box in his arms */}
+        <Figure who="bram" x={78} y={105} s={0.8} step={0.55} near={[[15.5, -60], [23, -55]]} far={[[-6, -60], [4, -57]]}>
+          <Box x={3} y={-70} w={22} h={17} depth={7} tape={false} />
+        </Figure>
       </Move>
     </g>
   ),

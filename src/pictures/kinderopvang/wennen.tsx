@@ -50,7 +50,7 @@ export default {
       <path d="M36 14L38 46" stroke={PAL.red} strokeWidth="8" />
       <circle cx="38" cy="50" r="5" fill={SKIN.henk[0]} />
       {/* The worker (Amina), kneeling, the teddy in her hand */}
-      <Bust who="amina" x={96} y={108} scale={0.56} expr="pleased" bold />
+      <Bust who="amina" x={88} y={108} scale={0.48} expr="pleased" bold />
       {teddy(78, 76)}
       <circle cx="86" cy="84" r="4.6" fill={SKIN.amina[0]} />
       {/* The toddler, going from the parent to her */}

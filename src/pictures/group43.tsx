@@ -139,8 +139,8 @@ export default {
   // "misselijk": sick, about to throw up — Bram with green cheeks, a hand over his mouth, a green wavy line.
   'w.misselijk': () => (
     <g>
-      <Bust who="bram" x={52} y={128} scale={0.92} emotion="sick" tilt={-5} bold />
-      <OnBust x={52} y={128} scale={0.92}>
+      <Bust who="bram" x={54} y={128} scale={0.92} emotion="sick" tilt={-5} bold />
+      <OnBust x={54} y={128} scale={0.92}>
         <ellipse cx="49" cy="70.5" rx="5.6" ry="4.6" fill={PAL.leaf} opacity=".75" />
         <ellipse cx="71" cy="68" rx="5.4" ry="4.4" fill={PAL.leaf} opacity=".75" />
         <Forearm who="bram" a={[98, 134]} b={[81, 83]} />
@@ -158,14 +158,14 @@ export default {
   // "benauwd": short of breath — Amina, her mouth open, a hand flat on her chest; short breath puffs.
   'w.benauwd': () => (
     <g>
-      <Bust who="amina" x={46} y={128} scale={0.9} emotion="worried" talk bold />
-      <OnBust x={46} y={128} scale={0.9}>
+      <Bust who="amina" x={50} y={128} scale={0.84} emotion="worried" talk bold />
+      <OnBust x={50} y={128} scale={0.84}>
         <Forearm who="amina" a={[100, 132]} b={[80, 114]} />
         <Hand pose="open" x={82} y={113} rotate={-80} scale={0.7} skin={SKIN.amina} />
       </OnBust>
       {/* Breath: three short puffs going out from the mouth */}
       <g fill="none" stroke={PAL.blueLight} strokeWidth="4.6" strokeLinecap="round">
-        <path d="M78 76L87 70M80 86H90M78 96L87 102" />
+        <path d="M82 79L91 73M84 89H94M82 99L91 105" />
       </g>
       <path d="M96 60a5 5 0 0 1 8 -3a5 5 0 0 1 6 6a4.5 4.5 0 0 1 -2 8.5h-10a5 5 0 0 1 -2 -11.5z" fill={PAL.ice} transform="translate(-3 19)" />
     </g>
