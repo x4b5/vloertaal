@@ -39,7 +39,7 @@ export default {
       <Shine d="M76 22L84 18" width={2.6} opacity={0.8} />
       <rect x="70" y="72" width="5" height="14" rx="2.5" fill={PAL.slate} />
       {/* Amina with the toddler */}
-      <Bust who="amina" x={34} y={116} scale={0.68} expr="pleased" bold />
+      <Bust who="amina" x={41.8} y={116} scale={0.68} expr="pleased" bold />
       <rect x="50" y="94" width="26" height="20" rx="8" fill={PAL.red} />
       <ChildHead x={63} y={82} r={13} skin={SKIN.jada} hair="#2e201a" />
     </g>

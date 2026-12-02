@@ -1,6 +1,6 @@
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
-import { Arrow, Bubble, Cross, Dots, ExclaimMark, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick, type Pt } from './kit';
+import { Arrow, Bubble, Cross, Dots, ExclaimMark, Ground, Hand, Handshake, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick, type Pt } from './kit';
 import { Bust } from './bust';
 
 /** Word pictures, group 12 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -189,7 +189,7 @@ export default {
     const [mx, my] = onBust(42, 122, 0.74, 77, 77);
     return (
       <g>
-        <Bust who="bram" x={42} y={122} scale={0.74} expr="pleased" talk />
+        <Bust who="bram" x={44.6} y={122} scale={0.74} expr="pleased" talk />
         <Move kind="grow" grow={0.2}>
           <Waves x={mx + 8} y={my - 2} dir={1} n={3} r0={12} gap={11} width={5.5} color={PAL.sky} />
         </Move>
@@ -249,36 +249,18 @@ export default {
   ),
 
   // "begroeten": to greet — Amina and Henk shake hands.
-  // On the intro card their forearms come in from both sides and the hands meet in the middle.
+  // On the intro card their hands come up and meet in the middle.
   // On the intro card it plays once and slowly (it happens once: one handshake).
-  'w.begroeten': () => {
-    const [as, ash] = SKIN.amina;
-    const [hs, hsh] = SKIN.henk;
-    return (
-      <g>
-        <Bust who="amina" x={22} y={124} scale={0.66} expr="pleased" />
-        <Bust who="henk" x={98} y={124} scale={0.66} expr="pleased" flip />
-        <g transform="translate(0 10)">
-          {/* Forearms, level, meeting in the middle */}
-          <Move kind="from" dx={-18} once><path d="M10 106L40 94" stroke={PAL.green} strokeWidth="15" strokeLinecap="round" /></Move>
-          <Move kind="from" dx={18}><path d="M110 106L80 94" stroke={PAL.navy} strokeWidth="15" strokeLinecap="round" /></Move>
-          <Move kind="from" dx={-18}><rect x={34} y={84} width={9} height={19} rx="4" fill={PAL.greenShade} transform="rotate(-24 38 94)" /></Move>
-          <Move kind="from" dx={18}><rect x={77} y={84} width={9} height={19} rx="4" fill={PAL.navyShade} transform="rotate(24 82 94)" /></Move>
-          {/* Amina's hand (fingertips show under Henk's hand) */}
-          <Move kind="from" dx={-18}>
-            <rect x={40} y={84} width={30} height={16} rx="8" fill={as} />
-            <rect x={62} y={93} width={14} height={9} rx="4.5" fill={ash} />
-          </Move>
-          {/* Henk's hand wraps over it: the back of the hand, finger gaps, thumb over the top */}
-          <Move kind="from" dx={18}>
-            <rect x={50} y={80} width={30} height={18} rx="8" fill={hs} />
-            <path d="M56 86V97M62 85V97M68 86V97" stroke={hsh} strokeWidth="1.8" strokeLinecap="round" />
-            <rect x={40} y={77} width={20} height={8} rx="4" fill={hs} transform="rotate(8 50 81)" />
-          </Move>
-        </g>
-      </g>
-    );
-  },
+  'w.begroeten': () => (
+    <g>
+      <Bust who="amina" x={34} y={124} scale={0.5} expr="pleased" />
+      <Bust who="henk" x={86} y={124} scale={0.5} expr="pleased" flip />
+      {/* Their hands come up and meet in the middle (style B: the kit's handshake) */}
+      <Move kind="from" dy={14} once>
+        <Handshake x={60} y={97} s={0.62} rotate={-6} left={SKIN.amina} right={SKIN.henk} leftSleeve={[PAL.green, PAL.greenShade]} rightSleeve={[PAL.navyLight, PAL.navyShade]} />
+      </Move>
+    </g>
+  ),
 
   // "een vraag stellen": to ask a question — Jada raises her hand and asks: a question mark
   // in her speech bubble.
@@ -385,13 +367,13 @@ export default {
   // "roddelen": to gossip — Bram whispers to Jada behind Amina's back (Amina is seen from behind).
   'w.roddelen': () => (
     <g>
-      <Bust who="jada" x={50} y={124} scale={0.5} expr="joy" squint />
-      <Bust who="bram" x={24} y={124} scale={0.54} expr="pleased" />
-      <Hand pose="open" x={42} y={110} rotate={-20} scale={0.42} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
+      <Bust who="jada" x={55} y={124} scale={0.48} expr="joy" squint />
+      <Bust who="bram" x={33} y={124} scale={0.5} expr="pleased" />
+      <Hand pose="open" x={48} y={111} rotate={-20} scale={0.42} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
       <Bubble x={10} y={14} w={40} h={24} tail="right" fill={PAL.paper} depth={PAL.mist}>
         <Dots cx={30} cy={26} gap={9} r={3} color={PAL.line} />
       </Bubble>
-      <BackView who="amina" x={94} y={124} s={0.56} />
+      <BackView who="amina" x={87} y={124} s={0.5} />
     </g>
   ),
 
@@ -528,8 +510,8 @@ export default {
     }).join('') + 'Z';
     return (
       <g>
-        <Bust who="bram" x={28} y={124} scale={0.56} expr="joy" squint />
-        <Bust who="amina" x={96} y={124} scale={0.5} expr="disappointed" flip />
+        <Bust who="bram" x={35.4} y={124} scale={0.56} expr="joy" squint />
+        <Bust who="amina" x={88} y={124} scale={0.49} expr="disappointed" flip />
         <path d="M44 48L36 70L56 52Z" fill={PAL.yellow} />
         <path d={spikes} fill={PAL.yellowShade} transform="translate(0 3)" stroke={PAL.yellowShade} strokeWidth="3" strokeLinejoin="round" />
         <path d={spikes} fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="3" strokeLinejoin="round" />
@@ -542,7 +524,7 @@ export default {
   // warning mark in her speech bubble.
   'w.getuige': () => (
     <g>
-      <Bust who="jada" x={38} y={124} scale={0.64} expr="thinking" />
+      <Bust who="jada" x={39.4} y={124} scale={0.64} expr="thinking" />
       <Bubble x={50} y={6} w={62} h={46} tail="left">
         <path d="M58 29Q76 9 94 29Q76 49 58 29Z" fill={PAL.white} />
         <path d="M58 29Q76 9 94 29" fill="none" stroke={PAL.skyShade} strokeWidth="3.6" strokeLinecap="round" />
@@ -575,8 +557,8 @@ export default {
   // On the intro card it plays once and slowly (it happens once: it ends done, with the tick).
   'w.uitleggen': () => (
     <g>
-      <Bust who="henk" x={30} y={124} scale={0.58} expr="pleased" talk />
-      <Bust who="jada" x={98} y={124} scale={0.44} expr="thinking" flip />
+      <Bust who="henk" x={36.4} y={124} scale={0.58} expr="pleased" talk />
+      <Bust who="jada" x={90.7} y={124} scale={0.44} expr="thinking" flip />
       <Hand pose="open" x={60} y={104} rotate={30} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       <Bubble x={40} y={6} w={72} h={40} tail="left">
         <rect x={48} y={16} width={16} height={16} rx="3" fill={PAL.card} />
@@ -616,7 +598,7 @@ export default {
   // On the intro card it plays once and slowly (it happens once: one no).
   'w.neezeggen': () => (
     <g>
-      <Bust who="bram" x={38} y={124} scale={0.64} expr="neutral" />
+      <Bust who="bram" x={39.4} y={124} scale={0.64} expr="neutral" />
       <Bubble x={58} y={8} w={52} h={44} tail="left" fill="#ffe1db" depth={PAL.redLight}>
         <Move kind="show" once>
           <Cross x={84} y={30} r={15} />

@@ -26,7 +26,7 @@ export default {
   // in a red shirt leans against her shoulder, her hand round its back.
   'w.ouder': () => (
     <g strokeLinejoin="round">
-      <Bust who="jada" x={46} y={120} scale={0.8} expr="pleased" bold />
+      <Bust who="jada" x={47.9} y={120} scale={0.8} expr="pleased" bold />
       {/* The toddler on her arm: body, then head */}
       <Shade color={PAL.redShade} opacity={1} at={[96, 92, 8, 22]}>
         <rect x="64" y="72" width="30" height="40" rx="12" fill={PAL.red} />

@@ -8,7 +8,7 @@ export default {
   // On the intro card the bubble comes out of his mouth: three rounds (he goes on and on).
   'w.schelden': () => (
     <g strokeLinejoin="round">
-      <Bust who="henk" x={36} y={120} scale={0.7} emotion="angry" talk bold />
+      <Bust who="henk" x={42.7} y={120} scale={0.7} emotion="angry" talk bold />
       <Move kind="from" dx={-22} dy={14}>
         <Bubble x={50} y={12} w={60} h={42} tail="left" fill="#ffe3dd" depth={PAL.redLight}>
           <path d="M58 26L66 22L62 32L72 28" fill="none" stroke={PAL.red} strokeWidth="3.6" strokeLinecap="round" />

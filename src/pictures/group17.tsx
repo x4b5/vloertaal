@@ -475,7 +475,7 @@ export default {
   // gesture is rude in some of the learners' cultures).
   'w.kl.goed': () => (
     <g>
-      <Bust who="amina" x={42} y={124} scale={0.72} expr="joy" squint bold />
+      <Bust who="amina" x={43.4} y={124} scale={0.72} expr="joy" squint bold />
       <circle cx="91" cy="50" r="21" fill={PAL.okShade} transform="translate(0 3)" />
       <circle cx="91" cy="50" r="21" fill={PAL.ok} />
       <path d="M81 50L88 58L101 42" fill="none" stroke={PAL.white} strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />

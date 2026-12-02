@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Bubble, Clock, Cross, Dots, ExclaimMark, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Bubble, Clock, Cross, Dots, ExclaimMark, Hand, Handshake, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
 
 /** Word pictures, group 6 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -51,8 +51,8 @@ export default {
   // "praten": two co-workers face each other and talk — dots in both speech bubbles
   'w.praten': () => (
     <g>
-      <Bust who="amina" x={30} y={118} scale={0.5} expr="pleased" />
-      <Bust who="henk" x={90} y={118} scale={0.5} expr="neutral" flip />
+      <Bust who="amina" x={32.7} y={118} scale={0.5} expr="pleased" />
+      <Bust who="henk" x={87.2} y={118} scale={0.5} expr="neutral" flip />
       <Bubble x={10} y={12} w={46} h={28} tail="left">
         <Dots cx={33} cy={26} gap={10} r={3.6} color={PAL.skyShade} />
       </Bubble>
@@ -75,7 +75,7 @@ export default {
   // a red zigzag in his bubble
   'w.boos': () => (
     <g>
-      <Bust who="henk" x={42} y={122} scale={0.72} emotion="angry" arms="crossed" bold />
+      <Bust who="henk" x={43.6} y={122} scale={0.72} emotion="angry" arms="crossed" bold />
       <Bubble x={66} y={10} w={44} h={38} tail="left" fill="#ffe3e3" depth={PAL.redLight}>
         <path d="M75 35L81 21L87 35L93 21L99 35L103 26" fill="none" stroke={PAL.redShade} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
       </Bubble>
@@ -88,75 +88,37 @@ export default {
   // On the intro card: the four hands come in from both sides onto the stack.
   // Once and slowly (the hands come together: it happens once).
   'w.samen': () => {
+    // Style B (2 December 2026): the kit's hands, laid one on the other from both sides.
     const hand = (y: number, fromLeft: boolean, skin: [string, string], sleeve: [string, string]) => (
       <Move kind="from" dx={fromLeft ? -26 : 26} once>
-      <g transform={fromLeft ? undefined : 'translate(120 0) scale(-1 1)'}>
-        <rect x="-4" y={y - 9} width="36" height="18" rx="6" fill={sleeve[0]} />
-        <rect x="26" y={y - 9.5} width="9" height="19" rx="4.5" fill={sleeve[1]} />
-        <Shade color={skin[1]} opacity={1} at={[60, y + 9, 40, 4]}>
-          <rect x="33" y={y - 7} width="44" height="14" rx="7" fill={skin[0]} />
-        </Shade>
-        <rect x="36" y={y - 12} width="15" height="7" rx="3.5" fill={skin[0]} transform={`rotate(-14 36 ${y - 8})`} />
-        <path d={`M56 ${y - 2.5}H72`} stroke={skin[1]} strokeWidth="1.4" strokeLinecap="round" opacity=".7" />
-      </g>
+        <Hand pose="open" x={fromLeft ? 22 : 98} y={y} rotate={fromLeft ? 90 : -90} scale={0.94} skin={skin} sleeve={sleeve} mirror={!fromLeft} />
       </Move>
     );
     return (
       <g>
-        {hand(84, true, SKIN.jada, [PAL.sky, PAL.skyShade])}
-        {hand(68, false, SKIN.henk, [PAL.navy, PAL.navyShade])}
-        {hand(52, true, SKIN.amina, [PAL.green, PAL.greenShade])}
-        {hand(36, false, SKIN.bram, [PAL.orange, PAL.orangeShade])}
-        <Sparkle x={22} y={20} r={7} />
-        <Sparkle x={100} y={102} r={6} color={PAL.sky} />
+        {hand(86, true, SKIN.jada, [PAL.yellow, PAL.yellowShade])}
+        {hand(70, false, SKIN.henk, [PAL.navyLight, PAL.navyShade])}
+        {hand(54, true, SKIN.amina, [PAL.green, PAL.greenShade])}
+        {hand(38, false, SKIN.bram, [PAL.blue, PAL.blueShade])}
+        <Sparkle x={22} y={18} r={7} />
+        <Sparkle x={100} y={106} r={6} color={PAL.sky} />
       </g>
     );
   },
 
-  // "de afspraak": the agreement — two hands shake on it, with a green tick above
+  // "de afspraak": the agreement — two hands shake on it (the kit's handshake, style B), a tick above
   'w.afspraak': () => (
     <g>
       <Tick x={60} y={24} r={15} />
-      <g transform="translate(60 76) scale(1.16) translate(-60 -76)">
-        {/* Sleeves: Henk (navy) from the left, Jada (orange) from the right */}
-        <g transform="rotate(-8 60 76)">
-          <rect x="-6" y="62" width="34" height="30" rx="6" fill={PAL.navy} />
-          <rect x="22" y="60" width="9" height="34" rx="4.5" fill={PAL.navyShade} />
-          <rect x="92" y="62" width="34" height="30" rx="6" fill={PAL.orange} />
-          <rect x="89" y="60" width="9" height="34" rx="4.5" fill={PAL.orangeShade} />
-        </g>
-        {/* Jada's hand (behind): palm, and her fingertips curling under Henk's hand */}
-        <g fill={SKIN.jada[1]}>
-          <rect x="34" y="80" width="8" height="10" rx="4" />
-          <rect x="42.5" y="81" width="8" height="10" rx="4" />
-          <rect x="51" y="81" width="8" height="9" rx="4" />
-        </g>
-        <Shade color={SKIN.jada[1]} opacity={0.9} at={[84, 94, 24, 12]}>
-          <rect x="56" y="58" width="38" height="30" rx="13" fill={SKIN.jada[0]} transform="rotate(-6 75 73)" />
-        </Shade>
-        {/* Henk's hand (in front): palm, and four fingers wrapped over Jada's hand */}
-        <rect x="26" y="60" width="34" height="26" rx="12" fill={SKIN.henk[0]} transform="rotate(-8 43 73)" />
-        <g transform="translate(52 61) rotate(30)">
-          {[[0, 25], [8.6, 26], [17.2, 23], [25.8, 18]].map(([o, len], k) => (
-            <g key={k}>
-              <rect x={-4} y={o - 4} width={len} height="8" rx="4" fill={SKIN.henk[0]} />
-              {k > 0 && <path d={`M${len * 0.3} ${o - 4.3}H${len - 6}`} stroke={SKIN.henk[1]} strokeWidth="1.6" strokeLinecap="round" />}
-            </g>
-          ))}
-        </g>
-        {/* Jada's thumb over the back of Henk's hand */}
-        <rect x="38" y="56" width="28" height="9" rx="4.5" fill={SKIN.jada[0]} transform="rotate(6 52 60)" />
-        <path d="M42 60H46" stroke={SKIN.jada[1]} strokeWidth="1.6" strokeLinecap="round" />
-        <Shine d="M31 70Q32 66 36 64" width={2.6} opacity={0.5} />
-      </g>
+      <Handshake x={60} y={74} s={1.06} rotate={-8} left={SKIN.henk} right={SKIN.amina} leftSleeve={[PAL.navyLight, PAL.navyShade]} rightSleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 
   // "het oneens zijn": to disagree — one says yes (tick), the other says no (cross)
   'w.oneens': () => (
     <g>
-      <Bust who="bram" x={30} y={118} scale={0.5} expr="neutral" />
-      <Bust who="jada" x={90} y={118} scale={0.5} expr="disappointed" flip />
+      <Bust who="bram" x={32.7} y={118} scale={0.5} expr="neutral" />
+      <Bust who="jada" x={87.2} y={118} scale={0.5} expr="disappointed" flip />
       <Bubble x={10} y={14} w={42} h={34} tail="left" fill="#e8f9d9" depth={PAL.lime}>
         <Tick x={31} y={30} r={11} />
       </Bubble>

@@ -27,7 +27,7 @@ export default {
         <ellipse cx="28" cy="27" rx="7" ry="2.6" fill={PAL.yellowLight} />
         </g>
         {/* The dentist */}
-        <g transform="translate(86 126) scale(-0.64 0.64) translate(-60 -134)">
+        <g transform="translate(80 126) scale(-0.64 0.64) translate(-60 -134)">
           <clipPath id={id}>
             <path d={BUST} />
           </clipPath>
@@ -43,12 +43,12 @@ export default {
           <CastHead who="amina" expr="pleased" bold gaze={[0, 0]} />
         </g>
         {/* Her hand with the mirror */}
-        <g transform="translate(-6 8) rotate(-30 70 64)">
+        <g transform="translate(-12 8) rotate(-30 70 64)">
           <rect x="68.5" y="46" width="3.4" height="30" rx="1.7" fill={PAL.steel} />
           <circle cx="70.2" cy="44" r="6" fill={PAL.steel} />
           <circle cx="69.4" cy="43.2" r="4.2" fill={PAL.ice} />
         </g>
-        <Hand pose="hold" x={78} y={114} rotate={-24} scale={0.5} skin={SKIN.amina} sleeve={[PAL.white, PAL.paperShade]} />
+        <Hand pose="hold" x={72} y={114} rotate={-24} scale={0.5} skin={SKIN.amina} sleeve={[PAL.white, PAL.paperShade]} />
         <Shine d="M14 64L20 77" width={2.6} opacity={0.6} />
       </g>
     );

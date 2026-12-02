@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
-import { Box, Bubble, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Bubble, Cross, CurveArrow, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 
@@ -128,8 +128,8 @@ export default {
   // "de collega": two co-workers side by side, both in work clothes.
   'w.collega': () => (
     <g>
-      <Bust who="jada" x={82} y={114} scale={0.6} expr="pleased" flip />
-      <Bust who="bram" x={38} y={114} scale={0.6} expr="pleased" />
+      <Bust who="jada" x={84.2} y={114} scale={0.56} expr="pleased" flip />
+      <Bust who="bram" x={35.8} y={114} scale={0.56} expr="pleased" />
     </g>
   ),
 
@@ -200,18 +200,6 @@ export default {
         <CastHead who="amina" expr="pleased" />
       </g>
       <path d="M66 66H92M66 78H86M66 88H90" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" />
-    </g>
-  ),
-
-  // "nieuw": new — a shiny new hard hat just lifted out of its open box, with big sparkles.
-  'w.nieuw': () => (
-    <g>
-      <Ground cx={62} cy={106} rx={38} ry={4.5} />
-      <Box x={26} y={70} w={56} h={34} depth={14} open tape={false} />
-      <HardHat x={56} y={56} s={0.62} />
-      <Sparkle x={22} y={30} r={13} />
-      <Sparkle x={98} y={22} r={10} />
-      <Sparkle x={104} y={56} r={7} color={PAL.yellowShade} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL, SKIN, Shade, Shine, type Pt } from '../kit';
+import { Figure } from '../bust';
+import { Arrow, Ground, Move, PAL, Shade, Shine } from '../kit';
 
 /** The work van from the side, nose to the left, its sliding door open (the dark opening, a step). */
 function Van() {
@@ -26,26 +27,6 @@ function Van() {
   );
 }
 
-/** A worker from the side (orange top, blue trousers), from the joints given. */
-function Walker({ head, shoulder, hip, knees, feet, hand }: { head: Pt; shoulder: Pt; hip: Pt; knees: [Pt, Pt]; feet: [Pt, Pt]; hand: Pt }) {
-  const [s, sh] = SKIN.amina;
-  const leg = (k: Pt, f: Pt, c: string) => <path d={`M${hip[0]} ${hip[1]}L${k[0]} ${k[1]}L${f[0]} ${f[1]}`} fill="none" stroke={c} strokeWidth="9" />;
-  return (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {leg(knees[1], feet[1], PAL.blueShade)}
-      <ellipse cx={feet[1][0]} cy={feet[1][1] + 1} rx="7" ry="4" fill={PAL.slateDark} />
-      {leg(knees[0], feet[0], PAL.blue)}
-      <ellipse cx={feet[0][0]} cy={feet[0][1] + 1} rx="7" ry="4" fill={PAL.slateDark} />
-      <path d={`M${shoulder[0]} ${shoulder[1]}L${hip[0]} ${hip[1]}`} stroke={PAL.orange} strokeWidth="16" />
-      <path d={`M${shoulder[0]} ${shoulder[1]}L${hand[0]} ${hand[1]}`} stroke={PAL.orangeShade} strokeWidth="7" />
-      <circle cx={hand[0]} cy={hand[1]} r="4" fill={s} />
-      <circle cx={head[0]} cy={head[1]} r="9" fill={s} />
-      <circle cx={head[0] + 3} cy={head[1] + 1.6} r="5.4" fill={sh} opacity=".45" />
-      <path d={`M${head[0] - 9.6} ${head[1]}Q${head[0] - 9.6} ${head[1] - 10.6} ${head[0]} ${head[1] - 10.6}Q${head[0] + 9.6} ${head[1] - 10.6} ${head[0] + 9.6} ${head[1]}Q${head[0]} ${head[1] - 5} ${head[0] - 9.6} ${head[1]}Z`} fill={PAL.ink} />
-    </g>
-  );
-}
-
 export default {
   // "uitstappen": to get out (of a car, a bus or a train) — the same work van as "instappen", its side
   // door open; the worker has stepped down out of it and walks away to the right, an orange arrow points
@@ -57,7 +38,7 @@ export default {
         <Van />
       </g>
       <Move kind="slow" dx={-34} once>
-        <Walker head={[96, 48]} shoulder={[95, 59]} hip={[95, 80]} knees={[[103, 91], [89, 92]]} feet={[[108, 102], [84, 101]]} hand={[106, 72]} />
+        <Figure who="amina" x={94} y={103} s={0.68} step={0.8} />
       </Move>
       <Arrow from={[52, 24]} to={[106, 24]} color={PAL.orange} width={7} head={12} />
     </g>

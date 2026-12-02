@@ -217,7 +217,7 @@ export default {
   // voice message (sound bars) and a red record button.
   'w.inspreken': () => (
     <g>
-      <Bust who="jada" x={34} y={120} scale={0.6} expr="pleased" talk />
+      <Bust who="jada" x={37.7} y={120} scale={0.6} expr="pleased" talk />
       <Waves x={52} y={74} dir={1} n={2} r0={6} gap={7} />
       <g transform="rotate(8 88 66)">
         <Phone x={70} y={28} w={36} h={70}>
@@ -325,7 +325,7 @@ export default {
       <path d="M22 28H48M22 37H42M22 46H52" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
       <circle cx={61} cy={36} r={7} fill="none" stroke={PAL.sky} strokeWidth="3" />
       {/* Teacher */}
-      <Bust who="henk" x={94} y={84} scale={0.42} expr="pleased" flip />
+      <Bust who="henk" x={91.3} y={84} scale={0.42} expr="pleased" flip />
       <Hand pose="point" x={80} y={70} rotate={-62} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       {/* Learners from behind */}
       <path d="M10 120L11.5 108Q13 100.5 21 99.5H43Q51 100.5 52.5 108L54 120Z" fill={PAL.green} />
@@ -381,12 +381,13 @@ export default {
     </g>
   ),
 
-  // "de werktijd": the working time — a clock wearing a yellow hard hat.
+  // "de werktijd": the working time — a clock at eight, the hard hat beside it.
   'w.werktijd': () => (
     <g>
-      <Ground cy={106} rx={30} />
-      <Clock cx={60} cy={68} r={36} hour={8} minute={0} />
-      <HardHat x={60} y={37} s={0.56} rotate={-8} worn />
+      {/* Style B (2 December 2026): the clock at eight, the hard hat beside it (no longer on it) */}
+      <Ground cx={58} cy={106} rx={44} ry={4} />
+      <Clock cx={52} cy={56} r={38} hour={8} minute={0} />
+      <HardHat x={94} y={101} s={0.36} />
     </g>
   ),
 
@@ -491,7 +492,7 @@ export default {
   // more (half a turn: the two arrows then lie where they started), so it is said once again.
   'w.herhalen': () => (
     <g>
-      <Bust who="bram" x={36} y={120} scale={0.6} expr="pleased" talk />
+      <Bust who="bram" x={37.7} y={120} scale={0.6} expr="pleased" talk />
       <Bubble x={54} y={8} w={58} h={50} tail="left">
         <Move kind="turn" turn={-180} at={[83, 35]}>
           <CurveArrow from={[68, 34]} to={[98, 32]} bend={14} color={PAL.sky} width={5.5} head={10} />
@@ -506,8 +507,8 @@ export default {
   // On the intro card it plays once and slowly (it happens once: she shows it once).
   'w.latenzien': () => (
     <g>
-      <Bust who="jada" x={28} y={122} scale={0.5} expr="pleased" />
-      <Bust who="henk" x={94} y={122} scale={0.5} expr="thinking" flip />
+      <Bust who="jada" x={32.5} y={122} scale={0.5} expr="pleased" />
+      <Bust who="henk" x={87.5} y={122} scale={0.5} expr="thinking" flip />
       <Move kind="from" dy={26} once>
       <g transform="rotate(10 60 40)">
         <rect x={44} y={18} width={34} height={46} rx="5" fill={PAL.slateDark} transform="translate(2 3)" />
@@ -607,11 +608,11 @@ export default {
   // smiles, proud, with sparkles. (No thumbs-up: that gesture is rude in some cultures.)
   'w.compliment': () => (
     <g>
-      <Bust who="henk" x={28} y={122} scale={0.52} expr="pleased" talk bold />
+      <Bust who="henk" x={33.5} y={122} scale={0.52} expr="pleased" talk bold />
       <Bubble x={8} y={16} w={46} h={34} tail="left">
         <Sparkle x={31} y={33} r={11} />
       </Bubble>
-      <Bust who="amina" x={88} y={122} scale={0.6} emotion="proud" tilt={-4} bold flip />
+      <Bust who="amina" x={82.4} y={122} scale={0.6} emotion="proud" tilt={-4} bold flip />
       <Sparkle x={66} y={24} r={8} />
       <Sparkle x={112} y={30} r={6} />
       <Sparkle x={108} y={10} r={4} color={PAL.yellowShade} />
@@ -621,11 +622,11 @@ export default {
   // "pesten": to bully — three laugh at one and point; she stands apart, sad.
   'w.pesten': () => (
     <g>
-      <Bust who="bram" x={18} y={98} scale={0.38} expr="joy" squint />
+      <Bust who="bram" x={26} y={98} scale={0.37} expr="joy" squint />
       <Bust who="henk" x={46} y={98} scale={0.38} expr="joy" squint />
       <Bust who="amina" x={30} y={124} scale={0.4} expr="joy" squint />
       <Hand pose="point" x={58} y={104} rotate={68} scale={0.55} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      <Bust who="jada" x={96} y={122} scale={0.46} expr="disappointed" flip />
+      <Bust who="jada" x={89.5} y={122} scale={0.46} expr="disappointed" flip />
       <path d="M86 70Q90 77 90 79A4 4 0 0 1 82 79Q82 77 86 70Z" fill={PAL.ice} />
     </g>
   ),
@@ -641,8 +642,8 @@ export default {
       <circle cx={70} cy={56} r={3} fill={PAL.yellow} />
       <circle cx={60} cy={30} r={9} fill={PAL.red} />
       <path d="M55 30H65" stroke={PAL.white} strokeWidth="3.4" strokeLinecap="round" />
-      <Bust who="amina" x={26} y={122} scale={0.5} expr="disappointed" />
-      <Bust who="henk" x={94} y={122} scale={0.5} expr="pleased" flip />
+      <Bust who="amina" x={32.5} y={122} scale={0.5} expr="disappointed" />
+      <Bust who="henk" x={87.5} y={122} scale={0.5} expr="pleased" flip />
       <Bubble x={6} y={12} w={30} h={20} tail="left">
         <Dots cx={21} cy={22} gap={7} r={2.4} color={PAL.skyShade} />
       </Bubble>

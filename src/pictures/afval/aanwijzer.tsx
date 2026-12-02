@@ -20,7 +20,7 @@ export default {
       <rect x="30" y="80" width="7" height="7" rx="2" fill={PAL.white} />
       <circle cx="16" cy="99" r="6" fill={PAL.ink} />
       {/* Bram, guiding */}
-      <Bust who="bram" x={84} y={120} scale={0.74} expr="neutral" />
+      <Bust who="bram" x={76} y={120} scale={0.72} expr="neutral" />
       <Motion x={42} y={38} dir={-120} spread={60} n={3} len={8} gap={20} color={PAL.line} />
       <Move kind="wave" turn={-18} at={[60, 96]}>
         <Hand pose="open" x={46} y={68} rotate={-25} scale={0.68} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />

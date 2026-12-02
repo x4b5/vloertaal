@@ -106,8 +106,8 @@ export default {
   // hand; her team (Bram and Jada, small) stands behind her.
   'w.teamleider': () => (
     <g>
-      <Bust who="bram" x={27} y={72} scale={0.46} expr="pleased" />
-      <Bust who="jada" x={93} y={72} scale={0.46} expr="pleased" flip />
+      <Bust who="bram" x={31} y={72} scale={0.46} expr="pleased" />
+      <Bust who="jada" x={89} y={72} scale={0.46} expr="pleased" flip />
       <Bust who="amina" x={54} y={122} scale={0.8} expr="pleased" />
       {/* Hi-vis vest over her fleece, in the bust's own box */}
       <g transform="translate(54 122) scale(0.8) translate(-60 -134)">

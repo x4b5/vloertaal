@@ -9,7 +9,7 @@ export default {
   // writing).
   'w.voorbereiden': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bust who="amina" x={30} y={112} scale={0.6} expr="thinking" bold />
+      <Bust who="amina" x={37.8} y={112} scale={0.6} expr="thinking" bold />
       {/* The small table */}
       <rect x="20" y="98" width="7" height="12" rx="2" fill={PAL.cardDark} />
       <rect x="98" y="98" width="7" height="12" rx="2" fill={PAL.cardDark} />

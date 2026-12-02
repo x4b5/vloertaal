@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Bust } from './bust';
+import { Figure } from './bust';
 import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 
 /**
@@ -49,8 +49,8 @@ const ORANGE: Tone = [PAL.orange, PAL.orangeShade];
 function Table({ y = 94 }: { y?: number }) {
   return (
     <g>
-      <rect x="6" y={y + 6} width="108" height="5" rx="2" fill={PAL.cardDark} />
-      <rect x="6" y={y} width="108" height="8" rx="3" fill={PAL.wood} />
+      <rect x="6" y={y + 6} width="108" height="5" rx="1.2" fill={PAL.cardDark} />
+      <rect x="6" y={y} width="108" height="8" rx="1.4" fill={PAL.wood} />
       <path d={`M10 ${y + 2.4}H70`} stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
     </g>
   );
@@ -119,7 +119,7 @@ export default {
         <Shade color={PAL.skyShade} opacity={1} at={[78, 74, 12, 30]}>
           <path d="M24 52H76L70 90Q69.500 94 65 94H35Q30.500 94 30 90Z" fill={PAL.sky} />
         </Shade>
-        <rect x="22" y="48" width="56" height="8" rx="4" fill={PAL.skyShade} />
+        <rect x="22" y="48" width="56" height="8" rx="1.6" fill={PAL.skyShade} />
         <Shine d="M33 62L36 86" width={3.4} opacity={0.5} />
       </Move>
       <Arrow from={[98, 30]} to={[98, 84]} color={PAL.sky} />
@@ -148,15 +148,16 @@ export default {
   // Once and slowly (it is brought: it happens once).
   'w.brengen': () => (
     <g>
+      <Ground cx={40} cy={105} rx={26} ry={3.5} />
       <Move kind="from" dx={-26} once>
-        <Bust who="jada" x={38} y={128} scale={0.74} bold />
-        <Box x={18} y={96} w={40} h={26} depth={9} />
-        <circle cx="19" cy="108" r="6" fill={SKIN.jada[0]} />
-        <circle cx="59" cy="108" r="6" fill={SKIN.jada[0]} />
+        {/* Jada walks with the box in her arms (style B: the cast's whole figure) */}
+        <Figure who="jada" x={36} y={105} s={0.86} step={0.7} near={[[15, -60], [22, -55]]} far={[[-6, -60], [4, -57]]}>
+          <Box x={2} y={-71} w={23} h={18} depth={7} />
+        </Figure>
       </Move>
       <ellipse cx="96" cy="100" rx="15" ry="4.6" fill="none" stroke={PAL.sky} strokeWidth="3.4" />
       <ellipse cx="96" cy="100" rx="6" ry="2" fill={PAL.sky} />
-      <CurveArrow from={[72, 50]} to={[97, 88]} bend={16} color={PAL.sky} width={8} head={13} />
+      <CurveArrow from={[70, 40]} to={[97, 88]} bend={16} color={PAL.sky} width={8} head={13} />
     </g>
   ),
 
@@ -216,7 +217,7 @@ export default {
   'w.aanzetten': () => (
     <g>
       <path d="M36 4V16" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-      <rect x="27" y="14" width="18" height="12" rx="3" fill={PAL.slate} />
+      <rect x="27" y="14" width="18" height="12" rx="1.6" fill={PAL.slate} />
       <circle cx="36" cy="44" r="21" fill={PAL.mist} />
       <Move kind="show" once>
         <Shade color={PAL.yellowShade} opacity={0.8} at={[56, 46, 10, 26]}>
@@ -225,10 +226,10 @@ export default {
         <Shine d="M22 44A14 14 0 0 1 30 31" color={PAL.yellowShine} width={4} opacity={1} />
         <Motion x={36} y={44} dir={90} spread={200} n={5} len={9} gap={27} color={PAL.yellowShade} width={4} />
       </Move>
-      <rect x="46" y="62" width="38" height="50" rx="6" fill={PAL.steel} />
-      <rect x="46" y="58" width="38" height="50" rx="6" fill={PAL.mist} />
-      <rect x="55" y="66" width="20" height="34" rx="4" fill={PAL.slate} />
-      <rect x="55" y="66" width="20" height="17" rx="4" fill={PAL.leaf} />
+      <rect x="46" y="62" width="38" height="50" rx="2" fill={PAL.steel} />
+      <rect x="46" y="58" width="38" height="50" rx="2" fill={PAL.mist} />
+      <rect x="55" y="66" width="20" height="34" rx="1.6" fill={PAL.slate} />
+      <rect x="55" y="66" width="20" height="17" rx="1.6" fill={PAL.leaf} />
       <Move kind="from" dx={22}>
         <Hand pose="point" x={112} y={70} rotate={-90} scale={0.86} skin={SKIN.henk} sleeve={NAVY} />
       </Move>
@@ -247,7 +248,7 @@ export default {
           <g transform="translate(100 0) scale(-1 1)">
             <path d="M50 40L20 30V114L50 106Z" fill={PAL.green} stroke={PAL.green} strokeWidth="2" strokeLinejoin="round" />
             <path d="M26 32L20 30V114L26 112.400Z" fill={PAL.greenShade} />
-            <rect x="28" y="68" width="14" height="6" rx="3" fill={PAL.yellow} />
+            <rect x="28" y="68" width="14" height="6" rx="1.2" fill={PAL.yellow} />
           </g>
         </Move>
       </g>
@@ -266,7 +267,7 @@ export default {
       <Move kind="grow" grow={-0.8} once>
         <path d="M50 40L88 36V110L50 106Z" fill={PAL.green} stroke={PAL.green} strokeWidth="2" strokeLinejoin="round" />
         <path d="M80 36.800L88 36V110L80 109.200Z" fill={PAL.greenShade} />
-        <rect x="68" y="66" width="12" height="6" rx="3" fill={PAL.yellow} />
+        <rect x="68" y="66" width="12" height="6" rx="1.2" fill={PAL.yellow} />
       </Move>
       <Hand pose="open" x={62} y={126} rotate={-4} scale={0.8} skin={SKIN.amina} sleeve={GREEN} />
       <CurveArrow from={[26, 26]} to={[94, 22]} bend={9} color={PAL.sky} width={8} head={13} />
@@ -279,9 +280,9 @@ export default {
     <g>
       <Ground cx={62} cy={106} rx={40} ry={4} />
       <Shade color={PAL.slateDark} opacity={1} at={[100, 94, 14, 20]}>
-        <rect x="26" y="84" width="72" height="21" rx="6" fill={PAL.slate} />
+        <rect x="26" y="84" width="72" height="21" rx="2" fill={PAL.slate} />
       </Shade>
-      <rect x="38" y="78" width="48" height="9" rx="4.500" fill={PAL.steel} />
+      <rect x="38" y="78" width="48" height="9" rx="1.6" fill={PAL.steel} />
       <Shade color={PAL.blueShade} opacity={1} at={[84, 70, 12, 20]}>
         <path d="M42 80Q42 60 62 60Q82 60 82 80Z" fill={PAL.blue} />
       </Shade>
@@ -300,8 +301,8 @@ export default {
   // knob's mark turns a quarter round to the top.
   'w.draaien': () => (
     <g>
-      <rect x="22" y="22" width="76" height="76" rx="12" fill={PAL.mist} />
-      <rect x="84" y="22" width="14" height="76" rx="7" fill={PAL.paperShade} />
+      <rect x="22" y="22" width="76" height="76" rx="3" fill={PAL.mist} />
+      <path d="M84 22H95Q98 22 98 25V95Q98 98 95 98H84Z" fill={PAL.paperShade} />
       <Shade color={PAL.slateDark} opacity={1} at={[86, 60, 14, 34]}>
         <circle cx="60" cy="58" r="27" fill={PAL.slate} />
       </Shade>
@@ -322,8 +323,8 @@ export default {
       <Move kind="fast" dx={-30} once>
         <Arrow from={[10, 56]} to={[48, 56]} color={PAL.sky} width={10} head={15} />
       </Move>
-      <rect x="56" y="22" width="12" height="76" rx="6" fill={PAL.redShade} />
-      <rect x="54" y="20" width="12" height="76" rx="6" fill={PAL.red} />
+      <rect x="56" y="22" width="12" height="76" rx="2" fill={PAL.redShade} />
+      <rect x="54" y="20" width="12" height="76" rx="2" fill={PAL.red} />
       <Hand pose="open" x={92} y={92} scale={0.98} skin={SKIN.henk} sleeve={NAVY} mirror />
     </g>
   ),
@@ -360,9 +361,9 @@ export default {
       <circle cx="74" cy="99" r="2.600" fill={PAL.mist} />
       <circle cx="100" cy="99" r="2.600" fill={PAL.mist} />
       <Shade color={PAL.blueShade} opacity={1} at={[110, 74, 12, 30]}>
-        <rect x="62" y="52" width="48" height="42" rx="5" fill={PAL.blue} />
+        <rect x="62" y="52" width="48" height="42" rx="2" fill={PAL.blue} />
       </Shade>
-      <rect x="62" y="52" width="48" height="6" rx="3" fill={PAL.blueLight} />
+      <rect x="62" y="52" width="48" height="6" rx="1.4" fill={PAL.blueLight} />
       </Move>
       <Arrow from={[84, 26]} to={[16, 26]} color={PAL.sky} />
     </g>

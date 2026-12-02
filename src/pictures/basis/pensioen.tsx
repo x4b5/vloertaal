@@ -16,7 +16,7 @@ export default {
   // next to a big glass jar that has filled up with gold coins over the years.
   'w.pensioen': () => (
     <g strokeLinejoin="round">
-      <Bust who="henk" x={84} y={124} scale={0.66} expr="joy" bold />
+      <Bust who="henk" x={79.6} y={124} scale={0.66} expr="joy" bold />
       <Ground cx={38} cy={105} rx={30} ry={4} />
       {/* The jar: glass, coins inside, the lid */}
       <path d="M14 46Q14 40 20 40H56Q62 40 62 46V98Q62 105 55 105H21Q14 105 14 98Z" fill={PAL.ice} opacity=".55" />

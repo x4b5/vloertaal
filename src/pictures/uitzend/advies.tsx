@@ -7,7 +7,7 @@ export default {
   // yellow light bulb (a good idea, what you can do).
   'w.advies': () => (
     <g strokeLinejoin="round">
-      <Bust who="amina" x={40} y={122} scale={0.68} expr="pleased" talk bold />
+      <Bust who="amina" x={41.6} y={122} scale={0.68} expr="pleased" talk bold />
       <Bubble x={56} y={8} w={54} h={50} tail="left">
         {/* The light bulb */}
         <circle cx="83" cy="27" r="13" fill={PAL.yellow} />

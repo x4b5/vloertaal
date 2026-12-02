@@ -8,7 +8,7 @@ export default {
   // On the intro card the shaver goes up and down his cheek (three rounds).
   'w.scheren': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="henk" x={48} y={150} scale={1.05} expr="pleased" bold />
+      <Bust who="henk" x={56} y={150} scale={1.02} expr="pleased" bold />
       {/* Stubble on the cheek not yet shaved */}
       {[[30, 82], [34, 87], [29, 90], [36, 93], [32, 97], [40, 98], [27, 85]].map(([x, y], i) => (
         <circle key={i} cx={x} cy={y} r="1.3" fill={PAL.steel} />

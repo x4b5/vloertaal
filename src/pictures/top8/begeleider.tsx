@@ -24,14 +24,14 @@ export default {
         <circle cx="66" cy="38" r="3.4" fill={PAL.yellow} />
         <Shine d="M33 64V88" width={2.6} opacity={0.6} />
         {/* Jada, the new worker, looking at the panel */}
-        <g transform="translate(30 126) scale(0.5) translate(-60 -134)">
+        <g transform="translate(34 126) scale(0.5) translate(-60 -134)">
           {BUST_TORSO.jada(`${id}-j`)}
           <CastHead who="jada" expr="thinking" gaze={[1, -0.8]} bold />
         </g>
         {/* Henk, explaining, his hand on the side of the panel */}
-        <Bust who="henk" x={92} y={128} scale={0.56} expr="pleased" talk bold />
-        <path d="M82 104L76 76" stroke="#3d5a80" strokeWidth="8" />
-        <Hand pose="point" x={76} y={78} rotate={-34} scale={0.42} skin={SKIN.henk} mirror />
+        <Bust who="henk" x={84.4} y={128} scale={0.56} expr="pleased" talk bold />
+        <path d="M74.4 104L68.4 76" stroke="#3d5a80" strokeWidth="8" />
+        <Hand pose="point" x={68.4} y={78} rotate={-34} scale={0.42} skin={SKIN.henk} mirror />
       </g>
     );
   },

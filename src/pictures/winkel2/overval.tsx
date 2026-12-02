@@ -10,7 +10,7 @@ export default {
   'w.overval': () => (
     <g strokeLinejoin="round">
       {/* Henk, hands up */}
-      <Bust who="henk" x={84} y={120} scale={0.6} emotion="afraid" arms="raised" />
+      <Bust who="henk" x={82.3} y={120} scale={0.6} emotion="afraid" arms="raised" />
       {/* The robber: jacket, balaclava with an eye slit */}
       <Shade color={PAL.ink} opacity={0.5} at={[52, 100, 10, 30]}>
         <path d="M6 120V100Q6 84 28 82Q48 84 48 100V120Z" fill={PAL.slateDark} />

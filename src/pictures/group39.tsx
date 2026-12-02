@@ -128,29 +128,21 @@ export default {
     </g>
   ),
 
-  // "aankijken": to look at someone — two eyes that look straight at you (not to the side, as in
-  // "kijken"), under the bubble of the one who talks. On the intro card the eyes look aside first,
-  // then turn to look straight at you.
-  // Once and slowly (the eyes turn to you: it happens once).
+  // "aankijken": to look at someone — Jada looks Henk in the eye while he talks (the bubble): a
+  // dashed line goes from her eyes to his. On the intro card the line goes from her to him.
+  // Once and slowly (she looks at him: it happens once).
   'w.aankijken': () => (
     <g>
-      <Bubble x={34} y={8} w={52} h={26} tail="none">
-        <Dots cx={60} cy={21} gap={11} r={3.6} color={PAL.sky} />
+      {/* Style B (2 December 2026): Jada looks Henk in the eye, a dashed line from her eyes to his */}
+      <Bust who="jada" x={35} y={118} scale={0.52} expr="pleased" />
+      <Bust who="henk" x={85} y={118} scale={0.52} expr="pleased" flip />
+      <Move kind="grow" grow={0.15} once>
+        <path d="M45 77.5H70" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" strokeDasharray="5.5 5" />
+        <path d="M68 72.6L75.4 77.5L68 82.4Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" strokeLinejoin="round" />
+      </Move>
+      <Bubble x={34} y={14} w={52} h={24} tail="none">
+        <Dots cx={60} cy={26} gap={11} r={3.4} color={PAL.sky} />
       </Bubble>
-      {[36, 84].map((cx) => (
-        <g key={cx}>
-          <ellipse cx={cx} cy={78} rx="20" ry="25" fill={PAL.mist} />
-          <Shade color={PAL.paperShade} opacity={1} at={[cx + 22, 78, 10, 28]}>
-            <ellipse cx={cx} cy={75} rx="20" ry="25" fill={PAL.white} />
-          </Shade>
-          <Move kind="from" dx={-9} once>
-            <circle cx={cx} cy={74} r="11" fill={PAL.brown} />
-            <circle cx={cx} cy={74} r="6.4" fill={PAL.ink} />
-            <circle cx={cx - 3.6} cy={70} r="2.8" fill={PAL.white} />
-          </Move>
-        </g>
-      ))}
-      <path d="M48 44L54 52M72 44L66 52" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" />
     </g>
   ),
 

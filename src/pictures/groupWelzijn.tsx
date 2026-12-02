@@ -60,8 +60,8 @@ export default {
   // "de familie": the family — two parents and their child, close together under a red heart.
   'w.familie': () => (
     <g>
-      <Bust who="jada" x={32} y={128} scale={0.62} expr="pleased" bold />
-      <Bust who="henk" x={88} y={128} scale={0.62} expr="pleased" bold />
+      <Bust who="jada" x={36.5} y={128} scale={0.58} expr="pleased" bold />
+      <Bust who="henk" x={83.5} y={128} scale={0.58} expr="pleased" bold />
       <rect x="46" y="94" width="28" height="28" rx="9" fill={PAL.leaf} />
       <rect x="62" y="94" width="12" height="28" rx="6" fill={PAL.leafShade} />
       <ChildHead x={60} y={82} r={13} skin={SKIN.amina} hair="#2e201a" />

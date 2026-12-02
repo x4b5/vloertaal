@@ -21,7 +21,7 @@ export default {
       <CurveArrow from={[38, 60]} to={[52, 86]} bend={10} color={PAL.sky} width={6} head={11} />
       {/* Jada, filling in */}
       <Move kind="slow" dx={36} once>
-        <Bust who="jada" x={80} y={112} scale={0.72} expr="pleased" />
+        <Bust who="jada" x={76.1} y={112} scale={0.72} expr="pleased" />
       </Move>
     </g>
   ),

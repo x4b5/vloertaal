@@ -17,7 +17,7 @@ export default {
         <path d="M23 17Q30 18 30 24V30H23Z" fill={PAL.skyShade} />
         <rect x="11" y="29" width="22" height="6" rx="2" fill={PAL.slate} />
         {/* Henk, the guard */}
-        <Bust who="henk" x={88} y={122} scale={0.66} expr="neutral" bold />
+        <Bust who="henk" x={80} y={122} scale={0.65} expr="neutral" bold />
         {/* The person in the hood, from behind */}
         <Shade color={PAL.slate} opacity={0.45} at={[70, 100, 10, 30]}>
           <path d="M14 122L16 92Q18 78 34 76H54Q68 78 70 92L72 122Z" fill={PAL.steel} />

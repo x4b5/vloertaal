@@ -82,48 +82,29 @@ export default {
     </g>
   ),
 
-  // "als een trein": like a train (going very well) — a cheerful red steam engine on the
-  // rails, puffs of smoke trailing back.
+  // "als een trein": like a train (going very well) — a modern yellow train at full speed on the
+  // rails, speed lines behind it (style B, 2 December 2026: no longer a toy steam engine).
   // On the intro card: the train drives in from the left along the rail and stops (once, slowly).
   'w.alseentrein': () => (
-    <g>
-      <rect x="10" y="100" width="100" height="5" rx="2.5" fill={PAL.slate} />
+    <g strokeLinejoin="round">
+      {/* Style B (2 December 2026): a modern train at full speed, no longer a toy steam engine */}
+      <rect x="4" y="100" width="112" height="4" rx="1" fill={PAL.slate} />
+      <path d="M2 58H14M6 68H18M2 78H14" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" opacity=".8" />
       <Move kind="slow" dx={-44} once>
-      {/* Smoke */}
-      <g fill={PAL.mist}>
-        <circle cx="76" cy="22" r="8" />
-        <circle cx="61" cy="17" r="6.5" />
-        <circle cx="48" cy="15" r="5" />
-      </g>
-      {/* Chimney */}
-      <rect x="71" y="34" width="12" height="22" fill={PAL.slate} />
-      <rect x="67" y="29" width="20" height="8" rx="2.5" fill={PAL.slateDark} />
-      {/* Boiler */}
-      <Shade color={PAL.redShade} opacity={1} at={[72, 86, 40, 12]}>
-        <rect x="44" y="52" width="54" height="32" rx="12" fill={PAL.red} />
-      </Shade>
-      <rect x="58" y="52" width="5" height="32" fill={PAL.yellow} />
-      <rect x="80" y="52" width="5" height="32" fill={PAL.yellow} />
-      <path d="M52 50Q58 38 64 50Z" fill={PAL.yellow} />
-      <rect x="95" y="54" width="8" height="28" rx="3" fill={PAL.slateDark} />
-      <circle cx="104" cy="60" r="4" fill={PAL.yellowLight} />
-      {/* Cab */}
-      <Shade color={PAL.navyShade} opacity={1} at={[50, 62, 7, 30]}>
-        <rect x="16" y="40" width="34" height="46" rx="3" fill={PAL.navy} />
-      </Shade>
-      <rect x="12" y="33" width="42" height="9" rx="3" fill={PAL.slateDark} />
-      <rect x="22" y="47" width="20" height="15" rx="3" fill={PAL.ice} />
-      {/* Chassis, wheels, rod, cow-catcher */}
-      <rect x="14" y="82" width="88" height="7" rx="2" fill={PAL.slateDark} />
-      <path d="M98 84L108 100H96Z" fill={PAL.yellowShade} stroke={PAL.yellowShade} strokeWidth="2" strokeLinejoin="round" />
-      {[[33, 87, 13], [68, 91.5, 8.5], [88, 91.5, 8.5]].map(([cx, cy, r]) => (
-        <g key={cx}>
-          <circle cx={cx} cy={cy} r={r} fill={PAL.slate} />
-          <circle cx={cx} cy={cy} r={r * 0.35} fill={PAL.steel} />
-        </g>
-      ))}
-      <path d="M33 90L88 93" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
-      <Shine d="M50 58Q47 64 48 72" width={3} opacity={0.5} />
+        {/* The bogies and wheels */}
+        <rect x="24" y="86" width="26" height="6" rx="1" fill={PAL.slateDark} />
+        <rect x="70" y="86" width="26" height="6" rx="1" fill={PAL.slateDark} />
+        {[30, 44, 76, 90].map((cx) => <circle key={cx} cx={cx} cy={95} r="4.6" fill={PAL.slate} />)}
+        {/* The body: a long carriage with a sloping nose to the right */}
+        <path d="M20 48H82Q96 48 104 62L110 78Q111.4 86 104 86H20Q18 86 18 84V50Q18 48 20 48Z" fill={PAL.yellow} />
+        <path d="M18 78H110.4Q111 86 104 86H20Q18 86 18 84Z" fill={PAL.yellowShade} />
+        <path d="M18 70H108L109.4 74.6H18Z" fill={PAL.blue} />
+        {/* Windows, the door, the cab window and the head light */}
+        {[24, 40, 56].map((x) => <rect key={x} x={x} y="54" width="12" height="10" rx="1.4" fill={PAL.slateDark} />)}
+        <rect x="72" y="53" width="8" height="25" rx="1" fill={PAL.yellowShade} />
+        <path d="M86 53H90Q97 54 101 64H86Z" fill={PAL.slateDark} />
+        <circle cx="106" cy="81" r="2.2" fill={PAL.white} />
+        <Shine d="M24 51H66" width={2.4} opacity={0.6} color={PAL.yellowShine} />
       </Move>
     </g>
   ),

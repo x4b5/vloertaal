@@ -15,8 +15,8 @@ export default {
   // with the evaluation sheet between them: lines and a row of three yellow stars; Henk is talking.
   'w.eindgesprek': () => (
     <g>
-      <Bust who="henk" x={24} y={88} scale={0.6} talk expr="pleased" />
-      <Bust who="jada" x={96} y={88} scale={0.6} expr="pleased" flip />
+      <Bust who="henk" x={32} y={88} scale={0.49} talk expr="pleased" />
+      <Bust who="jada" x={88} y={88} scale={0.49} expr="pleased" flip />
       {/* Table */}
       <rect x="6" y="84" width="108" height="10" rx="3" fill={PAL.cardShade} />
       <rect x="6" y="80" width="108" height="8" rx="3" fill={PAL.card} />

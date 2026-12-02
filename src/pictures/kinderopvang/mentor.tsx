@@ -26,7 +26,7 @@ export default {
   // her side, her hand on its shoulder; she holds up the child's own folder with its photo on it.
   'w.mentor': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="amina" x={42} y={116} scale={0.76} expr="pleased" bold />
+      <Bust who="amina" x={45.9} y={116} scale={0.76} expr="pleased" bold />
       {/* The child's folder, with its photo */}
       <rect x="10" y="66" width="34" height="42" rx="3" fill={PAL.orangeShade} />
       <rect x="8" y="64" width="34" height="42" rx="3" fill={PAL.orange} />

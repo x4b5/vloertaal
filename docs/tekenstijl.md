@@ -70,7 +70,7 @@ Style B: the cast's colour families, a little calmer. Use the tokens, not hex va
 | Reflective tape | `silver` `#d0d7db` | `silverShade` `#a6b0b7` | – |
 | Work-shirt blue | `blue` `#2f78b4` | `blueShade` `#245f90` | `blueLight` `#6aa8da` |
 | Sky blue (arrows, UI things) | `sky` `#2a8fd0` | `skyShade` `#2274aa` | `ice` `#8fdcff` |
-| Navy (work jacket, trousers) | `navy` `#2a4466` | `navyShade` `#1d3350` | `navyLight` `#3d5a80` |
+| Navy (work jacket, trousers) | `navy` `#2a4466` | `navyShade` `#1d3350` | `navyLight` `#3d5a80`, `navyRim` `#4a6890` (the edge against the background) |
 | Glove grip coating, pads | `coat` `#6b7884` | `coatShade` `#55616c` | `coatLight` `#8793a0` |
 | Fleece green | `green` `#46955a` | `greenShade` `#357646` | `lime` `#cbe38c` |
 | Leaf / OK green | `leaf` `#7cb342` / `ok` `#137a55` | `leafShade` `#5e8f2c` / `okShade` `#0d5a3f` | – |
@@ -153,6 +153,39 @@ splash and the app icons.
   the fill, `paintOrder="stroke"`, 1.3 wide outside the edge). Any dark hair, scarf or hat whose edge
   meets the background gets the same: a rim one clear step lighter than itself, in its own hue. The
   other three need none (yellow hat, purple scarf, grey hair).
+- **Dark clothes get the same rim.** Henk's navy jacket (#2a4466) had too little contrast on the dark
+  card. Since 2 December 2026 the jacket's outline (the shoulders of `BUST_TORSO.henk`, and the torso
+  of his whole figure) has a rim in `PAL.navyRim` (#4a6890), one clear value step lighter, as a 2.6
+  wide stroke under the fill: 1.3 shows outside the edge. On the light card it hardly shows; on the
+  dark card his silhouette reads. The stranger's dark suit (`StrangerBust`, `Figure who="stranger"`)
+  has the same rule with `PAL.steelDark`. Any new dark navy, slate or black shape whose edge meets the
+  background gets it too.
+- **Busts side by side** (2 December 2026): since the shoulders got broader, keep every bust's
+  shoulders inside x 7–113 (only the bottom edge may run off the card), and let two busts side by side
+  overlap by at most half a shoulder (a shoulder is 37 × the scale). Two busts on one card fit at
+  scale 0.56 with their middles at x 35.8 and 84.2. A group in depth (a back row higher up, one person
+  in front: "de baas", "pesten", "de ploegleider") may overlap more.
+- **Whole figures** (`Figure` in `src/pictures/bust.tsx`, 2 December 2026): when a word needs the whole
+  person (walking, getting on a bus, carrying, pregnant), use `Figure`, never an own blob body: the
+  cast's own head on adult proportions (the head about a sixth of the height), the clothes of their
+  bust, tapered arms and legs (`limb`), work shoes with a sole, `step` for the stride and `near`/`far`
+  for the arms; `children` sit between the body and the near arm (a box in the hands). A stranger
+  (the middleman, the bailiff) is `Figure who="stranger"` or `StrangerBust`: a man in a dark suit with
+  an adult head but no face, never a new face. Two hands shaking are the kit's `Handshake`.
+
+### The mouth pictures and the smallest icon (style B, 2 December 2026)
+
+- **The mouth pictures** of "Hoe zeg je het?" (`src/components/Mouth.tsx`, the mouth from the front,
+  and `src/components/MouthSide.tsx`, the cut through from the side) are in style B: Bram's skin
+  (`SKIN.bram`) with one shade on the right along the cheek and the jaw, his squarer jaw and narrower
+  chin, lips a step calmer than before but still clearly apart from the skin, no outlines. The
+  shape per sound (`src/content/klankMond.ts`: how open, how round, where the tongue is) did not
+  change: the shapes are what the card teaches, only the drawing around them did.
+- **The smallest icon** (`SmallBram` in `src/components/Logo.tsx`, the favicon at 16 and 32 px and
+  the app icon where it is drawn small) is Bram in style B as in the lessons, simplified to big
+  shapes only: the hard hat with the V, a longer face with a jaw and a narrower chin, small eyes
+  under a lid line, a calm closed smile, the hi-vis vest with silver braces over the blue shirt. No
+  details below about 2 px at 16 px; check both sizes after a change (`scripts/icons/make-icons.cjs`).
 
 ## Actions and abstract words
 

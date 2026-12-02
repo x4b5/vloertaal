@@ -15,7 +15,7 @@ export default {
       <path d={heart(60, 22, 0.95)} fill={PAL.redShade} transform="translate(1.5 2)" />
       <path d={heart(60, 22, 0.95)} fill={PAL.red} />
       {/* Henk, the client, in his cardigan */}
-      <g transform="translate(80 124) scale(0.62) translate(-60 -134)">
+      <g transform="translate(84.2 124) scale(0.56) translate(-60 -134)">
         <path d="M18 134C18 104 35 92 60 92C85 92 102 104 102 134Z" fill={PAL.purple} />
         <path d="M50 92L60 116L70 92Z" fill={PAL.paper} />
         <path d="M50 92L60 116L70 92" fill="none" stroke={PAL.purpleShade} strokeWidth="3" />
@@ -23,7 +23,7 @@ export default {
         <CastHead who="henk" expr="pleased" />
       </g>
       {/* Amina, his daughter */}
-      <Bust who="amina" x={38} y={124} scale={0.62} expr="pleased" />
+      <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" />
       {/* Her arm round his shoulders, her hand on his far shoulder */}
       <path d="M46 106Q70 94 96 100" fill="none" stroke="#357646" strokeWidth="8" />
       <circle cx="97" cy="100" r="5.4" fill={SKIN.amina[0]} />

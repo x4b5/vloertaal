@@ -677,7 +677,7 @@ export default {
   'w.planner': () => (
     <g>
       <Ground cx={60} cy={106} rx={50} ry={4} />
-      <Bust who="henk" x={36} y={106} scale={0.62} expr="thinking" />
+      <Bust who="henk" x={38.8} y={106} scale={0.62} expr="thinking" />
       {/* The screen */}
       <rect x="78" y="74" width="10" height="26" rx="2" fill={PAL.steel} />
       <rect x="68" y="98" width="30" height="6" rx="3" fill={PAL.steel} />

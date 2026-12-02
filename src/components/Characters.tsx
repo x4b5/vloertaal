@@ -115,10 +115,19 @@ const ln = (d: string, stroke: string, w: number, opacity?: number) => (
  * adult proportions, a small head on broad shoulders (the shoulders: BUST in src/pictures/kit.tsx),
  * the colours of the word pictures' palette, and the detail that tells who it is.
  */
+/**
+ * The rig's body is the bust's clothes (BUST_TORSO) drawn a quarter narrower, and its shoulder joints
+ * sit on the shoulder caps of that narrower body: before 2 December 2026 the joints stayed where the
+ * old, narrower body had them, so the arms came out of the middle of the vest (the owner: "het hesje
+ * zit vreemd").
+ */
+const RIG_WIDTH = 0.76;
+const RIG_SHOULDERS: [[number, number], [number, number]] = [[60 - 41 * RIG_WIDTH, 108.5], [60 + 41 * RIG_WIDTH, 108.5]];
+
 const LOOKS: Record<CharacterId, Look> = {
   bram: {
-    shoulders: [[32, 106], [88, 106]],
-    arm: [18, 16],
+    shoulders: RIG_SHOULDERS,
+    arm: [16.5, 14.5],
     skin: '#f0c19c',
     shade: '#d8a079',
     brow: '#6b3f22',
@@ -152,8 +161,8 @@ const LOOKS: Record<CharacterId, Look> = {
     ),
   },
   amina: {
-    shoulders: [[32, 106], [88, 106]],
-    arm: [18, 16],
+    shoulders: RIG_SHOULDERS,
+    arm: [16.5, 14.5],
     skin: '#b47b55',
     shade: '#976244',
     brow: '#2b1d14',
@@ -189,8 +198,8 @@ const LOOKS: Record<CharacterId, Look> = {
     ),
   },
   henk: {
-    shoulders: [[32, 106], [88, 106]],
-    arm: [18, 16],
+    shoulders: RIG_SHOULDERS,
+    arm: [16.5, 14.5],
     skin: '#ebb590',
     shade: '#cf9470',
     brow: '#8b939a',
@@ -227,8 +236,8 @@ const LOOKS: Record<CharacterId, Look> = {
     ),
   },
   jada: {
-    shoulders: [[32, 106], [88, 106]],
-    arm: [17, 16],
+    shoulders: RIG_SHOULDERS,
+    arm: [16, 14.5],
     bareForearm: true,
     skin: '#8a5739',
     shade: '#6b4129',
@@ -312,7 +321,7 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     idle: {
       lean: 2.5, tilt: 6, turn: 1.6,
       l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 50, e: -62, w: -44, hand: 'point', beat: true },
+      r: { a: 58, e: -100, w: -78, hand: 'point', beat: true },
     },
     // Right: a calm thumb up, hip hand stays.
     happy: {
@@ -324,7 +333,7 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     sad: {
       lean: 2, tilt: 2, turn: 0.6,
       l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 50, e: -62, w: -44, hand: 'point' },
+      r: { a: 58, e: -100, w: -78, hand: 'point' },
     },
     pleased: {
       lean: 2, tilt: 5, turn: 1.4,
@@ -706,7 +715,9 @@ export function Character({ who, mood = 'idle', talking: talkingProp, size = 120
             {crop !== 'head' && (
               <>
                 {arms.filter((_, i) => (i === 0 ? pose.l : pose.r).back)}
-                {BUST_TORSO[who](torsoClip)}
+                {/* The bust's broad clothes, a quarter narrower: the rig's arms hang from its shoulders
+                    (RIG_SHOULDERS) and still fit the 120-wide box when they point or wave. */}
+                <g transform={`translate(60 0) scale(${RIG_WIDTH} 1) translate(-60 0)`}>{BUST_TORSO[who](torsoClip)}</g>
               </>
             )}
             <g className="ch-j" style={rot(pose.tilt, 60, 94)}>

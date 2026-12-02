@@ -28,7 +28,7 @@ export default {
   'w.observeren': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={90} cy={106} rx={22} ry={3} />
-      <Bust who="henk" x={38} y={116} scale={0.74} expr="thinking" bold />
+      <Bust who="henk" x={44.9} y={116} scale={0.74} expr="thinking" bold />
       {/* The clipboard */}
       <rect x="14" y="70" width="38" height="44" rx="4" fill={PAL.cardDark} transform="rotate(-8 33 92)" />
       <rect x="12" y="68" width="38" height="44" rx="4" fill={PAL.card} transform="rotate(-8 31 90)" />
