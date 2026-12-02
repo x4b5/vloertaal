@@ -1,26 +1,11 @@
 import type { JSX } from 'react';
-import { Box, Bubble, Clock, Ground, Halo, Hand, Motion, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Box, Bubble, Clock, Ground, Halo, Hand, HardHat, Motion, PAL, QuestionMark, SKIN, Sparkle } from './kit';
 import { Bust } from './bust';
 
 /**
  * Pictures for the coloured unit banners on the learning path. Each sits on its unit colour,
  * so it starts with a light halo and keeps its own main colour away from the banner's.
  */
-
-/** Bram's yellow hard hat, big, three-quarter view. */
-function HardHat({ x = 60, y = 74, s = 1 }: { x?: number; y?: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -74)`}>
-      <Shade color={PAL.yellowShade} opacity={0.75} at={[96, 50, 18, 40]}>
-        <path d="M22 70C22 38 38 20 60 20C82 20 98 38 98 70Z" fill={PAL.yellow} />
-      </Shade>
-      <rect x="53" y="20" width="14" height="48" rx="7" fill={PAL.yellowLight} />
-      <Shine d="M32 58Q34 40 48 30" color={PAL.yellowShine} width={5} opacity={1} />
-      <rect x="12" y="64" width="96" height="13" rx="6.5" fill={PAL.yellowShade} />
-      <rect x="12" y="64" width="96" height="4.5" rx="2.25" fill={PAL.yellowLight} opacity=".7" />
-    </g>
-  );
-}
 
 const unitPictures: Record<string, () => JSX.Element> = {
   // First day: Bram waves hello.
@@ -47,7 +32,7 @@ const unitPictures: Record<string, () => JSX.Element> = {
     <g>
       <Halo />
       <Ground cy={94} rx={44} ry={5} />
-      <HardHat x={60} y={70} s={0.95} />
+      <HardHat x={60} y={72} s={0.95} />
       <Sparkle x={98} y={24} r={9} color={PAL.white} />
       <Sparkle x={20} y={36} r={6} color={PAL.white} />
     </g>

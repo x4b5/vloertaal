@@ -1,6 +1,7 @@
 import { useId, type JSX } from 'react';
 import { CastHead } from '../components/Characters';
 import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
 
 /** Word pictures, group 7 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -32,47 +33,6 @@ function Gear({ cx, cy, r, n = 8, color = PAL.yellow, shade = PAL.yellowShade, h
   );
 }
 
-/** A yellow hard hat seen from the front, about 96 wide at s = 1, brim centred on (x, y). */
-function HardHat({ x = 60, y = 70, s = 1 }: { x?: number; y?: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -70)`}>
-      <Shade color={PAL.yellowShade} opacity={0.75} at={[96, 46, 18, 40]}>
-        <path d="M22 66C22 34 38 16 60 16C82 16 98 34 98 66Z" fill={PAL.yellow} />
-      </Shade>
-      <rect x="53" y="16" width="14" height="48" rx="7" fill={PAL.yellowLight} />
-      <Shine d="M32 54Q34 36 48 26" color={PAL.yellowShine} width={5} opacity={1} />
-      <rect x="12" y="60" width="96" height="13" rx="6.5" fill={PAL.yellowShade} />
-      <rect x="12" y="60" width="96" height="4.5" rx="2.25" fill={PAL.yellowLight} opacity=".7" />
-    </g>
-  );
-}
-
-/** A work glove, wrist at (x, y), fingers up: orange knit with dark rubber-dipped fingertips. */
-function Glove({ x, y, rotate = 0, scale = 1, mirror = false }: { x: number; y: number; rotate?: number; scale?: number; mirror?: boolean }) {
-  const fingers: [number, number][] = [[-10.5, -50], [-3.5, -55], [3.5, -53], [10.5, -45]];
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${mirror ? -scale : scale} ${scale})`}>
-      <Shade color={PAL.orangeShade} opacity={1} at={[22, -24, 10, 40]}>
-        <g>
-          {fingers.map(([fx, top]) => (
-            <g key={fx}>
-              <rect x={fx - 4.4} y={top} width="8.8" height={-20 - top} rx="4.4" fill={PAL.slate} />
-              <rect x={fx - 4.4} y={top + 10} width="8.8" height={-20 - top - 10} rx="1.5" fill={PAL.orange} />
-            </g>
-          ))}
-          <rect x="-15" y="-30" width="30" height="32" rx="10" fill={PAL.orange} />
-          <g transform="rotate(-38 -13 -8)">
-            <rect x="-17.5" y="-28" width="9.5" height="24" rx="4.75" fill={PAL.slate} />
-            <rect x="-17.5" y="-19" width="9.5" height="15" rx="1.5" fill={PAL.orange} />
-          </g>
-        </g>
-      </Shade>
-      <rect x="-16" y="-2" width="32" height="17" rx="5" fill={PAL.navy} />
-      <path d="M-9 1V12M-3 1V12M3 1V12M9 1V12" stroke={PAL.navyShade} strokeWidth="2" strokeLinecap="round" />
-    </g>
-  );
-}
-
 /** A crane hook under a yellow hook block; the block's top centre is at (x, y), scale s. */
 function Hook({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   return (
@@ -83,26 +43,6 @@ function Hook({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
       <circle cx="0" cy="8" r="4" fill={PAL.yellowShade} />
       <path d="M0 18V30A10 10 0 1 1 -20 30V26" fill="none" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
       <path d="M-20 26L-23 23" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** A yellow forklift (side view, forks on the left) in the 120 box; place it with a transform. */
-function ForkliftShape() {
-  return (
-    <g>
-      <path d="M53 64L57 24M94 56V24" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      <rect x="50" y="18" width="50" height="8" rx="3.5" fill={PAL.slate} />
-      <path d="M74 64V48Q74 44 78 44H84Q88 44 88 48V58" fill={PAL.blue} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[112, 80, 16, 40]}>
-        <path d="M42 70Q42 64 48 64H84V56Q84 52 90 52H100Q106 52 106 58V90Q106 96 100 96H48Q42 96 42 90Z" fill={PAL.yellow} />
-      </Shade>
-      <rect x="31" y="14" width="11" height="86" rx="3" fill={PAL.slate} />
-      <rect x="10" y="92" width="30" height="8" rx="3" fill={PAL.slate} />
-      <circle cx="58" cy="94" r="12" fill={PAL.slateDark} />
-      <circle cx="58" cy="94" r="5.5" fill={PAL.mist} />
-      <circle cx="94" cy="96" r="10" fill={PAL.slateDark} />
-      <circle cx="94" cy="96" r="4.5" fill={PAL.mist} />
     </g>
   );
 }
@@ -584,7 +524,7 @@ export default {
   'w.beschermingsmiddelen': () => (
     <g>
       {/* Hard hat */}
-      <HardHat x={36} y={44} s={0.48} />
+      <HardHat x={36} y={40} s={0.5} />
       {/* Ear muffs */}
       <g transform="translate(86 34)">
         <path d="M-17 6A17 18 0 0 1 17 6" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
@@ -601,7 +541,7 @@ export default {
         <path d="M-13 3L-8 -3M5 3L10 -3" stroke={PAL.white} strokeWidth="2" strokeLinecap="round" />
       </g>
       {/* Glove */}
-      <Glove x={86} y={102} rotate={12} scale={0.62} />
+      <Glove x={86} y={104} rotate={12} s={0.6} />
     </g>
   ),
 
@@ -612,7 +552,7 @@ export default {
       <rect x="18" y="10" width="84" height="96" rx="6" fill={PAL.white} />
       <rect x="18" y="10" width="84" height="96" rx="6" fill="none" stroke={PAL.mist} strokeWidth="2" />
       <g transform="translate(30 16) scale(0.5)">
-        <ForkliftShape />
+        <Forklift load={false} />
       </g>
       <path d="M28 74H92M28 84H70M28 94H60" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
       {/* Seal with ribbons */}

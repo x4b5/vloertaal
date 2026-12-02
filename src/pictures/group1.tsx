@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
 import { Box, Bubble, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { HardHat } from './gear';
 import { Bust } from './bust';
 
 /** Word pictures, group 1 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -33,21 +34,6 @@ function Moon({ x, y, r = 20 }: { x: number; y: number; r?: number }) {
         <path d={d} fill={PAL.yellow} />
       </Shade>
       <Shine d={`M${x - r * 0.72} ${y + r * 0.1}A${r * 0.74} ${r * 0.74} 0 0 1 ${x - r * 0.3} ${y - r * 0.6}`} color={PAL.yellowShine} width={Math.max(3, r * 0.2)} opacity={0.9} />
-    </g>
-  );
-}
-
-/** A glossy yellow hard hat seen from the front, about 96 wide at s = 1, brim centred on (x, y). */
-function NewHat({ x = 60, y = 70, s = 1 }: { x?: number; y?: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -70)`}>
-      <Shade color={PAL.yellowShade} opacity={0.75} at={[96, 46, 18, 40]}>
-        <path d="M22 66C22 34 38 16 60 16C82 16 98 34 98 66Z" fill={PAL.yellow} />
-      </Shade>
-      <rect x="53" y="16" width="14" height="48" rx="7" fill={PAL.yellowLight} />
-      <Shine d="M32 54Q34 36 48 26" color={PAL.white} width={6} opacity={0.9} />
-      <rect x="12" y="60" width="96" height="13" rx="6.5" fill={PAL.yellowShade} />
-      <rect x="12" y="60" width="96" height="4.5" rx="2.25" fill={PAL.yellowLight} opacity=".7" />
     </g>
   );
 }
@@ -169,13 +155,9 @@ export default {
         <path d="M22 134C22 112 30 100 44 96L54 134Z M98 134C98 112 90 100 76 96L66 134Z" fill={PAL.orange} />
         <path d="M24 118H51M69 118H96" stroke={PAL.paper} strokeWidth="7" />
         <path d="M86 102C94 108 98 120 98 134H86Z" fill={PAL.orangeShade} opacity=".7" />
-        {/* White helmet with a sky-blue band */}
-        <Shade color={PAL.mist} opacity={1} at={[92, 26, 18, 34]}>
-          <path d="M30 40C30 18 42 6 60 6C78 6 90 18 90 40Z" fill={PAL.paperShade} />
-        </Shade>
-        <rect x="55" y="6" width="10" height="34" rx="5" fill={PAL.sky} />
-        <rect x="24" y="36" width="72" height="10" rx="5" fill={PAL.steel} />
       </g>
+      {/* White leader's helmet */}
+      <HardHat x={50} y={55.5} s={0.54} worn color="white" />
       {/* Radio */}
       <path d="M96 50V36" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
       <rect x="86" y="48" width="18" height="34" rx="5" fill={PAL.slate} />
@@ -225,7 +207,7 @@ export default {
     <g>
       <Ground cx={62} cy={106} rx={38} ry={4.5} />
       <Box x={26} y={70} w={56} h={34} depth={14} open tape={false} />
-      <NewHat x={56} y={56} s={0.62} />
+      <HardHat x={56} y={56} s={0.62} />
       <Sparkle x={22} y={30} r={13} />
       <Sparkle x={98} y={22} r={10} />
       <Sparkle x={104} y={56} r={7} color={PAL.yellowShade} />

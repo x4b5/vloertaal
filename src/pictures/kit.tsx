@@ -14,37 +14,54 @@ import type { CharacterId } from '../components/Characters';
 
 export type Pt = [number, number];
 
-/** The palette, taken from the characters (Characters.tsx, Faces.tsx, Celebrate.tsx). */
+/**
+ * The palette of the word pictures (docs/tekenstijl.md). Since style B "Volwassener" (2 December
+ * 2026, the owner's choice from the style study) a touch calmer than the cast's own colours: the same
+ * families, a little less saturated. The cast (src/components/Characters.tsx) and the busts below
+ * keep their own colours (CAST) until the people are redrawn.
+ */
 export const PAL = {
   ink: '#2f2a28',
   white: '#fff',
   // Greys and metal (mug, clipboard clip, scanner)
-  paper: '#f4f7f9',
-  paperShade: '#dfe6ec',
+  paper: '#eef2f4',
+  paperShade: '#d6dee3',
   mist: '#cfd8de',
   line: '#9aa5ab',
   steel: '#8a96a0',
+  steelDark: '#5d6a75',
   slate: '#3c4a56',
   slateDark: '#26313a',
+  // Tyres (a little lighter than slateDark, so a wheel reads against a dark body)
+  tyre: '#38444f',
+  // Reflective tape on hi-vis (silver, never white: it must read on the light card)
+  silver: '#d0d7db',
+  silverShade: '#a6b0b7',
+  // Grip coating of work gloves (nitrile grey), and knuckle pads
+  coat: '#6b7884',
+  coatShade: '#55616c',
+  coatLight: '#8793a0',
   // Hard-hat yellow
-  yellow: '#ffc414',
-  yellowShade: '#e0a800',
-  yellowLight: '#ffd94d',
-  yellowShine: '#fff3b0',
+  yellow: '#f0bb22',
+  yellowShade: '#cc9914',
+  yellowLight: '#f6d064',
+  yellowShine: '#fbeab0',
+  yellowDark: '#a87c0e',
   // Hi-vis orange
-  orange: '#ff7a00',
-  orangeShade: '#d96500',
-  orangeLight: '#ff9a3c',
+  orange: '#f2781c',
+  orangeShade: '#c95f12',
+  orangeLight: '#f6944a',
   // Work-shirt blue and sky blue
-  blue: '#1a86d8',
-  blueShade: '#126bb0',
-  blueLight: '#5fb8f5',
-  sky: '#1592db',
-  skyShade: '#0f73ae',
+  blue: '#2f78b4',
+  blueShade: '#245f90',
+  blueLight: '#6aa8da',
+  sky: '#2a8fd0',
+  skyShade: '#2274aa',
   ice: '#8fdcff',
   // Supervisor navy
-  navy: '#244a7d',
-  navyShade: '#1a3860',
+  navy: '#2a4466',
+  navyShade: '#1d3350',
+  navyLight: '#3d5a80',
   // Fleece green and seedling green
   green: '#3fa34d',
   greenShade: '#2f7d3a',
@@ -65,27 +82,71 @@ export const PAL = {
   clay: '#e0703f',
   clayShade: '#c0552a',
   clayLight: '#ef8a57',
-  // Cardboard, pallet wood, coffee
-  card: '#e0a86b',
-  cardShade: '#c98a4b',
-  cardDark: '#a86d3a',
-  wood: '#b47a45',
+  // Cardboard, packing tape, pallet wood, coffee
+  card: '#d9a56c',
+  cardShade: '#b98650',
+  cardDark: '#9b6b3e',
+  tape: '#eed3a6',
+  wood: '#b98a57',
+  woodShade: '#946a3f',
   brown: '#6b3f22',
   // Faces
   mouth: '#7a2433',
   blush: '#ff7b7b',
 } as const;
 
-/** Skin tones of the cast: [skin, shade]. Vary them across pictures. */
+/** Skin tones for hands and figures in the word pictures: [skin, shade]. Vary them across pictures. */
 export const SKIN: Record<CharacterId, [string, string]> = {
-  bram: ['#f7c49b', '#e2a376'],
-  amina: ['#b97a52', '#9c6141'],
-  henk: ['#f0b791', '#d9946c'],
-  jada: ['#8d5536', '#6e3f25'],
+  bram: ['#f0c19c', '#d8a079'],
+  amina: ['#b47b55', '#976244'],
+  henk: ['#ebb590', '#cf9470'],
+  jada: ['#8a5739', '#6b4129'],
+};
+
+/**
+ * The cast's own colours (src/components/Characters.tsx), for the busts' clothes and arms: the cast
+ * is not redrawn in style B yet, so a bust in a picture looks exactly as it did.
+ */
+const CAST = {
+  paper: '#f4f7f9',
+  paperShade: '#dfe6ec',
+  yellow: '#ffc414',
+  yellowShade: '#e0a800',
+  orange: '#ff7a00',
+  blue: '#1a86d8',
+  blueShade: '#126bb0',
+  blueLight: '#5fb8f5',
+  sky: '#1592db',
+  navy: '#244a7d',
+  navyShade: '#1a3860',
+  skin: {
+    bram: ['#f7c49b', '#e2a376'],
+    amina: ['#b97a52', '#9c6141'],
+    henk: ['#f0b791', '#d9946c'],
+    jada: ['#8d5536', '#6e3f25'],
+  } as Record<CharacterId, [string, string]>,
 };
 
 const pts = (p: Pt[]) => p.map(([x, y]) => `${r1(x)} ${r1(y)}`).join(' ');
 export const r1 = (n: number) => Math.round(n * 10) / 10;
+
+/**
+ * A tapered limb (an arm, a leg) from p to q as a path: width w1 at p, w2 at q, round ends. Style B
+ * draws a figure's parts with it instead of round-capped strokes, so an upper arm can be thicker than
+ * a forearm and a thigh than a shin.
+ */
+export function limb([x1, y1]: Pt, [x2, y2]: Pt, w1: number, w2: number): string {
+  const dx = x2 - x1;
+  const dy = y2 - y1;
+  const len = Math.hypot(dx, dy);
+  const nx = -dy / len;
+  const ny = dx / len;
+  const a: Pt = [x1 + (nx * w1) / 2, y1 + (ny * w1) / 2];
+  const b: Pt = [x2 + (nx * w2) / 2, y2 + (ny * w2) / 2];
+  const c: Pt = [x2 - (nx * w2) / 2, y2 - (ny * w2) / 2];
+  const d: Pt = [x1 - (nx * w1) / 2, y1 - (ny * w1) / 2];
+  return `M${r1(a[0])} ${r1(a[1])}L${r1(b[0])} ${r1(b[1])}A${r1(w2 / 2)} ${r1(w2 / 2)} 0 0 0 ${r1(c[0])} ${r1(c[1])}L${r1(d[0])} ${r1(d[1])}A${r1(w1 / 2)} ${r1(w1 / 2)} 0 0 0 ${r1(a[0])} ${r1(a[1])}Z`;
+}
 
 /** Four-pointed twinkle (a path; the cast's confetti star: Sparkle, and src/components/Celebrate.tsx). */
 export const twinkle = (x: number, y: number, r: number) => {
@@ -583,6 +644,72 @@ export function ExclaimMark({ x = 60, y = 60, size = 40, color = PAL.red }: { x?
 }
 
 /* ------------------------------------------------------------------------------------------
+ * Hard hat (style B, the work gear of ./gear.tsx; here because a unit banner on the first screen
+ * needs it)
+ * ---------------------------------------------------------------------------------------- */
+
+const HAT: Record<'yellow' | 'white', [string, string, string, string]> = {
+  // [shell, shade side and ribs, centre ridge, highlight]
+  yellow: [PAL.yellow, PAL.yellowShade, PAL.yellowLight, PAL.yellowShine],
+  white: [PAL.paper, PAL.mist, PAL.white, PAL.white],
+};
+
+/**
+ * A hard hat seen from the front and a little from below: a shell with a raised centre ridge, two
+ * side ribs and vents, a brim with a rain gutter, and under it the harness with its ratchet knob
+ * (what makes it a helmet and not a cap). About 94 wide at s = 1; (x, y) is the middle of the brim.
+ * `strap` adds the chin strap with its buckle; `worn` leaves out harness and strap (a head is in it).
+ */
+export function HardHat({ x = 60, y = 78, s = 1, rotate = 0, strap = false, worn = false, color = 'yellow' }: {
+  x?: number; y?: number; s?: number; rotate?: number; strap?: boolean; worn?: boolean; color?: 'yellow' | 'white';
+}) {
+  const [base, shade, light, shine] = HAT[color];
+  const fine = s >= 0.4;
+  return (
+    <g transform={`translate(${r1(x)} ${r1(y)})${rotate ? ` rotate(${rotate})` : ''} scale(${s}) translate(-60 -78)`}>
+      {strap && !worn && (
+        <>
+          <path d="M34 80Q37 99 60 99Q83 99 86 80" fill="none" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
+          <rect x="69" y="95" width="7" height="6" rx="1.2" fill={PAL.steel} />
+        </>
+      )}
+      {!worn && (
+        <>
+          {/* The harness (sweatband) under the brim, and the ratchet knob at the back */}
+          <path d="M29 79Q60 86 91 79L89.5 86Q60 92 30.5 86Z" fill={PAL.coatShade} />
+          {fine && <circle cx="91" cy="86" r="5.6" fill={PAL.coat} />}
+          {fine && <circle cx="91" cy="86" r="2.2" fill={PAL.mist} />}
+        </>
+      )}
+      {/* Shell, shade side, raised centre ridge */}
+      <path d="M22 74C22 50 31 32 60 30C89 32 98 50 98 74Z" fill={base} />
+      <path d="M76 33.4C91 39 98 52 98 74H82C83 58 81 44 76 33.4Z" fill={shade} />
+      <path d="M55.5 30.3Q60 29.6 64.5 30.3V74H55.5Z" fill={light} />
+      {fine && (
+        <g fill="none" stroke={shade} strokeLinecap="round">
+          <path d="M55.5 31V74M64.5 31V74" strokeWidth="1.3" />
+          <path d="M46.5 33.5Q40.5 50 40.5 74M73.5 33.5Q79.5 50 79.5 74" strokeWidth="1.4" />
+        </g>
+      )}
+      {fine && (
+        <g fill={shade}>
+          {/* Vents, and the slot for ear defenders */}
+          <rect x="46.5" y="41" width="4" height="10" rx="1.4" transform="rotate(14 48.5 49)" />
+          <rect x="69.5" y="41" width="4" height="10" rx="1.4" transform="rotate(-14 71.5 49)" />
+          <rect x="25.5" y="66" width="7" height="4.2" rx="1" />
+        </g>
+      )}
+      <Shine d="M30 62Q31 47 42 39" color={shine} width={3.4} opacity={0.95} />
+      {/* The brim, its shaded right end and its underside */}
+      <path d="M14 73.5Q60 69.5 106 73.5Q108 74.5 107 76.5L102 79Q60 85.5 18 79L13 76.5Q12 74.5 14 73.5Z" fill={base} />
+      <path d="M82 72.3Q95 72.8 106 73.5Q108 74.5 107 76.5L102 79Q92 81.2 82 82Z" fill={shade} />
+      <path d="M18 79Q60 85.5 102 79L100 81.5Q60 88 20 81.5Z" fill={shade} />
+      {fine && <path d="M16 75Q60 71.2 104 75" fill="none" stroke={light} strokeWidth="1.3" strokeLinecap="round" />}
+    </g>
+  );
+}
+
+/* ------------------------------------------------------------------------------------------
  * People
  * ---------------------------------------------------------------------------------------- */
 
@@ -603,9 +730,9 @@ const bustClip = (id: string, art: ReactNode) => (
 export const BUST_TORSO: Record<CharacterId, (id: string) => ReactNode> = {
   bram: (id) => bustClip(id, (
     <>
-      <path d={BUST} fill={PAL.orange} />
-      <path d="M50 91H70L60 107Z" fill={PAL.blue} />
-      <path d="M51 92L60 99L56 103ZM69 92L60 99L64 103Z" fill={PAL.blueLight} />
+      <path d={BUST} fill={CAST.orange} />
+      <path d="M50 91H70L60 107Z" fill={CAST.blue} />
+      <path d="M51 92L60 99L56 103ZM69 92L60 99L64 103Z" fill={CAST.blueLight} />
       <path d="M42.5 96V134M77.5 96V134" stroke="#eef5f7" strokeWidth="5" />
       {BUST_SHADE}
     </>
@@ -621,20 +748,20 @@ export const BUST_TORSO: Record<CharacterId, (id: string) => ReactNode> = {
   )),
   henk: (id) => bustClip(id, (
     <>
-      <path d={BUST} fill={PAL.navy} />
-      <path d="M50 91H70L60 106Z" fill={PAL.paper} />
-      <path d="M50 92L58 101L54 104ZM70 92L62 101L66 104Z" fill={PAL.paperShade} />
-      <path d="M60 106V134" stroke={PAL.navyShade} strokeWidth="1.8" />
+      <path d={BUST} fill={CAST.navy} />
+      <path d="M50 91H70L60 106Z" fill={CAST.paper} />
+      <path d="M50 92L58 101L54 104ZM70 92L62 101L66 104Z" fill={CAST.paperShade} />
+      <path d="M60 106V134" stroke={CAST.navyShade} strokeWidth="1.8" />
       {BUST_SHADE}
     </>
   )),
   jada: (id) => bustClip(id, (
     <>
       <path d={BUST} fill="#ffc929" />
-      <path d="M40 115H80V134H40Z" fill={PAL.sky} />
-      <path d="M40.5 94L44 115M79.5 94L76 115" stroke={PAL.sky} strokeWidth="5.5" />
-      <rect x="42" y="112" width="4" height="4" rx=".8" fill={PAL.yellow} />
-      <rect x="74" y="112" width="4" height="4" rx=".8" fill={PAL.yellow} />
+      <path d="M40 115H80V134H40Z" fill={CAST.sky} />
+      <path d="M40.5 94L44 115M79.5 94L76 115" stroke={CAST.sky} strokeWidth="5.5" />
+      <rect x="42" y="112" width="4" height="4" rx=".8" fill={CAST.yellow} />
+      <rect x="74" y="112" width="4" height="4" rx=".8" fill={CAST.yellow} />
       <path d="M54 94.6L60 99L66 94.6" fill="none" stroke="#e0a800" strokeWidth="2" strokeLinejoin="round" />
       {BUST_SHADE}
     </>
@@ -643,10 +770,10 @@ export const BUST_TORSO: Record<CharacterId, (id: string) => ReactNode> = {
 
 /** Sleeve colour and its darker cuff per cast member (Bram's blue shirt under the vest). */
 const BUST_SLEEVE: Record<CharacterId, [string, string]> = {
-  bram: [PAL.blue, PAL.blueShade],
+  bram: [CAST.blue, CAST.blueShade],
   amina: ['#2f8f3e', '#23722f'],
-  henk: ['#2d5a92', PAL.navyShade],
-  jada: ['#ffc929', PAL.yellowShade],
+  henk: ['#2d5a92', CAST.navyShade],
+  jada: ['#ffc929', CAST.yellowShade],
 };
 
 /**
@@ -662,7 +789,7 @@ const BUST_SLEEVE: Record<CharacterId, [string, string]> = {
 export type BustArms = 'crossed' | 'shrug' | 'forehead' | 'clutch' | 'raised';
 
 export function BustArmsArt({ who, arms }: { who: CharacterId; arms: BustArms }) {
-  const [s, sh] = SKIN[who];
+  const [s, sh] = CAST.skin[who];
   const [cloth, cuff] = BUST_SLEEVE[who];
   const bare = who === 'jada';
   /** A forearm from a to b, thickness t: sleeve (or bare skin) with a darker cuff at b. */
@@ -746,8 +873,8 @@ export function BustArmsArt({ who, arms }: { who: CharacterId; arms: BustArms })
         <g>
           {fore([22, 136], [27, 104], 12)}
           {fore([98, 136], [93, 104], 12)}
-          <Hand pose="open" x={27} y={106} rotate={-6} scale={0.62} skin={SKIN[who]} />
-          <Hand pose="open" x={93} y={106} rotate={6} scale={0.62} skin={SKIN[who]} mirror />
+          <Hand pose="open" x={27} y={106} rotate={-6} scale={0.62} skin={CAST.skin[who]} />
+          <Hand pose="open" x={93} y={106} rotate={6} scale={0.62} skin={CAST.skin[who]} mirror />
         </g>
       );
   }

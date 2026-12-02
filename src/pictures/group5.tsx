@@ -1,23 +1,9 @@
 import type { JSX } from 'react';
 import { Box, Clock, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { HardHat } from './gear';
 import { Bust } from './bust';
 
 /** Word pictures, group 5 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-/** A yellow hard hat seen from the front, about 96 wide at s = 1, brim centred on (x, y). */
-function HardHat({ x = 60, y = 70, s = 1 }: { x?: number; y?: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -70)`}>
-      <Shade color={PAL.yellowShade} opacity={0.75} at={[96, 46, 18, 40]}>
-        <path d="M22 66C22 34 38 16 60 16C82 16 98 34 98 66Z" fill={PAL.yellow} />
-      </Shade>
-      <rect x="53" y="16" width="14" height="48" rx="7" fill={PAL.yellowLight} />
-      <Shine d="M32 54Q34 36 48 26" color={PAL.yellowShine} width={5} opacity={1} />
-      <rect x="12" y="60" width="96" height="13" rx="6.5" fill={PAL.yellowShade} />
-      <rect x="12" y="60" width="96" height="4.5" rx="2.25" fill={PAL.yellowLight} opacity=".7" />
-    </g>
-  );
-}
 
 /** A wooden pallet seen from the front, top-left corner of the deck at (x, y). */
 function Pallet({ x, y, w }: { x: number; y: number; w: number }) {
@@ -114,7 +100,7 @@ export default {
   'w.pauze': () => (
     <g>
       <Ground cx={58} cy={104} rx={44} ry={5} />
-      <HardHat x={30} y={94} s={0.3} />
+      <HardHat x={30} y={90.7} s={0.3} />
       {/* Steam: drawn before the mug, so the mug hides it as it rises out of the coffee */}
       <Move kind="rise" dy={14}>
         <path d="M58 40Q52 32 58 24Q64 16 58 8M74 40Q68 32 74 24Q80 16 74 10" fill="none" stroke={PAL.mist} strokeWidth="4.5" strokeLinecap="round" />

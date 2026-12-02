@@ -2,6 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import { CastHead } from '../components/Characters';
 import type { CharacterId } from '../components/Characters';
 import { Arrow, Bubble, Calendar, Clock, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { HardHat } from './gear';
 import { Bust } from './bust';
 
 /** Word pictures, group 10 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -141,24 +142,11 @@ function Signature({ x, y, color = PAL.navy }: { x: number; y: number; color?: s
   );
 }
 
-/** A yellow hard hat seen from the front, brim centred on (x, y); 96 wide at s = 1. */
-function HardHat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -70)`}>
-      <Shade color={PAL.yellowShade} opacity={0.75} at={[96, 46, 18, 40]}>
-        <path d="M22 66C22 34 38 16 60 16C82 16 98 34 98 66Z" fill={PAL.yellow} />
-      </Shade>
-      <rect x="53" y="16" width="14" height="48" rx="7" fill={PAL.yellowLight} />
-      <rect x="12" y="60" width="96" height="13" rx="6.5" fill={PAL.yellowShade} />
-    </g>
-  );
-}
-
 /** A small job card: paper with a job icon on top and two lines. */
 function JobCard({ x, y, icon, rot = 0 }: { x: number; y: number; icon: 'hat' | 'box' | 'leaf'; rot?: number }) {
   return (
     <Paper x={x} y={y} w={28} h={32} rot={rot}>
-      {icon === 'hat' && <HardHat x={x + 14} y={y + 17} s={0.2} />}
+      {icon === 'hat' && <HardHat x={x + 14} y={y + 16} s={0.22} />}
       {icon === 'box' && (
         <g>
           <rect x={x + 6} y={y + 6} width="16" height="12" rx="1.5" fill={PAL.card} />

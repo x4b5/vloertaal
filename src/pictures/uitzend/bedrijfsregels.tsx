@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
 import { Cross, PAL, Shade, Tick } from '../kit';
+import { HardHat } from '../gear';
 
 /** One rule on the board: an icon in a round frame at (x, y), two text lines, and a tick or a cross. */
 const row = (y: number, icon: ReactNode, ok: boolean) => (
@@ -28,8 +29,7 @@ export default {
       <rect x="72" y="15" width="4" height="8" rx="1" fill={PAL.white} />
       {row(50, (
         <g>
-          <path d="M22 54Q22 42 30 42Q38 42 38 54Z" fill={PAL.yellow} />
-          <rect x="20" y="52" width="20" height="4" rx="2" fill={PAL.yellowShade} />
+          <HardHat x={30} y={53.6} s={0.22} />
         </g>
       ), true)}
       {row(72, (

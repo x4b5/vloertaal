@@ -2,6 +2,7 @@ import type { JSX } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, Cross, type Pt } from './kit';
+import { HardHat } from './gear';
 
 /**
  * Word pictures, group 36 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -325,8 +326,7 @@ export default {
         </g>
       ))}
       {/* A hard hat, a tomato, a box */}
-      <path d="M11 56A11 11 0 0 1 33 56Z" fill={PAL.yellow} />
-      <rect x="8" y="55" width="28" height="4" rx="2" fill={PAL.yellowShade} />
+      <HardHat x={22} y={56.5} s={0.3} />
       <circle cx="60" cy="52" r="10" fill={PAL.red} />
       <path d="M55 43Q60 46 65 43M60 42V45" stroke={PAL.green} strokeWidth="3" strokeLinecap="round" fill="none" />
       <Box x={88} y={46} w={16} h={14} depth={5} />

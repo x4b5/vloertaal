@@ -1,8 +1,6 @@
 import type { JSX } from 'react';
 import { Ground, Move, PAL, Shade, Shine } from '../kit';
-
-/** The boot's shaded side: one step under coffee brown. */
-const BROWN_DARK = '#4f2e18';
+import { Boot } from '../gear';
 
 export default {
   // "de voetpedaal": the foot pedal — a heavy industrial foot switch on the floor, seen from the side: a big yellow hood on a dark
@@ -26,13 +24,7 @@ export default {
       {/* The boot: sole, upper (shaded on the right), collar, laces; its toe in the opening on the pedal */}
       <Move kind="from" dy={-20}>
       <g transform="translate(20 100) rotate(-12) scale(0.95)">
-        <rect x="-2" y="-7" width="58" height="7" rx="3" fill={PAL.ink} />
-        <Shade color={BROWN_DARK} opacity={1} at={[58, -14, 14, 30]}>
-          <path d="M0 -7V-44Q0 -48 5 -48H22Q26 -48 26 -44V-32Q29 -24 40 -22H46Q56 -21 56 -7Z" fill={PAL.brown} />
-        </Shade>
-        <rect x="-1" y="-52" width="28" height="8" rx="3.5" fill={BROWN_DARK} />
-        <path d="M27 -36L20 -36M29 -29L22 -30M33 -24L27 -26" stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
-        <Shine d="M4 -14V-38" color={PAL.card} width={2.6} opacity={0.6} />
+        <Boot x={-11} y={-63.4} s={0.64} dark />
       </g>
       </Move>
       {/* The hood's front rim again, over the boot: the toe goes into the opening */}

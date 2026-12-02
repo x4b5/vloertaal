@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Move, PAL, SKIN, Shade } from '../kit';
+import { HardHat } from '../gear';
 
 /** A gold coin, seen a little from the side. */
 const coin = (x: number, y: number) => (
@@ -30,9 +31,7 @@ export default {
       {/* His arm up with the hard hat (the job) */}
       <path d="M102 74L106 40" stroke={PAL.slate} strokeWidth="9" />
       <circle cx="106" cy="38" r="5" fill={SKIN.henk[0]} />
-      <path d="M90 30Q90 14 104 14Q118 14 118 30Z" fill={PAL.yellow} transform="translate(-4 0) scale(0.94)" />
-      <rect x="80" y="27" width="30" height="5" rx="2.5" fill={PAL.yellowShade} />
-      <Shine d="M92 24Q93 18 98 16" color={PAL.yellowShine} width={2.8} opacity={0.9} />
+      <HardHat x={95} y={29.8} s={0.32} />
       {/* His other hand, open for the money */}
       <path d="M70 78L60 70" stroke={PAL.slate} strokeWidth="9" />
       <path d="M48 66Q48 72 56 72H64Q66 72 66 70V66Z" fill={SKIN.henk[0]} />

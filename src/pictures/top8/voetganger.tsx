@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { CastHead } from '../../components/Characters';
 import { Ground, PAL, Shade, Shine } from '../kit';
+import { Forklift } from '../gear';
 
 export default {
   // "de voetganger": the pedestrian (a person on foot) — Bram in his orange hi-vis vest walks on a green
@@ -13,18 +14,8 @@ export default {
       <path d="M4 84H116V108H4Z" fill={PAL.green} />
       <path d="M4 84H116M4 107H116" stroke={PAL.yellow} strokeWidth="3" />
       {/* The forklift in the lane */}
-      <g transform="translate(8 26) scale(0.62)">
-        <rect x="10" y="20" width="6" height="66" rx="1.6" fill={PAL.steel} />
-        <rect x="2" y="78" width="22" height="5" rx="1.6" fill={PAL.slate} />
-        <path d="M30 60V26H56V60" fill="none" stroke={PAL.slate} strokeWidth="4" />
-        <Shade color={PAL.yellowShade} opacity={1} at={[80, 80, 10, 20]}>
-          <path d="M18 88V66Q18 60 24 60H68Q74 60 74 66V88Z" fill={PAL.yellow} />
-        </Shade>
-        <rect x="56" y="48" width="18" height="14" rx="3" fill={PAL.slateDark} />
-        <circle cx="30" cy="90" r="8" fill={PAL.slateDark} />
-        <circle cx="64" cy="90" r="8" fill={PAL.slateDark} />
-        <circle cx="30" cy="90" r="3" fill={PAL.steel} />
-        <circle cx="64" cy="90" r="3" fill={PAL.steel} />
+      <g transform="translate(3.7 37.1) scale(0.48)">
+        <Forklift load={false} detail={false} />
       </g>
       <Ground cx={78} cy={101} rx={20} ry={3} />
       {/* Bram, walking on the walkway */}

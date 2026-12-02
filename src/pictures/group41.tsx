@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, type Pt } from './kit';
+import { Boot as SafetyBoot, HardHat } from './gear';
 
 /**
  * Word pictures, group 41 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -72,13 +73,11 @@ function Tape({ x0, x1, y, h = 12 }: { x0: number; x1: number; y: number; h?: nu
   );
 }
 
-/** A work boot, ankle at (0, 0), toe to the right. */
-function Boot({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) {
+/** A safety boot on a walking leg: ankle at (x, y), toe to the right (the kit's Boot, small). */
+function LegBoot({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) {
   return (
     <g transform={`translate(${x} ${y}) rotate(${rotate})`}>
-      <path d="M-9 -12H9V2H22Q30 2 30 10V15H-9Z" fill={PAL.cardDark} stroke={PAL.cardDark} strokeWidth="3" strokeLinejoin="round" />
-      <rect x="-11" y="13" width="43" height="6" rx="2.5" fill={PAL.slateDark} />
-      <path d="M16 5Q26 5 28 11" fill="none" stroke={PAL.card} strokeWidth="2.4" strokeLinecap="round" />
+      <SafetyBoot x={-14} y={-19.6} s={0.4} />
     </g>
   );
 }
@@ -227,13 +226,7 @@ export default {
   'w.uitvoerder': () => (
     <g>
       <Bust who="henk" x={44} y={120} scale={0.7} expr="pleased" />
-      <g transform="translate(44 120) scale(0.7) translate(-60 -134)">
-        <Shade color={PAL.yellowShade} opacity={1} at={[92, 26, 18, 34]}>
-          <path d="M30 40C30 18 42 6 60 6C78 6 90 18 90 40Z" fill={PAL.yellow} />
-        </Shade>
-        <rect x="55" y="6" width="10" height="34" rx="5" fill={PAL.yellowLight} />
-        <rect x="22" y="36" width="76" height="10" rx="5" fill={PAL.yellowShade} />
-      </g>
+      <HardHat x={44} y={55.5} s={0.56} worn />
       {/* The plan: a blue sheet with the white lines of a floor plan */}
       <g transform="rotate(-6 84 82)">
         <rect x="58" y="62" width="52" height="42" rx="3" fill={PAL.blueShade} />
@@ -320,7 +313,7 @@ export default {
       <Ground cx={58} cy={107} rx={50} ry={4} />
       {/* The back leg, still on the ground */}
       {cap([30, 14], [24, 82], 15, '#2d5a92')}
-      <Boot x={22} y={86} />
+      <LegBoot x={22} y={86} />
       {/* The plank it catches on */}
       <g transform="rotate(-7 92 96)">
         <rect x="76" y="92" width="34" height="12" rx="2" fill={PAL.card} />
@@ -330,7 +323,7 @@ export default {
       <Move kind="turn" turn={30} at={[36, 14]} once>
         {cap([36, 14], [48, 48], 15, PAL.blue)}
         {cap([48, 48], [54, 76], 14, PAL.blue)}
-        <Boot x={54} y={78} rotate={14} />
+        <LegBoot x={54} y={78} rotate={14} />
       </Move>
       <Move kind="show">
         <Motion x={84} y={84} dir={-60} spread={80} n={3} len={9} gap={6} color={PAL.orange} width={3.6} />

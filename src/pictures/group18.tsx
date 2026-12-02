@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Arrow, CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Vest } from './gear';
 import { Bust } from './bust';
 
 /**
@@ -118,9 +119,7 @@ export default {
       <path d="M32 28L38 36L44 28" fill="none" stroke={PAL.greenShade} strokeWidth="3" strokeLinejoin="round" />
       <path d="M38 36V76" stroke={PAL.lime} strokeWidth="2" />
       {/* Hi-vis vest */}
-      <path d="M70 32H78L84 40L90 32H98L102 76H66Z" fill={PAL.orange} stroke={PAL.orange} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M92 32H98L102 76H94Z" fill={PAL.orangeShade} />
-      <path d="M67.5 58H100.5M68.4 66H101.3" stroke="#eef5f7" strokeWidth="4" />
+      <Vest x={84} y={30} s={0.5} />
       {/* Bench */}
       <rect x="14" y="94" width="6" height="12" rx="2" fill={PAL.cardDark} />
       <rect x="100" y="94" width="6" height="12" rx="2" fill={PAL.cardDark} />
