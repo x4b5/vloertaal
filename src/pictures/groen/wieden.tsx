@@ -41,7 +41,7 @@ export default {
           </g>
         ))}
         {/* The hand round the stem, the sleeve off to the right */}
-        <Hand pose="hold" x={66} y={66} rotate={-60} scale={0.8} skin={['#b97a52', '#9c6141']} sleeve={['#2f8f3e', '#23722f']} />
+        <Hand pose="hold" x={66} y={66} rotate={-60} scale={0.8} skin={['#b47b55', '#976244']} sleeve={['#357646', '#2a5e38']} />
       </Move>
     </g>
   ),

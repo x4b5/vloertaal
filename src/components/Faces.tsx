@@ -1,20 +1,23 @@
 /**
- * Faces for the Vloertaal cast, in the flat, sleek house style: calm and real. One system for
- * all four (the same eye size, line weights and mouth), with small personal differences:
+ * Faces for the Vloertaal cast, style B "Volwassener" (2 December 2026, the owner's choice from the
+ * style study): calm, adult faces. One system for all four (the same small eyes with an upper lid,
+ * the same nose and mouth), with small personal differences:
  *
- *  - Bram: straight, fairly thick brows; an easy, slightly lopsided closed smile.
- *  - Amina: thin arched brows and a fine lash line; a small, soft smile.
- *  - Henk: heavy grey brows (his glasses and moustache are in Characters.tsx); a short mouth.
- *  - Jada: a fine lash line, one brow a touch higher; a small one-sided smile.
+ *  - Bram: straight, fairly thick brows.
+ *  - Amina: thin arched brows and a fine lash line.
+ *  - Henk: grey brows, frown lines when he thinks (his glasses and moustache are in Characters.tsx);
+ *    the mouth sits lower, under the moustache.
+ *  - Jada: a fine lash line, her right brow a touch higher.
  *
- * Eyes are small solid ovals (no white discs, no catch-lights), noses a short shade line, and
- * every mouth stays closed. Expressions are subtle: thinking lifts one brow and looks aside;
- * pleased narrows the eyes a little with a wider closed smile; disappointed lifts the inner
- * brows and flattens the mouth; joy is pleased with the brows up. While talking the mouth only
- * opens a little (TALK_SEQUENCE in Characters.tsx).
+ * Eyes are small solid ovals under a lid crease in the skin's shade (no white discs, no
+ * catch-lights), the nose one shade line, and every calm mouth stays closed. Expressions are
+ * subtle: thinking lifts one brow and looks aside; pleased narrows the eyes, lifts the cheeks and
+ * shows the folds from nose to mouth (no blush); disappointed lifts the inner brows and turns the
+ * mouth down; joy opens the smile. While talking the mouth only opens a little (TALK_SEQUENCE in
+ * Characters.tsx).
  *
- * Coordinates are in the 120×140 character box; the face sits roughly in x 40–80, y 30–86,
- * with the eyes on y 60 at x 52.5 and 67.5 and the mouth around y 76.
+ * Coordinates are in the 120×140 character box; the face sits in x 42–78, y 31–86, with the eyes on
+ * y 60.4 at x 52.2 and 67.8 and the mouth around y 77.
  */
 import type { ReactNode } from 'react';
 
@@ -32,48 +35,53 @@ export type Expr = 'neutral' | 'thinking' | 'pleased' | 'disappointed' | 'joy';
  *  - sad: inner brows up, heavy lids looking down, a clearly down-turned mouth.
  *  - confused: one brow up, the other down, a slanted mouth.
  *  - rest: eyes calmly closed, relaxed brows, a soft smile.
- *  - proud: smiling eyes (closed upward arcs), raised brows, a wide closed smile.
+ *  - proud: smiling eyes (closed upward arcs), raised brows, an open smile.
  */
 export type Emotion = 'angry' | 'afraid' | 'pain' | 'sick' | 'worried' | 'sad' | 'confused' | 'rest' | 'proud';
 /** 0 closed, 1 small open, 2 a little more open, 3 rounded. */
 export type TalkFrame = 0 | 1 | 2 | 3;
 
-const INK = '#2a2321';
+const INK = '#2f2a28';
+const MOUTH_DARK = '#5a2a24';
 
 export interface FaceKit {
-  /** Eyes + lids (blink together) */
-  eyes: (e: Expr, skin: string) => ReactNode;
+  /** Eyes and their lids (they blink together). */
+  eyes: (e: Expr, shade: string) => ReactNode;
   brows: (e: Expr, color: string) => ReactNode;
   nose: (shade: string) => ReactNode;
+  /** The skin's lines of an expression: raised cheeks and smile folds, Henk's frown. */
+  lines: (e: Expr, shade: string) => ReactNode;
   mouth: (e: Expr) => ReactNode;
   talk: (f: TalkFrame) => ReactNode;
-  /** Cheek blush per expression (opacity). The flat style has none. */
-  blush?: (e: Expr) => number;
   /** A clear feeling (word pictures): eyes, brows and mouth together. */
-  emote: (e: Emotion, brow: string) => { eyes: ReactNode; brows: ReactNode; mouth: ReactNode; open: boolean };
+  emote: (e: Emotion, brow: string, shade: string) => { eyes: ReactNode; brows: ReactNode; mouth: ReactNode; open: boolean };
 }
 
-const line = (d: string, color: string, w: number) => (
-  <path d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />
+const line = (d: string, color: string, w: number, opacity?: number) => (
+  <path d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" opacity={opacity} />
 );
+const r = (n: number) => Math.round(n * 100) / 100;
+
+/** Eye centres (x) and height (y), eye radii: the same for all four. */
+const L = 52.2;
+const R = 67.8;
+const Y = 60.4;
+const EX = 1.46;
+const EY = 1.57;
+/** Half the mouth's width. */
+const W = 3.9;
 
 interface Spec {
-  /** Eye centres (x) and height (y). */
-  lx: number;
-  rx: number;
-  y: number;
-  /** Eye radii. */
-  er: [number, number];
   /** A fine lash line over the outer half of each eye. */
   lash?: boolean;
   brow: Record<Expr, string>;
   browW: number;
   mouthY: number;
-  /** Mouth half-width and the colour of the lip line. */
-  mw: number;
   lip: string;
-  /** Neutral smile: how much the right corner sits higher (lopsided smile). */
-  tilt: number;
+  /** How strong the folds from nose to mouth show when smiling (Henk's are deeper). */
+  folds: number;
+  /** Two short frown lines between the brows when thinking or disappointed (Henk). */
+  frown?: boolean;
 }
 
 /** Eye gaze per expression. */
@@ -85,84 +93,98 @@ const GAZE: Record<Expr, [number, number]> = {
   joy: [0, 0],
 };
 
+/** The upper lid crease over an eye (drooping a little when disappointed). */
+const lid = (cx: number, shade: string, low = false) =>
+  line(low ? `M${r(cx - 3)} 59.2Q${cx} 58.1 ${r(cx + 3)} 59.6` : `M${r(cx - 3)} 58.9Q${cx} 57.3 ${r(cx + 3)} 58.9`, shade, 1.3);
+
 function kit(s: Spec): FaceKit {
-  const eye = (cx: number, e: Expr) => {
+  const m = s.mouthY;
+  const narrow = (e: Expr) => e === 'pleased' || e === 'joy';
+  const eye = (cx: number, e: Expr, shade: string) => {
     const [gx, gy] = GAZE[e];
-    const [rx, ry] = s.er;
-    const narrow = e === 'pleased' || e === 'joy';
-    const x = cx + gx;
-    const y = s.y + gy;
     const side = cx < 60 ? -1 : 1;
     return (
       <g key={cx}>
-        <ellipse cx={x} cy={narrow ? y - 0.2 : y} rx={rx} ry={narrow ? ry * 0.72 : ry} fill={INK} />
-        {s.lash && line(`M${cx - side * 0.6} ${s.y - ry - 0.7}Q${cx + side * 2} ${s.y - ry - 1.2} ${cx + side * (rx + 1.8)} ${s.y - ry + 0.2}`, INK, 1.1)}
+        <ellipse cx={r(cx + gx)} cy={r(Y + gy + (narrow(e) ? 0.2 : 0))} rx={EX} ry={narrow(e) ? 1.13 : EY} fill={INK} />
+        {lid(cx, shade, e === 'disappointed')}
+        {s.lash && line(`M${r(cx + side * 0.4)} 57.9Q${r(cx + side * 2.4)} 57.8 ${r(cx + side * 3.6)} 58.9`, INK, 1.1)}
       </g>
     );
   };
-  const m = s.mouthY;
-  const w = s.mw;
+  const closed = line(`M56.1 ${m}Q60 ${r(m + 0.8)} 63.9 ${r(m - 0.2)}`, s.lip, 1.5);
   return {
-    eyes: (e) => (
+    eyes: (e, shade) => (
       <>
-        {eye(s.lx, e)}
-        {eye(s.rx, e)}
+        {eye(L, e, shade)}
+        {eye(R, e, shade)}
       </>
     ),
     brows: (e, c) => line(s.brow[e], c, s.browW),
-    nose: (shade) => line('M60.8 62.4L58.8 69.2Q60 70.2 61.8 69.6', shade, 1.7),
+    nose: (shade) => line('M61.1 62L62.6 69.4Q61.3 70.7 58.9 70.3', shade, 1.5),
+    lines: (e, shade) => (
+      <>
+        {narrow(e) && (
+          <>
+            {line(`M${r(L - 2.4)} 62.8Q${L} 61.8 ${r(L + 2.4)} 62.8M${r(R - 2.4)} 62.8Q${R} 61.8 ${r(R + 2.4)} 62.8`, shade, 1.2)}
+            {line(`M54.6 ${r(m - 6)}Q53.1 ${r(m - 2.6)} 54.4 ${r(m + 0.6)}M65.4 ${r(m - 6)}Q66.9 ${r(m - 2.6)} 65.6 ${r(m + 0.6)}`, shade, 1.2, s.folds)}
+          </>
+        )}
+        {s.frown && (e === 'thinking' || e === 'disappointed') && line('M57.4 50.2V47.8M62.6 50.2V47.8', shade, 1.2, 0.6)}
+      </>
+    ),
     mouth: (e) => {
       switch (e) {
         case 'thinking':
-          return line(`M${60 - w * 0.55} ${m + 0.6}L${60 + w * 0.75} ${m - 0.2}`, s.lip, 1.7);
+          return line(`M56.5 ${r(m + 0.5)}L63.5 ${r(m - 0.5)}`, s.lip, 1.5);
         case 'disappointed':
-          return line(`M${60 - w * 0.8} ${m + 1}Q60 ${m - 0.6} ${60 + w * 0.8} ${m + 1}`, s.lip, 1.7);
+          return line(`M55.9 ${r(m + 1)}Q60 ${r(m - 0.6)} 64.1 ${r(m + 1)}`, s.lip, 1.5);
         case 'pleased':
+          return line(`M55.2 ${r(m - 0.8)}Q60 ${r(m + 2.1)} 64.8 ${r(m - 1)}`, s.lip, 1.6);
         case 'joy':
-          // A wider, closed smile: a thin crescent, no teeth.
+          // An open smile: a dark crescent, no teeth.
           return (
             <path
-              d={`M${60 - w * 1.1} ${m - 0.8}Q60 ${m + 4.2} ${60 + w * 1.1} ${m - 0.8 - s.tilt * 0.5}Q60 ${m + 2} ${60 - w * 1.1} ${m - 0.8}Z`}
-              fill={s.lip}
-              stroke={s.lip}
-              strokeWidth="1.2"
+              d={`M54.8 ${r(m - 1.1)}Q60 ${r(m + 3.9)} 65.2 ${r(m - 1.3)}Q60 ${r(m + 0.9)} 54.8 ${r(m - 1.1)}Z`}
+              fill={MOUTH_DARK}
+              stroke={MOUTH_DARK}
+              strokeWidth="1.1"
               strokeLinejoin="round"
             />
           );
         default:
-          return line(`M${60 - w} ${m}Q60 ${m + 2.4} ${60 + w} ${m - s.tilt}`, s.lip, 1.7);
+          return closed;
       }
     },
     talk: (f) => {
       // Subtle: the closed mouth, or a small dark opening (no teeth, no tongue).
-      if (f === 0) return line(`M${60 - w} ${m}Q60 ${m + 2} ${60 + w} ${m - s.tilt}`, s.lip, 1.7);
-      const [rx, ry] = f === 1 ? [w * 0.8, 1.2] : f === 2 ? [w * 0.85, 2] : [w * 0.55, 1.7];
-      return <ellipse cx="60" cy={m + 0.6} rx={rx} ry={ry} fill="#4a2420" />;
+      if (f === 0) return closed;
+      const [rx, ry] = f === 1 ? [W * 0.8, 1.2] : f === 2 ? [W * 0.85, 2] : [W * 0.55, 1.7];
+      return <ellipse cx="60" cy={r(m + 0.6)} rx={r(rx)} ry={ry} fill={MOUTH_DARK} />;
     },
-    blush: () => 0,
-    emote: (e, brow) => emote(s, e, brow),
+    emote: (e, brow, shade) => emote(s, e, brow, shade),
   };
 }
 
-const MOUTH_DARK = '#4a2420';
-
-/** The feeling faces, from the same spec (eye places, brow weight, mouth place) as the calm ones. */
-function emote(s: Spec, e: Emotion, color: string) {
-  const { lx: L, rx: R, y: Y, mouthY: m, mw: w } = s;
-  const [ex, ey] = s.er;
-  const bw = r(Math.max(s.browW, 2.1) + 0.5);
+/** The feeling faces, from the same places (eyes, brow weight, mouth) as the calm ones. */
+function emote(s: Spec, e: Emotion, color: string, shade: string) {
+  const m = s.mouthY;
+  const w = W;
+  const bw = r(s.browW + 0.6);
   /** Both brows from the inner end (y offset from the eyes) to the outer end; arch < 0 bends up. */
   const brows = (inner: number, outer: number, arch = 0, inner2 = inner, outer2 = outer) =>
     line(
-      `M${r(L - 4.4)} ${r(Y + outer)}Q${r(L)} ${r(Y + (inner + outer) / 2 + arch)} ${r(L + 3.8)} ${r(Y + inner)}` +
-        `M${r(R - 3.8)} ${r(Y + inner2)}Q${r(R)} ${r(Y + (inner2 + outer2) / 2 + arch)} ${r(R + 4.4)} ${r(Y + outer2)}`,
+      `M${r(L - 4.4)} ${r(Y + outer)}Q${L} ${r(Y + (inner + outer) / 2 + arch)} ${r(L + 4)} ${r(Y + inner)}` +
+        `M${r(R - 4)} ${r(Y + inner2)}Q${R} ${r(Y + (inner2 + outer2) / 2 + arch)} ${r(R + 4.4)} ${r(Y + outer2)}`,
       color,
       bw,
     );
+  /** Open eyes under their lids. */
   const dots = (sx = 1, sy = 1, dx = 0, dy = 0) => (
     <>
-      <ellipse cx={r(L + dx)} cy={r(Y + dy)} rx={r(ex * sx)} ry={r(ey * sy)} fill={INK} />
-      <ellipse cx={r(R + dx)} cy={r(Y + dy)} rx={r(ex * sx)} ry={r(ey * sy)} fill={INK} />
+      <ellipse cx={r(L + dx)} cy={r(Y + dy)} rx={r(EX * sx)} ry={r(EY * sy)} fill={INK} />
+      <ellipse cx={r(R + dx)} cy={r(Y + dy)} rx={r(EX * sx)} ry={r(EY * sy)} fill={INK} />
+      {lid(L, shade)}
+      {lid(R, shade)}
     </>
   );
   /** Heavy lids: the lower half of each eye under a straight lid line. */
@@ -170,23 +192,23 @@ function emote(s: Spec, e: Emotion, color: string) {
     <>
       {[L, R].map((cx) => (
         <g key={cx}>
-          <path d={`M${r(cx - ex - 0.2)} ${r(Y + dy - 0.3)}A${r(ex + 0.2)} ${r(ey)} 0 0 0 ${r(cx + ex + 0.2)} ${r(Y + dy - 0.3)}Z`} fill={INK} />
-          {line(`M${r(cx - ex - 1)} ${r(Y + dy - 0.5)}L${r(cx + ex + 1)} ${r(Y + dy - 0.5)}`, INK, 1.4)}
+          <path d={`M${r(cx - EX - 0.2)} ${r(Y + dy - 0.3)}A${r(EX + 0.2)} ${EY} 0 0 0 ${r(cx + EX + 0.2)} ${r(Y + dy - 0.3)}Z`} fill={INK} />
+          {line(`M${r(cx - EX - 1)} ${r(Y + dy - 0.5)}L${r(cx + EX + 1)} ${r(Y + dy - 0.5)}`, INK, 1.3)}
         </g>
       ))}
     </>
   );
-  const arcs = (bend: number, dy = 0, wdt = 1.8) =>
-    line([L, R].map((cx) => `M${r(cx - 2.9)} ${r(Y + dy)}Q${r(cx)} ${r(Y + dy + bend)} ${r(cx + 2.9)} ${r(Y + dy)}`).join(''), INK, wdt);
-  const mouthLine = (d: string, wdt = 2) => line(d, s.lip, wdt);
+  const arcs = (bend: number, dy = 0, wdt = 1.6) =>
+    line([L, R].map((cx) => `M${r(cx - 2.6)} ${r(Y + dy)}Q${cx} ${r(Y + dy + bend)} ${r(cx + 2.6)} ${r(Y + dy)}`).join(''), INK, wdt);
+  const mouthLine = (d: string, wdt = 1.8) => line(d, s.lip, wdt);
   switch (e) {
     case 'angry':
       return {
         open: true,
         brows: (
           <>
-            {brows(-4, -8.6, 0.3)}
-            {line(`M59 ${r(Y - 6.6)}L59.4 ${r(Y - 3.6)}M61 ${r(Y - 6.6)}L60.6 ${r(Y - 3.6)}`, color, 1)}
+            {brows(-4, -8.4, 0.3)}
+            {line(`M59 ${r(Y - 6.6)}L59.4 ${r(Y - 3.8)}M61 ${r(Y - 6.6)}L60.6 ${r(Y - 3.8)}`, shade, 1.1)}
           </>
         ),
         eyes: (
@@ -197,23 +219,23 @@ function emote(s: Spec, e: Emotion, color: string) {
               return (
                 <path
                   key={cx}
-                  d={`M${r(cx - inner * (ex + 0.6))} ${r(Y - 1.2)}L${r(cx + inner * (ex + 0.6))} ${r(Y + 0.2)}Q${r(cx + inner * (ex + 0.4))} ${r(Y + 1.9)} ${r(cx)} ${r(Y + 1.9)}Q${r(cx - inner * (ex + 0.6))} ${r(Y + 1.6)} ${r(cx - inner * (ex + 0.6))} ${r(Y - 1.2)}Z`}
+                  d={`M${r(cx - inner * (EX + 0.8))} ${r(Y - 1)}L${r(cx + inner * (EX + 0.8))} ${r(Y + 0.2)}Q${r(cx + inner * (EX + 0.4))} ${r(Y + 1.6)} ${cx} ${r(Y + 1.6)}Q${r(cx - inner * (EX + 0.6))} ${r(Y + 1.4)} ${r(cx - inner * (EX + 0.8))} ${r(Y - 1)}Z`}
                   fill={INK}
                 />
               );
             })}
           </>
         ),
-        mouth: mouthLine(`M${r(60 - w * 0.95)} ${r(m + 1.5)}Q60 ${r(m - 1.3)} ${r(60 + w * 0.95)} ${r(m + 1.5)}`, 2.2),
+        mouth: mouthLine(`M${r(60 - w * 0.95)} ${r(m + 1.4)}Q60 ${r(m - 1.2)} ${r(60 + w * 0.95)} ${r(m + 1.4)}`, 2),
       };
     case 'afraid':
       return {
         open: true,
-        brows: brows(-10.4, -7.2, -0.6),
-        eyes: dots(1.1, 1.22, 0, -0.3),
+        brows: brows(-10, -7, -0.6),
+        eyes: dots(1.15, 1.25, 0, -0.3),
         mouth: (
           <path
-            d={`M${r(60 - w * 0.85)} ${r(m + 0.4)}Q60 ${r(m - 2)} ${r(60 + w * 0.85)} ${r(m + 0.4)}Q60 ${r(m + 2.8)} ${r(60 - w * 0.85)} ${r(m + 0.4)}Z`}
+            d={`M${r(60 - w * 0.8)} ${r(m + 0.4)}Q60 ${r(m - 1.8)} ${r(60 + w * 0.8)} ${r(m + 0.4)}Q60 ${r(m + 2.6)} ${r(60 - w * 0.8)} ${r(m + 0.4)}Z`}
             fill={MOUTH_DARK}
           />
         ),
@@ -221,22 +243,22 @@ function emote(s: Spec, e: Emotion, color: string) {
     case 'pain':
       return {
         open: false,
-        brows: brows(-4.6, -7.4, 0.6),
+        brows: brows(-4.6, -7.2, 0.6),
         // Eyes squeezed shut: a short pinched line each, pulled in towards the nose.
         eyes: line(
           [L, R]
             .map((cx) => {
               const i = cx < 60 ? 1 : -1;
-              return `M${r(cx - i * 3)} ${r(Y - 1.6)}L${r(cx + i * 2.6)} ${r(Y + 0.1)}L${r(cx - i * 3)} ${r(Y + 1.6)}`;
+              return `M${r(cx - i * 2.8)} ${r(Y - 1.5)}L${r(cx + i * 2.4)} ${r(Y + 0.1)}L${r(cx - i * 2.8)} ${r(Y + 1.5)}`;
             })
             .join(''),
           INK,
-          1.8,
+          1.6,
         ),
         mouth: (
           <g>
-            <rect x={r(60 - w * 1.1)} y={r(m - 1.8)} width={r(w * 2.2)} height="3.8" rx="1.5" fill={MOUTH_DARK} />
-            <rect x={r(60 - w * 0.9)} y={r(m - 1.4)} width={r(w * 1.8)} height="1.3" rx=".5" fill="#fff" opacity=".9" />
+            <rect x={r(60 - w * 1.05)} y={r(m - 1.7)} width={r(w * 2.1)} height="3.6" rx="1" fill={MOUTH_DARK} />
+            <rect x={r(60 - w * 0.85)} y={r(m - 1.3)} width={r(w * 1.7)} height="1.2" rx=".4" fill="#fff" opacity=".9" />
           </g>
         ),
       };
@@ -245,52 +267,52 @@ function emote(s: Spec, e: Emotion, color: string) {
         open: true,
         brows: brows(-8, -6.2, 0),
         eyes: lids(0.4),
-        mouth: mouthLine(`M${r(60 - w * 0.7)} ${r(m + 1)}Q60 ${r(m - 0.6)} ${r(60 + w * 0.7)} ${r(m + 1)}`, 1.8),
+        mouth: mouthLine(`M${r(60 - w * 0.7)} ${r(m + 1)}Q60 ${r(m - 0.6)} ${r(60 + w * 0.7)} ${r(m + 1)}`, 1.6),
       };
     case 'worried':
       return {
         open: true,
-        brows: brows(-10.4, -6, -0.2),
+        brows: brows(-10, -6, -0.2),
         eyes: dots(1, 1.08),
         mouth: mouthLine(
           `M${r(60 - w)} ${r(m + 0.8)}Q${r(60 - w * 0.5)} ${r(m - 1)} 60 ${r(m + 0.3)}Q${r(60 + w * 0.5)} ${r(m + 1.6)} ${r(60 + w)} ${r(m - 0.1)}`,
-          1.9,
+          1.7,
         ),
       };
     case 'sad':
       return {
         open: true,
-        brows: brows(-9.4, -6, 0),
+        brows: brows(-9.2, -6, 0),
         eyes: lids(0.9),
-        mouth: mouthLine(`M${r(60 - w * 0.95)} ${r(m + 1.9)}Q60 ${r(m - 1.7)} ${r(60 + w * 0.95)} ${r(m + 1.9)}`, 2.1),
+        mouth: mouthLine(`M${r(60 - w * 0.95)} ${r(m + 1.8)}Q60 ${r(m - 1.6)} ${r(60 + w * 0.95)} ${r(m + 1.8)}`, 1.9),
       };
     case 'confused':
       return {
         open: true,
         // One brow lifted and arched, the other pulled down: "huh?"
-        brows: brows(-8.6, -8, -2.4, -5, -6.6),
+        brows: brows(-8.4, -8, -2.4, -5, -6.6),
         eyes: dots(1, 1.04, 0.5, -0.3),
-        mouth: mouthLine(`M${r(60 - w * 0.8)} ${r(m + 1.1)}L${r(60 + w * 0.85)} ${r(m - 0.7)}`, 2),
+        mouth: mouthLine(`M${r(60 - w * 0.8)} ${r(m + 1.1)}L${r(60 + w * 0.85)} ${r(m - 0.7)}`, 1.8),
       };
     case 'rest':
       return {
         open: false,
-        brows: brows(-6.8, -6.6, -0.8),
-        eyes: arcs(1.9, 0.2),
-        mouth: mouthLine(`M${r(60 - w * 0.9)} ${r(m)}Q60 ${r(m + 2.2)} ${r(60 + w * 0.9)} ${r(m - 0.2)}`, 1.9),
+        brows: brows(-7, -6.6, -0.8),
+        eyes: arcs(1.7, 0.2),
+        mouth: mouthLine(`M${r(60 - w * 0.9)} ${r(m)}Q60 ${r(m + 2)} ${r(60 + w * 0.9)} ${r(m - 0.2)}`, 1.7),
       };
     case 'proud':
     default:
       return {
         open: false,
-        brows: brows(-8, -7.6, -1),
-        eyes: arcs(-2.2, 0.9, 1.9),
+        brows: brows(-8.2, -7.8, -1),
+        eyes: arcs(-2, 0.9, 1.7),
         mouth: (
           <path
-            d={`M${r(60 - w * 1.2)} ${r(m - 1)}Q60 ${r(m + 4.8)} ${r(60 + w * 1.2)} ${r(m - 1)}Q60 ${r(m + 2)} ${r(60 - w * 1.2)} ${r(m - 1)}Z`}
-            fill={s.lip}
-            stroke={s.lip}
-            strokeWidth="1.2"
+            d={`M${r(60 - w * 1.4)} ${r(m - 1.1)}Q60 ${r(m + 4.2)} ${r(60 + w * 1.4)} ${r(m - 1.1)}Q60 ${r(m + 1.1)} ${r(60 - w * 1.4)} ${r(m - 1.1)}Z`}
+            fill={MOUTH_DARK}
+            stroke={MOUTH_DARK}
+            strokeWidth="1.1"
             strokeLinejoin="round"
           />
         ),
@@ -298,66 +320,54 @@ function emote(s: Spec, e: Emotion, color: string) {
   }
 }
 
-const r = (n: number) => Math.round(n * 100) / 100;
+/** The brows per expression (the same lines for all; the weight and the colour differ). */
+const BROWS: Record<Expr, string> = {
+  neutral: 'M47.7 53Q52 51.3 56.3 52.6M63.7 52.6Q68 51.3 72.3 53',
+  thinking: 'M47.7 53.7Q52 53 56.3 53.4M63.7 51.5Q68 49.1 72.3 51.1',
+  pleased: 'M47.7 52.4Q52 50.6 56.3 51.9M63.7 51.9Q68 50.6 72.3 52.4',
+  disappointed: 'M47.7 53.4Q52 52.6 56.3 51.3M63.7 51.3Q68 52.6 72.3 53.4',
+  joy: 'M47.7 51.7Q52 50 56.3 51.3M63.7 51.3Q68 50 72.3 51.7'
+};
 
-/* ---------- Bram: easy-going, straight brows, lopsided smile ---------- */
+/* ---------- Bram: straight, fairly thick brows ---------- */
 
 const bram = kit({
-  lx: 52.4, rx: 67.6, y: 60.4, er: [2.1, 2.6],
-  browW: 2.6,
-  brow: {
-    neutral: 'M48.6 54.4L56 53.6M64 53.6L71.4 54.2',
-    thinking: 'M48.6 55L56 54.8M64 52.2Q68 50.6 71.6 52',
-    pleased: 'M48.6 54Q52.4 52.8 56 53.4M64 53.4Q67.6 52.8 71.4 54',
-    disappointed: 'M48.8 54.6L56 52.8M64 52.8L71.2 54.6',
-    joy: 'M48.6 53.2Q52.4 51.8 56 52.6M64 52.6Q67.6 51.8 71.4 53.2',
-  },
-  mouthY: 76, mw: 4.6, lip: '#7a3b2c', tilt: 0.9,
+  browW: 2.2,
+  brow: BROWS,
+  mouthY: 77.4, lip: '#9a5a48', folds: 0.45,
 });
 
-/* ---------- Amina: soft, thin arched brows ---------- */
+/* ---------- Amina: thin arched brows and a lash line ---------- */
 
 const amina = kit({
-  lx: 52.8, rx: 67.2, y: 60.6, er: [2, 2.5], lash: true,
-  browW: 1.7,
-  brow: {
-    neutral: 'M49 54.4Q52.4 52.6 56 53.6M64 53.6Q67.6 52.6 71 54.4',
-    thinking: 'M49 55Q52.4 54 56 54.6M64 52.6Q67.6 50.6 71 52.6',
-    pleased: 'M49 54Q52.4 52.4 56 53.2M64 53.2Q67.6 52.4 71 54',
-    disappointed: 'M49.2 54.6Q52.6 53.8 56 52.6M64 52.6Q67.4 53.8 70.8 54.6',
-    joy: 'M49 53.2Q52.4 51.4 56 52.4M64 52.4Q67.6 51.4 71 53.2',
-  },
-  mouthY: 75.6, mw: 3.8, lip: '#5e2a22', tilt: 0.4,
+  lash: true,
+  browW: 1.6,
+  brow: BROWS,
+  mouthY: 77.4, lip: '#6e3a2c', folds: 0.45,
 });
 
-/* ---------- Henk: heavy grey brows, short mouth under the moustache ---------- */
+/* ---------- Henk: grey brows, frown lines, the mouth under the moustache ---------- */
 
 const henk = kit({
-  lx: 52.2, rx: 67.8, y: 60.2, er: [1.9, 2.3],
-  browW: 3,
-  brow: {
-    neutral: 'M47.6 54.2L56 54M64 54L72.4 54.2',
-    thinking: 'M47.6 55L56 55M64 52.2Q68.2 50.8 72.4 52.4',
-    pleased: 'M47.6 53.8Q52 53 56 53.6M64 53.6Q68 53 72.4 53.8',
-    disappointed: 'M47.8 54.4L56 52.8M64 52.8L72.2 54.4',
-    joy: 'M47.6 53Q52 52 56 52.8M64 52.8Q68 52 72.4 53',
-  },
-  mouthY: 78.2, mw: 3.6, lip: '#7a3b2c', tilt: 0,
+  browW: 1.8,
+  frown: true,
+  brow: BROWS,
+  mouthY: 78.1, lip: '#9a5a48', folds: 0.75,
 });
 
-/* ---------- Jada: lash line, one brow a little higher, one-sided smile ---------- */
+/* ---------- Jada: lash line, her right brow a little higher ---------- */
 
 const jada = kit({
-  lx: 52.6, rx: 67.4, y: 60.6, er: [2.1, 2.5], lash: true,
-  browW: 2.1,
+  lash: true,
+  browW: 1.7,
   brow: {
-    neutral: 'M48.8 54.4Q52.4 53.2 56 53.8M64 53.2Q67.6 51.6 71.2 53',
-    thinking: 'M48.8 55Q52.4 54.4 56 54.6M64 52Q67.6 50 71.2 51.8',
-    pleased: 'M48.8 54Q52.4 52.6 56 53.4M64 53Q67.6 51.8 71.2 53.2',
-    disappointed: 'M49 54.6Q52.6 53.8 56 52.6M64 52.6Q67.4 53.8 71 54.6',
-    joy: 'M48.8 53.2Q52.4 51.6 56 52.6M64 52.2Q67.6 50.8 71.2 52.2',
+    neutral: 'M47.7 53Q52 51.3 56.3 52.6M63.7 51.7Q68 50.4 72.3 52.1',
+    thinking: 'M47.7 53.7Q52 53 56.3 53.4M63.7 50.6Q68 48.2 72.3 50.2',
+    pleased: 'M47.7 52.4Q52 50.6 56.3 51.9M63.7 51Q68 49.7 72.3 51.5',
+    disappointed: 'M47.7 53.4Q52 52.6 56.3 51.3M63.7 50.4Q68 51.7 72.3 52.5',
+    joy: 'M47.7 51.7Q52 50 56.3 51.3M63.7 50.4Q68 49.1 72.3 50.8',
   },
-  mouthY: 75.8, mw: 4.2, lip: '#3d1d14', tilt: 1.2,
+  mouthY: 77.4, lip: '#4a241a', folds: 0.45,
 });
 
 export const FACES = { bram, amina, henk, jada };

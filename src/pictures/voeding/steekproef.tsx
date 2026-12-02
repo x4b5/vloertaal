@@ -30,7 +30,7 @@ export default {
         <rect x="45" y="36" width="30" height="8" rx="2" fill={PAL.red} />
         <rect x="68" y="36" width="7" height="26" rx="2" fill={PAL.paperShade} />
         <path d="M49 51H63M49 56H59" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
-        <Hand pose="hold" x={60} y={8} rotate={180} scale={0.8} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} />
+        <Hand pose="hold" x={60} y={8} rotate={180} scale={0.8} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       </Move>
     </g>
   ),

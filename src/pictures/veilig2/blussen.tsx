@@ -22,7 +22,7 @@ export default {
       <path d="M24 34L12 28M26 31L14 22" stroke={PAL.slate} strokeWidth="4.5" />
       {/* The hose up to the nozzle, held in the hand and aimed down at the fire */}
       <path d="M34 40Q56 42 50 66Q46 76 48 80" fill="none" stroke={PAL.ink} strokeWidth="5" />
-      <Hand pose="hold" x={52} y={94} rotate={4} scale={0.6} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} />
+      <Hand pose="hold" x={52} y={94} rotate={4} scale={0.6} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       <path d="M46 79L64 85" stroke={PAL.slateDark} strokeWidth="7" />
       {/* The powder, from the nozzle to the base of the fire */}
       <Move kind="grow" grow={0.2}>

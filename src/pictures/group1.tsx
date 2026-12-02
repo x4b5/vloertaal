@@ -71,7 +71,7 @@ export default {
     <g>
       <Bust who="jada" x={40} y={118} scale={0.66} expr="joy" squint />
       {/* Jada's hand on her heart */}
-      <Hand pose="open" x={34} y={124} rotate={28} scale={0.46} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} />
+      <Hand pose="open" x={34} y={124} rotate={28} scale={0.46} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       {/* The coffee, held out by Bram's hand */}
       <Move kind="rise" dy={12}>
         <path d="M80 44Q76 38 80 32Q84 26 80 20" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />

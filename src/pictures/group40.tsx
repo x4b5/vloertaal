@@ -120,7 +120,7 @@ export default {
     <g>
       <Bust who="jada" x={52} y={122} scale={0.66} expr="pleased" />
       <Move kind="from" dy={30} once>
-        <Hand pose="open" x={90} y={46} rotate={4} scale={0.6} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} />
+        <Hand pose="open" x={90} y={46} rotate={4} scale={0.6} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       </Move>
     </g>
   ),

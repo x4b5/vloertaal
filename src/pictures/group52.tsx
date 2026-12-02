@@ -40,7 +40,7 @@ import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, S
  */
 
 type Tone = [string, string];
-const NAVY: Tone = ['#2d5a92', PAL.navyShade];
+const NAVY: Tone = ['#3d5a80', PAL.navyShade];
 const GREEN: Tone = [PAL.green, PAL.greenShade];
 const BLUE: Tone = [PAL.blue, PAL.blueShade];
 const ORANGE: Tone = [PAL.orange, PAL.orangeShade];

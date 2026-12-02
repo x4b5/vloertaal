@@ -225,7 +225,7 @@ export default {
       </Move>
       <Box x={68} y={62} w={28} h={28} depth={9} />
       <Move kind="from" dx={-20}>
-        <Hand pose="point" x={7} y={86} rotate={84} scale={0.92} skin={SKIN.henk} sleeve={['#2d5a92', PAL.navyShade]} />
+        <Hand pose="point" x={7} y={86} rotate={84} scale={0.92} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
       </Move>
     </g>
   ),

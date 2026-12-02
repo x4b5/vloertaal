@@ -21,7 +21,7 @@ export default {
       <circle cx="104" cy="39" r="4" fill={PAL.white} />
       <Shine d="M82 30H92" width={2} opacity={0.5} />
       {/* The finger pointing at it */}
-      <Hand pose="point" x={100} y={112} rotate={-6} scale={0.72} skin={SKIN.henk} sleeve={['#2d5a92', PAL.navyShade]} />
+      <Hand pose="point" x={100} y={112} rotate={-6} scale={0.72} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

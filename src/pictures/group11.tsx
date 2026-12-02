@@ -289,8 +289,8 @@ export default {
         <rect x={40} y={68} width={40} height={20} rx="3" fill={PAL.mist} />
         <path d="M44 73H76M44 78H76M48 83H72" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" strokeDasharray="2.6 3.2" />
       </Phone>
-      <Hand pose="thumb" x={30} y={120} rotate={32} scale={0.95} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} />
-      <Hand pose="thumb" x={90} y={120} rotate={-32} scale={0.95} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} mirror />
+      <Hand pose="thumb" x={30} y={120} rotate={32} scale={0.95} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      <Hand pose="thumb" x={90} y={120} rotate={-32} scale={0.95} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
     </g>
   ),
 
@@ -516,7 +516,7 @@ export default {
         <circle cx={66} cy={31} r={4} fill={PAL.yellow} />
         <path d="M47.5 52Q55 40 62 48Q68 43 74.5 50V60H47.5Z" fill={PAL.green} />
       </g>
-      <Hand pose="hold" x={52} y={88} rotate={12} scale={0.6} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} />
+      <Hand pose="hold" x={52} y={88} rotate={12} scale={0.6} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       </Move>
       <Move kind="show">
         <Motion x={62} y={40} dir={-90} spread={140} n={3} len={6} gap={32} color={PAL.sky} width={3.4} />
@@ -698,7 +698,7 @@ export default {
       <rect x={74} y={78} width={24} height={28} rx="5" fill={PAL.white} />
       <rect x={90} y={78} width={8} height={28} rx="4" fill={PAL.paperShade} />
       <ellipse cx={86} cy={80} rx={11} ry={3} fill={PAL.brown} />
-      <Hand pose="hold" x={84} y={124} scale={0.8} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} />
+      <Hand pose="hold" x={84} y={124} scale={0.8} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
     </g>
   ),
 

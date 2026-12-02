@@ -139,8 +139,8 @@ export default {
         <ellipse cx="60" cy="76.6" rx="3.4" ry="2.4" fill="#4a2420" />
       </g>
       {/* Arms raised high in a V */}
-      <path d="M38 104Q26 86 24 58M82 104Q94 86 96 58" fill="none" stroke="#ffc929" strokeWidth="9" strokeLinecap="round" />
-      <path d="M88 100Q95 86 96 62" fill="none" stroke="#e0a800" strokeWidth="3.5" strokeLinecap="round" opacity=".6" />
+      <path d="M38 104Q26 86 24 58M82 104Q94 86 96 58" fill="none" stroke="#f0bb22" strokeWidth="9" strokeLinecap="round" />
+      <path d="M88 100Q95 86 96 62" fill="none" stroke="#cc9914" strokeWidth="3.5" strokeLinecap="round" opacity=".6" />
       <Hand pose="open" x={24} y={58} rotate={-16} scale={0.74} skin={SKIN.jada} />
       <Hand pose="open" x={96} y={58} rotate={16} scale={0.74} skin={SKIN.jada} mirror />
       {/* Waving / shouting lines */}

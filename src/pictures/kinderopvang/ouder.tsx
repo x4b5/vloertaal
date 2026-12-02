@@ -33,7 +33,7 @@ export default {
       </Shade>
       <ChildHead x={82} y={56} r={16} skin={SKIN.bram} hair="#c98a4b" />
       {/* Her arm under the child and her hand on its back */}
-      <path d="M40 108Q60 116 86 108" fill="none" stroke="#ffc929" strokeWidth="11" strokeLinecap="round" />
+      <path d="M40 108Q60 116 86 108" fill="none" stroke="#f0bb22" strokeWidth="11" strokeLinecap="round" />
       <path d="M84 108Q92 104 94 96" fill="none" stroke={SKIN.jada[0]} strokeWidth="8" strokeLinecap="round" />
       <path d="M68 80L62 92" stroke={SKIN.bram[0]} strokeWidth="6" strokeLinecap="round" />
     </g>

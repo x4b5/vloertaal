@@ -269,7 +269,7 @@ export default {
       <rect x="21" y="52" width="12" height="12" rx="2" fill={PAL.ice} />
       {/* Amina, waving */}
       <Bust who="amina" x={66} y={118} scale={0.62} expr="joy" bold />
-      <Hand pose="open" x={98} y={80} rotate={12} scale={0.62} skin={SKIN.amina} sleeve={['#2f8f3e', '#23722f']} />
+      <Hand pose="open" x={98} y={80} rotate={12} scale={0.62} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
       <Motion x={98} y={46} dir={-60} spread={70} n={3} len={6} gap={8} color={PAL.sky} width={3} />
       {/* The garden fence in front */}
       <rect x="10" y="88" width="100" height="5" rx="2" fill={PAL.cardShade} />

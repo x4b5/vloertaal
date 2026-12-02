@@ -23,7 +23,7 @@ export default {
         <path d="M52 54Q68 54 72 42Q56 40 52 54Z" fill={PAL.leaf} />
         <path d="M52 46Q42 38 46 26Q56 32 52 46Z" fill={PAL.green} />
         {/* The hand round the stem, coming in from the left */}
-        <Hand pose="hold" x={36} y={70} rotate={90} scale={0.8} skin={['#f7c49b', '#e2a376']} sleeve={[PAL.blue, PAL.blueShade]} />
+        <Hand pose="hold" x={36} y={70} rotate={90} scale={0.8} skin={['#f0c19c', '#d8a079']} sleeve={[PAL.blue, PAL.blueShade]} />
       </Move>
       {/* The front lip of the hole over the ball */}
       <path d="M30 95Q52 106 74 95Q70 101 52 102.5Q34 101 30 95Z" fill={PAL.leaf} />

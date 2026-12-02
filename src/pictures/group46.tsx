@@ -219,7 +219,7 @@ export default {
       <path d="M96 52V96M96 66H105M96 76H103" stroke={PAL.yellowShade} strokeWidth="6" strokeLinecap="round" />
       <circle cx="96" cy="38" r="11" fill="none" stroke={PAL.yellow} strokeWidth="7" />
       <path d="M96 50V96M96 65H104M96 75H102" stroke={PAL.yellow} strokeWidth="5" strokeLinecap="round" />
-      <Hand pose="hold" x={95} y={118} scale={0.72} skin={SKIN.amina} sleeve={['#2f8f3e', '#23722f']} />
+      <Hand pose="hold" x={95} y={118} scale={0.72} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
     </g>
   ),
 

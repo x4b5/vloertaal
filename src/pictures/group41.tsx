@@ -233,7 +233,7 @@ export default {
         <rect x="58" y="60" width="52" height="42" rx="3" fill={PAL.blue} />
         <path d="M67 69H101V93H67ZM67 81H84M84 69V86M92 93V84" fill="none" stroke={PAL.white} strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
       </g>
-      <Hand pose="hold" x={72} y={116} rotate={8} scale={0.5} skin={SKIN.henk} sleeve={['#2d5a92', PAL.navyShade]} />
+      <Hand pose="hold" x={72} y={116} rotate={8} scale={0.5} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
     </g>
   ),
 
@@ -312,7 +312,7 @@ export default {
     <g>
       <Ground cx={58} cy={107} rx={50} ry={4} />
       {/* The back leg, still on the ground */}
-      {cap([30, 14], [24, 82], 15, '#2d5a92')}
+      {cap([30, 14], [24, 82], 15, '#3d5a80')}
       <LegBoot x={22} y={86} />
       {/* The plank it catches on */}
       <g transform="rotate(-7 92 96)">

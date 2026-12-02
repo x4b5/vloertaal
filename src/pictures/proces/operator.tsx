@@ -41,7 +41,7 @@ export default {
         </Shade>
         <path d="M28.5 72H55.5" stroke={PAL.silver} strokeWidth="3.4" strokeLinecap="butt" />
         {/* The tablet, held in front of him with both hands */}
-        <path d="M32 58L48 66" stroke="#2d5a92" strokeWidth="7" />
+        <path d="M32 58L48 66" stroke="#3d5a80" strokeWidth="7" />
         <rect x="45" y="54" width="20" height="26" rx="3" fill={PAL.slate} transform="rotate(8 55 67)" />
         <rect x="48" y="57.5" width="14" height="19" rx="1.5" fill={PAL.ice} transform="rotate(8 55 67)" />
         <path d="M51 63.5L58 64.5M50.5 68L57 69" stroke={PAL.sky} strokeWidth="2" transform="rotate(8 55 67)" />

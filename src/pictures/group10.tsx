@@ -475,7 +475,7 @@ export default {
       <rect x="4" y="80" width="112" height="3" rx="1.5" fill="#f0c48a" />
       <Move kind="from" dx={-6} dy={-24} once>
         <Pen x={62} y={58} angle={58} len={40} />
-        <Hand pose="hold" x={86} y={112} rotate={-28} scale={0.62} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} />
+        <Hand pose="hold" x={86} y={112} rotate={-28} scale={0.62} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       </Move>
     </g>
   ),

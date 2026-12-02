@@ -34,7 +34,7 @@ export default {
         <path d="M76 52Q76 42 86 42Q96 42 98 52L96 78H78Z" fill={PAL.steel} />
       </Shade>
       <circle cx="90" cy="34" r="10" fill={PAL.steel} />
-      <circle cx="94" cy="35" r="6.4" fill="#f0b791" />
+      <circle cx="94" cy="35" r="6.4" fill="#ebb590" />
       <path d="M94 31A6 6 0 0 1 100 37" fill="none" stroke={PAL.slate} strokeWidth="2" />
       {/* The goods: a box and a bottle under the arm */}
       <rect x="90" y="52" width="16" height="14" rx="2" fill={PAL.yellow} />

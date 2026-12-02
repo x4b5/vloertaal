@@ -32,7 +32,7 @@ export default {
       {/* The traveller and her bag */}
       <rect x="92" y="62" width="12" height="10" rx="3" fill={PAL.navy} />
       <path d="M84 72V58Q84 50 90 50Q96 50 96 58V72Z" fill={PAL.purple} />
-      <circle cx="90" cy="44" r="6.4" fill="#b97a52" />
+      <circle cx="90" cy="44" r="6.4" fill="#b47b55" />
       <path d="M83.4 44Q83 36.6 90 36.6Q97 36.6 96.6 44Q93 39.6 83.4 44Z" fill={PAL.ink} />
       <path d="M86 72V75M94 72V75" stroke={PAL.navyShade} strokeWidth="4" />
     </g>
