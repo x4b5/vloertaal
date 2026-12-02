@@ -1,7 +1,7 @@
-import type { JSX, ReactNode } from 'react';
+import { useId, type JSX, type ReactNode } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Emotion, Expr } from '../components/Faces';
-import { Box, Clock, ExclaimMark, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Clock, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 
 /**
@@ -9,7 +9,8 @@ import { Bust } from './bust';
  * (l.notyet), "Werken via een uitzendbureau" (l.agency) and "Schappen en voorraad" (l.shelves).
  * The safety pictures sit side by side in a choice, so each has its own shape and colour: a
  * person with an arm in a sling, a bleeding finger, a green case, a person in a yellow vest, a building
- * and a yellow warning sign. See docs/tekenstijl.md and ./kit.tsx.
+ * and (since style B, 2 December 2026) a skull on a plate with hazard stripes for "gevaarlijk", which no
+ * longer looks like the warning triangle of "pas op". See docs/tekenstijl.md and ./kit.tsx.
  */
 
 const r1 = (n: number) => Math.round(n * 10) / 10;
@@ -69,6 +70,31 @@ function Drop({ x, y, h }: { x: number; y: number; h: number }) {
   );
 }
 
+/**
+ * A square danger plate with the black-and-yellow hazard stripes round its edge (as on a barrier or
+ * a machine guard), a white field inside: (x, y) top left, `w` square, `b` the striped band.
+ */
+function HazardPlate({ x, y, w, b }: { x: number; y: number; w: number; b: number }) {
+  const id = `hz-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  const ring = `M${x} ${y}H${x + w}V${y + w}H${x}Z M${x + b} ${y + b}V${y + w - b}H${x + w - b}V${y + b}Z`;
+  const stripes = Array.from({ length: 12 }, (_, i) => {
+    const o = x - w + i * 16;
+    return `M${o} ${y + w}L${o + w} ${y}H${o + w + 8}L${o + 8} ${y + w}Z`;
+  }).join('');
+  return (
+    <g>
+      <rect x={x} y={y} width={w} height={w} rx="2" fill={PAL.slateDark} transform="translate(0 4)" />
+      <rect x={x} y={y} width={w} height={w} rx="2" fill={PAL.yellow} />
+      <clipPath id={id}>
+        <path d={ring} />
+      </clipPath>
+      <path d={stripes} fill={PAL.ink} clipPath={`url(#${id})`} />
+      <rect x={x + b} y={y + b} width={w - 2 * b} height={w - 2 * b} fill={PAL.white} />
+      <path d={`M${x + w - b} ${y + b}V${y + w - b}H${x + b}Z`} fill={PAL.paperShade} opacity=".7" />
+    </g>
+  );
+}
+
 /** A plus-shaped cross centred on (cx, cy): arms `s` long from the centre, `t` thick. */
 const plus = (cx: number, cy: number, s: number, t: number) =>
   `M${r1(cx - t / 2)} ${r1(cy - s)}H${r1(cx + t / 2)}V${r1(cy - t / 2)}H${r1(cx + s)}V${r1(cy + t / 2)}H${r1(cx + t / 2)}V${r1(cy + s)}H${r1(cx - t / 2)}V${r1(cy + t / 2)}H${r1(cx - s)}V${r1(cy - t / 2)}H${r1(cx - t / 2)}Z`;
@@ -125,18 +151,27 @@ export default {
     </g>
   ),
 
-  // "de EHBO-doos": the first-aid kit — a green case with a handle and a white cross
+  // "de EHBO-doos": the first-aid kit (style B) — a green hard case with small corners: the white cross
+  // on the lid, the seam between lid and box, two catches and a carrying handle on top. A case you
+  // carry, so it does not look like the green first-aid sign on the wall ("de EHBO", src/pictures/beveiliging).
   'w.ehbodoos': () => (
-    <g>
+    <g strokeLinejoin="round">
       <Ground cx={60} cy={102} rx={46} ry={4.5} />
-      <path d="M44 34V26Q44 20 50 20H70Q76 20 76 26V34" fill="none" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
-      <rect x="14" y="36" width="92" height="64" rx="10" fill={PAL.greenShade} transform="translate(0 4)" />
-      <Shade color={PAL.greenShade} opacity={1} at={[112, 68, 16, 40]}>
-        <rect x="14" y="36" width="92" height="64" rx="10" fill={PAL.green} />
+      {/* The handle and its two mounts */}
+      <path d="M42 36V25Q42 22 45 22H75Q78 22 78 25V36" fill="none" stroke={PAL.slate} strokeWidth="6" />
+      <rect x="38" y="32" width="10" height="6" rx="1.5" fill={PAL.slateDark} />
+      <rect x="72" y="32" width="10" height="6" rx="1.5" fill={PAL.slateDark} />
+      {/* The case */}
+      <rect x="14" y="36" width="92" height="64" rx="3" fill={PAL.greenShade} transform="translate(0 4)" />
+      <Shade color={PAL.greenShade} opacity={1} at={[112, 68, 14, 40]}>
+        <rect x="14" y="36" width="92" height="64" rx="3" fill={PAL.green} />
       </Shade>
-      <rect x="14" y="52" width="92" height="5" fill={PAL.greenShade} opacity=".7" />
-      <path d={plus(60, 72, 19, 13)} fill={PAL.white} stroke={PAL.white} strokeWidth="3" strokeLinejoin="round" />
-      <Shine d="M22 46Q22 41 27 41" width={3.4} opacity={0.5} />
+      {/* The seam of the lid and the two catches */}
+      <path d="M14 51H106" stroke={PAL.greenShade} strokeWidth="2.4" />
+      <rect x="24" y="46" width="9" height="10" rx="1.5" fill={PAL.slate} />
+      <rect x="87" y="46" width="9" height="10" rx="1.5" fill={PAL.slate} />
+      <path d={plus(60, 76, 17, 12)} fill={PAL.white} />
+      <Shine d="M20 44H40" width={2.6} opacity={0.5} />
     </g>
   ),
 
@@ -187,18 +222,25 @@ export default {
     </g>
   ),
 
-  // "gevaarlijk": dangerous — a yellow warning sign with a black rim and an exclamation mark,
-  // on a black-and-yellow striped post
+  // "gevaarlijk": dangerous (style B, 2 December 2026) — a skull and crossbones (danger to life) on a
+  // white plate framed with black-and-yellow hazard stripes. Not a triangle with "!" any more: that is
+  // "pas op" (group3), and the two stand together in the unit's mix lesson. Not "giftig" either (the
+  // red diamond of the hazard symbol on a can, src/pictures/veilig2).
   'w.gevaarlijk': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={22} ry={3.5} />
-      <rect x="55" y="78" width="10" height="28" rx="3" fill={PAL.slate} />
-      <path d="M55 86L65 80M55 96L65 90M55 106L65 100" stroke={PAL.yellow} strokeWidth="4" />
-      <path d="M60 12L108 92H12Z" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="10" strokeLinejoin="round" />
-      <path d="M60 28L94 86H26Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="4" strokeLinejoin="round" />
-      <path d="M60 50L94 86H72Z" fill={PAL.yellowShade} opacity=".35" />
-      <ExclaimMark x={60} y={64} size={36} color={PAL.slateDark} />
-      <Shine d="M50 38L36 62" color={PAL.yellowShine} width={3.4} opacity={0.6} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <HazardPlate x={14} y={14} w={92} b={11} />
+      {/* The crossbones, under the skull */}
+      <path d="M38 72L82 94M82 72L38 94" stroke={PAL.ink} strokeWidth="6.5" />
+      <circle cx="36.5" cy="70" r="4" fill={PAL.ink} />
+      <circle cx="35" cy="95" r="4" fill={PAL.ink} />
+      <circle cx="83.5" cy="70" r="4" fill={PAL.ink} />
+      <circle cx="85" cy="95" r="4" fill={PAL.ink} />
+      {/* The skull: cranium, cheekbones, jaw */}
+      <path d="M60 30C72 30 79 38 79 49C79 56 75 60 71 62V70Q71 73 68 73H52Q49 73 49 70V62C45 60 41 56 41 49C41 38 48 30 60 30Z" fill={PAL.ink} />
+      <ellipse cx="52.5" cy="50" rx="5.6" ry="6.4" fill={PAL.white} />
+      <ellipse cx="67.5" cy="50" rx="5.6" ry="6.4" fill={PAL.white} />
+      <path d="M60 56L56.5 63H63.5Z" fill={PAL.white} />
+      <path d="M55 67V73M60 67V73M65 67V73" stroke={PAL.white} strokeWidth="1.8" />
     </g>
   ),
 

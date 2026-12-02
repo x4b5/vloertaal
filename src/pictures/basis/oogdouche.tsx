@@ -2,40 +2,43 @@ import type { JSX } from 'react';
 import { Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 const SK = SKIN.henk;
-const drop = (x: number, y: number, r = 3.2) =>
-  `M${x} ${y - r * 1.8}Q${x + r * 1.2} ${y} ${x + r} ${y + r * 0.7}A${r} ${r} 0 0 1 ${x - r} ${y + r * 0.7}Q${x - r * 1.2} ${y} ${x} ${y - r * 1.8}Z`;
 
 export default {
-  // "de oogdouche": the eye wash — a green squeeze bottle with a blue eye cup, tipped over an open eye (in a patch
-  // of skin with a brow), rinsing it with a stream of water. On the intro card the drops keep running (three rounds).
+  // "de oogdouche": the eye wash (style B, 2 December 2026) — the station on the wall: a green bowl with
+  // two nozzles, whose two jets of water rise from below into an open eye. Water going UP into the eye
+  // is what tells it from eye drops (a bottle dripping from above, as this picture was until then).
+  // On the intro card the water keeps rising along the jets (three rounds).
   'w.oogdouche': () => (
-    <g>
+    <g strokeLinejoin="round" strokeLinecap="round">
       {/* The eye, in a patch of skin, with its brow */}
-      <Shade color={SK[1]} opacity={0.8} at={[108, 84, 22, 40]}>
-        <ellipse cx="70" cy="84" rx="40" ry="24" fill={SK[0]} />
+      <Shade color={SK[1]} opacity={0.8} at={[100, 34, 20, 30]}>
+        <ellipse cx="60" cy="36" rx="42" ry="24" fill={SK[0]} />
       </Shade>
-      <path d="M40 66Q66 52 96 64" stroke={PAL.brown} strokeWidth="6" fill="none" strokeLinecap="round" />
-      <path d="M44 86Q70 66 98 86Q70 104 44 86Z" fill={PAL.white} />
-      <circle cx="71" cy="86" r="10" fill="#7a4a2a" />
-      <circle cx="71" cy="86" r="5" fill={PAL.ink} />
-      <circle cx="67.5" cy="82.5" r="2.4" fill={PAL.white} />
-      <path d="M44 86Q70 66 98 86" stroke={PAL.ink} strokeWidth="2.4" fill="none" strokeLinecap="round" />
-      {/* The water, from the cup down into the eye */}
-      <path d="M50 52Q58 60 62 74" stroke={PAL.ice} strokeWidth="5" fill="none" strokeLinecap="round" opacity=".9" />
-      <Move kind="from" dx={-14} dy={-16}>
-        <path d={drop(58, 62)} fill={PAL.sky} />
-        <path d={drop(64, 74, 2.8)} fill={PAL.sky} />
+      <path d="M30 20Q60 6 90 20" stroke={PAL.brown} strokeWidth="5.5" fill="none" />
+      <path d="M32 38Q60 18 88 38Q60 56 32 38Z" fill={PAL.white} />
+      <circle cx="60" cy="38" r="10" fill="#7a4a2a" />
+      <circle cx="60" cy="38" r="5" fill={PAL.ink} />
+      <circle cx="56.5" cy="34.5" r="2.4" fill={PAL.white} />
+      <path d="M32 38Q60 18 88 38" stroke={PAL.ink} strokeWidth="2.4" fill="none" />
+      {/* The pipe from the wall, and the bowl */}
+      <rect x="55" y="96" width="10" height="14" rx="1" fill={PAL.steelDark} />
+      <Shade color={PAL.greenShade} opacity={1} at={[98, 88, 14, 16]}>
+        <path d="M22 80H98L92 92Q90 98 84 98H36Q30 98 28 92Z" fill={PAL.green} />
+      </Shade>
+      <rect x="20" y="77" width="80" height="6" rx="1.5" fill={PAL.greenShade} />
+      {/* The two nozzles */}
+      <rect x="44" y="69" width="8" height="9" rx="1" fill={PAL.steel} />
+      <rect x="68" y="69" width="8" height="9" rx="1" fill={PAL.steel} />
+      {/* The two jets, up into the eye */}
+      <path d="M48 68Q46 58 54 46M72 68Q74 58 66 46" fill="none" stroke={PAL.ice} strokeWidth="4.6" opacity=".95" />
+      <path d="M48 68Q46 58 54 46M72 68Q74 58 66 46" fill="none" stroke={PAL.sky} strokeWidth="1.6" opacity=".7" />
+      {/* Where the jets meet the eye: a little spray */}
+      <path d="M50 44L47 40M70 44L73 40M56 44V40" stroke={PAL.sky} strokeWidth="2" opacity=".8" />
+      <Move kind="from" dy={20}>
+        <circle cx="47.6" cy="58" r="2.4" fill={PAL.white} />
+        <circle cx="72.4" cy="58" r="2.4" fill={PAL.white} />
       </Move>
-      {/* The bottle, tipped towards the eye */}
-      <g transform="rotate(-140 36 34)">
-        <rect x="22" y="20" width="28" height="40" rx="7" fill={PAL.greenShade} transform="translate(2 1)" />
-        <rect x="22" y="20" width="28" height="40" rx="7" fill={PAL.green} />
-        <rect x="27" y="30" width="18" height="18" rx="3" fill={PAL.white} />
-        <path d="M36 33V45M30 39H42" stroke={PAL.green} strokeWidth="4" strokeLinecap="round" />
-        <rect x="28" y="12" width="16" height="9" rx="2" fill={PAL.blueShade} />
-        <path d="M26 13Q36 -2 46 13Z" fill={PAL.sky} />
-      </g>
-      <Shine d="M18 50Q14 42 18 34" opacity={0.6} width={2.6} />
+      <Shine d="M30 84H46" width={2.6} opacity={0.55} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

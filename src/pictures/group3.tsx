@@ -22,17 +22,6 @@ function Flame({ cx = 60, base = 72, h = 64 }: { cx?: number; base?: number; h?:
   );
 }
 
-/** A jagged crash star: `n` points between radius r (tips) and ri (dents), centred on (cx, cy). */
-function burst(cx: number, cy: number, r: number, ri: number, n: number) {
-  const pts: string[] = [];
-  for (let i = 0; i < n * 2; i++) {
-    const a = (Math.PI * i) / n - Math.PI / 2;
-    const rr = i % 2 ? ri : r * (i % 4 ? 0.85 : 1);
-    pts.push(`${(cx + rr * Math.cos(a)).toFixed(1)} ${(cy + rr * Math.sin(a)).toFixed(1)}`);
-  }
-  return `M${pts.join('L')}Z`;
-}
-
 export default {
   // "de helm": the helmet — a yellow hard hat with its chin strap; the ridge, ribs, vents, the
   // harness and the ratchet knob under the brim say "helmet", not "cap"
@@ -69,23 +58,31 @@ export default {
     </g>
   ),
 
-  // "de veiligheidsbril": safety glasses — a wraparound clear visor on a yellow frame with side shields
+  // "de veiligheidsbril": safety glasses (style B, 2 December 2026) — one clear wraparound lens under a
+  // yellow brow bar, the side shields with their vent slots at both ends, grey nose pads, and the
+  // temples going back: the brow bar and the side shields say "safety glasses", not sunglasses or
+  // swimming goggles.
   'w.bril': () => (
-    <g>
-      {/* Arms going back */}
-      <path d="M16 46L10 38M104 46L110 38" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      {/* Lens */}
-      <path d="M12 50Q12 42 22 42H98Q108 42 108 50V60Q108 82 88 82Q74 82 68 70Q64 62 60 62Q56 62 52 70Q46 82 32 82Q12 82 12 60Z" fill={PAL.ice} opacity=".75" />
-      <path d="M86 42H98Q108 42 108 50V60Q108 82 88 82Q96 70 86 42Z" fill={PAL.sky} opacity=".35" />
-      {/* Side shields */}
-      <path d="M12 50Q8 56 10 68Q12 76 18 78" fill="none" stroke={PAL.ice} strokeWidth="5" strokeLinecap="round" opacity=".9" />
-      <path d="M108 50Q112 56 110 68Q108 76 102 78" fill="none" stroke={PAL.ice} strokeWidth="5" strokeLinecap="round" opacity=".9" />
-      {/* Frame (top bar) and nose bridge */}
-      <rect x="10" y="36" width="100" height="12" rx="6" fill={PAL.yellow} />
-      <rect x="78" y="36" width="32" height="12" rx="6" fill={PAL.yellowShade} />
-      <rect x="10" y="36" width="100" height="4" rx="2" fill={PAL.yellowLight} />
-      {/* Glare */}
-      <path d="M24 72L38 52M32 74L42 60M76 72L90 52" stroke={PAL.white} strokeWidth="3.4" strokeLinecap="round" opacity=".8" />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The temples, going back from the hinges */}
+      <path d="M15 44L25 22M105 44L95 22" stroke={PAL.slate} strokeWidth="5" />
+      {/* The side shields */}
+      <path d="M15 44L7 50V70L15 76Z" fill={PAL.ice} opacity=".85" />
+      <path d="M105 44L113 50V70L105 76Z" fill={PAL.sky} opacity=".55" />
+      <path d="M10.5 55V67M109.5 55V67" stroke={PAL.skyShade} strokeWidth="1.6" opacity=".8" />
+      {/* The lens: one piece, a notch for the nose */}
+      <Shade color={PAL.sky} opacity={0.4} at={[106, 64, 22, 34]}>
+        <path d="M14 45H106V62Q106 82 88 82H73Q68 82 66 77L64 71Q60 64 56 71L54 77Q52 82 47 82H32Q14 82 14 62Z" fill={PAL.ice} opacity=".7" />
+      </Shade>
+      <path d="M14 62Q14 82 32 82H47Q52 82 54 77L56 71Q60 64 64 71L66 77Q68 82 73 82H88Q106 82 106 62" fill="none" stroke={PAL.skyShade} strokeWidth="1.6" opacity=".7" />
+      {/* The nose pads */}
+      <path d="M55.5 70L52.5 78M64.5 70L67.5 78" stroke={PAL.steel} strokeWidth="3" />
+      {/* The brow bar */}
+      <path d="M12 38H108Q110 38 110 40V46Q110 48 108 48H12Q10 48 10 46V40Q10 38 12 38Z" fill={PAL.yellow} />
+      <path d="M84 38H108Q110 38 110 40V46Q110 48 108 48H84Z" fill={PAL.yellowShade} />
+      <path d="M16 41.5H44" stroke={PAL.yellowShine} strokeWidth="2.2" opacity=".9" />
+      {/* Glare on the lens */}
+      <path d="M24 74L34 54M31 76L38 63M80 74L88 58" stroke={PAL.white} strokeWidth="3" opacity=".75" />
     </g>
   ),
 
@@ -106,15 +103,22 @@ export default {
     </g>
   ),
 
-  // "pas op": watch out — a yellow warning triangle with an exclamation mark
+  // "pas op": watch out — the general warning sign of ISO 7010 (W001): a yellow triangle, point up, with
+  // a black edge and a black exclamation mark (a tapering bar over a dot). Drawn like "hoogspanning"
+  // (src/pictures/veilig2), so all warning signs look alike apart from their symbol.
   'w.pasop': () => (
-    <g>
-      <path d="M60 18L104 96H16Z" fill={PAL.yellowShade} stroke={PAL.yellowShade} strokeWidth="14" strokeLinejoin="round" transform="translate(0 4)" />
-      <Shade color={PAL.yellowShade} opacity={0.8} at={[108, 70, 26, 60]}>
-        <path d="M60 18L104 96H16Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="14" strokeLinejoin="round" />
-      </Shade>
-      <path d="M60 31L94 92H26Z" fill="none" stroke={PAL.ink} strokeWidth="4" strokeLinejoin="round" />
-      <ExclaimMark x={60} y={73} size={30} color={PAL.ink} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The depth edge, a thin yellow rim (so the black edge also reads on the dark card), the black
+          edge and the yellow field */}
+      <path d="M60 17L105 97H15Z" fill={PAL.yellowDark} stroke={PAL.yellowDark} strokeWidth="16" transform="translate(0 3.5)" />
+      <path d="M60 17L105 97H15Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="16" />
+      <path d="M60 17L105 97H15Z" fill={PAL.ink} stroke={PAL.ink} strokeWidth="9" />
+      <path d="M60 30L94 91H26Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="4" />
+      <path d="M77 60L94 91H60Z" fill={PAL.yellowShade} opacity=".55" />
+      {/* The exclamation mark */}
+      <path d="M56 50H64L62 74H58Z" fill={PAL.ink} stroke={PAL.ink} strokeWidth="2" />
+      <circle cx="60" cy="82" r="4.4" fill={PAL.ink} />
+      <Shine d="M46 42L36 60" color={PAL.yellowShine} width={4} opacity={0.9} />
     </g>
   ),
 
@@ -136,7 +140,7 @@ export default {
       <Bust who="jada" x={60} y={124} scale={0.62} expr="thinking" />
       {/* Mouth a little open: calling out */}
       <g transform="translate(60 124) scale(0.62) translate(-60 -134)">
-        <ellipse cx="60" cy="76.6" rx="3.4" ry="2.4" fill="#4a2420" />
+        <ellipse cx="60" cy="76.6" rx="3.4" ry="2.4" fill="#5a2a24" />
       </g>
       {/* Arms raised high in a V */}
       <path d="M38 104Q26 86 24 58M82 104Q94 86 96 58" fill="none" stroke="#f0bb22" strokeWidth="9" strokeLinecap="round" />
@@ -162,16 +166,16 @@ export default {
     </g>
   ),
 
-  // "de nooduitgang": the emergency exit — a green sign: a figure runs to a door, arrow pointing out
+  // "de nooduitgang": the emergency exit — the green sign of ISO 7010 (E001/E002): a figure runs to a
+  // door, an arrow points out. The same safety green as the other green signs (style B: PAL.ok, small
+  // corners); "de pijl" (src/pictures/veilig2) is the arrow alone.
   'w.nooduitgang': () => (
     <g>
-      <rect x="10" y="24" width="100" height="76" rx="10" fill={PAL.greenShade} transform="translate(0 4)" />
-      <Shade color={PAL.greenShade} opacity={0.8} at={[118, 60, 18, 50]}>
-        <rect x="10" y="24" width="100" height="76" rx="10" fill={PAL.green} />
-      </Shade>
+      <rect x="10" y="24" width="100" height="76" rx="4" fill={PAL.okShade} transform="translate(0 4)" />
+      <rect x="10" y="24" width="100" height="76" rx="4" fill={PAL.ok} />
       {/* Door frame with the dark doorway */}
-      <rect x="74" y="34" width="28" height="56" rx="3" fill={PAL.white} />
-      <rect x="80" y="40" width="16" height="50" rx="1.5" fill={PAL.greenShade} />
+      <rect x="74" y="34" width="28" height="56" rx="1.5" fill={PAL.white} />
+      <rect x="80" y="40" width="16" height="50" rx="1" fill={PAL.okShade} />
       {/* Running figure */}
       <g stroke={PAL.white} strokeWidth="6.4" strokeLinecap="round" strokeLinejoin="round" fill="none">
         <path d="M56 50L48 68" />
@@ -186,17 +190,16 @@ export default {
     </g>
   ),
 
-  // "het ongeluk": the accident — a box falls on Bram's head: a red crash burst, he reels sideways
-  // with his eyes squeezed shut in pain
+  // "het ongeluk": the accident — a box falls on Bram's head, he reels sideways
+  // with his eyes squeezed shut in pain (style B: short red impact lines instead of a comic crash star)
   'w.ongeluk': () => (
     <g>
       {/* Bram knocked sideways */}
       <g transform="rotate(-20 46 124)">
         <Bust who="bram" x={48} y={128} scale={0.68} emotion="pain" bold />
       </g>
-      {/* Crash burst where the box hits his helmet */}
-      <path d={burst(56, 46, 20, 10.5, 9)} fill={PAL.red} />
-      <path d={burst(56, 46, 10.5, 5, 9)} fill={PAL.yellow} />
+      {/* Where the box hits his helmet: short impact lines (style B: no comic crash star) */}
+      <Motion x={58} y={44} dir={-150} spread={110} n={4} len={9} gap={8} color={PAL.red} width={3.6} />
       {/* The falling box, tilted, coming down from above */}
       <g transform="rotate(28 76 34)">
         <Box x={64} y={18} w={26} h={22} depth={8} />

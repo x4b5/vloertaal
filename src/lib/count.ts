@@ -24,7 +24,7 @@ import { demoOn } from './demo';
 import { COUNTER_SITE, VIA } from './countSite';
 
 /** The owner's GoatCounter site; its root is also the dashboard. */
-export const COUNTER: string = (import.meta.env.VITE_COUNTER_URL as string | undefined) || COUNTER_SITE;
+export const COUNTER: string = (import.meta.env?.VITE_COUNTER_URL as string | undefined) || COUNTER_SITE;
 
 export type CountEvent = 'lesson-start' | 'lesson-quit' | 'lesson-done' | 'review-done' | 'unit-done'
   /** "Wat ken je al?" started and finished (src/components/Toets.tsx): with the version (a, b) as

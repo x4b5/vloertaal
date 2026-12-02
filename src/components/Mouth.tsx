@@ -6,28 +6,32 @@ import { endPose, mixPose, REST, wordSegments, type Klank, type MouthPose, type 
 
 /**
  * A mouth seen from the front, to show how a Dutch sound is made (src/content/klankMond.ts; the
- * owner's request, 4 November 2026). The lower half of a calm face in the cast's flat style
- * (src/components/Characters.tsx): Bram's skin with its one crisp shade on the right, the bottom
- * of the nose at the top, the lips, and inside the mouth only what matters for the sound: the
- * upper and lower front teeth and the tongue. No outlines; inner lines in the shape's own shade.
- * Friendly and schematic, never a realistic mouth: no gums, no throat, no wet shine.
+ * owner's request, 4 November 2026). The lower half of a calm face in the cast's flat style B
+ * "Volwassener" (src/components/Characters.tsx, docs/tekenstijl.md): Bram's skin with its one shade
+ * on the right following the cheek and the jaw, his squarer jaw and narrower chin, the bottom of
+ * the nose at the top, the lips, and inside the mouth only what matters for the sound: the upper
+ * and lower front teeth and the tongue. No outlines; inner lines in the shape's own shade.
+ * Schematic, never a realistic mouth: no gums, no throat, no wet shine.
  *
  * Coordinates: a 120 x 118 box, the mouth's centre at rest (60, 56). The jaw drops the lower lip
  * and the chin together (`open`); the upper lip barely moves, as in a real face.
  */
 
-const SKIN = '#f7c49b';
-const SKIN_SHADE = '#e2a376';
-/** The lips: the upper lip a step darker (it faces down, the light comes from the top left). */
-const LIP_UP = '#c9775c';
-const LIP_LOW = '#d98a6d';
-const LIP_LINE = '#a35a42';
+/** Bram's skin in style B (src/components/Characters.tsx, SKIN.bram in src/pictures/kit.tsx). */
+const SKIN = '#f0c19c';
+const SKIN_SHADE = '#d8a079';
+/** The lips: the upper lip a step darker (it faces down, the light comes from the top left); the
+ *  line between closed lips is the cast's lip line (Faces.tsx). A step calmer than before style B,
+ *  still clearly apart from the skin: the lips' shape is what the card teaches. */
+const LIP_UP = '#b8705b';
+const LIP_LOW = '#c98670';
+const LIP_LINE = '#9a5a48';
 /** Inside the mouth, the same dark as the cast's talking mouth (Faces.tsx MOUTH_DARK). */
-const INSIDE = '#4a2420';
-const TOOTH = '#fffaf2';
-const TOOTH_SHADE = '#e3d9c8';
-const TONGUE = '#e0756c';
-const TONGUE_SHADE = '#c85f58';
+const INSIDE = '#5a2a24';
+const TOOTH = '#fbf7f0';
+const TOOTH_SHADE = '#ddd4c5';
+const TONGUE = '#d97a6f';
+const TONGUE_SHADE = '#b95f57';
 
 const CX = 60;
 const CY = 56;
@@ -105,7 +109,10 @@ export function Mouth({ pose, size = 180, className }: { pose: MouthPose; size?:
   const { w, h, cm, top, bottom, tLow, chin } = g;
   const open = openingPath(g);
   const lips = lipsPaths(g, pose);
-  const face = `M2 -4H118V36C118 70 96 ${r(chin - 6)} 72 ${r(chin - 1)}Q60 ${r(chin + 1.6)} 48 ${r(chin - 1)}C24 ${r(chin - 6)} 2 70 2 36Z`;
+  // Style B: straight cheeks down to a jaw corner, and a narrower chin (Characters.tsx facePath).
+  const face = `M2 -4H118V40L117 52C115.5 68 106 ${r(chin - 13)} 84 ${r(chin - 3)}Q60 ${r(chin + 1.4)} 36 ${r(chin - 3)}C14 ${r(chin - 13)} 4.5 68 3 52L2 40Z`;
+  // The one shade on the right: the cheek, then along the jaw to the chin.
+  const shade = `M96 -4H122V124H70L${r(84 - 2)} ${r(chin - 3)}C98 ${r(chin - 16)} 101 70 100.4 52C100 34 98.6 12 96 -4Z`;
   const shown = h > 1.2;
   // Teeth: the front teeth only, hanging from under the upper lip and standing on the lower lip.
   const toothW = Math.min(w * 0.86, 12 * S);
@@ -124,12 +131,12 @@ export function Mouth({ pose, size = 180, className }: { pose: MouthPose; size?:
       {/* The lower face: cheeks, jaw and chin, with the cast's one shade on the right. */}
       <path d={face} fill={SKIN} />
       <g clipPath={`url(#mf-${id})`}>
-        <path d="M94 -4H120V120H90Z" fill={SKIN_SHADE} opacity=".55" />
+        <path d={shade} fill={SKIN_SHADE} opacity=".7" />
         {/* The chin's soft fold under the lower lip, which follows the jaw. */}
         <path d={`M${CX - 11} ${r(bottom + tLow + 9)}Q${CX} ${r(bottom + tLow + 5.5)} ${CX + 11} ${r(bottom + tLow + 9)}`} fill="none" stroke={SKIN_SHADE} strokeWidth="2" strokeLinecap="round" />
       </g>
-      {/* The bottom of the nose (the cast's nose line, larger). */}
-      <path d="M63.6 2L59.4 14.6Q61.6 17.4 66.6 15.8" fill="none" stroke={SKIN_SHADE} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      {/* The bottom of the nose (the cast's nose line, larger: down, and back to the light side). */}
+      <path d="M58.6 1L62.6 13.4Q60.6 16.4 55.2 15.6" fill="none" stroke={SKIN_SHADE} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
       {/* A crease at each corner when the lips are pulled wide and tight (ee). */}
       {spreadCrease > 0.05 && (
         <path
@@ -162,7 +169,7 @@ export function Mouth({ pose, size = 180, className }: { pose: MouthPose; size?:
       <path d={lips.lower} fill={LIP_LOW} />
       <path d={lips.upper} fill={LIP_UP} />
       {/* One soft light on the lower lip, top left. */}
-      <path d={`M${r(CX - Math.min(w, 14) * 0.7 - 2)} ${r(bottom + tLow * 0.62)}Q${r(CX - Math.min(w, 14) * 0.3 - 1)} ${r(bottom + tLow * 0.5)} ${r(CX - 1)} ${r(bottom + tLow * 0.55)}`} fill="none" stroke="#fff" strokeWidth="1.6" strokeLinecap="round" opacity=".32" />
+      <path d={`M${r(CX - Math.min(w, 14) * 0.7 - 2)} ${r(bottom + tLow * 0.62)}Q${r(CX - Math.min(w, 14) * 0.3 - 1)} ${r(bottom + tLow * 0.5)} ${r(CX - 1)} ${r(bottom + tLow * 0.55)}`} fill="none" stroke="#fff" strokeWidth="1.6" strokeLinecap="round" opacity=".24" />
       {/* Closed: the line between the lips. */}
       {!shown && <path d={`M${r(CX - w - 0.6)} ${r(cm)}Q${CX} ${r(cm + 1.6)} ${r(CX + w + 0.6)} ${r(cm)}`} fill="none" stroke={LIP_LINE} strokeWidth="1.8" strokeLinecap="round" />}
     </svg>

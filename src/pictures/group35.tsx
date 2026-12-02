@@ -102,21 +102,32 @@ export default {
     </g>
   ),
 
-  // "de vluchtroute": the escape route — a green route on the floor with white arrows on it,
-  // turning towards an open exit door. (The emergency exit itself is the green sign of group3.)
+  // "de vluchtroute": the escape route (style B, 2 December 2026) — a green route marked on the floor,
+  // with white arrows, that turns and runs to an open door with the green exit sign over it. A
+  // straight band with a square turn, no rounded tube. (The emergency exit itself is the green sign of
+  // group3; "ontruimen" is the people going out.)
   'w.vluchtroute': () => (
-    <g>
-      <path d="M26 106V62Q26 42 46 42H84" fill="none" stroke={PAL.greenShade} strokeWidth="22" strokeLinecap="round" strokeLinejoin="round" transform="translate(2 3)" />
-      <path d="M26 106V62Q26 42 46 42H84" fill="none" stroke={PAL.green} strokeWidth="22" strokeLinecap="round" strokeLinejoin="round" />
-      <g fill="none" stroke={PAL.white} strokeWidth="4.6" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M19 96L26 89L33 96" />
-        <path d="M19 76L26 69L33 76" />
-        <path d="M52 35L59 42L52 49" />
-        <path d="M70 35L77 42L70 49" />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The wall with the open door and its frame */}
+      <Shade color={PAL.steel} opacity={0.45} at={[112, 56, 8, 44]}>
+        <rect x="80" y="14" width="30" height="80" rx="1.5" fill={PAL.mist} />
+      </Shade>
+      <rect x="86" y="36" width="20" height="58" rx="1" fill={PAL.slate} />
+      <path d="M86 36L78 40V92L86 94Z" fill={PAL.paperShade} />
+      {/* The green exit sign over the door: an arrow into a doorway */}
+      <rect x="84" y="18" width="24" height="13" rx="1.5" fill={PAL.ok} />
+      <path d="M88 24.5H96" stroke={PAL.white} strokeWidth="2.6" />
+      <path d="M95 21L99 24.5L95 28Z" fill={PAL.white} stroke={PAL.white} strokeWidth="1.2" />
+      <path d="M101 28V21H105V28" fill="none" stroke={PAL.white} strokeWidth="1.8" />
+      {/* The route on the floor: up from the bottom, then right to the door */}
+      <path d="M18 108V66Q18 62 22 62H86V80H38V108Z" fill={PAL.okShade} transform="translate(0 3)" />
+      <path d="M18 108V66Q18 62 22 62H86V80H38V108Z" fill={PAL.ok} />
+      <g fill="none" stroke={PAL.white} strokeWidth="4.4">
+        <path d="M22 99L28 93L34 99" />
+        <path d="M22 84L28 78L34 84" />
+        <path d="M48 65L54 71L48 77" />
+        <path d="M64 65L70 71L64 77" />
       </g>
-      <rect x="88" y="16" width="22" height="50" rx="3" fill={PAL.mist} />
-      <rect x="93" y="22" width="12" height="44" rx="1.5" fill={PAL.greenShade} />
-      <Ground cx={99} cy={67} rx={12} ry={2.5} />
     </g>
   ),
 
@@ -133,16 +144,15 @@ export default {
     </g>
   ),
 
-  // "de verzamelplaats": the assembly point — the green sign on its post: people standing
-  // together in the middle, white arrows from the corners pointing at them.
+  // "de verzamelplaats": the assembly point — the green sign of ISO 7010 (E007) on its post: people
+  // standing together in the middle, white arrows from the corners pointing at them. The safety green
+  // of the other green signs (style B: PAL.ok, small corners).
   'w.verzamelplaats': () => (
     <g>
       <Ground cx={60} cy={106} rx={20} ry={3.5} />
       <rect x="56" y="76" width="8" height="30" rx="2" fill={PAL.steel} />
-      <rect x="16" y="18" width="88" height="62" rx="8" fill={PAL.greenShade} />
-      <Shade color={PAL.greenShade} opacity={0.8} at={[110, 46, 16, 40]}>
-        <rect x="16" y="14" width="88" height="62" rx="8" fill={PAL.green} />
-      </Shade>
+      <rect x="16" y="18" width="88" height="62" rx="3" fill={PAL.okShade} />
+      <rect x="16" y="14" width="88" height="62" rx="3" fill={PAL.ok} />
       <Figure x={46} y={54} s={0.9} />
       <Figure x={60} y={52} />
       <Figure x={74} y={54} s={0.9} />
@@ -184,22 +194,36 @@ export default {
     </g>
   ),
 
-  // "de brandblusser": the fire extinguisher — a red bottle with a label, the black hose at the
-  // side, the valve and its handle on top.
+  // "de brandblusser": the fire extinguisher (style B, 2 December 2026) — a red cylinder with domed
+  // shoulders on a black foot, a label, and what tells it from a bottle or a gas cylinder: the valve
+  // with its pressure gauge (a green field and a needle), the carrying handle with the squeeze lever
+  // over it, and the black hose with its nozzle down the side.
   'w.brandblusser': () => (
-    <g>
-      <Ground cx={58} cy={106} rx={28} ry={4} />
-      <path d="M54 27Q32 28 31 50V70" fill="none" stroke={PAL.ink} strokeWidth="6" strokeLinecap="round" />
-      <rect x="26" y="68" width="10" height="16" rx="3" fill={PAL.slateDark} />
-      <Shade color={PAL.redShade} opacity={1} at={[84, 70, 12, 46]}>
-        <rect x="42" y="34" width="38" height="72" rx="15" fill={PAL.red} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={60} cy={106} rx={30} ry={4} />
+      {/* The hose from the valve, down the side, and the nozzle */}
+      <path d="M67 22Q88 22 88 46V74" fill="none" stroke={PAL.slate} strokeWidth="5.4" />
+      <path d="M67 20.4Q86.4 20.4 86.4 46V72" fill="none" stroke={PAL.steelDark} strokeWidth="1.4" />
+      <path d="M84 72H92L90 88H86Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="1.5" />
+      <path d="M85.4 74L87 86" stroke={PAL.steelDark} strokeWidth="1.4" />
+      {/* The body: domed shoulders, a black foot */}
+      <Shade color={PAL.redShade} opacity={1} at={[80, 70, 10, 46]}>
+        <path d="M42 48Q42 36 54 34H66Q78 36 78 48V100Q78 104 74 104H46Q42 104 42 100Z" fill={PAL.red} />
       </Shade>
-      <rect x="49" y="58" width="24" height="26" rx="3" fill={PAL.paper} />
-      <path d="M53 66H69M53 73H64" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
-      <rect x="53" y="22" width="16" height="14" rx="3" fill={PAL.slate} />
-      <path d="M60 22L88 14" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      <path d="M62 29L86 31" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <Shine d="M47 46V94" width={4} opacity={0.5} />
+      <rect x="42" y="98" width="36" height="7" rx="1.5" fill={PAL.slate} />
+      {/* The label */}
+      <rect x="48" y="58" width="24" height="26" rx="1.5" fill={PAL.paper} />
+      <path d="M52 64H68M52 70H68M52 76H62" stroke={PAL.line} strokeWidth="2.2" />
+      {/* The valve, the handle and the squeeze lever over it */}
+      <rect x="52" y="18" width="16" height="17" rx="1.5" fill={PAL.slate} />
+      <path d="M53 23H33" stroke={PAL.steelDark} strokeWidth="5" />
+      <path d="M57 17L35 11" stroke={PAL.steel} strokeWidth="5" />
+      {/* The pressure gauge on the valve */}
+      <circle cx="60" cy="27" r="6.6" fill={PAL.steel} />
+      <circle cx="60" cy="27" r="4.8" fill={PAL.white} />
+      <path d="M56.4 25.4A4 4 0 0 1 63.6 25.4" fill="none" stroke={PAL.ok} strokeWidth="2" strokeLinecap="butt" />
+      <path d="M60 28L62.6 24.4" stroke={PAL.ink} strokeWidth="1.4" />
+      <Shine d="M47 46V94" width={3.6} opacity={0.5} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

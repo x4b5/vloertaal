@@ -8,23 +8,24 @@ import type { MouthPose } from '../content/klankMond';
  * What it shows is what the front cannot: where the tongue is (high or low, front or back), its
  * tip up behind the upper teeth (t, d, n, l, s), its back up against the soft palate (k, ng), and
  * the lips from the side (closed for m, pushed forward for oe, the lower lip at the upper teeth
- * for f). The same flat style and skin as the front view: no outlines, the inside dark, the
+ * for f). The same flat style B and skin as the front view: no outlines, the inside dark, the
  * tongue pink, the palate a thin pink line.
  *
  * Coordinates: the same 120 x 118 box. The upper jaw stands still; the lower jaw (lower lip,
  * lower teeth, chin, tongue) turns down round the jaw joint (PIVOT) as the mouth opens (`open`).
  */
 
-const SKIN = '#f7c49b';
-const SKIN_SHADE = '#e2a376';
-const LIP_UP = '#c9775c';
-const LIP_LOW = '#d98a6d';
-const INSIDE = '#4a2420';
-const TOOTH = '#fffaf2';
-const TONGUE = '#e0756c';
-const TONGUE_SHADE = '#c85f58';
+/** The same colours as the front view (Mouth.tsx): Bram's skin in style B, the calmer lips and tongue. */
+const SKIN = '#f0c19c';
+const SKIN_SHADE = '#d8a079';
+const LIP_UP = '#b8705b';
+const LIP_LOW = '#c98670';
+const INSIDE = '#5a2a24';
+const TOOTH = '#fbf7f0';
+const TONGUE = '#d97a6f';
+const TONGUE_SHADE = '#b95f57';
 /** The roof of the mouth: a pink line along the palate. */
-const PALATE = '#e9a19a';
+const PALATE = '#e3a59c';
 
 /** The jaw joint, and how far the jaw turns down at `open` 1 (aa), in degrees. */
 const PIVOT = { x: 96, y: 36 };

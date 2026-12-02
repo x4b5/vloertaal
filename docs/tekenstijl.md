@@ -25,6 +25,25 @@ red, terracotta) a step calmer, silver tape on every hi-vis vest and work suit, 
 and the boot of "onder de knie" from the gear. Step 4 (2 December 2026, the owner's "yes" to the
 comparison sheet): the cast itself, see "The cast in style B" below.
 
+### Safety signs (style B, round 6: the safety units, 2 December 2026)
+
+Where a picture is a sign, draw the real ISO 7010 shape and colour, without text:
+
+- **Warning**: a yellow triangle, point up, a black edge and a black symbol ("pas op": `!`, "hoogspanning":
+  a bolt). Since style B a thin yellow rim outside the black edge, as on printed signs, so the edge also
+  reads on the dark card.
+- **Mandatory**: a blue disc with a thin white rim and a white or real-colour symbol ("de oordoppen").
+- **Prohibition**: a red ring with the red bar from top left to bottom right over a black symbol
+  ("verboden toegang").
+- **Emergency / first aid**: a green square or oblong in the safety green `PAL.ok`, small corners, white
+  symbol ("de nooduitgang", "de pijl", "de EHBO", "de verzamelplaats").
+- **Hazard symbol of a substance** (GHS): a red diamond on white with a black symbol ("giftig", "bijtend").
+
+A sign and the thing it stands for get different pictures: "de EHBO" is the green sign with the cross,
+"de EHBO-doos" the green case with its handle; "de pijl" is the arrow alone, "de nooduitgang" the figure
+running to the door; "pas op" is the warning triangle, "gevaarlijk" the skull on a plate with hazard
+stripes.
+
 ## Canvas
 
 - `viewBox="0 0 120 120"`, square. A picture is a function returning a `<g>…</g>`. `WordPicture` adds the `<svg>` and `aria-hidden`.

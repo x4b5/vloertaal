@@ -14,10 +14,13 @@
  *   public/favicon-32.png, favicon-16.png    small drawing
  *   public/favicon.ico                       small drawing at 16, 32 and 48
  *
- * and puts the full head into index.html's splash (the .boot-label svg), so the first paint shows
- * the same logo as the app. Usage: `npx vite` in one terminal, then `node scripts/icons/make-icons.cjs`.
+ * and then rewrites index.html's static start screen (`npm run splash`, scripts/splash-html.ts):
+ * its boot cast draws the same LogoMark busts, so the first paint keeps showing the logo as the app
+ * draws it. Usage: `npx vite` in one terminal, then `node scripts/icons/make-icons.cjs`
+ * (`--base=http://localhost:5174` for a dev server on another port).
  */
 const fs = require('fs');
+const { execFileSync } = require('child_process');
 const path = require('path');
 let playwright;
 try { playwright = require('playwright'); } catch { playwright = require('/opt/node22/lib/node_modules/playwright'); }
@@ -100,13 +103,7 @@ function ico(images) {
   fs.writeFileSync(pub('favicon.ico'), ico(icoImages));
   console.log('wrote public/favicon.ico 16/32/48');
 
-  // index.html: the splash shows the full head at 64 px.
-  const indexPath = path.join(root, 'index.html');
-  const html = fs.readFileSync(indexPath, 'utf8');
-  const splash = svgs.full.replace('<svg xmlns="http://www.w3.org/2000/svg" ', '<svg width="64" height="64" aria-hidden="true" focusable="false" ');
-  const next = html.replace(/(<div class="boot-label" role="img" aria-label="Vloertaal">)<svg[\s\S]*?<\/svg>/, `$1${splash}`);
-  if (next === html && !html.includes(splash)) throw new Error('index.html: splash logo not found');
-  fs.writeFileSync(indexPath, next);
-  console.log('updated index.html splash');
   await browser.close();
+  // index.html: the start screen (the four busts of the boot cast) from src/components/Splash.tsx.
+  execFileSync(process.execPath, [path.join(root, 'node_modules', 'tsx', 'dist', 'cli.mjs'), 'scripts/splash-html.ts'], { cwd: root, stdio: 'inherit' });
 })().catch((e) => { console.error(e); process.exit(1); });
