@@ -3,30 +3,34 @@ import { Hand, PAL, SKIN, Shine } from '../kit';
 
 const SK = SKIN.bram;
 
+/** One turn of gauze round the hand: from its left edge (24, y) up a little to the right edge (69). */
+const turn = (y: number, h = 11) => `M24 ${y}Q46 ${y + 2} 69 ${y - 8}V${y - 8 + h}Q46 ${y + 2 + h} 24 ${y + h}Z`;
+/** The right third of a turn, where it goes round the side of the hand, out of the light. */
+const side = (y: number, h = 11) => `M56 ${y - 2.4}Q63 ${y - 4.6} 69 ${y - 8}V${y - 8 + h}Q63 ${y - 4.6 + h} 56 ${y - 2.4 + h}Z`;
+
 export default {
-  // "het verband": the bandage — an open hand with its palm and wrist wrapped in white gauze bands, and the
-  // rest of the roll hanging at the side on its loose end.
+  // "het verband": the bandage (style B, 2 December 2026) — an open hand whose palm and wrist are wrapped in
+  // turns of white gauze that go round it on a slant, each turn over the one before (a grey edge under
+  // it, a grey side where it goes round the hand); the top turn runs off to the roll of gauze at the side.
+  // Turns that follow the hand, no longer flat white blocks sticking out on both sides.
   'w.verband': () => (
-    <g>
-      <Hand pose="open" x={50} y={106} scale={1.35} skin={SK} sleeve={[PAL.blue, PAL.blueShade]} />
-      {/* Loose end to the roll */}
-      <path d="M66 96Q84 98 88 84" stroke={PAL.paperShade} strokeWidth="9" fill="none" />
-      <path d="M66 94Q82 96 86 84" stroke={PAL.white} strokeWidth="7" fill="none" />
-      {/* The roll, standing on its side */}
-      <ellipse cx="92" cy="78" rx="14" ry="14" fill={PAL.paperShade} />
-      <ellipse cx="90" cy="76" rx="14" ry="14" fill={PAL.white} />
-      <circle cx="90" cy="76" r="9" fill="none" stroke={PAL.paperShade} strokeWidth="1.6" />
-      <circle cx="90" cy="76" r="4" fill={PAL.mist} />
-      <Shine d="M80 70Q82 65 87 63" color={PAL.ice} width={2.4} opacity={0.9} />
-      {/* Gauze bands round the palm and wrist (slanted, overlapping) */}
-      {[[76, -5], [87, 4], [98, -3]].map(([y, r]) => (
-        <g key={y} transform={`rotate(${r} 50 ${y})`}>
-          <rect x="29" y={y - 6} width="43" height="13" rx="4" fill={PAL.paperShade} />
-          <rect x="29" y={y - 7} width="43" height="11" rx="4" fill={PAL.white} />
-          <path d={`M36 ${y - 1}H64`} stroke={PAL.paperShade} strokeWidth="1.3" strokeLinecap="round" strokeDasharray="2 3" />
+    <g strokeLinejoin="round">
+      <Hand pose="open" x={46} y={116} scale={1.6} skin={SK} />
+      {/* The roll, standing on its side, and the loose end from the top turn to it */}
+      <path d="M66 70L90 64V78L66 81Z" fill={PAL.paperShade} />
+      <ellipse cx="96" cy="66" rx="14" ry="14" fill={PAL.line} />
+      <ellipse cx="94" cy="64" rx="14" ry="14" fill={PAL.paper} />
+      <circle cx="94" cy="64" r="9" fill="none" stroke={PAL.paperShade} strokeWidth="1.8" />
+      <circle cx="94" cy="64" r="3.8" fill={PAL.mist} />
+      {/* The turns round the palm and the wrist, the lowest first */}
+      {[110, 100, 90, 80].map((y) => (
+        <g key={y}>
+          <path d={turn(y)} fill={PAL.line} transform="translate(0 2.6)" />
+          <path d={turn(y)} fill={PAL.paper} />
+          <path d={side(y)} fill={PAL.paperShade} />
         </g>
       ))}
-      
+      <Shine d="M28 84Q38 85 46 84" color={PAL.ice} width={2.4} opacity={0.9} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

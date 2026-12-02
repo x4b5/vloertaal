@@ -1,24 +1,18 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { PAL, Shine } from '../kit';
 
 export default {
-  // "de EHBO": first aid — a green first-aid case standing on the floor, with its dark handle on top, the
-  // lid seam, and a big white cross on the front.
+  // "de EHBO": first aid (style B, 2 December 2026) — the green first-aid sign of ISO 7010 (E003): a
+  // green square with a white cross, as on the wall at the first-aid post. Until then a green case, the
+  // same picture as "de EHBO-doos" (group19); now the sign, so the two words each have their own.
   'w.ehbo': () => (
     <g strokeLinejoin="round">
-      <Ground cx={60} cy={104} rx={46} ry={5} />
-      {/* The handle */}
-      <path d="M44 34V26Q44 20 50 20H70Q76 20 76 26V34" fill="none" stroke={PAL.slateDark} strokeWidth="7" strokeLinecap="round" />
-      {/* The case */}
-      <Shade color={PAL.greenShade} opacity={1} at={[112, 70, 16, 44]}>
-        <rect x="12" y="32" width="96" height="70" rx="10" fill={PAL.green} />
-      </Shade>
-      <path d="M12 46H108" stroke={PAL.greenShade} strokeWidth="2.4" />
-      <rect x="22" y="42" width="8" height="8" rx="2" fill={PAL.slate} />
-      <rect x="90" y="42" width="8" height="8" rx="2" fill={PAL.slate} />
-      <Shine d="M18 58V82" width={3.4} opacity={0.5} />
+      {/* The depth edge and the green plate */}
+      <rect x="16" y="16" width="88" height="88" rx="3" fill={PAL.okShade} transform="translate(0 4)" />
+      <rect x="16" y="16" width="88" height="88" rx="3" fill={PAL.ok} />
       {/* The white cross */}
-      <path d="M52 54H68V64H78V80H68V90H52V80H42V64H52Z" fill={PAL.white} stroke={PAL.white} strokeWidth="2" />
+      <path d="M50 28H70V50H92V70H70V92H50V70H28V50H50Z" fill={PAL.white} />
+      <Shine d="M22 26V44" width={3} opacity={0.4} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

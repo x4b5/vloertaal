@@ -7,9 +7,11 @@ export default {
   // 29 November 2026 the same triangle with an exclamation mark was "het waarschuwingsbord".)
   'w.hoogspanning': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The depth edge, the black edge and the yellow field */}
-      <path d="M60 18L106 100H14Z" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="12" transform="translate(0 4)" />
-      <path d="M60 18L106 100H14Z" fill={PAL.ink} stroke={PAL.ink} strokeWidth="12" />
+      {/* The depth edge, a thin yellow rim (so the black edge also reads on the dark card; style B, 2
+          December 2026, like "pas op"), the black edge and the yellow field */}
+      <path d="M60 18L105 98H15Z" fill={PAL.yellowDark} stroke={PAL.yellowDark} strokeWidth="17" transform="translate(0 3.5)" />
+      <path d="M60 18L105 98H15Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="17" />
+      <path d="M60 18L105 98H15Z" fill={PAL.ink} stroke={PAL.ink} strokeWidth="10" />
       <path d="M60 32L94 93H26Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="5" />
       <path d="M77 62L94 93H60Z" fill={PAL.yellowShade} opacity=".55" />
       {/* The lightning bolt: down to the left, with an arrowhead at its end */}
