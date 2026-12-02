@@ -169,7 +169,11 @@ splash and the app icons.
 - **No letters or numbers.** Show meaning with shapes. Paper, labels and signs get grey lines (`#9aa5ab`), not words. A clock shows time with its hands, without numbers.
 - `?` and `!` are allowed as shapes (`QuestionMark`, `ExclaimMark`). They are drawn, not typed. Never use `<text>`.
 - Only if a word cannot be shown without it (for example a sign), use at most one short **Dutch** word, drawn in the app's font weight. Avoid it if you can.
-- **Numbers are the one exception** (4 November 2026): a number word ("dertien", "zevenenveertig", l.counting) cannot be shown without its digits, so it is a yellow label with the digits drawn as strokes (`src/pictures/group35.tsx`, like the 🔢 tiles of `e.cijfers`). All number labels look the same apart from the digits, so a picture choice (13 or 30?) is decided by the number alone. Never put digits in any other picture.
+- **Numbers are the one exception**, in exactly two cases:
+  - **Number words** (4 November 2026): a number word ("dertien", "zevenenveertig", l.counting) cannot be shown without its digits, so it is a yellow label with the digits drawn as strokes (`src/pictures/group35.tsx`, like the 🔢 tiles of `e.cijfers`). All number labels look the same apart from the digits, so a picture choice (13 or 30?) is decided by the number alone.
+  - **A house number** (2 December 2026, the owner's choice): "het huisnummer" is the blue enamel number plate next to a front door with the number 12 in white strokes, the same strokes as the labels (`src/pictures/basis/huisnummer.tsx`). Without digits the plate read as a wall socket or a blank sign.
+
+  Digits are always drawn as strokes, never as `<text>`. Never put digits in any other picture.
 
 ## Do / don't
 
