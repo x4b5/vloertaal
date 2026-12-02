@@ -1,5 +1,6 @@
 import { useId, type CSSProperties, type ReactNode } from 'react';
-import { Boot, Capsule, MascotHead, Mitt, r1, type HeadId, type MitKind, type V } from './Mascot';
+import { Boot, Capsule, MascotHead, r1, type HeadId, type MitKind, type V } from './Mascot';
+import { Hand, PAL, SKIN } from '../pictures/kit';
 import { FlameArt } from "./StreakArt";
 
 /**
@@ -61,50 +62,51 @@ interface Outfit {
 const slimTorso = (sh: number, hip: number, top: number, bottom: number) =>
   `M${-hip} ${bottom}L${-sh} ${top + 10}Q${-sh + 0.6} ${top + 1.5} ${-sh + 9} ${top}H${sh - 9}` +
   `Q${sh - 0.6} ${top + 1.5} ${sh} ${top + 10}L${hip} ${bottom}Z`;
-const BRAM_TORSO = slimTorso(20, 15.5, -47, 11);
-const JADA_TORSO = slimTorso(17, 13.5, -41, 10);
+const BRAM_TORSO = slimTorso(21.5, 16, -47, 11);
+const JADA_TORSO = slimTorso(18, 14, -41, 10);
 /** The one crisp shade on the right of the clothes (light from the top left). */
 const torsoShade = (x0: number, x1: number) => <path d={`M${x0} -60H34V20H${x1}Z`} fill="#000" opacity=".13" />;
 
 const OUTFITS: Record<HeadId, Outfit> = {
   bram: {
-    skin: '#f7c49b',
-    shade: '#e2a376',
-    sleeve: '#1a86d8',
-    leg: '#2d4f78',
-    shoe: '#8a5a2b',
+    skin: SKIN.bram[0],
+    shade: SKIN.bram[1],
+    sleeve: PAL.blue,
+    leg: PAL.navy,
+    shoe: PAL.brown,
     arm: [22, 20, 10],
     legs: [17, 15, 12.5],
-    shoulder: [17.5, -39],
+    shoulder: [18.5, -39],
     hip: [8, 4],
     neck: -44,
     headScale: 0.92,
     torsoPath: BRAM_TORSO,
     torso: (
       <>
-        {/* Hi-vis vest over a blue work shirt, the same blocks as the lesson Bram. */}
-        <path d={BRAM_TORSO} fill="#ff7a00" />
-        <path d="M-8.5 -48L0 -32.5L8.5 -48Z" fill="#1a86d8" />
-        <path d="M-7.6 -47.4L0 -41.6L-3.6 -38.6ZM7.6 -47.4L0 -41.6L3.6 -38.6Z" fill="#5fb8f5" />
-        <path d="M-10 -46V-20M10 -46V-20" stroke="#eef5f7" strokeWidth="3.6" />
-        <rect x="-24" y="-21" width="48" height="4.4" fill="#eef5f7" />
-        <path d="M0 -32.5V-3" stroke="#d96500" strokeWidth="1.4" />
-        <rect x="4.5" y="-31" width="7" height="5.6" rx=".8" fill="#e86e00" />
-        <rect x="-24" y="-3" width="48" height="16" fill="#2d4f78" />
-        <rect x="-24" y="-3" width="48" height="2.2" fill="#24405f" />
+        {/* Hi-vis vest over a blue work shirt, as on the lesson Bram: silver braces and band. */}
+        <path d={BRAM_TORSO} fill={PAL.orange} />
+        <path d="M-8.5 -48L0 -32.5L8.5 -48Z" fill={PAL.blue} />
+        <path d="M-7.6 -47.4L0 -41.6L-3.6 -38.6ZM7.6 -47.4L0 -41.6L3.6 -38.6Z" fill={PAL.blueLight} />
+        <path d="M-11 -46V-20M11 -46V-20" stroke={PAL.silver} strokeWidth="3.6" />
+        <rect x="-24" y="-21" width="48" height="4.4" fill={PAL.silver} />
+        <rect x="-24" y="-17.8" width="48" height="1.2" fill={PAL.silverShade} />
+        <path d="M0 -32.5V-3" stroke={PAL.orangeShade} strokeWidth="1.4" />
+        <rect x="4.5" y="-31" width="7" height="5.6" rx=".8" fill={PAL.orangeShade} />
+        <rect x="-24" y="-3" width="48" height="16" fill={PAL.navy} />
+        <rect x="-24" y="-3" width="48" height="2.2" fill={PAL.navyShade} />
       </>
     ),
   },
   jada: {
-    skin: '#8d5536',
-    shade: '#6e3f25',
-    sleeve: '#ffc929',
+    skin: SKIN.jada[0],
+    shade: SKIN.jada[1],
+    sleeve: PAL.yellow,
     bare: true,
-    leg: '#1592db',
-    shoe: '#c2412d',
+    leg: PAL.blue,
+    shoe: PAL.redShade,
     arm: [19, 18, 8.5],
     legs: [14, 13, 11],
-    shoulder: [14.5, -33.5],
+    shoulder: [15.5, -33.5],
     hip: [6.5, 4],
     neck: -38,
     headScale: 0.8,
@@ -112,14 +114,14 @@ const OUTFITS: Record<HeadId, Outfit> = {
     torso: (
       <>
         {/* Yellow tee under blue dungarees: a bib, two straps and the trousers block. */}
-        <path d={JADA_TORSO} fill="#ffc929" />
-        <path d="M-5.6 -41.6L0 -37.4L5.6 -41.6" fill="none" stroke="#e0a800" strokeWidth="1.6" strokeLinejoin="round" />
-        <path d="M-12.6 -40L-9 -24M12.6 -40L9 -24" stroke="#1592db" strokeWidth="3.6" />
-        <rect x="-10" y="-25" width="20" height="24" fill="#1592db" />
-        <rect x="-10.6" y="-26.4" width="3.4" height="3.4" rx=".7" fill="#ffc414" />
-        <rect x="7.2" y="-26.4" width="3.4" height="3.4" rx=".7" fill="#ffc414" />
-        <rect x="-5" y="-19" width="10" height="6" rx=".8" fill="#0f73ae" />
-        <rect x="-22" y="-4" width="44" height="16" fill="#1592db" />
+        <path d={JADA_TORSO} fill={PAL.yellow} />
+        <path d="M-5.6 -41.6L0 -37.4L5.6 -41.6" fill="none" stroke={PAL.yellowShade} strokeWidth="1.6" strokeLinejoin="round" />
+        <path d="M-12.6 -40L-9 -24M12.6 -40L9 -24" stroke={PAL.blue} strokeWidth="3.6" />
+        <rect x="-10" y="-25" width="20" height="24" fill={PAL.blue} />
+        <rect x="-10.6" y="-26.4" width="3.4" height="3.4" rx=".7" fill={PAL.brass} />
+        <rect x="7.2" y="-26.4" width="3.4" height="3.4" rx=".7" fill={PAL.brass} />
+        <rect x="-5" y="-19" width="10" height="6" rx=".8" fill={PAL.blueShade} />
+        <rect x="-22" y="-4" width="44" height="16" fill={PAL.blue} />
       </>
     ),
   },
@@ -159,17 +161,18 @@ function Arm({ o, pose, side, cls, seg }: { o: Outfit; pose: ActionPose; side: '
   if (seg === 'upper') {
     return (
       <g className={`fig-arm ${cls}`} style={origin(S)}>
-        <Capsule a={S} b={E} w={w} fill={o.bare ? o.skin : o.sleeve} />
-        {o.bare && <Capsule a={S} b={go(S, U * 0.42, spec.a)} w={w * 1.18} fill={o.sleeve} />}
+        <Capsule a={S} b={E} w={w * 1.1} w2={w * 0.92} fill={o.bare ? o.skin : o.sleeve} />
+        {o.bare && <Capsule a={S} b={go(S, U * 0.42, spec.a)} w={w * 1.3} w2={w * 1.2} fill={o.sleeve} />}
       </g>
     );
   }
   return (
     <g className={`fig-arm ${cls}`} style={origin(S)}>
-      <Capsule a={E} b={W} w={w} fill={o.bare ? o.skin : o.sleeve} />
+      <Capsule a={E} b={W} w={w * 0.92} w2={w * 0.78} fill={o.bare ? o.skin : o.sleeve} />
       <g className="fig-hand" style={origin(W)}>
         <g transform={`translate(${r1(W[0])} ${r1(W[1])}) rotate(${spec.e}) scale(1 ${spec.flip ? -1 : 1})`}>
-          <Mitt kind={spec.hand} w={w} skin={o.skin} shade={o.shade} />
+          {/* The word pictures' hand: along the forearm, thumb up for a thumb up whatever the arm does */}
+          <Hand pose={spec.hand} x={0} y={0} rotate={spec.hand === 'thumb' ? -spec.e : 90} scale={r1(w / 17)} skin={[o.skin, o.shade]} mirror />
         </g>
       </g>
     </g>
@@ -185,8 +188,8 @@ function Leg({ o, pose, side, cls }: { o: Outfit; pose: ActionPose; side: 'L' | 
   const f = pose.facing[side === 'L' ? 0 : 1];
   return (
     <g className={`fig-leg ${cls}`} style={origin(H)}>
-      <Capsule a={H} b={K} w={w} fill={o.leg} />
-      <Capsule a={K} b={A} w={w} fill={o.leg} />
+      <Capsule a={H} b={K} w={w * 1.08} w2={w * 0.94} fill={o.leg} />
+      <Capsule a={K} b={A} w={w * 0.94} w2={w * 0.84} fill={o.leg} />
       <g transform={`translate(${r1(A[0])} ${r1(A[1])}) rotate(${r1(spec.s - 90)}) scale(${f} 1)`}>
         <Boot w={w} fill={o.shoe} />
       </g>

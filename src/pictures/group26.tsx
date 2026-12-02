@@ -83,7 +83,7 @@ function BellyView() {
     <g>
       {/* Yellow shirt, the blue bib of the overalls over the belly, straps */}
       <Shade color={PAL.yellowShade} opacity={0.9} at={[96, 84, 12, 44]}>
-        <path d="M32 68Q32 52 46 50H74Q88 52 88 68L90 124H30Z" fill="#ffc929" />
+        <path d="M32 68Q32 52 46 50H74Q88 52 88 68L90 124H30Z" fill="#f0bb22" />
       </Shade>
       <path d="M38 72H82L84 124H36Z" fill={PAL.sky} />
       <path d="M76 72H82L84 124H78Z" fill={PAL.skyShade} />
@@ -91,7 +91,7 @@ function BellyView() {
       <rect x="39" y="70" width="5" height="5" rx="1" fill={PAL.yellow} />
       <rect x="76" y="70" width="5" height="5" rx="1" fill={PAL.yellow} />
       {/* Arms: short sleeves, bare arms down the sides */}
-      <rect x="24" y="54" width="15" height="18" rx="7" fill="#ffc929" />
+      <rect x="24" y="54" width="15" height="18" rx="7" fill="#f0bb22" />
       <rect x="81" y="54" width="15" height="18" rx="7" fill={PAL.yellowShade} />
       <rect x="25" y="62" width="12" height="34" rx="6" fill={skin} transform="rotate(4 31 62)" />
       <rect x="83" y="62" width="12" height="34" rx="6" fill={skinShade} transform="rotate(-4 89 62)" />

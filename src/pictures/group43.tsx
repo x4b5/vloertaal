@@ -1,7 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Bust } from './bust';
-import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle, r1, type Pt } from './kit';
+import { Arrow, BUST_SLEEVE, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle, limb, r1, type Pt } from './kit';
 
 /**
  * Word pictures, group 43 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -23,29 +23,20 @@ import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle, r1, type P
  *    orange arrow down): the pair differs in posture, arrow direction and arrow colour.
  */
 
-/** Sleeve and cuff colour per cast member (as on their busts). */
-const SLEEVE: Record<CharacterId, [string, string]> = {
-  bram: [PAL.blue, PAL.blueShade],
-  amina: ['#2f8f3e', '#23722f'],
-  henk: ['#2d5a92', PAL.navyShade],
-  jada: ['#ffc929', PAL.yellowShade],
-};
-
 /** Extra art in the bust's own 120 x 134 box (see Bust: the same placing). */
 function OnBust({ x, y, scale, children }: { x: number; y: number; scale: number; children: ReactNode }) {
   return <g transform={`translate(${r1(x)} ${r1(y)}) scale(${scale}) translate(-60 -134)`}>{children}</g>;
 }
 
-/** A forearm from a to b in a sleeve, with a darker cuff at b (bust box units). */
+/** A forearm from a to b in a sleeve, with a darker cuff at b (bust box units): tapered, as on the busts. */
 function Forearm({ who, a, b, t = 13 }: { who: CharacterId; a: Pt; b: Pt; t?: number }) {
   const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
-  const ang = (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI;
+  const c: Pt = [b[0] - ((b[0] - a[0]) * 5) / len, b[1] - ((b[1] - a[1]) * 5) / len];
   const bare = who === 'jada';
   return (
-    <g transform={`translate(${r1(a[0])} ${r1(a[1])}) rotate(${r1(ang)})`}>
-      <rect x={-t / 2} y={-t / 2} width={r1(len + t / 2)} height={t} rx={t / 2} fill={bare ? SKIN[who][0] : SLEEVE[who][0]} />
-      {!bare && <rect x={r1(len - 5)} y={-t / 2} width="5" height={t} fill={SLEEVE[who][1]} />}
-      <rect x={-t / 2} y={r1(t * 0.1)} width={r1(len + t / 2)} height={r1(t * 0.4)} fill="#000" opacity=".1" />
+    <g>
+      <path d={limb(a, b, t, t * 0.82)} fill={bare ? SKIN[who][0] : BUST_SLEEVE[who][0]} />
+      {!bare && <path d={limb(c, b, t * 0.85, t * 0.82)} fill={BUST_SLEEVE[who][1]} />}
     </g>
   );
 }
@@ -150,8 +141,8 @@ export default {
     <g>
       <Bust who="bram" x={52} y={128} scale={0.92} emotion="sick" tilt={-5} bold />
       <OnBust x={52} y={128} scale={0.92}>
-        <ellipse cx="46" cy="70" rx="7" ry="5.5" fill={PAL.leaf} opacity=".75" />
-        <ellipse cx="73" cy="67" rx="6.5" ry="5" fill={PAL.leaf} opacity=".75" />
+        <ellipse cx="49" cy="70.5" rx="5.6" ry="4.6" fill={PAL.leaf} opacity=".75" />
+        <ellipse cx="71" cy="68" rx="5.4" ry="4.4" fill={PAL.leaf} opacity=".75" />
         <Forearm who="bram" a={[98, 134]} b={[81, 83]} />
         {/* The hand flat over the mouth, fingers across it */}
         <g transform="translate(80 77) rotate(174) scale(1.12)">

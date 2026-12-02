@@ -54,9 +54,9 @@ export default {
       {/* The operator from behind: shoulders, back of the head */}
       <path d="M40 92Q40 70 52 66H68Q80 70 80 92Z" fill={PAL.blue} />
       <path d="M70 67Q80 70 80 92H72Z" fill={PAL.blueShade} />
-      <rect x="55" y="58" width="10" height="10" rx="3" fill="#d9946c" />
-      <circle cx="49" cy="54" r="3.4" fill="#f0b791" />
-      <circle cx="71" cy="54" r="3.4" fill="#d9946c" />
+      <rect x="55" y="58" width="10" height="10" rx="3" fill="#cf9470" />
+      <circle cx="49" cy="54" r="3.4" fill="#ebb590" />
+      <circle cx="71" cy="54" r="3.4" fill="#cf9470" />
       <circle cx="60" cy="50" r="11.5" fill={PAL.brown} />
       <path d="M66 41Q72 46 71 55Q68 60 62 61Z" fill="#000" opacity=".18" />
       {/* The chair back in front of him */}

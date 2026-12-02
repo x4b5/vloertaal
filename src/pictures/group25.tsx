@@ -194,7 +194,7 @@ export default {
       <Bust who="amina" x={46} y={120} scale={0.84} />
       {/* Her forearm comes up from below */}
       <Move kind="from" dx={10} dy={28} once>
-      <path d="M108 130L84 58" stroke="#2f8f3e" strokeWidth="13" strokeLinecap="round" />
+      <path d="M108 130L84 58" stroke="#357646" strokeWidth="13" strokeLinecap="round" />
       {/* The bottle, its cap at her lips, tipped up */}
       <g transform="translate(56 73) rotate(-34)">
         <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.blue} />
@@ -322,7 +322,7 @@ export default {
       <rect x="45" y="44" width="10" height="22" rx="3" fill={PAL.red} />
       <Move kind="from" dy={-30} once>
         <Wrench x={66} y={42} rotate={-90} len={44} />
-        <Hand pose="hold" x={80} y={28} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={['#2d5a92', PAL.navyShade]} />
+        <Hand pose="hold" x={80} y={28} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
       </Move>
       <Shade color={PAL.blueShade} opacity={1} at={[106, 86, 16, 30]}>
         <path d="M18 62H102L98 104H22Z" fill={PAL.blue} />
@@ -841,7 +841,7 @@ export default {
       <path d="M48 22H46Q22 22 22 46V48H48Z" fill={PAL.sky} />
       <rect x="47" y="30" width="6" height="12" rx="3" fill={PAL.slate} />
       <Move kind="from" dx={8} dy={-18}>
-        <Hand pose="point" x={70} y={58} rotate={-50} scale={0.72} skin={SKIN.henk} sleeve={['#2d5a92', PAL.navyShade]} />
+        <Hand pose="point" x={70} y={58} rotate={-50} scale={0.72} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
       </Move>
       <Move kind="show">
         <Motion x={34} y={30} dir={-135} spread={80} n={3} len={7} gap={12} color={PAL.sky} width={3} />

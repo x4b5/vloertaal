@@ -22,7 +22,7 @@ export default {
         <circle cx="59" cy="60" r="8" fill={PAL.slate} />
         <path d="M55 57H63M54 60H64M55 63H63" stroke={PAL.slateDark} strokeWidth="1.4" />
         <Shine d="M46 46V68" color={PAL.yellowShine} width={3} opacity={0.9} />
-        <Hand pose="hold" x={92} y={76} rotate={-20} scale={0.7} skin={SKIN.henk} sleeve={['#2d5a92', PAL.navyShade]} />
+        <Hand pose="hold" x={92} y={76} rotate={-20} scale={0.7} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
       </Move>
       <Move kind="show">
         <circle cx="72" cy="22" r="4" fill={PAL.leaf} />

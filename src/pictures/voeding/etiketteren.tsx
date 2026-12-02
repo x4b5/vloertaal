@@ -16,7 +16,7 @@ export default {
         <rect x="30" y="66" width="34" height="24" rx="2.5" fill={PAL.white} />
         <path d="M35 73H58M35 79H52M35 85H55" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
         {/* The hand pressing it on, coming down from above */}
-        <Hand pose="point" x={54} y={28} rotate={180} scale={0.92} skin={SKIN.amina} sleeve={['#2f8f3e', '#23722f']} />
+        <Hand pose="point" x={54} y={28} rotate={180} scale={0.92} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
       </Move>
     </g>
   ),

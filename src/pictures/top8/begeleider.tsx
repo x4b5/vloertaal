@@ -30,7 +30,7 @@ export default {
         </g>
         {/* Henk, explaining, his hand on the side of the panel */}
         <Bust who="henk" x={92} y={128} scale={0.56} expr="pleased" talk bold />
-        <path d="M82 104L76 76" stroke="#2d5a92" strokeWidth="8" />
+        <path d="M82 104L76 76" stroke="#3d5a80" strokeWidth="8" />
         <Hand pose="point" x={76} y={78} rotate={-34} scale={0.42} skin={SKIN.henk} mirror />
       </g>
     );

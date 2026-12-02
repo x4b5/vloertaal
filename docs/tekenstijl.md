@@ -22,8 +22,8 @@ Rolled out in steps: first the palette and the shared work gear (`gear.tsx`) wit
 study (de helm, de handschoenen, het hesje, de heftruck, tillen); then (step 3) the kit blocks (`Hand`,
 `Box`, `Bubble`, `Clock`, `Calendar`) without pill shapes, the last loud colours (green, leaf, purple,
 red, terracotta) a step calmer, silver tape on every hi-vis vest and work suit, and the special gloves
-and the boot of "onder de knie" from the gear. The cast (`Characters.tsx`, `Bust`) follows later and
-keeps its own colours until then.
+and the boot of "onder de knie" from the gear. Step 4 (2 December 2026, the owner's "yes" to the
+comparison sheet): the cast itself, see "The cast in style B" below.
 
 ## Canvas
 
@@ -63,11 +63,12 @@ Style B: the cast's colour families, a little calmer. Use the tokens, not hex va
 | Paper / metal | `paper` `#eef2f4`, `mist` `#cfd8de` | `paperShade` `#d6dee3`, `steel` `#8a96a0`, `steelDark` `#5d6a75` (forks, chain) | `white` |
 | Dark metal / plastic, tyres | `slate` `#3c4a56`, `tyre` `#38444f` | `slateDark` `#26313a` | – |
 | Coffee / hair brown | `brown` `#6b3f22` | – | – |
+| Brass (buttons, Jada's earrings) | `brass` `#c9a23a` | – | – |
 | Ink (eyes, clock hands) | `ink` `#2f2a28` | – | – |
 
 Skin `[base, shade]` (`SKIN`): Bram `#f0c19c/#d8a079`, Amina `#b47b55/#976244`, Henk `#ebb590/#cf9470`, Jada `#8a5739/#6b4129`. Vary the skin tones across pictures. Don't add new hues. If you need another tone, mix a lighter or darker step of a palette colour.
 
-The cast (`src/components/Characters.tsx`) and the busts' clothes and arms (`Bust`, `BUST_TORSO`; the kit's private `CAST` colours) keep the cast's own, brighter colours until the people are redrawn in style B (only the reflective braces of Bram's vest are already silver, like all tape). So a hand with a sleeve next to a bust can be a shade calmer than the bust itself; that difference goes when the cast follows.
+The cast wears the same palette: there is no separate set of cast colours any more. A hand with a sleeve next to a bust takes the bust's sleeve (`BUST_SLEEVE` in the kit).
 
 ## Work gear (`src/pictures/gear.tsx`)
 
@@ -101,9 +102,38 @@ Light comes from the **top left**.
 
 ## People, hands and faces
 
-- People are **the cast**: `<Bust who="bram|amina|henk|jada" expr=… />` gives their real heads (from `CastHead`) on simple shoulders. Don't draw new faces. Pick the person who fits (Henk = supervisor/boss, Amina = greenhouse, Jada = order picking, Bram = warehouse/building).
+- People are **the cast**: `<Bust who="bram|amina|henk|jada" expr=… />` gives their real heads (from `CastHead`) on their own shoulders and clothes. Don't draw new faces. Pick the person who fits (Henk = supervisor/boss, Amina = greenhouse, Jada = order picking, Bram = warehouse/building).
 - Hands come from `<Hand pose="open|point|thumb|fist|hold" />`, with an optional sleeve in a cast colour. A hand is the main way to show a gesture.
 - Feelings come from the cast expressions (`neutral`, `thinking`, `pleased`, `disappointed`, `joy`), with `squint` for laughing. Don't use emoji-style yellow smiley heads.
+
+### The cast in style B (2 December 2026)
+
+The owner approved the four from the comparison sheet: adult proportions, a small head on broad
+shoulders, the palette above, and the detail that tells who it is. One drawing everywhere: the rigged
+`Character` in the lessons, `CastHead` and `Bust` in the pictures, the celebrations, the logo, the
+splash and the app icons.
+
+- **Bram**: the hard hat of the work gear with the stencil V, short sideburns, a squarer jaw with a
+  little stubble; an orange hi-vis vest with silver braces and band over a blue work shirt.
+- **Amina**: a purple headscarf wrapped close round the face, with folds and a drape over the
+  shoulders; a green fleece with a zip and a name badge with a seedling; thin brows, a lash line.
+- **Henk**: short grey hair receding at the temples, glasses, a trimmed moustache, a line on the
+  forehead; a navy work jacket with a silver band, a white shirt collar and a red pen.
+- **Jada**: close curls, the safety goggles pushed up, small gold hoops; a yellow T-shirt under
+  blue dungarees with brass buttons.
+- **Faces**: small eyes under an upper lid crease, one nose line, calm closed mouths; pleased lifts
+  the cheeks and shows the folds from nose to mouth (no blush). The nine feelings (`emotion`) are
+  drawn from the same places.
+- **The shapes**: one face (`facePath`: straight cheeks, a jaw corner, a narrow chin) and one pair
+  of shoulders (`BUST` in the kit) for all four. The neck base is at (60, 96) of the 120 × 140
+  character box, the eyes at y 60, the chin at y 86, as before: a hat, a hand or a bubble placed at a
+  head still lines up. The head is narrower (about 35 wide) and the shoulders broader (about 101 at
+  scale 1), so a bust takes more room sideways than before.
+- **Dark hair gets a lighter rim.** A picture must read on the dark card (`#1f2b33`) too, and Jada's
+  near-black curls would disappear into it. So her curls have a rim of `#7a5a48` (a stroke under
+  the fill, `paintOrder="stroke"`, 1.3 wide outside the edge). Any dark hair, scarf or hat whose edge
+  meets the background gets the same: a rim one clear step lighter than itself, in its own hue. The
+  other three need none (yellow hat, purple scarf, grey hair).
 
 ## Actions and abstract words
 

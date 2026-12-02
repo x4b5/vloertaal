@@ -34,7 +34,7 @@ export default {
       <g transform="translate(88 60) scale(0.36) translate(-60 -96)">
         <CastHead who="jada" expr="pleased" gaze={[0, 0]} />
       </g>
-      <rect x="72" y="52" width="32" height="8" fill="#ffc929" />
+      <rect x="72" y="52" width="32" height="8" fill="#f0bb22" />
       <rect x="72" y="16" width="32" height="44" rx="2" fill={PAL.white} opacity=".18" />
       <Shine d="M76 22L84 18" width={2.6} opacity={0.8} />
       <rect x="70" y="72" width="5" height="14" rx="2.5" fill={PAL.slate} />

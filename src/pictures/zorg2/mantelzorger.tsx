@@ -25,7 +25,7 @@ export default {
       {/* Amina, his daughter */}
       <Bust who="amina" x={38} y={124} scale={0.62} expr="pleased" />
       {/* Her arm round his shoulders, her hand on his far shoulder */}
-      <path d="M46 106Q70 94 96 100" fill="none" stroke="#2f8f3e" strokeWidth="8" />
+      <path d="M46 106Q70 94 96 100" fill="none" stroke="#357646" strokeWidth="8" />
       <circle cx="97" cy="100" r="5.4" fill={SKIN.amina[0]} />
     </g>
   ),

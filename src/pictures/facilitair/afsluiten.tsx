@@ -21,7 +21,7 @@ export default {
         <path d="M74 72H54" stroke={PAL.yellowShade} strokeWidth="6" strokeLinecap="round" />
         <rect x="26" y="62" width="30" height="20" rx="9" fill={PAL.yellow} />
         <circle cx="34" cy="72" r="3.6" fill={PAL.yellowShade} />
-        <Hand pose="hold" x={38} y={84} rotate={0} scale={0.62} skin={SKIN.henk} sleeve={['#2d5a92', PAL.navyShade]} />
+        <Hand pose="hold" x={38} y={84} rotate={0} scale={0.62} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
       </Move>
       <CurveArrow from={[64, 44]} to={[22, 52]} bend={10} color={PAL.sky} width={6} head={11} />
     </g>

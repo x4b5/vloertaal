@@ -125,7 +125,7 @@ function BackView({ who, x, y, s }: { who: CharacterId; x: number; y: number; s:
     amina: [PAL.green, PAL.greenShade, PAL.purple, PAL.purpleShade],
     bram: [PAL.orange, PAL.orangeShade, PAL.brown, '#4f2e18'],
     henk: [PAL.navy, PAL.navyShade, PAL.mist, PAL.steel],
-    jada: ['#ffc929', PAL.yellowShade, PAL.ink, '#1d1a19'],
+    jada: ['#f0bb22', PAL.yellowShade, PAL.ink, '#1d1a19'],
   };
   const [c, cs, h, hs] = look[who];
   return (
@@ -288,7 +288,7 @@ export default {
     <g>
       <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" />
       <Move kind="from" dy={26} once>
-        <Hand pose="open" x={90} y={86} rotate={10} scale={0.74} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} mirror />
+        <Hand pose="open" x={90} y={86} rotate={10} scale={0.74} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
       </Move>
       <Move kind="show">
         <Bubble x={8} y={6} w={42} h={34} tail="right">
@@ -403,7 +403,7 @@ export default {
       <Phone x={14} y={50} w={46} h={74}>
         <rect x={20} y={60} width={34} height={6} rx="3" fill={PAL.mist} />
       </Phone>
-      <Hand pose="hold" x={37} y={128} scale={0.9} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} />
+      <Hand pose="hold" x={37} y={128} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       <Arrow from={[38, 70]} to={[56, 40]} color={PAL.sky} width={7} head={11} />
       <Move kind="from" dx={-30} dy={30} once>
         <g transform="rotate(8 82 34)">

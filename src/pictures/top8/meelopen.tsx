@@ -34,7 +34,7 @@ export default {
       <Ground cx={60} cy={106} rx={44} ry={4} />
       <Move kind="from" dx={-34} once>
         {/* Jada, the new one, looking at Bram */}
-        {walker('jada', 40, 48, '#ffc929', PAL.yellowShade, [1, 0])}
+        {walker('jada', 40, 48, '#f0bb22', PAL.yellowShade, [1, 0])}
         {/* Bram with a box */}
         {walker('bram', 76, 46, PAL.orange, PAL.orangeShade, [0, 0])}
         <path d="M64 58L66 70" stroke={PAL.blue} strokeWidth="7" />

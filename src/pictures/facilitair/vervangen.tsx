@@ -32,7 +32,7 @@ export default {
       <Move kind="then" dy={30}>
         {bulb(68, 58, PAL.yellow, PAL.yellowShade, PAL.steel)}
         <Shine d="M58 50Q57 58 61 64" color={PAL.yellowShine} width={3.4} opacity={0.9} />
-        <Hand pose="open" x={70} y={112} scale={0.8} skin={SKIN.amina} sleeve={['#2f8f3e', '#23722f']} />
+        <Hand pose="open" x={70} y={112} scale={0.8} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
       </Move>
     </g>
   ),

@@ -28,10 +28,10 @@ export default {
       {/* The cage with Jada, lifted up */}
       <Move kind="from" dy={40} once>
         <g transform="translate(0 10)">
-        <path d="M44 40L50 58" stroke="#ffc929" strokeWidth="6.5" />
+        <path d="M44 40L50 58" stroke="#f0bb22" strokeWidth="6.5" />
         <path d="M37 44L37 58M47 44L47 58" stroke={PAL.navy} strokeWidth="7" />
         <Shade color={PAL.yellowShade} opacity={1} at={[52, 30, 5, 16]}>
-          <rect x="31" y="16" width="20" height="30" rx="7" fill="#ffc929" />
+          <rect x="31" y="16" width="20" height="30" rx="7" fill="#f0bb22" />
         </Shade>
         <g transform="translate(41 17) scale(0.34) translate(-60 -96)">
           <CastHead who="jada" expr="pleased" gaze={[1, -0.4]} bold />

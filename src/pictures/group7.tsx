@@ -512,7 +512,7 @@ export default {
     <g>
       <Bust who="jada" x={44} y={124} scale={0.7} expr="disappointed" />
       <Move kind="from" dy={26} once>
-        <Hand pose="open" x={88} y={112} rotate={6} scale={0.86} skin={SKIN.jada} sleeve={['#ffc929', PAL.yellowShade]} mirror />
+        <Hand pose="open" x={88} y={112} rotate={6} scale={0.86} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
       </Move>
       {/* The danger she refuses */}
       <path d="M96 12L110 36H82Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="6" strokeLinejoin="round" />

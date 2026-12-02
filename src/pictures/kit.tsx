@@ -15,10 +15,9 @@ import type { CharacterId } from '../components/Characters';
 export type Pt = [number, number];
 
 /**
- * The palette of the word pictures (docs/tekenstijl.md). Since style B "Volwassener" (2 December
- * 2026, the owner's choice from the style study) a touch calmer than the cast's own colours: the same
- * families, a little less saturated. The cast (src/components/Characters.tsx) and the busts below
- * keep their own colours (CAST) until the people are redrawn.
+ * The palette of the word pictures and the cast (docs/tekenstijl.md). Since style B "Volwassener"
+ * (2 December 2026, the owner's choice from the style study) a touch calmer than before: the same
+ * families, a little less saturated. The cast (src/components/Characters.tsx) wears it too.
  */
 export const PAL = {
   ink: '#2f2a28',
@@ -91,6 +90,8 @@ export const PAL = {
   wood: '#b98a57',
   woodShade: '#946a3f',
   brown: '#6b3f22',
+  // Brass (buttons, Jada's earrings)
+  brass: '#c9a23a',
   // Faces
   mouth: '#7a2433',
   blush: '#ff7b7b',
@@ -102,35 +103,6 @@ export const SKIN: Record<CharacterId, [string, string]> = {
   amina: ['#b47b55', '#976244'],
   henk: ['#ebb590', '#cf9470'],
   jada: ['#8a5739', '#6b4129'],
-};
-
-/**
- * The cast's own colours (src/components/Characters.tsx), for the busts' clothes and arms: the cast
- * is not redrawn in style B yet, so a bust in a picture looks as it did (only the reflective braces of
- * Bram's vest are silver, like all reflective tape in the pictures).
- */
-const CAST = {
-  paper: '#f4f7f9',
-  paperShade: '#dfe6ec',
-  yellow: '#ffc414',
-  yellowShade: '#e0a800',
-  orange: '#ff7a00',
-  blue: '#1a86d8',
-  blueShade: '#126bb0',
-  blueLight: '#5fb8f5',
-  sky: '#1592db',
-  navy: '#244a7d',
-  navyShade: '#1a3860',
-  green: '#3fa34d',
-  greenShade: '#2f7d3a',
-  purple: '#8e44c9',
-  purpleShade: '#6f2fa6',
-  skin: {
-    bram: ['#f7c49b', '#e2a376'],
-    amina: ['#b97a52', '#9c6141'],
-    henk: ['#f0b791', '#d9946c'],
-    jada: ['#8d5536', '#6e3f25'],
-  } as Record<CharacterId, [string, string]>,
 };
 
 const pts = (p: Pt[]) => p.map(([x, y]) => `${r1(x)} ${r1(y)}`).join(' ');
@@ -755,9 +727,23 @@ export function HardHat({ x = 60, y = 78, s = 1, rotate = 0, strap = false, worn
  * People
  * ---------------------------------------------------------------------------------------- */
 
-/** Bust clothes per cast member (head and shoulders, cut off flat at the bottom). */
-const BUST = 'M25 134L26.5 109Q28.5 96.5 42 93.5H78Q91.5 96.5 93.5 109L95 134Z';
-const BUST_SHADE = <path d="M81 92L100 92L100 134L84 134Z" fill="#000" opacity=".13" />;
+/**
+ * The cast's shoulders (style B, 2 December 2026): one broad, adult shape for all four, cut off flat
+ * at the bottom (y 134) of the 120 x 140 character box, the neck base at (60, 96). The clothes make
+ * the person. Used by the rigged `Character` and by `Bust`, so there is one body.
+ */
+export const BUST = 'M9.5 134L11 116.5Q12.9 102.9 27.6 99.2L48.1 92.8H71.9L92.4 99.2Q107.1 102.9 109 116.5L110.5 134Z';
+/** The one shade on the right of the clothes (light from the top left). */
+const bustShade = (fill: string) => <path d="M90.2 98.8Q107.1 102.9 109 116.5L110.5 134H92.4Z" fill={fill} />;
+/** The side seams from the shoulder down. */
+const seams = (color: string) => <path d="M28.7 99.9Q31.9 115.4 30.8 134M91.3 99.9Q88.1 115.4 89.2 134" fill="none" stroke={color} strokeWidth="1.4" strokeLinecap="round" />;
+/** A silver reflective band across the body at y (its lower edge in silverShade). */
+const band = (y: number) => (
+  <>
+    <rect x="8" y={y} width="104" height="5.9" fill={PAL.silver} />
+    <rect x="8" y={y + 4.3} width="104" height="1.6" fill={PAL.silverShade} />
+  </>
+);
 const bustClip = (id: string, art: ReactNode) => (
   <>
     <defs>
@@ -767,62 +753,83 @@ const bustClip = (id: string, art: ReactNode) => (
   </>
 );
 
-/** Bust clothes per cast member (head and shoulders, cut off flat at the bottom): slim, straight
- *  shoulders, the same outfits as the cast. */
+/**
+ * Bust clothes per cast member, in the character box (`id`: a unique id for the clip path). The
+ * collars are drawn with the head (src/components/Characters.tsx), in front of the neck.
+ *  - Bram: an orange hi-vis vest with silver braces and band, its bound edges, a pocket with a pen,
+ *    over a blue work shirt.
+ *  - Amina: a green fleece with a zip and a name badge with a seedling.
+ *  - Henk: a navy work jacket with seams, a silver band and a chest pocket with a red pen.
+ *  - Jada: a yellow T-shirt under blue dungarees: straps, brass buttons and a bib pocket.
+ */
 export const BUST_TORSO: Record<CharacterId, (id: string) => ReactNode> = {
   bram: (id) => bustClip(id, (
     <>
-      <path d={BUST} fill={CAST.orange} />
-      <path d="M50 91H70L60 107Z" fill={CAST.blue} />
-      <path d="M51 92L60 99L56 103ZM69 92L60 99L64 103Z" fill={CAST.blueLight} />
-      {/* Reflective braces: silver, like all reflective tape in the pictures (never white) */}
-      <path d="M42.5 96V134M77.5 96V134" stroke={PAL.silver} strokeWidth="5" />
-      <path d="M44.6 96V134M79.6 96V134" stroke={PAL.silverShade} strokeWidth="1.2" />
-      {BUST_SHADE}
+      <path d={BUST} fill={PAL.blue} />
+      <path d="M9.5 134L11 116.5Q12.9 102.9 27.6 99.2L46 93.4L57.8 134ZM110.5 134L109 116.5Q107.1 102.9 92.4 99.2L74 93.4L62.2 134Z" fill={PAL.orange} />
+      {bustShade(PAL.orangeShade)}
+      <path d="M46.4 94.5L57.4 134M73.6 94.5L62.6 134M28.5 100.3Q30.8 115.4 29.8 134" fill="none" stroke={PAL.orangeShade} strokeWidth="1.5" strokeLinecap="round" />
+      {/* Reflective braces and band: silver, like all reflective tape (never white) */}
+      <path d="M36.9 97.5L33.6 134M83.1 97.5L86.4 134" stroke={PAL.silver} strokeWidth="5.4" />
+      <path d="M39.3 97.9L36 134M85.5 97.9L88.7 134" stroke={PAL.silverShade} strokeWidth="1.3" />
+      {band(121.9)}
+      <rect x="66.5" y="107.9" width="11.9" height="9.7" rx="1.1" fill={PAL.orangeShade} />
+      <rect x="69.7" y="104.6" width="1.9" height="5.4" rx=".6" fill={PAL.slate} />
     </>
   )),
   amina: (id) => bustClip(id, (
     <>
-      <path d={BUST} fill={CAST.green} />
-      <path d="M36 92L43 96H77L84 92L86 105H34Z" fill={CAST.purple} />
-      <path d="M78 96L84 92L86 105H80Z" fill={CAST.purpleShade} />
-      <path d="M60 105V134" stroke={CAST.greenShade} strokeWidth="2" />
-      {BUST_SHADE}
+      <path d={BUST} fill={PAL.green} />
+      {bustShade(PAL.greenShade)}
+      {seams(PAL.greenShade)}
+      <path d="M60 106.8V134" stroke={PAL.greenShade} strokeWidth="1.9" />
+      <rect x="58.5" y="109" width="3" height="5.4" rx=".9" fill={PAL.steel} />
+      <rect x="66.5" y="114.4" width="14" height="9.7" rx="1.1" fill={PAL.white} />
+      <rect x="68.2" y="116.1" width="3.9" height="6.3" rx=".6" fill={PAL.green} />
+      <path d="M74 118H78.4M74 121.3H77.3" stroke={PAL.line} strokeWidth="1.3" strokeLinecap="round" />
+      <path d="M42.7 127.3V119.8M42.7 121.9L39.3 119.1M42.7 121.1L46.2 118" fill="none" stroke={PAL.lime} strokeWidth="1.7" strokeLinecap="round" />
     </>
   )),
   henk: (id) => bustClip(id, (
     <>
-      <path d={BUST} fill={CAST.navy} />
-      <path d="M50 91H70L60 106Z" fill={CAST.paper} />
-      <path d="M50 92L58 101L54 104ZM70 92L62 101L66 104Z" fill={CAST.paperShade} />
-      <path d="M60 106V134" stroke={CAST.navyShade} strokeWidth="1.8" />
-      {BUST_SHADE}
+      <path d={BUST} fill={PAL.navy} />
+      {bustShade(PAL.navyShade)}
+      {seams(PAL.navyShade)}
+      <path d="M60 111.1V134" stroke={PAL.navyShade} strokeWidth="1.7" />
+      {band(123)}
+      <rect x="68.6" y="106.8" width="15.1" height="14" rx="1.1" fill={PAL.navyShade} />
+      <rect x="68.6" y="106.8" width="15.1" height="4.3" rx="1.1" fill={PAL.navyLight} />
+      <rect x="71.9" y="102.9" width="2.2" height="7.1" rx=".9" fill="#c2412d" />
     </>
   )),
   jada: (id) => bustClip(id, (
     <>
-      <path d={BUST} fill="#ffc929" />
-      <path d="M40 115H80V134H40Z" fill={CAST.sky} />
-      <path d="M40.5 94L44 115M79.5 94L76 115" stroke={CAST.sky} strokeWidth="5.5" />
-      <rect x="42" y="112" width="4" height="4" rx=".8" fill={CAST.yellow} />
-      <rect x="74" y="112" width="4" height="4" rx=".8" fill={CAST.yellow} />
-      <path d="M54 94.6L60 99L66 94.6" fill="none" stroke="#e0a800" strokeWidth="2" strokeLinejoin="round" />
-      {BUST_SHADE}
+      <path d={BUST} fill={PAL.yellow} />
+      {bustShade(PAL.yellowShade)}
+      <path d="M28.2 100.3Q30.8 113.3 30.2 124.1M91.8 100.3Q89.2 113.3 89.8 124.1" fill="none" stroke={PAL.yellowShade} strokeWidth="1.4" strokeLinecap="round" />
+      <path d="M40.6 119.8H79.4V134H40.6ZM6 127.3H114V134H6Z" fill={PAL.blue} />
+      <path d="M38 96.6L42.7 119.8M82 96.6L77.3 119.8" stroke={PAL.blue} strokeWidth="5.4" />
+      <rect x="40.6" y="117" width="4.3" height="4.3" rx=".9" fill={PAL.brass} />
+      <rect x="75.1" y="117" width="4.3" height="4.3" rx=".9" fill={PAL.brass} />
+      <rect x="52.4" y="123" width="15.1" height="8.6" rx="1.1" fill={PAL.blueShade} />
+      <path d="M40.6 119.8H79.4" stroke={PAL.blueShade} strokeWidth="1.4" />
+      <path d="M92.4 127.3H114V134H94.6Z" fill={PAL.blueShade} />
     </>
   )),
 };
 
-/** Sleeve colour and its darker cuff per cast member (Bram's blue shirt under the vest). */
-const BUST_SLEEVE: Record<CharacterId, [string, string]> = {
-  bram: [CAST.blue, CAST.blueShade],
-  amina: ['#2f8f3e', '#23722f'],
-  henk: ['#2d5a92', CAST.navyShade],
-  jada: ['#ffc929', CAST.yellowShade],
+/** Sleeve colour and its darker cuff per cast member (Bram's blue shirt under the vest; a step
+ *  lighter or darker than the clothes behind it, so an arm reads in front of the body). */
+export const BUST_SLEEVE: Record<CharacterId, [string, string]> = {
+  bram: [PAL.blue, PAL.blueShade],
+  amina: [PAL.greenShade, '#2a5e38'],
+  henk: [PAL.navyLight, PAL.navyShade],
+  jada: [PAL.yellow, PAL.yellowShade],
 };
 
 /**
- * Body language for a bust, in the bust's own 120 x 140 box (shoulders at y 93-110, cut off at
- * y 134). Slim forearms in the sleeve colour, squarish hands, flat fills.
+ * Body language for a bust, in the bust's own 120 x 140 box (the broad shoulders at y 93-117, cut
+ * off at y 134). Tapered forearms (`limb`) in the sleeve colour with a darker cuff, the kit's hands.
  *
  *  - crossed: arms folded high on the chest, fists tucked (angry, closed off).
  *  - shrug: both forearms out to the sides, palms up ("I don't know / I don't understand").
@@ -833,34 +840,30 @@ const BUST_SLEEVE: Record<CharacterId, [string, string]> = {
 export type BustArms = 'crossed' | 'shrug' | 'forehead' | 'clutch' | 'raised';
 
 export function BustArmsArt({ who, arms }: { who: CharacterId; arms: BustArms }) {
-  const [s, sh] = CAST.skin[who];
+  const skin = SKIN[who];
+  const [s, sh] = skin;
   const [cloth, cuff] = BUST_SLEEVE[who];
   const bare = who === 'jada';
-  /** A forearm from a to b, thickness t: sleeve (or bare skin) with a darker cuff at b. */
-  const fore = (a: Pt, b: Pt, t = 12) => {
+  /** A forearm from a to b, `w` wide at a: sleeve (or bare skin) with a darker cuff at b. */
+  const fore = (a: Pt, b: Pt, w = 13) => {
     const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
-    const ang = (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI;
+    const c: Pt = [b[0] - ((b[0] - a[0]) * 4) / len, b[1] - ((b[1] - a[1]) * 4) / len];
     return (
-      <g transform={`translate(${r1(a[0])} ${r1(a[1])}) rotate(${r1(ang)})`}>
-        <rect x={-t / 2} y={-t / 2} width={r1(len + t / 2)} height={t} rx={t / 2} fill={bare ? s : cloth} />
-        {!bare && <rect x={r1(len - 4)} y={-t / 2} width="4" height={t} fill={cuff} />}
-        <rect x={-t / 2} y={r1(t * 0.1)} width={r1(len + t / 2)} height={r1(t * 0.4)} fill="#000" opacity=".1" />
-      </g>
+      <>
+        <path d={limb(a, b, w, w * 0.8)} fill={bare ? s : cloth} />
+        {!bare && <path d={limb(c, b, w * 0.84, w * 0.8)} fill={cuff} />}
+      </>
     );
   };
-  /** A fist seen from the front: four finger blocks over a palm. */
-  const fist = (x: number, y: number, rot = 0, k = 1) => (
-    <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${k})`}>
-      <rect x="-7" y="-7.5" width="14" height="15" rx="3" fill={s} />
-      <path d="M-7 -2.4H6.6M-7 2.4H6.6" stroke={sh} strokeWidth="1.3" />
-      <rect x="1.8" y="-7.5" width="5.2" height="15" rx="2.6" fill={sh} opacity=".55" />
-    </g>
+  /** One of the kit's hands at the end of a forearm from a to b (the fingers carry on along it). */
+  const hand = (pose: HandPose, a: Pt, b: Pt, k: number, mirror = false) => (
+    <Hand pose={pose} x={r1(b[0])} y={r1(b[1])} rotate={r1((Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI + 90)} scale={k} skin={skin} mirror={mirror} />
   );
   /** An open hand, palm up, fingers along +x from the wrist at (0, 0). */
   const palmUp = (x: number, y: number, rot: number, flip = false, k = 1) => (
     <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${k} ${flip ? -k : k})`}>
-      <rect x="-2" y="-4.6" width="17" height="8.6" rx="2.4" fill={s} />
-      <rect x="1" y="-9.6" width="4.6" height="8" rx="2.2" fill={s} transform="rotate(-24 3 -4)" />
+      <path d="M-2 -4.6H13.4Q15 -4.6 15 -3V2.4Q15 4 13.4 4H-2Z" fill={s} />
+      <path d={fingerPath(3, -3, -11, 4.4, 3.6)} fill={s} transform="rotate(-24 3 -3)" />
       <path d="M6 -0.6H14" stroke={sh} strokeWidth="1.2" strokeLinecap="round" />
     </g>
   );
@@ -869,56 +872,48 @@ export function BustArmsArt({ who, arms }: { who: CharacterId; arms: BustArms })
       return (
         <g>
           {/* The lower arm (from the left), its fist tucked under the right upper arm */}
-          {fore([28, 126], [86, 119], 13)}
-          {fist(90, 116, -10)}
+          {fore([16, 128], [86, 119], 15)}
+          {hand('fist', [16, 128], [86, 119], 0.46)}
           {/* The upper arm (from the right) over it, with a crisp shadow underneath */}
-          <path d="M36 121L94 127L94 131L36 125Z" fill="#000" opacity=".18" />
-          {fore([94, 121], [34, 113], 13)}
-          {fist(29, 110, 8)}
+          <path d="M30 120L104 128L104 133L30 125Z" fill="#000" opacity=".18" />
+          {fore([104, 123], [34, 113], 15)}
+          {hand('fist', [104, 123], [34, 113], 0.46, true)}
         </g>
       );
     case 'shrug':
       return (
         <g>
-          {fore([31, 130], [10, 104], 12)}
-          {palmUp(8, 102, 200, true, 1.45)}
-          {fore([89, 130], [110, 104], 12)}
-          {palmUp(112, 102, -20, false, 1.45)}
+          {fore([20, 132], [2, 106], 13)}
+          {palmUp(0, 104, 200, true, 1.45)}
+          {fore([100, 132], [118, 106], 13)}
+          {palmUp(120, 104, -20, false, 1.45)}
         </g>
       );
     case 'forehead':
       return (
         <g>
-          {fore([32, 112], [16, 82], 12)}
-          {fore([16, 82], [40, 49], 11)}
+          {fore([22, 114], [12, 82], 14)}
+          {fore([12, 82], [38, 52], 12)}
           {/* The back of the hand flat on the forehead, fingers across it */}
-          <g transform="translate(40 49) rotate(-10)">
-            <rect x="-2" y="-5.6" width="22" height="11" rx="3" fill={s} />
-            <path d="M8 -2H19M8 1.8H19" stroke={sh} strokeWidth="1.2" strokeLinecap="round" />
-            <rect x="-2" y="1.4" width="22" height="4.2" rx="2" fill={sh} opacity=".5" />
-          </g>
+          {hand('open', [12, 76], [38, 50], 0.5, true)}
         </g>
       );
     case 'clutch':
       return (
         <g>
-          {fore([32, 130], [82, 112], 12)}
+          {fore([20, 132], [86, 113], 13)}
           {/* Fingers wrapped round the other upper arm */}
-          <g transform="translate(88 108) rotate(-8)">
-            <rect x="-6" y="-9" width="13" height="18" rx="3" fill={s} />
-            <path d="M-6 -4.4H6M-6 0H6M-6 4.4H6" stroke={sh} strokeWidth="1.3" />
-            <rect x="-8.6" y="-4" width="6" height="11" rx="2.6" fill={s} />
-          </g>
+          {hand('fist', [20, 132], [86, 113], 0.52)}
         </g>
       );
     case 'raised':
     default:
       return (
         <g>
-          {fore([22, 136], [27, 104], 12)}
-          {fore([98, 136], [93, 104], 12)}
-          <Hand pose="open" x={27} y={106} rotate={-6} scale={0.62} skin={CAST.skin[who]} />
-          <Hand pose="open" x={93} y={106} rotate={6} scale={0.62} skin={CAST.skin[who]} mirror />
+          {fore([16, 136], [23, 104], 13)}
+          {fore([104, 136], [97, 104], 13)}
+          <Hand pose="open" x={23} y={106} rotate={-6} scale={0.62} skin={skin} />
+          <Hand pose="open" x={97} y={106} rotate={6} scale={0.62} skin={skin} mirror />
         </g>
       );
   }

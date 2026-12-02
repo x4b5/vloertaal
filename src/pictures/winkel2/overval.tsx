@@ -16,13 +16,13 @@ export default {
         <path d="M6 120V100Q6 84 28 82Q48 84 48 100V120Z" fill={PAL.slateDark} />
       </Shade>
       <ellipse cx="27" cy="62" rx="15" ry="18" fill={PAL.ink} />
-      <rect x="16" y="56" width="22" height="7" rx="3.5" fill="#f0b791" />
+      <rect x="16" y="56" width="22" height="7" rx="3.5" fill="#ebb590" />
       <circle cx="22" cy="59.5" r="2" fill={PAL.ink} />
       <circle cx="32" cy="59.5" r="2" fill={PAL.ink} />
       <Shine d="M17 50Q20 45 26 44" width={2.4} opacity={0.3} />
       {/* His arm reaching out with the money bag */}
       <path d="M40 94L52 86" stroke={PAL.slateDark} strokeWidth="10" strokeLinecap="round" />
-      <circle cx="56" cy="84" r="5" fill="#f0b791" />
+      <circle cx="56" cy="84" r="5" fill="#ebb590" />
       <path d="M52 66Q54 60 58 62Q62 60 64 66" fill={PAL.cardShade} />
       <Shade color={PAL.cardDark} opacity={1} at={[72, 80, 6, 14]}>
         <path d="M50 70Q48 64 58 64Q68 64 66 70Q72 76 70 84Q68 92 58 92Q48 92 46 84Q44 76 50 70Z" fill={PAL.card} />

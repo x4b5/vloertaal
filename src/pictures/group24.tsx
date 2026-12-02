@@ -479,7 +479,7 @@ export default {
         <ellipse cx="55" cy="104" rx="6" ry="3.2" fill={PAL.slateDark} />
         <path d="M32 48L30 66" stroke={SKIN.jada[1]} strokeWidth="7" strokeLinecap="round" />
         <Shade color={PAL.yellowShade} opacity={1} at={[58, 64, 7, 24]}>
-          <rect x="30" y="44" width="26" height="38" rx="9" fill="#ffc929" />
+          <rect x="30" y="44" width="26" height="38" rx="9" fill="#f0bb22" />
         </Shade>
         <path d="M53 50Q62 62 64 74" fill="none" stroke={SKIN.jada[0]} strokeWidth="7" strokeLinecap="round" />
         <Head who="jada" x={43} y={46} s={0.44} expr="pleased" />
@@ -565,7 +565,7 @@ export default {
   // "de hand": the hand — one big open hand
   'w.hand': () => (
     <g>
-      <Hand pose="open" x={60} y={102} scale={1.72} skin={SKIN.henk} sleeve={['#2d5a92', PAL.navyShade]} />
+      <Hand pose="open" x={60} y={102} scale={1.72} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
     </g>
   ),
 
@@ -804,7 +804,7 @@ export default {
       <Bust who="amina" x={38} y={126} scale={0.64} expr="pleased" bold />
       {/* Her hand, holding the tomato she just picked */}
       <Move kind="from" dx={8} dy={-20}>
-        <Hand pose="hold" x={74} y={98} rotate={14} scale={0.6} skin={SKIN.amina} sleeve={['#2f8f3e', '#23722f']} />
+        <Hand pose="hold" x={74} y={98} rotate={14} scale={0.6} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
         <Tomato x={78} y={83} r={9} />
       </Move>
     </g>
@@ -948,7 +948,7 @@ export default {
               <rect x="42" y="31" width="20" height="33" rx="9" fill={PAL.green} />
             </Shade>
             <Bend a={-70} at={[54, 40]}>
-              <path d="M54 40L54 62" stroke="#2f8f3e" strokeWidth="8" strokeLinecap="round" />
+              <path d="M54 40L54 62" stroke="#357646" strokeWidth="8" strokeLinecap="round" />
               <circle cx="54" cy="65" r="4.6" fill={SKIN.amina[0]} />
             </Bend>
           </Bend>

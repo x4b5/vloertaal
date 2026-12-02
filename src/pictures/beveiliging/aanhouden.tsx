@@ -29,7 +29,7 @@ export default {
         <Shine d="M31 58Q32 49 38 46" width={3} opacity={0.4} />
         {/* Henk's arm and hand round the upper arm */}
         <Move kind="from" dx={24} once>
-          <path d="M84 104L66 96" stroke="#2d5a92" strokeWidth="11" strokeLinecap="round" />
+          <path d="M84 104L66 96" stroke="#3d5a80" strokeWidth="11" strokeLinecap="round" />
           <rect x="66" y="88" width="5" height="15" rx="2" fill={PAL.navyShade} transform="rotate(24 68 96)" />
           <g transform="translate(60 92) rotate(-8)">
             <rect x="-8" y="-9" width="13" height="18" rx="3.5" fill={s} />

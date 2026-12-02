@@ -1,12 +1,13 @@
 import { useId } from 'react';
 import { CastHead, SOLID_V, type CharacterId } from './Characters';
+import { BUST_TORSO } from '../pictures/kit';
 
 /**
  * The Vloertaal logo: Bram, the mascot, on ink. His yellow hard hat carries a bold stencil V
  * (the V of Vloertaal; he wears it on his hat in every lesson too).
  *
- *  - `full` (56 px and up, and the 192/512 app icons): Bram's own head from the lessons
- *    (CastHead, calm closed smile), with the neck and the hi-vis collar at the bottom edge.
+ *  - `full` (56 px and up, and the 192/512 app icons): Bram's own bust from the lessons
+ *    (CastHead on BUST_TORSO, calm closed smile), the vest and collar at the bottom edge.
  *  - `small` (under 56 px: top bar, favicon): a drawing of its own for small sizes, not the head
  *    scaled down. The hat and the V fill the top half, the face is a plain shape with two eyes
  *    and a smile, and the V has no bridge gap (it would only blur at 16 px).
@@ -43,23 +44,14 @@ export function LogoMark({ size = 40, variant, shape = 'round', who = 'bram' }: 
   );
 }
 
-const VEST = 'M30 150L31 104Q32.5 94 43 91H77Q87.5 94 89 104L90 150Z';
-
 /** A cast member's bust from the lessons (Bram: the logo), scaled up so the head fills the icon. */
 function FullBust({ who, vest }: { who: CharacterId; vest: string }) {
   return (
-    <>
-      {/* Hi-vis vest and the blue shirt collar, cut off by the bottom edge. */}
-      <g transform="translate(-24 -20.2) scale(1.4)">
-        <clipPath id={vest}><path d={VEST} /></clipPath>
-        <path d={VEST} fill="#ff7a00" />
-        <path d="M51 90H69L60 105Z" fill="#1a86d8" />
-        <path d="M52 91L60 97.5L56 101ZM68 91L60 97.5L64 101Z" fill="#5fb8f5" />
-        <path d="M44.5 95V150M75.5 95V150" stroke="#eef5f7" strokeWidth="4" />
-        <path d="M79 88L104 88L104 150L82 150Z" fill="#000" opacity=".13" clipPath={`url(#${vest})`} />
-        <CastHead who={who} expr="pleased" />
-      </g>
-    </>
+    <g transform="translate(-27 -24) scale(1.45)">
+      {/* The person's own clothes and collar, cut off by the bottom edge. */}
+      {BUST_TORSO[who](vest)}
+      <CastHead who={who} expr="pleased" collar />
+    </g>
   );
 }
 
@@ -67,23 +59,23 @@ function FullBust({ who, vest }: { who: CharacterId; vest: string }) {
 function SmallBram() {
   return (
     <>
-      {/* Neck and collar */}
-      <path d="M50 100H70V120H50Z" fill="#e2a376" />
-      <path d="M22 120Q24 110 36 108L50 106L60 116L70 106L84 108Q96 110 98 120Z" fill="#ff7a00" />
+      {/* Neck and the hi-vis collar */}
+      <path d="M50 100H70V120H50Z" fill="#d8a079" />
+      <path d="M22 120Q24 110 36 108L50 106L60 116L70 106L84 108Q96 110 98 120Z" fill="#f2781c" />
       {/* Ears and face */}
-      <rect x="25.5" y="66" width="10" height="17" rx="4.5" fill="#f7c49b" />
-      <rect x="84.5" y="66" width="10" height="17" rx="4.5" fill="#e2a376" />
-      <path d="M30 58H90V80C90 98 76 109 60 109C44 109 30 98 30 80Z" fill="#f7c49b" />
-      <path d="M76 58H90V80C90 92 84 101 75 105.6C78 98 79 90 79 80V58Z" fill="#e2a376" />
+      <rect x="25.5" y="66" width="10" height="17" rx="3" fill="#f0c19c" />
+      <rect x="84.5" y="66" width="10" height="17" rx="3" fill="#d8a079" />
+      <path d="M30 58H90V80C90 98 76 109 60 109C44 109 30 98 30 80Z" fill="#f0c19c" />
+      <path d="M76 58H90V80C90 92 84 101 75 105.6C78 98 79 90 79 80V58Z" fill="#d8a079" />
       {/* Eyes and a closed smile */}
-      <ellipse cx="48.5" cy="77" rx="4" ry="4.8" fill="#2a2321" />
-      <ellipse cx="71.5" cy="77" rx="4" ry="4.8" fill="#2a2321" />
-      <path d="M50.5 92.5Q60 99 69.5 91.5" fill="none" stroke="#2a2321" strokeWidth="3.6" strokeLinecap="round" />
-      {/* Hard hat: dome, shade, ridge, brim, and the V */}
-      <path d="M17 62C17 31 36 11 60 11C84 11 103 31 103 62Z" fill="#ffc414" />
-      <path d="M81 16.4C95 24.4 103 41 103 62H90C90 42 87.6 27.4 81 16.4Z" fill="#e0a800" />
-      <rect x="10" y="57" width="100" height="10" rx="3" fill="#e0a800" />
-      <rect x="10" y="57" width="76" height="3.4" rx="1.7" fill="#ffd94d" />
+      <ellipse cx="48.5" cy="77" rx="4" ry="4.8" fill="#2f2a28" />
+      <ellipse cx="71.5" cy="77" rx="4" ry="4.8" fill="#2f2a28" />
+      <path d="M50.5 92.5Q60 99 69.5 91.5" fill="none" stroke="#2f2a28" strokeWidth="3.6" strokeLinecap="round" />
+      {/* Hard hat: dome, shade, brim, and the V */}
+      <path d="M17 62C17 31 36 11 60 11C84 11 103 31 103 62Z" fill="#f0bb22" />
+      <path d="M81 16.4C95 24.4 103 41 103 62H90C90 42 87.6 27.4 81 16.4Z" fill="#cc9914" />
+      <rect x="10" y="57" width="100" height="10" rx="1.6" fill="#cc9914" />
+      <rect x="10" y="57" width="76" height="3.4" rx="1" fill="#f6d064" />
       <path d={SOLID_V} transform="translate(39 18.6) scale(3)" fill="#1e2226" />
     </>
   );
