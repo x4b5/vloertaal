@@ -1,5 +1,5 @@
-import type { ReactNode } from 'react';
-import { Move, PAL, Shine, r1 } from './kit';
+import { useId, type ReactNode } from 'react';
+import { Move, PAL, Shine, fingerPath, r1 } from './kit';
 
 // The hard hat lives in the kit (it is on a unit banner of the learning path, so the first screen
 // needs it, and the kit is in the file that stays the same between deploys); the rest of the gear
@@ -22,11 +22,8 @@ export { HardHat } from './kit';
  * Work glove
  * ---------------------------------------------------------------------------------------- */
 
-/** A finger: base centre (x, base), tip at `top`, width w0 at the base and w1 at the tip. */
-function finger(x: number, base: number, top: number, w0: number, w1: number) {
-  const t = w1 / 2;
-  return `M${r1(x - w0 / 2)} ${r1(base)}L${r1(x - t)} ${r1(top + t)}A${r1(t)} ${r1(t)} 0 0 1 ${r1(x + t)} ${r1(top + t)}L${r1(x + w0 / 2)} ${r1(base)}Z`;
-}
+/** A finger: base centre (x, base), tip at `top`, width w0 at the base and w1 at the tip (the kit's, shared with Hand). */
+const finger = fingerPath;
 /** The lower part of a finger, from its base up to `cut` with a flat top: the knit under a dipped tip. */
 function fingerLow(x: number, base: number, top: number, cut: number, w0: number, w1: number) {
   const k = (base - cut) / (base - top);
@@ -37,6 +34,7 @@ function fingerLow(x: number, base: number, top: number, cut: number, w0: number
 const FINGERS: [number, number, number, number][] = [[-9.4, -61, 7.8, 6.8], [-1.6, -65, 7.8, 6.8], [6.1, -62.5, 7.6, 6.6], [12.6, -54, 6.4, 5.6]];
 const FINGER_BASE = -29;
 const GLOVE_BACK = 'M-14 -1L-14.8 -29Q-14.8 -33 -11 -33.6H12.6Q16 -33 16 -29L14.6 -1Z';
+const THUMB_TURN = 'rotate(-27 -12 -10)';
 
 /** The knitted cuff with its ribs and a darker hem. */
 const cuff = (
@@ -47,24 +45,97 @@ const cuff = (
   </>
 );
 
+/** The whole hand of a glove in one colour (thumb, fingers, back), for the special gloves. */
+const gloveHand = (fill: string) => (
+  <g fill={fill}>
+    <path d={finger(-12.4, -6, -33, 8.6, 7.4)} transform={THUMB_TURN} />
+    {FINGERS.map(([fx, top, w0, w1]) => <path key={fx} d={finger(fx, FINGER_BASE, top, w0, w1)} />)}
+    <path d={GLOVE_BACK} />
+  </g>
+);
+
+/** The kind of glove: what it protects against decides what it looks like. */
+export type GloveKind = 'work' | 'mesh' | 'heat' | 'thermo';
+
 /**
- * An orange knitted work glove with a grey grip coating, wrist at (x, y), fingers up; about 31 wide
- * and 77 tall at s = 1 (cuff included). `side="back"` shows the back of the hand: dipped fingertips
- * and knuckle pads; `side="palm"` the palm, coated up to a clear edge above the cuff. The thumb is
- * on the viewer's left; `mirror` puts it on the right (the other hand of a pair).
+ * A work glove, wrist at (x, y), fingers up; about 31 wide and 77 tall at s = 1 (cuff included).
+ * The thumb is on the viewer's left; `mirror` puts it on the right (the other hand of a pair).
+ *  - `kind="work"` (default): orange knit with a grey grip coating. `side="back"` shows the back of
+ *    the hand: dipped fingertips and knuckle pads; `side="palm"` the palm, coated up to a clear edge
+ *    above the cuff.
+ *  - `kind="mesh"`: the cut-resistant glove of steel rings, with a strap and buckle at the wrist.
+ *  - `kind="heat"`: the aluminised heat glove: silver, with a long gauntlet over the sleeve.
+ *  - `kind="thermo"`: the thick insulated glove for the freezer: quilted navy, a knitted cuff.
+ * All kinds have the same hand, so a glove is always recognisably the same shape.
  */
-export function Glove({ x, y, rotate = 0, s = 1, side = 'back', mirror = false }: {
-  x: number; y: number; rotate?: number; s?: number; side?: 'back' | 'palm'; mirror?: boolean;
+export function Glove({ x, y, rotate = 0, s = 1, side = 'back', mirror = false, kind = 'work' }: {
+  x: number; y: number; rotate?: number; s?: number; side?: 'back' | 'palm'; mirror?: boolean; kind?: GloveKind;
 }) {
+  const id = `gl-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  const fine = s >= 0.4;
+  const place = `translate(${r1(x)} ${r1(y)}) rotate(${rotate}) scale(${mirror ? -s : s} ${s})`;
+  if (kind !== 'work') {
+    const [base, shade, line] = {
+      mesh: [PAL.mist, PAL.steel, PAL.steel],
+      heat: [PAL.silver, PAL.silverShade, PAL.silverShade],
+      thermo: [PAL.navyLight, PAL.navy, PAL.navyShade],
+    }[kind];
+    return (
+      <g transform={place}>
+        {kind === 'heat' && (
+          // The gauntlet: a long flared cuff that goes over the sleeve
+          <>
+            <path d="M-15 -4H16.5L19 22H-17.5Z" fill={PAL.silver} />
+            <path d="M8 -4H16.5L19 22H10Z" fill={PAL.silverShade} />
+            {fine && <path d="M-16 6H17.6" stroke={PAL.silverShade} strokeWidth="1.3" />}
+          </>
+        )}
+        <mask id={id} style={{ maskType: 'alpha' }}>{gloveHand('#000')}</mask>
+        {gloveHand(base)}
+        <g mask={`url(#${id})`}>
+          {/* The shade side */}
+          <path d="M9 -70H24V0H9Z" fill={shade} opacity={kind === 'thermo' ? 1 : 0.55} />
+          {kind === 'mesh' && fine && (
+            // The rings of the steel mesh, as a fine grid
+            <path
+              d={Array.from({ length: 11 }, (_, i) => `M-24 ${-66 + i * 6.4}H24`).join('') + Array.from({ length: 8 }, (_, i) => `M${-20 + i * 6.4} -70V2`).join('')}
+              stroke={PAL.steel} strokeWidth="1.3"
+            />
+          )}
+          {kind === 'thermo' && (
+            // The quilting of the padding: stitched lines across the back and down the fingers
+            <path d="M-15 -14H17M-15 -24H17M-9.4 -34V-55M-1.6 -34V-59M6.1 -34V-56" stroke={line} strokeWidth="1.4" strokeLinecap="round" />
+          )}
+          {kind === 'heat' && fine && <path d="M-15 -30H17" stroke={line} strokeWidth="1.3" />}
+        </g>
+        {kind === 'mesh' && (
+          // The strap round the wrist, and its buckle
+          <>
+            <rect x="-15" y="-4" width="30.5" height="11" rx="1.5" fill={PAL.red} />
+            <rect x="-15" y="4" width="30.5" height="3" rx="1" fill={PAL.redShade} />
+            <rect x="5" y="-3" width="7" height="9" rx="1" fill={PAL.slate} />
+          </>
+        )}
+        {kind === 'thermo' && (
+          <>
+            <rect x="-14.5" y="-3" width="29.5" height="15" rx="2" fill={PAL.slate} />
+            <rect x="-14.5" y="9" width="29.5" height="3" rx="1" fill={PAL.slateDark} />
+            {fine && <path d="M-9 0V8M-3.5 0V8M2 0V8M7.5 0V8" stroke={PAL.slateDark} strokeWidth="1.3" strokeLinecap="round" />}
+          </>
+        )}
+        <Shine d="M-11.4 -52V-40" width={2.2} opacity={kind === 'thermo' ? 0.35 : 0.7} />
+      </g>
+    );
+  }
   const palm = side === 'palm';
   const thumb = (
-    <g transform="rotate(-27 -12 -10)">
+    <g transform={THUMB_TURN}>
       <path d={finger(-12.4, -6, -33, 8.6, 7.4)} fill={PAL.coat} />
       {!palm && <path d={fingerLow(-12.4, -6, -33, -23, 8.6, 7.4)} fill={PAL.orange} />}
     </g>
   );
   return (
-    <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${rotate}) scale(${mirror ? -s : s} ${s})`}>
+    <g transform={place}>
       {thumb}
       {FINGERS.map(([fx, top, w0, w1], i) => (
         <g key={fx}>

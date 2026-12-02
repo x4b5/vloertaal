@@ -98,8 +98,8 @@ export default {
         <path d="M24 134C24 114 30 104 40 100L50 112L54 134Z" fill={PAL.orange} />
         <path d="M96 134C96 114 90 104 80 100L70 112L66 134Z" fill={PAL.orange} />
         <path d="M96 134C96 116 92 108 86 103C88 114 88 124 86 134Z" fill={PAL.orangeShade} />
-        <path d="M24 122H53M67 122H96" stroke={PAL.paper} strokeWidth="7" />
-        <path d="M24 125H53M67 125H96" stroke={PAL.paperShade} strokeWidth="2" />
+        <path d="M24 122H53M67 122H96" stroke={PAL.silver} strokeWidth="7" />
+        <path d="M24 125H53M67 125H96" stroke={PAL.silverShade} strokeWidth="2" />
       </g>
       <HardHat x={56} y={43} s={0.42} worn />
       <Tick x={96} y={84} r={14} />

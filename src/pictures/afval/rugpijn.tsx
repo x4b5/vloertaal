@@ -17,7 +17,7 @@ export default {
         <path d="M70 66L66 84L64 100" fill="none" stroke={PAL.navy} strokeWidth="11" />
         <rect x="56" y="96" width="18" height="8" rx="4" fill={PAL.slateDark} />
         <path d="M73 64L62 34" stroke={PAL.orange} strokeWidth="17" />
-        <path d="M66 56L57 32" stroke={PAL.yellowLight} strokeWidth="2.4" opacity=".9" />
+        <path d="M66 56L57 32" stroke={PAL.silver} strokeWidth="2.6" />
         {/* The hand on the back */}
         <path d="M66 40L86 50L82 60" fill="none" stroke={PAL.orangeShade} strokeWidth="7" />
         <circle cx="82" cy="61" r="5" fill={s} />

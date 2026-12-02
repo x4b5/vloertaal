@@ -19,8 +19,11 @@ oven mitts; a forklift, not a toy truck; lifting, not carrying). So:
   lifting. Leave out what the eye does not need to name it (logos, stitching everywhere, texture).
 
 Rolled out in steps: first the palette and the shared work gear (`gear.tsx`) with the pictures of the
-study (de helm, de handschoenen, het hesje, de heftruck, tillen); the cast (`Characters.tsx`, `Bust`)
-follows later and keeps its own colours until then.
+study (de helm, de handschoenen, het hesje, de heftruck, tillen); then (step 3) the kit blocks (`Hand`,
+`Box`, `Bubble`, `Clock`, `Calendar`) without pill shapes, the last loud colours (green, leaf, purple,
+red, terracotta) a step calmer, silver tape on every hi-vis vest and work suit, and the special gloves
+and the boot of "onder de knie" from the gear. The cast (`Characters.tsx`, `Bust`) follows later and
+keeps its own colours until then.
 
 ## Canvas
 
@@ -50,12 +53,12 @@ Style B: the cast's colour families, a little calmer. Use the tokens, not hex va
 | Sky blue (arrows, UI things) | `sky` `#2a8fd0` | `skyShade` `#2274aa` | `ice` `#8fdcff` |
 | Navy (work jacket, trousers) | `navy` `#2a4466` | `navyShade` `#1d3350` | `navyLight` `#3d5a80` |
 | Glove grip coating, pads | `coat` `#6b7884` | `coatShade` `#55616c` | `coatLight` `#8793a0` |
-| Fleece green | `green` `#3fa34d` | `greenShade` `#2f7d3a` | `lime` `#c6f06b` |
-| Leaf / OK green | `leaf` `#7ac70c` / `ok` `#137a55` | `leafShade` `#58a700` / `okShade` `#0d5a3f` | – |
-| Headscarf purple | `purple` `#8e44c9` | `purpleShade` `#6f2fa6` | `purpleLight` `#b07ae6` |
-| Alarm red | `red` `#e0452f` | `redShade` `#b5341f` | `redLight` `#f0b8ab` |
-| Terracotta | `clay` `#e0703f` | `clayShade` `#c0552a` | `clayLight` `#ef8a57` |
-| Cardboard | `card` `#d9a56c` | `cardShade` `#b98650`, `cardDark` `#9b6b3e` | `tape` `#eed3a6` (packing tape) |
+| Fleece green | `green` `#46955a` | `greenShade` `#357646` | `lime` `#cbe38c` |
+| Leaf / OK green | `leaf` `#7cb342` / `ok` `#137a55` | `leafShade` `#5e8f2c` / `okShade` `#0d5a3f` | – |
+| Headscarf purple | `purple` `#8551b8` | `purpleShade` `#673d93` | `purpleLight` `#a98ad4` |
+| Alarm red (alarm, stop, not allowed: calmer, still clearly red) | `red` `#d6453a` | `redShade` `#ad3329` | `redLight` `#efbbb3` |
+| Terracotta | `clay` `#cf6d46` | `clayShade` `#ad5434` | `clayLight` `#e08a64` |
+| Cardboard | `card` `#d9a56c` | `cardShade` `#b98650`, `cardDark` `#9b6b3e` | `cardLight` `#e7c08f` (the lid), `tape` `#eed3a6` (packing tape) |
 | Pallet wood | `wood` `#b98a57` | `woodShade` `#946a3f` | – |
 | Paper / metal | `paper` `#eef2f4`, `mist` `#cfd8de` | `paperShade` `#d6dee3`, `steel` `#8a96a0`, `steelDark` `#5d6a75` (forks, chain) | `white` |
 | Dark metal / plastic, tyres | `slate` `#3c4a56`, `tyre` `#38444f` | `slateDark` `#26313a` | – |
@@ -64,7 +67,7 @@ Style B: the cast's colour families, a little calmer. Use the tokens, not hex va
 
 Skin `[base, shade]` (`SKIN`): Bram `#f0c19c/#d8a079`, Amina `#b47b55/#976244`, Henk `#ebb590/#cf9470`, Jada `#8a5739/#6b4129`. Vary the skin tones across pictures. Don't add new hues. If you need another tone, mix a lighter or darker step of a palette colour.
 
-The cast (`src/components/Characters.tsx`) and the busts' clothes and arms (`Bust`, `BUST_TORSO`; the kit's private `CAST` colours) keep the cast's own, brighter colours until the people are redrawn in style B. So a hand with a sleeve next to a bust can be a shade calmer than the bust itself; that difference goes when the cast follows.
+The cast (`src/components/Characters.tsx`) and the busts' clothes and arms (`Bust`, `BUST_TORSO`; the kit's private `CAST` colours) keep the cast's own, brighter colours until the people are redrawn in style B (only the reflective braces of Bram's vest are already silver, like all tape). So a hand with a sleeve next to a bust can be a shade calmer than the bust itself; that difference goes when the cast follows.
 
 ## Work gear (`src/pictures/gear.tsx`)
 
@@ -73,12 +76,12 @@ One drawing per piece of gear, so a helmet is the same helmet in every picture. 
 | Block | What identifies it | Props |
 |---|---|---|
 | `HardHat` | raised centre ridge, side ribs, vents, brim with rain gutter, the harness and ratchet knob under the brim | `x, y` (middle of the brim), `s` (94 wide at 1), `rotate`, `strap` (chin strap and buckle), `worn` (no harness/strap: on a head, or sitting on something that fills it), `color` (`'yellow'` or `'white'`, the leader's helmet) |
-| `Glove` | orange knit with grey grip coating: dipped fingertips and knuckle pads on the back, a coated palm with a clear edge, a ribbed navy cuff | `x, y` (wrist), `rotate`, `s` (31 × 77 at 1), `side` (`'back'` or `'palm'`), `mirror` (thumb on the right; a pair is one back, one palm, mirrored) |
+| `Glove` | orange knit with grey grip coating: dipped fingertips and knuckle pads on the back, a coated palm with a clear edge, a ribbed navy cuff. The same hand in other kinds: `mesh` (cut-resistant steel mesh, red wrist strap with buckle), `heat` (aluminised silver, long gauntlet), `thermo` (quilted navy, for the freezer) | `x, y` (wrist), `rotate`, `s` (31 × 77 at 1), `side` (`'back'` or `'palm'`), `mirror` (thumb on the right; a pair is one back, one palm, mirrored), `kind` (`'work'`, `'mesh'`, `'heat'`, `'thermo'`) |
 | `Boot` | side view, toe right: silver steel toe cap, yellow welt, thick sole with heel and tread, laces in eyelets, padded collar and pull tab | `x, y, s` (in the 120 box, 90 × 81 at 1), `dark` (the second boot of a pair) |
 | `Vest` | orange hi-vis: silver braces and two bands, zip with pull, bound edges, lower pockets, a clear ID holder on the chest | `x, y` (top of the neckline), `s` (74 × 92 at 1) |
 | `Forklift` | side view, forks left: mast with lift chain over a roller, overhead guard with an amber beacon, seat and wheel, heavy counterweight with tow pin, wheels with rims | `load` (box on a pallet on the forks), `lift` (the forks and load come down the mast on the intro card, once), `detail` (`false`: no chain or tow pin, for a small forklift); place it with a transform |
 
-The kit also has `limb(p, q, w1, w2)`: a tapered limb (thigh thicker than shin, upper arm than forearm) as a path, for style-B figures such as the worker in "tillen".
+The kit also has `limb(p, q, w1, w2)`: a tapered limb (thigh thicker than shin, upper arm than forearm) as a path, for style-B figures such as the worker in "tillen"; and `fingerPath(x, base, top, w0, w1)`: a tapered finger with a round tip, which `Hand` and `Glove` are built from (never a pill-shaped `rect` for a finger).
 
 ## Outlines: none
 

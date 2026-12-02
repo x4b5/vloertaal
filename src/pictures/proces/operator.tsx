@@ -33,13 +33,13 @@ export default {
         {/* Bram: legs, boots, body in navy with reflective bands */}
         <path d="M36 78L35 101M48 78L49 101" stroke={PAL.navy} strokeWidth="9.5" />
         <path d="M48 78L49 101" stroke={PAL.navyShade} strokeWidth="9.5" />
-        <path d="M30.5 94H39.5M44.5 94H53.5" stroke="#eef5f7" strokeWidth="3" strokeLinecap="butt" />
+        <path d="M30.5 94H39.5M44.5 94H53.5" stroke={PAL.silver} strokeWidth="3" strokeLinecap="butt" />
         <ellipse cx="33" cy="102.5" rx="7" ry="3.4" fill={PAL.slateDark} />
         <ellipse cx="51" cy="102.5" rx="7" ry="3.4" fill={PAL.slateDark} />
         <Shade color={PAL.navyShade} opacity={1} at={[58, 66, 8, 26]}>
           <rect x="28" y="48" width="28" height="35" rx="9" fill={PAL.navy} />
         </Shade>
-        <path d="M28.5 72H55.5" stroke="#eef5f7" strokeWidth="3.4" strokeLinecap="butt" />
+        <path d="M28.5 72H55.5" stroke={PAL.silver} strokeWidth="3.4" strokeLinecap="butt" />
         {/* The tablet, held in front of him with both hands */}
         <path d="M32 58L48 66" stroke="#2d5a92" strokeWidth="7" />
         <rect x="45" y="54" width="20" height="26" rx="3" fill={PAL.slate} transform="rotate(8 55 67)" />

@@ -62,28 +62,29 @@ export const PAL = {
   navy: '#2a4466',
   navyShade: '#1d3350',
   navyLight: '#3d5a80',
-  // Fleece green and seedling green
-  green: '#3fa34d',
-  greenShade: '#2f7d3a',
-  leaf: '#7ac70c',
-  leafShade: '#58a700',
-  lime: '#c6f06b',
+  // Fleece green and seedling green (style B: a step calmer, 2 December 2026)
+  green: '#46955a',
+  greenShade: '#357646',
+  leaf: '#7cb342',
+  leafShade: '#5e8f2c',
+  lime: '#cbe38c',
   ok: '#137a55',
   okShade: '#0d5a3f',
   // Headscarf purple
-  purple: '#8e44c9',
-  purpleShade: '#6f2fa6',
-  purpleLight: '#b07ae6',
-  // Alarm red
-  red: '#e0452f',
-  redShade: '#b5341f',
-  redLight: '#f0b8ab',
+  purple: '#8551b8',
+  purpleShade: '#673d93',
+  purpleLight: '#a98ad4',
+  // Alarm red: calmer, but still clearly the red of alarm, stop and "not allowed"
+  red: '#d6453a',
+  redShade: '#ad3329',
+  redLight: '#efbbb3',
   // Terracotta pot
-  clay: '#e0703f',
-  clayShade: '#c0552a',
-  clayLight: '#ef8a57',
-  // Cardboard, packing tape, pallet wood, coffee
+  clay: '#cf6d46',
+  clayShade: '#ad5434',
+  clayLight: '#e08a64',
+  // Cardboard (the lid lit from above, the side in shade), packing tape, pallet wood, coffee
   card: '#d9a56c',
+  cardLight: '#e7c08f',
   cardShade: '#b98650',
   cardDark: '#9b6b3e',
   tape: '#eed3a6',
@@ -105,7 +106,8 @@ export const SKIN: Record<CharacterId, [string, string]> = {
 
 /**
  * The cast's own colours (src/components/Characters.tsx), for the busts' clothes and arms: the cast
- * is not redrawn in style B yet, so a bust in a picture looks exactly as it did.
+ * is not redrawn in style B yet, so a bust in a picture looks as it did (only the reflective braces of
+ * Bram's vest are silver, like all reflective tape in the pictures).
  */
 const CAST = {
   paper: '#f4f7f9',
@@ -119,6 +121,10 @@ const CAST = {
   sky: '#1592db',
   navy: '#244a7d',
   navyShade: '#1a3860',
+  green: '#3fa34d',
+  greenShade: '#2f7d3a',
+  purple: '#8e44c9',
+  purpleShade: '#6f2fa6',
   skin: {
     bram: ['#f7c49b', '#e2a376'],
     amina: ['#b97a52', '#9c6141'],
@@ -207,9 +213,31 @@ export function Shine({ d, color = PAL.white, width = 3.5, opacity = 0.6 }: { d:
 export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold';
 
 /**
+ * A finger (or a thumb) as a path: base centre (x, base), tip at `top`, `w0` wide at the base and
+ * `w1` at the tip, which is rounded like a real fingertip. Tapered, so it never reads as a sausage
+ * (style B). The work glove of ./gear.tsx is built from the same fingers.
+ */
+export function fingerPath(x: number, base: number, top: number, w0: number, w1: number) {
+  const t = w1 / 2;
+  return `M${r1(x - w0 / 2)} ${r1(base)}L${r1(x - t)} ${r1(top + t)}A${r1(t)} ${r1(t)} 0 0 1 ${r1(x + t)} ${r1(top + t)}L${r1(x + w0 / 2)} ${r1(base)}Z`;
+}
+
+/** The lower edge and tip of a finger laid on its side (rotated a quarter turn clockwise), as a crease line. */
+const fingerEdge = (x: number, base: number, top: number, w0: number, w1: number) => {
+  const t = w1 / 2;
+  return `M${r1(x + w0 / 2)} ${r1(base)}L${r1(x + t)} ${r1(top + t)}A${r1(t)} ${r1(t)} 0 0 0 ${r1(x)} ${r1(top)}`;
+};
+
+/** The palm and back of the hand, from y = `top` down to the wrist: corners of radius 2, narrowing to the wrist. */
+const palm = (top: number, right = 12.6) =>
+  `M-10.6 ${top}H${r1(right - 2)}Q${right} ${top} ${right} ${top + 2}V-6L8.4 0.6H-8L-12.6 -6V${top + 2}Q-12.6 ${top} -10.6 ${top}Z`;
+
+/**
  * A big hand, wrist at (x, y), fingers pointing up; about 26 wide and 48 tall at scale 1.
  * The thumb is on the viewer's left (a right hand seen from the palm side, or a left hand
  * from the back); `mirror` puts it on the right. `sleeve` adds a cuff below the wrist.
+ * Style B (2 December 2026): tapered fingers of real lengths (the middle one longest), a palm with
+ * small corners and a thumb that starts low on the side of the hand.
  */
 export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, skin = SKIN.bram, sleeve, mirror = false }: {
   pose?: HandPose;
@@ -223,47 +251,45 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
   mirror?: boolean;
 }) {
   const [s, sh] = skin;
-  // Slim fingers with squarish tips (no sausage fingers or balloon palms).
-  const finger = (fx: number, top: number, bottom = -18, w = 6.2) => (
-    <rect x={fx - w / 2} y={top} width={w} height={bottom - top} rx={2.2} fill={s} />
-  );
-  const knuckles = (
-    <path d="M-4 -19V-13M3 -19V-13" stroke={sh} strokeWidth="1.6" strokeLinecap="round" />
-  );
+  const crease = (d: string, w = 1.3, o = 0.8) => <path d={d} fill="none" stroke={sh} strokeWidth={w} strokeLinecap="round" opacity={o} />;
+  /** The four fingers held straight up, index on the left: [x, tip, base width, tip width]. */
+  const straight: [number, number, number, number][] = [[-8.7, -44, 6.4, 5.4], [-2.4, -48, 6.6, 5.6], [3.9, -46, 6.4, 5.4], [9.7, -39.5, 5.6, 4.8]];
   let body: ReactNode;
   switch (pose) {
     case 'open':
       body = (
         <>
-          {finger(-9.5, -44)}
-          {finger(-3, -48)}
-          {finger(3.5, -46)}
-          {finger(10, -39, -16, 6.4)}
-          <path d="M-12.6 -27H12.6V-6L8 1H-8L-12.6 -6Z" fill={s} strokeLinejoin="round" stroke={s} strokeWidth="1.6" />
-          <rect x="-15" y="-24" width="7" height="21" rx="2.6" fill={s} transform="rotate(-38 -11.5 -8)" />
-          <path d="M-6.2 -38V-28M0.2 -40V-28M6.8 -36V-27" stroke={sh} strokeWidth="1.3" strokeLinecap="round" opacity=".8" />
-          <path d="M-5 -12Q0 -8 6 -12" fill="none" stroke={sh} strokeWidth="1.5" strokeLinecap="round" opacity=".7" />
+          {straight.map(([fx, top, w0, w1]) => <path key={fx} d={fingerPath(fx, -24, top, w0, w1)} fill={s} />)}
+          <path d={palm(-27)} fill={s} />
+          {/* The thumb, from low on the side of the palm, out and up */}
+          <path d={fingerPath(-10, -3, -23, 9.6, 6.6)} fill={s} transform="rotate(-28 -10 -3)" />
+          {crease('M-5.6 -36V-29M0.8 -38V-29M6.8 -35V-28', 1.2, 0.7)}
+          {crease('M-7 -20Q-4 -10 0 -4', 1.4, 0.7)}
         </>
       );
       break;
     case 'point':
       body = (
         <>
-          {finger(-8, -48, -20)}
-          <path d="M-12.6 -25H12.6V-5L8 1H-8L-12.6 -5Z" fill={s} strokeLinejoin="round" stroke={s} strokeWidth="1.6" />
-          <path d="M-2 -21H9M-2 -14H9M-1 -7H8" stroke={sh} strokeWidth="1.5" strokeLinecap="round" />
-          <rect x="-16" y="-14" width="17" height="7" rx="2.6" fill={s} transform="rotate(-12 -7 -10)" />
-          <path d="M-12 -10H-2" stroke={sh} strokeWidth="1.2" strokeLinecap="round" opacity=".6" transform="rotate(-12 -7 -10)" />
+          <path d={fingerPath(-8, -22, -48, 6.6, 5.6)} fill={s} />
+          <path d={palm(-25)} fill={s} />
+          {/* The other three fingers curled into the palm: their knuckle rows */}
+          {crease('M-2 -21H10M-2 -14H10M-1 -7H9', 1.5, 1)}
+          {/* The thumb, laid across the curled fingers */}
+          <g transform="rotate(78 -11.5 -10.4)">
+            <path d={fingerPath(-11.5, -10.4, -30, 7.6, 6.2)} fill={s} />
+            {crease(fingerEdge(-11.5, -10.4, -30, 7.6, 6.2), 1.3, 0.9)}
+          </g>
         </>
       );
       break;
     case 'thumb':
       body = (
         <>
-          <rect x="-11" y="-44" width="8" height="26" rx="3" fill={s} />
-          <path d="M-12.6 -24H13.6V-5L9 1H-8L-12.6 -5Z" fill={s} strokeLinejoin="round" stroke={s} strokeWidth="1.6" />
-          <path d="M3 -18H13M3 -11H13M3 -4H12" stroke={sh} strokeWidth="1.6" strokeLinecap="round" />
-          <path d="M-9 -38Q-7 -40 -5 -38" fill="none" stroke={sh} strokeWidth="1.2" strokeLinecap="round" opacity=".7" />
+          <path d={fingerPath(-7, -18, -44, 8.6, 7)} fill={s} />
+          <path d={palm(-24, 13.6)} fill={s} />
+          {crease('M3 -18H13M3 -11H13M3 -4H12', 1.6, 1)}
+          {crease('M-9.4 -37.5Q-7 -39.5 -4.6 -37.5', 1.2, 0.7)}
         </>
       );
       break;
@@ -271,19 +297,24 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
       // Fingers curled round something held in front (put the object over the gap at y = -20).
       body = (
         <>
-          <path d="M-12.6 -34H12.6V-5L8 1H-8L-12.6 -5Z" fill={s} strokeLinejoin="round" stroke={s} strokeWidth="1.6" />
-          <path d="M-13 -24H6M-13 -16H7M-13 -8H6" stroke={sh} strokeWidth="1.6" strokeLinecap="round" />
-          <rect x="4.5" y="-36" width="8" height="20" rx="3" fill={s} />
+          <path d={palm(-34)} fill={s} />
+          {crease('M-12.6 -24H6M-12.6 -16H7M-12.6 -8H6', 1.6, 1)}
+          <path d={fingerPath(8.5, -16, -36, 8.4, 6.8)} fill={s} />
         </>
       );
       break;
     default:
       body = (
         <>
-          <path d="M-12.6 -26H12.6V-5L8 1H-8L-12.6 -5Z" fill={s} strokeLinejoin="round" stroke={s} strokeWidth="1.6" />
-          {knuckles}
-          <rect x="-15" y="-13" width="18" height="7.4" rx="2.6" fill={s} transform="rotate(-8 -6 -9)" />
-          <path d="M-11 -9H-1" stroke={sh} strokeWidth="1.2" strokeLinecap="round" opacity=".6" />
+          <path d={palm(-26)} fill={s} />
+          {/* The four curled fingers side by side, the thumb folded across under them */}
+          {crease('M-6.3 -24.5V-12.5M0 -25V-12.5M6.3 -24.5V-12.5', 1.5, 0.9)}
+          {/* The thumb, folded across the front of the fist */}
+          <g transform="rotate(84 -12 -7.6)">
+            <path d={fingerPath(-12, -7.6, -32, 8, 6.6)} fill={s} />
+            {crease(fingerEdge(-12, -7.6, -32, 8, 6.6), 1.3, 0.9)}
+            {crease(`M${-12 - 3.6} -8V-30`, 1.3, 0.9)}
+          </g>
         </>
       );
   }
@@ -291,8 +322,8 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
     <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${mirror ? -scale : scale} ${scale})`}>
       {sleeve && (
         <>
-          <rect x="-14" y="4" width="28" height="40" rx="2" fill={sleeve[0]} />
-          <rect x="-14.5" y="1" width="29" height="8" rx="1.6" fill={sleeve[1]} />
+          <rect x="-14" y="4" width="28" height="40" rx="1.5" fill={sleeve[0]} />
+          <rect x="-14.5" y="1" width="29" height="8" rx="1.2" fill={sleeve[1]} />
         </>
       )}
       <Shade color={sh} opacity={0.75} at={[20, -18, 9, 40]}>
@@ -319,44 +350,45 @@ export function Box({ x = 30, y = 50, w = 52, h = 44, depth = 16, open = false, 
   const dy = -depth * 0.62;
   const top: Pt[] = [[x, y], [x + w, y], [x + w + dx, y + dy], [x + dx, y + dy]];
   const side: Pt[] = [[x + w, y], [x + w + dx, y + dy], [x + w + dx, y + h + dy], [x + w, y + h]];
+  // Style B: crisp corners (the stroke of the same colour only softens them by about 1 unit).
   return (
     <g strokeLinejoin="round">
-      <polygon points={pts(side)} fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="2" />
+      <polygon points={pts(side)} fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="1.2" />
       {open ? (
         <>
-          <polygon points={pts(top)} fill={PAL.cardDark} stroke={PAL.cardDark} strokeWidth="2" />
+          <polygon points={pts(top)} fill={PAL.cardDark} stroke={PAL.cardDark} strokeWidth="1.2" />
           {/* Flaps: back flap up, front flap folded out towards the viewer */}
-          <polygon points={pts([[x + dx, y + dy], [x + w + dx, y + dy], [x + w + dx - 4, y + dy - 16], [x + dx - 4, y + dy - 16]])} fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="2" />
-          <polygon points={pts([[x + w, y], [x + w + dx, y + dy], [x + w + dx + 10, y + dy - 8], [x + w + 10, y - 8]])} fill={PAL.card} stroke={PAL.card} strokeWidth="2" />
+          <polygon points={pts([[x + dx, y + dy], [x + w + dx, y + dy], [x + w + dx - 4, y + dy - 16], [x + dx - 4, y + dy - 16]])} fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="1.2" />
+          <polygon points={pts([[x + w, y], [x + w + dx, y + dy], [x + w + dx + 10, y + dy - 8], [x + w + 10, y - 8]])} fill={PAL.card} stroke={PAL.card} strokeWidth="1.2" />
         </>
       ) : (
-        <polygon points={pts(top)} fill="#f0c48a" stroke="#f0c48a" strokeWidth="2" />
+        <polygon points={pts(top)} fill={PAL.cardLight} stroke={PAL.cardLight} strokeWidth="1.2" />
       )}
-      <rect x={x} y={y} width={w} height={h} rx="2" fill={PAL.card} />
+      <rect x={x} y={y} width={w} height={h} rx="1" fill={PAL.card} />
       {open && (
-        <polygon points={pts([[x, y], [x + w, y], [x + w - 5, y - 13], [x - 5, y - 13]])} fill="#f0c48a" stroke="#f0c48a" strokeWidth="2" />
+        <polygon points={pts([[x, y], [x + w, y], [x + w - 5, y - 13], [x - 5, y - 13]])} fill={PAL.cardLight} stroke={PAL.cardLight} strokeWidth="1.2" />
       )}
       {tape && !open && (
         <>
-          <polygon points={pts([[x + w / 2 - 4, y], [x + w / 2 + 4, y], [x + w / 2 + 4 + dx, y + dy], [x + w / 2 - 4 + dx, y + dy]])} fill="#f6dcae" />
-          <rect x={x + w / 2 - 4} y={y} width="8" height={h * 0.34} fill="#f6dcae" />
+          <polygon points={pts([[x + w / 2 - 4, y], [x + w / 2 + 4, y], [x + w / 2 + 4 + dx, y + dy], [x + w / 2 - 4 + dx, y + dy]])} fill={PAL.tape} />
+          <rect x={x + w / 2 - 4} y={y} width="8" height={h * 0.34} fill={PAL.tape} />
         </>
       )}
       {label && (
         <g>
-          <rect x={x + w - 22} y={y + h - 18} width="16" height="11" rx="1.6" fill={PAL.white} />
+          <rect x={x + w - 22} y={y + h - 18} width="16" height="11" rx="1" fill={PAL.white} />
           <path d={`M${x + w - 19} ${y + h - 14}H${x + w - 9}M${x + w - 19} ${y + h - 10.5}H${x + w - 12}`} stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
         </g>
       )}
       {/* Light edge along the top of the front face */}
-      <path d={`M${x + 3} ${y + 2.2}H${x + w - 3}`} stroke="#f6d3a2" strokeWidth="2" strokeLinecap="round" />
+      <path d={`M${x + 2} ${y + 1.6}H${x + w - 2}`} stroke={PAL.cardLight} strokeWidth="1.6" strokeLinecap="round" />
     </g>
   );
 }
 
 /**
- * Speech bubble: a rounded box with a tail and a darker "depth" edge underneath (like the
- * app's buttons). Put dots, a mark, a hand or an icon inside as `children`.
+ * Speech bubble: a box with small rounded corners (style B: radius 4 at most, never a pill), a tail
+ * and a darker "depth" edge underneath. Put dots, a mark, a hand or an icon inside as `children`.
  */
 export function Bubble({ x = 14, y = 14, w = 70, h = 46, tail = 'left', fill = '#e3f5ff', depth = PAL.ice, children }: {
   x?: number; y?: number; w?: number; h?: number;
@@ -365,7 +397,7 @@ export function Bubble({ x = 14, y = 14, w = 70, h = 46, tail = 'left', fill = '
   fill?: string; depth?: string;
   children?: ReactNode;
 }) {
-  const r = Math.min(14, h / 2);
+  const r = Math.min(4, h / 4);
   const tx = tail === 'left' ? x + w * 0.26 : x + w * 0.74;
   const tip = tail === 'left' ? tx - 9 : tx + 9;
   const bottom = tail === 'none' ? '' : `H${r1(tx + 8)}L${r1(tip)} ${y + h + 13}L${r1(tx - 8)} ${y + h}`;
@@ -373,8 +405,8 @@ export function Bubble({ x = 14, y = 14, w = 70, h = 46, tail = 'left', fill = '
     `${bottom}H${x + r}A${r} ${r} 0 0 1 ${x} ${y + h - r}V${y + r}A${r} ${r} 0 0 1 ${x + r} ${y}Z`;
   return (
     <g strokeLinejoin="round">
-      <path d={d} fill={depth} stroke={depth} strokeWidth="2" transform="translate(0 3.5)" />
-      <path d={d} fill={fill} stroke={fill} strokeWidth="2" />
+      <path d={d} fill={depth} stroke={depth} strokeWidth="1.2" transform="translate(0 3)" />
+      <path d={d} fill={fill} stroke={fill} strokeWidth="1.2" />
       {children}
     </g>
   );
@@ -519,47 +551,56 @@ export function Move({ kind, dx = 0, dy = 0, turn = 0, at, grow = 0.1, once = fa
  * A clock face. `hour` (0-12, fractions allowed) and `minute` set the hands; `bells` turns it
  * into an alarm clock with two bells and feet. `face` is drawn on the dial, under the hands. With
  * `ran` (minutes), the hands run on the intro card from `ran` minutes earlier to the time (Move).
+ * Style B: a slim case round a big dial, twelve hour marks (only the four main ones on a small
+ * clock) and tapered hands, like a real wall clock.
  */
 export function Clock({ cx = 60, cy = 60, r = 36, hour = 10, minute = 10, rim = PAL.sky, rimShade = PAL.skyShade, bells = false, face, ran }: {
   cx?: number; cy?: number; r?: number; hour?: number; minute?: number; rim?: string; rimShade?: string; bells?: boolean; face?: ReactNode; ran?: number;
 }) {
-  const hand = (turns: number, len: number) => {
+  /** A tapered hand from the centre, `len` long, `w` wide at the hub (a little tail behind it). */
+  const hand = (turns: number, len: number, w: number) => {
     const a = turns * 2 * Math.PI - Math.PI / 2;
-    return `M${cx} ${cy}L${r1(cx + Math.cos(a) * len)} ${r1(cy + Math.sin(a) * len)}`;
+    const ux = Math.cos(a);
+    const uy = Math.sin(a);
+    const tail = w * 1.2;
+    const p = (along: number, side: number) => `${r1(cx + ux * along - uy * side)} ${r1(cy + uy * along + ux * side)}`;
+    return `M${p(-tail, -w / 2)}L${p(len, -w * 0.22)}L${p(len, w * 0.22)}L${p(-tail, w / 2)}Z`;
   };
-  const ticks = [0, 1, 2, 3].map((i) => {
-    const a = (i * Math.PI) / 2;
-    const x0 = cx + Math.cos(a) * r * 0.62;
-    const y0 = cy + Math.sin(a) * r * 0.62;
-    return `M${r1(x0)} ${r1(y0)}L${r1(cx + Math.cos(a) * r * 0.72)} ${r1(cy + Math.sin(a) * r * 0.72)}`;
+  const n = r >= 20 ? 12 : 4;
+  const marks = Array.from({ length: n }, (_, i) => {
+    const main = n === 4 || i % 3 === 0;
+    const a = (i / n) * 2 * Math.PI;
+    const r0 = r * (main ? 0.66 : 0.72);
+    return { d: `M${r1(cx + Math.cos(a) * r0)} ${r1(cy + Math.sin(a) * r0)}L${r1(cx + Math.cos(a) * r * 0.78)} ${r1(cy + Math.sin(a) * r * 0.78)}`, main };
   });
   return (
     <g>
       {bells && (
         <>
-          <path d={`M${cx - r * 0.55} ${cy + r * 0.8}L${cx - r * 0.8} ${cy + r * 1.08}M${cx + r * 0.55} ${cy + r * 0.8}L${cx + r * 0.8} ${cy + r * 1.08}`} stroke={rimShade} strokeWidth={r * 0.14} strokeLinecap="round" />
+          <path d={`M${cx - r * 0.55} ${cy + r * 0.8}L${cx - r * 0.8} ${cy + r * 1.08}M${cx + r * 0.55} ${cy + r * 0.8}L${cx + r * 0.8} ${cy + r * 1.08}`} stroke={rimShade} strokeWidth={r * 0.12} strokeLinecap="round" />
           <path d={`M${cx - r * 1.05} ${cy - r * 0.55}A${r * 0.42} ${r * 0.42} 0 0 1 ${cx - r * 0.5} ${cy - r * 1.02}Z`} fill={rim} transform={`rotate(-8 ${cx} ${cy})`} />
           <path d={`M${cx + r * 0.5} ${cy - r * 1.02}A${r * 0.42} ${r * 0.42} 0 0 1 ${cx + r * 1.05} ${cy - r * 0.55}Z`} fill={rimShade} transform={`rotate(8 ${cx} ${cy})`} />
-          <rect x={cx - 3} y={cy - r - 7} width="6" height="8" rx="2" fill={rimShade} />
+          <rect x={cx - 3} y={cy - r - 7} width="6" height="8" rx="1" fill={rimShade} />
         </>
       )}
       <Shade color={rimShade} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
         <circle cx={cx} cy={cy} r={r} fill={rim} />
       </Shade>
-      <Shade color={PAL.paperShade} opacity={1} at={[cx + r * 1.1, cy, r * 0.55, r * 1.2]}>
-        <circle cx={cx} cy={cy} r={r * 0.8} fill={PAL.white} />
+      <Shade color={PAL.paperShade} opacity={1} at={[cx + r * 1.12, cy, r * 0.55, r * 1.2]}>
+        <circle cx={cx} cy={cy} r={r * 0.87} fill={PAL.white} />
       </Shade>
       {face}
-      <path d={ticks.join('')} stroke={PAL.line} strokeWidth={Math.max(2, r * 0.07)} strokeLinecap="round" />
+      <path d={marks.filter((m) => m.main).map((m) => m.d).join('')} stroke={PAL.steelDark} strokeWidth={Math.max(2, r * 0.065)} strokeLinecap="round" />
+      {marks.some((m) => !m.main) && <path d={marks.filter((m) => !m.main).map((m) => m.d).join('')} stroke={PAL.line} strokeWidth={Math.max(1.2, r * 0.035)} strokeLinecap="round" />}
       {[
-        [((hour % 12) + minute / 60) / 12, r * 0.42, Math.max(3, r * 0.12), (ran ?? 0) / 2],
-        [minute / 60, r * 0.6, Math.max(2.4, r * 0.08), (ran ?? 0) * 6],
+        [((hour % 12) + minute / 60) / 12, r * 0.46, Math.max(3.2, r * 0.13), (ran ?? 0) / 2],
+        [minute / 60, r * 0.68, Math.max(2.6, r * 0.09), (ran ?? 0) * 6],
       ].map(([turns, len, width, back], i) => {
-        const path = <path key={i} d={hand(turns, len)} stroke={PAL.ink} strokeWidth={width} strokeLinecap="round" />;
+        const path = <path key={i} d={hand(turns, len, width)} fill={PAL.ink} stroke={PAL.ink} strokeWidth="1" strokeLinejoin="round" />;
         return ran ? <Move key={i} kind="turn" turn={-back} at={[cx, cy]}>{path}</Move> : path;
       })}
-      <circle cx={cx} cy={cy} r={Math.max(2.4, r * 0.09)} fill={PAL.red} />
-      <Shine d={`M${cx - r * 0.72} ${cy - r * 0.28}A${r * 0.78} ${r * 0.78} 0 0 1 ${cx - r * 0.3} ${cy - r * 0.72}`} width={Math.max(2.6, r * 0.09)} opacity={0.5} />
+      <circle cx={cx} cy={cy} r={Math.max(2.2, r * 0.07)} fill={PAL.red} />
+      <Shine d={`M${cx - r * 0.74} ${cy - r * 0.3}A${r * 0.8} ${r * 0.8} 0 0 1 ${cx - r * 0.3} ${cy - r * 0.74}`} width={Math.max(2.2, r * 0.07)} opacity={0.45} />
     </g>
   );
 }
@@ -575,19 +616,20 @@ export function Calendar({ x = 24, y = 22, w = 72, h = 76, mark = 9, header = PA
   const ch = (h - 30) / 3;
   return (
     <g>
-      <rect x={x} y={y + 4} width={w} height={h} rx="9" fill={PAL.paperShade} />
-      <rect x={x} y={y} width={w} height={h} rx="9" fill={PAL.white} />
-      <path d={`M${x} ${y + 9}A9 9 0 0 1 ${x + 9} ${y}H${x + w - 9}A9 9 0 0 1 ${x + w} ${y + 9}V${y + 20}H${x}Z`} fill={header} />
-      <path d={`M${x + w * 0.7} ${y}H${x + w - 9}A9 9 0 0 1 ${x + w} ${y + 9}V${y + 20}H${x + w * 0.7}Z`} fill={headerShade} opacity=".6" />
-      <rect x={x + w * 0.26} y={y - 6} width="6" height="14" rx="3" fill={PAL.slate} />
-      <rect x={x + w * 0.74 - 6} y={y - 6} width="6" height="14" rx="3" fill={PAL.slate} />
+      <rect x={x} y={y + 4} width={w} height={h} rx="2" fill={PAL.paperShade} />
+      <rect x={x} y={y} width={w} height={h} rx="2" fill={PAL.white} />
+      <path d={`M${x} ${y + 2}A2 2 0 0 1 ${x + 2} ${y}H${x + w - 2}A2 2 0 0 1 ${x + w} ${y + 2}V${y + 20}H${x}Z`} fill={header} />
+      <path d={`M${x + w * 0.7} ${y}H${x + w - 2}A2 2 0 0 1 ${x + w} ${y + 2}V${y + 20}H${x + w * 0.7}Z`} fill={headerShade} opacity=".6" />
+      {/* The two rings it hangs by */}
+      <rect x={x + w * 0.26} y={y - 6} width="5" height="13" rx="1.5" fill={PAL.slate} />
+      <rect x={x + w * 0.74 - 5} y={y - 6} width="5" height="13" rx="1.5" fill={PAL.slate} />
       {Array.from({ length: 12 }, (_, i) => {
         const cx = x + 8 + (i % 4) * cw + cw / 2;
         const cy = y + 26 + Math.floor(i / 4) * ch + ch / 2;
         return i === mark ? (
           <circle key={i} cx={cx} cy={cy} r={Math.min(cw, ch) * 0.46} fill={header} />
         ) : (
-          <rect key={i} x={cx - cw * 0.28} y={cy - ch * 0.22} width={cw * 0.56} height={ch * 0.44} rx="2" fill={PAL.mist} />
+          <rect key={i} x={cx - cw * 0.28} y={cy - ch * 0.22} width={cw * 0.56} height={ch * 0.44} rx="1" fill={PAL.mist} />
         );
       })}
     </g>
@@ -733,16 +775,18 @@ export const BUST_TORSO: Record<CharacterId, (id: string) => ReactNode> = {
       <path d={BUST} fill={CAST.orange} />
       <path d="M50 91H70L60 107Z" fill={CAST.blue} />
       <path d="M51 92L60 99L56 103ZM69 92L60 99L64 103Z" fill={CAST.blueLight} />
-      <path d="M42.5 96V134M77.5 96V134" stroke="#eef5f7" strokeWidth="5" />
+      {/* Reflective braces: silver, like all reflective tape in the pictures (never white) */}
+      <path d="M42.5 96V134M77.5 96V134" stroke={PAL.silver} strokeWidth="5" />
+      <path d="M44.6 96V134M79.6 96V134" stroke={PAL.silverShade} strokeWidth="1.2" />
       {BUST_SHADE}
     </>
   )),
   amina: (id) => bustClip(id, (
     <>
-      <path d={BUST} fill={PAL.green} />
-      <path d="M36 92L43 96H77L84 92L86 105H34Z" fill={PAL.purple} />
-      <path d="M78 96L84 92L86 105H80Z" fill={PAL.purpleShade} />
-      <path d="M60 105V134" stroke={PAL.greenShade} strokeWidth="2" />
+      <path d={BUST} fill={CAST.green} />
+      <path d="M36 92L43 96H77L84 92L86 105H34Z" fill={CAST.purple} />
+      <path d="M78 96L84 92L86 105H80Z" fill={CAST.purpleShade} />
+      <path d="M60 105V134" stroke={CAST.greenShade} strokeWidth="2" />
       {BUST_SHADE}
     </>
   )),

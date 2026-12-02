@@ -154,7 +154,8 @@ export default {
           <>
             <path d={BUST} fill={PAL.blue} />
             <path d="M33 134L34 108Q36 99 46 96L52 94L60 112L68 94L74 96Q84 99 86 108L87 134Z" fill={PAL.yellowLight} />
-            <path d="M34 118H86V125H34Z" fill={PAL.paperShade} />
+            <path d="M34 118H86V125H34Z" fill={PAL.silver} />
+            <path d="M34 123.4H86V125H34Z" fill={PAL.silverShade} />
             <path d="M46 96L52 94L60 112L68 94L74 96" fill="none" stroke={PAL.yellowShade} strokeWidth="2" strokeLinejoin="round" />
             <circle cx="73" cy="109" r="9.5" fill={PAL.white} />
             <path d={plus(73, 109, 6.5, 4)} fill={PAL.green} />

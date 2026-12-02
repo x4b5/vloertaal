@@ -315,7 +315,7 @@ export default {
             {/* Torso: tilted back */}
             <g transform="rotate(-58 64 68)">
               <path d="M48 70C46 58 48 46 64 46C80 46 82 58 80 70Q64 76 48 70Z" fill={vest} transform="translate(0 0)" />
-              <rect x="46" y="56" width="36" height="5" fill="#ffe066" />
+              <rect x="46" y="56" width="36" height="5" fill={PAL.silver} />
             </g>
             {/* Head */}
             <Head who="bram" x={47} y={58} s={0.5} rot={-50} expr="disappointed" />

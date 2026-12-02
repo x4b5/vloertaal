@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
+import { Glove } from '../gear';
 
 export default {
   // "de hittekleding": the heat-protective clothing — a worker in a silver (aluminised) heat suit: a hood
@@ -18,13 +19,17 @@ export default {
       <path d="M62 80L60 100M76 80L78 100" stroke={PAL.mist} strokeWidth="11" />
       <path d="M62 80L60 100" stroke={PAL.paper} strokeWidth="4" opacity=".7" />
       <path d="M76 80L78 100" stroke={PAL.steel} strokeWidth="11" />
-      <rect x="51" y="96" width="15" height="8" rx="3" fill={PAL.steel} />
-      <rect x="73" y="96" width="15" height="8" rx="3" fill={PAL.line} />
-      {/* The arms, the left reaching towards the glow, silver gloves */}
-      <path d="M54 52L44 70" stroke={PAL.mist} strokeWidth="10" />
-      <rect x="37" y="66" width="12" height="13" rx="4" fill={PAL.steel} />
-      <path d="M86 52L90 76" stroke={PAL.steel} strokeWidth="10" />
-      <rect x="84" y="72" width="12" height="13" rx="4" fill={PAL.line} />
+      {/* Silver boots with a thick dark sole, seen from the front */}
+      <path d="M53 92H66V101H51V96Q51 92 53 92Z" fill={PAL.silver} />
+      <path d="M62 92H66V101H62Z" fill={PAL.silverShade} />
+      <rect x="50" y="100" width="17" height="4" rx="1" fill={PAL.slate} />
+      <path d="M73 92H86Q88 92 88 96V101H73Z" fill={PAL.silverShade} />
+      <rect x="72" y="100" width="17" height="4" rx="1" fill={PAL.slate} />
+      {/* The arms, the left reaching towards the glow, in the silver heat gloves of the gear */}
+      <path d="M54 52L46 66" stroke={PAL.mist} strokeWidth="10" />
+      <Glove kind="heat" x={43} y={71} rotate={-151} s={0.26} />
+      <path d="M86 52L89 70" stroke={PAL.steel} strokeWidth="10" />
+      <Glove kind="heat" x={90} y={75} rotate={171} s={0.26} mirror />
       {/* The coat */}
       <Shade color={PAL.steel} opacity={1} at={[92, 66, 9, 30]}>
         <path d="M50 54Q50 44 60 42H80Q90 44 90 54V86H50Z" fill={PAL.mist} />

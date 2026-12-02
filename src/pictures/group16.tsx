@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Arrow, Box, Clock, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
+import { Boot } from './gear';
 
 /**
  * Word pictures, group 16 (keyed by id): "Uitdrukkingen en gezegden" (src/content/sayings.ts).
@@ -160,17 +161,17 @@ export default {
         <circle cx="58" cy="89" r="14" fill={PAL.red} />
       </Shade>
       <Shine d="M49 84A9 9 0 0 1 55 79" width={3} opacity={0.6} />
-      {/* Seat and thigh up to the knee, shin down to the boot */}
-      <path d="M60 32L88 88" stroke={PAL.blueShade} strokeWidth="22" strokeLinecap="round" />
+      {/* The safety boot of the gear (toe cap, thick sole), the trouser leg over its shaft */}
+      <Boot x={62} y={57.5} s={0.46} />
+      {/* Seat and thigh up to the knee, shin down into the boot */}
+      <path d="M58 32L80.5 77" stroke={PAL.blueShade} strokeWidth="21" />
+      <circle cx="59" cy="33" r="10.5" fill={PAL.blueShade} />
       <circle cx="24" cy="88" r="15" fill={PAL.blue} />
       <path d="M26 88L58 32" stroke={PAL.blue} strokeWidth="26" strokeLinecap="round" />
       <path d="M20 80L44 40" stroke={PAL.blueLight} strokeWidth="3.4" strokeLinecap="round" opacity=".7" />
       {/* Knee pad on the knee */}
       <ellipse cx="62" cy="30" rx="13" ry="12" fill={PAL.orange} />
       <path d="M55 33Q62 38 69 33" fill="none" stroke={PAL.orangeShade} strokeWidth="2.2" strokeLinecap="round" />
-      {/* Boot */}
-      <path d="M80 84Q88 78 96 82L106 92Q110 98 104 101H82Q76 100 78 92Z" fill={PAL.brown} />
-      <rect x="78" y="98" width="30" height="5" rx="2.5" fill={PAL.slateDark} />
     </g>
   ),
 

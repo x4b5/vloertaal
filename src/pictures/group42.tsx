@@ -113,7 +113,8 @@ export default {
       <g transform="translate(54 122) scale(0.8) translate(-60 -134)">
         <path d="M25 134L26.5 112Q29 101 40 97L53 134ZM95 134L93.5 112Q91 101 80 97L67 134Z" fill={PAL.yellow} />
         <path d="M84 100Q91 103 93.5 112L95 134H86Z" fill={PAL.yellowShade} />
-        <path d="M27 121H49M71 121H93" stroke={PAL.paper} strokeWidth="6" />
+        <path d="M27 121H49M71 121H93" stroke={PAL.silver} strokeWidth="6" />
+        <path d="M27 123.4H49M71 123.4H93" stroke={PAL.silverShade} strokeWidth="1.4" />
       </g>
       {/* Clipboard */}
       <rect x="77" y="73" width="30" height="38" rx="3" fill={PAL.cardDark} />
