@@ -484,7 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: "Hadda xusuustaada ka dheh: maxay ahayd Af-Holandiis?", // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: "Erayada 2 toddobaad ama ka badan ka hor: weli waxaad taqaanay {n} ka mid ah {m}.", // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: "Ficilku wuxuu ku jiraa booska 2aad.", // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Dhammaad: heb ama ben meesha 2aad, falka dhammaadka.', // nieuw, nalezen
+    pastRule: 'Dhammaad: heb ama ben meesha 2aad, falka dhammaadka. Ben waxaa la isticmaalaa marka la tago, la yimaado ama la bilaabo (gaan, komen, beginnen), iyo marka aad meel kale u guurto.', // nieuw, nalezen
     playPoints: "Dhibco", // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: "Dhammaan dhibcahaaga", // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: "Jawiga", // nieuw, nalezen // nagelezen AI 28 nov

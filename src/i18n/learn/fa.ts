@@ -352,7 +352,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "پرسیده‌اند کف زمین تمام شده یا نه: بله، و کار دیگری که کردی.", // nieuw, nalezen
     'c.happened.a.why': "پرسیده‌اند چه کسی دیده: تو، و قبلاً گزارشش داده‌ای.", // nieuw, nalezen
-    'c.yesterday.a.why': "پرسیده‌اند کجا بودی: مریض بودی، و به‌موقع زنگ زدی.", // nieuw, nalezen
+    'c.yesterday.a.why': "پرسیده‌اند کجا بودی: مریض بودی، و ساعت هفت زنگ زدی.", // nieuw, nalezen
     'c.howwasit.a.why': "پرسیده‌اند چطور پیش رفت: خوب، و کاری که کردید.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "پرسیده‌اند چرا زنگ می‌زنی: دیرتر می‌رسی، و دلیلش.", // nieuw, nalezen

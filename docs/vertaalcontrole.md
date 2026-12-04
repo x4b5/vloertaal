@@ -2979,3 +2979,21 @@ groot genoeg", omdat "te klein" daar het geslacht van het kind volgt.
 - Controleer 'la lingerie' (linnenkamer in een hotel) en 'la toise' (meetlat bij een attractie) als begrijpelijke woorden voor A2-leerders.
 - 'Désolé/Désolée' staat in m/f-vorm met 'Je regrette' als neutrale vorm, zoals elders in het bestand.
 - 'Ne va jamais sans collègue' en 'sans un collègue' zijn bewust genderneutraal gekozen in plaats van 'seul(e)'.
+
+## Kwaliteitsronde "Wat is er gebeurd?", "Waarom?" en "Klanten helpen" (4 december 2026)
+
+Opnieuw vertaald na een review: 16 teksten (onder meer *Dat kan ik niet beloven*, *U kunt het vragen
+bij de receptie*, *Wat vervelend* als meeleven, twee nieuwe tiptitels), de uitleg na de oefening
+"Zeg dat het klaar is" (`pastRule`, nu ook wanneer het *ben* is) en één gesprekuitleg.
+
+- **Alle talen:** *c.complaint.a* ("Wat vervelend") moet klinken als meeleven, niet als sorry zeggen
+  voor een fout. ro 'Îmi pare rău să aud asta' kan ook als excuus klinken; check dat.
+- **ti:** 'ሰዓት ሸውዓተ' (om zeven uur, *c.yesterday.a.why*): in de Eritrese tijd kan dit 1 uur
+  betekenen. Is het duidelijk dat 7 uur 's ochtends bedoeld is?
+- **fa / prs:** 'لازم نیست کسی را مقصر بدانی' en 'لازم نیست کسی را ملامت کنید' (je hoeft niemand de
+  schuld te geven, *c.happened.b*): natuurlijk?
+- **ar:** *s.greetvisitor.3* houdt 'يمكنك' (geen aparte beleefde vorm); voor *w.excuses* staat 'أعتذر'.
+- **fr:** *c.complaint.a* is nu 'C’est vraiment embêtant pour vous.' (geen 'Je suis désolé(e)').
+- **pl:** *s.greetvisitor.3* is onpersoonlijk ('Można o to zapytać…') om Pan/Pani te vermijden.
+- **pt / tr:** *c.complaint.q* staat nu in de verleden tijd; de tegenwoordige tijd kan ook.
+- **tr:** de tweede zin van `pastRule` begint met 'Ben: …'; check of de volgorde goed leest.

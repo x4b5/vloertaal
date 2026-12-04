@@ -353,7 +353,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "መሬት ተወዲኡ ድዩ ተሓቲቱ: እወ፡ ካልእ እንታይ ከም ዝተገብረ ድማ።", // nieuw, nalezen
     'c.happened.a.why': "መን ከም ዝረኣዮ ተሓቲቱ: ባዕሉ ርእዩ፡ ብቕጽበት ድማ ተሓቢሩ።", // nieuw, nalezen
-    'c.yesterday.a.why': "ኣበይ ከም ዝነበረ ተሓቲቱ: ሓሚሙ ነይሩ፡ ብግዜኡ ድማ ተደዊሉ።", // nieuw, nalezen
+    'c.yesterday.a.why': "ኣበይ ከም ዝነበረ ተሓቲቱ: ሓሚሙ ነይሩ፡ ኣብ ሰዓት ሸውዓተ ድማ ተደዊሉ።", // nieuw, nalezen
     'c.howwasit.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: ጽቡቕ፡ እንታይ ከም ዝተሰርሐ ድማ።", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "ስለምንታይ ከም ዝደወለ ተሓቲቱ: ከም ዝድንጒ፡ ምኽንያቱ ድማ።", // nieuw, nalezen

@@ -5214,7 +5214,7 @@ const t: CultureTranslation = {
     's.howwasit.3': "Gaariga xamuulka saacad ayaan sugay.", // nieuw, nalezen
     'c.howwasit.q': "Sidee bay ahayd saaka?", // nieuw, nalezen
     'c.howwasit.a': "Si fiican. Aad baan u shaqaynay.", // nieuw, nalezen
-    'c.donetoday': "Sheeg waxa la sameeyay, iyo waxa aan weli la samayn", // nieuw, nalezen
+    'c.donetoday': "Dhammaaday mise weli? Si daacad ah u sheeg", // nieuw, nalezen
     'c.donetoday.b': "Dhammaadka hawl ama wareegga shaqada, u sheeg madaxaaga ama saaxiibka shaqo ee xiga waxa aad samaysay. Sidoo kale sheeg waxa aadan weli samayn, iyo sababta. “Heb je de vloer al gedaan?” waa su'aal caadi ah: waxay ugu baahan yihiin qorshaynta. Macnaheedu ma aha inaysan kugu kalsoonayn. Si daacad ah u jawaab: “nog niet” ayaa ka wanaagsan “ja” aan run ahayn.", // nieuw, nalezen
     'c.donetoday.p': "Kan waan sameeyay. Kan weli ma samayn.", // nieuw, nalezen
     'c.donetoday.s': "Madaxaagu wuxuu ku weydiinayaa: “Heb je de kantine al gedaan?” Weli waqti uma aadan helin. Maxaad samaynaysaa?", // nieuw, nalezen
@@ -5222,11 +5222,11 @@ const t: CultureTranslation = {
     'c.donetoday.o2': "Dheh “ja”, oo hadda si dhakhso ah u samee.", // nieuw, nalezen
     'c.donetoday.o3': "Waxba ha odhan, oo rajee inay illaawaan.", // nieuw, nalezen
     'c.donetoday.w': "“nog niet” daacad ah ayaa caawiya qorshaynta. “ja” aan run ahayn wuxuu dhibaato keenaa goor dambe, adiga iyo kooxdaadaba.", // nieuw, nalezen
-    'c.happened': "Sheeg waxa dhacay, ma aha cidda eedda leh", // nieuw, nalezen
-    'c.happened.b': "Shaqada wax ma ku khaldameen? Wax ma jabeen ama ma dhaceen, mise mashiin ayaa istaagay? Isla markiiba u sheeg madaxaaga, xitaa haddii ay ahayd qaladkaaga. Sheeg waxa dhacay, meesha iyo goorta. Xaqiiqada ku eekow: uma baahnid inaad sheegto cidda eedda leh. Shirkado badan waxay leeyihiin foom ama app lagu soo sheego. Qof ma dhaawacmay? Marka hore caawimo raadso. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.happened': "Sheeg waxa dhacay, xitaa haddii ay ahayd qaladkaaga", // nieuw, nalezen
+    'c.happened.b': "Shaqada wax ma ku khaldameen? Wax ma jabeen ama ma dhaceen, mise mashiin ayaa istaagay? Isla markiiba u sheeg madaxaaga, xitaa haddii ay ahayd qaladkaaga. Xaqiiqada ku eekow: waxa dhacay, meesha iyo goorta. Uma baahnid inaad qofna eedayso. Shirkado badan waxay leeyihiin foom ama app lagu soo sheego. Qof ma dhaawacmay? Marka hore caawimo raadso. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.happened.p': "Wax baa dhacay. Ma iman kartaa wax yar?", // nieuw, nalezen
     'c.happened.s': "Sanduuq ayaa si kama' ah gacanta kaaga dhacay. Dhalo ku jirtay ayaa jabtay. Cidna ma aragin. Maxaad samaynaysaa?", // nieuw, nalezen
-    'c.happened.o1': "U sheeg madaxaaga waxa dhacay.", // nieuw, nalezen
+    'c.happened.o1': "Meesha ammaan ka dhig, oo u sheeg madaxaaga.", // nieuw, nalezen
     'c.happened.o2': "Nadiifi oo waxba ha odhan.", // nieuw, nalezen
     'c.happened.o3': "Iska dhaaf: qof kale ayaa heli doona.", // nieuw, nalezen
     'c.happened.w': "Qof walba mararka qaarkood wuu khaldamaa. Marka aad sheegto, waa la hagaajin karaa, oo waxaad muujinaysaa inaad daacad tahay. Qalad la qariyay wuu sii weynaadaa.", // nieuw, nalezen
@@ -5281,18 +5281,18 @@ const t: CultureTranslation = {
     'w.gevolg': "natiijada, cawaaqibta", // nieuw, nalezen
     's.thatswhy.1': "Dhulka dhalo ayaa yaal. Sidaas darteed isla markiiba waan xaaqayaa.", // nieuw, nalezen
     's.thatswhy.2': "Mashiinku saliid ayuu daadinayaa. Sidaas darteed waan damiyaa.", // nieuw, nalezen
-    's.thatswhy.3': "Aad baan u daallanahay. Sidaas darteed nasasho gaaban ayaan qaadanayaa.", // nieuw, nalezen
+    's.thatswhy.3': "Aad baan u daallanahay. Sidaas darteed nasasho gaaban ayaan codsanayaa.", // nieuw, nalezen
     'c.thatswhy.q': "Maxaa marinka loo xiray?", // nieuw, nalezen
     'c.thatswhy.a': "Dhulka saliid ayaa ku jirta. Sidaas darteed waa inaad wareegtaa.", // nieuw, nalezen
     'l.askwhy': "Ma weydiin karaa sababta?", // nieuw, nalezen
-    'w.zodat': "si, si ay u", // nieuw, nalezen
+    'w.zodat': "si, si ay u (falku wuxuu aadaa dhammaadka)", // nieuw, nalezen
     'w.bedoeling': "ujeeddada (waxa qof doonayo inay dhacdo)", // nieuw, nalezen
     'w.snappen': "fahmid", // nieuw, nalezen
     'w.logisch': "macquul, macno samaynaya", // nieuw, nalezen
     'w.nut': "faa'iidada (waxa uu shay u fiican yahay)", // nieuw, nalezen
     'w.voorstel': "soo jeedin (fikrad la bixiyo)", // nieuw, nalezen
     's.askwhy.1': "Ma weydiin karaa sababta?", // nieuw, nalezen
-    's.askwhy.2': "Waa maxay ujeeddada tan?", // nieuw, nalezen
+    's.askwhy.2': "Waa maxay ujeeddada xeerkaas?", // nieuw, nalezen
     's.askwhy.3': "Hadda waan fahmay. Taasi waa macquul.", // nieuw, nalezen
     'c.askwhy.q': "Maxaynu halkan jaakad digniin u xiranaa?", // nieuw, nalezen
     'c.askwhy.a': "Si uu darawalku noo arko si fiican.", // nieuw, nalezen
@@ -5306,7 +5306,7 @@ const t: CultureTranslation = {
     'c.because.w': "Marka uu ogaado sababta iyo waqtiga, madaxaagu wuu qorshayn karaa shaqada. Wicitaan gaaban ka hor intaadan bilaabin ayaa ku filan.", // nieuw, nalezen
     'c.safereason': "Xeer badbaado wuxuu leeyahay sabab", // nieuw, nalezen
     'c.safereason.b': "Xeer kasta oo badbaado wuxuu leeyahay sabab: galoofyo maxaa yeelay mindidu way fiiqan tahay, si tartiib ah u socod maxaa yeelay dhulku wuu qoyan yahay. Markaad ogaato sababta, xeerka si fiican ayaad u xasuusataa. Sababta u sharax saaxiib shaqo oo cusub sidoo kale, adigoo isticmaalaya “omdat”. Ma garanaysid sababta xeer u jiro? Weydii madaxaaga. Weligaa ha ka boodin xeer maxaa yeelay way ka dhakhso badan tahay. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
-    'c.safereason.p': "Si tartiib ah u soco, maxaa yeelay dhulku wuu qoyan yahay.", // nieuw, nalezen
+    'c.safereason.p': "Halkan si tartiib ah ayaan u soconnaa, maxaa yeelay waa simbiriirix.", // nieuw, nalezen
     'c.safereason.s': "Saaxiib shaqo oo cusub ayaa ku weydiiya: “Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Maxaad samaynaysaa?", // nieuw, nalezen
     'c.safereason.o1': "Sheeg sababta: jajab ayaa indhaha ku dhici kara.", // nieuw, nalezen
     'c.safereason.o2': "Dheh: “Waa xeerka,” waxna ha ku darin.", // nieuw, nalezen
@@ -5322,7 +5322,7 @@ const t: CultureTranslation = {
     'c.thatswhy.w': "Waxaa laga yaabaa in dhalo kale dhacday, ama qof dhaawacmay. Marka madaxaagu ogaado waxa dhacay iyo waxa aad samaysay, wuu hubin karaa inta kale.", // nieuw, nalezen
     'c.askwhy': "Weydiinta sababta waa la oggol yahay", // nieuw, nalezen
     'c.askwhy.b': "Shaqada halkan waxaad weydiin kartaa “waarom?”. Si deggan oo saaxiibtinimo leh u weydii: “Mag ik vragen waarom?” Madaxaagu inta badan wuu sharxi doonaa. Ma aha edeb darro: waxay muujinaysaa inaad la fikirayso. Fikrad ka wanaagsan ma haysaa? Dheh: “Mag ik een voorstel doen?” Marka ay khusayso badbaadada, marka hore samee waxa lagu weydiiyay, kadibna weydii sababta.", // nieuw, nalezen
-    'c.askwhy.p': "Ma soo jeedin karaa fikrad?", // nieuw, nalezen
+    'c.askwhy.p': "Ma weydiin karaa sababta ay tahay in sidaas loo sameeyo?", // nieuw, nalezen
     'c.askwhy.s': "Madaxaagu wuxuu leeyahay: “Vanaf morgen beginnen we om zeven uur.” Ma fahmaysid sababta. Maxaad samaynaysaa?", // nieuw, nalezen
     'c.askwhy.o1': "Si deggan u weydii: “Mag ik vragen waarom?”", // nieuw, nalezen
     'c.askwhy.o2': "Waxba ha odhan, oo saaxiibada u caw.", // nieuw, nalezen
@@ -5380,7 +5380,7 @@ const t: CultureTranslation = {
     'w.verdwalen': "jidka ka lumid", // nieuw, nalezen
     's.greetvisitor.1': "Subax wanaagsan, ma ku caawin karaa?", // nieuw, nalezen
     's.greetvisitor.2': "Wiishku halkaas ayuu yaal, dhammaadka marinka.", // nieuw, nalezen
-    's.greetvisitor.3': "Ma garanayo. Fadlan weydii soo dhaweynta.", // nieuw, nalezen
+    's.greetvisitor.3': "Ma garanayo. Waxaad weydiin kartaa soo dhaweynta.", // nieuw, nalezen
     'c.greetvisitor.q': "Raalli ahow, xaggee buu ku yaal qolka shirarku?", // nieuw, nalezen
     'c.greetvisitor.a': "Dabaqa labaad. Fadlan wiishka qaado, kadibna bidix u leexo.", // nieuw, nalezen
     'c.greetvisitor': "Booqde ayaa jidka ku weydiinaya", // nieuw, nalezen
@@ -5399,7 +5399,7 @@ const t: CultureTranslation = {
     'w.levertijd': "waqtiga keenista", // nieuw, nalezen
     'w.vandaagnog': "maanta gudaheeda", // nieuw, nalezen
     's.checkfirst.1': "Daqiiqad, waan soo weydiinayaa.", // nieuw, nalezen
-    's.checkfirst.2': "Ma hubo. Waxba ballan kuma qaadayo.", // nieuw, nalezen
+    's.checkfirst.2': "Ma hubo. Taas ballan kuma qaadi karo.", // nieuw, nalezen
     's.checkfirst.3': "Ma sugi kartaa daqiiqad? Hadda ayaan soo noqonayaa.", // nieuw, nalezen
     'c.checkfirst.q': "Maanta ma diyaar noqon karaa?", // nieuw, nalezen
     'c.checkfirst.a': "Ma hubo. Madaxayga ayaan weydiinayaa.", // nieuw, nalezen
@@ -5413,7 +5413,7 @@ const t: CultureTranslation = {
     'c.checkfirst.w': "Ballan aan la oofin karin ayaa macmiilka goor dambe cadhaysiisa. Marka hore hubintu waxay qaadataa daqiiqad, waxayna bixisaa jawaab run ah.", // nieuw, nalezen
     'l.complaint': "Macmiil ayaa cabanaya", // nieuw, nalezen
     'w.klagen': "ka cabasho", // nieuw, nalezen
-    'w.excuses': "raalli-gelin", // nieuw, nalezen
+    'w.excuses': "raalli-gelin (“mijn excuses”: waan ka xumahay)", // nieuw, nalezen
     'w.ontevreden': "aan ku qanacsanayn", // nieuw, nalezen
     'w.vervelend': "dhib leh, aan fiicnayn", // nieuw, nalezen
     'w.agressief': "gardarro leh", // nieuw, nalezen
@@ -5421,8 +5421,8 @@ const t: CultureTranslation = {
     's.complaint.1': "Waan ka xumahay inaan taas maqlo.", // nieuw, nalezen
     's.complaint.2': "Waan fahmay inaadan ku qanacsanayn.", // nieuw, nalezen
     's.complaint.3': "Cabashadaada waxaan u gudbinayaa madaxayga.", // nieuw, nalezen
-    'c.complaint.q': "Tani waa markii labaad ee ay khaldanto!", // nieuw, nalezen
-    'c.complaint.a': "Waan ka xumahay. Madaxayga ayaan u yeerayaa.", // nieuw, nalezen
+    'c.complaint.q': "Tani waa markii labaad ee ay khaldantay!", // nieuw, nalezen
+    'c.complaint.a': "Waan ka xumahay inaan taas maqlo. Madaxayga ayaan u yeerayaa.", // nieuw, nalezen
     'c.complaint': "Cabashadu adiga kuma saabsana", // nieuw, nalezen
     'c.complaint.b': "Macmiil cadhaysan wuxuu u cadhaysan yahay dhibaatada, ma aha adiga. Deggan ahaw, dhegeyso, oo u daa inuu hadalkiisa dhammeeyo. Dheh: “Wat vervelend voor u.” Adigu ma aha inaad keligaa xalliso: u gudbi madaxaaga. Macmiil ma ku caayay ama ku hanjabay? Markaas waad ka tagi kartaa oo caawimaad raadsan kartaa. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.complaint.p': "Madaxayga ayaan u yeerayaa.", // nieuw, nalezen
@@ -5444,7 +5444,7 @@ const t: CultureTranslation = {
     'c.athome.q': "Intee in le'eg ayay weli qaadanaysaa?", // nieuw, nalezen
     'c.athome.a': "Qiyaastii saacad. Kadib wax walba si nadiif ah ayaan u habaynayaa.", // nieuw, nalezen
     'c.athome': "Guriga macmiilka, adigu waxaad tahay marti", // nieuw, nalezen
-    'c.athome.b': "Ma ka shaqaysaa guriga qof, tusaale ahaan dayactir, nadiifin, keenis ama daryeel? Riix gambaleelka, oo sheeg cidda aad tahay iyo shirkadda aad ka timid. Tus kaarkaaga haddii ay weydiiyaan. Weydii meesha aad alaabtaada dhigi karto. Meesha nadiif ku hay, hana gelin qolal kale adigoon weydiin. Markaad dhammayso, tus waxa aad samaysay, oo nabadgelyo dheh. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.athome.b': "Ma ka shaqaysaa guriga qof, tusaale ahaan dayactir, nadiifin, keenis ama daryeel? Riix gambaleelka, oo sheeg cidda aad tahay iyo shirkadda aad ka timid. Tus kaarka shirkaddaada, xitaa haddii aysan weydiin. Weydii meesha aad alaabtaada dhigi karto. Meesha nadiif ku hay, hana gelin qolal kale adigoon weydiin. Markaad dhammayso, tus waxa aad samaysay, oo nabadgelyo dheh. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.athome.p': "Subax wanaagsan, waxaan u imid dayactirka.", // nieuw, nalezen
     'c.athome.s': "Waxaad wax ku dayactiraysaa jikada macmiil. Waxaad u baahan tahay inaad isticmaasho musqusha. Maxaad samaynaysaa?", // nieuw, nalezen
     'c.athome.o1': "Si edeb leh u weydii inaad isticmaali karto.", // nieuw, nalezen
