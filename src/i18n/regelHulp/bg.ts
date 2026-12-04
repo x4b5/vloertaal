@@ -9,6 +9,7 @@ const lines: Record<string, string> = {
   'AI helpt, maar maakt fouten. Check belangrijke dingen bij een mens.': 'AI помага, но прави грешки. Проверявай важните неща с човек.',
   'Afspraak is afspraak. Lukt het niet? Zeg het op tijd.': 'Уговорката си е уговорка. Не успяваш? Кажи навреме.',
   'Allergie? Raad nooit. Vraag het na in de keuken.': 'Алергия? Никога не гадай. Питай в кухнята.',
+  'Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.': 'Работи с атракцион само след инструктаж. При опасност: спри го и съобщи.', // nieuw, nalezen
   'Beschermende spullen krijg je gratis van je werkgever.': 'Предпазните средства получаваш безплатно от работодателя си.',
   'Bewaar je diploma\'s en certificaten goed. Maak er ook een foto van.': 'Пази добре дипломите и сертификатите си. Снимай ги също.',
   'Bruto is vóór belasting. Netto krijg je op je rekening.': 'Бруто е преди данъците. Нето е това, което получаваш по сметката си.',
@@ -38,6 +39,7 @@ const lines: Record<string, string> = {
   'Gedronken of drugs gebruikt? Dan werk je niet.': 'Има алкохол или наркотици в кръвта ти? Тогава не работиш.',
   'Geen opleiding? Dan rijd je niet op de heftruck.': 'Нямаш обучение? Тогава не караш мотокар.',
   'Geldzorgen? Vraag op tijd hulp. Hulp van de gemeente is gratis.': 'Проблеми с парите? Потърси помощ навреме. Помощта от общината е безплатна.',
+  'Gevonden spullen geef je altijd af. Valt een gast je lastig? Zeg het.': 'Намерените вещи винаги ги предаваш. Гост те тормози? Кажи го.', // nieuw, nalezen
   'Grijp nooit in een draaiende machine. Eerst moet hij stil.': 'Никога не бъркай в машина, която работи. Първо тя трябва да спре.',
   'Groet, wat je wilt, wanneer, en je naam. Lees het na voor je verstuurt.': 'Поздрав, какво искаш, кога, и името ти. Прочети го пак, преди да изпратиш.',
   'Haast en een knop? Niet klikken. Ga zelf naar de echte app.': 'Някой те кара да бързаш и има бутон? Не натискай. Отвори истинското приложение самостоятелно.',

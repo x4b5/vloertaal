@@ -93,6 +93,9 @@ tweede helft van het pad. De woorden zijn dan bekend. "Woorden" telt alleen de g
 | 49 | `g.dieren.mestgas` | Dieren | We mixen de mest | `u.livestock` | Henk, leerling | 35 | midden | ⚖️ |
 | 50 | `g.dieren.koe` | Dieren | Koe 312 krijgt medicijnen | `u.livestock` | Jada, leerling | 33 | zacht |  |
 | 51 | `g.dieren.hond` | Dieren | Max moet nog uit | `u.animalcare` | Henk, leerling | 31 | midden |  |
+| 52 | `g.recreatie.ontbijt` | Hotel en recreatie | Het roerei is bijna op | `u.hotel` | Henk, leerling | 33 | midden |  |
+| 53 | `g.recreatie.beugel` | Hotel en recreatie | Kijk bij elk kind naar de beugel | `u.recreation` | Jada, leerling | 40 | midden | ⚖️ |
+| 54 | `g.recreatie.kind` | Hotel en recreatie | Een jongen is kwijt | `u.recreation` | Henk, leerling | 34 | midden |  |
 
 ## De scènes
 
@@ -957,6 +960,56 @@ Na `u.animalcare`. Geluid (midden, -18 dB): Een dierenpension: honden blaffen ve
 - **Waarom moet Max een muilkorf om?** **Hij bijt.** ✔ · Hij trekt. · Hij eet.  
   Uitleg: Henk zegt: hij bijt als hij bang is. *(Henk says: he bites when he is scared.)*
 
+### Hotel en recreatie
+
+#### 52. Het roerei is bijna op · `g.recreatie.ontbijt`
+
+Na `u.hotel`. Geluid (midden, -18 dB): Een ontbijtzaal in een hotel: borden en bestek tikken, gasten praten zacht, een koffiemachine sist.
+
+| Clip | Stem | Tekst |
+|---|---|---|
+| `g.recreatie.ontbijt.1` | Henk (Daniel) | Het roerei is bijna op. Wil jij nieuw halen in de keuken? |
+| `g.recreatie.ontbijt.2` | Henk (Daniel) | En zet een nieuwe koffiekan bij het raam. |
+| `g.recreatie.ontbijt.3` | Leerling (Thijmen én Ariël) | Hoe laat sluit het buffet? |
+| `g.recreatie.ontbijt.4` | Henk (Daniel) | Om half elf. Daarna ruimen we samen af. |
+
+- **Wat haal je in de keuken?** Nieuwe koffie. · **Nieuw roerei.** ✔ · Nieuwe melk.  
+  Uitleg: Henk zegt: het roerei is bijna op. *(Henk says: the scrambled eggs are almost finished.)*
+- **Hoe laat sluit het buffet?** Om tien uur. · **Om half elf.** ✔ · Om elf uur.  
+  Uitleg: Henk zegt: om half elf. *(Henk says: at half past ten.)*
+
+#### 53. Kijk bij elk kind naar de beugel ⚖️ · `g.recreatie.beugel`
+
+Na `u.recreation`. Geluid (midden, -18 dB): Een pretpark: muziek van een draaimolen, kinderen lachen, een bel gaat.
+
+| Clip | Stem | Tekst |
+|---|---|---|
+| `g.recreatie.beugel.1` | Jada (Noa) | Vandaag sta jij bij de draaimolen. |
+| `g.recreatie.beugel.2` | Jada (Noa) | Kijk bij elk kind naar de beugel. Hoor je een klik? Dan is het goed. |
+| `g.recreatie.beugel.3` | Leerling (Thijmen én Ariël) | En als een kind te klein is? |
+| `g.recreatie.beugel.4` | Jada (Noa) | Dan mag het er niet in. Ook niet met een ouder erbij. |
+
+- **Waar sta je vandaag?** Bij de ingang. · **Bij de draaimolen.** ✔ · Bij de kassa.  
+  Uitleg: Jada zegt: vandaag sta jij bij de draaimolen. *(Jada says: today you are at the merry-go-round.)*
+- **Mag een kind dat te klein is erin, met een ouder?** Ja, met een ouder mag het. · **Nee, dan mag het niet.** ✔ · Ja, als het stil zit.  
+  Uitleg: Jada zegt: ook niet met een ouder erbij. *(Jada says: not with a parent either.)*
+
+#### 54. Een jongen is kwijt · `g.recreatie.kind`
+
+Na `u.recreation`. Geluid (midden, -18 dB): Een portofoon kraakt, op de achtergrond een drukke camping met kinderen en muziek.
+
+| Clip | Stem | Tekst |
+|---|---|---|
+| `g.recreatie.kind.1` | Henk (Daniel) | Er is een jongen kwijt. Hij is vijf jaar. |
+| `g.recreatie.kind.2` | Henk (Daniel) | Hij heeft een rode jas en een blauwe pet. |
+| `g.recreatie.kind.3` | Leerling (Thijmen én Ariël) | Waar moet ik hem naartoe brengen? |
+| `g.recreatie.kind.4` | Henk (Daniel) | Naar het ontmoetingspunt bij de ingang. Zijn moeder wacht daar. |
+
+- **Wat heeft de jongen aan?** Een blauwe jas en een rode pet. · **Een rode jas en een blauwe pet.** ✔ · Een rode jas en een rode pet.  
+  Uitleg: Henk zegt: een rode jas en een blauwe pet. *(Henk says: a red coat and a blue cap.)*
+- **Waar breng je hem naartoe?** Naar de receptie. · **Naar het ontmoetingspunt.** ✔ · Naar de parkeerplaats.  
+  Uitleg: Henk zegt: naar het ontmoetingspunt bij de ingang. *(Henk says: to the meeting point by the entrance.)*
+
 ## Zo maak je het met ElevenLabs
 
 ### 1. De stemmen (het bestaande opnamescript)
@@ -1023,7 +1076,7 @@ ffmpeg -y -i beurt1.mp3 -i beurt2.mp3 -i beurt3.mp3 -stream_loop -1 -i geluid.mp
 (`-stream_loop -1` herhaalt het geluid; `amix ... duration=first` stopt als de stem klaar is;
 `areverse,afade,areverse` is de uitfade. Nodig: ffmpeg 4.4 of nieuwer.) Getest met ffmpeg 6.1.
 
-Alle 51 scènes in één keer, met de goede bestanden en het goede niveau per scène:
+Alle 54 scènes in één keer, met de goede bestanden en het goede niveau per scène:
 
 ```sh
 npm run scenes:lines -- --mix         # schrijft public/audio/scene-mix.sh

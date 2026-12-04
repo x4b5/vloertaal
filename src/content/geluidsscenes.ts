@@ -1864,4 +1864,105 @@ export const geluidsscenes: Geluidsscene[] = [
       },
     ],
   },
+  // ---------------------------------------------------------------- Hotel en recreatie (4 December 2026)
+  {
+    id: 'g.recreatie.ontbijt',
+    sector: 'recreation',
+    titel: 'Het roerei is bijna op',
+    naUnit: 'u.hotel',
+    beurten: [
+      { wie: 'henk', nl: 'Het roerei is bijna op. Wil jij nieuw halen in de keuken?' },
+      { wie: 'henk', nl: 'En zet een nieuwe koffiekan bij het raam.' },
+      { wie: 'ik', nl: 'Hoe laat sluit het buffet?' },
+      { wie: 'henk', nl: 'Om half elf. Daarna ruimen we samen af.' },
+    ],
+    geluid: { nl: 'Een ontbijtzaal in een hotel: borden en bestek tikken, gasten praten zacht, een koffiemachine sist.', niveau: 'midden' },
+    vragen: [
+      {
+        vraag: 'Wat haal je in de keuken?',
+        opties: [
+          { nl: 'Nieuwe koffie.' },
+          { nl: 'Nieuw roerei.', goed: true },
+          { nl: 'Nieuwe melk.' },
+        ],
+        uitleg: { nl: 'Henk zegt: het roerei is bijna op.', en: 'Henk says: the scrambled eggs are almost finished.' },
+      },
+      {
+        vraag: 'Hoe laat sluit het buffet?',
+        opties: [
+          { nl: 'Om tien uur.' },
+          { nl: 'Om half elf.', goed: true },
+          { nl: 'Om elf uur.' },
+        ],
+        uitleg: { nl: 'Henk zegt: om half elf.', en: 'Henk says: at half past ten.' },
+      },
+    ],
+  },
+  {
+    id: 'g.recreatie.beugel',
+    sector: 'recreation',
+    titel: 'Kijk bij elk kind naar de beugel',
+    naUnit: 'u.recreation',
+    recht: true, // ⚖️ een veiligheidsregel: de beugel controleren, en onder de meetlat mag het niet
+    beurten: [
+      { wie: 'jada', nl: 'Vandaag sta jij bij de draaimolen.' },
+      { wie: 'jada', nl: 'Kijk bij elk kind naar de beugel. Hoor je een klik? Dan is het goed.' },
+      { wie: 'ik', nl: 'En als een kind te klein is?' },
+      { wie: 'jada', nl: 'Dan mag het er niet in. Ook niet met een ouder erbij.' },
+    ],
+    geluid: { nl: 'Een pretpark: muziek van een draaimolen, kinderen lachen, een bel gaat.', niveau: 'midden' },
+    vragen: [
+      {
+        vraag: 'Waar sta je vandaag?',
+        opties: [
+          { nl: 'Bij de ingang.' },
+          { nl: 'Bij de draaimolen.', goed: true },
+          { nl: 'Bij de kassa.' },
+        ],
+        uitleg: { nl: 'Jada zegt: vandaag sta jij bij de draaimolen.', en: 'Jada says: today you are at the merry-go-round.' },
+      },
+      {
+        vraag: 'Mag een kind dat te klein is erin, met een ouder?',
+        opties: [
+          { nl: 'Ja, met een ouder mag het.' },
+          { nl: 'Nee, dan mag het niet.', goed: true },
+          { nl: 'Ja, als het stil zit.' },
+        ],
+        uitleg: { nl: 'Jada zegt: ook niet met een ouder erbij.', en: 'Jada says: not with a parent either.' },
+      },
+    ],
+  },
+  {
+    id: 'g.recreatie.kind',
+    sector: 'recreation',
+    titel: 'Een jongen is kwijt',
+    naUnit: 'u.recreation',
+    beurten: [
+      { wie: 'henk', nl: 'Er is een jongen kwijt. Hij is vijf jaar.' },
+      { wie: 'henk', nl: 'Hij heeft een rode jas en een blauwe pet.' },
+      { wie: 'ik', nl: 'Waar moet ik hem naartoe brengen?' },
+      { wie: 'henk', nl: 'Naar het ontmoetingspunt bij de ingang. Zijn moeder wacht daar.' },
+    ],
+    geluid: { nl: 'Een portofoon kraakt, op de achtergrond een drukke camping met kinderen en muziek.', niveau: 'midden' },
+    vragen: [
+      {
+        vraag: 'Wat heeft de jongen aan?',
+        opties: [
+          { nl: 'Een blauwe jas en een rode pet.' },
+          { nl: 'Een rode jas en een blauwe pet.', goed: true },
+          { nl: 'Een rode jas en een rode pet.' },
+        ],
+        uitleg: { nl: 'Henk zegt: een rode jas en een blauwe pet.', en: 'Henk says: a red coat and a blue cap.' },
+      },
+      {
+        vraag: 'Waar breng je hem naartoe?',
+        opties: [
+          { nl: 'Naar de receptie.' },
+          { nl: 'Naar het ontmoetingspunt.', goed: true },
+          { nl: 'Naar de parkeerplaats.' },
+        ],
+        uitleg: { nl: 'Henk zegt: naar het ontmoetingspunt bij de ingang.', en: 'Henk says: to the meeting point by the entrance.' },
+      },
+    ],
+  },
 ];

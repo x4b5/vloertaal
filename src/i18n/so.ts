@@ -293,7 +293,7 @@ const lang: HelpLanguageSource = {
     settingOff: "Demsan", // nieuw, nalezen (AI-correctie 28 nov 2026)
     sectorGroupMake: "Samaynta iyo gaadiidka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupCare: "Daryeelka, carruurta iyo xoolaha", // nieuw, nalezen
-    sectorGroupShop: "Dukaanka iyo martigelinta", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupShop: 'Dukaanka, martigelinta iyo madadaalada', // nieuw, nalezen
     sectorGroupBuild: "Dhismaha iyo farsamada", // nieuw, nalezen // nagelezen AI 28 nov
     voiceWoman: "Cod naageed", // nieuw, nalezen // nagelezen AI 28 nov
     voiceMan: "Cod nineed", // nieuw, nalezen // nagelezen AI 28 nov
@@ -495,6 +495,7 @@ const lang: HelpLanguageSource = {
     sectorGroupOutdoor: "Ka shaqaynta bannaanka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Xannaanada carruurta", // nieuw, nalezen // nagelezen AI 28 nov
     sectorAnimals: "Xayawaanka iyo xoolaha", // nieuw, nalezen
+    sectorRecreation: "Hoteelka iyo madadaalada", // nieuw, nalezen
     sectorWaste: "Qashinka iyo dib-u-warshadaynta", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Warshadaha cuntada", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Ammaanka iyo ilaalinta", // nieuw, nalezen // nagelezen AI 28 nov

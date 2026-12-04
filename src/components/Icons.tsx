@@ -372,6 +372,15 @@ export const PawIcon = (p: IconProps) => (
   </Svg>
 );
 
+/** A tent with its door: hotel and recreation (the campsite, the holiday park, the festival). */
+export const TentIcon = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M3 20L12 5l9 15z" {...stroke} strokeWidth={2} />
+    <path d="M12 20l-3-6h6l-3 6" {...stroke} strokeWidth={2} />
+    <path d="M2 20h20" {...stroke} strokeWidth={2} />
+  </Svg>
+);
+
 /** A question mark in a circle: "not sure yet". */
 export const QuestionIcon = (p: IconProps) => (
   <Svg {...p}>

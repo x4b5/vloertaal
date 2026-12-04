@@ -30,7 +30,8 @@ describe('the sector groups', () => {
       // Dieren joined the care group on 4 December 2026 (the owner's choice).
       ['Zorg, kinderen en dieren', ['Zorg', 'Kinderopvang', 'Dieren']],
       ['Service en veiligheid', ['Schoonmaak', 'Facilitair', 'Beveiliging']],
-      ['Winkel en horeca', ['Winkel', 'Horeca']],
+      // Hotel en recreatie joined the shop group on 4 December 2026 (the owner's choice).
+      ['Winkel, horeca en recreatie', ['Winkel', 'Horeca', 'Hotel en recreatie']],
     ]);
     expect(isSectorGroupId('build')).toBe(true);
     expect(isSectorGroupId('other')).toBe(false);

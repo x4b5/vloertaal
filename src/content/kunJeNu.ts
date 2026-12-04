@@ -419,6 +419,15 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan zeggen wat ik zie aan een ziek dier.', 'A1', 'spreken', 'I can say what I see in a sick animal.'],
     ['Ik kan een eigenaar vertellen hoe het ging.', 'A1', 'gesprekken', 'I can tell an owner how it went.'],
   ]),
+  // Hotel en recreatie (4 December 2026): two lines each.
+  onderwerp('u.hotel', 'Werken in een hotel', [
+    ['Ik kan een gast vragen wanneer ik de kamer doe.', 'A1', 'gesprekken', 'I can ask a guest when to do their room.'],
+    ['Ik kan zeggen waar ik iets gevonden heb.', 'A1', 'spreken', 'I can say where I found something.'],
+  ]),
+  onderwerp('u.recreation', 'Recreatie en evenementen', [
+    ['Ik kan een bezoeker vriendelijk uitleggen dat iets niet mag.', 'A1', 'gesprekken', 'I can kindly explain to a visitor that something is not allowed.'],
+    ['Ik kan zeggen wat een kind aanheeft.', 'A1', 'spreken', 'I can say what a child is wearing.'],
+  ]),
   // The second own units of Schoonmaak, Horeca, Zorg and Winkel (23 November 2026): two lines each.
   onderwerp('u.housekeeping', 'Sanitair, hotel en machines', [
     ['Ik kan zeggen dat een toilet verstopt is.', 'A1', 'spreken', 'I can say that a toilet is blocked.'],
@@ -600,6 +609,11 @@ export const KUN_REGELS: KunOnderwerp[] = [
   onderwerp('r.dieren', 'Werken met dieren', [
     ['Ik kan nee zeggen als iemand de mestkelder in wil.', '1F', 'gesprekken'],
     ['Ik kan melden dat een dier ziek is.', '1F', 'spreken'],
+  ]),
+  // Werken in hotel en recreatie (4 december 2026, de sector Hotel en recreatie).
+  onderwerp('r.recreatie', 'Werken in hotel en recreatie', [
+    ['Ik kan zeggen dat ik nog geen instructie heb gehad.', '1F', 'gesprekken'],
+    ['Ik kan zeggen waar ik iets gevonden heb.', '1F', 'spreken'],
   ]),
 ];
 

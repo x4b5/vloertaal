@@ -317,6 +317,15 @@ const PENDING_RECORDING = new Set<string>([
   'Liever niet. Ze is bang en krabt snel.',
   'Hij eet niet en ligt de hele dag. Ik heb het opgeschreven.',
   'Goed. Ze heeft goed gegeten en veel gespeeld.',
+  // Hotel en recreatie (u.hotel and u.recreation, 4 December 2026):
+  'Ja, ik breng meteen een nieuwe koffiekan.',
+  'Er zit een vlek in. Dat geven we niet aan een gast.',
+  'Natuurlijk. Hoe laat past het u?',
+  'Die lag in kamer 12. Ik geef hem af bij de receptie.',
+  'Bij de ingang staan de containers. Ik loop even met u mee.',
+  'Nee, sorry. Het is voor zijn veiligheid.',
+  'Dat mag ik niet beslissen. Ga even naar de kassa bij de ingang.',
+  'Blijf rustig. Wat heeft hij aan? Ik meld het meteen.',
 ]);
 
 

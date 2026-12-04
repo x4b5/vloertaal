@@ -339,6 +339,15 @@ const reasons: Record<string, string> = {
   'c.animalsafe.a': 'Asked if you may stroke her: better not, and why.',
   'c.sickanimal.a': 'Asked what is wrong: what you saw, written down.',
   'c.petowner.a': 'Asked how it went: she ate and played.',
+  // Hotel en recreatie (u.hotel and u.recreation, 4 December 2026).
+  'c.buffet.a': 'Asked for coffee: yes, and a new pot at once.',
+  'c.linen.a': 'Asked why: a stain, and that is not for a guest.',
+  'c.knock.a': 'Asked to come later: of course, and what time.',
+  'c.lostfound.a': 'Asked about the charger: which room, and handed in.',
+  'c.campsite.a': 'Asked about rubbish: where, and walking along.',
+  'c.themepark.a': 'Asked to bend the rule: a kind no, and why.',
+  'c.festival.a': 'Asked to come in anyway: not your call, and where to go.',
+  'c.lostchild.a': 'A worried parent: calm, a question, and a report.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

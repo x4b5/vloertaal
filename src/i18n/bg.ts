@@ -293,7 +293,7 @@ const lang: HelpLanguageSource = {
     settingOff: 'Изключено',
     sectorGroupMake: 'Производство и превоз',
     sectorGroupCare: "Грижа за хора, деца и животни", // nieuw, nalezen
-    sectorGroupShop: 'Магазини и заведения', // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupShop: 'Магазини, заведения и отдих', // nieuw, nalezen
     sectorGroupBuild: 'Строителство и техника', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Женски глас',
     voiceMan: 'Мъжки глас',
@@ -495,6 +495,7 @@ const lang: HelpLanguageSource = {
     sectorGroupOutdoor: "Работа на открито", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Грижа за деца", // nieuw, nalezen // nagelezen AI 28 nov
     sectorAnimals: "Животни и добитък", // nieuw, nalezen
+    sectorRecreation: "Хотел и отдих", // nieuw, nalezen
     sectorWaste: "Отпадъци и рециклиране", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Хранителна промишленост", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Охрана", // nieuw, nalezen // nagelezen AI 28 nov

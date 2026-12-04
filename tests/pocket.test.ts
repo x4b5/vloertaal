@@ -2723,6 +2723,17 @@ describe('pocket card phrases', () => {
       'Ze heeft goed gegeten en veel gespeeld.',
       'Ik laat de honden om acht uur uit.',
       'Deze hond loopt mank.',
+      // Hotel en recreatie (u.hotel and u.recreation, 4 December 2026):
+      'Goedemorgen. Ik vul het meteen bij.',
+      'Ik heb dit gevonden in kamer 12.',
+      'Ik dek de tafels voor het ontbijt.',
+      'Geef het af bij de receptie.',
+      'Het buffet sluit om half elf.',
+      'Hoe heet je? Waar zijn je ouders?',
+      'Je bent nog te klein voor deze attractie. Sorry.',
+      'Houd de nooduitgang altijd vrij.',
+      'De bungalow moet om tien uur leeg zijn.',
+      'Kom maar mee naar het ontmoetingspunt.',
     ]);
     for (const unit of [...units, ...allRegionUnits('taal')]) for (const p of pocketPhrases(unit)) if (!pending.has(p.nl)) expect(said.has(p.nl), `${unit.id} ${p.nl}`).toBe(true);
   });

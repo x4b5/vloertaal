@@ -1,5 +1,5 @@
-import { useId, type JSX } from 'react';
-import { Ground, PAL, Shade, Shine, limb } from '../kit';
+import type { JSX } from 'react';
+import { BUST_SLEEVE, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from '../kit';
 
 /**
  * The brown dog of the "Dierverzorging" pictures (the same shape in each picture that needs it, so
@@ -94,37 +94,52 @@ function Dog({ x, y, s = 1, flip = false, lame = false, calm = false }: { x: num
   );
 }
 
-/** In the close-up: the fur of the back, its top edge in soft tufts that sweep back (to the right). */
-const FUR = 'M40 52C41 44 44 38 51 35C48 41 48 41 48 47C49 39 52 33 59 30C56 36 56 38 56 44C57 36 60 30 67 27C64 33 64 36 64 42C65 34 68 28 75 25C72 31 72 35 72 41C73 33 76 27 83 24C80 30 80 35 80 41C81 33 84 27 91 24C88 30 88 36 88 42C89 34 92 28 99 25C96 31 96 38 96 44C97 36 100 30 107 27C104 33 104 41 104 47C105 39 108 33 115 30C112 36 112 44 112 50L116 56V92H40Z';
-/** Strands of hair in the fur, dark and light, each curving up and back like the tufts. */
-const STRANDS_DARK = 'M40 54C41 48 44 43 50 40M60 54C61 48 64 43 70 40M80 54C81 48 84 43 90 40M100 54C101 48 104 43 110 40M55 66C56 60 59 55 65 52M75 66C76 60 79 55 85 52M95 66C96 60 99 55 105 52M115 66C116 60 119 55 125 52M40 78C41 72 44 67 50 64M60 78C61 72 64 67 70 64M80 78C81 72 84 67 90 64M100 78C101 72 104 67 110 64M55 90C56 84 59 79 65 76M75 90C76 84 79 79 85 76M95 90C96 84 99 79 105 76M115 90C116 84 119 79 125 76';
-const STRANDS_LIGHT = 'M50 54C51 48 54 43 60 40M70 54C71 48 74 43 80 40M90 54C91 48 94 43 100 40M110 54C111 48 114 43 120 40M45 66C46 60 49 55 55 52M65 66C66 60 69 55 75 52M85 66C86 60 89 55 95 52M105 66C106 60 109 55 115 52M50 78C51 72 54 67 60 64M70 78C71 72 74 67 80 64M90 78C91 72 94 67 100 64M110 78C111 72 114 67 120 64M45 90C46 84 49 79 55 76M65 90C66 84 69 79 75 76M85 90C86 84 89 79 95 76M105 90C106 84 109 79 115 76';
+/** One tuft of hair, its base on (0, 0) across 7 units, its tip 10 up and leaning back (to the left):
+ *  a flame shape with a hollow back edge. `TUFT_DOWN` hangs down, still leaning back. */
+const TUFT = 'M-3.6 0.6Q-3 -5 -6.4 -10.4Q1.4 -7.4 3.6 0.6Z';
+const TUFT_DOWN = 'M-3.6 -0.6Q-3 5 -6.4 10.4Q1.4 7.4 3.6 -0.6Z';
+
+/** A row of tufts in the dog's units: [x, y, rotate, scale] each. */
+const tufts = (d: string, list: [number, number, number, number][], fill: string) =>
+  list.map(([x, y, r, k]) => <path key={`${x},${y}`} d={d} transform={`translate(${x} ${y}) rotate(${r}) scale(${k})`} fill={fill} />);
+
+/**
+ * The long coat over the dog (in the dog's units, facing right): tufts along the top of the neck and
+ * back, a ruff on the chest, a fringe hanging under the belly, a plume under the tail, and strands of
+ * hair on the body, dark and light, all lying back towards the tail.
+ */
+function Coat() {
+  return (
+    <g>
+      {/* The plume under the tail and the fringe under the belly, in the coat colour */}
+      {tufts(TUFT_DOWN, [[-31.4, -46, 30, 1.1], [-34.6, -51.6, 40, 1.1], [-37.6, -57.6, 46, 1]], DOG.coat)}
+      {tufts(TUFT_DOWN, [[17, -27.6, 0, 1.2], [10.6, -27.4, 0, 1.3], [4.2, -28.6, 0, 1.3], [-2.2, -29.6, 0, 1.3], [-8.6, -29.8, 0, 1.3], [-15, -29.8, 0, 1.3], [-21.4, -30, 0, 1.2]], DOG.coat)}
+      {/* The ruff on the chest, hanging down and forward */}
+      {tufts(TUFT_DOWN, [[26, -40, 0, -1.1], [24, -33, 0, -1.2]], DOG.light)}
+      {/* Tufts along the top of the neck and the back, the rump */}
+      {tufts(TUFT, [[18.6, -60.6, -38, 1.1], [14.6, -55.6, -32, 1.2], [9.8, -51.4, -14, 1.3], [3.4, -50.8, -4, 1.4], [-3.4, -50.8, -2, 1.4], [-10.2, -50.8, -2, 1.4], [-17, -50.8, -4, 1.4], [-23.4, -50.2, -14, 1.3], [-29.4, -47.4, -40, 1.2]], DOG.coat)}
+      {/* Strands of hair on the body: dark, and light on the top */}
+      <path d="M12 -44Q6 -41 0 -42M-4 -44Q-10 -41 -16 -42M-20 -40Q-25 -38 -29 -40M6 -36Q0 -33 -6 -34M-10 -36Q-16 -33 -22 -34M18 -36Q14 -32 10 -32" fill="none" stroke={DOG.shade} strokeWidth="1.8" />
+      <path d="M8 -48.6Q3 -46.4 -2 -47.4M-8 -48.6Q-13 -46.4 -18 -47.4" fill="none" stroke={DOG.light} strokeWidth="1.6" />
+    </g>
+  );
+}
 
 export default {
-  // "de vacht": the coat, the fur — the brown dog small at the bottom left, a ring on its back; that
-  // spot big in a circle at the top right: the fur close up, soft tufts along the top of the back and
-  // strands of hair, light and dark, all sweeping the same way.
-  'w.vacht': () => {
-    const id = `vacht-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-    return (
-      <g strokeLinecap="round" strokeLinejoin="round">
-        <Ground cx={34} cy={106} rx={24} ry={3} />
-        <Dog x={36} y={106} s={0.44} flip />
-        {/* The spot on the back, and the lines out to the close-up */}
-        <path d="M38 79.4L50 64M45 85.6L66 73.6" stroke={PAL.line} strokeWidth="1.4" />
-        <circle cx="41" cy="84" r="5" fill="none" stroke={PAL.steelDark} strokeWidth="1.8" />
-        {/* The close-up: the light behind, the fur with its tufts and strands, a rim */}
-        <defs>
-          <clipPath id={id}><circle cx="76" cy="44" r="30" /></clipPath>
-        </defs>
-        <circle cx="76" cy="44" r="30" fill={PAL.paper} />
-        <g clipPath={`url(#${id})`}>
-          <path d={FUR} fill={PAL.wood} />
-          <path d={STRANDS_DARK} fill="none" stroke={PAL.woodShade} strokeWidth="1.8" />
-          <path d={STRANDS_LIGHT} fill="none" stroke={PAL.cardLight} strokeWidth="1.6" />
+  // "de vacht": the coat, the fur of an animal — the brown dog of these pictures, large, with a long
+  // coat: tufts along its neck and back, a ruff, a fringe under the belly, a plume under the tail,
+  // strands of hair lying back. A hand from above strokes the fur on its back; the dog shuts its eyes.
+  'w.vacht': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Ground cx={54} cy={104} rx={44} ry={4} />
+      <g>
+        <Dog x={54} y={103} s={0.9} calm />
+        <g transform="translate(54 103) scale(0.9)">
+          <Coat />
         </g>
-        <circle cx="76" cy="44" r="30" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
       </g>
-    );
-  },
+      {/* The hand on the back, stroking the fur the way it lies */}
+      <Hand pose="open" x={50} y={23} rotate={214} scale={0.74} skin={SKIN.amina} sleeve={BUST_SLEEVE.amina} />
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;

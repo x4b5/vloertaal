@@ -79,6 +79,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.carework",
   "u.shopfloor",
   "u.process",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -161,6 +163,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -243,6 +247,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -325,6 +331,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -407,6 +415,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -489,6 +499,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -571,6 +583,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -653,6 +667,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -735,6 +751,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -817,6 +835,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -899,6 +919,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -981,6 +1003,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -1063,6 +1087,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.customers",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -1143,6 +1169,92 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.cooking",
   "u.carework",
   "u.shopfloor",
+  "u.livestock",
+  "u.animalcare",
+  "u.hotel",
+  "u.recreation",
+]
+`;
+
+exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder for every sector, with and without the track argument > routeOrder recreation 1`] = `
+[
+  "u.firstday",
+  "u.help",
+  "u.do",
+  "u.tools",
+  "u.safety",
+  "u.emergency",
+  "u.hotel",
+  "u.recreation",
+  "u.data",
+  "u.time",
+  "u.sounds",
+  "u.teamwork",
+  "u.communicate",
+  "u.feedback",
+  "u.apply",
+  "u.contract",
+  "u.uitzend",
+  "u.papers",
+  "u.pay",
+  "u.house",
+  "u.social",
+  "u.sayings",
+  "u.rights",
+  "u.leave",
+  "u.sick",
+  "u.exploit",
+  "u.contact",
+  "u.grow",
+  "u.health",
+  "u.money",
+  "u.travel",
+  "u.lost",
+  "u.numbers",
+  "u.ai",
+  "u.finish",
+  "u.stage",
+  "u.society",
+  "u.online",
+  "u.safework",
+  "u.past",
+  "u.reason",
+  "u.customers",
+  "u.warehouse",
+  "u.build",
+  "u.factory",
+  "u.care",
+  "u.horeca",
+  "u.clean",
+  "u.shop",
+  "u.kas",
+  "u.tech",
+  "u.garage",
+  "u.delivery",
+  "u.afbouw",
+  "u.ruwbouw",
+  "u.machines",
+  "u.install",
+  "u.montage",
+  "u.kweek",
+  "u.carservice",
+  "u.mowing",
+  "u.planting",
+  "u.frontdesk",
+  "u.maintenance",
+  "u.guarding",
+  "u.incidents",
+  "u.foodhygiene",
+  "u.foodline",
+  "u.collection",
+  "u.recycling",
+  "u.toddlers",
+  "u.daycare",
+  "u.housekeeping",
+  "u.cooking",
+  "u.carework",
+  "u.shopfloor",
+  "u.process",
   "u.livestock",
   "u.animalcare",
 ]
@@ -1227,6 +1339,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -1309,6 +1423,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -1391,6 +1507,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -1473,6 +1591,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.customers",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;
 
@@ -1555,5 +1675,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.hotel",
+  "u.recreation",
 ]
 `;

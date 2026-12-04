@@ -9,6 +9,7 @@ const lines: Record<string, string> = {
   'AI helpt, maar maakt fouten. Check belangrijke dingen bij een mens.': 'AI pomaga, ale popełnia błędy. Ważne rzeczy sprawdź u człowieka.',
   'Afspraak is afspraak. Lukt het niet? Zeg het op tijd.': 'Umowa to umowa. Nie dasz rady? Powiedz o tym na czas.',
   'Allergie? Raad nooit. Vraag het na in de keuken.': 'Alergia? Nigdy nie zgaduj. Zapytaj w kuchni.',
+  'Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.': 'Obsługuj atrakcję tylko po instruktażu. W razie zagrożenia: zatrzymaj ją i zgłoś to.', // nieuw, nalezen
   'Beschermende spullen krijg je gratis van je werkgever.': 'Sprzęt ochronny dostajesz od pracodawcy za darmo.',
   'Bewaar je diploma\'s en certificaten goed. Maak er ook een foto van.': 'Dobrze przechowuj swoje dyplomy i certyfikaty. Zrób im też zdjęcie.',
   'Bruto is vóór belasting. Netto krijg je op je rekening.': 'Brutto to kwota przed podatkiem. Netto dostajesz na swoje konto.',
@@ -38,6 +39,7 @@ const lines: Record<string, string> = {
   'Gedronken of drugs gebruikt? Dan werk je niet.': 'Po alkoholu albo narkotykach? Wtedy nie pracujesz.',
   'Geen opleiding? Dan rijd je niet op de heftruck.': 'Nie masz szkolenia? Wtedy nie jeździsz wózkiem widłowym.',
   'Geldzorgen? Vraag op tijd hulp. Hulp van de gemeente is gratis.': 'Kłopoty z pieniędzmi? Poproś o pomoc na czas. Pomoc od gminy (gemeente) jest darmowa.',
+  'Gevonden spullen geef je altijd af. Valt een gast je lastig? Zeg het.': 'Znalezione rzeczy zawsze oddajesz. Gość cię nęka? Powiedz o tym.', // nieuw, nalezen
   'Grijp nooit in een draaiende machine. Eerst moet hij stil.': 'Nigdy nie wkładaj rąk do pracującej maszyny. Najpierw musi się zatrzymać.',
   'Groet, wat je wilt, wanneer, en je naam. Lees het na voor je verstuurt.': 'Powitanie, czego chcesz, kiedy, i twoje imię. Przeczytaj jeszcze raz, zanim wyślesz.',
   'Haast en een knop? Niet klikken. Ga zelf naar de echte app.': 'Pośpiech i przycisk? Nie klikaj. Samodzielnie otwórz prawdziwą aplikację.',

@@ -42,6 +42,7 @@ import { be as voeding } from './units/sector-voeding';
 import { be as afval } from './units/sector-afval';
 import { be as kinderopvang } from './units/sector-kinderopvang';
 import { be as dieren } from './units/sector-dieren';
+import { be as recreatie } from './units/sector-recreatie';
 
 /**
  * The Belgian work rules (Vlaanderen), docs/werkregels-belgie.md. Every Dutch unit has a file in
@@ -64,6 +65,7 @@ const BY_NL: Record<string, BeUnit | undefined> = {
   'r.afval': afval, 'r.kinderopvang': kinderopvang,
   // Dieren (4 December 2026): Belgian from the start.
   'r.dieren': dieren,
+  'r.recreatie': recreatie,
 };
 
 /**

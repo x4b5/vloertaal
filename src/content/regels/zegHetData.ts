@@ -448,4 +448,13 @@ export const ZEG_HET_NL: Record<string, ZegHetWrong> = {
     { text: 'Bello doet raar. Ik geef hem wel even een pil.', feedback: 'Geef geen medicijn zelf. Zeg wat je ziet.' },
     { text: 'Er is iets met een hond, denk ik. Weet ik niet precies.', feedback: 'Dat is vaag. Zeg welk dier, wat je ziet en sinds wanneer.' },
   ],
+  // Hotel en recreatie (4 december 2026, curriculum, deel 11).
+  'r.l.recreatie.1.mo1': [
+    { text: 'Oké, ik doe het wel. Ik heb het vaak gezien.', feedback: 'Kijken is geen instructie. Zeg nee, en wacht.' },
+    { text: 'Ga maar. Ik laat de gasten wel zelf instappen.', feedback: 'Dan kijkt niemand naar de beugels. Zeg nee.' },
+  ],
+  'r.l.recreatie.2.mo1': [
+    { text: 'Hier is een ring. Ik weet niet meer waar ik hem vond.', feedback: 'Zeg welke kamer, en waar hij lag.' },
+    { text: 'Ik vond een ring. Mag ik hem houden als niemand komt?', feedback: 'Geef hem eerst af. Het hotel beslist.' },
+  ],
 };

@@ -67,6 +67,9 @@ export const relatedUnits: Record<string, [string, string]> = {
   // Dieren (4 December 2026): the other own unit, and the basis unit the work leans on.
   'u.livestock': ['u.animalcare', 'u.safety'],
   'u.animalcare': ['u.livestock', 'u.emergency'],
+  // Hotel en recreatie (4 December 2026): the other own unit, and helping customers.
+  'u.hotel': ['u.recreation', 'u.customers'],
+  'u.recreation': ['u.hotel', 'u.emergency'],
   'u.tech': ['u.safety', 'u.build'],
   'u.garage': ['u.safety', 'u.tech'],
   'u.stage': ['u.apply', 'u.grow'],
@@ -196,6 +199,9 @@ const relatedWords: Record<string, string[]> = {
   // Dieren: boots and clean (livestock), the medicine and the wound (animal care).
   'u.livestock': ['w.laarzen', 'w.schoon'],
   'u.animalcare': ['w.medicijn', 'w.wond'],
+  // Hotel en recreatie: the guest and the reception (hotel), the emergency exit and the radio (recreation).
+  'u.hotel': ['w.gast', 'w.receptie'],
+  'u.recreation': ['w.nooduitgang', 'w.portofoon'],
   // Goed communiceren: angry (l.speakup) and slowly (l.understand), what the lessons are about.
   'u.communicate': ['w.boos', 'w.langzaam'],
   // Feedback en overleg: "praten" (Samenwerken) and the word "de feedback" itself (l.mistakes).

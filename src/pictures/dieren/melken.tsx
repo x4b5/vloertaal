@@ -1,5 +1,5 @@
 import { useId, type JSX, type ReactNode } from 'react';
-import { PAL, Shade, Shine, limb } from '../kit';
+import { Ground, PAL, Shade, Shine, limb } from '../kit';
 
 /*
  * The cow of the sector Dieren (4 December 2026), copied from "de koe" (./koe.tsx) so the farm
@@ -52,10 +52,11 @@ const PATCHES =
  * The cow, side view, head to the left, hooves on y 104. `patch` and `rim` colour the patches (the
  * calf's are brown); `head` scales the head about the top of the neck and `eye` is the eye's radius
  * (both bigger on the calf); `lift` raises the body on longer legs (the calf); `udder` false leaves
- * the udder out (the calf).
+ * the udder out (the calf). Here also `children`: drawn after the body and before the near legs, in the
+ * cow's units (the milking cluster, so her near hind leg stands in front of it).
  */
-function Cow({ patch = COW.patch, rim = COW.rim, eye = 2.5, head = 1, lift = 0, udder = true }: {
-  patch?: string; rim?: string; eye?: number; head?: number; lift?: number; udder?: boolean;
+function Cow({ patch = COW.patch, rim = COW.rim, eye = 2.5, head = 1, lift = 0, udder = true, children }: {
+  patch?: string; rim?: string; eye?: number; head?: number; lift?: number; udder?: boolean; children?: ReactNode;
 }) {
   const id = `cow-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const L = lift;
@@ -99,6 +100,7 @@ function Cow({ patch = COW.patch, rim = COW.rim, eye = 2.5, head = 1, lift = 0, 
         </g>
         <Shine d="M84 41Q88 39.4 92 39.8" width={2.4} opacity={0.8} />
       </g>
+      {children}
       {/* The near legs: a straight front leg, a hind leg with its hock */}
       <path d={limb([41, 70 - L], [40, 100], 10, 6.4)} fill={COW.white} />
       <path d={`M41.8 ${72 - L}L43.6 99`} stroke={COW.shade} strokeWidth="2" />
@@ -114,57 +116,46 @@ function Cow({ patch = COW.patch, rim = COW.rim, eye = 2.5, head = 1, lift = 0, 
   );
 }
 
-/** A round close-up window: a light tint behind, `children` clipped to it, a steel ring round it. */
-function Inset({ children }: { children: ReactNode }) {
-  const id = `inset-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  return (
-    <g>
-      <defs>
-        <clipPath id={id}><circle cx="60" cy="58" r="48" /></clipPath>
-      </defs>
-      <circle cx="60" cy="62" r="49" fill={PAL.silverShade} />
-      <circle cx="60" cy="58" r="48" fill="#e3f5ff" />
-      <circle cx="60" cy="58" r="48" fill={PAL.ice} opacity=".45" />
-      <g clipPath={`url(#${id})`}>{children}</g>
-      <circle cx="60" cy="58" r="48" fill="none" stroke={PAL.silver} strokeWidth="3.4" />
-    </g>
-  );
-}
-
-/** A teat cup: a steel shell on a teat, its rubber liner's rim at the top, the short milk tube out
- *  of its bottom. (x, y) is the top of the cup. */
+/** A teat cup on a teat (in the cow's units): a steel shell with its shade side, the dark rim of its
+ *  rubber liner at the top. (x, y) is the top of the cup; `far` draws it a step darker (the far pair). */
 const cup = (x: number, y: number, far = false) => (
   <g>
-    <path d={`M${x - 4.4} ${y}H${x + 4.4}L${x + 3.6} ${y + 17}Q${x + 3.4} ${y + 19} ${x + 1.6} ${y + 19}H${x - 1.6}Q${x - 3.4} ${y + 19} ${x - 3.6} ${y + 17}Z`} fill={far ? PAL.steel : PAL.silver} />
-    <path d={`M${x + 1.6} ${y}H${x + 4.4}L${x + 3.6} ${y + 17}Q${x + 3.4} ${y + 19} ${x + 1.6} ${y + 19}Z`} fill={far ? PAL.steelDark : PAL.silverShade} />
-    <rect x={x - 5} y={y - 1.6} width="10" height="3.2" rx="1" fill={PAL.slate} />
+    <path d={`M${x - 4.6} ${y}H${x + 4.6}L${x + 3.4} ${y + 14.4}Q${x + 3.2} ${y + 16} ${x + 1.4} ${y + 16}H${x - 1.4}Q${x - 3.2} ${y + 16} ${x - 3.4} ${y + 14.4}Z`} fill={far ? PAL.steelDark : PAL.steel} />
+    <path d={`M${x + 1.1} ${y}H${x + 4.6}L${x + 3.4} ${y + 14.4}Q${x + 3.2} ${y + 16} ${x + 1.4} ${y + 16}Z`} fill={far ? PAL.slate : PAL.steelDark} />
+    <rect x={x - 5.2} y={y - 1.7} width="10.4" height="3.6" rx="1.2" fill={PAL.slateDark} />
   </g>
 );
 
 export default {
-  // "melken": to milk — a close-up, in a round window, of the cow of "de koe": on the four teats of her udder the
-  // milking cluster, four steel teat cups whose short tubes run down to the claw, and from the claw
-  // the long milk hose away to the left.
+  // "melken": to milk — the cow of "de koe", whole, from the side, a little taller on her legs: on her
+  // udder the milking cluster (four steel teat cups, their short tubes to the claw under them), and
+  // from the claw a thick black milk hose, behind her hind leg, to a steel milk churn behind her.
   'w.melken': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Inset>
-        <g transform="translate(-100 -110) scale(2)">
-          <Cow />
-        </g>
-        {/* The far pair of cups, the near pair on the two teats in view */}
-        {cup(58.6, 60, true)}
-        {cup(77.6, 58, true)}
-        {/* The short milk tubes from the cups to the claw */}
-        <path d="M52 77Q53 86 60 90M70 77Q69 86 64 90M58.6 77Q59 84 61 88M77.6 75Q76 84 66 89" fill="none" stroke={PAL.slate} strokeWidth="2.4" />
-        {cup(52, 62)}
-        {cup(70, 62)}
-        {/* The claw: a steel bowl with a clear top */}
-        <path d="M53 90H71L69 98Q68 100 65 100H59Q56 100 55 98Z" fill={PAL.silver} />
-        <path d="M53 90Q53 85 62 85Q71 85 71 90Z" fill={PAL.ice} />
-        <path d="M65 90H71L69 98Q68 100 65 100Z" fill={PAL.silverShade} />
-        {/* The long milk hose away to the left */}
-        <path d="M56 97Q42 104 30 98Q20 94 10 100" fill="none" stroke={PAL.slate} strokeWidth="4.4" />
-      </Inset>
+      <Ground cx={58} cy={104} rx={52} ry={3.6} />
+      {/* The milk churn: a steel can, its shoulder, neck and lid, two bands */}
+      <path d="M91 104V87Q91 83 94.4 81L97 79.4V75H105V79.4L107.6 81Q111 83 111 87V104Z" fill={PAL.silver} />
+      <path d="M103.4 104V87Q103.4 83 102.6 81L101.8 79.4V75H105V79.4L107.6 81Q111 83 111 87V104Z" fill={PAL.silverShade} />
+      <rect x="95" y="71.4" width="12" height="4.4" rx="1.4" fill={PAL.steelDark} />
+      <path d="M91 91H111M91 99H111" stroke={PAL.steel} strokeWidth="1.8" />
+      <g transform="translate(-3 16.6) scale(0.84)">
+        <Cow lift={6}>
+          {/* The thick milk hose from the claw, low along the floor, up into the churn's lid; a lighter rim
+              under it, so it also reads on the dark card */}
+          <path d="M86 101Q100 106 106 100Q110 95 110.4 80Q111 68 118.4 67.4" fill="none" stroke={PAL.steelDark} strokeWidth="8" />
+          <path d="M86 101Q100 106 106 100Q110 95 110.4 80Q111 68 118.4 67.4" fill="none" stroke={PAL.slateDark} strokeWidth="5.2" />
+          {/* The far pair of cups, the short tubes to the claw, the near pair */}
+          {cup(79.6, 78, true)}
+          {cup(90.4, 78, true)}
+          <path d="M74 95Q74.4 97.6 77 99M84.6 95Q84.2 97.6 82 99M79.4 94.6V98M90 94.6Q89.6 98 85.4 99.2" fill="none" stroke={PAL.slateDark} strokeWidth="2.2" />
+          {cup(73.4, 80)}
+          {cup(85, 80)}
+          {/* The claw: a steel bowl with a clear top, under the cups */}
+          <path d="M70.4 99H89L87.4 103.4Q86.8 104.6 85.2 104.6H74.2Q72.6 104.6 72 103.4Z" fill={PAL.silver} />
+          <path d="M83 99H89L87.4 103.4Q86.8 104.6 85.2 104.6H82Z" fill={PAL.silverShade} />
+          <path d="M71.4 99.2Q71.4 95.4 79.7 95.4Q88 95.4 88 99.2Z" fill={PAL.ice} />
+        </Cow>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

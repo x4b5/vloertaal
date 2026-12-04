@@ -27,7 +27,7 @@ niveau**, geen toets en geen bewijs van een niveau.
 De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Starten, Veilig werken, Werk vinden, Je baan, Samenwerken, Je rechten, Leven in Nederland, Jouw sector
 (`src/i18n/kunjenu/`, gemarkeerd met "nieuw, nalezen"). Werkregels is alleen Nederlands.
 
-## Taal (77 onderwerpen, 174 zinnen)
+## Taal (79 onderwerpen, 178 zinnen)
 
 | Onderwerp | Zinnen | Past bij |
 |---|---|---|
@@ -194,6 +194,10 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan vragen welke koe medicijnen krijgt. | A1 · gesprekken |
 | Dierverzorging | Ik kan zeggen wat ik zie aan een ziek dier. | A1 · spreken |
 |  | Ik kan een eigenaar vertellen hoe het ging. | A1 · gesprekken |
+| Werken in een hotel | Ik kan een gast vragen wanneer ik de kamer doe. | A1 · gesprekken |
+|  | Ik kan zeggen waar ik iets gevonden heb. | A1 · spreken |
+| Recreatie en evenementen | Ik kan een bezoeker vriendelijk uitleggen dat iets niet mag. | A1 · gesprekken |
+|  | Ik kan zeggen wat een kind aanheeft. | A1 · spreken |
 | Sanitair, hotel en machines | Ik kan zeggen dat een toilet verstopt is. | A1 · spreken |
 |  | Ik kan vragen hoeveel middel in de emmer moet. | A1 · gesprekken |
 | De keuken en de bediening | Ik kan de chef vragen hoe ik iets moet snijden. | A1 · gesprekken |
@@ -206,7 +210,7 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan bij de overdracht vertellen wat er is gebeurd. | op weg naar A2 · gesprekken |
 |  | Ik kan vragen hoeveel er van een grondstof in moet. | op weg naar A2 · spreken |
 
-## Werkregels (35 onderwerpen, 73 zinnen)
+## Werkregels (36 onderwerpen, 75 zinnen)
 
 | Onderwerp | Zinnen | Past bij |
 |---|---|---|
@@ -283,3 +287,5 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan opschrijven wat ik bij een kind zie. | 1F · schrijven |
 | Werken met dieren | Ik kan nee zeggen als iemand de mestkelder in wil. | 1F · gesprekken |
 |  | Ik kan melden dat een dier ziek is. | 1F · spreken |
+| Werken in hotel en recreatie | Ik kan zeggen dat ik nog geen instructie heb gehad. | 1F · gesprekken |
+|  | Ik kan zeggen waar ik iets gevonden heb. | 1F · spreken |

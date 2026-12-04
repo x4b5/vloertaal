@@ -5100,7 +5100,135 @@ const animalsTips: CultureTip[] = [
   ),
 ];
 
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips, ...animalsTips].sort(
+/**
+ * The tips of the sector Hotel en recreatie (4 December 2026): the hotel (u.hotel) and recreation
+ * (u.recreation). Each says how the work is done, with the phrase that goes with it; the rules of
+ * the work (Werkregels, r.recreatie) say what the law asks.
+ */
+const recreationTips: CultureTip[] = [
+  tipFor(
+    'buffet',
+    '🥐',
+    'Guests first, also in the hallway',
+    'In a hotel the guests come first: in the hallway, in the lift and at the buffet. Stop, step aside and greet them: "Goedemorgen". Do not talk loudly with colleagues or on the phone where guests can hear you. Keep the buffet full and tidy, and take away empty dishes at once. Do not eat from the buffet yourself, unless your supervisor says you may.',
+    ['Goedemorgen. Ik vul het meteen bij.', 'Good morning. I will fill it up right away.'],
+    'You carry a full tray through a narrow hallway. A guest comes towards you. What do you do?',
+    [
+      'Stop, step aside and greet the guest.',
+      'Walk on quickly, the tray is heavy.',
+      'Ask the guest to step aside for you.',
+    ],
+    'Guests notice how the staff treat them. A short stop and a greeting is what a good hotel expects.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'linen',
+    '🧺',
+    'Wet laundry is heavy',
+    'A load of wet sheets and towels can weigh more than you think. Use the cart, and do not fill it too high: you must be able to see over it. Bend your knees when you take laundry out of a machine. Never put your hand in a machine that is still turning. A sheet with a stain or a hole goes in its own bag, not back to a room.',
+    ['Kun je even helpen? Deze kar is te zwaar.', 'Can you help me for a moment? This cart is too heavy.'],
+    'The laundry cart is very full and you cannot see over it. The lift is at the end of the hallway. What do you do?',
+    [
+      'Take part of it off, and go twice.',
+      'Push it anyway, slowly and carefully.',
+      'Pull it behind you so you can see.',
+    ],
+    'A cart you cannot see over can hit a guest or a colleague. Two trips take a few minutes; an accident takes much longer.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'knock',
+    '🔕',
+    'Knock, wait, say who you are',
+    'Before you go into a guest\'s room: knock twice, say who you are ("Schoonmaak" or "Housekeeping") and wait a moment. Knock again. Only then open the door, and keep it open while you work. Is the guest still inside? Ask when you may come back. A "Niet storen" sign means: do not go in. Does the sign hang there all day? Tell your supervisor.',
+    ['Goedemorgen, schoonmaak. Mag ik binnenkomen?', 'Good morning, housekeeping. May I come in?'],
+    'You knock and say who you are. Nobody answers, but you hear water running in the bathroom. What do you do?',
+    [
+      'Come back later, and do another room first.',
+      'Go in quietly and start with the bed.',
+      'Knock on the bathroom door and ask.',
+    ],
+    'The guest is in the room and does not expect you. Coming back later keeps the guest\'s privacy, and yours.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'lostfound',
+    '💍',
+    'Found it? Always hand it in',
+    'Guests forget things: a charger, glasses, a ring, money. Whatever you find, also something small or cheap, you hand it in at once at the reception or to your supervisor. Say or write in which room and when you found it. Never keep anything, and never give it to someone who says it is theirs: the reception checks that. Keeping a found thing can cost you your job.',
+    ['Ik heb dit gevonden in kamer 12.', 'I found this in room 12.'],
+    'Under the bed of a room you find a note of 20 euros. The guest has already left. What do you do?',
+    [
+      'Hand it in, and say which room.',
+      'Keep it, the guest will not miss it.',
+      'Leave it lying there for the next guest.',
+    ],
+    'Money is lost property too. Handing it in protects you: nobody can say later that you took it.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'campsite',
+    '⛺',
+    'They are on holiday, you are at work',
+    'On a campsite or holiday park the guests are relaxed, and sometimes loud. Be friendly, but the house rules count for everyone: quiet at night, no cars on the grass, rubbish in the bins. Do not get into an argument. Explain the rule calmly, and call a colleague or security if a guest does not listen. Never go to a noisy group alone at night.',
+    ['Wilt u de muziek wat zachter zetten? Het is nachtrust.', 'Would you turn the music down a little? It is quiet time.'],
+    'At half past eleven at night a group of guests plays loud music. Other guests complain to you. What do you do?',
+    [
+      'Ask kindly, and call security if it goes on.',
+      'Turn off their music yourself.',
+      'Wait, they will stop by themselves.',
+    ],
+    'A friendly question often works. If it does not, security takes over: that is their job, not a fight for you.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'themepark',
+    '🎢',
+    'The safety rule never bends',
+    'At a ride, safety comes before a happy guest. Check every safety bar yourself, also when the guest says it is closed. The height board is a hard rule: under the line means no, even when a parent gets angry. Only start the ride when everyone sits and the area is clear. Do you see something strange during the ride? Press the stop and call your supervisor.',
+    ['Het spijt me, het mag echt niet. Het is voor zijn veiligheid.', 'I am sorry, it really is not allowed. It is for his safety.'],
+    'A boy is just under the line of the height board. His father says: "Come on, it is only one centimetre." What do you do?',
+    [
+      'Say no kindly, and explain why.',
+      'Let him go, one centimetre is nothing.',
+      'Let him go if his father sits next to him.',
+    ],
+    'The safety bar is made for a body of a certain size. Under the line, a child can slip out.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'festival',
+    '🎪',
+    'Water, earplugs, and an eye on the crowd',
+    'Festival days are long, hot and loud. Drink water often, and wear the earplugs you get. Know where the emergency exits and the first aid post are. Keep the exits and the paths free. Do you see someone who looks unwell, or a crush at the barrier? Call it in on the radio at once, and stay with the person until help comes.',
+    ['Er gaat iemand niet goed bij het podium. Stuur de EHBO.', 'Someone is not well by the stage. Send first aid.'],
+    'In front of the stage a girl looks very pale. She sits down on the ground. What do you do?',
+    [
+      'Stay with her, and call first aid on the radio.',
+      'Give her some of your water, and walk on.',
+      'Tell her friends to take her outside.',
+    ],
+    'In a crowd, help can take long to arrive. Your radio call and your presence make the difference.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'lostchild',
+    '📍',
+    'A lost child: stay, describe, call',
+    'A lost child is scared. Stay with the child, get down to their height and talk calmly. Do not walk off with the child alone, and never leave the park or the terrain. Call the meeting point or your supervisor on the radio. Say what the child looks like: age, clothes, colour of the hair. A parent who looks for a child: ask the same, and report it at once.',
+    ['Ik heb een kind gevonden, een jongen van ongeveer vijf, met een rode jas.', 'I found a child, a boy of about five, in a red coat.'],
+    'Near the merry-go-round a little girl is crying. She cannot find her mother. What do you do?',
+    [
+      'Stay with her, and call the meeting point.',
+      'Take her by the hand and look around the park.',
+      'Tell her to wait here, and go and look.',
+    ],
+    'The parents are looking too. If you stay where you are and call it in, the park brings them together fastest.',
+    HOUSE_LINE,
+  ),
+];
+
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips, ...animalsTips, ...recreationTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

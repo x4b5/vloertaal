@@ -14,7 +14,7 @@ import { withRegion } from './regio';
 export type SectorId =
   | 'logistics' | 'construction' | 'production' | 'care' | 'hospitality' | 'cleaning' | 'horticulture'
   | 'technical' | 'garage' | 'retail' | 'green' | 'facility' | 'security' | 'food' | 'waste' | 'childcare'
-  | 'animals';
+  | 'animals' | 'recreation';
 
 /** What is stored: a sector, or 'none' for "not sure yet" (= the whole course as one path). */
 export type SectorChoice = SectorId | 'none';
@@ -113,6 +113,13 @@ export const sectors: Sector[] = [
   // existing sector keeps its path; in the group "Zorg, kinderen en dieren" (the owner's choice).
   { id: 'animals', nl: 'Dieren', key: 'sectorAnimals', units: ['u.livestock', 'u.animalcare'], focus: ['u.safety', 'u.emergency'],
     rules: { units: ['r.dieren'], focus: ['r.veilig', 'r.tijd'] } },
+  // Hotel en recreatie (the owner's choice, 4 December 2026): the hotel behind the scenes and
+  // recreation (campsites, holiday parks, theme parks, festivals), with two own units. Customers
+  // (Klanten helpen) and a lost child or someone unwell (Als het misgaat). Its work-rules unit
+  // r.recreatie came the same day. Appended, so every existing sector keeps its path; in the group
+  // "Winkel, horeca en recreatie" (the owner's choice).
+  { id: 'recreation', nl: 'Hotel en recreatie', key: 'sectorRecreation', units: ['u.hotel', 'u.recreation'], focus: ['u.customers', 'u.emergency'],
+    rules: { units: ['r.recreatie'], focus: ['r.tijd', 'r.veilig'] } },
 ];
 
 /** A sector's own units and focus units in one track. */
@@ -254,7 +261,9 @@ export const sectorGroups: SectorGroup[] = [
   { id: 'care', nl: 'Zorg, kinderen en dieren', key: 'sectorGroupCare', sectors: ['care', 'childcare', 'animals'] },
   { id: 'service', nl: 'Service en veiligheid', key: 'sectorGroupService', sectors: ['cleaning', 'facility', 'security'] },
   // At most 3 cards in a group (max-3): with Winkel (31 October 2026) Horeca went to a group of its own with it.
-  { id: 'shop', nl: 'Winkel en horeca', key: 'sectorGroupShop', sectors: ['retail', 'hospitality'] },
+  // Hotel en recreatie joins "Winkel en horeca", which became "Winkel, horeca en recreatie" (the
+  // owner's choice, 4 December 2026; the same key).
+  { id: 'shop', nl: 'Winkel, horeca en recreatie', key: 'sectorGroupShop', sectors: ['retail', 'hospitality', 'recreation'] },
 ];
 
 export const isSectorGroupId = (v: unknown): v is SectorGroupId => sectorGroups.some((g) => g.id === v);

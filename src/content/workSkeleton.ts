@@ -426,4 +426,16 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.sickanimal", title: "A sick animal" },
       { id: "l.petowner", title: "The owner and the pet" },
   ] },
+  { id: "u.hotel", title: "Working in a hotel", titleNl: "Werken in een hotel", emoji: "🏨", color: "#7a4d8a", lessons: [
+      { id: "l.buffet", title: "The breakfast buffet" },
+      { id: "l.linen", title: "The linen room" },
+      { id: "l.knock", title: "Knock first" },
+      { id: "l.lostfound", title: "Found something? Hand it in" },
+  ] },
+  { id: "u.recreation", title: "Campsite, park and events", titleNl: "Recreatie en evenementen", emoji: "🎡", color: "#2b7a8a", lessons: [
+      { id: "l.campsite", title: "At the campsite" },
+      { id: "l.themepark", title: "At the attraction" },
+      { id: "l.festival", title: "At a festival" },
+      { id: "l.lostchild", title: "A child is lost" },
+  ] },
 ];

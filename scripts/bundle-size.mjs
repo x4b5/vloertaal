@@ -119,17 +119,23 @@ import { gzipSync } from 'node:zlib';
  * (laatste werkdag, foto, two lessons of sayings) put the tip pages at 12295.7 kB, and "Klanten
  * helpen" (u.customers) comes next. Room for about 14 more lessons with a tip. No phone downloads
  * these pages with the app.
+ * dist 6400 -> 7000 and tip pages 13000 -> 14500 (4 December 2026, the owner's choice): the sector
+ * Dieren (eight lessons with tips in 14 help languages, 44 word pictures) put dist at 6231.8 kB and
+ * the tip pages at 12902.0 kB, and the sector Hotel en recreatie comes next (the same size). The
+ * start stays (start file 265.4 kB, start 389.9 kB): a learner loads one help language and the
+ * pictures of the lesson, and no phone loads the tip pages. Room for about three more sectors.
  */
 export const LIMITS = {
   'start file': 280,
   start: 400,
-  dist: 6400,
+  dist: 7000,
   // 10 November 2026: 76 tips in 15 languages (1140 pages and 15 lists) at 3872 kB, about 3.4 kB a page.
   // 14 November 2026: 93 tips in 15 languages at 4746 kB; later that day 97 tips at 4900 kB.
   // 14 November 2026: room for the basis units at four lessons (see above).
   // 21 November 2026: room for about five more sector units (see above).
   // 23 November 2026: six new sectors, 48 tips more (see above); later that day 46 more.
-  'tip pages': 13000,
+  // 4 December 2026: two new sectors, Dieren and Hotel en recreatie (see above).
+  'tip pages': 14500,
 };
 
 /** A page of the workplace tips (/pl/tip/, /pl/tip/<tip>/): counted on its own, see above. */

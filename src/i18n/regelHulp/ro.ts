@@ -9,6 +9,7 @@ const lines: Record<string, string> = {
   'AI helpt, maar maakt fouten. Check belangrijke dingen bij een mens.': 'AI te ajută, dar face greșeli. Verifică lucrurile importante cu un om.',
   'Afspraak is afspraak. Lukt het niet? Zeg het op tijd.': 'O înțelegere e o înțelegere. Nu reușești? Spune din timp.',
   'Allergie? Raad nooit. Vraag het na in de keuken.': 'Alergie? Nu ghici niciodată. Întreabă la bucătărie.',
+  'Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.': 'Folosește o atracție doar după instruire. Dacă e pericol: oprește-o și anunță.', // nieuw, nalezen
   'Beschermende spullen krijg je gratis van je werkgever.': 'Echipamentul de protecție îl primești gratuit de la angajator.',
   'Bewaar je diploma\'s en certificaten goed. Maak er ook een foto van.': 'Păstrează bine diplomele și certificatele. Fă-le și o poză.',
   'Bruto is vóór belasting. Netto krijg je op je rekening.': 'Salariul brut (bruto) este înainte de impozit. Salariul net (netto) îl primești în cont.',
@@ -38,6 +39,7 @@ const lines: Record<string, string> = {
   'Gedronken of drugs gebruikt? Dan werk je niet.': 'Ai băut alcool sau ai luat droguri? Atunci nu lucrezi.',
   'Geen opleiding? Dan rijd je niet op de heftruck.': 'N-ai făcut cursul? Atunci nu conduci motostivuitorul.',
   'Geldzorgen? Vraag op tijd hulp. Hulp van de gemeente is gratis.': 'Ai probleme cu banii? Cere ajutor din timp. Ajutorul de la primărie (gemeente) este gratuit.',
+  'Gevonden spullen geef je altijd af. Valt een gast je lastig? Zeg het.': 'Lucrurile găsite le predai mereu. Te deranjează un oaspete? Spune.', // nieuw, nalezen
   'Grijp nooit in een draaiende machine. Eerst moet hij stil.': 'Nu băga niciodată mâna într-un utilaj care merge. Întâi trebuie să se oprească de tot.',
   'Groet, wat je wilt, wanneer, en je naam. Lees het na voor je verstuurt.': 'Salutul, ce vrei, când, și numele tău. Citește din nou înainte să trimiți.',
   'Haast en een knop? Niet klikken. Ga zelf naar de echte app.': 'Grabă și un buton? Nu apăsa. Deschide tu aplicația adevărată.',

@@ -575,6 +575,20 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.sickanimal': L('A', 'A', 'nakijken: de dierenarts ("de veearts" voor vee), mank ("mank", "kreupel")'),
     'l.petowner': L('A', 'A', 'nakijken: de chip, de vaccinatie ("de inenting"), het baasje'),
   } },
+  // Hotel en recreatie (4 December 2026): how the work is done, the same in Belgium; the tips name
+  // no Dutch place, law or amount. Flemish words to check.
+  'u.hotel': { kind: 'A', lessons: {
+    'l.buffet': L('A', 'A', 'nakijken: de koffiekan ("de koffiepot"), de tafel dekken, het roerei'),
+    'l.linen': L('A', 'A', 'nakijken: de linnenkamer ("de linnenkamer", "de lingerie"), de droger ("de droogkast")'),
+    'l.knock': L('A', 'A', 'nakijken: de schoonmaakkar ("de kuiskar"), de sleutelkaart'),
+    'l.lostfound': L('A', 'A', 'nakijken: het gevonden voorwerp, de portemonnee ("de portefeuille", "de beurs"), de oplader ("de lader")'),
+  } },
+  'u.recreation': { kind: 'A', lessons: {
+    'l.campsite': L('A', 'A', 'nakijken: het sanitairgebouw ("het sanitair blok"), de standplaats, de bungalow ("het vakantiehuisje")'),
+    'l.themepark': L('A', 'A', 'nakijken: de attractie, de beugel ("de veiligheidsbeugel"), de draaimolen ("de paardenmolen", "de carrousel")'),
+    'l.festival': L('A', 'A', 'nakijken: het dranghek ("de nadarhekken"), het polsbandje'),
+    'l.lostchild': L('A', 'A', 'nakijken: het ontmoetingspunt, omroepen, de pet'),
+  } },
   // Veiligheid op het werk (23 November 2026): the same in Belgium. The safety signs (EU-richtlijn
   // 92/58/EEG), the hazard pictograms (CLP, an EU regulation), the fire classes (EN 2) and the hand
   // signals for lifting are EU-wide; VCA exists in Belgium too (BeSaCC-VCA: B-VCA and VOL-VCA, valid

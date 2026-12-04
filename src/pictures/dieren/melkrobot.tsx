@@ -114,34 +114,56 @@ function Cow({ patch = COW.patch, rim = COW.rim, eye = 2.5, head = 1, lift = 0, 
   );
 }
 
+/** A teat cup held upright by the robot: a steel shell with its shade side and the dark liner rim on
+ *  top. (x, y) is the top of the cup. */
+const cup = (x: number, y: number) => (
+  <g>
+    <path d={`M${x - 2.6} ${y}H${x + 2.6}L${x + 2} ${y + 9}H${x - 2}Z`} fill={PAL.silver} />
+    <path d={`M${x + 0.6} ${y}H${x + 2.6}L${x + 2} ${y + 9}H${x + 0.6}Z`} fill={PAL.silverShade} />
+    <rect x={x - 3} y={y - 1} width="6" height="2.4" rx=".8" fill={PAL.slateDark} />
+  </g>
+);
+
 export default {
-  // "de melkrobot": the milking robot — the cow of "de koe" stands in the robot's box (steel tubes
-  // round her); from the robot's cabinet at the back a jointed steel arm reaches in under her and
-  // holds the teat cups on her udder. A green light on the cabinet.
+  // "de melkrobot": the milking robot — the cow of "de koe" stands in the robot's stall (one rail and
+  // one post behind her); from the robot's tall cabinet, with its green status light, a big jointed
+  // yellow arm (shoulder, elbow up behind her, wrist, each a dark joint with a bolt, a piston on the upper
+  // arm) reaches in under her and holds
+  // four teat cups up on her udder.
   'w.melkrobot': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={105} rx={52} ry={3.6} />
-      {/* The far tubes of the box */}
-      <path d="M14 40V104M14 40H84M14 64H84" stroke={PAL.steelDark} strokeWidth="3" />
-      <g transform="translate(6 35.4) scale(0.66)">
-        <Cow />
+      <Ground cx={58} cy={105} rx={52} ry={3.6} />
+      {/* The stall behind her: one rail, one post */}
+      <path d="M12 104V44H90" fill="none" stroke={PAL.steel} strokeWidth="3.4" />
+      <g transform="translate(-1 31.2) scale(0.7)">
+        <Cow lift={8} />
       </g>
-      {/* The robot's cabinet behind the cow */}
-      <rect x="86" y="44" width="24" height="60" rx="2" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="2.4" paintOrder="stroke" />
-      <rect x="102" y="44" width="8" height="60" rx="1" fill={PAL.slateDark} />
-      <circle cx="94" cy="52" r="3" fill={PAL.leaf} />
-      <rect x="89" y="60" width="10" height="7" rx="1" fill={PAL.ice} />
-      {/* The arm: shoulder at the cabinet, elbow, wrist under the udder, the cups up on the teats */}
-      <path d="M90 78L80 96H64" fill="none" stroke={PAL.silver} strokeWidth="7" />
-      <path d="M80 96H64" stroke={PAL.silverShade} strokeWidth="2" transform="translate(0 2.4)" />
-      <circle cx="90" cy="78" r="5" fill={PAL.steelDark} />
-      <circle cx="80" cy="96" r="4.6" fill={PAL.steelDark} />
-      <path d="M50 96H68" stroke={PAL.slate} strokeWidth="5" />
-      <path d="M53 93V85M58 93V85M63 93V85M67.6 93V85" stroke={PAL.silver} strokeWidth="3.6" strokeLinecap="butt" />
-      {/* The near tubes of the box in front of the cow */}
-      <path d="M86 38V104" stroke={PAL.steel} strokeWidth="3.4" />
-      <path d="M10 38H88" stroke={PAL.steel} strokeWidth="3.4" />
-      <path d="M10 38V104" stroke={PAL.steel} strokeWidth="3.4" />
+      {/* The robot's cabinet: dark, with a lighter rim for the dark card, its shade side, a screen and
+          the green status light */}
+      <rect x="88" y="32" width="22" height="72" rx="2" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="2.4" paintOrder="stroke" />
+      <rect x="102" y="32" width="8" height="72" rx="1" fill={PAL.slateDark} />
+      <rect x="91" y="46" width="9" height="7" rx="1" fill={PAL.ice} />
+      <circle cx="95.4" cy="38.4" r="5.2" fill={PAL.leaf} opacity=".35" />
+      <circle cx="95.4" cy="38.4" r="3.2" fill={PAL.leaf} />
+      {/* The arm: from the shoulder low on the cabinet the upper arm goes up to the elbow behind the
+          cow, the forearm comes down in under her to the wrist; a steel piston along the upper arm,
+          a dark joint with a bolt at each bend */}
+      <path d={limb([93, 92], [82, 66], 12, 10.4)} fill={PAL.yellow} />
+      <path d={limb([82, 66], [66, 95], 10.4, 8.6)} fill={PAL.yellow} />
+      <path d={limb([89.4, 64.6], [97.8, 84], 4.4, 3.6)} fill={PAL.yellowShade} />
+      <path d="M88.4 66L92.4 75.4" stroke={PAL.steelDark} strokeWidth="2.6" />
+      {/* The four cups, held up on the teats by the carrier at the end of the arm */}
+      {cup(46, 86.4)}
+      {cup(51.4, 86.4)}
+      {cup(56.8, 86.4)}
+      {cup(62.2, 86.4)}
+      <rect x="42" y="95" width="26" height="4.6" rx="1.4" fill={PAL.slate} />
+      <circle cx="93" cy="92" r="7.4" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" />
+      <circle cx="93" cy="92" r="2.4" fill={PAL.silver} />
+      <circle cx="82" cy="66" r="6.6" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" />
+      <circle cx="82" cy="66" r="2.1" fill={PAL.silver} />
+      <circle cx="66" cy="96" r="5.4" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" />
+      <circle cx="66" cy="96" r="1.8" fill={PAL.silver} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

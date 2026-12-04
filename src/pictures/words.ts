@@ -74,6 +74,7 @@ import groupReason from './groupReason';
 import groupDec4 from './groupDec4';
 import groupCustomers from './groupCustomers';
 import groupDieren from './groupDieren';
+import groupHotel from './groupHotel';
 import group53 from './group53';
 import group54 from './group54';
 import group55 from './group55';
@@ -196,6 +197,7 @@ const words: Record<string, () => JSX.Element> = {
   ...groupDec4,
   ...groupCustomers,
   ...groupDieren,
+  ...groupHotel,
   // "Tegels, stuc en verf" (u.afbouw, 20 November 2026): l.tiletools, l.tiling and l.plaster.
   ...group53,
   ...group54,

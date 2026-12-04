@@ -294,7 +294,7 @@ const lang: HelpLanguageSource = {
     settingOff: 'ዕጹው',
     sectorGroupMake: 'ምስራሕን ምጽዓንን',
     sectorGroupCare: "ክንክን፣ ቈልዑን እንስሳን", // nieuw, nalezen
-    sectorGroupShop: 'ድኳንን ቤት ብልዕን', // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupShop: 'ድኳን፡ ቤት ብልዕን ምዝንጋዕን', // nieuw, nalezen
     sectorGroupBuild: 'ህንጻን ቴክኒክን', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'ድምጺ ሰበይቲ',
     voiceMan: 'ድምጺ ሰብኣይ',
@@ -495,6 +495,7 @@ const lang: HelpLanguageSource = {
     sectorGroupOutdoor: "ኣብ ደገ ምስራሕ", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "ክንክን ቈልዑ", // nieuw, nalezen // nagelezen AI 28 nov
     sectorAnimals: "እንስሳን ጥሪትን", // nieuw, nalezen
+    sectorRecreation: "ሆቴልን ምዝንጋዕን", // nieuw, nalezen
     sectorWaste: "ጎሓፍን ሪሳይክሊንግን", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "ኢንዱስትሪ መግቢ", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "ሓለዋ", // nieuw, nalezen // nagelezen AI 28 nov
