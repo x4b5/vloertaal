@@ -132,7 +132,11 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // they are drawn (src/pictures/extra4).
     for (const id of ['w.beoordelingsgesprek', 'w.voorgezien', 'w.postcode', 'w.hoofdletters', 'w.zosnelmogelijk', 'w.aanvullendeverzekering']) expect(abstract).toContain(id);
     for (const id of ['w.functioneringsgesprek', 'w.vakje', 'w.piep', 'w.tandarts', 'w.gaatje', 'w.vulling']) expect(abstract).not.toContain(id);
-    expect(abstract.length).toBe(377);
+    // 391 with "Wat is er gebeurd?" (4 December 2026): 14 of its 24 words have no picture (time words
+    // and verb forms you cannot draw); the other 10 have a placeholder (src/pictures/past).
+    for (const id of ['w.gedaan', 'w.gisteren', 'w.geweest', 'w.ging', 'w.elkaar', 'w.perongeluk']) expect(abstract).toContain(id);
+    for (const id of ['w.opgeruimd', 'w.gebroken', 'w.gebeld', 'w.geholpen', 'w.gewacht']) expect(abstract).not.toContain(id);
+    expect(abstract.length).toBe(391);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -149,7 +153,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // "Veiligheid op het werk" and the VOG lesson (23 November 2026): 6 more with no picture (313).
     // The eight new lessons of 26 November 2026: 21 more with no picture (334).
     // The four new lessons of 27 November 2026: 12 more with no picture (346).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(347);
+    // "Wat is er gebeurd?" (4 December 2026): 14 more with no picture (time words and verb forms: 361).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(361);
     expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(16);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',

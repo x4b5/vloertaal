@@ -58,6 +58,8 @@ export const relatedUnits: Record<string, [string, string]> = {
   'u.kas': ['u.safety', 'u.pay'],
   // Entree in the Taal track (30 October 2026).
   'u.finish': ['u.teamwork', 'u.clean'],
+  // Wat is er gebeurd? (4 December 2026): finishing your work, and calling in sick.
+  'u.past': ['u.finish', 'u.sick'],
   'u.tech': ['u.safety', 'u.build'],
   'u.garage': ['u.safety', 'u.tech'],
   'u.stage': ['u.apply', 'u.grow'],
@@ -178,6 +180,8 @@ const relatedWords: Record<string, string[]> = {
   'u.safework': ['w.brandblusser', 'w.nooduitgang'],
   // Operator in de procesindustrie: the fault and the shift leader (in its sentences and chats).
   'u.process': ['w.storing', 'w.ploegleider'],
+  // Wat is er gebeurd?: not yet and the doctor (in its sentences and chat).
+  'u.past': ['w.nogniet', 'w.dokter'],
   // Goed communiceren: angry (l.speakup) and slowly (l.understand), what the lessons are about.
   'u.communicate': ['w.boos', 'w.langzaam'],
   // Feedback en overleg: "praten" (Samenwerken) and the word "de feedback" itself (l.mistakes).

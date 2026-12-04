@@ -149,6 +149,8 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '😷': 'w.stofmasker',
   '🧣': 'w.blusdeken',
   '📁': 'w.vog',
+  // "Wat is er gebeurd?" (4 December 2026): the broken glass of l.happened (a placeholder for now).
+  '💔': 'w.gebroken',
   // The five units of 23 November 2026 (Schoonmaak, Horeca, Zorg, Winkel, uitzendwerk): each tip shows
   // a word of its own lesson (placeholder drawings for now); the bill (💶, the work-rules table: cash)
   // and home care (🗝, the bunch of keys above) keep the drawings those emoji already have.

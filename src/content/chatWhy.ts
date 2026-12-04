@@ -311,6 +311,11 @@ const reasons: Record<string, string> = {
   'c.forms.a': 'Asked about the form: almost, and where to sign.',
   'c.voicemail.a': 'Asked for your name and number: your name, and a call back.',
   'c.dentist.a': 'Asked about your last visit: when, and you ask for a check-up.',
+  // "Wat is er gebeurd?" (u.past, 4 December 2026).
+  'c.donetoday.a': 'Asked if the floor is done: yes, and what else you did.',
+  'c.happened.a': 'Asked who saw it: you, and you have already reported it.',
+  'c.yesterday.a': 'Asked where you were: ill, and you called in time.',
+  'c.howwasit.a': 'Asked how it went: well, and what you did.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

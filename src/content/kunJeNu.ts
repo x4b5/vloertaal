@@ -182,6 +182,11 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan vragen wat een woord op de werkbon betekent.', 'A2', 'gesprekken', 'I can ask what a word on the work order means.'],
     ['Ik kan zeggen wat klaar is en wat niet.', 'A2', 'spreken', 'I can say what is finished and what is not.'],
   ]),
+  // Wat is er gebeurd? (4 December 2026): the past tense, two lines.
+  onderwerp('u.past', 'Wat is er gebeurd?', [
+    ['Ik kan zeggen wat ik gedaan heb.', 'A2', 'spreken', 'I can say what I have done.'],
+    ['Ik kan vertellen wat er gebeurd is.', 'A2', 'gesprekken', 'I can tell what has happened.'],
+  ]),
   onderwerp('u.online', 'Online op je werk', [
     ['Ik kan zeggen dat mijn wachtwoord niet werkt.', 'A2', 'gesprekken', 'I can say that my password does not work.'],
     ['Ik kan een verdachte mail herkennen.', 'A2', 'lezen', 'I can recognise a suspicious e-mail.'],

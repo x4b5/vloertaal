@@ -33,6 +33,8 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   ['u.leave', 'r.tijd'],
   ['u.sick', 'r.ziek'],
   ['u.finish', 'r.afronden'],
+  // Wat is er gebeurd? (4 December 2026): reporting what you did and what happened.
+  ['u.past', 'r.afronden'],
   ['u.online', 'r.digitaal'],
   ['u.ai', 'r.digitaal'],
   ['u.contact', 'r.schrijven'],

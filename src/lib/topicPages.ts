@@ -69,6 +69,7 @@ export const HEADINGS: Readonly<Record<string, string>> = {
   'u.numbers': 'Rekenen op je werk: tijd, geld en maten',
   'u.ai': 'Slimme apps en AI: wat kan wel en wat niet?',
   'u.finish': 'De werkbon lezen en je werk afmelden',
+  'u.past': 'Verleden tijd op je werk: wat heb je gedaan?',
   'u.stage': 'Stage lopen: de POK en feedback vragen',
   'u.society': 'Stemmen, de gemeente en je rechten',
   'u.online': 'Inloggen, wachtwoord en nepmail op je werk',
