@@ -125,6 +125,13 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.thatswhy': L('A', 'A', 'nakijken: afzetten ("afsluiten"), omlopen ("omlopen" of "een omweg maken"), opvegen ("opkeren")'),
     'l.askwhy': L('A', 'A', 'nakijken: snappen ("snappen" of "verstaan"), het hesje ("het fluohesje"), de chauffeur'),
   } },
+  // Klanten helpen (4 December 2026): the tips say "here", no country, law or body. Flemish words to check.
+  'u.customers': { kind: 'A', lessons: {
+    'l.greetvisitor': L('A', 'A', 'nakijken: de vergaderzaal ("de vergaderzaal" of "het vergaderlokaal"), de verdieping ("het verdiep"), de lift'),
+    'l.checkfirst': L('A', 'A', 'nakijken: een momentje ("een momentje" of "een ogenblikje"), navragen'),
+    'l.complaint': L('A', 'A', 'nakijken: vervelend ("vervelend" of "spijtig"), ontevreden'),
+    'l.athome': L('A', 'A', 'nakijken: de werkbon, de overschoenen, stofzuigen ("stofzuigen" of "de stofzuiger doen")'),
+  } },
   // "Feedback en overleg" (5 November 2026): no tip names a country ("at work here"), no rule.
   'u.feedback': { kind: 'A', lessons: {
     'l.getfeedback': L('A', 'A', 'de tip zegt "At work here": feedback is goed bedoeld, ook in Vlaanderen, al klinkt die daar vaak voorzichtiger (zie Werkregels r.be.l.samen.1; nakijken door een Vlaamse NT2-docent)'),

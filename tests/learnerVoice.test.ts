@@ -303,6 +303,11 @@ const PENDING_RECORDING = new Set<string>([
   'Dit lampje knippert. Ik stuur je een foto.',
   'Ja hoor. Wat moet ik nu eerst doen?',
   'Dank je. Volgende keer let ik beter op.',
+  // "Klanten helpen" (u.customers, 4 December 2026):
+  'Op de tweede verdieping. Neem de lift en ga dan linksaf.',
+  'Dat weet ik niet zeker. Ik vraag het even aan mijn leidinggevende.',
+  'Wat vervelend. Ik haal mijn leidinggevende erbij.',
+  'Ongeveer een uur. Daarna ruim ik alles netjes op.',
 ]);
 
 

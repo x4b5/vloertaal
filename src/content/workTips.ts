@@ -4901,7 +4901,76 @@ const reasonTips: CultureTip[] = [
 const lessonOrder = [doUnit, toolsUnit, dataUnit, ...workUnits].flatMap((u) => u.lessons.map((l) => l.id));
 
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips].sort(
+/**
+ * The tips of "Klanten helpen" (u.customers, 4 December 2026, src/content/work.ts): a visitor asks
+ * you the way, no promises you are not sure of, a customer who complains, and working in a
+ * customer's home. Social norms (NONE) and the company's own way of working (HOUSE_LINE); no right,
+ * rule of law or amount, so no ⚖️ note. "Here", not "in the Netherlands": the same in Belgium.
+ */
+const customersTips: CultureTip[] = [
+  tipFor(
+    'greetvisitor',
+    '🧭',
+    'A visitor asks you the way',
+    'Customers and visitors often ask the first person they see, also when you clean, build or deliver. Stop for a moment, look at them, and greet them. Do you know the way? Say it in short steps: "Rechtdoor, dan linksaf." Do you not know? Say so, and send them to someone who knows: the reception, the desk or a colleague. Say "u" to customers and visitors, unless they ask you to say "je".',
+    ['Dat weet ik niet, maar de receptie kan u helpen.', 'I do not know, but the reception can help you.'],
+    'You are cleaning the hall of an office. A visitor asks you where the meeting room is. You do not know. What do you do?',
+    [
+      'Say so, and send them to the reception.',
+      'Keep working and act as if you did not hear.',
+      'Point to a door and hope it is right.',
+    ],
+    'A short, honest answer and a person who knows help a visitor most. A guess can send them the wrong way.',
+    NONE,
+  ),
+  tipFor(
+    'checkfirst',
+    '🤞',
+    'Never promise what you are not sure of',
+    'A customer asks: "Is it ready today?" or "Can I get a discount?" Are you not sure? Then do not say yes. Say: "Een momentje, ik vraag het na." Ask your supervisor, and come back with the answer. Does it take longer? Come back anyway, and say that you are still checking. A wrong promise causes more trouble than a short wait.',
+    ['Ik vraag het na. Ik kom zo terug.', 'I will check. I will be right back.'],
+    'A customer asks if their order can be delivered tomorrow. You think so, but you are not sure. What do you do?',
+    [
+      'Say that you will check it first.',
+      'Say yes, so the customer is happy.',
+      'Say no, to be on the safe side.',
+    ],
+    'A promise you cannot keep makes a customer angry later. Checking first takes a minute and gives a true answer.',
+    NONE,
+  ),
+  tipFor(
+    'complaint',
+    '😤',
+    'A complaint is not about you',
+    'An angry customer is angry about the problem, not about you. Stay calm, listen, and let them finish. Say: "Wat vervelend voor u." You do not have to solve it yourself: pass it on to your supervisor. Does a customer swear at you or threaten you? Then you may walk away and get help.',
+    ['Ik haal mijn leidinggevende erbij.', 'I will get my supervisor.'],
+    'A customer is angry because her delivery is late. She talks loudly to you. What do you do?',
+    [
+      'Stay calm, listen, get your supervisor.',
+      'Talk back to her just as loudly.',
+      'Walk away without saying a word.',
+    ],
+    'Listening calms most customers down. Your supervisor can decide what to do about the problem.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'athome',
+    '🏠',
+    "In a customer's home, you are a guest",
+    'Do you work in someone\'s home, for example to repair, clean, deliver or care? Ring the bell, and say who you are and which company you are from. Show your card if they ask. Ask where you may put your things. Keep the place clean, and do not walk into other rooms without asking. When you are done, show what you did, and say goodbye.',
+    ['Goedemorgen, ik kom voor de reparatie.', 'Good morning, I am here for the repair.'],
+    "You are repairing something in a customer's kitchen. You need to use the toilet. What do you do?",
+    [
+      'Ask politely if you may use it.',
+      'Look for the toilet yourself.',
+      'Wait until you are back at the van.',
+    ],
+    'It is their home. Asking first is polite, and most customers say yes.',
+    HOUSE_LINE,
+  ),
+];
+
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

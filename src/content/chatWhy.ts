@@ -325,6 +325,11 @@ const reasons: Record<string, string> = {
   'c.safereason.a': 'Asked why you put the cone there: the wet floor.',
   'c.thatswhy.a': 'Asked why the corridor is closed: oil, so walk around.',
   'c.askwhy.a': 'Asked why you wear a vest: so the driver sees you.',
+  // "Klanten helpen" (u.customers, 4 December 2026).
+  'c.greetvisitor.a': 'Asked the way: the floor, and where to turn.',
+  'c.checkfirst.a': 'Not sure: no promise, but asking the supervisor.',
+  'c.complaint.a': 'An angry customer: a kind word, and the supervisor.',
+  'c.athome.a': 'Asked how long: about an hour, and a tidy finish.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

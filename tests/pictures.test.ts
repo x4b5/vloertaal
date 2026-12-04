@@ -144,7 +144,10 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // (samenwerking, missen, vastleggen); the 12 sayings are drawn as what their words say.
     for (const id of ['w.samenwerking', 'w.missen', 'w.vastleggen']) expect(abstract).toContain(id);
     for (const id of ['w.inleveren', 'w.fotomaken', 'w.tandje', 'w.zand']) expect(abstract).not.toContain(id);
-    expect(abstract.length).toBe(408);
+    // 417 with "Klanten helpen" (4 December 2026): 9 of its 24 words have no picture.
+    for (const id of ['w.aanspreken', 'w.momentje', 'w.excuses', 'w.agressief']) expect(abstract).toContain(id);
+    for (const id of ['w.wegwijzen', 'w.overschoen', 'w.klagen']) expect(abstract).not.toContain(id);
+    expect(abstract.length).toBe(417);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -164,7 +167,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // "Wat is er gebeurd?" (4 December 2026): 14 more with no picture (time words and verb forms: 361).
     // "Waarom? Een reden geven" (4 December 2026): 14 more (375).
     // The four new lessons of 4 December 2026: 3 more (378).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(378);
+    // "Klanten helpen" (4 December 2026): 9 more (387).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(387);
     expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(16);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',

@@ -18,7 +18,10 @@ import { workUnits } from './work';
  * geven" (4 December 2026; translated the same day). And the four new lessons of 4 December 2026
  * in existing units (laatste werkdag, foto, two lessons of sayings; translated the same day).
  */
-export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
+export const TRANSLATION_PENDING_LESSONS: readonly string[] = [
+  // "Klanten helpen" (u.customers, 4 December 2026).
+  'greetvisitor', 'checkfirst', 'complaint', 'athome',
+];
 
 /**
  * The words of the pending lessons of curriculum.ts ("Tijd en rooster", "Als het misgaat"): the
@@ -35,7 +38,7 @@ const PENDING_CURRICULUM_WORDS: readonly string[] = [];
 const PENDING_KJN: readonly string[] = [];
 
 /** Units whose title waits for its translations too. */
-const PENDING_UNITS: readonly string[] = [];
+const PENDING_UNITS: readonly string[] = ['u.customers'];
 
 const pendingIds = new Set<string>([...PENDING_UNITS, ...PENDING_CURRICULUM_WORDS, ...PENDING_KJN]);
 for (const l of workUnits.flatMap((u) => u.lessons)) {

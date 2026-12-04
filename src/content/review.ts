@@ -62,6 +62,8 @@ export const relatedUnits: Record<string, [string, string]> = {
   'u.past': ['u.finish', 'u.sick'],
   // Waarom? Een reden geven (4 December 2026): talking at work, and safety.
   'u.reason': ['u.communicate', 'u.safety'],
+  // Klanten helpen (4 December 2026): talking at work, and the shop.
+  'u.customers': ['u.communicate', 'u.reason'],
   'u.tech': ['u.safety', 'u.build'],
   'u.garage': ['u.safety', 'u.tech'],
   'u.stage': ['u.apply', 'u.grow'],
@@ -186,6 +188,8 @@ const relatedWords: Record<string, string[]> = {
   'u.past': ['w.nogniet', 'w.dokter'],
   // Waarom? Een reden geven: the reason and slippery (in its tip and sentences).
   'u.reason': ['w.reden', 'w.glad'],
+  // Klanten helpen: the customer and the complaint (in its sentences and tips).
+  'u.customers': ['w.klant', 'w.klacht'],
   // Goed communiceren: angry (l.speakup) and slowly (l.understand), what the lessons are about.
   'u.communicate': ['w.boos', 'w.langzaam'],
   // Feedback en overleg: "praten" (Samenwerken) and the word "de feedback" itself (l.mistakes).

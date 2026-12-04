@@ -408,4 +408,10 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.thatswhy", title: "That is why" },
       { id: "l.askwhy", title: "May I ask why?" },
   ] },
+  { id: "u.customers", title: "Helping customers", titleNl: "Klanten helpen", emoji: "🛎️", color: "#8a5a2b", lessons: [
+      { id: "l.greetvisitor", title: "A visitor asks you something" },
+      { id: "l.checkfirst", title: "Not sure? Check first" },
+      { id: "l.complaint", title: "A customer complains" },
+      { id: "l.athome", title: "At the customer's home" },
+  ] },
 ];
