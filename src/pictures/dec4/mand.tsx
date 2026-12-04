@@ -4,7 +4,7 @@ import { PAL, limb } from '../kit';
 /** A work shoe, heel at (x, y), toe to the right (as the shoes of Figure). */
 const shoe = (x: number, y: number, rot: number) => (
   <g transform={`rotate(${rot} ${x} ${y})`}>
-    <path d={`M${x - 5} ${y - 3}H${x + 4}Q${x + 13} ${y - 2} ${x + 13.4} ${y + 3}V${y + 4}H${x - 5}Z`} fill={PAL.slate} />
+    <path d={`M${x - 5} ${y - 3}H${x + 4}Q${x + 13} ${y - 2} ${x + 13.4} ${y + 3}V${y + 4}H${x - 5}Z`} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="2.4" paintOrder="stroke" />
     <rect x={x - 5.2} y={y + 3.4} width="18.8" height="2.6" rx=".8" fill={PAL.slateDark} />
   </g>
 );
@@ -16,8 +16,8 @@ export default {
   'w.mand': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The legs falling out of the hole, kicking */}
-      <path d={limb([54, 60], [46, 92], 10.6, 8)} fill={PAL.navyShade} />
-      <path d={limb([66, 60], [74, 90], 10.6, 8)} fill={PAL.navy} />
+      <path d={limb([54, 60], [46, 92], 10.6, 8)} fill={PAL.navyShade} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" />
+      <path d={limb([66, 60], [74, 90], 10.6, 8)} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" />
       {shoe(45, 92, 20)}
       {shoe(73, 90, -16)}
       {/* The basket: the inside seen over the rim, the woven body, the rim */}

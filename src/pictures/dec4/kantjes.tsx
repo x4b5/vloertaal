@@ -8,16 +8,16 @@ export default {
   // never across it, and a small worker walks that way on the front edge.
   'w.kantjes': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={96} rx={52} ry={4} />
+      <Ground cx={60} cy={100} rx={52} ry={4} />
       {/* The square: its top, its front and its right side */}
-      <path d="M10 88H82V94H10Z" fill={PAL.steel} />
-      <path d="M82 88L108 56V62L82 94Z" fill={PAL.steelDark} />
-      <path d="M10 88L36 56H108L82 88Z" fill={PAL.mist} />
-      {/* The way round, along the edges, with its arrow head on the right */}
-      <path d="M44 82H78L98 60H42L22 82H30" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeDasharray="6 6" />
-      <path d="M86 75L97 61.4L82 67Z" fill={PAL.sky} />
+      <path d="M8 92H80V98H8Z" fill={PAL.steel} />
+      <path d="M80 92L112 44V50L80 98Z" fill={PAL.steelDark} />
+      <path d="M8 92L40 44H112L80 92Z" fill={PAL.mist} />
+      {/* The way round, along the edges, with an arrow head on the right edge */}
+      <path d="M36 86H76L102 49H44L18 86H22" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeDasharray="6 6" />
+      <path d="M93 61.6L90.8 76.8L79.4 68.8Z" fill={PAL.sky} />
       {/* The worker on the front edge */}
-      <Figure who="bram" x={44} y={86} s={0.56} step={0.8} expr="neutral" />
+      <Figure who="bram" x={30} y={90} s={0.5} step={0.8} expr="neutral" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

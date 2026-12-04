@@ -8,7 +8,7 @@ const BRANCH = 'M56 66L66 62L74 54L80 52';
 
 export default {
   // "de scheur": the crack — a wall of four large grey tiles with a jagged crack running across
-  // them, from the top left down to the bottom right, a branch off it and a chipped bit.
+  // them, from the top left down to the bottom right, and a branch off it.
   'w.scheur': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The tiles: a depth edge, then the four tiles with the grout between them */}
@@ -19,11 +19,10 @@ export default {
       ))}
       <Shine d="M18 24V48" width={2.4} opacity={0.7} />
       <Shine d="M66 24V48" width={2.4} opacity={0.7} />
-      {/* The crack, its light lower edge, the branch and a chip */}
+      {/* The crack, its light lower edge and a branch */}
       <path d={CRACK} fill={PAL.slate} />
       <path d="M34 36L48 48L45 56L60 64L58 72L74 82L72 88" fill="none" stroke={PAL.white} strokeWidth="1.4" opacity=".7" transform="translate(1.6 1.4)" />
       <path d={BRANCH} fill="none" stroke={PAL.slate} strokeWidth="2.6" />
-      <path d="M86 52L92 50L90 56Z" fill={PAL.slate} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
