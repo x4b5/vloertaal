@@ -1,4 +1,4 @@
-import type { JSX } from 'react';
+import { useId, type JSX } from 'react';
 import { Ground, PAL, Shade, Shine, limb } from '../kit';
 
 /**
@@ -94,35 +94,37 @@ function Dog({ x, y, s = 1, flip = false, lame = false, calm = false }: { x: num
   );
 }
 
-/** The fur in the close-up: long flowing strands, each an S-wave sweeping back and down. */
-const strand = (x: number, y: number, n: number) => `M${x} ${y}q${6} ${-4} ${12} ${1}t${12} ${2}${n > 2 ? 't12 2' : ''}`;
-const STRANDS: [number, number, number, string][] = Array.from({ length: 30 }, (_, i) => {
-  const row = Math.floor(i / 5);
-  const col = i % 5;
-  const colour = [PAL.woodShade, PAL.cardLight, PAL.woodShade, PAL.brown, PAL.cardLight][(col + row * 2) % 5];
-  return [40 + col * 14 - (row % 2) * 7, 18 + row * 10 + col * 1.4, 2 + (i % 2), colour];
-});
+/** In the close-up: the fur of the back, its top edge in soft tufts that sweep back (to the right). */
+const FUR = 'M40 52C41 44 44 38 51 35C48 41 48 41 48 47C49 39 52 33 59 30C56 36 56 38 56 44C57 36 60 30 67 27C64 33 64 36 64 42C65 34 68 28 75 25C72 31 72 35 72 41C73 33 76 27 83 24C80 30 80 35 80 41C81 33 84 27 91 24C88 30 88 36 88 42C89 34 92 28 99 25C96 31 96 38 96 44C97 36 100 30 107 27C104 33 104 41 104 47C105 39 108 33 115 30C112 36 112 44 112 50L116 56V92H40Z';
+/** Strands of hair in the fur, dark and light, each curving up and back like the tufts. */
+const STRANDS_DARK = 'M40 54C41 48 44 43 50 40M60 54C61 48 64 43 70 40M80 54C81 48 84 43 90 40M100 54C101 48 104 43 110 40M55 66C56 60 59 55 65 52M75 66C76 60 79 55 85 52M95 66C96 60 99 55 105 52M115 66C116 60 119 55 125 52M40 78C41 72 44 67 50 64M60 78C61 72 64 67 70 64M80 78C81 72 84 67 90 64M100 78C101 72 104 67 110 64M55 90C56 84 59 79 65 76M75 90C76 84 79 79 85 76M95 90C96 84 99 79 105 76M115 90C116 84 119 79 125 76';
+const STRANDS_LIGHT = 'M50 54C51 48 54 43 60 40M70 54C71 48 74 43 80 40M90 54C91 48 94 43 100 40M110 54C111 48 114 43 120 40M45 66C46 60 49 55 55 52M65 66C66 60 69 55 75 52M85 66C86 60 89 55 95 52M105 66C106 60 109 55 115 52M50 78C51 72 54 67 60 64M70 78C71 72 74 67 80 64M90 78C91 72 94 67 100 64M110 78C111 72 114 67 120 64M45 90C46 84 49 79 55 76M65 90C66 84 69 79 75 76M85 90C86 84 89 79 95 76M105 90C106 84 109 79 115 76';
 
 export default {
-  // "de vacht": the coat, the fur — the brown dog small at the bottom left; a ring on its back is
-  // shown big in a circle at the top right: the fur close up, long flowing strands of hair, light
-  // and dark, sweeping back.
-  'w.vacht': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={34} cy={106} rx={24} ry={3} />
-      <Dog x={36} y={106} s={0.44} flip />
-      {/* The spot on the back, and the lines out to the close-up */}
-      <path d="M40.6 79.6L53 59M44 86.4L68 72.4" stroke={PAL.line} strokeWidth="1.4" />
-      <circle cx="41" cy="84" r="5" fill="none" stroke={PAL.steelDark} strokeWidth="1.8" />
-      {/* The close-up: a disc of fur, its locks of hair, a rim */}
-      <defs>
-        <clipPath id="vacht-zoom"><circle cx="78" cy="44" r="30" /></clipPath>
-      </defs>
-      <circle cx="78" cy="44" r="30" fill={PAL.wood} />
-      <g clipPath="url(#vacht-zoom)">
-        {STRANDS.map(([x, y, n, c]) => <path key={`${x}-${y}`} d={strand(x, y, n)} fill="none" stroke={c} strokeWidth="2.4" />)}
+  // "de vacht": the coat, the fur — the brown dog small at the bottom left, a ring on its back; that
+  // spot big in a circle at the top right: the fur close up, soft tufts along the top of the back and
+  // strands of hair, light and dark, all sweeping the same way.
+  'w.vacht': () => {
+    const id = `vacht-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+    return (
+      <g strokeLinecap="round" strokeLinejoin="round">
+        <Ground cx={34} cy={106} rx={24} ry={3} />
+        <Dog x={36} y={106} s={0.44} flip />
+        {/* The spot on the back, and the lines out to the close-up */}
+        <path d="M38 79.4L50 64M45 85.6L66 73.6" stroke={PAL.line} strokeWidth="1.4" />
+        <circle cx="41" cy="84" r="5" fill="none" stroke={PAL.steelDark} strokeWidth="1.8" />
+        {/* The close-up: the light behind, the fur with its tufts and strands, a rim */}
+        <defs>
+          <clipPath id={id}><circle cx="76" cy="44" r="30" /></clipPath>
+        </defs>
+        <circle cx="76" cy="44" r="30" fill={PAL.paper} />
+        <g clipPath={`url(#${id})`}>
+          <path d={FUR} fill={PAL.wood} />
+          <path d={STRANDS_DARK} fill="none" stroke={PAL.woodShade} strokeWidth="1.8" />
+          <path d={STRANDS_LIGHT} fill="none" stroke={PAL.cardLight} strokeWidth="1.6" />
+        </g>
+        <circle cx="76" cy="44" r="30" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
       </g>
-      <circle cx="78" cy="44" r="30" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
-    </g>
-  ),
+    );
+  },
 } as Record<string, () => JSX.Element>;
