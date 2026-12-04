@@ -5370,6 +5370,88 @@ const t: CultureTranslation = {
     'c.photo.o2': "Kırık kutuyu atarsın.", // nieuw, nalezen
     'c.photo.o3': "Amirin bunu sorana kadar beklersin.", // nieuw, nalezen
     'c.photo.w': "Fotoğraf neyin yanlış olduğunu hemen gösterir. Amirin hızlı karar verebilir ve fotoğraf hasarın geldiğinde zaten olduğunu gösterir.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'u.customers': "Müşterilere yardım etmek", // nieuw, nalezen
+    'l.greetvisitor': "Bir ziyaretçi sana bir şey soruyor", // nieuw, nalezen
+    'w.wegwijzen': "yol göstermek", // nieuw, nalezen
+    'w.aanspreken': "seslenmek (konuşmaya başlamak)", // nieuw, nalezen
+    'w.rechtdoor': "dümdüz", // nieuw, nalezen
+    'w.linksaf': "sola (sola dönmek)", // nieuw, nalezen
+    'w.rechtsaf': "sağa (sağa dönmek)", // nieuw, nalezen
+    'w.verdwalen': "kaybolmak (yolu bulamamak)", // nieuw, nalezen
+    's.greetvisitor.1': "Günaydın, size yardımcı olabilir miyim?", // nieuw, nalezen
+    's.greetvisitor.2': "Asansör orada, koridorun sonunda.", // nieuw, nalezen
+    's.greetvisitor.3': "Bunu bilmiyorum. Lütfen resepsiyona bir sorun.", // nieuw, nalezen
+    'c.greetvisitor.q': "Affedersiniz, toplantı odası nerede?", // nieuw, nalezen
+    'c.greetvisitor.a': "İkinci katta. Asansöre binin, sonra sola dönün.", // nieuw, nalezen
+    'c.greetvisitor': "Bir ziyaretçi sana yolu soruyor", // nieuw, nalezen
+    'c.greetvisitor.b': "Müşteriler ve ziyaretçiler çoğu zaman gördükleri ilk kişiye sorar, sen temizlik, inşaat ya da teslimat yaparken de. Bir an dur, onlara bak ve selam ver. Yolu biliyor musun? Kısa adımlarla söyle: “Rechtdoor, dan linksaf.” Bilmiyor musun? Bunu söyle ve onları bilen birine gönder: resepsiyona, danışmaya ya da bir iş arkadaşına. Müşterilere ve ziyaretçilere “u” de, sana “je” demeni istemedikleri sürece.", // nieuw, nalezen
+    'c.greetvisitor.p': "Bunu bilmiyorum, ama resepsiyon size yardımcı olabilir.", // nieuw, nalezen
+    'c.greetvisitor.s': "Bir ofisin girişini temizliyorsun. Bir ziyaretçi sana toplantı odasının nerede olduğunu soruyor. Bilmiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.greetvisitor.o1': "Bunu söyler, onu resepsiyona gönderirsin.", // nieuw, nalezen
+    'c.greetvisitor.o2': "Çalışmaya devam eder, duymamış gibi yaparsın.", // nieuw, nalezen
+    'c.greetvisitor.o3': "Bir kapıyı gösterir, doğru olmasını umarsın.", // nieuw, nalezen
+    'c.greetvisitor.w': "Kısa, dürüst bir cevap ve bilen bir kişi ziyaretçiye en çok yardım eder. Tahmin etmek onu yanlış yere gönderebilir.", // nieuw, nalezen
+    'l.checkfirst': "Emin değil misin? Önce sor", // nieuw, nalezen
+    'w.momentje': "bir saniye (lütfen bekleyin)", // nieuw, nalezen
+    'w.terugkomen': "geri gelmek", // nieuw, nalezen
+    'w.beloven': "söz vermek", // nieuw, nalezen
+    'w.prijs': "fiyat", // nieuw, nalezen
+    'w.levertijd': "teslim süresi", // nieuw, nalezen
+    'w.vandaagnog': "bugün içinde", // nieuw, nalezen
+    's.checkfirst.1': "Bir saniye, sorup öğreneyim.", // nieuw, nalezen
+    's.checkfirst.2': "Emin değilim. Hiçbir söz vermiyorum.", // nieuw, nalezen
+    's.checkfirst.3': "Biraz bekler misiniz? Hemen geri geliyorum.", // nieuw, nalezen
+    'c.checkfirst.q': "Bugün içinde hazır olabilir mi?", // nieuw, nalezen
+    'c.checkfirst.a': "Emin değilim. Amirime bir sorayım.", // nieuw, nalezen
+    'c.checkfirst': "Emin olmadığın şeyin sözünü verme", // nieuw, nalezen
+    'c.checkfirst.b': "Bir müşteri soruyor: “Bugün hazır olur mu?” ya da “İndirim alabilir miyim?” Emin değil misin? O zaman evet deme. Şunu söyle: “Een momentje, ik vraag het na.” Amirine sor ve cevapla geri gel. Daha uzun mu sürüyor? Yine de geri gel ve hâlâ sorduğunu söyle. Yanlış bir söz, kısa bir beklemeden daha çok sorun çıkarır.", // nieuw, nalezen
+    'c.checkfirst.p': "Sorup öğreneyim. Hemen geri geliyorum.", // nieuw, nalezen
+    'c.checkfirst.s': "Bir müşteri, siparişinin yarın teslim edilip edilemeyeceğini soruyor. Olur diye düşünüyorsun, ama emin değilsin. Ne yaparsın?", // nieuw, nalezen
+    'c.checkfirst.o1': "Önce sorup öğreneceğini söylersin.", // nieuw, nalezen
+    'c.checkfirst.o2': "Müşteri memnun olsun diye evet dersin.", // nieuw, nalezen
+    'c.checkfirst.o3': "Garanti olsun diye hayır dersin.", // nieuw, nalezen
+    'c.checkfirst.w': "Tutamayacağın bir söz, müşteriyi sonra kızdırır. Önce sormak bir dakika sürer ve doğru bir cevap verir.", // nieuw, nalezen
+    'l.complaint': "Bir müşteri şikâyet ediyor", // nieuw, nalezen
+    'w.klagen': "şikâyet etmek", // nieuw, nalezen
+    'w.excuses': "özür", // nieuw, nalezen
+    'w.ontevreden': "memnun değil, hoşnutsuz", // nieuw, nalezen
+    'w.vervelend': "can sıkıcı, tatsız", // nieuw, nalezen
+    'w.agressief': "saldırgan", // nieuw, nalezen
+    'w.weglopen': "uzaklaşmak, çekip gitmek", // nieuw, nalezen
+    's.complaint.1': "Bunu duyduğuma üzüldüm.", // nieuw, nalezen
+    's.complaint.2': "Memnun olmadığınızı anlıyorum.", // nieuw, nalezen
+    's.complaint.3': "Şikâyetinizi amirime ileteceğim.", // nieuw, nalezen
+    'c.complaint.q': "Bu zaten ikinci kez ters gidiyor!", // nieuw, nalezen
+    'c.complaint.a': "Çok üzgünüm. Amirimi çağırıyorum.", // nieuw, nalezen
+    'c.complaint': "Şikâyet sana karşı değil", // nieuw, nalezen
+    'c.complaint.b': "Kızgın bir müşteri sana değil, soruna kızgındır. Sakin kal, dinle ve sözünü bitirmesine izin ver. Şunu söyle: “Wat vervelend voor u.” Sorunu kendin çözmek zorunda değilsin: amirine ilet. Bir müşteri sana küfür ediyor ya da seni tehdit ediyor mu? O zaman uzaklaşabilir ve yardım çağırabilirsin. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.complaint.p': "Amirimi çağırıyorum.", // nieuw, nalezen
+    'c.complaint.s': "Bir müşteri, teslimatı geciktiği için kızgın. Seninle yüksek sesle konuşuyor. Ne yaparsın?", // nieuw, nalezen
+    'c.complaint.o1': "Sakin kalır, dinler, amirini çağırırsın.", // nieuw, nalezen
+    'c.complaint.o2': "Sen de onun kadar yüksek sesle konuşursun.", // nieuw, nalezen
+    'c.complaint.o3': "Tek kelime etmeden çekip gidersin.", // nieuw, nalezen
+    'c.complaint.w': "Dinlemek çoğu müşteriyi sakinleştirir. Sorunla ilgili ne yapılacağına amirin karar verebilir.", // nieuw, nalezen
+    'l.athome': "Müşterinin evinde", // nieuw, nalezen
+    'w.binnenkomen': "içeri girmek", // nieuw, nalezen
+    'w.overschoen': "galoş (ayakkabı kılıfı)", // nieuw, nalezen
+    'w.woonkamer': "oturma odası", // nieuw, nalezen
+    'w.stofzuigen': "süpürge çekmek", // nieuw, nalezen
+    'w.stof': "toz", // nieuw, nalezen
+    'w.reparatie': "tamir, onarım", // nieuw, nalezen
+    's.athome.1': "İçeri girebilir miyim?", // nieuw, nalezen
+    's.athome.2': "Hemen galoş giyiyorum.", // nieuw, nalezen
+    's.athome.3': "İşim bitti. İş emrini imzalar mısınız?", // nieuw, nalezen
+    'c.athome.q': "Daha ne kadar sürecek?", // nieuw, nalezen
+    'c.athome.a': "Yaklaşık bir saat. Sonra her yeri düzgünce toplayacağım.", // nieuw, nalezen
+    'c.athome': "Müşterinin evinde misafirsin", // nieuw, nalezen
+    'c.athome.b': "Birinin evinde mi çalışıyorsun, örneğin tamir, temizlik, teslimat ya da bakım için? Zili çal ve kim olduğunu ve hangi şirketten geldiğini söyle. İsterlerse kartını göster. Eşyalarını nereye koyabileceğini sor. Ortalığı temiz tut ve sormadan başka odalara girme. İşin bitince ne yaptığını göster ve hoşça kal de. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.athome.p': "Günaydın, tamir için geldim.", // nieuw, nalezen
+    'c.athome.s': "Bir müşterinin mutfağında bir şey tamir ediyorsun. Tuvalete gitmen gerekiyor. Ne yaparsın?", // nieuw, nalezen
+    'c.athome.o1': "Kullanabilir miyim diye kibarca sorarsın.", // nieuw, nalezen
+    'c.athome.o2': "Tuvaleti kendin ararsın.", // nieuw, nalezen
+    'c.athome.o3': "Minibüse geri dönene kadar beklersin.", // nieuw, nalezen
+    'c.athome.w': "Orası onların evi. Önce sormak kibarlıktır ve çoğu müşteri evet der.", // nieuw, nalezen
   },
 };
 

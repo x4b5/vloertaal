@@ -362,6 +362,11 @@ const t: CultureTranslation = {
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Son günde sıcak bir veda.", // nieuw, nalezen
     'c.photo.a.why': "Sorun ne: söylenmiş ve fotoğrafla gösterilmiş.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'c.greetvisitor.a.why': "Yol soruluyor: kat ve nereye dönüleceği.", // nieuw, nalezen
+    'c.checkfirst.a.why': "Emin değilsin: söz vermek yok, amire sormak var.", // nieuw, nalezen
+    'c.complaint.a.why': "Kızgın bir müşteri: nazik bir söz ve amir.", // nieuw, nalezen
+    'c.athome.a.why': "Ne kadar süreceği soruluyor: yaklaşık bir saat ve düzenli bir bitiş.", // nieuw, nalezen
   },
 };
 

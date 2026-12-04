@@ -363,6 +363,11 @@ const t: CultureTranslation = {
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "وداع دافئ في يومك الأخير.", // nieuw, nalezen
     'c.photo.a.why': "ما المشكلة: تُقال بالكلام، وتُعرض بصورة.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'c.greetvisitor.a.why': "سؤال عن الطريق: الطابق، وأين يكون الانعطاف.", // nieuw, nalezen
+    'c.checkfirst.a.why': "عدم التأكد: لا وعد، بل سؤال المشرف.", // nieuw, nalezen
+    'c.complaint.a.why': "زبون غاضب: كلمة لطيفة، والمشرف.", // nieuw, nalezen
+    'c.athome.a.why': "سؤال عن المدة: ساعة تقريباً، وترتيب في النهاية.", // nieuw, nalezen
   },
 };
 

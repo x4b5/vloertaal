@@ -192,6 +192,9 @@ const t: CultureTranslation = {
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'kjn.u.reason.1': "Waan sheegi karaa sababta aan u daahay.", // nieuw, nalezen
     'kjn.u.reason.2': "Waan weydiin karaa sababta ay tahay in wax la sameeyo.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'kjn.u.customers.1': "Waan tusi karaa booqde jidka.", // nieuw, nalezen
+    'kjn.u.customers.2': "Si deggan ayaan uga jawaabi karaa marka macmiil cabanayo.", // nieuw, nalezen
   },
 };
 export default t;

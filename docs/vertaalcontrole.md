@@ -2793,3 +2793,64 @@ Let vooral op: bij de gezegden staat de betekenis (w.*) los van wat de woorden l
 - Controleer de letterlijke vertalingen (.lit) van de gezegden: bewust woord voor woord, ze mogen vreemd klinken.
 - Mannelijke/vrouwelijke vormen: 'c.lastday.b', 'c.lastday.p', 's.oops.1', 'c.oops.s' (verleden tijd); x is een neutrale omschrijving.
 - 'розписка' voor ontvangstbewijs en 'застава' voor borg: controleer of dit de gangbare woorden zijn.
+
+## Klanten helpen (4 december 2026)
+
+Vier lessen: een bezoeker de weg wijzen, eerst navragen, een klant klaagt, bij de klant thuis.
+Let vooral op de beleefde vorm tegen klanten (het Nederlands gebruikt *u*) en op de vertaling van
+*Wat vervelend voor u.*
+### ar
+- Na «Rechtdoor, dan linksaf.», «Een momentje, ik vraag het na.» en «Wat vervelend voor u.» staat een korte Arabische glosse tussen haakjes (nodig voor de zinsplitsing); nalezen of die natuurlijk is.
+- In c.checkfirst.b staat na de vertaalde klantvragen «…؟». een punt (voor de zinsplitsing); nalezen of dat acceptabel oogt.
+- Zinnen tegen de klant zijn sekseneutraal gehouden (يمكنك + masdar, يؤسفني i.p.v. آسف/آسفة); de x-vormen van de tips (masdar) nalezen op natuurlijkheid.
+### ti
+- Zinnen en antwoorden tegen de klant staan in de beleefde meervoudsvorm (-ኩም); nalezen of dat overal consequent en natuurlijk is.
+- Na de citaten «Rechtdoor, dan linksaf.» en de klantvragen in c.checkfirst.b staat ። (voor de zinsplitsing); nalezen of dat acceptabel oogt.
+- Woordkeus nalezen: ኣብ ጫማይ ሽፋን ክገብር (overschoenen aantrekken), ደወል ሃርም (aanbellen), መስኮት ኣገልግሎት (balie), ዓመጸኛ (agressief).
+### so
+- Soomaali heeft geen beleefdheidsvorm; de beleefdheid tegen klanten zit in “fadlan” en de woordkeus. Nalezen of de zinnen tegen klanten beleefd genoeg klinken.
+- Woordkeus nalezen: “toos u hore” (rechtdoor), “gardarro leh” (agressief), “mashiinka boodhka ku nadiifin” (stofzuigen), “miiska adeegga” (balie).
+### fa
+- Zinnen en antwoorden tegen klanten staan in de beleefde 'شما'-vorm; de tips in 'تو', zoals de rest van het bestand.
+- 'bezoeker' is 'مهمان' (zoals in c.reception.b); 'overschoen' is 'روکفشی'; controleer of dat gangbaar is.
+- Na een Nederlands citaat dat een zin afsluit staat een punt na het aanhalingsteken (».) voor de zinsplitsing; graag zo laten.
+### prs
+- Alles in de beleefde 'شما'-vorm, zoals de rest van het Dari-bestand; Dari-woorden gebruikt zoals in het bestand (لفت، دهلیز، منزل، کمپنی، ترمیم، تشناب، موتر).
+- 'overschoen' is 'پوش بوت' en 'linksaf' is 'به چپ دور خوردن'; controleer of dat gangbaar is.
+- Na een Nederlands citaat dat een zin afsluit staat een punt na het aanhalingsteken (».) voor de zinsplitsing; graag zo laten.
+### tr
+- Zinnen en antwoorden tegen klanten staan in de beleefde 'siz'-vorm; de tips in 'sen', zoals de rest van het bestand.
+- 'overschoen' is 'galoş' (ook 'ayakkabı kılıfı'); 'stofzuigen' is 'süpürge çekmek'; controleer of dat gangbaar is.
+- 'Wat vervelend voor u.' is vertaald als 'Bunu duyduğuma üzüldüm.' en in de chat als 'Çok üzgünüm.'; controleer de toon.
+### de
+- Zinnen en antwoorden tegen klanten staan in de beleefdheidsvorm 'Sie'; de tips in 'du', zoals de rest van het bestand.
+- 'werkbon' is 'Arbeitsauftrag' (zoals w.werkbon in het bestand), 'receptie' is 'Empfang' en 'balie' is 'Theke'; controleer of dat past.
+- 'Wat vervelend voor u.' is vertaald als 'Wie ärgerlich für Sie.' (zin) en 'Das tut mir leid.' (chat); controleer de toon.
+### uk
+- Klinkt 'Мені дуже прикро це чути.' natuurlijk als vertaling van 'Wat vervelend voor u.'?
+- Is 'бахіла' het gangbare woord voor overschoen?
+- Is 'наряд на роботу' in s.athome.3 duidelijk (zelfde term als w.werkbon)?
+### pl
+- Beleefde vorm: waar mogelijk neutraal met 'proszę'/'czy mogę', anders 'pan/pani' (kleine letter, zoals c.service.p). Klopt dat?
+- Is 'zlecenie pracy' in s.athome.3 duidelijk (zelfde term als w.werkbon)?
+- Opties c.athome: o1 'Grzecznie zapytaj o pozwolenie.' kort gehouden voor de lengte-regel.
+### bg
+- Klinkt 'Много съжалявам да го чуя.' natuurlijk als vertaling van 'Wat vervelend voor u.'?
+- Is 'калцуна/калцуни' het gangbare woord voor overschoen?
+- Beleefde vorm met kleine letter 'ви/вас', zoals in c.service.p; klopt dat?
+### ro
+- Is 'botoșei' het gangbare woord voor overschoenen?
+- s.complaint.2 is 'Înțeleg nemulțumirea dumneavoastră.' om geslacht van de klant te vermijden; natuurlijk genoeg?
+- Is 'Să ajuți clienții' een goede unittitel?
+### es
+- Werkbon vertaald als 'el parte de trabajo', overschoen als 'el cubrezapatos': nagaan of dat gangbaar is.
+- Gender opgelost met neutrale formuleringen ('¿Tienes dudas?', 'estás de visita'); alleen s.checkfirst.2 en c.checkfirst.a hebben m/f/x.
+- 'Wat vervelend voor u.' is vertaald als '¡Cuánto lo siento!' (zin) en 'Lo siento mucho.' (chat); controleer de toon.
+### pt
+- Beleefdheid via de 3e persoon (Pergunte, Apanhe, vire, Pode) zonder 'o senhor/a senhora': nagaan of dat natuurlijk klinkt tegen klanten.
+- Werkbon vertaald als 'a folha de serviço', overschoen als 'o cobre-sapatos': nagaan of dat gangbaar is in Portugal.
+- Geen m/f/x nodig gevonden: gender vermeden met 'Não tenho a certeza' en 'estás de visita'.
+### fr
+- Nagaan of 'Je suis désolé(e) pour vous' (m/f) en de x-vorm 'C’est vraiment embêtant pour vous' goed passen bij 'Wat vervelend voor u'.
+- Werkbon vertaald als 'le bon d’intervention', overschoen als 'la surchaussure': nagaan of dat gangbaar is.
+- Tiptitels genderneutraal gemaakt ('En cas de doute, ne promets rien', 'tu es en visite'): controleren of ze natuurlijk klinken.

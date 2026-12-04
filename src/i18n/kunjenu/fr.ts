@@ -193,6 +193,9 @@ const t: CultureTranslation = {
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'kjn.u.reason.1': "Je peux dire pourquoi je suis en retard.", // nieuw, nalezen
     'kjn.u.reason.2': "Je peux demander pourquoi il faut faire quelque chose.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'kjn.u.customers.1': "Je peux indiquer le chemin à un visiteur.", // nieuw, nalezen
+    'kjn.u.customers.2': "Je peux réagir calmement quand un client se plaint.", // nieuw, nalezen
   },
 };
 

@@ -5370,6 +5370,88 @@ const t: CultureTranslation = {
     'c.photo.o2': "Изхвърляш счупения кашон.", // nieuw, nalezen
     'c.photo.o3': "Чакаш началникът да попита за това.", // nieuw, nalezen
     'c.photo.w': "Снимката показва веднага какво не е наред. Началникът може да реши бързо, а снимката показва, че повредата е била там още при доставката.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'u.customers': "Помощ за клиентите", // nieuw, nalezen
+    'l.greetvisitor': "Посетител те пита нещо", // nieuw, nalezen
+    'w.wegwijzen': "показвам пътя", // nieuw, nalezen
+    'w.aanspreken': "заговарям (някого)", // nieuw, nalezen
+    'w.rechtdoor': "направо", // nieuw, nalezen
+    'w.linksaf': "наляво", // nieuw, nalezen
+    'w.rechtsaf': "надясно", // nieuw, nalezen
+    'w.verdwalen': "изгубвам се", // nieuw, nalezen
+    's.greetvisitor.1': "Добро утро, мога ли да ви помогна?", // nieuw, nalezen
+    's.greetvisitor.2': "Асансьорът е там, в края на коридора.", // nieuw, nalezen
+    's.greetvisitor.3': "Не знам. Попитайте на рецепцията.", // nieuw, nalezen
+    'c.greetvisitor.q': "Извинете, къде е заседателната зала?", // nieuw, nalezen
+    'c.greetvisitor.a': "На втория етаж. Качете се с асансьора и после завийте наляво.", // nieuw, nalezen
+    'c.greetvisitor': "Посетител пита за пътя", // nieuw, nalezen
+    'c.greetvisitor.b': "Клиентите и посетителите често питат първия човек, когото видят, и когато чистиш, строиш или доставяш. Спри за момент, погледни човека и го поздрави. Знаеш ли пътя? Кажи го на кратки стъпки: „Rechtdoor, dan linksaf.“ Не знаеш ли? Кажи го и прати човека при някой, който знае: на рецепцията, на гишето или при колега. Говори на клиентите и посетителите на „u“, освен ако не те помолят да им говориш на „je“.", // nieuw, nalezen
+    'c.greetvisitor.p': "Не знам, но на рецепцията могат да ви помогнат.", // nieuw, nalezen
+    'c.greetvisitor.s': "Чистиш фоайето на офис. Посетител те пита къде е заседателната зала. Не знаеш. Какво правиш?", // nieuw, nalezen
+    'c.greetvisitor.o1': "Кажи, че не знаеш, и го прати на рецепцията.", // nieuw, nalezen
+    'c.greetvisitor.o2': "Продължи да работиш и се прави, че не чуваш.", // nieuw, nalezen
+    'c.greetvisitor.o3': "Посочи някоя врата и се надявай да е вярната.", // nieuw, nalezen
+    'c.greetvisitor.w': "Кратък, честен отговор и човек, който знае, помагат най-много на посетителя. Ако гадаеш, можеш да го пратиш в грешна посока.", // nieuw, nalezen
+    'l.checkfirst': "Не знаеш със сигурност? Първо провери", // nieuw, nalezen
+    'w.momentje': "един момент", // nieuw, nalezen
+    'w.terugkomen': "връщам се", // nieuw, nalezen
+    'w.beloven': "обещавам", // nieuw, nalezen
+    'w.prijs': "цената", // nieuw, nalezen
+    'w.levertijd': "срокът на доставка", // nieuw, nalezen
+    'w.vandaagnog': "още днес", // nieuw, nalezen
+    's.checkfirst.1': "Един момент, ще попитам.", // nieuw, nalezen
+    's.checkfirst.2': "Не знам със сигурност. Нищо не обещавам.", // nieuw, nalezen
+    's.checkfirst.3': "Ще почакате ли малко? Веднага се връщам.", // nieuw, nalezen
+    'c.checkfirst.q': "Може ли да е готово още днес?", // nieuw, nalezen
+    'c.checkfirst.a': "Не знам със сигурност. Ще попитам началника си.", // nieuw, nalezen
+    'c.checkfirst': "Не обещавай нещо, което не знаеш със сигурност", // nieuw, nalezen
+    'c.checkfirst.b': "Клиент пита: „Готово ли ще е днес?“ или „Може ли да получа отстъпка?“ Не знаеш със сигурност? Тогава не казвай „да“. Кажи: „Een momentje, ik vraag het na.“ Попитай началника си и се върни с отговора. Отнема ли повече време? Пак се върни и кажи, че още проверяваш. Грешното обещание създава повече проблеми от краткото чакане.", // nieuw, nalezen
+    'c.checkfirst.p': "Ще проверя. Веднага се връщам.", // nieuw, nalezen
+    'c.checkfirst.s': "Клиент пита дали поръчката му може да бъде доставена утре. Мислиш, че да, но не знаеш със сигурност. Какво правиш?", // nieuw, nalezen
+    'c.checkfirst.o1': "Кажи, че първо ще провериш.", // nieuw, nalezen
+    'c.checkfirst.o2': "Кажи „да“, за да е доволен клиентът.", // nieuw, nalezen
+    'c.checkfirst.o3': "Кажи „не“, за всеки случай.", // nieuw, nalezen
+    'c.checkfirst.w': "Обещание, което не можеш да спазиш, ядосва клиента по-късно. Проверката отнема минута и дава верен отговор.", // nieuw, nalezen
+    'l.complaint': "Клиент се оплаква", // nieuw, nalezen
+    'w.klagen': "оплаквам се", // nieuw, nalezen
+    'w.excuses': "извинението", // nieuw, nalezen
+    'w.ontevreden': "недоволен", // nieuw, nalezen
+    'w.vervelend': "неприятен", // nieuw, nalezen
+    'w.agressief': "агресивен", // nieuw, nalezen
+    'w.weglopen': "тръгвам си", // nieuw, nalezen
+    's.complaint.1': "Много съжалявам да го чуя.", // nieuw, nalezen
+    's.complaint.2': "Разбирам, че не сте доволни.", // nieuw, nalezen
+    's.complaint.3': "Ще предам оплакването ви на началника си.", // nieuw, nalezen
+    'c.complaint.q': "Вече за втори път нещо се обърква!", // nieuw, nalezen
+    'c.complaint.a': "Много съжалявам. Ще повикам началника си.", // nieuw, nalezen
+    'c.complaint': "Оплакването не е срещу теб", // nieuw, nalezen
+    'c.complaint.b': "Ядосаният клиент е ядосан на проблема, не на теб. Запази спокойствие, слушай и го остави да довърши. Кажи: „Wat vervelend voor u.“ Не е нужно ти да решаваш проблема: предай го на началника си. Клиент те ругае или те заплашва? Тогава можеш да се отдалечиш и да потърсиш помощ. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen
+    'c.complaint.p': "Ще повикам началника си.", // nieuw, nalezen
+    'c.complaint.s': "Клиентка е ядосана, защото доставката ѝ закъснява. Тя ти говори на висок глас. Какво правиш?", // nieuw, nalezen
+    'c.complaint.o1': "Слушай спокойно и повикай началника.", // nieuw, nalezen
+    'c.complaint.o2': "Отговори ѝ също толкова високо.", // nieuw, nalezen
+    'c.complaint.o3': "Тръгни си, без да кажеш нищо.", // nieuw, nalezen
+    'c.complaint.w': "Изслушването успокоява повечето клиенти. Началникът ти може да реши какво да се направи с проблема.", // nieuw, nalezen
+    'l.athome': "В дома на клиента", // nieuw, nalezen
+    'w.binnenkomen': "влизам", // nieuw, nalezen
+    'w.overschoen': "калцуната", // nieuw, nalezen
+    'w.woonkamer': "всекидневната", // nieuw, nalezen
+    'w.stofzuigen': "чистя с прахосмукачка", // nieuw, nalezen
+    'w.stof': "прахът", // nieuw, nalezen
+    'w.reparatie': "ремонтът", // nieuw, nalezen
+    's.athome.1': "Може ли да вляза?", // nieuw, nalezen
+    's.athome.2': "Само ще си сложа калцуни.", // nieuw, nalezen
+    's.athome.3': "Приключих. Ще подпишете ли работната поръчка?", // nieuw, nalezen
+    'c.athome.q': "Още колко ще продължи?", // nieuw, nalezen
+    'c.athome.a': "Около час. После ще подредя всичко.", // nieuw, nalezen
+    'c.athome': "В дома на клиента си гост", // nieuw, nalezen
+    'c.athome.b': "Работиш в нечий дом, например за ремонт, чистене, доставка или грижи? Позвъни и кажи кой си и от коя фирма си. Покажи картата си, ако те помолят. Попитай къде можеш да оставиш нещата си. Поддържай мястото чисто и не влизай в други стаи, без да питаш. Когато свършиш, покажи свършената работа и се сбогувай. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen
+    'c.athome.p': "Добро утро, идвам за ремонта.", // nieuw, nalezen
+    'c.athome.s': "Ремонтираш нещо в кухнята на клиент. Трябва да отидеш до тоалетната. Какво правиш?", // nieuw, nalezen
+    'c.athome.o1': "Попитай учтиво дали можеш да я ползваш.", // nieuw, nalezen
+    'c.athome.o2': "Потърси тоалетната, без да питаш.", // nieuw, nalezen
+    'c.athome.o3': "Изчакай, докато се върнеш в буса.", // nieuw, nalezen
+    'c.athome.w': "Това е техният дом. Учтиво е първо да попиташ, а повечето клиенти казват „да“.", // nieuw, nalezen
   },
 };
 

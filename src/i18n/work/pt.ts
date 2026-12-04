@@ -5369,6 +5369,88 @@ const t: CultureTranslation = {
     'c.photo.o2': "Deitas fora a caixa partida.", // nieuw, nalezen
     'c.photo.o3': "Esperas até o teu chefe perguntar por isso.", // nieuw, nalezen
     'c.photo.w': "Uma fotografia mostra logo o que está mal. O teu chefe pode decidir depressa, e a fotografia mostra que o dano já lá estava quando chegou.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'u.customers': "Ajudar os clientes", // nieuw, nalezen
+    'l.greetvisitor': "Um visitante pergunta-te uma coisa", // nieuw, nalezen
+    'w.wegwijzen': "indicar o caminho", // nieuw, nalezen
+    'w.aanspreken': "dirigir-se a alguém", // nieuw, nalezen
+    'w.rechtdoor': "sempre em frente", // nieuw, nalezen
+    'w.linksaf': "à esquerda", // nieuw, nalezen
+    'w.rechtsaf': "à direita", // nieuw, nalezen
+    'w.verdwalen': "perder-se", // nieuw, nalezen
+    's.greetvisitor.1': "Bom dia, posso ajudar?", // nieuw, nalezen
+    's.greetvisitor.2': "O elevador é ali, ao fundo do corredor.", // nieuw, nalezen
+    's.greetvisitor.3': "Não sei. Pergunte na receção, por favor.", // nieuw, nalezen
+    'c.greetvisitor.q': "Desculpe, onde é a sala de reuniões?", // nieuw, nalezen
+    'c.greetvisitor.a': "No segundo andar. Apanhe o elevador e depois vire à esquerda.", // nieuw, nalezen
+    'c.greetvisitor': "Um visitante pergunta-te o caminho", // nieuw, nalezen
+    'c.greetvisitor.b': "Os clientes e os visitantes perguntam muitas vezes à primeira pessoa que veem, também quando estás a limpar, a construir ou a entregar. Para um momento, olha para eles e cumprimenta-os. Sabes o caminho? Diz em passos curtos: \"Rechtdoor, dan linksaf.\" Não sabes? Diz isso, e manda-os a alguém que saiba: a receção, o balcão ou um colega. Trata os clientes e os visitantes por \"u\", a não ser que te peçam para dizer \"je\".", // nieuw, nalezen
+    'c.greetvisitor.p': "Não sei, mas a receção pode ajudar.", // nieuw, nalezen
+    'c.greetvisitor.s': "Estás a limpar a entrada de um escritório. Um visitante pergunta-te onde é a sala de reuniões. Não sabes. O que fazes?", // nieuw, nalezen
+    'c.greetvisitor.o1': "Dizes que não sabes, e mandas à receção.", // nieuw, nalezen
+    'c.greetvisitor.o2': "Continuas a trabalhar e finges que não ouviste.", // nieuw, nalezen
+    'c.greetvisitor.o3': "Apontas para uma porta e esperas que seja essa.", // nieuw, nalezen
+    'c.greetvisitor.w': "Uma resposta curta e honesta, e uma pessoa que saiba, ajudam mais um visitante. Um palpite pode mandá-lo pelo caminho errado.", // nieuw, nalezen
+    'l.checkfirst': "Não tens a certeza? Verifica primeiro", // nieuw, nalezen
+    'w.momentje': "um momento", // nieuw, nalezen
+    'w.terugkomen': "voltar", // nieuw, nalezen
+    'w.beloven': "prometer", // nieuw, nalezen
+    'w.prijs': "o preço", // nieuw, nalezen
+    'w.levertijd': "o prazo de entrega", // nieuw, nalezen
+    'w.vandaagnog': "ainda hoje", // nieuw, nalezen
+    's.checkfirst.1': "Um momento, vou confirmar.", // nieuw, nalezen
+    's.checkfirst.2': "Não tenho a certeza. Não prometo nada.", // nieuw, nalezen
+    's.checkfirst.3': "Pode esperar um momento? Volto já.", // nieuw, nalezen
+    'c.checkfirst.q': "Pode ficar pronto ainda hoje?", // nieuw, nalezen
+    'c.checkfirst.a': "Não tenho a certeza. Vou perguntar ao meu chefe.", // nieuw, nalezen
+    'c.checkfirst': "Nunca prometas o que não sabes ao certo", // nieuw, nalezen
+    'c.checkfirst.b': "Um cliente pergunta: \"Está pronto hoje?\" ou \"Pode fazer-me um desconto?\" Não tens a certeza? Então não digas que sim. Diz: \"Een momentje, ik vraag het na.\" Pergunta ao teu chefe, e volta com a resposta. Demora mais? Volta na mesma, e diz que ainda estás a confirmar. Uma promessa errada dá mais problemas do que uma espera curta.", // nieuw, nalezen
+    'c.checkfirst.p': "Vou confirmar. Volto já.", // nieuw, nalezen
+    'c.checkfirst.s': "Um cliente pergunta se a encomenda dele pode ser entregue amanhã. Achas que sim, mas não tens a certeza. O que fazes?", // nieuw, nalezen
+    'c.checkfirst.o1': "Dizes que primeiro vais confirmar.", // nieuw, nalezen
+    'c.checkfirst.o2': "Dizes que sim, para o cliente ficar contente.", // nieuw, nalezen
+    'c.checkfirst.o3': "Dizes que não, pelo sim pelo não.", // nieuw, nalezen
+    'c.checkfirst.w': "Uma promessa que não podes cumprir deixa o cliente zangado mais tarde. Confirmar primeiro leva um minuto e dá uma resposta verdadeira.", // nieuw, nalezen
+    'l.complaint': "Um cliente queixa-se", // nieuw, nalezen
+    'w.klagen': "queixar-se", // nieuw, nalezen
+    'w.excuses': "as desculpas", // nieuw, nalezen
+    'w.ontevreden': "insatisfeito", // nieuw, nalezen
+    'w.vervelend': "chato, desagradável", // nieuw, nalezen
+    'w.agressief': "agressivo", // nieuw, nalezen
+    'w.weglopen': "afastar-se, sair", // nieuw, nalezen
+    's.complaint.1': "Lamento muito ouvir isso.", // nieuw, nalezen
+    's.complaint.2': "Compreendo que não esteja contente.", // nieuw, nalezen
+    's.complaint.3': "Vou passar a sua queixa ao meu chefe.", // nieuw, nalezen
+    'c.complaint.q': "Já é a segunda vez que corre mal!", // nieuw, nalezen
+    'c.complaint.a': "Lamento muito. Vou chamar o meu chefe.", // nieuw, nalezen
+    'c.complaint': "Uma queixa não é contra ti", // nieuw, nalezen
+    'c.complaint.b': "Um cliente zangado está zangado com o problema, não contigo. Mantém a calma, ouve, e deixa-o acabar de falar. Diz: \"Wat vervelend voor u.\" Não és tu que tens de resolver: passa ao teu chefe. Um cliente insulta-te ou ameaça-te? Então podes afastar-te e ir buscar ajuda. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.complaint.p': "Vou chamar o meu chefe.", // nieuw, nalezen
+    'c.complaint.s': "Uma cliente está zangada porque a entrega dela está atrasada. Fala alto contigo. O que fazes?", // nieuw, nalezen
+    'c.complaint.o1': "Manténs a calma, ouves e chamas o teu chefe.", // nieuw, nalezen
+    'c.complaint.o2': "Respondes-lhe também em voz alta, como ela.", // nieuw, nalezen
+    'c.complaint.o3': "Vais-te embora sem dizer nada.", // nieuw, nalezen
+    'c.complaint.w': "Ouvir acalma a maioria dos clientes. O teu chefe pode decidir o que fazer com o problema.", // nieuw, nalezen
+    'l.athome': "Em casa do cliente", // nieuw, nalezen
+    'w.binnenkomen': "entrar", // nieuw, nalezen
+    'w.overschoen': "o cobre-sapatos", // nieuw, nalezen
+    'w.woonkamer': "a sala de estar", // nieuw, nalezen
+    'w.stofzuigen': "aspirar", // nieuw, nalezen
+    'w.stof': "o pó", // nieuw, nalezen
+    'w.reparatie': "a reparação", // nieuw, nalezen
+    's.athome.1': "Posso entrar?", // nieuw, nalezen
+    's.athome.2': "Vou só pôr uns cobre-sapatos.", // nieuw, nalezen
+    's.athome.3': "Já acabei. Pode assinar a folha de serviço?", // nieuw, nalezen
+    'c.athome.q': "Quanto tempo ainda falta?", // nieuw, nalezen
+    'c.athome.a': "Mais ou menos uma hora. Depois arrumo tudo.", // nieuw, nalezen
+    'c.athome': "Em casa de um cliente, estás de visita", // nieuw, nalezen
+    'c.athome.b': "Trabalhas em casa de alguém, por exemplo para reparar, limpar, entregar ou cuidar? Toca à campainha, e diz quem és e de que empresa vens. Mostra o teu cartão se te pedirem. Pergunta onde podes pôr as tuas coisas. Mantém o lugar limpo, e não entres noutras divisões sem perguntar. Quando acabares, mostra o que fizeste, e despede-te. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.athome.p': "Bom dia, venho fazer a reparação.", // nieuw, nalezen
+    'c.athome.s': "Estás a reparar uma coisa na cozinha de um cliente. Precisas de ir à casa de banho. O que fazes?", // nieuw, nalezen
+    'c.athome.o1': "Perguntas com educação se a podes usar.", // nieuw, nalezen
+    'c.athome.o2': "Procuras a casa de banho sem perguntar.", // nieuw, nalezen
+    'c.athome.o3': "Esperas até voltares à carrinha.", // nieuw, nalezen
+    'c.athome.w': "É a casa deles. Perguntar primeiro é educado, e a maioria dos clientes diz que sim.", // nieuw, nalezen
   },
 };
 

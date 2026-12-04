@@ -362,6 +362,11 @@ const t: CultureTranslation = {
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "یک خداحافظی گرم در روز آخر.", // nieuw, nalezen
     'c.photo.a.why': "مشکل چیست: گفته شده، و با عکس نشان داده شده.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'c.greetvisitor.a.why': "راه را پرسیده‌اند: طبقه، و جایی که باید پیچید.", // nieuw, nalezen
+    'c.checkfirst.a.why': "مطمئن نیستی: قول نمی‌دهی، اما از سرپرست می‌پرسی.", // nieuw, nalezen
+    'c.complaint.a.why': "مشتری عصبانی: یک حرف مهربان، و سرپرست.", // nieuw, nalezen
+    'c.athome.a.why': "پرسیده‌اند چقدر طول می‌کشد: حدود یک ساعت، و پایانی مرتب.", // nieuw, nalezen
   },
 };
 

@@ -363,6 +363,11 @@ const t: CultureTranslation = {
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "ኣብ መወዳእታ መዓልቲ ስራሕ ሙቁር ምፍናው።", // nieuw, nalezen
     'c.photo.a.why': "እንታይ ከም ዝተበላሸወ፡ ብቓል ተነጊሩ፡ ብስእሊ ድማ ተራእዩ።", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'c.greetvisitor.a.why': "መገዲ ተሓቲቱ: እቲ ደርብን ኣበይ ከም ዝጥወ ድማ።", // nieuw, nalezen
+    'c.checkfirst.a.why': "ርግጸኛ ኣይኮነን: ቃል የለን፡ ግን ንተቖጻጻሪ ምሕታት።", // nieuw, nalezen
+    'c.complaint.a.why': "ዝሓረቐ ዓሚል: ሕያዋይ ቃልን ተቖጻጻሪን።", // nieuw, nalezen
+    'c.athome.a.why': "ክንደይ ከም ዝወስድ ተሓቲቱ: ኣስታት ሓደ ሰዓት፡ ጽፉፍ መወዳእታ ድማ።", // nieuw, nalezen
   },
 };
 

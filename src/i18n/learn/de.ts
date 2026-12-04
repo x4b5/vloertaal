@@ -362,6 +362,11 @@ const t: CultureTranslation = {
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Ein herzlicher Abschied am letzten Tag.", // nieuw, nalezen
     'c.photo.a.why': "Was nicht stimmt: gesagt und mit einem Foto gezeigt.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'c.greetvisitor.a.why': "Nach dem Weg gefragt: das Stockwerk, und wo man abbiegt.", // nieuw, nalezen
+    'c.checkfirst.a.why': "Nicht sicher: kein Versprechen, sondern den Vorgesetzten fragen.", // nieuw, nalezen
+    'c.complaint.a.why': "Ein wütender Kunde: ein freundliches Wort, und der Vorgesetzte.", // nieuw, nalezen
+    'c.athome.a.why': "Gefragt, wie lange es dauert: etwa eine Stunde, und alles ordentlich zum Schluss.", // nieuw, nalezen
   },
 };
 

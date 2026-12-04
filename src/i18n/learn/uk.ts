@@ -363,6 +363,11 @@ const t: CultureTranslation = {
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Тепле прощання в останній день.", // nieuw, nalezen
     'c.photo.a.why': "Що не так: сказано й показано на фото.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'c.greetvisitor.a.why': "Питають дорогу: поверх і куди повернути.", // nieuw, nalezen
+    'c.checkfirst.a.why': "Не знаєш напевно: без обіцянки, але з питанням до керівника.", // nieuw, nalezen
+    'c.complaint.a.why': "Сердитий клієнт: добре слово і керівник.", // nieuw, nalezen
+    'c.athome.a.why': "Питають, скільки ще: приблизно година, і наприкінці все прибрано.", // nieuw, nalezen
   },
 };
 

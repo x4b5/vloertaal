@@ -5369,6 +5369,88 @@ const t: CultureTranslation = {
     'c.photo.o2': "Tiras la caja rota.", // nieuw, nalezen
     'c.photo.o3': "Esperas hasta que tu encargado te pregunte.", // nieuw, nalezen
     'c.photo.w': "Una foto muestra enseguida qué pasa. Tu encargado puede decidir rápido, y la foto demuestra que el daño ya estaba cuando llegó.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'u.customers': "Ayudar a los clientes", // nieuw, nalezen
+    'l.greetvisitor': "Un visitante te pregunta algo", // nieuw, nalezen
+    'w.wegwijzen': "indicar el camino", // nieuw, nalezen
+    'w.aanspreken': "dirigirse a alguien", // nieuw, nalezen
+    'w.rechtdoor': "todo recto", // nieuw, nalezen
+    'w.linksaf': "a la izquierda", // nieuw, nalezen
+    'w.rechtsaf': "a la derecha", // nieuw, nalezen
+    'w.verdwalen': "perderse", // nieuw, nalezen
+    's.greetvisitor.1': "Buenos días, ¿puedo ayudarle?", // nieuw, nalezen
+    's.greetvisitor.2': "El ascensor está allí, al final del pasillo.", // nieuw, nalezen
+    's.greetvisitor.3': "No lo sé. Pregunte en la recepción, por favor.", // nieuw, nalezen
+    'c.greetvisitor.q': "Perdone, ¿dónde está la sala de reuniones?", // nieuw, nalezen
+    'c.greetvisitor.a': "En la segunda planta. Tome el ascensor y luego gire a la izquierda.", // nieuw, nalezen
+    'c.greetvisitor': "Un visitante te pregunta el camino", // nieuw, nalezen
+    'c.greetvisitor.b': "Los clientes y los visitantes suelen preguntar a la primera persona que ven, también cuando limpias, construyes o repartes. Detente un momento, míralos y salúdalos. ¿Sabes el camino? Dilo en pasos cortos: “Rechtdoor, dan linksaf.” ¿No lo sabes? Dilo, y mándalos a alguien que lo sepa: la recepción, el mostrador o un compañero. Trata de “u” a los clientes y a los visitantes, a no ser que te pidan que les digas “je”.", // nieuw, nalezen
+    'c.greetvisitor.p': "No lo sé, pero en la recepción pueden ayudarle.", // nieuw, nalezen
+    'c.greetvisitor.s': "Estás limpiando el vestíbulo de una oficina. Un visitante te pregunta dónde está la sala de reuniones. No lo sabes. ¿Qué haces?", // nieuw, nalezen
+    'c.greetvisitor.o1': "Lo dices, y lo mandas a la recepción.", // nieuw, nalezen
+    'c.greetvisitor.o2': "Sigues trabajando y haces como si no oyeras.", // nieuw, nalezen
+    'c.greetvisitor.o3': "Señalas una puerta y esperas que sea esa.", // nieuw, nalezen
+    'c.greetvisitor.w': "Una respuesta corta y sincera, y una persona que lo sepa, es lo que más ayuda a un visitante. Si adivinas, puedes mandarlo por el camino equivocado.", // nieuw, nalezen
+    'l.checkfirst': "¿Tienes dudas? Primero compruébalo", // nieuw, nalezen
+    'w.momentje': "un momento", // nieuw, nalezen
+    'w.terugkomen': "volver", // nieuw, nalezen
+    'w.beloven': "prometer", // nieuw, nalezen
+    'w.prijs': "el precio", // nieuw, nalezen
+    'w.levertijd': "el plazo de entrega", // nieuw, nalezen
+    'w.vandaagnog': "hoy mismo", // nieuw, nalezen
+    's.checkfirst.1': "Un momento, lo consulto.", // nieuw, nalezen
+    's.checkfirst.2': { m: "No estoy seguro. No prometo nada.", f: "No estoy segura. No prometo nada.", x: "No lo sé con seguridad. No prometo nada." }, // nieuw, nalezen
+    's.checkfirst.3': "¿Puede esperar un momento? Vuelvo enseguida.", // nieuw, nalezen
+    'c.checkfirst.q': "¿Puede estar listo hoy mismo?", // nieuw, nalezen
+    'c.checkfirst.a': { m: "No estoy seguro. Se lo pregunto a mi encargado.", f: "No estoy segura. Se lo pregunto a mi encargado.", x: "No lo sé con seguridad. Se lo pregunto a mi encargado." }, // nieuw, nalezen
+    'c.checkfirst': "Nunca prometas algo si tienes dudas", // nieuw, nalezen
+    'c.checkfirst.b': "Un cliente pregunta: “¿Está listo hoy?” o “¿Me hace un descuento?” ¿Tienes dudas? Entonces no digas que sí. Di: “Een momentje, ik vraag het na.” Pregunta a tu encargado, y vuelve con la respuesta. ¿Tarda más? Vuelve de todos modos, y di que todavía lo estás consultando. Una promesa equivocada da más problemas que una espera corta.", // nieuw, nalezen
+    'c.checkfirst.p': "Lo consulto. Vuelvo enseguida.", // nieuw, nalezen
+    'c.checkfirst.s': "Un cliente pregunta si su pedido se puede entregar mañana. Crees que sí, pero no lo sabes con seguridad. ¿Qué haces?", // nieuw, nalezen
+    'c.checkfirst.o1': "Dices que primero lo vas a consultar.", // nieuw, nalezen
+    'c.checkfirst.o2': "Dices que sí, para que el cliente esté contento.", // nieuw, nalezen
+    'c.checkfirst.o3': "Dices que no, por si acaso.", // nieuw, nalezen
+    'c.checkfirst.w': "Una promesa que no puedes cumplir hace que el cliente se enfade más tarde. Consultar primero lleva un minuto y da una respuesta verdadera.", // nieuw, nalezen
+    'l.complaint': "Un cliente se queja", // nieuw, nalezen
+    'w.klagen': "quejarse", // nieuw, nalezen
+    'w.excuses': "la disculpa", // nieuw, nalezen
+    'w.ontevreden': "descontento", // nieuw, nalezen
+    'w.vervelend': "molesto, desagradable", // nieuw, nalezen
+    'w.agressief': "agresivo", // nieuw, nalezen
+    'w.weglopen': "irse, alejarse", // nieuw, nalezen
+    's.complaint.1': "¡Cuánto lo siento!", // nieuw, nalezen
+    's.complaint.2': "Entiendo su descontento.", // nieuw, nalezen
+    's.complaint.3': "Le paso su queja a mi encargado.", // nieuw, nalezen
+    'c.complaint.q': "¡Ya es la segunda vez que sale mal!", // nieuw, nalezen
+    'c.complaint.a': "Lo siento mucho. Voy a buscar a mi encargado.", // nieuw, nalezen
+    'c.complaint': "Una queja no es contra ti", // nieuw, nalezen
+    'c.complaint.b': "Un cliente enfadado está enfadado por el problema, no contigo. Mantén la calma, escucha, y deja que termine de hablar. Di: “Wat vervelend voor u.” No tienes que solucionarlo tú: pásaselo a tu encargado. ¿Un cliente te insulta o te amenaza? Entonces puedes irte y buscar ayuda. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.complaint.p': "Voy a buscar a mi encargado.", // nieuw, nalezen
+    'c.complaint.s': "Una clienta está enfadada porque su entrega llega tarde. Te habla en voz alta. ¿Qué haces?", // nieuw, nalezen
+    'c.complaint.o1': "Escuchas con calma y llamas a tu encargado.", // nieuw, nalezen
+    'c.complaint.o2': "Le contestas tú también en voz alta.", // nieuw, nalezen
+    'c.complaint.o3': "Te vas sin decir ni una palabra.", // nieuw, nalezen
+    'c.complaint.w': "Escuchar calma a la mayoría de los clientes. Tu encargado puede decidir qué hacer con el problema.", // nieuw, nalezen
+    'l.athome': "En casa del cliente", // nieuw, nalezen
+    'w.binnenkomen': "entrar", // nieuw, nalezen
+    'w.overschoen': "el cubrezapatos", // nieuw, nalezen
+    'w.woonkamer': "el salón", // nieuw, nalezen
+    'w.stofzuigen': "pasar la aspiradora", // nieuw, nalezen
+    'w.stof': "el polvo", // nieuw, nalezen
+    'w.reparatie': "la reparación", // nieuw, nalezen
+    's.athome.1': "¿Puedo entrar?", // nieuw, nalezen
+    's.athome.2': "Me pongo un momento los cubrezapatos.", // nieuw, nalezen
+    's.athome.3': "He terminado. ¿Puede firmar el parte de trabajo?", // nieuw, nalezen
+    'c.athome.q': "¿Cuánto tiempo falta todavía?", // nieuw, nalezen
+    'c.athome.a': "Más o menos una hora. Después lo recojo todo bien.", // nieuw, nalezen
+    'c.athome': "En casa de un cliente, estás de visita", // nieuw, nalezen
+    'c.athome.b': "¿Trabajas en casa de alguien, por ejemplo para reparar, limpiar, entregar o cuidar? Toca el timbre, y di quién eres y de qué empresa vienes. Enseña tu tarjeta si te la piden. Pregunta dónde puedes dejar tus cosas. Mantén limpio el lugar, y no entres en otras habitaciones sin preguntar. Cuando termines, enseña lo que has hecho, y despídete. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.athome.p': "Buenos días, vengo por la reparación.", // nieuw, nalezen
+    'c.athome.s': "Estás reparando algo en la cocina de un cliente. Necesitas ir al baño. ¿Qué haces?", // nieuw, nalezen
+    'c.athome.o1': "Preguntas con educación si puedes usarlo.", // nieuw, nalezen
+    'c.athome.o2': "Buscas el baño sin preguntar.", // nieuw, nalezen
+    'c.athome.o3': "Esperas hasta volver a la furgoneta.", // nieuw, nalezen
+    'c.athome.w': "Es su casa. Preguntar primero es de buena educación, y la mayoría de los clientes dice que sí.", // nieuw, nalezen
   },
 };
 
