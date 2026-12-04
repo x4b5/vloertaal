@@ -5328,6 +5328,47 @@ const t: CultureTranslation = {
     'c.askwhy.o2': "No dices nada, y te quejas a los compañeros.", // nieuw, nalezen
     'c.askwhy.o3': "Dices: “Es una mala idea.”", // nieuw, nalezen
     'c.askwhy.w': "Una pregunta tranquila recibe una respuesta. Quejarte a los compañeros no cambia nada, y tu encargado no sabe lo que piensas.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.lastday': "Tu último día de trabajo", // nieuw, nalezen
+    'w.inleveren': "entregar (devolver)", // nieuw, nalezen
+    'w.laatstewerkdag': "el último día de trabajo", // nieuw, nalezen
+    'w.ontvangstbewijs': "el comprobante (un papel que dice que lo devolviste)", // nieuw, nalezen
+    'w.spullen': "las cosas, tus cosas", // nieuw, nalezen
+    'w.samenwerking': "la colaboración (trabajar juntos)", // nieuw, nalezen
+    'w.missen': "echar de menos (a alguien)", // nieuw, nalezen
+    's.lastday.1': "¿Dónde tengo que entregar mi tarjeta y mi ropa de trabajo?", // nieuw, nalezen
+    's.lastday.2': "Gracias por la buena colaboración.", // nieuw, nalezen
+    's.lastday.3': "¿Me devuelven la fianza?", // nieuw, nalezen
+    'c.lastday.q': "Hoy es tu último día de trabajo, ¿no?", // nieuw, nalezen
+    'c.lastday.a': "Sí. ¡Os voy a echar de menos!", // nieuw, nalezen
+    'c.lastday': "Tu último día: entregar y despedirte", // nieuw, nalezen
+    'c.lastday.b': "En tu último día, entrega lo que es de la empresa: tu tarjeta, las llaves, la ropa de trabajo y las herramientas. Pide un comprobante (ontvangstbewijs), o un correo corto que diga que todo está devuelto. ¿Pagaste una fianza (borg)? Pregunta cuándo te la devuelven. Despídete de tus compañeros y de tu encargado. Un gracias corto deja un buen recuerdo, y quizá más adelante necesites una referencia. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.lastday.p': "¿Me pueden dar un comprobante de que lo he entregado todo?", // nieuw, nalezen
+    'c.lastday.s': "Es tu último día. Entregas tus llaves y tu ropa de trabajo. Nadie apunta nada. ¿Qué haces?", // nieuw, nalezen
+    'c.lastday.o1': "Pides un comprobante o un correo corto.", // nieuw, nalezen
+    'c.lastday.o2': "No haces nada: ya se acordarán.", // nieuw, nalezen
+    'c.lastday.o3': "Te quedas la ropa hasta que la pidan.", // nieuw, nalezen
+    'c.lastday.w': "A veces una empresa dice después que falta algo, y te quita dinero del finiquito. Un comprobante demuestra que lo entregaste todo.", // nieuw, nalezen
+    'l.photo': "Enséñalo con una foto", // nieuw, nalezen
+    'w.fotomaken': "hacer una foto", // nieuw, nalezen
+    'w.beschadiging': "el daño", // nieuw, nalezen
+    'w.knipperen': "parpadear (una luz)", // nieuw, nalezen
+    'w.wazig': "borroso (no nítido)", // nieuw, nalezen
+    'w.scheur': "la grieta, el rasgón", // nieuw, nalezen
+    'w.vastleggen': "registrar (para que no se olvide)", // nieuw, nalezen
+    's.photo.1': "Hago una foto del daño.", // nieuw, nalezen
+    's.photo.2': "La foto está borrosa. Hago otra.", // nieuw, nalezen
+    's.photo.3': "¿Puedo hacer fotos aquí?", // nieuw, nalezen
+    'c.photo.q': "¿Qué le pasa a la máquina?", // nieuw, nalezen
+    'c.photo.a': "Esta lucecita parpadea. Te mando una foto.", // nieuw, nalezen
+    'c.photo': "Enseña el problema con una foto", // nieuw, nalezen
+    'c.photo.b': "¿Algo está roto o dañado, y es difícil explicarlo en neerlandés? Haz una foto y mándasela a tu encargado, con una frase corta: qué y dónde. Primero pregunta si se pueden hacer fotos. En algunos sitios no se puede, por ejemplo donde hay pacientes, niños o productos secretos. Nunca hagas una foto a una persona sin preguntar. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.photo.p': "Te mando una foto del problema.", // nieuw, nalezen
+    'c.photo.s': "Llega un pedido con una caja rota. Tu encargado no está. ¿Qué haces?", // nieuw, nalezen
+    'c.photo.o1': "Haces una foto y se la mandas a tu encargado.", // nieuw, nalezen
+    'c.photo.o2': "Tiras la caja rota.", // nieuw, nalezen
+    'c.photo.o3': "Esperas hasta que tu encargado te pregunte.", // nieuw, nalezen
+    'c.photo.w': "Una foto muestra enseguida qué pasa. Tu encargado puede decidir rápido, y la foto demuestra que el daño ya estaba cuando llegó.", // nieuw, nalezen
   },
 };
 

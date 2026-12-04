@@ -358,6 +358,9 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "Perguntam-te porque é que pões o cone: o chão está molhado.", // nieuw, nalezen
     'c.thatswhy.a.why': "Perguntam-te porque é que o corredor está vedado: há óleo, por isso dá-se a volta.", // nieuw, nalezen
     'c.askwhy.a.why': "Perguntam-te porque é que usas colete: para o motorista te ver.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "Uma despedida calorosa no teu último dia.", // nieuw, nalezen
+    'c.photo.a.why': "O que está mal: dito, e mostrado com uma fotografia.", // nieuw, nalezen
   },
 };
 

@@ -5328,6 +5328,47 @@ const t: CultureTranslation = {
     'c.askwhy.o2': "Tu ne dis rien, et tu te plains aux collègues.", // nieuw, nalezen
     'c.askwhy.o3': "Tu dis : “C’est une mauvaise idée.”", // nieuw, nalezen
     'c.askwhy.w': "Une question calme reçoit une réponse. Te plaindre aux collègues ne change rien, et ton responsable ne sait pas ce que tu penses.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.lastday': "Ton dernier jour de travail", // nieuw, nalezen
+    'w.inleveren': "rendre (redonner)", // nieuw, nalezen
+    'w.laatstewerkdag': "le dernier jour de travail", // nieuw, nalezen
+    'w.ontvangstbewijs': "le reçu (un papier qui dit que tu l’as rendu)", // nieuw, nalezen
+    'w.spullen': "les affaires, tes affaires", // nieuw, nalezen
+    'w.samenwerking': "la collaboration (travailler ensemble)", // nieuw, nalezen
+    'w.missen': "manquer (quelqu’un te manque)", // nieuw, nalezen
+    's.lastday.1': "Où est-ce que je dois rendre mon badge et mes vêtements de travail ?", // nieuw, nalezen
+    's.lastday.2': "Merci pour la bonne collaboration.", // nieuw, nalezen
+    's.lastday.3': "Est-ce que je récupère ma caution ?", // nieuw, nalezen
+    'c.lastday.q': "Aujourd’hui, c’est ton dernier jour de travail, non ?", // nieuw, nalezen
+    'c.lastday.a': "Oui. Vous allez me manquer !", // nieuw, nalezen
+    'c.lastday': "Ton dernier jour : rendre et dire au revoir", // nieuw, nalezen
+    'c.lastday.b': "Le dernier jour, rends ce qui appartient à l’entreprise : ton badge, les clés, les vêtements de travail et les outils. Demande un reçu (ontvangstbewijs), ou un petit mail qui dit que tout est rendu. Tu as payé une caution (borg) ? Demande quand tu la récupères. Dis au revoir à tes collègues et à ton responsable. Un petit merci laisse un bon souvenir, et tu auras peut-être besoin d’une référence plus tard. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.lastday.p': "Je peux avoir une preuve que j’ai tout rendu ?", // nieuw, nalezen
+    'c.lastday.s': "C’est ton dernier jour. Tu rends tes clés et tes vêtements de travail. Personne ne note rien. Que fais-tu ?", // nieuw, nalezen
+    'c.lastday.o1': "Demande un reçu ou un petit mail.", // nieuw, nalezen
+    'c.lastday.o2': "Rien : ils s’en souviendront.", // nieuw, nalezen
+    'c.lastday.o3': "Garde les vêtements jusqu’à ce qu’ils demandent.", // nieuw, nalezen
+    'c.lastday.w': "Parfois, une entreprise dit plus tard qu’il manque quelque chose, et retire de l’argent de ta dernière paie. Un reçu montre que tu as tout rendu.", // nieuw, nalezen
+    'l.photo': "Le montrer avec une photo", // nieuw, nalezen
+    'w.fotomaken': "prendre une photo", // nieuw, nalezen
+    'w.beschadiging': "le dégât", // nieuw, nalezen
+    'w.knipperen': "clignoter (une lumière)", // nieuw, nalezen
+    'w.wazig': "flou (pas net)", // nieuw, nalezen
+    'w.scheur': "la fissure, la déchirure", // nieuw, nalezen
+    'w.vastleggen': "noter, enregistrer (pour ne pas oublier)", // nieuw, nalezen
+    's.photo.1': "Je prends une photo du dégât.", // nieuw, nalezen
+    's.photo.2': "La photo est floue. J’en prends une autre.", // nieuw, nalezen
+    's.photo.3': "Est-ce que je peux prendre des photos ici ?", // nieuw, nalezen
+    'c.photo.q': "Qu’est-ce qui ne va pas avec la machine ?", // nieuw, nalezen
+    'c.photo.a': "Ce voyant clignote. Je t’envoie une photo.", // nieuw, nalezen
+    'c.photo': "Montre le problème avec une photo", // nieuw, nalezen
+    'c.photo.b': "Quelque chose est cassé ou abîmé, et c’est difficile à expliquer en néerlandais ? Prends une photo et envoie-la à ton responsable, avec une phrase courte : quoi et où. Demande d’abord si les photos sont autorisées. À certains endroits, elles ne le sont pas, par exemple là où il y a des patients, des enfants ou des produits secrets. Ne prends jamais une personne en photo sans demander. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.photo.p': "Je t’envoie une photo du problème.", // nieuw, nalezen
+    'c.photo.s': "Une livraison arrive avec un carton abîmé. Ton responsable n’est pas là. Que fais-tu ?", // nieuw, nalezen
+    'c.photo.o1': "Prends une photo et envoie-la à ton responsable.", // nieuw, nalezen
+    'c.photo.o2': "Jette le carton abîmé.", // nieuw, nalezen
+    'c.photo.o3': "Attends que ton responsable pose la question.", // nieuw, nalezen
+    'c.photo.w': "Une photo montre tout de suite ce qui ne va pas. Ton responsable peut décider vite, et la photo montre que le dégât était déjà là à l’arrivée.", // nieuw, nalezen
   },
 };
 

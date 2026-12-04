@@ -358,6 +358,9 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "Te preguntan por qué pones el cono: el suelo está mojado.", // nieuw, nalezen
     'c.thatswhy.a.why': "Te preguntan por qué el pasillo está cerrado: hay aceite, así que hay que dar la vuelta.", // nieuw, nalezen
     'c.askwhy.a.why': "Te preguntan por qué llevas chaleco: para que el conductor te vea.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "Una despedida cariñosa en tu último día.", // nieuw, nalezen
+    'c.photo.a.why': "Qué pasa: lo dices, y lo enseñas con una foto.", // nieuw, nalezen
   },
 };
 
