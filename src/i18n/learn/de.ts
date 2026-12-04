@@ -359,6 +359,9 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "Gefragt, warum du das Hütchen hinstellst: der nasse Boden.", // nieuw, nalezen
     'c.thatswhy.a.why': "Gefragt, warum der Flur abgesperrt ist: Öl, also außen herumgehen.", // nieuw, nalezen
     'c.askwhy.a.why': "Gefragt, warum du eine Weste trägst: damit der Fahrer dich sieht.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "Ein herzlicher Abschied am letzten Tag.", // nieuw, nalezen
+    'c.photo.a.why': "Was nicht stimmt: gesagt und mit einem Foto gezeigt.", // nieuw, nalezen
   },
 };
 

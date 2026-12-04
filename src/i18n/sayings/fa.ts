@@ -148,6 +148,61 @@ const t: CultureTranslation = {
     'zg.eindjes.o2': 'نمی‌تواند بند کفش‌هایش را ببندد.',
     'zg.eindjes.o3': 'دارد خیاطی یاد می‌گیرد.',
     'zg.eindjes.w': 'خیلی‌ها این را می‌شناسند. مشکل مالی داری؟ زود کمک بخواه، مثلاً از شهرداری (gemeente).', // nagelezen AI 31 okt // nagelezen AI 22 nov
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.busyday': "وقتی سر کار شلوغ می‌شود", // nieuw, nalezen
+    'w.tandje': "کمی تندتر کار کردن", // nieuw, nalezen
+    'w.tandje.lit': "یک دندانهٔ کوچک (چرخ‌دنده) اضافه کردن", // nieuw, nalezen
+    'w.uitdehand': "از کنترل خارج شدن", // nieuw, nalezen
+    'w.uitdehand.lit': "از دست بیرون راه رفتن", // nieuw, nalezen
+    'w.schakelen': "زود خود را با یک چیز جدید جور کردن", // nieuw, nalezen
+    'w.schakelen.lit': "تند دنده عوض کردن", // nieuw, nalezen
+    'w.rolletjes': "روان و بی‌مشکل پیش رفتن", // nieuw, nalezen
+    'w.rolletjes.lit': "روی چرخ‌های کوچک راه رفتن", // nieuw, nalezen
+    'w.kantjes': "تا جای ممکن کم کار کردن", // nieuw, nalezen
+    'w.kantjes.lit': "لبه‌های کوچک را از آن راه رفتن", // nieuw, nalezen
+    'w.klokrond': "تمام روز و تمام شب", // nieuw, nalezen
+    'w.klokrond.lit': "ساعت دور", // nieuw, nalezen
+    's.busyday.1': "باید کمی تندتر کار کنیم.", // nieuw, nalezen
+    's.busyday.2': "دارد از کنترل خارج می‌شود. کمک لازم دارم.", // nieuw, nalezen
+    's.busyday.3': "خوشبختانه همه چیز دوباره روان پیش می‌رود.", // nieuw, nalezen
+    'c.busyday.q': "برنامه عوض شده. می‌توانی زود خودت را با آن جور کنی؟", // nieuw, nalezen
+    'c.busyday.a': "بله، حتماً. حالا اول باید چه کار کنم؟", // nieuw, nalezen
+    'c.busyday': "ضرب‌المثل‌ها وقتی سر کار شلوغ است", // nieuw, nalezen
+    'c.busyday.b': "وقتی شلوغ است، اغلب اصطلاح‌هایی دربارهٔ سرعت می‌شنوی. «Een tandje bijzetten» یعنی: کمی تندتر کار کن. «Het loopt uit de hand» یعنی: دارد از کنترل خارج می‌شود. برایت خیلی زیاد است؟ به‌موقع بگو. تندتر کار کردن هیچ‌وقت نباید کار را ناایمن‌تر کند.", // nieuw, nalezen
+    'c.busyday.p': "دارد خیلی زیاد می‌شود. می‌توانی کمکم کنی؟", // nieuw, nalezen
+    'c.busyday.s': "سرپرستت می‌گوید: «We moeten een tandje bijzetten.». منظورش چیست؟", // nieuw, nalezen
+    'c.busyday.o1': "باید کمی تندتر کار کنیم.", // nieuw, nalezen
+    'c.busyday.o2': "باید یک دستگاه را تعمیر کنیم.", // nieuw, nalezen
+    'c.busyday.o3': "اجازه داریم زودتر به خانه برویم.", // nieuw, nalezen
+    'c.busyday.w': "«Een tandje bijzetten» از چرخ‌دنده‌های دستگاه یا دوچرخه می‌آید. یعنی: کمی تندتر برو.", // nieuw, nalezen
+    'c.busyday.a.why': "آماده است که کارش را عوض کند، و می‌پرسد اول چه کاری.", // nieuw, nalezen
+    'l.oops': "وقتی چیزی اشتباه پیش می‌رود", // nieuw, nalezen
+    'w.steekje': "یک اشتباه کوچک کردن", // nieuw, nalezen
+    'w.steekje.lit': "یک دانهٔ کوچک (بافتنی) را انداختن", // nieuw, nalezen
+    'w.zand': "فراموشش کنیم، بخشیده شد", // nieuw, nalezen
+    'w.zand.lit': "شن رویش", // nieuw, nalezen
+    'w.mand': "لو رفتن (یک دروغ یا یک حقه)", // nieuw, nalezen
+    'w.mand.lit': "از میان سبد افتادن", // nieuw, nalezen
+    'w.koppen': "با هم حرف زدن تا راه‌حلی پیدا شود", // nieuw, nalezen
+    'w.koppen.lit': "سرها را کنار هم گذاشتن", // nieuw, nalezen
+    'w.boekje': "کاری بیشتر از حد اجازه‌ات کردن", // nieuw, nalezen
+    'w.boekje.lit': "بیرون از دفترچهٔ کوچکت رفتن", // nieuw, nalezen
+    'w.puinruimen': "درست کردن یک وضع خراب (اغلب کار کس دیگری)", // nieuw, nalezen
+    'w.puinruimen.lit': "آوار جمع کردن", // nieuw, nalezen
+    's.oops.1': "ببخشید، یک اشتباه کوچک کردم.", // nieuw, nalezen
+    's.oops.2': "بیایید با هم حرف بزنیم تا راه‌حلی پیدا کنیم.", // nieuw, nalezen
+    's.oops.3': "اجازه ندارم آن کار را بکنم. آن وقت کاری بیشتر از حد اجازه‌ام می‌کنم.", // nieuw, nalezen
+    'c.oops.q': "به خیر گذشت. فراموشش کنیم!", // nieuw, nalezen
+    'c.oops.a': "ممنون. دفعهٔ بعد بیشتر دقت می‌کنم.", // nieuw, nalezen
+    'c.oops': "بعد از یک اشتباه: «zand erover»", // nieuw, nalezen
+    'c.oops.b': "همه سر کار اشتباه می‌کنند. فوراً بگو، و عذرخواهی کن. اغلب جواب یک اصطلاح است: «Zand erover.». یعنی: بخشیده شد، فراموشش کنیم. «Een steekje laten vallen» یعنی: یک اشتباه کوچک کردن. اینجا اشتباه کردن مایهٔ شرمندگی نیست. پنهان کردنش بدتر است.", // nieuw, nalezen
+    'c.oops.p': "ببخشید، اشتباه از من بود.", // nieuw, nalezen
+    'c.oops.s': "اشتباهی کردی و عذرخواهی کردی. سرپرستت می‌گوید: «Zand erover.». منظورش چیست؟", // nieuw, nalezen
+    'c.oops.o1': "بخشیده شد، فراموشش کنیم.", // nieuw, nalezen
+    'c.oops.o2': "باید زمین را جارو کنی.", // nieuw, nalezen
+    'c.oops.o3': "هنوز از دستت عصبانی است.", // nieuw, nalezen
+    'c.oops.w': "«Zand erover» یعنی: دیگر درباره‌اش حرف نمی‌زنیم. اشتباهت بخشیده شده است.", // nieuw, nalezen
+    'c.oops.a.why': "تشکر می‌کند، و قول می‌دهد بیشتر دقت کند.", // nieuw, nalezen
   },
 };
 export default t;

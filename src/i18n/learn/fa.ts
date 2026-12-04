@@ -359,6 +359,9 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "پرسیده‌اند چرا مخروط را گذاشتی: زمین خیس است.", // nieuw, nalezen
     'c.thatswhy.a.why': "پرسیده‌اند چرا راهرو بسته است: روغن، پس دور بزن.", // nieuw, nalezen
     'c.askwhy.a.why': "پرسیده‌اند چرا جلیقه می‌پوشی: تا راننده تو را ببیند.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "یک خداحافظی گرم در روز آخر.", // nieuw, nalezen
+    'c.photo.a.why': "مشکل چیست: گفته شده، و با عکس نشان داده شده.", // nieuw, nalezen
   },
 };
 

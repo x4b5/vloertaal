@@ -46,7 +46,6 @@ export default {
       <path d="M88 44L98 49V101L88 106Z" fill={PAL.wood} />
       <path d="M95.6 48V102" stroke={PAL.woodShade} strokeWidth="1.4" />
       <circle cx="96.4" cy="76" r="1.6" fill={PAL.slateDark} />
-      <Arrow from={[72, 112]} to={[72, 112]} color="none" />
       <Arrow from={[80, 92]} to={[108, 92]} color={PAL.ok} width={5} head={8} />
       <Shine d={`M${X + 3} ${Y + 24}V${Y + 60}`} color={PAL.paperShade} width={2} opacity={0.8} />
     </g>

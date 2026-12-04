@@ -359,6 +359,9 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "Koniyi neden koyduğun soruluyor: zemin ıslak.", // nieuw, nalezen
     'c.thatswhy.a.why': "Koridorun neden kapalı olduğu soruluyor: yağ var, etrafından dolaşmak gerek.", // nieuw, nalezen
     'c.askwhy.a.why': "Neden yelek giydiğin soruluyor: şoför seni görsün diye.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "Son günde sıcak bir veda.", // nieuw, nalezen
+    'c.photo.a.why': "Sorun ne: söylenmiş ve fotoğrafla gösterilmiş.", // nieuw, nalezen
   },
 };
 

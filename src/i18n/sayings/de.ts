@@ -148,6 +148,61 @@ const t: CultureTranslation = {
     'zg.eindjes.o2': 'Sie kann ihre Schuhe nicht binden.',
     'zg.eindjes.o3': 'Sie lernt nähen.',
     'zg.eindjes.w': 'Das kennen viele. Geldprobleme? Bitte früh um Hilfe, zum Beispiel bei deiner Gemeinde (gemeente).',
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.busyday': "Wenn viel los ist", // nieuw, nalezen
+    'w.tandje': "etwas schneller arbeiten", // nieuw, nalezen
+    'w.tandje.lit': "ein Zähnchen (eines Zahnrads) dazusetzen", // nieuw, nalezen
+    'w.uitdehand': "außer Kontrolle geraten", // nieuw, nalezen
+    'w.uitdehand.lit': "aus der Hand laufen", // nieuw, nalezen
+    'w.schakelen': "sich schnell auf etwas Neues einstellen", // nieuw, nalezen
+    'w.schakelen.lit': "schnell den Gang wechseln", // nieuw, nalezen
+    'w.rolletjes': "ohne Probleme laufen", // nieuw, nalezen
+    'w.rolletjes.lit': "auf Röllchen laufen", // nieuw, nalezen
+    'w.kantjes': "so wenig wie möglich arbeiten", // nieuw, nalezen
+    'w.kantjes.lit': "die Kantchen davon ablaufen", // nieuw, nalezen
+    'w.klokrond': "den ganzen Tag und die ganze Nacht", // nieuw, nalezen
+    'w.klokrond.lit': "die Uhr rund", // nieuw, nalezen
+    's.busyday.1': "Wir müssen etwas schneller arbeiten.", // nieuw, nalezen
+    's.busyday.2': "Es gerät außer Kontrolle. Ich brauche Hilfe.", // nieuw, nalezen
+    's.busyday.3': "Zum Glück läuft jetzt wieder alles ohne Probleme.", // nieuw, nalezen
+    'c.busyday.q': "Die Planung hat sich geändert. Kannst du dich schnell umstellen?", // nieuw, nalezen
+    'c.busyday.a': "Ja, klar. Was soll ich jetzt zuerst machen?", // nieuw, nalezen
+    'c.busyday': "Redewendungen, wenn viel los ist", // nieuw, nalezen
+    'c.busyday.b': "Wenn viel los ist, hörst du oft Redewendungen über das Tempo. „Een tandje bijzetten“ bedeutet: etwas schneller arbeiten. „Het loopt uit de hand“ bedeutet: Es gerät außer Kontrolle. Ist es zu viel für dich? Sag es rechtzeitig. Schneller arbeiten darf die Arbeit nie unsicherer machen.", // nieuw, nalezen
+    'c.busyday.p': "Es wird mir zu viel. Kannst du mir helfen?", // nieuw, nalezen
+    'c.busyday.s': "Deine Vorgesetzte sagt: „We moeten een tandje bijzetten.“ Was meint sie?", // nieuw, nalezen
+    'c.busyday.o1': "Wir müssen etwas schneller arbeiten.", // nieuw, nalezen
+    'c.busyday.o2': "Wir müssen eine Maschine reparieren.", // nieuw, nalezen
+    'c.busyday.o3': "Wir dürfen früher nach Hause gehen.", // nieuw, nalezen
+    'c.busyday.w': "„Een tandje bijzetten“ kommt von den Zahnrädern einer Maschine oder eines Fahrrads. Es bedeutet: etwas schneller machen.", // nieuw, nalezen
+    'c.busyday.a.why': "Bereit umzustellen, und fragt, was zuerst kommt.", // nieuw, nalezen
+    'l.oops': "Wenn etwas schiefgeht", // nieuw, nalezen
+    'w.steekje': "einen kleinen Fehler machen", // nieuw, nalezen
+    'w.steekje.lit': "eine kleine Masche fallen lassen", // nieuw, nalezen
+    'w.zand': "vergessen wir es, es ist verziehen", // nieuw, nalezen
+    'w.zand.lit': "Sand darüber", // nieuw, nalezen
+    'w.mand': "entdeckt werden (eine Lüge oder ein Trick)", // nieuw, nalezen
+    'w.mand.lit': "durch den Korb fallen", // nieuw, nalezen
+    'w.koppen': "zusammen reden, um eine Lösung zu finden", // nieuw, nalezen
+    'w.koppen.lit': "die Köpfe zueinander stecken", // nieuw, nalezen
+    'w.boekje': "mehr tun, als man darf", // nieuw, nalezen
+    'w.boekje.lit': "außerhalb deines Büchleins gehen", // nieuw, nalezen
+    'w.puinruimen': "ein Chaos in Ordnung bringen (oft das Chaos von jemand anderem)", // nieuw, nalezen
+    'w.puinruimen.lit': "Schutt wegräumen", // nieuw, nalezen
+    's.oops.1': "Entschuldigung, ich habe einen kleinen Fehler gemacht.", // nieuw, nalezen
+    's.oops.2': "Lasst uns zusammen reden und eine Lösung finden.", // nieuw, nalezen
+    's.oops.3': "Das darf ich nicht. Dann tue ich mehr, als ich darf.", // nieuw, nalezen
+    'c.oops.q': "Es ist gut ausgegangen. Vergessen wir es!", // nieuw, nalezen
+    'c.oops.a': "Danke. Nächstes Mal passe ich besser auf.", // nieuw, nalezen
+    'c.oops': "Nach einem Fehler: „zand erover“", // nieuw, nalezen
+    'c.oops.b': "Jeder macht bei der Arbeit Fehler. Sag es sofort und entschuldige dich. Oft ist die Antwort eine Redewendung: „Zand erover.“ Das bedeutet: Es ist verziehen, vergessen wir es. „Een steekje laten vallen“ bedeutet: einen kleinen Fehler machen. Ein Fehler ist hier keine Schande. Ihn zu verstecken ist schlimmer.", // nieuw, nalezen
+    'c.oops.p': "Entschuldigung, das war mein Fehler.", // nieuw, nalezen
+    'c.oops.s': "Du hast einen Fehler gemacht und dich entschuldigt. Deine Vorgesetzte sagt: „Zand erover.“ Was meint sie?", // nieuw, nalezen
+    'c.oops.o1': "Es ist verziehen, vergessen wir es.", // nieuw, nalezen
+    'c.oops.o2': "Du musst den Boden fegen.", // nieuw, nalezen
+    'c.oops.o3': "Sie ist noch böse auf dich.", // nieuw, nalezen
+    'c.oops.w': "„Zand erover“ bedeutet: Wir reden nicht mehr darüber. Dein Fehler ist verziehen.", // nieuw, nalezen
+    'c.oops.a.why': "Bedankt sich und verspricht, besser aufzupassen.", // nieuw, nalezen
   },
 };
 
