@@ -360,6 +360,9 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "Pytanie, dlaczego stawiasz pachołek: mokra podłoga.", // nieuw, nalezen
     'c.thatswhy.a.why': "Pytanie, dlaczego korytarz jest odgrodzony: olej, więc trzeba obejść.", // nieuw, nalezen
     'c.askwhy.a.why': "Pytanie, po co kamizelka: żeby kierowca cię widział.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "Serdeczne pożegnanie w ostatni dzień.", // nieuw, nalezen
+    'c.photo.a.why': "Co jest nie tak: powiedziane i pokazane na zdjęciu.", // nieuw, nalezen
   },
 };
 

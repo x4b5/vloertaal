@@ -29,8 +29,8 @@ export default {
       <ellipse cx="20" cy="80" rx="8" ry="2.2" fill={PAL.brown} />
       <path d="M14.6 84V96" stroke={PAL.mist} strokeWidth="1.6" />
       {/* The work gloves, one leaning on the other */}
-      <Glove x={96} y={103} s={0.4} rotate={12} side="palm" mirror />
-      <Glove x={92} y={104} s={0.4} rotate={-6} />
+      <Glove x={99} y={103} s={0.46} rotate={12} side="palm" mirror />
+      <Glove x={93} y={104} s={0.46} rotate={-6} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

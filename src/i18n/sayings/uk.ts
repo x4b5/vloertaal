@@ -148,6 +148,61 @@ const t: CultureTranslation = {
     'zg.eindjes.o2': 'Вона не може завʼязати шнурки.',
     'zg.eindjes.o3': 'Вона вчиться шити.',
     'zg.eindjes.w': 'Багато людей це знають. Проблеми з грошима? Проси допомоги вчасно, наприклад, у муніципалітеті (gemeente).',
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.busyday': "Коли багато роботи", // nieuw, nalezen
+    'w.tandje': "працювати трохи швидше", // nieuw, nalezen
+    'w.tandje.lit': "додати зубчик (шестерні)", // nieuw, nalezen
+    'w.uitdehand': "вийти з-під контролю", // nieuw, nalezen
+    'w.uitdehand.lit': "вийти з руки", // nieuw, nalezen
+    'w.schakelen': "швидко пристосуватися до нового", // nieuw, nalezen
+    'w.schakelen.lit': "швидко перемкнути передачу", // nieuw, nalezen
+    'w.rolletjes': "іти гладко", // nieuw, nalezen
+    'w.rolletjes.lit': "їхати на маленьких коліщатках", // nieuw, nalezen
+    'w.kantjes': "працювати якомога менше", // nieuw, nalezen
+    'w.kantjes.lit': "збігати краєчки з цього", // nieuw, nalezen
+    'w.klokrond': "цілий день і цілу ніч", // nieuw, nalezen
+    'w.klokrond.lit': "годинник по колу", // nieuw, nalezen
+    's.busyday.1': "Нам треба працювати трохи швидше.", // nieuw, nalezen
+    's.busyday.2': "Це виходить з-під контролю. Мені потрібна допомога.", // nieuw, nalezen
+    's.busyday.3': "На щастя, усе знову йде гладко.", // nieuw, nalezen
+    'c.busyday.q': "Графік змінився. Можеш швидко перелаштуватися?", // nieuw, nalezen
+    'c.busyday.a': "Так, звісно. Що мені тепер робити спершу?", // nieuw, nalezen
+    'c.busyday': "Приказки, коли багато роботи", // nieuw, nalezen
+    'c.busyday.b': "Коли багато роботи, часто чути приказки про швидкість. «Een tandje bijzetten» означає: працювати трохи швидше. «Het loopt uit de hand» означає: це виходить з-під контролю. Тобі забагато? Скажи про це вчасно. Швидша робота ніколи не має ставати менш безпечною.", // nieuw, nalezen
+    'c.busyday.p': "Це вже забагато. Можеш мені допомогти?", // nieuw, nalezen
+    'c.busyday.s': "Твоя керівниця каже: «We moeten een tandje bijzetten.» Що вона має на увазі?", // nieuw, nalezen
+    'c.busyday.o1': "Нам треба працювати трохи швидше.", // nieuw, nalezen
+    'c.busyday.o2': "Нам треба полагодити машину.", // nieuw, nalezen
+    'c.busyday.o3': "Нам можна раніше піти додому.", // nieuw, nalezen
+    'c.busyday.w': "«Een tandje bijzetten» походить від шестерень машини чи велосипеда. Це означає: трохи пришвидшитися.", // nieuw, nalezen
+    'c.busyday.a.why': "Ти погоджуєшся перелаштуватися й питаєш, що робити спершу.", // nieuw, nalezen
+    'l.oops': "Коли щось пішло не так", // nieuw, nalezen
+    'w.steekje': "зробити маленьку помилку", // nieuw, nalezen
+    'w.steekje.lit': "упустити петельку", // nieuw, nalezen
+    'w.zand': "забудьмо, це прощено", // nieuw, nalezen
+    'w.zand.lit': "пісок на це", // nieuw, nalezen
+    'w.mand': "бути викритим (про брехню чи хитрість)", // nieuw, nalezen
+    'w.mand.lit': "провалитися крізь кошик", // nieuw, nalezen
+    'w.koppen': "разом шукати рішення", // nieuw, nalezen
+    'w.koppen.lit': "скласти голови разом", // nieuw, nalezen
+    'w.boekje': "робити більше, ніж тобі дозволено", // nieuw, nalezen
+    'w.boekje.lit': "вийти за межі своєї книжечки", // nieuw, nalezen
+    'w.puinruimen': "виправляти безлад (часто чужий)", // nieuw, nalezen
+    'w.puinruimen.lit': "прибирати уламки", // nieuw, nalezen
+    's.oops.1': { m: "Вибач, я зробив маленьку помилку.", f: "Вибач, я зробила маленьку помилку.", x: "Вибач, у мене вийшла маленька помилка." }, // nieuw, nalezen
+    's.oops.2': "Давайте разом пошукаємо рішення.", // nieuw, nalezen
+    's.oops.3': "Мені не можна це робити. Тоді я зроблю більше, ніж мені дозволено.", // nieuw, nalezen
+    'c.oops.q': "Усе закінчилося добре. Забудьмо про це!", // nieuw, nalezen
+    'c.oops.a': "Дякую. Наступного разу я працюватиму уважніше.", // nieuw, nalezen
+    'c.oops': "Після помилки: «zand erover»", // nieuw, nalezen
+    'c.oops.b': "На роботі всі помиляються. Скажи про це одразу й попроси вибачення. Часто у відповідь кажуть приказку: «Zand erover.» Це означає: це прощено, забудьмо. «Een steekje laten vallen» означає: зробити маленьку помилку. Тут помилка — це не сором. Приховувати її гірше.", // nieuw, nalezen
+    'c.oops.p': "Вибач, це була моя помилка.", // nieuw, nalezen
+    'c.oops.s': { m: "Ти зробив помилку й попросив вибачення. Твоя керівниця каже: «Zand erover.» Що вона має на увазі?", f: "Ти зробила помилку й попросила вибачення. Твоя керівниця каже: «Zand erover.» Що вона має на увазі?", x: "У тебе вийшла помилка, і ти просиш вибачення. Твоя керівниця каже: «Zand erover.» Що вона має на увазі?" }, // nieuw, nalezen
+    'c.oops.o1': "Це прощено, забудьмо.", // nieuw, nalezen
+    'c.oops.o2': "Тобі треба підмести підлогу.", // nieuw, nalezen
+    'c.oops.o3': "Вона ще сердиться на тебе.", // nieuw, nalezen
+    'c.oops.w': "«Zand erover» означає: ми більше про це не говоримо. Твою помилку прощено.", // nieuw, nalezen
+    'c.oops.a.why': "Ти дякуєш і обіцяєш працювати уважніше.", // nieuw, nalezen
   },
 };
 export default t;

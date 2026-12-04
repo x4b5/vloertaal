@@ -360,6 +360,9 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "Питають, чому ти ставиш конус: мокра підлога.", // nieuw, nalezen
     'c.thatswhy.a.why': "Питають, чому коридор загороджено: мастило, тож треба обійти.", // nieuw, nalezen
     'c.askwhy.a.why': "Питають, навіщо жилет: щоб водій тебе бачив.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "Тепле прощання в останній день.", // nieuw, nalezen
+    'c.photo.a.why': "Що не так: сказано й показано на фото.", // nieuw, nalezen
   },
 };
 
