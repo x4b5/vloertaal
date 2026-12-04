@@ -4986,7 +4986,7 @@ const animalsTips: CultureTip[] = [
     ['De drinkbak is kapot. Wie kan hem maken?', 'The drinking trough is broken. Who can fix it?'],
     'On your round you see that a drinking trough in the calf shed gives no water. Your shift ends in ten minutes. What do you do?',
     [
-      'Tell your supervisor before you go home.',
+      'Give them water another way, and tell your supervisor.',
       'Leave it for the next shift to see.',
       'Give the calves water tomorrow morning.',
     ],
@@ -4997,8 +4997,8 @@ const animalsTips: CultureTip[] = [
     'mucking',
     '🕳️',
     'Manure gas: stay out',
-    'Manure gives off gases. Some of them you cannot smell, and they can make you faint in seconds. Never go into a manure pit, a manure tank or a closed silo, not even to help someone. When the manure is mixed, stay out of the stable, and open the doors. Does someone fall down near the manure? Do not go in after them: call for help.',
-    ['Er ligt iemand bij de mestput. Bel 112!', 'Someone is lying by the manure pit. Call 112!'],
+    'Manure gives off gases. Some of them you cannot smell, and they can make you faint in seconds. Never go into a manure pit, a manure tank or a closed silo, not even to help someone. Before the manure is mixed, open the doors and go out of the stable. Stay out until it is finished. Does someone fall down near the manure? Do not go in after them: call for help.',
+    ['Er ligt iemand bij de mestkelder. Bel 112!', 'Someone is lying by the manure pit. Call 112!'],
     'A colleague drops his phone into the manure pit. He asks you to hold the ladder while he climbs in. What do you do?',
     [
       'Say no, and tell your supervisor.',
@@ -5041,7 +5041,7 @@ const animalsTips: CultureTip[] = [
   tipFor(
     'kennel',
     '🚪',
-    'Close every door twice',
+    'Close every door, check it twice',
     'An animal that gets out can get lost, get hurt on the road, or fight with another animal. Close every cage, kennel and gate behind you, also when you are only gone for a moment. Check it twice: is the latch really shut? Did an animal escape? Tell a colleague at once, and do not run after it: that often makes it run away.',
     ['Er is een hond ontsnapt!', 'A dog has escaped!'],
     'You walk a dog back to its kennel. The phone rings in the office. What do you do?',
@@ -5057,8 +5057,8 @@ const animalsTips: CultureTip[] = [
     'animalsafe',
     '🩹',
     'A bite or a scratch: always tell',
-    'Even a friendly animal can bite, scratch or kick when it is scared or in pain. Move calmly, speak softly, and come from the side, never from behind. Were you bitten or scratched? Wash the wound with water and soap, and tell your supervisor. A small wound can get infected, so go to a doctor if it swells, hurts or gets red.',
-    ['Ik ben gebeten. Ik heb het schoongemaakt.', 'I have been bitten. I have cleaned it.'],
+    'Even a friendly animal can bite, scratch or kick when it is scared or in pain. Move calmly, speak softly, and come from the side, never from behind. Were you bitten or scratched? Wash the wound with water and soap, and tell your supervisor. Did a bite go through the skin? Call the doctor the same day. A scratch: go to a doctor if it swells, hurts or gets red.',
+    ['Ik ben gebeten. Ik heb de wond gewassen.', 'I have been bitten. I have washed the wound.'],
     'A cat scratches your hand. It bleeds a little. You have a lot of work. What do you do?',
     [
       'Wash it well, and tell your supervisor.',
@@ -5073,7 +5073,7 @@ const animalsTips: CultureTip[] = [
     '📝',
     'Say what you see',
     'You see the animals every day, so you often notice first that something is wrong. Does an animal eat less, limp, lie still, or behave differently? Write down what you see, which animal, and since when. Tell your supervisor or the vet. Never give medicine on your own, not even medicine that helped another animal.',
-    ['Nummer 12 eet niet sinds vanochtend.', 'Number 12 has not eaten since this morning.'],
+    ['Nummer 12 eet sinds vanochtend niet meer.', 'Number 12 has not eaten since this morning.'],
     'A rabbit has not eaten its food since yesterday. There is medicine on the shelf that helped another rabbit. What do you do?',
     [
       'Tell your supervisor what you saw.',
@@ -5087,7 +5087,7 @@ const animalsTips: CultureTip[] = [
     'petowner',
     '🐾',
     'Tell the owner how it went',
-    'For many people, a pet is part of the family. When an owner brings or picks up a pet, say hello to the animal and to the owner. Say "u" to the owner. Tell them shortly how it went: did it eat, play, sleep? Did you notice something, such as a wound or less appetite? Say it calmly, and say who they can ask.',
+    'For many people, a pet is part of the family. When an owner brings or picks up a pet, say hello to the animal and to the owner. Say "u" to the owner. Tell them briefly how it went: did it eat, play, sleep? Did you notice something, such as a wound or less appetite? Say it calmly, and say who they can ask.',
     ['Ze heeft goed gegeten en veel gespeeld.', 'She ate well and played a lot.'],
     'An owner picks up her dog. You noticed that the dog scratched its ear a lot. What do you do?',
     [
@@ -5111,7 +5111,7 @@ const recreationTips: CultureTip[] = [
     '🥐',
     'Guests first, also in the hallway',
     'In a hotel the guests come first: in the hallway, in the lift and at the buffet. Stop, step aside and greet them: "Goedemorgen". Do not talk loudly with colleagues or on the phone where guests can hear you. Keep the buffet full and tidy, and take away empty dishes at once. Do not eat from the buffet yourself, unless your supervisor says you may.',
-    ['Goedemorgen. Ik vul het meteen bij.', 'Good morning. I will fill it up right away.'],
+    ['Goedemorgen. Gaat u maar voor.', 'Good morning. After you.'],
     'You carry a full tray through a narrow hallway. A guest comes towards you. What do you do?',
     [
       'Stop, step aside and greet the guest.',
@@ -5126,14 +5126,14 @@ const recreationTips: CultureTip[] = [
     '🧺',
     'Wet laundry is heavy',
     'A load of wet sheets and towels can weigh more than you think. Use the cart, and do not fill it too high: you must be able to see over it. Bend your knees when you take laundry out of a machine. Never put your hand in a machine that is still turning. A sheet with a stain or a hole goes in its own bag, not back to a room.',
-    ['Kun je even helpen? Deze kar is te zwaar.', 'Can you help me for a moment? This cart is too heavy.'],
+    ['De kar is te vol. Ik ga twee keer.', 'The cart is too full. I will go twice.'],
     'The laundry cart is very full and you cannot see over it. The lift is at the end of the hallway. What do you do?',
     [
       'Take part of it off, and go twice.',
       'Push it anyway, slowly and carefully.',
       'Pull it behind you so you can see.',
     ],
-    'A cart you cannot see over can hit a guest or a colleague. Two trips take a few minutes; an accident takes much longer.',
+    'A cart you cannot see over can hit a guest or a colleague. Pulling it is no better: it is bad for your back, and you do not see what is behind you. Two trips take a few minutes; an accident takes much longer.',
     HOUSE_LINE,
   ),
   tipFor(
@@ -5174,11 +5174,11 @@ const recreationTips: CultureTip[] = [
     ['Wilt u de muziek wat zachter zetten? Het is nachtrust.', 'Would you turn the music down a little? It is quiet time.'],
     'At half past eleven at night a group of guests plays loud music. Other guests complain to you. What do you do?',
     [
-      'Ask kindly, and call security if it goes on.',
+      'Go there with a colleague, and ask kindly.',
       'Turn off their music yourself.',
       'Wait, they will stop by themselves.',
     ],
-    'A friendly question often works. If it does not, security takes over: that is their job, not a fight for you.',
+    'A friendly question often works, and with a colleague you are not alone. If it goes on, security takes over: that is their job, not a fight for you.',
     HOUSE_LINE,
   ),
   tipFor(
@@ -5201,7 +5201,7 @@ const recreationTips: CultureTip[] = [
     '🎪',
     'Water, earplugs, and an eye on the crowd',
     'Festival days are long, hot and loud. Drink water often, and wear the earplugs you get. Know where the emergency exits and the first aid post are. Keep the exits and the paths free. Do you see someone who looks unwell, or a crush at the barrier? Call it in on the radio at once, and stay with the person until help comes.',
-    ['Er gaat iemand niet goed bij het podium. Stuur de EHBO.', 'Someone is not well by the stage. Send first aid.'],
+    ['Iemand voelt zich niet goed bij het podium. Stuur de EHBO.', 'Someone is not well by the stage. Send first aid.'],
     'In front of the stage a girl looks very pale. She sits down on the ground. What do you do?',
     [
       'Stay with her, and call first aid on the radio.',
@@ -5215,7 +5215,7 @@ const recreationTips: CultureTip[] = [
     'lostchild',
     '📍',
     'A lost child: stay, describe, call',
-    'A lost child is scared. Stay with the child, get down to their height and talk calmly. Do not walk off with the child alone, and never leave the park or the terrain. Call the meeting point or your supervisor on the radio. Say what the child looks like: age, clothes, colour of the hair. A parent who looks for a child: ask the same, and report it at once.',
+    'A lost child is scared. Stay with the child, get down to their height and talk calmly. Call it in first: radio the meeting point or your supervisor. Then do what they say: often you take the child to the meeting point, on busy paths. Never leave the park or the terrain with a child. Say what the child looks like: age, clothes, colour of the hair. A parent who looks for a child: ask the same, and report it at once.',
     ['Ik heb een kind gevonden, een jongen van ongeveer vijf, met een rode jas.', 'I found a child, a boy of about five, in a red coat.'],
     'Near the merry-go-round a little girl is crying. She cannot find her mother. What do you do?',
     [
@@ -5223,7 +5223,7 @@ const recreationTips: CultureTip[] = [
       'Take her by the hand and look around the park.',
       'Tell her to wait here, and go and look.',
     ],
-    'The parents are looking too. If you stay where you are and call it in, the park brings them together fastest.',
+    'The parents are looking too. Call it in first: then the park knows, and sends the parents to the same place.',
     HOUSE_LINE,
   ),
 ];

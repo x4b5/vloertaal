@@ -25,7 +25,7 @@ export const be: BeUnit = {
         remember: 'Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.',
         // Wie kan je helpen: je leidinggevende of de verantwoordelijke van de attractie · een ervaren
         //   collega · de preventieadviseur.
-        help: ['leidinggevende', 'collega'],
+        help: ['leidinggevende', 'collega', 'tsw'],
         steps: [
           {
             kind: 'scene',
@@ -48,7 +48,7 @@ export const be: BeUnit = {
             body: [
               'Elke attractie moet gekeurd zijn.',
               'Je bedient een attractie alleen als je instructie hebt gehad.',
-              'Kijk voor elke rit of alle beugels dicht zijn.',
+              'Kijk vóór elke rit of alle beugels dicht zijn.',
               'Zie of hoor je iets vreemds? Druk op de noodstop, en meld het.',
             ],
             rule: 'geschreven',
@@ -60,7 +60,7 @@ export const be: BeUnit = {
             options: [
               { id: 'a', text: 'Hij doet het. Hij heeft zijn collega vaak zien werken.', best: false, feedback: 'Dat snap ik. Maar kijken is geen instructie.' },
               { id: 'b', text: 'Hij zegt nee, en laat de wachtrij even wachten.', best: true, feedback: 'Goed. Even wachten is beter dan een ongeluk.' },
-              { id: 'c', text: 'Hij laat de gasten zelf hun beugel dichtdoen.', best: false, feedback: 'Een beugel moet altijd iemand van het park controleren.' },
+              { id: 'c', text: 'Hij laat de gasten zelf hun beugel dichtdoen.', best: false, feedback: 'Iemand van het park moet elke beugel controleren.' },
             ],
             why: 'Een attractie bedien je alleen na instructie. Eén fout kan iemand zwaar verwonden. Je werkgever moet je leren hoe de attractie werkt, en wat je doet bij gevaar.',
           },

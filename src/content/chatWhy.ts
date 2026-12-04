@@ -332,7 +332,7 @@ const reasons: Record<string, string> = {
   'c.athome.a': 'Asked how long: about an hour, and a tidy finish.',
   // Dieren (u.livestock and u.animalcare, 4 December 2026).
   'c.feeding.a': 'Asked if they are fed: yes, and the troughs checked.',
-  'c.mucking.a': 'Asked why the doors are open: mixing gives gas.',
+  'c.mucking.a': 'Asked why the doors are open: mixing gives gas, so stay outside.',
   'c.milking.a': 'Asked which cow: the number, and her milk stays out.',
   'c.farmhygiene.a': 'Asked if a friend may look: no, and why.',
   'c.kennel.a': 'Asked which dog: the name, and which lead to take.',

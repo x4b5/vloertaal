@@ -42,7 +42,7 @@ export const be: BeUnit = {
           },
           // ⚖️ check: mest geeft gassen af (onder meer zwavelwaterstof); sommige ruik je niet, en ze kunnen je in seconden laten flauwvallen (Codex welzijn op het werk, boek VI, titel 1: chemische agentia; de risicoanalyse van de werkgever; Preventagri en de landbouwsector over mestgassen; niet geopend 4 dec 2026)
           // ⚖️ check: een mestput of silo is een besloten ruimte: er alleen in met een meting, een werkvergunning en een wacht buiten (Codex boek III: arbeidsplaatsen, en de risicoanalyse; nakijken welk artikel besloten ruimten regelt) — TWIJFEL: de precieze bron in de Codex
-          // ⚖️ check: je werkgever geeft persoonlijke beschermingsmiddelen gratis (Codex boek IX, titel 2)
+          // Redactie: ook met beschermende spullen nooit erin (een filtermasker helpt niet tegen te weinig zuurstof). Gratis PBM staat in r.be.veilig.
           {
             kind: 'rule',
             id: 'r.be.l.dieren.1.ru1',
@@ -53,7 +53,7 @@ export const be: BeUnit = {
               'Het gas kan je in een paar seconden laten flauwvallen.',
               'Ga nooit in een mestput, een mestsilo of een voedersilo.',
               'Mixen jullie de mest? Blijf dan uit de stal.',
-              'Beschermende spullen krijg je gratis van je werkgever.',
+              'Ook met beschermende spullen ga je er nooit in.',
             ],
             rule: 'geschreven',
           },
@@ -107,7 +107,7 @@ export const be: BeUnit = {
         // Les D.2 · Een ziek dier, een beet en jij
         id: 'r.be.l.dieren.2',
         title: 'Een ziek dier, een beet en jij',
-        goal: 'Je meldt meteen als een dier ziek of gewond is. Na een beet was je de wond, en je zegt het.',
+        goal: 'Je meldt meteen als een dier ziek of gewond is. Na een beet was je de wond, je zegt het, en je belt de huisarts.',
         remember: 'Een ziek of gewond dier? Meld het meteen. Geef nooit zelf medicijnen.',
         // Wie kan je helpen: je leidinggevende · de dierenarts (via je leidinggevende) · bij een beet
         //   die ontsteekt: de huisarts of de huisartsenwachtpost · bij zwangerschap: de arbeidsarts.
@@ -158,6 +158,7 @@ export const be: BeUnit = {
             answer: false,
             why: 'Een dier slaan mag nooit. Het maakt een dier ook banger. Bijt een dier? Ga rustig weg, en zeg het tegen je leidinggevende. Misschien heeft het pijn.',
           },
+          // ⚖️ check: een beet door de huid: dezelfde dag de huisarts bellen (RIVM en Gezondheid en Wetenschap, beet van een dier; kans op ontsteking en tetanus). Geen wet: medisch advies.
           {
             kind: 'whatdo',
             id: 'r.be.l.dieren.2.wd2',
@@ -167,7 +168,7 @@ export const be: BeUnit = {
               { id: 'b', text: 'Ze doet er niks aan. Het is maar een krabje.', best: false, feedback: 'Dat snap ik. Maar een kleine wond kan toch ontsteken.' },
               { id: 'c', text: 'Ze doet er een pleister op, en werkt snel door.', best: false, feedback: 'Goed bedoeld. Maar was de wond eerst, en zeg het.' },
             ],
-            why: 'Een beet of krab van een dier kan ontsteken. Was de wond met water en zeep. Wordt de wond rood, dik of warm? Ga dan naar de huisarts.',
+            why: 'Een beet of krab van een dier kan ontsteken. Was de wond met water en zeep. Een beet door de huid? Bel dezelfde dag de huisarts. Een krab die rood, dik of warm wordt? Ook.',
           },
           // ⚖️ check: ben je zwanger? Dan moet je werkgever de risico's bekijken, met de arbeidsarts; sommige ziektes van dieren zijn gevaarlijk voor een ongeboren kind (Codex boek X, titel 5: moederschapsbescherming; boek VII: biologische agentia; nakijken: welke dieren en ziektes in de bijlagen staan)
           {
@@ -179,7 +180,7 @@ export const be: BeUnit = {
               { id: 'b', who: 'ziekenfonds', best: false, feedback: 'Je ziekenfonds helpt met geld. Maar je werk verandert dan niet. Zeg het op je werk.' },
               { id: 'c', who: 'leidinggevende', best: true, feedback: 'Goed. Je werkgever moet dan kijken of je werk veilig is.' },
             ],
-            why: 'Sommige ziektes van dieren zijn gevaarlijk voor een baby. Je werkgever moet je werk dan veilig maken, met de arbeidsarts. Je mag het al vroeg zeggen.',
+            why: 'Sommige ziektes van dieren zijn gevaarlijk voor de baby in je buik. Je werkgever moet je werk dan veilig maken, met de arbeidsarts. Je mag het al vroeg zeggen.',
           },
           { kind: 'model', id: 'r.be.l.dieren.2.mo1', context: 'Bello eet al twee dagen niet. Je belt je leidinggevende.', nl: 'Bello eet al twee dagen niet. Hij ligt de hele dag stil.' },
         ],
@@ -196,6 +197,11 @@ export const be: BeUnit = {
       { text: 'Er is iets met een hond, denk ik. Weet ik niet precies.', feedback: 'Dat is vaag. Zeg welk dier, wat je ziet en sinds wanneer.' },
     ],
   },
+  // "Wat kun je nu?": de Nederlandse zinnen, met mestput in plaats van mestkelder.
+  kun: [
+    ['Ik kan nee zeggen als iemand de mestput in wil.', '1F', 'gesprekken'],
+    ['Ik kan melden dat een dier ziek is.', '1F', 'spreken'],
+  ],
   advice: {
     'r.be.l.dieren.1.ru1': 'advice',
     'r.be.l.dieren.2.ru1': 'advice',

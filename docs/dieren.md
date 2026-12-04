@@ -40,8 +40,8 @@ Kinderopvang en Dieren. Wie Dieren kiest, krijgt de twee onderwerpen op de plek 
 | | `mucking` Uitmesten | de stal, de mest, de mestkelder, de trekker | mestgas: blijf eruit |
 | | `milking` Melken | de koe, de uier, de melkrobot, het oormerk | melk met medicijnen blijft uit de tank |
 | | `farmhygiene` Schoon erin, schoon eruit | ontsmetten, de bedrijfskleding, douchen | schoon erin, schoon eruit (tegen dierziektes) |
-| Dierverzorging | `kennel` Hokken en kooien | de hond, de kat, de kooi, de riem | elke deur twee keer dicht |
-| | `animalsafe` Veilig met dieren | bijten, krabben, de muilkorf, grommen | een beet of krab: wassen en melden |
+| Dierverzorging | `kennel` Hokken en kooien | de hond, de kat, de kooi, de riem | elke deur dicht, en twee keer checken |
+| | `animalsafe` Veilig met dieren | bijten, krabben, de muilkorf, grommen | een beet of krab: wassen en melden; een beet door de huid: dezelfde dag de huisarts |
 | | `sickanimal` Een ziek dier | de dierenarts, mank, lusteloos, apart zetten | opschrijven wat je ziet |
 | | `petowner` De eigenaar en het huisdier | de eigenaar, de vaccinatie, de chip, de vacht | vriendelijk en kort vertellen hoe het ging (u-vorm) |
 

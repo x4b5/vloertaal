@@ -4964,7 +4964,7 @@ Roemeens en Bulgaars (`src/i18n/regelHulp`, `// nieuw, nalezen`).
 - Het gas kan je in een paar seconden laten flauwvallen.
 - Ga nooit in een mestkelder, een mestsilo of een voersilo.
 - Mixen jullie de mest? Blijf dan uit de stal.
-- Beschermende spullen krijg je gratis van je werkgever.
+- Ook met beschermende spullen ga je er nooit in.
 
 **Vraag 1 · Wat is het beste?** Kees wil de mestkelder in. Wat kan Ivan het beste doen?
 
@@ -4986,7 +4986,7 @@ Roemeens en Bulgaars (`src/i18n/regelHulp`, `// nieuw, nalezen`).
 
 ### Les D.2 · Een ziek dier, een beet en jij
 
-**Leerdoel:** je meldt meteen als een dier ziek of gewond is. Na een beet was je de wond, en je zegt het.
+**Leerdoel:** je meldt meteen als een dier ziek of gewond is. Na een beet was je de wond, je zegt het, en je belt de huisarts.
 
 **Scène** · *Beeld: Sara in een dierenpension, bij een hok. Een hond ligt stil in de hoek. Zijn voerbak is nog vol.*
 
@@ -5003,7 +5003,7 @@ Roemeens en Bulgaars (`src/i18n/regelHulp`, `// nieuw, nalezen`).
 
 **Vraag 2 · Waar of niet waar?** "Een hond die bijt, mag je een klap geven. Dan leert hij het." **Niet waar.**
 
-**Vraag 3 · Wat is het beste?** Een kat krabt Sara. **Goed antwoord: A** (de wond goed wassen, en het zeggen).
+**Vraag 3 · Wat is het beste?** Een kat krabt Sara. **Goed antwoord: A** (de wond goed wassen, en het zeggen). Een beet door de huid: dezelfde dag de huisarts bellen.
 
 **Vraag 4 · Wie vraag je het?** Je bent zwanger en werkt met schapen en katten. *Een collega · De huisarts · **Je leidinggevende**.*
 
@@ -5011,7 +5011,7 @@ Roemeens en Bulgaars (`src/i18n/regelHulp`, `// nieuw, nalezen`).
 
 **Onthoud:** Een ziek of gewond dier? Meld het meteen. Geef nooit zelf medicijnen.
 
-**Wie kan je helpen:** je leidinggevende · de huisarts (bij een beet die ontsteekt).
+**Wie kan je helpen:** je leidinggevende · de huisarts (bij een beet door de huid, of een wond die ontsteekt).
 
 ## 11. Hotel en recreatie (4 december 2026)
 
@@ -5075,7 +5075,7 @@ de tip-tekeningen (🎢 attractie, 💍 sieraad), `zegHetData.ts`, `disclaimer.t
 
 - Elke attractie moet gekeurd zijn.
 - Je bedient een attractie alleen als je instructie hebt gehad.
-- Kijk voor elke rit of alle beugels dicht zijn.
+- Kijk vóór elke rit of alle beugels dicht zijn.
 - Zie of hoor je iets vreemds? Druk op de noodstop, en meld het.
 
 **Vraag 1 · Wat is het beste?** Omar heeft nog nooit instructie gehad. **Goed antwoord: B** (nee zeggen, de wachtrij even laten wachten).

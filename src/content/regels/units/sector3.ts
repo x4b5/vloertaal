@@ -51,7 +51,8 @@ export const dierenUnit: RuleUnit = {
         // ⚖️ check: Ga nooit in een mestkelder of silo ⚖️ (Arbobesluit, werken in besloten ruimten:
         //   art. 3.5e en 4.? nakijken; een besloten ruimte alleen met meting, een vergunning en een
         //   wacht; de Arbocatalogus zegt: nooit een mestkelder in). Redactie: geen gasnaam in de tekst.
-        // ⚖️ check: Je werkgever geeft deze spullen gratis ⚖️ (Arbobesluit art. 8.2 en 8.3).
+        // Redactie: ook met beschermende spullen nooit erin (de Arbocatalogus; adembescherming met een
+        //   filter helpt niet tegen te weinig zuurstof). Gratis PBM staat in r.veilig.
         {
           kind: 'rule',
           id: 'r.l.dieren.1.ru1',
@@ -62,7 +63,7 @@ export const dierenUnit: RuleUnit = {
             'Het gas kan je in een paar seconden laten flauwvallen.',
             'Ga nooit in een mestkelder, een mestsilo of een voersilo.',
             'Mixen jullie de mest? Blijf dan uit de stal.',
-            'Beschermende spullen krijg je gratis van je werkgever.',
+            'Ook met beschermende spullen ga je er nooit in.',
           ],
           rule: 'geschreven',
         },
@@ -122,7 +123,7 @@ export const dierenUnit: RuleUnit = {
       // Les D.2 · Een ziek dier, een beet en jij
       id: 'r.l.dieren.2',
       title: 'Een ziek dier, een beet en jij',
-      goal: 'Je meldt meteen als een dier ziek of gewond is. Na een beet was je de wond, en je zegt het.',
+      goal: 'Je meldt meteen als een dier ziek of gewond is. Na een beet was je de wond, je zegt het, en je belt de huisarts.',
       remember: 'Een ziek of gewond dier? Meld het meteen. Geef nooit zelf medicijnen.',
       // Wie kan je helpen: je leidinggevende · de dierenarts (via je leidinggevende) · bij een beet
       //   die ontsteekt: de huisarts.
@@ -180,8 +181,10 @@ export const dierenUnit: RuleUnit = {
           why: 'Een dier slaan mag nooit. Het maakt een dier ook banger.',
           whyMore: 'Bijt een dier? Ga rustig weg, en zeg het tegen je leidinggevende. Misschien heeft het pijn.',
         },
-        // Redactie: een beet of krab wassen en melden is een huisregel en goede zorg (RIVM over
-        //   kattenkrab en beten); een arbeidsongeval melden staat in r.veilig.
+        // Redactie: een beet of krab wassen en melden is een huisregel en goede zorg; een
+        //   arbeidsongeval melden staat in r.veilig.
+        // ⚖️ check: een beet door de huid: dezelfde dag de huisarts bellen (RIVM, ziek door dier: kat en
+        //   hond; kans op ontsteking en tetanus). Geen wet: medisch advies.
         {
           kind: 'whatdo',
           id: 'r.l.dieren.2.wd2',
@@ -192,7 +195,7 @@ export const dierenUnit: RuleUnit = {
             { id: 'c', text: 'Ze doet er een pleister op, en werkt snel door.', best: false, feedback: 'Goed bedoeld. Maar was de wond eerst, en zeg het.' },
           ],
           why: 'Een beet of krab van een dier kan ontsteken. Was de wond met water en zeep.',
-          whyMore: 'Wordt de wond rood, dik of warm? Ga dan naar de huisarts.',
+          whyMore: 'Een beet door de huid? Bel dezelfde dag de huisarts. Een krab die rood, dik of warm wordt? Ook.',
         },
         // ⚖️ check: Ben je zwanger? Dan moet je werkgever kijken of je werk veilig is; sommige ziektes
         //   van dieren zijn gevaarlijk voor een ongeboren kind ⚖️ (Arbobesluit art. 1.40 en 1.42:
@@ -207,7 +210,7 @@ export const dierenUnit: RuleUnit = {
             { id: 'b', who: 'huisarts', best: false, feedback: 'De huisarts helpt je goed. Maar je werk verandert dan niet. Zeg het ook op je werk.' },
             { id: 'c', who: 'leidinggevende', best: true, feedback: 'Goed. Je werkgever moet dan kijken of je werk veilig is.' },
           ],
-          why: 'Sommige ziektes van dieren zijn gevaarlijk voor een baby. Je werkgever moet je werk dan veilig maken.',
+          why: 'Sommige ziektes van dieren zijn gevaarlijk voor de baby in je buik. Je werkgever moet je werk dan veilig maken.',
           whyMore: 'Je mag het al vroeg zeggen. Vraag het ook aan je huisarts.',
         },
         { kind: 'model', id: 'r.l.dieren.2.mo1', context: 'Bello eet al twee dagen niet. Je belt je leidinggevende.', nl: 'Bello eet al twee dagen niet. Hij ligt de hele dag stil.' },
@@ -260,7 +263,7 @@ export const recreatieUnit: RuleUnit = {
           body: [
             'Elke attractie moet gekeurd zijn.',
             'Je bedient een attractie alleen als je instructie hebt gehad.',
-            'Kijk voor elke rit of alle beugels dicht zijn.',
+            'Kijk vóór elke rit of alle beugels dicht zijn.',
             'Zie of hoor je iets vreemds? Druk op de noodstop, en meld het.',
           ],
           rule: 'geschreven',
@@ -272,7 +275,7 @@ export const recreatieUnit: RuleUnit = {
           options: [
             { id: 'a', text: 'Hij doet het. Hij heeft zijn collega vaak zien werken.', best: false, feedback: 'Dat snap ik. Maar kijken is geen instructie.' },
             { id: 'b', text: 'Hij zegt nee, en laat de wachtrij even wachten.', best: true, feedback: 'Goed. Even wachten is beter dan een ongeluk.' },
-            { id: 'c', text: 'Hij laat de gasten zelf hun beugel dichtdoen.', best: false, feedback: 'Een beugel moet altijd iemand van het park controleren.' },
+            { id: 'c', text: 'Hij laat de gasten zelf hun beugel dichtdoen.', best: false, feedback: 'Iemand van het park moet elke beugel controleren.' },
           ],
           why: 'Een attractie bedien je alleen na instructie. Eén fout kan iemand zwaar verwonden.',
           whyMore: 'Je werkgever moet je leren hoe de attractie werkt, en wat je doet bij gevaar.',

@@ -48,7 +48,23 @@ van de eigen sector, met "Klanten helpen" en "Als het misgaat" als extra nadruk,
 | | `lostchild` Een kind kwijt | verdwaald, het ontmoetingspunt, omroepen, de jas | blijf bij het kind, beschrijf het, bel |
 
 Drie geluidsscènes (`src/content/geluidsscenes.ts`): het ontbijtbuffet, de beugel van een attractie
-(met de regel), en een verdwaald kind.
+(met de regel: kijk bij elk kind, en trek eraan), en een verdwaald kind.
+
+## Kwaliteitsronde (4 december 2026)
+
+Twee onafhankelijke reviews lazen Dieren en Hotel en recreatie na. Verbeterd onder meer:
+
+- **Een beet door de huid:** dezelfde dag de huisarts bellen (eerst stond er: als de wond rood
+  wordt). In de tip, de werkregels (NL en BE) en de tipzin ("Ik heb de wond gewassen").
+- **Een verdwaald kind:** eerst melden, dan doen wat het ontmoetingspunt zegt (vaak het kind daar
+  naartoe brengen). De tip zei eerst "blijf staan", de les en de geluidsscène "breng hem".
+- **Een luidruchtige groep 's nachts:** ga erheen met een collega (de tip zei zelf: nooit alleen).
+- **De beugel:** de check is kijken en eraan trekken, niet "hoor je een klik?"; de scène speelt
+  bij een grote attractie, niet bij de draaimolen.
+- **Mest mixen:** eerst de deuren open en de stal uit, en in het gesprekje "Blijf buiten."
+- Tipzinnen die bij hun situatie passen ("Gaat u maar voor.", "De kar is te vol. Ik ga twee keer."),
+  natuurlijker zinnen ("werkt niet op deze deur", "eet sinds vanochtend niet meer") en de
+  vertalingen van de veranderde teksten.
 
 ## Werkregels: "Werken in hotel en recreatie"
 

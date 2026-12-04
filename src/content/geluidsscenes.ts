@@ -1871,7 +1871,7 @@ export const geluidsscenes: Geluidsscene[] = [
     titel: 'Het roerei is bijna op',
     naUnit: 'u.hotel',
     beurten: [
-      { wie: 'henk', nl: 'Het roerei is bijna op. Wil jij nieuw halen in de keuken?' },
+      { wie: 'henk', nl: 'Het roerei is bijna op. Wil jij nieuw roerei halen in de keuken?' },
       { wie: 'henk', nl: 'En zet een nieuwe koffiekan bij het raam.' },
       { wie: 'ik', nl: 'Hoe laat sluit het buffet?' },
       { wie: 'henk', nl: 'Om half elf. Daarna ruimen we samen af.' },
@@ -1881,7 +1881,7 @@ export const geluidsscenes: Geluidsscene[] = [
       {
         vraag: 'Wat haal je in de keuken?',
         opties: [
-          { nl: 'Nieuwe koffie.' },
+          { nl: 'Een nieuw servet.' },
           { nl: 'Nieuw roerei.', goed: true },
           { nl: 'Nieuwe melk.' },
         ],
@@ -1905,21 +1905,21 @@ export const geluidsscenes: Geluidsscene[] = [
     naUnit: 'u.recreation',
     recht: true, // ⚖️ een veiligheidsregel: de beugel controleren, en onder de meetlat mag het niet
     beurten: [
-      { wie: 'jada', nl: 'Vandaag sta jij bij de draaimolen.' },
-      { wie: 'jada', nl: 'Kijk bij elk kind naar de beugel. Hoor je een klik? Dan is het goed.' },
+      { wie: 'jada', nl: 'Vandaag sta jij bij de grote attractie.' },
+      { wie: 'jada', nl: 'Kijk bij elk kind naar de beugel. Trek eraan. Zit hij vast? Dan is het goed.' },
       { wie: 'ik', nl: 'En als een kind te klein is?' },
       { wie: 'jada', nl: 'Dan mag het er niet in. Ook niet met een ouder erbij.' },
     ],
-    geluid: { nl: 'Een pretpark: muziek van een draaimolen, kinderen lachen, een bel gaat.', niveau: 'midden' },
+    geluid: { nl: 'Een pretpark: een achtbaan dendert voorbij, kinderen gillen en lachen, een bel gaat.', niveau: 'midden' },
     vragen: [
       {
         vraag: 'Waar sta je vandaag?',
         opties: [
-          { nl: 'Bij de ingang.' },
-          { nl: 'Bij de draaimolen.', goed: true },
-          { nl: 'Bij de kassa.' },
+          { nl: 'Bij de draaimolen.' },
+          { nl: 'Bij de grote attractie.', goed: true },
+          { nl: 'Bij de kleine attractie.' },
         ],
-        uitleg: { nl: 'Jada zegt: vandaag sta jij bij de draaimolen.', en: 'Jada says: today you are at the merry-go-round.' },
+        uitleg: { nl: 'Jada zegt: vandaag sta jij bij de grote attractie.', en: 'Jada says: today you are at the big ride.' },
       },
       {
         vraag: 'Mag een kind dat te klein is erin, met een ouder?',

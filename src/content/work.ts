@@ -5867,7 +5867,7 @@ const livestockUnit = unit('livestock', 'Working with livestock', 'Werken met ve
       ['Ga nooit in de mestkelder.', 'Never go into the manure pit.'],
       ['Pas op, de trekker rijdt achteruit.', 'Watch out, the tractor is reversing.'],
     ],
-    [['Waarom staan alle deuren open?', 'Why are all the doors open?'], ['We mixen de mest. Dan komt er gevaarlijk gas vrij.', 'We are mixing the manure. Then dangerous gas comes out.']],
+    [['Waarom staan alle deuren open?', 'Why are all the doors open?'], ['We gaan de mest mixen. Dan komt er gevaarlijk gas vrij. Blijf buiten.', 'We are going to mix the manure. Then dangerous gas comes out. Stay outside.']],
   ),
   lesson(
     'milking',
@@ -5914,7 +5914,7 @@ const animalcareUnit = unit('animalcare', 'Animal care', 'Dierverzorging', '🐕
     [
       ['hond', 'de hond', 'the dog', '🐕'],
       ['kat', 'de kat', 'the cat', '🐈'],
-      ['kooi', 'de kooi', 'the cage', '🪺'],
+      ['kooi', 'de kooi', 'the cage', '🐾'],
       ['voerbak', 'de voerbak', 'the food bowl', '🥣'],
       ['uitlaten', 'uitlaten', 'to walk (a dog)', '🦮'],
       ['riem', 'de riem', 'the lead, the leash', '🪢'],
@@ -5957,10 +5957,10 @@ const animalcareUnit = unit('animalcare', 'Animal care', 'Dierverzorging', '🐕
     ],
     [
       ['Deze hond loopt mank.', 'This dog is limping.'],
-      ['De kat eet niet. Ik bel de dierenarts.', 'The cat is not eating. I am calling the vet.'],
+      ['De kat eet niet. Moet de dierenarts komen?', 'The cat is not eating. Should the vet come?'],
       ['Zet het zieke dier apart.', 'Put the sick animal apart.'],
     ],
-    [['Wat is er met Bello?', 'What is wrong with Bello?'], ['Hij eet niet en ligt de hele dag. Ik heb het opgeschreven.', 'He does not eat and lies down all day. I wrote it down.']],
+    [['Wat is er met Bello?', 'What is wrong with Bello?'], ['Hij eet niet en ligt de hele dag stil. Ik heb het opgeschreven.', 'He does not eat and lies still all day. I wrote it down.']],
   ),
   lesson(
     'petowner',
@@ -6043,8 +6043,8 @@ const hotelUnit = unit('hotel', 'Working in a hotel', 'Werken in een hotel', '�
     ],
     [
       ['Klop twee keer aan, en zeg wie je bent.', 'Knock twice, and say who you are.'],
-      ['Staat er niet storen op de deur? Ga dan niet naar binnen.', 'Does the door say do not disturb? Then do not go in.'],
-      ['Mijn sleutelkaart werkt niet bij deze kamer.', 'My key card does not work at this room.'],
+      ['Hangt het bordje niet storen aan de deur? Ga dan niet naar binnen.', 'Is the do not disturb sign on the door? Then do not go in.'],
+      ['Mijn sleutelkaart werkt niet op deze deur.', 'My key card does not work on this door.'],
     ],
     [['Kunt u mijn kamer later doen?', 'Can you do my room later?'], ['Natuurlijk. Hoe laat past het u?', 'Of course. What time suits you?']],
   ),
@@ -6083,7 +6083,7 @@ const recreationUnit = unit('recreation', 'Campsite, park and events', 'Recreati
     [
       ['Ik maak het sanitairgebouw drie keer per dag schoon.', 'I clean the toilet and shower block three times a day.'],
       ['Uw standplaats is nummer 45, bij het grasveld.', 'Your pitch is number 45, by the lawn.'],
-      ['De bungalow moet om tien uur leeg zijn.', 'The cottage must be empty at ten o’clock.'],
+      ['De bungalow moet om tien uur leeg zijn.', 'The cottage must be empty by ten o’clock.'],
     ],
     [['Waar kan ik mijn afval kwijt?', 'Where can I put my rubbish?'], ['Bij de ingang staan de containers. Ik loop even met u mee.', 'The bins are by the entrance. I will walk there with you.']],
   ),

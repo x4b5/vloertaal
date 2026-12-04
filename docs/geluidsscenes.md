@@ -968,29 +968,29 @@ Na `u.hotel`. Geluid (midden, -18 dB): Een ontbijtzaal in een hotel: borden en b
 
 | Clip | Stem | Tekst |
 |---|---|---|
-| `g.recreatie.ontbijt.1` | Henk (Daniel) | Het roerei is bijna op. Wil jij nieuw halen in de keuken? |
+| `g.recreatie.ontbijt.1` | Henk (Daniel) | Het roerei is bijna op. Wil jij nieuw roerei halen in de keuken? |
 | `g.recreatie.ontbijt.2` | Henk (Daniel) | En zet een nieuwe koffiekan bij het raam. |
 | `g.recreatie.ontbijt.3` | Leerling (Thijmen én Ariël) | Hoe laat sluit het buffet? |
 | `g.recreatie.ontbijt.4` | Henk (Daniel) | Om half elf. Daarna ruimen we samen af. |
 
-- **Wat haal je in de keuken?** Nieuwe koffie. · **Nieuw roerei.** ✔ · Nieuwe melk.  
+- **Wat haal je in de keuken?** Een nieuw servet. · **Nieuw roerei.** ✔ · Nieuwe melk.  
   Uitleg: Henk zegt: het roerei is bijna op. *(Henk says: the scrambled eggs are almost finished.)*
 - **Hoe laat sluit het buffet?** Om tien uur. · **Om half elf.** ✔ · Om elf uur.  
   Uitleg: Henk zegt: om half elf. *(Henk says: at half past ten.)*
 
 #### 53. Kijk bij elk kind naar de beugel ⚖️ · `g.recreatie.beugel`
 
-Na `u.recreation`. Geluid (midden, -18 dB): Een pretpark: muziek van een draaimolen, kinderen lachen, een bel gaat.
+Na `u.recreation`. Geluid (midden, -18 dB): Een pretpark: een achtbaan dendert voorbij, kinderen gillen en lachen, een bel gaat.
 
 | Clip | Stem | Tekst |
 |---|---|---|
-| `g.recreatie.beugel.1` | Jada (Noa) | Vandaag sta jij bij de draaimolen. |
-| `g.recreatie.beugel.2` | Jada (Noa) | Kijk bij elk kind naar de beugel. Hoor je een klik? Dan is het goed. |
+| `g.recreatie.beugel.1` | Jada (Noa) | Vandaag sta jij bij de grote attractie. |
+| `g.recreatie.beugel.2` | Jada (Noa) | Kijk bij elk kind naar de beugel. Trek eraan. Zit hij vast? Dan is het goed. |
 | `g.recreatie.beugel.3` | Leerling (Thijmen én Ariël) | En als een kind te klein is? |
 | `g.recreatie.beugel.4` | Jada (Noa) | Dan mag het er niet in. Ook niet met een ouder erbij. |
 
-- **Waar sta je vandaag?** Bij de ingang. · **Bij de draaimolen.** ✔ · Bij de kassa.  
-  Uitleg: Jada zegt: vandaag sta jij bij de draaimolen. *(Jada says: today you are at the merry-go-round.)*
+- **Waar sta je vandaag?** Bij de draaimolen. · **Bij de grote attractie.** ✔ · Bij de kleine attractie.  
+  Uitleg: Jada zegt: vandaag sta jij bij de grote attractie. *(Jada says: today you are at the big ride.)*
 - **Mag een kind dat te klein is erin, met een ouder?** Ja, met een ouder mag het. · **Nee, dan mag het niet.** ✔ · Ja, als het stil zit.  
   Uitleg: Jada zegt: ook niet met een ouder erbij. *(Jada says: not with a parent either.)*
 

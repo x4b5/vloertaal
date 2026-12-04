@@ -310,12 +310,12 @@ const PENDING_RECORDING = new Set<string>([
   'Ongeveer een uur. Daarna ruim ik alles netjes op.',
   // Dieren (u.livestock and u.animalcare, 4 December 2026):
   'Ja, en ik heb de drinkbakken gecontroleerd.',
-  'We mixen de mest. Dan komt er gevaarlijk gas vrij.',
+  'We gaan de mest mixen. Dan komt er gevaarlijk gas vrij. Blijf buiten.',
   'Nummer 312. Haar melk gaat niet in de melktank.',
   'Nee, dat mag niet. Zo komt er geen dierziekte binnen.',
   'Max. Neem een korte riem, hij trekt hard.',
   'Liever niet. Ze is bang en krabt snel.',
-  'Hij eet niet en ligt de hele dag. Ik heb het opgeschreven.',
+  'Hij eet niet en ligt de hele dag stil. Ik heb het opgeschreven.',
   'Goed. Ze heeft goed gegeten en veel gespeeld.',
   // Hotel en recreatie (u.hotel and u.recreation, 4 December 2026):
   'Ja, ik breng meteen een nieuwe koffiekan.',
