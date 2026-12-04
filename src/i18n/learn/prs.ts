@@ -354,6 +354,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "پرسیده شد که چه کسی دید: شما، و قبلاً خبر داده‌اید.", // nieuw, nalezen
     'c.yesterday.a.why': "پرسیده شد که کجا بودید: مریض، و به وقتش زنگ زدید.", // nieuw, nalezen
     'c.howwasit.a.why': "پرسیده شد که چطور گذشت: خوب، و چه کردید.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "پرسیده شد که چرا زنگ می‌زنید: ناوقت‌تر می‌آیید، و دلیل آن.", // nieuw, nalezen
+    'c.safereason.a.why': "پرسیده شد که چرا کون را گذاشتید: زمین تر است.", // nieuw, nalezen
+    'c.thatswhy.a.why': "پرسیده شد که چرا دهلیز بسته است: روغن، پس از راه دیگر بروید.", // nieuw, nalezen
+    'c.askwhy.a.why': "پرسیده شد که چرا واسکت می‌پوشید: تا راننده شما را ببیند.", // nieuw, nalezen
   },
 };
 

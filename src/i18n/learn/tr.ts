@@ -354,6 +354,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "Kimin gördüğü soruluyor: sen, ve bunu zaten bildirdin.", // nieuw, nalezen
     'c.yesterday.a.why': "Nerede olduğun soruluyor: hastaydın ve zamanında aradın.", // nieuw, nalezen
     'c.howwasit.a.why': "Nasıl geçtiği soruluyor: iyi, ve ne yaptığınız.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "Neden aradığın soruluyor: geç kalacağını ve sebebini söylemek.", // nieuw, nalezen
+    'c.safereason.a.why': "Koniyi neden koyduğun soruluyor: zemin ıslak.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Koridorun neden kapalı olduğu soruluyor: yağ var, etrafından dolaşmak gerek.", // nieuw, nalezen
+    'c.askwhy.a.why': "Neden yelek giydiğin soruluyor: şoför seni görsün diye.", // nieuw, nalezen
   },
 };
 

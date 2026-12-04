@@ -5247,6 +5247,88 @@ const t: CultureTranslation = {
     'c.howwasit.o2': "“goed” der, başka bir şey söylemezsin.", // nieuw, nalezen
     'c.howwasit.o3': "On dakika boyunca teslimattan şikâyet edersin.", // nieuw, nalezen
     'c.howwasit.w': "Bir örnekle kısa ve dürüst bir cevap, amirinin daha iyi plan yapmasına yardım eder. Bu şikâyet etmek değildir.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'u.reason': "Neden? Sebep söylemek", // nieuw, nalezen
+    'l.because': "Geç mi kaldın? Nedenini söyle", // nieuw, nalezen
+    'w.want': "çünkü", // nieuw, nalezen
+    'w.waarom': "neden, niçin", // nieuw, nalezen
+    'w.staking': "grev (işçiler çalışmayı bırakır, örneğin otobüslerde)", // nieuw, nalezen
+    'w.lekkeband': "patlak lastik", // nieuw, nalezen
+    'w.verslapen': "uyuyakalmak", // nieuw, nalezen
+    'w.wekker': "çalar saat", // nieuw, nalezen
+    's.because.1': "Geç kaldım, çünkü lastiğim patlak.", // nieuw, nalezen
+    's.because.2': "Uyuyakaldım, çünkü çalar saatim çalmadı.", // nieuw, nalezen
+    's.because.3': "Otobüs çalışmıyor, çünkü grev var.", // nieuw, nalezen
+    'c.because.q': "Neden arıyorsun?", // nieuw, nalezen
+    'c.because.a': "Biraz geç kalacağım, çünkü trafik sıkışıklığı var.", // nieuw, nalezen
+    'l.safereason': "Kuralın bir sebebi var", // nieuw, nalezen
+    'w.omdat': "çünkü (fiil sona gider)", // nieuw, nalezen
+    'w.beschermen': "korumak", // nieuw, nalezen
+    'w.voorkomen': "önlemek (olmamasını sağlamak)", // nieuw, nalezen
+    'w.uitglijden': "kaymak", // nieuw, nalezen
+    'w.veiligheid': "güvenlik", // nieuw, nalezen
+    'w.nat': "ıslak", // nieuw, nalezen
+    's.safereason.1': "Eldiven takıyorum, çünkü bıçak keskin.", // nieuw, nalezen
+    's.safereason.2': "Yavaş yürüyorum, çünkü zemin ıslak.", // nieuw, nalezen
+    's.safereason.3': "Kutuyu birlikte kaldırıyoruz, çünkü ağır.", // nieuw, nalezen
+    'c.safereason.q': "O koniyi neden oraya koyuyorsun?", // nieuw, nalezen
+    'c.safereason.a': "Çünkü zemin ıslak. Böylece kimse kaymaz.", // nieuw, nalezen
+    'l.thatswhy': "Bu yüzden", // nieuw, nalezen
+    'w.daarom': "bu yüzden, o yüzden", // nieuw, nalezen
+    'w.afzetten': "kapatmak (bir yerin etrafına şerit ya da çit koymak)", // nieuw, nalezen
+    'w.opvegen': "süpürüp toplamak", // nieuw, nalezen
+    'w.omlopen': "etrafından dolaşmak (başka yoldan gitmek)", // nieuw, nalezen
+    'w.voorlopig': "şimdilik (değişene kadar)", // nieuw, nalezen
+    'w.gevolg': "sonuç", // nieuw, nalezen
+    's.thatswhy.1': "Yerde cam var. Bu yüzden onu hemen süpürüyorum.", // nieuw, nalezen
+    's.thatswhy.2': "Makine yağ sızdırıyor. Bu yüzden onu kapatıyorum.", // nieuw, nalezen
+    's.thatswhy.3': "Çok yorgunum. Bu yüzden kısa bir mola veriyorum.", // nieuw, nalezen
+    'c.thatswhy.q': "Koridor neden kapatıldı?", // nieuw, nalezen
+    'c.thatswhy.a': "Yerde yağ var. Bu yüzden etrafından dolaşman gerekiyor.", // nieuw, nalezen
+    'l.askwhy': "Nedenini sorabilir miyim?", // nieuw, nalezen
+    'w.zodat': "böylece, -sın diye", // nieuw, nalezen
+    'w.bedoeling': "amaç, niyet (birinin olmasını istediği şey)", // nieuw, nalezen
+    'w.snappen': "anlamak, kavramak", // nieuw, nalezen
+    'w.logisch': "mantıklı", // nieuw, nalezen
+    'w.nut': "fayda, anlam (bir şeyin ne işe yaradığı)", // nieuw, nalezen
+    'w.voorstel': "öneri (verdiğin bir fikir)", // nieuw, nalezen
+    's.askwhy.1': "Nedenini sorabilir miyim?", // nieuw, nalezen
+    's.askwhy.2': "Bunun amacı ne?", // nieuw, nalezen
+    's.askwhy.3': "Şimdi anladım. Bu mantıklı.", // nieuw, nalezen
+    'c.askwhy.q': "Burada neden yelek giyiyoruz?", // nieuw, nalezen
+    'c.askwhy.a': "Şoför bizi iyi görsün diye.", // nieuw, nalezen
+    'c.because': "Geç mi kalıyorsun? Sebebi ve saati söyle", // nieuw, nalezen
+    'c.because.b': "Geç mi kalıyorsun, ya da gelemiyor musun? Başlama saatinden önce ara ya da mesaj gönder. Sebebi kısa bir cümleyle, “want” ile söyle: “Ik ben later, want ik heb een lekke band.” Sonra ne zaman orada olacağını söyle. Açık bir sebep yeter: uzun bir hikâye anlatmana gerek yok. Bu daha sık olacak mı, örneğin bir otobüs grevi sırasında? Amirine erkenden haber ver ve ne yapabileceğini sor.", // nieuw, nalezen
+    'c.because.p': "Yarım saat geç geleceğim, çünkü otobüs çalışmıyor.", // nieuw, nalezen
+    'c.because.s': "Trenin iptal oldu. 40 dakika geç kalacaksın. Ne yaparsın?", // nieuw, nalezen
+    'c.because.o1': "Hemen ararsın: sebebi ve varış saatini.", // nieuw, nalezen
+    'c.because.o2': "Geç gelirsin ve o zaman açıklarsın.", // nieuw, nalezen
+    'c.because.o3': "Evde kalırsın: senin suçun değil.", // nieuw, nalezen
+    'c.because.w': "Sebebi ve saati bilince amirin işi planlayabilir. İşe başlamadan önce kısa bir telefon yeter.", // nieuw, nalezen
+    'c.safereason': "Güvenlik kuralının bir sebebi var", // nieuw, nalezen
+    'c.safereason.b': "Her güvenlik kuralının bir sebebi vardır: bıçak keskin olduğu için eldiven, zemin ıslak olduğu için yavaş yürümek. Sebebi bilirsen kuralı daha iyi hatırlarsın. Sebebi yeni bir iş arkadaşına da “omdat” ile açıkla. Bir kuralın neden olduğunu bilmiyor musun? Amirine sor. Daha hızlı diye bir kuralı asla atlama. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.safereason.p': "Yavaş yürü, çünkü zemin ıslak.", // nieuw, nalezen
+    'c.safereason.s': "Yeni bir iş arkadaşın soruyor: “Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Ne yaparsın?", // nieuw, nalezen
+    'c.safereason.o1': "Sebebini söylersin: gözüne parça kaçabilir.", // nieuw, nalezen
+    'c.safereason.o2': "“Kural bu” dersin, başka bir şey demezsin.", // nieuw, nalezen
+    'c.safereason.o3': "Hak verirsin ve gözlüğü çıkarmasına izin verirsin.", // nieuw, nalezen
+    'c.safereason.w': "Sebebi olan bir kurala uymak daha kolaydır. İş arkadaşın nedenini bilirse, sen orada olmadığında da kurala uyar.", // nieuw, nalezen
+    'c.thatswhy': "Sorunu ve ne yaptığını söyle", // nieuw, nalezen
+    'c.thatswhy.b': "Bir sorunu bildirirken iki şey söyle: ne yanlış ve bunun için ne yaptın. Örneğin: “De machine lekt olie. Daarom heb ik hem uitgezet.” O zaman amirin şimdilik güvenli olduğunu ve daha neler yapılması gerektiğini bilir. Henüz bir şey yapmadın mı? Bunu da söyle ve ne yapman gerektiğini sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.thatswhy.p': "Makine sızdırıyor. Bu yüzden onu kapattım.", // nieuw, nalezen
+    'c.thatswhy.s': "Koridorda kırık cam buluyorsun ve onu süpürüyorsun. Amirine ne söylersin?", // nieuw, nalezen
+    'c.thatswhy.o1': "Camı ve onu süpürdüğünü söylersin.", // nieuw, nalezen
+    'c.thatswhy.o2': "Hiçbir şey: artık temiz.", // nieuw, nalezen
+    'c.thatswhy.o3': "Sadece kırık cam olduğunu söylersin.", // nieuw, nalezen
+    'c.thatswhy.w': "Belki daha fazla cam düştü ya da biri yaralandı. Amirin ne olduğunu ve senin ne yaptığını bilirse, gerisini kontrol edebilir.", // nieuw, nalezen
+    'c.askwhy': "“Neden?” diye sormak serbest", // nieuw, nalezen
+    'c.askwhy.b': "Burada işte “waarom?” diye sorabilirsin. Sakin ve kibar bir şekilde sor: “Mag ik vragen waarom?” Amirin genellikle açıklar. Bu kabalık değil: birlikte düşündüğünü gösterir. Daha iyi bir fikrin mi var? Şöyle de: “Mag ik een voorstel doen?” Konu güvenlik olduğunda önce isteneni yap, sonra nedenini sor.", // nieuw, nalezen
+    'c.askwhy.p': "Bir öneride bulunabilir miyim?", // nieuw, nalezen
+    'c.askwhy.s': "Amirin diyor ki: “Vanaf morgen beginnen we om zeven uur.” Nedenini anlamıyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.askwhy.o1': "Sakince sorarsın: “Mag ik vragen waarom?”", // nieuw, nalezen
+    'c.askwhy.o2': "Hiçbir şey demez, iş arkadaşlarına şikâyet edersin.", // nieuw, nalezen
+    'c.askwhy.o3': "“Bu kötü bir fikir” dersin.", // nieuw, nalezen
+    'c.askwhy.w': "Sakin bir soruya cevap gelir. İş arkadaşlarına şikâyet etmek hiçbir şeyi değiştirmez ve amirin ne düşündüğünü bilmez.", // nieuw, nalezen
   },
 };
 

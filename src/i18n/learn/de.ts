@@ -354,6 +354,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "Gefragt, wer es gesehen hat: du, und du hast es schon gemeldet.", // nieuw, nalezen
     'c.yesterday.a.why': "Gefragt, wo du warst: krank, und du hast rechtzeitig angerufen.", // nieuw, nalezen
     'c.howwasit.a.why': "Gefragt, wie es gelaufen ist: gut, und was ihr gemacht habt.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "Gefragt, warum du anrufst: Du kommst später, mit dem Grund.", // nieuw, nalezen
+    'c.safereason.a.why': "Gefragt, warum du das Hütchen hinstellst: der nasse Boden.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Gefragt, warum der Flur abgesperrt ist: Öl, also außen herumgehen.", // nieuw, nalezen
+    'c.askwhy.a.why': "Gefragt, warum du eine Weste trägst: damit der Fahrer dich sieht.", // nieuw, nalezen
   },
 };
 
