@@ -190,6 +190,9 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'kjn.u.past.1': "Puedo decir lo que he hecho.", // nieuw, nalezen
     'kjn.u.past.2': "Puedo contar lo que ha pasado.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'kjn.u.reason.1': "Puedo decir por qué llego tarde.", // nieuw, nalezen
+    'kjn.u.reason.2': "Puedo preguntar por qué hay que hacer algo.", // nieuw, nalezen
   },
 };
 

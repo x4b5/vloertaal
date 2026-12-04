@@ -353,6 +353,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "Te preguntan quién lo ha visto: tú, y ya lo has avisado.", // nieuw, nalezen
     'c.yesterday.a.why': { m: "Te preguntan dónde estabas: enfermo, y llamaste a tiempo.", f: "Te preguntan dónde estabas: enferma, y llamaste a tiempo.", x: "Te preguntan dónde estabas: no te encontrabas bien, y llamaste a tiempo." }, // nieuw, nalezen
     'c.howwasit.a.why': "Te preguntan cómo ha ido: bien, y lo que habéis hecho.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "Te preguntan por qué llamas: llegas más tarde, y el motivo.", // nieuw, nalezen
+    'c.safereason.a.why': "Te preguntan por qué pones el cono: el suelo está mojado.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Te preguntan por qué el pasillo está cerrado: hay aceite, así que hay que dar la vuelta.", // nieuw, nalezen
+    'c.askwhy.a.why': "Te preguntan por qué llevas chaleco: para que el conductor te vea.", // nieuw, nalezen
   },
 };
 

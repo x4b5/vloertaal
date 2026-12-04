@@ -353,6 +353,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "Perguntam-te quem viu: tu, e já avisaste.", // nieuw, nalezen
     'c.yesterday.a.why': "Perguntam-te onde estiveste: doente, e ligaste a tempo.", // nieuw, nalezen
     'c.howwasit.a.why': "Perguntam-te como correu: bem, e o que fizeram.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "Perguntam-te porque é que ligas: chegas mais tarde, e a razão.", // nieuw, nalezen
+    'c.safereason.a.why': "Perguntam-te porque é que pões o cone: o chão está molhado.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Perguntam-te porque é que o corredor está vedado: há óleo, por isso dá-se a volta.", // nieuw, nalezen
+    'c.askwhy.a.why': "Perguntam-te porque é que usas colete: para o motorista te ver.", // nieuw, nalezen
   },
 };
 
