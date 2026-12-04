@@ -5216,7 +5216,7 @@ const t: CultureTranslation = {
     's.howwasit.3': { m: "Czekałem godzinę na ciężarówkę.", f: "Czekałam godzinę na ciężarówkę.", x: "Na ciężarówkę trzeba było czekać godzinę." }, // nieuw, nalezen
     'c.howwasit.q': "Jak poszło dziś rano?", // nieuw, nalezen
     'c.howwasit.a': "Dobrze. Ciężko pracowaliśmy.", // nieuw, nalezen
-    'c.donetoday': "Powiedz, co jest zrobione, a co jeszcze nie", // nieuw, nalezen
+    'c.donetoday': "Zrobione czy jeszcze nie? Powiedz uczciwie", // nieuw, nalezen
     'c.donetoday.b': "Na koniec zadania albo zmiany powiedz przełożonemu albo następnemu koledze, co jest zrobione. Powiedz też, co jeszcze nie jest zrobione i dlaczego. „Heb je de vloer al gedaan?” to normalne pytanie: potrzebują tego do planowania. To nie znaczy, że ci nie ufają. Odpowiadaj szczerze: „nog niet” jest lepsze niż „ja”, które nie jest prawdą.", // nieuw, nalezen
     'c.donetoday.p': { m: "To zrobiłem. Tego jeszcze nie.", f: "To zrobiłam. Tego jeszcze nie.", x: "To jest zrobione. To jeszcze nie." }, // nieuw, nalezen
     'c.donetoday.s': { m: "Przełożony pyta: „Heb je de kantine al gedaan?” Nie miałeś jeszcze na to czasu. Co robisz?", f: "Przełożony pyta: „Heb je de kantine al gedaan?” Nie miałaś jeszcze na to czasu. Co robisz?", x: "Przełożony pyta: „Heb je de kantine al gedaan?” Nie było jeszcze na to czasu. Co robisz?" }, // nieuw, nalezen
@@ -5224,11 +5224,11 @@ const t: CultureTranslation = {
     'c.donetoday.o2': "Powiedz „ja” i szybko zrób to teraz.", // nieuw, nalezen
     'c.donetoday.o3': "Nic nie mów i miej nadzieję, że zapomną.", // nieuw, nalezen
     'c.donetoday.w': "Szczere „nog niet” pomaga w planowaniu. „Ja”, które nie jest prawdą, sprawia później problemy tobie i twojemu zespołowi.", // nieuw, nalezen
-    'c.happened': "Powiedz, co się stało, a nie czyja to wina", // nieuw, nalezen
-    'c.happened.b': "Coś poszło nie tak w pracy? Coś się zepsuło albo spadło, albo maszyna stanęła? Od razu powiedz przełożonemu, także wtedy, kiedy to twój własny błąd. Powiedz, co się stało, gdzie i kiedy. Trzymaj się faktów: nie musisz mówić, czyja to wina. W wielu firmach jest formularz albo aplikacja do zgłaszania. Ktoś jest ranny? Najpierw sprowadź pomoc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.happened': "Powiedz, co się stało, także gdy to twój błąd", // nieuw, nalezen
+    'c.happened.b': "Coś poszło nie tak w pracy? Coś się zepsuło albo spadło, albo maszyna stanęła? Od razu powiedz przełożonemu, także wtedy, kiedy to twój własny błąd. Trzymaj się faktów: co się stało, gdzie i kiedy. Nie musisz nikogo obwiniać. W wielu firmach jest formularz albo aplikacja do zgłaszania. Ktoś jest ranny? Najpierw sprowadź pomoc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.happened.p': "Coś się stało. Może pan/pani na chwilę przyjść?", // nieuw, nalezen
     'c.happened.s': { m: "Niechcący upuściłeś karton. Butelka w środku się stłukła. Nikt tego nie widział. Co robisz?", f: "Niechcący upuściłaś karton. Butelka w środku się stłukła. Nikt tego nie widział. Co robisz?", x: "Karton niechcący wypadł ci z rąk. Butelka w środku się stłukła. Nikt tego nie widział. Co robisz?" }, // nieuw, nalezen
-    'c.happened.o1': "Powiedz przełożonemu, co się stało.", // nieuw, nalezen
+    'c.happened.o1': "Zabezpiecz to i powiedz przełożonemu.", // nieuw, nalezen
     'c.happened.o2': "Posprzątaj i nic nie mów.", // nieuw, nalezen
     'c.happened.o3': "Zostaw to: ktoś inny to znajdzie.", // nieuw, nalezen
     'c.happened.w': "Każdy czasem popełnia błąd. Kiedy o nim mówisz, można go naprawić, a ty pokazujesz swoją uczciwość. Ukryty błąd robi się coraz większy.", // nieuw, nalezen
@@ -5283,18 +5283,18 @@ const t: CultureTranslation = {
     'w.gevolg': "skutek, konsekwencja", // nieuw, nalezen
     's.thatswhy.1': "Na podłodze leży szkło. Dlatego od razu je zamiatam.", // nieuw, nalezen
     's.thatswhy.2': "Z maszyny cieknie olej. Dlatego ją wyłączam.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Jestem bardzo zmęczony. Dlatego robię krótką przerwę.", f: "Jestem bardzo zmęczona. Dlatego robię krótką przerwę.", x: "Bardzo brakuje mi sił. Dlatego robię krótką przerwę." }, // nieuw, nalezen
+    's.thatswhy.3': { m: "Jestem bardzo zmęczony. Dlatego proszę o krótką przerwę.", f: "Jestem bardzo zmęczona. Dlatego proszę o krótką przerwę.", x: "Bardzo brakuje mi sił. Dlatego proszę o krótką przerwę." }, // nieuw, nalezen
     'c.thatswhy.q': "Dlaczego korytarz jest odgrodzony?", // nieuw, nalezen
     'c.thatswhy.a': "Na podłodze jest olej. Dlatego trzeba pójść inną drogą.", // nieuw, nalezen
     'l.askwhy': "Mogę zapytać dlaczego?", // nieuw, nalezen
-    'w.zodat': "żeby, aby", // nieuw, nalezen
+    'w.zodat': "żeby, aby (czasownik idzie na koniec)", // nieuw, nalezen
     'w.bedoeling': "cel, zamiar (czego ktoś chce)", // nieuw, nalezen
     'w.snappen': "załapać, zrozumieć", // nieuw, nalezen
     'w.logisch': "logiczny, to ma sens", // nieuw, nalezen
     'w.nut': "sens, pożytek (do czego coś służy)", // nieuw, nalezen
     'w.voorstel': "propozycja (pomysł, który dajesz)", // nieuw, nalezen
     's.askwhy.1': "Mogę zapytać dlaczego?", // nieuw, nalezen
-    's.askwhy.2': "Jaki jest tego cel?", // nieuw, nalezen
+    's.askwhy.2': "Jaki jest cel tej zasady?", // nieuw, nalezen
     's.askwhy.3': "Teraz rozumiem. To logiczne.", // nieuw, nalezen
     'c.askwhy.q': "Dlaczego nosimy tu kamizelkę?", // nieuw, nalezen
     'c.askwhy.a': "Żeby kierowca dobrze nas widział.", // nieuw, nalezen
@@ -5308,7 +5308,7 @@ const t: CultureTranslation = {
     'c.because.w': "Kiedy przełożony zna powód i godzinę, może zaplanować pracę. Krótki telefon przed początkiem pracy wystarczy.", // nieuw, nalezen
     'c.safereason': "Zasada bezpieczeństwa ma powód", // nieuw, nalezen
     'c.safereason.b': "Każda zasada bezpieczeństwa ma powód: rękawice, bo nóż jest ostry, powolne chodzenie, bo podłoga jest mokra. Kiedy znasz powód, lepiej pamiętasz zasadę. Wytłumacz powód także nowemu koledze, z „omdat”. Nie wiesz, po co jest jakaś zasada? Zapytaj przełożonego. Nigdy nie pomijaj zasady tylko dlatego, że tak jest szybciej. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
-    'c.safereason.p': "Idź powoli, bo podłoga jest mokra.", // nieuw, nalezen
+    'c.safereason.p': "Tutaj chodzimy spokojnie, bo jest ślisko.", // nieuw, nalezen
     'c.safereason.s': "Nowy kolega pyta: „Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Co robisz?", // nieuw, nalezen
     'c.safereason.o1': "Podaj powód: odłamki mogą wpaść do oczu.", // nieuw, nalezen
     'c.safereason.o2': "Powiedz: „Taka jest zasada” i nic więcej.", // nieuw, nalezen
@@ -5324,7 +5324,7 @@ const t: CultureTranslation = {
     'c.thatswhy.w': "Może spadło więcej szkła albo ktoś się skaleczył. Kiedy przełożony wie, co się stało i co już zrobiono, może sprawdzić resztę.", // nieuw, nalezen
     'c.askwhy': "Wolno pytać dlaczego", // nieuw, nalezen
     'c.askwhy.b': "Tutaj w pracy możesz pytać „waarom?”. Pytaj spokojnie i uprzejmie: „Mag ik vragen waarom?” Przełożony zwykle wytłumaczy. To nie jest niegrzeczne: to pokazuje, że myślisz razem z innymi. Masz lepszy pomysł? Powiedz: „Mag ik een voorstel doen?” Kiedy chodzi o bezpieczeństwo, najpierw zrób, o co proszą, a potem zapytaj dlaczego.", // nieuw, nalezen
-    'c.askwhy.p': "Czy mogę coś zaproponować?", // nieuw, nalezen
+    'c.askwhy.p': "Czy mogę zapytać, dlaczego trzeba to robić właśnie tak?", // nieuw, nalezen
     'c.askwhy.s': "Przełożony mówi: „Vanaf morgen beginnen we om zeven uur.” Nie rozumiesz dlaczego. Co robisz?", // nieuw, nalezen
     'c.askwhy.o1': "Spokojnie zapytaj: „Mag ik vragen waarom?”", // nieuw, nalezen
     'c.askwhy.o2': "Nic nie mów, tylko narzekaj kolegom.", // nieuw, nalezen
@@ -5382,7 +5382,7 @@ const t: CultureTranslation = {
     'w.verdwalen': "zgubić się", // nieuw, nalezen
     's.greetvisitor.1': "Dzień dobry, czy mogę w czymś pomóc?", // nieuw, nalezen
     's.greetvisitor.2': "Winda jest tam, na końcu korytarza.", // nieuw, nalezen
-    's.greetvisitor.3': "Tego nie wiem. Proszę zapytać w recepcji.", // nieuw, nalezen
+    's.greetvisitor.3': "Tego nie wiem. Można o to zapytać w recepcji.", // nieuw, nalezen
     'c.greetvisitor.q': "Przepraszam, gdzie jest sala konferencyjna?", // nieuw, nalezen
     'c.greetvisitor.a': "Na drugim piętrze. Proszę pojechać windą, a potem skręcić w lewo.", // nieuw, nalezen
     'c.greetvisitor': "Gość pyta o drogę", // nieuw, nalezen
@@ -5401,7 +5401,7 @@ const t: CultureTranslation = {
     'w.levertijd': "czas dostawy", // nieuw, nalezen
     'w.vandaagnog': "jeszcze dziś", // nieuw, nalezen
     's.checkfirst.1': "Chwileczkę, zapytam.", // nieuw, nalezen
-    's.checkfirst.2': "Nie wiem tego na pewno. Niczego nie obiecuję.", // nieuw, nalezen
+    's.checkfirst.2': "Nie wiem tego na pewno. Nie mogę tego obiecać.", // nieuw, nalezen
     's.checkfirst.3': "Czy może pan/pani chwilę poczekać? Zaraz wracam.", // nieuw, nalezen
     'c.checkfirst.q': "Czy to może być gotowe jeszcze dziś?", // nieuw, nalezen
     'c.checkfirst.a': "Nie wiem tego na pewno. Zapytam przełożonego.", // nieuw, nalezen
@@ -5415,7 +5415,7 @@ const t: CultureTranslation = {
     'c.checkfirst.w': "Obietnica, której nie dotrzymasz, później złości klienta. Sprawdzenie trwa minutę i daje prawdziwą odpowiedź.", // nieuw, nalezen
     'l.complaint': "Klient się skarży", // nieuw, nalezen
     'w.klagen': "skarżyć się", // nieuw, nalezen
-    'w.excuses': "przeprosiny", // nieuw, nalezen
+    'w.excuses': "przeprosiny („mijn excuses”: przepraszam)", // nieuw, nalezen
     'w.ontevreden': "niezadowolony", // nieuw, nalezen
     'w.vervelend': "przykry, nieprzyjemny", // nieuw, nalezen
     'w.agressief': "agresywny", // nieuw, nalezen
@@ -5423,8 +5423,8 @@ const t: CultureTranslation = {
     's.complaint.1': "Przykro mi to słyszeć.", // nieuw, nalezen
     's.complaint.2': "Rozumiem pana/pani niezadowolenie.", // nieuw, nalezen
     's.complaint.3': "Przekażę tę skargę mojemu przełożonemu.", // nieuw, nalezen
-    'c.complaint.q': "To już drugi raz, kiedy coś idzie nie tak!", // nieuw, nalezen
-    'c.complaint.a': "Bardzo mi przykro. Zawołam przełożonego.", // nieuw, nalezen
+    'c.complaint.q': "To już drugi raz, kiedy coś poszło nie tak!", // nieuw, nalezen
+    'c.complaint.a': "Przykro mi to słyszeć. Zawołam przełożonego.", // nieuw, nalezen
     'c.complaint': "Skarga to nie atak na ciebie", // nieuw, nalezen
     'c.complaint.b': "Zły klient jest zły na problem, a nie na ciebie. Zachowaj spokój, słuchaj i pozwól mu skończyć. Powiedz: „Wat vervelend voor u.” Nie musisz rozwiązywać tego problemu: przekaż go przełożonemu. Klient przeklina albo ci grozi? Wtedy możesz odejść i wezwać pomoc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.complaint.p': "Zawołam przełożonego.", // nieuw, nalezen
@@ -5446,7 +5446,7 @@ const t: CultureTranslation = {
     'c.athome.q': "Jak długo to jeszcze potrwa?", // nieuw, nalezen
     'c.athome.a': "Mniej więcej godzinę. Potem wszystko porządnie posprzątam.", // nieuw, nalezen
     'c.athome': "U klienta w domu jesteś gościem", // nieuw, nalezen
-    'c.athome.b': "Pracujesz w czyimś domu, na przykład przy naprawie, sprzątaniu, dostawie albo opiece? Zadzwoń do drzwi i powiedz, kim jesteś i z jakiej firmy. Pokaż swoją kartę, jeśli o nią poproszą. Zapytaj, gdzie możesz położyć swoje rzeczy. Utrzymuj porządek i nie wchodź do innych pokojów bez pytania. Gdy skończysz, pokaż wykonaną pracę i pożegnaj się. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.athome.b': "Pracujesz w czyimś domu, na przykład przy naprawie, sprzątaniu, dostawie albo opiece? Zadzwoń do drzwi i powiedz, kim jesteś i z jakiej firmy. Pokaż swoją kartę firmową, także wtedy, gdy o nią nie proszą. Zapytaj, gdzie możesz położyć swoje rzeczy. Utrzymuj porządek i nie wchodź do innych pokojów bez pytania. Gdy skończysz, pokaż wykonaną pracę i pożegnaj się. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.athome.p': "Dzień dobry, jestem w sprawie naprawy.", // nieuw, nalezen
     'c.athome.s': "Naprawiasz coś w kuchni u klienta. Musisz skorzystać z toalety. Co robisz?", // nieuw, nalezen
     'c.athome.o1': "Grzecznie zapytaj o pozwolenie.", // nieuw, nalezen

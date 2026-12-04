@@ -353,7 +353,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Питають, чи підлога готова: так, і що ще зроблено.", // nieuw, nalezen
     'c.happened.a.why': "Питають, хто це бачив: ти, і про це вже повідомлено.", // nieuw, nalezen
-    'c.yesterday.a.why': "Питають, чому тебе не було: хвороба, і дзвінок вчасно.", // nieuw, nalezen
+    'c.yesterday.a.why': "Питають, чому тебе не було: хвороба, і дзвінок о сьомій.", // nieuw, nalezen
     'c.howwasit.a.why': "Питають, як усе пройшло: добре, і що ви робили.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Питають, чому ти дзвониш: ти будеш пізніше, і причина.", // nieuw, nalezen

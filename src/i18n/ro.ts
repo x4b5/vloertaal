@@ -484,7 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Acum din memorie: cum era în olandeză?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Cuvinte de acum 2 săptămâni sau mai vechi: încă știai {n} din {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Verbul stă pe locul 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Gata: heb sau ben pe locul 2, verbul la sfârșit.', // nieuw, nalezen
+    pastRule: 'Gata: heb sau ben pe locul 2, verbul la sfârșit. Ben cu „a merge”, „a veni” și „a începe” (gaan, komen, beginnen) și când mergi în alt loc.', // nieuw, nalezen
     playPoints: 'Puncte', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Toate punctele tale', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Atmosferă', // nieuw, nalezen // nagelezen AI 28 nov

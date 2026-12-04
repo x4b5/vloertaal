@@ -353,7 +353,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Te întreabă dacă ai făcut podeaua: da, și ce ai mai făcut.", // nieuw, nalezen
     'c.happened.a.why': "Te întreabă cine a văzut: tu, și ai anunțat deja.", // nieuw, nalezen
-    'c.yesterday.a.why': "Te întreabă unde ai fost: ți-a fost rău și ai sunat la timp.", // nieuw, nalezen
+    'c.yesterday.a.why': "Te întreabă unde ai fost: ți-a fost rău și ai sunat la ora șapte.", // nieuw, nalezen
     'c.howwasit.a.why': "Te întreabă cum a mers: bine, și ce ați făcut.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Te întreabă de ce suni: întârzii și motivul.", // nieuw, nalezen

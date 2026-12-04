@@ -484,7 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Ahora de memoria: ¿cómo era en neerlandés?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Palabras de hace 2 semanas o más: todavía sabías {n} de {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'El verbo va en el lugar 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Hecho: heb o ben en el lugar 2, el verbo al final.', // nieuw, nalezen
+    pastRule: 'Hecho: heb o ben en el lugar 2, el verbo al final. Ben con ir, venir y empezar (gaan, komen, beginnen), y cuando vas a otro lugar.', // nieuw, nalezen
     playPoints: 'Puntos', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Todos tus puntos', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ambiente', // nieuw, nalezen // nagelezen AI 28 nov

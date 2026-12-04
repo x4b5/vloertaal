@@ -353,7 +353,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Питат дали подът е готов: да, и какво още е направено.", // nieuw, nalezen
     'c.happened.a.why': "Питат кой го е видял: ти, и вече е съобщено.", // nieuw, nalezen
-    'c.yesterday.a.why': "Питат защо те нямаше: болест, и обаждане навреме.", // nieuw, nalezen
+    'c.yesterday.a.why': "Питат защо те нямаше: болест, и обаждане в седем.", // nieuw, nalezen
     'c.howwasit.a.why': "Питат как е минало: добре, и какво сте правили.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Питат защо се обаждаш: ще закъснееш, и причината.", // nieuw, nalezen

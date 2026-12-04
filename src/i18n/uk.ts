@@ -484,7 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Тепер напам’ять: як це було нідерландською?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Слова, вивчені 2 тижні тому або раніше: ти ще пам’ятаєш {n} з {m}.', // nieuw, nalezen (AI-correctie 28 nov 2026)
     verbSecond: 'Дієслово стоїть на місці 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Готово: heb або ben на місці 2, дієслово в кінці.', // nieuw, nalezen
+    pastRule: 'Готово: heb або ben на місці 2, дієслово в кінці. Ben з дієсловами йти, прийти й почати (gaan, komen, beginnen), і коли ти переходиш в інше місце.', // nieuw, nalezen
     playPoints: 'Бали', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Усі твої бали', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Настрій', // nieuw, nalezen // nagelezen AI 28 nov

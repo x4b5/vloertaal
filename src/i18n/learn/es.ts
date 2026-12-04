@@ -351,7 +351,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Te preguntan si el suelo está hecho: sí, y qué más has hecho.", // nieuw, nalezen
     'c.happened.a.why': "Te preguntan quién lo ha visto: tú, y ya lo has avisado.", // nieuw, nalezen
-    'c.yesterday.a.why': { m: "Te preguntan dónde estabas: enfermo, y llamaste a tiempo.", f: "Te preguntan dónde estabas: enferma, y llamaste a tiempo.", x: "Te preguntan dónde estabas: no te encontrabas bien, y llamaste a tiempo." }, // nieuw, nalezen
+    'c.yesterday.a.why': { m: "Te preguntan dónde estabas: enfermo, y llamaste a las siete.", f: "Te preguntan dónde estabas: enferma, y llamaste a las siete.", x: "Te preguntan dónde estabas: no te encontrabas bien, y llamaste a las siete." }, // nieuw, nalezen
     'c.howwasit.a.why': "Te preguntan cómo ha ido: bien, y lo que habéis hecho.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Te preguntan por qué llamas: llegas más tarde, y el motivo.", // nieuw, nalezen

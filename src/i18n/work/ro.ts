@@ -5215,7 +5215,7 @@ const t: CultureTranslation = {
     's.howwasit.3': "Am așteptat camionul o oră.", // nieuw, nalezen
     'c.howwasit.q': "Cum a mers azi-dimineață?", // nieuw, nalezen
     'c.howwasit.a': "Bine. Am muncit mult.", // nieuw, nalezen
-    'c.donetoday': "Spune ce e gata și ce nu e încă", // nieuw, nalezen
+    'c.donetoday': "Gata sau nu încă? Spune sincer", // nieuw, nalezen
     'c.donetoday.b': "La sfârșitul unei sarcini sau al unei ture, spune-i șefului sau colegului care vine după tine ce ai făcut. Spune și ce n-ai făcut încă și de ce. „Heb je de vloer al gedaan?” e o întrebare normală: le trebuie pentru planificare. Nu înseamnă că nu au încredere în tine. Răspunde cinstit: „nog niet” e mai bine decât un „ja” care nu e adevărat.", // nieuw, nalezen
     'c.donetoday.p': "Asta am făcut. Asta încă nu.", // nieuw, nalezen
     'c.donetoday.s': "Șeful te întreabă: „Heb je de kantine al gedaan?” Încă n-ai avut timp pentru asta. Ce faci?", // nieuw, nalezen
@@ -5223,16 +5223,16 @@ const t: CultureTranslation = {
     'c.donetoday.o2': "Spui „ja” și o faci repede acum.", // nieuw, nalezen
     'c.donetoday.o3': "Nu spui nimic și speri că o să uite.", // nieuw, nalezen
     'c.donetoday.w': "Un „nog niet” cinstit ajută la planificare. Un „ja” care nu e adevărat aduce probleme mai târziu, ție și echipei tale.", // nieuw, nalezen
-    'c.happened': "Spune ce s-a întâmplat, nu a cui e vina", // nieuw, nalezen
-    'c.happened.b': "A mers ceva prost la muncă? S-a stricat sau a căzut ceva, sau s-a oprit o mașină? Spune-i imediat șefului, chiar și când a fost greșeala ta. Spune ce s-a întâmplat, unde și când. Rămâi la fapte: nu trebuie să spui a cui a fost vina. Multe firme au un formular sau o aplicație ca să anunți. E cineva rănit? Cheamă întâi ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.happened': "Spune ce s-a întâmplat, chiar dacă a fost greșeala ta", // nieuw, nalezen
+    'c.happened.b': "A mers ceva prost la muncă? S-a stricat sau a căzut ceva, sau s-a oprit o mașină? Spune-i imediat șefului, chiar și când a fost greșeala ta. Rămâi la fapte: ce s-a întâmplat, unde și când. Nu trebuie să dai vina pe nimeni. Multe firme au un formular sau o aplicație ca să anunți. E cineva rănit? Cheamă întâi ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
     'c.happened.p': "S-a întâmplat ceva. Puteți veni puțin?", // nieuw, nalezen
     'c.happened.s': "Ai scăpat o cutie din greșeală. O sticlă din ea s-a spart. Nu a văzut nimeni. Ce faci?", // nieuw, nalezen
-    'c.happened.o1': "Îi spui șefului ce s-a întâmplat.", // nieuw, nalezen
+    'c.happened.o1': "Faci locul sigur și îi spui șefului.", // nieuw, nalezen
     'c.happened.o2': "Faci curat și nu spui nimic.", // nieuw, nalezen
     'c.happened.o3': "O lași acolo: o găsește altcineva.", // nieuw, nalezen
     'c.happened.w': "Toată lumea greșește uneori. Când spui, greșeala se poate repara și arăți că ești o persoană cinstită. O greșeală ascunsă devine tot mai mare.", // nieuw, nalezen
     'c.yesterday': "Te-ai întors după o zi de absență? Întreabă ce ți-a scăpat", // nieuw, nalezen
-    'c.yesterday.b': { m: "Ieri ai fost bolnav sau liber? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu.", f: "Ieri ai fost bolnavă sau liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu.", x: "Ieri ți-a fost rău sau ai avut liber? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu." }, // nieuw, nalezen
+    'c.yesterday.b': { m: "Ieri ai fost bolnav sau ai avut zi liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu.", f: "Ieri ai fost bolnavă sau ai avut zi liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu.", x: "Ieri ți-a fost rău sau ai avut zi liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu." }, // nieuw, nalezen
     'c.yesterday.p': "Ce mi-a scăpat?", // nieuw, nalezen
     'c.yesterday.s': "Ai lipsit două zile. Dimineața, lucrurile arată altfel la locul de muncă. Ce faci?", // nieuw, nalezen
     'c.yesterday.o1': "Îți întrebi echipa ce ți-a scăpat.", // nieuw, nalezen
@@ -5282,18 +5282,18 @@ const t: CultureTranslation = {
     'w.gevolg': "urmarea, consecința", // nieuw, nalezen
     's.thatswhy.1': "Pe jos sunt cioburi de sticlă. De aceea le strâng imediat cu mătura.", // nieuw, nalezen
     's.thatswhy.2': "Mașina pierde ulei. De aceea o opresc.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Sunt foarte obosit. De aceea iau o mică pauză.", f: "Sunt foarte obosită. De aceea iau o mică pauză.", x: "Nu mai am deloc energie. De aceea iau o mică pauză." }, // nieuw, nalezen
+    's.thatswhy.3': { m: "Sunt foarte obosit. De aceea cer o mică pauză.", f: "Sunt foarte obosită. De aceea cer o mică pauză.", x: "Nu mai am deloc energie. De aceea cer o mică pauză." }, // nieuw, nalezen
     'c.thatswhy.q': "De ce e îngrădit holul?", // nieuw, nalezen
     'c.thatswhy.a': "E ulei pe jos. De aceea trebuie să ocolești.", // nieuw, nalezen
     'l.askwhy': "Pot să întreb de ce?", // nieuw, nalezen
-    'w.zodat': "ca să, astfel încât", // nieuw, nalezen
+    'w.zodat': "ca să, astfel încât (verbul merge la sfârșit)", // nieuw, nalezen
     'w.bedoeling': "scopul, intenția (ce vrea cineva să se întâmple)", // nieuw, nalezen
     'w.snappen': "a pricepe, a înțelege", // nieuw, nalezen
     'w.logisch': "logic, are sens", // nieuw, nalezen
     'w.nut': "rostul, folosul (la ce e bun ceva)", // nieuw, nalezen
     'w.voorstel': "propunerea (o idee pe care o dai)", // nieuw, nalezen
     's.askwhy.1': "Pot să întreb de ce?", // nieuw, nalezen
-    's.askwhy.2': "Care e scopul acestui lucru?", // nieuw, nalezen
+    's.askwhy.2': "Care e scopul acestei reguli?", // nieuw, nalezen
     's.askwhy.3': "Acum am priceput. E logic.", // nieuw, nalezen
     'c.askwhy.q': "De ce purtăm vestă aici?", // nieuw, nalezen
     'c.askwhy.a': "Ca să ne vadă bine șoferul.", // nieuw, nalezen
@@ -5307,7 +5307,7 @@ const t: CultureTranslation = {
     'c.because.w': "Cu motivul și ora, șeful poate planifica lucrul. Un telefon scurt înainte să începi e suficient.", // nieuw, nalezen
     'c.safereason': "O regulă de siguranță are un motiv", // nieuw, nalezen
     'c.safereason.b': "Fiecare regulă de siguranță are un motiv: mănuși pentru că cuțitul e ascuțit, mers încet pentru că podeaua e udă. Când știi motivul, ții minte mai bine regula. Explică motivul și unui coleg nou, cu „omdat”. Nu știi de ce există o regulă? Întreabă-l pe șef. Nu sări niciodată peste o regulă doar pentru că e mai repede. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.safereason.p': "Mergi încet, pentru că podeaua e udă.", // nieuw, nalezen
+    'c.safereason.p': "Aici mergem calm, pentru că e alunecos.", // nieuw, nalezen
     'c.safereason.s': "Un coleg nou te întreabă: „Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Ce faci?", // nieuw, nalezen
     'c.safereason.o1': "Îi spui motivul: pot sări bucăți în ochi.", // nieuw, nalezen
     'c.safereason.o2': "Spui: „Asta e regula” și nimic mai mult.", // nieuw, nalezen
@@ -5323,7 +5323,7 @@ const t: CultureTranslation = {
     'c.thatswhy.w': "Poate au căzut mai multe cioburi sau s-a rănit cineva. Când șeful știe ce s-a întâmplat și ce ai făcut, poate verifica restul.", // nieuw, nalezen
     'c.askwhy': "Ai voie să întrebi de ce", // nieuw, nalezen
     'c.askwhy.b': "Aici la lucru ai voie să întrebi „waarom?”. Întreabă calm și prietenos: „Mag ik vragen waarom?” De obicei, șeful îți explică. Nu e nepoliticos: arată că te gândești și tu. Ai o idee mai bună? Spune: „Mag ik een voorstel doen?” Când e vorba de siguranță, fă întâi ce ți se cere, apoi întreabă de ce.", // nieuw, nalezen
-    'c.askwhy.p': "Pot să fac o propunere?", // nieuw, nalezen
+    'c.askwhy.p': "Pot să întreb de ce trebuie făcut așa?", // nieuw, nalezen
     'c.askwhy.s': "Șeful tău spune: „Vanaf morgen beginnen we om zeven uur.” Nu înțelegi de ce. Ce faci?", // nieuw, nalezen
     'c.askwhy.o1': "Întrebi calm: „Mag ik vragen waarom?”", // nieuw, nalezen
     'c.askwhy.o2': "Nu spui nimic și te plângi colegilor.", // nieuw, nalezen
@@ -5381,7 +5381,7 @@ const t: CultureTranslation = {
     'w.verdwalen': "a se rătăci", // nieuw, nalezen
     's.greetvisitor.1': "Bună dimineața, vă pot ajuta?", // nieuw, nalezen
     's.greetvisitor.2': "Liftul e acolo, la capătul holului.", // nieuw, nalezen
-    's.greetvisitor.3': "Nu știu. Vă rog să întrebați la recepție.", // nieuw, nalezen
+    's.greetvisitor.3': "Nu știu. Puteți întreba la recepție.", // nieuw, nalezen
     'c.greetvisitor.q': "Scuzați-mă, unde e sala de ședințe?", // nieuw, nalezen
     'c.greetvisitor.a': "La etajul doi. Luați liftul și apoi faceți la stânga.", // nieuw, nalezen
     'c.greetvisitor': "Un vizitator te întreabă de drum", // nieuw, nalezen
@@ -5400,7 +5400,7 @@ const t: CultureTranslation = {
     'w.levertijd': "termenul de livrare", // nieuw, nalezen
     'w.vandaagnog': "chiar azi", // nieuw, nalezen
     's.checkfirst.1': "Un moment, mă interesez.", // nieuw, nalezen
-    's.checkfirst.2': "Nu știu sigur. Nu promit nimic.", // nieuw, nalezen
+    's.checkfirst.2': "Nu știu sigur. Nu pot să promit asta.", // nieuw, nalezen
     's.checkfirst.3': "Puteți aștepta puțin? Mă întorc imediat.", // nieuw, nalezen
     'c.checkfirst.q': "Poate fi gata chiar azi?", // nieuw, nalezen
     'c.checkfirst.a': "Nu știu sigur. Îl întreb pe șeful meu.", // nieuw, nalezen
@@ -5414,7 +5414,7 @@ const t: CultureTranslation = {
     'c.checkfirst.w': "O promisiune pe care n-o poți ține îl supără pe client mai târziu. Verificarea durează un minut și dă un răspuns adevărat.", // nieuw, nalezen
     'l.complaint': "Un client se plânge", // nieuw, nalezen
     'w.klagen': "a se plânge", // nieuw, nalezen
-    'w.excuses': "scuzele", // nieuw, nalezen
+    'w.excuses': "scuzele („mijn excuses”: îmi pare rău)", // nieuw, nalezen
     'w.ontevreden': "nemulțumit", // nieuw, nalezen
     'w.vervelend': "neplăcut", // nieuw, nalezen
     'w.agressief': "agresiv", // nieuw, nalezen
@@ -5422,8 +5422,8 @@ const t: CultureTranslation = {
     's.complaint.1': "Ce neplăcut pentru dumneavoastră.", // nieuw, nalezen
     's.complaint.2': "Înțeleg nemulțumirea dumneavoastră.", // nieuw, nalezen
     's.complaint.3': "Îi transmit reclamația dumneavoastră șefului meu.", // nieuw, nalezen
-    'c.complaint.q': "E deja a doua oară când ceva merge prost!", // nieuw, nalezen
-    'c.complaint.a': "Ce neplăcut. Îl chem pe șeful meu.", // nieuw, nalezen
+    'c.complaint.q': "E deja a doua oară când ceva a mers prost!", // nieuw, nalezen
+    'c.complaint.a': "Îmi pare rău să aud asta. Îl chem pe șeful meu.", // nieuw, nalezen
     'c.complaint': "Reclamația nu e despre tine", // nieuw, nalezen
     'c.complaint.b': "Un client furios e supărat pe problemă, nu pe tine. Păstrează-ți calmul, ascultă și lasă-l să termine. Spune: „Wat vervelend voor u.” Nu trebuie să rezolvi tu problema: transmite-o șefului. Un client te înjură sau te amenință? Atunci poți să pleci și să chemi ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
     'c.complaint.p': "Îl chem pe șeful meu.", // nieuw, nalezen
@@ -5445,7 +5445,7 @@ const t: CultureTranslation = {
     'c.athome.q': "Cât mai durează?", // nieuw, nalezen
     'c.athome.a': "Cam o oră. După aceea strâng totul frumos.", // nieuw, nalezen
     'c.athome': "Acasă la client ești musafir", // nieuw, nalezen
-    'c.athome.b': "Lucrezi în casa cuiva, de exemplu ca să repari, să faci curat, să livrezi sau să îngrijești? Sună la ușă și spune cine ești și de la ce firmă vii. Arată-ți cardul dacă ți-l cer. Întreabă unde îți poți pune lucrurile. Păstrează locul curat și nu intra în alte camere fără să întrebi. Când ai terminat, arată ce ai făcut și ia-ți la revedere. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.athome.b': "Lucrezi în casa cuiva, de exemplu ca să repari, să faci curat, să livrezi sau să îngrijești? Sună la ușă și spune cine ești și de la ce firmă vii. Arată-ți cardul de firmă, chiar dacă nu ți-l cer. Întreabă unde îți poți pune lucrurile. Păstrează locul curat și nu intra în alte camere fără să întrebi. Când ai terminat, arată ce ai făcut și ia-ți la revedere. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
     'c.athome.p': "Bună dimineața, am venit pentru reparație.", // nieuw, nalezen
     'c.athome.s': "Repari ceva în bucătăria unui client. Trebuie să mergi la toaletă. Ce faci?", // nieuw, nalezen
     'c.athome.o1': "Întrebi politicos dacă o poți folosi.", // nieuw, nalezen

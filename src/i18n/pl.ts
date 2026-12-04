@@ -484,7 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Teraz z pamięci: jak to było po niderlandzku?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Słowa sprzed 2 tygodni lub dawniej: pamiętasz jeszcze {n} z {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Czasownik stoi na miejscu 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Gotowe: heb lub ben na miejscu 2, czasownik na końcu.', // nieuw, nalezen
+    pastRule: 'Gotowe: heb lub ben na miejscu 2, czasownik na końcu. Ben przy czasownikach iść, przyjść i zacząć (gaan, komen, beginnen) oraz gdy zmieniasz miejsce.', // nieuw, nalezen
     playPoints: 'Punkty', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Wszystkie twoje punkty', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Nastrój', // nieuw, nalezen // nagelezen AI 28 nov
