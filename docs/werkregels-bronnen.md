@@ -378,3 +378,40 @@ De precieze bron staat bij elke `// ⚖️ check:` in de code.*
 4. K.2 (België): mag de opvang een koortswerend middel geven zonder voorschrift, met een briefje van
    de ouders?
 5. V.1 (België): moet het medisch attest voor wie met voeding werkt in de les?
+
+## 8. Dieren (4 december 2026)
+
+*Bij [`werkregels-curriculum.md`](werkregels-curriculum.md), deel 10: `r.dieren`
+(`src/content/regels/units/sector3.ts`) en de Belgische versie
+(`src/content/regels/be/units/sector-dieren.ts`). Opgeschreven uit kennis van de regels; de
+overheidssites zijn **niet geopend**. Alles hieronder is dus nog "niet geverifieerd".*
+
+### Nederland
+
+| Les | Bewering (⚖️) | Bron om te checken |
+|---|---|---|
+| D.1 | Mest geeft gassen die je soms niet ruikt en die je in seconden laten flauwvallen. | Arbocatalogus Melkveehouderij en Varkenshouderij (mestgassen); Arbeidsinspectie |
+| D.1 | Nooit in een mestkelder of silo. | Arbobesluit, werken in besloten ruimten — **artikel nakijken** |
+| D.1 | Bij het mixen van mest blijf je uit de stal. | Arbocatalogus Melkveehouderij |
+| D.1 | Beschermende spullen gratis; voorlichting in een taal die je begrijpt. | Arbobesluit art. 8.2 en 8.3; Arbowet art. 8 |
+| D.2 | Een ziek of gewond dier moet zorg krijgen; geen pijn of letsel zonder redelijk doel. | Wet dieren art. 2.1 en 2.2 |
+| D.2 | Alleen de dierenarts beslist over medicijnen. | Wet dieren; Verordening (EU) 2019/6; Besluit diergeneesmiddelen |
+| D.2 | Dierenmishandeling is strafbaar. | Wet dieren art. 8.11 |
+| D.2 | Zwanger: de werkgever moet de risico's bekijken (ook ziektes van dieren). | Arbobesluit art. 1.40 en 1.42; art. 4.85 e.v. (biologische agentia) |
+
+### België
+
+| Les | Bewering (⚖️) | Bron om te checken |
+|---|---|---|
+| D.1 | Mestgassen; nooit in een mestput of silo. | Codex boek VI titel 1; risicoanalyse; Preventagri — **twijfel: welk artikel besloten ruimten regelt** |
+| D.1 | PBM gratis; informatie in een taal die je begrijpt. | Codex boek IX titel 2; Wet welzijn 4 augustus 1996 art. 5; Codex boek I titel 2 |
+| D.2 | Zorg voor een ziek dier; dierenmishandeling strafbaar. | Vlaams Dierenwelzijnswetboek (2024) — **twijfel: datum van inwerkingtreding en artikelen** |
+| D.2 | Alleen de dierenarts beslist over medicijnen. | Verordening (EU) 2019/6; wet 28 augustus 1991 uitoefening diergeneeskunde |
+| D.2 | Zwanger: risico's bekijken met de arbeidsarts. | Codex boek X titel 5 (moederschapsbescherming); boek VII (biologische agentia) |
+
+### Vragen aan de deskundige
+
+1. D.1: welk artikel van het Arbobesluit (en van de Codex) regelt werken in besloten ruimten zoals
+   een mestkelder? En is "nooit" juist, of mag het met meting, vergunning en een wacht?
+2. D.2 (België): geldt het Vlaams Dierenwelzijnswetboek al op 4 december 2026, en met welke artikelen?
+3. D.2: moet de les toxoplasmose en Q-koorts bij naam noemen? Nu staat er "sommige ziektes van dieren".
