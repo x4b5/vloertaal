@@ -555,6 +555,7 @@ export const uiNl: Record<UiKey, UiText> = {
   speakFromMemory: 'Nu uit je hoofd: hoe was het ook alweer?',
   keptNofM: 'Woorden van 2 weken of langer geleden: je wist er nog {n} van de {m}.',
   verbSecond: 'Het werkwoord staat op plek 2.',
+  pastRule: 'Klaar: heb of ben op plek 2, het werkwoord aan het eind.', // nieuw, nalezen
   playPoints: 'Punten',
   playTotal: 'Al je punten',
   sfeer: 'Sfeer',
@@ -602,6 +603,7 @@ export const uiNl: Record<UiKey, UiText> = {
   sceneTitle: 'Luister op de werkvloer',
   sceneIntro: 'Er is lawaai, net als op je werk. Luister. Daarna komen de vragen.',
   buildFront: 'Zet het woord vooraan', // nieuw, nalezen
+  buildPast: 'Klaar! Zeg dat het klaar is', // nieuw, nalezen
   bridgeTitle: 'De werkregels', // nieuw, nalezen
   bridgeText: 'Je kent nu veel Nederlands. Wil je ook de werkregels leren? Dan is alles in het Nederlands.', // nieuw, nalezen
   bridgeGo: 'Ja, laat zien', // nieuw, nalezen

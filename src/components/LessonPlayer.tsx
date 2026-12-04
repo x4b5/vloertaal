@@ -874,7 +874,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     // in a chat the right reply is "your" line (Amina); a built sentence belongs to its speaker.
     const who = answerVoice(ex, lang?.gender);
     // The chosen speed only where its slider is on screen: "Zet het vooraan" (front) has none, so it plays as it is.
-    if (sol.nl) later(answer.correct ? 700 : 450, () => autoSpeak(sol.text, false, 'nl', voiceFor(who), ex.kind === 'build' && !ex.front ? getSpeakSpeed() : 1));
+    if (sol.nl) later(answer.correct ? 700 : 450, () => autoSpeak(sol.text, false, 'nl', voiceFor(who), ex.kind === 'build' && !ex.front && !ex.past ? getSpeakSpeed() : 1));
   }
   checkRef.current = check;
 
@@ -1104,13 +1104,21 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   // language). Explicit rule plus examples beats examples alone (Spada & Tomita 2010); the verb in
   // second place comes in stages (Verhagen 2009). reports/Leerwetenschap en tweede taal.md, voorstel 12.
   const verbAt = feedback && ex.kind === 'build' && ex.front ? ex.front.phrase.trim().split(/\s+/).length : -1;
+  // "Zeg dat het klaar is": the clamp boxed, "heb" or "ben" in place 2 and the verb at the end, with
+  // one line that says so (in the help language too), as "Zet het vooraan" does for its verb.
+  // The done form is the done line's last word; in another right order it may stand elsewhere.
+  const doneWord = ex.kind === 'build' && ex.past ? (ex.sentence.nl.split(' ').at(-1) ?? '').replace(/[.!?]+$/, '') : '';
+  const pastSaid = feedback && doneWord ? (pair?.nl ?? '').split(' ').map((w) => w.replace(/[.!?]+$/, '')) : [];
+  const doneAt = pastSaid.indexOf(doneWord);
+  const clampAt = doneAt > 1 ? [1, doneAt] : [];
+  const marked = (i: number) => i === verbAt || clampAt.includes(i);
   const pairLine = pair && sayable ? (
     <div className="feedback-pair feedback-say">
       <div className="pair-say" dir="ltr">
         {diff ? (
           <span className="pair-tiles" lang="nl">
             {diff.map((t, i) => (
-              <span key={i} className={`ftile ${t.ok ? '' : 'ftile-miss'} ${i === verbAt ? 'ftile-verb' : ''}`}>
+              <span key={i} className={`ftile ${t.ok ? '' : 'ftile-miss'} ${marked(i) ? 'ftile-verb' : ''}`}>
                 {breakable(t.word)}
                 {!t.ok && <span className="sr-only" lang={saidLang(ui('incorrect', lang))}> ({said(ui('incorrect', lang))})</span>}
               </span>
@@ -1118,8 +1126,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
           </span>
         ) : (
           <strong className="pair-nl" lang="nl">
-            {verbAt >= 0
-              ? (pair.nl ?? '').split(' ').map((w, i, all) => <span key={i}>{i === verbAt ? <span className="verb-mark">{w}</span> : breakable(w)}{i < all.length - 1 ? ' ' : ''}</span>)
+            {verbAt >= 0 || clampAt.length
+              ? (pair.nl ?? '').split(' ').map((w, i, all) => <span key={i}>{marked(i) ? <span className="verb-mark">{w}</span> : breakable(w)}{i < all.length - 1 ? ' ' : ''}</span>)
               : breakable(pair.nl ?? '')}
           </strong>
         )}
@@ -1133,6 +1141,12 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         <p className="feedback-verb">
           <NlPair nlFirst nl="Het werkwoord staat op plek 2." nlClass="feedback-verb-nl" text={ui('verbSecond', lang)} />
           <HelpSay text={lang?.ui.verbSecond} lang={lang} />
+        </p>
+      )}
+      {clampAt.length > 0 && (
+        <p className="feedback-verb">
+          <NlPair nlFirst nl="Klaar: heb of ben op plek 2, het werkwoord aan het eind." nlClass="feedback-verb-nl" text={ui('pastRule', lang)} />
+          <HelpSay text={lang?.ui.pastRule} lang={lang} />
         </p>
       )}
     </div>
@@ -1194,7 +1208,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   // list, so the label holds only why it works (feedback of the maker, 2 November). A sentence
   // built right: it stands on the answer line, its meaning and speaker are in the bubble; with
   // "Zet het vooraan" the label stays for the verb on place 2.
-  const builtRight = ex.kind === 'build' && !ex.front && Boolean(answer?.correct) && !answer?.almost;
+  const builtRight = ex.kind === 'build' && !ex.front && !ex.past && Boolean(answer?.correct) && !answer?.almost;
   // "Snap je het?": the sentence, its meaning and what to learn from it are in the exercise itself.
   const answerShown = ex.kind === 'meaning' || ex.kind === 'dutch' || ex.kind === 'listen' || ex.kind === 'chat' || ex.kind === 'situation' || ex.kind === 'snap' || typePick || builtRight;
   const cardless = Boolean(feedback) && !answer?.almost && !ruleFb && !why && answerShown;

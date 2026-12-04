@@ -329,6 +329,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "On demande pour le formulaire : presque, et où signer.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "On demande le nom et le numéro : le nom, et une demande de rappel.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "On demande la dernière visite : quand, et on demande un contrôle.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "J’ai rangé mon poste.", // nieuw, nalezen
+    's.handover.3.past': "J’ai signalé au responsable que j’avais fini.", // nieuw, nalezen
+    's.checklist.1.past': "J’ai tout coché sur la liste de contrôle.", // nieuw, nalezen
+    's.workorder.3.past': "J’ai préparé le matériel.", // nieuw, nalezen
+    's.parcel.1.past': "J’ai scanné chaque colis.", // nieuw, nalezen
+    's.faults.1.past': "J’ai signalé la panne.", // nieuw, nalezen
+    's.report.1.past': "J’ai écrit un rapport sur l’incident.", // nieuw, nalezen
+    's.observing.3.past': "Je l’ai écrit dans le dossier de soins.", // nieuw, nalezen
+    's.privacy.2.past': "Je l’ai transmis à l’infirmière.", // nieuw, nalezen
+    's.sick.3.past': "J’ai appelé le médecin.", // nieuw, nalezen
+    's.illness.1.past': { m: "Je me suis déclaré malade.", f: "Je me suis déclarée malade.", x: "J’ai signalé que je suis malade." }, // nieuw, nalezen
+    's.service.3.past': "J’ai débarrassé la table.", // nieuw, nalezen
+    's.rounds.3.past': "J’ai remis du savon.", // nieuw, nalezen
+    's.plantround.3.past': "J’ai noté la valeur.", // nieuw, nalezen
+    's.hours.2.past': "J’ai travaillé huit heures aujourd’hui.", // nieuw, nalezen
+    's.bike.1.past': { m: "Je suis venu au travail à vélo.", f: "Je suis venue au travail à vélo.", x: "J’ai pris le vélo pour venir au travail." }, // nieuw, nalezen
+    's.carpool.3.past': { m: "Je suis descendu à la gare.", f: "Je suis descendue à la gare.", x: "J’ai quitté la voiture à la gare." }, // nieuw, nalezen
+    's.hours.1.past': "J’ai commencé à sept heures et demie (7 h 30).", // nieuw, nalezen
   },
 };
 

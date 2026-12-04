@@ -484,6 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Acum din memorie: cum era în olandeză?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Cuvinte de acum 2 săptămâni sau mai vechi: încă știai {n} din {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Verbul stă pe locul 2.', // nieuw, nalezen // nagelezen AI 28 nov
+    pastRule: 'Gata: heb sau ben pe locul 2, verbul la sfârșit.', // nieuw, nalezen
     playPoints: 'Puncte', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Toate punctele tale', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Atmosferă', // nieuw, nalezen // nagelezen AI 28 nov
@@ -539,6 +540,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'Ascultă la locul de muncă', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'E zgomot, ca la muncă. Ascultă. Apoi vin întrebările.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'Pune cuvântul marcat la început', // nieuw, nalezen // nagelezen AI 28 nov
+    buildPast: 'Gata! Spune că e gata', // nieuw, nalezen
     bridgeTitle: 'Regulile de muncă', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'Acum știi multă olandeză. Vrei să înveți și regulile de muncă? Atunci totul este în olandeză.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'Da, arată-mi', // nieuw, nalezen // nagelezen AI 28 nov

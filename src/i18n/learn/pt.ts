@@ -329,6 +329,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "Perguntam-te pelo formulário: quase, e onde assinar.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "Pedem o teu nome e número: o teu nome, e um pedido para ligarem de volta.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Perguntam-te pela última consulta: quando, e pedes uma consulta de controlo.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "Arrumei o meu sítio.", // nieuw, nalezen
+    's.handover.3.past': "Avisei o chefe de que terminei.", // nieuw, nalezen
+    's.checklist.1.past': "Assinalei tudo na lista de verificação.", // nieuw, nalezen
+    's.workorder.3.past': "Preparei o material.", // nieuw, nalezen
+    's.parcel.1.past': "Li cada encomenda com o scanner.", // nieuw, nalezen
+    's.faults.1.past': "Comuniquei a avaria.", // nieuw, nalezen
+    's.report.1.past': "Escrevi um relatório do incidente.", // nieuw, nalezen
+    's.observing.3.past': "Escrevi isto no processo de cuidados.", // nieuw, nalezen
+    's.privacy.2.past': "Passei a informação à enfermeira.", // nieuw, nalezen
+    's.sick.3.past': "Liguei ao médico.", // nieuw, nalezen
+    's.illness.1.past': "Liguei para avisar que estou doente.", // nieuw, nalezen
+    's.service.3.past': "Levantei a mesa.", // nieuw, nalezen
+    's.rounds.3.past': "Repus o sabonete.", // nieuw, nalezen
+    's.plantround.3.past': "Escrevi o valor.", // nieuw, nalezen
+    's.hours.2.past': "Hoje trabalhei oito horas.", // nieuw, nalezen
+    's.bike.1.past': "Vim de bicicleta para o trabalho.", // nieuw, nalezen
+    's.carpool.3.past': "Saí na estação.", // nieuw, nalezen
+    's.hours.1.past': "Comecei às sete e meia (7:30).", // nieuw, nalezen
   },
 };
 

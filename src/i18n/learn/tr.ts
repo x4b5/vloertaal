@@ -330,6 +330,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "Form soruluyor: neredeyse, bir de nereye imza atılacağı.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "Adın ve numaran isteniyor: adın, bir de geri arama ricası.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Son ziyaretin soruluyor: ne zaman, bir de bir kontrol istiyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "Yerimi topladım.", // nieuw, nalezen
+    's.handover.3.past': "Amirime işi bitirdiğimi bildirdim.", // nieuw, nalezen
+    's.checklist.1.past': "Kontrol listesindeki her şeyi işaretledim.", // nieuw, nalezen
+    's.workorder.3.past': "Malzemeyi hazırladım.", // nieuw, nalezen
+    's.parcel.1.past': "Her paketi okuttum.", // nieuw, nalezen
+    's.faults.1.past': "Arızayı bildirdim.", // nieuw, nalezen
+    's.report.1.past': "Olayın raporunu yazdım.", // nieuw, nalezen
+    's.observing.3.past': "Bunu bakım dosyasına yazdım.", // nieuw, nalezen
+    's.privacy.2.past': "Bunu hemşireye ilettim.", // nieuw, nalezen
+    's.sick.3.past': "Doktoru aradım.", // nieuw, nalezen
+    's.illness.1.past': "Hasta olduğumu bildirdim.", // nieuw, nalezen
+    's.service.3.past': "Masayı topladım.", // nieuw, nalezen
+    's.rounds.3.past': "Sabunu doldurdum.", // nieuw, nalezen
+    's.plantround.3.past': "Değeri yazdım.", // nieuw, nalezen
+    's.hours.2.past': "Bugün sekiz saat çalıştım.", // nieuw, nalezen
+    's.bike.1.past': "İşe bisikletle gittim.", // nieuw, nalezen
+    's.carpool.3.past': "İstasyonda indim.", // nieuw, nalezen
+    's.hours.1.past': "Yedi buçukta (7.30) başladım.", // nieuw, nalezen
   },
 };
 

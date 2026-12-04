@@ -484,6 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Тепер напам’ять: як це було нідерландською?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Слова, вивчені 2 тижні тому або раніше: ти ще пам’ятаєш {n} з {m}.', // nieuw, nalezen (AI-correctie 28 nov 2026)
     verbSecond: 'Дієслово стоїть на місці 2.', // nieuw, nalezen // nagelezen AI 28 nov
+    pastRule: 'Готово: heb або ben на місці 2, дієслово в кінці.', // nieuw, nalezen
     playPoints: 'Бали', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Усі твої бали', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Настрій', // nieuw, nalezen // nagelezen AI 28 nov
@@ -539,6 +540,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'Слухай на роботі', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'Тут шумно, як на роботі. Слухай. Потім будуть запитання.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'Постав позначене слово на початок', // nieuw, nalezen // nagelezen AI 28 nov
+    buildPast: 'Готово! Скажи, що це вже зроблено', // nieuw, nalezen
     bridgeTitle: 'Правила роботи', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'Ти вже знаєш багато нідерландської. Хочеш також вивчити правила роботи? Тоді все буде нідерландською.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'Так, покажи', // nieuw, nalezen // nagelezen AI 28 nov

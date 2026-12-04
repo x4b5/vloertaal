@@ -331,6 +331,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "ብዛዕባ እቲ ቅጥዒ ተሓቲቱ: ዳርጋ፡ ኣበይ ከም ዝፍረም ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "ስምን ቁጽርን ተሓቲቱ: ስም፡ ተመሊሱ ክድወል ድማ ይሕተት።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "ብዛዕባ ናይ መወዳእታ ምብጻሕ ተሓቲቱ: መዓስ፡ ፍተሻ ድማ ይሕተት።", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "ቦታ ስራሐይ ኣጽሪየዮ።", // nieuw, nalezen
+    's.handover.3.past': "ስራሐይ ከም ዝወዳእኩ ንተቖጻጻሪ ሓቢረዮ።", // nieuw, nalezen
+    's.checklist.1.past': "ኣብ ዝርዝር ምርግጋጽ ንኹሉ ምልክት ገይረሉ።", // nieuw, nalezen
+    's.workorder.3.past': "ነቲ ኣቑሑ ኣዳልየዮ።", // nieuw, nalezen
+    's.parcel.1.past': "ነፍሲ ወከፍ ጥቕሊል ስካን ገይረ።", // nieuw, nalezen
+    's.faults.1.past': "ነቲ ብልሽት ሓቢረ።", // nieuw, nalezen
+    's.report.1.past': "ናይቲ ፍጻመ ጸብጻብ ጺሒፈ።", // nieuw, nalezen
+    's.observing.3.past': "ኣብ ፋይል ክንክን ጺሒፈዮ።", // nieuw, nalezen
+    's.privacy.2.past': "ናብ ነርስ ኣሕሊፈዮ።", // nieuw, nalezen
+    's.sick.3.past': "ናብ ሓኪም ደዊለ።", // nieuw, nalezen
+    's.illness.1.past': { m: "ሕሙም ምዃነይ ሓቢረ።", f: "ሕምምቲ ምዃነይ ሓቢረ።", x: "ሕማመይ ሓቢረ።" }, // nieuw, nalezen
+    's.service.3.past': "ነቲ ጣውላ ኣጽሪየዮ።", // nieuw, nalezen
+    's.rounds.3.past': "ሳሙና መሊአ።", // nieuw, nalezen
+    's.plantround.3.past': "ነቲ ቁጽሪ ጽሒፈዮ።", // nieuw, nalezen
+    's.hours.2.past': "ሎሚ ሸሞንተ ሰዓት ሰሪሐ።", // nieuw, nalezen
+    's.bike.1.past': "ብብሽክለታ ናብ ስራሐይ ከይደ።", // nieuw, nalezen
+    's.carpool.3.past': "ኣብ መደበር ወሪደ።", // nieuw, nalezen
+    's.hours.1.past': "ኣብ ሰዓት 7:30 ጀሚረ።", // nieuw, nalezen
   },
 };
 

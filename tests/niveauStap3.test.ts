@@ -71,15 +71,16 @@ describe('"Zet het vooraan" in the lessons (PROGRESSION.front)', () => {
       const at = unitIndexOf(l);
       for (const seed of [1, 7]) {
         const ex = buildLesson(l, { review: false, seed, speak: true });
-        const fronts = builds(ex).filter((b) => b.front);
+        // "Zet het vooraan" or "Zeg dat het klaar is" (PROGRESSION.past, tests/verledenTijd.test.ts): one of the two.
+        const fronts = builds(ex).filter((b) => b.front || b.past);
         if (at < PROGRESSION.front) { expect(fronts, l.id).toHaveLength(0); continue; }
         expect(fronts, l.id).toHaveLength(1);
         // After the lesson's own sentences, before the chats.
         const k = ex.indexOf(fronts[0]);
-        expect(ex.slice(0, k).filter((e) => e.kind === 'build' && !e.front)).toHaveLength(l.sentences.length);
+        expect(ex.slice(0, k).filter((e) => e.kind === 'build' && !e.front && !e.past)).toHaveLength(l.sentences.length);
         // The picture choice (a "which one is it" with picture cards) made room for it.
         const without = buildLesson(l, { review: false, seed, speak: true, easy: true });
-        expect(builds(without).some((b) => b.front), `${l.id} easy`).toBe(false);
+        expect(builds(without).some((b) => b.front || b.past), `${l.id} easy`).toBe(false);
       }
     }
   });
@@ -221,6 +222,7 @@ describe('a sentence in full order later on (PROGRESSION.buildAll)', () => {
         expect(at, l.id).toBeGreaterThanOrEqual(PROGRESSION.buildAll);
         expect(b.audio).toBeUndefined();
         expect(b.front).toBeUndefined();
+        expect(b.past).toBeUndefined();
       }
     }
     expect(all).toBeGreaterThan(30);

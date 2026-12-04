@@ -483,6 +483,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'حالا از یاد: به هالندی چه بود؟', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'کلمه‌های ۲ هفته پیش یا قدیمی‌تر: هنوز {n} از {m} را می‌دانستید.', // nieuw, nalezen (AI-correctie 28 nov 2026)
     verbSecond: 'فعل در جای دوم است.', // nieuw, nalezen // nagelezen AI 28 nov
+    pastRule: 'تمام شده: heb یا ben در جای دوم، فعل در آخر.', // nieuw, nalezen
     playPoints: 'امتیاز', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'همهٔ امتیازهای شما', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'حال و هوا', // nieuw, nalezen // nagelezen AI 28 nov
@@ -538,6 +539,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'در جای کار گوش کنید', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     sceneIntro: 'مثل جای کار، سر و صدا است. گوش کنید. بعد سوال‌ها می‌آیند.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     buildFront: 'کلمهٔ نشانی‌شده را اول بگذارید', // nieuw, nalezen // nagelezen AI 28 nov
+    buildPast: 'تمام شد! بگویید که کار تمام شده است', // nieuw, nalezen
     bridgeTitle: 'قوانین کار', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'حالا هالندی زیاد می‌دانید. می‌خواهید قوانین کار را هم یاد بگیرید؟ آن وقت همه چیز به هالندی است.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'بلی، نشان بدهید', // nieuw, nalezen // nagelezen AI 28 nov

@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-04',
+    items: [
+      'Nieuwe oefening in de tweede helft van het lespad: "Zeg dat het klaar is". Je ziet een zin die je al kent, zoals "Ik ruim mijn plek op.", en bouwt hem opnieuw als het klaar is: "Ik heb mijn plek opgeruimd." Daarna zie je de regel: heb of ben op plek 2, het werkwoord aan het eind. Zo oefen je afmelden en zeggen wat je gedaan hebt. Een les heeft deze oefening of "Zet het woord vooraan", nooit allebei. De vertalingen zijn nog niet nagekeken; de stemmen volgen, tot dan leest de stem van je telefoon de nieuwe zinnen voor.',
+    ],
+  },
+  {
     date: '2026-11-27',
     items: [
       'Vier nieuwe lessen in bestaande onderwerpen. Feedback en overleg: het functioneringsgesprek. Getallen en gegevens: een formulier invullen (en je BSN alleen waar het hoort). Bellen en appen met je werk: de voicemail en terugbellen. Gezondheid: de tandarts. Bij elke les een tip van "Zo werkt het hier". De vertalingen, de stemmen en de tekeningen volgen. De lessen over het formulier en de tandarts gaan over Nederland: in België staat daar dat het er anders is.',

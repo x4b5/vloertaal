@@ -12,6 +12,7 @@ import { mixLessonFor } from '../src/content/review';
 import { THEMES } from '../src/content/themes';
 import { regionIds } from '../src/content/regio';
 import { kunGlossIds } from '../src/content/kunJeNu';
+import { pastIds } from '../src/content/patterns';
 import { beTaalIds } from '../src/content/taalBe';
 import { klankIds } from '../src/content/klankMond';
 import { translationPending } from '../src/content/translationPending';
@@ -47,6 +48,8 @@ const contentIds = [
   ...regionIds(),
   // "Wat kun je nu?" (src/content/kunJeNu.ts): the can-do sentences of the themes translated so far.
   ...kunGlossIds(),
+  // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+  ...pastIds,
   // The language track in Belgium (src/content/taalBe, docs/taal-belgie.md): its units, lines, tips and shared texts.
   ...beTaalIds(),
   // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.

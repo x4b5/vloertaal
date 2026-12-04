@@ -44,3 +44,63 @@ const byId = new Map(FRONT_LINES.map((f) => [f.id, f]));
 export function frontLine(id: string): FrontLine | undefined {
   return byId.get(id);
 }
+
+/**
+ * "Zeg dat het klaar is" (docs/verleden-tijd.md, 4 December 2026): a sentence of the course in the
+ * present ("Ik ruim mijn plek op."), built again as done ("Ik heb mijn plek opgeruimd."). Dutch
+ * then clamps the sentence: "heb" or "ben" in place 2, the verb at the end; the words between stay.
+ * At work you say what you did all day long (signing off, reporting, handing over), and colleagues
+ * ask it ("Heb je kantoor drie al gedaan?"), while the course's own lines are mostly in the present.
+ *
+ * Only sentences the course already has, so every word but the verb is known. Its meaning changes,
+ * so a done line has an id of its own (`<id>.past`) with its translations (src/i18n/learn/<lang>.ts)
+ * and its own recording (scripts/list-clips.ts). Every line is checked against the course
+ * (tests/verledenTijd.test.ts): the source's words without its verb (`verb`, as it stands there:
+ * "ruim", "op"), then "heb" or "ben" second and the done form of the verb last.
+ *
+ * `nl`: the done line, the verb at the end. `alt`: other right orders (Sentence.alt), if any.
+ */
+export interface PastLine {
+  /** The course line it comes from. */
+  id: string;
+  /** The words of the verb in the course line, in its order ("ruim", "op"): marked there. */
+  verb: string[];
+  nl: string;
+  /** The meaning of the done line (English; the help languages in src/i18n/learn). */
+  en: string;
+  alt?: string[];
+}
+
+export const PAST_LINES: readonly PastLine[] = [
+  { id: 's.handover.1', verb: ['ruim', 'op'], nl: 'Ik heb mijn plek opgeruimd.', en: 'I have tidied up my place.' },
+  { id: 's.handover.3', verb: ['meld', 'af'], nl: 'Ik heb me bij de leidinggevende afgemeld.', en: 'I have signed off with the supervisor.', alt: ['Ik heb me afgemeld bij de leidinggevende.'] },
+  { id: 's.checklist.1', verb: ['vink', 'af'], nl: 'Ik heb alles op de checklist afgevinkt.', en: 'I have ticked off everything on the checklist.', alt: ['Ik heb alles afgevinkt op de checklist.'] },
+  { id: 's.workorder.3', verb: ['leg', 'klaar'], nl: 'Ik heb het materiaal klaargelegd.', en: 'I have put the materials ready.' },
+  { id: 's.parcel.1', verb: ['scan'], nl: 'Ik heb elk pakket gescand.', en: 'I have scanned every parcel.' },
+  { id: 's.faults.1', verb: ['maak'], nl: 'Ik heb een melding van de storing gemaakt.', en: 'I have reported the fault.' },
+  { id: 's.report.1', verb: ['schrijf'], nl: 'Ik heb een rapport van het incident geschreven.', en: 'I have written a report of the incident.' },
+  { id: 's.observing.3', verb: ['schrijf'], nl: 'Ik heb het in het zorgdossier geschreven.', en: 'I have written it in the care file.' },
+  { id: 's.privacy.2', verb: ['geef', 'door'], nl: 'Ik heb het aan de verpleegkundige doorgegeven.', en: 'I have passed it on to the nurse.', alt: ['Ik heb het doorgegeven aan de verpleegkundige.'] },
+  { id: 's.sick.3', verb: ['bel'], nl: 'Ik heb de dokter gebeld.', en: 'I have called the doctor.' },
+  { id: 's.illness.1', verb: ['meld'], nl: 'Ik heb me ziek gemeld.', en: 'I have called in sick.' },
+  { id: 's.service.3', verb: ['ruim', 'af'], nl: 'Ik heb de tafel afgeruimd.', en: 'I have cleared the table.' },
+  { id: 's.rounds.3', verb: ['vul', 'bij'], nl: 'Ik heb de zeep bijgevuld.', en: 'I have refilled the soap.' },
+  { id: 's.plantround.3', verb: ['schrijf', 'op'], nl: 'Ik heb de waarde opgeschreven.', en: 'I have written down the value.' },
+  { id: 's.hours.2', verb: ['werk'], nl: 'Ik heb vandaag acht uur gewerkt.', en: 'I have worked eight hours today.' },
+  { id: 's.bike.1', verb: ['fiets'], nl: 'Ik ben naar mijn werk gefietst.', en: 'I have cycled to work.' },
+  { id: 's.carpool.3', verb: ['stap', 'uit'], nl: 'Ik ben bij het station uitgestapt.', en: 'I have got out at the station.', alt: ['Ik ben uitgestapt bij het station.'] },
+  { id: 's.hours.1', verb: ['begin'], nl: 'Ik ben om half acht begonnen.', en: 'I started at half past seven (7:30).' },
+];
+
+/** The id of a done line: its course line's id with ".past" (its translations and its clip). */
+export const pastId = (id: string) => `${id}.past`;
+
+/** Every id a help language translates for "Zeg dat het klaar is" (tests/i18n.test.ts). */
+export const pastIds: readonly string[] = PAST_LINES.map((p) => pastId(p.id));
+
+const pastById = new Map(PAST_LINES.map((p) => [p.id, p]));
+
+/** The done form of a course line (by its id), if it has one. */
+export function pastLine(id: string): PastLine | undefined {
+  return pastById.get(id);
+}

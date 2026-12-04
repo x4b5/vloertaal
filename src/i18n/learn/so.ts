@@ -326,6 +326,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "Waxaa la weydiiyay foomka: ku dhowaad, iyo halka la saxiixayo.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "Waxaa la weydiistay magaca iyo lambarka: magaca, iyo codsi dib loogu soo waco.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Waxaa la weydiiyay booqashadii ugu dambeysay: goorta, iyo codsi baaritaan.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "Meeshayda waan nadiifiyey.", // nieuw, nalezen
+    's.handover.3.past': "Madaxa waxaan u sheegay inaan dhammeeyey oo aan baxayo.", // nieuw, nalezen
+    's.checklist.1.past': "Wax walba waan ku calaamadiyey liiska hubinta.", // nieuw, nalezen
+    's.workorder.3.past': "Agabka waan diyaariyey.", // nieuw, nalezen
+    's.parcel.1.past': "Baakad kasta waan iskaan gareeyey.", // nieuw, nalezen
+    's.faults.1.past': "Cilladda waan sheegay.", // nieuw, nalezen
+    's.report.1.past': "Warbixin ayaan ka qoray dhacdada.", // nieuw, nalezen
+    's.observing.3.past': "Waxaan ku qoray faylka daryeelka.", // nieuw, nalezen
+    's.privacy.2.past': "Waxaan u gudbiyey kalkaaliyaha caafimaadka.", // nieuw, nalezen
+    's.sick.3.past': "Dhakhtarka waan wacay.", // nieuw, nalezen
+    's.illness.1.past': "Waxaan soo sheegay inaan xanuunsanahay.", // nieuw, nalezen
+    's.service.3.past': "Miiska waan nadiifiyey.", // nieuw, nalezen
+    's.rounds.3.past': "Saabuunta dib ayaan u buuxiyey.", // nieuw, nalezen
+    's.plantround.3.past': "Qiimaha waan qoray.", // nieuw, nalezen
+    's.hours.2.past': "Maanta siddeed saacadood ayaan shaqeeyey.", // nieuw, nalezen
+    's.bike.1.past': "Shaqada waxaan u tegey baaskiil.", // nieuw, nalezen
+    's.carpool.3.past': "Saldhigga ayaan ka degay.", // nieuw, nalezen
+    's.hours.1.past': "Waxaan bilaabay toddobada iyo badhka (7:30).", // nieuw, nalezen
   },
 };
 export default t;

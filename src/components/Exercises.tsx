@@ -7,7 +7,7 @@ import { checkTyped, nextTileOrder, orderLine, sentenceOrders, typoMarks } from 
 import { autoSpeak, autoSpeakAt, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, type SayMode } from '../lib/sayAloud';
 import { dutchUi } from '../lib/track';
-import { allTiles, buildSteps, choicePictures, frontSteps, matchAsked, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
+import { allTiles, buildSteps, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/random';
 import { breakable, sentences, wordSize } from '../lib/dutch';
 import { SpokenWords, useWordLight } from './SpokenWords';
@@ -720,6 +720,26 @@ function FrontLine({ nl, phrase }: { nl: string; phrase: string }) {
 }
 
 /**
+ * The line of "Zeg dat het klaar is" with the words of its verb marked ("Ik **ruim** mijn plek
+ * **op**."), as FrontLine marks the words to put first: bold, on yellow. Each word once, in order.
+ */
+function PastLine({ nl, verb }: { nl: string; verb: readonly string[] }) {
+  const left = verb.map((v) => v.toLowerCase());
+  const parts = nl.split(/(\s+)/);
+  return (
+    <span className="build-front-line" lang="nl" dir="ltr">
+      {parts.map((part, i) => {
+        const word = part.replace(/[.,!?…]+$/, '');
+        const k = left.indexOf(word.toLowerCase());
+        if (!word || k < 0) return part;
+        left.splice(k, 1);
+        return <span key={i}><mark className="build-front-mark">{word}</mark>{part.slice(word.length)}</span>;
+      })}
+    </span>
+  );
+}
+
+/**
  * Build the sentence word by word: for each next place three words (the right one and two
  * others, lib/exercises.ts buildSteps). A right tap puts the word in the sentence; a wrong tap
  * shakes that word with a small cross and the sentence waits. No Check and no taking words
@@ -727,7 +747,10 @@ function FrontLine({ nl, phrase }: { nl: string; phrase: string }) {
  * `ex.all` (later units): all the sentence's tiles at once plus one that does not fit (allTiles),
  * in a fixed place each; a placed tile leaves an empty spot, so nothing jumps. `ex.front` ("Zet
  * het vooraan"): the line as the learner knows it, its front words marked, is in the bubble with
- * its speaker; it is built again with those words first, three words for each place.
+ * its speaker; it is built again with those words first, three words for each place. `ex.past`
+ * ("Zeg dat het klaar is") the same way: the line as the learner knows it, its verb marked, built
+ * again as done ("Ik heb mijn plek opgeruimd."), with "heb" beside "ben" and the verb as it was
+ * beside its done form (pastSteps).
  */
 export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'build'>) {
   // One voice per exercise: the speaker says the words and, when it is done, the whole sentence.
@@ -737,10 +760,14 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
   // goes on in that order, with that order's words offered from then on.
   const orders = useMemo(() => sentenceOrders(ex.sentence), [ex.sentence]);
   // "Zet het vooraan": the old first word and, after the front words, the subject beside the verb (frontSteps).
-  const allSteps = useMemo(() => orders.map((o, k) => (k === 0 && ex.front ? frontSteps(ex.sentence.nl, ex.tiles, ex.front, ex.salt) : buildSteps(k === 0 ? ex.sentence.nl : o.join(' '), ex.tiles, 3, ex.salt))), [ex, orders]);
+  // "Zeg dat het klaar is": "heb" beside "ben", and the verb as it was beside its done form (pastSteps).
+  const allSteps = useMemo(() => orders.map((o, k) => (k === 0 && ex.front ? frontSteps(ex.sentence.nl, ex.tiles, ex.front, ex.salt) : k === 0 && ex.past ? pastSteps(ex.sentence.nl, ex.tiles, ex.past, ex.salt) : buildSteps(k === 0 ? ex.sentence.nl : o.join(' '), ex.tiles, 3, ex.salt))), [ex, orders]);
   const front = ex.front;
+  const past = ex.past;
+  // Either pattern: the line as the learner knows it is in the bubble, with its own speaker.
+  const known = front ?? past;
   // All the tiles at once (never for a sentence by ear or "Zet het vooraan"): each keeps its place.
-  const bank = useMemo(() => (ex.all && !ex.audio && !ex.front ? allTiles(ex.sentence.nl, ex.tiles, ex.salt) : null), [ex]);
+  const bank = useMemo(() => (ex.all && !ex.audio && !ex.front && !ex.past ? allTiles(ex.sentence.nl, ex.tiles, ex.salt) : null), [ex]);
   const [used, setUsed] = useState<number[]>([]);
   const [path, setPath] = useState(0);
   const words = orders[path];
@@ -791,8 +818,8 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
   // building it), and the new sentence once it is built; else the sentence, held back as before.
   // Built in another right order (an `alt`): that order is said, and lit (the owner, 23 November 2026).
   const builtLine = complete ? orderLine(ex.sentence, words) : ex.sentence.nl;
-  const bubbleSay = front ? (complete || locked ? ex.sentence.nl : front.nl) : builtLine;
-  const sayShown = Boolean(front) || byEar || wrongs.length > 0 || complete || locked;
+  const bubbleSay = known ? (complete || locked ? ex.sentence.nl : known.nl) : builtLine;
+  const sayShown = Boolean(known) || byEar || wrongs.length > 0 || complete || locked;
   // The built sentence is played by itself once it is right (src/components/LessonPlayer.tsx): the tile of
   // the word being said lights up, when the tiles are the words of that very line (not another order).
   const lit = useWordLight(bubbleSay, complete && tilesMatchLine(words, bubbleSay));
@@ -834,8 +861,8 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
   return (
     // data-nl: the sentence, for the tap counter (scripts/max3) now that its speaker waits.
     <div className="exercise build-steps" data-nl={ex.sentence.nl}>
-      <Prompt text={ui(front ? 'buildFront' : byEar ? 'buildListen' : 'buildSentence', lang)} />
-      <div className={`speaker speaker-build ${byEar ? 'build-by-ear' : ''} ${front ? 'build-front' : ''}`}>
+      <Prompt text={ui(front ? 'buildFront' : past ? 'buildPast' : byEar ? 'buildListen' : 'buildSentence', lang)} />
+      <div className={`speaker speaker-build ${byEar ? 'build-by-ear' : ''} ${known ? 'build-front' : ''}`}>
         <Speaker who={who} lines={[bubbleSay, ...words]} verdict={verdict} run={run} misses={misses} />
         {/* The meaning, large in the help language, with the sentence's picture word and a
             speaker: hearing the Dutch is the listen-and-build form of the task. */}
@@ -844,12 +871,13 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
               it would give the order away (the words' own speakers stay). */}
           {/* By ear the speaker is the task (large, first); otherwise it is optional, at the end. */}
           {sayShown && byEar && <SpeakButton size="lg" hideText text={bubbleSay} help={lang} voice={voiceFor(who)} />}
-          {pic && !front && <WordPicture className="build-pic" id={pic.id} emoji={pic.emoji} size={56} />}
+          {pic && !known && <WordPicture className="build-pic" id={pic.id} emoji={pic.emoji} size={56} />}
           {front && <FrontLine nl={front.nl} phrase={front.phrase} />}
+          {past && <PastLine nl={past.nl} verb={past.verb} />}
           {(!byEar || complete || locked) && <Bi className="bubble-text build-gloss" text={gloss(ex.sentence.id, ex.sentence.en, lang)} />}
           {/* "Zet het vooraan": the Dutch line as it was is in this bubble, so its speaker stays with it.
               Otherwise the speaker plays the Dutch sentence: it stands with the tiles (answer line). */}
-          {sayShown && !byEar && front && <SpeakButton glyph text={bubbleSay} help={lang} voice={voiceFor(who)} />}
+          {sayShown && !byEar && known && <SpeakButton glyph text={bubbleSay} help={lang} voice={voiceFor(who)} />}
         </div>
       </div>
       {/* The sentence so far (not tappable), with a dashed slot where the next word goes. */}
@@ -863,14 +891,14 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
         {words.slice(0, at).map((w, i) => <span key={i} className={i === lit ? 'tile tile-placed tile-lit' : 'tile tile-placed'}>{breakable(w)}</span>)}
         {!complete && <span className="tile-next" aria-hidden />}
         {/* The replay speaker, at the end of the Dutch sentence. Not read out with the sentence (live region off). */}
-        {sayShown && !byEar && !front && (
+        {sayShown && !byEar && !known && (
           <span className="answer-say" aria-live="off">
             <SpeakButton glyph text={bubbleSay} help={lang} voice={voiceFor(who)} speed={speed} />
           </span>
         )}
       </div>
       {/* Done: the tiles are gone from below, so there is room to slow the voice down and say the sentence along. */}
-      {(complete || locked) && !front && <SpeedSlider lang={lang} />}
+      {(complete || locked) && !known && <SpeedSlider lang={lang} />}
       {/* All the tiles at once (later units): one row per tile, each in its own place; a placed
           one leaves an empty spot of its size. Written small, as at the first place (tileLabel). */}
       {!complete && bank && (

@@ -484,6 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Jetzt aus dem Kopf: Was hieß es auf Niederländisch?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Wörter, die du vor 2 Wochen oder früher gelernt hast: Du wusstest noch {n} von {m}.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     verbSecond: 'Das Verb steht an Stelle 2.', // nieuw, nalezen // nagelezen AI 28 nov
+    pastRule: 'Fertig: heb oder ben an Stelle 2, das Verb am Ende.', // nieuw, nalezen
     playPoints: 'Punkte', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Alle deine Punkte', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Stimmung', // nieuw, nalezen // nagelezen AI 28 nov
@@ -539,6 +540,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'Hör zu bei der Arbeit', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'Es ist laut, wie bei der Arbeit. Hör zu. Dann kommen die Fragen.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'Stell das markierte Wort an den Anfang', // nieuw, nalezen // nagelezen AI 28 nov
+    buildPast: 'Fertig! Sag, dass es erledigt ist', // nieuw, nalezen
     bridgeTitle: 'Die Regeln bei der Arbeit', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'Du kannst jetzt viel Niederländisch. Willst du auch die Regeln bei der Arbeit lernen? Dann ist alles auf Niederländisch.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'Ja, zeig mal', // nieuw, nalezen // nagelezen AI 28 nov

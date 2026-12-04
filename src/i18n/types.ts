@@ -634,6 +634,8 @@ export const uiEn = {
   keptNofM: 'Words from 2 weeks ago or longer: you still knew {n} of {m}.',
   /* "Zet het vooraan" feedback (src/components/LessonPlayer.tsx): the verb boxed, and why. */
   verbSecond: 'The verb is in place 2.',
+  /* "Zeg dat het klaar is" feedback (src/components/LessonPlayer.tsx): the clamp boxed, and why. */
+  pastRule: 'Done: heb or ben in place 2, the verb at the end.',
   /* "Rustig scherm" (Settings › Lessons; src/lib/calm.ts). */
   /* "Spelmodus" (Settings › Lessons, the card on the home; src/lib/play.ts): points, more sound and movement. */
   playPoints: 'Points',
@@ -700,6 +702,8 @@ export const uiEn = {
   sceneIntro: 'There is noise, as at work. Listen. Then come the questions.',
   /* Stap 3: "Zet het vooraan" (a sentence built again with its time or place words first, src/components/Exercises.tsx BuildExercise). */
   buildFront: 'Put the marked word first',
+  /* "Zeg dat het klaar is" (src/components/Exercises.tsx): a known line built again as done. */
+  buildPast: 'Done! Say that it is done',
   /* Stap 3: once, on the home, when most of the language course is done (src/components/BridgeOffer.tsx). */
   bridgeTitle: 'The work rules',
   bridgeText: 'You know a lot of Dutch now. Do you also want to learn the work rules? Then everything is in Dutch.',

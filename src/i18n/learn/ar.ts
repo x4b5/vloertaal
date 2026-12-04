@@ -331,6 +331,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "السؤال عن الاستمارة: تقريباً، وأين التوقيع.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "طلب الاسم والرقم: الاسم، وطلب معاودة الاتصال.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "السؤال عن آخر زيارة: متى، وطلب فحص دوري.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "رتّبتُ مكان عملي.", // nieuw, nalezen
+    's.handover.3.past': "أبلغتُ المشرف بأنني أنهيت العمل.", // nieuw, nalezen
+    's.checklist.1.past': "وضعتُ علامة على كل شيء في قائمة التحقّق.", // nieuw, nalezen
+    's.workorder.3.past': "جهّزتُ المواد.", // nieuw, nalezen
+    's.parcel.1.past': "مسحتُ كل طرد بالماسح الضوئي.", // nieuw, nalezen
+    's.faults.1.past': "أبلغتُ عن العطل.", // nieuw, nalezen
+    's.report.1.past': "كتبتُ تقريراً عن الحادثة.", // nieuw, nalezen
+    's.observing.3.past': "كتبتُ ذلك في ملف الرعاية.", // nieuw, nalezen
+    's.privacy.2.past': "نقلتُ ذلك إلى الممرّضة.", // nieuw, nalezen
+    's.sick.3.past': "اتصلتُ بالطبيب.", // nieuw, nalezen
+    's.illness.1.past': { m: "أبلغتُ أنني مريض.", f: "أبلغتُ أنني مريضة.", x: "أبلغتُ عن مرضي." }, // nieuw, nalezen
+    's.service.3.past': "رفعتُ الأطباق عن الطاولة.", // nieuw, nalezen
+    's.rounds.3.past': "أعدتُ تعبئة الصابون.", // nieuw, nalezen
+    's.plantround.3.past': "سجّلتُ القيمة.", // nieuw, nalezen
+    's.hours.2.past': "عملتُ اليوم ثماني ساعات.", // nieuw, nalezen
+    's.bike.1.past': "ذهبتُ إلى عملي بالدراجة.", // nieuw, nalezen
+    's.carpool.3.past': "نزلتُ عند المحطة.", // nieuw, nalezen
+    's.hours.1.past': "بدأتُ في الساعة السابعة والنصف (7:30).", // nieuw, nalezen
   },
 };
 
