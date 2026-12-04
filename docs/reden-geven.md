@@ -39,6 +39,18 @@ heeft een reden, het probleem én wat je deed melden, en: vragen waarom mag.
 Het onderwerp staat na "Wat is er gebeurd?", achteraan de basisonderwerpen, zodat de volgorde van
 bestaande cursussen niet verandert.
 
+## Kwaliteitsronde (4 december 2026)
+
+Een onafhankelijke review vond geen fouten in de woordvolgorde na *want*, *omdat*, *daarom* en
+*zodat*. Verbeterd:
+
+- *Wat is de bedoeling hiervan?* kan boos klinken; nu: *Wat is de bedoeling van die regel?*
+- *Daarom neem ik even pauze* is nu *Daarom vraag ik om een korte pauze* (je neemt niet zomaar pauze).
+- De tipzin bij "Een regel heeft een reden" is een gewone zin met *omdat* (*We lopen hier rustig,
+  omdat het glad is.*), en de tipzin bij "Mag ik vragen waarom?" past nu bij de situatie (*Mag ik
+  vragen waarom dat zo moet?*).
+- De uitleg hierboven zegt nu wat de vier woorden doen (oorzaak, gevolg, doel).
+
 ## Nog te doen
 
 - De zinnen, woorden, gesprekjes en tipzinnen opnemen in de vier stemmen (`npm run clips`).

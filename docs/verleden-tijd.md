@@ -205,6 +205,18 @@ Xavier: "Doe wat je denkt dat het beste is." Dus:
 3. **was en had.** *was* en *ging* zijn losse woorden in stap 1 (les 3 en 4); *had* nog niet.
 4. **Werkregels.** Blijft zoals het is.
 
+## Kwaliteitsronde (4 december 2026)
+
+Een onafhankelijke review keek alle zinnen en de 18 klaar-zinnen na: *heb* of *ben*, de klaar-vorm
+en de volgorde zijn overal goed. Verbeterd:
+
+- De regel voor *ben* en voor *ge + ik-vorm + d/t* hierboven is vollediger (met *zijn*, *gebeuren*,
+  naar een plek gaan, en *gebeurd* zonder extra *ge*).
+- Na de oefening "Zeg dat het klaar is" zegt de uitleg nu ook wanneer het *ben* is.
+- De tip "Er is iets gebeurd": vertel wat er gebeurd is, *ook als jij het was* (eerst stond er dat je
+  niet hoeft te zeggen wiens fout het is). De beste keuze is nu: maak het veilig, en zeg het.
+- De tip "Klaar of nog niet?" heeft een eigen titel, naast de tip over overdragen.
+
 ## Nog te doen
 
 - De 18 zinnen en de nieuwe losse woorden opnemen in de vier stemmen; ook de woorden, zinnen,

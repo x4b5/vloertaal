@@ -43,6 +43,16 @@ en bij iemand thuis ben je te gast.
 Het onderwerp staat na "Waarom? Een reden geven", achteraan de basisonderwerpen, zodat de volgorde
 van bestaande cursussen niet verandert.
 
+## Kwaliteitsronde (4 december 2026)
+
+Een onafhankelijke review vond geen fouten in de woordvolgorde of de u-vorm. Verbeterd:
+
+- *Ik beloof niets* klonk bot tegen een klant; nu: *Dat kan ik niet beloven.*
+- *Vraag het even bij de receptie* is nu *U kunt het vragen bij de receptie* (beleefder).
+- "Wat vervelend" is in het Engels *I am sorry to hear that* (meeleven), niet *I am sorry* (schuld
+  bekennen).
+- De tip "Bij de klant thuis": laat je pasje altijd zien, ook als de klant er niet om vraagt.
+
 ## Nog te doen
 
 - De zinnen, woorden, gesprekjes en tipzinnen opnemen in de vier stemmen (`npm run clips`).
