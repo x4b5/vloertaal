@@ -351,7 +351,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "On demande si le sol est fait : oui, et ce que tu as fait d’autre.", // nieuw, nalezen
     'c.happened.a.why': "On demande qui l’a vu : toi, et tu l’as déjà signalé.", // nieuw, nalezen
-    'c.yesterday.a.why': "On demande où tu étais : malade, et tu as appelé à temps.", // nieuw, nalezen
+    'c.yesterday.a.why': "On demande où tu étais : malade, et tu as appelé à sept heures.", // nieuw, nalezen
     'c.howwasit.a.why': "On demande comment ça s’est passé : bien, et ce que vous avez fait.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "On te demande pourquoi tu appelles : tu as du retard, et la raison.", // nieuw, nalezen

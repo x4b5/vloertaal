@@ -353,7 +353,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "السؤال هل الأرضية جاهزة: نعم، وما تمّ أيضاً.", // nieuw, nalezen
     'c.happened.a.why': "السؤال مَن رأى ذلك: أنا، والإبلاغ تمّ بالفعل.", // nieuw, nalezen
-    'c.yesterday.a.why': "السؤال عن الغياب أمس: مرض، مع اتصال في الوقت المناسب.", // nieuw, nalezen
+    'c.yesterday.a.why': "السؤال عن الغياب أمس: مرض، مع اتصال في الساعة السابعة.", // nieuw, nalezen
     'c.howwasit.a.why': "السؤال كيف سار العمل: جيداً، وما تمّ فعله.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "السؤال عن سبب الاتصال: تأخير، مع ذكر السبب.", // nieuw, nalezen

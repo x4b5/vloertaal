@@ -352,7 +352,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Zeminin bitip bitmediği soruluyor: evet, ve başka ne yaptığın.", // nieuw, nalezen
     'c.happened.a.why': "Kimin gördüğü soruluyor: sen, ve bunu zaten bildirdin.", // nieuw, nalezen
-    'c.yesterday.a.why': "Nerede olduğun soruluyor: hastaydın ve zamanında aradın.", // nieuw, nalezen
+    'c.yesterday.a.why': "Nerede olduğun soruluyor: hastaydın ve saat yedide aradın.", // nieuw, nalezen
     'c.howwasit.a.why': "Nasıl geçtiği soruluyor: iyi, ve ne yaptığınız.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Neden aradığın soruluyor: geç kalacağını ve sebebini söylemek.", // nieuw, nalezen

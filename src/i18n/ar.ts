@@ -483,7 +483,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'الآن من الذاكرة: كيف كانت بالهولندية؟', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: { m: 'كلمات من قبل أسبوعين أو أكثر: ما زلتَ تعرف {n} من {m}.', f: 'كلمات من قبل أسبوعين أو أكثر: ما زلتِ تعرفين {n} من {m}.', x: 'كلمات من قبل أسبوعين أو أكثر: ما زالت {n} من {m} معروفة.' }, // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'الفعل في المكان الثاني.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'انتهى: heb أو ben في المكان الثاني، والفعل في النهاية.', // nieuw, nalezen
+    pastRule: 'انتهى: heb أو ben في المكان الثاني، والفعل في النهاية. ben مع الذهاب والمجيء والبدء (gaan, komen, beginnen)، وعند الانتقال إلى مكان آخر.', // nieuw, nalezen
     playPoints: 'النقاط', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'كل نقاطك', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'الجو', // nieuw, nalezen // nagelezen AI 28 nov

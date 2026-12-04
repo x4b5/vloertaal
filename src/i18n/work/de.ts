@@ -5214,7 +5214,7 @@ const t: CultureTranslation = {
     's.howwasit.3': "Ich habe eine Stunde auf den Lkw gewartet.", // nieuw, nalezen
     'c.howwasit.q': "Wie ist es heute Morgen gelaufen?", // nieuw, nalezen
     'c.howwasit.a': "Gut. Wir haben hart gearbeitet.", // nieuw, nalezen
-    'c.donetoday': "Sag, was fertig ist und was noch nicht", // nieuw, nalezen
+    'c.donetoday': "Fertig oder noch nicht? Sag es ehrlich", // nieuw, nalezen
     'c.donetoday.b': "Sag am Ende einer Aufgabe oder einer Schicht deinem Vorgesetzten oder dem nächsten Kollegen, was du gemacht hast. Sag auch, was du noch nicht gemacht hast, und warum. „Heb je de vloer al gedaan?“ ist eine normale Frage: Sie brauchen das für die Planung. Es heißt nicht, dass sie dir nicht vertrauen. Antworte ehrlich: „nog niet“ ist besser als ein „ja“, das nicht stimmt.", // nieuw, nalezen
     'c.donetoday.p': "Das habe ich gemacht. Das noch nicht.", // nieuw, nalezen
     'c.donetoday.s': "Dein Vorgesetzter fragt: „Heb je de kantine al gedaan?“ Du hattest noch keine Zeit dafür. Was machst du?", // nieuw, nalezen
@@ -5222,11 +5222,11 @@ const t: CultureTranslation = {
     'c.donetoday.o2': "Sag „ja“, und mach es jetzt schnell.", // nieuw, nalezen
     'c.donetoday.o3': "Sag nichts, und hoffe, dass sie es vergessen.", // nieuw, nalezen
     'c.donetoday.w': "Ein ehrliches „nog niet“ hilft bei der Planung. Ein „ja“, das nicht stimmt, macht später Probleme, für dich und für dein Team.", // nieuw, nalezen
-    'c.happened': "Sag, was passiert ist, nicht wer schuld ist", // nieuw, nalezen
-    'c.happened.b': "Ist bei der Arbeit etwas schiefgegangen? Ist etwas kaputtgegangen oder heruntergefallen, oder ist eine Maschine stehen geblieben? Sag es sofort deinem Vorgesetzten, auch wenn es dein eigener Fehler war. Sag, was passiert ist, wo und wann. Bleib bei den Fakten: Du musst nicht sagen, wer schuld war. Viele Firmen haben ein Formular oder eine App, um es zu melden. Ist jemand verletzt? Hol zuerst Hilfe. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.happened': "Sag, was passiert ist, auch wenn du es warst", // nieuw, nalezen
+    'c.happened.b': "Ist bei der Arbeit etwas schiefgegangen? Ist etwas kaputtgegangen oder heruntergefallen, oder ist eine Maschine stehen geblieben? Sag es sofort deinem Vorgesetzten, auch wenn es dein eigener Fehler war. Bleib bei den Fakten: was passiert ist, wo und wann. Du musst niemandem die Schuld geben. Viele Firmen haben ein Formular oder eine App, um es zu melden. Ist jemand verletzt? Hol zuerst Hilfe. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.happened.p': "Es ist etwas passiert. Können Sie kurz kommen?", // nieuw, nalezen
     'c.happened.s': "Dir ist aus Versehen ein Karton heruntergefallen. Eine Flasche darin ist kaputtgegangen. Niemand hat es gesehen. Was machst du?", // nieuw, nalezen
-    'c.happened.o1': "Sag deinem Vorgesetzten, was passiert ist.", // nieuw, nalezen
+    'c.happened.o1': "Mach die Stelle sicher, und sag es deinem Vorgesetzten.", // nieuw, nalezen
     'c.happened.o2': "Mach es sauber und sag nichts.", // nieuw, nalezen
     'c.happened.o3': "Lass es liegen: Jemand anderes findet es schon.", // nieuw, nalezen
     'c.happened.w': "Jeder macht mal einen Fehler. Wenn du es sagst, kann man ihn beheben, und du zeigst, dass du ehrlich bist. Ein versteckter Fehler wird größer.", // nieuw, nalezen
@@ -5281,18 +5281,18 @@ const t: CultureTranslation = {
     'w.gevolg': "die Folge", // nieuw, nalezen
     's.thatswhy.1': "Auf dem Boden liegt Glas. Deshalb fege ich es sofort auf.", // nieuw, nalezen
     's.thatswhy.2': "Die Maschine verliert Öl. Deshalb schalte ich sie aus.", // nieuw, nalezen
-    's.thatswhy.3': "Ich bin sehr müde. Deshalb mache ich kurz Pause.", // nieuw, nalezen
+    's.thatswhy.3': "Ich bin sehr müde. Deshalb bitte ich um eine kurze Pause.", // nieuw, nalezen
     'c.thatswhy.q': "Warum ist der Flur abgesperrt?", // nieuw, nalezen
     'c.thatswhy.a': "Auf dem Boden ist Öl. Deshalb musst du kurz außen herumgehen.", // nieuw, nalezen
     'l.askwhy': "Darf ich fragen, warum?", // nieuw, nalezen
-    'w.zodat': "damit, sodass", // nieuw, nalezen
+    'w.zodat': "damit, sodass (das Verb kommt ans Ende)", // nieuw, nalezen
     'w.bedoeling': "die Absicht, der Zweck (was jemand erreichen will)", // nieuw, nalezen
     'w.snappen': "kapieren, verstehen", // nieuw, nalezen
     'w.logisch': "logisch, das ergibt Sinn", // nieuw, nalezen
     'w.nut': "der Nutzen, der Sinn (wofür etwas gut ist)", // nieuw, nalezen
     'w.voorstel': "der Vorschlag (eine Idee, die du einbringst)", // nieuw, nalezen
     's.askwhy.1': "Darf ich fragen, warum?", // nieuw, nalezen
-    's.askwhy.2': "Was ist der Zweck davon?", // nieuw, nalezen
+    's.askwhy.2': "Was ist der Zweck dieser Regel?", // nieuw, nalezen
     's.askwhy.3': "Jetzt verstehe ich es. Das ist logisch.", // nieuw, nalezen
     'c.askwhy.q': "Warum tragen wir hier eine Warnweste?", // nieuw, nalezen
     'c.askwhy.a': "Damit der Fahrer uns gut sieht.", // nieuw, nalezen
@@ -5306,7 +5306,7 @@ const t: CultureTranslation = {
     'c.because.w': "Mit dem Grund und der Uhrzeit kann dein Vorgesetzter die Arbeit planen. Ein kurzer Anruf vor Arbeitsbeginn reicht.", // nieuw, nalezen
     'c.safereason': "Eine Sicherheitsregel hat einen Grund", // nieuw, nalezen
     'c.safereason.b': "Jede Sicherheitsregel hat einen Grund: Handschuhe, weil das Messer scharf ist, langsam gehen, weil der Boden nass ist. Wenn du den Grund kennst, merkst du dir die Regel besser. Erklär den Grund auch einem neuen Kollegen, mit „omdat“. Weißt du nicht, warum es eine Regel gibt? Frag deinen Vorgesetzten. Lass nie eine Regel weg, weil es schneller geht. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
-    'c.safereason.p': "Geh langsam, weil der Boden nass ist.", // nieuw, nalezen
+    'c.safereason.p': "Wir gehen hier ruhig, weil es glatt ist.", // nieuw, nalezen
     'c.safereason.s': "Ein neuer Kollege fragt: „Waarom moet ik deze bril op? Ik zie niks gevaarlijks.“ Was machst du?", // nieuw, nalezen
     'c.safereason.o1': "Nenn den Grund: Splitter können ins Auge fliegen.", // nieuw, nalezen
     'c.safereason.o2': "Sag: „Das ist die Regel“, und sonst nichts.", // nieuw, nalezen
@@ -5322,7 +5322,7 @@ const t: CultureTranslation = {
     'c.thatswhy.w': "Vielleicht ist noch mehr Glas heruntergefallen, oder jemand ist verletzt. Wenn dein Vorgesetzter weiß, was passiert ist und was du getan hast, kann er den Rest prüfen.", // nieuw, nalezen
     'c.askwhy': "Nach dem Grund fragen ist erlaubt", // nieuw, nalezen
     'c.askwhy.b': "Bei der Arbeit hier darfst du „waarom?“ fragen. Frag es ruhig und freundlich: „Mag ik vragen waarom?“ Dein Vorgesetzter erklärt es meistens. Das ist nicht unhöflich: Es zeigt, dass du mitdenkst. Hast du eine bessere Idee? Sag: „Mag ik een voorstel doen?“ Wenn es um Sicherheit geht, mach zuerst, was verlangt wird, und frag dann, warum.", // nieuw, nalezen
-    'c.askwhy.p': "Darf ich einen Vorschlag machen?", // nieuw, nalezen
+    'c.askwhy.p': "Darf ich fragen, warum das so gemacht werden muss?", // nieuw, nalezen
     'c.askwhy.s': "Dein Vorgesetzter sagt: „Vanaf morgen beginnen we om zeven uur.“ Du verstehst nicht, warum. Was machst du?", // nieuw, nalezen
     'c.askwhy.o1': "Frag ruhig: „Mag ik vragen waarom?“", // nieuw, nalezen
     'c.askwhy.o2': "Sag nichts, und beschwer dich bei Kollegen.", // nieuw, nalezen
@@ -5380,7 +5380,7 @@ const t: CultureTranslation = {
     'w.verdwalen': "sich verlaufen", // nieuw, nalezen
     's.greetvisitor.1': "Guten Morgen, kann ich Ihnen helfen?", // nieuw, nalezen
     's.greetvisitor.2': "Der Aufzug ist dort, am Ende des Flurs.", // nieuw, nalezen
-    's.greetvisitor.3': "Das weiß ich nicht. Fragen Sie bitte kurz am Empfang.", // nieuw, nalezen
+    's.greetvisitor.3': "Das weiß ich nicht. Sie können am Empfang fragen.", // nieuw, nalezen
     'c.greetvisitor.q': "Entschuldigung, wo ist der Besprechungsraum?", // nieuw, nalezen
     'c.greetvisitor.a': "Im zweiten Stock. Nehmen Sie den Aufzug und gehen Sie dann nach links.", // nieuw, nalezen
     'c.greetvisitor': "Ein Besucher fragt dich nach dem Weg", // nieuw, nalezen
@@ -5399,7 +5399,7 @@ const t: CultureTranslation = {
     'w.levertijd': "die Lieferzeit", // nieuw, nalezen
     'w.vandaagnog': "noch heute", // nieuw, nalezen
     's.checkfirst.1': "Einen Moment, ich frage nach.", // nieuw, nalezen
-    's.checkfirst.2': "Ich weiß es nicht genau. Ich verspreche nichts.", // nieuw, nalezen
+    's.checkfirst.2': "Ich weiß es nicht genau. Das kann ich nicht versprechen.", // nieuw, nalezen
     's.checkfirst.3': "Würden Sie kurz warten? Ich komme gleich zurück.", // nieuw, nalezen
     'c.checkfirst.q': "Kann es heute noch fertig sein?", // nieuw, nalezen
     'c.checkfirst.a': "Das weiß ich nicht genau. Ich frage kurz meinen Vorgesetzten.", // nieuw, nalezen
@@ -5413,7 +5413,7 @@ const t: CultureTranslation = {
     'c.checkfirst.w': "Ein Versprechen, das du nicht halten kannst, macht einen Kunden später wütend. Erst nachfragen dauert eine Minute und gibt eine richtige Antwort.", // nieuw, nalezen
     'l.complaint': "Ein Kunde beschwert sich", // nieuw, nalezen
     'w.klagen': "sich beschweren", // nieuw, nalezen
-    'w.excuses': "die Entschuldigung", // nieuw, nalezen
+    'w.excuses': "die Entschuldigungen („mijn excuses“ = es tut mir leid)", // nieuw, nalezen
     'w.ontevreden': "unzufrieden", // nieuw, nalezen
     'w.vervelend': "ärgerlich, unangenehm", // nieuw, nalezen
     'w.agressief': "aggressiv", // nieuw, nalezen
@@ -5421,8 +5421,8 @@ const t: CultureTranslation = {
     's.complaint.1': "Wie ärgerlich für Sie.", // nieuw, nalezen
     's.complaint.2': "Ich verstehe, dass Sie unzufrieden sind.", // nieuw, nalezen
     's.complaint.3': "Ich gebe Ihre Beschwerde an meinen Vorgesetzten weiter.", // nieuw, nalezen
-    'c.complaint.q': "Das ist schon das zweite Mal, dass es schiefgeht!", // nieuw, nalezen
-    'c.complaint.a': "Das tut mir leid. Ich hole meinen Vorgesetzten dazu.", // nieuw, nalezen
+    'c.complaint.q': "Das ist schon das zweite Mal, dass es schiefgegangen ist!", // nieuw, nalezen
+    'c.complaint.a': "Das tut mir leid zu hören. Ich hole meinen Vorgesetzten dazu.", // nieuw, nalezen
     'c.complaint': "Eine Beschwerde gilt nicht dir", // nieuw, nalezen
     'c.complaint.b': "Ein wütender Kunde ist wütend über das Problem, nicht über dich. Bleib ruhig, hör zu, und lass ihn ausreden. Sag: „Wat vervelend voor u.“ Du musst es nicht selbst lösen: Gib es an deinen Vorgesetzten weiter. Beschimpft oder bedroht dich ein Kunde? Dann darfst du weggehen und Hilfe holen. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.complaint.p': "Ich hole meinen Vorgesetzten dazu.", // nieuw, nalezen
@@ -5444,7 +5444,7 @@ const t: CultureTranslation = {
     'c.athome.q': "Wie lange dauert es noch?", // nieuw, nalezen
     'c.athome.a': "Ungefähr eine Stunde. Danach räume ich alles ordentlich auf.", // nieuw, nalezen
     'c.athome': "Beim Kunden zu Hause bist du Gast", // nieuw, nalezen
-    'c.athome.b': "Arbeitest du bei jemandem zu Hause, zum Beispiel um zu reparieren, zu putzen, zu liefern oder zu pflegen? Klingel, und sag, wer du bist und von welcher Firma du kommst. Zeig deinen Ausweis, wenn man danach fragt. Frag, wo du deine Sachen hinlegen darfst. Halte alles sauber, und geh nicht ohne zu fragen in andere Zimmer. Wenn du fertig bist, zeig, was du gemacht hast, und verabschiede dich. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.athome.b': "Arbeitest du bei jemandem zu Hause, zum Beispiel um zu reparieren, zu putzen, zu liefern oder zu pflegen? Klingel, und sag, wer du bist und von welcher Firma du kommst. Zeig deinen Firmenausweis, auch wenn man nicht danach fragt. Frag, wo du deine Sachen hinlegen darfst. Halte alles sauber, und geh nicht ohne zu fragen in andere Zimmer. Wenn du fertig bist, zeig, was du gemacht hast, und verabschiede dich. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.athome.p': "Guten Morgen, ich komme wegen der Reparatur.", // nieuw, nalezen
     'c.athome.s': "Du reparierst etwas in der Küche eines Kunden. Du musst auf die Toilette. Was machst du?", // nieuw, nalezen
     'c.athome.o1': "Frag höflich, ob du sie benutzen darfst.", // nieuw, nalezen

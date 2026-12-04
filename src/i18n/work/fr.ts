@@ -5214,7 +5214,7 @@ const t: CultureTranslation = {
     's.howwasit.3': "J’ai attendu le camion pendant une heure.", // nieuw, nalezen
     'c.howwasit.q': "Comment ça s’est passé ce matin ?", // nieuw, nalezen
     'c.howwasit.a': "Bien. On a beaucoup travaillé.", // nieuw, nalezen
-    'c.donetoday': "Dis ce qui est fait, et ce qui ne l’est pas encore", // nieuw, nalezen
+    'c.donetoday': "Fini ou pas encore ? Dis-le honnêtement", // nieuw, nalezen
     'c.donetoday.b': "À la fin d’une tâche ou d’un service, dis à ton responsable ou au collègue suivant ce que tu as fait. Dis aussi ce que tu n’as pas encore fait, et pourquoi. « Heb je de vloer al gedaan? » est une question normale : on en a besoin pour le planning. Ça ne veut pas dire qu’on ne te fait pas confiance. Réponds honnêtement : « nog niet » (pas encore) vaut mieux qu’un « ja » (oui) qui n’est pas vrai.", // nieuw, nalezen
     'c.donetoday.p': "Ça, je l’ai fait. Ça, pas encore.", // nieuw, nalezen
     'c.donetoday.s': "Ton responsable demande : « Heb je de kantine al gedaan? » Tu n’as pas encore eu le temps. Que fais-tu ?", // nieuw, nalezen
@@ -5222,11 +5222,11 @@ const t: CultureTranslation = {
     'c.donetoday.o2': "Tu dis « ja », et tu le fais vite maintenant.", // nieuw, nalezen
     'c.donetoday.o3': "Tu ne dis rien, et tu espères qu’on oublie.", // nieuw, nalezen
     'c.donetoday.w': "Un « nog niet » honnête aide le planning. Un « ja » qui n’est pas vrai pose des problèmes plus tard, pour toi et pour ton équipe.", // nieuw, nalezen
-    'c.happened': "Raconte ce qui s’est passé, pas à qui c’est la faute", // nieuw, nalezen
-    'c.happened.b': "Quelque chose s’est mal passé au travail ? Quelque chose s’est cassé ou est tombé, ou une machine s’est arrêtée ? Dis-le tout de suite à ton responsable, même quand c’était ta propre erreur. Dis ce qui s’est passé, où et quand. Reste sur les faits : tu n’as pas à dire à qui c’était la faute. Beaucoup d’entreprises ont un formulaire ou une appli pour le signaler. Quelqu’un est blessé ? Va d’abord chercher de l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.happened': "Raconte ce qui s’est passé, même quand c’était toi", // nieuw, nalezen
+    'c.happened.b': "Quelque chose s’est mal passé au travail ? Quelque chose s’est cassé ou est tombé, ou une machine s’est arrêtée ? Dis-le tout de suite à ton responsable, même quand c’était ta propre erreur. Reste sur les faits : ce qui s’est passé, où et quand. Tu n’as à accuser personne. Beaucoup d’entreprises ont un formulaire ou une appli pour le signaler. Quelqu’un est blessé ? Va d’abord chercher de l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.happened.p': "Il s’est passé quelque chose. Vous pouvez venir un moment ?", // nieuw, nalezen
     'c.happened.s': "Tu as fait tomber une boîte par accident. Une bouteille dedans s’est cassée. Personne ne l’a vu. Que fais-tu ?", // nieuw, nalezen
-    'c.happened.o1': "Tu racontes à ton responsable ce qui s’est passé.", // nieuw, nalezen
+    'c.happened.o1': "Tu rends l’endroit sûr, et tu préviens ton responsable.", // nieuw, nalezen
     'c.happened.o2': "Tu nettoies et tu ne dis rien.", // nieuw, nalezen
     'c.happened.o3': "Tu laisses comme ça : quelqu’un d’autre va le trouver.", // nieuw, nalezen
     'c.happened.w': "Tout le monde fait une erreur de temps en temps. Quand tu le dis, on peut la réparer, et tu montres que tu es honnête. Une erreur cachée devient plus grave.", // nieuw, nalezen
@@ -5281,18 +5281,18 @@ const t: CultureTranslation = {
     'w.gevolg': "le résultat, la conséquence", // nieuw, nalezen
     's.thatswhy.1': "Il y a du verre par terre. C’est pour ça que je le balaie tout de suite.", // nieuw, nalezen
     's.thatswhy.2': "La machine perd de l’huile. C’est pour ça que je l’éteins.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Je suis très fatigué. C’est pour ça que je fais une petite pause.", f: "Je suis très fatiguée. C’est pour ça que je fais une petite pause.", x: "Je n’ai plus d’énergie. C’est pour ça que je fais une petite pause." }, // nieuw, nalezen
+    's.thatswhy.3': { m: "Je suis très fatigué. C’est pour ça que je demande une petite pause.", f: "Je suis très fatiguée. C’est pour ça que je demande une petite pause.", x: "Je n’ai plus d’énergie. C’est pour ça que je demande une petite pause." }, // nieuw, nalezen
     'c.thatswhy.q': "Pourquoi le couloir est fermé ?", // nieuw, nalezen
     'c.thatswhy.a': "Il y a de l’huile par terre. C’est pour ça que tu dois faire le tour.", // nieuw, nalezen
     'l.askwhy': "Je peux demander pourquoi ?", // nieuw, nalezen
-    'w.zodat': "pour que", // nieuw, nalezen
+    'w.zodat': "pour que (le verbe va à la fin)", // nieuw, nalezen
     'w.bedoeling': "l’idée, le but (ce que quelqu’un veut qu’il se passe)", // nieuw, nalezen
     'w.snappen': "piger, comprendre", // nieuw, nalezen
     'w.logisch': "logique, ça a du sens", // nieuw, nalezen
     'w.nut': "l’utilité, l’intérêt (à quoi sert quelque chose)", // nieuw, nalezen
     'w.voorstel': "la proposition (une idée que tu donnes)", // nieuw, nalezen
     's.askwhy.1': "Je peux demander pourquoi ?", // nieuw, nalezen
-    's.askwhy.2': "Quel est le but de ça ?", // nieuw, nalezen
+    's.askwhy.2': "Quel est le but de cette règle ?", // nieuw, nalezen
     's.askwhy.3': "Maintenant je comprends. C’est logique.", // nieuw, nalezen
     'c.askwhy.q': "Pourquoi on porte un gilet ici ?", // nieuw, nalezen
     'c.askwhy.a': "Pour que le chauffeur nous voie bien.", // nieuw, nalezen
@@ -5306,7 +5306,7 @@ const t: CultureTranslation = {
     'c.because.w': "Avec la raison et l’heure, ton responsable peut organiser le travail. Un petit appel avant de commencer suffit.", // nieuw, nalezen
     'c.safereason': "Une règle de sécurité a une raison", // nieuw, nalezen
     'c.safereason.b': "Chaque règle de sécurité a une raison : des gants parce que le couteau est coupant, marcher lentement parce que le sol est mouillé. Quand tu connais la raison, tu te souviens mieux de la règle. Explique aussi la raison à un nouveau collègue, avec “omdat”. Tu ne sais pas pourquoi une règle existe ? Demande à ton responsable. N’ignore jamais une règle pour aller plus vite. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
-    'c.safereason.p': "Marche lentement, parce que le sol est mouillé.", // nieuw, nalezen
+    'c.safereason.p': "Ici, on marche calmement, parce que ça glisse.", // nieuw, nalezen
     'c.safereason.s': "Un nouveau collègue demande : “Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Que fais-tu ?", // nieuw, nalezen
     'c.safereason.o1': "Tu expliques : des éclats peuvent sauter dans les yeux.", // nieuw, nalezen
     'c.safereason.o2': "Tu dis : “C’est la règle”, et rien de plus.", // nieuw, nalezen
@@ -5322,7 +5322,7 @@ const t: CultureTranslation = {
     'c.thatswhy.w': "Peut-être que plus de verre est tombé, ou que quelqu’un est blessé. Quand ton responsable sait ce qui s’est passé et ce que tu as fait, il peut vérifier le reste.", // nieuw, nalezen
     'c.askwhy': "Demander pourquoi, c’est permis", // nieuw, nalezen
     'c.askwhy.b': "Ici, au travail, tu peux demander “waarom?”. Demande-le calmement et gentiment : “Mag ik vragen waarom?” En général, ton responsable va t’expliquer. Ce n’est pas impoli : ça montre que tu réfléchis avec l’équipe. Tu as une meilleure idée ? Dis : “Mag ik een voorstel doen?” Quand il s’agit de sécurité, fais d’abord ce qu’on te demande, puis demande pourquoi.", // nieuw, nalezen
-    'c.askwhy.p': "Je peux faire une proposition ?", // nieuw, nalezen
+    'c.askwhy.p': "Je peux demander pourquoi il faut faire comme ça ?", // nieuw, nalezen
     'c.askwhy.s': "Ton responsable dit : “Vanaf morgen beginnen we om zeven uur.” Tu ne comprends pas pourquoi. Que fais-tu ?", // nieuw, nalezen
     'c.askwhy.o1': "Tu demandes calmement : “Mag ik vragen waarom?”", // nieuw, nalezen
     'c.askwhy.o2': "Tu ne dis rien, et tu te plains aux collègues.", // nieuw, nalezen
@@ -5380,7 +5380,7 @@ const t: CultureTranslation = {
     'w.verdwalen': "se perdre", // nieuw, nalezen
     's.greetvisitor.1': "Bonjour, je peux vous aider ?", // nieuw, nalezen
     's.greetvisitor.2': "L’ascenseur est là-bas, au bout du couloir.", // nieuw, nalezen
-    's.greetvisitor.3': "Je ne sais pas. Demandez à l’accueil, s’il vous plaît.", // nieuw, nalezen
+    's.greetvisitor.3': "Je ne sais pas. Vous pouvez demander à l’accueil.", // nieuw, nalezen
     'c.greetvisitor.q': "Excusez-moi, où est la salle de réunion ?", // nieuw, nalezen
     'c.greetvisitor.a': "Au deuxième étage. Prenez l’ascenseur, puis tournez à gauche.", // nieuw, nalezen
     'c.greetvisitor': "Un visiteur te demande le chemin", // nieuw, nalezen
@@ -5399,7 +5399,7 @@ const t: CultureTranslation = {
     'w.levertijd': "le délai de livraison", // nieuw, nalezen
     'w.vandaagnog': "aujourd’hui même", // nieuw, nalezen
     's.checkfirst.1': "Un instant, je me renseigne.", // nieuw, nalezen
-    's.checkfirst.2': { m: "Je ne suis pas sûr. Je ne promets rien.", f: "Je ne suis pas sûre. Je ne promets rien.", x: "Je n’en ai pas la certitude. Je ne promets rien." }, // nieuw, nalezen
+    's.checkfirst.2': { m: "Je ne suis pas sûr. Je ne peux pas vous le promettre.", f: "Je ne suis pas sûre. Je ne peux pas vous le promettre.", x: "Je n’en ai pas la certitude. Je ne peux pas vous le promettre." }, // nieuw, nalezen
     's.checkfirst.3': "Vous pouvez patienter un instant ? Je reviens tout de suite.", // nieuw, nalezen
     'c.checkfirst.q': "Est-ce que ça peut être prêt aujourd’hui même ?", // nieuw, nalezen
     'c.checkfirst.a': { m: "Je ne suis pas sûr. Je vais demander à mon responsable.", f: "Je ne suis pas sûre. Je vais demander à mon responsable.", x: "Je n’en ai pas la certitude. Je vais demander à mon responsable." }, // nieuw, nalezen
@@ -5413,7 +5413,7 @@ const t: CultureTranslation = {
     'c.checkfirst.w': "Une promesse que tu ne peux pas tenir met le client en colère plus tard. Vérifier d’abord prend une minute et donne une vraie réponse.", // nieuw, nalezen
     'l.complaint': "Un client se plaint", // nieuw, nalezen
     'w.klagen': "se plaindre", // nieuw, nalezen
-    'w.excuses': "les excuses", // nieuw, nalezen
+    'w.excuses': "les excuses (« mijn excuses » = je m’excuse)", // nieuw, nalezen
     'w.ontevreden': "mécontent", // nieuw, nalezen
     'w.vervelend': "embêtant, désagréable", // nieuw, nalezen
     'w.agressief': "agressif", // nieuw, nalezen
@@ -5421,8 +5421,8 @@ const t: CultureTranslation = {
     's.complaint.1': { m: "Je suis désolé pour vous.", f: "Je suis désolée pour vous.", x: "C’est vraiment embêtant pour vous." }, // nieuw, nalezen
     's.complaint.2': "Je comprends votre mécontentement.", // nieuw, nalezen
     's.complaint.3': "Je transmets votre plainte à mon responsable.", // nieuw, nalezen
-    'c.complaint.q': "C’est déjà la deuxième fois que ça se passe mal !", // nieuw, nalezen
-    'c.complaint.a': { m: "Je suis désolé. Je vais chercher mon responsable.", f: "Je suis désolée. Je vais chercher mon responsable.", x: "C’est vraiment embêtant. Je vais chercher mon responsable." }, // nieuw, nalezen
+    'c.complaint.q': "C’est déjà la deuxième fois que ça s’est mal passé !", // nieuw, nalezen
+    'c.complaint.a': "C’est vraiment embêtant pour vous. Je vais chercher mon responsable.", // nieuw, nalezen
     'c.complaint': "Une plainte n’est pas contre toi", // nieuw, nalezen
     'c.complaint.b': "Un client en colère est en colère à cause du problème, pas contre toi. Reste calme, écoute, et laisse-le finir. Dis : “Wat vervelend voor u.” Tu n’as pas à le résoudre toi-même : transmets-le à ton responsable. Un client t’insulte ou te menace ? Alors tu peux partir et aller chercher de l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.complaint.p': "Je vais chercher mon responsable.", // nieuw, nalezen
@@ -5444,7 +5444,7 @@ const t: CultureTranslation = {
     'c.athome.q': "Ça va encore durer combien de temps ?", // nieuw, nalezen
     'c.athome.a': "Environ une heure. Ensuite, je range tout bien.", // nieuw, nalezen
     'c.athome': "Chez un client, tu es en visite", // nieuw, nalezen
-    'c.athome.b': "Tu travailles chez quelqu’un, par exemple pour réparer, nettoyer, livrer ou soigner ? Sonne, et dis qui tu es et de quelle entreprise tu viens. Montre ta carte si on te la demande. Demande où tu peux poser tes affaires. Garde l’endroit propre, et n’entre pas dans d’autres pièces sans demander. Quand tu as fini, montre ce que tu as fait, et dis au revoir. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.athome.b': "Tu travailles chez quelqu’un, par exemple pour réparer, nettoyer, livrer ou soigner ? Sonne, et dis qui tu es et de quelle entreprise tu viens. Montre ta carte d’entreprise, même quand on ne te la demande pas. Demande où tu peux poser tes affaires. Garde l’endroit propre, et n’entre pas dans d’autres pièces sans demander. Quand tu as fini, montre ce que tu as fait, et dis au revoir. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.athome.p': "Bonjour, je viens pour la réparation.", // nieuw, nalezen
     'c.athome.s': "Tu répares quelque chose dans la cuisine d’un client. Tu dois aller aux toilettes. Que fais-tu ?", // nieuw, nalezen
     'c.athome.o1': "Tu demandes poliment si tu peux les utiliser.", // nieuw, nalezen

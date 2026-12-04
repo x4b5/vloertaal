@@ -5215,7 +5215,7 @@ const t: CultureTranslation = {
     's.howwasit.3': "Kamyonu bir saat bekledim.", // nieuw, nalezen
     'c.howwasit.q': "Bu sabah nasıl geçti?", // nieuw, nalezen
     'c.howwasit.a': "İyi. Çok çalıştık.", // nieuw, nalezen
-    'c.donetoday': "Neyin yapıldığını, neyin henüz yapılmadığını söyle", // nieuw, nalezen
+    'c.donetoday': "Bitti mi, daha bitmedi mi? Dürüstçe söyle", // nieuw, nalezen
     'c.donetoday.b': "Bir işin ya da vardiyanın sonunda amirine ya da sonraki iş arkadaşına ne yaptığını anlat. Henüz neyi yapmadığını ve nedenini de söyle. “Heb je de vloer al gedaan?” normal bir sorudur: planlama için buna ihtiyaçları var. Bu, sana güvenmedikleri anlamına gelmez. Dürüst cevap ver: “nog niet”, doğru olmayan bir “ja”dan daha iyidir.", // nieuw, nalezen
     'c.donetoday.p': "Bunu yaptım. Bunu henüz yapmadım.", // nieuw, nalezen
     'c.donetoday.s': "Amirin soruyor: “Heb je de kantine al gedaan?” Henüz buna vaktin olmadı. Ne yaparsın?", // nieuw, nalezen
@@ -5223,11 +5223,11 @@ const t: CultureTranslation = {
     'c.donetoday.o2': "“ja” der ve şimdi hızlıca yaparsın.", // nieuw, nalezen
     'c.donetoday.o3': "Hiçbir şey söylemez ve unutmalarını umarsın.", // nieuw, nalezen
     'c.donetoday.w': "Dürüst bir “nog niet” planlamaya yardım eder. Doğru olmayan bir “ja” sonra hem sana hem ekibine sorun çıkarır.", // nieuw, nalezen
-    'c.happened': "Ne olduğunu anlat, kimin suçu olduğunu değil", // nieuw, nalezen
-    'c.happened.b': "İş yerinde bir şey ters mi gitti? Bir şey kırıldı ya da düştü mü, ya da bir makine mi durdu? Hemen amirine söyle, kendi hatan olsa bile. Ne olduğunu, nerede ve ne zaman olduğunu söyle. Gerçeklere bağlı kal: kimin suçu olduğunu söylemek zorunda değilsin. Birçok şirkette bunu bildirmek için bir form ya da bir uygulama vardır. Biri yaralandı mı? Önce yardım çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.happened': "Ne olduğunu anlat, sen yapmış olsan bile", // nieuw, nalezen
+    'c.happened.b': "İş yerinde bir şey ters mi gitti? Bir şey kırıldı ya da düştü mü, ya da bir makine mi durdu? Hemen amirine söyle, kendi hatan olsa bile. Gerçeklere bağlı kal: ne oldu, nerede ve ne zaman. Kimseyi suçlamak zorunda değilsin. Birçok şirkette bunu bildirmek için bir form ya da bir uygulama vardır. Biri yaralandı mı? Önce yardım çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.happened.p': "Bir şey oldu. Bir dakika gelebilir misiniz?", // nieuw, nalezen
     'c.happened.s': "Yanlışlıkla bir kutu düşürdün. İçindeki bir şişe kırıldı. Kimse görmedi. Ne yaparsın?", // nieuw, nalezen
-    'c.happened.o1': "Amirine ne olduğunu anlatırsın.", // nieuw, nalezen
+    'c.happened.o1': "Güvenli hale getirir, amirine söylersin.", // nieuw, nalezen
     'c.happened.o2': "Temizler ve hiçbir şey söylemezsin.", // nieuw, nalezen
     'c.happened.o3': "Öyle bırakırsın: başka biri bulur.", // nieuw, nalezen
     'c.happened.w': "Herkes bazen hata yapar. Söylediğinde hata düzeltilebilir ve dürüst olduğunu gösterirsin. Saklanan bir hata büyür.", // nieuw, nalezen
@@ -5282,18 +5282,18 @@ const t: CultureTranslation = {
     'w.gevolg': "sonuç", // nieuw, nalezen
     's.thatswhy.1': "Yerde cam var. Bu yüzden onu hemen süpürüyorum.", // nieuw, nalezen
     's.thatswhy.2': "Makine yağ sızdırıyor. Bu yüzden onu kapatıyorum.", // nieuw, nalezen
-    's.thatswhy.3': "Çok yorgunum. Bu yüzden kısa bir mola veriyorum.", // nieuw, nalezen
+    's.thatswhy.3': "Çok yorgunum. Bu yüzden kısa bir mola istiyorum.", // nieuw, nalezen
     'c.thatswhy.q': "Koridor neden kapatıldı?", // nieuw, nalezen
     'c.thatswhy.a': "Yerde yağ var. Bu yüzden etrafından dolaşman gerekiyor.", // nieuw, nalezen
     'l.askwhy': "Nedenini sorabilir miyim?", // nieuw, nalezen
-    'w.zodat': "böylece, -sın diye", // nieuw, nalezen
+    'w.zodat': "böylece, -sın diye (fiil sona gider)", // nieuw, nalezen
     'w.bedoeling': "amaç, niyet (birinin olmasını istediği şey)", // nieuw, nalezen
     'w.snappen': "anlamak, kavramak", // nieuw, nalezen
     'w.logisch': "mantıklı", // nieuw, nalezen
     'w.nut': "fayda, anlam (bir şeyin ne işe yaradığı)", // nieuw, nalezen
     'w.voorstel': "öneri (verdiğin bir fikir)", // nieuw, nalezen
     's.askwhy.1': "Nedenini sorabilir miyim?", // nieuw, nalezen
-    's.askwhy.2': "Bunun amacı ne?", // nieuw, nalezen
+    's.askwhy.2': "Bu kuralın amacı ne?", // nieuw, nalezen
     's.askwhy.3': "Şimdi anladım. Bu mantıklı.", // nieuw, nalezen
     'c.askwhy.q': "Burada neden yelek giyiyoruz?", // nieuw, nalezen
     'c.askwhy.a': "Şoför bizi iyi görsün diye.", // nieuw, nalezen
@@ -5307,7 +5307,7 @@ const t: CultureTranslation = {
     'c.because.w': "Sebebi ve saati bilince amirin işi planlayabilir. İşe başlamadan önce kısa bir telefon yeter.", // nieuw, nalezen
     'c.safereason': "Güvenlik kuralının bir sebebi var", // nieuw, nalezen
     'c.safereason.b': "Her güvenlik kuralının bir sebebi vardır: bıçak keskin olduğu için eldiven, zemin ıslak olduğu için yavaş yürümek. Sebebi bilirsen kuralı daha iyi hatırlarsın. Sebebi yeni bir iş arkadaşına da “omdat” ile açıkla. Bir kuralın neden olduğunu bilmiyor musun? Amirine sor. Daha hızlı diye bir kuralı asla atlama. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.safereason.p': "Yavaş yürü, çünkü zemin ıslak.", // nieuw, nalezen
+    'c.safereason.p': "Burada sakin yürüyoruz, çünkü yer kaygan.", // nieuw, nalezen
     'c.safereason.s': "Yeni bir iş arkadaşın soruyor: “Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Ne yaparsın?", // nieuw, nalezen
     'c.safereason.o1': "Sebebini söylersin: gözüne parça kaçabilir.", // nieuw, nalezen
     'c.safereason.o2': "“Kural bu” dersin, başka bir şey demezsin.", // nieuw, nalezen
@@ -5323,7 +5323,7 @@ const t: CultureTranslation = {
     'c.thatswhy.w': "Belki daha fazla cam düştü ya da biri yaralandı. Amirin ne olduğunu ve senin ne yaptığını bilirse, gerisini kontrol edebilir.", // nieuw, nalezen
     'c.askwhy': "“Neden?” diye sormak serbest", // nieuw, nalezen
     'c.askwhy.b': "Burada işte “waarom?” diye sorabilirsin. Sakin ve kibar bir şekilde sor: “Mag ik vragen waarom?” Amirin genellikle açıklar. Bu kabalık değil: birlikte düşündüğünü gösterir. Daha iyi bir fikrin mi var? Şöyle de: “Mag ik een voorstel doen?” Konu güvenlik olduğunda önce isteneni yap, sonra nedenini sor.", // nieuw, nalezen
-    'c.askwhy.p': "Bir öneride bulunabilir miyim?", // nieuw, nalezen
+    'c.askwhy.p': "Bunun neden böyle yapılması gerektiğini sorabilir miyim?", // nieuw, nalezen
     'c.askwhy.s': "Amirin diyor ki: “Vanaf morgen beginnen we om zeven uur.” Nedenini anlamıyorsun. Ne yaparsın?", // nieuw, nalezen
     'c.askwhy.o1': "Sakince sorarsın: “Mag ik vragen waarom?”", // nieuw, nalezen
     'c.askwhy.o2': "Hiçbir şey demez, iş arkadaşlarına şikâyet edersin.", // nieuw, nalezen
@@ -5381,7 +5381,7 @@ const t: CultureTranslation = {
     'w.verdwalen': "kaybolmak (yolu bulamamak)", // nieuw, nalezen
     's.greetvisitor.1': "Günaydın, size yardımcı olabilir miyim?", // nieuw, nalezen
     's.greetvisitor.2': "Asansör orada, koridorun sonunda.", // nieuw, nalezen
-    's.greetvisitor.3': "Bunu bilmiyorum. Lütfen resepsiyona bir sorun.", // nieuw, nalezen
+    's.greetvisitor.3': "Bunu bilmiyorum. Resepsiyona sorabilirsiniz.", // nieuw, nalezen
     'c.greetvisitor.q': "Affedersiniz, toplantı odası nerede?", // nieuw, nalezen
     'c.greetvisitor.a': "İkinci katta. Asansöre binin, sonra sola dönün.", // nieuw, nalezen
     'c.greetvisitor': "Bir ziyaretçi sana yolu soruyor", // nieuw, nalezen
@@ -5400,7 +5400,7 @@ const t: CultureTranslation = {
     'w.levertijd': "teslim süresi", // nieuw, nalezen
     'w.vandaagnog': "bugün içinde", // nieuw, nalezen
     's.checkfirst.1': "Bir saniye, sorup öğreneyim.", // nieuw, nalezen
-    's.checkfirst.2': "Emin değilim. Hiçbir söz vermiyorum.", // nieuw, nalezen
+    's.checkfirst.2': "Emin değilim. Bunun sözünü veremem.", // nieuw, nalezen
     's.checkfirst.3': "Biraz bekler misiniz? Hemen geri geliyorum.", // nieuw, nalezen
     'c.checkfirst.q': "Bugün içinde hazır olabilir mi?", // nieuw, nalezen
     'c.checkfirst.a': "Emin değilim. Amirime bir sorayım.", // nieuw, nalezen
@@ -5414,7 +5414,7 @@ const t: CultureTranslation = {
     'c.checkfirst.w': "Tutamayacağın bir söz, müşteriyi sonra kızdırır. Önce sormak bir dakika sürer ve doğru bir cevap verir.", // nieuw, nalezen
     'l.complaint': "Bir müşteri şikâyet ediyor", // nieuw, nalezen
     'w.klagen': "şikâyet etmek", // nieuw, nalezen
-    'w.excuses': "özür", // nieuw, nalezen
+    'w.excuses': "özür (“mijn excuses” = özür dilerim)", // nieuw, nalezen
     'w.ontevreden': "memnun değil, hoşnutsuz", // nieuw, nalezen
     'w.vervelend': "can sıkıcı, tatsız", // nieuw, nalezen
     'w.agressief': "saldırgan", // nieuw, nalezen
@@ -5422,8 +5422,8 @@ const t: CultureTranslation = {
     's.complaint.1': "Bunu duyduğuma üzüldüm.", // nieuw, nalezen
     's.complaint.2': "Memnun olmadığınızı anlıyorum.", // nieuw, nalezen
     's.complaint.3': "Şikâyetinizi amirime ileteceğim.", // nieuw, nalezen
-    'c.complaint.q': "Bu zaten ikinci kez ters gidiyor!", // nieuw, nalezen
-    'c.complaint.a': "Çok üzgünüm. Amirimi çağırıyorum.", // nieuw, nalezen
+    'c.complaint.q': "Bu zaten ikinci kez ters gitti!", // nieuw, nalezen
+    'c.complaint.a': "Bunu duyduğuma üzüldüm. Amirimi çağırıyorum.", // nieuw, nalezen
     'c.complaint': "Şikâyet sana karşı değil", // nieuw, nalezen
     'c.complaint.b': "Kızgın bir müşteri sana değil, soruna kızgındır. Sakin kal, dinle ve sözünü bitirmesine izin ver. Şunu söyle: “Wat vervelend voor u.” Sorunu kendin çözmek zorunda değilsin: amirine ilet. Bir müşteri sana küfür ediyor ya da seni tehdit ediyor mu? O zaman uzaklaşabilir ve yardım çağırabilirsin. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.complaint.p': "Amirimi çağırıyorum.", // nieuw, nalezen
@@ -5445,7 +5445,7 @@ const t: CultureTranslation = {
     'c.athome.q': "Daha ne kadar sürecek?", // nieuw, nalezen
     'c.athome.a': "Yaklaşık bir saat. Sonra her yeri düzgünce toplayacağım.", // nieuw, nalezen
     'c.athome': "Müşterinin evinde misafirsin", // nieuw, nalezen
-    'c.athome.b': "Birinin evinde mi çalışıyorsun, örneğin tamir, temizlik, teslimat ya da bakım için? Zili çal ve kim olduğunu ve hangi şirketten geldiğini söyle. İsterlerse kartını göster. Eşyalarını nereye koyabileceğini sor. Ortalığı temiz tut ve sormadan başka odalara girme. İşin bitince ne yaptığını göster ve hoşça kal de. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.athome.b': "Birinin evinde mi çalışıyorsun, örneğin tamir, temizlik, teslimat ya da bakım için? Zili çal ve kim olduğunu ve hangi şirketten geldiğini söyle. Şirket kartını göster, istemeseler bile. Eşyalarını nereye koyabileceğini sor. Ortalığı temiz tut ve sormadan başka odalara girme. İşin bitince ne yaptığını göster ve hoşça kal de. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.athome.p': "Günaydın, tamir için geldim.", // nieuw, nalezen
     'c.athome.s': "Bir müşterinin mutfağında bir şey tamir ediyorsun. Tuvalete gitmen gerekiyor. Ne yaparsın?", // nieuw, nalezen
     'c.athome.o1': "Kullanabilir miyim diye kibarca sorarsın.", // nieuw, nalezen
