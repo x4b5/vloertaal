@@ -5469,7 +5469,7 @@ const t: CultureTranslation = {
     'c.feeding.b': "Ein Tier kann eine Weile ohne Futter sein, aber nicht ohne Wasser. Schau bei jeder Runde nach jeder Tränke, auch wenn es kalt ist. Ist eine Tränke leer, schmutzig oder kaputt? Füll oder putz sie sofort, und sag deinem Vorgesetzten, wenn eine kaputt ist. Kommt ein Tier nicht zum Fressen? Schreib es auf und sag es. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.feeding.p': "Die Tränke ist kaputt. Wer kann sie reparieren?", // nieuw, nalezen
     'c.feeding.s': "Bei deiner Runde siehst du, dass eine Tränke im Kälberstall kein Wasser gibt. Deine Schicht endet in zehn Minuten. Was machst du?", // nieuw, nalezen
-    'c.feeding.o1': "Sag es deinem Vorgesetzten, bevor du gehst.", // nieuw, nalezen
+    'c.feeding.o1': "Gib ihnen anders Wasser und sag es deinem Vorgesetzten.", // nieuw, nalezen
     'c.feeding.o2': "Lass es, die nächste Schicht sieht es schon.", // nieuw, nalezen
     'c.feeding.o3': "Gib den Kälbern morgen früh Wasser.", // nieuw, nalezen
     'c.feeding.w': "Tiere ohne Wasser leiden schon nach wenigen Stunden. Eine kurze Nachricht, bevor du gehst, sorgt dafür, dass es heute noch jemand repariert.", // nieuw, nalezen
@@ -5484,9 +5484,9 @@ const t: CultureTranslation = {
     's.mucking.2': "Geh nie in den Güllekeller.", // nieuw, nalezen
     's.mucking.3': "Vorsicht, der Traktor fährt rückwärts.", // nieuw, nalezen
     'c.mucking.q': "Warum sind alle Türen offen?", // nieuw, nalezen
-    'c.mucking.a': "Wir rühren die Gülle auf. Dann kommt gefährliches Gas heraus.", // nieuw, nalezen
+    'c.mucking.a': "Wir rühren gleich die Gülle auf. Dann kommt gefährliches Gas heraus. Bleib draußen.", // nieuw, nalezen
     'c.mucking': "Güllegas: draußen bleiben", // nieuw, nalezen
-    'c.mucking.b': "Gülle gibt Gase ab. Manche kannst du nicht riechen, und sie können dich in Sekunden ohnmächtig machen. Geh nie in einen Güllekeller, einen Gülletank oder ein geschlossenes Silo, auch nicht, um jemandem zu helfen. Wenn die Gülle aufgerührt wird, bleib aus dem Stall, und mach die Türen auf. Fällt jemand bei der Gülle um? Geh ihm nicht nach: Ruf um Hilfe. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.mucking.b': "Gülle gibt Gase ab. Manche kannst du nicht riechen, und sie können dich in Sekunden ohnmächtig machen. Geh nie in einen Güllekeller, einen Gülletank oder ein geschlossenes Silo, auch nicht, um jemandem zu helfen. Bevor die Gülle aufgerührt wird, mach die Türen auf und geh aus dem Stall. Bleib draußen, bis es fertig ist. Fällt jemand bei der Gülle um? Geh ihm nicht nach: Ruf um Hilfe. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.mucking.p': "Da liegt jemand bei der Güllegrube. Ruf 112 an!", // nieuw, nalezen
     'c.mucking.s': "Einem Kollegen fällt sein Handy in den Güllekeller. Er bittet dich, die Leiter zu halten, während er hineinsteigt. Was machst du?", // nieuw, nalezen
     'c.mucking.o1': "Sag Nein, und sag es deinem Vorgesetzten.", // nieuw, nalezen
@@ -5546,7 +5546,7 @@ const t: CultureTranslation = {
     's.kennel.3': "Mach die Käfigtür gut zu.", // nieuw, nalezen
     'c.kennel.q': "Welcher Hund muss noch raus?", // nieuw, nalezen
     'c.kennel.a': "Max. Nimm eine kurze Leine, er zieht stark.", // nieuw, nalezen
-    'c.kennel': "Jede Tür zweimal prüfen", // nieuw, nalezen
+    'c.kennel': "Jede Tür schließen, zweimal prüfen", // nieuw, nalezen
     'c.kennel.b': "Ein Tier, das entkommt, kann sich verlaufen, sich auf der Straße verletzen oder mit einem anderen Tier kämpfen. Schließ jeden Käfig, jeden Zwinger und jedes Tor hinter dir, auch wenn du nur kurz weg bist. Prüf es zweimal: Ist der Riegel wirklich zu? Ist ein Tier entkommen? Sag es sofort einem Kollegen, und lauf ihm nicht nach: Dann läuft es oft noch weiter weg. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.kennel.p': "Ein Hund ist entlaufen!", // nieuw, nalezen
     'c.kennel.s': "Du bringst einen Hund zurück in seinen Zwinger. Im Büro klingelt das Telefon. Was machst du?", // nieuw, nalezen
@@ -5567,8 +5567,8 @@ const t: CultureTranslation = {
     'c.animalsafe.q': "Darf ich die Katze streicheln?", // nieuw, nalezen
     'c.animalsafe.a': "Lieber nicht. Sie hat Angst und kratzt schnell.", // nieuw, nalezen
     'c.animalsafe': "Biss oder Kratzer: immer melden", // nieuw, nalezen
-    'c.animalsafe.b': "Auch ein freundliches Tier kann beißen, kratzen oder treten, wenn es Angst oder Schmerzen hat. Beweg dich ruhig, sprich leise, und komm von der Seite, nie von hinten. Wurdest du gebissen oder gekratzt? Wasch die Wunde mit Wasser und Seife, und sag es deinem Vorgesetzten. Eine kleine Wunde kann sich entzünden, also geh zum Arzt, wenn sie anschwillt, wehtut oder rot wird. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
-    'c.animalsafe.p': "Ich bin gebissen worden. Ich habe es sauber gemacht.", // nieuw, nalezen
+    'c.animalsafe.b': "Auch ein freundliches Tier kann beißen, kratzen oder treten, wenn es Angst oder Schmerzen hat. Beweg dich ruhig, sprich leise, und komm von der Seite, nie von hinten. Wurdest du gebissen oder gekratzt? Wasch die Wunde mit Wasser und Seife, und sag es deinem Vorgesetzten. Ging ein Biss durch die Haut? Ruf noch am selben Tag den Arzt an. Ein Kratzer: Geh zum Arzt, wenn er anschwillt, wehtut oder rot wird. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.animalsafe.p': "Ich bin gebissen worden. Ich habe die Wunde gewaschen.", // nieuw, nalezen
     'c.animalsafe.s': "Eine Katze kratzt dich an der Hand. Es blutet ein bisschen. Du hast viel Arbeit. Was machst du?", // nieuw, nalezen
     'c.animalsafe.o1': "Wasch es gut, und sag es deinem Vorgesetzten.", // nieuw, nalezen
     'c.animalsafe.o2': "Ignorier es, es ist nur ein Kratzer.", // nieuw, nalezen
@@ -5582,10 +5582,10 @@ const t: CultureTranslation = {
     'w.apartzetten': "getrennt unterbringen", // nieuw, nalezen
     'w.gedrag': "das Verhalten", // nieuw, nalezen
     's.sickanimal.1': "Dieser Hund hinkt.", // nieuw, nalezen
-    's.sickanimal.2': "Die Katze frisst nicht. Ich rufe den Tierarzt an.", // nieuw, nalezen
+    's.sickanimal.2': "Die Katze frisst nicht. Soll der Tierarzt kommen?", // nieuw, nalezen
     's.sickanimal.3': "Bring das kranke Tier getrennt unter.", // nieuw, nalezen
     'c.sickanimal.q': "Was ist mit Bello?", // nieuw, nalezen
-    'c.sickanimal.a': "Er frisst nicht und liegt den ganzen Tag. Ich habe es aufgeschrieben.", // nieuw, nalezen
+    'c.sickanimal.a': "Er frisst nicht und liegt den ganzen Tag still. Ich habe es aufgeschrieben.", // nieuw, nalezen
     'c.sickanimal': "Sag, was du siehst", // nieuw, nalezen
     'c.sickanimal.b': "Du siehst die Tiere jeden Tag, also merkst du oft als Erster, dass etwas nicht stimmt. Frisst ein Tier weniger, hinkt es, liegt es still oder verhält es sich anders? Schreib auf, was du siehst, welches Tier und seit wann. Sag es deinem Vorgesetzten oder dem Tierarzt. Gib nie selbst Medikamente, auch keine, die einem anderen Tier geholfen haben. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.sickanimal.p': "Nummer 12 frisst seit heute Morgen nicht.", // nieuw, nalezen
@@ -5630,7 +5630,7 @@ const t: CultureTranslation = {
     'c.buffet.a': "Ja, ich bringe sofort eine neue Kaffeekanne.", // nieuw, nalezen
     'c.buffet': "Gäste zuerst, auch im Flur", // nieuw, nalezen
     'c.buffet.b': "Im Hotel kommen die Gäste zuerst: im Flur, im Aufzug und am Buffet. Bleib stehen, tritt zur Seite und grüß sie: „Goedemorgen“. Sprich nicht laut mit Kollegen oder am Telefon, wo Gäste dich hören können. Halte das Buffet voll und ordentlich, und räum leeres Geschirr sofort weg. Iss nicht selbst vom Buffet, außer dein Vorgesetzter sagt, dass du darfst. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
-    'c.buffet.p': "Guten Morgen. Ich fülle es sofort auf.", // nieuw, nalezen
+    'c.buffet.p': "Guten Morgen. Bitte, nach Ihnen.", // nieuw, nalezen
     'c.buffet.s': "Du trägst ein volles Tablett durch einen engen Flur. Ein Gast kommt dir entgegen. Was machst du?", // nieuw, nalezen
     'c.buffet.o1': "Bleib stehen, tritt zur Seite und grüß den Gast.", // nieuw, nalezen
     'c.buffet.o2': "Geh schnell weiter, das Tablett ist schwer.", // nieuw, nalezen
@@ -5650,12 +5650,12 @@ const t: CultureTranslation = {
     'c.linen.a': "Da ist ein Fleck drin. Das geben wir keinem Gast.", // nieuw, nalezen
     'c.linen': "Nasse Wäsche ist schwer", // nieuw, nalezen
     'c.linen.b': "Eine Ladung nasse Laken und Handtücher kann schwerer sein, als du denkst. Benutz den Wagen, und füll ihn nicht zu hoch: Du musst darüber sehen können. Geh in die Knie, wenn du Wäsche aus einer Maschine nimmst. Steck nie die Hand in eine Maschine, die sich noch dreht. Ein Laken mit Fleck oder Loch kommt in einen eigenen Sack, nicht zurück in ein Zimmer. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
-    'c.linen.p': "Kannst du kurz helfen? Dieser Wagen ist zu schwer.", // nieuw, nalezen
+    'c.linen.p': "Der Wagen ist zu voll. Ich gehe zweimal.", // nieuw, nalezen
     'c.linen.s': "Der Wäschewagen ist sehr voll, und du kannst nicht darüber sehen. Der Aufzug ist am Ende des Flurs. Was machst du?", // nieuw, nalezen
     'c.linen.o1': "Nimm etwas herunter, und geh zweimal.", // nieuw, nalezen
     'c.linen.o2': "Schieb ihn trotzdem, langsam und vorsichtig.", // nieuw, nalezen
     'c.linen.o3': "Zieh ihn hinter dir her, damit du siehst.", // nieuw, nalezen
-    'c.linen.w': "Ein Wagen, über den du nicht sehen kannst, kann einen Gast oder Kollegen treffen. Zwei Fahrten dauern ein paar Minuten; ein Unfall dauert viel länger.", // nieuw, nalezen
+    'c.linen.w': "Ein Wagen, über den du nicht sehen kannst, kann einen Gast oder Kollegen treffen. Ziehen ist nicht besser: Es ist schlecht für deinen Rücken, und du siehst nicht, was hinter dir ist. Zwei Fahrten dauern ein paar Minuten; ein Unfall dauert viel länger.", // nieuw, nalezen
     'l.knock': "Erst anklopfen", // nieuw, nalezen
     'w.aankloppen': "anklopfen", // nieuw, nalezen
     'w.nietstoren': "bitte nicht stören (Türschild)", // nieuw, nalezen
@@ -5664,8 +5664,8 @@ const t: CultureTranslation = {
     'w.sleutelkaart': "die Schlüsselkarte", // nieuw, nalezen
     'w.later': "später", // nieuw, nalezen
     's.knock.1': "Klopf zweimal an, und sag, wer du bist.", // nieuw, nalezen
-    's.knock.2': "Steht „Bitte nicht stören“ an der Tür? Dann geh nicht hinein.", // nieuw, nalezen
-    's.knock.3': "Meine Schlüsselkarte funktioniert an diesem Zimmer nicht.", // nieuw, nalezen
+    's.knock.2': "Hängt das Schild „Bitte nicht stören“ an der Tür? Dann geh nicht hinein.", // nieuw, nalezen
+    's.knock.3': "Meine Schlüsselkarte funktioniert an dieser Tür nicht.", // nieuw, nalezen
     'c.knock.q': "Können Sie mein Zimmer später machen?", // nieuw, nalezen
     'c.knock.a': "Natürlich. Wann passt es Ihnen?", // nieuw, nalezen
     'c.knock': "Klopfen, warten, sagen, wer du bist", // nieuw, nalezen
@@ -5713,10 +5713,10 @@ const t: CultureTranslation = {
     'c.campsite.b': "Auf einem Campingplatz oder in einem Ferienpark sind die Gäste entspannt, und manchmal laut. Sei freundlich, aber die Hausregeln gelten für alle: nachts Ruhe, keine Autos auf dem Rasen, Müll in die Container. Lass dich nicht auf einen Streit ein. Erklär die Regel ruhig, und ruf einen Kollegen oder den Sicherheitsdienst, wenn ein Gast nicht hört. Geh nachts nie allein zu einer lauten Gruppe. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.campsite.p': "Würden Sie die Musik etwas leiser machen? Es ist Nachtruhe.", // nieuw, nalezen
     'c.campsite.s': "Um halb zwölf in der Nacht spielt eine Gruppe Gäste laute Musik. Andere Gäste beschweren sich bei dir. Was machst du?", // nieuw, nalezen
-    'c.campsite.o1': "Bitte freundlich, sonst ruf den Sicherheitsdienst.", // nieuw, nalezen
+    'c.campsite.o1': "Geh mit einem Kollegen hin, und bitte freundlich.", // nieuw, nalezen
     'c.campsite.o2': "Schalte ihre Musik einfach selbst aus.", // nieuw, nalezen
     'c.campsite.o3': "Warte ab, sie hören schon von selbst auf.", // nieuw, nalezen
-    'c.campsite.w': "Eine freundliche Bitte hilft oft. Wenn nicht, übernimmt der Sicherheitsdienst: Das ist seine Aufgabe, kein Streit für dich.", // nieuw, nalezen
+    'c.campsite.w': "Eine freundliche Bitte hilft oft, und mit einem Kollegen bist du nicht allein. Wenn es weitergeht, übernimmt der Sicherheitsdienst: Das ist seine Aufgabe, kein Streit für dich.", // nieuw, nalezen
     'l.themepark': "An der Attraktion", // nieuw, nalezen
     'w.attractie': "die Attraktion (Fahrgeschäft)", // nieuw, nalezen
     'w.wachtrij': "die Warteschlange", // nieuw, nalezen
@@ -5770,13 +5770,13 @@ const t: CultureTranslation = {
     'c.lostchild.q': "Ich sehe meinen Sohn nicht mehr!", // nieuw, nalezen
     'c.lostchild.a': "Bleiben Sie ruhig. Was hat er an? Ich melde es sofort.", // nieuw, nalezen
     'c.lostchild': "Ein verlaufenes Kind: bleiben, beschreiben, melden", // nieuw, nalezen
-    'c.lostchild.b': "Ein Kind, das sich verlaufen hat, hat Angst. Bleib bei dem Kind, geh auf seine Höhe und sprich ruhig. Geh nicht allein mit dem Kind weg, und verlass nie den Park oder das Gelände. Ruf über Funk den Treffpunkt oder deinen Vorgesetzten. Sag, wie das Kind aussieht: Alter, Kleidung, Haarfarbe. Bei Eltern, die ein Kind suchen: Frag dasselbe, und melde es sofort. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.lostchild.b': "Ein Kind, das sich verlaufen hat, hat Angst. Bleib bei dem Kind, geh auf seine Höhe und sprich ruhig. Melde es zuerst: Ruf über Funk den Treffpunkt oder deinen Vorgesetzten. Dann tu, was sie sagen: Oft bringst du das Kind über belebte Wege zum Treffpunkt. Verlass nie mit einem Kind den Park oder das Gelände. Sag, wie das Kind aussieht: Alter, Kleidung, Haarfarbe. Bei Eltern, die ein Kind suchen: Frag dasselbe, und melde es sofort. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.lostchild.p': "Ich habe ein Kind gefunden, einen Jungen von etwa fünf, mit einer roten Jacke.", // nieuw, nalezen
     'c.lostchild.s': "Am Karussell weint ein kleines Mädchen. Sie findet ihre Mutter nicht. Was machst du?", // nieuw, nalezen
     'c.lostchild.o1': "Bleib bei ihr, und ruf den Treffpunkt.", // nieuw, nalezen
     'c.lostchild.o2': "Nimm sie an die Hand und such im Park.", // nieuw, nalezen
     'c.lostchild.o3': "Sag ihr, sie soll hier warten, und geh suchen.", // nieuw, nalezen
-    'c.lostchild.w': "Die Eltern suchen auch. Wenn du bleibst, wo du bist, und es meldest, bringt der Park sie am schnellsten zusammen.", // nieuw, nalezen
+    'c.lostchild.w': "Die Eltern suchen auch. Melde es zuerst: Dann weiß der Park Bescheid und schickt die Eltern an denselben Ort.", // nieuw, nalezen
   },
 };
 

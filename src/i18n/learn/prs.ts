@@ -369,7 +369,7 @@ const t: CultureTranslation = {
     'c.athome.a.why': "پرسیده شد که چقدر وقت می‌گیرد: تقریباً یک ساعت، و یک ختم مرتب.", // nieuw, nalezen
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
     'c.feeding.a.why': "پرسیده شد که غذا داده شده: بلی، و آبخورها هم کنترول شده.", // nieuw, nalezen
-    'c.mucking.a.why': "پرسیده شد که چرا دروازه‌ها باز است: مخلوط کردن پارو گاز می‌دهد.", // nieuw, nalezen
+    'c.mucking.a.why': "پرسیده شد که چرا دروازه‌ها باز است: مخلوط کردن پارو گاز می‌دهد، پس بیرون بمانید.", // nieuw, nalezen
     'c.milking.a.why': "پرسیده شد که کدام گاو: نمبر، و اینکه شیرش بیرون می‌ماند.", // nieuw, nalezen
     'c.farmhygiene.a.why': "پرسیده شد که یک دوست نگاه کرده می‌تواند: نه، و چرا.", // nieuw, nalezen
     'c.kennel.a.why': "پرسیده شد که کدام سگ: نام، و کدام ریسمان را بگیرید.", // nieuw, nalezen

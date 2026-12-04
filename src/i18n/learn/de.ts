@@ -369,7 +369,7 @@ const t: CultureTranslation = {
     'c.athome.a.why': "Gefragt, wie lange es dauert: etwa eine Stunde, und alles ordentlich zum Schluss.", // nieuw, nalezen
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
     'c.feeding.a.why': "Gefragt, ob sie gefüttert sind: ja, und die Tränken kontrolliert.", // nieuw, nalezen
-    'c.mucking.a.why': "Gefragt, warum die Türen offen sind: Aufrühren macht Gas.", // nieuw, nalezen
+    'c.mucking.a.why': "Gefragt, warum die Türen offen sind: Aufrühren macht Gas, also draußen bleiben.", // nieuw, nalezen
     'c.milking.a.why': "Gefragt, welche Kuh: die Nummer, und ihre Milch bleibt draußen.", // nieuw, nalezen
     'c.farmhygiene.a.why': "Gefragt, ob ein Freund schauen darf: nein, und warum.", // nieuw, nalezen
     'c.kennel.a.why': "Gefragt, welcher Hund: der Name, und welche Leine man nimmt.", // nieuw, nalezen

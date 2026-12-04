@@ -370,7 +370,7 @@ const t: CultureTranslation = {
     'c.athome.a.why': "سؤال عن المدة: ساعة تقريباً، وترتيب في النهاية.", // nieuw, nalezen
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
     'c.feeding.a.why': "السؤال عن الإطعام: نعم، وفحص الأحواض أيضاً.", // nieuw, nalezen
-    'c.mucking.a.why': "السؤال عن الأبواب المفتوحة: الخلط يُخرج غازاً.", // nieuw, nalezen
+    'c.mucking.a.why': "السؤال عن الأبواب المفتوحة: الخلط يُخرج غازاً، لذلك البقاء في الخارج.", // nieuw, nalezen
     'c.milking.a.why': "السؤال عن البقرة: الرقم، وحليبها يبقى خارج الخزان.", // nieuw, nalezen
     'c.farmhygiene.a.why': "السؤال إن كان الصديق يستطيع أن ينظر: لا، والسبب.", // nieuw, nalezen
     'c.kennel.a.why': "السؤال عن الكلب: الاسم، وأي رسن يؤخذ.", // nieuw, nalezen

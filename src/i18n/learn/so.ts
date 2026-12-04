@@ -365,7 +365,7 @@ const t: CultureTranslation = {
     'c.athome.a.why': "Waxaa la weydiiyay muddada: qiyaastii saacad, iyo dhammaad nadiif ah.", // nieuw, nalezen
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
     'c.feeding.a.why': "Waxaa la weydiiyay in la quudiyay: haa, berkadahana waa la hubiyay.", // nieuw, nalezen
-    'c.mucking.a.why': "Waxaa la weydiiyay sababta albaabadu u furan yihiin: isku qasiddu gaas ayay keentaa.", // nieuw, nalezen
+    'c.mucking.a.why': "Waxaa la weydiiyay sababta albaabadu u furan yihiin: isku qasiddu gaas ayay keentaa, markaa banaanka joog.", // nieuw, nalezen
     'c.milking.a.why': "Waxaa la weydiiyay sacdee: lambarka, oo caanaheedu haanta ma galaan.", // nieuw, nalezen
     'c.farmhygiene.a.why': "Waxaa la weydiiyay in saaxiib eegi karo: maya, iyo sababta.", // nieuw, nalezen
     'c.kennel.a.why': "Waxaa la weydiiyay eygee: magaca, iyo xadhigga la qaadanayo.", // nieuw, nalezen

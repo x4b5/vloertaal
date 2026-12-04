@@ -4986,7 +4986,7 @@ const animalsTips: CultureTip[] = [
     ['De drinkbak is kapot. Wie kan hem maken?', 'The drinking trough is broken. Who can fix it?'],
     'On your round you see that a drinking trough in the calf shed gives no water. Your shift ends in ten minutes. What do you do?',
     [
-      'Give them water another way, and tell your supervisor.',
+      'Give water another way, and tell your supervisor.',
       'Leave it for the next shift to see.',
       'Give the calves water tomorrow morning.',
     ],

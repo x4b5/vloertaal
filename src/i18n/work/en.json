@@ -5422,7 +5422,7 @@
     "c.feeding.b": "An animal can go without food for a while, but not without water. Look at every drinking trough on every round, also when it is cold. Is a trough empty, dirty or broken? Fill it or clean it at once, and tell your supervisor about a broken one. Does an animal not come to eat? Write it down and say it. Rules differ per company: ask your supervisor what the rules are where you work.",
     "c.feeding.p": "The drinking trough is broken. Who can fix it?",
     "c.feeding.s": "On your round you see that a drinking trough in the calf shed gives no water. Your shift ends in ten minutes. What do you do?",
-    "c.feeding.o1": "Give them water another way, and tell your supervisor.",
+    "c.feeding.o1": "Give water another way, and tell your supervisor.",
     "c.feeding.o2": "Leave it for the next shift to see.",
     "c.feeding.o3": "Give the calves water tomorrow morning.",
     "c.feeding.w": "Animals without water suffer within hours. A short message before you leave makes sure someone fixes it today.",

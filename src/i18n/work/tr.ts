@@ -5470,7 +5470,7 @@ const t: CultureTranslation = {
     'c.feeding.b': "Bir hayvan bir süre yemsiz kalabilir, ama susuz kalamaz. Her turda her suluğa bak, hava soğukken de. Bir suluk boş, kirli ya da bozuk mu? Hemen doldur ya da temizle ve bozuk olanı amirine söyle. Bir hayvan yemeye gelmiyor mu? Bunu not et ve söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.feeding.p': "Suluk bozuk. Kim tamir edebilir?", // nieuw, nalezen
     'c.feeding.s': "Turun sırasında buzağı ahırındaki bir suluğun su vermediğini görüyorsun. Vardiyan on dakika sonra bitiyor. Ne yaparsın?", // nieuw, nalezen
-    'c.feeding.o1': "Eve gitmeden önce amirine söylersin.", // nieuw, nalezen
+    'c.feeding.o1': "Onlara başka yoldan su verir, amirine söylersin.", // nieuw, nalezen
     'c.feeding.o2': "Bir sonraki vardiya görsün diye bırakırsın.", // nieuw, nalezen
     'c.feeding.o3': "Buzağılara yarın sabah su verirsin.", // nieuw, nalezen
     'c.feeding.w': "Susuz kalan hayvanlar birkaç saat içinde acı çeker. Çıkmadan önce kısa bir mesaj, birinin bunu bugün tamir etmesini sağlar.", // nieuw, nalezen
@@ -5485,9 +5485,9 @@ const t: CultureTranslation = {
     's.mucking.2': "Asla gübre çukuruna girme.", // nieuw, nalezen
     's.mucking.3': "Dikkat, traktör geri geri gidiyor.", // nieuw, nalezen
     'c.mucking.q': "Neden bütün kapılar açık?", // nieuw, nalezen
-    'c.mucking.a': "Gübreyi karıştırıyoruz. O zaman tehlikeli gaz çıkıyor.", // nieuw, nalezen
+    'c.mucking.a': "Gübreyi karıştıracağız. O zaman tehlikeli gaz çıkıyor. Dışarıda kal.", // nieuw, nalezen
     'c.mucking': "Gübre gazı: içeri girme", // nieuw, nalezen
-    'c.mucking.b': "Gübre gaz çıkarır. Bazılarının kokusunu alamazsın ve seni saniyeler içinde bayıltabilirler. Asla bir gübre çukuruna, gübre tankına ya da kapalı bir siloya girme, birine yardım etmek için bile. Gübre karıştırılırken ahırdan uzak dur ve kapıları aç. Biri gübrenin yanında yere mi düştü? Arkasından içeri girme: yardım çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.mucking.b': "Gübre gaz çıkarır. Bazılarının kokusunu alamazsın ve seni saniyeler içinde bayıltabilirler. Asla bir gübre çukuruna, gübre tankına ya da kapalı bir siloya girme, birine yardım etmek için bile. Gübre karıştırılmadan önce kapıları aç ve ahırdan çık. İş bitene kadar dışarıda kal. Biri gübrenin yanında yere mi düştü? Arkasından içeri girme: yardım çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.mucking.p': "Gübre çukurunun yanında biri yatıyor. 112'yi ara!", // nieuw, nalezen
     'c.mucking.s': "Bir iş arkadaşının telefonu gübre çukuruna düşüyor. Kendisi içeri inerken merdiveni tutmanı istiyor. Ne yaparsın?", // nieuw, nalezen
     'c.mucking.o1': "Hayır der ve amirine söylersin.", // nieuw, nalezen
@@ -5547,7 +5547,7 @@ const t: CultureTranslation = {
     's.kennel.3': "Kafesin kapısını iyice kapat.", // nieuw, nalezen
     'c.kennel.q': "Hangi köpeğin daha dışarı çıkması gerekiyor?", // nieuw, nalezen
     'c.kennel.a': "Max. Kısa bir tasma kayışı al, çok çekiyor.", // nieuw, nalezen
-    'c.kennel': "Her kapıyı iki kez kontrol et", // nieuw, nalezen
+    'c.kennel': "Her kapıyı kapat, iki kez kontrol et", // nieuw, nalezen
     'c.kennel.b': "Kaçan bir hayvan kaybolabilir, yolda yaralanabilir ya da başka bir hayvanla kavga edebilir. Her kafesi, kulübeyi ve bahçe kapısını arkandan kapat, bir anlığına gitsen bile. İki kez kontrol et: mandal gerçekten kapalı mı? Bir hayvan kaçtı mı? Hemen bir iş arkadaşına söyle ve peşinden koşma: bu onu çoğu zaman daha da kaçırır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.kennel.p': "Bir köpek kaçtı!", // nieuw, nalezen
     'c.kennel.s': "Bir köpeği kulübesine geri götürüyorsun. Ofiste telefon çalıyor. Ne yaparsın?", // nieuw, nalezen
@@ -5568,8 +5568,8 @@ const t: CultureTranslation = {
     'c.animalsafe.q': "Kediyi sevebilir miyim?", // nieuw, nalezen
     'c.animalsafe.a': "Sevmesen daha iyi. Korkuyor ve hemen tırmalıyor.", // nieuw, nalezen
     'c.animalsafe': "Isırık ya da tırmık: her zaman söyle", // nieuw, nalezen
-    'c.animalsafe.b': "Dost canlısı bir hayvan bile korktuğunda ya da bir yeri ağrıdığında ısırabilir, tırmalayabilir ya da tekme atabilir. Sakin hareket et, alçak sesle konuş ve yandan yaklaş, asla arkadan değil. Isırıldın ya da tırmalandın mı? Yarayı su ve sabunla yıka ve amirine söyle. Küçük bir yara mikrop kapabilir, bu yüzden şişerse, acırsa ya da kızarırsa doktora git. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.animalsafe.p': "Isırıldım. Yarayı temizledim.", // nieuw, nalezen
+    'c.animalsafe.b': "Dost canlısı bir hayvan bile korktuğunda ya da bir yeri ağrıdığında ısırabilir, tırmalayabilir ya da tekme atabilir. Sakin hareket et, alçak sesle konuş ve yandan yaklaş, asla arkadan değil. Isırıldın ya da tırmalandın mı? Yarayı su ve sabunla yıka ve amirine söyle. Isırık deriyi deldi mi? Aynı gün doktoru ara. Bir tırmık: şişerse, acırsa ya da kızarırsa doktora git. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.animalsafe.p': "Isırıldım. Yarayı yıkadım.", // nieuw, nalezen
     'c.animalsafe.s': "Bir kedi elini tırmalıyor. Biraz kanıyor. Çok işin var. Ne yaparsın?", // nieuw, nalezen
     'c.animalsafe.o1': "İyice yıkar ve amirine söylersin.", // nieuw, nalezen
     'c.animalsafe.o2': "Boş verirsin, sadece bir tırmık.", // nieuw, nalezen
@@ -5583,10 +5583,10 @@ const t: CultureTranslation = {
     'w.apartzetten': "ayırmak (diğerlerinden)", // nieuw, nalezen
     'w.gedrag': "davranış", // nieuw, nalezen
     's.sickanimal.1': "Bu köpek topallıyor.", // nieuw, nalezen
-    's.sickanimal.2': "Kedi yemek yemiyor. Veterineri arıyorum.", // nieuw, nalezen
+    's.sickanimal.2': "Kedi yemek yemiyor. Veteriner gelsin mi?", // nieuw, nalezen
     's.sickanimal.3': "Hasta hayvanı ayrı bir yere koy.", // nieuw, nalezen
     'c.sickanimal.q': "Bello'ya ne oldu?", // nieuw, nalezen
-    'c.sickanimal.a': "Yemek yemiyor ve bütün gün yatıyor. Bunu not ettim.", // nieuw, nalezen
+    'c.sickanimal.a': "Yemek yemiyor ve bütün gün kıpırdamadan yatıyor. Bunu not ettim.", // nieuw, nalezen
     'c.sickanimal': "Gördüğünü söyle", // nieuw, nalezen
     'c.sickanimal.b': "Hayvanları her gün görüyorsun, bu yüzden bir şeylerin yolunda olmadığını çoğu zaman ilk sen fark edersin. Bir hayvan daha az mı yiyor, topallıyor mu, hareketsiz mi yatıyor ya da farklı mı davranıyor? Ne gördüğünü, hangi hayvan olduğunu ve ne zamandan beri olduğunu yaz. Amirine ya da veterinere söyle. Asla kendi başına ilaç verme, başka bir hayvana iyi gelen bir ilacı bile. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.sickanimal.p': "12 numara bu sabahtan beri yemiyor.", // nieuw, nalezen
@@ -5631,7 +5631,7 @@ const t: CultureTranslation = {
     'c.buffet.a': "Evet, hemen yeni bir kahve sürahisi getiriyorum.", // nieuw, nalezen
     'c.buffet': "Önce misafirler, koridorda da", // nieuw, nalezen
     'c.buffet.b': "Otelde misafirler önce gelir: koridorda, asansörde ve büfede. Dur, kenara çekil ve selam ver: “Goedemorgen”. Misafirlerin duyabileceği yerde iş arkadaşlarınla ya da telefonda yüksek sesle konuşma. Büfeyi dolu ve düzenli tut, boş tabakları hemen kaldır. Amirin izin vermedikçe büfeden kendin yeme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.buffet.p': "Günaydın. Hemen dolduruyorum.", // nieuw, nalezen
+    'c.buffet.p': "Günaydın. Buyurun, önce siz.", // nieuw, nalezen
     'c.buffet.s': "Dar bir koridorda dolu bir tepsi taşıyorsun. Bir misafir sana doğru geliyor. Ne yaparsın?", // nieuw, nalezen
     'c.buffet.o1': "Durur, kenara çekilir ve misafiri selamlarsın.", // nieuw, nalezen
     'c.buffet.o2': "Hızlıca yürümeye devam edersin, tepsi ağır.", // nieuw, nalezen
@@ -5651,12 +5651,12 @@ const t: CultureTranslation = {
     'c.linen.a': "Üzerinde leke var. Onu misafire vermeyiz.", // nieuw, nalezen
     'c.linen': "Islak çamaşır ağırdır", // nieuw, nalezen
     'c.linen.b': "Bir yük ıslak çarşaf ve havlu düşündüğünden daha ağır olabilir. Arabayı kullan ve çok yüksek doldurma: üstünden görebilmelisin. Makineden çamaşır çıkarırken dizlerini bük. Hâlâ dönen bir makineye asla elini sokma. Lekeli ya da delik bir çarşaf ayrı bir torbaya gider, bir odaya geri gitmez. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.linen.p': "Bir dakika yardım edebilir misin? Bu araba çok ağır.", // nieuw, nalezen
+    'c.linen.p': "Araba fazla dolu. İki kez gideceğim.", // nieuw, nalezen
     'c.linen.s': "Çamaşır arabası çok dolu ve üstünden göremiyorsun. Asansör koridorun sonunda. Ne yaparsın?", // nieuw, nalezen
     'c.linen.o1': "Bir kısmını indirir, iki kez gidersin.", // nieuw, nalezen
     'c.linen.o2': "Yine de yavaşça ve dikkatlice itersin.", // nieuw, nalezen
     'c.linen.o3': "Görebilmek için arkandan çekersin.", // nieuw, nalezen
-    'c.linen.w': "Üstünden göremediğin bir araba bir misafire ya da iş arkadaşına çarpabilir. İki sefer birkaç dakika sürer; bir kaza çok daha uzun sürer.", // nieuw, nalezen
+    'c.linen.w': "Üstünden göremediğin bir araba bir misafire ya da iş arkadaşına çarpabilir. Onu çekmek de daha iyi değil: sırtın için kötü ve arkanda ne olduğunu görmezsin. İki sefer birkaç dakika sürer; bir kaza çok daha uzun sürer.", // nieuw, nalezen
     'l.knock': "Önce kapıyı çal", // nieuw, nalezen
     'w.aankloppen': "kapıyı çalmak", // nieuw, nalezen
     'w.nietstoren': "rahatsız etmeyin (kapı kartı)", // nieuw, nalezen
@@ -5665,8 +5665,8 @@ const t: CultureTranslation = {
     'w.sleutelkaart': "kart anahtar", // nieuw, nalezen
     'w.later': "sonra", // nieuw, nalezen
     's.knock.1': "İki kez kapıyı çal ve kim olduğunu söyle.", // nieuw, nalezen
-    's.knock.2': "Kapıda rahatsız etmeyin mi yazıyor? O zaman içeri girme.", // nieuw, nalezen
-    's.knock.3': "Kart anahtarım bu odada çalışmıyor.", // nieuw, nalezen
+    's.knock.2': "Kapıda rahatsız etmeyin levhası mı asılı? O zaman içeri girme.", // nieuw, nalezen
+    's.knock.3': "Kart anahtarım bu kapıda çalışmıyor.", // nieuw, nalezen
     'c.knock.q': "Odamı daha sonra yapabilir misiniz?", // nieuw, nalezen
     'c.knock.a': "Tabii. Saat kaçta sizin için uygun?", // nieuw, nalezen
     'c.knock': "Kapıyı çal, bekle, kim olduğunu söyle", // nieuw, nalezen
@@ -5714,10 +5714,10 @@ const t: CultureTranslation = {
     'c.campsite.b': "Kamp alanında ya da tatil köyünde misafirler rahattır, bazen de gürültülü. Güler yüzlü ol, ama kurallar herkes için geçerli: gece sessizlik, çimenlerde araba yok, çöp konteynere. Tartışmaya girme. Kuralı sakince açıkla ve bir misafir dinlemezse bir iş arkadaşını ya da güvenliği çağır. Geceleri gürültülü bir gruba asla yalnız gitme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.campsite.p': "Müziği biraz kısar mısınız? Gece sessizliği saati.", // nieuw, nalezen
     'c.campsite.s': "Gece on bir buçukta bir grup misafir yüksek sesle müzik çalıyor. Diğer misafirler sana şikâyet ediyor. Ne yaparsın?", // nieuw, nalezen
-    'c.campsite.o1': "Kibarca rica eder, sürerse güvenliği çağırırsın.", // nieuw, nalezen
+    'c.campsite.o1': "Bir iş arkadaşınla gider, kibarca rica edersin.", // nieuw, nalezen
     'c.campsite.o2': "Onların müziğini kendin kapatırsın.", // nieuw, nalezen
     'c.campsite.o3': "Beklersin, nasılsa kendileri dururlar.", // nieuw, nalezen
-    'c.campsite.w': "Kibar bir rica çoğu zaman işe yarar. Yaramazsa güvenlik devralır: bu onların işi, senin kavgan değil.", // nieuw, nalezen
+    'c.campsite.w': "Kibar bir rica çoğu zaman işe yarar ve bir iş arkadaşınla yalnız değilsin. Devam ederse güvenlik devralır: bu onların işi, senin kavgan değil.", // nieuw, nalezen
     'l.themepark': "Eğlence aracının başında", // nieuw, nalezen
     'w.attractie': "eğlence aracı (lunaparkta)", // nieuw, nalezen
     'w.wachtrij': "sıra, kuyruk", // nieuw, nalezen
@@ -5771,13 +5771,13 @@ const t: CultureTranslation = {
     'c.lostchild.q': "Oğlumu artık göremiyorum!", // nieuw, nalezen
     'c.lostchild.a': "Sakin olun. Üzerinde ne var? Hemen bildiriyorum.", // nieuw, nalezen
     'c.lostchild': "Kayıp çocuk: kal, tarif et, haber ver", // nieuw, nalezen
-    'c.lostchild.b': "Kaybolan bir çocuk korkar. Çocuğun yanında kal, onun boyuna eğil ve sakince konuş. Çocukla tek başına bir yere gitme ve parktan ya da alandan asla çıkma. Telsizle buluşma noktasını ya da amirini ara. Çocuğun nasıl göründüğünü söyle: yaşı, kıyafetleri, saç rengi. Çocuğunu arayan bir anne ya da babaya da aynı şeyleri sor ve hemen bildir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.lostchild.b': "Kaybolan bir çocuk korkar. Çocuğun yanında kal, onun boyuna eğil ve sakince konuş. Önce haber ver: telsizle buluşma noktasını ya da amirini ara. Sonra onların dediğini yap: çoğu zaman çocuğu kalabalık yollardan buluşma noktasına götürürsün. Bir çocukla parktan ya da alandan asla çıkma. Çocuğun nasıl göründüğünü söyle: yaşı, kıyafetleri, saç rengi. Çocuğunu arayan bir anne ya da babaya da aynı şeyleri sor ve hemen bildir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.lostchild.p': "Bir çocuk buldum, yaklaşık beş yaşında bir oğlan, kırmızı montlu.", // nieuw, nalezen
     'c.lostchild.s': "Atlıkarıncanın yanında küçük bir kız ağlıyor. Annesini bulamıyor. Ne yaparsın?", // nieuw, nalezen
     'c.lostchild.o1': "Yanında kalır, buluşma noktasını ararsın.", // nieuw, nalezen
     'c.lostchild.o2': "Elinden tutar, parkta etrafa bakarsın.", // nieuw, nalezen
     'c.lostchild.o3': "Burada beklemesini söyler, gidip ararsın.", // nieuw, nalezen
-    'c.lostchild.w': "Anne ve baba da arıyor. Olduğun yerde kalıp haber verirsen, park onları en hızlı şekilde bir araya getirir.", // nieuw, nalezen
+    'c.lostchild.w': "Anne ve baba da arıyor. Önce haber ver: o zaman park bilir ve anne babayı aynı yere gönderir.", // nieuw, nalezen
   },
 };
 

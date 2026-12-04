@@ -369,7 +369,7 @@ const t: CultureTranslation = {
     'c.athome.a.why': "Ne kadar süreceği soruluyor: yaklaşık bir saat ve düzenli bir bitiş.", // nieuw, nalezen
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
     'c.feeding.a.why': "Beslenip beslenmedikleri soruluyor: evet, suluklar da kontrol edildi.", // nieuw, nalezen
-    'c.mucking.a.why': "Kapıların neden açık olduğu soruluyor: karıştırınca gaz çıkar.", // nieuw, nalezen
+    'c.mucking.a.why': "Kapıların neden açık olduğu soruluyor: karıştırınca gaz çıkar, o yüzden dışarıda kal.", // nieuw, nalezen
     'c.milking.a.why': "Hangi inek olduğu soruluyor: numarası ve sütünün tanka girmediği.", // nieuw, nalezen
     'c.farmhygiene.a.why': "Bir arkadaşın bakıp bakamayacağı soruluyor: hayır ve nedeni.", // nieuw, nalezen
     'c.kennel.a.why': "Hangi köpek olduğu soruluyor: adı ve hangi kayışın alınacağı.", // nieuw, nalezen

@@ -370,7 +370,7 @@ const t: CultureTranslation = {
     'c.athome.a.why': "ክንደይ ከም ዝወስድ ተሓቲቱ: ኣስታት ሓደ ሰዓት፡ ጽፉፍ መወዳእታ ድማ።", // nieuw, nalezen
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
     'c.feeding.a.why': "ተመጊቦም እንተኾይኖም ተሓቲቱ: እወ፡ ገናዲ ድማ ተረጋጊጾም።", // nieuw, nalezen
-    'c.mucking.a.why': "ማዕጾታት ስለምንታይ ክፉታት ምዃኖም ተሓቲቱ: ምሕዋስ ጋዝ የውጽእ።", // nieuw, nalezen
+    'c.mucking.a.why': "ማዕጾታት ስለምንታይ ክፉታት ምዃኖም ተሓቲቱ: ምሕዋስ ጋዝ የውጽእ፡ ስለዚ ኣብ ደገ ምጽናሕ።", // nieuw, nalezen
     'c.milking.a.why': "ኣየነይቲ ላም ተሓቲቱ: ቁጽራ፡ ጸባኣ ድማ ካብ ታንኪ ይርሕቕ።", // nieuw, nalezen
     'c.farmhygiene.a.why': "ዓርኪ ክርኢ ይኽእል እንተኾይኑ ተሓቲቱ: ኣይፋል፡ ምኽንያቱ ድማ።", // nieuw, nalezen
     'c.kennel.a.why': "ኣየናይ ከልቢ ተሓቲቱ: ስሙ፡ ኣየናይ ገመድ ከም ዝውሰድ ድማ።", // nieuw, nalezen
