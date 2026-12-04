@@ -355,6 +355,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "Te întreabă cine a văzut: tu, și ai anunțat deja.", // nieuw, nalezen
     'c.yesterday.a.why': "Te întreabă unde ai fost: ți-a fost rău și ai sunat la timp.", // nieuw, nalezen
     'c.howwasit.a.why': "Te întreabă cum a mers: bine, și ce ați făcut.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "Te întreabă de ce suni: întârzii și motivul.", // nieuw, nalezen
+    'c.safereason.a.why': "Te întreabă de ce pui conul: podeaua udă.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Te întreabă de ce e îngrădit holul: ulei, deci ocolești.", // nieuw, nalezen
+    'c.askwhy.a.why': "Te întreabă de ce porți vestă: ca să te vadă șoferul.", // nieuw, nalezen
   },
 };
 

@@ -5248,6 +5248,88 @@ const t: CultureTranslation = {
     'c.howwasit.o2': "Powiedz „goed” i nic więcej.", // nieuw, nalezen
     'c.howwasit.o3': "Narzekaj na dostawę przez dziesięć minut.", // nieuw, nalezen
     'c.howwasit.w': "Krótka, szczera odpowiedź z jednym przykładem pomaga przełożonemu lepiej planować. To nie jest narzekanie.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'u.reason': "Dlaczego? Podawanie powodu", // nieuw, nalezen
+    'l.because': "Spóźniasz się? Powiedz dlaczego", // nieuw, nalezen
+    'w.want': "bo, gdyż", // nieuw, nalezen
+    'w.waarom': "dlaczego", // nieuw, nalezen
+    'w.staking': "strajk (pracownicy przestają pracować, na przykład w autobusach)", // nieuw, nalezen
+    'w.lekkeband': "przebita opona", // nieuw, nalezen
+    'w.verslapen': "zaspać", // nieuw, nalezen
+    'w.wekker': "budzik", // nieuw, nalezen
+    's.because.1': "Spóźniam się, bo mam przebitą oponę.", // nieuw, nalezen
+    's.because.2': { m: "Zaspałem, bo mój budzik nie zadzwonił.", f: "Zaspałam, bo mój budzik nie zadzwonił.", x: "Nie udało mi się wstać na czas, bo mój budzik nie zadzwonił." }, // nieuw, nalezen
+    's.because.3': "Autobus nie jeździ, bo jest strajk.", // nieuw, nalezen
+    'c.because.q': "Dlaczego dzwonisz?", // nieuw, nalezen
+    'c.because.a': "Będę trochę później, bo jest korek.", // nieuw, nalezen
+    'l.safereason': "Zasada ma swój powód", // nieuw, nalezen
+    'w.omdat': "ponieważ, bo (czasownik idzie na koniec)", // nieuw, nalezen
+    'w.beschermen': "chronić", // nieuw, nalezen
+    'w.voorkomen': "zapobiegać (żeby to się nie stało)", // nieuw, nalezen
+    'w.uitglijden': "poślizgnąć się", // nieuw, nalezen
+    'w.veiligheid': "bezpieczeństwo", // nieuw, nalezen
+    'w.nat': "mokry", // nieuw, nalezen
+    's.safereason.1': "Noszę rękawice, bo nóż jest ostry.", // nieuw, nalezen
+    's.safereason.2': "Idę powoli, bo podłoga jest mokra.", // nieuw, nalezen
+    's.safereason.3': "Podnosimy pudło razem, bo jest ciężkie.", // nieuw, nalezen
+    'c.safereason.q': "Dlaczego stawiasz ten pachołek?", // nieuw, nalezen
+    'c.safereason.a': "Bo podłoga jest mokra. Wtedy nikt się nie poślizgnie.", // nieuw, nalezen
+    'l.thatswhy': "Dlatego", // nieuw, nalezen
+    'w.daarom': "dlatego, więc", // nieuw, nalezen
+    'w.afzetten': "odgrodzić (dać taśmę albo płotek wokół miejsca)", // nieuw, nalezen
+    'w.opvegen': "zamieść", // nieuw, nalezen
+    'w.omlopen': "obejść (pójść inną drogą)", // nieuw, nalezen
+    'w.voorlopig': "na razie (dopóki się nie zmieni)", // nieuw, nalezen
+    'w.gevolg': "skutek, konsekwencja", // nieuw, nalezen
+    's.thatswhy.1': "Na podłodze leży szkło. Dlatego od razu je zamiatam.", // nieuw, nalezen
+    's.thatswhy.2': "Z maszyny cieknie olej. Dlatego ją wyłączam.", // nieuw, nalezen
+    's.thatswhy.3': { m: "Jestem bardzo zmęczony. Dlatego robię krótką przerwę.", f: "Jestem bardzo zmęczona. Dlatego robię krótką przerwę.", x: "Bardzo brakuje mi sił. Dlatego robię krótką przerwę." }, // nieuw, nalezen
+    'c.thatswhy.q': "Dlaczego korytarz jest odgrodzony?", // nieuw, nalezen
+    'c.thatswhy.a': "Na podłodze jest olej. Dlatego trzeba pójść inną drogą.", // nieuw, nalezen
+    'l.askwhy': "Mogę zapytać dlaczego?", // nieuw, nalezen
+    'w.zodat': "żeby, aby", // nieuw, nalezen
+    'w.bedoeling': "cel, zamiar (czego ktoś chce)", // nieuw, nalezen
+    'w.snappen': "załapać, zrozumieć", // nieuw, nalezen
+    'w.logisch': "logiczny, to ma sens", // nieuw, nalezen
+    'w.nut': "sens, pożytek (do czego coś służy)", // nieuw, nalezen
+    'w.voorstel': "propozycja (pomysł, który dajesz)", // nieuw, nalezen
+    's.askwhy.1': "Mogę zapytać dlaczego?", // nieuw, nalezen
+    's.askwhy.2': "Jaki jest tego cel?", // nieuw, nalezen
+    's.askwhy.3': "Teraz rozumiem. To logiczne.", // nieuw, nalezen
+    'c.askwhy.q': "Dlaczego nosimy tu kamizelkę?", // nieuw, nalezen
+    'c.askwhy.a': "Żeby kierowca dobrze nas widział.", // nieuw, nalezen
+    'c.because': "Spóźnienie? Podaj powód i godzinę", // nieuw, nalezen
+    'c.because.b': "Spóźnisz się albo nie możesz przyjść? Zadzwoń albo wyślij wiadomość przed początkiem pracy. Podaj powód w jednym krótkim zdaniu, z „want”: „Ik ben later, want ik heb een lekke band.” Potem powiedz, kiedy będziesz na miejscu. Jeden jasny powód wystarczy: nie musisz opowiadać długiej historii. Będzie się to zdarzać częściej, na przykład podczas strajku w autobusach? Powiedz o tym przełożonemu wcześnie i zapytaj, co możesz zrobić.", // nieuw, nalezen
+    'c.because.p': "Spóźnię się pół godziny, bo autobus nie jeździ.", // nieuw, nalezen
+    'c.because.s': "Twój pociąg jest odwołany. Spóźnisz się 40 minut. Co robisz?", // nieuw, nalezen
+    'c.because.o1': "Zadzwoń teraz: powód i kiedy będziesz.", // nieuw, nalezen
+    'c.because.o2': "Przyjdź później i wtedy to wyjaśnij.", // nieuw, nalezen
+    'c.because.o3': "Zostań w domu: to nie twoja wina.", // nieuw, nalezen
+    'c.because.w': "Kiedy przełożony zna powód i godzinę, może zaplanować pracę. Krótki telefon przed początkiem pracy wystarczy.", // nieuw, nalezen
+    'c.safereason': "Zasada bezpieczeństwa ma powód", // nieuw, nalezen
+    'c.safereason.b': "Każda zasada bezpieczeństwa ma powód: rękawice, bo nóż jest ostry, powolne chodzenie, bo podłoga jest mokra. Kiedy znasz powód, lepiej pamiętasz zasadę. Wytłumacz powód także nowemu koledze, z „omdat”. Nie wiesz, po co jest jakaś zasada? Zapytaj przełożonego. Nigdy nie pomijaj zasady tylko dlatego, że tak jest szybciej. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.safereason.p': "Idź powoli, bo podłoga jest mokra.", // nieuw, nalezen
+    'c.safereason.s': "Nowy kolega pyta: „Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Co robisz?", // nieuw, nalezen
+    'c.safereason.o1': "Podaj powód: odłamki mogą wpaść do oczu.", // nieuw, nalezen
+    'c.safereason.o2': "Powiedz: „Taka jest zasada” i nic więcej.", // nieuw, nalezen
+    'c.safereason.o3': "Przyznaj mu rację i pozwól mu je zdjąć.", // nieuw, nalezen
+    'c.safereason.w': "Zasady, która ma powód, łatwiej przestrzegać. Kiedy kolega wie dlaczego, trzyma się jej, także kiedy ciebie nie ma.", // nieuw, nalezen
+    'c.thatswhy': "Zgłoś problem i to, co już zrobiono", // nieuw, nalezen
+    'c.thatswhy.b': { m: "Kiedy zgłaszasz problem, powiedz dwie rzeczy: co jest nie tak i co z tym zrobiłeś. Na przykład: „De machine lekt olie. Daarom heb ik hem uitgezet.” Wtedy przełożony wie, że na razie jest bezpiecznie i co jeszcze trzeba zrobić. Jeszcze nic nie zrobiłeś? Powiedz też to i zapytaj, co masz zrobić. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", f: "Kiedy zgłaszasz problem, powiedz dwie rzeczy: co jest nie tak i co z tym zrobiłaś. Na przykład: „De machine lekt olie. Daarom heb ik hem uitgezet.” Wtedy przełożony wie, że na razie jest bezpiecznie i co jeszcze trzeba zrobić. Jeszcze nic nie zrobiłaś? Powiedz też to i zapytaj, co masz zrobić. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", x: "Kiedy zgłaszasz problem, powiedz dwie rzeczy: co jest nie tak i co z tym już zrobiono. Na przykład: „De machine lekt olie. Daarom heb ik hem uitgezet.” Wtedy przełożony wie, że na razie jest bezpiecznie i co jeszcze trzeba zrobić. Jeszcze nic nie zostało zrobione? Powiedz też to i zapytaj, co masz zrobić. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy." }, // nieuw, nalezen
+    'c.thatswhy.p': { m: "Maszyna cieknie. Dlatego ją wyłączyłem.", f: "Maszyna cieknie. Dlatego ją wyłączyłam.", x: "Maszyna cieknie. Dlatego jest wyłączona." }, // nieuw, nalezen
+    'c.thatswhy.s': "W korytarzu znajdujesz potłuczone szkło i je zamiatasz. Co mówisz przełożonemu?", // nieuw, nalezen
+    'c.thatswhy.o1': { m: "O szkle i że je zamiotłeś.", f: "O szkle i że je zamiotłaś.", x: "O szkle i że jest już zamiecione." }, // nieuw, nalezen
+    'c.thatswhy.o2': "Nic: teraz jest już czysto.", // nieuw, nalezen
+    'c.thatswhy.o3': "Tylko to, że było potłuczone szkło.", // nieuw, nalezen
+    'c.thatswhy.w': "Może spadło więcej szkła albo ktoś się skaleczył. Kiedy przełożony wie, co się stało i co już zrobiono, może sprawdzić resztę.", // nieuw, nalezen
+    'c.askwhy': "Wolno pytać dlaczego", // nieuw, nalezen
+    'c.askwhy.b': "Tutaj w pracy możesz pytać „waarom?”. Pytaj spokojnie i uprzejmie: „Mag ik vragen waarom?” Przełożony zwykle wytłumaczy. To nie jest niegrzeczne: to pokazuje, że myślisz razem z innymi. Masz lepszy pomysł? Powiedz: „Mag ik een voorstel doen?” Kiedy chodzi o bezpieczeństwo, najpierw zrób, o co proszą, a potem zapytaj dlaczego.", // nieuw, nalezen
+    'c.askwhy.p': "Czy mogę coś zaproponować?", // nieuw, nalezen
+    'c.askwhy.s': "Przełożony mówi: „Vanaf morgen beginnen we om zeven uur.” Nie rozumiesz dlaczego. Co robisz?", // nieuw, nalezen
+    'c.askwhy.o1': "Spokojnie zapytaj: „Mag ik vragen waarom?”", // nieuw, nalezen
+    'c.askwhy.o2': "Nic nie mów, tylko narzekaj kolegom.", // nieuw, nalezen
+    'c.askwhy.o3': "Powiedz: „To zły pomysł.”", // nieuw, nalezen
+    'c.askwhy.w': "Na spokojne pytanie dostaniesz odpowiedź. Narzekanie przed kolegami nic nie zmienia, a przełożony nie wie, co myślisz.", // nieuw, nalezen
   },
 };
 

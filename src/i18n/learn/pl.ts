@@ -355,6 +355,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "Pytanie, kto to widział: ty, i sprawa jest już zgłoszona.", // nieuw, nalezen
     'c.yesterday.a.why': "Pytanie o wczorajszą nieobecność: choroba i telefon na czas.", // nieuw, nalezen
     'c.howwasit.a.why': "Pytanie, jak poszło: dobrze, i co robiliście.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "Pytanie, dlaczego dzwonisz: będziesz później i powód.", // nieuw, nalezen
+    'c.safereason.a.why': "Pytanie, dlaczego stawiasz pachołek: mokra podłoga.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Pytanie, dlaczego korytarz jest odgrodzony: olej, więc trzeba obejść.", // nieuw, nalezen
+    'c.askwhy.a.why': "Pytanie, po co kamizelka: żeby kierowca cię widział.", // nieuw, nalezen
   },
 };
 
