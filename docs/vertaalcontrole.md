@@ -2733,3 +2733,63 @@ Vier lessen over want, omdat, daarom en zodat. Let vooral op: de korte glossen v
 ### uk
 - Controleer 'спущене колесо' voor 'lekke band' (fietsband) en 'мастило' voor olie uit een machine.
 - De x-vormen ('Мені не вдалося прокинутися вчасно', 'Тому її вимкнено') zijn onpersoonlijk: klinken ze natuurlijk?
+
+## Vier nieuwe lessen: laatste werkdag, foto, twee lessen gezegden (4 december 2026)
+
+Let vooral op: bij de gezegden staat de betekenis (w.*) los van wat de woorden letterlijk zeggen (w.*.lit). De letterlijke vertaling mag vreemd klinken, maar moet kloppen. De betekenis moet gewoon en duidelijk zijn, zonder een gezegde uit de eigen taal.
+### ar
+- In c.busyday.s en c.oops.s staat na het Nederlandse citaat een letterlijke Arabische glosse tussen haakjes (nodig voor de zinsplitsing); nalezen of die natuurlijk is en het antwoord niet weggeeft.
+- Letterlijke vertalingen (.lit) nalezen: يضيف سنّاً صغيرة (من ترس), يمشي خارج اليد, يمشي الحوافّ الصغيرة عنه, الساعة دورةً كاملة, يُسقط غرزة صغيرة.
+- x-vormen (masdar/onpersoonlijk) in c.lastday.b, c.photo.b, c.busyday.b en c.oops.b nalezen op natuurlijkheid.
+### bg
+- Controleer de letterlijke vertalingen (.lit) van de gezegden: bewust woord voor woord, ze mogen vreemd klinken.
+- Mannelijke/vrouwelijke vormen: 'c.lastday.b', 'c.lastday.p', 'c.oops.s'; 's.oops.1' gebruikt de aorist en is daardoor neutraal.
+- 'разписка' voor ontvangstbewijs en 'депозит' voor borg (zoals 'w.borg'): controleer of dit gangbaar is.
+### de
+- Duitse idiomen zijn bewust vermeden: niet 'einen Zahn zulegen', 'rund um die Uhr', 'Schwamm drüber', 'schnell schalten' of 'die Köpfe zusammenstecken' (betekent in het Duits iets anders).
+- Controleer de letterlijke vertalingen (w.*.lit), vooral 'die Kantchen davon ablaufen' en 'die Uhr rund': bewust woord voor woord.
+- 'ontvangstbewijs' is 'Empfangsbestätigung' (in de optie korter: 'Quittung'); controleer of dat gangbaar is.
+### es
+- Controleer de letterlijke vertalingen (w.*.lit), bv. 'quitarle los bordecitos andando' en 'el reloj alrededor': ze moeten bewust letterlijk en vreemd klinken.
+- Geen geslachtsvormen nodig: de teksten zijn neutraal geformuleerd (bv. c.busyday.a.why 'Aceptas el cambio' i.p.v. 'Dispuesto/a').
+- c.lastday.w: 'final pay' vertaald als 'finiquito', zoals in c.jobends.p.
+### fa
+- Controleer de letterlijke vertalingen (w.*.lit), vooral 'w.kantjes.lit' en 'w.klokrond.lit': ze zijn bewust woord voor woord en klinken vreemd.
+- Na «Zand erover.» en «We moeten een tandje bijzetten.» staat bewust een extra punt (voor de zinsplitser).
+- 'borg' is vertaald als 'ودیعه' (statiegeld/waarborgsom); controleer of dat natuurlijk klinkt.
+### fr
+- Geen geslachtsvormen nodig: neutraal geformuleerd (bv. c.oops.s 'tu as dit pardon' i.p.v. 'tu t’es excusé(e)').
+- Controleer de letterlijke vertalingen (w.*.lit), bv. 'en enlever les petits bords en marchant' en 'l’horloge en rond'.
+- Opties in de gebiedende wijs, zoals c.newjob.o1-3 ('Demande un reçu…').
+### pl
+- Controleer de letterlijke vertalingen (.lit) van de gezegden: bewust woord voor woord, ze mogen vreemd klinken (vooral 'w.kantjes.lit').
+- Mannelijke/vrouwelijke vormen: 'c.lastday.b', 'c.lastday.p', 's.oops.1', 'c.oops.s'; x is een neutrale omschrijving.
+- 'potwierdzenie odbioru' voor ontvangstbewijs: controleer of dit natuurlijk klinkt.
+### prs
+- Controleer de letterlijke vertalingen (w.*.lit), vooral 'w.kantjes.lit', 'w.klokrond.lit' en 'w.schakelen.lit' (گیر = versnelling).
+- Na «Zand erover.» en «We moeten een tandje bijzetten.» staat bewust een extra punt (voor de zinsplitser).
+- Dari woordkeus: 'پول ضمانت' voor borg, 'قطی' voor doos, 'تسلیم کردن' voor inleveren; controleer of dat natuurlijk klinkt.
+### pt
+- Geslacht alleen bij 'Obrigado/Obrigada' (s.lastday.2, c.oops.a); x = 'Agradeço', zoals in c.mistakes.a en c.taxes.a.
+- Controleer de letterlijke vertalingen (w.*.lit), bv. 'tirar-lhe as beirinhas a andar' en 'o relógio à volta'.
+- c.busyday.o1 'ir um pouco mais depressa' (i.p.v. 'trabalhar') houdt o1 kort genoeg t.o.v. o2/o3.
+### ro
+- Controleer de letterlijke vertalingen (.lit) van de gezegden: bewust woord voor woord, ze mogen vreemd klinken (vooral 'w.kantjes.lit' en 'w.uitdehand.lit').
+- Geen mannelijke/vrouwelijke vormen nodig: alle teksten zijn neutraal geformuleerd (bv. 'o să am mai multă grijă' in plaats van 'mai atent/atentă').
+- 'dovada de primire' voor ontvangstbewijs en 'utilaj' voor machine: controleer of dit natuurlijk klinkt.
+### so
+- Letterlijke vertalingen (.lit) nalezen op begrijpelijkheid: ilig yar (giirka), inuu gacanta ka soo socdo, inaad geesaha yaryar ka socoto, saacadda wareeggeeda, inaad dambiisha ka dhex dhacdo.
+- Woordkeus nalezen: rasiid (ontvangstbewijs), bidhaamid/libiqsi (knipperen), aan caddayn/aan fiiqnayn (wazig), giir (versnelling/tandwiel), tolmo (steek).
+- w.uitdehand: bewust 'xakamaynta ka baxo' gebruikt en niet het Somalische idioom 'gacanta ka baxay'; nalezen of dat duidelijk is.
+### ti
+- Na een geciteerde Nederlandse zin staat »። (nodig voor de zinsplitsing), zoals in de vorige lessen; nalezen of dat acceptabel oogt.
+- Woordkeus nalezen: ቅብሊት (ontvangstbewijs), ንቕዓት/ቅዳድ (scheur), ደብዛዝ (wazig), ስፍየት (steekje), ዘንቢል (mand), ፍርስራስ (puin), ማርሻ (versnelling).
+- Vrouwelijke en x-vormen (beleefd meervoud) nalezen, vooral ሓዝዮ/ሓዝዎ, ስደድዮ/ስደድዎ, ኣንብርዮ/ኣንብርዎ, ክትለማመድዮ/ክትለማመድዎ en ተፋነዊ/ተፋነዉ.
+### tr
+- Controleer de letterlijke vertalingen (w.*.lit), vooral 'w.kantjes.lit' en 'w.klokrond.lit' ('saat yuvarlak'): bewust woord voor woord.
+- 'borg' is vertaald als 'depozito' en 'ontvangstbewijs' als 'alındı belgesi'; controleer of dat gangbaar is.
+- De opties staan in de 'je doet ...'-vorm (geniş zaman), zoals de bestaande opties in work/tr.ts.
+### uk
+- Controleer de letterlijke vertalingen (.lit) van de gezegden: bewust woord voor woord, ze mogen vreemd klinken.
+- Mannelijke/vrouwelijke vormen: 'c.lastday.b', 'c.lastday.p', 's.oops.1', 'c.oops.s' (verleden tijd); x is een neutrale omschrijving.
+- 'розписка' voor ontvangstbewijs en 'застава' voor borg: controleer of dit de gangbare woorden zijn.

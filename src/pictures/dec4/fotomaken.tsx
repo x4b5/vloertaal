@@ -36,7 +36,7 @@ export default {
       </g>
       {/* The flash going off at the top corner */}
       <Sparkle x={86} y={13} r={10} />
-      <path d="M98 10L105 7M99 18L106 20M90 1.6" stroke={PAL.yellow} strokeWidth="3" />
+      <path d="M98 10L105 7M99 18L106 20" stroke={PAL.yellow} strokeWidth="3" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

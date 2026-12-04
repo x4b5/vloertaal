@@ -360,6 +360,9 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "ስለምንታይ ኮን ከም ዘቐመጠ ተሓቲቱ: እቲ ጥሉል መሬት።", // nieuw, nalezen
     'c.thatswhy.a.why': "ስለምንታይ ኮሪደር ከም ዝተዓጽወ ተሓቲቱ: ዘይቲ፡ ስለዚ ብካልእ መንገዲ።", // nieuw, nalezen
     'c.askwhy.a.why': "ስለምንታይ ጃኬት ከም ዝለብሱ ተሓቲቱ: እቲ መራሕ መኪና ምእንቲ ክርእዮም።", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "ኣብ መወዳእታ መዓልቲ ስራሕ ሙቁር ምፍናው።", // nieuw, nalezen
+    'c.photo.a.why': "እንታይ ከም ዝተበላሸወ፡ ብቓል ተነጊሩ፡ ብስእሊ ድማ ተራእዩ።", // nieuw, nalezen
   },
 };
 

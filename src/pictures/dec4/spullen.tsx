@@ -23,7 +23,7 @@ export default {
       <rect x="64" y="66" width="4" height="8" rx="1" fill={PAL.steel} />
       <Shine d="M38 42Q40 32 50 28" color={PAL.blueLight} width={3} opacity={0.8} />
       {/* The mug */}
-      <path d="M12 86Q7 86 7 91.5Q7 97 12 97" fill="none" stroke={PAL.paperShade} strokeWidth="3" />
+      <path d="M12 85Q6 85 6 91Q6 97 12 97" fill="none" stroke={PAL.mist} strokeWidth="4" />
       <path d="M12 80H28V101Q28 104 25 104H15Q12 104 12 101Z" fill={PAL.white} />
       <path d="M23 80H28V101Q28 104 25 104H23Z" fill={PAL.paperShade} />
       <ellipse cx="20" cy="80" rx="8" ry="2.2" fill={PAL.brown} />

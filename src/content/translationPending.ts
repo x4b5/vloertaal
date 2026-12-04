@@ -15,14 +15,10 @@ import { workUnits } from './work';
  * And the eight new lessons of 26 November 2026 (translated the same day). And the four new
  * lessons of 27 November 2026 (translated the same day). And the four lessons of "Wat is er
  * gebeurd?" (4 December 2026; translated the same day). And the four lessons of "Waarom? Een reden
- * geven" (4 December 2026; translated the same day).
+ * geven" (4 December 2026; translated the same day). And the four new lessons of 4 December 2026
+ * in existing units (laatste werkdag, foto, two lessons of sayings; translated the same day).
  */
-export const TRANSLATION_PENDING_LESSONS: readonly string[] = [
-  // The four new lessons of 4 December 2026, in existing units: the last working day (Werk kwijt),
-  // a photo of a problem (Slimme hulpmiddelen, toolsUnit) and two lessons of sayings (Uitdrukkingen
-  // en gezegden, src/content/sayings.ts). Translations to follow.
-  'lastday', 'photo', 'busyday', 'oops',
-];
+export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
 
 /**
  * The words of the pending lessons of curriculum.ts ("Tijd en rooster", "Als het misgaat"): the
@@ -30,10 +26,7 @@ export const TRANSLATION_PENDING_LESSONS: readonly string[] = [
  * this one), so they are listed here. The same for the units that are not in workUnits: cultureUnits.ts
  * (l.appraisal) and dataUnit (l.forms), 27 November 2026.
  */
-const PENDING_CURRICULUM_WORDS: readonly string[] = [
-  // toolsUnit (l.photo, 4 December 2026).
-  'w.fotomaken', 'w.beschadiging', 'w.knipperen', 'w.wazig', 'w.scheur', 'w.vastleggen',
-];
+const PENDING_CURRICULUM_WORDS: readonly string[] = [];
 
 /**
  * "Kun je nu" lines of units that are translated, added with pending lessons (src/content/kunJeNu.ts):

@@ -355,6 +355,9 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "Waxaa la weydiiyay sababta aad koonka u dhigtay: dhulka qoyan.", // nieuw, nalezen
     'c.thatswhy.a.why': "Waxaa la weydiiyay sababta marinka loo xiray: saliid, sidaas darteed wareeg.", // nieuw, nalezen
     'c.askwhy.a.why': "Waxaa la weydiiyay sababta aad jaakadda u xiranaysaan: si uu darawalku idiin arko.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "Nabadgelyo diirran maalintaada ugu dambaysa.", // nieuw, nalezen
+    'c.photo.a.why': "Waxa khaldan: waa la sheegay, sawirna waa lagu muujiyay.", // nieuw, nalezen
   },
 };
 export default t;

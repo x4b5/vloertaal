@@ -360,6 +360,9 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "السؤال عن سبب وضع المخروط: الأرضية المبلّلة.", // nieuw, nalezen
     'c.thatswhy.a.why': "السؤال عن سبب إغلاق الممرّ: زيت، لذلك طريق آخر.", // nieuw, nalezen
     'c.askwhy.a.why': "السؤال عن سبب لبس السترة: لكي يرانا السائق.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "وداع دافئ في يومك الأخير.", // nieuw, nalezen
+    'c.photo.a.why': "ما المشكلة: تُقال بالكلام، وتُعرض بصورة.", // nieuw, nalezen
   },
 };
 

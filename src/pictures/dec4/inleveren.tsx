@@ -33,8 +33,8 @@ export default {
         <path d="M47.6 49Q52.5 43.8 57.4 49Z" fill={PAL.steel} />
         <path d="M47 54H64M47 58H59" stroke={PAL.line} strokeWidth="1.8" />
       </g>
-      {/* The hand holding the top of the card, from above */}
-      <Hand pose="fist" x={54} y={14} rotate={176} scale={0.78} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* The hand from above, its fingers round the top of the card */}
+      <Hand pose="open" x={57} y={2} rotate={176} scale={0.72} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
       {/* The front of the tray, over the card's lower half */}
       <path d="M32 63H104L100 80H36Z" fill={PAL.sky} />
       <path d="M88 63H104L100 80H86Z" fill={PAL.skyShade} />
