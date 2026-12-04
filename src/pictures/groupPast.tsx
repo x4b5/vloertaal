@@ -1,8 +1,7 @@
 /**
  * Word pictures of "Wat is er gebeurd?" (u.past, 4 December 2026): one file per word in ./past.
- * PLACEHOLDERS for now (./placeholder.tsx); illustrators replace them one by one in the house style
- * (docs/tekenstijl.md). A done form is drawn as the state after the work: the tidy place, the clean
- * floor, the broken glass. The time words and "was", "geweest", "ging" have no picture.
+ * Drawn in style B (docs/tekenstijl.md), the same day. A done form is drawn as the state after
+ * the work: the tidy place, the clean floor, the broken glass. The time words and "was", "geweest", "ging" have no picture.
  */
 import opgeruimd from './past/opgeruimd';
 import schoongemaakt from './past/schoongemaakt';

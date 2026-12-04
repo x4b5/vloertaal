@@ -133,7 +133,7 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     for (const id of ['w.beoordelingsgesprek', 'w.voorgezien', 'w.postcode', 'w.hoofdletters', 'w.zosnelmogelijk', 'w.aanvullendeverzekering']) expect(abstract).toContain(id);
     for (const id of ['w.functioneringsgesprek', 'w.vakje', 'w.piep', 'w.tandarts', 'w.gaatje', 'w.vulling']) expect(abstract).not.toContain(id);
     // 391 with "Wat is er gebeurd?" (4 December 2026): 14 of its 24 words have no picture (time words
-    // and verb forms you cannot draw); the other 10 have a placeholder (src/pictures/past).
+    // and verb forms you cannot draw); the other 10 are drawn (src/pictures/past).
     for (const id of ['w.gedaan', 'w.gisteren', 'w.geweest', 'w.ging', 'w.elkaar', 'w.perongeluk']) expect(abstract).toContain(id);
     for (const id of ['w.opgeruimd', 'w.gebroken', 'w.gebeld', 'w.geholpen', 'w.gewacht']) expect(abstract).not.toContain(id);
     expect(abstract.length).toBe(391);

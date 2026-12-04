@@ -5536,7 +5536,7 @@ const withExtraFour = (u: Unit): Unit => (extraFour[u.id] ? { ...u, lessons: [..
 // here in a sentence or the chat only: "nog niet" (l.notyet), "gevallen" (l.privacy), "druk"
 // (l.calm), "ziek", "de dokter" and "vandaag" (l.sick), "melden" (l.gethelp). A basis unit right
 // after "Je werk afronden" in the theme "Op het werk" (src/content/themes.ts). The drawings
-// (placeholders for now): src/pictures/groupPast.tsx; what has no picture is a time word or a verb
+// src/pictures/groupPast.tsx; what has no picture is a time word or a verb
 // form you cannot draw. Belgium: the same Dutch (src/content/taalBe/inventory.ts).
 const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6b5b95', [
   lesson(

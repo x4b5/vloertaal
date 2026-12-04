@@ -185,8 +185,7 @@ const words: Record<string, () => JSX.Element> = {
   // The four new lessons of 27 November 2026: their 12 drawable words, PLACEHOLDERS for now
   // (./placeholder.tsx).
   ...groupExtra4,
-  // "Wat is er gebeurd?" (u.past, 4 December 2026): its 10 drawable words, PLACEHOLDERS for now
-  // (./placeholder.tsx).
+  // "Wat is er gebeurd?" (u.past, 4 December 2026): its 10 drawable words.
   ...groupPast,
   // "Tegels, stuc en verf" (u.afbouw, 20 November 2026): l.tiletools, l.tiling and l.plaster.
   ...group53,

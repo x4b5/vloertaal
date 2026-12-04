@@ -6,11 +6,11 @@ import { PAL } from './kit';
  * it, for the new sectors Groen and Facilitair (and, the same day, Beveiliging, Voedingsindustrie,
  * Afval en recycling and Kinderopvang; and the five units of Schoonmaak, Horeca, Zorg, Winkel and
  * uitzendwerk; and the new lessons of the basis units at four lessons, "Veiligheid op het werk" and
- * "Operator in de procesindustrie"; and the eight new lessons of 26 November 2026, and the four of 27 November, and "Wat is er gebeurd?") until their words are drawn. It breaks two rules of
+ * "Operator in de procesindustrie"; and the eight new lessons of 26 November 2026, and the four of 27 November) until their words are drawn. It breaks two rules of
  * docs/tekenstijl.md on purpose ("no text in pictures" and "only SVG, no emoji"), so a picture
  * choice can still be answered meanwhile. Illustrators replace each file in ./groen,
  * ./facilitair, ./beveiliging, ./voeding, ./afval, ./kinderopvang, ./schoonmaak2, ./horeca2, ./zorg2,
- * ./winkel2, ./uitzend, ./basis, ./veilig2, ./proces, ./top8, ./extra4 and ./past with a real drawing; when the last one is gone, this file goes too.
+ * ./winkel2, ./uitzend, ./basis, ./veilig2, ./proces, ./top8 and ./extra4 with a real drawing; when the last one is gone, this file goes too.
  */
 const TINT = {
   groen: [PAL.lime, PAL.leafShade],
@@ -37,8 +37,6 @@ const TINT = {
   top8: [PAL.ice, PAL.purpleShade],
   // The four new lessons of 27 November 2026 (src/pictures/groupExtra4.tsx).
   extra4: [PAL.yellowShine, PAL.navy],
-  // "Wat is er gebeurd?" (u.past, 4 December 2026, src/pictures/groupPast.tsx).
-  past: [PAL.purpleLight, PAL.purpleShade],
 } as const;
 
 export const placeholder = (emoji: string, kind: keyof typeof TINT) => (): JSX.Element => (
