@@ -71,6 +71,7 @@ import groupTop8 from './groupTop8';
 import groupExtra4 from './groupExtra4';
 import groupPast from './groupPast';
 import groupReason from './groupReason';
+import groupDec4 from './groupDec4';
 import group53 from './group53';
 import group54 from './group54';
 import group55 from './group55';
@@ -190,6 +191,7 @@ const words: Record<string, () => JSX.Element> = {
   ...groupPast,
   // "Waarom? Een reden geven" (u.reason, 4 December 2026): its 10 drawable words.
   ...groupReason,
+  ...groupDec4,
   // "Tegels, stuc en verf" (u.afbouw, 20 November 2026): l.tiletools, l.tiling and l.plaster.
   ...group53,
   ...group54,

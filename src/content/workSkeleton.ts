@@ -22,6 +22,7 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.translate", title: "Translate with your phone" },
       { id: "l.understood", title: "Understand and be understood" },
       { id: "l.keeplearning", title: "Keep learning" },
+      { id: "l.photo", title: "Show it with a photo" },
   ] },
   { id: "u.data", title: "Numbers and details", titleNl: "Getallen en gegevens", emoji: "📇", color: "#3d7f8c", lessons: [
       { id: "l.counting", title: "Numbers" },
@@ -76,6 +77,8 @@ export const workSkeleton: SkeletonUnit[] = [
   { id: "u.sayings", title: "Sayings and expressions", titleNl: "Uitdrukkingen en gezegden", emoji: "💬", color: "#b5651d", lessons: [
       { id: "l.easy", title: "When work goes well" },
       { id: "l.plain", title: "Saying how it is" },
+      { id: "l.busyday", title: "When it gets busy" },
+      { id: "l.oops", title: "When something goes wrong" },
   ] },
   { id: "u.rights", title: "Rules and rights", titleNl: "Regels en rechten", emoji: "⚖️", color: "#6b4fa0", lessons: [
       { id: "l.health", title: "Safe and healthy work" },
@@ -139,6 +142,7 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.ww", title: "Unemployment benefit" },
       { id: "l.jobends", title: "When your job ends" },
       { id: "l.newjob", title: "Looking for new work" },
+      { id: "l.lastday", title: "Your last working day" },
   ] },
   { id: "u.build", title: "On the building site", titleNl: "Op de bouw", emoji: "🏗️", color: "#d97706", lessons: [
       { id: "l.tools", title: "Tools and materials" },

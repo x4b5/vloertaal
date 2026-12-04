@@ -678,6 +678,20 @@ const laterTips = [
     ],
     'Asking money for a job is a warning sign. A temp agency may not charge you for finding work. You can also look for work on werk.nl.',
     ABUSE_LINE,
+  ),  tipFor(
+    'lastday',
+    '👋',
+    'Your last day: hand in, and say goodbye',
+    'On your last day, hand in what belongs to the company: your card, keys, work clothes and tools. Ask for a receipt (ontvangstbewijs), or a short mail that everything is back. Did you pay a deposit (borg)? Ask when you get it back. Say goodbye to your colleagues and your supervisor. A short thank-you leaves a good memory, and you may need a reference later.',
+    ['Kan ik een bewijs krijgen dat ik alles heb ingeleverd?', 'Can I get proof that I handed everything in?'],
+    'It is your last day. You hand in your keys and work clothes. Nobody writes anything down. What do you do?',
+    [
+      'Ask for a receipt or a short mail.',
+      'Nothing: they will remember it.',
+      'Keep the clothes until they ask.',
+    ],
+    'Sometimes a company says later that something is missing, and takes money off your final pay. A receipt shows that you handed everything in.',
+    HOUSE_LINE,
   ),
 ];
 
@@ -1137,6 +1151,20 @@ const toolsTips = [
     ],
     'Colleagues often switch to English to be kind. When you ask for Dutch, most of them are happy to help. Speaking a little every day at work is one of the fastest ways to learn.',
     NONE,
+  ),  tipFor(
+    'photo',
+    '📸',
+    'Show the problem with a photo',
+    'Is something broken or damaged, and is it hard to explain in Dutch? Take a photo and send it to your supervisor, with one short sentence: what and where. First ask if photos are allowed. In some places they are not, for example where there are patients, children or secret products. Never take a photo of a person without asking.',
+    ['Ik stuur je een foto van het probleem.', 'I will send you a photo of the problem.'],
+    'A delivery arrives with a broken box. Your supervisor is not there. What do you do?',
+    [
+      'Take a photo and send it to your supervisor.',
+      'Throw the broken box away.',
+      'Wait until your supervisor asks about it.',
+    ],
+    'A photo shows at once what is wrong. Your supervisor can decide quickly, and the photo shows that the damage was there when it arrived.',
+    HOUSE_LINE,
   ),
 ];
 

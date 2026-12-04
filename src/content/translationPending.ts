@@ -17,7 +17,12 @@ import { workUnits } from './work';
  * gebeurd?" (4 December 2026; translated the same day). And the four lessons of "Waarom? Een reden
  * geven" (4 December 2026; translated the same day).
  */
-export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
+export const TRANSLATION_PENDING_LESSONS: readonly string[] = [
+  // The four new lessons of 4 December 2026, in existing units: the last working day (Werk kwijt),
+  // a photo of a problem (Slimme hulpmiddelen, toolsUnit) and two lessons of sayings (Uitdrukkingen
+  // en gezegden, src/content/sayings.ts). Translations to follow.
+  'lastday', 'photo', 'busyday', 'oops',
+];
 
 /**
  * The words of the pending lessons of curriculum.ts ("Tijd en rooster", "Als het misgaat"): the
@@ -25,7 +30,10 @@ export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
  * this one), so they are listed here. The same for the units that are not in workUnits: cultureUnits.ts
  * (l.appraisal) and dataUnit (l.forms), 27 November 2026.
  */
-const PENDING_CURRICULUM_WORDS: readonly string[] = [];
+const PENDING_CURRICULUM_WORDS: readonly string[] = [
+  // toolsUnit (l.photo, 4 December 2026).
+  'w.fotomaken', 'w.beschadiging', 'w.knipperen', 'w.wazig', 'w.scheur', 'w.vastleggen',
+];
 
 /**
  * "Kun je nu" lines of units that are translated, added with pending lessons (src/content/kunJeNu.ts):
@@ -51,6 +59,7 @@ const OWN_ID = TRANSLATION_PENDING_LESSONS.length ? new RegExp(`^[lscd]\\.(${TRA
  *  "Kun je nu" line of a pending unit: "kjn.u.ruwbouw.1") still to come? The Belgian twin of a pending
  *  id ("be.l.neighbours", "be.c.join.b": src/content/taalBe) waits with it. */
 export const translationPending = (id: string): boolean => {
-  const nl = id.startsWith('be.') ? id.slice(3) : id;
+  // "w.tandje.lit": what the words of a saying say (src/content/sayings.ts) waits with the saying.
+  const nl = (id.startsWith('be.') ? id.slice(3) : id).replace(/\.lit$/, '');
   return pendingIds.has(nl) || (OWN_ID?.test(nl) ?? false) || PENDING_UNITS.some((u) => nl.startsWith(`kjn.${u}.`));
 };

@@ -967,6 +967,28 @@ const laterUnits: Unit[] = [
       ],
       [['Kunnen we je bellen als er werk is?', 'Can we call you when there is work?'], ['Ja, graag. Hier is mijn nummer.', 'Yes, please. Here is my number.']],
     ),
+    // Je laatste werkdag (4 December 2026, the fourth lesson of the unit): hand in what belongs to the
+    // company, with a receipt, and say goodbye. "het pasje" (w.pasje), "de werkkleding"
+    // (w.werkkleding) and "de borg" (w.borg) are words of other lessons: here they come in the
+    // sentences and the tip. The same in Belgium (no law, no body).
+    lesson(
+      'lastday',
+      'Your last working day',
+      [
+        ['inleveren', 'inleveren', 'to hand in (give back)', '📥'],
+        ['laatstewerkdag', 'de laatste werkdag', 'the last working day', '🗓️'],
+        ['ontvangstbewijs', 'het ontvangstbewijs', 'the receipt (a paper that says you gave it back)', '🧾'],
+        ['spullen', 'de spullen', 'the things, your stuff', '🎒'],
+        ['samenwerking', 'de samenwerking', 'the working together', '🤝', false],
+        ['missen', 'missen', 'to miss (someone)', '🥲', false],
+      ],
+      [
+        ['Waar moet ik mijn pasje en mijn werkkleding inleveren?', 'Where must I hand in my card and my work clothes?'],
+        ['Bedankt voor de fijne samenwerking.', 'Thank you for working together so well.'],
+        ['Krijg ik mijn borg terug?', 'Do I get my deposit back?'],
+      ],
+      [['Vandaag is je laatste werkdag, toch?', 'Today is your last working day, right?'], ['Ja. Ik ga jullie missen!', 'Yes. I will miss you all!']],
+    ),
   ]),
 ];
 
@@ -4141,6 +4163,27 @@ export const toolsUnit = unit('tools', 'Smart tools', 'Slimme hulpmiddelen', '�
       ['Wil je Nederlands met mij praten?', 'Will you speak Dutch with me?'],
     ],
     [['Zal ik Engels praten?', 'Shall I speak English?'], ['Nee, liever Nederlands. Ik wil oefenen.', 'No, Dutch please. I want to practise.']],
+  ),
+  // Laat het zien met een foto (4 December 2026, the fourth lesson of the unit): a photo of a problem
+  // says what is hard to say in Dutch. "het lampje" (w.lampje), "de bijlage" (w.bijlage) and
+  // "geheim" (w.geheim) are words of other lessons.
+  lesson(
+    'photo',
+    'Show it with a photo',
+    [
+      ['fotomaken', 'een foto maken', 'to take a photo', '📸'],
+      ['beschadiging', 'de beschadiging', 'the damage', '💥'],
+      ['knipperen', 'knipperen', 'to flash, to blink (a light)', '💡'],
+      ['wazig', 'wazig', 'blurry (not sharp)', '🌫️'],
+      ['scheur', 'de scheur', 'the crack, the tear', '⚡'],
+      ['vastleggen', 'vastleggen', 'to record (so it is not forgotten)', '📌', false],
+    ],
+    [
+      ['Ik maak een foto van de beschadiging.', 'I take a photo of the damage.'],
+      ['De foto is wazig. Ik maak er nog een.', 'The photo is blurry. I will take another one.'],
+      ["Mag ik hier foto's maken?", 'May I take photos here?'],
+    ],
+    [['Wat is er mis met de machine?', 'What is wrong with the machine?'], ['Dit lampje knippert. Ik stuur je een foto.', 'This light is flashing. I will send you a photo.']],
   ),
 ]);
 

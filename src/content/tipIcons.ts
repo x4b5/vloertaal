@@ -153,6 +153,8 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '💔': 'w.gebroken',
   // "Waarom? Een reden geven" (4 December 2026): the light bulb of "snappen" (l.askwhy).
   '💡': 'w.snappen',
+  '⚙': 'w.tandje',
+  '🏖': 'w.zand',
   // The five units of 23 November 2026 (Schoonmaak, Horeca, Zorg, Winkel, uitzendwerk): each tip shows
   // a word of its own lesson (placeholder drawings for now); the bill (💶, the work-rules table: cash)
   // and home care (🗝, the bunch of keys above) keep the drawings those emoji already have.

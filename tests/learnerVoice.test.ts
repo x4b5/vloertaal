@@ -298,6 +298,11 @@ const PENDING_RECORDING = new Set<string>([
   'Omdat de vloer nat is. Zo glijdt niemand uit.',
   'Er ligt olie op de vloer. Daarom moet je even omlopen.',
   'Zodat de chauffeur ons goed ziet.',
+  // The four new lessons of 4 December 2026:
+  'Ja. Ik ga jullie missen!',
+  'Dit lampje knippert. Ik stuur je een foto.',
+  'Ja hoor. Wat moet ik nu eerst doen?',
+  'Dank je. Volgende keer let ik beter op.',
 ]);
 
 

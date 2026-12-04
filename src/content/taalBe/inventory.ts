@@ -56,6 +56,8 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.translate': L('A', 'A'),
     'l.understood': L('A', 'A'),
     'l.keeplearning': L('B', 'B', 'het Taalhuis → het Huis van het Nederlands; NOS Jeugdjournaal → Karrewiet (VRT)'),
+    // 4 December 2026: a photo of a problem, the same in Belgium (no law, no body).
+    'l.photo': L('A', 'A', 'nakijken: de bijlage, wazig ("onscherp")'),
   } },
   // "Veiligheid" became "Veiligheid" (u.safety) and "Als het misgaat" (u.emergency) on 8 November 2026.
   'u.safety': { kind: 'A', lessons: {
@@ -190,6 +192,9 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   'u.sayings': { kind: 'B', lessons: {
     'l.easy': L('A', 'A', 'de tip zegt "Here, people" (was "Dutch people")'),
     'l.plain': L('A', 'B', '"Dutch colleagues often say directly": Vlamingen zijn vaak minder direct'),
+    // 4 December 2026: two lessons more. The sayings are Dutch; most are known in Flanders too.
+    'l.busyday': L('A', 'A', 'nakijken door een Vlaamse NT2-docent: "een tandje bijsteken" is in Vlaanderen gewoner dan "bijzetten"; "de kantjes ervan aflopen" kent men minder'),
+    'l.oops': L('A', 'A', 'nakijken door een Vlaamse NT2-docent: "zand erover" en "door de mand vallen" kent men ook; "buiten je boekje gaan" minder'),
   } },
   'u.rights': { kind: 'B', lessons: {
     'l.health': L('C', 'C', 'Arbowet, Arbeidsinspectie, pauze na 5,5 uur → Welzijnswet, Arbeidswet, pauze na 6 uur, Toezicht op de Sociale Wetten'),
@@ -266,6 +271,8 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.ww': L('C', 'C', 'WW, UWV, werk.nl → werkloosheidsuitkering, RVA, C4, VDAB'),
     'l.jobends': L('B', 'B', 'zinnen met het Juridisch Loket en de zorgverzekering; tip: gemeente, zorgverzekering'),
     'l.newjob': L('B', 'B', 'loonstroken → loonbrieven; werk.nl en uitzendbureaus → VDAB en interimkantoren'),
+    // 4 December 2026: hand in, a receipt, a deposit and a goodbye; no law and no body, the same in Belgium.
+    'l.lastday': L('A', 'A', 'nakijken: het pasje ("de badge"), de werkkleding ("de werkkledij"), de borg ("de waarborg")'),
   } },
   'u.build': { kind: 'A', lessons: {
     'l.tools': L('A', 'A'),
