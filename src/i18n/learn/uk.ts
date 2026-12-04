@@ -377,6 +377,15 @@ const t: CultureTranslation = {
     'c.animalsafe.a.why': "Питають, чи можна її погладити: краще ні, і чому.", // nieuw, nalezen
     'c.sickanimal.a.why': "Питають, що не так: що помічено, і все записано.", // nieuw, nalezen
     'c.petowner.a.why': "Питають, як усе пройшло: вона їла й гралася.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Питають про каву: так, і одразу новий кавник.", // nieuw, nalezen
+    'c.linen.a.why': "Питають чому: пляма, а це не для гостя.", // nieuw, nalezen
+    'c.knock.a.why': "Просять прийти пізніше: звісно, і о котрій.", // nieuw, nalezen
+    'c.lostfound.a.why': "Питають про зарядку: який номер, і її здають.", // nieuw, nalezen
+    'c.campsite.a.why': "Питають про сміття: де, і ти проводиш туди.", // nieuw, nalezen
+    'c.themepark.a.why': "Просять порушити правило: ввічливе «ні», і чому.", // nieuw, nalezen
+    'c.festival.a.why': "Просять пустити все одно: не тобі вирішувати, і куди йти.", // nieuw, nalezen
+    'c.lostchild.a.why': "Батьки хвилюються: спокій, запитання й повідомлення.", // nieuw, nalezen
   },
 };
 

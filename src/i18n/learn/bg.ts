@@ -377,6 +377,15 @@ const t: CultureTranslation = {
     'c.animalsafe.a.why': "Питат дали може да я погалят: по-добре не, и защо.", // nieuw, nalezen
     'c.sickanimal.a.why': "Питат какво му е: какво се вижда, и е записано.", // nieuw, nalezen
     'c.petowner.a.why': "Питат как е минало: яде и игра.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Питат за кафе: да, и веднага нова кана.", // nieuw, nalezen
+    'c.linen.a.why': "Питат защо: петно, а това не е за гост.", // nieuw, nalezen
+    'c.knock.a.why': "Молят да дойдеш по-късно: разбира се, и в колко часа.", // nieuw, nalezen
+    'c.lostfound.a.why': "Питат за зарядното: от коя стая, и го предаваш.", // nieuw, nalezen
+    'c.campsite.a.why': "Питат за боклука: къде, и ги завеждаш дотам.", // nieuw, nalezen
+    'c.themepark.a.why': "Молят да нарушиш правилото: любезно „не“, и защо.", // nieuw, nalezen
+    'c.festival.a.why': "Молят да влязат все пак: не решаваш ти, и къде да отидат.", // nieuw, nalezen
+    'c.lostchild.a.why': "Разтревожен родител: спокойствие, въпрос и съобщение.", // nieuw, nalezen
   },
 };
 

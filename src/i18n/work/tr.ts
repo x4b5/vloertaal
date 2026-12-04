@@ -5615,6 +5615,169 @@ const t: CultureTranslation = {
     'c.petowner.o2': "Bir şey demezsin, kendisi görür.", // nieuw, nalezen
     'c.petowner.o3': "Ona köpeğin hasta olduğunu söylersin.", // nieuw, nalezen
     'c.petowner.w': "Sahibi, hayvanının nasıl olduğunu bilmek ister. Gördüğün şey, veterinere gidip gitmemeye karar vermesine yardım eder.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'u.hotel': "Otelde çalışmak", // nieuw, nalezen
+    'l.buffet': "Kahvaltı büfesi", // nieuw, nalezen
+    'w.buffet': "açık büfe", // nieuw, nalezen
+    'w.roerei': "çırpılmış yumurta", // nieuw, nalezen
+    'w.servet': "peçete", // nieuw, nalezen
+    'w.dekken': "sofra kurmak", // nieuw, nalezen
+    'w.koffiekan': "kahve sürahisi", // nieuw, nalezen
+    'w.op': "bitti (hiç kalmadı)", // nieuw, nalezen
+    's.buffet.1': "Çırpılmış yumurta neredeyse bitti. Yenisini getiriyorum.", // nieuw, nalezen
+    's.buffet.2': "Kahvaltı için masaları kuruyorum.", // nieuw, nalezen
+    's.buffet.3': "Büfe on buçukta kapanıyor.", // nieuw, nalezen
+    'c.buffet.q': "Hiç kahve kaldı mı?", // nieuw, nalezen
+    'c.buffet.a': "Evet, hemen yeni bir kahve sürahisi getiriyorum.", // nieuw, nalezen
+    'c.buffet': "Önce misafirler, koridorda da", // nieuw, nalezen
+    'c.buffet.b': "Otelde misafirler önce gelir: koridorda, asansörde ve büfede. Dur, kenara çekil ve selam ver: “Goedemorgen”. Misafirlerin duyabileceği yerde iş arkadaşlarınla ya da telefonda yüksek sesle konuşma. Büfeyi dolu ve düzenli tut, boş tabakları hemen kaldır. Amirin izin vermedikçe büfeden kendin yeme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.buffet.p': "Günaydın. Hemen dolduruyorum.", // nieuw, nalezen
+    'c.buffet.s': "Dar bir koridorda dolu bir tepsi taşıyorsun. Bir misafir sana doğru geliyor. Ne yaparsın?", // nieuw, nalezen
+    'c.buffet.o1': "Durur, kenara çekilir ve misafiri selamlarsın.", // nieuw, nalezen
+    'c.buffet.o2': "Hızlıca yürümeye devam edersin, tepsi ağır.", // nieuw, nalezen
+    'c.buffet.o3': "Misafirden senin için kenara çekilmesini istersin.", // nieuw, nalezen
+    'c.buffet.w': "Misafirler, çalışanların onlara nasıl davrandığını fark eder. Kısa bir duruş ve bir selam, iyi bir otelin beklediği şeydir.", // nieuw, nalezen
+    'l.linen': "Çarşaf ve havlu odası", // nieuw, nalezen
+    'w.wasgoed': "çamaşır (yıkanacak)", // nieuw, nalezen
+    'w.linnenkamer': "çarşaf ve havlu odası", // nieuw, nalezen
+    'w.vouwen': "katlamak", // nieuw, nalezen
+    'w.vlek': "leke", // nieuw, nalezen
+    'w.wasmachine': "çamaşır makinesi", // nieuw, nalezen
+    'w.droger': "kurutma makinesi", // nieuw, nalezen
+    's.linen.1': "Havluları böyle katla, kenarı öne gelecek şekilde.", // nieuw, nalezen
+    's.linen.2': "Bu çarşafta leke var. Onu ayırıyorum.", // nieuw, nalezen
+    's.linen.3': "Kurutma makinesi bitti. Çamaşırları çıkar.", // nieuw, nalezen
+    'c.linen.q': "O çarşafı neden ayırıyorsun?", // nieuw, nalezen
+    'c.linen.a': "Üzerinde leke var. Onu misafire vermeyiz.", // nieuw, nalezen
+    'c.linen': "Islak çamaşır ağırdır", // nieuw, nalezen
+    'c.linen.b': "Bir yük ıslak çarşaf ve havlu düşündüğünden daha ağır olabilir. Arabayı kullan ve çok yüksek doldurma: üstünden görebilmelisin. Makineden çamaşır çıkarırken dizlerini bük. Hâlâ dönen bir makineye asla elini sokma. Lekeli ya da delik bir çarşaf ayrı bir torbaya gider, bir odaya geri gitmez. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.linen.p': "Bir dakika yardım edebilir misin? Bu araba çok ağır.", // nieuw, nalezen
+    'c.linen.s': "Çamaşır arabası çok dolu ve üstünden göremiyorsun. Asansör koridorun sonunda. Ne yaparsın?", // nieuw, nalezen
+    'c.linen.o1': "Bir kısmını indirir, iki kez gidersin.", // nieuw, nalezen
+    'c.linen.o2': "Yine de yavaşça ve dikkatlice itersin.", // nieuw, nalezen
+    'c.linen.o3': "Görebilmek için arkandan çekersin.", // nieuw, nalezen
+    'c.linen.w': "Üstünden göremediğin bir araba bir misafire ya da iş arkadaşına çarpabilir. İki sefer birkaç dakika sürer; bir kaza çok daha uzun sürer.", // nieuw, nalezen
+    'l.knock': "Önce kapıyı çal", // nieuw, nalezen
+    'w.aankloppen': "kapıyı çalmak", // nieuw, nalezen
+    'w.nietstoren': "rahatsız etmeyin (kapı kartı)", // nieuw, nalezen
+    'w.schoonmaakkar': "temizlik arabası", // nieuw, nalezen
+    'w.minibar': "minibar (odadaki küçük buzdolabı)", // nieuw, nalezen
+    'w.sleutelkaart': "kart anahtar", // nieuw, nalezen
+    'w.later': "sonra", // nieuw, nalezen
+    's.knock.1': "İki kez kapıyı çal ve kim olduğunu söyle.", // nieuw, nalezen
+    's.knock.2': "Kapıda rahatsız etmeyin mi yazıyor? O zaman içeri girme.", // nieuw, nalezen
+    's.knock.3': "Kart anahtarım bu odada çalışmıyor.", // nieuw, nalezen
+    'c.knock.q': "Odamı daha sonra yapabilir misiniz?", // nieuw, nalezen
+    'c.knock.a': "Tabii. Saat kaçta sizin için uygun?", // nieuw, nalezen
+    'c.knock': "Kapıyı çal, bekle, kim olduğunu söyle", // nieuw, nalezen
+    'c.knock.b': "Bir misafirin odasına girmeden önce: iki kez kapıyı çal, kim olduğunu söyle (“Schoonmaak” ya da “Housekeeping”) ve biraz bekle. Tekrar çal. Ancak ondan sonra kapıyı aç ve çalışırken kapıyı açık tut. Misafir hâlâ içeride mi? Ne zaman geri gelebileceğini sor. “Niet storen” kartı şu demektir: içeri girme. Kart bütün gün orada mı asılı? Amirine söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.knock.p': "Günaydın, kat hizmetleri. İçeri girebilir miyim?", // nieuw, nalezen
+    'c.knock.s': "Kapıyı çalıp kim olduğunu söylüyorsun. Kimse cevap vermiyor ama banyoda akan su sesi duyuyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.knock.o1': "Sonra gelir, önce başka bir oda yaparsın.", // nieuw, nalezen
+    'c.knock.o2': "Sessizce girer, yataktan başlarsın.", // nieuw, nalezen
+    'c.knock.o3': "Banyo kapısını çalıp sorarsın.", // nieuw, nalezen
+    'c.knock.w': "Misafir odada ve seni beklemiyor. Sonra gelmek misafirin mahremiyetini korur, seninkini de.", // nieuw, nalezen
+    'l.lostfound': "Bir şey mi buldun? Teslim et", // nieuw, nalezen
+    'w.gevonden': "kayıp eşya (bulunan şey)", // nieuw, nalezen
+    'w.portemonnee': "cüzdan", // nieuw, nalezen
+    'w.afgeven': "teslim etmek", // nieuw, nalezen
+    'w.oplader': "şarj aleti", // nieuw, nalezen
+    'w.sieraad': "takı, mücevher", // nieuw, nalezen
+    'w.zonnebril': "güneş gözlüğü", // nieuw, nalezen
+    's.lostfound.1': "108 numaralı odada bir cüzdan buldum.", // nieuw, nalezen
+    's.lostfound.2': "Onu resepsiyona teslim et.", // nieuw, nalezen
+    's.lostfound.3': "Onu nerede ve ne zaman bulduğunu yaz.", // nieuw, nalezen
+    'c.lostfound.q': "O şarj aletiyle ne yapıyorsun?", // nieuw, nalezen
+    'c.lostfound.a': "12 numaralı odadaydı. Resepsiyona teslim ediyorum.", // nieuw, nalezen
+    'c.lostfound': "Buldun mu? Her zaman teslim et", // nieuw, nalezen
+    'c.lostfound.b': "Misafirler bir şeyler unutur: şarj aleti, gözlük, yüzük, para. Ne bulursan bul, küçük ya da ucuz bir şey bile olsa, hemen resepsiyona ya da amirine teslim et. Hangi odada ve ne zaman bulduğunu söyle ya da yaz. Hiçbir şeyi kendine saklama ve onun kendisine ait olduğunu söyleyen birine asla verme: bunu resepsiyon kontrol eder. Bulunan bir şeyi saklamak işine mal olabilir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.lostfound.p': "Bunu 12 numaralı odada buldum.", // nieuw, nalezen
+    'c.lostfound.s': "Bir odada yatağın altında 20 euroluk bir banknot buluyorsun. Misafir çoktan gitti. Ne yaparsın?", // nieuw, nalezen
+    'c.lostfound.o1': "Teslim eder, hangi oda olduğunu söylersin.", // nieuw, nalezen
+    'c.lostfound.o2': "Saklarsın, misafir onu aramaz.", // nieuw, nalezen
+    'c.lostfound.o3': "Sonraki misafir için orada bırakırsın.", // nieuw, nalezen
+    'c.lostfound.w': "Para da kayıp eşyadır. Teslim etmek seni korur: kimse sonra senin aldığını söyleyemez.", // nieuw, nalezen
+    'u.recreation': "Kamp alanı, park ve etkinlikler", // nieuw, nalezen
+    'l.campsite': "Kamp alanında", // nieuw, nalezen
+    'w.camping': "kamp alanı", // nieuw, nalezen
+    'w.tent': "çadır", // nieuw, nalezen
+    'w.caravan': "karavan", // nieuw, nalezen
+    'w.sanitairgebouw': "tuvalet ve duş binası", // nieuw, nalezen
+    'w.standplaats': "kamp yeri (çadır, karavan)", // nieuw, nalezen
+    'w.bungalow': "tatil evi, bungalov", // nieuw, nalezen
+    's.campsite.1': "Tuvalet ve duş binasını günde üç kez temizliyorum.", // nieuw, nalezen
+    's.campsite.2': "Yeriniz 45 numara, çimenliğin yanında.", // nieuw, nalezen
+    's.campsite.3': "Bungalov saat onda boş olmalı.", // nieuw, nalezen
+    'c.campsite.q': "Çöpümü nereye atabilirim?", // nieuw, nalezen
+    'c.campsite.a': "Çöp konteynerleri girişte. Sizinle oraya kadar yürüyeyim.", // nieuw, nalezen
+    'c.campsite': "Onlar tatilde, sen işte", // nieuw, nalezen
+    'c.campsite.b': "Kamp alanında ya da tatil köyünde misafirler rahattır, bazen de gürültülü. Güler yüzlü ol, ama kurallar herkes için geçerli: gece sessizlik, çimenlerde araba yok, çöp konteynere. Tartışmaya girme. Kuralı sakince açıkla ve bir misafir dinlemezse bir iş arkadaşını ya da güvenliği çağır. Geceleri gürültülü bir gruba asla yalnız gitme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.campsite.p': "Müziği biraz kısar mısınız? Gece sessizliği saati.", // nieuw, nalezen
+    'c.campsite.s': "Gece on bir buçukta bir grup misafir yüksek sesle müzik çalıyor. Diğer misafirler sana şikâyet ediyor. Ne yaparsın?", // nieuw, nalezen
+    'c.campsite.o1': "Kibarca rica eder, sürerse güvenliği çağırırsın.", // nieuw, nalezen
+    'c.campsite.o2': "Onların müziğini kendin kapatırsın.", // nieuw, nalezen
+    'c.campsite.o3': "Beklersin, nasılsa kendileri dururlar.", // nieuw, nalezen
+    'c.campsite.w': "Kibar bir rica çoğu zaman işe yarar. Yaramazsa güvenlik devralır: bu onların işi, senin kavgan değil.", // nieuw, nalezen
+    'l.themepark': "Eğlence aracının başında", // nieuw, nalezen
+    'w.attractie': "eğlence aracı (lunaparkta)", // nieuw, nalezen
+    'w.wachtrij': "sıra, kuyruk", // nieuw, nalezen
+    'w.beugel': "güvenlik barı", // nieuw, nalezen
+    'w.meetlat': "boy ölçme tahtası", // nieuw, nalezen
+    'w.draaimolen': "atlıkarınca", // nieuw, nalezen
+    'w.groot': "boyu yeterli", // nieuw, nalezen
+    's.themepark.1': "Klik sesi duyana kadar güvenlik barını aşağı çekin.", // nieuw, nalezen
+    's.themepark.2': "Bu eğlence aracı için daha çok küçüksün. Üzgünüm.", // nieuw, nalezen
+    's.themepark.3': "Araç tamamen durana kadar oturun.", // nieuw, nalezen
+    'c.themepark.q': "Oğlum yine de binebilir mi? Boyu neredeyse yetiyor.", // nieuw, nalezen
+    'c.themepark.a': "Hayır, üzgünüm. Bu onun güvenliği için.", // nieuw, nalezen
+    'c.themepark': "Güvenlik kuralı asla esnemez", // nieuw, nalezen
+    'c.themepark.b': "Bir eğlence aracında güvenlik, memnun bir misafirden önce gelir. Her güvenlik barını kendin kontrol et, misafir kapalı olduğunu söylese de. Boy ölçme tahtası kesin bir kuraldır: çizginin altı hayır demektir, bir anne ya da baba kızsa bile. Aracı ancak herkes oturduğunda ve alan boş olduğunda çalıştır. Araç çalışırken garip bir şey mi görüyorsun? Durdurma düğmesine bas ve amirini çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.themepark.p': "Üzgünüm, gerçekten olmaz. Bu onun güvenliği için.", // nieuw, nalezen
+    'c.themepark.s': "Bir çocuk boy ölçme tahtasındaki çizginin biraz altında. Babası diyor ki: “Hadi ama, sadece bir santim.” Ne yaparsın?", // nieuw, nalezen
+    'c.themepark.o1': "Kibarca hayır der, nedenini açıklarsın.", // nieuw, nalezen
+    'c.themepark.o2': "Binmesine izin verirsin, bir santim bir şey değil.", // nieuw, nalezen
+    'c.themepark.o3': "Babası yanına oturursa binmesine izin verirsin.", // nieuw, nalezen
+    'c.themepark.w': "Güvenlik barı belli bir boydaki bir vücut için yapılmıştır. Çizginin altındaki bir çocuk kayıp düşebilir.", // nieuw, nalezen
+    'l.festival': "Bir festivalde", // nieuw, nalezen
+    'w.festival': "festival", // nieuw, nalezen
+    'w.podium': "sahne", // nieuw, nalezen
+    'w.polsbandje': "bileklik (bilet)", // nieuw, nalezen
+    'w.afbouwen': "sökmek (sahne, çadır)", // nieuw, nalezen
+    'w.dranghek': "kalabalık bariyeri", // nieuw, nalezen
+    'w.menigte': "kalabalık", // nieuw, nalezen
+    's.festival.1': "Lütfen bilekliğinizi gösterin.", // nieuw, nalezen
+    's.festival.2': "Festivalden sonra sahneyi sökeriz.", // nieuw, nalezen
+    's.festival.3': "Acil çıkışı her zaman boş tut.", // nieuw, nalezen
+    'c.festival.q': "Bilekliğimi kaybettim. Yine de girebilir miyim?", // nieuw, nalezen
+    'c.festival.a': "Buna ben karar veremem. Lütfen girişteki gişeye gidin.", // nieuw, nalezen
+    'c.festival': "Su, kulak tıkacı ve kalabalığa bir göz", // nieuw, nalezen
+    'c.festival.b': "Festival günleri uzun, sıcak ve gürültülüdür. Sık sık su iç ve sana verilen kulak tıkaçlarını tak. Acil çıkışların ve ilk yardım noktasının nerede olduğunu bil. Çıkışları ve yolları boş tut. Kötü görünen birini ya da bariyerde bir sıkışma mı görüyorsun? Hemen telsizle bildir ve yardım gelene kadar o kişinin yanında kal. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.festival.p': "Sahnenin yanında biri iyi değil. İlk yardım gönderin.", // nieuw, nalezen
+    'c.festival.s': "Sahnenin önünde bir kız çok solgun görünüyor. Yere oturuyor. Ne yaparsın?", // nieuw, nalezen
+    'c.festival.o1': "Yanında kalır, telsizle ilk yardım çağırırsın.", // nieuw, nalezen
+    'c.festival.o2': "Ona biraz suyundan verir, yürümeye devam edersin.", // nieuw, nalezen
+    'c.festival.o3': "Arkadaşlarına onu dışarı çıkarmalarını söylersin.", // nieuw, nalezen
+    'c.festival.w': "Kalabalıkta yardımın gelmesi uzun sürebilir. Telsizle haber vermen ve yanında olman fark yaratır.", // nieuw, nalezen
+    'l.lostchild': "Bir çocuk kayboldu", // nieuw, nalezen
+    'w.verdwaald': "kaybolmuş (yolu bilmiyor)", // nieuw, nalezen
+    'w.ontmoetingspunt': "buluşma noktası", // nieuw, nalezen
+    'w.omroepen': "anons etmek", // nieuw, nalezen
+    'w.jas': "mont, ceket", // nieuw, nalezen
+    'w.pet': "kasket, şapka", // nieuw, nalezen
+    'w.beschrijving': "tarif (nasıl göründüğü)", // nieuw, nalezen
+    's.lostchild.1': "Adın ne? Annenle baban nerede?", // nieuw, nalezen
+    's.lostchild.2': "Üzerinde ne var? Kırmızı bir mont ve mavi bir şapka.", // nieuw, nalezen
+    's.lostchild.3': "Hadi, benimle buluşma noktasına gel.", // nieuw, nalezen
+    'c.lostchild.q': "Oğlumu artık göremiyorum!", // nieuw, nalezen
+    'c.lostchild.a': "Sakin olun. Üzerinde ne var? Hemen bildiriyorum.", // nieuw, nalezen
+    'c.lostchild': "Kayıp çocuk: kal, tarif et, haber ver", // nieuw, nalezen
+    'c.lostchild.b': "Kaybolan bir çocuk korkar. Çocuğun yanında kal, onun boyuna eğil ve sakince konuş. Çocukla tek başına bir yere gitme ve parktan ya da alandan asla çıkma. Telsizle buluşma noktasını ya da amirini ara. Çocuğun nasıl göründüğünü söyle: yaşı, kıyafetleri, saç rengi. Çocuğunu arayan bir anne ya da babaya da aynı şeyleri sor ve hemen bildir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.lostchild.p': "Bir çocuk buldum, yaklaşık beş yaşında bir oğlan, kırmızı montlu.", // nieuw, nalezen
+    'c.lostchild.s': "Atlıkarıncanın yanında küçük bir kız ağlıyor. Annesini bulamıyor. Ne yaparsın?", // nieuw, nalezen
+    'c.lostchild.o1': "Yanında kalır, buluşma noktasını ararsın.", // nieuw, nalezen
+    'c.lostchild.o2': "Elinden tutar, parkta etrafa bakarsın.", // nieuw, nalezen
+    'c.lostchild.o3': "Burada beklemesini söyler, gidip ararsın.", // nieuw, nalezen
+    'c.lostchild.w': "Anne ve baba da arıyor. Olduğun yerde kalıp haber verirsen, park onları en hızlı şekilde bir araya getirir.", // nieuw, nalezen
   },
 };
 

@@ -203,6 +203,11 @@ const t: CultureTranslation = {
     'kjn.u.livestock.2': "Мога да попитам коя крава получава лекарства.", // nieuw, nalezen
     'kjn.u.animalcare.1': "Мога да кажа какво виждам при болно животно.", // nieuw, nalezen
     'kjn.u.animalcare.2': "Мога да разкажа на собственик как е минало.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'kjn.u.hotel.1': "Мога да попитам гост кога да почистя стаята му.", // nieuw, nalezen
+    'kjn.u.hotel.2': "Мога да кажа къде намерих нещо.", // nieuw, nalezen
+    'kjn.u.recreation.1': "Мога любезно да обясня на посетител, че нещо не е позволено.", // nieuw, nalezen
+    'kjn.u.recreation.2': "Мога да кажа с какво е облечено едно дете.", // nieuw, nalezen
   },
 };
 

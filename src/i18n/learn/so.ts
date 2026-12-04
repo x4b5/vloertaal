@@ -372,6 +372,15 @@ const t: CultureTranslation = {
     'c.animalsafe.a.why': "Waxaa la weydiiyay inaad salaaxi karto: ka fiican maya, iyo sababta.", // nieuw, nalezen
     'c.sickanimal.a.why': "Waxaa la weydiiyay waxa khaldan: waxa aad aragtay, oo la qoray.", // nieuw, nalezen
     'c.petowner.a.why': "Waxaa la weydiiyay sida ay ahayd: way cuntay oo way ciyaartay.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Waxaa la weydiiyay kafee: haa, iyo jalxad cusub isla markiiba.", // nieuw, nalezen
+    'c.linen.a.why': "Waxaa la weydiiyay sababta: bar wasakh ah, taasna marti looma dhiibo.", // nieuw, nalezen
+    'c.knock.a.why': "Waxaa la codsaday goor dambe: dabcan, iyo saacaddee.", // nieuw, nalezen
+    'c.lostfound.a.why': "Waxaa la weydiiyay shaarjarka: qolka, oo waa la dhiibayaa.", // nieuw, nalezen
+    'c.campsite.a.why': "Waxaa la weydiiyay qashinka: meesha, iyo la socodka.", // nieuw, nalezen
+    'c.themepark.a.why': "Waxaa la codsaday in xeerka la leexiyo: maya edeb leh, iyo sababta.", // nieuw, nalezen
+    'c.festival.a.why': "Waxaa la codsaday in si kastaba loo galo: go'aankaagu ma aha, iyo meesha loo tago.", // nieuw, nalezen
+    'c.lostchild.a.why': "Waalid walwalsan: degganaan, su'aal, iyo warbixin.", // nieuw, nalezen
   },
 };
 export default t;

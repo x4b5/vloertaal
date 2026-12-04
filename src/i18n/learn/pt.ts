@@ -375,6 +375,15 @@ const t: CultureTranslation = {
     'c.animalsafe.a.why': "Perguntam-te se podem fazer-lhe festas: melhor não, e porquê.", // nieuw, nalezen
     'c.sickanimal.a.why': "Perguntam-te o que se passa: o que viste, e apontado.", // nieuw, nalezen
     'c.petowner.a.why': "Perguntam-te como correu: comeu e brincou.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Perguntam-te pelo café: sim, e já uma cafeteira nova.", // nieuw, nalezen
+    'c.linen.a.why': "Perguntam-te porquê: uma mancha, e isso não é para um hóspede.", // nieuw, nalezen
+    'c.knock.a.why': "Pedem-te para vir mais tarde: claro, e a que horas.", // nieuw, nalezen
+    'c.lostfound.a.why': "Perguntam-te pelo carregador: de que quarto, e entregue.", // nieuw, nalezen
+    'c.campsite.a.why': "Perguntam-te pelo lixo: onde, e vais com o cliente.", // nieuw, nalezen
+    'c.themepark.a.why': "Pedem-te para fugir à regra: um não simpático, e porquê.", // nieuw, nalezen
+    'c.festival.a.why': "Pedem-te para entrar na mesma: não és tu que decides, e para onde ir.", // nieuw, nalezen
+    'c.lostchild.a.why': "Um pai preocupado: calma, uma pergunta e um aviso.", // nieuw, nalezen
   },
 };
 

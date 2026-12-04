@@ -37,15 +37,15 @@ export default {
       <path d="M8 84H112" stroke={PAL.mist} strokeWidth="1.6" />
       <path d="M14 80L22 36H98L106 80Z" fill={PAL.mist} />
       <path d="M22 36H98L99 41H21Z" fill={PAL.steel} opacity=".7" />
-      {/* The scrambled egg: one soft mass, then its curds with a shade and a light top */}
-      <path d="M20 46Q24 36 40 36H82Q98 36 100 46L104 78H16Z" fill={PAL.yellow} />
+      {/* The scrambled egg: one soft mass, its curds shown by their soft folds and a few light tops */}
+      <path d="M20 46Q24 36 40 36H82Q98 36 100 46L104 78H16Z" fill={PAL.yellowLight} />
       {CURDS.map(([x, y, s, k]) => (
         <g key={`${x}-${y}`}>
-          <path d={curd(x + 1.2, y + 2.2, s, k)} fill={PAL.yellowShade} opacity=".75" />
-          <path d={curd(x, y, s, k)} fill={PAL.yellowLight} />
-          <path d={curd(x - s * 0.22, y - s * 0.24, s * 0.42, k + 1)} fill={PAL.yellowShine} opacity=".75" />
+          <path d={curd(x, y, s, k)} fill="none" stroke={PAL.yellow} strokeWidth="2.2" />
+          <path d={curd(x - s * 0.22, y - s * 0.24, s * 0.4, k + 1)} fill={PAL.yellowShine} opacity=".85" />
         </g>
       ))}
+      <path d="M16 78H104L103 72Q60 82 17 72Z" fill={PAL.yellow} opacity=".7" />
       {/* The serving spoon: its bowl in the egg, the handle over the back right rim */}
       <path d="M78 52L106 18" stroke={PAL.slate} strokeWidth="6.4" />
       <path d="M78 52L106 18" stroke={PAL.steel} strokeWidth="4.4" />

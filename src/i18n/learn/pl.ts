@@ -377,6 +377,15 @@ const t: CultureTranslation = {
     'c.animalsafe.a.why': "Pytanie, czy można ją pogłaskać: lepiej nie i dlaczego.", // nieuw, nalezen
     'c.sickanimal.a.why': "Pytanie, co się dzieje: co widać, i to zapisane.", // nieuw, nalezen
     'c.petowner.a.why': "Pytanie, jak było: jadła i się bawiła.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Pytanie o kawę: tak, i od razu nowy dzbanek.", // nieuw, nalezen
+    'c.linen.a.why': "Pytanie dlaczego: plama, a to nie dla gościa.", // nieuw, nalezen
+    'c.knock.a.why': "Prośba o przyjście później: oczywiście, i o której.", // nieuw, nalezen
+    'c.lostfound.a.why': "Pytanie o ładowarkę: z którego pokoju i oddana w recepcji.", // nieuw, nalezen
+    'c.campsite.a.why': "Pytanie o śmieci: gdzie, i odprowadzenie na miejsce.", // nieuw, nalezen
+    'c.themepark.a.why': "Prośba o złamanie zasady: miłe „nie” i dlaczego.", // nieuw, nalezen
+    'c.festival.a.why': "Prośba o wejście mimo to: to nie twoja decyzja, i dokąd iść.", // nieuw, nalezen
+    'c.lostchild.a.why': "Zaniepokojony rodzic: spokój, pytanie i zgłoszenie.", // nieuw, nalezen
   },
 };
 

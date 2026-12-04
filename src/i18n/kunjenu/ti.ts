@@ -203,6 +203,11 @@ const t: CultureTranslation = {
     'kjn.u.livestock.2': "ኣየነይቲ ላም መድሃኒት ከም እትወስድ ክሓትት እኽእል እየ።", // nieuw, nalezen
     'kjn.u.animalcare.1': "ኣብ ሕሙም እንስሳ ዝርእዮ ክገልጽ እኽእል እየ።", // nieuw, nalezen
     'kjn.u.animalcare.2': "ንዋና ከመይ ከም ዝነበረ ክነግሮ እኽእል እየ።", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'kjn.u.hotel.1': "ንጋሻ ክፍሉ መዓስ ከጽርዮ ከም ዘለኒ ክሓትት እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.hotel.2': "ገለ ነገር ኣበይ ከም ዝረኸብኩ ክብል እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.recreation.1': "ንበጻሒ ገለ ነገር ከም ዘይፍቀድ ብሕያውነት ከረድእ እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.recreation.2': "ቈልዓ እንታይ ከም ዝተኸደነ ክብል እኽእል እየ።", // nieuw, nalezen
   },
 };
 

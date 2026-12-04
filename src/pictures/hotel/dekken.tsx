@@ -13,7 +13,7 @@ export default {
       <path d="M4 104H116V110H4Z" fill={PAL.woodShade} />
       <path d="M22 62H98" stroke={PAL.cardLight} strokeWidth="1.6" />
       {/* Where the plate goes: its shadow on the table */}
-      <ellipse cx="60" cy="88" rx="27" ry="9" fill="#000" opacity=".16" />
+      <ellipse cx="60" cy="88" rx="27" ry="9" fill="#000" opacity=".11" />
       {/* The fork (left) and the knife (right), already laid */}
       <g fill="none" stroke={PAL.steel}>
         <path d="M23 100L26.4 82" strokeWidth="4.6" />

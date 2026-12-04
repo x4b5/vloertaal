@@ -201,6 +201,11 @@ const t: CultureTranslation = {
     'kjn.u.livestock.2': "Hangi ineğin ilaç aldığını sorabilirim.", // nieuw, nalezen
     'kjn.u.animalcare.1': "Hasta bir hayvanda ne gördüğümü söyleyebilirim.", // nieuw, nalezen
     'kjn.u.animalcare.2': "Bir hayvan sahibine nasıl geçtiğini anlatabilirim.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'kjn.u.hotel.1': "Bir misafire odasını ne zaman yapacağımı sorabilirim.", // nieuw, nalezen
+    'kjn.u.hotel.2': "Bir şeyi nerede bulduğumu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.recreation.1': "Bir ziyaretçiye bir şeyin yasak olduğunu kibarca açıklayabilirim.", // nieuw, nalezen
+    'kjn.u.recreation.2': "Bir çocuğun üzerinde ne olduğunu söyleyebilirim.", // nieuw, nalezen
   },
 };
 

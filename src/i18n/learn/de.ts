@@ -376,6 +376,15 @@ const t: CultureTranslation = {
     'c.animalsafe.a.why': "Gefragt, ob man sie streicheln darf: lieber nicht, und warum.", // nieuw, nalezen
     'c.sickanimal.a.why': "Gefragt, was los ist: was du gesehen hast, aufgeschrieben.", // nieuw, nalezen
     'c.petowner.a.why': "Gefragt, wie es war: gut gefressen und gespielt.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Nach Kaffee gefragt: ja, und sofort eine neue Kanne.", // nieuw, nalezen
+    'c.linen.a.why': "Gefragt, warum: ein Fleck, und das ist nichts für einen Gast.", // nieuw, nalezen
+    'c.knock.a.why': "Gebeten, später zu kommen: natürlich, und um wie viel Uhr.", // nieuw, nalezen
+    'c.lostfound.a.why': "Nach dem Ladegerät gefragt: welches Zimmer, und abgegeben.", // nieuw, nalezen
+    'c.campsite.a.why': "Nach dem Müll gefragt: wo, und mitgehen.", // nieuw, nalezen
+    'c.themepark.a.why': "Gebeten, eine Ausnahme zu machen: ein freundliches Nein, und warum.", // nieuw, nalezen
+    'c.festival.a.why': "Gefragt, ob man trotzdem rein darf: nicht deine Entscheidung, und wohin.", // nieuw, nalezen
+    'c.lostchild.a.why': "Ein besorgter Elternteil: Ruhe, eine Frage, und eine Meldung.", // nieuw, nalezen
   },
 };
 

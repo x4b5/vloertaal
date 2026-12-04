@@ -377,6 +377,15 @@ const t: CultureTranslation = {
     'c.animalsafe.a.why': "Te întreabă dacă o poate mângâia: mai bine nu, și de ce.", // nieuw, nalezen
     'c.sickanimal.a.why': "Te întreabă ce are: ce ai văzut, notat.", // nieuw, nalezen
     'c.petowner.a.why': "Te întreabă cum a fost: a mâncat și s-a jucat.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Te întreabă de cafea: da, și imediat o cafetieră nouă.", // nieuw, nalezen
+    'c.linen.a.why': "Te întreabă de ce: o pată, și asta nu e pentru oaspeți.", // nieuw, nalezen
+    'c.knock.a.why': "Te roagă să vii mai târziu: desigur, și la ce oră.", // nieuw, nalezen
+    'c.lostfound.a.why': "Te întreabă de încărcător: din ce cameră, și îl predai.", // nieuw, nalezen
+    'c.campsite.a.why': "Te întreabă de gunoi: unde, și îl însoțești.", // nieuw, nalezen
+    'c.themepark.a.why': "Te roagă să încalci regula: un „nu” frumos, și de ce.", // nieuw, nalezen
+    'c.festival.a.why': "Te roagă să-l lași totuși să intre: nu decizi tu, și unde să meargă.", // nieuw, nalezen
+    'c.lostchild.a.why': "Un părinte îngrijorat: calm, o întrebare și un anunț.", // nieuw, nalezen
   },
 };
 

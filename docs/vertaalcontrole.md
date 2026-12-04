@@ -2916,3 +2916,66 @@ gebruikt *u*).
 - Vakwoorden nagaan: 'la fosse à lisier' (mestkelder), 'la boucle auriculaire' (oormerk), 'le tank à lait' (melktank), 'curer l’étable' (uitmesten), 'ruer' (trappen).
 - Gebeten: m/f/x in s.animalsafe.3 en c.animalsafe.p ('J’ai été mordu/mordue', x 'J’ai une morsure'); elders gender vermeden ('Tu n’as pas beaucoup de temps', 'de toi-même').
 - De kat in c.animalsafe is in het Frans 'le chat' (il), niet 'ze': nagaan of dat zo goed is.
+
+## Hotel en recreatie (4 december 2026)
+
+Twee onderwerpen: "Werken in een hotel" (het ontbijtbuffet, de linnenkamer, kamers schoonmaken,
+gevonden spullen) en "Recreatie en evenementen" (de camping, een attractie, een festival, een
+verdwaald kind). Let vooral op de vakwoorden (beugel, meetlat, linnenkamer, dranghek), op de
+beleefde vorm tegen gasten en bezoekers (het Nederlands gebruikt *u*) en op zinnen tegen een kind
+(*je*). "Je bent nog te klein" (s.themepark.2) is in veel talen omschreven als "je bent nog niet
+groot genoeg", omdat "te klein" daar het geslacht van het kind volgt.
+### ar
+- De gast wordt met «حضرتك» aangesproken (genderneutraal beleefd); s.themepark.3 gebruikt meervoud «ابقوا» voor alle passagiers. Graag nakijken of dat natuurlijk klinkt.
+- Tegen een kind (s.lostchild.*, s.themepark.2) is genderneutraal geformuleerd («هيّا معي», «طولك لا يكفي»); controleer of dat goed leest.
+- Termen nakijken: «ذراع الأمان» (beugel), «مقياس الطول» (meetlat), «دوّامة الخيل» (draaimolen), «مبنى المراحيض والدُّش» (sanitairgebouw).
+### ti
+- Tegen een kind (s.themepark.2, s.lostchild.1) staat de mannelijke vorm (ኢኻ, ሽምካ) als algemene vorm; s.lostchild.3 is genderneutraal (ንኺድ). Nakijken of dat natuurlijk is.
+- Woordkeus nakijken: ፍርፍር እንቋቝሖ (roerei), ቫሶዮ (dienblad), ጀበና ቡን (koffiekan), መከላኸሊ ሓጺን (beugel), ባንድ ቅልጽም (polsbandje), ረሰፕሽን (receptie).
+- De gast krijgt de beleefde meervoudsvorm (-ኩም); c.themepark.s varieert «በጃኻ/በጃኺ/በጃኹም» binnen het citaat van de vader.
+### so
+- Somalisch heeft geen beleefde u-vorm; de gast wordt gewoon met 'adiga' aangesproken. Nakijken of het beleefd genoeg klinkt (bv. s.festival.1, c.knock.a).
+- Woordkeus nakijken: tareey (dienblad), jalxadda kafeega (koffiekan), birta badbaadada (beugel), xargaha curcurka (polsbandje), soo dhoweynta (receptie), xirayaasha dhegaha (oordopjes).
+### fa
+- Zinnen en chats tegen gasten en bezoekers (s.campsite.2, s.themepark.1/3, s.festival.1, c.knock, c.campsite, c.festival, c.lostchild.a) staan in de beleefde 'شما'-vorm; tegen kinderen en collega's en in de tips 'تو', zoals de rest van het bestand.
+- 'linnenkamer' is 'اتاق ملافه و حوله', 'draaimolen' 'چرخ‌وفلک اسبی', 'meetlat' 'خط‌کش قد' en 'beugel' 'میلهٔ ایمنی'; controleer of dat gangbaar is.
+- Kamernummers en bedragen (108, 12, 45, 20) staan in Latijnse cijfers, zoals gevraagd.
+### prs
+- Alles in de beleefde 'شما'-vorm, zoals de rest van het Dari-bestand, behalve tegen een kind (s.themepark.2, s.lostchild.*): daar 'تو'.
+- Dari-woorden: هوتل، لفت، دهلیز، تیلفون، روجایی (laken)، تولیه (handdoek)، کراچی (kar)، خلطه (zak)، تشناب، بکس پول، چارجر، خیمه، موتر، مخابره (portofoon)، جنگله (hek)، کلکین تکت (kassa)، مصونیت (veiligheid); controleer of dat gangbaar is.
+- 'roerei' is 'تخم مرغ همزده' en 'draaimolen' 'چرخ و فلک'; controleer of er een gangbaarder Dari-woord is.
+### tr
+- Zinnen en chats tegen gasten en bezoekers (s.campsite.2, s.themepark.1/3, s.festival.1, c.knock, c.campsite, c.festival, c.lostchild.a) staan in de beleefde 'siz'-vorm; tegen kinderen en collega's en in de tips 'sen', zoals de rest van het bestand.
+- 'beugel' is 'güvenlik barı', 'meetlat' 'boy ölçme tahtası', 'attractie' 'eğlence aracı', 'sleutelkaart' 'kart anahtar' en 'schoonmaak' (c.knock.p) 'kat hizmetleri'; controleer of dat gangbaar is.
+### de
+- Zinnen en chats tegen gasten en bezoekers (s.campsite.2, s.themepark.1/3, s.festival.1, c.knock, c.campsite, c.festival, c.lostchild.a) staan in de beleefdheidsvorm 'Sie'; tegen kinderen en collega's en in de tips 'du', zoals de rest van het bestand.
+- 'schoonmaak' in c.knock.p is 'Housekeeping' (gangbaar in Duitse hotels); 'meetlat' is 'Messlatte', 'beugel' 'Sicherheitsbügel', 'dranghek' 'Absperrgitter'; controleer of dat natuurlijk klinkt.
+- 'op' (s.buffet.1) is 'alle' (spreektaal); eventueel 'fast leer' als dat duidelijker is.
+### uk
+- Is 'страхувальна рамка' het gangbare woord voor de beugel van een attractie, en 'ростомір' voor de meetlat?
+- s.themepark.2 is omschreven ('в тебе ще замалий зріст') om geslacht van het kind te vermijden; natuurlijk genoeg?
+- Is 'яєчня-бовтанка' gangbaar voor roerei, of liever 'омлет'?
+### pl
+- c.knock.q heeft m/f/x omdat de gast de leerling met 'pan/pani' aanspreekt; klopt die keuze?
+- s.themepark.2 is omschreven ('masz jeszcze za mało wzrostu') om 'za mały/za mała' (geslacht van het kind) te vermijden; natuurlijk genoeg?
+- Is 'pałąk zabezpieczający' het gangbare woord voor de beugel, en 'miarka wzrostu' voor de meetlat?
+### bg
+- Minder gangbare woorden: is 'предпазната скоба' goed voor de beugel, en 'ростомерът' voor de meetlat?
+- Aorist ('Намерих', 'го намери') gebruikt om geslacht te vermijden, en s.themepark.2 omschreven ('нямаш нужния ръст'); klinkt dat natuurlijk?
+- Is 'шведската маса' goed voor het buffet in een hotel?
+### ro
+- Is 'cardul de acces' gangbaar voor de sleutelkaart, en 'rigla de înălțime' voor de meetlat?
+- s.themepark.2 is omschreven ('nu ai înălțimea necesară') om 'prea mic/mică' (geslacht van het kind) te vermijden; natuurlijk genoeg?
+- Is 'gardul de protecție' goed voor dranghek, en 'cafetiera' voor koffiekan (kan met koffie op het buffet)?
+### es
+- Controleer 'la lencería' voor de linnenkamer (vakterm in hotels, maar betekent ook damesondergoed).
+- Woorden als 'cartera', 'gafas', 'tiovivo' en 'bungaló' zijn Spaans uit Spanje; check of ze voor Latijns-Amerikaanse leerders duidelijk genoeg zijn.
+- 'Lo siento' en 'por tu cuenta' zijn bewust genderneutraal gekozen; check of dat natuurlijk klinkt.
+### pt
+- Europees Portugees: controleer 'rouparia', 'balneários' en 'lugar de campismo' (standplaats) als gangbare woorden in hotel en camping.
+- De aanspreekvorm voor gasten is beleefd zonder 'o senhor/a senhora' ('Pode...', 'lhe', 'consigo'); check of dat natuurlijk klinkt.
+- 'Sê amável', 'por tua conta' en 'sem um colega' zijn bewust genderneutraal gekozen.
+### fr
+- Controleer 'la lingerie' (linnenkamer in een hotel) en 'la toise' (meetlat bij een attractie) als begrijpelijke woorden voor A2-leerders.
+- 'Désolé/Désolée' staat in m/f-vorm met 'Je regrette' als neutrale vorm, zoals elders in het bestand.
+- 'Ne va jamais sans collègue' en 'sans un collègue' zijn bewust genderneutraal gekozen in plaats van 'seul(e)'.

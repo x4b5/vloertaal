@@ -375,6 +375,15 @@ const t: CultureTranslation = {
     'c.animalsafe.a.why': "On te demande si on peut le caresser : mieux vaut pas, et pourquoi.", // nieuw, nalezen
     'c.sickanimal.a.why': "On te demande ce qui ne va pas : ce que tu as vu, et noté.", // nieuw, nalezen
     'c.petowner.a.why': "On te demande comment ça s’est passé : elle a mangé et joué.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "On te demande du café : oui, et tout de suite une nouvelle cafetière.", // nieuw, nalezen
+    'c.linen.a.why': "On te demande pourquoi : une tache, et ce n’est pas pour un client.", // nieuw, nalezen
+    'c.knock.a.why': "On te demande de revenir plus tard : bien sûr, et à quelle heure.", // nieuw, nalezen
+    'c.lostfound.a.why': "Une question sur le chargeur : quelle chambre, et remis à la réception.", // nieuw, nalezen
+    'c.campsite.a.why': "Une question sur les déchets : où, et tu accompagnes le client.", // nieuw, nalezen
+    'c.themepark.a.why': "On te demande une exception : un non gentil, et pourquoi.", // nieuw, nalezen
+    'c.festival.a.why': "On veut entrer quand même : ce n’est pas à toi de décider, et où aller.", // nieuw, nalezen
+    'c.lostchild.a.why': "Un parent inquiet : du calme, une question et un signalement.", // nieuw, nalezen
   },
 };
 

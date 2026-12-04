@@ -377,6 +377,15 @@ const t: CultureTranslation = {
     'c.animalsafe.a.why': "ክድረዝ ይኽእል እንተኾይኑ ተሓቲቱ: ዘይምግባሩ ይሓይሽ፡ ምኽንያቱ ድማ።", // nieuw, nalezen
     'c.sickanimal.a.why': "እንታይ ከም ዝኾነ ተሓቲቱ: ዝተራእየ ነገር፡ ተጻሒፉ።", // nieuw, nalezen
     'c.petowner.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: በሊዓ ተጻዊታ ድማ።", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "ቡን ተሓቲቱ: እወ፡ ብቕጽበት ሓድሽ ጀበና ድማ።", // nieuw, nalezen
+    'c.linen.a.why': "ስለምንታይ ተሓቲቱ: ርስሓት፡ እዚ ድማ ንጋሻ ኣይኮነን።", // nieuw, nalezen
+    'c.knock.a.why': "ደሓር ምምጻእ ተሓቲቱ: ብርግጽ፡ ኣብ ክንደይ ሰዓት ድማ።", // nieuw, nalezen
+    'c.lostfound.a.why': "ብዛዕባ ቻርጀር ተሓቲቱ: ኣየናይ ክፍሊ፡ ይረከብ ድማ።", // nieuw, nalezen
+    'c.campsite.a.why': "ብዛዕባ ጓሓፍ ተሓቲቱ: ኣበይ፡ ምስኡ ምኻድ ድማ።", // nieuw, nalezen
+    'c.themepark.a.why': "ሕጊ ክልወጥ ተሓቲቱ: ሕያዋይ ኣይፋል፡ ምኽንያቱ ድማ።", // nieuw, nalezen
+    'c.festival.a.why': "ብዘየገድስ ምእታው ተሓቲቱ: ውሳኔ ሰራሕተኛ ኣይኮነን፡ ናበይ ከም ዝኸይድ ድማ።", // nieuw, nalezen
+    'c.lostchild.a.why': "ዝተሻቐለ ወላዲ: ህድኣት፡ ሕቶ፡ ጸብጻብ ድማ።", // nieuw, nalezen
   },
 };
 

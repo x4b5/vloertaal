@@ -376,6 +376,15 @@ const t: CultureTranslation = {
     'c.animalsafe.a.why': "پرسیده‌اند می‌شود نوازشش کرد: بهتر است نه، و دلیلش.", // nieuw, nalezen
     'c.sickanimal.a.why': "پرسیده‌اند چه شده: آنچه دیدی، و یادداشتش کرده‌ای.", // nieuw, nalezen
     'c.petowner.a.why': "پرسیده‌اند چطور گذشت: غذا خورد و بازی کرد.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "پرسیده‌اند قهوه هست: بله، و فوراً یک قوری تازه.", // nieuw, nalezen
+    'c.linen.a.why': "پرسیده‌اند چرا: لکه دارد، و این برای مهمان نیست.", // nieuw, nalezen
+    'c.knock.a.why': "خواسته‌اند بعداً بیایی: البته، و چه ساعتی.", // nieuw, nalezen
+    'c.lostfound.a.why': "دربارهٔ شارژر پرسیده‌اند: کدام اتاق، و تحویلش می‌دهی.", // nieuw, nalezen
+    'c.campsite.a.why': "دربارهٔ زباله پرسیده‌اند: کجا، و همراهش می‌روی.", // nieuw, nalezen
+    'c.themepark.a.why': "خواسته‌اند قانون را کنار بگذاری: یک «نه» مؤدبانه، و دلیلش.", // nieuw, nalezen
+    'c.festival.a.why': "خواسته‌اند به هر حال وارد شوند: تصمیمش با تو نیست، و کجا بروند.", // nieuw, nalezen
+    'c.lostchild.a.why': "پدر یا مادری نگران: آرامش، یک سؤال، و خبر دادن.", // nieuw, nalezen
   },
 };
 

@@ -2,7 +2,7 @@ import type { JSX } from 'react';
 import { Ground, PAL, SKIN, Shade, Shine, limb, type Pt } from '../kit';
 
 /**
- * The boy of the unit "Camping, park en evenementen" (4 December 2026): a small boy in a red coat
+ * The boy of the unit "Recreatie en evenementen" (u.recreation, 4 December 2026): a small boy in a red coat
  * (the coat of "de jas") and a blue cap (the cap of "de pet"), standing, front view. The same boy is
  * in "verdwaald", "het ontmoetingspunt" and "omroepen". (x, y) is the ground between his feet; at
  * s = 1 he is about 66 tall. `face`: 'sad' or 'ok'; `look` turns his eyes (-1 left, 1 right);
@@ -43,25 +43,25 @@ function Boy({ x, y, s = 1, face = 'ok', look = 0, reach }: { x: number; y: numb
       <Shade color={sh} opacity={1} at={[9, -50, 4, 10]}>
         <ellipse cx="0" cy="-52" rx="8" ry="8.6" fill={sk} />
       </Shade>
-      <path d="M-8.2 -52.6Q-8.6 -57 -6 -58H6Q8.6 -57 8.2 -52.6Q6 -55.6 0 -55.6Q-6 -55.6 -8.2 -52.6Z" fill={PAL.brown} />
+      <path d="M-8.2 -53.6Q-8.6 -58 -6 -59H6Q8.6 -58 8.2 -53.6Q6 -56.6 0 -56.6Q-6 -56.6 -8.2 -53.6Z" fill={PAL.brown} />
       {/* The face */}
-      <ellipse cx={-3 + ex} cy="-48.4" rx="1.1" ry="1.3" fill={PAL.ink} />
-      <ellipse cx={3 + ex} cy="-48.4" rx="1.1" ry="1.3" fill={PAL.ink} />
+      <ellipse cx={-3 + ex} cy="-49.4" rx="1.1" ry="1.3" fill={PAL.ink} />
+      <ellipse cx={3 + ex} cy="-49.4" rx="1.1" ry="1.3" fill={PAL.ink} />
       {face === 'sad' ? (
         <>
           
-          <path d="M-2.4 -44.8Q0 -46.6 2.4 -44.8" fill="none" stroke={PAL.mouth} strokeWidth="1.3" />
+          <path d="M-2 -45.2Q0 -46.6 2 -45.2" fill="none" stroke={PAL.mouth} strokeWidth="1.2" />
         </>
       ) : (
-        <path d="M-2.4 -45.8Q0 -44 2.4 -45.8" fill="none" stroke={PAL.mouth} strokeWidth="1.3" />
+        <path d="M-2.2 -46.4Q0 -44.8 2.2 -46.4" fill="none" stroke={PAL.mouth} strokeWidth="1.3" />
       )}
       {/* The blue cap (the cap of "de pet"): the crown with its seams and button, the bill turned a little to his right */}
-      <path d="M-8.8 -54.6Q-8.8 -64.6 0 -64.8Q8.8 -64.6 8.8 -54.6Z" fill={PAL.blue} />
-      <path d="M3 -64.2Q8.8 -62.6 8.8 -54.6H4.6Q5 -60.6 3 -64.2Z" fill={PAL.blueShade} />
-      <path d="M-1 -64.2Q-4.6 -60.6 -4.6 -55M1 -64.2Q4 -60.6 4 -55" fill="none" stroke={PAL.blueShade} strokeWidth="1.2" />
-      <circle cx="0" cy="-64.8" r="1.4" fill={PAL.blueShade} />
-      <path d="M8.6 -55.4Q-2 -57.4 -12.4 -55.2Q-16.6 -53.8 -15.4 -51.8Q-14 -50.6 -10 -51.2Q0 -52.6 8.6 -52.8Z" fill={PAL.blue} />
-      <path d="M8.6 -53.6Q0 -53.4 -10 -51.8Q-14 -51.2 -15.4 -51.8Q-14.6 -49.8 -10 -50Q0 -51 8.6 -51.6Z" fill={PAL.navy} />
+      <path d="M-8.8 -56Q-8.8 -66 0 -66.2Q8.8 -66 8.8 -56Z" fill={PAL.blue} />
+      <path d="M3 -65.6Q8.8 -64 8.8 -56H4.6Q5 -62 3 -65.6Z" fill={PAL.blueShade} />
+      <path d="M-1 -65.6Q-4.6 -62 -4.6 -56.4M1 -65.6Q4 -62 4 -56.4" fill="none" stroke={PAL.blueShade} strokeWidth="1.2" />
+      <circle cx="0" cy="-66.2" r="1.4" fill={PAL.blueShade} />
+      <path d="M8.6 -56.8Q-2 -58.8 -12.4 -56.6Q-16.6 -55.2 -15.4 -53.2Q-14 -52 -10 -52.6Q0 -54 8.6 -54.2Z" fill={PAL.blue} />
+      <path d="M8.6 -55Q0 -54.8 -10 -53.2Q-14 -52.6 -15.4 -53.2Q-14.6 -51.2 -10 -51.4Q0 -52.4 8.6 -53Z" fill={PAL.navy} />
     </g>
   );
 }
@@ -80,7 +80,7 @@ export default {
       <rect x="82" y="12" width="6" height="90" fill="#000" opacity=".12" />
       <path d="M70 29.5H76M70 47.5H76M70 65.5H76M70 83.5H76" stroke={PAL.ink} strokeWidth="1.6" />
       {/* The boy under the bar */}
-      <Boy x={48} y={104} s={0.97} />
+      <Boy x={48} y={104} s={0.95} />
       {/* The bar at the minimum height */}
       <rect x="30" y="34.4" width="42" height="6" rx="1.4" fill={PAL.redShade} transform="translate(0 2)" />
       <rect x="30" y="34.4" width="42" height="6" rx="1.4" fill={PAL.red} />

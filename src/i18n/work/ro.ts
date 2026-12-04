@@ -5615,6 +5615,169 @@ const t: CultureTranslation = {
     'c.petowner.o2': "Nu spui nimic, o să vadă singură.", // nieuw, nalezen
     'c.petowner.o3': "Îi spui că câinele e bolnav.", // nieuw, nalezen
     'c.petowner.w': "Stăpâna vrea să știe cum îi e animalul. Ce ai văzut o ajută să decidă dacă merge la veterinar.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'u.hotel': "Munca într-un hotel", // nieuw, nalezen
+    'l.buffet': "Bufetul de mic dejun", // nieuw, nalezen
+    'w.buffet': "bufetul", // nieuw, nalezen
+    'w.roerei': "ouăle jumări", // nieuw, nalezen
+    'w.servet': "șervețelul", // nieuw, nalezen
+    'w.dekken': "a pune masa", // nieuw, nalezen
+    'w.koffiekan': "cafetiera", // nieuw, nalezen
+    'w.op': "terminat", // nieuw, nalezen
+    's.buffet.1': "Ouăle jumări sunt aproape terminate. Aduc altele.", // nieuw, nalezen
+    's.buffet.2': "Pun mesele pentru micul dejun.", // nieuw, nalezen
+    's.buffet.3': "Bufetul se închide la zece și jumătate.", // nieuw, nalezen
+    'c.buffet.q': "Mai este cafea?", // nieuw, nalezen
+    'c.buffet.a': "Da, aduc imediat o cafetieră nouă.", // nieuw, nalezen
+    'c.buffet': "Întâi oaspeții, și pe hol", // nieuw, nalezen
+    'c.buffet.b': "Într-un hotel, oaspeții sunt pe primul loc: pe hol, în lift și la bufet. Oprește-te, dă-te la o parte și salută: „Goedemorgen”. Nu vorbi tare cu colegii sau la telefon acolo unde te aud oaspeții. Ține bufetul plin și ordonat și ia imediat vasele goale. Nu mânca de la bufet, decât dacă șeful îți spune că ai voie. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.buffet.p': "Bună dimineața. Completez imediat.", // nieuw, nalezen
+    'c.buffet.s': "Duci o tavă plină pe un hol îngust. Un oaspete vine spre tine. Ce faci?", // nieuw, nalezen
+    'c.buffet.o1': "Te oprești, te dai la o parte și saluți.", // nieuw, nalezen
+    'c.buffet.o2': "Mergi repede mai departe, tava e grea.", // nieuw, nalezen
+    'c.buffet.o3': "Îi ceri oaspetelui să se dea la o parte.", // nieuw, nalezen
+    'c.buffet.w': "Oaspeții observă cum îi tratează personalul. O oprire scurtă și un salut: asta așteaptă un hotel bun.", // nieuw, nalezen
+    'l.linen': "Camera de lenjerie", // nieuw, nalezen
+    'w.wasgoed': "rufele (de spălat)", // nieuw, nalezen
+    'w.linnenkamer': "camera de lenjerie", // nieuw, nalezen
+    'w.vouwen': "a împături", // nieuw, nalezen
+    'w.vlek': "pata", // nieuw, nalezen
+    'w.wasmachine': "mașina de spălat", // nieuw, nalezen
+    'w.droger': "uscătorul", // nieuw, nalezen
+    's.linen.1': "Împăturește prosoapele așa, cu marginea în față.", // nieuw, nalezen
+    's.linen.2': "Cearșaful acesta are o pată. Îl pun deoparte.", // nieuw, nalezen
+    's.linen.3': "Uscătorul a terminat. Scoate rufele.", // nieuw, nalezen
+    'c.linen.q': "De ce pui cearșaful acela deoparte?", // nieuw, nalezen
+    'c.linen.a': "Are o pată. Așa ceva nu dăm unui oaspete.", // nieuw, nalezen
+    'c.linen': "Rufele ude sunt grele", // nieuw, nalezen
+    'c.linen.b': "O încărcătură de cearșafuri și prosoape ude poate cântări mai mult decât crezi. Folosește căruciorul și nu-l umple prea sus: trebuie să vezi peste el. Îndoaie genunchii când scoți rufele dintr-o mașină. Nu băga niciodată mâna într-o mașină care încă se învârte. Un cearșaf cu o pată sau o gaură merge într-un sac separat, nu înapoi într-o cameră. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.linen.p': "Mă poți ajuta puțin? Căruciorul ăsta e prea greu.", // nieuw, nalezen
+    'c.linen.s': "Căruciorul de rufe e foarte plin și nu vezi peste el. Liftul e la capătul holului. Ce faci?", // nieuw, nalezen
+    'c.linen.o1': "Iei o parte jos și faci două drumuri.", // nieuw, nalezen
+    'c.linen.o2': "Îl împingi oricum, încet și atent.", // nieuw, nalezen
+    'c.linen.o3': "Îl tragi după tine ca să vezi.", // nieuw, nalezen
+    'c.linen.w': "Un cărucior peste care nu vezi poate lovi un oaspete sau un coleg. Două drumuri durează câteva minute; un accident durează mult mai mult.", // nieuw, nalezen
+    'l.knock': "Bate întâi la ușă", // nieuw, nalezen
+    'w.aankloppen': "a bate (la ușă)", // nieuw, nalezen
+    'w.nietstoren': "nu deranjați", // nieuw, nalezen
+    'w.schoonmaakkar': "căruciorul de curățenie", // nieuw, nalezen
+    'w.minibar': "minibarul", // nieuw, nalezen
+    'w.sleutelkaart': "cardul de acces", // nieuw, nalezen
+    'w.later': "mai târziu", // nieuw, nalezen
+    's.knock.1': "Bate de două ori și spune cine ești.", // nieuw, nalezen
+    's.knock.2': "Pe ușă scrie „Nu deranjați”? Atunci nu intra.", // nieuw, nalezen
+    's.knock.3': "Cardul meu de acces nu merge la camera asta.", // nieuw, nalezen
+    'c.knock.q': "Puteți să-mi faceți camera mai târziu?", // nieuw, nalezen
+    'c.knock.a': "Desigur. La ce oră vă convine?", // nieuw, nalezen
+    'c.knock': "Bate, așteaptă, spune cine ești", // nieuw, nalezen
+    'c.knock.b': "Înainte să intri în camera unui oaspete, bate de două ori, spune cine ești („Schoonmaak” sau „Housekeeping”) și așteaptă puțin. Bate din nou. Abia apoi deschide ușa și ține-o deschisă cât lucrezi. Oaspetele e încă înăuntru? Întreabă când poți reveni. Un semn „Niet storen” înseamnă: nu intra. Semnul stă acolo toată ziua? Spune-i șefului. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.knock.p': "Bună dimineața, curățenia. Pot să intru?", // nieuw, nalezen
+    'c.knock.s': "Bați la ușă și spui cine ești. Nu răspunde nimeni, dar auzi apă curgând în baie. Ce faci?", // nieuw, nalezen
+    'c.knock.o1': "Revii mai târziu și faci altă cameră.", // nieuw, nalezen
+    'c.knock.o2': "Intri încet și începi cu patul.", // nieuw, nalezen
+    'c.knock.o3': "Bați la ușa de la baie și întrebi.", // nieuw, nalezen
+    'c.knock.w': "Oaspetele e în cameră și nu te așteaptă. Dacă revii mai târziu, păstrezi intimitatea oaspetelui și pe a ta.", // nieuw, nalezen
+    'l.lostfound': "Ai găsit ceva? Predă-l", // nieuw, nalezen
+    'w.gevonden': "obiectul găsit", // nieuw, nalezen
+    'w.portemonnee': "portofelul", // nieuw, nalezen
+    'w.afgeven': "a preda", // nieuw, nalezen
+    'w.oplader': "încărcătorul", // nieuw, nalezen
+    'w.sieraad': "bijuteria", // nieuw, nalezen
+    'w.zonnebril': "ochelarii de soare", // nieuw, nalezen
+    's.lostfound.1': "Am găsit un portofel în camera 108.", // nieuw, nalezen
+    's.lostfound.2': "Predă-l la recepție.", // nieuw, nalezen
+    's.lostfound.3': "Notează unde și când l-ai găsit.", // nieuw, nalezen
+    'c.lostfound.q': "Ce faci cu încărcătorul acela?", // nieuw, nalezen
+    'c.lostfound.a': "Era în camera 12. Îl predau la recepție.", // nieuw, nalezen
+    'c.lostfound': "L-ai găsit? Predă-l mereu", // nieuw, nalezen
+    'c.lostfound.b': "Oaspeții uită lucruri: un încărcător, ochelari, un inel, bani. Orice găsești, chiar și ceva mic sau ieftin, predă imediat la recepție sau șefului. Spune sau notează în ce cameră și când l-ai găsit. Nu păstra niciodată nimic și nu da niciodată obiectul cuiva care spune că e al lui: recepția verifică asta. Dacă păstrezi un obiect găsit, îți poți pierde slujba. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.lostfound.p': "Am găsit asta în camera 12.", // nieuw, nalezen
+    'c.lostfound.s': "Sub patul dintr-o cameră găsești o bancnotă de 20 de euro. Oaspetele a plecat deja. Ce faci?", // nieuw, nalezen
+    'c.lostfound.o1': "O predai și spui din ce cameră e.", // nieuw, nalezen
+    'c.lostfound.o2': "O păstrezi, oaspetele n-o să observe.", // nieuw, nalezen
+    'c.lostfound.o3': "O lași acolo pentru următorul oaspete.", // nieuw, nalezen
+    'c.lostfound.w': "Și banii sunt obiecte găsite. Predarea lor te protejează: nimeni nu poate spune mai târziu că i-ai luat tu.", // nieuw, nalezen
+    'u.recreation': "Camping, parc și evenimente", // nieuw, nalezen
+    'l.campsite': "La camping", // nieuw, nalezen
+    'w.camping': "campingul", // nieuw, nalezen
+    'w.tent': "cortul", // nieuw, nalezen
+    'w.caravan': "rulota", // nieuw, nalezen
+    'w.sanitairgebouw': "blocul sanitar", // nieuw, nalezen
+    'w.standplaats': "locul de campare", // nieuw, nalezen
+    'w.bungalow': "căsuța de vacanță", // nieuw, nalezen
+    's.campsite.1': "Fac curat în blocul sanitar de trei ori pe zi.", // nieuw, nalezen
+    's.campsite.2': "Locul dumneavoastră este numărul 45, lângă peluză.", // nieuw, nalezen
+    's.campsite.3': "Căsuța trebuie să fie liberă la ora zece.", // nieuw, nalezen
+    'c.campsite.q': "Unde pot să arunc gunoiul?", // nieuw, nalezen
+    'c.campsite.a': "Containerele sunt la intrare. Vă însoțesc până acolo.", // nieuw, nalezen
+    'c.campsite': "Ei sunt în vacanță, tu ești la muncă", // nieuw, nalezen
+    'c.campsite.b': "La camping sau într-un parc de vacanță, oaspeții sunt relaxați și uneori gălăgioși. Poartă-te frumos, dar regulile casei sunt pentru toți: liniște noaptea, fără mașini pe iarbă, gunoiul în containere. Nu intra în ceartă. Explică regula calm și cheamă un coleg sau paza dacă un oaspete nu ascultă. Nu merge niciodată noaptea fără un coleg la un grup gălăgios. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.campsite.p': "Ați putea să dați muzica puțin mai încet? E ora de liniște.", // nieuw, nalezen
+    'c.campsite.s': "La unsprezece și jumătate noaptea, un grup de oaspeți ascultă muzică tare. Alți oaspeți se plâng la tine. Ce faci?", // nieuw, nalezen
+    'c.campsite.o1': "Rogi frumos; dacă nu merge, chemi paza.", // nieuw, nalezen
+    'c.campsite.o2': "Le oprești tu muzica, fără să întrebi.", // nieuw, nalezen
+    'c.campsite.o3': "Aștepți, o să se oprească singuri.", // nieuw, nalezen
+    'c.campsite.w': "O rugăminte prietenoasă merge des. Dacă nu, preia paza: e treaba lor, nu o luptă pentru tine.", // nieuw, nalezen
+    'l.themepark': "La atracție", // nieuw, nalezen
+    'w.attractie': "atracția", // nieuw, nalezen
+    'w.wachtrij': "coada", // nieuw, nalezen
+    'w.beugel': "bara de siguranță", // nieuw, nalezen
+    'w.meetlat': "rigla de înălțime", // nieuw, nalezen
+    'w.draaimolen': "caruselul", // nieuw, nalezen
+    'w.groot': "destul de înalt", // nieuw, nalezen
+    's.themepark.1': "Coborâți bara de siguranță până auziți un clic.", // nieuw, nalezen
+    's.themepark.2': "Încă nu ai înălțimea necesară pentru această atracție. Îmi pare rău.", // nieuw, nalezen
+    's.themepark.3': "Stați jos până când atracția se oprește complet.", // nieuw, nalezen
+    'c.themepark.q': "Poate fiul meu să urce totuși? E aproape destul de înalt.", // nieuw, nalezen
+    'c.themepark.a': "Nu, îmi pare rău. E pentru siguranța lui.", // nieuw, nalezen
+    'c.themepark': "Regula de siguranță nu are excepții", // nieuw, nalezen
+    'c.themepark.b': "La o atracție, siguranța e mai importantă decât un oaspete mulțumit. Verifică tu fiecare bară de siguranță, și când oaspetele spune că e închisă. Rigla de înălțime e o regulă strictă: sub linie înseamnă „nu”, chiar dacă un părinte se enervează. Pornește atracția doar când toți stau jos și zona e liberă. Vezi ceva ciudat în timpul cursei? Apasă pe stop și cheamă-l pe șef. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.themepark.p': "Îmi pare rău, chiar nu e voie. E pentru siguranța lui.", // nieuw, nalezen
+    'c.themepark.s': "Un băiat e puțin sub linia de pe rigla de înălțime. Tatăl lui spune: „Haide, e doar un centimetru”. Ce faci?", // nieuw, nalezen
+    'c.themepark.o1': "Spui nu frumos și explici de ce.", // nieuw, nalezen
+    'c.themepark.o2': "Îl lași, un centimetru nu e nimic.", // nieuw, nalezen
+    'c.themepark.o3': "Îl lași dacă tatăl stă lângă el.", // nieuw, nalezen
+    'c.themepark.w': "Bara de siguranță e făcută pentru un corp de o anumită mărime. Sub linie, un copil poate aluneca afară.", // nieuw, nalezen
+    'l.festival': "La un festival", // nieuw, nalezen
+    'w.festival': "festivalul", // nieuw, nalezen
+    'w.podium': "scena", // nieuw, nalezen
+    'w.polsbandje': "brățara (bilet)", // nieuw, nalezen
+    'w.afbouwen': "a demonta", // nieuw, nalezen
+    'w.dranghek': "gardul de protecție", // nieuw, nalezen
+    'w.menigte': "mulțimea", // nieuw, nalezen
+    's.festival.1': "Arătați-mi brățara, vă rog.", // nieuw, nalezen
+    's.festival.2': "După festival demontăm scena.", // nieuw, nalezen
+    's.festival.3': "Ține mereu liberă ieșirea de urgență.", // nieuw, nalezen
+    'c.festival.q': "Mi-am pierdut brățara. Pot să intru totuși?", // nieuw, nalezen
+    'c.festival.a': "Nu am voie să decid asta. Vă rog să mergeți la casa de bilete de la intrare.", // nieuw, nalezen
+    'c.festival': "Apă, dopuri de urechi și ochii pe mulțime", // nieuw, nalezen
+    'c.festival.b': "Zilele de festival sunt lungi, calde și gălăgioase. Bea des apă și poartă dopurile de urechi pe care le primești. Află unde sunt ieșirile de urgență și punctul de prim ajutor. Ține ieșirile și aleile libere. Vezi pe cineva care pare să nu se simtă bine sau înghesuială la gard? Anunță imediat prin stație și rămâi cu persoana până vine ajutorul. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.festival.p': "Cuiva i se face rău lângă scenă. Trimiteți primul ajutor.", // nieuw, nalezen
+    'c.festival.s': "În fața scenei, o fată e foarte palidă. Se așază pe jos. Ce faci?", // nieuw, nalezen
+    'c.festival.o1': "Rămâi cu ea și chemi primul ajutor prin stație.", // nieuw, nalezen
+    'c.festival.o2': "Îi dai puțină apă și mergi mai departe.", // nieuw, nalezen
+    'c.festival.o3': "Le spui prietenilor ei s-o scoată afară.", // nieuw, nalezen
+    'c.festival.w': "Într-o mulțime, ajutorul poate ajunge greu. Apelul tău prin stație și prezența ta fac diferența.", // nieuw, nalezen
+    'l.lostchild': "Un copil s-a pierdut", // nieuw, nalezen
+    'w.verdwaald': "rătăcit", // nieuw, nalezen
+    'w.ontmoetingspunt': "punctul de întâlnire", // nieuw, nalezen
+    'w.omroepen': "a anunța (la difuzoare)", // nieuw, nalezen
+    'w.jas': "geaca", // nieuw, nalezen
+    'w.pet': "șapca", // nieuw, nalezen
+    'w.beschrijving': "descrierea", // nieuw, nalezen
+    's.lostchild.1': "Cum te cheamă? Unde sunt părinții tăi?", // nieuw, nalezen
+    's.lostchild.2': "Ce poartă? O geacă roșie și o șapcă albastră.", // nieuw, nalezen
+    's.lostchild.3': "Hai cu mine la punctul de întâlnire.", // nieuw, nalezen
+    'c.lostchild.q': "Nu-mi mai văd fiul!", // nieuw, nalezen
+    'c.lostchild.a': "Păstrați-vă calmul. Ce poartă? Anunț imediat.", // nieuw, nalezen
+    'c.lostchild': "Copil pierdut: rămâi, descrie, anunță", // nieuw, nalezen
+    'c.lostchild.b': "Un copil pierdut e speriat. Rămâi cu copilul, coboară la înălțimea lui și vorbește calm. Nu pleca nicăieri cu copilul fără un coleg și nu ieși niciodată din parc sau de pe teren. Anunță prin stație punctul de întâlnire sau pe șef. Spune cum arată copilul: vârsta, hainele, culoarea părului. Dacă un părinte își caută copilul, întreabă același lucru și anunță imediat. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.lostchild.p': "Am găsit un copil, un băiat de vreo cinci ani, cu o geacă roșie.", // nieuw, nalezen
+    'c.lostchild.s': "Lângă carusel plânge o fetiță. Nu-și găsește mama. Ce faci?", // nieuw, nalezen
+    'c.lostchild.o1': "Rămâi cu ea și anunți punctul de întâlnire.", // nieuw, nalezen
+    'c.lostchild.o2': "O iei de mână și cauți prin parc.", // nieuw, nalezen
+    'c.lostchild.o3': "Îi spui să aștepte aici și te duci să cauți.", // nieuw, nalezen
+    'c.lostchild.w': "Și părinții caută. Dacă rămâi pe loc și anunți, parcul îi aduce împreună cel mai repede.", // nieuw, nalezen
   },
 };
 

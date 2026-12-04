@@ -201,6 +201,11 @@ const t: CultureTranslation = {
     'kjn.u.livestock.2': "Je peux demander quelle vache reçoit des médicaments.", // nieuw, nalezen
     'kjn.u.animalcare.1': "Je peux dire ce que je vois chez un animal malade.", // nieuw, nalezen
     'kjn.u.animalcare.2': "Je peux dire à un propriétaire comment ça s’est passé.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'kjn.u.hotel.1': "Je peux demander à un client quand faire sa chambre.", // nieuw, nalezen
+    'kjn.u.hotel.2': "Je peux dire où j’ai trouvé quelque chose.", // nieuw, nalezen
+    'kjn.u.recreation.1': "Je peux expliquer gentiment à un visiteur que quelque chose n’est pas permis.", // nieuw, nalezen
+    'kjn.u.recreation.2': "Je peux dire ce que porte un enfant.", // nieuw, nalezen
   },
 };
 

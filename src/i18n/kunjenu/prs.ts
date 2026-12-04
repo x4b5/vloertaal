@@ -202,6 +202,11 @@ const t: CultureTranslation = {
     'kjn.u.livestock.2': "می‌توانم بپرسم که کدام گاو دوا می‌گیرد.", // nieuw, nalezen
     'kjn.u.animalcare.1': "می‌توانم بگویم که در یک حیوان مریض چه می‌بینم.", // nieuw, nalezen
     'kjn.u.animalcare.2': "می‌توانم به صاحب یک حیوان بگویم که چطور گذشت.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'kjn.u.hotel.1': "می‌توانم از یک مهمان بپرسم که چه وقت اتاقش را پاک کنم.", // nieuw, nalezen
+    'kjn.u.hotel.2': "می‌توانم بگویم که چیزی را کجا پیدا کرده‌ام.", // nieuw, nalezen
+    'kjn.u.recreation.1': "می‌توانم با مهربانی به یک بازدیدکننده توضیح بدهم که چیزی اجازه نیست.", // nieuw, nalezen
+    'kjn.u.recreation.2': "می‌توانم بگویم که یک طفل چه پوشیده است.", // nieuw, nalezen
   },
 };
 

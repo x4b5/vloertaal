@@ -19,11 +19,10 @@ import { workUnits } from './work';
  * in existing units (laatste werkdag, foto, two lessons of sayings; translated the same day). And
  * the four lessons of "Klanten helpen" (4 December 2026; translated the same day). And the eight
  * lessons of the sector Dieren, u.livestock and u.animalcare (4 December 2026; translated the same day).
+ * And the eight lessons of the sector Hotel en recreatie, u.hotel and u.recreation (4 December 2026;
+ * translated the same day).
  */
-export const TRANSLATION_PENDING_LESSONS: readonly string[] = [
-  // The sector Hotel en recreatie (u.hotel and u.recreation, 4 December 2026).
-  'buffet', 'linen', 'knock', 'lostfound', 'campsite', 'themepark', 'festival', 'lostchild',
-];
+export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
 
 /**
  * The words of the pending lessons of curriculum.ts ("Tijd en rooster", "Als het misgaat"): the
@@ -40,7 +39,7 @@ const PENDING_CURRICULUM_WORDS: readonly string[] = [];
 const PENDING_KJN: readonly string[] = [];
 
 /** Units whose title waits for its translations too. */
-const PENDING_UNITS: readonly string[] = ['u.hotel', 'u.recreation'];
+const PENDING_UNITS: readonly string[] = [];
 
 const pendingIds = new Set<string>([...PENDING_UNITS, ...PENDING_CURRICULUM_WORDS, ...PENDING_KJN]);
 for (const l of workUnits.flatMap((u) => u.lessons)) {
