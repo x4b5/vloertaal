@@ -187,6 +187,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "Consigo pedir um plano de pagamentos.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Consigo dizer que não conduzo um empilhador retrátil sem formação.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Consigo perguntar quanto é preciso pôr de uma matéria-prima.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': "Consigo dizer o que fiz.", // nieuw, nalezen
+    'kjn.u.past.2': "Consigo contar o que aconteceu.", // nieuw, nalezen
   },
 };
 

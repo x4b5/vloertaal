@@ -96,6 +96,8 @@ export const unitIcons: Record<string, string> = {
   'u.uitzend': 'w.inlener',
   // Operator in de procesindustrie (23 November 2026): the control room (groupProces, a placeholder for now).
   'u.process': 'w.controlekamer',
+  // Wat is er gebeurd? (4 December 2026): the broken glass.
+  'u.past': 'w.gebroken',
   // Veiligheid op het werk (23 November 2026; a placeholder drawing for now).
   'u.safework': 'w.hoogspanning',
 };

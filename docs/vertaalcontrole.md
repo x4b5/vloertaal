@@ -2626,3 +2626,58 @@ De eigenaar: "Kijk alle vertalingen nog eens kritisch na." Op 22 november was he
 - B: waarom-regels als gewone zin (9), je/u zoals het Nederlands, Hollandaca, hatalı ürün kutusu, beoordelingsgesprek = değerlendirir.
 - BE-voorstellen: be.c.neighbours.q "ben yeni komşunum"; be.c.review.b/.s/.w "mentor" i.p.v. "eğitmen".
 - Vragen: danışan vs bakımını yaptığın kişi; bone of saç filesi; "Elimi kestim" neutraler?; «» of “”.
+
+## Wat is er gebeurd? (4 december 2026)
+
+Vier lessen over de verleden tijd. Let vooral op: de uitleg bij de klaar-vormen ("gedaan: done (from doen)") moet voor een A2-leerder helder zijn, en de neutrale x-vorm moet natuurlijk klinken.
+### ar
+- Voltooide deelwoorden (w.*) zijn vertaald als Arabische verleden tijd (3e pers. m., bv. نظّف): nagaan of dat duidelijk genoeg is.
+- Neutrale x-vorm voor 'ik was ziek': كنتُ أعاني من المرض; controleren of dat natuurlijk klinkt.
+- m/f van vragen in de verleden tijd (انتهيتَ/انتهيتِ, كنتَ/كنتِ) verschillen alleen door de klinkertekens.
+### bg
+- Ik-zinnen staan waar mogelijk in de aorist (Почистих, Проверих), die genderneutraal is; alleen „nog niet gedaan” en „ik was ziek” hebben m/f/x. Controleer of de aorist hier natuurlijk is voor een voltooide handeling.
+- x-variant „Бях в болничен” (ik had ziekteverlof) voor „ik was ziek”: controleer of dit natuurlijk en correct is.
+- Glossen van deelwoorden mengen -но-vormen (направено) en л-participia (работил, чакал); controleer de duidelijkheid.
+### de
+- 'Heute war viel los' voor 'Het was druk vandaag' en 'Die Maschine ist stehen geblieben' voor 'De machine is gestopt': natuurlijk?
+- Tiptitel c.yesterday: 'Einen Tag nicht da gewesen? Frag, was du verpasst hast' – kort genoeg en duidelijk?
+### es
+- Neutrale x-vorm voor 'ziek zijn' is 'no me encontraba bien' (zoals in kjn.u.time.2): klopt dat als vertaling van 'Ik was ziek'?
+- Perfecto ('he limpiado') voor 'heb ... gedaan', pretérito ('envié', 'llamé') bij 'gisteren / geleden': natuurlijk Spaans (Spanje)?
+- 'Hoy ha habido mucho trabajo' voor 'Het was druk vandaag': goed register?
+### fa
+- Voltooide deelwoorden (w.*) zijn vertaald met het Perzische voltooid deelwoord (bv. تمیز کرده): nagaan of dat duidelijk is voor A2.
+- 'kantine' vertaald als غذاخوری en 'levering' als محموله: controleren of dat gangbare woorden op de werkvloer zijn.
+### fr
+- Alleen 'Je suis allé(e) chez le médecin' (s.yesterday.2, w.geweest) is gendered; x = 'J’ai vu le médecin'. Goed zo?
+- Nederlandse citaten tussen « » zoals in c.checklist.b; in c.donetoday.b staat een korte uitleg erbij (« nog niet » (pas encore)), zoals « klaar » (fini). Consequent genoeg?
+- 'On s’est aidés les uns les autres': mannelijk meervoud als standaard voor een gemengde groep, akkoord?
+### pl
+- Glossen van voltooide deelwoorden: mix van deelwoord (zrobione, posprzątane) en 3e persoon verleden tijd (pracował, czekał) waar geen deelwoord bestaat; controleer of dit consistent en duidelijk genoeg is.
+- x-varianten zoals „Dopadła mnie choroba” (Ik was ziek) en „Zgłoszenie poszło od razu” controleren op natuurlijkheid.
+- „schoonmaken” vertaald als „umyć” (korytarz umyty); controleer of „posprzątać” beter past.
+### prs
+- Dari woordkeuze nalezen: شکستاندم (ik heb gebroken), طعام‌خانه (kantine), بار (levering), راستکار (eerlijk).
+- Voltooide deelwoorden (w.*) zijn vertaald met het voltooid deelwoord (bv. پاک کرده): nagaan of dat duidelijk is voor A2.
+### pt
+- Europees Portugees; geen genusvormen nodig ('Estive doente', 'Fui ao médico' zijn neutraal). In c.happened.w 'mostras a tua honestidade' gekozen om 'honesto/honesta' te vermijden: natuurlijk genoeg?
+- 'Hoje houve muito trabalho' voor 'Het was druk vandaag' en 'Avisei logo' voor 'Ik heb het meteen gemeld': passend?
+### ro
+- Perfect compus (am făcut) is genderneutraal; alleen „ik was ziek” (bolnav/bolnavă) en „was je ziek of vrij” hebben m/f/x. Controleer of er geen gegenderde vorm gemist is.
+- „machine” is vertaald als „mașina” (zoals in c.leavesite); controleer of „utilajul” duidelijker is.
+- x-variant „Mi-a fost rău” voor „ik was ziek”: controleer of dit natuurlijk is.
+### so
+- De verleden-tijdvormen in de w.-glossen (sameeyay, habeeyay, jebiyay/jabay, ahaa/joogay) nalezen: is dit de duidelijkste vorm voor A2-leerders?
+- Woordkeus nalezen: makhaayadda shaqada (kantine), musqulaha (wc's), alaab la keenayay (levering), si kama' ah (per ongeluk).
+- c.howwasit.s: 'ma shaqayn kari waysay' (kon niet werken) nalezen op natuurlijkheid.
+### ti
+- Verleden-tijdvormen in de w.-glossen (ገይሩ, ጸራሪዩ, ኣጽሪዩ, ሰቢሩ, ደዊሉ e.d.) staan als 3e persoon gerundief; graag nalezen of dit voor A2-leerders de juiste vorm is.
+- Woordkeus nalezen: ካርቶን (doos), መኪና ጽዕነት (vrachtwagen), ኣቑሑ (levering) en ሓሚመ ነይረ (bewust genderneutraal i.p.v. ሕሙም/ሕምምቲ).
+- x-vormen (beleefd meervoud) in c.*.b en c.*.o* nalezen, vooral ኣጽርይዎ, ዝሰራሕኩሞ ስርሑ en ኣይረኸብኩምሉን.
+### tr
+- Voltooide deelwoorden (w.*) vertaald als verleden tijd plus -mış-vorm (bv. temizledi, temizlenmiş): nagaan of dat helder is.
+- Nederlandse citaten met Turks achtervoegsel (“ja”dan) nalezen op natuurlijkheid.
+### uk
+- Glossen van voltooide deelwoorden: onpersoonlijke vormen op -но (зроблено, прибрано) en 3e persoon verleden tijd (працював, чекав) waar dat beter past; controleer of dit duidelijk is.
+- x-varianten bij „ik was ziek” gebruiken „Мені було погано” (ik voelde me slecht); controleer of dat ziek zijn goed genoeg dekt.
+- Titel c.yesterday: „Wat heb ik gemist?” is genderneutraal weergegeven als „що було без тебе”; controleer natuurlijkheid.

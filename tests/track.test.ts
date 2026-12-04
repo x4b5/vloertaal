@@ -85,6 +85,12 @@ const NEWEST_BASIS = ['u.safework'];
  * sector it is the very last unit.
  */
 const NEWEST_AFTER_BASIS = ['u.process'];
+/**
+ * "Wat is er gebeurd?" (u.past, 4 December 2026): a basis unit appended after "Operator in de
+ * procesindustrie". With a sector it comes right after "Veiligheid op het werk", at the end of the
+ * basis units; with none it is the very last unit.
+ */
+const PAST = ['u.past'];
 const expectedOrder = (own: string | string[] | null) => {
   const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id));
   const rest = SECTOR_UNITS.filter((id) => !main.includes(id));
@@ -92,8 +98,8 @@ const expectedOrder = (own: string | string[] | null) => {
   // "In de winkel" became the own unit of Winkel (31 October 2026): with a sector it now waits with
   // the other sectors' units (in its course place, after Schoonmaak), unless it is the own one.
   return own
-    ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
-    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS];
+    ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...PAST, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
+    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST];
 };
 
 /** routeOrder for every sector, written out from the course as it was before the work-rules track. */

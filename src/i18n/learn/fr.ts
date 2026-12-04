@@ -348,6 +348,11 @@ const t: CultureTranslation = {
     's.bike.1.past': { m: "Je suis venu au travail à vélo.", f: "Je suis venue au travail à vélo.", x: "J’ai pris le vélo pour venir au travail." }, // nieuw, nalezen
     's.carpool.3.past': { m: "Je suis descendu à la gare.", f: "Je suis descendue à la gare.", x: "J’ai quitté la voiture à la gare." }, // nieuw, nalezen
     's.hours.1.past': "J’ai commencé à sept heures et demie (7 h 30).", // nieuw, nalezen
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'c.donetoday.a.why': "On demande si le sol est fait : oui, et ce que tu as fait d’autre.", // nieuw, nalezen
+    'c.happened.a.why': "On demande qui l’a vu : toi, et tu l’as déjà signalé.", // nieuw, nalezen
+    'c.yesterday.a.why': "On demande où tu étais : malade, et tu as appelé à temps.", // nieuw, nalezen
+    'c.howwasit.a.why': "On demande comment ça s’est passé : bien, et ce que vous avez fait.", // nieuw, nalezen
   },
 };
 

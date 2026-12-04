@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-04',
     items: [
+      'Nieuw onderwerp in Je baan: "Wat is er gebeurd?". Vier lessen over de verleden tijd op het werk: zeggen wat je gedaan hebt, melden wat er gebeurd is, vertellen waar je gisteren was, en hoe het ging. Bij elk woord zie je het werkwoord erbij, zoals opruimen → opgeruimd. Met vier tips van "Zo werkt het hier". Het onderwerp komt na de andere basisonderwerpen. De vertalingen zijn nog niet nagekeken; de stemmen volgen.',
       'Nieuwe oefening in de tweede helft van het lespad: "Zeg dat het klaar is". Je ziet een zin die je al kent, zoals "Ik ruim mijn plek op.", en bouwt hem opnieuw als het klaar is: "Ik heb mijn plek opgeruimd." Daarna zie je de regel: heb of ben op plek 2, het werkwoord aan het eind. Zo oefen je afmelden en zeggen wat je gedaan hebt. Een les heeft deze oefening of "Zet het woord vooraan", nooit allebei. De vertalingen zijn nog niet nagekeken; de stemmen volgen, tot dan leest de stem van je telefoon de nieuwe zinnen voor.',
     ],
   },

@@ -189,6 +189,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "Umiem poprosić o plan spłaty.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Umiem powiedzieć, że bez szkolenia nie jeżdżę wózkiem wysokiego składowania.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Umiem zapytać, ile surowca ma wejść.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': { m: "Umiem powiedzieć, co zrobiłem.", f: "Umiem powiedzieć, co zrobiłam.", x: "Umiem powiedzieć, co jest zrobione." }, // nieuw, nalezen
+    'kjn.u.past.2': "Umiem opowiedzieć, co się stało.", // nieuw, nalezen
   },
 };
 

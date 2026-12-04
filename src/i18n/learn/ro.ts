@@ -350,6 +350,11 @@ const t: CultureTranslation = {
     's.bike.1.past': "Am venit cu bicicleta la muncă.", // nieuw, nalezen
     's.carpool.3.past': "Am coborât la gară.", // nieuw, nalezen
     's.hours.1.past': "Am început la șapte și jumătate (7:30).", // nieuw, nalezen
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'c.donetoday.a.why': "Te întreabă dacă ai făcut podeaua: da, și ce ai mai făcut.", // nieuw, nalezen
+    'c.happened.a.why': "Te întreabă cine a văzut: tu, și ai anunțat deja.", // nieuw, nalezen
+    'c.yesterday.a.why': "Te întreabă unde ai fost: ți-a fost rău și ai sunat la timp.", // nieuw, nalezen
+    'c.howwasit.a.why': "Te întreabă cum a mers: bine, și ce ați făcut.", // nieuw, nalezen
   },
 };
 

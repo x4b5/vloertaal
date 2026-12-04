@@ -5527,6 +5527,92 @@ const extraFour: Record<string, Lesson[]> = {
 /** A unit with its new lessons of 27 November 2026 at the end (extraFour above), or the unit itself. */
 const withExtraFour = (u: Unit): Unit => (extraFour[u.id] ? { ...u, lessons: [...u.lessons, ...extraFour[u.id]] } : u);
 
+// "Wat is er gebeurd?" (u.past, 4 December 2026, docs/verleden-tijd.md step 1): the past tense on
+// the work floor, for an A2 learner. Saying what you have done (the perfect: "heb" or "ben" in place
+// 2 and the done form at the end), what has happened, where you were yesterday ("was", the one past
+// form everybody needs), and how it went ("ging"). Each word is a done form with its verb in the
+// English ("gedaan: done (from doen)"), so a learner sees the pair; the rule itself is the exercise
+// "Zeg dat het klaar is" (src/lib/exercises.ts pastExercise). Already words of other lessons, used
+// here in a sentence or the chat only: "nog niet" (l.notyet), "gevallen" (l.privacy), "druk"
+// (l.calm), "ziek", "de dokter" and "vandaag" (l.sick), "melden" (l.gethelp). A basis unit right
+// after "Je werk afronden" in the theme "Op het werk" (src/content/themes.ts). The drawings
+// src/pictures/groupPast.tsx; what has no picture is a time word or a verb
+// form you cannot draw. Belgium: the same Dutch (src/content/taalBe/inventory.ts).
+const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6b5b95', [
+  lesson(
+    'donetoday',
+    'Done! What did you do?',
+    [
+      ['gedaan', 'gedaan', 'done (from doen: to do)', '✅', false],
+      ['opgeruimd', 'opgeruimd', 'tidied up (from opruimen: to tidy up)', '🧹'],
+      ['schoongemaakt', 'schoongemaakt', 'cleaned (from schoonmaken: to clean)', '🧽'],
+      ['gecontroleerd', 'gecontroleerd', 'checked (from controleren: to check)', '☑️'],
+      ['al', 'al', 'already', '⏱️', false],
+      ['afgemaakt', 'afgemaakt', 'finished (from afmaken: to finish a task)', '🏁', false],
+    ],
+    [
+      ['Ik heb de gang schoongemaakt.', 'I have cleaned the corridor.'],
+      ['Ik heb alles gecontroleerd.', 'I have checked everything.'],
+      ['Ik heb de wc’s nog niet gedaan.', 'I have not done the toilets yet.'],
+    ],
+    [['Heb je de vloer al gedaan?', 'Have you done the floor yet?'], ['Ja. En ik heb de kantine ook opgeruimd.', 'Yes. And I have tidied up the canteen too.']],
+  ),
+  lesson(
+    'happened',
+    'Something has happened',
+    [
+      ['gebeurd', 'gebeurd', 'happened (from gebeuren: to happen)', '❗', false],
+      ['gebroken', 'gebroken', 'broken (from breken: to break)', '💔'],
+      ['gestopt', 'gestopt', 'stopped (from stoppen: to stop)', '🛑'],
+      ['gezien', 'gezien', 'seen (from zien: to see)', '👀', false],
+      ['gemeld', 'gemeld', 'reported (from melden: to report)', '📣', false],
+      ['perongeluk', 'per ongeluk', 'by accident (not on purpose)', '🙊', false],
+    ],
+    [
+      ['Wat is er gebeurd?', 'What has happened?'],
+      ['De machine is gestopt.', 'The machine has stopped.'],
+      ['Ik heb per ongeluk een glas gebroken.', 'I have broken a glass by accident.'],
+    ],
+    [['Wie heeft het gezien?', 'Who saw it?'], ['Ik. Ik heb het meteen gemeld.', 'Me. I reported it straight away.']],
+  ),
+  lesson(
+    'yesterday',
+    'Yesterday',
+    [
+      ['gisteren', 'gisteren', 'yesterday', '📅', false],
+      ['geleden', 'geleden', 'ago ("twee dagen geleden" = two days ago)', '⏳', false],
+      ['was', 'was', 'was (from zijn: to be)', '🔙', false],
+      ['geweest', 'geweest', 'been (from zijn: to be)', '🚶', false],
+      ['gebeld', 'gebeld', 'called, phoned (from bellen: to call)', '📞'],
+      ['gestuurd', 'gestuurd', 'sent (from sturen: to send)', '📨'],
+    ],
+    [
+      ['Ik was gisteren ziek.', 'I was ill yesterday.'],
+      ['Ik ben bij de dokter geweest.', 'I have been to the doctor.'],
+      ['Ik heb twee dagen geleden een mail gestuurd.', 'I sent an e-mail two days ago.'],
+    ],
+    [['Waar was je gisteren?', 'Where were you yesterday?'], ['Ik was ziek. Ik heb om zeven uur gebeld.', 'I was ill. I called at seven o’clock.']],
+  ),
+  lesson(
+    'howwasit',
+    'How did it go?',
+    [
+      ['vanochtend', 'vanochtend', 'this morning', '🌅', false],
+      ['ging', 'ging', 'went (from gaan: to go)', '↩️', false],
+      ['gewerkt', 'gewerkt', 'worked (from werken: to work)', '👷'],
+      ['geholpen', 'geholpen', 'helped (from helpen: to help)', '🤝'],
+      ['gewacht', 'gewacht', 'waited (from wachten: to wait)', '🪑'],
+      ['elkaar', 'elkaar', 'each other', '👥', false],
+    ],
+    [
+      ['Het was druk vandaag.', 'It was busy today.'],
+      ['We hebben elkaar geholpen.', 'We helped each other.'],
+      ['Ik heb een uur op de vrachtwagen gewacht.', 'I waited an hour for the lorry.'],
+    ],
+    [['Hoe ging het vanochtend?', 'How did it go this morning?'], ['Goed. We hebben hard gewerkt.', 'Good. We worked hard.']],
+  ),
+]);
+
 // ---- Course order of everything in this file ----
 
 const byId = (id: string) => coreUnits.find((u) => u.id === id)!;
@@ -5609,6 +5695,8 @@ export const workUnits: Unit[] = [
   safeworkUnit,
   // Productie's fourth own unit (23 November 2026), at the very end (see "Operator in the process industry" above).
   processUnit,
+  // "Wat is er gebeurd?" (4 December 2026), a basis unit at the very end (see "What happened?" above).
+  pastUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

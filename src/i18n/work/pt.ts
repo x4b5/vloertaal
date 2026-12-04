@@ -5164,6 +5164,88 @@ const t: CultureTranslation = {
     'c.dentist.o2': "Ligas para o 112: é uma emergência.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.o3': "Esperas até segunda-feira, e tomas mais analgésicos.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "Fora do horário normal, um dentista de serviço ajuda com dores urgentes. O 112 é só para uma emergência, como perigo de vida.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'u.past': "O que aconteceu?", // nieuw, nalezen
+    'l.donetoday': "Pronto! O que fizeste?", // nieuw, nalezen
+    'w.gedaan': "feito (de doen: fazer)", // nieuw, nalezen
+    'w.opgeruimd': "arrumado (de opruimen: arrumar)", // nieuw, nalezen
+    'w.schoongemaakt': "limpo (de schoonmaken: limpar)", // nieuw, nalezen
+    'w.gecontroleerd': "verificado (de controleren: verificar)", // nieuw, nalezen
+    'w.al': "já", // nieuw, nalezen
+    'w.afgemaakt': "acabado, terminado (de afmaken: acabar uma tarefa)", // nieuw, nalezen
+    's.donetoday.1': "Limpei o corredor.", // nieuw, nalezen
+    's.donetoday.2': "Verifiquei tudo.", // nieuw, nalezen
+    's.donetoday.3': "Ainda não fiz as casas de banho.", // nieuw, nalezen
+    'c.donetoday.q': "Já fizeste o chão?", // nieuw, nalezen
+    'c.donetoday.a': "Sim. E também arrumei a cantina.", // nieuw, nalezen
+    'l.happened': "Aconteceu uma coisa", // nieuw, nalezen
+    'w.gebeurd': "acontecido (de gebeuren: acontecer)", // nieuw, nalezen
+    'w.gebroken': "partido (de breken: partir)", // nieuw, nalezen
+    'w.gestopt': "parado (de stoppen: parar)", // nieuw, nalezen
+    'w.gezien': "visto (de zien: ver)", // nieuw, nalezen
+    'w.gemeld': "comunicado, avisado (de melden: comunicar)", // nieuw, nalezen
+    'w.perongeluk': "sem querer (não de propósito)", // nieuw, nalezen
+    's.happened.1': "O que aconteceu?", // nieuw, nalezen
+    's.happened.2': "A máquina parou.", // nieuw, nalezen
+    's.happened.3': "Parti um copo sem querer.", // nieuw, nalezen
+    'c.happened.q': "Quem viu?", // nieuw, nalezen
+    'c.happened.a': "Eu. Avisei logo.", // nieuw, nalezen
+    'l.yesterday': "Ontem", // nieuw, nalezen
+    'w.gisteren': "ontem", // nieuw, nalezen
+    'w.geleden': "há (\"twee dagen geleden\" = há dois dias)", // nieuw, nalezen
+    'w.was': "estava, estive, era (de zijn: ser, estar)", // nieuw, nalezen
+    'w.geweest': "estado, ido (de zijn: ser, estar)", // nieuw, nalezen
+    'w.gebeld': "ligado, telefonado (de bellen: ligar)", // nieuw, nalezen
+    'w.gestuurd': "enviado, mandado (de sturen: enviar)", // nieuw, nalezen
+    's.yesterday.1': "Ontem estive doente.", // nieuw, nalezen
+    's.yesterday.2': "Fui ao médico.", // nieuw, nalezen
+    's.yesterday.3': "Mandei um e-mail há dois dias.", // nieuw, nalezen
+    'c.yesterday.q': "Onde estiveste ontem?", // nieuw, nalezen
+    'c.yesterday.a': "Estive doente. Liguei às sete.", // nieuw, nalezen
+    'l.howwasit': "Como correu?", // nieuw, nalezen
+    'w.vanochtend': "hoje de manhã", // nieuw, nalezen
+    'w.ging': "ia, foi (de gaan: ir)", // nieuw, nalezen
+    'w.gewerkt': "trabalhado (de werken: trabalhar)", // nieuw, nalezen
+    'w.geholpen': "ajudado (de helpen: ajudar)", // nieuw, nalezen
+    'w.gewacht': "esperado (de wachten: esperar)", // nieuw, nalezen
+    'w.elkaar': "um ao outro, uns aos outros", // nieuw, nalezen
+    's.howwasit.1': "Hoje houve muito trabalho.", // nieuw, nalezen
+    's.howwasit.2': "Ajudámo-nos uns aos outros.", // nieuw, nalezen
+    's.howwasit.3': "Esperei uma hora pelo camião.", // nieuw, nalezen
+    'c.howwasit.q': "Como correu hoje de manhã?", // nieuw, nalezen
+    'c.howwasit.a': "Bem. Trabalhámos muito.", // nieuw, nalezen
+    'c.donetoday': "Diz o que está feito, e o que ainda não está", // nieuw, nalezen
+    'c.donetoday.b': "No fim de uma tarefa ou de um turno, diz ao teu chefe ou ao colega seguinte o que fizeste. Diz também o que ainda não fizeste, e porquê. \"Heb je de vloer al gedaan?\" é uma pergunta normal: precisam disso para o planeamento. Não quer dizer que não confiam em ti. Responde com honestidade: \"nog niet\" é melhor do que um \"ja\" que não é verdade.", // nieuw, nalezen
+    'c.donetoday.p': "Isto já fiz. Isto ainda não.", // nieuw, nalezen
+    'c.donetoday.s': "O teu chefe pergunta: \"Heb je de kantine al gedaan?\" Ainda não tiveste tempo para isso. O que fazes?", // nieuw, nalezen
+    'c.donetoday.o1': "Dizes \"nog niet\", e quando o vais fazer.", // nieuw, nalezen
+    'c.donetoday.o2': "Dizes \"ja\", e fazes depressa agora.", // nieuw, nalezen
+    'c.donetoday.o3': "Não dizes nada, e esperas que se esqueçam.", // nieuw, nalezen
+    'c.donetoday.w': "Um \"nog niet\" honesto ajuda o planeamento. Um \"ja\" que não é verdade dá problemas mais tarde, para ti e para a tua equipa.", // nieuw, nalezen
+    'c.happened': "Conta o que aconteceu, não de quem é a culpa", // nieuw, nalezen
+    'c.happened.b': "Alguma coisa correu mal no trabalho? Alguma coisa partiu ou caiu, ou uma máquina parou? Diz logo ao teu chefe, também quando o erro foi teu. Diz o que aconteceu, onde e quando. Fica pelos factos: não tens de dizer de quem foi a culpa. Muitas empresas têm um formulário ou uma app para comunicar isso. Alguém se magoou? Primeiro pede ajuda. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.happened.p': "Aconteceu uma coisa. Pode vir cá um momento?", // nieuw, nalezen
+    'c.happened.s': "Deixaste cair uma caixa sem querer. Uma garrafa lá dentro partiu-se. Ninguém viu. O que fazes?", // nieuw, nalezen
+    'c.happened.o1': "Contas ao teu chefe o que aconteceu.", // nieuw, nalezen
+    'c.happened.o2': "Limpas e não dizes nada.", // nieuw, nalezen
+    'c.happened.o3': "Deixas estar: outra pessoa vai encontrar.", // nieuw, nalezen
+    'c.happened.w': "Toda a gente comete um erro de vez em quando. Quando contas, pode ser corrigido, e mostras a tua honestidade. Um erro escondido fica maior.", // nieuw, nalezen
+    'c.yesterday': "De volta depois de um dia fora? Pergunta o que perdeste", // nieuw, nalezen
+    'c.yesterday.b': "Ontem estiveste doente ou de folga? Quando voltares, dá os bons-dias e pergunta o que perdeste: \"Wat heb ik gemist?\" Talvez o planeamento tenha mudado, ou haja uma instrução nova. Lê também as mensagens na app da equipa. Uma pergunta no início do dia evita erros mais tarde.", // nieuw, nalezen
+    'c.yesterday.p': "O que é que perdi?", // nieuw, nalezen
+    'c.yesterday.s': "Estiveste fora dois dias. De manhã, as coisas no trabalho parecem diferentes. O que fazes?", // nieuw, nalezen
+    'c.yesterday.o1': "Perguntas à tua equipa o que perdeste.", // nieuw, nalezen
+    'c.yesterday.o2': "Trabalhas como antes.", // nieuw, nalezen
+    'c.yesterday.o3': "Esperas até alguém te dizer.", // nieuw, nalezen
+    'c.yesterday.w': "No trabalho, as coisas mudam depressa. Quando perguntas, conheces a nova maneira antes de cometeres um erro.", // nieuw, nalezen
+    'c.howwasit': "Como correu? Conta, também quando foi difícil", // nieuw, nalezen
+    'c.howwasit.b': "No fim do dia ou da semana, o teu chefe pode perguntar: \"Hoe ging het?\" É uma pergunta a sério. Diz o que correu bem, e também o que foi difícil: havia trabalho demais, tiveste de esperar, ou faltava alguma coisa. Di-lo com calma, com um exemplo. Assim o teu chefe pode melhorar isso da próxima vez.", // nieuw, nalezen
+    'c.howwasit.p': "Correu bem, mas esperámos muito tempo.", // nieuw, nalezen
+    'c.howwasit.s': "O teu chefe pergunta: \"Hoe ging het vandaag?\" Esperaste uma hora por uma entrega e não pudeste trabalhar. O que fazes?", // nieuw, nalezen
+    'c.howwasit.o1': "Dizes que correu bem, mas que esperaste uma hora.", // nieuw, nalezen
+    'c.howwasit.o2': "Dizes \"goed\", e mais nada.", // nieuw, nalezen
+    'c.howwasit.o3': "Queixas-te da entrega durante dez minutos.", // nieuw, nalezen
+    'c.howwasit.w': "Uma resposta curta e honesta, com um exemplo, ajuda o teu chefe a planear melhor. Não é queixar-se.", // nieuw, nalezen
   },
 };
 

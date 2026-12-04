@@ -4732,10 +4732,79 @@ const extraFourTips: CultureTip[] = [
   ),
 ];
 
+/**
+ * The tips of "Wat is er gebeurd?" (u.past, 4 December 2026, src/content/work.ts): how you tell
+ * what you have done, what has happened, what you missed and how it went. Social norms and the
+ * company's own way (a form or an app to report something: HOUSE_LINE); no right, rule of law or
+ * amount, so no ⚖️ note.
+ */
+const pastTips: CultureTip[] = [
+  tipFor(
+    'donetoday',
+    '✅',
+    'Say what is done, and what is not yet',
+    'At the end of a task or a shift, tell your supervisor or the next colleague what you have done. Say also what you have not done yet, and why. "Heb je de vloer al gedaan?" is a normal question: they need it for the planning. It does not mean that they do not trust you. Answer honestly: "nog niet" is better than a "ja" that is not true.',
+    ['Dit heb ik gedaan. Dit nog niet.', 'I have done this. This not yet.'],
+    'Your supervisor asks: "Heb je de kantine al gedaan?" You have not had time for it yet. What do you do?',
+    [
+      'Say "nog niet", and when you will do it.',
+      'Say "ja", and do it quickly now.',
+      'Say nothing, and hope they forget.',
+    ],
+    'An honest "nog niet" helps the planning. A "ja" that is not true gives problems later, for you and for your team.',
+    NONE,
+  ),
+  tipFor(
+    'happened',
+    '💔',
+    'Tell what happened, not whose fault it is',
+    'Did something go wrong at work? Something broke or fell, or a machine stopped? Tell your supervisor straight away, also when it was your own mistake. Say what happened, where and when. Keep to the facts: you do not have to say whose fault it was. Many companies have a form or an app to report it. Is someone hurt? Get help first.',
+    ['Er is iets gebeurd. Kunt u even komen?', 'Something has happened. Could you come for a moment?'],
+    'You dropped a box by accident. A bottle in it broke. Nobody saw it. What do you do?',
+    [
+      'Tell your supervisor what happened.',
+      'Clean it up and say nothing.',
+      'Leave it: someone else will find it.',
+    ],
+    'Everybody makes a mistake sometimes. When you tell it, it can be fixed, and you show that you are honest. A hidden mistake gets bigger.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'yesterday',
+    '👋',
+    'Back after a day away? Ask what you missed',
+    'Were you ill or free yesterday? When you are back, say good morning and ask what you missed: "Wat heb ik gemist?" Maybe the planning changed, or there is a new instruction. Read the messages in the team app too. One question at the start of the day saves mistakes later.',
+    ['Wat heb ik gemist?', 'What did I miss?'],
+    'You were away for two days. In the morning, things look different on the work floor. What do you do?',
+    [
+      'Ask your team what you missed.',
+      'Work the way you did before.',
+      'Wait until someone tells you.',
+    ],
+    'Things change fast at work. When you ask, you know the new way before you make a mistake.',
+    NONE,
+  ),
+  tipFor(
+    'howwasit',
+    '🤝',
+    'How did it go? Tell it, also when it was hard',
+    'At the end of the day or the week, your supervisor may ask: "Hoe ging het?" This is a real question. Say what went well, and also what was hard: it was too busy, you had to wait, or something was missing. Say it calmly, with one example. Then your supervisor can make it better next time.',
+    ['Het ging goed, maar we hebben lang gewacht.', 'It went well, but we waited a long time.'],
+    'Your supervisor asks: "Hoe ging het vandaag?" You waited an hour for a delivery and could not work. What do you do?',
+    [
+      'Say that it went well, but that you waited an hour.',
+      'Say "goed", and nothing more.',
+      'Complain about the delivery for ten minutes.',
+    ],
+    'A short, honest answer with one example helps your supervisor to plan better. It is not complaining.',
+    NONE,
+  ),
+];
+
 const lessonOrder = [doUnit, toolsUnit, dataUnit, ...workUnits].flatMap((u) => u.lessons.map((l) => l.id));
 
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips].sort(
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

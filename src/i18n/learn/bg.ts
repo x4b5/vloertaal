@@ -350,6 +350,11 @@ const t: CultureTranslation = {
     's.bike.1.past': "Дойдох на работа с колело.", // nieuw, nalezen
     's.carpool.3.past': "Слязох на гарата.", // nieuw, nalezen
     's.hours.1.past': "Започнах в седем и половина (7:30).", // nieuw, nalezen
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'c.donetoday.a.why': "Питат дали подът е готов: да, и какво още е направено.", // nieuw, nalezen
+    'c.happened.a.why': "Питат кой го е видял: ти, и вече е съобщено.", // nieuw, nalezen
+    'c.yesterday.a.why': "Питат защо те нямаше: болест, и обаждане навреме.", // nieuw, nalezen
+    'c.howwasit.a.why': "Питат как е минало: добре, и какво сте правили.", // nieuw, nalezen
   },
 };
 

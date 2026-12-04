@@ -350,6 +350,11 @@ const t: CultureTranslation = {
     's.bike.1.past': { m: "Przyjechałem do pracy rowerem.", f: "Przyjechałam do pracy rowerem.", x: "Droga do pracy była rowerem." }, // nieuw, nalezen
     's.carpool.3.past': { m: "Wysiadłem przy dworcu.", f: "Wysiadłam przy dworcu.", x: "Wysiadka była przy dworcu." }, // nieuw, nalezen
     's.hours.1.past': { m: "Zacząłem o wpół do ósmej (7:30).", f: "Zaczęłam o wpół do ósmej (7:30).", x: "Początek pracy był o wpół do ósmej (7:30)." }, // nieuw, nalezen
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'c.donetoday.a.why': "Pytanie, czy podłoga jest zrobiona: tak, i co jeszcze jest zrobione.", // nieuw, nalezen
+    'c.happened.a.why': "Pytanie, kto to widział: ty, i sprawa jest już zgłoszona.", // nieuw, nalezen
+    'c.yesterday.a.why': "Pytanie o wczorajszą nieobecność: choroba i telefon na czas.", // nieuw, nalezen
+    'c.howwasit.a.why': "Pytanie, jak poszło: dobrze, i co robiliście.", // nieuw, nalezen
   },
 };
 

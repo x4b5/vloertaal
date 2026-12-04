@@ -348,6 +348,11 @@ const t: CultureTranslation = {
     's.bike.1.past': "He venido al trabajo en bicicleta.", // nieuw, nalezen
     's.carpool.3.past': "Me he bajado en la estación.", // nieuw, nalezen
     's.hours.1.past': "Empecé a las siete y media (7:30).", // nieuw, nalezen
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'c.donetoday.a.why': "Te preguntan si el suelo está hecho: sí, y qué más has hecho.", // nieuw, nalezen
+    'c.happened.a.why': "Te preguntan quién lo ha visto: tú, y ya lo has avisado.", // nieuw, nalezen
+    'c.yesterday.a.why': { m: "Te preguntan dónde estabas: enfermo, y llamaste a tiempo.", f: "Te preguntan dónde estabas: enferma, y llamaste a tiempo.", x: "Te preguntan dónde estabas: no te encontrabas bien, y llamaste a tiempo." }, // nieuw, nalezen
+    'c.howwasit.a.why': "Te preguntan cómo ha ido: bien, y lo que habéis hecho.", // nieuw, nalezen
   },
 };
 

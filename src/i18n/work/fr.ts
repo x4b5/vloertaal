@@ -5164,6 +5164,88 @@ const t: CultureTranslation = {
     'c.dentist.o2': "Tu appelles le 112 : c’est une urgence.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.o3': "Tu attends lundi, et tu prends plus d’antidouleurs.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "En dehors des heures de bureau, un dentiste de garde aide en cas de douleur urgente. Le 112, c’est seulement pour une urgence, comme un danger de mort.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'u.past': "Qu’est-ce qui s’est passé ?", // nieuw, nalezen
+    'l.donetoday': "Fini ! Qu’est-ce que tu as fait ?", // nieuw, nalezen
+    'w.gedaan': "fait (de doen : faire)", // nieuw, nalezen
+    'w.opgeruimd': "rangé (de opruimen : ranger)", // nieuw, nalezen
+    'w.schoongemaakt': "nettoyé (de schoonmaken : nettoyer)", // nieuw, nalezen
+    'w.gecontroleerd': "vérifié (de controleren : vérifier)", // nieuw, nalezen
+    'w.al': "déjà", // nieuw, nalezen
+    'w.afgemaakt': "fini, terminé (de afmaken : finir une tâche)", // nieuw, nalezen
+    's.donetoday.1': "J’ai nettoyé le couloir.", // nieuw, nalezen
+    's.donetoday.2': "J’ai tout vérifié.", // nieuw, nalezen
+    's.donetoday.3': "Je n’ai pas encore fait les toilettes.", // nieuw, nalezen
+    'c.donetoday.q': "Tu as déjà fait le sol ?", // nieuw, nalezen
+    'c.donetoday.a': "Oui. Et j’ai aussi rangé la cantine.", // nieuw, nalezen
+    'l.happened': "Il s’est passé quelque chose", // nieuw, nalezen
+    'w.gebeurd': "passé, arrivé (de gebeuren : se passer, arriver)", // nieuw, nalezen
+    'w.gebroken': "cassé (de breken : casser)", // nieuw, nalezen
+    'w.gestopt': "arrêté (de stoppen : arrêter, s’arrêter)", // nieuw, nalezen
+    'w.gezien': "vu (de zien : voir)", // nieuw, nalezen
+    'w.gemeld': "signalé (de melden : signaler)", // nieuw, nalezen
+    'w.perongeluk': "par accident (pas exprès)", // nieuw, nalezen
+    's.happened.1': "Qu’est-ce qui s’est passé ?", // nieuw, nalezen
+    's.happened.2': "La machine s’est arrêtée.", // nieuw, nalezen
+    's.happened.3': "J’ai cassé un verre par accident.", // nieuw, nalezen
+    'c.happened.q': "Qui l’a vu ?", // nieuw, nalezen
+    'c.happened.a': "Moi. Je l’ai signalé tout de suite.", // nieuw, nalezen
+    'l.yesterday': "Hier", // nieuw, nalezen
+    'w.gisteren': "hier", // nieuw, nalezen
+    'w.geleden': "il y a (« twee dagen geleden » = il y a deux jours)", // nieuw, nalezen
+    'w.was': "étais, était (de zijn : être)", // nieuw, nalezen
+    'w.geweest': "été (de zijn : être)", // nieuw, nalezen
+    'w.gebeld': "appelé, téléphoné (de bellen : appeler)", // nieuw, nalezen
+    'w.gestuurd': "envoyé (de sturen : envoyer)", // nieuw, nalezen
+    's.yesterday.1': "J’étais malade hier.", // nieuw, nalezen
+    's.yesterday.2': { m: "Je suis allé chez le médecin.", f: "Je suis allée chez le médecin.", x: "J’ai vu le médecin." }, // nieuw, nalezen
+    's.yesterday.3': "J’ai envoyé un mail il y a deux jours.", // nieuw, nalezen
+    'c.yesterday.q': "Tu étais où hier ?", // nieuw, nalezen
+    'c.yesterday.a': "J’étais malade. J’ai appelé à sept heures.", // nieuw, nalezen
+    'l.howwasit': "Comment ça s’est passé ?", // nieuw, nalezen
+    'w.vanochtend': "ce matin", // nieuw, nalezen
+    'w.ging': "allait (de gaan : aller)", // nieuw, nalezen
+    'w.gewerkt': "travaillé (de werken : travailler)", // nieuw, nalezen
+    'w.geholpen': "aidé (de helpen : aider)", // nieuw, nalezen
+    'w.gewacht': "attendu (de wachten : attendre)", // nieuw, nalezen
+    'w.elkaar': "l’un l’autre, les uns les autres", // nieuw, nalezen
+    's.howwasit.1': "Il y avait beaucoup de travail aujourd’hui.", // nieuw, nalezen
+    's.howwasit.2': "On s’est aidés les uns les autres.", // nieuw, nalezen
+    's.howwasit.3': "J’ai attendu le camion pendant une heure.", // nieuw, nalezen
+    'c.howwasit.q': "Comment ça s’est passé ce matin ?", // nieuw, nalezen
+    'c.howwasit.a': "Bien. On a beaucoup travaillé.", // nieuw, nalezen
+    'c.donetoday': "Dis ce qui est fait, et ce qui ne l’est pas encore", // nieuw, nalezen
+    'c.donetoday.b': "À la fin d’une tâche ou d’un service, dis à ton responsable ou au collègue suivant ce que tu as fait. Dis aussi ce que tu n’as pas encore fait, et pourquoi. « Heb je de vloer al gedaan? » est une question normale : on en a besoin pour le planning. Ça ne veut pas dire qu’on ne te fait pas confiance. Réponds honnêtement : « nog niet » (pas encore) vaut mieux qu’un « ja » (oui) qui n’est pas vrai.", // nieuw, nalezen
+    'c.donetoday.p': "Ça, je l’ai fait. Ça, pas encore.", // nieuw, nalezen
+    'c.donetoday.s': "Ton responsable demande : « Heb je de kantine al gedaan? » Tu n’as pas encore eu le temps. Que fais-tu ?", // nieuw, nalezen
+    'c.donetoday.o1': "Tu dis « nog niet », et quand tu vas le faire.", // nieuw, nalezen
+    'c.donetoday.o2': "Tu dis « ja », et tu le fais vite maintenant.", // nieuw, nalezen
+    'c.donetoday.o3': "Tu ne dis rien, et tu espères qu’on oublie.", // nieuw, nalezen
+    'c.donetoday.w': "Un « nog niet » honnête aide le planning. Un « ja » qui n’est pas vrai pose des problèmes plus tard, pour toi et pour ton équipe.", // nieuw, nalezen
+    'c.happened': "Raconte ce qui s’est passé, pas à qui c’est la faute", // nieuw, nalezen
+    'c.happened.b': "Quelque chose s’est mal passé au travail ? Quelque chose s’est cassé ou est tombé, ou une machine s’est arrêtée ? Dis-le tout de suite à ton responsable, même quand c’était ta propre erreur. Dis ce qui s’est passé, où et quand. Reste sur les faits : tu n’as pas à dire à qui c’était la faute. Beaucoup d’entreprises ont un formulaire ou une appli pour le signaler. Quelqu’un est blessé ? Va d’abord chercher de l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.happened.p': "Il s’est passé quelque chose. Vous pouvez venir un moment ?", // nieuw, nalezen
+    'c.happened.s': "Tu as fait tomber une boîte par accident. Une bouteille dedans s’est cassée. Personne ne l’a vu. Que fais-tu ?", // nieuw, nalezen
+    'c.happened.o1': "Tu racontes à ton responsable ce qui s’est passé.", // nieuw, nalezen
+    'c.happened.o2': "Tu nettoies et tu ne dis rien.", // nieuw, nalezen
+    'c.happened.o3': "Tu laisses comme ça : quelqu’un d’autre va le trouver.", // nieuw, nalezen
+    'c.happened.w': "Tout le monde fait une erreur de temps en temps. Quand tu le dis, on peut la réparer, et tu montres que tu es honnête. Une erreur cachée devient plus grave.", // nieuw, nalezen
+    'c.yesterday': "De retour après un jour d’absence ? Demande ce que tu as manqué", // nieuw, nalezen
+    'c.yesterday.b': "Tu étais malade ou en congé hier ? Quand tu reviens, dis bonjour et demande ce que tu as manqué : « Wat heb ik gemist? » Le planning a peut-être changé, ou il y a une nouvelle consigne. Lis aussi les messages dans l’appli de l’équipe. Une question au début de la journée évite des erreurs plus tard.", // nieuw, nalezen
+    'c.yesterday.p': "Qu’est-ce que j’ai manqué ?", // nieuw, nalezen
+    'c.yesterday.s': "Tu n’étais pas là pendant deux jours. Le matin, au travail, les choses ont l’air différentes. Que fais-tu ?", // nieuw, nalezen
+    'c.yesterday.o1': "Tu demandes à ton équipe ce que tu as manqué.", // nieuw, nalezen
+    'c.yesterday.o2': "Tu travailles comme avant.", // nieuw, nalezen
+    'c.yesterday.o3': "Tu attends que quelqu’un te le dise.", // nieuw, nalezen
+    'c.yesterday.w': "Au travail, les choses changent vite. Quand tu demandes, tu connais la nouvelle façon de faire avant de faire une erreur.", // nieuw, nalezen
+    'c.howwasit': "Comment ça s’est passé ? Dis-le, même quand c’était dur", // nieuw, nalezen
+    'c.howwasit.b': "À la fin de la journée ou de la semaine, ton responsable peut demander : « Hoe ging het? » C’est une vraie question. Dis ce qui s’est bien passé, et aussi ce qui était difficile : il y avait trop de travail, tu as dû attendre, ou il manquait quelque chose. Dis-le calmement, avec un exemple. Comme ça, ton responsable peut faire mieux la prochaine fois.", // nieuw, nalezen
+    'c.howwasit.p': "Ça s’est bien passé, mais on a attendu longtemps.", // nieuw, nalezen
+    'c.howwasit.s': "Ton responsable demande : « Hoe ging het vandaag? » Tu as attendu une livraison pendant une heure et tu n’as pas pu travailler. Que fais-tu ?", // nieuw, nalezen
+    'c.howwasit.o1': "Tu dis que ça s’est bien passé, mais que tu as attendu une heure.", // nieuw, nalezen
+    'c.howwasit.o2': "Tu dis « goed », et rien de plus.", // nieuw, nalezen
+    'c.howwasit.o3': "Tu te plains de la livraison pendant dix minutes.", // nieuw, nalezen
+    'c.howwasit.w': "Une réponse courte et honnête, avec un exemple, aide ton responsable à mieux planifier. Ce n’est pas se plaindre.", // nieuw, nalezen
   },
 };
 

@@ -5166,6 +5166,88 @@ const t: CultureTranslation = {
     'c.dentist.o2': "Zadzwoń pod 112: to nagły wypadek.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.o3': "Czekaj do poniedziałku i bierz więcej leków przeciwbólowych.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "Poza godzinami pracy przy silnym bólu pomaga dyżurny dentysta. 112 jest tylko na nagłe wypadki, na przykład przy zagrożeniu życia.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'u.past': "Co się stało?", // nieuw, nalezen
+    'l.donetoday': { m: "Gotowe! Co zrobiłeś?", f: "Gotowe! Co zrobiłaś?", x: "Gotowe! Co jest zrobione?" }, // nieuw, nalezen
+    'w.gedaan': "zrobione (od doen: robić)", // nieuw, nalezen
+    'w.opgeruimd': "posprzątane (od opruimen: sprzątać)", // nieuw, nalezen
+    'w.schoongemaakt': "umyte, wyczyszczone (od schoonmaken: myć, czyścić)", // nieuw, nalezen
+    'w.gecontroleerd': "sprawdzone (od controleren: sprawdzać)", // nieuw, nalezen
+    'w.al': "już", // nieuw, nalezen
+    'w.afgemaakt': "skończone (od afmaken: kończyć zadanie)", // nieuw, nalezen
+    's.donetoday.1': { m: "Umyłem korytarz.", f: "Umyłam korytarz.", x: "Korytarz jest umyty." }, // nieuw, nalezen
+    's.donetoday.2': { m: "Wszystko sprawdziłem.", f: "Wszystko sprawdziłam.", x: "Wszystko jest sprawdzone." }, // nieuw, nalezen
+    's.donetoday.3': { m: "Toalet jeszcze nie zrobiłem.", f: "Toalet jeszcze nie zrobiłam.", x: "Toalety nie są jeszcze zrobione." }, // nieuw, nalezen
+    'c.donetoday.q': { m: "Zrobiłeś już podłogę?", f: "Zrobiłaś już podłogę?", x: "Podłoga już zrobiona?" }, // nieuw, nalezen
+    'c.donetoday.a': { m: "Tak. I posprzątałem też stołówkę.", f: "Tak. I posprzątałam też stołówkę.", x: "Tak. A stołówka też jest posprzątana." }, // nieuw, nalezen
+    'l.happened': "Coś się stało", // nieuw, nalezen
+    'w.gebeurd': "stało się (od gebeuren: dziać się, stać się)", // nieuw, nalezen
+    'w.gebroken': "złamane, stłuczone, zepsute (od breken: łamać, tłuc)", // nieuw, nalezen
+    'w.gestopt': "zatrzymał się, stanął (od stoppen: zatrzymać się, przestać)", // nieuw, nalezen
+    'w.gezien': "widział, zobaczył (od zien: widzieć)", // nieuw, nalezen
+    'w.gemeld': "zgłoszone (od melden: zgłaszać)", // nieuw, nalezen
+    'w.perongeluk': "niechcący, przez przypadek (nie specjalnie)", // nieuw, nalezen
+    's.happened.1': "Co się stało?", // nieuw, nalezen
+    's.happened.2': "Maszyna się zatrzymała.", // nieuw, nalezen
+    's.happened.3': { m: "Niechcący stłukłem szklankę.", f: "Niechcący stłukłam szklankę.", x: "Niechcący stłukła mi się szklanka." }, // nieuw, nalezen
+    'c.happened.q': "Kto to widział?", // nieuw, nalezen
+    'c.happened.a': { m: "Ja. Od razu to zgłosiłem.", f: "Ja. Od razu to zgłosiłam.", x: "Ja. Zgłoszenie poszło od razu." }, // nieuw, nalezen
+    'l.yesterday': "Wczoraj", // nieuw, nalezen
+    'w.gisteren': "wczoraj", // nieuw, nalezen
+    'w.geleden': "temu („twee dagen geleden” = dwa dni temu)", // nieuw, nalezen
+    'w.was': "był, była (od zijn: być)", // nieuw, nalezen
+    'w.geweest': "był, była (od zijn: być)", // nieuw, nalezen
+    'w.gebeld': "dzwonił, zadzwonił (od bellen: dzwonić)", // nieuw, nalezen
+    'w.gestuurd': "wysłane (od sturen: wysyłać)", // nieuw, nalezen
+    's.yesterday.1': { m: "Wczoraj byłem chory.", f: "Wczoraj byłam chora.", x: "Wczoraj dopadła mnie choroba." }, // nieuw, nalezen
+    's.yesterday.2': { m: "Byłem u lekarza.", f: "Byłam u lekarza.", x: "Mam za sobą wizytę u lekarza." }, // nieuw, nalezen
+    's.yesterday.3': { m: "Dwa dni temu wysłałem maila.", f: "Dwa dni temu wysłałam maila.", x: "Mój mail poszedł dwa dni temu." }, // nieuw, nalezen
+    'c.yesterday.q': { m: "Gdzie byłeś wczoraj?", f: "Gdzie byłaś wczoraj?", x: "Czemu cię wczoraj nie było?" }, // nieuw, nalezen
+    'c.yesterday.a': { m: "Byłem chory. Zadzwoniłem o siódmej.", f: "Byłam chora. Zadzwoniłam o siódmej.", x: "Dopadła mnie choroba. Telefon ode mnie był o siódmej." }, // nieuw, nalezen
+    'l.howwasit': "Jak poszło?", // nieuw, nalezen
+    'w.vanochtend': "dziś rano", // nieuw, nalezen
+    'w.ging': "szło, poszło (od gaan: iść)", // nieuw, nalezen
+    'w.gewerkt': "pracował (od werken: pracować)", // nieuw, nalezen
+    'w.geholpen': "pomógł (od helpen: pomagać)", // nieuw, nalezen
+    'w.gewacht': "czekał (od wachten: czekać)", // nieuw, nalezen
+    'w.elkaar': "siebie nawzajem, sobie", // nieuw, nalezen
+    's.howwasit.1': "Dzisiaj było dużo pracy.", // nieuw, nalezen
+    's.howwasit.2': "Pomagaliśmy sobie nawzajem.", // nieuw, nalezen
+    's.howwasit.3': { m: "Czekałem godzinę na ciężarówkę.", f: "Czekałam godzinę na ciężarówkę.", x: "Na ciężarówkę trzeba było czekać godzinę." }, // nieuw, nalezen
+    'c.howwasit.q': "Jak poszło dziś rano?", // nieuw, nalezen
+    'c.howwasit.a': "Dobrze. Ciężko pracowaliśmy.", // nieuw, nalezen
+    'c.donetoday': "Powiedz, co jest zrobione, a co jeszcze nie", // nieuw, nalezen
+    'c.donetoday.b': "Na koniec zadania albo zmiany powiedz przełożonemu albo następnemu koledze, co jest zrobione. Powiedz też, co jeszcze nie jest zrobione i dlaczego. „Heb je de vloer al gedaan?” to normalne pytanie: potrzebują tego do planowania. To nie znaczy, że ci nie ufają. Odpowiadaj szczerze: „nog niet” jest lepsze niż „ja”, które nie jest prawdą.", // nieuw, nalezen
+    'c.donetoday.p': { m: "To zrobiłem. Tego jeszcze nie.", f: "To zrobiłam. Tego jeszcze nie.", x: "To jest zrobione. To jeszcze nie." }, // nieuw, nalezen
+    'c.donetoday.s': { m: "Przełożony pyta: „Heb je de kantine al gedaan?” Nie miałeś jeszcze na to czasu. Co robisz?", f: "Przełożony pyta: „Heb je de kantine al gedaan?” Nie miałaś jeszcze na to czasu. Co robisz?", x: "Przełożony pyta: „Heb je de kantine al gedaan?” Nie było jeszcze na to czasu. Co robisz?" }, // nieuw, nalezen
+    'c.donetoday.o1': "Powiedz „nog niet” i kiedy to zrobisz.", // nieuw, nalezen
+    'c.donetoday.o2': "Powiedz „ja” i szybko zrób to teraz.", // nieuw, nalezen
+    'c.donetoday.o3': "Nic nie mów i miej nadzieję, że zapomną.", // nieuw, nalezen
+    'c.donetoday.w': "Szczere „nog niet” pomaga w planowaniu. „Ja”, które nie jest prawdą, sprawia później problemy tobie i twojemu zespołowi.", // nieuw, nalezen
+    'c.happened': "Powiedz, co się stało, a nie czyja to wina", // nieuw, nalezen
+    'c.happened.b': "Coś poszło nie tak w pracy? Coś się zepsuło albo spadło, albo maszyna stanęła? Od razu powiedz przełożonemu, także wtedy, kiedy to twój własny błąd. Powiedz, co się stało, gdzie i kiedy. Trzymaj się faktów: nie musisz mówić, czyja to wina. W wielu firmach jest formularz albo aplikacja do zgłaszania. Ktoś jest ranny? Najpierw sprowadź pomoc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.happened.p': "Coś się stało. Może pan/pani na chwilę przyjść?", // nieuw, nalezen
+    'c.happened.s': { m: "Niechcący upuściłeś karton. Butelka w środku się stłukła. Nikt tego nie widział. Co robisz?", f: "Niechcący upuściłaś karton. Butelka w środku się stłukła. Nikt tego nie widział. Co robisz?", x: "Karton niechcący wypadł ci z rąk. Butelka w środku się stłukła. Nikt tego nie widział. Co robisz?" }, // nieuw, nalezen
+    'c.happened.o1': "Powiedz przełożonemu, co się stało.", // nieuw, nalezen
+    'c.happened.o2': "Posprzątaj i nic nie mów.", // nieuw, nalezen
+    'c.happened.o3': "Zostaw to: ktoś inny to znajdzie.", // nieuw, nalezen
+    'c.happened.w': "Każdy czasem popełnia błąd. Kiedy o nim mówisz, można go naprawić, a ty pokazujesz swoją uczciwość. Ukryty błąd robi się coraz większy.", // nieuw, nalezen
+    'c.yesterday': "Wracasz po dniu nieobecności? Zapytaj, co cię ominęło", // nieuw, nalezen
+    'c.yesterday.b': { m: "Byłeś wczoraj chory albo miałeś wolne? Kiedy wracasz, przywitaj się i zapytaj, co cię ominęło: „Wat heb ik gemist?” Może zmienił się plan albo jest nowa instrukcja. Przeczytaj też wiadomości w aplikacji zespołu. Jedno pytanie na początku dnia chroni przed błędami później.", f: "Byłaś wczoraj chora albo miałaś wolne? Kiedy wracasz, przywitaj się i zapytaj, co cię ominęło: „Wat heb ik gemist?” Może zmienił się plan albo jest nowa instrukcja. Przeczytaj też wiadomości w aplikacji zespołu. Jedno pytanie na początku dnia chroni przed błędami później.", x: "Wczoraj nie było cię w pracy przez chorobę albo wolne? Kiedy wracasz, przywitaj się i zapytaj, co cię ominęło: „Wat heb ik gemist?” Może zmienił się plan albo jest nowa instrukcja. Przeczytaj też wiadomości w aplikacji zespołu. Jedno pytanie na początku dnia chroni przed błędami później." }, // nieuw, nalezen
+    'c.yesterday.p': "Co mnie ominęło?", // nieuw, nalezen
+    'c.yesterday.s': "Nie było cię przez dwa dni. Rano w pracy wszystko wygląda inaczej. Co robisz?", // nieuw, nalezen
+    'c.yesterday.o1': "Zapytaj zespół, co cię ominęło.", // nieuw, nalezen
+    'c.yesterday.o2': "Pracuj tak jak wcześniej.", // nieuw, nalezen
+    'c.yesterday.o3': "Czekaj, aż ktoś ci powie.", // nieuw, nalezen
+    'c.yesterday.w': "W pracy wszystko szybko się zmienia. Kiedy pytasz, znasz nowy sposób, zanim popełnisz błąd.", // nieuw, nalezen
+    'c.howwasit': "Jak poszło? Powiedz, także kiedy było trudno", // nieuw, nalezen
+    'c.howwasit.b': "Na koniec dnia albo tygodnia przełożony może zapytać: „Hoe ging het?” To prawdziwe pytanie. Powiedz, co poszło dobrze, a także co było trudne: było za dużo pracy, trzeba było czekać albo czegoś brakowało. Powiedz to spokojnie, z jednym przykładem. Wtedy następnym razem przełożony może to poprawić.", // nieuw, nalezen
+    'c.howwasit.p': "Poszło dobrze, ale długo czekaliśmy.", // nieuw, nalezen
+    'c.howwasit.s': { m: "Przełożony pyta: „Hoe ging het vandaag?” Czekałeś godzinę na dostawę i nie mogłeś pracować. Co robisz?", f: "Przełożony pyta: „Hoe ging het vandaag?” Czekałaś godzinę na dostawę i nie mogłaś pracować. Co robisz?", x: "Przełożony pyta: „Hoe ging het vandaag?” Przez godzinę czekania na dostawę nie dało się pracować. Co robisz?" }, // nieuw, nalezen
+    'c.howwasit.o1': "Powiedz, że poszło dobrze, ale trzeba było czekać godzinę.", // nieuw, nalezen
+    'c.howwasit.o2': "Powiedz „goed” i nic więcej.", // nieuw, nalezen
+    'c.howwasit.o3': "Narzekaj na dostawę przez dziesięć minut.", // nieuw, nalezen
+    'c.howwasit.w': "Krótka, szczera odpowiedź z jednym przykładem pomaga przełożonemu lepiej planować. To nie jest narzekanie.", // nieuw, nalezen
   },
 };
 

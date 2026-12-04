@@ -13,7 +13,8 @@ import { workUnits } from './work';
  * werk" and the VOG lesson of "Werken via een uitzendbureau" (23 November 2026; translated the same day).
  * And the four lessons of "Operator in de procesindustrie" (23 November 2026; translated the same day).
  * And the eight new lessons of 26 November 2026 (translated the same day). And the four new
- * lessons of 27 November 2026 (translated the same day).
+ * lessons of 27 November 2026 (translated the same day). And the four lessons of "Wat is er
+ * gebeurd?" (4 December 2026; translated the same day).
  */
 export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
 

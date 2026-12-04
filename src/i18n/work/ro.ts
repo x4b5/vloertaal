@@ -5165,6 +5165,88 @@ const t: CultureTranslation = {
     'c.dentist.o2': "Suni la 112: e o urgență.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.o3': "Aștepți până luni și iei mai multe calmante.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "În afara orelor de program, un dentist de gardă ajută cu durerea urgentă. 112 e doar pentru o urgență, cum ar fi pericol pentru viață.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'u.past': "Ce s-a întâmplat?", // nieuw, nalezen
+    'l.donetoday': "Gata! Ce ai făcut?", // nieuw, nalezen
+    'w.gedaan': "făcut (de la doen: a face)", // nieuw, nalezen
+    'w.opgeruimd': "făcut ordine, strâns (de la opruimen: a face ordine)", // nieuw, nalezen
+    'w.schoongemaakt': "curățat (de la schoonmaken: a curăța)", // nieuw, nalezen
+    'w.gecontroleerd': "verificat (de la controleren: a verifica)", // nieuw, nalezen
+    'w.al': "deja", // nieuw, nalezen
+    'w.afgemaakt': "terminat (de la afmaken: a termina o sarcină)", // nieuw, nalezen
+    's.donetoday.1': "Am curățat coridorul.", // nieuw, nalezen
+    's.donetoday.2': "Am verificat tot.", // nieuw, nalezen
+    's.donetoday.3': "Încă n-am făcut toaletele.", // nieuw, nalezen
+    'c.donetoday.q': "Ai făcut deja podeaua?", // nieuw, nalezen
+    'c.donetoday.a': "Da. Și am făcut ordine și în cantină.", // nieuw, nalezen
+    'l.happened': "S-a întâmplat ceva", // nieuw, nalezen
+    'w.gebeurd': "întâmplat (de la gebeuren: a se întâmpla)", // nieuw, nalezen
+    'w.gebroken': "spart, rupt (de la breken: a sparge, a rupe)", // nieuw, nalezen
+    'w.gestopt': "oprit (de la stoppen: a (se) opri)", // nieuw, nalezen
+    'w.gezien': "văzut (de la zien: a vedea)", // nieuw, nalezen
+    'w.gemeld': "anunțat, raportat (de la melden: a anunța, a raporta)", // nieuw, nalezen
+    'w.perongeluk': "din greșeală (nu intenționat)", // nieuw, nalezen
+    's.happened.1': "Ce s-a întâmplat?", // nieuw, nalezen
+    's.happened.2': "Mașina s-a oprit.", // nieuw, nalezen
+    's.happened.3': "Am spart un pahar din greșeală.", // nieuw, nalezen
+    'c.happened.q': "Cine a văzut?", // nieuw, nalezen
+    'c.happened.a': "Eu. Am anunțat imediat.", // nieuw, nalezen
+    'l.yesterday': "Ieri", // nieuw, nalezen
+    'w.gisteren': "ieri", // nieuw, nalezen
+    'w.geleden': "în urmă („twee dagen geleden” = acum două zile)", // nieuw, nalezen
+    'w.was': "eram, era (de la zijn: a fi)", // nieuw, nalezen
+    'w.geweest': "fost (de la zijn: a fi)", // nieuw, nalezen
+    'w.gebeld': "sunat (de la bellen: a suna)", // nieuw, nalezen
+    'w.gestuurd': "trimis (de la sturen: a trimite)", // nieuw, nalezen
+    's.yesterday.1': { m: "Ieri am fost bolnav.", f: "Ieri am fost bolnavă.", x: "Ieri mi-a fost rău." }, // nieuw, nalezen
+    's.yesterday.2': "Am fost la doctor.", // nieuw, nalezen
+    's.yesterday.3': "Am trimis un e-mail acum două zile.", // nieuw, nalezen
+    'c.yesterday.q': "Unde ai fost ieri?", // nieuw, nalezen
+    'c.yesterday.a': { m: "Am fost bolnav. Am sunat la ora șapte.", f: "Am fost bolnavă. Am sunat la ora șapte.", x: "Mi-a fost rău. Am sunat la ora șapte." }, // nieuw, nalezen
+    'l.howwasit': "Cum a mers?", // nieuw, nalezen
+    'w.vanochtend': "azi-dimineață", // nieuw, nalezen
+    'w.ging': "mergea, a mers (de la gaan: a merge)", // nieuw, nalezen
+    'w.gewerkt': "lucrat (de la werken: a lucra)", // nieuw, nalezen
+    'w.geholpen': "ajutat (de la helpen: a ajuta)", // nieuw, nalezen
+    'w.gewacht': "așteptat (de la wachten: a aștepta)", // nieuw, nalezen
+    'w.elkaar': "unul pe altul, reciproc", // nieuw, nalezen
+    's.howwasit.1': "Azi a fost mult de lucru.", // nieuw, nalezen
+    's.howwasit.2': "Ne-am ajutat unii pe alții.", // nieuw, nalezen
+    's.howwasit.3': "Am așteptat camionul o oră.", // nieuw, nalezen
+    'c.howwasit.q': "Cum a mers azi-dimineață?", // nieuw, nalezen
+    'c.howwasit.a': "Bine. Am muncit mult.", // nieuw, nalezen
+    'c.donetoday': "Spune ce e gata și ce nu e încă", // nieuw, nalezen
+    'c.donetoday.b': "La sfârșitul unei sarcini sau al unei ture, spune-i șefului sau colegului care vine după tine ce ai făcut. Spune și ce n-ai făcut încă și de ce. „Heb je de vloer al gedaan?” e o întrebare normală: le trebuie pentru planificare. Nu înseamnă că nu au încredere în tine. Răspunde cinstit: „nog niet” e mai bine decât un „ja” care nu e adevărat.", // nieuw, nalezen
+    'c.donetoday.p': "Asta am făcut. Asta încă nu.", // nieuw, nalezen
+    'c.donetoday.s': "Șeful te întreabă: „Heb je de kantine al gedaan?” Încă n-ai avut timp pentru asta. Ce faci?", // nieuw, nalezen
+    'c.donetoday.o1': "Spui „nog niet” și când o să faci asta.", // nieuw, nalezen
+    'c.donetoday.o2': "Spui „ja” și o faci repede acum.", // nieuw, nalezen
+    'c.donetoday.o3': "Nu spui nimic și speri că o să uite.", // nieuw, nalezen
+    'c.donetoday.w': "Un „nog niet” cinstit ajută la planificare. Un „ja” care nu e adevărat aduce probleme mai târziu, ție și echipei tale.", // nieuw, nalezen
+    'c.happened': "Spune ce s-a întâmplat, nu a cui e vina", // nieuw, nalezen
+    'c.happened.b': "A mers ceva prost la muncă? S-a stricat sau a căzut ceva, sau s-a oprit o mașină? Spune-i imediat șefului, chiar și când a fost greșeala ta. Spune ce s-a întâmplat, unde și când. Rămâi la fapte: nu trebuie să spui a cui a fost vina. Multe firme au un formular sau o aplicație ca să anunți. E cineva rănit? Cheamă întâi ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.happened.p': "S-a întâmplat ceva. Puteți veni puțin?", // nieuw, nalezen
+    'c.happened.s': "Ai scăpat o cutie din greșeală. O sticlă din ea s-a spart. Nu a văzut nimeni. Ce faci?", // nieuw, nalezen
+    'c.happened.o1': "Îi spui șefului ce s-a întâmplat.", // nieuw, nalezen
+    'c.happened.o2': "Faci curat și nu spui nimic.", // nieuw, nalezen
+    'c.happened.o3': "O lași acolo: o găsește altcineva.", // nieuw, nalezen
+    'c.happened.w': "Toată lumea greșește uneori. Când spui, greșeala se poate repara și arăți că ești o persoană cinstită. O greșeală ascunsă devine tot mai mare.", // nieuw, nalezen
+    'c.yesterday': "Te-ai întors după o zi de absență? Întreabă ce ți-a scăpat", // nieuw, nalezen
+    'c.yesterday.b': { m: "Ieri ai fost bolnav sau liber? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu.", f: "Ieri ai fost bolnavă sau liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu.", x: "Ieri ți-a fost rău sau ai avut liber? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu." }, // nieuw, nalezen
+    'c.yesterday.p': "Ce mi-a scăpat?", // nieuw, nalezen
+    'c.yesterday.s': "Ai lipsit două zile. Dimineața, lucrurile arată altfel la locul de muncă. Ce faci?", // nieuw, nalezen
+    'c.yesterday.o1': "Îți întrebi echipa ce ți-a scăpat.", // nieuw, nalezen
+    'c.yesterday.o2': "Lucrezi cum lucrai înainte.", // nieuw, nalezen
+    'c.yesterday.o3': "Aștepți până îți spune cineva.", // nieuw, nalezen
+    'c.yesterday.w': "La muncă lucrurile se schimbă repede. Când întrebi, știi noul mod de lucru înainte să greșești.", // nieuw, nalezen
+    'c.howwasit': "Cum a mers? Spune, și când a fost greu", // nieuw, nalezen
+    'c.howwasit.b': "La sfârșitul zilei sau al săptămânii, șeful te poate întreba: „Hoe ging het?” E o întrebare adevărată. Spune ce a mers bine și ce a fost greu: a fost prea mult de lucru, a trebuit să aștepți sau lipsea ceva. Spune calm, cu un exemplu. Așa șeful poate face lucrurile mai bine data viitoare.", // nieuw, nalezen
+    'c.howwasit.p': "A mers bine, dar am așteptat mult.", // nieuw, nalezen
+    'c.howwasit.s': "Șeful te întreabă: „Hoe ging het vandaag?” Ai așteptat o oră o livrare și n-ai putut lucra. Ce faci?", // nieuw, nalezen
+    'c.howwasit.o1': "Spui că a mers bine, dar că ai așteptat o oră.", // nieuw, nalezen
+    'c.howwasit.o2': "Spui „goed” și nimic mai mult.", // nieuw, nalezen
+    'c.howwasit.o3': "Te plângi zece minute de livrare.", // nieuw, nalezen
+    'c.howwasit.w': "Un răspuns scurt și cinstit, cu un exemplu, îl ajută pe șef să planifice mai bine. Nu e o plângere.", // nieuw, nalezen
   },
 };
 

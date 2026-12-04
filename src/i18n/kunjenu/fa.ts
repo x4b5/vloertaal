@@ -188,6 +188,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "می‌توانم قسط‌بندی بخواهم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "می‌توانم بگویم که بدون آموزش با ریچ‌تراک کار نمی‌کنم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "می‌توانم بپرسم چقدر از یک مادهٔ اولیه باید داخلش برود.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': "می‌توانم بگویم چه کارهایی انجام داده‌ام.", // nieuw, nalezen
+    'kjn.u.past.2': "می‌توانم تعریف کنم چه اتفاقی افتاده.", // nieuw, nalezen
   },
 };
 

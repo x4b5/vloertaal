@@ -392,4 +392,10 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.kiln", title: "Kiln, glass and ceramics" },
       { id: "l.mixlab", title: "The mixing hall and the lab" },
   ] },
+  { id: "u.past", title: "What happened?", titleNl: "Wat is er gebeurd?", emoji: "⏪", color: "#6b5b95", lessons: [
+      { id: "l.donetoday", title: "Done! What did you do?" },
+      { id: "l.happened", title: "Something has happened" },
+      { id: "l.yesterday", title: "Yesterday" },
+      { id: "l.howwasit", title: "How did it go?" },
+  ] },
 ];

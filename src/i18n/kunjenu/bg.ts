@@ -189,6 +189,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "Мога да поискам разсрочено плащане.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Мога да кажа, че не карам ричтрак без обучение.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Мога да попитам колко от една суровина трябва да се сложи.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': "Мога да кажа какво направих.", // nieuw, nalezen
+    'kjn.u.past.2': "Мога да разкажа какво се е случило.", // nieuw, nalezen
   },
 };
 

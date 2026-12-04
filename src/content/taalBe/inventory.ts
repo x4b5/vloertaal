@@ -321,6 +321,14 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.checklist': L('A', 'A'),
     'l.leavesite': L('A', 'A'),
   } },
+  // Wat is er gebeurd? (4 December 2026): the past tense, the same Dutch in Flanders; the tips name
+  // no place, law or body. Flemish words to check.
+  'u.past': { kind: 'A', lessons: {
+    'l.donetoday': L('A', 'A', 'nakijken: de gang ("de gang"), de wc’s ("de toiletten"); "Heb je de vloer al gedaan?" zegt men ook'),
+    'l.happened': L('A', 'A', 'nakijken: per ongeluk ("per ongeluk" of "zonder het te willen"), gemeld'),
+    'l.yesterday': L('A', 'A', 'nakijken: een mail ("een mail" of "een e-mail")'),
+    'l.howwasit': L('A', 'A', 'nakijken: vanochtend ("vanmorgen" is in Vlaanderen gewoner), de vrachtwagen ("de camion")'),
+  } },
   'u.tech': { kind: 'A', lessons: {
     'l.workshop': L('A', 'A', 'alleen de slotregel'),
     'l.power': L('A', 'A', 'alleen de slotregel'),

@@ -288,6 +288,11 @@ const PENDING_RECORDING = new Set<string>([
   'Met Ali. Wilt u mij zo snel mogelijk terugbellen?',
   'Ik wil graag mijn heftruckcertificaat halen.',
   'Een jaar geleden. Ik wil graag een controle.',
+  // "Wat is er gebeurd?" (u.past, 4 December 2026):
+  'Ja. En ik heb de kantine ook opgeruimd.',
+  'Ik. Ik heb het meteen gemeld.',
+  'Ik was ziek. Ik heb om zeven uur gebeld.',
+  'Goed. We hebben hard gewerkt.',
 ]);
 
 

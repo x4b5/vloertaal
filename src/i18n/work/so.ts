@@ -5164,6 +5164,88 @@ const t: CultureTranslation = {
     'c.dentist.o2': "Wac 112: waa xaalad degdeg ah.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.o3': "Sug ilaa Isniinta, oo qaado kiniino xanuun-baabi'iye oo badan.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "Saacadaha shaqada ka baxsan, dhakhtar ilkaha oo shaqo-wareeg ku jira ayaa caawiya xanuunka degdegga ah. 112 waa oo keliya xaalad degdeg ah, sida khatar nafeed.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'u.past': "Maxaa dhacay?", // nieuw, nalezen
+    'l.donetoday': "Waa dhammaatay! Maxaad samaysay?", // nieuw, nalezen
+    'w.gedaan': "sameeyay (ka yimid doen: samayn)", // nieuw, nalezen
+    'w.opgeruimd': "habeeyay (ka yimid opruimen: nadiifin, alaabta meesheeda dhigid)", // nieuw, nalezen
+    'w.schoongemaakt': "nadiifiyay (ka yimid schoonmaken: nadiifin)", // nieuw, nalezen
+    'w.gecontroleerd': "hubiyay (ka yimid controleren: hubin)", // nieuw, nalezen
+    'w.al': "horay (mar hore)", // nieuw, nalezen
+    'w.afgemaakt': "dhammeeyay (ka yimid afmaken: hawl dhammayn)", // nieuw, nalezen
+    's.donetoday.1': "Marinka waan nadiifiyay.", // nieuw, nalezen
+    's.donetoday.2': "Wax walba waan hubiyay.", // nieuw, nalezen
+    's.donetoday.3': "Musqulaha weli ma samayn.", // nieuw, nalezen
+    'c.donetoday.q': "Dhulka horay ma u dhammaysay?", // nieuw, nalezen
+    'c.donetoday.a': "Haa. Makhaayadda shaqadana waan habeeyay.", // nieuw, nalezen
+    'l.happened': "Wax baa dhacay", // nieuw, nalezen
+    'w.gebeurd': "dhacay (ka yimid gebeuren: dhicid)", // nieuw, nalezen
+    'w.gebroken': "jebiyay, jabay (ka yimid breken: jebin)", // nieuw, nalezen
+    'w.gestopt': "istaagay (ka yimid stoppen: istaagid, joojin)", // nieuw, nalezen
+    'w.gezien': "arkay (ka yimid zien: arkid)", // nieuw, nalezen
+    'w.gemeld': "soo sheegay (ka yimid melden: soo sheegid)", // nieuw, nalezen
+    'w.perongeluk': "si kama' ah (ulakac ma aha)", // nieuw, nalezen
+    's.happened.1': "Maxaa dhacay?", // nieuw, nalezen
+    's.happened.2': "Mashiinku wuu istaagay.", // nieuw, nalezen
+    's.happened.3': "Galaas ayaan si kama' ah u jebiyay.", // nieuw, nalezen
+    'c.happened.q': "Yaa arkay?", // nieuw, nalezen
+    'c.happened.a': "Aniga. Isla markiiba waan soo sheegay.", // nieuw, nalezen
+    'l.yesterday': "Shalay", // nieuw, nalezen
+    'w.gisteren': "shalay", // nieuw, nalezen
+    'w.geleden': "ka hor (“twee dagen geleden” = laba maalmood ka hor)", // nieuw, nalezen
+    'w.was': "ahaa (ka yimid zijn: ahaan)", // nieuw, nalezen
+    'w.geweest': "ahaa, joogay (ka yimid zijn: ahaan)", // nieuw, nalezen
+    'w.gebeld': "wacay (ka yimid bellen: taleefan u wacid)", // nieuw, nalezen
+    'w.gestuurd': "diray (ka yimid sturen: dirid)", // nieuw, nalezen
+    's.yesterday.1': "Shalay waan xanuunsanaa.", // nieuw, nalezen
+    's.yesterday.2': "Dhakhtarka ayaan u tegay.", // nieuw, nalezen
+    's.yesterday.3': "Laba maalmood ka hor iimayl ayaan diray.", // nieuw, nalezen
+    'c.yesterday.q': "Shalay xaggee joogtay?", // nieuw, nalezen
+    'c.yesterday.a': "Waan xanuunsanaa. Saacadda toddobada ayaan wacay.", // nieuw, nalezen
+    'l.howwasit': "Sidee bay ahayd?", // nieuw, nalezen
+    'w.vanochtend': "saaka", // nieuw, nalezen
+    'w.ging': "socotay, tagay (ka yimid gaan: tegid)", // nieuw, nalezen
+    'w.gewerkt': "shaqeeyay (ka yimid werken: shaqayn)", // nieuw, nalezen
+    'w.geholpen': "caawiyay (ka yimid helpen: caawin)", // nieuw, nalezen
+    'w.gewacht': "sugay (ka yimid wachten: sugid)", // nieuw, nalezen
+    'w.elkaar': "is- (midba midka kale)", // nieuw, nalezen
+    's.howwasit.1': "Maanta shaqo badan ayaa jirtay.", // nieuw, nalezen
+    's.howwasit.2': "Waan is caawinnay.", // nieuw, nalezen
+    's.howwasit.3': "Gaariga xamuulka saacad ayaan sugay.", // nieuw, nalezen
+    'c.howwasit.q': "Sidee bay ahayd saaka?", // nieuw, nalezen
+    'c.howwasit.a': "Si fiican. Aad baan u shaqaynay.", // nieuw, nalezen
+    'c.donetoday': "Sheeg waxa la sameeyay, iyo waxa aan weli la samayn", // nieuw, nalezen
+    'c.donetoday.b': "Dhammaadka hawl ama wareegga shaqada, u sheeg madaxaaga ama saaxiibka shaqo ee xiga waxa aad samaysay. Sidoo kale sheeg waxa aadan weli samayn, iyo sababta. “Heb je de vloer al gedaan?” waa su'aal caadi ah: waxay ugu baahan yihiin qorshaynta. Macnaheedu ma aha inaysan kugu kalsoonayn. Si daacad ah u jawaab: “nog niet” ayaa ka wanaagsan “ja” aan run ahayn.", // nieuw, nalezen
+    'c.donetoday.p': "Kan waan sameeyay. Kan weli ma samayn.", // nieuw, nalezen
+    'c.donetoday.s': "Madaxaagu wuxuu ku weydiinayaa: “Heb je de kantine al gedaan?” Weli waqti uma aadan helin. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.donetoday.o1': "Dheh “nog niet”, oo sheeg goorta aad samayn doonto.", // nieuw, nalezen
+    'c.donetoday.o2': "Dheh “ja”, oo hadda si dhakhso ah u samee.", // nieuw, nalezen
+    'c.donetoday.o3': "Waxba ha odhan, oo rajee inay illaawaan.", // nieuw, nalezen
+    'c.donetoday.w': "“nog niet” daacad ah ayaa caawiya qorshaynta. “ja” aan run ahayn wuxuu dhibaato keenaa goor dambe, adiga iyo kooxdaadaba.", // nieuw, nalezen
+    'c.happened': "Sheeg waxa dhacay, ma aha cidda eedda leh", // nieuw, nalezen
+    'c.happened.b': "Shaqada wax ma ku khaldameen? Wax ma jabeen ama ma dhaceen, mise mashiin ayaa istaagay? Isla markiiba u sheeg madaxaaga, xitaa haddii ay ahayd qaladkaaga. Sheeg waxa dhacay, meesha iyo goorta. Xaqiiqada ku eekow: uma baahnid inaad sheegto cidda eedda leh. Shirkado badan waxay leeyihiin foom ama app lagu soo sheego. Qof ma dhaawacmay? Marka hore caawimo raadso. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.happened.p': "Wax baa dhacay. Ma iman kartaa wax yar?", // nieuw, nalezen
+    'c.happened.s': "Sanduuq ayaa si kama' ah gacanta kaaga dhacay. Dhalo ku jirtay ayaa jabtay. Cidna ma aragin. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.happened.o1': "U sheeg madaxaaga waxa dhacay.", // nieuw, nalezen
+    'c.happened.o2': "Nadiifi oo waxba ha odhan.", // nieuw, nalezen
+    'c.happened.o3': "Iska dhaaf: qof kale ayaa heli doona.", // nieuw, nalezen
+    'c.happened.w': "Qof walba mararka qaarkood wuu khaldamaa. Marka aad sheegto, waa la hagaajin karaa, oo waxaad muujinaysaa inaad daacad tahay. Qalad la qariyay wuu sii weynaadaa.", // nieuw, nalezen
+    'c.yesterday': "Maalin maqnaa kadib ku soo noqotay? Weydii waxa kaa dhaafay", // nieuw, nalezen
+    'c.yesterday.b': "Shalay ma xanuunsanayd mise fasax ayaad ahayd? Markaad soo noqoto, salaan, oo weydii waxa kaa dhaafay: “Wat heb ik gemist?” Malaha qorshaynta ayaa isbeddeshay, ama tilmaan cusub ayaa jirta. Sidoo kale akhri fariimaha app-ka kooxda. Hal su'aal oo bilowga maalinta ah waxay ka hortagtaa khaladaad goor dambe.", // nieuw, nalezen
+    'c.yesterday.p': "Maxaa iga dhaafay?", // nieuw, nalezen
+    'c.yesterday.s': "Laba maalmood ayaad maqnayd. Subaxdii, waxyaabaha goobta shaqadu way ka duwan yihiin sidii hore. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.yesterday.o1': "Kooxdaada weydii waxa kaa dhaafay.", // nieuw, nalezen
+    'c.yesterday.o2': "U shaqee sidii aad hore u shaqayn jirtay.", // nieuw, nalezen
+    'c.yesterday.o3': "Sug ilaa qof kuu sheego.", // nieuw, nalezen
+    'c.yesterday.w': "Shaqada waxyaabuhu si dhakhso ah ayay isu beddelaan. Marka aad weydiiso, waxaad garanaysaa habka cusub ka hor intaadan khaldamin.", // nieuw, nalezen
+    'c.howwasit': "Sidee bay ahayd? Sheeg, xitaa haddii ay adkayd", // nieuw, nalezen
+    'c.howwasit.b': "Dhammaadka maalinta ama toddobaadka, madaxaagu wuxuu ku weydiin karaa: “Hoe ging het?” Tani waa su'aal dhab ah. Sheeg waxa si fiican u socday, iyo sidoo kale waxa adkaa: shaqo aad u badan ayaa jirtay, waa inaad sugtay, ama wax ayaa maqnaa. Si deggan u sheeg, adigoo bixinaya hal tusaale. Markaas madaxaagu wuu hagaajin karaa marka xigta.", // nieuw, nalezen
+    'c.howwasit.p': "Si fiican bay u socotay, laakiin muddo dheer ayaan sugnay.", // nieuw, nalezen
+    'c.howwasit.s': "Madaxaagu wuxuu ku weydiinayaa: “Hoe ging het vandaag?” Saacad ayaad sugtay alaab la keenayay, oo ma shaqayn kari waysay. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.howwasit.o1': "Sheeg inay si fiican u socotay, laakiin inaad saacad sugtay.", // nieuw, nalezen
+    'c.howwasit.o2': "Dheh “goed”, oo waxba ha ku darin.", // nieuw, nalezen
+    'c.howwasit.o3': "Toban daqiiqo ka caban alaabta la keenay.", // nieuw, nalezen
+    'c.howwasit.w': "Jawaab gaaban oo daacad ah oo hal tusaale leh waxay madaxaaga ka caawisaa inuu si fiican u qorsheeyo. Taasi cabasho ma aha.", // nieuw, nalezen
   },
 };
 

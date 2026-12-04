@@ -187,6 +187,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "Je peux demander un plan de paiement.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Je peux dire que je ne conduis pas de chariot à mât rétractable sans formation.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Je peux demander quelle quantité d’une matière première il faut mettre.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': "Je peux dire ce que j’ai fait.", // nieuw, nalezen
+    'kjn.u.past.2': "Je peux raconter ce qui s’est passé.", // nieuw, nalezen
   },
 };
 
