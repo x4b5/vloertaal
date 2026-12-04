@@ -2997,3 +2997,12 @@ bij de receptie*, *Wat vervelend* als meeleven, twee nieuwe tiptitels), de uitle
 - **pl:** *s.greetvisitor.3* is onpersoonlijk ('Można o to zapytać…') om Pan/Pani te vermijden.
 - **pt / tr:** *c.complaint.q* staat nu in de verleden tijd; de tegenwoordige tijd kan ook.
 - **tr:** de tweede zin van `pastRule` begint met 'Ben: …'; check of de volgorde goed leest.
+
+## Horeca heet "Restaurant en café" (4 december 2026)
+
+Horeca (`sectorHospitality`) heette in veel hulptalen "hotels en restaurants", naast de nieuwe sector
+"Hotel en recreatie". In de cursus is Horeca de keuken en de bediening, dus nu "restaurant en café".
+
+- **so:** 'Makhaayadaha iyo kafeyaasha': gangbaar voor restaurants en cafés?
+- **ti:** 'ቤት ብልዕን ካፈን': is 'ካፈ' (café) duidelijk?
+- **es:** 'Restaurantes y bares' (bar is in Spanje het gewone woord voor café).
