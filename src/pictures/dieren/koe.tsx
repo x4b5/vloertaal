@@ -4,15 +4,40 @@ import { Ground, PAL, Shade, Shine, limb } from '../kit';
 /*
  * The cow of the sector Dieren (4 December 2026): a black-and-white dairy cow, side view, head to
  * the left, standing on y 104. The same drawing (copied, not imported) is in "melken", "uier",
- * "oormerk" and, smaller and brown-and-white, in "het kalf", so the farm words read as a set.
+ * "oormerk", "voeren", "drinkbak", "melkrobot", "stal" and, smaller and brown-and-white, in "het
+ * kalf", so the farm words read as a set. Change it here first, then in the copies.
  */
 
 /** The white of the cow and its shade side; the black patches and their lighter rim for the dark card. */
 const COW = { white: PAL.paper, shade: PAL.paperShade, far: PAL.mist, patch: PAL.ink, rim: PAL.steelDark, pink: PAL.redLight, pinkShade: '#d99a90' };
 
+const HEAD = 'M28 25Q35.4 25 36.4 32.4L35.4 42Q33.4 50 26.4 56L21.4 61Q16.4 64.4 12 61.4Q8.6 58.6 10.2 53.4L15.8 40Q20.6 27.6 28 25Z';
+
+/** The cow's head (in the cow's own units: the poll at (28, 25), the muzzle at (12, 58)), its ear and eye. */
+function CowHead({ patch = COW.patch, rim = COW.rim, eye = 2.5 }: { patch?: string; rim?: string; eye?: number }) {
+  return (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      {/* The head, its cheek and jaw in shade */}
+      <Shade color={PAL.steel} opacity={0.3} at={[40, 56, 13, 13]}>
+        <path d={HEAD} fill={COW.white} />
+      </Shade>
+      {/* The muzzle, nostril and mouth */}
+      <path d="M11.6 49Q17.6 47 22.6 52.6Q24 58.6 21.4 61Q16.4 64.4 12 61.4Q8.6 58.6 10.2 53.4Z" fill={COW.pink} />
+      <path d="M12.6 53Q14.6 51.6 16.2 53.6" fill="none" stroke={COW.pinkShade} strokeWidth="1.8" />
+      <path d="M13.4 59.6Q16.6 60.8 19.8 58.8" fill="none" stroke={COW.pinkShade} strokeWidth="1.4" />
+      {/* The ear sticks out sideways behind the eye */}
+      <path d="M33 31Q41 24.4 50 27Q46.6 35 36 36.4Z" fill={patch} stroke={rim} strokeWidth="2.6" paintOrder="stroke" />
+      <path d="M37 32.4Q42 29 46.6 29.4" fill="none" stroke={rim} strokeWidth="1.4" />
+      {/* A big, friendly eye with a glint, and a lid line */}
+      <circle cx="27" cy="36.6" r={eye} fill={PAL.ink} />
+      <circle cx={27 - eye * 0.34} cy={36.6 - eye * 0.34} r={eye * 0.36} fill={PAL.white} />
+      <path d={`M${27 - eye - 0.8} ${36.6 - eye * 0.6}Q27 ${36.6 - eye - 2.2} ${27 + eye + 0.6} ${36.6 - eye * 0.8}`} fill="none" stroke={COW.shade} strokeWidth="1.3" />
+    </g>
+  );
+}
+
 const BODY = 'M40 44Q42 37 50 37H86Q90 34 96 35.4Q103 37.6 103 46V62Q103 72 96 75Q86 80 70 80H52Q41 80 38 72Q36 66 36 56Z';
 const NECK = 'M50 38L30 27L22 50L42 74Z';
-const HEAD = 'M28 25Q35.4 25 36.4 32.4L35.4 42Q33.4 50 26.4 56L21.4 61Q16.4 64.4 12 61.4Q8.6 58.6 10.2 53.4L15.8 40Q20.6 27.6 28 25Z';
 /** The black patches: a saddle over the back, the hip, the shoulder. */
 const PATCHES =
   'M54 32Q60 44 56 54Q60 66 71 63Q79 59 77 47Q81 40 79 32Z' +
@@ -66,21 +91,7 @@ function Cow({ patch = COW.patch, rim = COW.rim, eye = 2.5, head = 1, lift = 0, 
           </>
         )}
         <g transform={`translate(40 34) scale(${head}) translate(-40 -34)`}>
-          {/* The head, its cheek and jaw in shade */}
-          <Shade color={PAL.steel} opacity={0.3} at={[40, 56, 13, 13]}>
-            <path d={HEAD} fill={COW.white} />
-          </Shade>
-          {/* The muzzle, nostril and mouth */}
-          <path d="M11.6 49Q17.6 47 22.6 52.6Q24 58.6 21.4 61Q16.4 64.4 12 61.4Q8.6 58.6 10.2 53.4Z" fill={COW.pink} />
-          <path d="M12.6 53Q14.6 51.6 16.2 53.6" fill="none" stroke={COW.pinkShade} strokeWidth="1.8" />
-          <path d="M13.4 59.6Q16.6 60.8 19.8 58.8" fill="none" stroke={COW.pinkShade} strokeWidth="1.4" />
-          {/* The ear sticks out sideways behind the eye */}
-          <path d="M33 31Q41 24.4 50 27Q46.6 35 36 36.4Z" fill={patch} stroke={rim} strokeWidth="2.6" paintOrder="stroke" />
-          <path d="M37 32.4Q42 29 46.6 29.4" fill="none" stroke={rim} strokeWidth="1.4" />
-          {/* A big, friendly eye with a glint, and a lid line */}
-          <circle cx="27" cy="36.6" r={eye} fill={PAL.ink} />
-          <circle cx={27 - eye * 0.34} cy={36.6 - eye * 0.34} r={eye * 0.36} fill={PAL.white} />
-          <path d={`M${27 - eye - 0.8} ${36.6 - eye * 0.6}Q27 ${36.6 - eye - 2.2} ${27 + eye + 0.6} ${36.6 - eye * 0.8}`} fill="none" stroke={COW.shade} strokeWidth="1.3" />
+          <CowHead patch={patch} rim={rim} eye={eye} />
         </g>
         <Shine d="M84 41Q88 39.4 92 39.8" width={2.4} opacity={0.8} />
       </g>
