@@ -398,4 +398,10 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.yesterday", title: "Yesterday" },
       { id: "l.howwasit", title: "How did it go?" },
   ] },
+  { id: "u.reason", title: "Why? Giving a reason", titleNl: "Waarom? Een reden geven", emoji: "💡", color: "#3d7a6e", lessons: [
+      { id: "l.because", title: "Late? Say why" },
+      { id: "l.safereason", title: "A rule has a reason" },
+      { id: "l.thatswhy", title: "That is why" },
+      { id: "l.askwhy", title: "May I ask why?" },
+  ] },
 ];

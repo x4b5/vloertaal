@@ -45,6 +45,8 @@ export const COMMUNICATION: readonly CommunicationTopic[] = [
     ],
   },
   { unit: 'u.finish', titleNl: 'Je werk afronden', lessons: [['l.handover', 'Klaar, of nog niet?']] },
+  // 4 December 2026: giving a reason, and asking why.
+  { unit: 'u.reason', titleNl: 'Waarom? Een reden geven', lessons: [['l.because', 'Te laat? Zeg waarom'], ['l.askwhy', 'Mag ik vragen waarom?']] },
   // 4 December 2026: telling what happened and how it went.
   { unit: 'u.past', titleNl: 'Wat is er gebeurd?', lessons: [['l.happened', 'Er is iets gebeurd'], ['l.howwasit', 'Hoe ging het?']] },
   { unit: 'u.stage', titleNl: 'Stage lopen', lessons: [['l.review', 'Feedback op je stage']] },

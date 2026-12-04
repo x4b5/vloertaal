@@ -5613,6 +5613,91 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
   ),
 ]);
 
+// "Waarom? Een reden geven" (u.reason, 4 December 2026): the course asks "waarom?" 36 times, but
+// until now no line had "want", "omdat" or "daarom", so a learner could not give a reason. Four
+// lessons, from easy to harder word order: "want" keeps the order of a normal sentence; "omdat" and
+// "zodat" send the verb to the end (the same "klem" as "Zeg dat het klaar is", docs/verleden-tijd.md);
+// "daarom" pulls the verb right after it (as "Zet het vooraan"). And asking why yourself. Already words
+// of other lessons, used here in a sentence or the chat only: "de file" (l.delay), "scherp"
+// (l.wastesafety), "het mes" (l.food), "zwaar" (l.road), "de pion" (l.roadside), "lekken"
+// (l.hazardous), "de olie" (l.garage), "moe" (l.healthy), "de pauze" (l.shift), "het hesje"
+// (l.gear), "de chauffeur" (l.loading), "het glas" (l.dishes). A basis unit in the theme "Samenwerken",
+// after "Goed communiceren" (src/content/themes.ts). Drawings: src/pictures/groupReason.tsx.
+const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden geven', '💡', '#3d7a6e', [
+  lesson(
+    'because',
+    'Late? Say why',
+    [
+      ['want', 'want', 'because, for', '➡️', false],
+      ['waarom', 'waarom', 'why', '❓', false],
+      ['staking', 'de staking', 'the strike (workers stop working, for example on the buses)', '🪧'],
+      ['lekkeband', 'de lekke band', 'the flat tyre', '🛞'],
+      ['verslapen', 'zich verslapen', 'to oversleep', '😴'],
+      ['wekker', 'de wekker', 'the alarm clock', '⏰'],
+    ],
+    [
+      ['Ik ben te laat, want ik heb een lekke band.', 'I am late, because I have a flat tyre.'],
+      ['Ik heb me verslapen, want mijn wekker ging niet af.', 'I overslept, because my alarm clock did not go off.'],
+      ['De bus rijdt niet, want er is een staking.', 'The bus is not running, because there is a strike.'],
+    ],
+    [['Waarom bel je?', 'Why are you calling?'], ['Ik ben iets later, want er staat een file.', 'I will be a bit later, because there is a traffic jam.']],
+  ),
+  lesson(
+    'safereason',
+    'A rule has a reason',
+    [
+      ['omdat', 'omdat', 'because (the verb goes to the end)', '🔚', false],
+      ['beschermen', 'beschermen', 'to protect', '🛡️', false],
+      ['voorkomen', 'voorkomen', 'to prevent (make sure it does not happen)', '🚫', false],
+      ['uitglijden', 'uitglijden', 'to slip', '🫨'],
+      ['veiligheid', 'de veiligheid', 'safety', '🦺', false],
+      ['nat', 'nat', 'wet', '💧'],
+    ],
+    [
+      ['Ik draag handschoenen, omdat het mes scherp is.', 'I wear gloves, because the knife is sharp.'],
+      ['Ik loop langzaam, omdat de vloer nat is.', 'I walk slowly, because the floor is wet.'],
+      ['We tillen de doos samen, omdat hij zwaar is.', 'We lift the box together, because it is heavy.'],
+    ],
+    [['Waarom zet je die pion neer?', 'Why are you putting that cone down?'], ['Omdat de vloer nat is. Zo glijdt niemand uit.', 'Because the floor is wet. That way nobody slips.']],
+  ),
+  lesson(
+    'thatswhy',
+    'That is why',
+    [
+      ['daarom', 'daarom', 'that is why, so', '⤵️', false],
+      ['afzetten', 'afzetten', 'to close off (put tape or a fence around a place)', '🚧'],
+      ['opvegen', 'opvegen', 'to sweep up', '🧹'],
+      ['omlopen', 'omlopen', 'to walk around (take another way)', '↪️'],
+      ['voorlopig', 'voorlopig', 'for now (until it changes)', '⏳', false],
+      ['gevolg', 'het gevolg', 'the result, the consequence', '🔗', false],
+    ],
+    [
+      ['Er ligt glas op de vloer. Daarom veeg ik het meteen op.', 'There is glass on the floor. That is why I sweep it up straight away.'],
+      ['De machine lekt olie. Daarom zet ik hem uit.', 'The machine is leaking oil. That is why I switch it off.'],
+      ['Ik ben erg moe. Daarom neem ik even pauze.', 'I am very tired. That is why I take a short break.'],
+    ],
+    [['Waarom is de gang afgezet?', 'Why is the corridor closed off?'], ['Er ligt olie op de vloer. Daarom moet je even omlopen.', 'There is oil on the floor. So you have to walk around.']],
+  ),
+  lesson(
+    'askwhy',
+    'May I ask why?',
+    [
+      ['zodat', 'zodat', 'so that', '🎯', false],
+      ['bedoeling', 'de bedoeling', 'the idea, the purpose (what someone wants to happen)', '🧭', false],
+      ['snappen', 'snappen', 'to get it, to understand', '💡'],
+      ['logisch', 'logisch', 'logical, it makes sense', '🧩', false],
+      ['nut', 'het nut', 'the use, the point (what something is good for)', '🔧', false],
+      ['voorstel', 'het voorstel', 'the suggestion (an idea you give)', '🗣️', false],
+    ],
+    [
+      ['Mag ik vragen waarom?', 'May I ask why?'],
+      ['Wat is de bedoeling hiervan?', 'What is the idea of this?'],
+      ['Nu snap ik het. Dat is logisch.', 'Now I get it. That makes sense.'],
+    ],
+    [['Waarom dragen we hier een hesje?', 'Why do we wear a vest here?'], ['Zodat de chauffeur ons goed ziet.', 'So that the driver can see us well.']],
+  ),
+]);
+
 // ---- Course order of everything in this file ----
 
 const byId = (id: string) => coreUnits.find((u) => u.id === id)!;
@@ -5697,6 +5782,8 @@ export const workUnits: Unit[] = [
   processUnit,
   // "Wat is er gebeurd?" (4 December 2026), a basis unit at the very end (see "What happened?" above).
   pastUnit,
+  // "Waarom? Een reden geven" (4 December 2026), a basis unit at the very end (see "Why? Giving a reason" above).
+  reasonUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

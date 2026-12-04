@@ -69,7 +69,7 @@ export const THEME_UNITS: Record<ThemeId, Record<Track, string[]>> = {
   },
   'theme.together': {
     // "Goed communiceren" and "Feedback en overleg" (5 November 2026) right after Samenwerken.
-    taal: ['u.teamwork', 'u.communicate', 'u.feedback', 'u.social', 'u.sayings'],
+    taal: ['u.teamwork', 'u.communicate', 'u.reason', 'u.feedback', 'u.social', 'u.sayings'],
     regels: ['r.samen'],
   },
   'theme.rights': {

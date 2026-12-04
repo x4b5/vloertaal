@@ -115,6 +115,14 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.talkintime': L('A', 'A', 'de tip zegt "your benefit" en "a notice period" zonder wet of land (in België: de werkloosheidsuitkering bij vrijwillig ontslag, RVA; de opzegtermijn), en eindigt op de slotregel die de Belgische cursus zelf wisselt; de vertrouwenspersoon bestaat in België ook (naast de preventieadviseur psychosociale aspecten)'),
     'l.reachable': L('A', 'A', 'de tip zegt "the agency" (geen uitzendbureau of interimkantoor); "appen" en "het beltegoed" zeg je in Vlaanderen ook, al hoor je ook "sms’en" en "belkrediet" (nakijken door een Vlaamse NT2-docent)'),
   } },
+  // Waarom? Een reden geven (4 December 2026): want, omdat and daarom are the same in Flanders; the
+  // tips say "here", no country, law or body. Flemish words to check.
+  'u.reason': { kind: 'A', lessons: {
+    'l.because': L('A', 'A', 'nakijken: de lekke band ("de platte band" is in Vlaanderen gewoner), zich verslapen ("zich overslapen"), de file'),
+    'l.safereason': L('A', 'A', 'nakijken: de pion ("de kegel" of "de pylon"), uitglijden ("uitschuiven")'),
+    'l.thatswhy': L('A', 'A', 'nakijken: afzetten ("afsluiten"), omlopen ("omlopen" of "een omweg maken"), opvegen ("opkeren")'),
+    'l.askwhy': L('A', 'A', 'nakijken: snappen ("snappen" of "verstaan"), het hesje ("het fluohesje"), de chauffeur'),
+  } },
   // "Feedback en overleg" (5 November 2026): no tip names a country ("at work here"), no rule.
   'u.feedback': { kind: 'A', lessons: {
     'l.getfeedback': L('A', 'A', 'de tip zegt "At work here": feedback is goed bedoeld, ook in Vlaanderen, al klinkt die daar vaak voorzichtiger (zie Werkregels r.be.l.samen.1; nakijken door een Vlaamse NT2-docent)'),

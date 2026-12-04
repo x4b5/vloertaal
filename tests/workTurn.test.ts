@@ -98,7 +98,9 @@ describe('the sentence of "Probeer het vandaag" said at the end of its lesson', 
     // uitzendwerk; none recorded yet) about 48%: 0.45 until their recordings are in.
     // With the twenty-six lessons of the basis units at four lessons (the same day, none recorded yet)
     // about 43%: 0.4 until their recordings are in.
-    expect(got.length / lines.length).toBeGreaterThan(0.4);
+    // 4 December 2026: "Wat is er gebeurd?" and "Waarom? Een reden geven" (eight lessons, none recorded
+    // yet): about 39.5%, so 0.35 until their recordings are in.
+    expect(got.length / lines.length).toBeGreaterThan(0.35);
   });
 
   it('gets a spoken-sentence card, so it is said again in "Herhaal vandaag"', () => {

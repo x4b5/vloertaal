@@ -293,6 +293,11 @@ const PENDING_RECORDING = new Set<string>([
   'Ik. Ik heb het meteen gemeld.',
   'Ik was ziek. Ik heb om zeven uur gebeld.',
   'Goed. We hebben hard gewerkt.',
+  // "Waarom? Een reden geven" (u.reason, 4 December 2026):
+  'Ik ben iets later, want er staat een file.',
+  'Omdat de vloer nat is. Zo glijdt niemand uit.',
+  'Er ligt olie op de vloer. Daarom moet je even omlopen.',
+  'Zodat de chauffeur ons goed ziet.',
 ]);
 
 

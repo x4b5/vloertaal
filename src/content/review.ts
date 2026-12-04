@@ -60,6 +60,8 @@ export const relatedUnits: Record<string, [string, string]> = {
   'u.finish': ['u.teamwork', 'u.clean'],
   // Wat is er gebeurd? (4 December 2026): finishing your work, and calling in sick.
   'u.past': ['u.finish', 'u.sick'],
+  // Waarom? Een reden geven (4 December 2026): talking at work, and safety.
+  'u.reason': ['u.communicate', 'u.safety'],
   'u.tech': ['u.safety', 'u.build'],
   'u.garage': ['u.safety', 'u.tech'],
   'u.stage': ['u.apply', 'u.grow'],
@@ -182,6 +184,8 @@ const relatedWords: Record<string, string[]> = {
   'u.process': ['w.storing', 'w.ploegleider'],
   // Wat is er gebeurd?: not yet and the doctor (in its sentences and chat).
   'u.past': ['w.nogniet', 'w.dokter'],
+  // Waarom? Een reden geven: the reason and slippery (in its tip and sentences).
+  'u.reason': ['w.reden', 'w.glad'],
   // Goed communiceren: angry (l.speakup) and slowly (l.understand), what the lessons are about.
   'u.communicate': ['w.boos', 'w.langzaam'],
   // Feedback en overleg: "praten" (Samenwerken) and the word "de feedback" itself (l.mistakes).

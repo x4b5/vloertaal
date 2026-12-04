@@ -209,5 +209,5 @@ Xavier: "Doe wat je denkt dat het beste is." Dus:
 - Een NT2-docent laten kijken naar de zinnen, de regel en de vier lessen.
 - De Vlaamse woorden nakijken (`src/content/taalBe/inventory.ts`, *u.past*).
 
-Daarna volgt *omdat* en *daarom* (een reden geven). Die woorden komen nog nergens voor. Dat kan
-later op dezelfde manier: een oefening met zinnen die de leerling al kent.
+Daarna volgde *omdat* en *daarom* (een reden geven): gebouwd als het onderwerp "Waarom? Een reden
+geven", zie [`reden-geven.md`](reden-geven.md).
