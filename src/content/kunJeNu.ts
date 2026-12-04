@@ -613,7 +613,7 @@ export const KUN_REGELS: KunOnderwerp[] = [
   // Werken in hotel en recreatie (4 december 2026, de sector Hotel en recreatie).
   onderwerp('r.recreatie', 'Werken in hotel en recreatie', [
     ['Ik kan zeggen dat ik nog geen instructie heb gehad.', '1F', 'gesprekken'],
-    ['Ik kan zeggen waar ik iets gevonden heb.', '1F', 'spreken'],
+    ['Ik kan een gevonden ring afgeven bij de receptie.', '1F', 'spreken'],
   ]),
 ];
 

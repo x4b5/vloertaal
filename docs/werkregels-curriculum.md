@@ -5012,3 +5012,109 @@ Roemeens en Bulgaars (`src/i18n/regelHulp`, `// nieuw, nalezen`).
 **Onthoud:** Een ziek of gewond dier? Meld het meteen. Geef nooit zelf medicijnen.
 
 **Wie kan je helpen:** je leidinggevende · de huisarts (bij een beet die ontsteekt).
+
+## 11. Hotel en recreatie (4 december 2026)
+
+*Twee korte lessen voor de sector Hotel en recreatie (hotels, campings, vakantieparken, pretparken
+en evenementen), die op 4 december 2026 in "Waar werk je?" kwam, in de groep "Winkel, horeca en
+recreatie" (`src/content/sectors.ts`). Zelfde vorm en taalniveau als deel 9 en 10. De Nederlandse
+unit staat in `src/content/regels/units/sector3.ts` (`recreatieUnit`), de Belgische in
+`src/content/regels/be/units/sector-recreatie.ts`. Elk feit uit wet of besluit heeft in de code een
+`// ⚖️ check:` met de bron; de nakijklijst staat in [`werkregels-bronnen.md`](werkregels-bronnen.md),
+§9. Opgeschreven uit kennis van de regels; overheidssites zijn niet geopend. Een deskundige moet ze
+nakijken.*
+
+| Sector | Unit | Lessen | Taal-tweeling |
+|---|---|---|---|
+| Hotel en recreatie | `r.recreatie` Werken in hotel en recreatie | RC.1 Attracties en het zwembad · RC.2 Gevonden spullen en lastige gasten | `u.hotel`, `u.recreation` |
+
+**Telling.** "Wat is het beste?": A 2, B 1, C 1. "Waar of niet waar?": 2 keer niet waar. "Wie vraag
+je het?": 2. Beide regelkaarten zijn `geschreven`, met de adviesregel.
+
+**Keuzes.**
+
+- *Geen dubbel werk.* Oproepwerk (een hotel is het voorbeeld) staat al in `r.contract`, fooi in
+  `r.horeca` (H.2), ongewenst gedrag door collega's en de vertrouwenspersoon in `r.rechten`. Deze
+  unit kiest wat alleen in hotel en recreatie speelt: een attractie bedienen, het zwembad, gevonden
+  spullen van gasten, en gasten die je lastigvallen.
+- *Een attractie:* alleen na instructie; zelf elke beugel nakijken; bij iets vreemds de noodstop.
+  De scène is een collega die even weg moet ("doe jij de knoppen even?"): de echte druk op de vloer.
+- *Het zwembad:* geen badmeester, een kind in nood. Hulp roepen en iets gooien dat drijft; alleen
+  zelf het water in als je goed kunt zwemmen. Dat is een veilige werkwijze, geen wet.
+- *Gevonden spullen:* altijd afgeven, zeggen waar en wanneer. Houden is strafbaar. Wat het hotel
+  later doet (na een tijd weggeven of aan de vinder geven) is een huisregel; de les zegt: vraag het.
+- *Lastige gasten:* de werkgever moet je ook tegen gasten beschermen. Zeg het, schrijf op wat er
+  gebeurde, ga niet alleen naar die kamer. Doet je leidinggevende niets: de vertrouwenspersoon.
+- *Overlap met de tips* (`src/content/workTips.ts`, `recreationTips`): bewust, zoals in deel 9.
+
+**België.** Dezelfde lessen en vragen. Anders: het KB over de uitbating van attractietoestellen; de
+wet op de gevonden voorwerpen van 1975 en het Strafwetboek; de Wet welzijn en de Codex over
+psychosociale risico's (ook de preventieadviseur psychosociale aspecten); "toilet", "redder",
+"poetskar", "job", "aanvaarden". In "Wie vraag je het?" Toezicht op de Sociale Wetten en het
+ziekenfonds als foute antwoorden.
+
+**Inbouw.** Zoals deel 10: `sectorRulesUnits` (na Dieren), `rules.units` van de sector,
+`trackTwins.ts`, het thema "Je sector", `unitIcons.ts` (de attractie), de regelkaarten tekenen met
+de tip-tekeningen (🎢 attractie, 💍 sieraad), `zegHetData.ts`, `disclaimer.ts`, `kunJeNu.ts`, en de
+"Onthoud"-zinnen in het Pools, Roemeens en Bulgaars (`src/i18n/regelHulp`, `// nieuw, nalezen`).
+
+
+## Sector recreatie · Werken in hotel en recreatie
+
+*`r.recreatie` in `src/content/regels/units/sector3.ts`; België: `src/content/regels/be/units/sector-recreatie.ts`. In de sectorkeuze: Winkel, horeca en recreatie › Hotel en recreatie. Taal: `u.hotel`, `u.recreation`.*
+
+### Les RC.1 · Attracties en het zwembad
+
+**Leerdoel:** je bedient een attractie alleen na instructie. Bij gevaar in het water roep je meteen hulp.
+
+**Scène** · *Beeld: Omar bij de ingang van een attractie in een pretpark. Zijn collega wijst naar het bedieningspaneel en loopt weg.*
+
+> Omar werkt in een pretpark. Hij helpt bij de wachtrij van een attractie. Zijn collega moet even naar de wc. Ze zegt: "Doe jij de knoppen even? Het is niet moeilijk."
+
+**Regelkaart** · 🎢 *Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.* (geschreven)
+
+- Elke attractie moet gekeurd zijn.
+- Je bedient een attractie alleen als je instructie hebt gehad.
+- Kijk voor elke rit of alle beugels dicht zijn.
+- Zie of hoor je iets vreemds? Druk op de noodstop, en meld het.
+
+**Vraag 1 · Wat is het beste?** Omar heeft nog nooit instructie gehad. **Goed antwoord: B** (nee zeggen, de wachtrij even laten wachten).
+
+**Vraag 2 · Waar of niet waar?** "Een gast zegt dat zijn beugel dicht is. Dan hoef je niet meer te kijken." **Niet waar.**
+
+**Vraag 3 · Wat is het beste?** Een kind spartelt in het zwembad, er is geen badmeester. **Goed antwoord: A** (hard om hulp roepen, iets gooien dat drijft).
+
+**Vraag 4 · Wie vraag je het?** Je moet morgen een nieuwe attractie bedienen zonder instructie. *Een collega · De Arbeidsinspectie · **Je leidinggevende**.*
+
+**Zo zeg je het:** "Dat kan ik niet. Ik heb nog geen instructie voor deze attractie."
+
+**Onthoud:** Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.
+
+### Les RC.2 · Gevonden spullen en lastige gasten
+
+**Leerdoel:** je geeft gevonden spullen altijd af. Valt een gast je lastig, dan zeg je het.
+
+**Scène** · *Beeld: Lina in een hotelkamer, bij het bed. Ze houdt een gouden ring omhoog. Haar collega staat in de deur met de schoonmaakkar.*
+
+> Lina werkt in de schoonmaak van een hotel. In een kamer vindt ze een gouden ring. De gast is al weg. Haar collega zegt: "Neem hem mee. Die gast komt toch niet terug."
+
+**Regelkaart** · 💍 *Gevonden spullen geef je altijd af. Valt een gast je lastig? Zeg het.* (geschreven)
+
+- Vind je iets van een gast? Geef het af bij de receptie of je leidinggevende.
+- Zeg waar en wanneer je het vond.
+- Iets houden dat je vindt, is strafbaar.
+- Valt een gast je lastig? Je werkgever moet je beschermen, ook tegen gasten.
+
+**Vraag 1 · Wat is het beste?** De ring. **Goed antwoord: A** (afgeven bij de receptie, zeggen welke kamer).
+
+**Vraag 2 · Waar of niet waar?** "Een gevonden telefoon mag je houden als niemand hem na een maand ophaalt." **Niet waar.**
+
+**Vraag 3 · Wat is het beste?** Een gast zegt steeds dingen over Lina's lichaam en wacht haar op. **Goed antwoord: C** (het meteen tegen haar leidinggevende zeggen).
+
+**Vraag 4 · Wie vraag je het?** De leidinggevende doet niks. *Een collega · **De vertrouwenspersoon** · Het UWV.*
+
+**Zo zeg je het:** "Ik heb deze ring gevonden in een kamer. Hij lag naast het bed."
+
+**Onthoud:** Gevonden spullen geef je altijd af. Valt een gast je lastig? Zeg het.
+
+**Wie kan je helpen:** je leidinggevende · de vertrouwenspersoon · de vakbond.

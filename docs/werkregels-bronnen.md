@@ -415,3 +415,40 @@ overheidssites zijn **niet geopend**. Alles hieronder is dus nog "niet geverifie
    een mestkelder? En is "nooit" juist, of mag het met meting, vergunning en een wacht?
 2. D.2 (België): geldt het Vlaams Dierenwelzijnswetboek al op 4 december 2026, en met welke artikelen?
 3. D.2: moet de les toxoplasmose en Q-koorts bij naam noemen? Nu staat er "sommige ziektes van dieren".
+
+## 9. Hotel en recreatie (4 december 2026)
+
+*Bij [`werkregels-curriculum.md`](werkregels-curriculum.md), deel 11: `r.recreatie`
+(`src/content/regels/units/sector3.ts`) en de Belgische versie
+(`src/content/regels/be/units/sector-recreatie.ts`). Opgeschreven uit kennis van de regels; de
+overheidssites zijn **niet geopend**. Alles hieronder is dus nog "niet geverifieerd".*
+
+### Nederland
+
+| Les | Bewering (⚖️) | Bron om te checken |
+|---|---|---|
+| RC.1 | Elke attractie moet gekeurd zijn. | Warenwetbesluit attractie- en speeltoestellen — **artikel nakijken** |
+| RC.1 | Je bedient een attractie alleen na instructie. | Warenwetbesluit attractie- en speeltoestellen (gebruiksvoorschriften); Arbowet art. 8 |
+| RC.1 | Verdrinken: eerst alarm (112), iets dat drijft, alleen zelf erin als het veilig is. | Geen wet: Reddingsbrigade Nederland |
+| RC.1 | Voorlichting in een taal die je begrijpt. | Arbowet art. 8 |
+| RC.2 | Wie iets vindt, geeft het af of meldt het. | BW art. 5:5 |
+| RC.2 | Iets houden dat je vindt, is strafbaar. | Sr art. 321 (verduistering) — **nakijken: of "verduistering van gevonden goed" een eigen artikel heeft** |
+| RC.2 | De werkgever beschermt je tegen ongewenst gedrag, ook van gasten. | Arbowet art. 3 lid 2; Arbobesluit art. 2.15 |
+
+### België
+
+| Les | Bewering (⚖️) | Bron om te checken |
+|---|---|---|
+| RC.1 | Een attractietoestel moet veilig zijn en nagekeken; personeel opgeleid. | KB 18 juni 2001 uitbating attractietoestellen — **twijfel: of het KB sindsdien vervangen is** |
+| RC.1 | Informatie en opleiding over de gevaren. | Wet welzijn 4 augustus 1996 art. 5; Codex boek I titel 2 |
+| RC.1 | Verdrinken: eerst alarm (112). | Geen wet: Rode Kruis Vlaanderen |
+| RC.2 | Gevonden spullen afgeven. | Wet 30 december 1975 gevonden goederen — **twijfel: of die ook in een hotel geldt** |
+| RC.2 | Iets houden dat je vindt, is strafbaar. | Strafwetboek art. 508 — **nakijken: het nieuwe Strafwetboek (2024) en wanneer het geldt** |
+| RC.2 | Bescherming tegen geweld en ongewenst seksueel gedrag, ook van gasten. | Wet welzijn hoofdstuk Vbis; Codex boek I titel 3 |
+
+### Vragen aan de deskundige
+
+1. RC.1: welk artikel van het Warenwetbesluit attractie- en speeltoestellen zegt dat het personeel
+   instructie moet hebben? En in België: geldt het KB van 2001 nog?
+2. RC.2: is "iets houden dat je vindt, is strafbaar" juist zo, ook voor iets kleins? Welk artikel?
+3. RC.2 (België): geldt de wet van 1975 in een hotel (privé-terrein), of alleen de huisregel?

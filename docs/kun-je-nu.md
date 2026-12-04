@@ -288,4 +288,4 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 | Werken met dieren | Ik kan nee zeggen als iemand de mestkelder in wil. | 1F · gesprekken |
 |  | Ik kan melden dat een dier ziek is. | 1F · spreken |
 | Werken in hotel en recreatie | Ik kan zeggen dat ik nog geen instructie heb gehad. | 1F · gesprekken |
-|  | Ik kan zeggen waar ik iets gevonden heb. | 1F · spreken |
+|  | Ik kan een gevonden ring afgeven bij de receptie. | 1F · spreken |
