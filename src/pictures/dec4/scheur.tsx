@@ -12,12 +12,11 @@ export default {
   'w.scheur': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The tiles: a depth edge, then the four tiles with the grout between them */}
-      <rect x="12" y="14" width="96" height="92" rx="1.6" fill={PAL.steel} transform="translate(0 3.5)" />
+      <rect x="12" y="14" width="96" height="92" rx="1.6" fill={PAL.steelDark} transform="translate(0 3.5)" />
       <rect x="12" y="14" width="96" height="92" rx="1.6" fill={PAL.steel} />
       {[[13.4, 15.4], [61, 15.4], [13.4, 61], [61, 61]].map(([x, y]) => (
         <rect key={`${x}-${y}`} x={x} y={y} width="45.6" height="43.6" rx="1.2" fill={PAL.mist} />
       ))}
-      <path d="M86 15.4H106.6V104.6H86Z" fill={PAL.paperShade} opacity=".0" />
       <Shine d="M18 24V48" width={2.4} opacity={0.7} />
       <Shine d="M66 24V48" width={2.4} opacity={0.7} />
       {/* The crack, its light lower edge, the branch and a chip */}
