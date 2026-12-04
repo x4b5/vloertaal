@@ -16,13 +16,13 @@ export default {
       <rect x="6" y="69" width="40" height="2.4" fill={PAL.woodShade} />
       {/* The U-turn: away from the counter, round, and back to it */}
       <g transform="translate(0 3)">
-        <path d="M24 18H88Q106 18 106 33Q106 48 88 48H42" fill="none" stroke={PAL.skyShade} strokeWidth="8" />
-        <path d="M24 48L42 37V59Z" fill={PAL.skyShade} stroke={PAL.skyShade} strokeWidth="4" />
+        <path d="M28 12H86Q104 12 104 24Q104 36 86 36H44" fill="none" stroke={PAL.skyShade} strokeWidth="8" />
+        <path d="M26 36L44 25V47Z" fill={PAL.skyShade} stroke={PAL.skyShade} strokeWidth="4" />
       </g>
-      <path d="M24 18H88Q106 18 106 33Q106 48 88 48H42" fill="none" stroke={PAL.sky} strokeWidth="8" />
-      <path d="M24 48L42 37V59Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="4" />
+      <path d="M28 12H86Q104 12 104 24Q104 36 86 36H44" fill="none" stroke={PAL.sky} strokeWidth="8" />
+      <path d="M26 36L44 25V47Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="4" />
       {/* Jada on her way back */}
-      <Figure who="jada" x={80} y={104} s={0.5} step={0.8} left expr="pleased" />
+      <Figure who="jada" x={80} y={104} s={0.6} step={0.8} left expr="pleased" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade } from '../kit';
 
 export default {
   // "de reparatie": a repair — a dripping kitchen tap on the edge of a sink; an open-end spanner
@@ -32,7 +32,6 @@ export default {
         <path d="M44 70A11 11 0 1 1 65.4 74H58V66H65.4A11 11 0 0 0 44 70Z" fill={PAL.steel} />
       </g>
       <path d="M41.6 66.4L48 62.6L54.4 66.4V73.6L48 77.4L41.6 73.6Z" fill={PAL.steelDark} />
-      <Shine d="M14 58L34 47.4" width={2.4} opacity={0.6} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

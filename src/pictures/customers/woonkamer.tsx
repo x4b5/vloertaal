@@ -33,6 +33,7 @@ export default {
       <path d="M82 56.6L84 56.8Q87 57 86.8 60L86 74H81Z" fill={PAL.orangeShade} />
       <Shine d="M38 52H60" color={PAL.blueLight} width={2.6} opacity={0.8} />
       {/* The plant in its pot */}
+      <g transform="translate(-3 0)">
       <path d="M104 72Q94 58 98 46M104 72Q106 54 112 44M104 72Q100 60 92 56M104 72Q110 62 114 60" fill="none" stroke={PAL.leafShade} strokeWidth="2.2" />
       <ellipse cx="97" cy="45" rx="3.6" ry="7" fill={PAL.leaf} transform="rotate(-10 97 45)" />
       <ellipse cx="111" cy="44" rx="3.4" ry="7" fill={PAL.leaf} transform="rotate(24 111 44)" />
@@ -41,6 +42,7 @@ export default {
       <path d="M96 74H112L110 99H98Z" fill={PAL.clay} />
       <path d="M106 74H112L110 99H105Z" fill={PAL.clayShade} />
       <rect x="95" y="71" width="18" height="5" rx="1" fill={PAL.clayLight} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

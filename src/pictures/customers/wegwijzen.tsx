@@ -8,12 +8,12 @@ export default {
   // blue arrow goes on from Bram's hand.
   'w.wegwijzen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={46} cy={104} rx={40} ry={3.6} />
+      <Ground cx={42} cy={106} rx={38} ry={3.4} />
       {/* The visitor, a step behind, looking where Bram points */}
-      <Figure who="stranger" x={24} y={104} s={0.78} step={0.1} />
+      <Figure who="stranger" x={22} y={106} s={0.88} step={0.1} />
       {/* Bram, his near arm straight out at shoulder height */}
-      <Figure who="bram" x={50} y={104} s={0.84} step={0.15} expr="pleased" near={[[22, -73], [35, -73.5]]} />
-      <Arrow from={[94, 42.5]} to={[112, 42.5]} color={PAL.sky} width={5.4} head={10} />
+      <Figure who="bram" x={47} y={106} s={0.94} step={0.15} expr="pleased" near={[[21, -73], [33, -73.5]]} />
+      <Arrow from={[92, 37]} to={[111, 37]} color={PAL.sky} width={5.4} head={10} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

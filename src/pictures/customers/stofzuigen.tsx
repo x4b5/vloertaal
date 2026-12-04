@@ -11,11 +11,11 @@ export default {
       <Ground cx={60} cy={104} rx={50} ry={4} />
       {/* The dust on the floor in front of the head, and the pull towards it */}
       <g fill={PAL.steel}>
-        <circle cx="14" cy="101" r="2.4" />
-        <circle cx="22" cy="99" r="1.8" />
-        <circle cx="28" cy="102" r="2.2" />
-        <circle cx="20" cy="94" r="1.6" />
-        <circle cx="31" cy="95" r="1.4" />
+        <circle cx="13" cy="100" r="3.2" />
+        <circle cx="22" cy="97" r="2.4" />
+        <circle cx="28" cy="102" r="2.8" />
+        <circle cx="17" cy="92" r="2" />
+        <circle cx="31" cy="94" r="1.8" />
       </g>
       <Motion x={52} y={98} dir={180} spread={40} n={3} len={9} gap={8} color={PAL.line} width={2.8} />
       {/* The upright: leaning back, pivoting on the floor head */}
