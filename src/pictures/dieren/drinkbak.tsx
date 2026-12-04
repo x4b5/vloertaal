@@ -1,4 +1,4 @@
-import type { JSX } from 'react';
+import { useId, type JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 
 /*
@@ -11,14 +11,20 @@ const COW = { white: PAL.paper, shade: PAL.paperShade, far: PAL.mist, patch: PAL
 
 const HEAD = 'M28 25Q35.4 25 36.4 32.4L35.4 42Q33.4 50 26.4 56L21.4 61Q16.4 64.4 12 61.4Q8.6 58.6 10.2 53.4L15.8 40Q20.6 27.6 28 25Z';
 
-/** The cow's head (in the cow's own units: the poll at (28, 25), the muzzle at (12, 58)), its ear and eye. */
+/** The cow's head (in the cow's own units: the poll at (28, 25), the muzzle at (12, 58)), its ear and eye;
+ *  a black patch over the poll behind the eye, so the white head does not carry its outline alone. */
 function CowHead({ patch = COW.patch, rim = COW.rim, eye = 2.5 }: { patch?: string; rim?: string; eye?: number }) {
+  const id = `cowhead-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   return (
     <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The head, its cheek and jaw in shade */}
+      <defs>
+        <clipPath id={id}><path d={HEAD} /></clipPath>
+      </defs>
+      {/* The head, its cheek and jaw in shade, a patch over the poll behind the eye with its rim */}
       <Shade color={PAL.steel} opacity={0.3} at={[40, 56, 13, 13]}>
         <path d={HEAD} fill={COW.white} />
       </Shade>
+      <path d="M24 20Q28 30 33 34Q37 40 35 48L42 46V20Z" fill={patch} clipPath={`url(#${id})`} />
       {/* The muzzle, nostril and mouth */}
       <path d="M11.6 49Q17.6 47 22.6 52.6Q24 58.6 21.4 61Q16.4 64.4 12 61.4Q8.6 58.6 10.2 53.4Z" fill={COW.pink} />
       <path d="M12.6 53Q14.6 51.6 16.2 53.6" fill="none" stroke={COW.pinkShade} strokeWidth="1.8" />
@@ -33,6 +39,7 @@ function CowHead({ patch = COW.patch, rim = COW.rim, eye = 2.5 }: { patch?: stri
     </g>
   );
 }
+
 
 export default {
   // "de drinkbak": the drinking trough — a stainless steel trough fixed on a concrete block, seen a

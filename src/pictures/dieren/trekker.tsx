@@ -12,7 +12,6 @@ function Wheel({ cx, cy, r }: { cx: number; cy: number; r: number }) {
       <path d={lugs} stroke={PAL.tyre} strokeWidth={r > 15 ? 5 : 3.6} strokeLinecap="butt" />
       <circle cx={cx} cy={cy} r={r} fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.4" />
       <circle cx={cx} cy={cy} r={r * 0.52} fill={PAL.yellow} />
-      <circle cx={cx} cy={cy} r={r * 0.52} fill={PAL.yellowShade} opacity=".5" clipPath="none" />
       <circle cx={cx - r * 0.06} cy={cy - r * 0.06} r={r * 0.44} fill={PAL.yellow} />
       <circle cx={cx} cy={cy} r={r * 0.17} fill={PAL.yellowDark} />
     </g>
