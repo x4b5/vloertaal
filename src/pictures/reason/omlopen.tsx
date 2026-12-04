@@ -11,7 +11,7 @@ export default {
       <Ground cx={60} cy={90} rx={50} ry={3.4} />
       {/* The way round, on the floor: a dashed arrow passing in front of the cone */}
       <path d="M42 94Q50 108 66 107Q84 106 92 96" fill="none" stroke={PAL.sky} strokeWidth="5.4" strokeDasharray="8 7" />
-      <path d="M86.6 90.4L104 86L97.6 102.4Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="3" />
+      <path d="M98.3 88.2L96.9 101.2L85.9 92.4Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="3" />
       {/* The cone in the way */}
       <path d="M50 90L54 84H78L82 90Z" fill={PAL.slate} />
       <Shade color={PAL.orangeShade} opacity={1} at={[76, 60, 6, 30]}>

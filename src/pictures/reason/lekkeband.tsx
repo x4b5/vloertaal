@@ -14,13 +14,17 @@ export default {
   'w.lekkeband': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={54} cy={102} rx={42} ry={3.6} />
-      {/* The tyre: a thin ring on top, squashed and bulging at the bottom (the hole is the rim's) */}
+      {/* The tyre: a thin ring on top, squashed and bulging at the bottom (the hole is the rim's);
+          a lighter rim round it, so the dark tyre also reads on the dark card */}
       <path
-        d="M31 87A35 35 0 1 1 73 87C77 92 78 97 74 100H30C26 97 27 92 31 87ZM52 30.6A29.4 29.4 0 1 0 52.1 30.6Z"
+        d="M31 87A35 35 0 1 1 73 87C78 91 81 97 76 100H28C23 97 26 91 31 87ZM52 30.6A29.4 29.4 0 1 0 52.1 30.6Z"
         fill={PAL.tyre}
         fillRule="evenodd"
+        stroke={PAL.steelDark}
+        strokeWidth="2.6"
+        paintOrder="stroke"
       />
-      <path d="M68 36A35 35 0 0 1 73 87C77 92 78 97 74 100H66C72 95 76 80 76 60Q76 46 68 36Z" fill={PAL.slateDark} opacity=".6" />
+      <path d="M68 36A35 35 0 0 1 73 87C78 91 81 97 76 100H66C72 95 76 80 76 60Q76 46 68 36Z" fill={PAL.slateDark} opacity=".6" />
       {/* The rim and the spokes */}
       <path d={SPOKES} stroke={PAL.steel} strokeWidth="1.3" />
       <circle cx="52" cy="60" r="28" fill="none" stroke={PAL.silver} strokeWidth="3.6" />

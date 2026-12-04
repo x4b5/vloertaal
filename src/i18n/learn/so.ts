@@ -350,6 +350,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "Waxaa la weydiiyay cidda aragtay: adiga, oo horay ayaad u soo sheegtay.", // nieuw, nalezen
     'c.yesterday.a.why': "Waxaa la weydiiyay halka aad joogtay: waad xanuunsanayd, oo waqtigii ayaad wacday.", // nieuw, nalezen
     'c.howwasit.a.why': "Waxaa la weydiiyay sida ay ahayd: si fiican, iyo waxa aad samayseen.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "Waxaa la weydiiyay sababta aad u wacayso: waad daahaysaa, iyo sababta.", // nieuw, nalezen
+    'c.safereason.a.why': "Waxaa la weydiiyay sababta aad koonka u dhigtay: dhulka qoyan.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Waxaa la weydiiyay sababta marinka loo xiray: saliid, sidaas darteed wareeg.", // nieuw, nalezen
+    'c.askwhy.a.why': "Waxaa la weydiiyay sababta aad jaakadda u xiranaysaan: si uu darawalku idiin arko.", // nieuw, nalezen
   },
 };
 export default t;

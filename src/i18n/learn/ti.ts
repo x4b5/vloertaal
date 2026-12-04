@@ -355,6 +355,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "መን ከም ዝረኣዮ ተሓቲቱ: ባዕሉ ርእዩ፡ ብቕጽበት ድማ ተሓቢሩ።", // nieuw, nalezen
     'c.yesterday.a.why': "ኣበይ ከም ዝነበረ ተሓቲቱ: ሓሚሙ ነይሩ፡ ብግዜኡ ድማ ተደዊሉ።", // nieuw, nalezen
     'c.howwasit.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: ጽቡቕ፡ እንታይ ከም ዝተሰርሐ ድማ።", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "ስለምንታይ ከም ዝደወለ ተሓቲቱ: ከም ዝድንጒ፡ ምኽንያቱ ድማ።", // nieuw, nalezen
+    'c.safereason.a.why': "ስለምንታይ ኮን ከም ዘቐመጠ ተሓቲቱ: እቲ ጥሉል መሬት።", // nieuw, nalezen
+    'c.thatswhy.a.why': "ስለምንታይ ኮሪደር ከም ዝተዓጽወ ተሓቲቱ: ዘይቲ፡ ስለዚ ብካልእ መንገዲ።", // nieuw, nalezen
+    'c.askwhy.a.why': "ስለምንታይ ጃኬት ከም ዝለብሱ ተሓቲቱ: እቲ መራሕ መኪና ምእንቲ ክርእዮም።", // nieuw, nalezen
   },
 };
 

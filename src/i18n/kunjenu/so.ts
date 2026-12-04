@@ -189,6 +189,9 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'kjn.u.past.1': "Waan sheegi karaa waxa aan sameeyay.", // nieuw, nalezen
     'kjn.u.past.2': "Waan ka sheekayn karaa waxa dhacay.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'kjn.u.reason.1': "Waan sheegi karaa sababta aan u daahay.", // nieuw, nalezen
+    'kjn.u.reason.2': "Waan weydiin karaa sababta ay tahay in wax la sameeyo.", // nieuw, nalezen
   },
 };
 export default t;

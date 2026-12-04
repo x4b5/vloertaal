@@ -12,8 +12,8 @@ export default {
       <circle cx="60" cy="16" r="3.6" fill={PAL.steelDark} />
       <Clock cx={60} cy={66} r={33} hour={7} minute={0} rim={PAL.red} rimShade={PAL.redShade} bells />
       {/* Ringing */}
-      <Motion x={60} y={30} dir={-150} spread={40} n={3} len={8} gap={38} color={PAL.red} width={3.4} />
-      <Motion x={60} y={30} dir={-30} spread={40} n={3} len={8} gap={38} color={PAL.red} width={3.4} />
+      <Motion x={32} y={40} dir={-150} spread={60} n={3} len={7} gap={11} color={PAL.red} width={3.4} />
+      <Motion x={88} y={40} dir={-30} spread={60} n={3} len={7} gap={11} color={PAL.red} width={3.4} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

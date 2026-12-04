@@ -4,7 +4,8 @@ import { Figure } from '../bust';
 
 export default {
   // "de staking": the strike — a city bus standing still with a red cross badge on it (it does not
-  // run), and in front of it a worker holding up a picket sign on a stick (a blank board: no text).
+  // run), and in front of it a worker holding up a picket sign on a stick (no text: a red-edged
+  // board with grey lines).
   'w.staking': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={64} cy={104} rx={50} ry={4} />
@@ -32,13 +33,15 @@ export default {
       <circle cx="98" cy="94" r="3.4" fill={PAL.steel} />
       {/* It does not run */}
       <Cross x={96} y={26} r={14} />
-      {/* The striker with the picket sign: stick, then the board with its depth edge */}
-      <path d="M33 54V22" stroke={PAL.woodShade} strokeWidth="3.4" />
-      <rect x="13" y="12.6" width="40" height="22" rx="1.4" fill={PAL.paperShade} />
-      <rect x="13" y="10" width="40" height="22" rx="1.4" fill={PAL.white} />
-      <rect x="13" y="10" width="40" height="6" rx="1.4" fill={PAL.red} />
-      <path d="M19 22H47M19 27.4H40" stroke={PAL.line} strokeWidth="2.6" />
-      <Figure who="amina" x={26} y={104} s={0.66} step={0.15} expr="neutral" near={[[16, -84], [11, -74]]} far={[[-14, -60], [-15, -48]]} />
+      {/* The striker with the picket sign: the stick, the board with its depth edge, grey lines for its words */}
+      <g transform="rotate(-5 35 50)">
+      <path d="M35 50V30" stroke={PAL.woodShade} strokeWidth="3.4" />
+      <rect x="13" y="12.6" width="44" height="21" rx="1.4" fill={PAL.paperShade} />
+      <rect x="13" y="10" width="44" height="21" rx="1.4" fill={PAL.white} />
+      <path d="M14.4 10H55.6Q57 10 57 11.4V29.6Q57 31 55.6 31H14.4Q13 31 13 29.6V11.4Q13 10 14.4 10ZM16.4 13.4V27.6H53.6V13.4Z" fill={PAL.red} fillRule="evenodd" />
+      <path d="M21 18H49M21 24H42" stroke={PAL.line} strokeWidth="3" />
+      </g>
+      <Figure who="amina" x={26} y={104} s={0.7} step={0.15} expr="neutral" near={[[17, -82], [13, -78]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
