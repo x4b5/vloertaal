@@ -5576,9 +5576,9 @@ const withExtraFour = (u: Unit): Unit => (extraFour[u.id] ? { ...u, lessons: [..
 // form everybody needs), and how it went ("ging"). Each word is a done form with its verb in the
 // English ("gedaan: done (from doen)"), so a learner sees the pair; the rule itself is the exercise
 // "Zeg dat het klaar is" (src/lib/exercises.ts pastExercise). Already words of other lessons, used
-// here in a sentence or the chat only: "nog niet" (l.notyet), "gevallen" (l.privacy), "druk"
+// here in a sentence or the chat only: "nog niet" (l.notyet), "druk"
 // (l.calm), "ziek", "de dokter" and "vandaag" (l.sick), "melden" (l.gethelp). A basis unit right
-// after "Je werk afronden" in the theme "Op het werk" (src/content/themes.ts). The drawings
+// after "Je werk afronden" in the theme "Je baan" (src/content/themes.ts). The drawings
 // src/pictures/groupPast.tsx; what has no picture is a time word or a verb
 // form you cannot draw. Belgium: the same Dutch (src/content/taalBe/inventory.ts).
 const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6b5b95', [
@@ -5609,7 +5609,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
       ['gestopt', 'gestopt', 'stopped (from stoppen: to stop)', '🛑'],
       ['gezien', 'gezien', 'seen (from zien: to see)', '👀', false],
       ['gemeld', 'gemeld', 'reported (from melden: to report)', '📣', false],
-      ['perongeluk', 'per ongeluk', 'by accident (not on purpose)', '🙊', false],
+      ['perongeluk', 'per ongeluk', 'by accident (not on purpose)', '🫢', false],
     ],
     [
       ['Wat is er gebeurd?', 'What has happened?'],
@@ -5717,7 +5717,7 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
     [
       ['Er ligt glas op de vloer. Daarom veeg ik het meteen op.', 'There is glass on the floor. That is why I sweep it up straight away.'],
       ['De machine lekt olie. Daarom zet ik hem uit.', 'The machine is leaking oil. That is why I switch it off.'],
-      ['Ik ben erg moe. Daarom neem ik even pauze.', 'I am very tired. That is why I take a short break.'],
+      ['Ik ben erg moe. Daarom vraag ik om een korte pauze.', 'I am very tired. That is why I ask for a short break.'],
     ],
     [['Waarom is de gang afgezet?', 'Why is the corridor closed off?'], ['Er ligt olie op de vloer. Daarom moet je even omlopen.', 'There is oil on the floor. So you have to walk around.']],
   ),
@@ -5725,7 +5725,7 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
     'askwhy',
     'May I ask why?',
     [
-      ['zodat', 'zodat', 'so that', '🎯', false],
+      ['zodat', 'zodat', 'so that (the verb goes to the end)', '🎯', false],
       ['bedoeling', 'de bedoeling', 'the idea, the purpose (what someone wants to happen)', '🧭', false],
       ['snappen', 'snappen', 'to get it, to understand', '💡'],
       ['logisch', 'logisch', 'logical, it makes sense', '🧩', false],
@@ -5734,7 +5734,7 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
     ],
     [
       ['Mag ik vragen waarom?', 'May I ask why?'],
-      ['Wat is de bedoeling hiervan?', 'What is the idea of this?'],
+      ['Wat is de bedoeling van die regel?', 'What is the idea behind that rule?'],
       ['Nu snap ik het. Dat is logisch.', 'Now I get it. That makes sense.'],
     ],
     [['Waarom dragen we hier een hesje?', 'Why do we wear a vest here?'], ['Zodat de chauffeur ons goed ziet.', 'So that the driver can see us well.']],
@@ -5764,7 +5764,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
     [
       ['Goedemorgen, kan ik u helpen?', 'Good morning, can I help you?'],
       ['De lift is daar, aan het eind van de gang.', 'The lift is there, at the end of the corridor.'],
-      ['Dat weet ik niet. Vraag het even bij de receptie.', 'I do not know. Please ask at the reception.'],
+      ['Dat weet ik niet. U kunt het vragen bij de receptie.', 'I do not know. You can ask at the reception.'],
     ],
     [['Sorry, waar is de vergaderzaal?', 'Excuse me, where is the meeting room?'], ['Op de tweede verdieping. Neem de lift en ga dan linksaf.', 'On the second floor. Take the lift and then turn left.']],
   ),
@@ -5781,7 +5781,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
     ],
     [
       ['Een momentje, ik vraag het na.', 'One moment, I will check.'],
-      ['Ik weet het niet zeker. Ik beloof niets.', 'I am not sure. I am not promising anything.'],
+      ['Ik weet het niet zeker. Dat kan ik niet beloven.', 'I am not sure. I cannot promise that.'],
       ['Wilt u even wachten? Ik kom zo terug.', 'Would you wait a moment? I will be right back.'],
     ],
     [['Kan het vandaag nog klaar zijn?', 'Can it be ready today?'], ['Dat weet ik niet zeker. Ik vraag het even aan mijn leidinggevende.', 'I am not sure. I will ask my supervisor.']],
@@ -5791,7 +5791,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
     'A customer complains',
     [
       ['klagen', 'klagen', 'to complain', '😤'],
-      ['excuses', 'de excuses', 'the apology', '🙏', false],
+      ['excuses', 'de excuses', 'the apologies ("mijn excuses": I am sorry)', '🙏', false],
       ['ontevreden', 'ontevreden', 'not happy, dissatisfied', '🙁', false],
       ['vervelend', 'vervelend', 'annoying, unpleasant', '😣', false],
       ['agressief', 'agressief', 'aggressive (angry and wanting to hurt)', '😡', false],
@@ -5802,7 +5802,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
       ['Ik begrijp dat u ontevreden bent.', 'I understand that you are not happy.'],
       ['Ik geef uw klacht door aan mijn leidinggevende.', 'I will pass your complaint on to my supervisor.'],
     ],
-    [['Dit is al de tweede keer dat het fout gaat!', 'This is already the second time it goes wrong!'], ['Wat vervelend. Ik haal mijn leidinggevende erbij.', 'I am sorry. I will get my supervisor.']],
+    [['Dit is al de tweede keer dat het fout gaat!', 'This is already the second time it has gone wrong!'], ['Wat vervelend. Ik haal mijn leidinggevende erbij.', 'I am sorry to hear that. I will get my supervisor.']],
   ),
   lesson(
     'athome',

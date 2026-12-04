@@ -318,7 +318,7 @@ const reasons: Record<string, string> = {
   // "Wat is er gebeurd?" (u.past, 4 December 2026).
   'c.donetoday.a': 'Asked if the floor is done: yes, and what else you did.',
   'c.happened.a': 'Asked who saw it: you, and you have already reported it.',
-  'c.yesterday.a': 'Asked where you were: ill, and you called in time.',
+  'c.yesterday.a': 'Asked where you were: ill, and you called at seven.',
   'c.howwasit.a': 'Asked how it went: well, and what you did.',
   // "Waarom? Een reden geven" (u.reason, 4 December 2026).
   'c.because.a': 'Asked why you call: you are later, and the reason.',

@@ -24,14 +24,15 @@ de goede kant op te wijzen. Jij hoeft niet alles te weten of op te lossen; je he
 iemand die het wel kan.
 
 Tegen klanten zeg je *u* (tenzij ze zelf *je* vragen). Daarom staan alle zinnen tegen klanten in de
-u-vorm: *Kan ik u helpen?*, *Wilt u even wachten?*, *Wat vervelend voor u.*
+u-vorm: *Kan ik u helpen?*, *Wilt u even wachten?*, *Wat vervelend voor u.* Een korte opdracht mag ook
+tegen een klant: *Neem de lift en ga dan linksaf.*
 
 ## De vier lessen
 
 | Les | Titel | Woorden | Werksituatie |
 |---|---|---|---|
 | `greetvisitor` | Een bezoeker vraagt iets | de weg wijzen, rechtdoor, linksaf, rechtsaf | een bezoeker zoekt de vergaderzaal |
-| `checkfirst` | Niet zeker? Eerst navragen | een momentje, terugkomen, beloven, de levertijd | "Kan het vandaag nog klaar zijn?" |
+| `checkfirst` | Niet zeker? Vraag het na | een momentje, terugkomen, beloven, de levertijd | "Kan het vandaag nog klaar zijn?" |
 | `complaint` | Een klant klaagt | klagen, excuses, ontevreden, weglopen | een klant is boos over een fout |
 | `athome` | Bij de klant thuis | binnenkomen, overschoen, stofzuigen, reparatie | een reparatie in de woonkamer |
 

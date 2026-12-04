@@ -4769,8 +4769,8 @@ const extraFourTips: CultureTip[] = [
 const pastTips: CultureTip[] = [
   tipFor(
     'donetoday',
-    '✅',
-    'Say what is done, and what is not yet',
+    '📋',
+    'Done or not yet? Say it honestly',
     'At the end of a task or a shift, tell your supervisor or the next colleague what you have done. Say also what you have not done yet, and why. "Heb je de vloer al gedaan?" is a normal question: they need it for the planning. It does not mean that they do not trust you. Answer honestly: "nog niet" is better than a "ja" that is not true.',
     ['Dit heb ik gedaan. Dit nog niet.', 'I have done this. This not yet.'],
     'Your supervisor asks: "Heb je de kantine al gedaan?" You have not had time for it yet. What do you do?',
@@ -4785,12 +4785,12 @@ const pastTips: CultureTip[] = [
   tipFor(
     'happened',
     '💔',
-    'Tell what happened, not whose fault it is',
-    'Did something go wrong at work? Something broke or fell, or a machine stopped? Tell your supervisor straight away, also when it was your own mistake. Say what happened, where and when. Keep to the facts: you do not have to say whose fault it was. Many companies have a form or an app to report it. Is someone hurt? Get help first.',
+    'Tell what happened, also when it was you',
+    'Did something go wrong at work? Something broke or fell, or a machine stopped? Tell your supervisor straight away, also when it was your own mistake. Keep to the facts: what happened, where and when. You do not have to blame anyone. Many companies have a form or an app to report it. Is someone hurt? Get help first.',
     ['Er is iets gebeurd. Kunt u even komen?', 'Something has happened. Could you come for a moment?'],
     'You dropped a box by accident. A bottle in it broke. Nobody saw it. What do you do?',
     [
-      'Tell your supervisor what happened.',
+      'Make it safe, and tell your supervisor.',
       'Clean it up and say nothing.',
       'Leave it: someone else will find it.',
     ],
@@ -4801,7 +4801,7 @@ const pastTips: CultureTip[] = [
     'yesterday',
     '👋',
     'Back after a day away? Ask what you missed',
-    'Were you ill or free yesterday? When you are back, say good morning and ask what you missed: "Wat heb ik gemist?" Maybe the planning changed, or there is a new instruction. Read the messages in the team app too. One question at the start of the day saves mistakes later.',
+    'Were you ill or off yesterday? When you are back, say good morning and ask what you missed: "Wat heb ik gemist?" Maybe the planning changed, or there is a new instruction. Read the messages in the team app too. One question at the start of the day saves mistakes later.',
     ['Wat heb ik gemist?', 'What did I miss?'],
     'You were away for two days. In the morning, things look different on the work floor. What do you do?',
     [
@@ -4856,7 +4856,7 @@ const reasonTips: CultureTip[] = [
     '🧤',
     'A safety rule has a reason',
     'Every safety rule has a reason: gloves because the knife is sharp, walking slowly because the floor is wet. When you know the reason, you remember the rule better. Explain the reason to a new colleague too, with "omdat". Do you not know why a rule is there? Ask your supervisor. Never skip a rule because it is quicker.',
-    ['Loop langzaam, omdat de vloer nat is.', 'Walk slowly, because the floor is wet.'],
+    ['We lopen hier rustig, omdat het glad is.', 'We walk calmly here, because it is slippery.'],
     'A new colleague asks: "Waarom moet ik deze bril op? Ik zie niks gevaarlijks." What do you do?',
     [
       'Tell the reason: bits can fly in your eyes.',
@@ -4886,7 +4886,7 @@ const reasonTips: CultureTip[] = [
     '💡',
     'Asking why is allowed',
     'At work here you may ask "waarom?". Ask it calmly and in a friendly way: "Mag ik vragen waarom?" Your supervisor will usually explain. It is not rude: it shows that you think along. Do you have a better idea? Say: "Mag ik een voorstel doen?" When it is about safety, first do what is asked, then ask why.',
-    ['Mag ik een voorstel doen?', 'May I make a suggestion?'],
+    ['Mag ik vragen waarom dat zo moet?', 'May I ask why it has to be done like that?'],
     'Your supervisor says: "Vanaf morgen beginnen we om zeven uur." You do not understand why. What do you do?',
     [
       'Ask calmly: "Mag ik vragen waarom?"',
@@ -4900,7 +4900,6 @@ const reasonTips: CultureTip[] = [
 
 const lessonOrder = [doUnit, toolsUnit, dataUnit, ...workUnits].flatMap((u) => u.lessons.map((l) => l.id));
 
-/** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
 /**
  * The tips of "Klanten helpen" (u.customers, 4 December 2026, src/content/work.ts): a visitor asks
  * you the way, no promises you are not sure of, a customer who complains, and working in a
@@ -4957,7 +4956,7 @@ const customersTips: CultureTip[] = [
     'athome',
     '🏠',
     "In a customer's home, you are a guest",
-    'Do you work in someone\'s home, for example to repair, clean, deliver or care? Ring the bell, and say who you are and which company you are from. Show your card if they ask. Ask where you may put your things. Keep the place clean, and do not walk into other rooms without asking. When you are done, show what you did, and say goodbye.',
+    'Do you work in someone\'s home, for example to repair, clean, deliver or care? Ring the bell, and say who you are and which company you are from. Show your company card, also when they do not ask. Ask where you may put your things. Keep the place clean, and do not walk into other rooms without asking. When you are done, show what you did, and say goodbye.',
     ['Goedemorgen, ik kom voor de reparatie.', 'Good morning, I am here for the repair.'],
     "You are repairing something in a customer's kitchen. You need to use the toilet. What do you do?",
     [
@@ -5228,6 +5227,7 @@ const recreationTips: CultureTip[] = [
   ),
 ];
 
+/** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
 export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips, ...animalsTips, ...recreationTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );

@@ -10,7 +10,8 @@ En wie een regel niet snapt, mag vragen waarom.
 
 ## Het idee in één plaatje: drie volgordes
 
-De vier woorden betekenen bijna hetzelfde, maar het werkwoord staat steeds op een andere plek.
+Met alle vier geef je een reden: *want* en *omdat* zeggen de oorzaak, *daarom* het gevolg, *zodat* het
+doel. En het werkwoord staat steeds op een andere plek.
 
 ```
 want     Ik ben te laat,  want   ik  heb  een lekke band.      → gewoon: werkwoord op plek 2

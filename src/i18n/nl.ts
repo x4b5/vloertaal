@@ -557,7 +557,7 @@ export const uiNl: Record<UiKey, UiText> = {
   speakFromMemory: 'Nu uit je hoofd: hoe was het ook alweer?',
   keptNofM: 'Woorden van 2 weken of langer geleden: je wist er nog {n} van de {m}.',
   verbSecond: 'Het werkwoord staat op plek 2.',
-  pastRule: 'Klaar: heb of ben op plek 2, het werkwoord aan het eind.', // nieuw, nalezen
+  pastRule: 'Klaar: heb of ben op plek 2, het werkwoord aan het eind. Ben bij gaan, komen en beginnen, en als je naar een andere plek gaat.', // nieuw, nalezen
   playPoints: 'Punten',
   playTotal: 'Al je punten',
   sfeer: 'Sfeer',

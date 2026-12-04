@@ -637,7 +637,7 @@ export const uiEn = {
   /* "Zet het vooraan" feedback (src/components/LessonPlayer.tsx): the verb boxed, and why. */
   verbSecond: 'The verb is in place 2.',
   /* "Zeg dat het klaar is" feedback (src/components/LessonPlayer.tsx): the clamp boxed, and why. */
-  pastRule: 'Done: heb or ben in place 2, the verb at the end.',
+  pastRule: 'Done: heb or ben in place 2, the verb at the end. Ben with go, come and begin, and when you move to another place.',
   /* "Rustig scherm" (Settings › Lessons; src/lib/calm.ts). */
   /* "Spelmodus" (Settings › Lessons, the card on the home; src/lib/play.ts): points, more sound and movement. */
   playPoints: 'Points',
