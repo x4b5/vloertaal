@@ -5469,7 +5469,7 @@ const t: CultureTranslation = {
     'c.feeding.b': "Un animal peut rester un moment sans manger, mais pas sans eau. Regarde chaque abreuvoir à chaque ronde, même quand il fait froid. Un abreuvoir est vide, sale ou cassé ? Remplis-le ou nettoie-le tout de suite, et signale un abreuvoir cassé à ton responsable. Un animal ne vient pas manger ? Note-le et dis-le. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.feeding.p': "L’abreuvoir est cassé. Qui peut le réparer ?", // nieuw, nalezen
     'c.feeding.s': "Pendant ta ronde, tu vois qu’un abreuvoir de l’étable des veaux ne donne pas d’eau. Ton service finit dans dix minutes. Que fais-tu ?", // nieuw, nalezen
-    'c.feeding.o1': "Tu préviens ton responsable avant de partir.", // nieuw, nalezen
+    'c.feeding.o1': "Tu les fais boire autrement et tu préviens le chef.", // nieuw, nalezen
     'c.feeding.o2': "Tu laisses l’équipe suivante s’en occuper.", // nieuw, nalezen
     'c.feeding.o3': "Tu donnes de l’eau aux veaux demain matin.", // nieuw, nalezen
     'c.feeding.w': "Sans eau, les animaux souffrent en quelques heures. Avec un petit message avant de partir, quelqu’un peut réparer dès aujourd’hui.", // nieuw, nalezen
@@ -5484,9 +5484,9 @@ const t: CultureTranslation = {
     's.mucking.2': "N’entre jamais dans la fosse à lisier.", // nieuw, nalezen
     's.mucking.3': "Attention, le tracteur recule.", // nieuw, nalezen
     'c.mucking.q': "Pourquoi toutes les portes sont ouvertes ?", // nieuw, nalezen
-    'c.mucking.a': "On mélange le lisier. Alors, un gaz dangereux se dégage.", // nieuw, nalezen
+    'c.mucking.a': "On va mélanger le lisier. Alors, un gaz dangereux se dégage. Reste dehors.", // nieuw, nalezen
     'c.mucking': "Gaz du lisier : reste dehors", // nieuw, nalezen
-    'c.mucking.b': "Le lisier dégage des gaz. Certains n’ont pas d’odeur, et ils peuvent te faire perdre connaissance en quelques secondes. N’entre jamais dans une fosse à lisier, une cuve à lisier ou un silo fermé, même pas pour aider quelqu’un. Quand on mélange le lisier, reste hors de l’étable, et ouvre les portes. Quelqu’un tombe près du lisier ? N’y va pas pour le chercher : appelle à l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.mucking.b': "Le lisier dégage des gaz. Certains n’ont pas d’odeur, et ils peuvent te faire perdre connaissance en quelques secondes. N’entre jamais dans une fosse à lisier, une cuve à lisier ou un silo fermé, même pas pour aider quelqu’un. Avant qu’on mélange le lisier, ouvre les portes et sors de l’étable. Reste dehors jusqu’à la fin. Quelqu’un tombe près du lisier ? N’y va pas pour le chercher : appelle à l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.mucking.p': "Quelqu’un est allongé près de la fosse à lisier. Appelle le 112 !", // nieuw, nalezen
     'c.mucking.s': "Un collègue fait tomber son téléphone dans la fosse à lisier. Il te demande de tenir l’échelle pendant qu’il descend. Que fais-tu ?", // nieuw, nalezen
     'c.mucking.o1': "Tu dis non, et tu préviens ton responsable.", // nieuw, nalezen
@@ -5546,7 +5546,7 @@ const t: CultureTranslation = {
     's.kennel.3': "Ferme bien la porte de la cage.", // nieuw, nalezen
     'c.kennel.q': "Quel chien doit encore sortir ?", // nieuw, nalezen
     'c.kennel.a': "Max. Prends une laisse courte, il tire fort.", // nieuw, nalezen
-    'c.kennel': "Ferme chaque porte, et vérifie deux fois", // nieuw, nalezen
+    'c.kennel': "Ferme chaque porte, vérifie-la deux fois", // nieuw, nalezen
     'c.kennel.b': "Un animal qui s’échappe peut se perdre, se blesser sur la route ou se battre avec un autre animal. Ferme chaque cage, chenil et portail derrière toi, même quand tu pars juste un instant. Vérifie deux fois : le loquet est-il vraiment fermé ? Un animal s’est échappé ? Préviens tout de suite un collègue, et ne cours pas après lui : souvent, ça le fait fuir. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.kennel.p': "Un chien s’est échappé !", // nieuw, nalezen
     'c.kennel.s': "Tu ramènes un chien dans son chenil. Le téléphone sonne au bureau. Que fais-tu ?", // nieuw, nalezen
@@ -5567,8 +5567,8 @@ const t: CultureTranslation = {
     'c.animalsafe.q': "Je peux caresser le chat ?", // nieuw, nalezen
     'c.animalsafe.a': "Mieux vaut pas. Il a peur et il griffe vite.", // nieuw, nalezen
     'c.animalsafe': "Une morsure ou une griffure : dis-le toujours", // nieuw, nalezen
-    'c.animalsafe.b': "Même un animal gentil peut mordre, griffer ou ruer quand il a peur ou mal. Bouge calmement, parle doucement, et approche par le côté, jamais par derrière. Tu as une morsure ou une griffure ? Lave la plaie avec de l’eau et du savon, et préviens ton responsable. Une petite plaie peut s’infecter, alors va chez le médecin si elle gonfle, fait mal ou devient rouge. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
-    'c.animalsafe.p': { m: "J’ai été mordu. J’ai nettoyé la plaie.", f: "J’ai été mordue. J’ai nettoyé la plaie.", x: "J’ai une morsure. Je l’ai nettoyée." }, // nieuw, nalezen
+    'c.animalsafe.b': "Même un animal gentil peut mordre, griffer ou ruer quand il a peur ou mal. Bouge calmement, parle doucement, et approche par le côté, jamais par derrière. Tu as une morsure ou une griffure ? Lave la plaie avec de l’eau et du savon, et préviens ton responsable. La morsure a traversé la peau ? Appelle le médecin le jour même. Une griffure : va chez le médecin si elle gonfle, fait mal ou devient rouge. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.animalsafe.p': { m: "J’ai été mordu. J’ai lavé la plaie.", f: "J’ai été mordue. J’ai lavé la plaie.", x: "J’ai une morsure. Je l’ai lavée." }, // nieuw, nalezen
     'c.animalsafe.s': "Un chat te griffe la main. Ça saigne un peu. Tu as beaucoup de travail. Que fais-tu ?", // nieuw, nalezen
     'c.animalsafe.o1': "Tu laves bien, et tu préviens ton responsable.", // nieuw, nalezen
     'c.animalsafe.o2': "Tu ignores, ce n’est qu’une griffure.", // nieuw, nalezen
@@ -5582,10 +5582,10 @@ const t: CultureTranslation = {
     'w.apartzetten': "isoler, mettre à part", // nieuw, nalezen
     'w.gedrag': "le comportement", // nieuw, nalezen
     's.sickanimal.1': "Ce chien boite.", // nieuw, nalezen
-    's.sickanimal.2': "Le chat ne mange pas. J’appelle le vétérinaire.", // nieuw, nalezen
+    's.sickanimal.2': "Le chat ne mange pas. Est-ce que le vétérinaire doit venir ?", // nieuw, nalezen
     's.sickanimal.3': "Mets l’animal malade à part.", // nieuw, nalezen
     'c.sickanimal.q': "Qu’est-ce qu’il a, Bello ?", // nieuw, nalezen
-    'c.sickanimal.a': "Il ne mange pas et il reste couché toute la journée. Je l’ai noté.", // nieuw, nalezen
+    'c.sickanimal.a': "Il ne mange pas et il reste couché sans bouger toute la journée. Je l’ai noté.", // nieuw, nalezen
     'c.sickanimal': "Dis ce que tu vois", // nieuw, nalezen
     'c.sickanimal.b': "Tu vois les animaux tous les jours, alors tu remarques souvent en premier que quelque chose ne va pas. Un animal mange moins, boite, reste immobile ou se comporte autrement ? Note ce que tu vois, quel animal, et depuis quand. Préviens ton responsable ou le vétérinaire. Ne donne jamais de médicaments de toi-même, même pas un médicament qui a aidé un autre animal. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.sickanimal.p': "Le numéro 12 ne mange pas depuis ce matin.", // nieuw, nalezen
@@ -5630,7 +5630,7 @@ const t: CultureTranslation = {
     'c.buffet.a': "Oui, j’apporte tout de suite une nouvelle cafetière.", // nieuw, nalezen
     'c.buffet': "Les clients d’abord, aussi dans le couloir", // nieuw, nalezen
     'c.buffet.b': "À l’hôtel, les clients passent en premier : dans le couloir, dans l’ascenseur et au buffet. Arrête-toi, mets-toi sur le côté et dis bonjour : “Goedemorgen”. Ne parle pas fort avec tes collègues ou au téléphone là où les clients peuvent t’entendre. Garde le buffet plein et bien rangé, et enlève tout de suite les plats vides. Ne mange pas au buffet, sauf si ton responsable te dit que tu peux. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
-    'c.buffet.p': "Bonjour. Je le remplis tout de suite.", // nieuw, nalezen
+    'c.buffet.p': "Bonjour. Après vous.", // nieuw, nalezen
     'c.buffet.s': "Tu portes un plateau plein dans un couloir étroit. Un client arrive vers toi. Que fais-tu ?", // nieuw, nalezen
     'c.buffet.o1': "Tu t’arrêtes, tu te pousses et tu dis bonjour.", // nieuw, nalezen
     'c.buffet.o2': "Tu continues vite : le plateau est lourd.", // nieuw, nalezen
@@ -5650,12 +5650,12 @@ const t: CultureTranslation = {
     'c.linen.a': "Il y a une tache dessus. On ne donne pas ça à un client.", // nieuw, nalezen
     'c.linen': "Le linge mouillé est lourd", // nieuw, nalezen
     'c.linen.b': "Une charge de draps et de serviettes mouillés peut peser plus lourd que tu ne crois. Utilise le chariot, et ne le remplis pas trop : tu dois pouvoir voir par-dessus. Plie les genoux quand tu sors le linge d’une machine. Ne mets jamais la main dans une machine qui tourne encore. Un drap avec une tache ou un trou va dans un sac à part, pas dans une chambre. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
-    'c.linen.p': "Tu peux m’aider un moment ? Ce chariot est trop lourd.", // nieuw, nalezen
+    'c.linen.p': "Le chariot est trop plein. Je fais deux trajets.", // nieuw, nalezen
     'c.linen.s': "Le chariot de linge est très plein et tu ne vois pas par-dessus. L’ascenseur est au bout du couloir. Que fais-tu ?", // nieuw, nalezen
     'c.linen.o1': "Tu en enlèves une partie, et tu fais deux trajets.", // nieuw, nalezen
     'c.linen.o2': "Tu le pousses quand même, lentement et prudemment.", // nieuw, nalezen
     'c.linen.o3': "Tu le tires derrière toi pour bien voir.", // nieuw, nalezen
-    'c.linen.w': "Un chariot qui te cache la vue peut heurter un client ou un collègue. Deux trajets prennent quelques minutes ; un accident prend beaucoup plus de temps.", // nieuw, nalezen
+    'c.linen.w': "Un chariot qui te cache la vue peut heurter un client ou un collègue. Le tirer n’est pas mieux : c’est mauvais pour ton dos, et tu ne vois pas ce qu’il y a derrière toi. Deux trajets prennent quelques minutes ; un accident prend beaucoup plus de temps.", // nieuw, nalezen
     'l.knock': "Frappe d’abord", // nieuw, nalezen
     'w.aankloppen': "frapper (à la porte)", // nieuw, nalezen
     'w.nietstoren': "ne pas déranger", // nieuw, nalezen
@@ -5665,7 +5665,7 @@ const t: CultureTranslation = {
     'w.later': "plus tard", // nieuw, nalezen
     's.knock.1': "Frappe deux fois, et dis qui tu es.", // nieuw, nalezen
     's.knock.2': "Il y a “ne pas déranger” sur la porte ? Alors n’entre pas.", // nieuw, nalezen
-    's.knock.3': "Ma carte-clé ne marche pas pour cette chambre.", // nieuw, nalezen
+    's.knock.3': "Ma carte-clé ne marche pas sur cette porte.", // nieuw, nalezen
     'c.knock.q': "Vous pouvez faire ma chambre plus tard ?", // nieuw, nalezen
     'c.knock.a': "Bien sûr. Quelle heure vous convient ?", // nieuw, nalezen
     'c.knock': "Frappe, attends, dis qui tu es", // nieuw, nalezen
@@ -5713,10 +5713,10 @@ const t: CultureTranslation = {
     'c.campsite.b': "Dans un camping ou un parc de vacances, les clients sont détendus, et parfois bruyants. Sois aimable, mais le règlement compte pour tout le monde : calme la nuit, pas de voitures sur l’herbe, les déchets dans les conteneurs. N’entre pas dans une dispute. Explique la règle calmement, et appelle un collègue ou la sécurité si un client n’écoute pas. La nuit, ne va jamais sans collègue vers un groupe bruyant. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.campsite.p': "Vous pourriez baisser un peu la musique ? C’est l’heure du silence.", // nieuw, nalezen
     'c.campsite.s': "À onze heures et demie du soir, un groupe de clients met de la musique forte. D’autres clients se plaignent auprès de toi. Que fais-tu ?", // nieuw, nalezen
-    'c.campsite.o1': "Tu demandes gentiment, et sinon, tu appelles la sécurité.", // nieuw, nalezen
+    'c.campsite.o1': "Tu y vas avec un collègue, et tu demandes gentiment.", // nieuw, nalezen
     'c.campsite.o2': "Tu vas éteindre toi-même leur musique.", // nieuw, nalezen
     'c.campsite.o3': "Tu attends, ils vont bien s’arrêter tout seuls.", // nieuw, nalezen
-    'c.campsite.w': "Une demande aimable marche souvent. Sinon, la sécurité prend le relais : c’est son travail, pas une bagarre pour toi.", // nieuw, nalezen
+    'c.campsite.w': "Une demande aimable marche souvent, et avec un collègue, vous êtes deux. Si ça continue, la sécurité prend le relais : c’est son travail, pas une bagarre pour toi.", // nieuw, nalezen
     'l.themepark': "À l’attraction", // nieuw, nalezen
     'w.attractie': "l’attraction", // nieuw, nalezen
     'w.wachtrij': "la file d’attente", // nieuw, nalezen
@@ -5770,13 +5770,13 @@ const t: CultureTranslation = {
     'c.lostchild.q': "Je ne vois plus mon fils !", // nieuw, nalezen
     'c.lostchild.a': "Restez calme. Qu’est-ce qu’il porte ? Je le signale tout de suite.", // nieuw, nalezen
     'c.lostchild': "Enfant perdu : reste, décris, appelle", // nieuw, nalezen
-    'c.lostchild.b': "Un enfant perdu a peur. Reste avec l’enfant, mets-toi à sa hauteur et parle calmement. Ne pars pas avec l’enfant sans un collègue, et ne quitte jamais le parc ou le terrain. Appelle le point de rencontre ou ton responsable à la radio. Dis à quoi ressemble l’enfant : âge, vêtements, couleur des cheveux. Si un parent cherche un enfant, demande la même chose, et signale-le tout de suite. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.lostchild.b': "Un enfant perdu a peur. Reste avec l’enfant, mets-toi à sa hauteur et parle calmement. Signale-le d’abord : appelle le point de rencontre ou ton responsable à la radio. Ensuite, fais ce qu’on te dit : souvent, tu emmènes l’enfant au point de rencontre, par des chemins fréquentés. Ne quitte jamais le parc ou le terrain avec un enfant. Dis à quoi ressemble l’enfant : âge, vêtements, couleur des cheveux. Si un parent cherche un enfant, demande la même chose, et signale-le tout de suite. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.lostchild.p': "J’ai trouvé un enfant, un garçon d’environ cinq ans, avec un manteau rouge.", // nieuw, nalezen
     'c.lostchild.s': "Près du manège, une petite fille pleure. Elle ne trouve plus sa mère. Que fais-tu ?", // nieuw, nalezen
     'c.lostchild.o1': "Tu restes avec elle, et tu appelles le point de rencontre.", // nieuw, nalezen
     'c.lostchild.o2': "Tu la prends par la main et tu cherches dans le parc.", // nieuw, nalezen
     'c.lostchild.o3': "Tu lui dis d’attendre ici, et tu vas chercher.", // nieuw, nalezen
-    'c.lostchild.w': "Les parents cherchent aussi. Si tu restes où tu es et que tu appelles, le parc les réunit le plus vite.", // nieuw, nalezen
+    'c.lostchild.w': "Les parents cherchent aussi. Signale-le d’abord : alors le parc est au courant, et envoie les parents au même endroit.", // nieuw, nalezen
   },
 };
 

@@ -5469,7 +5469,7 @@ const t: CultureTranslation = {
     'c.feeding.b': "Un animal puede pasar un tiempo sin comida, pero no sin agua. Mira cada bebedero en cada ronda, también cuando hace frío. ¿Un bebedero está vacío, sucio o roto? Llénalo o límpialo enseguida, y avisa a tu encargado si está roto. ¿Un animal no viene a comer? Apúntalo y dilo. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
     'c.feeding.p': "El bebedero está roto. ¿Quién lo puede arreglar?", // nieuw, nalezen
     'c.feeding.s': "En tu ronda ves que un bebedero del establo de los terneros no da agua. Tu turno termina en diez minutos. ¿Qué haces?", // nieuw, nalezen
-    'c.feeding.o1': "Avisas a tu encargado antes de irte a casa.", // nieuw, nalezen
+    'c.feeding.o1': "Les das agua de otra forma, y avisas a tu encargado.", // nieuw, nalezen
     'c.feeding.o2': "Lo dejas para que lo vea el siguiente turno.", // nieuw, nalezen
     'c.feeding.o3': "Das agua a los terneros mañana por la mañana.", // nieuw, nalezen
     'c.feeding.w': "Los animales sin agua sufren en pocas horas. Un mensaje corto antes de irte hace que alguien lo arregle hoy.", // nieuw, nalezen
@@ -5484,9 +5484,9 @@ const t: CultureTranslation = {
     's.mucking.2': "No entres nunca en la fosa de purines.", // nieuw, nalezen
     's.mucking.3': "Cuidado, el tractor va marcha atrás.", // nieuw, nalezen
     'c.mucking.q': "¿Por qué están abiertas todas las puertas?", // nieuw, nalezen
-    'c.mucking.a': "Estamos mezclando el purín. Entonces sale un gas peligroso.", // nieuw, nalezen
+    'c.mucking.a': "Vamos a mezclar el purín. Entonces sale un gas peligroso. Quédate fuera.", // nieuw, nalezen
     'c.mucking': "Gas del purín: no entres", // nieuw, nalezen
-    'c.mucking.b': "El purín suelta gases. Algunos no tienen olor, y pueden hacer que te desmayes en segundos. No entres nunca en una fosa de purines, un depósito de purín o un silo cerrado, ni siquiera para ayudar a alguien. Cuando se mezcla el purín, quédate fuera del establo, y abre las puertas. ¿Alguien se cae cerca del purín? No entres a buscarlo: pide ayuda. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.mucking.b': "El purín suelta gases. Algunos no tienen olor, y pueden hacer que te desmayes en segundos. No entres nunca en una fosa de purines, un depósito de purín o un silo cerrado, ni siquiera para ayudar a alguien. Antes de mezclar el purín, abre las puertas y sal del establo. Quédate fuera hasta que termine. ¿Alguien se cae cerca del purín? No entres a buscarlo: pide ayuda. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
     'c.mucking.p': "Hay alguien en el suelo junto a la fosa de purines. ¡Llama al 112!", // nieuw, nalezen
     'c.mucking.s': "A un compañero se le cae el móvil en la fosa de purines. Te pide que le sujetes la escalera mientras él baja. ¿Qué haces?", // nieuw, nalezen
     'c.mucking.o1': "Dices que no, y avisas a tu encargado.", // nieuw, nalezen
@@ -5546,7 +5546,7 @@ const t: CultureTranslation = {
     's.kennel.3': "Cierra bien la puerta de la jaula.", // nieuw, nalezen
     'c.kennel.q': "¿Qué perro tiene que salir todavía?", // nieuw, nalezen
     'c.kennel.a': "Max. Usa una correa corta, que tira mucho.", // nieuw, nalezen
-    'c.kennel': "Cierra cada puerta, y revísala dos veces", // nieuw, nalezen
+    'c.kennel': "Cierra cada puerta, revísala dos veces", // nieuw, nalezen
     'c.kennel.b': "Un animal que se escapa puede perderse, herirse en la carretera o pelearse con otro animal. Cierra cada jaula, perrera y portón detrás de ti, también cuando solo te vas un momento. Revísalo dos veces: ¿el cierre está bien cerrado de verdad? ¿Se ha escapado un animal? Avisa enseguida a un compañero, y no corras detrás de él: muchas veces eso hace que huya. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
     'c.kennel.p': "¡Se ha escapado un perro!", // nieuw, nalezen
     'c.kennel.s': "Llevas a un perro de vuelta a su perrera. Suena el teléfono en la oficina. ¿Qué haces?", // nieuw, nalezen
@@ -5567,8 +5567,8 @@ const t: CultureTranslation = {
     'c.animalsafe.q': "¿Puedo acariciar al gato?", // nieuw, nalezen
     'c.animalsafe.a': "Mejor no. Tiene miedo y araña enseguida.", // nieuw, nalezen
     'c.animalsafe': "Mordedura o arañazo: avísalo siempre", // nieuw, nalezen
-    'c.animalsafe.b': "Hasta un animal amable puede morder, arañar o dar coces cuando tiene miedo o dolor. Muévete con calma, habla bajo, y acércate por un lado, nunca por detrás. ¿Te ha mordido o arañado un animal? Lava la herida con agua y jabón, y avisa a tu encargado. Una herida pequeña se puede infectar, así que ve al médico si se hincha, duele o se pone roja. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
-    'c.animalsafe.p': "Me han mordido. Ya lo he limpiado.", // nieuw, nalezen
+    'c.animalsafe.b': "Hasta un animal amable puede morder, arañar o dar coces cuando tiene miedo o dolor. Muévete con calma, habla bajo, y acércate por un lado, nunca por detrás. ¿Te ha mordido o arañado un animal? Lava la herida con agua y jabón, y avisa a tu encargado. ¿El mordisco ha atravesado la piel? Llama al médico el mismo día. Un arañazo: ve al médico si se hincha, duele o se pone rojo. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.animalsafe.p': "Me han mordido. He lavado la herida.", // nieuw, nalezen
     'c.animalsafe.s': "Un gato te araña la mano. Sangra un poco. Tienes mucho trabajo. ¿Qué haces?", // nieuw, nalezen
     'c.animalsafe.o1': "La lavas bien, y avisas a tu encargado.", // nieuw, nalezen
     'c.animalsafe.o2': "No haces caso, solo es un arañazo.", // nieuw, nalezen
@@ -5582,10 +5582,10 @@ const t: CultureTranslation = {
     'w.apartzetten': "separar", // nieuw, nalezen
     'w.gedrag': "el comportamiento", // nieuw, nalezen
     's.sickanimal.1': "Este perro cojea.", // nieuw, nalezen
-    's.sickanimal.2': "El gato no come. Llamo al veterinario.", // nieuw, nalezen
+    's.sickanimal.2': "El gato no come. ¿Tiene que venir el veterinario?", // nieuw, nalezen
     's.sickanimal.3': "Separa al animal enfermo.", // nieuw, nalezen
     'c.sickanimal.q': "¿Qué le pasa a Bello?", // nieuw, nalezen
-    'c.sickanimal.a': "No come y está tumbado todo el día. Lo he apuntado.", // nieuw, nalezen
+    'c.sickanimal.a': "No come y está tumbado sin moverse todo el día. Lo he apuntado.", // nieuw, nalezen
     'c.sickanimal': "Di lo que ves", // nieuw, nalezen
     'c.sickanimal.b': "Ves a los animales todos los días, así que muchas veces notas tú antes que nadie que algo va mal. ¿Un animal come menos, cojea, se queda quieto o se comporta de otra forma? Apunta lo que ves, qué animal es y desde cuándo. Avisa a tu encargado o al veterinario. Nunca des medicamentos por tu cuenta, ni siquiera un medicamento que ayudó a otro animal. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
     'c.sickanimal.p': "El número 12 no come desde esta mañana.", // nieuw, nalezen
@@ -5630,7 +5630,7 @@ const t: CultureTranslation = {
     'c.buffet.a': "Sí, traigo ahora mismo una cafetera nueva.", // nieuw, nalezen
     'c.buffet': "Primero los huéspedes, también en el pasillo", // nieuw, nalezen
     'c.buffet.b': "En un hotel, los huéspedes van primero: en el pasillo, en el ascensor y en el bufé. Detente, hazte a un lado y salúdalos: “Goedemorgen”. No hables alto con tus compañeros ni por teléfono donde los huéspedes te puedan oír. Mantén el bufé lleno y ordenado, y retira enseguida los platos vacíos. No comas del bufé, a no ser que tu encargado diga que puedes. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
-    'c.buffet.p': "Buenos días. Lo relleno ahora mismo.", // nieuw, nalezen
+    'c.buffet.p': "Buenos días. Pase usted primero.", // nieuw, nalezen
     'c.buffet.s': "Llevas una bandeja llena por un pasillo estrecho. Viene un huésped hacia ti. ¿Qué haces?", // nieuw, nalezen
     'c.buffet.o1': "Te paras, te apartas y saludas al huésped.", // nieuw, nalezen
     'c.buffet.o2': "Sigues rápido, la bandeja pesa mucho.", // nieuw, nalezen
@@ -5650,12 +5650,12 @@ const t: CultureTranslation = {
     'c.linen.a': "Tiene una mancha. Eso no se lo damos a un huésped.", // nieuw, nalezen
     'c.linen': "La ropa mojada pesa mucho", // nieuw, nalezen
     'c.linen.b': "Una carga de sábanas y toallas mojadas puede pesar más de lo que crees. Usa el carro, y no lo llenes demasiado: tienes que poder ver por encima. Dobla las rodillas cuando saques ropa de una máquina. Nunca metas la mano en una máquina que todavía gira. Una sábana con una mancha o un agujero va en una bolsa aparte, no vuelve a una habitación. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
-    'c.linen.p': "¿Me ayudas un momento? Este carro pesa demasiado.", // nieuw, nalezen
+    'c.linen.p': "El carro está demasiado lleno. Voy dos veces.", // nieuw, nalezen
     'c.linen.s': "El carro de la ropa está muy lleno y no puedes ver por encima. El ascensor está al final del pasillo. ¿Qué haces?", // nieuw, nalezen
     'c.linen.o1': "Quitas una parte, y haces dos viajes.", // nieuw, nalezen
     'c.linen.o2': "Lo empujas igual, despacio y con cuidado.", // nieuw, nalezen
     'c.linen.o3': "Tiras de él detrás de ti para ver.", // nieuw, nalezen
-    'c.linen.w': "Un carro que no te deja ver puede chocar con un huésped o un compañero. Dos viajes llevan unos minutos; un accidente lleva mucho más.", // nieuw, nalezen
+    'c.linen.w': "Un carro que no te deja ver puede chocar con un huésped o un compañero. Tirar de él no es mejor: es malo para la espalda, y no ves lo que hay detrás de ti. Dos viajes llevan unos minutos; un accidente lleva mucho más.", // nieuw, nalezen
     'l.knock': "Primero llama a la puerta", // nieuw, nalezen
     'w.aankloppen': "llamar a la puerta", // nieuw, nalezen
     'w.nietstoren': "no molestar", // nieuw, nalezen
@@ -5665,7 +5665,7 @@ const t: CultureTranslation = {
     'w.later': "más tarde", // nieuw, nalezen
     's.knock.1': "Llama dos veces, y di quién eres.", // nieuw, nalezen
     's.knock.2': "¿Pone “no molestar” en la puerta? Entonces no entres.", // nieuw, nalezen
-    's.knock.3': "Mi tarjeta llave no funciona en esta habitación.", // nieuw, nalezen
+    's.knock.3': "Mi tarjeta llave no funciona en esta puerta.", // nieuw, nalezen
     'c.knock.q': "¿Puede limpiar mi habitación más tarde?", // nieuw, nalezen
     'c.knock.a': "Claro. ¿A qué hora le viene bien?", // nieuw, nalezen
     'c.knock': "Llama, espera, di quién eres", // nieuw, nalezen
@@ -5713,10 +5713,10 @@ const t: CultureTranslation = {
     'c.campsite.b': "En un camping o un parque de vacaciones, los clientes están relajados, y a veces hacen ruido. Sé amable, pero las normas de la casa valen para todos: silencio por la noche, nada de coches en el césped, la basura en los contenedores. No te metas en una discusión. Explica la norma con calma, y llama a un compañero o a seguridad si un cliente no hace caso. De noche, nunca vayas por tu cuenta a un grupo ruidoso. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
     'c.campsite.p': "¿Podría bajar un poco la música? Ya es hora de silencio.", // nieuw, nalezen
     'c.campsite.s': "A las once y media de la noche, un grupo de clientes pone música alta. Otros clientes se quejan contigo. ¿Qué haces?", // nieuw, nalezen
-    'c.campsite.o1': "Pides amablemente, y si no, llamas a seguridad.", // nieuw, nalezen
+    'c.campsite.o1': "Vas con un compañero, y pides amablemente.", // nieuw, nalezen
     'c.campsite.o2': "Vas allí y les apagas tú la música.", // nieuw, nalezen
     'c.campsite.o3': "Esperas: seguro que paran ellos solos.", // nieuw, nalezen
-    'c.campsite.w': "Una pregunta amable muchas veces funciona. Si no, se encarga seguridad: es su trabajo, no una pelea tuya.", // nieuw, nalezen
+    'c.campsite.w': "Una pregunta amable muchas veces funciona, y con un compañero tienes apoyo. Si sigue, se encarga seguridad: es su trabajo, no una pelea tuya.", // nieuw, nalezen
     'l.themepark': "En la atracción", // nieuw, nalezen
     'w.attractie': "la atracción", // nieuw, nalezen
     'w.wachtrij': "la cola", // nieuw, nalezen
@@ -5770,13 +5770,13 @@ const t: CultureTranslation = {
     'c.lostchild.q': "¡Ya no veo a mi hijo!", // nieuw, nalezen
     'c.lostchild.a': "Mantenga la calma. ¿Qué lleva puesto? Lo aviso enseguida.", // nieuw, nalezen
     'c.lostchild': "Un niño perdido: quédate, describe, avisa", // nieuw, nalezen
-    'c.lostchild.b': "Un niño perdido tiene miedo. Quédate con el niño, agáchate a su altura y habla con calma. No te vayas con el niño por tu cuenta, y nunca salgas del parque o del recinto. Llama por radio al punto de encuentro o a tu encargado. Di cómo es el niño: edad, ropa, color del pelo. Si un padre o una madre busca a un niño, pregunta lo mismo, y avísalo enseguida. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.lostchild.b': "Un niño perdido tiene miedo. Quédate con el niño, agáchate a su altura y habla con calma. Primero avisa: llama por radio al punto de encuentro o a tu encargado. Después haz lo que te digan: muchas veces llevas al niño al punto de encuentro, por caminos con mucha gente. Nunca salgas del parque o del recinto con un niño. Di cómo es el niño: edad, ropa, color del pelo. Si un padre o una madre busca a un niño, pregunta lo mismo, y avísalo enseguida. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
     'c.lostchild.p': "He encontrado a un niño, de unos cinco años, con un abrigo rojo.", // nieuw, nalezen
     'c.lostchild.s': "Cerca del tiovivo, una niña pequeña está llorando. No encuentra a su madre. ¿Qué haces?", // nieuw, nalezen
     'c.lostchild.o1': "Te quedas con ella, y llamas al punto de encuentro.", // nieuw, nalezen
     'c.lostchild.o2': "La tomas de la mano y buscas por el parque.", // nieuw, nalezen
     'c.lostchild.o3': "Le dices que espere aquí, y vas a buscar.", // nieuw, nalezen
-    'c.lostchild.w': "Los padres también están buscando. Si te quedas donde estás y avisas, el parque los junta antes.", // nieuw, nalezen
+    'c.lostchild.w': "Los padres también están buscando. Primero avisa: así el parque lo sabe, y manda a los padres al mismo sitio.", // nieuw, nalezen
   },
 };
 

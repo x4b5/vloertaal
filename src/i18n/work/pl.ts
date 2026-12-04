@@ -5471,7 +5471,7 @@ const t: CultureTranslation = {
     'c.feeding.b': "Zwierzę może przez jakiś czas obejść się bez jedzenia, ale nie bez wody. Sprawdzaj każde poidło przy każdym obchodzie, także gdy jest zimno. Poidło jest puste, brudne albo zepsute? Od razu je napełnij albo wyczyść, a o zepsutym powiedz przełożonemu. Zwierzę nie przychodzi jeść? Zapisz to i zgłoś. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.feeding.p': "Poidło jest zepsute. Kto może je naprawić?", // nieuw, nalezen
     'c.feeding.s': "Podczas obchodu widzisz, że poidło w cielętniku nie daje wody. Twoja zmiana kończy się za dziesięć minut. Co robisz?", // nieuw, nalezen
-    'c.feeding.o1': "Zgłoś to przełożonemu przed wyjściem.", // nieuw, nalezen
+    'c.feeding.o1': "Daj im wodę inaczej i powiedz przełożonemu.", // nieuw, nalezen
     'c.feeding.o2': "Zostaw to, następna zmiana to zobaczy.", // nieuw, nalezen
     'c.feeding.o3': "Daj cielętom wodę jutro rano.", // nieuw, nalezen
     'c.feeding.w': "Zwierzęta bez wody cierpią już po kilku godzinach. Krótka wiadomość przed wyjściem sprawi, że ktoś to naprawi jeszcze dziś.", // nieuw, nalezen
@@ -5486,9 +5486,9 @@ const t: CultureTranslation = {
     's.mucking.2': "Nigdy nie wchodź do zbiornika na gnojowicę.", // nieuw, nalezen
     's.mucking.3': "Uwaga, ciągnik cofa.", // nieuw, nalezen
     'c.mucking.q': "Dlaczego wszystkie drzwi są otwarte?", // nieuw, nalezen
-    'c.mucking.a': "Mieszamy gnojowicę. Wtedy wydziela się niebezpieczny gaz.", // nieuw, nalezen
+    'c.mucking.a': "Będziemy mieszać gnojowicę. Wtedy wydziela się niebezpieczny gaz. Zostań na zewnątrz.", // nieuw, nalezen
     'c.mucking': "Gaz z gnojowicy: trzymaj się z daleka", // nieuw, nalezen
-    'c.mucking.b': "Gnojowica wydziela gazy. Niektórych nie czuć, a mogą sprawić, że w kilka sekund stracisz przytomność. Nigdy nie wchodź do zbiornika ani kanału na gnojowicę ani do zamkniętego silosu, nawet żeby komuś pomóc. Kiedy gnojowica jest mieszana, nie wchodź do obory i otwórz drzwi. Ktoś upadł przy gnojowicy? Nie wchodź za nim: wezwij pomoc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.mucking.b': "Gnojowica wydziela gazy. Niektórych nie czuć, a mogą sprawić, że w kilka sekund stracisz przytomność. Nigdy nie wchodź do zbiornika ani kanału na gnojowicę ani do zamkniętego silosu, nawet żeby komuś pomóc. Zanim gnojowica będzie mieszana, otwórz drzwi i wyjdź z obory. Zostań na zewnątrz, aż to się skończy. Ktoś upadł przy gnojowicy? Nie wchodź za nim: wezwij pomoc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.mucking.p': "Ktoś leży przy zbiorniku na gnojowicę. Dzwoń pod 112!", // nieuw, nalezen
     'c.mucking.s': "Kolega upuszcza telefon do zbiornika na gnojowicę. Prosi cię o przytrzymanie drabiny, kiedy on będzie schodził do środka. Co robisz?", // nieuw, nalezen
     'c.mucking.o1': "Odmów i powiedz przełożonemu.", // nieuw, nalezen
@@ -5548,7 +5548,7 @@ const t: CultureTranslation = {
     's.kennel.3': "Dobrze zamknij drzwiczki klatki.", // nieuw, nalezen
     'c.kennel.q': "Który pies musi jeszcze wyjść?", // nieuw, nalezen
     'c.kennel.a': "Max. Weź krótką smycz, on mocno ciągnie.", // nieuw, nalezen
-    'c.kennel': "Każde drzwi sprawdzaj dwa razy", // nieuw, nalezen
+    'c.kennel': "Zamykaj każde drzwi, sprawdzaj dwa razy", // nieuw, nalezen
     'c.kennel.b': "Zwierzę, które ucieknie, może się zgubić, zrobić sobie krzywdę na drodze albo pogryźć się z innym zwierzęciem. Zamykaj za sobą każdą klatkę, kojec i furtkę, także gdy odchodzisz tylko na chwilę. Sprawdź dwa razy: czy zasuwa jest naprawdę zamknięta? Zwierzę uciekło? Od razu powiedz koledze i nie biegnij za nim: często wtedy ucieka jeszcze dalej. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.kennel.p': "Uciekł pies!", // nieuw, nalezen
     'c.kennel.s': "Odprowadzasz psa do jego kojca. W biurze dzwoni telefon. Co robisz?", // nieuw, nalezen
@@ -5569,7 +5569,7 @@ const t: CultureTranslation = {
     'c.animalsafe.q': "Czy mogę pogłaskać kotkę?", // nieuw, nalezen
     'c.animalsafe.a': "Lepiej nie. Boi się i szybko drapie.", // nieuw, nalezen
     'c.animalsafe': "Ugryzienie albo zadrapanie: zawsze zgłoś", // nieuw, nalezen
-    'c.animalsafe.b': "Nawet przyjazne zwierzę może ugryźć, podrapać albo kopnąć, gdy się boi albo coś je boli. Poruszaj się spokojnie, mów cicho i podchodź z boku, nigdy od tyłu. Zwierzę cię ugryzło albo podrapało? Umyj ranę wodą z mydłem i powiedz przełożonemu. Mała rana może się zakazić, więc idź do lekarza, jeśli puchnie, boli albo robi się czerwona. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.animalsafe.b': "Nawet przyjazne zwierzę może ugryźć, podrapać albo kopnąć, gdy się boi albo coś je boli. Poruszaj się spokojnie, mów cicho i podchodź z boku, nigdy od tyłu. Zwierzę cię ugryzło albo podrapało? Umyj ranę wodą z mydłem i powiedz przełożonemu. Ugryzienie przebiło skórę? Zadzwoń do lekarza tego samego dnia. Zadrapanie: idź do lekarza, jeśli puchnie, boli albo robi się czerwone. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.animalsafe.p': { m: "Zostałem ugryziony. Umyłem ranę.", f: "Zostałam ugryziona. Umyłam ranę.", x: "Ugryzło mnie zwierzę. Rana jest już umyta." }, // nieuw, nalezen
     'c.animalsafe.s': "Kot drapie cię w rękę. Trochę leci krew. Masz dużo pracy. Co robisz?", // nieuw, nalezen
     'c.animalsafe.o1': "Dobrze to umyj i powiedz przełożonemu.", // nieuw, nalezen
@@ -5584,10 +5584,10 @@ const t: CultureTranslation = {
     'w.apartzetten': "oddzielić (od innych)", // nieuw, nalezen
     'w.gedrag': "zachowanie", // nieuw, nalezen
     's.sickanimal.1': "Ten pies kuleje.", // nieuw, nalezen
-    's.sickanimal.2': "Kot nie je. Dzwonię do weterynarza.", // nieuw, nalezen
+    's.sickanimal.2': "Kot nie je. Czy weterynarz powinien przyjść?", // nieuw, nalezen
     's.sickanimal.3': "Oddziel chore zwierzę od innych.", // nieuw, nalezen
     'c.sickanimal.q': "Co jest z Bello?", // nieuw, nalezen
-    'c.sickanimal.a': { m: "Nie je i cały dzień leży. Zapisałem to.", f: "Nie je i cały dzień leży. Zapisałam to.", x: "Nie je i cały dzień leży. Wszystko jest zapisane." }, // nieuw, nalezen
+    'c.sickanimal.a': { m: "Nie je i cały dzień leży bez ruchu. Zapisałem to.", f: "Nie je i cały dzień leży bez ruchu. Zapisałam to.", x: "Nie je i cały dzień leży bez ruchu. Wszystko jest zapisane." }, // nieuw, nalezen
     'c.sickanimal': "Powiedz, co zauważasz", // nieuw, nalezen
     'c.sickanimal.b': "Widzisz zwierzęta codziennie, więc często wcześniej niż inni zauważasz, że coś jest nie tak. Zwierzę je mniej, kuleje, leży bez ruchu albo zachowuje się inaczej? Zapisz, co widzisz, które to zwierzę i od kiedy. Powiedz o tym przełożonemu albo weterynarzowi. Nigdy nie dawaj leków na własną rękę, nawet takich, które pomogły innemu zwierzęciu. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.sickanimal.p': "Numer 12 nie je od rana.", // nieuw, nalezen
@@ -5632,7 +5632,7 @@ const t: CultureTranslation = {
     'c.buffet.a': "Tak, zaraz przyniosę nowy dzbanek kawy.", // nieuw, nalezen
     'c.buffet': "Goście są pierwsi, także na korytarzu", // nieuw, nalezen
     'c.buffet.b': "W hotelu goście są najważniejsi: na korytarzu, w windzie i przy bufecie. Zatrzymaj się, odsuń się na bok i przywitaj: „Goedemorgen”. Nie rozmawiaj głośno z kolegami ani przez telefon tam, gdzie słyszą cię goście. Dbaj, żeby bufet był pełny i schludny, i od razu zabieraj puste naczynia. Nie jedz z bufetu, chyba że przełożony ci pozwoli. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
-    'c.buffet.p': "Dzień dobry. Zaraz uzupełnię.", // nieuw, nalezen
+    'c.buffet.p': "Dzień dobry. Proszę przodem.", // nieuw, nalezen
     'c.buffet.s': "Niesiesz pełną tacę wąskim korytarzem. Z naprzeciwka idzie gość. Co robisz?", // nieuw, nalezen
     'c.buffet.o1': "Zatrzymaj się, odsuń i przywitaj gościa.", // nieuw, nalezen
     'c.buffet.o2': "Idź szybko dalej, taca jest ciężka.", // nieuw, nalezen
@@ -5652,12 +5652,12 @@ const t: CultureTranslation = {
     'c.linen.a': "Jest na nim plama. Tego nie dajemy gościowi.", // nieuw, nalezen
     'c.linen': "Mokre pranie jest ciężkie", // nieuw, nalezen
     'c.linen.b': "Mokre prześcieradła i ręczniki mogą ważyć więcej, niż myślisz. Używaj wózka i nie ładuj go za wysoko: musisz widzieć, co jest przed tobą. Uginaj kolana, kiedy wyjmujesz pranie z maszyny. Nigdy nie wkładaj ręki do maszyny, która jeszcze się obraca. Prześcieradło z plamą albo dziurą idzie do osobnego worka, a nie z powrotem do pokoju. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
-    'c.linen.p': "Możesz mi na chwilę pomóc? Ten wózek jest za ciężki.", // nieuw, nalezen
+    'c.linen.p': "Wózek jest za pełny. Pójdę dwa razy.", // nieuw, nalezen
     'c.linen.s': "Wózek z praniem jest bardzo pełny i nie widzisz nic przed sobą. Winda jest na końcu korytarza. Co robisz?", // nieuw, nalezen
     'c.linen.o1': "Zdejmij część i zrób dwa kursy.", // nieuw, nalezen
     'c.linen.o2': "Pchaj mimo to, powoli i ostrożnie.", // nieuw, nalezen
     'c.linen.o3': "Ciągnij go za sobą, żeby widzieć.", // nieuw, nalezen
-    'c.linen.w': "Wózek, zza którego nic nie widzisz, może uderzyć gościa albo kolegę. Dwa kursy to kilka minut; wypadek zajmuje dużo więcej czasu.", // nieuw, nalezen
+    'c.linen.w': "Wózek, zza którego nic nie widzisz, może uderzyć gościa albo kolegę. Ciągnięcie go nie jest lepsze: szkodzi plecom i nie widzisz, co jest za tobą. Dwa kursy to kilka minut; wypadek zajmuje dużo więcej czasu.", // nieuw, nalezen
     'l.knock': "Najpierw zapukaj", // nieuw, nalezen
     'w.aankloppen': "pukać (do drzwi)", // nieuw, nalezen
     'w.nietstoren': "nie przeszkadzać", // nieuw, nalezen
@@ -5667,7 +5667,7 @@ const t: CultureTranslation = {
     'w.later': "później", // nieuw, nalezen
     's.knock.1': "Zapukaj dwa razy i powiedz, kim jesteś.", // nieuw, nalezen
     's.knock.2': "Na drzwiach wisi „Nie przeszkadzać”? To nie wchodź.", // nieuw, nalezen
-    's.knock.3': "Moja karta-klucz nie otwiera tego pokoju.", // nieuw, nalezen
+    's.knock.3': "Moja karta-klucz nie otwiera tych drzwi.", // nieuw, nalezen
     'c.knock.q': { m: "Czy może pan posprzątać mój pokój później?", f: "Czy może pani posprzątać mój pokój później?", x: "Czy można posprzątać mój pokój później?" }, // nieuw, nalezen
     'c.knock.a': "Oczywiście. Jaka godzina panu/pani odpowiada?", // nieuw, nalezen
     'c.knock': "Zapukaj, poczekaj, przedstaw się", // nieuw, nalezen
@@ -5715,10 +5715,10 @@ const t: CultureTranslation = {
     'c.campsite.b': "Na kempingu albo w parku wakacyjnym goście są wyluzowani, a czasem głośni. Zachowuj się uprzejmie, ale regulamin obowiązuje wszystkich: w nocy cisza, żadnych samochodów na trawie, śmieci do kontenerów. Nie wdawaj się w kłótnię. Spokojnie wyjaśnij zasadę, a jeśli gość nie słucha, wezwij kolegę albo ochronę. Nigdy nie podchodź w nocy w pojedynkę do głośnej grupy. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.campsite.p': "Czy może pan/pani trochę ściszyć muzykę? Jest cisza nocna.", // nieuw, nalezen
     'c.campsite.s': "O wpół do dwunastej w nocy grupa gości puszcza głośną muzykę. Inni goście skarżą się tobie. Co robisz?", // nieuw, nalezen
-    'c.campsite.o1': "Poproś grzecznie, a jak nie pomoże, wezwij ochronę.", // nieuw, nalezen
+    'c.campsite.o1': "Idź tam z kolegą i poproś grzecznie.", // nieuw, nalezen
     'c.campsite.o2': "Wyłącz im muzykę samodzielnie, bez pytania.", // nieuw, nalezen
     'c.campsite.o3': "Poczekaj, w końcu sami przestaną.", // nieuw, nalezen
-    'c.campsite.w': "Miła prośba często działa. Jeśli nie, przejmuje ochrona: to jej praca, a nie twoja walka.", // nieuw, nalezen
+    'c.campsite.w': "Miła prośba często działa, a z kolegą nie działasz w pojedynkę. Jeśli hałas trwa dalej, przejmuje ochrona: to jej praca, a nie twoja walka.", // nieuw, nalezen
     'l.themepark': "Przy atrakcji", // nieuw, nalezen
     'w.attractie': "atrakcja", // nieuw, nalezen
     'w.wachtrij': "kolejka", // nieuw, nalezen
@@ -5772,13 +5772,13 @@ const t: CultureTranslation = {
     'c.lostchild.q': "Nie widzę już mojego syna!", // nieuw, nalezen
     'c.lostchild.a': "Proszę zachować spokój. W co jest ubrany? Zaraz to zgłoszę.", // nieuw, nalezen
     'c.lostchild': "Zgubione dziecko: zostań, opisz, zgłoś", // nieuw, nalezen
-    'c.lostchild.b': "Zgubione dziecko się boi. Zostań z dzieckiem, zniż się do jego wzrostu i mów spokojnie. Nie odchodź nigdzie z dzieckiem w pojedynkę i nigdy nie wychodź z parku ani z terenu. Wezwij przez radio punkt spotkań albo przełożonego. Powiedz, jak wygląda dziecko: wiek, ubranie, kolor włosów. Jeśli rodzic szuka dziecka, zapytaj o to samo i od razu to zgłoś. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.lostchild.b': "Zgubione dziecko się boi. Zostań z dzieckiem, zniż się do jego wzrostu i mów spokojnie. Najpierw to zgłoś: wezwij przez radio punkt spotkań albo przełożonego. Potem zrób to, co ci powiedzą: często prowadzisz dziecko do punktu spotkań ruchliwymi ścieżkami. Nigdy nie wychodź z dzieckiem z parku ani z terenu. Powiedz, jak wygląda dziecko: wiek, ubranie, kolor włosów. Jeśli rodzic szuka dziecka, zapytaj o to samo i od razu to zgłoś. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.lostchild.p': { m: "Znalazłem dziecko, chłopca w wieku około pięciu lat, w czerwonej kurtce.", f: "Znalazłam dziecko, chłopca w wieku około pięciu lat, w czerwonej kurtce.", x: "Jest tu zgubione dziecko, chłopiec w wieku około pięciu lat, w czerwonej kurtce." }, // nieuw, nalezen
     'c.lostchild.s': "Przy karuzeli płacze mała dziewczynka. Nie może znaleźć mamy. Co robisz?", // nieuw, nalezen
     'c.lostchild.o1': "Zostań z nią i wezwij punkt spotkań.", // nieuw, nalezen
     'c.lostchild.o2': "Weź ją za rękę i szukaj po parku.", // nieuw, nalezen
     'c.lostchild.o3': "Każ jej tu czekać i idź szukać.", // nieuw, nalezen
-    'c.lostchild.w': "Rodzice też szukają. Jeśli zostaniesz na miejscu i to zgłosisz, park najszybciej ich połączy.", // nieuw, nalezen
+    'c.lostchild.w': "Rodzice też szukają. Najpierw to zgłoś: wtedy park wie i wysyła rodziców w to samo miejsce.", // nieuw, nalezen
   },
 };
 

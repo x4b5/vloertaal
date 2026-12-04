@@ -370,7 +370,7 @@ const t: CultureTranslation = {
     'c.athome.a.why': "Питат колко още: около час, и накрая всичко е подредено.", // nieuw, nalezen
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
     'c.feeding.a.why': "Питат дали са нахранени: да, и поилките са проверени.", // nieuw, nalezen
-    'c.mucking.a.why': "Питат защо вратите са отворени: разбъркването отделя газ.", // nieuw, nalezen
+    'c.mucking.a.why': "Питат защо вратите са отворени: разбъркването отделя газ, затова стой навън.", // nieuw, nalezen
     'c.milking.a.why': "Питат коя крава: номерът, и млякото ѝ не отива в танка.", // nieuw, nalezen
     'c.farmhygiene.a.why': "Питат дали приятел може да погледне: не, и защо.", // nieuw, nalezen
     'c.kennel.a.why': "Питат кое куче: името и коя каишка да се вземе.", // nieuw, nalezen

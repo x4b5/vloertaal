@@ -370,7 +370,7 @@ const t: CultureTranslation = {
     'c.athome.a.why': "Te întreabă cât mai durează: cam o oră și ordine la final.", // nieuw, nalezen
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
     'c.feeding.a.why': "Te întreabă dacă i-ai hrănit: da, și adăpătorile verificate.", // nieuw, nalezen
-    'c.mucking.a.why': "Te întreabă de ce sunt ușile deschise: amestecarea eliberează gaz.", // nieuw, nalezen
+    'c.mucking.a.why': "Te întreabă de ce sunt ușile deschise: amestecarea eliberează gaz, așa că stai afară.", // nieuw, nalezen
     'c.milking.a.why': "Te întreabă care vacă: numărul, și laptele ei nu intră în tanc.", // nieuw, nalezen
     'c.farmhygiene.a.why': "Te întreabă dacă un prieten se poate uita: nu, și de ce.", // nieuw, nalezen
     'c.kennel.a.why': "Te întreabă ce câine: numele și ce lesă să iei.", // nieuw, nalezen

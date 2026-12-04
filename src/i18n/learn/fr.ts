@@ -368,7 +368,7 @@ const t: CultureTranslation = {
     'c.athome.a.why': "On te demande combien de temps : environ une heure, et tout bien rangé à la fin.", // nieuw, nalezen
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
     'c.feeding.a.why': "On te demande s’ils ont mangé : oui, et les abreuvoirs vérifiés.", // nieuw, nalezen
-    'c.mucking.a.why': "On te demande pourquoi les portes sont ouvertes : mélanger dégage du gaz.", // nieuw, nalezen
+    'c.mucking.a.why': "On te demande pourquoi les portes sont ouvertes : mélanger dégage du gaz, alors reste dehors.", // nieuw, nalezen
     'c.milking.a.why': "On te demande quelle vache : le numéro, et son lait reste à part.", // nieuw, nalezen
     'c.farmhygiene.a.why': "On te demande si un ami peut regarder : non, et pourquoi.", // nieuw, nalezen
     'c.kennel.a.why': "On te demande quel chien : le nom, et quelle laisse prendre.", // nieuw, nalezen

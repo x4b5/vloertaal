@@ -5469,7 +5469,7 @@ const t: CultureTranslation = {
     'c.feeding.b': "Um animal aguenta algum tempo sem comida, mas não sem água. Olha para todos os bebedouros em cada ronda, também quando está frio. Um bebedouro está vazio, sujo ou estragado? Enche-o ou limpa-o logo, e avisa o teu chefe se estiver estragado. Um animal não vem comer? Aponta isso e diz. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.feeding.p': "O bebedouro está estragado. Quem o pode arranjar?", // nieuw, nalezen
     'c.feeding.s': "Na tua ronda, vês que um bebedouro no estábulo dos vitelos não dá água. O teu turno acaba daqui a dez minutos. O que fazes?", // nieuw, nalezen
-    'c.feeding.o1': "Avisas o teu chefe antes de ires para casa.", // nieuw, nalezen
+    'c.feeding.o1': "Dás-lhes água de outro modo e avisas o chefe.", // nieuw, nalezen
     'c.feeding.o2': "Deixas para o turno seguinte ver.", // nieuw, nalezen
     'c.feeding.o3': "Dás água aos vitelos amanhã de manhã.", // nieuw, nalezen
     'c.feeding.w': "Os animais sem água sofrem em poucas horas. Uma mensagem curta antes de saíres garante que alguém o arranja hoje.", // nieuw, nalezen
@@ -5484,9 +5484,9 @@ const t: CultureTranslation = {
     's.mucking.2': "Nunca entres na fossa de chorume.", // nieuw, nalezen
     's.mucking.3': "Cuidado, o trator está a fazer marcha-atrás.", // nieuw, nalezen
     'c.mucking.q': "Porque é que as portas estão todas abertas?", // nieuw, nalezen
-    'c.mucking.a': "Estamos a misturar o chorume. Nessa altura sai um gás perigoso.", // nieuw, nalezen
+    'c.mucking.a': "Vamos misturar o chorume. Nessa altura sai um gás perigoso. Fica lá fora.", // nieuw, nalezen
     'c.mucking': "Gás do chorume: fica fora", // nieuw, nalezen
-    'c.mucking.b': "O chorume liberta gases. Alguns não têm cheiro, e podem fazer-te desmaiar em segundos. Nunca entres numa fossa de chorume, num tanque de chorume ou num silo fechado, nem sequer para ajudar alguém. Quando se mistura o chorume, fica fora do estábulo, e abre as portas. Alguém cai perto do chorume? Não entres atrás dessa pessoa: pede ajuda. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.mucking.b': "O chorume liberta gases. Alguns não têm cheiro, e podem fazer-te desmaiar em segundos. Nunca entres numa fossa de chorume, num tanque de chorume ou num silo fechado, nem sequer para ajudar alguém. Antes de se misturar o chorume, abre as portas e sai do estábulo. Fica lá fora até acabar. Alguém cai perto do chorume? Não entres atrás dessa pessoa: pede ajuda. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.mucking.p': "Está alguém caído junto à fossa de chorume. Liga para o 112!", // nieuw, nalezen
     'c.mucking.s': "Um colega deixa cair o telemóvel na fossa de chorume. Pede-te para segurares a escada enquanto ele desce. O que fazes?", // nieuw, nalezen
     'c.mucking.o1': "Dizes que não, e avisas o teu chefe.", // nieuw, nalezen
@@ -5546,7 +5546,7 @@ const t: CultureTranslation = {
     's.kennel.3': "Fecha bem a porta da jaula.", // nieuw, nalezen
     'c.kennel.q': "Que cão ainda tem de ir à rua?", // nieuw, nalezen
     'c.kennel.a': "O Max. Leva uma trela curta, ele puxa muito.", // nieuw, nalezen
-    'c.kennel': "Fecha cada porta, e verifica duas vezes", // nieuw, nalezen
+    'c.kennel': "Fecha cada porta, verifica-a duas vezes", // nieuw, nalezen
     'c.kennel.b': "Um animal que foge pode perder-se, magoar-se na estrada ou lutar com outro animal. Fecha cada jaula, canil e portão atrás de ti, também quando sais só por um momento. Verifica duas vezes: o trinco está mesmo fechado? Fugiu algum animal? Avisa logo um colega, e não corras atrás dele: muitas vezes isso fá-lo fugir. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.kennel.p': "Fugiu um cão!", // nieuw, nalezen
     'c.kennel.s': "Levas um cão de volta para o canil. O telefone toca no escritório. O que fazes?", // nieuw, nalezen
@@ -5567,8 +5567,8 @@ const t: CultureTranslation = {
     'c.animalsafe.q': "Posso fazer festas ao gato?", // nieuw, nalezen
     'c.animalsafe.a': "É melhor não. Tem medo e arranha depressa.", // nieuw, nalezen
     'c.animalsafe': "Uma dentada ou um arranhão: diz sempre", // nieuw, nalezen
-    'c.animalsafe.b': "Até um animal simpático pode morder, arranhar ou dar coices quando tem medo ou dores. Move-te com calma, fala baixo, e aproxima-te pelo lado, nunca por trás. Um animal mordeu-te ou arranhou-te? Lava a ferida com água e sabão, e avisa o teu chefe. Uma ferida pequena pode infetar, por isso vai ao médico se inchar, doer ou ficar vermelha. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
-    'c.animalsafe.p': { m: "Fui mordido. Já limpei a ferida.", f: "Fui mordida. Já limpei a ferida.", x: "Um animal mordeu-me. Já limpei a ferida." }, // nieuw, nalezen
+    'c.animalsafe.b': "Até um animal simpático pode morder, arranhar ou dar coices quando tem medo ou dores. Move-te com calma, fala baixo, e aproxima-te pelo lado, nunca por trás. Um animal mordeu-te ou arranhou-te? Lava a ferida com água e sabão, e avisa o teu chefe. A dentada atravessou a pele? Liga ao médico no mesmo dia. Um arranhão: vai ao médico se inchar, doer ou ficar vermelho. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.animalsafe.p': { m: "Fui mordido. Já lavei a ferida.", f: "Fui mordida. Já lavei a ferida.", x: "Um animal mordeu-me. Já lavei a ferida." }, // nieuw, nalezen
     'c.animalsafe.s': "Um gato arranha-te a mão. Sangra um pouco. Tens muito trabalho. O que fazes?", // nieuw, nalezen
     'c.animalsafe.o1': "Lavas bem, e avisas o teu chefe.", // nieuw, nalezen
     'c.animalsafe.o2': "Ignoras, é só um arranhão.", // nieuw, nalezen
@@ -5582,10 +5582,10 @@ const t: CultureTranslation = {
     'w.apartzetten': "separar", // nieuw, nalezen
     'w.gedrag': "o comportamento", // nieuw, nalezen
     's.sickanimal.1': "Este cão está a coxear.", // nieuw, nalezen
-    's.sickanimal.2': "O gato não come. Vou ligar ao veterinário.", // nieuw, nalezen
+    's.sickanimal.2': "O gato não come. O veterinário deve vir?", // nieuw, nalezen
     's.sickanimal.3': "Separa o animal doente.", // nieuw, nalezen
     'c.sickanimal.q': "O que é que o Bello tem?", // nieuw, nalezen
-    'c.sickanimal.a': "Não come e passa o dia todo deitado. Já apontei isso.", // nieuw, nalezen
+    'c.sickanimal.a': "Não come e passa o dia todo deitado, sem se mexer. Já apontei isso.", // nieuw, nalezen
     'c.sickanimal': "Diz o que vês", // nieuw, nalezen
     'c.sickanimal.b': "Vês os animais todos os dias, por isso muitas vezes és tu que reparas primeiro que alguma coisa está mal. Um animal come menos, coxeia, fica quieto ou porta-se de outra maneira? Aponta o que vês, que animal é e desde quando. Avisa o teu chefe ou o veterinário. Nunca dês medicamentos por tua conta, nem mesmo um medicamento que ajudou outro animal. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.sickanimal.p': "O número 12 não come desde esta manhã.", // nieuw, nalezen
@@ -5630,7 +5630,7 @@ const t: CultureTranslation = {
     'c.buffet.a': "Sim, trago já uma cafeteira nova.", // nieuw, nalezen
     'c.buffet': "Primeiro os hóspedes, também no corredor", // nieuw, nalezen
     'c.buffet.b': "Num hotel, os hóspedes vêm primeiro: no corredor, no elevador e no buffet. Para, afasta-te e cumprimenta-os: \"Goedemorgen\". Não fales alto com colegas nem ao telefone onde os hóspedes te possam ouvir. Mantém o buffet cheio e arrumado, e tira logo os pratos vazios. Não comas do buffet, a não ser que o teu chefe diga que podes. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
-    'c.buffet.p': "Bom dia. Vou já repor.", // nieuw, nalezen
+    'c.buffet.p': "Bom dia. Faça favor, passe primeiro.", // nieuw, nalezen
     'c.buffet.s': "Levas um tabuleiro cheio por um corredor estreito. Vem um hóspede na tua direção. O que fazes?", // nieuw, nalezen
     'c.buffet.o1': "Paras, afastas-te e cumprimentas o hóspede.", // nieuw, nalezen
     'c.buffet.o2': "Continuas depressa, o tabuleiro é pesado.", // nieuw, nalezen
@@ -5650,12 +5650,12 @@ const t: CultureTranslation = {
     'c.linen.a': "Tem uma mancha. Isso não damos a um hóspede.", // nieuw, nalezen
     'c.linen': "A roupa molhada pesa muito", // nieuw, nalezen
     'c.linen.b': "Uma carga de lençóis e toalhas molhados pode pesar mais do que pensas. Usa o carrinho, e não o enchas demasiado: tens de conseguir ver por cima. Dobra os joelhos quando tiras roupa de uma máquina. Nunca metas a mão numa máquina que ainda está a rodar. Um lençol com uma mancha ou um buraco vai para um saco à parte, não volta para um quarto. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
-    'c.linen.p': "Podes ajudar-me um momento? Este carrinho é pesado demais.", // nieuw, nalezen
+    'c.linen.p': "O carrinho está cheio demais. Vou duas vezes.", // nieuw, nalezen
     'c.linen.s': "O carrinho da roupa está muito cheio e não consegues ver por cima. O elevador fica ao fundo do corredor. O que fazes?", // nieuw, nalezen
     'c.linen.o1': "Tiras uma parte, e fazes duas viagens.", // nieuw, nalezen
     'c.linen.o2': "Empurras na mesma, devagar e com cuidado.", // nieuw, nalezen
     'c.linen.o3': "Puxas o carrinho atrás de ti para veres.", // nieuw, nalezen
-    'c.linen.w': "Um carrinho que não te deixa ver pode bater num hóspede ou num colega. Duas viagens levam uns minutos; um acidente leva muito mais.", // nieuw, nalezen
+    'c.linen.w': "Um carrinho que não te deixa ver pode bater num hóspede ou num colega. Puxá-lo não é melhor: faz mal às costas, e não vês o que está atrás de ti. Duas viagens levam uns minutos; um acidente leva muito mais.", // nieuw, nalezen
     'l.knock': "Primeiro, bate à porta", // nieuw, nalezen
     'w.aankloppen': "bater à porta", // nieuw, nalezen
     'w.nietstoren': "não incomodar", // nieuw, nalezen
@@ -5665,7 +5665,7 @@ const t: CultureTranslation = {
     'w.later': "mais tarde", // nieuw, nalezen
     's.knock.1': "Bate duas vezes, e diz quem és.", // nieuw, nalezen
     's.knock.2': "Na porta diz \"não incomodar\"? Então não entres.", // nieuw, nalezen
-    's.knock.3': "O meu cartão não funciona neste quarto.", // nieuw, nalezen
+    's.knock.3': "O meu cartão não funciona nesta porta.", // nieuw, nalezen
     'c.knock.q': "Pode limpar o meu quarto mais tarde?", // nieuw, nalezen
     'c.knock.a': "Claro. A que horas lhe dá jeito?", // nieuw, nalezen
     'c.knock': "Bate, espera, diz quem és", // nieuw, nalezen
@@ -5713,10 +5713,10 @@ const t: CultureTranslation = {
     'c.campsite.b': "Num parque de campismo ou de férias, os clientes estão descontraídos, e às vezes fazem barulho. Sê amável, mas as regras da casa valem para todos: silêncio à noite, nada de carros na relva, o lixo nos contentores. Não entres numa discussão. Explica a regra com calma, e chama um colega ou a segurança se um cliente não ouvir. À noite, nunca vás sem um colega até um grupo barulhento. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.campsite.p': "Podia pôr a música um pouco mais baixa? É hora de silêncio.", // nieuw, nalezen
     'c.campsite.s': "Às onze e meia da noite, um grupo de clientes põe música alta. Outros clientes queixam-se a ti. O que fazes?", // nieuw, nalezen
-    'c.campsite.o1': "Pedes com simpatia, e se não, chamas a segurança.", // nieuw, nalezen
+    'c.campsite.o1': "Vais lá com um colega e pedes com simpatia.", // nieuw, nalezen
     'c.campsite.o2': "Vais lá e desligas tu a música deles.", // nieuw, nalezen
     'c.campsite.o3': "Esperas, eles acabam por parar sozinhos.", // nieuw, nalezen
-    'c.campsite.w': "Um pedido simpático muitas vezes resulta. Se não resultar, a segurança trata do assunto: é o trabalho deles, não uma luta tua.", // nieuw, nalezen
+    'c.campsite.w': "Um pedido simpático muitas vezes resulta, e com um colega tens apoio. Se continuar, a segurança trata do assunto: é o trabalho deles, não uma luta tua.", // nieuw, nalezen
     'l.themepark': "Na atração", // nieuw, nalezen
     'w.attractie': "a atração", // nieuw, nalezen
     'w.wachtrij': "a fila", // nieuw, nalezen
@@ -5770,13 +5770,13 @@ const t: CultureTranslation = {
     'c.lostchild.q': "Já não vejo o meu filho!", // nieuw, nalezen
     'c.lostchild.a': "Tenha calma. O que é que ele tem vestido? Vou avisar já.", // nieuw, nalezen
     'c.lostchild': "Criança perdida: fica, descreve, chama", // nieuw, nalezen
-    'c.lostchild.b': "Uma criança perdida tem medo. Fica com a criança, baixa-te à altura dela e fala com calma. Não vás a lado nenhum com a criança por tua conta, e nunca saias do parque ou do recinto. Chama o ponto de encontro ou o teu chefe pelo rádio. Diz como é a criança: idade, roupa, cor do cabelo. Se um pai ou uma mãe procura uma criança, pergunta o mesmo, e avisa logo. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.lostchild.b': "Uma criança perdida tem medo. Fica com a criança, baixa-te à altura dela e fala com calma. Primeiro avisa: chama o ponto de encontro ou o teu chefe pelo rádio. Depois faz o que te disserem: muitas vezes levas a criança ao ponto de encontro, por caminhos com muita gente. Nunca saias do parque ou do recinto com uma criança. Diz como é a criança: idade, roupa, cor do cabelo. Se um pai ou uma mãe procura uma criança, pergunta o mesmo, e avisa logo. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.lostchild.p': "Encontrei uma criança, um rapaz de uns cinco anos, com um casaco vermelho.", // nieuw, nalezen
     'c.lostchild.s': "Perto do carrossel, uma menina está a chorar. Não encontra a mãe. O que fazes?", // nieuw, nalezen
     'c.lostchild.o1': "Ficas com ela, e chamas o ponto de encontro.", // nieuw, nalezen
     'c.lostchild.o2': "Dás-lhe a mão e procuras pelo parque.", // nieuw, nalezen
     'c.lostchild.o3': "Dizes-lhe para esperar aqui, e vais procurar.", // nieuw, nalezen
-    'c.lostchild.w': "Os pais também estão à procura. Se ficares onde estás e avisares, o parque junta-os mais depressa.", // nieuw, nalezen
+    'c.lostchild.w': "Os pais também estão à procura. Primeiro avisa: assim o parque sabe, e manda os pais para o mesmo sítio.", // nieuw, nalezen
   },
 };
 
