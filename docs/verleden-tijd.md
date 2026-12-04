@@ -60,7 +60,12 @@ Dit is dezelfde regel die de leerling al kent van *Ik **wil** iets nieuws **lere
 ### Stap 1: een nieuw onderwerp "Wat is er gebeurd?"
 
 Het onderwerp heeft 4 lessen in de gewone vorm: 6 woorden, 3 zinnen en 1 gesprekje per les.
-Het staat in het thema *Je baan*, meteen na *Je werk afronden*.
+Het staat in het thema *Je baan*, meteen na *Je werk afronden*. Op het lespad komt het na de
+andere basisonderwerpen (na *Veiligheid op het werk*), zodat geen bestaande cursus van volgorde
+verandert.
+
+**Gebouwd op 4 december 2026** (hieronder staat wat er echt in de app staat). De tekeningen en de
+vertalingen in 14 talen zijn er; de stemmen volgen.
 
 Waar het kan, is het nieuwe woord de klaar-vorm van een werkwoord dat de leerling al kent
 (*opruimen*, *schoonmaken*, *controleren*, *bellen*, *helpen* en *wachten* staan al in de app).
@@ -68,17 +73,17 @@ Bij zo'n woord laat de app beide vormen zien: **opruimen → opgeruimd**.
 
 **Les 1: Klaar! Wat heb je gedaan?** (afmelden)
 
-| Woorden | gedaan · opgeruimd (← opruimen) · schoongemaakt (← schoonmaken) · gecontroleerd (← controleren) · al · nog niet |
+| Woorden | gedaan · opgeruimd (← opruimen) · schoongemaakt (← schoonmaken) · gecontroleerd (← controleren) · al · afgemaakt (← afmaken) |
 |---|---|
 | Zinnen | *Ik heb de gang schoongemaakt.* · *Ik heb alles gecontroleerd.* · *Ik heb de wc's nog niet gedaan.* |
-| Gesprekje | — *Heb je de vloer al gedaan?* — *Ja. Ik heb de gang ook opgeruimd.* |
+| Gesprekje | — *Heb je de vloer al gedaan?* — *Ja. En ik heb de kantine ook opgeruimd.* |
 
 **Les 2: Er is iets gebeurd** (melden)
 
 | Woorden | gebeurd · gebroken · gestopt · gezien · gemeld (← melden) · per ongeluk |
 |---|---|
-| Zinnen | *Er is een doos gevallen.* · *De machine is gestopt.* · *Ik heb het per ongeluk gedaan.* |
-| Gesprekje | — *Wie heeft het gezien?* — *Ik. Ik heb het al gemeld.* |
+| Zinnen | *Wat is er gebeurd?* · *De machine is gestopt.* · *Ik heb per ongeluk een glas gebroken.* |
+| Gesprekje | — *Wie heeft het gezien?* — *Ik. Ik heb het meteen gemeld.* |
 
 **Les 3: Gisteren** (afwezig, te laat, gebeld)
 
@@ -89,10 +94,10 @@ Bij zo'n woord laat de app beide vormen zien: **opruimen → opgeruimd**.
 
 **Les 4: Hoe ging het?** (overdragen en vertellen)
 
-| Woorden | vannacht · ging · gewerkt · geholpen (← helpen) · gewacht (← wachten) · elkaar |
+| Woorden | vanochtend · ging · gewerkt · geholpen (← helpen) · gewacht (← wachten) · elkaar |
 |---|---|
 | Zinnen | *Het was druk vandaag.* · *We hebben elkaar geholpen.* · *Ik heb een uur op de vrachtwagen gewacht.* |
-| Gesprekje | — *Hoe ging het vannacht?* — *Rustig. Om drie uur is pomp twee gestopt.* |
+| Gesprekje | — *Hoe ging het vanochtend?* — *Goed. We hebben hard gewerkt.* |
 
 Er komen ook woorden in uit de lijst "veelgebruikt, maar nog niet in de app"
 ([`woordfrequentie.md`](woordfrequentie.md)): *gisteren*, *geleden*, *elkaar*, *wachten*,
@@ -190,16 +195,19 @@ kent. Daarom kan stap 2 ook eerst, zonder stap 1. De uitleg staat dan na het ant
 Xavier: "Doe wat je denkt dat het beste is." Dus:
 
 1. **Volgorde.** Eerst stap 2 (gebouwd). Stap 1 daarna, als stap 2 in de pilot goed valt.
+   Bijgesteld dezelfde dag: Xavier zei "Ga verder", dus stap 1 is meteen gebouwd.
 2. **Plek van het onderwerp.** Na *Je werk afronden* in *Je baan* (bij stap 1).
 3. **was en had.** Meenemen als losse woorden in stap 1 (les 3 en 4).
 4. **Werkregels.** Blijft zoals het is.
 
 ## Nog te doen
 
-- De 18 zinnen en de nieuwe losse woorden opnemen in de vier stemmen.
-- De vertalingen laten nalezen door moedertaalsprekers.
-- Een NT2-docent laten kijken naar de zinnen en de regel.
-- Daarna stap 1: het onderwerp "Wat is er gebeurd?".
+- De 18 zinnen en de nieuwe losse woorden opnemen in de vier stemmen; ook de woorden, zinnen,
+  gesprekjes en tipzinnen van "Wat is er gebeurd?" (`npm run clips` zet ze in de lijst).
+- De vertalingen laten nalezen door moedertaalsprekers (punten in
+  [`vertaalcontrole.md`](vertaalcontrole.md)).
+- Een NT2-docent laten kijken naar de zinnen, de regel en de vier lessen.
+- De Vlaamse woorden nakijken (`src/content/taalBe/inventory.ts`, *u.past*).
 
 Daarna volgt *omdat* en *daarom* (een reden geven). Die woorden komen nog nergens voor. Dat kan
 later op dezelfde manier: een oefening met zinnen die de leerling al kent.

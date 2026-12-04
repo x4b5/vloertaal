@@ -349,6 +349,11 @@ const t: CultureTranslation = {
     's.bike.1.past': "Ich bin mit dem Fahrrad zur Arbeit gefahren.", // nieuw, nalezen
     's.carpool.3.past': "Ich bin am Bahnhof ausgestiegen.", // nieuw, nalezen
     's.hours.1.past': "Ich habe um halb acht (7:30) angefangen.", // nieuw, nalezen
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'c.donetoday.a.why': "Gefragt, ob der Boden fertig ist: ja, und was du noch gemacht hast.", // nieuw, nalezen
+    'c.happened.a.why': "Gefragt, wer es gesehen hat: du, und du hast es schon gemeldet.", // nieuw, nalezen
+    'c.yesterday.a.why': "Gefragt, wo du warst: krank, und du hast rechtzeitig angerufen.", // nieuw, nalezen
+    'c.howwasit.a.why': "Gefragt, wie es gelaufen ist: gut, und was ihr gemacht habt.", // nieuw, nalezen
   },
 };
 

@@ -345,6 +345,11 @@ const t: CultureTranslation = {
     's.bike.1.past': "Shaqada waxaan u tegey baaskiil.", // nieuw, nalezen
     's.carpool.3.past': "Saldhigga ayaan ka degay.", // nieuw, nalezen
     's.hours.1.past': "Waxaan bilaabay toddobada iyo badhka (7:30).", // nieuw, nalezen
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'c.donetoday.a.why': "Waxaa la weydiiyay in dhulka la dhammeeyay: haa, iyo waxa kale ee aad samaysay.", // nieuw, nalezen
+    'c.happened.a.why': "Waxaa la weydiiyay cidda aragtay: adiga, oo horay ayaad u soo sheegtay.", // nieuw, nalezen
+    'c.yesterday.a.why': "Waxaa la weydiiyay halka aad joogtay: waad xanuunsanayd, oo waqtigii ayaad wacday.", // nieuw, nalezen
+    'c.howwasit.a.why': "Waxaa la weydiiyay sida ay ahayd: si fiican, iyo waxa aad samayseen.", // nieuw, nalezen
   },
 };
 export default t;

@@ -5543,7 +5543,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
     'donetoday',
     'Done! What did you do?',
     [
-      ['gedaan', 'gedaan', 'done (from doen: to do). "Ik heb het gedaan." = I have done it.', '✅', false],
+      ['gedaan', 'gedaan', 'done (from doen: to do)', '✅', false],
       ['opgeruimd', 'opgeruimd', 'tidied up (from opruimen: to tidy up)', '🧹'],
       ['schoongemaakt', 'schoongemaakt', 'cleaned (from schoonmaken: to clean)', '🧽'],
       ['gecontroleerd', 'gecontroleerd', 'checked (from controleren: to check)', '☑️'],
@@ -5561,7 +5561,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
     'happened',
     'Something has happened',
     [
-      ['gebeurd', 'gebeurd', 'happened (from gebeuren: to happen). "Wat is er gebeurd?" = What has happened?', '❗', false],
+      ['gebeurd', 'gebeurd', 'happened (from gebeuren: to happen)', '❗', false],
       ['gebroken', 'gebroken', 'broken (from breken: to break)', '💔'],
       ['gestopt', 'gestopt', 'stopped (from stoppen: to stop)', '🛑'],
       ['gezien', 'gezien', 'seen (from zien: to see)', '👀', false],
@@ -5581,8 +5581,8 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
     [
       ['gisteren', 'gisteren', 'yesterday', '📅', false],
       ['geleden', 'geleden', 'ago ("twee dagen geleden" = two days ago)', '⏳', false],
-      ['was', 'was', 'was (from zijn: to be). "Ik was ziek." = I was ill.', '🔙', false],
-      ['geweest', 'geweest', 'been (from zijn: to be). "Ik ben bij de dokter geweest." = I have been to the doctor.', '🚶', false],
+      ['was', 'was', 'was (from zijn: to be)', '🔙', false],
+      ['geweest', 'geweest', 'been (from zijn: to be)', '🚶', false],
       ['gebeld', 'gebeld', 'called, phoned (from bellen: to call)', '📞'],
       ['gestuurd', 'gestuurd', 'sent (from sturen: to send)', '📨'],
     ],
@@ -5598,7 +5598,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
     'How did it go?',
     [
       ['vanochtend', 'vanochtend', 'this morning', '🌅', false],
-      ['ging', 'ging', 'went (from gaan: to go). "Hoe ging het?" = How did it go?', '↩️', false],
+      ['ging', 'ging', 'went (from gaan: to go)', '↩️', false],
       ['gewerkt', 'gewerkt', 'worked (from werken: to work)', '👷'],
       ['geholpen', 'geholpen', 'helped (from helpen: to help)', '🤝'],
       ['gewacht', 'gewacht', 'waited (from wachten: to wait)', '🪑'],

@@ -4742,7 +4742,7 @@ const pastTips: CultureTip[] = [
   tipFor(
     'donetoday',
     '✅',
-    'Say what is done, and what is not',
+    'Say what is done, and what is not yet',
     'At the end of a task or a shift, tell your supervisor or the next colleague what you have done. Say also what you have not done yet, and why. "Heb je de vloer al gedaan?" is a normal question: they need it for the planning. It does not mean that they do not trust you. Answer honestly: "nog niet" is better than a "ja" that is not true.',
     ['Dit heb ik gedaan. Dit nog niet.', 'I have done this. This not yet.'],
     'Your supervisor asks: "Heb je de kantine al gedaan?" You have not had time for it yet. What do you do?',

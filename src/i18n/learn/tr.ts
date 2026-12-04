@@ -349,6 +349,11 @@ const t: CultureTranslation = {
     's.bike.1.past': "İşe bisikletle gittim.", // nieuw, nalezen
     's.carpool.3.past': "İstasyonda indim.", // nieuw, nalezen
     's.hours.1.past': "Yedi buçukta (7.30) başladım.", // nieuw, nalezen
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'c.donetoday.a.why': "Zeminin bitip bitmediği soruluyor: evet, ve başka ne yaptığın.", // nieuw, nalezen
+    'c.happened.a.why': "Kimin gördüğü soruluyor: sen, ve bunu zaten bildirdin.", // nieuw, nalezen
+    'c.yesterday.a.why': "Nerede olduğun soruluyor: hastaydın ve zamanında aradın.", // nieuw, nalezen
+    'c.howwasit.a.why': "Nasıl geçtiği soruluyor: iyi, ve ne yaptığınız.", // nieuw, nalezen
   },
 };
 

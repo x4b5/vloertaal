@@ -5164,6 +5164,88 @@ const t: CultureTranslation = {
     'c.dentist.o2': "Ruf 112 an: Es ist ein Notfall.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.o3': "Warte bis Montag, und nimm mehr Schmerztabletten.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "Außerhalb der Sprechzeiten hilft ein Zahnarzt im Notdienst bei dringenden Schmerzen. 112 ist nur für einen Notfall, zum Beispiel bei Lebensgefahr.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'u.past': "Was ist passiert?", // nieuw, nalezen
+    'l.donetoday': "Fertig! Was hast du gemacht?", // nieuw, nalezen
+    'w.gedaan': "gemacht, getan (von doen: machen, tun)", // nieuw, nalezen
+    'w.opgeruimd': "aufgeräumt (von opruimen: aufräumen)", // nieuw, nalezen
+    'w.schoongemaakt': "geputzt, sauber gemacht (von schoonmaken: putzen)", // nieuw, nalezen
+    'w.gecontroleerd': "geprüft, kontrolliert (von controleren: prüfen)", // nieuw, nalezen
+    'w.al': "schon", // nieuw, nalezen
+    'w.afgemaakt': "fertig gemacht, beendet (von afmaken: eine Aufgabe fertig machen)", // nieuw, nalezen
+    's.donetoday.1': "Ich habe den Flur geputzt.", // nieuw, nalezen
+    's.donetoday.2': "Ich habe alles geprüft.", // nieuw, nalezen
+    's.donetoday.3': "Ich habe die Toiletten noch nicht gemacht.", // nieuw, nalezen
+    'c.donetoday.q': "Hast du den Boden schon gemacht?", // nieuw, nalezen
+    'c.donetoday.a': "Ja. Und ich habe auch die Kantine aufgeräumt.", // nieuw, nalezen
+    'l.happened': "Es ist etwas passiert", // nieuw, nalezen
+    'w.gebeurd': "passiert, geschehen (von gebeuren: passieren)", // nieuw, nalezen
+    'w.gebroken': "gebrochen, kaputt gemacht (von breken: brechen, kaputt machen)", // nieuw, nalezen
+    'w.gestopt': "gestoppt, stehen geblieben (von stoppen: stoppen, aufhören)", // nieuw, nalezen
+    'w.gezien': "gesehen (von zien: sehen)", // nieuw, nalezen
+    'w.gemeld': "gemeldet (von melden: melden)", // nieuw, nalezen
+    'w.perongeluk': "aus Versehen (nicht mit Absicht)", // nieuw, nalezen
+    's.happened.1': "Was ist passiert?", // nieuw, nalezen
+    's.happened.2': "Die Maschine ist stehen geblieben.", // nieuw, nalezen
+    's.happened.3': "Ich habe aus Versehen ein Glas kaputt gemacht.", // nieuw, nalezen
+    'c.happened.q': "Wer hat es gesehen?", // nieuw, nalezen
+    'c.happened.a': "Ich. Ich habe es sofort gemeldet.", // nieuw, nalezen
+    'l.yesterday': "Gestern", // nieuw, nalezen
+    'w.gisteren': "gestern", // nieuw, nalezen
+    'w.geleden': "vor („twee dagen geleden“ = vor zwei Tagen)", // nieuw, nalezen
+    'w.was': "war (von zijn: sein)", // nieuw, nalezen
+    'w.geweest': "gewesen (von zijn: sein)", // nieuw, nalezen
+    'w.gebeld': "angerufen (von bellen: anrufen)", // nieuw, nalezen
+    'w.gestuurd': "geschickt (von sturen: schicken)", // nieuw, nalezen
+    's.yesterday.1': "Ich war gestern krank.", // nieuw, nalezen
+    's.yesterday.2': "Ich war beim Arzt.", // nieuw, nalezen
+    's.yesterday.3': "Ich habe vor zwei Tagen eine Mail geschickt.", // nieuw, nalezen
+    'c.yesterday.q': "Wo warst du gestern?", // nieuw, nalezen
+    'c.yesterday.a': "Ich war krank. Ich habe um sieben Uhr angerufen.", // nieuw, nalezen
+    'l.howwasit': "Wie ist es gelaufen?", // nieuw, nalezen
+    'w.vanochtend': "heute Morgen", // nieuw, nalezen
+    'w.ging': "ging, lief (von gaan: gehen)", // nieuw, nalezen
+    'w.gewerkt': "gearbeitet (von werken: arbeiten)", // nieuw, nalezen
+    'w.geholpen': "geholfen (von helpen: helfen)", // nieuw, nalezen
+    'w.gewacht': "gewartet (von wachten: warten)", // nieuw, nalezen
+    'w.elkaar': "einander, sich gegenseitig", // nieuw, nalezen
+    's.howwasit.1': "Heute war viel los.", // nieuw, nalezen
+    's.howwasit.2': "Wir haben uns gegenseitig geholfen.", // nieuw, nalezen
+    's.howwasit.3': "Ich habe eine Stunde auf den Lkw gewartet.", // nieuw, nalezen
+    'c.howwasit.q': "Wie ist es heute Morgen gelaufen?", // nieuw, nalezen
+    'c.howwasit.a': "Gut. Wir haben hart gearbeitet.", // nieuw, nalezen
+    'c.donetoday': "Sag, was fertig ist und was noch nicht", // nieuw, nalezen
+    'c.donetoday.b': "Sag am Ende einer Aufgabe oder einer Schicht deinem Vorgesetzten oder dem nächsten Kollegen, was du gemacht hast. Sag auch, was du noch nicht gemacht hast, und warum. „Heb je de vloer al gedaan?“ ist eine normale Frage: Sie brauchen das für die Planung. Es heißt nicht, dass sie dir nicht vertrauen. Antworte ehrlich: „nog niet“ ist besser als ein „ja“, das nicht stimmt.", // nieuw, nalezen
+    'c.donetoday.p': "Das habe ich gemacht. Das noch nicht.", // nieuw, nalezen
+    'c.donetoday.s': "Dein Vorgesetzter fragt: „Heb je de kantine al gedaan?“ Du hattest noch keine Zeit dafür. Was machst du?", // nieuw, nalezen
+    'c.donetoday.o1': "Sag „nog niet“, und wann du es machst.", // nieuw, nalezen
+    'c.donetoday.o2': "Sag „ja“, und mach es jetzt schnell.", // nieuw, nalezen
+    'c.donetoday.o3': "Sag nichts, und hoffe, dass sie es vergessen.", // nieuw, nalezen
+    'c.donetoday.w': "Ein ehrliches „nog niet“ hilft bei der Planung. Ein „ja“, das nicht stimmt, macht später Probleme, für dich und für dein Team.", // nieuw, nalezen
+    'c.happened': "Sag, was passiert ist, nicht wer schuld ist", // nieuw, nalezen
+    'c.happened.b': "Ist bei der Arbeit etwas schiefgegangen? Ist etwas kaputtgegangen oder heruntergefallen, oder ist eine Maschine stehen geblieben? Sag es sofort deinem Vorgesetzten, auch wenn es dein eigener Fehler war. Sag, was passiert ist, wo und wann. Bleib bei den Fakten: Du musst nicht sagen, wer schuld war. Viele Firmen haben ein Formular oder eine App, um es zu melden. Ist jemand verletzt? Hol zuerst Hilfe. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.happened.p': "Es ist etwas passiert. Können Sie kurz kommen?", // nieuw, nalezen
+    'c.happened.s': "Dir ist aus Versehen ein Karton heruntergefallen. Eine Flasche darin ist kaputtgegangen. Niemand hat es gesehen. Was machst du?", // nieuw, nalezen
+    'c.happened.o1': "Sag deinem Vorgesetzten, was passiert ist.", // nieuw, nalezen
+    'c.happened.o2': "Mach es sauber und sag nichts.", // nieuw, nalezen
+    'c.happened.o3': "Lass es liegen: Jemand anderes findet es schon.", // nieuw, nalezen
+    'c.happened.w': "Jeder macht mal einen Fehler. Wenn du es sagst, kann man ihn beheben, und du zeigst, dass du ehrlich bist. Ein versteckter Fehler wird größer.", // nieuw, nalezen
+    'c.yesterday': "Einen Tag nicht da gewesen? Frag, was du verpasst hast", // nieuw, nalezen
+    'c.yesterday.b': "Warst du gestern krank oder hattest du frei? Wenn du zurück bist, sag Guten Morgen und frag, was du verpasst hast: „Wat heb ik gemist?“ Vielleicht hat sich die Planung geändert, oder es gibt eine neue Anweisung. Lies auch die Nachrichten in der Team-App. Eine Frage am Anfang des Tages spart später Fehler.", // nieuw, nalezen
+    'c.yesterday.p': "Was habe ich verpasst?", // nieuw, nalezen
+    'c.yesterday.s': "Du warst zwei Tage weg. Am Morgen sieht bei der Arbeit vieles anders aus. Was machst du?", // nieuw, nalezen
+    'c.yesterday.o1': "Frag dein Team, was du verpasst hast.", // nieuw, nalezen
+    'c.yesterday.o2': "Arbeite so wie vorher.", // nieuw, nalezen
+    'c.yesterday.o3': "Warte, bis es dir jemand sagt.", // nieuw, nalezen
+    'c.yesterday.w': "Bei der Arbeit ändert sich vieles schnell. Wenn du fragst, kennst du den neuen Weg, bevor du einen Fehler machst.", // nieuw, nalezen
+    'c.howwasit': "Wie ist es gelaufen? Sag es, auch wenn es schwer war", // nieuw, nalezen
+    'c.howwasit.b': "Am Ende des Tages oder der Woche fragt dein Vorgesetzter vielleicht: „Hoe ging het?“ Das ist eine echte Frage. Sag, was gut lief, und auch, was schwer war: Es war zu viel los, du musstest warten, oder etwas hat gefehlt. Sag es ruhig, mit einem Beispiel. Dann kann dein Vorgesetzter es beim nächsten Mal besser machen.", // nieuw, nalezen
+    'c.howwasit.p': "Es lief gut, aber wir haben lange gewartet.", // nieuw, nalezen
+    'c.howwasit.s': "Dein Vorgesetzter fragt: „Hoe ging het vandaag?“ Du hast eine Stunde auf eine Lieferung gewartet und konntest nicht arbeiten. Was machst du?", // nieuw, nalezen
+    'c.howwasit.o1': "Sag, dass es gut lief, aber dass du eine Stunde gewartet hast.", // nieuw, nalezen
+    'c.howwasit.o2': "Sag „goed“, und sonst nichts.", // nieuw, nalezen
+    'c.howwasit.o3': "Beschwer dich zehn Minuten lang über die Lieferung.", // nieuw, nalezen
+    'c.howwasit.w': "Eine kurze, ehrliche Antwort mit einem Beispiel hilft deinem Vorgesetzten, besser zu planen. Das ist kein Jammern.", // nieuw, nalezen
   },
 };
 

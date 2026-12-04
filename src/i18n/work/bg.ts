@@ -5165,6 +5165,88 @@ const t: CultureTranslation = {
     'c.dentist.o2': "Обади се на 112: спешен случай е.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.o3': "Чакай до понеделник и вземай още болкоуспокояващи.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "Извън работното време дежурен зъболекар помага при силна болка. 112 е само за спешен случай, като опасност за живота.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'u.past': "Какво се е случило?", // nieuw, nalezen
+    'l.donetoday': "Готово! Какво направи?", // nieuw, nalezen
+    'w.gedaan': "направено (от doen: правя)", // nieuw, nalezen
+    'w.opgeruimd': "подредено, разтребено (от opruimen: подреждам, прибирам)", // nieuw, nalezen
+    'w.schoongemaakt': "почистено (от schoonmaken: чистя)", // nieuw, nalezen
+    'w.gecontroleerd': "проверено (от controleren: проверявам)", // nieuw, nalezen
+    'w.al': "вече", // nieuw, nalezen
+    'w.afgemaakt': "довършено (от afmaken: довършвам задача)", // nieuw, nalezen
+    's.donetoday.1': "Почистих коридора.", // nieuw, nalezen
+    's.donetoday.2': "Проверих всичко.", // nieuw, nalezen
+    's.donetoday.3': { m: "Още не съм направил тоалетните.", f: "Още не съм направила тоалетните.", x: "Тоалетните още не са направени." }, // nieuw, nalezen
+    'c.donetoday.q': "Направи ли вече пода?", // nieuw, nalezen
+    'c.donetoday.a': "Да. И подредих столовата.", // nieuw, nalezen
+    'l.happened': "Нещо се случи", // nieuw, nalezen
+    'w.gebeurd': "случило се (от gebeuren: случва се)", // nieuw, nalezen
+    'w.gebroken': "счупено (от breken: чупя)", // nieuw, nalezen
+    'w.gestopt': "спряло (от stoppen: спирам)", // nieuw, nalezen
+    'w.gezien': "видяно (от zien: виждам)", // nieuw, nalezen
+    'w.gemeld': "съобщено (от melden: съобщавам)", // nieuw, nalezen
+    'w.perongeluk': "без да искам, случайно (не нарочно)", // nieuw, nalezen
+    's.happened.1': "Какво се е случило?", // nieuw, nalezen
+    's.happened.2': "Машината спря.", // nieuw, nalezen
+    's.happened.3': "Без да искам, счупих една чаша.", // nieuw, nalezen
+    'c.happened.q': "Кой го видя?", // nieuw, nalezen
+    'c.happened.a': "Аз. Веднага съобщих за това.", // nieuw, nalezen
+    'l.yesterday': "Вчера", // nieuw, nalezen
+    'w.gisteren': "вчера", // nieuw, nalezen
+    'w.geleden': "преди („twee dagen geleden“ = преди два дни)", // nieuw, nalezen
+    'w.was': "бях, беше (от zijn: съм)", // nieuw, nalezen
+    'w.geweest': "бил (от zijn: съм)", // nieuw, nalezen
+    'w.gebeld': "звънял, обадил се (от bellen: звъня, обаждам се)", // nieuw, nalezen
+    'w.gestuurd': "изпратено (от sturen: изпращам)", // nieuw, nalezen
+    's.yesterday.1': { m: "Вчера бях болен.", f: "Вчера бях болна.", x: "Вчера бях в болничен." }, // nieuw, nalezen
+    's.yesterday.2': "Ходих на лекар.", // nieuw, nalezen
+    's.yesterday.3': "Преди два дни изпратих имейл.", // nieuw, nalezen
+    'c.yesterday.q': "Къде беше вчера?", // nieuw, nalezen
+    'c.yesterday.a': { m: "Бях болен. Обадих се в седем часа.", f: "Бях болна. Обадих се в седем часа.", x: "Бях в болничен. Обадих се в седем часа." }, // nieuw, nalezen
+    'l.howwasit': "Как мина?", // nieuw, nalezen
+    'w.vanochtend': "тази сутрин", // nieuw, nalezen
+    'w.ging': "вървеше, мина (от gaan: отивам, вървя)", // nieuw, nalezen
+    'w.gewerkt': "работил (от werken: работя)", // nieuw, nalezen
+    'w.geholpen': "помогнал (от helpen: помагам)", // nieuw, nalezen
+    'w.gewacht': "чакал (от wachten: чакам)", // nieuw, nalezen
+    'w.elkaar': "един на друг, взаимно", // nieuw, nalezen
+    's.howwasit.1': "Днес имаше много работа.", // nieuw, nalezen
+    's.howwasit.2': "Помагахме си един на друг.", // nieuw, nalezen
+    's.howwasit.3': "Чаках камиона един час.", // nieuw, nalezen
+    'c.howwasit.q': "Как мина тази сутрин?", // nieuw, nalezen
+    'c.howwasit.a': "Добре. Работихме здраво.", // nieuw, nalezen
+    'c.donetoday': "Кажи какво е готово и какво още не", // nieuw, nalezen
+    'c.donetoday.b': "В края на задача или смяна кажи на началника си или на следващия колега какво направи. Кажи също какво още не е направено и защо. „Heb je de vloer al gedaan?“ е нормален въпрос: трябва им за планирането. Това не значи, че не ти вярват. Отговаряй честно: „nog niet“ е по-добре от „ja“, което не е вярно.", // nieuw, nalezen
+    'c.donetoday.p': "Това го направих. Това още не.", // nieuw, nalezen
+    'c.donetoday.s': "Началникът ти пита: „Heb je de kantine al gedaan?“ Още нямаше време за това. Какво правиш?", // nieuw, nalezen
+    'c.donetoday.o1': "Кажи „nog niet“ и кога ще го направиш.", // nieuw, nalezen
+    'c.donetoday.o2': "Кажи „ja“ и го направи бързо сега.", // nieuw, nalezen
+    'c.donetoday.o3': "Не казвай нищо и се надявай, че ще забравят.", // nieuw, nalezen
+    'c.donetoday.w': "Честното „nog niet“ помага на планирането. „Ja“, което не е вярно, създава проблеми по-късно за теб и за екипа ти.", // nieuw, nalezen
+    'c.happened': "Кажи какво се случи, а не чия е вината", // nieuw, nalezen
+    'c.happened.b': "Нещо се обърка на работа? Нещо се счупи или падна, или машина спря? Кажи веднага на началника си, дори когато грешката е твоя. Кажи какво се случи, къде и кога. Придържай се към фактите: не е нужно да казваш чия е вината. В много фирми има формуляр или приложение, за да го съобщиш. Някой е ранен? Първо повикай помощ. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen
+    'c.happened.p': "Нещо се случи. Може ли да дойдете за малко?", // nieuw, nalezen
+    'c.happened.s': "Без да искаш, изпусна един кашон. Една бутилка в него се счупи. Никой не видя. Какво правиш?", // nieuw, nalezen
+    'c.happened.o1': "Кажи на началника си какво се случи.", // nieuw, nalezen
+    'c.happened.o2': "Почисти и не казвай нищо.", // nieuw, nalezen
+    'c.happened.o3': "Остави го: някой друг ще го намери.", // nieuw, nalezen
+    'c.happened.w': "Всеки понякога греши. Когато го кажеш, грешката може да се оправи и показваш, че си честен човек. Скритата грешка става по-голяма.", // nieuw, nalezen
+    'c.yesterday': "Връщаш се след ден отсъствие? Попитай какво изпусна", // nieuw, nalezen
+    'c.yesterday.b': "Вчера в болничен ли беше, или почиваше? Когато се върнеш, поздрави и попитай какво изпусна: „Wat heb ik gemist?“ Може планът да се е променил или да има нова инструкция. Прочети и съобщенията в приложението на екипа. Един въпрос в началото на деня спестява грешки после.", // nieuw, nalezen
+    'c.yesterday.p': "Какво изпуснах?", // nieuw, nalezen
+    'c.yesterday.s': "Два дни те нямаше. Сутринта на работа нещата изглеждат различно. Какво правиш?", // nieuw, nalezen
+    'c.yesterday.o1': "Попитай екипа какво изпусна.", // nieuw, nalezen
+    'c.yesterday.o2': "Работи както преди.", // nieuw, nalezen
+    'c.yesterday.o3': "Чакай, докато някой ти каже.", // nieuw, nalezen
+    'c.yesterday.w': "На работа нещата се променят бързо. Когато питаш, знаеш новия начин, преди да сгрешиш.", // nieuw, nalezen
+    'c.howwasit': "Как мина? Кажи, дори когато е било трудно", // nieuw, nalezen
+    'c.howwasit.b': "В края на деня или седмицата началникът ти може да попита: „Hoe ging het?“ Това е истински въпрос. Кажи какво мина добре, а също и какво беше трудно: имаше твърде много работа, трябваше да чакаш или нещо липсваше. Кажи го спокойно, с един пример. Тогава следващия път началникът ти може да го подобри.", // nieuw, nalezen
+    'c.howwasit.p': "Мина добре, но чакахме дълго.", // nieuw, nalezen
+    'c.howwasit.s': "Началникът ти пита: „Hoe ging het vandaag?“ Чака един час за доставка и не можа да работиш. Какво правиш?", // nieuw, nalezen
+    'c.howwasit.o1': "Кажи, че мина добре, но че чака един час.", // nieuw, nalezen
+    'c.howwasit.o2': "Кажи „goed“ и нищо повече.", // nieuw, nalezen
+    'c.howwasit.o3': "Оплаквай се от доставката десет минути.", // nieuw, nalezen
+    'c.howwasit.w': "Кратък и честен отговор с един пример помага на началника ти да планира по-добре. Това не е оплакване.", // nieuw, nalezen
   },
 };
 

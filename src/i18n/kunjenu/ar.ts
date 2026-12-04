@@ -189,6 +189,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "أستطيع أن أطلب خطة تقسيط.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "أستطيع أن أقول إنني لا أقود رافعة reachtruck بدون تدريب.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "أستطيع أن أسأل كم يجب أن نضع من مادة خام.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': "أستطيع أن أقول ما فعلتُه.", // nieuw, nalezen
+    'kjn.u.past.2': "أستطيع أن أحكي ما حدث.", // nieuw, nalezen
   },
 };
 

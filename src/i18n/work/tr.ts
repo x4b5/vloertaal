@@ -5165,6 +5165,88 @@ const t: CultureTranslation = {
     'c.dentist.o2': "112’yi ararsın: bu acil bir durum.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.o3': "Pazartesiye kadar bekler ve daha çok ağrı kesici alırsın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "Mesai saatleri dışında nöbetçi bir diş hekimi acil ağrıya yardım eder. 112 sadece acil durumlar içindir, örneğin hayati tehlike.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'u.past': "Ne oldu?", // nieuw, nalezen
+    'l.donetoday': "Bitti! Ne yaptın?", // nieuw, nalezen
+    'w.gedaan': "yaptı, yapılmış (doen fiilinden: yapmak)", // nieuw, nalezen
+    'w.opgeruimd': "topladı, toplanmış (opruimen fiilinden: toplamak)", // nieuw, nalezen
+    'w.schoongemaakt': "temizledi, temizlenmiş (schoonmaken fiilinden: temizlemek)", // nieuw, nalezen
+    'w.gecontroleerd': "kontrol etti, kontrol edilmiş (controleren fiilinden: kontrol etmek)", // nieuw, nalezen
+    'w.al': "zaten, çoktan", // nieuw, nalezen
+    'w.afgemaakt': "bitirdi, bitirilmiş (afmaken fiilinden: bir işi bitirmek)", // nieuw, nalezen
+    's.donetoday.1': "Koridoru temizledim.", // nieuw, nalezen
+    's.donetoday.2': "Her şeyi kontrol ettim.", // nieuw, nalezen
+    's.donetoday.3': "Tuvaletleri henüz yapmadım.", // nieuw, nalezen
+    'c.donetoday.q': "Zemini bitirdin mi?", // nieuw, nalezen
+    'c.donetoday.a': "Evet. Kantini de topladım.", // nieuw, nalezen
+    'l.happened': "Bir şey oldu", // nieuw, nalezen
+    'w.gebeurd': "oldu (gebeuren fiilinden: olmak)", // nieuw, nalezen
+    'w.gebroken': "kırdı, kırılmış (breken fiilinden: kırmak, kırılmak)", // nieuw, nalezen
+    'w.gestopt': "durdu (stoppen fiilinden: durmak)", // nieuw, nalezen
+    'w.gezien': "gördü, görülmüş (zien fiilinden: görmek)", // nieuw, nalezen
+    'w.gemeld': "bildirdi, bildirilmiş (melden fiilinden: bildirmek)", // nieuw, nalezen
+    'w.perongeluk': "yanlışlıkla (bilerek değil)", // nieuw, nalezen
+    's.happened.1': "Ne oldu?", // nieuw, nalezen
+    's.happened.2': "Makine durdu.", // nieuw, nalezen
+    's.happened.3': "Yanlışlıkla bir bardak kırdım.", // nieuw, nalezen
+    'c.happened.q': "Kim gördü?", // nieuw, nalezen
+    'c.happened.a': "Ben. Hemen bildirdim.", // nieuw, nalezen
+    'l.yesterday': "Dün", // nieuw, nalezen
+    'w.gisteren': "dün", // nieuw, nalezen
+    'w.geleden': "önce (“twee dagen geleden” = iki gün önce)", // nieuw, nalezen
+    'w.was': "idi (zijn fiilinden: olmak)", // nieuw, nalezen
+    'w.geweest': "bulundu, gitti (zijn fiilinden: olmak)", // nieuw, nalezen
+    'w.gebeld': "aradı (telefonla) (bellen fiilinden: aramak)", // nieuw, nalezen
+    'w.gestuurd': "gönderdi, gönderilmiş (sturen fiilinden: göndermek)", // nieuw, nalezen
+    's.yesterday.1': "Dün hastaydım.", // nieuw, nalezen
+    's.yesterday.2': "Doktora gittim.", // nieuw, nalezen
+    's.yesterday.3': "İki gün önce bir e-posta gönderdim.", // nieuw, nalezen
+    'c.yesterday.q': "Dün neredeydin?", // nieuw, nalezen
+    'c.yesterday.a': "Hastaydım. Saat yedide aradım.", // nieuw, nalezen
+    'l.howwasit': "Nasıl geçti?", // nieuw, nalezen
+    'w.vanochtend': "bu sabah", // nieuw, nalezen
+    'w.ging': "gitti, geçti (gaan fiilinden: gitmek)", // nieuw, nalezen
+    'w.gewerkt': "çalıştı (werken fiilinden: çalışmak)", // nieuw, nalezen
+    'w.geholpen': "yardım etti (helpen fiilinden: yardım etmek)", // nieuw, nalezen
+    'w.gewacht': "bekledi (wachten fiilinden: beklemek)", // nieuw, nalezen
+    'w.elkaar': "birbiri (birbirimize, birbirlerine)", // nieuw, nalezen
+    's.howwasit.1': "Bugün yoğundu.", // nieuw, nalezen
+    's.howwasit.2': "Birbirimize yardım ettik.", // nieuw, nalezen
+    's.howwasit.3': "Kamyonu bir saat bekledim.", // nieuw, nalezen
+    'c.howwasit.q': "Bu sabah nasıl geçti?", // nieuw, nalezen
+    'c.howwasit.a': "İyi. Çok çalıştık.", // nieuw, nalezen
+    'c.donetoday': "Neyin yapıldığını, neyin henüz yapılmadığını söyle", // nieuw, nalezen
+    'c.donetoday.b': "Bir işin ya da vardiyanın sonunda amirine ya da sonraki iş arkadaşına ne yaptığını anlat. Henüz neyi yapmadığını ve nedenini de söyle. “Heb je de vloer al gedaan?” normal bir sorudur: planlama için buna ihtiyaçları var. Bu, sana güvenmedikleri anlamına gelmez. Dürüst cevap ver: “nog niet”, doğru olmayan bir “ja”dan daha iyidir.", // nieuw, nalezen
+    'c.donetoday.p': "Bunu yaptım. Bunu henüz yapmadım.", // nieuw, nalezen
+    'c.donetoday.s': "Amirin soruyor: “Heb je de kantine al gedaan?” Henüz buna vaktin olmadı. Ne yaparsın?", // nieuw, nalezen
+    'c.donetoday.o1': "“nog niet” der ve ne zaman yapacağını söylersin.", // nieuw, nalezen
+    'c.donetoday.o2': "“ja” der ve şimdi hızlıca yaparsın.", // nieuw, nalezen
+    'c.donetoday.o3': "Hiçbir şey söylemez ve unutmalarını umarsın.", // nieuw, nalezen
+    'c.donetoday.w': "Dürüst bir “nog niet” planlamaya yardım eder. Doğru olmayan bir “ja” sonra hem sana hem ekibine sorun çıkarır.", // nieuw, nalezen
+    'c.happened': "Ne olduğunu anlat, kimin suçu olduğunu değil", // nieuw, nalezen
+    'c.happened.b': "İş yerinde bir şey ters mi gitti? Bir şey kırıldı ya da düştü mü, ya da bir makine mi durdu? Hemen amirine söyle, kendi hatan olsa bile. Ne olduğunu, nerede ve ne zaman olduğunu söyle. Gerçeklere bağlı kal: kimin suçu olduğunu söylemek zorunda değilsin. Birçok şirkette bunu bildirmek için bir form ya da bir uygulama vardır. Biri yaralandı mı? Önce yardım çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.happened.p': "Bir şey oldu. Bir dakika gelebilir misiniz?", // nieuw, nalezen
+    'c.happened.s': "Yanlışlıkla bir kutu düşürdün. İçindeki bir şişe kırıldı. Kimse görmedi. Ne yaparsın?", // nieuw, nalezen
+    'c.happened.o1': "Amirine ne olduğunu anlatırsın.", // nieuw, nalezen
+    'c.happened.o2': "Temizler ve hiçbir şey söylemezsin.", // nieuw, nalezen
+    'c.happened.o3': "Öyle bırakırsın: başka biri bulur.", // nieuw, nalezen
+    'c.happened.w': "Herkes bazen hata yapar. Söylediğinde hata düzeltilebilir ve dürüst olduğunu gösterirsin. Saklanan bir hata büyür.", // nieuw, nalezen
+    'c.yesterday': "Bir gün yoktun ve döndün mü? Neyi kaçırdığını sor", // nieuw, nalezen
+    'c.yesterday.b': "Dün hasta mıydın ya da izinli miydin? Döndüğünde günaydın de ve neyi kaçırdığını sor: “Wat heb ik gemist?” Belki planlama değişti ya da yeni bir talimat var. Ekip uygulamasındaki mesajları da oku. Günün başında tek bir soru, sonradan olacak hataları önler.", // nieuw, nalezen
+    'c.yesterday.p': "Neyi kaçırdım?", // nieuw, nalezen
+    'c.yesterday.s': "İki gün yoktun. Sabah iş yerinde her şey farklı görünüyor. Ne yaparsın?", // nieuw, nalezen
+    'c.yesterday.o1': "Ekibine neyi kaçırdığını sorarsın.", // nieuw, nalezen
+    'c.yesterday.o2': "Eskisi gibi çalışırsın.", // nieuw, nalezen
+    'c.yesterday.o3': "Biri sana söyleyene kadar beklersin.", // nieuw, nalezen
+    'c.yesterday.w': "İş yerinde her şey hızla değişir. Sorarsan, hata yapmadan önce yeni yolu öğrenirsin.", // nieuw, nalezen
+    'c.howwasit': "Nasıl geçti? Zor olduğunda da anlat", // nieuw, nalezen
+    'c.howwasit.b': "Günün ya da haftanın sonunda amirin sorabilir: “Hoe ging het?” Bu gerçek bir sorudur. Neyin iyi gittiğini ve neyin zor olduğunu söyle: çok yoğundu, beklemek zorunda kaldın ya da bir şey eksikti. Bunu sakin bir şekilde, bir örnekle söyle. O zaman amirin bir dahaki sefere işleri daha iyi hale getirebilir.", // nieuw, nalezen
+    'c.howwasit.p': "İyi geçti ama uzun süre bekledik.", // nieuw, nalezen
+    'c.howwasit.s': "Amirin soruyor: “Hoe ging het vandaag?” Bir teslimatı bir saat bekledin ve çalışamadın. Ne yaparsın?", // nieuw, nalezen
+    'c.howwasit.o1': "İyi geçtiğini ama bir saat beklediğini söylersin.", // nieuw, nalezen
+    'c.howwasit.o2': "“goed” der, başka bir şey söylemezsin.", // nieuw, nalezen
+    'c.howwasit.o3': "On dakika boyunca teslimattan şikâyet edersin.", // nieuw, nalezen
+    'c.howwasit.w': "Bir örnekle kısa ve dürüst bir cevap, amirinin daha iyi plan yapmasına yardım eder. Bu şikâyet etmek değildir.", // nieuw, nalezen
   },
 };
 

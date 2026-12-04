@@ -186,6 +186,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "Waan weydiisan karaa qorshe lacag-bixineed.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Waan sheegi karaa inaanan reachtruck kaxayn tababar la'aan.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Waan weydiin karaa inta alaab ceeriin ah ee la gelinayo.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': "Waan sheegi karaa waxa aan sameeyay.", // nieuw, nalezen
+    'kjn.u.past.2': "Waan ka sheekayn karaa waxa dhacay.", // nieuw, nalezen
   },
 };
 export default t;

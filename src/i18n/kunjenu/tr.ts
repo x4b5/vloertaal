@@ -187,6 +187,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "Bir ödeme planı isteyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Eğitim almadan reach truck kullanmadığımı söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Bir hammaddeden ne kadar girmesi gerektiğini sorabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': "Ne yaptığımı söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.past.2': "Ne olduğunu anlatabilirim.", // nieuw, nalezen
   },
 };
 

@@ -187,6 +187,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "Ich kann um eine Ratenzahlung bitten.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Ich kann sagen, dass ich ohne Schulung keinen Schubmaststapler fahre.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Ich kann fragen, wie viel von einem Rohstoff hinein muss.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': "Ich kann sagen, was ich gemacht habe.", // nieuw, nalezen
+    'kjn.u.past.2': "Ich kann erzählen, was passiert ist.", // nieuw, nalezen
   },
 };
 

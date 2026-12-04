@@ -5164,6 +5164,88 @@ const t: CultureTranslation = {
     'c.dentist.o2': "به ۱۱۲ زنگ می‌زنی: وضعیت اضطراری است.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.o3': "تا دوشنبه صبر می‌کنی، و مسکن بیشتری می‌خوری.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "بیرون از ساعت اداری، یک دندانپزشک کشیک به درد فوری رسیدگی می‌کند. ۱۱۲ فقط برای وضعیت اضطراری است، مثل خطر جانی.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'u.past': "چه اتفاقی افتاد؟", // nieuw, nalezen
+    'l.donetoday': "تمام شد! چه کار کردی؟", // nieuw, nalezen
+    'w.gedaan': "انجام داده (از doen: انجام دادن)", // nieuw, nalezen
+    'w.opgeruimd': "جمع‌وجور کرده (از opruimen: جمع‌وجور کردن)", // nieuw, nalezen
+    'w.schoongemaakt': "تمیز کرده (از schoonmaken: تمیز کردن)", // nieuw, nalezen
+    'w.gecontroleerd': "بررسی کرده (از controleren: بررسی کردن)", // nieuw, nalezen
+    'w.al': "قبلاً، تا حالا", // nieuw, nalezen
+    'w.afgemaakt': "تمام کرده (از afmaken: یک کار را تمام کردن)", // nieuw, nalezen
+    's.donetoday.1': "راهرو را تمیز کرده‌ام.", // nieuw, nalezen
+    's.donetoday.2': "همه‌چیز را بررسی کرده‌ام.", // nieuw, nalezen
+    's.donetoday.3': "کار دستشویی‌ها را هنوز انجام نداده‌ام.", // nieuw, nalezen
+    'c.donetoday.q': "کار کف زمین را انجام دادی؟", // nieuw, nalezen
+    'c.donetoday.a': "بله. غذاخوری را هم جمع‌وجور کردم.", // nieuw, nalezen
+    'l.happened': "یک اتفاقی افتاده", // nieuw, nalezen
+    'w.gebeurd': "اتفاق افتاده (از gebeuren: اتفاق افتادن)", // nieuw, nalezen
+    'w.gebroken': "شکسته (از breken: شکستن)", // nieuw, nalezen
+    'w.gestopt': "متوقف شده، از کار افتاده (از stoppen: ایستادن، متوقف شدن)", // nieuw, nalezen
+    'w.gezien': "دیده (از zien: دیدن)", // nieuw, nalezen
+    'w.gemeld': "گزارش داده (از melden: گزارش دادن)", // nieuw, nalezen
+    'w.perongeluk': "ناخواسته، اتفاقی (نه از عمد)", // nieuw, nalezen
+    's.happened.1': "چه اتفاقی افتاده؟", // nieuw, nalezen
+    's.happened.2': "دستگاه از کار افتاده.", // nieuw, nalezen
+    's.happened.3': "ناخواسته یک لیوان را شکستم.", // nieuw, nalezen
+    'c.happened.q': "چه کسی دیدش؟", // nieuw, nalezen
+    'c.happened.a': "من. فوراً گزارشش دادم.", // nieuw, nalezen
+    'l.yesterday': "دیروز", // nieuw, nalezen
+    'w.gisteren': "دیروز", // nieuw, nalezen
+    'w.geleden': "پیش («twee dagen geleden» = دو روز پیش)", // nieuw, nalezen
+    'w.was': "بود (از zijn: بودن)", // nieuw, nalezen
+    'w.geweest': "بوده (از zijn: بودن)", // nieuw, nalezen
+    'w.gebeld': "زنگ زده (از bellen: زنگ زدن)", // nieuw, nalezen
+    'w.gestuurd': "فرستاده (از sturen: فرستادن)", // nieuw, nalezen
+    's.yesterday.1': "دیروز مریض بودم.", // nieuw, nalezen
+    's.yesterday.2': "پیش دکتر رفته‌ام.", // nieuw, nalezen
+    's.yesterday.3': "دو روز پیش یک ایمیل فرستادم.", // nieuw, nalezen
+    'c.yesterday.q': "دیروز کجا بودی؟", // nieuw, nalezen
+    'c.yesterday.a': "مریض بودم. ساعت هفت زنگ زدم.", // nieuw, nalezen
+    'l.howwasit': "چطور پیش رفت؟", // nieuw, nalezen
+    'w.vanochtend': "امروز صبح", // nieuw, nalezen
+    'w.ging': "رفت، پیش رفت (از gaan: رفتن)", // nieuw, nalezen
+    'w.gewerkt': "کار کرده (از werken: کار کردن)", // nieuw, nalezen
+    'w.geholpen': "کمک کرده (از helpen: کمک کردن)", // nieuw, nalezen
+    'w.gewacht': "منتظر مانده (از wachten: منتظر ماندن)", // nieuw, nalezen
+    'w.elkaar': "همدیگر، یکدیگر", // nieuw, nalezen
+    's.howwasit.1': "امروز شلوغ بود.", // nieuw, nalezen
+    's.howwasit.2': "به همدیگر کمک کردیم.", // nieuw, nalezen
+    's.howwasit.3': "یک ساعت منتظر کامیون ماندم.", // nieuw, nalezen
+    'c.howwasit.q': "امروز صبح چطور پیش رفت؟", // nieuw, nalezen
+    'c.howwasit.a': "خوب. سخت کار کردیم.", // nieuw, nalezen
+    'c.donetoday': "بگو چه کاری انجام شده و چه کاری هنوز نه", // nieuw, nalezen
+    'c.donetoday.b': "در پایان یک کار یا یک شیفت، به سرپرستت یا همکار بعدی بگو چه کارهایی کرده‌ای. این را هم بگو که چه کارهایی را هنوز نکرده‌ای، و چرا. «Heb je de vloer al gedaan?» یک سؤال عادی است: آن‌ها برای برنامه‌ریزی لازمش دارند. معنی‌اش این نیست که به تو اعتماد ندارند. صادقانه جواب بده: «nog niet» بهتر از یک «ja» است که درست نیست.", // nieuw, nalezen
+    'c.donetoday.p': "این را انجام داده‌ام. این را هنوز نه.", // nieuw, nalezen
+    'c.donetoday.s': "سرپرستت می‌پرسد: «Heb je de kantine al gedaan?». هنوز برای آن وقت نکرده‌ای. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.donetoday.o1': "می‌گویی «nog niet»، و می‌گویی کی انجامش می‌دهی.", // nieuw, nalezen
+    'c.donetoday.o2': "می‌گویی «ja»، و حالا سریع انجامش می‌دهی.", // nieuw, nalezen
+    'c.donetoday.o3': "چیزی نمی‌گویی، و امیدواری یادشان برود.", // nieuw, nalezen
+    'c.donetoday.w': "یک «nog niet» صادقانه به برنامه‌ریزی کمک می‌کند. یک «ja» که درست نیست، بعداً مشکل درست می‌کند، هم برای تو و هم برای تیمت.", // nieuw, nalezen
+    'c.happened': "بگو چه اتفاقی افتاد، نه اینکه تقصیر کیست", // nieuw, nalezen
+    'c.happened.b': "سر کار چیزی بد پیش رفت؟ چیزی شکست یا افتاد، یا دستگاهی از کار افتاد؟ فوراً به سرپرستت بگو، حتی اگر اشتباه خودت بوده. بگو چه اتفاقی افتاد، کجا و کی. فقط واقعیت‌ها را بگو: لازم نیست بگویی تقصیر چه کسی بوده. خیلی از شرکت‌ها برای گزارش دادن یک فرم یا یک اپ دارند. کسی آسیب دیده؟ اول کمک بگیر. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.happened.p': "یک اتفاقی افتاده. می‌شود یک لحظه بیایید؟", // nieuw, nalezen
+    'c.happened.s': "ناخواسته یک جعبه را انداختی. یک بطری داخلش شکست. کسی ندید. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.happened.o1': "به سرپرستت می‌گویی چه اتفاقی افتاد.", // nieuw, nalezen
+    'c.happened.o2': "تمیزش می‌کنی و چیزی نمی‌گویی.", // nieuw, nalezen
+    'c.happened.o3': "همان‌طور ولش می‌کنی: یک نفر دیگر پیدایش می‌کند.", // nieuw, nalezen
+    'c.happened.w': "همه گاهی اشتباه می‌کنند. وقتی آن را بگویی، می‌شود درستش کرد، و نشان می‌دهی که آدم صادقی هستی. اشتباهِ پنهان بزرگ‌تر می‌شود.", // nieuw, nalezen
+    'c.yesterday': "بعد از یک روز غیبت برگشتی؟ بپرس چه چیزهایی را از دست داده‌ای", // nieuw, nalezen
+    'c.yesterday.b': "دیروز مریض بودی یا مرخصی بودی؟ وقتی برمی‌گردی، صبح بخیر بگو و بپرس چه چیزهایی را از دست داده‌ای: «Wat heb ik gemist?». شاید برنامه عوض شده، یا یک دستورالعمل جدید هست. پیام‌های اپ تیم را هم بخوان. یک سؤال در شروع روز جلوی اشتباه‌های بعدی را می‌گیرد.", // nieuw, nalezen
+    'c.yesterday.p': "چه چیزهایی را از دست دادم؟", // nieuw, nalezen
+    'c.yesterday.s': "دو روز نبودی. صبح، همه‌چیز سر کار فرق کرده به نظر می‌رسد. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.yesterday.o1': "از تیمت می‌پرسی چه چیزهایی را از دست داده‌ای.", // nieuw, nalezen
+    'c.yesterday.o2': "همان‌طور که قبلاً کار می‌کردی، کار می‌کنی.", // nieuw, nalezen
+    'c.yesterday.o3': "صبر می‌کنی تا کسی به تو بگوید.", // nieuw, nalezen
+    'c.yesterday.w': "سر کار همه‌چیز زود عوض می‌شود. وقتی بپرسی، روش جدید را قبل از اینکه اشتباه کنی می‌دانی.", // nieuw, nalezen
+    'c.howwasit': "چطور پیش رفت؟ بگو، حتی وقتی سخت بود", // nieuw, nalezen
+    'c.howwasit.b': "در پایان روز یا هفته، شاید سرپرستت بپرسد: «Hoe ging het?». این یک سؤال واقعی است. بگو چه چیزی خوب پیش رفت، و چه چیزی سخت بود: خیلی شلوغ بود، مجبور شدی صبر کنی، یا چیزی کم بود. آرام بگو، با یک مثال. آن‌وقت سرپرستت می‌تواند دفعهٔ بعد اوضاع را بهتر کند.", // nieuw, nalezen
+    'c.howwasit.p': "خوب پیش رفت، ولی مدت زیادی منتظر ماندیم.", // nieuw, nalezen
+    'c.howwasit.s': "سرپرستت می‌پرسد: «Hoe ging het vandaag?». یک ساعت منتظر یک محموله ماندی و نتوانستی کار کنی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.howwasit.o1': "می‌گویی خوب پیش رفت، ولی یک ساعت منتظر ماندی.", // nieuw, nalezen
+    'c.howwasit.o2': "می‌گویی «goed»، و دیگر هیچ.", // nieuw, nalezen
+    'c.howwasit.o3': "ده دقیقه از محموله شکایت می‌کنی.", // nieuw, nalezen
+    'c.howwasit.w': "یک جواب کوتاه و صادقانه با یک مثال به سرپرستت کمک می‌کند بهتر برنامه‌ریزی کند. این شکایت کردن نیست.", // nieuw, nalezen
   },
 };
 

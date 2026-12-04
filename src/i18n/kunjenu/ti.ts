@@ -189,6 +189,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "ውጥን ክፍሊት ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "ብዘይ ስልጠና ሪች ትራክ ከም ዘይዝውር ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "ካብ ሓደ ጥረ ነገር ክንደይ ክኣቱ ከም ዘለዎ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': "እንታይ ከም ዝገበርኩ ክብል እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.past.2': "እንታይ ከም ዘጋጠመ ክነግር እኽእል እየ።", // nieuw, nalezen
   },
 };
 

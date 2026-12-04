@@ -189,6 +189,9 @@ const t: CultureTranslation = {
     'kjn.u.money.3': "Pot să cer un plan de rate.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Pot să spun că nu conduc un stivuitor retractabil fără instruire.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Pot să întreb cât trebuie să pun dintr-o materie primă.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'kjn.u.past.1': "Pot să spun ce am făcut.", // nieuw, nalezen
+    'kjn.u.past.2': "Pot să povestesc ce s-a întâmplat.", // nieuw, nalezen
   },
 };
 

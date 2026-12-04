@@ -349,6 +349,11 @@ const t: CultureTranslation = {
     's.bike.1.past': "با بایسکل به کار رفته‌ام.", // nieuw, nalezen
     's.carpool.3.past': "در ایستگاه پایین شده‌ام.", // nieuw, nalezen
     's.hours.1.past': "ساعت هفت و نیم (۷:۳۰) شروع کردم.", // nieuw, nalezen
+    // "Wat is er gebeurd?" (u.past, 4 December 2026).
+    'c.donetoday.a.why': "پرسیده شد که کار زمین خلاص شده: بلی، و دیگر چه کردید.", // nieuw, nalezen
+    'c.happened.a.why': "پرسیده شد که چه کسی دید: شما، و قبلاً خبر داده‌اید.", // nieuw, nalezen
+    'c.yesterday.a.why': "پرسیده شد که کجا بودید: مریض، و به وقتش زنگ زدید.", // nieuw, nalezen
+    'c.howwasit.a.why': "پرسیده شد که چطور گذشت: خوب، و چه کردید.", // nieuw, nalezen
   },
 };
 
