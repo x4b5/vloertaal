@@ -2534,9 +2534,18 @@ svg.emoji-xl { width: 140px; height: 140px; }
 /* A 10–13 letter word ("goedemorgen") in the speech bubble stays whole on a narrow phone: a
    smaller colleague gives the bubble the room (its soft hyphen is only for longer words' sake). */
 @media (max-width: 400px) {
+  /* Also a word of up to 9 letters ("verdwaald", "maandag") on a tall narrow phone (360×740):
+     the colleague at full size left it too little room, and it broke inside the word. */
+  .player .speaker-word .speaker-char { font-size: 84px; }
+  .player .speaker-word { gap: 10px; }
   .player .speaker-word.len-m .speaker-char { font-size: 68px; }
   .player .speaker-word.len-m { gap: 8px; }
   .speaker-bubble [lang='nl'] { hyphens: manual; }
+}
+/* The smallest phones (320 px): a smaller colleague still, so a 9 or 10 letter word stays whole. */
+@media (max-width: 340px) {
+  .player .speaker-word .speaker-char, .player .speaker-word.len-m .speaker-char { font-size: 60px; }
+  .player .speaker-word { gap: 8px; }
 }
 /* Focused elements stay clear of the pinned footer and the bottom bar. */
 html { scroll-padding-bottom: calc(var(--foot-h, 0px) + 12px); }
