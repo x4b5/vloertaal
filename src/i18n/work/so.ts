@@ -5246,6 +5246,88 @@ const t: CultureTranslation = {
     'c.howwasit.o2': "Dheh “goed”, oo waxba ha ku darin.", // nieuw, nalezen
     'c.howwasit.o3': "Toban daqiiqo ka caban alaabta la keenay.", // nieuw, nalezen
     'c.howwasit.w': "Jawaab gaaban oo daacad ah oo hal tusaale leh waxay madaxaaga ka caawisaa inuu si fiican u qorsheeyo. Taasi cabasho ma aha.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'u.reason': "Waayo? Sabab sheegid", // nieuw, nalezen
+    'l.because': "Ma daahaysaa? Sheeg sababta", // nieuw, nalezen
+    'w.want': "maxaa yeelay, waayo", // nieuw, nalezen
+    'w.waarom': "maxay, sababtee (su'aal)", // nieuw, nalezen
+    'w.staking': "shaqo joojin (shaqaaluhu shaqada way joojiyaan, tusaale ahaan basaska)", // nieuw, nalezen
+    'w.lekkeband': "taayir daloolay", // nieuw, nalezen
+    'w.verslapen': "hurdo ku daahid", // nieuw, nalezen
+    'w.wekker': "saacadda toosinta", // nieuw, nalezen
+    's.because.1': "Waan soo daahay, maxaa yeelay taayirkaygu wuu daloolay.", // nieuw, nalezen
+    's.because.2': "Hurdo ayaan ku daahay, maxaa yeelay saacaddayda toosintu ma dhawaaqin.", // nieuw, nalezen
+    's.because.3': "Basku ma socdo, maxaa yeelay shaqo joojin ayaa jirta.", // nieuw, nalezen
+    'c.because.q': "Maxaad u wacaysaa?", // nieuw, nalezen
+    'c.because.a': "Wax yar ayaan soo daahayaa, maxaa yeelay saxmad gaadiid ayaa jirta.", // nieuw, nalezen
+    'l.safereason': "Xeer wuxuu leeyahay sabab", // nieuw, nalezen
+    'w.omdat': "maxaa yeelay (falku wuxuu aadaa dhammaadka)", // nieuw, nalezen
+    'w.beschermen': "ilaalin, difaacid", // nieuw, nalezen
+    'w.voorkomen': "ka hortagid (hubin inaanu dhicin)", // nieuw, nalezen
+    'w.uitglijden': "siibmid, simbiriirixasho", // nieuw, nalezen
+    'w.veiligheid': "badbaado, ammaan", // nieuw, nalezen
+    'w.nat': "qoyan", // nieuw, nalezen
+    's.safereason.1': "Galoofyo ayaan xirtaa, maxaa yeelay mindidu way fiiqan tahay.", // nieuw, nalezen
+    's.safereason.2': "Si tartiib ah ayaan u socdaa, maxaa yeelay dhulku wuu qoyan yahay.", // nieuw, nalezen
+    's.safereason.3': "Sanduuqa waan wada qaadaynaa, maxaa yeelay wuu culus yahay.", // nieuw, nalezen
+    'c.safereason.q': "Maxaad koonkaas digniinta halkaas u dhigaysaa?", // nieuw, nalezen
+    'c.safereason.a': "Maxaa yeelay dhulku wuu qoyan yahay. Sidaas cidna uma siibmayso.", // nieuw, nalezen
+    'l.thatswhy': "Sidaas darteed", // nieuw, nalezen
+    'w.daarom': "sidaas darteed, sidaa awgeed", // nieuw, nalezen
+    'w.afzetten': "xirid (cajalad ama deyr meel ku wareejin)", // nieuw, nalezen
+    'w.opvegen': "xaaqid", // nieuw, nalezen
+    'w.omlopen': "wareegid (waddo kale qaadasho)", // nieuw, nalezen
+    'w.voorlopig': "hadda (ilaa ay wax is beddelaan)", // nieuw, nalezen
+    'w.gevolg': "natiijada, cawaaqibta", // nieuw, nalezen
+    's.thatswhy.1': "Dhulka dhalo ayaa yaal. Sidaas darteed isla markiiba waan xaaqayaa.", // nieuw, nalezen
+    's.thatswhy.2': "Mashiinku saliid ayuu daadinayaa. Sidaas darteed waan damiyaa.", // nieuw, nalezen
+    's.thatswhy.3': "Aad baan u daallanahay. Sidaas darteed nasasho gaaban ayaan qaadanayaa.", // nieuw, nalezen
+    'c.thatswhy.q': "Maxaa marinka loo xiray?", // nieuw, nalezen
+    'c.thatswhy.a': "Dhulka saliid ayaa ku jirta. Sidaas darteed waa inaad wareegtaa.", // nieuw, nalezen
+    'l.askwhy': "Ma weydiin karaa sababta?", // nieuw, nalezen
+    'w.zodat': "si, si ay u", // nieuw, nalezen
+    'w.bedoeling': "ujeeddada (waxa qof doonayo inay dhacdo)", // nieuw, nalezen
+    'w.snappen': "fahmid", // nieuw, nalezen
+    'w.logisch': "macquul, macno samaynaya", // nieuw, nalezen
+    'w.nut': "faa'iidada (waxa uu shay u fiican yahay)", // nieuw, nalezen
+    'w.voorstel': "soo jeedin (fikrad la bixiyo)", // nieuw, nalezen
+    's.askwhy.1': "Ma weydiin karaa sababta?", // nieuw, nalezen
+    's.askwhy.2': "Waa maxay ujeeddada tan?", // nieuw, nalezen
+    's.askwhy.3': "Hadda waan fahmay. Taasi waa macquul.", // nieuw, nalezen
+    'c.askwhy.q': "Maxaynu halkan jaakad digniin u xiranaa?", // nieuw, nalezen
+    'c.askwhy.a': "Si uu darawalku noo arko si fiican.", // nieuw, nalezen
+    'c.because': "Ma daahaysaa? Sheeg sababta, iyo waqtiga", // nieuw, nalezen
+    'c.because.b': "Ma daahaysaa, mise ma iman kartid? Wac ama fariin dir ka hor waqtiga aad bilaabayso. Sababta ku sheeg hal jumlad oo gaaban, adigoo isticmaalaya “want”: “Ik ben later, want ik heb een lekke band.” Kadib sheeg goorta aad imaan doonto. Hal sabab oo cad ayaa ku filan: uma baahnid inaad sheegto sheeko dheer. Ma dhici doontaa marar badan, tusaale ahaan marka basaska shaqo joojin ka jirto? Madaxaaga goor hore u sheeg, oo weydii waxa aad samayn karto.", // nieuw, nalezen
+    'c.because.p': "Nus saac ayaan soo daahayaa, maxaa yeelay basku ma socdo.", // nieuw, nalezen
+    'c.because.s': "Tareenkaagii waa la joojiyay. 40 daqiiqo ayaad soo daahaysaa. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.because.o1': "Hadda wac: sababta iyo waqtiga aad imanayso.", // nieuw, nalezen
+    'c.because.o2': "Daah oo kaalay, oo markaas sharax.", // nieuw, nalezen
+    'c.because.o3': "Guriga joog: eeddu adiga ma aha.", // nieuw, nalezen
+    'c.because.w': "Marka uu ogaado sababta iyo waqtiga, madaxaagu wuu qorshayn karaa shaqada. Wicitaan gaaban ka hor intaadan bilaabin ayaa ku filan.", // nieuw, nalezen
+    'c.safereason': "Xeer badbaado wuxuu leeyahay sabab", // nieuw, nalezen
+    'c.safereason.b': "Xeer kasta oo badbaado wuxuu leeyahay sabab: galoofyo maxaa yeelay mindidu way fiiqan tahay, si tartiib ah u socod maxaa yeelay dhulku wuu qoyan yahay. Markaad ogaato sababta, xeerka si fiican ayaad u xasuusataa. Sababta u sharax saaxiib shaqo oo cusub sidoo kale, adigoo isticmaalaya “omdat”. Ma garanaysid sababta xeer u jiro? Weydii madaxaaga. Weligaa ha ka boodin xeer maxaa yeelay way ka dhakhso badan tahay. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.safereason.p': "Si tartiib ah u soco, maxaa yeelay dhulku wuu qoyan yahay.", // nieuw, nalezen
+    'c.safereason.s': "Saaxiib shaqo oo cusub ayaa ku weydiiya: “Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.safereason.o1': "Sheeg sababta: jajab ayaa indhaha ku dhici kara.", // nieuw, nalezen
+    'c.safereason.o2': "Dheh: “Waa xeerka,” waxna ha ku darin.", // nieuw, nalezen
+    'c.safereason.o3': "Ku raac, oo u oggolow inuu iska siibo.", // nieuw, nalezen
+    'c.safereason.w': "Xeer sabab leh way fududahay in la raaco. Marka saaxiibkaa shaqo ogaado sababta, wuu ku dhegganaanayaa, xitaa marka aadan joogin.", // nieuw, nalezen
+    'c.thatswhy': "Sheeg dhibaatada, iyo waxa aad samaysay", // nieuw, nalezen
+    'c.thatswhy.b': "Markaad soo sheegayso dhibaato, sheeg laba shay: waxa khaldan, iyo waxa aad ka samaysay. Tusaale ahaan: “De machine lekt olie. Daarom heb ik hem uitgezet.” Markaas madaxaagu wuu ogaanayaa in hadda ay ammaan tahay, iyo waxa weli loo baahan yahay in la sameeyo. Weli waxba ma aadan samayn? Taas sidoo kale sheeg, oo weydii waxa ay tahay inaad samayso. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.thatswhy.p': "Mashiinku wuu daadinayaa. Sidaas darteed waan damiyay.", // nieuw, nalezen
+    'c.thatswhy.s': "Marinka waxaad ka heshaa dhalo jajaban, oo waad xaaqdaa. Maxaad u sheegaysaa madaxaaga?", // nieuw, nalezen
+    'c.thatswhy.o1': "Dhalada, iyo inaad xaaqday.", // nieuw, nalezen
+    'c.thatswhy.o2': "Waxba: hadda waa nadiif.", // nieuw, nalezen
+    'c.thatswhy.o3': "Kaliya in dhalo jajaban jirtay.", // nieuw, nalezen
+    'c.thatswhy.w': "Waxaa laga yaabaa in dhalo kale dhacday, ama qof dhaawacmay. Marka madaxaagu ogaado waxa dhacay iyo waxa aad samaysay, wuu hubin karaa inta kale.", // nieuw, nalezen
+    'c.askwhy': "Weydiinta sababta waa la oggol yahay", // nieuw, nalezen
+    'c.askwhy.b': "Shaqada halkan waxaad weydiin kartaa “waarom?”. Si deggan oo saaxiibtinimo leh u weydii: “Mag ik vragen waarom?” Madaxaagu inta badan wuu sharxi doonaa. Ma aha edeb darro: waxay muujinaysaa inaad la fikirayso. Fikrad ka wanaagsan ma haysaa? Dheh: “Mag ik een voorstel doen?” Marka ay khusayso badbaadada, marka hore samee waxa lagu weydiiyay, kadibna weydii sababta.", // nieuw, nalezen
+    'c.askwhy.p': "Ma soo jeedin karaa fikrad?", // nieuw, nalezen
+    'c.askwhy.s': "Madaxaagu wuxuu leeyahay: “Vanaf morgen beginnen we om zeven uur.” Ma fahmaysid sababta. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.askwhy.o1': "Si deggan u weydii: “Mag ik vragen waarom?”", // nieuw, nalezen
+    'c.askwhy.o2': "Waxba ha odhan, oo saaxiibada u caw.", // nieuw, nalezen
+    'c.askwhy.o3': "Dheh: “Taasi waa fikrad xun.”", // nieuw, nalezen
+    'c.askwhy.w': "Su'aal deggan waxay helaysaa jawaab. Ka cabashada saaxiibada shaqo waxba ma beddesho, madaxaaguna ma oga waxa aad ka fikirayso.", // nieuw, nalezen
   },
 };
 

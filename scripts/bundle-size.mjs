@@ -111,11 +111,15 @@ import { gzipSync } from 'node:zlib';
  * since 8 November reads: vite.config.ts voicesIndexFile) is no longer copied into dist. The
  * limits stay; a checkout with the generated public/audio/clips.json measured about 64 kB more
  * dist (no longer: vite.config.ts NOT_IN_DIST keeps it out of dist, 29 November 2026).
+ * dist 6000 -> 6400 (4 December 2026, the owner's choice): "Wat is er gebeurd?" and "Waarom? Een
+ * reden geven" (eight lessons with their tips in 14 help languages, 20 word pictures) put dist at
+ * 6024.9 kB. The start did not grow (start file 262.7 kB, start 387.3 kB). Room for about eight
+ * more units of four lessons.
  */
 export const LIMITS = {
   'start file': 280,
   start: 400,
-  dist: 6000,
+  dist: 6400,
   // 10 November 2026: 76 tips in 15 languages (1140 pages and 15 lists) at 3872 kB, about 3.4 kB a page.
   // 14 November 2026: 93 tips in 15 languages at 4746 kB; later that day 97 tips at 4900 kB.
   // 14 November 2026: room for the basis units at four lessons (see above).

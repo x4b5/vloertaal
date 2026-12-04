@@ -353,6 +353,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "On demande qui l’a vu : toi, et tu l’as déjà signalé.", // nieuw, nalezen
     'c.yesterday.a.why': "On demande où tu étais : malade, et tu as appelé à temps.", // nieuw, nalezen
     'c.howwasit.a.why': "On demande comment ça s’est passé : bien, et ce que vous avez fait.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "On te demande pourquoi tu appelles : tu as du retard, et la raison.", // nieuw, nalezen
+    'c.safereason.a.why': "On te demande pourquoi tu poses le cône : le sol est mouillé.", // nieuw, nalezen
+    'c.thatswhy.a.why': "On demande pourquoi le couloir est fermé : de l’huile, donc il faut faire le tour.", // nieuw, nalezen
+    'c.askwhy.a.why': "On te demande pourquoi tu portes un gilet : pour que le chauffeur te voie.", // nieuw, nalezen
   },
 };
 

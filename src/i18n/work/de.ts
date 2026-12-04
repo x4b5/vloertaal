@@ -5246,6 +5246,88 @@ const t: CultureTranslation = {
     'c.howwasit.o2': "Sag „goed“, und sonst nichts.", // nieuw, nalezen
     'c.howwasit.o3': "Beschwer dich zehn Minuten lang über die Lieferung.", // nieuw, nalezen
     'c.howwasit.w': "Eine kurze, ehrliche Antwort mit einem Beispiel hilft deinem Vorgesetzten, besser zu planen. Das ist kein Jammern.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'u.reason': "Warum? Einen Grund nennen", // nieuw, nalezen
+    'l.because': "Zu spät? Sag, warum", // nieuw, nalezen
+    'w.want': "denn", // nieuw, nalezen
+    'w.waarom': "warum", // nieuw, nalezen
+    'w.staking': "der Streik (die Leute arbeiten nicht, zum Beispiel bei den Bussen)", // nieuw, nalezen
+    'w.lekkeband': "der platte Reifen, der Platten", // nieuw, nalezen
+    'w.verslapen': "verschlafen", // nieuw, nalezen
+    'w.wekker': "der Wecker", // nieuw, nalezen
+    's.because.1': "Ich bin zu spät, denn ich habe einen Platten.", // nieuw, nalezen
+    's.because.2': "Ich habe verschlafen, denn mein Wecker hat nicht geklingelt.", // nieuw, nalezen
+    's.because.3': "Der Bus fährt nicht, denn es gibt einen Streik.", // nieuw, nalezen
+    'c.because.q': "Warum rufst du an?", // nieuw, nalezen
+    'c.because.a': "Ich komme etwas später, denn es gibt Stau.", // nieuw, nalezen
+    'l.safereason': "Eine Regel hat einen Grund", // nieuw, nalezen
+    'w.omdat': "weil (das Verb kommt ans Ende)", // nieuw, nalezen
+    'w.beschermen': "schützen", // nieuw, nalezen
+    'w.voorkomen': "verhindern (dafür sorgen, dass es nicht passiert)", // nieuw, nalezen
+    'w.uitglijden': "ausrutschen", // nieuw, nalezen
+    'w.veiligheid': "die Sicherheit", // nieuw, nalezen
+    'w.nat': "nass", // nieuw, nalezen
+    's.safereason.1': "Ich trage Handschuhe, weil das Messer scharf ist.", // nieuw, nalezen
+    's.safereason.2': "Ich gehe langsam, weil der Boden nass ist.", // nieuw, nalezen
+    's.safereason.3': "Wir heben die Kiste zusammen, weil sie schwer ist.", // nieuw, nalezen
+    'c.safereason.q': "Warum stellst du das Hütchen da hin?", // nieuw, nalezen
+    'c.safereason.a': "Weil der Boden nass ist. So rutscht niemand aus.", // nieuw, nalezen
+    'l.thatswhy': "Deshalb", // nieuw, nalezen
+    'w.daarom': "deshalb, darum", // nieuw, nalezen
+    'w.afzetten': "absperren (ein Band oder einen Zaun um einen Ort machen)", // nieuw, nalezen
+    'w.opvegen': "auffegen, zusammenfegen", // nieuw, nalezen
+    'w.omlopen': "herumgehen (einen anderen Weg nehmen)", // nieuw, nalezen
+    'w.voorlopig': "vorläufig (bis es sich ändert)", // nieuw, nalezen
+    'w.gevolg': "die Folge", // nieuw, nalezen
+    's.thatswhy.1': "Auf dem Boden liegt Glas. Deshalb fege ich es sofort auf.", // nieuw, nalezen
+    's.thatswhy.2': "Die Maschine verliert Öl. Deshalb schalte ich sie aus.", // nieuw, nalezen
+    's.thatswhy.3': "Ich bin sehr müde. Deshalb mache ich kurz Pause.", // nieuw, nalezen
+    'c.thatswhy.q': "Warum ist der Flur abgesperrt?", // nieuw, nalezen
+    'c.thatswhy.a': "Auf dem Boden ist Öl. Deshalb musst du kurz außen herumgehen.", // nieuw, nalezen
+    'l.askwhy': "Darf ich fragen, warum?", // nieuw, nalezen
+    'w.zodat': "damit, sodass", // nieuw, nalezen
+    'w.bedoeling': "die Absicht, der Zweck (was jemand erreichen will)", // nieuw, nalezen
+    'w.snappen': "kapieren, verstehen", // nieuw, nalezen
+    'w.logisch': "logisch, das ergibt Sinn", // nieuw, nalezen
+    'w.nut': "der Nutzen, der Sinn (wofür etwas gut ist)", // nieuw, nalezen
+    'w.voorstel': "der Vorschlag (eine Idee, die du einbringst)", // nieuw, nalezen
+    's.askwhy.1': "Darf ich fragen, warum?", // nieuw, nalezen
+    's.askwhy.2': "Was ist der Zweck davon?", // nieuw, nalezen
+    's.askwhy.3': "Jetzt verstehe ich es. Das ist logisch.", // nieuw, nalezen
+    'c.askwhy.q': "Warum tragen wir hier eine Warnweste?", // nieuw, nalezen
+    'c.askwhy.a': "Damit der Fahrer uns gut sieht.", // nieuw, nalezen
+    'c.because': "Zu spät? Nenn den Grund und die Uhrzeit", // nieuw, nalezen
+    'c.because.b': "Kommst du zu spät, oder kannst du nicht kommen? Ruf vor deinem Arbeitsbeginn an oder schick eine Nachricht. Sag den Grund in einem kurzen Satz, mit „want“: „Ik ben later, want ik heb een lekke band.“ Sag dann, wann du da bist. Ein klarer Grund reicht: Du musst keine lange Geschichte erzählen. Passiert es öfter, zum Beispiel bei einem Busstreik? Sag es deinem Vorgesetzten früh, und frag, was du tun kannst.", // nieuw, nalezen
+    'c.because.p': "Ich komme eine halbe Stunde später, denn der Bus fährt nicht.", // nieuw, nalezen
+    'c.because.s': "Dein Zug fällt aus. Du kommst 40 Minuten zu spät. Was machst du?", // nieuw, nalezen
+    'c.because.o1': "Ruf jetzt an: der Grund, und wann du da bist.", // nieuw, nalezen
+    'c.because.o2': "Komm später, und erklär es dann.", // nieuw, nalezen
+    'c.because.o3': "Bleib zu Hause: Es ist nicht deine Schuld.", // nieuw, nalezen
+    'c.because.w': "Mit dem Grund und der Uhrzeit kann dein Vorgesetzter die Arbeit planen. Ein kurzer Anruf vor Arbeitsbeginn reicht.", // nieuw, nalezen
+    'c.safereason': "Eine Sicherheitsregel hat einen Grund", // nieuw, nalezen
+    'c.safereason.b': "Jede Sicherheitsregel hat einen Grund: Handschuhe, weil das Messer scharf ist, langsam gehen, weil der Boden nass ist. Wenn du den Grund kennst, merkst du dir die Regel besser. Erklär den Grund auch einem neuen Kollegen, mit „omdat“. Weißt du nicht, warum es eine Regel gibt? Frag deinen Vorgesetzten. Lass nie eine Regel weg, weil es schneller geht. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.safereason.p': "Geh langsam, weil der Boden nass ist.", // nieuw, nalezen
+    'c.safereason.s': "Ein neuer Kollege fragt: „Waarom moet ik deze bril op? Ik zie niks gevaarlijks.“ Was machst du?", // nieuw, nalezen
+    'c.safereason.o1': "Nenn den Grund: Splitter können ins Auge fliegen.", // nieuw, nalezen
+    'c.safereason.o2': "Sag: „Das ist die Regel“, und sonst nichts.", // nieuw, nalezen
+    'c.safereason.o3': "Stimm zu, und lass ihn die Brille absetzen.", // nieuw, nalezen
+    'c.safereason.w': "Eine Regel mit einem Grund ist leichter zu befolgen. Wenn dein Kollege weiß, warum, hält er sich daran, auch wenn du nicht da bist.", // nieuw, nalezen
+    'c.thatswhy': "Nenn das Problem, und was du getan hast", // nieuw, nalezen
+    'c.thatswhy.b': "Wenn du ein Problem meldest, sag zwei Dinge: was nicht stimmt, und was du dagegen getan hast. Zum Beispiel: „De machine lekt olie. Daarom heb ik hem uitgezet.“ Dann weiß dein Vorgesetzter, dass es vorläufig sicher ist, und was noch passieren muss. Hast du noch nichts gemacht? Sag das auch, und frag, was du tun sollst. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.thatswhy.p': "Die Maschine ist undicht. Deshalb habe ich sie ausgeschaltet.", // nieuw, nalezen
+    'c.thatswhy.s': "Du findest Glasscherben im Flur, und du fegst sie auf. Was sagst du deinem Vorgesetzten?", // nieuw, nalezen
+    'c.thatswhy.o1': "Das Glas, und dass du es aufgefegt hast.", // nieuw, nalezen
+    'c.thatswhy.o2': "Nichts: Es ist jetzt schon sauber.", // nieuw, nalezen
+    'c.thatswhy.o3': "Nur, dass dort Glasscherben lagen.", // nieuw, nalezen
+    'c.thatswhy.w': "Vielleicht ist noch mehr Glas heruntergefallen, oder jemand ist verletzt. Wenn dein Vorgesetzter weiß, was passiert ist und was du getan hast, kann er den Rest prüfen.", // nieuw, nalezen
+    'c.askwhy': "Nach dem Grund fragen ist erlaubt", // nieuw, nalezen
+    'c.askwhy.b': "Bei der Arbeit hier darfst du „waarom?“ fragen. Frag es ruhig und freundlich: „Mag ik vragen waarom?“ Dein Vorgesetzter erklärt es meistens. Das ist nicht unhöflich: Es zeigt, dass du mitdenkst. Hast du eine bessere Idee? Sag: „Mag ik een voorstel doen?“ Wenn es um Sicherheit geht, mach zuerst, was verlangt wird, und frag dann, warum.", // nieuw, nalezen
+    'c.askwhy.p': "Darf ich einen Vorschlag machen?", // nieuw, nalezen
+    'c.askwhy.s': "Dein Vorgesetzter sagt: „Vanaf morgen beginnen we om zeven uur.“ Du verstehst nicht, warum. Was machst du?", // nieuw, nalezen
+    'c.askwhy.o1': "Frag ruhig: „Mag ik vragen waarom?“", // nieuw, nalezen
+    'c.askwhy.o2': "Sag nichts, und beschwer dich bei Kollegen.", // nieuw, nalezen
+    'c.askwhy.o3': "Sag: „Das ist eine schlechte Idee.“", // nieuw, nalezen
+    'c.askwhy.w': "Eine ruhige Frage bekommt eine Antwort. Sich bei Kollegen beschweren ändert nichts, und dein Vorgesetzter weiß nicht, was du denkst.", // nieuw, nalezen
   },
 };
 

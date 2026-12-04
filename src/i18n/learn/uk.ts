@@ -355,6 +355,11 @@ const t: CultureTranslation = {
     'c.happened.a.why': "Питають, хто це бачив: ти, і про це вже повідомлено.", // nieuw, nalezen
     'c.yesterday.a.why': "Питають, чому тебе не було: хвороба, і дзвінок вчасно.", // nieuw, nalezen
     'c.howwasit.a.why': "Питають, як усе пройшло: добре, і що ви робили.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'c.because.a.why': "Питають, чому ти дзвониш: ти будеш пізніше, і причина.", // nieuw, nalezen
+    'c.safereason.a.why': "Питають, чому ти ставиш конус: мокра підлога.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Питають, чому коридор загороджено: мастило, тож треба обійти.", // nieuw, nalezen
+    'c.askwhy.a.why': "Питають, навіщо жилет: щоб водій тебе бачив.", // nieuw, nalezen
   },
 };
 

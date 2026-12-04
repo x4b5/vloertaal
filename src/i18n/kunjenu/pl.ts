@@ -192,6 +192,9 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'kjn.u.past.1': { m: "Umiem powiedzieć, co zrobiłem.", f: "Umiem powiedzieć, co zrobiłam.", x: "Umiem powiedzieć, co jest zrobione." }, // nieuw, nalezen
     'kjn.u.past.2': "Umiem opowiedzieć, co się stało.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'kjn.u.reason.1': "Umiem powiedzieć, dlaczego się spóźniam.", // nieuw, nalezen
+    'kjn.u.reason.2': "Umiem zapytać, dlaczego coś trzeba zrobić.", // nieuw, nalezen
   },
 };
 

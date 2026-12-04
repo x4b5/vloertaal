@@ -5247,6 +5247,88 @@ const t: CultureTranslation = {
     'c.howwasit.o2': "Spui „goed” și nimic mai mult.", // nieuw, nalezen
     'c.howwasit.o3': "Te plângi zece minute de livrare.", // nieuw, nalezen
     'c.howwasit.w': "Un răspuns scurt și cinstit, cu un exemplu, îl ajută pe șef să planifice mai bine. Nu e o plângere.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'u.reason': "De ce? Cum spui motivul", // nieuw, nalezen
+    'l.because': "Întârzii? Spune de ce", // nieuw, nalezen
+    'w.want': "pentru că, căci", // nieuw, nalezen
+    'w.waarom': "de ce", // nieuw, nalezen
+    'w.staking': "greva (oamenii nu mai lucrează, de exemplu la autobuze)", // nieuw, nalezen
+    'w.lekkeband': "pana de cauciuc", // nieuw, nalezen
+    'w.verslapen': "a dormi prea mult", // nieuw, nalezen
+    'w.wekker': "ceasul deșteptător", // nieuw, nalezen
+    's.because.1': "Întârzii, pentru că am o pană de cauciuc.", // nieuw, nalezen
+    's.because.2': "Am dormit prea mult, pentru că ceasul meu deșteptător n-a sunat.", // nieuw, nalezen
+    's.because.3': "Autobuzul nu circulă, pentru că e grevă.", // nieuw, nalezen
+    'c.because.q': "De ce suni?", // nieuw, nalezen
+    'c.because.a': "Ajung puțin mai târziu, pentru că e ambuteiaj.", // nieuw, nalezen
+    'l.safereason': "O regulă are un motiv", // nieuw, nalezen
+    'w.omdat': "pentru că (verbul merge la sfârșit)", // nieuw, nalezen
+    'w.beschermen': "a proteja", // nieuw, nalezen
+    'w.voorkomen': "a preveni (a avea grijă să nu se întâmple)", // nieuw, nalezen
+    'w.uitglijden': "a aluneca", // nieuw, nalezen
+    'w.veiligheid': "siguranța", // nieuw, nalezen
+    'w.nat': "ud", // nieuw, nalezen
+    's.safereason.1': "Port mănuși, pentru că cuțitul e ascuțit.", // nieuw, nalezen
+    's.safereason.2': "Merg încet, pentru că podeaua e udă.", // nieuw, nalezen
+    's.safereason.3': "Ridicăm cutia împreună, pentru că e grea.", // nieuw, nalezen
+    'c.safereason.q': "De ce pui conul acela acolo?", // nieuw, nalezen
+    'c.safereason.a': "Pentru că podeaua e udă. Așa nu alunecă nimeni.", // nieuw, nalezen
+    'l.thatswhy': "De aceea", // nieuw, nalezen
+    'w.daarom': "de aceea, așa că", // nieuw, nalezen
+    'w.afzetten': "a îngrădi (a pune bandă sau un gard în jurul unui loc)", // nieuw, nalezen
+    'w.opvegen': "a strânge cu mătura", // nieuw, nalezen
+    'w.omlopen': "a ocoli (a merge pe alt drum)", // nieuw, nalezen
+    'w.voorlopig': "deocamdată (până se schimbă)", // nieuw, nalezen
+    'w.gevolg': "urmarea, consecința", // nieuw, nalezen
+    's.thatswhy.1': "Pe jos sunt cioburi de sticlă. De aceea le strâng imediat cu mătura.", // nieuw, nalezen
+    's.thatswhy.2': "Mașina pierde ulei. De aceea o opresc.", // nieuw, nalezen
+    's.thatswhy.3': { m: "Sunt foarte obosit. De aceea iau o mică pauză.", f: "Sunt foarte obosită. De aceea iau o mică pauză.", x: "Nu mai am deloc energie. De aceea iau o mică pauză." }, // nieuw, nalezen
+    'c.thatswhy.q': "De ce e îngrădit holul?", // nieuw, nalezen
+    'c.thatswhy.a': "E ulei pe jos. De aceea trebuie să ocolești.", // nieuw, nalezen
+    'l.askwhy': "Pot să întreb de ce?", // nieuw, nalezen
+    'w.zodat': "ca să, astfel încât", // nieuw, nalezen
+    'w.bedoeling': "scopul, intenția (ce vrea cineva să se întâmple)", // nieuw, nalezen
+    'w.snappen': "a pricepe, a înțelege", // nieuw, nalezen
+    'w.logisch': "logic, are sens", // nieuw, nalezen
+    'w.nut': "rostul, folosul (la ce e bun ceva)", // nieuw, nalezen
+    'w.voorstel': "propunerea (o idee pe care o dai)", // nieuw, nalezen
+    's.askwhy.1': "Pot să întreb de ce?", // nieuw, nalezen
+    's.askwhy.2': "Care e scopul acestui lucru?", // nieuw, nalezen
+    's.askwhy.3': "Acum am priceput. E logic.", // nieuw, nalezen
+    'c.askwhy.q': "De ce purtăm vestă aici?", // nieuw, nalezen
+    'c.askwhy.a': "Ca să ne vadă bine șoferul.", // nieuw, nalezen
+    'c.because': "Întârzii? Spune motivul și ora", // nieuw, nalezen
+    'c.because.b': "Întârzii sau nu poți veni? Sună sau trimite un mesaj înainte de ora de începere. Spune motivul într-o propoziție scurtă, cu „want”: „Ik ben later, want ik heb een lekke band.” Apoi spune când ajungi. Un motiv clar e suficient: nu trebuie să spui o poveste lungă. Se va întâmpla mai des, de exemplu în timpul unei greve la autobuze? Spune-i șefului din timp și întreabă ce poți face.", // nieuw, nalezen
+    'c.because.p': "Ajung cu o jumătate de oră mai târziu, pentru că nu circulă autobuzul.", // nieuw, nalezen
+    'c.because.s': "Trenul tău e anulat. Vei întârzia 40 de minute. Ce faci?", // nieuw, nalezen
+    'c.because.o1': "Suni acum: motivul și când ajungi.", // nieuw, nalezen
+    'c.because.o2': "Vii mai târziu și explici atunci.", // nieuw, nalezen
+    'c.because.o3': "Rămâi acasă: nu e vina ta.", // nieuw, nalezen
+    'c.because.w': "Cu motivul și ora, șeful poate planifica lucrul. Un telefon scurt înainte să începi e suficient.", // nieuw, nalezen
+    'c.safereason': "O regulă de siguranță are un motiv", // nieuw, nalezen
+    'c.safereason.b': "Fiecare regulă de siguranță are un motiv: mănuși pentru că cuțitul e ascuțit, mers încet pentru că podeaua e udă. Când știi motivul, ții minte mai bine regula. Explică motivul și unui coleg nou, cu „omdat”. Nu știi de ce există o regulă? Întreabă-l pe șef. Nu sări niciodată peste o regulă doar pentru că e mai repede. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.safereason.p': "Mergi încet, pentru că podeaua e udă.", // nieuw, nalezen
+    'c.safereason.s': "Un coleg nou te întreabă: „Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Ce faci?", // nieuw, nalezen
+    'c.safereason.o1': "Îi spui motivul: pot sări bucăți în ochi.", // nieuw, nalezen
+    'c.safereason.o2': "Spui: „Asta e regula” și nimic mai mult.", // nieuw, nalezen
+    'c.safereason.o3': "Îi dai dreptate și îl lași să și-i scoată.", // nieuw, nalezen
+    'c.safereason.w': "O regulă cu un motiv e mai ușor de respectat. Când colegul tău știe de ce, o respectă și când tu nu ești acolo.", // nieuw, nalezen
+    'c.thatswhy': "Spune problema și ce ai făcut", // nieuw, nalezen
+    'c.thatswhy.b': "Când anunți o problemă, spune două lucruri: ce nu e în regulă și ce ai făcut. De exemplu: „De machine lekt olie. Daarom heb ik hem uitgezet.” Atunci șeful știe că deocamdată e sigur și ce mai trebuie făcut. N-ai făcut încă nimic? Spune și asta și întreabă ce să faci. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.thatswhy.p': "Mașina are o scurgere. De aceea am oprit-o.", // nieuw, nalezen
+    'c.thatswhy.s': "Găsești cioburi de sticlă pe hol și le mături. Ce îi spui șefului?", // nieuw, nalezen
+    'c.thatswhy.o1': "De cioburi și că le-ai măturat.", // nieuw, nalezen
+    'c.thatswhy.o2': "Nimic: acum e deja curat.", // nieuw, nalezen
+    'c.thatswhy.o3': "Doar că erau cioburi pe jos.", // nieuw, nalezen
+    'c.thatswhy.w': "Poate au căzut mai multe cioburi sau s-a rănit cineva. Când șeful știe ce s-a întâmplat și ce ai făcut, poate verifica restul.", // nieuw, nalezen
+    'c.askwhy': "Ai voie să întrebi de ce", // nieuw, nalezen
+    'c.askwhy.b': "Aici la lucru ai voie să întrebi „waarom?”. Întreabă calm și prietenos: „Mag ik vragen waarom?” De obicei, șeful îți explică. Nu e nepoliticos: arată că te gândești și tu. Ai o idee mai bună? Spune: „Mag ik een voorstel doen?” Când e vorba de siguranță, fă întâi ce ți se cere, apoi întreabă de ce.", // nieuw, nalezen
+    'c.askwhy.p': "Pot să fac o propunere?", // nieuw, nalezen
+    'c.askwhy.s': "Șeful tău spune: „Vanaf morgen beginnen we om zeven uur.” Nu înțelegi de ce. Ce faci?", // nieuw, nalezen
+    'c.askwhy.o1': "Întrebi calm: „Mag ik vragen waarom?”", // nieuw, nalezen
+    'c.askwhy.o2': "Nu spui nimic și te plângi colegilor.", // nieuw, nalezen
+    'c.askwhy.o3': "Spui: „E o idee proastă.”", // nieuw, nalezen
+    'c.askwhy.w': "O întrebare calmă primește un răspuns. Plângerile la colegi nu schimbă nimic, iar șeful nu știe ce crezi.", // nieuw, nalezen
   },
 };
 

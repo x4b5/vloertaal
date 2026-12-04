@@ -5246,6 +5246,88 @@ const t: CultureTranslation = {
     'c.howwasit.o2': "می‌گویی «goed»، و دیگر هیچ.", // nieuw, nalezen
     'c.howwasit.o3': "ده دقیقه از محموله شکایت می‌کنی.", // nieuw, nalezen
     'c.howwasit.w': "یک جواب کوتاه و صادقانه با یک مثال به سرپرستت کمک می‌کند بهتر برنامه‌ریزی کند. این شکایت کردن نیست.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'u.reason': "چرا؟ دلیل آوردن", // nieuw, nalezen
+    'l.because': "دیر کردی؟ بگو چرا", // nieuw, nalezen
+    'w.want': "چون، زیرا", // nieuw, nalezen
+    'w.waarom': "چرا", // nieuw, nalezen
+    'w.staking': "اعتصاب (کارگران کار نمی‌کنند، مثلاً در اتوبوس‌ها)", // nieuw, nalezen
+    'w.lekkeband': "لاستیک پنچر", // nieuw, nalezen
+    'w.verslapen': "خواب ماندن", // nieuw, nalezen
+    'w.wekker': "ساعت زنگ‌دار", // nieuw, nalezen
+    's.because.1': "دیر کرده‌ام، چون لاستیکم پنچر شده.", // nieuw, nalezen
+    's.because.2': "خواب ماندم، چون ساعت زنگ‌دارم زنگ نزد.", // nieuw, nalezen
+    's.because.3': "اتوبوس نمی‌آید، چون اعتصاب است.", // nieuw, nalezen
+    'c.because.q': "چرا زنگ می‌زنی؟", // nieuw, nalezen
+    'c.because.a': "کمی دیرتر می‌رسم، چون ترافیک است.", // nieuw, nalezen
+    'l.safereason': "هر قانونی دلیلی دارد", // nieuw, nalezen
+    'w.omdat': "چون، چونکه (فعل به آخر می‌رود)", // nieuw, nalezen
+    'w.beschermen': "محافظت کردن", // nieuw, nalezen
+    'w.voorkomen': "جلوگیری کردن (کاری کنی که اتفاق نیفتد)", // nieuw, nalezen
+    'w.uitglijden': "لیز خوردن", // nieuw, nalezen
+    'w.veiligheid': "ایمنی", // nieuw, nalezen
+    'w.nat': "خیس", // nieuw, nalezen
+    's.safereason.1': "دستکش می‌پوشم، چون چاقو تیز است.", // nieuw, nalezen
+    's.safereason.2': "آهسته راه می‌روم، چون زمین خیس است.", // nieuw, nalezen
+    's.safereason.3': "جعبه را با هم بلند می‌کنیم، چون سنگین است.", // nieuw, nalezen
+    'c.safereason.q': "چرا آن مخروط را آنجا می‌گذاری؟", // nieuw, nalezen
+    'c.safereason.a': "چون زمین خیس است. این‌طوری کسی لیز نمی‌خورد.", // nieuw, nalezen
+    'l.thatswhy': "برای همین", // nieuw, nalezen
+    'w.daarom': "برای همین، به همین دلیل", // nieuw, nalezen
+    'w.afzetten': "بستن (دور جایی نوار یا نرده کشیدن)", // nieuw, nalezen
+    'w.opvegen': "جارو کردن و جمع کردن", // nieuw, nalezen
+    'w.omlopen': "دور زدن (از راه دیگری رفتن)", // nieuw, nalezen
+    'w.voorlopig': "فعلاً (تا وقتی که عوض شود)", // nieuw, nalezen
+    'w.gevolg': "نتیجه، پیامد", // nieuw, nalezen
+    's.thatswhy.1': "روی زمین شیشه هست. برای همین فوراً جارویش می‌کنم.", // nieuw, nalezen
+    's.thatswhy.2': "دستگاه روغن نشت می‌دهد. برای همین خاموشش می‌کنم.", // nieuw, nalezen
+    's.thatswhy.3': "خیلی خسته‌ام. برای همین کمی استراحت می‌کنم.", // nieuw, nalezen
+    'c.thatswhy.q': "چرا راهرو را بسته‌اند؟", // nieuw, nalezen
+    'c.thatswhy.a': "روی زمین روغن ریخته. برای همین باید از راه دیگری بروی.", // nieuw, nalezen
+    'l.askwhy': "می‌توانم بپرسم چرا؟", // nieuw, nalezen
+    'w.zodat': "تا، برای اینکه", // nieuw, nalezen
+    'w.bedoeling': "هدف، منظور (چیزی که کسی می‌خواهد اتفاق بیفتد)", // nieuw, nalezen
+    'w.snappen': "فهمیدن، سر درآوردن", // nieuw, nalezen
+    'w.logisch': "منطقی، معقول", // nieuw, nalezen
+    'w.nut': "فایده (اینکه چیزی به چه دردی می‌خورد)", // nieuw, nalezen
+    'w.voorstel': "پیشنهاد (فکری که می‌دهی)", // nieuw, nalezen
+    's.askwhy.1': "می‌توانم بپرسم چرا؟", // nieuw, nalezen
+    's.askwhy.2': "هدف از این چیست؟", // nieuw, nalezen
+    's.askwhy.3': "حالا فهمیدم. منطقی است.", // nieuw, nalezen
+    'c.askwhy.q': "چرا اینجا جلیقه می‌پوشیم؟", // nieuw, nalezen
+    'c.askwhy.a': "تا راننده ما را خوب ببیند.", // nieuw, nalezen
+    'c.because': "دیر می‌کنی؟ دلیل و ساعت را بگو", // nieuw, nalezen
+    'c.because.b': "دیر می‌کنی، یا نمی‌توانی بیایی؟ قبل از ساعت شروع کارت زنگ بزن یا پیام بفرست. دلیل را در یک جملهٔ کوتاه بگو، با «want»: «Ik ben later, want ik heb een lekke band.». بعد بگو کی آنجا هستی. یک دلیل روشن کافی است: لازم نیست داستان طولانی تعریف کنی. ممکن است بیشتر پیش بیاید، مثلاً موقع اعتصاب اتوبوس؟ زود به سرپرستت بگو، و بپرس چه کار می‌توانی بکنی.", // nieuw, nalezen
+    'c.because.p': "نیم ساعت دیرتر می‌رسم، چون اتوبوس نمی‌آید.", // nieuw, nalezen
+    'c.because.s': "قطارت لغو شده. ۴۰ دقیقه دیر می‌رسی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.because.o1': "همین حالا زنگ می‌زنی: دلیل، و کی می‌رسی.", // nieuw, nalezen
+    'c.because.o2': "دیر می‌آیی، و آن موقع توضیح می‌دهی.", // nieuw, nalezen
+    'c.because.o3': "در خانه می‌مانی: تقصیر تو نیست.", // nieuw, nalezen
+    'c.because.w': "با دلیل و ساعت، سرپرستت می‌تواند کار را برنامه‌ریزی کند. یک تلفن کوتاه قبل از شروع کار کافی است.", // nieuw, nalezen
+    'c.safereason': "هر قانون ایمنی دلیلی دارد", // nieuw, nalezen
+    'c.safereason.b': "هر قانون ایمنی دلیلی دارد: دستکش چون چاقو تیز است، آهسته راه رفتن چون زمین خیس است. وقتی دلیل را بدانی، قانون را بهتر یادت می‌ماند. دلیل را به یک همکار تازه هم توضیح بده، با «omdat». نمی‌دانی چرا یک قانون هست؟ از سرپرستت بپرس. هیچ‌وقت یک قانون را فقط چون سریع‌تر است کنار نگذار. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.safereason.p': "آهسته راه برو، چون زمین خیس است.", // nieuw, nalezen
+    'c.safereason.s': "یک همکار تازه می‌پرسد: «Waarom moet ik deze bril op? Ik zie niks gevaarlijks.». چه کار می‌کنی؟", // nieuw, nalezen
+    'c.safereason.o1': "دلیلش را می‌گویی: تکه‌ها ممکن است به چشم بپرند.", // nieuw, nalezen
+    'c.safereason.o2': "می‌گویی: «قانون است»، و دیگر هیچ.", // nieuw, nalezen
+    'c.safereason.o3': "قبول می‌کنی، و می‌گذاری عینک را بردارد.", // nieuw, nalezen
+    'c.safereason.w': "قانونی که دلیل دارد راحت‌تر رعایت می‌شود. وقتی همکارت بداند چرا، آن را رعایت می‌کند، حتی وقتی تو آنجا نیستی.", // nieuw, nalezen
+    'c.thatswhy': "مشکل را بگو، و کاری که کردی", // nieuw, nalezen
+    'c.thatswhy.b': "وقتی مشکلی را گزارش می‌دهی، دو چیز بگو: چه چیزی خراب است، و چه کاری برایش کردی. مثلاً: «De machine lekt olie. Daarom heb ik hem uitgezet.». آن وقت سرپرستت می‌داند که فعلاً ایمن است، و چه کاری هنوز باید انجام شود. هنوز کاری نکرده‌ای؟ این را هم بگو، و بپرس چه کار باید بکنی. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.thatswhy.p': "دستگاه نشت می‌کند. برای همین خاموشش کردم.", // nieuw, nalezen
+    'c.thatswhy.s': "در راهرو شیشهٔ شکسته پیدا می‌کنی، و جارویش می‌کنی. به سرپرستت چه می‌گویی؟", // nieuw, nalezen
+    'c.thatswhy.o1': "شیشه را، و اینکه جارویش کردی.", // nieuw, nalezen
+    'c.thatswhy.o2': "هیچ‌چیز: الان دیگر تمیز است.", // nieuw, nalezen
+    'c.thatswhy.o3': "فقط اینکه شیشهٔ شکسته بود.", // nieuw, nalezen
+    'c.thatswhy.w': "شاید شیشهٔ بیشتری افتاده، یا کسی زخمی شده. وقتی سرپرستت بداند چه شده و تو چه کردی، می‌تواند بقیه را بررسی کند.", // nieuw, nalezen
+    'c.askwhy': "پرسیدن «چرا» اشکالی ندارد", // nieuw, nalezen
+    'c.askwhy.b': "اینجا سر کار می‌توانی بپرسی «waarom?». آرام و دوستانه بپرس: «Mag ik vragen waarom?». سرپرستت معمولاً توضیح می‌دهد. این بی‌ادبی نیست: نشان می‌دهد که تو هم فکر می‌کنی. فکر بهتری داری؟ بگو: «Mag ik een voorstel doen?». وقتی پای ایمنی در میان است، اول کاری را که خواسته‌اند انجام بده، بعد بپرس چرا.", // nieuw, nalezen
+    'c.askwhy.p': "می‌توانم یک پیشنهاد بدهم؟", // nieuw, nalezen
+    'c.askwhy.s': "سرپرستت می‌گوید: «Vanaf morgen beginnen we om zeven uur.». نمی‌فهمی چرا. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.askwhy.o1': "آرام می‌پرسی: «Mag ik vragen waarom?»", // nieuw, nalezen
+    'c.askwhy.o2': "چیزی نمی‌گویی، و پیش همکاران گله می‌کنی.", // nieuw, nalezen
+    'c.askwhy.o3': "می‌گویی: «این فکر بدی است.»", // nieuw, nalezen
+    'c.askwhy.w': "یک سؤال آرام جواب می‌گیرد. گله کردن پیش همکاران چیزی را عوض نمی‌کند، و سرپرستت نمی‌داند تو چه فکر می‌کنی.", // nieuw, nalezen
   },
 };
 

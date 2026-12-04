@@ -5246,6 +5246,88 @@ const t: CultureTranslation = {
     'c.howwasit.o2': "Tu dis « goed », et rien de plus.", // nieuw, nalezen
     'c.howwasit.o3': "Tu te plains de la livraison pendant dix minutes.", // nieuw, nalezen
     'c.howwasit.w': "Une réponse courte et honnête, avec un exemple, aide ton responsable à mieux planifier. Ce n’est pas se plaindre.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'u.reason': "Pourquoi ? Donner une raison", // nieuw, nalezen
+    'l.because': "En retard ? Dis pourquoi", // nieuw, nalezen
+    'w.want': "car, parce que", // nieuw, nalezen
+    'w.waarom': "pourquoi", // nieuw, nalezen
+    'w.staking': "la grève (les travailleurs arrêtent de travailler, par exemple dans les bus)", // nieuw, nalezen
+    'w.lekkeband': "le pneu crevé", // nieuw, nalezen
+    'w.verslapen': "se réveiller trop tard", // nieuw, nalezen
+    'w.wekker': "le réveil", // nieuw, nalezen
+    's.because.1': "Je suis en retard, car j’ai un pneu crevé.", // nieuw, nalezen
+    's.because.2': "J’ai dormi trop longtemps, car mon réveil n’a pas sonné.", // nieuw, nalezen
+    's.because.3': "Le bus ne circule pas, car il y a une grève.", // nieuw, nalezen
+    'c.because.q': "Pourquoi tu appelles ?", // nieuw, nalezen
+    'c.because.a': "J’aurai un peu de retard, car il y a un bouchon.", // nieuw, nalezen
+    'l.safereason': "Une règle a une raison", // nieuw, nalezen
+    'w.omdat': "parce que (le verbe va à la fin)", // nieuw, nalezen
+    'w.beschermen': "protéger", // nieuw, nalezen
+    'w.voorkomen': "éviter (faire en sorte que ça n’arrive pas)", // nieuw, nalezen
+    'w.uitglijden': "glisser", // nieuw, nalezen
+    'w.veiligheid': "la sécurité", // nieuw, nalezen
+    'w.nat': "mouillé", // nieuw, nalezen
+    's.safereason.1': "Je porte des gants, parce que le couteau est coupant.", // nieuw, nalezen
+    's.safereason.2': "Je marche lentement, parce que le sol est mouillé.", // nieuw, nalezen
+    's.safereason.3': "On soulève le carton ensemble, parce qu’il est lourd.", // nieuw, nalezen
+    'c.safereason.q': "Pourquoi tu poses ce cône ?", // nieuw, nalezen
+    'c.safereason.a': "Parce que le sol est mouillé. Comme ça, personne ne glisse.", // nieuw, nalezen
+    'l.thatswhy': "C’est pour ça", // nieuw, nalezen
+    'w.daarom': "c’est pour ça, donc", // nieuw, nalezen
+    'w.afzetten': "fermer, baliser (mettre un ruban ou une barrière autour d’un endroit)", // nieuw, nalezen
+    'w.opvegen': "balayer (et ramasser)", // nieuw, nalezen
+    'w.omlopen': "faire le tour (prendre un autre chemin)", // nieuw, nalezen
+    'w.voorlopig': "pour l’instant (jusqu’à ce que ça change)", // nieuw, nalezen
+    'w.gevolg': "le résultat, la conséquence", // nieuw, nalezen
+    's.thatswhy.1': "Il y a du verre par terre. C’est pour ça que je le balaie tout de suite.", // nieuw, nalezen
+    's.thatswhy.2': "La machine perd de l’huile. C’est pour ça que je l’éteins.", // nieuw, nalezen
+    's.thatswhy.3': { m: "Je suis très fatigué. C’est pour ça que je fais une petite pause.", f: "Je suis très fatiguée. C’est pour ça que je fais une petite pause.", x: "Je n’ai plus d’énergie. C’est pour ça que je fais une petite pause." }, // nieuw, nalezen
+    'c.thatswhy.q': "Pourquoi le couloir est fermé ?", // nieuw, nalezen
+    'c.thatswhy.a': "Il y a de l’huile par terre. C’est pour ça que tu dois faire le tour.", // nieuw, nalezen
+    'l.askwhy': "Je peux demander pourquoi ?", // nieuw, nalezen
+    'w.zodat': "pour que", // nieuw, nalezen
+    'w.bedoeling': "l’idée, le but (ce que quelqu’un veut qu’il se passe)", // nieuw, nalezen
+    'w.snappen': "piger, comprendre", // nieuw, nalezen
+    'w.logisch': "logique, ça a du sens", // nieuw, nalezen
+    'w.nut': "l’utilité, l’intérêt (à quoi sert quelque chose)", // nieuw, nalezen
+    'w.voorstel': "la proposition (une idée que tu donnes)", // nieuw, nalezen
+    's.askwhy.1': "Je peux demander pourquoi ?", // nieuw, nalezen
+    's.askwhy.2': "Quel est le but de ça ?", // nieuw, nalezen
+    's.askwhy.3': "Maintenant je comprends. C’est logique.", // nieuw, nalezen
+    'c.askwhy.q': "Pourquoi on porte un gilet ici ?", // nieuw, nalezen
+    'c.askwhy.a': "Pour que le chauffeur nous voie bien.", // nieuw, nalezen
+    'c.because': "En retard ? Donne la raison et l’heure", // nieuw, nalezen
+    'c.because.b': "Tu es en retard, ou tu ne peux pas venir ? Appelle ou envoie un message avant ton heure de début. Dis la raison en une phrase courte, avec “want” : “Ik ben later, want ik heb een lekke band.” Ensuite, dis quand tu seras là. Une raison claire suffit : tu n’as pas besoin de raconter une longue histoire. Ça va arriver plus souvent, par exemple pendant une grève des bus ? Préviens ton responsable tôt, et demande ce que tu peux faire.", // nieuw, nalezen
+    'c.because.p': "J’aurai une demi-heure de retard, car le bus ne circule pas.", // nieuw, nalezen
+    'c.because.s': "Ton train est annulé. Tu vas avoir 40 minutes de retard. Que fais-tu ?", // nieuw, nalezen
+    'c.because.o1': "Tu appelles tout de suite : la raison, et quand tu arrives.", // nieuw, nalezen
+    'c.because.o2': "Tu arrives en retard, et tu expliques à ce moment-là.", // nieuw, nalezen
+    'c.because.o3': "Tu restes chez toi : ce n’est pas ta faute.", // nieuw, nalezen
+    'c.because.w': "Avec la raison et l’heure, ton responsable peut organiser le travail. Un petit appel avant de commencer suffit.", // nieuw, nalezen
+    'c.safereason': "Une règle de sécurité a une raison", // nieuw, nalezen
+    'c.safereason.b': "Chaque règle de sécurité a une raison : des gants parce que le couteau est coupant, marcher lentement parce que le sol est mouillé. Quand tu connais la raison, tu te souviens mieux de la règle. Explique aussi la raison à un nouveau collègue, avec “omdat”. Tu ne sais pas pourquoi une règle existe ? Demande à ton responsable. N’ignore jamais une règle pour aller plus vite. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.safereason.p': "Marche lentement, parce que le sol est mouillé.", // nieuw, nalezen
+    'c.safereason.s': "Un nouveau collègue demande : “Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Que fais-tu ?", // nieuw, nalezen
+    'c.safereason.o1': "Tu expliques : des éclats peuvent sauter dans les yeux.", // nieuw, nalezen
+    'c.safereason.o2': "Tu dis : “C’est la règle”, et rien de plus.", // nieuw, nalezen
+    'c.safereason.o3': "Tu es d’accord, et tu le laisses enlever ses lunettes.", // nieuw, nalezen
+    'c.safereason.w': "Une règle avec une raison est plus facile à suivre. Quand ton collègue sait pourquoi, il la respecte, même quand tu n’es pas là.", // nieuw, nalezen
+    'c.thatswhy': "Dis le problème et ce que tu as fait", // nieuw, nalezen
+    'c.thatswhy.b': "Quand tu signales un problème, dis deux choses : ce qui ne va pas, et ce que tu as fait. Par exemple : “De machine lekt olie. Daarom heb ik hem uitgezet.” Comme ça, ton responsable sait que c’est sûr pour l’instant, et ce qu’il faut encore faire. Tu n’as encore rien fait ? Dis-le aussi, et demande ce que tu dois faire. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.thatswhy.p': "La machine fuit. C’est pour ça que je l’ai éteinte.", // nieuw, nalezen
+    'c.thatswhy.s': "Tu trouves du verre cassé dans le couloir, et tu le balaies. Que dis-tu à ton responsable ?", // nieuw, nalezen
+    'c.thatswhy.o1': "Le verre, et que tu l’as balayé.", // nieuw, nalezen
+    'c.thatswhy.o2': "Rien : c’est déjà propre maintenant.", // nieuw, nalezen
+    'c.thatswhy.o3': "Seulement qu’il y avait du verre cassé.", // nieuw, nalezen
+    'c.thatswhy.w': "Peut-être que plus de verre est tombé, ou que quelqu’un est blessé. Quand ton responsable sait ce qui s’est passé et ce que tu as fait, il peut vérifier le reste.", // nieuw, nalezen
+    'c.askwhy': "Demander pourquoi, c’est permis", // nieuw, nalezen
+    'c.askwhy.b': "Ici, au travail, tu peux demander “waarom?”. Demande-le calmement et gentiment : “Mag ik vragen waarom?” En général, ton responsable va t’expliquer. Ce n’est pas impoli : ça montre que tu réfléchis avec l’équipe. Tu as une meilleure idée ? Dis : “Mag ik een voorstel doen?” Quand il s’agit de sécurité, fais d’abord ce qu’on te demande, puis demande pourquoi.", // nieuw, nalezen
+    'c.askwhy.p': "Je peux faire une proposition ?", // nieuw, nalezen
+    'c.askwhy.s': "Ton responsable dit : “Vanaf morgen beginnen we om zeven uur.” Tu ne comprends pas pourquoi. Que fais-tu ?", // nieuw, nalezen
+    'c.askwhy.o1': "Tu demandes calmement : “Mag ik vragen waarom?”", // nieuw, nalezen
+    'c.askwhy.o2': "Tu ne dis rien, et tu te plains aux collègues.", // nieuw, nalezen
+    'c.askwhy.o3': "Tu dis : “C’est une mauvaise idée.”", // nieuw, nalezen
+    'c.askwhy.w': "Une question calme reçoit une réponse. Te plaindre aux collègues ne change rien, et ton responsable ne sait pas ce que tu penses.", // nieuw, nalezen
   },
 };
 

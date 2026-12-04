@@ -1,0 +1,47 @@
+# Een reden geven: want, omdat, daarom en zodat
+
+*Gebouwd op 4 december 2026, als onderwerp "Waarom? Een reden geven" (`u.reason`).*
+
+## Waarom
+
+Het woord *waarom* staat 36 keer in de cursus, maar *want*, *omdat* en *daarom* stonden nergens.
+Op het werk geef je steeds een reden: je bent te laat, er staat een pion, een machine staat uit.
+En wie een regel niet snapt, mag vragen waarom.
+
+## Het idee in één plaatje: drie volgordes
+
+De vier woorden betekenen bijna hetzelfde, maar het werkwoord staat steeds op een andere plek.
+
+```
+want     Ik ben te laat,  want   ik  heb  een lekke band.      → gewoon: werkwoord op plek 2
+omdat    Ik loop langzaam, omdat de vloer nat  is.             → werkwoord naar het eind
+daarom   De machine lekt.  Daarom zet ik hem uit.               → werkwoord direct na daarom
+zodat    We dragen een hesje, zodat de chauffeur ons goed ziet. → werkwoord naar het eind
+```
+
+Vergelijk het met een treintje: na *want* rijdt de zin gewoon door. Na *omdat* en *zodat* gaat
+het werkwoord achteraan, als de laatste wagon. *Daarom* neemt plek 1, dus het werkwoord schuift
+meteen ernaast (de regel van "Zet het woord vooraan").
+
+## De vier lessen
+
+| Les | Titel | Woord | Werksituatie |
+|---|---|---|---|
+| `because` | Te laat? Zeg waarom | *want* | te laat, lekke band, staking, verslapen |
+| `safereason` | Een regel heeft een reden | *omdat* | handschoenen, natte vloer, zwaar tillen |
+| `thatswhy` | Daarom | *daarom* | glas opvegen, machine uitzetten, gang afgezet |
+| `askwhy` | Mag ik vragen waarom? | *zodat* | vragen naar de bedoeling, een voorstel doen |
+
+Elke les heeft een tip van "Zo werkt het hier": de reden en de tijd geven, een veiligheidsregel
+heeft een reden, het probleem én wat je deed melden, en: vragen waarom mag.
+
+Het onderwerp staat na "Wat is er gebeurd?", achteraan de basisonderwerpen, zodat de volgorde van
+bestaande cursussen niet verandert.
+
+## Nog te doen
+
+- De zinnen, woorden, gesprekjes en tipzinnen opnemen in de vier stemmen (`npm run clips`).
+- De vertalingen laten nalezen door moedertaalsprekers (punten in
+  [`vertaalcontrole.md`](vertaalcontrole.md)).
+- Een NT2-docent laten kijken naar de volgorde bij *omdat* en *daarom*.
+- De Vlaamse woorden nakijken (`src/content/taalBe/inventory.ts`, *u.reason*).

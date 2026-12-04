@@ -136,7 +136,11 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // and verb forms you cannot draw); the other 10 are drawn (src/pictures/past).
     for (const id of ['w.gedaan', 'w.gisteren', 'w.geweest', 'w.ging', 'w.elkaar', 'w.perongeluk']) expect(abstract).toContain(id);
     for (const id of ['w.opgeruimd', 'w.gebroken', 'w.gebeld', 'w.geholpen', 'w.gewacht']) expect(abstract).not.toContain(id);
-    expect(abstract.length).toBe(391);
+    // 405 with "Waarom? Een reden geven" (4 December 2026): 14 of its 24 words have no picture (the
+    // linking words want, omdat, daarom, zodat and other abstract words); the other 10 are drawn.
+    for (const id of ['w.want', 'w.omdat', 'w.daarom', 'w.zodat', 'w.bedoeling']) expect(abstract).toContain(id);
+    for (const id of ['w.lekkeband', 'w.wekker', 'w.nat', 'w.opvegen', 'w.snappen']) expect(abstract).not.toContain(id);
+    expect(abstract.length).toBe(405);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -154,7 +158,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // The eight new lessons of 26 November 2026: 21 more with no picture (334).
     // The four new lessons of 27 November 2026: 12 more with no picture (346).
     // "Wat is er gebeurd?" (4 December 2026): 14 more with no picture (time words and verb forms: 361).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(361);
+    // "Waarom? Een reden geven" (4 December 2026): 14 more (375).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(375);
     expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(16);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',

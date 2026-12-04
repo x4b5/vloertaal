@@ -40,6 +40,8 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   ['u.contact', 'r.schrijven'],
   ['u.teamwork', 'r.samen'],
   ['u.communicate', 'r.samen'],
+  // Waarom? Een reden geven (4 December 2026).
+  ['u.reason', 'r.samen'],
   ['u.feedback', 'r.samen'],
   ['u.social', 'r.samen'],
   ['u.rights', 'r.rechten'],

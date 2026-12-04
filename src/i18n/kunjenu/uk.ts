@@ -191,6 +191,9 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'kjn.u.past.1': { m: "Я можу сказати, що я зробив.", f: "Я можу сказати, що я зробила.", x: "Я можу сказати, що вже зроблено." }, // nieuw, nalezen
     'kjn.u.past.2': "Я можу розповісти, що сталося.", // nieuw, nalezen
+    // "Waarom? Een reden geven" (u.reason, 4 December 2026).
+    'kjn.u.reason.1': "Я можу сказати, чому я запізнююся.", // nieuw, nalezen
+    'kjn.u.reason.2': "Я можу запитати, чому щось треба робити.", // nieuw, nalezen
   },
 };
 

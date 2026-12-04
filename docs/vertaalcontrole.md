@@ -2681,3 +2681,55 @@ Vier lessen over de verleden tijd. Let vooral op: de uitleg bij de klaar-vormen 
 - Glossen van voltooide deelwoorden: onpersoonlijke vormen op -но (зроблено, прибрано) en 3e persoon verleden tijd (працював, чекав) waar dat beter past; controleer of dit duidelijk is.
 - x-varianten bij „ik was ziek” gebruiken „Мені було погано” (ik voelde me slecht); controleer of dat ziek zijn goed genoeg dekt.
 - Titel c.yesterday: „Wat heb ik gemist?” is genderneutraal weergegeven als „що було без тебе”; controleer natuurlijkheid.
+
+## Waarom? Een reden geven (4 december 2026)
+
+Vier lessen over want, omdat, daarom en zodat. Let vooral op: de korte glossen van de verbindingswoorden moeten want en waarom duidelijk uit elkaar houden, en de neutrale x-vorm moet natuurlijk klinken. In fa, prs, ti en ar staat soms een extra punt of een korte uitleg na een Nederlands citaat (zodat de app de zinnen goed telt): nagaan of dat leesbaar is.
+### ar
+- Dutch citaten in de tips hebben een Arabische glosse tussen haakjes gekregen (nodig voor de zinsplitsing); nalezen of die glossen natuurlijk zijn.
+- Woordkeus nalezen: مخروط التحذير (pion), سترة عاكسة (hesje), يتأخّر في الاستيقاظ من النوم (zich verslapen), إطار مثقوب (lekke band).
+- x-vormen (masdar/onpersoonlijk) in c.because.b, c.safereason.b en c.askwhy.b nalezen op natuurlijkheid.
+### bg
+- Controleer of 'спуканата гума' en 'масло' (olie uit een machine) de gangbare woorden zijn.
+- De x-vormen ('какво е направено', 'вече е изметено', 'Нямам никакви сили') zijn onpersoonlijk: klinken ze natuurlijk?
+### de
+- „Hütchen“ voor pion: zelfde woord als w.pion; in c.safereason.q evt. „Leitkegel“.
+- w.want = „denn“ (nevenschikkend, zoals want); controleer of dat voor leerders duidelijk genoeg is.
+### es
+- Controleer 'Se me han pegado las sábanas' als neutrale vorm van 'Me he quedado dormido/a' (s.because.2): klinkt dat natuurlijk genoeg?
+- 'Tengo mucho cansancio' (x van s.thatswhy.3) is wat formeel/regionaal; is er een betere neutrale vorm?
+- s.safereason.3: 'entre dos' gekozen i.p.v. 'juntos/juntas' om geslacht te vermijden; klopt dat?
+### fa
+- Na Nederlandse citaten die met . of ? eindigen staat een extra punt na » (bv. «…band.». en «…uur.».) voor de zinsteller; graag nakijken of dat leesbaar is.
+- w.zodat „تا، برای اینکه“ en w.want „چون، زیرا“: kort genoeg en juist?
+### fr
+- s.because.2: 'J’ai dormi trop longtemps' gekozen i.p.v. 'Je me suis réveillé(e) trop tard' om geslacht te vermijden; klopt de toon?
+- s.thatswhy.3: neutrale vorm 'Je n’ai plus d’énergie' voor 'Je suis très fatigué(e)'; natuurlijk genoeg?
+- w.afzetten: 'fermer, baliser' — controleer of dit de betekenis 'een plek afzetten met lint/hek' goed dekt.
+### pl
+- Controleer 'przebita opona' voor 'lekke band' (fietsband; ook 'kapeć' is gangbaar).
+- De x-vormen ('Nie udało mi się wstać na czas', 'Dlatego jest wyłączona', 'co z tym już zrobiono') zijn onpersoonlijk: klinken ze natuurlijk?
+### prs
+- Dari woordkeus: ناوقت (te laat), بس (bus), ریل (trein), تر (nat), واسکت (hesje), جنگله (hek); graag nakijken.
+- Na Nederlandse citaten die met . of ? eindigen staat een extra punt na » (bv. «…band.».) voor de zinsteller; leesbaar?
+### pt
+- Europees Portugees (tu, autocarro, comboio) zoals de rest van het bestand; controleer 'adormecer' als vertaling van 'zich verslapen'.
+- s.because.1 en kjn.u.reason.1: 'atrasado/atrasada' met neutrale vorm 'chegar tarde'; klinkt dat natuurlijk?
+- c.because.b: 'Vais chegar tarde' gekozen i.p.v. 'Estás atrasado/a' om geslacht in de tip te vermijden.
+### ro
+- Controleer 'pana de cauciuc' voor 'lekke band' (fietsband) en 'a îngrădi' voor 'afzetten' (met lint afzetten).
+- Alleen s.thatswhy.3 ('Sunt foarte obosit/obosită') is gendered; de x-vorm 'Nu mai am deloc energie' is een omschrijving.
+### so
+- Woordkeus nalezen: koonka digniinta (pion), jaakad digniin (hesje), saxmad gaadiid (file), galoofyo (handschoenen), simbiriirixasho/siibmid (uitglijden).
+- w.want / w.waarom: 'maxaa yeelay, waayo' vs 'maxay, sababtee (su'aal)' nalezen of het verschil tussen 'omdat/want' en 'waarom' duidelijk is.
+- c.askwhy.o2 'saaxiibada u caw' (klagen bij collega's) nalezen op natuurlijkheid.
+### ti
+- Na een geciteerde Nederlandse zin staat »። (nodig voor de zinsplitsing); nalezen of dat zo acceptabel oogt.
+- Woordkeus nalezen: ዝተቐደደ ጎማ (lekke band), ብድቃስ ምድንጓይ (zich verslapen), ናይ መጠንቀቕታ ኮን (pion), ጃኬት ድሕንነት (hesje), ለበዋ (voorstel), ኣዕዘምዝም (klagen).
+- Vrouwelijke en x-vormen (beleefd meervoud) van werkwoorden nalezen, vooral ክትሓትቲ/ክትሓትቱ, ኣይትኽእሊን, ዘየለኽሉ en ኣይትዝለልዮ.
+### tr
+- w.zodat „böylece, -sın diye“: is deze korte glosse duidelijk voor leerders?
+- c.because.o1 ingekort tot „sebebi ve varış saatini“ (lengteregel o1); natuurlijk genoeg?
+### uk
+- Controleer 'спущене колесо' voor 'lekke band' (fietsband) en 'мастило' voor olie uit een machine.
+- De x-vormen ('Мені не вдалося прокинутися вчасно', 'Тому її вимкнено') zijn onpersoonlijk: klinken ze natuurlijk?

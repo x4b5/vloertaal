@@ -28,7 +28,7 @@ const tip = (t: CultureTip, end = ADVICE_LINE): CultureTip => ({ ...t, body: end
 const SAID: Record<string, string> = { interview: 'Heb je nog vragen?', hours: 'Morgen begin je om half negen.', counting: 'Ga naar gang zevenenveertig.' };
 
 /** The heading of a situation that does not ask "What do you do?" (see SituationAsk). */
-const ASK: Record<string, SituationAsk> = { texting: 'which', diploma: 'which', hours: 'which', counting: 'which', measures: 'whatsay', dates: 'which', body: 'whatsay', mychoice: 'whatsay', email: 'which', council: 'which', voicemail: 'whatsay' };
+const ASK: Record<string, SituationAsk> = { texting: 'which', diploma: 'which', hours: 'which', counting: 'which', measures: 'whatsay', dates: 'which', body: 'whatsay', mychoice: 'whatsay', email: 'which', council: 'which', voicemail: 'whatsay', thatswhy: 'whatsay' };
 
 const tipFor = (
   slug: string,
@@ -4801,10 +4801,79 @@ const pastTips: CultureTip[] = [
   ),
 ];
 
+/**
+ * The tips of "Waarom? Een reden geven" (u.reason, 4 December 2026, src/content/work.ts): giving a
+ * reason when you are late, the reason behind a safety rule, saying the problem and what you did,
+ * and asking why yourself. Social norms and the company's own way of reporting (HOUSE_LINE); no
+ * right, rule of law or amount, so no ⚖️ note. "Here", not "in the Netherlands": the same in Belgium.
+ */
+const reasonTips: CultureTip[] = [
+  tipFor(
+    'because',
+    '🛞',
+    'Late? Give the reason, and the time',
+    'Are you late, or can you not come? Call or send a message before your start time. Say the reason in one short sentence, with "want": "Ik ben later, want ik heb een lekke band." Then say when you will be there. One clear reason is enough: you do not have to tell a long story. Will it happen more often, for example during a bus strike? Tell your supervisor early, and ask what you can do.',
+    ['Ik ben een half uur later, want de bus rijdt niet.', 'I will be half an hour late, because the bus is not running.'],
+    'Your train is cancelled. You will be 40 minutes late. What do you do?',
+    [
+      'Call now: the reason, and when you are there.',
+      'Come in late, and explain it then.',
+      'Stay at home: it is not your fault.',
+    ],
+    'With the reason and the time, your supervisor can plan the work. A short call before you start is enough.',
+    NONE,
+  ),
+  tipFor(
+    'safereason',
+    '🧤',
+    'A safety rule has a reason',
+    'Every safety rule has a reason: gloves because the knife is sharp, walking slowly because the floor is wet. When you know the reason, you remember the rule better. Explain the reason to a new colleague too, with "omdat". Do you not know why a rule is there? Ask your supervisor. Never skip a rule because it is quicker.',
+    ['Loop langzaam, omdat de vloer nat is.', 'Walk slowly, because the floor is wet.'],
+    'A new colleague asks: "Waarom moet ik deze bril op? Ik zie niks gevaarlijks." What do you do?',
+    [
+      'Tell the reason: bits can fly in your eyes.',
+      'Say: "It is the rule," and nothing more.',
+      'Agree, and let them take it off.',
+    ],
+    'A rule with a reason is easier to follow. When your colleague knows why, they keep to it, also when you are not there.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'thatswhy',
+    '🚧',
+    'Say the problem, and what you did',
+    'When you report a problem, say two things: what is wrong, and what you did about it. For example: "De machine lekt olie. Daarom heb ik hem uitgezet." Then your supervisor knows that it is safe for now, and what still needs to happen. Did you not do anything yet? Say that too, and ask what you should do.',
+    ['De machine lekt. Daarom heb ik hem uitgezet.', 'The machine is leaking. That is why I switched it off.'],
+    'You find broken glass in the corridor, and you sweep it up. What do you tell your supervisor?',
+    [
+      'The glass, and that you swept it up.',
+      'Nothing: it is already clean now.',
+      'Only that there was broken glass.',
+    ],
+    'Maybe more glass fell, or someone is hurt. When your supervisor knows what happened and what you did, they can check the rest.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'askwhy',
+    '💡',
+    'Asking why is allowed',
+    'At work here you may ask "waarom?". Ask it calmly and in a friendly way: "Mag ik vragen waarom?" Your supervisor will usually explain. It is not rude: it shows that you think along. Do you have a better idea? Say: "Mag ik een voorstel doen?" When it is about safety, first do what is asked, then ask why.',
+    ['Mag ik een voorstel doen?', 'May I make a suggestion?'],
+    'Your supervisor says: "Vanaf morgen beginnen we om zeven uur." You do not understand why. What do you do?',
+    [
+      'Ask calmly: "Mag ik vragen waarom?"',
+      'Say nothing, and complain to colleagues.',
+      'Say: "That is a bad idea."',
+    ],
+    'A calm question gets an answer. Complaining to colleagues changes nothing, and your supervisor does not know what you think.',
+    NONE,
+  ),
+];
+
 const lessonOrder = [doUnit, toolsUnit, dataUnit, ...workUnits].flatMap((u) => u.lessons.map((l) => l.id));
 
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips].sort(
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 
