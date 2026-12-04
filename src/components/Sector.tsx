@@ -4,7 +4,7 @@ import { ui, said } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { Bi } from './Bi';
 import {
-  BinIcon, CareIcon, CarIcon, CartIcon, CheckIcon, ChevronIcon, ConveyorIcon, CupIcon, DeskBellIcon, ForkliftIcon, HelmetIcon, LoafIcon, QuestionIcon, RattleIcon, ShieldIcon, SproutIcon, SprayIcon, TreeIcon, WrenchIcon,
+  BinIcon, CareIcon, CarIcon, CartIcon, CheckIcon, ChevronIcon, ConveyorIcon, CupIcon, DeskBellIcon, ForkliftIcon, HelmetIcon, LoafIcon, PawIcon, QuestionIcon, RattleIcon, ShieldIcon, SproutIcon, SprayIcon, TreeIcon, WrenchIcon,
 } from './Icons';
 import { WordPicture } from '../pictures';
 import { ChoiceCards, QuestionHead, type ChoiceOption } from './Choice';
@@ -30,6 +30,7 @@ const ICONS: Record<SectorId | 'none', typeof ForkliftIcon> = {
   food: LoafIcon,
   waste: BinIcon,
   childcare: RattleIcon,
+  animals: PawIcon,
   none: QuestionIcon,
 };
 
@@ -64,6 +65,8 @@ export const SECTOR_PICTURES: Record<SectorId, string> = {
   food: 'w.haarnetje',
   waste: 'w.kliko',
   childcare: 'w.knuffel',
+  // Dieren (4 December 2026): the cow of "Werken met vee".
+  animals: 'w.koe',
 };
 
 const sectorPicture = (id: SectorId, size: number) => <WordPicture id={SECTOR_PICTURES[id]} emoji="" size={size} />;

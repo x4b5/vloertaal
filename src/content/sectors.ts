@@ -13,7 +13,8 @@ import { withRegion } from './regio';
  */
 export type SectorId =
   | 'logistics' | 'construction' | 'production' | 'care' | 'hospitality' | 'cleaning' | 'horticulture'
-  | 'technical' | 'garage' | 'retail' | 'green' | 'facility' | 'security' | 'food' | 'waste' | 'childcare';
+  | 'technical' | 'garage' | 'retail' | 'green' | 'facility' | 'security' | 'food' | 'waste' | 'childcare'
+  | 'animals';
 
 /** What is stored: a sector, or 'none' for "not sure yet" (= the whole course as one path). */
 export type SectorChoice = SectorId | 'none';
@@ -106,6 +107,12 @@ export const sectors: Sector[] = [
     rules: { units: ['r.afval'], focus: ['r.veilig', 'r.tijd'] } },
   { id: 'childcare', nl: 'Kinderopvang', key: 'sectorChildcare', units: ['u.toddlers', 'u.daycare'], focus: ['u.teamwork', 'u.health'],
     rules: { units: ['r.kinderopvang'], focus: ['r.samen', 'r.ziek'] } },
+  // Dieren (the owner's choice, 4 December 2026): livestock farms and animal care (kennels, shelters,
+  // pet shops, the vet's practice), with two own units. Machines, kicks, manure gas (Safety) and bites,
+  // a wound (Als het misgaat). Its work-rules unit r.dieren came the same day. Appended, so every
+  // existing sector keeps its path; in the group "Zorg, kinderen en dieren" (the owner's choice).
+  { id: 'animals', nl: 'Dieren', key: 'sectorAnimals', units: ['u.livestock', 'u.animalcare'], focus: ['u.safety', 'u.emergency'],
+    rules: { units: ['r.dieren'], focus: ['r.veilig', 'r.tijd'] } },
 ];
 
 /** A sector's own units and focus units in one track. */
@@ -240,9 +247,11 @@ export const sectorGroups: SectorGroup[] = [
   // (a learner keeps their sector: only its place on the choice screen changes, since what is stored is
   // the sector, never the group); "Zorg en service" became "Zorg en kinderen" (care and childcare, the
   // same key); cleaning, facility services and security form the new group "Service en veiligheid".
+  // Dieren joins "Zorg en kinderen", which became "Zorg, kinderen en dieren" (the owner's choice,
+  // 4 December 2026; the same key).
   { id: 'make', nl: 'Maken en verplaatsen', key: 'sectorGroupMake', sectors: ['production', 'food', 'logistics'] },
   { id: 'outdoor', nl: 'Buiten werken', key: 'sectorGroupOutdoor', sectors: ['green', 'horticulture', 'waste'] },
-  { id: 'care', nl: 'Zorg en kinderen', key: 'sectorGroupCare', sectors: ['care', 'childcare'] },
+  { id: 'care', nl: 'Zorg, kinderen en dieren', key: 'sectorGroupCare', sectors: ['care', 'childcare', 'animals'] },
   { id: 'service', nl: 'Service en veiligheid', key: 'sectorGroupService', sectors: ['cleaning', 'facility', 'security'] },
   // At most 3 cards in a group (max-3): with Winkel (31 October 2026) Horeca went to a group of its own with it.
   { id: 'shop', nl: 'Winkel en horeca', key: 'sectorGroupShop', sectors: ['retail', 'hospitality'] },

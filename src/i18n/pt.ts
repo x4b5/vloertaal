@@ -292,7 +292,7 @@ const lang: HelpLanguageSource = {
     settingOn: 'Ligado',
     settingOff: 'Desligado',
     sectorGroupMake: 'Produção e transporte',
-    sectorGroupCare: "Cuidados e crianças", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "Cuidados, crianças e animais", // nieuw, nalezen
     sectorGroupShop: 'Comércio e restauração', // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupBuild: 'Construção e técnica', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Voz de mulher',
@@ -494,6 +494,7 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Serviços e segurança", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Trabalhar ao ar livre", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Creche e infantário", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "Animais e gado", // nieuw, nalezen
     sectorWaste: "Resíduos e reciclagem", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Indústria alimentar", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Segurança", // nieuw, nalezen // nagelezen AI 28 nov

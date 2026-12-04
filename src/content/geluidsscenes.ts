@@ -460,10 +460,10 @@ export const geluidsscenes: Geluidsscene[] = [
     id: 'g.productie.dienst',
     sector: 'production',
     titel: 'Je dienst aan band twee',
-    // After "Rekenen: tijd, geld, maten" (u.numbers) until 4 December 2026; with the basis units appended at the
-    // end of the path, u.numbers fell just before its middle, so the scene moved one unit on: after
-    // "Slimme apps en AI" (u.ai), right behind u.numbers in the path.
-    naUnit: 'u.ai',
+    // After "Rekenen: tijd, geld, maten" (u.numbers) until 4 December 2026, then after "Slimme apps en AI"
+    // (u.ai); every unit appended at the end of the path moves its middle on, so since the sector Dieren
+    // (the same day) the scene comes after the sector's own unit "In de productie", which never moves.
+    naUnit: 'u.factory',
     beurten: [
       { wie: 'henk', nl: 'Goedemiddag. Jij staat vandaag aan band twee.' },
       { wie: 'henk', nl: 'De pauze is om kwart over zes. Die duurt een half uur.' },
@@ -1759,6 +1759,108 @@ export const geluidsscenes: Geluidsscene[] = [
           { nl: 'Wat ijs.', goed: true },
         ],
         uitleg: { nl: 'IJs op een bult helpt tegen de pijn.', en: 'Ice on a bump helps against the pain.' },
+      },
+    ],
+  },
+
+  // ---------------------------------------------------------------- Dieren (4 December 2026)
+  {
+    id: 'g.dieren.mestgas',
+    sector: 'animals',
+    titel: 'We mixen de mest',
+    naUnit: 'u.livestock',
+    recht: true, // ⚖️ een veiligheidsregel: niet in de stal als de mest wordt gemixt
+    beurten: [
+      { wie: 'henk', nl: 'We gaan zo de mest mixen.' },
+      { wie: 'henk', nl: 'Doe alle deuren van de stal open. En ga dan naar buiten.' },
+      { wie: 'ik', nl: 'Hoe lang moet ik buiten blijven?' },
+      { wie: 'henk', nl: 'Tot twaalf uur. Ga nooit in de stal als we mixen.' },
+    ],
+    geluid: { nl: 'Een koeienstal: koeien loeien zacht, een trekker draait buiten, een grote ventilator zoemt.', niveau: 'midden' },
+    vragen: [
+      {
+        vraag: 'Wat doe je eerst?',
+        opties: [
+          { nl: 'Je doet de deuren open.', goed: true },
+          { nl: 'Je mest eerst de stal uit.' },
+          { nl: 'Je gaat naar de kalveren.' },
+        ],
+        uitleg: { nl: 'Henk zegt: doe alle deuren van de stal open.', en: 'Henk says: open all the doors of the stable.' },
+      },
+      {
+        vraag: 'Tot hoe laat blijf je buiten?',
+        opties: [
+          { nl: 'Tot tien uur.' },
+          { nl: 'Tot half twaalf.' },
+          { nl: 'Tot twaalf uur.', goed: true },
+        ],
+        uitleg: { nl: 'Henk zegt: tot twaalf uur.', en: 'Henk says: until twelve o’clock.' },
+      },
+    ],
+  },
+  {
+    id: 'g.dieren.koe',
+    sector: 'animals',
+    titel: 'Koe 312 krijgt medicijnen',
+    naUnit: 'u.livestock',
+    beurten: [
+      { wie: 'jada', nl: 'Koe 312 krijgt medicijnen. Ze heeft een rode band.' },
+      { wie: 'jada', nl: 'Haar melk gaat niet in de melktank. Doe die in de emmer.' },
+      { wie: 'ik', nl: 'Oké. Tot wanneer?' },
+      { wie: 'jada', nl: 'Tot vrijdag. Kijk ook altijd even naar het oormerk.' },
+    ],
+    geluid: { nl: 'Een melkstal: een melkmachine pompt, een koe loeit, water spat op de vloer.', niveau: 'zacht' },
+    vragen: [
+      {
+        vraag: 'Wat heeft koe 312?',
+        opties: [
+          { nl: 'Een groene band.' },
+          { nl: 'Een rode band.', goed: true },
+          { nl: 'Een blauwe band.' },
+        ],
+        uitleg: { nl: 'Jada zegt: ze heeft een rode band.', en: 'Jada says: she has a red band.' },
+      },
+      {
+        vraag: 'Waar mag haar melk niet in?',
+        opties: [
+          { nl: 'In de melktank.', goed: true },
+          { nl: 'In de grote emmer.' },
+          { nl: 'In de fles.' },
+        ],
+        uitleg: { nl: 'Haar melk mag niet in de melktank.', en: 'Her milk may not go into the milk tank.' },
+      },
+    ],
+  },
+  {
+    id: 'g.dieren.hond',
+    sector: 'animals',
+    titel: 'Max moet nog uit',
+    naUnit: 'u.animalcare',
+    beurten: [
+      { wie: 'henk', nl: 'Max moet nog uit. Neem de korte riem, hij trekt hard.' },
+      { wie: 'henk', nl: 'En doe de deur goed dicht achter je.' },
+      { wie: 'ik', nl: 'Moet hij een muilkorf om?' },
+      { wie: 'henk', nl: 'Ja. Hij bijt als hij bang is.' },
+    ],
+    geluid: { nl: 'Een dierenpension: honden blaffen ver weg, een hek gaat open, een riem rammelt.', niveau: 'midden' },
+    vragen: [
+      {
+        vraag: 'Welke riem neem je?',
+        opties: [
+          { nl: 'De groene riem.' },
+          { nl: 'De korte riem.', goed: true },
+          { nl: 'De rode riem.' },
+        ],
+        uitleg: { nl: 'Henk zegt: neem de korte riem.', en: 'Henk says: take the short lead.' },
+      },
+      {
+        vraag: 'Waarom moet Max een muilkorf om?',
+        opties: [
+          { nl: 'Hij bijt.', goed: true },
+          { nl: 'Hij trekt.' },
+          { nl: 'Hij eet.' },
+        ],
+        uitleg: { nl: 'Henk zegt: hij bijt als hij bang is.', en: 'Henk says: he bites when he is scared.' },
       },
     ],
   },

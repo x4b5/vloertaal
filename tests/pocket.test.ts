@@ -2712,6 +2712,17 @@ describe('pocket card phrases', () => {
       'Loop langzaam, omdat de vloer nat is.',
       'De machine lekt. Daarom heb ik hem uitgezet.',
       'Mag ik een voorstel doen?',
+      // Dieren (u.livestock and u.animalcare, 4 December 2026):
+      'De drinkbak is kapot. Wie kan hem maken?',
+      'Er ligt iemand bij de mestput. Bel 112!',
+      'Krijgt deze koe medicijnen?',
+      'Waar trek ik de bedrijfskleding aan?',
+      'Ik mest de stal elke ochtend uit.',
+      'Er is een hond ontsnapt!',
+      'Nummer 12 eet niet sinds vanochtend.',
+      'Ze heeft goed gegeten en veel gespeeld.',
+      'Ik laat de honden om acht uur uit.',
+      'Deze hond loopt mank.',
     ]);
     for (const unit of [...units, ...allRegionUnits('taal')]) for (const p of pocketPhrases(unit)) if (!pending.has(p.nl)) expect(said.has(p.nl), `${unit.id} ${p.nl}`).toBe(true);
   });

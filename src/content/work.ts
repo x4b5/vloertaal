@@ -5824,6 +5824,164 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
   ),
 ]);
 
+// ---- Animals: the farm and animal care (the owner's choice, 4 December 2026) ----
+// The two own units of the new sector Dieren (src/content/sectors.ts `animals`, in the group "Zorg,
+// kinderen en dieren"): livestock farming (feeding, mucking out, milking, hygiene between farm and
+// outside) and animal care (kennels and cages, safe handling, a sick animal, the owner of a pet).
+// In the path of a learner who chose Dieren they come in the sector slot; in every other course they
+// are appended at the very end (workUnits below), so no existing course changes. Already words of
+// other lessons, used here in a sentence or the chat only: "de laarzen", "het medicijn" and "ophalen". The drawings (placeholders for now): src/pictures/groupDieren.tsx.
+
+const livestockUnit = unit('livestock', 'Working with livestock', 'Werken met vee', '🐄', '#7d6a2e', [
+  lesson(
+    'feeding',
+    'Feeding the animals',
+    [
+      ['voer', 'het voer', 'the feed (food for animals)', '🌾'],
+      ['voeren', 'voeren', 'to feed (animals)', '🥣'],
+      ['drinkbak', 'de drinkbak', 'the drinking trough', '💧'],
+      ['hooi', 'het hooi', 'the hay', '🌿'],
+      ['stro', 'het stro', 'the straw', '🟨'],
+      ['kalf', 'het kalf', 'the calf', '🐮'],
+    ],
+    [
+      ['Geef de kalveren twee keer per dag melk.', 'Give the calves milk twice a day.'],
+      ['Is de drinkbak leeg? Vul hem meteen.', 'Is the drinking trough empty? Fill it at once.'],
+      ['Leg vers stro bij de kalveren.', 'Put fresh straw down for the calves.'],
+    ],
+    [['Heb je de kalveren al gevoerd?', 'Have you fed the calves yet?'], ['Ja, en ik heb de drinkbakken gecontroleerd.', 'Yes, and I checked the drinking troughs.']],
+  ),
+  lesson(
+    'mucking',
+    'Cleaning out the stable',
+    [
+      ['stal', 'de stal', 'the stable, the cowshed', '🏚️'],
+      ['uitmesten', 'uitmesten', 'to muck out (clean the dung out of a stable)', '🧹'],
+      ['mest', 'de mest', 'the dung, the manure', '💩'],
+      ['mestkelder', 'de mestkelder', 'the manure pit (under the stable floor)', '🕳️'],
+      ['trekker', 'de trekker', 'the tractor', '🚜'],
+      ['ventilatie', 'de ventilatie', 'the ventilation (fresh air in and out)', '🌬️'],
+    ],
+    [
+      ['Ik mest de stal elke ochtend uit.', 'I muck out the stable every morning.'],
+      ['Ga nooit in de mestkelder.', 'Never go into the manure pit.'],
+      ['Pas op, de trekker rijdt achteruit.', 'Watch out, the tractor is reversing.'],
+    ],
+    [['Waarom staan alle deuren open?', 'Why are all the doors open?'], ['We mixen de mest. Dan komt er gevaarlijk gas vrij.', 'We are mixing the manure. Then dangerous gas comes out.']],
+  ),
+  lesson(
+    'milking',
+    'Milking',
+    [
+      ['koe', 'de koe', 'the cow', '🐄'],
+      ['melken', 'melken', 'to milk', '🥛'],
+      ['melkrobot', 'de melkrobot', 'the milking robot', '🤖'],
+      ['uier', 'de uier', 'the udder', '🍼'],
+      ['melktank', 'de melktank', 'the milk tank', '🛢️'],
+      ['oormerk', 'het oormerk', 'the ear tag (the number in the ear of an animal)', '🏷️'],
+    ],
+    [
+      ['Ik melk de koeien om vijf uur.', 'I milk the cows at five o’clock.'],
+      ['Kijk eerst naar het oormerk.', 'Look at the ear tag first.'],
+      ['De melk van deze koe mag niet in de tank.', 'The milk of this cow may not go into the tank.'],
+    ],
+    [['Welke koe krijgt medicijnen?', 'Which cow is getting medicine?'], ['Nummer 312. Haar melk gaat niet in de melktank.', 'Number 312. Her milk does not go into the milk tank.']],
+  ),
+  lesson(
+    'farmhygiene',
+    'Clean in, clean out',
+    [
+      ['ontsmetten', 'ontsmetten', 'to disinfect', '🧴'],
+      ['bedrijfskleding', 'de bedrijfskleding', 'the farm clothes (clothes that stay at work)', '👕'],
+      ['varken', 'het varken', 'the pig', '🐖'],
+      ['kip', 'de kip', 'the chicken', '🐔'],
+      ['dierziekte', 'de dierziekte', 'the animal disease', '🦠', false],
+      ['douchen', 'douchen', 'to shower', '🚿'],
+    ],
+    [
+      ['Ik douche voor ik naar de varkens ga.', 'I shower before I go to the pigs.'],
+      ['Trek eerst de bedrijfskleding aan.', 'Put on the farm clothes first.'],
+      ['Ontsmet je laarzen bij de deur.', 'Disinfect your boots at the door.'],
+    ],
+    [['Mag mijn vriend even in de stal kijken?', 'May my friend have a quick look in the stable?'], ['Nee, dat mag niet. Zo komt er geen dierziekte binnen.', 'No, that is not allowed. That way no animal disease gets in.']],
+  ),
+]);
+
+const animalcareUnit = unit('animalcare', 'Animal care', 'Dierverzorging', '🐕', '#a0612b', [
+  lesson(
+    'kennel',
+    'Cages and kennels',
+    [
+      ['hond', 'de hond', 'the dog', '🐕'],
+      ['kat', 'de kat', 'the cat', '🐈'],
+      ['kooi', 'de kooi', 'the cage', '🪺'],
+      ['voerbak', 'de voerbak', 'the food bowl', '🥣'],
+      ['uitlaten', 'uitlaten', 'to walk (a dog)', '🦮'],
+      ['riem', 'de riem', 'the lead, the leash', '🪢'],
+    ],
+    [
+      ['Ik laat de honden om acht uur uit.', 'I walk the dogs at eight o’clock.'],
+      ['Maak de kooi elke dag schoon.', 'Clean the cage every day.'],
+      ['Doe de deur van de kooi goed dicht.', 'Close the cage door properly.'],
+    ],
+    [['Welke hond moet nog uit?', 'Which dog still has to go out?'], ['Max. Neem een korte riem, hij trekt hard.', 'Max. Take a short lead, he pulls hard.']],
+  ),
+  lesson(
+    'animalsafe',
+    'Safe with animals',
+    [
+      ['bijten', 'bijten', 'to bite', '🦷'],
+      ['krabben', 'krabben', 'to scratch', '🐾'],
+      ['muilkorf', 'de muilkorf', 'the muzzle', '😷'],
+      ['grommen', 'grommen', 'to growl', '😠'],
+      ['aaien', 'aaien', 'to stroke, to pet', '🤚'],
+      ['trappen', 'trappen', 'to kick (an animal kicks)', '🐴'],
+    ],
+    [
+      ['Ga niet achter het paard staan.', 'Do not stand behind the horse.'],
+      ['Deze hond bijt. Doe eerst de muilkorf om.', 'This dog bites. Put the muzzle on first.'],
+      ['Ik ben gebeten. Wat moet ik doen?', 'I have been bitten. What should I do?'],
+    ],
+    [['Mag ik de kat aaien?', 'May I stroke the cat?'], ['Liever niet. Ze is bang en krabt snel.', 'Better not. She is scared and scratches quickly.']],
+  ),
+  lesson(
+    'sickanimal',
+    'A sick animal',
+    [
+      ['dierenarts', 'de dierenarts', 'the vet', '🩺'],
+      ['mank', 'mank', 'lame (walks badly)', '🦿'],
+      ['eetlust', 'de eetlust', 'the appetite', '🍽️', false],
+      ['lusteloos', 'lusteloos', 'listless (tired, no energy)', '😔', false],
+      ['apartzetten', 'apart zetten', 'to put apart (away from the others)', '↔️'],
+      ['gedrag', 'het gedrag', 'the behaviour', '👀', false],
+    ],
+    [
+      ['Deze hond loopt mank.', 'This dog is limping.'],
+      ['De kat eet niet. Ik bel de dierenarts.', 'The cat is not eating. I am calling the vet.'],
+      ['Zet het zieke dier apart.', 'Put the sick animal apart.'],
+    ],
+    [['Wat is er met Bello?', 'What is wrong with Bello?'], ['Hij eet niet en ligt de hele dag. Ik heb het opgeschreven.', 'He does not eat and lies down all day. I wrote it down.']],
+  ),
+  lesson(
+    'petowner',
+    'The owner and the pet',
+    [
+      ['eigenaar', 'de eigenaar', 'the owner', '🧑'],
+      ['huisdier', 'het huisdier', 'the pet', '🐹'],
+      ['vaccinatie', 'de vaccinatie', 'the vaccination', '💉'],
+      ['chip', 'de chip', 'the microchip (under the skin of an animal)', '🔖'],
+      ['borstelen', 'borstelen', 'to brush', '🪮'],
+      ['vacht', 'de vacht', 'the coat, the fur (of an animal)', '🧶'],
+    ],
+    [
+      ['U kunt Bello om vijf uur ophalen.', 'You can pick Bello up at five o’clock.'],
+      ['Heeft uw hond alle vaccinaties?', 'Has your dog had all its vaccinations?'],
+      ['Ik heb zijn vacht vandaag geborsteld.', 'I brushed his coat today.'],
+    ],
+    [['Hoe ging het met Luna?', 'How did it go with Luna?'], ['Goed. Ze heeft goed gegeten en veel gespeeld.', 'Fine. She ate well and played a lot.']],
+  ),
+]);
+
 // ---- Course order of everything in this file ----
 
 const byId = (id: string) => coreUnits.find((u) => u.id === id)!;
@@ -5912,6 +6070,10 @@ export const workUnits: Unit[] = [
   reasonUnit,
   // "Klanten helpen" (4 December 2026), a basis unit at the very end (see "Helping customers" above).
   customersUnit,
+  // The own units of the new sector Dieren (4 December 2026), at the very end (see "Animals: the
+  // farm and animal care" above).
+  livestockUnit,
+  animalcareUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

@@ -88,6 +88,8 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   ['u.recycling', 'r.afval'],
   ['u.toddlers', 'r.kinderopvang'],
   ['u.daycare', 'r.kinderopvang'],
+  ['u.livestock', 'r.dieren'],
+  ['u.animalcare', 'r.dieren'],
 ];
 
 /**

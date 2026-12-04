@@ -439,4 +439,13 @@ export const ZEG_HET_NL: Record<string, ZegHetWrong> = {
     { text: 'Geen probleem, ik geef het hem straks wel. Doei!', feedback: 'Zonder toestemming op papier geef je geen medicijn.' },
     { text: 'Nee, medicijnen geven doen wij hier nooit. Sorry.', feedback: 'Met een formulier mag het meestal wel. Vraag dat eerst.' },
   ],
+  // Dieren (4 december 2026, curriculum, deel 10).
+  'r.l.dieren.1.mo1': [
+    { text: 'Oké, ik hou de ladder vast. Wel snel zijn, hè.', feedback: 'In de mestkelder kan gas zitten. Houd hem tegen.' },
+    { text: 'Doe maar. Ik ga ondertussen de koeien voeren.', feedback: 'Dan is Kees alleen bij het gas. Zeg nee, en bel.' },
+  ],
+  'r.l.dieren.2.mo1': [
+    { text: 'Bello doet raar. Ik geef hem wel even een pil.', feedback: 'Geef geen medicijn zelf. Zeg wat je ziet.' },
+    { text: 'Er is iets met een hond, denk ik. Weet ik niet precies.', feedback: 'Dat is vaag. Zeg welk dier, wat je ziet en sinds wanneer.' },
+  ],
 };

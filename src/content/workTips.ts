@@ -4970,7 +4970,137 @@ const customersTips: CultureTip[] = [
   ),
 ];
 
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips].sort(
+/**
+ * The tips of the sector Dieren (u.livestock and u.animalcare, 4 December 2026, src/content/work.ts):
+ * water first, manure gas, the milk of a treated cow, clean in and clean out, closing doors and gates,
+ * a bite or a scratch, telling what you see in a sick animal, and talking to the owner of a pet. The
+ * company's own way of working (HOUSE_LINE) and social norms (NONE); no amount or article of law, so
+ * no ⚖️ note. "Here", not "in the Netherlands": the same in Belgium.
+ */
+const animalsTips: CultureTip[] = [
+  tipFor(
+    'feeding',
+    '💧',
+    'Water first, every round',
+    'An animal can go without food for a while, but not without water. Look at every drinking trough on every round, also when it is cold. Is a trough empty, dirty or broken? Fill it or clean it at once, and tell your supervisor about a broken one. Does an animal not come to eat? Write it down and say it.',
+    ['De drinkbak is kapot. Wie kan hem maken?', 'The drinking trough is broken. Who can fix it?'],
+    'On your round you see that a drinking trough in the calf shed gives no water. Your shift ends in ten minutes. What do you do?',
+    [
+      'Tell your supervisor before you go home.',
+      'Leave it for the next shift to see.',
+      'Give the calves water tomorrow morning.',
+    ],
+    'Animals without water suffer within hours. A short message before you leave makes sure someone fixes it today.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'mucking',
+    '🕳️',
+    'Manure gas: stay out',
+    'Manure gives off gases. Some of them you cannot smell, and they can make you faint in seconds. Never go into a manure pit, a manure tank or a closed silo, not even to help someone. When the manure is mixed, stay out of the stable, and open the doors. Does someone fall down near the manure? Do not go in after them: call for help.',
+    ['Er ligt iemand bij de mestput. Bel 112!', 'Someone is lying by the manure pit. Call 112!'],
+    'A colleague drops his phone into the manure pit. He asks you to hold the ladder while he climbs in. What do you do?',
+    [
+      'Say no, and tell your supervisor.',
+      'Hold the ladder, it will only take a minute.',
+      'Climb in yourself, you are faster.',
+    ],
+    'The gas in a manure pit can kill in seconds, and helpers often die too. A phone is never worth that.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'milking',
+    '🏷️',
+    'Medicine milk stays out of the tank',
+    'A cow that gets medicine, such as antibiotics, gives milk that may not go into the milk tank for a few days. On most farms such a cow has a mark: a band on her leg, a sign, or a note in the milking robot. Always look at the ear tag and the mark before you milk. Not sure? Ask first. One mistake can make a whole tank of milk worthless.',
+    ['Krijgt deze koe medicijnen?', 'Is this cow getting medicine?'],
+    'You are milking. A cow has a red band on her leg. Nobody told you why. What do you do?',
+    [
+      'Ask before you milk her.',
+      'Milk her like the other cows.',
+      'Skip her, and say nothing.',
+    ],
+    'The band can mean that her milk must stay out of the tank. Asking takes a minute; a spoiled tank costs the farm a lot.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'farmhygiene',
+    '🧴',
+    'Clean in, clean out',
+    'Animal diseases spread fast, on boots, clothes and hands. Many farms have a clean side and a dirty side. Change into the farm clothes and boots, and on some farms you shower first. Disinfect your boots at the door. Do not let friends or family into the stables. Do you have pigs or chickens at home? Tell your employer: some farms have rules about it.',
+    ['Waar trek ik de bedrijfskleding aan?', 'Where do I put on the farm clothes?'],
+    'It is your first day on a pig farm. You are in a hurry and you are already wearing clean work clothes from home. What do you do?',
+    [
+      'Change into the farm clothes anyway.',
+      'Go in with your own clothes on.',
+      'Put the farm clothes on over your own.',
+    ],
+    'Clothes from outside can bring a disease in. The farm clothes stay on the farm, so the animals stay healthy.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'kennel',
+    '🚪',
+    'Close every door twice',
+    'An animal that gets out can get lost, get hurt on the road, or fight with another animal. Close every cage, kennel and gate behind you, also when you are only gone for a moment. Check it twice: is the latch really shut? Did an animal escape? Tell a colleague at once, and do not run after it: that often makes it run away.',
+    ['Er is een hond ontsnapt!', 'A dog has escaped!'],
+    'You walk a dog back to its kennel. The phone rings in the office. What do you do?',
+    [
+      'First shut the kennel, then answer.',
+      'Answer the phone, the dog will stay.',
+      'Leave the door open, you are back soon.',
+    ],
+    'A dog can be gone in seconds. The phone can wait one moment; a lost or hurt animal cannot be undone.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'animalsafe',
+    '🩹',
+    'A bite or a scratch: always tell',
+    'Even a friendly animal can bite, scratch or kick when it is scared or in pain. Move calmly, speak softly, and come from the side, never from behind. Were you bitten or scratched? Wash the wound with water and soap, and tell your supervisor. A small wound can get infected, so go to a doctor if it swells, hurts or gets red.',
+    ['Ik ben gebeten. Ik heb het schoongemaakt.', 'I have been bitten. I have cleaned it.'],
+    'A cat scratches your hand. It bleeds a little. You have a lot of work. What do you do?',
+    [
+      'Wash it well, and tell your supervisor.',
+      'Ignore it, it is only a scratch.',
+      'Put a plaster on and say nothing.',
+    ],
+    'Bites and scratches from animals get infected easily. Washing helps, and your supervisor knows what to do next.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'sickanimal',
+    '📝',
+    'Say what you see',
+    'You see the animals every day, so you often notice first that something is wrong. Does an animal eat less, limp, lie still, or behave differently? Write down what you see, which animal, and since when. Tell your supervisor or the vet. Never give medicine on your own, not even medicine that helped another animal.',
+    ['Nummer 12 eet niet sinds vanochtend.', 'Number 12 has not eaten since this morning.'],
+    'A rabbit has not eaten its food since yesterday. There is medicine on the shelf that helped another rabbit. What do you do?',
+    [
+      'Tell your supervisor what you saw.',
+      'Give the rabbit that medicine yourself.',
+      'Wait a few days and see if it eats.',
+    ],
+    'Only the vet decides on medicine. What you saw, and since when, helps the vet most.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'petowner',
+    '🐾',
+    'Tell the owner how it went',
+    'For many people, a pet is part of the family. When an owner brings or picks up a pet, say hello to the animal and to the owner. Say "u" to the owner. Tell them shortly how it went: did it eat, play, sleep? Did you notice something, such as a wound or less appetite? Say it calmly, and say who they can ask.',
+    ['Ze heeft goed gegeten en veel gespeeld.', 'She ate well and played a lot.'],
+    'An owner picks up her dog. You noticed that the dog scratched its ear a lot. What do you do?',
+    [
+      'Tell her calmly what you saw.',
+      'Say nothing, she will see it herself.',
+      'Tell her the dog is sick.',
+    ],
+    'The owner wants to know how her pet is. What you saw helps her decide whether to go to the vet.',
+    NONE,
+  ),
+];
+
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips, ...animalsTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

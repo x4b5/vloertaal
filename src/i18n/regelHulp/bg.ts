@@ -22,6 +22,7 @@ const lines: Record<string, string> = {
   'Een cv is kort en eerlijk. Ook zorg en vrijwilligerswerk tellen.': 'CV-то е кратко и честно. Грижата за близки и доброволната работа също се броят.',
   'Een lint in de grond, een nest of een naald? Stop, en meld het.': 'Лента в земята, гнездо или игла? Спри и съобщи.', // nieuw, nalezen
   'Een sollicitatiemail: onderwerp, nette groet, waarom jij, en je cv erbij.': 'Имейл за кандидатстване: тема, учтив поздрав, защо точно ти, и приложи CV-то си.',
+  'Een ziek of gewond dier? Meld het meteen. Geef nooit zelf medicijnen.': 'Болно или ранено животно? Съобщи веднага. Никога не давай сам лекарства.', // nieuw, nalezen
   'Eerst checken, dan pas doorsturen. Wie zegt het, en waar staat het nog meer?': 'Първо провери, после препращай. Кой го казва и къде другаде го пише?',
   'Eerst de POK tekenen. Dan pas beginnen met je stage.': 'Първо подпиши договора за практика (POK). Чак после започни стажа си.',
   'Eerst een VOG en het register. Er kijkt of luistert altijd iemand mee.': 'Първо свидетелство за съдимост (VOG) и вписване в регистъра (personenregister). Винаги някой може да те види или чуе.', // nieuw, nalezen
@@ -58,6 +59,7 @@ const lines: Record<string, string> = {
   'Meer dan 5,5 uur werken? Dan heb je recht op pauze.': 'Работиш повече от 5,5 часа? Тогава имаш право на почивка.',
   'Meld elk ongeluk, ook een klein ongeluk.': 'Съобщавай за всяка злополука, дори за малка.',
   'Meng nooit schoonmaakmiddelen. Lees eerst het etiket.': 'Никога не смесвай почистващи препарати. Първо прочети етикета.',
+  'Mest geeft gevaarlijk gas. Ga nooit in een mestkelder of silo.': 'Торът отделя опасен газ. Никога не влизай в торовата яма (mestkelder) или в силоз.', // nieuw, nalezen
   'Minder dan 4 dagen van tevoren opgeroepen? Je mag nee zeggen.': 'Повикаха те за работа по-малко от 4 дни предварително? Можеш да кажеш „не“.',
   'Na Entree: ga door naar niveau 2, of werk en leer tegelijk.': 'След Entree: продължи на ниво 2 или работи и учи едновременно.',
   'Na een nachtdienst heb je recht op lange rust.': 'След нощна смяна имаш право на дълга почивка.',

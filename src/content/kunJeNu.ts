@@ -410,6 +410,15 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan een ouder vertellen hoe de dag ging.', 'A1', 'gesprekken', 'I can tell a parent how the day went.'],
     ['Ik kan vragen wie een kind komt ophalen.', 'A1', 'gesprekken', 'I can ask who is coming to pick up a child.'],
   ]),
+  // Werken met vee and Dierverzorging (4 December 2026, the new sector Dieren): two lines each.
+  onderwerp('u.livestock', 'Werken met vee', [
+    ['Ik kan zeggen dat een drinkbak kapot is.', 'A1', 'spreken', 'I can say that a drinking trough is broken.'],
+    ['Ik kan vragen welke koe medicijnen krijgt.', 'A1', 'gesprekken', 'I can ask which cow is getting medicine.'],
+  ]),
+  onderwerp('u.animalcare', 'Dierverzorging', [
+    ['Ik kan zeggen wat ik zie aan een ziek dier.', 'A1', 'spreken', 'I can say what I see in a sick animal.'],
+    ['Ik kan een eigenaar vertellen hoe het ging.', 'A1', 'gesprekken', 'I can tell an owner how it went.'],
+  ]),
   // The second own units of Schoonmaak, Horeca, Zorg and Winkel (23 November 2026): two lines each.
   onderwerp('u.housekeeping', 'Sanitair, hotel en machines', [
     ['Ik kan zeggen dat een toilet verstopt is.', 'A1', 'spreken', 'I can say that a toilet is blocked.'],
@@ -586,6 +595,11 @@ export const KUN_REGELS: KunOnderwerp[] = [
   onderwerp('r.kinderopvang', 'Werken in de kinderopvang', [
     ['Ik kan een ouder vragen een formulier te tekenen.', '1F', 'gesprekken'],
     ['Ik kan opschrijven wat ik bij een kind zie.', '1F', 'schrijven'],
+  ]),
+  // Werken met dieren (4 december 2026, de sector Dieren).
+  onderwerp('r.dieren', 'Werken met dieren', [
+    ['Ik kan nee zeggen als iemand de mestkelder in wil.', '1F', 'gesprekken'],
+    ['Ik kan melden dat een dier ziek is.', '1F', 'spreken'],
   ]),
 ];
 

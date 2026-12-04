@@ -414,4 +414,16 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.complaint", title: "A customer complains" },
       { id: "l.athome", title: "At the customer's home" },
   ] },
+  { id: "u.livestock", title: "Working with livestock", titleNl: "Werken met vee", emoji: "🐄", color: "#7d6a2e", lessons: [
+      { id: "l.feeding", title: "Feeding the animals" },
+      { id: "l.mucking", title: "Cleaning out the stable" },
+      { id: "l.milking", title: "Milking" },
+      { id: "l.farmhygiene", title: "Clean in, clean out" },
+  ] },
+  { id: "u.animalcare", title: "Animal care", titleNl: "Dierverzorging", emoji: "🐕", color: "#a0612b", lessons: [
+      { id: "l.kennel", title: "Cages and kennels" },
+      { id: "l.animalsafe", title: "Safe with animals" },
+      { id: "l.sickanimal", title: "A sick animal" },
+      { id: "l.petowner", title: "The owner and the pet" },
+  ] },
 ];

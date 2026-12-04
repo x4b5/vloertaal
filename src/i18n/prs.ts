@@ -292,7 +292,7 @@ const lang: HelpLanguageSource = {
     settingOn: 'روشن',
     settingOff: 'خاموش',
     sectorGroupMake: 'ساخت و انتقال',
-    sectorGroupCare: "مراقبت و اطفال", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "مراقبت، اطفال و حیوانات", // nieuw, nalezen
     sectorGroupShop: 'دکان و رستورانت', // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupBuild: 'ساختمان و فنی', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'صدای زن',
@@ -493,6 +493,7 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "خدمات و امنیت", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "کار در بیرون", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "کودکستان", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "حیوانات و مواشی", // nieuw, nalezen
     sectorWaste: "کثافات و بازیافت", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "صنعت مواد خوراکی", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "امنیت", // nieuw, nalezen // nagelezen AI 28 nov

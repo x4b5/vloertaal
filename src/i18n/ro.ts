@@ -292,7 +292,7 @@ const lang: HelpLanguageSource = {
     settingOn: 'Pornit',
     settingOff: 'Oprit',
     sectorGroupMake: 'Producție și transport',
-    sectorGroupCare: "Îngrijire și copii", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "Îngrijire, copii și animale", // nieuw, nalezen
     sectorGroupShop: 'Magazine și restaurante', // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupBuild: 'Construcții și tehnică', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Voce de femeie',
@@ -494,6 +494,7 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Servicii și pază", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Munca în aer liber", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Creșă și grădiniță", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "Animale și ferme", // nieuw, nalezen
     sectorWaste: "Deșeuri și reciclare", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Industria alimentară", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Pază și securitate", // nieuw, nalezen // nagelezen AI 28 nov

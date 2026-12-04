@@ -561,6 +561,20 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.sickchild': L('A', 'A', 'nakijken: de adrenalinepen, temperaturen ("de temperatuur nemen")'),
     'l.grouprules': L('A', 'A', 'nakijken: de pedagogisch medewerker ("de kinderbegeleider"), het vierogenprincipe, de mentor'),
   } },
+  // Werken met vee and Dierverzorging (Dieren, 4 December 2026): how the work is done; the tips name
+  // no law (manure gas, medicine milk and hygiene as the farm's own rules). Flemish words to check.
+  'u.livestock': { kind: 'A', lessons: {
+    'l.feeding': L('A', 'A', 'nakijken: de drinkbak ("de drinkbak", "de drinknippel"), het voer'),
+    'l.mucking': L('A', 'A', 'nakijken: de mestkelder ("de mestput", "de mestkelder"), de trekker ("de tractor")'),
+    'l.milking': L('A', 'A', 'nakijken: de melkrobot, het oormerk ("het oormerk", "de oormerk")'),
+    'l.farmhygiene': L('A', 'A', 'nakijken: de bedrijfskleding ("de bedrijfskledij"), ontsmetten'),
+  } },
+  'u.animalcare': { kind: 'A', lessons: {
+    'l.kennel': L('A', 'A', 'nakijken: de riem ("de leiband"), de kooi, uitlaten ("uitlaten", "wandelen met de hond")'),
+    'l.animalsafe': L('A', 'A', 'nakijken: de muilkorf, aaien ("aaien", "strelen")'),
+    'l.sickanimal': L('A', 'A', 'nakijken: de dierenarts ("de veearts" voor vee), mank ("mank", "kreupel")'),
+    'l.petowner': L('A', 'A', 'nakijken: de chip, de vaccinatie ("de inenting"), het baasje'),
+  } },
   // Veiligheid op het werk (23 November 2026): the same in Belgium. The safety signs (EU-richtlijn
   // 92/58/EEG), the hazard pictograms (CLP, an EU regulation), the fire classes (EN 2) and the hand
   // signals for lifting are EU-wide; VCA exists in Belgium too (BeSaCC-VCA: B-VCA and VOL-VCA, valid

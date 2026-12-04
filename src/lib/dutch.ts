@@ -126,6 +126,8 @@ const SEAMS: [whole: string, at: number | number[]][] = [
   ['bedrijfsongeval', 8],
   ['stagevergoeding', 5],
   ['geboorteverlof', 8],
+  // Dieren (4 December 2026).
+  ['bedrijfskleding', 8],
   // The four new lessons of 27 November 2026.
   ['functioneringsgesprek', 14],
   ['beoordelingsgesprek', 12],

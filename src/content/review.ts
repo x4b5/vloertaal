@@ -64,6 +64,9 @@ export const relatedUnits: Record<string, [string, string]> = {
   'u.reason': ['u.communicate', 'u.safety'],
   // Klanten helpen (4 December 2026): talking at work, and the shop.
   'u.customers': ['u.communicate', 'u.reason'],
+  // Dieren (4 December 2026): the other own unit, and the basis unit the work leans on.
+  'u.livestock': ['u.animalcare', 'u.safety'],
+  'u.animalcare': ['u.livestock', 'u.emergency'],
   'u.tech': ['u.safety', 'u.build'],
   'u.garage': ['u.safety', 'u.tech'],
   'u.stage': ['u.apply', 'u.grow'],
@@ -190,6 +193,9 @@ const relatedWords: Record<string, string[]> = {
   'u.reason': ['w.reden', 'w.glad'],
   // Klanten helpen: the customer and the complaint (in its sentences and tips).
   'u.customers': ['w.klant', 'w.klacht'],
+  // Dieren: boots and clean (livestock), the medicine and the wound (animal care).
+  'u.livestock': ['w.laarzen', 'w.schoon'],
+  'u.animalcare': ['w.medicijn', 'w.wond'],
   // Goed communiceren: angry (l.speakup) and slowly (l.understand), what the lessons are about.
   'u.communicate': ['w.boos', 'w.langzaam'],
   // Feedback en overleg: "praten" (Samenwerken) and the word "de feedback" itself (l.mistakes).

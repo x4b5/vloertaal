@@ -157,6 +157,8 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '🏖': 'w.zand',
   '🧭': 'w.wegwijzen',
   '😤': 'w.klagen',
+  // Dieren (4 December 2026): the owner's pet (c.petowner); the other new tips have drawings already.
+  '🐾': 'w.huisdier',
   // The five units of 23 November 2026 (Schoonmaak, Horeca, Zorg, Winkel, uitzendwerk): each tip shows
   // a word of its own lesson (placeholder drawings for now); the bill (💶, the work-rules table: cash)
   // and home care (🗝, the bunch of keys above) keep the drawings those emoji already have.

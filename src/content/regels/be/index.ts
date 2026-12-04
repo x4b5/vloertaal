@@ -41,6 +41,7 @@ import { be as beveiliging } from './units/sector-beveiliging';
 import { be as voeding } from './units/sector-voeding';
 import { be as afval } from './units/sector-afval';
 import { be as kinderopvang } from './units/sector-kinderopvang';
+import { be as dieren } from './units/sector-dieren';
 
 /**
  * The Belgian work rules (Vlaanderen), docs/werkregels-belgie.md. Every Dutch unit has a file in
@@ -61,6 +62,8 @@ const BY_NL: Record<string, BeUnit | undefined> = {
   // The six sectors of 23 November 2026 (docs/werkregels-belgie.md, §6): Belgian from the start.
   'r.groen': groen, 'r.facilitair': facilitair, 'r.beveiliging': beveiliging, 'r.voeding': voeding,
   'r.afval': afval, 'r.kinderopvang': kinderopvang,
+  // Dieren (4 December 2026): Belgian from the start.
+  'r.dieren': dieren,
 };
 
 /**

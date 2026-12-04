@@ -106,8 +106,8 @@ describe('access', () => {
       // Facilitair (23 November 2026); 37 with the eight units of Beveiliging, Voedingsindustrie, Afval
       // en recycling and Kinderopvang (the same day); 41 with the second units of Schoonmaak, Horeca,
       // Zorg and Winkel (the same day); 42 with the fourth own unit of Productie, "Operator in de
-      // procesindustrie" (the same day).
-      expect(sampleLessons('taal').length).toBeLessThan(43);
+      // procesindustrie" (the same day); 44 with the two units of Dieren (4 December 2026).
+      expect(sampleLessons('taal').length).toBeLessThan(45);
     });
 
     it('locks the rest, whatever the progress says; the daily review stays open', () => {

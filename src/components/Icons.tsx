@@ -361,6 +361,17 @@ export const RattleIcon = (p: IconProps) => (
   </Svg>
 );
 
+/** A paw: the sector Dieren (4 December 2026). */
+export const PawIcon = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M12 12.5c-2.6 0-5 2.6-5 5 0 1.6 1.2 2.5 2.6 2.5 1 0 1.6-.6 2.4-.6s1.4.6 2.4.6c1.4 0 2.6-.9 2.6-2.5 0-2.4-2.4-5-5-5z" {...stroke} strokeWidth={2} />
+    <circle cx="5.5" cy="10" r="1.8" {...stroke} strokeWidth={2} />
+    <circle cx="9.3" cy="5.8" r="1.8" {...stroke} strokeWidth={2} />
+    <circle cx="14.7" cy="5.8" r="1.8" {...stroke} strokeWidth={2} />
+    <circle cx="18.5" cy="10" r="1.8" {...stroke} strokeWidth={2} />
+  </Svg>
+);
+
 /** A question mark in a circle: "not sure yet". */
 export const QuestionIcon = (p: IconProps) => (
   <Svg {...p}>

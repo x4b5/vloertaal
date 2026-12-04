@@ -292,7 +292,7 @@ const lang: HelpLanguageSource = {
     settingOn: 'Açık',
     settingOff: 'Kapalı',
     sectorGroupMake: 'Üretim ve taşıma',
-    sectorGroupCare: "Bakım ve çocuklar", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "Bakım, çocuklar ve hayvanlar", // nieuw, nalezen
     sectorGroupShop: 'Mağaza ve yeme-içme', // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupBuild: 'İnşaat ve teknik', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Kadın sesi',
@@ -494,6 +494,7 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Hizmet ve güvenlik", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Açık havada çalışmak", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Çocuk bakımı", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "Hayvanlar ve hayvancılık", // nieuw, nalezen
     sectorWaste: "Atık ve geri dönüşüm", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Gıda sanayii", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Güvenlik", // nieuw, nalezen // nagelezen AI 28 nov
