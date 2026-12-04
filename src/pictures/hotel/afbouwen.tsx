@@ -2,30 +2,42 @@ import type { JSX } from 'react';
 import { CurveArrow, Ground, PAL } from '../kit';
 import { Figure } from '../bust';
 
+/** A steel bar of the tent frame as a thick stroke with a light top edge. */
+const bar = (d: string, w = 4.4) => (
+  <g>
+    <path d={d} stroke={PAL.steel} strokeWidth={w} fill="none" />
+    <path d={d} stroke={PAL.mist} strokeWidth="1.2" fill="none" transform="translate(-.6 -1)" />
+  </g>
+);
+
 export default {
   // "afbouwen": to take down, to dismantle — after the event Bram takes apart the steel frame of a
-  // party tent: the canvas is off, he lifts one roof bar off the two legs that still stand, a blue
-  // arrow takes it down to the pile, and the bars already taken off lie stacked on the ground.
+  // party tent. On the left what still stands: one leg and one half of the roof; dashed lines show
+  // the bars that are already gone. Bram walks away from it to the right, a bar low in his hands, to
+  // the neat pile of bars on the ground; a big arrow goes from the frame over him down to the pile.
   'w.afbouwen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={104} rx={54} ry={3.6} />
-      {/* What still stands: two legs and one half of the roof */}
-      <path d="M14 104V52M46 104V52" stroke={PAL.steel} strokeWidth="4" />
-      <path d="M14 52L30 40" stroke={PAL.steel} strokeWidth="4" />
-      <path d="M14 52H46" stroke={PAL.steel} strokeWidth="3" />
-      <rect x="11" y="49" width="6" height="6" rx="1" fill={PAL.steelDark} />
-      <rect x="43" y="49" width="6" height="6" rx="1" fill={PAL.steelDark} />
-      <rect x="27" y="37" width="6" height="6" rx="1" fill={PAL.steelDark} />
-      {/* The bars already taken off, stacked on the ground */}
-      <path d="M78 102H112M80 97H110M84 92H106" stroke={PAL.steel} strokeWidth="4.4" />
-      <path d="M78 102H112M80 97H110M84 92H106" stroke={PAL.mist} strokeWidth="1.2" transform="translate(0 -1.2)" />
-      {/* Bram, lifting the roof bar off */}
-      <Figure who="bram" x={66} y={104} s={0.8} step={0.3} left expr="neutral" far={[[0, -62], [6, -77]]} near={[[18, -64], [16, -80]]}>
-        <path d="M44 -90L-6 -74" stroke={PAL.steel} strokeWidth="5" />
-        <path d="M44 -91.4L-6 -75.4" stroke={PAL.mist} strokeWidth="1.4" />
+      <Ground cx={60} cy={104} rx={54} ry={3.4} />
+      {/* The bars already gone: dashed where they stood */}
+      <path d="M42 102V58L28 46" fill="none" stroke={PAL.steel} strokeWidth="2.6" strokeDasharray="4 4" />
+      {/* What still stands: one leg and the left half of the roof, with its joints */}
+      {bar('M14 103V58')}
+      {bar('M14 58L28 46')}
+      <rect x="10.5" y="54.5" width="7" height="7" rx="1" fill={PAL.steelDark} />
+      <rect x="24.5" y="42.5" width="7" height="7" rx="1" fill={PAL.steelDark} />
+      <rect x="9" y="101" width="10" height="3" rx="1" fill={PAL.steelDark} />
+      <rect x="37" y="101" width="10" height="3" rx="1" fill={PAL.steelDark} />
+      {/* The pile of bars already taken off, neat on the ground */}
+      {bar('M80 101.6H112', 4.6)}
+      {bar('M82 96.4H110', 4.6)}
+      {bar('M86 91.2H106', 4.6)}
+      {/* Bram walking away from the frame with a bar low in both hands */}
+      <Figure who="bram" x={62} y={104} s={0.68} step={0.65} expr="neutral" far={[[-8, -56], [6, -50]]} near={[[16, -58], [22, -50]]}>
+        <path d="M-14 -48H40" stroke={PAL.steel} strokeWidth="5.4" />
+        <path d="M-14 -49.6H40" stroke={PAL.mist} strokeWidth="1.5" />
       </Figure>
-      {/* It comes down, onto the pile */}
-      <CurveArrow from={[88, 30]} to={[100, 80]} bend={10} color={PAL.sky} width={5} head={10} />
+      {/* From the frame, over him, down to the pile */}
+      <CurveArrow from={[30, 30]} to={[98, 84]} bend={50} color={PAL.sky} width={5.4} head={10} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
