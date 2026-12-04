@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Budownictwo',
     sectorProduction: 'Produkcja',
     sectorCare: 'Opieka',
-    sectorHospitality: 'Gastronomia i hotele',
+    sectorHospitality: 'Restauracje i kawiarnie', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'Sklep i supermarket', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Sprzątanie',
     sectorHorticulture: 'Ogrodnictwo', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -484,7 +484,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Teraz z pamięci: jak to było po niderlandzku?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Słowa sprzed 2 tygodni lub dawniej: pamiętasz jeszcze {n} z {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Czasownik stoi na miejscu 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Gotowe: heb lub ben na miejscu 2, czasownik na końcu. Ben przy czasownikach iść, przyjść i zacząć (gaan, komen, beginnen) oraz gdy zmieniasz miejsce.', // nieuw, nalezen
+    pastRule: 'Gotowe: heb lub ben na miejscu 2, czasownik na końcu.', // nieuw, nalezen
+    pastRuleBen: 'Ben przy czasownikach iść, przyjść i zacząć (gaan, komen, beginnen) oraz gdy zmieniasz miejsce.', // nieuw, nalezen
     playPoints: 'Punkty', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Wszystkie twoje punkty', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Nastrój', // nieuw, nalezen // nagelezen AI 28 nov

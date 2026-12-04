@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'İnşaat',
     sectorProduction: 'Üretim',
     sectorCare: 'Sağlık ve bakım',
-    sectorHospitality: 'Otel ve restoran',
+    sectorHospitality: 'Restoran ve kafe', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'Mağaza ve market', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Temizlik',
     sectorHorticulture: 'Bahçecilik', // nagelezen (2e lezing)
@@ -484,7 +484,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Şimdi ezberden: Hollandacası neydi?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: '2 hafta veya daha önceki kelimeler: {m} kelimeden {n} tanesini hâlâ biliyordun.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Fiil 2. sıradadır.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Bitti: heb ya da ben 2. yerde, fiil sonda. Ben: gitmek, gelmek ve başlamak (gaan, komen, beginnen) ile, ve başka bir yere gidince.', // nieuw, nalezen
+    pastRule: 'Bitti: heb ya da ben 2. yerde, fiil sonda.', // nieuw, nalezen
+    pastRuleBen: 'Ben: gitmek, gelmek ve başlamak (gaan, komen, beginnen) ile, ve başka bir yere gidince.', // nieuw, nalezen
     playPoints: 'Puan', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Tüm puanların', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ortam', // nieuw, nalezen // nagelezen AI 28 nov

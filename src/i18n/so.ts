@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: "Dhismaha", // nieuw, nalezen // nagelezen AI 28 nov
     sectorProduction: "Wax soo saarka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorCare: "Daryeelka", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorHospitality: "Hudheelada iyo makhaayadaha", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorHospitality: 'Makhaayadaha iyo kafeyaasha', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: "Dukaanka iyo suuqa weyn", // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: "Nadaafadda", // nieuw, nalezen // nagelezen AI 28 nov
     sectorHorticulture: "Beerashada", // nieuw, nalezen // nagelezen AI 28 nov
@@ -484,7 +484,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: "Hadda xusuustaada ka dheh: maxay ahayd Af-Holandiis?", // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: "Erayada 2 toddobaad ama ka badan ka hor: weli waxaad taqaanay {n} ka mid ah {m}.", // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: "Ficilku wuxuu ku jiraa booska 2aad.", // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Dhammaad: heb ama ben meesha 2aad, falka dhammaadka. Ben waxaa la isticmaalaa marka la tago, la yimaado ama la bilaabo (gaan, komen, beginnen), iyo marka aad meel kale u guurto.', // nieuw, nalezen
+    pastRule: 'Dhammaad: heb ama ben meesha 2aad, falka dhammaadka.', // nieuw, nalezen
+    pastRuleBen: 'Ben waxaa la isticmaalaa marka la tago, la yimaado ama la bilaabo (gaan, komen, beginnen), iyo marka aad meel kale u guurto.', // nieuw, nalezen
     playPoints: "Dhibco", // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: "Dhammaan dhibcahaaga", // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: "Jawiga", // nieuw, nalezen // nagelezen AI 28 nov

@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Bau',
     sectorProduction: 'Produktion',
     sectorCare: 'Pflege',
-    sectorHospitality: 'Gastronomie und Hotels',
+    sectorHospitality: 'Restaurant und Café', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'Laden und Supermarkt', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Reinigung',
     sectorHorticulture: 'Gartenbau', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -484,7 +484,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Jetzt aus dem Kopf: Was hieß es auf Niederländisch?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Wörter, die du vor 2 Wochen oder früher gelernt hast: Du wusstest noch {n} von {m}.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     verbSecond: 'Das Verb steht an Stelle 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Fertig: heb oder ben an Stelle 2, das Verb am Ende. Ben bei gehen, kommen und anfangen (gaan, komen, beginnen), und wenn du an einen anderen Ort gehst.', // nieuw, nalezen
+    pastRule: 'Fertig: heb oder ben an Stelle 2, das Verb am Ende.', // nieuw, nalezen
+    pastRuleBen: 'Ben bei gehen, kommen und anfangen (gaan, komen, beginnen), und wenn du an einen anderen Ort gehst.', // nieuw, nalezen
     playPoints: 'Punkte', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Alle deine Punkte', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Stimmung', // nieuw, nalezen // nagelezen AI 28 nov

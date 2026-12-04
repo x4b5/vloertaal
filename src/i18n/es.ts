@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Construcción',
     sectorProduction: 'Producción',
     sectorCare: 'Cuidados',
-    sectorHospitality: 'Hostelería',
+    sectorHospitality: 'Restaurantes y bares', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'Tienda y supermercado', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Limpieza',
     sectorHorticulture: 'Horticultura', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -484,7 +484,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Ahora de memoria: ¿cómo era en neerlandés?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Palabras de hace 2 semanas o más: todavía sabías {n} de {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'El verbo va en el lugar 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Hecho: heb o ben en el lugar 2, el verbo al final. Ben con ir, venir y empezar (gaan, komen, beginnen), y cuando vas a otro lugar.', // nieuw, nalezen
+    pastRule: 'Hecho: heb o ben en el lugar 2, el verbo al final.', // nieuw, nalezen
+    pastRuleBen: 'Ben con ir, venir y empezar (gaan, komen, beginnen), y cuando vas a otro lugar.', // nieuw, nalezen
     playPoints: 'Puntos', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Todos tus puntos', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ambiente', // nieuw, nalezen // nagelezen AI 28 nov

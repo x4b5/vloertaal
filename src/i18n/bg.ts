@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Строителство',
     sectorProduction: 'Производство',
     sectorCare: 'Грижа за хора',
-    sectorHospitality: 'Хотели и ресторанти',
+    sectorHospitality: 'Ресторанти и кафенета', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'Магазин и супермаркет', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Почистване',
     sectorHorticulture: 'Градинарство', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -484,7 +484,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Сега наизуст: как беше на нидерландски?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Думи отпреди 2 седмици или повече: още помниш {n} от {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Глаголът е на място 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Готово: heb или ben на място 2, глаголът накрая. Ben с „отивам“, „идвам“ и „започвам“ (gaan, komen, beginnen) и когато отиваш на друго място.', // nieuw, nalezen
+    pastRule: 'Готово: heb или ben на място 2, глаголът накрая.', // nieuw, nalezen
+    pastRuleBen: 'Ben с „отивам“, „идвам“ и „започвам“ (gaan, komen, beginnen) и когато отиваш на друго място.', // nieuw, nalezen
     playPoints: 'Точки', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Всички твои точки', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Атмосфера', // nieuw, nalezen // nagelezen AI 28 nov

@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'ساختمان‌سازی',
     sectorProduction: 'تولید',
     sectorCare: 'مراقبت',
-    sectorHospitality: 'رستوران و هوتل',
+    sectorHospitality: 'رستوران و کافه', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'دکان و سوپرمارکیت', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'پاک‌کاری',
     sectorHorticulture: 'باغداری و گلخانه', // nagelezen (2e lezing)
@@ -483,7 +483,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'حالا از یاد: به هالندی چه بود؟', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'کلمه‌های ۲ هفته پیش یا قدیمی‌تر: هنوز {n} از {m} را می‌دانستید.', // nieuw, nalezen (AI-correctie 28 nov 2026)
     verbSecond: 'فعل در جای دوم است.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'تمام شده: heb یا ben در جای دوم، فعل در آخر. ben با رفتن، آمدن و شروع کردن (gaan, komen, beginnen)، و وقتی به جای دیگری می‌روید.', // nieuw, nalezen
+    pastRule: 'تمام شده: heb یا ben در جای دوم، فعل در آخر.', // nieuw, nalezen
+    pastRuleBen: 'ben با رفتن، آمدن و شروع کردن (gaan, komen, beginnen)، و وقتی به جای دیگری می‌روید.', // nieuw, nalezen
     playPoints: 'امتیاز', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'همهٔ امتیازهای شما', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'حال و هوا', // nieuw, nalezen // nagelezen AI 28 nov
