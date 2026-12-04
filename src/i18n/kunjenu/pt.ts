@@ -196,6 +196,11 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "Consigo indicar o caminho a um visitante.", // nieuw, nalezen
     'kjn.u.customers.2': "Consigo reagir com calma quando um cliente se queixa.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "Consigo dizer que um bebedouro está estragado.", // nieuw, nalezen
+    'kjn.u.livestock.2': "Consigo perguntar que vaca está a tomar medicamentos.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "Consigo dizer o que vejo num animal doente.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "Consigo contar a um dono como correu.", // nieuw, nalezen
   },
 };
 

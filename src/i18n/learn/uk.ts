@@ -368,6 +368,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Не знаєш напевно: без обіцянки, але з питанням до керівника.", // nieuw, nalezen
     'c.complaint.a.why': "Сердитий клієнт: добре слово і керівник.", // nieuw, nalezen
     'c.athome.a.why': "Питають, скільки ще: приблизно година, і наприкінці все прибрано.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Питають, чи телят нагодовано: так, і напувалки перевірено.", // nieuw, nalezen
+    'c.mucking.a.why': "Питають, чому двері відчинені: від перемішування йде газ.", // nieuw, nalezen
+    'c.milking.a.why': "Питають, яка корова: номер, і її молоко не йде в танк.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Питають, чи можна другові подивитися: ні, і чому.", // nieuw, nalezen
+    'c.kennel.a.why': "Питають, який собака: імʼя і який повідець узяти.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Питають, чи можна її погладити: краще ні, і чому.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Питають, що не так: що помічено, і все записано.", // nieuw, nalezen
+    'c.petowner.a.why': "Питають, як усе пройшло: вона їла й гралася.", // nieuw, nalezen
   },
 };
 

@@ -368,6 +368,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "ርግጸኛ ኣይኮነን: ቃል የለን፡ ግን ንተቖጻጻሪ ምሕታት።", // nieuw, nalezen
     'c.complaint.a.why': "ዝሓረቐ ዓሚል: ሕያዋይ ቃልን ተቖጻጻሪን።", // nieuw, nalezen
     'c.athome.a.why': "ክንደይ ከም ዝወስድ ተሓቲቱ: ኣስታት ሓደ ሰዓት፡ ጽፉፍ መወዳእታ ድማ።", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "ተመጊቦም እንተኾይኖም ተሓቲቱ: እወ፡ ገናዲ ድማ ተረጋጊጾም።", // nieuw, nalezen
+    'c.mucking.a.why': "ማዕጾታት ስለምንታይ ክፉታት ምዃኖም ተሓቲቱ: ምሕዋስ ጋዝ የውጽእ።", // nieuw, nalezen
+    'c.milking.a.why': "ኣየነይቲ ላም ተሓቲቱ: ቁጽራ፡ ጸባኣ ድማ ካብ ታንኪ ይርሕቕ።", // nieuw, nalezen
+    'c.farmhygiene.a.why': "ዓርኪ ክርኢ ይኽእል እንተኾይኑ ተሓቲቱ: ኣይፋል፡ ምኽንያቱ ድማ።", // nieuw, nalezen
+    'c.kennel.a.why': "ኣየናይ ከልቢ ተሓቲቱ: ስሙ፡ ኣየናይ ገመድ ከም ዝውሰድ ድማ።", // nieuw, nalezen
+    'c.animalsafe.a.why': "ክድረዝ ይኽእል እንተኾይኑ ተሓቲቱ: ዘይምግባሩ ይሓይሽ፡ ምኽንያቱ ድማ።", // nieuw, nalezen
+    'c.sickanimal.a.why': "እንታይ ከም ዝኾነ ተሓቲቱ: ዝተራእየ ነገር፡ ተጻሒፉ።", // nieuw, nalezen
+    'c.petowner.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: በሊዓ ተጻዊታ ድማ።", // nieuw, nalezen
   },
 };
 

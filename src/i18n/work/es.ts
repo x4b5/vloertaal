@@ -5451,6 +5451,169 @@ const t: CultureTranslation = {
     'c.athome.o2': "Buscas el baño sin preguntar.", // nieuw, nalezen
     'c.athome.o3': "Esperas hasta volver a la furgoneta.", // nieuw, nalezen
     'c.athome.w': "Es su casa. Preguntar primero es de buena educación, y la mayoría de los clientes dice que sí.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'u.livestock': "Trabajar con ganado", // nieuw, nalezen
+    'l.feeding': "Dar de comer a los animales", // nieuw, nalezen
+    'w.voer': "el pienso", // nieuw, nalezen
+    'w.voeren': "dar de comer", // nieuw, nalezen
+    'w.drinkbak': "el bebedero", // nieuw, nalezen
+    'w.hooi': "el heno", // nieuw, nalezen
+    'w.stro': "la paja", // nieuw, nalezen
+    'w.kalf': "el ternero", // nieuw, nalezen
+    's.feeding.1': "Da leche a los terneros dos veces al día.", // nieuw, nalezen
+    's.feeding.2': "¿El bebedero está vacío? Llénalo enseguida.", // nieuw, nalezen
+    's.feeding.3': "Pon paja fresca a los terneros.", // nieuw, nalezen
+    'c.feeding.q': "¿Ya has dado de comer a los terneros?", // nieuw, nalezen
+    'c.feeding.a': "Sí, y he revisado los bebederos.", // nieuw, nalezen
+    'c.feeding': "Primero el agua, en cada ronda", // nieuw, nalezen
+    'c.feeding.b': "Un animal puede pasar un tiempo sin comida, pero no sin agua. Mira cada bebedero en cada ronda, también cuando hace frío. ¿Un bebedero está vacío, sucio o roto? Llénalo o límpialo enseguida, y avisa a tu encargado si está roto. ¿Un animal no viene a comer? Apúntalo y dilo. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.feeding.p': "El bebedero está roto. ¿Quién lo puede arreglar?", // nieuw, nalezen
+    'c.feeding.s': "En tu ronda ves que un bebedero del establo de los terneros no da agua. Tu turno termina en diez minutos. ¿Qué haces?", // nieuw, nalezen
+    'c.feeding.o1': "Avisas a tu encargado antes de irte a casa.", // nieuw, nalezen
+    'c.feeding.o2': "Lo dejas para que lo vea el siguiente turno.", // nieuw, nalezen
+    'c.feeding.o3': "Das agua a los terneros mañana por la mañana.", // nieuw, nalezen
+    'c.feeding.w': "Los animales sin agua sufren en pocas horas. Un mensaje corto antes de irte hace que alguien lo arregle hoy.", // nieuw, nalezen
+    'l.mucking': "Limpiar el establo", // nieuw, nalezen
+    'w.stal': "el establo", // nieuw, nalezen
+    'w.uitmesten': "sacar el estiércol", // nieuw, nalezen
+    'w.mest': "el estiércol, el purín", // nieuw, nalezen
+    'w.mestkelder': "la fosa de purines", // nieuw, nalezen
+    'w.trekker': "el tractor", // nieuw, nalezen
+    'w.ventilatie': "la ventilación", // nieuw, nalezen
+    's.mucking.1': "Saco el estiércol del establo todas las mañanas.", // nieuw, nalezen
+    's.mucking.2': "No entres nunca en la fosa de purines.", // nieuw, nalezen
+    's.mucking.3': "Cuidado, el tractor va marcha atrás.", // nieuw, nalezen
+    'c.mucking.q': "¿Por qué están abiertas todas las puertas?", // nieuw, nalezen
+    'c.mucking.a': "Estamos mezclando el purín. Entonces sale un gas peligroso.", // nieuw, nalezen
+    'c.mucking': "Gas del purín: no entres", // nieuw, nalezen
+    'c.mucking.b': "El purín suelta gases. Algunos no tienen olor, y pueden hacer que te desmayes en segundos. No entres nunca en una fosa de purines, un depósito de purín o un silo cerrado, ni siquiera para ayudar a alguien. Cuando se mezcla el purín, quédate fuera del establo, y abre las puertas. ¿Alguien se cae cerca del purín? No entres a buscarlo: pide ayuda. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.mucking.p': "Hay alguien en el suelo junto a la fosa de purines. ¡Llama al 112!", // nieuw, nalezen
+    'c.mucking.s': "A un compañero se le cae el móvil en la fosa de purines. Te pide que le sujetes la escalera mientras él baja. ¿Qué haces?", // nieuw, nalezen
+    'c.mucking.o1': "Dices que no, y avisas a tu encargado.", // nieuw, nalezen
+    'c.mucking.o2': "Sujetas la escalera, solo es un minuto.", // nieuw, nalezen
+    'c.mucking.o3': "Bajas tú, así va más rápido.", // nieuw, nalezen
+    'c.mucking.w': "El gas de una fosa de purines puede matar en segundos, y muchas veces mueren también los que ayudan. Un móvil nunca vale eso.", // nieuw, nalezen
+    'l.milking': "Ordeñar", // nieuw, nalezen
+    'w.koe': "la vaca", // nieuw, nalezen
+    'w.melken': "ordeñar", // nieuw, nalezen
+    'w.melkrobot': "el robot de ordeño", // nieuw, nalezen
+    'w.uier': "la ubre", // nieuw, nalezen
+    'w.melktank': "el tanque de leche", // nieuw, nalezen
+    'w.oormerk': "el crotal", // nieuw, nalezen
+    's.milking.1': "Ordeño las vacas a las cinco.", // nieuw, nalezen
+    's.milking.2': "Mira primero el crotal.", // nieuw, nalezen
+    's.milking.3': "La leche de esta vaca no puede ir al tanque.", // nieuw, nalezen
+    'c.milking.q': "¿Qué vaca recibe medicamentos?", // nieuw, nalezen
+    'c.milking.a': "La número 312. Su leche no va al tanque de leche.", // nieuw, nalezen
+    'c.milking': "La leche con medicamentos no va al tanque", // nieuw, nalezen
+    'c.milking.b': "Una vaca que recibe medicamentos, como antibióticos, da leche que no puede ir al tanque durante unos días. En la mayoría de las granjas, esa vaca lleva una marca: una cinta en la pata, un cartel o una nota en el robot de ordeño. Mira siempre el crotal y la marca antes de ordeñar. ¿Tienes dudas? Pregunta primero. Un solo error puede estropear un tanque entero de leche. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.milking.p': "¿Esta vaca recibe medicamentos?", // nieuw, nalezen
+    'c.milking.s': "Estás ordeñando. Una vaca tiene una cinta roja en la pata. Nadie te ha dicho por qué. ¿Qué haces?", // nieuw, nalezen
+    'c.milking.o1': "Preguntas antes de ordeñarla.", // nieuw, nalezen
+    'c.milking.o2': "La ordeñas como a las otras vacas.", // nieuw, nalezen
+    'c.milking.o3': "Te la saltas, y no dices nada.", // nieuw, nalezen
+    'c.milking.w': "La cinta puede significar que su leche no debe ir al tanque. Preguntar lleva un minuto; un tanque estropeado le cuesta mucho a la granja.", // nieuw, nalezen
+    'l.farmhygiene': "Higiene al entrar y al salir", // nieuw, nalezen
+    'w.ontsmetten': "desinfectar", // nieuw, nalezen
+    'w.bedrijfskleding': "la ropa de la granja", // nieuw, nalezen
+    'w.varken': "el cerdo", // nieuw, nalezen
+    'w.kip': "la gallina", // nieuw, nalezen
+    'w.dierziekte': "la enfermedad animal", // nieuw, nalezen
+    'w.douchen': "ducharse", // nieuw, nalezen
+    's.farmhygiene.1': "Me ducho antes de ir con los cerdos.", // nieuw, nalezen
+    's.farmhygiene.2': "Ponte primero la ropa de la granja.", // nieuw, nalezen
+    's.farmhygiene.3': "Desinfecta tus botas en la puerta.", // nieuw, nalezen
+    'c.farmhygiene.q': "¿Puede mi amigo echar un vistazo en el establo?", // nieuw, nalezen
+    'c.farmhygiene.a': "No, eso no está permitido. Así no entra ninguna enfermedad animal.", // nieuw, nalezen
+    'c.farmhygiene': "Higiene al entrar y al salir", // nieuw, nalezen
+    'c.farmhygiene.b': "Las enfermedades de los animales se transmiten rápido por las botas, la ropa y las manos. Muchas granjas tienen un lado limpio y un lado sucio. Cámbiate y ponte la ropa y las botas de la granja, y en algunas granjas te duchas primero. Desinfecta tus botas en la puerta. No dejes entrar a amigos ni a familiares en los establos. ¿Tienes cerdos o gallinas en casa? Díselo a tu empleador: algunas granjas tienen normas sobre eso. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.farmhygiene.p': "¿Dónde me pongo la ropa de la granja?", // nieuw, nalezen
+    'c.farmhygiene.s': "Es tu primer día en una granja de cerdos. Tienes prisa y ya llevas ropa de trabajo limpia de casa. ¿Qué haces?", // nieuw, nalezen
+    'c.farmhygiene.o1': "Te pones igualmente la ropa de la granja.", // nieuw, nalezen
+    'c.farmhygiene.o2': "Entras con tu propia ropa.", // nieuw, nalezen
+    'c.farmhygiene.o3': "Te pones la ropa de la granja encima de la tuya.", // nieuw, nalezen
+    'c.farmhygiene.w': "La ropa de fuera puede traer una enfermedad. La ropa de la granja se queda en la granja, para que los animales sigan sanos.", // nieuw, nalezen
+    'u.animalcare': "Cuidado de animales", // nieuw, nalezen
+    'l.kennel': "Jaulas y perreras", // nieuw, nalezen
+    'w.hond': "el perro", // nieuw, nalezen
+    'w.kat': "el gato", // nieuw, nalezen
+    'w.kooi': "la jaula", // nieuw, nalezen
+    'w.voerbak': "el comedero", // nieuw, nalezen
+    'w.uitlaten': "sacar a pasear", // nieuw, nalezen
+    'w.riem': "la correa", // nieuw, nalezen
+    's.kennel.1': "Saco a pasear a los perros a las ocho.", // nieuw, nalezen
+    's.kennel.2': "Limpia la jaula todos los días.", // nieuw, nalezen
+    's.kennel.3': "Cierra bien la puerta de la jaula.", // nieuw, nalezen
+    'c.kennel.q': "¿Qué perro tiene que salir todavía?", // nieuw, nalezen
+    'c.kennel.a': "Max. Usa una correa corta, que tira mucho.", // nieuw, nalezen
+    'c.kennel': "Cierra cada puerta, y revísala dos veces", // nieuw, nalezen
+    'c.kennel.b': "Un animal que se escapa puede perderse, herirse en la carretera o pelearse con otro animal. Cierra cada jaula, perrera y portón detrás de ti, también cuando solo te vas un momento. Revísalo dos veces: ¿el cierre está bien cerrado de verdad? ¿Se ha escapado un animal? Avisa enseguida a un compañero, y no corras detrás de él: muchas veces eso hace que huya. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.kennel.p': "¡Se ha escapado un perro!", // nieuw, nalezen
+    'c.kennel.s': "Llevas a un perro de vuelta a su perrera. Suena el teléfono en la oficina. ¿Qué haces?", // nieuw, nalezen
+    'c.kennel.o1': "Primero cierras la perrera, y luego contestas.", // nieuw, nalezen
+    'c.kennel.o2': "Contestas el teléfono, el perro se queda quieto.", // nieuw, nalezen
+    'c.kennel.o3': "Dejas la puerta abierta, vuelves enseguida.", // nieuw, nalezen
+    'c.kennel.w': "Un perro puede desaparecer en segundos. El teléfono puede esperar un momento; un animal perdido o herido no tiene vuelta atrás.", // nieuw, nalezen
+    'l.animalsafe': "Seguridad con los animales", // nieuw, nalezen
+    'w.bijten': "morder", // nieuw, nalezen
+    'w.krabben': "arañar", // nieuw, nalezen
+    'w.muilkorf': "el bozal", // nieuw, nalezen
+    'w.grommen': "gruñir", // nieuw, nalezen
+    'w.aaien': "acariciar", // nieuw, nalezen
+    'w.trappen': "dar coces", // nieuw, nalezen
+    's.animalsafe.1': "No te pongas detrás del caballo.", // nieuw, nalezen
+    's.animalsafe.2': "Este perro muerde. Ponle primero el bozal.", // nieuw, nalezen
+    's.animalsafe.3': "Me han mordido. ¿Qué tengo que hacer?", // nieuw, nalezen
+    'c.animalsafe.q': "¿Puedo acariciar al gato?", // nieuw, nalezen
+    'c.animalsafe.a': "Mejor no. Tiene miedo y araña enseguida.", // nieuw, nalezen
+    'c.animalsafe': "Mordedura o arañazo: avísalo siempre", // nieuw, nalezen
+    'c.animalsafe.b': "Hasta un animal amable puede morder, arañar o dar coces cuando tiene miedo o dolor. Muévete con calma, habla bajo, y acércate por un lado, nunca por detrás. ¿Te ha mordido o arañado un animal? Lava la herida con agua y jabón, y avisa a tu encargado. Una herida pequeña se puede infectar, así que ve al médico si se hincha, duele o se pone roja. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.animalsafe.p': "Me han mordido. Ya lo he limpiado.", // nieuw, nalezen
+    'c.animalsafe.s': "Un gato te araña la mano. Sangra un poco. Tienes mucho trabajo. ¿Qué haces?", // nieuw, nalezen
+    'c.animalsafe.o1': "La lavas bien, y avisas a tu encargado.", // nieuw, nalezen
+    'c.animalsafe.o2': "No haces caso, solo es un arañazo.", // nieuw, nalezen
+    'c.animalsafe.o3': "Te pones una tirita y no dices nada.", // nieuw, nalezen
+    'c.animalsafe.w': "Las mordeduras y los arañazos de animales se infectan fácilmente. Lavar ayuda, y tu encargado sabe qué hay que hacer después.", // nieuw, nalezen
+    'l.sickanimal': "Un animal enfermo", // nieuw, nalezen
+    'w.dierenarts': "el veterinario", // nieuw, nalezen
+    'w.mank': "cojo", // nieuw, nalezen
+    'w.eetlust': "el apetito", // nieuw, nalezen
+    'w.lusteloos': "decaído, sin energía", // nieuw, nalezen
+    'w.apartzetten': "separar", // nieuw, nalezen
+    'w.gedrag': "el comportamiento", // nieuw, nalezen
+    's.sickanimal.1': "Este perro cojea.", // nieuw, nalezen
+    's.sickanimal.2': "El gato no come. Llamo al veterinario.", // nieuw, nalezen
+    's.sickanimal.3': "Separa al animal enfermo.", // nieuw, nalezen
+    'c.sickanimal.q': "¿Qué le pasa a Bello?", // nieuw, nalezen
+    'c.sickanimal.a': "No come y está tumbado todo el día. Lo he apuntado.", // nieuw, nalezen
+    'c.sickanimal': "Di lo que ves", // nieuw, nalezen
+    'c.sickanimal.b': "Ves a los animales todos los días, así que muchas veces notas tú antes que nadie que algo va mal. ¿Un animal come menos, cojea, se queda quieto o se comporta de otra forma? Apunta lo que ves, qué animal es y desde cuándo. Avisa a tu encargado o al veterinario. Nunca des medicamentos por tu cuenta, ni siquiera un medicamento que ayudó a otro animal. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.sickanimal.p': "El número 12 no come desde esta mañana.", // nieuw, nalezen
+    'c.sickanimal.s': "Un conejo no come su comida desde ayer. En la estantería hay un medicamento que ayudó a otro conejo. ¿Qué haces?", // nieuw, nalezen
+    'c.sickanimal.o1': "Le cuentas a tu encargado lo que has visto.", // nieuw, nalezen
+    'c.sickanimal.o2': "Le das tú ese medicamento al conejo.", // nieuw, nalezen
+    'c.sickanimal.o3': "Esperas unos días a ver si come.", // nieuw, nalezen
+    'c.sickanimal.w': "Solo el veterinario decide sobre los medicamentos. Lo que has visto, y desde cuándo, es lo que más ayuda al veterinario.", // nieuw, nalezen
+    'l.petowner': "El dueño y la mascota", // nieuw, nalezen
+    'w.eigenaar': "el dueño", // nieuw, nalezen
+    'w.huisdier': "la mascota", // nieuw, nalezen
+    'w.vaccinatie': "la vacuna", // nieuw, nalezen
+    'w.chip': "el microchip", // nieuw, nalezen
+    'w.borstelen': "cepillar", // nieuw, nalezen
+    'w.vacht': "el pelo, el pelaje", // nieuw, nalezen
+    's.petowner.1': "Puede recoger a Bello a las cinco.", // nieuw, nalezen
+    's.petowner.2': "¿Su perro tiene todas las vacunas?", // nieuw, nalezen
+    's.petowner.3': "Hoy le he cepillado el pelo.", // nieuw, nalezen
+    'c.petowner.q': "¿Qué tal con Luna?", // nieuw, nalezen
+    'c.petowner.a': "Bien. Ha comido bien y ha jugado mucho.", // nieuw, nalezen
+    'c.petowner': "Cuéntale al dueño cómo ha ido", // nieuw, nalezen
+    'c.petowner.b': "Para mucha gente, una mascota es parte de la familia. Cuando un dueño trae o recoge una mascota, saluda al animal y al dueño. Trata de “u” al dueño. Cuéntale brevemente cómo ha ido: ¿ha comido, jugado, dormido? ¿Has notado algo, como una herida o menos apetito? Dilo con calma, y di a quién puede preguntar.", // nieuw, nalezen
+    'c.petowner.p': "Ha comido bien y ha jugado mucho.", // nieuw, nalezen
+    'c.petowner.s': "Una dueña viene a recoger a su perro. Has notado que el perro se ha rascado mucho la oreja. ¿Qué haces?", // nieuw, nalezen
+    'c.petowner.o1': "Le cuentas con calma lo que has visto.", // nieuw, nalezen
+    'c.petowner.o2': "No dices nada, ya lo verá ella.", // nieuw, nalezen
+    'c.petowner.o3': "Le dices que el perro está enfermo.", // nieuw, nalezen
+    'c.petowner.w': "La dueña quiere saber cómo está su mascota. Lo que has visto la ayuda a decidir si va al veterinario.", // nieuw, nalezen
   },
 };
 

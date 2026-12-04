@@ -368,6 +368,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "عدم التأكد: لا وعد، بل سؤال المشرف.", // nieuw, nalezen
     'c.complaint.a.why': "زبون غاضب: كلمة لطيفة، والمشرف.", // nieuw, nalezen
     'c.athome.a.why': "سؤال عن المدة: ساعة تقريباً، وترتيب في النهاية.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "السؤال عن الإطعام: نعم، وفحص الأحواض أيضاً.", // nieuw, nalezen
+    'c.mucking.a.why': "السؤال عن الأبواب المفتوحة: الخلط يُخرج غازاً.", // nieuw, nalezen
+    'c.milking.a.why': "السؤال عن البقرة: الرقم، وحليبها يبقى خارج الخزان.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "السؤال إن كان الصديق يستطيع أن ينظر: لا، والسبب.", // nieuw, nalezen
+    'c.kennel.a.why': "السؤال عن الكلب: الاسم، وأي رسن يؤخذ.", // nieuw, nalezen
+    'c.animalsafe.a.why': "السؤال عن المسح على القطة: الأفضل لا، والسبب.", // nieuw, nalezen
+    'c.sickanimal.a.why': "السؤال عمّا به: ما تمّت ملاحظته، مكتوباً.", // nieuw, nalezen
+    'c.petowner.a.why': "السؤال كيف كان الحال: أكلت ولعبت.", // nieuw, nalezen
   },
 };
 

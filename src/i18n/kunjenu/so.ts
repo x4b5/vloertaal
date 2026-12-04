@@ -195,6 +195,11 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "Waan tusi karaa booqde jidka.", // nieuw, nalezen
     'kjn.u.customers.2': "Si deggan ayaan uga jawaabi karaa marka macmiil cabanayo.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "Waan sheegi karaa in berkedda biyuhu jaban tahay.", // nieuw, nalezen
+    'kjn.u.livestock.2': "Waan weydiin karaa sacdee daawo qaadanaysa.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "Waan sheegi karaa waxa aan ku arko xayawaan buka.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "Milkiile waan u sheegi karaa sida ay ahayd.", // nieuw, nalezen
   },
 };
 export default t;

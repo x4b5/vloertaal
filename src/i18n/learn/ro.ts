@@ -368,6 +368,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Nu știi sigur: nicio promisiune, dar îl întrebi pe șef.", // nieuw, nalezen
     'c.complaint.a.why': "Un client furios: o vorbă bună și șeful.", // nieuw, nalezen
     'c.athome.a.why': "Te întreabă cât mai durează: cam o oră și ordine la final.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Te întreabă dacă i-ai hrănit: da, și adăpătorile verificate.", // nieuw, nalezen
+    'c.mucking.a.why': "Te întreabă de ce sunt ușile deschise: amestecarea eliberează gaz.", // nieuw, nalezen
+    'c.milking.a.why': "Te întreabă care vacă: numărul, și laptele ei nu intră în tanc.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Te întreabă dacă un prieten se poate uita: nu, și de ce.", // nieuw, nalezen
+    'c.kennel.a.why': "Te întreabă ce câine: numele și ce lesă să iei.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Te întreabă dacă o poate mângâia: mai bine nu, și de ce.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Te întreabă ce are: ce ai văzut, notat.", // nieuw, nalezen
+    'c.petowner.a.why': "Te întreabă cum a fost: a mâncat și s-a jucat.", // nieuw, nalezen
   },
 };
 

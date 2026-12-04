@@ -5453,6 +5453,169 @@ const t: CultureTranslation = {
     'c.athome.o2': "Poszukaj toalety na własną rękę.", // nieuw, nalezen
     'c.athome.o3': "Poczekaj, aż wrócisz do busa.", // nieuw, nalezen
     'c.athome.w': "To jest ich dom. Zapytać najpierw to grzeczność, a większość klientów się zgadza.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'u.livestock': "Praca ze zwierzętami gospodarskimi", // nieuw, nalezen
+    'l.feeding': "Karmienie zwierząt", // nieuw, nalezen
+    'w.voer': "pasza", // nieuw, nalezen
+    'w.voeren': "karmić (zwierzęta)", // nieuw, nalezen
+    'w.drinkbak': "poidło", // nieuw, nalezen
+    'w.hooi': "siano", // nieuw, nalezen
+    'w.stro': "słoma", // nieuw, nalezen
+    'w.kalf': "cielę", // nieuw, nalezen
+    's.feeding.1': "Dawaj cielętom mleko dwa razy dziennie.", // nieuw, nalezen
+    's.feeding.2': "Poidło jest puste? Od razu je napełnij.", // nieuw, nalezen
+    's.feeding.3': "Podściel cielętom świeżą słomę.", // nieuw, nalezen
+    'c.feeding.q': { m: "Nakarmiłeś już cielęta?", f: "Nakarmiłaś już cielęta?", x: "Czy cielęta są już nakarmione?" }, // nieuw, nalezen
+    'c.feeding.a': { m: "Tak, i sprawdziłem poidła.", f: "Tak, i sprawdziłam poidła.", x: "Tak, a poidła są sprawdzone." }, // nieuw, nalezen
+    'c.feeding': "Najpierw woda, przy każdym obchodzie", // nieuw, nalezen
+    'c.feeding.b': "Zwierzę może przez jakiś czas obejść się bez jedzenia, ale nie bez wody. Sprawdzaj każde poidło przy każdym obchodzie, także gdy jest zimno. Poidło jest puste, brudne albo zepsute? Od razu je napełnij albo wyczyść, a o zepsutym powiedz przełożonemu. Zwierzę nie przychodzi jeść? Zapisz to i zgłoś. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.feeding.p': "Poidło jest zepsute. Kto może je naprawić?", // nieuw, nalezen
+    'c.feeding.s': "Podczas obchodu widzisz, że poidło w cielętniku nie daje wody. Twoja zmiana kończy się za dziesięć minut. Co robisz?", // nieuw, nalezen
+    'c.feeding.o1': "Zgłoś to przełożonemu przed wyjściem.", // nieuw, nalezen
+    'c.feeding.o2': "Zostaw to, następna zmiana to zobaczy.", // nieuw, nalezen
+    'c.feeding.o3': "Daj cielętom wodę jutro rano.", // nieuw, nalezen
+    'c.feeding.w': "Zwierzęta bez wody cierpią już po kilku godzinach. Krótka wiadomość przed wyjściem sprawi, że ktoś to naprawi jeszcze dziś.", // nieuw, nalezen
+    'l.mucking': "Sprzątanie obory", // nieuw, nalezen
+    'w.stal': "obora, stajnia", // nieuw, nalezen
+    'w.uitmesten': "usuwać obornik", // nieuw, nalezen
+    'w.mest': "obornik, gnojowica", // nieuw, nalezen
+    'w.mestkelder': "zbiornik na gnojowicę", // nieuw, nalezen
+    'w.trekker': "ciągnik", // nieuw, nalezen
+    'w.ventilatie': "wentylacja", // nieuw, nalezen
+    's.mucking.1': "Każdego ranka usuwam obornik z obory.", // nieuw, nalezen
+    's.mucking.2': "Nigdy nie wchodź do zbiornika na gnojowicę.", // nieuw, nalezen
+    's.mucking.3': "Uwaga, ciągnik cofa.", // nieuw, nalezen
+    'c.mucking.q': "Dlaczego wszystkie drzwi są otwarte?", // nieuw, nalezen
+    'c.mucking.a': "Mieszamy gnojowicę. Wtedy wydziela się niebezpieczny gaz.", // nieuw, nalezen
+    'c.mucking': "Gaz z gnojowicy: trzymaj się z daleka", // nieuw, nalezen
+    'c.mucking.b': "Gnojowica wydziela gazy. Niektórych nie czuć, a mogą sprawić, że w kilka sekund stracisz przytomność. Nigdy nie wchodź do zbiornika ani kanału na gnojowicę ani do zamkniętego silosu, nawet żeby komuś pomóc. Kiedy gnojowica jest mieszana, nie wchodź do obory i otwórz drzwi. Ktoś upadł przy gnojowicy? Nie wchodź za nim: wezwij pomoc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.mucking.p': "Ktoś leży przy zbiorniku na gnojowicę. Dzwoń pod 112!", // nieuw, nalezen
+    'c.mucking.s': "Kolega upuszcza telefon do zbiornika na gnojowicę. Prosi cię o przytrzymanie drabiny, kiedy on będzie schodził do środka. Co robisz?", // nieuw, nalezen
+    'c.mucking.o1': "Odmów i powiedz przełożonemu.", // nieuw, nalezen
+    'c.mucking.o2': "Przytrzymaj drabinę, to tylko minuta.", // nieuw, nalezen
+    'c.mucking.o3': "Wejdź tam zamiast niego: tak szybciej.", // nieuw, nalezen
+    'c.mucking.w': "Gaz w zbiorniku na gnojowicę może zabić w kilka sekund, a osoby, które pomagają, też często giną. Telefon nigdy nie jest tego wart.", // nieuw, nalezen
+    'l.milking': "Dojenie", // nieuw, nalezen
+    'w.koe': "krowa", // nieuw, nalezen
+    'w.melken': "doić", // nieuw, nalezen
+    'w.melkrobot': "robot udojowy", // nieuw, nalezen
+    'w.uier': "wymię", // nieuw, nalezen
+    'w.melktank': "zbiornik na mleko", // nieuw, nalezen
+    'w.oormerk': "kolczyk w uchu", // nieuw, nalezen
+    's.milking.1': "Doję krowy o piątej.", // nieuw, nalezen
+    's.milking.2': "Najpierw spójrz na kolczyk w uchu.", // nieuw, nalezen
+    's.milking.3': "Mleko tej krowy nie może trafić do zbiornika.", // nieuw, nalezen
+    'c.milking.q': "Która krowa dostaje leki?", // nieuw, nalezen
+    'c.milking.a': "Numer 312. Jej mleko nie trafia do zbiornika na mleko.", // nieuw, nalezen
+    'c.milking': "Mleko z lekami nie trafia do zbiornika", // nieuw, nalezen
+    'c.milking.b': "Krowa, która dostaje leki, na przykład antybiotyki, przez kilka dni daje mleko, które nie może trafić do zbiornika na mleko. W większości gospodarstw taka krowa ma oznaczenie: opaskę na nodze, tabliczkę albo notatkę w robocie udojowym. Przed dojeniem zawsze sprawdź kolczyk w uchu i oznaczenie. Masz wątpliwości? Najpierw zapytaj. Jeden błąd może zepsuć cały zbiornik mleka. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.milking.p': "Czy ta krowa dostaje leki?", // nieuw, nalezen
+    'c.milking.s': "Dojisz krowy. Jedna krowa ma czerwoną opaskę na nodze. Nikt ci nie powiedział dlaczego. Co robisz?", // nieuw, nalezen
+    'c.milking.o1': "Zapytaj, zanim ją wydoisz.", // nieuw, nalezen
+    'c.milking.o2': "Wydój ją jak inne krowy.", // nieuw, nalezen
+    'c.milking.o3': "Pomiń ją i nic nie mów.", // nieuw, nalezen
+    'c.milking.w': "Opaska może znaczyć, że jej mleko nie może trafić do zbiornika. Pytanie zajmuje minutę; zepsuty zbiornik kosztuje gospodarstwo dużo pieniędzy.", // nieuw, nalezen
+    'l.farmhygiene': "Czysto na wejściu, czysto na wyjściu", // nieuw, nalezen
+    'w.ontsmetten': "dezynfekować", // nieuw, nalezen
+    'w.bedrijfskleding': "odzież robocza gospodarstwa", // nieuw, nalezen
+    'w.varken': "świnia", // nieuw, nalezen
+    'w.kip': "kura", // nieuw, nalezen
+    'w.dierziekte': "choroba zwierząt", // nieuw, nalezen
+    'w.douchen': "brać prysznic", // nieuw, nalezen
+    's.farmhygiene.1': "Biorę prysznic, zanim pójdę do świń.", // nieuw, nalezen
+    's.farmhygiene.2': "Najpierw załóż odzież roboczą gospodarstwa.", // nieuw, nalezen
+    's.farmhygiene.3': "Zdezynfekuj kalosze przy drzwiach.", // nieuw, nalezen
+    'c.farmhygiene.q': "Czy mój przyjaciel może na chwilę zajrzeć do obory?", // nieuw, nalezen
+    'c.farmhygiene.a': "Nie, nie wolno. Dzięki temu żadna choroba zwierząt nie dostanie się do środka.", // nieuw, nalezen
+    'c.farmhygiene': "Czysto na wejściu, czysto na wyjściu", // nieuw, nalezen
+    'c.farmhygiene.b': "Choroby zwierząt szybko się roznoszą na butach, ubraniach i rękach. W wielu gospodarstwach jest strefa czysta i strefa brudna. Przebierz się w odzież roboczą i kalosze gospodarstwa, a w niektórych gospodarstwach najpierw weź prysznic. Zdezynfekuj kalosze przy drzwiach. Nie wpuszczaj przyjaciół ani rodziny do obór i chlewni. Masz w domu świnie albo kury? Powiedz o tym pracodawcy: niektóre gospodarstwa mają na to zasady. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.farmhygiene.p': "Gdzie mogę się przebrać w odzież roboczą?", // nieuw, nalezen
+    'c.farmhygiene.s': "To twój pierwszy dzień na fermie świń. Spieszysz się i masz już na sobie czyste ubranie robocze z domu. Co robisz?", // nieuw, nalezen
+    'c.farmhygiene.o1': "Mimo to przebierz się w odzież gospodarstwa.", // nieuw, nalezen
+    'c.farmhygiene.o2': "Wejdź we własnym ubraniu.", // nieuw, nalezen
+    'c.farmhygiene.o3': "Załóż odzież gospodarstwa na swoje ubranie.", // nieuw, nalezen
+    'c.farmhygiene.w': "Ubrania z zewnątrz mogą przynieść chorobę. Odzież robocza zostaje w gospodarstwie, więc zwierzęta pozostają zdrowe.", // nieuw, nalezen
+    'u.animalcare': "Opieka nad zwierzętami", // nieuw, nalezen
+    'l.kennel': "Klatki i kojce", // nieuw, nalezen
+    'w.hond': "pies", // nieuw, nalezen
+    'w.kat': "kot", // nieuw, nalezen
+    'w.kooi': "klatka", // nieuw, nalezen
+    'w.voerbak': "miska na karmę", // nieuw, nalezen
+    'w.uitlaten': "wyprowadzać (psa)", // nieuw, nalezen
+    'w.riem': "smycz", // nieuw, nalezen
+    's.kennel.1': "Wyprowadzam psy o ósmej.", // nieuw, nalezen
+    's.kennel.2': "Codziennie sprzątaj klatkę.", // nieuw, nalezen
+    's.kennel.3': "Dobrze zamknij drzwiczki klatki.", // nieuw, nalezen
+    'c.kennel.q': "Który pies musi jeszcze wyjść?", // nieuw, nalezen
+    'c.kennel.a': "Max. Weź krótką smycz, on mocno ciągnie.", // nieuw, nalezen
+    'c.kennel': "Każde drzwi sprawdzaj dwa razy", // nieuw, nalezen
+    'c.kennel.b': "Zwierzę, które ucieknie, może się zgubić, zrobić sobie krzywdę na drodze albo pogryźć się z innym zwierzęciem. Zamykaj za sobą każdą klatkę, kojec i furtkę, także gdy odchodzisz tylko na chwilę. Sprawdź dwa razy: czy zasuwa jest naprawdę zamknięta? Zwierzę uciekło? Od razu powiedz koledze i nie biegnij za nim: często wtedy ucieka jeszcze dalej. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.kennel.p': "Uciekł pies!", // nieuw, nalezen
+    'c.kennel.s': "Odprowadzasz psa do jego kojca. W biurze dzwoni telefon. Co robisz?", // nieuw, nalezen
+    'c.kennel.o1': "Najpierw zamknij kojec, potem odbierz.", // nieuw, nalezen
+    'c.kennel.o2': "Odbierz telefon, pies zostanie.", // nieuw, nalezen
+    'c.kennel.o3': "Zostaw drzwi otwarte, zaraz wracasz.", // nieuw, nalezen
+    'c.kennel.w': "Pies może zniknąć w kilka sekund. Telefon może chwilę poczekać; zgubienia albo zranienia zwierzęcia nie da się cofnąć.", // nieuw, nalezen
+    'l.animalsafe': "Bezpiecznie ze zwierzętami", // nieuw, nalezen
+    'w.bijten': "gryźć", // nieuw, nalezen
+    'w.krabben': "drapać", // nieuw, nalezen
+    'w.muilkorf': "kaganiec", // nieuw, nalezen
+    'w.grommen': "warczeć", // nieuw, nalezen
+    'w.aaien': "głaskać", // nieuw, nalezen
+    'w.trappen': "kopać (o zwierzęciu)", // nieuw, nalezen
+    's.animalsafe.1': "Nie stawaj za koniem.", // nieuw, nalezen
+    's.animalsafe.2': "Ten pies gryzie. Najpierw załóż mu kaganiec.", // nieuw, nalezen
+    's.animalsafe.3': { m: "Zostałem ugryziony. Co mam zrobić?", f: "Zostałam ugryziona. Co mam zrobić?", x: "Ugryzło mnie zwierzę. Co mam zrobić?" }, // nieuw, nalezen
+    'c.animalsafe.q': "Czy mogę pogłaskać kotkę?", // nieuw, nalezen
+    'c.animalsafe.a': "Lepiej nie. Boi się i szybko drapie.", // nieuw, nalezen
+    'c.animalsafe': "Ugryzienie albo zadrapanie: zawsze zgłoś", // nieuw, nalezen
+    'c.animalsafe.b': "Nawet przyjazne zwierzę może ugryźć, podrapać albo kopnąć, gdy się boi albo coś je boli. Poruszaj się spokojnie, mów cicho i podchodź z boku, nigdy od tyłu. Zwierzę cię ugryzło albo podrapało? Umyj ranę wodą z mydłem i powiedz przełożonemu. Mała rana może się zakazić, więc idź do lekarza, jeśli puchnie, boli albo robi się czerwona. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.animalsafe.p': { m: "Zostałem ugryziony. Umyłem ranę.", f: "Zostałam ugryziona. Umyłam ranę.", x: "Ugryzło mnie zwierzę. Rana jest już umyta." }, // nieuw, nalezen
+    'c.animalsafe.s': "Kot drapie cię w rękę. Trochę leci krew. Masz dużo pracy. Co robisz?", // nieuw, nalezen
+    'c.animalsafe.o1': "Dobrze to umyj i powiedz przełożonemu.", // nieuw, nalezen
+    'c.animalsafe.o2': "Zignoruj to, to tylko zadrapanie.", // nieuw, nalezen
+    'c.animalsafe.o3': "Naklej plaster i nic nie mów.", // nieuw, nalezen
+    'c.animalsafe.w': "Ugryzienia i zadrapania zwierząt łatwo się zakażają. Mycie pomaga, a przełożony wie, co robić dalej.", // nieuw, nalezen
+    'l.sickanimal': "Chore zwierzę", // nieuw, nalezen
+    'w.dierenarts': "weterynarz", // nieuw, nalezen
+    'w.mank': "kulawy", // nieuw, nalezen
+    'w.eetlust': "apetyt", // nieuw, nalezen
+    'w.lusteloos': "osowiały", // nieuw, nalezen
+    'w.apartzetten': "oddzielić (od innych)", // nieuw, nalezen
+    'w.gedrag': "zachowanie", // nieuw, nalezen
+    's.sickanimal.1': "Ten pies kuleje.", // nieuw, nalezen
+    's.sickanimal.2': "Kot nie je. Dzwonię do weterynarza.", // nieuw, nalezen
+    's.sickanimal.3': "Oddziel chore zwierzę od innych.", // nieuw, nalezen
+    'c.sickanimal.q': "Co jest z Bello?", // nieuw, nalezen
+    'c.sickanimal.a': { m: "Nie je i cały dzień leży. Zapisałem to.", f: "Nie je i cały dzień leży. Zapisałam to.", x: "Nie je i cały dzień leży. Wszystko jest zapisane." }, // nieuw, nalezen
+    'c.sickanimal': "Powiedz, co zauważasz", // nieuw, nalezen
+    'c.sickanimal.b': "Widzisz zwierzęta codziennie, więc często wcześniej niż inni zauważasz, że coś jest nie tak. Zwierzę je mniej, kuleje, leży bez ruchu albo zachowuje się inaczej? Zapisz, co widzisz, które to zwierzę i od kiedy. Powiedz o tym przełożonemu albo weterynarzowi. Nigdy nie dawaj leków na własną rękę, nawet takich, które pomogły innemu zwierzęciu. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.sickanimal.p': "Numer 12 nie je od rana.", // nieuw, nalezen
+    'c.sickanimal.s': "Królik od wczoraj nie je karmy. Na półce stoi lek, który pomógł innemu królikowi. Co robisz?", // nieuw, nalezen
+    'c.sickanimal.o1': "Powiedz przełożonemu, co widzisz.", // nieuw, nalezen
+    'c.sickanimal.o2': "Podaj królikowi ten lek na własną rękę.", // nieuw, nalezen
+    'c.sickanimal.o3': "Poczekaj kilka dni, może zacznie jeść.", // nieuw, nalezen
+    'c.sickanimal.w': "O lekach decyduje tylko weterynarz. Najbardziej pomagają mu twoje obserwacje: co i od kiedy.", // nieuw, nalezen
+    'l.petowner': "Właściciel i zwierzę domowe", // nieuw, nalezen
+    'w.eigenaar': "właściciel", // nieuw, nalezen
+    'w.huisdier': "zwierzę domowe", // nieuw, nalezen
+    'w.vaccinatie': "szczepienie", // nieuw, nalezen
+    'w.chip': "mikroczip", // nieuw, nalezen
+    'w.borstelen': "szczotkować", // nieuw, nalezen
+    'w.vacht': "sierść", // nieuw, nalezen
+    's.petowner.1': "Może pan/pani odebrać Bello o piątej.", // nieuw, nalezen
+    's.petowner.2': "Czy pana/pani pies ma wszystkie szczepienia?", // nieuw, nalezen
+    's.petowner.3': { m: "Wyszczotkowałem dziś jego sierść.", f: "Wyszczotkowałam dziś jego sierść.", x: "Jego sierść jest dziś wyszczotkowana." }, // nieuw, nalezen
+    'c.petowner.q': "Jak się miała Luna?", // nieuw, nalezen
+    'c.petowner.a': "Dobrze. Dobrze jadła i dużo się bawiła.", // nieuw, nalezen
+    'c.petowner': "Opowiedz właścicielowi, jak było", // nieuw, nalezen
+    'c.petowner.b': "Dla wielu ludzi zwierzę domowe jest częścią rodziny. Kiedy właściciel przyprowadza albo odbiera zwierzę, przywitaj się ze zwierzęciem i z właścicielem. Mów do właściciela „u”. Krótko opowiedz, jak było: czy zwierzę jadło, bawiło się, spało? Coś zwróciło twoją uwagę, na przykład rana albo mniejszy apetyt? Powiedz to spokojnie i powiedz, kogo można zapytać.", // nieuw, nalezen
+    'c.petowner.p': "Dobrze jadła i dużo się bawiła.", // nieuw, nalezen
+    'c.petowner.s': { m: "Właścicielka odbiera swojego psa. Zauważyłeś, że pies często drapał się w ucho. Co robisz?", f: "Właścicielka odbiera swojego psa. Zauważyłaś, że pies często drapał się w ucho. Co robisz?", x: "Właścicielka odbiera swojego psa. Rzuciło ci się w oczy, że pies często drapał się w ucho. Co robisz?" }, // nieuw, nalezen
+    'c.petowner.o1': "Spokojnie opowiedz jej o tym.", // nieuw, nalezen
+    'c.petowner.o2': "Nic nie mów, sama to zobaczy.", // nieuw, nalezen
+    'c.petowner.o3': "Powiedz jej, że pies jest chory.", // nieuw, nalezen
+    'c.petowner.w': "Właścicielka chce wiedzieć, jak się ma jej zwierzę. Twoje obserwacje pomagają jej zdecydować, czy iść do weterynarza.", // nieuw, nalezen
   },
 };
 

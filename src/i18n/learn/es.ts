@@ -366,6 +366,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Tienes dudas: no prometes nada, pero preguntas a tu encargado.", // nieuw, nalezen
     'c.complaint.a.why': "Un cliente enfadado: unas palabras amables, y el encargado.", // nieuw, nalezen
     'c.athome.a.why': "Te preguntan cuánto falta: más o menos una hora, y todo recogido al final.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Te preguntan si ya les has dado de comer: sí, y los bebederos revisados.", // nieuw, nalezen
+    'c.mucking.a.why': "Te preguntan por qué están abiertas las puertas: al mezclar sale gas.", // nieuw, nalezen
+    'c.milking.a.why': "Te preguntan qué vaca: el número, y su leche se queda fuera.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Te preguntan si un amigo puede mirar: no, y por qué.", // nieuw, nalezen
+    'c.kennel.a.why': "Te preguntan qué perro: el nombre, y qué correa usar.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Te preguntan si se puede acariciar: mejor no, y por qué.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Te preguntan qué le pasa: lo que has visto, y apuntado.", // nieuw, nalezen
+    'c.petowner.a.why': "Te preguntan cómo ha ido: ha comido y ha jugado.", // nieuw, nalezen
   },
 };
 

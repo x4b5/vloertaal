@@ -2854,3 +2854,65 @@ Let vooral op de beleefde vorm tegen klanten (het Nederlands gebruikt *u*) en op
 - Nagaan of 'Je suis désolé(e) pour vous' (m/f) en de x-vorm 'C’est vraiment embêtant pour vous' goed passen bij 'Wat vervelend voor u'.
 - Werkbon vertaald als 'le bon d’intervention', overschoen als 'la surchaussure': nagaan of dat gangbaar is.
 - Tiptitels genderneutraal gemaakt ('En cas de doute, ne promets rien', 'tu es en visite'): controleren of ze natuurlijk klinken.
+
+## Dieren (4 december 2026)
+
+Twee onderwerpen: "Werken met vee" (voeren, uitmesten, melken, hygiëne) en "Dierverzorging"
+(hokken, veilig met dieren, een ziek dier, de eigenaar). Let vooral op de boerderijwoorden
+(mestkelder, oormerk, uier, muilkorf) en op de beleefde vorm tegen de eigenaar (het Nederlands
+gebruikt *u*).
+### ar
+- Zinnen tegen de eigenaar (s.petowner.1/2) gebruiken «حضرتك» als beleefde vorm voor «u»; nalezen of dat natuurlijk is in standaardarabisch.
+- De x-vormen (masdar/passief) van tips en situaties nalezen op natuurlijkheid, vooral c.farmhygiene.s en c.kennel.s.
+- Vakwoorden nalezen: الدريس (hooi), حفرة الروث (mestkelder/mestput), جزمة (laarzen), يمشّي الكلب (uitlaten).
+### ti
+- Vakwoorden nalezen: ቤት ሓጺን (kooi), ምሕካኽ/ትሕኩኽ (krabben van een kat), መዓጸዊ ኣፍ (muilkorf), ጡብ (uier), ሓሰር (stro), ብጸረ-ረኽሲ ምጽራይ (ontsmetten).
+- Zinnen tegen de eigenaar (s.petowner.1/2) staan in de beleefde meervoudsvorm (-ኩም); de x-vormen van tips, situaties en opties zijn ook meervoud (-ኩም), zoals elders in het bestand.
+- c.kennel.a en c.animalsafe.a zijn onpersoonlijk gehouden (ይሓይሽ) om de vorm tegen de collega te vermijden; nalezen of dat natuurlijk klinkt.
+### so
+- Vakwoorden nalezen: berkedda biyaha (drinkbak), cawska gogosha (stro), candhada (uier), afxirka (muilkorf), maykarojibka (chip).
+- Tipzinnen tegen de eigenaar (s.petowner.*) staan in de gewone jij-vorm; het Somalisch heeft geen aparte beleefdheidsvorm.
+### fa
+- Zinnen tegen de eigenaar (s.petowner.*) staan in de beleefde 'شما'-vorm; de tips en chats in 'تو', zoals de rest van het bestand.
+- 'bedrijfskleding' is 'لباس مخصوص (محل کار)' om het verschil met de eigen werkkleding (لباس کار) duidelijk te houden; 'mestkelder' is 'مخزن کود', 'mestput' 'چاه کود'; controleer of dat gangbaar is.
+- 112 staat als ۱۱۲ (zoals elders in het bestand); 312 en 12 en de diernamen (Bello, Max, Luna) staan in Latijnse tekens.
+### prs
+- Alles in de beleefde 'شما'-vorm, zoals de rest van het Dari-bestand; Dari-woorden zoals in het bestand (کنترول، دوا، داکتر، اسپ، پشک، تیلفون، مبایل، زینه، موزه).
+- 'mest' is 'پارو' (Afghaans Dari voor mest), 'mestkelder' 'چاه پارو', 'boerderij' 'فارم' en 'dierenarts' 'داکتر حیوانات'; controleer of dat gangbaar is.
+- 112 staat als ۱۱۲ (zoals elders in het bestand); 312 en 12 en de diernamen (Bello, Max, Luna) staan in Latijnse tekens.
+### tr
+- Zinnen tegen de eigenaar (s.petowner.*) staan in de beleefde 'siz'-vorm; de tips in 'sen', zoals de rest van het bestand.
+- 'mestkelder' en 'mestput' zijn allebei 'gübre çukuru'; 'bedrijfskleding' is 'iş yeri kıyafeti' en 'riem' is 'tasma kayışı'; controleer of dat gangbaar is.
+- 'aaien' is 'sevmek/okşamak' (in de chat 'sevmek'); controleer of dat natuurlijk klinkt.
+### de
+- Zinnen tegen de eigenaar (s.petowner.*) staan in de beleefdheidsvorm 'Sie'; de tips in 'du', zoals de rest van het bestand.
+- 'mest' is 'Mist/Gülle', 'mestkelder' is 'Güllekeller' en 'mestput' (c.mucking.p) 'Güllegrube'; 'bedrijfskleding' is 'Betriebskleidung'; controleer of dat gangbaar is.
+- 'apart zetten' is vertaald als 'getrennt unterbringen'; controleer of dat natuurlijk klinkt.
+### uk
+- Is 'молочний танк' gangbaar voor melktank, of liever 'танк-охолоджувач'?
+- Bij c.petowner.o1 staat 'Спокійно розкажи їй про вухо.' om geslacht te vermijden ('wat je zag'); natuurlijk genoeg?
+- Klopt 'гнойова яма' voor mestkelder/mestput?
+### pl
+- Is 'zbiornik na gnojowicę' goed voor mestkelder/mestput, en 'kolczyk w uchu' voor oormerk?
+- c.petowner.q 'Jak się miała Luna?' houdt de naam onverbogen; natuurlijk genoeg?
+- Beleefde vorm met kleine letter 'pan/pani' (zoals c.service.p); klopt dat?
+### bg
+- Is 'ямата за тор' goed voor mestkelder/mestput, en 'ушната марка' voor oormerk?
+- Verleden tijd in aorist ('проверих', 'Записах го', 'видя') om geslacht te vermijden; klinkt dat natuurlijk?
+- Beleefde vorm met kleine letter 'ви' (s.petowner.2), zoals in c.service.p; klopt dat?
+### ro
+- Is 'crotalia' het gangbare woord voor oormerk, en 'bazinul de dejecții' voor mestkelder/mestput?
+- 'tur' (ronde) naast 'tură' (dienst) in c.feeding/c.feeding.s; is dat duidelijk genoeg?
+- Is 'stăpânul' goed voor eigenaar van een huisdier, of liever 'proprietarul'?
+### es
+- Vakwoorden nagaan: 'la fosa de purines' (mestkelder), 'el crotal' (oormerk), 'el pienso' (voer), 'dar coces' (trappen).
+- Geen m/f/x nodig: gender vermeden met 'Me han mordido', '¿Tienes dudas?', 'Bajas tú, así va más rápido' en 'notas tú antes que nadie'.
+- Tegen de eigenaar usted-vorm (Puede recoger, ¿Su perro...?): nagaan of dat natuurlijk klinkt.
+### pt
+- Vakwoorden nagaan (Europees Portugees): 'a fossa de chorume' (mestkelder), 'o brinco auricular' (oormerk), 'o açaimo' (muilkorf), 'o vitelo' (kalf).
+- Gebeten: m/f/x in s.animalsafe.3 en c.animalsafe.p ('Fui mordido/mordida', x 'Um animal mordeu-me'); elders gender vermeden.
+- Tegen de eigenaar beleefd via de 3e persoon ('Pode vir buscar', 'O seu cão'): nagaan of dat natuurlijk klinkt.
+### fr
+- Vakwoorden nagaan: 'la fosse à lisier' (mestkelder), 'la boucle auriculaire' (oormerk), 'le tank à lait' (melktank), 'curer l’étable' (uitmesten), 'ruer' (trappen).
+- Gebeten: m/f/x in s.animalsafe.3 en c.animalsafe.p ('J’ai été mordu/mordue', x 'J’ai une morsure'); elders gender vermeden ('Tu n’as pas beaucoup de temps', 'de toi-même').
+- De kat in c.animalsafe is in het Frans 'le chat' (il), niet 'ze': nagaan of dat zo goed is.

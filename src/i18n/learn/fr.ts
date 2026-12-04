@@ -366,6 +366,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Un doute : pas de promesse, mais tu demandes au responsable.", // nieuw, nalezen
     'c.complaint.a.why': "Un client en colère : un mot gentil, et le responsable.", // nieuw, nalezen
     'c.athome.a.why': "On te demande combien de temps : environ une heure, et tout bien rangé à la fin.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "On te demande s’ils ont mangé : oui, et les abreuvoirs vérifiés.", // nieuw, nalezen
+    'c.mucking.a.why': "On te demande pourquoi les portes sont ouvertes : mélanger dégage du gaz.", // nieuw, nalezen
+    'c.milking.a.why': "On te demande quelle vache : le numéro, et son lait reste à part.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "On te demande si un ami peut regarder : non, et pourquoi.", // nieuw, nalezen
+    'c.kennel.a.why': "On te demande quel chien : le nom, et quelle laisse prendre.", // nieuw, nalezen
+    'c.animalsafe.a.why': "On te demande si on peut le caresser : mieux vaut pas, et pourquoi.", // nieuw, nalezen
+    'c.sickanimal.a.why': "On te demande ce qui ne va pas : ce que tu as vu, et noté.", // nieuw, nalezen
+    'c.petowner.a.why': "On te demande comment ça s’est passé : elle a mangé et joué.", // nieuw, nalezen
   },
 };
 

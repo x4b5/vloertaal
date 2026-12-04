@@ -196,6 +196,11 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "Puedo indicarle el camino a un visitante.", // nieuw, nalezen
     'kjn.u.customers.2': "Puedo reaccionar con calma cuando un cliente se queja.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "Puedo decir que un bebedero está roto.", // nieuw, nalezen
+    'kjn.u.livestock.2': "Puedo preguntar qué vaca recibe medicamentos.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "Puedo decir lo que veo en un animal enfermo.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "Puedo contarle a un dueño cómo ha ido.", // nieuw, nalezen
   },
 };
 

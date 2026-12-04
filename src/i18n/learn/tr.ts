@@ -367,6 +367,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Emin değilsin: söz vermek yok, amire sormak var.", // nieuw, nalezen
     'c.complaint.a.why': "Kızgın bir müşteri: nazik bir söz ve amir.", // nieuw, nalezen
     'c.athome.a.why': "Ne kadar süreceği soruluyor: yaklaşık bir saat ve düzenli bir bitiş.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Beslenip beslenmedikleri soruluyor: evet, suluklar da kontrol edildi.", // nieuw, nalezen
+    'c.mucking.a.why': "Kapıların neden açık olduğu soruluyor: karıştırınca gaz çıkar.", // nieuw, nalezen
+    'c.milking.a.why': "Hangi inek olduğu soruluyor: numarası ve sütünün tanka girmediği.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Bir arkadaşın bakıp bakamayacağı soruluyor: hayır ve nedeni.", // nieuw, nalezen
+    'c.kennel.a.why': "Hangi köpek olduğu soruluyor: adı ve hangi kayışın alınacağı.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Kediyi sevip sevemeyeceği soruluyor: daha iyisi hayır ve nedeni.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Neyi olduğu soruluyor: gördüğün şey, not edilmiş.", // nieuw, nalezen
+    'c.petowner.a.why': "Nasıl geçtiği soruluyor: yedi ve oynadı.", // nieuw, nalezen
   },
 };
 

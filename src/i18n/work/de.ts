@@ -5451,6 +5451,169 @@ const t: CultureTranslation = {
     'c.athome.o2': "Such die Toilette selbst.", // nieuw, nalezen
     'c.athome.o3': "Warte, bis du wieder im Lieferwagen bist.", // nieuw, nalezen
     'c.athome.w': "Es ist ihr Zuhause. Zuerst fragen ist höflich, und die meisten Kunden sagen Ja.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'u.livestock': "Arbeit mit Nutztieren", // nieuw, nalezen
+    'l.feeding': "Die Tiere füttern", // nieuw, nalezen
+    'w.voer': "das Futter", // nieuw, nalezen
+    'w.voeren': "füttern", // nieuw, nalezen
+    'w.drinkbak': "die Tränke", // nieuw, nalezen
+    'w.hooi': "das Heu", // nieuw, nalezen
+    'w.stro': "das Stroh", // nieuw, nalezen
+    'w.kalf': "das Kalb", // nieuw, nalezen
+    's.feeding.1': "Gib den Kälbern zweimal am Tag Milch.", // nieuw, nalezen
+    's.feeding.2': "Ist die Tränke leer? Füll sie sofort.", // nieuw, nalezen
+    's.feeding.3': "Streu frisches Stroh bei den Kälbern ein.", // nieuw, nalezen
+    'c.feeding.q': "Hast du die Kälber schon gefüttert?", // nieuw, nalezen
+    'c.feeding.a': "Ja, und ich habe die Tränken kontrolliert.", // nieuw, nalezen
+    'c.feeding': "Zuerst Wasser, bei jeder Runde", // nieuw, nalezen
+    'c.feeding.b': "Ein Tier kann eine Weile ohne Futter sein, aber nicht ohne Wasser. Schau bei jeder Runde nach jeder Tränke, auch wenn es kalt ist. Ist eine Tränke leer, schmutzig oder kaputt? Füll oder putz sie sofort, und sag deinem Vorgesetzten, wenn eine kaputt ist. Kommt ein Tier nicht zum Fressen? Schreib es auf und sag es. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.feeding.p': "Die Tränke ist kaputt. Wer kann sie reparieren?", // nieuw, nalezen
+    'c.feeding.s': "Bei deiner Runde siehst du, dass eine Tränke im Kälberstall kein Wasser gibt. Deine Schicht endet in zehn Minuten. Was machst du?", // nieuw, nalezen
+    'c.feeding.o1': "Sag es deinem Vorgesetzten, bevor du gehst.", // nieuw, nalezen
+    'c.feeding.o2': "Lass es, die nächste Schicht sieht es schon.", // nieuw, nalezen
+    'c.feeding.o3': "Gib den Kälbern morgen früh Wasser.", // nieuw, nalezen
+    'c.feeding.w': "Tiere ohne Wasser leiden schon nach wenigen Stunden. Eine kurze Nachricht, bevor du gehst, sorgt dafür, dass es heute noch jemand repariert.", // nieuw, nalezen
+    'l.mucking': "Den Stall ausmisten", // nieuw, nalezen
+    'w.stal': "der Stall", // nieuw, nalezen
+    'w.uitmesten': "ausmisten", // nieuw, nalezen
+    'w.mest': "der Mist, die Gülle", // nieuw, nalezen
+    'w.mestkelder': "der Güllekeller", // nieuw, nalezen
+    'w.trekker': "der Traktor", // nieuw, nalezen
+    'w.ventilatie': "die Lüftung", // nieuw, nalezen
+    's.mucking.1': "Ich miste jeden Morgen den Stall aus.", // nieuw, nalezen
+    's.mucking.2': "Geh nie in den Güllekeller.", // nieuw, nalezen
+    's.mucking.3': "Vorsicht, der Traktor fährt rückwärts.", // nieuw, nalezen
+    'c.mucking.q': "Warum sind alle Türen offen?", // nieuw, nalezen
+    'c.mucking.a': "Wir rühren die Gülle auf. Dann kommt gefährliches Gas heraus.", // nieuw, nalezen
+    'c.mucking': "Güllegas: draußen bleiben", // nieuw, nalezen
+    'c.mucking.b': "Gülle gibt Gase ab. Manche kannst du nicht riechen, und sie können dich in Sekunden ohnmächtig machen. Geh nie in einen Güllekeller, einen Gülletank oder ein geschlossenes Silo, auch nicht, um jemandem zu helfen. Wenn die Gülle aufgerührt wird, bleib aus dem Stall, und mach die Türen auf. Fällt jemand bei der Gülle um? Geh ihm nicht nach: Ruf um Hilfe. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.mucking.p': "Da liegt jemand bei der Güllegrube. Ruf 112 an!", // nieuw, nalezen
+    'c.mucking.s': "Einem Kollegen fällt sein Handy in den Güllekeller. Er bittet dich, die Leiter zu halten, während er hineinsteigt. Was machst du?", // nieuw, nalezen
+    'c.mucking.o1': "Sag Nein, und sag es deinem Vorgesetzten.", // nieuw, nalezen
+    'c.mucking.o2': "Halt die Leiter, es dauert nur eine Minute.", // nieuw, nalezen
+    'c.mucking.o3': "Steig selbst hinein, du bist schneller.", // nieuw, nalezen
+    'c.mucking.w': "Das Gas in einem Güllekeller kann in Sekunden töten, und oft sterben auch die Helfer. Ein Handy ist das nie wert.", // nieuw, nalezen
+    'l.milking': "Melken", // nieuw, nalezen
+    'w.koe': "die Kuh", // nieuw, nalezen
+    'w.melken': "melken", // nieuw, nalezen
+    'w.melkrobot': "der Melkroboter", // nieuw, nalezen
+    'w.uier': "das Euter", // nieuw, nalezen
+    'w.melktank': "der Milchtank", // nieuw, nalezen
+    'w.oormerk': "die Ohrmarke", // nieuw, nalezen
+    's.milking.1': "Ich melke die Kühe um fünf Uhr.", // nieuw, nalezen
+    's.milking.2': "Schau zuerst auf die Ohrmarke.", // nieuw, nalezen
+    's.milking.3': "Die Milch dieser Kuh darf nicht in den Tank.", // nieuw, nalezen
+    'c.milking.q': "Welche Kuh bekommt Medikamente?", // nieuw, nalezen
+    'c.milking.a': "Nummer 312. Ihre Milch kommt nicht in den Milchtank.", // nieuw, nalezen
+    'c.milking': "Milch mit Medikamenten bleibt aus dem Tank", // nieuw, nalezen
+    'c.milking.b': "Eine Kuh, die Medikamente bekommt, zum Beispiel Antibiotika, gibt Milch, die ein paar Tage nicht in den Milchtank darf. Auf den meisten Höfen hat so eine Kuh ein Zeichen: ein Band am Bein, ein Schild oder einen Hinweis im Melkroboter. Schau vor dem Melken immer auf die Ohrmarke und das Zeichen. Nicht sicher? Frag zuerst. Ein einziger Fehler kann einen ganzen Tank Milch wertlos machen. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.milking.p': "Bekommt diese Kuh Medikamente?", // nieuw, nalezen
+    'c.milking.s': "Du melkst. Eine Kuh hat ein rotes Band am Bein. Niemand hat dir gesagt, warum. Was machst du?", // nieuw, nalezen
+    'c.milking.o1': "Frag, bevor du sie melkst.", // nieuw, nalezen
+    'c.milking.o2': "Melk sie wie die anderen Kühe.", // nieuw, nalezen
+    'c.milking.o3': "Lass sie aus, und sag nichts.", // nieuw, nalezen
+    'c.milking.w': "Das Band kann bedeuten, dass ihre Milch nicht in den Tank darf. Fragen dauert eine Minute; ein verdorbener Tank kostet den Hof viel Geld.", // nieuw, nalezen
+    'l.farmhygiene': "Sauber rein, sauber raus", // nieuw, nalezen
+    'w.ontsmetten': "desinfizieren", // nieuw, nalezen
+    'w.bedrijfskleding': "die Betriebskleidung", // nieuw, nalezen
+    'w.varken': "das Schwein", // nieuw, nalezen
+    'w.kip': "das Huhn", // nieuw, nalezen
+    'w.dierziekte': "die Tierkrankheit", // nieuw, nalezen
+    'w.douchen': "duschen", // nieuw, nalezen
+    's.farmhygiene.1': "Ich dusche, bevor ich zu den Schweinen gehe.", // nieuw, nalezen
+    's.farmhygiene.2': "Zieh zuerst die Betriebskleidung an.", // nieuw, nalezen
+    's.farmhygiene.3': "Desinfizier deine Stiefel an der Tür.", // nieuw, nalezen
+    'c.farmhygiene.q': "Darf mein Freund kurz in den Stall schauen?", // nieuw, nalezen
+    'c.farmhygiene.a': "Nein, das ist nicht erlaubt. So kommt keine Tierkrankheit herein.", // nieuw, nalezen
+    'c.farmhygiene': "Sauber rein, sauber raus", // nieuw, nalezen
+    'c.farmhygiene.b': "Tierkrankheiten verbreiten sich schnell, über Stiefel, Kleidung und Hände. Viele Höfe haben eine saubere und eine schmutzige Seite. Zieh die Betriebskleidung und die Stiefel an, und auf manchen Höfen duschst du vorher. Desinfizier deine Stiefel an der Tür. Lass keine Freunde oder Familie in die Ställe. Hast du zu Hause Schweine oder Hühner? Sag es deinem Arbeitgeber: Manche Höfe haben dazu Regeln. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.farmhygiene.p': "Wo ziehe ich die Betriebskleidung an?", // nieuw, nalezen
+    'c.farmhygiene.s': "Es ist dein erster Tag auf einem Schweinehof. Du hast es eilig und trägst schon saubere Arbeitskleidung von zu Hause. Was machst du?", // nieuw, nalezen
+    'c.farmhygiene.o1': "Zieh trotzdem die Betriebskleidung an.", // nieuw, nalezen
+    'c.farmhygiene.o2': "Geh mit deiner eigenen Kleidung hinein.", // nieuw, nalezen
+    'c.farmhygiene.o3': "Zieh die Betriebskleidung über deine eigene.", // nieuw, nalezen
+    'c.farmhygiene.w': "Kleidung von draußen kann eine Krankheit hereinbringen. Die Betriebskleidung bleibt auf dem Hof, so bleiben die Tiere gesund.", // nieuw, nalezen
+    'u.animalcare': "Tierpflege", // nieuw, nalezen
+    'l.kennel': "Käfige und Zwinger", // nieuw, nalezen
+    'w.hond': "der Hund", // nieuw, nalezen
+    'w.kat': "die Katze", // nieuw, nalezen
+    'w.kooi': "der Käfig", // nieuw, nalezen
+    'w.voerbak': "der Futternapf", // nieuw, nalezen
+    'w.uitlaten': "(einen Hund) ausführen", // nieuw, nalezen
+    'w.riem': "die Leine", // nieuw, nalezen
+    's.kennel.1': "Ich führe die Hunde um acht Uhr aus.", // nieuw, nalezen
+    's.kennel.2': "Mach den Käfig jeden Tag sauber.", // nieuw, nalezen
+    's.kennel.3': "Mach die Käfigtür gut zu.", // nieuw, nalezen
+    'c.kennel.q': "Welcher Hund muss noch raus?", // nieuw, nalezen
+    'c.kennel.a': "Max. Nimm eine kurze Leine, er zieht stark.", // nieuw, nalezen
+    'c.kennel': "Jede Tür zweimal prüfen", // nieuw, nalezen
+    'c.kennel.b': "Ein Tier, das entkommt, kann sich verlaufen, sich auf der Straße verletzen oder mit einem anderen Tier kämpfen. Schließ jeden Käfig, jeden Zwinger und jedes Tor hinter dir, auch wenn du nur kurz weg bist. Prüf es zweimal: Ist der Riegel wirklich zu? Ist ein Tier entkommen? Sag es sofort einem Kollegen, und lauf ihm nicht nach: Dann läuft es oft noch weiter weg. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.kennel.p': "Ein Hund ist entlaufen!", // nieuw, nalezen
+    'c.kennel.s': "Du bringst einen Hund zurück in seinen Zwinger. Im Büro klingelt das Telefon. Was machst du?", // nieuw, nalezen
+    'c.kennel.o1': "Schließ erst den Zwinger, dann geh ran.", // nieuw, nalezen
+    'c.kennel.o2': "Geh ans Telefon, der Hund bleibt schon.", // nieuw, nalezen
+    'c.kennel.o3': "Lass die Tür offen, du bist gleich zurück.", // nieuw, nalezen
+    'c.kennel.w': "Ein Hund kann in Sekunden weg sein. Das Telefon kann kurz warten; ein verlorenes oder verletztes Tier kann man nicht rückgängig machen.", // nieuw, nalezen
+    'l.animalsafe': "Sicher mit Tieren", // nieuw, nalezen
+    'w.bijten': "beißen", // nieuw, nalezen
+    'w.krabben': "kratzen", // nieuw, nalezen
+    'w.muilkorf': "der Maulkorb", // nieuw, nalezen
+    'w.grommen': "knurren", // nieuw, nalezen
+    'w.aaien': "streicheln", // nieuw, nalezen
+    'w.trappen': "treten, ausschlagen", // nieuw, nalezen
+    's.animalsafe.1': "Stell dich nicht hinter das Pferd.", // nieuw, nalezen
+    's.animalsafe.2': "Dieser Hund beißt. Leg ihm zuerst den Maulkorb an.", // nieuw, nalezen
+    's.animalsafe.3': "Ich bin gebissen worden. Was soll ich tun?", // nieuw, nalezen
+    'c.animalsafe.q': "Darf ich die Katze streicheln?", // nieuw, nalezen
+    'c.animalsafe.a': "Lieber nicht. Sie hat Angst und kratzt schnell.", // nieuw, nalezen
+    'c.animalsafe': "Biss oder Kratzer: immer melden", // nieuw, nalezen
+    'c.animalsafe.b': "Auch ein freundliches Tier kann beißen, kratzen oder treten, wenn es Angst oder Schmerzen hat. Beweg dich ruhig, sprich leise, und komm von der Seite, nie von hinten. Wurdest du gebissen oder gekratzt? Wasch die Wunde mit Wasser und Seife, und sag es deinem Vorgesetzten. Eine kleine Wunde kann sich entzünden, also geh zum Arzt, wenn sie anschwillt, wehtut oder rot wird. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.animalsafe.p': "Ich bin gebissen worden. Ich habe es sauber gemacht.", // nieuw, nalezen
+    'c.animalsafe.s': "Eine Katze kratzt dich an der Hand. Es blutet ein bisschen. Du hast viel Arbeit. Was machst du?", // nieuw, nalezen
+    'c.animalsafe.o1': "Wasch es gut, und sag es deinem Vorgesetzten.", // nieuw, nalezen
+    'c.animalsafe.o2': "Ignorier es, es ist nur ein Kratzer.", // nieuw, nalezen
+    'c.animalsafe.o3': "Kleb ein Pflaster drauf und sag nichts.", // nieuw, nalezen
+    'c.animalsafe.w': "Bisse und Kratzer von Tieren entzünden sich leicht. Waschen hilft, und dein Vorgesetzter weiß, was danach zu tun ist.", // nieuw, nalezen
+    'l.sickanimal': "Ein krankes Tier", // nieuw, nalezen
+    'w.dierenarts': "der Tierarzt", // nieuw, nalezen
+    'w.mank': "lahm (hinkt)", // nieuw, nalezen
+    'w.eetlust': "der Appetit", // nieuw, nalezen
+    'w.lusteloos': "lustlos, schlapp", // nieuw, nalezen
+    'w.apartzetten': "getrennt unterbringen", // nieuw, nalezen
+    'w.gedrag': "das Verhalten", // nieuw, nalezen
+    's.sickanimal.1': "Dieser Hund hinkt.", // nieuw, nalezen
+    's.sickanimal.2': "Die Katze frisst nicht. Ich rufe den Tierarzt an.", // nieuw, nalezen
+    's.sickanimal.3': "Bring das kranke Tier getrennt unter.", // nieuw, nalezen
+    'c.sickanimal.q': "Was ist mit Bello?", // nieuw, nalezen
+    'c.sickanimal.a': "Er frisst nicht und liegt den ganzen Tag. Ich habe es aufgeschrieben.", // nieuw, nalezen
+    'c.sickanimal': "Sag, was du siehst", // nieuw, nalezen
+    'c.sickanimal.b': "Du siehst die Tiere jeden Tag, also merkst du oft als Erster, dass etwas nicht stimmt. Frisst ein Tier weniger, hinkt es, liegt es still oder verhält es sich anders? Schreib auf, was du siehst, welches Tier und seit wann. Sag es deinem Vorgesetzten oder dem Tierarzt. Gib nie selbst Medikamente, auch keine, die einem anderen Tier geholfen haben. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.sickanimal.p': "Nummer 12 frisst seit heute Morgen nicht.", // nieuw, nalezen
+    'c.sickanimal.s': "Ein Kaninchen hat seit gestern sein Futter nicht gefressen. Im Regal steht ein Medikament, das einem anderen Kaninchen geholfen hat. Was machst du?", // nieuw, nalezen
+    'c.sickanimal.o1': "Sag deinem Vorgesetzten, was du gesehen hast.", // nieuw, nalezen
+    'c.sickanimal.o2': "Gib dem Kaninchen das Medikament selbst.", // nieuw, nalezen
+    'c.sickanimal.o3': "Warte ein paar Tage, ob es frisst.", // nieuw, nalezen
+    'c.sickanimal.w': "Nur der Tierarzt entscheidet über Medikamente. Was du gesehen hast und seit wann, hilft dem Tierarzt am meisten.", // nieuw, nalezen
+    'l.petowner': "Der Besitzer und das Haustier", // nieuw, nalezen
+    'w.eigenaar': "der Besitzer", // nieuw, nalezen
+    'w.huisdier': "das Haustier", // nieuw, nalezen
+    'w.vaccinatie': "die Impfung", // nieuw, nalezen
+    'w.chip': "der Mikrochip", // nieuw, nalezen
+    'w.borstelen': "bürsten", // nieuw, nalezen
+    'w.vacht': "das Fell", // nieuw, nalezen
+    's.petowner.1': "Sie können Bello um fünf Uhr abholen.", // nieuw, nalezen
+    's.petowner.2': "Hat Ihr Hund alle Impfungen?", // nieuw, nalezen
+    's.petowner.3': "Ich habe heute sein Fell gebürstet.", // nieuw, nalezen
+    'c.petowner.q': "Wie war es mit Luna?", // nieuw, nalezen
+    'c.petowner.a': "Gut. Sie hat gut gefressen und viel gespielt.", // nieuw, nalezen
+    'c.petowner': "Sag dem Besitzer, wie es war", // nieuw, nalezen
+    'c.petowner.b': "Für viele Menschen gehört ein Haustier zur Familie. Wenn ein Besitzer ein Tier bringt oder abholt, begrüß das Tier und den Besitzer. Sag „u“ zum Besitzer. Erzähl kurz, wie es war: Hat es gefressen, gespielt, geschlafen? Ist dir etwas aufgefallen, zum Beispiel eine Wunde oder weniger Appetit? Sag es ruhig, und sag, wen er fragen kann.", // nieuw, nalezen
+    'c.petowner.p': "Sie hat gut gefressen und viel gespielt.", // nieuw, nalezen
+    'c.petowner.s': "Eine Besitzerin holt ihren Hund ab. Dir ist aufgefallen, dass der Hund sich oft am Ohr gekratzt hat. Was machst du?", // nieuw, nalezen
+    'c.petowner.o1': "Erzähl ihr ruhig, was du gesehen hast.", // nieuw, nalezen
+    'c.petowner.o2': "Sag nichts, sie sieht es selbst.", // nieuw, nalezen
+    'c.petowner.o3': "Sag ihr, dass der Hund krank ist.", // nieuw, nalezen
+    'c.petowner.w': "Die Besitzerin will wissen, wie es ihrem Tier geht. Was du gesehen hast, hilft ihr zu entscheiden, ob sie zum Tierarzt geht.", // nieuw, nalezen
   },
 };
 

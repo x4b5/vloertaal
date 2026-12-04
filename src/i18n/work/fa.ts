@@ -5451,6 +5451,169 @@ const t: CultureTranslation = {
     'c.athome.o2': "خودت دنبال دستشویی می‌گردی.", // nieuw, nalezen
     'c.athome.o3': "صبر می‌کنی تا دوباره به ون شرکت برگردی.", // nieuw, nalezen
     'c.athome.w': "آنجا خانهٔ آن‌هاست. اول پرسیدن مؤدبانه است، و بیشتر مشتری‌ها بله می‌گویند.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'u.livestock': "کار با دام‌ها", // nieuw, nalezen
+    'l.feeding': "غذا دادن به حیوان‌ها", // nieuw, nalezen
+    'w.voer': "علوفه", // nieuw, nalezen
+    'w.voeren': "غذا دادن (به حیوان)", // nieuw, nalezen
+    'w.drinkbak': "آبخوری", // nieuw, nalezen
+    'w.hooi': "علف خشک", // nieuw, nalezen
+    'w.stro': "کاه", // nieuw, nalezen
+    'w.kalf': "گوساله", // nieuw, nalezen
+    's.feeding.1': "روزی دو بار به گوساله‌ها شیر بده.", // nieuw, nalezen
+    's.feeding.2': "آبخوری خالی است؟ فوراً پرش کن.", // nieuw, nalezen
+    's.feeding.3': "زیر پای گوساله‌ها کاه تازه بریز.", // nieuw, nalezen
+    'c.feeding.q': "به گوساله‌ها غذا داده‌ای؟", // nieuw, nalezen
+    'c.feeding.a': "بله، و آبخوری‌ها را هم بررسی کردم.", // nieuw, nalezen
+    'c.feeding': "اول آب، در هر سرکشی", // nieuw, nalezen
+    'c.feeding.b': "یک حیوان می‌تواند مدتی بدون غذا بماند، اما بدون آب نه. در هر سرکشی به همهٔ آبخوری‌ها نگاه کن، حتی وقتی هوا سرد است. یک آبخوری خالی، کثیف یا خراب است؟ فوراً پرش کن یا تمیزش کن، و آبخوری خراب را به سرپرستت بگو. حیوانی برای خوردن نمی‌آید؟ آن را یادداشت کن و بگو. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.feeding.p': "آبخوری خراب است. چه کسی می‌تواند درستش کند؟", // nieuw, nalezen
+    'c.feeding.s': "در سرکشی‌ات می‌بینی که یک آبخوری در جایگاه گوساله‌ها آب نمی‌دهد. شیفتت ده دقیقهٔ دیگر تمام می‌شود. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.feeding.o1': "قبل از رفتن به خانه به سرپرستت می‌گویی.", // nieuw, nalezen
+    'c.feeding.o2': "آن را می‌گذاری تا شیفت بعدی ببیند.", // nieuw, nalezen
+    'c.feeding.o3': "فردا صبح به گوساله‌ها آب می‌دهی.", // nieuw, nalezen
+    'c.feeding.w': "حیوان‌های بی‌آب در عرض چند ساعت رنج می‌کشند. یک پیام کوتاه قبل از رفتن باعث می‌شود کسی همین امروز درستش کند.", // nieuw, nalezen
+    'l.mucking': "تمیز کردن طویله", // nieuw, nalezen
+    'w.stal': "طویله، آغل", // nieuw, nalezen
+    'w.uitmesten': "کود طویله را بیرون بردن", // nieuw, nalezen
+    'w.mest': "کود، پِهِن", // nieuw, nalezen
+    'w.mestkelder': "مخزن کود (زیر کف)", // nieuw, nalezen
+    'w.trekker': "تراکتور", // nieuw, nalezen
+    'w.ventilatie': "تهویه", // nieuw, nalezen
+    's.mucking.1': "هر روز صبح کود طویله را بیرون می‌برم.", // nieuw, nalezen
+    's.mucking.2': "هرگز داخل مخزن کود نرو.", // nieuw, nalezen
+    's.mucking.3': "مواظب باش، تراکتور دارد دنده عقب می‌رود.", // nieuw, nalezen
+    'c.mucking.q': "چرا همهٔ درها باز است؟", // nieuw, nalezen
+    'c.mucking.a': "داریم کود را هم می‌زنیم. آن وقت گاز خطرناک بیرون می‌آید.", // nieuw, nalezen
+    'c.mucking': "گاز کود: داخل نرو", // nieuw, nalezen
+    'c.mucking.b': "کود گاز تولید می‌کند. بوی بعضی از این گازها را حس نمی‌کنی، و می‌توانند در چند ثانیه بیهوشت کنند. هرگز داخل مخزن کود، تانک کود یا سیلوی بسته نرو، حتی برای کمک به کسی. وقتی کود را هم می‌زنند، داخل طویله نرو، و درها را باز کن. کسی کنار کود زمین افتاده؟ دنبالش داخل نرو: کمک خبر کن. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.mucking.p': "کسی کنار چاه کود افتاده. به ۱۱۲ زنگ بزن!", // nieuw, nalezen
+    'c.mucking.s': "گوشی یک همکار داخل مخزن کود می‌افتد. از تو می‌خواهد نردبان را نگه داری تا پایین برود. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.mucking.o1': "نه می‌گویی، و به سرپرستت خبر می‌دهی.", // nieuw, nalezen
+    'c.mucking.o2': "نردبان را نگه می‌داری، فقط یک دقیقه است.", // nieuw, nalezen
+    'c.mucking.o3': "خودت پایین می‌روی، تو سریع‌تری.", // nieuw, nalezen
+    'c.mucking.w': "گاز داخل مخزن کود می‌تواند در چند ثانیه آدم را بکشد، و کسانی که برای کمک می‌روند هم اغلب می‌میرند. یک گوشی هرگز به این نمی‌ارزد.", // nieuw, nalezen
+    'l.milking': "شیردوشی", // nieuw, nalezen
+    'w.koe': "گاو", // nieuw, nalezen
+    'w.melken': "دوشیدن", // nieuw, nalezen
+    'w.melkrobot': "ربات شیردوشی", // nieuw, nalezen
+    'w.uier': "پستان (گاو)", // nieuw, nalezen
+    'w.melktank': "مخزن شیر", // nieuw, nalezen
+    'w.oormerk': "پلاک گوش", // nieuw, nalezen
+    's.milking.1': "ساعت پنج گاوها را می‌دوشم.", // nieuw, nalezen
+    's.milking.2': "اول به پلاک گوش نگاه کن.", // nieuw, nalezen
+    's.milking.3': "شیر این گاو نباید داخل مخزن برود.", // nieuw, nalezen
+    'c.milking.q': "کدام گاو دارو می‌گیرد؟", // nieuw, nalezen
+    'c.milking.a': "شمارهٔ 312. شیرش داخل مخزن شیر نمی‌رود.", // nieuw, nalezen
+    'c.milking': "شیر گاوِ تحت درمان به مخزن نمی‌رود", // nieuw, nalezen
+    'c.milking.b': "گاوی که دارو می‌گیرد، مثلاً آنتی‌بیوتیک، شیری می‌دهد که تا چند روز نباید داخل مخزن شیر برود. در بیشتر دامداری‌ها چنین گاوی یک نشانه دارد: یک نوار دور پایش، یک تابلو، یا یک یادداشت در ربات شیردوشی. همیشه قبل از دوشیدن به پلاک گوش و نشانه نگاه کن. مطمئن نیستی؟ اول بپرس. یک اشتباه می‌تواند یک مخزن پر از شیر را بی‌ارزش کند. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.milking.p': "این گاو دارو می‌گیرد؟", // nieuw, nalezen
+    'c.milking.s': "داری شیر می‌دوشی. یک گاو نوار قرمزی دور پایش دارد. کسی به تو نگفته چرا. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.milking.o1': "قبل از دوشیدنش می‌پرسی.", // nieuw, nalezen
+    'c.milking.o2': "او را مثل بقیهٔ گاوها می‌دوشی.", // nieuw, nalezen
+    'c.milking.o3': "از او می‌گذری، و چیزی نمی‌گویی.", // nieuw, nalezen
+    'c.milking.w': "نوار ممکن است یعنی شیرش نباید داخل مخزن برود. پرسیدن یک دقیقه وقت می‌برد؛ یک مخزن خراب برای دامداری خیلی گران تمام می‌شود.", // nieuw, nalezen
+    'l.farmhygiene': "تمیز بیا، تمیز برو", // nieuw, nalezen
+    'w.ontsmetten': "ضدعفونی کردن", // nieuw, nalezen
+    'w.bedrijfskleding': "لباس مخصوص محل کار", // nieuw, nalezen
+    'w.varken': "خوک", // nieuw, nalezen
+    'w.kip': "مرغ", // nieuw, nalezen
+    'w.dierziekte': "بیماری دامی", // nieuw, nalezen
+    'w.douchen': "دوش گرفتن", // nieuw, nalezen
+    's.farmhygiene.1': "قبل از اینکه پیش خوک‌ها بروم دوش می‌گیرم.", // nieuw, nalezen
+    's.farmhygiene.2': "اول لباس مخصوص را بپوش.", // nieuw, nalezen
+    's.farmhygiene.3': "چکمه‌هایت را دم در ضدعفونی کن.", // nieuw, nalezen
+    'c.farmhygiene.q': "دوستم می‌تواند یک نگاهی به طویله بیندازد؟", // nieuw, nalezen
+    'c.farmhygiene.a': "نه، اجازه ندارد. این‌طوری هیچ بیماری دامی وارد نمی‌شود.", // nieuw, nalezen
+    'c.farmhygiene': "تمیز بیا، تمیز برو", // nieuw, nalezen
+    'c.farmhygiene.b': "بیماری‌های دامی از راه چکمه، لباس و دست سریع پخش می‌شوند. خیلی از دامداری‌ها یک بخش تمیز و یک بخش کثیف دارند. لباس مخصوص و چکمه‌های محل کار را بپوش، و در بعضی دامداری‌ها اول دوش می‌گیری. چکمه‌هایت را دم در ضدعفونی کن. دوستان یا خانواده‌ات را به طویله‌ها راه نده. در خانه خوک یا مرغ داری؟ به کارفرمایت بگو: بعضی دامداری‌ها دربارهٔ این موضوع قانون دارند. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.farmhygiene.p': "لباس مخصوص را کجا بپوشم؟", // nieuw, nalezen
+    'c.farmhygiene.s': "روز اول کارت در یک خوک‌داری است. عجله داری و از خانه لباس کار تمیز پوشیده‌ای. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.farmhygiene.o1': "با این حال لباس مخصوص را می‌پوشی.", // nieuw, nalezen
+    'c.farmhygiene.o2': "با لباس خودت داخل می‌روی.", // nieuw, nalezen
+    'c.farmhygiene.o3': "لباس مخصوص را روی لباس خودت می‌پوشی.", // nieuw, nalezen
+    'c.farmhygiene.w': "لباسی که از بیرون می‌آید ممکن است بیماری بیاورد. لباس مخصوص در دامداری می‌ماند، تا حیوان‌ها سالم بمانند.", // nieuw, nalezen
+    'u.animalcare': "مراقبت از حیوان‌ها", // nieuw, nalezen
+    'l.kennel': "قفس‌ها و لانه‌ها", // nieuw, nalezen
+    'w.hond': "سگ", // nieuw, nalezen
+    'w.kat': "گربه", // nieuw, nalezen
+    'w.kooi': "قفس", // nieuw, nalezen
+    'w.voerbak': "ظرف غذا", // nieuw, nalezen
+    'w.uitlaten': "بیرون بردن (سگ)", // nieuw, nalezen
+    'w.riem': "قلاده", // nieuw, nalezen
+    's.kennel.1': "ساعت هشت سگ‌ها را بیرون می‌برم.", // nieuw, nalezen
+    's.kennel.2': "قفس را هر روز تمیز کن.", // nieuw, nalezen
+    's.kennel.3': "در قفس را خوب ببند.", // nieuw, nalezen
+    'c.kennel.q': "کدام سگ هنوز باید بیرون برود؟", // nieuw, nalezen
+    'c.kennel.a': "Max. یک قلادهٔ کوتاه بردار، خیلی می‌کشد.", // nieuw, nalezen
+    'c.kennel': "هر در را دو بار بررسی کن", // nieuw, nalezen
+    'c.kennel.b': "حیوانی که بیرون برود ممکن است گم شود، در خیابان آسیب ببیند، یا با حیوان دیگری دعوا کند. هر قفس، لانه و دری را پشت سرت ببند، حتی وقتی فقط یک لحظه می‌روی. دو بار بررسی کن: چفت واقعاً بسته است؟ حیوانی فرار کرده؟ فوراً به یک همکار بگو، و دنبالش ندو: این کار اغلب باعث می‌شود بیشتر فرار کند. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.kennel.p': "یک سگ فرار کرده!", // nieuw, nalezen
+    'c.kennel.s': "داری یک سگ را به لانه‌اش برمی‌گردانی. تلفن دفتر زنگ می‌زند. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.kennel.o1': "اول لانه را می‌بندی، بعد جواب می‌دهی.", // nieuw, nalezen
+    'c.kennel.o2': "تلفن را جواب می‌دهی، سگ می‌ماند.", // nieuw, nalezen
+    'c.kennel.o3': "در را باز می‌گذاری، زود برمی‌گردی.", // nieuw, nalezen
+    'c.kennel.w': "یک سگ می‌تواند در چند ثانیه غیب شود. تلفن می‌تواند یک لحظه صبر کند؛ گم شدن یا آسیب دیدن یک حیوان را نمی‌شود جبران کرد.", // nieuw, nalezen
+    'l.animalsafe': "ایمنی کنار حیوان‌ها", // nieuw, nalezen
+    'w.bijten': "گاز گرفتن", // nieuw, nalezen
+    'w.krabben': "چنگ زدن", // nieuw, nalezen
+    'w.muilkorf': "پوزه‌بند", // nieuw, nalezen
+    'w.grommen': "غرّیدن", // nieuw, nalezen
+    'w.aaien': "نوازش کردن", // nieuw, nalezen
+    'w.trappen': "لگد زدن", // nieuw, nalezen
+    's.animalsafe.1': "پشت اسب نایست.", // nieuw, nalezen
+    's.animalsafe.2': "این سگ گاز می‌گیرد. اول پوزه‌بند را ببند.", // nieuw, nalezen
+    's.animalsafe.3': "مرا گاز گرفته‌اند. باید چه کار کنم؟", // nieuw, nalezen
+    'c.animalsafe.q': "می‌توانم گربه را نوازش کنم؟", // nieuw, nalezen
+    'c.animalsafe.a': "بهتر است نه. می‌ترسد و زود چنگ می‌زند.", // nieuw, nalezen
+    'c.animalsafe': "گاز یا چنگ: همیشه خبر بده", // nieuw, nalezen
+    'c.animalsafe.b': "حتی یک حیوان مهربان هم وقتی بترسد یا درد داشته باشد ممکن است گاز بگیرد، چنگ بزند یا لگد بزند. آرام حرکت کن، آهسته حرف بزن، و از کنار نزدیک شو، هرگز از پشت. گازت گرفته یا چنگت زده؟ زخم را با آب و صابون بشوی، و به سرپرستت بگو. یک زخم کوچک ممکن است عفونت کند، پس اگر ورم کرد، درد گرفت یا قرمز شد پیش دکتر برو. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.animalsafe.p': "مرا گاز گرفته‌اند. زخم را تمیز کرده‌ام.", // nieuw, nalezen
+    'c.animalsafe.s': "یک گربه دستت را چنگ می‌زند. کمی خون می‌آید. کارت زیاد است. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.animalsafe.o1': "خوب می‌شوییش، و به سرپرستت می‌گویی.", // nieuw, nalezen
+    'c.animalsafe.o2': "اهمیت نمی‌دهی، فقط یک خراش است.", // nieuw, nalezen
+    'c.animalsafe.o3': "چسب زخم می‌زنی و چیزی نمی‌گویی.", // nieuw, nalezen
+    'c.animalsafe.w': "گاز و چنگ حیوان‌ها راحت عفونت می‌کند. شستن کمک می‌کند، و سرپرستت می‌داند بعد چه کار باید کرد.", // nieuw, nalezen
+    'l.sickanimal': "یک حیوان بیمار", // nieuw, nalezen
+    'w.dierenarts': "دامپزشک", // nieuw, nalezen
+    'w.mank': "لنگ", // nieuw, nalezen
+    'w.eetlust': "اشتها", // nieuw, nalezen
+    'w.lusteloos': "بی‌حال", // nieuw, nalezen
+    'w.apartzetten': "جدا کردن (از بقیه)", // nieuw, nalezen
+    'w.gedrag': "رفتار", // nieuw, nalezen
+    's.sickanimal.1': "این سگ می‌لنگد.", // nieuw, nalezen
+    's.sickanimal.2': "گربه غذا نمی‌خورد. به دامپزشک زنگ می‌زنم.", // nieuw, nalezen
+    's.sickanimal.3': "حیوان بیمار را جدا کن.", // nieuw, nalezen
+    'c.sickanimal.q': "Bello چه‌اش شده؟", // nieuw, nalezen
+    'c.sickanimal.a': "غذا نمی‌خورد و تمام روز دراز کشیده. یادداشتش کرده‌ام.", // nieuw, nalezen
+    'c.sickanimal': "آنچه را می‌بینی بگو", // nieuw, nalezen
+    'c.sickanimal.b': "تو هر روز حیوان‌ها را می‌بینی، پس اغلب اولین کسی هستی که می‌فهمد چیزی درست نیست. حیوانی کمتر می‌خورد، می‌لنگد، بی‌حرکت دراز می‌کشد یا رفتارش فرق کرده؟ بنویس چه می‌بینی، کدام حیوان، و از کی. به سرپرستت یا دامپزشک بگو. هرگز خودت دارو نده، حتی دارویی که به حیوان دیگری کمک کرده. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.sickanimal.p': "شمارهٔ 12 از امروز صبح غذا نخورده.", // nieuw, nalezen
+    'c.sickanimal.s': "یک خرگوش از دیروز غذایش را نخورده. روی قفسه دارویی هست که به خرگوش دیگری کمک کرده. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.sickanimal.o1': "آنچه دیدی را به سرپرستت می‌گویی.", // nieuw, nalezen
+    'c.sickanimal.o2': "خودت آن دارو را به خرگوش می‌دهی.", // nieuw, nalezen
+    'c.sickanimal.o3': "چند روز صبر می‌کنی ببینی می‌خورد یا نه.", // nieuw, nalezen
+    'c.sickanimal.w': "فقط دامپزشک دربارهٔ دارو تصمیم می‌گیرد. آنچه دیدی، و از کی، بیشتر از همه به دامپزشک کمک می‌کند.", // nieuw, nalezen
+    'l.petowner': "صاحب حیوان و حیوان خانگی", // nieuw, nalezen
+    'w.eigenaar': "صاحب", // nieuw, nalezen
+    'w.huisdier': "حیوان خانگی", // nieuw, nalezen
+    'w.vaccinatie': "واکسن", // nieuw, nalezen
+    'w.chip': "میکروچیپ", // nieuw, nalezen
+    'w.borstelen': "برس زدن", // nieuw, nalezen
+    'w.vacht': "موی حیوان", // nieuw, nalezen
+    's.petowner.1': "می‌توانید Bello را ساعت پنج تحویل بگیرید.", // nieuw, nalezen
+    's.petowner.2': "سگتان همهٔ واکسن‌هایش را زده است؟", // nieuw, nalezen
+    's.petowner.3': "امروز موهایش را برس زدم.", // nieuw, nalezen
+    'c.petowner.q': "Luna چطور بود؟", // nieuw, nalezen
+    'c.petowner.a': "خوب. خوب غذا خورد و زیاد بازی کرد.", // nieuw, nalezen
+    'c.petowner': "به صاحب حیوان بگو چطور گذشت", // nieuw, nalezen
+    'c.petowner.b': "برای خیلی از آدم‌ها، حیوان خانگی جزو خانواده است. وقتی صاحب حیوان آن را می‌آورد یا می‌برد، به حیوان و به صاحبش سلام کن. به صاحب حیوان «u» بگو. کوتاه بگو چطور گذشت: غذا خورد، بازی کرد، خوابید؟ چیزی دیدی، مثلاً یک زخم یا اشتهای کمتر؟ آرام بگو، و بگو از چه کسی می‌توانند بپرسند.", // nieuw, nalezen
+    'c.petowner.p': "خوب غذا خورد و زیاد بازی کرد.", // nieuw, nalezen
+    'c.petowner.s': "خانمی می‌آید تا سگش را ببرد. دیدی که سگ زیاد گوشش را خارانده. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.petowner.o1': "آرام به او می‌گویی چه دیدی.", // nieuw, nalezen
+    'c.petowner.o2': "چیزی نمی‌گویی، خودش می‌بیند.", // nieuw, nalezen
+    'c.petowner.o3': "به او می‌گویی سگ بیمار است.", // nieuw, nalezen
+    'c.petowner.w': "صاحب حیوان می‌خواهد بداند حیوانش چطور است. آنچه دیدی به او کمک می‌کند تصمیم بگیرد پیش دامپزشک برود یا نه.", // nieuw, nalezen
   },
 };
 

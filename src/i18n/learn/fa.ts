@@ -367,6 +367,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "مطمئن نیستی: قول نمی‌دهی، اما از سرپرست می‌پرسی.", // nieuw, nalezen
     'c.complaint.a.why': "مشتری عصبانی: یک حرف مهربان، و سرپرست.", // nieuw, nalezen
     'c.athome.a.why': "پرسیده‌اند چقدر طول می‌کشد: حدود یک ساعت، و پایانی مرتب.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "پرسیده‌اند غذا داده‌ای: بله، و آبخوری‌ها هم بررسی شده.", // nieuw, nalezen
+    'c.mucking.a.why': "پرسیده‌اند چرا درها باز است: هم زدن کود گاز می‌دهد.", // nieuw, nalezen
+    'c.milking.a.why': "پرسیده‌اند کدام گاو: شماره‌اش، و اینکه شیرش بیرون می‌ماند.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "پرسیده‌اند دوستی می‌تواند نگاه کند: نه، و دلیلش.", // nieuw, nalezen
+    'c.kennel.a.why': "پرسیده‌اند کدام سگ: اسمش، و اینکه کدام قلاده را برداری.", // nieuw, nalezen
+    'c.animalsafe.a.why': "پرسیده‌اند می‌شود نوازشش کرد: بهتر است نه، و دلیلش.", // nieuw, nalezen
+    'c.sickanimal.a.why': "پرسیده‌اند چه شده: آنچه دیدی، و یادداشتش کرده‌ای.", // nieuw, nalezen
+    'c.petowner.a.why': "پرسیده‌اند چطور گذشت: غذا خورد و بازی کرد.", // nieuw, nalezen
   },
 };
 

@@ -197,6 +197,11 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "می‌توانم راه را به یک مهمان نشان بدهم.", // nieuw, nalezen
     'kjn.u.customers.2': "می‌توانم وقتی مشتری شکایت می‌کند، آرام واکنش نشان بدهم.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "می‌توانم بگویم که یک آبخوری خراب است.", // nieuw, nalezen
+    'kjn.u.livestock.2': "می‌توانم بپرسم کدام گاو دارو می‌گیرد.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "می‌توانم بگویم در یک حیوان بیمار چه می‌بینم.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "می‌توانم به صاحب حیوان بگویم چطور گذشت.", // nieuw, nalezen
   },
 };
 

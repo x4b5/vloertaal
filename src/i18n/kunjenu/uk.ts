@@ -197,6 +197,11 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "Я можу показати відвідувачу дорогу.", // nieuw, nalezen
     'kjn.u.customers.2': "Я можу спокійно реагувати, коли клієнт скаржиться.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "Я можу сказати, що напувалка зламана.", // nieuw, nalezen
+    'kjn.u.livestock.2': "Я можу запитати, яка корова отримує ліки.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "Я можу сказати, що я бачу в хворої тварини.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "Я можу розповісти власнику, як усе пройшло.", // nieuw, nalezen
   },
 };
 

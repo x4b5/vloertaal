@@ -196,6 +196,11 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "Bir ziyaretçiye yol gösterebilirim.", // nieuw, nalezen
     'kjn.u.customers.2': "Bir müşteri şikâyet ettiğinde sakin tepki verebilirim.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "Bir suluğun bozuk olduğunu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.livestock.2': "Hangi ineğin ilaç aldığını sorabilirim.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "Hasta bir hayvanda ne gördüğümü söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "Bir hayvan sahibine nasıl geçtiğini anlatabilirim.", // nieuw, nalezen
   },
 };
 

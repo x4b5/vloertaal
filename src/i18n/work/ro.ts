@@ -5452,6 +5452,169 @@ const t: CultureTranslation = {
     'c.athome.o2': "Cauți toaleta fără să întrebi.", // nieuw, nalezen
     'c.athome.o3': "Aștepți până ajungi înapoi la dubă.", // nieuw, nalezen
     'c.athome.w': "E casa lor. E politicos să întrebi mai întâi, și cei mai mulți clienți spun „da”.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'u.livestock': "Munca cu animalele de fermă", // nieuw, nalezen
+    'l.feeding': "Hrănirea animalelor", // nieuw, nalezen
+    'w.voer': "furajul", // nieuw, nalezen
+    'w.voeren': "a hrăni (animale)", // nieuw, nalezen
+    'w.drinkbak': "adăpătoarea", // nieuw, nalezen
+    'w.hooi': "fânul", // nieuw, nalezen
+    'w.stro': "paiele", // nieuw, nalezen
+    'w.kalf': "vițelul", // nieuw, nalezen
+    's.feeding.1': "Dă-le vițeilor lapte de două ori pe zi.", // nieuw, nalezen
+    's.feeding.2': "E goală adăpătoarea? Umple-o imediat.", // nieuw, nalezen
+    's.feeding.3': "Pune paie proaspete la viței.", // nieuw, nalezen
+    'c.feeding.q': "Ai hrănit deja vițeii?", // nieuw, nalezen
+    'c.feeding.a': "Da, și am verificat adăpătorile.", // nieuw, nalezen
+    'c.feeding': "Întâi apa, la fiecare tur", // nieuw, nalezen
+    'c.feeding.b': "Un animal poate sta o vreme fără mâncare, dar nu fără apă. Uită-te la fiecare adăpătoare la fiecare tur, și când e frig. O adăpătoare e goală, murdară sau stricată? Umple-o sau curăț-o imediat și spune-i șefului dacă e stricată. Un animal nu vine să mănânce? Notează și spune. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.feeding.p': "Adăpătoarea e stricată. Cine o poate repara?", // nieuw, nalezen
+    'c.feeding.s': "Când faci turul, vezi că o adăpătoare din grajdul vițeilor nu dă apă. Tura ta se termină în zece minute. Ce faci?", // nieuw, nalezen
+    'c.feeding.o1': "Îi spui șefului înainte să pleci acasă.", // nieuw, nalezen
+    'c.feeding.o2': "O lași pentru tura următoare.", // nieuw, nalezen
+    'c.feeding.o3': "Le dai apă vițeilor mâine dimineață.", // nieuw, nalezen
+    'c.feeding.w': "Animalele fără apă suferă în câteva ore. Un mesaj scurt înainte să pleci face ca cineva s-o repare chiar azi.", // nieuw, nalezen
+    'l.mucking': "Curățenia în grajd", // nieuw, nalezen
+    'w.stal': "grajdul", // nieuw, nalezen
+    'w.uitmesten': "a curăța bălegarul", // nieuw, nalezen
+    'w.mest': "bălegarul, dejecțiile", // nieuw, nalezen
+    'w.mestkelder': "bazinul de dejecții", // nieuw, nalezen
+    'w.trekker': "tractorul", // nieuw, nalezen
+    'w.ventilatie': "ventilația", // nieuw, nalezen
+    's.mucking.1': "Curăț bălegarul din grajd în fiecare dimineață.", // nieuw, nalezen
+    's.mucking.2': "Nu intra niciodată în bazinul de dejecții.", // nieuw, nalezen
+    's.mucking.3': "Atenție, tractorul dă înapoi.", // nieuw, nalezen
+    'c.mucking.q': "De ce sunt toate ușile deschise?", // nieuw, nalezen
+    'c.mucking.a': "Amestecăm dejecțiile. Atunci se eliberează gaz periculos.", // nieuw, nalezen
+    'c.mucking': "Gazul din dejecții: stai departe", // nieuw, nalezen
+    'c.mucking.b': "Dejecțiile eliberează gaze. Pe unele nu le simți după miros și te pot face să leșini în câteva secunde. Nu intra niciodată într-un bazin de dejecții, într-un rezervor de dejecții sau într-un siloz închis, nici măcar ca să ajuți pe cineva. Când se amestecă dejecțiile, stai afară din grajd și deschide ușile. Cade cineva lângă dejecții? Nu intra după el: cheamă ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.mucking.p': "Cineva zace lângă bazinul de dejecții. Sună la 112!", // nieuw, nalezen
+    'c.mucking.s': "Un coleg își scapă telefonul în bazinul de dejecții. Te roagă să ții scara cât timp coboară el. Ce faci?", // nieuw, nalezen
+    'c.mucking.o1': "Refuzi și îi spui șefului.", // nieuw, nalezen
+    'c.mucking.o2': "Ții scara, durează doar un minut.", // nieuw, nalezen
+    'c.mucking.o3': "Intri tu în locul lui: e mai repede.", // nieuw, nalezen
+    'c.mucking.w': "Gazul dintr-un bazin de dejecții poate ucide în câteva secunde, iar cei care ajută mor adesea și ei. Un telefon nu merită niciodată asta.", // nieuw, nalezen
+    'l.milking': "Mulsul", // nieuw, nalezen
+    'w.koe': "vaca", // nieuw, nalezen
+    'w.melken': "a mulge", // nieuw, nalezen
+    'w.melkrobot': "robotul de muls", // nieuw, nalezen
+    'w.uier': "ugerul", // nieuw, nalezen
+    'w.melktank': "tancul de lapte", // nieuw, nalezen
+    'w.oormerk': "crotalia (din ureche)", // nieuw, nalezen
+    's.milking.1': "Mulg vacile la ora cinci.", // nieuw, nalezen
+    's.milking.2': "Uită-te întâi la crotalie.", // nieuw, nalezen
+    's.milking.3': "Laptele acestei vaci nu are voie să intre în tanc.", // nieuw, nalezen
+    'c.milking.q': "Care vacă primește medicamente?", // nieuw, nalezen
+    'c.milking.a': "Numărul 312. Laptele ei nu intră în tancul de lapte.", // nieuw, nalezen
+    'c.milking': "Laptele cu medicamente nu intră în tanc", // nieuw, nalezen
+    'c.milking.b': "O vacă ce primește medicamente, de exemplu antibiotice, dă câteva zile lapte care nu are voie să intre în tancul de lapte. La cele mai multe ferme, o astfel de vacă are un semn: o bandă la picior, o plăcuță sau o notă în robotul de muls. Uită-te mereu la crotalie și la semn înainte să mulgi. Ai dubii? Întreabă mai întâi. O singură greșeală poate strica un tanc întreg de lapte. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.milking.p': "Vaca aceasta primește medicamente?", // nieuw, nalezen
+    'c.milking.s': "Mulgi. O vacă are o bandă roșie la picior. Nu ți-a spus nimeni de ce. Ce faci?", // nieuw, nalezen
+    'c.milking.o1': "Întrebi înainte s-o mulgi.", // nieuw, nalezen
+    'c.milking.o2': "O mulgi ca pe celelalte vaci.", // nieuw, nalezen
+    'c.milking.o3': "O sari și nu spui nimic.", // nieuw, nalezen
+    'c.milking.w': "Banda poate însemna că laptele ei trebuie să rămână în afara tancului. Să întrebi durează un minut; un tanc stricat costă ferma mulți bani.", // nieuw, nalezen
+    'l.farmhygiene': "Curat la intrare, curat la ieșire", // nieuw, nalezen
+    'w.ontsmetten': "a dezinfecta", // nieuw, nalezen
+    'w.bedrijfskleding': "hainele de lucru ale fermei", // nieuw, nalezen
+    'w.varken': "porcul", // nieuw, nalezen
+    'w.kip': "găina", // nieuw, nalezen
+    'w.dierziekte': "boala animalelor", // nieuw, nalezen
+    'w.douchen': "a face duș", // nieuw, nalezen
+    's.farmhygiene.1': "Fac duș înainte să merg la porci.", // nieuw, nalezen
+    's.farmhygiene.2': "Îmbracă întâi hainele de lucru ale fermei.", // nieuw, nalezen
+    's.farmhygiene.3': "Dezinfectează-ți cizmele la ușă.", // nieuw, nalezen
+    'c.farmhygiene.q': "Poate prietenul meu să se uite puțin în grajd?", // nieuw, nalezen
+    'c.farmhygiene.a': "Nu, nu e voie. Așa nu intră nicio boală a animalelor.", // nieuw, nalezen
+    'c.farmhygiene': "Curat la intrare, curat la ieșire", // nieuw, nalezen
+    'c.farmhygiene.b': "Bolile animalelor se răspândesc repede, pe cizme, haine și mâini. Multe ferme au o zonă curată și o zonă murdară. Schimbă-te în hainele și cizmele fermei, iar la unele ferme faci întâi duș. Dezinfectează-ți cizmele la ușă. Nu lăsa prieteni sau rude în grajduri. Ai porci sau găini acasă? Spune-i angajatorului: unele ferme au reguli despre asta. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.farmhygiene.p': "Unde mă schimb în hainele fermei?", // nieuw, nalezen
+    'c.farmhygiene.s': "E prima ta zi la o fermă de porci. Te grăbești și porți deja haine de lucru curate de acasă. Ce faci?", // nieuw, nalezen
+    'c.farmhygiene.o1': "Te schimbi oricum în hainele fermei.", // nieuw, nalezen
+    'c.farmhygiene.o2': "Intri cu hainele tale.", // nieuw, nalezen
+    'c.farmhygiene.o3': "Pui hainele fermei peste ale tale.", // nieuw, nalezen
+    'c.farmhygiene.w': "Hainele de afară pot aduce o boală. Hainele fermei rămân la fermă, așa că animalele rămân sănătoase.", // nieuw, nalezen
+    'u.animalcare': "Îngrijirea animalelor", // nieuw, nalezen
+    'l.kennel': "Cuști și boxe", // nieuw, nalezen
+    'w.hond': "câinele", // nieuw, nalezen
+    'w.kat': "pisica", // nieuw, nalezen
+    'w.kooi': "cușca", // nieuw, nalezen
+    'w.voerbak': "castronul de mâncare", // nieuw, nalezen
+    'w.uitlaten': "a plimba (câinele)", // nieuw, nalezen
+    'w.riem': "lesa", // nieuw, nalezen
+    's.kennel.1': "Plimb câinii la ora opt.", // nieuw, nalezen
+    's.kennel.2': "Curăță cușca în fiecare zi.", // nieuw, nalezen
+    's.kennel.3': "Închide bine ușa cuștii.", // nieuw, nalezen
+    'c.kennel.q': "Ce câine mai trebuie scos afară?", // nieuw, nalezen
+    'c.kennel.a': "Max. Ia o lesă scurtă, trage tare.", // nieuw, nalezen
+    'c.kennel': "Verifică de două ori fiecare ușă", // nieuw, nalezen
+    'c.kennel.b': "Un animal care scapă se poate pierde, se poate răni pe drum sau se poate bate cu alt animal. Închide după tine fiecare cușcă, boxă și poartă, și când pleci doar o clipă. Verifică de două ori: e zăvorul chiar închis? A scăpat un animal? Spune-i imediat unui coleg și nu alerga după el: de multe ori asta îl face să fugă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.kennel.p': "A scăpat un câine!", // nieuw, nalezen
+    'c.kennel.s': "Duci un câine înapoi în boxa lui. Sună telefonul în birou. Ce faci?", // nieuw, nalezen
+    'c.kennel.o1': "Închizi întâi boxa, apoi răspunzi.", // nieuw, nalezen
+    'c.kennel.o2': "Răspunzi la telefon, câinele stă.", // nieuw, nalezen
+    'c.kennel.o3': "Lași ușa deschisă, te întorci repede.", // nieuw, nalezen
+    'c.kennel.w': "Un câine poate dispărea în câteva secunde. Telefonul poate aștepta o clipă; un animal pierdut sau rănit nu se mai poate repara.", // nieuw, nalezen
+    'l.animalsafe': "În siguranță cu animalele", // nieuw, nalezen
+    'w.bijten': "a mușca", // nieuw, nalezen
+    'w.krabben': "a zgâria", // nieuw, nalezen
+    'w.muilkorf': "botnița", // nieuw, nalezen
+    'w.grommen': "a mârâi", // nieuw, nalezen
+    'w.aaien': "a mângâia", // nieuw, nalezen
+    'w.trappen': "a da cu piciorul", // nieuw, nalezen
+    's.animalsafe.1': "Nu sta în spatele calului.", // nieuw, nalezen
+    's.animalsafe.2': "Câinele acesta mușcă. Pune-i întâi botnița.", // nieuw, nalezen
+    's.animalsafe.3': { m: "Am fost mușcat. Ce trebuie să fac?", f: "Am fost mușcată. Ce trebuie să fac?", x: "M-a mușcat un animal. Ce trebuie să fac?" }, // nieuw, nalezen
+    'c.animalsafe.q': "Pot s-o mângâi pe pisică?", // nieuw, nalezen
+    'c.animalsafe.a': "Mai bine nu. Îi e frică și zgârie repede.", // nieuw, nalezen
+    'c.animalsafe': "Mușcătură sau zgârietură: spune mereu", // nieuw, nalezen
+    'c.animalsafe.b': "Chiar și un animal prietenos poate mușca, zgâria sau lovi cu piciorul când îi e frică sau îl doare. Mișcă-te calm, vorbește încet și vino din lateral, niciodată din spate. Te-a mușcat sau te-a zgâriat un animal? Spală rana cu apă și săpun și spune-i șefului. O rană mică se poate infecta, așa că mergi la medic dacă se umflă, doare sau se înroșește. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.animalsafe.p': { m: "Am fost mușcat. Am curățat rana.", f: "Am fost mușcată. Am curățat rana.", x: "M-a mușcat un animal. Am curățat rana." }, // nieuw, nalezen
+    'c.animalsafe.s': "O pisică te zgârie pe mână. Sângerează puțin. Ai mult de lucru. Ce faci?", // nieuw, nalezen
+    'c.animalsafe.o1': "O speli bine și îi spui șefului.", // nieuw, nalezen
+    'c.animalsafe.o2': "O ignori, e doar o zgârietură.", // nieuw, nalezen
+    'c.animalsafe.o3': "Pui un plasture și nu spui nimic.", // nieuw, nalezen
+    'c.animalsafe.w': "Mușcăturile și zgârieturile de la animale se infectează ușor. Spălatul ajută, iar șeful știe ce e de făcut mai departe.", // nieuw, nalezen
+    'l.sickanimal': "Un animal bolnav", // nieuw, nalezen
+    'w.dierenarts': "veterinarul", // nieuw, nalezen
+    'w.mank': "șchiop", // nieuw, nalezen
+    'w.eetlust': "pofta de mâncare", // nieuw, nalezen
+    'w.lusteloos': "apatic", // nieuw, nalezen
+    'w.apartzetten': "a separa (de celelalte)", // nieuw, nalezen
+    'w.gedrag': "comportamentul", // nieuw, nalezen
+    's.sickanimal.1': "Câinele acesta șchiopătează.", // nieuw, nalezen
+    's.sickanimal.2': "Pisica nu mănâncă. Îl sun pe veterinar.", // nieuw, nalezen
+    's.sickanimal.3': "Separă animalul bolnav de celelalte.", // nieuw, nalezen
+    'c.sickanimal.q': "Ce are Bello?", // nieuw, nalezen
+    'c.sickanimal.a': "Nu mănâncă și stă culcat toată ziua. Am notat asta.", // nieuw, nalezen
+    'c.sickanimal': "Spune ce observi", // nieuw, nalezen
+    'c.sickanimal.b': "Vezi animalele în fiecare zi, așa că observi adesea înaintea altora că ceva nu e în regulă. Un animal mănâncă mai puțin, șchiopătează, stă nemișcat sau se poartă altfel? Notează ce vezi, ce animal e și de când. Spune-i șefului sau veterinarului. Nu da niciodată medicamente de capul tău, nici măcar unele care au ajutat alt animal. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.sickanimal.p': "Numărul 12 nu mănâncă de azi-dimineață.", // nieuw, nalezen
+    'c.sickanimal.s': "Un iepure nu și-a mâncat hrana de ieri. Pe raft e un medicament care a ajutat alt iepure. Ce faci?", // nieuw, nalezen
+    'c.sickanimal.o1': "Îi spui șefului ce ai văzut.", // nieuw, nalezen
+    'c.sickanimal.o2': "Îi dai tu iepurelui medicamentul acela.", // nieuw, nalezen
+    'c.sickanimal.o3': "Aștepți câteva zile să vezi dacă mănâncă.", // nieuw, nalezen
+    'c.sickanimal.w': "Doar veterinarul decide despre medicamente. Ce ai văzut și de când îl ajută cel mai mult pe veterinar.", // nieuw, nalezen
+    'l.petowner': "Stăpânul și animalul de companie", // nieuw, nalezen
+    'w.eigenaar': "stăpânul, proprietarul", // nieuw, nalezen
+    'w.huisdier': "animalul de companie", // nieuw, nalezen
+    'w.vaccinatie': "vaccinarea", // nieuw, nalezen
+    'w.chip': "microcipul", // nieuw, nalezen
+    'w.borstelen': "a peria", // nieuw, nalezen
+    'w.vacht': "blana", // nieuw, nalezen
+    's.petowner.1': "Puteți să-l luați pe Bello la ora cinci.", // nieuw, nalezen
+    's.petowner.2': "Câinele dumneavoastră are toate vaccinurile?", // nieuw, nalezen
+    's.petowner.3': "I-am periat blana azi.", // nieuw, nalezen
+    'c.petowner.q': "Cum a fost cu Luna?", // nieuw, nalezen
+    'c.petowner.a': "Bine. A mâncat bine și s-a jucat mult.", // nieuw, nalezen
+    'c.petowner': "Spune-i stăpânului cum a fost", // nieuw, nalezen
+    'c.petowner.b': "Pentru mulți oameni, un animal de companie face parte din familie. Când un stăpân aduce sau ia un animal, salută animalul și stăpânul. Spune-i stăpânului „u”. Spune-i pe scurt cum a fost: a mâncat, s-a jucat, a dormit? Ai observat ceva, de exemplu o rană sau mai puțină poftă de mâncare? Spune asta calm și spune-i pe cine poate întreba.", // nieuw, nalezen
+    'c.petowner.p': "A mâncat bine și s-a jucat mult.", // nieuw, nalezen
+    'c.petowner.s': "O stăpână vine să-și ia câinele. Ai observat că acesta s-a scărpinat des la ureche. Ce faci?", // nieuw, nalezen
+    'c.petowner.o1': "Îi spui calm ce ai văzut.", // nieuw, nalezen
+    'c.petowner.o2': "Nu spui nimic, o să vadă singură.", // nieuw, nalezen
+    'c.petowner.o3': "Îi spui că câinele e bolnav.", // nieuw, nalezen
+    'c.petowner.w': "Stăpâna vrea să știe cum îi e animalul. Ce ai văzut o ajută să decidă dacă merge la veterinar.", // nieuw, nalezen
   },
 };
 

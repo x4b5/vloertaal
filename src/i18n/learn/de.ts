@@ -367,6 +367,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Nicht sicher: kein Versprechen, sondern den Vorgesetzten fragen.", // nieuw, nalezen
     'c.complaint.a.why': "Ein wütender Kunde: ein freundliches Wort, und der Vorgesetzte.", // nieuw, nalezen
     'c.athome.a.why': "Gefragt, wie lange es dauert: etwa eine Stunde, und alles ordentlich zum Schluss.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Gefragt, ob sie gefüttert sind: ja, und die Tränken kontrolliert.", // nieuw, nalezen
+    'c.mucking.a.why': "Gefragt, warum die Türen offen sind: Aufrühren macht Gas.", // nieuw, nalezen
+    'c.milking.a.why': "Gefragt, welche Kuh: die Nummer, und ihre Milch bleibt draußen.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Gefragt, ob ein Freund schauen darf: nein, und warum.", // nieuw, nalezen
+    'c.kennel.a.why': "Gefragt, welcher Hund: der Name, und welche Leine man nimmt.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Gefragt, ob man sie streicheln darf: lieber nicht, und warum.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Gefragt, was los ist: was du gesehen hast, aufgeschrieben.", // nieuw, nalezen
+    'c.petowner.a.why': "Gefragt, wie es war: gut gefressen und gespielt.", // nieuw, nalezen
   },
 };
 

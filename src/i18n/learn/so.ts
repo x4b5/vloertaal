@@ -363,6 +363,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Ma hubid: ballan ma jiro, laakiin madaxa ayaa la weydiinayaa.", // nieuw, nalezen
     'c.complaint.a.why': "Macmiil cadhaysan: eray naxariis leh, iyo madaxa.", // nieuw, nalezen
     'c.athome.a.why': "Waxaa la weydiiyay muddada: qiyaastii saacad, iyo dhammaad nadiif ah.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Waxaa la weydiiyay in la quudiyay: haa, berkadahana waa la hubiyay.", // nieuw, nalezen
+    'c.mucking.a.why': "Waxaa la weydiiyay sababta albaabadu u furan yihiin: isku qasiddu gaas ayay keentaa.", // nieuw, nalezen
+    'c.milking.a.why': "Waxaa la weydiiyay sacdee: lambarka, oo caanaheedu haanta ma galaan.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Waxaa la weydiiyay in saaxiib eegi karo: maya, iyo sababta.", // nieuw, nalezen
+    'c.kennel.a.why': "Waxaa la weydiiyay eygee: magaca, iyo xadhigga la qaadanayo.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Waxaa la weydiiyay inaad salaaxi karto: ka fiican maya, iyo sababta.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Waxaa la weydiiyay waxa khaldan: waxa aad aragtay, oo la qoray.", // nieuw, nalezen
+    'c.petowner.a.why': "Waxaa la weydiiyay sida ay ahayd: way cuntay oo way ciyaartay.", // nieuw, nalezen
   },
 };
 export default t;

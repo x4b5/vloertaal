@@ -368,6 +368,15 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Не знаеш със сигурност: без обещание, но питаш началника.", // nieuw, nalezen
     'c.complaint.a.why': "Ядосан клиент: мила дума и началникът.", // nieuw, nalezen
     'c.athome.a.why': "Питат колко още: около час, и накрая всичко е подредено.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Питат дали са нахранени: да, и поилките са проверени.", // nieuw, nalezen
+    'c.mucking.a.why': "Питат защо вратите са отворени: разбъркването отделя газ.", // nieuw, nalezen
+    'c.milking.a.why': "Питат коя крава: номерът, и млякото ѝ не отива в танка.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Питат дали приятел може да погледне: не, и защо.", // nieuw, nalezen
+    'c.kennel.a.why': "Питат кое куче: името и коя каишка да се вземе.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Питат дали може да я погалят: по-добре не, и защо.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Питат какво му е: какво се вижда, и е записано.", // nieuw, nalezen
+    'c.petowner.a.why': "Питат как е минало: яде и игра.", // nieuw, nalezen
   },
 };
 
