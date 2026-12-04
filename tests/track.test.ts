@@ -90,7 +90,8 @@ const NEWEST_AFTER_BASIS = ['u.process'];
  * procesindustrie". With a sector it comes right after "Veiligheid op het werk", at the end of the
  * basis units; with none it is the very last unit.
  */
-const PAST = ['u.past', 'u.reason'];
+const PAST = ['u.past', 'u.reason', 'u.customers'];
+// "Klanten helpen" (u.customers, 4 December 2026): appended after "Waarom? Een reden geven", the same way.
 // "Waarom? Een reden geven" (u.reason, 4 December 2026): appended after "Wat is er gebeurd?", the same way.
 const expectedOrder = (own: string | string[] | null) => {
   const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id));

@@ -5328,6 +5328,129 @@ const t: CultureTranslation = {
     'c.askwhy.o2': "Não dizes nada, e queixas-te aos colegas.", // nieuw, nalezen
     'c.askwhy.o3': "Dizes: \"Isso é má ideia.\"", // nieuw, nalezen
     'c.askwhy.w': "Uma pergunta calma recebe uma resposta. Queixares-te aos colegas não muda nada, e o teu chefe não sabe o que pensas.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.lastday': "O teu último dia de trabalho", // nieuw, nalezen
+    'w.inleveren': "entregar (devolver)", // nieuw, nalezen
+    'w.laatstewerkdag': "o último dia de trabalho", // nieuw, nalezen
+    'w.ontvangstbewijs': "o comprovativo (um papel que diz que devolveste)", // nieuw, nalezen
+    'w.spullen': "as coisas, as tuas coisas", // nieuw, nalezen
+    'w.samenwerking': "a colaboração (trabalhar juntos)", // nieuw, nalezen
+    'w.missen': "ter saudades (de alguém)", // nieuw, nalezen
+    's.lastday.1': "Onde tenho de entregar o meu cartão e a minha roupa de trabalho?", // nieuw, nalezen
+    's.lastday.2': { m: "Obrigado pela boa colaboração.", f: "Obrigada pela boa colaboração.", x: "Agradeço a boa colaboração." }, // nieuw, nalezen
+    's.lastday.3': "Recebo a minha caução de volta?", // nieuw, nalezen
+    'c.lastday.q': "Hoje é o teu último dia de trabalho, não é?", // nieuw, nalezen
+    'c.lastday.a': "Sim. Vou ter saudades vossas!", // nieuw, nalezen
+    'c.lastday': "O último dia: entregar e despedir-te", // nieuw, nalezen
+    'c.lastday.b': "No teu último dia, entrega o que é da empresa: o cartão, as chaves, a roupa de trabalho e as ferramentas. Pede um comprovativo (ontvangstbewijs), ou um e-mail curto a dizer que está tudo devolvido. Pagaste uma caução (borg)? Pergunta quando a recebes de volta. Despede-te dos teus colegas e do teu chefe. Um obrigado curto deixa uma boa recordação, e mais tarde podes precisar de uma referência. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.lastday.p': "Posso ter um comprovativo de que entreguei tudo?", // nieuw, nalezen
+    'c.lastday.s': "É o teu último dia. Entregas as chaves e a roupa de trabalho. Ninguém aponta nada. O que fazes?", // nieuw, nalezen
+    'c.lastday.o1': "Pedes um comprovativo ou um e-mail curto.", // nieuw, nalezen
+    'c.lastday.o2': "Não fazes nada: eles vão lembrar-se.", // nieuw, nalezen
+    'c.lastday.o3': "Ficas com a roupa até a pedirem.", // nieuw, nalezen
+    'c.lastday.w': "Às vezes uma empresa diz mais tarde que falta alguma coisa, e tira dinheiro do teu acerto final de contas. Um comprovativo mostra que entregaste tudo.", // nieuw, nalezen
+    'l.photo': "Mostra com uma fotografia", // nieuw, nalezen
+    'w.fotomaken': "tirar uma fotografia", // nieuw, nalezen
+    'w.beschadiging': "o dano", // nieuw, nalezen
+    'w.knipperen': "piscar (uma luz)", // nieuw, nalezen
+    'w.wazig': "desfocado (pouco nítido)", // nieuw, nalezen
+    'w.scheur': "a racha, o rasgão", // nieuw, nalezen
+    'w.vastleggen': "registar (para não esquecer)", // nieuw, nalezen
+    's.photo.1': "Tiro uma fotografia do dano.", // nieuw, nalezen
+    's.photo.2': "A fotografia está desfocada. Vou tirar outra.", // nieuw, nalezen
+    's.photo.3': "Posso tirar fotografias aqui?", // nieuw, nalezen
+    'c.photo.q': "O que é que a máquina tem?", // nieuw, nalezen
+    'c.photo.a': "Esta luzinha está a piscar. Vou mandar-te uma fotografia.", // nieuw, nalezen
+    'c.photo': "Mostra o problema com uma fotografia", // nieuw, nalezen
+    'c.photo.b': "Alguma coisa está partida ou danificada, e é difícil explicar em neerlandês? Tira uma fotografia e manda-a ao teu chefe, com uma frase curta: o quê e onde. Primeiro pergunta se é permitido tirar fotografias. Em alguns sítios não é, por exemplo onde há doentes, crianças ou produtos secretos. Nunca tires uma fotografia a uma pessoa sem perguntar. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.photo.p': "Vou mandar-te uma fotografia do problema.", // nieuw, nalezen
+    'c.photo.s': "Chega uma entrega com uma caixa partida. O teu chefe não está. O que fazes?", // nieuw, nalezen
+    'c.photo.o1': "Tiras uma fotografia e mandas ao teu chefe.", // nieuw, nalezen
+    'c.photo.o2': "Deitas fora a caixa partida.", // nieuw, nalezen
+    'c.photo.o3': "Esperas até o teu chefe perguntar por isso.", // nieuw, nalezen
+    'c.photo.w': "Uma fotografia mostra logo o que está mal. O teu chefe pode decidir depressa, e a fotografia mostra que o dano já lá estava quando chegou.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'u.customers': "Ajudar os clientes", // nieuw, nalezen
+    'l.greetvisitor': "Um visitante pergunta-te uma coisa", // nieuw, nalezen
+    'w.wegwijzen': "indicar o caminho", // nieuw, nalezen
+    'w.aanspreken': "dirigir-se a alguém", // nieuw, nalezen
+    'w.rechtdoor': "sempre em frente", // nieuw, nalezen
+    'w.linksaf': "à esquerda", // nieuw, nalezen
+    'w.rechtsaf': "à direita", // nieuw, nalezen
+    'w.verdwalen': "perder-se", // nieuw, nalezen
+    's.greetvisitor.1': "Bom dia, posso ajudar?", // nieuw, nalezen
+    's.greetvisitor.2': "O elevador é ali, ao fundo do corredor.", // nieuw, nalezen
+    's.greetvisitor.3': "Não sei. Pergunte na receção, por favor.", // nieuw, nalezen
+    'c.greetvisitor.q': "Desculpe, onde é a sala de reuniões?", // nieuw, nalezen
+    'c.greetvisitor.a': "No segundo andar. Apanhe o elevador e depois vire à esquerda.", // nieuw, nalezen
+    'c.greetvisitor': "Um visitante pergunta-te o caminho", // nieuw, nalezen
+    'c.greetvisitor.b': "Os clientes e os visitantes perguntam muitas vezes à primeira pessoa que veem, também quando estás a limpar, a construir ou a entregar. Para um momento, olha para eles e cumprimenta-os. Sabes o caminho? Diz em passos curtos: \"Rechtdoor, dan linksaf.\" Não sabes? Diz isso, e manda-os a alguém que saiba: a receção, o balcão ou um colega. Trata os clientes e os visitantes por \"u\", a não ser que te peçam para dizer \"je\".", // nieuw, nalezen
+    'c.greetvisitor.p': "Não sei, mas a receção pode ajudar.", // nieuw, nalezen
+    'c.greetvisitor.s': "Estás a limpar a entrada de um escritório. Um visitante pergunta-te onde é a sala de reuniões. Não sabes. O que fazes?", // nieuw, nalezen
+    'c.greetvisitor.o1': "Dizes que não sabes, e mandas à receção.", // nieuw, nalezen
+    'c.greetvisitor.o2': "Continuas a trabalhar e finges que não ouviste.", // nieuw, nalezen
+    'c.greetvisitor.o3': "Apontas para uma porta e esperas que seja essa.", // nieuw, nalezen
+    'c.greetvisitor.w': "Uma resposta curta e honesta, e uma pessoa que saiba, ajudam mais um visitante. Um palpite pode mandá-lo pelo caminho errado.", // nieuw, nalezen
+    'l.checkfirst': "Não tens a certeza? Verifica primeiro", // nieuw, nalezen
+    'w.momentje': "um momento", // nieuw, nalezen
+    'w.terugkomen': "voltar", // nieuw, nalezen
+    'w.beloven': "prometer", // nieuw, nalezen
+    'w.prijs': "o preço", // nieuw, nalezen
+    'w.levertijd': "o prazo de entrega", // nieuw, nalezen
+    'w.vandaagnog': "ainda hoje", // nieuw, nalezen
+    's.checkfirst.1': "Um momento, vou confirmar.", // nieuw, nalezen
+    's.checkfirst.2': "Não tenho a certeza. Não prometo nada.", // nieuw, nalezen
+    's.checkfirst.3': "Pode esperar um momento? Volto já.", // nieuw, nalezen
+    'c.checkfirst.q': "Pode ficar pronto ainda hoje?", // nieuw, nalezen
+    'c.checkfirst.a': "Não tenho a certeza. Vou perguntar ao meu chefe.", // nieuw, nalezen
+    'c.checkfirst': "Nunca prometas o que não sabes ao certo", // nieuw, nalezen
+    'c.checkfirst.b': "Um cliente pergunta: \"Está pronto hoje?\" ou \"Pode fazer-me um desconto?\" Não tens a certeza? Então não digas que sim. Diz: \"Een momentje, ik vraag het na.\" Pergunta ao teu chefe, e volta com a resposta. Demora mais? Volta na mesma, e diz que ainda estás a confirmar. Uma promessa errada dá mais problemas do que uma espera curta.", // nieuw, nalezen
+    'c.checkfirst.p': "Vou confirmar. Volto já.", // nieuw, nalezen
+    'c.checkfirst.s': "Um cliente pergunta se a encomenda dele pode ser entregue amanhã. Achas que sim, mas não tens a certeza. O que fazes?", // nieuw, nalezen
+    'c.checkfirst.o1': "Dizes que primeiro vais confirmar.", // nieuw, nalezen
+    'c.checkfirst.o2': "Dizes que sim, para o cliente ficar contente.", // nieuw, nalezen
+    'c.checkfirst.o3': "Dizes que não, pelo sim pelo não.", // nieuw, nalezen
+    'c.checkfirst.w': "Uma promessa que não podes cumprir deixa o cliente zangado mais tarde. Confirmar primeiro leva um minuto e dá uma resposta verdadeira.", // nieuw, nalezen
+    'l.complaint': "Um cliente queixa-se", // nieuw, nalezen
+    'w.klagen': "queixar-se", // nieuw, nalezen
+    'w.excuses': "as desculpas", // nieuw, nalezen
+    'w.ontevreden': "insatisfeito", // nieuw, nalezen
+    'w.vervelend': "chato, desagradável", // nieuw, nalezen
+    'w.agressief': "agressivo", // nieuw, nalezen
+    'w.weglopen': "afastar-se, sair", // nieuw, nalezen
+    's.complaint.1': "Lamento muito ouvir isso.", // nieuw, nalezen
+    's.complaint.2': "Compreendo que não esteja contente.", // nieuw, nalezen
+    's.complaint.3': "Vou passar a sua queixa ao meu chefe.", // nieuw, nalezen
+    'c.complaint.q': "Já é a segunda vez que corre mal!", // nieuw, nalezen
+    'c.complaint.a': "Lamento muito. Vou chamar o meu chefe.", // nieuw, nalezen
+    'c.complaint': "Uma queixa não é contra ti", // nieuw, nalezen
+    'c.complaint.b': "Um cliente zangado está zangado com o problema, não contigo. Mantém a calma, ouve, e deixa-o acabar de falar. Diz: \"Wat vervelend voor u.\" Não és tu que tens de resolver: passa ao teu chefe. Um cliente insulta-te ou ameaça-te? Então podes afastar-te e ir buscar ajuda. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.complaint.p': "Vou chamar o meu chefe.", // nieuw, nalezen
+    'c.complaint.s': "Uma cliente está zangada porque a entrega dela está atrasada. Fala alto contigo. O que fazes?", // nieuw, nalezen
+    'c.complaint.o1': "Manténs a calma, ouves e chamas o teu chefe.", // nieuw, nalezen
+    'c.complaint.o2': "Respondes-lhe também em voz alta, como ela.", // nieuw, nalezen
+    'c.complaint.o3': "Vais-te embora sem dizer nada.", // nieuw, nalezen
+    'c.complaint.w': "Ouvir acalma a maioria dos clientes. O teu chefe pode decidir o que fazer com o problema.", // nieuw, nalezen
+    'l.athome': "Em casa do cliente", // nieuw, nalezen
+    'w.binnenkomen': "entrar", // nieuw, nalezen
+    'w.overschoen': "o cobre-sapatos", // nieuw, nalezen
+    'w.woonkamer': "a sala de estar", // nieuw, nalezen
+    'w.stofzuigen': "aspirar", // nieuw, nalezen
+    'w.stof': "o pó", // nieuw, nalezen
+    'w.reparatie': "a reparação", // nieuw, nalezen
+    's.athome.1': "Posso entrar?", // nieuw, nalezen
+    's.athome.2': "Vou só pôr uns cobre-sapatos.", // nieuw, nalezen
+    's.athome.3': "Já acabei. Pode assinar a folha de serviço?", // nieuw, nalezen
+    'c.athome.q': "Quanto tempo ainda falta?", // nieuw, nalezen
+    'c.athome.a': "Mais ou menos uma hora. Depois arrumo tudo.", // nieuw, nalezen
+    'c.athome': "Em casa de um cliente, estás de visita", // nieuw, nalezen
+    'c.athome.b': "Trabalhas em casa de alguém, por exemplo para reparar, limpar, entregar ou cuidar? Toca à campainha, e diz quem és e de que empresa vens. Mostra o teu cartão se te pedirem. Pergunta onde podes pôr as tuas coisas. Mantém o lugar limpo, e não entres noutras divisões sem perguntar. Quando acabares, mostra o que fizeste, e despede-te. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.athome.p': "Bom dia, venho fazer a reparação.", // nieuw, nalezen
+    'c.athome.s': "Estás a reparar uma coisa na cozinha de um cliente. Precisas de ir à casa de banho. O que fazes?", // nieuw, nalezen
+    'c.athome.o1': "Perguntas com educação se a podes usar.", // nieuw, nalezen
+    'c.athome.o2': "Procuras a casa de banho sem perguntar.", // nieuw, nalezen
+    'c.athome.o3': "Esperas até voltares à carrinha.", // nieuw, nalezen
+    'c.athome.w': "É a casa deles. Perguntar primeiro é educado, e a maioria dos clientes diz que sim.", // nieuw, nalezen
   },
 };
 

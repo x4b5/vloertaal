@@ -100,6 +100,7 @@ export const unitIcons: Record<string, string> = {
   'u.past': 'w.gebroken',
   // Waarom? Een reden geven (4 December 2026): the light bulb of "snappen".
   'u.reason': 'w.snappen',
+  'u.customers': 'w.wegwijzen',
   // Veiligheid op het werk (23 November 2026; a placeholder drawing for now).
   'u.safework': 'w.hoogspanning',
 };

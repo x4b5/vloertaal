@@ -360,6 +360,14 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "Te întreabă de ce pui conul: podeaua udă.", // nieuw, nalezen
     'c.thatswhy.a.why': "Te întreabă de ce e îngrădit holul: ulei, deci ocolești.", // nieuw, nalezen
     'c.askwhy.a.why': "Te întreabă de ce porți vestă: ca să te vadă șoferul.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "Un rămas-bun cald în ultima zi.", // nieuw, nalezen
+    'c.photo.a.why': "Ce nu e în regulă: spus și arătat cu o poză.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'c.greetvisitor.a.why': "Te întreabă de drum: etajul și încotro s-o ia.", // nieuw, nalezen
+    'c.checkfirst.a.why': "Nu știi sigur: nicio promisiune, dar îl întrebi pe șef.", // nieuw, nalezen
+    'c.complaint.a.why': "Un client furios: o vorbă bună și șeful.", // nieuw, nalezen
+    'c.athome.a.why': "Te întreabă cât mai durează: cam o oră și ordine la final.", // nieuw, nalezen
   },
 };
 

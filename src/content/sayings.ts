@@ -7,7 +7,7 @@ import type { ChatLine, Dialogue, Lesson, Unit } from './types';
  * taught with both: the picture and the "literally" line show what the words say, the gloss what
  * they mean. The goal is to recognise them, not to use them.
  *
- *  - The unit "Uitdrukkingen en gezegden" (sayingsUnit): two lessons of six sayings, as words of a
+ *  - The unit "Uitdrukkingen en gezegden" (sayingsUnit): four lessons of six sayings (two until 4 December 2026), as words of a
  *    normal lesson, after "Omgang met collega's" (src/content/work.ts).
  *  - After that unit, one saying in each of a dozen later lessons, where it fits the topic
  *    (lessonSayings): a card "Zo zeggen ze het" and a question "What does she mean?", only for a
@@ -51,7 +51,7 @@ const lesson = (slug: string, title: string, words: SayingRow[], sentences: Pair
   dialogues: [chat(line(`c.${slug}.q`, ...q), line(`c.${slug}.a`, ...a))],
 });
 
-/** The unit's two lessons (the course adds its "Mixed review" to the unit itself, src/content/review.ts). */
+/** The unit's four lessons (the course adds its "Mixed review" to the unit itself, src/content/review.ts). */
 export const sayingLessons: Lesson[] = [
   lesson(
     'easy',
@@ -88,6 +88,44 @@ export const sayingLessons: Lesson[] = [
       ['Ik val maar met de deur in huis.', 'I will get straight to the point.'],
     ],
     [['Het regent pijpenstelen!', 'It is raining very hard!'], ['Dan neem ik vandaag de bus.', 'Then I will take the bus today.']],
+  ),
+  // Two lessons more (4 December 2026), so the unit has four like the others: sayings you hear on
+  // the floor when it is busy, and after a mistake. None of them is a saying of lessonSayings below.
+  lesson(
+    'busyday',
+    'When it gets busy',
+    [
+      ['tandje', 'een tandje bijzetten', 'to work a bit faster', '⚙️', 'to add a little tooth (of a gear)'],
+      ['uitdehand', 'uit de hand lopen', 'to get out of control', '🫳', 'to walk out of the hand'],
+      ['schakelen', 'snel schakelen', 'to adjust quickly to something new', '🕹️', 'to change gear fast'],
+      ['rolletjes', 'op rolletjes lopen', 'to go smoothly', '🛼', 'to run on little wheels'],
+      ['kantjes', 'de kantjes ervan aflopen', 'to do as little work as possible', '🔲', 'to walk the little edges off it'],
+      ['klokrond', 'de klok rond', 'all day and all night', '🕛', 'the clock round'],
+    ],
+    [
+      ['We moeten een tandje bijzetten.', 'We must work a bit faster.'],
+      ['Het loopt uit de hand. Ik heb hulp nodig.', 'It is getting out of control. I need help.'],
+      ['Gelukkig loopt alles weer op rolletjes.', 'Luckily everything is going smoothly again.'],
+    ],
+    [['De planning is veranderd. Kun je snel schakelen?', 'The planning has changed. Can you adjust quickly?'], ['Ja hoor. Wat moet ik nu eerst doen?', 'Yes, sure. What must I do first now?']],
+  ),
+  lesson(
+    'oops',
+    'When something goes wrong',
+    [
+      ['steekje', 'een steekje laten vallen', 'to make a small mistake', '🧶', 'to drop a little stitch'],
+      ['zand', 'zand erover', 'let us forget it, it is forgiven', '🏖️', 'sand over it'],
+      ['mand', 'door de mand vallen', 'to be found out (a lie or a trick)', '🧺', 'to fall through the basket'],
+      ['koppen', 'de koppen bij elkaar steken', 'to talk together to find a solution', '🗣️', 'to put the heads together'],
+      ['boekje', 'buiten je boekje gaan', 'to do more than you are allowed to', '📕', 'to go outside your little book'],
+      ['puinruimen', 'puin ruimen', 'to fix a mess (often one that someone else made)', '🧹', 'to clear away rubble'],
+    ],
+    [
+      ['Sorry, ik heb een steekje laten vallen.', 'Sorry, I made a small mistake.'],
+      ['Laten we de koppen bij elkaar steken.', 'Let us talk together to find a solution.'],
+      ['Dat mag ik niet. Dan ga ik buiten mijn boekje.', 'I may not do that. Then I do more than I am allowed to.'],
+    ],
+    [['Het is goed gekomen. Zand erover!', 'It turned out fine. Let us forget it!'], ['Dank je. Volgende keer let ik beter op.', 'Thank you. Next time I will pay more attention.']],
   ),
 ];
 
@@ -131,6 +169,36 @@ export const sayingsTips: CultureTip[] = [
       { id: 'c.plain.o3', en: 'She is eating a leaf.', best: false },
     ],
     why: { id: 'c.plain.w', en: '"Geen blad voor de mond nemen" means: saying honestly and directly what you think. Many Dutch people find that normal at work.' },
+  },
+  {
+    id: 'c.busyday',
+    lessonId: 'l.busyday',
+    emoji: '⚙️',
+    title: 'Sayings when it gets busy',
+    body: 'When it is busy, you often hear sayings about speed. "Een tandje bijzetten" means: work a bit faster. "Het loopt uit de hand" means: it is getting out of control. Is it too much for you? Say so in time. Working faster must never make the work less safe.',
+    phrase: { id: 'c.busyday.p', nl: 'Het wordt te veel. Kun je me helpen?', en: 'It is getting too much. Can you help me?' },
+    situation: { id: 'c.busyday.s', en: 'Your supervisor says: "We moeten een tandje bijzetten." What does she mean?', nl: 'We moeten een tandje bijzetten.', ask: 'which' },
+    options: [
+      { id: 'c.busyday.o1', en: 'We must work a bit faster.', best: true },
+      { id: 'c.busyday.o2', en: 'We must repair a machine.', best: false },
+      { id: 'c.busyday.o3', en: 'We may go home early.', best: false },
+    ],
+    why: { id: 'c.busyday.w', en: '"Een tandje bijzetten" comes from the gears of a machine or a bike. It means: go a bit faster.' },
+  },
+  {
+    id: 'c.oops',
+    lessonId: 'l.oops',
+    emoji: '🏖️',
+    title: 'After a mistake: "zand erover"',
+    body: 'Everyone makes mistakes at work. Say it straight away, and say sorry. Often the answer is a saying: "Zand erover." That means: it is forgiven, let us forget it. "Een steekje laten vallen" means: make a small mistake. A mistake is not a shame here. Hiding it is worse.',
+    phrase: { id: 'c.oops.p', nl: 'Sorry, dat was mijn fout.', en: 'Sorry, that was my mistake.' },
+    situation: { id: 'c.oops.s', en: 'You made a mistake and said sorry. Your supervisor says: "Zand erover." What does she mean?', nl: 'Zand erover.', ask: 'which' },
+    options: [
+      { id: 'c.oops.o1', en: 'It is forgiven, let us forget it.', best: true },
+      { id: 'c.oops.o2', en: 'You must sweep the floor.', best: false },
+      { id: 'c.oops.o3', en: 'She is still angry with you.', best: false },
+    ],
+    why: { id: 'c.oops.w', en: '"Zand erover" means: we do not talk about it any more. Your mistake is forgiven.' },
   },
 ];
 

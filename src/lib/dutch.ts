@@ -145,6 +145,8 @@ const SEAMS: [whole: string, at: number | number[]][] = [
   ['explosiegevaar', 9],
   ['hittekleding', 5],
   ['stoomleiding', 5],
+  // "Je laatste werkdag" (l.lastday, 4 December 2026).
+  ['ontvangstbewijs', 8],
 ];
 
 export const SHY = '\u00ad';

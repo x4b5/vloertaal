@@ -195,6 +195,9 @@ const t: CultureTranslation = {
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'kjn.u.reason.1': "ስለምንታይ ከም ዝደንጎኹ ክብል እኽእል እየ።", // nieuw, nalezen
     'kjn.u.reason.2': "ሓደ ነገር ስለምንታይ ክግበር ከም ዘለዎ ክሓትት እኽእል እየ።", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'kjn.u.customers.1': "ንበጻሒ መገዲ ከርእዮ እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.customers.2': "ዓሚል ክጠርዕ ከሎ ብህድኣት መልሲ ክህብ እኽእል እየ።", // nieuw, nalezen
   },
 };
 

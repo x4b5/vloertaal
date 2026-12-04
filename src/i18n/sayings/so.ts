@@ -148,6 +148,61 @@ const t: CultureTranslation = {
     'zg.eindjes.o2': "Ma xiri karto kabaheeda.", // nieuw, nalezen // nagelezen AI 22 nov
     'zg.eindjes.o3': "Waxay baranaysaa tolidda.", // nieuw, nalezen // nagelezen AI 22 nov
     'zg.eindjes.w': "Dad badan ayaa tan garanaya. Dhibaato lacageed? Hore u weydiiso caawimo, tusaale ahaan dowladda hoose ee deegaankaaga (gemeente).", // nieuw, nalezen // nagelezen AI 22 nov
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.busyday': "Marka shaqadu badato", // nieuw, nalezen
+    'w.tandje': "inaad xoogaa si dhakhso ah u shaqayso", // nieuw, nalezen
+    'w.tandje.lit': "inaad ku darto ilig yar (giirka)", // nieuw, nalezen
+    'w.uitdehand': "inuu xakamaynta ka baxo", // nieuw, nalezen
+    'w.uitdehand.lit': "inuu gacanta ka soo socdo", // nieuw, nalezen
+    'w.schakelen': "inaad si dhakhso ah ula qabsato wax cusub", // nieuw, nalezen
+    'w.schakelen.lit': "inaad si dhakhso ah u bedesho giirka", // nieuw, nalezen
+    'w.rolletjes': "inuu si fudud u socdo", // nieuw, nalezen
+    'w.rolletjes.lit': "inuu ku socdo giraangiraha yaryar", // nieuw, nalezen
+    'w.kantjes': "inaad samayso shaqada ugu yar ee suurtogal ah", // nieuw, nalezen
+    'w.kantjes.lit': "inaad geesaha yaryar ka socoto", // nieuw, nalezen
+    'w.klokrond': "maalin iyo habeen oo dhan", // nieuw, nalezen
+    'w.klokrond.lit': "saacadda wareeggeeda", // nieuw, nalezen
+    's.busyday.1': "Waa inaan xoogaa si dhakhso ah u shaqaynaa.", // nieuw, nalezen
+    's.busyday.2': "Waxay ka baxaysaa xakamaynta. Waxaan u baahanahay caawimo.", // nieuw, nalezen
+    's.busyday.3': "Nasiib wanaag, wax walba mar kale si fudud ayay u socdaan.", // nieuw, nalezen
+    'c.busyday.q': "Qorshaha shaqada waa isbedelay. Si dhakhso ah ma ula qabsan kartaa?", // nieuw, nalezen
+    'c.busyday.a': "Haa, dabcan. Maxaan hadda marka hore sameeyaa?", // nieuw, nalezen
+    'c.busyday': "Oraahyo marka shaqadu badato", // nieuw, nalezen
+    'c.busyday.b': "Marka shaqadu badan tahay, inta badan waxaad maqashaa oraahyo ku saabsan xawaaraha. “Een tandje bijzetten” macnaheedu waa: xoogaa si dhakhso ah u shaqee. “Het loopt uit de hand” macnaheedu waa: xakamaynta ayay ka baxaysaa. Ma kugu badan tahay? Goor hore sheeg. Si dhakhso ah u shaqayntu waa inaysan waligeed shaqada ka dhigin mid aan ammaan ahayn.", // nieuw, nalezen
+    'c.busyday.p': "Way igu badanaysaa. Ma i caawin kartaa?", // nieuw, nalezen
+    'c.busyday.s': "Madaxaagu waxay tiri: “We moeten een tandje bijzetten.” Maxay uga jeeddaa?", // nieuw, nalezen
+    'c.busyday.o1': "Waa inaan xoogaa ka dhakhsaynaa.", // nieuw, nalezen
+    'c.busyday.o2': "Waa inaan mashiin dayactirnaa.", // nieuw, nalezen
+    'c.busyday.o3': "Guriga goor hore ayaan u bixi karnaa.", // nieuw, nalezen
+    'c.busyday.w': "“Een tandje bijzetten” waxay ka timid giirarka mashiinka ama baaskiilka. Macnaheedu waa: xoogaa dhakhso u soco.", // nieuw, nalezen
+    'c.busyday.a.why': "Diyaar u ah isbedelka, oo weydiinaya waxa ugu horreeya.", // nieuw, nalezen
+    'l.oops': "Marka wax khaldamaan", // nieuw, nalezen
+    'w.steekje': "inaad samayso qalad yar", // nieuw, nalezen
+    'w.steekje.lit': "inaad ridato tolmo yar", // nieuw, nalezen
+    'w.zand': "aan iska illowno, waa la cafiyay", // nieuw, nalezen
+    'w.zand.lit': "ciid korkeeda", // nieuw, nalezen
+    'w.mand': "in lagu ogaado (been ama khiyaano)", // nieuw, nalezen
+    'w.mand.lit': "inaad dambiisha ka dhex dhacdo", // nieuw, nalezen
+    'w.koppen': "inaad wada hadashaan si aad xal u heshaan", // nieuw, nalezen
+    'w.koppen.lit': "inaad madaxyada isu keentaan", // nieuw, nalezen
+    'w.boekje': "inaad samayso wax ka badan inta lagu oggol yahay", // nieuw, nalezen
+    'w.boekje.lit': "inaad ka baxdo buuggaaga yar", // nieuw, nalezen
+    'w.puinruimen': "inaad hagaajiso qas (inta badan mid uu qof kale sameeyay)", // nieuw, nalezen
+    'w.puinruimen.lit': "inaad nadiifiso burburka dhismaha", // nieuw, nalezen
+    's.oops.1': "Raali ahow, qalad yar ayaan sameeyay.", // nieuw, nalezen
+    's.oops.2': "Aan wada hadalno si aan xal u helno.", // nieuw, nalezen
+    's.oops.3': "Taas lama ii oggola. Markaas waxaan samaynayaa wax ka badan inta la ii oggol yahay.", // nieuw, nalezen
+    'c.oops.q': "Si fiican ayay ku dhammaatay. Aan iska illowno!", // nieuw, nalezen
+    'c.oops.a': "Mahadsanid. Marka xigta si fiican ayaan u fiirsan doonaa.", // nieuw, nalezen
+    'c.oops': "Qalad kadib: “zand erover”", // nieuw, nalezen
+    'c.oops.b': "Qof walba shaqada wuu ku qaldamaa. Isla markiiba sheeg, oo raali galin bixi. Inta badan jawaabtu waa oraah: “Zand erover.” Taas macnaheedu waa: waa la cafiyay, aan iska illowno. “Een steekje laten vallen” macnaheedu waa: inaad samayso qalad yar. Qaladku halkan ceeb maaha. Qarintiisu way ka sii xun tahay.", // nieuw, nalezen
+    'c.oops.p': "Raali ahow, taasi waxay ahayd qaladkayga.", // nieuw, nalezen
+    'c.oops.s': "Qalad ayaad samaysay oo raali galin ayaad bixisay. Madaxaagu waxay tiri: “Zand erover.” Maxay uga jeeddaa?", // nieuw, nalezen
+    'c.oops.o1': "Waa la cafiyay, aan iska illowno.", // nieuw, nalezen
+    'c.oops.o2': "Waa inaad dhulka xaaqdo.", // nieuw, nalezen
+    'c.oops.o3': "Weli way kaa xanaaqsan tahay.", // nieuw, nalezen
+    'c.oops.w': "“Zand erover” macnaheedu waa: mar dambe kama hadlayno. Qaladkaaga waa la cafiyay.", // nieuw, nalezen
+    'c.oops.a.why': "Mahadnaq, iyo ballan ah in si fiican loo fiirsado.", // nieuw, nalezen
   },
 };
 export default t;

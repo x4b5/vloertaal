@@ -115,6 +115,10 @@ import { gzipSync } from 'node:zlib';
  * reden geven" (eight lessons with their tips in 14 help languages, 20 word pictures) put dist at
  * 6024.9 kB. The start did not grow (start file 262.7 kB, start 387.3 kB). Room for about eight
  * more units of four lessons.
+ * tip pages 12300 -> 13000 (4 December 2026, the owner's choice): the four new lessons of that day
+ * (laatste werkdag, foto, two lessons of sayings) put the tip pages at 12295.7 kB, and "Klanten
+ * helpen" (u.customers) comes next. Room for about 14 more lessons with a tip. No phone downloads
+ * these pages with the app.
  */
 export const LIMITS = {
   'start file': 280,
@@ -125,7 +129,7 @@ export const LIMITS = {
   // 14 November 2026: room for the basis units at four lessons (see above).
   // 21 November 2026: room for about five more sector units (see above).
   // 23 November 2026: six new sectors, 48 tips more (see above); later that day 46 more.
-  'tip pages': 12300,
+  'tip pages': 13000,
 };
 
 /** A page of the workplace tips (/pl/tip/, /pl/tip/<tip>/): counted on its own, see above. */

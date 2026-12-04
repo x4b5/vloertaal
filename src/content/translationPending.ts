@@ -15,7 +15,9 @@ import { workUnits } from './work';
  * And the eight new lessons of 26 November 2026 (translated the same day). And the four new
  * lessons of 27 November 2026 (translated the same day). And the four lessons of "Wat is er
  * gebeurd?" (4 December 2026; translated the same day). And the four lessons of "Waarom? Een reden
- * geven" (4 December 2026; translated the same day).
+ * geven" (4 December 2026; translated the same day). And the four new lessons of 4 December 2026
+ * in existing units (laatste werkdag, foto, two lessons of sayings; translated the same day). And
+ * the four lessons of "Klanten helpen" (4 December 2026; translated the same day).
  */
 export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
 
@@ -51,6 +53,7 @@ const OWN_ID = TRANSLATION_PENDING_LESSONS.length ? new RegExp(`^[lscd]\\.(${TRA
  *  "Kun je nu" line of a pending unit: "kjn.u.ruwbouw.1") still to come? The Belgian twin of a pending
  *  id ("be.l.neighbours", "be.c.join.b": src/content/taalBe) waits with it. */
 export const translationPending = (id: string): boolean => {
-  const nl = id.startsWith('be.') ? id.slice(3) : id;
+  // "w.tandje.lit": what the words of a saying say (src/content/sayings.ts) waits with the saying.
+  const nl = (id.startsWith('be.') ? id.slice(3) : id).replace(/\.lit$/, '');
   return pendingIds.has(nl) || (OWN_ID?.test(nl) ?? false) || PENDING_UNITS.some((u) => nl.startsWith(`kjn.${u}.`));
 };

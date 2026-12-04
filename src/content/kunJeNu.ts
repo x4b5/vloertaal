@@ -209,6 +209,11 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan zeggen waarom ik te laat ben.', 'A2', 'spreken', 'I can say why I am late.'],
     ['Ik kan vragen waarom iets moet.', 'A2', 'gesprekken', 'I can ask why something must be done.'],
   ]),
+  // Klanten helpen (4 December 2026): two lines.
+  onderwerp('u.customers', 'Klanten helpen', [
+    ['Ik kan een bezoeker de weg wijzen.', 'A2', 'spreken', 'I can show a visitor the way.'],
+    ['Ik kan rustig reageren als een klant klaagt.', 'A2', 'gesprekken', 'I can react calmly when a customer complains.'],
+  ]),
   // "Feedback en overleg" (5 November 2026): getting feedback, giving it, the team meeting.
   onderwerp('u.feedback', 'Feedback en overleg', [
     ['Ik kan om een voorbeeld vragen bij feedback.', 'A2', 'gesprekken', 'I can ask for an example when I get feedback.'],

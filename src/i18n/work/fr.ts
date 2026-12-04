@@ -5328,6 +5328,129 @@ const t: CultureTranslation = {
     'c.askwhy.o2': "Tu ne dis rien, et tu te plains aux collègues.", // nieuw, nalezen
     'c.askwhy.o3': "Tu dis : “C’est une mauvaise idée.”", // nieuw, nalezen
     'c.askwhy.w': "Une question calme reçoit une réponse. Te plaindre aux collègues ne change rien, et ton responsable ne sait pas ce que tu penses.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.lastday': "Ton dernier jour de travail", // nieuw, nalezen
+    'w.inleveren': "rendre (redonner)", // nieuw, nalezen
+    'w.laatstewerkdag': "le dernier jour de travail", // nieuw, nalezen
+    'w.ontvangstbewijs': "le reçu (un papier qui dit que tu l’as rendu)", // nieuw, nalezen
+    'w.spullen': "les affaires, tes affaires", // nieuw, nalezen
+    'w.samenwerking': "la collaboration (travailler ensemble)", // nieuw, nalezen
+    'w.missen': "manquer (quelqu’un te manque)", // nieuw, nalezen
+    's.lastday.1': "Où est-ce que je dois rendre mon badge et mes vêtements de travail ?", // nieuw, nalezen
+    's.lastday.2': "Merci pour la bonne collaboration.", // nieuw, nalezen
+    's.lastday.3': "Est-ce que je récupère ma caution ?", // nieuw, nalezen
+    'c.lastday.q': "Aujourd’hui, c’est ton dernier jour de travail, non ?", // nieuw, nalezen
+    'c.lastday.a': "Oui. Vous allez me manquer !", // nieuw, nalezen
+    'c.lastday': "Ton dernier jour : rendre et dire au revoir", // nieuw, nalezen
+    'c.lastday.b': "Le dernier jour, rends ce qui appartient à l’entreprise : ton badge, les clés, les vêtements de travail et les outils. Demande un reçu (ontvangstbewijs), ou un petit mail qui dit que tout est rendu. Tu as payé une caution (borg) ? Demande quand tu la récupères. Dis au revoir à tes collègues et à ton responsable. Un petit merci laisse un bon souvenir, et tu auras peut-être besoin d’une référence plus tard. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.lastday.p': "Je peux avoir une preuve que j’ai tout rendu ?", // nieuw, nalezen
+    'c.lastday.s': "C’est ton dernier jour. Tu rends tes clés et tes vêtements de travail. Personne ne note rien. Que fais-tu ?", // nieuw, nalezen
+    'c.lastday.o1': "Demande un reçu ou un petit mail.", // nieuw, nalezen
+    'c.lastday.o2': "Rien : ils s’en souviendront.", // nieuw, nalezen
+    'c.lastday.o3': "Garde les vêtements jusqu’à ce qu’ils demandent.", // nieuw, nalezen
+    'c.lastday.w': "Parfois, une entreprise dit plus tard qu’il manque quelque chose, et retire de l’argent de ta dernière paie. Un reçu montre que tu as tout rendu.", // nieuw, nalezen
+    'l.photo': "Le montrer avec une photo", // nieuw, nalezen
+    'w.fotomaken': "prendre une photo", // nieuw, nalezen
+    'w.beschadiging': "le dégât", // nieuw, nalezen
+    'w.knipperen': "clignoter (une lumière)", // nieuw, nalezen
+    'w.wazig': "flou (pas net)", // nieuw, nalezen
+    'w.scheur': "la fissure, la déchirure", // nieuw, nalezen
+    'w.vastleggen': "noter, enregistrer (pour ne pas oublier)", // nieuw, nalezen
+    's.photo.1': "Je prends une photo du dégât.", // nieuw, nalezen
+    's.photo.2': "La photo est floue. J’en prends une autre.", // nieuw, nalezen
+    's.photo.3': "Est-ce que je peux prendre des photos ici ?", // nieuw, nalezen
+    'c.photo.q': "Qu’est-ce qui ne va pas avec la machine ?", // nieuw, nalezen
+    'c.photo.a': "Ce voyant clignote. Je t’envoie une photo.", // nieuw, nalezen
+    'c.photo': "Montre le problème avec une photo", // nieuw, nalezen
+    'c.photo.b': "Quelque chose est cassé ou abîmé, et c’est difficile à expliquer en néerlandais ? Prends une photo et envoie-la à ton responsable, avec une phrase courte : quoi et où. Demande d’abord si les photos sont autorisées. À certains endroits, elles ne le sont pas, par exemple là où il y a des patients, des enfants ou des produits secrets. Ne prends jamais une personne en photo sans demander. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.photo.p': "Je t’envoie une photo du problème.", // nieuw, nalezen
+    'c.photo.s': "Une livraison arrive avec un carton abîmé. Ton responsable n’est pas là. Que fais-tu ?", // nieuw, nalezen
+    'c.photo.o1': "Prends une photo et envoie-la à ton responsable.", // nieuw, nalezen
+    'c.photo.o2': "Jette le carton abîmé.", // nieuw, nalezen
+    'c.photo.o3': "Attends que ton responsable pose la question.", // nieuw, nalezen
+    'c.photo.w': "Une photo montre tout de suite ce qui ne va pas. Ton responsable peut décider vite, et la photo montre que le dégât était déjà là à l’arrivée.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'u.customers': "Aider les clients", // nieuw, nalezen
+    'l.greetvisitor': "Un visiteur te pose une question", // nieuw, nalezen
+    'w.wegwijzen': "indiquer le chemin", // nieuw, nalezen
+    'w.aanspreken': "aborder quelqu’un", // nieuw, nalezen
+    'w.rechtdoor': "tout droit", // nieuw, nalezen
+    'w.linksaf': "à gauche", // nieuw, nalezen
+    'w.rechtsaf': "à droite", // nieuw, nalezen
+    'w.verdwalen': "se perdre", // nieuw, nalezen
+    's.greetvisitor.1': "Bonjour, je peux vous aider ?", // nieuw, nalezen
+    's.greetvisitor.2': "L’ascenseur est là-bas, au bout du couloir.", // nieuw, nalezen
+    's.greetvisitor.3': "Je ne sais pas. Demandez à l’accueil, s’il vous plaît.", // nieuw, nalezen
+    'c.greetvisitor.q': "Excusez-moi, où est la salle de réunion ?", // nieuw, nalezen
+    'c.greetvisitor.a': "Au deuxième étage. Prenez l’ascenseur, puis tournez à gauche.", // nieuw, nalezen
+    'c.greetvisitor': "Un visiteur te demande le chemin", // nieuw, nalezen
+    'c.greetvisitor.b': "Les clients et les visiteurs demandent souvent à la première personne qu’ils voient, aussi quand tu nettoies, construis ou livres. Arrête-toi un moment, regarde-les et dis bonjour. Tu connais le chemin ? Dis-le en petites étapes : “Rechtdoor, dan linksaf.” Tu ne sais pas ? Dis-le, et envoie-les vers quelqu’un qui sait : l’accueil, le comptoir ou un collègue. Dis “u” aux clients et aux visiteurs, sauf s’ils te demandent de dire “je”.", // nieuw, nalezen
+    'c.greetvisitor.p': "Je ne sais pas, mais l’accueil peut vous aider.", // nieuw, nalezen
+    'c.greetvisitor.s': "Tu nettoies le hall d’un bureau. Un visiteur te demande où est la salle de réunion. Tu ne sais pas. Que fais-tu ?", // nieuw, nalezen
+    'c.greetvisitor.o1': "Tu le dis, et tu l’envoies à l’accueil.", // nieuw, nalezen
+    'c.greetvisitor.o2': "Tu continues et tu fais comme si tu n’avais rien entendu.", // nieuw, nalezen
+    'c.greetvisitor.o3': "Tu montres une porte et tu espères que c’est la bonne.", // nieuw, nalezen
+    'c.greetvisitor.w': "Une réponse courte et honnête, et une personne qui sait, aident le plus un visiteur. Une supposition peut l’envoyer dans la mauvaise direction.", // nieuw, nalezen
+    'l.checkfirst': "Un doute ? Vérifie d’abord", // nieuw, nalezen
+    'w.momentje': "un instant", // nieuw, nalezen
+    'w.terugkomen': "revenir", // nieuw, nalezen
+    'w.beloven': "promettre", // nieuw, nalezen
+    'w.prijs': "le prix", // nieuw, nalezen
+    'w.levertijd': "le délai de livraison", // nieuw, nalezen
+    'w.vandaagnog': "aujourd’hui même", // nieuw, nalezen
+    's.checkfirst.1': "Un instant, je me renseigne.", // nieuw, nalezen
+    's.checkfirst.2': { m: "Je ne suis pas sûr. Je ne promets rien.", f: "Je ne suis pas sûre. Je ne promets rien.", x: "Je n’en ai pas la certitude. Je ne promets rien." }, // nieuw, nalezen
+    's.checkfirst.3': "Vous pouvez patienter un instant ? Je reviens tout de suite.", // nieuw, nalezen
+    'c.checkfirst.q': "Est-ce que ça peut être prêt aujourd’hui même ?", // nieuw, nalezen
+    'c.checkfirst.a': { m: "Je ne suis pas sûr. Je vais demander à mon responsable.", f: "Je ne suis pas sûre. Je vais demander à mon responsable.", x: "Je n’en ai pas la certitude. Je vais demander à mon responsable." }, // nieuw, nalezen
+    'c.checkfirst': "En cas de doute, ne promets rien", // nieuw, nalezen
+    'c.checkfirst.b': "Un client demande : “C’est prêt aujourd’hui ?” ou “Vous pouvez me faire une remise ?” Tu as un doute ? Alors ne dis pas oui. Dis : “Een momentje, ik vraag het na.” Demande à ton responsable, et reviens avec la réponse. Ça prend plus de temps ? Reviens quand même, et dis que tu te renseignes encore. Une mauvaise promesse pose plus de problèmes qu’une courte attente.", // nieuw, nalezen
+    'c.checkfirst.p': "Je me renseigne. Je reviens tout de suite.", // nieuw, nalezen
+    'c.checkfirst.s': "Un client demande si sa commande peut être livrée demain. Tu penses que oui, mais tu as un doute. Que fais-tu ?", // nieuw, nalezen
+    'c.checkfirst.o1': "Tu dis que tu vas d’abord vérifier.", // nieuw, nalezen
+    'c.checkfirst.o2': "Tu dis oui, pour que le client soit content.", // nieuw, nalezen
+    'c.checkfirst.o3': "Tu dis non, par précaution.", // nieuw, nalezen
+    'c.checkfirst.w': "Une promesse que tu ne peux pas tenir met le client en colère plus tard. Vérifier d’abord prend une minute et donne une vraie réponse.", // nieuw, nalezen
+    'l.complaint': "Un client se plaint", // nieuw, nalezen
+    'w.klagen': "se plaindre", // nieuw, nalezen
+    'w.excuses': "les excuses", // nieuw, nalezen
+    'w.ontevreden': "mécontent", // nieuw, nalezen
+    'w.vervelend': "embêtant, désagréable", // nieuw, nalezen
+    'w.agressief': "agressif", // nieuw, nalezen
+    'w.weglopen': "partir, s’éloigner", // nieuw, nalezen
+    's.complaint.1': { m: "Je suis désolé pour vous.", f: "Je suis désolée pour vous.", x: "C’est vraiment embêtant pour vous." }, // nieuw, nalezen
+    's.complaint.2': "Je comprends votre mécontentement.", // nieuw, nalezen
+    's.complaint.3': "Je transmets votre plainte à mon responsable.", // nieuw, nalezen
+    'c.complaint.q': "C’est déjà la deuxième fois que ça se passe mal !", // nieuw, nalezen
+    'c.complaint.a': { m: "Je suis désolé. Je vais chercher mon responsable.", f: "Je suis désolée. Je vais chercher mon responsable.", x: "C’est vraiment embêtant. Je vais chercher mon responsable." }, // nieuw, nalezen
+    'c.complaint': "Une plainte n’est pas contre toi", // nieuw, nalezen
+    'c.complaint.b': "Un client en colère est en colère à cause du problème, pas contre toi. Reste calme, écoute, et laisse-le finir. Dis : “Wat vervelend voor u.” Tu n’as pas à le résoudre toi-même : transmets-le à ton responsable. Un client t’insulte ou te menace ? Alors tu peux partir et aller chercher de l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.complaint.p': "Je vais chercher mon responsable.", // nieuw, nalezen
+    'c.complaint.s': "Une cliente est en colère parce que sa livraison est en retard. Elle te parle fort. Que fais-tu ?", // nieuw, nalezen
+    'c.complaint.o1': "Tu écoutes calmement et tu appelles ton responsable.", // nieuw, nalezen
+    'c.complaint.o2': "Tu lui parles aussi fort qu’elle te parle.", // nieuw, nalezen
+    'c.complaint.o3': "Tu pars sans dire un seul mot.", // nieuw, nalezen
+    'c.complaint.w': "Écouter calme la plupart des clients. Ton responsable peut décider quoi faire pour le problème.", // nieuw, nalezen
+    'l.athome': "Chez le client", // nieuw, nalezen
+    'w.binnenkomen': "entrer", // nieuw, nalezen
+    'w.overschoen': "la surchaussure", // nieuw, nalezen
+    'w.woonkamer': "le salon", // nieuw, nalezen
+    'w.stofzuigen': "passer l’aspirateur", // nieuw, nalezen
+    'w.stof': "la poussière", // nieuw, nalezen
+    'w.reparatie': "la réparation", // nieuw, nalezen
+    's.athome.1': "Je peux entrer ?", // nieuw, nalezen
+    's.athome.2': "Je mets juste des surchaussures.", // nieuw, nalezen
+    's.athome.3': "J’ai fini. Vous pouvez signer le bon d’intervention ?", // nieuw, nalezen
+    'c.athome.q': "Ça va encore durer combien de temps ?", // nieuw, nalezen
+    'c.athome.a': "Environ une heure. Ensuite, je range tout bien.", // nieuw, nalezen
+    'c.athome': "Chez un client, tu es en visite", // nieuw, nalezen
+    'c.athome.b': "Tu travailles chez quelqu’un, par exemple pour réparer, nettoyer, livrer ou soigner ? Sonne, et dis qui tu es et de quelle entreprise tu viens. Montre ta carte si on te la demande. Demande où tu peux poser tes affaires. Garde l’endroit propre, et n’entre pas dans d’autres pièces sans demander. Quand tu as fini, montre ce que tu as fait, et dis au revoir. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.athome.p': "Bonjour, je viens pour la réparation.", // nieuw, nalezen
+    'c.athome.s': "Tu répares quelque chose dans la cuisine d’un client. Tu dois aller aux toilettes. Que fais-tu ?", // nieuw, nalezen
+    'c.athome.o1': "Tu demandes poliment si tu peux les utiliser.", // nieuw, nalezen
+    'c.athome.o2': "Tu cherches les toilettes sans demander.", // nieuw, nalezen
+    'c.athome.o3': "Tu attends d’être de retour à la camionnette.", // nieuw, nalezen
+    'c.athome.w': "C’est chez eux. Demander d’abord, c’est poli, et la plupart des clients disent oui.", // nieuw, nalezen
   },
 };
 

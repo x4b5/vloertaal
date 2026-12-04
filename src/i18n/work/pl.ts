@@ -5330,6 +5330,129 @@ const t: CultureTranslation = {
     'c.askwhy.o2': "Nic nie mów, tylko narzekaj kolegom.", // nieuw, nalezen
     'c.askwhy.o3': "Powiedz: „To zły pomysł.”", // nieuw, nalezen
     'c.askwhy.w': "Na spokojne pytanie dostaniesz odpowiedź. Narzekanie przed kolegami nic nie zmienia, a przełożony nie wie, co myślisz.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.lastday': "Twój ostatni dzień pracy", // nieuw, nalezen
+    'w.inleveren': "oddawać (zwracać)", // nieuw, nalezen
+    'w.laatstewerkdag': "ostatni dzień pracy", // nieuw, nalezen
+    'w.ontvangstbewijs': "potwierdzenie odbioru (papier, że coś zostało oddane)", // nieuw, nalezen
+    'w.spullen': "rzeczy", // nieuw, nalezen
+    'w.samenwerking': "współpraca", // nieuw, nalezen
+    'w.missen': "tęsknić (za kimś)", // nieuw, nalezen
+    's.lastday.1': "Gdzie mam oddać kartę i ubranie robocze?", // nieuw, nalezen
+    's.lastday.2': "Dziękuję za dobrą współpracę.", // nieuw, nalezen
+    's.lastday.3': "Czy dostanę z powrotem kaucję?", // nieuw, nalezen
+    'c.lastday.q': "Dziś jest twój ostatni dzień pracy, prawda?", // nieuw, nalezen
+    'c.lastday.a': "Tak. Będę za wami tęsknić!", // nieuw, nalezen
+    'c.lastday': "Ostatni dzień: oddaj rzeczy i się pożegnaj", // nieuw, nalezen
+    'c.lastday.b': { m: "W ostatni dzień oddaj to, co należy do firmy: kartę, klucze, ubranie robocze i narzędzia. Poproś o potwierdzenie odbioru (ontvangstbewijs) albo o krótki e-mail, że wszystko jest oddane. Wpłaciłeś kaucję (borg)? Zapytaj, kiedy ją odzyskasz. Pożegnaj się z kolegami i z przełożonym. Krótkie podziękowanie zostawia dobre wspomnienie, a później możesz potrzebować referencji. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", f: "W ostatni dzień oddaj to, co należy do firmy: kartę, klucze, ubranie robocze i narzędzia. Poproś o potwierdzenie odbioru (ontvangstbewijs) albo o krótki e-mail, że wszystko jest oddane. Wpłaciłaś kaucję (borg)? Zapytaj, kiedy ją odzyskasz. Pożegnaj się z kolegami i z przełożonym. Krótkie podziękowanie zostawia dobre wspomnienie, a później możesz potrzebować referencji. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", x: "W ostatni dzień oddaj to, co należy do firmy: kartę, klucze, ubranie robocze i narzędzia. Poproś o potwierdzenie odbioru (ontvangstbewijs) albo o krótki e-mail, że wszystko jest oddane. Jest kaucja (borg) do zwrotu? Zapytaj, kiedy ją odzyskasz. Pożegnaj się z kolegami i z przełożonym. Krótkie podziękowanie zostawia dobre wspomnienie, a później możesz potrzebować referencji. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy." }, // nieuw, nalezen
+    'c.lastday.p': { m: "Czy mogę dostać potwierdzenie, że wszystko oddałem?", f: "Czy mogę dostać potwierdzenie, że wszystko oddałam?", x: "Czy mogę dostać potwierdzenie, że wszystko zostało oddane?" }, // nieuw, nalezen
+    'c.lastday.s': "To twój ostatni dzień. Oddajesz klucze i ubranie robocze. Nikt nic nie zapisuje. Co robisz?", // nieuw, nalezen
+    'c.lastday.o1': "Prosisz o potwierdzenie albo krótki e-mail.", // nieuw, nalezen
+    'c.lastday.o2': "Nic: i tak będą pamiętać.", // nieuw, nalezen
+    'c.lastday.o3': "Zatrzymujesz ubranie, aż o nie poproszą.", // nieuw, nalezen
+    'c.lastday.w': "Czasem firma mówi później, że czegoś brakuje, i potrąca pieniądze z ostatniej wypłaty. Potwierdzenie pokazuje, że wszystko zostało oddane.", // nieuw, nalezen
+    'l.photo': "Pokaż to na zdjęciu", // nieuw, nalezen
+    'w.fotomaken': "robić zdjęcie", // nieuw, nalezen
+    'w.beschadiging': "uszkodzenie", // nieuw, nalezen
+    'w.knipperen': "migać (o światełku)", // nieuw, nalezen
+    'w.wazig': "nieostry, rozmazany", // nieuw, nalezen
+    'w.scheur': "pęknięcie, rozdarcie", // nieuw, nalezen
+    'w.vastleggen': "utrwalić (żeby nie zapomnieć)", // nieuw, nalezen
+    's.photo.1': "Robię zdjęcie uszkodzenia.", // nieuw, nalezen
+    's.photo.2': "Zdjęcie jest nieostre. Zrobię jeszcze jedno.", // nieuw, nalezen
+    's.photo.3': "Czy mogę tu robić zdjęcia?", // nieuw, nalezen
+    'c.photo.q': "Co jest nie tak z maszyną?", // nieuw, nalezen
+    'c.photo.a': "Ta lampka miga. Wyślę ci zdjęcie.", // nieuw, nalezen
+    'c.photo': "Pokaż problem na zdjęciu", // nieuw, nalezen
+    'c.photo.b': "Coś jest zepsute albo uszkodzone i trudno to wyjaśnić po niderlandzku? Zrób zdjęcie i wyślij je przełożonemu z jednym krótkim zdaniem: co i gdzie. Najpierw zapytaj, czy wolno robić zdjęcia. W niektórych miejscach nie wolno, na przykład tam, gdzie są pacjenci, dzieci albo tajne produkty. Nigdy nie fotografuj człowieka bez pytania. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.photo.p': "Wyślę ci zdjęcie problemu.", // nieuw, nalezen
+    'c.photo.s': "Przychodzi dostawa z uszkodzonym kartonem. Przełożonego nie ma. Co robisz?", // nieuw, nalezen
+    'c.photo.o1': "Robisz zdjęcie i wysyłasz je przełożonemu.", // nieuw, nalezen
+    'c.photo.o2': "Wyrzucasz uszkodzony karton.", // nieuw, nalezen
+    'c.photo.o3': "Czekasz, aż przełożony o to zapyta.", // nieuw, nalezen
+    'c.photo.w': "Zdjęcie od razu pokazuje, co jest nie tak. Przełożony może szybko zdecydować, a zdjęcie pokazuje, że uszkodzenie było już przy dostawie.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'u.customers': "Pomoc klientom", // nieuw, nalezen
+    'l.greetvisitor': "Gość cię o coś pyta", // nieuw, nalezen
+    'w.wegwijzen': "wskazywać drogę", // nieuw, nalezen
+    'w.aanspreken': "zagadnąć (kogoś)", // nieuw, nalezen
+    'w.rechtdoor': "prosto", // nieuw, nalezen
+    'w.linksaf': "w lewo", // nieuw, nalezen
+    'w.rechtsaf': "w prawo", // nieuw, nalezen
+    'w.verdwalen': "zgubić się", // nieuw, nalezen
+    's.greetvisitor.1': "Dzień dobry, czy mogę w czymś pomóc?", // nieuw, nalezen
+    's.greetvisitor.2': "Winda jest tam, na końcu korytarza.", // nieuw, nalezen
+    's.greetvisitor.3': "Tego nie wiem. Proszę zapytać w recepcji.", // nieuw, nalezen
+    'c.greetvisitor.q': "Przepraszam, gdzie jest sala konferencyjna?", // nieuw, nalezen
+    'c.greetvisitor.a': "Na drugim piętrze. Proszę pojechać windą, a potem skręcić w lewo.", // nieuw, nalezen
+    'c.greetvisitor': "Gość pyta o drogę", // nieuw, nalezen
+    'c.greetvisitor.b': "Klienci i goście często pytają pierwszą osobę, którą widzą, także gdy sprzątasz, budujesz albo coś dostarczasz. Zatrzymaj się na chwilę, spójrz na tę osobę i przywitaj się. Znasz drogę? Opisz ją w krótkich krokach: „Rechtdoor, dan linksaf.” Nie wiesz? Powiedz to i skieruj tę osobę do kogoś, kto wie: do recepcji, do okienka albo do kolegi. Mów „u” do klientów i gości, chyba że poproszą, żeby mówić „je”.", // nieuw, nalezen
+    'c.greetvisitor.p': "Tego nie wiem, ale w recepcji na pewno pomogą.", // nieuw, nalezen
+    'c.greetvisitor.s': "Sprzątasz hol w biurze. Gość pyta cię, gdzie jest sala konferencyjna. Nie wiesz tego. Co robisz?", // nieuw, nalezen
+    'c.greetvisitor.o1': "Powiedz, że nie wiesz, i skieruj do recepcji.", // nieuw, nalezen
+    'c.greetvisitor.o2': "Pracuj dalej i udawaj, że nie słyszysz.", // nieuw, nalezen
+    'c.greetvisitor.o3': "Wskaż jakieś drzwi i miej nadzieję, że to te.", // nieuw, nalezen
+    'c.greetvisitor.w': "Gościowi najbardziej pomaga krótka, szczera odpowiedź i osoba, która wie. Zgadywanie może wysłać go w złą stronę.", // nieuw, nalezen
+    'l.checkfirst': "Nie wiesz na pewno? Najpierw sprawdź", // nieuw, nalezen
+    'w.momentje': "chwileczkę", // nieuw, nalezen
+    'w.terugkomen': "wracać", // nieuw, nalezen
+    'w.beloven': "obiecywać", // nieuw, nalezen
+    'w.prijs': "cena", // nieuw, nalezen
+    'w.levertijd': "czas dostawy", // nieuw, nalezen
+    'w.vandaagnog': "jeszcze dziś", // nieuw, nalezen
+    's.checkfirst.1': "Chwileczkę, zapytam.", // nieuw, nalezen
+    's.checkfirst.2': "Nie wiem tego na pewno. Niczego nie obiecuję.", // nieuw, nalezen
+    's.checkfirst.3': "Czy może pan/pani chwilę poczekać? Zaraz wracam.", // nieuw, nalezen
+    'c.checkfirst.q': "Czy to może być gotowe jeszcze dziś?", // nieuw, nalezen
+    'c.checkfirst.a': "Nie wiem tego na pewno. Zapytam przełożonego.", // nieuw, nalezen
+    'c.checkfirst': "Nie obiecuj, jeśli nie wiesz na pewno", // nieuw, nalezen
+    'c.checkfirst.b': "Klient pyta: „Czy to będzie gotowe dziś?” albo „Czy mogę dostać zniżkę?” Nie wiesz na pewno? To nie mów „tak”. Powiedz: „Een momentje, ik vraag het na.” Zapytaj przełożonego i wróć z odpowiedzią. Trwa to dłużej? Wróć mimo to i powiedz, że jeszcze sprawdzasz. Zła obietnica robi więcej kłopotu niż krótkie czekanie.", // nieuw, nalezen
+    'c.checkfirst.p': "Sprawdzę to. Zaraz wracam.", // nieuw, nalezen
+    'c.checkfirst.s': "Klient pyta, czy jego zamówienie może przyjść jutro. Myślisz, że tak, ale nie wiesz na pewno. Co robisz?", // nieuw, nalezen
+    'c.checkfirst.o1': "Powiedz, że najpierw to sprawdzisz.", // nieuw, nalezen
+    'c.checkfirst.o2': "Powiedz „tak”, żeby klient był zadowolony.", // nieuw, nalezen
+    'c.checkfirst.o3': "Powiedz „nie”, na wszelki wypadek.", // nieuw, nalezen
+    'c.checkfirst.w': "Obietnica, której nie dotrzymasz, później złości klienta. Sprawdzenie trwa minutę i daje prawdziwą odpowiedź.", // nieuw, nalezen
+    'l.complaint': "Klient się skarży", // nieuw, nalezen
+    'w.klagen': "skarżyć się", // nieuw, nalezen
+    'w.excuses': "przeprosiny", // nieuw, nalezen
+    'w.ontevreden': "niezadowolony", // nieuw, nalezen
+    'w.vervelend': "przykry, nieprzyjemny", // nieuw, nalezen
+    'w.agressief': "agresywny", // nieuw, nalezen
+    'w.weglopen': "odejść", // nieuw, nalezen
+    's.complaint.1': "Przykro mi to słyszeć.", // nieuw, nalezen
+    's.complaint.2': "Rozumiem pana/pani niezadowolenie.", // nieuw, nalezen
+    's.complaint.3': "Przekażę tę skargę mojemu przełożonemu.", // nieuw, nalezen
+    'c.complaint.q': "To już drugi raz, kiedy coś idzie nie tak!", // nieuw, nalezen
+    'c.complaint.a': "Bardzo mi przykro. Zawołam przełożonego.", // nieuw, nalezen
+    'c.complaint': "Skarga to nie atak na ciebie", // nieuw, nalezen
+    'c.complaint.b': "Zły klient jest zły na problem, a nie na ciebie. Zachowaj spokój, słuchaj i pozwól mu skończyć. Powiedz: „Wat vervelend voor u.” Nie musisz rozwiązywać tego problemu: przekaż go przełożonemu. Klient przeklina albo ci grozi? Wtedy możesz odejść i wezwać pomoc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.complaint.p': "Zawołam przełożonego.", // nieuw, nalezen
+    'c.complaint.s': "Klientka jest zła, bo jej dostawa się spóźnia. Mówi do ciebie głośno. Co robisz?", // nieuw, nalezen
+    'c.complaint.o1': "Spokojnie słuchaj i zawołaj przełożonego.", // nieuw, nalezen
+    'c.complaint.o2': "Odpowiedz jej równie głośno jak ona.", // nieuw, nalezen
+    'c.complaint.o3': "Odejdź bez słowa.", // nieuw, nalezen
+    'c.complaint.w': "Słuchanie uspokaja większość klientów. Przełożony może zdecydować, co zrobić z problemem.", // nieuw, nalezen
+    'l.athome': "W domu klienta", // nieuw, nalezen
+    'w.binnenkomen': "wchodzić", // nieuw, nalezen
+    'w.overschoen': "ochraniacz na buty", // nieuw, nalezen
+    'w.woonkamer': "salon, pokój dzienny", // nieuw, nalezen
+    'w.stofzuigen': "odkurzać", // nieuw, nalezen
+    'w.stof': "kurz", // nieuw, nalezen
+    'w.reparatie': "naprawa", // nieuw, nalezen
+    's.athome.1': "Czy mogę wejść?", // nieuw, nalezen
+    's.athome.2': "Założę tylko ochraniacze na buty.", // nieuw, nalezen
+    's.athome.3': { m: "Skończyłem. Czy mogę prosić o podpis na zleceniu pracy?", f: "Skończyłam. Czy mogę prosić o podpis na zleceniu pracy?", x: "Gotowe. Czy mogę prosić o podpis na zleceniu pracy?" }, // nieuw, nalezen
+    'c.athome.q': "Jak długo to jeszcze potrwa?", // nieuw, nalezen
+    'c.athome.a': "Mniej więcej godzinę. Potem wszystko porządnie posprzątam.", // nieuw, nalezen
+    'c.athome': "U klienta w domu jesteś gościem", // nieuw, nalezen
+    'c.athome.b': "Pracujesz w czyimś domu, na przykład przy naprawie, sprzątaniu, dostawie albo opiece? Zadzwoń do drzwi i powiedz, kim jesteś i z jakiej firmy. Pokaż swoją kartę, jeśli o nią poproszą. Zapytaj, gdzie możesz położyć swoje rzeczy. Utrzymuj porządek i nie wchodź do innych pokojów bez pytania. Gdy skończysz, pokaż wykonaną pracę i pożegnaj się. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.athome.p': "Dzień dobry, jestem w sprawie naprawy.", // nieuw, nalezen
+    'c.athome.s': "Naprawiasz coś w kuchni u klienta. Musisz skorzystać z toalety. Co robisz?", // nieuw, nalezen
+    'c.athome.o1': "Grzecznie zapytaj o pozwolenie.", // nieuw, nalezen
+    'c.athome.o2': "Poszukaj toalety na własną rękę.", // nieuw, nalezen
+    'c.athome.o3': "Poczekaj, aż wrócisz do busa.", // nieuw, nalezen
+    'c.athome.w': "To jest ich dom. Zapytać najpierw to grzeczność, a większość klientów się zgadza.", // nieuw, nalezen
   },
 };
 

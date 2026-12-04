@@ -148,6 +148,61 @@ const t: CultureTranslation = {
     'zg.eindjes.o2': 'No sabe atarse los zapatos.',
     'zg.eindjes.o3': 'Está aprendiendo a coser.',
     'zg.eindjes.w': 'Mucha gente conoce esto. ¿Problemas de dinero? Pide ayuda pronto, por ejemplo en tu ayuntamiento (gemeente).',
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.busyday': "Cuando hay mucho trabajo", // nieuw, nalezen
+    'w.tandje': "trabajar un poco más rápido", // nieuw, nalezen
+    'w.tandje.lit': "añadir un dientecito (de un engranaje)", // nieuw, nalezen
+    'w.uitdehand': "descontrolarse", // nieuw, nalezen
+    'w.uitdehand.lit': "caminar fuera de la mano", // nieuw, nalezen
+    'w.schakelen': "adaptarse rápido a algo nuevo", // nieuw, nalezen
+    'w.schakelen.lit': "cambiar de marcha rápido", // nieuw, nalezen
+    'w.rolletjes': "ir bien, sin problemas", // nieuw, nalezen
+    'w.rolletjes.lit': "correr sobre ruedecitas", // nieuw, nalezen
+    'w.kantjes': "trabajar lo menos posible", // nieuw, nalezen
+    'w.kantjes.lit': "quitarle los bordecitos andando", // nieuw, nalezen
+    'w.klokrond': "todo el día y toda la noche", // nieuw, nalezen
+    'w.klokrond.lit': "el reloj alrededor", // nieuw, nalezen
+    's.busyday.1': "Tenemos que trabajar un poco más rápido.", // nieuw, nalezen
+    's.busyday.2': "Esto se está descontrolando. Necesito ayuda.", // nieuw, nalezen
+    's.busyday.3': "Por suerte todo va bien otra vez.", // nieuw, nalezen
+    'c.busyday.q': "La planificación ha cambiado. ¿Puedes adaptarte rápido?", // nieuw, nalezen
+    'c.busyday.a': "Sí, claro. ¿Qué hago primero ahora?", // nieuw, nalezen
+    'c.busyday': "Dichos para cuando hay mucho trabajo", // nieuw, nalezen
+    'c.busyday.b': "Cuando hay mucho trabajo, muchas veces oyes dichos sobre la velocidad. “Een tandje bijzetten” quiere decir: trabajar un poco más rápido. “Het loopt uit de hand” quiere decir: se está descontrolando. ¿Es demasiado para ti? Dilo a tiempo. Trabajar más rápido nunca puede hacer el trabajo menos seguro.", // nieuw, nalezen
+    'c.busyday.p': "Esto es demasiado. ¿Me puedes ayudar?", // nieuw, nalezen
+    'c.busyday.s': "Tu encargada dice: “We moeten een tandje bijzetten.” ¿Qué quiere decir?", // nieuw, nalezen
+    'c.busyday.o1': "Tenemos que trabajar un poco más rápido.", // nieuw, nalezen
+    'c.busyday.o2': "Tenemos que arreglar una máquina.", // nieuw, nalezen
+    'c.busyday.o3': "Podemos irnos a casa antes.", // nieuw, nalezen
+    'c.busyday.w': "“Een tandje bijzetten” viene de los engranajes de una máquina o de una bici. Quiere decir: ir un poco más rápido.", // nieuw, nalezen
+    'c.busyday.a.why': "Aceptas el cambio, y preguntas qué va primero.", // nieuw, nalezen
+    'l.oops': "Cuando algo sale mal", // nieuw, nalezen
+    'w.steekje': "cometer un pequeño error", // nieuw, nalezen
+    'w.steekje.lit': "dejar caer un puntito", // nieuw, nalezen
+    'w.zand': "olvidémoslo, está perdonado", // nieuw, nalezen
+    'w.zand.lit': "arena encima", // nieuw, nalezen
+    'w.mand': "quedar al descubierto (una mentira o un truco)", // nieuw, nalezen
+    'w.mand.lit': "caerse a través de la cesta", // nieuw, nalezen
+    'w.koppen': "hablar juntos para buscar una solución", // nieuw, nalezen
+    'w.koppen.lit': "poner las cabezas juntas", // nieuw, nalezen
+    'w.boekje': "hacer más de lo que te está permitido", // nieuw, nalezen
+    'w.boekje.lit': "salirse de tu librito", // nieuw, nalezen
+    'w.puinruimen': "arreglar un desastre (muchas veces de otra persona)", // nieuw, nalezen
+    'w.puinruimen.lit': "quitar escombros", // nieuw, nalezen
+    's.oops.1': "Perdón, he cometido un pequeño error.", // nieuw, nalezen
+    's.oops.2': "Vamos a hablar juntos para buscar una solución.", // nieuw, nalezen
+    's.oops.3': "Eso no lo puedo hacer. Entonces hago más de lo que me está permitido.", // nieuw, nalezen
+    'c.oops.q': "Al final salió bien. ¡Olvidémoslo!", // nieuw, nalezen
+    'c.oops.a': "Gracias. La próxima vez presto más atención.", // nieuw, nalezen
+    'c.oops': "Después de un error: “zand erover”", // nieuw, nalezen
+    'c.oops.b': "Todo el mundo comete errores en el trabajo. Dilo enseguida, y pide perdón. Muchas veces la respuesta es un dicho: “Zand erover.” Quiere decir: está perdonado, olvidémoslo. “Een steekje laten vallen” quiere decir: cometer un pequeño error. Aquí un error no es una vergüenza. Esconderlo es peor.", // nieuw, nalezen
+    'c.oops.p': "Perdón, el error fue mío.", // nieuw, nalezen
+    'c.oops.s': "Has cometido un error y has pedido perdón. Tu encargada dice: “Zand erover.” ¿Qué quiere decir?", // nieuw, nalezen
+    'c.oops.o1': "Está perdonado, olvidémoslo.", // nieuw, nalezen
+    'c.oops.o2': "Tienes que barrer el suelo.", // nieuw, nalezen
+    'c.oops.o3': "Todavía está enfadada contigo.", // nieuw, nalezen
+    'c.oops.w': "“Zand erover” quiere decir: ya no hablamos más de ello. Tu error está perdonado.", // nieuw, nalezen
+    'c.oops.a.why': "Das las gracias, y prometes prestar más atención.", // nieuw, nalezen
   },
 };
 export default t;

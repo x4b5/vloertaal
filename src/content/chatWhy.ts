@@ -19,6 +19,7 @@ const reasons: Record<string, string> = {
   'c.translate.a': 'The note is not clear yet, so it gets translated first.',
   'c.understood.a': 'Saying the task back checks what you must do first.',
   'c.keeplearning.a': 'Asking for Dutch is fine: practice helps.',
+  'c.photo.a': 'What is wrong: said, and shown with a photo.',
   'c.gear.a': 'The question is about the helmet: yes, it is on.',
   'c.danger.a': 'In an accident, 112 is called first.',
   'c.alarm.a': 'Asked if everyone is out: this reply says who is still missing.',
@@ -82,6 +83,7 @@ const reasons: Record<string, string> = {
   'c.transit.a': 'Not the train: this reply names the bus instead.',
   'c.ww.a': 'Unemployment benefit (WW) must be asked for at once.',
   'c.newjob.a': 'A phone number lets them call back.',
+  'c.lastday.a': 'A warm goodbye on your last day.',
   'c.tools.a': 'Where? This reply gives the place: in the van.',
   'c.site.a': 'On a roof, fall protection always comes first.',
   'c.line.a': 'How is it going? This reply says how, and names the problem.',
@@ -230,6 +232,8 @@ const reasons: Record<string, string> = {
   'c.delay.a': 'Asked where you are: the place, and how late you will be.',
   'c.easy.a': '"Een handje helpen" is asking for help: a yes and coming over.',
   'c.plain.a': 'Very hard rain: the bus keeps you dry.',
+  'c.busyday.a': 'Ready to switch, and asks what comes first.',
+  'c.oops.a': 'Thanks, and promises to pay more attention.',
   'c.shortlong.a': 'An egg is offered: a polite no, with a reason.',
   'c.roundsounds.a': 'Asked if the door is open: this reply says it is not.',
   'c.pbgk.a': 'Asked how you are: an answer, and how you feel.',
@@ -321,6 +325,11 @@ const reasons: Record<string, string> = {
   'c.safereason.a': 'Asked why you put the cone there: the wet floor.',
   'c.thatswhy.a': 'Asked why the corridor is closed: oil, so walk around.',
   'c.askwhy.a': 'Asked why you wear a vest: so the driver sees you.',
+  // "Klanten helpen" (u.customers, 4 December 2026).
+  'c.greetvisitor.a': 'Asked the way: the floor, and where to turn.',
+  'c.checkfirst.a': 'Not sure: no promise, but asking the supervisor.',
+  'c.complaint.a': 'An angry customer: a kind word, and the supervisor.',
+  'c.athome.a': 'Asked how long: about an hour, and a tidy finish.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

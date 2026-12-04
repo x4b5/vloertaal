@@ -360,6 +360,14 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "Питат защо слагаш конуса: мокрият под.", // nieuw, nalezen
     'c.thatswhy.a.why': "Питат защо коридорът е ограден: масло, затова заобиколи.", // nieuw, nalezen
     'c.askwhy.a.why': "Питат защо носиш жилетка: за да те вижда шофьорът.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "Топло сбогуване в последния ден.", // nieuw, nalezen
+    'c.photo.a.why': "Какво не е наред: казано и показано със снимка.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'c.greetvisitor.a.why': "Питат за пътя: етажът и накъде да завият.", // nieuw, nalezen
+    'c.checkfirst.a.why': "Не знаеш със сигурност: без обещание, но питаш началника.", // nieuw, nalezen
+    'c.complaint.a.why': "Ядосан клиент: мила дума и началникът.", // nieuw, nalezen
+    'c.athome.a.why': "Питат колко още: около час, и накрая всичко е подредено.", // nieuw, nalezen
   },
 };
 

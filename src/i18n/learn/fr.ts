@@ -358,6 +358,14 @@ const t: CultureTranslation = {
     'c.safereason.a.why': "On te demande pourquoi tu poses le cône : le sol est mouillé.", // nieuw, nalezen
     'c.thatswhy.a.why': "On demande pourquoi le couloir est fermé : de l’huile, donc il faut faire le tour.", // nieuw, nalezen
     'c.askwhy.a.why': "On te demande pourquoi tu portes un gilet : pour que le chauffeur te voie.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'c.lastday.a.why': "Un au revoir chaleureux pour ton dernier jour.", // nieuw, nalezen
+    'c.photo.a.why': "Ce qui ne va pas : dit, et montré avec une photo.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'c.greetvisitor.a.why': "On te demande le chemin : l’étage, et où tourner.", // nieuw, nalezen
+    'c.checkfirst.a.why': "Un doute : pas de promesse, mais tu demandes au responsable.", // nieuw, nalezen
+    'c.complaint.a.why': "Un client en colère : un mot gentil, et le responsable.", // nieuw, nalezen
+    'c.athome.a.why': "On te demande combien de temps : environ une heure, et tout bien rangé à la fin.", // nieuw, nalezen
   },
 };
 

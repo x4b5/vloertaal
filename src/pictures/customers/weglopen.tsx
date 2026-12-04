@@ -1,0 +1,17 @@
+import type { JSX } from 'react';
+import { Ground, PAL } from '../kit';
+import { Figure } from '../bust';
+
+export default {
+  // "weglopen": to walk away — Jada stands on the left; the customer (the stranger in the suit)
+  // has turned his back on her and strides off to the right, motion lines behind him.
+  'w.weglopen': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Ground cx={60} cy={104} rx={52} ry={3.6} />
+      <Figure who="jada" x={24} y={104} s={0.8} step={0} expr="disappointed" />
+      {/* Speed lines behind him */}
+      <path d="M62 46H74M58 58H72M62 70H74" fill="none" stroke={PAL.line} strokeWidth="3.4" />
+      <Figure who="stranger" x={92} y={104} s={0.84} step={1} />
+    </g>
+  ),
+} as Record<string, () => JSX.Element>;

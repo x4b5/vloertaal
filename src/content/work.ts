@@ -967,6 +967,28 @@ const laterUnits: Unit[] = [
       ],
       [['Kunnen we je bellen als er werk is?', 'Can we call you when there is work?'], ['Ja, graag. Hier is mijn nummer.', 'Yes, please. Here is my number.']],
     ),
+    // Je laatste werkdag (4 December 2026, the fourth lesson of the unit): hand in what belongs to the
+    // company, with a receipt, and say goodbye. "het pasje" (w.pasje), "de werkkleding"
+    // (w.werkkleding) and "de borg" (w.borg) are words of other lessons: here they come in the
+    // sentences and the tip. The same in Belgium (no law, no body).
+    lesson(
+      'lastday',
+      'Your last working day',
+      [
+        ['inleveren', 'inleveren', 'to hand in (give back)', '📥'],
+        ['laatstewerkdag', 'de laatste werkdag', 'the last working day', '🗓️'],
+        ['ontvangstbewijs', 'het ontvangstbewijs', 'the receipt (a paper that says you gave it back)', '🧾'],
+        ['spullen', 'de spullen', 'the things, your stuff', '🎒'],
+        ['samenwerking', 'de samenwerking', 'the working together', '🤝', false],
+        ['missen', 'missen', 'to miss (someone)', '🥲', false],
+      ],
+      [
+        ['Waar moet ik mijn pasje en mijn werkkleding inleveren?', 'Where must I hand in my card and my work clothes?'],
+        ['Bedankt voor de fijne samenwerking.', 'Thank you for working together so well.'],
+        ['Krijg ik mijn borg terug?', 'Do I get my deposit back?'],
+      ],
+      [['Vandaag is je laatste werkdag, toch?', 'Today is your last working day, right?'], ['Ja. Ik ga jullie missen!', 'Yes. I will miss you all!']],
+    ),
   ]),
 ];
 
@@ -4142,6 +4164,27 @@ export const toolsUnit = unit('tools', 'Smart tools', 'Slimme hulpmiddelen', '�
     ],
     [['Zal ik Engels praten?', 'Shall I speak English?'], ['Nee, liever Nederlands. Ik wil oefenen.', 'No, Dutch please. I want to practise.']],
   ),
+  // Laat het zien met een foto (4 December 2026, the fourth lesson of the unit): a photo of a problem
+  // says what is hard to say in Dutch. "het lampje" (w.lampje), "de bijlage" (w.bijlage) and
+  // "geheim" (w.geheim) are words of other lessons.
+  lesson(
+    'photo',
+    'Show it with a photo',
+    [
+      ['fotomaken', 'een foto maken', 'to take a photo', '📸'],
+      ['beschadiging', 'de beschadiging', 'the damage', '💥'],
+      ['knipperen', 'knipperen', 'to flash, to blink (a light)', '💡'],
+      ['wazig', 'wazig', 'blurry (not sharp)', '🌫️'],
+      ['scheur', 'de scheur', 'the crack, the tear', '⚡'],
+      ['vastleggen', 'vastleggen', 'to record (so it is not forgotten)', '📌', false],
+    ],
+    [
+      ['Ik maak een foto van de beschadiging.', 'I take a photo of the damage.'],
+      ['De foto is wazig. Ik maak er nog een.', 'The photo is blurry. I will take another one.'],
+      ["Mag ik hier foto's maken?", 'May I take photos here?'],
+    ],
+    [['Wat is er mis met de machine?', 'What is wrong with the machine?'], ['Dit lampje knippert. Ik stuur je een foto.', 'This light is flashing. I will send you a photo.']],
+  ),
 ]);
 
 // ---- Numbers and details (30 October 2026): a basis unit right before "Time and schedule",
@@ -5698,6 +5741,89 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
   ),
 ]);
 
+// "Klanten helpen" (u.customers, 4 December 2026, the owner's choice): in the Entree coverage
+// "Omgaan met klanten" was only partly there (the sector lessons l.service, l.shophelp, l.client).
+// A basis unit for every sector: also whoever cleans, builds, delivers or repairs meets customers and
+// visitors. Four lessons: a visitor asks you the way, not sure? check first (no promises), a customer
+// complains, and working in a customer's home. Already words of other lessons, used here in a
+// sentence or the chat: "de lift", "de gang", "de vergaderzaal", "de receptie", "de verdieping", "navragen",
+// "zeker", "wachten", "de klacht", "de werkbon" and "netjes". A basis unit in the theme
+// "Samenwerken", after "Waarom? Een reden geven" (src/content/themes.ts).
+const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '🛎️', '#8a5a2b', [
+  lesson(
+    'greetvisitor',
+    'A visitor asks you something',
+    [
+      ['wegwijzen', 'de weg wijzen', 'to show the way', '🧭'],
+      ['aanspreken', 'aanspreken', 'to speak to someone (start talking to them)', '🗨️', false],
+      ['rechtdoor', 'rechtdoor', 'straight on', '⬆️'],
+      ['linksaf', 'linksaf', 'to the left (turn left)', '⬅️'],
+      ['rechtsaf', 'rechtsaf', 'to the right (turn right)', '➡️'],
+      ['verdwalen', 'verdwalen', 'to get lost (not find the way)', '🌀', false],
+    ],
+    [
+      ['Goedemorgen, kan ik u helpen?', 'Good morning, can I help you?'],
+      ['De lift is daar, aan het eind van de gang.', 'The lift is there, at the end of the corridor.'],
+      ['Dat weet ik niet. Vraag het even bij de receptie.', 'I do not know. Please ask at the reception.'],
+    ],
+    [['Sorry, waar is de vergaderzaal?', 'Excuse me, where is the meeting room?'], ['Op de tweede verdieping. Neem de lift en ga dan linksaf.', 'On the second floor. Take the lift and then turn left.']],
+  ),
+  lesson(
+    'checkfirst',
+    'Not sure? Check first',
+    [
+      ['momentje', 'een momentje', 'one moment (please wait)', '⏳', false],
+      ['terugkomen', 'terugkomen', 'to come back', '↩️'],
+      ['beloven', 'beloven', 'to promise', '🤞', false],
+      ['prijs', 'de prijs', 'the price', '🏷️'],
+      ['levertijd', 'de levertijd', 'the delivery time (how long until it arrives)', '🚚'],
+      ['vandaagnog', 'vandaag nog', 'still today, before the end of today', '📆', false],
+    ],
+    [
+      ['Een momentje, ik vraag het na.', 'One moment, I will check.'],
+      ['Ik weet het niet zeker. Ik beloof niets.', 'I am not sure. I am not promising anything.'],
+      ['Wilt u even wachten? Ik kom zo terug.', 'Would you wait a moment? I will be right back.'],
+    ],
+    [['Kan het vandaag nog klaar zijn?', 'Can it be ready today?'], ['Dat weet ik niet zeker. Ik vraag het even aan mijn leidinggevende.', 'I am not sure. I will ask my supervisor.']],
+  ),
+  lesson(
+    'complaint',
+    'A customer complains',
+    [
+      ['klagen', 'klagen', 'to complain', '😤'],
+      ['excuses', 'de excuses', 'the apology', '🙏', false],
+      ['ontevreden', 'ontevreden', 'not happy, dissatisfied', '🙁', false],
+      ['vervelend', 'vervelend', 'annoying, unpleasant', '😣', false],
+      ['agressief', 'agressief', 'aggressive (angry and wanting to hurt)', '😡', false],
+      ['weglopen', 'weglopen', 'to walk away', '🚶'],
+    ],
+    [
+      ['Wat vervelend voor u.', 'I am sorry to hear that.'],
+      ['Ik begrijp dat u ontevreden bent.', 'I understand that you are not happy.'],
+      ['Ik geef uw klacht door aan mijn leidinggevende.', 'I will pass your complaint on to my supervisor.'],
+    ],
+    [['Dit is al de tweede keer dat het fout gaat!', 'This is already the second time it goes wrong!'], ['Wat vervelend. Ik haal mijn leidinggevende erbij.', 'I am sorry. I will get my supervisor.']],
+  ),
+  lesson(
+    'athome',
+    "At the customer's home",
+    [
+      ['binnenkomen', 'binnenkomen', 'to come in', '🚪'],
+      ['overschoen', 'de overschoen', 'the shoe cover (worn over your shoes inside)', '🥿'],
+      ['woonkamer', 'de woonkamer', 'the living room', '🛋️'],
+      ['stofzuigen', 'stofzuigen', 'to vacuum', '🧹'],
+      ['stof', 'het stof', 'the dust', '🌫️'],
+      ['reparatie', 'de reparatie', 'the repair', '🔧'],
+    ],
+    [
+      ['Mag ik binnenkomen?', 'May I come in?'],
+      ['Ik trek even overschoenen aan.', 'I will just put on shoe covers.'],
+      ['Ik ben klaar. Wilt u de werkbon tekenen?', 'I am finished. Would you sign the work order?'],
+    ],
+    [['Hoe lang duurt het nog?', 'How much longer will it take?'], ['Ongeveer een uur. Daarna ruim ik alles netjes op.', 'About an hour. After that I will tidy everything up.']],
+  ),
+]);
+
 // ---- Course order of everything in this file ----
 
 const byId = (id: string) => coreUnits.find((u) => u.id === id)!;
@@ -5784,6 +5910,8 @@ export const workUnits: Unit[] = [
   pastUnit,
   // "Waarom? Een reden geven" (4 December 2026), a basis unit at the very end (see "Why? Giving a reason" above).
   reasonUnit,
+  // "Klanten helpen" (4 December 2026), a basis unit at the very end (see "Helping customers" above).
+  customersUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

@@ -148,6 +148,61 @@ const t: CultureTranslation = {
     'zg.eindjes.o2': 'Ayakkabılarını bağlayamıyor.',
     'zg.eindjes.o3': 'Dikiş dikmeyi öğreniyor.',
     'zg.eindjes.w': 'Birçok kişi bunu bilir. Para sorunların mı var? Erkenden yardım iste, örneğin belediyende (gemeente).',
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.busyday': "İş yoğunlaşınca", // nieuw, nalezen
+    'w.tandje': "biraz daha hızlı çalışmak", // nieuw, nalezen
+    'w.tandje.lit': "(bir dişliye) küçük bir diş eklemek", // nieuw, nalezen
+    'w.uitdehand': "kontrolden çıkmak", // nieuw, nalezen
+    'w.uitdehand.lit': "elden dışarı yürümek", // nieuw, nalezen
+    'w.schakelen': "yeni bir şeye hızla uyum sağlamak", // nieuw, nalezen
+    'w.schakelen.lit': "hızlı vites değiştirmek", // nieuw, nalezen
+    'w.rolletjes': "sorunsuz gitmek", // nieuw, nalezen
+    'w.rolletjes.lit': "küçük tekerlekler üstünde yürümek", // nieuw, nalezen
+    'w.kantjes': "olabildiğince az iş yapmak", // nieuw, nalezen
+    'w.kantjes.lit': "küçük kenarlarını yürüyerek ondan koparmak", // nieuw, nalezen
+    'w.klokrond': "bütün gün ve bütün gece", // nieuw, nalezen
+    'w.klokrond.lit': "saat yuvarlak", // nieuw, nalezen
+    's.busyday.1': "Biraz daha hızlı çalışmalıyız.", // nieuw, nalezen
+    's.busyday.2': "İş kontrolden çıkıyor. Yardıma ihtiyacım var.", // nieuw, nalezen
+    's.busyday.3': "Neyse ki her şey yine sorunsuz gidiyor.", // nieuw, nalezen
+    'c.busyday.q': "Plan değişti. Hızla uyum sağlayabilir misin?", // nieuw, nalezen
+    'c.busyday.a': "Evet, tabii. Şimdi önce ne yapmalıyım?", // nieuw, nalezen
+    'c.busyday': "Yoğun zamanlar için deyimler", // nieuw, nalezen
+    'c.busyday.b': "İş yoğunken hızla ilgili deyimler sık duyarsın. “Een tandje bijzetten” şu demek: biraz daha hızlı çalış. “Het loopt uit de hand” şu demek: iş kontrolden çıkıyor. Sana fazla mı geliyor? Bunu zamanında söyle. Daha hızlı çalışmak işi asla daha az güvenli yapmamalı.", // nieuw, nalezen
+    'c.busyday.p': "Bu bana fazla geliyor. Bana yardım edebilir misin?", // nieuw, nalezen
+    'c.busyday.s': "Amirin diyor ki: “We moeten een tandje bijzetten.” Ne demek istiyor?", // nieuw, nalezen
+    'c.busyday.o1': "Biraz daha hızlı çalışmalıyız.", // nieuw, nalezen
+    'c.busyday.o2': "Bir makineyi tamir etmeliyiz.", // nieuw, nalezen
+    'c.busyday.o3': "Erken eve gidebiliriz.", // nieuw, nalezen
+    'c.busyday.w': "“Een tandje bijzetten” bir makinenin ya da bisikletin dişlilerinden gelir. Anlamı: biraz daha hızlı git.", // nieuw, nalezen
+    'c.busyday.a.why': "Değişime hazır ve önce ne yapacağını soruyor.", // nieuw, nalezen
+    'l.oops': "Bir şey ters gidince", // nieuw, nalezen
+    'w.steekje': "küçük bir hata yapmak", // nieuw, nalezen
+    'w.steekje.lit': "küçük bir ilmek düşürmek", // nieuw, nalezen
+    'w.zand': "unutalım, affedildi", // nieuw, nalezen
+    'w.zand.lit': "üstüne kum", // nieuw, nalezen
+    'w.mand': "yalanı ya da hilesi ortaya çıkmak", // nieuw, nalezen
+    'w.mand.lit': "sepetin içinden düşmek", // nieuw, nalezen
+    'w.koppen': "çözüm bulmak için birlikte konuşmak", // nieuw, nalezen
+    'w.koppen.lit': "kafaları bir araya koymak", // nieuw, nalezen
+    'w.boekje': "izin verilenden fazlasını yapmak", // nieuw, nalezen
+    'w.boekje.lit': "küçük kitabının dışına çıkmak", // nieuw, nalezen
+    'w.puinruimen': "bir karışıklığı düzeltmek (çoğu zaman başkasının yaptığı)", // nieuw, nalezen
+    'w.puinruimen.lit': "moloz temizlemek", // nieuw, nalezen
+    's.oops.1': "Özür dilerim, küçük bir hata yaptım.", // nieuw, nalezen
+    's.oops.2': "Bir çözüm bulmak için birlikte konuşalım.", // nieuw, nalezen
+    's.oops.3': "Bunu yapamam. O zaman izin verilenden fazlasını yapmış olurum.", // nieuw, nalezen
+    'c.oops.q': "İyi bitti. Unutalım!", // nieuw, nalezen
+    'c.oops.a': "Teşekkürler. Bir dahaki sefere daha dikkatli olacağım.", // nieuw, nalezen
+    'c.oops': "Bir hatadan sonra: “zand erover”", // nieuw, nalezen
+    'c.oops.b': "Herkes işte hata yapar. Hemen söyle ve özür dile. Cevap çoğu zaman bir deyimdir: “Zand erover.” Bu şu demek: affedildi, unutalım. “Een steekje laten vallen” şu demek: küçük bir hata yapmak. Burada hata yapmak ayıp değildir. Saklamak daha kötüdür.", // nieuw, nalezen
+    'c.oops.p': "Özür dilerim, o benim hatamdı.", // nieuw, nalezen
+    'c.oops.s': "Bir hata yaptın ve özür diledin. Amirin diyor ki: “Zand erover.” Ne demek istiyor?", // nieuw, nalezen
+    'c.oops.o1': "Affedildi, unutalım.", // nieuw, nalezen
+    'c.oops.o2': "Yeri süpürmelisin.", // nieuw, nalezen
+    'c.oops.o3': "Sana hâlâ kızgın.", // nieuw, nalezen
+    'c.oops.w': "“Zand erover” şu demek: artık bundan bahsetmiyoruz. Hatan affedildi.", // nieuw, nalezen
+    'c.oops.a.why': "Teşekkür ediyor ve daha dikkatli olacağına söz veriyor.", // nieuw, nalezen
   },
 };
 export default t;

@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { translationPending } from '../src/content/translationPending';
 import { allDialogues, allLessons, phrasebookExtras } from '../src/content/curriculum';
 import { cultureTips } from '../src/content/culture';
 import { gloss } from '../src/i18n';
@@ -88,7 +89,8 @@ describe('a situation quotes its Dutch once', () => {
     for (const t of cultureTips) {
       const nl = t.situation.nl;
       if (!nl) continue;
-      const texts = [t.situation.en, ...helpLanguageSources.flatMap((src) => (['m', 'f'] as const).map((g) => gloss(t.situation.id, t.situation.en, getHelpLanguage(src.code, g)).help ?? ''))];
+      // A tip whose translations are still to come (src/content/translationPending.ts) has only its English yet.
+      const texts = [t.situation.en, ...(translationPending(t.situation.id) ? [] : helpLanguageSources).flatMap((src) => (['m', 'f'] as const).map((g) => gloss(t.situation.id, t.situation.en, getHelpLanguage(src.code, g)).help ?? ''))];
       for (const text of texts) {
         const parts = splitQuote(text, nl);
         expect(parts, `${t.id}: ${text}`).not.toBeNull();

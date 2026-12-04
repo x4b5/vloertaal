@@ -5328,6 +5328,129 @@ const t: CultureTranslation = {
     'c.askwhy.o2': "چیزی نمی‌گویی، و پیش همکاران گله می‌کنی.", // nieuw, nalezen
     'c.askwhy.o3': "می‌گویی: «این فکر بدی است.»", // nieuw, nalezen
     'c.askwhy.w': "یک سؤال آرام جواب می‌گیرد. گله کردن پیش همکاران چیزی را عوض نمی‌کند، و سرپرستت نمی‌داند تو چه فکر می‌کنی.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.lastday': "آخرین روز کاری‌ات", // nieuw, nalezen
+    'w.inleveren': "تحویل دادن (پس دادن)", // nieuw, nalezen
+    'w.laatstewerkdag': "آخرین روز کاری", // nieuw, nalezen
+    'w.ontvangstbewijs': "رسید (کاغذی که نشان می‌دهد آن را پس داده‌ای)", // nieuw, nalezen
+    'w.spullen': "وسایل، وسایل تو", // nieuw, nalezen
+    'w.samenwerking': "همکاری", // nieuw, nalezen
+    'w.missen': "دلتنگ (کسی) شدن", // nieuw, nalezen
+    's.lastday.1': "کارت و لباس کارم را کجا باید تحویل بدهم؟", // nieuw, nalezen
+    's.lastday.2': "ممنون برای همکاری خوب.", // nieuw, nalezen
+    's.lastday.3': "ودیعه‌ام را پس می‌گیرم؟", // nieuw, nalezen
+    'c.lastday.q': "امروز آخرین روز کاری‌ات است، نه؟", // nieuw, nalezen
+    'c.lastday.a': "بله. دلم برای همه‌تان تنگ می‌شود!", // nieuw, nalezen
+    'c.lastday': "روز آخر: تحویل بده و خداحافظی کن", // nieuw, nalezen
+    'c.lastday.b': "روز آخر، چیزهایی را که مال شرکت است تحویل بده: کارتت، کلیدها، لباس کار و ابزار. یک رسید (ontvangstbewijs) بخواه، یا یک ایمیل کوتاه که همه چیز برگشته است. ودیعه (borg) داده‌ای؟ بپرس کی آن را پس می‌گیری. از همکارانت و سرپرستت خداحافظی کن. یک تشکر کوتاه خاطرهٔ خوبی به جا می‌گذارد، و شاید بعداً به یک معرف نیاز داشته باشی. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.lastday.p': "می‌توانم مدرکی بگیرم که همه چیز را تحویل داده‌ام؟", // nieuw, nalezen
+    'c.lastday.s': "روز آخرت است. کلیدها و لباس کارت را تحویل می‌دهی. هیچ‌کس چیزی یادداشت نمی‌کند. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.lastday.o1': "رسید یا یک ایمیل کوتاه بخواه.", // nieuw, nalezen
+    'c.lastday.o2': "هیچ کاری نکن: یادشان می‌ماند.", // nieuw, nalezen
+    'c.lastday.o3': "لباس‌ها را نگه دار تا خودشان بپرسند.", // nieuw, nalezen
+    'c.lastday.w': "گاهی شرکت بعداً می‌گوید چیزی کم است، و از آخرین حقوقت پول کم می‌کند. رسید نشان می‌دهد که همه چیز را تحویل داده‌ای.", // nieuw, nalezen
+    'l.photo': "با یک عکس نشانش بده", // nieuw, nalezen
+    'w.fotomaken': "عکس گرفتن", // nieuw, nalezen
+    'w.beschadiging': "آسیب، خرابی", // nieuw, nalezen
+    'w.knipperen': "چشمک زدن (چراغ)", // nieuw, nalezen
+    'w.wazig': "تار (واضح نیست)", // nieuw, nalezen
+    'w.scheur': "ترک، پارگی", // nieuw, nalezen
+    'w.vastleggen': "ثبت کردن (تا فراموش نشود)", // nieuw, nalezen
+    's.photo.1': "از آسیب عکس می‌گیرم.", // nieuw, nalezen
+    's.photo.2': "عکس تار است. یکی دیگر می‌گیرم.", // nieuw, nalezen
+    's.photo.3': "اجازه دارم اینجا عکس بگیرم؟", // nieuw, nalezen
+    'c.photo.q': "دستگاه چه مشکلی دارد؟", // nieuw, nalezen
+    'c.photo.a': "این چراغ چشمک می‌زند. یک عکس برایت می‌فرستم.", // nieuw, nalezen
+    'c.photo': "مشکل را با یک عکس نشان بده", // nieuw, nalezen
+    'c.photo.b': "چیزی شکسته یا آسیب دیده، و توضیحش به هلندی سخت است؟ یک عکس بگیر و آن را با یک جملهٔ کوتاه برای سرپرستت بفرست: چه چیزی و کجا. اول بپرس که عکس گرفتن مجاز است یا نه. در بعضی جاها مجاز نیست، مثلاً جایی که بیمار، بچه یا محصولات محرمانه هست. هیچ‌وقت بدون اجازه از کسی عکس نگیر. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.photo.p': "یک عکس از مشکل برایت می‌فرستم.", // nieuw, nalezen
+    'c.photo.s': "یک محموله با یک جعبهٔ شکسته می‌رسد. سرپرستت آنجا نیست. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.photo.o1': "عکس بگیر و برای سرپرستت بفرست.", // nieuw, nalezen
+    'c.photo.o2': "جعبهٔ شکسته را دور بینداز.", // nieuw, nalezen
+    'c.photo.o3': "صبر کن تا سرپرستت دربارهٔ آن بپرسد.", // nieuw, nalezen
+    'c.photo.w': "عکس فوراً نشان می‌دهد چه چیزی خراب است. سرپرستت می‌تواند زود تصمیم بگیرد، و عکس نشان می‌دهد که آسیب از موقع رسیدن بوده است.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'u.customers': "کمک به مشتری‌ها", // nieuw, nalezen
+    'l.greetvisitor': "یک مهمان از تو چیزی می‌پرسد", // nieuw, nalezen
+    'w.wegwijzen': "راه را نشان دادن", // nieuw, nalezen
+    'w.aanspreken': "صدا زدن (سر صحبت را باز کردن)", // nieuw, nalezen
+    'w.rechtdoor': "مستقیم", // nieuw, nalezen
+    'w.linksaf': "به چپ (به چپ پیچیدن)", // nieuw, nalezen
+    'w.rechtsaf': "به راست (به راست پیچیدن)", // nieuw, nalezen
+    'w.verdwalen': "گم شدن (راه را پیدا نکردن)", // nieuw, nalezen
+    's.greetvisitor.1': "صبح بخیر، می‌توانم کمکتان کنم؟", // nieuw, nalezen
+    's.greetvisitor.2': "آسانسور آنجاست، ته راهرو.", // nieuw, nalezen
+    's.greetvisitor.3': "این را نمی‌دانم. لطفاً از پذیرش بپرسید.", // nieuw, nalezen
+    'c.greetvisitor.q': "ببخشید، اتاق جلسه کجاست؟", // nieuw, nalezen
+    'c.greetvisitor.a': "طبقهٔ دوم. سوار آسانسور شوید و بعد به چپ بپیچید.", // nieuw, nalezen
+    'c.greetvisitor': "یک مهمان از تو راه را می‌پرسد", // nieuw, nalezen
+    'c.greetvisitor.b': "مشتری‌ها و مهمان‌ها اغلب از اولین کسی که می‌بینند سؤال می‌کنند، حتی وقتی تو مشغول تمیز کردن، ساختن یا تحویل دادن هستی. یک لحظه بایست، به آن‌ها نگاه کن، و سلام کن. راه را می‌دانی؟ آن را در قدم‌های کوتاه بگو: «Rechtdoor, dan linksaf.». نمی‌دانی؟ همین را بگو، و آن‌ها را پیش کسی بفرست که می‌داند: پذیرش، پیشخوان یا یک همکار. به مشتری‌ها و مهمان‌ها «u» بگو، مگر اینکه از تو بخواهند «je» بگویی.", // nieuw, nalezen
+    'c.greetvisitor.p': "این را نمی‌دانم، اما پذیرش می‌تواند به شما کمک کند.", // nieuw, nalezen
+    'c.greetvisitor.s': "داری سالن ورودی یک دفتر را تمیز می‌کنی. یک مهمان از تو می‌پرسد اتاق جلسه کجاست. نمی‌دانی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.greetvisitor.o1': "همین را می‌گویی، و او را به پذیرش می‌فرستی.", // nieuw, nalezen
+    'c.greetvisitor.o2': "به کارت ادامه می‌دهی و وانمود می‌کنی نشنیدی.", // nieuw, nalezen
+    'c.greetvisitor.o3': "به یک در اشاره می‌کنی و امیدواری درست باشد.", // nieuw, nalezen
+    'c.greetvisitor.w': "یک جواب کوتاه و صادقانه و کسی که می‌داند، بیشتر از همه به مهمان کمک می‌کند. یک حدس ممکن است او را به راه اشتباه بفرستد.", // nieuw, nalezen
+    'l.checkfirst': "مطمئن نیستی؟ اول بپرس", // nieuw, nalezen
+    'w.momentje': "یک لحظه (لطفاً صبر کنید)", // nieuw, nalezen
+    'w.terugkomen': "برگشتن", // nieuw, nalezen
+    'w.beloven': "قول دادن", // nieuw, nalezen
+    'w.prijs': "قیمت", // nieuw, nalezen
+    'w.levertijd': "زمان تحویل", // nieuw, nalezen
+    'w.vandaagnog': "همین امروز", // nieuw, nalezen
+    's.checkfirst.1': "یک لحظه، می‌پرسم.", // nieuw, nalezen
+    's.checkfirst.2': "مطمئن نیستم. هیچ قولی نمی‌دهم.", // nieuw, nalezen
+    's.checkfirst.3': "ممکن است کمی صبر کنید؟ زود برمی‌گردم.", // nieuw, nalezen
+    'c.checkfirst.q': "ممکن است همین امروز آماده شود؟", // nieuw, nalezen
+    'c.checkfirst.a': "مطمئن نیستم. از سرپرستم می‌پرسم.", // nieuw, nalezen
+    'c.checkfirst': "قولی نده که از آن مطمئن نیستی", // nieuw, nalezen
+    'c.checkfirst.b': "یک مشتری می‌پرسد: «امروز آماده است؟» یا «می‌توانم تخفیف بگیرم؟». مطمئن نیستی؟ پس بله نگو. بگو: «Een momentje, ik vraag het na.». از سرپرستت بپرس، و با جواب برگرد. بیشتر طول می‌کشد؟ باز هم برگرد، و بگو که هنوز داری می‌پرسی. یک قول اشتباه بیشتر از یک انتظار کوتاه دردسر درست می‌کند.", // nieuw, nalezen
+    'c.checkfirst.p': "می‌پرسم. زود برمی‌گردم.", // nieuw, nalezen
+    'c.checkfirst.s': "یک مشتری می‌پرسد آیا سفارشش فردا تحویل داده می‌شود. فکر می‌کنی بله، اما مطمئن نیستی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.checkfirst.o1': "می‌گویی که اول آن را می‌پرسی.", // nieuw, nalezen
+    'c.checkfirst.o2': "بله می‌گویی، تا مشتری راضی باشد.", // nieuw, nalezen
+    'c.checkfirst.o3': "نه می‌گویی، برای احتیاط.", // nieuw, nalezen
+    'c.checkfirst.w': "قولی که نمی‌توانی نگه داری، بعداً مشتری را عصبانی می‌کند. اول پرسیدن یک دقیقه وقت می‌برد و یک جواب درست می‌دهد.", // nieuw, nalezen
+    'l.complaint': "یک مشتری شکایت می‌کند", // nieuw, nalezen
+    'w.klagen': "شکایت کردن", // nieuw, nalezen
+    'w.excuses': "عذرخواهی", // nieuw, nalezen
+    'w.ontevreden': "ناراضی", // nieuw, nalezen
+    'w.vervelend': "ناخوشایند، آزاردهنده", // nieuw, nalezen
+    'w.agressief': "پرخاشگر", // nieuw, nalezen
+    'w.weglopen': "دور شدن، رفتن", // nieuw, nalezen
+    's.complaint.1': "متأسفم که این را می‌شنوم.", // nieuw, nalezen
+    's.complaint.2': "می‌فهمم که شما ناراضی هستید.", // nieuw, nalezen
+    's.complaint.3': "شکایتتان را به سرپرستم منتقل می‌کنم.", // nieuw, nalezen
+    'c.complaint.q': "این دیگر دومین بار است که اشتباه می‌شود!", // nieuw, nalezen
+    'c.complaint.a': "متأسفم. سرپرستم را صدا می‌کنم.", // nieuw, nalezen
+    'c.complaint': "شکایت دربارهٔ تو نیست", // nieuw, nalezen
+    'c.complaint.b': "مشتری عصبانی از مشکل عصبانی است، نه از تو. آرام بمان، گوش کن، و بگذار حرفش را تمام کند. بگو: «Wat vervelend voor u.». لازم نیست خودت آن را حل کنی: آن را به سرپرستت بگو. مشتری به تو فحش می‌دهد یا تهدیدت می‌کند؟ آن وقت می‌توانی دور شوی و کمک بیاوری. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.complaint.p': "سرپرستم را صدا می‌کنم.", // nieuw, nalezen
+    'c.complaint.s': "یک مشتری عصبانی است چون سفارشش دیر رسیده. با صدای بلند با تو حرف می‌زند. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.complaint.o1': "آرام می‌مانی، گوش می‌دهی، سرپرست را صدا می‌کنی.", // nieuw, nalezen
+    'c.complaint.o2': "تو هم با همان صدای بلند جوابش را می‌دهی.", // nieuw, nalezen
+    'c.complaint.o3': "بدون یک کلمه حرف می‌روی.", // nieuw, nalezen
+    'c.complaint.w': "گوش دادن بیشتر مشتری‌ها را آرام می‌کند. سرپرستت می‌تواند تصمیم بگیرد با مشکل چه کار شود.", // nieuw, nalezen
+    'l.athome': "در خانهٔ مشتری", // nieuw, nalezen
+    'w.binnenkomen': "داخل آمدن", // nieuw, nalezen
+    'w.overschoen': "روکفشی", // nieuw, nalezen
+    'w.woonkamer': "اتاق نشیمن", // nieuw, nalezen
+    'w.stofzuigen': "جارو برقی کشیدن", // nieuw, nalezen
+    'w.stof': "گرد و خاک", // nieuw, nalezen
+    'w.reparatie': "تعمیر", // nieuw, nalezen
+    's.athome.1': "می‌توانم بیایم داخل؟", // nieuw, nalezen
+    's.athome.2': "یک لحظه روکفشی می‌پوشم.", // nieuw, nalezen
+    's.athome.3': "کارم تمام شد. لطفاً برگهٔ کار را امضا می‌کنید؟", // nieuw, nalezen
+    'c.athome.q': "چقدر دیگر طول می‌کشد؟", // nieuw, nalezen
+    'c.athome.a': "حدود یک ساعت. بعد همه‌چیز را مرتب جمع می‌کنم.", // nieuw, nalezen
+    'c.athome': "در خانهٔ مشتری، تو مهمانی", // nieuw, nalezen
+    'c.athome.b': "در خانهٔ کسی کار می‌کنی، مثلاً برای تعمیر، تمیزکاری، تحویل یا مراقبت؟ زنگ در را بزن، و بگو کی هستی و از کدام شرکت آمده‌ای. اگر خواستند، کارتت را نشان بده. بپرس وسایلت را کجا می‌توانی بگذاری. جا را تمیز نگه دار، و بدون اجازه به اتاق‌های دیگر نرو. وقتی کارت تمام شد، نشان بده چه کار کردی، و خداحافظی کن. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.athome.p': "صبح بخیر، برای تعمیر آمده‌ام.", // nieuw, nalezen
+    'c.athome.s': "داری در آشپزخانهٔ یک مشتری چیزی را تعمیر می‌کنی. باید به دستشویی بروی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.athome.o1': "مؤدبانه اجازه می‌خواهی از آن استفاده کنی.", // nieuw, nalezen
+    'c.athome.o2': "خودت دنبال دستشویی می‌گردی.", // nieuw, nalezen
+    'c.athome.o3': "صبر می‌کنی تا دوباره به ون شرکت برگردی.", // nieuw, nalezen
+    'c.athome.w': "آنجا خانهٔ آن‌هاست. اول پرسیدن مؤدبانه است، و بیشتر مشتری‌ها بله می‌گویند.", // nieuw, nalezen
   },
 };
 

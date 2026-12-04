@@ -5329,6 +5329,129 @@ const t: CultureTranslation = {
     'c.askwhy.o2': "Nu spui nimic și te plângi colegilor.", // nieuw, nalezen
     'c.askwhy.o3': "Spui: „E o idee proastă.”", // nieuw, nalezen
     'c.askwhy.w': "O întrebare calmă primește un răspuns. Plângerile la colegi nu schimbă nimic, iar șeful nu știe ce crezi.", // nieuw, nalezen
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.lastday': "Ultima ta zi de lucru", // nieuw, nalezen
+    'w.inleveren': "a preda (a da înapoi)", // nieuw, nalezen
+    'w.laatstewerkdag': "ultima zi de lucru", // nieuw, nalezen
+    'w.ontvangstbewijs': "dovada de primire (o hârtie care arată că ai dat ceva înapoi)", // nieuw, nalezen
+    'w.spullen': "lucrurile", // nieuw, nalezen
+    'w.samenwerking': "colaborarea", // nieuw, nalezen
+    'w.missen': "a-ți fi dor (de cineva)", // nieuw, nalezen
+    's.lastday.1': "Unde trebuie să predau cardul și hainele de lucru?", // nieuw, nalezen
+    's.lastday.2': "Mulțumesc pentru colaborarea frumoasă.", // nieuw, nalezen
+    's.lastday.3': "Primesc garanția înapoi?", // nieuw, nalezen
+    'c.lastday.q': "Azi e ultima ta zi de lucru, nu?", // nieuw, nalezen
+    'c.lastday.a': "Da. O să-mi fie dor de voi toți!", // nieuw, nalezen
+    'c.lastday': "Ultima zi: predă lucrurile și ia-ți rămas-bun", // nieuw, nalezen
+    'c.lastday.b': "În ultima zi, predă ce aparține firmei: cardul, cheile, hainele de lucru și uneltele. Cere o dovadă de primire (ontvangstbewijs) sau un e-mail scurt că totul a fost predat. Ai plătit o garanție (borg)? Întreabă când o primești înapoi. Ia-ți rămas-bun de la colegi și de la șef. Un scurt „mulțumesc” lasă o amintire bună, iar mai târziu s-ar putea să ai nevoie de o referință. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.lastday.p': "Pot primi o dovadă că am predat tot?", // nieuw, nalezen
+    'c.lastday.s': "E ultima ta zi. Predai cheile și hainele de lucru. Nimeni nu scrie nimic. Ce faci?", // nieuw, nalezen
+    'c.lastday.o1': "Ceri o dovadă sau un e-mail scurt.", // nieuw, nalezen
+    'c.lastday.o2': "Nimic: o să-și amintească ei.", // nieuw, nalezen
+    'c.lastday.o3': "Păstrezi hainele până ți le cer.", // nieuw, nalezen
+    'c.lastday.w': "Uneori firma spune mai târziu că lipsește ceva și îți oprește bani din ultimul salariu. O dovadă de primire arată că ai predat tot.", // nieuw, nalezen
+    'l.photo': "Arată asta cu o poză", // nieuw, nalezen
+    'w.fotomaken': "a face o poză", // nieuw, nalezen
+    'w.beschadiging': "stricăciunea", // nieuw, nalezen
+    'w.knipperen': "a clipi (o lumină)", // nieuw, nalezen
+    'w.wazig': "neclar (nu e clar)", // nieuw, nalezen
+    'w.scheur': "crăpătura, ruptura", // nieuw, nalezen
+    'w.vastleggen': "a înregistra (ca să nu se uite)", // nieuw, nalezen
+    's.photo.1': "Fac o poză la stricăciune.", // nieuw, nalezen
+    's.photo.2': "Poza e neclară. Mai fac una.", // nieuw, nalezen
+    's.photo.3': "Am voie să fac poze aici?", // nieuw, nalezen
+    'c.photo.q': "Ce nu e în regulă cu utilajul?", // nieuw, nalezen
+    'c.photo.a': "Beculețul ăsta clipește. Îți trimit o poză.", // nieuw, nalezen
+    'c.photo': "Arată problema cu o poză", // nieuw, nalezen
+    'c.photo.b': "Ceva e stricat sau deteriorat și e greu de explicat în olandeză? Fă o poză și trimite-o șefului, cu o propoziție scurtă: ce și unde. Întreabă mai întâi dacă ai voie să faci poze. În unele locuri nu ai voie, de exemplu unde sunt pacienți, copii sau produse secrete. Nu fotografia niciodată o persoană fără să întrebi. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.photo.p': "Îți trimit o poză cu problema.", // nieuw, nalezen
+    'c.photo.s': "Vine o livrare cu o cutie stricată. Șeful tău nu e acolo. Ce faci?", // nieuw, nalezen
+    'c.photo.o1': "Faci o poză și o trimiți șefului.", // nieuw, nalezen
+    'c.photo.o2': "Arunci cutia stricată.", // nieuw, nalezen
+    'c.photo.o3': "Aștepți până te întreabă șeful.", // nieuw, nalezen
+    'c.photo.w': "O poză arată imediat ce nu e în regulă. Șeful poate decide repede, iar poza arată că stricăciunea era deja acolo la livrare.", // nieuw, nalezen
+    // "Klanten helpen" (u.customers, 4 December 2026).
+    'u.customers': "Să ajuți clienții", // nieuw, nalezen
+    'l.greetvisitor': "Un vizitator te întreabă ceva", // nieuw, nalezen
+    'w.wegwijzen': "a arăta drumul", // nieuw, nalezen
+    'w.aanspreken': "a se adresa (cuiva)", // nieuw, nalezen
+    'w.rechtdoor': "drept înainte", // nieuw, nalezen
+    'w.linksaf': "la stânga", // nieuw, nalezen
+    'w.rechtsaf': "la dreapta", // nieuw, nalezen
+    'w.verdwalen': "a se rătăci", // nieuw, nalezen
+    's.greetvisitor.1': "Bună dimineața, vă pot ajuta?", // nieuw, nalezen
+    's.greetvisitor.2': "Liftul e acolo, la capătul holului.", // nieuw, nalezen
+    's.greetvisitor.3': "Nu știu. Vă rog să întrebați la recepție.", // nieuw, nalezen
+    'c.greetvisitor.q': "Scuzați-mă, unde e sala de ședințe?", // nieuw, nalezen
+    'c.greetvisitor.a': "La etajul doi. Luați liftul și apoi faceți la stânga.", // nieuw, nalezen
+    'c.greetvisitor': "Un vizitator te întreabă de drum", // nieuw, nalezen
+    'c.greetvisitor.b': "Clienții și vizitatorii întreabă adesea prima persoană pe care o văd, și când faci curat, construiești sau livrezi. Oprește-te o clipă, uită-te la persoana respectivă și salut-o. Știi drumul? Spune-l în pași scurți: „Rechtdoor, dan linksaf.” Nu știi? Spune asta și trimite persoana la cineva care știe: la recepție, la ghișeu sau la un coleg. Spune „u” clienților și vizitatorilor, dacă nu te roagă să spui „je”.", // nieuw, nalezen
+    'c.greetvisitor.p': "Nu știu, dar la recepție vă pot ajuta.", // nieuw, nalezen
+    'c.greetvisitor.s': "Faci curat în holul unui birou. Un vizitator te întreabă unde e sala de ședințe. Nu știi. Ce faci?", // nieuw, nalezen
+    'c.greetvisitor.o1': "Spui că nu știi și îl trimiți la recepție.", // nieuw, nalezen
+    'c.greetvisitor.o2': "Lucrezi mai departe și te faci că n-ai auzit.", // nieuw, nalezen
+    'c.greetvisitor.o3': "Arăți spre o ușă și speri că e cea bună.", // nieuw, nalezen
+    'c.greetvisitor.w': "Un răspuns scurt și sincer și o persoană care știe îl ajută cel mai mult pe vizitator. Dacă ghicești, îl poți trimite în direcția greșită.", // nieuw, nalezen
+    'l.checkfirst': "Nu știi sigur? Verifică mai întâi", // nieuw, nalezen
+    'w.momentje': "un moment", // nieuw, nalezen
+    'w.terugkomen': "a reveni", // nieuw, nalezen
+    'w.beloven': "a promite", // nieuw, nalezen
+    'w.prijs': "prețul", // nieuw, nalezen
+    'w.levertijd': "termenul de livrare", // nieuw, nalezen
+    'w.vandaagnog': "chiar azi", // nieuw, nalezen
+    's.checkfirst.1': "Un moment, mă interesez.", // nieuw, nalezen
+    's.checkfirst.2': "Nu știu sigur. Nu promit nimic.", // nieuw, nalezen
+    's.checkfirst.3': "Puteți aștepta puțin? Mă întorc imediat.", // nieuw, nalezen
+    'c.checkfirst.q': "Poate fi gata chiar azi?", // nieuw, nalezen
+    'c.checkfirst.a': "Nu știu sigur. Îl întreb pe șeful meu.", // nieuw, nalezen
+    'c.checkfirst': "Nu promite ce nu știi sigur", // nieuw, nalezen
+    'c.checkfirst.b': "Un client întreabă: „E gata azi?” sau „Pot primi o reducere?” Nu știi sigur? Atunci nu spune „da”. Spune: „Een momentje, ik vraag het na.” Întreabă-l pe șef și revino cu răspunsul. Durează mai mult? Revino oricum și spune că încă verifici. O promisiune greșită face mai multe probleme decât o așteptare scurtă.", // nieuw, nalezen
+    'c.checkfirst.p': "Mă interesez. Mă întorc imediat.", // nieuw, nalezen
+    'c.checkfirst.s': "Un client întreabă dacă comanda lui poate fi livrată mâine. Crezi că da, dar nu știi sigur. Ce faci?", // nieuw, nalezen
+    'c.checkfirst.o1': "Spui că verifici mai întâi.", // nieuw, nalezen
+    'c.checkfirst.o2': "Spui „da”, ca să fie clientul mulțumit.", // nieuw, nalezen
+    'c.checkfirst.o3': "Spui „nu”, ca să nu riști.", // nieuw, nalezen
+    'c.checkfirst.w': "O promisiune pe care n-o poți ține îl supără pe client mai târziu. Verificarea durează un minut și dă un răspuns adevărat.", // nieuw, nalezen
+    'l.complaint': "Un client se plânge", // nieuw, nalezen
+    'w.klagen': "a se plânge", // nieuw, nalezen
+    'w.excuses': "scuzele", // nieuw, nalezen
+    'w.ontevreden': "nemulțumit", // nieuw, nalezen
+    'w.vervelend': "neplăcut", // nieuw, nalezen
+    'w.agressief': "agresiv", // nieuw, nalezen
+    'w.weglopen': "a pleca", // nieuw, nalezen
+    's.complaint.1': "Ce neplăcut pentru dumneavoastră.", // nieuw, nalezen
+    's.complaint.2': "Înțeleg nemulțumirea dumneavoastră.", // nieuw, nalezen
+    's.complaint.3': "Îi transmit reclamația dumneavoastră șefului meu.", // nieuw, nalezen
+    'c.complaint.q': "E deja a doua oară când ceva merge prost!", // nieuw, nalezen
+    'c.complaint.a': "Ce neplăcut. Îl chem pe șeful meu.", // nieuw, nalezen
+    'c.complaint': "Reclamația nu e despre tine", // nieuw, nalezen
+    'c.complaint.b': "Un client furios e supărat pe problemă, nu pe tine. Păstrează-ți calmul, ascultă și lasă-l să termine. Spune: „Wat vervelend voor u.” Nu trebuie să rezolvi tu problema: transmite-o șefului. Un client te înjură sau te amenință? Atunci poți să pleci și să chemi ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.complaint.p': "Îl chem pe șeful meu.", // nieuw, nalezen
+    'c.complaint.s': "O clientă e supărată pentru că livrarea ei întârzie. Vorbește tare cu tine. Ce faci?", // nieuw, nalezen
+    'c.complaint.o1': "Asculți calm și îl chemi pe șef.", // nieuw, nalezen
+    'c.complaint.o2': "Îi răspunzi la fel de tare.", // nieuw, nalezen
+    'c.complaint.o3': "Pleci fără să spui nimic.", // nieuw, nalezen
+    'c.complaint.w': "Ascultarea îi calmează pe cei mai mulți clienți. Șeful poate decide ce e de făcut cu problema.", // nieuw, nalezen
+    'l.athome': "Acasă la client", // nieuw, nalezen
+    'w.binnenkomen': "a intra", // nieuw, nalezen
+    'w.overschoen': "botoșelul (pentru pantofi)", // nieuw, nalezen
+    'w.woonkamer': "sufrageria", // nieuw, nalezen
+    'w.stofzuigen': "a da cu aspiratorul", // nieuw, nalezen
+    'w.stof': "praful", // nieuw, nalezen
+    'w.reparatie': "reparația", // nieuw, nalezen
+    's.athome.1': "Pot să intru?", // nieuw, nalezen
+    's.athome.2': "Îmi pun repede botoșei.", // nieuw, nalezen
+    's.athome.3': "Am terminat. Vreți să semnați fișa de lucru?", // nieuw, nalezen
+    'c.athome.q': "Cât mai durează?", // nieuw, nalezen
+    'c.athome.a': "Cam o oră. După aceea strâng totul frumos.", // nieuw, nalezen
+    'c.athome': "Acasă la client ești musafir", // nieuw, nalezen
+    'c.athome.b': "Lucrezi în casa cuiva, de exemplu ca să repari, să faci curat, să livrezi sau să îngrijești? Sună la ușă și spune cine ești și de la ce firmă vii. Arată-ți cardul dacă ți-l cer. Întreabă unde îți poți pune lucrurile. Păstrează locul curat și nu intra în alte camere fără să întrebi. Când ai terminat, arată ce ai făcut și ia-ți la revedere. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.athome.p': "Bună dimineața, am venit pentru reparație.", // nieuw, nalezen
+    'c.athome.s': "Repari ceva în bucătăria unui client. Trebuie să mergi la toaletă. Ce faci?", // nieuw, nalezen
+    'c.athome.o1': "Întrebi politicos dacă o poți folosi.", // nieuw, nalezen
+    'c.athome.o2': "Cauți toaleta fără să întrebi.", // nieuw, nalezen
+    'c.athome.o3': "Aștepți până ajungi înapoi la dubă.", // nieuw, nalezen
+    'c.athome.w': "E casa lor. E politicos să întrebi mai întâi, și cei mai mulți clienți spun „da”.", // nieuw, nalezen
   },
 };
 

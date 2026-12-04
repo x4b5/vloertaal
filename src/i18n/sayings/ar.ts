@@ -148,6 +148,61 @@ const t: CultureTranslation = {
     'zg.eindjes.o2': 'لا تستطيع أن تربط حذاءها.',
     'zg.eindjes.o3': 'هي تتعلم الخياطة.',
     'zg.eindjes.w': { m: 'كثير من الناس يعرفون هذا. عندك مشاكل مالية؟ اطلب المساعدة مبكراً، مثلاً من البلدية (gemeente).', f: 'كثير من الناس يعرفون هذا. عندك مشاكل مالية؟ اطلبي المساعدة مبكراً، مثلاً من البلدية (gemeente).' },
+    // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
+    'l.busyday': "عندما يزيد ضغط العمل", // nieuw, nalezen
+    'w.tandje': "يعمل أسرع قليلاً", // nieuw, nalezen
+    'w.tandje.lit': "يضيف سنّاً صغيرة (من ترس)", // nieuw, nalezen
+    'w.uitdehand': "يخرج عن السيطرة", // nieuw, nalezen
+    'w.uitdehand.lit': "يمشي خارج اليد", // nieuw, nalezen
+    'w.schakelen': "يتكيّف بسرعة مع شيء جديد", // nieuw, nalezen
+    'w.schakelen.lit': "يبدّل الغيار بسرعة", // nieuw, nalezen
+    'w.rolletjes': "يسير بسلاسة", // nieuw, nalezen
+    'w.rolletjes.lit': "يمشي على عجلات صغيرة", // nieuw, nalezen
+    'w.kantjes': "يعمل أقل ما يمكن", // nieuw, nalezen
+    'w.kantjes.lit': "يمشي الحوافّ الصغيرة عنه", // nieuw, nalezen
+    'w.klokrond': "طوال النهار وطوال الليل", // nieuw, nalezen
+    'w.klokrond.lit': "الساعة دورةً كاملة", // nieuw, nalezen
+    's.busyday.1': "يجب أن نعمل أسرع قليلاً.", // nieuw, nalezen
+    's.busyday.2': "الوضع يخرج عن السيطرة. أحتاج إلى مساعدة.", // nieuw, nalezen
+    's.busyday.3': "لحسن الحظ، كل شيء يسير بسلاسة من جديد.", // nieuw, nalezen
+    'c.busyday.q': { m: "تغيّر جدول العمل. هل يمكنك أن تتكيّف بسرعة؟", f: "تغيّر جدول العمل. هل يمكنك أن تتكيّفي بسرعة؟", x: "تغيّر جدول العمل. هل التكيّف بسرعة ممكن؟" }, // nieuw, nalezen
+    'c.busyday.a': "نعم، طبعاً. ماذا يجب أن أفعل أولاً الآن؟", // nieuw, nalezen
+    'c.busyday': "أمثال لأوقات الضغط", // nieuw, nalezen
+    'c.busyday.b': { m: "عندما يكون العمل كثيراً، تسمع غالباً أمثالاً عن السرعة. «Een tandje bijzetten» يعني: العمل أسرع قليلاً. «Het loopt uit de hand» يعني: الوضع يخرج عن السيطرة. هل الأمر كثير عليك؟ قل ذلك في الوقت المناسب. العمل الأسرع يجب ألّا يجعل العمل أقل أماناً أبداً.", f: "عندما يكون العمل كثيراً، تسمعين غالباً أمثالاً عن السرعة. «Een tandje bijzetten» يعني: العمل أسرع قليلاً. «Het loopt uit de hand» يعني: الوضع يخرج عن السيطرة. هل الأمر كثير عليكِ؟ قولي ذلك في الوقت المناسب. العمل الأسرع يجب ألّا يجعل العمل أقل أماناً أبداً.", x: "عندما يكون العمل كثيراً، تُسمع غالباً أمثال عن السرعة. «Een tandje bijzetten» يعني: العمل أسرع قليلاً. «Het loopt uit de hand» يعني: الوضع يخرج عن السيطرة. هل الأمر أكثر من اللازم؟ يجب قول ذلك في الوقت المناسب. العمل الأسرع يجب ألّا يجعل العمل أقل أماناً أبداً." }, // nieuw, nalezen
+    'c.busyday.p': "صار الأمر كثيراً جداً. هل يمكنك أن تساعدني؟", // nieuw, nalezen
+    'c.busyday.s': "مشرفتك تقول: «We moeten een tandje bijzetten.» (حرفياً: يجب أن نضيف سنّاً صغيرة.) ماذا تقصد؟", // nieuw, nalezen
+    'c.busyday.o1': "يجب أن نعمل أسرع قليلاً.", // nieuw, nalezen
+    'c.busyday.o2': "يجب أن نصلح آلة.", // nieuw, nalezen
+    'c.busyday.o3': "يمكننا أن نذهب إلى البيت مبكراً.", // nieuw, nalezen
+    'c.busyday.w': "«Een tandje bijzetten» يأتي من تروس الآلة أو الدراجة. يعني: الإسراع قليلاً.", // nieuw, nalezen
+    'c.busyday.a.why': "استعداد للتغيير، وسؤال عمّا يأتي أولاً.", // nieuw, nalezen
+    'l.oops': "عندما يحدث خطأ", // nieuw, nalezen
+    'w.steekje': "يرتكب خطأً صغيراً", // nieuw, nalezen
+    'w.steekje.lit': "يُسقط غرزة صغيرة", // nieuw, nalezen
+    'w.zand': "لننسَ الأمر، هو مغفور", // nieuw, nalezen
+    'w.zand.lit': "رمل فوقه", // nieuw, nalezen
+    'w.mand': "يُكشف أمره (كذبة أو حيلة)", // nieuw, nalezen
+    'w.mand.lit': "يسقط من خلال السلّة", // nieuw, nalezen
+    'w.koppen': "يتكلّمون معاً ليجدوا حلاً", // nieuw, nalezen
+    'w.koppen.lit': "يضعون الرؤوس معاً", // nieuw, nalezen
+    'w.boekje': "يفعل أكثر مما يُسمح له", // nieuw, nalezen
+    'w.boekje.lit': "يخرج خارج دفتره الصغير", // nieuw, nalezen
+    'w.puinruimen': "يصلح الفوضى (غالباً فوضى سبّبها شخص آخر)", // nieuw, nalezen
+    'w.puinruimen.lit': "يزيل الركام", // nieuw, nalezen
+    's.oops.1': "عذراً، ارتكبت خطأً صغيراً.", // nieuw, nalezen
+    's.oops.2': "لنتكلّم معاً لنجد حلاً.", // nieuw, nalezen
+    's.oops.3': "لا يُسمح لي بذلك. عندها أفعل أكثر مما يُسمح لي.", // nieuw, nalezen
+    'c.oops.q': "انتهى الأمر على خير. لننسَ الأمر!", // nieuw, nalezen
+    'c.oops.a': "شكراً. في المرة القادمة سأنتبه أكثر.", // nieuw, nalezen
+    'c.oops': "بعد الخطأ: «zand erover»", // nieuw, nalezen
+    'c.oops.b': { m: "الجميع يخطئون في العمل. قل ذلك فوراً، واعتذر. غالباً يكون الجواب مثلاً: «Zand erover.» (رمل فوقه.) هذا يعني: الأمر مغفور، لننسَه. «Een steekje laten vallen» يعني: ارتكاب خطأ صغير. الخطأ ليس عيباً هنا. إخفاؤه أسوأ.", f: "الجميع يخطئون في العمل. قولي ذلك فوراً، واعتذري. غالباً يكون الجواب مثلاً: «Zand erover.» (رمل فوقه.) هذا يعني: الأمر مغفور، لننسَه. «Een steekje laten vallen» يعني: ارتكاب خطأ صغير. الخطأ ليس عيباً هنا. إخفاؤه أسوأ.", x: "الجميع يخطئون في العمل. الأفضل قول ذلك فوراً، والاعتذار. غالباً يكون الجواب مثلاً: «Zand erover.» (رمل فوقه.) هذا يعني: الأمر مغفور، لننسَه. «Een steekje laten vallen» يعني: ارتكاب خطأ صغير. الخطأ ليس عيباً هنا. إخفاؤه أسوأ." }, // nieuw, nalezen
+    'c.oops.p': "عذراً، كان هذا خطئي.", // nieuw, nalezen
+    'c.oops.s': { m: "أخطأتَ واعتذرتَ. مشرفتك تقول: «Zand erover.» (حرفياً: رمل فوقه.) ماذا تقصد؟", f: "أخطأتِ واعتذرتِ. مشرفتك تقول: «Zand erover.» (حرفياً: رمل فوقه.) ماذا تقصد؟", x: "حدث خطأ، وتمّ الاعتذار. المشرفة تقول: «Zand erover.» (حرفياً: رمل فوقه.) ماذا تقصد؟" }, // nieuw, nalezen
+    'c.oops.o1': "الأمر مغفور، لننسَه.", // nieuw, nalezen
+    'c.oops.o2': { m: "يجب أن تكنس الأرض.", f: "يجب أن تكنسي الأرض.", x: "يجب كنس الأرض." }, // nieuw, nalezen
+    'c.oops.o3': "ما زالت غاضبة منك.", // nieuw, nalezen
+    'c.oops.w': "«Zand erover» يعني: لن نتكلّم عن الأمر بعد الآن. خطؤك مغفور.", // nieuw, nalezen
+    'c.oops.a.why': "شكر، ووعد بالانتباه أكثر.", // nieuw, nalezen
   },
 };
 export default t;

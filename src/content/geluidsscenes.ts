@@ -460,7 +460,10 @@ export const geluidsscenes: Geluidsscene[] = [
     id: 'g.productie.dienst',
     sector: 'production',
     titel: 'Je dienst aan band twee',
-    naUnit: 'u.numbers',
+    // After "Rekenen: tijd, geld, maten" (u.numbers) until 4 December 2026; with the basis units appended at the
+    // end of the path, u.numbers fell just before its middle, so the scene moved one unit on: after
+    // "Slimme apps en AI" (u.ai), right behind u.numbers in the path.
+    naUnit: 'u.ai',
     beurten: [
       { wie: 'henk', nl: 'Goedemiddag. Jij staat vandaag aan band twee.' },
       { wie: 'henk', nl: 'De pauze is om kwart over zes. Die duurt een half uur.' },
