@@ -330,6 +330,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "دربارهٔ فورم پرسیده شد: تقریباً، و اینکه کجا امضا کنید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.voicemail.a.why': "نام و نمبر تان خواسته شد: نام تان، و خواهش دوباره زنگ زدن.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.dentist.a.why': "دربارهٔ آخرین مراجعه پرسیده شد: چه وقت، و یک معاینه می‌خواهید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "جای کار خود را جمع و جور کرده‌ام.", // nieuw, nalezen
+    's.handover.3.past': "به سرپرست گفته‌ام که کارم تمام است.", // nieuw, nalezen
+    's.checklist.1.past': "همه چیز را در چک‌لست نشانی کرده‌ام.", // nieuw, nalezen
+    's.workorder.3.past': "سامان را آماده گذاشته‌ام.", // nieuw, nalezen
+    's.parcel.1.past': "هر بسته را سکن کرده‌ام.", // nieuw, nalezen
+    's.faults.1.past': "خرابی را گزارش داده‌ام.", // nieuw, nalezen
+    's.report.1.past': "از حادثه یک گزارش نوشته‌ام.", // nieuw, nalezen
+    's.observing.3.past': "آن را در دوسیهٔ مراقبت نوشته‌ام.", // nieuw, nalezen
+    's.privacy.2.past': "به نرس خبر داده‌ام.", // nieuw, nalezen
+    's.sick.3.past': "به داکتر زنگ زده‌ام.", // nieuw, nalezen
+    's.illness.1.past': "زنگ زده‌ام که مریض هستم.", // nieuw, nalezen
+    's.service.3.past': "میز را جمع کرده‌ام.", // nieuw, nalezen
+    's.rounds.3.past': "صابون را دوباره پر کرده‌ام.", // nieuw, nalezen
+    's.plantround.3.past': "مقدار را یادداشت کرده‌ام.", // nieuw, nalezen
+    's.hours.2.past': "امروز هشت ساعت کار کرده‌ام.", // nieuw, nalezen
+    's.bike.1.past': "با بایسکل به کار رفته‌ام.", // nieuw, nalezen
+    's.carpool.3.past': "در ایستگاه پایین شده‌ام.", // nieuw, nalezen
+    's.hours.1.past': "ساعت هفت و نیم (۷:۳۰) شروع کردم.", // nieuw, nalezen
   },
 };
 

@@ -484,6 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Сега наизуст: как беше на нидерландски?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Думи отпреди 2 седмици или повече: още помниш {n} от {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Глаголът е на място 2.', // nieuw, nalezen // nagelezen AI 28 nov
+    pastRule: 'Готово: heb или ben на място 2, глаголът накрая.', // nieuw, nalezen
     playPoints: 'Точки', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Всички твои точки', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Атмосфера', // nieuw, nalezen // nagelezen AI 28 nov
@@ -539,6 +540,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'Слушай на работа', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'Има шум, като на работа. Слушай. После идват въпросите.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'Сложи отбелязаната дума в началото', // nieuw, nalezen // nagelezen AI 28 nov
+    buildPast: 'Готово! Кажи, че е готово', // nieuw, nalezen
     bridgeTitle: 'Правилата в работата', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'Вече знаеш много нидерландски. Искаш ли да научиш и правилата в работата? Тогава всичко е на нидерландски.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'Да, покажи', // nieuw, nalezen // nagelezen AI 28 nov

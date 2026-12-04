@@ -330,6 +330,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "Nach dem Formular gefragt: fast fertig, und wo man unterschreibt.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "Um Name und Nummer gebeten: der Name, und die Bitte um Rückruf.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Nach dem letzten Besuch gefragt: wann, und die Bitte um eine Kontrolle.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "Ich habe meinen Platz aufgeräumt.", // nieuw, nalezen
+    's.handover.3.past': "Ich habe mich beim Vorgesetzten abgemeldet.", // nieuw, nalezen
+    's.checklist.1.past': "Ich habe alles auf der Checkliste abgehakt.", // nieuw, nalezen
+    's.workorder.3.past': "Ich habe das Material bereitgelegt.", // nieuw, nalezen
+    's.parcel.1.past': "Ich habe jedes Paket gescannt.", // nieuw, nalezen
+    's.faults.1.past': "Ich habe die Störung gemeldet.", // nieuw, nalezen
+    's.report.1.past': "Ich habe einen Bericht über den Vorfall geschrieben.", // nieuw, nalezen
+    's.observing.3.past': "Ich habe es in die Pflegeakte geschrieben.", // nieuw, nalezen
+    's.privacy.2.past': "Ich habe es an die Pflegefachkraft weitergegeben.", // nieuw, nalezen
+    's.sick.3.past': "Ich habe den Arzt angerufen.", // nieuw, nalezen
+    's.illness.1.past': "Ich habe mich krank gemeldet.", // nieuw, nalezen
+    's.service.3.past': "Ich habe den Tisch abgeräumt.", // nieuw, nalezen
+    's.rounds.3.past': "Ich habe die Seife nachgefüllt.", // nieuw, nalezen
+    's.plantround.3.past': "Ich habe den Wert aufgeschrieben.", // nieuw, nalezen
+    's.hours.2.past': "Ich habe heute acht Stunden gearbeitet.", // nieuw, nalezen
+    's.bike.1.past': "Ich bin mit dem Fahrrad zur Arbeit gefahren.", // nieuw, nalezen
+    's.carpool.3.past': "Ich bin am Bahnhof ausgestiegen.", // nieuw, nalezen
+    's.hours.1.past': "Ich habe um halb acht (7:30) angefangen.", // nieuw, nalezen
   },
 };
 

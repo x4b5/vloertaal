@@ -329,6 +329,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "Te preguntan por el formulario: casi, y dónde firmar.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "Te piden tu nombre y tu número: tu nombre, y que te devuelvan la llamada.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Te preguntan por tu última visita: cuándo, y pides una revisión.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "He recogido mi sitio.", // nieuw, nalezen
+    's.handover.3.past': "He avisado al encargado de que he terminado.", // nieuw, nalezen
+    's.checklist.1.past': "He marcado todo en la lista de control.", // nieuw, nalezen
+    's.workorder.3.past': "He preparado el material.", // nieuw, nalezen
+    's.parcel.1.past': "He escaneado cada paquete.", // nieuw, nalezen
+    's.faults.1.past': "He avisado de la avería.", // nieuw, nalezen
+    's.report.1.past': "He escrito un informe del incidente.", // nieuw, nalezen
+    's.observing.3.past': "Lo he escrito en el expediente de cuidados.", // nieuw, nalezen
+    's.privacy.2.past': "Se lo he comunicado a la enfermera.", // nieuw, nalezen
+    's.sick.3.past': "He llamado al médico.", // nieuw, nalezen
+    's.illness.1.past': { m: "He llamado para avisar de que estoy enfermo.", f: "He llamado para avisar de que estoy enferma.", x: "He llamado para avisar de que me encuentro mal." }, // nieuw, nalezen
+    's.service.3.past': "He recogido la mesa.", // nieuw, nalezen
+    's.rounds.3.past': "He rellenado el jabón.", // nieuw, nalezen
+    's.plantround.3.past': "He apuntado el valor.", // nieuw, nalezen
+    's.hours.2.past': "Hoy he trabajado ocho horas.", // nieuw, nalezen
+    's.bike.1.past': "He venido al trabajo en bicicleta.", // nieuw, nalezen
+    's.carpool.3.past': "Me he bajado en la estación.", // nieuw, nalezen
+    's.hours.1.past': "Empecé a las siete y media (7:30).", // nieuw, nalezen
   },
 };
 

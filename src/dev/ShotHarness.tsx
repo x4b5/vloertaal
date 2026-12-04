@@ -29,7 +29,7 @@ import { getHelpLanguage } from '../i18n';
 import { GenderScreen } from '../components/Gender';
 import type { Gender, LangCode } from '../i18n/types';
 import { allLessons, allReplies } from '../content/curriculum';
-import { buildLesson, buildTiles, buildRuleLesson, forRetry, frontExercise, frontSource, RULE_KINDS, workTurn, type Exercise, type RuleExercise, type RuleKind } from '../lib/exercises';
+import { buildLesson, buildTiles, buildRuleLesson, forRetry, frontExercise, frontSource, pastExercise, pastSource, RULE_KINDS, workTurn, type Exercise, type RuleExercise, type RuleKind } from '../lib/exercises';
 import { setQuietAudio } from '../lib/audio';
 import { setSpeakShotBrave, setSpeakShotChorus, setSpeakShotHeard, setSpeakShotPhase, setSpeakShotRefused, setSpeakShotThen, type ChorusState } from '../components/Speaking';
 import { createRng } from '../lib/random';
@@ -418,6 +418,9 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // "Zet het vooraan" (PROGRESSION.front): /?shot=front, the e-mail line "Ik verstuur de mail morgen.".
   const mail = findLesson('l.email')!.lesson;
   exercises.front = frontExercise(frontSource(mail)!, mail, createRng(3));
+  // "Zeg dat het klaar is" (PROGRESSION.past): /?shot=past, "Ik ruim mijn plek op." → "Ik heb mijn plek opgeruimd.".
+  const handover = findLesson('l.handover')!.lesson;
+  exercises.past = pastExercise(pastSource(handover)!, handover, createRng(3));
   // The shift chat: "Wanneer begint je dienst?" → "Morgen om zeven uur." (right), "Tot morgen!" (wrong).
   const coffee = findLesson('l.shift')!.lesson.dialogues![0];
   const byeReply = allReplies.find((r) => r.id === 'c.hello.a')!;

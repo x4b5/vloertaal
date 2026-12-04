@@ -484,6 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: "Hadda xusuustaada ka dheh: maxay ahayd Af-Holandiis?", // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: "Erayada 2 toddobaad ama ka badan ka hor: weli waxaad taqaanay {n} ka mid ah {m}.", // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: "Ficilku wuxuu ku jiraa booska 2aad.", // nieuw, nalezen // nagelezen AI 28 nov
+    pastRule: 'Dhammaad: heb ama ben meesha 2aad, falka dhammaadka.', // nieuw, nalezen
     playPoints: "Dhibco", // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: "Dhammaan dhibcahaaga", // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: "Jawiga", // nieuw, nalezen // nagelezen AI 28 nov
@@ -539,6 +540,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: "Ka dhegeyso shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: "Waxaa jira buuq, sida shaqada. Dhegeyso. Kadib su'aalaha ayaa imanaya.", // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: "Erayga calaamadsan hore u dhig", // nieuw, nalezen // nagelezen AI 28 nov
+    buildPast: 'Waa dhammaaday! Dheh in uu dhammaaday', // nieuw, nalezen
     bridgeTitle: "Xeerarka shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: "Hadda Af-Holandiis badan ayaad taqaan. Ma rabtaa inaad sidoo kale barato xeerarka shaqada? Markaas wax walba waa Af-Holandiis.", // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: "Haa, i tus", // nieuw, nalezen // nagelezen AI 28 nov

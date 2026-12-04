@@ -483,6 +483,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'الآن من الذاكرة: كيف كانت بالهولندية؟', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: { m: 'كلمات من قبل أسبوعين أو أكثر: ما زلتَ تعرف {n} من {m}.', f: 'كلمات من قبل أسبوعين أو أكثر: ما زلتِ تعرفين {n} من {m}.', x: 'كلمات من قبل أسبوعين أو أكثر: ما زالت {n} من {m} معروفة.' }, // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'الفعل في المكان الثاني.', // nieuw, nalezen // nagelezen AI 28 nov
+    pastRule: 'انتهى: heb أو ben في المكان الثاني، والفعل في النهاية.', // nieuw, nalezen
     playPoints: 'النقاط', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'كل نقاطك', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'الجو', // nieuw, nalezen // nagelezen AI 28 nov
@@ -538,6 +539,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: { m: 'استمع في مكان العمل', f: 'استمعي في مكان العمل', x: 'الاستماع في مكان العمل' }, // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: { m: 'هناك ضجيج كما في العمل. استمع، ثم تأتي الأسئلة.', f: 'هناك ضجيج كما في العمل. استمعي، ثم تأتي الأسئلة.', x: 'هناك ضجيج كما في العمل. الاستماع أولاً، ثم الأسئلة.' }, // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: { m: 'ضع الكلمة المُعلَّمة في البداية', f: 'ضعي الكلمة المُعلَّمة في البداية', x: 'الكلمة المُعلَّمة في البداية' }, // nieuw, nalezen // nagelezen AI 28 nov
+    buildPast: { m: 'انتهى! قل إنّ العمل انتهى', f: 'انتهى! قولي إنّ العمل انتهى', x: 'انتهى! التعبير عن أنّ العمل انتهى' }, // nieuw, nalezen
     bridgeTitle: 'قواعد العمل', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: { m: 'أنت تعرف الآن الكثير من الهولندية. هل تريد أن تتعلم قواعد العمل أيضاً؟ عندها يكون كل شيء بالهولندية.', f: 'أنتِ تعرفين الآن الكثير من الهولندية. هل تريدين أن تتعلمي قواعد العمل أيضاً؟ عندها يكون كل شيء بالهولندية.', x: 'هناك الآن معرفة جيدة بالهولندية. ما رأيك في تعلّم قواعد العمل أيضاً؟ عندها يكون كل شيء بالهولندية.' }, // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: { m: 'نعم، أرني', f: 'نعم، أريني', x: 'نعم، لنرَ ذلك' }, // nieuw, nalezen // nagelezen AI 28 nov

@@ -117,6 +117,6 @@ describe('the slider under the built sentence ("Make this sentence in Dutch")', 
     expect(exercises).toContain('voice={voiceFor(who)} speed={speed} />');
     const player = readFileSync('src/components/LessonPlayer.tsx', 'utf8');
     // Only where the slider is on screen: "Zet het vooraan" (front) has none, so its answer plays as it is.
-    expect(player).toContain("autoSpeak(sol.text, false, 'nl', voiceFor(who), ex.kind === 'build' && !ex.front ? getSpeakSpeed() : 1)");
+    expect(player).toContain("autoSpeak(sol.text, false, 'nl', voiceFor(who), ex.kind === 'build' && !ex.front && !ex.past ? getSpeakSpeed() : 1)");
   });
 });

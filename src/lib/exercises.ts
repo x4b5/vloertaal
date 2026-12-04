@@ -11,7 +11,7 @@ import { modelQuestion } from '../content/regels/zegHet';
 import type { ChatLine, Dialogue, Lesson, Sentence, Word } from '../content/types';
 import type { RuleStep } from '../content/regels/types';
 import { sameTiles, tokenize } from './answers';
-import { frontLine, type FrontLine } from '../content/patterns';
+import { frontLine, pastId, pastLine, type FrontLine, type PastLine } from '../content/patterns';
 import { type Access, lessonAllowed } from './access';
 import { createRng, sample, shuffle } from './random';
 import { hasPicture, looksAlike, samePicture } from './wordPicture';
@@ -37,8 +37,11 @@ export type Exercise =
    *  does not fit (allTiles), instead of three for each place. `front` ("Zet het vooraan",
    *  PROGRESSION.front): `sentence` is a course line with its time or place words first
    *  (src/content/patterns.ts; its id and meaning are the line's own), `front.nl` the line as the
-   *  learner knows it and `front.phrase` the words to put first. */
-  | { kind: 'build'; sentence: Sentence; tiles: string[]; salt?: number; audio?: true; all?: true; front?: FrontTask }
+   *  learner knows it and `front.phrase` the words to put first. `past` ("Zeg dat het klaar is",
+   *  PROGRESSION.past): `sentence` is a course line said as done (src/content/patterns.ts PAST_LINES;
+   *  its own id and meaning), `past.nl` the line as the learner knows it and `past.verb` its verb's
+   *  words, marked there. A lesson has one of the two at most. */
+  | { kind: 'build'; sentence: Sentence; tiles: string[]; salt?: number; audio?: true; all?: true; front?: FrontTask; past?: PastTask }
   /** Type what you hear. `options` (the word and two others): for a learner who reads only a
    *  non-Latin script, the same exercise becomes "hear and pick the written word" (see
    *  lib/writing.ts); without them it is always typed. `pick` (the first units, PROGRESSION.type):
@@ -91,6 +94,12 @@ export interface WorkTurn {
 export interface FrontTask {
   nl: string;
   phrase: string;
+}
+
+/** "Zeg dat het klaar is": the line as the learner knows it, and the words of its verb ("ruim", "op"). */
+export interface PastTask {
+  nl: string;
+  verb: string[];
 }
 
 /** The kinds of step of a rules lesson (src/content/regels/types.ts). */
@@ -741,6 +750,27 @@ export function frontSteps(nl: string, tiles: readonly string[], front: FrontTas
   return steps;
 }
 
+/**
+ * The words for each place of "Zeg dat het klaar is" (buildSteps, three at most), with the two
+ * choices that matter always among them: in place 2 "heb" beside "ben", and at the end the done
+ * form beside the verb as the learner knows it ("opgeruimd" beside "ruim"). Each takes the place
+ * of a wrong option, never the right one.
+ */
+export function pastSteps(nl: string, tiles: readonly string[], past: PastTask, salt = 0): string[][] {
+  const steps = buildSteps(nl, tiles, 3, salt).map((s) => [...s]);
+  const words = tokenize(nl);
+  const ensure = (i: number, w: string | undefined) => {
+    const step = steps[i];
+    if (!step || !w || step.some((x) => x.toLowerCase() === w.toLowerCase())) return;
+    const j = step.findIndex((x) => x.toLowerCase() !== words[i].toLowerCase());
+    if (j >= 0) step[j] = w;
+  };
+  const aux = words[1]?.toLowerCase();
+  ensure(1, aux === 'heb' ? 'ben' : aux === 'ben' ? 'heb' : undefined);
+  ensure(words.length - 1, past.verb[0]);
+  return steps;
+}
+
 /** A sentence built with all its tiles at once (PROGRESSION.buildAll): at most this many words, */
 export const ALL_MAX_WORDS = 6;
 /** and at most this many letters in all, so its tiles (each with a speaker) fit a phone of 360 px in three rows. */
@@ -1027,7 +1057,9 @@ export function buildRuleLesson(lesson: Lesson, opts: { seed?: number; review?: 
 // Horeca, Zorg and Winkel and "Werken via een uitzendbureau" (the same day, five topics more); front 47
 // and buildAll 48 since "Operator in de procesindustrie" (the same day, Productie's fourth). The early steps (4, 7, 10) count topics done,
 // so they stay: a learner has still had that many topics before each step.
-export const PROGRESSION = { pickDutch: 4, type: 4, chatHint: 4, audioBuild: 7, reverseChat: 10, front: 47, buildAll: 48 } as const;
+// past ("Zeg dat het klaar is", docs/verleden-tijd.md, 4 December 2026): from the same topic as
+// front. A lesson that could have both gets one of the two (pickPattern), so no lesson grows.
+export const PROGRESSION = { pickDutch: 4, type: 4, chatHint: 4, audioBuild: 7, reverseChat: 10, front: 47, past: 47, buildAll: 48 } as const;
 
 /** A line of a lesson that can be built: its sentences and the lines of its chats. */
 function linesOf(lesson: Lesson): Sentence[] {
@@ -1041,25 +1073,64 @@ function frontOf(line: Sentence): FrontLine | undefined {
 }
 
 /**
+ * A line of this lesson with a form of `of`, else one of the lessons before it on the learner's
+ * path (met before), chosen by the lesson (the same lesson, the same line). Undefined when there is none.
+ */
+function patternSource<T>(lesson: Lesson, sector: SectorChoice | undefined, of: (line: Sentence) => T | undefined): { line: Sentence; form: T } | undefined {
+  const own = linesOf(lesson).find((l) => of(l));
+  if (own) return { line: own, form: of(own)! };
+  const { main, other } = coursePlan(sector, 'taal');
+  const order = [...main, ...other].flatMap((u) => u.lessons);
+  const at = order.findIndex((l) => l.id === lesson.id);
+  const seen = new Set<string>();
+  const pool: { line: Sentence; form: T }[] = [];
+  for (const l of order.slice(0, Math.max(0, at))) {
+    for (const line of linesOf(l)) {
+      const form = seen.has(line.id) ? undefined : of(line);
+      if (form) { seen.add(line.id); pool.push({ line, form }); }
+    }
+  }
+  return pool.length ? pool[hashText(lesson.id) % pool.length] : undefined;
+}
+
+/**
  * The line for "Zet het vooraan" in this lesson (PROGRESSION.front): one of its own lines that has
  * a fronted form, else one of the lessons before it on the learner's path (met before), chosen
  * by the lesson (the same lesson, the same line). Undefined when there is none.
  */
 export function frontSource(lesson: Lesson, sector?: SectorChoice): { line: Sentence; front: FrontLine } | undefined {
-  const own = linesOf(lesson).find((l) => frontOf(l));
-  if (own) return { line: own, front: frontOf(own)! };
-  const { main, other } = coursePlan(sector, 'taal');
-  const order = [...main, ...other].flatMap((u) => u.lessons);
-  const at = order.findIndex((l) => l.id === lesson.id);
-  const seen = new Set<string>();
-  const pool: { line: Sentence; front: FrontLine }[] = [];
-  for (const l of order.slice(0, Math.max(0, at))) {
-    for (const line of linesOf(l)) {
-      const front = seen.has(line.id) ? undefined : frontOf(line);
-      if (front) { seen.add(line.id); pool.push({ line, front }); }
-    }
-  }
-  return pool.length ? pool[hashText(lesson.id) % pool.length] : undefined;
+  const src = patternSource(lesson, sector, frontOf);
+  return src && { line: src.line, front: src.form };
+}
+
+/** The done form of a line (patterns.ts PAST_LINES), when the line is the one it was written for. */
+function pastOf(line: Sentence): PastLine | undefined {
+  const p = pastLine(line.id);
+  if (!p) return undefined;
+  const words = tokenize(line.nl).map((w) => w.toLowerCase());
+  return p.verb.every((v) => words.includes(v)) ? p : undefined;
+}
+
+/**
+ * The line for "Zeg dat het klaar is" in this lesson (PROGRESSION.past): as frontSource, a line of
+ * its own with a done form, else one met before on the learner's path. Undefined when there is none.
+ */
+export function pastSource(lesson: Lesson, sector?: SectorChoice): { line: Sentence; past: PastLine } | undefined {
+  const src = patternSource(lesson, sector, pastOf);
+  return src && { line: src.line, past: src.form };
+}
+
+/**
+ * Which of the two patterns a lesson of the second half gets: "Zet het vooraan" or "Zeg dat het
+ * klaar is", never both (the lesson stays as long). A lesson whose own line has a done form gets
+ * that one; else, when both have a line, the lesson decides (the same lesson, the same choice);
+ * else the one that has a line.
+ */
+export function pickPattern<F, P>(lesson: Lesson, front: F | undefined, past: P | undefined): { front?: F; past?: P } {
+  if (!front || !past) return { front, past };
+  if (linesOf(lesson).some((l) => pastOf(l))) return { past };
+  if (linesOf(lesson).some((l) => frontOf(l))) return { front };
+  return hashText(`${lesson.id}:past`) % 2 ? { past } : { front };
 }
 
 /**
@@ -1081,6 +1152,16 @@ export function withFrontAlt(sentence: Sentence): Sentence {
 export function frontExercise(src: { line: Sentence; front: FrontLine }, lesson: Lesson, rng: () => number): Exercise {
   const sentence: Sentence = { id: src.line.id, nl: src.front.nl, en: src.line.en, ...(src.front.alt?.length ? { alt: [...src.front.alt] } : {}) };
   return { kind: 'build', sentence, tiles: buildTiles(sentence, lesson, rng), front: { nl: src.line.nl, phrase: src.front.front } };
+}
+
+/**
+ * "Zeg dat het klaar is" as a sentence to build: the done line (its own id and meaning; its other
+ * right orders are `alt`), the line as the learner knows it and the words of its verb. Its extra
+ * tiles come from this lesson, as for every sentence built here.
+ */
+export function pastExercise(src: { line: Sentence; past: PastLine }, lesson: Lesson, rng: () => number): Exercise {
+  const sentence: Sentence = { id: pastId(src.line.id), nl: src.past.nl, en: src.past.en, ...(src.past.alt?.length ? { alt: [...src.past.alt] } : {}) };
+  return { kind: 'build', sentence, tiles: buildTiles(sentence, lesson, rng), past: { nl: src.line.nl, verb: [...src.past.verb] } };
 }
 
 /** The 0-based place of the lesson's unit on the learner's path (-1 outside it, e.g. today's review). */
@@ -1276,10 +1357,15 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   // lesson has needs no draw (the same lesson, the same answer).
   const first = !opts.review && !mix;
   const asked = () => new Set(out.flatMap((e) => wordsAsked(e).map((w) => w.id)));
-  const front = later(PROGRESSION.front) && !easy ? frontSource(lesson, opts.sector) : undefined;
+  // The second half of the path: "Zet het vooraan" or "Zeg dat het klaar is", one of the two.
+  const { front, past } = pickPattern(
+    lesson,
+    later(PROGRESSION.front) && !easy ? frontSource(lesson, opts.sector) : undefined,
+    later(PROGRESSION.past) && !easy ? pastSource(lesson, opts.sector) : undefined,
+  );
   const turned = later(PROGRESSION.reverseChat) ? reverseDialogue(lesson) : undefined;
   const pictured = words.filter(hasPicture);
-  const laterAsks: LaterQuestions = { picture: !front, second: !easy && !turned, pictures: pictured.length > 0, typed: words.some(typable) };
+  const laterAsks: LaterQuestions = { picture: !front && !past, second: !easy && !turned, pictures: pictured.length > 0, typed: words.some(typable) };
   const askedBefore = first ? asked() : undefined;
   const rank = askedBefore ? (w: Word) => (askedBefore.has(w.id) ? Infinity : placesFor(w, laterAsks)) : undefined;
 
@@ -1323,7 +1409,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   // The second half of the path (PROGRESSION.front): "Zet het vooraan" takes the picture choice's
   // place, after the sentences. The picture choice is still made (the same draws), so the rest of
   // the lesson stays as it was.
-  const pictureChoice = front ? undefined : picture;
+  const pictureChoice = front || past ? undefined : picture;
   if (pictureChoice) out.push(pictureChoice);
 
   sentences.forEach((sentence, k) => {
@@ -1336,6 +1422,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   });
   // From its own generator, so nothing else in the lesson changes with it.
   if (front) out.push(frontExercise(front, lesson, createRng(((opts.seed ?? 0) ^ 0xf40e7) >>> 0)));
+  if (past) out.push(pastExercise(past, lesson, createRng(((opts.seed ?? 0) ^ 0x9a57d) >>> 0)));
 
   // Complete the conversation: use the words in a real exchange with a colleague. In a later
   // unit's mixed review the last chat goes the other way round (pick the question).

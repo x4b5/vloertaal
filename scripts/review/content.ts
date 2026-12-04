@@ -13,6 +13,7 @@ import { chatWhy, chatWhyIds } from '../../src/content/chatWhy';
 import { THEMES, themeOf } from '../../src/content/themes';
 import { KUN_TAAL } from '../../src/content/kunJeNu';
 import { lessonSayings } from '../../src/content/sayings';
+import { PAST_LINES, pastId } from '../../src/content/patterns';
 import { beTaalFiles, beTaalTips, BE_CLOSING_IDS } from '../../src/content/taalBe';
 import { allRegionTips, allRegionUnits, SOCIAL_CATEGORIES, categoryGlossId, registerRegion } from '../../src/content/regio';
 import zlPack from '../../src/content/regio/zuid-limburg-pack';
@@ -129,6 +130,8 @@ export function idIndex(): Map<string, IdInfo> {
     s.options.forEach((o, i) => add(`${s.id}.o${i + 1}`, { nl: '', en: o, waar: where(`keuze ${i + 1}${i === 0 ? ' (de goede)' : ''}`), rank: r }));
     add(`${s.id}.w`, { nl: '', en: s.why, waar: where('waarom'), rank: r });
   }
+  // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): a course line said as done.
+  for (const p of PAST_LINES) add(pastId(p.id), { nl: p.nl, en: p.en, waar: 'Taal › oefening "Zeg dat het klaar is" › zin', rank: 1 });
   for (const id of chatWhyIds) add(id, { nl: '', en: chatWhy(id.replace(/\.why$/, ''))?.en ?? '', waar: 'Taal › gesprekje, waarom dit antwoord', rank: 1 });
   // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound (Hulp, and the start of a Klanken lesson).
   for (const k of KLANKEN) {

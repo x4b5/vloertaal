@@ -654,6 +654,9 @@ function defineStates(LANG) {
   // Stap 3: "Zet het vooraan": the line with its front words marked, three words for each place.
   add('lesson:front', shot('front'), null, { expect: '.build-front-mark' });
   add('lesson:front:right', shot('front'), async (p) => { await buildRight(p); await settle(p, 900); }, { expect: '.answer-right' });
+  // "Zeg dat het klaar is": the line with its verb marked, built again as done.
+  add('lesson:past', shot('past'), null, { expect: '.build-front-mark' });
+  add('lesson:past:right', shot('past'), async (p) => { await buildRight(p); await settle(p, 900); }, { expect: '.answer-right' });
   // Keyboard dictation is for a help language in Latin letters (another script gets hear-and-pick).
   const latin = ['pl', 'tr', 'ro'].includes(LANG) ? LANG : 'pl';
   add('lesson:dictation', shot('type', latin));

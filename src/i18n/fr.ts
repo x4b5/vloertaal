@@ -484,6 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Maintenant de mémoire : c’était quoi en néerlandais ?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Mots d’il y a 2 semaines ou plus : tu en connaissais encore {n} sur {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Le verbe est en 2e position.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
+    pastRule: 'Fait : heb ou ben à la place 2, le verbe à la fin.', // nieuw, nalezen
     playPoints: 'Points', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Tous tes points', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ambiance', // nieuw, nalezen // nagelezen AI 28 nov
@@ -539,6 +540,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'Écoute au travail', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'Il y a du bruit, comme au travail. Écoute. Ensuite viennent les questions.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'Mets le mot marqué au début', // nieuw, nalezen // nagelezen AI 28 nov
+    buildPast: 'Fini ! Dis que c’est fait', // nieuw, nalezen
     bridgeTitle: 'Les règles du travail', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'Tu connais maintenant beaucoup de néerlandais. Tu veux aussi apprendre les règles du travail ? Alors tout est en néerlandais.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'Oui, montre-moi', // nieuw, nalezen // nagelezen AI 28 nov

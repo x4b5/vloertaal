@@ -331,6 +331,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "Pytanie o formularz: prawie, i gdzie się podpisać.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "Prośba o imię i numer: imię i prośba o oddzwonienie.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Pytanie o ostatnią wizytę: kiedy, i prośba o przegląd.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': { m: "Posprzątałem swoje miejsce.", f: "Posprzątałam swoje miejsce.", x: "Moje miejsce jest posprzątane." }, // nieuw, nalezen
+    's.handover.3.past': { m: "Zgłosiłem przełożonemu koniec pracy.", f: "Zgłosiłam przełożonemu koniec pracy.", x: "Koniec pracy zgłoszony przełożonemu." }, // nieuw, nalezen
+    's.checklist.1.past': { m: "Odhaczyłem wszystko na liście kontrolnej.", f: "Odhaczyłam wszystko na liście kontrolnej.", x: "Wszystko na liście kontrolnej jest odhaczone." }, // nieuw, nalezen
+    's.workorder.3.past': { m: "Przygotowałem materiały.", f: "Przygotowałam materiały.", x: "Materiały są przygotowane." }, // nieuw, nalezen
+    's.parcel.1.past': { m: "Zeskanowałem każdą paczkę.", f: "Zeskanowałam każdą paczkę.", x: "Każda paczka jest zeskanowana." }, // nieuw, nalezen
+    's.faults.1.past': { m: "Zgłosiłem usterkę.", f: "Zgłosiłam usterkę.", x: "Usterka jest zgłoszona." }, // nieuw, nalezen
+    's.report.1.past': { m: "Napisałem raport z incydentu.", f: "Napisałam raport z incydentu.", x: "Raport z incydentu jest napisany." }, // nieuw, nalezen
+    's.observing.3.past': { m: "Zapisałem to w dokumentacji opieki.", f: "Zapisałam to w dokumentacji opieki.", x: "To jest zapisane w dokumentacji opieki." }, // nieuw, nalezen
+    's.privacy.2.past': { m: "Przekazałem to pielęgniarce.", f: "Przekazałam to pielęgniarce.", x: "To jest przekazane pielęgniarce." }, // nieuw, nalezen
+    's.sick.3.past': { m: "Zadzwoniłem do lekarza.", f: "Zadzwoniłam do lekarza.", x: "Lekarz jest już powiadomiony telefonicznie." }, // nieuw, nalezen
+    's.illness.1.past': { m: "Zgłosiłem, że jestem chory.", f: "Zgłosiłam, że jestem chora.", x: "Choroba jest zgłoszona." }, // nieuw, nalezen
+    's.service.3.past': { m: "Sprzątnąłem ze stołu.", f: "Sprzątnęłam ze stołu.", x: "Stół jest sprzątnięty." }, // nieuw, nalezen
+    's.rounds.3.past': { m: "Uzupełniłem mydło.", f: "Uzupełniłam mydło.", x: "Mydło jest uzupełnione." }, // nieuw, nalezen
+    's.plantround.3.past': { m: "Zapisałem wartość.", f: "Zapisałam wartość.", x: "Wartość jest zapisana." }, // nieuw, nalezen
+    's.hours.2.past': { m: "Dzisiaj przepracowałem osiem godzin.", f: "Dzisiaj przepracowałam osiem godzin.", x: "Dzisiaj było osiem godzin pracy." }, // nieuw, nalezen
+    's.bike.1.past': { m: "Przyjechałem do pracy rowerem.", f: "Przyjechałam do pracy rowerem.", x: "Droga do pracy była rowerem." }, // nieuw, nalezen
+    's.carpool.3.past': { m: "Wysiadłem przy dworcu.", f: "Wysiadłam przy dworcu.", x: "Wysiadka była przy dworcu." }, // nieuw, nalezen
+    's.hours.1.past': { m: "Zacząłem o wpół do ósmej (7:30).", f: "Zaczęłam o wpół do ósmej (7:30).", x: "Początek pracy był o wpół do ósmej (7:30)." }, // nieuw, nalezen
   },
 };
 

@@ -125,7 +125,7 @@ describe('"Wat zeg je?" after the chat', () => {
             // Stap 3: with "Zet het vooraan" in the picture choice's place, the reversed chat makes room.
             if (gone[0].kind === 'chat') {
               expect(gone[0].kind === 'chat' && gone[0].reverse).toBe(true);
-              expect(without.some((e) => e.kind === 'build' && e.front)).toBe(true);
+              expect(without.some((e) => e.kind === 'build' && (e.front || e.past))).toBe(true);
             }
             // Everything else the same, in the same order.
             expect(plain(rest)).toEqual(plain(without.filter((e) => e !== gone[0])));

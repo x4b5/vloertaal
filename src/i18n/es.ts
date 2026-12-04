@@ -484,6 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Ahora de memoria: ¿cómo era en neerlandés?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Palabras de hace 2 semanas o más: todavía sabías {n} de {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'El verbo va en el lugar 2.', // nieuw, nalezen // nagelezen AI 28 nov
+    pastRule: 'Hecho: heb o ben en el lugar 2, el verbo al final.', // nieuw, nalezen
     playPoints: 'Puntos', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Todos tus puntos', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ambiente', // nieuw, nalezen // nagelezen AI 28 nov
@@ -539,6 +540,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'Escucha en el trabajo', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'Hay ruido, como en el trabajo. Escucha. Después vienen las preguntas.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'Pon la palabra marcada al principio', // nieuw, nalezen // nagelezen AI 28 nov
+    buildPast: '¡Listo! Di que ya está hecho', // nieuw, nalezen
     bridgeTitle: 'Las normas del trabajo', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'Ya sabes mucho neerlandés. ¿Quieres aprender también las normas del trabajo? Entonces todo está en neerlandés.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'Sí, enséñame', // nieuw, nalezen // nagelezen AI 28 nov

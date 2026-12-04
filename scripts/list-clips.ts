@@ -10,7 +10,7 @@ import { beTaalTips } from '../src/content/taalBe';
 import { allRegionTips, allRegionUnits, isRegionLoaded, REGIONS, registerRegion, setRegionsOn } from '../src/content/regio';
 import zlPack from '../src/content/regio/zuid-limburg-pack';
 import { lessonSayings } from '../src/content/sayings';
-import { FRONT_LINES } from '../src/content/patterns';
+import { FRONT_LINES, PAST_LINES, pastId } from '../src/content/patterns';
 import { TOETS_DURF } from '../src/content/toets';
 import { tokenize } from '../src/lib/answers';
 import { minTake, sayAs } from '../src/lib/sayAs';
@@ -62,6 +62,9 @@ for (const p of phrasebookExtras) add(p.id, p.nl);
 // "Zet het vooraan" (stap 3, src/content/patterns.ts): a line again with its time or place words
 // first ("Morgen verstuur ik de mail."). Until it is recorded the phone's voice says it.
 for (const f of FRONT_LINES) add(`${f.id}.front`, f.nl);
+// "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES, 4 December 2026): a line said as done
+// ("Ik heb mijn plek opgeruimd."). Until it is recorded the phone's voice says it.
+for (const p of PAST_LINES) add(pastId(p.id), p.nl);
 add('x.sample', VOICE_SAMPLE);
 // "Durf je dit?" at the start of the test (src/content/toets.ts TOETS_DURF, 5 November 2026): the
 // situation of each question. Until it is recorded the phone's voice says it.
@@ -84,6 +87,14 @@ for (const u of units)
         said.add(word);
         add(`t.${word}`, word);
       }
+// The tiles of the lines said as done ("heb", "opgeruimd"): new words, so a tap says them too.
+for (const p of PAST_LINES)
+  for (const token of tokenize(p.nl)) {
+    const word = token.toLowerCase();
+    if (said.has(word)) continue;
+    said.add(word);
+    add(`t.${word}`, word);
+  }
 
 // How a clip is pronounced where the spelling would mislead the voice (src/lib/sayAs.ts:
 // "app" → "ep"). The app shows `text`; the voice is given `say`. `take` re-records clips that

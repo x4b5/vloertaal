@@ -1,7 +1,8 @@
 # Voorstel: zeggen wat je gedaan hebt (de verleden tijd)
 
-*Concept, 4 december 2026. Nog niets gebouwd. Xavier beslist over de open vragen onderaan.
-Daarna ook graag laten nakijken door een NT2-docent.*
+*4 december 2026. **Stap 2 is gebouwd** (de oefening "Zeg dat het klaar is"). Stap 1 (het onderwerp)
+nog niet. Xavier liet de keuzes aan Claude; die staan onderaan bij "Besluiten". Graag nog laten
+nakijken door een NT2-docent.*
 
 ## Waarom
 
@@ -106,11 +107,12 @@ Er komen ook woorden in uit de lijst "veelgebruikt, maar nog niet in de app"
 ### Stap 2: een oefening "Zeg dat het klaar is"
 
 Deze oefening werkt zoals "Zet het vooraan" (`src/content/patterns.ts`). De leerling ziet een zin
-die hij of zij al kent, met een klaar-teken ✔. Daarna bouwt de leerling dezelfde zin in de
-verleden tijd. Tussen de blokjes ligt ook de oude vorm, als blokje dat niet past:
+die hij of zij al kent, met het werkwoord geel gemarkeerd, en de betekenis van de klaar-zin in de
+eigen taal. Daarna bouwt de leerling dezelfde zin in de verleden tijd. Tussen de blokjes ligt ook
+de oude vorm, als blokje dat niet past:
 
 ```
-Je kent:   Ik ruim mijn plek op.        ✔ Klaar! Zeg het zo:
+Klaar! Zeg dat het klaar is.     Ik [ruim] mijn plek [op].   (gemarkeerd)
 
            [Ik] [heb] [mijn plek] [opgeruimd]        niet: [ben] [ruim] [op]
 ```
@@ -146,39 +148,58 @@ De oefening komt in de tweede helft van het lespad, net als "Zet het vooraan". I
 Dat zijn 15 zinnen met *heb* en 3 met *ben*, uit veel sectoren. Een leerling krijgt alleen zinnen
 uit lessen die hij of zij al gedaan heeft, net als bij "Zet het vooraan".
 
-Een test controleert elke zin (zoals `tests/niveauStap3.test.ts`): dezelfde woorden als de oude zin,
+Een test controleert elke zin (`tests/verledenTijd.test.ts`): dezelfde woorden als de oude zin,
 behalve het werkwoord. Daarvoor komt er *heb* of *ben* bij, met het klaar-woord.
 
 ## Uitleg in de eigen taal
 
-De eerste keer komt er één kaart in de hulptaal, met het plaatje van de klem:
-"Is het klaar? Zeg dan **heb** + het woord met **ge-**: *Ik ruim op* → *Ik heb opgeruimd*."
-De kaart komt maar één keer, zoals de hand bij een nieuwe soort oefening (ontwerpprincipe 5).
-Daarna staat de kaart onder Hulp.
+Gebouwd zoals bij "Zet het vooraan": geen aparte kaart, maar de regel **na het antwoord**. In de
+zin staan *heb* (of *ben*) en het klaar-woord in een kader: de klem. Eronder staat één regel, in
+het Nederlands en in de hulptaal, en de telefoon leest hem voor:
+"Klaar: heb of ben op plek 2, het werkwoord aan het eind."
+Eerst voorbeelden, dan de regel erbij: dat werkt beter dan alleen voorbeelden (Spada & Tomita
+2010). Een aparte kaart zou een scherm extra zijn; dit past in de les zoals die er al is.
+
+## Hoe het gebouwd is
+
+| Wat | Waar |
+|---|---|
+| De 18 zinnen | `src/content/patterns.ts` (`PAST_LINES`), id `<zin>.past` |
+| Welke les welke oefening krijgt | `src/lib/exercises.ts`: `PROGRESSION.past` (= `front`), `pastSource`, `pickPattern`, `pastExercise`, `pastSteps` |
+| Het scherm | `src/components/Exercises.tsx` (de oude zin met het werkwoord gemarkeerd), `src/components/LessonPlayer.tsx` (de klem en de regel na het antwoord) |
+| Schermteksten | `buildPast` en `pastRule` in `src/i18n/types.ts`, `nl.ts` en de 14 hulptalen |
+| Vertalingen van de zinnen | `src/i18n/learn/<taal>.ts` (gemarkeerd "nieuw, nalezen"); in het Pools en Oekraïens met een vorm voor man, vrouw en neutraal |
+| Opnames | `npm run clips` zet de 18 zinnen en de nieuwe losse woorden (*heb*, *opgeruimd*, …) in `public/audio/clips.json`. Nog niet opgenomen: tot dan leest de stem van de telefoon ze voor. Opnemen zoals in `docs/opnames.md`, met `clips` = `\.past$` (en de nieuwe `t.`-woorden). |
+| Tests | `tests/verledenTijd.test.ts`; aangepast: `niveauStap3`, `speakTurn`, `pictures`, `i18n` |
 
 ## Wat het kost
 
 | | Stap 1 (onderwerp) | Stap 2 (oefening) |
 |---|---|---|
 | Nieuwe Nederlandse teksten | 24 woorden, 12 zinnen, 8 gesprekszinnen | 18 zinnen |
-| Vertalen (13 hulptalen) | ± 44 teksten per taal, plus de titels, tips en "Wat kun je nu?" | 18 zinnen per taal |
-| Opnemen (4 stemmen) | ± 44 opnames per stem | 18 per stem (± 650 tekens per stem) |
+| Vertalen (14 hulptalen) | ± 44 teksten per taal, plus de titels, tips en "Wat kun je nu?" | 18 zinnen per taal |
+| Opnemen (4 stemmen) | ± 44 opnames per stem | 18 zinnen en 15 losse woorden per stem (± 730 tekens per stem) |
 | Tekeningen | 24 woorden; klaar-vormen tonen de tekening van het werkwoord met een ✔ | geen |
 | Code | gewoon onderwerp (zoals de andere) | nieuwe soort oefening, naast "Zet het vooraan" |
 
 Stap 2 is klein, maar heeft het meeste effect. De oefening gebruikt alleen woorden die de leerling al
-kent. Daarom kan stap 2 ook eerst, zonder stap 1. Dan komt de uitleg-kaart in de plaats van les 1.
+kent. Daarom kan stap 2 ook eerst, zonder stap 1. De uitleg staat dan na het antwoord (zie hieronder).
 
-## Open vragen voor Xavier
+## Besluiten (4 december 2026)
 
-1. **Volgorde.** Eerst stap 2 (klein, alleen oefenen) of eerst stap 1 (een heel onderwerp)?
-   *Mijn advies: eerst stap 2, met de uitleg-kaart. Dan zie je snel of het werkt.*
-2. **Plek van het onderwerp.** Na *Je werk afronden* in *Je baan*, of in *Samenwerken*?
-3. **was en had.** Neem je *was* en *had* mee als losse woorden (zoals in les 3 en 4)? Of alleen
-   *heb/ben + ge…*?
-   *Mijn advies: wel meenemen. "Ik was ziek" en "Het was druk" hoor je elke dag.*
-4. **Werkregels.** Daar is de verleden tijd geen probleem: Werkregels is voor wie al Nederlands
-   spreekt. Ik laat het spoor Werkregels dus zoals het is. Akkoord?
+Xavier: "Doe wat je denkt dat het beste is." Dus:
+
+1. **Volgorde.** Eerst stap 2 (gebouwd). Stap 1 daarna, als stap 2 in de pilot goed valt.
+2. **Plek van het onderwerp.** Na *Je werk afronden* in *Je baan* (bij stap 1).
+3. **was en had.** Meenemen als losse woorden in stap 1 (les 3 en 4).
+4. **Werkregels.** Blijft zoals het is.
+
+## Nog te doen
+
+- De 18 zinnen en de nieuwe losse woorden opnemen in de vier stemmen.
+- De vertalingen laten nalezen door moedertaalsprekers.
+- Een NT2-docent laten kijken naar de zinnen en de regel.
+- Daarna stap 1: het onderwerp "Wat is er gebeurd?".
 
 Daarna volgt *omdat* en *daarom* (een reden geven). Die woorden komen nog nergens voor. Dat kan
 later op dezelfde manier: een oefening met zinnen die de leerling al kent.

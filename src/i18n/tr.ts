@@ -484,6 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Şimdi ezberden: Hollandacası neydi?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: '2 hafta veya daha önceki kelimeler: {m} kelimeden {n} tanesini hâlâ biliyordun.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Fiil 2. sıradadır.', // nieuw, nalezen // nagelezen AI 28 nov
+    pastRule: 'Bitti: heb ya da ben 2. yerde, fiil sonda.', // nieuw, nalezen
     playPoints: 'Puan', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Tüm puanların', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ortam', // nieuw, nalezen // nagelezen AI 28 nov
@@ -539,6 +540,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'İş yerinde dinle', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'İşteki gibi gürültü var. Dinle. Sonra sorular gelir.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'İşaretli kelimeyi başa koy', // nieuw, nalezen // nagelezen AI 28 nov
+    buildPast: 'Bitti! Bunun bittiğini söyle', // nieuw, nalezen
     bridgeTitle: 'İş kuralları', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'Artık çok Hollandaca biliyorsun. İş kurallarını da öğrenmek ister misin? O zaman her şey Hollandaca olur.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'Evet, göster', // nieuw, nalezen // nagelezen AI 28 nov

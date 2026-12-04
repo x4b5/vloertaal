@@ -331,6 +331,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "Te întreabă de formular: aproape, și unde semnezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "Ți se cer numele și numărul: numele tău, și ceri să te sune înapoi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Te întreabă de ultima vizită: când, și ceri un control.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "Am făcut ordine la locul meu.", // nieuw, nalezen
+    's.handover.3.past': "L-am anunțat pe șef că am terminat.", // nieuw, nalezen
+    's.checklist.1.past': "Am bifat totul pe lista de verificare.", // nieuw, nalezen
+    's.workorder.3.past': "Am pregătit materialele.", // nieuw, nalezen
+    's.parcel.1.past': "Am scanat fiecare colet.", // nieuw, nalezen
+    's.faults.1.past': "Am raportat defecțiunea.", // nieuw, nalezen
+    's.report.1.past': "Am scris un raport despre incident.", // nieuw, nalezen
+    's.observing.3.past': "Am scris asta în dosarul de îngrijire.", // nieuw, nalezen
+    's.privacy.2.past': "I-am transmis asistentei.", // nieuw, nalezen
+    's.sick.3.past': "L-am sunat pe doctor.", // nieuw, nalezen
+    's.illness.1.past': { m: "Am anunțat că sunt bolnav.", f: "Am anunțat că sunt bolnavă.", x: "Am anunțat că m-am îmbolnăvit." }, // nieuw, nalezen
+    's.service.3.past': "Am strâns masa.", // nieuw, nalezen
+    's.rounds.3.past': "Am completat săpunul.", // nieuw, nalezen
+    's.plantround.3.past': "Am notat valoarea.", // nieuw, nalezen
+    's.hours.2.past': "Azi am lucrat opt ore.", // nieuw, nalezen
+    's.bike.1.past': "Am venit cu bicicleta la muncă.", // nieuw, nalezen
+    's.carpool.3.past': "Am coborât la gară.", // nieuw, nalezen
+    's.hours.1.past': "Am început la șapte și jumătate (7:30).", // nieuw, nalezen
   },
 };
 

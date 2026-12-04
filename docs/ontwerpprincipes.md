@@ -63,7 +63,8 @@ Gebaseerd op wat onderzoek zegt over onthouden.
   "Extra ronde" de eerste keuze en de nieuwe les de tweede. De les gaat niet op slot
   (`src/lib/pace.ts`, `REVIEW_FIRST_ABOVE`).
 - **Van herkennen naar zelf maken.** Eerst kies je, dan bouw je, typ je en zeg je het zelf.
-  Later zet je een woord vooraan en bouw je de hele zin.
+  Later zet je een woord vooraan, zeg je dat iets klaar is ("Ik heb mijn plek opgeruimd.") en
+  bouw je de hele zin.
 - **Door elkaar.** Een les "Alles door elkaar" mengt eerdere onderwerpen. De winst daarvan zit
   vooral in spreiden en zelf ophalen; afwisselen (*interleaving*) helpt vooral bij dingen die op
   elkaar lijken, zoals klankparen. Bij losse woordenlijsten werkte blokken in onderzoek zelfs beter

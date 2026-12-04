@@ -331,6 +331,25 @@ const t: CultureTranslation = {
     'c.forms.a.why': "Питат за формуляра: почти, и къде е мястото за подпис.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "Молят за име и номер: името и молба за обаждане обратно.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Питат за последното посещение: кога, и молба за преглед.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
+    's.handover.1.past': "Подредих мястото си.", // nieuw, nalezen
+    's.handover.3.past': "Казах на ръководителя, че приключих.", // nieuw, nalezen
+    's.checklist.1.past': "Отметнах всичко в списъка за проверка.", // nieuw, nalezen
+    's.workorder.3.past': "Подготвих материалите.", // nieuw, nalezen
+    's.parcel.1.past': "Сканирах всяка пратка.", // nieuw, nalezen
+    's.faults.1.past': "Подадох сигнал за повредата.", // nieuw, nalezen
+    's.report.1.past': "Написах доклад за инцидента.", // nieuw, nalezen
+    's.observing.3.past': "Записах го в картона за грижи.", // nieuw, nalezen
+    's.privacy.2.past': "Предадох това на медицинската сестра.", // nieuw, nalezen
+    's.sick.3.past': "Обадих се на лекаря.", // nieuw, nalezen
+    's.illness.1.past': { m: "Обадих се, че съм болен.", f: "Обадих се, че съм болна.", x: "Обадих се да съобщя за болест." }, // nieuw, nalezen
+    's.service.3.past': "Раздигнах масата.", // nieuw, nalezen
+    's.rounds.3.past': "Долях сапуна.", // nieuw, nalezen
+    's.plantround.3.past': "Записах стойността.", // nieuw, nalezen
+    's.hours.2.past': "Днес работих осем часа.", // nieuw, nalezen
+    's.bike.1.past': "Дойдох на работа с колело.", // nieuw, nalezen
+    's.carpool.3.past': "Слязох на гарата.", // nieuw, nalezen
+    's.hours.1.past': "Започнах в седем и половина (7:30).", // nieuw, nalezen
   },
 };
 
