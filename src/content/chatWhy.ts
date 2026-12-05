@@ -299,6 +299,7 @@ const reasons: Record<string, string> = {
   'c.substances.a': 'Asked if it is toxic: you do not guess, you look it up.',
   'c.firefight.a': 'Told there is a fire: it is small, so you get the extinguisher.',
   'c.permitwork.a': 'Asked who stays outside: you, and your task.',
+  'c.height.a': 'Asked to hold the ladder: yes, and until when.',
   'c.vog.a': 'Asked about your VOG: not yet, and what you are waiting for.',
   // "Operator in de procesindustrie" (u.process, 23 November 2026).
   'c.plantround.a': 'Asked about the alarm: what is too high, and where.',

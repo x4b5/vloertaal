@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-05',
     items: [
+      'Veiligheid op het werk heeft een vijfde les: "Werken op hoogte". Klimmen, de trede, de leuning, de rand en de hoogwerker, en een collega vragen om de ladder vast te houden. Met een tip: een ladder is voor kort werk.',
       'Veiligheid heeft twee nieuwe lessen. "Veilig tillen": door je knieën buigen, de doos dichtbij je lichaam, en samen tillen als iets te zwaar is. "Waarschuwen en melden": een collega waarschuwen voor een snoer of een plas, en een bijna-ongeluk melden. Met een tip bij elke les, in alle hulptalen.',
       'Klanken heeft een vierde les: "i of ie, o of oo, e of ee". Je hoort en zegt het verschil tussen vis en vies, rok en rook, pen en peen. De les begint met de mondkaarten van i en ie.',
       'Met grote of extra grote tekst op een smalle telefoon breekt een Nederlands woord niet meer midden in de letters af. De spreekballon en de chat staan dan onder de collega, over de hele breedte. Nagemeten met alle woorden en zinnen van de cursus.',

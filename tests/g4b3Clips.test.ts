@@ -3108,6 +3108,19 @@ const PENDING_RECORDING = new Set<string>([
   'de rok',
   'de pen',
   'de peen',
+  // "Werken op hoogte" (l.height, the fifth lesson of "Veiligheid op het werk", 5 December 2026):
+  'Sta niet op de bovenste trede.',
+  'Hier is geen leuning. Blijf weg van de rand.',
+  'Dit werk duurt lang. We nemen de hoogwerker.',
+  'De ladder wiebelt. Houd je hem even vast?',
+  'Ja. Ik blijf staan tot je beneden bent.',
+  'klimmen',
+  'de trede',
+  'de leuning',
+  'wiebelen',
+  'de rand',
+  'de hoogwerker',
+  'Wie houdt de ladder vast?',
 ]);
 
 describe('recorded clips (G4 b3)', () => {

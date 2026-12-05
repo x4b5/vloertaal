@@ -603,6 +603,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.substances': L('A', 'A', 'nakijken: het veiligheidsblad ("de veiligheidsinformatiefiche", VIB), de drinkfles ("de drinkbus"), de dop'),
     'l.firefight': L('A', 'A', 'nakijken: de blusdeken, de brandslang ("de brandhaspel"), de prullenbak ("de vuilbak")'),
     'l.permitwork': L('A', 'A', 'nakijken: de werkvergunning (in België ook de vergunning om als buitenlander te werken: de Engelse uitleg zegt "permit to work"), de mangatwacht, de signaalgever'),
+    'l.height': L('A', 'A', 'nakijken: de hoogwerker (in België ook "de hoogtewerker"), de leuning'),
   } },
   // Operator in de procesindustrie (23 November 2026): how the work in a plant is done, the same in
   // Belgium. The tips name no Dutch place, law or amount: the Ex sign and the zones are EU-wide

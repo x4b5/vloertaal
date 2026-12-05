@@ -73,6 +73,7 @@ import groupPast from './groupPast';
 import groupReason from './groupReason';
 import groupDec4 from './groupDec4';
 import groupVeilig5 from './groupVeilig5';
+import groupHoogte from './groupHoogte';
 import groupKlank4 from './groupKlank4';
 import groupCustomers from './groupCustomers';
 import groupDieren from './groupDieren';
@@ -198,6 +199,7 @@ const words: Record<string, () => JSX.Element> = {
   ...groupReason,
   ...groupDec4,
   ...groupVeilig5,
+  ...groupHoogte,
   ...groupKlank4,
   ...groupCustomers,
   ...groupDieren,

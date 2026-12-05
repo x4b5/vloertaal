@@ -3186,6 +3186,47 @@ ______________________________________________________________
 
 ---
 
+### c.height — A ladder is for a short job (nieuw, 5 december 2026)
+
+*Unit „Veiligheid op het werk”, les „Working at height” (`l.height`)*
+
+**Samenvatting (NL):** Vallen van hoogte is een van de meest voorkomende oorzaken van ernstige ongelukken op het werk. Een ladder is voor kort, licht werk. Voor langer werk geeft het bedrijf je een steiger of een hoogwerker. Zet de ladder op een vlakke, stevige vloer. Wiebelt hij? Vraag een collega hem vast te houden. Klim met je gezicht naar de ladder, en houd drie steunpunten: twee voeten en een hand, of twee handen en een voet. Sta niet op de bovenste treden. Bij een rand waar je af kunt vallen moet een leuning zijn, of draag je valbeveiliging. Voelt het onveilig? Zeg het voordat je naar boven gaat.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Falling from a height is one of the most common causes of serious accidents at work. A ladder is for short, light work. For longer work, the company gives you a scaffold or an aerial work platform (hoogwerker). Put the ladder on a flat, firm floor. Does it wobble? Ask a colleague to hold it. Climb with your face to the ladder, and keep three points of contact: two feet and one hand, or two hands and one foot. Do not stand on the top steps. Near an edge where you can fall, there must be a railing, or you wear fall protection. Does it feel unsafe? Say so before you go up.
+>
+> *Rules differ per company: ask your supervisor what the rules are where you work.*
+
+**Grondslag (onze lezing):** Vallen van hoogte hoort bij de meest voorkomende oorzaken van ernstige en dodelijke arbeidsongevallen (Nederlandse Arbeidsinspectie, „Valgevaar” en de jaarlijkse ongevallencijfers; daarom „one of”). Ladders en trappen als werkplek op hoogte alleen als veiliger arbeidsmiddelen niet gerechtvaardigd zijn wegens het geringe risico en de korte duur (Arbobesluit art. 7.23 en 7.23a, afdeling „tijdelijke werkzaamheden op hoogte”, uit richtlijn 2009/104/EG bijlage II punt 4; artikelnummers nakijken). Maatregelen tegen vallen bij een rand: eerst collectief (een leuning, een hekwerk), anders persoonlijk (valbeveiliging) (Arbobesluit art. 3.16; in Nederland vanaf 2,5 meter en altijd boven water of gevaarlijke stoffen; de tip noemt bewust geen hoogte). Drie steunpunten, met je gezicht naar de ladder, niet op de bovenste treden: geen wetsartikel, goede praktijk (Arbocatalogi, gebruiksaanwijzing volgens NEN-EN 131, VCA-examenstof „werken op hoogte”); de tip noemt bewust geen aantal treden. Onveilig? Zeg het: Arbowet art. 11 (gevaar melden) en art. 29 (werk stilleggen bij ernstig gevaar). België: Codex over het welzijn op het werk, boek IV titel 5 (arbeidsmiddelen voor tijdelijke werkzaamheden op hoogte): dezelfde regel voor ladders, zonder vaste hoogte voor valbeveiliging; daarom de huisregelregel en geen getal.
+
+**Zeg het zo (Nederlands):** „Wie houdt de ladder vast?” — *Who will hold the ladder?*
+
+**Situatie in de les:** You must work high up on a wall for two hours. There is only a ladder. What do you do?  
+**Goede antwoord:** Ask your supervisor for a scaffold or an aerial work platform.  
+**Uitleg na het antwoord (`c.height.w`):** A ladder is for a short, light job. Two hours on a ladder makes you tired, and tired people fall. A scaffold or an aerial work platform is safer.
+
+**Uitleg bij het gesprekje (`c.height.a.why`):** „De ladder wiebelt. Houd je hem even vast?” → „Ja. Ik blijf staan tot je beneden bent.”: Asked to hold the ladder: yes, and until when.
+
+**⚠ Getallen en termijnen:** geen (bewust geen 2,5 meter en geen aantal treden).
+
+**Onze eigen vraag hierbij:**
+- Is „A ladder is for short, light work. For longer work, the company gives you a scaffold or an aerial work platform” een juiste eenvoudige lezing van art. 7.23/7.23a Arbobesluit (en van boek IV titel 5 van de Belgische codex)?
+- Is „Near an edge where you can fall, there must be a railing, or you wear fall protection” zonder hoogte (2,5 meter) eerlijk genoeg, of moet de hoogte erbij?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
 ## Werkregels: gewijzigde beweringen (17 oktober 2026)
 
 De track **Werkregels** is voor mensen die al Nederlands spreken. De teksten staan alleen in het

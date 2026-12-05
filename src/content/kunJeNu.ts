@@ -107,6 +107,8 @@ export const KUN_TAAL: KunOnderwerp[] = [
   onderwerp('u.safework', 'Veiligheid op het werk', [
     ['Ik kan een aantal woorden over veiligheidsborden en brand herkennen.', 'A2', 'lezen', 'I can recognise some words about safety signs and fire.'],
     ['Ik kan vragen of een middel giftig is.', 'A2', 'gesprekken', 'I can ask if a product is toxic.'],
+    // l.height (5 December 2026): at most three lines a topic.
+    ['Ik kan een collega vragen om de ladder vast te houden.', 'A1', 'spreken', 'I can ask a colleague to hold the ladder.'],
   ]),
   // Werk vinden
   onderwerp('u.apply', 'Solliciteren', [
