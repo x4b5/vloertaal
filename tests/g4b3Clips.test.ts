@@ -11,6 +11,13 @@ import { BRAM_HELLO, BRAM_VOICE } from '../src/lib/voices';
 /** Lines whose recording is still to be made (the owner re-records them); the device voice says them meanwhile. */
 const PENDING_RECORDING = new Set<string>([
   // Add a changed or new line here until the next 'Record ElevenLabs voices' run.
+  // The language critic of the whole course (5 December 2026): spelling and wording fixed.
+  'De lamp linksvoor is kapot.',
+  'De linkerachterlamp doet het niet.',
+  'Ik heb hem op heterdaad betrapt.',
+  'Laat hem even gaan liggen. Ik haal hulp.',
+  'Bij het papier. Haal er eerst het eten uit.',
+  'Ik heb op dinsdag taalles. Kunt u daar in mijn rooster rekening mee houden?',
   // New sector unit "In de kas" (u.kas, l.harvest and l.greensafe, 30 October 2026). "de kas",
   // "de krat", "drinken", "Ik werk in de kas." and "De krat is vol." have a clip already.
   'het gewas',

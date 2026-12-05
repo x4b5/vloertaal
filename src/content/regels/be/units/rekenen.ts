@@ -88,7 +88,7 @@ export const be: BeUnit = {
             id: 'r.be.l.rekenen.1.ca2',
             card: {
               type: 'rooster',
-              title: 'Weekrooster',
+              title: 'Uurrooster van de week',
               sub: 'Contract: 24 uur',
               rows: [
                 { label: 'Maandag', value: '8 uur', hit: true },

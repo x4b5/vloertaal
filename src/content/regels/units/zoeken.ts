@@ -53,7 +53,7 @@ export const zoekenUnit: RuleUnit = {
           id: 'r.l.zoeken.1.wd1',
           situation: 'Kevin weet niet of het bericht echt is. Wat kan Kevin het beste doen?',
           options: [
-            { id: 'a', text: "Hij antwoordt meteen. Zo'n kans krijgt hij niet vaak.", best: false, feedback: 'Dat snap ik, maar pas op. Misschien wil iemand je geld stelen.' },
+            { id: 'a', text: "Hij antwoordt meteen. Zo'n kans krijgt hij niet vaak.", best: false, feedback: 'Dat snap ik, maar pas op. Misschien wil iemand zijn geld stelen.' },
             { id: 'b', text: 'Hij zoekt het bedrijf zelf op en belt het.', best: true, feedback: 'Goed. Zo checkt hij of het bedrijf echt bestaat.' },
             { id: 'c', text: 'Hij stuurt zijn adres en bankrekening, dan betalen ze hem.', best: false, feedback: 'Niet doen. Dan kunnen ze zijn geld stelen.' },
           ],
@@ -236,7 +236,7 @@ export const zoekenUnit: RuleUnit = {
           options: [
             { id: 'a', text: 'Hij vertelt snel zijn hele leven, vanaf zijn jeugd.', best: false, feedback: 'Begrijpelijk. Maar zo raakt de werkgever de draad kwijt.' },
             { id: 'b', text: 'Hij zegt kort wie hij is, welk werk hij deed en waarom hij deze baan wil.', best: true, feedback: 'Goed. Kort en duidelijk. Dan kan de werkgever verder vragen.' },
-            { id: 'c', text: 'Hij zegt alleen: "Ik ben Mohammed."', best: false, feedback: 'Dat is te kort. Vertel ook iets over je werk.' },
+            { id: 'c', text: 'Hij zegt alleen: "Ik ben Mohammed."', best: false, feedback: 'Dat is te kort. Hij kan ook iets over zijn werk vertellen.' },
           ],
           why: 'Hier zeg je eerst het antwoord, dan een voorbeeld. Praat rustig en stop na een paar zinnen.', whyMore: 'Dan kan de ander iets vragen. Langzaam praten is hier niet onbeleefd.',
         },

@@ -78,7 +78,7 @@ describe('Hulp in the work-rules track: "Wie bel je?"', () => {
   it('shows 112 without a call button, and says that calling it for nothing is punishable', () => {
     const row = HELP_ROWS.find((r) => r.id === 'h.112')!;
     expect(row.href).toBeUndefined();
-    expect(row.when).toContain('Voor niks bellen is strafbaar.');
+    expect(row.when).toContain('Zonder echte nood bellen is strafbaar.');
     const m = html(createElement(RulesHelp, { lang: nl(), onShelf: () => {} }));
     expect(m).not.toContain('href="tel:112"');
   });

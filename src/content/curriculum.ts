@@ -469,7 +469,7 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.wound.q', nl: 'Mijn collega valt bijna flauw.', en: 'My colleague is about to faint.' },
-            reply: { id: 'c.wound.a', nl: 'Laat hem even liggen. Ik haal hulp.', en: 'Let him lie down for a moment. I will get help.' },
+            reply: { id: 'c.wound.a', nl: 'Laat hem even gaan liggen. Ik haal hulp.', en: 'Let him lie down for a moment. I will get help.' },
           },
         ],
       },

@@ -49,7 +49,7 @@ export const aboutSections: AboutSection[] = [
     id: 'a.what', emoji: '🦺', title: 'What is Vloertaal?',
     lead: {
       en: 'Vloertaal helps you learn the Dutch you need for your work. You also learn how work goes here: your contract, your pay, calling in sick. A lesson takes a few minutes. It is an extra: a language course is still needed.',
-      nl: 'Met Vloertaal leer je het Nederlands voor je werk. Je leert ook hoe werk hier gaat: je contract, je loon, je ziekmelden. Een les duurt een paar minuten. Het is een extra: een taalcursus blijft nodig.',
+      nl: 'Met Vloertaal leer je het Nederlands voor je werk. Je leert ook hoe werk hier gaat: je contract, je loon, ziek melden. Een les duurt een paar minuten. Het is een extra: een taalcursus blijft nodig.',
       nlRules: 'Vloertaal legt uit hoe werken in Nederland en België gaat. Een les duurt een paar minuten. Het is een extra: advies van je werkgever of een vakbond blijft nodig.',
     },
     body: 'Vloertaal helps you learn the Dutch you need at work: in the warehouse, the kitchen, the factory or on the building site. Not only the words on the work floor, but all the language around work: applying for a job, your contract and pay slip, your rights, housing and papers, calling in sick and getting along with colleagues. The lessons are short, so you can practise a few minutes every day. Think of Vloertaal as a small extra for in between. It does not replace a language course or a language coach.',
@@ -127,10 +127,10 @@ export const aboutSections: AboutSection[] = [
     // The general disclaimer for the rights-and-rules tips (date: when the texts were last updated;
     // not "checked": the expert check is still to come, see 'a.beta').
     id: 'a.disclaimer', emoji: '⚖️', title: 'Good to know',
-    body: 'The tips in Vloertaal are general information, not legal advice. Rules can change; the texts were last updated in October 2026. For your own situation, ask your employer, a union or the Juridisch Loket.',
+    body: 'The tips in Vloertaal are general information, not legal advice. Rules can change; the texts were last updated in December 2026. For your own situation, ask your employer, a union or the Juridisch Loket.',
     nl: {
       title: 'Goed om te weten',
-      body: 'De tips in Vloertaal zijn algemene informatie. Het is geen juridisch advies. Regels kunnen veranderen: de teksten zijn bijgewerkt in oktober 2026. Gaat het om jouw situatie? Vraag je werkgever, een vakbond of het Juridisch Loket.',
+      body: 'De tips in Vloertaal zijn algemene informatie. Het is geen juridisch advies. Regels kunnen veranderen: de teksten zijn bijgewerkt in december 2026. Gaat het om jouw situatie? Vraag je werkgever, een vakbond of het Juridisch Loket.',
     },
     // The track's own disclaimer, word for word (also on the Hulp tab).
     nlRules: { title: 'Goed om te weten', body: RULES_DISCLAIMER.join(' ') },
@@ -146,7 +146,7 @@ export const aboutSections: AboutSection[] = [
     },
     nlRules: {
       title: 'Vraag of fout?',
-      body: 'Zie je een fout, bijvoorbeeld in een regel of een vraag? Of heb je een vraag? Stuur een mail naar hoi@vloertaal.nl. Een schermafbeelding helpt.',
+      body: 'Zie je een fout, bijvoorbeeld in een regel of een oefening? Of heb je een vraag? Stuur een mail naar hoi@vloertaal.nl. Een schermafbeelding helpt.',
     },
   },
 ];

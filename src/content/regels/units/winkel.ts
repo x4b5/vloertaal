@@ -243,7 +243,7 @@ export const winkelUnit: RuleUnit = {
         {
           kind: 'whatdo',
           id: 'r.l.winkel.3.wd2',
-          situation: 'Een klant is boos. "Dit brood is gisteren gekocht. Nu zit er al schimmel op!" Hij praat hard.',
+          situation: 'Een klant is boos. "Ik heb dit brood gisteren gekocht. Nu zit er al schimmel op!" Hij praat hard.',
           options: [
             { id: 'a', text: 'Je zegt dat jij het brood niet gebakken hebt.', best: false, feedback: 'Dat klopt. Maar de klant wordt er niet rustiger van.' },
             { id: 'b', text: 'Je luistert, zegt sorry en vraagt naar de bon.', best: true, feedback: 'Goed. Zo help je de klant verder.' },

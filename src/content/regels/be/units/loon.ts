@@ -160,7 +160,7 @@ export const be: BeUnit = {
             options: [
               { id: 'a', text: 'Ze zegt niets. Het verschil is niet zo groot.', best: false, feedback: '12 uur is veel loon. Het is haar geld.' },
               { id: 'b', text: 'Ze werkt volgende maand gewoon 12 uur minder.', best: false, feedback: 'Dat lost het niet op, en het kan problemen geven.' },
-              { id: 'c', text: 'Ze laat haar lijstje zien en vraagt het na.', best: true, feedback: 'Goed. Met haar lijstje kan ze het laten zien.' },
+              { id: 'c', text: 'Ze laat haar lijstje zien en vraagt het na.', best: true, feedback: 'Goed. Met haar lijstje kan ze het bewijzen.' },
             ],
             why: 'Fouten op een loonbrief komen vaak voor. Navragen is jouw recht. Je eigen lijstje met uren helpt heel goed. Vraag het snel, en het liefst per mail.',
           },
@@ -293,7 +293,7 @@ export const be: BeUnit = {
             options: [
               { id: 'a', text: 'Geld dat hij in januari weer terugbetaalt.', best: false, feedback: 'Nee. Dit geld is van hem.' },
               { id: 'b', text: 'Extra loon aan het eind van het jaar.', best: true, feedback: 'Goed. Het heet ook de dertiende maand.' },
-              { id: 'c', text: 'Een premie omdat hij dit jaar nooit ziek was.', best: false, feedback: 'Nee. De premie hangt niet af van ziek zijn.' },
+              { id: 'c', text: 'Een premie omdat hij dit jaar nooit ziek was.', best: false, feedback: 'Nee. Het is geen beloning omdat je nooit ziek was.' },
             ],
             why: 'Veel werknemers krijgen een eindejaarspremie. Dat heet ook de dertiende maand. Dat staat niet in de wet, maar in afspraken per sector. Je paritair comité zegt of je er recht op hebt.',
           },

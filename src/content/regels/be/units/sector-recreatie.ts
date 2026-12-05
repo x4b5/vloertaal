@@ -25,7 +25,7 @@ export const be: BeUnit = {
         remember: 'Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.',
         // Wie kan je helpen: je leidinggevende of de verantwoordelijke van de attractie · een ervaren
         //   collega · de preventieadviseur.
-        help: ['leidinggevende', 'collega', 'tsw'],
+        help: ['leidinggevende', 'collega'],
         steps: [
           {
             kind: 'scene',

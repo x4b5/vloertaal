@@ -79,7 +79,7 @@ export const geldUnit: RuleUnit = {
           options: [
             { id: 'a', text: 'Hij zegt niets. Het is maar een klein baantje.', best: false, feedback: 'Niet doen. Dan moet hij later veel terugbetalen.' },
             { id: 'b', text: 'Hij stopt zelf meteen met zijn hele WW.', best: false, feedback: 'Dat hoeft niet. Hij kan vaak een deel houden.' },
-            { id: 'c', text: 'Hij geeft zijn uren en zijn loon door aan UWV.', best: true, feedback: 'Goed. Dan klopt zijn WW, en is hij veilig.' },
+            { id: 'c', text: 'Hij geeft zijn uren en zijn loon door aan UWV.', best: true, feedback: 'Goed. Dan klopt zijn WW, en krijgt hij later geen problemen.' },
           ],
           why: 'Werk naast je WW geef je altijd door aan UWV. Niet doorgeven is fraude.', whyMore: 'UWV haalt dan een deel van je loon van je WW af. Bij fraude moet je terugbetalen, vaak met een boete.',
         },
@@ -438,7 +438,7 @@ export const geldUnit: RuleUnit = {
         {
           kind: 'whoask',
           id: 'r.l.geld.5.wa1',
-          question: 'Piotr verhuist nu zijn werk stopt. Waar geeft hij zijn nieuwe adres door?',
+          question: 'Piotr verhuist, want zijn werk stopt. Waar geeft hij zijn nieuwe adres door?',
           options: [
             { id: 'a', who: 'uitzendbureau', best: false, feedback: 'Het bureau moet het ook weten. Maar inschrijven doe je bij de gemeente.' },
             { id: 'b', who: 'gemeente', best: true, feedback: 'Goed. Je nieuwe adres geef je door aan de gemeente.' },

@@ -170,7 +170,7 @@ export const baseTips: CultureTip[] = [
       { id: 'c.unsafe.o2', en: 'Say nothing, because nothing happened.', best: false },
       { id: 'c.unsafe.o3', en: 'Fix the pallet yourself and tell nobody.', best: false },
     ],
-    why: { id: 'c.unsafe.w', en: 'A near-accident is a warning. Reporting it helps prevent a real accident. Your employer may not punish you for reporting it.' },
+    why: { id: 'c.unsafe.w', en: 'A near-accident is a warning. Reporting it helps prevent a real accident. Your employer is not allowed to punish you for reporting it.' },
   }),
   // "Het alarm gaat. Wat doe je?" (the owner's plan, phase 2, 4 November 2026). No closing line:
   // what to do at an alarm is the same everywhere; where the exits and the assembly point are, the

@@ -1205,7 +1205,7 @@ const moreTips = [
     '🧭',
     'Work and integration',
     'Do you have to do the civic integration (inburgering)? Tell your employer, and tell the gemeente that you work. Ask early if your language classes can fit around your roster. Not sure if you may work here? Check it before you start, for example at the IND, UWV or VluchtelingenWerk. Do they ask you to register as self-employed (zzp’er) for this job? Ask for advice first.',
-    ['Ik heb op dinsdag taalles. Kan mijn rooster daar rekening mee houden?', 'I have a language class on Tuesday. Can my roster take that into account?'],
+    ['Ik heb op dinsdag taalles. Kunt u daar in mijn rooster rekening mee houden?', 'I have a language class on Tuesday. Can you take that into account in my roster?'],
     'Your language class is on Tuesday morning. Your new roster says you work then. What do you do?',
     [
       'Ask your supervisor to change the roster.',

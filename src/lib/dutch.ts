@@ -11,6 +11,7 @@ const SEAMS: [whole: string, at: number | number[]][] = [
   ['veiligheidsschoenen', 11],
   ['veiligheidsbril', 11],
   ['leidinggevende', 7],
+  ['linkerachterlamp', [6, 12]],
   ['handschoenen', 4],
   ['snijhandschoen', [4, 8]],
   ['snijhandschoenen', [4, 8]],

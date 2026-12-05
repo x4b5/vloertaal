@@ -301,7 +301,7 @@ export const be: BeUnit = {
       {
         // Les 9.4 · Ontslag en het einde van je job
         id: 'r.be.l.rechten.4',
-        title: 'Ontslag en het einde van je baan',
+        title: 'Ontslag en het einde van je job',
         goal: 'Je tekent niets over ontslag zonder advies. Je kent je basisrechten bij ontslag.',
         remember: 'Teken nooit iets over ontslag zonder advies.',
         // Wie kan je helpen: een vakbond (ABVV, ACV, ACLVB; word lid vóór je een probleem hebt) ·
@@ -368,7 +368,7 @@ export const be: BeUnit = {
             id: 'r.be.l.rechten.4.tf2',
             statement: 'Ben je ontslagen? Dan mag je je baas vragen waarom.',
             answer: true,
-            why: 'Vraag het met een aangetekende brief. Dat is een brief met bewijs van de post. Doe dat binnen 2 maanden na het einde van je werk. Je baas moet dan binnen 2 maanden antwoorden. Soms geeft je baas de reden al zelf. Een vakbond helpt je met de brief.',
+            why: 'Werkte je er minstens 6 maanden? Vraag het dan met een aangetekende brief. Dat is een brief met bewijs van de post. Doe dat binnen 2 maanden na het einde van je werk. Je baas moet dan binnen 2 maanden antwoorden. Soms geeft je baas de reden al zelf. Een vakbond helpt je met de brief.',
           },
           // ⚖️ check: de C4 vermeldt de reden van het einde; met de C4 vraag je je uitkering aan bij je uitbetalingsinstelling (vakbond of HVW), die het dossier naar de RVA stuurt (rva.be; securex.be "ontslagmotivering versus ontslagreden op de C4"; zoekresultaten)
           // ⚖️ check: na ontslag schrijf je je in als werkzoekende bij de VDAB (vdab.be "wanneer heb ik recht op een werkloosheidsuitkering")

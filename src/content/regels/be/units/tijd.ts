@@ -263,7 +263,7 @@ export const be: BeUnit = {
               { id: 'b', text: 'Hij vraagt eerst hoeveel uur het is, en wat hij krijgt.', best: true, feedback: 'Goed. Dan weet hij waar hij ja tegen zegt.' },
               { id: 'c', text: 'Hij zegt niets, en hij blijft gewoon wat langer.', best: false, feedback: 'Dan is er niets afgesproken. Dat geeft later gedoe.' },
             ],
-            why: 'Vrijwillige overuren kies je zelf. Je baas mag je niet verplichten. Je mag hooguit 360 uur per jaar doen. Voor een deel betaal je geen RSZ en belasting. Overloon krijg je daar vaak niet voor. Vraag uitleg bij de personeelsdienst of een vakbond.',
+            why: 'Vrijwillige overuren kies je zelf. Je baas mag je niet verplichten. Je mag hooguit 360 uur per jaar doen, in de horeca meer. Voor een deel betaal je geen RSZ en belasting. Overloon krijg je daar vaak niet voor. Vraag uitleg bij de personeelsdienst of een vakbond.',
           },
           {
             kind: 'whoask',

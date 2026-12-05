@@ -19,9 +19,9 @@ export const be: BeUnit = {
       {
         // Les Z.1 · Hygiëne: schone handen, geen juwelen
         id: 'r.be.l.care.1',
-        title: 'Hygiëne: schone handen, geen sieraden',
+        title: 'Hygiëne: schone handen, geen juwelen',
         goal: 'Je kent de hygiëneregels in de zorg. Je weet waarom ze er zijn.',
-        remember: 'Schone handen voor en na elke bewoner. Geen sieraden aan handen en polsen.',
+        remember: 'Schone handen voor en na elke bewoner. Geen juwelen aan handen en polsen.',
         // Wie kan je helpen: je leidinggevende of hoofdverpleegkundige · de referentieverpleegkundige
         //   voor ziekenhuishygiëne · de arbeidsarts.
         help: ['leidinggevende', 'arbeidsarts'],
@@ -43,10 +43,10 @@ export const be: BeUnit = {
             kind: 'rule',
             id: 'r.be.l.care.1.ru1',
             emoji: '🧼',
-            title: 'Schone handen voor en na elke bewoner. Geen sieraden aan handen en polsen.',
+            title: 'Schone handen voor en na elke bewoner. Geen juwelen aan handen en polsen.',
             body: [
               'Maak je handen schoon voor en na elke bewoner.',
-              'Geen sieraden aan je handen en polsen.',
+              'Geen juwelen aan je handen en polsen.',
               'Je nagels zijn kort en zonder nagellak.',
               'Kun je besmettelijk zijn? Bel vóór je dienst.',
             ],
@@ -58,7 +58,7 @@ export const be: BeUnit = {
             id: 'r.be.l.care.1.tf1',
             statement: 'In de zorg draag je geen ring en geen uurwerk.',
             answer: true,
-            why: 'Onder een ring of uurwerk blijven bacteriën zitten. Zo kunnen bewoners ziek worden. Daarom draag je geen sieraden aan je handen en polsen. Je nagels zijn kort en zonder nagellak. Lang haar draag je vast.',
+            why: 'Onder een ring of uurwerk blijven bacteriën zitten. Zo kunnen bewoners ziek worden. Daarom draag je geen juwelen aan je handen en polsen. Je nagels zijn kort en zonder nagellak. Lang haar draag je vast.',
           },
           // ⚖️ check: handen ontsmetten ook na het uittrekken van handschoenen (Hoge Gezondheidsraad, handhygiëne)
           {
@@ -94,7 +94,7 @@ export const be: BeUnit = {
             ],
             why: 'Je leidinggevende kent de richtlijnen. Vaak is er ook een collega die op hygiëne let.',
           },
-          { kind: 'model', id: 'r.be.l.care.1.mo1', context: 'Je doet je sieraden af voor je dienst.', nl: 'Mijn ring en uurwerk gaan af. Waar kan ik ze veilig leggen?' },
+          { kind: 'model', id: 'r.be.l.care.1.mo1', context: 'Je doet je juwelen af voor je dienst.', nl: 'Mijn ring en uurwerk gaan af. Waar kan ik ze veilig leggen?' },
         ],
       },
       {
@@ -197,7 +197,7 @@ export const be: BeUnit = {
   },
   zegHet: {
     'r.be.l.care.1.mo1': [
-      { text: 'Mijn ring blijft aan. Hij is heel belangrijk voor mij.', feedback: 'Dat snap ik. Maar in de zorg gaan sieraden af.' },
+      { text: 'Mijn ring blijft aan. Hij is heel belangrijk voor mij.', feedback: 'Dat snap ik. Maar in de zorg gaan juwelen af.' },
       { text: 'Ik doe ze straks af. Eerst help ik deze bewoner.', feedback: 'Te laat. Sieraden gaan af vóór je begint.' },
     ],
     'r.be.l.care.2.mo1': [

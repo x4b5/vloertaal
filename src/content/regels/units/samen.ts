@@ -67,7 +67,7 @@ export const samenUnit: RuleUnit = {
           id: 'r.l.samen.1.wd2',
           situation: 'Jayden laat een bak saus vallen. Niemand zag het. Wat kan Jayden het beste doen?',
           options: [
-            { id: 'a', text: 'Hij ruimt het snel op, en hij zegt er niets over.', best: false, feedback: 'Opruimen is goed. Maar de saus is nu op.' },
+            { id: 'a', text: 'Hij ruimt het snel op, en hij zegt er niets over.', best: false, feedback: 'Opruimen is goed. Maar niemand weet dat de saus op is.' },
             { id: 'b', text: 'Hij zegt het meteen tegen Sanne.', best: true, feedback: 'Goed. Dan kan zij op tijd nieuwe saus regelen.' },
             { id: 'c', text: 'Hij zegt dat de bak al scheef stond.', best: false, feedback: 'Dan klopt het verhaal niet. Dat kost vertrouwen.' },
           ],
@@ -85,7 +85,7 @@ export const samenUnit: RuleUnit = {
             { id: 'b', text: 'Hij knikt, en hij werkt verder zoals eerst.', best: false, feedback: 'Dan blijft het hetzelfde. En Sanne denkt dat hij het snapt.' },
             { id: 'c', text: 'Hij vraagt: "Kun je een voorbeeld geven?"', best: true, feedback: 'Goed. Met een voorbeeld weet hij wat hij anders kan doen.' },
           ],
-          why: 'Feedback is wat iemand zegt over je werk. Luister eerst. Snap je het niet? Vraag om een voorbeeld.', whyMore: 'Verdedig je niet meteen. Zeg dan: "Bedankt, dat is goed om te weten." En probeer het.',
+          why: 'Feedback is wat iemand zegt over je werk. Luister eerst. Snap je het niet? Vraag om een voorbeeld.', whyMore: 'Verdedig je niet meteen. Zeg liever: "Bedankt, dat is goed om te weten." En probeer het.',
         },
         { kind: 'model', id: 'r.l.samen.1.mo1', context: 'Je krijgt directe feedback.', nl: 'Oké, zo dan? Fijn dat je het laat zien.' },
       ],

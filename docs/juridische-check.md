@@ -499,7 +499,7 @@ ______________________________________________________________
 >
 > *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
 
-**Zeg het zo (Nederlands):** „Ik heb op dinsdag taalles. Kan mijn rooster daar rekening mee houden?” — *I have a language class on Tuesday. Can my roster take that into account?*
+**Zeg het zo (Nederlands):** „Ik heb op dinsdag taalles. Kunt u daar in mijn rooster rekening mee houden?” — *I have a language class on Tuesday. Can you take that into account in my roster?*
 
 **Situatie in de les:** Your language class is on Tuesday morning. Your new roster says you work then. What do you do?  
 **Goede antwoord:** Ask your supervisor to change the roster.  

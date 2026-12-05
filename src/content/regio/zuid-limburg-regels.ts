@@ -88,9 +88,9 @@ export const zlRegelsUnit: RuleUnit = {
         {
           kind: 'whatdo',
           id: 'rg.zl.r.l.1.wd2',
-          situation: 'Joep komt uit België en gaat in Maastricht wonen. Hij moet zich voor het eerst inschrijven. Wat doet hij?',
+          situation: 'Wout komt uit België en gaat in Maastricht wonen. Hij moet zich voor het eerst inschrijven. Wat doet hij?',
           options: [
-            { id: 'a', text: 'Hij loopt op maandagochtend naar het gemeentehuis.', best: false, feedback: 'Dan moet hij misschien terugkomen. Bij de gemeente werk je vaak op afspraak.' },
+            { id: 'a', text: 'Hij loopt op maandagochtend naar het gemeentehuis.', best: false, feedback: 'Dan moet hij misschien terugkomen. De gemeente werkt vaak op afspraak.' },
             { id: 'b', text: 'Hij laat zijn werkgever het regelen.', best: false, feedback: 'Je werkgever mag helpen, maar jij moet zelf naar de gemeente.' },
             { id: 'c', text: 'Hij kijkt op de site van de gemeente en maakt een afspraak.', best: true, feedback: 'Goed. Op de site staat ook wat je mee moet nemen.' },
           ],
@@ -111,7 +111,7 @@ export const zlRegelsUnit: RuleUnit = {
       id: 'rg.zl.r.l.2',
       title: 'Wonen en reizen in de regio',
       goal: 'Je weet hoe je in Zuid-Limburg een sociale huurwoning zoekt. Je weet hoe je met bus en trein naar je werk reist.',
-      remember: 'Huis zoeken? Schrijf je op tijd in. Betaal nooit voor een huis dat je niet zag.',
+      remember: 'Huis zoeken? Schrijf je op tijd in. Betaal nooit voor een huis dat je niet hebt gezien.',
       // Wie kan je helpen: thuisinlimburg.nl ⚖️ · je woningcorporatie · arriva.nl, ns.nl of 9292.nl ⚖️ ·
       //   je werkgever of HR, voor reiskosten · in de app: de Sociale kaart, bij "Wonen".
       help: ['woningcorporatie', 'hr', 'leidinggevende'],
@@ -132,7 +132,7 @@ export const zlRegelsUnit: RuleUnit = {
           kind: 'rule',
           id: 'rg.zl.r.l.2.ru1',
           emoji: '🏘️',
-          title: 'Huis zoeken? Schrijf je op tijd in. Betaal nooit voor een huis dat je niet zag.',
+          title: 'Huis zoeken? Schrijf je op tijd in. Betaal nooit voor een huis dat je niet hebt gezien.',
           body: [
             'De meeste woningcorporaties in Zuid-Limburg staan op thuisinlimburg.nl.',
             'Inschrijven is gratis. Verleng je inschrijving elk jaar.',
@@ -172,7 +172,7 @@ export const zlRegelsUnit: RuleUnit = {
             { id: 'b', text: 'Hij zegt de baan af. Zonder auto lukt het niet.', best: false, feedback: 'Jammer. Vaak is er een andere oplossing.' },
             { id: 'c', text: 'Hij vraagt op zijn werk of hij met iemand kan meerijden, of hij gaat fietsen.', best: true, feedback: 'Goed. Bij grote bedrijven rijden collega’s vaak samen.' },
           ],
-          why: 'In Zuid-Limburg wonen en werken veel mensen in verschillende plaatsen. Bij vroege of late diensten rijdt de bus soms niet. Vraag op je werk naar samen rijden of een busje van de baas. Vraag ook of je reiskosten terugkrijgt. Dat staat in je contract of cao. Kijk op 9292.nl hoe je reist. Let op: in Zuid-Limburg zijn veel heuvels. Een elektrische fiets helpt.',
+          why: 'In Zuid-Limburg wonen en werken veel mensen in verschillende plaatsen. Bij vroege of late diensten rijdt de bus soms niet. Vraag op je werk naar samenrijden of een busje van de baas. Vraag ook of je reiskosten terugkrijgt. Dat staat in je contract of cao. Kijk op 9292.nl hoe je reist. Let op: in Zuid-Limburg zijn veel heuvels. Een elektrische fiets helpt.',
         },
         {
           kind: 'model',
@@ -226,7 +226,7 @@ export const zlRegelsUnit: RuleUnit = {
           situation: 'Bogdan wil het werk wel. Wat doet hij eerst?',
           options: [
             { id: 'a', text: 'Hij tekent snel. Hij regelt de rest later wel.', best: false, feedback: 'Dat snap ik. Maar dan krijgt hij later misschien problemen.' },
-            { id: 'b', text: 'Hij vraagt eerst gratis advies bij het GrensInfoPunt.', best: true, feedback: 'Goed. Die kennen de regels van alle drie de landen.' },
+            { id: 'b', text: 'Hij vraagt eerst gratis advies bij het GrensInfoPunt.', best: true, feedback: 'Goed. De mensen daar kennen de regels van alle drie de landen.' },
             { id: 'c', text: 'Hij vraagt het aan zijn buurman. Die werkte vroeger ook in Duitsland.', best: false, feedback: 'Zijn buurman bedoelt het goed. Maar elke situatie is anders.' },
           ],
           why: 'Werk je in het ene land en woon je in het andere? Dan heet je grensarbeider. Er gelden dan andere regels voor belasting, je uitkering, je pensioen en je zorgverzekering. Het GrensInfoPunt geeft gratis advies. Dat kan per telefoon, online of op afspraak. Er is een GrensInfoPunt in Maastricht, en een in Aken en Herzogenrath, vlak bij Kerkrade.',
@@ -238,7 +238,7 @@ export const zlRegelsUnit: RuleUnit = {
           id: 'rg.zl.r.l.3.tf1',
           statement: 'Woon je in Nederland en werk je in Duitsland? Dan betaal je altijd belasting in Nederland.',
           answer: false,
-          why: 'Waar je belasting betaalt, staat in afspraken tussen de landen. Vaak betaal je belasting in het land waar je werkt. Maar er zijn uitzonderingen, bijvoorbeeld als je ook thuiswerkt. Voor je zorgverzekering en je uitkering kijk je meestal ook naar het land waar je werkt. Werk je in twee landen? Dan kan het anders zijn. Vraag het dus altijd na.',
+          why: 'Waar je belasting betaalt, staat in afspraken tussen de landen. Vaak betaal je belasting in het land waar je werkt. Maar er zijn uitzonderingen, bijvoorbeeld als je ook thuiswerkt. Je zorgverzekering heb je meestal in het land waar je werkt. Word je werkloos? Dan krijg je je uitkering meestal in het land waar je woont. Werk je in twee landen? Dan kan het anders zijn. Vraag het dus altijd na.',
         },
         // ⚖️ check: Grensarbeid ⚖️; samen met het GrensInfoPunt, UWV en de gemeenten ⚖️; spreekuren in
         //   Maastricht en Heerlen, op afspraak ⚖️.
@@ -248,7 +248,7 @@ export const zlRegelsUnit: RuleUnit = {
           id: 'rg.zl.r.l.3.wa1',
           question: 'Yonas woont in Maastricht. Hij wil werk zoeken in België. Hij wil ook weten hoe hij een cv voor België schrijft. Waar gaat hij heen?',
           options: [
-            { id: 'a', who: 'grensinfopunt', best: true, feedback: 'Goed. Zij helpen met werk zoeken over de grens, en met je cv.' },
+            { id: 'a', who: 'grensinfopunt', best: true, feedback: 'Goed. Het GrensInfoPunt werkt samen met Grensarbeid. Die helpen met werk zoeken over de grens, en met je cv.' },
             { id: 'b', who: 'huisarts', best: false, feedback: 'De huisarts helpt met je gezondheid, niet met werk zoeken.' },
             { id: 'c', who: 'woningcorporatie', best: false, feedback: 'Die helpt met een huis, niet met werk.' },
           ],
@@ -307,7 +307,7 @@ export const zlRegelsUnit: RuleUnit = {
             { id: 'b', text: 'Ze vraagt het een week van tevoren. Dan is het nog vroeg genoeg.', best: false, feedback: 'Dat is vaak te laat. Dan zijn de vrije dagen al weg.' },
             { id: 'c', text: 'Ze vraagt het nu al aan haar leidinggevende, en ze krijgt het antwoord op papier.', best: true, feedback: 'Goed. Vroeg vragen is slim met carnaval.' },
           ],
-          why: 'Carnaval valt elk jaar op een andere datum, in februari of maart. Het is van zondag tot en met dinsdag. In Limburg begint het vaak al op zaterdag. Sommige bedrijven gaan dicht. Andere zijn juist heel druk: horeca, winkels, vervoer en zorg. Veel collega’s willen dan vrij. Vraag het daarom vroeg. Kijk op de kalender wanneer het is.',
+          why: 'Carnaval valt elk jaar op een andere datum, in februari of maart. Het is van zondag tot en met dinsdag. In Limburg begint het vaak al op zaterdag. Sommige bedrijven gaan dicht. Bij andere is het juist heel druk: in de horeca, winkels, het vervoer en de zorg. Veel collega’s willen dan vrij. Vraag het daarom vroeg. Kijk op de kalender wanneer het is.',
         },
         // ⚖️ check: geen officiële feestdag ⚖️; vakantiedagen bij een collectieve sluiting, als het klopt met
         //   contract of cao ⚖️ (doc 7.25).

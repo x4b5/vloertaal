@@ -302,7 +302,7 @@ export const facilitairUnit: RuleUnit = {
           why: 'Kijk naar een pakket voor je tekent. Is het kapot? Schrijf het op.',
           whyMore: 'Ruikt een pakket raar, of lekt het? Maak het niet open, en zeg het tegen je leidinggevende.',
         },
-        { kind: 'model', id: 'r.l.facilitair.1.mo1', context: 'Iemand belt en vraagt het nummer van een collega.', nl: 'Dat nummer mag ik niet geven. Zal ik vragen of ze u terugbelt?' },
+        { kind: 'model', id: 'r.l.facilitair.1.mo1', context: 'Iemand belt en vraagt het nummer van een collega.', nl: 'Dat nummer mag ik niet geven. Zal ik vragen of mijn collega u terugbelt?' },
       ],
     },
     {

@@ -342,14 +342,14 @@ export const zlSocialMap: SocialMapEntry[] = [
     //   budgetbeheer for the gemeenten, inloopspreekuren; the numbers on its pages differ (045-560 5705, 088-101 99 99).
     id: 'rg.zl.k.kredietbank', category: 'schulden', emoji: '💶',
     name: 'Kredietbank Limburg',
-    when: 'Hulp bij schulden en budgetbeheer, voor je gemeente. In Maastricht, het Heuvelland en Sittard-Geleen zijn inloopspreekuren. In Parkstad maak je een afspraak.',
+    when: 'Hulp bij schulden en bij het beheren van je geld. De Kredietbank doet dat voor de gemeenten. In Maastricht, het Heuvelland en Sittard-Geleen zijn inloopspreekuren. In Parkstad maak je een afspraak.',
     url: 'https://www.kredietbanklimburg.nl', tel: '088-101 9999', area: ['all'], checked: N, source: 'official',
   },
   {
     // 16-10: geldfit.nl (search result): 0800-8115, free and anonymous, also WhatsApp and chat.
     id: 'rg.zl.k.geldfit', category: 'schulden', emoji: '💶',
     name: 'Geldfit',
-    when: 'Je weet niet zeker of je geldzorgen hebt. Gratis en anoniem.',
+    when: 'Je maakt je zorgen over geld. Je wilt eerst zelf kijken hoe het zit. Gratis en anoniem.',
     url: 'https://www.geldfit.nl', tel: '0800-8115', area: ['all'], checked: N, source: 'official',
   },
   {
@@ -496,7 +496,7 @@ export const zlSocialMap: SocialMapEntry[] = [
     // Heuvelland from January. The six gemeenten are only in a vacancy on the same site.
     id: 'rg.zl.k.refugeeteam', category: 'nieuwkomers', emoji: '🧭',
     name: 'Refugee Team',
-    when: 'Begeleiding voor statushouders in Maastricht en het Heuvelland.',
+    when: 'Hulp voor nieuwkomers met een verblijfsvergunning (statushouders) in Maastricht en het Heuvelland.',
     url: 'https://refugeeteam.nl', area: ['mh'], checked: N, source: 'official',
   },
   // 14-11: the row "Parkstad en Westelijke Mijnstreek: vraag bij je gemeente wie je begeleidt" is out: it named

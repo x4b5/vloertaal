@@ -85,7 +85,7 @@ export const be: BeUnit = {
             ],
             why: 'Iedereen kan zeggen dat hij de baas is. Kijk het na, ook als iemand haast heeft. Volg de regels van het gebouw.',
           },
-          { kind: 'model', id: 'r.be.l.beveiliging.1.mo1', context: 'Op je ronde zie je een deur open staan. Je belt de meldkamer.', nl: 'Ik ben op ronde. Bij loods 3 staat een deur open. Ik hoor binnen geluid.' },
+          { kind: 'model', id: 'r.be.l.beveiliging.1.mo1', context: 'Op je ronde zie je een deur openstaan. Je belt de meldkamer.', nl: 'Ik ben op ronde. Bij loods 3 staat een deur open. Ik hoor binnen geluid.' },
         ],
       },
       {

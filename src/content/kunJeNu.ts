@@ -401,7 +401,7 @@ export const KUN_TAAL: KunOnderwerp[] = [
   ]),
   // De milieustraat (23 November 2026): two lines.
   onderwerp('u.recycling', 'De milieustraat', [
-    ['Ik kan een bezoeker zeggen waar zijn afval heen moet.', 'A1', 'gesprekken', 'I can tell a visitor where their waste goes.'],
+    ['Ik kan een bezoeker vertellen waar zijn afval heen moet.', 'A1', 'gesprekken', 'I can tell a visitor where their waste goes.'],
     ['Ik kan zeggen dat de pers vastzit.', 'A1', 'spreken', 'I can say that the press is stuck.'],
   ]),
   // De kinderen (23 November 2026, the new sector Kinderopvang): two lines.
@@ -566,7 +566,7 @@ export const KUN_REGELS: KunOnderwerp[] = [
   ]),
   onderwerp('r.horeca', 'Werken in de horeca', [
     ['Ik kan de regels voor schoon werken lezen.', '1F', 'lezen'],
-    ['Ik kan een vraag over allergie navragen in de keuken.', '1F', 'gesprekken'],
+    ['Ik kan in de keuken naar allergieën vragen.', '1F', 'gesprekken'],
   ]),
   onderwerp('r.clean', 'Werken in de schoonmaak', [
     ['Ik kan het etiket van een schoonmaakmiddel lezen.', '1F', 'lezen'],

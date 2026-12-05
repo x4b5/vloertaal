@@ -333,6 +333,9 @@ const PENDING_RECORDING = new Set<string>([
   'Vis met peen en aardappels.',
   // "Werken op hoogte" (l.height, 5 December 2026):
   'Ja. Ik houd hem vast tot je beneden bent.',
+  // The language critic of the whole course (5 December 2026):
+  'Laat hem even gaan liggen. Ik haal hulp.',
+  'Bij het papier. Haal er eerst het eten uit.',
 ]);
 
 

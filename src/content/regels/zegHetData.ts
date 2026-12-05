@@ -209,7 +209,7 @@ export const ZEG_HET_NL: Record<string, ZegHetWrong> = {
   ],
   'r.l.geld.3.mo1': [
     { text: 'Ik heb een brief van de Belastingdienst. Ik gooi hem maar weg.', feedback: 'Dan mis je misschien iets belangrijks. Vraag om hulp.' },
-    { text: 'Ik heb een brief gekregen. Kun je ergens mee helpen?', feedback: 'Dan weet de ander niet waarmee. Zeg van wie de brief is.' },
+    { text: 'Ik heb een brief gekregen. Kun je me ergens mee helpen?', feedback: 'Dan weet de ander niet waarmee. Zeg van wie de brief is.' },
   ],
   'r.l.geld.4.mo1': [
     { text: 'Ik heb wat problemen. Het gaat wel.', feedback: 'Dan weet niemand dat het om schulden gaat.' },
@@ -388,7 +388,7 @@ export const ZEG_HET_NL: Record<string, ZegHetWrong> = {
   ],
   'r.l.werkplaats.2.mo1': [
     { text: 'De remmen zijn bijna op. Ik doe ze er meteen bij.', feedback: 'Eerst moet de klant ja zeggen. Meld het eerst.' },
-    { text: 'Ik zag iets aan de remmen. Maar goed, niet mijn werk.', feedback: 'Dan hoort de klant het niet. Zeg het tegen je chef. Die belt haar.' },
+    { text: 'Ik zag iets aan de remmen. Maar goed, niet mijn werk.', feedback: 'Dan hoort de klant het niet. Zeg het tegen je chef. Die belt de klant.' },
   ],
   // De zes sectoren van 23 november 2026 (curriculum, deel 9).
   'r.l.groen.1.mo1': [
@@ -401,7 +401,7 @@ export const ZEG_HET_NL: Record<string, ZegHetWrong> = {
   ],
   'r.l.facilitair.1.mo1': [
     { text: 'Natuurlijk, ik zoek het nummer even voor u op.', feedback: 'Het nummer van een collega is privé. Geef het niet.' },
-    { text: 'Dat gaat u helemaal niets aan. Ik hang nu op, hoor.', feedback: 'Dat klinkt boos. Bied liever aan dat ze terugbelt.' },
+    { text: 'Dat gaat u helemaal niets aan. Ik hang nu op, hoor.', feedback: 'Dat klinkt boos. Bied liever aan dat je collega terugbelt.' },
   ],
   'r.l.facilitair.2.mo1': [
     { text: 'Er is iets met het plafond. Iemand moet maar eens kijken.', feedback: 'Dat is vaag. Zeg waar het is en wat je ziet.' },
@@ -424,8 +424,8 @@ export const ZEG_HET_NL: Record<string, ZegHetWrong> = {
     { text: 'Ik weet het niet. Doe maar wat jij wilt, hoor.', feedback: 'Dan beslist niemand. Vraag het de ploegleider.' },
   ],
   'r.l.afval.1.mo1': [
-    { text: 'Rij maar, ik loop wel even achterlangs.', feedback: 'Achter de wagen ziet de chauffeur je niet.' },
-    { text: 'Ik sta ergens. Rij maar gewoon achteruit.', feedback: 'Dat is vaag. Zeg waar je staat, en vraag of hij je ziet.' },
+    { text: 'Rijd maar, ik loop wel even achterlangs.', feedback: 'Achter de wagen ziet de chauffeur je niet.' },
+    { text: 'Ik sta ergens. Rijd maar gewoon achteruit.', feedback: 'Dat is vaag. Zeg waar je staat, en vraag of hij je ziet.' },
   ],
   'r.l.afval.2.mo1': [
     { text: 'Ik weet niet wat het is. Ik ruik er even aan.', feedback: 'De damp kan giftig zijn. Zet hem apart.' },

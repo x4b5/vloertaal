@@ -240,7 +240,7 @@ export const be: BeUnit = {
             options: [
               { id: 'a', who: 'justitiehuis', best: false, feedback: 'Daar krijg je advies, maar geen uitkering.' },
               { id: 'b', who: 'ocmw', best: false, feedback: 'Ben je je werk kwijt? Dan is de werkloosheid meestal de eerste stap.' },
-              { id: 'c', who: 'hvw', best: true, feedback: 'Goed. De HVW of je vakbond helpt je aanvraag en betaalt uit.' },
+              { id: 'c', who: 'hvw', best: true, feedback: 'Goed. De HVW of je vakbond helpt je met je aanvraag en betaalt uit.' },
             ],
             why: 'Schrijf je in bij de VDAB. Vraag je uitkering aan bij een vakbond of bij de HVW. Neem je C4 mee. De RVA beslist over je uitkering.',
           },
@@ -364,7 +364,7 @@ export const be: BeUnit = {
             options: [
               { id: 'a', who: 'tsw', best: true, feedback: 'Goed. Zij controleren of bedrijven genoeg betalen.' },
               { id: 'b', who: 'politie', best: false, feedback: 'De politie is voor misdaad en gevaar. Te weinig loon meld je ergens anders.' },
-              { id: 'c', who: 'interimkantoor', best: false, feedback: 'Werk je via interim? Vraag het daar eerst. Maar zij zijn je werkgever.' },
+              { id: 'c', who: 'interimkantoor', best: false, feedback: 'Werk je via interim? Vraag het daar eerst. Maar zij controleren niet: zij zijn zelf je werkgever.' },
             ],
             why: 'Bij te weinig loon kun je naar Toezicht op de Sociale Wetten. Je naam blijft daar geheim. Een vakbond helpt je ook.',
           },
@@ -414,7 +414,7 @@ export const be: BeUnit = {
               'Dat doe je via een ondernemingsloket.',
               'Je betaalt zelf je sociale bijdragen, via een sociaal verzekeringsfonds.',
               'Je krijgt geen loon als je ziek bent, en geen werkloosheidsuitkering.',
-              'Bepaalt het bedrijf je uren, je werk en je controle? Dan ben je misschien werknemer.',
+              'Bepaalt het bedrijf je uren en je werk, en controleert het je? Dan ben je misschien werknemer.',
             ],
             rule: 'geschreven',
           },
