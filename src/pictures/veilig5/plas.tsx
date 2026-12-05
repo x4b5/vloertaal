@@ -6,9 +6,8 @@ export default {
   // and the rings it makes. Only the puddle: no warning sign (other pictures have that).
   'w.plas': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The grey floor, with the seams of its tiles */}
+      {/* The grey floor */}
       <ellipse cx="60" cy="80" rx="54" ry="26" fill={PAL.mist} />
-      <path d="M8 68Q60 61 112 68M30 56L18 104M84 55L98 104" fill="none" stroke={PAL.silverShade} strokeWidth="1.6" />
       {/* The puddle: an uneven pool, darker along its lower right */}
       <Shade color={PAL.skyShade} opacity={1} at={[94, 100, 44, 13]}>
         <path d="M14 78C12 69 25 62 38 64C47 59 63 58 74 62C88 59 104 66 104 76C107 86 96 94 82 93C71 99 50 99 39 95C25 97 15 89 14 78Z" fill={PAL.sky} />

@@ -3,14 +3,15 @@ import { PAL } from '../kit';
 
 /**
  * A piece of the black cord lying on the floor: a soft shadow, its lighter rim (so the black reads on
- * the dark card), then the cord. Drawn piece by piece, so where it crosses itself the upper piece's
+ * the dark card), then the cord with a thin sheen along its top. Drawn piece by piece, so where it crosses itself the upper piece's
  * rim lies over the lower one.
  */
 const cord = (d: string) => (
   <g fill="none" strokeLinecap="round" strokeLinejoin="round">
     <path d={d} stroke="#000" strokeWidth="8" opacity=".14" transform="translate(1.5 3)" />
-    <path d={d} stroke={PAL.steel} strokeWidth="10" />
-    <path d={d} stroke={PAL.slateDark} strokeWidth="6.4" />
+    <path d={d} stroke={PAL.steel} strokeWidth="11" />
+    <path d={d} stroke={PAL.slateDark} strokeWidth="6.6" />
+    <path d={d} stroke={PAL.steelDark} strokeWidth="1.6" transform="translate(-0.6 -1.4)" />
   </g>
 );
 
@@ -20,7 +21,7 @@ export default {
   // black, for the dark card.
   'w.snoer': () => (
     <g>
-      {cord('M4 78C16 70 30 68 40 74C52 82 50 98 36 98C22 98 20 82 34 78')}
+      {cord('M-6 82C12 70 30 68 40 74C52 82 50 98 36 98C22 98 20 82 34 78')}
       {cord('M34 78C50 74 54 54 44 46C34 38 22 46 28 56C34 64 50 64 60 60')}
       {cord('M60 60C72 54 74 72 66 80C60 88 70 96 80 90')}
       {/* The plug: strain relief, ribbed grip, round front plate, two pins */}
