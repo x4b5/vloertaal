@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Umiem powtórzyć krótkie zdania z trudnymi dźwiękami.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Rozumiem ostrzeżenie takie jak „Pas op!”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Umiem powiedzieć, że jeszcze mnie tego nie nauczono.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Umiem poprosić o pomoc, gdy coś jest za ciężkie.", // nieuw, nalezen
     'kjn.u.emergency.1': "Umiem zapytać, gdzie wisi gaśnica.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Umiem zgłosić wypadek.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Umiem powiedzieć, jakie mam doświadczenie.", // nieuw, nalezen // nagelezen AI 28 nov

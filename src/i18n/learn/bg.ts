@@ -284,6 +284,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Питат за обедната почивка: часът и колко трае.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Някой ще припадне: нека полежи, а ти отиваш за помощ.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Питат дали реагира: не, не реагира.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Питат дали да вдигнете заедно: да, и броиш, за да вдигнете едновременно.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Питат дали някой е ранен: не, но е било на косъм.", // nieuw, nalezen
     'c.vacancy.a.why': "Питат защо се обаждаш: обявата и дали мястото е още свободно.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Отказ: спокоен отговор и въпрос защо.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Разрешението почти изтече: веднага подаваш за ново.", // nieuw, nalezen // nagelezen AI 28 nov

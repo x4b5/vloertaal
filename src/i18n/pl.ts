@@ -825,6 +825,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "Poczekam na karetkę przy wejściu.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "Czy reaguje, kiedy do niego mówisz?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Nie. Nie reaguje.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "Bezpieczne podnoszenie", // nieuw, nalezen
+    'w.knieen': "kolana", // nieuw, nalezen
+    'w.buigen': "zginać", // nieuw, nalezen
+    'w.rechtop': "prosto (z wyprostowanymi plecami)", // nieuw, nalezen
+    'w.dichtbij': "blisko (przy tobie)", // nieuw, nalezen
+    'w.hulpmiddel': "sprzęt pomocniczy (wózek albo podnośnik, który robi ciężką pracę)", // nieuw, nalezen
+    'w.tegelijk': "jednocześnie", // nieuw, nalezen
+    's.lift.1': "Zginaj kolana, nie plecy.", // nieuw, nalezen
+    's.lift.2': "Trzymaj karton blisko ciała.", // nieuw, nalezen
+    's.lift.3': "Ten karton jest za ciężki. Pomożesz mi na chwilę?", // nieuw, nalezen
+    'c.lift.q': "Podnosimy go razem?", // nieuw, nalezen
+    'c.lift.a': "Tak. Na trzy podnosimy jednocześnie.", // nieuw, nalezen
+    'l.nearmiss': "Ostrzeganie i zgłaszanie", // nieuw, nalezen
+    'w.onveilig': "nie jest bezpieczny (jest ryzyko)", // nieuw, nalezen
+    'w.waarschuwen': "ostrzegać", // nieuw, nalezen
+    'w.bijnaongeluk': "prawie wypadek (prawie doszło do wypadku, nikt nie ucierpiał)", // nieuw, nalezen
+    'w.snoer': "przewód (kabel maszyny albo lampy)", // nieuw, nalezen
+    'w.plas': "kałuża (woda albo olej na podłodze)", // nieuw, nalezen
+    'w.omvallen': "przewracać się", // nieuw, nalezen
+    's.nearmiss.1': "Uwaga, na podłodze leży przewód.", // nieuw, nalezen
+    's.nearmiss.2': "Ten stos zaraz się przewróci.", // nieuw, nalezen
+    's.nearmiss.3': "Chcę zgłosić prawie wypadek.", // nieuw, nalezen
+    'c.nearmiss.q': "Czy ktoś jest ranny?", // nieuw, nalezen
+    'c.nearmiss.a': "Nie, ale mało brakowało.", // nieuw, nalezen
     'l.roster': "Twój grafik", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "grafik tygodniowy (kto kiedy pracuje w tym tygodniu)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "aplikacja z grafikiem (twoje zmiany w telefonie)", // nieuw, nalezen // nagelezen AI 28 nov

@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Мога да повторя кратки изречения с трудни звуци.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Мога да разбера предупреждение като „Pas op!“.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Мога да кажа, че още не са ме научили на нещо.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Мога да помоля за помощ, когато нещо е твърде тежко.", // nieuw, nalezen
     'kjn.u.emergency.1': "Мога да попитам къде е пожарогасителят.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Мога да съобщя за злополука.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Мога да кажа какъв опит имам.", // nieuw, nalezen // nagelezen AI 28 nov

@@ -284,6 +284,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Te întreabă de pauza de prânz: ora și cât durează.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Cineva e pe punctul să leșine: îl lași să stea întins și aduci ajutor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Te întreabă dacă răspunde: nu, nu reacționează.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Întrebarea e dacă ridicați împreună: da, și numeri ca să ridicați în același timp.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Întrebarea e dacă e cineva rănit: nu, dar a fost cât pe ce.", // nieuw, nalezen
     'c.vacancy.a.why': "Te întreabă de ce suni: pentru postul liber, și mai e valabil?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Ți se spune nu: răspunzi calm și întrebi de ce.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Ți se spune că permisul expiră în curând: ceri imediat unul nou.", // nieuw, nalezen // nagelezen AI 28 nov

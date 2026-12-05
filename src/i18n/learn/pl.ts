@@ -284,6 +284,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Pytanie o przerwę obiadową: godzina i jak długo trwa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Ktoś zaraz zemdleje: niech się położy, a ty idziesz po pomoc.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Pytanie, czy reaguje: nie, nie reaguje.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Pytanie, czy podnosić razem: tak, i liczysz, żeby podnieść jednocześnie.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Pytanie, czy ktoś jest ranny: nie, ale mało brakowało.", // nieuw, nalezen
     'c.vacancy.a.why': "Pytanie, w jakiej sprawie dzwonisz: oferta pracy i czy jest jeszcze aktualna.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Odmowa: spokojna odpowiedź i pytanie dlaczego.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Zezwolenie prawie wygasło: od razu składasz wniosek o nowe.", // nieuw, nalezen // nagelezen AI 28 nov

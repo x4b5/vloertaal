@@ -822,6 +822,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "Aștept ambulanța la intrare.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "Răspunde când îi vorbești?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Nu. Nu reacționează.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "Cum ridici în siguranță", // nieuw, nalezen
+    'w.knieen': "genunchii", // nieuw, nalezen
+    'w.buigen': "a îndoi", // nieuw, nalezen
+    'w.rechtop': "drept (cu spatele drept)", // nieuw, nalezen
+    'w.dichtbij': "aproape (lângă tine)", // nieuw, nalezen
+    'w.hulpmiddel': "mijlocul ajutător (un cărucior sau un lift care face munca grea)", // nieuw, nalezen
+    'w.tegelijk': "în același timp", // nieuw, nalezen
+    's.lift.1': "Îndoaie genunchii, nu spatele.", // nieuw, nalezen
+    's.lift.2': "Ține cutia aproape de corp.", // nieuw, nalezen
+    's.lift.3': "Cutia asta e prea grea. Mă ajuți puțin?", // nieuw, nalezen
+    'c.lift.q': "O ridicăm împreună?", // nieuw, nalezen
+    'c.lift.a': "Da. La trei ridicăm în același timp.", // nieuw, nalezen
+    'l.nearmiss': "Avertizează și raportează", // nieuw, nalezen
+    'w.onveilig': "nesigur", // nieuw, nalezen
+    'w.waarschuwen': "a avertiza", // nieuw, nalezen
+    'w.bijnaongeluk': "aproape-accidentul (era să se întâmple ceva, nimeni nu s-a rănit)", // nieuw, nalezen
+    'w.snoer': "cablul (firul de la un utilaj sau de la o lampă)", // nieuw, nalezen
+    'w.plas': "balta (apă sau ulei pe jos)", // nieuw, nalezen
+    'w.omvallen': "a se răsturna", // nieuw, nalezen
+    's.nearmiss.1': "Atenție, e un cablu pe jos.", // nieuw, nalezen
+    's.nearmiss.2': "Stiva aceea e gata să se răstoarne.", // nieuw, nalezen
+    's.nearmiss.3': "Vreau să raportez un aproape-accident.", // nieuw, nalezen
+    'c.nearmiss.q': "E cineva rănit?", // nieuw, nalezen
+    'c.nearmiss.a': "Nu, dar a fost cât pe ce.", // nieuw, nalezen
     'l.roster': "Programul tău de lucru", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "programul săptămânal (cine lucrează și când, săptămâna asta)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "aplicația cu programul (turele tale pe telefon)", // nieuw, nalezen // nagelezen AI 28 nov

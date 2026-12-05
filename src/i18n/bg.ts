@@ -822,6 +822,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "Ще посрещна линейката на входа.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "Реагира ли, когато му говориш?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Не. Не реагира.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "Безопасно вдигане", // nieuw, nalezen
+    'w.knieen': "коленете", // nieuw, nalezen
+    'w.buigen': "свивам", // nieuw, nalezen
+    'w.rechtop': "изправено (с прав гръб)", // nieuw, nalezen
+    'w.dichtbij': "близо (до теб)", // nieuw, nalezen
+    'w.hulpmiddel': "помощното средство (количка или подемник, който върши тежката работа)", // nieuw, nalezen
+    'w.tegelijk': "едновременно", // nieuw, nalezen
+    's.lift.1': "Свивай коленете, не гърба.", // nieuw, nalezen
+    's.lift.2': "Дръж кашона близо до тялото си.", // nieuw, nalezen
+    's.lift.3': "Този кашон е твърде тежък. Ще помогнеш ли за малко?", // nieuw, nalezen
+    'c.lift.q': "Да го вдигнем ли заедно?", // nieuw, nalezen
+    'c.lift.a': "Да. На три вдигаме едновременно.", // nieuw, nalezen
+    'l.nearmiss': "Предупреди и съобщи", // nieuw, nalezen
+    'w.onveilig': "небезопасен", // nieuw, nalezen
+    'w.waarschuwen': "предупреждавам", // nieuw, nalezen
+    'w.bijnaongeluk': "почти злополука (едва не стана нещо, никой не пострада)", // nieuw, nalezen
+    'w.snoer': "шнурът (кабелът на машина или лампа)", // nieuw, nalezen
+    'w.plas': "локвата (вода или масло на пода)", // nieuw, nalezen
+    'w.omvallen': "падам, прекатурвам се", // nieuw, nalezen
+    's.nearmiss.1': "Внимавай, на пода има шнур.", // nieuw, nalezen
+    's.nearmiss.2': "Онзи куп всеки момент ще падне.", // nieuw, nalezen
+    's.nearmiss.3': "Искам да съобщя за почти злополука.", // nieuw, nalezen
+    'c.nearmiss.q': "Има ли ранен?", // nieuw, nalezen
+    'c.nearmiss.a': "Не, но беше на косъм.", // nieuw, nalezen
     'l.roster': "Твоят график", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "седмичният график (кой кога работи тази седмица)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "приложението за графика (смените ти в телефона)", // nieuw, nalezen // nagelezen AI 28 nov

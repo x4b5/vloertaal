@@ -85,6 +85,23 @@ const t: CultureTranslation = {
     'c.notyet.o2': 'Jedziesz powoli i ostrożnie, tylko ten jeden raz.',
     'c.notyet.o3': 'Mówisz „ja” i masz nadzieję, że się uda.',
     'c.notyet.w': 'Wózek widłowy bez instruktażu jest niebezpieczny, dla ciebie i dla innych. Prośba o instruktaż albo inną pracę jest normalna, także gdy jest dużo pracy.',
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift': "Za ciężkie? Poproś o pomoc", // nieuw, nalezen
+    'c.lift.b': "Złe podnoszenie to częsta przyczyna bólu pleców w pracy. Zginaj kolana, trzymaj plecy prosto, a ładunek blisko siebie. Nie skręcaj tułowia: obracaj się, przestawiając stopy. Nie ma ciężaru, który zawsze jest bezpieczny: nawet lekki karton może zaszkodzić plecom, jeśli często go podnosisz. Za ciężkie albo za duże? Użyj wózka albo innego sprzętu pomocniczego albo podnoście razem. Firma, w której pracujesz, musi dać ci sprzęt pomocniczy i wyjaśnić, jak podnosić.", // nieuw, nalezen
+    'c.lift.p': { m: "To jest za ciężkie dla mnie samego. Kto mi na chwilę pomoże?", f: "To jest za ciężkie dla mnie samej. Kto mi na chwilę pomoże?", x: "To jest za ciężkie na jedną osobę. Kto mi na chwilę pomoże?" }, // nieuw, nalezen
+    'c.lift.s': "Ciężki karton musi trafić na wysoką półkę. Spieszysz się, a w pobliżu nikogo nie ma. Co robisz?", // nieuw, nalezen
+    'c.lift.o1': "Czekasz, aż kolega podniesie go z tobą.", // nieuw, nalezen
+    'c.lift.o2': "Szybko podnosisz go bez pomocy: to tylko jeden karton.", // nieuw, nalezen
+    'c.lift.o3': "Wypychasz go od dołu nad głowę.", // nieuw, nalezen
+    'c.lift.w': "Jedno złe podniesienie może uszkodzić plecy na całe tygodnie. Minuta czekania na pomoc to mniej niż zwolnienie lekarskie.", // nieuw, nalezen
+    'c.nearmiss': "Zgłaszanie to nie donoszenie", // nieuw, nalezen
+    'c.nearmiss.b': "Wiele firm chce wiedzieć o każdym prawie wypadku: kiedy prawie coś się stało, ale nikt nie ucierpiał. Mówisz o tym przełożonemu albo wypełniasz formularz lub aplikację. Nie chodzi o szukanie winnych. Firma chce wiedzieć, co może pójść źle, żeby to naprawić, zanim ktoś ucierpi. Najpierw ostrzeż ludzi w pobliżu. Potem to zgłoś.", // nieuw, nalezen
+    'c.nearmiss.p': "Gdzie mogę zgłosić prawie wypadek?", // nieuw, nalezen
+    'c.nearmiss.s': "Kolega potyka się o przewód i prawie się przewraca. Śmieje się: „Niks aan de hand.” Co robisz?", // nieuw, nalezen
+    'c.nearmiss.o1': "Sprzątasz przewód i mówisz przełożonemu.", // nieuw, nalezen
+    'c.nearmiss.o2': "Śmiejesz się z nim: nikomu nic się nie stało.", // nieuw, nalezen
+    'c.nearmiss.o3': "Mówisz szefowi, że kolega chodzi nieuważnie.", // nieuw, nalezen
+    'c.nearmiss.w': "Następnym razem ktoś może naprawdę upaść. Zgłoszenie dotyczy przewodu, a nie kolegi: żeby firma mogła zadbać o bezpieczeństwo.", // nieuw, nalezen
     'c.direct': 'Bezpośredniość to nie niegrzeczność',
     'c.direct.b': { m: 'Holenderscy koledzy często mówią bardzo bezpośrednio, np. „Dat is fout” albo „Doe het zo”. Zwykle nie chcą być niegrzeczni. Ty też możesz mówić bezpośrednio, dopóki jesteś uprzejmy.', f: 'Holenderscy koledzy często mówią bardzo bezpośrednio, np. „Dat is fout” albo „Doe het zo”. Zwykle nie chcą być niegrzeczni. Ty też możesz mówić bezpośrednio, dopóki jesteś uprzejma.', x: 'Holenderscy koledzy często mówią bardzo bezpośrednio, np. „Dat is fout” albo „Doe het zo”. Zwykle nie chcą być niegrzeczni. Ty też możesz mówić bezpośrednio, dopóki mówisz uprzejmie.' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     'c.direct.p': 'Dobrze, to jak trzeba to zrobić?',

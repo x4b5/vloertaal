@@ -284,6 +284,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "السؤال عن استراحة الغداء: الوقت، وكم تدوم.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "شخص سيُغمى عليه: جعله يستلقي، وإحضار المساعدة.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "السؤال هل يستجيب: لا، لا يتفاعل.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "السؤال عن الرفع معاً: نعم، والعدّ للرفع في الوقت نفسه.", // nieuw, nalezen
+    'c.nearmiss.a.why': "السؤال إن كان أحد مصاباً: لا، لكن الأمر كاد أن يقع.", // nieuw, nalezen
     'c.vacancy.a.why': "السؤال عن سبب الاتصال: الوظيفة الشاغرة، وهل ما زالت متاحة؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "خبر الرفض: رد هادئ، وسؤال عن السبب.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "خبر قرب انتهاء التصريح: طلب تصريح جديد فوراً.", // nieuw, nalezen // nagelezen AI 28 nov

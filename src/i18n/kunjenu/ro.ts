@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Pot să repet propoziții scurte cu sunete grele.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Pot să înțeleg un avertisment ca „Pas op!”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Pot să spun că nu am învățat încă ceva.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Pot să cer ajutor când ceva e prea greu.", // nieuw, nalezen
     'kjn.u.emergency.1': "Pot să întreb unde este extinctorul.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'kjn.u.emergency.2': "Pot să raportez un accident.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Pot să spun ce experiență am.", // nieuw, nalezen // nagelezen AI 28 nov

@@ -822,6 +822,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "سأنتظر سيارة الإسعاف عند المدخل.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': { m: "هل يستجيب عندما تكلّمه؟", f: "هل يستجيب عندما تكلّمينه؟", x: "هل يستجيب عند الكلام معه؟" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "لا. لا يستجيب.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "الرفع بأمان", // nieuw, nalezen
+    'w.knieen': "الركبتان", // nieuw, nalezen
+    'w.buigen': "يثني", // nieuw, nalezen
+    'w.rechtop': "منتصب (والظهر مستقيم)", // nieuw, nalezen
+    'w.dichtbij': "قريب (بالقرب منك)", // nieuw, nalezen
+    'w.hulpmiddel': "الأداة المساعدة (عربة أو رافعة تقوم بالعمل الثقيل)", // nieuw, nalezen
+    'w.tegelijk': "في الوقت نفسه", // nieuw, nalezen
+    's.lift.1': "اثنِ ركبتيك، لا ظهرك.", // nieuw, nalezen
+    's.lift.2': "أبقِ الصندوق قريباً من جسمك.", // nieuw, nalezen
+    's.lift.3': "هذا الصندوق ثقيل جداً. هل يمكنك أن تساعدني قليلاً؟", // nieuw, nalezen
+    'c.lift.q': "هل نرفعه معاً؟", // nieuw, nalezen
+    'c.lift.a': "نعم. عند الثلاثة نرفع في الوقت نفسه.", // nieuw, nalezen
+    'l.nearmiss': "التحذير والإبلاغ", // nieuw, nalezen
+    'w.onveilig': "غير آمن", // nieuw, nalezen
+    'w.waarschuwen': "يحذّر", // nieuw, nalezen
+    'w.bijnaongeluk': "شبه الحادث (كاد شيء أن يحدث، ولم يُصب أحد)", // nieuw, nalezen
+    'w.snoer': "السلك (كابل آلة أو مصباح)", // nieuw, nalezen
+    'w.plas': "البركة الصغيرة (ماء أو زيت على الأرض)", // nieuw, nalezen
+    'w.omvallen': "يسقط، ينقلب", // nieuw, nalezen
+    's.nearmiss.1': "انتبِهْ، هناك سلك على الأرض.", // nieuw, nalezen
+    's.nearmiss.2': "تلك الكومة على وشك أن تسقط.", // nieuw, nalezen
+    's.nearmiss.3': "أريد أن أبلّغ عن شبه حادث.", // nieuw, nalezen
+    'c.nearmiss.q': "هل أُصيب أحد؟", // nieuw, nalezen
+    'c.nearmiss.a': "لا، لكن الأمر كاد أن يسوء.", // nieuw, nalezen
     'l.roster': "جدول عملك", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "جدول الأسبوع (من يعمل ومتى هذا الأسبوع)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "تطبيق جدول العمل (نوباتك على هاتفك)", // nieuw, nalezen // nagelezen AI 28 nov

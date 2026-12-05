@@ -284,6 +284,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Питають про обідню перерву: час і скільки вона триває.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Колега ось-ось знепритомніє: хай полежить, і поклич допомогу.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.callhelp.a.why': "Питають, чи він реагує: ні, не реагує.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Питають, чи піднімати разом: так, і ти рахуєш, щоб піднімати одночасно.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Питають, чи хтось поранений: ні, але ледь не сталася біда.", // nieuw, nalezen
     'c.vacancy.a.why': "Питають, чому ти дзвониш: вакансія і чи вона ще відкрита.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Відмова: спокійна відповідь і питання чому.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Дозвіл майже закінчився: ти одразу подаєш заяву на новий.", // nieuw, nalezen // nagelezen AI 28 nov

@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Я можу повторити короткі речення зі складними звуками.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Я розумію попередження, як-от «Pas op!».", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     'kjn.u.safety.2': "Я можу сказати, що мене цього ще не навчили.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Я можу попросити про допомогу, коли щось занадто важке.", // nieuw, nalezen
     'kjn.u.emergency.1': "Я можу запитати, де висить вогнегасник.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Я можу повідомити про нещасний випадок.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Я можу розповісти, який у мене досвід.", // nieuw, nalezen // nagelezen AI 28 nov
