@@ -33,7 +33,8 @@ export default {
           <path d="M14 64H54L56 102H12Z" fill={PAL.orange} />
         </Shade>
         <Shine d="M19 70L18 92" width={3.2} opacity={0.5} />
-        <Hand pose="fist" x={34} y={24} rotate={180} scale={0.8} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+        {/* The fist round the bag's handle (5 December 2026, pose "grip"), the arm down from above */}
+        <Hand pose="grip" x={34} y={38.5} rotate={180} scale={0.7} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={56} />
       </Move>
     </g>
   ),

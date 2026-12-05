@@ -194,7 +194,6 @@ export default {
       <Bust who="amina" x={49.9} y={120} scale={0.84} />
       {/* Her forearm comes up from below */}
       <Move kind="from" dx={10} dy={28} once>
-      <path d="M108 130L84 58" stroke="#357646" strokeWidth="13" strokeLinecap="round" />
       {/* The bottle, its cap at her lips, tipped up */}
       <g transform="translate(56 73) rotate(-34)">
         <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.blue} />
@@ -203,10 +202,10 @@ export default {
         <rect x="11" y="-10" width="22" height="20" rx="6" fill={PAL.sky} opacity=".6" />
         <rect x="11" y="2" width="40" height="8" rx="4" fill={PAL.sky} opacity=".35" />
         <path d="M16 -6H44" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" opacity=".8" />
-        {/* Her hand round the bottle */}
-        <rect x="26" y="-14" width="16" height="28" rx="7" fill={SKIN.amina[0]} />
-        <path d="M30 -12V12M35 -12V12" stroke={SKIN.amina[1]} strokeWidth="1.6" strokeLinecap="round" />
       </g>
+      {/* Her hand round the bottle (5 December 2026: the kit's fist round a bar, pose "grip"), the
+          forearm in its sleeve up from below */}
+      <Hand pose="grip" x={90.4} y={63.2} rotate={-34} scale={0.74} skin={SKIN.amina} sleeve={[PAL.greenShade, '#2a5e38']} arm={90} />
       </Move>
     </g>
   ),
@@ -322,7 +321,8 @@ export default {
       <rect x="45" y="44" width="10" height="22" rx="3" fill={PAL.red} />
       <Move kind="from" dy={-30} once>
         <Wrench x={66} y={42} rotate={-90} len={44} />
-        <Hand pose="hold" x={80} y={28} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
+        {/* The fist round the handle (5 December 2026, pose "grip"), the arm in from the right */}
+        <Hand pose="grip" x={77.7} y={34} rotate={-90} scale={0.78} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={44} />
       </Move>
       <Shade color={PAL.blueShade} opacity={1} at={[106, 86, 16, 30]}>
         <path d="M18 62H102L98 104H22Z" fill={PAL.blue} />
@@ -635,7 +635,8 @@ export default {
       {/* The wrench on the nut, handle down to the right, held by the hand */}
       <Move kind="turn" turn={-30} at={[38, 46]}>
         <Wrench x={59} y={65} rotate={-135} len={64} color={PAL.blue} shade={PAL.blueShade} />
-        <Hand pose="fist" x={88} y={92} rotate={-45} scale={0.7} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} />
+        {/* The fist round the handle (5 December 2026, pose "grip"), the arm up from below */}
+        <Hand pose="grip" x={62.7} y={86.7} rotate={45} scale={0.85} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} arm={50} />
       </Move>
       <CurveArrow from={[72, 12]} to={[106, 48]} bend={12} color={PAL.sky} width={6} head={10} />
     </g>
@@ -744,7 +745,8 @@ export default {
       <rect x="46" y="26" width="26" height="40" rx="2" fill={PAL.white} />
       <rect x="51" y="44" width="8" height="8" rx="1" fill={PAL.red} />
       <path d="M62 48H68M51 36H67" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      <Hand pose="hold" x={73} y={32} rotate={-90} scale={0.66} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+      {/* The paper between index finger and thumb (5 December 2026, pose "pinch") */}
+      <Hand pose="pinch" x={91.4} y={19.9} rotate={-125} scale={0.8} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={40} />
       </Move>
       {/* The box: lid with its slot, then the front */}
       <path d="M22 62H98L104 70H16Z" fill={PAL.mist} />
@@ -813,7 +815,8 @@ export default {
       <Move kind="show" once>
         <Motion x={54} y={50} dir={-90} spread={100} n={3} len={6} gap={20} color={PAL.ice} width={2.6} />
       </Move>
-      <Hand pose="point" x={82} y={90} rotate={-28} scale={0.74} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      {/* The index finger on the padlock, seen from the side (5 December 2026, pose "press") */}
+      <Hand pose="press" x={83} y={92.5} rotate={-40} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={40} mirror />
     </g>
   ),
 

@@ -35,7 +35,8 @@ export default {
         <rect x="62" y="22" width="36" height="11" rx="2.5" fill={PAL.steel} />
         <rect x="88" y="22" width="10" height="11" rx="2" fill={PAL.slate} opacity=".5" />
         <Shine d="M66 25H80" width={2.4} opacity={0.7} />
-        <Hand pose="hold" x={80} y={104} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+        {/* The fingers round the handle (5 December 2026, pose "hold"), the arm up from below */}
+        <Hand pose="hold" x={80} y={95} scale={0.78} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={36} />
       </Move>
     </g>
   ),

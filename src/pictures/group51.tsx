@@ -144,15 +144,15 @@ export default {
   'w.storen': () => (
     <g>
       <Bust who="henk" x={74} y={124} scale={0.64} talk bold />
-      {/* The phone at his ear, in his hand */}
+      {/* The phone at his ear, his fingers round its back (5 December 2026, pose "hold") */}
       <g transform="rotate(8 99 74)">
         <rect x="93" y="54" width="13" height="38" rx="4" fill={PAL.slate} />
         <rect x="93" y="54" width="4" height="38" rx="2" fill={PAL.steel} />
-        <rect x="91" y="72" width="17" height="18" rx="4" fill={SKIN.henk[0]} />
-        <path d="M92 78H107M92 84H107" stroke={SKIN.henk[1]} strokeWidth="1.5" strokeLinecap="round" />
       </g>
+      <Hand pose="hold" x={98.1} y={86} rotate={8} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={60} />
+      {/* A finger taps his shoulder, seen from the side (5 December 2026, pose "press") */}
       <Move kind="from" dx={-18} dy={12}>
-        <Hand pose="point" x={10} y={117} rotate={58} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+        <Hand pose="press" x={13.5} y={113} rotate={70} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={40} />
       </Move>
       <Move kind="show">
         <Motion x={45} y={86} dir={-110} spread={70} n={3} len={8} gap={5} color={PAL.orange} width={3.6} />

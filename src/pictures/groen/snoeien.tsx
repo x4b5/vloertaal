@@ -54,8 +54,8 @@ export default {
           <circle cx="0" cy="0" r="6" fill={PAL.steel} />
         </g>
       </Move>
-      {/* The hand round the handles */}
-      <Hand pose="hold" x={112} y={42} rotate={-90} scale={0.62} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* The hand from above round both handles (the kit's "grip", 5 December 2026) */}
+      <Hand pose="grip" x={86} y={30} rotate={180} scale={0.86} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

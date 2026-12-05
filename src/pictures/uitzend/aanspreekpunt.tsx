@@ -19,8 +19,8 @@ export default {
       <Bubble x={8} y={10} w={36} h={30} tail="right">
         <QuestionMark x={26} y={25} size={22} color={PAL.sky} />
       </Bubble>
-      {/* The hand pointing at him */}
-      <Hand pose="point" x={22} y={106} rotate={62} scale={0.68} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+      {/* The index finger pointing at him, seen from the side (5 December 2026, pose "press") */}
+      <Hand pose="press" x={18.1} y={104.8} rotate={76} scale={0.72} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={30} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

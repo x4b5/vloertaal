@@ -518,11 +518,12 @@ export default {
     <g>
       <Bust who="bram" x={44} y={122} scale={0.74} expr="pleased" talk />
       {/* Phone held to the ear */}
-      <g transform="rotate(14 66 66)">
+      <g transform="translate(3 0) rotate(14 66 66)">
         <rect x="58" y="46" width="15" height="32" rx="4" fill={PAL.slateDark} />
         <rect x="56" y="44" width="15" height="32" rx="4" fill={PAL.slate} />
       </g>
-      <Hand pose="fist" x={70} y={96} rotate={-10} scale={0.6} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+      {/* His fingers round the back of the phone (5 December 2026, pose "hold") */}
+      <Hand pose="hold" x={67} y={77} rotate={14} scale={0.7} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={50} />
       <Bubble x={74} y={12} w={38} h={26} tail="left">
         <Dots cx={93} cy={25} gap={9} r={3.2} color={PAL.sky} />
       </Bubble>
@@ -714,7 +715,8 @@ export default {
         <rect x="48" y="38" width="48" height="26" rx="13" fill="none" stroke={PAL.blueLight} strokeWidth="9" />
         <path d="M52 38.5H48A13 13 0 0 0 48 38.5" stroke={PAL.sky} strokeWidth="9" />
       </g>
-      <Hand pose="point" x={90} y={112} rotate={-40} scale={0.85} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* The index finger on the link, seen from the side (5 December 2026, pose "press") */}
+      <Hand pose="press" x={86.6} y={108.2} rotate={-45} scale={0.9} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

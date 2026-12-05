@@ -142,7 +142,8 @@ export default {
   // small red puddle
   'w.bloeden': () => (
     <g>
-      <Hand pose="point" x={18} y={48} rotate={78} scale={1.2} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      {/* The index finger, seen from the side (5 December 2026, pose "press"), blood dripping off its tip */}
+      <Hand pose="press" x={17.3} y={38.7} rotate={90} scale={1.1} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={30} />
       <path d="M70 35L70 44" stroke={PAL.redShade} strokeWidth="3.4" strokeLinecap="round" />
       <Drop x={70} y={40} h={22} />
       <Drop x={70} y={68} h={18} />

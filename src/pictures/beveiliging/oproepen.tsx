@@ -16,7 +16,8 @@ export default {
       </Shade>
       <rect x="70" y="48" width="14" height="8" rx="2" fill={PAL.ice} />
       <path d="M71 64H83M71 70H83M71 76H83" stroke={PAL.slateDark} strokeWidth="2.6" strokeLinecap="round" />
-      <Hand pose="hold" x={81} y={110} rotate={-6} scale={0.62} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
+      {/* His fingers round the radio (5 December 2026, pose "hold") */}
+      <Hand pose="hold" x={78} y={90} rotate={-6} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={44} mirror />
       {/* The call goes out */}
       <Move kind="show">
         <Motion x={75} y={28} dir={-30} spread={70} n={3} len={10} gap={9} color={PAL.sky} width={4} />

@@ -113,7 +113,8 @@ export default {
       <rect x="48" y="31.4" width="15" height="9.2" rx="1" fill={PAL.ice} />
       <path d="M51.4 36L54 38.6L59.2 33.4" fill="none" stroke={PAL.okShade} strokeWidth="2" />
       <rect x="72" y="32" width="26" height="7" rx="1.4" fill={PAL.slate} />
-      <Hand pose="hold" x={88} y={27} rotate={180} scale={0.42} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* The fist round the handle (5 December 2026, pose "grip"), the arm down from above */}
+      <Hand pose="grip" x={88} y={26.5} rotate={180} scale={0.6} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} arm={36} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

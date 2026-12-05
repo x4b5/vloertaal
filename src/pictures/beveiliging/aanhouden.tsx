@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -8,7 +8,6 @@ export default {
   // (top left) says the police are on their way.
   // On the intro card Henk's hand comes to the person's arm and takes hold. Once (it happens once).
   'w.aanhouden': () => {
-    const [s, sh] = SKIN.henk;
     return (
       <g strokeLinejoin="round">
         {/* The police light: the police are coming */}
@@ -29,13 +28,8 @@ export default {
         <Shine d="M31 58Q32 49 38 46" width={3} opacity={0.4} />
         {/* Henk's arm and hand round the upper arm */}
         <Move kind="from" dx={24} once>
-          <path d="M84 104L66 96" stroke="#3d5a80" strokeWidth="11" strokeLinecap="round" />
-          <rect x="66" y="88" width="5" height="15" rx="2" fill={PAL.navyShade} transform="rotate(24 68 96)" />
-          <g transform="translate(60 92) rotate(-8)">
-            <rect x="-8" y="-9" width="13" height="18" rx="3.5" fill={s} />
-            <path d="M-8 -4H4M-8 0.5H4M-8 5H4" stroke={sh} strokeWidth="1.3" />
-            <rect x="-10" y="-6" width="6" height="11" rx="2.6" fill={s} />
-          </g>
+          {/* The kit's gripping hand (5 December 2026), the fingers round the person's upper arm */}
+          <Hand pose="grip" x={76.2} y={101} rotate={-80} scale={0.62} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={30} />
         </Move>
       </g>
     );

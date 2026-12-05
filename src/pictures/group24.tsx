@@ -522,16 +522,19 @@ export default {
     const [s, sh] = SKIN.amina;
     return (
       <g>
-        <path d={limb([22, 84], [78, 88], 25, 19)} fill={s} />
-        <path d={limb([78, 88], [84, 40], 19, 15)} fill={s} />
-        <path d="M88 50L90 86" fill="none" stroke={sh} strokeWidth="4" strokeLinecap="round" opacity=".6" />
+        {/* 5 December 2026: the shade of the forearm on its right side, inside the arm (no loose
+            stripe beside it), and a soft pushed-up sleeve instead of a hard block */}
+        <Shade color={sh} opacity={0.7} at={[92, 66, 6, 30]}>
+          <path d={limb([22, 84], [78, 88], 25, 19)} fill={s} />
+          <path d={limb([78, 88], [84, 44], 19, 14)} fill={s} />
+        </Shade>
         <path d="M34 95Q56 100 76 97" fill="none" stroke={sh} strokeWidth="1.8" strokeLinecap="round" />
         <path d="M38 76Q52 72 64 74" fill="none" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" opacity=".35" />
-        <Hand pose="fist" x={84} y={46} scale={0.86} skin={SKIN.amina} />
-        {/* The sleeve, pushed up: the fleece with its cuff */}
-        <path d="M8 66Q8 63 11 63H28Q31 63 32 66L35 100Q35 103 32 103H11Q8 103 8 100Z" fill={PAL.green} />
-        <path d="M27 63H28Q31 63 32 66L35 100Q35 103 32 103H30Z" fill={PAL.greenShade} />
-        <path d={limb([33, 64], [36, 102], 7, 7)} fill={PAL.greenShade} />
+        <Hand pose="fist" x={84} y={48} rotate={-4} scale={0.8} skin={SKIN.amina} />
+        {/* The sleeve, pushed up above the elbow: the fleece in soft folds, its edge round the arm */}
+        <path d="M2 66Q14 62 24 66Q30 68 31 72Q34 84 31 98Q30 102 24 102Q14 105 2 102Z" fill={PAL.green} />
+        <path d="M24 66Q30 68 31 72Q34 84 31 98Q30 102 24 102Q28 84 24 66Z" fill={PAL.greenShade} />
+        <path d="M15 68Q18.6 84 15 100" fill="none" stroke={PAL.greenShade} strokeWidth="1.6" strokeLinecap="round" />
       </g>
     );
   },

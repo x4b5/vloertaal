@@ -183,7 +183,8 @@ export default {
         <Motion x={81} y={39} dir={-60} spread={60} n={3} len={8} gap={14} color={PAL.sky} width={3.4} />
       </Move>
       <Move kind="from" dx={14} dy={18}>
-        <Hand pose="point" x={89} y={93} rotate={-4} scale={1.05} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} />
+        {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
+        <Hand pose="press" x={88.1} y={87.7} rotate={-15} scale={1} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={40} mirror />
       </Move>
     </g>
   ),

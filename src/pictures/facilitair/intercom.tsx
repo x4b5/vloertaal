@@ -32,7 +32,8 @@ export default {
       </Move>
       {/* The finger on the button */}
       <Move kind="from" dx={26} dy={8} once>
-        <Hand pose="point" x={89} y={109} rotate={-48} scale={0.8} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+        {/* The kit's pressing hand (5 December 2026): the fingertip on the button */}
+        <Hand pose="press" x={85.6} y={113.3} rotate={-58} scale={0.82} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
       </Move>
     </g>
   ),

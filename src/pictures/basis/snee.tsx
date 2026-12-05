@@ -18,11 +18,15 @@ export default {
         <Shine d="M63 87H90" color={PAL.yellowShine} width={2.4} opacity={0.8} />
       </g>
       {/* The hand, index finger up */}
-      <Hand pose="point" x={50} y={114} scale={2} skin={SKIN.amina} />
-      {/* The cut across the index finger: a pink rim and a thin red line */}
-      <path d="M27.5 45L42.5 39.4" stroke={PAL.redLight} strokeWidth="4.4" strokeLinecap="round" />
-      <path d="M28.5 44.6L41.5 39.8" stroke={PAL.redShade} strokeWidth="2" strokeLinecap="round" />
-      <path d="M36 43.5Q38.6 47 38.6 49A2.6 2.6 0 0 1 33.4 49Q33.4 47 36 43.5Z" fill={PAL.red} />
+      {/* 5 December 2026: a little smaller, with the sleeve, so it reads as a hand and not a block */}
+      <Hand pose="point" x={50} y={108} scale={1.56} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* The cut across the index finger: a pink rim and a thin red line (drawn for the hand at
+          (50, 114) and scale 2, moved with it) */}
+      <g transform="translate(50 108) scale(0.78) translate(-50 -114)">
+        <path d="M27.5 45L42.5 39.4" stroke={PAL.redLight} strokeWidth="4.4" strokeLinecap="round" />
+        <path d="M28.5 44.6L41.5 39.8" stroke={PAL.redShade} strokeWidth="2" strokeLinecap="round" />
+        <path d="M36 43.5Q38.6 47 38.6 49A2.6 2.6 0 0 1 33.4 49Q33.4 47 36 43.5Z" fill={PAL.red} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

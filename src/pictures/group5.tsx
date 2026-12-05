@@ -133,7 +133,8 @@ export default {
         <Motion x={44} y={47} dir={-90} spread={100} n={3} len={7} gap={30} color={PAL.ok} width={3.6} />
       </Move>
       <Move kind="from" dx={18} dy={18}>
-        <Hand pose="point" x={94} y={92} rotate={-42} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+        {/* The kit's pressing hand (5 December 2026): the fingertip on the button */}
+        <Hand pose="press" x={85.7} y={94.7} rotate={-45} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} mirror />
       </Move>
     </g>
   ),

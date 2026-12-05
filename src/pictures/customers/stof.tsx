@@ -38,7 +38,9 @@ export default {
         <circle cx="50" cy="40" r="1.2" />
       </g>
       {/* The hand whose fingertip drew it */}
-      <Hand pose="point" x={92} y={26} rotate={-150} scale={0.7} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} />
+      {/* (5 December 2026: the kit's hand from the side, pose "press": the fingertip in the dust at the
+          end of the line) */}
+      <Hand pose="press" x={96.5} y={31.4} rotate={-150} scale={0.72} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={50} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

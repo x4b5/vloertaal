@@ -30,7 +30,8 @@ export default {
         <path d="M80 90H64Q70 80 70 72Q72 62 86 58Q76 64 74 74Q74 82 80 90Z" fill={PAL.paperShade} opacity=".7" />
         <path d="M37 46L28 47L29 55L38 54Z" fill={PAL.sky} />
         <path d="M87 46L96 47L95 55L86 54Z" fill={PAL.skyShade} />
-        <Hand pose="hold" x={112} y={52} rotate={-90} scale={0.55} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} />
+        {/* The tape between index finger and thumb (5 December 2026, pose "pinch") */}
+        <Hand pose="pinch" x={114.7} y={54.5} rotate={-96} scale={0.68} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={20} />
       </Move>
       <Sparkle x={100} y={68} r={7} color={PAL.yellow} />
     </g>
