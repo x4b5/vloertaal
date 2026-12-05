@@ -44,6 +44,20 @@ const t: CultureTranslation = {
     'c.pbgk.q': '¿Qué tal?',
     'c.pbgk.a': 'Bien, pero tengo frío.',
     'c.pbgk.a.why': 'Te preguntan qué tal estás: una respuesta, y cómo te sientes.',
+    // The fourth lesson (5 December 2026): l.vowels.
+    'l.vowels': "i/ie, o/oo, e/ee", // nieuw, nalezen
+    'w.kl.vis': "el pez, el pescado", // nieuw, nalezen
+    'w.kl.vies': "sucio", // nieuw, nalezen
+    'w.kl.rok': "la falda", // nieuw, nalezen
+    'w.kl.rook': "el humo", // nieuw, nalezen
+    'w.kl.pen': "el bolígrafo", // nieuw, nalezen
+    'w.kl.peen': "la zanahoria", // nieuw, nalezen
+    's.vowels.1': "Lávate las manos. Están sucias.", // nieuw, nalezen
+    's.vowels.2': "Veo humo cerca de la máquina.", // nieuw, nalezen
+    's.vowels.3': "¿Tienes un bolígrafo para mí?", // nieuw, nalezen
+    'c.vowels.q': "¿Qué comemos hoy?", // nieuw, nalezen
+    'c.vowels.a': "Pescado con zanahorias y patatas.", // nieuw, nalezen
+    'c.vowels.a.why': "Te preguntan qué hay para comer: el plato, en pocas palabras.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Abre la boca, un poco menos que para «aa». La lengua va hacia atrás. Dilo corto.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'Abre bien la boca. Los labios están relajados. La lengua está baja y plana.', // nieuw, nalezen // nagelezen AI 28 nov

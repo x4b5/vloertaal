@@ -44,6 +44,20 @@ const t: CultureTranslation = {
     'c.pbgk.q': 'Jak się masz?',
     'c.pbgk.a': 'Dobrze, ale jest mi zimno.',
     'c.pbgk.a.why': 'Pytanie, jak się masz: odpowiedź i jak się czujesz.',
+    // The fourth lesson (5 December 2026): l.vowels.
+    'l.vowels': "i czy ie, o czy oo, e czy ee", // nieuw, nalezen
+    'w.kl.vis': "ryba", // nieuw, nalezen
+    'w.kl.vies': "brudny", // nieuw, nalezen
+    'w.kl.rok': "spódnica", // nieuw, nalezen
+    'w.kl.rook': "dym", // nieuw, nalezen
+    'w.kl.pen': "długopis", // nieuw, nalezen
+    'w.kl.peen': "marchew", // nieuw, nalezen
+    's.vowels.1': "Umyj ręce. Są brudne.", // nieuw, nalezen
+    's.vowels.2': "Widzę dym przy maszynie.", // nieuw, nalezen
+    's.vowels.3': "Masz dla mnie długopis?", // nieuw, nalezen
+    'c.vowels.q': "Co dziś jemy?", // nieuw, nalezen
+    'c.vowels.a': "Rybę z marchewką i ziemniakami.", // nieuw, nalezen
+    'c.vowels.a.why': "Pytanie, co jest na obiad: danie w kilku słowach.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Otwórz usta, trochę mniej niż przy „aa”. Język cofnij do tyłu. Mów krótko.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'Otwórz szeroko usta. Wargi są rozluźnione. Język leży nisko i płasko.', // nieuw, nalezen // nagelezen AI 28 nov

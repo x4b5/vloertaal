@@ -44,6 +44,20 @@ const t: CultureTranslation = {
     'c.pbgk.q': 'Ce mai faci?',
     'c.pbgk.a': 'Bine, dar mi-e frig.',
     'c.pbgk.a.why': 'Întrebarea e ce mai faci: un răspuns și cum te simți.',
+    // The fourth lesson (5 December 2026): l.vowels.
+    'l.vowels': "i sau ie, o sau oo, e sau ee", // nieuw, nalezen
+    'w.kl.vis': "peștele", // nieuw, nalezen
+    'w.kl.vies': "murdar", // nieuw, nalezen
+    'w.kl.rok': "fusta", // nieuw, nalezen
+    'w.kl.rook': "fumul", // nieuw, nalezen
+    'w.kl.pen': "pixul", // nieuw, nalezen
+    'w.kl.peen': "morcovul", // nieuw, nalezen
+    's.vowels.1': "Spală-te pe mâini. Sunt murdare.", // nieuw, nalezen
+    's.vowels.2': "Văd fum lângă utilaj.", // nieuw, nalezen
+    's.vowels.3': "Ai un pix pentru mine?", // nieuw, nalezen
+    'c.vowels.q': "Ce mâncăm azi?", // nieuw, nalezen
+    'c.vowels.a': "Pește cu morcovi și cartofi.", // nieuw, nalezen
+    'c.vowels.a.why': "Întrebarea e ce e la prânz: felul de mâncare, în câteva cuvinte.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Deschide gura, puțin mai puțin decât la „aa”. Limba merge în spate. Spune-l scurt.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'Deschide gura larg. Buzele sunt relaxate. Limba stă jos și plată.', // nieuw, nalezen // nagelezen AI 28 nov
