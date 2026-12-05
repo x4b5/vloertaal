@@ -122,8 +122,55 @@ Light comes from the **top left**.
 ## People, hands and faces
 
 - People are **the cast**: `<Bust who="bram|amina|henk|jada" expr=… />` gives their real heads (from `CastHead`) on their own shoulders and clothes. Don't draw new faces. Pick the person who fits (Henk = supervisor/boss, Amina = greenhouse, Jada = order picking, Bram = warehouse/building).
-- Hands come from `<Hand pose="open|point|thumb|fist|hold" />`, with an optional sleeve in a cast colour. A hand is the main way to show a gesture.
+- Hands come from `<Hand pose="open|point|thumb|fist|hold|side|press|pinch|grip" />`, with an optional sleeve in a cast colour. A hand is the main way to show a gesture. See "Handen" below.
 - Feelings come from the cast expressions (`neutral`, `thinking`, `pleased`, `disappointed`, `joy`), with `squint` for laughing. Don't use emoji-style yellow smiley heads.
+
+### Handen (5 December 2026)
+
+The owner found the hands often badly drawn: hands seen from the side as a stack of equal bars with no
+thumb, a hand bigger than a head, fingers that do not close round what they hold, a hard square cuff.
+His choice: **clear and simple, with a little realism at large size**. One set of poses in the kit
+(`Hand` in `src/pictures/kit.tsx`, all shown on the dev sheet `/?shot=kit&only=Hand`); never draw a
+hand of your own.
+
+- **Always four fingers and a clear thumb**, the middle finger the longest, the thumb from low on the
+  side of the palm. Calm shapes: tapered fingers with round tips (`fingerPath`), no pill shapes.
+- **The poses** (wrist at `x, y`, fingers up before `rotate`, about 48 long at `scale` 1):
+
+| Pose | Seen from | Use it for |
+|---|---|---|
+| `open` | the front (palm or back) | stop, no, hello, waving, a raised hand, a hand with a wound or dirt on it |
+| `point` | the front | a finger pointing up or at the viewer, counting |
+| `thumb` | the front | thumbs up |
+| `fist` | the front | a fist: anger, the union, a knock |
+| `hold` | the front | a hand round something seen from the front (a phone, a cup): put it over the gap at y −20 |
+| `side` | the side, a little from above | **a flat hand**: giving, receiving, laying down, letting go, washing, a hand on a shoulder, hands stacked ("samen"). The four fingers together as one shape, the thumb apart on the palm side |
+| `press` | the side | **a finger on something**: a button, a mouse, a screen, pointing at a thing ("aanwijzen"). The index finger straight, its pad at (−5, −46); the other fingers curled, the thumb along them |
+| `pinch` | the side | **something small between index finger and thumb**: a pen, a card, a peeler blade. Draw the thing first, through `PINCH` (in the hand's box), then the hand over it |
+| `grip` | the fingers' side | **a fist round a bar**: a steering wheel, a rail, a tool handle, a peeler. Draw the bar first, along the hand's x through `GRIP`, then the hand over it; the bar shows on both sides, the thumb lies over it |
+
+- **Which way round** (`side`, `press`, `pinch`): unmirrored the palm is on the hand's right. So
+  `rotate={90}` (fingers to the right) is palm down and `rotate={-90}` (fingers to the left) palm up;
+  `mirror` turns that round. The shade goes by itself to the side that ends up below or right.
+- **Proportions**: a hand from the wrist to the tip of the middle finger is about as long as the face
+  of the person it belongs to (the face of a `Bust` at scale 0.76 is about 32: a hand at scale about
+  0.65–0.75). A hand that comes in from the edge of the card on its own is about 40–55 long (scale
+  0.85–1.15). A bare forearm is a `limb` that tapers to the wrist (about 11 wide at the wrist for a
+  hand at scale 0.75), never a thick bar with a small hand on it.
+- **The sleeve**: `sleeve={[cloth, cuff]}` gives a forearm in its sleeve that widens a little away from
+  the hand, a cuff with round corners and a strip of wrist between hand and cuff. `arm` (44 by
+  default) makes the sleeve longer, so it reaches the edge of the card instead of ending in the air.
+- **Fine detail only at large size**: knuckle and finger creases, the lines between the fingers of a
+  side hand and the nails have `className="pic-fine"`. `WordPicture` gives the picture the class
+  `word-pic-small` at 64 px and smaller, and styles.css hides `.pic-fine` there, so a hand at 48 px is
+  a calm silhouette. Give the same class to any fine line of your own that only helps at 160 px
+  (never to a line that carries the meaning). The posters (scripts/posters) and the dev sheets draw
+  the pictures large and show it.
+- **Leave the hand out** where the word is clear without it (an object, a tool lying ready, a result).
+  Keep it where the hand is the action: geven, wijzen, pakken, aanraken, drukken, vasthouden, loslaten.
+- The trial sheet of 5 December 2026 (w.samen, w.leggen, w.loslaten, w.koelen, w.aanraken,
+  w.krabben, w.nee, w.schillen, w.aanwijzen, w.rijden, w.klikken, w.opnemen) uses the new poses; the
+  other pictures with hands follow after the owner's yes.
 
 ### The cast in style B (2 December 2026)
 

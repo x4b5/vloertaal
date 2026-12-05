@@ -499,7 +499,7 @@ export default {
   'w.aanraken': () => (
     <g>
       <Bust who="amina" x={48} y={124} scale={0.76} expr="thinking" />
-      <Hand pose="side" x={97} y={101} rotate={-66} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
+      <Hand pose="side" x={97} y={101} rotate={-66} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} mirror />
     </g>
   ),
 
@@ -562,7 +562,7 @@ export default {
     <g>
       <Bust who="henk" x={36.4} y={124} scale={0.58} expr="pleased" talk />
       <Bust who="jada" x={90.7} y={124} scale={0.44} expr="thinking" flip />
-      <Hand pose="open" x={60} y={104} rotate={30} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
+      <Hand pose="open" x={60} y={104} rotate={30} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} mirror />
       <Bubble x={40} y={6} w={72} h={40} tail="left">
         <rect x={48} y={16} width={16} height={16} rx="3" fill={PAL.card} />
         <path d="M54 16V22" stroke={PAL.cardShade} strokeWidth="3" />
