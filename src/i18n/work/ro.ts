@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': "Întâi vine ziua, apoi luna: 3-6 înseamnă 3 iunie. „Tot en met” înseamnă că se socotește și 5 iunie, deci ai trei zile libere.", // nagelezen AI 22 nov
     'c.permit': "Munca și integrarea", // nagelezen AI 22 nov
     'c.permit.b': "Trebuie să faci integrarea civică (inburgering)? Spune-i angajatorului și spune-i primăriei (gemeente) că lucrezi. Întreabă din timp dacă orele de limbă se pot potrivi cu programul tău. Nu știi dacă ai voie să lucrezi aici? Verifică înainte să începi, de exemplu la IND, la UWV sau la VluchtelingenWerk. Ți se cere să te înregistrezi ca independent (zzp’er) pentru slujba asta? Cere întâi un sfat. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.", // nagelezen AI 22 nov
-    'c.permit.p': "Marți am oră de limbă. Se poate ține cont de asta în programul meu?", // nagelezen AI 22 nov
+    'c.permit.p': "Marți am oră de limbă. Puteți ține cont de asta în programul meu?", // nagelezen AI 22 nov
     'c.permit.s': "Ora ta de limbă e marți dimineața. În programul nou lucrezi atunci. Ce faci?", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o1': "Îi ceri șefului să schimbe programul.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o2': "Lipsești de la ora de limbă: munca e pe primul loc.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -2675,7 +2675,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': "Pui o bucată de bandă izolatoare în jurul lui.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "Cuprul gol din afara clemei poate atinge ceva. Asta poate da un șoc electric sau un scurtcircuit, chiar și după câteva luni.", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "Măsurare și lucru în siguranță", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "multimetrul (măsoară curentul)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "multimetrul (măsoară tensiunea și curentul)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "creionul de tensiune (o șurubelniță cu un beculeț)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "tabloul electric", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "siguranța automată (oprește curentul când e ceva în neregulă)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3434,7 +3434,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "eticheta antifurt (face poarta să piuie)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "a ascunde", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "Poarta antifurt piuie la ieșire.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': "L-am văzut în flagrant.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': "L-am prins în flagrant.", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "Îl rețin până vine poliția.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "Am voie să-i caut în geantă?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "Nu. Asta face poliția.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3680,7 +3680,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "Asta merge la gunoiul menajer.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': "Pliază cartonul, să fie plat.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "Unde se pune o cutie de pizza?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "La gunoiul menajer. E unsă cu grăsime.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "La hârtie. Scoate mai întâi mâncarea din ea.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "O sortare bună economisește muncă", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': "Gunoiul sortat poate fi folosit din nou: hârtia devine hârtie, sticla devine sticlă. Dar un singur lucru greșit poate strica o încărcătură întreagă. Așa că uită-te în pubelă înainte s-o golești. E ceva care nu are ce căuta acolo, de exemplu un sac cu gunoi menajer la hârtie? Las-o sau urmează regulile firmei tale. Ce gunoi unde merge diferă de la un oraș la altul: învață regulile din zona ta. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "Asta nu are ce căuta aici.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4803,7 +4803,7 @@ const t: CultureTranslation = {
     'u.safework': "Siguranța la locul de muncă", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': "Trecutul tău: VOG-ul", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': "certificatul de bună conduită (VOG: o hârtie de la stat care spune că trecutul tău nu e o problemă pentru postul acesta)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': "cazierul judiciar (infracțiunile pentru care o instanță te-a condamnat)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': "cazierul judiciar (dosarul sistemului de justiție despre infracțiunile pentru care ai fost pedepsit sau suspectat)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': "verificarea antecedentelor (o verificare a trecutului tău înainte să începi)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "registrul pentru îngrijirea copiilor (toți cei care lucrează în îngrijirea copiilor trebuie să fie în el)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': "legitimația de agent de pază (cardul de care ai nevoie ca să lucrezi ca agent de pază)", // nieuw, nalezen // nagelezen AI 28 nov

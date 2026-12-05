@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': "Önce gün, sonra ay gelir: 3-6, 3 Haziran demektir. “Tot en met”, 5 Haziran’ın da sayıldığı anlamına gelir, yani üç gün izinlisin.", // nagelezen AI 22 nov
     'c.permit': "İş ve uyum", // nagelezen AI 22 nov
     'c.permit.b': "Uyum sürecini (inburgering) yapman mı gerekiyor? İşverenine söyle ve belediyeye (gemeente) çalıştığını bildir. Dil derslerinin çalışma programına uyup uymayacağını erkenden sor. Burada çalışıp çalışamayacağından emin değil misin? Başlamadan önce kontrol et, örneğin IND’de, UWV’de veya VluchtelingenWerk’te. Bu iş için serbest çalışan (zzp’er) olarak kayıt olmanı mı istiyorlar? Önce tavsiye al. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nagelezen AI 22 nov
-    'c.permit.p': "Salı günleri dil dersim var. Çalışma programım bunu dikkate alabilir mi?", // nagelezen AI 22 nov
+    'c.permit.p': "Salı günleri dil dersim var. Bunu çalışma programımda dikkate alabilir misiniz?", // nagelezen AI 22 nov
     'c.permit.s': "Dil dersin salı sabahı. Yeni programına göre o saatte çalışıyorsun. Ne yaparsın?", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o1': "Amirinden programı değiştirmesini istersin.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o2': "Derse gitmezsin: iş önce gelir.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -2675,7 +2675,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': "Etrafına bir parça bant sararsın.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "Klemensin dışındaki çıplak bakır bir şeye değebilir. Bu, elektrik çarpmasına ya da kısa devreye yol açabilir, aylar sonra bile.", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "Ölçmek ve güvenli çalışmak", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "multimetre (elektriği ölçer)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "multimetre (voltajı ve akımı ölçer)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "kontrol kalemi (küçük lambalı bir tornavida)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "sigorta kutusu", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "sigorta (bir sorun olduğunda elektriği keser)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3434,7 +3434,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "alarm etiketi (kapının ötmesini sağlar)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "saklamak", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "Çıkıştaki kapı ötüyor.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': "Olurken gördüm.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': "Onu suçüstü yakaladım.", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "Polis gelene kadar onu tutuyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "Çantasını arayabilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "Hayır. Bunu polis yapar.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3680,7 +3680,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "Bu evsel atığa gider.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': "Kartonu katlayıp düzleştir.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "Pizza kutusu nereye gider?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "Evsel atığa. Üstünde yağ var.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "Kâğıtla. Önce yemeği çıkar.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "İyi ayırmak iş kazandırır", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': "Ayrılmış çöp yeniden kullanılabilir: kâğıt kâğıt olur, cam cam olur. Ama yanlış tek bir şey bütün bir yükü bozabilir. Bu yüzden boşaltmadan önce kutunun içine bak. Kâğıdın içinde bir torba evsel atık gibi, oraya ait olmayan bir şey mi var? Onu bırak ya da şirketinin kurallarını izle. Hangi çöpün nereye gittiği şehirden şehire değişir: bölgenin kurallarını öğren. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "Bu buraya ait değil.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4803,7 +4803,7 @@ const t: CultureTranslation = {
     'u.safework': "İş yerinde güvenlik", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': "Geçmişin: VOG", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': "iyi hal belgesi (VOG: devletten gelen ve geçmişinin bu iş için sorun olmadığını söyleyen bir belge)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': "sabıka kaydı (bir mahkemenin seni suçlu bulduğu suçlar)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': "sabıka kaydı (adalet sisteminin, cezalandırıldığın veya şüphelenildiğin suçlar hakkındaki dosyası)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': "geçmiş kontrolü (işe başlamadan önce geçmişinin kontrol edilmesi)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "çocuk bakımı sicili (çocuk bakımında çalışan herkes bu sicilde olmalıdır)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': "güvenlik görevlisi kartı (güvenlik görevlisi olarak çalışmak için gereken kart)", // nieuw, nalezen // nagelezen AI 28 nov

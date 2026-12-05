@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': "Primero va el día y después el mes: 3-6 es el 3 de junio. “Tot en met” quiere decir que el 5 de junio también cuenta, así que tienes tres días libres.", // nagelezen AI 22 nov
     'c.permit': "Trabajo e integración", // nagelezen AI 22 nov
     'c.permit.b': "¿Tienes que hacer la integración cívica (inburgering)? Díselo a tu empresa, y dile a la gemeente (el ayuntamiento) que trabajas. Pregunta pronto si tus clases de idioma pueden encajar con tu horario. ¿Tienes dudas de si puedes trabajar aquí? Compruébalo antes de empezar, por ejemplo en el IND, el UWV o VluchtelingenWerk. ¿Te piden que te registres como autónomo (zzp’er) para este trabajo? Pide consejo primero. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al Juridisch Loket.", // nagelezen AI 22 nov
-    'c.permit.p': "Los martes tengo clase de idioma. ¿Se puede tener en cuenta en mi horario?", // nagelezen AI 22 nov
+    'c.permit.p': "Los martes tengo clase de idioma. ¿Puede tenerlo en cuenta en mi horario?", // nagelezen AI 22 nov
     'c.permit.s': "Tu clase de idioma es los martes por la mañana. En tu nuevo horario trabajas a esa hora. ¿Qué haces?", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o1': "Pides a tu encargado que cambie el horario.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o2': "Dejas de ir a la clase: el trabajo es lo primero.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -2674,7 +2674,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': "Le pones un trozo de cinta alrededor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "El cobre desnudo fuera del conector puede tocar algo. Eso puede dar una descarga o un cortocircuito, también meses después.", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "Medir y trabajar con seguridad", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "el multímetro (mide la corriente)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "el multímetro (mide la tensión y la corriente)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "el buscapolos (un destornillador con una lucecita)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "el cuadro eléctrico", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "el automático, el fusible (corta la corriente cuando algo va mal)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3433,7 +3433,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "la etiqueta antirrobo (hace pitar el arco)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "esconder", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "El arco pita en la salida.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': "Lo he visto pasar.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': "Lo he pillado en el acto.", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "Le retengo hasta que llegue la policía.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "¿Puedo registrar su bolsa?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "No. Eso lo hace la policía.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3679,7 +3679,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "Esto va con la basura de resto.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': "Dobla el cartón para que quede plano.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "¿Dónde va una caja de pizza?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "Con la basura de resto. Tiene grasa.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "Con el papel. Primero saca la comida.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "Separar bien ahorra trabajo", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': "La basura separada se puede volver a usar: el papel se convierte en papel, el vidrio en vidrio. Pero una sola cosa equivocada puede estropear toda una carga. Por eso mira en el contenedor antes de vaciarlo. ¿Hay algo que no va ahí, como una bolsa de basura de resto en el papel? Déjalo, o sigue las normas de tu empresa. Qué basura va dónde cambia de un municipio a otro: aprende las normas de tu zona. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "Esto no va aquí.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4802,7 +4802,7 @@ const t: CultureTranslation = {
     'u.safework': "La seguridad en el trabajo", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': "Tu pasado: el VOG", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': "el certificado de buena conducta (VOG: un papel del gobierno que dice que tu pasado no es un problema para este trabajo)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': "los antecedentes penales (los delitos por los que un tribunal te ha declarado culpable)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': "los antecedentes penales (el expediente de la justicia sobre los delitos por los que te han castigado o de los que te han sospechado)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': "la comprobación de antecedentes (una revisión de tu pasado antes de empezar)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "el registro de cuidado infantil (todas las personas que trabajan en el cuidado de niños tienen que estar en él)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': "la tarjeta de vigilante de seguridad (la tarjeta que necesitas para trabajar como vigilante)", // nieuw, nalezen // nagelezen AI 28 nov

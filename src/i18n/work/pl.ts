@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': "Najpierw jest dzień, potem miesiąc: 3-6 to 3 czerwca. „Tot en met” znaczy, że 5 czerwca też się liczy, więc masz trzy dni wolnego.", // nagelezen AI 22 nov
     'c.permit': "Praca i integracja", // nagelezen AI 22 nov
     'c.permit.b': "Musisz przejść integrację obywatelską (inburgering)? Powiedz o tym pracodawcy i powiedz gminie (gemeente), że pracujesz. Wcześnie zapytaj, czy lekcje języka da się dopasować do twojego grafiku. Nie wiesz, czy możesz tu pracować? Sprawdź to, zanim zaczniesz, na przykład w IND, UWV albo VluchtelingenWerk. Każą ci zarejestrować się jako osoba samozatrudniona (zzp’er) do tej pracy? Najpierw poproś o radę. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
-    'c.permit.p': "We wtorek mam lekcję języka. Czy grafik może to uwzględnić?", // nagelezen AI 22 nov
+    'c.permit.p': "We wtorek mam lekcję języka. Czy mogą Państwo uwzględnić to w moim grafiku?", // nagelezen AI 22 nov
     'c.permit.s': "Twoja lekcja języka jest we wtorek rano. Według nowego grafiku wtedy pracujesz. Co robisz?", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o1': "Prosisz przełożonego o zmianę grafiku.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o2': "Opuszczasz lekcję: praca jest najważniejsza.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -2676,7 +2676,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': "Owijasz go kawałkiem taśmy.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "Goła miedź poza złączką może czegoś dotknąć. To może spowodować porażenie prądem albo zwarcie, także po kilku miesiącach.", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "Bezpieczne mierzenie i praca", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "multimetr (mierzy prąd)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "multimetr (mierzy napięcie i prąd)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "próbnik napięcia (śrubokręt z małą lampką)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "skrzynka z bezpiecznikami", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "bezpiecznik (wyłącza prąd, kiedy coś jest nie tak)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3435,7 +3435,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "zabezpieczenie antykradzieżowe (przez nie bramka piszczy)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "chować, ukrywać", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "Bramka przy wyjściu piszczy.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': { m: "Widziałem, jak to się stało.", f: "Widziałam, jak to się stało.", x: "To stało się na moich oczach." }, // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': { m: "Przyłapałem go na gorącym uczynku.", f: "Przyłapałam go na gorącym uczynku.", x: "Przyłapano go na gorącym uczynku." }, // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "Zatrzymuję go do przyjazdu policji.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "Mogę przeszukać jego torbę?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "Nie. To robi policja.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3681,7 +3681,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "To należy do odpadów zmieszanych.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': "Złóż karton na płasko.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "Gdzie idzie pudełko po pizzy?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "Do odpadów zmieszanych. Jest na nim tłuszcz.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "Do papieru. Najpierw wyjmij z niego jedzenie.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "Dobre sortowanie oszczędza pracę", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': "Posortowane odpady można znowu wykorzystać: z papieru robi się papier, ze szkła szkło. Ale jedna zła rzecz może zepsuć cały ładunek. Dlatego zajrzyj do pojemnika, zanim go opróżnisz. Jest tam coś, co nie pasuje, na przykład worek z odpadami zmieszanymi w papierze? Zostaw go albo postępuj według zasad twojej firmy. To, jakie odpady gdzie idą, jest różne w każdej gminie: naucz się zasad w swojej okolicy. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "To tu nie pasuje.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4804,7 +4804,7 @@ const t: CultureTranslation = {
     'u.safework': "Bezpieczeństwo w pracy", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': "Twoja przeszłość: VOG", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': "zaświadczenie o niekaralności (VOG: dokument od państwa, który mówi, że twoja przeszłość nie jest problemem w tej pracy)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': "kartoteka karna (przestępstwa, za które sąd cię skazał)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': "kartoteka karna (akta wymiaru sprawiedliwości o przestępstwach, za które cię ukarano lub o które cię podejrzewano)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': "sprawdzenie przeszłości (kontrola twojej przeszłości, zanim zaczniesz)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "rejestr osób w opiece nad dziećmi (każdy, kto pracuje w opiece nad dziećmi, musi w nim być)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': "legitymacja pracownika ochrony (karta, której potrzebujesz, żeby pracować w ochronie)", // nieuw, nalezen // nagelezen AI 28 nov

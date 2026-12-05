@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': { m: 'መዓልቲ ቅድም፡ ድሕሪኡ ወርሒ ትመጽእ፡ 3-6 ማለት 3 ሰነ እዩ። «Tot en met» ማለት 5 ሰነ እውን ትቑጸር፡ ስለዚ ሰለስተ መዓልቲ ነጻ ኢኻ።', f: 'መዓልቲ ቅድም፡ ድሕሪኡ ወርሒ ትመጽእ፡ 3-6 ማለት 3 ሰነ እዩ። «Tot en met» ማለት 5 ሰነ እውን ትቑጸር፡ ስለዚ ሰለስተ መዓልቲ ነጻ ኢኺ።', x: 'መዓልቲ ቅድም፡ ድሕሪኡ ወርሒ ትመጽእ፡ 3-6 ማለት 3 ሰነ እዩ። «Tot en met» ማለት 5 ሰነ እውን ትቑጸር፡ ስለዚ ሰለስተ መዓልቲ ነጻ ኢኹም።' }, // nagelezen (2e lezing) // x: nieuw, nalezen // nagelezen AI 22 nov
     'c.permit': 'ስራሕን ምውህሃድን', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.permit.b': { m: 'ምውህሃድ (inburgering) ክትገብር ኣለካ ድዩ? ንኣስራሒኻ ንገሮ፡ ከም እትሰርሕ ድማ ንgemeente ንገሮም። ትምህርቲ ቋንቋኻ ምስ መደብ ስራሕካ ክሰማማዕ ይኽእል እንተ ኾይኑ ኣቐዲምካ ሕተት። ኣብዚ ክትሰርሕ ከም ዝፍቀደልካ ርግጸኛ ኣይኮንካን? ቅድሚ ምጅማርካ ኣረጋግጽ፡ ንኣብነት ኣብ IND፡ UWV ወይ VluchtelingenWerk። ነዚ ስራሕ ከም ናይ ርእሱ ሰራሕተኛ (zzp’er) ክትምዝገብ ይሓቱኻ ድዮም? ቅድም ምኽሪ ሕተት። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተት።', f: 'ምውህሃድ (inburgering) ክትገብሪ ኣለኪ ድዩ? ንኣስራሒኺ ንገርዮ፡ ከም እትሰርሒ ድማ ንgemeente ንገርዮም። ትምህርቲ ቋንቋኺ ምስ መደብ ስራሕኪ ክሰማማዕ ይኽእል እንተ ኾይኑ ኣቐዲምኪ ሕተቲ። ኣብዚ ክትሰርሒ ከም ዝፍቀደልኪ ርግጸኛ ኣይኮንኪን? ቅድሚ ምጅማርኪ ኣረጋግጺ፡ ንኣብነት ኣብ IND፡ UWV ወይ VluchtelingenWerk። ነዚ ስራሕ ከም ናይ ርእሳ ሰራሕተኛ (zzp’er) ክትምዝገቢ ይሓቱኺ ድዮም? ቅድም ምኽሪ ሕተቲ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቲ።' }, // nagelezen (2e lezing) // nagelezen AI 22 nov
-    'c.permit.p': 'ሰሉስ ትምህርቲ ቋንቋ ኣለኒ። መደብ ስራሐይ ነዚ ኣብ ግምት ከእትዎ ይኽእል ዶ?', // nagelezen (2e lezing) // nagelezen AI 22 nov
+    'c.permit.p': 'ሰሉስ ትምህርቲ ቋንቋ ኣለኒ። ኣብ መደብ ስራሐይ ነዚ ኣብ ግምት ከተእትዎ ትኽእሉ ዶ?', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.permit.s': { m: 'ትምህርቲ ቋንቋኻ ሰሉስ ንግሆ እዩ። ብሓድሽ መደብ ስራሕካ ሽዑ ትሰርሕ ኢኻ። እንታይ ትገብር?', f: 'ትምህርቲ ቋንቋኺ ሰሉስ ንግሆ እዩ። ብሓድሽ መደብ ስራሕኪ ሽዑ ትሰርሒ ኢኺ። እንታይ ትገብሪ?', x: 'ትምህርቲ ቋንቋኹም ሰሉስ ንግሆ እዩ። ብሓድሽ መደብ ስራሕኩም ሽዑ ትሰርሑ ኢኹም። እንታይ ትገብሩ?' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o1': { m: 'ንተቖጻጻሪኻ መደብ ስራሕ ክቕየር ሕተቶ።', f: 'ንተቖጻጻሪኺ መደብ ስራሕ ክቕየር ሕተትዮ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o2': { m: 'ነቲ ትምህርቲ ግደፎ፡ ስራሕ ይቕድም።', f: 'ነቲ ትምህርቲ ግደፍዮ፡ ስራሕ ይቕድም።' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -2675,7 +2675,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': { m: "ኣብ ዙርያኡ ቁራጽ ተፕ ጠቕልለሉ።", f: "ኣብ ዙርያኡ ቁራጽ ተፕ ጠቕልልሉ።", x: "ኣብ ዙርያኡ ቁራጽ ተፕ ጠቕልሉሉ።" }, // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "ካብ መራኸቢ ወጻኢ ዘሎ ጥራዩ መዳብ ንገለ ነገር ክትንክፍ ይኽእል። እዚ ብኤሌክትሪክ ምህራም ወይ ሾርት ከስዕብ ይኽእል፡ ድሕሪ ኣዋርሕ እውን።", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "ምዕቃንን ብውሕስነት ምስራሕን", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "መልቲሜተር (ኤሌክትሪክ ይዕቅን)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "መልቲሜተር (ቮልቴጅን ጅረትን ይዕቅን)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "መርመሪ ኤሌክትሪክ (ካቻቪተ ምስ ንእሽቶ መብራህቲ)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "ሳጹን ፊውዝ", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "ፊውዝ (ጌጋ ምስ ዝህሉ ኤሌክትሪክ የቋርጽ)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3434,7 +3434,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "ምልክት ድሕንነት (ነቲ ካንቸሎ ቢፕ የብሎ)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "ምሕባእ", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "እቲ ካንቸሎ ኣብ መውጽኢ ቢፕ ይብል ኣሎ።", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': "ክፍጸም ከሎ ርእየዮ።", // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': "ኣብ ዝገብሮ ከሎ ሓዝክዎ።", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "ፖሊስ ክሳዕ ዝመጽእ ሒዘዮ ኣለኹ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "ቦርሳኡ ክፍትሽ ይፍቀደኒ ድዩ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "ኣይፋል። እዚ ፖሊስ እዩ ዝገብሮ።", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3680,7 +3680,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "እዚ ምስ ሓፈሻዊ ጎሓፍ እዩ ዝኸይድ።", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': { m: "ነቲ ካርቶን ጸፊሕ ገይርካ ዕጸፎ።", f: "ነቲ ካርቶን ጸፊሕ ገይርኪ ዕጸፍዮ።", x: "ነቲ ካርቶን ጸፊሕ ገይርኩም ዕጸፍዎ።" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "ሳጹን ፒዛ ናበይ እዩ ዝኸይድ?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "ምስ ሓፈሻዊ ጎሓፍ። ስብሒ ኣለዎ።", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "ምስ ወረቐት። ቅድም ኣብላዕ ካብኡ ክወጽእ ኣለዎ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "ጽቡቕ ምፍላይ ስራሕ ይቑጥብ", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': { m: "ዝተፈለየ ጎሓፍ ከም ብሓድሽ ክጥቀመሉ ይከኣል፡ ወረቐት ወረቐት ይኸውን፡ ብርጭቆ ብርጭቆ ይኸውን። ግን ሓደ ጌጋ ነገር ምሉእ ጽዕነት ከበላሹ ይኽእል። ስለዚ ቅድሚ ምርጋፍካ ናብ ውሽጢ እቲ መጕሓፊ ጠምት። ኣብኡ ዘይግብኦ ነገር ኣሎ ድዩ፡ ከም ኣብ ወረቐት ዘሎ ሳንጣ ሓፈሻዊ ጎሓፍ? ግደፎ፡ ወይ ሕግታት ትካልካ ተኸተል። ኣየናይ ጎሓፍ ናበይ ከም ዝኸይድ ካብ ከተማ ናብ ከተማ ይፈላለ፡ ሕግታት ከባቢኻ ተማሃር። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕካ እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኻ ሕተት።", f: "ዝተፈለየ ጎሓፍ ከም ብሓድሽ ክጥቀመሉ ይከኣል፡ ወረቐት ወረቐት ይኸውን፡ ብርጭቆ ብርጭቆ ይኸውን። ግን ሓደ ጌጋ ነገር ምሉእ ጽዕነት ከበላሹ ይኽእል። ስለዚ ቅድሚ ምርጋፍኪ ናብ ውሽጢ እቲ መጕሓፊ ጠምቲ። ኣብኡ ዘይግብኦ ነገር ኣሎ ድዩ፡ ከም ኣብ ወረቐት ዘሎ ሳንጣ ሓፈሻዊ ጎሓፍ? ግደፍዮ፡ ወይ ሕግታት ትካልኪ ተኸተሊ። ኣየናይ ጎሓፍ ናበይ ከም ዝኸይድ ካብ ከተማ ናብ ከተማ ይፈላለ፡ ሕግታት ከባቢኺ ተማሃሪ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኪ እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኺ ሕተቲ።", x: "ዝተፈለየ ጎሓፍ ከም ብሓድሽ ክጥቀመሉ ይከኣል፡ ወረቐት ወረቐት ይኸውን፡ ብርጭቆ ብርጭቆ ይኸውን። ግን ሓደ ጌጋ ነገር ምሉእ ጽዕነት ከበላሹ ይኽእል። ስለዚ ቅድሚ ምርጋፍኩም ናብ ውሽጢ እቲ መጕሓፊ ጠምቱ። ኣብኡ ዘይግብኦ ነገር ኣሎ ድዩ፡ ከም ኣብ ወረቐት ዘሎ ሳንጣ ሓፈሻዊ ጎሓፍ? ግደፍዎ፡ ወይ ሕግታት ትካልኩም ተኸተሉ። ኣየናይ ጎሓፍ ናበይ ከም ዝኸይድ ካብ ከተማ ናብ ከተማ ይፈላለ፡ ሕግታት ከባቢኹም ተማሃሩ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኩም እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኹም ሕተቱ።" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "እዚ ኣብዚ ኣይኮነን ቦታኡ።", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4803,7 +4803,7 @@ const t: CultureTranslation = {
     'u.safework': "ድሕንነት ኣብ ስራሕ", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': { m: "ሕሉፍ ታሪኽካ፡ VOG", f: "ሕሉፍ ታሪኽኪ፡ VOG", x: "ሕሉፍ ታሪኽኩም፡ VOG" }, // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': { m: "ምስክር ወረቐት ጽቡቕ ጠባይ (VOG: ሕሉፍ ታሪኽካ ነዚ ስራሕ ጸገም ከም ዘይኮነ ዝገልጽ ካብ መንግስቲ ዝወሃብ ወረቐት)", f: "ምስክር ወረቐት ጽቡቕ ጠባይ (VOG: ሕሉፍ ታሪኽኪ ነዚ ስራሕ ጸገም ከም ዘይኮነ ዝገልጽ ካብ መንግስቲ ዝወሃብ ወረቐት)", x: "ምስክር ወረቐት ጽቡቕ ጠባይ (VOG: ሕሉፍ ታሪኽኩም ነዚ ስራሕ ጸገም ከም ዘይኮነ ዝገልጽ ካብ መንግስቲ ዝወሃብ ወረቐት)" }, // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': { m: "መዝገብ ገበን (ቤት ፍርዲ በደለኛ ዝበለካ ገበናት)", f: "መዝገብ ገበን (ቤት ፍርዲ በደለኛ ዝበለኪ ገበናት)", x: "መዝገብ ገበን (ቤት ፍርዲ በደለኛ ዝበለኩም ገበናት)" }, // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': { m: "መዝገብ ገበን (ፋይል ፍትሒ ብዛዕባ ዝተቐጽዐካሎም ወይ ዝተጠርጠርካሎም ገበናት)", f: "መዝገብ ገበን (ፋይል ፍትሒ ብዛዕባ ዝተቐጽዐክሎም ወይ ዝተጠርጠርክሎም ገበናት)", x: "መዝገብ ገበን (ፋይል ፍትሒ ብዛዕባ ዝተቐጽዐኩምሎም ወይ ዝተጠርጠርኩምሎም ገበናት)" }, // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': { m: "ምርመራ ድሕረ-ባይታ (ቅድሚ ምጅማርካ ሕሉፍ ታሪኽካ ምፍታሽ)", f: "ምርመራ ድሕረ-ባይታ (ቅድሚ ምጅማርኪ ሕሉፍ ታሪኽኪ ምፍታሽ)", x: "ምርመራ ድሕረ-ባይታ (ቅድሚ ምጅማርኩም ሕሉፍ ታሪኽኩም ምፍታሽ)" }, // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "መዝገብ ክንክን ህጻናት (ኣብ ክንክን ህጻናት ዝሰርሕ ኩሉ ሰብ ኣብኡ ክምዝገብ ኣለዎ)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': { m: "ካርድ ሓላዊ (ከም ሓላዊ ንምስራሕ ዘድልየካ ካርድ)", f: "ካርድ ሓላዊ (ከም ሓላዊ ንምስራሕ ዘድልየኪ ካርድ)", x: "ካርድ ሓላዊ (ከም ሓላዊ ንምስራሕ ዘድልየኩም ካርድ)" }, // nieuw, nalezen // nagelezen AI 28 nov

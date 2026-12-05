@@ -45,7 +45,7 @@ export const ar: Gloss = {
   'be.c.agency.w': "مكتب العمل المؤقت هو الذي يدفع لك، فعلى المكتب أن يصحّح الخطأ. قائمتك الخاصة بالتواريخ والساعات تساعد. السؤال عن ذلك حقك.", // nieuw, nalezen
   'be.c.permit': "العمل والاندماج", // nieuw, nalezen
   'be.c.permit.b': { m: 'هل يجب أن تتبع برنامج الاندماج المدني (inburgering)؟ في فلاندرز يرافقك Agentschap Integratie en Inburgering. أخبر صاحب العمل، واسأل مبكراً إن كان يمكن أن تتناسب دروس الهولندية مع جدول عملك (uurrooster). لست متأكداً إن كان يحق لك العمل هنا؟ تحقّق من ذلك قبل أن تبدأ، مثلاً عند نقابة. يجب أن يسجّلك صاحب العمل في الضمان الاجتماعي قبل يومك الأول (Dimona). هل يطلبون منك أن تعمل لحسابك الخاص (zelfstandige) في هذا العمل؟ من يعمل لحسابه الخاص لا يحصل على أجر عند المرض، ولا على إعانة بطالة. اطلب النصيحة أولاً. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'هل يجب أن تتبعي برنامج الاندماج المدني (inburgering)؟ في فلاندرز يرافقكِ Agentschap Integratie en Inburgering. أخبري صاحب العمل، واسألي مبكراً إن كان يمكن أن تتناسب دروس الهولندية مع جدول عملك (uurrooster). لستِ متأكدة إن كان يحق لكِ العمل هنا؟ تحقّقي من ذلك قبل أن تبدئي، مثلاً عند نقابة. يجب أن يسجّلكِ صاحب العمل في الضمان الاجتماعي قبل يومكِ الأول (Dimona). هل يطلبون منكِ أن تعملي لحسابكِ الخاص (zelfstandige) في هذا العمل؟ من يعمل لحسابه الخاص لا يحصل على أجر عند المرض، ولا على إعانة بطالة. اطلبي النصيحة أولاً. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'هل برنامج الاندماج المدني (inburgering) إلزامي؟ في فلاندرز يرافق Agentschap Integratie en Inburgering المشاركين فيه. من المهم إخبار صاحب العمل، والسؤال مبكراً إن كان يمكن أن تتناسب دروس الهولندية مع جدول العمل (uurrooster). هل حق العمل هنا غير مؤكَّد؟ يجب التحقق من ذلك قبل البدء، مثلاً عند نقابة. يجب أن يسجّل صاحب العمل العامل في الضمان الاجتماعي قبل اليوم الأول (Dimona). هل يُطلب العمل لحساب خاص (zelfstandige) في هذه الوظيفة؟ من يعمل لحسابه الخاص لا يحصل على أجر عند المرض، ولا على إعانة بطالة. يجب طلب النصيحة أولاً. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.permit.p': "عندي درس هولندية يوم الثلاثاء. هل يمكن أن يراعي جدول عملي ذلك؟", // nieuw, nalezen
+  'be.c.permit.p': "عندي درس هولندية يوم الثلاثاء. هل يمكنك أن تراعي ذلك في جدول عملي؟", // nieuw, nalezen
   'be.c.permit.s': { m: 'تبدأ عملاً جديداً. درس الهولندية صباح كل ثلاثاء، لكن جدول عملك فيه عمل أيام الثلاثاء. ماذا تفعل؟', f: 'تبدئين عملاً جديداً. درس الهولندية صباح كل ثلاثاء، لكن جدول عملك فيه عمل أيام الثلاثاء. ماذا تفعلين؟', x: 'عمل جديد يبدأ. درس الهولندية صباح كل ثلاثاء، لكن جدول العمل فيه عمل أيام الثلاثاء. ما التصرف الصحيح؟' }, // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o1': { m: 'أخبر مسؤولك واطلب تغيير الجدول.', f: 'أخبري مسؤولكِ واطلبي تغيير الجدول.', x: 'إخبار المسؤول وطلب تغيير الجدول.' }, // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o2': { m: 'اترك درس الهولندية، لأن العمل أولاً.', f: 'اتركي درس الهولندية، لأن العمل أولاً.', x: 'ترك درس الهولندية، لأن العمل أولاً.' }, // nieuw, nalezen // nagelezen AI ronde 3
@@ -94,7 +94,7 @@ export const ti: Gloss = {
   'be.c.agency.w': "ቤት ጽሕፈት ግዝያዊ ስራሕ እዩ ዝኸፍለኩም፡ ስለዚ እቲ ቤት ጽሕፈት እዩ ነቲ ጌጋ ከእርሞ ዘለዎ። ናይ ባዕልኹም ዝርዝር ዕለታትን ሰዓታትን ይሕግዝ። ብዛዕባኡ ምሕታት መሰልኩም እዩ።", // nieuw, nalezen
   'be.c.permit': "ስራሕን ምውህሃድን", // nieuw, nalezen
   'be.c.permit.b': 'ስርዓት ምውህሃድ (inburgering) ክትከታተሉ ኣለኩም ዶ? ኣብ ፍላንደርስ Agentschap Integratie en Inburgering ይመርሓኩም። ንኣስራሒኹም ንገርዎ፡ ትምህርቲ ሆላንድኛ ምስ ሰሌዳ ስራሕኩም (uurrooster) ክሰማማዕ ከም ዝኽእል ኣቐዲምኩም ሕተቱ። ኣብዚ ክትሰርሑ ከም እተፍቀደልኩም ርግጸኛታት ኣይኮንኩምን? ቅድሚ ምጅማርኩም ኣረጋግጹ፡ ንኣብነት ኣብ ማሕበር ሰራሕተኛታት። ኣስራሒኹም ቅድሚ ቀዳማይ መዓልትኹም ኣብ ማሕበራዊ ውሕስነት ከመዝግበኩም ኣለዎ (Dimona)። ነዚ ስራሕ ከም ናይ ርእሱ ሰራሕተኛ (zelfstandige) ክትሰርሑ ይሓተኩም ዶ? ናይ ርእሱ ሰራሕተኛ ምስ ሓመመ ደሞዝ ኣይረክብን፡ ሓገዝ ስራሕ ኣልቦ እውን ኣይረክብን። መጀመርታ ምኽሪ ሕተቱ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.p': 'ሰሉስ ትምህርቲ ሆላንድኛ ኣለኒ። ሰሌዳ ስራሐይ ነዚ ክግንዘቦ ይኽእል ድዩ?', // nieuw, nalezen // nagelezen AI ronde 3
+  'be.c.permit.p': 'ሰሉስ ትምህርቲ ሆላንድኛ ኣለኒ። ኣብ ሰሌዳ ስራሐይ ነዚ ክትግንዘቡ ትኽእሉ ዶ?', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.s': 'ሓድሽ ስራሕ ትጅምሩ። ትምህርቲ ሆላንድኛ ኩሉ ሰሉስ ንግሆ እዩ፡ ሰሌዳ ስራሕኩም ግን ሰሉስ ስራሕ የርኢ። እንታይ ትገብሩ?', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o1': "ንሓላፊኹም ንገሩ፡ ሰሌዳ ክቕየር ሕተቱ።", // nieuw, nalezen
   'be.c.permit.o2': 'ስራሕ ይቕድም ስለ ዝኾነ ትምህርቲ ሆላንድኛ ግደፉ።', // nieuw, nalezen // nagelezen AI ronde 3
@@ -143,7 +143,7 @@ export const fa: Gloss = {
   'be.c.agency.w': "دفتر کاریابی موقت به تو دستمزد می‌دهد، پس دفتر باید اشتباه را درست کند. فهرست خودت از تاریخ‌ها و ساعت‌ها کمک می‌کند. پرسیدن دربارهٔ آن حق توست.", // nieuw, nalezen
   'be.c.permit': "کار و دورهٔ ادغام", // nieuw, nalezen
   'be.c.permit.b': "باید دورهٔ ادغام (inburgering) را بگذرانی؟ در فلاندر، Agentschap Integratie en Inburgering همراهی‌ات می‌کند. به کارفرما بگو، و زود بپرس که آیا کلاس‌های هلندی با برنامهٔ کاری‌ات (uurrooster) جور می‌شود. مطمئن نیستی که اجازهٔ کار اینجا را داری؟ پیش از شروع بررسی کن، مثلاً در یک اتحادیهٔ کارگری. کارفرما باید پیش از روز اول تو را اعلام کند (Dimona). از تو می‌خواهند برای این کار به‌عنوان خویش‌فرما (zelfstandige) کار کنی؟ خویش‌فرما وقت بیماری دستمزد نمی‌گیرد، و کمک‌هزینهٔ بیکاری هم نمی‌گیرد. اول مشورت بگیر. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.p': "سه‌شنبه کلاس هلندی دارم. برنامهٔ کاری‌ام می‌تواند این را در نظر بگیرد؟", // nieuw, nalezen
+  'be.c.permit.p': "سه‌شنبه کلاس هلندی دارم. می‌توانید این را در برنامهٔ کاری‌ام در نظر بگیرید؟", // nieuw, nalezen
   'be.c.permit.s': "کار تازه‌ای شروع می‌کنی. کلاس هلندی‌ات صبح‌های سه‌شنبه است، ولی در برنامهٔ کاری‌ات سه‌شنبه‌ها کار داری. چه کار می‌کنی؟", // nieuw, nalezen
   'be.c.permit.o1': "به سرپرستت بگو و بخواه برنامه را عوض کنند.", // nieuw, nalezen
   'be.c.permit.o2': "سر کلاس هلندی نرو، چون کار مهم‌تر است.", // nieuw, nalezen // nagelezen AI ronde 3
@@ -192,7 +192,7 @@ export const prs: Gloss = {
   'be.c.agency.w': "دفتر کاریابی موقت به شما معاش می‌دهد، پس دفتر باید اشتباه را درست کند. فهرست خود تان از تاریخ‌ها و ساعت‌ها کمک می‌کند. پرسیدن در این باره حق شماست.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit': "کار و دورهٔ ادغام", // nieuw, nalezen
   'be.c.permit.b': "باید دورهٔ ادغام (inburgering) را بگذرانید؟ در فلاندر، Agentschap Integratie en Inburgering شما را همراهی می‌کند. به کارفرما بگویید، و زود بپرسید که آیا صنف‌های هالندی با تقسیم اوقات کاری تان (uurrooster) جور می‌آید. مطمئن نیستید که اجازهٔ کار اینجا را دارید؟ پیش از شروع بررسی کنید، مثلاً در یک اتحادیهٔ کارگری. کارفرما باید پیش از روز اول کار، شما را به تأمین اجتماعی اطلاع بدهد (Dimona). از شما می‌خواهند برای این کار به حیث کارگر آزاد (zelfstandige) کار کنید؟ کارگر آزاد وقت مریضی معاش نمی‌گیرد، و کمک‌پول بیکاری هم نمی‌گیرد. اول مشوره بگیرید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.permit.p': "سه‌شنبه صنف هالندی دارم. تقسیم اوقات کاری‌ام می‌تواند این را در نظر بگیرد؟", // nieuw, nalezen
+  'be.c.permit.p': "سه‌شنبه صنف هالندی دارم. می‌توانید این را در تقسیم اوقات کاری‌ام در نظر بگیرید؟", // nieuw, nalezen
   'be.c.permit.s': "کار نو شروع می‌کنید. صنف هالندی تان صبح‌های سه‌شنبه است، اما در تقسیم اوقات کاری تان سه‌شنبه‌ها کار دارید. چه می‌کنید؟", // nieuw, nalezen
   'be.c.permit.o1': "به سرپرست تان بگویید و بخواهید تقسیم اوقات را تغییر بدهند.", // nieuw, nalezen
   'be.c.permit.o2': "به صنف هالندی نروید، چون کار مهم‌تر است.", // nieuw, nalezen // nagelezen AI ronde 3
@@ -241,7 +241,7 @@ export const uk: Gloss = {
   'be.c.agency.w': "Тобі платить агентство, тож помилку має виправити агентство. Твій власний список дат і годин допомагає. Запитати про це — твоє право.", // nieuw, nalezen
   'be.c.permit': "Робота й інтеграція", // nieuw, nalezen
   'be.c.permit.b': "Тобі треба проходити курс інтеграції (inburgering)? У Фландрії тебе супроводжує Agentschap Integratie en Inburgering. Скажи роботодавцю і заздалегідь запитай, чи можна поєднати уроки нідерландської з твоїм графіком (uurrooster). Не знаєш точно, чи можна тобі тут працювати? Перевір це до початку, наприклад у профспілці. Роботодавець має зареєструвати тебе до першого дня (Dimona). Тобі пропонують працювати на цій роботі як самозайнята особа (zelfstandige)? Самозайнята особа не отримує зарплату, коли хворіє, і не отримує допомогу з безробіття. Спочатку порадься. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.p': "У вівторок у мене урок нідерландської. Чи можна врахувати це в моєму графіку?", // nieuw, nalezen
+  'be.c.permit.p': "У вівторок у мене урок нідерландської. Чи можете ви врахувати це в моєму графіку?", // nieuw, nalezen
   'be.c.permit.s': "Ти починаєш нову роботу. Урок нідерландської у вівторок зранку, але за графіком ти працюєш у вівторки. Що ти зробиш?", // nieuw, nalezen
   'be.c.permit.o1': "Скажеш керівнику й попросиш змінити графік.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o2': "Пропустиш урок нідерландської, бо робота важливіша.", // nieuw, nalezen // nagelezen AI ronde 3
@@ -290,7 +290,7 @@ export const tr: Gloss = {
   'be.c.agency.w': "Sana ücretini ajans öder, bu yüzden hatayı ajans düzeltmeli. Kendi tarih ve saat listen yardımcı olur. Bunu sormak senin hakkın.", // nieuw, nalezen
   'be.c.permit': "İş ve uyum", // nieuw, nalezen
   'be.c.permit.b': "Uyum programına (inburgering) katılman mı gerekiyor? Flandra’da sana Agentschap Integratie en Inburgering eşlik eder. İşverenine söyle ve Hollandaca derslerinin çalışma planına (uurrooster) uyup uymayacağını erkenden sor. Burada çalışabileceğinden emin değil misin? Başlamadan önce kontrol et, örneğin bir sendikada. İşverenin seni ilk gününden önce bildirmeli (Dimona). Bu iş için serbest çalışan (zelfstandige) olarak çalışmanı mı istiyorlar? Serbest çalışan hastalanınca ücret almaz, işsizlik ödeneği de almaz. Önce danış. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.p': "Salı günü Hollandaca dersim var. Çalışma planım bunu dikkate alabilir mi?", // nieuw, nalezen // nagelezen AI ronde 3
+  'be.c.permit.p': "Salı günü Hollandaca dersim var. Bunu çalışma planımda dikkate alabilir misiniz?", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.s': "Yeni bir işe başlıyorsun. Hollandaca dersin salı sabahları, ama çalışma planında salı günleri çalışıyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o1': "Amirine söyler ve planın değişmesini istersin.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o2': "Hollandaca dersini atlarsın, çünkü iş önce gelir.", // nieuw, nalezen // nagelezen AI ronde 3
@@ -339,7 +339,7 @@ export const pl: Gloss = {
   'be.c.agency.w': "Płaci ci agencja, więc to agencja musi poprawić błąd. Twoja własna lista dat i godzin pomaga. Pytanie o to jest twoim prawem.", // nieuw, nalezen
   'be.c.permit': "Praca i integracja", // nieuw, nalezen
   'be.c.permit.b': "Musisz przejść kurs integracyjny (inburgering)? We Flandrii prowadzi cię Agentschap Integratie en Inburgering. Powiedz pracodawcy i zapytaj wcześnie, czy lekcje niderlandzkiego da się pogodzić z twoim grafikiem (uurrooster). Nie wiesz na pewno, czy możesz tu pracować? Sprawdź to przed rozpoczęciem, na przykład w związku zawodowym. Pracodawca musi cię zgłosić przed pierwszym dniem (Dimona). Proszą cię o pracę na samozatrudnieniu (zelfstandige)? Samozatrudniony nie dostaje pensji, gdy choruje, ani zasiłku dla bezrobotnych. Najpierw poproś o radę. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen
-  'be.c.permit.p': "We wtorek mam lekcję niderlandzkiego. Czy mój grafik może to uwzględnić?", // nieuw, nalezen
+  'be.c.permit.p': "We wtorek mam lekcję niderlandzkiego. Czy mogą Państwo uwzględnić to w moim grafiku?", // nieuw, nalezen
   'be.c.permit.s': "Zaczynasz nową pracę. Lekcja niderlandzkiego jest we wtorki rano, ale w grafiku pracujesz we wtorki. Co robisz?", // nieuw, nalezen
   'be.c.permit.o1': "Mówisz przełożonemu i prosisz o zmianę grafiku.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o2': "Opuszczasz lekcję niderlandzkiego, bo praca jest najważniejsza.", // nieuw, nalezen // nagelezen AI ronde 3
@@ -388,7 +388,7 @@ export const ro: Gloss = {
   'be.c.agency.w': "Agenția te plătește, deci agenția trebuie să corecteze greșeala. Lista ta cu date și ore ajută. E dreptul tău să întrebi.", // nieuw, nalezen
   'be.c.permit': "Munca și integrarea", // nieuw, nalezen
   'be.c.permit.b': "Trebuie să urmezi programul de integrare (inburgering)? În Flandra te îndrumă Agentschap Integratie en Inburgering. Spune-i angajatorului și întreabă din timp dacă orele de olandeză se potrivesc cu programul tău de lucru (uurrooster). Nu știi sigur dacă ai voie să lucrezi aici? Verifică înainte să începi, de exemplu la un sindicat. Angajatorul trebuie să te declare înainte de prima zi (Dimona). Ți se cere să lucrezi ca independent (zelfstandige) pentru acest job? Un independent nu primește salariu când e bolnav și nici indemnizație de șomaj. Cere mai întâi un sfat. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.p': "Marți am oră de olandeză. Poate programul meu să țină cont de asta?", // nieuw, nalezen // nagelezen AI ronde 3
+  'be.c.permit.p': "Marți am oră de olandeză. Puteți ține cont de asta în programul meu?", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.s': "Începi un job nou. Ora de olandeză e marți dimineața, dar conform programului de lucru lucrezi marțea. Ce faci?", // nieuw, nalezen (AI-correctie 2 nov 2026)
   'be.c.permit.o1': "Îi spui șefului și ceri să schimbe programul.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o2': "Sari peste ora de olandeză, pentru că munca e pe primul loc.", // nieuw, nalezen // nagelezen AI ronde 3
@@ -437,7 +437,7 @@ export const bg: Gloss = {
   'be.c.agency.w': "Агенцията ти плаща, затова агенцията трябва да поправи грешката. Твоят списък с дати и часове помага. Имаш право да питаш.", // nieuw, nalezen
   'be.c.permit': "Работа и интеграция", // nieuw, nalezen
   'be.c.permit.b': "Трябва ли да минеш курс за интеграция (inburgering)? Във Фландрия те води Agentschap Integratie en Inburgering. Кажи на работодателя си и питай навреме дали уроците по нидерландски могат да се съчетаят с графика ти (uurrooster). Не знаеш със сигурност дали имаш право да работиш тук? Провери, преди да започнеш, например в синдикат. Работодателят трябва да те обяви преди първия ти ден (Dimona). Искат ли да работиш като самостоятелно заето лице (zelfstandige) за тази работа? Самостоятелно заетият не получава заплата, когато е болен, нито обезщетение за безработица. Първо поискай съвет. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.permit.p': "Във вторник имам урок по нидерландски. Може ли графикът ми да се съобрази с това?", // nieuw, nalezen
+  'be.c.permit.p': "Във вторник имам урок по нидерландски. Можете ли да се съобразите с това в графика ми?", // nieuw, nalezen
   'be.c.permit.s': "Започваш нова работа. Урокът по нидерландски е във вторник сутрин, но по графика работиш във вторниците. Какво правиш?", // nieuw, nalezen
   'be.c.permit.o1': "Казваш на прекия си началник и искаш промяна в графика.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o2': "Пропускаш урока по нидерландски, защото работата е на първо място.", // nieuw, nalezen // nagelezen AI ronde 3
@@ -486,7 +486,7 @@ export const es: Gloss = {
   'be.c.agency.w': "La agencia te paga, así que la agencia tiene que corregir el error. Tu propia lista de fechas y horas ayuda. Preguntar es tu derecho.", // nieuw, nalezen
   'be.c.permit': "Trabajo e integración", // nieuw, nalezen
   'be.c.permit.b': "¿Tienes que hacer el programa de integración (inburgering)? En Flandes te acompaña el Agentschap Integratie en Inburgering. Díselo a tu empresa, y pregunta pronto si tus clases de neerlandés pueden encajar con tu horario (uurrooster). ¿No sabes seguro si puedes trabajar aquí? Compruébalo antes de empezar, por ejemplo en un sindicato. Tu empresa tiene que declararte antes de tu primer día (Dimona). ¿Te piden trabajar como autónomo (zelfstandige) en este trabajo? Un autónomo no cobra sueldo cuando está enfermo, ni prestación por desempleo. Pide consejo primero. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen
-  'be.c.permit.p': "El martes tengo clase de neerlandés. ¿Puede mi horario tenerlo en cuenta?", // nieuw, nalezen
+  'be.c.permit.p': "El martes tengo clase de neerlandés. ¿Puede tenerlo en cuenta en mi horario?", // nieuw, nalezen
   'be.c.permit.s': "Empiezas un trabajo nuevo. Tu clase de neerlandés es los martes por la mañana, pero tu horario te pone a trabajar los martes. ¿Qué haces?", // nieuw, nalezen
   'be.c.permit.o1': "Se lo dices a tu encargado y pides cambiar el horario.", // nieuw, nalezen (AI-correctie 2 nov 2026)
   'be.c.permit.o2': "Te saltas la clase de neerlandés, porque el trabajo va primero.", // nieuw, nalezen (AI-correctie 2 nov 2026)
@@ -535,7 +535,7 @@ export const pt: Gloss = {
   'be.c.agency.w': "É a agência que te paga, por isso é a agência que tem de corrigir o erro. A tua lista de datas e horas ajuda. Perguntar é um direito teu.", // nieuw, nalezen
   'be.c.permit': "Trabalho e integração", // nieuw, nalezen
   'be.c.permit.b': "Tens de fazer o programa de integração (inburgering)? Na Flandres, o Agentschap Integratie en Inburgering acompanha-te. Diz ao teu empregador, e pergunta cedo se as aulas de neerlandês podem encaixar no teu horário (uurrooster). Não sabes ao certo se podes trabalhar aqui? Confirma antes de começar, por exemplo num sindicato. O teu empregador tem de te declarar antes do teu primeiro dia (Dimona). Pedem-te para trabalhar como independente (zelfstandige) neste emprego? Um independente não recebe salário quando está doente, nem subsídio de desemprego. Pede conselho primeiro. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen
-  'be.c.permit.p': "Na terça tenho aula de neerlandês. O meu horário pode ter isso em conta?", // nieuw, nalezen
+  'be.c.permit.p': "Na terça tenho aula de neerlandês. Pode ter isso em conta no meu horário?", // nieuw, nalezen
   'be.c.permit.s': "Começas um trabalho novo. A tua aula de neerlandês é às terças de manhã, mas o teu horário põe-te a trabalhar às terças. O que fazes?", // nieuw, nalezen
   'be.c.permit.o1': "Dizes ao teu chefe e pedes para mudar o horário.", // nieuw, nalezen (AI-correctie 2 nov 2026)
   'be.c.permit.o2': "Faltas à aula de neerlandês, porque o trabalho vem primeiro.", // nieuw, nalezen (AI-correctie 2 nov 2026)
@@ -584,7 +584,7 @@ export const fr: Gloss = {
   'be.c.agency.w': "C’est l’agence d’intérim qui te paie, donc c’est elle qui doit corriger l’erreur. Ta propre liste de dates et d’heures aide. Poser la question, c’est ton droit.", // nieuw, nalezen
   'be.c.permit': "Le travail et l’intégration", // nieuw, nalezen
   'be.c.permit.b': "Tu dois suivre le parcours d’intégration (inburgering) ? En Flandre, l’Agentschap Integratie en Inburgering t’accompagne. Dis-le à ton employeur, et demande tôt si tes cours de néerlandais peuvent s’adapter à ton horaire (uurrooster). Tu ne sais pas si tu as le droit de travailler ici ? Vérifie-le avant de commencer, par exemple auprès d’un syndicat. Ton employeur doit te déclarer avant ton premier jour (Dimona). On te demande de travailler comme indépendant (zelfstandige) pour ce travail ? Un indépendant n’a pas de salaire quand il est malade, ni d’allocation de chômage. Demande d’abord conseil. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen
-  'be.c.permit.p': "Le mardi, j’ai cours de néerlandais. Mon horaire peut-il en tenir compte ?", // nieuw, nalezen
+  'be.c.permit.p': "Le mardi, j’ai cours de néerlandais. Pouvez-vous en tenir compte dans mon horaire ?", // nieuw, nalezen
   'be.c.permit.s': "Tu commences un nouveau travail. Ton cours de néerlandais est le mardi matin, mais ton horaire te fait travailler le mardi. Que fais-tu ?", // nieuw, nalezen
   'be.c.permit.o1': "Dis-le à ton responsable et demande de changer l’horaire.", // nieuw, nalezen
   'be.c.permit.o2': "Saute le cours de néerlandais, car le travail passe d’abord.", // nieuw, nalezen // nagelezen AI ronde 3
@@ -633,7 +633,7 @@ export const de: Gloss = {
   'be.c.agency.w': "Die Zeitarbeitsfirma bezahlt dich, also muss sie den Fehler korrigieren. Deine eigene Liste mit Daten und Stunden hilft. Danach zu fragen ist dein Recht.", // nieuw, nalezen
   'be.c.permit': "Arbeit und Integration", // nieuw, nalezen
   'be.c.permit.b': "Musst du den Integrationskurs (inburgering) machen? In Flandern begleitet dich das Agentschap Integratie en Inburgering. Sag es deinem Arbeitgeber, und frag früh, ob deine Niederländischkurse zu deinem Arbeitsplan (uurrooster) passen. Nicht sicher, ob du hier arbeiten darfst? Prüf es, bevor du anfängst, zum Beispiel bei einer Gewerkschaft. Dein Arbeitgeber muss dich vor deinem ersten Tag anmelden (Dimona). Sollst du für diesen Job als Selbstständiger (zelfstandige) arbeiten? Ein Selbstständiger bekommt keinen Lohn, wenn er krank ist, und kein Arbeitslosengeld. Lass dich zuerst beraten. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen
-  'be.c.permit.p': "Am Dienstag habe ich Niederländischkurs. Kann mein Arbeitsplan darauf Rücksicht nehmen?", // nieuw, nalezen
+  'be.c.permit.p': "Am Dienstag habe ich Niederländischkurs. Können Sie das in meinem Arbeitsplan berücksichtigen?", // nieuw, nalezen
   'be.c.permit.s': "Du fängst einen neuen Job an. Dein Niederländischkurs ist dienstagmorgens, aber laut Arbeitsplan arbeitest du dienstags. Was machst du?", // nieuw, nalezen
   'be.c.permit.o1': "Sag es deinem Vorgesetzten und bitte, den Plan zu ändern.", // nieuw, nalezen
   'be.c.permit.o2': "Lass den Niederländischkurs ausfallen, weil die Arbeit vorgeht.", // nieuw, nalezen
@@ -683,7 +683,7 @@ export const so: Gloss = {
   'be.c.agency.w': "Xafiiska shaqo-qorista ayaa ku siiya mushaharka, sidaas darteed waa waajib xafiiska inuu saxo khaladka. Liiskaaga taariikhaha iyo saacaduhu wuu caawiyaa. Weydiintu waa xaqaaga.", // nieuw, nalezen (AI-correctie 28 nov 2026)
   'be.c.permit': "Shaqada iyo is-dhexgalka", // nieuw, nalezen
   'be.c.permit.b': "Ma waajib baa inaad raacdo barnaamijka is-dhexgalka (inburgering)? Flanders, Agentschap Integratie en Inburgering ayaa ku hagaya. U sheeg loo-shaqeeyahaaga, oo hore u weydii in fasallada Af-Holandiiska lagu habayn karo jadwalkaaga shaqada (uurrooster). Ma hubtid inaad halkan ka shaqayn karto? Hubi intaadan bilaabin, tusaale ahaan urur shaqaale. Loo-shaqeeyahaagu waa inuu ku diiwaangeliyaa maalintaada ugu horreysa ka hor (Dimona). Ma waxay kaa codsanayaan inaad shaqadan u qabato sidii qof iskiis u shaqeysta (zelfstandige)? Qof iskiis u shaqeysta mushahar ma helo marka uu xanuunsan yahay, gargaar shaqo la'aanna ma helo. Marka hore talo weydii. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.permit.p': "Talaadada waxaan leeyahay fasal Af-Holandiis ah. Jadwalkayga shaqadu ma tixgelin karaa taas?", // nieuw, nalezen
+  'be.c.permit.p': "Talaadada waxaan leeyahay fasal Af-Holandiis ah. Ma tixgelin kartaa taas jadwalkayga shaqada?", // nieuw, nalezen
   'be.c.permit.s': "Shaqo cusub ayaad bilaabaysaa. Fasalkaaga Af-Holandiisku waa subaxda Talaadada, laakiin jadwalkaaga shaqadu wuxuu ku tusayaa inaad Talaadada shaqayso. Maxaad samaynaysaa?", // nieuw, nalezen
   'be.c.permit.o1': "U sheeg madaxaaga oo codso in jadwalka la beddelo.", // nieuw, nalezen
   'be.c.permit.o2': "Ka maqnaw fasalka Af-Holandiiska, maxaa yeelay shaqada ayaa ka horraysa.", // nieuw, nalezen
