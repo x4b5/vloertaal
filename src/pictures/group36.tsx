@@ -203,9 +203,13 @@ export default {
   ),
 
   // "zwaar": heavy — an iron weight with a handle presses on the floor (lines pushed down)
+  // A lighter rim under the handle and the weight, so the dark iron reads on the dark card
+  // (docs/tekenstijl.md, 5 December 2026).
   'w.zwaar': () => (
     <g>
       <Ground cx={60} cy={102} rx={50} ry={6} />
+      <path d="M44 42V34A16 16 0 0 1 76 34V42" fill="none" stroke={PAL.steelDark} strokeWidth="13" strokeLinecap="round" />
+      <path d="M34 40H86L100 100H20Z" fill="none" strokeLinejoin="round" stroke={PAL.steelDark} strokeWidth="8.4" />
       <path d="M44 42V34A16 16 0 0 1 76 34V42" fill="none" stroke={PAL.slateDark} strokeWidth="9" strokeLinecap="round" />
       <Shade color={PAL.slateDark} opacity={1} at={[98, 74, 14, 34]}>
         <path d="M34 40H86L100 100H20Z" fill={PAL.slate} strokeLinejoin="round" stroke={PAL.slate} strokeWidth="4" />

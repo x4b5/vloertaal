@@ -7,8 +7,8 @@ const bars = (x0: number, n: number) =>
     const x = x0 + i * 8;
     return (
       <g key={x}>
-        <rect x={x} y="34" width="4.4" height="64" rx="1" fill={PAL.slate} />
-        <path d={`M${x - 1} 35L${x + 2.2} 27L${x + 5.4} 35Z`} fill={PAL.slate} />
+        <rect x={x} y="34" width="4.4" height="64" rx="1" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="2" paintOrder="stroke" />
+        <path d={`M${x - 1} 35L${x + 2.2} 27L${x + 5.4} 35Z`} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="2" paintOrder="stroke" />
       </g>
     );
   });
@@ -19,6 +19,16 @@ export default {
   'w.hek': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={102} rx={50} ry={4} />
+      {/* A lighter rim under the posts and the crossbars (and round each bar), so the dark gate reads
+          on the dark card (docs/tekenstijl.md, 5 December 2026) */}
+      <g fill="none" stroke={PAL.steelDark} strokeWidth="4">
+        <rect x="20" y="42" width="80" height="6" rx="2" />
+        <rect x="20" y="84" width="80" height="6" rx="2" />
+        <rect x="9" y="22" width="14" height="80" rx="2" />
+        <rect x="7" y="17" width="18" height="7" rx="2.5" />
+        <rect x="97" y="22" width="14" height="80" rx="2" />
+        <rect x="95" y="17" width="18" height="7" rx="2.5" />
+      </g>
       {/* The leaves: bars and crossbars */}
       {bars(22, 5)}
       {bars(64, 5)}

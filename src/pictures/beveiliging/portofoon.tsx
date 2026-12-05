@@ -4,10 +4,16 @@ import { Ground, PAL, Shade, Shine } from '../kit';
 export default {
   // "de portofoon": the two-way radio, the walkie-talkie — a black radio standing up: a thick stubby
   // antenna and a yellow knob on top, a small lit display, a speaker grille, and the talk button on the
-  // left side.
+  // left side. A lighter rim round it, for the dark card (docs/tekenstijl.md, 5 December 2026).
   'w.portofoon': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={26} ry={4} />
+      {/* A lighter rim under the antenna, the button and the body, so the black radio reads on the dark card */}
+      <g fill="none" stroke={PAL.steelDark} strokeWidth="4.4">
+        <rect x="40" y="8" width="10" height="30" rx="5" />
+        <rect x="32" y="50" width="8" height="22" rx="3" />
+        <rect x="36" y="30" width="48" height="76" rx="9" />
+      </g>
       {/* The antenna and the knob */}
       <rect x="40" y="8" width="10" height="30" rx="5" fill={PAL.slateDark} />
       <rect x="64" y="20" width="10" height="12" rx="3" fill={PAL.yellow} />

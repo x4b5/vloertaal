@@ -344,8 +344,14 @@ export default {
   // November 2026) the screen is lit (as on "de telefoon"), the finger comes to the button and
   // then the screen goes dark: one fade, once.
   // On the intro card it plays once and slowly (it happens once: the screen goes off).
+  // A lighter rim round the phone: its screen goes black, and the dark phone must still read on the
+  // dark card (docs/tekenstijl.md, 5 December 2026).
   'w.uitzetten': () => (
     <g>
+      <g fill="none" stroke={PAL.steelDark} strokeWidth="4.4">
+        <rect x={20.5} y={13} width={60} height={98} rx="8" />
+        <rect x={18} y={10} width={60} height={98} rx="8" />
+      </g>
       <Phone x={18} y={10} w={60} h={98} screen={PAL.sky}>
         <Move kind="show" once>
           <rect x={22} y={17} width={52} height={84} rx="4" fill={PAL.slateDark} />

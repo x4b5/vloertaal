@@ -7,6 +7,12 @@ export default {
   'w.schaal': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={96} rx={52} ry={5} />
+      {/* A lighter rim under the walls and the rim of the tray, so the black tray reads on the dark
+          card (docs/tekenstijl.md, 5 December 2026) */}
+      <g fill="none" stroke={PAL.steelDark} strokeWidth="4.4">
+        <path d="M12 70L20 90Q22 94 28 94H92Q98 94 100 90L108 70Z" />
+        <rect x="8" y="40" width="104" height="34" rx="10" />
+      </g>
       {/* The walls, seen from the front */}
       <path d="M12 70L20 90Q22 94 28 94H92Q98 94 100 90L108 70Z" fill={PAL.slateDark} />
       <path d="M92 94Q98 94 100 90L108 70H96L90 94Z" fill="#1b232a" />
