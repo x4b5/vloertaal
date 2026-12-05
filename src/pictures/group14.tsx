@@ -2,6 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import { Arrow, Calendar, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Bust } from './bust';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -785,7 +786,7 @@ export default {
       <Person
         who="henk"
         x={72}
-        y={126}
+        y={112}
         scale={0.62}
         expr="pleased"
         torso={(
@@ -798,13 +799,18 @@ export default {
       />
       {/* The jumper, bunched round his neck and shoulders, and her hand on its hem */}
       <Move kind="from" dy={-22} once>
+        <g transform="translate(0 20)">
+        {/* The sleeves hanging down, still empty */}
+        <path d="M37 78L45 82L42 96L32 94Z" fill={PAL.clayShade} />
+        <path d="M107 78L99 82L102 96L112 94Z" fill={PAL.clayShade} />
         <path d="M44 66Q72 58 100 66L108 76L104 86Q72 78 40 86L36 76Z" fill={PAL.clayShade} transform="translate(0 2.5)" />
         <path d="M44 66Q72 58 100 66L108 76L104 86Q72 78 40 86L36 76Z" fill={PAL.clay} />
         <path d="M62 64Q72 70 82 64" fill="none" stroke={PAL.clayShade} strokeWidth="3" strokeLinecap="round" />
         <path d="M40 84Q72 76 104 84" fill="none" stroke={PAL.clayShade} strokeWidth="3" strokeLinecap="round" />
         <Hand pose="hold" x={38} y={100} rotate={20} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+        </g>
       </Move>
-      <Arrow from={[112, 70]} to={[112, 100]} color={PAL.sky} width={5} head={8} />
+      <Arrow from={[112, 62]} to={[112, 94]} color={PAL.sky} width={5} head={8} />
     </g>
   ),
 

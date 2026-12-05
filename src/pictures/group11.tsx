@@ -626,12 +626,12 @@ export default {
   // grin, Bram's finger aimed at Jada; she stands apart on the right, turned away, sad, a tear.
   'w.pesten': () => (
     <g>
-      <Bust who="henk" x={30} y={110} scale={0.46} expr="joy" squint />
-      <Bust who="bram" x={44} y={126} scale={0.54} expr="joy" squint />
+      <Bust who="henk" x={22} y={104} scale={0.42} expr="joy" squint />
+      <Bust who="bram" x={36} y={126} scale={0.5} expr="joy" squint />
       {/* His index finger points at Jada (pose "press") */}
-      <Hand pose="press" x={64} y={108} rotate={72} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-      <Bust who="jada" x={90} y={124} scale={0.56} expr="disappointed" tilt={8} />
-      <path d="M95 70Q99 77 99 79A4 4 0 0 1 91 79Q91 77 95 70Z" fill={PAL.ice} />
+      <Hand pose="press" x={56} y={110} rotate={72} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Bust who="jada" x={94} y={122} scale={0.5} expr="disappointed" tilt={8} />
+      <path d="M101 88Q103.6 92 103.6 93.4A2.6 2.6 0 0 1 98.4 93.4Q98.4 92 101 88Z" fill={PAL.ice} />
     </g>
   ),
 
@@ -790,8 +790,8 @@ export default {
   'w.dienst': () => {
     const block = (x: number, mine: boolean, icon: ReactNode) => (
       <g>
-        <rect x={x} y={14} width={30} height={34} rx="2" fill={mine ? PAL.orangeShade : PAL.paperShade} transform="translate(0 3)" />
-        <rect x={x} y={14} width={30} height={34} rx="2" fill={mine ? PAL.orange : PAL.paper} />
+        <rect x={x} y={10} width={30} height={34} rx="2" fill={mine ? PAL.orangeShade : PAL.paperShade} transform="translate(0 3)" />
+        <rect x={x} y={10} width={30} height={34} rx="2" fill={mine ? PAL.orange : PAL.paper} />
         {icon}
       </g>
     );
@@ -804,10 +804,10 @@ export default {
     );
     return (
       <g>
-        {block(8, false, <g>{sun(23, 36)}<path d="M19 28L23 24L27 28" fill="none" stroke={PAL.orangeShade} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></g>)}
-        {block(45, true, <g>{sun(60, 36)}<path d="M56 24L60 28L64 24" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></g>)}
-        {block(82, false, <path d="M98 22A9 9 0 1 0 106 36A7 7 0 0 1 98 22Z" fill={PAL.slate} />)}
-        <Bust who="bram" x={60} y={124} scale={0.5} expr="pleased" />
+        {block(8, false, <g>{sun(23, 32)}<path d="M19 22L23 18L27 22" fill="none" stroke={PAL.orangeShade} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></g>)}
+        {block(45, true, <g>{sun(60, 32)}<path d="M56 18L60 22L64 18" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></g>)}
+        {block(82, false, <path d="M98 18A9 9 0 1 0 106 32A7 7 0 0 1 98 18Z" fill={PAL.slate} />)}
+        <Bust who="bram" x={60} y={128} scale={0.62} expr="pleased" />
       </g>
     );
   },
