@@ -4902,6 +4902,27 @@ const t: CultureTranslation = {
     'c.permitwork.o2': "Szybko wejdź do środka, żeby mu pomóc.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.o3': "Poczekaj kilka minut, potem zajrzyj.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.w': "Gaz, który zaszkodził koledze, może zaszkodzić też tobie. Wiele ofiar w zbiornikach to osoby, które weszły, żeby pomóc. Po alarmie przychodzi pomoc ze sprzętem ochronnym.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'l.height': "Praca na wysokości", // nieuw, nalezen
+    'w.klimmen': "wchodzić, wspinać się (po drabinie albo rusztowaniu)", // nieuw, nalezen
+    'w.trede': "stopień (drabiny: część, na której stoisz)", // nieuw, nalezen
+    'w.leuning': "poręcz, barierka (trzymasz się jej, a ona chroni cię przed upadkiem)", // nieuw, nalezen
+    'w.wiebelen': "chwiać się (rusza się, nie stoi stabilnie)", // nieuw, nalezen
+    'w.rand': "krawędź (dachu, podłogi albo dziury: możesz z niej spaść)", // nieuw, nalezen
+    'w.hoogwerker': "podnośnik koszowy (maszyna z koszem, która podnosi cię do góry)", // nieuw, nalezen
+    's.height.1': "Nie stawaj na najwyższym stopniu.", // nieuw, nalezen
+    's.height.2': "Tu nie ma poręczy. Trzymaj się z dala od krawędzi.", // nieuw, nalezen
+    's.height.3': "Ta praca potrwa długo. Bierzemy podnośnik koszowy.", // nieuw, nalezen
+    'c.height.q': "Drabina się chwieje. Przytrzymasz ją chwilę?", // nieuw, nalezen
+    'c.height.a': "Tak. Postoję tu, aż zejdziesz.", // nieuw, nalezen
+    'c.height': "Drabina jest do krótkiej pracy", // nieuw, nalezen
+    'c.height.b': "Upadek z wysokości to jedna z najczęstszych przyczyn ciężkich wypadków przy pracy. Drabina jest do krótkiej, lekkiej pracy. Do dłuższej pracy firma daje ci rusztowanie albo podnośnik koszowy (hoogwerker). Postaw drabinę na równej, twardej podłodze. Chwieje się? Poproś kolegę, żeby ją przytrzymał. Wchodź przodem do drabiny i zachowaj trzy punkty podparcia: dwie stopy i jedna ręka albo dwie ręce i jedna stopa. Nie stawaj na najwyższych stopniach. Przy krawędzi, z której możesz spaść, musi być poręcz albo nosisz zabezpieczenie przed upadkiem. Czujesz, że to niebezpieczne? Powiedz to, zanim wejdziesz na górę. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.height.p': "Kto przytrzyma drabinę?", // nieuw, nalezen
+    'c.height.s': "Musisz pracować wysoko na ścianie przez dwie godziny. Jest tylko drabina. Co robisz?", // nieuw, nalezen
+    'c.height.o1': "Poproś przełożonego o rusztowanie albo podnośnik.", // nieuw, nalezen
+    'c.height.o2': "Weź drabinę: tak jest szybciej.", // nieuw, nalezen
+    'c.height.o3': "Postaw drabinę na stole, żeby sięgnąć wyżej.", // nieuw, nalezen
+    'c.height.w': "Drabina jest do krótkiej, lekkiej pracy. Dwie godziny na drabinie męczą, a zmęczeni ludzie spadają. Rusztowanie albo podnośnik koszowy są bezpieczniejsze.", // nieuw, nalezen
     // "Operator in de procesindustrie", the fourth own unit of Productie (23 November 2026).
     'u.process': "Operator w przemyśle procesowym", // nieuw, nalezen // nagelezen AI 28 nov
     'l.plantround': "Obchód i sterownia", // nieuw, nalezen // nagelezen AI 28 nov

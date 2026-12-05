@@ -312,6 +312,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "Te preguntan si es tóxico: no adivinas, lo buscas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Te dicen que hay fuego: es pequeño, así que vas a por el extintor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Te preguntan quién se queda fuera: tú, y tu tarea.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "Te piden sujetar la escalera: sí, y hasta cuándo.", // nieuw, nalezen
     'c.vog.a.why': "Te preguntan por tu VOG: todavía no, y qué estás esperando.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Te preguntan por la alarma: qué está demasiado alto, y dónde.", // nieuw, nalezen // nagelezen AI 28 nov

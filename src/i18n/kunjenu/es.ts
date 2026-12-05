@@ -180,6 +180,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "Puedo reconocer algunas palabras sobre las señales de seguridad y el fuego.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Puedo preguntar si un producto es tóxico.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "Puedo pedir a un compañero que sujete la escalera.", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Puedo decir que la presión está demasiado alta.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Puedo contar en el relevo lo que ha pasado.", // nieuw, nalezen // nagelezen AI 28 nov

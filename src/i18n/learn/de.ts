@@ -313,6 +313,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "Gefragt, ob es giftig ist: nicht raten, sondern nachschauen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Gesagt, dass es brennt: Es ist klein, also den Feuerlöscher holen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Gefragt, wer draußen bleibt: du, und deine Aufgabe.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "Gebeten, die Leiter zu halten: ja, und bis wann.", // nieuw, nalezen
     'c.vog.a.why': "Nach dem VOG gefragt: noch nicht, und worauf du wartest.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Nach dem Alarm gefragt: was zu hoch ist, und wo.", // nieuw, nalezen // nagelezen AI 28 nov

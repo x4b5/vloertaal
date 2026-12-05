@@ -313,6 +313,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "پرسیده‌اند سمی است یا نه: حدس نمی‌زنی، نگاه می‌کنی.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "گفته‌اند آتش گرفته: کوچک است، پس کپسول را می‌آوری.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "پرسیده‌اند چه کسی بیرون می‌ماند: تو، و وظیفه‌ات.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "خواسته‌اند نردبان را نگه داری: بله، و تا کی.", // nieuw, nalezen
     'c.vog.a.why': "دربارهٔ VOG تو پرسیده‌اند: هنوز نه، و منتظر چه هستی.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "دربارهٔ هشدار پرسیده‌اند: چه چیزی خیلی بالاست، و کجا.", // nieuw, nalezen // nagelezen AI 28 nov

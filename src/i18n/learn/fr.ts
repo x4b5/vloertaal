@@ -312,6 +312,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "On demande si c’est toxique : on ne devine pas, on vérifie.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "On annonce un feu : il est petit, alors on va chercher l’extincteur.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "On demande qui reste dehors : moi, et quelle est ma tâche.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "On demande de tenir l’échelle : oui, et jusqu’à quand.", // nieuw, nalezen
     'c.vog.a.why': "On demande la VOG : pas encore, et ce qu’on attend.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "On demande pourquoi il y a une alarme : ce qui est trop haut, et où.", // nieuw, nalezen // nagelezen AI 28 nov

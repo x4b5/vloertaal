@@ -314,6 +314,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "Питат дали е отровно: не гадаеш, а проверяваш.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Казват, че има пожар: малък е, затова вземаш пожарогасителя.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Питат кой остава отвън: ти, и задачата ти.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "Молят те да държиш стълбата: да, и докога.", // nieuw, nalezen
     'c.vog.a.why': "Питат за VOG: още не, и какво чакаш.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Питат за алармата: какво е твърде високо и къде.", // nieuw, nalezen // nagelezen AI 28 nov
