@@ -3052,3 +3052,18 @@ vertaald en nog niet nagelezen (`// nieuw, nalezen`).
 - **so:** 'qof la gudbiyo' (iemand verraden): check of er een gewoner woord is.
 - **fa / prs:** 'شبه‌حادثه' (bijna-ongeluk) is het Iraanse woord; is het in het Dari ook gewoon? En
   in het Dari: 'کراچی دستی' (kar), 'لفت' (lift), 'تیله کردن' (duwen); 'چغلی کردن' (verklikken).
+
+## Klanken: vierde les "i of ie, o of oo, e of ee" (5 december 2026)
+
+Nieuwe les in Klanken (`u.sounds`, `l.vowels`): vis – vies, rok – rook, pen – peen, drie zinnen en
+een gesprekje (`src/i18n/sounds/<lang>.ts`). Met AI vertaald, nog niet nagelezen.
+
+- **es:** de titel is 'i/ie, o/oo, e/ee': met 'o u oo' (de gewone spelling) leest een leerling de
+  'u' als de Nederlandse letter. *w.kl.vis* is 'el pez, el pescado' (dier en eten).
+- **ro / uk:** 'de machine' is 'utilaj' en 'машина' (kan ook 'auto' zijn): check.
+- **ar:** *s.vowels.3* is een m/f/x-vorm (عندكَ / عندكِ, alleen de klinkertekens verschillen);
+  x 'هل يوجد قلم لي؟'. *s.vowels.1* x 'يُرجى غسل اليدين'.
+- **ti:** 'ጉና' (rok) en 'ረሲሐን ኣለዋ' (ze zijn vies): check.
+- **tr:** titel 'i mi ie mi, o mu oo mu, e mi ee mi' (zoals *l.shortlong*).
+- **prs:** Dari-woorden زردک (peen), کچالو (aardappel), چرک (vies): check.
+- **de:** 'der Stift' voor de pen ('Kugelschreiber' is preciezer maar langer).
