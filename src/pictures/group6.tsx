@@ -129,35 +129,6 @@ export default {
     </g>
   ),
 
-  // "zaterdag": Saturday — a week planner with seven day columns: five work days (hard
-  // "zaterdag": Saturday — a week calendar: seven columns, five work days in grey, the
-  // weekend tinted; the sixth day is circled in red
-  'w.zaterdag': () => {
-    const cx = (i: number) => 19 + i * 13.6;
-    return (
-      <g>
-        <rect x="8" y="28" width="104" height="76" rx="9" fill={PAL.paperShade} />
-        <rect x="8" y="24" width="104" height="76" rx="9" fill={PAL.white} />
-        <path d="M8 33A9 9 0 0 1 17 24H103A9 9 0 0 1 112 33V40H8Z" fill={PAL.red} />
-        <path d="M88 24H103A9 9 0 0 1 112 33V40H88Z" fill={PAL.redShade} opacity=".6" />
-        <rect x="30" y="17" width="6" height="14" rx="3" fill={PAL.slate} />
-        <rect x="84" y="17" width="6" height="14" rx="3" fill={PAL.slate} />
-        {/* Weekend band behind the last two columns */}
-        <rect x={cx(5) - 7.5} y="44" width="28.6" height="52" rx="5" fill="#fff3d6" />
-        {[0, 1, 2, 3, 4, 5, 6].flatMap((i) =>
-          [52, 78].map((y) => (
-            <rect key={`${i}-${y}`} x={cx(i) - 5} y={y - 8} width="10" height="16" rx="3" fill={i < 5 ? PAL.mist : PAL.yellowLight} />
-          )),
-        )}
-        {/* Saturday: a big red ring round the sixth day */}
-        <rect x={cx(5) - 5} y="44" width="10" height="16" rx="3" fill={PAL.orange} />
-        <circle cx={cx(5)} cy="52" r="12.5" fill="none" stroke={PAL.red} strokeWidth="4" />
-        <Shine d="M14 30Q16 27 20 27" width={2.6} opacity={0.5} />
-      </g>
-    );
-  },
-
-
   // "overwerken": working overtime — Bram still at work, late at night (moon, clock)
   'w.overwerken': () => (
     <g>

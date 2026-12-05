@@ -173,29 +173,6 @@ export default {
     </g>
   ),
 
-  // "de bel": the bike bell — a round bell on a bike's handlebar (grips, stem), its lever
-  // pushed, ringing
-  'w.bel': () => (
-    <g>
-      {/* Handlebar: stem, bar and two black grips */}
-      <path d="M60 78V112" stroke={PAL.steel} strokeWidth="9" strokeLinecap="round" />
-      <path d="M14 70Q30 80 60 80Q90 80 106 70" fill="none" stroke={PAL.steel} strokeWidth="8" strokeLinecap="round" />
-      <path d="M8 66L22 74M98 74L112 66" stroke={PAL.ink} strokeWidth="12" strokeLinecap="round" />
-      <rect x="53" y="74" width="14" height="12" rx="4" fill={PAL.slate} />
-      {/* Bell on the right half */}
-      <rect x="76" y="70" width="10" height="12" rx="3" fill={PAL.slate} />
-      <ellipse cx="81" cy="69" rx="24" ry="6" fill={PAL.skyShade} />
-      <Shade color={PAL.skyShade} opacity={1} at={[104, 48, 10, 28]}>
-        <path d="M57 66A24 20 0 0 1 105 66Q105 72 81 72Q57 72 57 66Z" fill={PAL.sky} />
-      </Shade>
-      <Shine d="M64 60Q67 51 75 48" width={4} opacity={0.75} />
-      {/* Lever */}
-      <path d="M66 76L50 70" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-      <circle cx="48" cy="69" r="4.6" fill={PAL.slateDark} />
-      <Motion x={81} y={56} dir={-90} spread={120} n={5} len={9} gap={22} color={PAL.orange} width={4} />
-    </g>
-  ),
-
   // "het licht": the bike light — a lamp on the front of a bike, shining a beam ahead
   // On the intro card: the lamp switches on, its beam and rays appear.
   // Once and slowly (a lamp goes on: it happens once).
@@ -350,25 +327,6 @@ export default {
     </g>
   ),
 
-  // "de pincode": the PIN — a card terminal shows four hidden digits; a finger types while
-  // the other hand shields the keypad
-  'w.pincode': () => (
-    <g>
-      <rect x="26" y="12" width="56" height="94" rx="10" fill={PAL.slateDark} transform="translate(3 3)" />
-      <rect x="26" y="12" width="56" height="94" rx="10" fill={PAL.slate} />
-      <rect x="32" y="19" width="44" height="22" rx="4" fill="#e3f5ff" />
-      {[40, 49, 58, 67].map((cx) => (
-        <circle key={cx} cx={cx + 0.5} cy="30" r="3.4" fill={PAL.ink} />
-      ))}
-      {[0, 1, 2].flatMap((c) => [0, 1, 2, 3].map((r) => (
-        <rect key={`${c}${r}`} x={33 + c * 15} y={49 + r * 13} width="12" height="9" rx="2.5" fill={r === 3 && c === 2 ? PAL.ok : r === 3 && c === 0 ? PAL.red : PAL.mist} />
-      )))}
-      <Hand pose="point" x={58} y={118} rotate={-8} scale={0.8} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
-      {/* Shielding hand, held flat over the keys from the right */}
-      <Hand pose="open" x={108} y={56} rotate={-90} scale={0.8} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
-    </g>
-  ),
-
   // "de sms": the text message — a phone with a new text in a bubble and an envelope badge
   'w.sms': () => (
     <g>
@@ -410,38 +368,6 @@ export default {
       <BankCard x={80} y={50} w={30} />
       <path d="M96 42V52Q96 58 101 56" fill="none" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />
       <ExclaimMark x={100} y={92} size={24} />
-    </g>
-  ),
-
-  // "aankleden": helping someone get dressed — a carer holds out the other half of the
-  // cardigan, Henk already has one sleeve on; the arrow shows it going over his shoulder
-  'w.aankleden': () => (
-    <g>
-      <Person
-        who="henk"
-        x={44}
-        y={120}
-        scale={0.7}
-        expr="pleased"
-        torso={(
-          <>
-            <path d="M18 134C18 104 35 92 60 92C85 92 102 104 102 134Z" fill={PAL.paper} />
-            <path d="M86 102C95 108 102 118 102 134H86Z" fill={PAL.paperShade} />
-            {/* Cardigan on his right side (viewer's left), and its collar */}
-            <path d="M18 134C18 104 35 92 54 92L58 134Z" fill={PAL.purple} />
-            <path d="M54 92L60 112L56 134" fill="none" stroke={PAL.purpleShade} strokeWidth="5" strokeLinecap="round" />
-            <circle cx="50" cy="112" r="3.2" fill={PAL.purpleLight} />
-            <circle cx="50" cy="125" r="3.2" fill={PAL.purpleLight} />
-          </>
-        )}
-      />
-      {/* The other half of the cardigan, held open by the carer: front panel and hanging sleeve */}
-      <path d="M92 62L106 66L110 112H96Z" fill={PAL.purpleShade} />
-      <path d="M70 70Q80 60 94 62L100 112H74Q74 92 70 70Z" fill={PAL.purple} />
-      <path d="M72 72Q80 64 92 64" fill="none" stroke={PAL.purpleShade} strokeWidth="4" strokeLinecap="round" />
-      <path d="M77 84H82M78 98H83" stroke={PAL.purpleShade} strokeWidth="2.6" strokeLinecap="round" />
-      <Hand pose="hold" x={110} y={86} rotate={-14} scale={0.6} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} mirror />
-      <CurveArrow from={[94, 44]} to={[64, 62]} bend={14} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 
