@@ -185,12 +185,14 @@ export default {
   ),
 
   // "de laskap": the welding helmet — a dark-blue shield for the whole face, with a small dark
-  // green window to look through and a knob at each side.
+  // green window to look through and a knob at each side. The navy rim for the dark card
+  // (docs/tekenstijl.md, 5 December 2026).
   'w.laskap': () => (
     <g>
       <Ground cx={60} cy={107} rx={28} ry={4} />
       <circle cx="25" cy="50" r="7" fill={PAL.yellowShade} />
       <circle cx="95" cy="50" r="7" fill={PAL.yellowShade} />
+      <path d="M60 12C82 12 94 26 94 46V76L80 106H40L26 76V46C26 26 38 12 60 12Z" fill="none" stroke={PAL.navyRim} strokeWidth="2.6" strokeLinejoin="round" />
       <Shade color={PAL.navyShade} opacity={1} at={[98, 62, 24, 60]}>
         <path d="M60 12C82 12 94 26 94 46V76L80 106H40L26 76V46C26 26 38 12 60 12Z" fill={PAL.navy} />
       </Shade>
