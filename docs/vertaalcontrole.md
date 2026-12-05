@@ -3006,3 +3006,24 @@ Horeca (`sectorHospitality`) heette in veel hulptalen "hotels en restaurants", n
 - **so:** 'Makhaayadaha iyo kafeyaasha': gangbaar voor restaurants en cafés?
 - **ti:** 'ቤት ብልዕን ካፈን': is 'ካፈ' (café) duidelijk?
 - **es:** 'Restaurantes y bares' (bar is in Spanje het gewone woord voor café).
+
+## Kwaliteitsronde laatste werkdag, foto en gezegden (5 december 2026)
+
+Opnieuw vertaald na een review: 21 teksten van de vier lessen van 4 december (onder meer *Er
+knippert een rood lampje*, *de klok rond werken*, *Dat beslis ik niet zelf*, het ontvangstbewijs
+als bewijs en niet als kassabon, de vrachtbrief bij een kapotte levering).
+
+- **Alle talen:** *w.beschadiging* (een beschadigde plek) moet anders zijn dan *w.schade* (schade).
+  *w.vastleggen* is vastleggen op foto of op papier, niet geluid opnemen.
+- **fr:** *w.ontvangstbewijs* is 'le reçu, la preuve (…)'. 'Reçu' kan ook een kassabon zijn;
+  'accusé de réception' is preciezer maar moeilijker.
+- **de:** *c.lastday.o1* zegt nu 'Bestätigung' in plaats van 'Quittung'.
+- **uk / pl / bg:** *s.oops.3* is omgezet naar "dit beslis ik niet" ('Це вирішую не я'), om
+  сам/сама (mannelijk of vrouwelijk) te vermijden.
+- **ar:** *c.photo.w* is nu een m/f/x-vorm (een gebiedende zin erbij); x is lijdend.
+- **ti:** 'ጭፍላቕ ወይ ሕንጣጥ' (deuk of kras, *w.beschadiging*) en 'ወረቐት ምርካብ' (vrachtbrief):
+  check. De chauffeur is mannelijk ("vraag hem"), want een neutrale vorm is er niet.
+- **so:** 'warqadda keenista' (vrachtbrief), 'rafka' (de plank): check.
+- **prs:** 'رف' (de plank): check.
+- **Letterlijk:** de letterlijke vertaling van *de klok rond werken* klinkt in elke taal raar.
+  Dat is de bedoeling.

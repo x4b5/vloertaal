@@ -5332,43 +5332,43 @@ const t: CultureTranslation = {
     'l.lastday': "Maalintaada ugu dambaysa ee shaqada", // nieuw, nalezen
     'w.inleveren': "dhiibid (celin)", // nieuw, nalezen
     'w.laatstewerkdag': "maalinta ugu dambaysa ee shaqada", // nieuw, nalezen
-    'w.ontvangstbewijs': "rasiidka (warqad caddaynaysa inaad celisay)", // nieuw, nalezen
+    'w.ontvangstbewijs': "rasiidka, caddaynta (warqad sheegaysa inay adiga kaa heleen)", // nieuw, nalezen
     'w.spullen': "alaabta, alaabtaada", // nieuw, nalezen
-    'w.samenwerking': "wada shaqaynta", // nieuw, nalezen
+    'w.samenwerking': "wada shaqaynta, iskaashiga", // nieuw, nalezen
     'w.missen': "u xiisid (qof)", // nieuw, nalezen
     's.lastday.1': "Halkee ayaan ku celinayaa kaarkayga iyo dharkayga shaqada?", // nieuw, nalezen
-    's.lastday.2': "Waad ku mahadsan tihiin wada shaqayn wanaagsan.", // nieuw, nalezen
+    's.lastday.2': "Waad ku mahadsan tihiin waqtiga wanaagsan ee aan wada shaqaynay.", // nieuw, nalezen
     's.lastday.3': "Lacagtayda dhigaalka dib ma u helayaa?", // nieuw, nalezen
     'c.lastday.q': "Maanta waa maalintaada ugu dambaysa ee shaqada, sax?", // nieuw, nalezen
     'c.lastday.a': "Haa. Dhammaantiin waan idin xiisi doonaa!", // nieuw, nalezen
-    'c.lastday': "Maalintaada ugu dambaysa: celi, oo nabadgelyo dheh", // nieuw, nalezen
+    'c.lastday': "Maalintaada ugu dambaysa: alaabta celi oo nabadgelyo dheh", // nieuw, nalezen
     'c.lastday.b': "Maalintaada ugu dambaysa, celi waxa ay shirkaddu leedahay: kaarkaaga, furayaasha, dharka shaqada iyo qalabka. Weydiiso rasiid (ontvangstbewijs), ama iimayl gaaban oo sheegaya in wax walba la celiyay. Ma bixisay lacag dhigaal ah (borg)? Weydii goorta aad dib u heli doonto. Nabadgelyo dheh saaxiibadaada shaqada iyo madaxaaga. Mahadnaq gaaban wuxuu ka tagaa xusuus wanaagsan, oo laga yaabaa inaad goor dambe u baahato tixraac. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.lastday.p': "Ma heli karaa caddayn ah inaan wax walba celiyay?", // nieuw, nalezen
     'c.lastday.s': "Waa maalintaada ugu dambaysa. Waxaad celisaa furayaashaada iyo dharka shaqada. Qofna waxba ma qorayo. Maxaad samaynaysaa?", // nieuw, nalezen
     'c.lastday.o1': "Weydiiso rasiid ama iimayl gaaban.", // nieuw, nalezen
     'c.lastday.o2': "Waxba: way xusuusan doonaan.", // nieuw, nalezen
-    'c.lastday.o3': "Dharka hay ilaa ay weydiiyaan.", // nieuw, nalezen
-    'c.lastday.w': "Mararka qaar shirkaddu goor dambe ayay sheegtaa in wax maqan yihiin, oo lacag ayay ka jartaa mushaharkaaga ugu dambeeya. Rasiidku wuxuu muujinayaa inaad wax walba celisay.", // nieuw, nalezen
+    'c.lastday.o3': "Tag: hubintu waa shaqadooda.", // nieuw, nalezen
+    'c.lastday.w': "Mararka qaar shirkaddu goor dambe ayay sheegtaa in wax maqan yihiin, oo lacag ayay kaaga dalbataa. Rasiidku wuxuu muujinayaa inaad wax walba celisay.", // nieuw, nalezen
     'l.photo': "Ku muuji sawir", // nieuw, nalezen
     'w.fotomaken': "sawir qaadid", // nieuw, nalezen
-    'w.beschadiging': "dhaawaca (waxyeellada)", // nieuw, nalezen
+    'w.beschadiging': "dhaawaca (meel dhaawacmay, tusaale ahaan god yar ama xoqan)", // nieuw, nalezen
     'w.knipperen': "bidhaamid, libiqsi (nal)", // nieuw, nalezen
     'w.wazig': "aan caddayn (aan fiiqnayn)", // nieuw, nalezen
     'w.scheur': "dillaaca, jeexdinta", // nieuw, nalezen
-    'w.vastleggen': "diiwaangelin (si aan loo illoobin)", // nieuw, nalezen
+    'w.vastleggen': "diiwaangelin (sawir ama qoraal ahaan, si aan loo illoobin)", // nieuw, nalezen
     's.photo.1': "Waxaan sawir ka qaadayaa dhaawaca.", // nieuw, nalezen
     's.photo.2': "Sawirku ma cadda. Mid kale ayaan qaadayaa.", // nieuw, nalezen
     's.photo.3': "Halkan sawirro ma ka qaadi karaa?", // nieuw, nalezen
     'c.photo.q': "Maxaa ka khaldan mashiinka?", // nieuw, nalezen
-    'c.photo.a': "Nalkan ayaa bidhaamaya. Sawir ayaan kuu soo dirayaa.", // nieuw, nalezen
+    'c.photo.a': "Nal casaan ah ayaa bidhaamaya. Sawir ayaan kuu soo dirayaa.", // nieuw, nalezen
     'c.photo': "Dhibaatada ku muuji sawir", // nieuw, nalezen
-    'c.photo.b': "Wax ma jabay ama ma dhaawacmay, oo ma ku adag tahay inaad Af-Holandiis ku sharaxdo? Sawir qaad oo u dir madaxaaga, oo raaci hal jumlad gaaban: maxaa iyo halkee. Marka hore weydii in sawir qaadistu la oggol yahay. Meelaha qaar lama oggola, tusaale ahaan meelaha ay joogaan bukaanno, carruur ama alaab sir ah. Waligaa sawir ha ka qaadin qof adigoon weydiin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.photo.b': "Wax ma jabay ama ma dhaawacmay, oo ma ku adag tahay inaad Af-Holandiis ku sharaxdo? Sawir qaad oo u dir madaxaaga, oo raaci hal jumlad gaaban: maxaa iyo halkee. Marka hore weydii in sawir qaadistu la oggol yahay. Meelaha qaar lama oggola, tusaale ahaan meelaha ay joogaan bukaanno, carruur ama alaab sir ah. Waligaa sawir ha ka qaadin qof adigoon weydiin, waligaana sawirrada shaqada ha dhigin internetka. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.photo.p': "Sawirka dhibaatada ayaan kuu soo dirayaa.", // nieuw, nalezen
     'c.photo.s': "Alaab la keenay ayaa timid, sanduuqeeduna wuu jaban yahay. Madaxaagu ma joogo. Maxaad samaynaysaa?", // nieuw, nalezen
     'c.photo.o1': "Sawir qaad oo u dir madaxaaga.", // nieuw, nalezen
-    'c.photo.o2': "Sanduuqa jaban iska tuur.", // nieuw, nalezen
+    'c.photo.o2': "Sanduuqa rafka saar, kuwa kale la dhig.", // nieuw, nalezen
     'c.photo.o3': "Sug ilaa madaxaagu wax kaa weydiiyo.", // nieuw, nalezen
-    'c.photo.w': "Sawir ayaa isla markiiba muujinaya waxa khaldan. Madaxaagu si dhakhso ah ayuu go'aan u qaadan karaa, sawirkuna wuxuu muujinayaa in dhaawacu jiray markii alaabtu timid.", // nieuw, nalezen
+    'c.photo.w': "Sawir ayaa isla markiiba muujinaya waxa khaldan. Madaxaagu si dhakhso ah ayuu go'aan u qaadan karaa, sawirkuna wuxuu muujinayaa in dhaawacu jiray markii alaabtu timid. Darawalku weli ma joogaa? Markaas sidoo kale weydii inuu dhaawaca ku qoro warqadda keenista.", // nieuw, nalezen
     // "Klanten helpen" (u.customers, 4 December 2026).
     'u.customers': "Caawinta macaamiisha", // nieuw, nalezen
     'l.greetvisitor': "Booqde ayaa wax ku weydiinaya", // nieuw, nalezen
