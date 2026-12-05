@@ -19,6 +19,8 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-05',
     items: [
+      '"Hoe zeg je het?" laat beter zien hoe je een klank maakt. Onder de mond staan vier tegels: hoe ver je mond open is, wat je lippen doen (rond, breed of ontspannen), waar je tong is (hoog of laag, voor of achter) en of de klank kort of lang is. In de tekeningen wijzen blauwe pijltjes en een stip aan waar je op moet letten. Zo zie je meteen het verschil tussen uu en oe, of tussen man en maan.',
+      'Veel tekeningen zijn verbeterd. Handen houden dingen nu echt vast, met vingers en een duim, zoals een telefoon, een beker of een stuur. Kinderen en poppetjes zonder gezicht zijn opnieuw getekend als Bram, Amina, Henk, Jada en kinderen in dezelfde stijl, bijvoorbeeld bij zitten, opstaan, vallen en in de kinderopvang. Op heel kleine tekeningen zijn fijne details weggelaten, zodat ze rustiger zijn.',
       'Veiligheid op het werk heeft een vijfde les: "Werken op hoogte". Klimmen, de trede, de leuning, de rand en de hoogwerker, en een collega vragen om de ladder vast te houden. Met een tip: een ladder is voor kort werk.',
       'Veiligheid heeft twee nieuwe lessen. "Veilig tillen": door je knieën buigen, de doos dichtbij je lichaam, en samen tillen als iets te zwaar is. "Waarschuwen en melden": een collega waarschuwen voor een snoer of een plas, en een bijna-ongeluk melden. Met een tip bij elke les, in alle hulptalen.',
       'Klanken heeft een vierde les: "i of ie, o of oo, e of ee". Je hoort en zegt het verschil tussen vis en vies, rok en rook, pen en peen. De les begint met de mondkaarten van i en ie.',
