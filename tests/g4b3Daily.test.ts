@@ -100,12 +100,12 @@ describe('Herhaal vandaag rotates sentences and chats', () => {
     // lessons each (12 sentences more): 64% by 12 weeks, so the limit is 0.6.
     // 27 November 2026: "Een formulier invullen" (l.forms) in "Getallen en gegevens", one of the first
     // 16 units (3 sentences more): 58% by 12 weeks, so the limit is 0.55 (lowered; the same effect).
-    // 5 December 2026: "Veiligheid" at five lessons and a fourth lesson in "Klanken" (9 sentences more
-    // in the first 16 units): 54% by 12 weeks, so the limit is 0.5 (the same effect).
-    expect(sentences.size / allSentences).toBeGreaterThan(0.5);
+    expect(sentences.size / allSentences).toBeGreaterThan(0.55);
     // After 6 weeks more than half of the chats came back (a weak lesson keeps the chat to itself:
     // with "Klanken" in the first 16 units 58%), after 12 weeks nearly all.
-    expect(chatsBy42.size / allChats).toBeGreaterThan(0.55);
+    // 5 December 2026: "Veiligheid" at five lessons and a fourth lesson in "Klanken" (three chats more
+    // in the first 16 units): 54% by 6 weeks, so the limit is 0.5 (the same effect).
+    expect(chatsBy42.size / allChats).toBeGreaterThan(0.5);
     // One chat a day: more lessons in the first 16 units means more chats to share the 84 days
     // (30 October 2026: with "Getallen en gegevens" and l.permit, 44 chats, 39 of them back; since
     // 4 November 2026, with the weak words first, 37). 23 November 2026: with the four new lessons of

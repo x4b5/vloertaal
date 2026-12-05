@@ -44,6 +44,20 @@ const t: CultureTranslation = {
     'c.pbgk.q': 'Nasılsın?',
     'c.pbgk.a': 'İyiyim ama üşüyorum.',
     'c.pbgk.a.why': 'Nasıl olduğun soruluyor: bir cevap ve nasıl hissettiğin.',
+    // The fourth lesson (5 December 2026): l.vowels.
+    'l.vowels': "i mi ie mi, o mu oo mu, e mi ee mi", // nieuw, nalezen
+    'w.kl.vis': "balık", // nieuw, nalezen
+    'w.kl.vies': "kirli", // nieuw, nalezen
+    'w.kl.rok': "etek", // nieuw, nalezen
+    'w.kl.rook': "duman", // nieuw, nalezen
+    'w.kl.pen': "kalem", // nieuw, nalezen
+    'w.kl.peen': "havuç", // nieuw, nalezen
+    's.vowels.1': "Ellerini yıka. Kirliler.", // nieuw, nalezen
+    's.vowels.2': "Makinenin yanında duman görüyorum.", // nieuw, nalezen
+    's.vowels.3': "Bana verecek bir kalemin var mı?", // nieuw, nalezen
+    'c.vowels.q': "Bugün ne yiyoruz?", // nieuw, nalezen
+    'c.vowels.a': "Havuçlu ve patatesli balık.", // nieuw, nalezen
+    'c.vowels.a.why': "Öğle yemeğinde ne olduğu soruluyor: yemek, birkaç kelimeyle.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Ağzını aç, “aa” sesinden biraz daha az. Dilin geriye gider. Kısa söyle.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'Ağzını iyice aç. Dudakların gevşek. Dilin aşağıda ve düz durur.', // nieuw, nalezen // nagelezen AI 28 nov
