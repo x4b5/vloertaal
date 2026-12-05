@@ -124,6 +124,10 @@ import { gzipSync } from 'node:zlib';
  * the tip pages at 12902.0 kB, and the sector Hotel en recreatie comes next (the same size). The
  * start stays (start file 265.4 kB, start 389.9 kB): a learner loads one help language and the
  * pictures of the lesson, and no phone loads the tip pages. Room for about three more sectors.
+ * 5 December 2026: the start was at 392.1 kB, 8 kB under its limit. The notes of the Belgian
+ * inventory (src/content/taalBe/inventory.ts, `why`: what changes in Belgium, for the authors) were
+ * in the start file of every learner, though the app never reads them: the build now leaves them
+ * out (scripts/beInventoryLean.ts). Start file 267.1 -> 258.2 kB, start 392.1 -> 383.2 kB.
  */
 export const LIMITS = {
   'start file': 280,

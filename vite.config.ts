@@ -7,6 +7,7 @@ import { defineConfig, type Plugin, type Rolldown } from 'vite';
 import react from '@vitejs/plugin-react';
 // The lesson texts before any file of the course: the site pages read them (src/content/lessonTextsNode.ts).
 import './src/content/lessonTextsNode';
+import { beInventoryLean } from './scripts/beInventoryLean';
 import { beLangSplit } from './scripts/beLangSplit';
 import { workSectorSplit } from './scripts/workSectors';
 import { UPCOMING, UPDATES } from './src/content/updates';
@@ -408,7 +409,7 @@ export default defineConfig({
   // 14.4 s), and the build on statichost.eu runs `npm test` first on a slower one: a test over its
   // time stops the build, and the site stays at the old version (from #398 on, the site did not update).
   test: { exclude: ['.claude/**', 'node_modules/**', 'dist/**'], testTimeout: 60000, setupFiles: ['tests/setup.tips.ts'] },
-  plugins: [react(), beLangSplit(), workSectorSplit(), nonBlockingCss(), bootRetry(), lazyScreenLinks(), voicesIndexFile(), notInDist(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile()],
+  plugins: [react(), beInventoryLean(), beLangSplit(), workSectorSplit(), nonBlockingCss(), bootRetry(), lazyScreenLinks(), voicesIndexFile(), notInDist(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile()],
   build: {
     // Old, cheap phones (Android 7–10 with an old Chrome or Samsung Internet, iPhones on iOS 13–15):
     // Vite's own default is 'baseline-widely-available' (Chrome 111, iOS 16.4), whose ?. ?? ??= and
