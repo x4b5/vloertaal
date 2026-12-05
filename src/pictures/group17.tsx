@@ -112,8 +112,9 @@ export default {
       `A${r * 0.82} ${r * 0.82} 0 0 1 ${x + r * 0.15} ${y - r}Z`;
     return (
       <g>
-        <circle cx="60" cy="63" r="48" fill={PAL.navyShade} />
-        <circle cx="60" cy="60" r="48" fill={PAL.navy} />
+        {/* The navy rim, for the dark card (docs/tekenstijl.md, 5 December 2026) */}
+        <circle cx="60" cy="63" r="48" fill={PAL.navyShade} stroke={PAL.navyRim} strokeWidth="2.6" />
+        <circle cx="60" cy="60" r="48" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" />
         <Shade color={PAL.yellowShade} opacity={0.9} at={[x + r * 0.5, y + r * 1.1, r * 0.9, r * 0.5]}>
           <path d={d} fill={PAL.yellow} />
         </Shade>
