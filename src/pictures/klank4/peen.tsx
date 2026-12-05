@@ -9,11 +9,11 @@ export default {
       <ellipse cx="74" cy="100" rx="30" ry="4" fill="#000" opacity=".14" />
       <g transform="translate(4 4) rotate(38 60 60)">
         {/* The leaves: a bunch of feathery stalks fanning out from the top */}
-        <path d="M30 58Q18 34 4 30Q6 44 30 60Z" fill={PAL.green} />
-        <path d="M30 62Q18 86 4 90Q6 76 30 60Z" fill={PAL.green} />
+        <path d="M30 58Q20 38 8 34Q8 46 30 60Z" fill={PAL.green} />
+        <path d="M30 62Q22 80 12 84Q12 72 30 60Z" fill={PAL.green} />
         <path d="M30 59Q12 46 -4 48Q4 58 30 61Z" fill={PAL.leaf} />
-        <path d="M30 61Q12 74 -4 72Q4 62 30 59Z" fill={PAL.leaf} />
-        <path d="M30 59L6 34M30 60L-2 50M30 60L-2 70M30 61L6 86" stroke={PAL.leafShade} strokeWidth="2" strokeLinecap="round" />
+        <path d="M30 61Q14 74 2 72Q6 62 30 59Z" fill={PAL.leaf} />
+        <path d="M30 59L10 38M30 60L-2 50M30 60L4 70M30 61L14 81" stroke={PAL.leafShade} strokeWidth="2" strokeLinecap="round" />
         {/* The root, thick at the top, a point at the end */}
         <Shade color={PAL.orangeShade} opacity={1} at={[64, 76, 50, 10]}>
           <path d="M34 46Q26 46 26 60Q26 74 34 74L102 62.5Q106 60 102 57.5Z" fill={PAL.orange} />
