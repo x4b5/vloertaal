@@ -183,33 +183,41 @@ export default {
     );
   },
 
-  // "het kruishout": the marking gauge — at work on a plank: a dark wooden block with a brass
-  // screw against the plank's front edge, a light stick through it running back over the plank, its
-  // steel pin at the far end, and the dark line it has scratched along the plank, parallel to the edge.
+  // "het kruishout": the marking gauge — at work on a plank, seen from above: the light plank with its
+  // front edge towards us, the gauge lying across it as a dark wooden cross (kruis-hout): a stick from
+  // the back of the plank to past its front edge, through a wide block (the fence) that rests against
+  // the plank's front edge, a brass screw that locks it. The dark line the stick's steel pin has
+  // scratched runs along the plank, parallel to the edge, from the left end to the pin.
   // On the intro card: the gauge slides along the plank from the left, scratching its line.
   'w.kruishout': () => {
-    const plank = { x0: 10, x1: 76, y0: 84, y1: 94, z0: 0, z1: 42 };
-    const gx = 58;
-    const pinZ = 30;
-    const stick = { x0: gx - 7, x1: gx + 7, y0: plank.y0 - 12, y1: plank.y0 - 0.5, top: PAL.wood, front: PAL.cardDark, side: PAL.cardDark };
-    const pin = P(gx, plank.y0, pinZ);
+    const gx = 76;
+    const line = 47;
     return (
       <g>
-        {footprint(plank.x0, plank.x1, plank.y1, plank.z0, plank.z1)}
-        <Slab {...plank} top={WOOD_LIGHT} front={PAL.card} side={PAL.cardShade} />
-        {/* The line scratched along the plank, from its left end up to the pin */}
+        {/* The shadow and the plank: its top seen from above, its front edge */}
+        <rect x="15" y="40" width="96" height="58" rx="2" fill="#000" opacity=".12" />
+        <rect x="10" y="34" width="96" height="46" rx="1.5" fill={WOOD_LIGHT} />
+        <rect x="10" y="78" width="96" height="12" rx="1.5" fill={PAL.card} />
+        <rect x="10" y="78" width="96" height="2.4" fill={PAL.cardShade} opacity=".6" />
+        <path className="pic-fine" d="M16 58H60M30 68H98M22 40.5H52" stroke={PAL.card} strokeWidth="1.4" strokeLinecap="round" opacity=".7" />
+        {/* The scratched line, from the plank's left end up to the pin */}
         <Move kind="grow" grow={0.25}>
-          <path d={`M${pts([P(plank.x0 + 3, plank.y0, pinZ)])}L${pts([pin])}`} stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
+          <path d={`M14 ${line}H${gx}`} stroke={PAL.slateDark} strokeWidth="3.6" strokeLinecap="round" />
         </Move>
         <Move kind="from" dx={-30}>
-        {/* The steel pin under the stick's far end */}
-        <polygon points={pts([[pin[0] - 3.6, pin[1] - 9], [pin[0] + 3.6, pin[1] - 9], [pin[0], pin[1] + 1.5]])} fill={PAL.steel} stroke={PAL.steel} strokeWidth="1.4" strokeLinejoin="round" />
-        {/* The stick, running back over the plank */}
-        <Slab {...stick} z0={-4} z1={pinZ + 5} />
-        {/* The block (the fence) against the plank's front edge, darker wood, a brass screw */}
-        <Slab x0={gx - 14} x1={gx + 14} y0={plank.y0 - 19} y1={plank.y1 + 5} z0={-9} z1={-1} top={PAL.cardDark} front={PAL.brown} side={PAL.slateDark} />
-        <Rivet x={P(gx, 0, -9)[0]} y={plank.y0 + 4 + dz(-9)[1]} r={4.6} />
-        <Shine d={`M${pts([P(gx - 10, plank.y0 - 14, -9)])}L${pts([P(gx - 10, plank.y1, -9)])}`} color={PAL.wood} width={2.8} opacity={0.9} />
+          {/* The stick: lying on the plank from just behind the line to past the front edge */}
+          <rect x={gx - 6} y="38" width="12" height="70" rx="1.5" fill={PAL.woodShade} stroke={PAL.brown} strokeWidth="1.6" paintOrder="stroke" />
+          <rect x={gx - 6} y="38" width="5" height="70" rx="1.2" fill={PAL.wood} />
+          {/* The steel pin under the stick's end, on the line */}
+          <circle cx={gx} cy={line} r="2.6" fill={PAL.mist} stroke={PAL.steelDark} strokeWidth="1.2" />
+          {/* The fence: a wide block against the plank's front edge (its top, then its front face) */}
+          <rect x={gx - 24} y="76" width="48" height="12" rx="1.5" fill={PAL.cardDark} stroke={PAL.wood} strokeWidth="2" paintOrder="stroke" />
+          <rect x={gx - 24} y="87" width="48" height="13" rx="1.5" fill={PAL.brown} stroke={PAL.wood} strokeWidth="2" paintOrder="stroke" />
+          <path d={`M${gx - 21} 79H${gx - 6}`} stroke={PAL.wood} strokeWidth="2.2" strokeLinecap="round" opacity=".9" />
+          {/* The stick's end coming out through the fence */}
+          <rect x={gx - 6} y="100" width="12" height="7" rx="1.2" fill={PAL.woodShade} stroke={PAL.brown} strokeWidth="1.6" paintOrder="stroke" />
+          {/* The brass screw that locks the fence on the stick */}
+          <Rivet x={gx + 15} y={82} r={4.6} />
         </Move>
       </g>
     );

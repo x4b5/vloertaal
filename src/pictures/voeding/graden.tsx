@@ -1,29 +1,35 @@
 import type { JSX } from 'react';
-import { PAL, Shade } from '../kit';
+import { PAL, Shade, Shine } from '../kit';
 
 export default {
-  // "de graden": the degrees (°C) — a tall scale with many even steps (each step one degree), a red
-  // pointer at one step, and beside it the big degree sign (a small ring), drawn as a shape. No digits.
+  // "de graden": the degrees (°C) — a thermometer: a tall glass tube with a round red bulb at the bottom
+  // and the red column in it, standing at one of the many even steps of its scale (each step one
+  // degree; every fifth a long one); small at the top right, the degree sign (a ring), drawn as a
+  // shape. No digits, no sun or snowflake ("de temperatuur" has those): the steps and the ring.
   'w.graden': () => {
-    const ticks = Array.from({ length: 19 }, (_, i) => {
-      const y = 16 + i * 4.8;
-      const long = i % 5 === 0;
-      return `M${long ? 30 : 36} ${y.toFixed(1)}H50`;
+    const ticks = Array.from({ length: 13 }, (_, i) => {
+      const y = 20 + i * 5;
+      const long = i % 4 === 0;
+      return `M66 ${y}H${long ? 80 : 73}`;
     }).join('');
     return (
       <g strokeLinejoin="round">
-        {/* The scale */}
-        <Shade color={PAL.paperShade} opacity={1} at={[60, 60, 8, 60]}>
-          <rect x="22" y="8" width="36" height="104" rx="6" fill={PAL.white} />
+        {/* The tube and the bulb */}
+        <Shade color={PAL.paperShade} opacity={1} at={[66, 60, 6, 50]}>
+          <rect x="42" y="10" width="22" height="84" rx="11" fill={PAL.white} />
         </Shade>
-        <rect x="22" y="8" width="36" height="104" rx="6" fill="none" stroke={PAL.mist} strokeWidth="2" />
-        <path d={ticks} stroke={PAL.slate} strokeWidth="2.2" strokeLinecap="round" />
-        {/* The pointer at one step */}
-        <path d="M66 54L54 54" stroke={PAL.red} strokeWidth="4" strokeLinecap="round" />
-        <path d="M52 54L62 47V61Z" fill={PAL.red} strokeWidth="2" stroke={PAL.red} />
+        <circle cx="53" cy="94" r="15" fill={PAL.paperShade} />
+        <circle cx="52" cy="93" r="14" fill={PAL.white} />
+        <rect x="42" y="10" width="22" height="84" rx="11" fill="none" stroke={PAL.mist} strokeWidth="1.6" />
+        {/* The red bulb and column */}
+        <circle cx="53" cy="94" r="10" fill={PAL.red} />
+        <rect x="48.6" y="44" width="8.8" height="50" rx="1.4" fill={PAL.red} />
+        <circle cx="50" cy="91" r="3" fill={PAL.redLight} />
+        <Shine d="M46 18V36" width={2.8} opacity={0.9} color={PAL.mist} />
+        {/* The scale: even steps beside the tube */}
+        <path d={ticks} stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
         {/* The degree sign */}
-        <circle cx="88" cy="32" r="15" fill="none" stroke={PAL.sky} strokeWidth="9" />
-        <path d="M80 26A9 9 0 0 1 86 23" fill="none" stroke={PAL.ice} strokeWidth="3" strokeLinecap="round" />
+        <circle cx="94" cy="22" r="9" fill="none" stroke={PAL.sky} strokeWidth="5.6" />
       </g>
     );
   },

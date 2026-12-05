@@ -10,11 +10,10 @@ import { Arrow, Ground, PAL, Shine, r1, type Pt } from './kit';
  *
  *  - the brick line (het metseltouw): a thick orange string pulled tight and level between two
  *    wooden L-shaped line blocks that face each other, a few turns wound round each block.
- *  - the line block (de klos): one big wooden L-shaped block on its own (a tall leg and a low foot,
- *    light tops), a few turns of orange string wound round its leg, the loose end hanging down and
- *    lying curled on the ground.
- *  - the gauge rod (de lagenmaatlat): one tall wooden lath, leaning a little, divided into equal rows
- *    by dark marks across its full width, a hole at its foot.
+ *  - the line block (de klos): one wooden block hooked over the corner of a brick wall, string wound
+ *    round it and pulled tight from it along the front of the wall (round 7, 5 December 2026).
+ *  - the gauge rod (de lagenmaatlat): a tall wooden lath upright against the front of a brick wall,
+ *    its marks level with the bed joints (round 7, 5 December 2026).
  *  - the corner profile (het profiel): one tall grey steel post standing at the end of a low brick
  *    wall, a mark on the post at every joint of the wall.
  *  - the header (de kop): one brick seen end-on, its short end facing us, a blue arrow pointing at it.
@@ -22,8 +21,8 @@ import { Arrow, Ground, PAL, Shine, r1, type Pt } from './kit';
  *    pointing at it.
  *
  * The six stand side by side in a picture choice, so each has its own main shape: a long level line
- * between two small blocks, one big L-shaped block with string wound on it, a leaning striped lath,
- * a tall grey post beside a low wall, and one brick with either its small end or its long side
+ * between two small blocks, one wooden block on the corner of a wall with the string along it, a
+ * striped wooden lath in front of a tall wall, a tall grey post beside a low wall, and one brick with either its small end or its long side
  * towards us.
  */
 
@@ -138,45 +137,59 @@ export default {
     );
   },
 
-  // "de klos": the line block — one big wooden L-shaped block, string wound round its leg, the loose
-  // end hanging down and curled on the ground.
+  // "de klos": the line block (round 7, 5 December 2026) — at the corner of a brick wall going back
+  // to the left, one wooden block hooked over the corner (its foot on the top of the wall, its leg
+  // down along the end), the orange string wound round its leg and pulled tight from it along the
+  // front of the wall, level, to the far corner off the card: the line for the next course. Before,
+  // the block alone, which read as a boot.
   'w.klos': () => {
-    const s: LSize = { t: 26, h: 70, w: 60, f: 24, d: 22 };
-    const P = view(30, 100);
-    const [ex, ey] = P(0, 41, 0);
+    const P = view(70, 102);
+    const y = 58;
     return (
       <g>
-        <Ground cx={62} cy={101} rx={42} ry={4.5} />
-        <LineBlock P={P} s={s} turns={[36, 42, 48]} />
-        {/* The loose end of the string, hanging from the turns and curled on the ground */}
-        <path d={`M${ex} ${ey}c-8 4 -10 16 -7 28s1 12 -4 15c-4 2 -7 -1 -5 -4`} fill="none" stroke={PAL.orange} strokeWidth="3.4" strokeLinecap="round" />
-        <Shine d={`M${P(4, 64, 0).join(' ')}L${P(4, 54, 0).join(' ')}`} color={PAL.card} width={3} opacity={1} />
+        <Ground cx={58} cy={103} rx={54} ry={4} />
+        {/* The wall: four courses, its end at the right */}
+        <Cube P={P} x0={-70} x1={0} y0={0} y1={48} z0={0} z1={22} {...CLAY} />
+        <path d={joints(P, -70, 0, 4)} fill="none" stroke={PAL.clayShade} strokeWidth="1.6" strokeLinecap="round" />
+        {/* The block: the foot on the wall's top, the leg down along its end */}
+        <Cube P={P} x0={-14} x1={0} y0={48} y1={62} z0={4} z1={18} front={PAL.wood} side={PAL.cardDark} top={PAL.card} />
+        <Cube P={P} x0={0} x1={12} y0={22} y1={62} z0={4} z1={18} front={PAL.wood} side={PAL.cardDark} top={PAL.card} />
+        {[30, 36, 42].map((t) => (
+          <g key={t}>{bar(P(-0.5, t, 4), P(12.5, t + 1, 4), 3.4, PAL.orange)}</g>
+        ))}
+        <Shine d={`M${P(3, 56, 4).join(' ')}L${P(3, 30, 4).join(' ')}`} color={PAL.card} width={2.6} opacity={1} />
+        {/* The string, tight and level along the front of the wall */}
+        {bar(P(1, y, 4), P(-74, y, 0), 3.4, PAL.orange)}
       </g>
     );
   },
 
-  // "de lagenmaatlat": the gauge rod — one tall wooden lath leaning a little, divided into equal rows
-  // by marks across its full width, a hole at its foot.
+  // "de lagenmaatlat": the gauge rod (round 7, 5 December 2026) — a tall wooden lath held upright
+  // against the front of a brick wall, its dark marks exactly level with the wall's bed joints, one
+  // mark for every course; a hole at its foot. "Het profiel" is a steel post at the end of a low
+  // wall; this lath stands in front of a wall as tall as itself. Before, a lath without a wall.
   'w.lagenmaatlat': () => {
-    const P = view(44, 104);
-    const [w, h] = [26, 90];
-    const rows = Array.from({ length: 9 }, (_, i) => {
-      const y = 12 + i * 8;
-      return `M${P(0, y, 0).join(' ')}L${P(w, y, 0).join(' ')}`;
+    const P = view(12, 104);
+    const rows = 7;
+    const [lx0, lx1] = [52, 66];
+    const marks = Array.from({ length: rows - 1 }, (_, i) => {
+      const y = (i + 1) * 12;
+      return `M${P(lx0, y, -4).join(' ')}L${P(lx1, y, -4).join(' ')}`;
     }).join('');
-    const hole = P(w / 2, 6, 0);
     return (
       <g>
-        <Ground cx={60} cy={105} rx={24} ry={3.5} />
-        <g transform="rotate(10 57 104)">
-          <Cube P={P} x0={0} x1={w} y0={0} y1={h} z0={0} z1={6} front={PAL.wood} side={PAL.cardDark} top={PAL.card} />
-          <path d={rows} stroke={PAL.brown} strokeWidth="2.2" />
-          <circle cx={hole[0]} cy={hole[1]} r={2.4} fill={PAL.brown} />
-          <Shine d={`M${P(4, 87, 0).join(' ')}L${P(4, 80, 0).join(' ')}`} color={PAL.card} width={2.6} opacity={1} />
-        </g>
+        <Ground cx={58} cy={105} rx={52} ry={4} />
+        <Cube P={P} x0={0} x1={84} y0={0} y1={rows * 12} z0={0} z1={14} {...CLAY} />
+        <path d={joints(P, 0, 84, rows)} fill="none" stroke={PAL.clayShade} strokeWidth="1.6" strokeLinecap="round" />
+        {/* The lath, just in front of the wall's face */}
+        <Cube P={P} x0={lx0} x1={lx1} y0={0} y1={rows * 12 + 4} z0={-8} z1={-4} front={PAL.wood} side={PAL.woodShade} top={PAL.card} />
+        <path d={marks} stroke={PAL.brown} strokeWidth="2.6" />
+        <circle cx={P((lx0 + lx1) / 2, 5, -8)[0]} cy={P((lx0 + lx1) / 2, 5, -8)[1]} r={2} fill={PAL.brown} />
+        <Shine d={`M${P(lx0 + 3, rows * 12, -8).join(' ')}L${P(lx0 + 3, rows * 12 - 9, -8).join(' ')}`} color={PAL.card} width={2.4} opacity={1} />
       </g>
     );
   },
+
 
   // "het profiel": the corner profile — one tall grey steel post at the end of a low brick wall, a
   // mark on the post at every joint of the wall.

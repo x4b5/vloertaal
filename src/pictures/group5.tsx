@@ -121,30 +121,28 @@ export default {
     </g>
   ),
 
-  // "bellen": to call — a phone in the hand, ringing, with the green call button on screen.
-  // On the intro card the hand brings the phone up, then the ringing lines appear (once, no blinking).
+  // "bellen": to call — Henk holds his phone to his ear (round 7, 5 December 2026: a person calling;
+  // before, a phone held up from the front, the fingers lying across it like bars, no thumb), his
+  // mouth open mid-word, sound lines at the phone.
+  // On the intro card the hand brings the phone up to his ear, then the lines appear (once, no blinking).
   // On the intro card it plays once and slowly (it happens once: one call).
   'w.bellen': () => (
     <g>
+      <Bust who="henk" x={50} y={124} scale={0.8} expr="pleased" talk />
       <Move kind="from" dy={22} once>
-      <rect x="40" y="14" width="40" height="76" rx="8" fill={PAL.slateDark} transform="translate(2 3)" />
-      <rect x="40" y="14" width="40" height="76" rx="8" fill={PAL.slate} />
-      <rect x="44.5" y="22" width="31" height="58" rx="4" fill="#e3f5ff" />
-      <circle cx="60" cy="50" r="11" fill={PAL.ok} />
-      {/* Handset */}
-      <g transform="translate(60 50) rotate(-45)">
-        <path d="M-6 -3Q0 3 6 -3" fill="none" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
-        <rect x="-9" y="-6" width="5.4" height="6" rx="2" fill={PAL.white} transform="rotate(30 -6 -3)" />
-        <rect x="3.6" y="-6" width="5.4" height="6" rx="2" fill={PAL.white} transform="rotate(-30 6 -3)" />
-      </g>
-      <Hand pose="hold" x={60} y={116} scale={1.15} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+        {/* The phone along his cheek, the hand round it (pose "hold": the thumb up its near edge) */}
+        <g transform="rotate(10 76 60)">
+          <rect x="68" y="38" width="17" height="38" rx="3" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2.4" />
+          <rect x="70.6" y="42" width="11.8" height="28" rx="1.4" fill={PAL.skyShade} />
+        </g>
+        <Hand pose="hold" x={80} y={92} rotate={8} scale={0.72} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={40} mirror />
       </Move>
       <Move kind="show">
-        <Motion x={40} y={34} dir={-160} spread={60} n={3} len={8} gap={6} color={PAL.sky} width={3.8} />
-        <Motion x={80} y={34} dir={-20} spread={60} n={3} len={8} gap={6} color={PAL.sky} width={3.8} />
+        <Motion x={88} y={44} dir={-40} spread={70} n={3} len={8} gap={8} color={PAL.sky} width={3.8} />
       </Move>
     </g>
   ),
+
 
   // "de dokter": the doctor — a stethoscope and a medical cross.
   'w.dokter': () => (

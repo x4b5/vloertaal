@@ -255,14 +255,16 @@ export default {
   // On the intro card it plays once and slowly (it happens once: one handshake).
   'w.begroeten': () => (
     <g>
-      <Bust who="amina" x={34} y={124} scale={0.5} expr="pleased" />
-      <Bust who="henk" x={86} y={124} scale={0.5} expr="pleased" flip />
-      {/* Their hands come up and meet in the middle (style B: the kit's handshake) */}
+      <Bust who="amina" x={35.8} y={114} scale={0.56} expr="pleased" />
+      <Bust who="henk" x={84.2} y={114} scale={0.56} expr="pleased" flip />
+      {/* Their hands come up and meet in the middle, big, in front of them (round 7: the kit's
+          handshake large, the busts behind it at the kit's two-bust places) */}
       <Move kind="from" dy={14} once>
-        <Handshake x={60} y={97} s={0.62} rotate={-6} left={SKIN.amina} right={SKIN.henk} leftSleeve={[PAL.green, PAL.greenShade]} rightSleeve={[PAL.navyLight, PAL.navyShade]} />
+        <Handshake x={60} y={93} s={1.02} rotate={-4} left={SKIN.amina} right={SKIN.henk} leftSleeve={[PAL.green, PAL.greenShade]} rightSleeve={[PAL.navyLight, PAL.navyShade]} />
       </Move>
     </g>
   ),
+
 
   // "een vraag stellen": to ask a question — Jada raises her hand and asks: a question mark
   // in her speech bubble.

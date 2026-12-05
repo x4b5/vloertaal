@@ -20,12 +20,12 @@ import { Arrow, Ground, Move, PAL, Shade, Shine, r1 } from './kit';
  *    20 November 2026 at the owner's request).
  *  - the sponge float (de sponsspaan): seen from the side, a long thin green plate with a thick
  *    yellow sponge under it and a tall green arched grip on top.
- *  - the corner bead (het hoekprofiel): a long thin metal angle standing upright from the ground
- *    to the top of the card, a column of holes in both narrow wings, a light rounded nose.
+ *  - the corner bead (het hoekprofiel): the perforated steel angle on the corner of a block wall,
+ *    the lower part already plastered over, only its straight nose showing on the corner.
  *
  * The six stand side by side in a picture choice, so each has its own main shape and colour:
  * a big grey plate with a brown arch, a blue square on a stalk, a wide grey blade on an orange
- * handle, a long grey bar on a slant, a green and yellow float, and a tall thin perforated angle.
+ * handle, a long grey bar on a slant, a green and yellow float, and the corner of a wall with a perforated angle on it.
  */
 
 /** The depth axis of the slanted view: one unit of depth goes this far right and up. */
@@ -67,16 +67,6 @@ function Slab({ x, y, w, d, h, top, front, side }: SlabProps) {
 const PORES: [number, number, number][] = [
   [20, 88, 1.6], [32, 94, 1.9], [44, 87, 1.4], [56, 93, 1.8], [68, 88, 1.9], [80, 94, 1.5], [91, 88, 1.7],
 ];
-
-/** The corner bead: the nose (fold) at NOSE_X, from BEAD_TOP down to BEAD_BOTTOM. */
-const NOSE_X = 54;
-const BEAD_TOP = 28;
-const BEAD_BOTTOM = 104;
-/** Width of the front wing, and depth of the side wing. */
-const WING = 15;
-const WING_D = 22;
-/** Holes in the wings, top to bottom (y on the front wing). */
-const HOLES = [37, 49, 61, 73, 85, 97];
 
 /** The filling knife's blade: very wide at the top edge, a little narrower at the neck. */
 const BLADE = 'M17 18H103Q106.5 18 105.8 21.5L100.5 46Q99.6 50 95.5 50H24.5Q20.4 50 19.5 46L14.2 21.5Q13.5 18 17 18Z';
@@ -220,30 +210,48 @@ export default {
     </g>
   ),
 
-  // "het hoekprofiel": the corner bead — a long thin metal angle standing upright from the ground
-  // to the top of the card, a column of holes in both narrow wings, a light rounded nose.
+  // "het hoekprofiel": the corner bead (round 7, 5 December 2026) — the corner of a block wall in the
+  // slanted view, the perforated steel angle on its corner (a wing on each face, the light rounded
+  // nose on the edge); from the floor up the plaster is already over it, only the nose still shows
+  // as a straight line on the corner; an orange arrow points at it. Before, a loose grey strip.
   'w.hoekprofiel': () => {
-    const ox = WING_D * DX;
-    const oy = WING_D * DY;
+    // The corner of a wall in the slanted view: the front face, the right face going back, the top.
+    const [x0, x1, top, bottom, d] = [16, 60, 26, 104, 34];
+    const [ox, oy] = [d * DX, d * DY];
+    // The plaster covers the wall from the floor up to here; above it the bare blocks and the bead.
+    const pl = 64;
+    // The bead's wings: WF wide on the front, WD deep on the right face.
+    const [wf, wd] = [11, 11];
+    const [wx, wy] = [wd * DX, wd * DY];
     return (
-      <g strokeLinejoin="round">
-        <Ground cx={62} cy={104} rx={24} ry={3.6} />
-        {/* The front wing and the side wing going back */}
-        <rect x={NOSE_X - WING} y={BEAD_TOP} width={WING} height={BEAD_BOTTOM - BEAD_TOP} fill={PAL.line} />
-        <polygon
-          points={pts([[NOSE_X, BEAD_TOP], [NOSE_X + ox, BEAD_TOP + oy], [NOSE_X + ox, BEAD_BOTTOM + oy], [NOSE_X, BEAD_BOTTOM]])}
-          fill={PAL.steel}
-        />
-        {/* The holes in both wings */}
-        {HOLES.map((y) => (
+      <g strokeLinejoin="round" strokeLinecap="round">
+        <Ground cx={60} cy={105} rx={48} ry={3.6} />
+        {/* The bare blockwork: the front, the right face in shade, the top */}
+        <rect x={x0} y={top} width={x1 - x0} height={bottom - top} fill={PAL.mist} />
+        <polygon points={pts([[x1, top], [x1 + ox, top + oy], [x1 + ox, bottom + oy], [x1, bottom]])} fill={PAL.steel} />
+        <polygon points={pts([[x0, top], [x1, top], [x1 + ox, top + oy], [x0 + ox, top + oy]])} fill={PAL.paperShade} />
+        <path d={`M${x0} ${top + 13}H${x1}M${x0} ${top + 26}H${x1}M38 ${top}V${top + 13}M28 ${top + 13}V${top + 26}M48 ${top + 13}V${top + 26}`} stroke={PAL.line} strokeWidth="1.6" />
+        <path d={`M${x1} ${top + 13}L${x1 + ox} ${top + 13 + oy}M${x1} ${top + 26}L${x1 + ox} ${top + 26 + oy}`} stroke={PAL.steelDark} strokeWidth="1.6" />
+        {/* The corner bead on the corner: a perforated steel wing on each face */}
+        <rect x={x1 - wf} y={top} width={wf} height={bottom - top} fill={PAL.line} />
+        <polygon points={pts([[x1, top], [x1 + wx, top + wy], [x1 + wx, bottom + wy], [x1, bottom]])} fill={PAL.steelDark} />
+        {[36, 48, 60].map((y) => (
           <g key={y}>
-            <ellipse cx={NOSE_X - WING / 2} cy={y} rx={2.6} ry={3.6} fill={PAL.slateDark} />
-            <ellipse cx={NOSE_X + ox / 2} cy={y + oy / 2} rx={2} ry={3.6} fill={PAL.slateDark} />
+            <ellipse cx={x1 - wf / 2} cy={y} rx={2.2} ry={3} fill={PAL.slate} />
+            <ellipse cx={r1(x1 + wx / 2)} cy={r1(y + wy / 2)} rx={1.6} ry={3} fill={PAL.slateDark} />
           </g>
         ))}
-        {/* The rounded nose along the fold */}
-        <path d={`M${NOSE_X} ${BEAD_TOP + 1}V${BEAD_BOTTOM - 1}`} stroke={PAL.paper} strokeWidth="4.5" strokeLinecap="round" />
+        {/* The plaster over it all, from the floor up: on the front, on the right face, its top edge */}
+        <rect x={x0} y={pl} width={x1 - x0} height={bottom - pl} fill={PLASTER} />
+        <polygon points={pts([[x1, pl], [x1 + ox, pl + oy], [x1 + ox, bottom + oy], [x1, bottom]])} fill={PLASTER_DARK} />
+        <path d={`M${x0} ${pl}H${x1}L${x1 + ox} ${pl + oy}`} fill="none" stroke={PAL.white} strokeWidth="2.2" />
+        {/* The bead's rounded nose: a straight, light line on the corner, also through the plaster */}
+        <path d={`M${x1} ${top + 1}V${bottom - 1}`} stroke={PAL.paper} strokeWidth="3.6" />
+        <Shine d={`M${x0 + 5} ${pl + 8}V${pl + 26}`} width={2.6} opacity={0.7} />
+        {/* The arrow points at the bead on the corner */}
+        <Arrow from={[104, 96]} to={[72, 74]} color={PAL.orange} width={6} head={10} />
       </g>
     );
   },
+
 } as Record<string, () => JSX.Element>;

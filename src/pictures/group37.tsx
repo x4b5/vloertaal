@@ -1,7 +1,7 @@
 import { useId, type JSX } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
-import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, Cross, limb, type Pt } from './kit';
+import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, Cross, type Pt } from './kit';
 import { HardHat } from './gear';
 import { BUST_TORSO } from './kit';
 
@@ -148,29 +148,28 @@ export default {
   // "doorgeven": to pass on (information) — Jada hands a note to Henk, who takes it: what she
   // knows goes on to him. On the intro card the note goes from her hand to his.
   // On the intro card it plays once and slowly (it happens once: the note is handed on).
+  // Round 7 (5 December 2026): the two much bigger (the size of two busts side by side), the note big
+  // between her pinching fingers and his, and a blue arrow from her to him over it.
   'w.doorgeven': () => (
     <g>
-      <Ground cy={108} rx={50} ry={3.5} />
-      <Shoulders who="jada" x={29} y={52} s={0.36} />
-      <Head who="jada" x={29} y={52} s={0.36} collar />
-      <Shoulders who="henk" x={91} y={52} s={0.36} />
-      <Head who="henk" x={91} y={52} s={0.36} collar />
-      {/* Their arms, to the middle */}
-      <path d={limb([36, 70], [43, 85], 7.4, 6.2)} fill={PAL.yellow} />
-      <path d={limb([43, 85], [53, 84], 6.2, 5)} fill={SKIN.jada[0]} />
-      <path d={limb([52, 84], [57.4, 83.2], 5.4, 4)} fill={SKIN.jada[0]} />
-      <path d={limb([84, 70], [77, 85], 7.4, 6.2)} fill={PAL.navyLight} />
-      <path d={limb([77, 85], [70.6, 84.6], 6.2, 5.4)} fill={PAL.navyLight} />
+      <Shoulders who="jada" x={35.8} y={70} s={0.56} />
+      <Head who="jada" x={35.8} y={70} s={0.56} collar />
+      <Shoulders who="henk" x={84.2} y={70} s={0.56} />
+      <Head who="henk" x={84.2} y={70} s={0.56} collar />
+      <CurveArrow from={[44, 36]} to={[78, 36]} bend={10} color={PAL.sky} width={6} head={10} />
       <Move kind="from" dx={-22} dy={2} once>
-        <g transform="rotate(8 70 76)">
-          <rect x="60" y="64" width="20" height="24" rx="2.5" fill={PAL.paperShade} />
-          <rect x="60" y="62" width="20" height="24" rx="2.5" fill={PAL.white} />
-          <path d="M64 69H76M64 75H76M64 81H72" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
+        <g>
+          <rect x="49" y="70" width="22" height="30" rx="1.5" fill={PAL.paperShade} transform="translate(0 2.4)" />
+          <rect x="49" y="70" width="22" height="30" rx="1.5" fill={PAL.white} />
+          <path d="M53.4 77.6H66.6M53.4 84.6H66.6M53.4 91.6H62.6" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
         </g>
       </Move>
-      <path d={limb([71.4, 84.6], [65.6, 83.6], 5.4, 4)} fill={SKIN.henk[0]} />
+      {/* Her fingers on the left edge, his on the right (the kit's pinch) */}
+      <Hand pose="pinch" x={28} y={104} rotate={60} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={24} />
+      <Hand pose="pinch" x={92} y={104} rotate={-60} scale={0.62} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={24} mirror />
     </g>
   ),
+
 
   // "automatisch": automatic, by itself — a sliding door has opened with nobody near it; the
   // sensor over it is lit. On the intro card the two glass panels slide apart on their own.

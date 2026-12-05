@@ -17,14 +17,15 @@ import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
  *    the grey heap of dust it sweeps together.
  *  - to sand (schuren): a hand on a sanding block with thick red-brown sandpaper under it, on a
  *    grey board, dust at both ends, under a double arrow (back and forth).
- *  - to mask off (afplakken): a wall next to a wooden window frame; a strip of yellow tape runs
- *    along the frame up to its roll (an orange arrow: it goes on upwards), and the blue paint on the
- *    wall runs onto the tape, so the frame stays clean (redrawn by hand on 20 November 2026).
+ *  - to mask off (afplakken): a wall next to a white window frame; a strip of blue painter's tape
+ *    runs along the frame up to its roll, and the green paint on the wall runs onto the tape, so the
+ *    frame stays clean (redrawn by hand on 20 November 2026; round 7, 5 December 2026: a clear window,
+ *    blue tape).
  *
  * The six stand side by side in a picture choice, so each has its own main shape and colour:
  * a wide steel blade on an orange handle, a red-brown roll, a steel triangle on a blue handle,
- * a tilted wooden brush with yellow bristles, a hand on a block under an arrow, and a wall with blue
- * paint, a yellow tape strip and a wooden frame. Only the brush is wooden.
+ * a tilted wooden brush with yellow bristles, a hand on a block under an arrow, and a wall with green
+ * paint, a blue tape strip and a white window. Only the brush is wooden.
  */
 
 /** Sandpaper (schuurpapier, schuren): grit face, its shade, the grains and the pale paper back. */
@@ -260,38 +261,42 @@ export default {
     </g>
   ),
 
-  // "afplakken": to mask off — a wall next to a wooden window frame; a strip of yellow tape runs
-  // along the frame, the roll at its top end (an arrow: it goes up). The blue paint on the wall
-  // runs onto the tape, so the frame stays clean. On the intro card the roll goes up along the
-  // frame and the tape grows behind it, then the paint.
+  // "afplakken": to mask off (round 7, 5 December 2026) — a wall next to a white window frame (glass
+  // with a shine, a crossbar, the steel handle); a strip of blue painter's tape runs along the edge
+  // of the frame, the roll at its top end. The green paint on the wall runs onto the tape, so the
+  // frame stays clean. On the intro card the roll goes up along the frame and the tape grows behind
+  // it, then the paint. (No brush: "de kwast" is in the same lesson.)
   // On the intro card it plays once and slowly (it happens once: a job with an end: taped, then painted).
   'w.afplakken': () => (
-    <g>
+    <g strokeLinecap="round" strokeLinejoin="round">
       {/* The wall */}
-      <rect x="12" y="12" width="96" height="96" rx="5" fill={PAL.paperShade} />
-      {/* The window frame on the right: wood, its shaded side */}
-      <rect x="74" y="12" width="20" height="96" fill={PAL.card} />
-      <rect x="88" y="12" width="6" height="96" fill={PAL.cardShade} />
-      <rect x="94" y="12" width="14" height="96" rx="3" fill={PAL.ice} />
+      <rect x="10" y="10" width="100" height="100" rx="2" fill={PAL.paperShade} />
+      {/* The window: the white frame, the glass with a crossbar and a shine, the handle */}
+      <rect x="66" y="10" width="44" height="100" fill={PAL.white} />
+      <rect x="66" y="10" width="44" height="100" fill="none" stroke={PAL.mist} strokeWidth="1.6" />
+      <rect x="80" y="10" width="30" height="100" fill={PAL.ice} />
+      <rect x="80" y="56" width="30" height="8" fill={PAL.white} />
+      <rect x="80" y="10" width="4" height="100" fill={PAL.mist} />
+      <Shine d="M92 20L102 30M92 72L104 84" width={3} opacity={0.8} />
+      <rect x="70" y="66" width="5" height="16" rx="1.5" fill={PAL.steel} />
       {/* The tape along the frame, from the bottom up to the roll */}
       <Move kind="sag" grow={0.3} once>
-        <rect x="61" y="34" width="13" height="74" fill={PAL.yellow} />
-        <rect x="61" y="34" width="3" height="74" fill={PAL.yellowShine} opacity="0.7" />
+        <rect x="58" y="34" width="13" height="76" fill={PAL.sky} />
+        <rect x="58" y="34" width="3" height="76" fill={PAL.ice} opacity="0.7" />
       </Move>
-      {/* Blue paint on the wall; it runs onto the tape, the frame stays clean */}
+      {/* Green paint on the wall; it runs onto the tape, the frame stays clean */}
       <Move kind="show">
-        <path d="M12 64Q14 58 20 58H67V108H17Q12 108 12 103Z" fill={PAL.sky} />
-        <path d="M20 63H42" stroke={PAL.ice} strokeWidth="2.6" strokeLinecap="round" />
+        <path d="M10 62Q12 56 18 56H64V110H14Q10 110 10 106Z" fill={PAL.green} />
+        <path d="M18 61H40" stroke={PAL.lime} strokeWidth="2.6" />
       </Move>
       {/* The roll at the top end */}
       <Move kind="slow" dy={52}>
-        <circle cx="68" cy="27" r="13" fill={PAL.yellowShade} />
-        <circle cx="66.5" cy="25.5" r="12" fill={PAL.yellow} />
-        <circle cx="66.5" cy="25.5" r="5" fill={PAL.card} />
-        <circle cx="66.5" cy="25.5" r="3" fill={PAL.paperShade} />
+        <circle cx="65" cy="27" r="13" fill={PAL.skyShade} />
+        <circle cx="63.5" cy="25.5" r="12" fill={PAL.sky} />
+        <circle cx="63.5" cy="25.5" r="5" fill={PAL.card} />
+        <circle cx="63.5" cy="25.5" r="3" fill={PAL.paperShade} />
       </Move>
-      {/* The arrow: the tape goes on upwards, along the frame */}
-      <Arrow from={[40, 32]} to={[40, 14]} color={PAL.orange} width={6} head={9} />
     </g>
   ),
+
 } as Record<string, () => JSX.Element>;

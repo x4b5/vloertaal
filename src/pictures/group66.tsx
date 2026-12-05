@@ -10,11 +10,11 @@ import { Ground, PAL, Shine, type Pt } from './kit';
  *  - de breedte: the same block, the double arrow lying on its top face, from the front edge to the back edge.
  *  - de hoogte: the same block, the double arrow standing upright on its front face, from the bottom to the top.
  *  - de oppervlakte: a flat floor of light-blue tiles in rows, seen at a slant (length times width).
- *  - de inhoud: the same block made into an open wooden box, filled to near the rim with sky-blue water.
+ *  - de inhoud: the same block, solid, built of sky-blue unit cubes, with three orange measuring arrows (length, width, height).
  *  - de centimeter: a plain yellow ruler with a few marks; one centimetre between two long marks is spanned by a sky arrow above it.
  *
  * Six silhouettes and colours: wood + flat arrow, wood + slanting arrow, wood + upright arrow,
- * flat blue grid, open wooden box with blue inside, yellow strip with arrow.
+ * flat blue grid, a blue block of cubes with three orange arrows, yellow strip with arrow.
  */
 
 const pts = (p: Pt[]) => p.map(([x, y]) => `${Math.round(x * 10) / 10} ${Math.round(y * 10) / 10}`).join(' ');
@@ -41,38 +41,14 @@ function DimArrow({ a, b, color = PAL.sky, width = 6.5, head = 11 }: { a: Pt; b:
   );
 }
 
-/** The wooden block of lengte, breedte, hoogte and inhoud: front x 14–80, y 49–89, 30 deep (to x 104). */
+/** The wooden block of lengte, breedte and hoogte (and the size of the block of inhoud): front x 14–80, y 49–89, 30 deep (to x 104). */
 const B = { x: 14, y: 49, w: 66, h: 40, dx: 24, dy: -18 };
 
 /** The point a fraction `f` of the way from the block's front edge to its back edge, `along` units from the left. */
 const back = (along: number, f: number): Pt => [B.x + along + B.dx * f, B.y + B.dy * f];
 
-/** The open top of the box for inhoud: a rim, the dark inside, and the water 5 units below the rim. */
-function OpenTop() {
-  const rim = 5;
-  const [ax, ay] = back(rim, 0.15);
-  const W = B.w - 2 * rim;
-  const ddx = B.dx * 0.7;
-  const ddy = B.dy * 0.7;
-  const d = 5;
-  const hole: Pt[] = [[ax, ay], [ax + W, ay], [ax + W + ddx, ay + ddy], [ax + ddx, ay + ddy]];
-  const water: Pt[] = [
-    [ax + (ddx * d) / -ddy, ay],
-    [ax + W, ay],
-    [ax + W + ddx * (1 - d / -ddy), ay + ddy + d],
-    [ax + ddx, ay + ddy + d],
-  ];
-  return (
-    <g>
-      <polygon points={pts(hole)} fill={PAL.cardDark} />
-      <polygon points={pts(water)} fill={PAL.sky} />
-      <Shine d={`M${ax + 14} ${ay - 3}L${ax + 30} ${ay - 3}`} color={PAL.ice} width={3} opacity={0.9} />
-    </g>
-  );
-}
-
-/** The block, with the measured edge `edge` drawn in sky blue, or open and full of water (`edge` none). */
-function Block({ edge }: { edge: 'length' | 'width' | 'height' | 'none' }) {
+/** The block, with the measured edge `edge` drawn in sky blue. */
+function Block({ edge }: { edge: 'length' | 'width' | 'height' }) {
   const { x, y, w, h, dx, dy } = B;
   const top: Pt[] = [[x, y], [x + w, y], [x + w + dx, y + dy], [x + dx, y + dy]];
   const side: Pt[] = [[x + w, y], [x + w + dx, y + dy], [x + w + dx, y + h + dy], [x + w, y + h]];
@@ -80,7 +56,6 @@ function Block({ edge }: { edge: 'length' | 'width' | 'height' | 'none' }) {
     length: `M${x} ${y + h}H${x + w}`,
     width: `M${x + w} ${y}L${x + w + dx} ${y + dy}`,
     height: `M${x + w} ${y}V${y + h}`,
-    none: '',
   };
   return (
     <g>
@@ -88,7 +63,7 @@ function Block({ edge }: { edge: 'length' | 'width' | 'height' | 'none' }) {
       <polygon points={pts(side)} fill={PAL.cardDark} stroke={PAL.cardDark} strokeWidth="1.5" strokeLinejoin="round" />
       <polygon points={pts(top)} fill={WOOD_TOP} stroke={WOOD_TOP} strokeWidth="1.5" strokeLinejoin="round" />
       <rect x={x} y={y} width={w} height={h} fill={PAL.card} />
-      {edge === 'none' ? <OpenTop /> : <path d={edges[edge]} stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />}
+      <path d={edges[edge]} stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
     </g>
   );
 }
@@ -144,12 +119,29 @@ export default {
     </g>
   ),
 
-  // "de inhoud": the volume — the same block made into an open wooden box, full of water.
-  'w.inhoud': () => (
-    <g>
-      <Block edge="none" />
-    </g>
-  ),
+  // "de inhoud": the volume — the same block, but solid and filled, built up of sky-blue unit cubes
+  // (a grid on its three faces: length times width times height), with three orange measuring arrows
+  // along the outside: the length under the front, the height at the left, the width along the side.
+  'w.inhoud': () => {
+    const { x, y, w, h, dx, dy } = B;
+    const nx = 4;
+    const ny = 2;
+    const nz = 2;
+    return (
+      <g transform="translate(62 62) scale(0.9) translate(-60 -62)">
+        <Ground cx={64} cy={90} rx={48} ry={6} />
+        {/* The side, the top and the front, each with the lines of the unit cubes */}
+        <Grid o={[x + w, y + h]} u={[dx / nz, dy / nz]} v={[0, -h / ny]} n={nz} m={ny} fill={PAL.skyShade} line={PAL.sky} width={1.8} />
+        <Grid o={[x, y]} u={[w / nx, 0]} v={[dx / nz, dy / nz]} n={nx} m={nz} fill={PAL.ice} line={PAL.sky} width={1.8} />
+        <Grid o={[x, y + h]} u={[w / nx, 0]} v={[0, -h / ny]} n={nx} m={ny} fill={PAL.sky} line={PAL.skyShade} width={1.8} />
+        <Shine d={`M${x + 4} ${y + 5}V${y + 14}`} color={PAL.ice} width={2.6} opacity={0.9} />
+        {/* The three measures */}
+        <DimArrow a={[x, y + h + 10]} b={[x + w, y + h + 10]} color={PAL.orange} width={4.4} head={8} />
+        <DimArrow a={[x - 7, y + h]} b={[x - 7, y]} color={PAL.orange} width={4.4} head={8} />
+        <DimArrow a={[x + w + 7, y + h + 4]} b={[x + w + dx + 7, y + h + dy + 4]} color={PAL.orange} width={4.4} head={8} />
+      </g>
+    );
+  },
 
   // "de centimeter": the centimetre — a plain yellow ruler with a few marks; one centimetre, between
   // two long marks, is spanned by a sky double arrow standing on those marks.

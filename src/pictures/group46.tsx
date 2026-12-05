@@ -1,6 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Bust } from './bust';
-import { Arrow, Box, Cross, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle, r1 } from './kit';
+import { Bust, Figure } from './bust';
+import { Arrow, Box, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, r1 } from './kit';
 
 /**
  * Word pictures, group 46 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -19,8 +19,8 @@ import { Arrow, Box, Cross, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle
  *  - "Difficult moments" (l.shoptrouble): two people, two acts, a sound and money.
  *    The store manager (Amina with a name badge, holding up the key of the shop: "de baas" is
  *    Henk above his team), the security guard (Henk in a grey jacket with yellow shoulder bands,
- *    a yellow badge and an earpiece; no cap, so not "de agent"), the thief (no face: a hand slips
- *    a tin under an open coat), to steal (a hand takes a tin off a shop shelf, a red cross on it:
+ *    a yellow badge and an earpiece; no cap, so not "de agent"), the thief (the faceless stranger
+ *    pulls a wallet out of a handbag on a bench), to steal (a hand takes a tin off a shop shelf, a red cross on it:
  *    a shelf, not a coat), to shout (Jada, mouth wide open, three big red jagged lines) and money
  *    back (a green banknote on an open hand, under a blue arrow that turns round and comes back:
  *    "het wisselgeld" is coins falling into a hand).
@@ -245,22 +245,40 @@ export default {
     </g>
   ),
 
-  // "de dief": the thief — no face: a hand slips a tin from the shop under an open coat.
-  'w.dief': () => (
-    <g>
-      {/* The inside of the coat */}
-      <path d="M58 20L46 120H88L68 20Z" fill={PAL.slateDark} />
-      <Tin x={47} y={56} w={24} h={32} />
-      {/* The coat: the left front lies over the tin */}
-      <path d="M12 120V44Q12 24 34 18L46 14H60L50 120Z" fill={COAT} />
-      <path d="M108 120V44Q108 24 86 18L74 14H62L86 120Z" fill={COAT} />
-      <path d="M96 22Q108 28 108 44V120H96Z" fill={COAT_SHADE} />
-      <path d="M59 16L49.5 120" stroke={COAT_SHADE} strokeWidth="2.4" strokeLinecap="round" />
-      <ellipse cx="60" cy="16" rx="17" ry="6" fill={COAT_SHADE} />
-      {/* The fist round the tin (5 December 2026, pose "grip"), the arm from the right */}
-      <Hand pose="grip" x={74} y={72} rotate={-90} scale={0.8} skin={SKIN.bram} sleeve={[COAT, COAT_SHADE]} mirror />
-    </g>
-  ),
+  // "de dief": the thief (round 7, 5 December 2026) — the faceless stranger in his dark coat (a man
+  // we do not know) reaches into a red handbag left on a bench and pulls out a brown wallet, motion
+  // lines at his hand. His silhouette has a rim in PAL.steel (the figure drawn once more under itself
+  // with a stroke), for the dark card. Before, a grey coat with a hand: no person, no deed.
+  'w.dief': () => {
+    const thief = <Figure who="stranger" x={84} y={105} s={0.98} step={0.35} left near={[[20, -57], [33, -48]]} far={[[-8, -58], [-6, -46]]} />;
+    return (
+      <g strokeLinecap="round" strokeLinejoin="round">
+        <Ground cx={60} cy={105} rx={52} ry={4} />
+        {/* The bench */}
+        <rect x="10" y="74" width="52" height="6" rx="1" fill={PAL.wood} />
+        <rect x="10" y="78" width="52" height="2.4" fill={PAL.woodShade} />
+        <rect x="14" y="80" width="5" height="25" fill={PAL.woodShade} />
+        <rect x="53" y="80" width="5" height="25" fill={PAL.woodShade} />
+        {/* The handbag on it, open at the top, its handles */}
+        <path d="M24 50Q24 40 32 40Q40 40 40 50" fill="none" stroke={PAL.redShade} strokeWidth="3" />
+        <path d="M18 52H52L56 74H14Z" fill={PAL.red} />
+        <path d="M44 52H52L56 74H46Z" fill={PAL.redShade} />
+        <path d="M18 52H52L50 56H20Z" fill={PAL.redShade} />
+        <Shine d="M20 60L18 70" color={PAL.redLight} width={2.4} opacity={0.8} />
+        {/* The thief, his near hand in the bag */}
+        <g stroke={PAL.steel} strokeWidth="3.2">{thief}</g>
+        {thief}
+        {/* The wallet, coming out of the bag in his hand */}
+        <g transform="rotate(-14 46 44)">
+          <rect x="36" y="36" width="22" height="15" rx="2" fill={PAL.cardDark} />
+          <rect x="36" y="36" width="22" height="5" rx="1.5" fill={PAL.brown} />
+          <circle cx="54" cy="44" r="1.8" fill={PAL.brass} />
+        </g>
+        <Motion x={44} y={34} dir={-110} spread={60} n={3} len={8} gap={6} color={PAL.line} width={3} />
+      </g>
+    );
+  },
+
 
   // "stelen": to steal — a hand takes a tin off a shop shelf; a red cross: this is not allowed.
   // On the intro card the hand reaches in to the tin, then the cross.

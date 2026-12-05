@@ -1,6 +1,6 @@
 import type { JSX, ReactNode } from 'react';
 import { Bust } from './bust';
-import { Arrow, Box, Bubble, Clock, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine } from './kit';
+import { Arrow, Box, Bubble, Clock, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, limb } from './kit';
 
 /**
  * Word pictures, group 51 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -85,14 +85,24 @@ export default {
     </Thought>
   ),
 
-  // "makkelijk": easy — Jada, pleased; in her bubble one straight green line from dot to dot.
-  'w.makkelijk': () => (
-    <Thought who="jada" expr="pleased">
-      <path d="M72 29H100" stroke={PAL.leaf} strokeWidth="5" strokeLinecap="round" />
-      <circle cx="72" cy="29" r="6" fill={PAL.leafShade} />
-      <circle cx="100" cy="29" r="6" fill={PAL.leafShade} />
-    </Thought>
-  ),
+  // "makkelijk": easy (round 7, 5 December 2026) — Jada, pleased, holds a box up high on one flat
+  // hand, as if it weighs nothing: no effort at all. Before, a green line in a bubble, which said
+  // nothing. ("moeilijk" is Bram with the knot in his bubble.)
+  'w.makkelijk': () => {
+    const [skin, skinShade] = SKIN.jada;
+    return (
+      <g>
+        <Bust who="jada" x={40} y={124} scale={0.7} expr="pleased" bold />
+        {/* Her arm: the yellow sleeve to the elbow, the bare forearm up to the flat hand */}
+        <path d={limb([64, 104], [94, 100], 11, 9)} fill={PAL.yellowShade} />
+        <path d={limb([94, 100], [94, 66], 9, 7)} fill={skin} />
+        <path d="M97.4 98L97 70" stroke={skinShade} strokeWidth="2.4" strokeLinecap="round" />
+        <Box x={64} y={40} w={28} h={22} depth={9} />
+        <Hand pose="side" x={95} y={66} rotate={-90} scale={0.62} skin={SKIN.jada} />
+      </g>
+    );
+  },
+
 
   /* ---------------------------------------------------------------------------------------
    * l.mayask: may I ask something?

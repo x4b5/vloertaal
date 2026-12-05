@@ -1,35 +1,60 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Hand, Move, PAL, SKIN, Shine } from '../kit';
+import { Arrow, GRIP, Ground, Hand, Move, PAL, SKIN, Shine, type Pt } from '../kit';
+import { Pose } from '../poses';
+
+/** Where the carer's two hands hold the sheet's rolled near edge (y), and the hands' size. */
+const EDGE = 79;
+const HS = 0.58;
+/** The wrist of a "grip" hand turned `turn` degrees, so the bar runs through its GRIP at (x, EDGE). */
+const wrist = (x: number, turn: number): Pt => {
+  const a = (turn * Math.PI) / 180;
+  const [gx, gy] = [GRIP[0] * HS, GRIP[1] * HS];
+  return [x - (gx * Math.cos(a) - gy * Math.sin(a)), EDGE - (gx * Math.sin(a) + gy * Math.cos(a))];
+};
 
 export default {
-  // "het glijlaken": the slide sheet — a care bed from the side with a pillow; on the mattress lies the shiny
-  // sky-blue slide sheet (a smooth double layer), the carer's hand holds its end; an arrow shows it slides
+  // "het glijlaken": the slide sheet — a care bed from the side with a pillow; a client (Henk) lies on
+  // his back on a shiny sky-blue slide sheet; the carer's two hands (in purple sleeves, the arms coming from the front)
+  // hold the sheet's rolled near edge, and an arrow shows that sheet and client slide up the bed,
   // towards the head end.
-  // On the intro card the sheet and the hand slide along the mattress to the head end (three rounds).
-  'w.glijlaken': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      {/* The bed */}
-      <rect x="8" y="38" width="8" height="52" rx="3.5" fill={PAL.wood} />
-      <rect x="10" y="80" width="100" height="9" rx="3" fill={PAL.slate} />
-      <rect x="22" y="88" width="6" height="12" rx="2" fill={PAL.steel} />
-      <rect x="92" y="88" width="6" height="12" rx="2" fill={PAL.steel} />
-      <circle cx="25" cy="101" r="4.6" fill={PAL.slateDark} />
-      <circle cx="95" cy="101" r="4.6" fill={PAL.slateDark} />
-      <rect x="14" y="66" width="96" height="16" rx="5" fill={PAL.mist} />
-      <rect x="14" y="66" width="96" height="6" rx="3" fill={PAL.paper} />
-      {/* The pillow */}
-      <rect x="18" y="54" width="28" height="14" rx="7" fill={PAL.paperShade} />
-      <rect x="18" y="54" width="26" height="11" rx="5.5" fill={PAL.white} />
-      {/* The slide sheet and the hand */}
-      <Move kind="from" dx={22}>
-        <rect x="40" y="58" width="58" height="12" rx="6" fill={PAL.skyShade} />
-        <rect x="40" y="56" width="58" height="10" rx="5" fill={PAL.sky} />
-        <Shine d="M46 59H82" color={PAL.ice} width={2.6} opacity={0.95} />
-        {/* The fist round the sheet's end, from the right (the grip pose of 5 December 2026) */}
-        <Hand pose="grip" x={105.3} y={62} rotate={-90} scale={0.62} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      </Move>
-      <Arrow from={[92, 36]} to={[44, 36]} color={PAL.sky} width={7} head={12} />
-    </g>
-  ),
+  // On the intro card the sheet, the client and the hands slide along the mattress to the head end (three rounds).
+  'w.glijlaken': () => {
+    const [ax, ay] = wrist(50, -16);
+    const [bx, by] = wrist(86, 16);
+    return (
+      <g strokeLinejoin="round" strokeLinecap="round">
+        <Ground cx={60} cy={106} rx={52} ry={4} />
+        {/* The bed */}
+        <rect x="8" y="44" width="7" height="48" rx="1.6" fill={PAL.wood} />
+        <rect x="10" y="84" width="100" height="8" rx="1.6" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
+        <rect x="22" y="91" width="5" height="9" rx="1" fill={PAL.steel} />
+        <rect x="93" y="91" width="5" height="9" rx="1" fill={PAL.steel} />
+        <circle cx="24.5" cy="101" r="4.4" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.4" paintOrder="stroke" />
+        <circle cx="95.5" cy="101" r="4.4" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.4" paintOrder="stroke" />
+        <rect x="14" y="70" width="96" height="15" rx="2.4" fill={PAL.mist} />
+        <rect x="14" y="70" width="96" height="5" rx="2" fill={PAL.paper} />
+        {/* The pillow */}
+        <rect x="16" y="58" width="26" height="13" rx="4" fill={PAL.paperShade} />
+        <rect x="16" y="58" width="24" height="10" rx="3.4" fill={PAL.white} />
+        <Move kind="from" dx={22}>
+          {/* The slide sheet: a shiny blue double layer on the mattress, its near edge rolled */}
+          <rect x="30" y="66" width="76" height="8" rx="2" fill={PAL.skyShade} />
+          <rect x="30" y="65" width="76" height="5" rx="2" fill={PAL.sky} />
+          {/* The client, lying on his back on it */}
+          <Pose who="henk" x={66} y={60} s={0.98} lean={-90} expr="neutral" gaze={[0, -1]}
+            near={[[20.6, 0.4], [40, 0.6]]} far={[[20.6, -0.6], [40, -0.4]]}
+            nearFoot={-80} farFoot={-80}
+            nearArm={[[-14, -3], [-2, -1.6]]} farArm={[[-15, -4], [-3, -2.6]]}
+          />
+          <path d={`M28 ${EDGE}H108`} stroke={PAL.skyShade} strokeWidth="7" />
+          <path d={`M28 ${EDGE - 1.4}H108`} stroke={PAL.sky} strokeWidth="4" />
+          <Shine d="M36 67.4H58" color={PAL.ice} width={2.4} opacity={0.95} />
+          {/* The carer's hands round the rolled edge (pose "grip": the edge runs through the fists) */}
+          <Hand pose="grip" x={ax} y={ay} rotate={-16} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+          <Hand pose="grip" x={bx} y={by} rotate={16} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+        </Move>
+        <Arrow from={[96, 30]} to={[50, 30]} color={PAL.sky} width={7} head={12} />
+      </g>
+    );
+  },
 } as Record<string, () => JSX.Element>;

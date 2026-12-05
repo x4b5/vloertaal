@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Clock, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
+import { Arrow, Box, Clock, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
 import { Bust } from './bust';
-import { Boot } from './gear';
+import { Pose } from './poses';
 
 /**
  * Word pictures, group 16 (keyed by id): "Uitdrukkingen en gezegden" (src/content/sayings.ts).
@@ -132,29 +132,27 @@ export default {
     </g>
   ),
 
-  // "onder de knie hebben": to have it under the knee (to know it well) — a leg in work
-  // trousers, bent with the knee up; a red ball lies right under the knee.
+  // "onder de knie hebben": to have it under the knee (to know it well) — round 7 (5 December 2026):
+  // Bram kneels on one knee, the knee with its orange knee pad on the floor, and lays a tile with a
+  // smile; a big tick: he can do it. Before, a blue tube with a ball and a loose boot.
   'w.knie': () => (
     <g>
-      <Ground cx={62} cy={104} rx={46} ry={5} />
-      {/* The ball, under the knee */}
-      <Shade color={PAL.redShade} opacity={1} at={[70, 96, 10, 14]}>
-        <circle cx="58" cy="89" r="14" fill={PAL.red} />
-      </Shade>
-      <Shine d="M49 84A9 9 0 0 1 55 79" width={3} opacity={0.6} />
-      {/* The safety boot of the gear (toe cap, thick sole), the trouser leg over its shaft */}
-      <Boot x={62} y={57.5} s={0.46} />
-      {/* Seat and thigh up to the knee, shin down into the boot */}
-      <path d="M58 32L80.5 77" stroke={PAL.blueShade} strokeWidth="21" />
-      <circle cx="59" cy="33" r="10.5" fill={PAL.blueShade} />
-      <circle cx="24" cy="88" r="15" fill={PAL.blue} />
-      <path d="M26 88L58 32" stroke={PAL.blue} strokeWidth="26" strokeLinecap="round" />
-      <path d="M20 80L44 40" stroke={PAL.blueLight} strokeWidth="3.4" strokeLinecap="round" opacity=".7" />
-      {/* Knee pad on the knee */}
-      <ellipse cx="62" cy="30" rx="13" ry="12" fill={PAL.orange} />
-      <path d="M55 33Q62 38 69 33" fill="none" stroke={PAL.orangeShade} strokeWidth="2.2" strokeLinecap="round" />
+      <Ground cx={62} cy={103} rx={50} ry={4} />
+      <Pose who="bram" x={36} y={74} s={1.16} lean={32} expr="pleased" gaze={[1, 0.4]}
+        near={[[7, 21], [-14, 21.6]]} far={[[21, -1], [22, 20.4]]} nearFoot={160}
+        nearArm={[[30, -3], [38, 15]]} farArm={[[24, -5], [31, 12]]}
+      >
+        {/* The tile he lays, in the row */}
+        <path d="M28 25L33 19.6H56L51 25Z" fill={PAL.paper} />
+        <path d="M28 25H51V27.6H28Z" fill={PAL.steel} />
+        {/* The knee pad on the knee on the floor */}
+        <path d="M2.6 15.6Q7.6 12.6 12.4 16.4L12.6 24.2Q7.6 25.6 2.8 24.2Z" fill={PAL.orange} />
+        <path d="M9.6 14.8Q12.4 16 12.4 18.6L12.6 24.2Q11 24.8 9.8 24.8Z" fill={PAL.orangeShade} />
+      </Pose>
+      <Tick x={96} y={30} r={17} />
     </g>
   ),
+
 
   // "voor de bakker": for the baker (done, sorted) — a golden loaf wearing a baker's hat.
   'w.bakker': () => (

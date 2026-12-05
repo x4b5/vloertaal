@@ -56,25 +56,27 @@ export default {
     </g>
   ),
 
-  // "helpen": to help — Amina sweats under a heavy box; a cheerful Bram lifts the other side. On the
-  // intro card the two lift the box up together.
+  // "helpen": to help — Amina sweats under a heavy box; Bram's hand comes in from the right and lifts
+  // it from below. Round 7 (5 December 2026): Amina's face is free above the box, and one helping
+  // hand (palm up, Bram's blue sleeve off the right edge) under her box, so it is not "geholpen"
+  // (two whole figures carrying a box together). On the intro card the box goes up.
   // On the intro card it plays once and slowly (it happens once: the box is lifted up once).
   'w.helpen': () => (
     <g>
-      <Ground cx={60} cy={108} rx={46} ry={4} />
-      <Bust who="amina" x={33.8} y={112} scale={0.52} expr="disappointed" />
-      <Bust who="bram" x={86.2} y={112} scale={0.52} expr="pleased" />
-      <Move kind="from" dy={18} once>
-        <Box x={36} y={70} w={42} h={32} depth={10} />
-        {/* Two flat hands against the sides of the box, from below (5 December 2026, pose "side") */}
-        <Hand pose="side" x={31} y={104} rotate={36} scale={0.52} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-        <Hand pose="side" x={93} y={104} rotate={-36} scale={0.52} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
-      </Move>
+      <Bust who="amina" x={36} y={114} scale={0.6} expr="disappointed" />
       {/* Amina is straining: sweat drops */}
-      <path d="M14 44Q10 50 14 52Q18 50 14 44ZM50 40Q46 46 50 48Q54 46 50 40Z" fill={PAL.sky} />
-      <Arrow from={[61, 56]} to={[61, 24]} color={PAL.sky} width={7} head={11} />
+      <path d="M12 40Q8 46 12 48Q16 46 12 40ZM58 36Q54 42 58 44Q62 42 58 36Z" fill={PAL.sky} />
+      <Move kind="from" dy={18} once>
+        <Box x={44} y={86} w={44} h={22} depth={11} />
+        {/* Amina's hand on the side of the box */}
+        <Hand pose="side" x={38} y={114} rotate={12} scale={0.5} skin={SKIN.amina} sleeve={[PAL.greenShade, '#2a5e38']} />
+        {/* The helping hand: flat, palm up, under the box */}
+        <Hand pose="side" x={116} y={112} rotate={-92} scale={0.66} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
+      </Move>
+      <Arrow from={[100, 70]} to={[100, 24]} color={PAL.sky} width={7} head={11} />
     </g>
   ),
+
 
   // "waar": where — a location pin with a question mark inside
   'w.waar': () => (
