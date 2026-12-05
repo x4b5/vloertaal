@@ -1,29 +1,11 @@
 import type { JSX } from 'react';
-import { Ground, PAL, SKIN, Shade } from '../kit';
+import { Ground, PAL, SKIN } from '../kit';
+import { Child } from '../child';
 import { Bust } from '../bust';
-
-/** A child's head in the cast's flat style (as in group24), centred on (x, y), radius `r`. */
-function ChildHead({ x, y, r = 12, skin = SKIN.bram, hair = PAL.brown }: { x: number; y: number; r?: number; skin?: [string, string]; hair?: string }) {
-  const k = r / 12;
-  return (
-    <g transform={`translate(${x} ${y}) scale(${k})`}>
-      <circle cx="0" cy="-1.5" r="13.2" fill={hair} />
-      <circle cx="-12" cy="2" r="3.2" fill={skin[0]} />
-      <circle cx="12" cy="2" r="3.2" fill={skin[1]} />
-      <Shade color={skin[1]} opacity={1} at={[13, 4, 6, 16]}>
-        <ellipse cx="0" cy="2" rx="11.6" ry="11.2" fill={skin[0]} />
-      </Shade>
-      <path d="M-12.4 -1Q-12 -13 0 -13.6Q12 -13 12.4 -1Q8 -6.5 1 -7Q-4 -4 -12.4 -1Z" fill={hair} />
-      <ellipse cx="-4.6" cy="2.4" rx="1.6" ry="2.1" fill={PAL.ink} />
-      <ellipse cx="4.6" cy="2.4" rx="1.6" ry="2.1" fill={PAL.ink} />
-      <path d="M-3.6 7Q0 11 3.6 7" fill={PAL.mouth} stroke={PAL.mouth} strokeWidth="1.4" strokeLinecap="round" />
-    </g>
-  );
-}
 
 export default {
   // "het toezicht": the supervision — Amina, the worker, stands at the back and keeps her eyes on two
-  // toddlers playing in front of her (a ball, a block); a light blue field of view goes from her eyes
+  // toddlers (child.tsx) playing in front of her (a ball, a block); a light blue field of view goes from her eyes
   // over both children.
   'w.toezicht': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
@@ -31,15 +13,14 @@ export default {
       {/* Her field of view */}
       <path d="M40 40L112 74V106H52Z" fill={PAL.ice} opacity=".45" />
       <Bust who="amina" x={38} y={112} scale={0.6} expr="pleased" bold />
-      {/* The first toddler, with a ball */}
-      <rect x="58" y="86" width="22" height="20" rx="8" fill={PAL.orange} />
-      <ChildHead x={69} y={76} r={11} skin={SKIN.bram} hair={PAL.cardDark} />
-      <circle cx="54" cy="99" r="7" fill={PAL.red} />
-      <path d="M48 97Q54 101 60 96" fill="none" stroke={PAL.white} strokeWidth="2" />
-      {/* The second toddler, with a block */}
-      <rect x="86" y="86" width="22" height="20" rx="8" fill={PAL.green} />
-      <ChildHead x={97} y={76} r={11} skin={SKIN.jada} hair="#2e201a" />
-      <rect x="84" y="94" width="11" height="11" rx="2" fill={PAL.yellow} />
+      {/* The first toddler (child.tsx), sitting with a ball */}
+      <Child x={60} y={105} s={1.02} age="toddler" sit skin={SKIN.bram} hair="short" tone="light" top={[PAL.orange, PAL.orangeShade]} legs={[PAL.navyLight, PAL.navy]} near={[[12, -16], [16.4, -12]]} />
+      <circle cx="81.4" cy="98.4" r="6.4" fill={PAL.red} />
+      <path d="M75.6 96.6Q81.4 100.4 87 96" fill="none" stroke={PAL.white} strokeWidth="1.8" />
+      {/* The second toddler, sitting with a block */}
+      <Child x={90} y={105} s={1.02} age="toddler" sit skin={SKIN.jada} hair="tails" tone="dark" lash top={[PAL.green, PAL.greenShade]} legs={[PAL.blue, PAL.blueShade]} near={[[12, -16], [16, -12.4]]}>
+        <rect x="13.2" y="-17.6" width="8.4" height="8.4" rx="1.4" fill={PAL.yellow} />
+      </Child>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

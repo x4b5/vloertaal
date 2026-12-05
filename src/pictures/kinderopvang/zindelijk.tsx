@@ -1,28 +1,11 @@
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN, Shade, Shine, Tick } from '../kit';
-
-/** A toddler's head in the cast's flat style (as in group24), centred on (x, y), radius `r`. */
-function ChildHead({ x, y, r = 12, skin = SKIN.bram, hair = PAL.brown }: { x: number; y: number; r?: number; skin?: [string, string]; hair?: string }) {
-  const k = r / 12;
-  return (
-    <g transform={`translate(${x} ${y}) scale(${k})`}>
-      <circle cx="0" cy="-1.5" r="13.2" fill={hair} />
-      <circle cx="-12" cy="2" r="3.2" fill={skin[0]} />
-      <circle cx="12" cy="2" r="3.2" fill={skin[1]} />
-      <Shade color={skin[1]} opacity={1} at={[13, 4, 6, 16]}>
-        <ellipse cx="0" cy="2" rx="11.6" ry="11.2" fill={skin[0]} />
-      </Shade>
-      <path d="M-12.4 -1Q-12 -13 0 -13.6Q12 -13 12.4 -1Q8 -6.5 1 -7Q-4 -4 -12.4 -1Z" fill={hair} />
-      <ellipse cx="-4.6" cy="2.4" rx="1.6" ry="2.1" fill={PAL.ink} />
-      <ellipse cx="4.6" cy="2.4" rx="1.6" ry="2.1" fill={PAL.ink} />
-      <path d="M-4.2 7Q0 11.4 4.2 7" fill="none" stroke={PAL.mouth} strokeWidth="1.8" strokeLinecap="round" />
-    </g>
-  );
-}
+import { Child } from '../child';
 
 export default {
-  // "zindelijk": potty-trained — a happy toddler in a long yellow T-shirt sits on the big toilet, on a
-  // sky blue child's seat, its feet on a green step; a green tick: it can use the toilet by itself.
+  // "zindelijk": potty-trained — a happy toddler (child.tsx) in a long yellow T-shirt sits on the big
+  // toilet, on a sky blue child's seat, its feet on a green step; a green tick: it can use the toilet
+  // by itself.
   'w.zindelijk': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={56} cy={104} rx={40} ry={4} />
@@ -35,19 +18,20 @@ export default {
       </Shade>
       {/* The child's seat on the rim */}
       <ellipse cx="56" cy="60" rx="30" ry="6" fill={PAL.sky} />
-      {/* The child: legs, the long shirt, arms, head */}
-      <path d="M48 70V84M64 70V84" stroke={SKIN.jada[0]} strokeWidth="8" />
-      <path d="M44 87H52M60 87H68" stroke={PAL.red} strokeWidth="6" />
-      <Shade color={PAL.yellowShade} opacity={1} at={[74, 56, 6, 20]}>
-        <path d="M42 46Q42 38 50 38H62Q70 38 70 46V72Q56 76 42 72Z" fill={PAL.yellow} />
-      </Shade>
-      <path d="M42 46L36 62M70 46L76 62" stroke={PAL.yellow} strokeWidth="7" />
-      <circle cx="36" cy="64" r="4" fill={SKIN.jada[0]} />
-      <circle cx="76" cy="64" r="4" fill={SKIN.jada[1]} />
-      <ChildHead x={56} y={26} r={13} skin={SKIN.jada} hair={PAL.ink} />
+      {/* The child (child.tsx), sitting on the seat: its long T-shirt over its knees, its feet on the step */}
+      <Child
+        x={56} y={80} s={1.44} age="toddler" sit="front" skin={SKIN.jada} hair="curls" tone="dark" expr="joy"
+        top={[PAL.yellow, PAL.yellowShade]} sleeves="short" legs={[SKIN.jada[0], SKIN.jada[1]]} shoes={PAL.red}
+        near={[[9.6, -19.4], [10.8, -13.2]]} far={[[-9.6, -19.4], [-10.8, -13.2]]}
+      >
+        {/* The long T-shirt over its knees */}
+        <path d="M-9.4 -13H9.4L9.8 -8.4Q9.8 -6.6 8 -6.6H-8Q-9.8 -6.6 -9.8 -8.4Z" fill={PAL.yellow} />
+        <path d="M5.4 -13H9.4L9.8 -8.4Q9.8 -6.6 8 -6.6H5.4Z" fill={PAL.yellowShade} />
+      </Child>
       {/* The step */}
-      <rect x="32" y="90" width="48" height="14" rx="3" fill={PAL.green} />
-      <rect x="70" y="90" width="10" height="14" rx="3" fill={PAL.greenShade} />
+      <rect x="34" y="80" width="44" height="24" rx="2" fill={PAL.green} />
+      <rect x="68" y="80" width="10" height="24" rx="2" fill={PAL.greenShade} />
+      <rect x="34" y="80" width="44" height="3" rx="1" fill={PAL.lime} opacity=".5" />
       <Shine d="M27 64Q28 74 34 80" width={3} opacity={0.8} />
       <Tick x={98} y={30} r={13} color={PAL.ok} shade={PAL.okShade} />
     </g>

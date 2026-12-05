@@ -3,6 +3,7 @@ import { CastHead, type CharacterId } from '../components/Characters';
 import type { Emotion, Expr } from '../components/Faces';
 import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb, type Pt } from './kit';
 import { Bust, Figure } from './bust';
+import { Child, ChildBust, ChildHead } from './child';
 
 /**
  * Word pictures, group 24 (keyed by id): words that had only their emoji, from nine lessons.
@@ -26,7 +27,7 @@ import { Bust, Figure } from './bust';
  *    crates), the crate (one crate), the crop sprays (a can with a warning diamond), sprayed (a plant
  *    with drops and a warning sign), the picking trolley (a trolley on the pipe rails), to bend down
  *    (Amina bending over to a low plant).
- * Children have no cast member, so a child is a small figure in the cast's style (ChildHead).
+ * Children have no cast member: they come from ./child.tsx (ChildBust, ChildHead, Child), in the cast's style.
  * See docs/tekenstijl.md and ./kit.tsx.
  */
 
@@ -40,39 +41,6 @@ function Head({ who, x, y, s = 0.5, rot = 0, expr = 'neutral', emotion }: {
   return (
     <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s}) translate(-60 -96)`}>
       <CastHead who={who} expr={expr} emotion={emotion} gaze={[0, 0]} />
-    </g>
-  );
-}
-
-/** A child's head in the cast's flat style, centred on (x, y), radius `r`. */
-function ChildHead({ x, y, r = 12, skin = SKIN.bram, hair = '#6b3f22', sick = false }: {
-  x: number; y: number; r?: number; skin?: [string, string]; hair?: string; sick?: boolean;
-}) {
-  const k = r / 12;
-  return (
-    <g transform={`translate(${x} ${y}) scale(${k})`}>
-      <circle cx="0" cy="-1.5" r="13.2" fill={hair} />
-      <circle cx="-12" cy="2" r="3.2" fill={skin[0]} />
-      <circle cx="12" cy="2" r="3.2" fill={skin[1]} />
-      <Shade color={skin[1]} opacity={1} at={[13, 4, 6, 16]}>
-        <ellipse cx="0" cy="2" rx="11.6" ry="11.2" fill={skin[0]} />
-      </Shade>
-      {/* Fringe */}
-      <path d="M-12.4 -1Q-12 -13 0 -13.6Q12 -13 12.4 -1Q8 -6.5 1 -7Q-4 -4 -12.4 -1Z" fill={hair} />
-      {sick ? (
-        <>
-          <path d="M-7 3Q-4.6 4.6 -2.4 3M2.4 3Q4.6 4.6 7 3" fill="none" stroke={PAL.ink} strokeWidth="1.6" strokeLinecap="round" />
-          <circle cx="-7.4" cy="7.4" r="2.6" fill={PAL.blush} opacity=".55" />
-          <circle cx="7.4" cy="7.4" r="2.6" fill={PAL.blush} opacity=".55" />
-          <path d="M-2.6 10Q0 8.6 2.6 10" fill="none" stroke={PAL.mouth} strokeWidth="1.6" strokeLinecap="round" />
-        </>
-      ) : (
-        <>
-          <ellipse cx="-4.6" cy="2.4" rx="1.6" ry="2.1" fill={PAL.ink} />
-          <ellipse cx="4.6" cy="2.4" rx="1.6" ry="2.1" fill={PAL.ink} />
-          <path d="M-3.2 7.6Q0 10.4 3.2 7.6" fill="none" stroke={PAL.mouth} strokeWidth="1.6" strokeLinecap="round" />
-        </>
-      )}
     </g>
   );
 }
@@ -266,9 +234,8 @@ export default {
       <path d="M20 54V47H100V54M60 47V41" fill="none" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
       <Bust who="amina" x={34} y={124} scale={0.5} expr="pleased" bold />
       <Bust who="bram" x={86} y={124} scale={0.5} expr="pleased" bold />
-      <rect x="48" y="96" width="24" height="24" rx="8" fill={PAL.orange} />
-      <rect x="62" y="96" width="10" height="24" rx="5" fill={PAL.orangeShade} />
-      <ChildHead x={60} y={86} r={11} skin={SKIN.henk} hair="#6b3f22" />
+      {/* Their child in front, between them */}
+      <ChildBust x={60} y={124} scale={0.42} skin={SKIN.henk} hair="short" tone="brown" expr="pleased" shirt={[PAL.orange, PAL.orangeShade]} />
     </g>
   ),
 
@@ -462,15 +429,16 @@ export default {
         {/* The parent (Jada), walking, her near hand down to the child's */}
         <Figure who="jada" x={40} y={105} s={0.8} step={0.6} near={[[16, -57], [24.5, -46]]} />
       </Move>
-      {/* The child, a school bag on the back, its hand up in hers */}
-      <path d={limb([71, 91], [68.6, 102.4], 5.4, 4.4)} fill={PAL.slate} />
-      <path d={limb([77, 91], [79.4, 102.4], 5.4, 4.4)} fill={PAL.slate} />
-      <path d="M64.4 101.6H71.4Q72.6 101.8 72.6 103.6V104.4H64.4ZM77 101.6H84Q85.2 101.8 85.2 103.6V104.4H77Z" fill={PAL.slateDark} />
-      <path d="M79 72.6H86.4Q88 72.6 88 74.2V86Q88 87.6 86.4 87.6H79Z" fill={PAL.red} />
-      <path d="M67.8 70.6H80.2Q82 70.6 82.2 72.4L83 92.4H65L65.8 72.4Q66 70.6 67.8 70.6Z" fill={PAL.sky} />
-      <path d={limb([68, 73.4], [61.6, 70.2], 4.6, 3.8)} fill={PAL.sky} />
-      <path d={limb([61.6, 70.2], [59, 68.4], 4, 3.4)} fill={SKIN.amina[0]} />
-      <ChildHead x={73.6} y={60} r={9.6} skin={SKIN.amina} hair="#2e201a" />
+      {/* The child (child.tsx), facing her, a red school bag on its back, its near hand up in hers */}
+      <Child
+        x={74} y={104.4} s={0.95} left skin={SKIN.amina} hair="short" tone="dark" expr="pleased"
+        top={[PAL.sky, PAL.skyShade]} legs={[PAL.slate, PAL.slateDark]} shoes={PAL.slateDark}
+        near={[[9.6, -33.6], [14.6, -37]]}
+      >
+        <path d="M-11.2 -41.4H-4.6V-28.6H-11.2Q-12.8 -28.6 -12.8 -30.2V-39.8Q-12.8 -41.4 -11.2 -41.4Z" fill={PAL.red} />
+        <path d="M-12.8 -33.4H-4.6V-28.6H-11.2Q-12.8 -28.6 -12.8 -30.2Z" fill={PAL.redShade} />
+        <path d="M-4.4 -40.6Q1.2 -41 2.2 -36.6" fill="none" stroke={PAL.redShade} strokeWidth="1.6" strokeLinecap="round" />
+      </Child>
       <Move kind="show">
         <Motion x={18} y={66} dir={180} spread={50} len={7} gap={2} />
       </Move>
@@ -488,8 +456,8 @@ export default {
       {/* Pillow, the child, the blanket */}
       <rect x="22" y="64" width="36" height="20" rx="10" fill={PAL.paperShade} />
       <rect x="22" y="62" width="36" height="19" rx="9.5" fill={PAL.white} />
-      <ChildHead x={42} y={64} r={13} skin={SKIN.bram} hair={PAL.brown} sick />
-      <rect x="31" y="49" width="22" height="7" rx="3.5" fill={PAL.ice} transform="rotate(-4 42 52)" />
+      <ChildHead x={42} y={77} s={0.56} skin={SKIN.bram} hair="short" tone="brown" emotion="sick" />
+      <rect x="31" y="47" width="22" height="7" rx="3.5" fill={PAL.ice} transform="rotate(-4 42 50)" />
       <path d="M30 80Q30 74 36 74H98Q104 74 104 80V90Q104 94 100 94H34Q30 94 30 90Z" fill={PAL.purpleLight} />
       <path d="M30 80Q30 74 36 74H62V94H34Q30 94 30 90Z" fill={PAL.white} opacity=".35" />
       <path d="M84 74H98Q104 74 104 80V90Q104 94 100 94H84Z" fill={PAL.purple} opacity=".35" />
