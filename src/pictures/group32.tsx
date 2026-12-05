@@ -2,6 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import group25 from './group25';
 import { Bubble, Calendar, Dots, ExclaimMark, Ground, Hand, Motion, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
+import { CastHead } from '../components/Characters';
 
 /**
  * Pictures, group 32 (keyed by id): drawings for emoji that the app still showed as emoji
@@ -10,21 +11,6 @@ import { Bust } from './bust';
  * under their own word id ("be.w.*"). The emoji-to-drawing table is
  * src/content/emojiArt/batch3.ts. See docs/tekenstijl.md and ./kit.tsx.
  */
-
-const r1 = (n: number) => Math.round(n * 10) / 10;
-
-/** A red heart with its depth edge, centred on (cx, cy). */
-function Heart({ cx, cy, r, color = PAL.red, shade = PAL.redShade }: { cx: number; cy: number; r: number; color?: string; shade?: string }) {
-  const d = (dy: number) =>
-    `M${cx} ${r1(cy + r * 0.95 + dy)}C${r1(cx - r * 1.7)} ${r1(cy - r * 0.05 + dy)} ${r1(cx - r * 0.95)} ${r1(cy - r * 1.35 + dy)} ${cx} ${r1(cy - r * 0.45 + dy)}` +
-    `C${r1(cx + r * 0.95)} ${r1(cy - r * 1.35 + dy)} ${r1(cx + r * 1.7)} ${r1(cy - r * 0.05 + dy)} ${cx} ${r1(cy + r * 0.95 + dy)}Z`;
-  return (
-    <g>
-      <path d={d(r * 0.16)} fill={shade} />
-      <path d={d(0)} fill={color} />
-    </g>
-  );
-}
 
 /** A smartphone: dark body, its screen, the speaker slot. */
 function Phone({ x, y, w, h, screen = PAL.sky, children }: { x: number; y: number; w: number; h: number; screen?: string; children?: ReactNode }) {
@@ -192,12 +178,14 @@ export default {
     </g>
   ),
 
-  // 🫂 "respect voor iedereen": Amina and Bram lean in to each other, a heart above them.
+  // 🫂 "respect voor iedereen": Amina and Bram face each other, each nods a little, a hand on the heart:
+  // they treat each other with respect (no heart shape: that said love).
   'e.respect': () => (
     <g>
-      <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" tilt={8} />
-      <Bust who="bram" x={84.2} y={124} scale={0.56} expr="pleased" tilt={-8} flip />
-      <Heart cx={60} cy={22} r={12} />
+      <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" tilt={10} />
+      <Bust who="bram" x={84.2} y={124} scale={0.56} expr="pleased" tilt={-10} flip />
+      <Hand pose="side" x={48} y={124} rotate={-40} scale={0.5} skin={SKIN.amina} sleeve={[PAL.greenShade, '#2a5e38']} arm={16} />
+      <Hand pose="side" x={72} y={124} rotate={40} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={16} mirror />
     </g>
   ),
 
@@ -304,22 +292,46 @@ export default {
   // own id, because pictureIdOf keeps be.w.stemmen as it is (tests/taalBe.test.ts).
   'be.w.stemmen': group25['w.stemmen'],
 
-  // "het ticket" (Belgian line of "inchecken"): a bus ticket.
-  'be.w.inchecken': Ticket,
+  // "het ticket" (Belgian line of "inchecken"): a bus ticket — the orange ticket with the bus on it, held
+  // up between finger and thumb at the open door of the bus: the ticket you show when you get on.
+  'be.w.inchecken': () => (
+    <g>
+      {/* The bus behind: its side with a window and the open door */}
+      <rect x="54" y="10" width="62" height="84" rx="3" fill={PAL.sky} />
+      <rect x="54" y="10" width="62" height="10" rx="3" fill={PAL.skyShade} />
+      <rect x="60" y="24" width="20" height="18" rx="1.5" fill={PAL.ice} />
+      <rect x="86" y="24" width="24" height="70" rx="1" fill={PAL.slate} />
+      <rect x="89" y="28" width="18" height="62" rx="1" fill={PAL.slateDark} />
+      <circle cx="70" cy="96" r="9" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.4" />
+      {/* The ticket, held up */}
+      <g transform="rotate(-12 44 50)">
+        <rect x="16" y="34" width="56" height="34" rx="2" fill={PAL.orangeShade} transform="translate(0 3)" />
+        <rect x="16" y="34" width="56" height="34" rx="2" fill={PAL.orange} />
+        <path d="M58 37V65" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" strokeDasharray="1 5.6" />
+        <BusMark x={21} y={40} k={1.05} />
+        <path d="M22 62H48" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" opacity=".75" />
+      </g>
+      <Hand pose="pinch" x={22} y={98} rotate={8} scale={0.78} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={20} />
+    </g>
+  ),
 
-  // "het abonnement" (Belgian line of "uitchecken"): a green season pass with the bus on it,
-  // and the month it is good for.
+  // "het abonnement" (Belgian line of "uitchecken"): the season pass — a green plastic card with the
+  // holder's photo (it is yours) and the bus on it, and the calendar of the month it is good for: not a
+  // paper ticket for one ride.
   'be.w.uitchecken': () => (
     <g>
-      <rect x="10" y="26" width="82" height="54" rx="8" fill={PAL.greenShade} transform="translate(0 4)" />
+      <rect x="8" y="22" width="84" height="56" rx="4" fill={PAL.greenShade} transform="translate(0 4)" />
       <Shade color={PAL.greenShade} opacity={1} at={[96, 50, 14, 34]}>
-        <rect x="10" y="26" width="82" height="54" rx="8" fill={PAL.green} />
+        <rect x="8" y="22" width="84" height="56" rx="4" fill={PAL.green} />
       </Shade>
-      <rect x="18" y="34" width="24" height="16" rx="3" fill={PAL.lime} opacity=".85" />
-      <BusMark x={50} y={34} k={1.1} window={PAL.greenShade} />
-      <path d="M18 62H50M18 70H40" stroke={PAL.white} strokeWidth="3.2" strokeLinecap="round" opacity=".7" />
-      <Shine d="M16 40V30" width={2.6} opacity={0.5} />
-      <Calendar x={62} y={54} w={46} h={50} mark={6} />
+      {/* The photo of the holder */}
+      <rect x="14" y="30" width="24" height="30" rx="1.5" fill={PAL.lime} />
+      <g transform="translate(26 62) scale(0.27) translate(-60 -134)">
+        <CastHead who="jada" expr="neutral" gaze={[0, 0]} collar />
+      </g>
+      <BusMark x={46} y={32} k={1.2} window={PAL.greenShade} />
+      <path d="M46 62H70M46 70H62" stroke={PAL.white} strokeWidth="3.2" strokeLinecap="round" opacity=".7" />
+      <Calendar x={66} y={54} w={46} h={50} mark={-1} />
     </g>
   ),
 

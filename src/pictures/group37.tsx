@@ -1,9 +1,10 @@
 import { useId, type JSX } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
-import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, Cross, type Pt } from './kit';
+import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Tick, Cross, type Pt } from './kit';
 import { HardHat } from './gear';
 import { BUST_TORSO } from './kit';
+import { Figure } from './bust';
 
 /**
  * Word pictures, group 36 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -271,49 +272,53 @@ export default {
     </g>
   ),
 
-  // "voordoen": to show how (by doing it first) — Henk and Jada each have a stack of two boxes.
+  // "voordoen": to show how (by doing it first) — round 8 (5 December 2026): Henk, on the left, puts a
+  // box on top of his stack while Jada, on the right, watches him (a dotted line goes from his box to
+  // her); then she does the same on her own stack.
   // On the intro card Henk puts his top box on first; then Jada puts hers on the same way.
   // On the intro card it plays once and slowly (it happens once: a little story: first him, then her).
   'w.voordoen': () => (
     <g>
       <Ground cx={60} cy={106} rx={54} ry={3.5} />
-      <Shoulders who="henk" x={30} y={26} s={0.32} />
-      <Head who="henk" x={30} y={26} s={0.32} collar />
-      <Shoulders who="jada" x={90} y={26} s={0.32} />
-      <Head who="jada" x={90} y={26} s={0.32} expr="thinking" collar />
-      <Box x={14} y={84} w={26} h={20} depth={8} />
+      <Figure who="henk" x={24} y={104} s={0.8} step={0.3} expr="pleased" near={[[18, -54], [22, -42]]} far={[[4, -56], [20, -48]]} />
+      <Box x={38} y={86} w={24} h={18} depth={8} />
       <Move kind="from" dy={-22} once>
-        <Box x={14} y={64} w={26} h={20} depth={8} />
+        <Box x={38} y={68} w={24} h={18} depth={8} />
       </Move>
-      <Box x={74} y={84} w={26} h={20} depth={8} />
+      <Figure who="jada" x={100} y={104} s={0.76} step={0.2} left expr="thinking" gaze={[1, 0.2]} />
+      <Box x={66} y={86} w={20} h={18} depth={7} />
       <Move kind="then" dy={-22}>
-        <Box x={74} y={64} w={26} h={20} depth={8} />
+        <Box x={66} y={68} w={20} h={18} depth={7} />
       </Move>
+      {/* She watches him: a dotted line from his box to her */}
+      <path d="M54 56Q72 30 90 34" fill="none" stroke={PAL.navy} strokeWidth="3" strokeDasharray="1 6" strokeLinecap="round" />
+      <path d="M86 28L93 34.5L84 38" fill="none" stroke={PAL.navy} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
     </g>
   ),
 
-  // "verlengen": to extend (make longer) — a row of weeks with the contract as a bar over them;
-  // a dashed line where it used to end, the bar now goes on past it. On the intro card the bar
-  // grows from the old end to the new one.
+  // "verlengen": to extend (make longer) — round 8 (5 December 2026): a contract (lines of text, a
+  // signature at the bottom) with a row of weeks on it and the contract's time as a bar over them; a
+  // dashed line where it used to end, the bar now goes on past it, an arrow over the new part. On the
+  // intro card the bar grows from the old end to the new one.
   // On the intro card it plays once and slowly (it happens once: the bar grows to its new end).
   'w.verlengen': () => (
-    <g>
-      <rect x="8" y="38" width="104" height="52" rx="8" fill={PAL.paperShade} transform="translate(0 4)" />
-      <rect x="8" y="38" width="104" height="52" rx="8" fill={PAL.white} />
-      <path d="M8 46A8 8 0 0 1 16 38H104A8 8 0 0 1 112 46V52H8Z" fill={PAL.slate} />
-      {[0, 1, 2, 3, 4, 5].map((i) => (
-        <rect key={i} x={15 + i * 16} y="43" width="10" height="4" rx="2" fill={PAL.white} opacity=".7" />
-      ))}
-      <path d="M28 52V90M44 52V90M60 52V90M76 52V90M92 52V90" stroke={PAL.paperShade} strokeWidth="1.6" />
+    <g strokeLinecap="round">
+      <rect x="12" y="8" width="96" height="100" rx="2" fill={PAL.paperShade} transform="translate(0 3)" />
+      <rect x="12" y="8" width="96" height="100" rx="2" fill={PAL.white} />
+      <path d="M22 20H70M22 29H92M22 38H84" stroke={PAL.line} strokeWidth="3" />
+      {/* The weeks, the bar of the contract's time, the old end */}
+      <path d="M30 52V86M46 52V86M62 52V86M78 52V86M94 52V86" stroke={PAL.paperShade} strokeWidth="1.6" />
       <Move kind="grow" grow={0.62} once>
-        <rect x="13" y="62" width="94" height="16" rx="6" fill={PAL.sky} />
-        <rect x="13" y="71" width="94" height="7" rx="3.5" fill={PAL.skyShade} opacity=".6" />
+        <rect x="18" y="60" width="84" height="16" rx="2" fill={PAL.skyShade} />
+        <rect x="18" y="60" width="84" height="12" rx="2" fill={PAL.sky} />
       </Move>
-      <path d="M76 56V86" stroke={PAL.slate} strokeWidth="2.6" strokeDasharray="4 4" strokeLinecap="round" />
+      <path d="M70 52V84" stroke={PAL.slate} strokeWidth="2.6" strokeDasharray="4 4" />
       <Move kind="show">
-        <Arrow from={[80, 26]} to={[104, 26]} color={PAL.sky} width={5} head={9} />
+        <Arrow from={[74, 48]} to={[100, 48]} color={PAL.orange} width={5} head={9} />
       </Move>
-      <Shine d="M18 66H40" opacity={0.5} width={3} />
+      {/* The signature */}
+      <path d="M62 98Q66 88 70 96Q74 104 78 94Q82 88 86 96L96 94" fill="none" stroke={PAL.navy} strokeWidth="2.4" strokeLinejoin="round" />
+      <path d="M58 101H100" stroke={PAL.mist} strokeWidth="1.6" />
     </g>
   ),
 

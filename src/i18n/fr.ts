@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Ça sonne pareil',
     sayAgain: 'Redis-le',
     hearMine: 'Écoute-toi', // nieuw, nalezen // nagelezen AI 28 nov
+    speakCheckWords: 'As-tu dit tous les mots ?', // nieuw, nalezen
+    speakCheckColleague: 'Tes collègues le comprendraient-ils ?', // nieuw, nalezen
     thenNow: 'Avant et maintenant', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Ton premier essai : {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Dis-le ensemble", // nieuw, nalezen // nagelezen AI 28 nov

@@ -1395,7 +1395,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
     const snap = !opts.quiet ? snapExercise(lesson, rng, opts.snapFits) : undefined;
     if (snap) out.push(snap);
     // A spoken-sentence card (lesson.say) is said again; else a sentence or word as usual.
-    if (opts.speak && !opts.quiet) return withSpeaking<Exercise>(out, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0, lesson.say);
+    if (opts.speak && !opts.quiet) return withMoreSpeaking(withSpeaking<Exercise>(out, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0, lesson.say), lesson.sayMore ?? []);
     return out;
   }
 
@@ -1540,6 +1540,23 @@ export function withTurn(list: Exercise[], dialogue: Dialogue, instead: readonly
   const out = [...list.slice(0, at + 1), turn, ...list.slice(at + 1)].filter((e) => e !== drop);
   const next = out.indexOf(turn) + 1;
   if (out[next]?.kind === 'speak' && out[next + 1]) [out[next], out[next + 1]] = [out[next + 1], out[next]];
+  return out;
+}
+
+/**
+ * Today's review with more spoken-sentence cards (lib/spaced.ts SPEAK_DAILY_MAX, 3 since 5 December
+ * 2026): the first is said near the end (withSpeaking), each other one earlier, spread over the
+ * review (after a third, after two thirds), never right next to another speaking exercise and
+ * never first. A card that finds no such place waits for another day.
+ */
+export function withMoreSpeaking(list: Exercise[], more: readonly Sentence[]): Exercise[] {
+  let out = list;
+  more.forEach((item, k) => {
+    const want = Math.max(1, Math.round((out.length * (k + 1)) / (more.length + 2)));
+    const fits = (at: number) => at >= 1 && at <= out.length && out[at - 1]?.kind !== 'speak' && out[at]?.kind !== 'speak';
+    const at = [want, want + 1, want - 1, want + 2].find(fits);
+    if (at !== undefined) out = [...out.slice(0, at), { kind: 'speak', item: { id: item.id, nl: item.nl, en: item.en } }, ...out.slice(at)];
+  });
   return out;
 }
 

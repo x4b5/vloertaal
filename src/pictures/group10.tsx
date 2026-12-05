@@ -1,7 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { CastHead } from '../components/Characters';
 import type { CharacterId } from '../components/Characters';
-import { Arrow, Bubble, Calendar, Clock, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { Arrow, Bubble, Calendar, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { HardHat } from './gear';
 import { Bust, StrangerBust } from './bust';
 

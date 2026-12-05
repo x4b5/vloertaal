@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Aynı gibi',
     sayAgain: 'Tekrar söyle',
     hearMine: 'Kendini dinle', // nieuw, nalezen // nagelezen AI 28 nov
+    speakCheckWords: 'Bütün kelimeleri söyledin mi?', // nieuw, nalezen
+    speakCheckColleague: 'İş arkadaşların seni anlar mıydı?', // nieuw, nalezen
     thenNow: 'O zaman ve şimdi', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'İlk denemen: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Birlikte söyle", // nieuw, nalezen // nagelezen AI 28 nov

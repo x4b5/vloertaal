@@ -1,18 +1,20 @@
 import type { JSX, ReactNode } from 'react';
-import { Arrow, CurveArrow, Move, PAL, Shade, Shine } from './kit';
+import { Arrow, CurveArrow, Move, PAL, Shade, Tick } from './kit';
+import { Bust } from './bust';
 
 /**
  * Word pictures, group 27 (keyed by id): the time words, in one picture language, the week
  * strip. A calendar sheet (red top, two rings) with one row of 7 days, Monday first. Under each
  * day a mark: a dot for a working day, a dash for the weekend. The weekend days (Saturday and
  * Sunday) always have their own warm tint, so you see where the week starts and ends.
- *  - de week: all 7 days filled in; het weekend: the last two.
- *  - maandag, zaterdag: only that one day filled in (and a little bigger).
+ *  - de week: all 7 days filled in, in one colour, a bracket under them; het weekend: the last two,
+ *    with a sun, and Bram, free (round 8, 5 December 2026: the three no longer differ by colour alone).
+ *  - maandag, zaterdag: only that one day filled in (and a little bigger); zaterdag ringed in red.
  *  - elke dag: a tick in every day.
- *  - tot en met: one bar from Monday up to and including Thursday, with an arrow.
+ *  - tot en met: one bar from Monday up to and including Thursday, with an arrow, a tick over Thursday.
  *  - volgende week / vorige week: two week rows; the sun marks today in this week, an arrow goes
  *    down to the next week or up to the last week, which is filled in.
- *  - overmorgen: three days: the sun on today, a jump over tomorrow, the third day filled in.
+ *  - overmorgen: three days on a sheet: the sun on today, a jump over tomorrow, the third day ringed.
  *  - de maand: a month sheet, 5 rows of 7 days, all filled in.
  * Each has its own look ("kalender/maandag", Word.look), so two of them can stand side by side
  * in a picture choice, but never next to another calendar page (the date, the roster, today):
@@ -146,18 +148,49 @@ function TwoWeeks({ next }: { next: boolean }) {
 }
 
 export default {
-  // "de week": the week — the week strip, all 7 days filled in (Monday to Friday blue, the
-  // weekend orange).
-  'w.week': () => <WeekSheet filled={() => true} />,
+  // "de week": the week — round 8 (5 December 2026): the week strip with all 7 days filled in, all
+  // in one colour (no working days and weekend apart), and one long bracket under all seven: one week.
+  'w.week': () => (
+    <g>
+      <Sheet y={26} h={70} />
+      {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+        <g key={i}>
+          <rect x={cellX(i)} y={ROW_Y} width={CW} height={ROW_H} rx="2.5" fill={FILL_SHADE} />
+          <rect x={cellX(i)} y={ROW_Y} width={CW} height={ROW_H - 3} rx="2.5" fill={FILL} />
+        </g>
+      ))}
+      <path d={`M${cellX(0)} 82V88H${cellX(6) + CW}V82M60 88V92`} fill="none" stroke={PAL.navy} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+    </g>
+  ),
 
-  // "het weekend": the weekend — the week strip, only Saturday and Sunday filled in.
-  'w.weekend': () => <WeekSheet filled={weekend} />,
+  // "het weekend": the weekend — round 8 (5 December 2026): the week strip at the top with the five
+  // working days grey and empty, and the last two orange, each with a sun; under them Bram, free,
+  // laughing.
+  'w.weekend': () => (
+    <g>
+      <Sheet y={14} h={44} />
+      {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={cellX(i)} y={30} width={CW} height={20} rx="2.5" fill={EMPTY} />)}
+      {[5, 6].map((i) => (
+        <g key={i}>
+          <rect x={cellX(i)} y={30} width={CW} height={20} rx="2.5" fill={FILL_WE_SHADE} />
+          <rect x={cellX(i)} y={30} width={CW} height={17} rx="2.5" fill={FILL_WE} />
+          <Sun cx={midX(i)} cy={38.5} r={3.4} />
+        </g>
+      ))}
+      <Bust who="bram" x={86} y={128} scale={0.58} expr="joy" squint />
+    </g>
+  ),
 
   // "maandag": Monday — the week strip, only the first day filled in.
   'w.maandag': () => <WeekSheet filled={(i) => i === 0} big={0} />,
 
-  // "zaterdag": Saturday — the week strip, only the sixth day (the first weekend day) filled in.
-  'w.zaterdag': () => <WeekSheet filled={(i) => i === 5} big={5} />,
+  // "zaterdag": Saturday — round 8 (5 December 2026): the week strip, all days empty, and the sixth day
+  // (the first weekend day) filled in and ringed with a thick red marker ring.
+  'w.zaterdag': () => (
+    <WeekSheet filled={(i) => i === 5} big={5}>
+      <ellipse cx={midX(5)} cy={ROW_Y + ROW_H / 2} rx={13} ry={23} fill="none" stroke={PAL.red} strokeWidth="3.4" />
+    </WeekSheet>
+  ),
 
   // "elke dag": every day — the week strip with a tick in every day.
   'w.elkedag': () => (
@@ -175,8 +208,8 @@ export default {
     />
   ),
 
-  // "tot en met": up to and including — one bar over Monday up to and including Thursday (the
-  // last day counts too), with an arrow in it that stops at the end of Thursday.
+  // "tot en met": up to and including — one bar over Monday up to and including Thursday: it fills
+  // Thursday right to its end (the last day counts too), an arrow in it, and a tick over Thursday.
   // On the intro card the bar with its arrow grows from Monday up to the end of Thursday.
   // Once and slowly (time passes: it happens once).
   'w.totenmet': () => (
@@ -186,6 +219,7 @@ export default {
         <rect x={cellX(0) - 1} y={ROW_Y - 2} width={cellX(3) + CW + 2 - cellX(0)} height={ROW_H + 1} rx="4" fill={FILL} />
         <Arrow from={[cellX(0) + 4, ROW_Y + ROW_H / 2]} to={[cellX(3) + CW - 1.5, ROW_Y + ROW_H / 2]} color={PAL.white} width={4} head={7} />
       </Move>
+      <Tick x={midX(3)} y={18} r={10} />
     </WeekSheet>
   ),
 
@@ -197,24 +231,23 @@ export default {
   // before, filled in.
   'w.vorigeweek': () => <TwoWeeks next={false} />,
 
-  // "overmorgen": the day after tomorrow — three days: the sun on today, an arrow jumps over
-  // tomorrow to the third day, filled in.
+  // "overmorgen": the day after tomorrow — round 8 (5 December 2026): a calendar sheet with three big
+  // days: today with the sun, tomorrow empty, and the third day filled in and ringed with a red marker
+  // ring; an arrow jumps from today over tomorrow to it.
   'w.overmorgen': () => {
-    const tile = (x: number, fill: string, shade: string) => (
-      <g>
-        <rect x={x} y="58" width="28" height="40" rx="6" fill={shade} />
-        <rect x={x} y="54" width="28" height="40" rx="6" fill={fill} />
-      </g>
-    );
+    const xs = [16, 46, 76];
     return (
       <g>
-        {tile(10, PAL.white, PAL.paperShade)}
-        {tile(46, PAL.white, PAL.paperShade)}
-        <rect x="52" y="66" width="16" height="16" rx="3" fill={EMPTY} />
-        {tile(82, FILL, FILL_SHADE)}
-        <Shine d="M86 64Q86 59 91 58" opacity={0.55} width={3} />
-        <Sun cx={24} cy={74} r={7.5} />
-        <CurveArrow from={[26, 46]} to={[94, 44]} bend={26} color={PAL.navy} width={6} head={10} />
+        <Sheet y={34} h={70} />
+        {xs.map((x, k) => (
+          <g key={x}>
+            <rect x={x} y="56" width="28" height="36" rx="3" fill={k === 2 ? FILL_SHADE : EMPTY} />
+            <rect x={x} y="56" width="28" height={k === 2 ? 33 : 36} rx="3" fill={k === 2 ? FILL : EMPTY} />
+          </g>
+        ))}
+        <Sun cx={30} cy={74} r={7} />
+        <ellipse cx="90" cy="74" rx="19" ry="24" fill="none" stroke={PAL.red} strokeWidth="3.4" />
+        <CurveArrow from={[28, 30]} to={[88, 28]} bend={20} color={PAL.navy} width={6} head={10} />
       </g>
     );
   },

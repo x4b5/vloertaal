@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL, Shade, Shine, r1 } from './kit';
+import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
 
 /**
  * Word pictures, group 55 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -156,28 +156,30 @@ export default {
     </g>
   ),
 
-  // "de rei": the straightedge — a long aluminium bar laid flat across a freshly plastered wall:
-  // below it the plaster is smooth, above it still rough with lumps; an arrow: it is pulled up.
+  // "de rei": the straightedge — two hands pull a long aluminium bar up a freshly plastered wall: below and
+  // behind the bar the plaster is smooth, above it still rough with lumps; an arrow: it goes up.
   // On the intro card the bar is pulled up the wall to where it is drawn.
   'w.rei': () => (
     <g>
       {/* The wall: plaster, its right edge a shade darker */}
-      <rect x="14" y="14" width="92" height="92" rx="4" fill={PLASTER} />
-      <rect x="98" y="14" width="8" height="92" rx="3" fill={PLASTER_DARK} />
+      <rect x="14" y="14" width="92" height="92" rx="2" fill={PLASTER} />
+      <rect x="98" y="14" width="8" height="92" rx="2" fill={PLASTER_DARK} />
       {/* Rough plaster above the bar */}
-      {[[26, 30, 7], [46, 24, 5], [64, 33, 8], [86, 26, 6], [36, 44, 6], [78, 46, 5]].map(([cx, cy, r]) => (
+      {[[26, 26, 7], [46, 20, 5], [64, 28, 8], [86, 22, 6], [36, 38, 6], [78, 40, 5]].map(([cx, cy, r]) => (
         <ellipse key={`${cx}-${cy}`} cx={cx} cy={cy} rx={r} ry={r * 0.7} fill={PLASTER_DARK} />
       ))}
-      {/* The bar: top face, front face, end face, a heap of plaster it pushes in front of it */}
       <Move kind="slow" dy={26}>
-        <path d="M22 56Q60 49 98 56L98 58L22 58Z" fill={PLASTER_DARK} />
-        <path d="M8 58H104L112 52H16Z" fill={PAL.mist} />
-        <rect x="8" y="58" width="96" height="13" fill={PAL.steel} />
-        <path d="M104 58L112 52V65L104 71Z" fill={PAL.slate} />
-        <path d="M14 61.5H60" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity="0.6" />
+        {/* The heap of plaster it pushes in front of it, the bar */}
+        <path d="M22 50Q60 43 98 50L98 52L22 52Z" fill={PLASTER_DARK} />
+        <path d="M8 52H104L112 46H16Z" fill={PAL.mist} />
+        <rect x="8" y="52" width="96" height="13" fill={PAL.steel} />
+        <path d="M104 52L112 46V59L104 65Z" fill={PAL.slate} />
+        <path d="M14 55.5H60" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity="0.6" />
+        {/* Two fists round the bar */}
+        <Hand pose="grip" x={30} y={67.5} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={70} />
+        <Hand pose="grip" x={84} y={67.5} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={70} mirror />
       </Move>
-      {/* Upward arrow: the bar goes up the wall */}
-      <Arrow from={[60, 96]} to={[60, 78]} color={PAL.orange} width={6} head={10} />
+      <Arrow from={[57, 104]} to={[57, 84]} color={PAL.orange} width={6} head={10} />
     </g>
   ),
 

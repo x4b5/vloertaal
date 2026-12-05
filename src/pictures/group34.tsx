@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Calendar, CurveArrow, ExclaimMark, Ground, PAL, Shade, Shine } from './kit';
+import { Arrow, Calendar, CurveArrow, ExclaimMark, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { StrangerBust } from './bust';
 
 /**
  * Memory pictures (Word.picture 'hook'), group 34. See docs/tekenstijl.md ("Geheugenplaatjes").
@@ -85,14 +86,16 @@ function House({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 }
 
 export default {
-  // "de huur": the rent — a house, a calendar (every month) and a coin going to the house.
+  // "de huur": the rent — a house, and in front of it the landlord (the faceless stranger, not one of the
+  // cast) holding out his open hand; a coin drops into it: you pay him for living in the house.
   'w.huur': () => (
     <g>
-      <Ground cx={40} cy={105} rx={34} ry={4} />
-      <House x={40} y={104} s={1.3} />
-      <Calendar x={70} y={20} w={40} h={40} mark={2} />
-      <Coin cx={96} cy={88} r={13} />
-      <Arrow from={[82, 90]} to={[70, 90]} color={PAL.sky} width={6} head={10} />
+      <Ground cx={34} cy={105} rx={30} ry={4} />
+      <House x={34} y={104} s={1.3} />
+      <StrangerBust x={90} y={124} scale={0.52} />
+      <Hand pose="side" x={94} y={100} rotate={-90} scale={0.5} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={14} />
+      <Coin cx={72} cy={88} r={8} />
+      <path d="M72 68V76M66 70L68 77M78 70L76 77" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
     </g>
   ),
 
@@ -142,11 +145,19 @@ export default {
     </g>
   ),
 
-  // "bruto": gross — the whole, tall stack of coins (before anything goes off).
+  // "bruto": gross — the payslip with its top amount (the gross wage) marked in yellow, and next to it the
+  // whole tall stack of coins that amount stands for, before anything goes off (an arrow from the line
+  // to the stack). "netto" is the shorter stack.
   'w.bruto': () => (
     <g>
-      <Ground cx={60} cy={106} rx={34} ry={4} />
-      <CoinStack cx={60} base={106} n={11} rx={22} />
+      <rect x="8" y="16" width="50" height="80" rx="2" fill={PAL.paperShade} transform="translate(0 3)" />
+      <rect x="8" y="16" width="50" height="80" rx="2" fill={PAL.paper} />
+      <rect x="12" y="23" width="42" height="12" rx="1.5" fill={PAL.yellowLight} />
+      <path d="M16 29H50" stroke={PAL.ink} strokeWidth="4.4" strokeLinecap="round" />
+      <path d="M16 48H42M16 60H38M16 72H44" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
+      <Ground cx={86} cy={106} rx={24} ry={4} />
+      <CoinStack cx={86} base={106} n={11} rx={18} />
+      <CurveArrow from={[56, 22]} to={[76, 18]} bend={-6} color={PAL.sky} width={4.4} head={8} />
     </g>
   ),
 

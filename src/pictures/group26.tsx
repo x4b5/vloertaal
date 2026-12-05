@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
 import { Arrow, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
-import { Bust } from './bust';
+import { Bust, StrangerBust } from './bust';
 
 /**
  * Word pictures, group 26 (keyed by id): words that were "abstract" (picture: false) but are
@@ -120,12 +120,13 @@ function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
 }
 
 export default {
-  // "het hoofd": the head — Henk, his hand pressed to his forehead, his face tight with pain,
-  // red lines above his head (front view, close up: unlike the back and the belly)
+  // "het hoofd": the head — Henk from the front, calm, his head in a light ring and a blue arrow pointing
+  // at it: this part of the body (no pain lines: that would be "hoofdpijn").
   'w.hoofd': () => (
     <g>
-      <Bust who="henk" x={62} y={128} scale={0.98} emotion="pain" arms="forehead" bold />
-      <Motion x={64} y={16} dir={-90} spread={100} n={3} len={6} gap={4} color={PAL.red} width={3.8} />
+      <circle cx="56" cy="54" r="34" fill={PAL.ice} opacity=".45" />
+      <Bust who="henk" x={56} y={136} scale={0.98} expr="neutral" bold />
+      <Arrow from={[112, 14]} to={[88, 36]} color={PAL.sky} width={7} head={12} />
     </g>
   ),
 
@@ -297,24 +298,21 @@ export default {
   ),
 
 
-  // "de rechter": the judge — Amina in the black gown with the white bands (the Dutch judge's
-  // toga and bef), behind a table with a case file on it. No gavel: Dutch judges don't use one.
+  // "de rechter": the judge — a man we do not know (the faceless stranger, not one of the cast) in the
+  // black gown with the white bands (the Dutch judge's toga and bef), behind a table with a case file on
+  // it. No gavel: Dutch judges don't use one.
   'w.rechter': () => (
     <g>
+      <StrangerBust x={60} y={104} scale={0.78} />
       <g transform="translate(60 104) scale(0.78) translate(-60 -134)">
-        {/* Gown */}
-        {/* A step lighter than slate, so the gown keeps its shape on the dark card */}
-        <path d="M14 152C14 108 34 95 60 95C86 95 106 108 106 152Z" fill={GOWN} />
+        {/* The gown over his suit, a step lighter than slate, so it keeps its shape on the dark card */}
+        <path d="M14 152C14 108 34 97 52 96L60 104L68 96C86 97 106 108 106 152Z" fill={GOWN} stroke={PAL.steelDark} strokeWidth="2.6" paintOrder="stroke" />
         <path d="M22 140C22 120 30 108 42 102" fill="none" stroke={PAL.white} strokeWidth="4" strokeLinecap="round" opacity=".3" />
         <path d="M86 100C99 108 106 124 106 152H86C88 132 88 114 86 100Z" fill={PAL.slateDark} />
-        {/* Velvet front edges */}
-        <path d="M46 98L52 152M74 98L68 152" stroke={PAL.slateDark} strokeWidth="7" strokeLinecap="round" />
-        {/* Headscarf drape, then the white bands (short, so they show above the table) */}
-        <path d="M36 92L43 96H77L84 92L86 105H34Z" fill={PAL.purple} />
-        <path d="M78 96L84 92L86 105H80Z" fill={PAL.purpleShade} />
-        <path d="M52 100H68L67 122Q60 125 53 122Z" fill={PAL.white} />
-        <path d="M60 101V123" stroke={PAL.paperShade} strokeWidth="2.2" />
-        <CastHead who="amina" expr="neutral" bold />
+        {/* Velvet front edges and the white bands */}
+        <path d="M46 99L52 152M74 99L68 152" stroke={PAL.slateDark} strokeWidth="7" strokeLinecap="round" />
+        <path d="M53 101H67L66 122Q60 125 54 122Z" fill={PAL.white} />
+        <path d="M60 102V123" stroke={PAL.paperShade} strokeWidth="2.2" />
       </g>
       {/* The table in front, with the case file on it */}
       <rect x="8" y="104" width="104" height="18" rx="2" fill={PAL.cardShade} />

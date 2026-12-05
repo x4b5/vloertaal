@@ -68,8 +68,6 @@ function OnBust({ x, y, scale, children }: { x: number; y: number; scale: number
   return <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`}>{children}</g>;
 }
 
-const COAT = PAL.steel;
-const COAT_SHADE = '#6d7882';
 /** The guard's jacket: a step lighter than slate, so it also shows on the dark card. */
 const GUARD = '#506170';
 
@@ -206,21 +204,41 @@ export default {
    * l.shoptrouble: difficult moments
    * ------------------------------------------------------------------------------------- */
 
-  // "de bedrijfsleider": the store manager — Amina with a name badge, holding up the key of the shop.
+  // "de bedrijfsleider": the store manager (round 8, 5 December 2026) — Amina in the shop: shelves
+  // with goods behind her, a small till to one side; she holds a clipboard with a list she checks,
+  // and wears a yellow star badge on her chest (the one in charge). Before, a big yellow key: it
+  // read as "the key" or "the caretaker".
   'w.bedrijfsleider': () => (
-    <g>
-      <Bust who="amina" x={49} y={122} scale={0.82} expr="pleased" />
-      <OnBust x={49} y={122} scale={0.82}>
-        <rect x="64" y="113" width="22" height="15" rx="2.5" fill={PAL.paperShade} />
-        <rect x="64" y="111" width="22" height="15" rx="2.5" fill={PAL.white} />
-        <rect x="64" y="111" width="22" height="5" rx="2" fill={PAL.red} />
-        <path d="M68 120.5H82" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The shop behind her: a shelf unit with goods, the till on the right */}
+      <rect x="4" y="10" width="54" height="70" rx="2" fill={PAL.mist} />
+      <ShelfBoard x={2} y={34} w={58} strips={2} />
+      <ShelfBoard x={2} y={62} w={58} strips={2} />
+      <Tin x={8} y={16} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
+      <Tin x={21} y={16} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
+      <Tin x={8} y={44} w={11} h={17} />
+      <Tin x={21} y={44} w={11} h={17} />
+      <rect x="88" y="52" width="28" height="24" rx="2" fill={PAL.slate} />
+      <rect x="92" y="38" width="18" height="12" rx="1.6" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" />
+      <rect x="95" y="41" width="12" height="6" rx="1" fill={PAL.lime} />
+      <Bust who="amina" x={52} y={122} scale={0.8} expr="pleased" />
+      <OnBust x={52} y={122} scale={0.8}>
+        {/* The star badge on her chest */}
+        <polygon points="40,104 43,110.5 50,111 44.6,115.4 46.4,122 40,118.2 33.6,122 35.4,115.4 30,111 37,110.5" fill={PAL.yellow} stroke={PAL.yellowShade} strokeWidth="1.4" />
       </OnBust>
-      {/* The key, held up by its bow between finger and thumb (5 December 2026, pose "pinch") */}
-      <path d="M97 22V68M97 28H106M97 38H104" stroke={PAL.yellowShade} strokeWidth="6" strokeLinecap="round" />
-      <path d="M97 22V68M97 27H105M97 37H103" stroke={PAL.yellow} strokeWidth="5" strokeLinecap="round" />
-      <circle cx="97" cy="79" r="9.5" fill="none" stroke={PAL.yellow} strokeWidth="6.4" />
-      <Hand pose="pinch" x={86.7} y={108.7} rotate={6} scale={0.8} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
+      {/* The clipboard she holds up, a list of tick boxes on it */}
+      <g transform="rotate(8 86 88)">
+        <rect x="70" y="66" width="32" height="42" rx="2" fill={PAL.wood} />
+        <rect x="73" y="70" width="26" height="35" rx="1" fill={PAL.white} />
+        <rect x="79" y="64" width="14" height="6" rx="1.4" fill={PAL.steelDark} />
+        <g fill={PAL.green}>
+          <rect x="76" y="75" width="5" height="5" rx="1" />
+          <rect x="76" y="84" width="5" height="5" rx="1" />
+        </g>
+        <rect x="76" y="93" width="5" height="5" rx="1" fill={PAL.paperShade} />
+        <path d="M84 77.5H95M84 86.5H95M84 95.5H93" stroke={PAL.line} strokeWidth="2" />
+      </g>
+      <Hand pose="side" x={70} y={104} rotate={-80} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 
@@ -280,25 +298,41 @@ export default {
   },
 
 
-  // "stelen": to steal — a hand takes a tin off a shop shelf; a red cross: this is not allowed.
-  // On the intro card the hand reaches in to the tin, then the cross.
-  // Once and slowly (one tin is taken: it happens once).
-  'w.stelen': () => (
-    <g>
-      <rect x="10" y="30" width="64" height="62" rx="3" fill={PAL.mist} />
-      <Tin x={15} y={56} w={16} h={24} color={PAL.blue} shade={PAL.blueShade} />
-      <Tin x={34} y={56} w={16} h={24} color={PAL.blue} shade={PAL.blueShade} />
-      <ShelfBoard x={8} y={80} w={68} strips={3} />
-      <Tin x={64} y={50} w={17} h={25} />
-      <Move kind="from" dx={20} dy={20} once>
-        {/* The fist round the tin (5 December 2026, pose "grip"), the arm from the right */}
-        <Hand pose="grip" x={82.4} y={65} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={[COAT, COAT_SHADE]} mirror />
-      </Move>
-      <Move kind="show">
-        <Cross x={90} y={28} r={17} />
-      </Move>
-    </g>
-  ),
+  // "stelen": to steal (round 8, 5 December 2026) — in the shop the faceless stranger in his dark
+  // coat stands at the shelf and slides a red tin into his coat pocket, his eyes to the side (is
+  // anyone looking?); up in the corner a camera watches him. Before, a hand took a tin under a red cross:
+  // it read as "do not touch".
+  // On the intro card the tin slides down into the pocket, once and slowly (it happens once).
+  'w.stelen': () => {
+    const thief = <Figure who="stranger" x={72} y={105} s={0.98} step={0.15} left expr="neutral" gaze={[-1, 0]} far={[[-14, -58], [-12, -47]]} />;
+    return (
+      <g strokeLinejoin="round" strokeLinecap="round">
+        <Ground cx={60} cy={105} rx={52} ry={4} />
+        {/* The shelf unit with tins */}
+        <rect x="4" y="16" width="44" height="89" rx="2" fill={PAL.mist} />
+        <Tin x={8} y={26} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
+        <Tin x={21} y={26} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
+        <ShelfBoard x={2} y={43} w={48} strips={2} />
+        <Tin x={8} y={56} w={11} h={17} />
+        <ShelfBoard x={2} y={73} w={48} strips={2} />
+        {/* The camera up in the corner, looking down at him */}
+        <path d="M114 8V18H106" fill="none" stroke={PAL.steelDark} strokeWidth="3" />
+        <g transform="rotate(32 100 20)">
+          <rect x="86" y="14" width="22" height="11" rx="2" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
+          <rect x="82" y="16" width="5" height="7" rx="1" fill={PAL.slateDark} />
+        </g>
+        <circle cx="103" cy="23" r="2" fill={PAL.red} />
+        {/* The thief, rimmed for the dark card */}
+        <g stroke={PAL.steel} strokeWidth="3.2">{thief}</g>
+        {thief}
+        {/* The tin going into his pocket, the pocket's flap over it */}
+        <Move kind="from" dy={-16} once>
+          <Tin x={75} y={53} w={11} h={16} />
+        </Move>
+        <rect x="72" y="64" width="16" height="9" rx="1.6" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
+      </g>
+    );
+  },
 
   // "schreeuwen": to shout — Jada with her mouth wide open; three big red jagged lines come out.
   // On the intro card the jagged lines shoot out from her mouth.

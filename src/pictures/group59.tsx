@@ -55,7 +55,6 @@ function Cube({ P, x0, x1, y0, y1, z0, z1, front, side, top }: {
 }
 
 const CLAY = { front: PAL.clay, side: PAL.clayShade, top: PAL.clayLight };
-const STEEL = { front: PAL.steel, side: PAL.slate, top: PAL.mist };
 
 /** The mortar joints on the front of a wall from x0 to x1, courses of 12 high, half-brick bond. */
 function joints(P: Proj, x0: number, x1: number, rows: number) {
@@ -191,8 +190,9 @@ export default {
   },
 
 
-  // "het profiel": the corner profile — one tall grey steel post at the end of a low brick wall, a
-  // mark on the post at every joint of the wall.
+  // "het profiel": the corner profile — one tall blue post (a strong colour, so it stands out from the
+  // wall) at the end of a low brick wall, a mark on the post at every joint of the wall, and the orange
+  // mason's line tied to it at the next course, pulled along the wall.
   'w.profiel': () => {
     const P = view(76, 104);
     const marks = Array.from({ length: 6 }, (_, i) => {
@@ -206,14 +206,29 @@ export default {
         <Cube P={P} x0={-60} x1={0} y0={0} y1={48} z0={0} z1={22} {...CLAY} />
         <path d={joints(P, -60, 0, 4)} fill="none" stroke={PAL.clayShade} strokeWidth="1.6" strokeLinecap="round" />
         {/* The post, much taller than the wall */}
-        <Cube P={P} x0={0} x1={12} y0={0} y1={84} z0={0} z1={12} {...STEEL} />
-        <path d={marks} stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
+        <Cube P={P} x0={0} x1={12} y0={0} y1={84} z0={0} z1={12} front={PAL.sky} side={PAL.skyShade} top={PAL.ice} />
+        <path d={marks} stroke={PAL.navy} strokeWidth="2" strokeLinecap="round" />
+        {/* The mason's line tied to the post at the next course, pulled along the wall */}
+        {bar(P(-60, 54, 0), P(0, 54, 0), 2.4, PAL.orange)}
+        {bar(P(-1, 52, 0), P(-1, 57, 0), 3.4, PAL.orange)}
       </g>
     );
   },
 
-  // "de kop": the header — one brick seen end-on, its short end towards us, an arrow pointing at it.
-  'w.kop': () => <FacingBrick facing="end" />,
+  // "de kop": the header — one brick seen end-on, its long side going back into the picture: the short
+  // end towards us is the kop, in a lighter tint and ringed in blue, and a blue arrow points straight at it.
+  'w.kop': () => {
+    const P = view(36, 92, 0.45, 0.55);
+    const [w, h, d] = [40, 26, 66];
+    return (
+      <g>
+        {poly([P(0, 0, 0), P(w, 0, 0), P(w, 0, d), P(0, 0, d)].map(([x, y]) => [x + 3, y + 4] as Pt), '#000', 0.14)}
+        <Cube P={P} x0={0} x1={w} y0={0} y1={h} z0={0} z1={d} front={PAL.orangeLight} side={PAL.clayShade} top={PAL.clay} />
+        <path d={`M${P(0, 0, 0).join(' ')}L${P(w, 0, 0).join(' ')}L${P(w, h, 0).join(' ')}L${P(0, h, 0).join(' ')}Z`} fill="none" stroke={PAL.sky} strokeWidth="3" strokeLinejoin="round" />
+        <Arrow from={[6, 79]} to={[30, 79]} color={PAL.sky} width={7} head={11} />
+      </g>
+    );
+  },
 
   // "de strek": the stretcher — one brick from the side, its long side towards us, an arrow at it.
   'w.strek': () => <FacingBrick facing="side" />,

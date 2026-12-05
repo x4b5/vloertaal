@@ -1,11 +1,13 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Clock, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
-import { Bust } from './bust';
+import { Arrow, Box, Bubble, Calendar, Clock, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
+import { Bust, Figure } from './bust';
 import { Pose } from './poses';
 
 /**
  * Word pictures, group 16 (keyed by id): "Uitdrukkingen en gezegden" (src/content/sayings.ts).
- * A saying is drawn as what its words say literally (the funny picture), not what it means:
+ * A saying is drawn as what its words say literally (the funny picture), not what it means (since
+ * round 8, 5 December 2026, the ones the review found unreadable that way draw the meaning as a scene
+ * with the cast: w.mouwen, w.handje, w.bakker, w.tandvlees, w.blad, w.pijpenstelen, zg.haast, zg.eindjes):
  *  - w.*: the twelve sayings taught as words in the unit u.sayings;
  *  - zg.*: the sayings of the "Zo zeggen ze het" card in later lessons (lessonSayings).
  * See docs/tekenstijl.md and ./kit.tsx.
@@ -109,26 +111,34 @@ export default {
     </g>
   ),
 
-  // "de handen uit de mouwen": the hands out of the sleeves (get to work) — two hands come up
-  // out of rolled-up blue work sleeves, ready to start.
+  // "de handen uit de mouwen": the hands out of the sleeves (to get going, work hard) — round 8
+  // (5 December 2026), the meaning as a scene: Bram, ready to start, rolls up the sleeve of his raised
+  // forearm (an arrow along it shows the sleeve going up); beside him the stack of work waiting.
   'w.mouwen': () => (
     <g>
-      <RolledArm x={34} y={60} rotate={-10} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueLight, PAL.blue]} />
-      <RolledArm x={86} y={60} rotate={10} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueLight, PAL.blue]} mirror />
-      <Sparkle x={60} y={30} r={8} />
+      <Ground cx={92} cy={105} rx={20} ry={3.6} />
+      <Box x={76} y={80} w={26} h={24} depth={8} />
+      <Box x={78} y={58} w={24} h={22} depth={8} />
+      <Bust who="bram" x={40} y={126} scale={0.66} expr="pleased" />
+      <g transform="translate(70 62) scale(0.6) translate(-70 -62)">
+        <RolledArm x={70} y={62} rotate={14} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueLight, PAL.blue]} mirror />
+      </g>
+      <Arrow from={[58, 58]} to={[62, 36]} color={PAL.sky} width={5} head={9} />
     </g>
   ),
 
-  // "een handje helpen": to help with a little hand — a small hand holds up a big box from below; up it goes.
-  // On the intro card: the little hand lifts the big box up from below.
-  // Once and slowly (the box goes up: it happens once).
+  // "een handje helpen": to lend a little hand (to help a bit) — round 8 (5 December 2026): Bram lifts
+  // a big box with both hands, and Jada, beside him, puts one hand under its other corner: up it goes.
+  // On the intro card: the box and the hands under it go up. Once and slowly (the box goes up: it happens once).
   'w.handje': () => (
     <g>
-      <Move kind="from" dy={22} once>
-        <Box x={18} y={30} w={58} h={38} depth={16} />
-        <Hand pose="open" x={50} y={108} scale={0.8} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} />
+      <Ground cx={64} cy={105} rx={46} ry={4} />
+      <Move kind="from" dy={16} once>
+        <Box x={44} y={46} w={34} h={22} depth={10} />
       </Move>
-      <Arrow from={[98, 96]} to={[98, 56]} color={PAL.sky} width={7} head={11} />
+      <Figure who="bram" x={30} y={104} s={0.94} step={0.2} expr="neutral" near={[[18, -58], [28, -62]]} far={[[6, -58], [20, -64]]} />
+      <Figure who="jada" x={100} y={104} s={0.88} step={0.2} left expr="pleased" near={[[16, -58], [22, -62]]} />
+      <Arrow from={[60, 38]} to={[60, 8]} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 
@@ -154,27 +164,13 @@ export default {
   ),
 
 
-  // "voor de bakker": for the baker (done, sorted) — a golden loaf wearing a baker's hat.
+  // "voor de bakker": for the baker (done, sorted) — round 8 (5 December 2026), the meaning as a scene:
+  // Bram stands with his arms folded and a satisfied smile, and a big tick beside him: that is sorted.
+  // (Before: a loaf with a baker's hat, which read as "de bakkerij".)
   'w.bakker': () => (
     <g>
-      <Ground cx={60} cy={104} rx={44} ry={5} />
-      {/* Baker's hat */}
-      <g>
-        <circle cx="44" cy="31" r="12" fill={PAL.white} />
-        <circle cx="76" cy="31" r="12" fill={PAL.paperShade} />
-        <circle cx="60" cy="24" r="14" fill={PAL.white} />
-        <rect x="40" y="34" width="40" height="22" rx="3" fill={PAL.white} />
-        <rect x="64" y="34" width="16" height="22" rx="3" fill={PAL.paperShade} />
-        <path d="M44 46H76" stroke={PAL.mist} strokeWidth="2" strokeLinecap="round" />
-      </g>
-      {/* The loaf */}
-      <Shade color={PAL.cardDark} opacity={0.8} at={[96, 92, 34, 22]}>
-        <path d="M14 88Q14 54 60 52Q106 54 106 88Q106 102 92 102H28Q14 102 14 88Z" fill={PAL.card} />
-      </Shade>
-      <g stroke="#f0c48a" strokeWidth="5" strokeLinecap="round">
-        <path d="M30 76L40 66M50 76L60 64M70 76L80 66M88 80L95 72" />
-      </g>
-      <Shine d="M22 80Q24 66 36 60" width={3.5} opacity={0.5} />
+      <Bust who="bram" x={46} y={124} scale={0.74} expr="pleased" arms="crossed" />
+      <Tick x={94} y={36} r={18} />
     </g>
   ),
 
@@ -210,27 +206,19 @@ export default {
     </g>
   ),
 
-  // "op je tandvlees lopen": to walk on your gums (very tired) — a tooth in its pink gum,
-  // walking on two little legs, a drop of sweat.
+  // "op je tandvlees lopen": to walk on your gums (to be worn out) — round 8 (5 December 2026), the
+  // meaning as a scene: Jada drags herself along, bent forward, her arms hanging, her head down, a
+  // short dragging step, sweat drops round her head.
   'w.tandvlees': () => (
     <g>
-      <Ground cx={60} cy={104} rx={30} ry={4} />
-      {/* Legs and shoes */}
-      <path d="M50 76L42 98M70 76L80 96" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      <path d="M34 100Q34 94 42 94Q48 95 48 101Z" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M78 98Q78 92 86 92Q92 93 92 99Z" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="2" strokeLinejoin="round" />
-      {/* The tooth: a grey depth edge so it shows on a white card */}
-      <path d="M34 30Q34 12 48 14Q55 16 60 20Q65 16 72 14Q86 12 86 30L83 66H37Z" fill={PAL.mist} transform="translate(2 3)" />
-      <Shade color={PAL.paperShade} opacity={1} at={[90, 40, 16, 40]}>
-        <path d="M34 30Q34 12 48 14Q55 16 60 20Q65 16 72 14Q86 12 86 30L83 66H37Z" fill={PAL.paper} />
-      </Shade>
-      <Shine d="M40 34Q40 24 47 21" width={3.5} opacity={0.9} />
-      {/* The gum */}
-      <Shade color={PAL.blush} opacity={0.9} at={[96, 76, 18, 16]}>
-        <path d="M28 66Q28 58 38 58Q48 62 60 62Q72 62 82 58Q92 58 92 66Q92 80 76 80H44Q28 80 28 66Z" fill={PAL.redLight} />
-      </Shade>
-      <path d="M100 26Q106 36 106 40A6 6 0 0 1 94 40Q94 36 100 26Z" fill={PAL.ice} />
-      <Motion x={30} y={44} dir={180} spread={40} n={3} len={8} gap={0} color={PAL.line} width={3.2} />
+      <Ground cx={58} cy={105} rx={34} ry={4} />
+      <Pose who="jada" x={54} y={64} s={1.02} lean={24} tilt={18} emotion="sad"
+        near={[[8, 20], [9, 40.5]]} far={[[-2, 21], [-8, 39]]} farFoot={14}
+        nearArm={[[20, -8], [24, 10]]} farArm={[[12, -8], [16, 10]]} />
+      <path d="M92 28Q96 34 96 36A4 4 0 0 1 88 36Q88 34 92 28Z" fill={PAL.ice} />
+      <path d="M100 42Q103 46.6 103 48A3 3 0 0 1 97 48Q97 46.6 100 42Z" fill={PAL.ice} />
+      <path d="M66 14Q69 18.6 69 20A3 3 0 0 1 63 20Q63 18.6 66 14Z" fill={PAL.ice} />
+      <Motion x={22} y={92} dir={180} spread={30} n={2} len={8} gap={4} color={PAL.line} width={3} />
     </g>
   ),
 
@@ -256,40 +244,42 @@ export default {
     </g>
   ),
 
-  // "geen blad voor de mond nemen": to put no leaf in front of your mouth (to say honestly
-  // what you think) — Henk speaks freely; the leaf next to his mouth is crossed out.
+  // "geen blad voor de mond nemen": to put no leaf in front of your mouth (to say honestly what you
+  // think) — round 8 (5 December 2026), the meaning as a scene: Henk speaks out, his index finger up as
+  // he makes his point, an exclamation mark in his speech bubble.
   'w.blad': () => (
     <g>
-      <Bust who="henk" x={44} y={122} scale={0.72} talk bold />
-      <path d="M72 66Q72 32 106 26Q108 62 72 66Z" fill={PAL.leaf} />
-      <path d="M72 66Q86 50 100 34" fill="none" stroke={PAL.leafShade} strokeWidth="2.4" strokeLinecap="round" />
-      <path d="M72 66L66 72" stroke={PAL.leafShade} strokeWidth="3" strokeLinecap="round" />
-      <Cross x={96} y={70} r={13} />
+      <Bust who="henk" x={42} y={124} scale={0.72} talk bold />
+      <Hand pose="point" x={82} y={112} rotate={8} scale={0.58} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
+      <Bubble x={70} y={8} w={40} h={36} tail="left">
+        <ExclaimMark x={90} y={26} size={26} />
+      </Bubble>
     </g>
   ),
 
-  // "het regent pijpenstelen": it rains pipe stems (it rains very hard) — a grey cloud
-  // dropping straight sticks.
-  // On the intro card: the rain falls out of the cloud (three rounds: it keeps raining). The drops are
+  // "het regent pijpenstelen": it rains pipe stems (it rains very hard) — round 8 (5 December 2026),
+  // the meaning: dense blue streaks of rain pour from a dark cloud onto Bram, who stands under it with
+  // his shoulders up, wet and unhappy.
+  // On the intro card: the rain falls out of the cloud (three rounds: it keeps raining). The streaks are
   // drawn under the cloud, so they come out from behind it.
   'w.pijpenstelen': () => (
     <g>
+      <Bust who="bram" x={60} y={128} scale={0.6} emotion="sad" />
       <Move kind="from" dy={-26}>
-        {[[30, 62, 24], [46, 74, 26], [62, 60, 26], [78, 76, 24], [94, 62, 24], [38, 92, 14], [70, 94, 13]].map(([x, y, h]) => (
-          <g key={`${x}-${y}`}>
-            <rect x={x - 3} y={y} width="6" height={h} rx="3" fill={PAL.card} />
-            <rect x={x} y={y} width="3" height={h} rx="1.5" fill={PAL.cardDark} />
-          </g>
-        ))}
+        <g stroke={PAL.sky} strokeWidth="3" strokeLinecap="round">
+          {[14, 24, 34, 44, 54, 64, 74, 84, 94, 104].map((x, i) => (
+            <path key={x} d={`M${x + 4} ${40 + (i % 2) * 8}L${x} ${66 + (i % 2) * 8}M${x - 2} ${80 + (i % 3) * 4}L${x - 5} ${100 + (i % 3) * 4}`} />
+          ))}
+        </g>
       </Move>
       <g>
-        <circle cx="40" cy="34" r="16" fill={PAL.steel} />
-        <circle cx="62" cy="26" r="19" fill={PAL.steel} />
-        <circle cx="84" cy="36" r="15" fill={PAL.steel} />
-        <rect x="22" y="34" width="78" height="20" rx="10" fill={PAL.steel} />
-        <rect x="26" y="46" width="70" height="8" rx="4" fill={PAL.slate} />
+        <circle cx="38" cy="28" r="15" fill={PAL.slate} />
+        <circle cx="62" cy="20" r="18" fill={PAL.slate} />
+        <circle cx="84" cy="30" r="14" fill={PAL.slate} />
+        <rect x="18" y="28" width="86" height="18" rx="4" fill={PAL.slate} />
+        <rect x="20" y="40" width="82" height="6" rx="2" fill={PAL.slateDark} />
       </g>
-      <Shine d="M30 32Q32 24 40 21" width={3.5} opacity={0.45} />
+      <Shine d="M28 26Q30 18 38 15" color={PAL.steel} width={3.5} opacity={0.8} />
     </g>
   ),
 
@@ -458,19 +448,26 @@ export default {
     </g>
   ),
 
-  // "haastige spoed is zelden goed": hasty speed is rarely good — an alarm clock running on
-  // two legs, speed lines behind it, a drop of sweat.
+  // "haastige spoed is zelden goed": hasty speed is rarely good — round 8 (5 December 2026), the
+  // meaning as a scene: Bram runs with a box in his arms, and the box from the top of his load tumbles
+  // off behind him; a small clock over him (he is in a hurry).
   'zg.haast': () => (
     <g>
-      <Ground cx={64} cy={104} rx={30} ry={4} />
-      <path d="M58 78L46 98M72 78L88 92" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      <path d="M38 101Q38 95 46 95Q52 96 52 102Z" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M86 96Q86 90 94 90Q100 91 100 97Z" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="2" strokeLinejoin="round" />
-      <g transform="rotate(14 66 50)">
-        <Clock cx={66} cy={50} r={30} hour={2} minute={45} rim={PAL.orange} rimShade={PAL.orangeShade} bells />
+      <Ground cx={60} cy={105} rx={46} ry={4} />
+      <Clock cx={98} cy={20} r={11} hour={8} minute={55} />
+      <Figure who="bram" x={58} y={104} s={0.96} step={1} expr="neutral"
+        near={[[19, -60], [26, -66]]} far={[[6, -60], [22, -70]]}>
+        <rect x="14" y="-82" width="22" height="18" rx="1.4" fill={PAL.card} />
+        <rect x="28" y="-82" width="8" height="18" rx="1.4" fill={PAL.cardShade} />
+      </Figure>
+      {/* The box that falls off behind him */}
+      <g transform="rotate(-30 22 50)">
+        <rect x="12" y="40" width="22" height="18" rx="1.4" fill={PAL.card} />
+        <rect x="26" y="40" width="8" height="18" rx="1.4" fill={PAL.cardShade} />
+        <rect x="20" y="40" width="5" height="7" fill={PAL.tape} />
       </g>
-      <path d="M12 40H26M10 54H24M14 68H28" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
-      <path d="M104 14Q110 24 110 28A6 6 0 0 1 98 28Q98 24 104 14Z" fill={PAL.ice} />
+      <Motion x={30} y={34} dir={-120} spread={50} n={2} len={8} gap={4} color={PAL.line} width={3} />
+      <path d="M16 70H28M12 80H24" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" />
     </g>
   ),
 
@@ -541,30 +538,23 @@ export default {
     </g>
   ),
 
-  // "de eindjes aan elkaar knopen": to tie the little ends together (hard to make ends meet)
-  // — two ropes tied together in a fat knot, their short ends sticking out.
+  // "de eindjes aan elkaar knopen": to tie the ends together (it is hard to make ends meet) — round 8
+  // (5 December 2026), the meaning as a scene: Amina, worried, holds her wallet upside down: it is
+  // empty, the last coin drops out; beside her a calendar page whose last day, the end of the month, is still far off.
   'zg.eindjes': () => (
     <g>
-      <g fill="none" strokeLinecap="round">
-        {/* The ropes from the left and the right, a darker underside */}
-        <path d="M12 74Q34 56 54 60" stroke={PAL.cardDark} strokeWidth="12" transform="translate(0 2.5)" />
-        <path d="M108 74Q86 56 66 60" stroke={PAL.cardDark} strokeWidth="12" transform="translate(0 2.5)" />
-        <path d="M12 74Q34 56 54 60" stroke={PAL.card} strokeWidth="12" />
-        <path d="M108 74Q86 56 66 60" stroke={PAL.card} strokeWidth="12" />
-        {/* The two short ends, out of the knot */}
-        <path d="M54 66Q46 82 34 90" stroke={PAL.cardShade} strokeWidth="10" />
-        <path d="M66 54Q74 38 86 32" stroke={PAL.card} strokeWidth="10" />
-        {/* The twist of the rope */}
-        <path d="M20 66l3 5M30 60l3 5M41 57l2 5M100 66l-3 5M90 60l-3 5M79 57l-2 5M80 38l3 4M42 80l3 4" stroke={PAL.cardShade} strokeWidth="2.2" />
-      </g>
-      {/* The knot */}
-      <Shade color={PAL.cardShade} opacity={1} at={[76, 64, 9, 18]}>
-        <ellipse cx="60" cy="60" rx="15" ry="13" fill={PAL.card} />
-      </Shade>
-      <path d="M48 55Q60 64 72 54M48 66Q60 58 72 66" fill="none" stroke={PAL.cardDark} strokeWidth="2.4" strokeLinecap="round" />
-      {/* Frayed tips */}
-      <path d="M31 92L26 96M34 93L32 99M89 30L95 28M89 33L95 35" stroke={PAL.cardShade} strokeWidth="2.6" strokeLinecap="round" />
-      <Shine d="M18 68Q28 60 40 57" color="#f6d3a2" width={3} opacity={0.9} />
+      <Bust who="amina" x={36} y={124} scale={0.62} emotion="worried" />
+      {/* The calendar, the month's last day ringed */}
+      <Calendar x={76} y={14} w={34} h={36} mark={11} />
+      {/* The wallet held open upside down: empty, the last coin dropping out */}
+      <path d="M66 58H106Q108 58 108 60V84Q108 86 106 86H66Q64 86 64 84V60Q64 58 66 58Z" fill={PAL.brown} stroke="#8a5a36" strokeWidth="2.4" paintOrder="stroke" />
+      <path d="M64 66H108" stroke="#4e2c16" strokeWidth="2" />
+      <path d="M70 86L74 92H98L102 86Z" fill="#4e2c16" />
+      <rect x="92" y="70" width="10" height="8" rx="1" fill={PAL.brass} />
+      <circle cx="86" cy="101" r="5.6" fill={PAL.yellowShade} />
+      <circle cx="85.4" cy="100.4" r="5" fill={PAL.yellow} />
+      <path d="M78 96L76 93M94 96L96 93" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+      <Hand pose="hold" x={64} y={96} rotate={30} scale={0.44} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

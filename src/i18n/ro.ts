@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Sună la fel',
     sayAgain: 'Spune din nou',
     hearMine: 'Ascultă-te', // nieuw, nalezen // nagelezen AI 28 nov
+    speakCheckWords: 'Ai spus toate cuvintele?', // nieuw, nalezen
+    speakCheckColleague: 'Te-ar înțelege colegii tăi?', // nieuw, nalezen
     thenNow: 'Atunci și acum', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Prima ta încercare: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Spune-o împreună", // nieuw, nalezen // nagelezen AI 28 nov

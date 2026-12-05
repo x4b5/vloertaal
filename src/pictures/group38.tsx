@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
+import { Pose } from './poses';
 import { Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 
 /**
@@ -39,16 +40,22 @@ export default {
     </g>
   ),
 
-  // "zwaar werk": heavy work — a big box on the floor that weighs down, with dust at its foot
-  // and a thick arrow down; behind it Bram, who would rather not lift it.
+  // "zwaar werk": heavy work — Bram carries a big, heavy box in both arms: his knees bent under it, his
+  // back leaning back to hold it, his face strained, drops of sweat flying from his head.
   'w.zwaarwerk': () => (
     <g>
-      <Ground cx={56} cy={106} rx={46} ry={4} />
-      <Bust who="bram" x={50} y={72} scale={0.46} expr="disappointed" />
-      <Box x={14} y={68} w={72} h={36} depth={12} label />
-      <path d="M10 106L4 101M96 106L104 100M100 98L108 96" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" />
-      <path d="M104 18V58" stroke={PAL.redShade} strokeWidth="9" strokeLinecap="round" />
-      <path d="M93 52L104 66L115 52Z" fill={PAL.redShade} strokeLinejoin="round" stroke={PAL.redShade} strokeWidth="3" />
+      <Ground cx={56} cy={105} rx={34} ry={4} />
+      <Pose who="bram" x={48} y={64} s={0.98} lean={-8} emotion="pain" gaze={[1, 0]}
+        near={[[9, 19], [5, 40]]} far={[[-6, 19], [-9, 40]]}
+        nearArm={[[18, -10], [30, -6]]} farArm={[[14, -14], [26, -12]]}
+      >
+        <rect x="12" y="-30" width="34" height="30" rx="1" fill={PAL.card} />
+        <rect x="38" y="-30" width="8" height="30" fill={PAL.cardShade} />
+        <rect x="25" y="-30" width="6" height="10" fill={PAL.tape} />
+      </Pose>
+      {/* The sweat */}
+      <path d="M26 12Q29 17 29 19A3 3 0 0 1 23 19Q23 17 26 12ZM16 24Q19 29 19 31A3 3 0 0 1 13 31Q13 29 16 24Z" fill={PAL.sky} />
+      <Motion x={60} y={104} dir={0} spread={30} n={2} len={6} gap={6} color={PAL.line} width={3} />
     </g>
   ),
 

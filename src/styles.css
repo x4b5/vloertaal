@@ -5369,6 +5369,21 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .say-review-row { display: flex; flex-wrap: wrap; gap: 10px; }
 .say-review-row > .btn { flex: 1 1 100%; }
 .say-hear-mine { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; }
+/* Check yourself (Speaking.tsx SelfCheck, 5 December 2026): two questions, each a tap to tick.
+   Never graded; the footer's Continue is always there. */
+.say-check { display: flex; flex-direction: column; gap: 8px; margin: 12px 0 0; }
+.say-check-q {
+  display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 8px 14px;
+  border: 2px solid var(--choice-edge); border-radius: var(--radius); background: var(--card);
+  color: var(--ink); font: inherit; font-weight: 600; text-align: start; cursor: pointer;
+}
+.say-check-q .bi-help { --help-size: 0.85em; font-weight: 400; }
+.say-check-box {
+  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px;
+  border: 2px solid var(--choice-edge); border-radius: 8px; background: var(--card);
+}
+.say-check-q.is-yes { border-color: var(--green); background: var(--green-bg); color: var(--right-ink); }
+.say-check-q.is-yes .say-check-box { border-color: var(--green); background: var(--green); color: var(--card); }
 /* "Toen en nu" (src/lib/firstVoice.ts): the day of the first try, small, over its button. */
 .say-then-day { margin: 0 0 8px; text-align: center; font-size: var(--fs-small); font-weight: 600; color: var(--ink-2); }
 /* "Zeg het samen" (src/lib/chorus.ts): one big yellow button where the microphone goes; on it the

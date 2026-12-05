@@ -21,7 +21,7 @@ import { castFor, Character, colleaguesOf, MeAvatar, tipCast, type CharacterId }
 import { dropAsk } from '../lib/dropAsk';
 import { HelpSay } from './HelpSay';
 import { SituationText } from './SituationText';
-import { LockIcon, SpeakerIcon } from './Icons';
+import { CheckIcon, LockIcon, SpeakerIcon } from './Icons';
 import { SpeakButton } from './SpeakButton';
 import { focusIsLost } from './useFocusLost';
 
@@ -121,7 +121,8 @@ const RING_C = 2 * Math.PI * RING_R;
 /**
  * "Say it" (record and compare). Hear the Dutch with its picture and meaning, tap the big mic,
  * say it (at most 6 s; it stops by itself after a short silence, or with the stop button), hear
- * yourself, compare with the speaker side by side, and rate it yourself. Never graded.
+ * yourself, compare with the speaker side by side, and check yourself on two questions
+ * (SelfCheck: all the words? would your colleague understand it?). Never graded.
  *
  * Privacy: the recording is a Blob behind an object URL held in a ref of this component. It is
  * never uploaded. It is revoked (with the microphone released) when the learner records again or
@@ -819,6 +820,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
               <Bi text={ui('sayAgain', lang)} />
             </button>
           </div>
+          <SelfCheck key={tries} lang={lang} />
         </>
       )}
 
@@ -863,6 +865,9 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
               <Bi text={ui('speakTurnReveal', lang)} />
             </button>
           )}
+          {/* Said out loud (no recording): the same two questions, once there is something to
+              hold it against (in "Wat zeg je?" after "Hear the answer"). */}
+          {!steps && !(refused && canRecord()) && (!asks || shown) && <SelfCheck lang={lang} />}
           {failed && !refused && retries > 0 && canRecord() && !phaseForShot && (
             <button
               type="button"
@@ -876,6 +881,36 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
         </div>
       )}
       <div className="sr-only" role="status" lang={saidLang(ui('speakMe', lang))}>{status}</div>
+    </div>
+  );
+}
+
+/** The two questions of SelfCheck, in order. */
+export const SELF_CHECK = ['speakCheckWords', 'speakCheckColleague'] as const;
+
+/**
+ * Check yourself after saying it (the didactics review, 5 December 2026: the learner judged their
+ * own try without anything to hold it against). Two fixed questions, "Zei je alle woorden?" and
+ * "Zou je collega het verstaan?", each a tap to tick it. Nothing is stored or graded, and the
+ * footer's Continue is always there (the owner's rule: moving on is quick); a "no" has "Zeg het
+ * nog eens" right above it. A new try starts them unticked (keyed by the try).
+ */
+function SelfCheck({ lang }: { lang?: HelpLanguage }) {
+  const [ticked, setTicked] = useState<readonly boolean[]>(() => SELF_CHECK.map(() => false));
+  return (
+    <div className="say-check">
+      {SELF_CHECK.map((key, i) => (
+        <button
+          key={key}
+          type="button"
+          className={`say-check-q ${ticked[i] ? 'is-yes' : ''}`}
+          aria-pressed={ticked[i]}
+          onClick={() => setTicked((t) => t.map((x, k) => (k === i ? !x : x)))}
+        >
+          <span className="say-check-box" aria-hidden>{ticked[i] && <CheckIcon size={20} />}</span>
+          <Bi text={ui(key, lang)} />
+        </button>
+      ))}
     </div>
   );
 }

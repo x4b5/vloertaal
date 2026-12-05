@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
+import { Arrow, CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Tick, type Pt } from './kit';
 
 /**
  * Word pictures, group 63 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -144,68 +144,6 @@ const gripWrist = (p: Pt, ang: number, s: number): Pt => {
   return [p[0] - 15 * s * sn, p[1] + 15 * s * c];
 };
 
-/**
- * The transform that lays a flat thing drawn round (0, 0) on the slanted ground plane at (cx, cy):
- * its x runs to the right, its y goes back (up and to the right), like the tops of `Slab`.
- */
-const flatAt = (cx: number, cy: number) => `matrix(1 0 0.7 -0.55 ${cx} ${cy})`;
-
-/** A nut's six corners in the ground plane, radius 13: two flat sides face the spanner's jaws. */
-const NUT = pts(Array.from({ length: 6 }, (_, i) => dir(i * 60).map((v) => v * 13) as Pt));
-
-/**
- * A nut lying on the plate at `c`, from `from` to `to` units above it: its sides (stacked copies),
- * and with `top` its light top face.
- */
-function Nut({ c, from, to, top = false, turn = 0 }: { c: Pt; from: number; to: number; top?: boolean; turn?: number }) {
-  const steps = Array.from({ length: Math.ceil((from - to) / 1.2) + 1 }, (_, i) => Math.max(to, from - i * 1.2));
-  const face = (fill: string) => {
-    const p = <polygon points={NUT} fill={fill} />;
-    return turn ? <Move kind="turn" turn={turn} at={[0, 0]}>{p}</Move> : p;
-  };
-  return (
-    <g>
-      {steps.map((k) => (
-        <g key={k} transform={flatAt(c[0], c[1] - k)}>
-          {face(STEEL_DARK)}
-        </g>
-      ))}
-      {top && (
-        <g transform={flatAt(c[0], c[1] - to)}>
-          {face(PAL.steel)}
-        </g>
-      )}
-    </g>
-  );
-}
-
-/** How far the spanner and nut of "vastzetten" turn on the intro card (a sixth of a turn). */
-const TIGHTEN = 60;
-
-/** An open-end spanner in the ground plane, its jaws round a nut at (0, 0), its handle turned `rot` degrees. */
-const Spanner = ({ rot, color }: { rot: number; color: string }) => (
-  <g transform={`rotate(${rot})`} fill={color}>
-    <path d="M-20 11.3A23 23 0 1 0 -20 -11.3L14 -11.3L14 11.3Z" />
-    <rect x="16" y="-6.5" width="50" height="13" rx="6.5" />
-  </g>
-);
-
-/** A sky-blue arrow along the points `p`, its head at the last one. */
-function PathArrow({ p }: { p: Pt[] }) {
-  const end = p[p.length - 1];
-  const prev = p[p.length - 2];
-  const len = Math.hypot(end[0] - prev[0], end[1] - prev[1]) || 1;
-  const u: Pt = [(end[0] - prev[0]) / len, (end[1] - prev[1]) / len];
-  const n: Pt = [-u[1], u[0]];
-  const tip: Pt = [end[0] + u[0] * 12, end[1] + u[1] * 12];
-  return (
-    <g>
-      <path d={`M${p.map((q) => pts([q])).join('L')}`} fill="none" stroke={PAL.sky} strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-      <polygon points={pts([tip, [end[0] + n[0] * 9, end[1] + n[1] * 9], [end[0] - n[0] * 9, end[1] - n[1] * 9]])} fill={PAL.sky} stroke={PAL.sky} strokeWidth="3" strokeLinejoin="round" />
-    </g>
-  );
-}
-
 /* ------------------------------------------------------------------------------------------
  * The Allen key: a six-sided bar bent into an L
  * ---------------------------------------------------------------------------------------- */
@@ -234,15 +172,15 @@ function KeyBar({ a, b, colors: [base, shade, light] }: { a: number; b: number; 
 }
 
 export default {
-  // "bevestigen": to fix, attach firmly to a wall — a board on a plain brick wall, one screw in, the
-  // other screw going in, a sky-blue arrow pushing it into the wall. On the intro card the second
-  // screw goes into the wall, along the arrow.
+  // "bevestigen": to fix, attach firmly to a wall — a hand presses a wooden board flat against a brick
+  // wall; one screw is all the way in, the second goes in along a sky-blue arrow, and a tick: it sits
+  // firm. On the intro card the second screw goes into the wall, along the arrow.
   'w.bevestigen': () => {
     const hole: Pt = [67, 52];
     const out: Pt = [-0.786, 0.618];
     const across: Pt = [-out[1], out[0]];
     const at = (k: number, side = 0): Pt => [hole[0] + out[0] * k + across[0] * side, hole[1] + out[1] * k + across[1] * side];
-    const head = at(25);
+    const head = at(22);
     return (
       <g>
         <Ground cx={52} cy={105} rx={44} ry={4} />
@@ -250,66 +188,56 @@ export default {
         <Slab x={10} y={22} w={72} h={83} d={18} front={PAL.clay} top={PAL.clayLight} side={PAL.clayShade} />
         <path d="M10 43H82M10 64H82M10 85H82M46 22V43M28 43V64M64 43V64M46 64V85M28 85V105M64 85V105" stroke={PAL.clayShade} strokeWidth="2" opacity=".55" />
         {/* The board on the wall, with its depth edge */}
-        <rect x="21" y="38" width="58" height="28" rx="3" fill={PAL.cardDark} />
-        <rect x="18" y="35" width="58" height="28" rx="3" fill={PAL.card} />
+        <rect x="21" y="38" width="58" height="28" rx="2" fill={PAL.cardDark} />
+        <rect x="18" y="35" width="58" height="28" rx="2" fill={PAL.card} />
         <Shine d="M23 40H40" color={WOOD_LIGHT} width={3} opacity={1} />
         {/* The first screw, all the way in */}
-        <circle cx="28" cy="49" r="7" fill={PAL.steel} />
-        <circle cx="27.4" cy="48.4" r="5.4" fill={PAL.mist} />
-        {line('M23.6 48.4H31.2M27.4 44.6V52.2', PAL.slate, 2)}
-        {/* The second screw, half in: its hole, its thread and its head towards us */}
+        <circle cx="28" cy="49" r="6" fill={PAL.steel} />
+        <circle cx="27.4" cy="48.4" r="4.6" fill={PAL.mist} />
+        {line('M24.4 48.4H30.4M27.4 45.4V51.4', PAL.slate, 1.8)}
+        {/* The hand pressing the board flat */}
+        <Hand pose="open" x={50} y={90} rotate={-4} scale={0.7} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} />
+        {/* The second screw, half in */}
         <ellipse cx={hole[0]} cy={hole[1]} rx="4.5" ry="4" fill={PAL.brown} />
         <Move kind="from" dx={r1(out[0] * 18)} dy={r1(out[1] * 18)}>
         {line(`M${pts([hole])}L${pts([head])}`, PAL.steel, 7)}
-        {line([6, 11, 16, 21].map((k) => `M${pts([at(k, -3.4)])}L${pts([at(k - 2, 3.4)])}`).join(''), STEEL_DARK, 1.6)}
-        <circle cx={head[0]} cy={head[1]} r="9" fill={PAL.steel} />
-        <circle cx={head[0] - 0.7} cy={head[1] - 0.7} r="7.2" fill={PAL.mist} />
-        {line(`M${head[0] - 5.5} ${head[1] - 0.7}H${head[0] + 4}M${head[0] - 0.7} ${head[1] - 5.5}V${head[1] + 4}`, PAL.slate, 2.4)}
+        {line([6, 11, 16].map((k) => `M${pts([at(k, -3.4)])}L${pts([at(k - 2, 3.4)])}`).join(''), STEEL_DARK, 1.6)}
+        <circle cx={head[0]} cy={head[1]} r="8" fill={PAL.steel} />
+        <circle cx={head[0] - 0.7} cy={head[1] - 0.7} r="6.4" fill={PAL.mist} />
+        {line(`M${head[0] - 4.8} ${head[1] - 0.7}H${head[0] + 3.4}M${head[0] - 0.7} ${head[1] - 4.8}V${head[1] + 3.4}`, PAL.slate, 2.2)}
         </Move>
-        {/* The arrow: into the wall */}
-        <Arrow from={at(30, -15)} to={at(4, -15)} width={7} head={11} />
+        <Arrow from={at(30, -15)} to={at(6, -15)} width={6} head={10} />
+        <Tick x={100} y={24} r={13} />
       </g>
     );
   },
 
-  // "vastzetten": to tighten — a spanner round the nut of a bolt in a blue steel plate, and a
-  // sky-blue arrow going round the nut clockwise. On the intro card the spanner turns the nut a
-  // sixth of a turn, clockwise (the nut ends as it was: six sides).
+  // "vastzetten": to tighten — from the front: a ring spanner round the hex nut on a bolt in a blue steel
+  // plate, its handle out to the lower right; a sky-blue arrow goes round the nut clockwise, and a tick:
+  // now it is tight. On the intro card the spanner turns the nut clockwise into place.
   'w.vastzetten': () => {
-    const c: Pt = [50, 72];
-    const h = 11;
-    const lift = 22;
-    const R = 32;
-    const arrow = Array.from({ length: 12 }, (_, i): Pt => {
-      const t = ((165 - i * 13) * Math.PI) / 180;
-      return [c[0] + R * Math.cos(t) + 0.7 * R * Math.sin(t), c[1] - h - lift - 0.55 * R * Math.sin(t)];
-    });
-    const rot = -20;
+    const c: Pt = [42, 56];
+    const hex = (r: number) => Array.from({ length: 6 }, (_, k): Pt => [c[0] + r * Math.cos((k * Math.PI) / 3), c[1] + r * Math.sin((k * Math.PI) / 3)]);
     return (
       <g>
-        <Ground cx={58} cy={104} rx={50} ry={4} />
-        {/* The steel plate, lying, seen at a slant */}
-        <Slab x={8} y={84} w={74} h={12} d={46} front={PAL.blueShade} top={PAL.blue} side={PAL.navy} />
-        {/* The nut's lower half, the spanner round it, the nut's upper half and its top, the bolt's end */}
-        <Nut c={c} from={h} to={h / 2} turn={TIGHTEN} />
-        <g transform={flatAt(c[0], c[1] - h / 2 + 3)}>
-          <Move kind="turn" turn={TIGHTEN} at={[0, 0]}>
-            <Spanner rot={rot} color={PAL.steel} />
-          </Move>
-        </g>
-        <g transform={flatAt(c[0], c[1] - h / 2)}>
-          <Move kind="turn" turn={TIGHTEN} at={[0, 0]}>
-            <Spanner rot={rot} color={PAL.mist} />
-          </Move>
-        </g>
-        <Nut c={c} from={h / 2} to={0} top turn={TIGHTEN} />
-        <rect x={c[0] - 6} y={c[1] - h - 9} width="12" height="9" fill={PAL.mist} />
-        <rect x={c[0] + 1.5} y={c[1] - h - 9} width="4.5" height="9" fill={PAL.steel} />
-        <g transform={flatAt(c[0], c[1] - h - 9)}>
-          <circle r="6" fill={PAL.paper} />
-        </g>
-        {/* The arrow round the nut: turning clockwise */}
-        <PathArrow p={arrow} />
+        {/* The steel plate */}
+        <rect x="10" y="22" width="68" height="72" rx="2" fill={PAL.navy} transform="translate(4 4)" />
+        <rect x="10" y="22" width="68" height="72" rx="2" fill={PAL.blue} />
+        <circle cx="20" cy="84" r="3" fill={PAL.blueShade} />
+        <circle cx="68" cy="32" r="3" fill={PAL.blueShade} />
+        <Move kind="turn" turn={-40} at={c}>
+          {/* The nut */}
+          <path d={`M${pts(hex(11))}Z`} fill={PAL.mist} stroke={STEEL_DARK} strokeWidth="1.6" strokeLinejoin="round" />
+          <circle cx={c[0]} cy={c[1]} r="5" fill={PAL.steel} />
+          {/* The ring spanner round it, its handle to the lower right */}
+          <path d={`M${c[0] + 10} ${c[1] + 8}L${c[0] + 62} ${c[1] + 44}`} stroke={STEEL_DARK} strokeWidth="13" strokeLinecap="round" />
+          <path d={`M${c[0] + 10} ${c[1] + 8}L${c[0] + 62} ${c[1] + 44}`} stroke={PAL.steel} strokeWidth="9" strokeLinecap="round" />
+          <circle cx={c[0]} cy={c[1]} r="17" fill="none" stroke={STEEL_DARK} strokeWidth="9" />
+          <circle cx={c[0]} cy={c[1]} r="17" fill="none" stroke={PAL.steel} strokeWidth="6" />
+        </Move>
+        {/* Clockwise round the nut */}
+        <CurveArrow from={[16, 40]} to={[50, 22]} bend={14} color={PAL.sky} width={6} head={11} />
+        <Tick x={98} y={24} r={13} />
       </g>
     );
   },

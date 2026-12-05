@@ -88,6 +88,8 @@ export interface Lesson {
   cardSentences?: number;
   /** Today's review: a spoken-sentence card, said again in its "Zeg het" (lib/spaced.ts). */
   say?: Sentence;
+  /** Today's review: more spoken-sentence cards (lib/spaced.ts SPEAK_DAILY_MAX), each said in a "Zeg het" of its own. */
+  sayMore?: Sentence[];
   /**
    * A review (today's review, a unit's mixed review): the lessons whose "Zo werkt het hier" tip
    * can come back, in order of preference; the first one with a tip gives the situation question

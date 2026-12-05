@@ -238,9 +238,10 @@ export function dayNumber(day: string): number {
  */
 export function dailyLesson(ids: string[], cards: Cards = {}, day?: string, opts: { extra?: boolean } = {}): Lesson {
   const words = ids.map((id) => wordById().get(id)).filter((w): w is Word => Boolean(w));
-  // Sentence cards (2 at most) and a spoken sentence (1) that came along with today's words.
+  // Sentence cards (2 at most) and spoken sentences (SPEAK_DAILY_MAX at most) that came along with today's words.
   const boxSentences = ids.map((id) => sentenceById().get(id)).filter((s): s is Sentence => Boolean(s)).slice(0, SENTENCE_DAILY_MAX);
-  const say = ids.filter(isSpeakCard).map((id) => sayLine(id.slice(SPEAK_PREFIX.length))).find((s): s is Sentence => Boolean(s));
+  const said = ids.filter(isSpeakCard).map((id) => sayLine(id.slice(SPEAK_PREFIX.length))).filter((s): s is Sentence => Boolean(s));
+  const [say, ...sayMore] = said.filter((s, i) => said.findIndex((x) => x.id === s.id) === i).slice(0, SPEAK_DAILY_MAX);
   const boxes = Object.fromEntries(words.map((w) => [w.id, cards[w.id]?.box ?? 1]));
   const idSet = new Set(ids);
   const n = day ? dayNumber(day) : 0;
@@ -319,6 +320,7 @@ export function dailyLesson(ids: string[], cards: Cards = {}, day?: string, opts
     id: DAILY_ID, title: 'Review today', words, sentences: all, dialogues, repeat: true, boxes, tipFrom: [...tipFrom.slice(tipTurn), ...tipFrom.slice(0, tipTurn)],
     ...(boxSentences.length ? { cardSentences: boxSentences.length } : {}),
     ...(say ? { say } : {}),
+    ...(sayMore.length ? { sayMore } : {}),
     ...(earWord && partner ? { ear: { word: earWord, partner, turn: n } } : {}),
     ...(snap ? { snap } : {}),
   };
@@ -526,7 +528,10 @@ export function dailyRuleLesson(ids: readonly string[]): Lesson {
  * done, not skipped), and stays when it was left out.
  */
 export const SENTENCE_DAILY_MAX = 2;
-export const SPEAK_DAILY_MAX = 1;
+// 3 (was 1) since 5 December 2026, the owner's choice after the didactics review: more speaking
+// (it is never graded, and Continue is always there, so it stays quick). The first is said where
+// the one was (lesson.say), the others earlier in the review (lesson.sayMore, exercises.ts).
+export const SPEAK_DAILY_MAX = 3;
 export const SPEAK_PREFIX = 'zeg:';
 export const speakCardId = (sentenceId: string): string => SPEAK_PREFIX + sentenceId;
 export const isSpeakCard = (id: string): boolean => id.startsWith(SPEAK_PREFIX);

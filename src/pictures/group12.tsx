@@ -118,33 +118,6 @@ function Pen({ x, y, angle = -45, len = 40, color = PAL.blue, shade = PAL.blueSh
   );
 }
 
-/** A cast member seen from behind: hair or headscarf and shoulders, no face. */
-function BackView({ who, x, y, s }: { who: CharacterId; x: number; y: number; s: number }) {
-  const look: Record<CharacterId, [string, string, string, string]> = {
-    // [shirt, shirt shade, hair/scarf, hair/scarf shade]
-    amina: [PAL.green, PAL.greenShade, PAL.purple, PAL.purpleShade],
-    bram: [PAL.orange, PAL.orangeShade, PAL.brown, '#4f2e18'],
-    henk: [PAL.navy, PAL.navyShade, PAL.mist, PAL.steel],
-    jada: ['#f0bb22', PAL.yellowShade, PAL.ink, '#1d1a19'],
-  };
-  const [c, cs, h, hs] = look[who];
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -134)`}>
-      {/* Slim, straight shoulders and an oval head (the scarf falls in a straight drape) */}
-      <path d="M25 134L26.5 109Q28.5 96.5 42 93.5H78Q91.5 96.5 93.5 109L95 134Z" fill={c} />
-      <path d="M81 94L86 95Q92 98 93.5 109L95 134H84Z" fill={cs} opacity=".7" />
-      <Shade color={hs} opacity={0.9} at={[90, 60, 12, 50]}>
-        <path
-          d={who === 'amina'
-            ? 'M36.5 58C36.5 35 46.5 24.5 60 24.5C73.5 24.5 83.5 35 83.5 58C83.5 74 81.5 87 77 96L84 105H36L43 96C38.5 87 36.5 74 36.5 58Z'
-            : 'M40 52C40 37 49 30 60 30C71 30 80 37 80 52V64C80 75 72 84 60 86C48 84 40 75 40 64Z'}
-          fill={h}
-        />
-      </Shade>
-    </g>
-  );
-}
-
 export default {
   // "de camera": the camera — a compact camera with a big lens, a flash and a shutter button.
   'w.camera': () => (
