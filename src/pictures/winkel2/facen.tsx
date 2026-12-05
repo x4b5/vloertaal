@@ -24,7 +24,7 @@ export default {
   'w.facen': () => (
     <g strokeLinejoin="round">
       {/* The shelf: back wall, the deep shelf top seen from above, its front edge */}
-      <rect x="32" y="12" width="80" height="58" rx="2" fill={PAL.skyLight ?? PAL.ice} />
+      <rect x="32" y="12" width="80" height="58" rx="2" fill={PAL.ice} />
       <path d="M6 98L32 66H112V98Z" fill={PAL.mist} />
       <rect x="4" y="96" width="110" height="10" rx="2" fill={PAL.slate} />
       <rect x="4" y="96" width="110" height="3" rx="1.5" fill={PAL.steel} />
