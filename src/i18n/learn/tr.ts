@@ -313,6 +313,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "Zehirli olup olmadığı soruluyor: tahmin etmiyorsun, bakıyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Yangın olduğu söyleniyor: küçük, bu yüzden söndürücüyü getiriyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Dışarıda kimin kalacağı soruluyor: sen, bir de görevin.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "Merdiveni tutman isteniyor: evet, bir de ne zamana kadar.", // nieuw, nalezen
     'c.vog.a.why': "VOG’un soruluyor: henüz yok, bir de ne beklediğin.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Alarm soruluyor: ne çok yüksek, bir de nerede.", // nieuw, nalezen // nagelezen AI 28 nov

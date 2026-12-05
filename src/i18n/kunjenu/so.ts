@@ -179,6 +179,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "Waan garan karaa erayo ka mid ah calaamadaha badbaadada iyo dabka.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Waan weydiin karaa in alaab sun tahay.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "Waan weydiisan karaa saaxiib shaqo inuu jaranjarada qabto.", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Waan sheegi karaa in cadaadisku xad-dhaafay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Wareejinta waan ka sheegi karaa wixii dhacay.", // nieuw, nalezen // nagelezen AI 28 nov

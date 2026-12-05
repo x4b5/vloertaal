@@ -3067,3 +3067,24 @@ een gesprekje (`src/i18n/sounds/<lang>.ts`). Met AI vertaald, nog niet nagelezen
 - **tr:** titel 'i mi ie mi, o mu oo mu, e mi ee mi' (zoals *l.shortlong*).
 - **prs:** Dari-woorden زردک (peen), کچالو (aardappel), چرک (vies): check.
 - **de:** 'der Stift' voor de pen ('Kugelschreiber' is preciezer maar langer).
+
+## Veiligheid op het werk: vijfde les "Werken op hoogte" (5 december 2026)
+
+Een vijfde les in Veiligheid op het werk (`u.safework`), na de werkvergunning (`l.permitwork`):
+"Werken op hoogte" (`l.height`), met de tip `c.height`, de uitleg bij het gesprekje en één regel
+"Kun je nu" (`kjn.u.safework.3`). Alles met AI vertaald en nog niet nagelezen (`// nieuw, nalezen`).
+
+- **Alle talen:** *de hoogwerker*: het gewone werkwoord, liefst niet een omschrijving. Nu: de
+  'Hubarbeitsbühne', fr 'nacelle élévatrice', es 'plataforma elevadora', pt 'plataforma elevatória',
+  ro 'nacelă', pl 'podnośnik koszowy', uk / bg 'автовишка', tr 'yükseltici platform', ar 'رافعة
+  السلّة', fa 'بالابر سبدی', prs 'بالابر سبددار'. In so ('mashiinka kor-u-qaadista') en ti ('ሰብ
+  መልዓሊ ማሽን') is het een omschrijving: check of er een gewoner woord is.
+- **Alle talen:** *drie steunpunten* (two feet and one hand): het gewone veiligheidswoord, bv. de
+  'Drei-Punkt-Regel', fr 'trois points d’appui', pl 'trzy punkty podparcia'.
+- **fr:** *de leuning*: nu 'la rambarde'; 'le garde-corps' is het technische woord voor de leuning
+  langs een rand. Kiezen.
+- **de:** het goede antwoord van de situatie is 'Frag nach einem Gerüst oder einer
+  Hubarbeitsbühne.' (zonder leidinggevende, net als het Engels).
+- **pt:** *de ladder* is 'escada'; 'escadote' is de trap van `c.repairs`.
+- **so / prs:** *de leuning*: so 'gacan-qabsi', prs 'کتاره': check of dit de gewone woorden zijn.
+- **ti:** de vrouwelijke en meervoudige gebiedende wijs (f en x) in de tip nalezen.

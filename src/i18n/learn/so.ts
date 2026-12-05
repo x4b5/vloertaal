@@ -309,6 +309,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "Waxaa la weydiiyay in ay sun tahay: lama qiyaaso, waa la eegaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Waxaa la sheegay in dab jiro: waa yar yahay, sidaas darteed qalabka dab-demiska ayaa la keenaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Waxaa la weydiiyay cidda bannaanka ku haraysa: qofka laftiisa, iyo hawshiisa.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "Waxaa la weydiistay inuu jaranjarada qabto: haa, iyo ilaa goorma.", // nieuw, nalezen
     'c.vog.a.why': "Waxaa la weydiiyay VOG-ga: weli maya, iyo waxa la sugayo.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Waxaa la weydiiyay alaarmiga: waxa xad-dhaafay, iyo meesha.", // nieuw, nalezen // nagelezen AI 28 nov

@@ -2743,6 +2743,10 @@ describe('pocket card phrases', () => {
       'Was je handen. Ze zijn vies.',
       // "Werken op hoogte" (l.height, 5 December 2026):
       'Wie houdt de ladder vast?',
+      'Sta niet op de bovenste trede.',
+      'Hier is geen leuning. Blijf weg van de rand.',
+      'Dit werk duurt lang. We nemen de hoogwerker.',
+      'De ladder wiebelt. Houd je hem even vast?',
     ]);
     for (const unit of [...units, ...allRegionUnits('taal')]) for (const p of pocketPhrases(unit)) if (!pending.has(p.nl)) expect(said.has(p.nl), `${unit.id} ${p.nl}`).toBe(true);
   });

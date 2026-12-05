@@ -182,6 +182,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "ብዛዕባ ምልክታት ድሕንነትን ሓዊን ገለ ቃላት ክፈልጥ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "ሓደ ፍርያት መርዛም እንተ ኾይኑ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "ንሓደ ብጻይ ስራሕ ነቲ መሳልል ክሕዘለይ ክሓቶ እኽእል እየ።", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "እቲ ጸቕጢ ካብ ዓቐኑ ንላዕሊ ምዃኑ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "ኣብ ምርኽኻብ እንታይ ከም ዘጋጠመ ክነግር እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov

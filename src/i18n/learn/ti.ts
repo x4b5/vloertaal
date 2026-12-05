@@ -314,6 +314,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "መርዛም ምዃኑ ተሓቲቱ: ምግማት ዘይኮነ፡ ምርኣይ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "ሓዊ ከም ዘሎ ተነጊሩ: ንእሽቶ እዩ፡ ስለዚ መጥፍኢ ሓዊ ምምጻእ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "መን ኣብ ደገ ከም ዝጸንሕ ተሓቲቱ: ኣነ፡ ዕማመይ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "መሳልል ክሕዝ ተሓቲቱ: እወ፡ ክሳብ መዓስ ድማ።", // nieuw, nalezen
     'c.vog.a.why': "ብዛዕባ VOG ተሓቲቱ: ገና ኣይኮነን፡ እንታይ ይጽበ ከም ዘሎ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "ብዛዕባ እቲ ኣላርም ተሓቲቱ: እንታይ ካብ ዓቐኑ ንላዕሊ ምዃኑ፡ ኣበይ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov

@@ -4901,6 +4901,27 @@ const t: CultureTranslation = {
     'c.permitwork.o2': "Intri repede ca să-l ajuți.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.o3': "Aștepți câteva minute, apoi te uiți.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.w': "Gazul care i-a făcut rău colegului tău îți poate face rău și ție. Multe victime din rezervoare au fost oameni care voiau să ajute. După alarmă vine ajutor cu protecție.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'l.height': "Lucrul la înălțime", // nieuw, nalezen
+    'w.klimmen': "a urca (pe o scară sau pe o schelă)", // nieuw, nalezen
+    'w.trede': "treapta (la scară: partea pe care stai)", // nieuw, nalezen
+    'w.leuning': "balustrada, mâna curentă (te ții de ea și te oprește să cazi)", // nieuw, nalezen
+    'w.wiebelen': "a se clătina (se mișcă, nu stă fix)", // nieuw, nalezen
+    'w.rand': "marginea (unui acoperiș, a unui planșeu sau a unei găuri: poți cădea de acolo)", // nieuw, nalezen
+    'w.hoogwerker': "nacela (o mașină cu un coș care te ridică)", // nieuw, nalezen
+    's.height.1': "Nu sta pe treapta de sus.", // nieuw, nalezen
+    's.height.2': "Aici nu e balustradă. Stai departe de margine.", // nieuw, nalezen
+    's.height.3': "Lucrarea asta durează mult. Luăm nacela.", // nieuw, nalezen
+    'c.height.q': "Scara se clatină. Mi-o ții puțin?", // nieuw, nalezen
+    'c.height.a': "Da. Stau aici până cobori.", // nieuw, nalezen
+    'c.height': "Scara e pentru treburi scurte", // nieuw, nalezen
+    'c.height.b': "Căderea de la înălțime e una dintre cele mai frecvente cauze ale accidentelor grave de muncă. O scară e pentru lucrări scurte și ușoare. Pentru lucrări mai lungi, firma îți dă o schelă sau o nacelă (hoogwerker). Pune scara pe o podea dreaptă și tare. Se clatină? Roagă un coleg să ți-o țină. Urcă cu fața spre scară și păstrează trei puncte de sprijin: două picioare și o mână, sau două mâini și un picior. Nu sta pe treptele de sus. Lângă o margine de unde poți cădea trebuie să fie o balustradă, altfel porți protecție împotriva căderii. Nu ți se pare sigur? Spune asta înainte să urci. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.height.p': "Cine ține scara?", // nieuw, nalezen
+    'c.height.s': "Trebuie să lucrezi sus pe un perete timp de două ore. E doar o scară. Ce faci?", // nieuw, nalezen
+    'c.height.o1': "Ceri o schelă sau o nacelă.", // nieuw, nalezen
+    'c.height.o2': "Iei scara: e mai repede.", // nieuw, nalezen
+    'c.height.o3': "Pui scara pe o masă, ca să ajungi mai sus.", // nieuw, nalezen
+    'c.height.w': "O scară e pentru o treabă scurtă și ușoară. Două ore pe scară te obosesc, iar oamenii obosiți cad. O schelă sau o nacelă e mai sigură.", // nieuw, nalezen
     // "Operator in de procesindustrie", the fourth own unit of Productie (23 November 2026).
     'u.process': "Operator în industria de proces", // nieuw, nalezen // nagelezen AI 28 nov
     'l.plantround': "Runda și camera de comandă", // nieuw, nalezen // nagelezen AI 28 nov

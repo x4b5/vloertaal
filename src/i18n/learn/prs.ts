@@ -313,6 +313,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "پرسیده شد که زهری است یا نی: حدس نمی‌زنید، نگاه می‌کنید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.firefight.a.why': "گفته شد که آتش است: کوچک است، پس کپسول را می‌آورید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.permitwork.a.why': "پرسیده شد که کی بیرون می‌ماند: خود تان، و وظیفهٔ تان.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "خواسته شد که زینه را بگیرید: بلی، و تا چه وقت.", // nieuw, nalezen
     'c.vog.a.why': "دربارهٔ VOG تان پرسیده شد: هنوز نی، و منتظر چه هستید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "دربارهٔ آلارم پرسیده شد: چه چیز خیلی بلند است، و کجا.", // nieuw, nalezen // nagelezen AI 28 nov
