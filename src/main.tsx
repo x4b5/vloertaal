@@ -14,6 +14,7 @@ import { watchForUpdates } from './lib/appUpdate';
 import { applyTheme } from './lib/theme';
 import { applyTextSize } from './lib/textSize';
 import { applyCalm } from './lib/calm';
+import { watchScreenCut } from './lib/screenCut';
 import { applyEnglish } from './lib/english';
 import { refreshOfflineShell, warmLanguageCache, warmPhrases } from './lib/offline';
 import { ensureLanguage, ensureRegionTexts, ensureWorkSectors, LANG_CODES } from './i18n';
@@ -48,6 +49,8 @@ applyTheme(import.meta.env.DEV && params.get('shot') ? 'auto' : loadProgress().t
 applyTextSize(import.meta.env.DEV && params.get('shot') ? (params.get('text') as 'large' | 'xl' | null) ?? 'normal' : loadProgress().textSize);
 // "Rustig scherm" too (screenshots: &calm=on|off).
 applyCalm(import.meta.env.DEV && params.get('shot') ? (params.get('calm') as 'on' | 'off' | null) ?? 'off' : loadProgress().calm);
+// An iPhone home-screen app whose window reaches past the screen's bottom (iOS 26): lift the bottom bars.
+watchScreenCut();
 
 // English next to the help language: hidden unless "Show English too" is on (screenshots: &en=1).
 applyEnglish(import.meta.env.DEV && params.get('shot') ? params.get('lang') : loadProgress().helpLang, import.meta.env.DEV && params.get('shot') ? params.get('en') === '1' : undefined);

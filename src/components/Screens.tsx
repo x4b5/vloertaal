@@ -73,6 +73,7 @@ import { PRIVACY_PATH } from '../lib/paths';
 import { AboutFooter } from './AboutFooter';
 import { aboutDutchRemembered, rememberAboutDutch } from '../lib/aboutDutch';
 import { WorkTry } from './WorkTry';
+import { ViewportProbe } from './ViewportProbe';
 import type { WorkTryLine } from '../lib/workTry';
 import type { Face } from '../lib/feel';
 
@@ -722,6 +723,7 @@ export function About({ lang, onCoaches, onNews, dutch: dutchStart }: {
   // The newest update's date (the logbook loads when it is not here yet: src/content/updatesLive.ts).
   const lastUpdate = useUpdates()?.updates[0]?.date;
   const [dutchOn, setDutch] = useState(() => dutchStart ?? aboutDutchRemembered());
+  const [probe, setProbe] = useState(false);
   // The work-rules track: its own sections, in Dutch only (no toggle).
   const dutch = dutchUi(lang) || dutchOn;
   const toggle = () => setDutch((on) => { rememberAboutDutch(!on); return !on; });
@@ -830,7 +832,9 @@ export function About({ lang, onCoaches, onNews, dutch: dutchStart }: {
       {/* Without "Wat is er nieuw?" (a test, a screenshot): the newest update's date as plain text. */}
       {!onNews && lastUpdate && <p className="about-updated muted small"><Bi text={lastUpdatedText(lastUpdate, lang)} /></p>}
       {/* Which deploy runs on this phone (the commit; src/lib/appUpdate.ts loads a newer one). */}
-      <p className="about-version muted small" dir="ltr" lang="nl">Versie {versionText((import.meta.env.VITE_BUILD as string | undefined) ?? 'dev', import.meta.env.VITE_BUILD_DATE as string | undefined)}</p>
+      {/* A tap shows the screen's measurements (ViewportProbe), for a footer that falls off a phone. */}
+      <p className="about-version muted small" dir="ltr" lang="nl" onClick={() => setProbe((p) => !p)}>Versie {versionText((import.meta.env.VITE_BUILD as string | undefined) ?? 'dev', import.meta.env.VITE_BUILD_DATE as string | undefined)}</p>
+      {probe && <ViewportProbe />}
       <AboutFooter />
     </div>
   );
