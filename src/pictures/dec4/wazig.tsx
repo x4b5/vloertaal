@@ -12,7 +12,9 @@ const box = (dx: number, dy: number, opacity: number, key: string) => (
 
 export default {
   // "wazig": blurry — a printed photo with its white border; in it a box on the floor, but blurred:
-  // the same box several times, a little shifted and see-through, so it has no sharp edge.
+  // the same box several times, a little shifted and see-through, so it has no sharp edge (5 December
+  // 2026: the copies further apart, so it still reads as blurry at icon size, next to the sharp box
+  // of "een foto maken").
   'w.wazig': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <g transform="rotate(-5 60 60)">
@@ -22,11 +24,11 @@ export default {
         <rect x="22" y="26" width="76" height="60" fill="#e3f5ff" />
         <rect x="22" y="70" width="76" height="16" fill={PAL.mist} />
         {/* The blurred box: shifted copies, see-through, round a faint core */}
-        {box(-5, -2, 0.3, 'a')}
-        {box(5, 2, 0.3, 'b')}
-        {box(-1.6, 3.4, 0.35, 'c')}
-        {box(1.6, -3.4, 0.35, 'd')}
-        {box(0, 0, 0.55, 'e')}
+        {box(-8, -2.5, 0.26, 'a')}
+        {box(8, 2.5, 0.26, 'b')}
+        {box(-4, 1.2, 0.34, 'c')}
+        {box(4, -1.2, 0.34, 'd')}
+        {box(0, 0, 0.42, 'e')}
         <rect x="22" y="26" width="76" height="60" fill="none" stroke={PAL.paperShade} strokeWidth="1" />
       </g>
     </g>
