@@ -3102,6 +3102,12 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 @media (max-width: 380px) { .bay-now .bay-card { padding-inline: 12px; } .bay-with-char .bay-card { padding-inline: 12px 104px; } }
 @media (max-width: 300px) { .bay-with-char .bay-card { padding-inline: 12px; } }
 
+/* The smallest phones (320 px): a smaller colleague, so a word in the colleague's line stays whole
+   ("compliment", "opstapplaats" broke inside the word). */
+@media (max-width: 340px) {
+  .player .chat-them .chat-char { font-size: 72px; }
+  .player .chat-row { gap: 8px; }
+}
 /* Chat: the colleague's line in the help language sits inside the bubble, under the Dutch
    (shown from the start), never as a popover over "your" bubble. */
 .chat-them .chat-bubble { flex-wrap: wrap; }
@@ -5236,6 +5242,12 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .tip-page-say .tip-title-small { font-size: 1.05rem; color: var(--muted); }
 .tip-say-page { margin-top: 12px; }
 .tip-say-page .tip-phrase-nl { font-size: 1.35rem; }
+/* The smallest phones (320 px): "vijfenveertig" or "gehoorbescherming" stayed wider than the bubble
+   beside the speaker button. A size that fits, and a break only as a last resort. */
+@media (max-width: 340px) {
+  .tip-say-page .tip-phrase-nl { font-size: 1.1rem; }
+}
+.tip-phrase-nl { overflow-wrap: break-word; }
 /* The tip's first page ("Zo werkt het hier") on its own: only the title and at most three
    sentences, so the text can be larger than on the old combined page (where the phone is tall
    enough; a small screen keeps the compact size). 640 px: a phone in a browser with its bars
