@@ -33,7 +33,8 @@ export default {
         <circle cx="62" cy="40" r="3.4" fill="none" stroke={PAL.white} strokeWidth="2" />
         <path d="M65.4 40H71M69 40V43" stroke={PAL.white} strokeWidth="2" />
       </g>
-      <Hand pose="hold" x={20} y={64} rotate={78} scale={0.62} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
+      {/* The card between thumb and index finger, at its left edge (hands of 5 December 2026, pose "pinch") */}
+      <Hand pose="pinch" x={8.4} y={60} rotate={82} scale={0.78} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

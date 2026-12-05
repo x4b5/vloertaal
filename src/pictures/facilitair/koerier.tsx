@@ -10,8 +10,10 @@ export default {
       <Bust who="amina" x={58} y={116} scale={0.76} expr="pleased" bold />
       {/* The box in her hands */}
       <Box x={30} y={86} w={46} h={26} depth={14} label />
-      <Hand pose="fist" x={28} y={108} rotate={8} scale={0.55} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      <Hand pose="fist" x={88} y={104} rotate={-8} scale={0.55} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
+      {/* Her flat hands on the two sides of the box, palms in, the thumbs over its front (hands of 5
+          December 2026, pose "side") */}
+      <Hand pose="side" x={29} y={117} rotate={4} scale={0.64} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+      <Hand pose="side" x={90} y={114} rotate={-4} scale={0.64} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

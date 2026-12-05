@@ -244,7 +244,8 @@ export default {
         <Tick x={28} y={37} r={10} />
       </Move>
       <Move kind="from" dx={30}>
-        <Hand pose="point" x={112} y={44} rotate={-90} scale={0.62} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+        {/* The index finger on the top row (hands of 5 December 2026, pose "press") */}
+        <Hand pose="press" x={109.4} y={43.2} rotate={-90} scale={0.64} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       </Move>
     </g>
   ),
@@ -265,7 +266,8 @@ export default {
         <Tick x={28} y={80} r={10} />
       </Move>
       <Move kind="from" dy={-43}>
-        <Hand pose="point" x={112} y={87} rotate={-90} scale={0.62} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+        {/* The index finger on the bottom row (pose "press") */}
+        <Hand pose="press" x={109.4} y={86.2} rotate={-90} scale={0.64} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       </Move>
     </g>
   ),
@@ -339,7 +341,8 @@ export default {
         <Tick x={74} y={28} r={9} />
       </Move>
       <Move kind="from" dx={-38}>
-        <Hand pose="point" x={60} y={112} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+        {/* The index finger on the chosen card (pose "press") */}
+        <Hand pose="press" x={69.8} y={99.9} rotate={-12} scale={0.68} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
       </Move>
     </g>
   ),
@@ -352,7 +355,8 @@ export default {
       <Ground cx={60} cy={104} rx={54} ry={3.5} />
       {[8, 44, 80].map((x) => <Box key={x} x={x} y={74} w={26} h={28} depth={8} />)}
       <Move kind="steps" dx={-72} once>
-        <Hand pose="point" x={97} y={24} rotate={180} scale={0.66} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+        {/* The index finger taps the box (pose "press") */}
+        <Hand pose="press" x={93.8} y={40.6} rotate={180} scale={0.64} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
       </Move>
     </g>
   ),

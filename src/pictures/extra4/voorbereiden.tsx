@@ -31,13 +31,14 @@ export default {
       </Move>
       {/* Her hand with the pen, its tip at the end of the third point */}
       <Move kind="from" dx={-20}>
-        <Hand pose="hold" x={98} y={104} rotate={-45} scale={0.56} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
         <g transform="translate(75 79) rotate(40)">
           <path d="M0 0L8 -3.6V3.6Z" fill={PAL.mist} />
           <path d="M0 0L2.8 -1.3V1.3Z" fill={PAL.ink} />
           <rect x="8" y="-3.8" width="34" height="7.6" rx="2" fill={PAL.blue} />
           <rect x="8" y="0.8" width="34" height="3" rx="1.4" fill={PAL.blueShade} />
         </g>
+        {/* The pen between thumb and index finger (hands of 5 December 2026, pose "pinch"), the arm in from the right */}
+        <Hand pose="pinch" x={108.1} y={86.9} rotate={-78} scale={0.6} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} mirror />
       </Move>
     </g>
   ),

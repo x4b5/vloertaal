@@ -20,12 +20,13 @@ export default {
       {/* Bram */}
       <Bust who="bram" x={46} y={122} scale={0.68} expr="pleased" bold />
       {/* The wrench in his raised hand */}
-      <g transform="rotate(20 22 40)">
+      <g transform="translate(5 0) rotate(20 22 40)">
         <rect x="18" y="20" width="8" height="48" rx="3" fill={PAL.steel} />
         <path d="M12 14A10 10 0 0 1 32 14L28 22H16Z" fill={PAL.steel} />
         <path d="M18 8H26V16H18Z" fill={PAL.paper} />
       </g>
-      <Hand pose="hold" x={22} y={84} rotate={10} scale={0.58} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      {/* His fist round the handle, the end of the handle showing under it (5 December 2026) */}
+      <Hand pose="hold" x={19.4} y={61.6} rotate={20} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

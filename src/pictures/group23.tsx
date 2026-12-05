@@ -239,8 +239,9 @@ export default {
       <rect x="34" y="73" width="52" height="4" rx="1.6" fill={PAL.paperShade} />
       {/* Hands from below, a finger down on a key */}
       <Move kind="from" dy={18}>
-        <Hand pose="point" x={40} y={100} scale={0.74} rotate={4} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
-        <Hand pose="point" x={80} y={100} scale={0.74} rotate={-4} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} mirror />
+        {/* An index finger on a key, seen from the side (hands of 5 December 2026, pose "press") */}
+        <Hand pose="press" x={25.5} y={95} scale={0.72} rotate={14} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+        <Hand pose="press" x={92.5} y={95} scale={0.72} rotate={-14} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} mirror />
       </Move>
       <Move kind="show">
         <Motion x={34} y={58} dir={-90} spread={80} len={6} gap={7} color={PAL.sky} width={2.8} />
@@ -313,7 +314,8 @@ export default {
       <Handset x={54} y={50} k={1.15} />
       <Shine d="M24 36Q30 20 46 15" opacity={0.45} />
       <Move kind="from" dx={20} dy={22} once>
-        <Hand pose="point" x={96} y={116} rotate={-28} scale={0.8} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+        {/* The index finger on the red button (pose "press") */}
+        <Hand pose="press" x={95.8} y={104.4} rotate={-35} scale={0.8} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
       </Move>
     </g>
   ),

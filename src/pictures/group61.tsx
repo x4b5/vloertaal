@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Shine, type Pt } from './kit';
+import { Hand, Move, PAL, PINCH, SKIN, Shine, type Pt } from './kit';
 
 /**
  * Word pictures, group 61 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -269,9 +269,14 @@ export default {
     const tip = P(56, plank.y0, lz);
     const ang = -64;
     const t = (ang * Math.PI) / 180;
-    const grip: Pt = [tip[0] + Math.cos(t) * 30, tip[1] + Math.sin(t) * 30];
-    const s = 0.9;
-    const wrist: Pt = [grip[0] - s * 20 * Math.sin(t), grip[1] + s * 20 * Math.cos(t)];
+    // The hand holds the pencil between thumb and index finger (hands of 5 December 2026, pose
+    // "pinch"): PINCH of the hand's box lies on the pencil, 21 from its point; turned so the pencil
+    // runs through the pinch as in the kit.
+    const pin: Pt = [tip[0] + Math.cos(t) * 21, tip[1] + Math.sin(t) * 21];
+    const s = 0.88;
+    const rot = ang - 62;
+    const r = (rot * Math.PI) / 180;
+    const wrist: Pt = [pin[0] - s * (PINCH[0] * Math.cos(r) - PINCH[1] * Math.sin(r)), pin[1] - s * (PINCH[0] * Math.sin(r) + PINCH[1] * Math.cos(r))];
     return (
       <g>
         {footprint(plank.x0, plank.x1, plank.y1, plank.z0, plank.z1)}
@@ -283,7 +288,7 @@ export default {
         <Move kind="from" dx={-32}>
           <Pencil tip={tip} ang={ang} len={50} />
           {/* The hand round the pencil, the arm in an orange sleeve going off to the right */}
-          <Hand pose="hold" x={wrist[0]} y={wrist[1]} rotate={ang} scale={s} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+          <Hand pose="pinch" x={wrist[0]} y={wrist[1]} rotate={rot} scale={s} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
         </Move>
       </g>
     );
