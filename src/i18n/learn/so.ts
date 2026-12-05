@@ -348,7 +348,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Waxaa la weydiiyay in dhulka la dhammeeyay: haa, iyo waxa kale ee aad samaysay.", // nieuw, nalezen
     'c.happened.a.why': "Waxaa la weydiiyay cidda aragtay: adiga, oo horay ayaad u soo sheegtay.", // nieuw, nalezen
-    'c.yesterday.a.why': "Waxaa la weydiiyay halka aad joogtay: waad xanuunsanayd, oo waqtigii ayaad wacday.", // nieuw, nalezen
+    'c.yesterday.a.why': "Waxaa la weydiiyay halka aad joogtay: waad xanuunsanayd, oo toddobada ayaad wacday.", // nieuw, nalezen
     'c.howwasit.a.why': "Waxaa la weydiiyay sida ay ahayd: si fiican, iyo waxa aad samayseen.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Waxaa la weydiiyay sababta aad u wacayso: waad daahaysaa, iyo sababta.", // nieuw, nalezen
@@ -363,6 +363,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Ma hubid: ballan ma jiro, laakiin madaxa ayaa la weydiinayaa.", // nieuw, nalezen
     'c.complaint.a.why': "Macmiil cadhaysan: eray naxariis leh, iyo madaxa.", // nieuw, nalezen
     'c.athome.a.why': "Waxaa la weydiiyay muddada: qiyaastii saacad, iyo dhammaad nadiif ah.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Waxaa la weydiiyay in la quudiyay: haa, berkadahana waa la hubiyay.", // nieuw, nalezen
+    'c.mucking.a.why': "Waxaa la weydiiyay sababta albaabadu u furan yihiin: isku qasiddu gaas ayay keentaa, markaa banaanka joog.", // nieuw, nalezen
+    'c.milking.a.why': "Waxaa la weydiiyay sacdee: lambarka, oo caanaheedu haanta ma galaan.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Waxaa la weydiiyay in saaxiib eegi karo: maya, iyo sababta.", // nieuw, nalezen
+    'c.kennel.a.why': "Waxaa la weydiiyay eygee: magaca, iyo xadhigga la qaadanayo.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Waxaa la weydiiyay inaad salaaxi karto: ka fiican maya, iyo sababta.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Waxaa la weydiiyay waxa khaldan: waxa aad aragtay, oo la qoray.", // nieuw, nalezen
+    'c.petowner.a.why': "Waxaa la weydiiyay sida ay ahayd: way cuntay oo way ciyaartay.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Waxaa la weydiiyay kafee: haa, iyo jalxad cusub isla markiiba.", // nieuw, nalezen
+    'c.linen.a.why': "Waxaa la weydiiyay sababta: bar wasakh ah, taasna marti looma dhiibo.", // nieuw, nalezen
+    'c.knock.a.why': "Waxaa la codsaday goor dambe: dabcan, iyo saacaddee.", // nieuw, nalezen
+    'c.lostfound.a.why': "Waxaa la weydiiyay shaarjarka: qolka, oo waa la dhiibayaa.", // nieuw, nalezen
+    'c.campsite.a.why': "Waxaa la weydiiyay qashinka: meesha, iyo la socodka.", // nieuw, nalezen
+    'c.themepark.a.why': "Waxaa la codsaday in xeerka la leexiyo: maya edeb leh, iyo sababta.", // nieuw, nalezen
+    'c.festival.a.why': "Waxaa la codsaday in si kastaba loo galo: go'aankaagu ma aha, iyo meesha loo tago.", // nieuw, nalezen
+    'c.lostchild.a.why': "Waalid walwalsan: degganaan, su'aal, iyo warbixin.", // nieuw, nalezen
   },
 };
 export default t;

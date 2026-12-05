@@ -977,14 +977,14 @@ const laterUnits: Unit[] = [
       [
         ['inleveren', 'inleveren', 'to hand in (give back)', '📥'],
         ['laatstewerkdag', 'de laatste werkdag', 'the last working day', '🗓️'],
-        ['ontvangstbewijs', 'het ontvangstbewijs', 'the receipt (a paper that says you gave it back)', '🧾'],
+        ['ontvangstbewijs', 'het ontvangstbewijs', 'the receipt, the proof (a paper that says they got it from you)', '🧾'],
         ['spullen', 'de spullen', 'the things, your stuff', '🎒'],
-        ['samenwerking', 'de samenwerking', 'the working together', '🤝', false],
+        ['samenwerking', 'de samenwerking', 'working together, the cooperation', '🤝', false],
         ['missen', 'missen', 'to miss (someone)', '🥲', false],
       ],
       [
         ['Waar moet ik mijn pasje en mijn werkkleding inleveren?', 'Where must I hand in my card and my work clothes?'],
-        ['Bedankt voor de fijne samenwerking.', 'Thank you for working together so well.'],
+        ['Bedankt voor de fijne samenwerking.', 'Thank you for the nice time working together.'],
         ['Krijg ik mijn borg terug?', 'Do I get my deposit back?'],
       ],
       [['Vandaag is je laatste werkdag, toch?', 'Today is your last working day, right?'], ['Ja. Ik ga jullie missen!', 'Yes. I will miss you all!']],
@@ -4172,18 +4172,18 @@ export const toolsUnit = unit('tools', 'Smart tools', 'Slimme hulpmiddelen', '�
     'Show it with a photo',
     [
       ['fotomaken', 'een foto maken', 'to take a photo', '📸'],
-      ['beschadiging', 'de beschadiging', 'the damage', '💥'],
+      ['beschadiging', 'de beschadiging', 'the damage (a damaged spot, for example a dent or a scratch)', '💥'],
       ['knipperen', 'knipperen', 'to flash, to blink (a light)', '💡'],
       ['wazig', 'wazig', 'blurry (not sharp)', '🌫️'],
       ['scheur', 'de scheur', 'the crack, the tear', '⚡'],
-      ['vastleggen', 'vastleggen', 'to record (so it is not forgotten)', '📌', false],
+      ['vastleggen', 'vastleggen', 'to record (in a photo or in writing, so it is not forgotten)', '📌', false],
     ],
     [
       ['Ik maak een foto van de beschadiging.', 'I take a photo of the damage.'],
       ['De foto is wazig. Ik maak er nog een.', 'The photo is blurry. I will take another one.'],
       ["Mag ik hier foto's maken?", 'May I take photos here?'],
     ],
-    [['Wat is er mis met de machine?', 'What is wrong with the machine?'], ['Dit lampje knippert. Ik stuur je een foto.', 'This light is flashing. I will send you a photo.']],
+    [['Wat is er mis met de machine?', 'What is wrong with the machine?'], ['Er knippert een rood lampje. Ik stuur je een foto.', 'A red light is flashing. I will send you a photo.']],
   ),
 ]);
 
@@ -5576,9 +5576,9 @@ const withExtraFour = (u: Unit): Unit => (extraFour[u.id] ? { ...u, lessons: [..
 // form everybody needs), and how it went ("ging"). Each word is a done form with its verb in the
 // English ("gedaan: done (from doen)"), so a learner sees the pair; the rule itself is the exercise
 // "Zeg dat het klaar is" (src/lib/exercises.ts pastExercise). Already words of other lessons, used
-// here in a sentence or the chat only: "nog niet" (l.notyet), "gevallen" (l.privacy), "druk"
+// here in a sentence or the chat only: "nog niet" (l.notyet), "druk"
 // (l.calm), "ziek", "de dokter" and "vandaag" (l.sick), "melden" (l.gethelp). A basis unit right
-// after "Je werk afronden" in the theme "Op het werk" (src/content/themes.ts). The drawings
+// after "Je werk afronden" in the theme "Je baan" (src/content/themes.ts). The drawings
 // src/pictures/groupPast.tsx; what has no picture is a time word or a verb
 // form you cannot draw. Belgium: the same Dutch (src/content/taalBe/inventory.ts).
 const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6b5b95', [
@@ -5609,7 +5609,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
       ['gestopt', 'gestopt', 'stopped (from stoppen: to stop)', '🛑'],
       ['gezien', 'gezien', 'seen (from zien: to see)', '👀', false],
       ['gemeld', 'gemeld', 'reported (from melden: to report)', '📣', false],
-      ['perongeluk', 'per ongeluk', 'by accident (not on purpose)', '🙊', false],
+      ['perongeluk', 'per ongeluk', 'by accident (not on purpose)', '🫢', false],
     ],
     [
       ['Wat is er gebeurd?', 'What has happened?'],
@@ -5717,7 +5717,7 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
     [
       ['Er ligt glas op de vloer. Daarom veeg ik het meteen op.', 'There is glass on the floor. That is why I sweep it up straight away.'],
       ['De machine lekt olie. Daarom zet ik hem uit.', 'The machine is leaking oil. That is why I switch it off.'],
-      ['Ik ben erg moe. Daarom neem ik even pauze.', 'I am very tired. That is why I take a short break.'],
+      ['Ik ben erg moe. Daarom vraag ik om een korte pauze.', 'I am very tired. That is why I ask for a short break.'],
     ],
     [['Waarom is de gang afgezet?', 'Why is the corridor closed off?'], ['Er ligt olie op de vloer. Daarom moet je even omlopen.', 'There is oil on the floor. So you have to walk around.']],
   ),
@@ -5725,7 +5725,7 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
     'askwhy',
     'May I ask why?',
     [
-      ['zodat', 'zodat', 'so that', '🎯', false],
+      ['zodat', 'zodat', 'so that (the verb goes to the end)', '🎯', false],
       ['bedoeling', 'de bedoeling', 'the idea, the purpose (what someone wants to happen)', '🧭', false],
       ['snappen', 'snappen', 'to get it, to understand', '💡'],
       ['logisch', 'logisch', 'logical, it makes sense', '🧩', false],
@@ -5734,7 +5734,7 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
     ],
     [
       ['Mag ik vragen waarom?', 'May I ask why?'],
-      ['Wat is de bedoeling hiervan?', 'What is the idea of this?'],
+      ['Wat is de bedoeling van die regel?', 'What is the idea behind that rule?'],
       ['Nu snap ik het. Dat is logisch.', 'Now I get it. That makes sense.'],
     ],
     [['Waarom dragen we hier een hesje?', 'Why do we wear a vest here?'], ['Zodat de chauffeur ons goed ziet.', 'So that the driver can see us well.']],
@@ -5764,7 +5764,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
     [
       ['Goedemorgen, kan ik u helpen?', 'Good morning, can I help you?'],
       ['De lift is daar, aan het eind van de gang.', 'The lift is there, at the end of the corridor.'],
-      ['Dat weet ik niet. Vraag het even bij de receptie.', 'I do not know. Please ask at the reception.'],
+      ['Dat weet ik niet. U kunt het vragen bij de receptie.', 'I do not know. You can ask at the reception.'],
     ],
     [['Sorry, waar is de vergaderzaal?', 'Excuse me, where is the meeting room?'], ['Op de tweede verdieping. Neem de lift en ga dan linksaf.', 'On the second floor. Take the lift and then turn left.']],
   ),
@@ -5781,7 +5781,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
     ],
     [
       ['Een momentje, ik vraag het na.', 'One moment, I will check.'],
-      ['Ik weet het niet zeker. Ik beloof niets.', 'I am not sure. I am not promising anything.'],
+      ['Ik weet het niet zeker. Dat kan ik niet beloven.', 'I am not sure. I cannot promise that.'],
       ['Wilt u even wachten? Ik kom zo terug.', 'Would you wait a moment? I will be right back.'],
     ],
     [['Kan het vandaag nog klaar zijn?', 'Can it be ready today?'], ['Dat weet ik niet zeker. Ik vraag het even aan mijn leidinggevende.', 'I am not sure. I will ask my supervisor.']],
@@ -5791,7 +5791,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
     'A customer complains',
     [
       ['klagen', 'klagen', 'to complain', '😤'],
-      ['excuses', 'de excuses', 'the apology', '🙏', false],
+      ['excuses', 'de excuses', 'the apologies ("mijn excuses": I am sorry)', '🙏', false],
       ['ontevreden', 'ontevreden', 'not happy, dissatisfied', '🙁', false],
       ['vervelend', 'vervelend', 'annoying, unpleasant', '😣', false],
       ['agressief', 'agressief', 'aggressive (angry and wanting to hurt)', '😡', false],
@@ -5802,7 +5802,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
       ['Ik begrijp dat u ontevreden bent.', 'I understand that you are not happy.'],
       ['Ik geef uw klacht door aan mijn leidinggevende.', 'I will pass your complaint on to my supervisor.'],
     ],
-    [['Dit is al de tweede keer dat het fout gaat!', 'This is already the second time it goes wrong!'], ['Wat vervelend. Ik haal mijn leidinggevende erbij.', 'I am sorry. I will get my supervisor.']],
+    [['Dit is al de tweede keer dat het fout gaat!', 'This is already the second time it has gone wrong!'], ['Wat vervelend. Ik haal mijn leidinggevende erbij.', 'I am sorry to hear that. I will get my supervisor.']],
   ),
   lesson(
     'athome',
@@ -5821,6 +5821,325 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
       ['Ik ben klaar. Wilt u de werkbon tekenen?', 'I am finished. Would you sign the work order?'],
     ],
     [['Hoe lang duurt het nog?', 'How much longer will it take?'], ['Ongeveer een uur. Daarna ruim ik alles netjes op.', 'About an hour. After that I will tidy everything up.']],
+  ),
+]);
+
+// ---- Animals: the farm and animal care (the owner's choice, 4 December 2026) ----
+// The two own units of the new sector Dieren (src/content/sectors.ts `animals`, in the group "Zorg,
+// kinderen en dieren"): livestock farming (feeding, mucking out, milking, hygiene between farm and
+// outside) and animal care (kennels and cages, safe handling, a sick animal, the owner of a pet).
+// In the path of a learner who chose Dieren they come in the sector slot; in every other course they
+// are appended at the very end (workUnits below), so no existing course changes. Already words of
+// other lessons, used here in a sentence or the chat only: "de laarzen", "het medicijn" and "ophalen". The drawings (placeholders for now): src/pictures/groupDieren.tsx.
+
+const livestockUnit = unit('livestock', 'Working with livestock', 'Werken met vee', '🐄', '#7d6a2e', [
+  lesson(
+    'feeding',
+    'Feeding the animals',
+    [
+      ['voer', 'het voer', 'the feed (food for animals)', '🌾'],
+      ['voeren', 'voeren', 'to feed (animals)', '🥣'],
+      ['drinkbak', 'de drinkbak', 'the drinking trough', '💧'],
+      ['hooi', 'het hooi', 'the hay', '🌿'],
+      ['stro', 'het stro', 'the straw', '🟨'],
+      ['kalf', 'het kalf', 'the calf', '🐮'],
+    ],
+    [
+      ['Geef de kalveren twee keer per dag melk.', 'Give the calves milk twice a day.'],
+      ['Is de drinkbak leeg? Vul hem meteen.', 'Is the drinking trough empty? Fill it at once.'],
+      ['Leg vers stro bij de kalveren.', 'Put fresh straw down for the calves.'],
+    ],
+    [['Heb je de kalveren al gevoerd?', 'Have you fed the calves yet?'], ['Ja, en ik heb de drinkbakken gecontroleerd.', 'Yes, and I checked the drinking troughs.']],
+  ),
+  lesson(
+    'mucking',
+    'Cleaning out the stable',
+    [
+      ['stal', 'de stal', 'the stable, the cowshed', '🏚️'],
+      ['uitmesten', 'uitmesten', 'to muck out (clean the dung out of a stable)', '🧹'],
+      ['mest', 'de mest', 'the dung, the manure', '💩'],
+      ['mestkelder', 'de mestkelder', 'the manure pit (under the stable floor)', '🕳️'],
+      ['trekker', 'de trekker', 'the tractor', '🚜'],
+      ['ventilatie', 'de ventilatie', 'the ventilation (fresh air in and out)', '🌬️'],
+    ],
+    [
+      ['Ik mest de stal elke ochtend uit.', 'I muck out the stable every morning.'],
+      ['Ga nooit in de mestkelder.', 'Never go into the manure pit.'],
+      ['Pas op, de trekker rijdt achteruit.', 'Watch out, the tractor is reversing.'],
+    ],
+    [['Waarom staan alle deuren open?', 'Why are all the doors open?'], ['We gaan de mest mixen. Dan komt er gevaarlijk gas vrij. Blijf buiten.', 'We are going to mix the manure. Then dangerous gas comes out. Stay outside.']],
+  ),
+  lesson(
+    'milking',
+    'Milking',
+    [
+      ['koe', 'de koe', 'the cow', '🐄'],
+      ['melken', 'melken', 'to milk', '🥛'],
+      ['melkrobot', 'de melkrobot', 'the milking robot', '🤖'],
+      ['uier', 'de uier', 'the udder', '🍼'],
+      ['melktank', 'de melktank', 'the milk tank', '🛢️'],
+      ['oormerk', 'het oormerk', 'the ear tag (the number in the ear of an animal)', '🏷️'],
+    ],
+    [
+      ['Ik melk de koeien om vijf uur.', 'I milk the cows at five o’clock.'],
+      ['Kijk eerst naar het oormerk.', 'Look at the ear tag first.'],
+      ['De melk van deze koe mag niet in de tank.', 'The milk of this cow may not go into the tank.'],
+    ],
+    [['Welke koe krijgt medicijnen?', 'Which cow is getting medicine?'], ['Nummer 312. Haar melk gaat niet in de melktank.', 'Number 312. Her milk does not go into the milk tank.']],
+  ),
+  lesson(
+    'farmhygiene',
+    'Clean in, clean out',
+    [
+      ['ontsmetten', 'ontsmetten', 'to disinfect', '🧴'],
+      ['bedrijfskleding', 'de bedrijfskleding', 'the farm clothes (clothes that stay at work)', '👕'],
+      ['varken', 'het varken', 'the pig', '🐖'],
+      ['kip', 'de kip', 'the chicken', '🐔'],
+      ['dierziekte', 'de dierziekte', 'the animal disease', '🦠', false],
+      ['douchen', 'douchen', 'to shower', '🚿'],
+    ],
+    [
+      ['Ik douche voor ik naar de varkens ga.', 'I shower before I go to the pigs.'],
+      ['Trek eerst de bedrijfskleding aan.', 'Put on the farm clothes first.'],
+      ['Ontsmet je laarzen bij de deur.', 'Disinfect your boots at the door.'],
+    ],
+    [['Mag mijn vriend even in de stal kijken?', 'May my friend have a quick look in the stable?'], ['Nee, dat mag niet. Zo komt er geen dierziekte binnen.', 'No, that is not allowed. That way no animal disease gets in.']],
+  ),
+]);
+
+const animalcareUnit = unit('animalcare', 'Animal care', 'Dierverzorging', '🐕', '#a0612b', [
+  lesson(
+    'kennel',
+    'Cages and kennels',
+    [
+      ['hond', 'de hond', 'the dog', '🐕'],
+      ['kat', 'de kat', 'the cat', '🐈'],
+      ['kooi', 'de kooi', 'the cage', '🐾'],
+      ['voerbak', 'de voerbak', 'the food bowl', '🥣'],
+      ['uitlaten', 'uitlaten', 'to walk (a dog)', '🦮'],
+      ['riem', 'de riem', 'the lead, the leash', '🪢'],
+    ],
+    [
+      ['Ik laat de honden om acht uur uit.', 'I walk the dogs at eight o’clock.'],
+      ['Maak de kooi elke dag schoon.', 'Clean the cage every day.'],
+      ['Doe de deur van de kooi goed dicht.', 'Close the cage door properly.'],
+    ],
+    [['Welke hond moet nog uit?', 'Which dog still has to go out?'], ['Max. Neem een korte riem, hij trekt hard.', 'Max. Take a short lead, he pulls hard.']],
+  ),
+  lesson(
+    'animalsafe',
+    'Safe with animals',
+    [
+      ['bijten', 'bijten', 'to bite', '🦷'],
+      ['krabben', 'krabben', 'to scratch', '🐾'],
+      ['muilkorf', 'de muilkorf', 'the muzzle', '😷'],
+      ['grommen', 'grommen', 'to growl', '😠'],
+      ['aaien', 'aaien', 'to stroke, to pet', '🤚'],
+      ['trappen', 'trappen', 'to kick (an animal kicks)', '🐴'],
+    ],
+    [
+      ['Ga niet achter het paard staan.', 'Do not stand behind the horse.'],
+      ['Deze hond bijt. Doe eerst de muilkorf om.', 'This dog bites. Put the muzzle on first.'],
+      ['Ik ben gebeten. Wat moet ik doen?', 'I have been bitten. What should I do?'],
+    ],
+    [['Mag ik de kat aaien?', 'May I stroke the cat?'], ['Liever niet. Ze is bang en krabt snel.', 'Better not. She is scared and scratches quickly.']],
+  ),
+  lesson(
+    'sickanimal',
+    'A sick animal',
+    [
+      ['dierenarts', 'de dierenarts', 'the vet', '🩺'],
+      ['mank', 'mank', 'lame (walks badly)', '🦿'],
+      ['eetlust', 'de eetlust', 'the appetite', '🍽️', false],
+      ['lusteloos', 'lusteloos', 'listless (tired, no energy)', '😔', false],
+      ['apartzetten', 'apart zetten', 'to put apart (away from the others)', '↔️'],
+      ['gedrag', 'het gedrag', 'the behaviour', '👀', false],
+    ],
+    [
+      ['Deze hond loopt mank.', 'This dog is limping.'],
+      ['De kat eet niet. Moet de dierenarts komen?', 'The cat is not eating. Should the vet come?'],
+      ['Zet het zieke dier apart.', 'Put the sick animal apart.'],
+    ],
+    [['Wat is er met Bello?', 'What is wrong with Bello?'], ['Hij eet niet en ligt de hele dag stil. Ik heb het opgeschreven.', 'He does not eat and lies still all day. I wrote it down.']],
+  ),
+  lesson(
+    'petowner',
+    'The owner and the pet',
+    [
+      ['eigenaar', 'de eigenaar', 'the owner', '🧑'],
+      ['huisdier', 'het huisdier', 'the pet', '🐹'],
+      ['vaccinatie', 'de vaccinatie', 'the vaccination', '💉'],
+      ['chip', 'de chip', 'the microchip (under the skin of an animal)', '🔖'],
+      ['borstelen', 'borstelen', 'to brush', '🪮'],
+      ['vacht', 'de vacht', 'the coat, the fur (of an animal)', '🧶'],
+    ],
+    [
+      ['U kunt Bello om vijf uur ophalen.', 'You can pick Bello up at five o’clock.'],
+      ['Heeft uw hond alle vaccinaties?', 'Has your dog had all its vaccinations?'],
+      ['Ik heb zijn vacht vandaag geborsteld.', 'I brushed his coat today.'],
+    ],
+    [['Hoe ging het met Luna?', 'How did it go with Luna?'], ['Goed. Ze heeft goed gegeten en veel gespeeld.', 'Fine. She ate well and played a lot.']],
+  ),
+]);
+
+// ---- Hotel and recreation: the hotel, the campsite, the park, the festival (the owner's choice, 4 December 2026) ----
+// The two own units of the new sector Hotel en recreatie (src/content/sectors.ts `recreation`, in the
+// group "Winkel en horeca"): the hotel behind the scenes (the breakfast buffet, the linen room,
+// knocking at a guest's room, lost property; cleaning a hotel room is in housekeepingUnit) and
+// recreation (a campsite, an attraction, a festival, a lost child). In the path of a learner who
+// chose this sector they come in the sector slot; in every other course they are appended at the
+// very end (workUnits below), so no existing course changes. Already words of other lessons, used
+// here in a sentence or the chat only: "de gast", "de receptie", "de kamer", "het laken", "de
+// handdoek", "de gang", "de ingang", "de portofoon" and "de ouder". The drawings (placeholders for
+// now): src/pictures/groupHotel.tsx.
+
+const hotelUnit = unit('hotel', 'Working in a hotel', 'Werken in een hotel', '🏨', '#7a4d8a', [
+  lesson(
+    'buffet',
+    'The breakfast buffet',
+    [
+      ['buffet', 'het buffet', 'the buffet (food on a table, guests take it themselves)', '🥐'],
+      ['roerei', 'het roerei', 'the scrambled eggs', '🍳'],
+      ['servet', 'het servet', 'the napkin', '🧻'],
+      ['dekken', 'de tafel dekken', 'to lay the table', '🍽️'],
+      ['koffiekan', 'de koffiekan', 'the coffee pot', '☕'],
+      ['op', 'op', 'used up, finished (nothing left)', '🫙', false],
+    ],
+    [
+      ['Het roerei is bijna op. Ik haal nieuw.', 'The scrambled eggs are almost finished. I will get new ones.'],
+      ['Ik dek de tafels voor het ontbijt.', 'I lay the tables for breakfast.'],
+      ['Het buffet sluit om half elf.', 'The buffet closes at half past ten.'],
+    ],
+    [['Is er nog koffie?', 'Is there any coffee left?'], ['Ja, ik breng meteen een nieuwe koffiekan.', 'Yes, I will bring a new coffee pot right away.']],
+  ),
+  lesson(
+    'linen',
+    'The linen room',
+    [
+      ['wasgoed', 'het wasgoed', 'the laundry (things to wash)', '🧺'],
+      ['linnenkamer', 'de linnenkamer', 'the linen room (where sheets and towels are kept)', '🗄️'],
+      ['vouwen', 'vouwen', 'to fold', '👕'],
+      ['vlek', 'de vlek', 'the stain', '🟤'],
+      ['wasmachine', 'de wasmachine', 'the washing machine', '🫧'],
+      ['droger', 'de droger', 'the dryer', '🌀'],
+    ],
+    [
+      ['Vouw de handdoeken zo, met de rand naar voren.', 'Fold the towels like this, with the edge to the front.'],
+      ['Dit laken heeft een vlek. Ik leg het apart.', 'This sheet has a stain. I put it aside.'],
+      ['De droger is klaar. Haal het wasgoed eruit.', 'The dryer has finished. Take the laundry out.'],
+    ],
+    [['Waarom leg je dat laken apart?', 'Why are you putting that sheet aside?'], ['Er zit een vlek in. Dat geven we niet aan een gast.', 'There is a stain on it. We do not give that to a guest.']],
+  ),
+  lesson(
+    'knock',
+    'Knock first',
+    [
+      ['aankloppen', 'aankloppen', 'to knock (on a door)', '✋'],
+      ['nietstoren', 'niet storen', 'do not disturb (the sign on a door)', '🔕'],
+      ['schoonmaakkar', 'de schoonmaakkar', 'the cleaning trolley', '🛒'],
+      ['minibar', 'de minibar', 'the minibar (a small fridge in a hotel room)', '🧃'],
+      ['sleutelkaart', 'de sleutelkaart', 'the key card', '💳'],
+      ['later', 'later', 'later', '⏳', false],
+    ],
+    [
+      ['Klop twee keer aan, en zeg wie je bent.', 'Knock twice, and say who you are.'],
+      ['Hangt het bordje niet storen aan de deur? Ga dan niet naar binnen.', 'Is the do not disturb sign on the door? Then do not go in.'],
+      ['Mijn sleutelkaart werkt niet op deze deur.', 'My key card does not work on this door.'],
+    ],
+    [['Kunt u mijn kamer later doen?', 'Can you do my room later?'], ['Natuurlijk. Hoe laat past het u?', 'Of course. What time suits you?']],
+  ),
+  lesson(
+    'lostfound',
+    'Found something? Hand it in',
+    [
+      ['gevonden', 'het gevonden voorwerp', 'the lost property (a thing someone found)', '🔎'],
+      ['portemonnee', 'de portemonnee', 'the wallet, the purse', '👛'],
+      ['afgeven', 'afgeven', 'to hand in, to hand over', '🤲'],
+      ['oplader', 'de oplader', 'the charger (for a phone)', '🔌'],
+      ['sieraad', 'het sieraad', 'the piece of jewellery', '💍'],
+      ['zonnebril', 'de zonnebril', 'the sunglasses', '🕶️'],
+    ],
+    [
+      ['Ik heb een portemonnee gevonden in kamer 108.', 'I found a wallet in room 108.'],
+      ['Geef het af bij de receptie.', 'Hand it in at the reception.'],
+      ['Schrijf op waar en wanneer je het vond.', 'Write down where and when you found it.'],
+    ],
+    [['Wat doe je met die oplader?', 'What are you doing with that charger?'], ['Die lag in kamer 12. Ik geef hem af bij de receptie.', 'It was in room 12. I am handing it in at the reception.']],
+  ),
+]);
+
+const recreationUnit = unit('recreation', 'Campsite, park and events', 'Recreatie en evenementen', '🎡', '#2b7a8a', [
+  lesson(
+    'campsite',
+    'At the campsite',
+    [
+      ['camping', 'de camping', 'the campsite', '⛺'],
+      ['tent', 'de tent', 'the tent', '🏕️'],
+      ['caravan', 'de caravan', 'the caravan', '🚐'],
+      ['sanitairgebouw', 'het sanitairgebouw', 'the toilet and shower block', '🚻'],
+      ['standplaats', 'de standplaats', 'the pitch (the place for a tent or caravan)', '🅿️'],
+      ['bungalow', 'de bungalow', 'the holiday cottage', '🏡'],
+    ],
+    [
+      ['Ik maak het sanitairgebouw drie keer per dag schoon.', 'I clean the toilet and shower block three times a day.'],
+      ['Uw standplaats is nummer 45, bij het grasveld.', 'Your pitch is number 45, by the lawn.'],
+      ['De bungalow moet om tien uur leeg zijn.', 'The cottage must be empty by ten o’clock.'],
+    ],
+    [['Waar kan ik mijn afval kwijt?', 'Where can I put my rubbish?'], ['Bij de ingang staan de containers. Ik loop even met u mee.', 'The bins are by the entrance. I will walk there with you.']],
+  ),
+  lesson(
+    'themepark',
+    'At the attraction',
+    [
+      ['attractie', 'de attractie', 'the ride (in a theme park)', '🎢'],
+      ['wachtrij', 'de wachtrij', 'the queue', '🧍'],
+      ['beugel', 'de beugel', 'the safety bar (on a ride)', '🔒'],
+      ['meetlat', 'de meetlat', 'the height board (how tall you must be)', '📏'],
+      ['draaimolen', 'de draaimolen', 'the merry-go-round', '🎠'],
+      ['groot', 'groot genoeg', 'tall enough', '🧒', false],
+    ],
+    [
+      ['Doe de beugel naar beneden, tot u een klik hoort.', 'Pull the safety bar down until you hear a click.'],
+      ['Je bent nog te klein voor deze attractie. Sorry.', 'You are still too small for this ride. Sorry.'],
+      ['Blijf zitten tot de attractie helemaal stilstaat.', 'Stay seated until the ride has stopped completely.'],
+    ],
+    [['Mag mijn zoon er toch in? Hij is bijna groot genoeg.', 'May my son go on it anyway? He is almost tall enough.'], ['Nee, sorry. Het is voor zijn veiligheid.', 'No, sorry. It is for his safety.']],
+  ),
+  lesson(
+    'festival',
+    'At a festival',
+    [
+      ['festival', 'het festival', 'the festival', '🎪'],
+      ['podium', 'het podium', 'the stage', '🎤'],
+      ['polsbandje', 'het polsbandje', 'the wristband (your ticket)', '🎟️'],
+      ['afbouwen', 'afbouwen', 'to take down (a stage, a tent)', '🔧'],
+      ['dranghek', 'het dranghek', 'the crowd barrier', '🚧'],
+      ['menigte', 'de menigte', 'the crowd', '👥'],
+    ],
+    [
+      ['Laat uw polsbandje even zien, alstublieft.', 'Please show your wristband.'],
+      ['Na het festival bouwen we het podium af.', 'After the festival we take down the stage.'],
+      ['Houd de nooduitgang altijd vrij.', 'Always keep the emergency exit clear.'],
+    ],
+    [['Ik ben mijn polsbandje kwijt. Mag ik toch naar binnen?', 'I have lost my wristband. May I come in anyway?'], ['Dat mag ik niet beslissen. Ga even naar de kassa bij de ingang.', 'I am not allowed to decide that. Please go to the ticket office at the entrance.']],
+  ),
+  lesson(
+    'lostchild',
+    'A child is lost',
+    [
+      ['verdwaald', 'verdwaald', 'lost (does not know the way)', '😢'],
+      ['ontmoetingspunt', 'het ontmoetingspunt', 'the meeting point', '📍'],
+      ['omroepen', 'omroepen', 'to announce (over the speakers)', '📢'],
+      ['jas', 'de jas', 'the coat', '🧥'],
+      ['pet', 'de pet', 'the cap', '🧢'],
+      ['beschrijving', 'de beschrijving', 'the description (what someone looks like)', '📝', false],
+    ],
+    [
+      ['Hoe heet je? Waar zijn je ouders?', 'What is your name? Where are your parents?'],
+      ['Wat heeft hij aan? Een rode jas en een blauwe pet.', 'What is he wearing? A red coat and a blue cap.'],
+      ['Kom maar mee naar het ontmoetingspunt.', 'Come with me to the meeting point.'],
+    ],
+    [['Ik zie mijn zoon niet meer!', 'I cannot see my son any more!'], ['Blijf rustig. Wat heeft hij aan? Ik meld het meteen.', 'Stay calm. What is he wearing? I will report it right away.']],
   ),
 ]);
 
@@ -5912,6 +6231,14 @@ export const workUnits: Unit[] = [
   reasonUnit,
   // "Klanten helpen" (4 December 2026), a basis unit at the very end (see "Helping customers" above).
   customersUnit,
+  // The own units of the new sector Dieren (4 December 2026), at the very end (see "Animals: the
+  // farm and animal care" above).
+  livestockUnit,
+  animalcareUnit,
+  // The own units of the new sector Hotel en recreatie (4 December 2026), at the very end (see
+  // "Hotel and recreation" above).
+  hotelUnit,
+  recreationUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

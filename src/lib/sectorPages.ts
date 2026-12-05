@@ -43,6 +43,8 @@ export const SECTOR_PAGES: readonly SectorPage[] = [
   { id: 'food', path: '/voedingsindustrie/', name: 'Voedingsindustrie', phrase: 'de voedingsindustrie', short: 'voedselproductie' },
   { id: 'waste', path: '/afval-en-recycling/', name: 'Afval en recycling', phrase: 'het afval en de recycling', short: 'de afvalbranche' },
   { id: 'childcare', path: '/kinderopvang/', name: 'Kinderopvang', phrase: 'de kinderopvang', short: 'de kinderopvang' },
+  { id: 'animals', path: '/dieren/', name: 'Dieren', phrase: 'de veehouderij en dierverzorging', short: 'werk met dieren' },
+  { id: 'recreation', path: '/recreatie/', name: 'Hotel en recreatie', phrase: 'hotel, camping en pretpark', short: 'de recreatie' },
 ];
 
 const unit = (id: string): Unit => {

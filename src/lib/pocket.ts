@@ -46,6 +46,9 @@ export const pocketPicks: Record<string, string[]> = {
   // Metselen, hout en vastmaken (20 November 2026): six lessons, five places; the tips' lines,
   // without "Ik teken het eerst af." (l.square).
   'u.ruwbouw': ['c.brick.p', 'c.wall.p', 'c.wood.p', 'c.screw.p', 'c.fix.p'],
+  // Recreatie en evenementen (4 December 2026): its tips' lines are long; one line of each lesson,
+  // the lost child twice (what you say to the child, and where you take it).
+  'u.recreation': ['s.lostchild.1', 's.themepark.2', 's.festival.3', 's.campsite.3', 's.lostchild.3'],
 };
 
 /** A tip's phrase longer than this does not fit the card (two lines at most). */

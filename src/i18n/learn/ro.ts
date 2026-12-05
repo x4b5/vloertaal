@@ -353,7 +353,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Te întreabă dacă ai făcut podeaua: da, și ce ai mai făcut.", // nieuw, nalezen
     'c.happened.a.why': "Te întreabă cine a văzut: tu, și ai anunțat deja.", // nieuw, nalezen
-    'c.yesterday.a.why': "Te întreabă unde ai fost: ți-a fost rău și ai sunat la timp.", // nieuw, nalezen
+    'c.yesterday.a.why': "Te întreabă unde ai fost: ți-a fost rău și ai sunat la ora șapte.", // nieuw, nalezen
     'c.howwasit.a.why': "Te întreabă cum a mers: bine, și ce ați făcut.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Te întreabă de ce suni: întârzii și motivul.", // nieuw, nalezen
@@ -368,6 +368,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Nu știi sigur: nicio promisiune, dar îl întrebi pe șef.", // nieuw, nalezen
     'c.complaint.a.why': "Un client furios: o vorbă bună și șeful.", // nieuw, nalezen
     'c.athome.a.why': "Te întreabă cât mai durează: cam o oră și ordine la final.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Te întreabă dacă i-ai hrănit: da, și adăpătorile verificate.", // nieuw, nalezen
+    'c.mucking.a.why': "Te întreabă de ce sunt ușile deschise: amestecarea eliberează gaz, așa că stai afară.", // nieuw, nalezen
+    'c.milking.a.why': "Te întreabă care vacă: numărul, și laptele ei nu intră în tanc.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Te întreabă dacă un prieten se poate uita: nu, și de ce.", // nieuw, nalezen
+    'c.kennel.a.why': "Te întreabă ce câine: numele și ce lesă să iei.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Te întreabă dacă o poate mângâia: mai bine nu, și de ce.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Te întreabă ce are: ce ai văzut, notat.", // nieuw, nalezen
+    'c.petowner.a.why': "Te întreabă cum a fost: a mâncat și s-a jucat.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Te întreabă de cafea: da, și imediat o cafetieră nouă.", // nieuw, nalezen
+    'c.linen.a.why': "Te întreabă de ce: o pată, și asta nu e pentru oaspeți.", // nieuw, nalezen
+    'c.knock.a.why': "Te roagă să vii mai târziu: desigur, și la ce oră.", // nieuw, nalezen
+    'c.lostfound.a.why': "Te întreabă de încărcător: din ce cameră, și îl predai.", // nieuw, nalezen
+    'c.campsite.a.why': "Te întreabă de gunoi: unde, și îl însoțești.", // nieuw, nalezen
+    'c.themepark.a.why': "Te roagă să încalci regula: un „nu” frumos, și de ce.", // nieuw, nalezen
+    'c.festival.a.why': "Te roagă să-l lași totuși să intre: nu decizi tu, și unde să meargă.", // nieuw, nalezen
+    'c.lostchild.a.why': "Un părinte îngrijorat: calm, o întrebare și un anunț.", // nieuw, nalezen
   },
 };
 

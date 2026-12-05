@@ -20,6 +20,7 @@ import { schrijvenUnit } from './units/schrijven';
 import { loopbaanUnit } from './units/loopbaan';
 import { buildUnit, careUnit, cleanUnit, factoryUnit, horecaUnit, kasUnit, techniekUnit, warehouseUnit, werkplaatsUnit } from './units/sector';
 import { afvalUnit, beveiligingUnit, facilitairUnit, groenUnit, kinderopvangUnit, voedingUnit } from './units/sector2';
+import { dierenUnit, recreatieUnit } from './units/sector3';
 
 /**
  * The Werkregels track (docs/werkregels-curriculum.md), in path order: zoeken → beginnen →
@@ -59,9 +60,12 @@ export const rulesUnits: RuleUnit[] = [
  * group "Bouw en techniek", src/content/sectors.ts). The winkel last: a basis unit until it got a
  * sector card (31 October 2026, group "Winkel en horeca"); it has 3 lessons. The six sectors of 23
  * November 2026 (curriculum, deel 9: groen, facilitair, beveiliging, voeding, afval, kinderopvang;
- * ./units/sector2.ts) after it, in the order of src/content/sectors.ts.
+ * ./units/sector2.ts) after it, in the order of src/content/sectors.ts. Dieren (4 December 2026,
+ * curriculum, deel 10; ./units/sector3.ts) and Hotel en recreatie (curriculum, deel 11, same file) last.
  */
 export const sectorRulesUnits: RuleUnit[] = [
   warehouseUnit, buildUnit, factoryUnit, careUnit, horecaUnit, cleanUnit, kasUnit, techniekUnit, werkplaatsUnit, winkelUnit,
   groenUnit, facilitairUnit, beveiligingUnit, voedingUnit, afvalUnit, kinderopvangUnit,
+  dierenUnit,
+  recreatieUnit,
 ];

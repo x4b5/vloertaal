@@ -198,6 +198,16 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "Umiem wskazać gościowi drogę.", // nieuw, nalezen
     'kjn.u.customers.2': "Umiem spokojnie zareagować, gdy klient się skarży.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "Umiem powiedzieć, że poidło jest zepsute.", // nieuw, nalezen
+    'kjn.u.livestock.2': "Umiem zapytać, która krowa dostaje leki.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "Umiem powiedzieć, co widzę u chorego zwierzęcia.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "Umiem opowiedzieć właścicielowi, jak było.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'kjn.u.hotel.1': "Umiem zapytać gościa, kiedy posprzątać jego pokój.", // nieuw, nalezen
+    'kjn.u.hotel.2': { m: "Umiem powiedzieć, gdzie coś znalazłem.", f: "Umiem powiedzieć, gdzie coś znalazłam.", x: "Umiem powiedzieć, gdzie coś zostało znalezione." }, // nieuw, nalezen
+    'kjn.u.recreation.1': "Umiem uprzejmie wyjaśnić odwiedzającemu, że czegoś nie wolno.", // nieuw, nalezen
+    'kjn.u.recreation.2': "Umiem powiedzieć, w co jest ubrane dziecko.", // nieuw, nalezen
   },
 };
 

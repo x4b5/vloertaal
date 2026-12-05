@@ -351,7 +351,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Perguntam-te se o chão está feito: sim, e o que mais fizeste.", // nieuw, nalezen
     'c.happened.a.why': "Perguntam-te quem viu: tu, e já avisaste.", // nieuw, nalezen
-    'c.yesterday.a.why': "Perguntam-te onde estiveste: doente, e ligaste a tempo.", // nieuw, nalezen
+    'c.yesterday.a.why': "Perguntam-te onde estiveste: doente, e ligaste às sete.", // nieuw, nalezen
     'c.howwasit.a.why': "Perguntam-te como correu: bem, e o que fizeram.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Perguntam-te porque é que ligas: chegas mais tarde, e a razão.", // nieuw, nalezen
@@ -366,6 +366,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Não tens a certeza: não prometes nada, mas perguntas ao chefe.", // nieuw, nalezen
     'c.complaint.a.why': "Um cliente zangado: uma palavra simpática, e o chefe.", // nieuw, nalezen
     'c.athome.a.why': "Perguntam-te quanto tempo falta: cerca de uma hora, e tudo arrumado no fim.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Perguntam-te se já lhes deste de comer: sim, e os bebedouros verificados.", // nieuw, nalezen
+    'c.mucking.a.why': "Perguntam-te porque estão as portas abertas: misturar liberta gás, por isso fica lá fora.", // nieuw, nalezen
+    'c.milking.a.why': "Perguntam-te que vaca: o número, e o leite dela fica fora.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Perguntam-te se um amigo pode ver: não, e porquê.", // nieuw, nalezen
+    'c.kennel.a.why': "Perguntam-te que cão: o nome, e que trela levar.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Perguntam-te se podem fazer-lhe festas: melhor não, e porquê.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Perguntam-te o que se passa: o que viste, e apontado.", // nieuw, nalezen
+    'c.petowner.a.why': "Perguntam-te como correu: comeu e brincou.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Perguntam-te pelo café: sim, e já uma cafeteira nova.", // nieuw, nalezen
+    'c.linen.a.why': "Perguntam-te porquê: uma mancha, e isso não é para um hóspede.", // nieuw, nalezen
+    'c.knock.a.why': "Pedem-te para vir mais tarde: claro, e a que horas.", // nieuw, nalezen
+    'c.lostfound.a.why': "Perguntam-te pelo carregador: de que quarto, e entregue.", // nieuw, nalezen
+    'c.campsite.a.why': "Perguntam-te pelo lixo: onde, e vais com o cliente.", // nieuw, nalezen
+    'c.themepark.a.why': "Pedem-te para fugir à regra: um não simpático, e porquê.", // nieuw, nalezen
+    'c.festival.a.why': "Pedem-te para entrar na mesma: não és tu que decides, e para onde ir.", // nieuw, nalezen
+    'c.lostchild.a.why': "Um pai preocupado: calma, uma pergunta e um aviso.", // nieuw, nalezen
   },
 };
 

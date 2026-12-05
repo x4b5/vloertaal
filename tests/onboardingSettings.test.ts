@@ -88,11 +88,13 @@ describe('the sector in two steps', () => {
   // Since 30 October 2026 (owner's decision): step 1 is a list of one kind of row, the three
   // kinds of work and "Weet ik nog niet" (the list exception of max 3); step 2 the three sectors
   // of a group. "Iets anders" is gone.
-  // With Winkel (31 October 2026) a fourth group: "Winkel en horeca". At most 3 sectors per group (max-3 on step 2).
+  // With Winkel (31 October 2026) a fourth group: "Winkel en horeca"; "Winkel, horeca en recreatie"
+  // since Hotel en recreatie (4 December 2026). At most 3 sectors per group (max-3 on step 2).
   // Groen and Facilitair (23 November 2026, the owner's choice): Facilitair joined "Zorg en service",
   // Groen had a fifth group, "Buiten werken". With Beveiliging, Voedingsindustrie, Afval en recycling
   // and Kinderopvang (the same day, the owner's table) six groups: Tuinbouw moved to "Buiten werken",
-  // "Zorg en service" became "Zorg en kinderen", and "Service en veiligheid" is new.
+  // "Zorg en service" became "Zorg en kinderen", and "Service en veiligheid" is new. Dieren (4 December
+  // 2026) joined it: "Zorg, kinderen en dieren".
   it('puts every sector in exactly one of six groups, at most three per group', () => {
     const all = sectorGroups.flatMap((g) => g.sectors);
     expect(sectorGroups.map((g) => g.id)).toEqual(['build', 'make', 'outdoor', 'care', 'service', 'shop']);
@@ -105,10 +107,10 @@ describe('the sector in two steps', () => {
     expect(sectorGroups.find((g) => g.id === 'build')!.sectors).toEqual(['construction', 'technical', 'garage']);
     expect(sectorGroups.find((g) => g.id === 'make')!.sectors).toEqual(['production', 'food', 'logistics']);
     expect(sectorGroups.find((g) => g.id === 'outdoor')!.sectors).toEqual(['green', 'horticulture', 'waste']);
-    expect(sectorGroups.find((g) => g.id === 'care')!.sectors).toEqual(['care', 'childcare']);
+    expect(sectorGroups.find((g) => g.id === 'care')!.sectors).toEqual(['care', 'childcare', 'animals']);
     expect(sectorGroups.find((g) => g.id === 'service')!.sectors).toEqual(['cleaning', 'facility', 'security']);
-    expect(sectorGroups.find((g) => g.id === 'shop')!.sectors).toEqual(['retail', 'hospitality']);
-    expect(sectorGroups.map((g) => g.nl)).toEqual(['Bouw en techniek', 'Maken en verplaatsen', 'Buiten werken', 'Zorg en kinderen', 'Service en veiligheid', 'Winkel en horeca']);
+    expect(sectorGroups.find((g) => g.id === 'shop')!.sectors).toEqual(['retail', 'hospitality', 'recreation']);
+    expect(sectorGroups.map((g) => g.nl)).toEqual(['Bouw en techniek', 'Maken en verplaatsen', 'Buiten werken', 'Zorg, kinderen en dieren', 'Service en veiligheid', 'Winkel, horeca en recreatie']);
     for (const g of sectorGroups) expect(uiEn[g.key]).toBeTruthy();
     expect(Object.keys(uiEn)).not.toContain('sectorGroupOther');
   });
@@ -119,7 +121,7 @@ describe('the sector in two steps', () => {
     expect(rows(html)).toBe(7);
     expect(html.match(/<button/g)).toHaveLength(7);
     expect(html).not.toContain('max3-card');
-    for (const nl of ['Bouw en techniek', 'Maken en verplaatsen', 'Buiten werken', 'Zorg en kinderen', 'Service en veiligheid', 'Winkel en horeca']) expect(html).toContain(nl);
+    for (const nl of ['Bouw en techniek', 'Maken en verplaatsen', 'Buiten werken', 'Zorg, kinderen en dieren', 'Service en veiligheid', 'Winkel, horeca en recreatie']) expect(html).toContain(nl);
     expect([...html.matchAll(/data-group="(\w+)"/g)].map((m) => m[1])).toEqual(['build', 'make', 'outdoor', 'care', 'service', 'shop', 'none']);
     // The six groups lead on (a chevron), "Weet ik nog niet" does not.
     expect(html.match(/set-row-chev/g)).toHaveLength(6);

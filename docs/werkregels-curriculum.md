@@ -4904,3 +4904,217 @@ het Pools, Roemeens en Bulgaars in `src/i18n/regelHulp` (met AI vertaald, `// ni
 **Onthoud:** Medicijnen alleen met toestemming op papier. Zorgen over een kind? Volg de meldcode.
 
 **Wie kan je helpen:** je leidinggevende · een collega.
+
+
+## 10. Dieren (4 december 2026)
+
+*Twee korte lessen voor de sector Dieren (veehouderij en dierverzorging), die op 4 december 2026 in
+"Waar werk je?" kwam, in de groep "Zorg, kinderen en dieren" (`src/content/sectors.ts`). Zelfde
+vorm en taalniveau als deel 9. De Nederlandse unit staat in `src/content/regels/units/sector3.ts`,
+de Belgische in `src/content/regels/be/units/sector-dieren.ts`. Elk feit uit wet of besluit heeft
+in de code een `// ⚖️ check:` met de bron; de nakijklijst staat in
+[`werkregels-bronnen.md`](werkregels-bronnen.md), §8. Opgeschreven uit kennis van de regels;
+overheidssites zijn niet geopend. Een deskundige moet ze nakijken.*
+
+| Sector | Unit | Lessen | Taal-tweeling |
+|---|---|---|---|
+| Dieren | `r.dieren` Werken met dieren | D.1 Mest, gas en grote dieren · D.2 Een ziek dier, een beet en jij | `u.livestock`, `u.animalcare` |
+
+**Telling.** "Wat is het beste?": A 1, B 1, C 2. "Waar of niet waar?": 2 keer niet waar. "Wie vraag
+je het?": 2. Beide regelkaarten zijn `geschreven`, met de adviesregel.
+
+**Keuzes.**
+
+- *Mestgas is het grootste gevaar.* Elk jaar vallen er in Nederland en België doden bij mest, vaak
+  iemand die een ander wil helpen. Daarom is de regel kort en hard: nooit in een mestkelder of silo,
+  ook niet om te helpen; bel 112. Geen gasnaam en geen getallen in de tekst.
+- *Grote dieren:* rustig blijven en niet vlak achter een koe of paard staan is een ongeschreven
+  regel; hij staat in een vraag, niet op de regelkaart.
+- *Een ziek dier:* melden en geen eigen medicijnen (de dierenarts beslist). Een dier slaan mag nooit.
+- *Zwanger:* sommige ziektes van dieren zijn gevaarlijk voor een ongeboren kind. Geen namen van
+  ziektes in de tekst; de les zegt: zeg het op je werk, de werkgever moet het werk veilig maken.
+- *Overlap met de tips* (`src/content/workTips.ts`, `animalsTips`): bewust, zoals in deel 9.
+
+**België.** Dezelfde lessen en vragen. Anders: *mestput* in plaats van mestkelder; de Codex welzijn
+op het werk (PBM, informatie, moederschapsbescherming met de arbeidsarts); het Vlaams
+Dierenwelzijnswetboek in plaats van de Wet dieren; in "Wie vraag je het?" Toezicht op de Sociale
+Wetten en het ziekenfonds als foute antwoorden.
+
+**Inbouw.** Zoals deel 9: `sectorRulesUnits` (na de kinderopvang), `rules.units` van de sector,
+`trackTwins.ts`, het thema "Je sector", `unitIcons.ts` (de koe), `ruleIcons.ts` (🕳 = de
+mestkelder), `zegHetData.ts`, `disclaimer.ts`, `kunJeNu.ts`, en de "Onthoud"-zinnen in het Pools,
+Roemeens en Bulgaars (`src/i18n/regelHulp`, `// nieuw, nalezen`).
+
+
+## Sector dieren · Werken met dieren
+
+*`r.dieren` in `src/content/regels/units/sector3.ts`; België: `src/content/regels/be/units/sector-dieren.ts`. In de sectorkeuze: Zorg, kinderen en dieren › Dieren. Taal: `u.livestock`, `u.animalcare`.*
+
+### Les D.1 · Mest, gas en grote dieren
+
+**Leerdoel:** je gaat nooit in een mestkelder. Bij grote dieren blijf je rustig, en je staat er nooit vlak achter.
+
+**Scène** · *Beeld: Ivan in een koeienstal. Zijn collega staat bij een open luik in de vloer. Onder het luik ligt mest.*
+
+> Ivan werkt op een melkveebedrijf. Zijn collega Kees laat zijn telefoon vallen. De telefoon valt door een luik in de mestkelder. Kees zegt: "Hou jij de ladder even vast?"
+
+**Regelkaart** · 🕳️ *Mest geeft gevaarlijk gas. Ga nooit in een mestkelder of silo.* (geschreven)
+
+- Mest geeft gas af. Sommig gas ruik je niet.
+- Het gas kan je in een paar seconden laten flauwvallen.
+- Ga nooit in een mestkelder, een mestsilo of een voersilo.
+- Mixen jullie de mest? Blijf dan uit de stal.
+- Ook met beschermende spullen ga je er nooit in.
+
+**Vraag 1 · Wat is het beste?** Kees wil de mestkelder in. Wat kan Ivan het beste doen?
+
+- **A.** Hij houdt de ladder vast. Het duurt maar even.
+- **B.** Hij gaat zelf naar beneden. Hij is sneller.
+- **C.** Hij zegt nee, en belt zijn leidinggevende.
+
+**Goed antwoord: C.** **Waarom:** In een mestkelder kan gas zitten dat je niet ruikt. Ga er nooit in, ook niet even. Valt iemand flauw bij de mest? Ga er niet achteraan. Bel 112, en roep hulp.
+
+**Vraag 2 · Waar of niet waar?** "Staan de deuren open? Dan mag je in de stal blijven als jullie de mest mixen." **Niet waar.** Bij het mixen komt veel gas vrij, ook met open deuren.
+
+**Vraag 3 · Wat is het beste?** De koe is onrustig. **Goed antwoord: B** (rustig praten, schuin achter haar lopen), niet vlak achter haar duwen of hard roepen.
+
+**Vraag 4 · Wie vraag je het?** Je weet niet of het gas gevaarlijk is. *Een collega · **Je leidinggevende** · De Arbeidsinspectie.*
+
+**Zo zeg je het:** "Nee, ga daar niet in. Daar kan gas zitten. Ik bel de leidinggevende."
+
+**Onthoud:** Mest geeft gevaarlijk gas. Ga nooit in een mestkelder of silo.
+
+### Les D.2 · Een ziek dier, een beet en jij
+
+**Leerdoel:** je meldt meteen als een dier ziek of gewond is. Na een beet was je de wond, je zegt het, en je belt de huisarts.
+
+**Scène** · *Beeld: Sara in een dierenpension, bij een hok. Een hond ligt stil in de hoek. Zijn voerbak is nog vol.*
+
+> Sara werkt in een dierenpension. De hond Bello eet al twee dagen niet. Hij ligt de hele dag in de hoek. Een collega zegt: "Geef hem die pil maar. Die hielp de vorige hond ook."
+
+**Regelkaart** · 🩺 *Een ziek of gewond dier? Meld het meteen. Geef nooit zelf medicijnen.* (geschreven)
+
+- Een dier dat ziek of gewond is, moet zorg krijgen.
+- Eet een dier niet, loopt het mank of ligt het stil? Meld het meteen.
+- Alleen de dierenarts beslist over medicijnen.
+- Een dier slaan of schoppen mag nooit.
+
+**Vraag 1 · Wat is het beste?** De pil. **Goed antwoord: C** (opschrijven wat ze ziet en de leidinggevende bellen).
+
+**Vraag 2 · Waar of niet waar?** "Een hond die bijt, mag je een klap geven. Dan leert hij het." **Niet waar.**
+
+**Vraag 3 · Wat is het beste?** Een kat krabt Sara. **Goed antwoord: A** (de wond goed wassen, en het zeggen). Een beet door de huid: dezelfde dag de huisarts bellen.
+
+**Vraag 4 · Wie vraag je het?** Je bent zwanger en werkt met schapen en katten. *Een collega · De huisarts · **Je leidinggevende**.*
+
+**Zo zeg je het:** "Bello eet al twee dagen niet. Hij ligt de hele dag stil."
+
+**Onthoud:** Een ziek of gewond dier? Meld het meteen. Geef nooit zelf medicijnen.
+
+**Wie kan je helpen:** je leidinggevende · de huisarts (bij een beet door de huid, of een wond die ontsteekt).
+
+## 11. Hotel en recreatie (4 december 2026)
+
+*Twee korte lessen voor de sector Hotel en recreatie (hotels, campings, vakantieparken, pretparken
+en evenementen), die op 4 december 2026 in "Waar werk je?" kwam, in de groep "Winkel, horeca en
+recreatie" (`src/content/sectors.ts`). Zelfde vorm en taalniveau als deel 9 en 10. De Nederlandse
+unit staat in `src/content/regels/units/sector3.ts` (`recreatieUnit`), de Belgische in
+`src/content/regels/be/units/sector-recreatie.ts`. Elk feit uit wet of besluit heeft in de code een
+`// ⚖️ check:` met de bron; de nakijklijst staat in [`werkregels-bronnen.md`](werkregels-bronnen.md),
+§9. Opgeschreven uit kennis van de regels; overheidssites zijn niet geopend. Een deskundige moet ze
+nakijken.*
+
+| Sector | Unit | Lessen | Taal-tweeling |
+|---|---|---|---|
+| Hotel en recreatie | `r.recreatie` Werken in hotel en recreatie | RC.1 Attracties en het zwembad · RC.2 Gevonden spullen en lastige gasten | `u.hotel`, `u.recreation` |
+
+**Telling.** "Wat is het beste?": A 2, B 1, C 1. "Waar of niet waar?": 2 keer niet waar. "Wie vraag
+je het?": 2. Beide regelkaarten zijn `geschreven`, met de adviesregel.
+
+**Keuzes.**
+
+- *Geen dubbel werk.* Oproepwerk (een hotel is het voorbeeld) staat al in `r.contract`, fooi in
+  `r.horeca` (H.2), ongewenst gedrag door collega's en de vertrouwenspersoon in `r.rechten`. Deze
+  unit kiest wat alleen in hotel en recreatie speelt: een attractie bedienen, het zwembad, gevonden
+  spullen van gasten, en gasten die je lastigvallen.
+- *Een attractie:* alleen na instructie; zelf elke beugel nakijken; bij iets vreemds de noodstop.
+  De scène is een collega die even weg moet ("doe jij de knoppen even?"): de echte druk op de vloer.
+- *Het zwembad:* geen badmeester, een kind in nood. Hulp roepen en iets gooien dat drijft; alleen
+  zelf het water in als je goed kunt zwemmen. Dat is een veilige werkwijze, geen wet.
+- *Gevonden spullen:* altijd afgeven, zeggen waar en wanneer. Houden is strafbaar. Wat het hotel
+  later doet (na een tijd weggeven of aan de vinder geven) is een huisregel; de les zegt: vraag het.
+- *Lastige gasten:* de werkgever moet je ook tegen gasten beschermen. Zeg het, schrijf op wat er
+  gebeurde, ga niet alleen naar die kamer. Doet je leidinggevende niets: de vertrouwenspersoon.
+- *Overlap met de tips* (`src/content/workTips.ts`, `recreationTips`): bewust, zoals in deel 9.
+
+**België.** Dezelfde lessen en vragen. Anders: het KB over de uitbating van attractietoestellen; de
+wet op de gevonden voorwerpen van 1975 en het Strafwetboek; de Wet welzijn en de Codex over
+psychosociale risico's (ook de preventieadviseur psychosociale aspecten); "toilet", "redder",
+"poetskar", "job", "aanvaarden". In "Wie vraag je het?" Toezicht op de Sociale Wetten en het
+ziekenfonds als foute antwoorden.
+
+**Inbouw.** Zoals deel 10: `sectorRulesUnits` (na Dieren), `rules.units` van de sector,
+`trackTwins.ts`, het thema "Je sector", `unitIcons.ts` (de attractie), de regelkaarten tekenen met
+de tip-tekeningen (🎢 attractie, 💍 sieraad), `zegHetData.ts`, `disclaimer.ts`, `kunJeNu.ts`, en de
+"Onthoud"-zinnen in het Pools, Roemeens en Bulgaars (`src/i18n/regelHulp`, `// nieuw, nalezen`).
+
+
+## Sector recreatie · Werken in hotel en recreatie
+
+*`r.recreatie` in `src/content/regels/units/sector3.ts`; België: `src/content/regels/be/units/sector-recreatie.ts`. In de sectorkeuze: Winkel, horeca en recreatie › Hotel en recreatie. Taal: `u.hotel`, `u.recreation`.*
+
+### Les RC.1 · Attracties en het zwembad
+
+**Leerdoel:** je bedient een attractie alleen na instructie. Bij gevaar in het water roep je meteen hulp.
+
+**Scène** · *Beeld: Omar bij de ingang van een attractie in een pretpark. Zijn collega wijst naar het bedieningspaneel en loopt weg.*
+
+> Omar werkt in een pretpark. Hij helpt bij de wachtrij van een attractie. Zijn collega moet even naar de wc. Ze zegt: "Doe jij de knoppen even? Het is niet moeilijk."
+
+**Regelkaart** · 🎢 *Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.* (geschreven)
+
+- Elke attractie moet gekeurd zijn.
+- Je bedient een attractie alleen als je instructie hebt gehad.
+- Kijk vóór elke rit of alle beugels dicht zijn.
+- Zie of hoor je iets vreemds? Druk op de noodstop, en meld het.
+
+**Vraag 1 · Wat is het beste?** Omar heeft nog nooit instructie gehad. **Goed antwoord: B** (nee zeggen, de wachtrij even laten wachten).
+
+**Vraag 2 · Waar of niet waar?** "Een gast zegt dat zijn beugel dicht is. Dan hoef je niet meer te kijken." **Niet waar.**
+
+**Vraag 3 · Wat is het beste?** Een kind spartelt in het zwembad, er is geen badmeester. **Goed antwoord: A** (hard om hulp roepen, iets gooien dat drijft).
+
+**Vraag 4 · Wie vraag je het?** Je moet morgen een nieuwe attractie bedienen zonder instructie. *Een collega · De Arbeidsinspectie · **Je leidinggevende**.*
+
+**Zo zeg je het:** "Dat kan ik niet. Ik heb nog geen instructie voor deze attractie."
+
+**Onthoud:** Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.
+
+### Les RC.2 · Gevonden spullen en lastige gasten
+
+**Leerdoel:** je geeft gevonden spullen altijd af. Valt een gast je lastig, dan zeg je het.
+
+**Scène** · *Beeld: Lina in een hotelkamer, bij het bed. Ze houdt een gouden ring omhoog. Haar collega staat in de deur met de schoonmaakkar.*
+
+> Lina werkt in de schoonmaak van een hotel. In een kamer vindt ze een gouden ring. De gast is al weg. Haar collega zegt: "Neem hem mee. Die gast komt toch niet terug."
+
+**Regelkaart** · 💍 *Gevonden spullen geef je altijd af. Valt een gast je lastig? Zeg het.* (geschreven)
+
+- Vind je iets van een gast? Geef het af bij de receptie of je leidinggevende.
+- Zeg waar en wanneer je het vond.
+- Iets houden dat je vindt, is strafbaar.
+- Valt een gast je lastig? Je werkgever moet je beschermen, ook tegen gasten.
+
+**Vraag 1 · Wat is het beste?** De ring. **Goed antwoord: A** (afgeven bij de receptie, zeggen welke kamer).
+
+**Vraag 2 · Waar of niet waar?** "Een gevonden telefoon mag je houden als niemand hem na een maand ophaalt." **Niet waar.**
+
+**Vraag 3 · Wat is het beste?** Een gast zegt steeds dingen over Lina's lichaam en wacht haar op. **Goed antwoord: C** (het meteen tegen haar leidinggevende zeggen).
+
+**Vraag 4 · Wie vraag je het?** De leidinggevende doet niks. *Een collega · **De vertrouwenspersoon** · Het UWV.*
+
+**Zo zeg je het:** "Ik heb deze ring gevonden in een kamer. Hij lag naast het bed."
+
+**Onthoud:** Gevonden spullen geef je altijd af. Valt een gast je lastig? Zeg het.
+
+**Wie kan je helpen:** je leidinggevende · de vertrouwenspersoon · de vakbond.

@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: "Dhismaha", // nieuw, nalezen // nagelezen AI 28 nov
     sectorProduction: "Wax soo saarka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorCare: "Daryeelka", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorHospitality: "Hudheelada iyo makhaayadaha", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorHospitality: 'Makhaayadaha iyo kafeyaasha', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: "Dukaanka iyo suuqa weyn", // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: "Nadaafadda", // nieuw, nalezen // nagelezen AI 28 nov
     sectorHorticulture: "Beerashada", // nieuw, nalezen // nagelezen AI 28 nov
@@ -292,8 +292,8 @@ const lang: HelpLanguageSource = {
     settingOn: "Shidan", // nieuw, nalezen // nagelezen AI 28 nov
     settingOff: "Demsan", // nieuw, nalezen (AI-correctie 28 nov 2026)
     sectorGroupMake: "Samaynta iyo gaadiidka", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupCare: "Daryeelka iyo carruurta", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupShop: "Dukaanka iyo martigelinta", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "Daryeelka, carruurta iyo xoolaha", // nieuw, nalezen
+    sectorGroupShop: 'Dukaanka, martigelinta iyo madadaalada', // nieuw, nalezen
     sectorGroupBuild: "Dhismaha iyo farsamada", // nieuw, nalezen // nagelezen AI 28 nov
     voiceWoman: "Cod naageed", // nieuw, nalezen // nagelezen AI 28 nov
     voiceMan: "Cod nineed", // nieuw, nalezen // nagelezen AI 28 nov
@@ -485,6 +485,7 @@ const lang: HelpLanguageSource = {
     keptNofM: "Erayada 2 toddobaad ama ka badan ka hor: weli waxaad taqaanay {n} ka mid ah {m}.", // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: "Ficilku wuxuu ku jiraa booska 2aad.", // nieuw, nalezen // nagelezen AI 28 nov
     pastRule: 'Dhammaad: heb ama ben meesha 2aad, falka dhammaadka.', // nieuw, nalezen
+    pastRuleBen: 'Ben waxaa la isticmaalaa marka la tago, la yimaado ama la bilaabo (gaan, komen, beginnen), iyo marka aad meel kale u guurto.', // nieuw, nalezen
     playPoints: "Dhibco", // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: "Dhammaan dhibcahaaga", // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: "Jawiga", // nieuw, nalezen // nagelezen AI 28 nov
@@ -494,6 +495,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Adeegga iyo ammaanka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Ka shaqaynta bannaanka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Xannaanada carruurta", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "Xayawaanka iyo xoolaha", // nieuw, nalezen
+    sectorRecreation: "Hoteelka iyo madadaalada", // nieuw, nalezen
     sectorWaste: "Qashinka iyo dib-u-warshadaynta", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Warshadaha cuntada", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Ammaanka iyo ilaalinta", // nieuw, nalezen // nagelezen AI 28 nov

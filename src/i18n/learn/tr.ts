@@ -352,7 +352,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Zeminin bitip bitmediği soruluyor: evet, ve başka ne yaptığın.", // nieuw, nalezen
     'c.happened.a.why': "Kimin gördüğü soruluyor: sen, ve bunu zaten bildirdin.", // nieuw, nalezen
-    'c.yesterday.a.why': "Nerede olduğun soruluyor: hastaydın ve zamanında aradın.", // nieuw, nalezen
+    'c.yesterday.a.why': "Nerede olduğun soruluyor: hastaydın ve saat yedide aradın.", // nieuw, nalezen
     'c.howwasit.a.why': "Nasıl geçtiği soruluyor: iyi, ve ne yaptığınız.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Neden aradığın soruluyor: geç kalacağını ve sebebini söylemek.", // nieuw, nalezen
@@ -367,6 +367,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Emin değilsin: söz vermek yok, amire sormak var.", // nieuw, nalezen
     'c.complaint.a.why': "Kızgın bir müşteri: nazik bir söz ve amir.", // nieuw, nalezen
     'c.athome.a.why': "Ne kadar süreceği soruluyor: yaklaşık bir saat ve düzenli bir bitiş.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Beslenip beslenmedikleri soruluyor: evet, suluklar da kontrol edildi.", // nieuw, nalezen
+    'c.mucking.a.why': "Kapıların neden açık olduğu soruluyor: karıştırınca gaz çıkar, o yüzden dışarıda kal.", // nieuw, nalezen
+    'c.milking.a.why': "Hangi inek olduğu soruluyor: numarası ve sütünün tanka girmediği.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Bir arkadaşın bakıp bakamayacağı soruluyor: hayır ve nedeni.", // nieuw, nalezen
+    'c.kennel.a.why': "Hangi köpek olduğu soruluyor: adı ve hangi kayışın alınacağı.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Kediyi sevip sevemeyeceği soruluyor: daha iyisi hayır ve nedeni.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Neyi olduğu soruluyor: gördüğün şey, not edilmiş.", // nieuw, nalezen
+    'c.petowner.a.why': "Nasıl geçtiği soruluyor: yedi ve oynadı.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Kahve kalıp kalmadığı soruluyor: evet ve hemen yeni bir sürahi.", // nieuw, nalezen
+    'c.linen.a.why': "Nedeni soruluyor: leke var ve bu misafire verilmez.", // nieuw, nalezen
+    'c.knock.a.why': "Sonra gelmen isteniyor: tabii ve saat kaçta.", // nieuw, nalezen
+    'c.lostfound.a.why': "Şarj aleti soruluyor: hangi oda ve teslim ediliyor.", // nieuw, nalezen
+    'c.campsite.a.why': "Çöp soruluyor: nereye ve birlikte yürümek.", // nieuw, nalezen
+    'c.themepark.a.why': "Kuralın esnetilmesi isteniyor: kibar bir hayır ve nedeni.", // nieuw, nalezen
+    'c.festival.a.why': "Yine de girmek isteniyor: karar senin değil ve nereye gidileceği.", // nieuw, nalezen
+    'c.lostchild.a.why': "Endişeli bir anne ya da baba: sakinlik, bir soru ve bir bildirim.", // nieuw, nalezen
   },
 };
 

@@ -163,6 +163,8 @@ export const uiNl: Record<UiKey, UiText> = {
   sectorFood: 'Voedingsindustrie',
   sectorWaste: 'Afval en recycling',
   sectorChildcare: 'Kinderopvang',
+  sectorAnimals: 'Dieren',
+  sectorRecreation: 'Hotel en recreatie',
   sound: 'Geluid',
   soundOn: 'Geluid aan',
   withoutSound: 'Zonder geluid',
@@ -333,8 +335,8 @@ export const uiNl: Record<UiKey, UiText> = {
   settingOn: 'Aan',
   settingOff: 'Uit',
   sectorGroupMake: 'Maken en verplaatsen',
-  sectorGroupCare: 'Zorg en kinderen',
-  sectorGroupShop: 'Winkel en horeca',
+  sectorGroupCare: 'Zorg, kinderen en dieren',
+  sectorGroupShop: 'Winkel, horeca en recreatie',
   sectorGroupOutdoor: 'Buiten werken',
   sectorGroupService: 'Service en veiligheid',
   sectorGroupBuild: 'Bouw en techniek',
@@ -556,6 +558,7 @@ export const uiNl: Record<UiKey, UiText> = {
   keptNofM: 'Woorden van 2 weken of langer geleden: je wist er nog {n} van de {m}.',
   verbSecond: 'Het werkwoord staat op plek 2.',
   pastRule: 'Klaar: heb of ben op plek 2, het werkwoord aan het eind.', // nieuw, nalezen
+  pastRuleBen: 'Ben bij gaan, komen en beginnen, en als je naar een andere plek gaat.', // nieuw, nalezen
   playPoints: 'Punten',
   playTotal: 'Al je punten',
   sfeer: 'Sfeer',

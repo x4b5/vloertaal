@@ -681,16 +681,16 @@ const laterTips = [
   ),  tipFor(
     'lastday',
     '👋',
-    'Your last day: hand in, and say goodbye',
-    'On your last day, hand in what belongs to the company: your card, keys, work clothes and tools. Ask for a receipt (ontvangstbewijs), or a short mail that everything is back. Did you pay a deposit (borg)? Ask when you get it back. Say goodbye to your colleagues and your supervisor. A short thank-you leaves a good memory, and you may need a reference later.',
+    'Your last day: give things back and say goodbye',
+    'On your last day, hand in what belongs to the company: your card, keys, work clothes and tools. Ask for a receipt (ontvangstbewijs), or a short email that everything is back. Did you pay a deposit (borg)? Ask when you get it back. Say goodbye to your colleagues and your supervisor. A short thank-you leaves a good memory, and you may need a reference later.',
     ['Kan ik een bewijs krijgen dat ik alles heb ingeleverd?', 'Can I get proof that I handed everything in?'],
     'It is your last day. You hand in your keys and work clothes. Nobody writes anything down. What do you do?',
     [
-      'Ask for a receipt or a short mail.',
+      'Ask for a receipt or a short email.',
       'Nothing: they will remember it.',
-      'Keep the clothes until they ask.',
+      'Leave: it is their job to check.',
     ],
-    'Sometimes a company says later that something is missing, and takes money off your final pay. A receipt shows that you handed everything in.',
+    'Sometimes a company says later that something is missing, and wants money for it. A receipt shows that you handed everything in.',
     HOUSE_LINE,
   ),
 ];
@@ -1155,15 +1155,15 @@ const toolsTips = [
     'photo',
     '📸',
     'Show the problem with a photo',
-    'Is something broken or damaged, and is it hard to explain in Dutch? Take a photo and send it to your supervisor, with one short sentence: what and where. First ask if photos are allowed. In some places they are not, for example where there are patients, children or secret products. Never take a photo of a person without asking.',
+    'Is something broken or damaged, and is it hard to explain in Dutch? Take a photo and send it to your supervisor, with one short sentence: what and where. First ask if photos are allowed. In some places they are not, for example where there are patients, children or secret products. Never take a photo of a person without asking, and never share work photos online.',
     ['Ik stuur je een foto van het probleem.', 'I will send you a photo of the problem.'],
     'A delivery arrives with a broken box. Your supervisor is not there. What do you do?',
     [
       'Take a photo and send it to your supervisor.',
-      'Throw the broken box away.',
+      'Put the box on the shelf with the rest.',
       'Wait until your supervisor asks about it.',
     ],
-    'A photo shows at once what is wrong. Your supervisor can decide quickly, and the photo shows that the damage was there when it arrived.',
+    'A photo shows at once what is wrong. Your supervisor can decide quickly, and the photo shows that the damage was there when it arrived. Is the driver still there? Then also ask them to write the damage on the delivery note.',
     HOUSE_LINE,
   ),
 ];
@@ -4769,8 +4769,8 @@ const extraFourTips: CultureTip[] = [
 const pastTips: CultureTip[] = [
   tipFor(
     'donetoday',
-    '✅',
-    'Say what is done, and what is not yet',
+    '📋',
+    'Done or not yet? Say it honestly',
     'At the end of a task or a shift, tell your supervisor or the next colleague what you have done. Say also what you have not done yet, and why. "Heb je de vloer al gedaan?" is a normal question: they need it for the planning. It does not mean that they do not trust you. Answer honestly: "nog niet" is better than a "ja" that is not true.',
     ['Dit heb ik gedaan. Dit nog niet.', 'I have done this. This not yet.'],
     'Your supervisor asks: "Heb je de kantine al gedaan?" You have not had time for it yet. What do you do?',
@@ -4785,12 +4785,12 @@ const pastTips: CultureTip[] = [
   tipFor(
     'happened',
     '💔',
-    'Tell what happened, not whose fault it is',
-    'Did something go wrong at work? Something broke or fell, or a machine stopped? Tell your supervisor straight away, also when it was your own mistake. Say what happened, where and when. Keep to the facts: you do not have to say whose fault it was. Many companies have a form or an app to report it. Is someone hurt? Get help first.',
+    'Tell what happened, also when it was you',
+    'Did something go wrong at work? Something broke or fell, or a machine stopped? Tell your supervisor straight away, also when it was your own mistake. Keep to the facts: what happened, where and when. You do not have to blame anyone. Many companies have a form or an app to report it. Is someone hurt? Get help first.',
     ['Er is iets gebeurd. Kunt u even komen?', 'Something has happened. Could you come for a moment?'],
     'You dropped a box by accident. A bottle in it broke. Nobody saw it. What do you do?',
     [
-      'Tell your supervisor what happened.',
+      'Make it safe, and tell your supervisor.',
       'Clean it up and say nothing.',
       'Leave it: someone else will find it.',
     ],
@@ -4801,7 +4801,7 @@ const pastTips: CultureTip[] = [
     'yesterday',
     '👋',
     'Back after a day away? Ask what you missed',
-    'Were you ill or free yesterday? When you are back, say good morning and ask what you missed: "Wat heb ik gemist?" Maybe the planning changed, or there is a new instruction. Read the messages in the team app too. One question at the start of the day saves mistakes later.',
+    'Were you ill or off yesterday? When you are back, say good morning and ask what you missed: "Wat heb ik gemist?" Maybe the planning changed, or there is a new instruction. Read the messages in the team app too. One question at the start of the day saves mistakes later.',
     ['Wat heb ik gemist?', 'What did I miss?'],
     'You were away for two days. In the morning, things look different on the work floor. What do you do?',
     [
@@ -4856,7 +4856,7 @@ const reasonTips: CultureTip[] = [
     '🧤',
     'A safety rule has a reason',
     'Every safety rule has a reason: gloves because the knife is sharp, walking slowly because the floor is wet. When you know the reason, you remember the rule better. Explain the reason to a new colleague too, with "omdat". Do you not know why a rule is there? Ask your supervisor. Never skip a rule because it is quicker.',
-    ['Loop langzaam, omdat de vloer nat is.', 'Walk slowly, because the floor is wet.'],
+    ['We lopen hier rustig, omdat het glad is.', 'We walk calmly here, because it is slippery.'],
     'A new colleague asks: "Waarom moet ik deze bril op? Ik zie niks gevaarlijks." What do you do?',
     [
       'Tell the reason: bits can fly in your eyes.',
@@ -4886,7 +4886,7 @@ const reasonTips: CultureTip[] = [
     '💡',
     'Asking why is allowed',
     'At work here you may ask "waarom?". Ask it calmly and in a friendly way: "Mag ik vragen waarom?" Your supervisor will usually explain. It is not rude: it shows that you think along. Do you have a better idea? Say: "Mag ik een voorstel doen?" When it is about safety, first do what is asked, then ask why.',
-    ['Mag ik een voorstel doen?', 'May I make a suggestion?'],
+    ['Mag ik vragen waarom dat zo moet?', 'May I ask why it has to be done like that?'],
     'Your supervisor says: "Vanaf morgen beginnen we om zeven uur." You do not understand why. What do you do?',
     [
       'Ask calmly: "Mag ik vragen waarom?"',
@@ -4900,7 +4900,6 @@ const reasonTips: CultureTip[] = [
 
 const lessonOrder = [doUnit, toolsUnit, dataUnit, ...workUnits].flatMap((u) => u.lessons.map((l) => l.id));
 
-/** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
 /**
  * The tips of "Klanten helpen" (u.customers, 4 December 2026, src/content/work.ts): a visitor asks
  * you the way, no promises you are not sure of, a customer who complains, and working in a
@@ -4957,7 +4956,7 @@ const customersTips: CultureTip[] = [
     'athome',
     '🏠',
     "In a customer's home, you are a guest",
-    'Do you work in someone\'s home, for example to repair, clean, deliver or care? Ring the bell, and say who you are and which company you are from. Show your card if they ask. Ask where you may put your things. Keep the place clean, and do not walk into other rooms without asking. When you are done, show what you did, and say goodbye.',
+    'Do you work in someone\'s home, for example to repair, clean, deliver or care? Ring the bell, and say who you are and which company you are from. Show your company card, also when they do not ask. Ask where you may put your things. Keep the place clean, and do not walk into other rooms without asking. When you are done, show what you did, and say goodbye.',
     ['Goedemorgen, ik kom voor de reparatie.', 'Good morning, I am here for the repair.'],
     "You are repairing something in a customer's kitchen. You need to use the toilet. What do you do?",
     [
@@ -4970,7 +4969,266 @@ const customersTips: CultureTip[] = [
   ),
 ];
 
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips].sort(
+/**
+ * The tips of the sector Dieren (u.livestock and u.animalcare, 4 December 2026, src/content/work.ts):
+ * water first, manure gas, the milk of a treated cow, clean in and clean out, closing doors and gates,
+ * a bite or a scratch, telling what you see in a sick animal, and talking to the owner of a pet. The
+ * company's own way of working (HOUSE_LINE) and social norms (NONE); no amount or article of law, so
+ * no ⚖️ note. "Here", not "in the Netherlands": the same in Belgium.
+ */
+const animalsTips: CultureTip[] = [
+  tipFor(
+    'feeding',
+    '💧',
+    'Water first, every round',
+    'An animal can go without food for a while, but not without water. Look at every drinking trough on every round, also when it is cold. Is a trough empty, dirty or broken? Fill it or clean it at once, and tell your supervisor about a broken one. Does an animal not come to eat? Write it down and say it.',
+    ['De drinkbak is kapot. Wie kan hem maken?', 'The drinking trough is broken. Who can fix it?'],
+    'On your round you see that a drinking trough in the calf shed gives no water. Your shift ends in ten minutes. What do you do?',
+    [
+      'Give water another way, and tell your supervisor.',
+      'Leave it for the next shift to see.',
+      'Give the calves water tomorrow morning.',
+    ],
+    'Animals without water suffer within hours. A short message before you leave makes sure someone fixes it today.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'mucking',
+    '🕳️',
+    'Manure gas: stay out',
+    'Manure gives off gases. Some of them you cannot smell, and they can make you faint in seconds. Never go into a manure pit, a manure tank or a closed silo, not even to help someone. Before the manure is mixed, open the doors and go out of the stable. Stay out until it is finished. Does someone fall down near the manure? Do not go in after them: call for help.',
+    ['Er ligt iemand bij de mestkelder. Bel 112!', 'Someone is lying by the manure pit. Call 112!'],
+    'A colleague drops his phone into the manure pit. He asks you to hold the ladder while he climbs in. What do you do?',
+    [
+      'Say no, and tell your supervisor.',
+      'Hold the ladder, it will only take a minute.',
+      'Climb in yourself, you are faster.',
+    ],
+    'The gas in a manure pit can kill in seconds, and helpers often die too. A phone is never worth that.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'milking',
+    '🏷️',
+    'Medicine milk stays out of the tank',
+    'A cow that gets medicine, such as antibiotics, gives milk that may not go into the milk tank for a few days. On most farms such a cow has a mark: a band on her leg, a sign, or a note in the milking robot. Always look at the ear tag and the mark before you milk. Not sure? Ask first. One mistake can make a whole tank of milk worthless.',
+    ['Krijgt deze koe medicijnen?', 'Is this cow getting medicine?'],
+    'You are milking. A cow has a red band on her leg. Nobody told you why. What do you do?',
+    [
+      'Ask before you milk her.',
+      'Milk her like the other cows.',
+      'Skip her, and say nothing.',
+    ],
+    'The band can mean that her milk must stay out of the tank. Asking takes a minute; a spoiled tank costs the farm a lot.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'farmhygiene',
+    '🧴',
+    'Clean in, clean out',
+    'Animal diseases spread fast, on boots, clothes and hands. Many farms have a clean side and a dirty side. Change into the farm clothes and boots, and on some farms you shower first. Disinfect your boots at the door. Do not let friends or family into the stables. Do you have pigs or chickens at home? Tell your employer: some farms have rules about it.',
+    ['Waar trek ik de bedrijfskleding aan?', 'Where do I put on the farm clothes?'],
+    'It is your first day on a pig farm. You are in a hurry and you are already wearing clean work clothes from home. What do you do?',
+    [
+      'Change into the farm clothes anyway.',
+      'Go in with your own clothes on.',
+      'Put the farm clothes on over your own.',
+    ],
+    'Clothes from outside can bring a disease in. The farm clothes stay on the farm, so the animals stay healthy.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'kennel',
+    '🚪',
+    'Close every door, check it twice',
+    'An animal that gets out can get lost, get hurt on the road, or fight with another animal. Close every cage, kennel and gate behind you, also when you are only gone for a moment. Check it twice: is the latch really shut? Did an animal escape? Tell a colleague at once, and do not run after it: that often makes it run away.',
+    ['Er is een hond ontsnapt!', 'A dog has escaped!'],
+    'You walk a dog back to its kennel. The phone rings in the office. What do you do?',
+    [
+      'First shut the kennel, then answer.',
+      'Answer the phone, the dog will stay.',
+      'Leave the door open, you are back soon.',
+    ],
+    'A dog can be gone in seconds. The phone can wait one moment; a lost or hurt animal cannot be undone.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'animalsafe',
+    '🩹',
+    'A bite or a scratch: always tell',
+    'Even a friendly animal can bite, scratch or kick when it is scared or in pain. Move calmly, speak softly, and come from the side, never from behind. Were you bitten or scratched? Wash the wound with water and soap, and tell your supervisor. Did a bite go through the skin? Call the doctor the same day. A scratch: go to a doctor if it swells, hurts or gets red.',
+    ['Ik ben gebeten. Ik heb de wond gewassen.', 'I have been bitten. I have washed the wound.'],
+    'A cat scratches your hand. It bleeds a little. You have a lot of work. What do you do?',
+    [
+      'Wash it well, and tell your supervisor.',
+      'Ignore it, it is only a scratch.',
+      'Put a plaster on and say nothing.',
+    ],
+    'Bites and scratches from animals get infected easily. Washing helps, and your supervisor knows what to do next.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'sickanimal',
+    '📝',
+    'Say what you see',
+    'You see the animals every day, so you often notice first that something is wrong. Does an animal eat less, limp, lie still, or behave differently? Write down what you see, which animal, and since when. Tell your supervisor or the vet. Never give medicine on your own, not even medicine that helped another animal.',
+    ['Nummer 12 eet sinds vanochtend niet meer.', 'Number 12 has not eaten since this morning.'],
+    'A rabbit has not eaten its food since yesterday. There is medicine on the shelf that helped another rabbit. What do you do?',
+    [
+      'Tell your supervisor what you saw.',
+      'Give the rabbit that medicine yourself.',
+      'Wait a few days and see if it eats.',
+    ],
+    'Only the vet decides on medicine. What you saw, and since when, helps the vet most.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'petowner',
+    '🐾',
+    'Tell the owner how it went',
+    'For many people, a pet is part of the family. When an owner brings or picks up a pet, say hello to the animal and to the owner. Say "u" to the owner. Tell them briefly how it went: did it eat, play, sleep? Did you notice something, such as a wound or less appetite? Say it calmly, and say who they can ask.',
+    ['Ze heeft goed gegeten en veel gespeeld.', 'She ate well and played a lot.'],
+    'An owner picks up her dog. You noticed that the dog scratched its ear a lot. What do you do?',
+    [
+      'Tell her calmly what you saw.',
+      'Say nothing, she will see it herself.',
+      'Tell her the dog is sick.',
+    ],
+    'The owner wants to know how her pet is. What you saw helps her decide whether to go to the vet.',
+    NONE,
+  ),
+];
+
+/**
+ * The tips of the sector Hotel en recreatie (4 December 2026): the hotel (u.hotel) and recreation
+ * (u.recreation). Each says how the work is done, with the phrase that goes with it; the rules of
+ * the work (Werkregels, r.recreatie) say what the law asks.
+ */
+const recreationTips: CultureTip[] = [
+  tipFor(
+    'buffet',
+    '🥐',
+    'Guests first, also in the hallway',
+    'In a hotel the guests come first: in the hallway, in the lift and at the buffet. Stop, step aside and greet them: "Goedemorgen". Do not talk loudly with colleagues or on the phone where guests can hear you. Keep the buffet full and tidy, and take away empty dishes at once. Do not eat from the buffet yourself, unless your supervisor says you may.',
+    ['Goedemorgen. Gaat u maar voor.', 'Good morning. After you.'],
+    'You carry a full tray through a narrow hallway. A guest comes towards you. What do you do?',
+    [
+      'Stop, step aside and greet the guest.',
+      'Walk on quickly, the tray is heavy.',
+      'Ask the guest to step aside for you.',
+    ],
+    'Guests notice how the staff treat them. A short stop and a greeting is what a good hotel expects.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'linen',
+    '🧺',
+    'Wet laundry is heavy',
+    'A load of wet sheets and towels can weigh more than you think. Use the cart, and do not fill it too high: you must be able to see over it. Bend your knees when you take laundry out of a machine. Never put your hand in a machine that is still turning. A sheet with a stain or a hole goes in its own bag, not back to a room.',
+    ['De kar is te vol. Ik ga twee keer.', 'The cart is too full. I will go twice.'],
+    'The laundry cart is very full and you cannot see over it. The lift is at the end of the hallway. What do you do?',
+    [
+      'Take part of it off, and go twice.',
+      'Push it anyway, slowly and carefully.',
+      'Pull it behind you so you can see.',
+    ],
+    'A cart you cannot see over can hit a guest or a colleague. Pulling it is no better: it is bad for your back, and you do not see what is behind you. Two trips take a few minutes; an accident takes much longer.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'knock',
+    '🔕',
+    'Knock, wait, say who you are',
+    'Before you go into a guest\'s room: knock twice, say who you are ("Schoonmaak" or "Housekeeping") and wait a moment. Knock again. Only then open the door, and keep it open while you work. Is the guest still inside? Ask when you may come back. A "Niet storen" sign means: do not go in. Does the sign hang there all day? Tell your supervisor.',
+    ['Goedemorgen, schoonmaak. Mag ik binnenkomen?', 'Good morning, housekeeping. May I come in?'],
+    'You knock and say who you are. Nobody answers, but you hear water running in the bathroom. What do you do?',
+    [
+      'Come back later, and do another room first.',
+      'Go in quietly and start with the bed.',
+      'Knock on the bathroom door and ask.',
+    ],
+    'The guest is in the room and does not expect you. Coming back later keeps the guest\'s privacy, and yours.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'lostfound',
+    '💍',
+    'Found it? Always hand it in',
+    'Guests forget things: a charger, glasses, a ring, money. Whatever you find, also something small or cheap, you hand it in at once at the reception or to your supervisor. Say or write in which room and when you found it. Never keep anything, and never give it to someone who says it is theirs: the reception checks that. Keeping a found thing can cost you your job.',
+    ['Ik heb dit gevonden in kamer 12.', 'I found this in room 12.'],
+    'Under the bed of a room you find a note of 20 euros. The guest has already left. What do you do?',
+    [
+      'Hand it in, and say which room.',
+      'Keep it, the guest will not miss it.',
+      'Leave it lying there for the next guest.',
+    ],
+    'Money is lost property too. Handing it in protects you: nobody can say later that you took it.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'campsite',
+    '⛺',
+    'They are on holiday, you are at work',
+    'On a campsite or holiday park the guests are relaxed, and sometimes loud. Be friendly, but the house rules count for everyone: quiet at night, no cars on the grass, rubbish in the bins. Do not get into an argument. Explain the rule calmly, and call a colleague or security if a guest does not listen. Never go to a noisy group alone at night.',
+    ['Wilt u de muziek wat zachter zetten? Het is nachtrust.', 'Would you turn the music down a little? It is quiet time.'],
+    'At half past eleven at night a group of guests plays loud music. Other guests complain to you. What do you do?',
+    [
+      'Go there with a colleague, and ask kindly.',
+      'Turn off their music yourself.',
+      'Wait, they will stop by themselves.',
+    ],
+    'A friendly question often works, and with a colleague you are not alone. If it goes on, security takes over: that is their job, not a fight for you.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'themepark',
+    '🎢',
+    'The safety rule never bends',
+    'At a ride, safety comes before a happy guest. Check every safety bar yourself, also when the guest says it is closed. The height board is a hard rule: under the line means no, even when a parent gets angry. Only start the ride when everyone sits and the area is clear. Do you see something strange during the ride? Press the stop and call your supervisor.',
+    ['Het spijt me, het mag echt niet. Het is voor zijn veiligheid.', 'I am sorry, it really is not allowed. It is for his safety.'],
+    'A boy is just under the line of the height board. His father says: "Come on, it is only one centimetre." What do you do?',
+    [
+      'Say no kindly, and explain why.',
+      'Let him go, one centimetre is nothing.',
+      'Let him go if his father sits next to him.',
+    ],
+    'The safety bar is made for a body of a certain size. Under the line, a child can slip out.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'festival',
+    '🎪',
+    'Water, earplugs, and an eye on the crowd',
+    'Festival days are long, hot and loud. Drink water often, and wear the earplugs you get. Know where the emergency exits and the first aid post are. Keep the exits and the paths free. Do you see someone who looks unwell, or a crush at the barrier? Call it in on the radio at once, and stay with the person until help comes.',
+    ['Iemand voelt zich niet goed bij het podium. Stuur de EHBO.', 'Someone is not well by the stage. Send first aid.'],
+    'In front of the stage a girl looks very pale. She sits down on the ground. What do you do?',
+    [
+      'Stay with her, and call first aid on the radio.',
+      'Give her some of your water, and walk on.',
+      'Tell her friends to take her outside.',
+    ],
+    'In a crowd, help can take long to arrive. Your radio call and your presence make the difference.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'lostchild',
+    '📍',
+    'A lost child: stay, describe, call',
+    'A lost child is scared. Stay with the child, get down to their height and talk calmly. Call it in first: radio the meeting point or your supervisor. Then do what they say: often you take the child to the meeting point, on busy paths. Never leave the park or the terrain with a child. Say what the child looks like: age, clothes, colour of the hair. A parent who looks for a child: ask the same, and report it at once.',
+    ['Ik heb een kind gevonden, een jongen van ongeveer vijf, met een rode jas.', 'I found a child, a boy of about five, in a red coat.'],
+    'Near the merry-go-round a little girl is crying. She cannot find her mother. What do you do?',
+    [
+      'Stay with her, and call the meeting point.',
+      'Take her by the hand and look around the park.',
+      'Tell her to wait here, and go and look.',
+    ],
+    'The parents are looking too. Call it in first: then the park knows, and sends the parents to the same place.',
+    HOUSE_LINE,
+  ),
+];
+
+/** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips, ...animalsTips, ...recreationTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

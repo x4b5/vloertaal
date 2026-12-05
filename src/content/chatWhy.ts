@@ -318,7 +318,7 @@ const reasons: Record<string, string> = {
   // "Wat is er gebeurd?" (u.past, 4 December 2026).
   'c.donetoday.a': 'Asked if the floor is done: yes, and what else you did.',
   'c.happened.a': 'Asked who saw it: you, and you have already reported it.',
-  'c.yesterday.a': 'Asked where you were: ill, and you called in time.',
+  'c.yesterday.a': 'Asked where you were: ill, and you called at seven.',
   'c.howwasit.a': 'Asked how it went: well, and what you did.',
   // "Waarom? Een reden geven" (u.reason, 4 December 2026).
   'c.because.a': 'Asked why you call: you are later, and the reason.',
@@ -330,6 +330,24 @@ const reasons: Record<string, string> = {
   'c.checkfirst.a': 'Not sure: no promise, but asking the supervisor.',
   'c.complaint.a': 'An angry customer: a kind word, and the supervisor.',
   'c.athome.a': 'Asked how long: about an hour, and a tidy finish.',
+  // Dieren (u.livestock and u.animalcare, 4 December 2026).
+  'c.feeding.a': 'Asked if they are fed: yes, and the troughs checked.',
+  'c.mucking.a': 'Asked why the doors are open: mixing gives gas, so stay outside.',
+  'c.milking.a': 'Asked which cow: the number, and her milk stays out.',
+  'c.farmhygiene.a': 'Asked if a friend may look: no, and why.',
+  'c.kennel.a': 'Asked which dog: the name, and which lead to take.',
+  'c.animalsafe.a': 'Asked if you may stroke her: better not, and why.',
+  'c.sickanimal.a': 'Asked what is wrong: what you saw, written down.',
+  'c.petowner.a': 'Asked how it went: she ate and played.',
+  // Hotel en recreatie (u.hotel and u.recreation, 4 December 2026).
+  'c.buffet.a': 'Asked for coffee: yes, and a new pot at once.',
+  'c.linen.a': 'Asked why: a stain, and that is not for a guest.',
+  'c.knock.a': 'Asked to come later: of course, and what time.',
+  'c.lostfound.a': 'Asked about the charger: which room, and handed in.',
+  'c.campsite.a': 'Asked about rubbish: where, and walking along.',
+  'c.themepark.a': 'Asked to bend the rule: a kind no, and why.',
+  'c.festival.a': 'Asked to come in anyway: not your call, and where to go.',
+  'c.lostchild.a': 'A worried parent: calm, a question, and a report.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

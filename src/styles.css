@@ -952,6 +952,8 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .choice > .bi { flex: 1 1 auto; }
 .choices-rows .choice-label { font-size: var(--fs-answer); line-height: 1.25; min-width: 0; }
 .choices-rows .choice-label .bi-help { --help-size: 0.85em; margin-top: 2px; }
+/* Long help-language words (German compounds) break with a hyphen on narrow phones, not anywhere. */
+.choice-label > :is(.bi-en, .bi-help) { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 3 3; }
 .choice-nl { font-size: var(--fs-answer); min-width: 0; overflow-wrap: anywhere; }
 /* "Which one is …?" without pictures: Dutch words on text cards. */
 .choices-words .choice-nl { font-size: var(--fs-answer); font-weight: 600; }
@@ -1253,6 +1255,14 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .chat-bubble-me.right:has(.chat-line), .chat-bubble-me.right:has(.chat-line)::before { border-color: var(--green); }
 .chat-bubble-me.wrong:has(.chat-line), .chat-bubble-me.wrong:has(.chat-line)::before { border-color: var(--red); }
 .chat-bubble-me.wrong .chat-line { color: var(--wrong-ink); }
+/* Dark: green or red text on the yellow-tinted bubble was too faint (3.5:1); the checked answer
+   gets the background of a checked choice card, as below it (4.5:1 and more, axe 5 December 2026). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .chat-bubble-me.right, :root:not([data-theme]) .chat-bubble-me.right::before { background: var(--green-bg); }
+  :root:not([data-theme]) .chat-bubble-me.wrong, :root:not([data-theme]) .chat-bubble-me.wrong::before { background: var(--red-bg); }
+}
+:root[data-theme='dark'] .chat-bubble-me.right, :root[data-theme='dark'] .chat-bubble-me.right::before { background: var(--green-bg); }
+:root[data-theme='dark'] .chat-bubble-me.wrong, :root[data-theme='dark'] .chat-bubble-me.wrong::before { background: var(--red-bg); }
 .chat-choices .choice-nl { font-weight: 600; }
 /* "Snap je het?" (today's review, 5 November 2026): the colleague's bubble before the text shows
    (three dots: something was said), and the line after asking or after the answer. */
@@ -2534,9 +2544,18 @@ svg.emoji-xl { width: 140px; height: 140px; }
 /* A 10–13 letter word ("goedemorgen") in the speech bubble stays whole on a narrow phone: a
    smaller colleague gives the bubble the room (its soft hyphen is only for longer words' sake). */
 @media (max-width: 400px) {
+  /* Also a word of up to 9 letters ("verdwaald", "maandag") on a tall narrow phone (360×740):
+     the colleague at full size left it too little room, and it broke inside the word. */
+  .player .speaker-word .speaker-char { font-size: 84px; }
+  .player .speaker-word { gap: 10px; }
   .player .speaker-word.len-m .speaker-char { font-size: 68px; }
   .player .speaker-word.len-m { gap: 8px; }
   .speaker-bubble [lang='nl'] { hyphens: manual; }
+}
+/* The smallest phones (320 px): a smaller colleague still, so a 9 or 10 letter word stays whole. */
+@media (max-width: 340px) {
+  .player .speaker-word .speaker-char, .player .speaker-word.len-m .speaker-char { font-size: 60px; }
+  .player .speaker-word { gap: 8px; }
 }
 /* Focused elements stay clear of the pinned footer and the bottom bar. */
 html { scroll-padding-bottom: calc(var(--foot-h, 0px) + 12px); }
@@ -3093,12 +3112,18 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 @media (max-width: 380px) { .bay-now .bay-card { padding-inline: 12px; } .bay-with-char .bay-card { padding-inline: 12px 104px; } }
 @media (max-width: 300px) { .bay-with-char .bay-card { padding-inline: 12px; } }
 
+/* The smallest phones (320 px): a smaller colleague, so a word in the colleague's line stays whole
+   ("compliment", "opstapplaats" broke inside the word). */
+@media (max-width: 340px) {
+  .player .chat-them .chat-char { font-size: 72px; }
+  .player .chat-row { gap: 8px; }
+}
 /* Chat: the colleague's line in the help language sits inside the bubble, under the Dutch
    (shown from the start), never as a popover over "your" bubble. */
 .chat-them .chat-bubble { flex-wrap: wrap; }
 .chat-them .chat-line { flex: 1 1 0; }
 .chat-hint {
-  position: static; flex: 1 1 100%; width: auto; max-width: none; margin: 4px 0 0; padding: 6px 0 0;
+  position: static; z-index: auto; flex: 1 1 100%; width: auto; max-width: none; margin: 4px 0 0; padding: 6px 0 0;
   border: 0; border-top: 2px dashed color-mix(in srgb, var(--ink-3) 45%, transparent); border-radius: 0;
   background: none; box-shadow: none; animation: none;
 }
@@ -3273,6 +3298,20 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   padding: 1px 4px; border-radius: 6px; background: var(--red-bg); line-height: 1.1;
 }
 .choices-pics .choice:has(> .stamp-wrong) svg.pic-emoji { width: min(84px, 56%); }
+/* A row card: the line under the ring may not run into the words either (German "Kommt später
+   wieder" at 320 px), so it also wraps within the room kept free for the stamp. */
+.choices:not(.choices-pics) .stamp.stamp-wrong .stamp-sub {
+  width: max-content; min-width: 0; max-width: 76px; white-space: normal; line-height: 1.1;
+}
+/* On a narrow phone the words next to the stamp had about 68 px, and "de handschoenen" broke inside
+   the word: a smaller picture and gap on the wrong row give them about 24 px more. */
+@media (max-width: 360px) {
+  .choices:not(.choices-pics) .choice:has(> .stamp-wrong) { column-gap: 8px; gap: 8px; }
+  .choices:not(.choices-pics) .choice:has(> .stamp-wrong) .choice-pic { width: 36px; height: 36px; }
+}
+@media (max-width: 340px) {
+  .player-body .choices-rows .choice:has(> .stamp-wrong) .choice-label.bi-swap > .bi-en { font-size: 1rem; hyphenate-limit-chars: 8 3 3; }
+}
 .choices:not(.choices-pics) .stamp.stamp-wrong { width: 50px; height: 50px; margin-top: -33px; inset-inline-end: 10px; }
 .choices:not(.choices-pics) .choice-wrap .choice:has(> .stamp-wrong) { padding-inline-end: 84px; }
 .choices:not(.choices-pics) .choice:has(> .stamp-wrong) { padding-inline-end: 84px; }
@@ -3544,8 +3583,10 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 :root:is([data-text='large'], [data-text='xl']) :is(h1, h2, h3, p, li, button, label) { overflow-wrap: break-word; }
 /* Larger text in a narrow column: a long word is split with a hyphen where the language allows it
    (every text has its lang), not anywhere ("veiligheid / sschoenen"). */
-:root:is([data-text='large'], [data-text='xl']) :is(h1, h2, h3, p, li, button, label, .choice-nl, .chat-line, .rh-name, .pocket-nl, .say-nl, .max3-names, .coach-title, .tips-head) {
+:root:is([data-text='large'], [data-text='xl']) :is(h1, h2, h3, p, li, button, label, .choice-nl, .chat-line, .rh-name, .pocket-nl, .say-nl, .max3-names, .coach-title, .tips-head, .tip-phrase-nl) {
   overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto;
+  /* Only long words (10 letters or more), in parts of at least 3: not "ze-ven" (5 December 2026). */
+  hyphenate-limit-chars: 10 3 3;
 }
 /* The largest text on a narrow phone (up to 380 px): what stands beside a text makes room for it. */
 @media (max-width: 380px) {
@@ -3558,6 +3599,9 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   :root[data-text='xl'] .speaker { flex-wrap: wrap; }
   :root[data-text='xl'] .speaker > .speaker-bubble, :root[data-text='xl'] .speaker-word .speaker-bubble { flex: 1 1 140px; max-width: 100%; margin-bottom: 8px; }
   :root[data-text='xl'] .speaker-bubble::before { display: none; }
+  /* The word to learn: its bubble the full width under the colleague, so the word itself fits
+     ("aanbellen" broke inside the word beside the colleague at 320 px). */
+  :root[data-text='xl'] .speaker-word .speaker-bubble { flex-basis: 100%; }
   /* A long Dutch word in a list of words: a size that fits the column ("de veiligheidsschoenen"). */
   :root[data-text='xl'] .choice-nl.len-l { font-size: 1.05rem; }
   /* "Later" and "Bekijk" one above the other, each its full width. */
@@ -4070,7 +4114,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 .keep3-page .keep3-center .bi { align-items: center; }
 .keep3-btn-gloss { order: 1; font-size: 1.1rem; font-weight: 600; }
 .keep3-btn-gloss .bi-help { --help-size: 0.78em; font-weight: 500; }
-.keep3-btn-nl { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.85; }
+.keep3-btn-nl { order: 2; font-size: 0.8rem; font-weight: 500; }
 .keep3-time {
   flex: none; font-family: var(--stencil); font-weight: 600; font-size: 1.6rem; line-height: 1;
   font-variant-numeric: tabular-nums; unicode-bidi: isolate;
@@ -4230,7 +4274,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
    (help LARGE): at least 17 px, and more for the Ethiopic, Arabic and Persian scripts, which
    read small at the same size. Long meanings wrap inside the card (never out of it). */
 .player-body :is(.match-cards .match-en, .choices-rows .choice) .choice-label.bi-swap > .bi-en {
-  font-size: var(--fs-answer); line-height: 1.22; overflow-wrap: break-word; hyphens: manual;
+  font-size: var(--fs-answer); line-height: 1.22; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 3 3;
 }
 .player-body :is(.match-cards .match-en, .choices-rows .choice) .choice-label.bi-swap > .bi-en:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) {
   font-size: calc(var(--fs-answer) + 0.125rem); line-height: 1.3;
@@ -4411,7 +4455,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 .player-foot .feedback-pair > .pair-gloss,
 .player-foot .feedback-why > .bi-help:not([lang='en']) {
   --help-size: max(17px, 1rem);
-  font-size: max(17px, 1.06rem); line-height: 1.25; overflow-wrap: break-word; hyphens: manual;
+  font-size: max(17px, 1.06rem); line-height: 1.25; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 3 3;
 }
 .player-body .choice .choice-gloss.bi-swap > .bi-en:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']),
 .player-body .chat-hint .bi-swap > .bi-en:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']),
@@ -5149,11 +5193,20 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   border: 2px solid var(--line); border-radius: 10px;
 }
 .kun-details > summary:hover { border-color: var(--ink-3); }
+/* On a narrow phone the table is wider than the screen: it scrolls sideways in its own box. */
+.kun-scroll { overflow-x: auto; }
 .kun-table { width: 100%; margin-top: 8px; border-collapse: collapse; font-size: 0.9rem; line-height: 1.35; }
 .kun-table th, .kun-table td { padding: 6px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
 .kun-table thead th { font-size: 0.8rem; color: var(--muted); }
 .kun-table tbody th { font-weight: 600; }
 .kun-table td:last-child { white-space: nowrap; color: var(--muted); }
+@media (max-width: 400px) {
+  .kun-table { table-layout: fixed; font-size: 0.85rem; }
+  .kun-table thead th:nth-child(1) { width: 30%; }
+  .kun-table thead th:nth-child(2) { width: 44%; }
+  .kun-table td:last-child { white-space: normal; }
+  .kun-table th, .kun-table td { padding: 6px 4px; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 3 3; }
+}
 
 /* Larger text with a back arrow (the sector's second step): the wordmark stays small enough to
    keep clear of the arrow on a 360 px phone. */
@@ -5227,6 +5280,33 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .tip-page-say .tip-title-small { font-size: 1.05rem; color: var(--muted); }
 .tip-say-page { margin-top: 12px; }
 .tip-say-page .tip-phrase-nl { font-size: 1.35rem; }
+/* The smallest phones (320 px): "vijfenveertig" or "gehoorbescherming" stayed wider than the bubble
+   beside the speaker button. A size that fits, and a break only as a last resort. */
+@media (max-width: 340px) {
+  .tip-say-page .tip-phrase-nl { font-size: 1.1rem; }
+}
+.tip-phrase-nl { overflow-wrap: break-word; }
+/* The largest text on a phone: the phrase to say, a step smaller, so a long Dutch word fits a line. */
+@media (max-width: 380px) { :root[data-text='xl'] .tip-say-page .tip-phrase-nl { font-size: 1.1rem; } }
+@media (max-width: 340px) { :root[data-text='xl'] .tip-say-page .tip-phrase-nl { font-size: 0.98rem; } }
+/* The larger text on the narrowest phones (320 px): the word to learn under the colleague, the
+   full width, as with the largest text (70 words broke inside the word beside the colleague). */
+@media (max-width: 340px) {
+  :root[data-text='large'] .speaker-word { flex-wrap: wrap; }
+  :root[data-text='large'] .speaker-word .speaker-bubble { flex-basis: 100%; margin-bottom: 8px; }
+  :root[data-text='large'] .speaker-word .speaker-bubble::before { display: none; }
+  /* The chat bubble under the colleague too ("Mag ik deze wesp doodmaken?" broke beside them). */
+  :root[data-text='large'] .chat-row { flex-wrap: wrap; }
+  :root[data-text='large'] .chat-bubble { flex: 1 1 100%; }
+  :root[data-text='large'] .chat-bubble::before { display: none; }
+  :root[data-text='large'] .chat-me .chat-char { order: -1; margin-inline-start: auto; }
+}
+/* The largest text on the narrowest phones (320 px): a Dutch answer with a long word ("de
+   gereedschapskist", "Mag ik deze wesp doodmaken?") a step smaller, so the word fits its button. */
+@media (max-width: 340px) {
+  :root[data-text='xl'] .choice-nl.len-m { font-size: 1rem; }
+  :root[data-text='xl'] .choice-nl.len-l { font-size: 0.9rem; }
+}
 /* The tip's first page ("Zo werkt het hier") on its own: only the title and at most three
    sentences, so the text can be larger than on the old combined page (where the phone is tall
    enough; a small screen keeps the compact size). 640 px: a phone in a browser with its bars

@@ -160,8 +160,8 @@ const t: CultureTranslation = {
     'w.rolletjes.lit': "يمشي على عجلات صغيرة", // nieuw, nalezen
     'w.kantjes': "يعمل أقل ما يمكن", // nieuw, nalezen
     'w.kantjes.lit': "يمشي الحوافّ الصغيرة عنه", // nieuw, nalezen
-    'w.klokrond': "طوال النهار وطوال الليل", // nieuw, nalezen
-    'w.klokrond.lit': "الساعة دورةً كاملة", // nieuw, nalezen
+    'w.klokrond': "العمل ليلاً ونهاراً، بدون توقّف", // nieuw, nalezen
+    'w.klokrond.lit': "العمل الساعة دورةً كاملة", // nieuw, nalezen
     's.busyday.1': "يجب أن نعمل أسرع قليلاً.", // nieuw, nalezen
     's.busyday.2': "الوضع يخرج عن السيطرة. أحتاج إلى مساعدة.", // nieuw, nalezen
     's.busyday.3': "لحسن الحظ، كل شيء يسير بسلاسة من جديد.", // nieuw, nalezen
@@ -174,7 +174,7 @@ const t: CultureTranslation = {
     'c.busyday.o1': "يجب أن نعمل أسرع قليلاً.", // nieuw, nalezen
     'c.busyday.o2': "يجب أن نصلح آلة.", // nieuw, nalezen
     'c.busyday.o3': "يمكننا أن نذهب إلى البيت مبكراً.", // nieuw, nalezen
-    'c.busyday.w': "«Een tandje bijzetten» يأتي من تروس الآلة أو الدراجة. يعني: الإسراع قليلاً.", // nieuw, nalezen
+    'c.busyday.w': "«Een tandje bijzetten» يأتي على الأرجح من تروس الآلة أو الدراجة. يعني: الإسراع قليلاً.", // nieuw, nalezen
     'c.busyday.a.why': "استعداد للتغيير، وسؤال عمّا يأتي أولاً.", // nieuw, nalezen
     'l.oops': "عندما يحدث خطأ", // nieuw, nalezen
     'w.steekje': "يرتكب خطأً صغيراً", // nieuw, nalezen
@@ -191,11 +191,11 @@ const t: CultureTranslation = {
     'w.puinruimen.lit': "يزيل الركام", // nieuw, nalezen
     's.oops.1': "عذراً، ارتكبت خطأً صغيراً.", // nieuw, nalezen
     's.oops.2': "لنتكلّم معاً لنجد حلاً.", // nieuw, nalezen
-    's.oops.3': "لا يُسمح لي بذلك. عندها أفعل أكثر مما يُسمح لي.", // nieuw, nalezen
+    's.oops.3': "لا أقرّر ذلك بنفسي. هذا سيكون أكثر مما يُسمح لي به.", // nieuw, nalezen
     'c.oops.q': "انتهى الأمر على خير. لننسَ الأمر!", // nieuw, nalezen
     'c.oops.a': "شكراً. في المرة القادمة سأنتبه أكثر.", // nieuw, nalezen
     'c.oops': "بعد الخطأ: «zand erover»", // nieuw, nalezen
-    'c.oops.b': { m: "الجميع يخطئون في العمل. قل ذلك فوراً، واعتذر. غالباً يكون الجواب مثلاً: «Zand erover.» (رمل فوقه.) هذا يعني: الأمر مغفور، لننسَه. «Een steekje laten vallen» يعني: ارتكاب خطأ صغير. الخطأ ليس عيباً هنا. إخفاؤه أسوأ.", f: "الجميع يخطئون في العمل. قولي ذلك فوراً، واعتذري. غالباً يكون الجواب مثلاً: «Zand erover.» (رمل فوقه.) هذا يعني: الأمر مغفور، لننسَه. «Een steekje laten vallen» يعني: ارتكاب خطأ صغير. الخطأ ليس عيباً هنا. إخفاؤه أسوأ.", x: "الجميع يخطئون في العمل. الأفضل قول ذلك فوراً، والاعتذار. غالباً يكون الجواب مثلاً: «Zand erover.» (رمل فوقه.) هذا يعني: الأمر مغفور، لننسَه. «Een steekje laten vallen» يعني: ارتكاب خطأ صغير. الخطأ ليس عيباً هنا. إخفاؤه أسوأ." }, // nieuw, nalezen
+    'c.oops.b': { m: "الجميع يخطئون في العمل. قل ذلك فوراً، واعتذر. غالباً يكون الجواب مثلاً: «Zand erover.» (رمل فوقه.) هذا يعني: الأمر مغفور، لننسَه. «Een steekje laten vallen» يعني: ارتكاب خطأ صغير. لا داعي لأن تخجل من الخطأ هنا. إخفاؤه أسوأ.", f: "الجميع يخطئون في العمل. قولي ذلك فوراً، واعتذري. غالباً يكون الجواب مثلاً: «Zand erover.» (رمل فوقه.) هذا يعني: الأمر مغفور، لننسَه. «Een steekje laten vallen» يعني: ارتكاب خطأ صغير. لا داعي لأن تخجلي من الخطأ هنا. إخفاؤه أسوأ.", x: "الجميع يخطئون في العمل. الأفضل قول ذلك فوراً، والاعتذار. غالباً يكون الجواب مثلاً: «Zand erover.» (رمل فوقه.) هذا يعني: الأمر مغفور، لننسَه. «Een steekje laten vallen» يعني: ارتكاب خطأ صغير. لا داعي للخجل من الخطأ هنا. إخفاؤه أسوأ." }, // nieuw, nalezen
     'c.oops.p': "عذراً، كان هذا خطئي.", // nieuw, nalezen
     'c.oops.s': { m: "أخطأتَ واعتذرتَ. مشرفتك تقول: «Zand erover.» (حرفياً: رمل فوقه.) ماذا تقصد؟", f: "أخطأتِ واعتذرتِ. مشرفتك تقول: «Zand erover.» (حرفياً: رمل فوقه.) ماذا تقصد؟", x: "حدث خطأ، وتمّ الاعتذار. المشرفة تقول: «Zand erover.» (حرفياً: رمل فوقه.) ماذا تقصد؟" }, // nieuw, nalezen
     'c.oops.o1': "الأمر مغفور، لننسَه.", // nieuw, nalezen

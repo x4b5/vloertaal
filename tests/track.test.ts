@@ -93,15 +93,22 @@ const NEWEST_AFTER_BASIS = ['u.process'];
 const PAST = ['u.past', 'u.reason', 'u.customers'];
 // "Klanten helpen" (u.customers, 4 December 2026): appended after "Waarom? Een reden geven", the same way.
 // "Waarom? Een reden geven" (u.reason, 4 December 2026): appended after "Wat is er gebeurd?", the same way.
+/**
+ * The own units of the new sector Dieren (4 December 2026), appended after "Klanten helpen": for
+ * Dieren in its slot; for every other sector at the very end; with no sector the very last units.
+ */
+const DIEREN = ['u.livestock', 'u.animalcare'];
+/** Hotel en recreatie (4 December 2026), appended after Dieren in the same way. */
+const RECREATIE = ['u.hotel', 'u.recreation'];
 const expectedOrder = (own: string | string[] | null) => {
   const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id));
   const rest = SECTOR_UNITS.filter((id) => !main.includes(id));
-  const late = [...LATE_SECTOR_UNITS, ...LATE_OWN, ...NEWEST_SECTOR_UNITS, ...NEWEST_AFTER_BASIS].filter((id) => !main.includes(id));
+  const late = [...LATE_SECTOR_UNITS, ...LATE_OWN, ...NEWEST_SECTOR_UNITS, ...NEWEST_AFTER_BASIS, ...DIEREN, ...RECREATIE].filter((id) => !main.includes(id));
   // "In de winkel" became the own unit of Winkel (31 October 2026): with a sector it now waits with
   // the other sectors' units (in its course place, after Schoonmaak), unless it is the own one.
   return own
     ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...PAST, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
-    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST];
+    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE];
 };
 
 /** routeOrder for every sector, written out from the course as it was before the work-rules track. */
@@ -124,6 +131,8 @@ const TAAL_ORDER: Record<string, string[]> = {
   food: expectedOrder(['u.foodhygiene', 'u.foodline']),
   waste: expectedOrder(['u.collection', 'u.recycling']),
   childcare: expectedOrder(['u.toddlers', 'u.daycare']),
+  animals: expectedOrder(['u.livestock', 'u.animalcare']),
+  recreation: expectedOrder(['u.hotel', 'u.recreation']),
 };
 
 /** The 3 choices after lesson 1.1, as before the tracks. */
@@ -146,6 +155,8 @@ const TAAL_CHOICES: Record<string, string[]> = {
   food: ['u.safety', 'u.firstday', 'u.foodhygiene'],
   waste: ['u.safety', 'u.firstday', 'u.collection'],
   childcare: ['u.teamwork', 'u.firstday', 'u.toddlers'],
+  animals: ['u.safety', 'u.firstday', 'u.livestock'],
+  recreation: ['u.customers', 'u.firstday', 'u.hotel'],
 };
 
 describe("the Dutch course ('taal') is exactly as before", () => {

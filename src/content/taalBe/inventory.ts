@@ -200,7 +200,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.easy': L('A', 'A', 'de tip zegt "Here, people" (was "Dutch people")'),
     'l.plain': L('A', 'B', '"Dutch colleagues often say directly": Vlamingen zijn vaak minder direct'),
     // 4 December 2026: two lessons more. The sayings are Dutch; most are known in Flanders too.
-    'l.busyday': L('A', 'A', 'nakijken door een Vlaamse NT2-docent: "een tandje bijsteken" is in Vlaanderen gewoner dan "bijzetten"; "de kantjes ervan aflopen" kent men minder'),
+    'l.busyday': L('A', 'A', 'nakijken door een Vlaamse NT2-docent: "een tandje bijsteken" is in Vlaanderen gewoner dan "bijzetten"; "de kantjes ervan aflopen" kent men minder; "op rolletjes lopen" is in Vlaanderen "op wieltjes lopen"'),
     'l.oops': L('A', 'A', 'nakijken door een Vlaamse NT2-docent: "zand erover" en "door de mand vallen" kent men ook; "buiten je boekje gaan" minder'),
   } },
   'u.rights': { kind: 'B', lessons: {
@@ -279,7 +279,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.jobends': L('B', 'B', 'zinnen met het Juridisch Loket en de zorgverzekering; tip: gemeente, zorgverzekering'),
     'l.newjob': L('B', 'B', 'loonstroken → loonbrieven; werk.nl en uitzendbureaus → VDAB en interimkantoren'),
     // 4 December 2026: hand in, a receipt, a deposit and a goodbye; no law and no body, the same in Belgium.
-    'l.lastday': L('A', 'A', 'nakijken: het pasje ("de badge"), de werkkleding ("de werkkledij"), de borg ("de waarborg")'),
+    'l.lastday': L('A', 'A', 'nakijken: het pasje ("de badge"), de werkkleding ("de werkkledij"), de borg ("de waarborg"), inleveren (vaak "binnenbrengen" of "teruggeven")'),
   } },
   'u.build': { kind: 'A', lessons: {
     'l.tools': L('A', 'A'),
@@ -560,6 +560,34 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.childsafety': L('A', 'A', 'nakijken: het traphekje ("het traphekje" of "het veiligheidshekje"), de bult ("de buil")'),
     'l.sickchild': L('A', 'A', 'nakijken: de adrenalinepen, temperaturen ("de temperatuur nemen")'),
     'l.grouprules': L('A', 'A', 'nakijken: de pedagogisch medewerker ("de kinderbegeleider"), het vierogenprincipe, de mentor'),
+  } },
+  // Werken met vee and Dierverzorging (Dieren, 4 December 2026): how the work is done; the tips name
+  // no law (manure gas, medicine milk and hygiene as the farm's own rules). Flemish words to check.
+  'u.livestock': { kind: 'A', lessons: {
+    'l.feeding': L('A', 'A', 'nakijken: de drinkbak ("de drinkbak", "de drinknippel"), het voer'),
+    'l.mucking': L('A', 'A', 'nakijken: de mestkelder ("de mestput", "de mestkelder"), de trekker ("de tractor")'),
+    'l.milking': L('A', 'A', 'nakijken: de melkrobot, het oormerk ("het oormerk", "de oormerk")'),
+    'l.farmhygiene': L('A', 'A', 'nakijken: de bedrijfskleding ("de bedrijfskledij"), ontsmetten'),
+  } },
+  'u.animalcare': { kind: 'A', lessons: {
+    'l.kennel': L('A', 'A', 'nakijken: de riem ("de leiband"), de kooi, uitlaten ("uitlaten", "wandelen met de hond")'),
+    'l.animalsafe': L('A', 'A', 'nakijken: de muilkorf, aaien ("aaien", "strelen")'),
+    'l.sickanimal': L('A', 'A', 'nakijken: de dierenarts ("de veearts" voor vee), mank ("mank", "kreupel")'),
+    'l.petowner': L('A', 'A', 'nakijken: de chip, de vaccinatie ("de inenting"), het baasje'),
+  } },
+  // Hotel en recreatie (4 December 2026): how the work is done, the same in Belgium; the tips name
+  // no Dutch place, law or amount. Flemish words to check.
+  'u.hotel': { kind: 'A', lessons: {
+    'l.buffet': L('A', 'A', 'nakijken: de koffiekan ("de koffiepot"), de tafel dekken, het roerei'),
+    'l.linen': L('A', 'A', 'nakijken: de linnenkamer ("de linnenkamer", "de lingerie"), de droger ("de droogkast")'),
+    'l.knock': L('A', 'A', 'nakijken: de schoonmaakkar ("de kuiskar"), de sleutelkaart'),
+    'l.lostfound': L('A', 'A', 'nakijken: het gevonden voorwerp, de portemonnee ("de portefeuille", "de beurs"), de oplader ("de lader")'),
+  } },
+  'u.recreation': { kind: 'A', lessons: {
+    'l.campsite': L('A', 'A', 'nakijken: het sanitairgebouw ("het sanitair blok"), de standplaats, de bungalow ("het vakantiehuisje")'),
+    'l.themepark': L('A', 'A', 'nakijken: de attractie, de beugel ("de veiligheidsbeugel"), de draaimolen ("de paardenmolen", "de carrousel")'),
+    'l.festival': L('A', 'A', 'nakijken: het dranghek ("de nadarhekken"), het polsbandje'),
+    'l.lostchild': L('A', 'A', 'nakijken: het ontmoetingspunt, omroepen, de pet'),
   } },
   // Veiligheid op het werk (23 November 2026): the same in Belgium. The safety signs (EU-richtlijn
   // 92/58/EEG), the hazard pictograms (CLP, an EU regulation), the fire classes (EN 2) and the hand

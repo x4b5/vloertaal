@@ -1,7 +1,7 @@
 # Voorstel: zeggen wat je gedaan hebt (de verleden tijd)
 
-*4 december 2026. **Stap 2 is gebouwd** (de oefening "Zeg dat het klaar is"). Stap 1 (het onderwerp)
-nog niet. Xavier liet de keuzes aan Claude; die staan onderaan bij "Besluiten". Graag nog laten
+*4 december 2026. **Stap 1 en 2 zijn gebouwd** (het onderwerp "Wat is er gebeurd?" en de oefening "Zeg dat het
+klaar is"). Xavier liet de keuzes aan Claude; die staan onderaan bij "Besluiten". Graag nog laten
 nakijken door een NT2-docent.*
 
 ## Waarom
@@ -47,9 +47,14 @@ Klaar:     Ik  heb   mijn plek  opgeruimd.
                └───── klem ──────┘
 ```
 
-- Meestal **heb**. **ben** bij gaan, komen, vallen, beginnen, stoppen en vergeten:
-  *Ik ben gevallen.* *Ik ben om half acht begonnen.*
-- Het woord aan het eind: **ge + werkwoord + d/t**: *gebeld*, *gewerkt*, *opgeruimd*.
+- Meestal **heb**. **ben** bij zijn, gebeuren, gaan, komen, vallen, beginnen en vergeten, en als je
+  naar een andere plek gaat (fietsen, lopen of uitstappen naar een plek):
+  *Ik ben gevallen.* *Ik ben om half acht begonnen.* *Ik ben naar mijn werk gefietst.*
+- Stoppen en breken kunnen allebei: *De machine **is** gestopt* (vanzelf), maar *Ik **heb** de
+  machine gestopt* (met een ding erbij). Zo ook *Het glas is gebroken* en *Ik heb een glas gebroken*.
+- Het woord aan het eind: **ge + ik-vorm + d/t**. Een *t* na t, k, f, s, ch of p (*gewerkt*,
+  *gestopt*), anders een *d* (*gebeld*, *gestuurd*). Bij *op*, *af*, *door* … staat *ge* in het
+  midden: *opgeruimd*. Geen extra *ge* bij be-, ge-, ver-, her-, ont- en er-: *gebeurd*, *vergeten*.
   Sommige werkwoorden gaan anders: *geschreven*, *gelopen*, *begonnen*. Die leer je als woord.
 
 Dit is dezelfde regel die de leerling al kent van *Ik **wil** iets nieuws **leren***, en van
@@ -100,8 +105,8 @@ Bij zo'n woord laat de app beide vormen zien: **opruimen → opgeruimd**.
 | Gesprekje | — *Hoe ging het vanochtend?* — *Goed. We hebben hard gewerkt.* |
 
 Er komen ook woorden in uit de lijst "veelgebruikt, maar nog niet in de app"
-([`woordfrequentie.md`](woordfrequentie.md)): *gisteren*, *geleden*, *elkaar*, *wachten*,
-*rustig* en *druk*.
+([`woordfrequentie.md`](woordfrequentie.md)): *gisteren*, *geleden*, *elkaar* en *gewacht*
+(van *wachten*); *druk* staat in een zin.
 
 **Wat kun je nu?** (twee regels voor het certificaat)
 - Ik kan zeggen wat ik gedaan heb. *(op weg naar A2 · spreken)*
@@ -132,14 +137,14 @@ De oefening komt in de tweede helft van het lespad, net als "Zet het vooraan". I
 | Id | Nu | Klaar |
 |---|---|---|
 | s.handover.1 | Ik ruim mijn plek op. | Ik heb mijn plek opgeruimd. |
-| s.handover.3 | Ik meld me af bij de leidinggevende. | Ik heb me afgemeld bij de leidinggevende. |
-| s.checklist.1 | Ik vink alles af op de checklist. | Ik heb alles afgevinkt op de checklist. |
+| s.handover.3 | Ik meld me af bij de leidinggevende. | Ik heb me bij de leidinggevende afgemeld. |
+| s.checklist.1 | Ik vink alles af op de checklist. | Ik heb alles op de checklist afgevinkt. |
 | s.workorder.3 | Ik leg het materiaal klaar. | Ik heb het materiaal klaargelegd. |
 | s.parcel.1 | Ik scan elk pakket. | Ik heb elk pakket gescand. |
 | s.faults.1 | Ik maak een melding van de storing. | Ik heb een melding van de storing gemaakt. |
 | s.report.1 | Ik schrijf een rapport van het incident. | Ik heb een rapport van het incident geschreven. |
 | s.observing.3 | Ik schrijf het in het zorgdossier. | Ik heb het in het zorgdossier geschreven. |
-| s.privacy.2 | Ik geef het door aan de verpleegkundige. | Ik heb het doorgegeven aan de verpleegkundige. |
+| s.privacy.2 | Ik geef het door aan de verpleegkundige. | Ik heb het aan de verpleegkundige doorgegeven. |
 | s.sick.3 | Ik bel de dokter. | Ik heb de dokter gebeld. |
 | s.illness.1 | Ik meld me ziek. | Ik heb me ziek gemeld. |
 | s.service.3 | Ik ruim de tafel af. | Ik heb de tafel afgeruimd. |
@@ -147,7 +152,7 @@ De oefening komt in de tweede helft van het lespad, net als "Zet het vooraan". I
 | s.plantround.3 | Ik schrijf de waarde op. | Ik heb de waarde opgeschreven. |
 | s.hours.2 | Ik werk vandaag acht uur. | Ik heb vandaag acht uur gewerkt. |
 | s.bike.1 | Ik fiets naar mijn werk. | Ik ben naar mijn werk gefietst. |
-| s.carpool.3 | Ik stap uit bij het station. | Ik ben uitgestapt bij het station. |
+| s.carpool.3 | Ik stap uit bij het station. | Ik ben bij het station uitgestapt. |
 | s.hours.1 | Ik begin om half acht. | Ik ben om half acht begonnen. |
 
 Dat zijn 15 zinnen met *heb* en 3 met *ben*, uit veel sectoren. Een leerling krijgt alleen zinnen
@@ -188,7 +193,7 @@ Eerst voorbeelden, dan de regel erbij: dat werkt beter dan alleen voorbeelden (S
 | Code | gewoon onderwerp (zoals de andere) | nieuwe soort oefening, naast "Zet het vooraan" |
 
 Stap 2 is klein, maar heeft het meeste effect. De oefening gebruikt alleen woorden die de leerling al
-kent. Daarom kan stap 2 ook eerst, zonder stap 1. De uitleg staat dan na het antwoord (zie hieronder).
+kent. Daarom kan stap 2 ook eerst, zonder stap 1. De uitleg staat dan na het antwoord (zie hierboven).
 
 ## Besluiten (4 december 2026)
 
@@ -197,8 +202,20 @@ Xavier: "Doe wat je denkt dat het beste is." Dus:
 1. **Volgorde.** Eerst stap 2 (gebouwd). Stap 1 daarna, als stap 2 in de pilot goed valt.
    Bijgesteld dezelfde dag: Xavier zei "Ga verder", dus stap 1 is meteen gebouwd.
 2. **Plek van het onderwerp.** Na *Je werk afronden* in *Je baan* (bij stap 1).
-3. **was en had.** Meenemen als losse woorden in stap 1 (les 3 en 4).
+3. **was en had.** *was* en *ging* zijn losse woorden in stap 1 (les 3 en 4); *had* nog niet.
 4. **Werkregels.** Blijft zoals het is.
+
+## Kwaliteitsronde (4 december 2026)
+
+Een onafhankelijke review keek alle zinnen en de 18 klaar-zinnen na: *heb* of *ben*, de klaar-vorm
+en de volgorde zijn overal goed. Verbeterd:
+
+- De regel voor *ben* en voor *ge + ik-vorm + d/t* hierboven is vollediger (met *zijn*, *gebeuren*,
+  naar een plek gaan, en *gebeurd* zonder extra *ge*).
+- Na de oefening "Zeg dat het klaar is" zegt de uitleg nu ook wanneer het *ben* is.
+- De tip "Er is iets gebeurd": vertel wat er gebeurd is, *ook als jij het was* (eerst stond er dat je
+  niet hoeft te zeggen wiens fout het is). De beste keuze is nu: maak het veilig, en zeg het.
+- De tip "Klaar of nog niet?" heeft een eigen titel, naast de tip over overdragen.
 
 ## Nog te doen
 

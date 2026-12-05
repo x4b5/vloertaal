@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'İnşaat',
     sectorProduction: 'Üretim',
     sectorCare: 'Sağlık ve bakım',
-    sectorHospitality: 'Otel ve restoran',
+    sectorHospitality: 'Restoran ve kafe', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'Mağaza ve market', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Temizlik',
     sectorHorticulture: 'Bahçecilik', // nagelezen (2e lezing)
@@ -292,8 +292,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'Açık',
     settingOff: 'Kapalı',
     sectorGroupMake: 'Üretim ve taşıma',
-    sectorGroupCare: "Bakım ve çocuklar", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupShop: 'Mağaza ve yeme-içme', // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "Bakım, çocuklar ve hayvanlar", // nieuw, nalezen
+    sectorGroupShop: 'Mağaza, yeme-içme ve eğlence', // nieuw, nalezen
     sectorGroupBuild: 'İnşaat ve teknik', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Kadın sesi',
     voiceMan: 'Erkek sesi',
@@ -485,6 +485,7 @@ const lang: HelpLanguageSource = {
     keptNofM: '2 hafta veya daha önceki kelimeler: {m} kelimeden {n} tanesini hâlâ biliyordun.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Fiil 2. sıradadır.', // nieuw, nalezen // nagelezen AI 28 nov
     pastRule: 'Bitti: heb ya da ben 2. yerde, fiil sonda.', // nieuw, nalezen
+    pastRuleBen: 'Ben: gitmek, gelmek ve başlamak (gaan, komen, beginnen) ile, ve başka bir yere gidince.', // nieuw, nalezen
     playPoints: 'Puan', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Tüm puanların', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ortam', // nieuw, nalezen // nagelezen AI 28 nov
@@ -494,6 +495,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Hizmet ve güvenlik", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Açık havada çalışmak", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Çocuk bakımı", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "Hayvanlar ve hayvancılık", // nieuw, nalezen
+    sectorRecreation: "Otel ve eğlence", // nieuw, nalezen
     sectorWaste: "Atık ve geri dönüşüm", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Gıda sanayii", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Güvenlik", // nieuw, nalezen // nagelezen AI 28 nov

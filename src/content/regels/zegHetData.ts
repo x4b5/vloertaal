@@ -439,4 +439,22 @@ export const ZEG_HET_NL: Record<string, ZegHetWrong> = {
     { text: 'Geen probleem, ik geef het hem straks wel. Doei!', feedback: 'Zonder toestemming op papier geef je geen medicijn.' },
     { text: 'Nee, medicijnen geven doen wij hier nooit. Sorry.', feedback: 'Met een formulier mag het meestal wel. Vraag dat eerst.' },
   ],
+  // Dieren (4 december 2026, curriculum, deel 10).
+  'r.l.dieren.1.mo1': [
+    { text: 'Oké, ik hou de ladder vast. Wel snel zijn, hè.', feedback: 'In de mestkelder kan gas zitten. Houd hem tegen.' },
+    { text: 'Doe maar. Ik ga ondertussen de koeien voeren.', feedback: 'Dan is Kees alleen bij het gas. Zeg nee, en bel.' },
+  ],
+  'r.l.dieren.2.mo1': [
+    { text: 'Bello doet raar. Ik geef hem wel even een pil.', feedback: 'Geef geen medicijn zelf. Zeg wat je ziet.' },
+    { text: 'Er is iets met een hond, denk ik. Weet ik niet precies.', feedback: 'Dat is vaag. Zeg welk dier, wat je ziet en sinds wanneer.' },
+  ],
+  // Hotel en recreatie (4 december 2026, curriculum, deel 11).
+  'r.l.recreatie.1.mo1': [
+    { text: 'Oké, ik doe het wel. Ik heb het vaak gezien.', feedback: 'Kijken is geen instructie. Zeg nee, en wacht.' },
+    { text: 'Ga maar. Ik laat de gasten wel zelf instappen.', feedback: 'Dan kijkt niemand naar de beugels. Zeg nee.' },
+  ],
+  'r.l.recreatie.2.mo1': [
+    { text: 'Hier is een ring. Ik weet niet meer waar ik hem vond.', feedback: 'Zeg welke kamer, en waar hij lag.' },
+    { text: 'Ik vond een ring. Mag ik hem houden als niemand komt?', feedback: 'Geef hem eerst af. Het hotel beslist.' },
+  ],
 };

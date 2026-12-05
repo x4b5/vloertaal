@@ -27,7 +27,7 @@ niveau**, geen toets en geen bewijs van een niveau.
 De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Starten, Veilig werken, Werk vinden, Je baan, Samenwerken, Je rechten, Leven in Nederland, Jouw sector
 (`src/i18n/kunjenu/`, gemarkeerd met "nieuw, nalezen"). Werkregels is alleen Nederlands.
 
-## Taal (75 onderwerpen, 170 zinnen)
+## Taal (79 onderwerpen, 178 zinnen)
 
 | Onderwerp | Zinnen | Past bij |
 |---|---|---|
@@ -190,6 +190,14 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan vragen of een kind al slaapt. | A1 · gesprekken |
 | Ouders, veiligheid en de groep | Ik kan een ouder vertellen hoe de dag ging. | A1 · gesprekken |
 |  | Ik kan vragen wie een kind komt ophalen. | A1 · gesprekken |
+| Werken met vee | Ik kan zeggen dat een drinkbak kapot is. | A1 · spreken |
+|  | Ik kan vragen welke koe medicijnen krijgt. | A1 · gesprekken |
+| Dierverzorging | Ik kan zeggen wat ik zie aan een ziek dier. | A1 · spreken |
+|  | Ik kan een eigenaar vertellen hoe het ging. | A1 · gesprekken |
+| Werken in een hotel | Ik kan een gast vragen wanneer ik de kamer doe. | A1 · gesprekken |
+|  | Ik kan zeggen waar ik iets gevonden heb. | A1 · spreken |
+| Recreatie en evenementen | Ik kan een bezoeker vriendelijk uitleggen dat iets niet mag. | A1 · gesprekken |
+|  | Ik kan zeggen wat een kind aanheeft. | A1 · spreken |
 | Sanitair, hotel en machines | Ik kan zeggen dat een toilet verstopt is. | A1 · spreken |
 |  | Ik kan vragen hoeveel middel in de emmer moet. | A1 · gesprekken |
 | De keuken en de bediening | Ik kan de chef vragen hoe ik iets moet snijden. | A1 · gesprekken |
@@ -202,7 +210,7 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan bij de overdracht vertellen wat er is gebeurd. | op weg naar A2 · gesprekken |
 |  | Ik kan vragen hoeveel er van een grondstof in moet. | op weg naar A2 · spreken |
 
-## Werkregels (34 onderwerpen, 71 zinnen)
+## Werkregels (36 onderwerpen, 75 zinnen)
 
 | Onderwerp | Zinnen | Past bij |
 |---|---|---|
@@ -277,3 +285,7 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan zeggen dat ik onbekend afval apart zet. | 1F · gesprekken |
 | Werken in de kinderopvang | Ik kan een ouder vragen een formulier te tekenen. | 1F · gesprekken |
 |  | Ik kan opschrijven wat ik bij een kind zie. | 1F · schrijven |
+| Werken met dieren | Ik kan nee zeggen als iemand de mestkelder in wil. | 1F · gesprekken |
+|  | Ik kan melden dat een dier ziek is. | 1F · spreken |
+| Werken in hotel en recreatie | Ik kan zeggen dat ik nog geen instructie heb gehad. | 1F · gesprekken |
+|  | Ik kan een gevonden ring afgeven bij de receptie. | 1F · spreken |

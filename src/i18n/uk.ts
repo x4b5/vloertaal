@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Будівництво',
     sectorProduction: 'Виробництво',
     sectorCare: 'Догляд',
-    sectorHospitality: 'Готелі й ресторани',
+    sectorHospitality: 'Ресторани й кафе', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'Магазин і супермаркет', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Прибирання',
     sectorHorticulture: 'Садівництво і теплиці', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -292,8 +292,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'Увімкнено',
     settingOff: 'Вимкнено',
     sectorGroupMake: 'Виробництво і перевезення',
-    sectorGroupCare: "Догляд і діти", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupShop: 'Магазини й ресторани', // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "Догляд, діти і тварини", // nieuw, nalezen
+    sectorGroupShop: 'Магазини, ресторани й відпочинок', // nieuw, nalezen
     sectorGroupBuild: 'Будівництво і техніка', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Жіночий голос',
     voiceMan: 'Чоловічий голос',
@@ -485,6 +485,7 @@ const lang: HelpLanguageSource = {
     keptNofM: 'Слова, вивчені 2 тижні тому або раніше: ти ще пам’ятаєш {n} з {m}.', // nieuw, nalezen (AI-correctie 28 nov 2026)
     verbSecond: 'Дієслово стоїть на місці 2.', // nieuw, nalezen // nagelezen AI 28 nov
     pastRule: 'Готово: heb або ben на місці 2, дієслово в кінці.', // nieuw, nalezen
+    pastRuleBen: 'Ben з дієсловами йти, прийти й почати (gaan, komen, beginnen), і коли ти переходиш в інше місце.', // nieuw, nalezen
     playPoints: 'Бали', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Усі твої бали', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Настрій', // nieuw, nalezen // nagelezen AI 28 nov
@@ -494,6 +495,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Обслуговування й охорона", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Робота надворі", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Догляд за дітьми", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "Тварини і худоба", // nieuw, nalezen
+    sectorRecreation: "Готель і відпочинок", // nieuw, nalezen
     sectorWaste: "Відходи й переробка", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Харчова промисловість", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Охорона", // nieuw, nalezen // nagelezen AI 28 nov

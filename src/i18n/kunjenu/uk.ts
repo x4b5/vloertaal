@@ -197,6 +197,16 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "Я можу показати відвідувачу дорогу.", // nieuw, nalezen
     'kjn.u.customers.2': "Я можу спокійно реагувати, коли клієнт скаржиться.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "Я можу сказати, що напувалка зламана.", // nieuw, nalezen
+    'kjn.u.livestock.2': "Я можу запитати, яка корова отримує ліки.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "Я можу сказати, що я бачу в хворої тварини.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "Я можу розповісти власнику, як усе пройшло.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'kjn.u.hotel.1': "Я можу запитати гостя, коли прибрати його номер.", // nieuw, nalezen
+    'kjn.u.hotel.2': { m: "Я можу сказати, де я щось знайшов.", f: "Я можу сказати, де я щось знайшла.", x: "Я можу сказати, де була знахідка." }, // nieuw, nalezen
+    'kjn.u.recreation.1': "Я можу ввічливо пояснити відвідувачу, що щось заборонено.", // nieuw, nalezen
+    'kjn.u.recreation.2': "Я можу сказати, у що вдягнена дитина.", // nieuw, nalezen
   },
 };
 

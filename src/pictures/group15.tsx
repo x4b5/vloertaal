@@ -256,7 +256,9 @@ export default {
   // "de euro": the euro — a big euro sign on a navy coin face with the ring of yellow stars.
   'w.euro': () => (
     <g>
-      <circle cx="60" cy="63" r="46" fill={PAL.navyShade} />
+      {/* The navy rim, for the dark card (docs/tekenstijl.md, 5 December 2026) */}
+      <circle cx="60" cy="63" r="46" fill={PAL.navyShade} stroke={PAL.navyRim} strokeWidth="2.6" />
+      <circle cx="60" cy="60" r="46" fill="none" stroke={PAL.navyRim} strokeWidth="2.6" />
       <Shade color={PAL.navyShade} opacity={1} at={[112, 60, 22, 60]}>
         <circle cx="60" cy="60" r="46" fill={PAL.navy} />
       </Shade>

@@ -24,14 +24,15 @@ de goede kant op te wijzen. Jij hoeft niet alles te weten of op te lossen; je he
 iemand die het wel kan.
 
 Tegen klanten zeg je *u* (tenzij ze zelf *je* vragen). Daarom staan alle zinnen tegen klanten in de
-u-vorm: *Kan ik u helpen?*, *Wilt u even wachten?*, *Wat vervelend voor u.*
+u-vorm: *Kan ik u helpen?*, *Wilt u even wachten?*, *Wat vervelend voor u.* Een korte opdracht mag ook
+tegen een klant: *Neem de lift en ga dan linksaf.*
 
 ## De vier lessen
 
 | Les | Titel | Woorden | Werksituatie |
 |---|---|---|---|
 | `greetvisitor` | Een bezoeker vraagt iets | de weg wijzen, rechtdoor, linksaf, rechtsaf | een bezoeker zoekt de vergaderzaal |
-| `checkfirst` | Niet zeker? Eerst navragen | een momentje, terugkomen, beloven, de levertijd | "Kan het vandaag nog klaar zijn?" |
+| `checkfirst` | Niet zeker? Vraag het na | een momentje, terugkomen, beloven, de levertijd | "Kan het vandaag nog klaar zijn?" |
 | `complaint` | Een klant klaagt | klagen, excuses, ontevreden, weglopen | een klant is boos over een fout |
 | `athome` | Bij de klant thuis | binnenkomen, overschoen, stofzuigen, reparatie | een reparatie in de woonkamer |
 
@@ -41,6 +42,16 @@ en bij iemand thuis ben je te gast.
 
 Het onderwerp staat na "Waarom? Een reden geven", achteraan de basisonderwerpen, zodat de volgorde
 van bestaande cursussen niet verandert.
+
+## Kwaliteitsronde (4 december 2026)
+
+Een onafhankelijke review vond geen fouten in de woordvolgorde of de u-vorm. Verbeterd:
+
+- *Ik beloof niets* klonk bot tegen een klant; nu: *Dat kan ik niet beloven.*
+- *Vraag het even bij de receptie* is nu *U kunt het vragen bij de receptie* (beleefder).
+- "Wat vervelend" is in het Engels *I am sorry to hear that* (meeleven), niet *I am sorry* (schuld
+  bekennen).
+- De tip "Bij de klant thuis": laat je pasje altijd zien, ook als de klant er niet om vraagt.
 
 ## Nog te doen
 

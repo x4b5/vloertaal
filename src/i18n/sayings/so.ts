@@ -160,8 +160,8 @@ const t: CultureTranslation = {
     'w.rolletjes.lit': "inuu ku socdo giraangiraha yaryar", // nieuw, nalezen
     'w.kantjes': "inaad samayso shaqada ugu yar ee suurtogal ah", // nieuw, nalezen
     'w.kantjes.lit': "inaad geesaha yaryar ka socoto", // nieuw, nalezen
-    'w.klokrond': "maalin iyo habeen oo dhan", // nieuw, nalezen
-    'w.klokrond.lit': "saacadda wareeggeeda", // nieuw, nalezen
+    'w.klokrond': "shaqayn maalin iyo habeen oo dhan, joogsi la'aan", // nieuw, nalezen
+    'w.klokrond.lit': "shaqayn saacadda wareeggeeda", // nieuw, nalezen
     's.busyday.1': "Waa inaan xoogaa si dhakhso ah u shaqaynaa.", // nieuw, nalezen
     's.busyday.2': "Waxay ka baxaysaa xakamaynta. Waxaan u baahanahay caawimo.", // nieuw, nalezen
     's.busyday.3': "Nasiib wanaag, wax walba mar kale si fudud ayay u socdaan.", // nieuw, nalezen
@@ -174,7 +174,7 @@ const t: CultureTranslation = {
     'c.busyday.o1': "Waa inaan xoogaa ka dhakhsaynaa.", // nieuw, nalezen
     'c.busyday.o2': "Waa inaan mashiin dayactirnaa.", // nieuw, nalezen
     'c.busyday.o3': "Guriga goor hore ayaan u bixi karnaa.", // nieuw, nalezen
-    'c.busyday.w': "“Een tandje bijzetten” waxay ka timid giirarka mashiinka ama baaskiilka. Macnaheedu waa: xoogaa dhakhso u soco.", // nieuw, nalezen
+    'c.busyday.w': "“Een tandje bijzetten” waxay u badan tahay inay ka timid giirarka mashiinka ama baaskiilka. Macnaheedu waa: xoogaa dhakhso u soco.", // nieuw, nalezen
     'c.busyday.a.why': "Diyaar u ah isbedelka, oo weydiinaya waxa ugu horreeya.", // nieuw, nalezen
     'l.oops': "Marka wax khaldamaan", // nieuw, nalezen
     'w.steekje': "inaad samayso qalad yar", // nieuw, nalezen
@@ -191,11 +191,11 @@ const t: CultureTranslation = {
     'w.puinruimen.lit': "inaad nadiifiso burburka dhismaha", // nieuw, nalezen
     's.oops.1': "Raali ahow, qalad yar ayaan sameeyay.", // nieuw, nalezen
     's.oops.2': "Aan wada hadalno si aan xal u helno.", // nieuw, nalezen
-    's.oops.3': "Taas lama ii oggola. Markaas waxaan samaynayaa wax ka badan inta la ii oggol yahay.", // nieuw, nalezen
+    's.oops.3': "Taas anigu kaligay ma go'aamiyo. Taasi waxay noqon lahayd wax ka badan inta la ii oggol yahay.", // nieuw, nalezen
     'c.oops.q': "Si fiican ayay ku dhammaatay. Aan iska illowno!", // nieuw, nalezen
     'c.oops.a': "Mahadsanid. Marka xigta si fiican ayaan u fiirsan doonaa.", // nieuw, nalezen
     'c.oops': "Qalad kadib: “zand erover”", // nieuw, nalezen
-    'c.oops.b': "Qof walba shaqada wuu ku qaldamaa. Isla markiiba sheeg, oo raali galin bixi. Inta badan jawaabtu waa oraah: “Zand erover.” Taas macnaheedu waa: waa la cafiyay, aan iska illowno. “Een steekje laten vallen” macnaheedu waa: inaad samayso qalad yar. Qaladku halkan ceeb maaha. Qarintiisu way ka sii xun tahay.", // nieuw, nalezen
+    'c.oops.b': "Qof walba shaqada wuu ku qaldamaa. Isla markiiba sheeg, oo raali galin bixi. Inta badan jawaabtu waa oraah: “Zand erover.” Taas macnaheedu waa: waa la cafiyay, aan iska illowno. “Een steekje laten vallen” macnaheedu waa: inaad samayso qalad yar. Halkan uma baahnid inaad qalad ka xishooto. Qarintiisu way ka sii xun tahay.", // nieuw, nalezen
     'c.oops.p': "Raali ahow, taasi waxay ahayd qaladkayga.", // nieuw, nalezen
     'c.oops.s': "Qalad ayaad samaysay oo raali galin ayaad bixisay. Madaxaagu waxay tiri: “Zand erover.” Maxay uga jeeddaa?", // nieuw, nalezen
     'c.oops.o1': "Waa la cafiyay, aan iska illowno.", // nieuw, nalezen

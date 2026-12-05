@@ -112,7 +112,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'ስራሕ ህንጻ',
     sectorProduction: 'ምፍራይ',
     sectorCare: 'ክንክን',
-    sectorHospitality: 'ቤት ብልዕን ሆቴልን',
+    sectorHospitality: 'ቤት ብልዕን ካፈን', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'ድኳንን ሱፐርማርኬትን', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'ጽሬት',
     sectorHorticulture: "ሕርሻ ኣትክልትን ገዛ ኣትክልትን", // nagelezen (2e lezing)
@@ -293,8 +293,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'ክፉት',
     settingOff: 'ዕጹው',
     sectorGroupMake: 'ምስራሕን ምጽዓንን',
-    sectorGroupCare: "ክንክንን ቈልዑን", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupShop: 'ድኳንን ቤት ብልዕን', // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "ክንክን፣ ቈልዑን እንስሳን", // nieuw, nalezen
+    sectorGroupShop: 'ድኳን፡ ቤት ብልዕን ምዝንጋዕን', // nieuw, nalezen
     sectorGroupBuild: 'ህንጻን ቴክኒክን', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'ድምጺ ሰበይቲ',
     voiceMan: 'ድምጺ ሰብኣይ',
@@ -485,6 +485,7 @@ const lang: HelpLanguageSource = {
     keptNofM: { m: 'ቃላት ቅድሚ 2 ሰሙን ወይ ልዕሊኡ፡ ገና {n} ካብ {m} ትፈልጥ ኔርካ።', f: 'ቃላት ቅድሚ 2 ሰሙን ወይ ልዕሊኡ፡ ገና {n} ካብ {m} ትፈልጢ ኔርኪ።', x: 'ቃላት ቅድሚ 2 ሰሙን ወይ ልዕሊኡ፡ ገና {n} ካብ {m} ትፈልጡ ኔርኩም።' }, // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'ግሲ ኣብ ቦታ 2 እዩ።', // nieuw, nalezen // nagelezen AI 28 nov
     pastRule: 'ተወዲኡ: heb ወይ ben ኣብ ቦታ 2፣ ግሲ ኣብ መወዳእታ።', // nieuw, nalezen
+    pastRuleBen: 'ben ምስ ምኻድ፡ ምምጻእን ምጅማርን (gaan, komen, beginnen)፡ ከምኡ እውን ናብ ካልእ ቦታ ምንቅስቓስ።', // nieuw, nalezen
     playPoints: 'ነጥቢ', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: { m: 'ኩሉ ነጥብታትካ', f: 'ኩሉ ነጥብታትኪ', x: 'ኩሉ ነጥብታትኩም' }, // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'ሃዋህው', // nieuw, nalezen // nagelezen AI 28 nov
@@ -494,6 +495,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "ኣገልግሎትን ሓለዋን", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "ኣብ ደገ ምስራሕ", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "ክንክን ቈልዑ", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "እንስሳን ጥሪትን", // nieuw, nalezen
+    sectorRecreation: "ሆቴልን ምዝንጋዕን", // nieuw, nalezen
     sectorWaste: "ጎሓፍን ሪሳይክሊንግን", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "ኢንዱስትሪ መግቢ", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "ሓለዋ", // nieuw, nalezen // nagelezen AI 28 nov

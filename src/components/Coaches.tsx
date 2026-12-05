@@ -142,6 +142,7 @@ function KunTabel() {
       {sporen.map(([naam, lijst]) => (
         <details key={naam} className="kun-details">
           <summary>{naam}: {lijst.length} onderwerpen</summary>
+          <div className="kun-scroll">
           <table className="kun-table">
             <thead>
               <tr><th scope="col">Onderwerp</th><th scope="col">Zinnen</th><th scope="col">Past bij</th></tr>
@@ -156,6 +157,7 @@ function KunTabel() {
               )))}
             </tbody>
           </table>
+          </div>
         </details>
       ))}
     </>

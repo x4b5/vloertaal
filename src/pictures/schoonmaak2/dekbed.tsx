@@ -11,11 +11,12 @@ export default {
     <g strokeLinejoin="round">
       <Ground cx={60} cy={104} rx={50} ry={4.5} />
       {/* The right side */}
-      <path d="M86 62L106 37V74Q106 80 100 86L88 100Z" fill={PAL.mist} />
+      <path d="M86 62L106 37V74Q106 80 100 86L88 100Z" fill={PAL.silverShade} />
       {/* The two folded layers in front */}
-      <rect x="10" y="62" width="82" height="20" rx="10" fill={PAL.paperShade} />
-      <rect x="10" y="80" width="82" height="20" rx="10" fill={PAL.paperShade} />
-      <path d="M16 72H86M16 90H86" stroke={PAL.mist} strokeWidth="1.8" strokeLinecap="round" strokeDasharray="3 4" />
+      <rect x="10" y="62" width="82" height="20" rx="10" fill={PAL.mist} />
+      <rect x="10" y="80" width="82" height="20" rx="10" fill={PAL.mist} />
+      <path d="M18 81H84" stroke={PAL.silverShade} strokeWidth="2" strokeLinecap="round" />
+      <path d="M16 72H86M16 90H86" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" strokeDasharray="3 4" />
       <path d="M16 66Q30 63 46 64M16 84Q30 81 46 82" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" />
       {/* The quilted top */}
       <path d={`M${top(0, 0)}Q12 62 16 56L32 39Q35 37 40 37H102Q109 37 106 42L92 59Q89 62 84 62Z`} fill={PAL.paper} />

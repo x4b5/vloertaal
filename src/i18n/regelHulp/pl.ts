@@ -9,6 +9,7 @@ const lines: Record<string, string> = {
   'AI helpt, maar maakt fouten. Check belangrijke dingen bij een mens.': 'AI pomaga, ale popełnia błędy. Ważne rzeczy sprawdź u człowieka.',
   'Afspraak is afspraak. Lukt het niet? Zeg het op tijd.': 'Umowa to umowa. Nie dasz rady? Powiedz o tym na czas.',
   'Allergie? Raad nooit. Vraag het na in de keuken.': 'Alergia? Nigdy nie zgaduj. Zapytaj w kuchni.',
+  'Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.': 'Obsługuj atrakcję tylko po instruktażu. W razie zagrożenia: zatrzymaj ją i zgłoś to.', // nieuw, nalezen
   'Beschermende spullen krijg je gratis van je werkgever.': 'Sprzęt ochronny dostajesz od pracodawcy za darmo.',
   'Bewaar je diploma\'s en certificaten goed. Maak er ook een foto van.': 'Dobrze przechowuj swoje dyplomy i certyfikaty. Zrób im też zdjęcie.',
   'Bruto is vóór belasting. Netto krijg je op je rekening.': 'Brutto to kwota przed podatkiem. Netto dostajesz na swoje konto.',
@@ -22,6 +23,7 @@ const lines: Record<string, string> = {
   'Een cv is kort en eerlijk. Ook zorg en vrijwilligerswerk tellen.': 'CV jest krótkie i uczciwe. Opieka nad kimś i wolontariat też się liczą.',
   'Een lint in de grond, een nest of een naald? Stop, en meld het.': 'Taśma w ziemi, gniazdo albo igła? Przerwij pracę i zgłoś to.', // nieuw, nalezen
   'Een sollicitatiemail: onderwerp, nette groet, waarom jij, en je cv erbij.': 'Mail z podaniem o pracę: temat, grzeczne powitanie, dlaczego ty, i twoje CV w załączniku.',
+  'Een ziek of gewond dier? Meld het meteen. Geef nooit zelf medicijnen.': 'Chore albo ranne zwierzę? Zgłoś to od razu. Nigdy nie podawaj leków sam.', // nieuw, nalezen
   'Eerst checken, dan pas doorsturen. Wie zegt het, en waar staat het nog meer?': 'Najpierw sprawdź, dopiero potem przesyłaj dalej. Kto to mówi i gdzie jeszcze o tym piszą?',
   'Eerst de POK tekenen. Dan pas beginnen met je stage.': 'Najpierw podpisz POK. Dopiero potem zaczynasz praktykę.',
   'Eerst een VOG en het register. Er kijkt of luistert altijd iemand mee.': 'Najpierw zaświadczenie o niekaralności (VOG) i wpis do rejestru (personenregister). Zawsze ktoś może cię widzieć lub słyszeć.', // nieuw, nalezen
@@ -37,6 +39,7 @@ const lines: Record<string, string> = {
   'Gedronken of drugs gebruikt? Dan werk je niet.': 'Po alkoholu albo narkotykach? Wtedy nie pracujesz.',
   'Geen opleiding? Dan rijd je niet op de heftruck.': 'Nie masz szkolenia? Wtedy nie jeździsz wózkiem widłowym.',
   'Geldzorgen? Vraag op tijd hulp. Hulp van de gemeente is gratis.': 'Kłopoty z pieniędzmi? Poproś o pomoc na czas. Pomoc od gminy (gemeente) jest darmowa.',
+  'Gevonden spullen geef je altijd af. Valt een gast je lastig? Zeg het.': 'Znalezione rzeczy zawsze oddajesz. Gość cię nęka? Powiedz o tym.', // nieuw, nalezen
   'Grijp nooit in een draaiende machine. Eerst moet hij stil.': 'Nigdy nie wkładaj rąk do pracującej maszyny. Najpierw musi się zatrzymać.',
   'Groet, wat je wilt, wanneer, en je naam. Lees het na voor je verstuurt.': 'Powitanie, czego chcesz, kiedy, i twoje imię. Przeczytaj jeszcze raz, zanim wyślesz.',
   'Haast en een knop? Niet klikken. Ga zelf naar de echte app.': 'Pośpiech i przycisk? Nie klikaj. Samodzielnie otwórz prawdziwą aplikację.',
@@ -58,6 +61,7 @@ const lines: Record<string, string> = {
   'Meer dan 5,5 uur werken? Dan heb je recht op pauze.': 'Pracujesz dłużej niż 5,5 godziny? Wtedy masz prawo do przerwy.',
   'Meld elk ongeluk, ook een klein ongeluk.': 'Zgłaszaj każdy wypadek, także mały wypadek.',
   'Meng nooit schoonmaakmiddelen. Lees eerst het etiket.': 'Nigdy nie mieszaj środków czystości. Najpierw przeczytaj etykietę.',
+  'Mest geeft gevaarlijk gas. Ga nooit in een mestkelder of silo.': 'Obornik wydziela niebezpieczny gaz. Nigdy nie wchodź do zbiornika na gnojowicę (mestkelder) ani do silosu.', // nieuw, nalezen
   'Minder dan 4 dagen van tevoren opgeroepen? Je mag nee zeggen.': 'Wezwanie do pracy mniej niż 4 dni wcześniej? Możesz powiedzieć „nie”.',
   'Na Entree: ga door naar niveau 2, of werk en leer tegelijk.': 'Po Entree: idź dalej na poziom 2 albo pracuj i ucz się jednocześnie.',
   'Na een nachtdienst heb je recht op lange rust.': 'Po nocnej zmianie masz prawo do długiego odpoczynku.',

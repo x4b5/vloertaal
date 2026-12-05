@@ -11,8 +11,8 @@ export default {
   'w.gaatje': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* A grey depth edge so the white tooth shows on a white card */}
-      <path d={TOOTH} fill={PAL.mist} transform="translate(2.5 3)" />
-      <Shade color={PAL.paperShade} opacity={1} at={[100, 56, 20, 56]}>
+      <path d={TOOTH} fill={PAL.silverShade} transform="translate(2.5 3)" />
+      <Shade color={PAL.mist} opacity={1} at={[100, 56, 20, 56]}>
         <path d={TOOTH} fill={PAL.paper} />
       </Shade>
       {/* The hole: dark, with a darker inside and a light lip on its lower edge */}

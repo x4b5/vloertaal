@@ -198,6 +198,16 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "أستطيع أن أدلّ زائراً على الطريق.", // nieuw, nalezen
     'kjn.u.customers.2': "أستطيع أن أردّ بهدوء عندما يشتكي زبون.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "أستطيع أن أقول إن حوض الشرب مكسور.", // nieuw, nalezen
+    'kjn.u.livestock.2': "أستطيع أن أسأل أي بقرة تأخذ دواءً.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "أستطيع أن أقول ما أراه على حيوان مريض.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "أستطيع أن أخبر المالك كيف كان الحال.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'kjn.u.hotel.1': "أستطيع أن أسأل ضيفاً متى أنظّف غرفته.", // nieuw, nalezen
+    'kjn.u.hotel.2': "أستطيع أن أقول أين وجدتُ شيئاً.", // nieuw, nalezen
+    'kjn.u.recreation.1': "أستطيع أن أشرح لزائر بلطف أن شيئاً غير مسموح.", // nieuw, nalezen
+    'kjn.u.recreation.2': "أستطيع أن أقول ماذا يلبس طفل.", // nieuw, nalezen
   },
 };
 

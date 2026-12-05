@@ -9,6 +9,7 @@ const lines: Record<string, string> = {
   'AI helpt, maar maakt fouten. Check belangrijke dingen bij een mens.': 'AI te ajută, dar face greșeli. Verifică lucrurile importante cu un om.',
   'Afspraak is afspraak. Lukt het niet? Zeg het op tijd.': 'O înțelegere e o înțelegere. Nu reușești? Spune din timp.',
   'Allergie? Raad nooit. Vraag het na in de keuken.': 'Alergie? Nu ghici niciodată. Întreabă la bucătărie.',
+  'Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.': 'Folosește o atracție doar după instruire. Dacă e pericol: oprește-o și anunță.', // nieuw, nalezen
   'Beschermende spullen krijg je gratis van je werkgever.': 'Echipamentul de protecție îl primești gratuit de la angajator.',
   'Bewaar je diploma\'s en certificaten goed. Maak er ook een foto van.': 'Păstrează bine diplomele și certificatele. Fă-le și o poză.',
   'Bruto is vóór belasting. Netto krijg je op je rekening.': 'Salariul brut (bruto) este înainte de impozit. Salariul net (netto) îl primești în cont.',
@@ -22,6 +23,7 @@ const lines: Record<string, string> = {
   'Een cv is kort en eerlijk. Ook zorg en vrijwilligerswerk tellen.': 'Un CV este scurt și sincer. Contează și îngrijirea cuiva și voluntariatul.',
   'Een lint in de grond, een nest of een naald? Stop, en meld het.': 'O bandă în pământ, un cuib sau un ac? Oprește-te și anunță.', // nieuw, nalezen // nagelezen AI 28 nov
   'Een sollicitatiemail: onderwerp, nette groet, waarom jij, en je cv erbij.': 'Un e-mail pentru un job: subiect, salut politicos, de ce tu, și CV-ul atașat.',
+  'Een ziek of gewond dier? Meld het meteen. Geef nooit zelf medicijnen.': 'Un animal bolnav sau rănit? Anunță imediat. Nu da niciodată singur medicamente.', // nieuw, nalezen
   'Eerst checken, dan pas doorsturen. Wie zegt het, en waar staat het nog meer?': 'Întâi verifici, abia apoi trimiți mai departe. Cine spune asta și unde mai scrie?',
   'Eerst de POK tekenen. Dan pas beginnen met je stage.': 'Întâi semnezi POK (contractul de practică). Abia apoi începi stagiul.',
   'Eerst een VOG en het register. Er kijkt of luistert altijd iemand mee.': 'Întâi certificatul de bună conduită (VOG) și înscrierea în registru (personenregister). Mereu te poate vedea sau auzi cineva.', // nieuw, nalezen (AI-correctie 28 nov 2026)
@@ -37,6 +39,7 @@ const lines: Record<string, string> = {
   'Gedronken of drugs gebruikt? Dan werk je niet.': 'Ai băut alcool sau ai luat droguri? Atunci nu lucrezi.',
   'Geen opleiding? Dan rijd je niet op de heftruck.': 'N-ai făcut cursul? Atunci nu conduci motostivuitorul.',
   'Geldzorgen? Vraag op tijd hulp. Hulp van de gemeente is gratis.': 'Ai probleme cu banii? Cere ajutor din timp. Ajutorul de la primărie (gemeente) este gratuit.',
+  'Gevonden spullen geef je altijd af. Valt een gast je lastig? Zeg het.': 'Lucrurile găsite le predai mereu. Te deranjează un oaspete? Spune.', // nieuw, nalezen
   'Grijp nooit in een draaiende machine. Eerst moet hij stil.': 'Nu băga niciodată mâna într-un utilaj care merge. Întâi trebuie să se oprească de tot.',
   'Groet, wat je wilt, wanneer, en je naam. Lees het na voor je verstuurt.': 'Salutul, ce vrei, când, și numele tău. Citește din nou înainte să trimiți.',
   'Haast en een knop? Niet klikken. Ga zelf naar de echte app.': 'Grabă și un buton? Nu apăsa. Deschide tu aplicația adevărată.',
@@ -58,6 +61,7 @@ const lines: Record<string, string> = {
   'Meer dan 5,5 uur werken? Dan heb je recht op pauze.': 'Lucrezi mai mult de 5,5 ore? Atunci ai dreptul la pauză.',
   'Meld elk ongeluk, ook een klein ongeluk.': 'Raportează orice accident, chiar și unul mic.',
   'Meng nooit schoonmaakmiddelen. Lees eerst het etiket.': 'Nu amesteca niciodată produse de curățenie. Citește întâi eticheta.',
+  'Mest geeft gevaarlijk gas. Ga nooit in een mestkelder of silo.': 'Gunoiul de grajd scoate gaz periculos. Nu intra niciodată în bazinul de dejecții (mestkelder) sau într-un siloz.', // nieuw, nalezen
   'Minder dan 4 dagen van tevoren opgeroepen? Je mag nee zeggen.': 'Te cheamă la muncă cu mai puțin de 4 zile înainte? Ai voie să spui nu.',
   'Na Entree: ga door naar niveau 2, of werk en leer tegelijk.': 'După Entree: continuă cu nivelul 2, sau lucrează și învață în același timp.',
   'Na een nachtdienst heb je recht op lange rust.': 'După o tură de noapte ai dreptul la o odihnă lungă.',

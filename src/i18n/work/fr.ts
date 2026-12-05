@@ -5214,7 +5214,7 @@ const t: CultureTranslation = {
     's.howwasit.3': "J’ai attendu le camion pendant une heure.", // nieuw, nalezen
     'c.howwasit.q': "Comment ça s’est passé ce matin ?", // nieuw, nalezen
     'c.howwasit.a': "Bien. On a beaucoup travaillé.", // nieuw, nalezen
-    'c.donetoday': "Dis ce qui est fait, et ce qui ne l’est pas encore", // nieuw, nalezen
+    'c.donetoday': "Fini ou pas encore ? Dis-le honnêtement", // nieuw, nalezen
     'c.donetoday.b': "À la fin d’une tâche ou d’un service, dis à ton responsable ou au collègue suivant ce que tu as fait. Dis aussi ce que tu n’as pas encore fait, et pourquoi. « Heb je de vloer al gedaan? » est une question normale : on en a besoin pour le planning. Ça ne veut pas dire qu’on ne te fait pas confiance. Réponds honnêtement : « nog niet » (pas encore) vaut mieux qu’un « ja » (oui) qui n’est pas vrai.", // nieuw, nalezen
     'c.donetoday.p': "Ça, je l’ai fait. Ça, pas encore.", // nieuw, nalezen
     'c.donetoday.s': "Ton responsable demande : « Heb je de kantine al gedaan? » Tu n’as pas encore eu le temps. Que fais-tu ?", // nieuw, nalezen
@@ -5222,11 +5222,11 @@ const t: CultureTranslation = {
     'c.donetoday.o2': "Tu dis « ja », et tu le fais vite maintenant.", // nieuw, nalezen
     'c.donetoday.o3': "Tu ne dis rien, et tu espères qu’on oublie.", // nieuw, nalezen
     'c.donetoday.w': "Un « nog niet » honnête aide le planning. Un « ja » qui n’est pas vrai pose des problèmes plus tard, pour toi et pour ton équipe.", // nieuw, nalezen
-    'c.happened': "Raconte ce qui s’est passé, pas à qui c’est la faute", // nieuw, nalezen
-    'c.happened.b': "Quelque chose s’est mal passé au travail ? Quelque chose s’est cassé ou est tombé, ou une machine s’est arrêtée ? Dis-le tout de suite à ton responsable, même quand c’était ta propre erreur. Dis ce qui s’est passé, où et quand. Reste sur les faits : tu n’as pas à dire à qui c’était la faute. Beaucoup d’entreprises ont un formulaire ou une appli pour le signaler. Quelqu’un est blessé ? Va d’abord chercher de l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.happened': "Raconte ce qui s’est passé, même quand c’était toi", // nieuw, nalezen
+    'c.happened.b': "Quelque chose s’est mal passé au travail ? Quelque chose s’est cassé ou est tombé, ou une machine s’est arrêtée ? Dis-le tout de suite à ton responsable, même quand c’était ta propre erreur. Reste sur les faits : ce qui s’est passé, où et quand. Tu n’as à accuser personne. Beaucoup d’entreprises ont un formulaire ou une appli pour le signaler. Quelqu’un est blessé ? Va d’abord chercher de l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.happened.p': "Il s’est passé quelque chose. Vous pouvez venir un moment ?", // nieuw, nalezen
     'c.happened.s': "Tu as fait tomber une boîte par accident. Une bouteille dedans s’est cassée. Personne ne l’a vu. Que fais-tu ?", // nieuw, nalezen
-    'c.happened.o1': "Tu racontes à ton responsable ce qui s’est passé.", // nieuw, nalezen
+    'c.happened.o1': "Tu rends l’endroit sûr, et tu préviens ton responsable.", // nieuw, nalezen
     'c.happened.o2': "Tu nettoies et tu ne dis rien.", // nieuw, nalezen
     'c.happened.o3': "Tu laisses comme ça : quelqu’un d’autre va le trouver.", // nieuw, nalezen
     'c.happened.w': "Tout le monde fait une erreur de temps en temps. Quand tu le dis, on peut la réparer, et tu montres que tu es honnête. Une erreur cachée devient plus grave.", // nieuw, nalezen
@@ -5281,18 +5281,18 @@ const t: CultureTranslation = {
     'w.gevolg': "le résultat, la conséquence", // nieuw, nalezen
     's.thatswhy.1': "Il y a du verre par terre. C’est pour ça que je le balaie tout de suite.", // nieuw, nalezen
     's.thatswhy.2': "La machine perd de l’huile. C’est pour ça que je l’éteins.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Je suis très fatigué. C’est pour ça que je fais une petite pause.", f: "Je suis très fatiguée. C’est pour ça que je fais une petite pause.", x: "Je n’ai plus d’énergie. C’est pour ça que je fais une petite pause." }, // nieuw, nalezen
+    's.thatswhy.3': { m: "Je suis très fatigué. C’est pour ça que je demande une petite pause.", f: "Je suis très fatiguée. C’est pour ça que je demande une petite pause.", x: "Je n’ai plus d’énergie. C’est pour ça que je demande une petite pause." }, // nieuw, nalezen
     'c.thatswhy.q': "Pourquoi le couloir est fermé ?", // nieuw, nalezen
     'c.thatswhy.a': "Il y a de l’huile par terre. C’est pour ça que tu dois faire le tour.", // nieuw, nalezen
     'l.askwhy': "Je peux demander pourquoi ?", // nieuw, nalezen
-    'w.zodat': "pour que", // nieuw, nalezen
+    'w.zodat': "pour que (le verbe va à la fin)", // nieuw, nalezen
     'w.bedoeling': "l’idée, le but (ce que quelqu’un veut qu’il se passe)", // nieuw, nalezen
     'w.snappen': "piger, comprendre", // nieuw, nalezen
     'w.logisch': "logique, ça a du sens", // nieuw, nalezen
     'w.nut': "l’utilité, l’intérêt (à quoi sert quelque chose)", // nieuw, nalezen
     'w.voorstel': "la proposition (une idée que tu donnes)", // nieuw, nalezen
     's.askwhy.1': "Je peux demander pourquoi ?", // nieuw, nalezen
-    's.askwhy.2': "Quel est le but de ça ?", // nieuw, nalezen
+    's.askwhy.2': "Quel est le but de cette règle ?", // nieuw, nalezen
     's.askwhy.3': "Maintenant je comprends. C’est logique.", // nieuw, nalezen
     'c.askwhy.q': "Pourquoi on porte un gilet ici ?", // nieuw, nalezen
     'c.askwhy.a': "Pour que le chauffeur nous voie bien.", // nieuw, nalezen
@@ -5306,7 +5306,7 @@ const t: CultureTranslation = {
     'c.because.w': "Avec la raison et l’heure, ton responsable peut organiser le travail. Un petit appel avant de commencer suffit.", // nieuw, nalezen
     'c.safereason': "Une règle de sécurité a une raison", // nieuw, nalezen
     'c.safereason.b': "Chaque règle de sécurité a une raison : des gants parce que le couteau est coupant, marcher lentement parce que le sol est mouillé. Quand tu connais la raison, tu te souviens mieux de la règle. Explique aussi la raison à un nouveau collègue, avec “omdat”. Tu ne sais pas pourquoi une règle existe ? Demande à ton responsable. N’ignore jamais une règle pour aller plus vite. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
-    'c.safereason.p': "Marche lentement, parce que le sol est mouillé.", // nieuw, nalezen
+    'c.safereason.p': "Ici, on marche calmement, parce que ça glisse.", // nieuw, nalezen
     'c.safereason.s': "Un nouveau collègue demande : “Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Que fais-tu ?", // nieuw, nalezen
     'c.safereason.o1': "Tu expliques : des éclats peuvent sauter dans les yeux.", // nieuw, nalezen
     'c.safereason.o2': "Tu dis : “C’est la règle”, et rien de plus.", // nieuw, nalezen
@@ -5322,7 +5322,7 @@ const t: CultureTranslation = {
     'c.thatswhy.w': "Peut-être que plus de verre est tombé, ou que quelqu’un est blessé. Quand ton responsable sait ce qui s’est passé et ce que tu as fait, il peut vérifier le reste.", // nieuw, nalezen
     'c.askwhy': "Demander pourquoi, c’est permis", // nieuw, nalezen
     'c.askwhy.b': "Ici, au travail, tu peux demander “waarom?”. Demande-le calmement et gentiment : “Mag ik vragen waarom?” En général, ton responsable va t’expliquer. Ce n’est pas impoli : ça montre que tu réfléchis avec l’équipe. Tu as une meilleure idée ? Dis : “Mag ik een voorstel doen?” Quand il s’agit de sécurité, fais d’abord ce qu’on te demande, puis demande pourquoi.", // nieuw, nalezen
-    'c.askwhy.p': "Je peux faire une proposition ?", // nieuw, nalezen
+    'c.askwhy.p': "Je peux demander pourquoi il faut faire comme ça ?", // nieuw, nalezen
     'c.askwhy.s': "Ton responsable dit : “Vanaf morgen beginnen we om zeven uur.” Tu ne comprends pas pourquoi. Que fais-tu ?", // nieuw, nalezen
     'c.askwhy.o1': "Tu demandes calmement : “Mag ik vragen waarom?”", // nieuw, nalezen
     'c.askwhy.o2': "Tu ne dis rien, et tu te plains aux collègues.", // nieuw, nalezen
@@ -5332,43 +5332,43 @@ const t: CultureTranslation = {
     'l.lastday': "Ton dernier jour de travail", // nieuw, nalezen
     'w.inleveren': "rendre (redonner)", // nieuw, nalezen
     'w.laatstewerkdag': "le dernier jour de travail", // nieuw, nalezen
-    'w.ontvangstbewijs': "le reçu (un papier qui dit que tu l’as rendu)", // nieuw, nalezen
+    'w.ontvangstbewijs': "le reçu, la preuve (un papier qui dit qu’on l’a reçu de toi)", // nieuw, nalezen
     'w.spullen': "les affaires, tes affaires", // nieuw, nalezen
-    'w.samenwerking': "la collaboration (travailler ensemble)", // nieuw, nalezen
+    'w.samenwerking': "le travail ensemble, la collaboration", // nieuw, nalezen
     'w.missen': "manquer (quelqu’un te manque)", // nieuw, nalezen
     's.lastday.1': "Où est-ce que je dois rendre mon badge et mes vêtements de travail ?", // nieuw, nalezen
-    's.lastday.2': "Merci pour la bonne collaboration.", // nieuw, nalezen
+    's.lastday.2': "Merci pour le bon moment passé à travailler ensemble.", // nieuw, nalezen
     's.lastday.3': "Est-ce que je récupère ma caution ?", // nieuw, nalezen
     'c.lastday.q': "Aujourd’hui, c’est ton dernier jour de travail, non ?", // nieuw, nalezen
     'c.lastday.a': "Oui. Vous allez me manquer !", // nieuw, nalezen
-    'c.lastday': "Ton dernier jour : rendre et dire au revoir", // nieuw, nalezen
-    'c.lastday.b': "Le dernier jour, rends ce qui appartient à l’entreprise : ton badge, les clés, les vêtements de travail et les outils. Demande un reçu (ontvangstbewijs), ou un petit mail qui dit que tout est rendu. Tu as payé une caution (borg) ? Demande quand tu la récupères. Dis au revoir à tes collègues et à ton responsable. Un petit merci laisse un bon souvenir, et tu auras peut-être besoin d’une référence plus tard. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.lastday': "Ton dernier jour : rendre les affaires et dire au revoir", // nieuw, nalezen
+    'c.lastday.b': "Le dernier jour, rends ce qui appartient à l’entreprise : ton badge, les clés, les vêtements de travail et les outils. Demande un reçu (ontvangstbewijs), ou un court e-mail qui dit que tout est rendu. Tu as payé une caution (borg) ? Demande quand tu la récupères. Dis au revoir à tes collègues et à ton responsable. Un petit merci laisse un bon souvenir, et tu auras peut-être besoin d’une référence plus tard. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.lastday.p': "Je peux avoir une preuve que j’ai tout rendu ?", // nieuw, nalezen
     'c.lastday.s': "C’est ton dernier jour. Tu rends tes clés et tes vêtements de travail. Personne ne note rien. Que fais-tu ?", // nieuw, nalezen
-    'c.lastday.o1': "Demande un reçu ou un petit mail.", // nieuw, nalezen
+    'c.lastday.o1': "Demande un reçu ou un court e-mail.", // nieuw, nalezen
     'c.lastday.o2': "Rien : ils s’en souviendront.", // nieuw, nalezen
-    'c.lastday.o3': "Garde les vêtements jusqu’à ce qu’ils demandent.", // nieuw, nalezen
-    'c.lastday.w': "Parfois, une entreprise dit plus tard qu’il manque quelque chose, et retire de l’argent de ta dernière paie. Un reçu montre que tu as tout rendu.", // nieuw, nalezen
+    'c.lastday.o3': "Pars : c’est à eux de vérifier.", // nieuw, nalezen
+    'c.lastday.w': "Parfois, une entreprise dit plus tard qu’il manque quelque chose, et demande de l’argent pour ça. Un reçu montre que tu as tout rendu.", // nieuw, nalezen
     'l.photo': "Le montrer avec une photo", // nieuw, nalezen
     'w.fotomaken': "prendre une photo", // nieuw, nalezen
-    'w.beschadiging': "le dégât", // nieuw, nalezen
+    'w.beschadiging': "l’endroit abîmé, le dommage (par exemple une bosse ou une rayure)", // nieuw, nalezen
     'w.knipperen': "clignoter (une lumière)", // nieuw, nalezen
     'w.wazig': "flou (pas net)", // nieuw, nalezen
     'w.scheur': "la fissure, la déchirure", // nieuw, nalezen
-    'w.vastleggen': "noter, enregistrer (pour ne pas oublier)", // nieuw, nalezen
+    'w.vastleggen': "noter, garder une trace (en photo ou par écrit, pour ne pas oublier)", // nieuw, nalezen
     's.photo.1': "Je prends une photo du dégât.", // nieuw, nalezen
     's.photo.2': "La photo est floue. J’en prends une autre.", // nieuw, nalezen
     's.photo.3': "Est-ce que je peux prendre des photos ici ?", // nieuw, nalezen
     'c.photo.q': "Qu’est-ce qui ne va pas avec la machine ?", // nieuw, nalezen
-    'c.photo.a': "Ce voyant clignote. Je t’envoie une photo.", // nieuw, nalezen
+    'c.photo.a': "Un voyant rouge clignote. Je t’envoie une photo.", // nieuw, nalezen
     'c.photo': "Montre le problème avec une photo", // nieuw, nalezen
-    'c.photo.b': "Quelque chose est cassé ou abîmé, et c’est difficile à expliquer en néerlandais ? Prends une photo et envoie-la à ton responsable, avec une phrase courte : quoi et où. Demande d’abord si les photos sont autorisées. À certains endroits, elles ne le sont pas, par exemple là où il y a des patients, des enfants ou des produits secrets. Ne prends jamais une personne en photo sans demander. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.photo.b': "Quelque chose est cassé ou abîmé, et c’est difficile à expliquer en néerlandais ? Prends une photo et envoie-la à ton responsable, avec une phrase courte : quoi et où. Demande d’abord si les photos sont autorisées. À certains endroits, elles ne le sont pas, par exemple là où il y a des patients, des enfants ou des produits secrets. Ne prends jamais une personne en photo sans demander, et ne partage jamais de photos du travail en ligne. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.photo.p': "Je t’envoie une photo du problème.", // nieuw, nalezen
     'c.photo.s': "Une livraison arrive avec un carton abîmé. Ton responsable n’est pas là. Que fais-tu ?", // nieuw, nalezen
     'c.photo.o1': "Prends une photo et envoie-la à ton responsable.", // nieuw, nalezen
-    'c.photo.o2': "Jette le carton abîmé.", // nieuw, nalezen
+    'c.photo.o2': "Pose le carton sur l’étagère avec le reste.", // nieuw, nalezen
     'c.photo.o3': "Attends que ton responsable pose la question.", // nieuw, nalezen
-    'c.photo.w': "Une photo montre tout de suite ce qui ne va pas. Ton responsable peut décider vite, et la photo montre que le dégât était déjà là à l’arrivée.", // nieuw, nalezen
+    'c.photo.w': "Une photo montre tout de suite ce qui ne va pas. Ton responsable peut décider vite, et la photo montre que le dégât était déjà là à l’arrivée. Le chauffeur est encore là ? Alors demande-lui aussi d’écrire le dégât sur le bon de livraison.", // nieuw, nalezen
     // "Klanten helpen" (u.customers, 4 December 2026).
     'u.customers': "Aider les clients", // nieuw, nalezen
     'l.greetvisitor': "Un visiteur te pose une question", // nieuw, nalezen
@@ -5380,7 +5380,7 @@ const t: CultureTranslation = {
     'w.verdwalen': "se perdre", // nieuw, nalezen
     's.greetvisitor.1': "Bonjour, je peux vous aider ?", // nieuw, nalezen
     's.greetvisitor.2': "L’ascenseur est là-bas, au bout du couloir.", // nieuw, nalezen
-    's.greetvisitor.3': "Je ne sais pas. Demandez à l’accueil, s’il vous plaît.", // nieuw, nalezen
+    's.greetvisitor.3': "Je ne sais pas. Vous pouvez demander à l’accueil.", // nieuw, nalezen
     'c.greetvisitor.q': "Excusez-moi, où est la salle de réunion ?", // nieuw, nalezen
     'c.greetvisitor.a': "Au deuxième étage. Prenez l’ascenseur, puis tournez à gauche.", // nieuw, nalezen
     'c.greetvisitor': "Un visiteur te demande le chemin", // nieuw, nalezen
@@ -5399,7 +5399,7 @@ const t: CultureTranslation = {
     'w.levertijd': "le délai de livraison", // nieuw, nalezen
     'w.vandaagnog': "aujourd’hui même", // nieuw, nalezen
     's.checkfirst.1': "Un instant, je me renseigne.", // nieuw, nalezen
-    's.checkfirst.2': { m: "Je ne suis pas sûr. Je ne promets rien.", f: "Je ne suis pas sûre. Je ne promets rien.", x: "Je n’en ai pas la certitude. Je ne promets rien." }, // nieuw, nalezen
+    's.checkfirst.2': { m: "Je ne suis pas sûr. Je ne peux pas vous le promettre.", f: "Je ne suis pas sûre. Je ne peux pas vous le promettre.", x: "Je n’en ai pas la certitude. Je ne peux pas vous le promettre." }, // nieuw, nalezen
     's.checkfirst.3': "Vous pouvez patienter un instant ? Je reviens tout de suite.", // nieuw, nalezen
     'c.checkfirst.q': "Est-ce que ça peut être prêt aujourd’hui même ?", // nieuw, nalezen
     'c.checkfirst.a': { m: "Je ne suis pas sûr. Je vais demander à mon responsable.", f: "Je ne suis pas sûre. Je vais demander à mon responsable.", x: "Je n’en ai pas la certitude. Je vais demander à mon responsable." }, // nieuw, nalezen
@@ -5413,7 +5413,7 @@ const t: CultureTranslation = {
     'c.checkfirst.w': "Une promesse que tu ne peux pas tenir met le client en colère plus tard. Vérifier d’abord prend une minute et donne une vraie réponse.", // nieuw, nalezen
     'l.complaint': "Un client se plaint", // nieuw, nalezen
     'w.klagen': "se plaindre", // nieuw, nalezen
-    'w.excuses': "les excuses", // nieuw, nalezen
+    'w.excuses': "les excuses (« mijn excuses » = je m’excuse)", // nieuw, nalezen
     'w.ontevreden': "mécontent", // nieuw, nalezen
     'w.vervelend': "embêtant, désagréable", // nieuw, nalezen
     'w.agressief': "agressif", // nieuw, nalezen
@@ -5421,8 +5421,8 @@ const t: CultureTranslation = {
     's.complaint.1': { m: "Je suis désolé pour vous.", f: "Je suis désolée pour vous.", x: "C’est vraiment embêtant pour vous." }, // nieuw, nalezen
     's.complaint.2': "Je comprends votre mécontentement.", // nieuw, nalezen
     's.complaint.3': "Je transmets votre plainte à mon responsable.", // nieuw, nalezen
-    'c.complaint.q': "C’est déjà la deuxième fois que ça se passe mal !", // nieuw, nalezen
-    'c.complaint.a': { m: "Je suis désolé. Je vais chercher mon responsable.", f: "Je suis désolée. Je vais chercher mon responsable.", x: "C’est vraiment embêtant. Je vais chercher mon responsable." }, // nieuw, nalezen
+    'c.complaint.q': "C’est déjà la deuxième fois que ça s’est mal passé !", // nieuw, nalezen
+    'c.complaint.a': "C’est vraiment embêtant pour vous. Je vais chercher mon responsable.", // nieuw, nalezen
     'c.complaint': "Une plainte n’est pas contre toi", // nieuw, nalezen
     'c.complaint.b': "Un client en colère est en colère à cause du problème, pas contre toi. Reste calme, écoute, et laisse-le finir. Dis : “Wat vervelend voor u.” Tu n’as pas à le résoudre toi-même : transmets-le à ton responsable. Un client t’insulte ou te menace ? Alors tu peux partir et aller chercher de l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.complaint.p': "Je vais chercher mon responsable.", // nieuw, nalezen
@@ -5444,13 +5444,339 @@ const t: CultureTranslation = {
     'c.athome.q': "Ça va encore durer combien de temps ?", // nieuw, nalezen
     'c.athome.a': "Environ une heure. Ensuite, je range tout bien.", // nieuw, nalezen
     'c.athome': "Chez un client, tu es en visite", // nieuw, nalezen
-    'c.athome.b': "Tu travailles chez quelqu’un, par exemple pour réparer, nettoyer, livrer ou soigner ? Sonne, et dis qui tu es et de quelle entreprise tu viens. Montre ta carte si on te la demande. Demande où tu peux poser tes affaires. Garde l’endroit propre, et n’entre pas dans d’autres pièces sans demander. Quand tu as fini, montre ce que tu as fait, et dis au revoir. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.athome.b': "Tu travailles chez quelqu’un, par exemple pour réparer, nettoyer, livrer ou soigner ? Sonne, et dis qui tu es et de quelle entreprise tu viens. Montre ta carte d’entreprise, même quand on ne te la demande pas. Demande où tu peux poser tes affaires. Garde l’endroit propre, et n’entre pas dans d’autres pièces sans demander. Quand tu as fini, montre ce que tu as fait, et dis au revoir. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.athome.p': "Bonjour, je viens pour la réparation.", // nieuw, nalezen
     'c.athome.s': "Tu répares quelque chose dans la cuisine d’un client. Tu dois aller aux toilettes. Que fais-tu ?", // nieuw, nalezen
     'c.athome.o1': "Tu demandes poliment si tu peux les utiliser.", // nieuw, nalezen
     'c.athome.o2': "Tu cherches les toilettes sans demander.", // nieuw, nalezen
     'c.athome.o3': "Tu attends d’être de retour à la camionnette.", // nieuw, nalezen
     'c.athome.w': "C’est chez eux. Demander d’abord, c’est poli, et la plupart des clients disent oui.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'u.livestock': "Travailler avec le bétail", // nieuw, nalezen
+    'l.feeding': "Nourrir les animaux", // nieuw, nalezen
+    'w.voer': "la nourriture (animaux)", // nieuw, nalezen
+    'w.voeren': "nourrir", // nieuw, nalezen
+    'w.drinkbak': "l’abreuvoir", // nieuw, nalezen
+    'w.hooi': "le foin", // nieuw, nalezen
+    'w.stro': "la paille", // nieuw, nalezen
+    'w.kalf': "le veau", // nieuw, nalezen
+    's.feeding.1': "Donne du lait aux veaux deux fois par jour.", // nieuw, nalezen
+    's.feeding.2': "L’abreuvoir est vide ? Remplis-le tout de suite.", // nieuw, nalezen
+    's.feeding.3': "Mets de la paille fraîche pour les veaux.", // nieuw, nalezen
+    'c.feeding.q': "Tu as déjà nourri les veaux ?", // nieuw, nalezen
+    'c.feeding.a': "Oui, et j’ai vérifié les abreuvoirs.", // nieuw, nalezen
+    'c.feeding': "D’abord l’eau, à chaque ronde", // nieuw, nalezen
+    'c.feeding.b': "Un animal peut rester un moment sans manger, mais pas sans eau. Regarde chaque abreuvoir à chaque ronde, même quand il fait froid. Un abreuvoir est vide, sale ou cassé ? Remplis-le ou nettoie-le tout de suite, et signale un abreuvoir cassé à ton responsable. Un animal ne vient pas manger ? Note-le et dis-le. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.feeding.p': "L’abreuvoir est cassé. Qui peut le réparer ?", // nieuw, nalezen
+    'c.feeding.s': "Pendant ta ronde, tu vois qu’un abreuvoir de l’étable des veaux ne donne pas d’eau. Ton service finit dans dix minutes. Que fais-tu ?", // nieuw, nalezen
+    'c.feeding.o1': "Tu les fais boire autrement et tu préviens le chef.", // nieuw, nalezen
+    'c.feeding.o2': "Tu laisses l’équipe suivante s’en occuper.", // nieuw, nalezen
+    'c.feeding.o3': "Tu donnes de l’eau aux veaux demain matin.", // nieuw, nalezen
+    'c.feeding.w': "Sans eau, les animaux souffrent en quelques heures. Avec un petit message avant de partir, quelqu’un peut réparer dès aujourd’hui.", // nieuw, nalezen
+    'l.mucking': "Nettoyer l’étable", // nieuw, nalezen
+    'w.stal': "l’étable", // nieuw, nalezen
+    'w.uitmesten': "curer l’étable", // nieuw, nalezen
+    'w.mest': "le fumier, le lisier", // nieuw, nalezen
+    'w.mestkelder': "la fosse à lisier", // nieuw, nalezen
+    'w.trekker': "le tracteur", // nieuw, nalezen
+    'w.ventilatie': "la ventilation", // nieuw, nalezen
+    's.mucking.1': "Je cure l’étable tous les matins.", // nieuw, nalezen
+    's.mucking.2': "N’entre jamais dans la fosse à lisier.", // nieuw, nalezen
+    's.mucking.3': "Attention, le tracteur recule.", // nieuw, nalezen
+    'c.mucking.q': "Pourquoi toutes les portes sont ouvertes ?", // nieuw, nalezen
+    'c.mucking.a': "On va mélanger le lisier. Alors, un gaz dangereux se dégage. Reste dehors.", // nieuw, nalezen
+    'c.mucking': "Gaz du lisier : reste dehors", // nieuw, nalezen
+    'c.mucking.b': "Le lisier dégage des gaz. Certains n’ont pas d’odeur, et ils peuvent te faire perdre connaissance en quelques secondes. N’entre jamais dans une fosse à lisier, une cuve à lisier ou un silo fermé, même pas pour aider quelqu’un. Avant qu’on mélange le lisier, ouvre les portes et sors de l’étable. Reste dehors jusqu’à la fin. Quelqu’un tombe près du lisier ? N’y va pas pour le chercher : appelle à l’aide. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.mucking.p': "Quelqu’un est allongé près de la fosse à lisier. Appelle le 112 !", // nieuw, nalezen
+    'c.mucking.s': "Un collègue fait tomber son téléphone dans la fosse à lisier. Il te demande de tenir l’échelle pendant qu’il descend. Que fais-tu ?", // nieuw, nalezen
+    'c.mucking.o1': "Tu dis non, et tu préviens ton responsable.", // nieuw, nalezen
+    'c.mucking.o2': "Tu tiens l’échelle, ça ne prend qu’une minute.", // nieuw, nalezen
+    'c.mucking.o3': "Tu descends toi-même, tu es plus rapide.", // nieuw, nalezen
+    'c.mucking.w': "Le gaz d’une fosse à lisier peut tuer en quelques secondes, et souvent ceux qui aident meurent aussi. Un téléphone ne vaut jamais ça.", // nieuw, nalezen
+    'l.milking': "La traite", // nieuw, nalezen
+    'w.koe': "la vache", // nieuw, nalezen
+    'w.melken': "traire", // nieuw, nalezen
+    'w.melkrobot': "le robot de traite", // nieuw, nalezen
+    'w.uier': "le pis", // nieuw, nalezen
+    'w.melktank': "le tank à lait", // nieuw, nalezen
+    'w.oormerk': "la boucle auriculaire", // nieuw, nalezen
+    's.milking.1': "Je trais les vaches à cinq heures.", // nieuw, nalezen
+    's.milking.2': "Regarde d’abord la boucle auriculaire.", // nieuw, nalezen
+    's.milking.3': "Le lait de cette vache ne doit pas aller dans le tank.", // nieuw, nalezen
+    'c.milking.q': "Quelle vache reçoit des médicaments ?", // nieuw, nalezen
+    'c.milking.a': "La numéro 312. Son lait ne va pas dans le tank à lait.", // nieuw, nalezen
+    'c.milking': "Le lait avec médicaments reste hors du tank", // nieuw, nalezen
+    'c.milking.b': "Une vache qui reçoit des médicaments, comme des antibiotiques, donne du lait qui ne doit pas aller dans le tank pendant quelques jours. Dans la plupart des fermes, cette vache a une marque : un bracelet à la patte, un panneau ou une note dans le robot de traite. Regarde toujours la boucle auriculaire et la marque avant de traire. Un doute ? Demande d’abord. Une seule erreur peut rendre tout un tank de lait inutilisable. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.milking.p': "Cette vache reçoit des médicaments ?", // nieuw, nalezen
+    'c.milking.s': "Tu es en train de traire. Une vache a un bracelet rouge à la patte. Personne ne t’a dit pourquoi. Que fais-tu ?", // nieuw, nalezen
+    'c.milking.o1': "Tu demandes avant de la traire.", // nieuw, nalezen
+    'c.milking.o2': "Tu la trais comme les autres vaches.", // nieuw, nalezen
+    'c.milking.o3': "Tu la passes, et tu ne dis rien.", // nieuw, nalezen
+    'c.milking.w': "Le bracelet peut vouloir dire que son lait doit rester hors du tank. Demander prend une minute ; un tank gâché coûte cher à la ferme.", // nieuw, nalezen
+    'l.farmhygiene': "Propre à l’entrée, propre à la sortie", // nieuw, nalezen
+    'w.ontsmetten': "désinfecter", // nieuw, nalezen
+    'w.bedrijfskleding': "la tenue de la ferme", // nieuw, nalezen
+    'w.varken': "le cochon", // nieuw, nalezen
+    'w.kip': "la poule", // nieuw, nalezen
+    'w.dierziekte': "la maladie animale", // nieuw, nalezen
+    'w.douchen': "se doucher", // nieuw, nalezen
+    's.farmhygiene.1': "Je me douche avant d’aller voir les cochons.", // nieuw, nalezen
+    's.farmhygiene.2': "Mets d’abord la tenue de la ferme.", // nieuw, nalezen
+    's.farmhygiene.3': "Désinfecte tes bottes à la porte.", // nieuw, nalezen
+    'c.farmhygiene.q': "Mon ami peut jeter un œil dans l’étable ?", // nieuw, nalezen
+    'c.farmhygiene.a': "Non, ce n’est pas permis. Comme ça, aucune maladie animale n’entre.", // nieuw, nalezen
+    'c.farmhygiene': "Propre à l’entrée, propre à la sortie", // nieuw, nalezen
+    'c.farmhygiene.b': "Les maladies animales se propagent vite, par les bottes, les vêtements et les mains. Beaucoup de fermes ont un côté propre et un côté sale. Mets la tenue et les bottes de la ferme, et dans certaines fermes, tu te douches d’abord. Désinfecte tes bottes à la porte. Ne fais pas entrer tes amis ou ta famille dans les étables. Tu as des cochons ou des poules chez toi ? Dis-le à ton employeur : certaines fermes ont des règles à ce sujet. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.farmhygiene.p': "Où est-ce que je mets la tenue de la ferme ?", // nieuw, nalezen
+    'c.farmhygiene.s': "C’est ton premier jour dans un élevage de cochons. Tu n’as pas beaucoup de temps, et tu portes déjà des vêtements de travail propres de chez toi. Que fais-tu ?", // nieuw, nalezen
+    'c.farmhygiene.o1': "Tu mets quand même la tenue de la ferme.", // nieuw, nalezen
+    'c.farmhygiene.o2': "Tu entres avec tes propres vêtements.", // nieuw, nalezen
+    'c.farmhygiene.o3': "Tu mets la tenue de la ferme par-dessus tes vêtements.", // nieuw, nalezen
+    'c.farmhygiene.w': "Les vêtements de l’extérieur peuvent apporter une maladie. La tenue de la ferme reste à la ferme, pour que les animaux restent en bonne santé.", // nieuw, nalezen
+    'u.animalcare': "Les soins aux animaux", // nieuw, nalezen
+    'l.kennel': "Cages et chenils", // nieuw, nalezen
+    'w.hond': "le chien", // nieuw, nalezen
+    'w.kat': "le chat", // nieuw, nalezen
+    'w.kooi': "la cage", // nieuw, nalezen
+    'w.voerbak': "la gamelle", // nieuw, nalezen
+    'w.uitlaten': "promener (un chien)", // nieuw, nalezen
+    'w.riem': "la laisse", // nieuw, nalezen
+    's.kennel.1': "Je promène les chiens à huit heures.", // nieuw, nalezen
+    's.kennel.2': "Nettoie la cage tous les jours.", // nieuw, nalezen
+    's.kennel.3': "Ferme bien la porte de la cage.", // nieuw, nalezen
+    'c.kennel.q': "Quel chien doit encore sortir ?", // nieuw, nalezen
+    'c.kennel.a': "Max. Prends une laisse courte, il tire fort.", // nieuw, nalezen
+    'c.kennel': "Ferme chaque porte, vérifie-la deux fois", // nieuw, nalezen
+    'c.kennel.b': "Un animal qui s’échappe peut se perdre, se blesser sur la route ou se battre avec un autre animal. Ferme chaque cage, chenil et portail derrière toi, même quand tu pars juste un instant. Vérifie deux fois : le loquet est-il vraiment fermé ? Un animal s’est échappé ? Préviens tout de suite un collègue, et ne cours pas après lui : souvent, ça le fait fuir. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.kennel.p': "Un chien s’est échappé !", // nieuw, nalezen
+    'c.kennel.s': "Tu ramènes un chien dans son chenil. Le téléphone sonne au bureau. Que fais-tu ?", // nieuw, nalezen
+    'c.kennel.o1': "Tu fermes d’abord le chenil, puis tu réponds.", // nieuw, nalezen
+    'c.kennel.o2': "Tu réponds au téléphone, le chien restera là.", // nieuw, nalezen
+    'c.kennel.o3': "Tu laisses la porte ouverte, tu reviens vite.", // nieuw, nalezen
+    'c.kennel.w': "Un chien peut disparaître en quelques secondes. Le téléphone peut attendre un instant ; un animal perdu ou blessé, c’est irréparable.", // nieuw, nalezen
+    'l.animalsafe': "En sécurité avec les animaux", // nieuw, nalezen
+    'w.bijten': "mordre", // nieuw, nalezen
+    'w.krabben': "griffer", // nieuw, nalezen
+    'w.muilkorf': "la muselière", // nieuw, nalezen
+    'w.grommen': "grogner", // nieuw, nalezen
+    'w.aaien': "caresser", // nieuw, nalezen
+    'w.trappen': "ruer, donner un coup", // nieuw, nalezen
+    's.animalsafe.1': "Ne te mets pas derrière le cheval.", // nieuw, nalezen
+    's.animalsafe.2': "Ce chien mord. Mets-lui d’abord la muselière.", // nieuw, nalezen
+    's.animalsafe.3': { m: "J’ai été mordu. Qu’est-ce que je dois faire ?", f: "J’ai été mordue. Qu’est-ce que je dois faire ?", x: "J’ai une morsure. Qu’est-ce que je dois faire ?" }, // nieuw, nalezen
+    'c.animalsafe.q': "Je peux caresser le chat ?", // nieuw, nalezen
+    'c.animalsafe.a': "Mieux vaut pas. Il a peur et il griffe vite.", // nieuw, nalezen
+    'c.animalsafe': "Une morsure ou une griffure : dis-le toujours", // nieuw, nalezen
+    'c.animalsafe.b': "Même un animal gentil peut mordre, griffer ou ruer quand il a peur ou mal. Bouge calmement, parle doucement, et approche par le côté, jamais par derrière. Tu as une morsure ou une griffure ? Lave la plaie avec de l’eau et du savon, et préviens ton responsable. La morsure a traversé la peau ? Appelle le médecin le jour même. Une griffure : va chez le médecin si elle gonfle, fait mal ou devient rouge. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.animalsafe.p': { m: "J’ai été mordu. J’ai lavé la plaie.", f: "J’ai été mordue. J’ai lavé la plaie.", x: "J’ai une morsure. Je l’ai lavée." }, // nieuw, nalezen
+    'c.animalsafe.s': "Un chat te griffe la main. Ça saigne un peu. Tu as beaucoup de travail. Que fais-tu ?", // nieuw, nalezen
+    'c.animalsafe.o1': "Tu laves bien, et tu préviens ton responsable.", // nieuw, nalezen
+    'c.animalsafe.o2': "Tu ignores, ce n’est qu’une griffure.", // nieuw, nalezen
+    'c.animalsafe.o3': "Tu mets un pansement et tu ne dis rien.", // nieuw, nalezen
+    'c.animalsafe.w': "Les morsures et les griffures d’animaux s’infectent facilement. Laver aide, et ton responsable sait ce qu’il faut faire ensuite.", // nieuw, nalezen
+    'l.sickanimal': "Un animal malade", // nieuw, nalezen
+    'w.dierenarts': "le vétérinaire", // nieuw, nalezen
+    'w.mank': "boiteux", // nieuw, nalezen
+    'w.eetlust': "l’appétit", // nieuw, nalezen
+    'w.lusteloos': "abattu, sans énergie", // nieuw, nalezen
+    'w.apartzetten': "isoler, mettre à part", // nieuw, nalezen
+    'w.gedrag': "le comportement", // nieuw, nalezen
+    's.sickanimal.1': "Ce chien boite.", // nieuw, nalezen
+    's.sickanimal.2': "Le chat ne mange pas. Est-ce que le vétérinaire doit venir ?", // nieuw, nalezen
+    's.sickanimal.3': "Mets l’animal malade à part.", // nieuw, nalezen
+    'c.sickanimal.q': "Qu’est-ce qu’il a, Bello ?", // nieuw, nalezen
+    'c.sickanimal.a': "Il ne mange pas et il reste couché sans bouger toute la journée. Je l’ai noté.", // nieuw, nalezen
+    'c.sickanimal': "Dis ce que tu vois", // nieuw, nalezen
+    'c.sickanimal.b': "Tu vois les animaux tous les jours, alors tu remarques souvent en premier que quelque chose ne va pas. Un animal mange moins, boite, reste immobile ou se comporte autrement ? Note ce que tu vois, quel animal, et depuis quand. Préviens ton responsable ou le vétérinaire. Ne donne jamais de médicaments de toi-même, même pas un médicament qui a aidé un autre animal. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.sickanimal.p': "Le numéro 12 ne mange pas depuis ce matin.", // nieuw, nalezen
+    'c.sickanimal.s': "Un lapin ne mange plus depuis hier. Sur l’étagère, il y a un médicament qui a aidé un autre lapin. Que fais-tu ?", // nieuw, nalezen
+    'c.sickanimal.o1': "Tu dis à ton responsable ce que tu as vu.", // nieuw, nalezen
+    'c.sickanimal.o2': "Tu donnes toi-même ce médicament au lapin.", // nieuw, nalezen
+    'c.sickanimal.o3': "Tu attends quelques jours pour voir s’il mange.", // nieuw, nalezen
+    'c.sickanimal.w': "Seul le vétérinaire décide des médicaments. Ce que tu as vu, et depuis quand, aide le plus le vétérinaire.", // nieuw, nalezen
+    'l.petowner': "Le propriétaire et l’animal", // nieuw, nalezen
+    'w.eigenaar': "le propriétaire", // nieuw, nalezen
+    'w.huisdier': "l’animal de compagnie", // nieuw, nalezen
+    'w.vaccinatie': "le vaccin", // nieuw, nalezen
+    'w.chip': "la puce électronique", // nieuw, nalezen
+    'w.borstelen': "brosser", // nieuw, nalezen
+    'w.vacht': "le pelage, le poil", // nieuw, nalezen
+    's.petowner.1': "Vous pouvez venir chercher Bello à cinq heures.", // nieuw, nalezen
+    's.petowner.2': "Votre chien a eu tous ses vaccins ?", // nieuw, nalezen
+    's.petowner.3': "Aujourd’hui, j’ai brossé son pelage.", // nieuw, nalezen
+    'c.petowner.q': "Comment ça s’est passé avec Luna ?", // nieuw, nalezen
+    'c.petowner.a': "Bien. Elle a bien mangé et beaucoup joué.", // nieuw, nalezen
+    'c.petowner': "Dis au propriétaire comment ça s’est passé", // nieuw, nalezen
+    'c.petowner.b': "Pour beaucoup de gens, un animal de compagnie fait partie de la famille. Quand un propriétaire amène ou vient chercher un animal, dis bonjour à l’animal et au propriétaire. Dis “u” au propriétaire. Raconte-lui en bref comment ça s’est passé : il a mangé, joué, dormi ? Tu as remarqué quelque chose, comme une blessure ou moins d’appétit ? Dis-le calmement, et dis à qui il peut poser ses questions.", // nieuw, nalezen
+    'c.petowner.p': "Elle a bien mangé et beaucoup joué.", // nieuw, nalezen
+    'c.petowner.s': "Une propriétaire vient chercher son chien. Tu as remarqué que le chien s’est beaucoup gratté l’oreille. Que fais-tu ?", // nieuw, nalezen
+    'c.petowner.o1': "Tu lui dis calmement ce que tu as vu.", // nieuw, nalezen
+    'c.petowner.o2': "Tu ne dis rien, elle le verra elle-même.", // nieuw, nalezen
+    'c.petowner.o3': "Tu lui dis que le chien est malade.", // nieuw, nalezen
+    'c.petowner.w': "La propriétaire veut savoir comment va son animal. Ce que tu as vu l’aide à décider si elle va chez le vétérinaire.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'u.hotel': "Travailler dans un hôtel", // nieuw, nalezen
+    'l.buffet': "Le buffet du petit-déjeuner", // nieuw, nalezen
+    'w.buffet': "le buffet", // nieuw, nalezen
+    'w.roerei': "les œufs brouillés", // nieuw, nalezen
+    'w.servet': "la serviette de table", // nieuw, nalezen
+    'w.dekken': "mettre la table", // nieuw, nalezen
+    'w.koffiekan': "la cafetière", // nieuw, nalezen
+    'w.op': "fini, épuisé", // nieuw, nalezen
+    's.buffet.1': "Les œufs brouillés sont presque finis. Je vais en chercher d’autres.", // nieuw, nalezen
+    's.buffet.2': "Je mets la table pour le petit-déjeuner.", // nieuw, nalezen
+    's.buffet.3': "Le buffet ferme à dix heures et demie.", // nieuw, nalezen
+    'c.buffet.q': "Il reste du café ?", // nieuw, nalezen
+    'c.buffet.a': "Oui, j’apporte tout de suite une nouvelle cafetière.", // nieuw, nalezen
+    'c.buffet': "Les clients d’abord, aussi dans le couloir", // nieuw, nalezen
+    'c.buffet.b': "À l’hôtel, les clients passent en premier : dans le couloir, dans l’ascenseur et au buffet. Arrête-toi, mets-toi sur le côté et dis bonjour : “Goedemorgen”. Ne parle pas fort avec tes collègues ou au téléphone là où les clients peuvent t’entendre. Garde le buffet plein et bien rangé, et enlève tout de suite les plats vides. Ne mange pas au buffet, sauf si ton responsable te dit que tu peux. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.buffet.p': "Bonjour. Après vous.", // nieuw, nalezen
+    'c.buffet.s': "Tu portes un plateau plein dans un couloir étroit. Un client arrive vers toi. Que fais-tu ?", // nieuw, nalezen
+    'c.buffet.o1': "Tu t’arrêtes, tu te pousses et tu dis bonjour.", // nieuw, nalezen
+    'c.buffet.o2': "Tu continues vite : le plateau est lourd.", // nieuw, nalezen
+    'c.buffet.o3': "Tu demandes au client de se pousser.", // nieuw, nalezen
+    'c.buffet.w': "Les clients remarquent comment le personnel les traite. S’arrêter un instant et dire bonjour, c’est ce qu’un bon hôtel attend.", // nieuw, nalezen
+    'l.linen': "À la lingerie", // nieuw, nalezen
+    'w.wasgoed': "le linge", // nieuw, nalezen
+    'w.linnenkamer': "la lingerie (de l’hôtel)", // nieuw, nalezen
+    'w.vouwen': "plier", // nieuw, nalezen
+    'w.vlek': "la tache", // nieuw, nalezen
+    'w.wasmachine': "la machine à laver", // nieuw, nalezen
+    'w.droger': "le sèche-linge", // nieuw, nalezen
+    's.linen.1': "Plie les serviettes comme ça, avec le bord vers l’avant.", // nieuw, nalezen
+    's.linen.2': "Ce drap a une tache. Je le mets de côté.", // nieuw, nalezen
+    's.linen.3': "Le sèche-linge a fini. Sors le linge.", // nieuw, nalezen
+    'c.linen.q': "Pourquoi tu mets ce drap de côté ?", // nieuw, nalezen
+    'c.linen.a': "Il y a une tache dessus. On ne donne pas ça à un client.", // nieuw, nalezen
+    'c.linen': "Le linge mouillé est lourd", // nieuw, nalezen
+    'c.linen.b': "Une charge de draps et de serviettes mouillés peut peser plus lourd que tu ne crois. Utilise le chariot, et ne le remplis pas trop : tu dois pouvoir voir par-dessus. Plie les genoux quand tu sors le linge d’une machine. Ne mets jamais la main dans une machine qui tourne encore. Un drap avec une tache ou un trou va dans un sac à part, pas dans une chambre. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.linen.p': "Le chariot est trop plein. Je fais deux trajets.", // nieuw, nalezen
+    'c.linen.s': "Le chariot de linge est très plein et tu ne vois pas par-dessus. L’ascenseur est au bout du couloir. Que fais-tu ?", // nieuw, nalezen
+    'c.linen.o1': "Tu en enlèves une partie, et tu fais deux trajets.", // nieuw, nalezen
+    'c.linen.o2': "Tu le pousses quand même, lentement et prudemment.", // nieuw, nalezen
+    'c.linen.o3': "Tu le tires derrière toi pour bien voir.", // nieuw, nalezen
+    'c.linen.w': "Un chariot qui te cache la vue peut heurter un client ou un collègue. Le tirer n’est pas mieux : c’est mauvais pour ton dos, et tu ne vois pas ce qu’il y a derrière toi. Deux trajets prennent quelques minutes ; un accident prend beaucoup plus de temps.", // nieuw, nalezen
+    'l.knock': "Frappe d’abord", // nieuw, nalezen
+    'w.aankloppen': "frapper (à la porte)", // nieuw, nalezen
+    'w.nietstoren': "ne pas déranger", // nieuw, nalezen
+    'w.schoonmaakkar': "le chariot de ménage", // nieuw, nalezen
+    'w.minibar': "le minibar", // nieuw, nalezen
+    'w.sleutelkaart': "la carte-clé", // nieuw, nalezen
+    'w.later': "plus tard", // nieuw, nalezen
+    's.knock.1': "Frappe deux fois, et dis qui tu es.", // nieuw, nalezen
+    's.knock.2': "Il y a “ne pas déranger” sur la porte ? Alors n’entre pas.", // nieuw, nalezen
+    's.knock.3': "Ma carte-clé ne marche pas sur cette porte.", // nieuw, nalezen
+    'c.knock.q': "Vous pouvez faire ma chambre plus tard ?", // nieuw, nalezen
+    'c.knock.a': "Bien sûr. Quelle heure vous convient ?", // nieuw, nalezen
+    'c.knock': "Frappe, attends, dis qui tu es", // nieuw, nalezen
+    'c.knock.b': "Avant d’entrer dans la chambre d’un client : frappe deux fois, dis qui tu es (“Schoonmaak” ou “Housekeeping”) et attends un moment. Frappe encore une fois. Seulement après, ouvre la porte, et laisse-la ouverte pendant que tu travailles. Le client est encore dans la chambre ? Demande quand tu peux revenir. Un panneau “Niet storen” veut dire : n’entre pas. Le panneau reste accroché toute la journée ? Dis-le à ton responsable. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.knock.p': "Bonjour, c’est le ménage. Puis-je entrer ?", // nieuw, nalezen
+    'c.knock.s': "Tu frappes et tu dis qui tu es. Personne ne répond, mais tu entends l’eau couler dans la salle de bain. Que fais-tu ?", // nieuw, nalezen
+    'c.knock.o1': "Tu reviens plus tard, et tu fais d’abord une autre chambre.", // nieuw, nalezen
+    'c.knock.o2': "Tu entres sans bruit et tu commences par le lit.", // nieuw, nalezen
+    'c.knock.o3': "Tu frappes à la porte de la salle de bain et tu demandes.", // nieuw, nalezen
+    'c.knock.w': "Le client est dans la chambre et ne t’attend pas. Revenir plus tard respecte l’intimité du client, et la tienne.", // nieuw, nalezen
+    'l.lostfound': "Tu as trouvé un objet ? Remets-le", // nieuw, nalezen
+    'w.gevonden': "l’objet trouvé", // nieuw, nalezen
+    'w.portemonnee': "le porte-monnaie, le portefeuille", // nieuw, nalezen
+    'w.afgeven': "remettre, déposer", // nieuw, nalezen
+    'w.oplader': "le chargeur", // nieuw, nalezen
+    'w.sieraad': "le bijou", // nieuw, nalezen
+    'w.zonnebril': "les lunettes de soleil", // nieuw, nalezen
+    's.lostfound.1': "J’ai trouvé un portefeuille dans la chambre 108.", // nieuw, nalezen
+    's.lostfound.2': "Dépose-le à la réception.", // nieuw, nalezen
+    's.lostfound.3': "Note où et quand tu l’as trouvé.", // nieuw, nalezen
+    'c.lostfound.q': "Qu’est-ce que tu fais avec ce chargeur ?", // nieuw, nalezen
+    'c.lostfound.a': "Il était dans la chambre 12. Je le dépose à la réception.", // nieuw, nalezen
+    'c.lostfound': "Trouvé ? Remets-le toujours", // nieuw, nalezen
+    'c.lostfound.b': "Les clients oublient des choses : un chargeur, des lunettes, une bague, de l’argent. Tout ce que tu trouves, même une petite chose ou une chose pas chère, tu le remets tout de suite à la réception ou à ton responsable. Dis ou écris dans quelle chambre et quand tu l’as trouvé. Ne garde jamais rien, et ne le donne jamais à quelqu’un qui dit que c’est à lui : c’est la réception qui vérifie. Garder un objet trouvé peut te coûter ton travail. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.lostfound.p': "J’ai trouvé ça dans la chambre 12.", // nieuw, nalezen
+    'c.lostfound.s': "Sous le lit d’une chambre, tu trouves un billet de 20 euros. Le client est déjà parti. Que fais-tu ?", // nieuw, nalezen
+    'c.lostfound.o1': "Tu le remets, et tu dis quelle chambre.", // nieuw, nalezen
+    'c.lostfound.o2': "Tu le gardes, le client ne le cherchera pas.", // nieuw, nalezen
+    'c.lostfound.o3': "Tu le laisses là pour le prochain client.", // nieuw, nalezen
+    'c.lostfound.w': "L’argent aussi est un objet trouvé. Le remettre te protège : personne ne peut dire plus tard que tu l’as pris.", // nieuw, nalezen
+    'u.recreation': "Camping, parc et événements", // nieuw, nalezen
+    'l.campsite': "Au camping", // nieuw, nalezen
+    'w.camping': "le camping", // nieuw, nalezen
+    'w.tent': "la tente", // nieuw, nalezen
+    'w.caravan': "la caravane", // nieuw, nalezen
+    'w.sanitairgebouw': "le bloc sanitaire", // nieuw, nalezen
+    'w.standplaats': "l’emplacement", // nieuw, nalezen
+    'w.bungalow': "le bungalow", // nieuw, nalezen
+    's.campsite.1': "Je nettoie le bloc sanitaire trois fois par jour.", // nieuw, nalezen
+    's.campsite.2': "Votre emplacement est le numéro 45, près de la pelouse.", // nieuw, nalezen
+    's.campsite.3': "Le bungalow doit être vide à dix heures.", // nieuw, nalezen
+    'c.campsite.q': "Où est-ce que je peux jeter mes déchets ?", // nieuw, nalezen
+    'c.campsite.a': "Les conteneurs sont à l’entrée. Je vous accompagne.", // nieuw, nalezen
+    'c.campsite': "Eux sont en vacances, toi tu travailles", // nieuw, nalezen
+    'c.campsite.b': "Dans un camping ou un parc de vacances, les clients sont détendus, et parfois bruyants. Sois aimable, mais le règlement compte pour tout le monde : calme la nuit, pas de voitures sur l’herbe, les déchets dans les conteneurs. N’entre pas dans une dispute. Explique la règle calmement, et appelle un collègue ou la sécurité si un client n’écoute pas. La nuit, ne va jamais sans collègue vers un groupe bruyant. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.campsite.p': "Vous pourriez baisser un peu la musique ? C’est l’heure du silence.", // nieuw, nalezen
+    'c.campsite.s': "À onze heures et demie du soir, un groupe de clients met de la musique forte. D’autres clients se plaignent auprès de toi. Que fais-tu ?", // nieuw, nalezen
+    'c.campsite.o1': "Tu y vas avec un collègue, et tu demandes gentiment.", // nieuw, nalezen
+    'c.campsite.o2': "Tu vas éteindre toi-même leur musique.", // nieuw, nalezen
+    'c.campsite.o3': "Tu attends, ils vont bien s’arrêter tout seuls.", // nieuw, nalezen
+    'c.campsite.w': "Une demande aimable marche souvent, et avec un collègue, vous êtes deux. Si ça continue, la sécurité prend le relais : c’est son travail, pas une bagarre pour toi.", // nieuw, nalezen
+    'l.themepark': "À l’attraction", // nieuw, nalezen
+    'w.attractie': "l’attraction", // nieuw, nalezen
+    'w.wachtrij': "la file d’attente", // nieuw, nalezen
+    'w.beugel': "la barre de sécurité", // nieuw, nalezen
+    'w.meetlat': "la toise", // nieuw, nalezen
+    'w.draaimolen': "le manège", // nieuw, nalezen
+    'w.groot': "assez grand", // nieuw, nalezen
+    's.themepark.1': "Baissez la barre jusqu’à ce que vous entendiez un clic.", // nieuw, nalezen
+    's.themepark.2': { m: "Tu n’as pas encore la taille pour cette attraction. Désolé.", f: "Tu n’as pas encore la taille pour cette attraction. Désolée.", x: "Tu n’as pas encore la taille pour cette attraction. Je regrette." }, // nieuw, nalezen
+    's.themepark.3': "Ne vous levez pas avant l’arrêt complet de l’attraction.", // nieuw, nalezen
+    'c.themepark.q': "Mon fils peut y aller quand même ? Il est presque assez grand.", // nieuw, nalezen
+    'c.themepark.a': { m: "Non, désolé. C’est pour sa sécurité.", f: "Non, désolée. C’est pour sa sécurité.", x: "Non, je regrette. C’est pour sa sécurité." }, // nieuw, nalezen
+    'c.themepark': "La règle de sécurité ne se discute pas", // nieuw, nalezen
+    'c.themepark.b': "À une attraction, la sécurité passe avant un client content. Vérifie toi-même chaque barre de sécurité, même quand le client dit qu’elle est fermée. La toise est une règle stricte : sous la ligne, c’est non, même quand un parent se fâche. Lance l’attraction seulement quand tout le monde est assis et que la zone est libre. Tu vois quelque chose de bizarre pendant le tour ? Appuie sur l’arrêt et appelle ton responsable. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.themepark.p': { m: "Je suis désolé, ce n’est vraiment pas permis. C’est pour sa sécurité.", f: "Je suis désolée, ce n’est vraiment pas permis. C’est pour sa sécurité.", x: "Je regrette, ce n’est vraiment pas permis. C’est pour sa sécurité." }, // nieuw, nalezen
+    'c.themepark.s': "Un garçon est juste sous la ligne de la toise. Son père dit : “Allez, c’est seulement un centimètre.” Que fais-tu ?", // nieuw, nalezen
+    'c.themepark.o1': "Tu dis non gentiment, et tu expliques pourquoi.", // nieuw, nalezen
+    'c.themepark.o2': "Tu le laisses monter, un centimètre, ce n’est rien.", // nieuw, nalezen
+    'c.themepark.o3': "Tu le laisses monter si son père s’assoit à côté.", // nieuw, nalezen
+    'c.themepark.w': "La barre de sécurité est faite pour un corps d’une certaine taille. Sous la ligne, un enfant peut glisser dehors.", // nieuw, nalezen
+    'l.festival': "À un festival", // nieuw, nalezen
+    'w.festival': "le festival", // nieuw, nalezen
+    'w.podium': "la scène", // nieuw, nalezen
+    'w.polsbandje': "le bracelet", // nieuw, nalezen
+    'w.afbouwen': "démonter", // nieuw, nalezen
+    'w.dranghek': "la barrière", // nieuw, nalezen
+    'w.menigte': "la foule", // nieuw, nalezen
+    's.festival.1': "Montrez votre bracelet, s’il vous plaît.", // nieuw, nalezen
+    's.festival.2': "Après le festival, nous démontons la scène.", // nieuw, nalezen
+    's.festival.3': "Laisse toujours la sortie de secours libre.", // nieuw, nalezen
+    'c.festival.q': "J’ai perdu mon bracelet. Je peux entrer quand même ?", // nieuw, nalezen
+    'c.festival.a': "Ce n’est pas à moi de décider. Allez à la caisse à l’entrée, s’il vous plaît.", // nieuw, nalezen
+    'c.festival': "De l’eau, des bouchons d’oreilles et un œil sur la foule", // nieuw, nalezen
+    'c.festival.b': "Les jours de festival sont longs, chauds et bruyants. Bois souvent de l’eau, et porte les bouchons d’oreilles qu’on te donne. Sache où sont les sorties de secours et le poste de secours. Garde les sorties et les passages libres. Tu vois quelqu’un qui a l’air de se sentir mal, ou des gens écrasés contre la barrière ? Signale-le tout de suite à la radio, et reste avec la personne jusqu’à l’arrivée des secours. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.festival.p': "Quelqu’un se sent mal près de la scène. Envoyez les premiers secours.", // nieuw, nalezen
+    'c.festival.s': "Devant la scène, une fille est très pâle. Elle s’assoit par terre. Que fais-tu ?", // nieuw, nalezen
+    'c.festival.o1': "Tu restes avec elle et tu appelles les secours par radio.", // nieuw, nalezen
+    'c.festival.o2': "Tu lui donnes un peu de ton eau, et tu repars.", // nieuw, nalezen
+    'c.festival.o3': "Tu dis à ses amis de l’emmener dehors.", // nieuw, nalezen
+    'c.festival.w': "Dans une foule, les secours peuvent mettre du temps à arriver. Ton appel radio et ta présence font la différence.", // nieuw, nalezen
+    'l.lostchild': "Un enfant perdu", // nieuw, nalezen
+    'w.verdwaald': "perdu", // nieuw, nalezen
+    'w.ontmoetingspunt': "le point de rencontre", // nieuw, nalezen
+    'w.omroepen': "annoncer au micro", // nieuw, nalezen
+    'w.jas': "le manteau", // nieuw, nalezen
+    'w.pet': "la casquette", // nieuw, nalezen
+    'w.beschrijving': "la description", // nieuw, nalezen
+    's.lostchild.1': "Comment tu t’appelles ? Où sont tes parents ?", // nieuw, nalezen
+    's.lostchild.2': "Qu’est-ce qu’il porte ? Un manteau rouge et une casquette bleue.", // nieuw, nalezen
+    's.lostchild.3': "Viens avec moi au point de rencontre.", // nieuw, nalezen
+    'c.lostchild.q': "Je ne vois plus mon fils !", // nieuw, nalezen
+    'c.lostchild.a': "Restez calme. Qu’est-ce qu’il porte ? Je le signale tout de suite.", // nieuw, nalezen
+    'c.lostchild': "Enfant perdu : reste, décris, appelle", // nieuw, nalezen
+    'c.lostchild.b': "Un enfant perdu a peur. Reste avec l’enfant, mets-toi à sa hauteur et parle calmement. Signale-le d’abord : appelle le point de rencontre ou ton responsable à la radio. Ensuite, fais ce qu’on te dit : souvent, tu emmènes l’enfant au point de rencontre, par des chemins fréquentés. Ne quitte jamais le parc ou le terrain avec un enfant. Dis à quoi ressemble l’enfant : âge, vêtements, couleur des cheveux. Si un parent cherche un enfant, demande la même chose, et signale-le tout de suite. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.lostchild.p': "J’ai trouvé un enfant, un garçon d’environ cinq ans, avec un manteau rouge.", // nieuw, nalezen
+    'c.lostchild.s': "Près du manège, une petite fille pleure. Elle ne trouve plus sa mère. Que fais-tu ?", // nieuw, nalezen
+    'c.lostchild.o1': "Tu restes avec elle, et tu appelles le point de rencontre.", // nieuw, nalezen
+    'c.lostchild.o2': "Tu la prends par la main et tu cherches dans le parc.", // nieuw, nalezen
+    'c.lostchild.o3': "Tu lui dis d’attendre ici, et tu vas chercher.", // nieuw, nalezen
+    'c.lostchild.w': "Les parents cherchent aussi. Signale-le d’abord : alors le parc est au courant, et envoie les parents au même endroit.", // nieuw, nalezen
   },
 };
 

@@ -353,7 +353,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Pytanie, czy podłoga jest zrobiona: tak, i co jeszcze jest zrobione.", // nieuw, nalezen
     'c.happened.a.why': "Pytanie, kto to widział: ty, i sprawa jest już zgłoszona.", // nieuw, nalezen
-    'c.yesterday.a.why': "Pytanie o wczorajszą nieobecność: choroba i telefon na czas.", // nieuw, nalezen
+    'c.yesterday.a.why': "Pytanie o wczorajszą nieobecność: choroba i telefon o siódmej.", // nieuw, nalezen
     'c.howwasit.a.why': "Pytanie, jak poszło: dobrze, i co robiliście.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Pytanie, dlaczego dzwonisz: będziesz później i powód.", // nieuw, nalezen
@@ -368,6 +368,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Brak pewności: bez obietnicy, ale z pytaniem do przełożonego.", // nieuw, nalezen
     'c.complaint.a.why': "Zły klient: miłe słowo i przełożony.", // nieuw, nalezen
     'c.athome.a.why': "Pytanie, jak długo: około godziny i porządek na koniec.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Pytanie, czy są nakarmione: tak, i poidła sprawdzone.", // nieuw, nalezen
+    'c.mucking.a.why': "Pytanie, dlaczego drzwi są otwarte: mieszanie uwalnia gaz, więc zostań na zewnątrz.", // nieuw, nalezen
+    'c.milking.a.why': "Pytanie, która krowa: numer i jej mleko nie trafia do zbiornika.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Pytanie, czy przyjaciel może zajrzeć: nie i dlaczego.", // nieuw, nalezen
+    'c.kennel.a.why': "Pytanie, który pies: imię i jaką smycz wziąć.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Pytanie, czy można ją pogłaskać: lepiej nie i dlaczego.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Pytanie, co się dzieje: co widać, i to zapisane.", // nieuw, nalezen
+    'c.petowner.a.why': "Pytanie, jak było: jadła i się bawiła.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Pytanie o kawę: tak, i od razu nowy dzbanek.", // nieuw, nalezen
+    'c.linen.a.why': "Pytanie dlaczego: plama, a to nie dla gościa.", // nieuw, nalezen
+    'c.knock.a.why': "Prośba o przyjście później: oczywiście, i o której.", // nieuw, nalezen
+    'c.lostfound.a.why': "Pytanie o ładowarkę: z którego pokoju i oddana w recepcji.", // nieuw, nalezen
+    'c.campsite.a.why': "Pytanie o śmieci: gdzie, i odprowadzenie na miejsce.", // nieuw, nalezen
+    'c.themepark.a.why': "Prośba o złamanie zasady: miłe „nie” i dlaczego.", // nieuw, nalezen
+    'c.festival.a.why': "Prośba o wejście mimo to: to nie twoja decyzja, i dokąd iść.", // nieuw, nalezen
+    'c.lostchild.a.why': "Zaniepokojony rodzic: spokój, pytanie i zgłoszenie.", // nieuw, nalezen
   },
 };
 

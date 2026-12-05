@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'البناء',
     sectorProduction: 'الإنتاج',
     sectorCare: 'الرعاية',
-    sectorHospitality: 'المطاعم والفنادق',
+    sectorHospitality: 'المطاعم والمقاهي', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'المتاجر والسوبرماركت', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'التنظيف',
     sectorHorticulture: 'البستنة', // nagelezen (2e lezing)
@@ -292,8 +292,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'تشغيل',
     settingOff: 'إيقاف',
     sectorGroupMake: 'الصنع والنقل',
-    sectorGroupCare: "الرعاية والأطفال", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupShop: 'المتاجر والمطاعم', // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "الرعاية والأطفال والحيوانات", // nieuw, nalezen
+    sectorGroupShop: 'المتاجر والمطاعم والترفيه', // nieuw, nalezen
     sectorGroupBuild: 'البناء والتقنية', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'صوت امرأة',
     voiceMan: 'صوت رجل',
@@ -484,6 +484,7 @@ const lang: HelpLanguageSource = {
     keptNofM: { m: 'كلمات من قبل أسبوعين أو أكثر: ما زلتَ تعرف {n} من {m}.', f: 'كلمات من قبل أسبوعين أو أكثر: ما زلتِ تعرفين {n} من {m}.', x: 'كلمات من قبل أسبوعين أو أكثر: ما زالت {n} من {m} معروفة.' }, // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'الفعل في المكان الثاني.', // nieuw, nalezen // nagelezen AI 28 nov
     pastRule: 'انتهى: heb أو ben في المكان الثاني، والفعل في النهاية.', // nieuw, nalezen
+    pastRuleBen: 'ben مع الذهاب والمجيء والبدء (gaan, komen, beginnen)، وعند الانتقال إلى مكان آخر.', // nieuw, nalezen
     playPoints: 'النقاط', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'كل نقاطك', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'الجو', // nieuw, nalezen // nagelezen AI 28 nov
@@ -493,6 +494,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "الخدمة والأمن", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "العمل في الخارج", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "رعاية الأطفال", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "الحيوانات والماشية", // nieuw, nalezen
+    sectorRecreation: "الفنادق والترفيه", // nieuw, nalezen
     sectorWaste: "النفايات وإعادة التدوير", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "صناعة الأغذية", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "الأمن والحراسة", // nieuw, nalezen // nagelezen AI 28 nov

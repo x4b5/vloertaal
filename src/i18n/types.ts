@@ -151,7 +151,7 @@ export const uiEn = {
   sectorConstruction: 'Construction',
   sectorProduction: 'Production',
   sectorCare: 'Care',
-  sectorHospitality: 'Hospitality',
+  sectorHospitality: 'Restaurant and café',
   sectorRetail: 'Shop & supermarket',
   sectorCleaning: 'Cleaning',
   sectorHorticulture: 'Horticulture',
@@ -163,6 +163,8 @@ export const uiEn = {
   sectorFood: 'Food industry',
   sectorWaste: 'Waste & recycling',
   sectorChildcare: 'Childcare',
+  sectorAnimals: 'Animals & livestock',
+  sectorRecreation: 'Hotel & recreation',
   sound: 'Sound',
   soundOn: 'Sound on',
   withoutSound: 'Without sound',
@@ -366,8 +368,8 @@ export const uiEn = {
   settingOn: 'On',
   settingOff: 'Off',
   sectorGroupMake: 'Making & moving',
-  sectorGroupCare: 'Care & children',
-  sectorGroupShop: 'Shop & hospitality',
+  sectorGroupCare: 'Care, children & animals',
+  sectorGroupShop: 'Shop, hospitality & leisure',
   sectorGroupOutdoor: 'Working outdoors',
   sectorGroupService: 'Service & security',
   sectorGroupBuild: 'Building & technical',
@@ -636,6 +638,8 @@ export const uiEn = {
   verbSecond: 'The verb is in place 2.',
   /* "Zeg dat het klaar is" feedback (src/components/LessonPlayer.tsx): the clamp boxed, and why. */
   pastRule: 'Done: heb or ben in place 2, the verb at the end.',
+  /* Added when the done line has "ben" (gefietst, uitgestapt, begonnen). */
+  pastRuleBen: 'Ben with go, come and begin, and when you move to another place.',
   /* "Rustig scherm" (Settings › Lessons; src/lib/calm.ts). */
   /* "Spelmodus" (Settings › Lessons, the card on the home; src/lib/play.ts): points, more sound and movement. */
   playPoints: 'Points',

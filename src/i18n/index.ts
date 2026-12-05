@@ -284,6 +284,11 @@ export function gloss(id: string, en: string, lang?: HelpLanguage): Bilingual {
   return { en, help: lang?.gloss[id], lang };
 }
 
+/** Two UI strings as one text (a space between), in both languages. */
+export function joinUi(a: Bilingual, b: Bilingual): Bilingual {
+  return { ...a, en: `${a.en} ${b.en}`, help: a.help && b.help ? `${a.help} ${b.help}` : a.help ?? b.help };
+}
+
 /** Fills {n} in both languages of a UI string. */
 export function fillN(text: Bilingual, n: number): Bilingual {
   return { ...text, en: text.en.replace('{n}', String(n)), help: text.help?.replace('{n}', String(n)) };

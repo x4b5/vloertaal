@@ -160,8 +160,8 @@ const t: CultureTranslation = {
     'w.rolletjes.lit': "ኣብ ንኣሽቱ መንኮርኮር ምኻድ", // nieuw, nalezen
     'w.kantjes': "ዝከኣል ውሑድ ስራሕ ምስራሕ", // nieuw, nalezen
     'w.kantjes.lit': "ንኣሽቱ ወሰናቱ ምኻድ", // nieuw, nalezen
-    'w.klokrond': "ምሉእ መዓልትን ምሉእ ለይትን", // nieuw, nalezen
-    'w.klokrond.lit': "እቲ ሰዓት ዙርያ", // nieuw, nalezen
+    'w.klokrond': "ምሉእ መዓልትን ምሉእ ለይትን ምስራሕ፡ ብዘይ ምቁራጽ", // nieuw, nalezen
+    'w.klokrond.lit': "ነቲ ሰዓት ዙርያ ምስራሕ", // nieuw, nalezen
     's.busyday.1': "ቁሩብ ብቕልጡፍ ክንሰርሕ ኣሎና።", // nieuw, nalezen
     's.busyday.2': "ካብ ቁጽጽር ይወጽእ ኣሎ። ሓገዝ የድልየኒ።", // nieuw, nalezen
     's.busyday.3': "ብጽቡቕ ዕድል፡ ኩሉ እንደገና ብዘይ ጸገም ይኸይድ ኣሎ።", // nieuw, nalezen
@@ -174,7 +174,7 @@ const t: CultureTranslation = {
     'c.busyday.o1': "ቁሩብ ብቕልጡፍ ክንሰርሕ ኣሎና።", // nieuw, nalezen
     'c.busyday.o2': "ማሽን ክንጽግን ኣሎና።", // nieuw, nalezen
     'c.busyday.o3': "ኣቐዲምና ናብ ገዛ ክንከይድ ንኽእል።", // nieuw, nalezen
-    'c.busyday.w': "«Een tandje bijzetten» ካብ ጊር ማሽን ወይ ብሽክለታ ዝመጸ እዩ። ትርጉሙ፡ ቁሩብ ብቕልጡፍ ምኻድ።", // nieuw, nalezen
+    'c.busyday.w': "«Een tandje bijzetten» ምናልባት ካብ ጊር ማሽን ወይ ብሽክለታ ዝመጸ እዩ። ትርጉሙ፡ ቁሩብ ብቕልጡፍ ምኻድ።", // nieuw, nalezen
     'c.busyday.a.why': "ንምቕያር ድልውነት፡ እንታይ ቅድም ከም ዝመጽእ ድማ ምሕታት።", // nieuw, nalezen
     'l.oops': "ገለ ነገር ክበላሾ ከሎ", // nieuw, nalezen
     'w.steekje': "ንእሽቶ ጌጋ ምግባር", // nieuw, nalezen
@@ -191,11 +191,11 @@ const t: CultureTranslation = {
     'w.puinruimen.lit': "ፍርስራስ ምጽራግ", // nieuw, nalezen
     's.oops.1': "ይቕሬታ፡ ንእሽቶ ጌጋ ገይረ።", // nieuw, nalezen
     's.oops.2': "መፍትሒ ንምርካብ ብሓባር ንዘራረብ።", // nieuw, nalezen
-    's.oops.3': "እዚ ኣይፍቀደለይን። ሽዑ ካብ ዝፍቀደለይ ንላዕሊ ይገብር።", // nieuw, nalezen
+    's.oops.3': "እዚ ባዕለይ ኣይውስኖን እየ። እዚ ካብ ዝፍቀደለይ ንላዕሊ ምኾነ።", // nieuw, nalezen
     'c.oops.q': "ጽቡቕ ኮይኑ ተወዲኡ። ንረስዖ!", // nieuw, nalezen
     'c.oops.a': "የቐንየለይ። ዝመጽእ ግዜ ዝያዳ ክጥንቀቕ እየ።", // nieuw, nalezen
     'c.oops': "ድሕሪ ጌጋ፡ «zand erover»", // nieuw, nalezen
-    'c.oops.b': { m: "ኩሉ ሰብ ኣብ ስራሕ ጌጋ ይገብር። ብቕጽበት ንገር፡ ይቕሬታ ድማ ሕተት። መብዛሕትኡ ግዜ እቲ መልሲ ምስላ እዩ፡ «Zand erover.»። እዚ ማለት፡ ይቕረ ተባሂሉ፡ ንረስዖ። «Een steekje laten vallen» ማለት፡ ንእሽቶ ጌጋ ምግባር። ኣብዚ ጌጋ ነውሪ ኣይኮነን። ምሕባኡ ዝኸፍአ እዩ።", f: "ኩሉ ሰብ ኣብ ስራሕ ጌጋ ይገብር። ብቕጽበት ንገሪ፡ ይቕሬታ ድማ ሕተቲ። መብዛሕትኡ ግዜ እቲ መልሲ ምስላ እዩ፡ «Zand erover.»። እዚ ማለት፡ ይቕረ ተባሂሉ፡ ንረስዖ። «Een steekje laten vallen» ማለት፡ ንእሽቶ ጌጋ ምግባር። ኣብዚ ጌጋ ነውሪ ኣይኮነን። ምሕባኡ ዝኸፍአ እዩ።", x: "ኩሉ ሰብ ኣብ ስራሕ ጌጋ ይገብር። ብቕጽበት ንገሩ፡ ይቕሬታ ድማ ሕተቱ። መብዛሕትኡ ግዜ እቲ መልሲ ምስላ እዩ፡ «Zand erover.»። እዚ ማለት፡ ይቕረ ተባሂሉ፡ ንረስዖ። «Een steekje laten vallen» ማለት፡ ንእሽቶ ጌጋ ምግባር። ኣብዚ ጌጋ ነውሪ ኣይኮነን። ምሕባኡ ዝኸፍአ እዩ።" }, // nieuw, nalezen
+    'c.oops.b': { m: "ኩሉ ሰብ ኣብ ስራሕ ጌጋ ይገብር። ብቕጽበት ንገር፡ ይቕሬታ ድማ ሕተት። መብዛሕትኡ ግዜ እቲ መልሲ ምስላ እዩ፡ «Zand erover.»። እዚ ማለት፡ ይቕረ ተባሂሉ፡ ንረስዖ። «Een steekje laten vallen» ማለት፡ ንእሽቶ ጌጋ ምግባር። ኣብዚ ብጌጋ ክትሓፍር ኣየድልየካን። ምሕባኡ ዝኸፍአ እዩ።", f: "ኩሉ ሰብ ኣብ ስራሕ ጌጋ ይገብር። ብቕጽበት ንገሪ፡ ይቕሬታ ድማ ሕተቲ። መብዛሕትኡ ግዜ እቲ መልሲ ምስላ እዩ፡ «Zand erover.»። እዚ ማለት፡ ይቕረ ተባሂሉ፡ ንረስዖ። «Een steekje laten vallen» ማለት፡ ንእሽቶ ጌጋ ምግባር። ኣብዚ ብጌጋ ክትሓፍሪ ኣየድልየክን። ምሕባኡ ዝኸፍአ እዩ።", x: "ኩሉ ሰብ ኣብ ስራሕ ጌጋ ይገብር። ብቕጽበት ንገሩ፡ ይቕሬታ ድማ ሕተቱ። መብዛሕትኡ ግዜ እቲ መልሲ ምስላ እዩ፡ «Zand erover.»። እዚ ማለት፡ ይቕረ ተባሂሉ፡ ንረስዖ። «Een steekje laten vallen» ማለት፡ ንእሽቶ ጌጋ ምግባር። ኣብዚ ብጌጋ ክትሓፍሩ ኣየድልየኩምን። ምሕባኡ ዝኸፍአ እዩ።" }, // nieuw, nalezen
     'c.oops.p': "ይቕሬታ፡ እዚ ናተይ ጌጋ ነይሩ።", // nieuw, nalezen
     'c.oops.s': { m: "ጌጋ ገይርካ ይቕሬታ ሓቲትካ። ተቖጻጻሪትካ ከምዚ ትብል፡ «Zand erover.»። እንታይ ማለታ እያ?", f: "ጌጋ ገይርኪ ይቕሬታ ሓቲትኪ። ተቖጻጻሪትኪ ከምዚ ትብል፡ «Zand erover.»። እንታይ ማለታ እያ?", x: "ጌጋ ገይርኩም ይቕሬታ ሓቲትኩም። ተቖጻጻሪትኩም ከምዚ ትብል፡ «Zand erover.»። እንታይ ማለታ እያ?" }, // nieuw, nalezen
     'c.oops.o1': "ይቕረ ተባሂሉ፡ ንረስዖ።", // nieuw, nalezen

@@ -353,7 +353,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "መሬት ተወዲኡ ድዩ ተሓቲቱ: እወ፡ ካልእ እንታይ ከም ዝተገብረ ድማ።", // nieuw, nalezen
     'c.happened.a.why': "መን ከም ዝረኣዮ ተሓቲቱ: ባዕሉ ርእዩ፡ ብቕጽበት ድማ ተሓቢሩ።", // nieuw, nalezen
-    'c.yesterday.a.why': "ኣበይ ከም ዝነበረ ተሓቲቱ: ሓሚሙ ነይሩ፡ ብግዜኡ ድማ ተደዊሉ።", // nieuw, nalezen
+    'c.yesterday.a.why': "ኣበይ ከም ዝነበረ ተሓቲቱ: ሓሚሙ ነይሩ፡ ኣብ ሰዓት ሸውዓተ ድማ ተደዊሉ።", // nieuw, nalezen
     'c.howwasit.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: ጽቡቕ፡ እንታይ ከም ዝተሰርሐ ድማ።", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "ስለምንታይ ከም ዝደወለ ተሓቲቱ: ከም ዝድንጒ፡ ምኽንያቱ ድማ።", // nieuw, nalezen
@@ -368,6 +368,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "ርግጸኛ ኣይኮነን: ቃል የለን፡ ግን ንተቖጻጻሪ ምሕታት።", // nieuw, nalezen
     'c.complaint.a.why': "ዝሓረቐ ዓሚል: ሕያዋይ ቃልን ተቖጻጻሪን።", // nieuw, nalezen
     'c.athome.a.why': "ክንደይ ከም ዝወስድ ተሓቲቱ: ኣስታት ሓደ ሰዓት፡ ጽፉፍ መወዳእታ ድማ።", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "ተመጊቦም እንተኾይኖም ተሓቲቱ: እወ፡ ገናዲ ድማ ተረጋጊጾም።", // nieuw, nalezen
+    'c.mucking.a.why': "ማዕጾታት ስለምንታይ ክፉታት ምዃኖም ተሓቲቱ: ምሕዋስ ጋዝ የውጽእ፡ ስለዚ ኣብ ደገ ምጽናሕ።", // nieuw, nalezen
+    'c.milking.a.why': "ኣየነይቲ ላም ተሓቲቱ: ቁጽራ፡ ጸባኣ ድማ ካብ ታንኪ ይርሕቕ።", // nieuw, nalezen
+    'c.farmhygiene.a.why': "ዓርኪ ክርኢ ይኽእል እንተኾይኑ ተሓቲቱ: ኣይፋል፡ ምኽንያቱ ድማ።", // nieuw, nalezen
+    'c.kennel.a.why': "ኣየናይ ከልቢ ተሓቲቱ: ስሙ፡ ኣየናይ ገመድ ከም ዝውሰድ ድማ።", // nieuw, nalezen
+    'c.animalsafe.a.why': "ክድረዝ ይኽእል እንተኾይኑ ተሓቲቱ: ዘይምግባሩ ይሓይሽ፡ ምኽንያቱ ድማ።", // nieuw, nalezen
+    'c.sickanimal.a.why': "እንታይ ከም ዝኾነ ተሓቲቱ: ዝተራእየ ነገር፡ ተጻሒፉ።", // nieuw, nalezen
+    'c.petowner.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: በሊዓ ተጻዊታ ድማ።", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "ቡን ተሓቲቱ: እወ፡ ብቕጽበት ሓድሽ ጀበና ድማ።", // nieuw, nalezen
+    'c.linen.a.why': "ስለምንታይ ተሓቲቱ: ርስሓት፡ እዚ ድማ ንጋሻ ኣይኮነን።", // nieuw, nalezen
+    'c.knock.a.why': "ደሓር ምምጻእ ተሓቲቱ: ብርግጽ፡ ኣብ ክንደይ ሰዓት ድማ።", // nieuw, nalezen
+    'c.lostfound.a.why': "ብዛዕባ ቻርጀር ተሓቲቱ: ኣየናይ ክፍሊ፡ ይረከብ ድማ።", // nieuw, nalezen
+    'c.campsite.a.why': "ብዛዕባ ጓሓፍ ተሓቲቱ: ኣበይ፡ ምስኡ ምኻድ ድማ።", // nieuw, nalezen
+    'c.themepark.a.why': "ሕጊ ክልወጥ ተሓቲቱ: ሕያዋይ ኣይፋል፡ ምኽንያቱ ድማ።", // nieuw, nalezen
+    'c.festival.a.why': "ብዘየገድስ ምእታው ተሓቲቱ: ውሳኔ ሰራሕተኛ ኣይኮነን፡ ናበይ ከም ዝኸይድ ድማ።", // nieuw, nalezen
+    'c.lostchild.a.why': "ዝተሻቐለ ወላዲ: ህድኣት፡ ሕቶ፡ ጸብጻብ ድማ።", // nieuw, nalezen
   },
 };
 

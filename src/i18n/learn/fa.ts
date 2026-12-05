@@ -352,7 +352,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "پرسیده‌اند کف زمین تمام شده یا نه: بله، و کار دیگری که کردی.", // nieuw, nalezen
     'c.happened.a.why': "پرسیده‌اند چه کسی دیده: تو، و قبلاً گزارشش داده‌ای.", // nieuw, nalezen
-    'c.yesterday.a.why': "پرسیده‌اند کجا بودی: مریض بودی، و به‌موقع زنگ زدی.", // nieuw, nalezen
+    'c.yesterday.a.why': "پرسیده‌اند کجا بودی: مریض بودی، و ساعت هفت زنگ زدی.", // nieuw, nalezen
     'c.howwasit.a.why': "پرسیده‌اند چطور پیش رفت: خوب، و کاری که کردید.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "پرسیده‌اند چرا زنگ می‌زنی: دیرتر می‌رسی، و دلیلش.", // nieuw, nalezen
@@ -367,6 +367,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "مطمئن نیستی: قول نمی‌دهی، اما از سرپرست می‌پرسی.", // nieuw, nalezen
     'c.complaint.a.why': "مشتری عصبانی: یک حرف مهربان، و سرپرست.", // nieuw, nalezen
     'c.athome.a.why': "پرسیده‌اند چقدر طول می‌کشد: حدود یک ساعت، و پایانی مرتب.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "پرسیده‌اند غذا داده‌ای: بله، و آبخوری‌ها هم بررسی شده.", // nieuw, nalezen
+    'c.mucking.a.why': "پرسیده‌اند چرا درها باز است: هم زدن کود گاز می‌دهد، پس بیرون بمان.", // nieuw, nalezen
+    'c.milking.a.why': "پرسیده‌اند کدام گاو: شماره‌اش، و اینکه شیرش بیرون می‌ماند.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "پرسیده‌اند دوستی می‌تواند نگاه کند: نه، و دلیلش.", // nieuw, nalezen
+    'c.kennel.a.why': "پرسیده‌اند کدام سگ: اسمش، و اینکه کدام قلاده را برداری.", // nieuw, nalezen
+    'c.animalsafe.a.why': "پرسیده‌اند می‌شود نوازشش کرد: بهتر است نه، و دلیلش.", // nieuw, nalezen
+    'c.sickanimal.a.why': "پرسیده‌اند چه شده: آنچه دیدی، و یادداشتش کرده‌ای.", // nieuw, nalezen
+    'c.petowner.a.why': "پرسیده‌اند چطور گذشت: غذا خورد و بازی کرد.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "پرسیده‌اند قهوه هست: بله، و فوراً یک قوری تازه.", // nieuw, nalezen
+    'c.linen.a.why': "پرسیده‌اند چرا: لکه دارد، و این برای مهمان نیست.", // nieuw, nalezen
+    'c.knock.a.why': "خواسته‌اند بعداً بیایی: البته، و چه ساعتی.", // nieuw, nalezen
+    'c.lostfound.a.why': "دربارهٔ شارژر پرسیده‌اند: کدام اتاق، و تحویلش می‌دهی.", // nieuw, nalezen
+    'c.campsite.a.why': "دربارهٔ زباله پرسیده‌اند: کجا، و همراهش می‌روی.", // nieuw, nalezen
+    'c.themepark.a.why': "خواسته‌اند قانون را کنار بگذاری: یک «نه» مؤدبانه، و دلیلش.", // nieuw, nalezen
+    'c.festival.a.why': "خواسته‌اند به هر حال وارد شوند: تصمیمش با تو نیست، و کجا بروند.", // nieuw, nalezen
+    'c.lostchild.a.why': "پدر یا مادری نگران: آرامش، یک سؤال، و خبر دادن.", // nieuw, nalezen
   },
 };
 

@@ -300,7 +300,7 @@ const PENDING_RECORDING = new Set<string>([
   'Zodat de chauffeur ons goed ziet.',
   // The four new lessons of 4 December 2026:
   'Ja. Ik ga jullie missen!',
-  'Dit lampje knippert. Ik stuur je een foto.',
+  'Er knippert een rood lampje. Ik stuur je een foto.',
   'Ja hoor. Wat moet ik nu eerst doen?',
   'Dank je. Volgende keer let ik beter op.',
   // "Klanten helpen" (u.customers, 4 December 2026):
@@ -308,6 +308,24 @@ const PENDING_RECORDING = new Set<string>([
   'Dat weet ik niet zeker. Ik vraag het even aan mijn leidinggevende.',
   'Wat vervelend. Ik haal mijn leidinggevende erbij.',
   'Ongeveer een uur. Daarna ruim ik alles netjes op.',
+  // Dieren (u.livestock and u.animalcare, 4 December 2026):
+  'Ja, en ik heb de drinkbakken gecontroleerd.',
+  'We gaan de mest mixen. Dan komt er gevaarlijk gas vrij. Blijf buiten.',
+  'Nummer 312. Haar melk gaat niet in de melktank.',
+  'Nee, dat mag niet. Zo komt er geen dierziekte binnen.',
+  'Max. Neem een korte riem, hij trekt hard.',
+  'Liever niet. Ze is bang en krabt snel.',
+  'Hij eet niet en ligt de hele dag stil. Ik heb het opgeschreven.',
+  'Goed. Ze heeft goed gegeten en veel gespeeld.',
+  // Hotel en recreatie (u.hotel and u.recreation, 4 December 2026):
+  'Ja, ik breng meteen een nieuwe koffiekan.',
+  'Er zit een vlek in. Dat geven we niet aan een gast.',
+  'Natuurlijk. Hoe laat past het u?',
+  'Die lag in kamer 12. Ik geef hem af bij de receptie.',
+  'Bij de ingang staan de containers. Ik loop even met u mee.',
+  'Nee, sorry. Het is voor zijn veiligheid.',
+  'Dat mag ik niet beslissen. Ga even naar de kassa bij de ingang.',
+  'Blijf rustig. Wat heeft hij aan? Ik meld het meteen.',
 ]);
 
 

@@ -185,7 +185,7 @@ export const KUN_TAAL: KunOnderwerp[] = [
   // Wat is er gebeurd? (4 December 2026): the past tense, two lines.
   onderwerp('u.past', 'Wat is er gebeurd?', [
     ['Ik kan zeggen wat ik gedaan heb.', 'A2', 'spreken', 'I can say what I have done.'],
-    ['Ik kan vertellen wat er gebeurd is.', 'A2', 'gesprekken', 'I can tell what has happened.'],
+    ['Ik kan vertellen wat er gebeurd is.', 'A2', 'gesprekken', 'I can tell someone what has happened.'],
   ]),
   onderwerp('u.online', 'Online op je werk', [
     ['Ik kan zeggen dat mijn wachtwoord niet werkt.', 'A2', 'gesprekken', 'I can say that my password does not work.'],
@@ -410,6 +410,24 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan een ouder vertellen hoe de dag ging.', 'A1', 'gesprekken', 'I can tell a parent how the day went.'],
     ['Ik kan vragen wie een kind komt ophalen.', 'A1', 'gesprekken', 'I can ask who is coming to pick up a child.'],
   ]),
+  // Werken met vee and Dierverzorging (4 December 2026, the new sector Dieren): two lines each.
+  onderwerp('u.livestock', 'Werken met vee', [
+    ['Ik kan zeggen dat een drinkbak kapot is.', 'A1', 'spreken', 'I can say that a drinking trough is broken.'],
+    ['Ik kan vragen welke koe medicijnen krijgt.', 'A1', 'gesprekken', 'I can ask which cow is getting medicine.'],
+  ]),
+  onderwerp('u.animalcare', 'Dierverzorging', [
+    ['Ik kan zeggen wat ik zie aan een ziek dier.', 'A1', 'spreken', 'I can say what I see in a sick animal.'],
+    ['Ik kan een eigenaar vertellen hoe het ging.', 'A1', 'gesprekken', 'I can tell an owner how it went.'],
+  ]),
+  // Hotel en recreatie (4 December 2026): two lines each.
+  onderwerp('u.hotel', 'Werken in een hotel', [
+    ['Ik kan een gast vragen wanneer ik de kamer doe.', 'A1', 'gesprekken', 'I can ask a guest when to do their room.'],
+    ['Ik kan zeggen waar ik iets gevonden heb.', 'A1', 'spreken', 'I can say where I found something.'],
+  ]),
+  onderwerp('u.recreation', 'Recreatie en evenementen', [
+    ['Ik kan een bezoeker vriendelijk uitleggen dat iets niet mag.', 'A1', 'gesprekken', 'I can kindly explain to a visitor that something is not allowed.'],
+    ['Ik kan zeggen wat een kind aanheeft.', 'A1', 'spreken', 'I can say what a child is wearing.'],
+  ]),
   // The second own units of Schoonmaak, Horeca, Zorg and Winkel (23 November 2026): two lines each.
   onderwerp('u.housekeeping', 'Sanitair, hotel en machines', [
     ['Ik kan zeggen dat een toilet verstopt is.', 'A1', 'spreken', 'I can say that a toilet is blocked.'],
@@ -586,6 +604,16 @@ export const KUN_REGELS: KunOnderwerp[] = [
   onderwerp('r.kinderopvang', 'Werken in de kinderopvang', [
     ['Ik kan een ouder vragen een formulier te tekenen.', '1F', 'gesprekken'],
     ['Ik kan opschrijven wat ik bij een kind zie.', '1F', 'schrijven'],
+  ]),
+  // Werken met dieren (4 december 2026, de sector Dieren).
+  onderwerp('r.dieren', 'Werken met dieren', [
+    ['Ik kan nee zeggen als iemand de mestkelder in wil.', '1F', 'gesprekken'],
+    ['Ik kan melden dat een dier ziek is.', '1F', 'spreken'],
+  ]),
+  // Werken in hotel en recreatie (4 december 2026, de sector Hotel en recreatie).
+  onderwerp('r.recreatie', 'Werken in hotel en recreatie', [
+    ['Ik kan zeggen dat ik nog geen instructie heb gehad.', '1F', 'gesprekken'],
+    ['Ik kan een gevonden ring afgeven bij de receptie.', '1F', 'spreken'],
   ]),
 ];
 

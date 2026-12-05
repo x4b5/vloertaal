@@ -77,6 +77,7 @@ export const ruleIcons: Readonly<Record<string, string>> = {
   '🥽': 'w.bril',
   '🛑': 'w.stop', // the red octagon with a raised hand
   '🚫': 'w.verboden', // the round "forbidden" sign
+  '🕳': 'w.mestkelder', // the manure pit (r.dieren, 4 December 2026): never go in
   '⚡': 'w.stroom', // a lightning bolt
   '⚙': 'w.machine', // a machine with a gear
   '🛠': 'w.gereedschap', // a toolbox with a hammer and a wrench

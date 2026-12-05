@@ -112,8 +112,9 @@ export default {
       `A${r * 0.82} ${r * 0.82} 0 0 1 ${x + r * 0.15} ${y - r}Z`;
     return (
       <g>
-        <circle cx="60" cy="63" r="48" fill={PAL.navyShade} />
-        <circle cx="60" cy="60" r="48" fill={PAL.navy} />
+        {/* The navy rim, for the dark card (docs/tekenstijl.md, 5 December 2026) */}
+        <circle cx="60" cy="63" r="48" fill={PAL.navyShade} stroke={PAL.navyRim} strokeWidth="2.6" />
+        <circle cx="60" cy="60" r="48" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" />
         <Shade color={PAL.yellowShade} opacity={0.9} at={[x + r * 0.5, y + r * 1.1, r * 0.9, r * 0.5]}>
           <path d={d} fill={PAL.yellow} />
         </Shade>
@@ -363,7 +364,8 @@ export default {
       {/* Hanger */}
       <path d="M60 26V20Q60 13 66 13Q71 13 71 18" fill="none" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
       <path d="M24 38L60 26L96 38" fill="none" stroke={PAL.wood} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-      {/* Jacket */}
+      {/* Jacket, with the navy rim for the dark card (docs/tekenstijl.md, 5 December 2026) */}
+      <path d="M46 32L26 38Q16 41 16 52V100Q16 104 20 104H100Q104 104 104 100V52Q104 41 94 38L74 32Z" fill="none" stroke={PAL.navyRim} strokeWidth="2.6" strokeLinejoin="round" />
       <Shade color={PAL.navyShade} opacity={1} at={[106, 70, 18, 46]}>
         <path d="M46 32L26 38Q16 41 16 52V100Q16 104 20 104H100Q104 104 104 100V52Q104 41 94 38L74 32Z" fill={PAL.navy} />
       </Shade>

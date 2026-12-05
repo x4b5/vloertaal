@@ -27,9 +27,11 @@ describe('the sector groups', () => {
       // Six groups since 23 November 2026 (the owner's table, at most 3 sectors in a group).
       ['Maken en verplaatsen', ['Productie', 'Voedingsindustrie', 'Logistiek']],
       ['Buiten werken', ['Groen', 'Tuinbouw', 'Afval en recycling']],
-      ['Zorg en kinderen', ['Zorg', 'Kinderopvang']],
+      // Dieren joined the care group on 4 December 2026 (the owner's choice).
+      ['Zorg, kinderen en dieren', ['Zorg', 'Kinderopvang', 'Dieren']],
       ['Service en veiligheid', ['Schoonmaak', 'Facilitair', 'Beveiliging']],
-      ['Winkel en horeca', ['Winkel', 'Horeca']],
+      // Hotel en recreatie joined the shop group on 4 December 2026 (the owner's choice).
+      ['Winkel, horeca en recreatie', ['Winkel', 'Horeca', 'Hotel en recreatie']],
     ]);
     expect(isSectorGroupId('build')).toBe(true);
     expect(isSectorGroupId('other')).toBe(false);

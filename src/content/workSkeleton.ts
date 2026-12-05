@@ -414,4 +414,28 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.complaint", title: "A customer complains" },
       { id: "l.athome", title: "At the customer's home" },
   ] },
+  { id: "u.livestock", title: "Working with livestock", titleNl: "Werken met vee", emoji: "🐄", color: "#7d6a2e", lessons: [
+      { id: "l.feeding", title: "Feeding the animals" },
+      { id: "l.mucking", title: "Cleaning out the stable" },
+      { id: "l.milking", title: "Milking" },
+      { id: "l.farmhygiene", title: "Clean in, clean out" },
+  ] },
+  { id: "u.animalcare", title: "Animal care", titleNl: "Dierverzorging", emoji: "🐕", color: "#a0612b", lessons: [
+      { id: "l.kennel", title: "Cages and kennels" },
+      { id: "l.animalsafe", title: "Safe with animals" },
+      { id: "l.sickanimal", title: "A sick animal" },
+      { id: "l.petowner", title: "The owner and the pet" },
+  ] },
+  { id: "u.hotel", title: "Working in a hotel", titleNl: "Werken in een hotel", emoji: "🏨", color: "#7a4d8a", lessons: [
+      { id: "l.buffet", title: "The breakfast buffet" },
+      { id: "l.linen", title: "The linen room" },
+      { id: "l.knock", title: "Knock first" },
+      { id: "l.lostfound", title: "Found something? Hand it in" },
+  ] },
+  { id: "u.recreation", title: "Campsite, park and events", titleNl: "Recreatie en evenementen", emoji: "🎡", color: "#2b7a8a", lessons: [
+      { id: "l.campsite", title: "At the campsite" },
+      { id: "l.themepark", title: "At the attraction" },
+      { id: "l.festival", title: "At a festival" },
+      { id: "l.lostchild", title: "A child is lost" },
+  ] },
 ];

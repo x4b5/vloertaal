@@ -198,6 +198,16 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "Pot să arăt drumul unui vizitator.", // nieuw, nalezen
     'kjn.u.customers.2': "Pot să reacționez calm când un client se plânge.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "Pot să spun că o adăpătoare e stricată.", // nieuw, nalezen
+    'kjn.u.livestock.2': "Pot să întreb care vacă primește medicamente.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "Pot să spun ce văd la un animal bolnav.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "Pot să-i spun unui stăpân cum a fost.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'kjn.u.hotel.1': "Pot să întreb un oaspete când să-i fac camera.", // nieuw, nalezen
+    'kjn.u.hotel.2': "Pot să spun unde am găsit ceva.", // nieuw, nalezen
+    'kjn.u.recreation.1': "Pot să-i explic frumos unui vizitator că ceva nu e voie.", // nieuw, nalezen
+    'kjn.u.recreation.2': "Pot să spun ce poartă un copil.", // nieuw, nalezen
   },
 };
 

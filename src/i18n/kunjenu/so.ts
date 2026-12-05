@@ -195,6 +195,16 @@ const t: CultureTranslation = {
     // "Klanten helpen" (u.customers, 4 December 2026).
     'kjn.u.customers.1': "Waan tusi karaa booqde jidka.", // nieuw, nalezen
     'kjn.u.customers.2': "Si deggan ayaan uga jawaabi karaa marka macmiil cabanayo.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'kjn.u.livestock.1': "Waan sheegi karaa in berkedda biyuhu jaban tahay.", // nieuw, nalezen
+    'kjn.u.livestock.2': "Waan weydiin karaa sacdee daawo qaadanaysa.", // nieuw, nalezen
+    'kjn.u.animalcare.1': "Waan sheegi karaa waxa aan ku arko xayawaan buka.", // nieuw, nalezen
+    'kjn.u.animalcare.2': "Milkiile waan u sheegi karaa sida ay ahayd.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'kjn.u.hotel.1': "Waan weydiin karaa marti goorta aan qolkiisa nadiifiyo.", // nieuw, nalezen
+    'kjn.u.hotel.2': "Waan sheegi karaa meesha aan wax ka helay.", // nieuw, nalezen
+    'kjn.u.recreation.1': "Booqde waan si edeb leh ugu sharxi karaa in wax aan la oggolayn.", // nieuw, nalezen
+    'kjn.u.recreation.2': "Waan sheegi karaa waxa ilmo xiran yahay.", // nieuw, nalezen
   },
 };
 export default t;

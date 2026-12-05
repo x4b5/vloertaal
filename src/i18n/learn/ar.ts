@@ -353,7 +353,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "السؤال هل الأرضية جاهزة: نعم، وما تمّ أيضاً.", // nieuw, nalezen
     'c.happened.a.why': "السؤال مَن رأى ذلك: أنا، والإبلاغ تمّ بالفعل.", // nieuw, nalezen
-    'c.yesterday.a.why': "السؤال عن الغياب أمس: مرض، مع اتصال في الوقت المناسب.", // nieuw, nalezen
+    'c.yesterday.a.why': "السؤال عن الغياب أمس: مرض، مع اتصال في الساعة السابعة.", // nieuw, nalezen
     'c.howwasit.a.why': "السؤال كيف سار العمل: جيداً، وما تمّ فعله.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "السؤال عن سبب الاتصال: تأخير، مع ذكر السبب.", // nieuw, nalezen
@@ -368,6 +368,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "عدم التأكد: لا وعد، بل سؤال المشرف.", // nieuw, nalezen
     'c.complaint.a.why': "زبون غاضب: كلمة لطيفة، والمشرف.", // nieuw, nalezen
     'c.athome.a.why': "سؤال عن المدة: ساعة تقريباً، وترتيب في النهاية.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "السؤال عن الإطعام: نعم، وفحص الأحواض أيضاً.", // nieuw, nalezen
+    'c.mucking.a.why': "السؤال عن الأبواب المفتوحة: الخلط يُخرج غازاً، لذلك البقاء في الخارج.", // nieuw, nalezen
+    'c.milking.a.why': "السؤال عن البقرة: الرقم، وحليبها يبقى خارج الخزان.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "السؤال إن كان الصديق يستطيع أن ينظر: لا، والسبب.", // nieuw, nalezen
+    'c.kennel.a.why': "السؤال عن الكلب: الاسم، وأي رسن يؤخذ.", // nieuw, nalezen
+    'c.animalsafe.a.why': "السؤال عن المسح على القطة: الأفضل لا، والسبب.", // nieuw, nalezen
+    'c.sickanimal.a.why': "السؤال عمّا به: ما تمّت ملاحظته، مكتوباً.", // nieuw, nalezen
+    'c.petowner.a.why': "السؤال كيف كان الحال: أكلت ولعبت.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "السؤال عن القهوة: نعم، وإبريق جديد فوراً.", // nieuw, nalezen
+    'c.linen.a.why': "السؤال عن السبب: بقعة، وهذا ليس لضيف.", // nieuw, nalezen
+    'c.knock.a.why': "طلب الرجوع لاحقاً: طبعاً، وفي أي ساعة.", // nieuw, nalezen
+    'c.lostfound.a.why': "السؤال عن الشاحن: أي غرفة، والتسليم.", // nieuw, nalezen
+    'c.campsite.a.why': "السؤال عن القمامة: أين، والمشي مع الضيف.", // nieuw, nalezen
+    'c.themepark.a.why': "طلب كسر القاعدة: رفض لطيف، والسبب.", // nieuw, nalezen
+    'c.festival.a.why': "طلب الدخول رغم ذلك: القرار ليس للموظف، وإلى أين يذهب.", // nieuw, nalezen
+    'c.lostchild.a.why': "والد قلق: هدوء، وسؤال، وتبليغ.", // nieuw, nalezen
   },
 };
 

@@ -10,7 +10,8 @@ En wie een regel niet snapt, mag vragen waarom.
 
 ## Het idee in één plaatje: drie volgordes
 
-De vier woorden betekenen bijna hetzelfde, maar het werkwoord staat steeds op een andere plek.
+Met alle vier geef je een reden: *want* en *omdat* zeggen de oorzaak, *daarom* het gevolg, *zodat* het
+doel. En het werkwoord staat steeds op een andere plek.
 
 ```
 want     Ik ben te laat,  want   ik  heb  een lekke band.      → gewoon: werkwoord op plek 2
@@ -37,6 +38,18 @@ heeft een reden, het probleem én wat je deed melden, en: vragen waarom mag.
 
 Het onderwerp staat na "Wat is er gebeurd?", achteraan de basisonderwerpen, zodat de volgorde van
 bestaande cursussen niet verandert.
+
+## Kwaliteitsronde (4 december 2026)
+
+Een onafhankelijke review vond geen fouten in de woordvolgorde na *want*, *omdat*, *daarom* en
+*zodat*. Verbeterd:
+
+- *Wat is de bedoeling hiervan?* kan boos klinken; nu: *Wat is de bedoeling van die regel?*
+- *Daarom neem ik even pauze* is nu *Daarom vraag ik om een korte pauze* (je neemt niet zomaar pauze).
+- De tipzin bij "Een regel heeft een reden" is een gewone zin met *omdat* (*We lopen hier rustig,
+  omdat het glad is.*), en de tipzin bij "Mag ik vragen waarom?" past nu bij de situatie (*Mag ik
+  vragen waarom dat zo moet?*).
+- De uitleg hierboven zegt nu wat de vier woorden doen (oorzaak, gevolg, doel).
 
 ## Nog te doen
 

@@ -53,7 +53,7 @@ tweede helft van het pad. De woorden zijn dan bekend. "Woorden" telt alleen de g
 | 9 | `g.garage.proefrit` | Garage | De proefrit | `u.garage` | Henk, leerling | 29 | midden | ⚖️ |
 | 10 | `g.productie.storing` | Productie | Storing aan de band | `u.factory` | Henk, leerling | 35 | midden | ⚖️ |
 | 11 | `g.productie.etiket` | Productie | Het etiket klopt niet | `u.factory` | Jada, Bram | 34 | zacht |  |
-| 12 | `g.productie.dienst` | Productie | Je dienst aan band twee | `u.numbers` | Henk, leerling | 36 | midden |  |
+| 12 | `g.productie.dienst` | Productie | Je dienst aan band twee | `u.factory` | Henk, leerling | 36 | midden |  |
 | 13 | `g.logistiek.heftruck` | Logistiek | De heftruck komt eraan | `u.warehouse` | Jada, leerling | 29 | midden | ⚖️ |
 | 14 | `g.logistiek.scanner` | Logistiek | Waar is de scanner? | `u.warehouse` | Bram, Jada | 33 | zacht |  |
 | 15 | `g.logistiek.extra` | Logistiek | Een extra dienst | `u.warehouse` | Henk, leerling | 30 | zacht |  |
@@ -90,6 +90,12 @@ tweede helft van het pad. De woorden zijn dan bekend. "Woorden" telt alleen de g
 | 46 | `g.kinderopvang.ophalen` | Kinderopvang | Wie haalt Sem op? | `u.daycare` | Jada, leerling | 32 | zacht | ⚖️ |
 | 47 | `g.kinderopvang.slapen` | Kinderopvang | Slaapt Mila al? | `u.toddlers` | Jada, leerling | 27 | zacht |  |
 | 48 | `g.kinderopvang.bult` | Kinderopvang | Bo is gevallen | `u.daycare` | Jada, leerling | 30 | midden |  |
+| 49 | `g.dieren.mestgas` | Dieren | We mixen de mest | `u.livestock` | Henk, leerling | 35 | midden | ⚖️ |
+| 50 | `g.dieren.koe` | Dieren | Koe 312 krijgt medicijnen | `u.livestock` | Jada, leerling | 33 | zacht |  |
+| 51 | `g.dieren.hond` | Dieren | Max moet nog uit | `u.animalcare` | Henk, leerling | 31 | midden |  |
+| 52 | `g.recreatie.ontbijt` | Hotel en recreatie | Het roerei is bijna op | `u.hotel` | Henk, leerling | 33 | midden |  |
+| 53 | `g.recreatie.beugel` | Hotel en recreatie | Kijk bij elk kind naar de beugel | `u.recreation` | Jada, leerling | 40 | midden | ⚖️ |
+| 54 | `g.recreatie.kind` | Hotel en recreatie | Een jongen is kwijt | `u.recreation` | Henk, leerling | 34 | midden |  |
 
 ## De scènes
 
@@ -280,7 +286,7 @@ Na `u.factory`. Geluid (zacht, -24 dB): Productiehal: een lopende band, een mach
 
 #### 12. Je dienst aan band twee · `g.productie.dienst`
 
-Na `u.numbers`. Geluid (midden, -18 dB): Fabriekshal: machines draaien, af en toe sist een pers.
+Na `u.factory`. Geluid (midden, -18 dB): Fabriekshal: machines draaien, af en toe sist een pers.
 
 | Clip | Stem | Tekst |
 |---|---|---|
@@ -904,6 +910,106 @@ Na `u.daycare`. Geluid (midden, -18 dB): Een speelplaats: kinderen roepen, een s
 - **Wat doe je op de bult?** Wat water. · Wat zeep. · **Wat ijs.** ✔  
   Uitleg: IJs op een bult helpt tegen de pijn. *(Ice on a bump helps against the pain.)*
 
+### Dieren
+
+#### 49. We mixen de mest ⚖️ · `g.dieren.mestgas`
+
+Na `u.livestock`. Geluid (midden, -18 dB): Een koeienstal: koeien loeien zacht, een trekker draait buiten, een grote ventilator zoemt.
+
+| Clip | Stem | Tekst |
+|---|---|---|
+| `g.dieren.mestgas.1` | Henk (Daniel) | We gaan zo de mest mixen. |
+| `g.dieren.mestgas.2` | Henk (Daniel) | Doe alle deuren van de stal open. En ga dan naar buiten. |
+| `g.dieren.mestgas.3` | Leerling (Thijmen én Ariël) | Hoe lang moet ik buiten blijven? |
+| `g.dieren.mestgas.4` | Henk (Daniel) | Tot twaalf uur. Ga nooit in de stal als we mixen. |
+
+- **Wat doe je eerst?** **Je doet de deuren open.** ✔ · Je mest eerst de stal uit. · Je gaat naar de kalveren.  
+  Uitleg: Henk zegt: doe alle deuren van de stal open. *(Henk says: open all the doors of the stable.)*
+- **Tot hoe laat blijf je buiten?** Tot tien uur. · Tot half twaalf. · **Tot twaalf uur.** ✔  
+  Uitleg: Henk zegt: tot twaalf uur. *(Henk says: until twelve o’clock.)*
+
+#### 50. Koe 312 krijgt medicijnen · `g.dieren.koe`
+
+Na `u.livestock`. Geluid (zacht, -24 dB): Een melkstal: een melkmachine pompt, een koe loeit, water spat op de vloer.
+
+| Clip | Stem | Tekst |
+|---|---|---|
+| `g.dieren.koe.1` | Jada (Noa) | Koe 312 krijgt medicijnen. Ze heeft een rode band. |
+| `g.dieren.koe.2` | Jada (Noa) | Haar melk gaat niet in de melktank. Doe die in de emmer. |
+| `g.dieren.koe.3` | Leerling (Thijmen én Ariël) | Oké. Tot wanneer? |
+| `g.dieren.koe.4` | Jada (Noa) | Tot vrijdag. Kijk ook altijd even naar het oormerk. |
+
+- **Wat heeft koe 312?** Een groene band. · **Een rode band.** ✔ · Een blauwe band.  
+  Uitleg: Jada zegt: ze heeft een rode band. *(Jada says: she has a red band.)*
+- **Waar mag haar melk niet in?** **In de melktank.** ✔ · In de grote emmer. · In de fles.  
+  Uitleg: Haar melk mag niet in de melktank. *(Her milk may not go into the milk tank.)*
+
+#### 51. Max moet nog uit · `g.dieren.hond`
+
+Na `u.animalcare`. Geluid (midden, -18 dB): Een dierenpension: honden blaffen ver weg, een hek gaat open, een riem rammelt.
+
+| Clip | Stem | Tekst |
+|---|---|---|
+| `g.dieren.hond.1` | Henk (Daniel) | Max moet nog uit. Neem de korte riem, hij trekt hard. |
+| `g.dieren.hond.2` | Henk (Daniel) | En doe de deur goed dicht achter je. |
+| `g.dieren.hond.3` | Leerling (Thijmen én Ariël) | Moet hij een muilkorf om? |
+| `g.dieren.hond.4` | Henk (Daniel) | Ja. Hij bijt als hij bang is. |
+
+- **Welke riem neem je?** De groene riem. · **De korte riem.** ✔ · De rode riem.  
+  Uitleg: Henk zegt: neem de korte riem. *(Henk says: take the short lead.)*
+- **Waarom moet Max een muilkorf om?** **Hij bijt.** ✔ · Hij trekt. · Hij eet.  
+  Uitleg: Henk zegt: hij bijt als hij bang is. *(Henk says: he bites when he is scared.)*
+
+### Hotel en recreatie
+
+#### 52. Het roerei is bijna op · `g.recreatie.ontbijt`
+
+Na `u.hotel`. Geluid (midden, -18 dB): Een ontbijtzaal in een hotel: borden en bestek tikken, gasten praten zacht, een koffiemachine sist.
+
+| Clip | Stem | Tekst |
+|---|---|---|
+| `g.recreatie.ontbijt.1` | Henk (Daniel) | Het roerei is bijna op. Wil jij nieuw roerei halen in de keuken? |
+| `g.recreatie.ontbijt.2` | Henk (Daniel) | En zet een nieuwe koffiekan bij het raam. |
+| `g.recreatie.ontbijt.3` | Leerling (Thijmen én Ariël) | Hoe laat sluit het buffet? |
+| `g.recreatie.ontbijt.4` | Henk (Daniel) | Om half elf. Daarna ruimen we samen af. |
+
+- **Wat haal je in de keuken?** Een nieuw servet. · **Nieuw roerei.** ✔ · Nieuwe melk.  
+  Uitleg: Henk zegt: het roerei is bijna op. *(Henk says: the scrambled eggs are almost finished.)*
+- **Hoe laat sluit het buffet?** Om tien uur. · **Om half elf.** ✔ · Om elf uur.  
+  Uitleg: Henk zegt: om half elf. *(Henk says: at half past ten.)*
+
+#### 53. Kijk bij elk kind naar de beugel ⚖️ · `g.recreatie.beugel`
+
+Na `u.recreation`. Geluid (midden, -18 dB): Een pretpark: een achtbaan dendert voorbij, kinderen gillen en lachen, een bel gaat.
+
+| Clip | Stem | Tekst |
+|---|---|---|
+| `g.recreatie.beugel.1` | Jada (Noa) | Vandaag sta jij bij de grote attractie. |
+| `g.recreatie.beugel.2` | Jada (Noa) | Kijk bij elk kind naar de beugel. Trek eraan. Zit hij vast? Dan is het goed. |
+| `g.recreatie.beugel.3` | Leerling (Thijmen én Ariël) | En als een kind te klein is? |
+| `g.recreatie.beugel.4` | Jada (Noa) | Dan mag het er niet in. Ook niet met een ouder erbij. |
+
+- **Waar sta je vandaag?** Bij de draaimolen. · **Bij de grote attractie.** ✔ · Bij de kleine attractie.  
+  Uitleg: Jada zegt: vandaag sta jij bij de grote attractie. *(Jada says: today you are at the big ride.)*
+- **Mag een kind dat te klein is erin, met een ouder?** Ja, met een ouder mag het. · **Nee, dan mag het niet.** ✔ · Ja, als het stil zit.  
+  Uitleg: Jada zegt: ook niet met een ouder erbij. *(Jada says: not with a parent either.)*
+
+#### 54. Een jongen is kwijt · `g.recreatie.kind`
+
+Na `u.recreation`. Geluid (midden, -18 dB): Een portofoon kraakt, op de achtergrond een drukke camping met kinderen en muziek.
+
+| Clip | Stem | Tekst |
+|---|---|---|
+| `g.recreatie.kind.1` | Henk (Daniel) | Er is een jongen kwijt. Hij is vijf jaar. |
+| `g.recreatie.kind.2` | Henk (Daniel) | Hij heeft een rode jas en een blauwe pet. |
+| `g.recreatie.kind.3` | Leerling (Thijmen én Ariël) | Waar moet ik hem naartoe brengen? |
+| `g.recreatie.kind.4` | Henk (Daniel) | Naar het ontmoetingspunt bij de ingang. Zijn moeder wacht daar. |
+
+- **Wat heeft de jongen aan?** Een blauwe jas en een rode pet. · **Een rode jas en een blauwe pet.** ✔ · Een rode jas en een rode pet.  
+  Uitleg: Henk zegt: een rode jas en een blauwe pet. *(Henk says: a red coat and a blue cap.)*
+- **Waar breng je hem naartoe?** Naar de receptie. · **Naar het ontmoetingspunt.** ✔ · Naar de parkeerplaats.  
+  Uitleg: Henk zegt: naar het ontmoetingspunt bij de ingang. *(Henk says: to the meeting point by the entrance.)*
+
 ## Zo maak je het met ElevenLabs
 
 ### 1. De stemmen (het bestaande opnamescript)
@@ -970,7 +1076,7 @@ ffmpeg -y -i beurt1.mp3 -i beurt2.mp3 -i beurt3.mp3 -stream_loop -1 -i geluid.mp
 (`-stream_loop -1` herhaalt het geluid; `amix ... duration=first` stopt als de stem klaar is;
 `areverse,afade,areverse` is de uitfade. Nodig: ffmpeg 4.4 of nieuwer.) Getest met ffmpeg 6.1.
 
-Alle 48 scènes in één keer, met de goede bestanden en het goede niveau per scène:
+Alle 54 scènes in één keer, met de goede bestanden en het goede niveau per scène:
 
 ```sh
 npm run scenes:lines -- --mix         # schrijft public/audio/scene-mix.sh

@@ -101,6 +101,11 @@ export const unitIcons: Record<string, string> = {
   // Waarom? Een reden geven (4 December 2026): the light bulb of "snappen".
   'u.reason': 'w.snappen',
   'u.customers': 'w.wegwijzen',
+  // Dieren (4 December 2026; placeholder drawings for now).
+  'u.livestock': 'w.koe',
+  'u.hotel': 'w.sleutelkaart',
+  'u.recreation': 'w.attractie',
+  'u.animalcare': 'w.hond',
   // Veiligheid op het werk (23 November 2026; a placeholder drawing for now).
   'u.safework': 'w.hoogspanning',
 };
@@ -147,6 +152,8 @@ export const rulesUnitIcons: Record<string, string> = {
   'r.voeding': 'w.hygienesluis',
   'r.afval': 'w.vuilniswagen',
   'r.kinderopvang': 'w.knuffel',
+  'r.dieren': 'w.koe',
+  'r.recreatie': 'w.attractie',
 };
 
 /** A unit's drawn icon in either track (a Belgian rules unit: its Dutch twin's), or '' (then its emoji). */

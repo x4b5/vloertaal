@@ -351,7 +351,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Te preguntan si el suelo está hecho: sí, y qué más has hecho.", // nieuw, nalezen
     'c.happened.a.why': "Te preguntan quién lo ha visto: tú, y ya lo has avisado.", // nieuw, nalezen
-    'c.yesterday.a.why': { m: "Te preguntan dónde estabas: enfermo, y llamaste a tiempo.", f: "Te preguntan dónde estabas: enferma, y llamaste a tiempo.", x: "Te preguntan dónde estabas: no te encontrabas bien, y llamaste a tiempo." }, // nieuw, nalezen
+    'c.yesterday.a.why': { m: "Te preguntan dónde estabas: enfermo, y llamaste a las siete.", f: "Te preguntan dónde estabas: enferma, y llamaste a las siete.", x: "Te preguntan dónde estabas: no te encontrabas bien, y llamaste a las siete." }, // nieuw, nalezen
     'c.howwasit.a.why': "Te preguntan cómo ha ido: bien, y lo que habéis hecho.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Te preguntan por qué llamas: llegas más tarde, y el motivo.", // nieuw, nalezen
@@ -366,6 +366,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Tienes dudas: no prometes nada, pero preguntas a tu encargado.", // nieuw, nalezen
     'c.complaint.a.why': "Un cliente enfadado: unas palabras amables, y el encargado.", // nieuw, nalezen
     'c.athome.a.why': "Te preguntan cuánto falta: más o menos una hora, y todo recogido al final.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Te preguntan si ya les has dado de comer: sí, y los bebederos revisados.", // nieuw, nalezen
+    'c.mucking.a.why': "Te preguntan por qué están abiertas las puertas: al mezclar sale gas, así que quédate fuera.", // nieuw, nalezen
+    'c.milking.a.why': "Te preguntan qué vaca: el número, y su leche se queda fuera.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Te preguntan si un amigo puede mirar: no, y por qué.", // nieuw, nalezen
+    'c.kennel.a.why': "Te preguntan qué perro: el nombre, y qué correa usar.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Te preguntan si se puede acariciar: mejor no, y por qué.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Te preguntan qué le pasa: lo que has visto, y apuntado.", // nieuw, nalezen
+    'c.petowner.a.why': "Te preguntan cómo ha ido: ha comido y ha jugado.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Te preguntan por el café: sí, y enseguida una cafetera nueva.", // nieuw, nalezen
+    'c.linen.a.why': "Te preguntan por qué: una mancha, y eso no es para un huésped.", // nieuw, nalezen
+    'c.knock.a.why': "Te piden volver más tarde: claro, y a qué hora.", // nieuw, nalezen
+    'c.lostfound.a.why': "Te preguntan por el cargador: de qué habitación, y entregado.", // nieuw, nalezen
+    'c.campsite.a.why': "Te preguntan por la basura: dónde, y lo acompañas.", // nieuw, nalezen
+    'c.themepark.a.why': "Te piden saltarse la norma: un no amable, y por qué.", // nieuw, nalezen
+    'c.festival.a.why': "Te piden entrar de todos modos: no lo decides tú, y adónde ir.", // nieuw, nalezen
+    'c.lostchild.a.why': "Un padre preocupado: calma, una pregunta y un aviso.", // nieuw, nalezen
   },
 };
 

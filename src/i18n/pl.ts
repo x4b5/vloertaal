@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Budownictwo',
     sectorProduction: 'Produkcja',
     sectorCare: 'Opieka',
-    sectorHospitality: 'Gastronomia i hotele',
+    sectorHospitality: 'Restauracje i kawiarnie', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'Sklep i supermarket', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Sprzątanie',
     sectorHorticulture: 'Ogrodnictwo', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -292,8 +292,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'Włączone',
     settingOff: 'Wyłączone',
     sectorGroupMake: 'Produkcja i transport',
-    sectorGroupCare: "Opieka i dzieci", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupShop: 'Handel i gastronomia', // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "Opieka, dzieci i zwierzęta", // nieuw, nalezen
+    sectorGroupShop: 'Handel, gastronomia i rekreacja', // nieuw, nalezen
     sectorGroupBuild: 'Budownictwo i technika', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Głos kobiety',
     voiceMan: 'Głos mężczyzny',
@@ -485,6 +485,7 @@ const lang: HelpLanguageSource = {
     keptNofM: 'Słowa sprzed 2 tygodni lub dawniej: pamiętasz jeszcze {n} z {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Czasownik stoi na miejscu 2.', // nieuw, nalezen // nagelezen AI 28 nov
     pastRule: 'Gotowe: heb lub ben na miejscu 2, czasownik na końcu.', // nieuw, nalezen
+    pastRuleBen: 'Ben przy czasownikach iść, przyjść i zacząć (gaan, komen, beginnen) oraz gdy zmieniasz miejsce.', // nieuw, nalezen
     playPoints: 'Punkty', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Wszystkie twoje punkty', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Nastrój', // nieuw, nalezen // nagelezen AI 28 nov
@@ -494,6 +495,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Usługi i ochrona", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Praca na zewnątrz", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Opieka nad dziećmi", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "Zwierzęta i hodowla", // nieuw, nalezen
+    sectorRecreation: "Hotel i rekreacja", // nieuw, nalezen
     sectorWaste: "Odpady i recykling", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Przemysł spożywczy", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Ochrona", // nieuw, nalezen // nagelezen AI 28 nov

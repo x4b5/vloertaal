@@ -17,7 +17,10 @@ import { workUnits } from './work';
  * gebeurd?" (4 December 2026; translated the same day). And the four lessons of "Waarom? Een reden
  * geven" (4 December 2026; translated the same day). And the four new lessons of 4 December 2026
  * in existing units (laatste werkdag, foto, two lessons of sayings; translated the same day). And
- * the four lessons of "Klanten helpen" (4 December 2026; translated the same day).
+ * the four lessons of "Klanten helpen" (4 December 2026; translated the same day). And the eight
+ * lessons of the sector Dieren, u.livestock and u.animalcare (4 December 2026; translated the same day).
+ * And the eight lessons of the sector Hotel en recreatie, u.hotel and u.recreation (4 December 2026;
+ * translated the same day).
  */
 export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
 

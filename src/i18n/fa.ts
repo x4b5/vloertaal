@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'ساختمان‌سازی',
     sectorProduction: 'تولید',
     sectorCare: 'مراقبت و پرستاری',
-    sectorHospitality: 'رستوران و هتل',
+    sectorHospitality: 'رستوران و کافه', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'فروشگاه و سوپرمارکت', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'نظافت',
     sectorHorticulture: 'باغبانی و گلخانه', // nagelezen (2e lezing)
@@ -292,8 +292,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'روشن',
     settingOff: 'خاموش',
     sectorGroupMake: 'ساخت و جابه‌جایی',
-    sectorGroupCare: "مراقبت و کودکان", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupShop: 'فروشگاه و رستوران', // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "مراقبت، کودکان و حیوانات", // nieuw, nalezen
+    sectorGroupShop: 'فروشگاه، رستوران و تفریح', // nieuw, nalezen
     sectorGroupBuild: 'ساختمان و فنی', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'صدای زن',
     voiceMan: 'صدای مرد',
@@ -484,6 +484,7 @@ const lang: HelpLanguageSource = {
     keptNofM: 'واژه‌های دو هفته پیش یا قدیمی‌تر: هنوز {n} از {m} را بلد بودید.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'فعل در جای دوم است.', // nieuw, nalezen // nagelezen AI 28 nov
     pastRule: 'تمام شده: heb یا ben در جای دوم، فعل در آخر.', // nieuw, nalezen
+    pastRuleBen: 'ben با رفتن، آمدن و شروع کردن (gaan, komen, beginnen)، و وقتی به جای دیگری می‌روید.', // nieuw, nalezen
     playPoints: 'امتیاز', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'همهٔ امتیازهای شما', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'حال‌وهوا', // nieuw, nalezen // nagelezen AI 28 nov
@@ -493,6 +494,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "خدمات و نگهبانی", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "کار در فضای باز", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "مهدکودک", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "حیوانات و دام", // nieuw, nalezen
+    sectorRecreation: "هتل و تفریح", // nieuw, nalezen
     sectorWaste: "زباله و بازیافت", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "صنایع غذایی", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "نگهبانی و حراست", // nieuw, nalezen // nagelezen AI 28 nov

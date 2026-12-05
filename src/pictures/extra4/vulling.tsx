@@ -12,8 +12,8 @@ export default {
   // then the sparkle appears (once: the hole is filled).
   'w.vulling': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d={TOOTH} fill={PAL.mist} transform="translate(2.5 3)" />
-      <Shade color={PAL.paperShade} opacity={1} at={[100, 56, 20, 56]}>
+      <path d={TOOTH} fill={PAL.silverShade} transform="translate(2.5 3)" />
+      <Shade color={PAL.mist} opacity={1} at={[100, 56, 20, 56]}>
         <path d={TOOTH} fill={PAL.paper} />
       </Shade>
       {/* The hole, under the patch: seen only before the patch is in */}

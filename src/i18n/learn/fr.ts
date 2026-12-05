@@ -351,7 +351,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "On demande si le sol est fait : oui, et ce que tu as fait d’autre.", // nieuw, nalezen
     'c.happened.a.why': "On demande qui l’a vu : toi, et tu l’as déjà signalé.", // nieuw, nalezen
-    'c.yesterday.a.why': "On demande où tu étais : malade, et tu as appelé à temps.", // nieuw, nalezen
+    'c.yesterday.a.why': "On demande où tu étais : malade, et tu as appelé à sept heures.", // nieuw, nalezen
     'c.howwasit.a.why': "On demande comment ça s’est passé : bien, et ce que vous avez fait.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "On te demande pourquoi tu appelles : tu as du retard, et la raison.", // nieuw, nalezen
@@ -366,6 +366,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Un doute : pas de promesse, mais tu demandes au responsable.", // nieuw, nalezen
     'c.complaint.a.why': "Un client en colère : un mot gentil, et le responsable.", // nieuw, nalezen
     'c.athome.a.why': "On te demande combien de temps : environ une heure, et tout bien rangé à la fin.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "On te demande s’ils ont mangé : oui, et les abreuvoirs vérifiés.", // nieuw, nalezen
+    'c.mucking.a.why': "On te demande pourquoi les portes sont ouvertes : mélanger dégage du gaz, alors reste dehors.", // nieuw, nalezen
+    'c.milking.a.why': "On te demande quelle vache : le numéro, et son lait reste à part.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "On te demande si un ami peut regarder : non, et pourquoi.", // nieuw, nalezen
+    'c.kennel.a.why': "On te demande quel chien : le nom, et quelle laisse prendre.", // nieuw, nalezen
+    'c.animalsafe.a.why': "On te demande si on peut le caresser : mieux vaut pas, et pourquoi.", // nieuw, nalezen
+    'c.sickanimal.a.why': "On te demande ce qui ne va pas : ce que tu as vu, et noté.", // nieuw, nalezen
+    'c.petowner.a.why': "On te demande comment ça s’est passé : elle a mangé et joué.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "On te demande du café : oui, et tout de suite une nouvelle cafetière.", // nieuw, nalezen
+    'c.linen.a.why': "On te demande pourquoi : une tache, et ce n’est pas pour un client.", // nieuw, nalezen
+    'c.knock.a.why': "On te demande de revenir plus tard : bien sûr, et à quelle heure.", // nieuw, nalezen
+    'c.lostfound.a.why': "Une question sur le chargeur : quelle chambre, et remis à la réception.", // nieuw, nalezen
+    'c.campsite.a.why': "Une question sur les déchets : où, et tu accompagnes le client.", // nieuw, nalezen
+    'c.themepark.a.why': "On te demande une exception : un non gentil, et pourquoi.", // nieuw, nalezen
+    'c.festival.a.why': "On veut entrer quand même : ce n’est pas à toi de décider, et où aller.", // nieuw, nalezen
+    'c.lostchild.a.why': "Un parent inquiet : du calme, une question et un signalement.", // nieuw, nalezen
   },
 };
 

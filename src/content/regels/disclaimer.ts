@@ -161,6 +161,11 @@ export const ruleAdvice: Record<string, 'advice' | 'abuse' | 'civic'> = {
   'r.l.afval.2.ru1': 'advice',
   'r.l.kinderopvang.1.ru1': 'advice',
   'r.l.kinderopvang.2.ru1': 'advice',
+  // Dieren (4 December 2026, curriculum, deel 10).
+  'r.l.dieren.1.ru1': 'advice',
+  'r.l.dieren.2.ru1': 'advice',
+  'r.l.recreatie.1.ru1': 'advice',
+  'r.l.recreatie.2.ru1': 'advice',
   // The Entree additions (docs/entree-aanvulling.md, units 11–17).
   'r.l.winkel.3.ru1': 'advice',
   'r.l.rekenen.1.ru1': 'advice',

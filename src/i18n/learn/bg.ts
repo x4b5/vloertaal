@@ -353,7 +353,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Питат дали подът е готов: да, и какво още е направено.", // nieuw, nalezen
     'c.happened.a.why': "Питат кой го е видял: ти, и вече е съобщено.", // nieuw, nalezen
-    'c.yesterday.a.why': "Питат защо те нямаше: болест, и обаждане навреме.", // nieuw, nalezen
+    'c.yesterday.a.why': "Питат защо те нямаше: болест, и обаждане в седем.", // nieuw, nalezen
     'c.howwasit.a.why': "Питат как е минало: добре, и какво сте правили.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Питат защо се обаждаш: ще закъснееш, и причината.", // nieuw, nalezen
@@ -368,6 +368,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Не знаеш със сигурност: без обещание, но питаш началника.", // nieuw, nalezen
     'c.complaint.a.why': "Ядосан клиент: мила дума и началникът.", // nieuw, nalezen
     'c.athome.a.why': "Питат колко още: около час, и накрая всичко е подредено.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Питат дали са нахранени: да, и поилките са проверени.", // nieuw, nalezen
+    'c.mucking.a.why': "Питат защо вратите са отворени: разбъркването отделя газ, затова стой навън.", // nieuw, nalezen
+    'c.milking.a.why': "Питат коя крава: номерът, и млякото ѝ не отива в танка.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Питат дали приятел може да погледне: не, и защо.", // nieuw, nalezen
+    'c.kennel.a.why': "Питат кое куче: името и коя каишка да се вземе.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Питат дали може да я погалят: по-добре не, и защо.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Питат какво му е: какво се вижда, и е записано.", // nieuw, nalezen
+    'c.petowner.a.why': "Питат как е минало: яде и игра.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Питат за кафе: да, и веднага нова кана.", // nieuw, nalezen
+    'c.linen.a.why': "Питат защо: петно, а това не е за гост.", // nieuw, nalezen
+    'c.knock.a.why': "Молят да дойдеш по-късно: разбира се, и в колко часа.", // nieuw, nalezen
+    'c.lostfound.a.why': "Питат за зарядното: от коя стая, и го предаваш.", // nieuw, nalezen
+    'c.campsite.a.why': "Питат за боклука: къде, и ги завеждаш дотам.", // nieuw, nalezen
+    'c.themepark.a.why': "Молят да нарушиш правилото: любезно „не“, и защо.", // nieuw, nalezen
+    'c.festival.a.why': "Молят да влязат все пак: не решаваш ти, и къде да отидат.", // nieuw, nalezen
+    'c.lostchild.a.why': "Разтревожен родител: спокойствие, въпрос и съобщение.", // nieuw, nalezen
   },
 };
 

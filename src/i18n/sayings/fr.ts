@@ -160,8 +160,8 @@ const t: CultureTranslation = {
     'w.rolletjes.lit': "rouler sur des petites roues", // nieuw, nalezen
     'w.kantjes': "travailler le moins possible", // nieuw, nalezen
     'w.kantjes.lit': "en enlever les petits bords en marchant", // nieuw, nalezen
-    'w.klokrond': "toute la journée et toute la nuit", // nieuw, nalezen
-    'w.klokrond.lit': "l’horloge en rond", // nieuw, nalezen
+    'w.klokrond': "travailler jour et nuit, sans s’arrêter", // nieuw, nalezen
+    'w.klokrond.lit': "travailler l’horloge en rond", // nieuw, nalezen
     's.busyday.1': "On doit travailler un peu plus vite.", // nieuw, nalezen
     's.busyday.2': "Ça devient incontrôlable. J’ai besoin d’aide.", // nieuw, nalezen
     's.busyday.3': "Heureusement, tout se passe de nouveau bien.", // nieuw, nalezen
@@ -174,7 +174,7 @@ const t: CultureTranslation = {
     'c.busyday.o1': "On doit aller un peu plus vite.", // nieuw, nalezen
     'c.busyday.o2': "On doit réparer une machine.", // nieuw, nalezen
     'c.busyday.o3': "On peut rentrer plus tôt.", // nieuw, nalezen
-    'c.busyday.w': "“Een tandje bijzetten” vient des engrenages d’une machine ou d’un vélo. Ça veut dire : aller un peu plus vite.", // nieuw, nalezen
+    'c.busyday.w': "“Een tandje bijzetten” vient sans doute des engrenages d’une machine ou d’un vélo. Ça veut dire : aller un peu plus vite.", // nieuw, nalezen
     'c.busyday.a.why': "Accepter le changement, et demander ce qui passe en premier.", // nieuw, nalezen
     'l.oops': "Quand quelque chose se passe mal", // nieuw, nalezen
     'w.steekje': "faire une petite erreur", // nieuw, nalezen
@@ -191,11 +191,11 @@ const t: CultureTranslation = {
     'w.puinruimen.lit': "déblayer les gravats", // nieuw, nalezen
     's.oops.1': "Pardon, j’ai fait une petite erreur.", // nieuw, nalezen
     's.oops.2': "Parlons ensemble pour trouver une solution.", // nieuw, nalezen
-    's.oops.3': "Je n’ai pas le droit de faire ça. Sinon je fais plus que ce qui m’est permis.", // nieuw, nalezen
+    's.oops.3': "Ce n’est pas moi qui décide ça. Ce serait plus que ce qui m’est permis.", // nieuw, nalezen
     'c.oops.q': "Tout s’est bien terminé. On oublie !", // nieuw, nalezen
     'c.oops.a': "Merci. La prochaine fois, je ferai plus attention.", // nieuw, nalezen
     'c.oops': "Après une erreur : “zand erover”", // nieuw, nalezen
-    'c.oops.b': "Tout le monde fait des erreurs au travail. Dis-le tout de suite, et excuse-toi. Souvent, la réponse est une expression : “Zand erover.” Ça veut dire : c’est pardonné, on oublie. “Een steekje laten vallen” veut dire : faire une petite erreur. Ici, une erreur n’est pas une honte. La cacher, c’est pire.", // nieuw, nalezen
+    'c.oops.b': "Tout le monde fait des erreurs au travail. Dis-le tout de suite, et excuse-toi. Souvent, la réponse est une expression : “Zand erover.” Ça veut dire : c’est pardonné, on oublie. “Een steekje laten vallen” veut dire : faire une petite erreur. Ici, tu n’as pas besoin d’avoir honte d’une erreur. La cacher, c’est pire.", // nieuw, nalezen
     'c.oops.p': "Pardon, c’était mon erreur.", // nieuw, nalezen
     'c.oops.s': "Tu as fait une erreur et tu as dit pardon. Ta responsable dit : “Zand erover.” Qu’est-ce qu’elle veut dire ?", // nieuw, nalezen
     'c.oops.o1': "C’est pardonné, on oublie.", // nieuw, nalezen

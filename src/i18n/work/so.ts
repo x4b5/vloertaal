@@ -5214,7 +5214,7 @@ const t: CultureTranslation = {
     's.howwasit.3': "Gaariga xamuulka saacad ayaan sugay.", // nieuw, nalezen
     'c.howwasit.q': "Sidee bay ahayd saaka?", // nieuw, nalezen
     'c.howwasit.a': "Si fiican. Aad baan u shaqaynay.", // nieuw, nalezen
-    'c.donetoday': "Sheeg waxa la sameeyay, iyo waxa aan weli la samayn", // nieuw, nalezen
+    'c.donetoday': "Dhammaaday mise weli? Si daacad ah u sheeg", // nieuw, nalezen
     'c.donetoday.b': "Dhammaadka hawl ama wareegga shaqada, u sheeg madaxaaga ama saaxiibka shaqo ee xiga waxa aad samaysay. Sidoo kale sheeg waxa aadan weli samayn, iyo sababta. “Heb je de vloer al gedaan?” waa su'aal caadi ah: waxay ugu baahan yihiin qorshaynta. Macnaheedu ma aha inaysan kugu kalsoonayn. Si daacad ah u jawaab: “nog niet” ayaa ka wanaagsan “ja” aan run ahayn.", // nieuw, nalezen
     'c.donetoday.p': "Kan waan sameeyay. Kan weli ma samayn.", // nieuw, nalezen
     'c.donetoday.s': "Madaxaagu wuxuu ku weydiinayaa: “Heb je de kantine al gedaan?” Weli waqti uma aadan helin. Maxaad samaynaysaa?", // nieuw, nalezen
@@ -5222,11 +5222,11 @@ const t: CultureTranslation = {
     'c.donetoday.o2': "Dheh “ja”, oo hadda si dhakhso ah u samee.", // nieuw, nalezen
     'c.donetoday.o3': "Waxba ha odhan, oo rajee inay illaawaan.", // nieuw, nalezen
     'c.donetoday.w': "“nog niet” daacad ah ayaa caawiya qorshaynta. “ja” aan run ahayn wuxuu dhibaato keenaa goor dambe, adiga iyo kooxdaadaba.", // nieuw, nalezen
-    'c.happened': "Sheeg waxa dhacay, ma aha cidda eedda leh", // nieuw, nalezen
-    'c.happened.b': "Shaqada wax ma ku khaldameen? Wax ma jabeen ama ma dhaceen, mise mashiin ayaa istaagay? Isla markiiba u sheeg madaxaaga, xitaa haddii ay ahayd qaladkaaga. Sheeg waxa dhacay, meesha iyo goorta. Xaqiiqada ku eekow: uma baahnid inaad sheegto cidda eedda leh. Shirkado badan waxay leeyihiin foom ama app lagu soo sheego. Qof ma dhaawacmay? Marka hore caawimo raadso. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.happened': "Sheeg waxa dhacay, xitaa haddii ay ahayd qaladkaaga", // nieuw, nalezen
+    'c.happened.b': "Shaqada wax ma ku khaldameen? Wax ma jabeen ama ma dhaceen, mise mashiin ayaa istaagay? Isla markiiba u sheeg madaxaaga, xitaa haddii ay ahayd qaladkaaga. Xaqiiqada ku eekow: waxa dhacay, meesha iyo goorta. Uma baahnid inaad qofna eedayso. Shirkado badan waxay leeyihiin foom ama app lagu soo sheego. Qof ma dhaawacmay? Marka hore caawimo raadso. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.happened.p': "Wax baa dhacay. Ma iman kartaa wax yar?", // nieuw, nalezen
     'c.happened.s': "Sanduuq ayaa si kama' ah gacanta kaaga dhacay. Dhalo ku jirtay ayaa jabtay. Cidna ma aragin. Maxaad samaynaysaa?", // nieuw, nalezen
-    'c.happened.o1': "U sheeg madaxaaga waxa dhacay.", // nieuw, nalezen
+    'c.happened.o1': "Meesha ammaan ka dhig, oo u sheeg madaxaaga.", // nieuw, nalezen
     'c.happened.o2': "Nadiifi oo waxba ha odhan.", // nieuw, nalezen
     'c.happened.o3': "Iska dhaaf: qof kale ayaa heli doona.", // nieuw, nalezen
     'c.happened.w': "Qof walba mararka qaarkood wuu khaldamaa. Marka aad sheegto, waa la hagaajin karaa, oo waxaad muujinaysaa inaad daacad tahay. Qalad la qariyay wuu sii weynaadaa.", // nieuw, nalezen
@@ -5281,18 +5281,18 @@ const t: CultureTranslation = {
     'w.gevolg': "natiijada, cawaaqibta", // nieuw, nalezen
     's.thatswhy.1': "Dhulka dhalo ayaa yaal. Sidaas darteed isla markiiba waan xaaqayaa.", // nieuw, nalezen
     's.thatswhy.2': "Mashiinku saliid ayuu daadinayaa. Sidaas darteed waan damiyaa.", // nieuw, nalezen
-    's.thatswhy.3': "Aad baan u daallanahay. Sidaas darteed nasasho gaaban ayaan qaadanayaa.", // nieuw, nalezen
+    's.thatswhy.3': "Aad baan u daallanahay. Sidaas darteed nasasho gaaban ayaan codsanayaa.", // nieuw, nalezen
     'c.thatswhy.q': "Maxaa marinka loo xiray?", // nieuw, nalezen
     'c.thatswhy.a': "Dhulka saliid ayaa ku jirta. Sidaas darteed waa inaad wareegtaa.", // nieuw, nalezen
     'l.askwhy': "Ma weydiin karaa sababta?", // nieuw, nalezen
-    'w.zodat': "si, si ay u", // nieuw, nalezen
+    'w.zodat': "si, si ay u (falku wuxuu aadaa dhammaadka)", // nieuw, nalezen
     'w.bedoeling': "ujeeddada (waxa qof doonayo inay dhacdo)", // nieuw, nalezen
     'w.snappen': "fahmid", // nieuw, nalezen
     'w.logisch': "macquul, macno samaynaya", // nieuw, nalezen
     'w.nut': "faa'iidada (waxa uu shay u fiican yahay)", // nieuw, nalezen
     'w.voorstel': "soo jeedin (fikrad la bixiyo)", // nieuw, nalezen
     's.askwhy.1': "Ma weydiin karaa sababta?", // nieuw, nalezen
-    's.askwhy.2': "Waa maxay ujeeddada tan?", // nieuw, nalezen
+    's.askwhy.2': "Waa maxay ujeeddada xeerkaas?", // nieuw, nalezen
     's.askwhy.3': "Hadda waan fahmay. Taasi waa macquul.", // nieuw, nalezen
     'c.askwhy.q': "Maxaynu halkan jaakad digniin u xiranaa?", // nieuw, nalezen
     'c.askwhy.a': "Si uu darawalku noo arko si fiican.", // nieuw, nalezen
@@ -5306,7 +5306,7 @@ const t: CultureTranslation = {
     'c.because.w': "Marka uu ogaado sababta iyo waqtiga, madaxaagu wuu qorshayn karaa shaqada. Wicitaan gaaban ka hor intaadan bilaabin ayaa ku filan.", // nieuw, nalezen
     'c.safereason': "Xeer badbaado wuxuu leeyahay sabab", // nieuw, nalezen
     'c.safereason.b': "Xeer kasta oo badbaado wuxuu leeyahay sabab: galoofyo maxaa yeelay mindidu way fiiqan tahay, si tartiib ah u socod maxaa yeelay dhulku wuu qoyan yahay. Markaad ogaato sababta, xeerka si fiican ayaad u xasuusataa. Sababta u sharax saaxiib shaqo oo cusub sidoo kale, adigoo isticmaalaya “omdat”. Ma garanaysid sababta xeer u jiro? Weydii madaxaaga. Weligaa ha ka boodin xeer maxaa yeelay way ka dhakhso badan tahay. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
-    'c.safereason.p': "Si tartiib ah u soco, maxaa yeelay dhulku wuu qoyan yahay.", // nieuw, nalezen
+    'c.safereason.p': "Halkan si tartiib ah ayaan u soconnaa, maxaa yeelay waa simbiriirix.", // nieuw, nalezen
     'c.safereason.s': "Saaxiib shaqo oo cusub ayaa ku weydiiya: “Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Maxaad samaynaysaa?", // nieuw, nalezen
     'c.safereason.o1': "Sheeg sababta: jajab ayaa indhaha ku dhici kara.", // nieuw, nalezen
     'c.safereason.o2': "Dheh: “Waa xeerka,” waxna ha ku darin.", // nieuw, nalezen
@@ -5322,7 +5322,7 @@ const t: CultureTranslation = {
     'c.thatswhy.w': "Waxaa laga yaabaa in dhalo kale dhacday, ama qof dhaawacmay. Marka madaxaagu ogaado waxa dhacay iyo waxa aad samaysay, wuu hubin karaa inta kale.", // nieuw, nalezen
     'c.askwhy': "Weydiinta sababta waa la oggol yahay", // nieuw, nalezen
     'c.askwhy.b': "Shaqada halkan waxaad weydiin kartaa “waarom?”. Si deggan oo saaxiibtinimo leh u weydii: “Mag ik vragen waarom?” Madaxaagu inta badan wuu sharxi doonaa. Ma aha edeb darro: waxay muujinaysaa inaad la fikirayso. Fikrad ka wanaagsan ma haysaa? Dheh: “Mag ik een voorstel doen?” Marka ay khusayso badbaadada, marka hore samee waxa lagu weydiiyay, kadibna weydii sababta.", // nieuw, nalezen
-    'c.askwhy.p': "Ma soo jeedin karaa fikrad?", // nieuw, nalezen
+    'c.askwhy.p': "Ma weydiin karaa sababta ay tahay in sidaas loo sameeyo?", // nieuw, nalezen
     'c.askwhy.s': "Madaxaagu wuxuu leeyahay: “Vanaf morgen beginnen we om zeven uur.” Ma fahmaysid sababta. Maxaad samaynaysaa?", // nieuw, nalezen
     'c.askwhy.o1': "Si deggan u weydii: “Mag ik vragen waarom?”", // nieuw, nalezen
     'c.askwhy.o2': "Waxba ha odhan, oo saaxiibada u caw.", // nieuw, nalezen
@@ -5332,43 +5332,43 @@ const t: CultureTranslation = {
     'l.lastday': "Maalintaada ugu dambaysa ee shaqada", // nieuw, nalezen
     'w.inleveren': "dhiibid (celin)", // nieuw, nalezen
     'w.laatstewerkdag': "maalinta ugu dambaysa ee shaqada", // nieuw, nalezen
-    'w.ontvangstbewijs': "rasiidka (warqad caddaynaysa inaad celisay)", // nieuw, nalezen
+    'w.ontvangstbewijs': "rasiidka, caddaynta (warqad sheegaysa inay adiga kaa heleen)", // nieuw, nalezen
     'w.spullen': "alaabta, alaabtaada", // nieuw, nalezen
-    'w.samenwerking': "wada shaqaynta", // nieuw, nalezen
+    'w.samenwerking': "wada shaqaynta, iskaashiga", // nieuw, nalezen
     'w.missen': "u xiisid (qof)", // nieuw, nalezen
     's.lastday.1': "Halkee ayaan ku celinayaa kaarkayga iyo dharkayga shaqada?", // nieuw, nalezen
-    's.lastday.2': "Waad ku mahadsan tihiin wada shaqayn wanaagsan.", // nieuw, nalezen
+    's.lastday.2': "Waad ku mahadsan tihiin waqtiga wanaagsan ee aan wada shaqaynay.", // nieuw, nalezen
     's.lastday.3': "Lacagtayda dhigaalka dib ma u helayaa?", // nieuw, nalezen
     'c.lastday.q': "Maanta waa maalintaada ugu dambaysa ee shaqada, sax?", // nieuw, nalezen
     'c.lastday.a': "Haa. Dhammaantiin waan idin xiisi doonaa!", // nieuw, nalezen
-    'c.lastday': "Maalintaada ugu dambaysa: celi, oo nabadgelyo dheh", // nieuw, nalezen
+    'c.lastday': "Maalintaada ugu dambaysa: alaabta celi oo nabadgelyo dheh", // nieuw, nalezen
     'c.lastday.b': "Maalintaada ugu dambaysa, celi waxa ay shirkaddu leedahay: kaarkaaga, furayaasha, dharka shaqada iyo qalabka. Weydiiso rasiid (ontvangstbewijs), ama iimayl gaaban oo sheegaya in wax walba la celiyay. Ma bixisay lacag dhigaal ah (borg)? Weydii goorta aad dib u heli doonto. Nabadgelyo dheh saaxiibadaada shaqada iyo madaxaaga. Mahadnaq gaaban wuxuu ka tagaa xusuus wanaagsan, oo laga yaabaa inaad goor dambe u baahato tixraac. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.lastday.p': "Ma heli karaa caddayn ah inaan wax walba celiyay?", // nieuw, nalezen
     'c.lastday.s': "Waa maalintaada ugu dambaysa. Waxaad celisaa furayaashaada iyo dharka shaqada. Qofna waxba ma qorayo. Maxaad samaynaysaa?", // nieuw, nalezen
     'c.lastday.o1': "Weydiiso rasiid ama iimayl gaaban.", // nieuw, nalezen
     'c.lastday.o2': "Waxba: way xusuusan doonaan.", // nieuw, nalezen
-    'c.lastday.o3': "Dharka hay ilaa ay weydiiyaan.", // nieuw, nalezen
-    'c.lastday.w': "Mararka qaar shirkaddu goor dambe ayay sheegtaa in wax maqan yihiin, oo lacag ayay ka jartaa mushaharkaaga ugu dambeeya. Rasiidku wuxuu muujinayaa inaad wax walba celisay.", // nieuw, nalezen
+    'c.lastday.o3': "Tag: hubintu waa shaqadooda.", // nieuw, nalezen
+    'c.lastday.w': "Mararka qaar shirkaddu goor dambe ayay sheegtaa in wax maqan yihiin, oo lacag ayay kaaga dalbataa. Rasiidku wuxuu muujinayaa inaad wax walba celisay.", // nieuw, nalezen
     'l.photo': "Ku muuji sawir", // nieuw, nalezen
     'w.fotomaken': "sawir qaadid", // nieuw, nalezen
-    'w.beschadiging': "dhaawaca (waxyeellada)", // nieuw, nalezen
+    'w.beschadiging': "dhaawaca (meel dhaawacmay, tusaale ahaan god yar ama xoqan)", // nieuw, nalezen
     'w.knipperen': "bidhaamid, libiqsi (nal)", // nieuw, nalezen
     'w.wazig': "aan caddayn (aan fiiqnayn)", // nieuw, nalezen
     'w.scheur': "dillaaca, jeexdinta", // nieuw, nalezen
-    'w.vastleggen': "diiwaangelin (si aan loo illoobin)", // nieuw, nalezen
+    'w.vastleggen': "diiwaangelin (sawir ama qoraal ahaan, si aan loo illoobin)", // nieuw, nalezen
     's.photo.1': "Waxaan sawir ka qaadayaa dhaawaca.", // nieuw, nalezen
     's.photo.2': "Sawirku ma cadda. Mid kale ayaan qaadayaa.", // nieuw, nalezen
     's.photo.3': "Halkan sawirro ma ka qaadi karaa?", // nieuw, nalezen
     'c.photo.q': "Maxaa ka khaldan mashiinka?", // nieuw, nalezen
-    'c.photo.a': "Nalkan ayaa bidhaamaya. Sawir ayaan kuu soo dirayaa.", // nieuw, nalezen
+    'c.photo.a': "Nal casaan ah ayaa bidhaamaya. Sawir ayaan kuu soo dirayaa.", // nieuw, nalezen
     'c.photo': "Dhibaatada ku muuji sawir", // nieuw, nalezen
-    'c.photo.b': "Wax ma jabay ama ma dhaawacmay, oo ma ku adag tahay inaad Af-Holandiis ku sharaxdo? Sawir qaad oo u dir madaxaaga, oo raaci hal jumlad gaaban: maxaa iyo halkee. Marka hore weydii in sawir qaadistu la oggol yahay. Meelaha qaar lama oggola, tusaale ahaan meelaha ay joogaan bukaanno, carruur ama alaab sir ah. Waligaa sawir ha ka qaadin qof adigoon weydiin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.photo.b': "Wax ma jabay ama ma dhaawacmay, oo ma ku adag tahay inaad Af-Holandiis ku sharaxdo? Sawir qaad oo u dir madaxaaga, oo raaci hal jumlad gaaban: maxaa iyo halkee. Marka hore weydii in sawir qaadistu la oggol yahay. Meelaha qaar lama oggola, tusaale ahaan meelaha ay joogaan bukaanno, carruur ama alaab sir ah. Waligaa sawir ha ka qaadin qof adigoon weydiin, waligaana sawirrada shaqada ha dhigin internetka. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.photo.p': "Sawirka dhibaatada ayaan kuu soo dirayaa.", // nieuw, nalezen
     'c.photo.s': "Alaab la keenay ayaa timid, sanduuqeeduna wuu jaban yahay. Madaxaagu ma joogo. Maxaad samaynaysaa?", // nieuw, nalezen
     'c.photo.o1': "Sawir qaad oo u dir madaxaaga.", // nieuw, nalezen
-    'c.photo.o2': "Sanduuqa jaban iska tuur.", // nieuw, nalezen
+    'c.photo.o2': "Sanduuqa rafka saar, kuwa kale la dhig.", // nieuw, nalezen
     'c.photo.o3': "Sug ilaa madaxaagu wax kaa weydiiyo.", // nieuw, nalezen
-    'c.photo.w': "Sawir ayaa isla markiiba muujinaya waxa khaldan. Madaxaagu si dhakhso ah ayuu go'aan u qaadan karaa, sawirkuna wuxuu muujinayaa in dhaawacu jiray markii alaabtu timid.", // nieuw, nalezen
+    'c.photo.w': "Sawir ayaa isla markiiba muujinaya waxa khaldan. Madaxaagu si dhakhso ah ayuu go'aan u qaadan karaa, sawirkuna wuxuu muujinayaa in dhaawacu jiray markii alaabtu timid. Darawalku weli ma joogaa? Markaas sidoo kale weydii inuu dhaawaca ku qoro warqadda keenista.", // nieuw, nalezen
     // "Klanten helpen" (u.customers, 4 December 2026).
     'u.customers': "Caawinta macaamiisha", // nieuw, nalezen
     'l.greetvisitor': "Booqde ayaa wax ku weydiinaya", // nieuw, nalezen
@@ -5380,7 +5380,7 @@ const t: CultureTranslation = {
     'w.verdwalen': "jidka ka lumid", // nieuw, nalezen
     's.greetvisitor.1': "Subax wanaagsan, ma ku caawin karaa?", // nieuw, nalezen
     's.greetvisitor.2': "Wiishku halkaas ayuu yaal, dhammaadka marinka.", // nieuw, nalezen
-    's.greetvisitor.3': "Ma garanayo. Fadlan weydii soo dhaweynta.", // nieuw, nalezen
+    's.greetvisitor.3': "Ma garanayo. Waxaad weydiin kartaa soo dhaweynta.", // nieuw, nalezen
     'c.greetvisitor.q': "Raalli ahow, xaggee buu ku yaal qolka shirarku?", // nieuw, nalezen
     'c.greetvisitor.a': "Dabaqa labaad. Fadlan wiishka qaado, kadibna bidix u leexo.", // nieuw, nalezen
     'c.greetvisitor': "Booqde ayaa jidka ku weydiinaya", // nieuw, nalezen
@@ -5399,7 +5399,7 @@ const t: CultureTranslation = {
     'w.levertijd': "waqtiga keenista", // nieuw, nalezen
     'w.vandaagnog': "maanta gudaheeda", // nieuw, nalezen
     's.checkfirst.1': "Daqiiqad, waan soo weydiinayaa.", // nieuw, nalezen
-    's.checkfirst.2': "Ma hubo. Waxba ballan kuma qaadayo.", // nieuw, nalezen
+    's.checkfirst.2': "Ma hubo. Taas ballan kuma qaadi karo.", // nieuw, nalezen
     's.checkfirst.3': "Ma sugi kartaa daqiiqad? Hadda ayaan soo noqonayaa.", // nieuw, nalezen
     'c.checkfirst.q': "Maanta ma diyaar noqon karaa?", // nieuw, nalezen
     'c.checkfirst.a': "Ma hubo. Madaxayga ayaan weydiinayaa.", // nieuw, nalezen
@@ -5413,7 +5413,7 @@ const t: CultureTranslation = {
     'c.checkfirst.w': "Ballan aan la oofin karin ayaa macmiilka goor dambe cadhaysiisa. Marka hore hubintu waxay qaadataa daqiiqad, waxayna bixisaa jawaab run ah.", // nieuw, nalezen
     'l.complaint': "Macmiil ayaa cabanaya", // nieuw, nalezen
     'w.klagen': "ka cabasho", // nieuw, nalezen
-    'w.excuses': "raalli-gelin", // nieuw, nalezen
+    'w.excuses': "raalli-gelin (“mijn excuses”: waan ka xumahay)", // nieuw, nalezen
     'w.ontevreden': "aan ku qanacsanayn", // nieuw, nalezen
     'w.vervelend': "dhib leh, aan fiicnayn", // nieuw, nalezen
     'w.agressief': "gardarro leh", // nieuw, nalezen
@@ -5421,8 +5421,8 @@ const t: CultureTranslation = {
     's.complaint.1': "Waan ka xumahay inaan taas maqlo.", // nieuw, nalezen
     's.complaint.2': "Waan fahmay inaadan ku qanacsanayn.", // nieuw, nalezen
     's.complaint.3': "Cabashadaada waxaan u gudbinayaa madaxayga.", // nieuw, nalezen
-    'c.complaint.q': "Tani waa markii labaad ee ay khaldanto!", // nieuw, nalezen
-    'c.complaint.a': "Waan ka xumahay. Madaxayga ayaan u yeerayaa.", // nieuw, nalezen
+    'c.complaint.q': "Tani waa markii labaad ee ay khaldantay!", // nieuw, nalezen
+    'c.complaint.a': "Waan ka xumahay inaan taas maqlo. Madaxayga ayaan u yeerayaa.", // nieuw, nalezen
     'c.complaint': "Cabashadu adiga kuma saabsana", // nieuw, nalezen
     'c.complaint.b': "Macmiil cadhaysan wuxuu u cadhaysan yahay dhibaatada, ma aha adiga. Deggan ahaw, dhegeyso, oo u daa inuu hadalkiisa dhammeeyo. Dheh: “Wat vervelend voor u.” Adigu ma aha inaad keligaa xalliso: u gudbi madaxaaga. Macmiil ma ku caayay ama ku hanjabay? Markaas waad ka tagi kartaa oo caawimaad raadsan kartaa. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.complaint.p': "Madaxayga ayaan u yeerayaa.", // nieuw, nalezen
@@ -5444,13 +5444,339 @@ const t: CultureTranslation = {
     'c.athome.q': "Intee in le'eg ayay weli qaadanaysaa?", // nieuw, nalezen
     'c.athome.a': "Qiyaastii saacad. Kadib wax walba si nadiif ah ayaan u habaynayaa.", // nieuw, nalezen
     'c.athome': "Guriga macmiilka, adigu waxaad tahay marti", // nieuw, nalezen
-    'c.athome.b': "Ma ka shaqaysaa guriga qof, tusaale ahaan dayactir, nadiifin, keenis ama daryeel? Riix gambaleelka, oo sheeg cidda aad tahay iyo shirkadda aad ka timid. Tus kaarkaaga haddii ay weydiiyaan. Weydii meesha aad alaabtaada dhigi karto. Meesha nadiif ku hay, hana gelin qolal kale adigoon weydiin. Markaad dhammayso, tus waxa aad samaysay, oo nabadgelyo dheh. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.athome.b': "Ma ka shaqaysaa guriga qof, tusaale ahaan dayactir, nadiifin, keenis ama daryeel? Riix gambaleelka, oo sheeg cidda aad tahay iyo shirkadda aad ka timid. Tus kaarka shirkaddaada, xitaa haddii aysan weydiin. Weydii meesha aad alaabtaada dhigi karto. Meesha nadiif ku hay, hana gelin qolal kale adigoon weydiin. Markaad dhammayso, tus waxa aad samaysay, oo nabadgelyo dheh. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.athome.p': "Subax wanaagsan, waxaan u imid dayactirka.", // nieuw, nalezen
     'c.athome.s': "Waxaad wax ku dayactiraysaa jikada macmiil. Waxaad u baahan tahay inaad isticmaasho musqusha. Maxaad samaynaysaa?", // nieuw, nalezen
     'c.athome.o1': "Si edeb leh u weydii inaad isticmaali karto.", // nieuw, nalezen
     'c.athome.o2': "Adigu musqusha raadso.", // nieuw, nalezen
     'c.athome.o3': "Sug ilaa aad ku noqoto baabuurka shaqada.", // nieuw, nalezen
     'c.athome.w': "Waa gurigooda. Marka hore weydiintu waa edeb, macaamiisha badankoodna waxay yiraahdaan haa.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'u.livestock': "Ka shaqaynta xoolaha", // nieuw, nalezen
+    'l.feeding': "Quudinta xoolaha", // nieuw, nalezen
+    'w.voer': "calafka", // nieuw, nalezen
+    'w.voeren': "quudin (xoolaha)", // nieuw, nalezen
+    'w.drinkbak': "berkedda biyaha", // nieuw, nalezen
+    'w.hooi': "cawska qalalan", // nieuw, nalezen
+    'w.stro': "cawska gogosha", // nieuw, nalezen
+    'w.kalf': "weylka", // nieuw, nalezen
+    's.feeding.1': "Weylasha caano sii laba jeer maalintii.", // nieuw, nalezen
+    's.feeding.2': "Berkedda biyuhu ma madhan tahay? Isla markiiba buuxi.", // nieuw, nalezen
+    's.feeding.3': "Weylasha caws cusub u dhig.", // nieuw, nalezen
+    'c.feeding.q': "Weylasha ma quudisay?", // nieuw, nalezen
+    'c.feeding.a': "Haa, berkadaha biyahana waan hubiyay.", // nieuw, nalezen
+    'c.feeding': "Biyaha marka hore, wareeg kasta", // nieuw, nalezen
+    'c.feeding.b': "Xayawaanku wuxuu muddo joogi karaa cunto la'aan, laakiin biyo la'aan ma joogi karo. Eeg berked kasta wareeg kasta, xitaa marka uu qabow yahay. Berked ma madhan tahay, wasakh tahay ama jaban tahay? Isla markiiba buuxi ama nadiifi, oo madaxaaga u sheeg berkedda jaban. Xayawaan ma u imanayo cuntada? Qor oo sheeg. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.feeding.p': "Berkedda biyuhu way jaban tahay. Yaa hagaajin kara?", // nieuw, nalezen
+    'c.feeding.s': "Wareeggaaga waxaad aragtaa in berked ku taal xerada weylasha aanay biyo bixin. Shaqadaadu waxay dhammaanaysaa toban daqiiqo kadib. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.feeding.o1': "Si kale biyo u sii, oo madaxaaga u sheeg.", // nieuw, nalezen
+    'c.feeding.o2': "U daa shaqaalaha xiga inay arkaan.", // nieuw, nalezen
+    'c.feeding.o3': "Weylasha biyo sii berri subax.", // nieuw, nalezen
+    'c.feeding.w': "Xayawaanka aan biyo haysan wuxuu dhibtoodaa saacado gudahood. Fariin gaaban oo aad dirto intaadan bixin waxay hubisaa in qof maanta hagaajiyo.", // nieuw, nalezen
+    'l.mucking': "Nadiifinta xerada", // nieuw, nalezen
+    'w.stal': "xerada xoolaha", // nieuw, nalezen
+    'w.uitmesten': "digada ka saarid", // nieuw, nalezen
+    'w.mest': "digada", // nieuw, nalezen
+    'w.mestkelder': "godka digada", // nieuw, nalezen
+    'w.trekker': "cagafcagafta", // nieuw, nalezen
+    'w.ventilatie': "hawo-wareejinta", // nieuw, nalezen
+    's.mucking.1': "Subax kasta xerada digada ayaan ka saaraa.", // nieuw, nalezen
+    's.mucking.2': "Weligaa ha gelin godka digada.", // nieuw, nalezen
+    's.mucking.3': "Iska jir, cagafcagaftu dib ayay u socotaa.", // nieuw, nalezen
+    'c.mucking.q': "Maxay albaabada oo dhan u furan yihiin?", // nieuw, nalezen
+    'c.mucking.a': "Digada ayaan isku qasi doonnaa. Markaas gaas khatar ah ayaa ka soo baxa. Banaanka joog.", // nieuw, nalezen
+    'c.mucking': "Gaaska digada: ka fogow", // nieuw, nalezen
+    'c.mucking.b': "Digadu waxay sii daysaa gaasas. Qaarkood ma urin kartid, waxayna kaa dhigi karaan miyir-beel ilbiriqsiyo gudahood. Weligaa ha gelin god digo, haan digo ama silo xiran, xitaa si aad qof u caawiso. Ka hor inta aan digada la isku qasin, albaabada fur oo xerada ka bax. Banaanka joog ilaa ay dhammaato. Qof ma ku dhacay meel u dhow digada? Ha ka daba gelin: caawimo u yeer. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.mucking.p': "Qof ayaa jiifa godka digada agtiisa. Wac 112!", // nieuw, nalezen
+    'c.mucking.s': "Saaxiib shaqo ayaa taleefankiisa ku dhex dhacay godka digada. Wuxuu kaa codsanayaa inaad jaranjarada u qabato inta uu gelayo. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.mucking.o1': "Diid, oo u sheeg madaxaaga.", // nieuw, nalezen
+    'c.mucking.o2': "Jaranjarada qabo, waa daqiiqad keliya.", // nieuw, nalezen
+    'c.mucking.o3': "Adigu gal, adigaa ka dhakhso badan.", // nieuw, nalezen
+    'c.mucking.w': "Gaaska godka digada wuxuu dili karaa ilbiriqsiyo gudahood, kuwa caawiyana badanaa way dhintaan. Taleefan weligiis taas uma qalmo.", // nieuw, nalezen
+    'l.milking': "Lisidda", // nieuw, nalezen
+    'w.koe': "sacda", // nieuw, nalezen
+    'w.melken': "lisid", // nieuw, nalezen
+    'w.melkrobot': "robotka lisidda", // nieuw, nalezen
+    'w.uier': "candhada", // nieuw, nalezen
+    'w.melktank': "haanta caanaha", // nieuw, nalezen
+    'w.oormerk': "calaamadda dhegta", // nieuw, nalezen
+    's.milking.1': "Lo'da saacadda shanta ayaan lisaa.", // nieuw, nalezen
+    's.milking.2': "Marka hore eeg calaamadda dhegta.", // nieuw, nalezen
+    's.milking.3': "Caanaha sacdan lama gelin karo haanta.", // nieuw, nalezen
+    'c.milking.q': "Sacdee ayaa daawo qaadanaysa?", // nieuw, nalezen
+    'c.milking.a': "Lambar 312. Caanaheeda lama geliyo haanta caanaha.", // nieuw, nalezen
+    'c.milking': "Caanaha daawada haanta ha gelin", // nieuw, nalezen
+    'c.milking.b': "Sac daawo qaadata, sida antibiyootig, waxay bixisaa caano aan la gelin karin haanta caanaha dhowr maalmood. Beeraha badankood sacdaas waxay leedahay astaan: xadhig lugteeda ku xiran, boodh, ama qoraal ku jira robotka lisidda. Had iyo jeer eeg calaamadda dhegta iyo astaanta intaadan lisin. Ma hubtid? Marka hore weydii. Hal qalad ayaa haan dhan oo caano ah qiimo la'aan ka dhigi kara. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.milking.p': "Sacdan daawo ma qaadanaysaa?", // nieuw, nalezen
+    'c.milking.s': "Waad lisaysaa. Sac ayaa lugteeda ku leh xadhig casaan ah. Cidna kuuma sheegin sababta. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.milking.o1': "Weydii intaadan lisin.", // nieuw, nalezen
+    'c.milking.o2': "U lis sida lo'da kale.", // nieuw, nalezen
+    'c.milking.o3': "Ka bood, oo waxba ha odhan.", // nieuw, nalezen
+    'c.milking.w': "Xadhiggu wuxuu sheegi karaa in caanaheedu ka maqnaadaan haanta. Weydiintu waxay qaadataa daqiiqad; haan xumaatay waxay beerta ku kacdaa lacag badan.", // nieuw, nalezen
+    'l.farmhygiene': "Nadiif ku gal, nadiif ku bax", // nieuw, nalezen
+    'w.ontsmetten': "jeermis-dilid", // nieuw, nalezen
+    'w.bedrijfskleding': "dharka shaqada", // nieuw, nalezen
+    'w.varken': "doofaarka", // nieuw, nalezen
+    'w.kip': "digaagga", // nieuw, nalezen
+    'w.dierziekte': "cudurka xoolaha", // nieuw, nalezen
+    'w.douchen': "qubeysi", // nieuw, nalezen
+    's.farmhygiene.1': "Waan qubeystaa intaanan u tegin doofaarrada.", // nieuw, nalezen
+    's.farmhygiene.2': "Marka hore xiro dharka shaqada.", // nieuw, nalezen
+    's.farmhygiene.3': "Kabahaaga jeermis-dil albaabka agtiisa.", // nieuw, nalezen
+    'c.farmhygiene.q': "Saaxiibkay ma xoogaa eegi karaa xerada?", // nieuw, nalezen
+    'c.farmhygiene.a': "Maya, taasi lama oggola. Sidaas cudur xoolaad ma soo galo.", // nieuw, nalezen
+    'c.farmhygiene': "Nadiif ku gal, nadiif ku bax", // nieuw, nalezen
+    'c.farmhygiene.b': "Cudurrada xoolaha si dhakhso ah ayay ugu faafaan kabaha, dharka iyo gacmaha. Beero badan waxay leeyihiin dhinac nadiif ah iyo dhinac wasakh ah. Xiro dharka iyo kabaha shaqada, beeraha qaarkoodna marka hore waad qubeysanaysaa. Kabahaaga jeermis-dil albaabka agtiisa. Ha u oggolaan saaxiibbada ama qoyska inay galaan xeryaha. Guriga ma ku haysaa doofaar ama digaag? U sheeg loo shaqeeyahaaga: beeraha qaarkood xeerar ayay ka leeyihiin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.farmhygiene.p': "Xaggee ayaan ku xirtaa dharka shaqada?", // nieuw, nalezen
+    'c.farmhygiene.s': "Waa maalintaadii ugu horreysay ee beer doofaar. Waad degdegaysaa, oo waxaad horeba u xiran tahay dhar shaqo oo nadiif ah oo guriga ka yimid. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.farmhygiene.o1': "Si kastaba u beddel dharka shaqada.", // nieuw, nalezen
+    'c.farmhygiene.o2': "Ku gal dharkaaga.", // nieuw, nalezen
+    'c.farmhygiene.o3': "Dharka shaqada dul xiro dharkaaga.", // nieuw, nalezen
+    'c.farmhygiene.w': "Dharka dibadda ka yimaada cudur ayay soo gelin karaan. Dharka shaqadu beerta ayay ku hadhaan, si xooluhu u caafimaad qabaan.", // nieuw, nalezen
+    'u.animalcare': "Daryeelka xayawaanka", // nieuw, nalezen
+    'l.kennel': "Qafisyada iyo guryaha eeyaha", // nieuw, nalezen
+    'w.hond': "eyga", // nieuw, nalezen
+    'w.kat': "bisadda", // nieuw, nalezen
+    'w.kooi': "qafiska", // nieuw, nalezen
+    'w.voerbak': "weelka cuntada", // nieuw, nalezen
+    'w.uitlaten': "eey socod u kaxayn", // nieuw, nalezen
+    'w.riem': "xadhigga eyga", // nieuw, nalezen
+    's.kennel.1': "Eeyaha saacadda siddeedda ayaan socod u kaxeeyaa.", // nieuw, nalezen
+    's.kennel.2': "Qafiska maalin kasta nadiifi.", // nieuw, nalezen
+    's.kennel.3': "Albaabka qafiska si fiican u xir.", // nieuw, nalezen
+    'c.kennel.q': "Eygee weli u baahan inuu baxo?", // nieuw, nalezen
+    'c.kennel.a': "Max. Qaado xadhig gaaban, aad ayuu u jiidaa.", // nieuw, nalezen
+    'c.kennel': "Albaab kasta xir, laba jeer hubi", // nieuw, nalezen
+    'c.kennel.b': "Xayawaan baxsada wuu lumi karaa, wadada ku dhaawacmi karaa, ama xayawaan kale la dagaallami karaa. Xir qafis kasta, guri eey kasta iyo irid kasta oo aad ka gudubto, xitaa marka aad wax yar maqnaanayso. Laba jeer hubi: qufulku runtii ma xiran yahay? Xayawaan ma baxsaday? Isla markiiba u sheeg saaxiib shaqo, oo ha ka daba ordin: taasi badanaa waxay keentaa inuu sii carraro. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.kennel.p': "Eey ayaa baxsaday!", // nieuw, nalezen
+    'c.kennel.s': "Eey ayaad dib ugu celinaysaa gurigiisa. Taleefanka xafiiska ayaa dhacaya. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.kennel.o1': "Marka hore xir, kadibna ka jawaab.", // nieuw, nalezen
+    'c.kennel.o2': "Ka jawaab taleefanka, eygu wuu joogi.", // nieuw, nalezen
+    'c.kennel.o3': "Albaabka furan u daa, dhowaan waad soo noqon.", // nieuw, nalezen
+    'c.kennel.w': "Eey ilbiriqsiyo gudahood ayuu ku tegi karaa. Taleefanku wuu sugi karaa daqiiqad; xayawaan lumay ama dhaawacmay dib looma celin karo.", // nieuw, nalezen
+    'l.animalsafe': "Ammaanka xayawaanka agtooda", // nieuw, nalezen
+    'w.bijten': "qaniinid", // nieuw, nalezen
+    'w.krabben': "xagtin", // nieuw, nalezen
+    'w.muilkorf': "afxirka", // nieuw, nalezen
+    'w.grommen': "guuxid", // nieuw, nalezen
+    'w.aaien': "salaaxid", // nieuw, nalezen
+    'w.trappen': "laadid", // nieuw, nalezen
+    's.animalsafe.1': "Ha istaagin faraska gadaashiisa.", // nieuw, nalezen
+    's.animalsafe.2': "Eygan wuu qaniinaa. Marka hore u xir afxirka.", // nieuw, nalezen
+    's.animalsafe.3': "Waa la i qaniinay. Maxaan sameeyaa?", // nieuw, nalezen
+    'c.animalsafe.q': "Ma salaaxi karaa bisadda?", // nieuw, nalezen
+    'c.animalsafe.a': "Ka fiican inaadan salaaxin. Way baqaysaa oo dhakhso ayay wax u xagataa.", // nieuw, nalezen
+    'c.animalsafe': "Qaniinyo ama xagasho: had iyo jeer sheeg", // nieuw, nalezen
+    'c.animalsafe.b': "Xitaa xayawaan saaxiibtinimo leh wuu qaniini karaa, xagan karaa ama laadi karaa marka uu baqo ama xanuunsado. Si deggan u dhaqaaq, si tartiib ah u hadal, oo dhinaca ka timaad, weligaa gadaal ha ka iman. Ma lagu qaniinay ama lagu xagtay? Nabarka biyo iyo saabuun ku dhaq, oo u sheeg madaxaaga. Qaniinyadu ma dhex gashay maqaarka? Dhakhtarka wac isla maalintaas. Xagasho: dhakhtar u tag haddii ay bararto, xanuunto ama guduudato. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.animalsafe.p': "Waa la i qaniinay. Nabarka waan dhaqay.", // nieuw, nalezen
+    'c.animalsafe.s': "Bisad ayaa gacantaada xagatay. Wax yar ayay dhiig ka imanaysaa. Shaqo badan ayaad haysaa. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.animalsafe.o1': "Si fiican u dhaq, oo u sheeg madaxaaga.", // nieuw, nalezen
+    'c.animalsafe.o2': "Iska indha tir, waa xagasho keliya.", // nieuw, nalezen
+    'c.animalsafe.o3': "Balaastar saar oo waxba ha odhan.", // nieuw, nalezen
+    'c.animalsafe.w': "Qaniinyada iyo xagashada xayawaanka si fudud ayay u caabuqoobaan. Dhaqiddu way caawisaa, madaxaaguna wuu garanayaa waxa xiga ee la sameeyo.", // nieuw, nalezen
+    'l.sickanimal': "Xayawaan buka", // nieuw, nalezen
+    'w.dierenarts': "dhakhtarka xoolaha", // nieuw, nalezen
+    'w.mank': "dhutinaya", // nieuw, nalezen
+    'w.eetlust': "rabitaanka cuntada", // nieuw, nalezen
+    'w.lusteloos': "tabar la'aan", // nieuw, nalezen
+    'w.apartzetten': "gooni u dhigid", // nieuw, nalezen
+    'w.gedrag': "dabeecadda", // nieuw, nalezen
+    's.sickanimal.1': "Eygan wuu dhutinayaa.", // nieuw, nalezen
+    's.sickanimal.2': "Bisaddu ma cunayso. Ma u baahan nahay in dhakhtarka xoolaha yimaado?", // nieuw, nalezen
+    's.sickanimal.3': "Xayawaanka buka gooni u dhig.", // nieuw, nalezen
+    'c.sickanimal.q': "Maxaa ku dhacay Bello?", // nieuw, nalezen
+    'c.sickanimal.a': "Ma cuno, maalinta oo dhanna wuu jiifaa oo ma dhaqaaqo. Waan qoray.", // nieuw, nalezen
+    'c.sickanimal': "Sheeg waxa aad aragto", // nieuw, nalezen
+    'c.sickanimal.b': "Maalin kasta ayaad aragtaa xayawaanka, markaa badanaa adigaa ugu horreeya ee ogaada in wax khaldan yihiin. Xayawaan ma cunaa wax ka yar, ma dhutinayaa, ma jiifaa isagoo aan dhaqaaqin, mise si kale ayuu u dhaqmaa? Qor waxa aad aragto, xayawaanka kee yahay, iyo tan iyo goorma. U sheeg madaxaaga ama dhakhtarka xoolaha. Weligaa daawo ha siin adigoo keligaa go'aansaday, xitaa daawo caawisay xayawaan kale. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.sickanimal.p': "Lambar 12 ma uusan cunin tan iyo saaka.", // nieuw, nalezen
+    'c.sickanimal.s': "Bakayle ayaan cunin cuntadiisa tan iyo shalay. Khaanadda waxaa saaran daawo caawisay bakayle kale. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.sickanimal.o1': "U sheeg madaxaaga waxa aad aragtay.", // nieuw, nalezen
+    'c.sickanimal.o2': "Adigu bakaylaha sii daawadaas.", // nieuw, nalezen
+    'c.sickanimal.o3': "Sug dhowr maalmood oo eeg inuu cuno.", // nieuw, nalezen
+    'c.sickanimal.w': "Dhakhtarka xoolaha keliya ayaa go'aamiya daawada. Waxa aad aragtay, iyo tan iyo goorma, ayaa dhakhtarka ugu badan caawiya.", // nieuw, nalezen
+    'l.petowner': "Milkiilaha iyo xayawaanka guriga", // nieuw, nalezen
+    'w.eigenaar': "milkiilaha", // nieuw, nalezen
+    'w.huisdier': "xayawaanka guriga", // nieuw, nalezen
+    'w.vaccinatie': "tallaalka", // nieuw, nalezen
+    'w.chip': "maykarojibka", // nieuw, nalezen
+    'w.borstelen': "shanlayn", // nieuw, nalezen
+    'w.vacht': "dhogorta", // nieuw, nalezen
+    's.petowner.1': "Bello waxaad soo qaadan kartaa saacadda shanta.", // nieuw, nalezen
+    's.petowner.2': "Eygaagu ma qaatay tallaalada oo dhan?", // nieuw, nalezen
+    's.petowner.3': "Maanta dhogortiisa waan shanleeyay.", // nieuw, nalezen
+    'c.petowner.q': "Luna sidee bay ahayd?", // nieuw, nalezen
+    'c.petowner.a': "Waa fiicnayd. Si fiican ayay wax u cuntay oo aad ayay u ciyaartay.", // nieuw, nalezen
+    'c.petowner': "U sheeg milkiilaha sida ay ahayd", // nieuw, nalezen
+    'c.petowner.b': "Dad badan, xayawaanka guriga waa qayb ka mid ah qoyska. Marka milkiile keeno ama soo qaado xayawaan, salaan xayawaanka iyo milkiilaha. Milkiilaha ku dheh “u”. Si gaaban ugu sheeg sida ay ahayd: wax ma cunay, ma ciyaaray, ma seexday? Wax ma dareentay, sida nabar ama rabitaan cunto oo yaraaday? Si deggan u sheeg, oo sheeg cidda ay weydiin karaan.", // nieuw, nalezen
+    'c.petowner.p': "Si fiican ayay wax u cuntay oo aad ayay u ciyaartay.", // nieuw, nalezen
+    'c.petowner.s': "Milkiile ayaa soo qaadanaysa eygeeda. Waxaad dareentay in eygu aad u xagtay dhegtiisa. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.petowner.o1': "Si deggan ugu sheeg waxa aad aragtay.", // nieuw, nalezen
+    'c.petowner.o2': "Waxba ha odhan, iyadaa arki doonta.", // nieuw, nalezen
+    'c.petowner.o3': "U sheeg in eygu buko.", // nieuw, nalezen
+    'c.petowner.w': "Milkiiluhu waxay doonaysaa inay ogaato sida xayawaankeedu yahay. Waxa aad aragtay ayaa ka caawiya inay go'aansato inay u tagto dhakhtarka xoolaha.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'u.hotel': "Ka shaqaynta hudheel", // nieuw, nalezen
+    'l.buffet': "Buufeeyga quraacda", // nieuw, nalezen
+    'w.buffet': "buufeeyga (martidu iyagaa cuntada qaata)", // nieuw, nalezen
+    'w.roerei': "ukunta la qasay", // nieuw, nalezen
+    'w.servet': "shukumaanka miiska", // nieuw, nalezen
+    'w.dekken': "miiska diyaarin", // nieuw, nalezen
+    'w.koffiekan': "jalxadda kafeega", // nieuw, nalezen
+    'w.op': "dhammaaday (waxba ma harin)", // nieuw, nalezen
+    's.buffet.1': "Ukunta la qasay waxay ku dhow dahay inay dhammaato. Mid cusub ayaan keenayaa.", // nieuw, nalezen
+    's.buffet.2': "Miisaska ayaan u diyaarinayaa quraacda.", // nieuw, nalezen
+    's.buffet.3': "Buufeeygu wuxuu xirmaa saacadda toban iyo badh.", // nieuw, nalezen
+    'c.buffet.q': "Kafee weli ma jiraa?", // nieuw, nalezen
+    'c.buffet.a': "Haa, isla markiiba jalxad kafee oo cusub ayaan keenayaa.", // nieuw, nalezen
+    'c.buffet': "Martida marka hore, xitaa marinka", // nieuw, nalezen
+    'c.buffet.b': "Hudheelka martidu waa kow: marinka, wiishka iyo buufeeyga. Istaag, dhinac u leexo oo salaan: “Goedemorgen”. Ha kula hadlin cod dheer saaxiibada shaqada ama taleefanka meel ay martidu ku maqli karto. Buufeeyga ka dhig mid buuxa oo nadiif ah, oo saxammada madhan isla markiiba qaad. Buufeeyga ha ka cunin, ilaa madaxaagu kuu oggolaado mooyee. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.buffet.p': "Subax wanaagsan. Fadlan, adigu hormar.", // nieuw, nalezen
+    'c.buffet.s': "Tareey buuxa ayaad ku sidaa marin cidhiidhi ah. Marti ayaa kaa soo horjeedda. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.buffet.o1': "Istaag, dhinac u leexo oo martida salaan.", // nieuw, nalezen
+    'c.buffet.o2': "Si dhakhso ah u soco, tareeygu waa culus yahay.", // nieuw, nalezen
+    'c.buffet.o3': "Martida ka codso inay dhinac kuu leexato.", // nieuw, nalezen
+    'c.buffet.w': "Martidu way dareemaan sida shaqaaluhu ula dhaqmaan. Istaag gaaban iyo salaan ayaa ah waxa hudheel wanaagsan filayo.", // nieuw, nalezen
+    'l.linen': "Qolka go'yaasha", // nieuw, nalezen
+    'w.wasgoed': "dharka la dhaqayo", // nieuw, nalezen
+    'w.linnenkamer': "qolka go'yaasha iyo tuwaalada", // nieuw, nalezen
+    'w.vouwen': "laalaabid", // nieuw, nalezen
+    'w.vlek': "barta wasakhda", // nieuw, nalezen
+    'w.wasmachine': "mashiinka dharka dhaqa", // nieuw, nalezen
+    'w.droger': "qalajiyaha (mashiin)", // nieuw, nalezen
+    's.linen.1': "Tuwaalada sidan u laalaab, cidhifka hore u jeedi.", // nieuw, nalezen
+    's.linen.2': "Go'kan bar wasakh ah ayuu leeyahay. Dhinac ayaan dhigayaa.", // nieuw, nalezen
+    's.linen.3': "Qalajiyuhu waa dhammaaday. Dharka ka soo saar.", // nieuw, nalezen
+    'c.linen.q': "Maxaad go'gaas dhinac u dhigaysaa?", // nieuw, nalezen
+    'c.linen.a': "Bar wasakh ah ayaa ku taal. Taas marti ma siinno.", // nieuw, nalezen
+    'c.linen': "Dharka qoyan waa culus yihiin", // nieuw, nalezen
+    'c.linen.b': "Go'yaal iyo tuwaalo qoyan way ka culus yihiin sida aad u malaynayso. Isticmaal gaadhiga, oo ha buuxin si xad dhaaf ah: waa inaad ka dul arki kartaa. Jilbaha laab marka aad dharka mashiinka ka soo saarayso. Weligaa gacantaada ha gelin mashiin weli wareegaya. Go' leh bar wasakh ah ama god wuxuu galaa bac gaar ah, qol dib uguma noqdo. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.linen.p': "Gaadhigu wuu buux dhaafay. Laba jeer ayaan tagayaa.", // nieuw, nalezen
+    'c.linen.s': "Gaadhiga dharka aad buu u buuxaa oo kama dul arki kartid. Wiishku wuxuu ku yaal dhammaadka marinka. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.linen.o1': "Qayb ka dhig, oo laba jeer soco.", // nieuw, nalezen
+    'c.linen.o2': "Si kastaba u riix, tartiib iyo taxaddar.", // nieuw, nalezen
+    'c.linen.o3': "Gadaashaada u jiid si aad u aragto.", // nieuw, nalezen
+    'c.linen.w': "Gaadhi aanad ka dul arki karin wuxuu ku dhici karaa marti ama saaxiib shaqo. Jiididdiisuna kama wanaagsana: dhabarkaaga ayay waxyeelaysaa, mana aragtid waxa gadaashaada ah. Laba socod waxay qaataan dhowr daqiiqo; shil wuxuu qaataa waqti aad uga badan.", // nieuw, nalezen
+    'l.knock': "Marka hore garaac", // nieuw, nalezen
+    'w.aankloppen': "garaacid (albaab)", // nieuw, nalezen
+    'w.nietstoren': "ha dhibin (calaamadda albaabka)", // nieuw, nalezen
+    'w.schoonmaakkar': "gaadhiga nadiifinta", // nieuw, nalezen
+    'w.minibar': "minibaarka (qaboojiye yar)", // nieuw, nalezen
+    'w.sleutelkaart': "kaarka furaha", // nieuw, nalezen
+    'w.later': "goor dambe", // nieuw, nalezen
+    's.knock.1': "Laba jeer garaac, oo sheeg cidda aad tahay.", // nieuw, nalezen
+    's.knock.2': "Calaamadda ha dhibin ma ku sudhan tahay albaabka? Markaa ha gelin.", // nieuw, nalezen
+    's.knock.3': "Kaarkayga furuhu kuma shaqeeyo albaabkan.", // nieuw, nalezen
+    'c.knock.q': "Qolkayga goor dambe ma nadiifin kartaa?", // nieuw, nalezen
+    'c.knock.a': "Dabcan. Saacaddee ayaa kugu habboon?", // nieuw, nalezen
+    'c.knock': "Garaac, sug, sheeg cidda aad tahay", // nieuw, nalezen
+    'c.knock.b': "Ka hor intaadan gelin qolka marti: laba jeer garaac, sheeg cidda aad tahay (“Schoonmaak” ama “Housekeeping”) oo wax yar sug. Mar kale garaac. Kaliya markaas albaabka fur, oo furan u daa inta aad shaqaynayso. Martidu weli gudaha ma joogtaa? Weydii goorta aad soo noqon karto. Calaamadda “Niet storen” macnaheedu waa: ha gelin. Calaamaddu maalinta oo dhan ma sudhan tahay? U sheeg madaxaaga. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.knock.p': "Subax wanaagsan, nadiifinta. Ma soo geli karaa?", // nieuw, nalezen
+    'c.knock.s': "Waad garaacdaa oo sheegtaa cidda aad tahay. Cidna kuuma jawaabto, laakiin waxaad maqlaysaa biyo ku socda musqusha. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.knock.o1': "Goor dambe soo noqo, marka hore qol kale samee.", // nieuw, nalezen
+    'c.knock.o2': "Si aamusnaan ah u gal oo sariirta ka bilow.", // nieuw, nalezen
+    'c.knock.o3': "Albaabka musqusha garaac oo weydii.", // nieuw, nalezen
+    'c.knock.w': "Martidu qolka ayay joogtaa oo qofna ma filayso. Goor dambe soo noqoshadu waxay ilaalisaa sirta martida, iyo taada.", // nieuw, nalezen
+    'l.lostfound': "Wax ma heshay? Dhiib", // nieuw, nalezen
+    'w.gevonden': "shayga la helay", // nieuw, nalezen
+    'w.portemonnee': "boorsada lacagta", // nieuw, nalezen
+    'w.afgeven': "dhiibid", // nieuw, nalezen
+    'w.oplader': "shaarjarka (taleefanka)", // nieuw, nalezen
+    'w.sieraad': "qurxinta (dahab)", // nieuw, nalezen
+    'w.zonnebril': "muraayadaha qorraxda", // nieuw, nalezen
+    's.lostfound.1': "Boorso lacageed ayaan ka helay qolka 108.", // nieuw, nalezen
+    's.lostfound.2': "Ku dhiib soo dhoweynta.", // nieuw, nalezen
+    's.lostfound.3': "Qor meesha iyo goorta aad heshay.", // nieuw, nalezen
+    'c.lostfound.q': "Maxaad ku samaynaysaa shaarjarkaas?", // nieuw, nalezen
+    'c.lostfound.a': "Wuxuu yaallay qolka 12. Waxaan u dhiibayaa soo dhoweynta.", // nieuw, nalezen
+    'c.lostfound': "Ma heshay? Had iyo jeer dhiib", // nieuw, nalezen
+    'c.lostfound.b': "Martidu waxay illaawaan waxyaabo: shaarjar, muraayado, faraanti, lacag. Wax kasta oo aad hesho, xitaa wax yar ama raqiis ah, isla markiiba u dhiib soo dhoweynta ama madaxaaga. Sheeg ama qor qolka iyo goorta aad heshay. Weligaa waxba ha haysan, weligaana ha siin qof yidhaahda waa kayga: soo dhoweyntu taas ayay hubisaa. Haysashada shay la helay waxay kaa qaadi kartaa shaqadaada. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.lostfound.p': "Kan waxaan ka helay qolka 12.", // nieuw, nalezen
+    'c.lostfound.s': "Qol sariirtiisa hoosteeda waxaad ka heshaa warqad 20 euro ah. Martidu horay ayay u baxday. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.lostfound.o1': "Dhiib, oo sheeg qolka.", // nieuw, nalezen
+    'c.lostfound.o2': "Hayso, martidu ma dareemi doonto.", // nieuw, nalezen
+    'c.lostfound.o3': "Halkaas uga tag martida xigta.", // nieuw, nalezen
+    'c.lostfound.w': "Lacagtuna waa shay la helay. Dhiibiddu way ku ilaalisaa: qofna goor dambe ma odhan karo adaa qaatay.", // nieuw, nalezen
+    'u.recreation': "Kaamka, baarka iyo munaasabadaha", // nieuw, nalezen
+    'l.campsite': "Kaamka", // nieuw, nalezen
+    'w.camping': "kaamka (goobta teendhooyinka)", // nieuw, nalezen
+    'w.tent': "teendhada", // nieuw, nalezen
+    'w.caravan': "karafaanka", // nieuw, nalezen
+    'w.sanitairgebouw': "dhismaha musqulaha iyo qubeyska", // nieuw, nalezen
+    'w.standplaats': "goobta (teendho ama karafaan)", // nieuw, nalezen
+    'w.bungalow': "guriga fasaxa", // nieuw, nalezen
+    's.campsite.1': "Dhismaha musqulaha iyo qubeyska maalintii saddex jeer ayaan nadiifiyaa.", // nieuw, nalezen
+    's.campsite.2': "Goobtaadu waa lambar 45, bannaanka cawska agtiisa.", // nieuw, nalezen
+    's.campsite.3': "Guriga fasaxu waa inuu madhan yahay saacadda tobanka.", // nieuw, nalezen
+    'c.campsite.q': "Xaggee ku tuuri karaa qashinkayga?", // nieuw, nalezen
+    'c.campsite.a': "Weelasha qashinka waxay yaallaan albaabka laga soo galo agtiisa. Waan kula socon doonaa.", // nieuw, nalezen
+    'c.campsite': "Iyagu fasax bay ku jiraan, adiguna shaqo", // nieuw, nalezen
+    'c.campsite.b': "Kaamka ama baarka fasaxa martidu way nasanayaan, mararka qaarna way qaylo badan yihiin. Saaxiibtinimo muuji, laakiin xeerarka goobtu qof walba way khuseeyaan: aamusnaan habeenkii, baabuur cawska ma galo, qashinka weelasha. Dood ha gelin. Xeerka si deggan u sharax, oo u yeer saaxiib shaqo ama ilaalada haddii martidu dhegeysan waydo. Habeenkii weligaa keligaa ha u tegin koox qaylo badan. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.campsite.p': "Muusikada wax yar ma yarayn kartaa? Waa waqtiga nasashada habeenkii.", // nieuw, nalezen
+    'c.campsite.s': "Saacadda kow iyo toban iyo badh habeenkii koox marti ah ayaa muusik cod dheer leh shidaya. Marti kale ayaa kuu soo cabanaya. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.campsite.o1': "Saaxiib shaqo la tag, oo si edeb leh u codso.", // nieuw, nalezen
+    'c.campsite.o2': "Adigu muusikadooda dami.", // nieuw, nalezen
+    'c.campsite.o3': "Sug, waqti kadib iyagaa iska joojin doona.", // nieuw, nalezen
+    'c.campsite.w': "Codsi edeb leh inta badan wuu shaqeeyaa, markaad saaxiib shaqo la joogtona keligaa ma tihid. Haddii ay sii socoto, ilaaladaa la wareegta: taasi waa shaqadooda, ma aha dagaal adiga kugu waajib ah.", // nieuw, nalezen
+    'l.themepark': "Goobta ciyaarta", // nieuw, nalezen
+    'w.attractie': "ciyaarta (beerta madadaalada)", // nieuw, nalezen
+    'w.wachtrij': "safka", // nieuw, nalezen
+    'w.beugel': "birta badbaadada (ciyaarta)", // nieuw, nalezen
+    'w.meetlat': "cabbirka dhererka", // nieuw, nalezen
+    'w.draaimolen': "ciyaarta wareegta (fardaha)", // nieuw, nalezen
+    'w.groot': "dherer ku filan", // nieuw, nalezen
+    's.themepark.1': "Birta badbaadada hoos u soo dhig ilaa aad maqasho kilig.", // nieuw, nalezen
+    's.themepark.2': "Weli aad ayaad ugu yar tahay ciyaartan. Waan ka xumahay.", // nieuw, nalezen
+    's.themepark.3': "Fadhiga ku sii jir ilaa ciyaartu gebi ahaanba istaagto.", // nieuw, nalezen
+    'c.themepark.q': "Wiilkayga si kastaba ma geli karaa? Wuxuu ku dhow yahay dherer ku filan.", // nieuw, nalezen
+    'c.themepark.a': "Maya, waan ka xumahay. Waa badbaadadiisa darteed.", // nieuw, nalezen
+    'c.themepark': "Xeerka badbaadadu weligii ma leexdo", // nieuw, nalezen
+    'c.themepark.b': "Ciyaarta, badbaadadu waxay ka horraysaa marti faraxsan. Bir kasta adigu hubi, xitaa marka martidu sheegto inay xiran tahay. Cabbirka dhererku waa xeer adag: xariiqda hoosteeda macnaheedu waa maya, xitaa marka waalid cadhooto. Ciyaarta kaliya bilow marka qof walba fadhiyo oo meeshu bannaan tahay. Ma aragtaa wax qariib ah inta ciyaartu socoto? Riix joojiyaha oo u yeer madaxaaga. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.themepark.p': "Waan ka xumahay, runtii lama oggola. Waa badbaadadiisa darteed.", // nieuw, nalezen
+    'c.themepark.s': "Wiil ayaa wax yar ka hooseeya xariiqda cabbirka dhererka. Aabbihii wuxuu yidhi: “Iska daa, waa hal sentimitir oo keliya.” Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.themepark.o1': "Si edeb leh u diid, oo sharax sababta.", // nieuw, nalezen
+    'c.themepark.o2': "U oggolow, hal sentimitir waxba ma aha.", // nieuw, nalezen
+    'c.themepark.o3': "U oggolow haddii aabbihii ag fadhiisto.", // nieuw, nalezen
+    'c.themepark.w': "Birta badbaadada waxaa loo sameeyay jidh cabbir gaar ah leh. Xariiqda hoosteeda, ilmuhu wuu ka sibxan karaa.", // nieuw, nalezen
+    'l.festival': "Fastifaalka", // nieuw, nalezen
+    'w.festival': "fastifaalka", // nieuw, nalezen
+    'w.podium': "masraxa", // nieuw, nalezen
+    'w.polsbandje': "xargaha curcurka (tigidhka)", // nieuw, nalezen
+    'w.afbouwen': "furfurid (masrax, teendho)", // nieuw, nalezen
+    'w.dranghek': "xayndaabka dadka", // nieuw, nalezen
+    'w.menigte': "dadka badan", // nieuw, nalezen
+    's.festival.1': "Fadlan i tus xargahaaga curcurka.", // nieuw, nalezen
+    's.festival.2': "Fastifaalka kadib masraxa ayaan furfurnaa.", // nieuw, nalezen
+    's.festival.3': "Albaabka degdegga had iyo jeer bannaan ka dhig.", // nieuw, nalezen
+    'c.festival.q': "Xargihii curcurka waan lumiyay. Si kastaba ma geli karaa?", // nieuw, nalezen
+    'c.festival.a': "Anigu ma go'aamin karo taas. Fadlan u tag xafiiska tigidhada ee albaabka agtiisa.", // nieuw, nalezen
+    'c.festival': "Biyo, xirayaasha dhegaha, iyo indho dadka ku eeg", // nieuw, nalezen
+    'c.festival.b': "Maalmaha fastifaalku waa dheer yihiin, kulul yihiin oo qaylo badan yihiin. Biyo badan cab, oo xiro xirayaasha dhegaha ee lagu siiyo. Ogow meesha ay yaallaan albaabada degdegga iyo goobta gargaarka degdegga ah. Albaabada iyo waddooyinka bannaan ka dhig. Ma aragtaa qof u muuqda inuusan fiicnayn, ama is-riixriix xayndaabka agtiisa? Isla markiiba raadiyaha ku sheeg, oo qofka la joog ilaa caawimo timaado. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.festival.p': "Qof ayaan fiicnayn masraxa agtiisa. Soo dir gargaarka degdegga ah (EHBO).", // nieuw, nalezen
+    'c.festival.s': "Masraxa hortiisa gabadh ayaa u muuqata mid midabkeedu aad u baxay. Waxay ku fadhiisataa dhulka. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.festival.o1': "La joog, oo raadiyaha ku wac gargaarka.", // nieuw, nalezen
+    'c.festival.o2': "Wax yar oo biyahaaga ah sii, oo socod sii wad.", // nieuw, nalezen
+    'c.festival.o3': "U sheeg saaxiibadeed inay banaanka u saaraan.", // nieuw, nalezen
+    'c.festival.w': "Dad badan dhexdooda, caawimadu way soo daahi kartaa. Wicitaankaaga raadiyaha iyo joogitaankaagu ayaa farqiga sameeya.", // nieuw, nalezen
+    'l.lostchild': "Ilmo lumay", // nieuw, nalezen
+    'w.verdwaald': "lumay (jidka ma yaqaan)", // nieuw, nalezen
+    'w.ontmoetingspunt': "goobta kulanka", // nieuw, nalezen
+    'w.omroepen': "ku dhawaaqid (sameecadaha)", // nieuw, nalezen
+    'w.jas': "jaakadda", // nieuw, nalezen
+    'w.pet': "koofiyadda", // nieuw, nalezen
+    'w.beschrijving': "sharaxaadda (sida qof u eg yahay)", // nieuw, nalezen
+    's.lostchild.1': "Magacaa? Waalidkaa xaggee bay joogaan?", // nieuw, nalezen
+    's.lostchild.2': "Muxuu xiran yahay? Jaakad cas iyo koofiyad buluug ah.", // nieuw, nalezen
+    's.lostchild.3': "Ila kaalay goobta kulanka.", // nieuw, nalezen
+    'c.lostchild.q': "Wiilkaygii ma arko mar dambe!", // nieuw, nalezen
+    'c.lostchild.a': "Is deji. Muxuu xiran yahay? Isla markiiba waan soo sheegayaa.", // nieuw, nalezen
+    'c.lostchild': "Ilmo lumay: la joog, sharax, wac", // nieuw, nalezen
+    'c.lostchild.b': "Ilmo lumay wuu baqaa. Ilmaha la joog, u foorarso heerka dhererkiisa oo si deggan ula hadal. Marka hore soo sheeg: raadiyaha ku wac goobta kulanka ama madaxaaga. Kadib samee waxay kuu sheegaan: inta badan ilmaha waxaad geysaa goobta kulanka, adigoo mara jidad dad badani ku jiraan. Weligaa ha ka bixin baarka ama goobta adigoo ilmo wata. Sheeg sida ilmuhu u eg yahay: da'da, dharka, midabka timaha. Waalid ilmo raadinaya: isla su'aalahaas weydii, oo isla markiiba soo sheeg. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.lostchild.p': "Ilmo ayaan helay, wiil qiyaastii shan jir ah, jaakad cas qaba.", // nieuw, nalezen
+    'c.lostchild.s': "Ciyaarta wareegta agteeda gabadh yar ayaa ooyaysa. Hooyadeed ma helayso. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.lostchild.o1': "La joog, oo wac goobta kulanka.", // nieuw, nalezen
+    'c.lostchild.o2': "Gacanta qabo oo baarka ka raadi.", // nieuw, nalezen
+    'c.lostchild.o3': "U sheeg inay halkan sugto, oo raadi.", // nieuw, nalezen
+    'c.lostchild.w': "Waalidkuna way raadinayaan. Marka hore soo sheeg: markaas baarku wuu ogaanayaa, waalidkana meel isku mid ah ayuu u dirayaa.", // nieuw, nalezen
   },
 };
 

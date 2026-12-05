@@ -6,7 +6,7 @@ import { BeNote } from './BeNote';
 import { lessonNlOnly } from '../content/taalBe';
 import type { Lesson, Sentence } from '../content/types';
 import type { SectorChoice } from '../content/sectors';
-import { gloss, said, saidLang, ui, withoutN, type Bilingual } from '../i18n';
+import { gloss, joinUi, said, saidLang, ui, withoutN, type Bilingual } from '../i18n';
 import type { Gender, HelpLanguage, UiKey } from '../i18n/types';
 import { autoSpeak, endLessonPace, hasClip, onSoundNeedsInternet, playSounds, sounds, speak, startLessonPace, stopSpeech, surelySilent } from '../lib/audio';
 import { playing, pointsFor } from '../lib/play';
@@ -1111,6 +1111,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const pastSaid = feedback && doneWord ? (pair?.nl ?? '').split(' ').map((w) => w.replace(/[.!?]+$/, '')) : [];
   const doneAt = pastSaid.indexOf(doneWord);
   const clampAt = doneAt > 1 ? [1, doneAt] : [];
+  // A done line with "ben" (3 of the 18) also says when it is "ben"; the others keep the short rule.
+  const withBen = clampAt.length > 0 && pastSaid[1]?.toLowerCase() === 'ben';
   const marked = (i: number) => i === verbAt || clampAt.includes(i);
   const pairLine = pair && sayable ? (
     <div className="feedback-pair feedback-say">
@@ -1145,8 +1147,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       )}
       {clampAt.length > 0 && (
         <p className="feedback-verb">
-          <NlPair nlFirst nl="Klaar: heb of ben op plek 2, het werkwoord aan het eind." nlClass="feedback-verb-nl" text={ui('pastRule', lang)} />
-          <HelpSay text={lang?.ui.pastRule} lang={lang} />
+          <NlPair nlFirst nl={withBen ? 'Klaar: heb of ben op plek 2, het werkwoord aan het eind. Ben bij gaan, komen en beginnen, en als je naar een andere plek gaat.' : 'Klaar: heb of ben op plek 2, het werkwoord aan het eind.'} nlClass="feedback-verb-nl" text={withBen ? joinUi(ui('pastRule', lang), ui('pastRuleBen', lang)) : ui('pastRule', lang)} />
+          <HelpSay text={lang ? (withBen ? `${lang.ui.pastRule} ${lang.ui.pastRuleBen}` : lang.ui.pastRule) : undefined} lang={lang} />
         </p>
       )}
     </div>

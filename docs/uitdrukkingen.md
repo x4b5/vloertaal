@@ -6,7 +6,8 @@ inhoud staat in `src/content/sayings.ts`.
 ## Hoe het werkt
 
 - **Het onderwerp** "Uitdrukkingen en gezegden" (thema Samenwerken) komt in het lespad direct na
-  "Omgang met collega's". Het heeft twee lessen van zes uitdrukkingen, plus de gemengde herhaling.
+  "Omgang met collega's". Het heeft vier lessen van zes uitdrukkingen (de laatste twee sinds 4 december 2026: als het druk
+  wordt, en na een fout), plus de gemengde herhaling.
   Een uitdrukking wordt geleerd als een gewoon woord, met twee regels erbij:
   - het plaatje en **"Letterlijk"** laten zien wat de woorden zeggen ("een klein ei");
   - **"Het betekent"** laat zien wat ermee bedoeld wordt ("heel makkelijk").
@@ -53,6 +54,39 @@ Zinnen: "Dat klusje is een eitje." · "Het werk loopt als een trein." · "Kom, w
 | een hart onder de riem | a heart under the belt | kind words that give courage |
 
 Zinnen: "Trek aan de bel als het niet veilig is." · "Ik loop echt op mijn tandvlees." · "Ik val maar met de deur in huis."
+
+### Les "When it gets busy"
+
+| Uitdrukking | Letterlijk (Engels in de app) | Betekenis (Engels in de app) |
+|---|---|---|
+| een tandje bijzetten | to add a little tooth (of a gear) | to work a bit faster |
+| uit de hand lopen | to walk out of the hand | to get out of control |
+| snel schakelen | to change gear fast | to adjust quickly to something new |
+| op rolletjes lopen | to run on little wheels | to go smoothly |
+| de kantjes ervan aflopen | to walk the little edges off it | to do as little work as possible |
+| de klok rond werken | to work the clock round | to work day and night, without stopping |
+
+Zinnen: "We moeten een tandje bijzetten." · "Het loopt uit de hand. Ik heb hulp nodig." · "Gelukkig loopt alles weer op rolletjes."
+
+### Les "When something goes wrong"
+
+| Uitdrukking | Letterlijk (Engels in de app) | Betekenis (Engels in de app) |
+|---|---|---|
+| een steekje laten vallen | to drop a little stitch | to make a small mistake |
+| zand erover | sand over it | let us forget it, it is forgiven |
+| door de mand vallen | to fall through the basket | to be found out (a lie or a trick) |
+| de koppen bij elkaar steken | to put the heads together | to talk together to find a solution |
+| buiten je boekje gaan | to go outside your little book | to do more than you are allowed to |
+| puin ruimen | to clear away rubble | to fix a mess (often one that someone else made) |
+
+Zinnen: "Sorry, ik heb een steekje laten vallen." · "Laten we de koppen bij elkaar steken." · "Dat beslis ik niet zelf. Dan ga ik buiten mijn boekje."
+
+**Kwaliteitsronde (5 december 2026).** Twee nalezers keken deze twee lessen na:
+- "de klok rond" zegt niemand los; het is nu "de klok rond werken".
+- De boekje-zin herhaalde zichzelf ("Dat mag ik niet. Dan ga ik buiten mijn boekje.").
+- In de tip stond "A mistake is not a shame here"; dat betekent in het Engels "geen jammer".
+- **België:** daar zegt men vaak "een tandje bijsteken" en "op wieltjes lopen". Dat staat in
+  `src/content/taalBe/inventory.ts`, voor een Vlaamse NT2-docent.
 
 ## In latere lessen
 

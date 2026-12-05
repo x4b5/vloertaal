@@ -192,6 +192,9 @@ export default {
   // On the intro card: the hands turn the steering wheel back to straight.
   'w.rijden': () => (
     <Move kind="turn" turn={-35} at={[60, 64]}>
+      {/* A lighter rim under the dark wheel, for the dark card (docs/tekenstijl.md, 5 December 2026) */}
+      <circle cx="60" cy="64" r="38" fill="none" stroke={PAL.steelDark} strokeWidth="14.4" />
+      <path d="M24 66H96M60 66V100" stroke={PAL.steelDark} strokeWidth="13.4" strokeLinecap="round" />
       <circle cx="60" cy="64" r="38" fill="none" stroke={PAL.slate} strokeWidth="10" />
       <path d="M30 42A38 38 0 0 1 56 26" fill="none" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" opacity=".7" />
       <path d="M24 66H96M60 66V100" stroke={PAL.slate} strokeWidth="9" strokeLinecap="round" />
@@ -203,9 +206,13 @@ export default {
   ),
 
   // "zwaar": heavy — an iron weight with a handle presses on the floor (lines pushed down)
+  // A lighter rim under the handle and the weight, so the dark iron reads on the dark card
+  // (docs/tekenstijl.md, 5 December 2026).
   'w.zwaar': () => (
     <g>
       <Ground cx={60} cy={102} rx={50} ry={6} />
+      <path d="M44 42V34A16 16 0 0 1 76 34V42" fill="none" stroke={PAL.steelDark} strokeWidth="13" strokeLinecap="round" />
+      <path d="M34 40H86L100 100H20Z" fill="none" strokeLinejoin="round" stroke={PAL.steelDark} strokeWidth="8.4" />
       <path d="M44 42V34A16 16 0 0 1 76 34V42" fill="none" stroke={PAL.slateDark} strokeWidth="9" strokeLinecap="round" />
       <Shade color={PAL.slateDark} opacity={1} at={[98, 74, 14, 34]}>
         <path d="M34 40H86L100 100H20Z" fill={PAL.slate} strokeLinejoin="round" stroke={PAL.slate} strokeWidth="4" />

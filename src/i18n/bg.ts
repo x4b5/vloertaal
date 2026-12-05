@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Строителство',
     sectorProduction: 'Производство',
     sectorCare: 'Грижа за хора',
-    sectorHospitality: 'Хотели и ресторанти',
+    sectorHospitality: 'Ресторанти и кафенета', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'Магазин и супермаркет', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Почистване',
     sectorHorticulture: 'Градинарство', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -292,8 +292,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'Включено',
     settingOff: 'Изключено',
     sectorGroupMake: 'Производство и превоз',
-    sectorGroupCare: "Грижа за хора и деца", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupShop: 'Магазини и заведения', // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "Грижа за хора, деца и животни", // nieuw, nalezen
+    sectorGroupShop: 'Магазини, заведения и отдих', // nieuw, nalezen
     sectorGroupBuild: 'Строителство и техника', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Женски глас',
     voiceMan: 'Мъжки глас',
@@ -485,6 +485,7 @@ const lang: HelpLanguageSource = {
     keptNofM: 'Думи отпреди 2 седмици или повече: още помниш {n} от {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Глаголът е на място 2.', // nieuw, nalezen // nagelezen AI 28 nov
     pastRule: 'Готово: heb или ben на място 2, глаголът накрая.', // nieuw, nalezen
+    pastRuleBen: 'Ben с „отивам“, „идвам“ и „започвам“ (gaan, komen, beginnen) и когато отиваш на друго място.', // nieuw, nalezen
     playPoints: 'Точки', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Всички твои точки', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Атмосфера', // nieuw, nalezen // nagelezen AI 28 nov
@@ -494,6 +495,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Обслужване и охрана", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Работа на открито", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Грижа за деца", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "Животни и добитък", // nieuw, nalezen
+    sectorRecreation: "Хотел и отдих", // nieuw, nalezen
     sectorWaste: "Отпадъци и рециклиране", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Хранителна промишленост", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Охрана", // nieuw, nalezen // nagelezen AI 28 nov

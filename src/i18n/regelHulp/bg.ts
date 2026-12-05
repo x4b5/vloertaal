@@ -9,6 +9,7 @@ const lines: Record<string, string> = {
   'AI helpt, maar maakt fouten. Check belangrijke dingen bij een mens.': 'AI помага, но прави грешки. Проверявай важните неща с човек.',
   'Afspraak is afspraak. Lukt het niet? Zeg het op tijd.': 'Уговорката си е уговорка. Не успяваш? Кажи навреме.',
   'Allergie? Raad nooit. Vraag het na in de keuken.': 'Алергия? Никога не гадай. Питай в кухнята.',
+  'Bedien een attractie alleen na instructie. Bij gevaar: stop hem, en meld het.': 'Работи с атракцион само след инструктаж. При опасност: спри го и съобщи.', // nieuw, nalezen
   'Beschermende spullen krijg je gratis van je werkgever.': 'Предпазните средства получаваш безплатно от работодателя си.',
   'Bewaar je diploma\'s en certificaten goed. Maak er ook een foto van.': 'Пази добре дипломите и сертификатите си. Снимай ги също.',
   'Bruto is vóór belasting. Netto krijg je op je rekening.': 'Бруто е преди данъците. Нето е това, което получаваш по сметката си.',
@@ -22,6 +23,7 @@ const lines: Record<string, string> = {
   'Een cv is kort en eerlijk. Ook zorg en vrijwilligerswerk tellen.': 'CV-то е кратко и честно. Грижата за близки и доброволната работа също се броят.',
   'Een lint in de grond, een nest of een naald? Stop, en meld het.': 'Лента в земята, гнездо или игла? Спри и съобщи.', // nieuw, nalezen
   'Een sollicitatiemail: onderwerp, nette groet, waarom jij, en je cv erbij.': 'Имейл за кандидатстване: тема, учтив поздрав, защо точно ти, и приложи CV-то си.',
+  'Een ziek of gewond dier? Meld het meteen. Geef nooit zelf medicijnen.': 'Болно или ранено животно? Съобщи веднага. Никога не давай сам лекарства.', // nieuw, nalezen
   'Eerst checken, dan pas doorsturen. Wie zegt het, en waar staat het nog meer?': 'Първо провери, после препращай. Кой го казва и къде другаде го пише?',
   'Eerst de POK tekenen. Dan pas beginnen met je stage.': 'Първо подпиши договора за практика (POK). Чак после започни стажа си.',
   'Eerst een VOG en het register. Er kijkt of luistert altijd iemand mee.': 'Първо свидетелство за съдимост (VOG) и вписване в регистъра (personenregister). Винаги някой може да те види или чуе.', // nieuw, nalezen
@@ -37,6 +39,7 @@ const lines: Record<string, string> = {
   'Gedronken of drugs gebruikt? Dan werk je niet.': 'Има алкохол или наркотици в кръвта ти? Тогава не работиш.',
   'Geen opleiding? Dan rijd je niet op de heftruck.': 'Нямаш обучение? Тогава не караш мотокар.',
   'Geldzorgen? Vraag op tijd hulp. Hulp van de gemeente is gratis.': 'Проблеми с парите? Потърси помощ навреме. Помощта от общината е безплатна.',
+  'Gevonden spullen geef je altijd af. Valt een gast je lastig? Zeg het.': 'Намерените вещи винаги ги предаваш. Гост те тормози? Кажи го.', // nieuw, nalezen
   'Grijp nooit in een draaiende machine. Eerst moet hij stil.': 'Никога не бъркай в машина, която работи. Първо тя трябва да спре.',
   'Groet, wat je wilt, wanneer, en je naam. Lees het na voor je verstuurt.': 'Поздрав, какво искаш, кога, и името ти. Прочети го пак, преди да изпратиш.',
   'Haast en een knop? Niet klikken. Ga zelf naar de echte app.': 'Някой те кара да бързаш и има бутон? Не натискай. Отвори истинското приложение самостоятелно.',
@@ -58,6 +61,7 @@ const lines: Record<string, string> = {
   'Meer dan 5,5 uur werken? Dan heb je recht op pauze.': 'Работиш повече от 5,5 часа? Тогава имаш право на почивка.',
   'Meld elk ongeluk, ook een klein ongeluk.': 'Съобщавай за всяка злополука, дори за малка.',
   'Meng nooit schoonmaakmiddelen. Lees eerst het etiket.': 'Никога не смесвай почистващи препарати. Първо прочети етикета.',
+  'Mest geeft gevaarlijk gas. Ga nooit in een mestkelder of silo.': 'Торът отделя опасен газ. Никога не влизай в торовата яма (mestkelder) или в силоз.', // nieuw, nalezen
   'Minder dan 4 dagen van tevoren opgeroepen? Je mag nee zeggen.': 'Повикаха те за работа по-малко от 4 дни предварително? Можеш да кажеш „не“.',
   'Na Entree: ga door naar niveau 2, of werk en leer tegelijk.': 'След Entree: продължи на ниво 2 или работи и учи едновременно.',
   'Na een nachtdienst heb je recht op lange rust.': 'След нощна смяна имаш право на дълга почивка.',

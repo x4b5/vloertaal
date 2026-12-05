@@ -352,7 +352,7 @@ const t: CultureTranslation = {
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
     'c.donetoday.a.why': "Gefragt, ob der Boden fertig ist: ja, und was du noch gemacht hast.", // nieuw, nalezen
     'c.happened.a.why': "Gefragt, wer es gesehen hat: du, und du hast es schon gemeldet.", // nieuw, nalezen
-    'c.yesterday.a.why': "Gefragt, wo du warst: krank, und du hast rechtzeitig angerufen.", // nieuw, nalezen
+    'c.yesterday.a.why': "Gefragt, wo du warst: krank, und du hast um sieben angerufen.", // nieuw, nalezen
     'c.howwasit.a.why': "Gefragt, wie es gelaufen ist: gut, und was ihr gemacht habt.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Gefragt, warum du anrufst: Du kommst später, mit dem Grund.", // nieuw, nalezen
@@ -367,6 +367,24 @@ const t: CultureTranslation = {
     'c.checkfirst.a.why': "Nicht sicher: kein Versprechen, sondern den Vorgesetzten fragen.", // nieuw, nalezen
     'c.complaint.a.why': "Ein wütender Kunde: ein freundliches Wort, und der Vorgesetzte.", // nieuw, nalezen
     'c.athome.a.why': "Gefragt, wie lange es dauert: etwa eine Stunde, und alles ordentlich zum Schluss.", // nieuw, nalezen
+    // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
+    'c.feeding.a.why': "Gefragt, ob sie gefüttert sind: ja, und die Tränken kontrolliert.", // nieuw, nalezen
+    'c.mucking.a.why': "Gefragt, warum die Türen offen sind: Aufrühren macht Gas, also draußen bleiben.", // nieuw, nalezen
+    'c.milking.a.why': "Gefragt, welche Kuh: die Nummer, und ihre Milch bleibt draußen.", // nieuw, nalezen
+    'c.farmhygiene.a.why': "Gefragt, ob ein Freund schauen darf: nein, und warum.", // nieuw, nalezen
+    'c.kennel.a.why': "Gefragt, welcher Hund: der Name, und welche Leine man nimmt.", // nieuw, nalezen
+    'c.animalsafe.a.why': "Gefragt, ob man sie streicheln darf: lieber nicht, und warum.", // nieuw, nalezen
+    'c.sickanimal.a.why': "Gefragt, was los ist: was du gesehen hast, aufgeschrieben.", // nieuw, nalezen
+    'c.petowner.a.why': "Gefragt, wie es war: gut gefressen und gespielt.", // nieuw, nalezen
+    // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
+    'c.buffet.a.why': "Nach Kaffee gefragt: ja, und sofort eine neue Kanne.", // nieuw, nalezen
+    'c.linen.a.why': "Gefragt, warum: ein Fleck, und das ist nichts für einen Gast.", // nieuw, nalezen
+    'c.knock.a.why': "Gebeten, später zu kommen: natürlich, und um wie viel Uhr.", // nieuw, nalezen
+    'c.lostfound.a.why': "Nach dem Ladegerät gefragt: welches Zimmer, und abgegeben.", // nieuw, nalezen
+    'c.campsite.a.why': "Nach dem Müll gefragt: wo, und mitgehen.", // nieuw, nalezen
+    'c.themepark.a.why': "Gebeten, eine Ausnahme zu machen: ein freundliches Nein, und warum.", // nieuw, nalezen
+    'c.festival.a.why': "Gefragt, ob man trotzdem rein darf: nicht deine Entscheidung, und wohin.", // nieuw, nalezen
+    'c.lostchild.a.why': "Ein besorgter Elternteil: Ruhe, eine Frage, und eine Meldung.", // nieuw, nalezen
   },
 };
 

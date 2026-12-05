@@ -55,14 +55,15 @@ const wedge = (c: Pt, r: number, a: number, b: number) => {
 const DEPTH = 'translate(0 4)';
 
 export default {
-  // "de hoek": the angle — a navy L (two bars at a right angle) with a green arc in its corner.
+  // "de hoek": the angle — a navy L (two bars at a right angle) with a green arc in its corner. The navy rim
+  // for the dark card (docs/tekenstijl.md, 5 December 2026).
   'w.hoek': () => {
     const L = 'M23 16H29Q34 16 34 21V80H99Q104 80 104 85V91Q104 96 99 96H23Q18 96 18 91V21Q18 16 23 16Z';
     const arc = 'M66 80A32 32 0 0 0 34 48';
     return (
       <g strokeLinejoin="round">
-        <path d={L} fill={PAL.navyShade} transform={DEPTH} />
-        <path d={L} fill={PAL.navy} />
+        <path d={L} fill={PAL.navyShade} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" transform={DEPTH} />
+        <path d={L} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" />
         <path d={arc} fill="none" stroke={PAL.leafShade} strokeWidth="7" strokeLinecap="round" transform="translate(0 3)" />
         <path d={arc} fill="none" stroke={PAL.leaf} strokeWidth="7" strokeLinecap="round" />
         <Shine d="M23.5 23V64" width={3.4} opacity={0.5} />

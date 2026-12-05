@@ -111,7 +111,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Construction',
     sectorProduction: 'Production',
     sectorCare: 'Soins',
-    sectorHospitality: 'Hôtellerie et restauration',
+    sectorHospitality: 'Restaurant et café', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
     sectorRetail: 'Magasin et supermarché', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Nettoyage',
     sectorHorticulture: 'Horticulture', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -292,8 +292,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'Activé',
     settingOff: 'Désactivé',
     sectorGroupMake: 'Fabriquer et transporter',
-    sectorGroupCare: "Soins et enfants", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupShop: 'Commerce et restauration', // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupCare: "Soins, enfants et animaux", // nieuw, nalezen
+    sectorGroupShop: 'Commerce, restauration et loisirs', // nieuw, nalezen
     sectorGroupBuild: 'Bâtiment et technique', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Voix de femme',
     voiceMan: 'Voix d’homme',
@@ -485,6 +485,7 @@ const lang: HelpLanguageSource = {
     keptNofM: 'Mots d’il y a 2 semaines ou plus : tu en connaissais encore {n} sur {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Le verbe est en 2e position.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     pastRule: 'Fait : heb ou ben à la place 2, le verbe à la fin.', // nieuw, nalezen
+    pastRuleBen: 'Ben avec aller, venir et commencer (gaan, komen, beginnen), et quand tu vas vers un autre endroit.', // nieuw, nalezen
     playPoints: 'Points', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Tous tes points', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ambiance', // nieuw, nalezen // nagelezen AI 28 nov
@@ -494,6 +495,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Services et sécurité", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Travailler dehors", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Garde d’enfants", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorAnimals: "Animaux et élevage", // nieuw, nalezen
+    sectorRecreation: "Hôtel et loisirs", // nieuw, nalezen
     sectorWaste: "Déchets et recyclage", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Industrie alimentaire", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Sécurité et surveillance", // nieuw, nalezen // nagelezen AI 28 nov

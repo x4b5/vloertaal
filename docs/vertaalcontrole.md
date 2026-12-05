@@ -2854,3 +2854,176 @@ Let vooral op de beleefde vorm tegen klanten (het Nederlands gebruikt *u*) en op
 - Nagaan of 'Je suis désolé(e) pour vous' (m/f) en de x-vorm 'C’est vraiment embêtant pour vous' goed passen bij 'Wat vervelend voor u'.
 - Werkbon vertaald als 'le bon d’intervention', overschoen als 'la surchaussure': nagaan of dat gangbaar is.
 - Tiptitels genderneutraal gemaakt ('En cas de doute, ne promets rien', 'tu es en visite'): controleren of ze natuurlijk klinken.
+
+## Dieren (4 december 2026)
+
+Twee onderwerpen: "Werken met vee" (voeren, uitmesten, melken, hygiëne) en "Dierverzorging"
+(hokken, veilig met dieren, een ziek dier, de eigenaar). Let vooral op de boerderijwoorden
+(mestkelder, oormerk, uier, muilkorf) en op de beleefde vorm tegen de eigenaar (het Nederlands
+gebruikt *u*).
+### ar
+- Zinnen tegen de eigenaar (s.petowner.1/2) gebruiken «حضرتك» als beleefde vorm voor «u»; nalezen of dat natuurlijk is in standaardarabisch.
+- De x-vormen (masdar/passief) van tips en situaties nalezen op natuurlijkheid, vooral c.farmhygiene.s en c.kennel.s.
+- Vakwoorden nalezen: الدريس (hooi), حفرة الروث (mestkelder/mestput), جزمة (laarzen), يمشّي الكلب (uitlaten).
+### ti
+- Vakwoorden nalezen: ቤት ሓጺን (kooi), ምሕካኽ/ትሕኩኽ (krabben van een kat), መዓጸዊ ኣፍ (muilkorf), ጡብ (uier), ሓሰር (stro), ብጸረ-ረኽሲ ምጽራይ (ontsmetten).
+- Zinnen tegen de eigenaar (s.petowner.1/2) staan in de beleefde meervoudsvorm (-ኩም); de x-vormen van tips, situaties en opties zijn ook meervoud (-ኩም), zoals elders in het bestand.
+- c.kennel.a en c.animalsafe.a zijn onpersoonlijk gehouden (ይሓይሽ) om de vorm tegen de collega te vermijden; nalezen of dat natuurlijk klinkt.
+### so
+- Vakwoorden nalezen: berkedda biyaha (drinkbak), cawska gogosha (stro), candhada (uier), afxirka (muilkorf), maykarojibka (chip).
+- Tipzinnen tegen de eigenaar (s.petowner.*) staan in de gewone jij-vorm; het Somalisch heeft geen aparte beleefdheidsvorm.
+### fa
+- Zinnen tegen de eigenaar (s.petowner.*) staan in de beleefde 'شما'-vorm; de tips en chats in 'تو', zoals de rest van het bestand.
+- 'bedrijfskleding' is 'لباس مخصوص (محل کار)' om het verschil met de eigen werkkleding (لباس کار) duidelijk te houden; 'mestkelder' is 'مخزن کود', 'mestput' 'چاه کود'; controleer of dat gangbaar is.
+- 112 staat als ۱۱۲ (zoals elders in het bestand); 312 en 12 en de diernamen (Bello, Max, Luna) staan in Latijnse tekens.
+### prs
+- Alles in de beleefde 'شما'-vorm, zoals de rest van het Dari-bestand; Dari-woorden zoals in het bestand (کنترول، دوا، داکتر، اسپ، پشک، تیلفون، مبایل، زینه، موزه).
+- 'mest' is 'پارو' (Afghaans Dari voor mest), 'mestkelder' 'چاه پارو', 'boerderij' 'فارم' en 'dierenarts' 'داکتر حیوانات'; controleer of dat gangbaar is.
+- 112 staat als ۱۱۲ (zoals elders in het bestand); 312 en 12 en de diernamen (Bello, Max, Luna) staan in Latijnse tekens.
+### tr
+- Zinnen tegen de eigenaar (s.petowner.*) staan in de beleefde 'siz'-vorm; de tips in 'sen', zoals de rest van het bestand.
+- 'mestkelder' en 'mestput' zijn allebei 'gübre çukuru'; 'bedrijfskleding' is 'iş yeri kıyafeti' en 'riem' is 'tasma kayışı'; controleer of dat gangbaar is.
+- 'aaien' is 'sevmek/okşamak' (in de chat 'sevmek'); controleer of dat natuurlijk klinkt.
+### de
+- Zinnen tegen de eigenaar (s.petowner.*) staan in de beleefdheidsvorm 'Sie'; de tips in 'du', zoals de rest van het bestand.
+- 'mest' is 'Mist/Gülle', 'mestkelder' is 'Güllekeller' en 'mestput' (c.mucking.p) 'Güllegrube'; 'bedrijfskleding' is 'Betriebskleidung'; controleer of dat gangbaar is.
+- 'apart zetten' is vertaald als 'getrennt unterbringen'; controleer of dat natuurlijk klinkt.
+### uk
+- Is 'молочний танк' gangbaar voor melktank, of liever 'танк-охолоджувач'?
+- Bij c.petowner.o1 staat 'Спокійно розкажи їй про вухо.' om geslacht te vermijden ('wat je zag'); natuurlijk genoeg?
+- Klopt 'гнойова яма' voor mestkelder/mestput?
+### pl
+- Is 'zbiornik na gnojowicę' goed voor mestkelder/mestput, en 'kolczyk w uchu' voor oormerk?
+- c.petowner.q 'Jak się miała Luna?' houdt de naam onverbogen; natuurlijk genoeg?
+- Beleefde vorm met kleine letter 'pan/pani' (zoals c.service.p); klopt dat?
+### bg
+- Is 'ямата за тор' goed voor mestkelder/mestput, en 'ушната марка' voor oormerk?
+- Verleden tijd in aorist ('проверих', 'Записах го', 'видя') om geslacht te vermijden; klinkt dat natuurlijk?
+- Beleefde vorm met kleine letter 'ви' (s.petowner.2), zoals in c.service.p; klopt dat?
+### ro
+- Is 'crotalia' het gangbare woord voor oormerk, en 'bazinul de dejecții' voor mestkelder/mestput?
+- 'tur' (ronde) naast 'tură' (dienst) in c.feeding/c.feeding.s; is dat duidelijk genoeg?
+- Is 'stăpânul' goed voor eigenaar van een huisdier, of liever 'proprietarul'?
+### es
+- Vakwoorden nagaan: 'la fosa de purines' (mestkelder), 'el crotal' (oormerk), 'el pienso' (voer), 'dar coces' (trappen).
+- Geen m/f/x nodig: gender vermeden met 'Me han mordido', '¿Tienes dudas?', 'Bajas tú, así va más rápido' en 'notas tú antes que nadie'.
+- Tegen de eigenaar usted-vorm (Puede recoger, ¿Su perro...?): nagaan of dat natuurlijk klinkt.
+### pt
+- Vakwoorden nagaan (Europees Portugees): 'a fossa de chorume' (mestkelder), 'o brinco auricular' (oormerk), 'o açaimo' (muilkorf), 'o vitelo' (kalf).
+- Gebeten: m/f/x in s.animalsafe.3 en c.animalsafe.p ('Fui mordido/mordida', x 'Um animal mordeu-me'); elders gender vermeden.
+- Tegen de eigenaar beleefd via de 3e persoon ('Pode vir buscar', 'O seu cão'): nagaan of dat natuurlijk klinkt.
+### fr
+- Vakwoorden nagaan: 'la fosse à lisier' (mestkelder), 'la boucle auriculaire' (oormerk), 'le tank à lait' (melktank), 'curer l’étable' (uitmesten), 'ruer' (trappen).
+- Gebeten: m/f/x in s.animalsafe.3 en c.animalsafe.p ('J’ai été mordu/mordue', x 'J’ai une morsure'); elders gender vermeden ('Tu n’as pas beaucoup de temps', 'de toi-même').
+- De kat in c.animalsafe is in het Frans 'le chat' (il), niet 'ze': nagaan of dat zo goed is.
+
+## Hotel en recreatie (4 december 2026)
+
+Twee onderwerpen: "Werken in een hotel" (het ontbijtbuffet, de linnenkamer, kamers schoonmaken,
+gevonden spullen) en "Recreatie en evenementen" (de camping, een attractie, een festival, een
+verdwaald kind). Let vooral op de vakwoorden (beugel, meetlat, linnenkamer, dranghek), op de
+beleefde vorm tegen gasten en bezoekers (het Nederlands gebruikt *u*) en op zinnen tegen een kind
+(*je*). "Je bent nog te klein" (s.themepark.2) is in veel talen omschreven als "je bent nog niet
+groot genoeg", omdat "te klein" daar het geslacht van het kind volgt.
+### ar
+- De gast wordt met «حضرتك» aangesproken (genderneutraal beleefd); s.themepark.3 gebruikt meervoud «ابقوا» voor alle passagiers. Graag nakijken of dat natuurlijk klinkt.
+- Tegen een kind (s.lostchild.*, s.themepark.2) is genderneutraal geformuleerd («هيّا معي», «طولك لا يكفي»); controleer of dat goed leest.
+- Termen nakijken: «ذراع الأمان» (beugel), «مقياس الطول» (meetlat), «دوّامة الخيل» (draaimolen), «مبنى المراحيض والدُّش» (sanitairgebouw).
+### ti
+- Tegen een kind (s.themepark.2, s.lostchild.1) staat de mannelijke vorm (ኢኻ, ሽምካ) als algemene vorm; s.lostchild.3 is genderneutraal (ንኺድ). Nakijken of dat natuurlijk is.
+- Woordkeus nakijken: ፍርፍር እንቋቝሖ (roerei), ቫሶዮ (dienblad), ጀበና ቡን (koffiekan), መከላኸሊ ሓጺን (beugel), ባንድ ቅልጽም (polsbandje), ረሰፕሽን (receptie).
+- De gast krijgt de beleefde meervoudsvorm (-ኩም); c.themepark.s varieert «በጃኻ/በጃኺ/በጃኹም» binnen het citaat van de vader.
+### so
+- Somalisch heeft geen beleefde u-vorm; de gast wordt gewoon met 'adiga' aangesproken. Nakijken of het beleefd genoeg klinkt (bv. s.festival.1, c.knock.a).
+- Woordkeus nakijken: tareey (dienblad), jalxadda kafeega (koffiekan), birta badbaadada (beugel), xargaha curcurka (polsbandje), soo dhoweynta (receptie), xirayaasha dhegaha (oordopjes).
+### fa
+- Zinnen en chats tegen gasten en bezoekers (s.campsite.2, s.themepark.1/3, s.festival.1, c.knock, c.campsite, c.festival, c.lostchild.a) staan in de beleefde 'شما'-vorm; tegen kinderen en collega's en in de tips 'تو', zoals de rest van het bestand.
+- 'linnenkamer' is 'اتاق ملافه و حوله', 'draaimolen' 'چرخ‌وفلک اسبی', 'meetlat' 'خط‌کش قد' en 'beugel' 'میلهٔ ایمنی'; controleer of dat gangbaar is.
+- Kamernummers en bedragen (108, 12, 45, 20) staan in Latijnse cijfers, zoals gevraagd.
+### prs
+- Alles in de beleefde 'شما'-vorm, zoals de rest van het Dari-bestand, behalve tegen een kind (s.themepark.2, s.lostchild.*): daar 'تو'.
+- Dari-woorden: هوتل، لفت، دهلیز، تیلفون، روجایی (laken)، تولیه (handdoek)، کراچی (kar)، خلطه (zak)، تشناب، بکس پول، چارجر، خیمه، موتر، مخابره (portofoon)، جنگله (hek)، کلکین تکت (kassa)، مصونیت (veiligheid); controleer of dat gangbaar is.
+- 'roerei' is 'تخم مرغ همزده' en 'draaimolen' 'چرخ و فلک'; controleer of er een gangbaarder Dari-woord is.
+### tr
+- Zinnen en chats tegen gasten en bezoekers (s.campsite.2, s.themepark.1/3, s.festival.1, c.knock, c.campsite, c.festival, c.lostchild.a) staan in de beleefde 'siz'-vorm; tegen kinderen en collega's en in de tips 'sen', zoals de rest van het bestand.
+- 'beugel' is 'güvenlik barı', 'meetlat' 'boy ölçme tahtası', 'attractie' 'eğlence aracı', 'sleutelkaart' 'kart anahtar' en 'schoonmaak' (c.knock.p) 'kat hizmetleri'; controleer of dat gangbaar is.
+### de
+- Zinnen en chats tegen gasten en bezoekers (s.campsite.2, s.themepark.1/3, s.festival.1, c.knock, c.campsite, c.festival, c.lostchild.a) staan in de beleefdheidsvorm 'Sie'; tegen kinderen en collega's en in de tips 'du', zoals de rest van het bestand.
+- 'schoonmaak' in c.knock.p is 'Housekeeping' (gangbaar in Duitse hotels); 'meetlat' is 'Messlatte', 'beugel' 'Sicherheitsbügel', 'dranghek' 'Absperrgitter'; controleer of dat natuurlijk klinkt.
+- 'op' (s.buffet.1) is 'alle' (spreektaal); eventueel 'fast leer' als dat duidelijker is.
+### uk
+- Is 'страхувальна рамка' het gangbare woord voor de beugel van een attractie, en 'ростомір' voor de meetlat?
+- s.themepark.2 is omschreven ('в тебе ще замалий зріст') om geslacht van het kind te vermijden; natuurlijk genoeg?
+- Is 'яєчня-бовтанка' gangbaar voor roerei, of liever 'омлет'?
+### pl
+- c.knock.q heeft m/f/x omdat de gast de leerling met 'pan/pani' aanspreekt; klopt die keuze?
+- s.themepark.2 is omschreven ('masz jeszcze za mało wzrostu') om 'za mały/za mała' (geslacht van het kind) te vermijden; natuurlijk genoeg?
+- Is 'pałąk zabezpieczający' het gangbare woord voor de beugel, en 'miarka wzrostu' voor de meetlat?
+### bg
+- Minder gangbare woorden: is 'предпазната скоба' goed voor de beugel, en 'ростомерът' voor de meetlat?
+- Aorist ('Намерих', 'го намери') gebruikt om geslacht te vermijden, en s.themepark.2 omschreven ('нямаш нужния ръст'); klinkt dat natuurlijk?
+- Is 'шведската маса' goed voor het buffet in een hotel?
+### ro
+- Is 'cardul de acces' gangbaar voor de sleutelkaart, en 'rigla de înălțime' voor de meetlat?
+- s.themepark.2 is omschreven ('nu ai înălțimea necesară') om 'prea mic/mică' (geslacht van het kind) te vermijden; natuurlijk genoeg?
+- Is 'gardul de protecție' goed voor dranghek, en 'cafetiera' voor koffiekan (kan met koffie op het buffet)?
+### es
+- Controleer 'la lencería' voor de linnenkamer (vakterm in hotels, maar betekent ook damesondergoed).
+- Woorden als 'cartera', 'gafas', 'tiovivo' en 'bungaló' zijn Spaans uit Spanje; check of ze voor Latijns-Amerikaanse leerders duidelijk genoeg zijn.
+- 'Lo siento' en 'por tu cuenta' zijn bewust genderneutraal gekozen; check of dat natuurlijk klinkt.
+### pt
+- Europees Portugees: controleer 'rouparia', 'balneários' en 'lugar de campismo' (standplaats) als gangbare woorden in hotel en camping.
+- De aanspreekvorm voor gasten is beleefd zonder 'o senhor/a senhora' ('Pode...', 'lhe', 'consigo'); check of dat natuurlijk klinkt.
+- 'Sê amável', 'por tua conta' en 'sem um colega' zijn bewust genderneutraal gekozen.
+### fr
+- Controleer 'la lingerie' (linnenkamer in een hotel) en 'la toise' (meetlat bij een attractie) als begrijpelijke woorden voor A2-leerders.
+- 'Désolé/Désolée' staat in m/f-vorm met 'Je regrette' als neutrale vorm, zoals elders in het bestand.
+- 'Ne va jamais sans collègue' en 'sans un collègue' zijn bewust genderneutraal gekozen in plaats van 'seul(e)'.
+
+## Kwaliteitsronde "Wat is er gebeurd?", "Waarom?" en "Klanten helpen" (4 december 2026)
+
+Opnieuw vertaald na een review: 16 teksten (onder meer *Dat kan ik niet beloven*, *U kunt het vragen
+bij de receptie*, *Wat vervelend* als meeleven, twee nieuwe tiptitels), de uitleg na de oefening
+"Zeg dat het klaar is" (`pastRule`, nu ook wanneer het *ben* is) en één gesprekuitleg.
+
+- **Alle talen:** *c.complaint.a* ("Wat vervelend") moet klinken als meeleven, niet als sorry zeggen
+  voor een fout. ro 'Îmi pare rău să aud asta' kan ook als excuus klinken; check dat.
+- **ti:** 'ሰዓት ሸውዓተ' (om zeven uur, *c.yesterday.a.why*): in de Eritrese tijd kan dit 1 uur
+  betekenen. Is het duidelijk dat 7 uur 's ochtends bedoeld is?
+- **fa / prs:** 'لازم نیست کسی را مقصر بدانی' en 'لازم نیست کسی را ملامت کنید' (je hoeft niemand de
+  schuld te geven, *c.happened.b*): natuurlijk?
+- **ar:** *s.greetvisitor.3* houdt 'يمكنك' (geen aparte beleefde vorm); voor *w.excuses* staat 'أعتذر'.
+- **fr:** *c.complaint.a* is nu 'C’est vraiment embêtant pour vous.' (geen 'Je suis désolé(e)').
+- **pl:** *s.greetvisitor.3* is onpersoonlijk ('Można o to zapytać…') om Pan/Pani te vermijden.
+- **pt / tr:** *c.complaint.q* staat nu in de verleden tijd; de tegenwoordige tijd kan ook.
+- **tr:** de tweede zin van `pastRule` begint met 'Ben: …'; check of de volgorde goed leest.
+
+## Horeca heet "Restaurant en café" (4 december 2026)
+
+Horeca (`sectorHospitality`) heette in veel hulptalen "hotels en restaurants", naast de nieuwe sector
+"Hotel en recreatie". In de cursus is Horeca de keuken en de bediening, dus nu "restaurant en café".
+
+- **so:** 'Makhaayadaha iyo kafeyaasha': gangbaar voor restaurants en cafés?
+- **ti:** 'ቤት ብልዕን ካፈን': is 'ካፈ' (café) duidelijk?
+- **es:** 'Restaurantes y bares' (bar is in Spanje het gewone woord voor café).
+
+## Kwaliteitsronde laatste werkdag, foto en gezegden (5 december 2026)
+
+Opnieuw vertaald na een review: 21 teksten van de vier lessen van 4 december (onder meer *Er
+knippert een rood lampje*, *de klok rond werken*, *Dat beslis ik niet zelf*, het ontvangstbewijs
+als bewijs en niet als kassabon, de vrachtbrief bij een kapotte levering).
+
+- **Alle talen:** *w.beschadiging* (een beschadigde plek) moet anders zijn dan *w.schade* (schade).
+  *w.vastleggen* is vastleggen op foto of op papier, niet geluid opnemen.
+- **fr:** *w.ontvangstbewijs* is 'le reçu, la preuve (…)'. 'Reçu' kan ook een kassabon zijn;
+  'accusé de réception' is preciezer maar moeilijker.
+- **de:** *c.lastday.o1* zegt nu 'Bestätigung' in plaats van 'Quittung'.
+- **uk / pl / bg:** *s.oops.3* is omgezet naar "dit beslis ik niet" ('Це вирішую не я'), om
+  сам/сама (mannelijk of vrouwelijk) te vermijden.
+- **ar:** *c.photo.w* is nu een m/f/x-vorm (een gebiedende zin erbij); x is lijdend.
+- **ti:** 'ጭፍላቕ ወይ ሕንጣጥ' (deuk of kras, *w.beschadiging*) en 'ወረቐት ምርካብ' (vrachtbrief):
+  check. De chauffeur is mannelijk ("vraag hem"), want een neutrale vorm is er niet.
+- **so:** 'warqadda keenista' (vrachtbrief), 'rafka' (de plank): check.
+- **prs:** 'رف' (de plank): check.
+- **Letterlijk:** de letterlijke vertaling van *de klok rond werken* klinkt in elke taal raar.
+  Dat is de bedoeling.
