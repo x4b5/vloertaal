@@ -242,12 +242,16 @@ export function ChildBust({ x = 60, y = 110, scale = 0.6, flip = false, shirt = 
 }) {
   const [c, cs] = shirt;
   const [sk, sh] = look.skin ?? SKIN.bram;
+  const narrow = look.age === 'toddler' || look.age === 'baby';
   return (
     <g transform={`translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
-      {rim && <path d={CHILD_BUST} fill="none" stroke={rim} strokeWidth="2.6" strokeLinejoin="round" />}
-      <Shade color={cs} opacity={1} at={[96, 118, 13, 24]}>
-        <path d={CHILD_BUST} fill={c} />
-      </Shade>
+      {/* A toddler or baby has narrower shoulders: the head looks bigger against them */}
+      <g transform={narrow ? 'translate(60 0) scale(0.84 1) translate(-60 0)' : undefined}>
+        {rim && <path d={CHILD_BUST} fill="none" stroke={rim} strokeWidth="2.6" strokeLinejoin="round" />}
+        <Shade color={cs} opacity={1} at={[96, 118, 13, 24]}>
+          <path d={CHILD_BUST} fill={c} />
+        </Shade>
+      </g>
       <ChildHeadArt {...look} />
       {/* The round neck of the T-shirt in front of the neck */}
       <path d="M52.4 96.2Q60 101.6 67.6 96.2Z" fill={sh} />
@@ -385,7 +389,7 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
   const torsoShade = `M${r1(sw - 2.6)} ${r1(shY - 0.2)}L${r1(sw - 1)} ${r1(shY)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw + 0.4)} ${r1(shY + 2.6)}L${r1(bw)} ${r1(by - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw - 1.6)} ${r1(by)}H${r1(bw - 3.4)}Z`;
   const topRim = rimOf(c);
   const head = (
-    <g transform={`translate(0 ${r1(neckY)}) scale(${age === 'toddler' ? 0.34 : 0.28}) translate(-60 -96)${left ? ' translate(120 0) scale(-1 1)' : ''}`}>
+    <g transform={`translate(0 ${r1(neckY)}) scale(${age === 'toddler' ? 0.38 : 0.28}) translate(-60 -96)${left ? ' translate(120 0) scale(-1 1)' : ''}`}>
       <ChildHeadArt bold {...look} age={age} />
     </g>
   );

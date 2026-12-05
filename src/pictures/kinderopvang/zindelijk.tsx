@@ -20,7 +20,7 @@ export default {
       <ellipse cx="56" cy="60" rx="30" ry="6" fill={PAL.sky} />
       {/* The child (child.tsx), sitting on the seat: its long T-shirt over its knees, its feet on the step */}
       <Child
-        x={56} y={80} s={1.44} age="toddler" sit="front" skin={SKIN.jada} hair="curls" tone="dark" expr="joy"
+        x={56} y={80} s={1.36} age="toddler" sit="front" skin={SKIN.jada} hair="curls" tone="dark" expr="joy"
         top={[PAL.yellow, PAL.yellowShade]} sleeves="short" legs={[SKIN.jada[0], SKIN.jada[1]]} shoes={PAL.red}
         near={[[9.6, -19.4], [10.8, -13.2]]} far={[[-9.6, -19.4], [-10.8, -13.2]]}
       >

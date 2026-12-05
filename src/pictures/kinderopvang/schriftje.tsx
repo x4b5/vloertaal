@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, SKIN, Shade, Shine } from '../kit';
+import { PAL, SKIN, Shine } from '../kit';
 import { ChildBust } from '../child';
 
 export default {
