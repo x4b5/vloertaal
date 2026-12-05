@@ -100,14 +100,14 @@ export const sayingLessons: Lesson[] = [
       ['schakelen', 'snel schakelen', 'to adjust quickly to something new', '🕹️', 'to change gear fast'],
       ['rolletjes', 'op rolletjes lopen', 'to go smoothly', '🛼', 'to run on little wheels'],
       ['kantjes', 'de kantjes ervan aflopen', 'to do as little work as possible', '🔲', 'to walk the little edges off it'],
-      ['klokrond', 'de klok rond', 'all day and all night', '🕛', 'the clock round'],
+      ['klokrond', 'de klok rond werken', 'to work day and night, without stopping', '🕛', 'to work the clock round'],
     ],
     [
       ['We moeten een tandje bijzetten.', 'We must work a bit faster.'],
       ['Het loopt uit de hand. Ik heb hulp nodig.', 'It is getting out of control. I need help.'],
       ['Gelukkig loopt alles weer op rolletjes.', 'Luckily everything is going smoothly again.'],
     ],
-    [['De planning is veranderd. Kun je snel schakelen?', 'The planning has changed. Can you adjust quickly?'], ['Ja hoor. Wat moet ik nu eerst doen?', 'Yes, sure. What must I do first now?']],
+    [['De planning is veranderd. Kun je snel schakelen?', 'The schedule has changed. Can you adjust quickly?'], ['Ja hoor. Wat moet ik nu eerst doen?', 'Yes, sure. What should I do first now?']],
   ),
   lesson(
     'oops',
@@ -123,7 +123,7 @@ export const sayingLessons: Lesson[] = [
     [
       ['Sorry, ik heb een steekje laten vallen.', 'Sorry, I made a small mistake.'],
       ['Laten we de koppen bij elkaar steken.', 'Let us talk together to find a solution.'],
-      ['Dat mag ik niet. Dan ga ik buiten mijn boekje.', 'I may not do that. Then I do more than I am allowed to.'],
+      ['Dat beslis ik niet zelf. Dan ga ik buiten mijn boekje.', 'I do not decide that myself. That would be more than I am allowed to do.'],
     ],
     [['Het is goed gekomen. Zand erover!', 'It turned out fine. Let us forget it!'], ['Dank je. Volgende keer let ik beter op.', 'Thank you. Next time I will pay more attention.']],
   ),
@@ -183,14 +183,14 @@ export const sayingsTips: CultureTip[] = [
       { id: 'c.busyday.o2', en: 'We must repair a machine.', best: false },
       { id: 'c.busyday.o3', en: 'We may go home early.', best: false },
     ],
-    why: { id: 'c.busyday.w', en: '"Een tandje bijzetten" comes from the gears of a machine or a bike. It means: go a bit faster.' },
+    why: { id: 'c.busyday.w', en: '"Een tandje bijzetten" probably comes from the gears of a machine or a bike. It means: go a bit faster.' },
   },
   {
     id: 'c.oops',
     lessonId: 'l.oops',
     emoji: '🏖️',
     title: 'After a mistake: "zand erover"',
-    body: 'Everyone makes mistakes at work. Say it straight away, and say sorry. Often the answer is a saying: "Zand erover." That means: it is forgiven, let us forget it. "Een steekje laten vallen" means: make a small mistake. A mistake is not a shame here. Hiding it is worse.',
+    body: 'Everyone makes mistakes at work. Say it straight away, and say sorry. Often the answer is a saying: "Zand erover." That means: it is forgiven, let us forget it. "Een steekje laten vallen" means: make a small mistake. You do not need to feel ashamed of a mistake here. Hiding it is worse.',
     phrase: { id: 'c.oops.p', nl: 'Sorry, dat was mijn fout.', en: 'Sorry, that was my mistake.' },
     situation: { id: 'c.oops.s', en: 'You made a mistake and said sorry. Your supervisor says: "Zand erover." What does she mean?', nl: 'Zand erover.', ask: 'which' },
     options: [

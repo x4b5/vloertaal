@@ -200,7 +200,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.easy': L('A', 'A', 'de tip zegt "Here, people" (was "Dutch people")'),
     'l.plain': L('A', 'B', '"Dutch colleagues often say directly": Vlamingen zijn vaak minder direct'),
     // 4 December 2026: two lessons more. The sayings are Dutch; most are known in Flanders too.
-    'l.busyday': L('A', 'A', 'nakijken door een Vlaamse NT2-docent: "een tandje bijsteken" is in Vlaanderen gewoner dan "bijzetten"; "de kantjes ervan aflopen" kent men minder'),
+    'l.busyday': L('A', 'A', 'nakijken door een Vlaamse NT2-docent: "een tandje bijsteken" is in Vlaanderen gewoner dan "bijzetten"; "de kantjes ervan aflopen" kent men minder; "op rolletjes lopen" is in Vlaanderen "op wieltjes lopen"'),
     'l.oops': L('A', 'A', 'nakijken door een Vlaamse NT2-docent: "zand erover" en "door de mand vallen" kent men ook; "buiten je boekje gaan" minder'),
   } },
   'u.rights': { kind: 'B', lessons: {
@@ -279,7 +279,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.jobends': L('B', 'B', 'zinnen met het Juridisch Loket en de zorgverzekering; tip: gemeente, zorgverzekering'),
     'l.newjob': L('B', 'B', 'loonstroken → loonbrieven; werk.nl en uitzendbureaus → VDAB en interimkantoren'),
     // 4 December 2026: hand in, a receipt, a deposit and a goodbye; no law and no body, the same in Belgium.
-    'l.lastday': L('A', 'A', 'nakijken: het pasje ("de badge"), de werkkleding ("de werkkledij"), de borg ("de waarborg")'),
+    'l.lastday': L('A', 'A', 'nakijken: het pasje ("de badge"), de werkkleding ("de werkkledij"), de borg ("de waarborg"), inleveren (vaak "binnenbrengen" of "teruggeven")'),
   } },
   'u.build': { kind: 'A', lessons: {
     'l.tools': L('A', 'A'),

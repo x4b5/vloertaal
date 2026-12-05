@@ -977,14 +977,14 @@ const laterUnits: Unit[] = [
       [
         ['inleveren', 'inleveren', 'to hand in (give back)', '📥'],
         ['laatstewerkdag', 'de laatste werkdag', 'the last working day', '🗓️'],
-        ['ontvangstbewijs', 'het ontvangstbewijs', 'the receipt (a paper that says you gave it back)', '🧾'],
+        ['ontvangstbewijs', 'het ontvangstbewijs', 'the receipt, the proof (a paper that says they got it from you)', '🧾'],
         ['spullen', 'de spullen', 'the things, your stuff', '🎒'],
-        ['samenwerking', 'de samenwerking', 'the working together', '🤝', false],
+        ['samenwerking', 'de samenwerking', 'working together, the cooperation', '🤝', false],
         ['missen', 'missen', 'to miss (someone)', '🥲', false],
       ],
       [
         ['Waar moet ik mijn pasje en mijn werkkleding inleveren?', 'Where must I hand in my card and my work clothes?'],
-        ['Bedankt voor de fijne samenwerking.', 'Thank you for working together so well.'],
+        ['Bedankt voor de fijne samenwerking.', 'Thank you for the nice time working together.'],
         ['Krijg ik mijn borg terug?', 'Do I get my deposit back?'],
       ],
       [['Vandaag is je laatste werkdag, toch?', 'Today is your last working day, right?'], ['Ja. Ik ga jullie missen!', 'Yes. I will miss you all!']],
@@ -4172,18 +4172,18 @@ export const toolsUnit = unit('tools', 'Smart tools', 'Slimme hulpmiddelen', '�
     'Show it with a photo',
     [
       ['fotomaken', 'een foto maken', 'to take a photo', '📸'],
-      ['beschadiging', 'de beschadiging', 'the damage', '💥'],
+      ['beschadiging', 'de beschadiging', 'the damage (a damaged spot, for example a dent or a scratch)', '💥'],
       ['knipperen', 'knipperen', 'to flash, to blink (a light)', '💡'],
       ['wazig', 'wazig', 'blurry (not sharp)', '🌫️'],
       ['scheur', 'de scheur', 'the crack, the tear', '⚡'],
-      ['vastleggen', 'vastleggen', 'to record (so it is not forgotten)', '📌', false],
+      ['vastleggen', 'vastleggen', 'to record (in a photo or in writing, so it is not forgotten)', '📌', false],
     ],
     [
       ['Ik maak een foto van de beschadiging.', 'I take a photo of the damage.'],
       ['De foto is wazig. Ik maak er nog een.', 'The photo is blurry. I will take another one.'],
       ["Mag ik hier foto's maken?", 'May I take photos here?'],
     ],
-    [['Wat is er mis met de machine?', 'What is wrong with the machine?'], ['Dit lampje knippert. Ik stuur je een foto.', 'This light is flashing. I will send you a photo.']],
+    [['Wat is er mis met de machine?', 'What is wrong with the machine?'], ['Er knippert een rood lampje. Ik stuur je een foto.', 'A red light is flashing. I will send you a photo.']],
   ),
 ]);
 
