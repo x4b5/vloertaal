@@ -326,6 +326,9 @@ const PENDING_RECORDING = new Set<string>([
   'Nee, sorry. Het is voor zijn veiligheid.',
   'Dat mag ik niet beslissen. Ga even naar de kassa bij de ingang.',
   'Blijf rustig. Wat heeft hij aan? Ik meld het meteen.',
+  // "Veiligheid" at five lessons (l.lift, l.nearmiss, 5 December 2026):
+  'Ja. Op drie tillen we tegelijk.',
+  'Nee, maar het was bijna mis.',
 ]);
 
 

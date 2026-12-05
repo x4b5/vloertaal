@@ -322,6 +322,59 @@ export const units: Unit[] = [
           },
         ],
       },
+      // "Veiligheid" at five lessons (5 December 2026, the owner's request: "Veiligheid mag nog wel
+      // wat lessen hebben"). Lifting safely (l.lift), and warning and reporting what is unsafe
+      // (l.nearmiss). At the end, so progress and a certificate already earned stay. Already words of
+      // other lessons, used here in a sentence or the chat only: "tillen" (l.directions), "de doos"
+      // (l.things), "zwaar" (l.road), "samen" (l.speakup), "pas op" (l.danger), "melden" (l.gethelp),
+      // "bijna" (l.task) and "gewond" (l.accident). Its own words: "het ongeluk" (l.danger) comes
+      // back in "het bijna-ongeluk".
+      {
+        id: 'l.lift',
+        title: 'Lifting safely',
+        words: [
+          { id: 'w.knieen', nl: 'de knieën', en: 'the knees', emoji: '🦵' },
+          { id: 'w.buigen', nl: 'buigen', en: 'to bend', emoji: '🙇' },
+          { id: 'w.rechtop', nl: 'rechtop', en: 'upright (with your back straight)', emoji: '🧍' },
+          { id: 'w.dichtbij', nl: 'dichtbij', en: 'close (near you)', emoji: '🤲' },
+          { id: 'w.hulpmiddel', nl: 'het hulpmiddel', en: 'the aid (a trolley or a lift that does the heavy work)', emoji: '🛒' },
+          { id: 'w.tegelijk', nl: 'tegelijk', en: 'at the same time', emoji: '👥' },
+        ],
+        sentences: [
+          { id: 's.lift.1', nl: 'Buig door je knieën, niet met je rug.', en: 'Bend your knees, not your back.' },
+          { id: 's.lift.2', nl: 'Houd de doos dichtbij je lichaam.', en: 'Keep the box close to your body.' },
+          { id: 's.lift.3', nl: 'Deze doos is te zwaar. Wil je even helpen?', en: 'This box is too heavy. Will you help for a moment?' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.lift.q', nl: 'Tillen we hem samen?', en: 'Shall we lift it together?' },
+            reply: { id: 'c.lift.a', nl: 'Ja. Op drie tillen we tegelijk.', en: 'Yes. On three we lift at the same time.' },
+          },
+        ],
+      },
+      {
+        id: 'l.nearmiss',
+        title: 'Warn and report',
+        words: [
+          { id: 'w.onveilig', nl: 'onveilig', en: 'unsafe', emoji: '🚫', picture: false },
+          { id: 'w.waarschuwen', nl: 'waarschuwen', en: 'to warn', emoji: '📢' },
+          { id: 'w.bijnaongeluk', nl: 'het bijna-ongeluk', en: 'the near-accident (it almost went wrong, nobody was hurt)', emoji: '😮' },
+          { id: 'w.snoer', nl: 'het snoer', en: 'the cord (the cable of a machine or a lamp)', emoji: '🔌' },
+          { id: 'w.plas', nl: 'de plas', en: 'the puddle (water or oil on the floor)', emoji: '💧' },
+          { id: 'w.omvallen', nl: 'omvallen', en: 'to fall over', emoji: '📦' },
+        ],
+        sentences: [
+          { id: 's.nearmiss.1', nl: 'Pas op, er ligt een snoer op de grond.', en: 'Watch out, there is a cord on the floor.' },
+          { id: 's.nearmiss.2', nl: 'Die stapel valt bijna om.', en: 'That stack is about to fall over.' },
+          { id: 's.nearmiss.3', nl: 'Ik wil een bijna-ongeluk melden.', en: 'I want to report a near-accident.' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.nearmiss.q', nl: 'Is er iemand gewond?', en: 'Is anyone hurt?' },
+            reply: { id: 'c.nearmiss.a', nl: 'Nee, maar het was bijna mis.', en: 'No, but it almost went wrong.' },
+          },
+        ],
+      },
     ],
   },
   // "Veiligheid" was one topic of six lessons until 8 November 2026 (at most four per topic):

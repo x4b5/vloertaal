@@ -3104,6 +3104,88 @@ ______________________________________________________________
 
 ---
 
+### c.lift — Too heavy? Ask for help (nieuw, 5 december 2026)
+
+*Unit „Veiligheid”, les „Lifting safely” (`l.lift`)*
+
+**Samenvatting (NL):** Verkeerd tillen is een veelvoorkomende oorzaak van rugklachten op het werk. Buig door je knieën, houd je rug recht en de last dicht bij je. Draai niet met je rug: draai met je voeten. Er is geen gewicht dat altijd veilig is: ook een lichte doos kan je rug pijn doen als je hem vaak tilt. Te zwaar of te groot? Gebruik een kar of een ander hulpmiddel, of til samen. Het bedrijf waar je werkt moet je hulpmiddelen geven en uitleggen hoe je tilt.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Lifting the wrong way is a common cause of back pain at work. Bend your knees, keep your back straight and the load close to you. Do not twist: turn with your feet. There is no weight that is always safe: also a light box can hurt your back when you lift it often. Too heavy or too big? Use a trolley or another aid, or lift it together. The company where you work must give you aids and explain how to lift.
+>
+> *(geen slotregel)*
+
+**Grondslag (onze lezing):** Arbobesluit art. 5.2 en 5.3 (fysieke belasting): de werkgever beoordeelt de risico's van handmatig tillen, beperkt die door organisatorische maatregelen en geschikte hulpmiddelen, en geeft de werknemers voorlichting en onderricht over de juiste manier van tillen (art. 5.4); art. 8 Arbowet (voorlichting en onderricht). De wet noemt geen maximumgewicht; de vaak genoemde „23 kilo” komt uit de NIOSH-methode, een rekenmodel en geen grens in de wet (arboportaal.nl „Fysieke belasting”). Voor een uitzendkracht geldt het inlenende bedrijf als werkgever voor de Arbowet (art. 1 lid 2 Arbowet), daarom „the company where you work”, zoals in `c.notyet`. België: Codex over het welzijn op het werk, boek VIII titel 3 (manueel hanteren van lasten): ook daar hulpmiddelen en opleiding, en geen vast maximumgewicht; daarom geen slotregel.
+
+**Zeg het zo (Nederlands):** „Dit is te zwaar voor mij alleen. Wie helpt even?” — *This is too heavy for me alone. Who can help for a moment?*
+
+**Situatie in de les:** A heavy box must go onto a high shelf. You are in a hurry, and nobody is near. What do you do?  
+**Goede antwoord:** Wait for a colleague to lift it with you.  
+**Uitleg na het antwoord (`c.lift.w`):** One bad lift can hurt your back for weeks. Waiting a minute for help is faster than being off sick.
+
+**Uitleg bij het gesprekje (`c.lift.a.why`):** „Tillen we hem samen?” → „Ja. Op drie tillen we tegelijk.”: Asked to lift together: yes, and you count to lift at once.
+
+**⚠ Getallen en termijnen:** geen (bewust geen kilo's).
+
+**Onze eigen vraag hierbij:**
+- Klopt „There is no weight that is always safe” als eenvoudige weergave van de Nederlandse en de Belgische regels (geen wettelijk maximum)?
+- Is „The company where you work must give you aids and explain how to lift” een juiste lezing van art. 5.3 en 5.4 Arbobesluit, ook voor een uitzendkracht?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.nearmiss — Reporting is not telling on someone (nieuw, 5 december 2026)
+
+*Unit „Veiligheid”, les „Warn and report” (`l.nearmiss`)*
+
+**Samenvatting (NL):** Veel bedrijven willen horen over elk bijna-ongeluk: als het bijna misging, maar niemand gewond raakte. Je zegt het tegen je leidinggevende, of vult een formulier of een app in. Het gaat niet om schuld. Het bedrijf wil weten wat er mis kan gaan, zodat het dat kan oplossen voordat iemand gewond raakt. Waarschuw eerst de mensen in de buurt. Meld het daarna.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Many companies want to hear about every near-accident: when it almost went wrong, but nobody was hurt. You tell your supervisor, or fill in a form or an app. It is not about blame. The company wants to know what can go wrong, so it can fix it before someone gets hurt. First warn the people nearby. Then report it.
+>
+> *(geen slotregel)*
+
+**Grondslag (onze lezing):** Geen meldplicht voor de werknemer in de wet; de tip zegt daarom „many companies want to hear”. Bedrijven registreren bijna-ongevallen voor de risico-inventarisatie en -evaluatie (RI&E, art. 5 Arbowet) en in de VCA-systematiek (melden en onderzoeken van incidenten en bijna-incidenten). Art. 11 Arbowet: de werknemer is verplicht gevaar dat hij ziet direct te melden aan de werkgever of de deskundige (onderdeel f: „direct melden van gevaren”). Dat past bij „First warn the people nearby. Then report it.” Benadeling om een melding is niet toegestaan (art. 13 lid 7 Arbowet voor preventiemedewerkers; algemener goed werkgeverschap, BW 7:611): de tip belooft dat bewust niet en zegt alleen „It is not about blame”. België: Welzijnswet van 4 augustus 1996, art. 6 (5°): de werknemer meldt de werkgever en de preventieadviseur onmiddellijk elke situatie die een ernstig en onmiddellijk gevaar kan zijn (nakijken); daarom geen slotregel. De bestaande tip `c.unsafe` (les `l.danger`) zegt al dat je bijna-ongevallen meldt en dat de werkgever je daarvoor niet mag straffen.
+
+**Zeg het zo (Nederlands):** „Waar kan ik een bijna-ongeluk melden?” — *Where can I report a near-accident?*
+
+**Situatie in de les:** A colleague trips over a cord and almost falls. He laughs: "Niks aan de hand." What do you do?  
+**Goede antwoord:** Put the cord away, and tell your supervisor.  
+**Uitleg na het antwoord (`c.nearmiss.w`):** Next time someone can really fall. The report is about the cord, not about your colleague: so the company can make it safe.
+
+**Uitleg bij het gesprekje (`c.nearmiss.a.why`):** „Is er iemand gewond?” → „Nee, maar het was bijna mis.”: Asked if anyone is hurt: no, but it was close.
+
+**⚠ Getallen en termijnen:** geen.
+
+**Onze eigen vraag hierbij:**
+- Is „It is not about blame” eerlijk genoeg, of moet de tip ook zeggen dat de werkgever je voor een melding niet mag straffen (zoals `c.unsafe`)?
+- Is art. 6 van de Belgische Welzijnswet het juiste artikel voor het melden van gevaar door de werknemer?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
 ## Werkregels: gewijzigde beweringen (17 oktober 2026)
 
 De track **Werkregels** is voor mensen die al Nederlands spreken. De teksten staan alleen in het

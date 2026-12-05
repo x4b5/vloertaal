@@ -268,6 +268,9 @@ const reasons: Record<string, string> = {
   'c.breaks.a': 'Asked about the lunch break: the time, and how long.',
   'c.wound.a': 'About to faint: let him lie down, and get help.',
   'c.callhelp.a': 'Asked if he responds: no, he does not react.',
+  // "Veiligheid" at five lessons (5 December 2026).
+  'c.lift.a': 'Asked to lift together: yes, and you count to lift at once.',
+  'c.nearmiss.a': 'Asked if anyone is hurt: no, but it was close.',
   'c.vacancy.a': 'Asked why you call: the vacancy, and is it still open?',
   'c.result.a': 'Told no: a calm reply, and you ask why.',
   'c.residence.a': 'Told the permit almost expired: you apply right away.',

@@ -64,6 +64,9 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.gear': L('A', 'A'),
     'l.danger': L('A', 'A'),
     'l.notyet': L('A', 'A'),
+    // "Veiligheid" at five lessons (5 December 2026): lifting and near-accidents, the same in Belgium.
+    'l.lift': L('A', 'A'),
+    'l.nearmiss': L('A', 'A', 'in Vlaanderen hoor je vaker "het bijna-ongeval" (nakijken door een Vlaamse NT2-docent)'),
   } },
   'u.emergency': { kind: 'B', lessons: {
     'l.alarm': L('A', 'A', 'geen BHV’er in de les of de tip; in Vlaanderen hoor je ook evacueren en de vluchtweg (nakijken door een Vlaamse NT2-docent)'),

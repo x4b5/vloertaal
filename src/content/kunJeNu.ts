@@ -95,6 +95,8 @@ export const KUN_TAAL: KunOnderwerp[] = [
   onderwerp('u.safety', 'Veiligheid', [
     ['Ik kan een waarschuwing als "Pas op!" verstaan.', 'A1', 'luisteren', 'I can understand a warning like "Pas op!".'],
     ['Ik kan zeggen dat ik iets nog niet geleerd heb.', 'A2', 'gesprekken', 'I can say that I have not learned something yet.'],
+    // l.lift and l.nearmiss (5 December 2026): at most three lines a topic.
+    ['Ik kan om hulp vragen als iets te zwaar is.', 'A1', 'spreken', 'I can ask for help when something is too heavy.'],
   ]),
   onderwerp('u.emergency', 'Als het misgaat', [
     ['Ik kan vragen waar de brandblusser hangt.', 'A1', 'spreken', 'I can ask where the fire extinguisher is.'],
