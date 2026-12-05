@@ -85,6 +85,23 @@ const t: CultureTranslation = {
     'c.notyet.o2': 'Conduzes devagar e com cuidado, só desta vez.',
     'c.notyet.o3': 'Dizes "ja" e esperas que corra bem.',
     'c.notyet.w': 'Um empilhador sem formação é perigoso, para ti e para os outros. Pedir formação ou outro trabalho é normal, também quando há muito trabalho.',
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift': "Pesado demais? Pede ajuda", // nieuw, nalezen
+    'c.lift.b': "Levantar mal é uma causa frequente de dores de costas no trabalho. Dobra os joelhos, mantém as costas direitas e a carga perto de ti. Não rodes o tronco: vira-te com os pés. Não há nenhum peso que seja sempre seguro: também uma caixa leve pode magoar-te as costas se a levantares muitas vezes. Pesado ou grande demais? Usa um carrinho ou outra ajuda mecânica, ou levanta com outra pessoa. A empresa onde trabalhas tem de te dar ajudas mecânicas e explicar-te como levantar.", // nieuw, nalezen
+    'c.lift.p': { m: "Isto é pesado demais para mim sozinho. Quem me ajuda um momento?", f: "Isto é pesado demais para mim sozinha. Quem me ajuda um momento?", x: "Isto é pesado demais para uma pessoa só. Quem me ajuda um momento?" }, // nieuw, nalezen
+    'c.lift.s': "Uma caixa pesada tem de ir para uma prateleira alta. Estás com pressa e não está ninguém por perto. O que fazes?", // nieuw, nalezen
+    'c.lift.o1': "Esperas que um colega a levante contigo.", // nieuw, nalezen
+    'c.lift.o2': "Levantas sem ajuda, depressa: é só uma caixa.", // nieuw, nalezen
+    'c.lift.o3': "Empurras a caixa para cima, por cima da cabeça.", // nieuw, nalezen
+    'c.lift.w': "Levantar mal uma só vez pode magoar-te as costas durante semanas. Esperar um minuto por ajuda é mais rápido do que ficar de baixa.", // nieuw, nalezen
+    'c.nearmiss': "Comunicar não é chibar-se", // nieuw, nalezen
+    'c.nearmiss.b': "Muitas empresas querem saber de todos os quase-acidentes: quando quase correu mal, mas ninguém se magoou. Dizes ao teu chefe, ou preenches um formulário ou uma app. Não se trata de culpar ninguém. A empresa quer saber o que pode correr mal, para o resolver antes de alguém se magoar. Primeiro avisa as pessoas que estão perto. Depois comunica.", // nieuw, nalezen
+    'c.nearmiss.p': "Onde posso comunicar um quase-acidente?", // nieuw, nalezen
+    'c.nearmiss.s': "Um colega tropeça num fio e quase cai. Ele ri-se: \"Niks aan de hand.\" O que fazes?", // nieuw, nalezen
+    'c.nearmiss.o1': "Arrumas o fio e dizes ao teu chefe.", // nieuw, nalezen
+    'c.nearmiss.o2': "Ris-te com ele: ninguém se magoou.", // nieuw, nalezen
+    'c.nearmiss.o3': "Dizes ao patrão que o teu colega anda distraído.", // nieuw, nalezen
+    'c.nearmiss.w': "Da próxima vez, alguém pode mesmo cair. A comunicação é sobre o fio, não sobre o teu colega: assim a empresa pode tornar o sítio seguro.", // nieuw, nalezen
     'c.direct': 'Direto não é mal-educado',
     'c.direct.b': 'Os colegas nos Países Baixos dizem muitas vezes as coisas de forma muito direta, como "Dat is fout" ou "Doe het zo". Normalmente não o fazem por mal. Tu também podes falar de forma direta, desde que fales com simpatia.',
     'c.direct.p': 'Está bem, então como se faz?',

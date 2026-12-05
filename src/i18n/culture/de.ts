@@ -85,6 +85,23 @@ const t: CultureTranslation = {
     'c.notyet.o2': 'Fahr langsam und vorsichtig, nur dieses eine Mal.',
     'c.notyet.o3': 'Sag „ja“ und hoffe, dass es gut geht.',
     'c.notyet.w': 'Ein Gabelstapler ohne Einweisung ist gefährlich, für dich und für andere. Nach einer Einweisung oder nach anderer Arbeit zu fragen ist normal, auch wenn viel los ist.',
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift': "Zu schwer? Bitte um Hilfe", // nieuw, nalezen
+    'c.lift.b': "Falsches Heben ist eine häufige Ursache für Rückenschmerzen bei der Arbeit. Beug die Knie, halte den Rücken gerade und die Last nah am Körper. Verdreh dich nicht: Dreh dich mit den Füßen. Es gibt kein Gewicht, das immer sicher ist: Auch ein leichter Karton kann deinem Rücken schaden, wenn du ihn oft hebst. Zu schwer oder zu groß? Nimm einen Wagen oder ein anderes Hilfsmittel, oder heb ihn mit jemandem zusammen. Die Firma, in der du arbeitest, muss dir Hilfsmittel geben und dir erklären, wie du richtig hebst.", // nieuw, nalezen
+    'c.lift.p': "Das ist zu schwer für mich allein. Wer hilft mal kurz?", // nieuw, nalezen
+    'c.lift.s': "Ein schwerer Karton muss auf ein hohes Regal. Du hast es eilig, und niemand ist in der Nähe. Was machst du?", // nieuw, nalezen
+    'c.lift.o1': "Warte auf einen Kollegen, der mit dir hebt.", // nieuw, nalezen
+    'c.lift.o2': "Heb ihn schnell allein: Es ist nur ein Karton.", // nieuw, nalezen
+    'c.lift.o3': "Drück ihn von unten über deinen Kopf nach oben.", // nieuw, nalezen
+    'c.lift.w': "Ein einziges falsches Heben kann deinem Rücken wochenlang schaden. Eine Minute auf Hilfe zu warten ist schneller, als krankgeschrieben zu sein.", // nieuw, nalezen
+    'c.nearmiss': "Melden ist kein Petzen", // nieuw, nalezen
+    'c.nearmiss.b': "Viele Firmen wollen von jedem Beinahe-Unfall erfahren: wenn es fast schiefging, aber niemand verletzt wurde. Du sagst es deinem Vorgesetzten, oder du füllst ein Formular oder eine App aus. Es geht nicht um Schuld. Die Firma will wissen, was schiefgehen kann, damit sie es beheben kann, bevor sich jemand verletzt. Warne zuerst die Leute in der Nähe. Melde es dann.", // nieuw, nalezen
+    'c.nearmiss.p': "Wo kann ich einen Beinahe-Unfall melden?", // nieuw, nalezen
+    'c.nearmiss.s': "Ein Kollege stolpert über ein Kabel und fällt fast hin. Er lacht: „Niks aan de hand.“ Was machst du?", // nieuw, nalezen
+    'c.nearmiss.o1': "Räum das Kabel weg und sag es deinem Vorgesetzten.", // nieuw, nalezen
+    'c.nearmiss.o2': "Lach mit ihm: Niemand wurde verletzt.", // nieuw, nalezen
+    'c.nearmiss.o3': "Sag dem Chef, dass dein Kollege nicht aufpasst.", // nieuw, nalezen
+    'c.nearmiss.w': "Beim nächsten Mal kann jemand wirklich hinfallen. Die Meldung geht um das Kabel, nicht um deinen Kollegen: damit die Firma es sicher machen kann.", // nieuw, nalezen
     'c.direct': 'Direkt ist nicht unhöflich',
     'c.direct.b': 'Niederländische Kollegen sagen Dinge oft sehr direkt, zum Beispiel „Dat is fout“ oder „Doe het zo“. Meistens meinen sie es nicht unhöflich. Du darfst auch direkt sein, solange du freundlich bleibst.',
     'c.direct.p': 'Okay, wie muss es dann gemacht werden?',

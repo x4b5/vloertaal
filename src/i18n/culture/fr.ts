@@ -85,6 +85,23 @@ const t: CultureTranslation = {
     'c.notyet.o2': 'Conduis lentement et prudemment, juste cette fois.',
     'c.notyet.o3': 'Dis “ja” et espère que ça se passe bien.',
     'c.notyet.w': 'Un chariot élévateur sans formation, c’est dangereux, pour toi et pour les autres. Demander une formation ou un autre travail est normal, même quand il y a beaucoup de travail.',
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift': "Trop lourd ? Demande de l’aide", // nieuw, nalezen
+    'c.lift.b': "Mal soulever est une cause fréquente de mal de dos au travail. Plie les genoux, garde le dos droit et la charge près de toi. Ne fais pas de torsion : tourne-toi avec les pieds. Aucun poids n’est toujours sans danger : même un carton léger peut te faire mal au dos si tu le soulèves souvent. Trop lourd ou trop grand ? Utilise un chariot ou une autre aide à la manutention, ou soulève-le à deux. L’entreprise où tu travailles doit te donner des aides et t’expliquer comment soulever.", // nieuw, nalezen
+    'c.lift.p': { m: "C’est trop lourd pour moi tout seul. Qui peut m’aider un moment ?", f: "C’est trop lourd pour moi toute seule. Qui peut m’aider un moment ?", x: "C’est trop lourd pour une seule personne. Qui peut m’aider un moment ?" }, // nieuw, nalezen
+    'c.lift.s': "Un carton lourd doit aller sur une étagère en hauteur. Tu dois faire vite, et personne n’est à côté. Que fais-tu ?", // nieuw, nalezen
+    'c.lift.o1': "Attends un collègue pour le soulever avec toi.", // nieuw, nalezen
+    'c.lift.o2': "Soulève-le sans aide, vite : c’est juste un carton.", // nieuw, nalezen
+    'c.lift.o3': "Pousse-le au-dessus de ta tête, par en dessous.", // nieuw, nalezen
+    'c.lift.w': "Un seul mauvais geste peut te faire mal au dos pendant des semaines. Attendre une minute de l’aide, c’est plus rapide que d’être en arrêt maladie.", // nieuw, nalezen
+    'c.nearmiss': "Signaler, ce n’est pas dénoncer", // nieuw, nalezen
+    'c.nearmiss.b': "Beaucoup d’entreprises veulent connaître chaque presque-accident : quand ça a failli mal tourner, mais que personne n’a été blessé. Tu le dis à ton responsable, ou tu remplis un formulaire ou une appli. Il ne s’agit pas de chercher un coupable. L’entreprise veut savoir ce qui peut mal tourner, pour régler le problème avant que quelqu’un se blesse. D’abord, préviens les personnes autour de toi. Ensuite, signale-le.", // nieuw, nalezen
+    'c.nearmiss.p': "Où est-ce que je peux signaler un presque-accident ?", // nieuw, nalezen
+    'c.nearmiss.s': "Un collègue trébuche sur un fil et tombe presque. Il rit : “Niks aan de hand.” Que fais-tu ?", // nieuw, nalezen
+    'c.nearmiss.o1': "Range le fil, et dis-le à ton responsable.", // nieuw, nalezen
+    'c.nearmiss.o2': "Ris avec lui : personne n’est blessé.", // nieuw, nalezen
+    'c.nearmiss.o3': "Dis au patron que ton collègue ne fait pas attention.", // nieuw, nalezen
+    'c.nearmiss.w': "La prochaine fois, quelqu’un peut vraiment tomber. Le signalement parle du fil, pas de ton collègue : pour que l’entreprise rende l’endroit sûr.", // nieuw, nalezen
     'c.direct': 'Direct, ce n’est pas impoli',
     'c.direct.b': 'Les collègues néerlandais disent souvent les choses très directement, comme “Dat is fout” ou “Doe het zo”. En général, ce n’est pas méchant. Toi aussi, tu peux parler directement, si tu restes aimable.',
     'c.direct.p': 'D’accord, alors comment il faut faire ?',

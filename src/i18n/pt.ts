@@ -825,6 +825,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "Espero pela ambulância à entrada.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "Ele reage quando falas com ele?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Não. Ele não reage.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "Levantar com segurança", // nieuw, nalezen
+    'w.knieen': "os joelhos", // nieuw, nalezen
+    'w.buigen': "dobrar", // nieuw, nalezen
+    'w.rechtop': "direito (com as costas direitas)", // nieuw, nalezen
+    'w.dichtbij': "perto (junto de ti)", // nieuw, nalezen
+    'w.hulpmiddel': "a ajuda mecânica (um carrinho ou um elevador que faz o trabalho pesado)", // nieuw, nalezen
+    'w.tegelijk': "ao mesmo tempo", // nieuw, nalezen
+    's.lift.1': "Dobra os joelhos, não as costas.", // nieuw, nalezen
+    's.lift.2': "Mantém a caixa perto do corpo.", // nieuw, nalezen
+    's.lift.3': "Esta caixa é pesada demais. Podes ajudar um momento?", // nieuw, nalezen
+    'c.lift.q': "Levantamos juntos?", // nieuw, nalezen
+    'c.lift.a': "Sim. Ao três, levantamos ao mesmo tempo.", // nieuw, nalezen
+    'l.nearmiss': "Avisar e comunicar", // nieuw, nalezen
+    'w.onveilig': "inseguro, perigoso", // nieuw, nalezen
+    'w.waarschuwen': "avisar", // nieuw, nalezen
+    'w.bijnaongeluk': "o quase-acidente (quase correu mal, ninguém se magoou)", // nieuw, nalezen
+    'w.snoer': "o fio (o cabo de uma máquina ou de um candeeiro)", // nieuw, nalezen
+    'w.plas': "a poça (água ou óleo no chão)", // nieuw, nalezen
+    'w.omvallen': "cair, tombar", // nieuw, nalezen
+    's.nearmiss.1': "Cuidado, há um fio no chão.", // nieuw, nalezen
+    's.nearmiss.2': "Aquela pilha está quase a cair.", // nieuw, nalezen
+    's.nearmiss.3': "Quero comunicar um quase-acidente.", // nieuw, nalezen
+    'c.nearmiss.q': "Há alguém ferido?", // nieuw, nalezen
+    'c.nearmiss.a': "Não, mas quase correu mal.", // nieuw, nalezen
     'l.roster': "O teu horário", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "o horário semanal (quem trabalha quando esta semana)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "a app do horário (os teus turnos no telemóvel)", // nieuw, nalezen // nagelezen AI 28 nov

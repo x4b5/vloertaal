@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Zor sesler içeren kısa cümleleri tekrar edebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "“Pas op!” gibi bir uyarıyı anlayabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Bir şeyi henüz öğrenmediğimi söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Bir şey çok ağır olduğunda yardım isteyebilirim.", // nieuw, nalezen
     'kjn.u.emergency.1': "Yangın söndürücünün nerede olduğunu sorabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Bir kazayı bildirebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Ne tür deneyimim olduğunu anlatabilirim.", // nieuw, nalezen // nagelezen AI 28 nov

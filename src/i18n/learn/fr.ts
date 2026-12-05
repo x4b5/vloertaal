@@ -282,6 +282,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "On demande la pause déjeuner : l’heure, et combien de temps.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Quelqu’un va s’évanouir : on l’allonge, et on va chercher de l’aide.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "On demande s’il réagit : non, il ne réagit pas.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "On te demande de soulever ensemble : oui, et vous comptez pour soulever en même temps.", // nieuw, nalezen
+    'c.nearmiss.a.why': "On demande si quelqu’un est blessé : non, mais ça a failli mal tourner.", // nieuw, nalezen
     'c.vacancy.a.why': "On demande pourquoi on appelle : l’offre d’emploi, et est-ce qu’elle est encore libre ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "On dit non : une réponse calme, et on demande pourquoi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "On dit que le titre de séjour expire bientôt : on en demande tout de suite un nouveau.", // nieuw, nalezen // nagelezen AI 28 nov

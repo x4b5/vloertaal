@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Consigo repetir frases curtas com sons difíceis.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Consigo perceber um aviso como «Pas op!».", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Consigo dizer que ainda não aprendi uma coisa.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Consigo pedir ajuda quando uma coisa é pesada demais.", // nieuw, nalezen
     'kjn.u.emergency.1': "Consigo perguntar onde está o extintor.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Consigo comunicar um acidente.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Consigo dizer que experiência tenho.", // nieuw, nalezen // nagelezen AI 28 nov

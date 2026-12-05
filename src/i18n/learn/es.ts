@@ -282,6 +282,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Te preguntan por la pausa para comer: la hora, y cuánto dura.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Alguien se va a desmayar: lo tumbas, y vas a buscar ayuda.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Te preguntan si reacciona: no, no reacciona.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Te piden ayuda para levantar: sí, y contáis hasta tres para levantar a la vez.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Te preguntan si hay alguien herido: no, pero casi pasa algo.", // nieuw, nalezen
     'c.vacancy.a.why': "Te preguntan por qué llamas: por la oferta, y ¿sigue abierta?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Te dicen que no: contestas con calma, y preguntas por qué.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Te dicen que el permiso está a punto de caducar: pides uno nuevo enseguida.", // nieuw, nalezen // nagelezen AI 28 nov

@@ -283,6 +283,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Nach der Mittagspause gefragt: die Uhrzeit, und wie lange.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Fast ohnmächtig: ihn liegen lassen, und Hilfe holen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Gefragt, ob er reagiert: nein, er reagiert nicht.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Gefragt, ob ihr zusammen hebt: ja, und ihr zählt, damit ihr gleichzeitig hebt.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Gefragt, ob jemand verletzt ist: nein, aber es war knapp.", // nieuw, nalezen
     'c.vacancy.a.why': "Gefragt, warum du anrufst: die offene Stelle, und ob sie noch frei ist.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Ein Nein bekommen: eine ruhige Antwort, und du fragst nach dem Grund.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Gesagt, dass die Erlaubnis fast abgelaufen ist: Du beantragst sofort eine neue.", // nieuw, nalezen // nagelezen AI 28 nov

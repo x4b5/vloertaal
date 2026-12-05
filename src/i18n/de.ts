@@ -825,6 +825,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "Ich warte am Eingang auf den Krankenwagen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "Reagiert er, wenn du mit ihm sprichst?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Nein. Er reagiert nicht.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "Sicher heben", // nieuw, nalezen
+    'w.knieen': "die Knie", // nieuw, nalezen
+    'w.buigen': "beugen", // nieuw, nalezen
+    'w.rechtop': "aufrecht (mit geradem Rücken)", // nieuw, nalezen
+    'w.dichtbij': "nah (nah bei dir)", // nieuw, nalezen
+    'w.hulpmiddel': "das Hilfsmittel (ein Wagen oder ein Hebegerät, das die schwere Arbeit macht)", // nieuw, nalezen
+    'w.tegelijk': "gleichzeitig", // nieuw, nalezen
+    's.lift.1': "Beug die Knie, nicht den Rücken.", // nieuw, nalezen
+    's.lift.2': "Halt den Karton nah am Körper.", // nieuw, nalezen
+    's.lift.3': "Dieser Karton ist zu schwer. Kannst du kurz helfen?", // nieuw, nalezen
+    'c.lift.q': "Heben wir ihn zusammen?", // nieuw, nalezen
+    'c.lift.a': "Ja. Auf drei heben wir gleichzeitig.", // nieuw, nalezen
+    'l.nearmiss': "Warnen und melden", // nieuw, nalezen
+    'w.onveilig': "unsicher", // nieuw, nalezen
+    'w.waarschuwen': "warnen", // nieuw, nalezen
+    'w.bijnaongeluk': "der Beinahe-Unfall (es ging fast schief, niemand wurde verletzt)", // nieuw, nalezen
+    'w.snoer': "das Kabel (von einer Maschine oder Lampe)", // nieuw, nalezen
+    'w.plas': "die Pfütze (Wasser oder Öl auf dem Boden)", // nieuw, nalezen
+    'w.omvallen': "umfallen", // nieuw, nalezen
+    's.nearmiss.1': "Vorsicht, da liegt ein Kabel auf dem Boden.", // nieuw, nalezen
+    's.nearmiss.2': "Der Stapel fällt gleich um.", // nieuw, nalezen
+    's.nearmiss.3': "Ich will einen Beinahe-Unfall melden.", // nieuw, nalezen
+    'c.nearmiss.q': "Ist jemand verletzt?", // nieuw, nalezen
+    'c.nearmiss.a': "Nein, aber es ging fast schief.", // nieuw, nalezen
     'l.roster': "Dein Dienstplan", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "der Wochenplan (wer diese Woche wann arbeitet)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "die Dienstplan-App (deine Schichten auf deinem Handy)", // nieuw, nalezen // nagelezen AI 28 nov

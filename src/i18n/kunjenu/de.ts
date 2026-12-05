@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Ich kann kurze Sätze mit schwierigen Lauten nachsprechen.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Ich kann eine Warnung wie „Pas op!“ verstehen.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Ich kann sagen, dass ich etwas noch nicht gelernt habe.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Ich kann um Hilfe bitten, wenn etwas zu schwer ist.", // nieuw, nalezen
     'kjn.u.emergency.1': "Ich kann fragen, wo der Feuerlöscher hängt.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Ich kann einen Unfall melden.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Ich kann sagen, welche Erfahrung ich habe.", // nieuw, nalezen // nagelezen AI 28 nov
