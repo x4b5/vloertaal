@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Ground, Move, PAL, SKIN, Shade, Shine, limb, r1, type Pt } from './kit';
+import { Arrow, Box, Ground, Move, PAL, SKIN, Shade, Shine, fingerPath, limb, r1, type Pt } from './kit';
 import { Forklift } from './gear';
 
 /** Word pictures, group 4 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -329,25 +329,28 @@ export default {
       <circle cx={52} cy={58} r={20} fill={PAL.red} />
       <path d="M68 48A20 20 0 0 1 54 77.8" fill="none" stroke={PAL.redShade} strokeWidth="6" strokeLinecap="round" />
       <Shine d="M36 62Q36 70 41 74" width={3.5} opacity={0.5} />
-      {/* Arm and hand coming in from the top right, fingers wrapped over the tomato */}
+      {/* Arm and hand coming in from the top right, fingers wrapped over the tomato. The kit has no
+          pose for a hand round a ball from above, so it is drawn here with the kit's fingers
+          (fingerPath: tapered, round tips) and the kit's sleeve shape (hands of 5 December 2026) */}
       <g transform="rotate(32 52 58)">
-        <rect x={37} y={-14} width={30} height={30} rx="5" fill={PAL.blue} />
-        <rect x={58} y={-14} width={9} height={30} rx="4" fill={PAL.blueShade} />
-        <rect x={36} y={10} width={32} height={9} rx="4.5" fill={PAL.blueShade} />
+        <path d="M38.4 14L36 -16H68L65.6 14Z" fill={PAL.blue} />
+        <path d="M60 14L60.6 -16H68L65.6 14Z" fill={PAL.blueShade} />
+        <path d="M40.6 12V20H63.4V12Z" fill={SKIN.amina[1]} />
+        <rect x={37.6} y={8} width={28.8} height={9} rx="3" fill={PAL.blueShade} />
         <Shade color={SKIN.amina[1]} opacity={1} at={[74, 40, 9, 30]}>
           <g fill={SKIN.amina[0]}>
-            <rect x={36} y={16} width={32} height={26} rx="12" />
+            {/* The back of the hand */}
+            <path d="M40.6 17H63.6Q67 17 67.4 20.4L68.4 37.6Q68 41.6 64 41.6H40Q36 41.6 35.8 37.6L37.2 20.4Q37.6 17 40.6 17Z" />
             {/* Thumb round the left side */}
-            <rect x={31} y={25} width={11} height={25} rx="5.5" transform="rotate(14 36 25)" />
+            <path d={fingerPath(38.4, 27, 5, 9.6, 7.2)} transform="rotate(200 38.4 27)" />
             {/* Four curled fingers over the front of the tomato */}
-            <rect x={38} y={34} width={7.5} height={22} rx="3.75" />
-            <rect x={46} y={34} width={7.5} height={25} rx="3.75" />
-            <rect x={54} y={34} width={7.5} height={24} rx="3.75" />
-            <rect x={62} y={34} width={7} height={19} rx="3.5" />
+            {([[41.8, 21, 7.8], [49.8, 24, 8.2], [57.8, 23, 8], [65.2, 18, 7.2]] as const).map(([fx, len, w]) => (
+              <path key={fx} d={fingerPath(fx, 36, 36 - len, w, w - 1.4)} transform={`rotate(180 ${fx} 36)`} />
+            ))}
           </g>
         </Shade>
-        <path d="M45.8 42V54M53.8 42V56M61.6 42V52" stroke={SKIN.amina[1]} strokeWidth="1.5" strokeLinecap="round" />
-        <path d="M42 30Q52 34 62 30" fill="none" stroke={SKIN.amina[1]} strokeWidth="1.5" strokeLinecap="round" opacity=".8" />
+        <path d="M45.8 40V54M53.8 40V56M61.6 40V52" stroke={SKIN.amina[1]} strokeWidth="1.4" strokeLinecap="round" />
+        <path className="pic-fine" d="M42 30Q52 34 62 30" fill="none" stroke={SKIN.amina[1]} strokeWidth="1.3" strokeLinecap="round" opacity=".8" />
       </g>
       </g>
       </Move>

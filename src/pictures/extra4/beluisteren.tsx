@@ -14,8 +14,6 @@ export default {
       <Move kind="pulse" dx={10}>
         <path d="M74 44A12 12 0 0 0 74 62M67 38A20 20 0 0 0 67 68" fill="none" stroke={PAL.sky} strokeWidth="4" />
       </Move>
-      {/* His hand holding the phone up beside his head */}
-      <Hand pose="hold" x={94} y={112} rotate={6} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       <g transform="rotate(8 93 60)">
         <rect x="79.5" y="29" width="30" height="58" rx="6" fill={PAL.slateDark} />
         <rect x="77" y="26" width="30" height="58" rx="6" fill={PAL.slate} />
@@ -26,6 +24,8 @@ export default {
         <path d="M86.5 54.6H97.5" stroke={PAL.sky} strokeWidth="3.2" />
         <path d="M88 64L94 67.5L88 71Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="1.6" />
       </g>
+      {/* His hand round the lower end of the phone, beside his head (the hold pose, the phone over its gap) */}
+      <Hand pose="hold" x={93} y={97} rotate={8} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

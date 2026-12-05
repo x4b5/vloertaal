@@ -19,9 +19,9 @@ export default {
       <rect x="32" y="70" width="48" height="6" rx="3" fill={PAL.paperShade} />
       <circle cx="56" cy="52" r="12" fill={PAL.slateDark} />
       <circle cx="54" cy="50" r="4" fill={PAL.slate} />
-      {/* The finger */}
+      {/* The finger, its pad on the button (the press pose of 5 December 2026) */}
       <Move kind="from" dx={24} dy={24} once>
-        <Hand pose="point" x={82} y={89} rotate={-38} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+        <Hand pose="press" x={85.1} y={81.8} rotate={-38} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       </Move>
     </g>
   ),

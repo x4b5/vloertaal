@@ -25,8 +25,9 @@ export default {
         <path d="M3.2 -2.2Q5.6 0 8 -2.2" fill="none" stroke={PAL.ink} strokeWidth="1.1" />
         <path d="M-6.4 -10.4Q2.4 -11.8 1.4 -5L-1.4 7.4Q-3 10.8 -6.4 8.6Q-11 4 -10.2 -4.4Q-9.6 -9.4 -6.4 -10.4Z" fill={DOG.ear} />
       </g>
-      {/* The hand, flat on the crown, fingers pointing back; the way it strokes */}
-      <Hand pose="open" x={64} y={42} rotate={-100} scale={0.6} skin={SKIN.bram} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* The hand, flat on the crown, fingers pointing back (the side pose of 5 December 2026, palm
+          down); the way it strokes */}
+      <Hand pose="side" x={76} y={39} rotate={-96} scale={0.7} skin={SKIN.bram} sleeve={[PAL.green, PAL.greenShade]} mirror />
       <path d="M32 24Q46 18 60 22" fill="none" stroke={PAL.line} strokeWidth="2.6" />
       <path d="M32 24L36.6 19.8M32 24L37.6 26.4" fill="none" stroke={PAL.line} strokeWidth="2.6" />
       {/* The heart */}

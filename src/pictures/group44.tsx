@@ -200,7 +200,8 @@ export default {
             <path d="M58 40Q80 28 104 38Q110 62 108 96Q98 104 88 96Q78 106 66 96Q54 70 58 40Z" fill={PAL.red} />
           </Shade>
           <path d="M68 42Q64 68 74 96M82 37Q80 66 88 93" fill="none" stroke={PAL.redLight} strokeWidth="3.4" strokeLinecap="round" />
-          <Hand pose="fist" x={100} y={86} rotate={-42} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+          {/* The flat hand on the towel, seen from the back (5 December 2026), the arm from the bottom right */}
+          <Hand pose="open" x={100} y={92} rotate={-40} scale={0.82} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
         </Move>
       </Move>
       <Move kind="show">
@@ -310,7 +311,8 @@ export default {
   // "het dienblad": the tray — a round tray with two glasses, carried on one hand
   'w.dienblad': () => (
     <g>
-      <Hand pose="open" x={60} y={116} scale={0.95} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
+      {/* The flat hand under the tray, palm up (5 December 2026, pose "side"), the arm from the right */}
+      <Hand pose="side" x={90} y={93} rotate={-90} scale={0.95} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
       <ellipse cx="60" cy="72" rx="50" ry="15" fill={PAL.slateDark} />
       <ellipse cx="60" cy="67" rx="50" ry="15" fill={PAL.steel} />
       <ellipse cx="60" cy="67" rx="43" ry="11" fill={PAL.slate} />

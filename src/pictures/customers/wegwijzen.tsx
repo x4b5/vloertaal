@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, PAL } from '../kit';
+import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
 import { Figure } from '../bust';
 
 export default {
@@ -13,6 +13,9 @@ export default {
       <Figure who="stranger" x={22} y={106} s={0.88} step={0.1} />
       {/* Bram, his near arm straight out at shoulder height */}
       <Figure who="bram" x={47} y={106} s={0.94} step={0.15} expr="pleased" near={[[21, -73], [33, -73.5]]} />
+      {/* His pointing hand: the kit's index finger straight out (5 December 2026, pose "press"), over
+          the figure's own small hand */}
+      <Hand pose="press" x={78} y={36.9} rotate={90} scale={0.3} skin={SKIN.bram} />
       <Arrow from={[92, 37]} to={[111, 37]} color={PAL.sky} width={5.4} head={10} />
     </g>
   ),

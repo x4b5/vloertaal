@@ -31,7 +31,7 @@ import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, S
  *    button, an arrow down; "de noodstop" is a red mushroom on a yellow box, no hand), to turn (a
  *    hand on a round knob, an arrow round it) and, as a memory picture, to stop (an arrow that
  *    ends at a red bar, a raised hand behind it; "stop" is the red sign, "de noodstop" the button).
- *  - "Push, pull, fill" (l.fillempty): to push (two flat hands against a cardboard box, the arrow
+ *  - "Push, pull, fill" (l.fillempty): to push (a flat hand against a cardboard box, the arrow
  *    away from the hands), to pull (a fist round the handle of a blue cart, the arrow towards the
  *    hand), to fill (water runs from a tap into a jug that is half full, an arrow up), full (the
  *    same jug, the water at the brim, no tap), to empty (a green bin held upside down, the
@@ -114,8 +114,9 @@ export default {
     <g>
       <Table />
       <Move kind="from" dy={-26} once>
-        <Hand pose="hold" x={50} y={2} rotate={180} scale={0.92} skin={SKIN.bram} sleeve={ORANGE} />
-        <path d="M30 56Q30 21 50 21Q70 21 70 56" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />
+        <path d="M30 56V40Q30 30 40 30H60Q70 30 70 40V56" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />
+        {/* The fist round the handle from above (5 December 2026, pose "grip"): the bar shows on both sides */}
+        <Hand pose="grip" x={50} y={17.2} rotate={180} scale={0.85} skin={SKIN.bram} sleeve={ORANGE} />
         <Shade color={PAL.skyShade} opacity={1} at={[78, 74, 12, 30]}>
           <path d="M24 52H76L70 90Q69.500 94 65 94H35Q30.500 94 30 90Z" fill={PAL.sky} />
         </Shade>
@@ -167,14 +168,15 @@ export default {
   // Once and slowly (it is handed over: it happens once).
   'w.geven': () => (
     <g>
-      <Hand pose="open" x={112} y={92} rotate={-90} scale={0.84} skin={SKIN.amina} sleeve={GREEN} mirror />
+      {/* Two flat hands seen from the side, palm up (5 December 2026, pose "side") */}
+      <Hand pose="side" x={112} y={90} rotate={-90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
       <Move kind="from" dx={-22} once>
-        <Hand pose="open" x={8} y={74} rotate={90} scale={0.9} skin={SKIN.bram} sleeve={BLUE} />
-        <Shade color={PAL.yellowShade} opacity={1} at={[50, 46, 8, 20]}>
-          <circle cx="38" cy="46" r="15" fill={PAL.yellow} />
+        <Hand pose="side" x={8} y={70} rotate={90} scale={0.95} skin={SKIN.bram} sleeve={BLUE} mirror />
+        <Shade color={PAL.yellowShade} opacity={1} at={[50, 49, 8, 20]}>
+          <circle cx="38" cy="49" r="15" fill={PAL.yellow} />
         </Shade>
-        <circle cx="38" cy="46" r="6" fill={PAL.card} />
-        <Shine d="M27 42A12 12 0 0 1 34 35" color={PAL.yellowShine} width={3} opacity={1} />
+        <circle cx="38" cy="49" r="6" fill={PAL.card} />
+        <Shine d="M27 45A12 12 0 0 1 34 38" color={PAL.yellowShine} width={3} opacity={1} />
       </Move>
       <CurveArrow from={[62, 34]} to={[92, 62]} bend={12} color={PAL.sky} width={8} head={13} />
     </g>
@@ -184,9 +186,11 @@ export default {
   'w.vasthouden': () => (
     <g>
       <Box x={36} y={42} w={44} h={44} depth={12} />
-      <Hand pose="open" x={6} y={66} rotate={90} scale={0.78} skin={SKIN.amina} sleeve={GREEN} />
-      <Hand pose="open" x={114} y={66} rotate={-90} scale={0.78} skin={SKIN.amina} sleeve={GREEN} mirror />
-      <path d="M22 96L30 104M98 96L90 104M22 34L30 26M98 34L90 26" stroke={PAL.orange} strokeWidth="3.6" strokeLinecap="round" opacity=".85" />
+      {/* Two flat hands seen from the side (5 December 2026, pose "side"), the palms tight on the
+          sides of the box, the arms from below */}
+      <Hand pose="side" x={31} y={90} rotate={6} scale={0.86} skin={SKIN.amina} sleeve={GREEN} />
+      <Hand pose="side" x={97} y={84} rotate={-6} scale={0.86} skin={SKIN.amina} sleeve={GREEN} mirror />
+      <path d="M10 60L17 64M110 54L103 58M22 34L30 26M98 34L90 26" stroke={PAL.orange} strokeWidth="3.6" strokeLinecap="round" opacity=".85" />
     </g>
   ),
 
@@ -234,7 +238,8 @@ export default {
       <rect x="55" y="66" width="20" height="34" rx="1.6" fill={PAL.slate} />
       <rect x="55" y="66" width="20" height="17" rx="1.6" fill={PAL.leaf} />
       <Move kind="from" dx={22}>
-        <Hand pose="point" x={112} y={70} rotate={-90} scale={0.86} skin={SKIN.henk} sleeve={NAVY} />
+        {/* The index finger on the switch, seen from the side (5 December 2026, pose "press") */}
+        <Hand pose="press" x={104.9} y={82.6} rotate={-84} scale={0.86} skin={SKIN.henk} sleeve={NAVY} mirror />
       </Move>
     </g>
   ),
@@ -251,11 +256,12 @@ export default {
           <g transform="translate(100 0) scale(-1 1)">
             <path d="M50 40L20 30V114L50 106Z" fill={PAL.green} stroke={PAL.green} strokeWidth="2" strokeLinejoin="round" />
             <path d="M26 32L20 30V114L26 112.400Z" fill={PAL.greenShade} />
-            <rect x="28" y="68" width="14" height="6" rx="1.2" fill={PAL.yellow} />
+            <rect x="24" y="68" width="22" height="6" rx="1.2" fill={PAL.yellow} />
           </g>
         </Move>
       </g>
-      <Hand pose="fist" x={12} y={96} rotate={38} scale={0.62} skin={SKIN.bram} sleeve={ORANGE} />
+      {/* The fist round the handle (5 December 2026, pose "grip"), the arm from below */}
+      <Hand pose="grip" x={35} y={81.8} scale={0.72} skin={SKIN.bram} sleeve={ORANGE} arm={52} />
       <CurveArrow from={[92, 24]} to={[30, 18]} bend={-9} color={PAL.sky} width={8} head={13} />
     </g>
   ),
@@ -272,7 +278,8 @@ export default {
         <path d="M80 36.800L88 36V110L80 109.200Z" fill={PAL.greenShade} />
         <rect x="68" y="66" width="12" height="6" rx="1.2" fill={PAL.yellow} />
       </Move>
-      <Hand pose="open" x={62} y={126} rotate={-4} scale={0.8} skin={SKIN.amina} sleeve={GREEN} />
+      {/* The flat hand on the door, seen from the back (5 December 2026), the arm from below */}
+      <Hand pose="open" x={62} y={110} rotate={-6} scale={0.76} skin={SKIN.amina} sleeve={GREEN} />
       <CurveArrow from={[26, 26]} to={[94, 22]} bend={9} color={PAL.sky} width={8} head={13} />
     </g>
   ),
@@ -291,7 +298,8 @@ export default {
       </Shade>
       <Shine d="M49 72Q51 66 58 64.500" width={3} opacity={0.6} />
       <Move kind="from" dy={-22}>
-        <Hand pose="point" x={55.500} y={18} rotate={180} scale={0.84} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+        {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
+        <Hand pose="press" x={51} y={23.2} rotate={170} scale={0.84} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
       </Move>
       <Arrow from={[20, 22]} to={[20, 68]} color={PAL.sky} />
       <Move kind="show">
@@ -310,10 +318,13 @@ export default {
         <circle cx="60" cy="58" r="27" fill={PAL.slate} />
       </Shade>
       <Move kind="turn" turn={-90} at={[60, 58]}>
-        <path d="M60 37V50" stroke={PAL.white} strokeWidth="5" strokeLinecap="round" />
+        <path d="M60 36V44" stroke={PAL.white} strokeWidth="5" strokeLinecap="round" />
       </Move>
       <Shine d="M40 52A21 21 0 0 1 50 39" opacity={0.35} />
-      <Hand pose="hold" x={60} y={112} scale={0.96} skin={SKIN.bram} sleeve={BLUE} />
+      {/* The grip bar across the knob, and the fist round it (5 December 2026, pose "grip") */}
+      <rect x="39" y="52.5" width="42" height="11" rx="2" fill={PAL.steelDark} />
+      <rect x="39" y="52.5" width="42" height="4" rx="1.6" fill={PAL.steel} />
+      <Hand pose="grip" x={60} y={72.5} scale={0.9} skin={SKIN.bram} sleeve={BLUE} arm={50} />
       <CurveArrow from={[18, 40]} to={[100, 36]} bend={30} color={PAL.sky} width={8} head={13} />
     </g>
   ),
@@ -336,15 +347,19 @@ export default {
    * l.fillempty: push, pull, fill
    * ------------------------------------------------------------------------------------- */
 
-  // "duwen": to push — two flat hands against a cardboard box; the arrow goes away from the hands.
-  // On the intro card the hands push the box to the right.
+  // "duwen": to push — a flat hand against a cardboard box; the arrow goes away from the hand.
+  // On the intro card the hand pushes the box to the right.
   'w.duwen': () => (
     <g>
       <Move kind="slow" dx={-24}>
         <Ground cx={74} cy={105} rx={32} ry={4} />
         <Box x={54} y={52} w={40} h={52} depth={11} />
-        <Hand pose="open" x={18} y={64} rotate={90} scale={0.72} skin={SKIN.henk} sleeve={NAVY} />
-        <Hand pose="open" x={18} y={90} rotate={90} scale={0.72} skin={SKIN.henk} sleeve={NAVY} />
+        {/* The flat hand seen from the side (5 December 2026, pose "side"), the palm on the box, the
+            forearm level with the floor: the wrist is bent back as in a real push */}
+        <path d="M-4 89H34V104H-4Z" fill={NAVY[0]} />
+        <path d="M37 90.5L47 92V103L37 102.5Z" fill={SKIN.henk[0]} />
+        <rect x="31" y="87.5" width="9" height="18" rx="3" fill={NAVY[1]} />
+        <Hand pose="side" x={46.8} y={99} scale={0.9} skin={SKIN.henk} />
       </Move>
       <Arrow from={[52, 24]} to={[104, 24]} color={PAL.sky} />
     </g>
@@ -358,7 +373,8 @@ export default {
       <Ground cx={84} cy={106} rx={30} ry={3.5} />
       <path d="M66 70H38" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
       <path d="M38 50V90" stroke={PAL.steel} strokeWidth="7" strokeLinecap="round" />
-      <Hand pose="hold" x={20} y={70} rotate={90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
+      {/* The fist round the handle (5 December 2026, pose "grip"), the thumb over it */}
+      <Hand pose="grip" x={24.5} y={70} rotate={90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
       <circle cx="74" cy="99" r="7.500" fill={PAL.slate} />
       <circle cx="100" cy="99" r="7.500" fill={PAL.slate} />
       <circle cx="74" cy="99" r="2.600" fill={PAL.mist} />
@@ -397,7 +413,8 @@ export default {
         </Shade>
         <rect x="-29" y="-35" width="58" height="9" rx="4" fill={PAL.greenShade} />
       </g>
-      <Hand pose="open" x={-6} y={30} rotate={76} scale={0.74} skin={SKIN.bram} sleeve={ORANGE} />
+      {/* The fist round the bottom edge of the bin (5 December 2026, pose "grip") */}
+      <Hand pose="grip" x={25} y={11.8} rotate={140} scale={0.8} skin={SKIN.bram} sleeve={ORANGE} />
       </Move>
       <Move kind="show">
         <PaperBall x={84} y={66} s={1.15} />
@@ -425,7 +442,8 @@ export default {
       <Move kind="from" dx={-30}>
         <rect x="44" y="70" width="34" height="22" rx="5" fill={PAL.yellowShade} />
         <rect x="44" y="67" width="34" height="20" rx="5" fill={PAL.yellow} />
-        <Hand pose="open" x={61} y={30} rotate={180} scale={0.94} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+        {/* The flat hand on the sponge, seen from the side, palm down (5 December 2026, pose "side") */}
+        <Hand pose="side" x={86} y={59} rotate={-100} scale={0.92} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
       </Move>
       <Move kind="show">
         <Sparkle x={22} y={44} r={9} />

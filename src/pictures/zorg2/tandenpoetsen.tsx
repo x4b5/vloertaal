@@ -19,7 +19,8 @@ export default {
         <path d="M39 79V85M43 79V85M47 79V85M51 79V85" stroke={PAL.mist} strokeWidth="1.4" />
         <path d="M38 87H104" stroke={PAL.skyShade} strokeWidth="7" />
         <path d="M38 86H104" stroke={PAL.sky} strokeWidth="5" />
-        <Hand pose="hold" x={110} y={88} rotate={-90} scale={0.6} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
+        {/* His fist round the handle, the arm from below (the grip pose of 5 December 2026) */}
+        <Hand pose="grip" x={90} y={99.5} scale={0.86} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
       </Move>
     </g>
   ),

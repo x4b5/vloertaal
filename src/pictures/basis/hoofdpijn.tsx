@@ -19,8 +19,9 @@ export default {
   'w.hoofdpijn': () => (
     <g strokeLinejoin="round">
       <Bust who="amina" x={60} y={126} scale={0.82} emotion="pain" bold />
-      <Hand pose="open" x={36} y={90} rotate={14} scale={0.46} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      <Hand pose="open" x={84} y={90} rotate={-14} scale={0.46} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} mirror />
+      {/* Both flat hands seen from the side (5 December 2026, pose "side"), the palms on her temples */}
+      <Hand pose="side" x={36} y={92} rotate={6} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Hand pose="side" x={84} y={92} rotate={-6} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} mirror />
       {throb(20, 46, -1)}
       {throb(100, 46, 1)}
     </g>

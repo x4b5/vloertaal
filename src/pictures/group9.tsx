@@ -1,7 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
-import { Arrow, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, PINCH, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
 
 /** Word pictures, group 9 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -234,8 +234,9 @@ export default {
     <g>
       <CardPole x={86} y={60} />
       <Move kind="from" dx={-26} once>
-        <Hand pose="hold" x={34} y={36} rotate={90} scale={0.84} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
         <BankCard x={56} y={26} w={28} rot={0} />
+        {/* The card between thumb and index finger (hands of 5 December 2026) */}
+        <Hand pose="pinch" x={28.4} y={27.4} rotate={90} scale={0.84} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
       </Move>
       <Arrow from={[14, 74]} to={[60, 74]} color={PAL.ok} width={7} head={11} />
       <Move kind="show">
@@ -251,8 +252,9 @@ export default {
     <g>
       <CardPole x={34} y={60} />
       <Move kind="from" dx={-28} once>
-        <Hand pose="hold" x={110} y={36} rotate={-90} scale={0.84} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
         <BankCard x={64} y={26} w={28} rot={0} />
+        {/* The card between thumb and index finger (hands of 5 December 2026) */}
+        <Hand pose="pinch" x={120.6} y={27.4} rotate={-90} scale={0.84} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       </Move>
       <Move kind="show">
         <Motion x={62} y={35} dir={180} spread={50} n={3} len={6} gap={6} color={PAL.line} width={3.4} />
@@ -401,9 +403,9 @@ export default {
       <path d="M26 72Q40 86 54 72Q52 84 40 84Q28 84 26 72Z" fill={SKIN.henk[1]} opacity=".7" />
       <Shine d="M18 60Q19 40 32 31" width={3} opacity={0.3} />
       {/* Phone in his hand, with a fishing line and hook */}
-      <circle cx="66" cy="96" r="7" fill={SKIN.henk[0]} />
       <rect x="62" y="70" width="14" height="24" rx="3" fill={PAL.ink} />
       <rect x="64" y="73" width="10" height="16" rx="1.5" fill={PAL.ice} />
+      <Hand pose="hold" x={68} y={104} scale={0.5} skin={SKIN.henk} sleeve={[PAL.steel, HOOD_SHADE]} />
       <path d="M70 70Q78 30 96 22V44" fill="none" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
       <BankCard x={80} y={50} w={30} />
       <path d="M96 42V52Q96 58 101 56" fill="none" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />
@@ -620,20 +622,20 @@ export default {
       <Bubble x={12} y={10} w={50} h={34} tail="left" fill="#fff3d6" depth={PAL.yellowLight}>
         <Plate cx={37} cy={28} rx={16} food />
       </Bubble>
-      {/* Notepad, held in the left hand */}
-      <Hand pose="hold" x={36} y={116} scale={0.86} skin={SKIN.bram} sleeve={[PAL.ink, PAL.slateDark]} />
+      {/* Notepad (the hand that held it from below is left out: only the writing hand counts) */}
       <rect x="26" y="50" width="54" height="62" rx="4" fill={PAL.paperShade} transform="rotate(-6 53 81) translate(3 3)" />
       <g transform="rotate(-6 53 81)">
         <rect x="26" y="50" width="54" height="62" rx="4" fill={PAL.white} />
         <rect x="26" y="50" width="54" height="9" rx="3" fill={PAL.red} />
         <path d="M33 68H70M33 78H64M33 88H58" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
       </g>
-      {/* Pen in the right hand */}
-      <g transform="rotate(32 76 96)">
-        <rect x="72" y="58" width="8" height="40" rx="3" fill={PAL.blue} />
-        <path d="M72 96L76 104L80 96Z" fill={PAL.slate} />
+      {/* Pen in the right hand, between thumb and index finger, its tip on the pad (hands of 5 December 2026) */}
+      <g transform={`translate(89.3 111.2) rotate(-24) scale(0.78) translate(${PINCH[0]} ${PINCH[1]}) rotate(62.3)`}>
+        <rect x="-15" y="-4.6" width="40" height="9.2" rx="3" fill={PAL.blue} />
+        <rect x="-15" y="0.6" width="40" height="4" rx="2" fill={PAL.blueShade} />
+        <path d="M-15 -4.6L-25 0L-15 4.6Z" fill={PAL.slate} />
       </g>
-      <Hand pose="fist" x={98} y={118} rotate={-20} scale={0.66} skin={SKIN.bram} sleeve={[PAL.ink, PAL.slateDark]} mirror />
+      <Hand pose="pinch" x={89.3} y={111.2} rotate={-24} scale={0.78} skin={SKIN.bram} sleeve={[PAL.ink, PAL.slateDark]} />
     </g>
   ),
 
@@ -670,7 +672,7 @@ export default {
   'w.afruimen': () => (
     <g>
       {/* Tray, held on a flat hand, with a stack of used plates */}
-      <Hand pose="open" x={102} y={66} rotate={-90} scale={0.5} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
+      <Hand pose="side" x={117} y={59} rotate={-90} scale={0.7} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
       <rect x="52" y="46" width="58" height="7" rx="3.5" fill={PAL.cardDark} />
       <Plate cx={81} cy={42} rx={22} />
       <Plate cx={81} cy={36} rx={22} />
@@ -703,8 +705,9 @@ export default {
       <rect x="20" y="38" width="64" height="9" rx="4" fill={PAL.skyShade} />
       <Shine d="M30 58V92" width={4} opacity={0.8} />
       {/* Coin about to drop in */}
-      <Hand pose="hold" x={76} y={20} rotate={-90} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <Coin cx={58} cy={20} r={9} />
+      {/* The coin between thumb and index finger, just before it lets go */}
+      <Hand pose="pinch" x={88.9} y={14.1} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       <path d="M58 33V40" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
       <Sparkle x={98} y={64} r={7} />
       <Sparkle x={12} y={24} r={5} />

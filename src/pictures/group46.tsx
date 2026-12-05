@@ -196,7 +196,8 @@ export default {
         <Box x={84} y={32} w={18} h={18} depth={6} />
       </Move>
       <Move kind="from" dx={10} dy={18}>
-        <Hand pose="point" x={62} y={114} rotate={-25} scale={0.82} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+        {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
+        <Hand pose="press" x={52.2} y={107.8} rotate={-30} scale={0.82} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} mirror />
       </Move>
     </g>
   ),
@@ -215,11 +216,11 @@ export default {
         <rect x="64" y="111" width="22" height="5" rx="2" fill={PAL.red} />
         <path d="M68 120.5H82" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
       </OnBust>
-      {/* The key */}
-      <path d="M96 52V96M96 66H105M96 76H103" stroke={PAL.yellowShade} strokeWidth="6" strokeLinecap="round" />
-      <circle cx="96" cy="38" r="11" fill="none" stroke={PAL.yellow} strokeWidth="7" />
-      <path d="M96 50V96M96 65H104M96 75H102" stroke={PAL.yellow} strokeWidth="5" strokeLinecap="round" />
-      <Hand pose="hold" x={95} y={118} scale={0.72} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
+      {/* The key, held up by its bow between finger and thumb (5 December 2026, pose "pinch") */}
+      <path d="M97 22V68M97 28H106M97 38H104" stroke={PAL.yellowShade} strokeWidth="6" strokeLinecap="round" />
+      <path d="M97 22V68M97 27H105M97 37H103" stroke={PAL.yellow} strokeWidth="5" strokeLinecap="round" />
+      <circle cx="97" cy="79" r="9.5" fill="none" stroke={PAL.yellow} strokeWidth="6.4" />
+      <Hand pose="pinch" x={86.7} y={108.7} rotate={6} scale={0.8} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
     </g>
   ),
 
@@ -256,7 +257,8 @@ export default {
       <path d="M96 22Q108 28 108 44V120H96Z" fill={COAT_SHADE} />
       <path d="M59 16L49.5 120" stroke={COAT_SHADE} strokeWidth="2.4" strokeLinecap="round" />
       <ellipse cx="60" cy="16" rx="17" ry="6" fill={COAT_SHADE} />
-      <Hand pose="hold" x={92} y={84} rotate={-72} scale={0.8} skin={SKIN.bram} sleeve={[COAT, COAT_SHADE]} />
+      {/* The fist round the tin (5 December 2026, pose "grip"), the arm from the right */}
+      <Hand pose="grip" x={74} y={72} rotate={-90} scale={0.8} skin={SKIN.bram} sleeve={[COAT, COAT_SHADE]} mirror />
     </g>
   ),
 
@@ -271,7 +273,8 @@ export default {
       <ShelfBoard x={8} y={80} w={68} strips={3} />
       <Tin x={64} y={50} w={17} h={25} />
       <Move kind="from" dx={20} dy={20} once>
-        <Hand pose="hold" x={86} y={98} rotate={-38} scale={0.82} skin={SKIN.henk} sleeve={[COAT, COAT_SHADE]} />
+        {/* The fist round the tin (5 December 2026, pose "grip"), the arm from the right */}
+        <Hand pose="grip" x={82.4} y={65} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={[COAT, COAT_SHADE]} mirror />
       </Move>
       <Move kind="show">
         <Cross x={90} y={28} r={17} />
@@ -300,14 +303,15 @@ export default {
   // Once and slowly (it is handed back: it happens once).
   'w.geldterug': () => (
     <g>
-      <Hand pose="open" x={40} y={122} scale={1.3} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      {/* The flat hand seen from the side, palm up (5 December 2026, pose "side") */}
+      <Hand pose="side" x={8} y={101} rotate={90} scale={1.1} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
       {/* The banknote, on the palm */}
       <Move kind="from" dx={36} dy={-44} once>
-      <g transform="rotate(-8 42 100)">
-        <rect x="16" y="90" width="52" height="26" rx="3" fill={PAL.greenShade} />
-        <rect x="16" y="87" width="52" height="26" rx="3" fill={PAL.green} />
-        <rect x="20" y="91" width="44" height="18" rx="2" fill="none" stroke={PAL.lime} strokeWidth="2" />
-        <circle cx="42" cy="100" r="6" fill={PAL.lime} />
+      <g transform="rotate(-8 44 79)">
+        <rect x="18" y="69" width="52" height="26" rx="3" fill={PAL.greenShade} />
+        <rect x="18" y="66" width="52" height="26" rx="3" fill={PAL.green} />
+        <rect x="22" y="70" width="44" height="18" rx="2" fill="none" stroke={PAL.lime} strokeWidth="2" />
+        <circle cx="44" cy="79" r="6" fill={PAL.lime} />
       </g>
       </Move>
       {/* The arrow that turns back */}

@@ -21,9 +21,10 @@ export default {
       {/* The needle, sticking out of the bag */}
       <path d="M90 78L74 50" stroke={PAL.steel} strokeWidth="2.8" />
       <rect x="88" y="74" width="8" height="14" rx="2" fill={PAL.orange} transform="rotate(-30 92 80)" />
-      {/* The gloved hand, pointing finger to the needle */}
+      {/* The gloved hand from the side, its index finger stretched out onto the needle's point (the
+          press pose of 5 December 2026) */}
       <Move kind="from" dx={-24} once>
-        <Hand pose="point" x={22} y={58} rotate={90} scale={1.05} skin={GLOVE} sleeve={[PAL.navy, PAL.navyShade]} />
+        <Hand pose="press" x={26} y={54.7} rotate={90} scale={1} skin={GLOVE} sleeve={[PAL.navy, PAL.navyShade]} />
       </Move>
       {/* The prick */}
       <Move kind="show">

@@ -142,7 +142,8 @@ export default {
       <rect x="8" y="57" width="4.5" height="19" rx="1.5" fill={PAL.slate} />
       <Move kind="slow" dx={-40}>
         <TapeCase x={70} y={42} s={30} />
-        <Hand pose="hold" x={111} y={56} rotate={-90} scale={0.62} skin={SKIN.jada} />
+        {/* The flat hand on the case, palm down (5 December 2026, pose "side"), the arm from the right */}
+        <Hand pose="side" x={114} y={46} rotate={-90} scale={0.7} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} mirror />
       </Move>
     </g>
   ),
@@ -233,7 +234,8 @@ export default {
         <rect x="58" y="60" width="52" height="42" rx="3" fill={PAL.blue} />
         <path d="M67 69H101V93H67ZM67 81H84M84 69V86M92 93V84" fill="none" stroke={PAL.white} strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
       </g>
-      <Hand pose="hold" x={72} y={116} rotate={8} scale={0.5} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
+      {/* His hand holds the sheet by its edge, between finger and thumb (5 December 2026, pose "pinch") */}
+      <Hand pose="pinch" x={69.7} y={124.5} rotate={-8} scale={0.62} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
     </g>
   ),
 

@@ -350,8 +350,9 @@ export default {
       <ellipse cx="60" cy="92" rx="31" ry="13" fill="none" stroke={PAL.slate} strokeWidth="8" />
       <path d="M31 92H89M60 92V104" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
       <ellipse cx="60" cy="92" rx="9" ry="5" fill={PAL.steel} />
-      <Hand pose="fist" x={29} y={101} rotate={-14} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-      <Hand pose="fist" x={91} y={101} rotate={14} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
+      {/* Two fists round the rim, low on both sides (the grip pose of 5 December 2026, as in "rijden") */}
+      <Hand pose="grip" x={32.6} y={107.8} rotate={26.6} scale={0.55} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Hand pose="grip" x={87.4} y={107.8} rotate={-26.6} scale={0.55} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
     </g>
   ),
 

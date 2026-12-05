@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Clock, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow, Box, Clock, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
 import { Bust } from './bust';
 import { Boot } from './gear';
 
@@ -21,12 +21,12 @@ function RolledArm({ x, y, rotate, skin, sleeve, mirror = false }: {
       <g transform={`translate(${x} ${y}) rotate(${rotate})`}>
         {/* The sleeve, down to the edge */}
         <rect x="-15" y="34" width="30" height="60" rx="3" fill={cloth} />
-        {/* Bare forearm */}
+        {/* Bare forearm: a limb that tapers to the wrist (hands of 5 December 2026: no thick bar) */}
         <Shade color={skin[1]} opacity={0.9} at={[13, 18, 5, 30]}>
-          <rect x="-10.5" y="-2" width="21" height="40" rx="5" fill={skin[0]} />
+          <path d={limb([0, -1], [0, 36], 13.6, 20)} fill={skin[0]} />
         </Shade>
         {/* The rolled-up cuff: a fat band with a fold */}
-        <rect x="-16.5" y="28" width="33" height="14" rx="6" fill={roll} />
+        <rect x="-16.5" y="28" width="33" height="14" rx="3" fill={roll} />
         <path d="M-12 35.5H12" stroke={rollShade} strokeWidth="2" strokeLinecap="round" />
       </g>
       <Hand pose="open" x={x} y={y} rotate={rotate} scale={0.9} skin={skin} mirror={mirror} />

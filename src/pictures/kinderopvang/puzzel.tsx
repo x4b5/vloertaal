@@ -32,7 +32,8 @@ export default {
       <Move kind="from" dy={-26} dx={6} once>
         <path d={heart(84, 83)} fill={PAL.green} />
         <circle cx="84" cy="79" r="3.6" fill={PAL.greenShade} />
-        <Hand pose="fist" x={96} y={46} rotate={200} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+        {/* The knob between thumb and index finger (the pinch pose of 5 December 2026) */}
+        <Hand pose="pinch" x={101.9} y={60.3} rotate={-150} scale={0.66} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       </Move>
     </g>
   ),

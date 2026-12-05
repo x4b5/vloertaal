@@ -20,8 +20,9 @@ export default {
         <rect x="68" y="14" width="8" height="48" rx="4" fill={PAL.yellowShade} />
         <rect x="58" y="6" width="16" height="12" rx="4" fill={PAL.sky} />
         <Shine d="M60 22V34" color={PAL.yellowShine} width={2.8} opacity={0.9} />
-        {/* The fist round the pen */}
-        <Hand pose="fist" x={90} y={44} rotate={-90} scale={0.62} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} mirror />
+        {/* The fist round the pen, from the right: the pen shows above and below it (the grip pose of
+            5 December 2026) */}
+        <Hand pose="grip" x={79.8} y={40} rotate={-90} scale={0.92} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} />
       </Move>
     </g>
   ),

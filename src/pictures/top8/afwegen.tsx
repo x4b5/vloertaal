@@ -37,10 +37,11 @@ export default {
       {/* The hand and scoop, tipped to pour */}
       <Move kind="turn" turn={-32} at={[26, 38]}>
         <g transform="rotate(22 26 38)">
-          <path d="M26 37H38" stroke={PAL.slate} strokeWidth="5" />
+          <path d="M10 37H38" stroke={PAL.slate} strokeWidth="5" />
           <path d="M34 30L52 33Q55 40 51 45L36 45Z" fill={PAL.steel} />
           <path d="M36 45L51 45Q53 43 53 40L38 38Z" fill={PAL.mist} />
-          <Hand pose="fist" x={6} y={37} rotate={90} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+          {/* The fist round the handle, the arm from below (the grip pose of 5 December 2026) */}
+          <Hand pose="grip" x={20} y={46} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={84} />
         </g>
       </Move>
     </g>

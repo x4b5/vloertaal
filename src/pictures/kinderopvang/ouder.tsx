@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, SKIN, Shade } from '../kit';
+import { Hand, PAL, SKIN, Shade, limb } from '../kit';
 import { Bust } from '../bust';
 
 /** A child's head in the cast's flat style (as in group24), centred on (x, y), radius `r`. */
@@ -34,7 +34,9 @@ export default {
       <ChildHead x={82} y={56} r={16} skin={SKIN.bram} hair="#c98a4b" />
       {/* Her arm under the child and her hand on its back */}
       <path d="M40 108Q60 116 86 108" fill="none" stroke="#f0bb22" strokeWidth="11" strokeLinecap="round" />
-      <path d="M84 108Q92 104 94 96" fill="none" stroke={SKIN.jada[0]} strokeWidth="8" strokeLinecap="round" />
+      <path d={limb([82, 109], [96, 101], 8.4, 7.4)} fill={SKIN.jada[0]} />
+      {/* Her flat hand on its back, seen from the side (5 December 2026, pose "side") */}
+      <Hand pose="side" x={97} y={102} rotate={-8} scale={0.62} skin={SKIN.jada} mirror />
       <path d="M68 80L62 92" stroke={SKIN.bram[0]} strokeWidth="6" strokeLinecap="round" />
     </g>
   ),

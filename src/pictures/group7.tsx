@@ -446,14 +446,14 @@ export default {
           </Shade>
           <rect x="44" y="40" width="18" height="12" rx="2" fill={PAL.paper} />
         </Move>
+        {/* Hands holding its sides, flat against them, fingers down (the side pose of 5 December 2026), in the box behind its front flap */}
+        <Move kind="from" dy={-26}>
+          <Hand pose="side" x={34} y={26} rotate={180} scale={0.66} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} mirror />
+          <Hand pose="side" x={76} y={26} rotate={180} scale={0.66} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+        </Move>
         {/* Front flap over it */}
         <polygon points={`${x} ${y} ${x + w} ${y} ${x + w - 5} ${y - 13} ${x - 5} ${y - 13}`} fill="#f0c48a" stroke="#f0c48a" strokeWidth="2" />
         <path d={`M${x + 3} ${y + 2.2}H${x + w - 3}`} stroke="#f6d3a2" strokeWidth="2" strokeLinecap="round" />
-        {/* Hands holding its sides */}
-        <Move kind="from" dy={-26}>
-          <Hand pose="open" x={8} y={40} rotate={90} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-          <Hand pose="open" x={102} y={40} rotate={-90} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} mirror />
-        </Move>
       </g>
     );
   },
@@ -512,7 +512,7 @@ export default {
     <g>
       <Bust who="jada" x={44} y={124} scale={0.7} expr="disappointed" />
       <Move kind="from" dy={26} once>
-        <Hand pose="open" x={88} y={112} rotate={6} scale={0.86} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
+        <Hand pose="open" x={88} y={104} rotate={6} scale={0.72} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
       </Move>
       {/* The danger she refuses */}
       <path d="M96 12L110 36H82Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="6" strokeLinejoin="round" />

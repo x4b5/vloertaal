@@ -21,8 +21,9 @@ export default {
       {hook(94, 20)}
       <Bust who="bram" x={52} y={124} scale={0.8} expr="neutral" />
       <Move kind="turn" turn={-60} at={[30, 96]}>
-        <Hand pose="open" x={28} y={62} rotate={0} scale={0.7} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-        <rect x="18.2" y="64" width="19.6" height="34" rx="2" fill={PAL.blue} />
+        {/* The open hand on his arm in its sleeve (5 December 2026: the kit's sleeve with its cuff, long
+            enough to reach his shoulder, no square block) */}
+        <Hand pose="open" x={28} y={62} rotate={0} scale={0.7} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={54} />
       </Move>
     </g>
   ),
