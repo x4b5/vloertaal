@@ -164,6 +164,9 @@ splash and the app icons.
   dark card. "de zonnebril" (black frame, dark lenses) has a rim in `PAL.steel`, 3.4 wide under the
   fill (1.7 outside), and its brow line the same. Check a black object in the dark tile of the
   picture sheet (`?shot=pictures&ids=…`).
+- **Measure after a drawing round:** `node scripts/contrast/check.cjs` (with the dev server) lists
+  the pictures that lose the most on the dark card, and those that lose the most on the white card
+  (`scripts/contrast/README.md`). Look at what it lists before you change a drawing.
 - **Busts side by side** (2 December 2026): since the shoulders got broader, keep every bust's
   shoulders inside x 7–113 (only the bottom edge may run off the card), and let two busts side by side
   overlap by at most half a shoulder (a shoulder is 37 × the scale). Two busts on one card fit at
