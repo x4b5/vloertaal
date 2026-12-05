@@ -1255,6 +1255,14 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .chat-bubble-me.right:has(.chat-line), .chat-bubble-me.right:has(.chat-line)::before { border-color: var(--green); }
 .chat-bubble-me.wrong:has(.chat-line), .chat-bubble-me.wrong:has(.chat-line)::before { border-color: var(--red); }
 .chat-bubble-me.wrong .chat-line { color: var(--wrong-ink); }
+/* Dark: green or red text on the yellow-tinted bubble was too faint (3.5:1); the checked answer
+   gets the background of a checked choice card, as below it (4.5:1 and more, axe 5 December 2026). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .chat-bubble-me.right, :root:not([data-theme]) .chat-bubble-me.right::before { background: var(--green-bg); }
+  :root:not([data-theme]) .chat-bubble-me.wrong, :root:not([data-theme]) .chat-bubble-me.wrong::before { background: var(--red-bg); }
+}
+:root[data-theme='dark'] .chat-bubble-me.right, :root[data-theme='dark'] .chat-bubble-me.right::before { background: var(--green-bg); }
+:root[data-theme='dark'] .chat-bubble-me.wrong, :root[data-theme='dark'] .chat-bubble-me.wrong::before { background: var(--red-bg); }
 .chat-choices .choice-nl { font-weight: 600; }
 /* "Snap je het?" (today's review, 5 November 2026): the colleague's bubble before the text shows
    (three dots: something was said), and the line after asking or after the answer. */
@@ -3115,7 +3123,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .chat-them .chat-bubble { flex-wrap: wrap; }
 .chat-them .chat-line { flex: 1 1 0; }
 .chat-hint {
-  position: static; flex: 1 1 100%; width: auto; max-width: none; margin: 4px 0 0; padding: 6px 0 0;
+  position: static; z-index: auto; flex: 1 1 100%; width: auto; max-width: none; margin: 4px 0 0; padding: 6px 0 0;
   border: 0; border-top: 2px dashed color-mix(in srgb, var(--ink-3) 45%, transparent); border-radius: 0;
   background: none; box-shadow: none; animation: none;
 }
