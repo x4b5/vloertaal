@@ -49,7 +49,7 @@ export default {
           <circle cx="69.4" cy="43.2" r="4.2" fill={PAL.ice} />
         </g>
         {/* The mirror's handle between index finger and thumb (5 December 2026, pose "pinch") */}
-        <Hand pose="pinch" x={50.9} y={100} rotate={10} scale={0.66} skin={SKIN.amina} sleeve={[PAL.white, PAL.paperShade]} arm={30} />
+        <Hand pose="pinch" x={50.9} y={100} rotate={10} scale={0.66} skin={SKIN.amina} sleeve={[PAL.paperShade, PAL.steel]} arm={30} />
         <Shine d="M14 64L20 77" width={2.6} opacity={0.6} />
       </g>
     );

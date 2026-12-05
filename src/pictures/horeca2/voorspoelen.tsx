@@ -32,7 +32,7 @@ export default {
       <rect x="51" y="44" width="14" height="5" rx="2.5" fill={PAL.slateDark} />
       <Shine d="M56 35V42" width={2} opacity={0.6} />
       {/* The fist round the spray head (5 December 2026, pose "grip"), the arm in from the left */}
-      <Hand pose="grip" x={49.3} y={37} rotate={90} scale={0.58} skin={SKIN.jada} sleeve={[PAL.paper, PAL.paperShade]} arm={74} />
+      <Hand pose="grip" x={49.3} y={37} rotate={90} scale={0.58} skin={SKIN.jada} sleeve={[PAL.mist, PAL.steel]} arm={74} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
