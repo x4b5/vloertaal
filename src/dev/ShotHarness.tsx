@@ -141,6 +141,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // The streak stopped at 12 (record 21), shown once on the next open.
   if (shot === 'stopped') return <StreakStopped streak={12} best={21} lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} />;
   // &ids=w.a,w.b: only those pictures, also ones no lesson uses yet (drawn ahead of their lessons).
+  if (shot === 'picgrid') return <PictureGrid q={q} />;
   if (shot === 'pictures' && q.get('ids')) return <PictureIds ids={q.get('ids')!.split(',')} />;
   if (shot === 'pictures') return <PicturesSheet />;
   // "Vloertaal kan niet starten" (src/components/Splash.tsx BootFailed): /?shot=bootfailed. As the
@@ -736,6 +737,26 @@ function SettingsShot({ progress: start, access }: { progress: Progress; access:
 function GenderShot({ lang, gender, greet }: { lang: LangCode; gender?: Gender; greet?: boolean }) {
   const [picked, setPicked] = useState(gender);
   return <GenderScreen lang={getHelpLanguage(lang, picked)} current={picked} onDone={setPicked} greet={greet} />;
+}
+
+/** A compact review sheet: many word pictures at one size with their ids, for a drawing review
+ *  (/?shot=picgrid&ids=w.a,w.b or /?shot=picgrid&from=0&n=60, in the order of the id list; &size=110;
+ *  &dark=1 on the dark card). */
+function PictureGrid({ q }: { q: URLSearchParams }) {
+  const size = Number(q.get('size') ?? 110);
+  const from = Number(q.get('from') ?? 0);
+  const ids = q.get('ids')?.split(',') ?? Object.keys(pictures).sort().slice(from, from + Number(q.get('n') ?? 60));
+  const dark = q.get('dark') === '1';
+  return (
+    <div style={{ display: 'grid', gridTemplateColumns: `repeat(${Number(q.get('cols') ?? 8)}, ${size + 12}px)`, gap: 6, padding: 8, background: dark ? '#2b2f33' : '#fff' }}>
+      {ids.map((id) => (
+        <div key={id} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+          <WordPicture id={id} emoji="❓" size={size} />
+          <span style={{ font: '10px monospace', color: dark ? '#ddd' : '#333', maxWidth: size + 12, overflow: 'hidden', whiteSpace: 'nowrap' }}>{id}</span>
+        </div>
+      ))}
+    </div>
+  );
 }
 
 /** Some word pictures by id, at 160, 120 and 48 px, on a light and on a dark card: to review
