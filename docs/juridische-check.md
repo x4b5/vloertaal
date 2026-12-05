@@ -3203,7 +3203,7 @@ ______________________________________________________________
 **Zeg het zo (Nederlands):** „Wie houdt de ladder vast?” — *Who will hold the ladder?*
 
 **Situatie in de les:** You must work high up on a wall for two hours. There is only a ladder. What do you do?  
-**Goede antwoord:** Ask your supervisor for a scaffold or an aerial work platform.  
+**Goede antwoord:** Ask for a scaffold or an aerial work platform.  
 **Uitleg na het antwoord (`c.height.w`):** A ladder is for a short, light job. Two hours on a ladder makes you tired, and tired people fall. A scaffold or an aerial work platform is safer.
 
 **Uitleg bij het gesprekje (`c.height.a.why`):** „De ladder wiebelt. Houd je hem even vast?” → „Ja. Ik blijf staan tot je beneden bent.”: Asked to hold the ladder: yes, and until when.

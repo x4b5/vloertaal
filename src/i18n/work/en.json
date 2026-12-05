@@ -4877,7 +4877,7 @@
     "c.height.b": "Falling from a height is one of the most common causes of serious accidents at work. A ladder is for short, light work. For longer work, the company gives you a scaffold or an aerial work platform (hoogwerker). Put the ladder on a flat, firm floor. Does it wobble? Ask a colleague to hold it. Climb with your face to the ladder, and keep three points of contact: two feet and one hand, or two hands and one foot. Do not stand on the top steps. Near an edge where you can fall, there must be a railing, or you wear fall protection. Does it feel unsafe? Say so before you go up. Rules differ per company: ask your supervisor what the rules are where you work.",
     "c.height.p": "Who will hold the ladder?",
     "c.height.s": "You must work high up on a wall for two hours. There is only a ladder. What do you do?",
-    "c.height.o1": "Ask your supervisor for a scaffold or an aerial work platform.",
+    "c.height.o1": "Ask for a scaffold or an aerial work platform.",
     "c.height.o2": "Take the ladder: it is quicker.",
     "c.height.o3": "Put the ladder on a table, to reach higher.",
     "c.height.w": "A ladder is for a short, light job. Two hours on a ladder makes you tired, and tired people fall. A scaffold or an aerial work platform is safer.",

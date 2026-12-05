@@ -4917,7 +4917,7 @@ const t: CultureTranslation = {
     'c.height.b': "Las caídas desde altura son una de las causas más frecuentes de accidentes graves en el trabajo. Una escalera es para trabajos cortos y ligeros. Para trabajos más largos, la empresa te da un andamio o una plataforma elevadora (hoogwerker). Pon la escalera en un suelo plano y firme. ¿Se tambalea? Pide a un compañero que la sujete. Sube de cara a la escalera, y mantén tres puntos de apoyo: dos pies y una mano, o dos manos y un pie. No te subas a los últimos peldaños. Cerca de un borde donde te puedes caer, tiene que haber una barandilla, o llevas protección contra caídas. ¿No te parece seguro? Dilo antes de subir. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
     'c.height.p': "¿Quién sujeta la escalera?", // nieuw, nalezen
     'c.height.s': "Tienes que trabajar en lo alto de una pared durante dos horas. Solo hay una escalera. ¿Qué haces?", // nieuw, nalezen
-    'c.height.o1': "Pides a tu encargado un andamio o una plataforma elevadora.", // nieuw, nalezen
+    'c.height.o1': "Pides un andamio o una plataforma elevadora.", // nieuw, nalezen
     'c.height.o2': "Usas la escalera: es más rápido.", // nieuw, nalezen
     'c.height.o3': "Pones la escalera sobre una mesa, para llegar más alto.", // nieuw, nalezen
     'c.height.w': "Una escalera es para un trabajo corto y ligero. Dos horas en una escalera cansan, y la gente cansada se cae. Un andamio o una plataforma elevadora es más seguro.", // nieuw, nalezen

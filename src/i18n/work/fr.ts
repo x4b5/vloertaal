@@ -4917,7 +4917,7 @@ const t: CultureTranslation = {
     'c.height.b': "Les chutes de hauteur sont une des causes les plus fréquentes d’accidents graves au travail. Une échelle, c’est pour un travail court et léger. Pour un travail plus long, l’entreprise te donne un échafaudage ou une nacelle élévatrice (hoogwerker). Pose l’échelle sur un sol plat et solide. Elle bouge ? Demande à un collègue de la tenir. Monte face à l’échelle, et garde trois points d’appui : deux pieds et une main, ou deux mains et un pied. Ne monte pas sur les marches du haut. Près d’un bord où tu peux tomber, il faut une rambarde, ou tu portes une protection antichute. Ça ne te semble pas sûr ? Dis-le avant de monter. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.height.p': "Qui tient l’échelle ?", // nieuw, nalezen
     'c.height.s': "Tu dois travailler en haut d’un mur pendant deux heures. Il y a seulement une échelle. Que fais-tu ?", // nieuw, nalezen
-    'c.height.o1': "Tu demandes un échafaudage ou une nacelle à ton responsable.", // nieuw, nalezen
+    'c.height.o1': "Tu demandes un échafaudage ou une nacelle.", // nieuw, nalezen
     'c.height.o2': "Tu prends l’échelle : c’est plus rapide.", // nieuw, nalezen
     'c.height.o3': "Tu poses l’échelle sur une table, pour monter plus haut.", // nieuw, nalezen
     'c.height.w': "Une échelle, c’est pour un travail court et léger. Deux heures sur une échelle, ça fatigue, et les gens fatigués tombent. Un échafaudage ou une nacelle, c’est plus sûr.", // nieuw, nalezen

@@ -4919,7 +4919,7 @@ const t: CultureTranslation = {
     'c.height.b': "Upadek z wysokości to jedna z najczęstszych przyczyn ciężkich wypadków przy pracy. Drabina jest do krótkiej, lekkiej pracy. Do dłuższej pracy firma daje ci rusztowanie albo podnośnik koszowy (hoogwerker). Postaw drabinę na równej, twardej podłodze. Chwieje się? Poproś kolegę, żeby ją przytrzymał. Wchodź przodem do drabiny i zachowaj trzy punkty podparcia: dwie stopy i jedna ręka albo dwie ręce i jedna stopa. Nie stawaj na najwyższych stopniach. Przy krawędzi, z której możesz spaść, musi być poręcz albo nosisz zabezpieczenie przed upadkiem. Czujesz, że to niebezpieczne? Powiedz to, zanim wejdziesz na górę. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.height.p': "Kto przytrzyma drabinę?", // nieuw, nalezen
     'c.height.s': "Musisz pracować wysoko na ścianie przez dwie godziny. Jest tylko drabina. Co robisz?", // nieuw, nalezen
-    'c.height.o1': "Poproś przełożonego o rusztowanie albo podnośnik.", // nieuw, nalezen
+    'c.height.o1': "Poproś o rusztowanie albo podnośnik.", // nieuw, nalezen
     'c.height.o2': "Weź drabinę: tak jest szybciej.", // nieuw, nalezen
     'c.height.o3': "Postaw drabinę na stole, żeby sięgnąć wyżej.", // nieuw, nalezen
     'c.height.w': "Drabina jest do krótkiej, lekkiej pracy. Dwie godziny na drabinie męczą, a zmęczeni ludzie spadają. Rusztowanie albo podnośnik koszowy są bezpieczniejsze.", // nieuw, nalezen

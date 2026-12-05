@@ -4322,7 +4322,7 @@ const safeworkTips: CultureTip[] = [
     ['Wie houdt de ladder vast?', 'Who will hold the ladder?'],
     'You must work high up on a wall for two hours. There is only a ladder. What do you do?',
     [
-      'Ask your supervisor for a scaffold or an aerial work platform.',
+      'Ask for a scaffold or an aerial work platform.',
       'Take the ladder: it is quicker.',
       'Put the ladder on a table, to reach higher.',
     ],
