@@ -363,7 +363,8 @@ export default {
       {/* Hanger */}
       <path d="M60 26V20Q60 13 66 13Q71 13 71 18" fill="none" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
       <path d="M24 38L60 26L96 38" fill="none" stroke={PAL.wood} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-      {/* Jacket */}
+      {/* Jacket, with the navy rim for the dark card (docs/tekenstijl.md, 5 December 2026) */}
+      <path d="M46 32L26 38Q16 41 16 52V100Q16 104 20 104H100Q104 104 104 100V52Q104 41 94 38L74 32Z" fill="none" stroke={PAL.navyRim} strokeWidth="2.6" strokeLinejoin="round" />
       <Shade color={PAL.navyShade} opacity={1} at={[106, 70, 18, 46]}>
         <path d="M46 32L26 38Q16 41 16 52V100Q16 104 20 104H100Q104 104 104 100V52Q104 41 94 38L74 32Z" fill={PAL.navy} />
       </Shade>
