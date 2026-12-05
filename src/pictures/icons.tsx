@@ -13,7 +13,7 @@ const iconPictures: Record<string, () => JSX.Element> = {
       <ellipse cx="88" cy="94" rx="20" ry="6.5" fill="none" stroke={PAL.sky} strokeWidth="4.5" />
       <ellipse cx="88" cy="94" rx="8" ry="2.6" fill={PAL.sky} />
       {/* The kit's pointing hand from the side (pose "press", 5 December 2026), the finger at the spot */}
-      <Hand pose="press" x={29.8} y={44.9} rotate={135} scale={1.1} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={50} />
+      <Hand pose="press" x={29.8} y={44.9} rotate={135} scale={1.1} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={50} />
     </g>
   ),
   // Rules and rights: a balance scale.

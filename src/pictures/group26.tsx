@@ -29,7 +29,7 @@ const GOWN = '#4f5e6b';
  * sore spot in red between them.
  */
 function BackView() {
-  const [skin, skinShade] = SKIN.bram;
+  const skinShade = SKIN.bram[1];
   /** An arm bent back: upper arm from the shoulder out to the elbow, forearm in to the hand,
    *  which lies flat on the back beside the sore spot, fingers pointing in. */
   const arm = (side: 1 | -1) => (

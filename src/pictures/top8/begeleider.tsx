@@ -28,10 +28,11 @@ export default {
           {BUST_TORSO.jada(`${id}-j`)}
           <CastHead who="jada" expr="thinking" gaze={[1, -0.8]} bold />
         </g>
-        {/* Henk, explaining, his hand on the side of the panel */}
+        {/* Henk, explaining, pointing at the panel */}
         <Bust who="henk" x={84.4} y={128} scale={0.56} expr="pleased" talk bold />
-        <path d="M74.4 104L68.4 76" stroke="#3d5a80" strokeWidth="8" />
-        <Hand pose="point" x={68.4} y={78} rotate={-34} scale={0.42} skin={SKIN.henk} mirror />
+        {/* His forearm in its sleeve, the kit's pointing hand (pose "press", 5 December 2026): the
+            fingertip on the panel, by the red button */}
+        <Hand pose="press" x={65} y={74.1} rotate={-4} scale={0.48} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={64} />
       </g>
     );
   },
