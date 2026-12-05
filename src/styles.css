@@ -952,6 +952,8 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .choice > .bi { flex: 1 1 auto; }
 .choices-rows .choice-label { font-size: var(--fs-answer); line-height: 1.25; min-width: 0; }
 .choices-rows .choice-label .bi-help { --help-size: 0.85em; margin-top: 2px; }
+/* Long help-language words (German compounds) break with a hyphen on narrow phones, not anywhere. */
+.choice-label > :is(.bi-en, .bi-help) { hyphens: auto; -webkit-hyphens: auto; }
 .choice-nl { font-size: var(--fs-answer); min-width: 0; overflow-wrap: anywhere; }
 /* "Which one is …?" without pictures: Dutch words on text cards. */
 .choices-words .choice-nl { font-size: var(--fs-answer); font-weight: 600; }
@@ -4245,7 +4247,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
    (help LARGE): at least 17 px, and more for the Ethiopic, Arabic and Persian scripts, which
    read small at the same size. Long meanings wrap inside the card (never out of it). */
 .player-body :is(.match-cards .match-en, .choices-rows .choice) .choice-label.bi-swap > .bi-en {
-  font-size: var(--fs-answer); line-height: 1.22; overflow-wrap: break-word; hyphens: manual;
+  font-size: var(--fs-answer); line-height: 1.22; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto;
 }
 .player-body :is(.match-cards .match-en, .choices-rows .choice) .choice-label.bi-swap > .bi-en:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) {
   font-size: calc(var(--fs-answer) + 0.125rem); line-height: 1.3;
