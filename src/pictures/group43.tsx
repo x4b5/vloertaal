@@ -2,6 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Bust } from './bust';
 import { Arrow, BUST_SLEEVE, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle, limb, r1, type Pt } from './kit';
+import { Pose, PoseFrame, poseParts } from './poses';
 
 /**
  * Word pictures, group 43 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -63,65 +64,83 @@ function Castor({ cx, cy, r = 6 }: { cx: number; cy: number; r?: number }) {
   );
 }
 
-/** A wooden chair seen from the side, its back on the left. */
+/** A wooden chair seen from the side, its back on the left: the seat's top at y 83. */
 function Chair() {
   return (
     <g>
-      <rect x="20" y="76" width="7" height="29" rx="2.5" fill={PAL.cardDark} />
-      <rect x="50" y="76" width="7" height="29" rx="2.5" fill={PAL.cardDark} />
-      <rect x="18" y="34" width="9" height="46" rx="3.5" fill={PAL.wood} />
-      <rect x="18" y="70" width="42" height="9" rx="3.5" fill={PAL.card} />
-      <path d="M22 72.6H56" stroke="#f0c48a" strokeWidth="2" strokeLinecap="round" />
+      <rect x="23" y="84" width="5.6" height="21" rx="1.2" fill={PAL.woodShade} />
+      <rect x="53" y="84" width="5.6" height="21" rx="1.2" fill={PAL.woodShade} />
+      <rect x="21.4" y="38" width="7.6" height="50" rx="1.6" fill={PAL.wood} />
+      <rect x="21.4" y="38" width="7.6" height="5" rx="1.6" fill={PAL.woodShade} />
+      <rect x="21.4" y="83" width="39" height="6.4" rx="1.6" fill={PAL.card} />
+      <rect x="21.4" y="87" width="39" height="2.4" rx="1" fill={PAL.cardDark} />
     </g>
   );
 }
 
-/**
- * A plain person from the side (no face: a small figure, like the walkers of group35): purple
- * top, navy trousers. The joints are given, so the same figure stands or sits.
+/*
+ * Henk at the chair ("gaan zitten", "opstaan"): the posed figure of ./poses.tsx, placed in picture
+ * units. Both share the foot on the floor (the ankle at FOOT), so on the intro card of "opstaan" he
+ * rises from the seat: the shin turns about the ankle, the thigh about the knee, the body about the hip
+ * (the chain nests, as in "tillen"), from the pose of "gaan zitten" to the still pose.
  */
-function Figure({ head, shoulder, hip, knee, foot, hand }: { head: Pt; shoulder: Pt; hip: Pt; knee: Pt; foot: Pt; hand: Pt }) {
-  const [s, sh] = SKIN.henk;
-  const line = (a: Pt, b: Pt) => `M${a[0]} ${a[1]}L${b[0]} ${b[1]}`;
+const SIT_S = 1.15;
+const FOOT: Pt = [67, 99.4];
+/** Picture units to the posed figure's units (hip at 0, 0). */
+const toFig = (hip: Pt, p: Pt): Pt => [r1((p[0] - hip[0]) / SIT_S), r1((p[1] - hip[1]) / SIT_S)];
+/** Henk sitting on the seat: the thighs level, the shins straight down, the hands on the thighs. */
+const SIT_HIP: Pt = [43.4, 77.2];
+const SIT_KNEE: Pt = [67, 77.2];
+/** Henk getting up: the hips off the seat, the knees ahead of the feet, the body forward, the hands on the knees. */
+const RISE_SHIN = 22;
+const RISE_THIGH = 40;
+const RISE_LEAN = 30;
+const rad = (d: number) => (d * Math.PI) / 180;
+const RISE_KNEE: Pt = [FOOT[0] + 22.2 * Math.sin(rad(RISE_SHIN)), FOOT[1] - 22.2 * Math.cos(rad(RISE_SHIN))];
+const RISE_HIP: Pt = [RISE_KNEE[0] - 24 * Math.cos(rad(RISE_THIGH)), RISE_KNEE[1] - 24 * Math.sin(rad(RISE_THIGH))];
+
+/** Henk sitting down on the chair. */
+function Sitting() {
+  const h = SIT_HIP;
   return (
-    <g strokeLinecap="round" strokeLinejoin="round" fill="none">
-      <path d={`${line(hip, knee)}L${foot[0]} ${foot[1]}`} stroke={PAL.navy} strokeWidth="10" />
-      <rect x={foot[0] - 5} y={foot[1] - 4} width="17" height="8" rx="4" fill={PAL.slateDark} />
-      <path d={line(shoulder, hip)} stroke={PAL.purple} strokeWidth="15" />
-      <path d={line(shoulder, hand)} stroke={PAL.purpleShade} strokeWidth="6.5" />
-      <circle cx={hand[0]} cy={hand[1]} r="4.2" fill={s} />
-      <circle cx={head[0]} cy={head[1]} r="9.5" fill={s} />
-      <circle cx={head[0] + 3.2} cy={head[1] + 1.4} r="5.8" fill={sh} opacity=".45" />
-    </g>
+    <Pose who="henk" x={h[0]} y={h[1]} s={SIT_S} expr="pleased" thighFront
+      near={[toFig(h, SIT_KNEE), toFig(h, FOOT)]}
+      far={[toFig(h, [SIT_KNEE[0] - 2, SIT_KNEE[1] + 0.6]), toFig(h, [FOOT[0] - 2.4, FOOT[1]])]}
+      nearArm={[[11.6, -12.6], [17.4, -6.2]]}
+      farArm={[[-3, -14], [10, -7.6]]}
+    />
   );
 }
 
-/**
- * The standing figure of "opstaan" (the same drawing as Figure) cut at its joints, so that on the intro
- * card it rises from a squat: the shin turns about the foot, the thigh about the knee, the body about
- * the hip, each from bent back to the still pose (the chain nests, as in "tillen").
- */
-function RisingFigure({ head, shoulder, hip, knee, foot, hand }: { head: Pt; shoulder: Pt; hip: Pt; knee: Pt; foot: Pt; hand: Pt }) {
-  const [s, sh] = SKIN.henk;
-  const line = (a: Pt, b: Pt) => `M${a[0]} ${a[1]}L${b[0]} ${b[1]}`;
-  const shin = (c: ReactNode) => <Move kind="turn" turn={40} at={foot}>{c}</Move>;
-  const thigh = (c: ReactNode) => shin(<Move kind="turn" turn={-100} at={knee}>{c}</Move>);
-  const body = (c: ReactNode) => thigh(<Move kind="turn" turn={70} at={hip}>{c}</Move>);
+/** Henk getting up from the chair: drawn in the rising pose, with the chain that brings him up from the seat. */
+function Rising() {
+  const h = RISE_HIP;
+  const k = toFig(h, RISE_KNEE);
+  const f = toFig(h, FOOT);
+  const hand = toFig(h, [RISE_KNEE[0] - 1.4, RISE_KNEE[1] - 6.8]);
+  const p = poseParts({
+    who: 'henk', x: h[0], y: h[1], s: SIT_S, lean: RISE_LEAN, expr: 'neutral', gaze: [1, 0.4],
+    near: [k, f],
+    far: [[k[0] - 1.8, k[1] + 0.6], [f[0] - 2.1, f[1]]],
+    nearArm: [toFig(h, [RISE_KNEE[0] - 12, RISE_KNEE[1] - 16]), hand],
+    farArm: [toFig(h, [RISE_KNEE[0] - 15, RISE_KNEE[1] - 14]), [hand[0] - 2, hand[1] + 1]],
+  });
+  // Seated, the shin is straight up, the thigh level and the body upright: each turns back from that.
+  const shin = (c: ReactNode) => <Move kind="turn" turn={-RISE_SHIN} at={f}>{c}</Move>;
+  const thigh = (c: ReactNode) => shin(<Move kind="turn" turn={RISE_SHIN - RISE_THIGH} at={k}>{c}</Move>);
+  const body = (c: ReactNode) => thigh(<Move kind="turn" turn={RISE_THIGH - RISE_LEAN} at={[0, 0]}>{c}</Move>);
   return (
-    <g strokeLinecap="round" strokeLinejoin="round" fill="none">
-      {shin(<path d={line(knee, foot)} stroke={PAL.navy} strokeWidth="10" />)}
-      {thigh(<path d={line(hip, knee)} stroke={PAL.navy} strokeWidth="10" />)}
-      <rect x={foot[0] - 5} y={foot[1] - 4} width="17" height="8" rx="4" fill={PAL.slateDark} />
-      {body(
-        <g>
-          <path d={line(shoulder, hip)} stroke={PAL.purple} strokeWidth="15" />
-          <path d={line(shoulder, hand)} stroke={PAL.purpleShade} strokeWidth="6.5" />
-          <circle cx={hand[0]} cy={hand[1]} r="4.2" fill={s} />
-          <circle cx={head[0]} cy={head[1]} r="9.5" fill={s} />
-          <circle cx={head[0] + 3.2} cy={head[1] + 1.4} r="5.8" fill={sh} opacity=".45" />
-        </g>,
-      )}
-    </g>
+    <PoseFrame x={h[0]} y={h[1]} s={SIT_S}>
+      {body(p.farArm)}
+      {thigh(p.farThigh)}
+      {shin(p.farShin)}
+      {p.farShoe}
+      {shin(p.nearShin)}
+      {p.nearShoe}
+      {body(p.body)}
+      {thigh(p.nearThigh)}
+      {body(p.nearArm)}
+    </PoseFrame>
   );
 }
 
@@ -270,28 +289,28 @@ export default {
     </g>
   ),
 
-  // "opstaan": to get up — the figure stands up in front of the chair; a green arrow up.
-  // On the intro card the figure rises from a squat: knees, hips and back straighten (RisingFigure).
+  // "opstaan": to get up — Henk gets up from the chair: his hips off the seat, the body forward, the
+  // hands pushing on the knees; a green arrow up. On the intro card he rises from the seat (the pose
+  // of "gaan zitten"): the shins, the thighs and the back turn up into this pose (Rising).
   'w.opstaan': () => (
     <g>
-      <Ground cx={52} cy={107} rx={40} ry={4} />
+      <Ground cx={54} cy={106} rx={42} ry={3.6} />
       <Chair />
-      <RisingFigure head={[74, 22]} shoulder={[71, 42]} hip={[67, 68]} knee={[72, 86]} foot={[68, 102]} hand={[80, 62]} />
-      <Arrow from={[100, 92]} to={[100, 22]} color={PAL.leafShade} width={9} head={14} />
+      <Rising />
+      <Arrow from={[104, 94]} to={[104, 22]} color={PAL.leafShade} width={9} head={14} />
     </g>
   ),
 
-  // "gaan zitten": to sit down — the figure is down on the seat of the same chair; an orange arrow down.
-  // On the intro card the figure comes down onto the seat.
-  // On the intro card it plays once and slowly (it happens once: sitting down).
+  // "gaan zitten": to sit down — Henk sits down on the seat of the same chair; an orange arrow down.
+  // On the intro card he comes down onto the seat, once and slowly (it happens once: sitting down).
   'w.gaanzitten': () => (
     <g>
-      <Ground cx={52} cy={107} rx={40} ry={4} />
+      <Ground cx={54} cy={106} rx={42} ry={3.6} />
       <Chair />
       <Move kind="from" dy={-18} once>
-        <Figure head={[42, 26]} shoulder={[40, 44]} hip={[40, 64]} knee={[66, 66]} foot={[68, 102]} hand={[58, 58]} />
+        <Sitting />
       </Move>
-      <Arrow from={[100, 22]} to={[100, 92]} color={PAL.orange} width={9} head={14} />
+      <Arrow from={[104, 22]} to={[104, 94]} color={PAL.orange} width={9} head={14} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

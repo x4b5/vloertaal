@@ -406,7 +406,7 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
   // cuff has round corners, and a strip of wrist shows between the hand and the cuff.
   const cw = side ? 10.4 : 12.4;
   return (
-    <g data-k1={pose} transform={`translate(${x} ${y}) rotate(${rotate}) scale(${mirror ? -scale : scale} ${scale})`}>
+    <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${mirror ? -scale : scale} ${scale})`}>
       {sleeve && (
         <>
           <path d={`M${-cw + 0.6} 6L${r1(-cw - 0.4 - arm / 22)} ${arm}H${r1(cw + 0.4 + arm / 22)}L${cw - 0.6} 6Z`} fill={sleeve[0]} />
@@ -442,7 +442,7 @@ export function Handshake({ x = 60, y = 70, s = 1, rotate = 0, left = SKIN.henk,
     </>
   );
   return (
-    <g data-k1="handshake" transform={`translate(${r1(x)} ${r1(y)}) rotate(${rotate}) scale(${s})`}>
+    <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${rotate}) scale(${s})`}>
       {/* The right arm and hand (behind): the palm, its fingers out of sight round the front hand */}
       {arm([54, 12], [22, 4], right, rightSleeve)}
       <path d="M24 -6L6 -8Q0 -8 0 -2L0.6 7.4Q1 10.4 4.4 10.4L24 11Z" fill={right[0]} />
@@ -1003,9 +1003,6 @@ export const BUST_SLEEVE: Record<CharacterId, [string, string]> = {
 export type BustArms = 'crossed' | 'shrug' | 'forehead' | 'clutch' | 'raised';
 
 export function BustArmsArt({ who, arms }: { who: CharacterId; arms: BustArms }) {
-  return <g data-k1={'arms-' + arms}>{BustArmsArt0({ who, arms })}</g>;
-}
-function BustArmsArt0({ who, arms }: { who: CharacterId; arms: BustArms }) {
   const skin = SKIN[who];
   const [s, sh] = skin;
   const [cloth, cuff] = BUST_SLEEVE[who];

@@ -1,32 +1,29 @@
 import type { JSX } from 'react';
-import { Ground, PAL, SKIN } from '../kit';
+import { Ground, PAL } from '../kit';
+import { Pose } from '../poses';
 
 export default {
-  // "de rugpijn": the back pain — a loader in hi-vis orange seen from the side, bent a little forward, one
-  // hand pressed on the small of his back; a red burst of pain lines there, and the heavy black rubbish bag he
-  // just put down at his feet.
-  'w.rugpijn': () => {
-    const [s, sh] = SKIN.bram;
-    return (
-      <g strokeLinejoin="round" strokeLinecap="round">
-        <Ground cx={58} cy={104} rx={44} ry={4.5} />
-        {/* The bag */}
-        <path d="M14 104Q10 84 22 78Q30 74 36 78Q48 84 44 104Z" fill={PAL.slate} />
-        <path d="M24 78L22 70M30 76L34 68" stroke={PAL.slateDark} strokeWidth="3" />
-        {/* Legs, body, arm and head */}
-        <path d="M70 66L66 84L64 100" fill="none" stroke={PAL.navy} strokeWidth="11" />
-        <rect x="56" y="96" width="18" height="8" rx="4" fill={PAL.slateDark} />
-        <path d="M73 64L62 34" stroke={PAL.orange} strokeWidth="17" />
-        <path d="M66 56L57 32" stroke={PAL.silver} strokeWidth="2.6" />
-        {/* The hand on the back */}
-        <path d="M66 40L86 50L82 60" fill="none" stroke={PAL.orangeShade} strokeWidth="7" />
-        <circle cx="82" cy="61" r="5" fill={s} />
-        <circle cx="57" cy="20" r="10" fill={s} />
-        <circle cx="54" cy="21.5" r="6" fill={sh} opacity=".45" />
-        <path d="M47 18A10.5 10.5 0 0 1 67 15L69 18Z" fill={PAL.yellow} />
-        {/* The pain */}
-        <path d="M90 60L100 56M90 68L102 70M86 76L94 84M88 50L96 42" stroke={PAL.red} strokeWidth="3.6" />
+  // "de rugpijn": the back pain — Bram, the loader in his hi-vis vest, seen from the side (facing left),
+  // bent a little forward with his knees bent, one hand pressed on the small of his back and the other on
+  // his knee, his face in pain; red pain lines at his back, and the heavy black rubbish bag he just put
+  // down in front of him. The figure of ./poses.tsx (the cast's own head and clothes).
+  'w.rugpijn': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={56} cy={104.4} rx={46} ry={4} />
+      {/* The bag, tied at the top; a lighter rim so it reads on the dark card */}
+      <g stroke={PAL.steelDark} strokeWidth="2.6" paintOrder="stroke">
+        <path d="M10 103.6Q6 86 17 80Q22 77.6 25 77L23.4 72.6H30.6L29 77Q33 77.6 37 80Q47 87 43 103.6Z" fill={PAL.slate} />
+        <path d="M22.6 72.8L18.4 66.4L25.4 69.4L27 64.6L29.6 70.6L35.4 67.4L31.4 72.8Z" fill={PAL.slate} />
       </g>
-    );
-  },
+      <path d="M33 79.4Q45 87 42 103.6H34Q38 89 30 79Z" fill={PAL.slateDark} />
+      <path d="M17 86Q19 82 23 81" fill="none" stroke={PAL.steel} strokeWidth="2.4" opacity=".6" />
+      <Pose who="bram" x={64} y={59} s={1.05} left lean={26} emotion="pain" gaze={[1, 0.3]}
+        near={[[8.4, 18], [1.6, 38.6]]} far={[[4.4, 18.6], [-2.6, 38.6]]}
+        nearArm={[[18, -7], [13.6, 4.6]]}
+        farArm={[[-11.4, -24], [-10.4, -12.4]]}
+      />
+      {/* The pain: red lines out from the small of his back, by his hand */}
+      <path d="M84 42L93 35M86 50H97M84 58L93 65" stroke={PAL.red} strokeWidth="3.8" />
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;

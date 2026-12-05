@@ -1,12 +1,12 @@
 import type { JSX } from 'react';
-import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade, Shine } from '../kit';
+import { Figure } from '../bust';
 
 export default {
   // "de treeplank": the back step — the back of a bin lorry, close up: the green body, the dark loading hopper,
-  // and sticking out at the back a yellow step with dark grip lines; a loader in hi-vis orange stands on it,
-  // one hand on the grab bar.
+  // and sticking out at the back a yellow step with dark grip lines; Bram, the loader in his hi-vis vest,
+  // stands on it, one hand on the grab bar (the kit's Figure).
   'w.treeplank': () => {
-    const [s, sh] = SKIN.jada;
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={56} cy={104} rx={50} ry={4} />
@@ -25,16 +25,10 @@ export default {
         {/* The grab bar */}
         <path d="M86 30V82" stroke={PAL.steel} strokeWidth="4.5" />
         <path d="M80 30H86M80 82H86" stroke={PAL.steel} strokeWidth="4" />
-        {/* The loader standing on the step, side on */}
-        <path d="M98 54L97 70L98 84" fill="none" stroke={PAL.navy} strokeWidth="10" />
-        <rect x="92" y="80" width="17" height="7" rx="3.5" fill={PAL.slateDark} />
-        <path d="M99 32L98 54" stroke={PAL.orange} strokeWidth="15" />
-        <path d="M95 32L92 50" stroke={PAL.silver} strokeWidth="2.4" />
-        <path d="M99 34L88 44L86 42" fill="none" stroke={PAL.orangeShade} strokeWidth="6" />
-        <circle cx="86" cy="42" r="4" fill={s} />
-        <circle cx="101" cy="18" r="9" fill={s} />
-        <circle cx="104" cy="19.5" r="5.5" fill={sh} opacity=".45" />
-        <path d="M92 16A9.5 9.5 0 0 1 110 15Z" fill={PAL.yellow} />
+        {/* Bram, the loader, standing on the step, facing the lorry, one hand on the grab bar */}
+        <Figure who="bram" x={101} y={82} s={0.74} step={0.15} left expr="pleased" gaze={[1, 0]}
+          near={[[9.4, -57.6], [19.4, -55]]}
+        />
         {/* The step itself: a yellow plate with grip lines, its front edge in shade */}
         <path d="M76 86H114V92H76Z" fill={PAL.yellowShade} />
         <path d="M78 82H112L114 86H76Z" fill={PAL.yellow} />
