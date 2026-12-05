@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Я можу повторити короткі речення зі складними звуками.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Я розумію попередження, як-от «Pas op!».", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     'kjn.u.safety.2': "Я можу сказати, що мене цього ще не навчили.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Я можу попросити про допомогу, коли щось занадто важке.", // nieuw, nalezen
     'kjn.u.emergency.1': "Я можу запитати, де висить вогнегасник.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Я можу повідомити про нещасний випадок.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Я можу розповісти, який у мене досвід.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -179,6 +181,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "Я можу впізнати деякі слова про знаки безпеки та пожежу.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Я можу запитати, чи засіб отруйний.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "Я можу попросити колегу потримати драбину.", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Я можу сказати, що тиск занадто високий.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Я можу розповісти на передачі зміни, що сталося.", // nieuw, nalezen // nagelezen AI 28 nov

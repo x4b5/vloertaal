@@ -107,8 +107,9 @@ export default {
       <path d="M46 61.4Q49 58.6 52 61.2M58 61.4Q61 58.6 64 61.2" fill="none" stroke={PAL.brown} strokeWidth="1.4" />
       <rect x="43" y="45" width="28" height="11" rx="1.6" fill={PAL.wood} />
       <rect x="43" y="53" width="28" height="3" rx="1" fill={PAL.woodShade} />
-      <path d="M69 49L90 45" stroke={PAL.woodShade} strokeWidth="6" />
-      <Hand pose="hold" x={81} y={38} rotate={172} scale={0.42} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} />
+      <path d="M69 49L93 44.4" stroke={PAL.woodShade} strokeWidth="6" />
+      {/* The kit's gripping hand from above (5 December 2026), the handle showing on both sides */}
+      <Hand pose="grip" x={81.5} y={38.7} rotate={169.2} scale={0.52} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={80} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

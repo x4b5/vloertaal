@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Umiem powtórzyć krótkie zdania z trudnymi dźwiękami.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Rozumiem ostrzeżenie takie jak „Pas op!”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Umiem powiedzieć, że jeszcze mnie tego nie nauczono.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Umiem poprosić o pomoc, gdy coś jest za ciężkie.", // nieuw, nalezen
     'kjn.u.emergency.1': "Umiem zapytać, gdzie wisi gaśnica.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Umiem zgłosić wypadek.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Umiem powiedzieć, jakie mam doświadczenie.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -180,6 +182,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "Umiem rozpoznać kilka słów o znakach bezpieczeństwa i pożarze.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Umiem zapytać, czy środek jest toksyczny.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "Umiem poprosić kolegę, żeby przytrzymał drabinę.", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Umiem powiedzieć, że ciśnienie jest za wysokie.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Umiem przy przekazaniu zmiany opowiedzieć, co się stało.", // nieuw, nalezen // nagelezen AI 28 nov

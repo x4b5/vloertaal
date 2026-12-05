@@ -284,6 +284,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Питають про обідню перерву: час і скільки вона триває.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Колега ось-ось знепритомніє: хай полежить, і поклич допомогу.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.callhelp.a.why': "Питають, чи він реагує: ні, не реагує.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Питають, чи піднімати разом: так, і ти рахуєш, щоб піднімати одночасно.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Питають, чи хтось поранений: ні, але ледь не сталася біда.", // nieuw, nalezen
     'c.vacancy.a.why': "Питають, чому ти дзвониш: вакансія і чи вона ще відкрита.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Відмова: спокійна відповідь і питання чому.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Дозвіл майже закінчився: ти одразу подаєш заяву на новий.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -311,6 +314,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "Питають, чи це отруйне: ти не вгадуєш, а перевіряєш.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Кажуть про пожежу: вона невелика, тож ти береш вогнегасник.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Питають, хто залишається зовні: ти, і твоє завдання.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "Просять потримати драбину: так, і до якого часу.", // nieuw, nalezen
     'c.vog.a.why': "Питають про твій VOG: ще ні, і на що ти чекаєш.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Питають про тривогу: що занадто високе і де.", // nieuw, nalezen // nagelezen AI 28 nov

@@ -36,8 +36,7 @@ export default {
         <path d={script(24, 67, 28)} fill="none" stroke={PAL.blueShade} strokeWidth="2.6" />
       </Move>
       <Move kind="from" dx={-26}>
-        {/* The hand holding the pen, its tip on the end of the written line */}
-        <Hand pose="hold" x={90} y={100} rotate={-45} scale={0.74} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+        {/* The pen, its tip on the end of the written line */}
         <g transform="translate(53 67) rotate(38.8)">
           <path d="M0 0L9 -4V4Z" fill={PAL.mist} />
           <path d="M0 0L3 -1.4V1.4Z" fill={PAL.ink} />
@@ -45,6 +44,8 @@ export default {
           <rect x="9" y="0.8" width="44" height="3.4" rx="1.4" fill={PAL.blueShade} />
           <rect x="50" y="-4.6" width="9" height="9.2" rx="2.4" fill={PAL.slate} />
         </g>
+        {/* The pen between thumb and index finger (5 December 2026, pose "pinch"), the arm in from the right */}
+        <Hand pose="pinch" x={101.2} y={77.3} rotate={-78} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={30} mirror />
       </Move>
     </g>
   ),

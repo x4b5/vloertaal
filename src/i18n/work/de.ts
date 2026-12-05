@@ -4900,6 +4900,27 @@ const t: CultureTranslation = {
     'c.permitwork.o2': "Kletter schnell hinein, um ihm zu helfen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.o3': "Warte ein paar Minuten, dann schau nach.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.w': "Das Gas, das deinem Kollegen geschadet hat, kann auch dir schaden. Viele Opfer in Tanks waren Helfer. Nach dem Alarm kommt Hilfe mit Schutz.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'l.height': "Arbeiten in der Höhe", // nieuw, nalezen
+    'w.klimmen': "klettern (auf eine Leiter oder ein Gerüst)", // nieuw, nalezen
+    'w.trede': "die Stufe (bei einer Leiter: der Teil, auf dem du stehst)", // nieuw, nalezen
+    'w.leuning': "das Geländer (du hältst dich daran fest, und es schützt dich vor einem Sturz)", // nieuw, nalezen
+    'w.wiebelen': "wackeln (es bewegt sich, es steht nicht fest)", // nieuw, nalezen
+    'w.rand': "die Kante (von einem Dach, einem Boden oder einem Loch: du kannst dort abstürzen)", // nieuw, nalezen
+    'w.hoogwerker': "die Hubarbeitsbühne (eine Maschine mit einem Korb, die dich nach oben hebt)", // nieuw, nalezen
+    's.height.1': "Stell dich nicht auf die oberste Stufe.", // nieuw, nalezen
+    's.height.2': "Hier ist kein Geländer. Bleib weg von der Kante.", // nieuw, nalezen
+    's.height.3': "Diese Arbeit dauert lange. Wir nehmen die Hubarbeitsbühne.", // nieuw, nalezen
+    'c.height.q': "Die Leiter wackelt. Hältst du sie kurz fest?", // nieuw, nalezen
+    'c.height.a': "Ja. Ich bleibe hier, bis du unten bist.", // nieuw, nalezen
+    'c.height': "Eine Leiter ist für kurze Arbeiten", // nieuw, nalezen
+    'c.height.b': "Abstürze aus der Höhe gehören zu den häufigsten Ursachen von schweren Arbeitsunfällen. Eine Leiter ist für kurze, leichte Arbeiten. Für längere Arbeiten gibt dir die Firma ein Gerüst oder eine Hubarbeitsbühne (hoogwerker). Stell die Leiter auf einen ebenen, festen Boden. Wackelt sie? Bitte einen Kollegen, sie festzuhalten. Steig mit dem Gesicht zur Leiter, und halte dich an die Drei-Punkt-Regel: zwei Füße und eine Hand, oder zwei Hände und ein Fuß. Stell dich nicht auf die obersten Stufen. An einer Kante, an der du abstürzen kannst, muss ein Geländer sein, oder du trägst eine Absturzsicherung. Fühlt es sich unsicher an? Sag es, bevor du hochsteigst. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.height.p': "Wer hält die Leiter fest?", // nieuw, nalezen
+    'c.height.s': "Du musst zwei Stunden lang hoch oben an einer Wand arbeiten. Es gibt nur eine Leiter. Was machst du?", // nieuw, nalezen
+    'c.height.o1': "Frag nach einem Gerüst oder einer Hubarbeitsbühne.", // nieuw, nalezen
+    'c.height.o2': "Nimm die Leiter: Das geht schneller.", // nieuw, nalezen
+    'c.height.o3': "Stell die Leiter auf einen Tisch, um höher zu kommen.", // nieuw, nalezen
+    'c.height.w': "Eine Leiter ist für eine kurze, leichte Arbeit. Zwei Stunden auf einer Leiter machen dich müde, und müde Menschen fallen. Ein Gerüst oder eine Hubarbeitsbühne ist sicherer.", // nieuw, nalezen
     // "Operator in de procesindustrie", the fourth own unit of Productie (23 November 2026).
     'u.process': "Operator in der Prozessindustrie", // nieuw, nalezen // nagelezen AI 28 nov
     'l.plantround': "Der Rundgang und die Leitwarte", // nieuw, nalezen // nagelezen AI 28 nov

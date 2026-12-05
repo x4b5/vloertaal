@@ -133,15 +133,14 @@ export default {
       </Move>
       {/* The card in the hand */}
       <Move kind="from" dx={-22} dy={10}>
-      <Hand pose="hold" x={30} y={78} rotate={-8} scale={0.78} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <g transform="rotate(-18 32 44)">
         <rect x="12" y="32" width="40" height="26" rx="4" fill={PAL.blueShade} transform="translate(2 2.5)" />
         <rect x="12" y="32" width="40" height="26" rx="4" fill={PAL.blue} />
         <rect x="18" y="40" width="10" height="8" rx="2" fill={PAL.yellow} />
         <path d="M18 53H42" stroke={PAL.blueLight} strokeWidth="2.4" strokeLinecap="round" />
       </g>
-      {/* thumb over the card */}
-      <rect x="34" y="44" width="7" height="15" rx="3" fill={SKIN.henk[0]} transform="rotate(-8 30 78)" />
+      {/* The card between finger and thumb (the kit's pinching hand, 5 December 2026) */}
+      <Hand pose="pinch" x={31.7} y={85.8} rotate={-18} scale={0.8} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       </Move>
     </g>
   ),

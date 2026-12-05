@@ -25,7 +25,8 @@ export default {
       <Shine d="M26 22V56" width={2.6} opacity={0.4} />
       {/* The finger: on the intro card it taps along the keys */}
       <Move kind="steps" dx={-30} dy={-28}>
-        <Hand pose="point" x={70} y={118} rotate={-10} scale={0.72} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
+        {/* The index finger's pad on a key (the press pose of 5 December 2026) */}
+        <Hand pose="press" x={77.9} y={113.7} rotate={-10} scale={0.75} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
       </Move>
     </g>
   ),

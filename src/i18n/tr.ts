@@ -552,6 +552,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'Hız', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'Kelime, ses ses', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'Ses', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'Ağız', // nieuw, nalezen
+    cueLips: 'Dudaklar', // nieuw, nalezen
+    cueTongue: 'Dil', // nieuw, nalezen
+    cueLength: 'Süre', // nieuw, nalezen
+    cueJawClosed: 'neredeyse kapalı', // nieuw, nalezen
+    cueJawHalf: 'yarı açık', // nieuw, nalezen
+    cueJawOpen: 'tam açık', // nieuw, nalezen
+    cueLipsForward: 'yuvarlak, öne doğru', // nieuw, nalezen
+    cueLipsRound: 'biraz yuvarlak', // nieuw, nalezen
+    cueLipsWideTight: 'geniş ve gergin', // nieuw, nalezen
+    cueLipsWide: 'geniş', // nieuw, nalezen
+    cueLipsRelaxed: 'gevşek', // nieuw, nalezen
+    cueHigh: 'yukarıda', // nieuw, nalezen
+    cueMid: 'ortada', // nieuw, nalezen
+    cueLow: 'aşağıda', // nieuw, nalezen
+    cueFront: 'önde', // nieuw, nalezen
+    cueBack: 'arkada', // nieuw, nalezen
+    cueShort: 'kısa', // nieuw, nalezen
+    cueLong: 'uzun', // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -825,6 +844,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "Ambulansı girişte karşılayacağım.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "Onunla konuştuğunda tepki veriyor mu?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Hayır. Tepki vermiyor.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "Güvenli kaldırma", // nieuw, nalezen
+    'w.knieen': "dizler", // nieuw, nalezen
+    'w.buigen': "bükmek", // nieuw, nalezen
+    'w.rechtop': "dik (sırtın düz)", // nieuw, nalezen
+    'w.dichtbij': "yakın (sana yakın)", // nieuw, nalezen
+    'w.hulpmiddel': "yardımcı araç (ağır işi yapan taşıma arabası ya da kaldırıcı)", // nieuw, nalezen
+    'w.tegelijk': "aynı anda", // nieuw, nalezen
+    's.lift.1': "Sırtını değil, dizlerini bük.", // nieuw, nalezen
+    's.lift.2': "Kutuyu vücuduna yakın tut.", // nieuw, nalezen
+    's.lift.3': "Bu kutu çok ağır. Bir saniye yardım eder misin?", // nieuw, nalezen
+    'c.lift.q': "Birlikte mi kaldıralım?", // nieuw, nalezen
+    'c.lift.a': "Evet. Üç deyince aynı anda kaldırıyoruz.", // nieuw, nalezen
+    'l.nearmiss': "Uyarmak ve bildirmek", // nieuw, nalezen
+    'w.onveilig': "güvensiz, tehlikeli", // nieuw, nalezen
+    'w.waarschuwen': "uyarmak", // nieuw, nalezen
+    'w.bijnaongeluk': "ucuz atlatılan kaza, ramak kala (neredeyse kaza oluyordu, kimse yaralanmadı)", // nieuw, nalezen
+    'w.snoer': "kablo (bir makinenin ya da lambanın kablosu)", // nieuw, nalezen
+    'w.plas': "birikinti (yerdeki su ya da yağ)", // nieuw, nalezen
+    'w.omvallen': "devrilmek", // nieuw, nalezen
+    's.nearmiss.1': "Dikkat, yerde bir kablo var.", // nieuw, nalezen
+    's.nearmiss.2': "Şu istif devrilmek üzere.", // nieuw, nalezen
+    's.nearmiss.3': "Ucuz atlatılan bir kazayı bildirmek istiyorum.", // nieuw, nalezen
+    'c.nearmiss.q': "Yaralanan var mı?", // nieuw, nalezen
+    'c.nearmiss.a': "Hayır, ama az kalsın kaza oluyordu.", // nieuw, nalezen
     'l.roster': "Çalışma planın", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "haftalık çalışma planı (bu hafta kimin ne zaman çalıştığı)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "çalışma planı uygulaması (telefonundaki vardiyaların)", // nieuw, nalezen // nagelezen AI 28 nov

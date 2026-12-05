@@ -284,6 +284,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "السؤال عن استراحة الغداء: الوقت، وكم تدوم.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "شخص سيُغمى عليه: جعله يستلقي، وإحضار المساعدة.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "السؤال هل يستجيب: لا، لا يتفاعل.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "السؤال عن الرفع معاً: نعم، والعدّ للرفع في الوقت نفسه.", // nieuw, nalezen
+    'c.nearmiss.a.why': "السؤال إن كان أحد مصاباً: لا، لكن الأمر كاد أن يقع.", // nieuw, nalezen
     'c.vacancy.a.why': "السؤال عن سبب الاتصال: الوظيفة الشاغرة، وهل ما زالت متاحة؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "خبر الرفض: رد هادئ، وسؤال عن السبب.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "خبر قرب انتهاء التصريح: طلب تصريح جديد فوراً.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -311,6 +314,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "السؤال هل هي سامّة: لا تخمين، بل بحث عن الجواب.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "خبر عن حريق: إنه صغير، لذلك إحضار الطفاية.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "السؤال عمّن يبقى في الخارج: أنا، والمهمّة.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "طُلب إمساك السلّم: نعم، وإلى متى.", // nieuw, nalezen
     'c.vog.a.why': "السؤال عن VOG: ليس بعد، وما الذي يُنتظر.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "السؤال عن الإنذار: ما المرتفع جداً، وأين.", // nieuw, nalezen // nagelezen AI 28 nov

@@ -284,6 +284,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Pytanie o przerwę obiadową: godzina i jak długo trwa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Ktoś zaraz zemdleje: niech się położy, a ty idziesz po pomoc.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Pytanie, czy reaguje: nie, nie reaguje.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Pytanie, czy podnosić razem: tak, i liczysz, żeby podnieść jednocześnie.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Pytanie, czy ktoś jest ranny: nie, ale mało brakowało.", // nieuw, nalezen
     'c.vacancy.a.why': "Pytanie, w jakiej sprawie dzwonisz: oferta pracy i czy jest jeszcze aktualna.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Odmowa: spokojna odpowiedź i pytanie dlaczego.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Zezwolenie prawie wygasło: od razu składasz wniosek o nowe.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -311,6 +314,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "Pytanie, czy to toksyczne: nie zgadujesz, tylko sprawdzasz.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Wiadomość o pożarze: jest mały, więc bierzesz gaśnicę.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Pytanie, kto zostaje na zewnątrz: ty i twoje zadanie.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "Prośba o przytrzymanie drabiny: tak i do kiedy.", // nieuw, nalezen
     'c.vog.a.why': "Pytanie o twój VOG: jeszcze nie, i na co czekasz.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Pytanie o alarm: co jest za wysokie i gdzie.", // nieuw, nalezen // nagelezen AI 28 nov

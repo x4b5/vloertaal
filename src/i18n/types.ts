@@ -721,6 +721,27 @@ export const uiEn = {
   /** "Hoe zeg je het?": the slider that moves the mouth through the example word (screen-reader name). */
   klankScrub: 'The word, sound by sound',
   tagSound: 'Sound',
+  /* "Hoe zeg je het?": the four tiles under the mouths (src/components/KlankCues.tsx, 5 December 2026):
+     what to look at, each a heading and a short value (a moving sound: "half open → almost closed"). */
+  cueMouth: 'Mouth',
+  cueLips: 'Lips',
+  cueTongue: 'Tongue',
+  cueLength: 'Length',
+  cueJawClosed: 'almost closed',
+  cueJawHalf: 'half open',
+  cueJawOpen: 'wide open',
+  cueLipsForward: 'round, forward',
+  cueLipsRound: 'a little round',
+  cueLipsWideTight: 'wide and tight',
+  cueLipsWide: 'wide',
+  cueLipsRelaxed: 'relaxed',
+  cueHigh: 'high',
+  cueMid: 'in the middle',
+  cueLow: 'low',
+  cueFront: 'at the front',
+  cueBack: 'at the back',
+  cueShort: 'short',
+  cueLong: 'long',
 } as const;
 
 export type UiKey = keyof typeof uiEn;

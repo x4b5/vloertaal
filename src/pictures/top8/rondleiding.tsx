@@ -32,8 +32,8 @@ export default {
         {/* Amina, pointing along the hall, and Bram looking there */}
         {looking(id, 'bram', 30, 114, 0.44, [1, -0.6])}
         {looking(id, 'amina', 56, 126, 0.5, [1, -0.4])}
-        <path d="M67 102L79 82" stroke={PAL.green} strokeWidth="8" />
-        <Hand pose="point" x={80} y={84} rotate={34} scale={0.44} skin={SKIN.amina} />
+        {/* Her index finger points along the hall (5 December 2026, pose "press"), her arm in its green sleeve */}
+        <Hand pose="press" x={79} y={84} rotate={31} scale={0.46} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={50} />
       </g>
     );
   },

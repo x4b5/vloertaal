@@ -44,6 +44,20 @@ const t: CultureTranslation = {
     'c.pbgk.q': 'Comment ça va ?',
     'c.pbgk.a': 'Bien, mais j’ai froid.',
     'c.pbgk.a.why': 'On demande comment tu vas : une réponse, et comment tu te sens.',
+    // The fourth lesson (5 December 2026): l.vowels.
+    'l.vowels': "i ou ie, o ou oo, e ou ee", // nieuw, nalezen
+    'w.kl.vis': "le poisson", // nieuw, nalezen
+    'w.kl.vies': "sale", // nieuw, nalezen
+    'w.kl.rok': "la jupe", // nieuw, nalezen
+    'w.kl.rook': "la fumée", // nieuw, nalezen
+    'w.kl.pen': "le stylo", // nieuw, nalezen
+    'w.kl.peen': "la carotte", // nieuw, nalezen
+    's.vowels.1': "Lave-toi les mains. Elles sont sales.", // nieuw, nalezen
+    's.vowels.2': "Je vois de la fumée près de la machine.", // nieuw, nalezen
+    's.vowels.3': "Tu as un stylo pour moi ?", // nieuw, nalezen
+    'c.vowels.q': "Qu’est-ce qu’on mange aujourd’hui ?", // nieuw, nalezen
+    'c.vowels.a': "Du poisson avec des carottes et des pommes de terre.", // nieuw, nalezen
+    'c.vowels.a.why': "On demande ce qu’on mange à midi : le plat, en quelques mots.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Ouvre la bouche, un peu moins que pour « aa ». La langue va vers l’arrière. Dis-le court.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'Ouvre grand la bouche. Les lèvres sont détendues. La langue est basse et plate.', // nieuw, nalezen // nagelezen AI 28 nov

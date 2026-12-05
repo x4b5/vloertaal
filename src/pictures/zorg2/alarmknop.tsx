@@ -24,7 +24,8 @@ export default {
       </Move>
       {/* The finger pressing it */}
       <Move kind="from" dx={14} dy={20} once>
-        <Hand pose="point" x={82} y={108} rotate={-35} scale={0.7} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} />
+        {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
+        <Hand pose="press" x={81.5} y={98.5} rotate={-35} scale={0.7} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
       </Move>
     </g>
   ),

@@ -12,7 +12,8 @@ const iconPictures: Record<string, () => JSX.Element> = {
     <g>
       <ellipse cx="88" cy="94" rx="20" ry="6.5" fill="none" stroke={PAL.sky} strokeWidth="4.5" />
       <ellipse cx="88" cy="94" rx="8" ry="2.6" fill={PAL.sky} />
-      <Hand pose="point" x={28} y={38} rotate={128} scale={1.15} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      {/* The kit's pointing hand from the side (pose "press", 5 December 2026), the finger at the spot */}
+      <Hand pose="press" x={29.8} y={44.9} rotate={135} scale={1.1} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={50} />
     </g>
   ),
   // Rules and rights: a balance scale.
@@ -38,21 +39,16 @@ const iconPictures: Record<string, () => JSX.Element> = {
   // word picture "samen" (four hands and sparkles), which was busy at 32-44 px: fewer, bigger
   // hands, no sparkles.
   'i.teamwork': () => {
+    // 5 December 2026: the kit's flat hand from the side (pose "side"), palm down, each one laid on
+    // the back of the one below it, as in "samen" (no more bars without a thumb).
     const hand = (y: number, fromLeft: boolean, skin: [string, string], sleeve: [string, string]) => (
-      <g transform={fromLeft ? undefined : 'translate(120 0) scale(-1 1)'}>
-        <rect x="2" y={y - 12} width="36" height="24" rx="7" fill={sleeve[0]} />
-        <rect x="31" y={y - 12.5} width="10" height="25" rx="5" fill={sleeve[1]} />
-        <Shade color={skin[1]} opacity={1} at={[64, y + 12, 44, 5]}>
-          <rect x="38" y={y - 10} width="58" height="20" rx="10" fill={skin[0]} />
-        </Shade>
-        <rect x="41" y={y - 16} width="19" height="9" rx="4.5" fill={skin[0]} transform={`rotate(-14 41 ${y - 11})`} />
-      </g>
+      <Hand pose="side" x={fromLeft ? 24 : 96} y={y} rotate={fromLeft ? 90 : -90} scale={1.38} skin={skin} sleeve={sleeve} mirror={!fromLeft} />
     );
     return (
       <g>
-        {hand(84, true, SKIN.jada, [PAL.sky, PAL.skyShade])}
-        {hand(60, false, SKIN.henk, [PAL.navy, PAL.navyShade])}
-        {hand(36, true, SKIN.amina, [PAL.green, PAL.greenShade])}
+        {hand(80, true, SKIN.jada, [PAL.sky, PAL.skyShade])}
+        {hand(63, false, SKIN.henk, [PAL.navyLight, PAL.navyShade])}
+        {hand(46, true, SKIN.amina, [PAL.green, PAL.greenShade])}
       </g>
     );
   },

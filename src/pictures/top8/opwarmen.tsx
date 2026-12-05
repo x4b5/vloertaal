@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../../components/Characters';
-import { Move, PAL, SKIN, Shade } from '../kit';
+import { Hand, Move, PAL, SKIN, Shade } from '../kit';
 
 /** A rising curl of steam (a wavy line) from (x, y) upwards. */
 const steam = (x: number, y: number) => `M${x} ${y}q-4 -4 0 -8t0 -8t0 -8`;
@@ -43,8 +43,10 @@ export default {
         <rect x="80" y="82" width="22" height="24" rx="4" fill={PAL.orange} />
       </Shade>
       <ellipse cx="91" cy="82.6" rx="10" ry="2.4" fill={PAL.brown} />
-      <circle cx="80" cy="98" r="5.4" fill={SKIN.jada[0]} />
-      <circle cx="102" cy="99" r="5" fill={SKIN.jada[1]} />
+      {/* Both flat hands seen from the side, round the mug (5 December 2026, pose "side"): the palms
+          on its sides, the thumbs over its front */}
+      <Hand pose="side" x={77.6} y={110} rotate={4} scale={0.56} skin={SKIN.jada} sleeve={[PAL.navy, PAL.navyShade]} />
+      <Hand pose="side" x={104.4} y={110} rotate={-4} scale={0.56} skin={SKIN.jada} sleeve={[PAL.navy, PAL.navyShade]} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

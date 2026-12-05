@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Pot să repet propoziții scurte cu sunete grele.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Pot să înțeleg un avertisment ca „Pas op!”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Pot să spun că nu am învățat încă ceva.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Pot să cer ajutor când ceva e prea greu.", // nieuw, nalezen
     'kjn.u.emergency.1': "Pot să întreb unde este extinctorul.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'kjn.u.emergency.2': "Pot să raportez un accident.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Pot să spun ce experiență am.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -180,6 +182,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "Pot să recunosc câteva cuvinte despre indicatoarele de siguranță și despre foc.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Pot să întreb dacă un produs e toxic.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "Pot să-i cer unui coleg să țină scara.", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Pot să spun că presiunea e prea mare.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Pot să spun la predarea turei ce s-a întâmplat.", // nieuw, nalezen // nagelezen AI 28 nov

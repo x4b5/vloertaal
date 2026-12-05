@@ -408,6 +408,8 @@ export const klankIds = (): string[] => KLANKEN.map((k) => klankHowId(k.id));
 export const KLANK_LESSONS: Readonly<Record<string, readonly KlankId[]>> = {
   'l.shortlong': ['a', 'aa'],
   'l.roundsounds': ['uu', 'oe'],
+  // 5 December 2026: short or long i, o and e; two cards at most (KLANK_STEPS_MAX).
+  'l.vowels': ['i', 'ie'],
 };
 
 export function klankenForLesson(lessonId: string): Klank[] {

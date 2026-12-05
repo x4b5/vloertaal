@@ -282,6 +282,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "On demande la pause déjeuner : l’heure, et combien de temps.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Quelqu’un va s’évanouir : on l’allonge, et on va chercher de l’aide.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "On demande s’il réagit : non, il ne réagit pas.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "On te demande de soulever ensemble : oui, et vous comptez pour soulever en même temps.", // nieuw, nalezen
+    'c.nearmiss.a.why': "On demande si quelqu’un est blessé : non, mais ça a failli mal tourner.", // nieuw, nalezen
     'c.vacancy.a.why': "On demande pourquoi on appelle : l’offre d’emploi, et est-ce qu’elle est encore libre ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "On dit non : une réponse calme, et on demande pourquoi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "On dit que le titre de séjour expire bientôt : on en demande tout de suite un nouveau.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -309,6 +312,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "On demande si c’est toxique : on ne devine pas, on vérifie.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "On annonce un feu : il est petit, alors on va chercher l’extincteur.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "On demande qui reste dehors : moi, et quelle est ma tâche.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "On demande de tenir l’échelle : oui, et jusqu’à quand.", // nieuw, nalezen
     'c.vog.a.why': "On demande la VOG : pas encore, et ce qu’on attend.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "On demande pourquoi il y a une alarme : ce qui est trop haut, et où.", // nieuw, nalezen // nagelezen AI 28 nov

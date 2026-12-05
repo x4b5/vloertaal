@@ -283,6 +283,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Nach der Mittagspause gefragt: die Uhrzeit, und wie lange.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Fast ohnmächtig: ihn liegen lassen, und Hilfe holen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Gefragt, ob er reagiert: nein, er reagiert nicht.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Gefragt, ob ihr zusammen hebt: ja, und ihr zählt, damit ihr gleichzeitig hebt.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Gefragt, ob jemand verletzt ist: nein, aber es war knapp.", // nieuw, nalezen
     'c.vacancy.a.why': "Gefragt, warum du anrufst: die offene Stelle, und ob sie noch frei ist.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Ein Nein bekommen: eine ruhige Antwort, und du fragst nach dem Grund.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Gesagt, dass die Erlaubnis fast abgelaufen ist: Du beantragst sofort eine neue.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -310,6 +313,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "Gefragt, ob es giftig ist: nicht raten, sondern nachschauen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Gesagt, dass es brennt: Es ist klein, also den Feuerlöscher holen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Gefragt, wer draußen bleibt: du, und deine Aufgabe.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "Gebeten, die Leiter zu halten: ja, und bis wann.", // nieuw, nalezen
     'c.vog.a.why': "Nach dem VOG gefragt: noch nicht, und worauf du wartest.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Nach dem Alarm gefragt: was zu hoch ist, und wo.", // nieuw, nalezen // nagelezen AI 28 nov

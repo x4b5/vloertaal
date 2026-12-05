@@ -1,12 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Ground, Move, PAL, SKIN, Shade, Shine, r1 } from '../kit';
-
-/** Where a pointing hand's wrist goes so that its fingertip lands on (tx, ty). */
-const wrist = (tx: number, ty: number, rot: number, s: number): [number, number] => {
-  const a = (rot * Math.PI) / 180;
-  const [fx, fy] = [-8 * s, -48 * s];
-  return [r1(tx - (fx * Math.cos(a) - fy * Math.sin(a))), r1(ty - (fx * Math.sin(a) + fy * Math.cos(a)))];
-};
+import { Hand, Ground, Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "opstarten": to start up — a steel control box with a big green start button (a white "play" triangle);
@@ -14,7 +7,6 @@ export default {
   // lines show it starting to turn. On the intro card the finger comes to the button, then the motion lines
   // appear (once: the line is started).
   'w.opstarten': () => {
-    const [wx, wy] = wrist(52, 76, -36, 0.82);
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={46} cy={105} rx={40} ry={3.5} />
@@ -39,9 +31,9 @@ export default {
         <circle cx="44" cy="67" r="13" fill={PAL.green} />
         <path d="M39.5 60.5L51 67L39.5 73.5Z" fill={PAL.white} stroke={PAL.white} strokeWidth="2.5" />
         <path d="M26 94H62" stroke={PAL.mist} strokeWidth="3" />
-        {/* The hand pressing it */}
+        {/* The index finger pressing it, seen from the side (5 December 2026, pose "press") */}
         <Move kind="from" dx={20} dy={24} once>
-          <Hand pose="point" x={wx} y={wy} rotate={-36} scale={0.82} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} />
+          <Hand pose="press" x={66.2} y={98.7} rotate={-36} scale={0.82} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={36} mirror />
         </Move>
       </g>
     );

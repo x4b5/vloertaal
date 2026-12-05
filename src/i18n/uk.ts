@@ -552,6 +552,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'Швидкість', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'Слово, звук за звуком', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'Звук', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'Рот', // nieuw, nalezen
+    cueLips: 'Губи', // nieuw, nalezen
+    cueTongue: 'Язик', // nieuw, nalezen
+    cueLength: 'Тривалість', // nieuw, nalezen
+    cueJawClosed: 'майже закритий', // nieuw, nalezen
+    cueJawHalf: 'напіввідкритий', // nieuw, nalezen
+    cueJawOpen: 'широко відкритий', // nieuw, nalezen
+    cueLipsForward: 'круглі, вперед', // nieuw, nalezen
+    cueLipsRound: 'трохи круглі', // nieuw, nalezen
+    cueLipsWideTight: 'широкі й напружені', // nieuw, nalezen
+    cueLipsWide: 'широкі', // nieuw, nalezen
+    cueLipsRelaxed: 'розслаблені', // nieuw, nalezen
+    cueHigh: 'високо', // nieuw, nalezen
+    cueMid: 'посередині', // nieuw, nalezen
+    cueLow: 'низько', // nieuw, nalezen
+    cueFront: 'спереду', // nieuw, nalezen
+    cueBack: 'ззаду', // nieuw, nalezen
+    cueShort: 'коротко', // nieuw, nalezen
+    cueLong: 'довго', // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -825,6 +844,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "Я зустріну швидку біля входу.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "Він реагує, коли ти до нього говориш?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Ні. Він не реагує.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "Піднімати безпечно", // nieuw, nalezen
+    'w.knieen': "коліна", // nieuw, nalezen
+    'w.buigen': "згинати", // nieuw, nalezen
+    'w.rechtop': "прямо (з рівною спиною)", // nieuw, nalezen
+    'w.dichtbij': "близько (біля тебе)", // nieuw, nalezen
+    'w.hulpmiddel': "допоміжний засіб (візок чи підйомник, що виконує важку роботу)", // nieuw, nalezen
+    'w.tegelijk': "одночасно", // nieuw, nalezen
+    's.lift.1': "Згинай коліна, а не спину.", // nieuw, nalezen
+    's.lift.2': "Тримай коробку близько до тіла.", // nieuw, nalezen
+    's.lift.3': "Ця коробка занадто важка. Допоможеш на хвилинку?", // nieuw, nalezen
+    'c.lift.q': "Піднімемо її разом?", // nieuw, nalezen
+    'c.lift.a': "Так. На рахунок три піднімаємо одночасно.", // nieuw, nalezen
+    'l.nearmiss': "Попередити й повідомити", // nieuw, nalezen
+    'w.onveilig': "не безпечний (тут є ризик)", // nieuw, nalezen
+    'w.waarschuwen': "попереджати", // nieuw, nalezen
+    'w.bijnaongeluk': "майже нещасний випадок (ледь не сталася біда, ніхто не постраждав)", // nieuw, nalezen
+    'w.snoer': "шнур (кабель машини чи лампи)", // nieuw, nalezen
+    'w.plas': "калюжа (вода чи мастило на підлозі)", // nieuw, nalezen
+    'w.omvallen': "падати, перекидатися", // nieuw, nalezen
+    's.nearmiss.1': "Обережно, на підлозі лежить шнур.", // nieuw, nalezen
+    's.nearmiss.2': "Той стос ось-ось упаде.", // nieuw, nalezen
+    's.nearmiss.3': "Я хочу повідомити, що ледь не стався нещасний випадок.", // nieuw, nalezen
+    'c.nearmiss.q': "Хтось поранений?", // nieuw, nalezen
+    'c.nearmiss.a': "Ні, але ледь не сталася біда.", // nieuw, nalezen
     'l.roster': "Твій графік", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "тижневий графік (хто коли працює цього тижня)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "застосунок із графіком (твої зміни в телефоні)", // nieuw, nalezen // nagelezen AI 28 nov

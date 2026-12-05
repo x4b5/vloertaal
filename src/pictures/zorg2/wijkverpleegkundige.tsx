@@ -1,10 +1,11 @@
 import type { JSX } from 'react';
 import { CastHead } from '../../components/Characters';
-import { PAL, SKIN } from '../kit';
+import { PAL } from '../kit';
 
 export default {
   // "de wijkverpleegkundige": the district nurse — Amina as the nurse of the home care team: a white tunic
-  // with a sky-blue collar and a small house badge (the care at home), the navy care bag in his hand.
+  // with a sky-blue collar and a small house badge (the care at home), the navy care bag beside her
+  // (5 December 2026: without the round blob of a hand on its handle; the bag says it alone).
   'w.wijkverpleegkundige': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <g transform="translate(52 126) scale(0.86) translate(-60 -134)">
@@ -18,13 +19,12 @@ export default {
         <path d="M69 118L75 112.5L81 118V123H69Z" fill={PAL.white} />
         <CastHead who="amina" expr="pleased" />
       </g>
-      {/* The care bag in his hand */}
+      {/* The care bag beside her */}
       <path d="M86 84Q96 72 106 84" fill="none" stroke={PAL.navyShade} strokeWidth="4" />
       <rect x="80" y="82" width="32" height="26" rx="5" fill={PAL.navy} />
       <rect x="98" y="82" width="14" height="26" rx="5" fill={PAL.navyShade} />
       <rect x="92" y="88" width="6" height="14" rx="1.4" fill={PAL.white} />
       <path d="M88 95H102" stroke={PAL.white} strokeWidth="5" />
-      <circle cx="84" cy="80" r="5" fill={SKIN.amina[0]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

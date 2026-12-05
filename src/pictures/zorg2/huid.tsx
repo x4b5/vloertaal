@@ -11,9 +11,10 @@ export default {
       {/* The forearm (a sleeve at the left) and the hand */}
       <rect x="2" y="68" width="22" height="30" rx="4" fill={PAL.green} />
       <rect x="20" y="68" width="6" height="30" rx="2" fill={PAL.greenShade} />
-      <rect x="24" y="71" width="58" height="24" rx="10" fill={SK} />
-      <rect x="24" y="86" width="58" height="9" rx="4.5" fill={SKS} />
-      <Hand pose="open" x={80} y={83} rotate={90} scale={0.72} skin={SKIN.amina} />
+      <path d="M24 70Q52 71 80 76V90Q52 96 24 96Z" fill={SK} />
+      <path d="M24 88Q52 90 80 87V90Q52 96 24 96Z" fill={SKS} />
+      {/* The hand lying flat, seen from the side, palm down (5 December 2026, pose "side") */}
+      <Hand pose="side" x={78} y={83} rotate={90} scale={0.74} skin={SKIN.amina} />
       {/* The magnifying glass */}
       <path d="M30 52L12 24" stroke={PAL.slate} strokeWidth="9" />
       <circle cx="46" cy="72" r="26" fill={PAL.slate} />

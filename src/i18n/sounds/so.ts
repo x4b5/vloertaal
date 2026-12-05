@@ -44,6 +44,20 @@ const t: CultureTranslation = {
     'c.pbgk.q': "Sidee tahay?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pbgk.a': "Waan fiicnahay, laakiin qabow ayaa i haya.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pbgk.a.why': "Waxaa lagu weydiiyay sidaad tahay: jawaab, iyo sidaad dareemayso.", // nieuw, nalezen // nagelezen AI 22 nov
+    // The fourth lesson (5 December 2026): l.vowels.
+    'l.vowels': "i ama ie, o ama oo, e ama ee", // nieuw, nalezen
+    'w.kl.vis': "kalluunka", // nieuw, nalezen
+    'w.kl.vies': "wasakh", // nieuw, nalezen
+    'w.kl.rok': "goonnada", // nieuw, nalezen
+    'w.kl.rook': "qiiqa", // nieuw, nalezen
+    'w.kl.pen': "qalinka", // nieuw, nalezen
+    'w.kl.peen': "karootada", // nieuw, nalezen
+    's.vowels.1': "Gacmahaaga dhaq. Way wasakhaysan yihiin.", // nieuw, nalezen
+    's.vowels.2': "Waxaan arkaa qiiq u dhow mashiinka.", // nieuw, nalezen
+    's.vowels.3': "Qalin ma ii haysaa?", // nieuw, nalezen
+    'c.vowels.q': "Maanta maxaynu cunaynaa?", // nieuw, nalezen
+    'c.vowels.a': "Kalluun, karooto iyo baradho.", // nieuw, nalezen
+    'c.vowels.a.why': "Waxaa la weydiiyay waxa qado ah: cuntada, ereyo kooban.", // nieuw, nalezen
     'k.uitleg.a': "Afka fur, wax yar ka yar sida “aa”. Carrabku gadaal buu u dhaqaaqaa. Si gaaban u dheh.", // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': "Afka si ballaaran u fur. Bushimuhu way debecsan yihiin. Carrabku hoos buu u jiifaa oo waa siman yahay.", // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.e': "Afku badh buu furan yahay, in ka badan “ee”. Bushimuhu way debecsan yihiin. Si gaaban u dheh.", // nieuw, nalezen // nagelezen AI 28 nov

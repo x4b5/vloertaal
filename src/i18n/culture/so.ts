@@ -86,6 +86,23 @@ const t: CultureTranslation = {
     'c.notyet.o2': "Si tartiib ah oo taxaddar leh u kaxee, kaliya hal mar.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.notyet.o3': "Dheh “ja” oo rajee inay si fiican u dhacdo.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.notyet.w': "Forklift aan tababar lahayn waa khatar, adiga iyo kuwa kaleba. Inaad codsato tababar ama shaqo kale waa caadi, xitaa marka ay mashquul tahay.", // nieuw, nalezen // nagelezen AI 22 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift': "Aad u culus? Caawimaad weydiiso", // nieuw, nalezen
+    'c.lift.b': "Si khaldan wax u qaadiddu waa sabab caadi ah oo dhabar-xanuun shaqada ka dhaca. Jilbaha laab, dhabarka toos u hay, culayskana agtaada ku hay. Jirka ha qalloocin: cagahaaga ku wareeg. Ma jiro miisaan had iyo jeer ammaan ah: xitaa kartoon fudud ayaa dhabarkaaga dhaawici kara haddii aad marar badan qaaddo. Aad u culus ama aad u weyn? Isticmaal gaari-gacan ama qalab kale oo caawimaad ah, ama qof kale la qaad. Shirkadda aad ka shaqayso waa inay ku siiso qalab caawimaad ah oo ay kuu sharraxdo sida wax loo qaado.", // nieuw, nalezen
+    'c.lift.p': "Tani aad bay iigu culus tahay keligay. Yaa wax yar i caawin kara?", // nieuw, nalezen
+    'c.lift.s': "Kartoon culus waa in la saaraa khaanad sare. Waad degdegaysaa, qofna kuuma dhowa. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.lift.o1': "Sug saaxiib shaqo oo kula qaada.", // nieuw, nalezen
+    'c.lift.o2': "Keligaa si degdeg ah u qaad: waa hal kartoon oo keliya.", // nieuw, nalezen
+    'c.lift.o3': "Hoos ka riix ilaa madaxaaga korkiisa.", // nieuw, nalezen
+    'c.lift.w': "Hal qaadis oo khaldan ayaa dhabarkaaga dhaawici karta toddobaadyo. Daqiiqad aad caawimaad sugto ayaa ka dhaqso badan inaad jirro darteed shaqada ka maqnaato.", // nieuw, nalezen
+    'c.nearmiss': "Soo sheegiddu ma aha qof la gudbiyo", // nieuw, nalezen
+    'c.nearmiss.b': "Shirkado badan waxay rabaan inay ka war helaan shil kasta oo ku dhowaaday: marka wax xun ku sigteen, laakiin cidna dhaawacmin. Waxaad u sheegaysaa madaxaaga, ama waxaad buuxinaysaa foom ama app. Ma aha eed raadin. Shirkaddu waxay rabtaa inay ogaato waxa khaldami kara, si ay u hagaajiso ka hor inta aan qof dhaawacmin. Marka hore uga dig dadka kuu dhow. Kadib soo sheeg.", // nieuw, nalezen
+    'c.nearmiss.p': "Xaggee ka soo sheegi karaa shil ku dhowaaday?", // nieuw, nalezen
+    'c.nearmiss.s': "Saaxiib shaqo ayaa fiilo ku turunturooday oo ku sigtay inuu dhaco. Wuu qoslayaa: “Niks aan de hand.” Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.nearmiss.o1': "Fiilada ka qaad, oo u sheeg madaxaaga.", // nieuw, nalezen
+    'c.nearmiss.o2': "La qosol: cidna ma dhaawacmin.", // nieuw, nalezen
+    'c.nearmiss.o3': "U sheeg madaxa inuu si taxaddar la'aan ah u socdo.", // nieuw, nalezen
+    'c.nearmiss.w': "Marka xigta qof ayaa run ahaantii dhici kara. Warbixintu waxay ku saabsan tahay fiilada, ma aha saaxiibkaaga shaqada: si shirkaddu meesha ammaan uga dhigto.", // nieuw, nalezen
     'c.direct': "Si toos ah ma aha edeb darro", // nieuw, nalezen // nagelezen AI 22 nov
     'c.direct.b': "Saaxiibada shaqada ee reer Holland inta badan wax si aad u toos ah ayay u sheegaan, sida “Dat is fout” ama “Doe het zo”. Inta badan uma jeedaan edeb darro. Adiguna waad noqon kartaa mid toos ah, inta aad saaxiibtinimo ku sii jirto.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.direct.p': "Hagaag, markaas sidee loo sameeyaa?", // nieuw, nalezen // nagelezen AI 22 nov

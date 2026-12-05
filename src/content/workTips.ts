@@ -4294,6 +4294,41 @@ const safeworkTips: CultureTip[] = [
     'The gas that hurt your colleague can hurt you too. Many victims in tanks were helpers. After the alarm, help with protection comes.',
     HOUSE_LINE,
   ),
+  // Working at height (l.height, 5 December 2026). How the work at height is done (which ladder,
+  // who may use the aerial work platform) differs per company: HOUSE_LINE. More in
+  // docs/juridische-check.md ("c.height").
+  // ⚖️ check: Falling from a height is one of the most common causes of serious accidents at work ⚖️
+  // (nlarbeidsinspectie.nl "Valgevaar" / the yearly report on work accidents: falling from a height is
+  // among the most common causes of serious and fatal accidents; "one of" on purpose).
+  // ⚖️ check: A ladder is for short, light work; for longer work the company gives a scaffold or an
+  // aerial work platform ⚖️ (Arbobesluit art. 7.23 lid 3 / 7.23a: a ladder as a place to work at
+  // height only when safer equipment is not justified because the risk is small and the use short;
+  // Belgium: Codex welzijn op het werk boek IV titel 5 (arbeidsmiddelen voor tijdelijke werkzaamheden
+  // op hoogte), the same rule; check the article numbers).
+  // ⚖️ check: Three points of contact, face to the ladder, not on the top steps ⚖️ (no law as such:
+  // good practice, Arbocatalogi and the manufacturer's instructions (NEN-EN 131); VCA exam subject
+  // "werken op hoogte"; the tip says "the top steps" without a number on purpose).
+  // ⚖️ check: Near an edge where you can fall, there is a railing, or you wear fall protection ⚖️
+  // (Arbobesluit art. 3.16: measures against falling, collective (a railing) before personal (fall
+  // protection); in the Netherlands from 2.5 metres, and always above water or dangerous things;
+  // no number in the tip on purpose, it differs in Belgium; Codex boek III / IV titel 5).
+  // ⚖️ check: Does it feel unsafe? Say so before you go up ⚖️ (Arbowet art. 11 (the worker reports
+  // danger) and art. 29 (stop work in serious danger); the same as the tips of l.site).
+  tipFor(
+    'height',
+    '🧗',
+    'A ladder is for a short job',
+    'Falling from a height is one of the most common causes of serious accidents at work. A ladder is for short, light work. For longer work, the company gives you a scaffold or an aerial work platform (hoogwerker). Put the ladder on a flat, firm floor. Does it wobble? Ask a colleague to hold it. Climb with your face to the ladder, and keep three points of contact: two feet and one hand, or two hands and one foot. Do not stand on the top steps. Near an edge where you can fall, there must be a railing, or you wear fall protection. Does it feel unsafe? Say so before you go up.',
+    ['Wie houdt de ladder vast?', 'Who will hold the ladder?'],
+    'You must work high up on a wall for two hours. There is only a ladder. What do you do?',
+    [
+      'Ask for a scaffold or an aerial work platform.',
+      'Take the ladder: it is quicker.',
+      'Put the ladder on a table, to reach higher.',
+    ],
+    'A ladder is for a short, light job. Two hours on a ladder makes you tired, and tired people fall. A scaffold or an aerial work platform is safer.',
+    HOUSE_LINE,
+  ),
   // The VOG (u.uitzend, l.vog). Rights: ADVICE_LINE. More in docs/juridische-check.md ("c.vog").
   // ⚖️ check: For some jobs the employer or the agency asks for a VOG, a statement from the government
   // that your past is no problem for this job ⚖️ (Wet justitiële en strafvorderlijke gegevens art. 28

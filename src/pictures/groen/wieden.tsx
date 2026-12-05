@@ -40,8 +40,8 @@ export default {
             <path d={leaf(len as number, 8)} fill={fill as string} />
           </g>
         ))}
-        {/* The hand round the stem, the sleeve off to the right */}
-        <Hand pose="hold" x={66} y={66} rotate={-60} scale={0.8} skin={['#b47b55', '#976244']} sleeve={['#357646', '#2a5e38']} />
+        {/* The fist round the stem (5 December 2026, pose "grip"), the sleeve off to the right */}
+        <Hand pose="grip" x={63.2} y={60} rotate={-90} scale={0.75} skin={['#b47b55', '#976244']} sleeve={['#357646', '#2a5e38']} arm={66} />
       </Move>
     </g>
   ),

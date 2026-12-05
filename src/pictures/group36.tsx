@@ -183,7 +183,8 @@ export default {
         <Motion x={81} y={39} dir={-60} spread={60} n={3} len={8} gap={14} color={PAL.sky} width={3.4} />
       </Move>
       <Move kind="from" dx={14} dy={18}>
-        <Hand pose="point" x={89} y={93} rotate={-4} scale={1.05} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} />
+        {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
+        <Hand pose="press" x={88.1} y={87.7} rotate={-15} scale={1} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={40} mirror />
       </Move>
     </g>
   ),
@@ -200,8 +201,10 @@ export default {
       <path d="M24 66H96M60 66V100" stroke={PAL.slate} strokeWidth="9" strokeLinecap="round" />
       <circle cx="60" cy="66" r="13" fill={PAL.slateDark} />
       <circle cx="60" cy="66" r="5" fill={PAL.steel} />
-      <Hand pose="fist" x={24} y={58} rotate={-28} scale={0.66} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
-      <Hand pose="fist" x={96} y={58} rotate={28} scale={0.66} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} mirror />
+      {/* Two fists round the rim (5 December 2026: the kit's pose "grip", the rim through the fist,
+          the thumbs on top), the arms in from both sides */}
+      <Hand pose="grip" x={9.4} y={72.9} rotate={80} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Hand pose="grip" x={110.6} y={72.9} rotate={-80} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} mirror />
     </Move>
   ),
 

@@ -23,8 +23,9 @@ export default {
           (the job), the other hand open for the money */}
       <StrangerBust x={84} y={124} scale={0.56} />
       <path d={limb([100, 104], [104, 56], 9, 7.4)} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
-      <Hand pose="fist" x={104} y={60} scale={0.34} skin={SKIN.henk} />
-      <HardHat x={98} y={41} s={0.32} />
+      {/* The fist round the brim of the hard hat (5 December 2026, pose "grip") */}
+      <HardHat x={99} y={49.5} s={0.32} />
+      <Hand pose="grip" x={104} y={56.2} scale={0.45} skin={SKIN.henk} />
       <path d={limb([72, 106], [62, 86], 9, 7.4)} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
       <Hand pose="open" x={63} y={88} rotate={-58} scale={0.42} skin={SKIN.henk} mirror />
       {/* Amina, who must pay */}

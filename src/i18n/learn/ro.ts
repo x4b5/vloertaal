@@ -284,6 +284,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Te întreabă de pauza de prânz: ora și cât durează.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Cineva e pe punctul să leșine: îl lași să stea întins și aduci ajutor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Te întreabă dacă răspunde: nu, nu reacționează.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Întrebarea e dacă ridicați împreună: da, și numeri ca să ridicați în același timp.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Întrebarea e dacă e cineva rănit: nu, dar a fost cât pe ce.", // nieuw, nalezen
     'c.vacancy.a.why': "Te întreabă de ce suni: pentru postul liber, și mai e valabil?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Ți se spune nu: răspunzi calm și întrebi de ce.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Ți se spune că permisul expiră în curând: ceri imediat unul nou.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -311,6 +314,8 @@ const t: CultureTranslation = {
     'c.substances.a.why': "Te întreabă dacă e toxic: nu ghicești, te uiți.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Ți se spune că e foc: e mic, deci iei extinctorul.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Te întreabă cine stă afară: tu, și sarcina ta.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'c.height.a.why': "Te roagă să ții scara: da, și până când.", // nieuw, nalezen
     'c.vog.a.why': "Te întreabă de VOG: încă nu, și ce aștepți.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Te întreabă de alarmă: ce e prea mare și unde.", // nieuw, nalezen // nagelezen AI 28 nov

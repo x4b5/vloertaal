@@ -16,7 +16,8 @@ export default {
         <path d="M88 60L84 72L88 70L91 74L92 62Z" fill={PAL.redShade} />
         <circle cx="90" cy="59" r="6" fill={PAL.red} />
       </g>
-      <Hand pose="hold" x={84} y={100} rotate={8} scale={0.62} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} />
+      {/* Held up by its lower edge between thumb and index finger (hands of 5 December 2026, pose "pinch") */}
+      <Hand pose="pinch" x={67.7} y={91.6} rotate={8} scale={0.64} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} />
       <Tick x={24} y={30} r={15} color={PAL.ok} shade={PAL.okShade} />
       <Sparkle x={58} y={16} r={6} />
       <Sparkle x={112} y={84} r={5} />

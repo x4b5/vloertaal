@@ -4900,6 +4900,27 @@ const t: CultureTranslation = {
     'c.permitwork.o2': "Tu entres vite pour l’aider.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.o3': "Tu attends quelques minutes, puis tu regardes.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.w': "Le gaz qui a fait du mal à ton collègue peut te faire du mal aussi. Beaucoup de victimes dans les cuves étaient des sauveteurs. Après l’alarme, une aide avec protection arrive.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'l.height': "Travailler en hauteur", // nieuw, nalezen
+    'w.klimmen': "grimper, monter (sur une échelle ou un échafaudage)", // nieuw, nalezen
+    'w.trede': "la marche, l’échelon (d’une échelle : la partie où tu poses le pied)", // nieuw, nalezen
+    'w.leuning': "la rambarde (tu t’y tiens, et elle t’empêche de tomber)", // nieuw, nalezen
+    'w.wiebelen': "bouger, vaciller (ça bouge, ça ne tient pas bien)", // nieuw, nalezen
+    'w.rand': "le bord (d’un toit, d’un plancher ou d’un trou : tu peux tomber)", // nieuw, nalezen
+    'w.hoogwerker': "la nacelle élévatrice (une machine avec un panier qui te monte en hauteur)", // nieuw, nalezen
+    's.height.1': "Ne monte pas sur la marche du haut.", // nieuw, nalezen
+    's.height.2': "Ici, il n’y a pas de rambarde. Reste loin du bord.", // nieuw, nalezen
+    's.height.3': "Ce travail est long. On prend la nacelle.", // nieuw, nalezen
+    'c.height.q': "L’échelle bouge. Tu peux la tenir un moment ?", // nieuw, nalezen
+    'c.height.a': "Oui. Je reste là jusqu’à ce que tu sois en bas.", // nieuw, nalezen
+    'c.height': "L’échelle, c’est pour un travail court", // nieuw, nalezen
+    'c.height.b': "Les chutes de hauteur sont une des causes les plus fréquentes d’accidents graves au travail. Une échelle, c’est pour un travail court et léger. Pour un travail plus long, l’entreprise te donne un échafaudage ou une nacelle élévatrice (hoogwerker). Pose l’échelle sur un sol plat et solide. Elle bouge ? Demande à un collègue de la tenir. Monte face à l’échelle, et garde trois points d’appui : deux pieds et une main, ou deux mains et un pied. Ne monte pas sur les marches du haut. Près d’un bord où tu peux tomber, il faut une rambarde, ou tu portes une protection antichute. Ça ne te semble pas sûr ? Dis-le avant de monter. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.height.p': "Qui tient l’échelle ?", // nieuw, nalezen
+    'c.height.s': "Tu dois travailler en haut d’un mur pendant deux heures. Il y a seulement une échelle. Que fais-tu ?", // nieuw, nalezen
+    'c.height.o1': "Tu demandes un échafaudage ou une nacelle.", // nieuw, nalezen
+    'c.height.o2': "Tu prends l’échelle : c’est plus rapide.", // nieuw, nalezen
+    'c.height.o3': "Tu poses l’échelle sur une table, pour monter plus haut.", // nieuw, nalezen
+    'c.height.w': "Une échelle, c’est pour un travail court et léger. Deux heures sur une échelle, ça fatigue, et les gens fatigués tombent. Un échafaudage ou une nacelle, c’est plus sûr.", // nieuw, nalezen
     // "Operator in de procesindustrie", the fourth own unit of Productie (23 November 2026).
     'u.process': "Opérateur dans l’industrie de process", // nieuw, nalezen // nagelezen AI 28 nov
     'l.plantround': "La ronde et la salle de contrôle", // nieuw, nalezen // nagelezen AI 28 nov

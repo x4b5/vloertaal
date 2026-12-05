@@ -16,8 +16,9 @@ export default {
       <path d="M78 21H108" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
       {/* The guard's hands, palms down, going down */}
       <Move kind="slow" dy={-22}>
-        <Hand pose="open" x={12} y={104} rotate={84} scale={0.66} skin={SKIN.jada} sleeve={[PAL.navy, PAL.navyShade]} />
-        <Hand pose="open" x={108} y={104} rotate={-84} scale={0.66} skin={SKIN.jada} sleeve={[PAL.navy, PAL.navyShade]} mirror />
+        {/* 5 December 2026: flat hands from the side (the kit's "side"), palms down, fingers together */}
+        <Hand pose="side" x={9} y={100} rotate={94} scale={0.72} skin={SKIN.jada} sleeve={[PAL.navy, PAL.navyShade]} />
+        <Hand pose="side" x={111} y={100} rotate={-94} scale={0.72} skin={SKIN.jada} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       </Move>
     </g>
   ),

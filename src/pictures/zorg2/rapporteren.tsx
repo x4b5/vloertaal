@@ -23,7 +23,8 @@ export default {
       <Move kind="fast" dx={-22}>
         <path d="M52 84L76 56" stroke={PAL.navy} strokeWidth="5" />
         <path d="M52 84L49 87.6" stroke={PAL.ink} strokeWidth="2.6" />
-        <Hand pose="hold" x={92} y={84} rotate={-40} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+        {/* The pen between thumb and index finger (hands of 5 December 2026, pose "pinch") */}
+        <Hand pose="pinch" x={88} y={68.5} rotate={-111.4} scale={0.68} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
       </Move>
     </g>
   ),

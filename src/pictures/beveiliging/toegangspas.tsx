@@ -30,7 +30,8 @@ export default {
           <rect x="40" y="38" width="10" height="8" rx="1.6" fill={PAL.yellow} />
           <path d="M40 52H66" stroke={PAL.ice} strokeWidth="3" strokeLinecap="round" />
         </g>
-        <Hand pose="hold" x={36} y={104} rotate={20} scale={0.9} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+        {/* The card between finger and thumb (5 December 2026, pose "pinch") */}
+        <Hand pose="pinch" x={47.5} y={92.3} rotate={-14} scale={0.9} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       </Move>
     </g>
   ),

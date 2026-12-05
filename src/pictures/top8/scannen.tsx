@@ -29,8 +29,10 @@ export default {
           <rect x="44" y="72" width="7" height="14" rx="2.4" fill={PAL.slate} />
           <rect x="49" y="75" width="3" height="8" rx="1.2" fill={PAL.red} />
           <Shine d="M19 76H34" width={2.4} opacity={0.7} color={PAL.yellowShine} />
+          {/* The fingers round the pistol grip, the grip showing above and below (the kit's "grip",
+              5 December 2026) */}
+          <Hand pose="grip" x={17} y={96} rotate={90} scale={0.7} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={50} />
         </g>
-        <Hand pose="fist" x={26} y={112} rotate={-22} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       </Move>
     </g>
   ),

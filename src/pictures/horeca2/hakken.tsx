@@ -31,7 +31,8 @@ export default {
           <Shine d="M10 -10Q20 -15 50 -18" width={2.4} opacity={0.9} />
           <rect x="55" y="-22" width="6" height="25" rx="2" fill={PAL.steel} />
           <rect x="60" y="-17" width="34" height="13" rx="5.5" fill={PAL.ink} />
-          <Hand pose="hold" x={77} y={2} scale={0.56} skin={SKIN.henk} sleeve={[PAL.paper, PAL.paperShade]} />
+          {/* The hand from above, the fingers round the handle (the kit's "grip", 5 December 2026) */}
+          <Hand pose="grip" x={80.6} y={-19.4} rotate={196} scale={0.62} skin={SKIN.henk} sleeve={[PAL.paper, PAL.paperShade]} arm={90} />
         </g>
       </Move>
     </g>

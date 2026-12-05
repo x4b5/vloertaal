@@ -26,7 +26,8 @@ export default {
         <rect x="40" y="58" width="58" height="12" rx="6" fill={PAL.skyShade} />
         <rect x="40" y="56" width="58" height="10" rx="5" fill={PAL.sky} />
         <Shine d="M46 59H82" color={PAL.ice} width={2.6} opacity={0.95} />
-        <Hand pose="hold" x={110} y={64} rotate={-90} scale={0.55} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+        {/* The fist round the sheet's end, from the right (the grip pose of 5 December 2026) */}
+        <Hand pose="grip" x={105.3} y={62} rotate={-90} scale={0.62} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
       </Move>
       <Arrow from={[92, 36]} to={[44, 36]} color={PAL.sky} width={7} head={12} />
     </g>

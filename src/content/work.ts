@@ -3550,6 +3550,30 @@ const safeworkUnit = unit('safework', 'Safety at work', 'Veiligheid op het werk'
     ],
     [['Wie blijft er buiten bij de tank?', 'Who stays outside at the tank?'], ['Ik. Ik ben de mangatwacht.', 'Me. I am the hole watch.']],
   ),
+  // "Working at height" (l.height, 5 December 2026, the owner's request: more on safety). Falling from
+  // a height is one of the biggest causes of serious accidents at work. The words of climbing a
+  // ladder safely and of the edge. Already words of other lessons, used here in a sentence or the
+  // chat only: "de ladder" and "de steiger" (l.tools), "de valbeveiliging" (l.site), "vasthouden"
+  // (l.putdown). "de trap" (the stepladder) is in the tip of l.repairs, which says "never a chair":
+  // this lesson is about the ladder at work and the edge. The drawings: src/pictures/groupHoogte.tsx.
+  lesson(
+    'height',
+    'Working at height',
+    [
+      ['klimmen', 'klimmen', 'to climb (up a ladder or a scaffold)', '🧗'],
+      ['trede', 'de trede', 'the step (of a ladder: the part you stand on)', '🪜'],
+      ['leuning', 'de leuning', 'the railing (you hold on to it, and it stops you from falling)', '🚧'],
+      ['wiebelen', 'wiebelen', 'to wobble (it moves, it does not stand firm)', '〰️'],
+      ['rand', 'de rand', 'the edge (of a roof, a floor or a hole: you can fall off it)', '⬇️'],
+      ['hoogwerker', 'de hoogwerker', 'the aerial work platform (a machine with a basket that lifts you up)', '🏗️'],
+    ],
+    [
+      ['Sta niet op de bovenste trede.', 'Do not stand on the top step.'],
+      ['Hier is geen leuning. Blijf weg van de rand.', 'There is no railing here. Stay away from the edge.'],
+      ['Dit werk duurt lang. We nemen de hoogwerker.', 'This work takes long. We take the aerial work platform.'],
+    ],
+    [['De ladder wiebelt. Houd je hem even vast?', 'The ladder wobbles. Will you hold it for a moment?'], ['Ja. Ik blijf staan tot je beneden bent.', 'Yes. I will stay until you are down.']],
+  ),
 ]);
 
 // ---- Operator in the process industry (the owner's request, 23 November 2026) ----

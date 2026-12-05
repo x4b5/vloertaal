@@ -22,7 +22,8 @@ export default {
           <rect x="82" y="72" width="8" height="40" rx="4" fill={PAL.slateDark} />
           <circle cx="78" cy="84" r="3" fill={PAL.sky} />
         </g>
-        <Hand pose="hold" x={110} y={110} rotate={-70} scale={0.6} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+        {/* The carer's fist round the shaver (5 December 2026, pose "grip"), the arm from the right */}
+        <Hand pose="grip" x={94.8} y={91.9} rotate={-110} scale={0.8} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
       </Move>
     </g>
   ),

@@ -136,12 +136,12 @@ function ScrewScene({ flat, grip }: { flat: boolean; grip: Grip }) {
  * ---------------------------------------------------------------------------------------- */
 
 /**
- * Where a holding hand's wrist goes (kit `Hand pose="hold"`, rotated `ang` degrees, scale `s`) so
- * that the thing it holds runs through `p` at `ang` degrees: 20 units "below" its fingers.
+ * Where a gripping hand's wrist goes (kit `Hand pose="grip"`, rotated `ang` degrees, scale `s`) so
+ * that the bar it holds runs through `p` at `ang` degrees: 15 units "above" its wrist (kit GRIP).
  */
-const holdWrist = (p: Pt, ang: number, s: number): Pt => {
+const gripWrist = (p: Pt, ang: number, s: number): Pt => {
   const [c, sn] = dir(ang);
-  return [p[0] - 20 * s * sn, p[1] + 20 * s * c];
+  return [p[0] - 15 * s * sn, p[1] + 15 * s * c];
 };
 
 /**
@@ -320,10 +320,10 @@ export default {
   'w.lijmen': () => {
     const tip: Pt = [58, 70];
     const ang = -58;
-    const s = 0.62;
+    const s = 0.85;
     const [ux, uy] = dir(ang);
-    const grip: Pt = [tip[0] + ux * 60, tip[1] + uy * 60];
-    const wrist = holdWrist(grip, ang, s);
+    const grip: Pt = [tip[0] + ux * 58, tip[1] + uy * 58];
+    const wrist = gripWrist(grip, ang, s);
     return (
       <g>
         <Ground cx={54} cy={104} rx={46} ry={4} />
@@ -343,7 +343,8 @@ export default {
           </Shade>
           <rect x="31" y="-16.5" width="16" height="33" fill={PAL.blue} />
         </g>
-        <Hand pose="hold" x={wrist[0]} y={wrist[1]} rotate={ang} scale={s} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} />
+        {/* The fist round the end of the bottle, squeezing it (5 December 2026, pose "grip"), the arm from the right */}
+        <Hand pose="grip" x={wrist[0]} y={wrist[1]} rotate={ang} scale={s} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} />
         </Move>
       </g>
     );

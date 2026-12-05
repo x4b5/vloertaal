@@ -237,6 +237,7 @@ const reasons: Record<string, string> = {
   'c.shortlong.a': 'An egg is offered: a polite no, with a reason.',
   'c.roundsounds.a': 'Asked if the door is open: this reply says it is not.',
   'c.pbgk.a': 'Asked how you are: an answer, and how you feel.',
+  'c.vowels.a': 'Asked what is for lunch: the dish, in a few words.',
   'c.details.a': 'Asked for a last name: this reply gives it and offers to spell it.',
   'c.dates.a': 'Asked for the date: this reply gives the day and the date.',
   'c.permit.a': 'A no is fine with a reason. Offering another day helps.',
@@ -268,6 +269,9 @@ const reasons: Record<string, string> = {
   'c.breaks.a': 'Asked about the lunch break: the time, and how long.',
   'c.wound.a': 'About to faint: let him lie down, and get help.',
   'c.callhelp.a': 'Asked if he responds: no, he does not react.',
+  // "Veiligheid" at five lessons (5 December 2026).
+  'c.lift.a': 'Asked to lift together: yes, and you count to lift at once.',
+  'c.nearmiss.a': 'Asked if anyone is hurt: no, but it was close.',
   'c.vacancy.a': 'Asked why you call: the vacancy, and is it still open?',
   'c.result.a': 'Told no: a calm reply, and you ask why.',
   'c.residence.a': 'Told the permit almost expired: you apply right away.',
@@ -295,6 +299,7 @@ const reasons: Record<string, string> = {
   'c.substances.a': 'Asked if it is toxic: you do not guess, you look it up.',
   'c.firefight.a': 'Told there is a fire: it is small, so you get the extinguisher.',
   'c.permitwork.a': 'Asked who stays outside: you, and your task.',
+  'c.height.a': 'Asked to hold the ladder: yes, and until when.',
   'c.vog.a': 'Asked about your VOG: not yet, and what you are waiting for.',
   // "Operator in de procesindustrie" (u.process, 23 November 2026).
   'c.plantround.a': 'Asked about the alarm: what is too high, and where.',

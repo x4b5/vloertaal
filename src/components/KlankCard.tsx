@@ -8,6 +8,7 @@ import { klankHowId, partLetters, wordSegments, type Klank } from '../content/kl
 import { Bi } from './Bi';
 import { Mouth, MouthAnimation, useMouthMotion } from './Mouth';
 import { MouthSide } from './MouthSide';
+import { KlankCues } from './KlankCues';
 import { PlayName, SpeakButton } from './SpeakButton';
 import { useVoices } from './useVoices';
 import { useSpeakSpeed } from './useSpeakSpeed';
@@ -124,6 +125,8 @@ export function KlankCard({ klank, lang, deviceSound = false, compact = false, o
     onHeard?.();
   };
   const rtl = lang?.dir === 'rtl';
+  /** The mouth stands still in the sound's position (not playing, not following the word slider). */
+  const still = !motion.playing && at === null;
   const how = klankText(klank, lang);
   const spoken = klank.also ? `${klank.letters}, ${klank.also}` : klank.letters;
   const scrubTo = (v: number) => {
@@ -143,8 +146,9 @@ export function KlankCard({ klank, lang, deviceSound = false, compact = false, o
         <KlankLetters klank={klank} />
         {/* The mouth from the front and, beside it, cut through from the side: what the tongue does. Both move together. */}
         <span className="klank-views">
-          <MouthAnimation klank={klank} motion={motion} size={compact ? 124 : 152} />
-          <MouthSide pose={motion.pose} size={compact ? 124 : 152} />
+          {/* At rest, the marks of what the tiles below say: arrows at the lips, a dot on the tongue. */}
+          <MouthAnimation klank={klank} motion={motion} size={compact ? 124 : 152} mark={still} />
+          <MouthSide pose={motion.pose} size={compact ? 124 : 152} mark={still} />
         </span>
       </button>
       {!compact && (
@@ -164,6 +168,8 @@ export function KlankCard({ klank, lang, deviceSound = false, compact = false, o
         </label>
       )}
       <GlideSteps klank={klank} size={compact ? 56 : 72} />
+      {/* What to look at: the mouth, the lips, the tongue and the length (src/content/klankCues.ts). */}
+      <KlankCues klank={klank} lang={lang} />
       {/* The English alone (no translation yet) keeps its own direction in a right-to-left page. */}
       <p className="klank-how" dir={how.help ? undefined : 'ltr'}><Bi text={how} /></p>
       <div className="klank-word" dir="ltr">

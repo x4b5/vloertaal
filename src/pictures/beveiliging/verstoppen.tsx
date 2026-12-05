@@ -24,7 +24,8 @@ export default {
         <rect x="28" y="58" width="12" height="9" rx="2" fill={PAL.greenShade} />
         <path d="M18 64Q14 78 22 90" stroke={PAL.green} strokeWidth="10" strokeLinecap="round" fill="none" />
         <Shine d="M20 58Q22 50 30 47" width={3} opacity={0.45} />
-        <Hand pose="fist" x={72} y={22} rotate={150} scale={0.6} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
+        {/* The hand has the jacket by its corner, between thumb and index finger (the pinch pose of 5 December 2026) */}
+        <Hand pose="pinch" x={94.3} y={27} rotate={-143} scale={0.62} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
       </Move>
       {/* The basket's front */}
       <Shade color={PAL.redShade} opacity={1} at={[106, 84, 16, 30]}>

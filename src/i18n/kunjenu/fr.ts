@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Je peux répéter des phrases courtes avec des sons difficiles.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Je peux comprendre un avertissement comme “Pas op!”.", // nieuw, nalezen // nagelezen AI 31 okt
     'kjn.u.safety.2': "Je peux dire que je n’ai pas encore appris quelque chose.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Je peux demander de l’aide quand quelque chose est trop lourd.", // nieuw, nalezen
     'kjn.u.emergency.1': "Je peux demander où se trouve l’extincteur.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Je peux signaler un accident.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Je peux dire quelle expérience j’ai.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -178,6 +180,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "Je peux reconnaître quelques mots sur les panneaux de sécurité et le feu.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Je peux demander si un produit est toxique.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "Je peux demander à un collègue de tenir l’échelle.", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Je peux dire que la pression est trop haute.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Je peux dire à la transmission ce qui s’est passé.", // nieuw, nalezen // nagelezen AI 28 nov

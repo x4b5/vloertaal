@@ -137,16 +137,15 @@ export default {
   // "help": Jada calls for help — both arms up, waving her hands, mouth open in a shout
   'w.help': () => (
     <g>
+      {/* Arms raised high in a V: the kit's open hands in their sleeves (5 December 2026), about as
+          long as her face, the sleeves running down behind her shoulders */}
+      <Hand pose="open" x={25} y={60} rotate={-16} scale={0.6} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={78} />
+      <Hand pose="open" x={95} y={60} rotate={16} scale={0.6} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={78} mirror />
       <Bust who="jada" x={60} y={124} scale={0.62} expr="thinking" />
       {/* Mouth a little open: calling out */}
       <g transform="translate(60 124) scale(0.62) translate(-60 -134)">
         <ellipse cx="60" cy="76.6" rx="3.4" ry="2.4" fill="#5a2a24" />
       </g>
-      {/* Arms raised high in a V */}
-      <path d="M38 104Q26 86 24 58M82 104Q94 86 96 58" fill="none" stroke="#f0bb22" strokeWidth="9" strokeLinecap="round" />
-      <path d="M88 100Q95 86 96 62" fill="none" stroke="#cc9914" strokeWidth="3.5" strokeLinecap="round" opacity=".6" />
-      <Hand pose="open" x={24} y={58} rotate={-16} scale={0.74} skin={SKIN.jada} />
-      <Hand pose="open" x={96} y={58} rotate={16} scale={0.74} skin={SKIN.jada} mirror />
       {/* Waving / shouting lines */}
       <Motion x={14} y={26} dir={-150} spread={70} n={3} len={7} gap={5} color={PAL.red} width={3.4} />
       <Motion x={106} y={26} dir={-30} spread={70} n={3} len={7} gap={5} color={PAL.red} width={3.4} />

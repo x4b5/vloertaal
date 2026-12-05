@@ -1,10 +1,10 @@
 import type { JSX } from 'react';
 import { Hand, Ground, Move, PAL, SKIN, Shine, r1 } from '../kit';
 
-/** Where a pointing hand's wrist goes so that its fingertip lands on (tx, ty). */
+/** Where a pressing hand's wrist goes (kit `Hand pose="press"`) so that its fingertip lands on (tx, ty). */
 const wrist = (tx: number, ty: number, rot: number, s: number): [number, number] => {
   const a = (rot * Math.PI) / 180;
-  const [fx, fy] = [-8 * s, -48 * s];
+  const [fx, fy] = [-5.2 * s, -46 * s];
   return [r1(tx - (fx * Math.cos(a) - fy * Math.sin(a))), r1(ty - (fx * Math.sin(a) + fy * Math.cos(a)))];
 };
 
@@ -13,7 +13,7 @@ export default {
   // square on it), not the red emergency stop; a hand comes from above and presses it with one finger. Next
   // to it a small green lamp that is still on. On the intro card the finger comes down to the button (once).
   'w.stilzetten': () => {
-    const [wx, wy] = wrist(56, 72, 160, 0.82);
+    const [wx, wy] = wrist(56, 74, 160, 0.82);
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={60} cy={105} rx={44} ry={3.5} />
@@ -30,9 +30,9 @@ export default {
         {/* A small lamp */}
         <circle cx="86" cy="58" r="6" fill={PAL.slateDark} />
         <circle cx="86" cy="58" r="4" fill={PAL.leaf} />
-        {/* The hand, from above */}
+        {/* The hand, from above: the index finger on the button, seen from the side (5 December 2026, pose "press") */}
         <Move kind="from" dy={-24} once>
-          <Hand pose="point" x={wx} y={wy} rotate={160} scale={0.82} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+          <Hand pose="press" x={wx} y={wy} rotate={160} scale={0.82} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
         </Move>
       </g>
     );

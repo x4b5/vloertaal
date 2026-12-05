@@ -349,11 +349,12 @@ export default {
   'w.solliciteren': () => (
     <g>
       <Move kind="from" dx={-16} dy={26} once>
-        <Hand pose="hold" x={34} y={120} rotate={14} scale={0.66} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
         <CvSheet x={20} y={32} w={44} h={58} who="amina" rot={-8} id="g10-sol-cv" />
-        <rect x="31" y="84" width="9" height="18" rx="4.5" fill={SKIN.amina[0]} transform="rotate(24 35 93)" />
+        {/* Her hand holds the sheet by its lower edge, between thumb and finger (hands of 5 December 2026) */}
+        <Hand pose="pinch" x={28.2} y={115.8} rotate={8} scale={0.7} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
       </Move>
-      <Hand pose="open" x={94} y={118} rotate={-34} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
+      {/* His flat hand, palm up, ready to take it */}
+      <Hand pose="side" x={104} y={114} rotate={-52} scale={0.72} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={40} />
       <CurveArrow from={[64, 24]} to={[98, 52]} bend={14} color={PAL.sky} width={6} head={11} />
     </g>
   ),
@@ -413,7 +414,8 @@ export default {
           <Phone x={54} y={54} w={16} h={30} />
         </g>
       </Move>
-      <Hand pose="hold" x={64} y={112} rotate={-8} scale={0.5} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+      {/* His hand round the lower half of the phone (the hold pose, the phone over its gap) */}
+      <Hand pose="hold" x={63} y={95} rotate={14} scale={0.5} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
       <Bubble x={60} y={6} w={52} h={54} tail="left">
         <Calendar x={70} y={17} w={32} h={38} mark={6} />
       </Bubble>
@@ -474,7 +476,8 @@ export default {
       <rect x="4" y="80" width="112" height="3" rx="1.5" fill="#f0c48a" />
       <Move kind="from" dx={-6} dy={-24} once>
         <Pen x={62} y={58} angle={58} len={40} />
-        <Hand pose="hold" x={86} y={112} rotate={-28} scale={0.62} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+        {/* The pen between thumb and index finger (hands of 5 December 2026) */}
+        <Hand pose="pinch" x={64.6} y={98.1} rotate={-4} scale={0.75} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       </Move>
     </g>
   ),
@@ -544,8 +547,9 @@ export default {
       <Ground cx={78} cy={106} rx={30} ry={4} />
       <House x={82} y={106} s={1.02} />
       <Bust who="henk" x={40} y={122} scale={0.62} expr="pleased" />
-      <Keys x={70} y={50} s={0.9} />
-      <Hand pose="hold" x={70} y={92} scale={0.55} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      {/* He holds the ring up between thumb and finger; the keys hang behind his hand */}
+      <Keys x={72} y={58} s={1} />
+      <Hand pose="pinch" x={62.8} y={72.7} rotate={10} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={80} />
     </g>
   ),
 
@@ -565,7 +569,8 @@ export default {
       <Hand pose="open" x={30} y={118} rotate={32} scale={0.72} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
       <Move kind="from" dx={-30} dy={24} once>
         <Passport cx={78} cy={52} s={0.48} rot={12} />
-        <Hand pose="hold" x={116} y={58} rotate={-80} scale={0.72} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} />
+        {/* His hand has the passport by its edge, thumb on top */}
+        <Hand pose="pinch" x={115.8} y={66.7} rotate={-78} scale={0.72} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} />
       </Move>
       <Move kind="show">
         <Motion x={58} y={52} dir={180} spread={50} n={3} len={8} gap={4} color={PAL.line} width={3.4} />
@@ -671,11 +676,12 @@ export default {
       <JobCard x={62} y={16} icon="box" rot={-3} />
       <JobCard x={84} y={34} icon="hat" rot={4} />
       <Bust who="amina" x={37.6} y={122} scale={0.6} expr="thinking" />
-      <path d="M66 86L76 72" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
+      <path d="M61 93L76 72" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
       <circle cx="84" cy="58" r="16" fill={TINT} opacity=".55" />
       <circle cx="84" cy="58" r="16" fill="none" stroke={PAL.slate} strokeWidth="5" />
       <Shine d="M75 52A10 10 0 0 1 80 47" width={3} opacity={0.8} />
-      <Hand pose="hold" x={66} y={112} rotate={20} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* Her fist round the handle (the grip pose) */}
+      <Hand pose="grip" x={75.4} y={86.5} rotate={-54.5} scale={0.52} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 

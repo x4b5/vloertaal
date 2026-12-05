@@ -37,9 +37,10 @@ export default {
       <path d="M95 94H102L104 104H97Z" fill={PAL.slateDark} />
       <rect x="78" y="86" width="26" height="9" rx="1.6" fill={PAL.wood} />
       <rect x="97" y="86" width="7" height="9" rx="1.6" fill={PAL.woodShade} />
-      <path d="M99 87L108 70" stroke={PAL.wood} strokeWidth="6" />
+      <path d="M99 87L109 68" stroke={PAL.wood} strokeWidth="6" />
       <Shine d="M81 88.6H91" width={2} opacity={0.5} />
-      <Hand pose="hold" x={116} y={56} rotate={-152} scale={0.42} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* The fist round the handle (5 December 2026, pose "grip"), the arm off to the right */}
+      <Hand pose="grip" x={113.9} y={77.7} rotate={-62} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={20} />
       <Motion x={108} y={98} dir={0} spread={30} n={2} len={5} gap={1} />
     </g>
   ),

@@ -3104,6 +3104,129 @@ ______________________________________________________________
 
 ---
 
+### c.lift — Too heavy? Ask for help (nieuw, 5 december 2026)
+
+*Unit „Veiligheid”, les „Lifting safely” (`l.lift`)*
+
+**Samenvatting (NL):** Verkeerd tillen is een veelvoorkomende oorzaak van rugklachten op het werk. Buig door je knieën, houd je rug recht en de last dicht bij je. Draai niet met je rug: draai met je voeten. Er is geen gewicht dat altijd veilig is: ook een lichte doos kan je rug pijn doen als je hem vaak tilt. Te zwaar of te groot? Gebruik een kar of een ander hulpmiddel, of til samen. Het bedrijf waar je werkt moet je hulpmiddelen geven en uitleggen hoe je tilt.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Lifting the wrong way is a common cause of back pain at work. Bend your knees, keep your back straight and the load close to you. Do not twist: turn with your feet. There is no weight that is always safe: also a light box can hurt your back when you lift it often. Too heavy or too big? Use a trolley or another aid, or lift it together. The company where you work must give you aids and explain how to lift.
+>
+> *(geen slotregel)*
+
+**Grondslag (onze lezing):** Arbobesluit art. 5.2 en 5.3 (fysieke belasting): de werkgever beoordeelt de risico's van handmatig tillen, beperkt die door organisatorische maatregelen en geschikte hulpmiddelen, en geeft de werknemers voorlichting en onderricht over de juiste manier van tillen (art. 5.4); art. 8 Arbowet (voorlichting en onderricht). De wet noemt geen maximumgewicht; de vaak genoemde „23 kilo” komt uit de NIOSH-methode, een rekenmodel en geen grens in de wet (arboportaal.nl „Fysieke belasting”). Voor een uitzendkracht geldt het inlenende bedrijf als werkgever voor de Arbowet (art. 1 lid 2 Arbowet), daarom „the company where you work”, zoals in `c.notyet`. België: Codex over het welzijn op het werk, boek VIII titel 3 (manueel hanteren van lasten): ook daar hulpmiddelen en opleiding, en geen vast maximumgewicht; daarom geen slotregel.
+
+**Zeg het zo (Nederlands):** „Dit is te zwaar voor mij alleen. Wie helpt even?” — *This is too heavy for me alone. Who can help for a moment?*
+
+**Situatie in de les:** A heavy box must go onto a high shelf. You are in a hurry, and nobody is near. What do you do?  
+**Goede antwoord:** Wait for a colleague to lift it with you.  
+**Uitleg na het antwoord (`c.lift.w`):** One bad lift can hurt your back for weeks. Waiting a minute for help is faster than being off sick.
+
+**Uitleg bij het gesprekje (`c.lift.a.why`):** „Tillen we hem samen?” → „Ja. Op drie tillen we tegelijk.”: Asked to lift together: yes, and you count to lift at once.
+
+**⚠ Getallen en termijnen:** geen (bewust geen kilo's).
+
+**Onze eigen vraag hierbij:**
+- Klopt „There is no weight that is always safe” als eenvoudige weergave van de Nederlandse en de Belgische regels (geen wettelijk maximum)?
+- Is „The company where you work must give you aids and explain how to lift” een juiste lezing van art. 5.3 en 5.4 Arbobesluit, ook voor een uitzendkracht?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.nearmiss — Reporting is not telling on someone (nieuw, 5 december 2026)
+
+*Unit „Veiligheid”, les „Warn and report” (`l.nearmiss`)*
+
+**Samenvatting (NL):** Veel bedrijven willen horen over elk bijna-ongeluk: als het bijna misging, maar niemand gewond raakte. Je zegt het tegen je leidinggevende, of vult een formulier of een app in. Het gaat niet om schuld. Het bedrijf wil weten wat er mis kan gaan, zodat het dat kan oplossen voordat iemand gewond raakt. Waarschuw eerst de mensen in de buurt. Meld het daarna.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Many companies want to hear about every near-accident: when it almost went wrong, but nobody was hurt. You tell your supervisor, or fill in a form or an app. It is not about blame. The company wants to know what can go wrong, so it can fix it before someone gets hurt. First warn the people nearby. Then report it.
+>
+> *(geen slotregel)*
+
+**Grondslag (onze lezing):** Geen meldplicht voor de werknemer in de wet; de tip zegt daarom „many companies want to hear”. Bedrijven registreren bijna-ongevallen voor de risico-inventarisatie en -evaluatie (RI&E, art. 5 Arbowet) en in de VCA-systematiek (melden en onderzoeken van incidenten en bijna-incidenten). Art. 11 Arbowet: de werknemer is verplicht gevaar dat hij ziet direct te melden aan de werkgever of de deskundige (onderdeel f: „direct melden van gevaren”). Dat past bij „First warn the people nearby. Then report it.” Benadeling om een melding is niet toegestaan (art. 13 lid 7 Arbowet voor preventiemedewerkers; algemener goed werkgeverschap, BW 7:611): de tip belooft dat bewust niet en zegt alleen „It is not about blame”. België: Welzijnswet van 4 augustus 1996, art. 6 (5°): de werknemer meldt de werkgever en de preventieadviseur onmiddellijk elke situatie die een ernstig en onmiddellijk gevaar kan zijn (nakijken); daarom geen slotregel. De bestaande tip `c.unsafe` (les `l.danger`) zegt al dat je bijna-ongevallen meldt en dat de werkgever je daarvoor niet mag straffen.
+
+**Zeg het zo (Nederlands):** „Waar kan ik een bijna-ongeluk melden?” — *Where can I report a near-accident?*
+
+**Situatie in de les:** A colleague trips over a cord and almost falls. He laughs: "Niks aan de hand." What do you do?  
+**Goede antwoord:** Put the cord away, and tell your supervisor.  
+**Uitleg na het antwoord (`c.nearmiss.w`):** Next time someone can really fall. The report is about the cord, not about your colleague: so the company can make it safe.
+
+**Uitleg bij het gesprekje (`c.nearmiss.a.why`):** „Is er iemand gewond?” → „Nee, maar het was bijna mis.”: Asked if anyone is hurt: no, but it was close.
+
+**⚠ Getallen en termijnen:** geen.
+
+**Onze eigen vraag hierbij:**
+- Is „It is not about blame” eerlijk genoeg, of moet de tip ook zeggen dat de werkgever je voor een melding niet mag straffen (zoals `c.unsafe`)?
+- Is art. 6 van de Belgische Welzijnswet het juiste artikel voor het melden van gevaar door de werknemer?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.height — A ladder is for a short job (nieuw, 5 december 2026)
+
+*Unit „Veiligheid op het werk”, les „Working at height” (`l.height`)*
+
+**Samenvatting (NL):** Vallen van hoogte is een van de meest voorkomende oorzaken van ernstige ongelukken op het werk. Een ladder is voor kort, licht werk. Voor langer werk geeft het bedrijf je een steiger of een hoogwerker. Zet de ladder op een vlakke, stevige vloer. Wiebelt hij? Vraag een collega hem vast te houden. Klim met je gezicht naar de ladder, en houd drie steunpunten: twee voeten en een hand, of twee handen en een voet. Sta niet op de bovenste treden. Bij een rand waar je af kunt vallen moet een leuning zijn, of draag je valbeveiliging. Voelt het onveilig? Zeg het voordat je naar boven gaat.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Falling from a height is one of the most common causes of serious accidents at work. A ladder is for short, light work. For longer work, the company gives you a scaffold or an aerial work platform (hoogwerker). Put the ladder on a flat, firm floor. Does it wobble? Ask a colleague to hold it. Climb with your face to the ladder, and keep three points of contact: two feet and one hand, or two hands and one foot. Do not stand on the top steps. Near an edge where you can fall, there must be a railing, or you wear fall protection. Does it feel unsafe? Say so before you go up.
+>
+> *Rules differ per company: ask your supervisor what the rules are where you work.*
+
+**Grondslag (onze lezing):** Vallen van hoogte hoort bij de meest voorkomende oorzaken van ernstige en dodelijke arbeidsongevallen (Nederlandse Arbeidsinspectie, „Valgevaar” en de jaarlijkse ongevallencijfers; daarom „one of”). Ladders en trappen als werkplek op hoogte alleen als veiliger arbeidsmiddelen niet gerechtvaardigd zijn wegens het geringe risico en de korte duur (Arbobesluit art. 7.23 en 7.23a, afdeling „tijdelijke werkzaamheden op hoogte”, uit richtlijn 2009/104/EG bijlage II punt 4; artikelnummers nakijken). Maatregelen tegen vallen bij een rand: eerst collectief (een leuning, een hekwerk), anders persoonlijk (valbeveiliging) (Arbobesluit art. 3.16; in Nederland vanaf 2,5 meter en altijd boven water of gevaarlijke stoffen; de tip noemt bewust geen hoogte). Drie steunpunten, met je gezicht naar de ladder, niet op de bovenste treden: geen wetsartikel, goede praktijk (Arbocatalogi, gebruiksaanwijzing volgens NEN-EN 131, VCA-examenstof „werken op hoogte”); de tip noemt bewust geen aantal treden. Onveilig? Zeg het: Arbowet art. 11 (gevaar melden) en art. 29 (werk stilleggen bij ernstig gevaar). België: Codex over het welzijn op het werk, boek IV titel 5 (arbeidsmiddelen voor tijdelijke werkzaamheden op hoogte): dezelfde regel voor ladders, zonder vaste hoogte voor valbeveiliging; daarom de huisregelregel en geen getal.
+
+**Zeg het zo (Nederlands):** „Wie houdt de ladder vast?” — *Who will hold the ladder?*
+
+**Situatie in de les:** You must work high up on a wall for two hours. There is only a ladder. What do you do?  
+**Goede antwoord:** Ask for a scaffold or an aerial work platform.  
+**Uitleg na het antwoord (`c.height.w`):** A ladder is for a short, light job. Two hours on a ladder makes you tired, and tired people fall. A scaffold or an aerial work platform is safer.
+
+**Uitleg bij het gesprekje (`c.height.a.why`):** „De ladder wiebelt. Houd je hem even vast?” → „Ja. Ik blijf staan tot je beneden bent.”: Asked to hold the ladder: yes, and until when.
+
+**⚠ Getallen en termijnen:** geen (bewust geen 2,5 meter en geen aantal treden).
+
+**Onze eigen vraag hierbij:**
+- Is „A ladder is for short, light work. For longer work, the company gives you a scaffold or an aerial work platform” een juiste eenvoudige lezing van art. 7.23/7.23a Arbobesluit (en van boek IV titel 5 van de Belgische codex)?
+- Is „Near an edge where you can fall, there must be a railing, or you wear fall protection” zonder hoogte (2,5 meter) eerlijk genoeg, of moet de hoogte erbij?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
 ## Werkregels: gewijzigde beweringen (17 oktober 2026)
 
 De track **Werkregels** is voor mensen die al Nederlands spreken. De teksten staan alleen in het

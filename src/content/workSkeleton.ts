@@ -387,6 +387,7 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.substances", title: "Hazardous substances" },
       { id: "l.firefight", title: "Fire" },
       { id: "l.permitwork", title: "Permits, confined spaces and lifting" },
+      { id: "l.height", title: "Working at height" },
   ] },
   { id: "u.process", title: "Operator in the process industry", titleNl: "Operator in de procesindustrie", emoji: "🏭", color: "#5b6770", lessons: [
       { id: "l.plantround", title: "The round and the control room" },

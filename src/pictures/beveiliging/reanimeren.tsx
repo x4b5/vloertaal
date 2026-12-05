@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../../components/Characters';
-import { Ground, Motion, Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "reanimeren": to do CPR (to press on the chest to save a life) — Henk lies on his back on the floor
@@ -9,7 +9,6 @@ export default {
   // On the intro card Bram's upper body pushes down onto the chest: three rounds (the pressing is done
   // over and over).
   'w.reanimeren': () => {
-    const [s, sh] = SKIN.bram;
     return (
       <g strokeLinejoin="round">
         <Ground cx={62} cy={104} rx={52} ry={4} />
@@ -24,9 +23,10 @@ export default {
           </g>
           <path d="M51 48L60 72M75 48L66 72" stroke={PAL.blue} strokeWidth="9" strokeLinecap="round" />
           <path d="M75 48L66 72" stroke={PAL.blueShade} strokeWidth="9" strokeLinecap="round" />
-          <rect x="50" y="70" width="26" height="7" rx="3.5" fill={s} />
-          <rect x="48" y="75" width="26" height="6" rx="3" fill={s} />
-          <path d="M54 73.5H66" stroke={sh} strokeWidth="1.4" strokeLinecap="round" />
+          {/* His two flat hands, one on the other, palm down on the chest (hands of 5 December 2026,
+              pose "side"): the left one under, fingers to the right, the right one over it */}
+          <Hand pose="side" x={53} y={76} rotate={90} scale={0.44} skin={SKIN.bram} />
+          <Hand pose="side" x={73} y={73} rotate={-90} scale={0.44} skin={SKIN.bram} mirror />
         </Move>
         {/* Henk's legs, toes up */}
         <rect x="82" y="86" width="26" height="15" rx="7" fill={PAL.navy} />

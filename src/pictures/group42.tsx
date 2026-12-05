@@ -121,7 +121,8 @@ export default {
       <rect x="80" y="77" width="24" height="31" rx="1.6" fill={PAL.white} />
       <rect x="85.5" y="70" width="13" height="7.5" rx="2.4" fill={PAL.steel} />
       <path d="M85 86H99M85 93H99M85 100H94" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-      <Hand pose="hold" x={93} y={128} rotate={-4} scale={0.52} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* Her hand holds the board by its edge, between finger and thumb (5 December 2026, pose "pinch") */}
+      <Hand pose="pinch" x={75.3} y={121.8} rotate={-4} scale={0.58} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

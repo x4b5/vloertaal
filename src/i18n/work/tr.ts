@@ -4901,6 +4901,27 @@ const t: CultureTranslation = {
     'c.permitwork.o2': "Ona yardım etmek için hızla içeri tırmanırsın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.o3': "Birkaç dakika beklersin, sonra bakarsın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.w': "İş arkadaşına zarar veren gaz sana da zarar verebilir. Tanklardaki kurbanların birçoğu yardıma koşan kişilerdi. Alarmdan sonra koruyucu donanımla yardım gelir.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'l.height': "Yüksekte çalışma", // nieuw, nalezen
+    'w.klimmen': "tırmanmak (merdivene ya da iskeleye)", // nieuw, nalezen
+    'w.trede': "basamak (merdivende üstüne bastığın yer)", // nieuw, nalezen
+    'w.leuning': "korkuluk (tutunursun, düşmeni de önler)", // nieuw, nalezen
+    'w.wiebelen': "sallanmak (hareket ediyor, sağlam durmuyor)", // nieuw, nalezen
+    'w.rand': "kenar (çatının, katın ya da deliğin: oradan düşebilirsin)", // nieuw, nalezen
+    'w.hoogwerker': "yükseltici platform (seni sepetle yukarı kaldıran makine)", // nieuw, nalezen
+    's.height.1': "En üst basamakta durma.", // nieuw, nalezen
+    's.height.2': "Burada korkuluk yok. Kenardan uzak dur.", // nieuw, nalezen
+    's.height.3': "Bu iş uzun sürüyor. Yükseltici platformu alıyoruz.", // nieuw, nalezen
+    'c.height.q': "Merdiven sallanıyor. Biraz tutar mısın?", // nieuw, nalezen
+    'c.height.a': "Evet. Sen aşağı inene kadar burada dururum.", // nieuw, nalezen
+    'c.height': "Merdiven kısa işler içindir", // nieuw, nalezen
+    'c.height.b': "Yüksekten düşmek, işteki ağır kazaların en sık nedenlerinden biridir. Merdiven kısa ve hafif işler içindir. Daha uzun işler için şirket sana bir iskele ya da yükseltici platform (hoogwerker) verir. Merdiveni düz ve sağlam bir zemine koy. Sallanıyor mu? Bir iş arkadaşından tutmasını iste. Yüzün merdivene dönük tırman ve üç nokta temasını koru: iki ayak ve bir el ya da iki el ve bir ayak. En üst basamaklarda durma. Düşebileceğin bir kenarın yakınında korkuluk olmalı ya da düşme koruması takarsın. Güvensiz mi geliyor? Yukarı çıkmadan önce bunu söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.height.p': "Merdiveni kim tutacak?", // nieuw, nalezen
+    'c.height.s': "İki saat boyunca bir duvarda yüksekte çalışman gerekiyor. Sadece bir merdiven var. Ne yaparsın?", // nieuw, nalezen
+    'c.height.o1': "İskele ya da yükseltici platform istersin.", // nieuw, nalezen
+    'c.height.o2': "Merdiveni alırsın: daha hızlı.", // nieuw, nalezen
+    'c.height.o3': "Daha yükseğe ulaşmak için merdiveni bir masanın üstüne koyarsın.", // nieuw, nalezen
+    'c.height.w': "Merdiven kısa ve hafif bir iş içindir. Merdivende iki saat seni yorar ve yorgun insanlar düşer. İskele ya da yükseltici platform daha güvenlidir.", // nieuw, nalezen
     // "Operator in de procesindustrie", the fourth own unit of Productie (23 November 2026).
     'u.process': "Proses endüstrisinde operatör", // nieuw, nalezen // nagelezen AI 28 nov
     'l.plantround': "Tur ve kontrol odası", // nieuw, nalezen // nagelezen AI 28 nov

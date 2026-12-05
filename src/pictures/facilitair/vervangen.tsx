@@ -30,9 +30,10 @@ export default {
       </Move>
       {/* The new bulb, held from below, comes up into the socket */}
       <Move kind="then" dy={30}>
+        {/* The hand cups the globe from below: its fingers go up behind the bulb (5 December 2026) */}
+        <Hand pose="open" x={68} y={104} scale={0.86} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
         {bulb(68, 58, PAL.yellow, PAL.yellowShade, PAL.steel)}
         <Shine d="M58 50Q57 58 61 64" color={PAL.yellowShine} width={3.4} opacity={0.9} />
-        <Hand pose="open" x={70} y={112} scale={0.8} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
       </Move>
     </g>
   ),

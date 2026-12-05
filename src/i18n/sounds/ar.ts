@@ -44,6 +44,20 @@ const t: CultureTranslation = {
     'c.pbgk.q': 'كيف حالك؟',
     'c.pbgk.a': 'بخير، لكنني أشعر بالبرد.',
     'c.pbgk.a.why': 'السؤال عن الحال: جواب، ثم وصف الشعور.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
+    // The fourth lesson (5 December 2026): l.vowels.
+    'l.vowels': "i أو ie، o أو oo، e أو ee", // nieuw, nalezen
+    'w.kl.vis': "السمكة", // nieuw, nalezen
+    'w.kl.vies': "وسخ، متّسخ", // nieuw, nalezen
+    'w.kl.rok': "التنورة", // nieuw, nalezen
+    'w.kl.rook': "الدخان", // nieuw, nalezen
+    'w.kl.pen': "القلم", // nieuw, nalezen
+    'w.kl.peen': "الجزرة", // nieuw, nalezen
+    's.vowels.1': { m: "اغسل يديك. إنهما متّسختان.", f: "اغسلي يديكِ. إنهما متّسختان.", x: "يُرجى غسل اليدين. إنهما متّسختان." }, // nieuw, nalezen
+    's.vowels.2': "أرى دخاناً قرب الآلة.", // nieuw, nalezen
+    's.vowels.3': { m: "هل عندكَ قلم لي؟", f: "هل عندكِ قلم لي؟", x: "هل يوجد قلم لي؟" }, // nieuw, nalezen
+    'c.vowels.q': "ماذا سنأكل اليوم؟", // nieuw, nalezen
+    'c.vowels.a': "سمك مع جزر وبطاطا.", // nieuw, nalezen
+    'c.vowels.a.why': "السؤال عن طعام الغداء: الطبق، بكلمات قليلة.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'الفم مفتوح، أقلّ قليلًا من «aa». اللسان إلى الخلف. الصوت قصير.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'الفم مفتوح على وسعه. الشفتان مرتخيتان. اللسان منخفض ومسطّح.', // nieuw, nalezen // nagelezen AI 28 nov

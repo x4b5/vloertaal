@@ -1,17 +1,10 @@
 import { useId, type JSX } from 'react';
-import { CastHead } from '../components/Characters';
 import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
+import { Pose } from './poses';
 
 /** Word pictures, group 7 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-type V = [number, number];
-
-/** A thick round-capped line from a to b (a limb, a tube). */
-function Capsule({ a, b, w, fill }: { a: V; b: V; w: number; fill: string }) {
-  return <path d={`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`} stroke={fill} strokeWidth={w} strokeLinecap="round" />;
-}
 
 /** A gear wheel centred on (cx, cy): `n` square teeth, a hub hole. */
 function Gear({ cx, cy, r, n = 8, color = PAL.yellow, shade = PAL.yellowShade, hole = PAL.slate }: {
@@ -80,17 +73,6 @@ function Machine({ fault = false, run = false }: { fault?: boolean; run?: boolea
       <rect x="72" y="84" width="26" height="4" rx="2" fill={PAL.paperShade} />
       <circle cx="85" cy="56" r="6" fill={PAL.leaf} />
       <circle cx="85" cy="74" r="6" fill={PAL.red} />
-    </g>
-  );
-}
-
-/** The cast's head in its 120 x 140 box, neck base placed at (x, y), turned by `rot`. */
-function Head({ who, x, y, s, rot = 0, expr = 'disappointed' as const }: {
-  who: 'bram' | 'jada' | 'amina' | 'henk'; x: number; y: number; s: number; rot?: number; expr?: 'disappointed' | 'neutral' | 'thinking';
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s}) translate(-60 -92)`}>
-      <CastHead who={who} expr={expr} />
     </g>
   );
 }
@@ -289,45 +271,24 @@ export default {
   // "Beweging", second round, 5 November 2026) he drops in from above, still nearly upright, and
   // tips over backwards as he falls (drop and tip: one fall, speeding up); then the lines come.
   // On the intro card it plays once and slowly (it happens once: one fall).
-  'w.vallen': () => {
-    const vest = PAL.orange;
-    const leg = '#2d4f78';
-    const sk = SKIN.bram;
-    return (
-      <g>
-        <Ground cx={58} cy={106} rx={30} ry={4} />
-        <Move kind="show" once>
-          <path d="M44 12V22M58 8V20M72 10V22" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" opacity=".75" />
+  'w.vallen': () => (
+    <g>
+      <Ground cx={58} cy={106} rx={30} ry={4} />
+      <Move kind="show" once>
+        <path d="M78 16V28M90 12V26M102 16V28" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" opacity=".75" />
+      </Move>
+      <Move kind="drop" dy={-44}>
+        <Move kind="tip" turn={50} at={[62, 62]}>
+          {/* Bram tipped over backwards, legs kicked up, arms flung up (the posed figure of ./poses.tsx) */}
+          <Pose who="bram" x={62} y={62} s={1.12} lean={-58} emotion="afraid" gaze={[0, -1]}
+            near={[[16, -10], [30, -6.4]]} far={[[14, 5], [23.4, 18]]}
+            nearFoot={-66} farFoot={-40}
+            nearArm={[[-5, -36], [7, -40.6]]} farArm={[[-36, -22], [-39, -35]]}
+          />
         </Move>
-        <Move kind="drop" dy={-44}>
-          <Move kind="tip" turn={50} at={[62, 62]}>
-            {/* Legs (kicked up to the right) */}
-            <Capsule a={[70, 66]} b={[90, 50]} w={11} fill={leg} />
-            <Capsule a={[90, 50]} b={[100, 32]} w={11} fill={leg} />
-            <Capsule a={[66, 70]} b={[90, 66]} w={11} fill={leg} />
-            <Capsule a={[90, 66]} b={[104, 52]} w={11} fill={leg} />
-            <ellipse cx="103" cy="28" rx="5" ry="8" fill={PAL.brown} transform="rotate(30 103 28)" />
-            <ellipse cx="107" cy="48" rx="5" ry="8" fill={PAL.brown} transform="rotate(45 107 48)" />
-            {/* Far arm */}
-            <Capsule a={[50, 54]} b={[56, 34]} w={10} fill={PAL.blue} />
-            <Capsule a={[56, 34]} b={[66, 20]} w={10} fill={PAL.blue} />
-            <circle cx="68" cy="17" r="5.5" fill={sk[0]} />
-            {/* Torso: tilted back */}
-            <g transform="rotate(-58 64 68)">
-              <path d="M48 70C46 58 48 46 64 46C80 46 82 58 80 70Q64 76 48 70Z" fill={vest} transform="translate(0 0)" />
-              <rect x="46" y="56" width="36" height="5" fill={PAL.silver} />
-            </g>
-            {/* Head */}
-            <Head who="bram" x={47} y={58} s={0.5} rot={-50} expr="disappointed" />
-            {/* Near arm, flung out */}
-            <Capsule a={[52, 72]} b={[34, 80]} w={10} fill={PAL.blue} />
-            <Capsule a={[34, 80]} b={[20, 70]} w={10} fill={PAL.blue} />
-            <circle cx="17" cy="67" r="5.5" fill={sk[0]} />
-          </Move>
-        </Move>
-      </g>
-    );
-  },
+      </Move>
+    </g>
+  ),
 
   // "de lopende band": the conveyor belt — a long dark belt on rollers and legs, boxes riding
   // on it, motion lines behind them
@@ -446,14 +407,14 @@ export default {
           </Shade>
           <rect x="44" y="40" width="18" height="12" rx="2" fill={PAL.paper} />
         </Move>
+        {/* Hands holding its sides, flat against them, fingers down (the side pose of 5 December 2026), in the box behind its front flap */}
+        <Move kind="from" dy={-26}>
+          <Hand pose="side" x={34} y={26} rotate={180} scale={0.66} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} mirror />
+          <Hand pose="side" x={76} y={26} rotate={180} scale={0.66} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+        </Move>
         {/* Front flap over it */}
         <polygon points={`${x} ${y} ${x + w} ${y} ${x + w - 5} ${y - 13} ${x - 5} ${y - 13}`} fill="#f0c48a" stroke="#f0c48a" strokeWidth="2" />
         <path d={`M${x + 3} ${y + 2.2}H${x + w - 3}`} stroke="#f6d3a2" strokeWidth="2" strokeLinecap="round" />
-        {/* Hands holding its sides */}
-        <Move kind="from" dy={-26}>
-          <Hand pose="open" x={8} y={40} rotate={90} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-          <Hand pose="open" x={102} y={40} rotate={-90} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} mirror />
-        </Move>
       </g>
     );
   },
@@ -512,7 +473,7 @@ export default {
     <g>
       <Bust who="jada" x={44} y={124} scale={0.7} expr="disappointed" />
       <Move kind="from" dy={26} once>
-        <Hand pose="open" x={88} y={112} rotate={6} scale={0.86} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
+        <Hand pose="open" x={88} y={104} rotate={6} scale={0.72} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
       </Move>
       {/* The danger she refuses */}
       <path d="M96 12L110 36H82Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="6" strokeLinejoin="round" />

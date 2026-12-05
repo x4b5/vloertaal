@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Zor sesler içeren kısa cümleleri tekrar edebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "“Pas op!” gibi bir uyarıyı anlayabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Bir şeyi henüz öğrenmediğimi söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Bir şey çok ağır olduğunda yardım isteyebilirim.", // nieuw, nalezen
     'kjn.u.emergency.1': "Yangın söndürücünün nerede olduğunu sorabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Bir kazayı bildirebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Ne tür deneyimim olduğunu anlatabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -178,6 +180,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "Güvenlik işaretleri ve yangınla ilgili bazı kelimeleri tanıyabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Bir ürünün zehirli olup olmadığını sorabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "Bir iş arkadaşımdan merdiveni tutmasını isteyebilirim.", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Basıncın çok yüksek olduğunu söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Devir teslimde ne olduğunu anlatabilirim.", // nieuw, nalezen // nagelezen AI 28 nov

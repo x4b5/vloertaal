@@ -29,6 +29,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Waan ku celin karaa jumlado gaagaaban oo leh codad adag.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Waan fahmi karaa digniin sida “Pas op!”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Waan sheegi karaa inaanan weli wax baran.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Waan weydiisan karaa caawimaad marka wax aad u culus yihiin.", // nieuw, nalezen
     'kjn.u.emergency.1': "Waan weydiin karaa meesha dab-demiyuhu yaal.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Waan sheegi karaa shil dhacay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Waan sheegi karaa waayo-aragnimada aan leeyahay.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -177,6 +179,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "Waan garan karaa erayo ka mid ah calaamadaha badbaadada iyo dabka.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Waan weydiin karaa in alaab sun tahay.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "Waan weydiisan karaa saaxiib shaqo inuu jaranjarada qabto.", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Waan sheegi karaa in cadaadisku xad-dhaafay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Wareejinta waan ka sheegi karaa wixii dhacay.", // nieuw, nalezen // nagelezen AI 28 nov

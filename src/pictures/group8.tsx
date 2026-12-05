@@ -322,12 +322,13 @@ const pictures: Record<string, () => JSX.Element> = {
       </Move>
       {/* Duster: a fan of feathers on the shelf, handle up to the hand */}
       <Move kind="from" dx={-22}>
-      <path d="M74 66L100 36" stroke={PAL.cardDark} strokeWidth="5" strokeLinecap="round" />
+      <path d="M74 66L104 31" stroke={PAL.cardDark} strokeWidth="5" strokeLinecap="round" />
       {[-70, -40, -10, 20, 50].map((a, i) => (
         <ellipse key={a} cx="74" cy="56" rx="6" ry="17" fill={i % 2 ? PAL.purple : PAL.purpleLight} transform={`rotate(${a - 40} 74 68) translate(0 -2)`} />
       ))}
       <circle cx="74" cy="68" r="5" fill={PAL.purpleShade} />
-      <Hand pose="hold" x={112} y={46} rotate={-140} scale={0.55} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+      {/* The kit's gripping hand (5 December 2026) round the handle, the handle showing on both sides */}
+      <Hand pose="grip" x={102.9} y={48.9} rotate={-49} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
       </Move>
     </g>
   ),
@@ -399,7 +400,8 @@ const pictures: Record<string, () => JSX.Element> = {
         </g>
       </Move>
       <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint />
-      <Hand pose="fist" x={84} y={104} rotate={20} scale={0.52} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* Her fingers pinch her nose shut (the kit's pinching hand, 5 December 2026) */}
+      <Hand pose="pinch" x={104.2} y={100.8} rotate={-50} scale={0.46} skin={SKIN.amina} sleeve={[PAL.greenShade, '#2a5e38']} arm={40} mirror />
     </g>
   ),
 
@@ -449,7 +451,8 @@ const pictures: Record<string, () => JSX.Element> = {
       <path d="M78 52Q66 50 48 58Q44 70 48 82Q54 78 58 84Q63 79 68 84Q72 76 76 80Q80 66 78 52Z" fill={PAL.sky} />
       <path d="M78 52Q70 54 66 60Q68 72 68 84Q72 76 76 80Q80 66 78 52Z" fill={PAL.skyShade} />
       <path d="M52 64Q58 62 64 64M52 72Q56 71 62 72" fill="none" stroke={PAL.skyShade} strokeWidth="1.8" strokeLinecap="round" />
-      <Hand pose="hold" x={98} y={70} rotate={-70} scale={0.62} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      {/* The corner between finger and thumb (the kit's pinching hand, 5 December 2026) */}
+      <Hand pose="pinch" x={104.8} y={46.2} rotate={-90} scale={0.75} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       </Move>
       </Move>
       {/* Drips */}
@@ -682,12 +685,13 @@ const pictures: Record<string, () => JSX.Element> = {
       <Stream x={60} y0={24} y1={44} w={7} />
       <Move kind="from" dy={-15}>
         <Move kind="then" dy={15}>
-          <Hand pose="open" x={46} y={112} rotate={28} scale={0.9} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+          {/* 5 December 2026: two flat hands from the side (the kit's "side"), palm to palm */}
+          <Hand pose="side" x={47} y={116} rotate={22} scale={1} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
         </Move>
       </Move>
       <Move kind="from" dy={15}>
         <Move kind="then" dy={-15}>
-          <Hand pose="open" x={74} y={112} rotate={-28} scale={0.9} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} mirror />
+          <Hand pose="side" x={73} y={116} rotate={-22} scale={1} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} mirror />
         </Move>
       </Move>
       {/* Soap foam */}

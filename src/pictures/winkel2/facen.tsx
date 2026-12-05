@@ -32,7 +32,8 @@ export default {
       <Arrow from={[106, 18]} to={[92, 38]} color={PAL.sky} width={6} head={11} />
       <Move kind="from" dx={20} dy={-26}>
         {carton(68)}
-        <Hand pose="hold" x={116} y={78} rotate={-90} scale={0.72} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+        {/* The hand round the carton's side edge, from the right (the grip pose of 5 December 2026) */}
+        <Hand pose="grip" x={106} y={72} rotate={-90} scale={0.72} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
       </Move>
       <Shine d="M10 101H40" width={2.2} opacity={0.5} />
     </g>

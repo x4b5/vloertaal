@@ -19,8 +19,8 @@ export default {
       <rect x="44" y="56" width="8" height="30" rx="3" fill={PAL.blueShade} />
       <path d="M37 62V80M28 71H46" stroke={PAL.white} strokeWidth="5" strokeLinecap="round" />
       <Shine d="M23 48V52" width={3} opacity={0.9} color={PAL.mist} />
-      {/* The open hand under the nozzle */}
-      <Hand pose="open" x={110} y={86} rotate={-96} scale={0.76} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} />
+      {/* The flat hand under the nozzle, palm up (the side pose of 5 December 2026, as in "koelen") */}
+      <Hand pose="side" x={101} y={82} rotate={-94} scale={0.8} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} />
       {/* The drop */}
       <Move kind="drop" dy={-24}>
         <path d="M66 52Q66 58 70 64A6 6 0 1 1 62 64Q66 58 66 52Z" fill={PAL.ice} />

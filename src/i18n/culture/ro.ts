@@ -85,6 +85,23 @@ const t: CultureTranslation = {
     'c.notyet.o2': 'Conduci încet și atent, doar de data asta.',
     'c.notyet.o3': 'Spui „ja” și speri că o să meargă bine.',
     'c.notyet.w': 'Un motostivuitor fără instruire e periculos, pentru tine și pentru alții. E normal să ceri instruire sau altă muncă, chiar și când e aglomerat.',
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift': "Prea greu? Cere ajutor", // nieuw, nalezen
+    'c.lift.b': "Ridicatul greșit e o cauză frecventă a durerilor de spate la muncă. Îndoaie genunchii, ține spatele drept și încărcătura aproape de tine. Nu te răsuci: întoarce-te mutând picioarele. Nu există o greutate care să fie mereu sigură: și o cutie ușoară îți poate afecta spatele dacă o ridici des. Prea greu sau prea mare? Folosește un cărucior sau alt mijloc ajutător, sau ridicați împreună. Firma la care lucrezi trebuie să-ți dea mijloace ajutătoare și să-ți explice cum să ridici.", // nieuw, nalezen
+    'c.lift.p': { m: "E prea greu pentru mine singur. Cine mă ajută puțin?", f: "E prea greu pentru mine singură. Cine mă ajută puțin?", x: "E prea greu pentru o singură persoană. Cine mă ajută puțin?" }, // nieuw, nalezen
+    'c.lift.s': "O cutie grea trebuie pusă pe un raft înalt. Te grăbești și nu e nimeni prin apropiere. Ce faci?", // nieuw, nalezen
+    'c.lift.o1': "Aștepți un coleg s-o ridice cu tine.", // nieuw, nalezen
+    'c.lift.o2': "O ridici repede fără ajutor: e doar o cutie.", // nieuw, nalezen
+    'c.lift.o3': "O împingi de jos peste cap.", // nieuw, nalezen
+    'c.lift.w': "O singură ridicare greșită îți poate afecta spatele săptămâni întregi. Să aștepți un minut după ajutor e mai rapid decât să stai în concediu medical.", // nieuw, nalezen
+    'c.nearmiss': "A raporta nu înseamnă a pârî", // nieuw, nalezen
+    'c.nearmiss.b': "Multe firme vor să afle de fiecare aproape-accident: când era să se întâmple ceva, dar nimeni nu s-a rănit. Îi spui șefului sau completezi un formular sau o aplicație. Nu e vorba de vină. Firma vrea să știe ce poate merge prost, ca să repare înainte să se rănească cineva. Întâi avertizează oamenii din jur. Apoi raportează.", // nieuw, nalezen
+    'c.nearmiss.p': "Unde pot să raportez un aproape-accident?", // nieuw, nalezen
+    'c.nearmiss.s': "Un coleg se împiedică de un cablu și aproape cade. Râde: „Niks aan de hand.” Ce faci?", // nieuw, nalezen
+    'c.nearmiss.o1': "Strângi cablul și îi spui șefului.", // nieuw, nalezen
+    'c.nearmiss.o2': "Râzi cu el: nimeni nu s-a rănit.", // nieuw, nalezen
+    'c.nearmiss.o3': "Îi spui șefului că el umblă neatent.", // nieuw, nalezen
+    'c.nearmiss.w': "Data viitoare cineva poate cădea de-adevăratelea. Raportul e despre cablu, nu despre colegul tău: ca firma să poată face locul sigur.", // nieuw, nalezen
     'c.direct': 'Direct nu înseamnă nepoliticos',
     'c.direct.b': { m: 'Colegii din Olanda spun des lucrurile foarte direct, de exemplu „Dat is fout” sau „Doe het zo”. De obicei nu vor să fie nepoliticoși. Și tu poți fi direct, atâta timp cât rămâi prietenos.', f: 'Colegii din Olanda spun des lucrurile foarte direct, de exemplu „Dat is fout” sau „Doe het zo”. De obicei nu vor să fie nepoliticoși. Și tu poți fi directă, atâta timp cât rămâi prietenoasă.', x: 'Colegii din Olanda spun des lucrurile foarte direct, de exemplu „Dat is fout” sau „Doe het zo”. De obicei nu vor să fie nepoliticoși. Și tu poți vorbi direct, atâta timp cât vorbești prietenos.' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     'c.direct.p': 'Bine, atunci cum trebuie făcut?',

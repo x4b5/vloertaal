@@ -149,6 +149,8 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '😷': 'w.stofmasker',
   '🧣': 'w.blusdeken',
   '📁': 'w.vog',
+  // "Werken op hoogte" (l.height, 5 December 2026): the climber of "klimmen".
+  '🧗': 'w.klimmen',
   // "Wat is er gebeurd?" (4 December 2026): the broken glass of l.happened.
   '💔': 'w.gebroken',
   // "Waarom? Een reden geven" (4 December 2026): the light bulb of "snappen" (l.askwhy).

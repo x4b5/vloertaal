@@ -30,8 +30,8 @@ export default {
       <ellipse cx="60" cy="47" rx="17" ry="5.4" fill={PAL.paperShade} />
       <Shine d="M36 44Q40 40 48 39" width={2.6} opacity={0.9} />
       <Arrow from={[60, 62]} to={[60, 78]} color={PAL.sky} width={5} head={8} />
-      {/* The hand holding the plate's right rim, fingers over it */}
-      <Hand pose="hold" x={110} y={47} rotate={-90} scale={0.62} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} />
+      {/* The hand holding the plate's right rim between thumb and fingers (5 December 2026, pose "pinch") */}
+      <Hand pose="pinch" x={115.6} y={54.2} rotate={-90} scale={0.8} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

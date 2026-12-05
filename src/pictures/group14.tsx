@@ -453,7 +453,8 @@ export default {
         <path d="M23 68V75M26 68V75M29.5 68V75M32.5 68V75M36 68V75M39.5 68V75M41.5 68V75" stroke={PAL.ink} strokeWidth="1.5" />
         <circle cx="32" cy="52" r="6" fill={PAL.yellow} />
       </g>
-      <Hand pose="hold" x={2} y={76} rotate={78} scale={0.74} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* The flat hand under the box, palm up (5 December 2026, pose "side"), the arm in from the left */}
+      <Hand pose="side" x={6} y={97} rotate={78} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
       </Move>
       <CurveArrow from={[56, 28]} to={[88, 58]} bend={-14} color={PAL.sky} width={6} head={11} />
       <Move kind="show">
@@ -478,7 +479,8 @@ export default {
         {/* Curl */}
         <path d="M100 68L84 84Q96 92 108 80Q104 76 100 68Z" fill={PAL.paperShade} />
       </g>
-      <Hand pose="point" x={117} y={112} rotate={-28} scale={0.66} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
+      {/* The curled corner between index finger and thumb (5 December 2026, pose "pinch") */}
+      <Hand pose="pinch" x={112.1} y={103.4} rotate={-35} scale={0.8} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} arm={30} />
     </g>
   ),
 
@@ -515,7 +517,8 @@ export default {
       {/* Arm rests */}
       <rect x="8" y="88" width="20" height="26" rx="8" fill={PAL.greenShade} />
       <rect x="92" y="88" width="20" height="26" rx="8" fill={PAL.greenShade} />
-      <Hand pose="open" x={102} y={64} rotate={-150} scale={0.62} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
+      {/* The carer's flat hand laid on his shoulder, seen from the side (5 December 2026, pose "side") */}
+      <Hand pose="side" x={105.9} y={88.5} rotate={-112} scale={0.7} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={30} mirror />
     </g>
   ),
 
@@ -528,11 +531,12 @@ export default {
       {/* Carer's hand with the washcloth, foam */}
       <Move kind="from" dy={18}>
         <Move kind="then" dy={-18}>
-          <Hand pose="hold" x={88} y={76} rotate={-70} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
           <g transform="rotate(-14 72 70)">
             <rect x="60" y="60" width="24" height="20" rx="5" fill={PAL.blue} />
             <path d="M64 66H80M64 73H80" stroke={PAL.blueLight} strokeWidth="1.8" strokeLinecap="round" />
           </g>
+          {/* The flat hand on the washcloth, pressing it to his face (5 December 2026, pose "side") */}
+          <Hand pose="side" x={92.3} y={76.1} rotate={-62} scale={0.72} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={30} mirror />
         </Move>
       </Move>
       <Move kind="show">
@@ -763,8 +767,8 @@ export default {
       <Move kind="turn" turn={40} at={[56, 74]}>
         <path d="M56 74L76 72" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
       </Move>
-      {/* Rider's hand round the grip, thumb on the lever */}
-      <Hand pose="thumb" x={107} y={89} rotate={-60} scale={0.7} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+      {/* Rider's fist round the grip (5 December 2026, pose "grip"), the thumb towards the lever */}
+      <Hand pose="grip" x={88} y={94} scale={0.8} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} mirror />
       {/* Ringing */}
       <Move kind="show">
         <path d="M14 46Q8 36 14 26M24 32Q22 20 32 14M76 14Q86 18 88 30" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />

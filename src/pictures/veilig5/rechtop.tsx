@@ -1,0 +1,26 @@
+import type { JSX } from 'react';
+import { Cross, Ground, PAL, Tick } from '../kit';
+import { Figure } from '../bust';
+import { Pose } from '../poses';
+
+export default {
+  // "rechtop": upright, with the back straight — Jada twice: on the left bent over at the waist, her back
+  // crooked, a red cross; on the right standing tall, her back straight, a green tick. The lesson is
+  // lifting safely ("Buig door je knieën, niet met je rug"): the pair says what "rechtop" is by what it
+  // is not (a lone figure facing us cannot show its back; the old side-on worker was thin and small). The kit's Figure and
+  // the posed figure of ./poses.tsx.
+  'w.rechtop': () => (
+    <g>
+      <Ground cx={60} cy={105} rx={50} ry={3.6} />
+      {/* Bent over: the back forward, the head down, the arms hanging to the floor */}
+      <Pose who="jada" x={25} y={63} s={0.92} lean={50} tilt={8} expr="disappointed" gaze={[1, 0.6]}
+        near={[[1.6, 20], [0.4, 39.8]]} far={[[-1.2, 20], [-2.4, 39.8]]}
+        nearArm={[[28.4, 0.6], [29.6, 12.6]]} farArm={[[17.4, -11], [19.6, 0.6]]}
+      />
+      <Cross x={16} y={28} r={11.5} />
+      {/* Upright: the back straight, the chin level */}
+      <Figure who="jada" x={86} y={103} s={0.94} step={0.2} expr="pleased" />
+      <Tick x={104} y={26} r={11.5} color={PAL.ok} shade={PAL.okShade} />
+    </g>
+  ),
+} as Record<string, () => JSX.Element>;

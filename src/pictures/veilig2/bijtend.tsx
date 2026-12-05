@@ -38,8 +38,9 @@ export default {
         {/* The metal bar */}
         <rect x="28" y="66" width="26" height="10" rx="1" />
       </g>
-      {/* The hand, fingers to the left */}
-      <Hand pose="open" x={92} y={70} rotate={-90} scale={0.5} skin={[PAL.ink, PAL.ink]} />
+      {/* The hand, fingers to the left, palm down: the kit's flat hand from the side (5 December 2026,
+          pose "side"), as on the printed pictogram */}
+      <Hand pose="side" x={90} y={68} rotate={-90} scale={0.52} skin={[PAL.ink, PAL.ink]} mirror />
       {/* The bites */}
       <circle cx="41" cy="66" r="3.6" fill={PAL.white} />
       <circle cx="69" cy="64" r="3.6" fill={PAL.white} />

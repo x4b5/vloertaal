@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { PAL, SKIN, Shade, Shine } from '../kit';
+import { PAL, SKIN, Shine } from '../kit';
+import { ChildBust } from '../child';
 
 export default {
   // "het schriftje": the little notebook that goes between home and the group — an open notebook with
@@ -19,12 +20,7 @@ export default {
       {/* The photo of the child and lines on the right page */}
       <rect x="68" y="36" width="26" height="24" rx="2" fill={PAL.white} />
       <rect x="71" y="39" width="20" height="18" rx="1.5" fill={PAL.ice} />
-      <circle cx="81" cy="47" r="7.4" fill={PAL.brown} />
-      <Shade color={SKIN.bram[1]} opacity={1} at={[88, 50, 3, 8]}>
-        <circle cx="81" cy="49" r="6" fill={SKIN.bram[0]} />
-      </Shade>
-      <path d="M75 46Q81 40 87 46Q83 44 75 46Z" fill={PAL.brown} />
-      <rect x="74" y="54" width="14" height="3" rx="1.5" fill={PAL.red} />
+      <ChildBust x={81} y={57} scale={0.19} age="toddler" skin={SKIN.bram} hair="short" tone="brown" expr="pleased" shirt={[PAL.red, PAL.redShade]} />
       <path d="M68 70L100 73M68 82L94 84" stroke={PAL.line} strokeWidth="2.4" />
       {/* The pen */}
       <g transform="rotate(-32 70 92)">

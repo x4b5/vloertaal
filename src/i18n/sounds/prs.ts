@@ -44,6 +44,20 @@ const t: CultureTranslation = {
     'c.pbgk.q': 'چطور هستید؟', // nagelezen AI 31 okt
     'c.pbgk.a': 'خوب هستم، ولی سردم است.',
     'c.pbgk.a.why': 'حال را می‌پرسند: یک جواب، و این‌که چه احساس دارید.', // nagelezen AI 31 okt // nagelezen AI 22 nov
+    // The fourth lesson (5 December 2026): l.vowels.
+    'l.vowels': "i یا ie، o یا oo، e یا ee", // nieuw, nalezen
+    'w.kl.vis': "ماهی", // nieuw, nalezen
+    'w.kl.vies': "چرک، کثیف", // nieuw, nalezen
+    'w.kl.rok': "دامن", // nieuw, nalezen
+    'w.kl.rook': "دود", // nieuw, nalezen
+    'w.kl.pen': "قلم", // nieuw, nalezen
+    'w.kl.peen': "زردک", // nieuw, nalezen
+    's.vowels.1': "دست‌های تان را بشویید. چرک هستند.", // nieuw, nalezen
+    's.vowels.2': "نزدیک ماشین دود می‌بینم.", // nieuw, nalezen
+    's.vowels.3': "یک قلم برای من دارید؟", // nieuw, nalezen
+    'c.vowels.q': "امروز چه می‌خوریم؟", // nieuw, nalezen
+    'c.vowels.a': "ماهی با زردک و کچالو.", // nieuw, nalezen
+    'c.vowels.a.why': "می‌پرسند نان چاشت چیست: نام غذا، در چند کلمه.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'دهن را باز کنید، کمی کمتر از «aa». زبان به عقب می‌رود. کوتاه بگویید.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'دهن را کاملاً باز کنید. لب‌ها آرام هستند. زبان پایین و هموار است.', // nieuw, nalezen // nagelezen AI 28 nov

@@ -138,8 +138,9 @@ export default {
           <Coat />
         </g>
       </g>
-      {/* The hand on the back, stroking the fur the way it lies */}
-      <Hand pose="open" x={50} y={23} rotate={214} scale={0.74} skin={SKIN.amina} sleeve={BUST_SLEEVE.amina} />
+      {/* The flat hand on the back, palm down, stroking the fur the way it lies (hands of 5 December
+          2026, pose "side"); the arm comes in from the top right */}
+      <Hand pose="side" x={58} y={36} rotate={-138} scale={0.74} skin={SKIN.amina} sleeve={BUST_SLEEVE.amina} arm={52} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

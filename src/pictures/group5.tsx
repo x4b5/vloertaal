@@ -31,70 +31,7 @@ function Thermometer({ x, y, angle = 0, len = 34 }: { x: number; y: number; angl
   );
 }
 
-/** A sun: yellow disc with orange rays, centred on (cx, cy). */
-function Sun({ cx, cy, r = 16 }: { cx: number; cy: number; r?: number }) {
-  const rays = Array.from({ length: 8 }, (_, k) => {
-    const a = (k * Math.PI) / 4;
-    const o = r + r * 0.32;
-    const e = r + r * 0.72;
-    return `M${(cx + Math.cos(a) * o).toFixed(1)} ${(cy + Math.sin(a) * o).toFixed(1)}L${(cx + Math.cos(a) * e).toFixed(1)} ${(cy + Math.sin(a) * e).toFixed(1)}`;
-  });
-  return (
-    <g>
-      <path d={rays.join('')} stroke={PAL.orangeLight} strokeWidth={Math.max(4, r * 0.3)} strokeLinecap="round" />
-      <Shade color={PAL.orange} opacity={0.5} at={[cx + r * 1.1, cy, r * 0.55, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <Shine d={`M${cx - r * 0.62} ${cy - r * 0.1}A${r * 0.66} ${r * 0.66} 0 0 1 ${cx - r * 0.1} ${cy - r * 0.62}`} color={PAL.yellowShine} width={Math.max(3, r * 0.2)} opacity={0.9} />
-    </g>
-  );
-}
-
-/** A yellow crescent moon around (x, y). */
-function Moon({ x, y, r = 20 }: { x: number; y: number; r?: number }) {
-  const d =
-    `M${x + r * 0.15} ${y - r}A${r} ${r} 0 1 0 ${x + r * 0.95} ${y + r * 0.35}` +
-    `A${r * 0.82} ${r * 0.82} 0 0 1 ${x + r * 0.15} ${y - r}Z`;
-  return (
-    <g>
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[x + r * 0.5, y + r * 1.1, r * 0.9, r * 0.5]}>
-        <path d={d} fill={PAL.yellow} />
-      </Shade>
-      <Shine d={`M${x - r * 0.72} ${y + r * 0.1}A${r * 0.74} ${r * 0.74} 0 0 1 ${x - r * 0.3} ${y - r * 0.6}`} color={PAL.yellowShine} width={Math.max(3, r * 0.2)} opacity={0.9} />
-    </g>
-  );
-}
-
 export default {
-  // "de dienst": the shift — a big work clock with the hours of the shift coloured in green,
-  // Amina (in her work fleece) underneath: "these are my working hours".
-  'w.dienst': () => {
-    const cx = 76;
-    const cy = 44;
-    const r = 33;
-    const at = (h: number, len: number) => {
-      const a = (h / 12) * 2 * Math.PI - Math.PI / 2;
-      return `${(cx + Math.cos(a) * len).toFixed(1)} ${(cy + Math.sin(a) * len).toFixed(1)}`;
-    };
-    const f = r * 0.8;
-    return (
-      <g>
-        <Shade color={PAL.skyShade} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
-          <circle cx={cx} cy={cy} r={r} fill={PAL.sky} />
-        </Shade>
-        <circle cx={cx} cy={cy} r={f} fill={PAL.white} />
-        {/* The shift: 7 to 3 o'clock, filled in green */}
-        <path d={`M${cx} ${cy}L${at(7, f)}A${f} ${f} 0 1 1 ${at(3, f)}Z`} fill={PAL.lime} />
-        <path d={`M${at(7, f + 1)}A${f + 1} ${f + 1} 0 1 1 ${at(3, f + 1)}`} fill="none" stroke={PAL.ok} strokeWidth="5" strokeLinecap="round" />
-        <path d={`M${cx} ${cy}L${at(7, f * 0.62)}`} stroke={PAL.ink} strokeWidth="5" strokeLinecap="round" />
-        <path d={`M${cx} ${cy}L${at(0, f * 0.82)}`} stroke={PAL.ink} strokeWidth="3.6" strokeLinecap="round" />
-        <circle cx={cx} cy={cy} r="3.6" fill={PAL.red} />
-        <Shine d={`M${cx - r * 0.86} ${cy - r * 0.3}A${r * 0.9} ${r * 0.9} 0 0 1 ${cx - r * 0.32} ${cy - r * 0.86}`} width={3.4} opacity={0.6} />
-        <Bust who="amina" x={32} y={124} scale={0.56} expr="pleased" />
-      </g>
-    );
-  },
-
   // "de pauze": the break — a hot mug of coffee, the hard hat put down beside it.
   // Moves: the steam rises out of the coffee: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.pauze': () => (
@@ -133,7 +70,8 @@ export default {
         <Motion x={44} y={47} dir={-90} spread={100} n={3} len={7} gap={30} color={PAL.ok} width={3.6} />
       </Move>
       <Move kind="from" dx={18} dy={18}>
-        <Hand pose="point" x={94} y={92} rotate={-42} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+        {/* The kit's pressing hand (5 December 2026): the fingertip on the button */}
+        <Hand pose="press" x={85.7} y={94.7} rotate={-45} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} mirror />
       </Move>
     </g>
   ),
@@ -169,16 +107,6 @@ export default {
       <Move kind="show">
         <ExclaimMark x={104} y={88} size={26} />
       </Move>
-    </g>
-  ),
-
-  // "morgen": tomorrow — after the night (moon) comes the next day (sun): a big arrow from one to the other.
-  'w.morgen': () => (
-    <g>
-      <Moon x={28} y={80} r={18} />
-      <Sparkle x={14} y={56} r={5} color={PAL.yellowLight} />
-      <Sun cx={86} cy={78} r={16} />
-      <CurveArrow from={[26, 52]} to={[84, 44]} bend={26} color={PAL.sky} width={8} head={13} />
     </g>
   ),
 
@@ -245,22 +173,6 @@ export default {
     <g>
       <Bust who="bram" x={50} y={124} scale={0.8} emotion="pain" arms="clutch" tilt={-6} bold />
       <Motion x={88} y={98} dir={-40} spread={110} n={3} len={8} gap={10} color={PAL.red} width={4} />
-    </g>
-  ),
-
-  // "vandaag": today — one big day page with the sun on it, a finger points: this day.
-  'w.vandaag': () => (
-    <g>
-      {/* Tear-off pad: page edges below */}
-      <rect x="12" y="28" width="72" height="74" rx="9" fill={PAL.mist} />
-      <rect x="12" y="23" width="72" height="74" rx="9" fill={PAL.paperShade} />
-      <rect x="12" y="18" width="72" height="74" rx="9" fill={PAL.white} />
-      <path d="M12 27A9 9 0 0 1 21 18H75A9 9 0 0 1 84 27V36H12Z" fill={PAL.orange} />
-      <path d="M64 18H75A9 9 0 0 1 84 27V36H64Z" fill={PAL.orangeShade} opacity=".6" />
-      <rect x="28" y="11" width="6" height="14" rx="3" fill={PAL.slate} />
-      <rect x="62" y="11" width="6" height="14" rx="3" fill={PAL.slate} />
-      <Sun cx={48} cy={63} r={16} />
-      <Hand pose="point" x={104} y={114} rotate={-38} scale={0.82} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
     </g>
   ),
 

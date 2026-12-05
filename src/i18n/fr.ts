@@ -552,6 +552,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'Vitesse', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'Le mot, son par son', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'Son', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'Bouche', // nieuw, nalezen
+    cueLips: 'Lèvres', // nieuw, nalezen
+    cueTongue: 'Langue', // nieuw, nalezen
+    cueLength: 'Durée', // nieuw, nalezen
+    cueJawClosed: 'presque fermée', // nieuw, nalezen
+    cueJawHalf: 'mi-ouverte', // nieuw, nalezen
+    cueJawOpen: 'grande ouverte', // nieuw, nalezen
+    cueLipsForward: 'rondes, en avant', // nieuw, nalezen
+    cueLipsRound: 'un peu rondes', // nieuw, nalezen
+    cueLipsWideTight: 'larges et tendues', // nieuw, nalezen
+    cueLipsWide: 'larges', // nieuw, nalezen
+    cueLipsRelaxed: 'détendues', // nieuw, nalezen
+    cueHigh: 'en haut', // nieuw, nalezen
+    cueMid: 'au milieu', // nieuw, nalezen
+    cueLow: 'en bas', // nieuw, nalezen
+    cueFront: 'à l’avant', // nieuw, nalezen
+    cueBack: 'à l’arrière', // nieuw, nalezen
+    cueShort: 'court', // nieuw, nalezen
+    cueLong: 'long', // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -825,6 +844,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "J’attends l’ambulance à l’entrée.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "Il réagit quand tu lui parles ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Non. Il ne réagit pas.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "Soulever en sécurité", // nieuw, nalezen
+    'w.knieen': "les genoux", // nieuw, nalezen
+    'w.buigen': "plier", // nieuw, nalezen
+    'w.rechtop': "droit (le dos bien droit)", // nieuw, nalezen
+    'w.dichtbij': "près (près de toi)", // nieuw, nalezen
+    'w.hulpmiddel': "l’aide à la manutention (un chariot ou un lève-charge qui fait le travail lourd)", // nieuw, nalezen
+    'w.tegelijk': "en même temps", // nieuw, nalezen
+    's.lift.1': "Plie les genoux, pas le dos.", // nieuw, nalezen
+    's.lift.2': "Garde le carton près de ton corps.", // nieuw, nalezen
+    's.lift.3': "Ce carton est trop lourd. Tu peux m’aider un moment ?", // nieuw, nalezen
+    'c.lift.q': "On le soulève ensemble ?", // nieuw, nalezen
+    'c.lift.a': "Oui. À trois, on soulève en même temps.", // nieuw, nalezen
+    'l.nearmiss': "Prévenir et signaler", // nieuw, nalezen
+    'w.onveilig': "dangereux, pas sûr", // nieuw, nalezen
+    'w.waarschuwen': "prévenir, avertir", // nieuw, nalezen
+    'w.bijnaongeluk': "le presque-accident (ça a failli mal tourner, personne n’est blessé)", // nieuw, nalezen
+    'w.snoer': "le fil (le câble d’une machine ou d’une lampe)", // nieuw, nalezen
+    'w.plas': "la flaque (d’eau ou d’huile par terre)", // nieuw, nalezen
+    'w.omvallen': "tomber, se renverser", // nieuw, nalezen
+    's.nearmiss.1': "Attention, il y a un fil par terre.", // nieuw, nalezen
+    's.nearmiss.2': "Cette pile risque de tomber.", // nieuw, nalezen
+    's.nearmiss.3': "Je veux signaler un presque-accident.", // nieuw, nalezen
+    'c.nearmiss.q': "Quelqu’un est blessé ?", // nieuw, nalezen
+    'c.nearmiss.a': "Non, mais ça a failli mal tourner.", // nieuw, nalezen
     'l.roster': "Ton planning", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "le planning de la semaine (qui travaille quand cette semaine)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "l’appli du planning (tes services sur ton téléphone)", // nieuw, nalezen // nagelezen AI 28 nov

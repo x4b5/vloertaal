@@ -21,7 +21,7 @@ export default {
     <g>
       <Bust who="jada" x={46} y={118} scale={0.72} expr="thinking" />
       {/* Hand cupped behind the ear */}
-      <Hand pose="open" x={74} y={92} rotate={-12} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} mirror />
+      <Hand pose="open" x={68.5} y={94} rotate={-14} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} mirror />
       {/* Sound arriving at the ear */}
       <path d="M92 54Q97 62 92 70M100 50Q108 62 100 76" fill="none" stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" />
       {/* Her question: "again?" — a bubble with a loop-back arrow */}
@@ -66,8 +66,9 @@ export default {
       <Bust who="bram" x={86.2} y={112} scale={0.52} expr="pleased" />
       <Move kind="from" dy={18} once>
         <Box x={36} y={70} w={42} h={32} depth={10} />
-        <Hand pose="open" x={30} y={100} rotate={60} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-        <Hand pose="open" x={94} y={102} rotate={-60} scale={0.5} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
+        {/* Two flat hands against the sides of the box, from below (5 December 2026, pose "side") */}
+        <Hand pose="side" x={31} y={104} rotate={36} scale={0.52} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+        <Hand pose="side" x={93} y={104} rotate={-36} scale={0.52} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
       </Move>
       {/* Amina is straining: sweat drops */}
       <path d="M14 44Q10 50 14 52Q18 50 14 44ZM50 40Q46 46 50 48Q54 46 50 40Z" fill={PAL.sky} />

@@ -178,7 +178,8 @@ export default {
         <WaveScript x={32} y={40} w={36} color={PAL.navy} width={3.2} />
         <WaveScript x={32} y={58} w={44} color={PAL.navy} width={3.2} />
       </g>
-      <Hand pose="hold" x={62} y={122} scale={1.15} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      {/* Held by its lower edge between thumb and index finger (hands of 5 December 2026, pose "pinch") */}
+      <Hand pose="pinch" x={59.7} y={111} rotate={-4} scale={0.92} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
     </g>
   ),
 
@@ -217,7 +218,8 @@ export default {
     const [ex, ey] = onBust(68, 122, 0.74, 39.6, 61);
     return (
       <g>
-        <Hand pose="hold" x={ex - 2} y={ey + 24} rotate={-8} scale={0.7} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+        {/* His flat hand seen from the side, palm forward behind his ear (pose "side") */}
+        <Hand pose="side" x={ex - 8} y={ey + 22} rotate={8} scale={0.7} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
         <Bust who="henk" x={68} y={122} scale={0.74} expr="thinking" />
         <Move kind="from" dx={-20}>
           <Waves x={4} y={ey - 6} dir={1} n={3} r0={6} gap={8} width={5} color={PAL.sky} />
@@ -301,7 +303,8 @@ export default {
       </Move>
       <Move kind="from" dx={-42}>
         <Pen x={64} y={86} angle={-62} len={50} />
-        <Hand pose="hold" x={98} y={62} rotate={-62} scale={0.78} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+        {/* The pen between thumb and index finger (pose "pinch") */}
+        <Hand pose="pinch" x={101.3} y={59.1} rotate={-124} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
       </Move>
     </g>
   ),
@@ -361,7 +364,8 @@ export default {
       </Phone>
       <rect x={78} y={28} width={6} height={18} rx="2.5" fill={PAL.red} />
       <Move kind="from" dx={26}>
-        <Hand pose="point" x={122} y={30} rotate={-90} scale={0.78} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+        {/* The index finger on the side button (pose "press") */}
+        <Hand pose="press" x={106.4} y={58.7} rotate={-50} scale={0.68} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
       </Move>
       <Move kind="show">
         <Motion x={81} y={37} dir={-90} spread={0} n={1} len={6} gap={14} color={PAL.red} width={3.4} />
@@ -388,10 +392,11 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the photo is posted).
   'w.posten': () => (
     <g>
-      <Phone x={14} y={50} w={46} h={74}>
-        <rect x={20} y={60} width={34} height={6} rx="3" fill={PAL.mist} />
+      {/* The phone on its own (5 December 2026: the holding hand left out, the word is the post) */}
+      <Ground cx={38} cy={110} rx={22} ry={3.5} />
+      <Phone x={14} y={40} w={46} h={66}>
+        <rect x={20} y={50} width={34} height={6} rx="3" fill={PAL.mist} />
       </Phone>
-      <Hand pose="hold" x={37} y={128} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       <Arrow from={[38, 70]} to={[56, 40]} color={PAL.sky} width={7} head={11} />
       <Move kind="from" dx={-30} dy={30} once>
         <g transform="rotate(8 82 34)">
@@ -493,18 +498,15 @@ export default {
     </g>
   ),
 
-  // "aanraken": to touch — a colleague's hand rests on Amina's shoulder.
-  'w.aanraken': () => {
-    const [sx, sy] = onBust(48, 124, 0.76, 86, 104);
-    return (
-      <g>
-        <Bust who="amina" x={48} y={124} scale={0.76} expr="thinking" />
-        <path d={`M${sx + 12} ${sy - 18}L128 ${sy - 66}`} stroke={PAL.navy} strokeWidth="19" strokeLinecap="round" />
-        <path d={`M${sx + 22} ${sy - 12}L128 ${sy - 54}`} stroke={PAL.navyShade} strokeWidth="6" strokeLinecap="round" />
-        <Hand pose="open" x={sx + 12} y={sy - 14} rotate={212} scale={0.64} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
-      </g>
-    );
-  },
+  // "aanraken": to touch — a colleague's hand rests on Amina's shoulder. Since 5 December 2026 the
+  // kit's flat hand seen from the side (pose "side"), palm down on the shoulder, about as long as
+  // her face; the colleague's navy sleeve comes in from the right.
+  'w.aanraken': () => (
+    <g>
+      <Bust who="amina" x={48} y={124} scale={0.76} expr="thinking" />
+      <Hand pose="side" x={97} y={101} rotate={-66} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} mirror />
+    </g>
+  ),
 
   // "de opmerking": the remark — Bram makes a sharp remark (a spiky speech bubble) to Amina,
   // who does not like it.
@@ -565,7 +567,7 @@ export default {
     <g>
       <Bust who="henk" x={36.4} y={124} scale={0.58} expr="pleased" talk />
       <Bust who="jada" x={90.7} y={124} scale={0.44} expr="thinking" flip />
-      <Hand pose="open" x={60} y={104} rotate={30} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
+      <Hand pose="open" x={60} y={104} rotate={30} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} mirror />
       <Bubble x={40} y={6} w={72} h={40} tail="left">
         <rect x={48} y={16} width={16} height={16} rx="3" fill={PAL.card} />
         <path d="M54 16V22" stroke={PAL.cardShade} strokeWidth="3" />

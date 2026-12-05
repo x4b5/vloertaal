@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Consigo repetir frases curtas com sons difíceis.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Consigo perceber um aviso como «Pas op!».", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Consigo dizer que ainda não aprendi uma coisa.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Consigo pedir ajuda quando uma coisa é pesada demais.", // nieuw, nalezen
     'kjn.u.emergency.1': "Consigo perguntar onde está o extintor.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Consigo comunicar um acidente.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Consigo dizer que experiência tenho.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -178,6 +180,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "Consigo reconhecer algumas palavras sobre sinais de segurança e fogo.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Consigo perguntar se um produto é tóxico.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "Consigo pedir a um colega que segure a escada.", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Consigo dizer que a pressão está alta demais.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Consigo contar na passagem de turno o que aconteceu.", // nieuw, nalezen // nagelezen AI 28 nov

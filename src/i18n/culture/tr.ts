@@ -85,6 +85,23 @@ const t: CultureTranslation = {
     'c.notyet.o2': 'Sadece bu seferlik yavaş ve dikkatli sürersin.',
     'c.notyet.o3': '“Ja” der ve iyi gitmesini umarsın.',
     'c.notyet.w': 'Eğitim almadan forklift kullanmak senin için de başkaları için de tehlikelidir. Eğitim ya da başka iş istemek normaldir, iş yoğun olsa bile.',
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift': "Çok mu ağır? Yardım iste", // nieuw, nalezen
+    'c.lift.b': "Yanlış kaldırmak, işte bel ağrısının sık görülen bir nedenidir. Dizlerini bük, sırtını düz ve yükü kendine yakın tut. Gövdeni çevirme: ayaklarınla dön. Her zaman güvenli olan bir ağırlık yoktur: hafif bir kutu da sık kaldırırsan beline zarar verebilir. Çok mu ağır ya da çok mu büyük? Taşıma arabası ya da başka bir yardımcı araç kullan veya biriyle birlikte kaldır. Çalıştığın şirket sana yardımcı araçlar vermek ve nasıl kaldıracağını anlatmak zorundadır.", // nieuw, nalezen
+    'c.lift.p': "Bu, tek başıma kaldıramayacağım kadar ağır. Kim bir saniye yardım edebilir?", // nieuw, nalezen
+    'c.lift.s': "Ağır bir kutunun yüksek bir rafa konması gerekiyor. Acelen var ve yakında kimse yok. Ne yaparsın?", // nieuw, nalezen
+    'c.lift.o1': "Seninle kaldırması için bir iş arkadaşını beklersin.", // nieuw, nalezen
+    'c.lift.o2': "Tek başına, hızlıca kaldırırsın: sadece bir kutu.", // nieuw, nalezen
+    'c.lift.o3': "Aşağıdan başının üstüne doğru itersin.", // nieuw, nalezen
+    'c.lift.w': "Tek bir yanlış kaldırma belini haftalarca ağrıtabilir. Yardım için bir dakika beklemek, hastalık iznine çıkmaktan daha hızlıdır.", // nieuw, nalezen
+    'c.nearmiss': "Bildirmek ispiyonlamak değildir", // nieuw, nalezen
+    'c.nearmiss.b': "Birçok şirket her ucuz atlatılan kazayı duymak ister: bir şey neredeyse kötü gittiğinde, ama kimse yaralanmadığında. Amirine söylersin ya da bir form veya uygulama doldurursun. Mesele suçlu bulmak değildir. Şirket neyin ters gidebileceğini bilmek ister, böylece biri yaralanmadan önce bunu düzeltebilir. Önce yakındaki insanları uyar. Sonra bildir.", // nieuw, nalezen
+    'c.nearmiss.p': "Ucuz atlatılan bir kazayı nereye bildirebilirim?", // nieuw, nalezen
+    'c.nearmiss.s': "Bir iş arkadaşın bir kabloya takılıp neredeyse düşüyor. Gülüyor: “Niks aan de hand.” Ne yaparsın?", // nieuw, nalezen
+    'c.nearmiss.o1': "Kabloyu kaldırır ve amirine söylersin.", // nieuw, nalezen
+    'c.nearmiss.o2': "Onunla birlikte gülersin: kimse yaralanmadı.", // nieuw, nalezen
+    'c.nearmiss.o3': "Patrona onun dikkatsiz yürüdüğünü söylersin.", // nieuw, nalezen
+    'c.nearmiss.w': "Bir dahaki sefere biri gerçekten düşebilir. Bildirim kabloyla ilgili, iş arkadaşınla değil: şirket orayı güvenli hale getirebilsin diye.", // nieuw, nalezen
     'c.direct': 'Açık sözlü olmak kabalık değil',
     'c.direct.b': 'Hollandalı iş arkadaşları çoğu zaman çok açık konuşur, örneğin “Dat is fout” veya “Doe het zo”. Genelde kaba olmak istemezler. Sen de nazik kaldığın sürece açık konuşabilirsin.',
     'c.direct.p': 'Tamam, o zaman nasıl yapmalı?',

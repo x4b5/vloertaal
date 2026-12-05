@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead, type CharacterId } from '../../components/Characters';
-import { Arrow, Ground, Move, PAL, SKIN, Shade } from '../kit';
+import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade } from '../kit';
 
 /** A cast member's own head (no bust), its neck base at (x, y), `s` times the bust's size. */
 function Head({ who, x, y, s = 0.5 }: { who: CharacterId; x: number; y: number; s?: number }) {
@@ -39,9 +39,9 @@ export default {
         <Shade color={PAL.blueShade} opacity={1} at={[82, 62, 7, 24]}>
           <rect x="54" y="42" width="26" height="38" rx="9" fill={PAL.blue} />
         </Shade>
-        <path d="M74 50L88 62L100 60" fill="none" stroke={PAL.blue} strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M98 60L106 58" stroke={SKIN.bram[0]} strokeWidth="7" strokeLinecap="round" />
-        <path d="M100 55L104 52" stroke={SKIN.bram[0]} strokeWidth="3.6" strokeLinecap="round" />
+        <path d="M74 50L87 61L93 60" fill="none" stroke={PAL.blue} strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" />
+        {/* His open hand, palm up, fingers forward: "this way" (5 December 2026, pose "side") */}
+        <Hand pose="side" x={94.5} y={59.6} rotate={82} scale={0.38} skin={SKIN.bram} mirror />
         <Head who="bram" x={67} y={44} s={0.44} />
       </Move>
     </g>

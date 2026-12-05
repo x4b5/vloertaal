@@ -16,8 +16,8 @@ export default {
       {/* The swollen cheek: a round bulge over the face's edge, a little red */}
       <ellipse cx="62.5" cy="81" rx="9" ry="10.5" fill={SKIN.henk[0]} />
       <ellipse cx="61.5" cy="82" rx="6.2" ry="7" fill={PAL.blush} opacity=".55" />
-      {/* His hand laid against it */}
-      <Hand pose="open" x={80} y={118} rotate={-12} scale={0.7} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
+      {/* His hand laid flat against it, the palm on the cheek (the kit's "side", 5 December 2026) */}
+      <Hand pose="side" x={76} y={104} rotate={-9} scale={0.72} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} mirror />
       {/* Throb marks by the jaw */}
       <path d="M90 70L99 66M92 80L102 80M90 90L99 94" stroke={PAL.red} strokeWidth="3.6" />
       {/* A small tooth: where it hurts */}

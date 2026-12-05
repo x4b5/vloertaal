@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
-import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
 import { Bust } from './bust';
 
 /**
@@ -29,16 +29,14 @@ const GOWN = '#4f5e6b';
  * sore spot in red between them.
  */
 function BackView() {
-  const [skin, skinShade] = SKIN.bram;
+  const skinShade = SKIN.bram[1];
   /** An arm bent back: upper arm from the shoulder out to the elbow, forearm in to the hand,
    *  which lies flat on the back beside the sore spot, fingers pointing in. */
   const arm = (side: 1 | -1) => (
     <g transform={side === 1 ? undefined : 'translate(120 0) scale(-1 1)'}>
       <path d="M84 56L101 80L82 92" fill="none" stroke={side === 1 ? PAL.blueShade : PAL.blue} strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
-      <g transform="rotate(-14 80 92)">
-        <rect x="64" y="86" width="20" height="12" rx="5" fill={side === 1 ? skinShade : skin} />
-        <path d="M66 89.6H74M66 94H74" stroke={side === 1 ? PAL.brown : skinShade} strokeWidth="1.4" strokeLinecap="round" opacity=".6" />
-      </g>
+      {/* 5 December 2026: the kit's flat hand (pose "side"), the back of it on his back, fingers in */}
+      <Hand pose="side" x={83} y={91.4} rotate={-122} scale={0.6} skin={SKIN.bram} sleeve={side === 1 ? [PAL.blueShade, PAL.navy] : [PAL.blue, PAL.blueShade]} arm={12} />
     </g>
   );
   return (
@@ -91,13 +89,14 @@ function BellyView() {
       <rect x="39" y="70" width="5" height="5" rx="1" fill={PAL.yellow} />
       <rect x="76" y="70" width="5" height="5" rx="1" fill={PAL.yellow} />
       {/* Arms: short sleeves, bare arms down the sides */}
-      <rect x="24" y="54" width="15" height="18" rx="7" fill="#f0bb22" />
-      <rect x="81" y="54" width="15" height="18" rx="7" fill={PAL.yellowShade} />
-      <rect x="25" y="62" width="12" height="34" rx="6" fill={skin} transform="rotate(4 31 62)" />
-      <rect x="83" y="62" width="12" height="34" rx="6" fill={skinShade} transform="rotate(-4 89 62)" />
-      {/* Both hands spread on the belly, fingers pointing in */}
-      <Hand pose="open" x={29} y={98} rotate={70} scale={0.54} skin={SKIN.jada} />
-      <Hand pose="open" x={91} y={98} rotate={-70} scale={0.54} skin={SKIN.jada} mirror />
+      {/* 5 December 2026: tapered forearms (no pill shapes) down to the wrists */}
+      <path d={limb([31, 60], [33, 97], 12, 8.6)} fill={skin} />
+      <path d={limb([89, 60], [87, 97], 12, 8.6)} fill={skinShade} />
+      <rect x="24" y="54" width="15" height="18" rx="3.4" fill="#f0bb22" />
+      <rect x="81" y="54" width="15" height="18" rx="3.4" fill={PAL.yellowShade} />
+      {/* Both hands flat on the belly, fingers together pointing in, thumbs up (the kit's "side") */}
+      <Hand pose="side" x={32} y={97} rotate={78} scale={0.56} skin={SKIN.jada} mirror />
+      <Hand pose="side" x={88} y={97} rotate={-78} scale={0.56} skin={SKIN.jada} />
       {/* Head */}
       <g transform="translate(60 54) scale(.56) translate(-60 -96)">
         <CastHead who="jada" emotion="pain" bold />
@@ -205,7 +204,8 @@ export default {
       </Shade>
       <path d="M96 60V72M101 60V72" stroke={PAL.orangeShade} strokeWidth="1.8" strokeLinecap="round" />
       <Shine d="M56 60H72" opacity={0.6} />
-      <Hand pose="hold" x={80} y={88} scale={0.82} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} />
+      {/* The kit's gripping hand (5 December 2026): the fingers round the body, the thumb over it */}
+      <Hand pose="grip" x={82} y={79} scale={0.86} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={50} />
       </Move>
     </g>
   ),

@@ -15,8 +15,9 @@ export default {
         <rect x="30" y="66" width="34" height="24" rx="2.5" fill={PAL.paperShade} transform="translate(1.5 2.5)" />
         <rect x="30" y="66" width="34" height="24" rx="2.5" fill={PAL.white} />
         <path d="M35 73H58M35 79H52M35 85H55" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
-        {/* The hand pressing it on, coming down from above */}
-        <Hand pose="point" x={54} y={28} rotate={180} scale={0.92} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
+        {/* The hand pressing it on, coming down from above: the index finger on the label (5 December
+            2026, pose "press") */}
+        <Hand pose="press" x={43.3} y={34.1} rotate={170} scale={0.92} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
       </Move>
     </g>
   ),

@@ -26,7 +26,8 @@ export default {
         <circle cx="64" cy="61" r="18" fill={PAL.red} />
         <path d="M64 50V70M56 63L64 71L72 63" fill="none" stroke={PAL.white} strokeWidth="5" strokeLinecap="round" />
         <Shine d="M51 55Q54 47 61 45" width={2.6} opacity={0.5} />
-        <Hand pose="point" x={98} y={40} rotate={-125} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+        {/* The index finger presses the sticker on (hands of 5 December 2026, pose "press") */}
+        <Hand pose="press" x={103} y={36.5} rotate={-125} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       </Move>
     </g>
   ),

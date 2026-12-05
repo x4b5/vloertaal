@@ -103,7 +103,12 @@ function lipsPaths(g: ReturnType<typeof mouthGeometry>, p: MouthPose) {
 }
 
 /** One position of the mouth, drawn. `size` is the width in px. */
-export function Mouth({ pose, size = 180, className }: { pose: MouthPose; size?: number; className?: string }) {
+/**
+ * `mark` (the card at rest): small blue arrows at the corners of the mouth, in for round lips
+ * (o, oo, oe, uu, eu, ui), out for lips pulled wide (e, ee, i, ie, ij): what the tile "Lips" says
+ * (src/components/KlankCues.tsx). None for relaxed lips.
+ */
+export function Mouth({ pose, size = 180, className, mark = false }: { pose: MouthPose; size?: number; className?: string; mark?: boolean }) {
   const id = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const g = mouthGeometry(pose);
   const { w, h, cm, top, bottom, tLow, chin } = g;
@@ -172,6 +177,19 @@ export function Mouth({ pose, size = 180, className }: { pose: MouthPose; size?:
       <path d={`M${r(CX - Math.min(w, 14) * 0.7 - 2)} ${r(bottom + tLow * 0.62)}Q${r(CX - Math.min(w, 14) * 0.3 - 1)} ${r(bottom + tLow * 0.5)} ${r(CX - 1)} ${r(bottom + tLow * 0.55)}`} fill="none" stroke="#fff" strokeWidth="1.6" strokeLinecap="round" opacity=".24" />
       {/* Closed: the line between the lips. */}
       {!shown && <path d={`M${r(CX - w - 0.6)} ${r(cm)}Q${CX} ${r(cm + 1.6)} ${r(CX + w + 0.6)} ${r(cm)}`} fill="none" stroke={LIP_LINE} strokeWidth="1.8" strokeLinecap="round" />}
+      {mark && (round >= 0.6 || (pose.wide >= 0.75 && round < 0.2)) && (() => {
+        const inward = round >= 0.6;
+        // An arrow beside each corner: pointing at the lips (round) or away from them (wide).
+        const arrow = (side: -1 | 1) => {
+          const edge = side < 0 ? lips.L : lips.R;
+          const near = edge + side * 4;
+          const far = edge + side * 15;
+          const [from, to] = inward ? [far, near] : [near, far];
+          const d = inward ? -side : side;
+          return `M${r(from)} ${r(cm)}H${r(to)}M${r(to - d * 4)} ${r(cm - 4)}L${r(to)} ${r(cm)}L${r(to - d * 4)} ${r(cm + 4)}`;
+        };
+        return <path d={`${arrow(-1)}${arrow(1)}`} fill="none" stroke="#2a6496" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />;
+      })()}
     </svg>
   );
 }
@@ -480,14 +498,16 @@ export function framePose(k: Klank, at: MouthFrame): MouthPose {
  * The mouth of one sound. It moves with `motion` (useMouthMotion, from the card that plays the
  * sound), or with its own when none is given; `at` shows one fixed frame instead (screenshots).
  */
-export function MouthAnimation({ klank, motion, at, size = 180, className }: {
+export function MouthAnimation({ klank, motion, at, size = 180, className, mark = false }: {
   klank: Klank;
   motion?: MouthMotion;
   at?: MouthFrame;
   size?: number;
   className?: string;
+  /** The arrows at the corners (Mouth `mark`): only on a mouth that stands still. */
+  mark?: boolean;
 }) {
   const own = useMouthMotion(klank, motion || at !== undefined ? [] : [klank.sound ?? '', klank.word.nl]);
   const pose = at !== undefined ? framePose(klank, at) : (motion ?? own).pose;
-  return <Mouth pose={pose} size={size} className={className} />;
+  return <Mouth pose={pose} size={size} className={className} mark={mark} />;
 }

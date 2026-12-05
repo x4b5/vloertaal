@@ -64,6 +64,9 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.gear': L('A', 'A'),
     'l.danger': L('A', 'A'),
     'l.notyet': L('A', 'A'),
+    // "Veiligheid" at five lessons (5 December 2026): lifting and near-accidents, the same in Belgium.
+    'l.lift': L('A', 'A'),
+    'l.nearmiss': L('A', 'A', 'in Vlaanderen hoor je vaker "het bijna-ongeval" (nakijken door een Vlaamse NT2-docent)'),
   } },
   'u.emergency': { kind: 'B', lessons: {
     'l.alarm': L('A', 'A', 'geen BHV’er in de les of de tip; in Vlaanderen hoor je ook evacueren en de vluchtweg (nakijken door een Vlaamse NT2-docent)'),
@@ -101,6 +104,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.shortlong': L('A', '-', 'klankkaarten a en aa: dezelfde klinkers'),
     'l.roundsounds': L('A', '-', 'klankkaarten uu en oe: dezelfde klinkers'),
     'l.pbgk': L('A', '-'),
+    'l.vowels': L('A', '-', 'in Vlaanderen zegt men vaker "de wortel" dan "de peen" (nakijken door een Vlaamse NT2-docent)'),
   } },
   'u.teamwork': { kind: 'B', lessons: {
     'l.speakup': L('A', 'B', '"Dutch colleagues prefer to hear it directly": in Vlaanderen vaker voorzichtig'),
@@ -599,6 +603,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.substances': L('A', 'A', 'nakijken: het veiligheidsblad ("de veiligheidsinformatiefiche", VIB), de drinkfles ("de drinkbus"), de dop'),
     'l.firefight': L('A', 'A', 'nakijken: de blusdeken, de brandslang ("de brandhaspel"), de prullenbak ("de vuilbak")'),
     'l.permitwork': L('A', 'A', 'nakijken: de werkvergunning (in België ook de vergunning om als buitenlander te werken: de Engelse uitleg zegt "permit to work"), de mangatwacht, de signaalgever'),
+    'l.height': L('A', 'A', 'nakijken: de hoogwerker (in België ook "de hoogtewerker"), de leuning'),
   } },
   // Operator in de procesindustrie (23 November 2026): how the work in a plant is done, the same in
   // Belgium. The tips name no Dutch place, law or amount: the Ex sign and the zones are EU-wide

@@ -91,7 +91,8 @@ export function WordPicture({ id, emoji, size = 96, className }: {
   return createElement(
     'svg',
     {
-      className: `word-pic ${className ?? ''}`,
+      // Fine detail (class pic-fine: knuckle creases, nails ...) is hidden at icon size (styles.css).
+      className: `word-pic${size <= 64 ? ' word-pic-small' : ''} ${className ?? ''}`,
       viewBox: '0 0 120 120',
       width: size,
       height: size,

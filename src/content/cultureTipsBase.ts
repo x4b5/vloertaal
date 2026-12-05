@@ -262,6 +262,48 @@ export const baseTips: CultureTip[] = [
     ],
     why: { id: 'c.notyet.w', en: 'A forklift without instruction is dangerous, for you and for others. Asking for instruction or other work is normal, also when it is busy.' },
   }),
+  // "Veiligheid" at five lessons (5 December 2026). No closing line: both tips hold in Belgium too.
+  // Lifting: the employer must limit heavy lifting, give aids and explain how to lift (Arbobesluit
+  // 5.2 and 5.3; in Belgium the Codex welzijn op het werk, boek VIII titel 3). There is no weight
+  // in the law that is "allowed" (arboportaal.nl, "fysieke belasting"): the tip says so, against
+  // the common story of 23 kilo. Near-accidents: companies collect them to prevent accidents (VCA,
+  // the RI&E); reporting is about the danger, not the person.
+  tip({
+    id: 'c.lift',
+    lessonId: 'l.lift',
+    emoji: '🏋️',
+    title: 'Too heavy? Ask for help',
+    body: 'Lifting the wrong way is a common cause of back pain at work. Bend your knees, keep your back straight and the load close to you. Do not twist: turn with your feet. There is no weight that is always safe: also a light box can hurt your back when you lift it often. Too heavy or too big? Use a trolley or another aid, or lift it together. The company where you work must give you aids and explain how to lift.',
+    phrase: { id: 'c.lift.p', nl: 'Dit is te zwaar voor mij alleen. Wie helpt even?', en: 'This is too heavy for me alone. Who can help for a moment?' },
+    situation: { id: 'c.lift.s', en: 'A heavy box must go onto a high shelf. You are in a hurry, and nobody is near. What do you do?' },
+    options: [
+      { id: 'c.lift.o1', en: 'Wait for a colleague to lift it with you.', best: true },
+      { id: 'c.lift.o2', en: 'Lift it alone, quickly: it is only one box.', best: false },
+      { id: 'c.lift.o3', en: 'Push it up over your head from below.', best: false },
+    ],
+    why: { id: 'c.lift.w', en: 'One bad lift can hurt your back for weeks. Waiting a minute for help is faster than being off sick.' },
+  }),
+  tip({
+    id: 'c.nearmiss',
+    lessonId: 'l.nearmiss',
+    emoji: '📝',
+    title: 'Reporting is not telling on someone',
+    body: 'Many companies want to hear about every near-accident: when it almost went wrong, but nobody was hurt. You tell your supervisor, or fill in a form or an app. It is not about blame. The company wants to know what can go wrong, so it can fix it before someone gets hurt. First warn the people nearby. Then report it.',
+    phrase: { id: 'c.nearmiss.p', nl: 'Waar kan ik een bijna-ongeluk melden?', en: 'Where can I report a near-accident?' },
+    situation: {
+      id: 'c.nearmiss.s',
+      en: 'A colleague trips over a cord and almost falls. He laughs: "Niks aan de hand." What do you do?',
+      nl: 'Niks aan de hand.',
+    },
+    // The help languages say "he laughs" (a colleague, masculine): a man speaks.
+    speaker: 'm',
+    options: [
+      { id: 'c.nearmiss.o1', en: 'Put the cord away, and tell your supervisor.', best: true },
+      { id: 'c.nearmiss.o2', en: 'Laugh with him: nobody was hurt.', best: false },
+      { id: 'c.nearmiss.o3', en: 'Tell the boss that he walks carelessly.', best: false },
+    ],
+    why: { id: 'c.nearmiss.w', en: 'Next time someone can really fall. The report is about the cord, not about your colleague: so the company can make it safe.' },
+  }),
   tip({
     id: 'c.direct',
     lessonId: 'l.things',

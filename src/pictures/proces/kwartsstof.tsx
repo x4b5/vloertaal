@@ -1,46 +1,38 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, SKIN } from '../kit';
+import { ExclaimMark, Ground, Move, PAL } from '../kit';
+import { Bust } from '../bust';
 
-/** The dust: small grey dots on a curve from the top of the heap to the nose. */
+/** The dust: small grey dots rising from the heap and drifting to his face. */
 const DOTS: [number, number, number][] = [
-  [34, 70, 2.6], [28, 62, 2], [40, 60, 2.8], [34, 52, 2.2], [46, 50, 2.6], [42, 42, 2], [54, 44, 2.6],
-  [52, 36, 2.2], [62, 40, 2.4], [66, 34, 1.8], [70, 40, 1.8], [24, 54, 1.6], [48, 30, 1.6],
+  [26, 70, 2.6], [35, 66, 2.2], [22, 60, 2], [31, 56, 2.8], [41, 59, 2.4], [37, 48, 2.2], [47, 51, 2.6],
+  [29, 44, 1.8], [45, 40, 2], [55, 45, 2.4], [53, 57, 2], [61, 51, 2.2], [63, 62, 2], [57, 67, 2.2],
+  [44, 67, 1.8], [52, 34, 1.6], [67, 72, 1.8], [62, 77, 2], [70, 81, 1.6],
 ];
 
 export default {
-  // "het kwartsstof": the quartz dust — a heap of light sand/clay at the bottom left; a cloud of fine grey dust
-  // dots rises from it and drifts to the nose of a man (seen from the side, right), whose lungs show pink on
-  // his chest. On the intro card the dust keeps drifting from the heap to his nose (three rounds).
-  'w.kwartsstof': () => {
-    const [s, sh] = SKIN.henk;
-    return (
-      <g strokeLinejoin="round" strokeLinecap="round">
-        <Ground cx={36} cy={105} rx={28} ry={3.5} />
-        {/* The heap of sand */}
-        <path d="M8 104Q14 80 34 76Q52 78 62 104Z" fill={PAL.card} />
-        <path d="M40 77Q54 82 62 104H46Q48 88 40 77Z" fill={PAL.cardShade} />
-        <circle cx="24" cy="94" r="1.6" fill={PAL.cardDark} />
-        <circle cx="36" cy="88" r="1.6" fill={PAL.cardDark} />
-        <circle cx="46" cy="96" r="1.6" fill={PAL.cardDark} />
-        {/* The man from the side, facing left: shirt, neck, head with nose and hair */}
-        <path d="M70 112V80Q70 64 88 62H96Q112 64 112 80V112Z" fill={PAL.blue} />
-        <path d="M104 64Q112 68 112 80V112H104Z" fill={PAL.blueShade} />
-        <rect x="86" y="50" width="12" height="16" rx="4" fill={sh} />
-        <path d="M80 40Q80 20 94 20Q106 20 106 34Q106 52 92 54Q84 54 82 48L78 47Q75 46 76 43L74 39Q73 37 76 36L80 35Z" fill={s} />
-        <path d="M80 30Q82 16 96 17Q108 18 107 32Q106 40 102 44Q100 34 94 30Q88 30 80 30Z" fill={PAL.steel} />
-        <circle cx="99" cy="38" r="3.4" fill={sh} />
-        <circle cx="84" cy="33" r="1.8" fill={PAL.ink} />
-        {/* His lungs */}
-        <path d="M89 74Q82 74 81 86Q80 96 88 96Q92 96 92 90V76Q92 74 89 74Z" fill={PAL.redLight} />
-        <path d="M95 74Q102 74 103 86Q104 96 96 96Q92 96 92 90V76Q92 74 95 74Z" fill={PAL.redLight} />
-        <path d="M92 68V78M92 78L87 84M92 78L97 84" stroke={PAL.red} strokeWidth="2" />
-        {/* The dust drifting to his nose */}
-        <Move kind="from" dx={-20} dy={22}>
-          {DOTS.map(([x, y, r], i) => (
-            <circle key={i} cx={x} cy={y} r={r} fill={PAL.steel} />
-          ))}
-        </Move>
-      </g>
-    );
-  },
+  // "het kwartsstof": the quartz dust — a heap of light sand at the bottom left; a cloud of fine grey dust
+  // rises from it and drifts to the face of Bram (the kit's Bust), who wears no mask; a red exclamation
+  // mark: it is dangerous to breathe. On the intro card the dust keeps drifting from the heap to his
+  // face (three rounds).
+  'w.kwartsstof': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={28} cy={105} rx={22} ry={3.4} />
+      {/* The heap of sand */}
+      <path d="M6 104Q11 84 27 80Q41 82 50 104Z" fill={PAL.card} />
+      <path d="M33 81Q44 86 50 104H38Q40 90 33 81Z" fill={PAL.cardShade} />
+      <circle cx="18" cy="96" r="1.6" fill={PAL.cardDark} />
+      <circle cx="28" cy="90" r="1.6" fill={PAL.cardDark} />
+      <circle cx="36" cy="98" r="1.6" fill={PAL.cardDark} />
+      <Bust who="bram" x={82} y={122} scale={0.6} emotion="sick" bold />
+      {/* The dust drifting to his face */}
+      <Move kind="from" dx={-20} dy={22}>
+        {/* The haze of the fine dust, and its grains */}
+        <path d="M22 76Q13 66 21 56Q21 44 33 42Q40 31 52 37Q63 34 66 45Q76 51 74 62Q81 71 75 80Q70 87 63 83Q55 89 48 80Q38 86 31 79Q26 82 22 76Z" fill={PAL.mist} opacity=".6" />
+        {DOTS.map(([x, y, r], i) => (
+          <circle key={i} cx={x} cy={y} r={r} fill={PAL.steel} />
+        ))}
+      </Move>
+      <ExclaimMark x={101} y={30} size={26} />
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;

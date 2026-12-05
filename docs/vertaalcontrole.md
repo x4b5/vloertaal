@@ -3027,3 +3027,64 @@ als bewijs en niet als kassabon, de vrachtbrief bij een kapotte levering).
 - **prs:** 'رف' (de plank): check.
 - **Letterlijk:** de letterlijke vertaling van *de klok rond werken* klinkt in elke taal raar.
   Dat is de bedoeling.
+
+## Veiligheid: twee nieuwe lessen (5 december 2026)
+
+Twee nieuwe lessen in Veiligheid (`u.safety`), na "Dit heb ik nog niet geleerd" (`l.notyet`):
+"Veilig tillen" (`l.lift`) en "Waarschuwen en melden" (`l.nearmiss`), met hun tips `c.lift` en
+`c.nearmiss`, de uitleg bij de gesprekjes en één regel "Kun je nu" (`kjn.u.safety.3`). Alles met AI
+vertaald en nog niet nagelezen (`// nieuw, nalezen`).
+
+- **Alle talen:** *het bijna-ongeluk*: liefst het gewone woord uit de veiligheid op het werk, kort
+  genoeg voor A2. De titel van `c.nearmiss` ("Reporting is not telling on someone") moet het gewone
+  woord voor verklikken gebruiken, niet een te zwaar woord als 'beschuldigen'.
+- **uk / pl:** *w.onveilig* was eerst hetzelfde woord als *w.gevaarlijk* ('небезпечний',
+  'niebezpieczny'); nu 'не безпечний (тут є ризик)' en 'nie jest bezpieczny (jest ryzyko)'. Check.
+- **es:** 'chivarse' (verklikken) is Spaans uit Spanje; check of het voor Latijns-Amerikanen goed is.
+- **pt:** 'chibar-se' is informeel Europees Portugees: check.
+- **fr / de:** 'dénoncer' en 'Petzen': check. *w.hulpmiddel*: 'aide à la manutention', 'Hebegerät'.
+- **tr:** voor het bijna-ongeluk 'ucuz atlatılan kaza', zoals in `c.unsafe`; in de veiligheid op het
+  werk is 'ramak kala' het gewone woord. Kiezen, en dan ook `c.unsafe` gelijk maken.
+- **bg:** 'почти злополука' zonder lidwoord (met lidwoord klinkt het raar).
+- **ar:** 'شبه حادث' (bijna-ongeluk) en 'وشاية' (verklikken): check.
+- **ti:** 'ምኽሳስ' (verklikken) kan als 'beschuldigen' klinken; 'ዝፈሰሰ ማይ' (gemorst water) voor
+  de plas. Check.
+- **so:** 'qof la gudbiyo' (iemand verraden): check of er een gewoner woord is.
+- **fa / prs:** 'شبه‌حادثه' (bijna-ongeluk) is het Iraanse woord; is het in het Dari ook gewoon? En
+  in het Dari: 'کراچی دستی' (kar), 'لفت' (lift), 'تیله کردن' (duwen); 'چغلی کردن' (verklikken).
+
+## Klanken: vierde les "i of ie, o of oo, e of ee" (5 december 2026)
+
+Nieuwe les in Klanken (`u.sounds`, `l.vowels`): vis – vies, rok – rook, pen – peen, drie zinnen en
+een gesprekje (`src/i18n/sounds/<lang>.ts`). Met AI vertaald, nog niet nagelezen.
+
+- **es:** de titel is 'i/ie, o/oo, e/ee': met 'o u oo' (de gewone spelling) leest een leerling de
+  'u' als de Nederlandse letter. *w.kl.vis* is 'el pez, el pescado' (dier en eten).
+- **ro / uk:** 'de machine' is 'utilaj' en 'машина' (kan ook 'auto' zijn): check.
+- **ar:** *s.vowels.3* is een m/f/x-vorm (عندكَ / عندكِ, alleen de klinkertekens verschillen);
+  x 'هل يوجد قلم لي؟'. *s.vowels.1* x 'يُرجى غسل اليدين'.
+- **ti:** 'ጉና' (rok) en 'ረሲሐን ኣለዋ' (ze zijn vies): check.
+- **tr:** titel 'i mi ie mi, o mu oo mu, e mi ee mi' (zoals *l.shortlong*).
+- **prs:** Dari-woorden زردک (peen), کچالو (aardappel), چرک (vies): check.
+- **de:** 'der Stift' voor de pen ('Kugelschreiber' is preciezer maar langer).
+
+## Veiligheid op het werk: vijfde les "Werken op hoogte" (5 december 2026)
+
+Een vijfde les in Veiligheid op het werk (`u.safework`), na de werkvergunning (`l.permitwork`):
+"Werken op hoogte" (`l.height`), met de tip `c.height`, de uitleg bij het gesprekje en één regel
+"Kun je nu" (`kjn.u.safework.3`). Alles met AI vertaald en nog niet nagelezen (`// nieuw, nalezen`).
+
+- **Alle talen:** *de hoogwerker*: het gewone werkwoord, liefst niet een omschrijving. Nu: de
+  'Hubarbeitsbühne', fr 'nacelle élévatrice', es 'plataforma elevadora', pt 'plataforma elevatória',
+  ro 'nacelă', pl 'podnośnik koszowy', uk / bg 'автовишка', tr 'yükseltici platform', ar 'رافعة
+  السلّة', fa 'بالابر سبدی', prs 'بالابر سبددار'. In so ('mashiinka kor-u-qaadista') en ti ('ሰብ
+  መልዓሊ ማሽን') is het een omschrijving: check of er een gewoner woord is.
+- **Alle talen:** *drie steunpunten* (two feet and one hand): het gewone veiligheidswoord, bv. de
+  'Drei-Punkt-Regel', fr 'trois points d’appui', pl 'trzy punkty podparcia'.
+- **fr:** *de leuning*: nu 'la rambarde'; 'le garde-corps' is het technische woord voor de leuning
+  langs een rand. Kiezen.
+- **de:** het goede antwoord van de situatie is 'Frag nach einem Gerüst oder einer
+  Hubarbeitsbühne.' (zonder leidinggevende, net als het Engels).
+- **pt:** *de ladder* is 'escada'; 'escadote' is de trap van `c.repairs`.
+- **so / prs:** *de leuning*: so 'gacan-qabsi', prs 'کتاره': check of dit de gewone woorden zijn.
+- **ti:** de vrouwelijke en meervoudige gebiedende wijs (f en x) in de tip nalezen.

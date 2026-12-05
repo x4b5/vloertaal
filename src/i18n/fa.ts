@@ -551,6 +551,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'سرعت', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'کلمه، صدا به صدا', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'صدا', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'دهان', // nieuw, nalezen
+    cueLips: 'لب\u200cها', // nieuw, nalezen
+    cueTongue: 'زبان', // nieuw, nalezen
+    cueLength: 'مدت', // nieuw, nalezen
+    cueJawClosed: 'تقریباً بسته', // nieuw, nalezen
+    cueJawHalf: 'نیمه\u200cباز', // nieuw, nalezen
+    cueJawOpen: 'کاملاً باز', // nieuw, nalezen
+    cueLipsForward: 'گرد، رو به جلو', // nieuw, nalezen
+    cueLipsRound: 'کمی گرد', // nieuw, nalezen
+    cueLipsWideTight: 'کشیده و سفت', // nieuw, nalezen
+    cueLipsWide: 'کشیده', // nieuw, nalezen
+    cueLipsRelaxed: 'شل', // nieuw, nalezen
+    cueHigh: 'بالا', // nieuw, nalezen
+    cueMid: 'وسط', // nieuw, nalezen
+    cueLow: 'پایین', // nieuw, nalezen
+    cueFront: 'جلو', // nieuw, nalezen
+    cueBack: 'عقب', // nieuw, nalezen
+    cueShort: 'کوتاه', // nieuw, nalezen
+    cueLong: 'بلند', // nieuw, nalezen
     commLabel: "ارتباط", // nieuw, nalezen // nagelezen AI 28 nov
   },
   gloss: {
@@ -822,6 +841,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "کنار ورودی منتظر آمبولانس می‌مانم.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "وقتی با او حرف می‌زنی واکنش نشان می‌دهد؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "نه. واکنش نشان نمی‌دهد.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "بلند کردن ایمن", // nieuw, nalezen
+    'w.knieen': "زانوها", // nieuw, nalezen
+    'w.buigen': "خم کردن", // nieuw, nalezen
+    'w.rechtop': "صاف (با کمر صاف)", // nieuw, nalezen
+    'w.dichtbij': "نزدیک (کنار خودت)", // nieuw, nalezen
+    'w.hulpmiddel': "وسیلهٔ کمکی (چرخ‌دستی یا بالابر که کار سنگین را انجام می‌دهد)", // nieuw, nalezen
+    'w.tegelijk': "هم‌زمان", // nieuw, nalezen
+    's.lift.1': "زانوهایت را خم کن، نه کمرت را.", // nieuw, nalezen
+    's.lift.2': "جعبه را نزدیک بدنت نگه دار.", // nieuw, nalezen
+    's.lift.3': "این جعبه خیلی سنگین است. می‌شود یک لحظه کمک کنی؟", // nieuw, nalezen
+    'c.lift.q': "با هم بلندش کنیم؟", // nieuw, nalezen
+    'c.lift.a': "آره. با شمارهٔ سه هم‌زمان بلند می‌کنیم.", // nieuw, nalezen
+    'l.nearmiss': "هشدار دادن و گزارش دادن", // nieuw, nalezen
+    'w.onveilig': "ناایمن", // nieuw, nalezen
+    'w.waarschuwen': "هشدار دادن", // nieuw, nalezen
+    'w.bijnaongeluk': "شبه‌حادثه (نزدیک بود اتفاقی بیفتد، کسی آسیب ندید)", // nieuw, nalezen
+    'w.snoer': "سیم (سیم برق دستگاه یا چراغ)", // nieuw, nalezen
+    'w.plas': "چالهٔ آب (آب یا روغن روی زمین)", // nieuw, nalezen
+    'w.omvallen': "افتادن، واژگون شدن", // nieuw, nalezen
+    's.nearmiss.1': "مواظب باش، یک سیم روی زمین است.", // nieuw, nalezen
+    's.nearmiss.2': "آن ستون بار نزدیک است بیفتد.", // nieuw, nalezen
+    's.nearmiss.3': "می‌خواهم یک شبه‌حادثه را گزارش بدهم.", // nieuw, nalezen
+    'c.nearmiss.q': "کسی آسیب دیده؟", // nieuw, nalezen
+    'c.nearmiss.a': "نه، ولی نزدیک بود اتفاقی بیفتد.", // nieuw, nalezen
     'l.roster': "برنامهٔ کاری‌ات", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "برنامهٔ کاری هفتگی (چه کسی این هفته کی کار می‌کند)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "اپ برنامهٔ کاری (شیفت‌هایت روی گوشی‌ات)", // nieuw, nalezen // nagelezen AI 28 nov

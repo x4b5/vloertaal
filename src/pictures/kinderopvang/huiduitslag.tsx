@@ -1,41 +1,28 @@
 import type { JSX } from 'react';
-import { PAL, SKIN, Shade } from '../kit';
+import { PAL, SKIN } from '../kit';
+import { ChildBust } from '../child';
 
-/** The red spots of the rash: [x, y, r]. */
-const SPOTS: [number, number, number][] = [
-  [41, 68, 3], [48, 75, 2.6], [38, 77, 2.4], [77, 68, 3], [81, 77, 2.6], [71, 76, 2.4],
-  [54, 46, 2.4], [67, 43, 2.8], [60, 85, 2.4], [52, 93, 2.4], [67, 94, 2.6],
+/** The rash in the child's own box (ChildBust, 120 x 140): pink patches [x, y, r], each with a few red dots. */
+const PATCHES: [number, number, number][] = [
+  [47.4, 80, 5.4], [72.6, 80, 5.4], [56.4, 61, 3.8], [64.4, 91.6, 3.4], [57.4, 93, 2.6],
+];
+const DOTS: [number, number, number][] = [
+  [45.4, 78.4, 1.7], [49.2, 79.8, 1.5], [46.6, 82.6, 1.5], [50.4, 83.2, 1.3],
+  [74.6, 78.4, 1.7], [70.8, 79.8, 1.5], [73.4, 82.6, 1.5], [69.6, 83.2, 1.3],
+  [55, 60.2, 1.4], [58, 62, 1.3], [63.4, 90.8, 1.4], [66.2, 92.6, 1.3], [57.4, 93.4, 1.3],
 ];
 
 export default {
-  // "de huiduitslag": the rash — a toddler's head and shoulders, a little unhappy, with red spots all
-  // over its cheeks, forehead, chin and neck.
-  'w.huiduitslag': () => {
-    const [s, sh] = SKIN.bram;
-    return (
-      <g strokeLinejoin="round" strokeLinecap="round">
-        {/* Shoulders and neck */}
-        <Shade color={PAL.yellowShade} opacity={1} at={[98, 106, 10, 20]}>
-          <path d="M24 114Q24 96 44 94H76Q96 96 96 114Z" fill={PAL.yellow} />
-        </Shade>
-        <path d="M42 94Q60 104 78 94V90H42Z" fill={s} />
-        {/* The head */}
-        <circle cx="60" cy="54" r="31" fill={PAL.cardDark} />
-        <circle cx="31" cy="62" r="6" fill={s} />
-        <circle cx="89" cy="62" r="6" fill={sh} />
-        <Shade color={sh} opacity={1} at={[90, 64, 10, 34]}>
-          <ellipse cx="60" cy="61" rx="27.6" ry="27" fill={s} />
-        </Shade>
-        <path d="M32 50Q34 26 60 25Q86 26 88 50Q74 34 50 36Q40 40 32 50Z" fill={PAL.cardDark} />
-        {/* An unhappy little face */}
-        <ellipse cx="50" cy="62" rx="2.6" ry="3.2" fill={PAL.ink} />
-        <ellipse cx="70" cy="62" rx="2.6" ry="3.2" fill={PAL.ink} />
-        <path d="M54 79Q60 76 66 79" fill="none" stroke={PAL.mouth} strokeWidth="2.4" />
-        {/* The spots */}
-        {SPOTS.map(([x, y, r]) => (
-          <circle key={`${x}-${y}`} cx={x} cy={y} r={r} fill={PAL.red} />
-        ))}
+  // "de huiduitslag": the rash — a toddler's head and shoulders (the style-B child of child.tsx), a
+  // little worried, with pink patches of small red spots on its cheeks, forehead and chin.
+  'w.huiduitslag': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <ChildBust x={60} y={118} scale={1.08} age="toddler" skin={SKIN.bram} hair="bob" tone="light" lash shirt={[PAL.yellow, PAL.yellowShade]} emotion="worried" />
+      {/* The spots, in the bust's own box */}
+      <g transform="translate(60 118) scale(1.08) translate(-60 -134)">
+        {PATCHES.map(([x, y, r]) => <circle key={`p${x}-${y}`} cx={x} cy={y} r={r} fill={PAL.redLight} opacity=".85" />)}
+        {DOTS.map(([x, y, r]) => <circle key={`d${x}-${y}`} cx={x} cy={y} r={r} fill={PAL.red} />)}
       </g>
-    );
-  },
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;

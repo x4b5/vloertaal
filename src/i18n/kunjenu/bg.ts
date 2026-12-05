@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Мога да повторя кратки изречения с трудни звуци.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Мога да разбера предупреждение като „Pas op!“.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Мога да кажа, че още не са ме научили на нещо.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Мога да помоля за помощ, когато нещо е твърде тежко.", // nieuw, nalezen
     'kjn.u.emergency.1': "Мога да попитам къде е пожарогасителят.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Мога да съобщя за злополука.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Мога да кажа какъв опит имам.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -180,6 +182,8 @@ const t: CultureTranslation = {
     // "Veiligheid op het werk" and the VOG (23 November 2026).
     'kjn.u.safework.1': "Мога да разпозная някои думи за знаците за безопасност и пожара.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Мога да попитам дали препаратът е отровен.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
+    'kjn.u.safework.3': "Мога да помоля колега да държи стълбата.", // nieuw, nalezen
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Мога да кажа, че налягането е твърде високо.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Мога да разкажа при предаването на смяната какво е станало.", // nieuw, nalezen // nagelezen AI 28 nov
