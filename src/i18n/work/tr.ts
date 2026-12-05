@@ -5333,43 +5333,43 @@ const t: CultureTranslation = {
     'l.lastday': "Son iş günün", // nieuw, nalezen
     'w.inleveren': "teslim etmek (geri vermek)", // nieuw, nalezen
     'w.laatstewerkdag': "son iş günü", // nieuw, nalezen
-    'w.ontvangstbewijs': "alındı belgesi (geri verdiğini gösteren kâğıt)", // nieuw, nalezen
+    'w.ontvangstbewijs': "alındı belgesi, kanıt (onu senden aldıklarını gösteren kâğıt)", // nieuw, nalezen
     'w.spullen': "eşyalar, eşyaların", // nieuw, nalezen
     'w.samenwerking': "birlikte çalışma, iş birliği", // nieuw, nalezen
     'w.missen': "(birini) özlemek", // nieuw, nalezen
     's.lastday.1': "Kartımı ve iş kıyafetlerimi nereye teslim etmeliyim?", // nieuw, nalezen
-    's.lastday.2': "Güzel iş birliği için teşekkürler.", // nieuw, nalezen
+    's.lastday.2': "Birlikte çalıştığımız güzel zaman için teşekkürler.", // nieuw, nalezen
     's.lastday.3': "Depozitomu geri alacak mıyım?", // nieuw, nalezen
     'c.lastday.q': "Bugün son iş günün, değil mi?", // nieuw, nalezen
     'c.lastday.a': "Evet. Hepinizi özleyeceğim!", // nieuw, nalezen
-    'c.lastday': "Son gün: teslim et ve vedalaş", // nieuw, nalezen
+    'c.lastday': "Son günün: eşyaları geri ver ve vedalaş", // nieuw, nalezen
     'c.lastday.b': "Son gününde şirkete ait olanları teslim et: kartını, anahtarları, iş kıyafetlerini ve aletleri. Bir alındı belgesi (ontvangstbewijs) ya da her şeyin geri verildiğini yazan kısa bir e-posta iste. Depozito (borg) ödedin mi? Onu ne zaman geri alacağını sor. İş arkadaşlarınla ve amirinle vedalaş. Kısa bir teşekkür güzel bir anı bırakır ve ileride bir referansa ihtiyacın olabilir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.lastday.p': "Her şeyi teslim ettiğime dair bir belge alabilir miyim?", // nieuw, nalezen
     'c.lastday.s': "Son günün. Anahtarlarını ve iş kıyafetlerini teslim ediyorsun. Kimse bir şey yazmıyor. Ne yaparsın?", // nieuw, nalezen
-    'c.lastday.o1': "Alındı belgesi ya da e-posta istersin.", // nieuw, nalezen
+    'c.lastday.o1': "Alındı belgesi ya da kısa bir e-posta istersin.", // nieuw, nalezen
     'c.lastday.o2': "Hiçbir şey: nasılsa hatırlarlar.", // nieuw, nalezen
-    'c.lastday.o3': "Sorana kadar kıyafetleri saklarsın.", // nieuw, nalezen
-    'c.lastday.w': "Bazen şirket sonradan bir şeyin eksik olduğunu söyler ve son maaşından para keser. Alındı belgesi her şeyi teslim ettiğini gösterir.", // nieuw, nalezen
+    'c.lastday.o3': "Çıkıp gidersin: kontrol etmek onların işi.", // nieuw, nalezen
+    'c.lastday.w': "Bazen şirket sonradan bir şeyin eksik olduğunu söyler ve bunun için para ister. Alındı belgesi her şeyi teslim ettiğini gösterir.", // nieuw, nalezen
     'l.photo': "Fotoğrafla göster", // nieuw, nalezen
     'w.fotomaken': "fotoğraf çekmek", // nieuw, nalezen
-    'w.beschadiging': "hasar", // nieuw, nalezen
+    'w.beschadiging': "hasarlı yer (örneğin bir göçük ya da çizik)", // nieuw, nalezen
     'w.knipperen': "yanıp sönmek (bir ışık)", // nieuw, nalezen
     'w.wazig': "bulanık (net değil)", // nieuw, nalezen
     'w.scheur': "çatlak, yırtık", // nieuw, nalezen
-    'w.vastleggen': "kaydetmek (unutulmasın diye)", // nieuw, nalezen
+    'w.vastleggen': "belgelemek, kayda geçirmek (fotoğrafla ya da yazıyla, unutulmasın diye)", // nieuw, nalezen
     's.photo.1': "Hasarın fotoğrafını çekiyorum.", // nieuw, nalezen
     's.photo.2': "Fotoğraf bulanık. Bir tane daha çekeceğim.", // nieuw, nalezen
     's.photo.3': "Burada fotoğraf çekebilir miyim?", // nieuw, nalezen
     'c.photo.q': "Makinenin nesi var?", // nieuw, nalezen
-    'c.photo.a': "Bu ışık yanıp sönüyor. Sana bir fotoğraf göndereceğim.", // nieuw, nalezen
+    'c.photo.a': "Kırmızı bir ışık yanıp sönüyor. Sana bir fotoğraf göndereceğim.", // nieuw, nalezen
     'c.photo': "Sorunu bir fotoğrafla göster", // nieuw, nalezen
-    'c.photo.b': "Bir şey kırık ya da hasarlı mı ve bunu Hollandaca anlatmak zor mu? Bir fotoğraf çek ve kısa bir cümleyle amirine gönder: ne ve nerede. Önce fotoğraf çekmenin serbest olup olmadığını sor. Bazı yerlerde serbest değildir, örneğin hastaların, çocukların ya da gizli ürünlerin olduğu yerlerde. Bir kişinin fotoğrafını asla sormadan çekme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.photo.b': "Bir şey kırık ya da hasarlı mı ve bunu Hollandaca anlatmak zor mu? Bir fotoğraf çek ve kısa bir cümleyle amirine gönder: ne ve nerede. Önce fotoğraf çekmenin serbest olup olmadığını sor. Bazı yerlerde serbest değildir, örneğin hastaların, çocukların ya da gizli ürünlerin olduğu yerlerde. Bir kişinin fotoğrafını asla sormadan çekme ve iş fotoğraflarını asla internette paylaşma. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.photo.p': "Sana sorunun bir fotoğrafını göndereceğim.", // nieuw, nalezen
     'c.photo.s': "Kırık bir kutuyla bir teslimat geliyor. Amirin orada değil. Ne yaparsın?", // nieuw, nalezen
     'c.photo.o1': "Fotoğraf çeker ve amirine gönderirsin.", // nieuw, nalezen
-    'c.photo.o2': "Kırık kutuyu atarsın.", // nieuw, nalezen
+    'c.photo.o2': "Kutuyu diğerleriyle birlikte rafa koyarsın.", // nieuw, nalezen
     'c.photo.o3': "Amirin bunu sorana kadar beklersin.", // nieuw, nalezen
-    'c.photo.w': "Fotoğraf neyin yanlış olduğunu hemen gösterir. Amirin hızlı karar verebilir ve fotoğraf hasarın geldiğinde zaten olduğunu gösterir.", // nieuw, nalezen
+    'c.photo.w': "Fotoğraf neyin yanlış olduğunu hemen gösterir. Amirin hızlı karar verebilir ve fotoğraf hasarın geldiğinde zaten olduğunu gösterir. Şoför hâlâ orada mı? O zaman ondan hasarı irsaliyeye de yazmasını iste.", // nieuw, nalezen
     // "Klanten helpen" (u.customers, 4 December 2026).
     'u.customers': "Müşterilere yardım etmek", // nieuw, nalezen
     'l.greetvisitor': "Bir ziyaretçi sana bir şey soruyor", // nieuw, nalezen

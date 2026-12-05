@@ -160,8 +160,8 @@ const t: CultureTranslation = {
     'w.rolletjes.lit': "küçük tekerlekler üstünde yürümek", // nieuw, nalezen
     'w.kantjes': "olabildiğince az iş yapmak", // nieuw, nalezen
     'w.kantjes.lit': "küçük kenarlarını yürüyerek ondan koparmak", // nieuw, nalezen
-    'w.klokrond': "bütün gün ve bütün gece", // nieuw, nalezen
-    'w.klokrond.lit': "saat yuvarlak", // nieuw, nalezen
+    'w.klokrond': "gece gündüz, durmadan çalışmak", // nieuw, nalezen
+    'w.klokrond.lit': "saat yuvarlak çalışmak", // nieuw, nalezen
     's.busyday.1': "Biraz daha hızlı çalışmalıyız.", // nieuw, nalezen
     's.busyday.2': "İş kontrolden çıkıyor. Yardıma ihtiyacım var.", // nieuw, nalezen
     's.busyday.3': "Neyse ki her şey yine sorunsuz gidiyor.", // nieuw, nalezen
@@ -174,7 +174,7 @@ const t: CultureTranslation = {
     'c.busyday.o1': "Biraz daha hızlı çalışmalıyız.", // nieuw, nalezen
     'c.busyday.o2': "Bir makineyi tamir etmeliyiz.", // nieuw, nalezen
     'c.busyday.o3': "Erken eve gidebiliriz.", // nieuw, nalezen
-    'c.busyday.w': "“Een tandje bijzetten” bir makinenin ya da bisikletin dişlilerinden gelir. Anlamı: biraz daha hızlı git.", // nieuw, nalezen
+    'c.busyday.w': "“Een tandje bijzetten” muhtemelen bir makinenin ya da bisikletin dişlilerinden gelir. Anlamı: biraz daha hızlı git.", // nieuw, nalezen
     'c.busyday.a.why': "Değişime hazır ve önce ne yapacağını soruyor.", // nieuw, nalezen
     'l.oops': "Bir şey ters gidince", // nieuw, nalezen
     'w.steekje': "küçük bir hata yapmak", // nieuw, nalezen
@@ -191,11 +191,11 @@ const t: CultureTranslation = {
     'w.puinruimen.lit': "moloz temizlemek", // nieuw, nalezen
     's.oops.1': "Özür dilerim, küçük bir hata yaptım.", // nieuw, nalezen
     's.oops.2': "Bir çözüm bulmak için birlikte konuşalım.", // nieuw, nalezen
-    's.oops.3': "Bunu yapamam. O zaman izin verilenden fazlasını yapmış olurum.", // nieuw, nalezen
+    's.oops.3': "Buna ben kendim karar vermem. Bu, izin verilenden fazlası olur.", // nieuw, nalezen
     'c.oops.q': "İyi bitti. Unutalım!", // nieuw, nalezen
     'c.oops.a': "Teşekkürler. Bir dahaki sefere daha dikkatli olacağım.", // nieuw, nalezen
     'c.oops': "Bir hatadan sonra: “zand erover”", // nieuw, nalezen
-    'c.oops.b': "Herkes işte hata yapar. Hemen söyle ve özür dile. Cevap çoğu zaman bir deyimdir: “Zand erover.” Bu şu demek: affedildi, unutalım. “Een steekje laten vallen” şu demek: küçük bir hata yapmak. Burada hata yapmak ayıp değildir. Saklamak daha kötüdür.", // nieuw, nalezen
+    'c.oops.b': "Herkes işte hata yapar. Hemen söyle ve özür dile. Cevap çoğu zaman bir deyimdir: “Zand erover.” Bu şu demek: affedildi, unutalım. “Een steekje laten vallen” şu demek: küçük bir hata yapmak. Burada bir hatadan utanmana gerek yok. Saklamak daha kötüdür.", // nieuw, nalezen
     'c.oops.p': "Özür dilerim, o benim hatamdı.", // nieuw, nalezen
     'c.oops.s': "Bir hata yaptın ve özür diledin. Amirin diyor ki: “Zand erover.” Ne demek istiyor?", // nieuw, nalezen
     'c.oops.o1': "Affedildi, unutalım.", // nieuw, nalezen

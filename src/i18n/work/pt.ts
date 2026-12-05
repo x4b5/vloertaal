@@ -5332,43 +5332,43 @@ const t: CultureTranslation = {
     'l.lastday': "O teu último dia de trabalho", // nieuw, nalezen
     'w.inleveren': "entregar (devolver)", // nieuw, nalezen
     'w.laatstewerkdag': "o último dia de trabalho", // nieuw, nalezen
-    'w.ontvangstbewijs': "o comprovativo (um papel que diz que devolveste)", // nieuw, nalezen
+    'w.ontvangstbewijs': "o comprovativo, a prova (um papel que diz que o receberam de ti)", // nieuw, nalezen
     'w.spullen': "as coisas, as tuas coisas", // nieuw, nalezen
-    'w.samenwerking': "a colaboração (trabalhar juntos)", // nieuw, nalezen
+    'w.samenwerking': "o trabalho em conjunto, a colaboração", // nieuw, nalezen
     'w.missen': "ter saudades (de alguém)", // nieuw, nalezen
     's.lastday.1': "Onde tenho de entregar o meu cartão e a minha roupa de trabalho?", // nieuw, nalezen
-    's.lastday.2': { m: "Obrigado pela boa colaboração.", f: "Obrigada pela boa colaboração.", x: "Agradeço a boa colaboração." }, // nieuw, nalezen
+    's.lastday.2': { m: "Obrigado pelo tempo agradável a trabalhar juntos.", f: "Obrigada pelo tempo agradável a trabalhar juntos.", x: "Agradeço o tempo agradável a trabalhar juntos." }, // nieuw, nalezen
     's.lastday.3': "Recebo a minha caução de volta?", // nieuw, nalezen
     'c.lastday.q': "Hoje é o teu último dia de trabalho, não é?", // nieuw, nalezen
     'c.lastday.a': "Sim. Vou ter saudades vossas!", // nieuw, nalezen
-    'c.lastday': "O último dia: entregar e despedir-te", // nieuw, nalezen
+    'c.lastday': "O teu último dia: devolver as coisas e despedir-te", // nieuw, nalezen
     'c.lastday.b': "No teu último dia, entrega o que é da empresa: o cartão, as chaves, a roupa de trabalho e as ferramentas. Pede um comprovativo (ontvangstbewijs), ou um e-mail curto a dizer que está tudo devolvido. Pagaste uma caução (borg)? Pergunta quando a recebes de volta. Despede-te dos teus colegas e do teu chefe. Um obrigado curto deixa uma boa recordação, e mais tarde podes precisar de uma referência. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.lastday.p': "Posso ter um comprovativo de que entreguei tudo?", // nieuw, nalezen
     'c.lastday.s': "É o teu último dia. Entregas as chaves e a roupa de trabalho. Ninguém aponta nada. O que fazes?", // nieuw, nalezen
     'c.lastday.o1': "Pedes um comprovativo ou um e-mail curto.", // nieuw, nalezen
     'c.lastday.o2': "Não fazes nada: eles vão lembrar-se.", // nieuw, nalezen
-    'c.lastday.o3': "Ficas com a roupa até a pedirem.", // nieuw, nalezen
-    'c.lastday.w': "Às vezes uma empresa diz mais tarde que falta alguma coisa, e tira dinheiro do teu acerto final de contas. Um comprovativo mostra que entregaste tudo.", // nieuw, nalezen
+    'c.lastday.o3': "Vais embora: verificar é trabalho deles.", // nieuw, nalezen
+    'c.lastday.w': "Às vezes uma empresa diz mais tarde que falta alguma coisa, e quer dinheiro por isso. Um comprovativo mostra que entregaste tudo.", // nieuw, nalezen
     'l.photo': "Mostra com uma fotografia", // nieuw, nalezen
     'w.fotomaken': "tirar uma fotografia", // nieuw, nalezen
-    'w.beschadiging': "o dano", // nieuw, nalezen
+    'w.beschadiging': "o estrago (uma parte danificada, por exemplo uma amolgadela ou um risco)", // nieuw, nalezen
     'w.knipperen': "piscar (uma luz)", // nieuw, nalezen
     'w.wazig': "desfocado (pouco nítido)", // nieuw, nalezen
     'w.scheur': "a racha, o rasgão", // nieuw, nalezen
-    'w.vastleggen': "registar (para não esquecer)", // nieuw, nalezen
+    'w.vastleggen': "registar (numa fotografia ou por escrito, para não esquecer)", // nieuw, nalezen
     's.photo.1': "Tiro uma fotografia do dano.", // nieuw, nalezen
     's.photo.2': "A fotografia está desfocada. Vou tirar outra.", // nieuw, nalezen
     's.photo.3': "Posso tirar fotografias aqui?", // nieuw, nalezen
     'c.photo.q': "O que é que a máquina tem?", // nieuw, nalezen
-    'c.photo.a': "Esta luzinha está a piscar. Vou mandar-te uma fotografia.", // nieuw, nalezen
+    'c.photo.a': "Está a piscar uma luzinha vermelha. Vou mandar-te uma fotografia.", // nieuw, nalezen
     'c.photo': "Mostra o problema com uma fotografia", // nieuw, nalezen
-    'c.photo.b': "Alguma coisa está partida ou danificada, e é difícil explicar em neerlandês? Tira uma fotografia e manda-a ao teu chefe, com uma frase curta: o quê e onde. Primeiro pergunta se é permitido tirar fotografias. Em alguns sítios não é, por exemplo onde há doentes, crianças ou produtos secretos. Nunca tires uma fotografia a uma pessoa sem perguntar. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.photo.b': "Alguma coisa está partida ou danificada, e é difícil explicar em neerlandês? Tira uma fotografia e manda-a ao teu chefe, com uma frase curta: o quê e onde. Primeiro pergunta se é permitido tirar fotografias. Em alguns sítios não é, por exemplo onde há doentes, crianças ou produtos secretos. Nunca tires uma fotografia a uma pessoa sem perguntar, e nunca partilhes fotografias do trabalho na internet. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.photo.p': "Vou mandar-te uma fotografia do problema.", // nieuw, nalezen
     'c.photo.s': "Chega uma entrega com uma caixa partida. O teu chefe não está. O que fazes?", // nieuw, nalezen
     'c.photo.o1': "Tiras uma fotografia e mandas ao teu chefe.", // nieuw, nalezen
-    'c.photo.o2': "Deitas fora a caixa partida.", // nieuw, nalezen
+    'c.photo.o2': "Pões a caixa na prateleira com o resto.", // nieuw, nalezen
     'c.photo.o3': "Esperas até o teu chefe perguntar por isso.", // nieuw, nalezen
-    'c.photo.w': "Uma fotografia mostra logo o que está mal. O teu chefe pode decidir depressa, e a fotografia mostra que o dano já lá estava quando chegou.", // nieuw, nalezen
+    'c.photo.w': "Uma fotografia mostra logo o que está mal. O teu chefe pode decidir depressa, e a fotografia mostra que o dano já lá estava quando chegou. O motorista ainda está aí? Então pede-lhe também que escreva o dano na guia de remessa.", // nieuw, nalezen
     // "Klanten helpen" (u.customers, 4 December 2026).
     'u.customers': "Ajudar os clientes", // nieuw, nalezen
     'l.greetvisitor': "Um visitante pergunta-te uma coisa", // nieuw, nalezen

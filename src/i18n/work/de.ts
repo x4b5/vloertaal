@@ -5332,43 +5332,43 @@ const t: CultureTranslation = {
     'l.lastday': "Dein letzter Arbeitstag", // nieuw, nalezen
     'w.inleveren': "abgeben (zurückgeben)", // nieuw, nalezen
     'w.laatstewerkdag': "der letzte Arbeitstag", // nieuw, nalezen
-    'w.ontvangstbewijs': "die Empfangsbestätigung (ein Papier, dass du es zurückgegeben hast)", // nieuw, nalezen
+    'w.ontvangstbewijs': "die Empfangsbestätigung, der Nachweis (ein Papier, dass sie es von dir bekommen haben)", // nieuw, nalezen
     'w.spullen': "die Sachen, deine Sachen", // nieuw, nalezen
-    'w.samenwerking': "die Zusammenarbeit", // nieuw, nalezen
+    'w.samenwerking': "das Zusammenarbeiten, die Zusammenarbeit", // nieuw, nalezen
     'w.missen': "(jemanden) vermissen", // nieuw, nalezen
     's.lastday.1': "Wo muss ich meine Karte und meine Arbeitskleidung abgeben?", // nieuw, nalezen
-    's.lastday.2': "Danke für die gute Zusammenarbeit.", // nieuw, nalezen
+    's.lastday.2': "Danke für die schöne Zeit der Zusammenarbeit.", // nieuw, nalezen
     's.lastday.3': "Bekomme ich meine Kaution zurück?", // nieuw, nalezen
     'c.lastday.q': "Heute ist dein letzter Arbeitstag, oder?", // nieuw, nalezen
     'c.lastday.a': "Ja. Ich werde euch alle vermissen!", // nieuw, nalezen
-    'c.lastday': "Letzter Tag: alles abgeben und Abschied nehmen", // nieuw, nalezen
-    'c.lastday.b': "Gib an deinem letzten Tag ab, was der Firma gehört: deine Karte, Schlüssel, Arbeitskleidung und Werkzeug. Bitte um eine Empfangsbestätigung (ontvangstbewijs) oder eine kurze Mail, dass alles zurück ist. Hast du eine Kaution (borg) bezahlt? Frag, wann du sie zurückbekommst. Verabschiede dich von deinen Kollegen und deinem Vorgesetzten. Ein kurzes Dankeschön hinterlässt eine gute Erinnerung, und vielleicht brauchst du später eine Referenz. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.lastday': "Dein letzter Tag: Sachen zurückgeben und Abschied nehmen", // nieuw, nalezen
+    'c.lastday.b': "Gib an deinem letzten Tag ab, was der Firma gehört: deine Karte, Schlüssel, Arbeitskleidung und Werkzeug. Bitte um eine Empfangsbestätigung (ontvangstbewijs) oder eine kurze E-Mail, dass alles zurück ist. Hast du eine Kaution (borg) bezahlt? Frag, wann du sie zurückbekommst. Verabschiede dich von deinen Kollegen und deinem Vorgesetzten. Ein kurzes Dankeschön hinterlässt eine gute Erinnerung, und vielleicht brauchst du später eine Referenz. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.lastday.p': "Kann ich einen Nachweis bekommen, dass ich alles abgegeben habe?", // nieuw, nalezen
     'c.lastday.s': "Es ist dein letzter Tag. Du gibst deine Schlüssel und Arbeitskleidung ab. Niemand schreibt etwas auf. Was machst du?", // nieuw, nalezen
-    'c.lastday.o1': "Bitte um eine Quittung oder kurze Mail.", // nieuw, nalezen
+    'c.lastday.o1': "Bitte um eine Bestätigung oder kurze E-Mail.", // nieuw, nalezen
     'c.lastday.o2': "Nichts: Sie wissen es ja noch.", // nieuw, nalezen
-    'c.lastday.o3': "Behalte die Kleidung, bis sie fragen.", // nieuw, nalezen
-    'c.lastday.w': "Manchmal sagt eine Firma später, dass etwas fehlt, und zieht Geld vom letzten Lohn ab. Eine Empfangsbestätigung zeigt, dass du alles abgegeben hast.", // nieuw, nalezen
+    'c.lastday.o3': "Geh einfach: Prüfen ist ihre Aufgabe.", // nieuw, nalezen
+    'c.lastday.w': "Manchmal sagt eine Firma später, dass etwas fehlt, und will Geld dafür. Eine Empfangsbestätigung zeigt, dass du alles abgegeben hast.", // nieuw, nalezen
     'l.photo': "Zeig es mit einem Foto", // nieuw, nalezen
     'w.fotomaken': "ein Foto machen", // nieuw, nalezen
-    'w.beschadiging': "der Schaden, die Beschädigung", // nieuw, nalezen
+    'w.beschadiging': "die beschädigte Stelle (zum Beispiel eine Delle oder ein Kratzer)", // nieuw, nalezen
     'w.knipperen': "blinken (ein Licht)", // nieuw, nalezen
     'w.wazig': "unscharf (nicht scharf)", // nieuw, nalezen
     'w.scheur': "der Riss", // nieuw, nalezen
-    'w.vastleggen': "festhalten (damit man es nicht vergisst)", // nieuw, nalezen
+    'w.vastleggen': "festhalten (auf einem Foto oder schriftlich, damit man es nicht vergisst)", // nieuw, nalezen
     's.photo.1': "Ich mache ein Foto von dem Schaden.", // nieuw, nalezen
     's.photo.2': "Das Foto ist unscharf. Ich mache noch eins.", // nieuw, nalezen
     's.photo.3': "Darf ich hier Fotos machen?", // nieuw, nalezen
     'c.photo.q': "Was ist mit der Maschine los?", // nieuw, nalezen
-    'c.photo.a': "Diese Lampe blinkt. Ich schicke dir ein Foto.", // nieuw, nalezen
+    'c.photo.a': "Eine rote Lampe blinkt. Ich schicke dir ein Foto.", // nieuw, nalezen
     'c.photo': "Zeig das Problem mit einem Foto", // nieuw, nalezen
-    'c.photo.b': "Ist etwas kaputt oder beschädigt, und ist es schwer, das auf Niederländisch zu erklären? Mach ein Foto und schick es deinem Vorgesetzten, mit einem kurzen Satz: was und wo. Frag zuerst, ob Fotos erlaubt sind. An manchen Orten sind sie es nicht, zum Beispiel wo Patienten, Kinder oder geheime Produkte sind. Fotografiere nie eine Person, ohne zu fragen. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.photo.b': "Ist etwas kaputt oder beschädigt, und ist es schwer, das auf Niederländisch zu erklären? Mach ein Foto und schick es deinem Vorgesetzten, mit einem kurzen Satz: was und wo. Frag zuerst, ob Fotos erlaubt sind. An manchen Orten sind sie es nicht, zum Beispiel wo Patienten, Kinder oder geheime Produkte sind. Fotografiere nie eine Person, ohne zu fragen, und teile nie Fotos von der Arbeit im Internet. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.photo.p': "Ich schicke dir ein Foto von dem Problem.", // nieuw, nalezen
     'c.photo.s': "Eine Lieferung kommt mit einem kaputten Karton an. Dein Vorgesetzter ist nicht da. Was machst du?", // nieuw, nalezen
     'c.photo.o1': "Mach ein Foto und schick es deinem Vorgesetzten.", // nieuw, nalezen
-    'c.photo.o2': "Wirf den kaputten Karton weg.", // nieuw, nalezen
+    'c.photo.o2': "Stell den Karton zu den anderen ins Regal.", // nieuw, nalezen
     'c.photo.o3': "Warte, bis dein Vorgesetzter danach fragt.", // nieuw, nalezen
-    'c.photo.w': "Ein Foto zeigt sofort, was nicht stimmt. Dein Vorgesetzter kann schnell entscheiden, und das Foto zeigt, dass der Schaden schon bei der Lieferung da war.", // nieuw, nalezen
+    'c.photo.w': "Ein Foto zeigt sofort, was nicht stimmt. Dein Vorgesetzter kann schnell entscheiden, und das Foto zeigt, dass der Schaden schon bei der Lieferung da war. Ist der Fahrer noch da? Dann bitte ihn auch, den Schaden auf den Lieferschein zu schreiben.", // nieuw, nalezen
     // "Klanten helpen" (u.customers, 4 December 2026).
     'u.customers': "Kunden helfen", // nieuw, nalezen
     'l.greetvisitor': "Ein Besucher fragt dich etwas", // nieuw, nalezen
