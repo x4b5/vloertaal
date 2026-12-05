@@ -5,7 +5,7 @@ import { gloss, langTag, said as srText, saidLang, ui, type Bilingual } from '..
 import type { HelpLanguage, UiKey } from '../i18n/types';
 import { checkTyped, nextTileOrder, orderLine, sentenceOrders, typoMarks } from '../lib/answers';
 import { autoSpeak, autoSpeakAt, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
-import { followSayAloud, sayMode, stillInMs, type SayMode } from '../lib/sayAloud';
+import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
 import { dutchUi } from '../lib/track';
 import { allTiles, buildSteps, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/random';
@@ -262,7 +262,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: 
  * The say-it line's state on a word card: shown (with its text) and how often the "your turn"
  * sign has played. Before it shows, the line keeps its place (hidden), so nothing below moves.
  */
-export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, atOnce = false): { shown: SayMode | null; pulse: number } {
+export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, atOnce = false): { shown: SayMode | null; pulse: number; turn: number } {
   // `atOnce`: a sentence that does not play by itself ("Zeg het zo" of a tip): the line shows at
   // once, and the "your turn" sign plays after the learner has heard it (the owner, 5 November 2026).
   const [shown, setShown] = useState<SayMode | null>(mode === 'quiet' || atOnce ? mode : null);
@@ -279,7 +279,7 @@ export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, 
     before.current = mode;
     return followSayAloud(text, mode, { shown: setShown, pulse: () => setPulse((n) => n + 1) }, { stillIn: () => still.current() }, was);
   }, [text, mode, atOnce]);
-  return { shown, pulse };
+  return { shown, pulse, turn: turnMs(text) };
 }
 
 /** The Dutch of the two lines, written here (as NlPair's nl elsewhere): importing src/i18n/nl.ts
@@ -288,11 +288,19 @@ const SAY_NL = { sayItAloud: 'Zeg het hardop.', sayItQuietly: 'Zeg het zachtjes,
 
 /** "Zeg het hardop." (or softly, in your head) in Dutch and the help language, with three dots
  *  that light up after each other once ("your turn"), then stand still. Not a button. */
-export function SayAloudLine({ shown, pulse, lang, dutchOnly = false }: { shown: SayMode | null; pulse: number; lang?: HelpLanguage; dutchOnly?: boolean }) {
+export function SayAloudLine({ shown, pulse, turn = 0, lang, dutchOnly = false }: { shown: SayMode | null; pulse: number; turn?: number; lang?: HelpLanguage; dutchOnly?: boolean }) {
   const key = shown === 'quiet' ? 'sayItQuietly' : 'sayItAloud';
   const text = ui(key, lang);
   return (
-    <p className={`say-aloud ${shown ? '' : 'is-waiting'}`} aria-hidden={shown ? undefined : true}>
+    <p
+      // "Jouw beurt" (sayAloud.ts turnMs): after the sound, the line lights up and the bar under it
+      // fills in the time to say it again; then it is calm again. Continue is there all the time.
+      // A new key starts it again after each play.
+      key={pulse ? `turn-${pulse}` : 'line'}
+      className={`say-aloud ${shown ? '' : 'is-waiting'}${pulse && turn ? ' is-turn' : ''}`}
+      style={pulse && turn ? ({ '--turn-ms': `${turn}ms` } as React.CSSProperties) : undefined}
+      aria-hidden={shown ? undefined : true}
+    >
       <MouthIcon size={22} />
       <span className="say-aloud-text">
         {/* The Dutch keeps its own direction in a right-to-left screen (its full stop at its end,
@@ -305,6 +313,7 @@ export function SayAloudLine({ shown, pulse, lang, dutchOnly = false }: { shown:
       <span key={pulse} className={`say-aloud-dots ${pulse ? 'is-pulsing' : ''}`} aria-hidden>
         <i /><i /><i />
       </span>
+      {pulse && turn ? <span className="say-aloud-bar" aria-hidden /> : null}
     </p>
   );
 }
