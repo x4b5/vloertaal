@@ -140,14 +140,14 @@ hand of your own.
 | Pose | Seen from | Use it for |
 |---|---|---|
 | `open` | the front (palm or back) | stop, no, hello, waving, a raised hand, a hand with a wound or dirt on it |
-| `point` | the front | a finger pointing up or at the viewer, counting |
-| `thumb` | the front | thumbs up |
-| `fist` | the front | a fist: anger, the union, a knock |
-| `hold` | the front | a hand round something seen from the front (a phone, a cup): put it over the gap at y −20 |
+| `point` | the front | a finger pointing up or at the viewer, counting: the fist of `fist` with the index finger straight up |
+| `thumb` | the front | thumbs up: the curled fingers as in `hold` (round tips left, knuckle bumps right), the thumb straight up |
+| `fist` | the fingers' side | a fist: anger, the union, a knock. The curled fingers side by side, each with a round knuckle on top (a row of bumps, the middle one highest), the thumb across the front with a shadow under it |
+| `hold` | the front | a hand round something held up (a phone, a cup, a radio), and **a handle along the forearm** (a phone at the ear, a torch, a brush held up): draw the thing first, over the gap at y −20, then the hand over it. The fingers lie across its front (knuckle bumps on its right edge, round tips on the left, the middle finger longest); the thumb stands up on the left, apart from them, so the thing shows between thumb and fingertips and above the index finger |
 | `side` | the side, a little from above | **a flat hand**: giving, receiving, laying down, letting go, washing, a hand on a shoulder, hands stacked ("samen"). The four fingers together as one shape, the thumb apart on the palm side |
 | `press` | the side | **a finger on something**: a button, a mouse, a screen, pointing at a thing ("aanwijzen"). The index finger straight, its pad at (−5, −46); the other fingers curled, the thumb along them |
 | `pinch` | the side | **something small between index finger and thumb**: a pen, a card, a peeler blade. Draw the thing first, through `PINCH` (in the hand's box), then the hand over it |
-| `grip` | the fingers' side | **a fist round a bar**: a steering wheel, a rail, a tool handle, a peeler. Draw the bar first, along the hand's x through `GRIP`, then the hand over it; the bar shows on both sides, the thumb lies over it |
+| `grip` | the fingers' side | **a fist round a bar across the hand**: a steering wheel, a rail, a tool handle, a peeler. Draw the bar first, along the hand's x through `GRIP`, then the hand over it; the bar shows on both sides. The same fist as `fist` (knuckle row on top), the thumb over the front of the bar. A handle along the forearm is `hold` |
 
 - **Which way round** (`side`, `press`, `pinch`): unmirrored the palm is on the hand's right. So
   `rotate={90}` (fingers to the right) is palm down and `rotate={-90}` (fingers to the left) palm up;
@@ -168,6 +168,15 @@ hand of your own.
   the pictures large and show it.
 - **Leave the hand out** where the word is clear without it (an object, a tool lying ready, a result).
   Keep it where the hand is the action: geven, wijzen, pakken, aanraken, drukken, vasthouden, loslaten.
+- **Second pass (5 December 2026, both reviews of all pictures):** `hold`, `grip`, `fist`, `point`
+  and `thumb` no longer have a square palm with stacked bars: round knuckles and fingertips, a thumb
+  that reads at once (standing apart in `hold`, across the front with a shadow under it in the
+  fist poses). `Handshake` is two hands clasped: the front hand's back from wrist to knuckles, the
+  other hand's thumb over its top and its four fingers round under it, curled up onto its back.
+  The body language of `Bust arms` uses hands of about the size of the face: `forehead` a flat
+  `side` hand across the forehead, `clutch` a `hold` round the other upper arm, `crossed` one hand
+  tucked away and a `grip` fist round the other upper arm, `shrug` two flat `side` hands palm up
+  beside the shoulders.
 - The trial sheet of 5 December 2026 (w.samen, w.leggen, w.loslaten, w.koelen, w.aanraken,
   w.krabben, w.nee, w.schillen, w.aanwijzen, w.rijden, w.klikken, w.opnemen) uses the new poses; the
   other pictures with hands follow after the owner's yes.
