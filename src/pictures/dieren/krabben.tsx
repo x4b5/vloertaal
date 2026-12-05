@@ -11,13 +11,14 @@ export default {
     const [skin, skinShade] = SKIN.henk;
     return (
       <g strokeLinecap="round" strokeLinejoin="round">
-        {/* The forearm, from a blue sleeve on the left; three scratches across it */}
-        <path d={limb([4, 90], [86, 85], 22, 18)} fill={skin} />
-        <path d="M30 98.6L84 94" stroke={skinShade} strokeWidth="3" />
-        <Hand pose="open" x={84} y={85.4} rotate={86} scale={0.5} skin={SKIN.henk} />
-        <path d={limb([-2, 90.4], [26, 89], 24, 23)} fill={PAL.blue} />
-        <path d={limb([24, 89], [28, 88.8], 23.4, 23)} fill={PAL.blueShade} />
-        <path d="M52 78L44 96M60 78L52 96M68 77L60 95" stroke={PAL.red} strokeWidth="2.6" />
+        {/* The forearm, from a blue sleeve on the left, tapering to the wrist, and the flat hand seen
+            from the side (5 December 2026: a hand in proportion to the arm); three scratches across it */}
+        <path d={limb([6, 88.6], [70, 87], 19, 11.4)} fill={skin} />
+        <path d="M28 96.4L68 92" stroke={skinShade} strokeWidth="2.6" />
+        <Hand pose="side" x={69} y={87} rotate={88} scale={0.74} skin={SKIN.henk} />
+        <path d={limb([-2, 89], [24, 88.6], 23, 22)} fill={PAL.blue} />
+        <path d={limb([20, 88.6], [26, 88.5], 22.4, 22)} fill={PAL.blueShade} />
+        <path d="M46 78.6L39 96M54 78.2L47 95.4M62 78.4L55 94.6" stroke={PAL.red} strokeWidth="2.6" />
         {/* The cat's foreleg from the top right, its tabby bands */}
         <path d={limb([120, 2], [82, 42], 20, 17)} fill={CAT.fur} />
         <path d="M100 12L110 22M92 21L102 31" stroke={CAT.stripe} strokeWidth="2.6" />

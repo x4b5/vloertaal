@@ -88,20 +88,21 @@ export default {
   // On the intro card: the four hands come in from both sides onto the stack.
   // Once and slowly (the hands come together: it happens once).
   'w.samen': () => {
-    // Style B (2 December 2026): the kit's hands, laid one on the other from both sides.
+    // 5 December 2026: the kit's flat hand seen from the side (pose "side"), palm down, each one laid
+    // on the back of the one below it; from both sides, so the four meet in the middle.
     const hand = (y: number, fromLeft: boolean, skin: [string, string], sleeve: [string, string]) => (
       <Move kind="from" dx={fromLeft ? -26 : 26} once>
-        <Hand pose="open" x={fromLeft ? 22 : 98} y={y} rotate={fromLeft ? 90 : -90} scale={0.94} skin={skin} sleeve={sleeve} mirror={!fromLeft} />
+        <Hand pose="side" x={fromLeft ? 32 : 88} y={y} rotate={fromLeft ? 90 : -90} scale={1.14} skin={skin} sleeve={sleeve} mirror={!fromLeft} />
       </Move>
     );
     return (
       <g>
-        {hand(86, true, SKIN.jada, [PAL.yellow, PAL.yellowShade])}
-        {hand(70, false, SKIN.henk, [PAL.navyLight, PAL.navyShade])}
-        {hand(54, true, SKIN.amina, [PAL.green, PAL.greenShade])}
-        {hand(38, false, SKIN.bram, [PAL.blue, PAL.blueShade])}
+        {hand(87, true, SKIN.jada, [PAL.yellow, PAL.yellowShade])}
+        {hand(74, false, SKIN.henk, [PAL.navyLight, PAL.navyShade])}
+        {hand(61, true, SKIN.amina, [PAL.green, PAL.greenShade])}
+        {hand(48, false, SKIN.bram, [PAL.blue, PAL.blueShade])}
         <Sparkle x={22} y={18} r={7} />
-        <Sparkle x={100} y={106} r={6} color={PAL.sky} />
+        <Sparkle x={100} y={108} r={6} color={PAL.sky} />
       </g>
     );
   },

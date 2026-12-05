@@ -142,6 +142,8 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   if (shot === 'stopped') return <StreakStopped streak={12} best={21} lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} />;
   // &ids=w.a,w.b: only those pictures, also ones no lesson uses yet (drawn ahead of their lessons).
   if (shot === 'picgrid') return <PictureGrid q={q} />;
+  // The kit's building blocks big, at 120 and at 48 px, light and dark: /?shot=kit&only=Hand&size=240.
+  if (shot === 'kit') return <KitSheet q={q} />;
   if (shot === 'pictures' && q.get('ids')) return <PictureIds ids={q.get('ids')!.split(',')} />;
   if (shot === 'pictures') return <PicturesSheet />;
   // "Vloertaal kan niet starten" (src/components/Splash.tsx BootFailed): /?shot=bootfailed. As the
@@ -759,6 +761,31 @@ function PictureGrid({ q }: { q: URLSearchParams }) {
   );
 }
 
+/** The kit's building blocks (KIT_SAMPLES), each big, at 120 and at 48 px (the 48 with the class
+ *  word-pic-small, as in the app: fine detail hidden), on the light and the dark card. &only=Hand
+ *  keeps the samples whose name starts with it; &size=240 the big one. */
+function KitSheet({ q }: { q: URLSearchParams }) {
+  const only = q.get('only');
+  const big = Number(q.get('size') ?? 200);
+  const samples = KIT_SAMPLES.filter(([name]) => !only || name.startsWith(only));
+  return (
+    <div id="kit-sheet" style={{ display: 'grid', gridTemplateColumns: `repeat(${Number(q.get('cols') ?? 2)}, auto)`, gap: 8, padding: 8, background: '#fff', width: 'max-content' }}>
+      {samples.map(([name, draw]) => (
+        <div key={name} style={{ display: 'flex', alignItems: 'flex-end', gap: 6 }}>
+          {['#fff', '#1f2b33'].map((bg) => (
+            <div key={bg} style={{ background: bg, borderRadius: 10, padding: 4, display: 'flex', alignItems: 'flex-end', gap: 6, border: '1px solid #dde' }}>
+              <svg className="word-pic" viewBox="0 0 120 120" width={big} height={big} aria-hidden>{draw()}</svg>
+              <svg className="word-pic" viewBox="0 0 120 120" width={120} height={120} aria-hidden>{draw()}</svg>
+              <svg className="word-pic word-pic-small" viewBox="0 0 120 120" width={48} height={48} aria-hidden>{draw()}</svg>
+            </div>
+          ))}
+          <span style={{ font: '11px monospace', color: '#333', writingMode: 'vertical-rl' }}>{name}</span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 /** Some word pictures by id, at 160, 120 and 48 px, on a light and on a dark card: to review
  *  drawings before their lessons exist (/?shot=pictures&ids=w.a,w.b). The big one sits on an intro
  *  card, so a moving picture moves there once, as on a lesson's intro card. */
@@ -805,7 +832,7 @@ function PicturesSheet() {
           <div key={name} className="pics-cell">
             <div className="pics-row">
               <svg viewBox="0 0 120 120" width={120} height={120} aria-hidden>{draw()}</svg>
-              <svg viewBox="0 0 120 120" width={48} height={48} aria-hidden>{draw()}</svg>
+              <svg className="word-pic word-pic-small" viewBox="0 0 120 120" width={48} height={48} aria-hidden>{draw()}</svg>
             </div>
             <span className="pics-id">{name}</span>
           </div>
@@ -867,6 +894,10 @@ function PicturesSheet() {
 const KIT_SAMPLES: [string, () => React.ReactNode][] = [
   ['Hand open / point', () => (<><kit.Ground cy={108} rx={40} /><kit.Hand pose="open" x={36} y={100} scale={1.05} sleeve={[kit.PAL.blue, kit.PAL.blueShade]} /><kit.Hand pose="point" x={86} y={100} skin={kit.SKIN.jada} sleeve={['#ffc929', '#e0a800']} /></>)],
   ['Hand thumb / fist / hold', () => (<><kit.Hand pose="thumb" x={24} y={96} scale={0.85} skin={kit.SKIN.amina} /><kit.Hand pose="fist" x={60} y={96} scale={0.85} skin={kit.SKIN.henk} /><kit.Hand pose="hold" x={96} y={96} scale={0.85} /></>)],
+  ['Hand side: palm down, palm up', () => (<><kit.Hand pose="side" x={10} y={40} rotate={90} skin={kit.SKIN.henk} sleeve={[kit.PAL.navyLight, kit.PAL.navyShade]} /><kit.Hand pose="side" x={110} y={86} rotate={-90} skin={kit.SKIN.jada} sleeve={[kit.PAL.green, kit.PAL.greenShade]} /></>)],
+  ['Hand side: up / mirrored', () => (<><kit.Hand pose="side" x={34} y={104} skin={kit.SKIN.amina} sleeve={[kit.PAL.purple, kit.PAL.purpleShade]} /><kit.Hand pose="side" x={86} y={104} mirror skin={kit.SKIN.bram} /></>)],
+  ['Hand press / pinch', () => (<><rect x="10" y="78" width="34" height="12" rx="2" fill={kit.PAL.slate} /><rect x="18" y="72" width="18" height="8" rx="2" fill={kit.PAL.red} /><kit.Hand pose="press" x={44} y={118} rotate={-14} skin={kit.SKIN.henk} sleeve={[kit.PAL.blue, kit.PAL.blueShade]} /><g transform="translate(86 106) rotate(-20)"><path d={`M${kit.PINCH[0] - 11} ${kit.PINCH[1] - 21}L${kit.PINCH[0] + 10} ${kit.PINCH[1] + 19}`} stroke={kit.PAL.sky} strokeWidth="5" strokeLinecap="round" /></g><kit.Hand pose="pinch" x={86} y={106} rotate={-20} skin={kit.SKIN.amina} sleeve={[kit.PAL.green, kit.PAL.greenShade]} /></>)],
+  ['Hand grip / fist', () => (<><rect x="4" y={78 + kit.GRIP[1] - 4.5} width="68" height="9" rx="3" fill={kit.PAL.steel} /><kit.Hand pose="grip" x={38} y={78} skin={kit.SKIN.jada} sleeve={[kit.PAL.orange, kit.PAL.orangeShade]} /><kit.Hand pose="fist" x={94} y={96} scale={0.85} skin={kit.SKIN.henk} /></>)],
   ['Box / Box open', () => (<><kit.Ground cy={100} rx={50} /><kit.Box x={8} y={58} w={44} h={38} depth={12} label /><kit.Box x={60} y={58} w={42} h={38} depth={12} open /></>)],
   ['Bubble + Dots / QuestionMark', () => (<><kit.Bubble x={8} y={10} w={70} h={42}><kit.Dots cx={43} cy={31} /></kit.Bubble><kit.Bubble x={46} y={62} w={60} h={40} tail="right"><kit.QuestionMark x={76} y={82} size={28} /></kit.Bubble></>)],
   ['Arrow / CurveArrow', () => (<><kit.Arrow from={[14, 30]} to={[104, 30]} /><kit.CurveArrow from={[20, 100]} to={[100, 90]} bend={30} color={kit.PAL.orange} /></>)],

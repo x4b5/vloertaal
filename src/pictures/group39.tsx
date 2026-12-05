@@ -215,7 +215,8 @@ export default {
       <Motion x={54} y={48} dir={-150} spread={40} n={3} len={7} gap={42} color={PAL.sky} width={3.6} />
       <Motion x={54} y={48} dir={-30} spread={40} n={3} len={7} gap={42} color={PAL.sky} width={3.6} />
       <Move kind="from" dx={16} dy={16} once>
-        <Hand pose="point" x={96} y={116} rotate={-28} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+        {/* The index finger presses the button, seen from the side (5 December 2026, pose "press") */}
+        <Hand pose="press" x={98.5} y={108.2} rotate={-36} scale={0.9} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} mirror />
       </Move>
     </g>
   ),

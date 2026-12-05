@@ -137,7 +137,8 @@ export default {
         <rect x="24" y="82" width="62" height="8" fill={PAL.paper} />
         <path d="M26 86H84" stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
         <rect x="20" y="90" width="66" height="4" rx="2" fill={PAL.purpleShade} />
-        <Hand pose="open" x={22} y={64} rotate={90} scale={0.9} skin={SKIN.henk} sleeve={NAVY} />
+        {/* The flat hand seen from the side (5 December 2026), palm down on the book */}
+        <Hand pose="side" x={20} y={69.8} rotate={90} scale={1.1} skin={SKIN.henk} sleeve={NAVY} />
       </Move>
       <Arrow from={[100, 26]} to={[100, 82]} color={PAL.sky} />
     </g>
@@ -202,8 +203,10 @@ export default {
       <Move kind="show">
         <path d="M46 34V48M60 28V46M74 34V48" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" opacity=".8" />
       </Move>
-      <Hand pose="open" x={2} y={30} rotate={82} scale={0.74} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
-      <Hand pose="open" x={118} y={30} rotate={-82} scale={0.74} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} mirror />
+      {/* The two flat hands seen from the side (5 December 2026), palms towards the box, opened
+          outwards: they have just let it go */}
+      <Hand pose="side" x={34} y={12} rotate={214} scale={0.88} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} mirror />
+      <Hand pose="side" x={86} y={12} rotate={146} scale={0.88} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
     </g>
   ),
 

@@ -20,14 +20,16 @@ export default {
       <path d="M56 28Q68 34 72 56Q74 74 66 90Q60 94 58 88Q64 72 62 54Q60 38 52 30Z" fill={PAL.yellowShine} />
       {/* The ribbon of peel, hanging from the blade */}
       <path d="M66 88Q76 94 72 100Q68 104 76 106" fill="none" stroke={PAL.cardShade} strokeWidth="6" strokeLinecap="round" />
-      {/* The hand with the peeler */}
+      {/* The hand with the peeler (5 December 2026): the kit's fist round a handle (pose "grip"), the
+          orange handle across the palm, the steel blade out on the thumb side onto the strip */}
       <Move kind="from" dy={-34}>
-        <g transform="rotate(-62 66 84)">
-          <rect x="62" y="80" width="18" height="9" rx="3" fill={PAL.steel} />
-          <rect x="62" y="80" width="18" height="4" rx="2" fill={PAL.mist} />
-          <rect x="78" y="80" width="30" height="10" rx="5" fill={PAL.orange} />
+        <g transform="translate(92 96) rotate(-16) scale(0.86)">
+          <path d="M-31 -19.6H-13V-10.4H-31Q-33 -10.4 -33 -12.4V-17.6Q-33 -19.6 -31 -19.6Z" fill={PAL.steel} />
+          <path d="M-31 -19.6H-13V-16.4H-33V-17.6Q-33 -19.6 -31 -19.6Z" fill={PAL.mist} />
+          <path d="M-14 -20.4H24Q27 -20.4 27 -17.4V-12.6Q27 -9.6 24 -9.6H-14Z" fill={PAL.orange} />
+          <path d="M-14 -13H27V-12.6Q27 -9.6 24 -9.6H-14Z" fill={PAL.orangeShade} />
         </g>
-        <Hand pose="hold" x={89} y={66} rotate={-62} scale={0.62} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} />
+        <Hand pose="grip" x={92} y={96} rotate={-16} scale={0.86} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} />
       </Move>
     </g>
   ),

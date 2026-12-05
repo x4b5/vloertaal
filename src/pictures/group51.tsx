@@ -225,7 +225,8 @@ export default {
       </Move>
       <Box x={68} y={62} w={28} h={28} depth={9} />
       <Move kind="from" dx={-20}>
-        <Hand pose="point" x={7} y={86} rotate={84} scale={0.92} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
+        {/* The pointing hand seen from the side (5 December 2026, pose "press") */}
+        <Hand pose="press" x={5} y={80} rotate={86} scale={0.98} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
       </Move>
     </g>
   ),

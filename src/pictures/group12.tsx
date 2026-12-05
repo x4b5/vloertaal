@@ -493,18 +493,15 @@ export default {
     </g>
   ),
 
-  // "aanraken": to touch — a colleague's hand rests on Amina's shoulder.
-  'w.aanraken': () => {
-    const [sx, sy] = onBust(48, 124, 0.76, 86, 104);
-    return (
-      <g>
-        <Bust who="amina" x={48} y={124} scale={0.76} expr="thinking" />
-        <path d={`M${sx + 12} ${sy - 18}L128 ${sy - 66}`} stroke={PAL.navy} strokeWidth="19" strokeLinecap="round" />
-        <path d={`M${sx + 22} ${sy - 12}L128 ${sy - 54}`} stroke={PAL.navyShade} strokeWidth="6" strokeLinecap="round" />
-        <Hand pose="open" x={sx + 12} y={sy - 14} rotate={212} scale={0.64} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
-      </g>
-    );
-  },
+  // "aanraken": to touch — a colleague's hand rests on Amina's shoulder. Since 5 December 2026 the
+  // kit's flat hand seen from the side (pose "side"), palm down on the shoulder, about as long as
+  // her face; the colleague's navy sleeve comes in from the right.
+  'w.aanraken': () => (
+    <g>
+      <Bust who="amina" x={48} y={124} scale={0.76} expr="thinking" />
+      <Hand pose="side" x={97} y={101} rotate={-66} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
+    </g>
+  ),
 
   // "de opmerking": the remark — Bram makes a sharp remark (a spiky speech bubble) to Amina,
   // who does not like it.

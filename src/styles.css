@@ -1666,6 +1666,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 
 /* Word pictures (src/pictures): still drawings, so the cast heads in them do not blink. */
 .word-pic { display: inline-block; flex: none; vertical-align: middle; }
+.word-pic-small .pic-fine { display: none; }
 .word-pic .ch-eyes { animation: none; }
 /* Moving word pictures (the owner's trial, 5 November 2026; docs/tekenstijl.md "Beweging"): a few
    pictures whose meaning is a movement (the foot slips, the card goes to the pole) move once on the

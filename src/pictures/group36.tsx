@@ -200,8 +200,10 @@ export default {
       <path d="M24 66H96M60 66V100" stroke={PAL.slate} strokeWidth="9" strokeLinecap="round" />
       <circle cx="60" cy="66" r="13" fill={PAL.slateDark} />
       <circle cx="60" cy="66" r="5" fill={PAL.steel} />
-      <Hand pose="fist" x={24} y={58} rotate={-28} scale={0.66} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
-      <Hand pose="fist" x={96} y={58} rotate={28} scale={0.66} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} mirror />
+      {/* Two fists round the rim (5 December 2026: the kit's pose "grip", the rim through the fist,
+          the thumbs on top), the arms in from both sides */}
+      <Hand pose="grip" x={9.4} y={72.9} rotate={80} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Hand pose="grip" x={110.6} y={72.9} rotate={-80} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} mirror />
     </Move>
   ),
 
