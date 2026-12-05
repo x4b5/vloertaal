@@ -4908,13 +4908,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "bouger, vaciller (ça bouge, ça ne tient pas bien)", // nieuw, nalezen
     'w.rand': "le bord (d’un toit, d’un plancher ou d’un trou : tu peux tomber)", // nieuw, nalezen
     'w.hoogwerker': "la nacelle élévatrice (une machine avec un panier qui te monte en hauteur)", // nieuw, nalezen
-    's.height.1': "Ne monte pas sur la marche du haut.", // nieuw, nalezen
+    's.height.1': "Ne monte pas sur les marches du haut.", // nieuw, nalezen
     's.height.2': "Ici, il n’y a pas de rambarde. Reste loin du bord.", // nieuw, nalezen
     's.height.3': "Ce travail est long. On prend la nacelle.", // nieuw, nalezen
     'c.height.q': "L’échelle bouge. Tu peux la tenir un moment ?", // nieuw, nalezen
-    'c.height.a': "Oui. Je reste là jusqu’à ce que tu sois en bas.", // nieuw, nalezen
+    'c.height.a': "Oui. Je la tiens jusqu’à ce que tu sois en bas.", // nieuw, nalezen
     'c.height': "L’échelle, c’est pour un travail court", // nieuw, nalezen
-    'c.height.b': "Les chutes de hauteur sont une des causes les plus fréquentes d’accidents graves au travail. Une échelle, c’est pour un travail court et léger. Pour un travail plus long, l’entreprise te donne un échafaudage ou une nacelle élévatrice (hoogwerker). Pose l’échelle sur un sol plat et solide. Elle bouge ? Demande à un collègue de la tenir. Monte face à l’échelle, et garde trois points d’appui : deux pieds et une main, ou deux mains et un pied. Ne monte pas sur les marches du haut. Près d’un bord où tu peux tomber, il faut une rambarde, ou tu portes une protection antichute. Ça ne te semble pas sûr ? Dis-le avant de monter. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.height.b': "Les chutes de hauteur sont une des causes les plus fréquentes d’accidents graves au travail. Une échelle, c’est pour un travail court et léger. Pour un travail plus long, l’entreprise te donne un échafaudage ou une nacelle élévatrice (hoogwerker). Pose l’échelle sur un sol plat et solide. Elle bouge ? Descends et remets-la bien. Elle n’est toujours pas stable ? Demande à un collègue de la tenir. Monte face à l’échelle, et garde trois points d’appui : deux pieds et une main, ou deux mains et un pied. Ne monte pas sur les marches du haut. Près d’un bord où tu peux tomber, il faut une rambarde, ou tu portes une protection antichute. Ça ne te semble pas sûr ? Dis-le avant de monter. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.height.p': "Qui tient l’échelle ?", // nieuw, nalezen
     'c.height.s': "Tu dois travailler en haut d’un mur pendant deux heures. Il y a seulement une échelle. Que fais-tu ?", // nieuw, nalezen
     'c.height.o1': "Tu demandes un échafaudage ou une nacelle.", // nieuw, nalezen

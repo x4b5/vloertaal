@@ -87,10 +87,10 @@ const t: CultureTranslation = {
     'c.notyet.w': 'Conducir una carretilla elevadora sin formación es peligroso, para ti y para los demás. Pedir formación u otro trabajo es normal, también cuando hay mucho trabajo.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
     'c.lift': "¿Pesa demasiado? Pide ayuda", // nieuw, nalezen
-    'c.lift.b': "Levantar mal es una causa frecuente de dolor de espalda en el trabajo. Dobla las rodillas, mantén la espalda recta y la carga cerca de ti. No gires la espalda: gira con los pies. No hay ningún peso que sea siempre seguro: también una caja ligera puede dañarte la espalda si la levantas a menudo. ¿Pesa demasiado o es demasiado grande? Usa un carro u otra ayuda mecánica, o levántala con alguien. La empresa donde trabajas te tiene que dar ayudas mecánicas y explicarte cómo levantar.", // nieuw, nalezen
+    'c.lift.b': "Levantar mal es una causa frecuente de dolor de espalda en el trabajo. Dobla las rodillas, mantén la espalda recta y la carga cerca de ti. No gires la espalda: gira con los pies. No hay ningún peso que sea siempre seguro: también una caja ligera puede dañarte la espalda si la levantas a menudo. ¿Pesa demasiado o es demasiado grande? Usa un carro u otra ayuda mecánica, o levántala con alguien. La empresa te tiene que dar ayudas mecánicas cuando hagan falta y explicarte cómo levantar.", // nieuw, nalezen
     'c.lift.p': { m: "Esto pesa demasiado para mí solo. ¿Quién me ayuda un momento?", f: "Esto pesa demasiado para mí sola. ¿Quién me ayuda un momento?", x: "Esto pesa demasiado para una sola persona. ¿Quién me ayuda un momento?" }, // nieuw, nalezen
     'c.lift.s': "Una caja pesada tiene que ir a una estantería alta. Tienes prisa y no hay nadie cerca. ¿Qué haces?", // nieuw, nalezen
-    'c.lift.o1': "Esperas a que un compañero la levante contigo.", // nieuw, nalezen
+    'c.lift.o1': "Esperas a un compañero, o usas una banqueta o un aparato elevador.", // nieuw, nalezen
     'c.lift.o2': "La levantas sin ayuda, rápido: es solo una caja.", // nieuw, nalezen
     'c.lift.o3': "La empujas hacia arriba por encima de tu cabeza.", // nieuw, nalezen
     'c.lift.w': "Levantar mal una sola vez puede dañarte la espalda durante semanas. Esperar un minuto a que te ayuden es más rápido que estar de baja.", // nieuw, nalezen

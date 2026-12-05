@@ -852,7 +852,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "nah (nah bei dir)", // nieuw, nalezen
     'w.hulpmiddel': "das Hilfsmittel (ein Wagen oder ein Hebegerät, das die schwere Arbeit macht)", // nieuw, nalezen
     'w.tegelijk': "gleichzeitig", // nieuw, nalezen
-    's.lift.1': "Beug die Knie, nicht den Rücken.", // nieuw, nalezen
+    's.lift.1': "Beug die Knie. Halte den Rücken gerade.", // nieuw, nalezen
     's.lift.2': "Halt den Karton nah am Körper.", // nieuw, nalezen
     's.lift.3': "Dieser Karton ist zu schwer. Kannst du kurz helfen?", // nieuw, nalezen
     'c.lift.q': "Heben wir ihn zusammen?", // nieuw, nalezen

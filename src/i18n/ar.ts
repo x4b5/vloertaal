@@ -849,7 +849,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "قريب (بالقرب منك)", // nieuw, nalezen
     'w.hulpmiddel': "الأداة المساعدة (عربة أو رافعة تقوم بالعمل الثقيل)", // nieuw, nalezen
     'w.tegelijk': "في الوقت نفسه", // nieuw, nalezen
-    's.lift.1': "اثنِ ركبتيك، لا ظهرك.", // nieuw, nalezen
+    's.lift.1': "اثنِ ركبتيك. أبقِ ظهرك مستقيماً.", // nieuw, nalezen
     's.lift.2': "أبقِ الصندوق قريباً من جسمك.", // nieuw, nalezen
     's.lift.3': "هذا الصندوق ثقيل جداً. هل يمكنك أن تساعدني قليلاً؟", // nieuw, nalezen
     'c.lift.q': "هل نرفعه معاً؟", // nieuw, nalezen

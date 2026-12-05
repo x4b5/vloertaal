@@ -4908,13 +4908,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "wackeln (es bewegt sich, es steht nicht fest)", // nieuw, nalezen
     'w.rand': "die Kante (von einem Dach, einem Boden oder einem Loch: du kannst dort abstürzen)", // nieuw, nalezen
     'w.hoogwerker': "die Hubarbeitsbühne (eine Maschine mit einem Korb, die dich nach oben hebt)", // nieuw, nalezen
-    's.height.1': "Stell dich nicht auf die oberste Stufe.", // nieuw, nalezen
+    's.height.1': "Stell dich nicht auf die obersten Stufen.", // nieuw, nalezen
     's.height.2': "Hier ist kein Geländer. Bleib weg von der Kante.", // nieuw, nalezen
     's.height.3': "Diese Arbeit dauert lange. Wir nehmen die Hubarbeitsbühne.", // nieuw, nalezen
     'c.height.q': "Die Leiter wackelt. Hältst du sie kurz fest?", // nieuw, nalezen
-    'c.height.a': "Ja. Ich bleibe hier, bis du unten bist.", // nieuw, nalezen
+    'c.height.a': "Ja. Ich halte sie fest, bis du unten bist.", // nieuw, nalezen
     'c.height': "Eine Leiter ist für kurze Arbeiten", // nieuw, nalezen
-    'c.height.b': "Abstürze aus der Höhe gehören zu den häufigsten Ursachen von schweren Arbeitsunfällen. Eine Leiter ist für kurze, leichte Arbeiten. Für längere Arbeiten gibt dir die Firma ein Gerüst oder eine Hubarbeitsbühne (hoogwerker). Stell die Leiter auf einen ebenen, festen Boden. Wackelt sie? Bitte einen Kollegen, sie festzuhalten. Steig mit dem Gesicht zur Leiter, und halte dich an die Drei-Punkt-Regel: zwei Füße und eine Hand, oder zwei Hände und ein Fuß. Stell dich nicht auf die obersten Stufen. An einer Kante, an der du abstürzen kannst, muss ein Geländer sein, oder du trägst eine Absturzsicherung. Fühlt es sich unsicher an? Sag es, bevor du hochsteigst. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.height.b': "Abstürze aus der Höhe gehören zu den häufigsten Ursachen von schweren Arbeitsunfällen. Eine Leiter ist für kurze, leichte Arbeiten. Für längere Arbeiten gibt dir die Firma ein Gerüst oder eine Hubarbeitsbühne (hoogwerker). Stell die Leiter auf einen ebenen, festen Boden. Wackelt sie? Steig runter und stell sie richtig hin. Steht sie immer noch nicht fest? Bitte einen Kollegen, sie festzuhalten. Steig mit dem Gesicht zur Leiter, und halte dich an die Drei-Punkt-Regel: zwei Füße und eine Hand, oder zwei Hände und ein Fuß. Stell dich nicht auf die obersten Stufen. An einer Kante, an der du abstürzen kannst, muss ein Geländer sein, oder du trägst eine Absturzsicherung. Fühlt es sich unsicher an? Sag es, bevor du hochsteigst. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
     'c.height.p': "Wer hält die Leiter fest?", // nieuw, nalezen
     'c.height.s': "Du musst zwei Stunden lang hoch oben an einer Wand arbeiten. Es gibt nur eine Leiter. Was machst du?", // nieuw, nalezen
     'c.height.o1': "Frag nach einem Gerüst oder einer Hubarbeitsbühne.", // nieuw, nalezen

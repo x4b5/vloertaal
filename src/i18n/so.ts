@@ -852,7 +852,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "dhow (agtaada)", // nieuw, nalezen
     'w.hulpmiddel': "qalabka caawimada (gaari-gacan ama wiish qabta shaqada culus)", // nieuw, nalezen
     'w.tegelijk': "isku mar", // nieuw, nalezen
-    's.lift.1': "Jilbaha laab, ee ha laabin dhabarka.", // nieuw, nalezen
+    's.lift.1': "Jilbaha laab. Dhabarka toos u hay.", // nieuw, nalezen
     's.lift.2': "Kartoonka u hay meel u dhow jirkaaga.", // nieuw, nalezen
     's.lift.3': "Kartoonkan aad buu u culus yahay. Wax yar ma i caawin kartaa?", // nieuw, nalezen
     'c.lift.q': "Ma wada qaadnaa?", // nieuw, nalezen

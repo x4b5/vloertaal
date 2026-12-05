@@ -4909,13 +4909,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "a se clătina (se mișcă, nu stă fix)", // nieuw, nalezen
     'w.rand': "marginea (unui acoperiș, a unui planșeu sau a unei găuri: poți cădea de acolo)", // nieuw, nalezen
     'w.hoogwerker': "nacela (o mașină cu un coș care te ridică)", // nieuw, nalezen
-    's.height.1': "Nu sta pe treapta de sus.", // nieuw, nalezen
+    's.height.1': "Nu sta pe treptele de sus.", // nieuw, nalezen
     's.height.2': "Aici nu e balustradă. Stai departe de margine.", // nieuw, nalezen
     's.height.3': "Lucrarea asta durează mult. Luăm nacela.", // nieuw, nalezen
     'c.height.q': "Scara se clatină. Mi-o ții puțin?", // nieuw, nalezen
-    'c.height.a': "Da. Stau aici până cobori.", // nieuw, nalezen
+    'c.height.a': "Da. O țin până cobori.", // nieuw, nalezen
     'c.height': "Scara e pentru treburi scurte", // nieuw, nalezen
-    'c.height.b': "Căderea de la înălțime e una dintre cele mai frecvente cauze ale accidentelor grave de muncă. O scară e pentru lucrări scurte și ușoare. Pentru lucrări mai lungi, firma îți dă o schelă sau o nacelă (hoogwerker). Pune scara pe o podea dreaptă și tare. Se clatină? Roagă un coleg să ți-o țină. Urcă cu fața spre scară și păstrează trei puncte de sprijin: două picioare și o mână, sau două mâini și un picior. Nu sta pe treptele de sus. Lângă o margine de unde poți cădea trebuie să fie o balustradă, altfel porți protecție împotriva căderii. Nu ți se pare sigur? Spune asta înainte să urci. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.height.b': "Căderea de la înălțime e una dintre cele mai frecvente cauze ale accidentelor grave de muncă. O scară e pentru lucrări scurte și ușoare. Pentru lucrări mai lungi, firma îți dă o schelă sau o nacelă (hoogwerker). Pune scara pe o podea dreaptă și tare. Se clatină? Coboară și așaz-o bine. Tot nu e stabilă? Roagă un coleg să ți-o țină. Urcă cu fața spre scară și păstrează trei puncte de sprijin: două picioare și o mână, sau două mâini și un picior. Nu sta pe treptele de sus. Lângă o margine de unde poți cădea trebuie să fie o balustradă, altfel porți protecție împotriva căderii. Nu ți se pare sigur? Spune asta înainte să urci. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
     'c.height.p': "Cine ține scara?", // nieuw, nalezen
     'c.height.s': "Trebuie să lucrezi sus pe un perete timp de două ore. E doar o scară. Ce faci?", // nieuw, nalezen
     'c.height.o1': "Ceri o schelă sau o nacelă.", // nieuw, nalezen

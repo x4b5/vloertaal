@@ -849,7 +849,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "نزدیک (کنار خودت)", // nieuw, nalezen
     'w.hulpmiddel': "وسیلهٔ کمکی (چرخ‌دستی یا بالابر که کار سنگین را انجام می‌دهد)", // nieuw, nalezen
     'w.tegelijk': "هم‌زمان", // nieuw, nalezen
-    's.lift.1': "زانوهایت را خم کن، نه کمرت را.", // nieuw, nalezen
+    's.lift.1': "زانوهایت را خم کن. کمرت را صاف نگه دار.", // nieuw, nalezen
     's.lift.2': "جعبه را نزدیک بدنت نگه دار.", // nieuw, nalezen
     's.lift.3': "این جعبه خیلی سنگین است. می‌شود یک لحظه کمک کنی؟", // nieuw, nalezen
     'c.lift.q': "با هم بلندش کنیم؟", // nieuw, nalezen

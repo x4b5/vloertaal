@@ -87,10 +87,10 @@ const t: CultureTranslation = {
     'c.notyet.w': 'Un motostivuitor fără instruire e periculos, pentru tine și pentru alții. E normal să ceri instruire sau altă muncă, chiar și când e aglomerat.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
     'c.lift': "Prea greu? Cere ajutor", // nieuw, nalezen
-    'c.lift.b': "Ridicatul greșit e o cauză frecventă a durerilor de spate la muncă. Îndoaie genunchii, ține spatele drept și încărcătura aproape de tine. Nu te răsuci: întoarce-te mutând picioarele. Nu există o greutate care să fie mereu sigură: și o cutie ușoară îți poate afecta spatele dacă o ridici des. Prea greu sau prea mare? Folosește un cărucior sau alt mijloc ajutător, sau ridicați împreună. Firma la care lucrezi trebuie să-ți dea mijloace ajutătoare și să-ți explice cum să ridici.", // nieuw, nalezen
+    'c.lift.b': "Ridicatul greșit e o cauză frecventă a durerilor de spate la muncă. Îndoaie genunchii, ține spatele drept și încărcătura aproape de tine. Nu te răsuci: întoarce-te mutând picioarele. Nu există o greutate care să fie mereu sigură: și o cutie ușoară îți poate afecta spatele dacă o ridici des. Prea greu sau prea mare? Folosește un cărucior sau alt mijloc ajutător, sau ridicați împreună. Firma trebuie să-ți dea mijloace ajutătoare când e nevoie și să-ți explice cum să ridici.", // nieuw, nalezen
     'c.lift.p': { m: "E prea greu pentru mine singur. Cine mă ajută puțin?", f: "E prea greu pentru mine singură. Cine mă ajută puțin?", x: "E prea greu pentru o singură persoană. Cine mă ajută puțin?" }, // nieuw, nalezen
     'c.lift.s': "O cutie grea trebuie pusă pe un raft înalt. Te grăbești și nu e nimeni prin apropiere. Ce faci?", // nieuw, nalezen
-    'c.lift.o1': "Aștepți un coleg s-o ridice cu tine.", // nieuw, nalezen
+    'c.lift.o1': "Aștepți un coleg sau folosești un taburet ori un dispozitiv de ridicat.", // nieuw, nalezen
     'c.lift.o2': "O ridici repede fără ajutor: e doar o cutie.", // nieuw, nalezen
     'c.lift.o3': "O împingi de jos peste cap.", // nieuw, nalezen
     'c.lift.w': "O singură ridicare greșită îți poate afecta spatele săptămâni întregi. Să aștepți un minut după ajutor e mai rapid decât să stai în concediu medical.", // nieuw, nalezen

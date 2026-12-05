@@ -4908,13 +4908,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "ruxmid (way dhaqaaqdaa, si adag uma taagna)", // nieuw, nalezen
     'w.rand': "cidhifka (saqafka, dabaqa ama godka: waad ka dhici kartaa)", // nieuw, nalezen
     'w.hoogwerker': "mashiinka kor-u-qaadista (mashiin dambiil leh oo kor kuu qaada)", // nieuw, nalezen
-    's.height.1': "Ha ku istaagin tallaabada ugu sarreysa.", // nieuw, nalezen
+    's.height.1': "Ha ku istaagin tallaabooyinka ugu sarreeya.", // nieuw, nalezen
     's.height.2': "Halkan gacan-qabsi ma jiro. Ka fogow cidhifka.", // nieuw, nalezen
     's.height.3': "Shaqadani waqti dheer ayay qaadanaysaa. Waxaan qaadanaynaa mashiinka kor-u-qaadista.", // nieuw, nalezen
     'c.height.q': "Jaranjaradu way ruxmaysaa. Wax yar ma ii qabanaysaa?", // nieuw, nalezen
-    'c.height.a': "Haa. Waan joogayaa ilaa aad soo degto.", // nieuw, nalezen
+    'c.height.a': "Haa. Waan qabanayaa ilaa aad soo degto.", // nieuw, nalezen
     'c.height': "Jaranjaro: shaqo gaaban oo keliya", // nieuw, nalezen
-    'c.height.b': "Ka dhicidda meel sare waa mid ka mid ah sababaha ugu badan ee shilalka culus ee shaqada. Jaranjaradu waxay u tahay shaqo gaaban oo fudud. Shaqo ka dheer, shirkaddu waxay ku siisaa sakaffold ama mashiinka kor-u-qaadista (hoogwerker). Jaranjarada dhig sagxad siman oo adag. Ma ruxmaysaa? Saaxiib shaqo weydiiso inuu kuu qabto. Fuul adigoo wejigaagu u jeedo jaranjarada, oo ilaali saddex meelood oo taabasho: labo cagood iyo hal gacan, ama labo gacmood iyo hal cag. Ha ku istaagin tallaabooyinka ugu sarreeya. Cidhif aad ka dhici karto agtiisa waa inuu jiraa gacan-qabsi, haddii kale waxaad xirataa ilaalinta dhicitaanka. Ma dareemaysaa inaanay ammaan ahayn? Sheeg kahor intaadan kor u bixin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.height.b': "Ka dhicidda meel sare waa mid ka mid ah sababaha ugu badan ee shilalka culus ee shaqada. Jaranjaradu waxay u tahay shaqo gaaban oo fudud. Shaqo ka dheer, shirkaddu waxay ku siisaa sakaffold ama mashiinka kor-u-qaadista (hoogwerker). Jaranjarada dhig sagxad siman oo adag. Ma ruxmaysaa? Soo hoos degso oo hagaaji. Weli ma xasilloona? Saaxiib shaqo weydiiso inuu kuu qabto. Fuul adigoo wejigaagu u jeedo jaranjarada, oo ilaali saddex meelood oo taabasho: labo cagood iyo hal gacan, ama labo gacmood iyo hal cag. Ha ku istaagin tallaabooyinka ugu sarreeya. Cidhif aad ka dhici karto agtiisa waa inuu jiraa gacan-qabsi, haddii kale waxaad xirataa ilaalinta dhicitaanka. Ma dareemaysaa inaanay ammaan ahayn? Sheeg kahor intaadan kor u bixin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.height.p': "Yaa jaranjarada qabanaya?", // nieuw, nalezen
     'c.height.s': "Waa inaad laba saacadood ka shaqeysaa meel sare oo darbi ah. Jaranjaro keliya ayaa jirta. Maxaad samaynaysaa?", // nieuw, nalezen
     'c.height.o1': "Weydiiso sakaffold ama mashiinka kor-u-qaadista.", // nieuw, nalezen

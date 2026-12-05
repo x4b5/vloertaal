@@ -852,7 +852,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "близько (біля тебе)", // nieuw, nalezen
     'w.hulpmiddel': "допоміжний засіб (візок чи підйомник, що виконує важку роботу)", // nieuw, nalezen
     'w.tegelijk': "одночасно", // nieuw, nalezen
-    's.lift.1': "Згинай коліна, а не спину.", // nieuw, nalezen
+    's.lift.1': "Згинай коліна. Тримай спину прямо.", // nieuw, nalezen
     's.lift.2': "Тримай коробку близько до тіла.", // nieuw, nalezen
     's.lift.3': "Ця коробка занадто важка. Допоможеш на хвилинку?", // nieuw, nalezen
     'c.lift.q': "Піднімемо її разом?", // nieuw, nalezen

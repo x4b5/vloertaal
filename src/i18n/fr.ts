@@ -852,7 +852,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "près (près de toi)", // nieuw, nalezen
     'w.hulpmiddel': "l’aide à la manutention (un chariot ou un lève-charge qui fait le travail lourd)", // nieuw, nalezen
     'w.tegelijk': "en même temps", // nieuw, nalezen
-    's.lift.1': "Plie les genoux, pas le dos.", // nieuw, nalezen
+    's.lift.1': "Plie les genoux. Garde le dos droit.", // nieuw, nalezen
     's.lift.2': "Garde le carton près de ton corps.", // nieuw, nalezen
     's.lift.3': "Ce carton est trop lourd. Tu peux m’aider un moment ?", // nieuw, nalezen
     'c.lift.q': "On le soulève ensemble ?", // nieuw, nalezen

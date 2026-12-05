@@ -4908,13 +4908,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "tambalearse (se mueve, no está firme)", // nieuw, nalezen
     'w.rand': "el borde (de un tejado, un suelo o un agujero: te puedes caer)", // nieuw, nalezen
     'w.hoogwerker': "la plataforma elevadora (una máquina con una cesta que te sube)", // nieuw, nalezen
-    's.height.1': "No te subas al último peldaño.", // nieuw, nalezen
+    's.height.1': "No te subas a los últimos peldaños.", // nieuw, nalezen
     's.height.2': "Aquí no hay barandilla. Aléjate del borde.", // nieuw, nalezen
     's.height.3': "Este trabajo dura mucho. Usamos la plataforma elevadora.", // nieuw, nalezen
     'c.height.q': "La escalera se tambalea. ¿Me la sujetas un momento?", // nieuw, nalezen
-    'c.height.a': "Sí. Me quedo aquí hasta que bajes.", // nieuw, nalezen
+    'c.height.a': "Sí. La sujeto hasta que bajes.", // nieuw, nalezen
     'c.height': "La escalera, solo para trabajos cortos", // nieuw, nalezen
-    'c.height.b': "Las caídas desde altura son una de las causas más frecuentes de accidentes graves en el trabajo. Una escalera es para trabajos cortos y ligeros. Para trabajos más largos, la empresa te da un andamio o una plataforma elevadora (hoogwerker). Pon la escalera en un suelo plano y firme. ¿Se tambalea? Pide a un compañero que la sujete. Sube de cara a la escalera, y mantén tres puntos de apoyo: dos pies y una mano, o dos manos y un pie. No te subas a los últimos peldaños. Cerca de un borde donde te puedes caer, tiene que haber una barandilla, o llevas protección contra caídas. ¿No te parece seguro? Dilo antes de subir. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.height.b': "Las caídas desde altura son una de las causas más frecuentes de accidentes graves en el trabajo. Una escalera es para trabajos cortos y ligeros. Para trabajos más largos, la empresa te da un andamio o una plataforma elevadora (hoogwerker). Pon la escalera en un suelo plano y firme. ¿Se tambalea? Baja y colócala bien. ¿Sigue sin estar firme? Pide a un compañero que la sujete. Sube de cara a la escalera, y mantén tres puntos de apoyo: dos pies y una mano, o dos manos y un pie. No te subas a los últimos peldaños. Cerca de un borde donde te puedes caer, tiene que haber una barandilla, o llevas protección contra caídas. ¿No te parece seguro? Dilo antes de subir. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
     'c.height.p': "¿Quién sujeta la escalera?", // nieuw, nalezen
     'c.height.s': "Tienes que trabajar en lo alto de una pared durante dos horas. Solo hay una escalera. ¿Qué haces?", // nieuw, nalezen
     'c.height.o1': "Pides un andamio o una plataforma elevadora.", // nieuw, nalezen

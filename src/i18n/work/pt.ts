@@ -4908,13 +4908,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "abanar (mexe-se, não está firme)", // nieuw, nalezen
     'w.rand': "a beira (de um telhado, de um piso ou de um buraco: podes cair dela)", // nieuw, nalezen
     'w.hoogwerker': "a plataforma elevatória (uma máquina com um cesto que te levanta)", // nieuw, nalezen
-    's.height.1': "Não subas para o degrau de cima.", // nieuw, nalezen
+    's.height.1': "Não subas para os últimos degraus.", // nieuw, nalezen
     's.height.2': "Aqui não há guarda-corpos. Fica longe da beira.", // nieuw, nalezen
     's.height.3': "Este trabalho demora muito. Vamos usar a plataforma elevatória.", // nieuw, nalezen
     'c.height.q': "A escada está a abanar. Seguras-ma um bocadinho?", // nieuw, nalezen
-    'c.height.a': "Sim. Fico aqui até estares cá em baixo.", // nieuw, nalezen
+    'c.height.a': "Sim. Seguro-a até estares cá em baixo.", // nieuw, nalezen
     'c.height': "A escada é para trabalhos curtos", // nieuw, nalezen
-    'c.height.b': "Cair de um sítio alto é uma das causas mais comuns de acidentes graves no trabalho. Uma escada é para trabalhos curtos e leves. Para trabalhos mais longos, a empresa dá-te um andaime ou uma plataforma elevatória (hoogwerker). Põe a escada num chão plano e firme. Está a abanar? Pede a um colega para a segurar. Sobe de frente para a escada, e mantém três pontos de apoio: dois pés e uma mão, ou duas mãos e um pé. Não subas para os últimos degraus. Perto de uma beira de onde podes cair, tem de haver um guarda-corpos, ou usas proteção contra quedas. Não te parece seguro? Diz isso antes de subires. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.height.b': "Cair de um sítio alto é uma das causas mais comuns de acidentes graves no trabalho. Uma escada é para trabalhos curtos e leves. Para trabalhos mais longos, a empresa dá-te um andaime ou uma plataforma elevatória (hoogwerker). Põe a escada num chão plano e firme. Está a abanar? Desce e põe-na bem. Continua instável? Pede a um colega para a segurar. Sobe de frente para a escada, e mantém três pontos de apoio: dois pés e uma mão, ou duas mãos e um pé. Não subas para os últimos degraus. Perto de uma beira de onde podes cair, tem de haver um guarda-corpos, ou usas proteção contra quedas. Não te parece seguro? Diz isso antes de subires. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.height.p': "Quem segura a escada?", // nieuw, nalezen
     'c.height.s': "Tens de trabalhar no alto de uma parede durante duas horas. Só há uma escada. O que fazes?", // nieuw, nalezen
     'c.height.o1': "Pedes um andaime ou uma plataforma elevatória.", // nieuw, nalezen

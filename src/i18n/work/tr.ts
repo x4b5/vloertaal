@@ -4909,13 +4909,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "sallanmak (hareket ediyor, sağlam durmuyor)", // nieuw, nalezen
     'w.rand': "kenar (çatının, katın ya da deliğin: oradan düşebilirsin)", // nieuw, nalezen
     'w.hoogwerker': "yükseltici platform (seni sepetle yukarı kaldıran makine)", // nieuw, nalezen
-    's.height.1': "En üst basamakta durma.", // nieuw, nalezen
+    's.height.1': "En üst basamaklarda durma.", // nieuw, nalezen
     's.height.2': "Burada korkuluk yok. Kenardan uzak dur.", // nieuw, nalezen
     's.height.3': "Bu iş uzun sürüyor. Yükseltici platformu alıyoruz.", // nieuw, nalezen
     'c.height.q': "Merdiven sallanıyor. Biraz tutar mısın?", // nieuw, nalezen
-    'c.height.a': "Evet. Sen aşağı inene kadar burada dururum.", // nieuw, nalezen
+    'c.height.a': "Evet. Sen aşağı inene kadar tutarım.", // nieuw, nalezen
     'c.height': "Merdiven kısa işler içindir", // nieuw, nalezen
-    'c.height.b': "Yüksekten düşmek, işteki ağır kazaların en sık nedenlerinden biridir. Merdiven kısa ve hafif işler içindir. Daha uzun işler için şirket sana bir iskele ya da yükseltici platform (hoogwerker) verir. Merdiveni düz ve sağlam bir zemine koy. Sallanıyor mu? Bir iş arkadaşından tutmasını iste. Yüzün merdivene dönük tırman ve üç nokta temasını koru: iki ayak ve bir el ya da iki el ve bir ayak. En üst basamaklarda durma. Düşebileceğin bir kenarın yakınında korkuluk olmalı ya da düşme koruması takarsın. Güvensiz mi geliyor? Yukarı çıkmadan önce bunu söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.height.b': "Yüksekten düşmek, işteki ağır kazaların en sık nedenlerinden biridir. Merdiven kısa ve hafif işler içindir. Daha uzun işler için şirket sana bir iskele ya da yükseltici platform (hoogwerker) verir. Merdiveni düz ve sağlam bir zemine koy. Sallanıyor mu? Aşağı in ve düzgün yerleştir. Hâlâ sağlam durmuyor mu? Bir iş arkadaşından tutmasını iste. Yüzün merdivene dönük tırman ve üç nokta temasını koru: iki ayak ve bir el ya da iki el ve bir ayak. En üst basamaklarda durma. Düşebileceğin bir kenarın yakınında korkuluk olmalı ya da düşme koruması takarsın. Güvensiz mi geliyor? Yukarı çıkmadan önce bunu söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.height.p': "Merdiveni kim tutacak?", // nieuw, nalezen
     'c.height.s': "İki saat boyunca bir duvarda yüksekte çalışman gerekiyor. Sadece bir merdiven var. Ne yaparsın?", // nieuw, nalezen
     'c.height.o1': "İskele ya da yükseltici platform istersin.", // nieuw, nalezen

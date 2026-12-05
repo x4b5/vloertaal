@@ -53,7 +53,7 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan een ongeluk melden. | op weg naar A2 · spreken |
 | Veiligheid op het werk | Ik kan een aantal woorden over veiligheidsborden en brand herkennen. | op weg naar A2 · lezen |
 |  | Ik kan vragen of een middel giftig is. | op weg naar A2 · gesprekken |
-|  | Ik kan een collega vragen om de ladder vast te houden. | A1 · spreken |
+|  | Ik kan een collega vragen de ladder vast te houden. | A1 · spreken |
 | Solliciteren | Ik kan vertellen welke ervaring ik heb. | op weg naar A2 · spreken |
 |  | Ik kan in een sollicitatiegesprek iets over mezelf vertellen. | op weg naar A2 · gesprekken |
 | Werk en contract | Ik kan vragen hoeveel uur ik per week werk. | op weg naar A2 · spreken |

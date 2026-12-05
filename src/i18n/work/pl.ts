@@ -4910,13 +4910,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "chwiać się (rusza się, nie stoi stabilnie)", // nieuw, nalezen
     'w.rand': "krawędź (dachu, podłogi albo dziury: możesz z niej spaść)", // nieuw, nalezen
     'w.hoogwerker': "podnośnik koszowy (maszyna z koszem, która podnosi cię do góry)", // nieuw, nalezen
-    's.height.1': "Nie stawaj na najwyższym stopniu.", // nieuw, nalezen
+    's.height.1': "Nie stawaj na najwyższych stopniach.", // nieuw, nalezen
     's.height.2': "Tu nie ma poręczy. Trzymaj się z dala od krawędzi.", // nieuw, nalezen
     's.height.3': "Ta praca potrwa długo. Bierzemy podnośnik koszowy.", // nieuw, nalezen
     'c.height.q': "Drabina się chwieje. Przytrzymasz ją chwilę?", // nieuw, nalezen
-    'c.height.a': "Tak. Postoję tu, aż zejdziesz.", // nieuw, nalezen
+    'c.height.a': "Tak. Przytrzymam ją, aż zejdziesz.", // nieuw, nalezen
     'c.height': "Drabina jest do krótkiej pracy", // nieuw, nalezen
-    'c.height.b': "Upadek z wysokości to jedna z najczęstszych przyczyn ciężkich wypadków przy pracy. Drabina jest do krótkiej, lekkiej pracy. Do dłuższej pracy firma daje ci rusztowanie albo podnośnik koszowy (hoogwerker). Postaw drabinę na równej, twardej podłodze. Chwieje się? Poproś kolegę, żeby ją przytrzymał. Wchodź przodem do drabiny i zachowaj trzy punkty podparcia: dwie stopy i jedna ręka albo dwie ręce i jedna stopa. Nie stawaj na najwyższych stopniach. Przy krawędzi, z której możesz spaść, musi być poręcz albo nosisz zabezpieczenie przed upadkiem. Czujesz, że to niebezpieczne? Powiedz to, zanim wejdziesz na górę. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.height.b': "Upadek z wysokości to jedna z najczęstszych przyczyn ciężkich wypadków przy pracy. Drabina jest do krótkiej, lekkiej pracy. Do dłuższej pracy firma daje ci rusztowanie albo podnośnik koszowy (hoogwerker). Postaw drabinę na równej, twardej podłodze. Chwieje się? Zejdź i ustaw ją porządnie. Nadal nie stoi stabilnie? Poproś kolegę, żeby ją przytrzymał. Wchodź przodem do drabiny i zachowaj trzy punkty podparcia: dwie stopy i jedna ręka albo dwie ręce i jedna stopa. Nie stawaj na najwyższych stopniach. Przy krawędzi, z której możesz spaść, musi być poręcz albo nosisz zabezpieczenie przed upadkiem. Czujesz, że to niebezpieczne? Powiedz to, zanim wejdziesz na górę. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.height.p': "Kto przytrzyma drabinę?", // nieuw, nalezen
     'c.height.s': "Musisz pracować wysoko na ścianie przez dwie godziny. Jest tylko drabina. Co robisz?", // nieuw, nalezen
     'c.height.o1': "Poproś o rusztowanie albo podnośnik.", // nieuw, nalezen
