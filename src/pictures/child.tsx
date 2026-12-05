@@ -385,13 +385,26 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
   const torsoShade = `M${r1(sw - 2.6)} ${r1(shY - 0.2)}L${r1(sw - 1)} ${r1(shY)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw + 0.4)} ${r1(shY + 2.6)}L${r1(bw)} ${r1(by - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw - 1.6)} ${r1(by)}H${r1(bw - 3.4)}Z`;
   const topRim = rimOf(c);
   const head = (
-    <g transform={`translate(0 ${r1(neckY)}) scale(${age === 'toddler' ? 0.3 : 0.27}) translate(-60 -96)${left ? ' translate(120 0) scale(-1 1)' : ''}`}>
+    <g transform={`translate(0 ${r1(neckY)}) scale(${age === 'toddler' ? 0.34 : 0.28}) translate(-60 -96)${left ? ' translate(120 0) scale(-1 1)' : ''}`}>
       <ChildHeadArt bold {...look} age={age} />
     </g>
   );
   const nearArt = arm(nearArm, false);
+  // Dark trousers (navy, slate) get the lighter rim on their outline, drawn under both legs at once
+  const legRim = rimOf(lc);
+  const rims = legRim && (
+    <g fill="none" stroke={legRim} strokeWidth="1.6" strokeLinejoin="round">
+      {[farLeg, nearLeg].map((p, i) => (
+        <g key={i}>
+          <path d={limb(p[0], p[1], B.leg[0], B.leg[1])} />
+          <path d={limb(p[1], p[2], B.leg[1], B.leg[2])} />
+        </g>
+      ))}
+    </g>
+  );
   const legsArt = front ? (
     <>
+      {rims}
       {/* The thighs towards us: a short band at the seat; the shins hang down */}
       {leg(farLeg, ls)}
       {shoe(farLeg[2], 0, shoes)}
@@ -402,6 +415,7 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
     </>
   ) : (
     <>
+      {rims}
       {leg(farLeg, ls)}
       {shoe(farLeg[2], sit ? -84 : -16 * st, shoes)}
       {leg(nearLeg, lc)}

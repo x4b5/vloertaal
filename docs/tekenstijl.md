@@ -236,6 +236,27 @@ splash and the app icons.
   (the middleman, the bailiff) is `Figure who="stranger"` or `StrangerBust`: a man in a dark suit with
   an adult head but no face, never a new face. Two hands shaking are the kit's `Handshake`.
 
+### Kinderen (5 December 2026)
+
+Children have no cast member, but they are drawn like the cast: never an own round head with dot
+eyes, a blush, stick arms or pill legs. Use the blocks of `src/pictures/child.tsx`:
+
+- **`ChildHead`** (a head alone, neck base at (x, y)), **`ChildBust`** (a bust placed like `Bust`;
+  `lap` adds crossed legs for a child on the floor) and **`Child`** (a whole figure, like `Figure`:
+  `age` "child" or "toddler", `step`, `sit` on the floor or `sit="front"` on a step or potty, `lean`
+  to bend forward, `near`/`far` arms, `nearHand` for a kit `Hand` pose at the wrist, `wrapNear` to put a
+  `Move` round the near arm). `LostBoy` is the boy in the red coat and blue cap of the unit
+  "Recreatie en evenementen"; always use him for that boy.
+- **Proportions**: the age (`child`, `toddler`, `baby`) makes the face rounder and the head bigger
+  against the body (a toddler's head is a good quarter of its height, a school child's a fifth),
+  the features sit lower, the neck is short. The face is the cast's: eyes under a lid line, one nose line, calm mouths, the nine
+  feelings (`emotion`); no blush, no dot eyes.
+- **Hair**: `short`, `bob`, `curls`, `tails` (with small red ties), `baby` or `none`, in a tone
+  (`dark`, `brown`, `light`, `blond`, `red`); dark hair gets its lighter rim. Skins come from `SKIN`.
+  Dark clothes follow the rim rule above.
+- **A child is clearly smaller than the adults** on the same card: a `ChildBust` next to cast busts at
+  about 0.85 × their scale, its head lower than theirs.
+
 ### The mouth pictures and the smallest icon (style B, 2 December 2026)
 
 - **The mouth pictures** of "Hoe zeg je het?" (`src/components/Mouth.tsx`, the mouth from the front,

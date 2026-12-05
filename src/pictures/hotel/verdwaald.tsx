@@ -11,7 +11,7 @@ export default {
       <Ground cx={50} cy={104} rx={24} ry={3.6} />
       <LostBoy x={50} y={104} s={1.3} sad look={[-1, 0]} />
       {/* A tear on his cheek */}
-      <path d="M45.6 39.8Q47.2 42.2 47.2 43.2A1.6 1.6 0 0 1 44 43.2Q44 42.2 45.6 39.8Z" fill={PAL.ice} />
+      <path d="M46.2 39.4Q47.8 41.8 47.8 42.8A1.6 1.6 0 0 1 44.6 42.8Q44.6 41.8 46.2 39.4Z" fill={PAL.ice} />
       <QuestionMark x={90} y={30} size={36} color={PAL.sky} />
     </g>
   ),
