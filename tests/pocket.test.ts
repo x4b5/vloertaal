@@ -2743,7 +2743,7 @@ describe('pocket card phrases', () => {
       'Was je handen. Ze zijn vies.',
       // "Werken op hoogte" (l.height, 5 December 2026):
       'Wie houdt de ladder vast?',
-      'Sta niet op de bovenste trede.',
+      'Sta niet op de bovenste treden.',
       'Hier is geen leuning. Blijf weg van de rand.',
       'Dit werk duurt lang. We nemen de hoogwerker.',
       'De ladder wiebelt. Houd je hem even vast?',

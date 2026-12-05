@@ -116,7 +116,7 @@ export const be: BeUnit = {
             body: [
               'Verf, olie, batterijen en spuitbussen zijn gevaarlijk afval. Ze kunnen branden of vergiftigen.',
               'Een fles zonder etiket maak je nooit open. Ruik er niet aan.',
-              'Een pers drukt met heel veel kracht. Werk ermee als je het geleerd hebt.',
+              'Een pers drukt met heel veel kracht. Werk er alleen mee als je het geleerd hebt.',
               'Zit er iets vast? Eerst de noodstop, de stroom eraf en een slot erop.',
             ],
             rule: 'geschreven',

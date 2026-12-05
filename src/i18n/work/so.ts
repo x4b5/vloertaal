@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': "Maalinta ayaa hore u timaada, kadib bisha: 3-6 waa 3 Juun. “Tot en met” macnaheedu waa in 5 Juun sidoo kale la tiriyo, sidaas darteed waxaad fasax tahay saddex maalmood.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.permit': "Shaqo iyo is-dhexgal", // nieuw, nalezen // nagelezen AI 22 nov
     'c.permit.b': "Ma waajib baa kugu ah is-dhexgalka (inburgering)? U sheeg loo-shaqeeyahaaga, oo u sheeg gemeente inaad shaqeyso. Goor hore weydii in fasallada luqaddu la jaanqaadi karaan jadwalkaaga. Ma hubtid inaad halkan ka shaqeyn karto? Hubi ka hor intaadan bilaabin, tusaale ahaan IND, UWV ama VluchtelingenWerk. Ma lagu weydiiyey inaad isu diiwaangeliso qof iskiis u shaqeysta (zzp’er) shaqadan dartiis? Marka hore talo weydii. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.permit.p': "Talaadada waxaan leeyahay fasalka luqadda. Jadwalkaygu ma tixgelin karaa taas?", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.permit.p': "Talaadada waxaan leeyahay fasalka luqadda. Ma tixgelin kartaa taas jadwalkayga?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.permit.s': "Fasalkaaga luqaddu waa subaxa Talaadada. Jadwalkaaga cusub wuxuu leeyahay inaad markaas shaqeyso. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.permit.o1': "Weydii madaxaaga inuu beddelo jadwalka.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.permit.o2': "Fasalka ka maqnow: shaqada ayaa hore u marta.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2674,7 +2674,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': "Cajalad ku duub.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "Naxaas qaawan oo ka baxsan isku-xiraha wax ayay taaban kartaa. Taasi waxay keeni kartaa koronto ku qabata ama gaagaabin koronto, xitaa bilo kadib.", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "Cabbirid iyo shaqo ammaan ah", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "multimiitarka (wuxuu cabbiraa korontada)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "multimiitarka (wuxuu cabbiraa voltaaska iyo qulqulka korontada)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "baaraha korontada (maroojiye leh nal yar)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "sanduuqa fiyuusyada", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "fiyuuska (wuxuu damiyaa korontada marka wax khaldan yihiin)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3433,7 +3433,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "calaamadda ammaanka (waxay ka dhigtaa irridda inay dhawaaqdo)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "qarin", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "Irridda ammaanku waxay ka dhawaaqaysaa albaabka laga baxo.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': "Waxaan arkay markii ay dhacaysay.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': "Waan qabtay isagoo dembiga ku jira.", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "Waan hayaa ilaa booliisku yimaado.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "Bacdiisa ma baari karaa?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "Maya. Booliiska ayaa taas sameeya.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3679,7 +3679,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "Tani waxay ka mid tahay qashinka guud.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': "Kartoonka laab oo fidi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "Sanduuqa pizza-da xagee buu galaa?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "Qashinka guud. Saliid ayaa ku taal.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "Waraaqda la dhig. Marka hore cuntada ka saar.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "Kala sooc fiican shaqo ayuu badbaadiyaa", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': "Qashinka la kala sooco mar kale ayaa la isticmaali karaa: warqaddu warqad ayay noqotaa, dhaladuna dhalo. Laakiin hal shay oo khaldan ayaa halleyn kara rar dhan. Sidaas darteed weelka dhex eeg ka hor intaadan faaruqin. Wax ma ku jiraan oo aan halkaas ka mid ahayn, sida bac qashin guud ah oo warqadda ku jirta? Iska daa, ama raac xeerarka shirkaddaada. Qashinkee meeshee galaa way ku kala duwan tahay magaalo kasta: baro xeerarka deegaankaaga. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "Tani halkan kama mid aha.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4802,7 +4802,7 @@ const t: CultureTranslation = {
     'u.safework': "Badbaadada shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': "Waayahaagii hore: VOG-ga", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': "shahaadada dhaqan-wanaagga (VOG: warqad dowladda ka timaadda oo sheegta in waayahaagii hore aysan dhibaato u ahayn shaqadan)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': "diiwaanka dembiyada (dembiyada maxkamad kugu xukuntay)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': "diiwaanka dembiyada (faylka nidaamka cadaaladda ee ku saabsan dembiyada lagugu ciqaabay ama lagugu tuhmay)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': "baaritaanka taariikhda (hubinta waayahaagii hore kahor intaadan bilaabin)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "diiwaanka daryeelka carruurta (qof kasta oo ka shaqeeya daryeelka carruurta waa inuu ku jiraa)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': "kaarka ilaalada (kaarka aad u baahan tahay si aad ilaalo ahaan u shaqeyso)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4908,13 +4908,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "ruxmid (way dhaqaaqdaa, si adag uma taagna)", // nieuw, nalezen
     'w.rand': "cidhifka (saqafka, dabaqa ama godka: waad ka dhici kartaa)", // nieuw, nalezen
     'w.hoogwerker': "mashiinka kor-u-qaadista (mashiin dambiil leh oo kor kuu qaada)", // nieuw, nalezen
-    's.height.1': "Ha ku istaagin tallaabada ugu sarreysa.", // nieuw, nalezen
+    's.height.1': "Ha ku istaagin tallaabooyinka ugu sarreeya.", // nieuw, nalezen
     's.height.2': "Halkan gacan-qabsi ma jiro. Ka fogow cidhifka.", // nieuw, nalezen
     's.height.3': "Shaqadani waqti dheer ayay qaadanaysaa. Waxaan qaadanaynaa mashiinka kor-u-qaadista.", // nieuw, nalezen
     'c.height.q': "Jaranjaradu way ruxmaysaa. Wax yar ma ii qabanaysaa?", // nieuw, nalezen
-    'c.height.a': "Haa. Waan joogayaa ilaa aad soo degto.", // nieuw, nalezen
+    'c.height.a': "Haa. Waan qabanayaa ilaa aad soo degto.", // nieuw, nalezen
     'c.height': "Jaranjaro: shaqo gaaban oo keliya", // nieuw, nalezen
-    'c.height.b': "Ka dhicidda meel sare waa mid ka mid ah sababaha ugu badan ee shilalka culus ee shaqada. Jaranjaradu waxay u tahay shaqo gaaban oo fudud. Shaqo ka dheer, shirkaddu waxay ku siisaa sakaffold ama mashiinka kor-u-qaadista (hoogwerker). Jaranjarada dhig sagxad siman oo adag. Ma ruxmaysaa? Saaxiib shaqo weydiiso inuu kuu qabto. Fuul adigoo wejigaagu u jeedo jaranjarada, oo ilaali saddex meelood oo taabasho: labo cagood iyo hal gacan, ama labo gacmood iyo hal cag. Ha ku istaagin tallaabooyinka ugu sarreeya. Cidhif aad ka dhici karto agtiisa waa inuu jiraa gacan-qabsi, haddii kale waxaad xirataa ilaalinta dhicitaanka. Ma dareemaysaa inaanay ammaan ahayn? Sheeg kahor intaadan kor u bixin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.height.b': "Ka dhicidda meel sare waa mid ka mid ah sababaha ugu badan ee shilalka culus ee shaqada. Jaranjaradu waxay u tahay shaqo gaaban oo fudud. Shaqo ka dheer, shirkaddu waxay ku siisaa sakaffold ama mashiinka kor-u-qaadista (hoogwerker). Jaranjarada dhig sagxad siman oo adag. Ma ruxmaysaa? Soo hoos degso oo hagaaji. Weli ma xasilloona? Saaxiib shaqo weydiiso inuu kuu qabto. Fuul adigoo wejigaagu u jeedo jaranjarada, oo ilaali saddex meelood oo taabasho: labo cagood iyo hal gacan, ama labo gacmood iyo hal cag. Ha ku istaagin tallaabooyinka ugu sarreeya. Cidhif aad ka dhici karto agtiisa waa inuu jiraa gacan-qabsi, haddii kale waxaad xirataa ilaalinta dhicitaanka. Ma dareemaysaa inaanay ammaan ahayn? Sheeg kahor intaadan kor u bixin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
     'c.height.p': "Yaa jaranjarada qabanaya?", // nieuw, nalezen
     'c.height.s': "Waa inaad laba saacadood ka shaqeysaa meel sare oo darbi ah. Jaranjaro keliya ayaa jirta. Maxaad samaynaysaa?", // nieuw, nalezen
     'c.height.o1': "Weydiiso sakaffold ama mashiinka kor-u-qaadista.", // nieuw, nalezen

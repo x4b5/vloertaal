@@ -849,7 +849,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "aproape (lângă tine)", // nieuw, nalezen
     'w.hulpmiddel': "mijlocul ajutător (un cărucior sau un lift care face munca grea)", // nieuw, nalezen
     'w.tegelijk': "în același timp", // nieuw, nalezen
-    's.lift.1': "Îndoaie genunchii, nu spatele.", // nieuw, nalezen
+    's.lift.1': "Îndoaie genunchii. Ține spatele drept.", // nieuw, nalezen
     's.lift.2': "Ține cutia aproape de corp.", // nieuw, nalezen
     's.lift.3': "Cutia asta e prea grea. Mă ajuți puțin?", // nieuw, nalezen
     'c.lift.q': "O ridicăm împreună?", // nieuw, nalezen

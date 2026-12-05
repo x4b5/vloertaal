@@ -368,8 +368,8 @@ export const recreatieUnit: RuleUnit = {
           situation: 'Wat kan Lina het beste doen met de ring?',
           options: [
             { id: 'a', text: 'Ze geeft hem af bij de receptie, en zegt welke kamer.', best: true, feedback: 'Goed. Zo krijgt de gast hem terug.' },
-            { id: 'b', text: 'Ze legt hem in de la van het nachtkastje.', best: false, feedback: 'Dan kan hij zoekraken. Of iemand denkt dat jij hem nam.' },
-            { id: 'c', text: 'Ze neemt hem mee. De gast komt toch niet terug.', best: false, feedback: 'Iets houden dat je vindt, is strafbaar. Je kunt je baan verliezen.' },
+            { id: 'b', text: 'Ze legt hem in de la van het nachtkastje.', best: false, feedback: 'Dan kan hij zoekraken. Of iemand denkt dat zij hem nam.' },
+            { id: 'c', text: 'Ze neemt hem mee. De gast komt toch niet terug.', best: false, feedback: 'Iets houden dat je vindt, is strafbaar. Ze kan haar baan verliezen.' },
           ],
           why: 'Gevonden spullen geef je altijd af. Dat beschermt de gast, en jou.',
           whyMore: 'Het hotel schrijft op wat er gevonden is. De gast kan het terugvragen.',
@@ -402,7 +402,7 @@ export const recreatieUnit: RuleUnit = {
           options: [
             { id: 'a', who: 'collega', best: false, feedback: 'Een collega kan luisteren. Maar die kan niets veranderen.' },
             { id: 'b', who: 'vertrouwenspersoon', best: true, feedback: 'Goed. De vertrouwenspersoon luistert, en helpt verder.' },
-            { id: 'c', who: 'uwv', best: false, feedback: 'Het UWV gaat over uitkeringen, niet over je werk.' },
+            { id: 'c', who: 'uwv', best: false, feedback: 'UWV gaat over uitkeringen, niet over je werk.' },
           ],
           why: 'De vertrouwenspersoon helpt je. Wat je vertelt, blijft tussen jullie.',
           whyMore: 'Heeft je bedrijf geen vertrouwenspersoon? Vraag het bij de vakbond.',

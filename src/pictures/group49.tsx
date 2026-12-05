@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Motion, Move, PAL, Shade, Shine } from './kit';
+import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 49 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -10,20 +10,20 @@ import { Arrow, Ground, Motion, Move, PAL, Shade, Shine } from './kit';
  * and colour:
  *  - "Parts of the car" (l.carparts): the engine (a grey block under a blue cover, a belt over two
  *    pulleys), the bonnet (a grey car from the side, its green bonnet standing open), the brake (a
- *    round steel disc with a red caliper: no tyre, so it is not "de band"), the light (a dark car
- *    seen from the front, both headlights lit yellow; "het lampje" is a red signal light, "het
- *    licht" a bike lamp), the windscreen wiper (a pale blue windscreen in the rain, one wiper and
+ *    round steel disc with a red caliper: no tyre, so it is not "de band"), the light (a workshop
+ *    lamp hanging from its cord, green enamel, its bulb lit; "het lampje" is a red signal light,
+ *    "het licht" a bike lamp), the windscreen wiper (a pale blue windscreen in the rain, one wiper and
  *    the clean arc it wiped) and the seat (a tan car seat from the side, with a headrest).
  *  - "Petrol, gas and power" (l.carsafe): the jack (a yellow scissor jack lifts one end of a navy
  *    car, the car tilts; "de hefbrug" is a level car high on two posts), the petrol (a green petrol
  *    pump with a golden drop; "de olie" is a red oil can), the electric car (a sky-blue car on a
  *    cable to a charging post, a big lightning bolt above it), orange (the paint splash
  *    of the other colour words, in hi-vis orange), to spill (a blue can on its side, its golden contents running out into a puddle)
- *    and the rag (a crumpled grey-blue cloth with dark oil stains).
+ *    and the rag (a crumpled red rag in a puddle of oil, a hand wiping with it).
  */
 
-/** Grey-blue of the rag: a muted step between the palette's steel and work-shirt blue. */
-const RAG = { base: '#8fa9bd', shade: '#6c8aa1', light: '#b7cad8' } as const;
+/** The rag: a red shop rag, crumpled (its fold in the red shade, a turned-over corner lighter). */
+const RAG = { base: PAL.red, shade: PAL.redShade, light: PAL.redLight } as const;
 
 /**
  * A splat of paint with loose drops round it: the shape of the colour words in ./group45.tsx
@@ -213,36 +213,38 @@ export default {
     </g>
   ),
 
-  // "de lamp": the light of a car — a dark car seen from the front, both headlights lit yellow,
-  // with rays round them.
-  // On the intro card: the headlights switch on, their bright centres and rays appear.
-  // On the intro card it plays once and slowly (it happens once: the lights go on).
+  // "de lamp": the lamp, the light (round 7, 5 December 2026) — a workshop lamp hanging from its cord:
+  // a green enamel shade, white inside, a big bulb under it, lit, and the light coming down from it
+  // in a pale cone with rays. Before, a dark car from the front with its headlights, which read as
+  // "the car" and was lost on the dark card.
+  // On the intro card: the lamp goes on, the bulb's bright centre and the rays appear.
+  // On the intro card it plays once and slowly (it happens once: the light goes on).
   'w.lamp': () => (
-    <g>
-      <Ground cx={60} cy={103} rx={40} ry={4} />
-      <rect x="27" y="82" width="15" height="19" rx="4" fill={PAL.slateDark} />
-      <rect x="78" y="82" width="15" height="19" rx="4" fill={PAL.slateDark} />
-      <path d="M33 52L40 28Q42 22 49 22H71Q78 22 80 28L87 52Z" fill={PAL.slate} />
-      <path d="M40 50L46 31Q47 28 50 28H70Q73 28 74 31L80 50Z" fill={PAL.ice} />
-      <Shade color={PAL.slateDark} opacity={1} at={[104, 68, 16, 30]}>
-        <rect x="22" y="46" width="76" height="42" rx="12" fill={PAL.slate} />
-      </Shade>
-      <rect x="24" y="80" width="72" height="10" rx="5" fill={PAL.mist} />
-      <rect x="49" y="60" width="22" height="12" rx="4" fill={PAL.slateDark} />
-      <path d="M53 64H67M53 68H67" stroke={PAL.steel} strokeWidth="1.6" strokeLinecap="round" />
-      {/* Headlights, lit */}
-      <circle cx="37" cy="63" r="12" fill={PAL.yellow} />
-      <circle cx="83" cy="63" r="12" fill={PAL.yellow} />
+    <g strokeLinecap="round" strokeLinejoin="round">
+      {/* The light falling down from it */}
       <Move kind="show" once>
-        <circle cx="37" cy="63" r="6.500" fill={PAL.yellowShine} />
-        <circle cx="83" cy="63" r="6.500" fill={PAL.yellowShine} />
+        <path d="M44 56L18 104H102L76 56Z" fill={PAL.yellowShine} opacity=".55" />
+      </Move>
+      {/* The cord and the fitting */}
+      <path d="M60 4V24" stroke={PAL.slate} strokeWidth="2.6" />
+      <rect x="55" y="20" width="10" height="10" rx="1.5" fill={PAL.steelDark} />
+      {/* The enamel shade: green outside, white inside, its rim */}
+      <path d="M30 56Q30 30 60 26Q90 30 90 56Z" fill={PAL.green} />
+      <path d="M74 28.6Q90 33 90 56H76Q78 40 74 28.6Z" fill={PAL.greenShade} />
+      <path d="M30 56Q44 50 60 50Q76 50 90 56Z" fill={PAL.paper} />
+      <path d="M28 54.4H92V57.6H28Z" fill={PAL.greenShade} />
+      <Shine d="M38 46Q40 36 50 31" width={3} opacity={0.5} />
+      {/* The bulb */}
+      <circle cx="60" cy="64" r="11" fill={PAL.yellow} />
+      <Move kind="show" once>
+        <circle cx="57.4" cy="61.4" r="5.4" fill={PAL.yellowShine} />
       </Move>
       <Move kind="show">
-        <Motion x={37} y={63} dir={180} spread={110} n={3} len={9} gap={15} color={PAL.yellowShade} width={4} />
-        <Motion x={83} y={63} dir={0} spread={110} n={3} len={9} gap={15} color={PAL.yellowShade} width={4} />
+        <Motion x={60} y={64} dir={90} spread={150} n={5} len={9} gap={17} color={PAL.yellowShade} width={4} />
       </Move>
     </g>
   ),
+
 
   // "de ruitenwisser": the windscreen wiper — a windscreen with raindrops on it; one wiper has
   // wiped a clean arc.
@@ -410,24 +412,26 @@ export default {
     </g>
   ),
 
-  // "de lap": the rag — a crumpled grey-blue cloth with dark oil stains on it (a clean, folded
-  // cloth is "de doek").
+  // "de lap": the rag (a cloth for dirty work; round 7, 5 December 2026) — seen from above, a crumpled
+  // red shop rag with a dark oil smear lies next to a puddle of spilled oil; a flat hand on it (the
+  // kit's side hand, palm down, a navy sleeve from the top) wipes: motion lines. A clean, folded
+  // cloth is "de doek"; before, a grey crumpled cloth with holes, which read as a stone.
   'w.lap': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={42} ry={4.5} />
-      <Shade color={RAG.shade} opacity={1} at={[108, 60, 26, 60]}>
-        <path d="M18 34Q38 22 56 31Q76 38 96 22Q106 42 98 56Q95 64 99 70L80 99Q72 95 64 94Q44 90 24 102Q14 82 22 66Q28 48 18 34Z" fill={RAG.base} stroke={RAG.base} strokeWidth="4" strokeLinejoin="round" />
-      </Shade>
-      {/* The corner folded over */}
-      <path d="M99 70L80 99L73 71Z" fill={RAG.light} stroke={RAG.light} strokeWidth="4" strokeLinejoin="round" />
-      {/* Creases */}
-      <path d="M32 42Q44 54 36 76M60 36Q66 42 63 50M52 80Q47 88 53 94M84 36Q78 48 86 58" fill="none" stroke={RAG.shade} strokeWidth="3" strokeLinecap="round" />
-      <path d="M24 40Q32 34 42 33" fill="none" stroke={RAG.light} strokeWidth="3" strokeLinecap="round" />
-      {/* Oil stains */}
-      <path d="M44 58Q52 50 60 58Q68 62 62 72Q54 80 46 72Q38 66 44 58Z" fill={PAL.slateDark} />
-      <ellipse cx="78" cy="46" rx="6.500" ry="4.500" fill={PAL.slateDark} transform="rotate(20 78 46)" />
-      <ellipse cx="30" cy="86" rx="5" ry="3.600" fill={PAL.slateDark} />
-      <circle cx="70" cy="78" r="2.800" fill={PAL.slateDark} />
+    <g strokeLinecap="round" strokeLinejoin="round">
+      {/* The oil on the floor, partly wiped: a puddle and the wiped streak */}
+      <path d="M70 92Q76 80 92 82Q110 84 108 96Q106 108 88 106Q72 104 70 92Z" fill={PAL.yellowShade} />
+      <path d="M84 88Q96 86 102 92" fill="none" stroke={PAL.yellowLight} strokeWidth="2.6" opacity=".8" />
+      {/* The rag seen from above, flat and crumpled: a square of cloth with wavy edges, its folds,
+          one corner turned over, a dark oil smear */}
+      <path d="M14 46Q30 40 46 42Q62 36 80 40Q78 56 84 70Q78 84 82 98Q64 96 48 102Q34 98 20 102Q24 86 18 74Q20 60 14 46Z" fill={RAG.base} />
+      <path d="M80 40Q78 56 84 70Q78 84 82 98Q72 96 66 98Q72 84 70 70Q74 56 70 41Z" fill={RAG.shade} />
+      <path d="M14 46Q30 40 46 42L36 56Z" fill={RAG.light} />
+      <path d="M30 66Q42 72 40 86M54 54Q58 66 54 78M62 82Q56 90 60 96" fill="none" stroke={RAG.shade} strokeWidth="2.4" />
+      <path d="M40 74Q52 66 62 74Q66 84 54 88Q42 88 40 74Z" fill={PAL.brown} opacity=".8" />
+      {/* The hand on the rag, wiping, and its motion */}
+      <Hand pose="side" x={40} y={28} rotate={146} scale={0.88} skin={SKIN.amina} sleeve={[PAL.navyLight, PAL.navyShade]} arm={40} />
+      <Motion x={86} y={56} dir={0} spread={50} n={3} len={9} gap={6} color={PAL.line} width={3.2} />
     </g>
   ),
+
 } as Record<string, () => JSX.Element>;

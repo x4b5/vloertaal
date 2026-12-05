@@ -852,7 +852,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "perto (junto de ti)", // nieuw, nalezen
     'w.hulpmiddel': "a ajuda mecânica (um carrinho ou um elevador que faz o trabalho pesado)", // nieuw, nalezen
     'w.tegelijk': "ao mesmo tempo", // nieuw, nalezen
-    's.lift.1': "Dobra os joelhos, não as costas.", // nieuw, nalezen
+    's.lift.1': "Dobra os joelhos. Mantém as costas direitas.", // nieuw, nalezen
     's.lift.2': "Mantém a caixa perto do corpo.", // nieuw, nalezen
     's.lift.3': "Esta caixa é pesada demais. Podes ajudar um momento?", // nieuw, nalezen
     'c.lift.q': "Levantamos juntos?", // nieuw, nalezen

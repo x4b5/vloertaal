@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': "Primero va el día y después el mes: 3-6 es el 3 de junio. “Tot en met” quiere decir que el 5 de junio también cuenta, así que tienes tres días libres.", // nagelezen AI 22 nov
     'c.permit': "Trabajo e integración", // nagelezen AI 22 nov
     'c.permit.b': "¿Tienes que hacer la integración cívica (inburgering)? Díselo a tu empresa, y dile a la gemeente (el ayuntamiento) que trabajas. Pregunta pronto si tus clases de idioma pueden encajar con tu horario. ¿Tienes dudas de si puedes trabajar aquí? Compruébalo antes de empezar, por ejemplo en el IND, el UWV o VluchtelingenWerk. ¿Te piden que te registres como autónomo (zzp’er) para este trabajo? Pide consejo primero. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al Juridisch Loket.", // nagelezen AI 22 nov
-    'c.permit.p': "Los martes tengo clase de idioma. ¿Se puede tener en cuenta en mi horario?", // nagelezen AI 22 nov
+    'c.permit.p': "Los martes tengo clase de idioma. ¿Puede tenerlo en cuenta en mi horario?", // nagelezen AI 22 nov
     'c.permit.s': "Tu clase de idioma es los martes por la mañana. En tu nuevo horario trabajas a esa hora. ¿Qué haces?", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o1': "Pides a tu encargado que cambie el horario.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o2': "Dejas de ir a la clase: el trabajo es lo primero.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -2674,7 +2674,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': "Le pones un trozo de cinta alrededor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "El cobre desnudo fuera del conector puede tocar algo. Eso puede dar una descarga o un cortocircuito, también meses después.", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "Medir y trabajar con seguridad", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "el multímetro (mide la corriente)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "el multímetro (mide la tensión y la corriente)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "el buscapolos (un destornillador con una lucecita)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "el cuadro eléctrico", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "el automático, el fusible (corta la corriente cuando algo va mal)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3433,7 +3433,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "la etiqueta antirrobo (hace pitar el arco)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "esconder", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "El arco pita en la salida.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': "Lo he visto pasar.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': "Lo he pillado en el acto.", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "Le retengo hasta que llegue la policía.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "¿Puedo registrar su bolsa?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "No. Eso lo hace la policía.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3679,7 +3679,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "Esto va con la basura de resto.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': "Dobla el cartón para que quede plano.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "¿Dónde va una caja de pizza?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "Con la basura de resto. Tiene grasa.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "Con el papel. Primero saca la comida.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "Separar bien ahorra trabajo", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': "La basura separada se puede volver a usar: el papel se convierte en papel, el vidrio en vidrio. Pero una sola cosa equivocada puede estropear toda una carga. Por eso mira en el contenedor antes de vaciarlo. ¿Hay algo que no va ahí, como una bolsa de basura de resto en el papel? Déjalo, o sigue las normas de tu empresa. Qué basura va dónde cambia de un municipio a otro: aprende las normas de tu zona. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "Esto no va aquí.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4802,7 +4802,7 @@ const t: CultureTranslation = {
     'u.safework': "La seguridad en el trabajo", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': "Tu pasado: el VOG", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': "el certificado de buena conducta (VOG: un papel del gobierno que dice que tu pasado no es un problema para este trabajo)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': "los antecedentes penales (los delitos por los que un tribunal te ha declarado culpable)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': "los antecedentes penales (el expediente de la justicia sobre los delitos por los que te han castigado o de los que te han sospechado)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': "la comprobación de antecedentes (una revisión de tu pasado antes de empezar)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "el registro de cuidado infantil (todas las personas que trabajan en el cuidado de niños tienen que estar en él)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': "la tarjeta de vigilante de seguridad (la tarjeta que necesitas para trabajar como vigilante)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4908,13 +4908,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "tambalearse (se mueve, no está firme)", // nieuw, nalezen
     'w.rand': "el borde (de un tejado, un suelo o un agujero: te puedes caer)", // nieuw, nalezen
     'w.hoogwerker': "la plataforma elevadora (una máquina con una cesta que te sube)", // nieuw, nalezen
-    's.height.1': "No te subas al último peldaño.", // nieuw, nalezen
+    's.height.1': "No te subas a los últimos peldaños.", // nieuw, nalezen
     's.height.2': "Aquí no hay barandilla. Aléjate del borde.", // nieuw, nalezen
     's.height.3': "Este trabajo dura mucho. Usamos la plataforma elevadora.", // nieuw, nalezen
     'c.height.q': "La escalera se tambalea. ¿Me la sujetas un momento?", // nieuw, nalezen
-    'c.height.a': "Sí. Me quedo aquí hasta que bajes.", // nieuw, nalezen
+    'c.height.a': "Sí. La sujeto hasta que bajes.", // nieuw, nalezen
     'c.height': "La escalera, solo para trabajos cortos", // nieuw, nalezen
-    'c.height.b': "Las caídas desde altura son una de las causas más frecuentes de accidentes graves en el trabajo. Una escalera es para trabajos cortos y ligeros. Para trabajos más largos, la empresa te da un andamio o una plataforma elevadora (hoogwerker). Pon la escalera en un suelo plano y firme. ¿Se tambalea? Pide a un compañero que la sujete. Sube de cara a la escalera, y mantén tres puntos de apoyo: dos pies y una mano, o dos manos y un pie. No te subas a los últimos peldaños. Cerca de un borde donde te puedes caer, tiene que haber una barandilla, o llevas protección contra caídas. ¿No te parece seguro? Dilo antes de subir. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.height.b': "Las caídas desde altura son una de las causas más frecuentes de accidentes graves en el trabajo. Una escalera es para trabajos cortos y ligeros. Para trabajos más largos, la empresa te da un andamio o una plataforma elevadora (hoogwerker). Pon la escalera en un suelo plano y firme. ¿Se tambalea? Baja y colócala bien. ¿Sigue sin estar firme? Pide a un compañero que la sujete. Sube de cara a la escalera, y mantén tres puntos de apoyo: dos pies y una mano, o dos manos y un pie. No te subas a los últimos peldaños. Cerca de un borde donde te puedes caer, tiene que haber una barandilla, o llevas protección contra caídas. ¿No te parece seguro? Dilo antes de subir. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
     'c.height.p': "¿Quién sujeta la escalera?", // nieuw, nalezen
     'c.height.s': "Tienes que trabajar en lo alto de una pared durante dos horas. Solo hay una escalera. ¿Qué haces?", // nieuw, nalezen
     'c.height.o1': "Pides un andamio o una plataforma elevadora.", // nieuw, nalezen

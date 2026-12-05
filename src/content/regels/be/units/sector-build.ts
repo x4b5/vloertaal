@@ -168,7 +168,7 @@ export const be: BeUnit = {
   },
   zegHet: {
     'r.be.l.build.1.mo1': [
-      { text: 'Ik werk vandaag wel even op mijn gewone schoenen.', feedback: 'Dan kun je je voeten pijn doen. Vraag om veiligheidsschoenen.' },
+      { text: 'Ik werk vandaag wel even op mijn gewone schoenen.', feedback: 'Dan kun je je voeten bezeren. Vraag om veiligheidsschoenen.' },
       { text: 'Ik heb geen veiligheidsschoenen. Mag ik die van een collega?', feedback: 'Schoenen moeten passen. Vraag je baas om eigen veiligheidsschoenen.' },
     ],
     'r.be.l.build.2.mo1': [

@@ -186,7 +186,7 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan vragen hoeveel er in een bakje moet. | A1 · gesprekken |
 | Afval ophalen | Ik kan de chauffeur helpen met achteruitrijden. | A1 · gesprekken |
 |  | Ik kan zeggen dat een kliko te zwaar is. | A1 · spreken |
-| De milieustraat | Ik kan een bezoeker zeggen waar zijn afval heen moet. | A1 · gesprekken |
+| De milieustraat | Ik kan een bezoeker vertellen waar zijn afval heen moet. | A1 · gesprekken |
 |  | Ik kan zeggen dat de pers vastzit. | A1 · spreken |
 | De kinderen | Ik kan zeggen dat ik een kind ga verschonen. | A1 · spreken |
 |  | Ik kan vragen of een kind al slaapt. | A1 · gesprekken |
@@ -266,7 +266,7 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 | Werken in de zorg | Ik kan de hygiëneregels in de zorg lezen. | 1F · lezen |
 |  | Ik kan zeggen dat ik geen medicijnen mag geven. | 1F · gesprekken |
 | Werken in de horeca | Ik kan de regels voor schoon werken lezen. | 1F · lezen |
-|  | Ik kan een vraag over allergie navragen in de keuken. | 1F · gesprekken |
+|  | Ik kan in de keuken naar allergieën vragen. | 1F · gesprekken |
 | Werken in de schoonmaak | Ik kan het etiket van een schoonmaakmiddel lezen. | 1F · lezen |
 |  | Ik kan op tijd zeggen dat ik pijn heb. | 1F · gesprekken |
 | Werken in de tuinbouw | Ik kan vragen of ik een bespoten kas in mag. | 1F · gesprekken |

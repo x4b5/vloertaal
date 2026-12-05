@@ -221,7 +221,7 @@ export const be: BeUnit = {
           {
             kind: 'whatdo',
             id: 'r.be.l.loopbaan.3.wd1',
-            situation: 'Fatima is bijna klaar met haar stage. Wat kan Fatima het beste doen?',
+            situation: 'Fatima is bijna klaar met haar stage. Mark is haar mentor. Wat kan Fatima het beste doen?',
             options: [
               { id: 'a', text: 'Ze vraagt Mark of ze hem als referentie mag noemen.', best: true, feedback: 'Goed. Dan weet Mark dat er iemand kan bellen.' },
               { id: 'b', text: 'Ze zegt dag, en neemt verder niets mee.', best: false, feedback: 'Dan mist ze een kans. Een referentie helpt bij solliciteren.' },

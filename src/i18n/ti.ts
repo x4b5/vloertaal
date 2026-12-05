@@ -850,7 +850,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "ቀረባ (ኣብ ጥቓ ሰብነት)", // nieuw, nalezen
     'w.hulpmiddel': "መሐገዚ (ከቢድ ስራሕ ዝሰርሕ ዓረብያ ወይ ሊፍት)", // nieuw, nalezen
     'w.tegelijk': "ብሓንሳብ", // nieuw, nalezen
-    's.lift.1': { m: "ኣብራኽካ ዕጸፍ፡ ሕቖኻ ኣይኮነን።", f: "ኣብራኽኪ ዕጸፊ፡ ሕቖኺ ኣይኮነን።", x: "ኣብራኽኩም ዕጸፉ፡ ሕቖኹም ኣይኮነን።" }, // nieuw, nalezen
+    's.lift.1': { m: "ኣብራኽካ ዕጸፍ። ሕቖኻ ቀጥ ኣብሎ።", f: "ኣብራኽኪ ዕጸፊ። ሕቖኺ ቀጥ ኣብልዮ።", x: "ኣብራኽኩም ዕጸፉ። ሕቖኹም ቀጥ ኣብልዎ።" }, // nieuw, nalezen
     's.lift.2': { m: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትካ ሓዞ።", f: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትኪ ሓዝዮ።", x: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትኩም ሓዝዎ።" }, // nieuw, nalezen
     's.lift.3': "እዚ ሳጹን ኣዝዩ ከቢድ እዩ። ቁሩብ ክትሕግዙኒ ትኽእሉ ዶ?", // nieuw, nalezen
     'c.lift.q': "ብሓባር ንልዓሎ ዶ?", // nieuw, nalezen

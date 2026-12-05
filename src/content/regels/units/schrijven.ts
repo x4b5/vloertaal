@@ -72,7 +72,7 @@ export const schrijvenUnit: RuleUnit = {
           options: [
             { id: 'a', text: 'Ze leest de mail na. Klopt de dag? Staat haar naam erin?', best: true, feedback: 'Goed. Zo ziet ze een fout voor Mark hem leest.' },
             { id: 'b', text: 'Ze stuurt hem meteen. Mark snapt het toch wel.', best: false, feedback: 'Een fout in de dag kan problemen geven. Lees het eerst na.' },
-            { id: 'c', text: 'Ze stuurt hem ook naar de groepsapp van haar team.', best: false, feedback: 'Haar vrije ochtend gaat Mark aan. Stuur het niet naar iedereen.' },
+            { id: 'c', text: 'Ze stuurt hem ook naar de groepsapp van haar team.', best: false, feedback: 'Haar vrije ochtend gaat alleen Mark aan. Stuur het niet naar iedereen.' },
           ],
           why: 'Lees je bericht na voor je het verstuurt. Klopt de dag? Staat er wat je bedoelt?', whyMore: 'Stuur het alleen naar wie het nodig heeft. Vrij vragen doe je bij je leidinggevende, niet in de groepsapp.',
         },

@@ -1,27 +1,40 @@
 import type { JSX } from 'react';
-import { PAL, Shade, Shine, Tick } from '../kit';
-import { Bust } from '../bust';
+import { CurveArrow, PAL, Shade, Shine } from '../kit';
+import { Pose } from '../poses';
 
 export default {
-  // "de beugel": the safety bar of a ride — Jada sits in the red seat of the ride car (the car of
-  // "de attractie"), seen from the front, and the padded over-the-shoulder bar is down: it comes
-  // over her head and both shoulders to the lock in front of her chest. A small tick: it is shut.
+  // "de beugel": the safety bar of a ride — the red ride car of "de attractie" from the side, on its
+  // blue track, facing right: Jada sits in it, and the yellow padded lap bar has come down from its
+  // hinge at the front of the car onto her lap, her hands on it. A curved arrow: it comes down.
   'w.beugel': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The seat: a red shell with a high back and side bolsters */}
-      <Shade color={PAL.redShade} opacity={1} at={[106, 80, 14, 50]}>
-        <path d="M14 120V70Q14 62 22 60H30V36Q30 24 42 24H78Q90 24 90 36V60H98Q106 62 106 70V120Z" fill={PAL.red} />
+      {/* The track */}
+      <path d="M6 103H114" stroke={PAL.blue} strokeWidth="6" />
+      <path d="M8 101.4H112" stroke={PAL.blueLight} strokeWidth="1.6" />
+      {/* The high seat back */}
+      <path d="M16 78V40Q16 34 22 34H28Q32 34 32 38V78Z" fill={PAL.redShade} />
+      {/* Jada on the seat, her hands on the bar */}
+      <Pose who="jada" x={40} y={66} s={0.94} lean={-6} expr="pleased" gaze={[1, -0.2]} thighFront
+        near={[[21, -1.6], [25, 17]]} far={[[19.6, -1], [23, 17.2]]}
+        nearArm={[[17.6, -17], [21.4, -10.2]]} farArm={[[15, -18], [18.4, -10.6]]}
+      >
+        {/* The padded bar, seen end on, lying on her thighs */}
+        <rect x="12.4" y="-14.6" width="15" height="11" rx="2" fill={PAL.yellow} stroke={PAL.yellowDark} strokeWidth="1.4" paintOrder="stroke" />
+        <rect x="12.4" y="-8" width="15" height="4.4" rx="1.6" fill={PAL.yellowShade} />
+      </Pose>
+      {/* The car's body, from the side, with its yellow stripe and wheels */}
+      <Shade color={PAL.redShade} opacity={1} at={[112, 84, 14, 22]}>
+        <path d="M14 94V74Q14 70 18 70H84Q98 70 104 80L108 88Q109 94 104 94Z" fill={PAL.red} />
       </Shade>
-      <path d="M36 120V40Q36 32 44 32H76Q84 32 84 40V120Z" fill={PAL.redShade} />
-      <Bust who="jada" x={60} y={122} scale={0.62} expr="pleased" />
-      {/* The over-the-shoulder bar: over the head, down both shoulders, to the lock at the chest */}
-      <path d="M49 112L46 98Q41 90 41 78V46Q41 36 51 36H69Q79 36 79 46V78Q79 90 74 98L71 112" fill="none" stroke={PAL.steelDark} strokeWidth="13" />
-      <path d="M49 112L46 98Q41 90 41 78V46Q41 36 51 36H69Q79 36 79 46V78Q79 90 74 98L71 112" fill="none" stroke={PAL.slate} strokeWidth="10" />
-      <path d="M38 50V80Q38 88 42 94M82 50V80Q82 88 78 94" fill="none" stroke={PAL.coat} strokeWidth="1.6" />
-      <rect x="40" y="104" width="40" height="16" rx="2" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="2" paintOrder="stroke" />
-      <rect x="47" y="108" width="26" height="5" rx="1.2" fill={PAL.yellow} />
-      <Shine d="M20 70Q20 64 26 63" color={PAL.redLight} width={2.4} opacity={0.8} />
-      <Tick x={101} y={22} r={11} />
+      <path d="M14 84H107" stroke={PAL.yellow} strokeWidth="3" />
+      <Shine d="M20 74H44" color={PAL.redLight} width={2.4} opacity={0.8} />
+      <circle cx="30" cy="96" r="5" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
+      <circle cx="90" cy="96" r="5" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
+      {/* The bar's arm, from its hinge at the front of the car up to the pad */}
+      <path d="M90 72L68 55" stroke={PAL.yellowDark} strokeWidth="6.4" />
+      <path d="M90 72L68 55" stroke={PAL.yellow} strokeWidth="4" />
+      <circle cx="90" cy="72" r="4" fill={PAL.steel} />
+      <CurveArrow from={[88, 22]} to={[70, 42]} bend={-10} color={PAL.sky} width={5.4} head={10} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

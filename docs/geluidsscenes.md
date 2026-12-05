@@ -527,13 +527,13 @@ Na `u.clean`. Geluid (zacht, -24 dB): Toiletruimte: een kraan loopt, een emmer v
 | Clip | Stem | Tekst |
 |---|---|---|
 | `g.schoonmaak.mengen.1` | Henk (Daniel) | Gebruik voor de wc’s alleen het blauwe middel. |
-| `g.schoonmaak.mengen.2` | Henk (Daniel) | Meng het nooit met een ander middel. Dan krijg je damp. |
+| `g.schoonmaak.mengen.2` | Henk (Daniel) | Meng het nooit met een ander middel. Dan krijg je giftige damp. |
 | `g.schoonmaak.mengen.3` | Leerling (Thijmen én Ariël) | Oké. Hoeveel doe ik in de emmer? |
 | `g.schoonmaak.mengen.4` | Henk (Daniel) | Een half kopje op tien liter water. |
 
 - **Welk middel gebruik je voor de wc’s?** Het groene middel. · **Het blauwe middel.** ✔ · Twee middelen samen.  
   Uitleg: Henk zegt: alleen het blauwe middel. *(Henk says: only the blue product.)*
-- **Waarom meng je de middelen niet?** Dan is het te duur. · Dan ruikt het niet. · **Dan krijg je damp.** ✔  
+- **Waarom meng je de middelen niet?** Dan is het te duur. · Dan ruikt het niet. · **Dan krijg je giftige damp.** ✔  
   Uitleg: Schoonmaakmiddelen mengen kan gevaarlijke damp geven. *(Mixing cleaning products can give off dangerous fumes.)*
 
 #### 27. Bijna klaar · `g.schoonmaak.klaar`
@@ -617,7 +617,7 @@ Na `u.mowing`. Geluid (midden, -18 dB): Park buiten: wind in de bomen, vogels, v
 | `g.groen.bosmaaier.4` | Henk (Daniel) | Dan stop je de bosmaaier. Pas op voor stenen. |
 
 - **Wat doe je als er iemand komt?** **Je stopt de bosmaaier.** ✔ · Je gaat snel verder. · Je roept naar hem.  
-  Uitleg: Stenen van de bosmaaier zijn gevaarlijk. *(Stones from the brush cutter are dangerous.)*
+  Uitleg: De bosmaaier kan stenen wegschieten: dat is gevaarlijk voor iemand dichtbij. *(The brush cutter can throw stones: that is dangerous for someone nearby.)*
 - **Waar maai je vandaag?** Bij de heg. · **Langs het pad.** ✔ · Langs de weg.  
   Uitleg: Henk zegt: het gras langs het pad. *(Henk says: the grass along the path.)*
 
@@ -687,7 +687,7 @@ Na `u.maintenance`. Geluid (zacht, -24 dB): Gang van een kantoor: water druppelt
 - **Waar is de lekkage?** In de keuken. · In de lift. · **In de gang.** ✔  
   Uitleg: Jada zegt: in de gang, bij de lift. *(Jada says: in the corridor, by the lift.)*
 - **Wat moet je ook doen?** **Een melding maken.** ✔ · De lift stoppen. · De monteur bellen.  
-  Uitleg: Je maakt een melding en zet een bord bij de vloer. *(You report it and put a sign by the floor.)*
+  Uitleg: Je maakt een melding en zet een bord bij de natte vloer. *(You report it and put a sign by the wet floor.)*
 
 #### 36. Jij sluit vandaag af ⚖️ · `g.facilitair.afsluiten`
 
@@ -735,7 +735,7 @@ Na `u.guarding`. Geluid (zacht, -24 dB): Hal van een bedrijf: een draaihek klikt
 | `g.beveiliging.pas.4` | Leerling (Thijmen én Ariël) | Een moment. Ik bel uw afdeling even. |
 | `g.beveiliging.pas.5` | Jada (Noa) | Goed. Dan wacht ik hier. |
 
-- **Wat is de bezoeker vergeten?** **Haar pas.** ✔ · Haar tas. · Haar jas.  
+- **Wat is de vrouw vergeten?** **Haar pas.** ✔ · Haar tas. · Haar jas.  
   Uitleg: Ze zegt: ik ben mijn pas vergeten. *(She says: I forgot my card.)*
 - **Wat vraag je eerst?** Haar naam en afdeling. · Haar telefoonnummer. · **Haar legitimatie.** ✔  
   Uitleg: Zonder pas vraag je om legitimatie. *(Without a card you ask for ID.)*
@@ -783,7 +783,7 @@ Na `u.foodhygiene`. Geluid (zacht, -24 dB): Een gang bij de koelcel: een koelmac
 | `g.voeding.koelcel.1` | Henk (Daniel) | Hoor je dat? De koelcel piept. |
 | `g.voeding.koelcel.2` | Leerling (Thijmen én Ariël) | Ja. De deur staat nog open. |
 | `g.voeding.koelcel.3` | Henk (Daniel) | Doe hem snel dicht. Wat is de temperatuur? |
-| `g.voeding.koelcel.4` | Leerling (Thijmen én Ariël) | Zeven graden. |
+| `g.voeding.koelcel.4` | Leerling (Thijmen én Ariël) | Tien graden. |
 | `g.voeding.koelcel.5` | Henk (Daniel) | Dat is te warm. Schrijf het op de lijst en bel de ploegleider. |
 
 - **Waarom piept de koelcel?** Het licht is uit. · **De deur staat open.** ✔ · Hij is te koud.  

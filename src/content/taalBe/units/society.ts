@@ -138,7 +138,7 @@ const tips = [
     body:
       'The gemeente keeps your address and gives you your identity card. Moving? Tell the gemeente of your new home within 8 working days. Then the wijkagent (local police officer) comes to check that you live there. ' +
       'Every 6 years there is an election for the gemeenteraad. People from another EU country may vote for it, and people from outside the EU after 5 years of legal stay. First you register as a voter at the gemeente. ' +
-      'In Flanders you do not have to vote for the gemeenteraad. For the other elections, Belgians must go and vote (opkomstplicht). You get a letter (oproepingsbrief): bring it with your identity card. Not sure? Ask the gemeente.',
+      'In Flanders you do not have to vote for the gemeenteraad. For the federal, Flemish and European elections, Belgians must go and vote (opkomstplicht). You get a letter (oproepingsbrief): bring it with your identity card. Not sure? Ask the gemeente.',
     phrase: ['Mag ik stemmen voor de gemeenteraad? Moet ik me eerst inschrijven?', 'May I vote for the gemeenteraad? Do I have to register first?'],
     situation: 'You come from Morocco and have lived in Gent legally for six years. You are not Belgian. There is an election for the gemeenteraad soon. What is true?',
     ask: 'which',

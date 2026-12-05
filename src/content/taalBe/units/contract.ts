@@ -171,7 +171,7 @@ const tips = [
       emoji: '🧭',
       title: 'Work and integration',
       body: `Do you have to follow the civic integration (inburgering)? In Flanders, the Agentschap Integratie en Inburgering guides you. Tell your employer, and ask early if your Dutch classes can fit around your work schedule (uurrooster). Not sure if you may work here? Check it before you start, for example at a union. Your employer must report you before your first day (Dimona). Do they ask you to work as self-employed (zelfstandige) for this job? A self-employed worker gets no wage when sick, and no unemployment benefit. Ask for advice first. ${BE_ADVICE}`,
-      phrase: ['Ik heb op dinsdag les Nederlands. Kan mijn uurrooster daar rekening mee houden?', 'I have a Dutch class on Tuesday. Can my work schedule take that into account?'],
+      phrase: ['Ik heb op dinsdag les Nederlands. Kunt u daar rekening mee houden in mijn uurrooster?', 'I have a Dutch class on Tuesday. Can you take that into account in my work schedule?'],
       situation: 'You start a new job. Your Dutch class is on Tuesday mornings, but your work schedule has you working on Tuesdays. What do you do?',
       options: [
         'Tell your supervisor and ask to change the schedule.',

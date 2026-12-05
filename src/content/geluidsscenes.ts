@@ -973,7 +973,7 @@ export const geluidsscenes: Geluidsscene[] = [
     recht: true, // ⚖️ schoonmaakmiddelen nooit mengen
     beurten: [
       { wie: 'henk', nl: 'Gebruik voor de wc’s alleen het blauwe middel.' },
-      { wie: 'henk', nl: 'Meng het nooit met een ander middel. Dan krijg je damp.' },
+      { wie: 'henk', nl: 'Meng het nooit met een ander middel. Dan krijg je giftige damp.' },
       { wie: 'ik', nl: 'Oké. Hoeveel doe ik in de emmer?' },
       { wie: 'henk', nl: 'Een half kopje op tien liter water.' },
     ],
@@ -993,7 +993,7 @@ export const geluidsscenes: Geluidsscene[] = [
         opties: [
           { nl: 'Dan is het te duur.' },
           { nl: 'Dan ruikt het niet.' },
-          { nl: 'Dan krijg je damp.', goed: true },
+          { nl: 'Dan krijg je giftige damp.', goed: true },
         ],
         uitleg: {
           nl: 'Schoonmaakmiddelen mengen kan gevaarlijke damp geven.',
@@ -1162,7 +1162,7 @@ export const geluidsscenes: Geluidsscene[] = [
           { nl: 'Je gaat snel verder.' },
           { nl: 'Je roept naar hem.' },
         ],
-        uitleg: { nl: 'Stenen van de bosmaaier zijn gevaarlijk.', en: 'Stones from the brush cutter are dangerous.' },
+        uitleg: { nl: 'De bosmaaier kan stenen wegschieten: dat is gevaarlijk voor iemand dichtbij.', en: 'The brush cutter can throw stones: that is dangerous for someone nearby.' },
       },
       {
         vraag: 'Waar maai je vandaag?',
@@ -1309,7 +1309,7 @@ export const geluidsscenes: Geluidsscene[] = [
           { nl: 'De lift stoppen.' },
           { nl: 'De monteur bellen.' },
         ],
-        uitleg: { nl: 'Je maakt een melding en zet een bord bij de vloer.', en: 'You report it and put a sign by the floor.' },
+        uitleg: { nl: 'Je maakt een melding en zet een bord bij de natte vloer.', en: 'You report it and put a sign by the wet floor.' },
       },
     ],
   },
@@ -1397,7 +1397,7 @@ export const geluidsscenes: Geluidsscene[] = [
     geluid: { nl: 'Hal van een bedrijf: een draaihek klikt, een deur schuift open, zachte stemmen.', niveau: 'zacht' },
     vragen: [
       {
-        vraag: 'Wat is de bezoeker vergeten?',
+        vraag: 'Wat is de vrouw vergeten?',
         opties: [
           { nl: 'Haar pas.', goed: true },
           { nl: 'Haar tas.' },
@@ -1496,7 +1496,7 @@ export const geluidsscenes: Geluidsscene[] = [
       { wie: 'henk', nl: 'Hoor je dat? De koelcel piept.' },
       { wie: 'ik', nl: 'Ja. De deur staat nog open.' },
       { wie: 'henk', nl: 'Doe hem snel dicht. Wat is de temperatuur?' },
-      { wie: 'ik', nl: 'Zeven graden.' },
+      { wie: 'ik', nl: 'Tien graden.' },
       { wie: 'henk', nl: 'Dat is te warm. Schrijf het op de lijst en bel de ploegleider.' },
     ],
     geluid: { nl: 'Een gang bij de koelcel: een koelmachine zoemt, een alarm piept, een deur valt dicht.', niveau: 'zacht' },

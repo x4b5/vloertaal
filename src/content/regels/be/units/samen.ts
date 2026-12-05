@@ -235,7 +235,7 @@ export const be: BeUnit = {
       {
         // Les 8.4 · Koffie, verjaardagen en je gsm
         id: 'r.be.l.samen.4',
-        title: 'Koffie, verjaardagen en je telefoon',
+        title: 'Koffie, verjaardagen en je gsm',
         goal: 'Je kent de gewoontes bij koffie en verjaardagen. Je kent de regels voor je gsm en de groepschat.',
         remember: 'Jarig? Dan breng je vaak zelf iets lekkers mee.',
         steps: [

@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
-import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
+import { Arrow, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
 import { Bust } from './bust';
 
 /**
@@ -115,38 +115,6 @@ function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
       <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
       <circle cx={cx} cy={cy} r={r * 0.5} fill={PAL.mist} />
       <circle cx={cx} cy={cy} r={r * 0.18} fill={PAL.steel} />
-    </g>
-  );
-}
-
-/**
- * A hammer snapped in two: the head with the top of the handle tips one way, the lower handle
- * (red grip) the other, jagged wood showing at the break, with splinters flying.
- */
-function BrokenHammer() {
-  return (
-    <g>
-      <Ground cx={60} cy={107} rx={44} ry={4.5} />
-      {/* Upper part: head and the top of the handle */}
-      <g transform="translate(-8 4) rotate(-18 55 70)">
-        <path d="M50 38H60V66L57.5 71L55 65.5L52.5 71.5L50 66Z" fill={PAL.card} />
-        <path d="M56 38H60V66L57.5 71L56 68Z" fill={PAL.cardShade} />
-        <Shade color={PAL.slateDark} opacity={1} at={[90, 30, 14, 20]}>
-          <rect x="26" y="18" width="60" height="22" rx="5" fill={PAL.slate} />
-        </Shade>
-        <rect x="22" y="20" width="10" height="18" rx="3" fill={PAL.steel} />
-        <Shine d="M36 24H62" width={3.4} opacity={0.45} />
-      </g>
-      {/* Lower part: the rest of the handle with its grip */}
-      <g transform="translate(14 2) rotate(24 55 72)">
-        <path d="M50 75L52.5 70.5L55 76L57.5 70L60 75V100Q60 105 55 105Q50 105 50 100Z" fill={PAL.card} />
-        <path d="M56 73L57.5 70L60 75V100Q60 105 56 105Z" fill={PAL.cardShade} />
-        <rect x="48.5" y="84" width="13" height="22" rx="5" fill={PAL.red} />
-        <rect x="56" y="84" width="5.5" height="22" rx="2.7" fill={PAL.redShade} />
-      </g>
-      {/* Splinters and the snap */}
-      <path d="M62 60L68 56L66 62Z M70 74L77 76L71 79Z M58 50L60 44L62 50Z" fill={PAL.cardDark} />
-      <Motion x={66} y={68} dir={-20} spread={80} n={3} len={9} gap={10} color={PAL.red} width={3.6} />
     </g>
   );
 }
@@ -305,13 +273,29 @@ export default {
     </g>
   ),
 
-  // "kapot": broken — a hammer snapped in two (the lesson: "Deze boor is kapot", "Deze kabel is
-  // kapot"; a tool, not a plate, which at card size read as two blue arcs)
+  // "kapot": broken (round 7, 5 December 2026) — a phone everyone knows, its screen cracked from one
+  // point near the top in long jagged lines, a chip of glass gone, and a red cross badge on its
+  // corner: it no longer works. Before, a hammer striking a red thing, which read as "slaan".
   'w.kapot': () => (
-    <g>
-      <BrokenHammer />
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Ground cx={60} cy={107} rx={34} ry={4} />
+      {/* The phone: a dark body with a lighter rim (for the dark card), the light screen */}
+      <rect x="33" y="10" width="52" height="94" rx="6" fill={PAL.slate} stroke={PAL.steel} strokeWidth="3" />
+      <path d="M77 10H79Q85 10 85 16V98Q85 104 79 104H77Z" fill={PAL.slateDark} />
+      <rect x="38" y="18" width="40" height="76" rx="2" fill="#e3f5ff" />
+      <rect x="52" y="13" width="12" height="2.4" rx="1" fill={PAL.slateDark} />
+      {/* The crack: long jagged lines from one point, and a chip out of the glass */}
+      <path d="M58 40L66 44L72 41L78 46" fill="none" stroke={PAL.slate} strokeWidth="2.2" />
+      <path d="M58 40L50 30L45 31L40 24" fill="none" stroke={PAL.slate} strokeWidth="2.2" />
+      <path d="M58 40L55 52L60 62L56 74L59 86L56 94" fill="none" stroke={PAL.slate} strokeWidth="2.2" />
+      <path d="M58 40L48 48L44 58L38 62" fill="none" stroke={PAL.slate} strokeWidth="2.2" />
+      <path d="M58 40L64 30L62 22L66 18" fill="none" stroke={PAL.slate} strokeWidth="2.2" />
+      <path d="M60 62L70 66L78 64" fill="none" stroke={PAL.slate} strokeWidth="1.8" />
+      <path d="M55 37L61 36L62 42L57 44Z" fill={PAL.steel} />
+      <Cross x={86} y={86} r={16} />
     </g>
   ),
+
 
   // "de rechter": the judge — Amina in the black gown with the white bands (the Dutch judge's
   // toga and bef), behind a table with a case file on it. No gavel: Dutch judges don't use one.

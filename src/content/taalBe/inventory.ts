@@ -55,7 +55,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   'u.tools': { kind: 'B', lessons: {
     'l.translate': L('A', 'A'),
     'l.understood': L('A', 'A'),
-    'l.keeplearning': L('B', 'B', 'het Taalhuis → het Huis van het Nederlands; NOS Jeugdjournaal → Karrewiet (VRT)'),
+    'l.keeplearning': L('B', 'B', 'het Taalhuis → de praattafel; een cursus Nederlands via het Agentschap Integratie en Inburgering (in Brussel het Huis van het Nederlands); NOS Jeugdjournaal → Karrewiet (VRT)'),
     // 4 December 2026: a photo of a problem, the same in Belgium (no law, no body).
     'l.photo': L('A', 'A', 'nakijken: de bijlage, wazig ("onscherp")'),
   } },
@@ -317,7 +317,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   } },
   'u.shop': { kind: 'B', lessons: {
     'l.shelves': L('A', 'A'),
-    'l.checkout': L('B', 'B', 'pinnen → met je kaart betalen; bier en wijn vanaf 16, sterke drank en tabak vanaf 18'),
+    'l.checkout': L('B', 'B', 'pinnen → met de kaart betalen, het bonnetje → het kasticket; bier en wijn vanaf 16, sterke drank en tabak vanaf 18'),
     'l.shophelp': L('A', 'A', 'nakijken: de aanbieding heet in Vlaanderen vaak de promotie of de actie'),
     'l.shoptrouble': L('A', 'A', 'nakijken: de bedrijfsleider heet in Vlaanderen vaak de winkelverantwoordelijke of de gerant'),
   } },
@@ -420,12 +420,12 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.atmachine': L('A', 'A', 'nakijken: de Vlaamse woorden voor het bedieningspaneel en de afscherming ("de beveiliging"?)'),
     'l.inspect': L('A', 'A', 'nakijken: de meetklok en de afkeurbak; "het staal" voor het monster'),
     'l.packing': L('A', 'A', 'nakijken: het afbreekmes heet in Vlaanderen vaak "de cutter"; het tapepistool, de sealmachine'),
-    'l.upkeep': L('A', 'A', 'nakijken: de steeksleutel, het smeerpistool ("het vetspuit"?), de poetsdoek ("de poetslap")'),
+    'l.upkeep': L('A', 'A', 'nakijken: de steeksleutel, het smeerpistool ("de vetspuit"?), de poetsdoek ("de poetslap")'),
   } },
   // Elektra, leidingen en metaal (21 November 2026): how the work is done, the same in Belgium. The
   // tips name no rule, right or amount. Flemish words to check.
   'u.install': { kind: 'A', lessons: {
-    'l.wiring': L('A', 'A', 'nakijken: het stopcontact heet in Vlaanderen ook "de stekkerdoos"/"het stopcontact"; de lasklem ("de Wago-klem"?), de kabelgoot'),
+    'l.wiring': L('A', 'A', 'nakijken: het stopcontact heet in Vlaanderen ook zo (vaktaal: "de contactdoos"; "de stekkerdoos" is de verdeeldoos met meer stopcontacten); de lasklem ("de Wago-klem"?), de kabelgoot'),
     'l.testing': L('A', 'A', 'nakijken: de meterkast heet in Vlaanderen "de zekeringkast" of "het verdeelbord"; de zekering, de spanningzoeker'),
     'l.pipes': L('A', 'A', 'nakijken: de afsluiter ("de stopkraan"), de waterpomptang ("de waterpomptang"/"de pijptang")'),
     'l.metalwork': L('A', 'A', 'nakijken: de kolomboormachine ("de kolomboor"), de draadtap'),
@@ -532,7 +532,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.foreignbody': L('A', 'A', 'nakijken: de ploegleider ("de ploegbaas"), de glasbreuk'),
   } },
   'u.foodline': { kind: 'A', lessons: {
-    'l.cutting': L('A', 'A', 'nakijken: uitbenen ("uitbeenen"), de portie, de snijplank'),
+    'l.cutting': L('A', 'A', 'nakijken: uitbenen ("uitbenen" of "ontbenen"), de portie, de snijplank'),
     'l.labels': L('A', 'A', 'nakijken: het lotnummer, de omdoos ("de buitendoos"), de schaal ("de schotel")'),
     'l.linecleaning': L('A', 'A', 'nakijken: de hogedrukspuit ("de hogedrukreiniger"), naspoelen'),
     'l.haccp': L('A', 'A', 'nakijken: de kwaliteitsdienst ("de kwaliteitsafdeling"), de prikthermometer ("de insteekthermometer")'),
@@ -588,9 +588,9 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.lostfound': L('A', 'A', 'nakijken: het gevonden voorwerp, de portemonnee ("de portefeuille", "de beurs"), de oplader ("de lader")'),
   } },
   'u.recreation': { kind: 'A', lessons: {
-    'l.campsite': L('A', 'A', 'nakijken: het sanitairgebouw ("het sanitair blok"), de standplaats, de bungalow ("het vakantiehuisje")'),
+    'l.campsite': L('A', 'A', 'nakijken: het sanitairgebouw ("het sanitaire blok"), de standplaats, de bungalow ("het vakantiehuisje")'),
     'l.themepark': L('A', 'A', 'nakijken: de attractie, de beugel ("de veiligheidsbeugel"), de draaimolen ("de paardenmolen", "de carrousel")'),
-    'l.festival': L('A', 'A', 'nakijken: het dranghek ("de nadarhekken"), het polsbandje'),
+    'l.festival': L('A', 'A', 'nakijken: het dranghek ("het nadarhek", "de nadar"), het polsbandje'),
     'l.lostchild': L('A', 'A', 'nakijken: het ontmoetingspunt, omroepen, de pet'),
   } },
   // Veiligheid op het werk (23 November 2026): the same in Belgium. The safety signs (EU-richtlijn

@@ -401,30 +401,42 @@ export default {
     </g>
   ),
 
-  // "leegmaken": to empty — a green bin held upside down; the rubbish falls out. On the intro
-  // card the hand tips the bin over, then the rubbish is out of it (one fade).
+  // "leegmaken": to empty — a grey waste bin held over a big green container and tipped; the rubbish
+  // falls out of it into the container, a blue arrow down (round 7, 5 December 2026: before, the bin
+  // alone, and you could not see what was emptied, or into what). On the intro card the hand tips
+  // the bin over, then the rubbish is out of it (one fade).
   // Once and slowly (a bin empties: it happens once).
   'w.leegmaken': () => (
-    <g>
-      <Move kind="turn" turn={-80} at={[52, 44]} once>
-      <g transform="translate(52 44) rotate(140)">
-        <Shade color={PAL.greenShade} opacity={1} at={[-22, 0, 12, 40]}>
-          <path d="M-26 -30H26L20 30H-20Z" fill={PAL.green} stroke={PAL.green} strokeWidth="3" strokeLinejoin="round" />
+    <g strokeLinejoin="round">
+      <Ground cx={78} cy={106} rx={34} ry={4} />
+      {/* The container: its dark inside behind the rim, the rubbish already in it */}
+      <path d="M48 76H112L110 82H50Z" fill={PAL.okShade} />
+      <PaperBall x={90} y={78} s={0.9} />
+      <Move kind="turn" turn={-80} at={[40, 36]} once>
+      <g transform="translate(40 36) rotate(140) scale(0.8)">
+        <Shade color={PAL.steelDark} opacity={1} at={[-22, 0, 12, 40]}>
+          <path d="M-26 -30H26L20 30H-20Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="3" strokeLinejoin="round" />
         </Shade>
-        <rect x="-29" y="-35" width="58" height="9" rx="4" fill={PAL.greenShade} />
+        <rect x="-29" y="-35" width="58" height="9" rx="2" fill={PAL.steelDark} />
       </g>
       {/* The fist round the bottom edge of the bin (5 December 2026, pose "grip") */}
-      <Hand pose="grip" x={25} y={11.8} rotate={140} scale={0.8} skin={SKIN.bram} sleeve={ORANGE} />
+      <Hand pose="grip" x={18.4} y={8.6} rotate={140} scale={0.72} skin={SKIN.bram} sleeve={ORANGE} />
       </Move>
       <Move kind="show">
-        <PaperBall x={84} y={66} s={1.15} />
-        <path d="M68 84Q72 70 86 82Q78 84 78 92Z" fill={PAL.yellow} />
-        <PaperBall x={98} y={92} />
-        <rect x="62" y="96" width="14" height="10" rx="2" fill={PAL.card} transform="rotate(-18 69 101)" />
-        <path d="M104 52V66M94 38V46" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" opacity=".8" />
+        <PaperBall x={66} y={62} s={1.1} />
+        <path d="M74 72Q78 60 90 70Q82 72 82 78Z" fill={PAL.yellow} />
+        <rect x="56" y="70" width="12" height="8" rx="1.5" fill={PAL.card} transform="rotate(-18 62 74)" />
       </Move>
+      {/* The front of the container, over what fell in */}
+      <Shade color={PAL.greenShade} opacity={1} at={[116, 92, 12, 30]}>
+        <path d="M46 80H114L108 104H52Z" fill={PAL.green} />
+      </Shade>
+      <rect x="44" y="76" width="72" height="7" rx="1.5" fill={PAL.greenShade} />
+      <path d="M68 88V100M82 88V100M96 88V100" stroke={PAL.greenShade} strokeWidth="2.4" strokeLinecap="round" />
+      <Arrow from={[102, 22]} to={[102, 60]} color={PAL.sky} width={6} head={10} />
     </g>
   ),
+
 
   // "schoonmaken": to clean — a hand wipes a worktop with a yellow sponge: clean and shining
   // where it has been, spots where it has not. On the intro card the sponge wipes from the left

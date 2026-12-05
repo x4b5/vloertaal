@@ -13,7 +13,7 @@ import type { BeTaal } from '../types';
 // ⚖️ check: The federal tax office is FOD Financiën ⚖️ (fin.belgium.be; docs/werkregels-belgie.md,
 // hoofdstuk 4). No recording yet for this line: the phone reads it until the next recording round.
 const lines: BeTaal['lines'] = {
-  's.details.3': { nl: 'Dit formulier is voor FOD Financiën.', en: 'This form is for the tax office.' },
+  's.details.3': { nl: 'Dit formulier is voor de FOD Financiën.', en: 'This form is for the tax office.' },
 };
 
 const tips = [

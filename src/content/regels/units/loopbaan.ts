@@ -194,7 +194,7 @@ export const loopbaanUnit: RuleUnit = {
           id: 'r.l.loopbaan.3.sc1',
           picture: 'Fatima aan tafel met een map. Een certificaat ligt half onder een stapel post.',
           lines: [
-            'Fatima is bijna klaar met haar stage in het hotel.',
+            'Fatima is bijna klaar met haar stage in het hotel. Mark is haar praktijkopleider.',
             'Ze heeft een certificaat voor veilig werken gehaald.',
             'Haar papieren liggen overal in huis.',
             'Straks wil ze solliciteren bij een ander hotel.',

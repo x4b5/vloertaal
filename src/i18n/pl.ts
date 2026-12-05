@@ -852,7 +852,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "blisko (przy tobie)", // nieuw, nalezen
     'w.hulpmiddel': "sprzęt pomocniczy (wózek albo podnośnik, który robi ciężką pracę)", // nieuw, nalezen
     'w.tegelijk': "jednocześnie", // nieuw, nalezen
-    's.lift.1': "Zginaj kolana, nie plecy.", // nieuw, nalezen
+    's.lift.1': "Zginaj kolana. Trzymaj plecy prosto.", // nieuw, nalezen
     's.lift.2': "Trzymaj karton blisko ciała.", // nieuw, nalezen
     's.lift.3': "Ten karton jest za ciężki. Pomożesz mi na chwilę?", // nieuw, nalezen
     'c.lift.q': "Podnosimy go razem?", // nieuw, nalezen

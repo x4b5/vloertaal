@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': "Primeiro vem o dia, depois o mês: 3-6 é 3 de junho. \"Tot en met\" quer dizer que 5 de junho também conta, por isso tens três dias de folga.", // nagelezen AI 22 nov
     'c.permit': "Trabalho e integração", // nagelezen AI 22 nov
     'c.permit.b': "Tens de fazer a integração cívica (inburgering)? Diz ao teu empregador, e diz à gemeente (a câmara municipal) que trabalhas. Pergunta cedo se as tuas aulas de língua podem encaixar no teu horário. Não tens a certeza se podes trabalhar aqui? Confirma antes de começar, por exemplo no IND, no UWV ou na VluchtelingenWerk. Pedem-te para te registares como independente (zzp’er) para este trabalho? Pede conselho primeiro. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.", // nagelezen AI 22 nov
-    'c.permit.p': "Tenho aula de língua à terça-feira. O meu horário pode ter isso em conta?", // nagelezen AI 22 nov
+    'c.permit.p': "Tenho aula de língua à terça-feira. Pode ter isso em conta no meu horário?", // nagelezen AI 22 nov
     'c.permit.s': "A tua aula de língua é à terça de manhã. No teu novo horário, trabalhas a essa hora. O que fazes?", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o1': "Pedes ao teu chefe para mudar o horário.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o2': "Faltas à aula: o trabalho vem primeiro.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -2674,7 +2674,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': "Pões um bocado de fita-cola à volta.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "O cobre à vista fora do ligador pode tocar em alguma coisa. Isso pode dar um choque ou um curto-circuito, também meses depois.", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "Medir e trabalhar em segurança", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "o multímetro (mede a corrente)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "o multímetro (mede a tensão e a corrente)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "o busca-polos (uma chave de fendas com uma pequena luz)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "o quadro elétrico", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "o disjuntor (desliga a corrente quando há um problema)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3433,7 +3433,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "a etiqueta antifurto (faz a barreira apitar)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "esconder", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "A barreira apita à saída.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': "Eu vi em flagrante.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': "Apanhei-o em flagrante.", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "Vou detê-lo até a polícia chegar.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "Posso revistar a mala dele?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "Não. Isso é a polícia que faz.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3679,7 +3679,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "Isto vai para o lixo indiferenciado.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': "Dobra o cartão até ficar espalmado.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "Para onde vai uma caixa de pizza?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "Para o lixo indiferenciado. Tem gordura.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "Para o papel. Tira primeiro a comida.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "Separar bem poupa trabalho", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': "O lixo separado pode ser usado outra vez: o papel volta a ser papel, o vidro volta a ser vidro. Mas uma coisa errada pode estragar uma carga inteira. Por isso olha para dentro do contentor antes de o despejares. Há alguma coisa que não pertence lá, como um saco de lixo indiferenciado no papel? Deixa o contentor ficar, ou segue as regras da tua empresa. O lixo que vai para cada sítio é diferente em cada cidade: aprende as regras da tua zona. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "Isto não pertence aqui.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4802,7 +4802,7 @@ const t: CultureTranslation = {
     'u.safework': "A segurança no trabalho", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': "O teu passado: o VOG", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': "o certificado de boa conduta (VOG: um papel do governo que diz que o teu passado não é um problema para este trabalho)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': "o registo criminal (os crimes pelos quais um tribunal te condenou)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': "o registo criminal (o ficheiro da justiça sobre os crimes pelos quais te castigaram ou suspeitaram de ti)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': "a verificação de antecedentes (um controlo do teu passado antes de começares)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "o registo para o cuidado de crianças (todas as pessoas que trabalham no cuidado de crianças têm de estar nele)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': "o cartão de segurança (o cartão de que precisas para trabalhar como segurança)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4908,13 +4908,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "abanar (mexe-se, não está firme)", // nieuw, nalezen
     'w.rand': "a beira (de um telhado, de um piso ou de um buraco: podes cair dela)", // nieuw, nalezen
     'w.hoogwerker': "a plataforma elevatória (uma máquina com um cesto que te levanta)", // nieuw, nalezen
-    's.height.1': "Não subas para o degrau de cima.", // nieuw, nalezen
+    's.height.1': "Não subas para os últimos degraus.", // nieuw, nalezen
     's.height.2': "Aqui não há guarda-corpos. Fica longe da beira.", // nieuw, nalezen
     's.height.3': "Este trabalho demora muito. Vamos usar a plataforma elevatória.", // nieuw, nalezen
     'c.height.q': "A escada está a abanar. Seguras-ma um bocadinho?", // nieuw, nalezen
-    'c.height.a': "Sim. Fico aqui até estares cá em baixo.", // nieuw, nalezen
+    'c.height.a': "Sim. Seguro-a até estares cá em baixo.", // nieuw, nalezen
     'c.height': "A escada é para trabalhos curtos", // nieuw, nalezen
-    'c.height.b': "Cair de um sítio alto é uma das causas mais comuns de acidentes graves no trabalho. Uma escada é para trabalhos curtos e leves. Para trabalhos mais longos, a empresa dá-te um andaime ou uma plataforma elevatória (hoogwerker). Põe a escada num chão plano e firme. Está a abanar? Pede a um colega para a segurar. Sobe de frente para a escada, e mantém três pontos de apoio: dois pés e uma mão, ou duas mãos e um pé. Não subas para os últimos degraus. Perto de uma beira de onde podes cair, tem de haver um guarda-corpos, ou usas proteção contra quedas. Não te parece seguro? Diz isso antes de subires. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.height.b': "Cair de um sítio alto é uma das causas mais comuns de acidentes graves no trabalho. Uma escada é para trabalhos curtos e leves. Para trabalhos mais longos, a empresa dá-te um andaime ou uma plataforma elevatória (hoogwerker). Põe a escada num chão plano e firme. Está a abanar? Desce e põe-na bem. Continua instável? Pede a um colega para a segurar. Sobe de frente para a escada, e mantém três pontos de apoio: dois pés e uma mão, ou duas mãos e um pé. Não subas para os últimos degraus. Perto de uma beira de onde podes cair, tem de haver um guarda-corpos, ou usas proteção contra quedas. Não te parece seguro? Diz isso antes de subires. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.height.p': "Quem segura a escada?", // nieuw, nalezen
     'c.height.s': "Tens de trabalhar no alto de uma parede durante duas horas. Só há uma escada. O que fazes?", // nieuw, nalezen
     'c.height.o1': "Pedes um andaime ou uma plataforma elevatória.", // nieuw, nalezen

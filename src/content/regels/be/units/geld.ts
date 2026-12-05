@@ -199,7 +199,7 @@ export const be: BeUnit = {
               { id: 'b', text: 'Ze vraagt het aan een buurman die ook werkt.', best: false, feedback: 'Vriendelijk. Maar zijn situatie is anders dan die van haar.' },
               { id: 'c', text: 'Ze rekent het zelf uit met haar oude leefloon.', best: false, feedback: 'Dan mist ze misschien toeslagen of kosten.' },
             ],
-            why: 'Laat het OCMW of het CAW het samen met je uitrekenen. Denk ook aan de kosten voor je reis en de kinderopvang. Dan kies je met de juiste cijfers.',
+            why: 'Laat het OCMW of het CAW het samen met je uitrekenen. Denk ook aan de kosten om naar je werk te gaan, en aan de kinderopvang. Dan kies je met de juiste cijfers.',
           },
           // ⚖️ check: in Vlaanderen is het inburgeringstraject voor veel nieuwkomers verplicht: Nederlands, maatschappelijke oriëntatie, participatie (decreet 7 juni 2013 betreffende het Vlaamse integratie- en inburgeringsbeleid, gewijzigd 2021; integratiebeleid.be; inburgering.be)
           // ⚖️ check: lessen Nederlands bestaan ook 's avonds of in het weekend (Huizen van het Nederlands; nakijken)
@@ -442,7 +442,7 @@ export const be: BeUnit = {
           {
             kind: 'truefalse',
             id: 'r.be.l.geld.5.tf1',
-            statement: 'Woon je via je werk? Dan moet je altijd weg op je laatste werkdag.',
+            statement: 'Huur je een kamer via je werk? Dan moet je altijd weg op je laatste werkdag.',
             answer: false,
             why: 'Huur je een kamer via je werk? Dan heb je vaak een eigen huurcontract. Daarin staat hoe lang je nog mag blijven. Dat heet de opzegtermijn. Vraag het op tijd na. Klopt het niet? Vraag hulp bij het CAW of het justitiehuis.',
           },
@@ -468,7 +468,7 @@ export const be: BeUnit = {
             options: [
               { id: 'a', who: 'interimkantoor', best: false, feedback: 'Het kantoor moet het ook weten. Maar je adres geef je door aan de gemeente.' },
               { id: 'b', who: 'gemeente', best: true, feedback: 'Goed. Je nieuwe adres geef je door aan de gemeente.' },
-              { id: 'c', who: 'rva', best: false, feedback: 'Krijg je een uitkering? Dan moet je vakbond het ook weten. Maar eerst de gemeente.' },
+              { id: 'c', who: 'rva', best: false, feedback: 'De RVA beslist over je uitkering. Je nieuwe adres geef je door aan de gemeente.' },
             ],
             why: 'Verhuis je? Geef je nieuwe adres binnen 8 werkdagen door aan de gemeente. Dat kan ook online, met itsme of je eID. Ga je voor lange tijd weg uit België? Meld het dan ook aan de gemeente.',
           },

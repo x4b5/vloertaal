@@ -25,7 +25,7 @@ export const INTRO_QUESTIONS: IntroQuestion[] = [
     ask: 'Van de migranten die zeer goed Nederlands spreken, heeft 69% betaald werk. En van wie het redelijk spreekt?',
     options: [{ label: '65%' }, { label: '50%', right: true }, { label: '30%' }],
     answer:
-      'Ongeveer de helft. Taal is niet de enige reden: ook opleiding en de leeftijd waarop iemand naar Nederland kwam tellen mee. Maar taal doet ertoe.',
+      'Ongeveer de helft. Taal is niet de enige reden: ook opleiding en de leeftijd waarop iemand naar Nederland kwam, tellen mee. Maar taal doet ertoe.',
     source: {
       label: 'CBS 2023, cijfers over 2021',
       url: 'https://www.cbs.nl/nl-nl/nieuws/2023/44/arbeidsparticipatie-hoger-bij-goede-beheersing-nederlands',

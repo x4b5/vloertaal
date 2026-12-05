@@ -12,7 +12,7 @@ import { getHelpLanguage } from '../src/i18n/all';
 import { uiEn } from '../src/i18n/types';
 import { uiNl } from '../src/i18n/nl';
 import { buildLesson, type Exercise } from '../src/lib/exercises';
-import { followSayAloud, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, SAY_EARLY_MS } from '../src/lib/sayAloud';
+import { followSayAloud, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, SAY_EARLY_MS, turnMs } from '../src/lib/sayAloud';
 import { loadPictures } from '../src/pictures';
 
 /*
@@ -263,6 +263,27 @@ describe('on the word card', () => {
   });
 });
 
+describe('"Jouw beurt": the label and its bar after the sound (styles.css, sayAloud.ts turnMs)', () => {
+  const css = readFileSync(new URL('../src/styles.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+  const rules = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map((m) => ({ sel: m[1].trim(), body: m[2] }));
+  it('plays once, only after a sound (is-turn), never forever', () => {
+    const turn = rules.filter((r) => /say-aloud(\.is-turn|-bar)/.test(r.sel) && /animation\s*:/.test(r.body));
+    expect(turn.length).toBeGreaterThan(0);
+    for (const r of turn) expect(r.body).not.toMatch(/infinite|!important/);
+    expect(rules.some((r) => r.sel.includes('[data-calm] .say-aloud-bar') && /display:\s*none/.test(r.body))).toBe(true);
+  });
+  it('lasts about as long as saying it again: longer for a sentence, 1.6 to 6 s', () => {
+    expect(turnMs('helm')).toBe(1600);
+    expect(turnMs('Sta niet op de bovenste treden.')).toBeGreaterThan(turnMs('de helm'));
+    expect(turnMs('Hier is geen leuning. Blijf weg van de rand.')).toBeLessThanOrEqual(6000);
+  });
+  it('never holds Continue up: the line has no say over the footer', () => {
+    const src = readFileSync(new URL('../src/components/Exercises.tsx', import.meta.url), 'utf8');
+    const line = src.slice(src.indexOf('export function SayAloudLine'), src.indexOf('function SayingLines'));
+    expect(line).not.toMatch(/onAnswer|disabled|footer|setReady/);
+  });
+});
+
 describe('the "your turn" dots (styles.css)', () => {
   const css = readFileSync(new URL('../src/styles.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
   const rules = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map((m) => ({ sel: m[1].trim(), body: m[2] }));
@@ -277,7 +298,8 @@ describe('the "your turn" dots (styles.css)', () => {
   });
 
   it('light up once, only while pulsing, about 2 s in all, and end standing still', () => {
-    const moving = rules.filter((r) => r.sel.includes('say-aloud') && /\banimation(-delay)?\b/.test(r.body));
+    // The dots only: "Jouw beurt" (the label and its bar) has its own test below.
+    const moving = rules.filter((r) => r.sel.includes('say-aloud-dots') && /\banimation(-delay)?\b/.test(r.body));
     expect(moving.length).toBeGreaterThan(0);
     for (const r of moving) expect(r.sel).toContain('.is-pulsing');
     const main = moving.find((r) => /animation\s*:/.test(r.body))!;

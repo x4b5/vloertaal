@@ -201,8 +201,12 @@ rijen zijn (`tests/regio.test.ts`).
    gewone browser. Opnieuw proberen.
 2. **De Domijnen** (dedomijnen.nl): fout 500 op elke pagina, ook in een gewone browser. Opnieuw
    proberen.
-3. **Keurmerk uitzendbureaus:** "Voor werk betaal je nooit" is geschrapt (een recht, zonder bron).
-   SNA en ABU zijn bevestigd; wat een NBBU-lidmaatschap controleert nog niet.
+3. ~~**Keurmerk uitzendbureaus**~~ ✅ 5 december 2026: nbbu.nl/word-lid zegt dat NBBU-leden worden
+   gecontroleerd op het SNA-keurmerk (NEN 4400-1 en -2); normeringarbeid.nl heeft het openbare register.
+   De rij staat op `official`.
+
+Opnieuw geprobeerd op 5 december 2026: dedomijnen.nl geeft nog steeds fout 500 op elke pagina;
+adelante-zorggroep.nl maakt geen beveiligde verbinding (de TLS-handdruk mislukt).
 
 ### De huisartsenspoedposten (uitgezocht op 14 november)
 

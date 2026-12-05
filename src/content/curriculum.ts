@@ -341,8 +341,8 @@ export const units: Unit[] = [
           { id: 'w.tegelijk', nl: 'tegelijk', en: 'at the same time', emoji: '👥' },
         ],
         sentences: [
-          { id: 's.lift.1', nl: 'Buig door je knieën, niet met je rug.', en: 'Bend your knees, not your back.' },
-          { id: 's.lift.2', nl: 'Houd de doos dichtbij je lichaam.', en: 'Keep the box close to your body.' },
+          { id: 's.lift.1', nl: 'Buig door je knieën. Houd je rug recht.', en: 'Bend your knees. Keep your back straight.' },
+          { id: 's.lift.2', nl: 'Houd de doos dicht bij je lichaam.', en: 'Keep the box close to your body.' },
           { id: 's.lift.3', nl: 'Deze doos is te zwaar. Wil je even helpen?', en: 'This box is too heavy. Will you help for a moment?' },
         ],
         dialogues: [
@@ -371,7 +371,7 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.nearmiss.q', nl: 'Is er iemand gewond?', en: 'Is anyone hurt?' },
-            reply: { id: 'c.nearmiss.a', nl: 'Nee, maar het was bijna mis.', en: 'No, but it almost went wrong.' },
+            reply: { id: 'c.nearmiss.a', nl: 'Nee, maar het ging bijna mis.', en: 'No, but it almost went wrong.' },
           },
         ],
       },
@@ -469,7 +469,7 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.wound.q', nl: 'Mijn collega valt bijna flauw.', en: 'My colleague is about to faint.' },
-            reply: { id: 'c.wound.a', nl: 'Laat hem even liggen. Ik haal hulp.', en: 'Let him lie down for a moment. I will get help.' },
+            reply: { id: 'c.wound.a', nl: 'Laat hem even gaan liggen. Ik haal hulp.', en: 'Let him lie down for a moment. I will get help.' },
           },
         ],
       },

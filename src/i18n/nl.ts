@@ -117,8 +117,8 @@ export const uiNl: Record<UiKey, UiText> = {
   routeLearnShort: 'Nederlands leren',
   switchTitle: 'Naar Werkregels?', // nieuw, nalezen
   switchDutch: 'Alles wordt Nederlands. Je hulptaal gaat uit.', // nieuw, nalezen
-  switchReview: 'Tot je terug wisselt, herhaal je regels, geen woorden.', // nieuw, nalezen
-  switchKept: 'Je voortgang blijft bewaard. Terug wisselen kan hier.', // nieuw, nalezen
+  switchReview: 'Tot je terugwisselt, herhaal je regels, geen woorden.', // nieuw, nalezen
+  switchKept: 'Je voortgang blijft bewaard. Terugwisselen kan hier.', // nieuw, nalezen
   switchGo: 'Ja, naar Werkregels', // nieuw, nalezen
   byTheme: 'Op thema',
   inOrder: 'Op volgorde',
@@ -345,7 +345,7 @@ export const uiNl: Record<UiKey, UiText> = {
   regionOther: 'Andere plek / zeg ik liever niet',
   regionNone: 'Niet gekozen',
   socialMap: 'Sociale kaart',
-  socialMapHint: 'Waar ga je heen voor wat? Tik op een rij om te bellen of de site te openen.',
+  socialMapHint: 'Wie helpt je waarmee? Tik op een rij om te bellen of de site te openen.',
   socialMapNote: 'Algemene informatie, geen advies. Namen, nummers en sites kunnen veranderen.',
   socialMapWrong: 'Klopt iets niet? Stuur een mail naar hoi@vloertaal.nl.',
   voiceWoman: 'Vrouwenstem',
@@ -459,7 +459,7 @@ export const uiNl: Record<UiKey, UiText> = {
   coachCard: 'Laat zien hoe het gaat',
   coachCardIntro: 'Deze kaart laat zien hoe het gaat. Laat hem zien aan je docent, coach of baas. Jij kiest.',
   coachCardNo: 'Je mag ook nee zeggen.',
-  coachCardKeep: 'Je telefoon maakt de kaart. Er gaat niets weg. Vloertaal bewaart niets.',
+  coachCardKeep: 'Je telefoon maakt de kaart. Er wordt niets verstuurd. Vloertaal bewaart niets.',
   coachCardWhat: 'Op de kaart:',
   coachTopics: 'Onderwerpen af',
   coachDays: 'Dagen geoefend in de laatste 4 weken',
@@ -512,7 +512,7 @@ export const uiNl: Record<UiKey, UiText> = {
   samenHear: 'Hoor het',
   samenNext: 'Volgende',
   samenTranslation: 'Vertaling',
-  samenEnd: 'Goed gedaan! Wissel de rollen en doe het nog een keer?',
+  samenEnd: 'Goed gedaan! Wissel de rollen en doe het nog een keer.',
   samenSwap: 'Wissel de rollen',
   samenStop: 'Klaar',
   checkStart: 'Ik ken dit al: korte check',
@@ -618,11 +618,11 @@ export const uiNl: Record<UiKey, UiText> = {
   cueMouth: 'Mond',
   cueLips: 'Lippen',
   cueTongue: 'Tong',
-  cueLength: 'Duur',
+  cueLength: 'Lengte',
   cueJawClosed: 'bijna dicht',
   cueJawHalf: 'half open',
   cueJawOpen: 'wijd open',
-  cueLipsForward: 'rond, naar voren',
+  cueLipsForward: 'rond en naar voren',
   cueLipsRound: 'een beetje rond',
   cueLipsWideTight: 'breed en strak',
   cueLipsWide: 'breed',
@@ -630,8 +630,8 @@ export const uiNl: Record<UiKey, UiText> = {
   cueHigh: 'hoog',
   cueMid: 'in het midden',
   cueLow: 'laag',
-  cueFront: 'voor',
-  cueBack: 'achter',
+  cueFront: 'voorin',
+  cueBack: 'achterin',
   cueShort: 'kort',
   cueLong: 'lang',
 };

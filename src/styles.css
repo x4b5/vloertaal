@@ -863,6 +863,30 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .say-aloud-dots.is-pulsing i:nth-child(2) { animation-delay: 0.4s; }
 .say-aloud-dots.is-pulsing i:nth-child(3) { animation-delay: 0.8s; }
 @keyframes say-dot { 0% { opacity: 0.25; } 45% { opacity: 1; transform: scale(1.35); color: var(--green); } }
+/* "Jouw beurt" (src/lib/sayAloud.ts turnMs): after the sound the line lights up as a soft yellow
+   label, and a thin bar under the text fills in about the time it takes to say it again (left to
+   right; right to left in a right-to-left help language). Then the label fades back. Continue
+   is in the footer all the time: the bar invites, it never holds the learner up. With less motion
+   and "Rustig scherm" nothing moves (the global animation: none): the line stays as it is. */
+.say-aloud { position: relative; padding: 6px 12px 8px; border-radius: 14px; }
+.say-aloud.is-turn { animation: say-turn calc(var(--turn-ms, 2000ms) + 700ms) ease-out 1 both; }
+.say-aloud.is-turn > .icon { animation: say-turn-icon calc(var(--turn-ms, 2000ms) + 700ms) ease-out 1 both; }
+.say-aloud-bar {
+  position: absolute; inset-inline: 12px; bottom: 2px; height: 3px; border-radius: 2px;
+  background: var(--ink-2); transform-origin: left center; transform: scaleX(0); opacity: 0;
+  animation: say-bar var(--turn-ms, 2000ms) linear 0.15s 1 both, say-bar-out 0.5s ease-out calc(var(--turn-ms, 2000ms) + 0.2s) 1 forwards;
+}
+[dir='rtl'] .say-aloud-bar { transform-origin: right center; }
+@keyframes say-turn {
+  0% { background: transparent; }
+  8%, 80% { background: color-mix(in srgb, var(--yellow) 30%, transparent); }
+  100% { background: transparent; }
+}
+@keyframes say-turn-icon { 8%, 80% { color: var(--ink); } }
+@keyframes say-bar { from { transform: scaleX(0); opacity: 1; } to { transform: scaleX(1); opacity: 1; } }
+@keyframes say-bar-out { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .say-aloud-bar { display: none; } }
+:root[data-calm] .say-aloud-bar { display: none; }
 
 /* Audio: blue squares (the only blue in the app). */
 .speak {

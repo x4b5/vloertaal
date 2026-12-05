@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
-import { Bubble, Cross, CurveArrow, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Bubble, Cross, CurveArrow, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 
@@ -67,29 +67,31 @@ export default {
   // "dank je wel": Bram hands Jada a hot coffee; she takes it with a big smile and a hand on her heart.
   // On the intro card: the steam comes up from behind the cup and dissolves as it rises, two wisps
   // one after the other, so it keeps steaming (the owner, 30 November 2026: "de damp moet oplossen").
+  // Round 7 (5 December 2026): one clear handover — Bram's arm comes in from the bottom right edge
+  // (his blue sleeve runs off the card) and holds the cup out to her, no longer a loose hand.
   'w.dankjewel': () => (
     <g>
-      <Bust who="jada" x={40} y={118} scale={0.66} expr="joy" squint />
+      <Bust who="jada" x={36} y={120} scale={0.66} expr="joy" squint />
       {/* Jada's hand on her heart */}
-      <Hand pose="side" x={36} y={115} rotate={52} scale={0.56} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      <Hand pose="side" x={30} y={117} rotate={52} scale={0.54} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       {/* The coffee, held out by Bram's hand */}
       <Move kind="rise" dy={12}>
-        <path d="M80 44Q76 38 80 32Q84 26 80 20" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
+        <path d="M80 40Q76 34 80 28Q84 22 80 16" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
       </Move>
       <Move kind="rise" dy={12} late>
-        <path d="M92 44Q88 38 92 32Q96 26 92 22" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
+        <path d="M92 40Q88 34 92 28Q96 22 92 18" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
       </Move>
-      <path d="M74 62Q66 62 66 70Q66 78 74 78" fill="none" stroke={PAL.skyShade} strokeWidth="5" strokeLinecap="round" />
-      <Shade color={PAL.skyShade} opacity={1} at={[102, 70, 9, 30]}>
-        <path d="M72 50H100L97 88Q96 92 92 92H80Q76 92 75 88Z" fill={PAL.sky} />
+      <path d="M74 58Q66 58 66 66Q66 74 74 74" fill="none" stroke={PAL.skyShade} strokeWidth="5" strokeLinecap="round" />
+      <Shade color={PAL.skyShade} opacity={1} at={[102, 66, 9, 30]}>
+        <path d="M72 46H100L97 84Q96 88 92 88H80Q76 88 75 84Z" fill={PAL.sky} />
       </Shade>
-      <ellipse cx="86" cy="51" rx="13" ry="3" fill={PAL.brown} />
-      <Shine d="M77 58V76" width={3.5} opacity={0.6} />
-      {/* Bram's fingers round the cup (the hold pose) */}
-      <Hand pose="hold" x={88} y={99} rotate={-8} scale={0.62} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
-      <Sparkle x={62} y={18} r={7} />
+      <ellipse cx="86" cy="47" rx="13" ry="3" fill={PAL.brown} />
+      <Shine d="M77 54V72" width={3.5} opacity={0.6} />
+      {/* Bram's fingers round the cup (the hold pose), his arm from the bottom right edge */}
+      <Hand pose="hold" x={95} y={96} rotate={-24} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} mirror />
     </g>
   ),
+
 
   // "ja": yes — Jada answers with a tick in her speech bubble, nodding (no thumbs-up: that
   // gesture is rude in some of the learners' cultures).

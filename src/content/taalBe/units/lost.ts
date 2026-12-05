@@ -136,7 +136,7 @@ const tips = [
       'Pay, because a good job is worth it.',
       'Pay half now and the rest later.',
     ],
-    why: 'Asking money for a job is a warning sign. An interim office may not ask you money for finding work. You can also look for work at the VDAB.',
+    why: 'Asking money for a job is a warning sign. An interim office may not ask you for money for finding work. You can also look for work at the VDAB.',
   }),
 ];
 

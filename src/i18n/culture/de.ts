@@ -87,10 +87,10 @@ const t: CultureTranslation = {
     'c.notyet.w': 'Ein Gabelstapler ohne Einweisung ist gefährlich, für dich und für andere. Nach einer Einweisung oder nach anderer Arbeit zu fragen ist normal, auch wenn viel los ist.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
     'c.lift': "Zu schwer? Bitte um Hilfe", // nieuw, nalezen
-    'c.lift.b': "Falsches Heben ist eine häufige Ursache für Rückenschmerzen bei der Arbeit. Beug die Knie, halte den Rücken gerade und die Last nah am Körper. Verdreh dich nicht: Dreh dich mit den Füßen. Es gibt kein Gewicht, das immer sicher ist: Auch ein leichter Karton kann deinem Rücken schaden, wenn du ihn oft hebst. Zu schwer oder zu groß? Nimm einen Wagen oder ein anderes Hilfsmittel, oder heb ihn mit jemandem zusammen. Die Firma, in der du arbeitest, muss dir Hilfsmittel geben und dir erklären, wie du richtig hebst.", // nieuw, nalezen
+    'c.lift.b': "Falsches Heben ist eine häufige Ursache für Rückenschmerzen bei der Arbeit. Beug die Knie, halte den Rücken gerade und die Last nah am Körper. Verdreh dich nicht: Dreh dich mit den Füßen. Es gibt kein Gewicht, das immer sicher ist: Auch ein leichter Karton kann deinem Rücken schaden, wenn du ihn oft hebst. Zu schwer oder zu groß? Nimm einen Wagen oder ein anderes Hilfsmittel, oder heb ihn mit jemandem zusammen. Die Firma muss dir bei Bedarf Hilfsmittel geben und dir erklären, wie du richtig hebst.", // nieuw, nalezen
     'c.lift.p': "Das ist zu schwer für mich allein. Wer hilft mal kurz?", // nieuw, nalezen
     'c.lift.s': "Ein schwerer Karton muss auf ein hohes Regal. Du hast es eilig, und niemand ist in der Nähe. Was machst du?", // nieuw, nalezen
-    'c.lift.o1': "Warte auf einen Kollegen, der mit dir hebt.", // nieuw, nalezen
+    'c.lift.o1': "Warte auf einen Kollegen, oder nimm einen Tritt oder ein Hebegerät.", // nieuw, nalezen
     'c.lift.o2': "Heb ihn schnell allein: Es ist nur ein Karton.", // nieuw, nalezen
     'c.lift.o3': "Drück ihn von unten über deinen Kopf nach oben.", // nieuw, nalezen
     'c.lift.w': "Ein einziges falsches Heben kann deinem Rücken wochenlang schaden. Eine Minute auf Hilfe zu warten ist schneller, als krankgeschrieben zu sein.", // nieuw, nalezen

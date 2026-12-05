@@ -38,8 +38,8 @@ describe('About in Dutch (the "NL" toggle)', () => {
     const d = aboutSections.find((s) => s.id === 'a.disclaimer')!;
     expect(d.emoji).toBe('⚖️');
     expect(d.body).toMatch(/general information, not legal advice/);
-    expect(d.body).toMatch(/October 2026/);
-    expect(d.nl.body).toMatch(/oktober 2026/);
+    expect(d.body).toMatch(/December 2026/);
+    expect(d.nl.body).toMatch(/december 2026/);
     for (const code of ['ar', 'ti', 'fa', 'prs', 'uk', 'tr', 'pl', 'ro', 'bg']) {
       for (const g of ['m', 'f'] as const) {
         const body = getHelpLanguage(code, g).gloss['a.disclaimer.b'];

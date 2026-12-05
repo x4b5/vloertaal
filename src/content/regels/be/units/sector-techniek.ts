@@ -33,7 +33,7 @@ export const be: BeUnit = {
             picture: 'Sanne in een metaalwerkplaats, bij een slijpmachine. Op de werkbank liggen kleine metalen spanen.',
             lines: [
               'Sanne loopt stage in een metaalwerkplaats.',
-              'Ze moet een stuk ijzer kort slijpen.',
+              'Ze moet even een stuk ijzer slijpen.',
               'Het is maar 1 minuut werk.',
               'Haar veiligheidsbril ligt in haar kastje.',
             ],
@@ -113,7 +113,7 @@ export const be: BeUnit = {
               'Mohammed werkt bij een onderhoudsbedrijf.',
               'Hij moet een stopcontact vervangen bij een klant.',
               'De klant zegt: "De stroom is er al af, hoor."',
-              'Henk is vandaag bij een andere klus.',
+              'Zijn collega Henk is vandaag bij een andere klant.',
             ],
           },
           // ⚖️ check: in België gelden voor elektrische installaties het AREI (Algemeen Reglement op de Elektrische Installaties, boek 1-3, KB 8 september 2019) en Codex boek III, titel 2 (economie.fgov.be; werk.belgie.be; niet geopend)

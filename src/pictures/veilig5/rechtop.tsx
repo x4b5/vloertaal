@@ -6,7 +6,7 @@ import { Pose } from '../poses';
 export default {
   // "rechtop": upright, with the back straight — Jada twice: on the left bent over at the waist, her back
   // crooked, a red cross; on the right standing tall, her back straight, a green tick. The lesson is
-  // lifting safely ("Buig door je knieën, niet met je rug"): the pair says what "rechtop" is by what it
+  // lifting safely ("Buig door je knieën. Houd je rug recht."): the pair says what "rechtop" is by what it
   // is not (a lone figure facing us cannot show its back; the old side-on worker was thin and small). The kit's Figure and
   // the posed figure of ./poses.tsx.
   'w.rechtop': () => (

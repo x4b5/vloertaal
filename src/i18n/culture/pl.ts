@@ -87,10 +87,10 @@ const t: CultureTranslation = {
     'c.notyet.w': 'Wózek widłowy bez instruktażu jest niebezpieczny, dla ciebie i dla innych. Prośba o instruktaż albo inną pracę jest normalna, także gdy jest dużo pracy.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
     'c.lift': "Za ciężkie? Poproś o pomoc", // nieuw, nalezen
-    'c.lift.b': "Złe podnoszenie to częsta przyczyna bólu pleców w pracy. Zginaj kolana, trzymaj plecy prosto, a ładunek blisko siebie. Nie skręcaj tułowia: obracaj się, przestawiając stopy. Nie ma ciężaru, który zawsze jest bezpieczny: nawet lekki karton może zaszkodzić plecom, jeśli często go podnosisz. Za ciężkie albo za duże? Użyj wózka albo innego sprzętu pomocniczego albo podnoście razem. Firma, w której pracujesz, musi dać ci sprzęt pomocniczy i wyjaśnić, jak podnosić.", // nieuw, nalezen
+    'c.lift.b': "Złe podnoszenie to częsta przyczyna bólu pleców w pracy. Zginaj kolana, trzymaj plecy prosto, a ładunek blisko siebie. Nie skręcaj tułowia: obracaj się, przestawiając stopy. Nie ma ciężaru, który zawsze jest bezpieczny: nawet lekki karton może zaszkodzić plecom, jeśli często go podnosisz. Za ciężkie albo za duże? Użyj wózka albo innego sprzętu pomocniczego albo podnoście razem. Firma musi dać ci sprzęt pomocniczy, kiedy jest potrzebny, i wyjaśnić, jak podnosić.", // nieuw, nalezen
     'c.lift.p': { m: "To jest za ciężkie dla mnie samego. Kto mi na chwilę pomoże?", f: "To jest za ciężkie dla mnie samej. Kto mi na chwilę pomoże?", x: "To jest za ciężkie na jedną osobę. Kto mi na chwilę pomoże?" }, // nieuw, nalezen
     'c.lift.s': "Ciężki karton musi trafić na wysoką półkę. Spieszysz się, a w pobliżu nikogo nie ma. Co robisz?", // nieuw, nalezen
-    'c.lift.o1': "Czekasz, aż kolega podniesie go z tobą.", // nieuw, nalezen
+    'c.lift.o1': "Czekasz na kolegę albo używasz podestu lub urządzenia do podnoszenia.", // nieuw, nalezen
     'c.lift.o2': "Szybko podnosisz go bez pomocy: to tylko jeden karton.", // nieuw, nalezen
     'c.lift.o3': "Wypychasz go od dołu nad głowę.", // nieuw, nalezen
     'c.lift.w': "Jedno złe podniesienie może uszkodzić plecy na całe tygodnie. Minuta czekania na pomoc to mniej niż zwolnienie lekarskie.", // nieuw, nalezen

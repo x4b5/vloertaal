@@ -87,10 +87,10 @@ const t: CultureTranslation = {
     'c.notyet.w': 'Um empilhador sem formação é perigoso, para ti e para os outros. Pedir formação ou outro trabalho é normal, também quando há muito trabalho.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
     'c.lift': "Pesado demais? Pede ajuda", // nieuw, nalezen
-    'c.lift.b': "Levantar mal é uma causa frequente de dores de costas no trabalho. Dobra os joelhos, mantém as costas direitas e a carga perto de ti. Não rodes o tronco: vira-te com os pés. Não há nenhum peso que seja sempre seguro: também uma caixa leve pode magoar-te as costas se a levantares muitas vezes. Pesado ou grande demais? Usa um carrinho ou outra ajuda mecânica, ou levanta com outra pessoa. A empresa onde trabalhas tem de te dar ajudas mecânicas e explicar-te como levantar.", // nieuw, nalezen
+    'c.lift.b': "Levantar mal é uma causa frequente de dores de costas no trabalho. Dobra os joelhos, mantém as costas direitas e a carga perto de ti. Não rodes o tronco: vira-te com os pés. Não há nenhum peso que seja sempre seguro: também uma caixa leve pode magoar-te as costas se a levantares muitas vezes. Pesado ou grande demais? Usa um carrinho ou outra ajuda mecânica, ou levanta com outra pessoa. A empresa tem de te dar ajudas mecânicas quando for preciso e explicar-te como levantar.", // nieuw, nalezen
     'c.lift.p': { m: "Isto é pesado demais para mim sozinho. Quem me ajuda um momento?", f: "Isto é pesado demais para mim sozinha. Quem me ajuda um momento?", x: "Isto é pesado demais para uma pessoa só. Quem me ajuda um momento?" }, // nieuw, nalezen
     'c.lift.s': "Uma caixa pesada tem de ir para uma prateleira alta. Estás com pressa e não está ninguém por perto. O que fazes?", // nieuw, nalezen
-    'c.lift.o1': "Esperas que um colega a levante contigo.", // nieuw, nalezen
+    'c.lift.o1': "Esperas por um colega, ou usas um banquinho ou um aparelho de elevação.", // nieuw, nalezen
     'c.lift.o2': "Levantas sem ajuda, depressa: é só uma caixa.", // nieuw, nalezen
     'c.lift.o3': "Empurras a caixa para cima, por cima da cabeça.", // nieuw, nalezen
     'c.lift.w': "Levantar mal uma só vez pode magoar-te as costas durante semanas. Esperar um minuto por ajuda é mais rápido do que ficar de baixa.", // nieuw, nalezen

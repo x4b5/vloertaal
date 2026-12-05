@@ -153,7 +153,7 @@ export const afrondenUnit: RuleUnit = {
             { id: 'b', text: 'Ze ruimt de kar op en zet de schoonmaakspullen weg.', best: true, feedback: 'Goed. Zo kan de volgende meteen beginnen.' },
             { id: 'c', text: 'Ze vraagt een collega om de kar op te ruimen.', best: false, feedback: 'Dat is haar werk. Haar collega heeft eigen werk.' },
           ],
-          why: 'Ruim je werkplek op vóór je weggaat. Dan kan de volgende meteen beginnen.', whyMore: 'Zet je spullen en gereedschap terug op hun plek. En niemand valt erover.',
+          why: 'Ruim je werkplek op vóór je weggaat. Dan kan de volgende meteen beginnen.', whyMore: 'Zet je spullen en gereedschap terug op hun plek. Dan valt niemand erover.',
         },
         {
           kind: 'truefalse',

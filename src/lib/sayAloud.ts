@@ -43,6 +43,18 @@ export const SAY_EARLY_MS = 500;
 /** An end counts when the word has not started again this soon after it. */
 export const SAY_SETTLE_MS = 150;
 
+/**
+ * "Jouw beurt" (the owner, 5 December 2026: help people say it after the voice, aloud or in
+ * their head, without holding them up): after the word or sentence has sounded, the say-it line
+ * lights up and a thin bar under it fills in about the time it takes to say it again, a little
+ * slower than the voice. Continue stays where it is all the time: the bar only invites.
+ * Counted in syllables (groups of vowels), about 0.3 s each, plus a moment to start; 1.6 to 6 s.
+ */
+export function turnMs(text: string): number {
+  const syllables = (text.toLowerCase().match(/[aeiouyáéíóúëïöü]+/g) ?? []).length;
+  return Math.round(Math.min(6000, Math.max(1600, 800 + syllables * 300)));
+}
+
 export interface SayEvents {
   /** The line shows, with the text for `mode` (again with 'quiet' if the sound turns out to need internet). */
   shown: (mode: SayMode) => void;

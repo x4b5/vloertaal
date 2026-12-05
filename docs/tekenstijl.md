@@ -286,9 +286,10 @@ eyes, a blush, stick arms or pill legs. Use the blocks of `src/pictures/child.ts
 - **No letters or numbers.** Show meaning with shapes. Paper, labels and signs get grey lines (`#9aa5ab`), not words. A clock shows time with its hands, without numbers.
 - `?` and `!` are allowed as shapes (`QuestionMark`, `ExclaimMark`). They are drawn, not typed. Never use `<text>`.
 - Only if a word cannot be shown without it (for example a sign), use at most one short **Dutch** word, drawn in the app's font weight. Avoid it if you can.
-- **Numbers are the one exception**, in exactly two cases:
+- **Numbers are the one exception**, in exactly three cases:
   - **Number words** (4 November 2026): a number word ("dertien", "zevenenveertig", l.counting) cannot be shown without its digits, so it is a yellow label with the digits drawn as strokes (`src/pictures/group35.tsx`, like the 🔢 tiles of `e.cijfers`). All number labels look the same apart from the digits, so a picture choice (13 or 30?) is decided by the number alone.
   - **A house number** (2 December 2026, the owner's choice): "het huisnummer" is the blue enamel number plate next to a front door with the number 12 in white strokes, the same strokes as the labels (`src/pictures/basis/huisnummer.tsx`). Without digits the plate read as a wall socket or a blank sign.
+  - **A room number** (5 December 2026, the owner's choice): "het kamernummer" has the same blue plate with 12 in white strokes, beside an office door and on a moving box (`src/pictures/facilitair/kamernummer.tsx`).
 
   Digits are always drawn as strokes, never as `<text>`. Never put digits in any other picture.
 

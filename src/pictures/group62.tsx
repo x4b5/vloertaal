@@ -14,8 +14,9 @@ import { Ground, Move, PAL, Shade, Shine, r1, type Pt } from './kit';
  *    a wide orange foot with a grey battery block clicked under it.
  *  - the power drill (de boormachine): a long blue drill with a long bit and a narrow grip with no
  *    battery; a thick grey cable drops from the grip and lies in two loops on the floor.
- *  - the screwdriver bit (het bitje): one short, fat gold bit lying on the floor: its six-sided
- *    end turned to us, a six-sided shank with a groove, a thin neck and a cross tip.
+ *  - the screwdriver bit (het bitje): one short, fat steel bit, big, lying on the floor: its six-sided
+ *    end turned to us, a six-sided shank with a groove, a thin neck and a big cross tip; small in
+ *    front of it the yellow bit holder (a handle with a six-sided socket) it clicks into.
  *  - the wall plug (de plug): one big red plug lying on the floor: barbs on its body, a split at
  *    the front, a round collar with a steel screw going into its hole.
  *  - the screwdriver (de schroevendraaier): a long screwdriver from the side, lying on the floor:
@@ -24,7 +25,7 @@ import { Ground, Move, PAL, Shade, Shine, r1, type Pt } from './kit';
  *    head and a smooth shank (no thread: that is "de schroef").
  *
  * The six stand side by side in a picture choice, so each has its own shape and colour: an orange
- * drill on a battery, a blue drill with a coiled cable, a stubby gold hex bit with no handle, a
+ * drill on a battery, a blue drill with a coiled cable, a stubby steel hex bit by a small yellow handle, a
  * red ribbed plug with a screw in it, a green handle on a long steel shaft, a nail upright in wood.
  */
 
@@ -153,25 +154,52 @@ export default {
     </g>
   ),
 
-  // "het bitje": the screwdriver bit — one short gold bit lying on the floor: the six-sided end
-  // turned to us, the six-sided shank (three faces, a groove round it), a narrow neck, a cross tip.
+  // "het bitje": the screwdriver bit — one short, fat steel bit, big, lying on the floor: its
+  // six-sided end turned to us, the six-sided shank with a groove round it, a narrow neck and a big
+  // cross tip (four wings round a dark cross); small beside it the handle it clicks into: a yellow
+  // bit holder with an open six-sided socket, so the bit reads as the tip of a screwdriver.
   'w.bitje': () => (
     <g strokeLinejoin="round">
-      <Lying cx={52} cy={60} angle={18} len={100}>
+      {/* The small bit holder, lying in front, its socket turned to the bit */}
+      <Lying cx={74} cy={92} angle={-24} len={48}>
         {(fill) => (
-          <g transform="scale(1.25)">
-            {/* Shank (top, front and bottom face), shoulder, thin neck and the wider cross tip */}
-            <path d="M-26 -15H8L15 -5H27L31 -8.5L46 -0.8V0.8L31 8.5L27 5H15L8 15H-26Z" fill={fill ?? PAL.yellow} />
-            <polygon points={pts(hexEnd(-26, 0, 15, 0.7))} fill={fill ?? PAL.yellowLight} />
+          <g>
+            <rect x="-6" y="-3.4" width="18" height="6.8" rx="1.2" fill={fill ?? PAL.steel} />
+            <rect x="-11" y="-5" width="7" height="10" rx="1.4" fill={fill ?? PAL.steel} />
+            <rect x="10" y="-7.6" width="28" height="15.2" rx="5" fill={fill ?? PAL.yellow} />
             {!fill && (
               <g>
-                <path d="M-26 -15H8L13 -8H-26Z" fill={PAL.yellowShine} />
-                <path d="M-26 7.5H13L8 15H-26ZM15 2H27V5H15ZM29 2L46 0.4V0.8L31 8.5L28.5 6.5Z" fill={PAL.yellowShade} />
+                <rect x="-6" y="-3.4" width="18" height="2.4" rx="1" fill={PAL.mist} />
+                <polygon points={pts(hexEnd(-11, 0, 4.4, 0.55))} fill={PAL.slate} />
+                <rect x="10" y="2" width="28" height="5.6" rx="2.6" fill={PAL.yellowShade} />
+                <path d="M18 -3H34" stroke={PAL.yellowShine} strokeWidth="2.2" strokeLinecap="round" opacity=".9" />
+              </g>
+            )}
+          </g>
+        )}
+      </Lying>
+      {/* The bit */}
+      <Lying cx={56} cy={46} angle={-24} len={96}>
+        {(fill) => (
+          <g transform="scale(1.3)">
+            {/* Shank, shoulder, neck and the cross tip */}
+            <path d="M-30 -13H6L13 -5H24L28 -9.5L45 -0.8V0.8L28 9.5L24 5H13L6 13H-30Z" fill={fill ?? PAL.steel} />
+            <polygon points={pts(hexEnd(-30, 0, 13, 0.6))} fill={fill ?? PAL.paper} />
+            {!fill && (
+              <g>
+                {/* The top face (light), the bottom face (dark) */}
+                <path d="M-30 -13H6L10.6 -6.6H-30Z" fill={PAL.mist} />
+                <path d="M-30 6.6H10.6L6 13H-30ZM13 1.6H24V5H13Z" fill={STEEL_DARK} />
                 {/* The groove round the shank */}
-                <rect x="-10" y="-15.5" width="5" height="31" rx="1.5" fill={PAL.cardDark} />
-                {/* The cross tip: the dark flute between its wings */}
-                <path d="M28 -1.4L45 -0.3V0.3L28 1.4Z" fill={PAL.cardDark} />
-                <Shine d="M-19 -3.5H4" color={PAL.white} width={2.6} opacity={0.6} />
+                <rect x="-14" y="-13.4" width="4.6" height="26.8" rx="1.2" fill={PAL.steelDark} />
+                {/* The six-sided end: its faces */}
+                <polygon points={pts(hexEnd(-30, 0, 13, 0.6))} fill={PAL.paper} />
+                <path d={`M${pts(hexEnd(-30, 0, 13, 0.6).slice(3, 6))}`} fill="none" stroke={PAL.paperShade} strokeWidth="1.4" />
+                {/* The cross tip: light wings, a dark cross groove along the middle and over the wings */}
+                <path d="M28 -9.5L45 -0.8V0.8L28 9.5Z" fill={PAL.mist} />
+                <path d="M28 2L45 0.8L28 9.5Z" fill={STEEL_DARK} />
+                <path d="M27 0H44.4M29.6 -6.6L36 0L29.6 6.6" fill="none" stroke={PAL.slate} strokeWidth="1.8" strokeLinecap="round" />
+                <Shine d="M-24 -9.6H2" color={PAL.white} width={2.4} opacity={0.75} />
               </g>
             )}
           </g>

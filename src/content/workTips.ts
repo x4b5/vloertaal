@@ -1205,7 +1205,7 @@ const moreTips = [
     '🧭',
     'Work and integration',
     'Do you have to do the civic integration (inburgering)? Tell your employer, and tell the gemeente that you work. Ask early if your language classes can fit around your roster. Not sure if you may work here? Check it before you start, for example at the IND, UWV or VluchtelingenWerk. Do they ask you to register as self-employed (zzp’er) for this job? Ask for advice first.',
-    ['Ik heb op dinsdag taalles. Kan mijn rooster daar rekening mee houden?', 'I have a language class on Tuesday. Can my roster take that into account?'],
+    ['Ik heb op dinsdag taalles. Kunt u daar in mijn rooster rekening mee houden?', 'I have a language class on Tuesday. Can you take that into account in my roster?'],
     'Your language class is on Tuesday morning. Your new roster says you work then. What do you do?',
     [
       'Ask your supervisor to change the roster.',
@@ -4318,7 +4318,7 @@ const safeworkTips: CultureTip[] = [
     'height',
     '🧗',
     'A ladder is for a short job',
-    'Falling from a height is one of the most common causes of serious accidents at work. A ladder is for short, light work. For longer work, the company gives you a scaffold or an aerial work platform (hoogwerker). Put the ladder on a flat, firm floor. Does it wobble? Ask a colleague to hold it. Climb with your face to the ladder, and keep three points of contact: two feet and one hand, or two hands and one foot. Do not stand on the top steps. Near an edge where you can fall, there must be a railing, or you wear fall protection. Does it feel unsafe? Say so before you go up.',
+    'Falling from a height is one of the most common causes of serious accidents at work. A ladder is for short, light work. For longer work, the company gives you a scaffold or an aerial work platform (hoogwerker). Put the ladder on a flat, firm floor. Does it wobble? Come down and put it right. Still not steady? Ask a colleague to hold it. Climb with your face to the ladder, and keep three points of contact: two feet and one hand, or two hands and one foot. Do not stand on the top steps. Near an edge where you can fall, there must be a railing, or you wear fall protection. Does it feel unsafe? Say so before you go up.',
     ['Wie houdt de ladder vast?', 'Who will hold the ladder?'],
     'You must work high up on a wall for two hours. There is only a ladder. What do you do?',
     [

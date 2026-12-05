@@ -88,10 +88,10 @@ const t: CultureTranslation = {
     'c.notyet.w': "Forklift aan tababar lahayn waa khatar, adiga iyo kuwa kaleba. Inaad codsato tababar ama shaqo kale waa caadi, xitaa marka ay mashquul tahay.", // nieuw, nalezen // nagelezen AI 22 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
     'c.lift': "Aad u culus? Caawimaad weydiiso", // nieuw, nalezen
-    'c.lift.b': "Si khaldan wax u qaadiddu waa sabab caadi ah oo dhabar-xanuun shaqada ka dhaca. Jilbaha laab, dhabarka toos u hay, culayskana agtaada ku hay. Jirka ha qalloocin: cagahaaga ku wareeg. Ma jiro miisaan had iyo jeer ammaan ah: xitaa kartoon fudud ayaa dhabarkaaga dhaawici kara haddii aad marar badan qaaddo. Aad u culus ama aad u weyn? Isticmaal gaari-gacan ama qalab kale oo caawimaad ah, ama qof kale la qaad. Shirkadda aad ka shaqayso waa inay ku siiso qalab caawimaad ah oo ay kuu sharraxdo sida wax loo qaado.", // nieuw, nalezen
+    'c.lift.b': "Si khaldan wax u qaadiddu waa sabab caadi ah oo dhabar-xanuun shaqada ka dhaca. Jilbaha laab, dhabarka toos u hay, culayskana agtaada ku hay. Jirka ha qalloocin: cagahaaga ku wareeg. Ma jiro miisaan had iyo jeer ammaan ah: xitaa kartoon fudud ayaa dhabarkaaga dhaawici kara haddii aad marar badan qaaddo. Aad u culus ama aad u weyn? Isticmaal gaari-gacan ama qalab kale oo caawimaad ah, ama qof kale la qaad. Shirkaddu waa inay ku siiso qalab caawimaad ah marka loo baahdo, oo ay kuu sharraxdo sida wax loo qaado.", // nieuw, nalezen
     'c.lift.p': "Tani aad bay iigu culus tahay keligay. Yaa wax yar i caawin kara?", // nieuw, nalezen
     'c.lift.s': "Kartoon culus waa in la saaraa khaanad sare. Waad degdegaysaa, qofna kuuma dhowa. Maxaad samaynaysaa?", // nieuw, nalezen
-    'c.lift.o1': "Sug saaxiib shaqo oo kula qaada.", // nieuw, nalezen
+    'c.lift.o1': "Sug saaxiib shaqo, ama isticmaal jaranjaro yar ama qalab wax kor u qaada.", // nieuw, nalezen
     'c.lift.o2': "Keligaa si degdeg ah u qaad: waa hal kartoon oo keliya.", // nieuw, nalezen
     'c.lift.o3': "Hoos ka riix ilaa madaxaaga korkiisa.", // nieuw, nalezen
     'c.lift.w': "Hal qaadis oo khaldan ayaa dhabarkaaga dhaawici karta toddobaadyo. Daqiiqad aad caawimaad sugto ayaa ka dhaqso badan inaad jirro darteed shaqada ka maqnaato.", // nieuw, nalezen

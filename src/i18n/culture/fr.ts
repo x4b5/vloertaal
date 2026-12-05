@@ -87,10 +87,10 @@ const t: CultureTranslation = {
     'c.notyet.w': 'Un chariot élévateur sans formation, c’est dangereux, pour toi et pour les autres. Demander une formation ou un autre travail est normal, même quand il y a beaucoup de travail.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
     'c.lift': "Trop lourd ? Demande de l’aide", // nieuw, nalezen
-    'c.lift.b': "Mal soulever est une cause fréquente de mal de dos au travail. Plie les genoux, garde le dos droit et la charge près de toi. Ne fais pas de torsion : tourne-toi avec les pieds. Aucun poids n’est toujours sans danger : même un carton léger peut te faire mal au dos si tu le soulèves souvent. Trop lourd ou trop grand ? Utilise un chariot ou une autre aide à la manutention, ou soulève-le à deux. L’entreprise où tu travailles doit te donner des aides et t’expliquer comment soulever.", // nieuw, nalezen
+    'c.lift.b': "Mal soulever est une cause fréquente de mal de dos au travail. Plie les genoux, garde le dos droit et la charge près de toi. Ne fais pas de torsion : tourne-toi avec les pieds. Aucun poids n’est toujours sans danger : même un carton léger peut te faire mal au dos si tu le soulèves souvent. Trop lourd ou trop grand ? Utilise un chariot ou une autre aide à la manutention, ou soulève-le à deux. L’entreprise doit te donner des aides si besoin et t’expliquer comment soulever.", // nieuw, nalezen
     'c.lift.p': { m: "C’est trop lourd pour moi tout seul. Qui peut m’aider un moment ?", f: "C’est trop lourd pour moi toute seule. Qui peut m’aider un moment ?", x: "C’est trop lourd pour une seule personne. Qui peut m’aider un moment ?" }, // nieuw, nalezen
     'c.lift.s': "Un carton lourd doit aller sur une étagère en hauteur. Tu dois faire vite, et personne n’est à côté. Que fais-tu ?", // nieuw, nalezen
-    'c.lift.o1': "Attends un collègue pour le soulever avec toi.", // nieuw, nalezen
+    'c.lift.o1': "Attends un collègue, ou utilise un marchepied ou un appareil de levage.", // nieuw, nalezen
     'c.lift.o2': "Soulève-le sans aide, vite : c’est juste un carton.", // nieuw, nalezen
     'c.lift.o3': "Pousse-le au-dessus de ta tête, par en dessous.", // nieuw, nalezen
     'c.lift.w': "Un seul mauvais geste peut te faire mal au dos pendant des semaines. Attendre une minute de l’aide, c’est plus rapide que d’être en arrêt maladie.", // nieuw, nalezen

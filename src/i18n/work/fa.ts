@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': "اول روز می‌آید، بعد ماه: 3-6 یعنی ۳ ژوئن. «Tot en met» یعنی ۵ ژوئن هم حساب است، پس سه روز آزادی.", // nagelezen AI 22 nov
     'c.permit': "کار و دورهٔ ادغام", // nagelezen AI 22 nov
     'c.permit.b': "باید دورهٔ ادغام (inburgering) را بگذرانی؟ به کارفرمایت بگو، و به شهرداری (gemeente) بگو که کار می‌کنی. زود بپرس آیا کلاس‌های زبانت با برنامهٔ کاری‌ات جور می‌شود. مطمئن نیستی اجازه داری اینجا کار کنی؟ قبل از شروع بررسی کن، مثلاً در IND، UWV یا VluchtelingenWerk. از تو می‌خواهند برای این کار به‌عنوان خویش‌فرما (zzp’er) ثبت‌نام کنی؟ اول مشورت بگیر. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا Juridisch Loket بپرس.", // nagelezen AI 22 nov
-    'c.permit.p': "سه‌شنبه‌ها کلاس زبان دارم. برنامهٔ کاری‌ام می‌تواند این را در نظر بگیرد؟", // nagelezen AI 22 nov
+    'c.permit.p': "سه‌شنبه‌ها کلاس زبان دارم. می‌توانید این را در برنامهٔ کاری‌ام در نظر بگیرید؟", // nagelezen AI 22 nov
     'c.permit.s': "کلاس زبانت سه‌شنبه صبح است. طبق برنامهٔ تازه‌ات همان موقع کار می‌کنی. چه کار می‌کنی؟", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o1': "از سرپرستت بخواه برنامه را عوض کند.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o2': "کلاس را نرو: کار اول است.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -2674,7 +2674,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': "یک تکه نوار چسب دورش می‌پیچی.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "مس لخت بیرون از ترمینال ممکن است به چیزی بخورد. این می‌تواند باعث برق‌گرفتگی یا اتصال کوتاه شود، حتی چند ماه بعد.", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "اندازه‌گیری و کار ایمن", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "مولتی‌متر (برق را اندازه می‌گیرد)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "مولتی‌متر (ولتاژ و جریان را اندازه می‌گیرد)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "فازمتر (پیچ‌گوشتی با یک چراغ کوچک)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "تابلو برق (جعبهٔ فیوزها)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "فیوز (وقتی ایرادی هست، برق را قطع می‌کند)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3433,7 +3433,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "برچسب امنیتی (باعث می‌شود گیت بوق بزند)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "قایم کردن", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "گیت دم خروجی بوق می‌زند.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': "دیدم که اتفاق افتاد.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': "او را در حین جرم گرفتم.", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "تا پلیس بیاید نگهش می‌دارم.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "می‌توانم کیفش را بگردم؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "نه. این کار پلیس است.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3679,7 +3679,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "این جزو زبالهٔ عمومی است.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': "مقوا را صاف تا کن.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "جعبهٔ پیتزا کجا می‌رود؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "در زبالهٔ عمومی. رویش چربی هست.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "با کاغذ. اول غذا را از آن دربیاور.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "تفکیک خوب کار را کم می‌کند", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': "زبالهٔ تفکیک‌شده دوباره قابل استفاده است: کاغذ کاغذ می‌شود، شیشه شیشه. ولی یک چیز اشتباه می‌تواند یک بار کامل را خراب کند. پس قبل از خالی کردن، داخل سطل را نگاه کن. چیزی آنجا جایش نیست، مثل کیسه‌ای زبالهٔ عمومی بین کاغذها؟ ولش کن، یا قانون‌های شرکتت را دنبال کن. اینکه کدام زباله کجا می‌رود در هر شهر فرق دارد: قانون‌های منطقه‌ات را یاد بگیر. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "این جایش اینجا نیست.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4802,7 +4802,7 @@ const t: CultureTranslation = {
     'u.safework': "ایمنی در محل کار", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': "گذشته‌ات: VOG", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': "گواهی حسن رفتار (VOG: برگه‌ای از طرف دولت که می‌گوید گذشته‌ات برای این کار مشکلی ندارد)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': "سوء پیشینه (جرم‌هایی که دادگاه تو را در آن‌ها مقصر دانسته)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': "سوء پیشینه (پروندهٔ دستگاه قضایی دربارهٔ جرم‌هایی که برایشان مجازات شده‌ای یا به آن‌ها مظنون بوده‌ای)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': "بررسی سوابق (بررسی گذشته‌ات قبل از شروع کار)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "دفتر ثبت مراقبت از کودک (هر کسی که در مراقبت از کودک کار می‌کند باید در آن ثبت شده باشد)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': "کارت نگهبانی (کارتی که برای کار کردن به عنوان نگهبان لازم داری)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4908,13 +4908,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "لق زدن (تکان می‌خورد، محکم نمی‌ایستد)", // nieuw, nalezen
     'w.rand': "لبه (لبهٔ سقف، کف یا چاله: ممکن است از آن بیفتی)", // nieuw, nalezen
     'w.hoogwerker': "بالابر سبدی (دستگاهی با سبد که تو را بالا می‌برد)", // nieuw, nalezen
-    's.height.1': "روی پلهٔ آخر بالا نایست.", // nieuw, nalezen
+    's.height.1': "روی پله‌های آخر بالا نایست.", // nieuw, nalezen
     's.height.2': "اینجا نرده نیست. از لبه دور بمان.", // nieuw, nalezen
     's.height.3': "این کار طول می‌کشد. از بالابر سبدی استفاده می‌کنیم.", // nieuw, nalezen
     'c.height.q': "نردبان لق می‌زند. یک لحظه نگهش می‌داری؟", // nieuw, nalezen
-    'c.height.a': "بله. می‌مانم تا پایین بیایی.", // nieuw, nalezen
+    'c.height.a': "بله. نگهش می‌دارم تا پایین بیایی.", // nieuw, nalezen
     'c.height': "نردبان برای کار کوتاه است", // nieuw, nalezen
-    'c.height.b': "افتادن از ارتفاع یکی از رایج‌ترین علت‌های حادثه‌های جدی در کار است. نردبان برای کار کوتاه و سبک است. برای کار طولانی‌تر، شرکت به تو داربست یا بالابر سبدی (hoogwerker) می‌دهد. نردبان را روی کف صاف و محکم بگذار. لق می‌زند؟ از یک همکار بخواه آن را نگه دارد. رو به نردبان بالا برو، و همیشه سه نقطه تماس داشته باش: دو پا و یک دست، یا دو دست و یک پا. روی پله‌های بالایی نایست. نزدیک لبه‌ای که ممکن است از آن بیفتی، باید نرده باشد، یا وسیلهٔ ضد سقوط می‌پوشی. احساس می‌کنی ناامن است؟ قبل از اینکه بالا بروی، بگو. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.height.b': "افتادن از ارتفاع یکی از رایج‌ترین علت‌های حادثه‌های جدی در کار است. نردبان برای کار کوتاه و سبک است. برای کار طولانی‌تر، شرکت به تو داربست یا بالابر سبدی (hoogwerker) می‌دهد. نردبان را روی کف صاف و محکم بگذار. لق می‌زند؟ پایین بیا و درستش کن. هنوز محکم نیست؟ از یک همکار بخواه آن را نگه دارد. رو به نردبان بالا برو، و همیشه سه نقطه تماس داشته باش: دو پا و یک دست، یا دو دست و یک پا. روی پله‌های بالایی نایست. نزدیک لبه‌ای که ممکن است از آن بیفتی، باید نرده باشد، یا وسیلهٔ ضد سقوط می‌پوشی. احساس می‌کنی ناامن است؟ قبل از اینکه بالا بروی، بگو. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
     'c.height.p': "چه کسی نردبان را نگه می‌دارد؟", // nieuw, nalezen
     'c.height.s': "باید دو ساعت بالای یک دیوار کار کنی. فقط یک نردبان هست. چه کار می‌کنی؟", // nieuw, nalezen
     'c.height.o1': "داربست یا بالابر سبدی می‌خواهی.", // nieuw, nalezen

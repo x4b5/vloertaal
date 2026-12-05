@@ -168,7 +168,7 @@ describe('geluidsscènes (src/content/geluidsscenes.ts)', () => {
       'zegt', 'goedemiddag', 'onderaan', 'opnieuw', 'straks', 'ongeveer', 'genoeg', 'achter',
       // everyday words
       'kast', 'pot', 'bar', 'soep', 'melk', 'prijs', 'kopje', 'vrachtwagen', 'graden', 'dorst', 'warm', 'droog',
-      'druk', 'ogen', 'oren',
+      'druk', 'ogen', 'oren', 'giftige', 'wegschieten',
     ]);
     const known = new Set<string>();
     const add = (t: string) => tokenize(t).forEach((w) => known.add(w.toLowerCase()));

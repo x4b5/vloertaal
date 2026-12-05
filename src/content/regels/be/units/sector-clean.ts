@@ -187,7 +187,7 @@ export const be: BeUnit = {
     ],
     'r.be.l.clean.2.mo1': [
       { text: 'Ik krijg pijn in mijn rug. Maar dat hoort er wel bij.', feedback: 'Pijn hoort er niet bij. Vraag om betere spullen.' },
-      { text: 'Mijn rug doet een beetje pijn. Ik weet niet waarom.', feedback: 'Zeg wat de pijn geeft. Dan kan je baas iets doen.' },
+      { text: 'Mijn rug doet een beetje pijn. Ik weet niet waarom.', feedback: 'Zeg waardoor je pijn hebt. Dan kan je baas iets doen.' },
     ],
   },
   advice: {

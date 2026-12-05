@@ -166,7 +166,7 @@ export const be: BeUnit = {
               { id: 'b', text: 'Hij verandert meteen zijn wachtwoord en meldt het.', best: true, feedback: 'Goed. Hoe sneller, hoe beter.' },
               { id: 'c', text: 'Hij gooit de mail weg. Dan is het probleem weg.', best: false, feedback: 'De mail is weg. Maar oplichters hebben zijn wachtwoord nu.' },
             ],
-            why: 'Snel zijn helpt. Verander je wachtwoord meteen. Meld het bij je leidinggevende of de ICT-afdeling. Gaf je bankgegevens? Bel dan meteen je bank of Card Stop. Dit gebeurt bij veel mensen. Schaam je niet.',
+            why: 'Snel zijn helpt. Verander je wachtwoord meteen. Meld het bij je leidinggevende of de ICT-afdeling. Gaf je je bankgegevens? Bel dan meteen je bank of Card Stop. Dit gebeurt bij veel mensen. Schaam je niet.',
           },
           {
             kind: 'whoask',

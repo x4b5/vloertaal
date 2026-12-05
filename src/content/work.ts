@@ -1726,7 +1726,7 @@ const installUnit = unit('install', 'Electrics, pipes and metal', 'Elektra, leid
     'testing',
     'Measuring and working safely',
     [
-      ['multimeter', 'de multimeter', 'the multimeter (it measures power)', '📟'],
+      ['multimeter', 'de multimeter', 'the multimeter (it measures voltage and current)', '📟'],
       ['spanningzoeker', 'de spanningzoeker', 'the voltage tester (a screwdriver with a small lamp)', '🖊️'],
       ['meterkast', 'de meterkast', 'the fuse box', '🗃️'],
       ['zekering', 'de zekering', 'the circuit breaker (it switches off the power when something is wrong)', '🔘'],
@@ -2004,7 +2004,7 @@ const carserviceUnit = unit('carservice', 'Tyres, oil and brakes', 'Banden, olie
     [
       ['De remblokken zijn versleten.', 'The brake pads are worn.'],
       ['Controleer de remvloeistof.', 'Check the brake fluid.'],
-      ['De linker achterlamp doet het niet.', 'The left rear light does not work.'],
+      ['De linkerachterlamp doet het niet.', 'The left rear light does not work.'],
     ],
     [['Moet de remschijf ook nieuw?', 'Does the brake disc need replacing too?'], ['Ja, hij is te dun.', 'Yes, it is too thin.']],
   ),
@@ -2485,7 +2485,7 @@ const incidentsUnit = unit('incidents', 'Emergencies and the shop', 'Noodgevalle
     ],
     [
       ['Het poortje piept bij de uitgang.', 'The gate beeps at the exit.'],
-      ['Ik zag het op heterdaad.', 'I saw it happen.'],
+      ['Ik heb hem op heterdaad betrapt.', 'I caught him in the act.'],
       ['Ik houd hem aan tot de politie komt.', 'I am holding him until the police come.'],
     ],
     [['Mag ik zijn tas doorzoeken?', 'May I search his bag?'], ['Nee. Dat doet de politie.', 'No. The police do that.']],
@@ -2736,7 +2736,7 @@ const collectionUnit = unit('collection', 'Collecting waste', 'Afval ophalen', '
       ['Dit hoort bij het restafval.', 'This belongs with the general waste.'],
       ['Vouw het karton plat.', 'Fold the cardboard flat.'],
     ],
-    [['Waar moet een pizzadoos heen?', 'Where does a pizza box go?'], ['Bij het restafval. Er zit vet op.', 'With the general waste. There is grease on it.']],
+    [['Waar moet een pizzadoos heen?', 'Where does a pizza box go?'], ['Bij het papier. Haal er eerst het eten uit.', 'With the paper. Take the food out first.']],
   ),
   lesson(
     'wastesafety',
@@ -2785,7 +2785,7 @@ const recyclingUnit = unit('recycling', 'The recycling yard', 'De milieustraat',
       ['spuitbus', 'de spuitbus', 'the spray can', '🧯'],
       ['asbest', 'het asbest', 'the asbestos (a dangerous material in old buildings)', '☠️'],
       ['lekken', 'lekken', 'to leak', '💧'],
-      ['gevarensymbool', 'het gevarensymbool', 'the hazard symbol (a picture that warns for danger)', '🔶'],
+      ['gevarensymbool', 'het gevarensymbool', 'the hazard symbol (a picture that warns of danger)', '🔶'],
       ['vat', 'het vat', 'the drum, the barrel', '🛢️'],
     ],
     [
@@ -3432,7 +3432,7 @@ const uitzendUnit = unit('uitzend', 'Temp agency work', 'Werken via een uitzendb
     'Your past: the VOG',
     [
       ['vog', 'de VOG', 'the certificate of conduct (VOG: a paper from the government that says your past is no problem for this job)', '📜'],
-      ['strafblad', 'het strafblad', 'the criminal record (the crimes a court has found you guilty of)', '📁', false],
+      ['strafblad', 'het strafblad', 'the criminal record (the file of the justice system about crimes you were punished for or suspected of)', '📁', false],
       ['screening', 'de screening', 'the background check (a check of your past before you start)', '🔎', false],
       ['personenregister', 'het personenregister', 'the register for child care (everyone who works in child care must be in it)', '🗂️', false],
       ['beveiligerspas', 'de beveiligerspas', 'the security guard pass (the card you need to work as a guard)', '🪪'],
@@ -3568,11 +3568,11 @@ const safeworkUnit = unit('safework', 'Safety at work', 'Veiligheid op het werk'
       ['hoogwerker', 'de hoogwerker', 'the aerial work platform (a machine with a basket that lifts you up)', '🏗️'],
     ],
     [
-      ['Sta niet op de bovenste trede.', 'Do not stand on the top step.'],
+      ['Sta niet op de bovenste treden.', 'Do not stand on the top steps.'],
       ['Hier is geen leuning. Blijf weg van de rand.', 'There is no railing here. Stay away from the edge.'],
       ['Dit werk duurt lang. We nemen de hoogwerker.', 'This work takes long. We take the aerial work platform.'],
     ],
-    [['De ladder wiebelt. Houd je hem even vast?', 'The ladder wobbles. Will you hold it for a moment?'], ['Ja. Ik blijf staan tot je beneden bent.', 'Yes. I will stay until you are down.']],
+    [['De ladder wiebelt. Houd je hem even vast?', 'The ladder wobbles. Will you hold it for a moment?'], ['Ja. Ik houd hem vast tot je beneden bent.', 'Yes. I will hold it until you are down.']],
   ),
 ]);
 
@@ -4551,7 +4551,7 @@ const garageUnit = unit('garage', 'In the garage', 'In de garage', '🚗', '#1f6
     ],
     [
       ['Doe de motorkap open.', 'Open the bonnet.'],
-      ['De lamp links voor is kapot.', 'The front left light is broken.'],
+      ['De lamp linksvoor is kapot.', 'The front left light is broken.'],
       ['De remmen maken lawaai.', 'The brakes are making noise.'],
     ],
     [['Wat hoor je?', 'What do you hear?'], ['De motor maakt een raar geluid.', 'The engine makes a strange sound.']],

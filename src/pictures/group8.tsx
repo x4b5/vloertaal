@@ -677,43 +677,44 @@ const pictures: Record<string, () => JSX.Element> = {
     );
   },
 
-  // "handen wassen": to wash hands — two soapy hands rub together under the running tap.
-  // On the intro card the two hands rub: one goes up and the other down, and back.
+  // "handen wassen": to wash hands — two soapy hands under the running tap, one over the other with
+  // room between them: the left hand palm down on top, the right hand palm up under it (the kit's flat
+  // "side" hands, in blue sleeves), white foam on and between them.
+  // On the intro card the two hands rub: the top one slides back and forth over the bottom one.
   'w.handenwassen': () => (
     <g>
-      <Tap x={56} y={22} s={1} />
-      <Stream x={60} y0={24} y1={44} w={7} />
-      <Move kind="from" dy={-15}>
-        <Move kind="then" dy={15}>
-          {/* 5 December 2026: two flat hands from the side (the kit's "side"), palm to palm */}
-          <Hand pose="side" x={47} y={116} rotate={22} scale={1} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+      <Tap x={64} y={22} s={1} />
+      <Stream x={68} y0={24} y1={50} w={7} />
+      <Move kind="from" dx={14}>
+        <Move kind="then" dx={-14}>
+          {/* The right hand, palm up, from the right */}
+          <Hand pose="side" x={102} y={80} rotate={-90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
         </Move>
       </Move>
-      <Move kind="from" dy={15}>
-        <Move kind="then" dy={-15}>
-          <Hand pose="side" x={73} y={116} rotate={-22} scale={1} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} mirror />
+      {/* Foam between the hands */}
+      <g fill={PAL.white} stroke={PAL.ice} strokeWidth="1.8">
+        <circle cx="54" cy="71" r="5.4" />
+        <circle cx="66" cy="72" r="4.4" />
+      </g>
+      <Move kind="from" dx={-14}>
+        <Move kind="then" dx={14}>
+          {/* The left hand, palm down, from the left, over it */}
+          <Hand pose="side" x={18} y={60} rotate={90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
+          {/* Foam on its back */}
+          <g fill={PAL.white} stroke={PAL.ice} strokeWidth="1.8">
+            <circle cx="46" cy="51" r="6.4" />
+            <circle cx="57" cy="50" r="5" />
+            <circle cx="36" cy="53" r="4.4" />
+          </g>
         </Move>
       </Move>
-      {/* Soap foam */}
-      <g fill={PAL.white}>
-        <circle cx="60" cy="58" r="8" />
-        <circle cx="50" cy="66" r="6" />
-        <circle cx="70" cy="68" r="6.5" />
-        <circle cx="60" cy="76" r="5" />
-      </g>
-      <g fill="none" stroke={PAL.ice} strokeWidth="2">
-        <circle cx="60" cy="58" r="8" />
-        <circle cx="50" cy="66" r="6" />
-        <circle cx="70" cy="68" r="6.5" />
-        <circle cx="60" cy="76" r="5" />
-      </g>
       <g fill="#e3f5ff" stroke={PAL.sky} strokeWidth="1.6">
-        <circle cx="28" cy="40" r="5" />
-        <circle cx="92" cy="44" r="4" />
-        <circle cx="86" cy="30" r="3" />
+        <circle cx="30" cy="32" r="4.6" />
+        <circle cx="94" cy="50" r="4" />
       </g>
     </g>
   ),
+
 
   // "de werkkleding": work clothes — a blue overall with reflective stripes on a hanger
   'w.werkkleding': () => (

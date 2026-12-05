@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': "Le jour vient d’abord, puis le mois : 3-6, c’est le 3 juin. “Tot en met” veut dire que le 5 juin compte aussi, donc tu es libre trois jours.", // nagelezen AI ronde 3 // nagelezen AI 22 nov
     'c.permit': "Le travail et l’intégration", // nagelezen AI 22 nov
     'c.permit.b': "Tu dois faire l’intégration civique (inburgering) ? Dis-le à ton employeur, et dis à la gemeente (la mairie) que tu travailles. Demande tôt si tes cours de langue peuvent s’organiser autour de ton planning. Tu ne sais pas si tu as le droit de travailler ici ? Vérifie-le avant de commencer, par exemple auprès de l’IND, de l’UWV ou de VluchtelingenWerk. On te demande de t’inscrire comme indépendant (zzp’er) pour ce travail ? Demande d’abord conseil. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.", // nagelezen AI 22 nov
-    'c.permit.p': "J’ai un cours de langue le mardi. Est-ce que mon planning peut en tenir compte ?", // nagelezen AI 22 nov
+    'c.permit.p': "J’ai un cours de langue le mardi. Pouvez-vous en tenir compte dans mon planning ?", // nagelezen AI 22 nov
     'c.permit.s': "Ton cours de langue est le mardi matin. Ton nouveau planning te fait travailler à ce moment-là. Que fais-tu ?", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o1': "Demande à ton responsable de changer le planning.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o2': "Ne va pas au cours : le travail passe avant.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -2674,7 +2674,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': "Tu mets un bout de ruban adhésif autour.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "Du cuivre nu hors du connecteur peut toucher quelque chose. Ça peut donner une décharge ou un court-circuit, même des mois plus tard.", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "Mesurer et travailler en sécurité", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "le multimètre (il mesure le courant)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "le multimètre (il mesure la tension et le courant)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "le tournevis testeur (un tournevis avec une petite lampe)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "le tableau électrique", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "le disjoncteur (il coupe le courant quand il y a un problème)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3433,7 +3433,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "l’étiquette antivol (elle fait biper le portique)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "cacher", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "Le portique bipe à la sortie.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': "J’ai vu le vol.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': "Je l’ai pris sur le fait.", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "Je le retiens jusqu’à ce que la police arrive.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "Je peux fouiller son sac ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "Non. C’est la police qui fait ça.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3679,7 +3679,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "Ça, c’est pour les ordures ménagères.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': "Plie le carton à plat.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "Une boîte à pizza, ça va où ?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "Avec les ordures ménagères. Il y a du gras dessus.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "Avec le papier. Retire d’abord la nourriture.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "Bien trier évite du travail", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': "Les déchets triés peuvent être réutilisés : le papier redevient du papier, le verre redevient du verre. Mais une seule mauvaise chose peut gâcher tout un chargement. Alors regarde dans la poubelle avant de la vider. Quelque chose n’a rien à faire là, comme un sac d’ordures ménagères dans le papier ? Laisse la poubelle, ou suis les règles de ton entreprise. Ce qui va où change d’une commune à l’autre : apprends les règles de ta région. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "Ça n’a rien à faire ici.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4802,7 +4802,7 @@ const t: CultureTranslation = {
     'u.safework': "La sécurité au travail", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': "Ton passé : la VOG", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': "le certificat de bonne conduite (VOG : un papier du gouvernement qui dit que ton passé n’est pas un problème pour ce travail)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': "le casier judiciaire (la liste de tes condamnations par un tribunal)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': "le casier judiciaire (le dossier de la justice sur les crimes pour lesquels on t’a puni ou soupçonné)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': "le contrôle des antécédents (une vérification de ton passé avant de commencer)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "le registre pour la garde d’enfants (toute personne qui travaille dans la garde d’enfants doit y être inscrite)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': "la carte d’agent de sécurité (la carte qu’il te faut pour travailler comme agent de sécurité)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4908,13 +4908,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "bouger, vaciller (ça bouge, ça ne tient pas bien)", // nieuw, nalezen
     'w.rand': "le bord (d’un toit, d’un plancher ou d’un trou : tu peux tomber)", // nieuw, nalezen
     'w.hoogwerker': "la nacelle élévatrice (une machine avec un panier qui te monte en hauteur)", // nieuw, nalezen
-    's.height.1': "Ne monte pas sur la marche du haut.", // nieuw, nalezen
+    's.height.1': "Ne monte pas sur les marches du haut.", // nieuw, nalezen
     's.height.2': "Ici, il n’y a pas de rambarde. Reste loin du bord.", // nieuw, nalezen
     's.height.3': "Ce travail est long. On prend la nacelle.", // nieuw, nalezen
     'c.height.q': "L’échelle bouge. Tu peux la tenir un moment ?", // nieuw, nalezen
-    'c.height.a': "Oui. Je reste là jusqu’à ce que tu sois en bas.", // nieuw, nalezen
+    'c.height.a': "Oui. Je la tiens jusqu’à ce que tu sois en bas.", // nieuw, nalezen
     'c.height': "L’échelle, c’est pour un travail court", // nieuw, nalezen
-    'c.height.b': "Les chutes de hauteur sont une des causes les plus fréquentes d’accidents graves au travail. Une échelle, c’est pour un travail court et léger. Pour un travail plus long, l’entreprise te donne un échafaudage ou une nacelle élévatrice (hoogwerker). Pose l’échelle sur un sol plat et solide. Elle bouge ? Demande à un collègue de la tenir. Monte face à l’échelle, et garde trois points d’appui : deux pieds et une main, ou deux mains et un pied. Ne monte pas sur les marches du haut. Près d’un bord où tu peux tomber, il faut une rambarde, ou tu portes une protection antichute. Ça ne te semble pas sûr ? Dis-le avant de monter. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.height.b': "Les chutes de hauteur sont une des causes les plus fréquentes d’accidents graves au travail. Une échelle, c’est pour un travail court et léger. Pour un travail plus long, l’entreprise te donne un échafaudage ou une nacelle élévatrice (hoogwerker). Pose l’échelle sur un sol plat et solide. Elle bouge ? Descends et remets-la bien. Elle n’est toujours pas stable ? Demande à un collègue de la tenir. Monte face à l’échelle, et garde trois points d’appui : deux pieds et une main, ou deux mains et un pied. Ne monte pas sur les marches du haut. Près d’un bord où tu peux tomber, il faut une rambarde, ou tu portes une protection antichute. Ça ne te semble pas sûr ? Dis-le avant de monter. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
     'c.height.p': "Qui tient l’échelle ?", // nieuw, nalezen
     'c.height.s': "Tu dois travailler en haut d’un mur pendant deux heures. Il y a seulement une échelle. Que fais-tu ?", // nieuw, nalezen
     'c.height.o1': "Tu demandes un échafaudage ou une nacelle.", // nieuw, nalezen

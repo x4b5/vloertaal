@@ -852,7 +852,7 @@ const lang: HelpLanguageSource = {
     'w.dichtbij': "yakın (sana yakın)", // nieuw, nalezen
     'w.hulpmiddel': "yardımcı araç (ağır işi yapan taşıma arabası ya da kaldırıcı)", // nieuw, nalezen
     'w.tegelijk': "aynı anda", // nieuw, nalezen
-    's.lift.1': "Sırtını değil, dizlerini bük.", // nieuw, nalezen
+    's.lift.1': "Dizlerini bük. Sırtını dik tut.", // nieuw, nalezen
     's.lift.2': "Kutuyu vücuduna yakın tut.", // nieuw, nalezen
     's.lift.3': "Bu kutu çok ağır. Bir saniye yardım eder misin?", // nieuw, nalezen
     'c.lift.q': "Birlikte mi kaldıralım?", // nieuw, nalezen

@@ -1345,7 +1345,7 @@ const t: CultureTranslation = {
     'c.dates.w': "Първо е денят, после месецът: 3-6 е 3 юни. „Tot en met“ значи, че и 5 юни се брои, така че имаш три дни почивка.", // nagelezen AI 22 nov
     'c.permit': "Работа и интеграция", // nagelezen AI 22 nov
     'c.permit.b': "Трябва ли да минеш гражданска интеграция (inburgering)? Кажи на работодателя и съобщи на общината (gemeente), че работиш. Попитай навреме дали уроците по език могат да се съчетаят с графика ти. Не знаеш дали имаш право да работиш тук? Провери, преди да започнеш, например в IND, UWV или VluchtelingenWerk. Искат да се регистрираш като самостоятелно заето лице (zzp’er) за тази работа? Първо потърси съвет. Това е обща информация. За твоя случай питай работодателя, синдиката или Juridisch Loket.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
-    'c.permit.p': "Във вторник имам урок по език. Може ли графикът ми да се съобрази с това?", // nagelezen AI 22 nov
+    'c.permit.p': "Във вторник имам урок по език. Можете ли да се съобразите с това в графика ми?", // nagelezen AI 22 nov
     'c.permit.s': "Урокът ти по език е във вторник сутрин. По новия ти график тогава работиш. Какво правиш?", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o1': "Молиш началника да промени графика.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.permit.o2': "Пропускаш урока: работата е на първо място.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -2675,7 +2675,7 @@ const t: CultureTranslation = {
     'c.wiring.o3': "Увиваш парче тиксо около нея.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.w': "Голата мед извън клемата може да докосне нещо. Това може да удари с ток или да даде късо съединение, дори месеци по-късно.", // nieuw, nalezen // nagelezen AI 22 nov
     'l.testing': "Мерене и безопасна работа", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.multimeter': "мултиметърът (мери тока)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.multimeter': "мултиметърът (мери напрежението и тока)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.spanningzoeker': "фазомерът (отвертка с малка лампичка)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.meterkast': "електрическото табло", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zekering': "предпазителят (спира тока, когато нещо не е наред)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3434,7 +3434,7 @@ const t: CultureTranslation = {
     'w.alarmlabel': "защитният етикет (кара рамката да пиука)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.verstoppen': "крия", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.1': "Рамката пиука на изхода.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.shoplifting.2': "Видях как стана.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.shoplifting.2': "Хванах го на местопрестъплението.", // nieuw, nalezen // nagelezen AI 28 nov
     's.shoplifting.3': "Задържам го, докато дойде полицията.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.q': "Може ли да претърся чантата му?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.a': "Не. Това го прави полицията.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3680,7 +3680,7 @@ const t: CultureTranslation = {
     's.wastesorting.2': "Това е за смесените отпадъци.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wastesorting.3': "Сгъни картона на плоско.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.q': "Къде отива кутия от пица?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesorting.a': "При смесените отпадъци. Има мазнина по нея.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesorting.a': "При хартията. Първо извади храната от нея.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting': "Доброто разделяне спестява работа", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.b': "Разделените отпадъци могат да се използват пак: хартията става хартия, стъклото става стъкло. Но едно грешно нещо може да развали цял товар. Затова погледни в кофата, преди да я изпразниш. Нещо не е на мястото си, например чувал със смесени отпадъци в хартията? Остави я или следвай правилата на фирмата си. Кои отпадъци къде отиват, е различно във всеки град: научи правилата в твоя район. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesorting.p': "Това не е за тук.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4803,7 +4803,7 @@ const t: CultureTranslation = {
     'u.safework': "Безопасност на работа", // nieuw, nalezen // nagelezen AI 28 nov
     'l.vog': "Миналото ти: VOG", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vog': "свидетелството за съдимост (VOG: документ от държавата, в който пише, че миналото ти не е проблем за тази работа)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.strafblad': "съдимостта (престъпленията, за които съдът те е осъдил)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.strafblad': "съдимостта (досието на правосъдието за престъпленията, за които са те наказали или заподозрели)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.screening': "проверката на миналото (проверка на миналото ти, преди да започнеш)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.personenregister': "регистърът за грижа за деца (всеки, който работи в грижата за деца, трябва да е в него)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.beveiligerspas': "картата на охранител (картата, която ти трябва, за да работиш като охрана)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4909,13 +4909,13 @@ const t: CultureTranslation = {
     'w.wiebelen': "клатя се (движи се, не стои стабилно)", // nieuw, nalezen
     'w.rand': "ръбът (на покрив, под или дупка: можеш да паднеш от него)", // nieuw, nalezen
     'w.hoogwerker': "автовишката (машина с кош, която те вдига нагоре)", // nieuw, nalezen
-    's.height.1': "Не стъпвай на най-горното стъпало.", // nieuw, nalezen
+    's.height.1': "Не стъпвай на най-горните стъпала.", // nieuw, nalezen
     's.height.2': "Тук няма парапет. Стой далеч от ръба.", // nieuw, nalezen
     's.height.3': "Тази работа ще отнеме много време. Ще вземем автовишката.", // nieuw, nalezen
     'c.height.q': "Стълбата се клати. Ще я подържиш ли малко?", // nieuw, nalezen
-    'c.height.a': "Да. Ще стоя тук, докато слезеш.", // nieuw, nalezen
+    'c.height.a': "Да. Ще я държа, докато слезеш.", // nieuw, nalezen
     'c.height': "Стълбата е за кратка работа", // nieuw, nalezen
-    'c.height.b': "Падането от височина е една от най-честите причини за тежки злополуки на работа. Стълбата е за кратка и лека работа. За по-дълга работа фирмата ти дава скеле или автовишка (hoogwerker). Сложи стълбата на равен и твърд под. Клати ли се? Помоли колега да я държи. Качвай се с лице към стълбата и пази три точки на опора: два крака и една ръка или две ръце и един крак. Не стъпвай на най-горните стъпала. Близо до ръб, от който можеш да паднеш, трябва да има парапет, или носиш защита от падане. Струва ли ти се опасно? Кажи го, преди да се качиш. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen
+    'c.height.b': "Падането от височина е една от най-честите причини за тежки злополуки на работа. Стълбата е за кратка и лека работа. За по-дълга работа фирмата ти дава скеле или автовишка (hoogwerker). Сложи стълбата на равен и твърд под. Клати ли се? Слез и я нагласи. Още ли не е стабилна? Помоли колега да я държи. Качвай се с лице към стълбата и пази три точки на опора: два крака и една ръка или две ръце и един крак. Не стъпвай на най-горните стъпала. Близо до ръб, от който можеш да паднеш, трябва да има парапет, или носиш защита от падане. Струва ли ти се опасно? Кажи го, преди да се качиш. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen
     'c.height.p': "Кой ще държи стълбата?", // nieuw, nalezen
     'c.height.s': "Трябва да работиш високо на стена два часа. Има само стълба. Какво правиш?", // nieuw, nalezen
     'c.height.o1': "Поискай скеле или автовишка.", // nieuw, nalezen

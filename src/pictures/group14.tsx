@@ -1,7 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
-import { Arrow, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow, Calendar, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -605,27 +605,26 @@ export default {
     </g>
   ),
 
-  // "de datum": the date — a food tub in the kitchen with a date sticker (a calendar and the date)
+  // "de datum": the date (round 7, 5 December 2026) — a wall calendar with one day circled in red
+  // and a blue pen whose tip points at that day. Before, a date sticker with the digits 18 and 06:
+  // digits are only for number words and the house number.
   'w.datum': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={46} ry={4} />
-      {/* Tub */}
-      <path d="M16 46H104L98 104H22Z" fill={PAL.paperShade} />
-      <path d="M78 46H104L98 104H80Z" fill={PAL.mist} />
-      <rect x="12" y="38" width="96" height="12" rx="4" fill={PAL.skyShade} />
-      <rect x="12" y="36" width="96" height="10" rx="4" fill={PAL.sky} />
-      {/* Date sticker */}
-      <rect x="22" y="54" width="76" height="40" rx="5" fill={PAL.steel} transform="translate(0 2.5)" />
-      <rect x="22" y="54" width="76" height="40" rx="5" fill={PAL.white} />
-      <rect x="28" y="60" width="24" height="28" rx="3" fill={PAL.paperShade} />
-      <rect x="28" y="60" width="24" height="9" rx="3" fill={PAL.red} />
-      <rect x="28" y="65" width="24" height="4" fill={PAL.red} />
-      <circle cx="40" cy="78.5" r="5" fill={PAL.red} />
-      <Digits x={57} y={62} h={11} text="18" color={PAL.ink} width={2.4} />
-      <Digits x={57} y={77} h={11} text="06" color={PAL.ink} width={2.4} />
-      <path d="M78 64V74M78 79V89" stroke="none" />
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Calendar x={16} y={20} w={80} h={84} mark={-1} />
+      <circle cx="64" cy="73" r="10.6" fill="none" stroke={PAL.red} strokeWidth="3.4" />
+      {/* The pen: its tip at the circled day, the body to the bottom right */}
+      <g transform="translate(73 82) rotate(135)">
+        <path d="M0 0L-4.4 -9H4.4Z" fill={PAL.steel} />
+        <circle cx="0" cy="-0.6" r="1.3" fill={PAL.ink} />
+        <rect x="-4.6" y="-42" width="9.2" height="34" rx="1.4" fill={PAL.sky} />
+        <rect x="1.6" y="-42" width="3" height="34" fill={PAL.skyShade} />
+        <rect x="-5" y="-49" width="10" height="9" rx="1.6" fill={PAL.skyShade} />
+        <rect x="-1.3" y="-47" width="2.6" height="20" rx="1" fill={PAL.slate} />
+      </g>
     </g>
   ),
+
+
 
   // "de rekening": the bill — the restaurant bill in its folder: a receipt with the dishes and
   // the total in euros, on a small plate with a mint
