@@ -160,19 +160,18 @@ export default {
       <rect x="20" y="88" width="60" height="6" rx="1.6" fill={PAL.clayShade} />
       <Rivet x={34} y={85} />
       <Rivet x={66} y={85} />
-      <Pencil tip={[43, 34]} ang={-58} len={50} />
+      <Pencil tip={[43, 46]} ang={-58} len={42} />
     </g>
   ),
 
   // "de verstekhaak": the mitre square (round 8, 5 December 2026) — on the same plank: the blue stock
   // lies against the front edge, the steel blade goes off from it slanting at 45 degrees, and a red
-  // pencil has drawn the slanting line along it; a small arc marks the 45 degree angle at the edge.
+  // pencil has drawn the slanting line along it.
   'w.verstekhaak': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <OnPlank />
-      {/* The slanting pencil line and the arc of its angle */}
+      {/* The slanting pencil line */}
       <path d="M74 78L30 34" stroke={PAL.slateDark} strokeWidth="3.4" />
-      <path d="M60 78A14 14 0 0 1 64.1 68.1" fill="none" stroke={PAL.slateDark} strokeWidth="2.4" />
       {/* The blade at 45 degrees, then the stock */}
       <polygon points={pts(bar([62, 86], [20, 44], 13))} fill={PAL.steel} stroke={PAL.slate} strokeWidth="1.6" paintOrder="stroke" />
       <Shine d="M24 44L58 78" width={2.4} />
@@ -180,7 +179,7 @@ export default {
       <rect x="54" y="88" width="54" height="6" rx="1.6" fill={PAL.blueShade} />
       <Rivet x={68} y={85} />
       <Rivet x={96} y={85} />
-      <Pencil tip={[34, 38]} ang={-45} len={50} />
+      <Pencil tip={[44, 48]} ang={-40} len={42} />
     </g>
   ),
 
@@ -197,9 +196,9 @@ export default {
       <g strokeLinejoin="round" strokeLinecap="round">
         <OnPlank />
         {/* The arc arrow between handle and blade, a head at both ends */}
-        <path d={`M${pts([onArc(pivot, 40, -8)])}A40 40 0 0 0 ${pts([onArc(pivot, 40, ang + 10)])}`} fill="none" stroke={PAL.sky} strokeWidth="5" />
-        <polygon points={pts([onArc(pivot, 40, -2), onArc(pivot, 31, -12), onArc(pivot, 49, -12)])} fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" />
-        <polygon points={pts([onArc(pivot, 40, ang + 4), onArc(pivot, 31, ang + 14), onArc(pivot, 49, ang + 14)])} fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" />
+        <path d={`M${pts([onArc(pivot, 52, -16)])}A52 52 0 0 0 ${pts([onArc(pivot, 52, -46)])}`} fill="none" stroke={PAL.sky} strokeWidth="5" />
+        <polygon points={pts([onArc(pivot, 52, -6), onArc(pivot, 43, -17), onArc(pivot, 61, -17)])} fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" />
+        <polygon points={pts([onArc(pivot, 52, -56), onArc(pivot, 43, -45), onArc(pivot, 61, -45)])} fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" />
         <Move kind="turn" turn={44} at={pivot}>
           <polygon points={pts(bar(pivot, end, 13))} fill={PAL.steel} stroke={PAL.slate} strokeWidth="1.6" paintOrder="stroke" />
           <path d={`M${pts([onArc(pivot, 22, ang)])}L${pts([onArc(pivot, 62, ang)])}`} stroke={PAL.slateDark} strokeWidth="4" />

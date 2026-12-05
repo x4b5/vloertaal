@@ -1,25 +1,26 @@
 import type { JSX } from 'react';
-import { Move, PAL, Shade, Shine } from '../kit';
+import { Move, PAL, Shine } from '../kit';
 
 /** The wasp's black, and its lighter top. */
 const BLACK = PAL.slateDark;
 
 export default {
-  // "de sluipwesp": the parasitic wasp — a slender black wasp with clear wings and long antennae,
-  // bending its long abdomen to a small green aphid on a leaf; a green heart says it is a helper.
+  // "de sluipwesp": the parasitic wasp — a big slender black wasp with clear wings and long antennae
+  // bends its long abdomen down and stings its tip into a green aphid on a leaf (it lays its egg in it).
   // On the intro card: the wasp flies in from the top left to the aphid. Once, slowly.
   'w.sluipwesp': () => (
     <g strokeLinejoin="round">
       {/* The leaf under the aphid */}
-      <path d="M54 106C62 86 86 78 110 84C102 102 78 110 54 106Z" fill={PAL.green} />
-      <path d="M56 105C72 96 90 88 108 85" fill="none" stroke={PAL.greenShade} strokeWidth="2" strokeLinecap="round" />
+      <path d="M56 110C66 92 90 86 114 92C106 108 82 114 56 110Z" fill={PAL.green} />
+      <path d="M58 109C74 101 94 95 112 93" fill="none" stroke={PAL.greenShade} strokeWidth="2" strokeLinecap="round" />
       {/* The aphid */}
-      <path d="M80 86L77 80M88 85L89 79M78 98L75 102M88 98L90 102" stroke={PAL.slate} strokeWidth="2" strokeLinecap="round" />
-      <ellipse cx="84" cy="91" rx="11" ry="8" fill={PAL.leaf} />
-      <ellipse cx="82.6" cy="89.6" rx="9" ry="6.2" fill={PAL.lime} />
-      <circle cx="73" cy="92" r="4.6" fill={PAL.lime} />
-      <circle cx="71.6" cy="91" r="1.3" fill={PAL.ink} />
+      <path d="M86 88L82 80M98 87L100 79M86 103L82 107M98 103L101 107" stroke={PAL.slate} strokeWidth="2.4" strokeLinecap="round" />
+      <ellipse cx="93" cy="95" rx="14" ry="10" fill={PAL.leaf} />
+      <ellipse cx="91.4" cy="93.4" rx="11.6" ry="7.8" fill={PAL.lime} />
+      <circle cx="80" cy="96" r="5.6" fill={PAL.lime} />
+      <circle cx="78.4" cy="95" r="1.5" fill={PAL.ink} />
       <Move kind="slow" dx={-34} dy={-26} once>
+      <g transform="translate(86 87) scale(1.16) translate(-72 -82)">
       {/* The wasp's legs */}
       <path
         d="M42 50L32 60L30 70M47 54L44 68L46 78M51 55L58 66L56 76"
@@ -42,12 +43,8 @@ export default {
       <path d="M68 75L72 82" stroke={BLACK} strokeWidth="1.8" strokeLinecap="round" />
       <circle cx="29" cy="39" r="1.6" fill={PAL.white} opacity=".8" />
       <Shine d="M40 43Q43 41 47 42" color={PAL.white} width={2} opacity={0.5} />
+      </g>
       </Move>
-      {/* It helps: a green heart (not a tick, which reads as "the right answer" on an answer card) */}
-      <Shade color={PAL.greenShade} opacity={1} at={[106, 34, 8, 20]}>
-        <path d="M95 44C84 36 80 30 80 25A7.5 7.5 0 0 1 95 22A7.5 7.5 0 0 1 110 25C110 30 106 36 95 44Z" fill={PAL.green} />
-      </Shade>
-      <Shine d="M84.5 24.5Q85.5 20.5 89 20" width={2.4} opacity={0.6} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
