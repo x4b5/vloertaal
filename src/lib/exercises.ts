@@ -1035,7 +1035,7 @@ export function buildRuleLesson(lesson: Lesson, opts: { seed?: number; review?: 
  * - `type`: "type what you hear" is written (keyboard or letter tiles, Settings). In the units
  *   before it (their lessons and mixed reviews) it is "hear and pick the written word" for every
  *   learner: no writing in the first topics (many learners read little).
- * - `front` (stap 3, the second half of the path): "Zet het vooraan". A line met before (this
+ * - `front` (stap 3; from topic 14 on since 5 December 2026): "Zet het vooraan". A line met before (this
  *   lesson's own, else one of an earlier lesson on the path; src/content/patterns.ts) is built
  *   again with its time or place words first ("Morgen verstuur ik de mail."), three words for each
  *   place as usual. It comes after the lesson's own sentences, in the place of the picture choice
@@ -1129,7 +1129,7 @@ export function pastSource(lesson: Lesson, sector?: SectorChoice): { line: Sente
 }
 
 /**
- * Which of the two patterns a lesson of the second half gets: "Zet het vooraan" or "Zeg dat het
+ * Which of the two patterns a lesson from PROGRESSION.front on gets: "Zet het vooraan" or "Zeg dat het
  * klaar is", never both (the lesson stays as long). A lesson whose own line has a done form gets
  * that one; else, when both have a line, the lesson decides (the same lesson, the same choice);
  * else the one that has a line.
@@ -1365,7 +1365,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   // lesson has needs no draw (the same lesson, the same answer).
   const first = !opts.review && !mix;
   const asked = () => new Set(out.flatMap((e) => wordsAsked(e).map((w) => w.id)));
-  // The second half of the path: "Zet het vooraan" or "Zeg dat het klaar is", one of the two.
+  // From PROGRESSION.front on: "Zet het vooraan" or "Zeg dat het klaar is", one of the two.
   const { front, past } = pickPattern(
     lesson,
     later(PROGRESSION.front) && !easy ? frontSource(lesson, opts.sector) : undefined,
@@ -1414,7 +1414,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   const target = hasPicture(d1) || !pictured.length ? d1 : pictured[Math.floor(rng() * pictured.length)];
   // At most three answers on a screen (the "at most 3" rule).
   const picture = readableDutch(target, lesson, rng, Boolean(opts.nonLatin), Boolean(opts.quiet), false);
-  // The second half of the path (PROGRESSION.front): "Zet het vooraan" takes the picture choice's
+  // From PROGRESSION.front on: "Zet het vooraan" takes the picture choice's
   // place, after the sentences. The picture choice is still made (the same draws), so the rest of
   // the lesson stays as it was.
   const pictureChoice = front || past ? undefined : picture;

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, PINCH, SKIN, Shine, type Pt } from './kit';
+import { Arrow, Hand, Move, PAL, PINCH, SKIN, Shine, type Pt } from './kit';
 
 /**
  * Word pictures, group 61 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -47,8 +47,6 @@ const pts = (p: Pt[]) => p.map(([x, y]) => `${Math.round(x * 10) / 10} ${Math.ro
 const dz = (t: number): Pt => [E[0] * t, E[1] * t];
 /** A point in the room (x right, y down, z back) on the picture. */
 const P = (x: number, y: number, z: number): Pt => [x + E[0] * z, y + E[1] * z];
-/** Shift points by a depth offset. */
-const shift = (p: Pt[], d: Pt): Pt[] => p.map(([x, y]) => [x + d[0], y + d[1]] as Pt);
 
 /** A bar from a to b (its centre line), `w` wide, as four corners. */
 const bar = (a: Pt, b: Pt, w: number): Pt[] => {
@@ -58,8 +56,6 @@ const bar = (a: Pt, b: Pt, w: number): Pt[] => {
   return [[a[0] + nx, a[1] + ny], [b[0] + nx, b[1] + ny], [b[0] - nx, b[1] - ny], [a[0] - nx, a[1] - ny]];
 };
 
-/** A rectangle as four corners. */
-const rect = (x: number, y: number, w: number, h: number): Pt[] => [[x, y], [x + w, y], [x + w, y + h], [x, y + h]];
 
 /**
  * A flat convex shape `p` standing up, given thickness `d` (its depth shift): the faces along its
@@ -136,50 +132,86 @@ const onArc = (c: Pt, r: number, deg: number): Pt => [c[0] + r * Math.cos((deg *
 /** The steel faces of a thin blade (front, light top edge, dark side edge). */
 const STEEL = { d: dz(3), front: PAL.steel, top: PAL.mist, side: PAL.slate };
 
+/** The plank the three squares are used on, seen from above: its light top and its front edge (at y 78). */
+const OnPlank = () => (
+  <g>
+    <rect x="9" y="30" width="108" height="62" rx="2" fill="#000" opacity=".12" />
+    <rect x="4" y="24" width="112" height="56" rx="1.5" fill={WOOD_LIGHT} />
+    <rect x="4" y="78" width="112" height="10" rx="1.5" fill={PAL.card} />
+    <path className="pic-fine" d="M10 40H40M60 52H110M14 64H50" stroke={PAL.card} strokeWidth="1.4" opacity=".7" />
+  </g>
+);
+
 export default {
-  // "de winkelhaak": the try square — a short thick reddish-wood stock standing up on the left, a
-  // long narrow steel blade straight out from its top to the right: a clean ┌.
+  // "de winkelhaak": the try square (round 8, 5 December 2026) — at work on a plank seen from above:
+  // the reddish-wood stock lies against the plank's front edge, the steel blade goes straight across
+  // the plank, and a red pencil has drawn a dark line along it, square to the edge: a small square
+  // mark sits in the corner between line and edge. Before, the square alone: two blocks in a corner.
   'w.winkelhaak': () => (
-    <g>
-      <Extrude p={shift(rect(30, 40, 76, 13), dz(2))} {...STEEL} />
-      <Shine d="M42 44.5H98" width={2.6} />
-      <Extrude p={rect(14, 40, 20, 52)} d={dz(7)} front={PAL.clayShade} top={PAL.clay} side={CLAY_DARK} />
-      <Shine d="M19 50V80" color={PAL.clay} width={3} opacity={0.9} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <OnPlank />
+      {/* The pencil line along the blade, and the square mark in its corner */}
+      <path d="M43 78V30" stroke={PAL.slateDark} strokeWidth="3.4" />
+      <path d="M43 68H53V78" fill="none" stroke={PAL.slateDark} strokeWidth="2.4" />
+      {/* The steel blade across the plank, then the stock against the edge */}
+      <rect x="28" y="14" width="13" height="72" rx="1.4" fill={PAL.steel} stroke={PAL.slate} strokeWidth="1.6" paintOrder="stroke" />
+      <Shine d="M31 20V76" width={2.4} />
+      <rect x="20" y="78" width="60" height="16" rx="2" fill={PAL.clay} stroke={CLAY_DARK} strokeWidth="2" paintOrder="stroke" />
+      <rect x="20" y="88" width="60" height="6" rx="1.6" fill={PAL.clayShade} />
+      <Rivet x={34} y={85} />
+      <Rivet x={66} y={85} />
+      <Pencil tip={[43, 34]} ang={-58} len={50} />
     </g>
   ),
 
-  // "de verstekhaak": the mitre square — a long steel blade lying level on top, a narrower blue
-  // stock hanging under its left part, slanting down to the right at 45 degrees: a ‾\ (a 7).
+  // "de verstekhaak": the mitre square (round 8, 5 December 2026) — on the same plank: the blue stock
+  // lies against the front edge, the steel blade goes off from it slanting at 45 degrees, and a red
+  // pencil has drawn the slanting line along it; a small arc marks the 45 degree angle at the edge.
   'w.verstekhaak': () => (
-    <g>
-      <Extrude p={bar([36, 45], [82, 91], 13)} d={dz(6)} front={PAL.blue} top={PAL.blueLight} side={PAL.blueShade} />
-      <Shine d="M42 57L70 85" color={PAL.blueLight} width={2.6} opacity={0.9} />
-      <Extrude p={rect(12, 37, 92, 13)} {...STEEL} />
-      <Shine d="M18 41.5H98" width={2.6} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <OnPlank />
+      {/* The slanting pencil line and the arc of its angle */}
+      <path d="M74 78L30 34" stroke={PAL.slateDark} strokeWidth="3.4" />
+      <path d="M60 78A14 14 0 0 1 64.1 68.1" fill="none" stroke={PAL.slateDark} strokeWidth="2.4" />
+      {/* The blade at 45 degrees, then the stock */}
+      <polygon points={pts(bar([62, 86], [20, 44], 13))} fill={PAL.steel} stroke={PAL.slate} strokeWidth="1.6" paintOrder="stroke" />
+      <Shine d="M24 44L58 78" width={2.4} />
+      <rect x="54" y="78" width="54" height="16" rx="2" fill={PAL.blue} stroke={PAL.blueShade} strokeWidth="2" paintOrder="stroke" />
+      <rect x="54" y="88" width="54" height="6" rx="1.6" fill={PAL.blueShade} />
+      <Rivet x={68} y={85} />
+      <Rivet x={96} y={85} />
+      <Pencil tip={[34, 38]} ang={-45} len={50} />
     </g>
   ),
 
-  // "de zwaaihaak": the sliding bevel — a short orange handle, a long slotted steel blade swung
-  // open to an odd angle from a big brass knob at the handle's end (a V): you set it and lock it.
+  // "de zwaaihaak": the sliding bevel (round 8, 5 December 2026) — on the same plank: the orange
+  // handle lies against the front edge, the slotted steel blade stands open from its end at an odd
+  // angle, held by a big brass wing nut; a two-headed arc arrow between handle and blade: you set the
+  // angle you want. No pencil: the tool you set, not the line.
+  // On the intro card the blade swings open round the wing nut to its angle.
   'w.zwaaihaak': () => {
-    const pivot: Pt = [28, 90];
-    const ang = -58;
-    const end = onArc(pivot, 84, ang);
+    const pivot: Pt = [26, 86];
+    const ang = -62;
+    const end = onArc(pivot, 76, ang);
     return (
-      <g>
-        {/* On the intro card the blade swings open round the knob to its angle */}
+      <g strokeLinejoin="round" strokeLinecap="round">
+        <OnPlank />
+        {/* The arc arrow between handle and blade, a head at both ends */}
+        <path d={`M${pts([onArc(pivot, 40, -8)])}A40 40 0 0 0 ${pts([onArc(pivot, 40, ang + 10)])}`} fill="none" stroke={PAL.sky} strokeWidth="5" />
+        <polygon points={pts([onArc(pivot, 40, -2), onArc(pivot, 31, -12), onArc(pivot, 49, -12)])} fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" />
+        <polygon points={pts([onArc(pivot, 40, ang + 4), onArc(pivot, 31, ang + 14), onArc(pivot, 49, ang + 14)])} fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" />
         <Move kind="turn" turn={44} at={pivot}>
-        <Extrude p={bar(pivot, end, 14)} {...STEEL} />
-        <path d={`M${pts([onArc(pivot, 20, ang)])}L${pts([onArc(pivot, 66, ang)])}`} stroke={PAL.slateDark} strokeWidth="4.4" strokeLinecap="round" />
-        <Shine d={`M${pts([onArc([pivot[0] - 4.8, pivot[1] - 3], 28, ang)])}L${pts([onArc([pivot[0] - 4.8, pivot[1] - 3], 76, ang)])}`} width={2.4} />
+          <polygon points={pts(bar(pivot, end, 13))} fill={PAL.steel} stroke={PAL.slate} strokeWidth="1.6" paintOrder="stroke" />
+          <path d={`M${pts([onArc(pivot, 22, ang)])}L${pts([onArc(pivot, 62, ang)])}`} stroke={PAL.slateDark} strokeWidth="4" />
         </Move>
-        {/* The short handle */}
-        <Extrude p={bar([pivot[0] - 4, pivot[1]], [98, pivot[1]], 16)} d={dz(6)} front={PAL.orange} top={PAL.orangeLight} side={PAL.orangeShade} />
-        <path d={`M${pivot[0] + 16} ${pivot[1]}H92`} stroke={PAL.orangeShade} strokeWidth="3" strokeLinecap="round" />
-        {/* The brass knob that locks the angle */}
-        <circle cx={pivot[0]} cy={pivot[1]} r="9" fill={PAL.yellowShade} />
-        <circle cx={pivot[0] - 1.2} cy={pivot[1] - 1.2} r="6.4" fill={PAL.yellow} />
-        <path d={`M${pivot[0] - 4.6} ${pivot[1] + 2.2}L${pivot[0] + 2.2} ${pivot[1] - 4.6}`} stroke={PAL.yellowShade} strokeWidth="2.4" strokeLinecap="round" />
+        {/* The handle against the edge */}
+        <rect x="18" y="78" width="88" height="16" rx="2" fill={PAL.orange} stroke={PAL.orangeShade} strokeWidth="2" paintOrder="stroke" />
+        <rect x="18" y="88" width="88" height="6" rx="1.6" fill={PAL.orangeShade} />
+        {/* The big brass wing nut that locks the angle */}
+        <path d={`M${pivot[0] - 3} ${pivot[1] - 2}Q${pivot[0] - 18} ${pivot[1] - 14} ${pivot[0] - 16} ${pivot[1] + 2}Q${pivot[0] - 14} ${pivot[1] + 10} ${pivot[0] - 3} ${pivot[1] + 4}Z`} fill={PAL.yellowShade} />
+        <path d={`M${pivot[0] + 3} ${pivot[1] - 2}Q${pivot[0] + 18} ${pivot[1] - 14} ${pivot[0] + 16} ${pivot[1] + 2}Q${pivot[0] + 14} ${pivot[1] + 10} ${pivot[0] + 3} ${pivot[1] + 4}Z`} fill={PAL.yellow} />
+        <circle cx={pivot[0]} cy={pivot[1]} r="6.4" fill={PAL.yellowShade} />
+        <circle cx={pivot[0] - 1} cy={pivot[1] - 1} r="4.2" fill={PAL.yellow} />
       </g>
     );
   },
@@ -189,6 +221,7 @@ export default {
   // the back of the plank to past its front edge, through a wide block (the fence) that rests against
   // the plank's front edge, a brass screw that locks it. The dark line the stick's steel pin has
   // scratched runs along the plank, parallel to the edge, from the left end to the pin.
+  // An arrow over the plank shows the way it goes (round 8, 5 December 2026: the line it leaves must read).
   // On the intro card: the gauge slides along the plank from the left, scratching its line.
   'w.kruishout': () => {
     const gx = 76;
@@ -203,8 +236,10 @@ export default {
         <path className="pic-fine" d="M16 58H60M30 68H98M22 40.5H52" stroke={PAL.card} strokeWidth="1.4" strokeLinecap="round" opacity=".7" />
         {/* The scratched line, from the plank's left end up to the pin */}
         <Move kind="grow" grow={0.25}>
-          <path d={`M14 ${line}H${gx}`} stroke={PAL.slateDark} strokeWidth="3.6" strokeLinecap="round" />
+          <path d={`M14 ${line}H${gx}`} stroke={PAL.ink} strokeWidth="4.2" strokeLinecap="round" />
         </Move>
+        {/* The way it goes: along the edge, to the right */}
+        <Arrow from={[14, 22]} to={[72, 22]} color={PAL.sky} width={6} head={11} />
         <Move kind="from" dx={-30}>
           {/* The stick: lying on the plank from just behind the line to past the front edge */}
           <rect x={gx - 6} y="38" width="12" height="70" rx="1.5" fill={PAL.woodShade} stroke={PAL.brown} strokeWidth="1.6" paintOrder="stroke" />

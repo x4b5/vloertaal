@@ -241,21 +241,25 @@ export default {
     </g>
   ),
 
-  // "naast": next to — a grey locker and a blue bin side by side on the floor; an arrow down to
-  // the bin: the one next to the locker.
+  // "naast": next to (round 8, 5 December 2026) — a wooden shelf with two things side by side on it:
+  // a cardboard box on the left and, right next to it, a blue crate; a big arrow comes down onto the
+  // crate: the place next to the box. Before, a locker with an arrow into a bin: it read as "throw away".
   'w.naast': () => (
-    <g>
-      <Ground cx={58} cy={105} rx={48} ry={4} />
-      <Shade color={PAL.steel} opacity={1} at={[62, 60, 12, 60]}>
-        <rect x="18" y="14" width="40" height="90" rx="3" fill={PAL.mist} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The shelf: two uprights and the board */}
+      <rect x="6" y="20" width="5" height="86" rx="1" fill={PAL.steelDark} />
+      <rect x="109" y="20" width="5" height="86" rx="1" fill={PAL.steelDark} />
+      <rect x="4" y="88" width="112" height="7" rx="1.6" fill={PAL.wood} />
+      <rect x="4" y="93" width="112" height="2.4" fill={PAL.woodShade} />
+      {/* The box on the left */}
+      <Box x={14} y={52} w={40} h={36} depth={12} />
+      {/* The blue crate right next to it */}
+      <Shade color={PAL.blueShade} opacity={1} at={[98, 70, 10, 36]}>
+        <rect x="58" y="58" width="42" height="30" rx="2" fill={PAL.blue} />
       </Shade>
-      <path d="M24 24H40M24 30H40" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
-      <rect x="42" y="54" width="5" height="12" rx="2" fill={PAL.slate} />
-      <Shade color={PAL.blueShade} opacity={1} at={[102, 84, 12, 30]}>
-        <path d="M64 66H100L96 104H68Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="2" strokeLinejoin="round" />
-      </Shade>
-      <rect x="61" y="61" width="42" height="8" rx="3" fill={PAL.blueShade} />
-      <Arrow from={[82, 14]} to={[82, 50]} color={PAL.sky} width={9} head={14} />
+      <rect x="58" y="58" width="42" height="5" rx="1.6" fill={PAL.blueLight} />
+      <rect x="70" y="67" width="18" height="6" rx="2" fill={PAL.blueShade} />
+      <Arrow from={[79, 6]} to={[79, 50]} color={PAL.sky} width={9} head={15} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

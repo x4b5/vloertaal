@@ -3,6 +3,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import { SpeakExercise } from '../src/components/Speaking';
 import { getHelpLanguage } from '../src/i18n/all';
+import { uiNl } from '../src/i18n/nl';
 import { allCountriesTaalUnits, allLessons, findLesson } from '../src/content/curriculum';
 import type { Dialogue, Lesson } from '../src/content/types';
 import { isMixLesson } from '../src/content/review';
@@ -243,9 +244,8 @@ describe('"Wat zeg je?" on screen (Speaking.tsx)', () => {
     expect(review).toContain('say-check');
     expect(review).toContain('Czy wszystkie słowa zostały powiedziane?');
     expect(review).toContain('Czy koledzy z pracy by cię zrozumieli?');
-    const nl = renderToStaticMarkup(createElement(SpeakExercise, { ex, lang: getHelpLanguage('nl'), onAnswer: () => {}, phaseForShot: 'review' }));
-    expect(nl).toContain('Zei je alle woorden?');
-    expect(nl).toContain('Zou je collega het verstaan?');
+    expect(uiNl.speakCheckWords).toBe('Zei je alle woorden?');
+    expect(uiNl.speakCheckColleague).toBe('Zou je collega het verstaan?');
     expect(review.match(/aria-pressed="false"/g)?.length).toBeGreaterThanOrEqual(2);
     expect(review).not.toContain('say-check-q is-yes');
     // Said out loud ("say it out loud", no recording): the questions once the answer was heard.

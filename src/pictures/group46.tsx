@@ -304,7 +304,7 @@ export default {
   // it read as "do not touch".
   // On the intro card the tin slides down into the pocket, once and slowly (it happens once).
   'w.stelen': () => {
-    const thief = <Figure who="stranger" x={72} y={105} s={0.98} step={0.15} left expr="neutral" gaze={[-1, 0]} far={[[-12, -60], [-11, -56]]} />;
+    const thief = <Figure who="stranger" x={70} y={112} s={1.14} step={0.15} left expr="neutral" gaze={[-1, 0]} far={[[-12, -60], [-11, -56]]} />;
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
@@ -327,10 +327,10 @@ export default {
         {thief}
         {/* The tin going into his pocket, the pocket's flap over it */}
         <Move kind="from" dy={-16} once>
-          <Tin x={75} y={53} w={11} h={16} />
-          <Hand pose="grip" x={80.5} y={50} rotate={180} scale={0.42} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={18} />
+          <Tin x={72} y={55} w={13} h={18} />
+          <Hand pose="grip" x={78.5} y={45} rotate={180} scale={0.44} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={18} />
         </Move>
-        <rect x="72" y="64" width="16" height="9" rx="1.6" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
+        <rect x="70" y="67" width="17" height="10" rx="1.6" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
       </g>
     );
   },

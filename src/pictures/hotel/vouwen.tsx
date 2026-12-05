@@ -1,43 +1,32 @@
 import type { JSX } from 'react';
-import { CurveArrow, PAL, Shade } from '../kit';
-
-/** A folded towel on the stack, seen from the front: white, its rounded fold on the left, a blue stripe. */
-const folded = (x: number, y: number) => (
-  <g>
-    <path d={`M${x + 3} ${y}H${x + 30}Q${x + 32} ${y} ${x + 32} ${y + 2}V${y + 8}Q${x + 32} ${y + 10} ${x + 30} ${y + 10}H${x + 3}Q${x} ${y + 10} ${x} ${y + 5}Q${x} ${y} ${x + 3} ${y}Z`} fill={PAL.paper} />
-    <path d={`M${x + 22} ${y}H${x + 30}Q${x + 32} ${y} ${x + 32} ${y + 2}V${y + 8}Q${x + 32} ${y + 10} ${x + 30} ${y + 10}H${x + 22}Z`} fill={PAL.paperShade} />
-    <path d={`M${x + 25} ${y + 1.4}V${y + 8.6}`} stroke={PAL.sky} strokeWidth="2.4" />
-    <path d={`M${x + 3} ${y + 5}H${x + 20}`} stroke={PAL.mist} strokeWidth="1.3" />
-  </g>
-);
+import { CurveArrow, Hand, PAL, SKIN, Shade } from '../kit';
 
 export default {
-  // "vouwen": to fold — a white towel with blue stripes lies on a table. Its left half lies flat; the
-  // right half is lifted at the middle and comes over onto it (we see its grey underside), and a big
-  // curved arrow shows the fold. On the right, the result: a neat stack of folded towels.
+  // "vouwen": to fold — a white towel with blue stripes on a table, seen from above. Two hands hold the
+  // corners of its right half and lay it over onto the left half: we see the lifted half's grey underside
+  // coming over, and a dashed line on the table where it lay. The crease runs down the middle.
   'w.vouwen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The table top, seen a little from above, and its front edge */}
-      <path d="M4 104L12 74H108L116 104Z" fill={PAL.wood} />
-      <path d="M100 74H108L116 104H106Z" fill={PAL.woodShade} opacity=".5" />
-      <path d="M4 104H116V109H4Z" fill={PAL.woodShade} />
-      {/* The flat left half of the towel, its stripes near the end, a depth edge */}
-      <path d="M8 99L15 78H48L46 99Z" fill={PAL.paperShade} transform="translate(0 2.4)" />
-      <path d="M8 99L15 78H48L46 99Z" fill={PAL.paper} />
-      <path d="M17 99L23 78M23 99L28.6 78" stroke={PAL.sky} strokeWidth="2.6" />
-      {/* Where the right half lay: a dashed outline on the table */}
-      <path d="M46 99H76L75 78H48" fill="none" stroke={PAL.cardLight} strokeWidth="2" strokeDasharray="3 4" />
-      {/* The right half, lifted from the fold and coming over to the left: its underside */}
-      <Shade color={PAL.mist} opacity={1} at={[56, 70, 12, 40]}>
-        <path d="M46 99L48 78Q48 50 30 40L22 58Q42 64 46 99Z" fill={PAL.paperShade} />
+      {/* The table */}
+      <rect x="6" y="14" width="108" height="92" rx="2" fill={PAL.wood} />
+      {/* Where the right half lay */}
+      <rect x="62" y="26" width="42" height="68" rx="1.5" fill="none" stroke={PAL.cardLight} strokeWidth="2" strokeDasharray="3 4" />
+      {/* The flat left half, its stripes near the end */}
+      <rect x="18" y="28" width="44" height="66" rx="1.5" fill={PAL.paperShade} transform="translate(0 2.4)" />
+      <rect x="18" y="26" width="44" height="68" rx="1.5" fill={PAL.white} />
+      <path d="M25 27V93M31 27V93" stroke={PAL.sky} strokeWidth="2.6" />
+      {/* The lifted half's shadow on the flat half */}
+      <path d="M36 26H30V94H36Z" fill={PAL.line} opacity=".5" />
+      {/* The right half, lifted at its far edge and coming over: its underside, the crease at the middle */}
+      <Shade color={PAL.mist} opacity={1} at={[62, 60, 10, 70]}>
+        <path d="M62 26Q50 22 36 18V102Q50 98 62 94Z" fill={PAL.paperShade} />
       </Shade>
-      <path d="M31 42.4L24.6 56.6M35.6 45L29.6 59" stroke={PAL.sky} strokeWidth="2.4" opacity=".75" />
-      {/* The fold */}
-      <CurveArrow from={[66, 70]} to={[16, 36]} bend={-24} color={PAL.sky} width={5.4} head={10} />
-      {/* The result: three folded towels on a stack */}
-      {folded(79, 84)}
-      {folded(79, 73)}
-      {folded(79, 62)}
+      <path d="M42 20.4V99.6M47.6 22V98" stroke={PAL.sky} strokeWidth="2.4" opacity=".6" />
+      <path d="M62 24V96" stroke={PAL.steel} strokeWidth="2" />
+      <CurveArrow from={[98, 62]} to={[72, 62]} bend={-16} color={PAL.sky} width={5.4} head={10} />
+      {/* The two hands holding the corners */}
+      <Hand pose="pinch" x={58.2} y={23.4} rotate={-90} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={40} />
+      <Hand pose="pinch" x={58.2} y={96.6} rotate={-90} mirror scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={40} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

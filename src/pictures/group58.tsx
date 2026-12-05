@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shade, Shine } from './kit';
+import { GRIP, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 58 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -183,29 +183,38 @@ export default {
     </g>
   ),
 
-  // "het voegijzer": the jointer, to smooth the joints between bricks — at work: a wooden handle at
-  // the top left, a Z-shaped neck, a long thin rod with a round end pressed into a wall's grey joint.
+  // "het voegijzer": the jointer, to smooth the joints between bricks (round 8, 5 December 2026) —
+  // a wall of red bricks across the card; a hand in a work sleeve holds the jointer by its wooden
+  // handle and draws its steel rod along the joint to the right: behind it (left) the joint is smooth,
+  // light and shining, ahead of it (right) still rough, bumpy mortar. Before, the bent iron alone
+  // over a few bricks: it read as a hook.
   // On the intro card the jointer is drawn along the joint to the right (smoothing it).
   'w.voegijzer': () => (
-    <g>
-      <Ground cx={78} cy={106} rx={32} ry={3.5} />
-      {/* A small piece of wall at the bottom right: two rows of bricks and the grey joint between */}
-      <rect x="62" y="80" width="48" height="24" rx="2" fill={PAL.line} />
-      {[[62, 80, 22], [88, 80, 22], [62, 94, 10], [76, 94, 22], [102, 94, 8]].map(([x, y, w]) => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The wall: mortar behind, three courses of bricks */}
+      <rect x="2" y="50" width="116" height="58" fill={PAL.line} />
+      {[[2, 52, 26], [30, 52, 30], [62, 52, 30], [94, 52, 24], [2, 80, 12], [16, 80, 30], [48, 80, 30], [80, 80, 30], [112, 80, 6]].map(([x, y, w]) => (
         <g key={`${x}-${y}`}>
-          <rect x={x} y={y} width={w} height={10} rx={1.5} fill={PAL.clayShade} />
-          <rect x={x} y={y} width={w} height={8} rx={1.5} fill={PAL.clay} />
+          <rect x={x} y={y} width={w} height={22} rx={1.5} fill={PAL.clayShade} />
+          <rect x={x} y={y} width={w} height={19} rx={1.5} fill={PAL.clay} />
         </g>
       ))}
-      {/* The jointer, big: a wooden handle at the top left, a Z-shaped steel neck, a long steel rod
-          running down into the joint */}
+      {/* The bed joint: smooth behind the jointer, rough ahead of it */}
+      <rect x="2" y="74" width="62" height="6" fill={PAL.mist} />
+      <path d="M4 76.4H60" stroke={PAL.white} strokeWidth="1.8" />
+      <path d="M64 74Q68 71 72 74Q76 78 80 73Q85 71 88 75Q92 79 96 73Q100 71 104 75Q108 78 112 73Q116 71 118 74V81H64Z" fill={PAL.steel} />
+      <g fill={PAL.steelDark}>
+        <circle cx="74" cy="78" r="1.6" />
+        <circle cx="92" cy="77" r="1.4" />
+        <circle cx="106" cy="79" r="1.6" />
+      </g>
+      {/* The jointer and the hand that draws it */}
       <Move kind="from" dx={-24}>
-        {line('M30 92L106 92', '#000', 8, { opacity: 0.18 })}
-        {line('M28 88.5H105', PAL.slate, 9)}
-        {line('M30 86.5H103', PAL.mist, 4)}
-        {line('M30 40H36Q42 40 43 46L44 80Q44.5 88.5 32 88.5', PAL.slate, 7)}
-        {handle(10, 40, 34, 40, 19)}
-        {line('M31 40H38', PAL.steel, 19.5, { cap: 'butt' })}
+        {line('M38 77H66', PAL.slate, 7)}
+        {line('M39 76H64', PAL.mist, 2.6)}
+        {line('M64 77Q70 77 68 66L64 44', PAL.slate, 5)}
+        {handle(40, 40, 70, 40, 12)}
+        <Hand pose="grip" x={55} y={40 + GRIP[1] * 0.74} rotate={180} scale={0.74} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={36} />
       </Move>
     </g>
   ),
