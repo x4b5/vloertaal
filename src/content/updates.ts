@@ -17,6 +17,14 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-05',
+    items: [
+      'Met grote of extra grote tekst op een smalle telefoon breekt een Nederlands woord niet meer midden in de letters af. De spreekballon en de chat staan dan onder de collega, over de hele breedte. Nagemeten met alle woorden en zinnen van de cursus.',
+      'Lange woorden in de hulptaal, zoals Duitse samenstellingen, breken op de antwoordknoppen af met een streepje bij een lettergreep ("Bewerbungs-schreiben"). Het regeltje onder het stempel "Straks weer" loopt niet meer over de woorden heen.',
+      'De lessen "Je laatste werkdag", "Laat het zien met een foto" en de twee nieuwe lessen met gezegden zijn nagelezen, met de vertalingen. Bijvoorbeeld: "de klok rond werken" (in plaats van alleen "de klok rond") en een tip over de vrachtbrief bij een kapotte levering.',
+    ],
+  },
+  {
     date: '2026-12-04',
     items: [
       'Op een smalle telefoon breekt een woord in de spreekballon niet meer midden in de letters af ("verdwaal-d"). De collega naast de ballon is daar iets kleiner, en lange woorden breken netjes op hun naad ("schoonmaak-kar"). Nagemeten met alle woorden van de cursus op telefoons van 320 tot 412 pixels breed.',
