@@ -953,7 +953,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .choices-rows .choice-label { font-size: var(--fs-answer); line-height: 1.25; min-width: 0; }
 .choices-rows .choice-label .bi-help { --help-size: 0.85em; margin-top: 2px; }
 /* Long help-language words (German compounds) break with a hyphen on narrow phones, not anywhere. */
-.choice-label > :is(.bi-en, .bi-help) { hyphens: auto; -webkit-hyphens: auto; }
+.choice-label > :is(.bi-en, .bi-help) { hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 4 4; }
 .choice-nl { font-size: var(--fs-answer); min-width: 0; overflow-wrap: anywhere; }
 /* "Which one is …?" without pictures: Dutch words on text cards. */
 .choices-words .choice-nl { font-size: var(--fs-answer); font-weight: 600; }
@@ -3290,6 +3290,20 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   padding: 1px 4px; border-radius: 6px; background: var(--red-bg); line-height: 1.1;
 }
 .choices-pics .choice:has(> .stamp-wrong) svg.pic-emoji { width: min(84px, 56%); }
+/* A row card: the line under the ring may not run into the words either (German "Kommt später
+   wieder" at 320 px), so it also wraps within the room kept free for the stamp. */
+.choices:not(.choices-pics) .stamp.stamp-wrong .stamp-sub {
+  width: max-content; min-width: 0; max-width: 76px; white-space: normal; line-height: 1.1;
+}
+/* On a narrow phone the words next to the stamp had about 68 px, and "de handschoenen" broke inside
+   the word: a smaller picture and gap on the wrong row give them about 24 px more. */
+@media (max-width: 360px) {
+  .choices:not(.choices-pics) .choice:has(> .stamp-wrong) { column-gap: 8px; gap: 8px; }
+  .choices:not(.choices-pics) .choice:has(> .stamp-wrong) .choice-pic { width: 36px; height: 36px; }
+}
+@media (max-width: 340px) {
+  .player-body .choices-rows .choice:has(> .stamp-wrong) .choice-label.bi-swap > .bi-en { font-size: 1rem; hyphenate-limit-chars: 8 3 3; }
+}
 .choices:not(.choices-pics) .stamp.stamp-wrong { width: 50px; height: 50px; margin-top: -33px; inset-inline-end: 10px; }
 .choices:not(.choices-pics) .choice-wrap .choice:has(> .stamp-wrong) { padding-inline-end: 84px; }
 .choices:not(.choices-pics) .choice:has(> .stamp-wrong) { padding-inline-end: 84px; }
@@ -4247,7 +4261,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
    (help LARGE): at least 17 px, and more for the Ethiopic, Arabic and Persian scripts, which
    read small at the same size. Long meanings wrap inside the card (never out of it). */
 .player-body :is(.match-cards .match-en, .choices-rows .choice) .choice-label.bi-swap > .bi-en {
-  font-size: var(--fs-answer); line-height: 1.22; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto;
+  font-size: var(--fs-answer); line-height: 1.22; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 4 4;
 }
 .player-body :is(.match-cards .match-en, .choices-rows .choice) .choice-label.bi-swap > .bi-en:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) {
   font-size: calc(var(--fs-answer) + 0.125rem); line-height: 1.3;
@@ -4428,7 +4442,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 .player-foot .feedback-pair > .pair-gloss,
 .player-foot .feedback-why > .bi-help:not([lang='en']) {
   --help-size: max(17px, 1rem);
-  font-size: max(17px, 1.06rem); line-height: 1.25; overflow-wrap: break-word; hyphens: manual;
+  font-size: max(17px, 1.06rem); line-height: 1.25; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 10 4 4;
 }
 .player-body .choice .choice-gloss.bi-swap > .bi-en:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']),
 .player-body .chat-hint .bi-swap > .bi-en:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']),
