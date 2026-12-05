@@ -104,6 +104,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.shortlong': L('A', '-', 'klankkaarten a en aa: dezelfde klinkers'),
     'l.roundsounds': L('A', '-', 'klankkaarten uu en oe: dezelfde klinkers'),
     'l.pbgk': L('A', '-'),
+    'l.vowels': L('A', '-', 'in Vlaanderen zegt men vaker "de wortel" dan "de peen" (nakijken door een Vlaamse NT2-docent)'),
   } },
   'u.teamwork': { kind: 'B', lessons: {
     'l.speakup': L('A', 'B', '"Dutch colleagues prefer to hear it directly": in Vlaanderen vaker voorzichtig'),

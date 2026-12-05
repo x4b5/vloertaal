@@ -36,7 +36,7 @@ const lesson = (slug: string, title: string, pairs: PairRow[], sentences: Pair[]
   dialogues: [chat(line(`c.${slug}.q`, ...q), line(`c.${slug}.a`, ...a))],
 });
 
-/** The unit's three lessons (the course adds its "Mixed review" to the unit itself, src/content/review.ts). */
+/** The unit's four lessons (the course adds its "Mixed review" to the unit itself, src/content/review.ts). */
 export const soundLessons: Lesson[] = [
   lesson(
     'shortlong',
@@ -84,6 +84,24 @@ export const soundLessons: Lesson[] = [
       ['Je doet het goed!', 'You are doing it well!'],
     ],
     [['Hoe gaat het?', 'How are you?'], ['Goed, maar ik heb het koud.', 'Good, but I am cold.']],
+  ),
+  // The fourth lesson (5 December 2026, the owner's request: topics with too few lessons). Short or
+  // long i, o and e: vis – vies, rok – rook, pen – peen. The cards of "Hoe zeg je het?" for i and
+  // ie open it (src/content/klankMond.ts); o, oo, e and ee are in Hulp.
+  lesson(
+    'vowels',
+    'i or ie, o or oo, e or ee',
+    [
+      [['vis', 'de vis', 'the fish', '🐟'], ['vies', 'vies', 'dirty', '🧽']],
+      [['rok', 'de rok', 'the skirt', '👗'], ['rook', 'de rook', 'the smoke', '💨']],
+      [['pen', 'de pen', 'the pen', '🖊️'], ['peen', 'de peen', 'the carrot', '🥕']],
+    ],
+    [
+      ['Was je handen. Ze zijn vies.', 'Wash your hands. They are dirty.'],
+      ['Ik zie rook bij de machine.', 'I see smoke near the machine.'],
+      ['Heb je een pen voor mij?', 'Do you have a pen for me?'],
+    ],
+    [['Wat eten we vandaag?', 'What are we eating today?'], ['Vis met peen en aardappels.', 'Fish with carrots and potatoes.']],
   ),
 ];
 

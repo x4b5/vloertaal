@@ -2739,6 +2739,8 @@ describe('pocket card phrases', () => {
       'Houd de nooduitgang altijd vrij.',
       'De bungalow moet om tien uur leeg zijn.',
       'Kom maar mee naar het ontmoetingspunt.',
+      // The fourth lesson of "Klanken" (l.vowels, 5 December 2026):
+      'Was je handen. Ze zijn vies.',
     ]);
     for (const unit of [...units, ...allRegionUnits('taal')]) for (const p of pocketPhrases(unit)) if (!pending.has(p.nl)) expect(said.has(p.nl), `${unit.id} ${p.nl}`).toBe(true);
   });

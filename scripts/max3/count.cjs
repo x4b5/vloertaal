@@ -509,8 +509,8 @@ function defineStates(LANG) {
   add('lesson:sounds-klank-oe', shot('lesson&lesson=l.roundsounds&at=1'), null, { expect: '.klank-step .klank-play' });
   add('lesson:sounds-klank-played', shot('lesson&lesson=l.shortlong&at=0'), async (p) => { await tap(p, '.klank-play'); await settle(p, 600); }, { expect: '.klank-step .klank-speed' });
   add('lesson:sounds-intro', shot('lesson&lesson=l.shortlong&at=2'));
-  // Every step of the three Klanken lessons (seed 1), the sound cards included.
-  for (const lesson of ['shortlong', 'roundsounds', 'pbgk']) {
+  // Every step of the four Klanken lessons (seed 1), the sound cards included (l.vowels: 5 December 2026).
+  for (const lesson of ['shortlong', 'roundsounds', 'pbgk', 'vowels']) {
     for (let at = 0; at < 22; at++) add(`lesson:klanken-${lesson}-${at}`, shot(`lesson&lesson=l.${lesson}&at=${at}`));
   }
   // "Een ongeluk melden" (l.accident, seed 1): a word card, the abstract word "gebeuren", the tip

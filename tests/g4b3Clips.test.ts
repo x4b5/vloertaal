@@ -3097,6 +3097,17 @@ const PENDING_RECORDING = new Set<string>([
   'omvallen',
   'Dit is te zwaar voor mij alleen. Wie helpt even?',
   'Waar kan ik een bijna-ongeluk melden?',
+  // The fourth lesson of "Klanken" (l.vowels, 5 December 2026):
+  'Was je handen. Ze zijn vies.',
+  'Ik zie rook bij de machine.',
+  'Heb je een pen voor mij?',
+  'Wat eten we vandaag?',
+  'Vis met peen en aardappels.',
+  'de vis',
+  'vies',
+  'de rok',
+  'de pen',
+  'de peen',
 ]);
 
 describe('recorded clips (G4 b3)', () => {

@@ -20,6 +20,7 @@ export const UPDATES: Update[] = [
     date: '2026-12-05',
     items: [
       'Veiligheid heeft twee nieuwe lessen. "Veilig tillen": door je knieën buigen, de doos dichtbij je lichaam, en samen tillen als iets te zwaar is. "Waarschuwen en melden": een collega waarschuwen voor een snoer of een plas, en een bijna-ongeluk melden. Met een tip bij elke les, in alle hulptalen.',
+      'Klanken heeft een vierde les: "i of ie, o of oo, e of ee". Je hoort en zegt het verschil tussen vis en vies, rok en rook, pen en peen. De les begint met de mondkaarten van i en ie.',
       'Met grote of extra grote tekst op een smalle telefoon breekt een Nederlands woord niet meer midden in de letters af. De spreekballon en de chat staan dan onder de collega, over de hele breedte. Nagemeten met alle woorden en zinnen van de cursus.',
       'Lange woorden in de hulptaal, zoals Duitse samenstellingen, breken op de antwoordknoppen af met een streepje bij een lettergreep ("Bewerbungs-schreiben"). Het regeltje onder het stempel "Straks weer" loopt niet meer over de woorden heen.',
       'In de donkere modus zijn zwarte en donkerblauwe tekeningen beter te zien, zoals de vuilniszak, de portofoon, het hek en het stuur: ze hebben nu een lichtere rand. En witte tekeningen, zoals het dekbed en het schuim, zijn op de witte kaart beter te zien. Alle tekeningen zijn hiervoor nagemeten.',

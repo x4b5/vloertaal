@@ -329,6 +329,8 @@ const PENDING_RECORDING = new Set<string>([
   // "Veiligheid" at five lessons (l.lift, l.nearmiss, 5 December 2026):
   'Ja. Op drie tillen we tegelijk.',
   'Nee, maar het was bijna mis.',
+  // The fourth lesson of "Klanken" (l.vowels, 5 December 2026):
+  'Vis met peen en aardappels.',
 ]);
 
 
