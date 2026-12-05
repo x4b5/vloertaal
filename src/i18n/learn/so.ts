@@ -279,6 +279,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "Waxaa la weydiiyay nasashada qadada: waqtiga, iyo inta ay qaadato.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Wuu suuxi gaadhay: ha jiifo, oo caawimaad keen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Waxaa la weydiiyay inuu jawaabayo: maya, ma jawaabayo.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "Waxaa lagu weydiiyay inaad wada qaaddaan: haa, oo tiri si aad isku mar u qaaddaan.", // nieuw, nalezen
+    'c.nearmiss.a.why': "Waxaa la weydiiyay in qof dhaawacmay: maya, laakiin wuu ku sigtay.", // nieuw, nalezen
     'c.vacancy.a.why': "Waxaa la weydiiyay sababta aad u wacdo: shaqada bannaan, oo weli ma furan tahay?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Maya ayaa la yiri: jawaab deggan, oo waxaad weydiinaysaa sababta.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Waxaa la sheegay in sharcigu dhici gaadhay: isla markiiba ayaad codsanaysaa.", // nieuw, nalezen // nagelezen AI 28 nov

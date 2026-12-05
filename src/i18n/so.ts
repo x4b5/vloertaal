@@ -825,6 +825,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "Ambalaaska waxaan ku sugayaa albaabka laga soo galo.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "Ma ka jawaabayaa marka aad la hadasho?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Maya. Ma jawaabayo.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "Kor u qaadid ammaan ah", // nieuw, nalezen
+    'w.knieen': "jilbaha", // nieuw, nalezen
+    'w.buigen': "laablaabid (qalloocin)", // nieuw, nalezen
+    'w.rechtop': "toosan (dhabarka oo toosan)", // nieuw, nalezen
+    'w.dichtbij': "dhow (agtaada)", // nieuw, nalezen
+    'w.hulpmiddel': "qalabka caawimada (gaari-gacan ama wiish qabta shaqada culus)", // nieuw, nalezen
+    'w.tegelijk': "isku mar", // nieuw, nalezen
+    's.lift.1': "Jilbaha laab, ee ha laabin dhabarka.", // nieuw, nalezen
+    's.lift.2': "Kartoonka u hay meel u dhow jirkaaga.", // nieuw, nalezen
+    's.lift.3': "Kartoonkan aad buu u culus yahay. Wax yar ma i caawin kartaa?", // nieuw, nalezen
+    'c.lift.q': "Ma wada qaadnaa?", // nieuw, nalezen
+    'c.lift.a': "Haa. Saddex marka la yiraahdo isku mar ayaan qaadaynaa.", // nieuw, nalezen
+    'l.nearmiss': "U digid iyo soo sheegid", // nieuw, nalezen
+    'w.onveilig': "aan ammaan ahayn", // nieuw, nalezen
+    'w.waarschuwen': "u digid", // nieuw, nalezen
+    'w.bijnaongeluk': "shilka ku dhowaaday (wax xun baa ku sigtay, cidna ma dhaawacmin)", // nieuw, nalezen
+    'w.snoer': "fiilada (xadhigga korontada ee mashiin ama nal)", // nieuw, nalezen
+    'w.plas': "balliga (biyo ama saliid dhulka yaal)", // nieuw, nalezen
+    'w.omvallen': "dhicid (rogmasho)", // nieuw, nalezen
+    's.nearmiss.1': "Iska jir, fiilo ayaa dhulka taal.", // nieuw, nalezen
+    's.nearmiss.2': "Tuuladaasi waxay ku dhowdahay inay dhacdo.", // nieuw, nalezen
+    's.nearmiss.3': "Waxaan rabaa inaan soo sheego shil ku dhowaaday.", // nieuw, nalezen
+    'c.nearmiss.q': "Qof ma dhaawacmay?", // nieuw, nalezen
+    'c.nearmiss.a': "Maya, laakiin wax xun baa ku sigtay.", // nieuw, nalezen
     'l.roster': "Jadwalkaaga shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "jadwalka toddobaadka (cidda shaqaynaysa iyo goorta toddobaadkan)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "app-ka jadwalka (wareegyadaada shaqada taleefankaaga)", // nieuw, nalezen // nagelezen AI 28 nov

@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "می‌توانم جمله‌های کوتاه با صداهای سخت را تکرار کنم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "می‌توانم هشداری مثل «Pas op!» را بفهمم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "می‌توانم بگویم که چیزی را هنوز یاد نگرفته‌ام.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "می‌توانم وقتی چیزی خیلی سنگین است کمک بخواهم.", // nieuw, nalezen
     'kjn.u.emergency.1': "می‌توانم بپرسم کپسول آتش‌نشانی کجاست.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "می‌توانم یک حادثه را گزارش بدهم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "می‌توانم بگویم چه تجربه‌ای دارم.", // nieuw, nalezen // nagelezen AI 28 nov

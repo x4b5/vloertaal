@@ -284,6 +284,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "ብዛዕባ ዕረፍቲ ምሳሕ ተሓቲቱ: ሰዓቱ፡ ክንደይ ከም ዝወስድ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "ክወድቕ ቀሪቡ: ይደቅስ፡ ሓገዝ ድማ ምምጻእ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.callhelp.a.why': "ይምልስ ድዩ ተሓቲቱ: ኣይፋል፡ ኣይምልስን።", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "ብሓባር ንልዓል ተባሂሉ: እወ፡ ብሓንሳብ ንምልዓል ድማ ምቑጻር።", // nieuw, nalezen
+    'c.nearmiss.a.why': "ዝተጎድአ ሰብ ኣሎ ዶ ተባሂሉ: የለን፡ ግን ቁሩብ ተሪፉዎ ነይሩ።", // nieuw, nalezen
     'c.vacancy.a.why': "ስለምንታይ ከም ዝድውል ተሓቲቱ: እቲ ክፉት ቦታ ስራሕ፡ ገና ክፉት ድዩ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "ኣይፋል ተባሂሉ: ህዱእ መልሲ፡ ምኽንያቱ ድማ ምሕታት።", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.residence.a.why': "ፍቓድ ግዜኡ ክሓልፍ ከም ዝቐረበ ተነጊሩ: ብቕጽበት ሓድሽ ምሕታት።", // nieuw, nalezen (AI-correctie 28 nov 2026)

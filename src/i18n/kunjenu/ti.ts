@@ -30,6 +30,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "ከቢድ ድምጺ ዘለዎም ሓጸርቲ ሓረጋት ክደግሞም እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "ከም «Pas op!» ዝኣመሰለ መጠንቀቕታ ክርድኦ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "ገና ዘይተማሃርክዎ ነገር ከም ዘሎ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "ገለ ነገር ኣዝዩ ከቢድ ምስ ዝኸውን ሓገዝ ክሓትት እኽእል እየ።", // nieuw, nalezen
     'kjn.u.emergency.1': "መጥፋእቲ ሓዊ ኣበይ ከም ዘሎ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "ሓደጋ ክሕብር እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "እንታይ ተመኩሮ ከም ዘለኒ ክነግር እኽእል እየ።", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov

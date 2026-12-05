@@ -823,6 +823,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "ኣብ መእተዊ ንኣምቡላንስ ክጽበዮ እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': { m: "ክትዛረቦ ከለኻ ይምልስ ድዩ?", f: "ክትዛረብዮ ከለኺ ይምልስ ድዩ?", x: "ክትዛረብዎ ከለኹም ይምልስ ድዩ?" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "ኣይፋል። ኣይምልስን እዩ።", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "ብድሕንነት ምልዓል", // nieuw, nalezen
+    'w.knieen': "ኣብራኽ (ብርኪታት)", // nieuw, nalezen
+    'w.buigen': "ምዕጻፍ", // nieuw, nalezen
+    'w.rechtop': "ቀጥ ኢሉ (ሕቖ ቀጥ ዝበለ)", // nieuw, nalezen
+    'w.dichtbij': "ቀረባ (ኣብ ጥቓ ሰብነት)", // nieuw, nalezen
+    'w.hulpmiddel': "መሐገዚ (ከቢድ ስራሕ ዝሰርሕ ዓረብያ ወይ ሊፍት)", // nieuw, nalezen
+    'w.tegelijk': "ብሓንሳብ", // nieuw, nalezen
+    's.lift.1': { m: "ኣብራኽካ ዕጸፍ፡ ሕቖኻ ኣይኮነን።", f: "ኣብራኽኪ ዕጸፊ፡ ሕቖኺ ኣይኮነን።", x: "ኣብራኽኩም ዕጸፉ፡ ሕቖኹም ኣይኮነን።" }, // nieuw, nalezen
+    's.lift.2': { m: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትካ ሓዞ።", f: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትኪ ሓዝዮ።", x: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትኩም ሓዝዎ።" }, // nieuw, nalezen
+    's.lift.3': "እዚ ሳጹን ኣዝዩ ከቢድ እዩ። ቁሩብ ክትሕግዙኒ ትኽእሉ ዶ?", // nieuw, nalezen
+    'c.lift.q': "ብሓባር ንልዓሎ ዶ?", // nieuw, nalezen
+    'c.lift.a': "እወ። ኣብ ሰለስተ ብሓንሳብ ንልዕሎ።", // nieuw, nalezen
+    'l.nearmiss': "ምጥንቃቕን ምሕባርን", // nieuw, nalezen
+    'w.onveilig': "ውሑስ ዘይኮነ", // nieuw, nalezen
+    'w.waarschuwen': "ምጥንቃቕ (ንሰብ)", // nieuw, nalezen
+    'w.bijnaongeluk': "ቁሩብ ተሪፉዎ ዝነበረ ሓደጋ (ዳርጋ ኣጋጢሙ፡ ዝተጎድአ ሰብ የለን)", // nieuw, nalezen
+    'w.snoer': "ገመድ ኤለክትሪክ (ናይ ማሽን ወይ መብራህቲ)", // nieuw, nalezen
+    'w.plas': "ዝፈሰሰ ማይ (ማይ ወይ ዘይቲ ኣብ መሬት)", // nieuw, nalezen
+    'w.omvallen': "ምውዳቕ", // nieuw, nalezen
+    's.nearmiss.1': { m: "ተጠንቀቕ፡ ኣብ መሬት ገመድ ኤለክትሪክ ኣሎ።", f: "ተጠንቀቒ፡ ኣብ መሬት ገመድ ኤለክትሪክ ኣሎ።", x: "ተጠንቀቑ፡ ኣብ መሬት ገመድ ኤለክትሪክ ኣሎ።" }, // nieuw, nalezen
+    's.nearmiss.2': "እቲ ተደሪቡ ዘሎ ኣቕሓ ክወድቕ ቀሪቡ ኣሎ።", // nieuw, nalezen
+    's.nearmiss.3': "ብዛዕባ ቁሩብ ተሪፉዎ ዝነበረ ሓደጋ ክሕብር እደሊ።", // nieuw, nalezen
+    'c.nearmiss.q': "ዝተጎድአ ሰብ ኣሎ ድዩ?", // nieuw, nalezen
+    'c.nearmiss.a': "የለን፡ ግን ቁሩብ ተሪፉዎ ነይሩ።", // nieuw, nalezen
     'l.roster': { m: "መደብ ስራሕካ", f: "መደብ ስራሕኪ", x: "መደብ ስራሕኩም" }, // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "ሰሙናዊ መደብ ስራሕ (ኣብዚ ሰሙን መን መዓስ ከም ዝሰርሕ)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "ኣፕ መደብ ስራሕ (ፈረቓታት ስራሕ ኣብ ተሌፎን)", // nieuw, nalezen // nagelezen AI 28 nov

@@ -822,6 +822,31 @@ const lang: HelpLanguageSource = {
     's.callhelp.3': "کنار دروازهٔ ورود منتظر امبولانس می‌مانم.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.q': "وقتی با او گپ می‌زنید واکنش نشان می‌دهد؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "نی. واکنش نشان نمی‌دهد.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'l.lift': "بلند کردن مصئون", // nieuw, nalezen
+    'w.knieen': "زانوها", // nieuw, nalezen
+    'w.buigen': "خم کردن", // nieuw, nalezen
+    'w.rechtop': "راست (با کمر راست)", // nieuw, nalezen
+    'w.dichtbij': "نزدیک (پهلوی خود)", // nieuw, nalezen
+    'w.hulpmiddel': "وسیلهٔ کمکی (کراچی دستی یا لفت که کار سنگین را انجام می‌دهد)", // nieuw, nalezen
+    'w.tegelijk': "همزمان", // nieuw, nalezen
+    's.lift.1': "زانوهای خود را خم کنید، نه کمر خود را.", // nieuw, nalezen
+    's.lift.2': "قطی را نزدیک بدن خود نگه دارید.", // nieuw, nalezen
+    's.lift.3': "این قطی خیلی سنگین است. می‌شود یک لحظه کمک کنید؟", // nieuw, nalezen
+    'c.lift.q': "با هم بلندش کنیم؟", // nieuw, nalezen
+    'c.lift.a': "بلی. با شمارهٔ سه همزمان بلند می‌کنیم.", // nieuw, nalezen
+    'l.nearmiss': "هشدار دادن و گزارش دادن", // nieuw, nalezen
+    'w.onveilig': "غیر مصئون", // nieuw, nalezen
+    'w.waarschuwen': "هشدار دادن، خبردار کردن", // nieuw, nalezen
+    'w.bijnaongeluk': "شبه‌حادثه (نزدیک بود حادثه شود، کسی زخمی نشد)", // nieuw, nalezen
+    'w.snoer': "سیم (سیم برق ماشین یا چراغ)", // nieuw, nalezen
+    'w.plas': "آب جمع‌شده (آب یا روغن روی زمین)", // nieuw, nalezen
+    'w.omvallen': "چپه شدن", // nieuw, nalezen
+    's.nearmiss.1': "هوش کن، یک سیم روی زمین است.", // nieuw, nalezen
+    's.nearmiss.2': "آن ستون بار نزدیک است چپه شود.", // nieuw, nalezen
+    's.nearmiss.3': "می‌خواهم یک شبه‌حادثه را گزارش بدهم.", // nieuw, nalezen
+    'c.nearmiss.q': "کسی زخمی شده؟", // nieuw, nalezen
+    'c.nearmiss.a': "نی، مگر نزدیک بود حادثه شود.", // nieuw, nalezen
     'l.roster': "تقسیم اوقات کار شما", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "تقسیم اوقات هفته‌وار (کی در این هفته چه وقت کار می‌کند)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "اپ تقسیم اوقات (نوبت‌های کاری شما در تیلفون)", // nieuw, nalezen // nagelezen AI 28 nov

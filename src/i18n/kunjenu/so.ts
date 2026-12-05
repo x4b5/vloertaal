@@ -29,6 +29,8 @@ const t: CultureTranslation = {
     'kjn.u.sounds.2': "Waan ku celin karaa jumlado gaagaaban oo leh codad adag.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.1': "Waan fahmi karaa digniin sida “Pas op!”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Waan sheegi karaa inaanan weli wax baran.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'kjn.u.safety.3': "Waan weydiisan karaa caawimaad marka wax aad u culus yihiin.", // nieuw, nalezen
     'kjn.u.emergency.1': "Waan weydiin karaa meesha dab-demiyuhu yaal.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Waan sheegi karaa shil dhacay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Waan sheegi karaa waayo-aragnimada aan leeyahay.", // nieuw, nalezen // nagelezen AI 28 nov

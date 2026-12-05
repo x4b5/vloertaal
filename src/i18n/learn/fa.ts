@@ -283,6 +283,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "دربارهٔ استراحت ناهار پرسیده‌اند: ساعتش، و چقدر طول می‌کشد.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "نزدیک است غش کند: بگذار دراز بکشد، و کمک بیاور.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "پرسیده‌اند واکنش نشان می‌دهد یا نه: نه، واکنشی ندارد.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "می‌پرسد با هم بلند کنید یا نه: آره، و تا سه می‌شمری که هم‌زمان بلند کنید.", // nieuw, nalezen
+    'c.nearmiss.a.why': "می‌پرسد کسی آسیب دیده یا نه: نه، ولی نزدیک بود.", // nieuw, nalezen
     'c.vacancy.a.why': "پرسیده‌اند چرا زنگ می‌زنی: آگهی استخدام، و آیا هنوز جای خالی هست؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "جواب رد داده‌اند: یک جواب آرام، و می‌پرسی چرا.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "گفته‌اند اجازه به‌زودی منقضی می‌شود: فوراً درخواست می‌دهی.", // nieuw, nalezen (AI-correctie 28 nov 2026)

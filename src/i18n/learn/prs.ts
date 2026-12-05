@@ -283,6 +283,9 @@ const t: CultureTranslation = {
     'c.breaks.a.why': "دربارهٔ وقت نان چاشت پرسیده شد: ساعت آن، و چقدر وقت.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "نزدیک است بیهوش شود: بگذارید دراز بکشد، و کمک بیاورید.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "پرسیده شد که واکنش نشان می‌دهد یا نی: نی، واکنش نشان نمی‌دهد.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
+    'c.lift.a.why': "می‌پرسد که با هم بلند کنید یا نی: بلی، و تا سه می‌شمارید که همزمان بلند کنید.", // nieuw, nalezen
+    'c.nearmiss.a.why': "می‌پرسد که کسی زخمی شده یا نی: نی، مگر نزدیک بود.", // nieuw, nalezen
     'c.vacancy.a.why': "پرسیده شد چرا زنگ زده‌اید: اعلان کار، و آیا هنوز جای خالی است؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.result.a.why': "جواب رد داده‌اند: یک جواب آرام، و می‌پرسید که چرا.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.residence.a.why': "گفته‌اند اجازه تقریباً ختم شده: فوراً درخواست می‌دهید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
