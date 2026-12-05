@@ -143,23 +143,23 @@ export default {
   // front of the wall, level, to the far corner off the card: the line for the next course. Before,
   // the block alone, which read as a boot.
   'w.klos': () => {
-    const P = view(70, 102);
-    const y = 58;
+    const P = view(64, 102);
+    const y = 60;
     return (
       <g>
         <Ground cx={58} cy={103} rx={54} ry={4} />
         {/* The wall: four courses, its end at the right */}
-        <Cube P={P} x0={-70} x1={0} y0={0} y1={48} z0={0} z1={22} {...CLAY} />
-        <path d={joints(P, -70, 0, 4)} fill="none" stroke={PAL.clayShade} strokeWidth="1.6" strokeLinecap="round" />
+        <Cube P={P} x0={-64} x1={0} y0={0} y1={48} z0={0} z1={22} {...CLAY} />
+        <path d={joints(P, -64, 0, 4)} fill="none" stroke={PAL.clayShade} strokeWidth="1.6" strokeLinecap="round" />
         {/* The block: the foot on the wall's top, the leg down along its end */}
-        <Cube P={P} x0={-14} x1={0} y0={48} y1={62} z0={4} z1={18} front={PAL.wood} side={PAL.cardDark} top={PAL.card} />
-        <Cube P={P} x0={0} x1={12} y0={22} y1={62} z0={4} z1={18} front={PAL.wood} side={PAL.cardDark} top={PAL.card} />
-        {[30, 36, 42].map((t) => (
-          <g key={t}>{bar(P(-0.5, t, 4), P(12.5, t + 1, 4), 3.4, PAL.orange)}</g>
+        <Cube P={P} x0={-18} x1={0} y0={48} y1={66} z0={2} z1={20} front={PAL.wood} side={PAL.cardDark} top={PAL.card} />
+        <Cube P={P} x0={0} x1={17} y0={16} y1={66} z0={2} z1={20} front={PAL.wood} side={PAL.cardDark} top={PAL.card} />
+        {[26, 33, 40].map((t) => (
+          <g key={t}>{bar(P(-0.5, t, 2), P(17.5, t + 1, 2), 3.6, PAL.orange)}</g>
         ))}
-        <Shine d={`M${P(3, 56, 4).join(' ')}L${P(3, 30, 4).join(' ')}`} color={PAL.card} width={2.6} opacity={1} />
+        <Shine d={`M${P(4, 58, 2).join(' ')}L${P(4, 46, 2).join(' ')}`} color={PAL.card} width={2.6} opacity={1} />
         {/* The string, tight and level along the front of the wall */}
-        {bar(P(1, y, 4), P(-74, y, 0), 3.4, PAL.orange)}
+        {bar(P(1, y, 2), P(-70, y, 0), 3.6, PAL.orange)}
       </g>
     );
   },

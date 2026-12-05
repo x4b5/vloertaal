@@ -18,9 +18,9 @@ export default {
         <Shade color={PAL.paperShade} opacity={1} at={[66, 60, 6, 50]}>
           <rect x="42" y="10" width="22" height="84" rx="11" fill={PAL.white} />
         </Shade>
-        <circle cx="53" cy="94" r="15" fill={PAL.paperShade} />
+        <circle cx="53" cy="94" r="15.2" fill={PAL.line} />
         <circle cx="52" cy="93" r="14" fill={PAL.white} />
-        <rect x="42" y="10" width="22" height="84" rx="11" fill="none" stroke={PAL.mist} strokeWidth="1.6" />
+        <rect x="42" y="10" width="22" height="84" rx="11" fill="none" stroke={PAL.line} strokeWidth="1.8" />
         {/* The red bulb and column */}
         <circle cx="53" cy="94" r="10" fill={PAL.red} />
         <rect x="48.6" y="44" width="8.8" height="50" rx="1.4" fill={PAL.red} />

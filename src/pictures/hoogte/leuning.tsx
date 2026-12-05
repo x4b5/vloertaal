@@ -40,9 +40,9 @@ export default {
         <rect x="14" y="78" width="92" height="9" rx="1" fill={PAL.yellow} />
         <rect x="14" y="83" width="92" height="4" fill={PAL.yellowShade} />
         {/* The top rail: a thick round tube (light on top, shade underneath) */}
-        <rect x="10" y={HOLD[1] - 6} width="100" height="12" rx="2" fill={PAL.yellow} />
-        <rect x="10" y={HOLD[1] + 1} width="100" height="5" rx="1.6" fill={PAL.yellowShade} />
-        <path d={`M14 ${HOLD[1] - 3.4}H26M64 ${HOLD[1] - 3.4}H100`} stroke={PAL.yellowShine} strokeWidth="2" strokeLinecap="round" opacity=".9" />
+        <rect x="10" y={HOLD[1] - 7} width="100" height="14" rx="2" fill={PAL.yellow} />
+        <rect x="10" y={HOLD[1] + 1.4} width="100" height="5.6" rx="1.6" fill={PAL.yellowShade} />
+        <path d={`M14 ${HOLD[1] - 4}H26M64 ${HOLD[1] - 4}H100`} stroke={PAL.yellowShine} strokeWidth="2" strokeLinecap="round" opacity=".9" />
         {/* The hand round the rail (5 December 2026, pose "grip": the rail through GRIP, the thumb
             over it), the forearm slanting down to the bottom right edge */}
         <Hand pose="grip" x={wx} y={wy} rotate={TURN} scale={S} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={96} />

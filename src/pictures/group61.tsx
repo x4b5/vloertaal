@@ -16,9 +16,10 @@ import { Hand, Move, PAL, PINCH, SKIN, Shine, type Pt } from './kit';
  *    stock hanging under its left part, slanting down to the right at 45 degrees: a ‾\ (a 7).
  *  - the sliding bevel (de zwaaihaak): a short orange handle, a long slotted steel blade swung open
  *    to an odd angle from a big brass knob at the handle's end (a V).
- *  - the marking gauge (het kruishout): at work on a light plank, a dark wooden block with a brass
- *    screw against its front edge, a brown stick through it running back over the plank, and the
- *    dark line its pin has scratched along the plank, parallel to the edge.
+ *  - the marking gauge (het kruishout): at work on a light plank seen from above, a wooden cross: a
+ *    brown stick lying across the plank, through a dark block (the fence) with a brass screw that
+ *    rests against the plank's front edge, and the dark line its pin has scratched along the plank,
+ *    parallel to the edge.
  *  - the compasses (de passer): two thick steel legs from a dark hinge with a red handle, the needle
  *    in the middle of a dark circle on a small light-blue sheet, a short red pencil on the circle.
  *  - to mark out (aftekenen): a plank seen from above, a hand in an orange sleeve holding a red

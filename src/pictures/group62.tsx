@@ -14,8 +14,9 @@ import { Ground, Move, PAL, Shade, Shine, r1, type Pt } from './kit';
  *    a wide orange foot with a grey battery block clicked under it.
  *  - the power drill (de boormachine): a long blue drill with a long bit and a narrow grip with no
  *    battery; a thick grey cable drops from the grip and lies in two loops on the floor.
- *  - the screwdriver bit (het bitje): one short, fat gold bit lying on the floor: its six-sided
- *    end turned to us, a six-sided shank with a groove, a thin neck and a cross tip.
+ *  - the screwdriver bit (het bitje): one short, fat steel bit, big, lying on the floor: its six-sided
+ *    end turned to us, a six-sided shank with a groove, a thin neck and a big cross tip; small in
+ *    front of it the yellow bit holder (a handle with a six-sided socket) it clicks into.
  *  - the wall plug (de plug): one big red plug lying on the floor: barbs on its body, a split at
  *    the front, a round collar with a steel screw going into its hole.
  *  - the screwdriver (de schroevendraaier): a long screwdriver from the side, lying on the floor:
@@ -24,7 +25,7 @@ import { Ground, Move, PAL, Shade, Shine, r1, type Pt } from './kit';
  *    head and a smooth shank (no thread: that is "de schroef").
  *
  * The six stand side by side in a picture choice, so each has its own shape and colour: an orange
- * drill on a battery, a blue drill with a coiled cable, a stubby gold hex bit with no handle, a
+ * drill on a battery, a blue drill with a coiled cable, a stubby steel hex bit by a small yellow handle, a
  * red ribbed plug with a screw in it, a green handle on a long steel shaft, a nail upright in wood.
  */
 

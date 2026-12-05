@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { Box, PAL, Shine } from '../kit';
 
-/** The room's plate: blue enamel with a white rim, as the house-number plate (basis/huisnummer.tsx), its number as two white bars (no digits: docs/tekenstijl.md). */
+/** The room's plate: blue enamel with a white rim, as the house-number plate (basis/huisnummer.tsx), its number as one white bar (no digits: docs/tekenstijl.md; two bars read as a wall socket). */
 function Plate({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
   const k = h / 26;
   return (
@@ -9,7 +9,7 @@ function Plate({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
       <rect x={x} y={y + 2.6 * k} width={w} height={h} rx={2 * k} fill={PAL.navyShade} />
       <rect x={x} y={y} width={w} height={h} rx={2 * k} fill={PAL.blue} />
       <rect x={x + 2.8 * k} y={y + 2.8 * k} width={w - 5.6 * k} height={h - 5.6 * k} rx={1.4 * k} fill="none" stroke={PAL.white} strokeWidth={1.8 * k} />
-      <path d={`M${x + w * 0.27} ${y + h * 0.5}H${x + w * 0.4}M${x + w * 0.6} ${y + h * 0.5}H${x + w * 0.73}`} stroke={PAL.white} strokeWidth={4 * k} strokeLinecap="round" />
+      <path d={`M${x + w * 0.3} ${y + h * 0.5}H${x + w * 0.7}`} stroke={PAL.white} strokeWidth={4 * k} strokeLinecap="round" />
     </g>
   );
 }
@@ -18,8 +18,8 @@ export default {
   // "het kamernummer": the room number (round 7, 5 December 2026) — a closed office door in its frame
   // with the room's blue enamel plate beside it at eye level (white rim, as the house number), and on
   // the floor a moving box with the same blue plate on its front ("Schrijf het kamernummer op elke
-  // doos": the box goes to this room). The number is two white bars: digits are only for number
-  // words and the house number. Before: a navy sign with three dots, which read as "typing".
+  // doos": the box goes to this room). The number is one white bar: digits are only for number
+  // words and the house number (the owner may allow them here too, as on the house number). Before: a navy sign with three dots, which read as "typing".
   'w.kamernummer': () => (
     <g strokeLinejoin="round">
       <ellipse cx="44" cy="106" rx="34" ry="4" fill="#000" opacity=".14" />
