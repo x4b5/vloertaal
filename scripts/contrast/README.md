@@ -7,7 +7,9 @@ een lichtere rand; witte dingen een grijze schaduwkant.
 Dit script tekent elke woordtekening als klein icoon (48 px) op de witte en op de donkere kaart en
 telt de pixels die duidelijk afsteken. Het noemt eerst de tekeningen die in het donker het meest
 verliezen, dan die op wit het meest verliezen. Het meet alleen: kijk zelf naar wat het noemt
-voordat je een tekening verandert.
+voordat je een tekening verandert. Het telt de hoeveelheid tekening die afsteekt, niet de omtrek:
+een dunne lichtere rand maakt de vorm in het donker wel duidelijk, maar telt maar weinig pixels.
+Een tekening met een rand kan dus nog hoog in de lijst staan; kijk dan naar de donkere tegel.
 
     npx vite                                          # dev-server op :5173
     node scripts/contrast/check.cjs                   # alle tekeningen, de 20 zwakste per kant

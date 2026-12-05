@@ -192,6 +192,9 @@ export default {
   // On the intro card: the hands turn the steering wheel back to straight.
   'w.rijden': () => (
     <Move kind="turn" turn={-35} at={[60, 64]}>
+      {/* A lighter rim under the dark wheel, for the dark card (docs/tekenstijl.md, 5 December 2026) */}
+      <circle cx="60" cy="64" r="38" fill="none" stroke={PAL.steelDark} strokeWidth="14.4" />
+      <path d="M24 66H96M60 66V100" stroke={PAL.steelDark} strokeWidth="13.4" strokeLinecap="round" />
       <circle cx="60" cy="64" r="38" fill="none" stroke={PAL.slate} strokeWidth="10" />
       <path d="M30 42A38 38 0 0 1 56 26" fill="none" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" opacity=".7" />
       <path d="M24 66H96M60 66V100" stroke={PAL.slate} strokeWidth="9" strokeLinecap="round" />
