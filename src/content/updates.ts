@@ -21,6 +21,7 @@ export const UPDATES: Update[] = [
     items: [
       'Met grote of extra grote tekst op een smalle telefoon breekt een Nederlands woord niet meer midden in de letters af. De spreekballon en de chat staan dan onder de collega, over de hele breedte. Nagemeten met alle woorden en zinnen van de cursus.',
       'Lange woorden in de hulptaal, zoals Duitse samenstellingen, breken op de antwoordknoppen af met een streepje bij een lettergreep ("Bewerbungs-schreiben"). Het regeltje onder het stempel "Straks weer" loopt niet meer over de woorden heen.',
+      'In de donkere modus zijn zwarte en donkerblauwe tekeningen beter te zien, zoals de vuilniszak, de portofoon, het hek en het stuur: ze hebben nu een lichtere rand. En witte tekeningen, zoals het dekbed en het schuim, zijn op de witte kaart beter te zien. Alle tekeningen zijn hiervoor nagemeten.',
       'De lessen "Je laatste werkdag", "Laat het zien met een foto" en de twee nieuwe lessen met gezegden zijn nagelezen, met de vertalingen. Bijvoorbeeld: "de klok rond werken" (in plaats van alleen "de klok rond") en een tip over de vrachtbrief bij een kapotte levering.',
     ],
   },
