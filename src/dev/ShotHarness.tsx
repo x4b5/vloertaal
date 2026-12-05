@@ -125,6 +125,10 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
         onPhrases={q.get('phrases') === '1' ? () => {} : undefined}
         // &worktry=l.arrive: "Probeer het vandaag op je werk" with that lesson's sentence.
         workTry={q.get('worktry') ? workTryLine(q.get('worktry')!) : undefined}
+        // &play=1: "Spelmodus" (110 points, the day's goal reached, a tool: &tool=w.hammer); &easier=1:
+        // "De volgende les is wat korter" (the result of the UX critic, 5 December 2026).
+        play={q.get('play') === '1' ? { points: 110, perfect: false, dayGoal: true, all: 110, tool: q.get('tool') ?? undefined } : undefined}
+        easier={q.get('easier') === '1'}
       />
     );
   }

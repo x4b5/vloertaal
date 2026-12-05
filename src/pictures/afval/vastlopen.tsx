@@ -1,44 +1,37 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shade } from '../kit';
+import { Box, Ground, Motion, Move, PAL } from '../kit';
 
 export default {
-  // "vastlopen": to get stuck, to jam — the press plate has come down crooked and is stuck on a box
-  // that lies across the chamber: one corner of the box sticks out of the press, the plate hangs at a
-  // slant, and a red round sign with a white exclamation mark says the machine has stopped.
-  // On the intro card the plate comes down and stops crooked on the box, then the sign appears
-  // (once: it gets stuck once).
+  // "vastlopen": to get stuck, to jam — a conveyor belt: one box has turned across the belt and is stuck
+  // against the side rail, the next box has run into it and tipped up behind it, and the red lamp on the
+  // post is on: the line has jammed.
+  // On the intro card the box behind runs into the stuck one, then the lamp comes on (once: it jams once).
   'w.vastlopen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={52} cy={104} rx={44} ry={4.5} />
-      {/* The chamber: its back wall, its floor and the two side walls */}
-      <rect x="12" y="40" width="80" height="58" rx="2" fill={PAL.slateDark} />
-      <rect x="8" y="96" width="88" height="8" rx="2" fill={PAL.slate} />
-      {/* The box stuck across the chamber, a corner out of the front */}
-      <g transform="rotate(-16 54 84)">
-        <rect x="26" y="74" width="66" height="20" rx="2" fill={PAL.card} />
-        <rect x="76" y="74" width="16" height="20" fill={PAL.cardShade} />
-        <path d="M26 80H76" stroke={PAL.cardDark} strokeWidth="1.8" />
+      <Ground cx={58} cy={106} rx={52} ry={4} />
+      {/* The belt: its top, its front edge with the rollers, the legs */}
+      <path d="M4 78H104L112 70H12Z" fill={PAL.slate} />
+      <rect x="4" y="78" width="100" height="9" rx="1.5" fill={PAL.steel} />
+      {[12, 34, 56, 78, 98].map((x) => <circle key={x} cx={x} cy="82.5" r="2.6" fill={PAL.steelDark} />)}
+      <rect x="10" y="87" width="5" height="17" fill={PAL.steelDark} />
+      <rect x="92" y="87" width="5" height="17" fill={PAL.steelDark} />
+      {/* The stuck box, turned across the belt */}
+      <g transform="rotate(-24 80 72)">
+        <Box x={66} y={52} w={28} h={22} depth={10} />
       </g>
-      {/* The press plate, stuck at a slant */}
-      <Move kind="from" dy={-22} once>
-        <g transform="rotate(-12 54 60)">
-          <rect x="46" y="-10" width="14" height="60" fill={PAL.mist} />
-          <rect x="55" y="-10" width="5" height="60" fill={PAL.steel} />
-          <Shade color={PAL.slateDark} opacity={1} at={[96, 64, 14, 20]}>
-            <rect x="12" y="50" width="84" height="18" rx="3" fill={PAL.steel} />
-          </Shade>
-          <rect x="12" y="50" width="84" height="5" rx="2.5" fill={PAL.mist} />
+      {/* The box behind it, run into it and tipped up */}
+      <Move kind="from" dx={-22} once>
+        <g transform="rotate(20 46 78)">
+          <Box x={22} y={56} w={24} h={22} depth={9} />
         </g>
       </Move>
-      {/* The side walls in front */}
-      <rect x="6" y="36" width="8" height="64" rx="2" fill={PAL.blue} />
-      <rect x="90" y="36" width="8" height="64" rx="2" fill={PAL.blueShade} />
-      {/* The sign: stopped */}
+      <Motion x={60} y={44} dir={-90} spread={80} n={3} len={7} gap={7} color={PAL.red} width={3} />
+      {/* The red lamp on its post */}
+      <rect x="98" y="40" width="4" height="30" fill={PAL.steelDark} />
       <Move kind="show">
-        <circle cx="92" cy="26" r="17" fill={PAL.redShade} />
-        <circle cx="92" cy="23" r="17" fill={PAL.red} />
-        <rect x="89" y="11" width="6" height="15" rx="3" fill={PAL.white} />
-        <circle cx="92" cy="31" r="3.4" fill={PAL.white} />
+        <path d="M93 40Q93 28 100 28Q107 28 107 40Z" fill={PAL.red} />
+        <rect x="92" y="39" width="16" height="4" rx="1" fill={PAL.slate} />
+        <path d="M89 27L85 23M100 22V16M111 27L115 23" stroke={PAL.red} strokeWidth="2.6" />
       </Move>
     </g>
   ),

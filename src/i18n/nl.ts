@@ -75,7 +75,7 @@ export const uiNl: Record<UiKey, UiText> = {
   readAloud: 'Voorlezen',
   lessonComplete: 'Les klaar!',
   phrasebook: 'Wie bel je?', // regels: the Hulp tab's list of who to call (RulesHelp)
-  phrasebookHint: 'Tik op een nummer om te bellen. Tik op een site om hem te openen.', // regels
+  phrasebookHint: 'Bel 112 zelf met je telefoon. Tik op een ander nummer om te bellen, of op een site om hem te openen.', // regels (112 is no link: src/content/regels/help.ts)
   whoToCall: 'Problemen op je werk? Wie kan helpen',
   who112: 'Bij nood: levensgevaar, brand of een misdrijf dat nu gebeurt.',
   whoLegal: 'Gratis advies over je contract, je loon of ontslag.',

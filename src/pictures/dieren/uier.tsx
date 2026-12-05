@@ -1,4 +1,4 @@
-import { useId, type JSX, type ReactNode } from 'react';
+import { useId, type JSX } from 'react';
 import { PAL, Shade, Shine, limb } from '../kit';
 
 /*
@@ -114,36 +114,15 @@ function Cow({ patch = COW.patch, rim = COW.rim, eye = 2.5, head = 1, lift = 0, 
   );
 }
 
-/** A round close-up window: a light tint behind, `children` clipped to it, a steel ring round it. */
-function Inset({ children }: { children: ReactNode }) {
-  const id = `inset-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  return (
-    <g>
-      <defs>
-        <clipPath id={id}><circle cx="60" cy="58" r="48" /></clipPath>
-      </defs>
-      <circle cx="60" cy="62" r="49" fill={PAL.silverShade} />
-      <circle cx="60" cy="58" r="48" fill="#e3f5ff" />
-      <circle cx="60" cy="58" r="48" fill={PAL.ice} opacity=".45" />
-      <g clipPath={`url(#${id})`}>{children}</g>
-      <circle cx="60" cy="58" r="48" fill="none" stroke={PAL.silver} strokeWidth="3.4" />
-    </g>
-  );
-}
-
 export default {
-  // "de uier": the udder — a close-up, in a round window, of the cow of "de koe" from the side: the belly, the hind legs
-  // and between them the pink udder with its four teats (two near, two behind them).
+  // "de uier": the udder — the cow of "de koe" whole, from the side, and a yellow ring round the pink
+  // udder with its teats between the hind legs, so the eye goes there. (Before: the udder alone in a
+  // round close-up window, which read as a glove.)
   'w.uier': () => (
     <g>
-      <Inset>
-        <g transform="translate(-132 -122) scale(2.4)">
-          {/* The far pair of teats, behind the near pair */}
-          <path d={limb([79, 84], [79.6, 89.6], 3.4, 2.6)} fill={COW.pinkShade} />
-          <path d={limb([88.6, 83], [89.2, 88.6], 3.4, 2.6)} fill={COW.pinkShade} />
-          <Cow />
-        </g>
-      </Inset>
+      <ellipse cx="60" cy="105" rx="50" ry="4" fill="#000" opacity=".14" />
+      <Cow />
+      <circle cx="81" cy="83" r="13" fill="none" stroke={PAL.yellow} strokeWidth="3.6" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

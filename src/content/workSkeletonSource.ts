@@ -35,7 +35,7 @@ export function skeletonSource(): string {
     '  lessons: { id: string; title: string; titleId?: string }[];',
     '}',
     '',
-    '/** doUnit, toolsUnit and dataUnit (the first three), then workUnits, in course order. */',
+    '/** doUnit, toolsUnit and dataUnit (the first three), then workUnits, in course order (its first two, u.past and u.reason, come right after "Samenwerken": src/content/curriculum.ts). */',
     'export const workSkeleton: SkeletonUnit[] = [',
     ...all.map(unitLiteral),
     '];',

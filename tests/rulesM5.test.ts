@@ -119,11 +119,17 @@ describe('Hulp in the work-rules track: "Wie bel je?"', () => {
     expect(helpRowText(HELP_ROWS.find((r) => r.id === 'h.huisartsenpost')!)).toContain('Huisartsenpost');
   });
 
-  it('opens with the disclaimer, in Dutch only', () => {
+  it('opens with "Wie bel je?" and 112, the disclaimer under the list, in Dutch only', () => {
     const m = html(createElement(RulesHelp, { lang: nl(), onShelf: () => {} }));
     noEnglish(m, 'RulesHelp');
     for (const line of RULES_DISCLAIMER) expect(m).toContain(line);
-    expect(m.indexOf(RULES_DISCLAIMER[0])).toBeLessThan(m.indexOf('Wie bel je?'));
+    expect(m.indexOf('Wie bel je?')).toBeLessThan(m.indexOf(RULES_DISCLAIMER[0]));
+    const firstRow = m.slice(m.indexOf('<li class="rh-row">'), m.indexOf('</li>'));
+    expect(firstRow).toContain('112');
+    expect(m.indexOf('</ul>')).toBeLessThan(m.indexOf(RULES_DISCLAIMER[0]));
+    // 112 is shown, not dialled: the hint does not say that a tap calls every number.
+    expect(m).not.toContain('Tik op een nummer om te bellen');
+    expect(m).toContain('Bel 112 zelf');
     expect(m).toContain('Juridisch Loket');
   });
 

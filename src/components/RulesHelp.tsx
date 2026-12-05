@@ -27,8 +27,8 @@ import { WordPicture } from '../pictures';
 
 /**
  * The Hulp tab of the work-rules track (it replaces the Noodzinnen phrasebook there), in plain
- * Dutch: the track's disclaimer as a calm card, then "Wie bel je?" (src/content/regels/help.ts),
- * then one link to "Alle regels" (RulesShelf).
+ * Dutch: "Wie bel je?" first (src/content/regels/help.ts, 112 on top), then the track's
+ * disclaimer as a calm card, then one link to "Alle regels" (RulesShelf).
  *
  * The list is the named list exception of the tap rule: one kind of row, one tap per row. A row
  * with a number or a site is that link (`tel:` or `https:`); a row without one (the huisartsenpost,
@@ -56,6 +56,14 @@ export function RulesHelp({ lang, country, onShelf, onCoach, onBack, after }: {
         {onBack && <ChromeBack lang={lang} onBack={onBack} />}
         <h1>Hulp</h1>
       </div>
+      {/* "Wie bel je?" first: who opens Hulp in trouble looks for a number (112 is the first row),
+          not for the small print (the UX critic, 5 December 2026). The disclaimer, already
+          confirmed once on "Goed om te weten", comes under the list. */}
+      <h2 className="rh-title">{ui('phrasebook', lang).help ?? 'Wie bel je?'}</h2>
+      <p className="muted rh-hint">{ui('phrasebookHint', lang).help}</p>
+      <ul className="rh-rows">
+        {helpRowsFor(country).map((row) => <HelpRowItem key={row.id} row={row} lang={lang} />)}
+      </ul>
       {country === 'be' && !beCourse && (
         <section className="rules-disclaimer rules-be-note" aria-label="Je werkt in België">
           <span className="rules-disclaimer-icon" aria-hidden><InfoIcon size={24} /></span>
@@ -63,11 +71,6 @@ export function RulesHelp({ lang, country, onShelf, onCoach, onBack, after }: {
         </section>
       )}
       <RulesDisclaimer be={beCourse} />
-      <h2 className="rh-title">{ui('phrasebook', lang).help ?? 'Wie bel je?'}</h2>
-      <p className="muted rh-hint">{ui('phrasebookHint', lang).help}</p>
-      <ul className="rh-rows">
-        {helpRowsFor(country).map((row) => <HelpRowItem key={row.id} row={row} lang={lang} />)}
-      </ul>
       <button type="button" className="hub-card hub-tips rules-shelf-link" onClick={onShelf}>
         <span className="hub-icon" aria-hidden><WordPicture id="" emoji="📘" size={34} /></span>
         <span className="hub-text">

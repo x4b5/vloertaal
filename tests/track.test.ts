@@ -31,8 +31,10 @@ const doneUnits = (...unitIds: string[]) =>
  * then "Feedback en overleg" (u.feedback).
  */
 // 'u.do' (Instructies, right after Hulp vragen) since 14 November 2026. 'u.uitzend' ("Werken via een
-// uitzendbureau", right after Werk en contract) since 23 November 2026.
-const BASIS = ['u.firstday', 'u.help', 'u.do', 'u.tools', 'u.safety', 'u.emergency', '<own>', 'u.data', 'u.time', 'u.sounds', 'u.teamwork', 'u.communicate', 'u.feedback', 'u.apply', 'u.contract', 'u.uitzend', 'u.papers', 'u.pay', 'u.house', 'u.social', 'u.sayings', 'u.rights', 'u.leave', 'u.sick', 'u.exploit', 'u.contact', 'u.grow', 'u.health', 'u.money', 'u.travel', 'u.lost'];
+// uitzendbureau", right after Werk en contract) since 23 November 2026. 'u.past' and 'u.reason' ("Wat
+// is er gebeurd?" and "Waarom? Een reden geven") right after Samenwerken since 5 December 2026: the
+// owner chose this after the didactics review (they were appended at the very end; see PAST below).
+const BASIS = ['u.firstday', 'u.help', 'u.do', 'u.tools', 'u.safety', 'u.emergency', '<own>', 'u.data', 'u.time', 'u.sounds', 'u.teamwork', 'u.past', 'u.reason', 'u.communicate', 'u.feedback', 'u.apply', 'u.contract', 'u.uitzend', 'u.papers', 'u.pay', 'u.house', 'u.social', 'u.sayings', 'u.rights', 'u.leave', 'u.sick', 'u.exploit', 'u.contact', 'u.grow', 'u.health', 'u.money', 'u.travel', 'u.lost'];
 const SECTOR_UNITS = ['u.warehouse', 'u.build', 'u.factory', 'u.care', 'u.horeca', 'u.clean'];
 /**
  * Basis units added after the sector units ("In de winkel", "Rekenen"): appended, so every unit
@@ -90,7 +92,9 @@ const NEWEST_AFTER_BASIS = ['u.process'];
  * procesindustrie". With a sector it comes right after "Veiligheid op het werk", at the end of the
  * basis units; with none it is the very last unit.
  */
-const PAST = ['u.past', 'u.reason', 'u.customers'];
+// Since 5 December 2026 "Wat is er gebeurd?" and "Waarom?" are in BASIS, right after Samenwerken (the
+// owner's choice after the didactics review); "Klanten helpen" stays appended here.
+const PAST = ['u.customers'];
 // "Klanten helpen" (u.customers, 4 December 2026): appended after "Waarom? Een reden geven", the same way.
 // "Waarom? Een reden geven" (u.reason, 4 December 2026): appended after "Wat is er gebeurd?", the same way.
 /**

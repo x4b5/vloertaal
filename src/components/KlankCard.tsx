@@ -10,6 +10,7 @@ import { Mouth, MouthAnimation, useMouthMotion } from './Mouth';
 import { MouthSide } from './MouthSide';
 import { KlankCues } from './KlankCues';
 import { PlayName, SpeakButton } from './SpeakButton';
+import { SpeakerIcon } from './Icons';
 import { useVoices } from './useVoices';
 import { useSpeakSpeed } from './useSpeakSpeed';
 import { SpeedSlider } from './SpeedSlider';
@@ -150,10 +151,15 @@ export function KlankCard({ klank, lang, deviceSound = false, compact = false, o
           <MouthAnimation klank={klank} motion={motion} size={compact ? 124 : 152} mark={still} />
           <MouthSide pose={motion.pose} size={compact ? 124 : 152} mark={still} />
         </span>
+        {/* The mouth is the button: a blue speaker with the letters says so (the UX critic,
+            5 December 2026: without it, nobody tapped the mouth). Part of the one button, not a second one. */}
+        <span className="klank-play-cue" aria-hidden><SpeakerIcon size={24} /><span className="klank-play-cue-letters" lang="nl">{klank.letters}</span></span>
       </button>
       {!compact && (
         <label className="klank-slider klank-scrub" dir="ltr">
-          <span className="sr-only"><Bi text={ui('klankScrub', lang)} /></span>
+          {/* Said and shown: this slider walks through the word (the speed slider is lower down,
+              with its turtle); a yellow handle and the sounds as steps, not a second blue slider. */}
+          <Bi className="klank-scrub-cap" text={ui('klankScrub', lang)} />
           <input
             type="range" min={0} max={100} step={1} value={at ?? 0}
             onChange={(e) => scrubTo(Number(e.currentTarget.value))}

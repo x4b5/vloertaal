@@ -128,68 +128,55 @@ export default {
     </g>
   ),
 
-  // "de buddy": the colleague who shows you around — Bram points the way, the new colleague beside him
+  // "de buddy": the colleague who shows you around — Bram, the old hand, puts his hand on the shoulder of
+  // Jada, the new colleague; both pleased: he is her buddy.
   'w.buddy': () => (
     <g>
-      <CurveArrow from={[22, 30]} to={[98, 28]} bend={14} color={PAL.sky} width={7} head={12} />
-      <Bust who="jada" x={36} y={116} scale={0.5} expr="pleased" />
-      <Bust who="bram" x={80} y={116} scale={0.56} expr="pleased" bold flip />
-      <Hand pose="point" x={100} y={86} rotate={28} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Bust who="jada" x={38} y={124} scale={0.58} expr="pleased" />
+      <Bust who="bram" x={84} y={122} scale={0.62} expr="pleased" flip />
+      <Hand pose="side" x={70} y={104} rotate={-96} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={22} mirror />
     </g>
   ),
 
-  // "vinden": to find — a map with a dotted route that ends at a red pin, and a sparkle.
-  // On the intro card the pin drops onto the end of the route, then the sparkles show.
-  // On the intro card it plays once and slowly (it happens once: it is found once).
+  // "vinden": to find — Bram holds up the key he was looking for, glad (joy), with sparkles round it.
+  // On the intro card his hand comes up with the key, then the sparkles show (once: it is found once).
   'w.vinden': () => (
     <g>
-      {/* Folded map: three panels */}
-      <g strokeLinejoin="round">
-        <path d="M12 30L42 22V100L12 108Z" fill={PAL.paper} stroke={PAL.paper} strokeWidth="2" />
-        <path d="M42 22L78 30V108L42 100Z" fill={PAL.paperShade} stroke={PAL.paperShade} strokeWidth="2" />
-        <path d="M78 30L108 22V100L78 108Z" fill={PAL.paper} stroke={PAL.paper} strokeWidth="2" />
-      </g>
-      {/* Park and river */}
-      <path d="M16 74Q28 66 38 74V96L16 101Z" fill={PAL.lime} />
-      <path d="M50 26Q58 50 46 64Q36 76 44 100" fill="none" stroke={PAL.ice} strokeWidth="6" strokeLinecap="round" />
-      {/* Route */}
-      <path d="M22 92Q40 84 58 82Q76 80 80 58" fill="none" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" strokeDasharray="1 8" />
-      <circle cx="22" cy="92" r="4" fill={PAL.slate} />
-      {/* Pin */}
-      <Move kind="drop" dy={-24} once>
-        <path d="M82 58C76 50 70 44 70 36A12 12 0 0 1 94 36C94 44 88 50 82 58Z" fill={PAL.red} />
-        <path d="M86 25.5A12 12 0 0 1 94 36C94 44 88 50 82 58V47Z" fill={PAL.redShade} opacity=".8" />
-        <circle cx="82" cy="36" r="4.6" fill={PAL.white} />
+      <Bust who="bram" x={40} y={124} scale={0.66} expr="joy" />
+      <Move kind="from" dy={30} once>
+        {/* The key, between finger and thumb */}
+        <g transform="translate(90 70) rotate(28)">
+          <circle cx="0" cy="0" r="8" fill="none" stroke={PAL.brass} strokeWidth="5" />
+          <path d="M0 -9V-36M0 -30H7M0 -24H5" stroke={PAL.brass} strokeWidth="5" strokeLinecap="round" />
+        </g>
+        <Hand pose="pinch" x={88} y={96} rotate={-8} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={20} />
       </Move>
       <Move kind="show">
-        <Sparkle x={100} y={52} r={7} />
-        <Sparkle x={66} y={22} r={5} />
+        <Sparkle x={70} y={26} r={7} />
+        <Sparkle x={110} y={22} r={6} />
+        <Sparkle x={112} y={56} r={5} />
       </Move>
     </g>
   ),
 
-  // "de taak": the task — a yellow note pinned up: a box to move, and an empty box to tick
+  // "de taak": the task — Bram holds up a clipboard with one job on it: this box onto the shelf (a box,
+  // an arrow, a shelf), with an empty box to tick when it is done.
   'w.taak': () => (
     <g>
-      <g transform="rotate(-4 60 60)">
-        <rect x="18" y="20" width="84" height="84" rx="4" fill={PAL.yellowShade} transform="translate(2 4)" />
-        <rect x="18" y="20" width="84" height="84" rx="4" fill={PAL.yellowLight} />
-        <path d="M102 80V100Q102 104 98 104H82Z" fill={PAL.yellowShade} opacity=".5" />
-        {/* What to do: this box, over there */}
-        <rect x="30" y="44" width="24" height="20" rx="2" fill={PAL.card} />
-        <rect x="30" y="44" width="24" height="5" rx="2" fill={PAL.cardShade} />
-        <rect x="40" y="44" width="4" height="9" fill="#f6dcae" />
-        <Arrow from={[60, 54]} to={[90, 54]} color={PAL.sky} width={6} head={10} />
-        {/* The empty box to tick */}
-        <rect x="30" y="76" width="16" height="16" rx="3" fill={PAL.white} />
-        <rect x="30" y="76" width="16" height="16" rx="3" fill="none" stroke={PAL.line} strokeWidth="2.6" />
-        <path d="M54 84H88" stroke={PAL.cardShade} strokeWidth="3.4" strokeLinecap="round" />
-      </g>
-      {/* Push pin */}
-      <ellipse cx="60" cy="27" rx="4" ry="2" fill="#000" opacity=".15" />
-      <circle cx="58" cy="20" r="8" fill={PAL.red} />
-      <circle cx="61" cy="22" r="5" fill={PAL.redShade} opacity=".6" />
-      <circle cx="55.5" cy="17.5" r="2.4" fill={PAL.white} opacity=".7" />
+      <Bust who="bram" x={84} y={126} scale={0.56} expr="thinking" flip />
+      {/* The clipboard and its one job */}
+      <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.woodShade} transform="translate(2 3)" />
+      <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.wood} />
+      <rect x="14" y="18" width="56" height="72" rx="1" fill={PAL.paper} />
+      <rect x="32" y="7" width="20" height="9" rx="1.5" fill={PAL.steel} />
+      <rect x="18" y="34" width="16" height="14" rx="1" fill={PAL.card} />
+      <rect x="18" y="34" width="16" height="4" fill={PAL.cardShade} />
+      <Arrow from={[37, 41]} to={[50, 41]} color={PAL.sky} width={4} head={7} />
+      <path d="M54 30V52M54 40H67M54 51H67M67 30V52" stroke={PAL.steelDark} strokeWidth="2.4" strokeLinecap="round" />
+      <rect x="22" y="64" width="14" height="14" rx="1.5" fill={PAL.white} stroke={PAL.line} strokeWidth="2.4" />
+      <path d="M42 71H62" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
+      {/* His hand holding it */}
+      <Hand pose="hold" x={72} y={104} rotate={-20} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={20} />
     </g>
   ),
 

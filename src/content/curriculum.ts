@@ -17,7 +17,8 @@ import type { Track } from '../lib/track';
  * load right after the start (src/content/lessonTexts.ts), and the lists of all words, chats and
  * replies below are filled then.
  */
-const [doUnit, toolsUnit, dataUnit, ...workUnits] = workSkeleton.map(skeletonUnit);
+// The first two of work.ts's workUnits: "Wat is er gebeurd?" and "Waarom? Een reden geven" (below).
+const [doUnit, toolsUnit, dataUnit, pastUnit, reasonUnit, ...workUnits] = workSkeleton.map(skeletonUnit);
 export const units: Unit[] = [
   {
     id: 'u.firstday',
@@ -747,6 +748,13 @@ export const units: Unit[] = [
   // learner's own sector stay early. On All topics it sits under Starten (src/content/themes.ts).
   soundsUnit,
   teamworkUnit,
+  // "Wat is er gebeurd?" (u.past: the past tense, "heb … gedaan") and "Waarom? Een reden geven"
+  // (u.reason: want, omdat) right after "Samenwerken" since 5 December 2026 (the owner's choice
+  // after the didactics review): telling what happened and giving a reason are core tasks on the
+  // work floor, and at the very end of the path most learners never got there. Their ids are
+  // the same, so saved progress keeps working.
+  pastUnit,
+  reasonUnit,
   // "Goed communiceren" and "Feedback en overleg" (5 November 2026): right after "Samenwerken",
   // on All topics and on the path: teamwork, communicate, feedback.
   communicateUnit,

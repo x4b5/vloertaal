@@ -24,6 +24,7 @@ import { learnerCountry } from '../content/country';
 import { dutchUi, rulesTrackOn } from '../lib/track';
 import { NlPair } from './NlPair';
 import { Fragment, useEffect, useRef, useState } from 'react';
+import { useMoreBelow } from './useMoreBelow';
 import { applyEnglish } from '../lib/english';
 import { isNextInCourse } from '../lib/exercises';
 import type { Access } from '../lib/access';
@@ -50,6 +51,7 @@ import {
   InfoIcon,
   SpeakerOffIcon,
   BubblesIcon,
+  ChevronDownIcon,
 } from './Icons';
 import { SpeakButton } from './SpeakButton';
 import { useVoices } from './useVoices';
@@ -1009,8 +1011,12 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
   const nextPic = next?.id ? findLesson(next.id)?.lesson.words.find(hasPicture) : undefined;
   // Today's review is not the day's end (the next lesson waits): "Review finished!", not "Done for today".
   const title = kind === 'lesson' ? ui('lessonComplete', lang) : ui('reviewComplete', lang);
+  // More under the pinned Continue (the day's goal, the row to the emergency phrases): a shadow on
+  // the footer's edge and a "more" chevron that scrolls, as in a lesson; at the end of the page
+  // the footer sits under the last row, never over it.
+  const moreBelow = useMoreBelow();
   return (
-    <div className={`player result-screen ${onFaster || onFeel ? 'result-asks' : ''}`}>
+    <div className={`player result-screen ${onFaster || onFeel ? 'result-asks' : ''} ${workTry ? 'result-has-worktry' : ''}`}>
       <div className="player-body result">
         <div className="result-hero">
           {/* Bram (the one with the thumb up) says one calm line. */}
@@ -1022,6 +1028,10 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
               2 November 2026. */}
         </div>
         <h1 className="result-title" tabIndex={-1} ref={titleRef}><Bi text={title} /></h1>
+        {/* "Probeer het vandaag op je werk" right under the title, above the numbers: it ties the
+            lesson to the work floor, and under the pinned Continue it was never seen (the UX
+            critic, 5 December 2026). */}
+        {workTry && <WorkTry line={workTry} lang={lang} />}
         <div className="result-stats" dir={rtl ? 'rtl' : undefined}>
           <StatCard
             tone="green"
@@ -1106,7 +1116,6 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
             </span>
           </p>
         )}
-        {workTry && <WorkTry line={workTry} lang={lang} />}
         {/* After many mistakes: the next lesson is shorter. Plain, no judgement. */}
         {easier && (
           <p className="result-line result-easier" dir={rtl ? 'rtl' : undefined}>
@@ -1146,7 +1155,18 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
           </button>
         )}
       </div>
-      <footer className="player-foot">
+      <footer className={`player-foot ${moreBelow ? 'foot-more' : ''}`}>
+        {moreBelow && (
+          <button
+            type="button"
+            className="foot-more-btn result-more"
+            aria-label={said(ui('scrollDown', lang))}
+            lang={saidLang(ui('scrollDown', lang))}
+            onClick={() => window.scrollBy({ top: Math.round(window.innerHeight * 0.5), behavior: still ? 'auto' : 'smooth' })}
+          >
+            <ChevronDownIcon size={22} />
+          </button>
+        )}
         <div className="foot-inner">
           {/* Once, after 3 lessons in a row without a mistake: the question, in the footer right
               above Ja and Nee, so it is always in view with them (also on a small phone). */}

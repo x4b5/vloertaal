@@ -62,12 +62,14 @@ export type Exercise =
   | { kind: 'saying'; saying: LessonSaying }
   /** "What do you do?": the tip's situation with shuffled options. */
   | { kind: 'situation'; tip: CultureTip; options: CultureTip['options'] }
-  /** "Say it": hear the Dutch, record yourself, compare, rate yourself. Never graded (lib/speaking.ts).
+  /** "Say it": hear the Dutch, record yourself, compare, check yourself on two questions ("Zei je
+   *  alle woorden?", "Zou je collega het verstaan?"). Never graded (lib/speaking.ts).
    *  `turn` ("Wat zeg je?", right after that chat): the colleague's line is heard and the learner
    *  says the reply (`item`) first; only then is the reply shown and played as the example.
-   *  `work` ("Wat zeg je?" on the sentence of "Probeer het vandaag", workTurn): the same, with the
-   *  moment of that card as the question. */
-  | { kind: 'speak'; item: SpeakItem; turn?: Dialogue; work?: WorkTurn }
+   *  `before` (with `turn`): the chat is the one of the lesson before, said again from memory
+   *  before this lesson's sentences (withBeforeTurn). `work` ("Wat zeg je?" on the sentence of
+   *  "Probeer het vandaag", workTurn): the same, with the moment of that card as the question. */
+  | { kind: 'speak'; item: SpeakItem; turn?: Dialogue; before?: true; work?: WorkTurn }
   /** "Hoe zeg je het?": the card of one sound (src/components/KlankCard.tsx), at the start of a
    *  Klanken lesson (klankStepsFor). Only looked at and listened to: never graded. */
   | { kind: 'klank'; klank: KlankId }
@@ -1059,7 +1061,13 @@ export function buildRuleLesson(lesson: Lesson, opts: { seed?: number; review?: 
 // so they stay: a learner has still had that many topics before each step.
 // past ("Zeg dat het klaar is", docs/verleden-tijd.md, 4 December 2026): from the same topic as
 // front. A lesson that could have both gets one of the two (pickPattern), so no lesson grows.
-export const PROGRESSION = { pickDutch: 4, type: 4, chatHint: 4, audioBuild: 7, reverseChat: 10, front: 47, past: 47, buildAll: 48 } as const;
+// front and past 14 (were 47) since 5 December 2026, the owner's choice after the didactics review:
+// saying what happened and putting the time first are needed on the work floor right away, and at
+// topic 47 most learners never got there. "Wat is er gebeurd?" (u.past) now comes right after
+// "Samenwerken" (src/content/curriculum.ts): topic 11 to 14 on the paths, so from 14 on the learner
+// has had it (on Productie's path, with four own units early, it is u.past itself, which teaches
+// that form). buildAll stays 48: all tiles at once is a step of its own, late on the path.
+export const PROGRESSION = { pickDutch: 4, type: 4, chatHint: 4, audioBuild: 7, reverseChat: 10, front: 14, past: 14, buildAll: 48 } as const;
 
 /** A line of a lesson that can be built: its sentences and the lines of its chats. */
 function linesOf(lesson: Lesson): Sentence[] {
@@ -1471,10 +1479,16 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   const spoken = work ? [...out, work] : withSpeaking<Exercise>(out, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0);
   // "Wat zeg je?" after a chat: in a lesson of its own (not a review of a topic, not today's
   // review, not the shorter lesson after many mistakes), for a chat whose two lines are recorded.
-  const turnFor = !mix && !easy && opts.recorded ? dialogues.find((d) => opts.recorded!(d.prompt.nl) && opts.recorded!(d.reply.nl)) : undefined;
+  const both = (d: Dialogue) => opts.recorded!(d.prompt.nl) && opts.recorded!(d.reply.nl);
+  const turnFor = !mix && !easy && opts.recorded ? dialogues.find(both) : undefined;
   // With "Zet het vooraan" there is no picture choice: the reversed chat (a chat of the lesson
   // before) then makes room, so the lesson never grows past its 21.
-  return unwritten(turnFor ? withTurn(spoken, turnFor, [secondListen, pictureChoice, turnedChat]) : spoken);
+  const turned1 = turnFor ? withTurn(spoken, turnFor, [secondListen, pictureChoice, turnedChat]) : spoken;
+  // A second "Wat zeg je?" (the didactics review, 5 December 2026: two or three turns a lesson
+  // instead of one): the chat of the lesson before, said again from memory (withBeforeTurn).
+  const earlier = !mix && !easy && opts.recorded ? reverseDialogue(lesson) : undefined;
+  const sayIt = spoken.find((e) => e.kind === 'speak' && !e.turn && !e.work);
+  return unwritten(earlier && both(earlier) && !dialogues.includes(earlier) ? withBeforeTurn(turned1, earlier, [pictureChoice, secondListen, turnedChat, sayIt]) : turned1);
 }
 
 /**
@@ -1526,6 +1540,33 @@ export function withTurn(list: Exercise[], dialogue: Dialogue, instead: readonly
   const out = [...list.slice(0, at + 1), turn, ...list.slice(at + 1)].filter((e) => e !== drop);
   const next = out.indexOf(turn) + 1;
   if (out[next]?.kind === 'speak' && out[next + 1]) [out[next], out[next + 1]] = [out[next + 1], out[next]];
+  return out;
+}
+
+/**
+ * The second "Wat zeg je?" of a lesson (the owner's choice after the didactics review, 5 December
+ * 2026: two or three speaking turns a lesson instead of one, and more speaking than recognising):
+ * the colleague says the line of the chat of the lesson before (`dialogue`, the one a later unit
+ * also asks the other way round), and the learner says its reply from memory, then hears it. It
+ * comes before this lesson's first sentence to build (else before its chat), so it is never next
+ * to the other speaking exercises at the end, and it asks a reply learned a lesson ago (spaced
+ * retrieval). In a long lesson (TURN_LONG) it takes the place of the first of `instead` still in
+ * it (the picture choice, the second "what do you hear", the reversed chat of that same chat, or
+ * else the plain "say it", so the lesson keeps as many speaking exercises); with none left it is
+ * not added (the lesson never grows past its 21). Nothing else moves.
+ */
+export function withBeforeTurn(list: Exercise[], dialogue: Dialogue, instead: readonly (Exercise | undefined)[]): Exercise[] {
+  const long = list.length >= TURN_LONG;
+  const drop = long ? instead.find((e) => e && list.includes(e)) : undefined;
+  if (long && !drop) return list;
+  const rest = list.filter((e) => e !== drop);
+  const build = rest.findIndex((e) => e.kind === 'build');
+  const at = build >= 0 ? build : rest.findIndex((e) => e.kind === 'chat' && !e.reverse);
+  if (at < 0) return list;
+  const turn: Exercise = { kind: 'speak', item: { id: dialogue.reply.id, nl: dialogue.reply.nl, en: dialogue.reply.en }, turn: dialogue, before: true };
+  const out = [...rest.slice(0, at), turn, ...rest.slice(at)];
+  // Never two speaking exercises in a row (a lesson without sentences: its chat comes next).
+  if (out[at - 1]?.kind === 'speak') return list;
   return out;
 }
 

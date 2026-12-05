@@ -19,6 +19,22 @@
   border: 2px solid var(--line);
 }
 .klank-play:active .mouth { transform: translateY(1px); }
+/* What the button does, in sight: a blue speaker with the sound's letters under the mouths
+   (blue is the app's colour for audio, as the word's speaker). */
+.klank-play { position: relative; }
+.klank-play-cue {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 4px; padding: 4px 18px 4px 14px;
+  border-radius: 999px; background: var(--blue); color: var(--on-blue); font-size: 1.3rem; font-weight: 600; line-height: 1;
+}
+.klank-play:hover .klank-play-cue { background: var(--blue-hover); }
+.klank-play:active .klank-play-cue { transform: translateY(1px); filter: brightness(0.94); }
+/* In a lesson (compact, the letters already beside the mouth): only the speaker, as a badge on the
+   front view's corner, so the card keeps its height. */
+.klank-compact .klank-play-cue {
+  position: absolute; bottom: -4px; inset-inline-start: calc(50% - 4px); margin: 0; padding: 0;
+  width: 44px; height: 44px; min-height: 0; justify-content: center; border: 3px solid var(--card);
+}
+.klank-compact .klank-play-cue-letters { display: none; }
 /* The front and the side view next to each other; the side view is always a face looking left (also in a right-to-left page). */
 .klank-views { display: flex; justify-content: center; gap: 10px; width: 100%; direction: ltr; }
 .klank-views .mouth { flex: 0 1 auto; min-width: 0; }
@@ -75,8 +91,20 @@
 }
 .klank-slider input[type='range']:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 8px; }
 .klank-speed-now { min-width: 2.6em; font-weight: 600; font-size: 1.15rem; color: var(--ink); text-align: end; }
-.klank-scrub-parts { display: flex; padding: 0 10px; font-size: 1.15rem; font-weight: 600; color: var(--ink); }
-.klank-scrub-parts > span { flex-basis: 0; text-align: center; }
+.klank-scrub-parts { display: flex; gap: 4px; padding: 0 2px; font-size: 1.15rem; font-weight: 600; color: var(--ink); }
+.klank-scrub-parts > span { flex-basis: 0; min-width: 0; text-align: center; padding: 2px 0; border: 2px solid var(--line); border-radius: 8px; background: var(--concrete); }
+/* The word slider (the UX critic, 5 December 2026): 44 px to touch (it was a 10-px strip: the
+   column let the input shrink to its track), and its own look, so it is not taken for the speed
+   slider: a caption above, a yellow handle like the lit letters, the sounds as steps under it. */
+.klank-scrub { width: min(100%, 22rem); }
+.klank-slider.klank-scrub input[type='range'] { flex: none; height: 44px; }
+.klank-scrub-cap { align-self: center; font-size: 0.9rem; font-weight: 600; color: var(--ink-2); text-align: center; }
+.klank-scrub-cap .bi-help { --help-size: 0.9em; }
+.klank-scrub input[type='range']::-webkit-slider-runnable-track { background: repeating-linear-gradient(to right, var(--line) 0 10px, transparent 10px 14px); }
+.klank-scrub input[type='range']::-moz-range-track { background: repeating-linear-gradient(to right, var(--line) 0 10px, transparent 10px 14px); }
+.klank-scrub input[type='range']::-webkit-slider-thumb { border-radius: 10px; width: 30px; height: 38px; margin-top: -14px; background: var(--yellow); border: 3px solid var(--on-yellow); }
+.klank-scrub input[type='range']::-moz-range-thumb { border-radius: 10px; width: 24px; height: 32px; background: var(--yellow); border: 3px solid var(--on-yellow); }
+.klank-scrub-parts > .klank-now { margin: 0; padding: 2px 0; border-color: var(--on-yellow); }
 
 /* In a lesson (LessonPlayer): a smaller mouth and less room, so the card and Continue fit a small phone. */
 .klank-compact { gap: 10px; padding: 10px 14px 14px; }

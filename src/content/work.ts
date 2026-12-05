@@ -6172,6 +6172,13 @@ const recreationUnit = unit('recreation', 'Campsite, park and events', 'Recreati
 const byId = (id: string) => coreUnits.find((u) => u.id === id)!;
 
 export const workUnits: Unit[] = [
+  // "Wat is er gebeurd?" and "Waarom? Een reden geven" (4 December 2026) first: the course puts them
+  // right after "Samenwerken" (src/content/curriculum.ts), not after the units of this list. Telling
+  // what happened and giving a reason are core tasks on the work floor (the owner's choice, 5
+  // December 2026, after the didactics review); before, they came at the very end of the path.
+  // Only their place changed: their ids, and so saved progress, are the same.
+  pastUnit,
+  reasonUnit,
   applyUnit,
   { ...byId('u.contract'), lessons: [...byId('u.contract').lessons, ...contractMore] },
   // "Werken via een uitzendbureau" (23 November 2026, the owner's request): a basis unit right after
@@ -6249,10 +6256,6 @@ export const workUnits: Unit[] = [
   safeworkUnit,
   // Productie's fourth own unit (23 November 2026), at the very end (see "Operator in the process industry" above).
   processUnit,
-  // "Wat is er gebeurd?" (4 December 2026), a basis unit at the very end (see "What happened?" above).
-  pastUnit,
-  // "Waarom? Een reden geven" (4 December 2026), a basis unit at the very end (see "Why? Giving a reason" above).
-  reasonUnit,
   // "Klanten helpen" (4 December 2026), a basis unit at the very end (see "Helping customers" above).
   customersUnit,
   // The own units of the new sector Dieren (4 December 2026), at the very end (see "Animals: the

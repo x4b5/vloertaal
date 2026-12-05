@@ -156,14 +156,14 @@ export default {
     </g>
   ),
 
-  // "meekijken": two people bent together over one paper
+  // "meekijken": to look along with someone — Amina and Henk, big, bend their heads together over one
+  // small paper held between them: both look at it.
   'w.meekijken': () => (
     <g>
-      <Bust who="amina" x={36} y={112} scale={0.52} tilt={12} expr="thinking" />
-      <Bust who="henk" x={84} y={112} scale={0.52} tilt={-12} expr="neutral" />
-      {/* The paper they both look at, held up in front of them */}
-      <g transform="rotate(-5 60 92)">
-        <Paper x={36} y={74} w={48} h={34} lines={3} />
+      <Bust who="amina" x={34} y={124} scale={0.62} tilt={14} expr="thinking" />
+      <Bust who="henk" x={86} y={124} scale={0.62} tilt={-14} expr="neutral" />
+      <g transform="rotate(-4 60 96)">
+        <Paper x={44} y={86} w={32} h={24} lines={3} />
       </g>
     </g>
   ),

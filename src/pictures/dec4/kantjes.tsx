@@ -1,40 +1,32 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shine } from '../kit';
+import { Ground, PAL } from '../kit';
+import { Figure } from '../bust';
 
 export default {
   // "de kantjes ervan aflopen" (literally: to walk the little edges off it): to do as little as you
-  // can (round 7, 5 December 2026) — a floor seen from above that was swept only along its edges: a
-  // clean light band all round, the middle still grey with dirt, crumbs and a paper ball. The push
-  // broom lies big on the clean front edge; a blue arrow goes round along the band, never across.
+  // can (round 8, 5 December 2026) — Bram leans on the handle of his push broom with both hands, his
+  // weight on one leg, and looks on without a hurry; the floor at his feet is swept only a little
+  // (a clean strip behind the broom), the rest is still full of crumbs and bits of paper.
   'w.kantjes': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={102} rx={54} ry={4} />
-      {/* The floor: its front edge and right side, then the top, swept clean along the edges */}
-      <path d="M6 96H82V102H6Z" fill={PAL.steel} />
-      <path d="M82 96L114 46V52L82 102Z" fill={PAL.steelDark} />
-      <path d="M6 96L38 46H114L82 96Z" fill={PAL.paper} />
-      {/* The middle, not swept: grey dirt with crumbs and a paper ball */}
-      <path d="M25 86.6L43.2 58.4H96.6L78.4 86.6Z" fill={PAL.mist} />
+      <Ground cx={60} cy={105} rx={54} ry={4} />
+      {/* The dirty floor: crumbs and paper scraps on the right, a little clean strip on the left */}
       <g fill={PAL.steel}>
-        <circle cx="38" cy="80" r="2.4" />
-        <circle cx="52" cy="66" r="2" />
-        <circle cx="66" cy="82" r="2.6" />
-        <circle cx="82" cy="64" r="2.2" />
-        <circle cx="47" cy="75" r="1.6" />
-        <circle cx="74" cy="72" r="1.8" />
+        <circle cx="74" cy="102" r="2.2" />
+        <circle cx="84" cy="99" r="1.8" />
+        <circle cx="96" cy="103" r="2.4" />
+        <circle cx="106" cy="99" r="1.8" />
+        <circle cx="90" cy="105" r="1.6" />
       </g>
-      <path d="M57 74l4 -3 4 2 -1 4 -5 1z" fill={PAL.cardShade} />
-      <path d="M85 74q4 -5 9 -1q1 5 -4 6q-5 0 -5 -5z" fill={PAL.white} stroke={PAL.line} strokeWidth="1.4" />
-      {/* The way the broom went: round along the clean band */}
-      <path d="M20 91H76L101 52H43L28 76" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeDasharray="6 6" />
-      <path d="M22.6 85.8L24.4 72.6L33.8 79.6Z" fill={PAL.sky} />
-      {/* The push broom on the front edge: the handle up to the right, the red head, dark bristles */}
-      <path d="M106 12L74 88" stroke={PAL.wood} strokeWidth="6" />
-      <Shine d="M103 19L96 36" width={2} opacity={0.5} />
-      <path d="M48 90H98L100 101H46Z" fill={PAL.slate} />
-      <path d="M88 90H98L100 101H90Z" fill={PAL.slateDark} />
-      <rect x="46" y="82" width="54" height="10" rx="2" fill={PAL.red} />
-      <rect x="88" y="82" width="12" height="10" rx="2" fill={PAL.redShade} />
+      <path d="M78 98l5 -3 4 2 -1 5 -6 1z" fill={PAL.cardShade} />
+      <path d="M98 94q4 -4 8 -1q1 5 -4 6q-5 0 -4 -5z" fill={PAL.white} stroke={PAL.line} strokeWidth="1.4" />
+      {/* The push broom standing on its head, the handle up to his hands */}
+      <path d="M58 104L52 40" stroke={PAL.wood} strokeWidth="4.6" />
+      <rect x="40" y="96" width="36" height="7" rx="1.6" fill={PAL.red} />
+      <path d="M41 103H75L76 107H40Z" fill={PAL.slate} />
+      {/* Bram leaning on it, both hands on the top of the handle */}
+        <Figure who="bram" x={30} y={104} s={0.96} step={0.25} expr="neutral" gaze={[1, 0]}
+          near={[[19, -58], [21, -64]]} far={[[8, -58], [19, -66]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

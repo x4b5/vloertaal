@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine, limb } from '../kit';
-import { Figure } from '../bust';
+import { Ground, Hand, PAL, SKIN, Shade, Shine, limb } from '../kit';
+import { StrangerBust } from '../bust';
 
 /**
  * The brown dog of the "Dierverzorging" pictures (the same shape in each picture that needs it, so
@@ -73,21 +73,16 @@ function SitDog({ x, y, s = 1, flip = false, up = false }: { x: number; y: numbe
 
 export default {
   // "de eigenaar": the owner (of the pet: the lesson "The owner and the pet") — a man in his own
-  // clothes (a dark coat, no work clothes: not one of the workers) stands holding his dog on a short
-  // lead; the brown dog sits beside him and looks up at him. Round 7 (5 December 2026): the man a
-  // little bigger, and his whole silhouette has a rim in PAL.steel (the same figure drawn once more
-  // under itself with a stroke), so the dark coat reads on the dark card.
-  'w.eigenaar': () => {
-    const owner = <Figure who="stranger" x={40} y={105} s={0.98} step={0.1} near={[[13.6, -58], [19, -47]]} />;
-    return (
-      <g strokeLinecap="round" strokeLinejoin="round">
-        <Ground cx={60} cy={105} rx={50} ry={4} />
-        <g stroke={PAL.steel} strokeWidth="3.2">{owner}</g>
-        {owner}
-        <SitDog x={84} y={105} s={0.6} up />
-        {/* The lead, slack, from his hand to the collar */}
-        <path d="M59.5 63Q72 84 92.6 69.6" fill="none" stroke={PAL.red} strokeWidth="2.6" />
-      </g>
-    );
-  },
+  // clothes (the faceless stranger in his dark suit, with its lighter rim: not one of the workers, not
+  // the vet) bends his hand to his own dog and strokes its head; the brown dog sits close against him
+  // and looks up at him: it is his. Round 8: the man big, as a bust, his hand on the dog.
+  'w.eigenaar': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Ground cx={84} cy={106} rx={30} ry={4} />
+      <StrangerBust x={38} y={126} scale={0.74} />
+      <SitDog x={96} y={106} s={0.66} flip up />
+      {/* His hand on the dog's head */}
+      <Hand pose="side" x={66} y={80} rotate={48} scale={0.52} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={26} />
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;

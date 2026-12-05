@@ -1,41 +1,41 @@
 import type { JSX } from 'react';
 import { PAL } from '../kit';
+import { Bust } from '../bust';
 
-/** Which days (0-6, Monday to Sunday) each of the four colleagues works this week. */
-const WEEK: [string, number[]][] = [
-  [PAL.orange, [0, 1, 2, 3, 4]],
-  [PAL.green, [2, 3, 4, 5, 6]],
-  [PAL.blue, [0, 1, 4, 5]],
-  [PAL.purple, [0, 1, 2, 3, 6]],
+/** Which days (0-6, Monday to Sunday) each row works this week; the first row is Bram's. */
+const WEEK: number[][] = [
+  [0, 1, 2, 3, 4],
+  [2, 3, 4, 5, 6],
+  [0, 1, 4, 5],
 ];
 
 export default {
-  // "het weekrooster": the weekly roster (who works when this week) — a sheet pinned up on the wall:
-  // seven day columns under a dark header (the last two, the weekend, a little apart), and four rows,
-  // one per colleague, with a coloured block on each day that person works. ("het rooster" of l.clock
-  // is the long bars with the faces; this is one week, day by day.)
+  // "het weekrooster": the weekly roster (who works when this week) — a sheet pinned to the wall: seven
+  // day columns under a dark header (the weekend's two a little lighter), and three rows of square day
+  // blocks, one row per colleague; Bram stands in front of it, and his row is the orange one with a
+  // yellow band behind it. ("het rooster" of l.clock is long bars with faces; this is one week, day by day.)
   'w.weekrooster': () => {
-    const col = (d: number) => 18 + d * 12.6 + (d > 4 ? 2 : 0);
+    const col = (d: number) => 30 + d * 11;
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         {/* The sheet */}
-        <rect x="10" y="20" width="100" height="86" rx="5" fill={PAL.paperShade} transform="translate(0 4)" />
-        <rect x="10" y="20" width="100" height="86" rx="5" fill={PAL.white} />
-        {/* The day header */}
+        <rect x="12" y="8" width="96" height="66" rx="2" fill={PAL.paperShade} transform="translate(0 3)" />
+        <rect x="12" y="8" width="96" height="66" rx="2" fill={PAL.white} />
         {Array.from({ length: 7 }, (_, d) => (
-          <rect key={d} x={col(d)} y="28" width="10" height="10" rx="2.5" fill={d > 4 ? PAL.steel : PAL.slate} />
+          <rect key={d} x={col(d)} y="14" width="9" height="7" rx="1" fill={d > 4 ? PAL.steel : PAL.slate} />
         ))}
-        {/* The four rows */}
-        {WEEK.map(([c, days], r) =>
-          Array.from({ length: 7 }, (_, d) => (
-            <rect key={`${r}-${d}`} x={col(d)} y={46 + r * 14.5} width="10" height="10" rx="2.5" fill={days.includes(d) ? c : PAL.paperShade} />
-          )),
-        )}
-        {/* The pins */}
-        <circle cx="22" cy="20" r="5" fill={PAL.red} />
-        <circle cx="98" cy="20" r="5" fill={PAL.red} />
-        <circle cx="20.6" cy="18.6" r="1.6" fill={PAL.white} opacity=".7" />
-        <circle cx="96.6" cy="18.6" r="1.6" fill={PAL.white} opacity=".7" />
+        {/* Bram's row, marked */}
+        <rect x="15" y="26" width="92" height="15" rx="2" fill={PAL.yellowLight} />
+        {WEEK.map((days, r) => (
+          <g key={r}>
+            <circle cx="22" cy={33.5 + r * 15} r="4" fill={r === 0 ? PAL.orange : PAL.steel} />
+            {Array.from({ length: 7 }, (_, d) => (
+              <rect key={d} x={col(d)} y={29 + r * 15} width="9" height="9" rx="1" fill={days.includes(d) ? (r === 0 ? PAL.orange : PAL.blueLight) : PAL.paperShade} />
+            ))}
+          </g>
+        ))}
+        {/* Bram in front, looking at it */}
+        <Bust who="bram" x={28} y={124} scale={0.42} expr="pleased" />
       </g>
     );
   },

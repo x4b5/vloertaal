@@ -1,53 +1,37 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shine, r1 } from '../kit';
+import { Arrow, PAL, Shine } from '../kit';
 
-/** The pads lie flat, friction side up, seen from the front and a little above: depth goes right and up. */
-const DX = 0.3;
-const DY = -0.75;
-/** The outlines below are drawn this much bigger along the pad (KX) and into the picture (KZ). */
-const KX = 1.6;
-const KZ = 1.2;
-/** Plan outlines (x along the pad, z into the picture): the friction block, a curved slab like the arc of the disc. */
-const PAD: [number, number][] = [
-  [3, 2], [12, 4.5], [21, 5.5], [30, 4.5], [39, 2], [41, 14], [32, 19], [21, 21], [10, 19], [1, 14],
-];
-/** The steel backing plate: a bit bigger, with an ear at each end. */
-const PLATE: [number, number][] = [
-  [-4, 4], [0, 0], [10, 2.5], [21, 3.5], [32, 2.5], [42, 0], [46, 4], [44, 15], [33, 21.5], [21, 23.5], [9, 21.5], [-2, 15],
-];
-
-/** One pad, the front left corner of its plate at (x, y) on the floor, its friction block `t` thick. */
-const pad = (x: number, y: number, t: number) => {
-  const P = (pts: [number, number][], h: number) =>
-    `M${pts.map(([a, z]) => `${r1(x + a * KX + z * KZ * DX)} ${r1(y - h + z * KZ * DY)}`).join('L')}Z`;
-  const sweep = (pts: [number, number][], h0: number, h1: number, fill: string) =>
-    Array.from({ length: Math.ceil(h1 - h0) + 1 }, (_, i) => Math.min(h0 + i, h1)).map((h) => (
-      <path key={`${fill}${h}`} d={P(pts, h)} fill={fill} stroke={fill} strokeWidth="1.2" strokeLinejoin="round" />
-    ));
-  const top = 4 + t;
-  return (
-    <g>
-      {/* The steel plate: its edge, its top */}
-      {sweep(PLATE, 0, 4, PAL.steel)}
-      <path d={P(PLATE, 4)} fill={PAL.mist} stroke={PAL.mist} strokeWidth="1.2" strokeLinejoin="round" />
-      {/* The friction block: its edge (as thick as it is), its face with the groove */}
-      {sweep(PAD, 4, top, PAL.slateDark)}
-      <path d={P(PAD, top)} fill={PAL.slate} stroke={PAL.slate} strokeWidth="1.2" strokeLinejoin="round" />
-      <path d={`M${r1(x + 21 * KX + 7 * KZ * DX)} ${r1(y - top + 7 * KZ * DY)}L${r1(x + 21 * KX + 18 * KZ * DX)} ${r1(y - top + 18 * KZ * DY)}`} stroke={PAL.slateDark} strokeWidth="2.4" strokeLinecap="round" />
-    </g>
-  );
-};
+/** The brake pad: the steel backing plate with its ears and the dark friction block, curved like the disc's rim. */
+const pad = (
+  <g strokeLinejoin="round">
+    <path d="M-20 -6Q0 -12 20 -6L22 2Q0 -4 -22 2Z" fill={PAL.mist} stroke={PAL.mist} strokeWidth="1.2" />
+    <path d="M-16 0Q0 -5 16 0L16 12Q0 8 -16 12Z" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
+    <path d="M0 -3V9" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
+  </g>
+);
 
 export default {
-  // "het remblok": the brake pad — two pads lying friction side up, each a steel backing plate with a dark
-  // friction block on it: at the back a new one with a thick block, in front a worn one with a thin block.
+  // "het remblok": the brake pad — the brake disc of a car wheel seen from the side, with the red brake
+  // calliper clamped over its top edge; one brake pad has come out of the calliper (an arrow shows where it
+  // goes in), big and clear: a steel backing plate with a dark friction block.
   'w.remblok': () => (
-    <g>
-      <Ground cx={62} cy={60} rx={44} ry={5} />
-      {pad(18, 58, 18)}
-      <Shine d="M27.5 26Q34 22.5 41 21.5" width={2.6} opacity={0.5} />
-      <Ground cx={56} cy={102} rx={44} ry={5} />
-      {pad(12, 100, 3)}
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The disc with its hub and wheel studs */}
+      <circle cx="54" cy="70" r="38" fill={PAL.steel} />
+      <circle cx="54" cy="70" r="30" fill={PAL.mist} />
+      <circle cx="54" cy="70" r="15" fill={PAL.steel} />
+      <circle cx="54" cy="70" r="7" fill={PAL.steelDark} />
+      {[0, 72, 144, 216, 288].map((a) => {
+        const r = (a * Math.PI) / 180;
+        return <circle key={a} cx={54 + 11 * Math.cos(r)} cy={70 + 11 * Math.sin(r)} r="2" fill={PAL.slate} />;
+      })}
+      <Shine d="M30 54Q36 44 46 40" width={3} opacity={0.8} />
+      {/* The calliper over the top edge */}
+      <path d="M30 28Q54 18 78 28L80 46Q54 38 28 46Z" fill={PAL.red} />
+      <path d="M30 28Q54 18 78 28L79 34Q54 26 29 34Z" fill={PAL.redShade} />
+      {/* The pad, out of the calliper */}
+      <g transform="translate(100 80) rotate(76) scale(1.35)">{pad}</g>
+      <Arrow from={[100, 58]} to={[84, 40]} color={PAL.sky} width={5} head={9} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
