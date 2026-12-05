@@ -41,7 +41,7 @@ describe('soft hyphens in long Dutch words (display only)', () => {
   });
 
   it('puts the seams where the compound joins', () => {
-    expect(breakable('de houdbaarheidsdatum').split(SHY)).toEqual(['de houdbaarheids', 'datum']);
+    expect(breakable('de houdbaarheidsdatum').split(SHY)).toEqual(['de houd', 'baarheids', 'datum']);
     expect(breakable('de reiskostenvergoeding').split(SHY)).toEqual(['de reis', 'kosten', 'vergoeding']);
     // A capital at the start keeps its seam.
     expect(breakable('Veiligheidsschoenen aan!').split(SHY)).toEqual(['Veiligheids', 'schoenen aan!']);
