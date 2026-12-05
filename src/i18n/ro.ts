@@ -922,6 +922,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "În camera de congelare port haine termice.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': "Poți să conduci puțin stivuitorul retractabil?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Nu, n-am voie. N-am făcut instruirea pentru asta.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "Bazele", // nieuw, nalezen
+    'l.pronouns': "eu, tu, noi, ei", // nieuw, nalezen
+    'w.ik': "eu", // nieuw, nalezen
+    'w.jij': "tu (și: je)", // nieuw, nalezen
+    'w.wij': "noi (și: we)", // nieuw, nalezen
+    'w.ze': "ei, ele (și: ea)", // nieuw, nalezen
+    's.pronouns.1': "Eu sunt Sara. Tu cine ești?", // nieuw, nalezen
+    's.pronouns.2': "Suntem colegi.", // nieuw, nalezen
+    's.pronouns.3': "Ei mă ajută.", // nieuw, nalezen
+    'c.pronouns.q': "Sunt noi?", // nieuw, nalezen
+    'c.pronouns.a': "Da. Noi îi ajutăm.", // nieuw, nalezen
+    'l.haveandbe': "Eu sunt, eu am", // nieuw, nalezen
+    'w.ikben': "eu sunt (de la zijn: a fi)", // nieuw, nalezen
+    'w.ikheb': "eu am (de la hebben: a avea)", // nieuw, nalezen
+    'w.niet': "nu", // nieuw, nalezen
+    'w.geen': "niciun, nicio, nu … (înaintea unui lucru: geen tijd = nu am timp)", // nieuw, nalezen
+    's.haveandbe.1': "Nu am timp.", // nieuw, nalezen
+    's.haveandbe.2': "Nu sunt eu șeful.", // nieuw, nalezen
+    's.haveandbe.3': "Abia am început. Încă nu am un buddy.", // nieuw, nalezen
+    'c.haveandbe.q': "Ai un moment?", // nieuw, nalezen
+    'c.haveandbe.a': "Nu, scuze. Nu acum.", // nieuw, nalezen
+    'l.onetofour': "De la unu la patru", // nieuw, nalezen
+    'w.een': "unu (1)", // nieuw, nalezen
+    'w.twee': "doi (2)", // nieuw, nalezen
+    'w.drie': "trei (3)", // nieuw, nalezen
+    'w.vier': "patru (4)", // nieuw, nalezen
+    's.onetofour.1': "Am doi colegi.", // nieuw, nalezen
+    's.onetofour.2': "Avem un singur șef.", // nieuw, nalezen
+    's.onetofour.3': "Unu, doi, trei, patru: e corect.", // nieuw, nalezen
+    'c.onetofour.q': "Sunteți trei?", // nieuw, nalezen
+    'c.onetofour.a': "Nu, suntem patru.", // nieuw, nalezen
+    'l.mustcan': "Trebuie, pot", // nieuw, nalezen
+    'w.ikmoet': "trebuie (de la moeten)", // nieuw, nalezen
+    'w.ikkan': "pot (de la kunnen)", // nieuw, nalezen
+    'w.ikwil': "vreau (de la willen)", // nieuw, nalezen
+    'w.ikmag': "am voie (de la mogen)", // nieuw, nalezen
+    's.mustcan.1': "Trebuie să merg la toaletă.", // nieuw, nalezen
+    's.mustcan.2': "Nu-l găsesc.", // nieuw, nalezen
+    's.mustcan.3': "Vreau să ajut. Am voie?", // nieuw, nalezen
+    'c.mustcan.q': "Mă poți ajuta?", // nieuw, nalezen
+    'c.mustcan.a': "Da, pot. Ce trebuie să fac?", // nieuw, nalezen
+    'l.fivetoeight': "De la cinci la opt", // nieuw, nalezen
+    'w.vijf': "cinci (5)", // nieuw, nalezen
+    'w.zes': "șase (6)", // nieuw, nalezen
+    'w.zeven': "șapte (7)", // nieuw, nalezen
+    'w.acht': "opt (8)", // nieuw, nalezen
+    's.fivetoeight.1': "Încep la ora șapte.", // nieuw, nalezen
+    's.fivetoeight.2': "Șase și cu doi fac opt.", // nieuw, nalezen
+    's.fivetoeight.3': "Încă de cinci ori.", // nieuw, nalezen
+    'c.fivetoeight.q': "Câți colegi sunt azi?", // nieuw, nalezen
+    'c.fivetoeight.a': "Opt: șapte colegi și eu.", // nieuw, nalezen
+    'l.ninetotwelve': "De la nouă la doisprezece", // nieuw, nalezen
+    'w.negen': "nouă (9)", // nieuw, nalezen
+    'w.tien': "zece (10)", // nieuw, nalezen
+    'w.elf': "unsprezece (11)", // nieuw, nalezen
+    'w.twaalf': "doisprezece (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "La ora douăsprezece sunt aici.", // nieuw, nalezen
+    's.ninetotwelve.2': "Unsprezece sau doisprezece? Încă o dată, vă rog.", // nieuw, nalezen
+    's.ninetotwelve.3': "Suntem zece.", // nieuw, nalezen
+    'c.ninetotwelve.q': "Începi la ora zece?", // nieuw, nalezen
+    'c.ninetotwelve.a': "Nu, la ora nouă.", // nieuw, nalezen
+    'l.fourteen': "De la paisprezece la optsprezece", // nieuw, nalezen
+    'w.veertien': "paisprezece (14)", // nieuw, nalezen
+    'w.vijftien': "cincisprezece (15)", // nieuw, nalezen
+    'w.zestien': "șaisprezece (16)", // nieuw, nalezen
+    'w.achttien': "optsprezece (18)", // nieuw, nalezen
+    's.fourteen.1': "Lucrez cincisprezece ore.", // nieuw, nalezen
+    's.fourteen.2': "Nu, nu șaisprezece: paisprezece.", // nieuw, nalezen
+    's.fourteen.3': "Suntem șaisprezece colegi.", // nieuw, nalezen
+    'c.fourteen.q': "Câți ani ai?", // nieuw, nalezen
+    'c.fourteen.a': "Am optsprezece ani.", // nieuw, nalezen
+    'l.twenty': "Douăzeci, mult, mai mult", // nieuw, nalezen
+    'w.negentien': "nouăsprezece (19)", // nieuw, nalezen
+    'w.twintig': "douăzeci (20)", // nieuw, nalezen
+    'w.veel': "mult, mulți", // nieuw, nalezen
+    'w.meerdan': "mai mult decât", // nieuw, nalezen
+    's.twenty.1': "Douăzeci e mai mult decât zece.", // nieuw, nalezen
+    's.twenty.2': "Am multe întrebări.", // nieuw, nalezen
+    's.twenty.3': "Am nouăsprezece ani, nu douăzeci.", // nieuw, nalezen
+    'c.twenty.q': "E multă muncă?", // nieuw, nalezen
+    'c.twenty.a': "Da, multă. Dar nu e greu.", // nieuw, nalezen
   },
 };
 

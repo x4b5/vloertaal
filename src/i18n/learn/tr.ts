@@ -361,8 +361,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "Nasıl geçtiği soruluyor: iyi, ve ne yaptığınız.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Neden aradığın soruluyor: geç kalacağını ve sebebini söylemek.", // nieuw, nalezen
-    'c.safereason.a.why': "Koniyi neden koyduğun soruluyor: zemin ıslak.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Koridorun neden kapalı olduğu soruluyor: yağ var, etrafından dolaşmak gerek.", // nieuw, nalezen
+    'c.safereason.a.why': "Kapının neden kapalı olduğu soruluyor: zemin ıslak.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Koridorun neden kapalı olduğu soruluyor: su var, etrafından dolaşmak gerek.", // nieuw, nalezen
     'c.askwhy.a.why': "Neden yelek giydiğin soruluyor: şoför seni görsün diye.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Son günde sıcak bir veda.", // nieuw, nalezen
@@ -390,6 +390,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "Kuralın esnetilmesi isteniyor: kibar bir hayır ve nedeni.", // nieuw, nalezen
     'c.festival.a.why': "Yine de girmek isteniyor: karar senin değil ve nereye gidileceği.", // nieuw, nalezen
     'c.lostchild.a.why': "Endişeli bir anne ya da baba: sakinlik, bir soru ve bir bildirim.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "Yeni olup olmadıkları soruluyor: evet, ve biz onlara yardım ediyoruz.", // nieuw, nalezen
+    'c.haveandbe.a.why': "Biraz vakit isteniyor: şimdi olmaz, kibarca söyleniyor.", // nieuw, nalezen
+    'c.onetofour.a.why': "Üç kişi olup olmadığınız soruluyor: hayır, ve doğru sayı.", // nieuw, nalezen
+    'c.mustcan.a.why': "Yardım isteniyor: evet, ve ne yapman gerektiği.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "Kaç kişi olduğu soruluyor: bir sayı, ve kimler olduğu.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "Saat onda başlayıp başlamadığın soruluyor: hayır, ve doğru saat.", // nieuw, nalezen
+    'c.fourteen.a.why': "Yaşın soruluyor: bu cevap bir sayı veriyor.", // nieuw, nalezen
+    'c.twenty.a.why': "Çok iş olup olmadığı soruluyor: evet, ama zor değil.", // nieuw, nalezen
   },
 };
 

@@ -18,6 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Мога да попитам при кого да се явя.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Мога да кажа, че не разбирам.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Мога да помоля някого да говори по-бавно.", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "Мога да разбирам и казвам числата до двайсет.", // nieuw, nalezen
+    'kjn.u.basis.2': "Мога да кажа кой съм и какво имам.", // nieuw, nalezen
+    'kjn.u.basis.3': "Мога да кажа какво трябва, какво мога и какво искам.", // nieuw, nalezen
     'kjn.u.do.1': "Мога да разбера кратко указание като „Zet het neer“.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': { m: "Мога да кажа, че съм приключил със задача.", f: "Мога да кажа, че съм приключила със задача.", x: "Мога да кажа, че задачата е готова." }, // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Мога да помоля някого да го запише или да го покаже.", // nieuw, nalezen // nagelezen AI 28 nov

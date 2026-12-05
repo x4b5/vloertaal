@@ -7,6 +7,8 @@ import { nlId } from './regels/be/ids';
 export const unitIcons: Record<string, string> = {
   'u.firstday': 'w.hallo',
   'u.help': 'i.help',
+  // Basis (5 December 2026): the number one on its yellow label (group35).
+  'u.basis': 'w.een',
   // Instructies (14 November 2026): a hand that points to where it must go (an own icon).
   'u.do': 'i.do',
   'u.tools': 'w.vertaalapp',

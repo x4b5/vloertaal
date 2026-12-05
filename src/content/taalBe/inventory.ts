@@ -46,6 +46,17 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.mayask': L('A', 'A'),
     'l.whereis': L('A', 'A', 'nakijken door een Vlaamse NT2-docent: in Vlaanderen zegt men ook "de refter" (de kantine; de zin en de tip noemen de kantine)'),
   } },
+  // "Basis" (5 December 2026): the small words and the numbers 1 to 20, the same in Belgium. No tips.
+  'u.basis': { kind: 'A', lessons: {
+    'l.pronouns': L('A', '-'),
+    'l.haveandbe': L('A', '-'),
+    'l.onetofour': L('A', '-'),
+    'l.mustcan': L('A', '-'),
+    'l.fivetoeight': L('A', '-'),
+    'l.ninetotwelve': L('A', '-'),
+    'l.fourteen': L('A', '-'),
+    'l.twenty': L('A', '-'),
+  } },
   'u.do': { kind: 'A', lessons: {
     'l.putdown': L('A', 'A'),
     'l.onoff': L('A', 'A'),

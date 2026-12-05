@@ -18,6 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Я можу запитати, до кого мені звернутися.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Я можу сказати, що не розумію.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Я можу попросити говорити повільніше.", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "Я можу розуміти й називати числа до двадцяти.", // nieuw, nalezen
+    'kjn.u.basis.2': "Я можу сказати, хто я і що в мене є.", // nieuw, nalezen
+    'kjn.u.basis.3': "Я можу сказати, що я мушу, що мені можна і що я хочу.", // nieuw, nalezen
     'kjn.u.do.1': "Я розумію коротку вказівку, як-от «Zet het neer».", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': { m: "Я можу сказати, що закінчив завдання.", f: "Я можу сказати, що закінчила завдання.", x: "Я можу сказати, що завдання готове." }, // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Я можу попросити записати це або показати.", // nieuw, nalezen // nagelezen AI 28 nov

@@ -5209,7 +5209,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "din greșeală (nu intenționat)", // nieuw, nalezen
     's.happened.1': "Ce s-a întâmplat?", // nieuw, nalezen
     's.happened.2': "Mașina s-a oprit.", // nieuw, nalezen
-    's.happened.3': "Am spart un pahar din greșeală.", // nieuw, nalezen
+    's.happened.3': "Am stricat un buton din greșeală.", // nieuw, nalezen
     'c.happened.q': "Cine a văzut?", // nieuw, nalezen
     'c.happened.a': "Eu. Am anunțat imediat.", // nieuw, nalezen
     'l.yesterday': "Ieri", // nieuw, nalezen
@@ -5221,7 +5221,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "trimis (de la sturen: a trimite)", // nieuw, nalezen
     's.yesterday.1': { m: "Ieri am fost bolnav.", f: "Ieri am fost bolnavă.", x: "Ieri mi-a fost rău." }, // nieuw, nalezen
     's.yesterday.2': "Am fost la doctor.", // nieuw, nalezen
-    's.yesterday.3': "Am trimis un e-mail acum două zile.", // nieuw, nalezen
+    's.yesterday.3': "Am trimis o poză acum două zile.", // nieuw, nalezen
     'c.yesterday.q': "Unde ai fost ieri?", // nieuw, nalezen
     'c.yesterday.a': { m: "Am fost bolnav. Am sunat la ora șapte.", f: "Am fost bolnavă. Am sunat la ora șapte.", x: "Mi-a fost rău. Am sunat la ora șapte." }, // nieuw, nalezen
     'l.howwasit': "Cum a mers?", // nieuw, nalezen
@@ -5279,9 +5279,9 @@ const t: CultureTranslation = {
     'w.wekker': "ceasul deșteptător", // nieuw, nalezen
     's.because.1': "Întârzii, pentru că am o pană de cauciuc.", // nieuw, nalezen
     's.because.2': "Am dormit prea mult, pentru că ceasul meu deșteptător n-a sunat.", // nieuw, nalezen
-    's.because.3': "Autobuzul nu circulă, pentru că e grevă.", // nieuw, nalezen
+    's.because.3': { m: "Nu vin, pentru că sunt bolnav.", f: "Nu vin, pentru că sunt bolnavă.", x: "Nu vin, pentru că nu mă simt bine." }, // nieuw, nalezen
     'c.because.q': "De ce suni?", // nieuw, nalezen
-    'c.because.a': "Ajung puțin mai târziu, pentru că e ambuteiaj.", // nieuw, nalezen
+    'c.because.a': "Întârzii, pentru că e grevă.", // nieuw, nalezen
     'l.safereason': "O regulă are un motiv", // nieuw, nalezen
     'w.omdat': "pentru că (verbul merge la sfârșit)", // nieuw, nalezen
     'w.beschermen': "a proteja", // nieuw, nalezen
@@ -5289,11 +5289,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "a aluneca", // nieuw, nalezen
     'w.veiligheid': "siguranța", // nieuw, nalezen
     'w.nat': "ud", // nieuw, nalezen
-    's.safereason.1': "Port mănuși, pentru că cuțitul e ascuțit.", // nieuw, nalezen
+    's.safereason.1': "Port mănuși, pentru că e periculos.", // nieuw, nalezen
     's.safereason.2': "Merg încet, pentru că podeaua e udă.", // nieuw, nalezen
     's.safereason.3': "Ridicăm cutia împreună, pentru că e grea.", // nieuw, nalezen
-    'c.safereason.q': "De ce pui conul acela acolo?", // nieuw, nalezen
-    'c.safereason.a': "Pentru că podeaua e udă. Așa nu alunecă nimeni.", // nieuw, nalezen
+    'c.safereason.q': "De ce e ușa închisă?", // nieuw, nalezen
+    'c.safereason.a': "Pentru că podeaua e udă. Așa nu aluneci.", // nieuw, nalezen
     'l.thatswhy': "De aceea", // nieuw, nalezen
     'w.daarom': "de aceea, așa că", // nieuw, nalezen
     'w.afzetten': "a îngrădi (a pune bandă sau un gard în jurul unui loc)", // nieuw, nalezen
@@ -5301,11 +5301,11 @@ const t: CultureTranslation = {
     'w.omlopen': "a ocoli (a merge pe alt drum)", // nieuw, nalezen
     'w.voorlopig': "deocamdată (până se schimbă)", // nieuw, nalezen
     'w.gevolg': "urmarea, consecința", // nieuw, nalezen
-    's.thatswhy.1': "Pe jos sunt cioburi de sticlă. De aceea le strâng imediat cu mătura.", // nieuw, nalezen
-    's.thatswhy.2': "Mașina pierde ulei. De aceea o opresc.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Sunt foarte obosit. De aceea cer o mică pauză.", f: "Sunt foarte obosită. De aceea cer o mică pauză.", x: "Nu mai am deloc energie. De aceea cer o mică pauză." }, // nieuw, nalezen
+    's.thatswhy.1': "Pe jos e gunoi. De aceea îl strâng imediat cu mătura.", // nieuw, nalezen
+    's.thatswhy.2': "Mașina e stricată. De aceea o opresc.", // nieuw, nalezen
+    's.thatswhy.3': "Mă doare spatele. De aceea cer o pauză.", // nieuw, nalezen
     'c.thatswhy.q': "De ce e îngrădit holul?", // nieuw, nalezen
-    'c.thatswhy.a': "E ulei pe jos. De aceea trebuie să ocolești.", // nieuw, nalezen
+    'c.thatswhy.a': "E apă pe jos. De aceea trebuie să ocolești.", // nieuw, nalezen
     'l.askwhy': "Pot să întreb de ce?", // nieuw, nalezen
     'w.zodat': "ca să, astfel încât (verbul merge la sfârșit)", // nieuw, nalezen
     'w.bedoeling': "scopul, intenția (ce vrea cineva să se întâmple)", // nieuw, nalezen
@@ -5314,7 +5314,7 @@ const t: CultureTranslation = {
     'w.nut': "rostul, folosul (la ce e bun ceva)", // nieuw, nalezen
     'w.voorstel': "propunerea (o idee pe care o dai)", // nieuw, nalezen
     's.askwhy.1': "Pot să întreb de ce?", // nieuw, nalezen
-    's.askwhy.2': "Care e scopul acestei reguli?", // nieuw, nalezen
+    's.askwhy.2': "Care e scopul acestui formular?", // nieuw, nalezen
     's.askwhy.3': "Acum am priceput. E logic.", // nieuw, nalezen
     'c.askwhy.q': "De ce purtăm vestă aici?", // nieuw, nalezen
     'c.askwhy.a': "Ca să ne vadă bine șoferul.", // nieuw, nalezen

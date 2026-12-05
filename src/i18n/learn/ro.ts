@@ -362,8 +362,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "Te întreabă cum a mers: bine, și ce ați făcut.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Te întreabă de ce suni: întârzii și motivul.", // nieuw, nalezen
-    'c.safereason.a.why': "Te întreabă de ce pui conul: podeaua udă.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Te întreabă de ce e îngrădit holul: ulei, deci ocolești.", // nieuw, nalezen
+    'c.safereason.a.why': "Te întreabă de ce e ușa închisă: podeaua udă.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Te întreabă de ce e îngrădit holul: apă, deci ocolești.", // nieuw, nalezen
     'c.askwhy.a.why': "Te întreabă de ce porți vestă: ca să te vadă șoferul.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Un rămas-bun cald în ultima zi.", // nieuw, nalezen
@@ -391,6 +391,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "Te roagă să încalci regula: un „nu” frumos, și de ce.", // nieuw, nalezen
     'c.festival.a.why': "Te roagă să-l lași totuși să intre: nu decizi tu, și unde să meargă.", // nieuw, nalezen
     'c.lostchild.a.why': "Un părinte îngrijorat: calm, o întrebare și un anunț.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "Te întreabă dacă sunt noi: da, și noi îi ajutăm.", // nieuw, nalezen
+    'c.haveandbe.a.why': "Ți se cere un moment: nu acum, spus politicos.", // nieuw, nalezen
+    'c.onetofour.a.why': "Te întreabă dacă sunteți trei: nu, și numărul corect.", // nieuw, nalezen
+    'c.mustcan.a.why': "Ți se cere ajutorul: da, și ce trebuie să faci.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "Te întreabă câți: un număr, și cine sunt.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "Te întreabă dacă începi la zece: nu, și ora corectă.", // nieuw, nalezen
+    'c.fourteen.a.why': "Te întreabă câți ani ai: răspunsul dă un număr.", // nieuw, nalezen
+    'c.twenty.a.why': "Te întreabă dacă e multă muncă: da, dar nu e greu.", // nieuw, nalezen
   },
 };
 

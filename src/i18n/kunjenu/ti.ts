@@ -18,6 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "ናብ መን ክቐርብ ከም ዘለኒ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "ከም ዘይተረደኣኒ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "ሓደ ሰብ ቀስ ኢሉ ክዛረብ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "ቁጽርታት ክሳብ ዕስራ ክርድኦምን ክብሎምን ይኽእል እየ።", // nieuw, nalezen
+    'kjn.u.basis.2': "መን ምዃነይን እንታይ ከም ዘለኒን ክብል ይኽእል እየ።", // nieuw, nalezen
+    'kjn.u.basis.3': "እንታይ ክገብር ከም ዘለኒ፡ እንታይ ከም ዝፍቀደለይን እንታይ ከም ዝደሊን ክብል ይኽእል እየ።", // nieuw, nalezen
     'kjn.u.do.1': "ከም «Zet het neer» ዝኣመሰለ ሓጺር መምርሒ ክርድኦ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "ሓደ ዕማም ከም ዝወዳእኩ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "ሓደ ሰብ ክጽሕፎ ወይ ከርእየኒ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov

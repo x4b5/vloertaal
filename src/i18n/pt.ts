@@ -925,6 +925,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "Na câmara de congelação uso roupa térmica.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': "Podes conduzir o empilhador retrátil um bocadinho?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Não, não posso. Não tenho formação para isso.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "O básico", // nieuw, nalezen
+    'l.pronouns': "eu, tu, nós, eles", // nieuw, nalezen
+    'w.ik': "eu", // nieuw, nalezen
+    'w.jij': "tu, você (também: je)", // nieuw, nalezen
+    'w.wij': "nós (também: we)", // nieuw, nalezen
+    'w.ze': "eles, elas (também: ela)", // nieuw, nalezen
+    's.pronouns.1': "Sou a Sara. Quem és tu?", // nieuw, nalezen
+    's.pronouns.2': "Somos colegas.", // nieuw, nalezen
+    's.pronouns.3': "Eles ajudam-me.", // nieuw, nalezen
+    'c.pronouns.q': "Eles são novos?", // nieuw, nalezen
+    'c.pronouns.a': "Sim. Nós ajudamo-los.", // nieuw, nalezen
+    'l.haveandbe': "Eu sou, eu tenho", // nieuw, nalezen
+    'w.ikben': "eu sou, eu estou (de zijn: ser, estar)", // nieuw, nalezen
+    'w.ikheb': "eu tenho (de hebben: ter)", // nieuw, nalezen
+    'w.niet': "não (antes de um verbo ou de uma palavra)", // nieuw, nalezen
+    'w.geen': "nenhum, nenhuma, não … (antes de uma coisa: geen tijd = não tenho tempo)", // nieuw, nalezen
+    's.haveandbe.1': "Não tenho tempo.", // nieuw, nalezen
+    's.haveandbe.2': "Não sou o chefe.", // nieuw, nalezen
+    's.haveandbe.3': "Comecei há pouco tempo. Ainda não tenho buddy.", // nieuw, nalezen
+    'c.haveandbe.q': "Tens um momento?", // nieuw, nalezen
+    'c.haveandbe.a': "Não, desculpa. Agora não.", // nieuw, nalezen
+    'l.onetofour': "Do um ao quatro", // nieuw, nalezen
+    'w.een': "um (1)", // nieuw, nalezen
+    'w.twee': "dois (2)", // nieuw, nalezen
+    'w.drie': "três (3)", // nieuw, nalezen
+    'w.vier': "quatro (4)", // nieuw, nalezen
+    's.onetofour.1': "Tenho dois colegas.", // nieuw, nalezen
+    's.onetofour.2': "Temos um chefe.", // nieuw, nalezen
+    's.onetofour.3': "Um, dois, três, quatro: está certo.", // nieuw, nalezen
+    'c.onetofour.q': "Vocês são três?", // nieuw, nalezen
+    'c.onetofour.a': "Não, somos quatro.", // nieuw, nalezen
+    'l.mustcan': "Tenho de, posso", // nieuw, nalezen
+    'w.ikmoet': "tenho de, devo (de moeten)", // nieuw, nalezen
+    'w.ikkan': "posso, consigo (de kunnen)", // nieuw, nalezen
+    'w.ikwil': "quero (de willen)", // nieuw, nalezen
+    'w.ikmag': "posso, tenho autorização (de mogen)", // nieuw, nalezen
+    's.mustcan.1': "Tenho de ir à casa de banho.", // nieuw, nalezen
+    's.mustcan.2': "Não o consigo encontrar.", // nieuw, nalezen
+    's.mustcan.3': "Quero ajudar. Posso?", // nieuw, nalezen
+    'c.mustcan.q': "Podes ajudar-me?", // nieuw, nalezen
+    'c.mustcan.a': "Sim, posso. O que tenho de fazer?", // nieuw, nalezen
+    'l.fivetoeight': "Do cinco ao oito", // nieuw, nalezen
+    'w.vijf': "cinco (5)", // nieuw, nalezen
+    'w.zes': "seis (6)", // nieuw, nalezen
+    'w.zeven': "sete (7)", // nieuw, nalezen
+    'w.acht': "oito (8)", // nieuw, nalezen
+    's.fivetoeight.1': "Começo às sete horas.", // nieuw, nalezen
+    's.fivetoeight.2': "Seis e dois são oito.", // nieuw, nalezen
+    's.fivetoeight.3': "Mais cinco vezes.", // nieuw, nalezen
+    'c.fivetoeight.q': "Quantos colegas há hoje?", // nieuw, nalezen
+    'c.fivetoeight.a': "Oito: sete colegas e eu.", // nieuw, nalezen
+    'l.ninetotwelve': "Do nove ao doze", // nieuw, nalezen
+    'w.negen': "nove (9)", // nieuw, nalezen
+    'w.tien': "dez (10)", // nieuw, nalezen
+    'w.elf': "onze (11)", // nieuw, nalezen
+    'w.twaalf': "doze (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "Ao meio-dia estou aqui.", // nieuw, nalezen
+    's.ninetotwelve.2': "Onze ou doze? Outra vez, por favor.", // nieuw, nalezen
+    's.ninetotwelve.3': "Somos dez.", // nieuw, nalezen
+    'c.ninetotwelve.q': "Começas às dez horas?", // nieuw, nalezen
+    'c.ninetotwelve.a': "Não, às nove horas.", // nieuw, nalezen
+    'l.fourteen': "Do catorze ao dezoito", // nieuw, nalezen
+    'w.veertien': "catorze (14)", // nieuw, nalezen
+    'w.vijftien': "quinze (15)", // nieuw, nalezen
+    'w.zestien': "dezasseis (16)", // nieuw, nalezen
+    'w.achttien': "dezoito (18)", // nieuw, nalezen
+    's.fourteen.1': "Trabalho quinze horas.", // nieuw, nalezen
+    's.fourteen.2': "Não, dezasseis não: catorze.", // nieuw, nalezen
+    's.fourteen.3': "Somos dezasseis colegas.", // nieuw, nalezen
+    'c.fourteen.q': "Quantos anos tens?", // nieuw, nalezen
+    'c.fourteen.a': "Tenho dezoito anos.", // nieuw, nalezen
+    'l.twenty': "Vinte, muito, mais", // nieuw, nalezen
+    'w.negentien': "dezanove (19)", // nieuw, nalezen
+    'w.twintig': "vinte (20)", // nieuw, nalezen
+    'w.veel': "muito, muitos", // nieuw, nalezen
+    'w.meerdan': "mais do que, mais de", // nieuw, nalezen
+    's.twenty.1': "Vinte é mais do que dez.", // nieuw, nalezen
+    's.twenty.2': "Tenho muitas perguntas.", // nieuw, nalezen
+    's.twenty.3': "Tenho dezanove anos, não vinte.", // nieuw, nalezen
+    'c.twenty.q': "É muito trabalho?", // nieuw, nalezen
+    'c.twenty.a': "Sim, muito. Mas não é difícil.", // nieuw, nalezen
   },
 };
 

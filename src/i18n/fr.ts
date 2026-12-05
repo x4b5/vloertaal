@@ -925,6 +925,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "Dans la chambre de congélation, je porte des vêtements thermiques.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': "Tu peux conduire le chariot à mât rétractable un moment ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Non, je n’ai pas le droit. Je n’ai pas de formation pour ça.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "Les bases", // nieuw, nalezen
+    'l.pronouns': "je, tu, nous, ils", // nieuw, nalezen
+    'w.ik': "je, moi", // nieuw, nalezen
+    'w.jij': "tu, toi (aussi : je)", // nieuw, nalezen
+    'w.wij': "nous (aussi : we)", // nieuw, nalezen
+    'w.ze': "ils, elles (aussi : elle)", // nieuw, nalezen
+    's.pronouns.1': "Je suis Sara. Et toi, qui es-tu ?", // nieuw, nalezen
+    's.pronouns.2': "Nous sommes collègues.", // nieuw, nalezen
+    's.pronouns.3': "Ils m’aident.", // nieuw, nalezen
+    'c.pronouns.q': "Ils sont nouveaux ?", // nieuw, nalezen
+    'c.pronouns.a': "Oui. Nous les aidons.", // nieuw, nalezen
+    'l.haveandbe': "Je suis, j’ai", // nieuw, nalezen
+    'w.ikben': "je suis (de zijn : être)", // nieuw, nalezen
+    'w.ikheb': "j’ai (de hebben : avoir)", // nieuw, nalezen
+    'w.niet': "ne … pas, pas", // nieuw, nalezen
+    'w.geen': "pas de, aucun (devant une chose : geen tijd = pas de temps)", // nieuw, nalezen
+    's.haveandbe.1': "Je n’ai pas le temps.", // nieuw, nalezen
+    's.haveandbe.2': "Je ne suis pas le chef.", // nieuw, nalezen
+    's.haveandbe.3': "Je viens d’arriver. Je n’ai pas encore de buddy.", // nieuw, nalezen
+    'c.haveandbe.q': "Tu as un moment ?", // nieuw, nalezen
+    'c.haveandbe.a': "Non, désolé. Pas maintenant.", // nieuw, nalezen
+    'l.onetofour': "De un à quatre", // nieuw, nalezen
+    'w.een': "un (1)", // nieuw, nalezen
+    'w.twee': "deux (2)", // nieuw, nalezen
+    'w.drie': "trois (3)", // nieuw, nalezen
+    'w.vier': "quatre (4)", // nieuw, nalezen
+    's.onetofour.1': "J’ai deux collègues.", // nieuw, nalezen
+    's.onetofour.2': "Nous avons un chef.", // nieuw, nalezen
+    's.onetofour.3': "Un, deux, trois, quatre : c’est juste.", // nieuw, nalezen
+    'c.onetofour.q': "Vous êtes trois ?", // nieuw, nalezen
+    'c.onetofour.a': "Non, nous sommes quatre.", // nieuw, nalezen
+    'l.mustcan': "Je dois, je peux", // nieuw, nalezen
+    'w.ikmoet': "je dois (de moeten : devoir)", // nieuw, nalezen
+    'w.ikkan': "je peux (de kunnen : pouvoir)", // nieuw, nalezen
+    'w.ikwil': "je veux (de willen : vouloir)", // nieuw, nalezen
+    'w.ikmag': "j’ai le droit, je peux (de mogen : avoir le droit)", // nieuw, nalezen
+    's.mustcan.1': "Je dois aller aux toilettes.", // nieuw, nalezen
+    's.mustcan.2': "Je ne le trouve pas.", // nieuw, nalezen
+    's.mustcan.3': "Je veux aider. C’est permis ?", // nieuw, nalezen
+    'c.mustcan.q': "Tu peux m’aider ?", // nieuw, nalezen
+    'c.mustcan.a': "Oui, d’accord. Qu’est-ce que je dois faire ?", // nieuw, nalezen
+    'l.fivetoeight': "De cinq à huit", // nieuw, nalezen
+    'w.vijf': "cinq (5)", // nieuw, nalezen
+    'w.zes': "six (6)", // nieuw, nalezen
+    'w.zeven': "sept (7)", // nieuw, nalezen
+    'w.acht': "huit (8)", // nieuw, nalezen
+    's.fivetoeight.1': "Je commence à sept heures.", // nieuw, nalezen
+    's.fivetoeight.2': "Six et deux font huit.", // nieuw, nalezen
+    's.fivetoeight.3': "Encore cinq fois.", // nieuw, nalezen
+    'c.fivetoeight.q': "Combien de collègues sont là aujourd’hui ?", // nieuw, nalezen
+    'c.fivetoeight.a': "Huit : sept collègues et moi.", // nieuw, nalezen
+    'l.ninetotwelve': "De neuf à douze", // nieuw, nalezen
+    'w.negen': "neuf (9)", // nieuw, nalezen
+    'w.tien': "dix (10)", // nieuw, nalezen
+    'w.elf': "onze (11)", // nieuw, nalezen
+    'w.twaalf': "douze (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "À midi, je suis là.", // nieuw, nalezen
+    's.ninetotwelve.2': "Onze ou douze ? Encore une fois, s’il te plaît.", // nieuw, nalezen
+    's.ninetotwelve.3': "Nous sommes dix.", // nieuw, nalezen
+    'c.ninetotwelve.q': "Tu commences à dix heures ?", // nieuw, nalezen
+    'c.ninetotwelve.a': "Non, à neuf heures.", // nieuw, nalezen
+    'l.fourteen': "De quatorze à dix-huit", // nieuw, nalezen
+    'w.veertien': "quatorze (14)", // nieuw, nalezen
+    'w.vijftien': "quinze (15)", // nieuw, nalezen
+    'w.zestien': "seize (16)", // nieuw, nalezen
+    'w.achttien': "dix-huit (18)", // nieuw, nalezen
+    's.fourteen.1': "Je travaille quinze heures.", // nieuw, nalezen
+    's.fourteen.2': "Non, pas seize : quatorze.", // nieuw, nalezen
+    's.fourteen.3': "Nous sommes seize collègues.", // nieuw, nalezen
+    'c.fourteen.q': "Tu as quel âge ?", // nieuw, nalezen
+    'c.fourteen.a': "J’ai dix-huit ans.", // nieuw, nalezen
+    'l.twenty': "Vingt, beaucoup, plus", // nieuw, nalezen
+    'w.negentien': "dix-neuf (19)", // nieuw, nalezen
+    'w.twintig': "vingt (20)", // nieuw, nalezen
+    'w.veel': "beaucoup", // nieuw, nalezen
+    'w.meerdan': "plus que, plus de", // nieuw, nalezen
+    's.twenty.1': "Vingt, c’est plus que dix.", // nieuw, nalezen
+    's.twenty.2': "J’ai beaucoup de questions.", // nieuw, nalezen
+    's.twenty.3': "J’ai dix-neuf ans, pas vingt.", // nieuw, nalezen
+    'c.twenty.q': "C’est beaucoup de travail ?", // nieuw, nalezen
+    'c.twenty.a': "Oui, beaucoup. Mais ce n’est pas difficile.", // nieuw, nalezen
   },
 };
 

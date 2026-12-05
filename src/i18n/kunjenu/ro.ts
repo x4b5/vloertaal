@@ -18,6 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Pot să întreb la cine trebuie să mă prezint.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Pot să spun că nu înțeleg.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Pot să rog pe cineva să vorbească mai rar.", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "Pot să înțeleg și să spun numerele până la douăzeci.", // nieuw, nalezen
+    'kjn.u.basis.2': "Pot să spun cine sunt și ce am.", // nieuw, nalezen
+    'kjn.u.basis.3': "Pot să spun ce trebuie, ce am voie și ce vreau.", // nieuw, nalezen
     'kjn.u.do.1': "Pot să înțeleg o instrucțiune scurtă, ca „Zet het neer”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "Pot să spun că am terminat o treabă.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Pot să rog pe cineva să scrie sau să-mi arate.", // nieuw, nalezen // nagelezen AI 28 nov

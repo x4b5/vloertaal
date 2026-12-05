@@ -18,6 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "أستطيع أن أسأل إلى من يجب أن أتوجه.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "أستطيع أن أقول إنني لا أفهم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "أستطيع أن أطلب من شخص أن يتكلم ببطء أكثر.", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "أستطيع أن أفهم الأعداد حتى العشرين وأن أقولها.", // nieuw, nalezen
+    'kjn.u.basis.2': "أستطيع أن أقول من أنا وماذا عندي.", // nieuw, nalezen
+    'kjn.u.basis.3': "أستطيع أن أقول ما يجب عليّ وما يُسمح لي وما أريد.", // nieuw, nalezen
     'kjn.u.do.1': "أستطيع أن أفهم تعليمات قصيرة مثل «Zet het neer».", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "أستطيع أن أقول إنني انتهيت من مهمة.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "أستطيع أن أطلب من شخص أن يكتبه أو يريني إياه.", // nieuw, nalezen // nagelezen AI 28 nov

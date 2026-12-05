@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Motion, Move, PAL, Shade, Shine } from './kit';
+import { Arrow, Box, Ground, Motion, Move, PAL, Shade, Shine } from './kit';
 import { Figure as CastFigure } from './bust';
 
 /**
@@ -20,9 +20,14 @@ import { Figure as CastFigure } from './bust';
 const DIGIT: Readonly<Record<string, string>> = {
   '0': 'M0 -13Q9 -13 9 0Q9 13 0 13Q-9 13 -9 0Q-9 -13 0 -13Z',
   '1': 'M-5 -8L2 -13V13',
+  '2': 'M-8 -6Q-8 -13 0 -13Q8 -13 8 -6Q8 -1 -9 13H9',
   '3': 'M-8 -13H7L-1 -2Q9 -2 9 5Q9 13 0 13Q-6 13 -9 9',
   '4': 'M4 13V-13L-9 5H10',
+  '5': 'M7 -13H-6L-8 -1Q-4 -4 1 -4Q9 -4 9 4.5Q9 13 0 13Q-6 13 -9 9',
+  '6': 'M6 -12Q3 -13 0 -13Q-9 -13 -9 2Q-9 13 0 13Q9 13 9 4.5Q9 -4 0 -4Q-6 -4 -9 1',
   '7': 'M-9 -13H9L-2 13',
+  '8': 'M0 -1Q-8 -1 -8 -7Q-8 -13 0 -13Q8 -13 8 -7Q8 -1 0 -1Q-9 -1 -9 6Q-9 13 0 13Q9 13 9 6Q9 -1 0 -1Z',
+  '9': 'M9 -4Q9 4 0 4Q-9 4 -9 -4.5Q-9 -13 0 -13Q9 -13 9 -4V3Q9 13 0 13Q-5 13 -8 10',
 };
 
 /** A yellow label with a number in big dark digits (two digits). */
@@ -63,6 +68,39 @@ function Figure({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 }
 
 export default {
+  // "één" … "twintig": the numbers of "Basis" (u.basis, 5 December 2026), each on its own label as
+  // the numbers of l.counting below (a single digit in the middle of the label).
+  'w.een': () => <NumberLabel digits="1" />,
+  'w.twee': () => <NumberLabel digits="2" />,
+  'w.drie': () => <NumberLabel digits="3" />,
+  'w.vier': () => <NumberLabel digits="4" />,
+  'w.vijf': () => <NumberLabel digits="5" />,
+  'w.zes': () => <NumberLabel digits="6" />,
+  'w.zeven': () => <NumberLabel digits="7" />,
+  'w.acht': () => <NumberLabel digits="8" />,
+  'w.negen': () => <NumberLabel digits="9" />,
+  'w.tien': () => <NumberLabel digits="10" />,
+  'w.elf': () => <NumberLabel digits="11" />,
+  'w.twaalf': () => <NumberLabel digits="12" />,
+  'w.veertien': () => <NumberLabel digits="14" />,
+  'w.vijftien': () => <NumberLabel digits="15" />,
+  'w.zestien': () => <NumberLabel digits="16" />,
+  'w.achttien': () => <NumberLabel digits="18" />,
+  'w.negentien': () => <NumberLabel digits="19" />,
+  'w.twintig': () => <NumberLabel digits="20" />,
+
+  // "veel" (u.basis, a memory picture on its intro card only, `picture: 'hook'`): a high pile of
+  // boxes, three, two and one, as in a warehouse. It does not say "veel" on its own (it could be
+  // "de dozen"), so it is never in a picture choice.
+  'w.veel': () => (
+    <g>
+      <Ground cx={60} cy={108} rx={48} ry={5} />
+      {[14, 42, 70].map((x) => <Box key={`a${x}`} x={x} y={84} w={26} h={22} depth={8} />)}
+      {[28, 56].map((x) => <Box key={`b${x}`} x={x} y={62} w={26} h={22} depth={8} />)}
+      <Box x={42} y={40} w={26} h={22} depth={8} />
+    </g>
+  ),
+
   // "dertien" … "vierenzeventig": the numbers of l.counting, each on its own label.
   'w.dertien': () => <NumberLabel digits="13" />,
   'w.dertig': () => <NumberLabel digits="30" />,

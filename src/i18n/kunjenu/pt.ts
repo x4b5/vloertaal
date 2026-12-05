@@ -18,6 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Consigo perguntar a quem me devo apresentar.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Consigo dizer que não percebo.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Consigo pedir a alguém que fale mais devagar.", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "Consigo perceber e dizer os números até vinte.", // nieuw, nalezen
+    'kjn.u.basis.2': "Consigo dizer quem sou e o que tenho.", // nieuw, nalezen
+    'kjn.u.basis.3': "Consigo dizer o que tenho de fazer, o que posso e o que quero.", // nieuw, nalezen
     'kjn.u.do.1': "Consigo perceber uma instrução curta, como «Zet het neer».", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "Consigo dizer que acabei uma tarefa.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Consigo pedir a alguém que escreva ou me mostre.", // nieuw, nalezen // nagelezen AI 28 nov

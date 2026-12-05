@@ -360,8 +360,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "Perguntam-te como correu: bem, e o que fizeram.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Perguntam-te porque é que ligas: chegas mais tarde, e a razão.", // nieuw, nalezen
-    'c.safereason.a.why': "Perguntam-te porque é que pões o cone: o chão está molhado.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Perguntam-te porque é que o corredor está vedado: há óleo, por isso dá-se a volta.", // nieuw, nalezen
+    'c.safereason.a.why': "Perguntam-te porque é que a porta está fechada: o chão está molhado.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Perguntam-te porque é que o corredor está vedado: há água, por isso dá-se a volta.", // nieuw, nalezen
     'c.askwhy.a.why': "Perguntam-te porque é que usas colete: para o motorista te ver.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Uma despedida calorosa no teu último dia.", // nieuw, nalezen
@@ -389,6 +389,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "Pedem-te para fugir à regra: um não simpático, e porquê.", // nieuw, nalezen
     'c.festival.a.why': "Pedem-te para entrar na mesma: não és tu que decides, e para onde ir.", // nieuw, nalezen
     'c.lostchild.a.why': "Um pai preocupado: calma, uma pergunta e um aviso.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "Perguntam-te se são novos: sim, e nós ajudamo-los.", // nieuw, nalezen
+    'c.haveandbe.a.why': "Pedem-te um momento: agora não, dito com educação.", // nieuw, nalezen
+    'c.onetofour.a.why': "Perguntam-te se são três: não, e o número certo.", // nieuw, nalezen
+    'c.mustcan.a.why': "Pedem-te ajuda: sim, e o que tens de fazer.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "Perguntam-te quantos: um número, e quem são.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "Perguntam-te se começas às dez: não, e a hora certa.", // nieuw, nalezen
+    'c.fourteen.a.why': "Perguntam-te a idade: esta resposta dá um número.", // nieuw, nalezen
+    'c.twenty.a.why': "Perguntam-te se é muito trabalho: sim, mas não é difícil.", // nieuw, nalezen
   },
 };
 

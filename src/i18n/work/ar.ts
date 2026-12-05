@@ -5210,7 +5210,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "بالخطأ (بدون قصد)", // nieuw, nalezen
     's.happened.1': "ماذا حدث؟", // nieuw, nalezen
     's.happened.2': "توقّفت الآلة.", // nieuw, nalezen
-    's.happened.3': "كسرتُ كأساً بالخطأ.", // nieuw, nalezen
+    's.happened.3': "كسرتُ زرّاً بالخطأ.", // nieuw, nalezen
     'c.happened.q': "من رأى ذلك؟", // nieuw, nalezen
     'c.happened.a': "أنا. أبلغتُ عنه فوراً.", // nieuw, nalezen
     'l.yesterday': "أمس", // nieuw, nalezen
@@ -5222,7 +5222,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "أرسل (من sturen: يرسل)", // nieuw, nalezen
     's.yesterday.1': { m: "كنتُ مريضاً أمس.", f: "كنتُ مريضة أمس.", x: "كنتُ أعاني من المرض أمس." }, // nieuw, nalezen
     's.yesterday.2': "ذهبتُ إلى الطبيب.", // nieuw, nalezen
-    's.yesterday.3': "أرسلتُ إيميلاً قبل يومين.", // nieuw, nalezen
+    's.yesterday.3': "أرسلتُ صورة قبل يومين.", // nieuw, nalezen
     'c.yesterday.q': { m: "أين كنتَ أمس؟", f: "أين كنتِ أمس؟", x: "ما سبب الغياب أمس؟" }, // nieuw, nalezen
     'c.yesterday.a': { m: "كنتُ مريضاً. اتّصلتُ في الساعة السابعة.", f: "كنتُ مريضة. اتّصلتُ في الساعة السابعة.", x: "كنتُ أعاني من المرض. اتّصلتُ في الساعة السابعة." }, // nieuw, nalezen
     'l.howwasit': "كيف سار العمل؟", // nieuw, nalezen
@@ -5280,9 +5280,9 @@ const t: CultureTranslation = {
     'w.wekker': "المنبّه", // nieuw, nalezen
     's.because.1': "تأخّرتُ، لأنّ عندي إطاراً مثقوباً.", // nieuw, nalezen
     's.because.2': "تأخّرتُ في النوم، لأنّ منبّهي لم يرنّ.", // nieuw, nalezen
-    's.because.3': "الحافلة لا تسير، لأنّ هناك إضراباً.", // nieuw, nalezen
+    's.because.3': { m: "لن آتي، لأنّني مريض.", f: "لن آتي، لأنّني مريضة.", x: "لن آتي، بسبب المرض." }, // nieuw, nalezen
     'c.because.q': { m: "لماذا تتّصل؟", f: "لماذا تتّصلين؟", x: "ما سبب الاتصال؟" }, // nieuw, nalezen
-    'c.because.a': "سأتأخّر قليلاً، لأنّ هناك ازدحاماً مرورياً.", // nieuw, nalezen
+    'c.because.a': "سأتأخّر، لأنّ هناك إضراباً.", // nieuw, nalezen
     'l.safereason': "للقاعدة سبب", // nieuw, nalezen
     'w.omdat': "لأنّ (الفعل يذهب إلى آخر الجملة)", // nieuw, nalezen
     'w.beschermen': "يحمي", // nieuw, nalezen
@@ -5290,11 +5290,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "ينزلق", // nieuw, nalezen
     'w.veiligheid': "السلامة", // nieuw, nalezen
     'w.nat': "مبلّل", // nieuw, nalezen
-    's.safereason.1': "ألبس قفّازات، لأنّ السكين حادّة.", // nieuw, nalezen
+    's.safereason.1': "ألبس قفّازات، لأنّ الأمر خطير.", // nieuw, nalezen
     's.safereason.2': "أمشي ببطء، لأنّ الأرضية مبلّلة.", // nieuw, nalezen
     's.safereason.3': "نرفع الصندوق معاً، لأنه ثقيل.", // nieuw, nalezen
-    'c.safereason.q': { m: "لماذا تضع مخروط التحذير هذا؟", f: "لماذا تضعين مخروط التحذير هذا؟", x: "لماذا وُضع مخروط التحذير هذا؟" }, // nieuw, nalezen
-    'c.safereason.a': "لأنّ الأرضية مبلّلة. هكذا لا ينزلق أحد.", // nieuw, nalezen
+    'c.safereason.q': "لماذا الباب مغلق؟", // nieuw, nalezen
+    'c.safereason.a': "لأنّ الأرضية مبلّلة. هكذا لا تنزلق.", // nieuw, nalezen
     'l.thatswhy': "لهذا السبب", // nieuw, nalezen
     'w.daarom': "لذلك، لهذا", // nieuw, nalezen
     'w.afzetten': "يطوّق، يغلق (يضع شريطاً أو سياجاً حول مكان)", // nieuw, nalezen
@@ -5302,11 +5302,11 @@ const t: CultureTranslation = {
     'w.omlopen': "يلتفّ (يأخذ طريقاً آخر)", // nieuw, nalezen
     'w.voorlopig': "مؤقّتاً (إلى أن يتغيّر الوضع)", // nieuw, nalezen
     'w.gevolg': "النتيجة، العاقبة", // nieuw, nalezen
-    's.thatswhy.1': "يوجد زجاج على الأرضية. لذلك أكنسه فوراً.", // nieuw, nalezen
-    's.thatswhy.2': "الآلة تسرّب زيتاً. لذلك أطفئها.", // nieuw, nalezen
-    's.thatswhy.3': "تعبتُ كثيراً. لذلك أطلب استراحة قصيرة.", // nieuw, nalezen
+    's.thatswhy.1': "توجد قمامة على الأرضية. لذلك أكنسها فوراً.", // nieuw, nalezen
+    's.thatswhy.2': "الآلة معطّلة. لذلك أطفئها.", // nieuw, nalezen
+    's.thatswhy.3': "ظهري يؤلمني. لذلك أطلب استراحة.", // nieuw, nalezen
     'c.thatswhy.q': "لماذا أُغلق الممرّ؟", // nieuw, nalezen
-    'c.thatswhy.a': "يوجد زيت على الأرضية. لذلك يجب المرور من طريق آخر.", // nieuw, nalezen
+    'c.thatswhy.a': "يوجد ماء على الأرضية. لذلك يجب المرور من طريق آخر.", // nieuw, nalezen
     'l.askwhy': "هل يمكنني أن أسأل لماذا؟", // nieuw, nalezen
     'w.zodat': "لكي، حتى (الفعل يذهب إلى آخر الجملة)", // nieuw, nalezen
     'w.bedoeling': "الهدف، القصد (ما يريد الشخص أن يحدث)", // nieuw, nalezen
@@ -5315,7 +5315,7 @@ const t: CultureTranslation = {
     'w.nut': "الفائدة، الجدوى (ما يفيد فيه الشيء)", // nieuw, nalezen
     'w.voorstel': "الاقتراح (فكرة يقدّمها شخص)", // nieuw, nalezen
     's.askwhy.1': "هل يمكنني أن أسأل لماذا؟", // nieuw, nalezen
-    's.askwhy.2': "ما الهدف من هذه القاعدة؟", // nieuw, nalezen
+    's.askwhy.2': "ما الهدف من هذه الاستمارة؟", // nieuw, nalezen
     's.askwhy.3': "الآن فهمت. هذا منطقي.", // nieuw, nalezen
     'c.askwhy.q': "لماذا نلبس سترة عاكسة هنا؟", // nieuw, nalezen
     'c.askwhy.a': "لكي يرانا السائق جيداً.", // nieuw, nalezen

@@ -362,8 +362,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "السؤال كيف سار العمل: جيداً، وما تمّ فعله.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "السؤال عن سبب الاتصال: تأخير، مع ذكر السبب.", // nieuw, nalezen
-    'c.safereason.a.why': "السؤال عن سبب وضع المخروط: الأرضية المبلّلة.", // nieuw, nalezen
-    'c.thatswhy.a.why': "السؤال عن سبب إغلاق الممرّ: زيت، لذلك طريق آخر.", // nieuw, nalezen
+    'c.safereason.a.why': "السؤال عن سبب إغلاق الباب: الأرضية المبلّلة.", // nieuw, nalezen
+    'c.thatswhy.a.why': "السؤال عن سبب إغلاق الممرّ: ماء، لذلك طريق آخر.", // nieuw, nalezen
     'c.askwhy.a.why': "السؤال عن سبب لبس السترة: لكي يرانا السائق.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "وداع دافئ في يومك الأخير.", // nieuw, nalezen
@@ -391,6 +391,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "طلب كسر القاعدة: رفض لطيف، والسبب.", // nieuw, nalezen
     'c.festival.a.why': "طلب الدخول رغم ذلك: القرار ليس للموظف، وإلى أين يذهب.", // nieuw, nalezen
     'c.lostchild.a.why': "والد قلق: هدوء، وسؤال، وتبليغ.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "السؤال إن كانوا جدداً: نعم، ونحن نساعدهم.", // nieuw, nalezen
+    'c.haveandbe.a.why': "طلب قليل من الوقت: ليس الآن، بأدب.", // nieuw, nalezen
+    'c.onetofour.a.why': "السؤال إن كنتم ثلاثة: لا، والعدد الصحيح.", // nieuw, nalezen
+    'c.mustcan.a.why': "طلب المساعدة: نعم، وما يجب فعله.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "السؤال عن العدد: رقم، ومن هم.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "السؤال إن كان البدء في العاشرة: لا، والوقت الصحيح.", // nieuw, nalezen
+    'c.fourteen.a.why': "السؤال عن العمر: هذا الجواب يعطي رقماً.", // nieuw, nalezen
+    'c.twenty.a.why': "السؤال إن كان العمل كثيراً: نعم، لكنه ليس صعباً.", // nieuw, nalezen
   },
 };
 

@@ -5209,7 +5209,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "випадково (не навмисно)", // nieuw, nalezen
     's.happened.1': "Що сталося?", // nieuw, nalezen
     's.happened.2': "Машина зупинилася.", // nieuw, nalezen
-    's.happened.3': { m: "Я випадково розбив склянку.", f: "Я випадково розбила склянку.", x: "У мене випадково розбилася склянка." }, // nieuw, nalezen
+    's.happened.3': { m: "Я випадково зламав кнопку.", f: "Я випадково зламала кнопку.", x: "У мене випадково зламалася кнопка." }, // nieuw, nalezen
     'c.happened.q': "Хто це бачив?", // nieuw, nalezen
     'c.happened.a': { m: "Я. Я одразу повідомив.", f: "Я. Я одразу повідомила.", x: "Я. Про це одразу повідомлено." }, // nieuw, nalezen
     'l.yesterday': "Учора", // nieuw, nalezen
@@ -5221,7 +5221,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "надіслано (від sturen: надсилати)", // nieuw, nalezen
     's.yesterday.1': { m: "Учора я був хворий.", f: "Учора я була хвора.", x: "Учора мені було погано." }, // nieuw, nalezen
     's.yesterday.2': { m: "Я був у лікаря.", f: "Я була в лікаря.", x: "У мене був візит до лікаря." }, // nieuw, nalezen
-    's.yesterday.3': { m: "Два дні тому я надіслав імейл.", f: "Два дні тому я надіслала імейл.", x: "Два дні тому від мене пішов імейл." }, // nieuw, nalezen
+    's.yesterday.3': { m: "Два дні тому я надіслав фото.", f: "Два дні тому я надіслала фото.", x: "Два дні тому від мене пішло фото." }, // nieuw, nalezen
     'c.yesterday.q': { m: "Де ти був учора?", f: "Де ти була вчора?", x: "Чому тебе вчора не було?" }, // nieuw, nalezen
     'c.yesterday.a': { m: "Я був хворий. Я подзвонив о сьомій.", f: "Я була хвора. Я подзвонила о сьомій.", x: "Мені було погано. Мій дзвінок був о сьомій." }, // nieuw, nalezen
     'l.howwasit': "Як усе пройшло?", // nieuw, nalezen
@@ -5279,9 +5279,9 @@ const t: CultureTranslation = {
     'w.wekker': "будильник", // nieuw, nalezen
     's.because.1': "Я запізнююся, бо в мене спущене колесо.", // nieuw, nalezen
     's.because.2': { m: "Я проспав, бо мій будильник не задзвонив.", f: "Я проспала, бо мій будильник не задзвонив.", x: "Мені не вдалося прокинутися вчасно, бо мій будильник не задзвонив." }, // nieuw, nalezen
-    's.because.3': "Автобус не ходить, бо зараз страйк.", // nieuw, nalezen
+    's.because.3': { m: "Я не прийду, бо я хворий.", f: "Я не прийду, бо я хвора.", x: "Я не прийду, бо погано почуваюся." }, // nieuw, nalezen
     'c.because.q': "Чому ти дзвониш?", // nieuw, nalezen
-    'c.because.a': "Я буду трохи пізніше, бо на дорозі затор.", // nieuw, nalezen
+    'c.because.a': "Я спізнюся, бо зараз страйк.", // nieuw, nalezen
     'l.safereason': "У правила є причина", // nieuw, nalezen
     'w.omdat': "бо, тому що (дієслово йде в кінець)", // nieuw, nalezen
     'w.beschermen': "захищати", // nieuw, nalezen
@@ -5289,11 +5289,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "посковзнутися", // nieuw, nalezen
     'w.veiligheid': "безпека", // nieuw, nalezen
     'w.nat': "мокрий", // nieuw, nalezen
-    's.safereason.1': "Я вдягаю рукавиці, бо ніж гострий.", // nieuw, nalezen
+    's.safereason.1': "Я вдягаю рукавиці, бо це небезпечно.", // nieuw, nalezen
     's.safereason.2': "Я йду повільно, бо підлога мокра.", // nieuw, nalezen
     's.safereason.3': "Ми піднімаємо коробку разом, бо вона важка.", // nieuw, nalezen
-    'c.safereason.q': "Чому ти ставиш цей конус?", // nieuw, nalezen
-    'c.safereason.a': "Бо підлога мокра. Так ніхто не посковзнеться.", // nieuw, nalezen
+    'c.safereason.q': "Чому двері зачинені?", // nieuw, nalezen
+    'c.safereason.a': "Бо підлога мокра. Так ти не посковзнешся.", // nieuw, nalezen
     'l.thatswhy': "Ось чому", // nieuw, nalezen
     'w.daarom': "тому, через це", // nieuw, nalezen
     'w.afzetten': "загородити (поставити стрічку або огорожу навколо місця)", // nieuw, nalezen
@@ -5301,11 +5301,11 @@ const t: CultureTranslation = {
     'w.omlopen': "обійти (піти іншим шляхом)", // nieuw, nalezen
     'w.voorlopig': "поки що (доки щось не зміниться)", // nieuw, nalezen
     'w.gevolg': "наслідок, результат", // nieuw, nalezen
-    's.thatswhy.1': "На підлозі скло. Тому я одразу його змітаю.", // nieuw, nalezen
-    's.thatswhy.2': "З машини тече мастило. Тому я її вимикаю.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Я дуже втомився. Тому я прошу про коротку перерву.", f: "Я дуже втомилася. Тому я прошу про коротку перерву.", x: "У мене зовсім немає сил. Тому я прошу про коротку перерву." }, // nieuw, nalezen
+    's.thatswhy.1': "На підлозі сміття. Тому я одразу його змітаю.", // nieuw, nalezen
+    's.thatswhy.2': "Машина зламана. Тому я її вимикаю.", // nieuw, nalezen
+    's.thatswhy.3': "У мене болить спина. Тому я прошу про перерву.", // nieuw, nalezen
     'c.thatswhy.q': "Чому коридор загороджено?", // nieuw, nalezen
-    'c.thatswhy.a': "На підлозі мастило. Тому треба піти іншим шляхом.", // nieuw, nalezen
+    'c.thatswhy.a': "На підлозі вода. Тому треба піти іншим шляхом.", // nieuw, nalezen
     'l.askwhy': "Можна запитати чому?", // nieuw, nalezen
     'w.zodat': "щоб (дієслово йде в кінець)", // nieuw, nalezen
     'w.bedoeling': "мета, задум (чого хтось хоче)", // nieuw, nalezen
@@ -5314,7 +5314,7 @@ const t: CultureTranslation = {
     'w.nut': "користь, сенс (для чого щось потрібне)", // nieuw, nalezen
     'w.voorstel': "пропозиція (ідея, яку ти даєш)", // nieuw, nalezen
     's.askwhy.1': "Можна запитати чому?", // nieuw, nalezen
-    's.askwhy.2': "Яка мета цього правила?", // nieuw, nalezen
+    's.askwhy.2': "Яка мета цього бланка?", // nieuw, nalezen
     's.askwhy.3': "Тепер я розумію. Це логічно.", // nieuw, nalezen
     'c.askwhy.q': "Чому ми тут носимо жилет?", // nieuw, nalezen
     'c.askwhy.a': "Щоб водій нас добре бачив.", // nieuw, nalezen

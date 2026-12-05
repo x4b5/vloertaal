@@ -18,6 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Ich kann fragen, bei wem ich mich melden muss.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Ich kann sagen, dass ich es nicht verstehe.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Ich kann jemanden bitten, langsamer zu sprechen.", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "Ich kann die Zahlen bis zwanzig verstehen und sagen.", // nieuw, nalezen
+    'kjn.u.basis.2': "Ich kann sagen, wer ich bin und was ich habe.", // nieuw, nalezen
+    'kjn.u.basis.3': "Ich kann sagen, was ich muss, darf und will.", // nieuw, nalezen
     'kjn.u.do.1': "Ich kann eine kurze Anweisung wie „Zet het neer“ verstehen.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "Ich kann sagen, dass ich mit einer Aufgabe fertig bin.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Ich kann jemanden bitten, es aufzuschreiben oder zu zeigen.", // nieuw, nalezen // nagelezen AI 28 nov

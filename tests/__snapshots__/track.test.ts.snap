@@ -4,6 +4,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -88,6 +89,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -172,6 +174,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -256,6 +259,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -340,6 +344,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -424,6 +429,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -508,6 +514,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -592,6 +599,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -676,6 +684,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -760,6 +769,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -844,6 +854,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -928,6 +939,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -1012,6 +1024,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -1096,6 +1109,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -1180,6 +1194,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -1264,6 +1279,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -1348,6 +1364,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -1432,6 +1449,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -1516,6 +1534,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",
@@ -1600,6 +1619,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
 [
   "u.firstday",
   "u.help",
+  "u.basis",
   "u.do",
   "u.tools",
   "u.safety",

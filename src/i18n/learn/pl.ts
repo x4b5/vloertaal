@@ -362,8 +362,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "Pytanie, jak poszło: dobrze, i co robiliście.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Pytanie, dlaczego dzwonisz: będziesz później i powód.", // nieuw, nalezen
-    'c.safereason.a.why': "Pytanie, dlaczego stawiasz pachołek: mokra podłoga.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Pytanie, dlaczego korytarz jest odgrodzony: olej, więc trzeba obejść.", // nieuw, nalezen
+    'c.safereason.a.why': "Pytanie, dlaczego drzwi są zamknięte: mokra podłoga.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Pytanie, dlaczego korytarz jest odgrodzony: woda, więc trzeba obejść.", // nieuw, nalezen
     'c.askwhy.a.why': "Pytanie, po co kamizelka: żeby kierowca cię widział.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Serdeczne pożegnanie w ostatni dzień.", // nieuw, nalezen
@@ -391,6 +391,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "Prośba o złamanie zasady: miłe „nie” i dlaczego.", // nieuw, nalezen
     'c.festival.a.why': "Prośba o wejście mimo to: to nie twoja decyzja, i dokąd iść.", // nieuw, nalezen
     'c.lostchild.a.why': "Zaniepokojony rodzic: spokój, pytanie i zgłoszenie.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "Pytanie, czy są nowi: tak, i my im pomagamy.", // nieuw, nalezen
+    'c.haveandbe.a.why': "Prośba o chwilę: nie teraz, powiedziane grzecznie.", // nieuw, nalezen
+    'c.onetofour.a.why': "Pytanie, czy jest was trzech: nie, i właściwa liczba.", // nieuw, nalezen
+    'c.mustcan.a.why': "Prośba o pomoc: tak, i co masz zrobić.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "Pytanie, ilu: liczba, i kto to jest.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "Pytanie, czy zaczynasz o dziesiątej: nie, i właściwa godzina.", // nieuw, nalezen
+    'c.fourteen.a.why': "Pytanie o wiek: ta odpowiedź podaje liczbę.", // nieuw, nalezen
+    'c.twenty.a.why': "Pytanie, czy to dużo pracy: tak, ale nie jest trudne.", // nieuw, nalezen
   },
 };
 

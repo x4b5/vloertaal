@@ -361,8 +361,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "Gefragt, wie es gelaufen ist: gut, und was ihr gemacht habt.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Gefragt, warum du anrufst: Du kommst später, mit dem Grund.", // nieuw, nalezen
-    'c.safereason.a.why': "Gefragt, warum du das Hütchen hinstellst: der nasse Boden.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Gefragt, warum der Flur abgesperrt ist: Öl, also außen herumgehen.", // nieuw, nalezen
+    'c.safereason.a.why': "Gefragt, warum die Tür zu ist: der nasse Boden.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Gefragt, warum der Flur abgesperrt ist: Wasser, also außen herumgehen.", // nieuw, nalezen
     'c.askwhy.a.why': "Gefragt, warum du eine Weste trägst: damit der Fahrer dich sieht.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Ein herzlicher Abschied am letzten Tag.", // nieuw, nalezen
@@ -390,6 +390,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "Gebeten, eine Ausnahme zu machen: ein freundliches Nein, und warum.", // nieuw, nalezen
     'c.festival.a.why': "Gefragt, ob man trotzdem rein darf: nicht deine Entscheidung, und wohin.", // nieuw, nalezen
     'c.lostchild.a.why': "Ein besorgter Elternteil: Ruhe, eine Frage, und eine Meldung.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "Gefragt, ob sie neu sind: ja, und wir helfen ihnen.", // nieuw, nalezen
+    'c.haveandbe.a.why': "Um kurz Zeit gebeten: jetzt nicht, höflich gesagt.", // nieuw, nalezen
+    'c.onetofour.a.why': "Gefragt, ob ihr zu dritt seid: nein, und die richtige Zahl.", // nieuw, nalezen
+    'c.mustcan.a.why': "Um Hilfe gebeten: ja, und was du tun musst.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "Gefragt, wie viele: eine Zahl, und wer sie sind.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "Gefragt, ob du um zehn anfängst: nein, und die richtige Zeit.", // nieuw, nalezen
+    'c.fourteen.a.why': "Nach deinem Alter gefragt: diese Antwort nennt eine Zahl.", // nieuw, nalezen
+    'c.twenty.a.why': "Gefragt, ob es viel Arbeit ist: ja, aber nicht schwer.", // nieuw, nalezen
   },
 };
 

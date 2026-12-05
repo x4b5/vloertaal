@@ -362,8 +362,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: ጽቡቕ፡ እንታይ ከም ዝተሰርሐ ድማ።", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "ስለምንታይ ከም ዝደወለ ተሓቲቱ: ከም ዝድንጒ፡ ምኽንያቱ ድማ።", // nieuw, nalezen
-    'c.safereason.a.why': "ስለምንታይ ኮን ከም ዘቐመጠ ተሓቲቱ: እቲ ጥሉል መሬት።", // nieuw, nalezen
-    'c.thatswhy.a.why': "ስለምንታይ ኮሪደር ከም ዝተዓጽወ ተሓቲቱ: ዘይቲ፡ ስለዚ ብካልእ መንገዲ።", // nieuw, nalezen
+    'c.safereason.a.why': "ስለምንታይ እቲ ማዕጾ ዕጹው ከም ዝኾነ ተሓቲቱ: እቲ ጥሉል መሬት።", // nieuw, nalezen
+    'c.thatswhy.a.why': "ስለምንታይ ኮሪደር ከም ዝተዓጽወ ተሓቲቱ: ማይ፡ ስለዚ ብካልእ መንገዲ።", // nieuw, nalezen
     'c.askwhy.a.why': "ስለምንታይ ጃኬት ከም ዝለብሱ ተሓቲቱ: እቲ መራሕ መኪና ምእንቲ ክርእዮም።", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "ኣብ መወዳእታ መዓልቲ ስራሕ ሙቁር ምፍናው።", // nieuw, nalezen
@@ -391,6 +391,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "ሕጊ ክልወጥ ተሓቲቱ: ሕያዋይ ኣይፋል፡ ምኽንያቱ ድማ።", // nieuw, nalezen
     'c.festival.a.why': "ብዘየገድስ ምእታው ተሓቲቱ: ውሳኔ ሰራሕተኛ ኣይኮነን፡ ናበይ ከም ዝኸይድ ድማ።", // nieuw, nalezen
     'c.lostchild.a.why': "ዝተሻቐለ ወላዲ: ህድኣት፡ ሕቶ፡ ጸብጻብ ድማ።", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "ሓደስቲ ድዮም ተባሂሉ: እወ፡ ንሕና ንሕግዞም።", // nieuw, nalezen
+    'c.haveandbe.a.why': "ቁሩብ ግዜ ተሓቲቱ: ሕጂ ኣይኮነን፡ ብትሕትና።", // nieuw, nalezen
+    'c.onetofour.a.why': "ሰለስተ ዲኹም ተባሂሉ: ኣይፋል፡ እቲ ቅኑዕ ቁጽሪ ድማ።", // nieuw, nalezen
+    'c.mustcan.a.why': "ሓገዝ ተሓቲቱ: እወ፡ እንታይ ክግበር ከም ዘለዎ ድማ።", // nieuw, nalezen
+    'c.fivetoeight.a.why': "ክንደይ ተባሂሉ: ቁጽሪ፡ መን ምዃኖም ድማ።", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "ሰዓት ዓሰርተ ትጅምሩ ዶ ተባሂሉ: ኣይፋል፡ እቲ ቅኑዕ ሰዓት ድማ።", // nieuw, nalezen
+    'c.fourteen.a.why': "ዕድሜ ተሓቲቱ: እዚ መልሲ ቁጽሪ ይህብ።", // nieuw, nalezen
+    'c.twenty.a.why': "ብዙሕ ስራሕ ድዩ ተባሂሉ: እወ፡ ግን ከቢድ ኣይኮነን።", // nieuw, nalezen
   },
 };
 

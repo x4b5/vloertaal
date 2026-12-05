@@ -87,14 +87,14 @@ Bij zo'n woord laat de app beide vormen zien: **opruimen → opgeruimd**.
 
 | Woorden | gebeurd · gebroken · gestopt · gezien · gemeld (← melden) · per ongeluk |
 |---|---|
-| Zinnen | *Wat is er gebeurd?* · *De machine is gestopt.* · *Ik heb per ongeluk een glas gebroken.* |
+| Zinnen | *Wat is er gebeurd?* · *De machine is gestopt.* · *Ik heb per ongeluk een knop gebroken.* |
 | Gesprekje | — *Wie heeft het gezien?* — *Ik. Ik heb het meteen gemeld.* |
 
 **Les 3: Gisteren** (afwezig, te laat, gebeld)
 
 | Woorden | gisteren · geleden · was · geweest · gebeld (← bellen) · gestuurd (← sturen) |
 |---|---|
-| Zinnen | *Ik was gisteren ziek.* · *Ik ben bij de dokter geweest.* · *Ik heb twee dagen geleden een mail gestuurd.* |
+| Zinnen | *Ik was gisteren ziek.* · *Ik ben bij de dokter geweest.* · *Ik heb twee dagen geleden een foto gestuurd.* |
 | Gesprekje | — *Waar was je gisteren?* — *Ik was ziek. Ik heb om zeven uur gebeld.* |
 
 **Les 4: Hoe ging het?** (overdragen en vertellen)

@@ -5208,7 +5208,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "aus Versehen (nicht mit Absicht)", // nieuw, nalezen
     's.happened.1': "Was ist passiert?", // nieuw, nalezen
     's.happened.2': "Die Maschine ist stehen geblieben.", // nieuw, nalezen
-    's.happened.3': "Ich habe aus Versehen ein Glas kaputt gemacht.", // nieuw, nalezen
+    's.happened.3': "Ich habe aus Versehen einen Knopf kaputt gemacht.", // nieuw, nalezen
     'c.happened.q': "Wer hat es gesehen?", // nieuw, nalezen
     'c.happened.a': "Ich. Ich habe es sofort gemeldet.", // nieuw, nalezen
     'l.yesterday': "Gestern", // nieuw, nalezen
@@ -5220,7 +5220,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "geschickt (von sturen: schicken)", // nieuw, nalezen
     's.yesterday.1': "Ich war gestern krank.", // nieuw, nalezen
     's.yesterday.2': "Ich war beim Arzt.", // nieuw, nalezen
-    's.yesterday.3': "Ich habe vor zwei Tagen eine Mail geschickt.", // nieuw, nalezen
+    's.yesterday.3': "Ich habe vor zwei Tagen ein Foto geschickt.", // nieuw, nalezen
     'c.yesterday.q': "Wo warst du gestern?", // nieuw, nalezen
     'c.yesterday.a': "Ich war krank. Ich habe um sieben Uhr angerufen.", // nieuw, nalezen
     'l.howwasit': "Wie ist es gelaufen?", // nieuw, nalezen
@@ -5278,9 +5278,9 @@ const t: CultureTranslation = {
     'w.wekker': "der Wecker", // nieuw, nalezen
     's.because.1': "Ich bin zu spät, denn ich habe einen Platten.", // nieuw, nalezen
     's.because.2': "Ich habe verschlafen, denn mein Wecker hat nicht geklingelt.", // nieuw, nalezen
-    's.because.3': "Der Bus fährt nicht, denn es gibt einen Streik.", // nieuw, nalezen
+    's.because.3': "Ich komme nicht, denn ich bin krank.", // nieuw, nalezen
     'c.because.q': "Warum rufst du an?", // nieuw, nalezen
-    'c.because.a': "Ich komme etwas später, denn es gibt Stau.", // nieuw, nalezen
+    'c.because.a': "Ich komme zu spät, denn es gibt einen Streik.", // nieuw, nalezen
     'l.safereason': "Eine Regel hat einen Grund", // nieuw, nalezen
     'w.omdat': "weil (das Verb kommt ans Ende)", // nieuw, nalezen
     'w.beschermen': "schützen", // nieuw, nalezen
@@ -5288,11 +5288,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "ausrutschen", // nieuw, nalezen
     'w.veiligheid': "die Sicherheit", // nieuw, nalezen
     'w.nat': "nass", // nieuw, nalezen
-    's.safereason.1': "Ich trage Handschuhe, weil das Messer scharf ist.", // nieuw, nalezen
+    's.safereason.1': "Ich trage Handschuhe, weil es gefährlich ist.", // nieuw, nalezen
     's.safereason.2': "Ich gehe langsam, weil der Boden nass ist.", // nieuw, nalezen
     's.safereason.3': "Wir heben die Kiste zusammen, weil sie schwer ist.", // nieuw, nalezen
-    'c.safereason.q': "Warum stellst du das Hütchen da hin?", // nieuw, nalezen
-    'c.safereason.a': "Weil der Boden nass ist. So rutscht niemand aus.", // nieuw, nalezen
+    'c.safereason.q': "Warum ist die Tür zu?", // nieuw, nalezen
+    'c.safereason.a': "Weil der Boden nass ist. So rutschst du nicht aus.", // nieuw, nalezen
     'l.thatswhy': "Deshalb", // nieuw, nalezen
     'w.daarom': "deshalb, darum", // nieuw, nalezen
     'w.afzetten': "absperren (ein Band oder einen Zaun um einen Ort machen)", // nieuw, nalezen
@@ -5300,11 +5300,11 @@ const t: CultureTranslation = {
     'w.omlopen': "herumgehen (einen anderen Weg nehmen)", // nieuw, nalezen
     'w.voorlopig': "vorläufig (bis es sich ändert)", // nieuw, nalezen
     'w.gevolg': "die Folge", // nieuw, nalezen
-    's.thatswhy.1': "Auf dem Boden liegt Glas. Deshalb fege ich es sofort auf.", // nieuw, nalezen
-    's.thatswhy.2': "Die Maschine verliert Öl. Deshalb schalte ich sie aus.", // nieuw, nalezen
-    's.thatswhy.3': "Ich bin sehr müde. Deshalb bitte ich um eine kurze Pause.", // nieuw, nalezen
+    's.thatswhy.1': "Auf dem Boden liegt Abfall. Deshalb fege ich ihn sofort auf.", // nieuw, nalezen
+    's.thatswhy.2': "Die Maschine ist kaputt. Deshalb schalte ich sie aus.", // nieuw, nalezen
+    's.thatswhy.3': "Mein Rücken tut weh. Deshalb bitte ich um eine Pause.", // nieuw, nalezen
     'c.thatswhy.q': "Warum ist der Flur abgesperrt?", // nieuw, nalezen
-    'c.thatswhy.a': "Auf dem Boden ist Öl. Deshalb musst du kurz außen herumgehen.", // nieuw, nalezen
+    'c.thatswhy.a': "Auf dem Boden ist Wasser. Deshalb musst du kurz außen herumgehen.", // nieuw, nalezen
     'l.askwhy': "Darf ich fragen, warum?", // nieuw, nalezen
     'w.zodat': "damit, sodass (das Verb kommt ans Ende)", // nieuw, nalezen
     'w.bedoeling': "die Absicht, der Zweck (was jemand erreichen will)", // nieuw, nalezen
@@ -5313,7 +5313,7 @@ const t: CultureTranslation = {
     'w.nut': "der Nutzen, der Sinn (wofür etwas gut ist)", // nieuw, nalezen
     'w.voorstel': "der Vorschlag (eine Idee, die du einbringst)", // nieuw, nalezen
     's.askwhy.1': "Darf ich fragen, warum?", // nieuw, nalezen
-    's.askwhy.2': "Was ist der Zweck dieser Regel?", // nieuw, nalezen
+    's.askwhy.2': "Was ist der Zweck dieses Formulars?", // nieuw, nalezen
     's.askwhy.3': "Jetzt verstehe ich es. Das ist logisch.", // nieuw, nalezen
     'c.askwhy.q': "Warum tragen wir hier eine Warnweste?", // nieuw, nalezen
     'c.askwhy.a': "Damit der Fahrer uns gut sieht.", // nieuw, nalezen

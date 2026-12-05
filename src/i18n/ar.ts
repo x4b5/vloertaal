@@ -922,6 +922,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "في غرفة التجميد ألبس ملابس حرارية.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': { m: "هل تستطيع أن تقود رافعة reachtruck قليلاً؟", f: "هل تستطيعين أن تقودي رافعة reachtruck قليلاً؟", x: "هل من الممكن قيادة رافعة reachtruck قليلاً؟" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "لا، هذا غير مسموح لي. ليس عندي تدريب عليها.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "الأساسيات", // nieuw, nalezen
+    'l.pronouns': "أنا، أنت، نحن، هم", // nieuw, nalezen
+    'w.ik': "أنا", // nieuw, nalezen
+    'w.jij': "أنتَ، أنتِ (أيضاً: je)", // nieuw, nalezen
+    'w.wij': "نحن (أيضاً: we)", // nieuw, nalezen
+    'w.ze': "هم، هنّ (أيضاً: هي)", // nieuw, nalezen
+    's.pronouns.1': "أنا سارة. ومن أنت؟", // nieuw, nalezen
+    's.pronouns.2': "نحن زملاء.", // nieuw, nalezen
+    's.pronouns.3': "هم يساعدونني.", // nieuw, nalezen
+    'c.pronouns.q': "هل هم جدد؟", // nieuw, nalezen
+    'c.pronouns.a': "نعم. نحن نساعدهم.", // nieuw, nalezen
+    'l.haveandbe': "أنا، عندي", // nieuw, nalezen
+    'w.ikben': "أنا (من zijn: يكون)", // nieuw, nalezen
+    'w.ikheb': "عندي (من hebben: يملك)", // nieuw, nalezen
+    'w.niet': "لا، ليس", // nieuw, nalezen
+    'w.geen': "لا … أيّ (قبل شيء: geen tijd = ليس عندي وقت)", // nieuw, nalezen
+    's.haveandbe.1': "ليس عندي وقت.", // nieuw, nalezen
+    's.haveandbe.2': "لستُ المدير.", // nieuw, nalezen
+    's.haveandbe.3': "بدأتُ العمل للتوّ. ليس عندي buddy بعد.", // nieuw, nalezen
+    'c.haveandbe.q': "هل عندك قليل من الوقت؟", // nieuw, nalezen
+    'c.haveandbe.a': "لا، آسف. ليس الآن.", // nieuw, nalezen
+    'l.onetofour': "من واحد إلى أربعة", // nieuw, nalezen
+    'w.een': "واحد (1)", // nieuw, nalezen
+    'w.twee': "اثنان (2)", // nieuw, nalezen
+    'w.drie': "ثلاثة (3)", // nieuw, nalezen
+    'w.vier': "أربعة (4)", // nieuw, nalezen
+    's.onetofour.1': "عندي زميلان.", // nieuw, nalezen
+    's.onetofour.2': "عندنا مدير واحد.", // nieuw, nalezen
+    's.onetofour.3': "واحد، اثنان، ثلاثة، أربعة: هذا صحيح.", // nieuw, nalezen
+    'c.onetofour.q': "هل أنتم ثلاثة؟", // nieuw, nalezen
+    'c.onetofour.a': "لا، نحن أربعة.", // nieuw, nalezen
+    'l.mustcan': "يجب عليّ، أستطيع", // nieuw, nalezen
+    'w.ikmoet': "يجب عليّ (من moeten)", // nieuw, nalezen
+    'w.ikkan': "أستطيع (من kunnen)", // nieuw, nalezen
+    'w.ikwil': "أريد (من willen)", // nieuw, nalezen
+    'w.ikmag': "يُسمح لي (من mogen)", // nieuw, nalezen
+    's.mustcan.1': "يجب أن أذهب إلى الحمّام.", // nieuw, nalezen
+    's.mustcan.2': "لا أستطيع أن أجده.", // nieuw, nalezen
+    's.mustcan.3': "أريد أن أساعد. هل هذا مسموح؟", // nieuw, nalezen
+    'c.mustcan.q': "هل يمكن أن تساعدني؟", // nieuw, nalezen
+    'c.mustcan.a': "نعم، ممكن. ماذا يجب أن أفعل؟", // nieuw, nalezen
+    'l.fivetoeight': "من خمسة إلى ثمانية", // nieuw, nalezen
+    'w.vijf': "خمسة (5)", // nieuw, nalezen
+    'w.zes': "ستة (6)", // nieuw, nalezen
+    'w.zeven': "سبعة (7)", // nieuw, nalezen
+    'w.acht': "ثمانية (8)", // nieuw, nalezen
+    's.fivetoeight.1': "أبدأ في الساعة السابعة.", // nieuw, nalezen
+    's.fivetoeight.2': "ستة واثنان يساوي ثمانية.", // nieuw, nalezen
+    's.fivetoeight.3': "خمس مرات أخرى.", // nieuw, nalezen
+    'c.fivetoeight.q': "كم زميلاً موجود اليوم؟", // nieuw, nalezen
+    'c.fivetoeight.a': "ثمانية: سبعة زملاء وأنا.", // nieuw, nalezen
+    'l.ninetotwelve': "من تسعة إلى اثني عشر", // nieuw, nalezen
+    'w.negen': "تسعة (9)", // nieuw, nalezen
+    'w.tien': "عشرة (10)", // nieuw, nalezen
+    'w.elf': "أحد عشر (11)", // nieuw, nalezen
+    'w.twaalf': "اثنا عشر (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "في الساعة الثانية عشرة أكون هنا.", // nieuw, nalezen
+    's.ninetotwelve.2': "أحد عشر أم اثنا عشر؟ مرة أخرى من فضلك.", // nieuw, nalezen
+    's.ninetotwelve.3': "نحن عشرة.", // nieuw, nalezen
+    'c.ninetotwelve.q': "هل يبدأ عملك في الساعة العاشرة؟", // nieuw, nalezen
+    'c.ninetotwelve.a': "لا، في الساعة التاسعة.", // nieuw, nalezen
+    'l.fourteen': "من أربعة عشر إلى ثمانية عشر", // nieuw, nalezen
+    'w.veertien': "أربعة عشر (14)", // nieuw, nalezen
+    'w.vijftien': "خمسة عشر (15)", // nieuw, nalezen
+    'w.zestien': "ستة عشر (16)", // nieuw, nalezen
+    'w.achttien': "ثمانية عشر (18)", // nieuw, nalezen
+    's.fourteen.1': "أعمل خمس عشرة ساعة.", // nieuw, nalezen
+    's.fourteen.2': "لا، ليس ستة عشر: أربعة عشر.", // nieuw, nalezen
+    's.fourteen.3': "نحن ستة عشر زميلاً.", // nieuw, nalezen
+    'c.fourteen.q': "كم عمرك؟", // nieuw, nalezen
+    'c.fourteen.a': "عمري ثمانية عشر عاماً.", // nieuw, nalezen
+    'l.twenty': "عشرون، كثير، أكثر", // nieuw, nalezen
+    'w.negentien': "تسعة عشر (19)", // nieuw, nalezen
+    'w.twintig': "عشرون (20)", // nieuw, nalezen
+    'w.veel': "كثير", // nieuw, nalezen
+    'w.meerdan': "أكثر من", // nieuw, nalezen
+    's.twenty.1': "عشرون أكثر من عشرة.", // nieuw, nalezen
+    's.twenty.2': "عندي أسئلة كثيرة.", // nieuw, nalezen
+    's.twenty.3': "عمري تسعة عشر عاماً، لا عشرون.", // nieuw, nalezen
+    'c.twenty.q': "هل هو عمل كثير؟", // nieuw, nalezen
+    'c.twenty.a': "نعم، كثير. لكنه ليس صعباً.", // nieuw, nalezen
   },
 };
 

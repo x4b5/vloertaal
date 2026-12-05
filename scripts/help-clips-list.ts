@@ -55,8 +55,10 @@ export const READ_ALOUD_CLIP_KEYS: readonly { key: UiKey; page: HelpClipPage }[]
  * The meanings on the word cards and in "Wat betekent dit?" of the first topics of the course
  * (src/content/curriculum.ts units): a learner in "Voorlezen" meets them first. Every word of the
  * course would be about 40,000 characters a language; more topics can follow once these are heard.
+ * 4 (was 3) since "Basis" (u.basis, 5 December 2026) came in as the third topic: its short meanings
+ * (ik, jij, the numbers) are added, and "Instructies" keeps its own.
  */
-export const READ_ALOUD_MEANING_UNITS = 3;
+export const READ_ALOUD_MEANING_UNITS = 4;
 
 /** The words whose meaning is recorded, in course order, each once. */
 export function meaningWords(): { id: string }[] {

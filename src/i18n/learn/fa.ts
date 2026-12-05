@@ -361,8 +361,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "پرسیده‌اند چطور پیش رفت: خوب، و کاری که کردید.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "پرسیده‌اند چرا زنگ می‌زنی: دیرتر می‌رسی، و دلیلش.", // nieuw, nalezen
-    'c.safereason.a.why': "پرسیده‌اند چرا مخروط را گذاشتی: زمین خیس است.", // nieuw, nalezen
-    'c.thatswhy.a.why': "پرسیده‌اند چرا راهرو بسته است: روغن، پس دور بزن.", // nieuw, nalezen
+    'c.safereason.a.why': "پرسیده‌اند چرا در بسته است: زمین خیس است.", // nieuw, nalezen
+    'c.thatswhy.a.why': "پرسیده‌اند چرا راهرو بسته است: آب، پس دور بزن.", // nieuw, nalezen
     'c.askwhy.a.why': "پرسیده‌اند چرا جلیقه می‌پوشی: تا راننده تو را ببیند.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "یک خداحافظی گرم در روز آخر.", // nieuw, nalezen
@@ -390,6 +390,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "خواسته‌اند قانون را کنار بگذاری: یک «نه» مؤدبانه، و دلیلش.", // nieuw, nalezen
     'c.festival.a.why': "خواسته‌اند به هر حال وارد شوند: تصمیمش با تو نیست، و کجا بروند.", // nieuw, nalezen
     'c.lostchild.a.why': "پدر یا مادری نگران: آرامش، یک سؤال، و خبر دادن.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "پرسیده‌اند تازه‌واردند یا نه: بله، و ما کمکشان می‌کنیم.", // nieuw, nalezen
+    'c.haveandbe.a.why': "یک لحظه وقت خواسته‌اند: الان نه، مؤدبانه.", // nieuw, nalezen
+    'c.onetofour.a.why': "پرسیده‌اند سه نفرید یا نه: نه، و عدد درست.", // nieuw, nalezen
+    'c.mustcan.a.why': "کمک خواسته‌اند: بله، و اینکه چه باید کرد.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "پرسیده‌اند چند نفر: یک عدد، و اینکه چه کسانی‌اند.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "پرسیده‌اند ساعت ده شروع می‌کنی یا نه: نه، و ساعت درست.", // nieuw, nalezen
+    'c.fourteen.a.why': "سنت را پرسیده‌اند: این جواب یک عدد می‌گوید.", // nieuw, nalezen
+    'c.twenty.a.why': "پرسیده‌اند کار زیاد است یا نه: بله، ولی سخت نیست.", // nieuw, nalezen
   },
 };
 

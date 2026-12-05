@@ -1068,7 +1068,11 @@ export function buildRuleLesson(lesson: Lesson, opts: { seed?: number; review?: 
 // "Samenwerken" (src/content/curriculum.ts): topic 11 to 14 on the paths, so from 14 on the learner
 // has had it (on Productie's path, with four own units early, it is u.past itself, which teaches
 // that form). buildAll stays 48: all tiles at once is a step of its own, late on the path.
-export const PROGRESSION = { pickDutch: 4, type: 4, chatHint: 4, audioBuild: 7, reverseChat: 10, front: 14, past: 14, buildAll: 48 } as const;
+// The early steps 5, 8 and 11 (were 4, 7 and 10) and front and past 15 (were 14) since "Basis"
+// (u.basis, 5 December 2026, the owner's choice after the didactics review) came in as the third
+// topic: it adds easy words at the start, so every later topic keeps the steps it had (the start
+// must get lighter, not the harder exercises sooner). buildAll stays 48.
+export const PROGRESSION = { pickDutch: 5, type: 5, chatHint: 5, audioBuild: 8, reverseChat: 11, front: 15, past: 15, buildAll: 48 } as const;
 
 /** A line of a lesson that can be built: its sentences and the lines of its chats. */
 function linesOf(lesson: Lesson): Sentence[] {

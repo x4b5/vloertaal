@@ -294,10 +294,19 @@ const PENDING_RECORDING = new Set<string>([
   'Ik was ziek. Ik heb om zeven uur gebeld.',
   'Goed. We hebben hard gewerkt.',
   // "Waarom? Een reden geven" (u.reason, 4 December 2026):
-  'Ik ben iets later, want er staat een file.',
-  'Omdat de vloer nat is. Zo glijdt niemand uit.',
-  'Er ligt olie op de vloer. Daarom moet je even omlopen.',
+  'Ik ben te laat, want er is een staking.',
+  'Omdat de vloer nat is. Zo glijd je niet uit.',
+  'Er ligt water op de vloer. Daarom moet je even omlopen.',
   'Zodat de chauffeur ons goed ziet.',
+  // "Basis" (u.basis, 5 December 2026): words, sentences and chats.
+  'Ja. Wij helpen ze.',
+  'Nee, sorry. Nu niet.',
+  'Nee, wij zijn met vier.',
+  'Ja, dat kan. Wat moet ik doen?',
+  'Acht: zeven collega’s en ik.',
+  'Nee, om negen uur.',
+  'Ik ben achttien.',
+  'Ja, veel. Maar het is niet moeilijk.',
   // The four new lessons of 4 December 2026:
   'Ja. Ik ga jullie missen!',
   'Er knippert een rood lampje. Ik stuur je een foto.',

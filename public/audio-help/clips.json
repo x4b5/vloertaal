@@ -496,6 +496,166 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "أنا",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "أنتَ، أنتِ (أيضاً: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "نحن (أيضاً: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "هم، هنّ (أيضاً: هي)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "أنا (من zijn: يكون)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "عندي (من hebben: يملك)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "لا، ليس",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "لا … أيّ (قبل شيء: geen tijd = ليس عندي وقت)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "واحد (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "اثنان (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "ثلاثة (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "أربعة (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "يجب عليّ (من moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "أستطيع (من kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "أريد (من willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "يُسمح لي (من mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "خمسة (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "ستة (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "سبعة (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "ثمانية (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "تسعة (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "عشرة (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "أحد عشر (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "اثنا عشر (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "أربعة عشر (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "خمسة عشر (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "ستة عشر (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "ثمانية عشر (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "تسعة عشر (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "عشرون (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "كثير",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "أكثر من",
+   "page": "woord"
+  },
+  {
    "id": "w_zetten",
    "text": "يضع (شيئاً يقف: صندوقاً، دلواً)",
    "page": "woord"
@@ -1193,6 +1353,166 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "ኣነ",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ንስኻ፡ ንስኺ (ከምኡ ውን: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ንሕና (ከምኡ ውን: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ንሳቶም (ከምኡ ውን: ንሳ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "ኣነ እየ (ካብ zijn: ምዃን)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "ኣለኒ (ካብ hebben: ምህላው)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "ኣይ…ን (ኣሉታ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "ዋላ ሓደ … የብለይን (ቅድሚ ነገር: geen tijd = ግዜ የብለይን)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "ሓደ (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "ክልተ (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "ሰለስተ (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "ኣርባዕተ (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "ግድን እዩ (ካብ moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "ይኽእል እየ (ካብ kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "ደልየ (ካብ willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "ይፍቀደለይ እዩ (ካብ mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "ሓሙሽተ (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "ሽዱሽተ (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "ሸውዓተ (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "ሸሞንተ (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "ትሽዓተ (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "ዓሰርተ (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "ዓሰርተ ሓደ (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "ዓሰርተ ክልተ (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "ዓሰርተ ኣርባዕተ (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "ዓሰርተ ሓሙሽተ (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "ዓሰርተ ሽዱሽተ (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "ዓሰርተ ሸሞንተ (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "ዓሰርተ ትሽዓተ (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "ዕስራ (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "ብዙሕ",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "ካብ … ንላዕሊ",
+   "page": "woord"
+  },
+  {
    "id": "w_zetten",
    "text": "ምቕማጥ (ደው ዝብል ነገር፡ ሳጹን፡ ባልዲ)",
    "page": "woord"
@@ -1700,6 +2020,166 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "من",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "تو (همچنین: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ما (همچنین: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "آن‌ها (همچنین: او، یک زن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "من هستم (از zijn: بودن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "من دارم (از hebben: داشتن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "نه، نَ… (منفی)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "یک (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "دو (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "سه (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "چهار (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "باید (از moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "می‌توانم (از kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "می‌خواهم (از willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "اجازه دارم (از mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "پنج (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "شش (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "هفت (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "هشت (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "نه (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "ده (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "یازده (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "دوازده (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "چهارده (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "پانزده (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "شانزده (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "هجده (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "نوزده (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "بیست (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "زیاد، خیلی",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "بیشتر از",
+   "page": "woord"
+  },
+  {
    "id": "w_zetten",
    "text": "گذاشتن (چیزی که می‌ایستد: جعبه، سطل)",
    "page": "woord"
@@ -2204,6 +2684,166 @@
   {
    "id": "w_naast",
    "text": "پهلوی",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "من",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "تو (همچنان: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ما (همچنان: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "آن‌ها (همچنان: او، یک زن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "من هستم (از zijn: بودن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "من دارم (از hebben: داشتن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "نی، نَ… (منفی)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "یک (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "دو (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "سه (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "چهار (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "باید (از moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "می‌توانم (از kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "می‌خواهم (از willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "اجازه دارم (از mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "پنج (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "شش (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "هفت (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "هشت (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "نه (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "ده (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "یازده (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "دوازده (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "چهارده (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "پانزده (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "شانزده (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "هژده (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "نزده (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "بیست (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "زیاد، بسیار",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "بیشتر از",
    "page": "woord"
   },
   {
@@ -2719,6 +3359,166 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "aniga",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "adiga (sidoo kale: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "annaga (sidoo kale: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "iyaga (sidoo kale: iyada)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "waxaan ahay (ka yimid zijn: ahaan)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "waxaan haystaa (ka yimid hebben: haysasho)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "ma, maya (diidmo)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "ma jiro, ma haysto (shay hortiis: geen tijd = waqti ma haysto)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "kow (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "laba (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "saddex (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "afar (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "waa inaan (ka yimid moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "waan awoodaa (ka yimid kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "waan rabaa (ka yimid willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "waa la ii oggol yahay (ka yimid mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "shan (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "lix (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "toddoba (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "siddeed (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "sagaal (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "toban (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "kow iyo toban (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "laba iyo toban (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "afar iyo toban (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "shan iyo toban (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "lix iyo toban (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "siddeed iyo toban (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "sagaal iyo toban (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "labaatan (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "badan",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "ka badan",
+   "page": "woord"
+  },
+  {
    "id": "w_zetten",
    "text": "dhigid (wax taagan: kartoon, baaldi)",
    "page": "woord"
@@ -3228,6 +4028,166 @@
   {
    "id": "w_naast",
    "text": "біля, поруч із",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "я",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ти (також: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ми (також: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "вони (також: вона)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "я є (від zijn: бути)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "я маю (від hebben: мати)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "не",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "жодного, немає (перед річчю: geen tijd = немає часу)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "один (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "два (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "три (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "чотири (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "я мушу (від moeten: мусити)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "я можу, я вмію (від kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "я хочу (від willen: хотіти)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "мені можна (від mogen: мати дозвіл)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "пʼять (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "шість (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "сім (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "вісім (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "девʼять (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "десять (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "одинадцять (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "дванадцять (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "чотирнадцять (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "пʼятнадцять (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "шістнадцять (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "вісімнадцять (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "девʼятнадцять (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "двадцять (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "багато",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "більше ніж",
    "page": "woord"
   },
   {
@@ -3743,6 +4703,166 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "ben",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "sen (ayrıca: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "biz (ayrıca: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "onlar (ayrıca: o, bir kadın)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "ben …im (zijn: olmak)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "benim … var (hebben: sahip olmak)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "değil, -me/-ma",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "hiç … yok (bir şeyden önce: geen tijd = hiç vaktim yok)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "bir (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "iki (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "üç (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "dört (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "zorundayım, -meliyim (moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "yapabilirim (kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "istiyorum (willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "izinliyim, -ebilirim (mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "beş (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "altı (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "yedi (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "sekiz (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "dokuz (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "on (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "on bir (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "on iki (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "on dört (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "on beş (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "on altı (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "on sekiz (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "on dokuz (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "yirmi (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "çok",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "daha fazla, -den fazla",
+   "page": "woord"
+  },
+  {
    "id": "w_zetten",
    "text": "koymak (dik duran bir şey: kutu, kova)",
    "page": "woord"
@@ -4252,6 +5372,161 @@
   {
    "id": "w_naast",
    "text": "obok",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "ja",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ty (też: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "my (też: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "oni, one (też: ona)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "jestem (od zijn: być)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "mam (od hebben: mieć)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "żaden, nie … (przed rzeczą: geen tijd = nie mam czasu)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "jeden (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "dwa (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "trzy (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "cztery (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "muszę (od moeten: musieć)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "mogę, potrafię (od kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "chcę (od willen: chcieć)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "mogę, wolno mi (od mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "pięć (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "sześć (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "siedem (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "osiem (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "dziewięć (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "dziesięć (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "jedenaście (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "dwanaście (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "czternaście (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "piętnaście (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "szesnaście (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "osiemnaście (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "dziewiętnaście (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "dwadzieścia (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "dużo, wiele",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "więcej niż",
    "page": "woord"
   },
   {
@@ -4767,6 +6042,161 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "eu",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tu (și: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "noi (și: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ei, ele (și: ea)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "eu sunt (de la zijn: a fi)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "eu am (de la hebben: a avea)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "niciun, nicio, nu … (înaintea unui lucru: geen tijd = nu am timp)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "unu (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "doi (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "trei (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "patru (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "trebuie (de la moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "pot (de la kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "vreau (de la willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "am voie (de la mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "cinci (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "șase (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "șapte (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "opt (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "nouă (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "zece (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "unsprezece (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "doisprezece (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "paisprezece (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "cincisprezece (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "șaisprezece (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "optsprezece (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "nouăsprezece (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "douăzeci (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "mult, mulți",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "mai mult decât",
+   "page": "woord"
+  },
+  {
    "id": "w_zetten",
    "text": "a pune (ceva care stă în picioare: o cutie, o găleată)",
    "page": "woord"
@@ -5279,6 +6709,161 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "аз",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ти (също: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ние (също: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "те (също: тя)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "аз съм (от zijn: съм)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "аз имам (от hebben: имам)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "никакъв, нямам (пред нещо: geen tijd = нямам време)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "едно (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "две (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "три (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "четири (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "трябва (от moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "мога (от kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "искам (от willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "може ли, разрешено ми е (от mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "пет (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "шест (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "седем (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "осем (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "девет (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "десет (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "единайсет (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "дванайсет (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "четиринайсет (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "петнайсет (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "шестнайсет (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "осемнайсет (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "деветнайсет (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "двайсет (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "много",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "повече от",
+   "page": "woord"
+  },
+  {
    "id": "w_zetten",
    "text": "слагам, поставям (нещо, което стои: кашон, кофа)",
    "page": "woord"
@@ -5788,6 +7373,166 @@
   {
    "id": "w_naast",
    "text": "al lado de",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "yo",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tú (también: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "nosotros (también: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ellos, ellas (también: ella)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "yo soy, yo estoy (de zijn: ser, estar)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "yo tengo (de hebben: tener)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "no (delante de un verbo o de una palabra)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "ningún, ninguna, no … (delante de una cosa: geen tijd = no tengo tiempo)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "uno (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "dos (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "tres (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "cuatro (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "tengo que, debo (de moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "puedo (de kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "quiero (de willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "puedo, me dejan (de mogen: tener permiso)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "cinco (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "seis (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "siete (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "ocho (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "nueve (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "diez (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "once (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "doce (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "catorce (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "quince (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "dieciséis (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "dieciocho (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "diecinueve (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "veinte (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "mucho, muchos",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "más que, más de",
    "page": "woord"
   },
   {
@@ -6313,6 +8058,166 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "eu",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tu, você (também: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "nós (também: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "eles, elas (também: ela)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "eu sou, eu estou (de zijn: ser, estar)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "eu tenho (de hebben: ter)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "não (antes de um verbo ou de uma palavra)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "nenhum, nenhuma, não … (antes de uma coisa: geen tijd = não tenho tempo)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "um (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "dois (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "três (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "quatro (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "tenho de, devo (de moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "posso, consigo (de kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "quero (de willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "posso, tenho autorização (de mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "cinco (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "seis (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "sete (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "oito (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "nove (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "dez (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "onze (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "doze (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "catorze (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "quinze (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "dezasseis (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "dezoito (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "dezanove (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "vinte (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "muito, muitos",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "mais do que, mais de",
+   "page": "woord"
+  },
+  {
    "id": "w_zetten",
    "text": "pôr (uma coisa que fica de pé: uma caixa, um balde)",
    "page": "woord"
@@ -6825,6 +8730,166 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "je, moi",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tu, toi (aussi : je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "nous (aussi : we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ils, elles (aussi : elle)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "je suis (de zijn : être)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "j’ai (de hebben : avoir)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "ne … pas, pas",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "pas de, aucun (devant une chose : geen tijd = pas de temps)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "un (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "deux (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "trois (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "quatre (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "je dois (de moeten : devoir)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "je peux (de kunnen : pouvoir)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "je veux (de willen : vouloir)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "j’ai le droit, je peux (de mogen : avoir le droit)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "cinq (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "six (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "sept (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "huit (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "neuf (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "dix (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "onze (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "douze (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "quatorze (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "quinze (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "seize (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "dix-huit (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "dix-neuf (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "vingt (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "beaucoup",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "plus que, plus de",
+   "page": "woord"
+  },
+  {
    "id": "w_zetten",
    "text": "mettre, poser (quelque chose qui tient debout : un carton, un seau)",
    "page": "woord"
@@ -7334,6 +9399,166 @@
   {
    "id": "w_naast",
    "text": "neben",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "ich",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "du (auch: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "wir (auch: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "sie (mehrere; auch: sie, eine Frau)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "ich bin (von zijn: sein)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "ich habe (von hebben: haben)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "nicht",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "kein, keine (vor einer Sache: geen tijd = keine Zeit)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "eins (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "zwei (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "drei (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "vier (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "ich muss (von moeten: müssen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "ich kann (von kunnen: können)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "ich will (von willen: wollen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "ich darf (von mogen: dürfen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "fünf (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "sechs (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "sieben (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "acht (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "neun (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "zehn (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "elf (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "zwölf (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "vierzehn (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "fünfzehn (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "sechzehn (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "achtzehn (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "neunzehn (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "zwanzig (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "viel, viele",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "mehr als",
    "page": "woord"
   },
   {

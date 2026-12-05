@@ -923,6 +923,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "ኣብ ክፍሊ ፍሪዘር ክዳን ቁሪ እኽደን።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': { m: "ንቑሩብ ብሪች ትራክ ክትዝውር ትኽእል ዶ?", f: "ንቑሩብ ብሪች ትራክ ክትዝውሪ ትኽእሊ ዶ?", x: "ንቑሩብ ብሪች ትራክ ክትዝውሩ ትኽእሉ ዶ?" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "ኣይፋል፡ ኣይፍቀደለይን እዩ። ስልጠና የብለይን።", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "መሰረታት", // nieuw, nalezen
+    'l.pronouns': "ኣነ፡ ንስኻ፡ ንሕና፡ ንሳቶም", // nieuw, nalezen
+    'w.ik': "ኣነ", // nieuw, nalezen
+    'w.jij': "ንስኻ፡ ንስኺ (ከምኡ ውን: je)", // nieuw, nalezen
+    'w.wij': "ንሕና (ከምኡ ውን: we)", // nieuw, nalezen
+    'w.ze': "ንሳቶም (ከምኡ ውን: ንሳ)", // nieuw, nalezen
+    's.pronouns.1': "ኣነ ሳራ እየ። ንስኹም መን ኢኹም?", // nieuw, nalezen
+    's.pronouns.2': "ንሕና ብጾት ስራሕ ኢና።", // nieuw, nalezen
+    's.pronouns.3': "ንሳቶም ይሕግዙኒ።", // nieuw, nalezen
+    'c.pronouns.q': "ንሳቶም ሓደስቲ ድዮም?", // nieuw, nalezen
+    'c.pronouns.a': "እወ። ንሕና ንሕግዞም ኣለና።", // nieuw, nalezen
+    'l.haveandbe': "ኣነ እየ፡ ኣነ ኣለኒ", // nieuw, nalezen
+    'w.ikben': "ኣነ እየ (ካብ zijn: ምዃን)", // nieuw, nalezen
+    'w.ikheb': "ኣለኒ (ካብ hebben: ምህላው)", // nieuw, nalezen
+    'w.niet': "ኣይ…ን (ኣሉታ)", // nieuw, nalezen
+    'w.geen': "ዋላ ሓደ … የብለይን (ቅድሚ ነገር: geen tijd = ግዜ የብለይን)", // nieuw, nalezen
+    's.haveandbe.1': "ግዜ የብለይን።", // nieuw, nalezen
+    's.haveandbe.2': "ኣነ ሓላፊ ኣይኮንኩን።", // nieuw, nalezen
+    's.haveandbe.3': "ሕጂ እየ ጀሚረ። ገና buddy የብለይን።", // nieuw, nalezen
+    'c.haveandbe.q': "ቁሩብ ግዜ ኣለኩም ድዩ?", // nieuw, nalezen
+    'c.haveandbe.a': "ኣይፋል፡ ይቕሬታ። ሕጂ ኣይኮነን።", // nieuw, nalezen
+    'l.onetofour': "ካብ ሓደ ክሳብ ኣርባዕተ", // nieuw, nalezen
+    'w.een': "ሓደ (1)", // nieuw, nalezen
+    'w.twee': "ክልተ (2)", // nieuw, nalezen
+    'w.drie': "ሰለስተ (3)", // nieuw, nalezen
+    'w.vier': "ኣርባዕተ (4)", // nieuw, nalezen
+    's.onetofour.1': "ክልተ ብጾት ስራሕ ኣለዉኒ።", // nieuw, nalezen
+    's.onetofour.2': "ሓደ ሓላፊ ኣለና።", // nieuw, nalezen
+    's.onetofour.3': "ሓደ፡ ክልተ፡ ሰለስተ፡ ኣርባዕተ፡ ልክዕ እዩ።", // nieuw, nalezen
+    'c.onetofour.q': "ሰለስተ ኢኹም ዶ?", // nieuw, nalezen
+    'c.onetofour.a': "ኣይፋል፡ ኣርባዕተ ኢና።", // nieuw, nalezen
+    'l.mustcan': "ግድን እዩ፡ ይኽእል እየ", // nieuw, nalezen
+    'w.ikmoet': "ግድን እዩ (ካብ moeten)", // nieuw, nalezen
+    'w.ikkan': "ይኽእል እየ (ካብ kunnen)", // nieuw, nalezen
+    'w.ikwil': "ደልየ (ካብ willen)", // nieuw, nalezen
+    'w.ikmag': "ይፍቀደለይ እዩ (ካብ mogen)", // nieuw, nalezen
+    's.mustcan.1': "ናብ ሽቓቕ ክኸይድ ኣለኒ።", // nieuw, nalezen
+    's.mustcan.2': "ክረኽቦ ኣይከኣልኩን።", // nieuw, nalezen
+    's.mustcan.3': "ክሕግዝ ደልየ። ይፍቀድ ድዩ?", // nieuw, nalezen
+    'c.mustcan.q': "ክትሕግዙኒ ትኽእሉ ዶ?", // nieuw, nalezen
+    'c.mustcan.a': "እወ፡ ይከኣል። እንታይ ክገብር ኣለኒ?", // nieuw, nalezen
+    'l.fivetoeight': "ካብ ሓሙሽተ ክሳብ ሸሞንተ", // nieuw, nalezen
+    'w.vijf': "ሓሙሽተ (5)", // nieuw, nalezen
+    'w.zes': "ሽዱሽተ (6)", // nieuw, nalezen
+    'w.zeven': "ሸውዓተ (7)", // nieuw, nalezen
+    'w.acht': "ሸሞንተ (8)", // nieuw, nalezen
+    's.fivetoeight.1': "ሰዓት ሸውዓተ እጅምር።", // nieuw, nalezen
+    's.fivetoeight.2': "ሽዱሽተን ክልተን ሸሞንተ እዩ።", // nieuw, nalezen
+    's.fivetoeight.3': "ካልእ ሓሙሽተ ግዜ።", // nieuw, nalezen
+    'c.fivetoeight.q': "ሎሚ ክንደይ ብጾት ስራሕ ኣለዉ?", // nieuw, nalezen
+    'c.fivetoeight.a': "ሸሞንተ: ሸውዓተ ብጾት ስራሕን ኣነን።", // nieuw, nalezen
+    'l.ninetotwelve': "ካብ ትሽዓተ ክሳብ ዓሰርተ ክልተ", // nieuw, nalezen
+    'w.negen': "ትሽዓተ (9)", // nieuw, nalezen
+    'w.tien': "ዓሰርተ (10)", // nieuw, nalezen
+    'w.elf': "ዓሰርተ ሓደ (11)", // nieuw, nalezen
+    'w.twaalf': "ዓሰርተ ክልተ (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "ሰዓት ዓሰርተ ክልተ ኣብዚ እኸውን።", // nieuw, nalezen
+    's.ninetotwelve.2': "ዓሰርተ ሓደ ድዩ ዓሰርተ ክልተ? በጃኹም ሓንሳብ ደጊምኩም።", // nieuw, nalezen
+    's.ninetotwelve.3': "ዓሰርተ ኢና።", // nieuw, nalezen
+    'c.ninetotwelve.q': "ሰዓት ዓሰርተ ትጅምሩ ዶ?", // nieuw, nalezen
+    'c.ninetotwelve.a': "ኣይፋል፡ ሰዓት ትሽዓተ።", // nieuw, nalezen
+    'l.fourteen': "ካብ ዓሰርተ ኣርባዕተ ክሳብ ዓሰርተ ሸሞንተ", // nieuw, nalezen
+    'w.veertien': "ዓሰርተ ኣርባዕተ (14)", // nieuw, nalezen
+    'w.vijftien': "ዓሰርተ ሓሙሽተ (15)", // nieuw, nalezen
+    'w.zestien': "ዓሰርተ ሽዱሽተ (16)", // nieuw, nalezen
+    'w.achttien': "ዓሰርተ ሸሞንተ (18)", // nieuw, nalezen
+    's.fourteen.1': "ዓሰርተ ሓሙሽተ ሰዓት እሰርሕ።", // nieuw, nalezen
+    's.fourteen.2': "ኣይፋል፡ ዓሰርተ ሽዱሽተ ኣይኮነን: ዓሰርተ ኣርባዕተ።", // nieuw, nalezen
+    's.fourteen.3': "ዓሰርተ ሽዱሽተ ብጾት ስራሕ ኢና።", // nieuw, nalezen
+    'c.fourteen.q': "ዕድሜኹም ክንደይ እዩ?", // nieuw, nalezen
+    'c.fourteen.a': "ዓሰርተ ሸሞንተ ዓመተይ እየ።", // nieuw, nalezen
+    'l.twenty': "ዕስራ፡ ብዙሕ፡ ዝበለጸ", // nieuw, nalezen
+    'w.negentien': "ዓሰርተ ትሽዓተ (19)", // nieuw, nalezen
+    'w.twintig': "ዕስራ (20)", // nieuw, nalezen
+    'w.veel': "ብዙሕ", // nieuw, nalezen
+    'w.meerdan': "ካብ … ንላዕሊ", // nieuw, nalezen
+    's.twenty.1': "ዕስራ ካብ ዓሰርተ ይበዝሕ።", // nieuw, nalezen
+    's.twenty.2': "ብዙሕ ሕቶታት ኣለኒ።", // nieuw, nalezen
+    's.twenty.3': "ዓሰርተ ትሽዓተ ዓመተይ እየ፡ ዕስራ ኣይኮንኩን።", // nieuw, nalezen
+    'c.twenty.q': "ብዙሕ ስራሕ ድዩ?", // nieuw, nalezen
+    'c.twenty.a': "እወ፡ ብዙሕ። ግን ከቢድ ኣይኮነን።", // nieuw, nalezen
   },
 };
 

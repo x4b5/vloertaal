@@ -360,8 +360,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "On demande comment ça s’est passé : bien, et ce que vous avez fait.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "On te demande pourquoi tu appelles : tu as du retard, et la raison.", // nieuw, nalezen
-    'c.safereason.a.why': "On te demande pourquoi tu poses le cône : le sol est mouillé.", // nieuw, nalezen
-    'c.thatswhy.a.why': "On demande pourquoi le couloir est fermé : de l’huile, donc il faut faire le tour.", // nieuw, nalezen
+    'c.safereason.a.why': "On te demande pourquoi la porte est fermée : le sol est mouillé.", // nieuw, nalezen
+    'c.thatswhy.a.why': "On demande pourquoi le couloir est fermé : de l’eau, donc il faut faire le tour.", // nieuw, nalezen
     'c.askwhy.a.why': "On te demande pourquoi tu portes un gilet : pour que le chauffeur te voie.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Un au revoir chaleureux pour ton dernier jour.", // nieuw, nalezen
@@ -389,6 +389,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "On te demande une exception : un non gentil, et pourquoi.", // nieuw, nalezen
     'c.festival.a.why': "On veut entrer quand même : ce n’est pas à toi de décider, et où aller.", // nieuw, nalezen
     'c.lostchild.a.why': "Un parent inquiet : du calme, une question et un signalement.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "On te demande s’ils sont nouveaux : oui, et nous les aidons.", // nieuw, nalezen
+    'c.haveandbe.a.why': "On te demande un moment : pas maintenant, dit poliment.", // nieuw, nalezen
+    'c.onetofour.a.why': "On te demande si vous êtes trois : non, et le bon nombre.", // nieuw, nalezen
+    'c.mustcan.a.why': "On te demande de l’aide : oui, et ce que tu dois faire.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "On te demande combien : un nombre, et qui ils sont.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "On te demande si tu commences à dix heures : non, et la bonne heure.", // nieuw, nalezen
+    'c.fourteen.a.why': "On te demande ton âge : cette réponse donne un nombre.", // nieuw, nalezen
+    'c.twenty.a.why': "On te demande si c’est beaucoup de travail : oui, mais pas difficile.", // nieuw, nalezen
   },
 };
 

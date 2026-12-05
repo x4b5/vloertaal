@@ -361,8 +361,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "پرسیده شد که چطور گذشت: خوب، و چه کردید.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "پرسیده شد که چرا زنگ می‌زنید: ناوقت‌تر می‌آیید، و دلیل آن.", // nieuw, nalezen
-    'c.safereason.a.why': "پرسیده شد که چرا کون را گذاشتید: زمین تر است.", // nieuw, nalezen
-    'c.thatswhy.a.why': "پرسیده شد که چرا دهلیز بسته است: روغن، پس از راه دیگر بروید.", // nieuw, nalezen
+    'c.safereason.a.why': "پرسیده شد که چرا دروازه بسته است: زمین تر است.", // nieuw, nalezen
+    'c.thatswhy.a.why': "پرسیده شد که چرا دهلیز بسته است: آب، پس از راه دیگر بروید.", // nieuw, nalezen
     'c.askwhy.a.why': "پرسیده شد که چرا واسکت می‌پوشید: تا راننده شما را ببیند.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "یک خداحافظی گرم در روز آخر.", // nieuw, nalezen
@@ -390,6 +390,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "خواسته شد که قانون نرم شود: یک «نه» مهربان، و چرا.", // nieuw, nalezen
     'c.festival.a.why': "خواسته شد که به هر صورت داخل شود: تصمیم شما نیست، و کجا برود.", // nieuw, nalezen
     'c.lostchild.a.why': "یک پدر یا مادر پریشان: آرامی، یک سؤال، و یک خبر.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "پرسیده شد که آیا نو آمده‌اند: بلی، و ما با آن‌ها کمک می‌کنیم.", // nieuw, nalezen
+    'c.haveandbe.a.why': "یک لحظه وقت خواسته شد: حالا نی، با احترام.", // nieuw, nalezen
+    'c.onetofour.a.why': "پرسیده شد که آیا سه نفر هستید: نی، و عدد درست.", // nieuw, nalezen
+    'c.mustcan.a.why': "کمک خواسته شد: بلی، و این که چه باید کرد.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "پرسیده شد چند نفر: یک عدد، و این که کی‌ها هستند.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "پرسیده شد که آیا ساعت ده شروع می‌کنید: نی، و ساعت درست.", // nieuw, nalezen
+    'c.fourteen.a.why': "سن شما پرسیده شد: این جواب یک عدد می‌گوید.", // nieuw, nalezen
+    'c.twenty.a.why': "پرسیده شد که آیا کار زیاد است: بلی، مگر سخت نیست.", // nieuw, nalezen
   },
 };
 

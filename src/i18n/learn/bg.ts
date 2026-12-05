@@ -362,8 +362,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "Питат как е минало: добре, и какво сте правили.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Питат защо се обаждаш: ще закъснееш, и причината.", // nieuw, nalezen
-    'c.safereason.a.why': "Питат защо слагаш конуса: мокрият под.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Питат защо коридорът е ограден: масло, затова заобиколи.", // nieuw, nalezen
+    'c.safereason.a.why': "Питат защо вратата е затворена: мокрият под.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Питат защо коридорът е ограден: вода, затова заобиколи.", // nieuw, nalezen
     'c.askwhy.a.why': "Питат защо носиш жилетка: за да те вижда шофьорът.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Топло сбогуване в последния ден.", // nieuw, nalezen
@@ -391,6 +391,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "Молят да нарушиш правилото: любезно „не“, и защо.", // nieuw, nalezen
     'c.festival.a.why': "Молят да влязат все пак: не решаваш ти, и къде да отидат.", // nieuw, nalezen
     'c.lostchild.a.why': "Разтревожен родител: спокойствие, въпрос и съобщение.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "Питат дали са нови: да, и ние им помагаме.", // nieuw, nalezen
+    'c.haveandbe.a.why': "Молят за малко време: не сега, казано учтиво.", // nieuw, nalezen
+    'c.onetofour.a.why': "Питат дали сте трима: не, и правилното число.", // nieuw, nalezen
+    'c.mustcan.a.why': "Молят за помощ: да, и какво трябва да направиш.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "Питат колко: едно число, и кои са.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "Питат дали започваш в десет: не, и правилният час.", // nieuw, nalezen
+    'c.fourteen.a.why': "Питат на колко си години: този отговор казва число.", // nieuw, nalezen
+    'c.twenty.a.why': "Питат дали е много работа: да, но не е трудно.", // nieuw, nalezen
   },
 };
 

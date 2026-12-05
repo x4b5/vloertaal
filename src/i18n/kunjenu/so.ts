@@ -17,6 +17,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Waan weydiin karaa cidda aan u tagayo.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Waan sheegi karaa inaanan fahmin.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Waan ka codsan karaa qof inuu si tartiib ah u hadlo.", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "Waan fahmi karaa oo dhihi karaa tirooyinka ilaa labaatan.", // nieuw, nalezen
+    'kjn.u.basis.2': "Waan sheegi karaa cidda aan ahay iyo waxa aan haysto.", // nieuw, nalezen
+    'kjn.u.basis.3': "Waan sheegi karaa waxa ay tahay inaan sameeyo, waxa la ii oggol yahay iyo waxa aan rabo.", // nieuw, nalezen
     'kjn.u.do.1': "Waan fahmi karaa tilmaan gaaban sida “Zet het neer”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "Waan sheegi karaa inaan hawl dhammeeyay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Waan ka codsan karaa qof inuu qoro ama i tuso.", // nieuw, nalezen // nagelezen AI 28 nov

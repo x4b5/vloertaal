@@ -71,9 +71,10 @@ describe('the new sectors Techniek and Garage', () => {
     for (const [sector, own] of [['technical', 'u.tech'], ['garage', 'u.garage']] as const) {
       const { main, other } = coursePlan(sector);
       // One place later since "Instructies" (u.do, 14 November 2026).
-      expect(main[4].id).toBe('u.safety');
-      expect(main[5].id).toBe('u.emergency');
-      expect(main[6].id, sector).toBe(own);
+      // owner's choice, 5 December 2026, after the didactics review: "Basis" (u.basis) is unit 03, so the sector slot is 08.
+      expect(main[5].id).toBe('u.safety');
+      expect(main[6].id).toBe('u.emergency');
+      expect(main[7].id, sector).toBe(own);
       expect(other.map((u) => u.id)).not.toContain(own);
       expect(main.length + other.length).toBe(units.length);
     }

@@ -26,6 +26,7 @@ export const asksReading = (helpLang: UiCode | null | undefined): boolean => hel
 /**
  * In the mode, typing what you hear ("Schrijf wat je hoort", dictation with letters) starts at this
  * unit (0-based) of the learner's path instead of PROGRESSION.type: before it, the word is heard
- * and picked from written cards (the type exercise's `pick`).
+ * and picked from written cards (the type exercise's `pick`). 15 (was 14) since "Basis" came in as
+ * the third topic (5 December 2026), as the steps of PROGRESSION: every later topic keeps its step.
  */
-export const READ_ALOUD_TYPE_FROM = 14;
+export const READ_ALOUD_TYPE_FROM = 15;

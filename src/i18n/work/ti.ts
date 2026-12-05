@@ -5209,7 +5209,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "ብጌጋ (ብፍላጥ ዘይኮነ)", // nieuw, nalezen
     's.happened.1': "እንታይ ኣጋጢሙ?", // nieuw, nalezen
     's.happened.2': "እቲ ማሽን ደው ኢሉ።", // nieuw, nalezen
-    's.happened.3': "ብጌጋ ሓደ ብርጭቆ ሰቢረ።", // nieuw, nalezen
+    's.happened.3': "ብጌጋ ሓደ መጥወቒ ሰቢረ።", // nieuw, nalezen
     'c.happened.q': "መን ርእዩዎ?", // nieuw, nalezen
     'c.happened.a': "ኣነ። ብቕጽበት ሓቢረዮ።", // nieuw, nalezen
     'l.yesterday': "ትማሊ", // nieuw, nalezen
@@ -5221,7 +5221,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "ሰዲዱ (ካብ sturen: ምስዳድ)", // nieuw, nalezen
     's.yesterday.1': "ትማሊ ሓሚመ ነይረ።", // nieuw, nalezen
     's.yesterday.2': "ናብ ሓኪም ከይደ ነይረ።", // nieuw, nalezen
-    's.yesterday.3': "ቅድሚ ክልተ መዓልቲ ሓደ ኢመይል ሰዲደ።", // nieuw, nalezen
+    's.yesterday.3': "ቅድሚ ክልተ መዓልቲ ሓንቲ ስእሊ ሰዲደ።", // nieuw, nalezen
     'c.yesterday.q': { m: "ትማሊ ኣበይ ነይርካ?", f: "ትማሊ ኣበይ ነይርኪ?", x: "ትማሊ ኣበይ ነይርኩም?" }, // nieuw, nalezen
     'c.yesterday.a': "ሓሚመ ነይረ። ሰዓት ሸውዓተ ደዊለ።", // nieuw, nalezen
     'l.howwasit': "ከመይ ነይሩ?", // nieuw, nalezen
@@ -5279,9 +5279,9 @@ const t: CultureTranslation = {
     'w.wekker': "መንቅሒ ሰዓት", // nieuw, nalezen
     's.because.1': "ደንጒየ፡ ምኽንያቱ ጎማይ ተቐዲዱ።", // nieuw, nalezen
     's.because.2': "ድቃስ ወሲዱኒ፡ ምኽንያቱ መንቅሒ ሰዓተይ ኣይደወለን።", // nieuw, nalezen
-    's.because.3': "ኣውቶቡስ ኣይትሰርሕን እያ፡ ምኽንያቱ ኣድማ ኣሎ።", // nieuw, nalezen
+    's.because.3': "ኣይመጽእን እየ፡ ምኽንያቱ ሓሚመ እየ።", // nieuw, nalezen
     'c.because.q': { m: "ስለምንታይ ትድውል ኣለኻ?", f: "ስለምንታይ ትድውሊ ኣለኺ?", x: "ስለምንታይ ትድውሉ ኣለኹም?" }, // nieuw, nalezen
-    'c.because.a': "ቁሩብ ክድንጒ እየ፡ ምኽንያቱ ጸቕጢ ትራፊክ ኣሎ።", // nieuw, nalezen
+    'c.because.a': "ክድንጒ እየ፡ ምኽንያቱ ኣድማ ኣሎ።", // nieuw, nalezen
     'l.safereason': "ሕጊ ምኽንያት ኣለዎ", // nieuw, nalezen
     'w.omdat': "ምኽንያቱ (ግሲ ናብ መወዳእታ ይኸይድ)", // nieuw, nalezen
     'w.beschermen': "ምሕላው", // nieuw, nalezen
@@ -5289,11 +5289,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "ምሽላቕ", // nieuw, nalezen
     'w.veiligheid': "ድሕንነት", // nieuw, nalezen
     'w.nat': "ጥሉል", // nieuw, nalezen
-    's.safereason.1': "ጓንቲ እለብስ፡ ምኽንያቱ እቲ ካራ በሊሕ እዩ።", // nieuw, nalezen
+    's.safereason.1': "ጓንቲ እለብስ፡ ምኽንያቱ ሓደገኛ እዩ።", // nieuw, nalezen
     's.safereason.2': "ብቐስታ እኸይድ፡ ምኽንያቱ እቲ መሬት ጥሉል እዩ።", // nieuw, nalezen
     's.safereason.3': "ነቲ ካርቶን ብሓባር ነልዕሎ፡ ምኽንያቱ ከቢድ እዩ።", // nieuw, nalezen
-    'c.safereason.q': { m: "ነዚ ናይ መጠንቀቕታ ኮን ስለምንታይ ተቐምጦ ኣለኻ?", f: "ነዚ ናይ መጠንቀቕታ ኮን ስለምንታይ ተቐምጥዮ ኣለኺ?", x: "ነዚ ናይ መጠንቀቕታ ኮን ስለምንታይ ተቐምጥዎ ኣለኹም?" }, // nieuw, nalezen
-    'c.safereason.a': "ምኽንያቱ እቲ መሬት ጥሉል እዩ። በዚ ኸኣ ዝኾነ ሰብ ኣይሽለቕን።", // nieuw, nalezen
+    'c.safereason.q': "ስለምንታይ እቲ ማዕጾ ዕጹው እዩ?", // nieuw, nalezen
+    'c.safereason.a': "ምኽንያቱ እቲ መሬት ጥሉል እዩ። በዚ ኸኣ ኣይትሽለቑን ኢኹም።", // nieuw, nalezen
     'l.thatswhy': "ስለዚ እዩ", // nieuw, nalezen
     'w.daarom': "ስለዚ፡ በዚ ምኽንያት", // nieuw, nalezen
     'w.afzetten': "ምዕጻው (ኣብ ዙርያ ቦታ ቴፕ ወይ ሓጹር ምግባር)", // nieuw, nalezen
@@ -5301,11 +5301,11 @@ const t: CultureTranslation = {
     'w.omlopen': "ብዙርያ ምኻድ (ካልእ መንገዲ ምሓዝ)", // nieuw, nalezen
     'w.voorlopig': "ንግዚኡ (ክሳብ ዝቕየር)", // nieuw, nalezen
     'w.gevolg': "ውጽኢት፡ ሳዕቤን", // nieuw, nalezen
-    's.thatswhy.1': "ኣብ መሬት ብርጭቆ ኣሎ። ስለዚ ብቕጽበት እጸርጎ።", // nieuw, nalezen
-    's.thatswhy.2': "እቲ ማሽን ዘይቲ የንጠብጥብ ኣሎ። ስለዚ ኣጥፍኦ።", // nieuw, nalezen
-    's.thatswhy.3': "ኣዝየ ደኺመ እየ። ስለዚ ሓጺር ዕረፍቲ እሓትት።", // nieuw, nalezen
+    's.thatswhy.1': "ኣብ መሬት ጓሓፍ ኣሎ። ስለዚ ብቕጽበት እጸርጎ።", // nieuw, nalezen
+    's.thatswhy.2': "እቲ ማሽን ተበላሽዩ እዩ። ስለዚ ኣጥፍኦ።", // nieuw, nalezen
+    's.thatswhy.3': "ሕቖይ የሕምመኒ ኣሎ። ስለዚ ዕረፍቲ እሓትት።", // nieuw, nalezen
     'c.thatswhy.q': "እቲ ኮሪደር ስለምንታይ ተዓጽዩ?", // nieuw, nalezen
-    'c.thatswhy.a': "ኣብ መሬት ዘይቲ ኣሎ። ስለዚ ብካልእ መንገዲ ክኽየድ ኣለዎ።", // nieuw, nalezen
+    'c.thatswhy.a': "ኣብ መሬት ማይ ኣሎ። ስለዚ ብካልእ መንገዲ ክኽየድ ኣለዎ።", // nieuw, nalezen
     'l.askwhy': "ስለምንታይ ክሓትት ይኽእል ዶ?", // nieuw, nalezen
     'w.zodat': "ምእንቲ (ግሲ ናብ መወዳእታ ይኸይድ)", // nieuw, nalezen
     'w.bedoeling': "ዕላማ (ሓደ ሰብ ክፍጠር ዝደልዮ)", // nieuw, nalezen
@@ -5314,7 +5314,7 @@ const t: CultureTranslation = {
     'w.nut': "ጥቕሚ (ሓደ ነገር እንታይ ይጠቅም)", // nieuw, nalezen
     'w.voorstel': "ለበዋ (ዝቐርብ ሓሳብ)", // nieuw, nalezen
     's.askwhy.1': "ስለምንታይ ክሓትት ይኽእል ዶ?", // nieuw, nalezen
-    's.askwhy.2': "ዕላማ እቲ ሕጊ እንታይ እዩ?", // nieuw, nalezen
+    's.askwhy.2': "ዕላማ እዚ ቅጥዒ እንታይ እዩ?", // nieuw, nalezen
     's.askwhy.3': "ሕጂ ተረዲኡኒ። እዚ ርዱእ እዩ።", // nieuw, nalezen
     'c.askwhy.q': "ኣብዚ ስለምንታይ ጃኬት ድሕንነት ንለብስ?", // nieuw, nalezen
     'c.askwhy.a': "ምእንቲ እቲ መራሕ መኪና ጽቡቕ ገይሩ ክርእየና።", // nieuw, nalezen

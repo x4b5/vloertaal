@@ -5209,7 +5209,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "без да искам, случайно (не нарочно)", // nieuw, nalezen
     's.happened.1': "Какво се е случило?", // nieuw, nalezen
     's.happened.2': "Машината спря.", // nieuw, nalezen
-    's.happened.3': "Без да искам, счупих една чаша.", // nieuw, nalezen
+    's.happened.3': "Без да искам, счупих един бутон.", // nieuw, nalezen
     'c.happened.q': "Кой го видя?", // nieuw, nalezen
     'c.happened.a': "Аз. Веднага съобщих за това.", // nieuw, nalezen
     'l.yesterday': "Вчера", // nieuw, nalezen
@@ -5221,7 +5221,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "изпратено (от sturen: изпращам)", // nieuw, nalezen
     's.yesterday.1': { m: "Вчера бях болен.", f: "Вчера бях болна.", x: "Вчера бях в болничен." }, // nieuw, nalezen
     's.yesterday.2': "Ходих на лекар.", // nieuw, nalezen
-    's.yesterday.3': "Преди два дни изпратих имейл.", // nieuw, nalezen
+    's.yesterday.3': "Преди два дни изпратих снимка.", // nieuw, nalezen
     'c.yesterday.q': "Къде беше вчера?", // nieuw, nalezen
     'c.yesterday.a': { m: "Бях болен. Обадих се в седем часа.", f: "Бях болна. Обадих се в седем часа.", x: "Бях в болничен. Обадих се в седем часа." }, // nieuw, nalezen
     'l.howwasit': "Как мина?", // nieuw, nalezen
@@ -5279,9 +5279,9 @@ const t: CultureTranslation = {
     'w.wekker': "будилникът", // nieuw, nalezen
     's.because.1': "Закъснявам, защото имам спукана гума.", // nieuw, nalezen
     's.because.2': "Успах се, защото будилникът ми не звънна.", // nieuw, nalezen
-    's.because.3': "Автобусът не се движи, защото има стачка.", // nieuw, nalezen
+    's.because.3': { m: "Няма да дойда, защото съм болен.", f: "Няма да дойда, защото съм болна.", x: "Няма да дойда, защото не съм добре." }, // nieuw, nalezen
     'c.because.q': "Защо се обаждаш?", // nieuw, nalezen
-    'c.because.a': "Ще закъснея малко, защото има задръстване.", // nieuw, nalezen
+    'c.because.a': "Ще закъснея, защото има стачка.", // nieuw, nalezen
     'l.safereason': "Правилото си има причина", // nieuw, nalezen
     'w.omdat': "защото (глаголът отива накрая)", // nieuw, nalezen
     'w.beschermen': "защитавам", // nieuw, nalezen
@@ -5289,11 +5289,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "подхлъзвам се", // nieuw, nalezen
     'w.veiligheid': "безопасността", // nieuw, nalezen
     'w.nat': "мокър", // nieuw, nalezen
-    's.safereason.1': "Нося ръкавици, защото ножът е остър.", // nieuw, nalezen
+    's.safereason.1': "Нося ръкавици, защото е опасно.", // nieuw, nalezen
     's.safereason.2': "Вървя бавно, защото подът е мокър.", // nieuw, nalezen
     's.safereason.3': "Вдигаме кашона заедно, защото е тежък.", // nieuw, nalezen
-    'c.safereason.q': "Защо слагаш този конус?", // nieuw, nalezen
-    'c.safereason.a': "Защото подът е мокър. Така никой няма да се подхлъзне.", // nieuw, nalezen
+    'c.safereason.q': "Защо вратата е затворена?", // nieuw, nalezen
+    'c.safereason.a': "Защото подът е мокър. Така няма да се подхлъзнеш.", // nieuw, nalezen
     'l.thatswhy': "Затова", // nieuw, nalezen
     'w.daarom': "затова, така че", // nieuw, nalezen
     'w.afzetten': "ограждам (слагаш лента или ограда около място)", // nieuw, nalezen
@@ -5301,11 +5301,11 @@ const t: CultureTranslation = {
     'w.omlopen': "заобикалям (минаваш по друг път)", // nieuw, nalezen
     'w.voorlopig': "засега (докато не се промени)", // nieuw, nalezen
     'w.gevolg': "последицата, резултатът", // nieuw, nalezen
-    's.thatswhy.1': "На пода има стъкло. Затова веднага го измитам.", // nieuw, nalezen
-    's.thatswhy.2': "От машината тече масло. Затова я изключвам.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Много съм уморен. Затова моля за кратка почивка.", f: "Много съм уморена. Затова моля за кратка почивка.", x: "Нямам никакви сили. Затова моля за кратка почивка." }, // nieuw, nalezen
+    's.thatswhy.1': "На пода има боклук. Затова веднага го измитам.", // nieuw, nalezen
+    's.thatswhy.2': "Машината е повредена. Затова я изключвам.", // nieuw, nalezen
+    's.thatswhy.3': "Боли ме гърбът. Затова моля за почивка.", // nieuw, nalezen
     'c.thatswhy.q': "Защо коридорът е ограден?", // nieuw, nalezen
-    'c.thatswhy.a': "На пода има масло. Затова трябва да минеш по друг път.", // nieuw, nalezen
+    'c.thatswhy.a': "На пода има вода. Затова трябва да минеш по друг път.", // nieuw, nalezen
     'l.askwhy': "Може ли да попитам защо?", // nieuw, nalezen
     'w.zodat': "за да, така че (глаголът отива накрая)", // nieuw, nalezen
     'w.bedoeling': "целта, идеята (какво иска някой да стане)", // nieuw, nalezen
@@ -5314,7 +5314,7 @@ const t: CultureTranslation = {
     'w.nut': "ползата, смисълът (за какво служи нещо)", // nieuw, nalezen
     'w.voorstel': "предложението (идея, която даваш)", // nieuw, nalezen
     's.askwhy.1': "Може ли да попитам защо?", // nieuw, nalezen
-    's.askwhy.2': "Каква е целта на това правило?", // nieuw, nalezen
+    's.askwhy.2': "Каква е целта на този формуляр?", // nieuw, nalezen
     's.askwhy.3': "Сега схващам. Това е логично.", // nieuw, nalezen
     'c.askwhy.q': "Защо носим жилетка тук?", // nieuw, nalezen
     'c.askwhy.a': "За да ни вижда добре шофьорът.", // nieuw, nalezen

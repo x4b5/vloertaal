@@ -5208,7 +5208,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "ناخواسته، تصادفی (نه از روی قصد)", // nieuw, nalezen
     's.happened.1': "چه شده است؟", // nieuw, nalezen
     's.happened.2': "ماشین بند شده است.", // nieuw, nalezen
-    's.happened.3': "ناخواسته یک گیلاس را شکستاندم.", // nieuw, nalezen
+    's.happened.3': "ناخواسته یک دکمه را شکستاندم.", // nieuw, nalezen
     'c.happened.q': "چه کسی آن را دید؟", // nieuw, nalezen
     'c.happened.a': "من. فوراً خبر دادم.", // nieuw, nalezen
     'l.yesterday': "دیروز", // nieuw, nalezen
@@ -5220,7 +5220,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "فرستاده (از sturen: فرستادن)", // nieuw, nalezen
     's.yesterday.1': "دیروز مریض بودم.", // nieuw, nalezen
     's.yesterday.2': "نزد داکتر رفته‌ام.", // nieuw, nalezen
-    's.yesterday.3': "دو روز پیش یک ایمیل فرستادم.", // nieuw, nalezen
+    's.yesterday.3': "دو روز پیش یک عکس فرستادم.", // nieuw, nalezen
     'c.yesterday.q': "دیروز کجا بودید؟", // nieuw, nalezen
     'c.yesterday.a': "مریض بودم. ساعت هفت زنگ زدم.", // nieuw, nalezen
     'l.howwasit': "چطور گذشت؟", // nieuw, nalezen
@@ -5278,9 +5278,9 @@ const t: CultureTranslation = {
     'w.wekker': "ساعت زنگ‌دار", // nieuw, nalezen
     's.because.1': "ناوقت شدم، زیرا تایرم پنچر است.", // nieuw, nalezen
     's.because.2': "خواب ماندم، زیرا ساعت زنگ‌دارم زنگ نزد.", // nieuw, nalezen
-    's.because.3': "بس نمی‌آید، زیرا اعتصاب است.", // nieuw, nalezen
+    's.because.3': "نمی‌آیم، زیرا مریض هستم.", // nieuw, nalezen
     'c.because.q': "چرا زنگ می‌زنید؟", // nieuw, nalezen
-    'c.because.a': "کمی ناوقت‌تر می‌آیم، زیرا راه‌بندی است.", // nieuw, nalezen
+    'c.because.a': "ناوقت می‌رسم، زیرا اعتصاب است.", // nieuw, nalezen
     'l.safereason': "هر قاعده یک دلیل دارد", // nieuw, nalezen
     'w.omdat': "چونکه، زیرا که (فعل به آخر می‌رود)", // nieuw, nalezen
     'w.beschermen': "محافظت کردن", // nieuw, nalezen
@@ -5288,11 +5288,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "لغزیدن", // nieuw, nalezen
     'w.veiligheid': "مصئونیت", // nieuw, nalezen
     'w.nat': "تر", // nieuw, nalezen
-    's.safereason.1': "دستکش می‌پوشم، چونکه چاقو تیز است.", // nieuw, nalezen
+    's.safereason.1': "دستکش می‌پوشم، چونکه خطرناک است.", // nieuw, nalezen
     's.safereason.2': "آهسته راه می‌روم، چونکه زمین تر است.", // nieuw, nalezen
     's.safereason.3': "جعبه را با هم بلند می‌کنیم، چونکه سنگین است.", // nieuw, nalezen
-    'c.safereason.q': "چرا آن کون ترافیکی را آنجا می‌گذارید؟", // nieuw, nalezen
-    'c.safereason.a': "چونکه زمین تر است. این طور هیچ کس نمی‌لغزد.", // nieuw, nalezen
+    'c.safereason.q': "چرا دروازه بسته است؟", // nieuw, nalezen
+    'c.safereason.a': "چونکه زمین تر است. این طور نمی‌لغزید.", // nieuw, nalezen
     'l.thatswhy': "به همین خاطر", // nieuw, nalezen
     'w.daarom': "به همین خاطر، از همین رو", // nieuw, nalezen
     'w.afzetten': "بستن (دور یک جای نوار یا جنگله کشیدن)", // nieuw, nalezen
@@ -5300,11 +5300,11 @@ const t: CultureTranslation = {
     'w.omlopen': "دور زدن (از راه دیگر رفتن)", // nieuw, nalezen
     'w.voorlopig': "فعلاً (تا وقتی که تغییر کند)", // nieuw, nalezen
     'w.gevolg': "نتیجه، پیامد", // nieuw, nalezen
-    's.thatswhy.1': "روی زمین شیشه است. به همین خاطر فوراً آن را جارو می‌کنم.", // nieuw, nalezen
-    's.thatswhy.2': "ماشین روغن چکه می‌کند. به همین خاطر آن را خاموش می‌کنم.", // nieuw, nalezen
-    's.thatswhy.3': "بسیار خسته هستم. به همین خاطر یک استراحت کوتاه می‌خواهم.", // nieuw, nalezen
+    's.thatswhy.1': "روی زمین زباله است. به همین خاطر فوراً آن را جارو می‌کنم.", // nieuw, nalezen
+    's.thatswhy.2': "ماشین خراب است. به همین خاطر آن را خاموش می‌کنم.", // nieuw, nalezen
+    's.thatswhy.3': "کمرم درد می‌کند. به همین خاطر یک استراحت می‌خواهم.", // nieuw, nalezen
     'c.thatswhy.q': "چرا دهلیز بسته شده است؟", // nieuw, nalezen
-    'c.thatswhy.a': "روی زمین روغن است. به همین خاطر باید از راه دیگر بروید.", // nieuw, nalezen
+    'c.thatswhy.a': "روی زمین آب است. به همین خاطر باید از راه دیگر بروید.", // nieuw, nalezen
     'l.askwhy': "می‌توانم بپرسم چرا؟", // nieuw, nalezen
     'w.zodat': "تا، تا که (فعل به آخر می‌رود)", // nieuw, nalezen
     'w.bedoeling': "هدف، منظور (چیزی که کسی می‌خواهد پیش بیاید)", // nieuw, nalezen
@@ -5313,7 +5313,7 @@ const t: CultureTranslation = {
     'w.nut': "فایده (اینکه چیزی به چه درد می‌خورد)", // nieuw, nalezen
     'w.voorstel': "پیشنهاد (نظری که شما می‌دهید)", // nieuw, nalezen
     's.askwhy.1': "می‌توانم بپرسم چرا؟", // nieuw, nalezen
-    's.askwhy.2': "هدف از این قاعده چیست؟", // nieuw, nalezen
+    's.askwhy.2': "هدف از این فورم چیست؟", // nieuw, nalezen
     's.askwhy.3': "حالا فهمیدم. منطقی است.", // nieuw, nalezen
     'c.askwhy.q': "چرا اینجا واسکت می‌پوشیم؟", // nieuw, nalezen
     'c.askwhy.a': "تا راننده ما را خوب ببیند.", // nieuw, nalezen
