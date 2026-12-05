@@ -5333,43 +5333,43 @@ const t: CultureTranslation = {
     'l.lastday': "Ultima ta zi de lucru", // nieuw, nalezen
     'w.inleveren': "a preda (a da înapoi)", // nieuw, nalezen
     'w.laatstewerkdag': "ultima zi de lucru", // nieuw, nalezen
-    'w.ontvangstbewijs': "dovada de primire (o hârtie care arată că ai dat ceva înapoi)", // nieuw, nalezen
+    'w.ontvangstbewijs': "dovada de primire, confirmarea (o hârtie care arată că au primit ceva de la tine)", // nieuw, nalezen
     'w.spullen': "lucrurile", // nieuw, nalezen
-    'w.samenwerking': "colaborarea", // nieuw, nalezen
+    'w.samenwerking': "lucrul împreună, colaborarea", // nieuw, nalezen
     'w.missen': "a-ți fi dor (de cineva)", // nieuw, nalezen
     's.lastday.1': "Unde trebuie să predau cardul și hainele de lucru?", // nieuw, nalezen
-    's.lastday.2': "Mulțumesc pentru colaborarea frumoasă.", // nieuw, nalezen
+    's.lastday.2': "Mulțumesc pentru colaborarea plăcută.", // nieuw, nalezen
     's.lastday.3': "Primesc garanția înapoi?", // nieuw, nalezen
     'c.lastday.q': "Azi e ultima ta zi de lucru, nu?", // nieuw, nalezen
     'c.lastday.a': "Da. O să-mi fie dor de voi toți!", // nieuw, nalezen
-    'c.lastday': "Ultima zi: predă lucrurile și ia-ți rămas-bun", // nieuw, nalezen
+    'c.lastday': "Ultima ta zi: dă lucrurile înapoi și ia-ți rămas-bun", // nieuw, nalezen
     'c.lastday.b': "În ultima zi, predă ce aparține firmei: cardul, cheile, hainele de lucru și uneltele. Cere o dovadă de primire (ontvangstbewijs) sau un e-mail scurt că totul a fost predat. Ai plătit o garanție (borg)? Întreabă când o primești înapoi. Ia-ți rămas-bun de la colegi și de la șef. Un scurt „mulțumesc” lasă o amintire bună, iar mai târziu s-ar putea să ai nevoie de o referință. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
     'c.lastday.p': "Pot primi o dovadă că am predat tot?", // nieuw, nalezen
     'c.lastday.s': "E ultima ta zi. Predai cheile și hainele de lucru. Nimeni nu scrie nimic. Ce faci?", // nieuw, nalezen
     'c.lastday.o1': "Ceri o dovadă sau un e-mail scurt.", // nieuw, nalezen
     'c.lastday.o2': "Nimic: o să-și amintească ei.", // nieuw, nalezen
-    'c.lastday.o3': "Păstrezi hainele până ți le cer.", // nieuw, nalezen
-    'c.lastday.w': "Uneori firma spune mai târziu că lipsește ceva și îți oprește bani din ultimul salariu. O dovadă de primire arată că ai predat tot.", // nieuw, nalezen
+    'c.lastday.o3': "Pleci: e treaba lor să verifice.", // nieuw, nalezen
+    'c.lastday.w': "Uneori firma spune mai târziu că lipsește ceva și vrea bani pentru asta. O dovadă de primire arată că ai predat tot.", // nieuw, nalezen
     'l.photo': "Arată asta cu o poză", // nieuw, nalezen
     'w.fotomaken': "a face o poză", // nieuw, nalezen
-    'w.beschadiging': "stricăciunea", // nieuw, nalezen
+    'w.beschadiging': "locul deteriorat (de exemplu o îndoitură sau o zgârietură)", // nieuw, nalezen
     'w.knipperen': "a clipi (o lumină)", // nieuw, nalezen
     'w.wazig': "neclar (nu e clar)", // nieuw, nalezen
     'w.scheur': "crăpătura, ruptura", // nieuw, nalezen
-    'w.vastleggen': "a înregistra (ca să nu se uite)", // nieuw, nalezen
+    'w.vastleggen': "a documenta (cu o poză sau în scris, ca să nu se uite)", // nieuw, nalezen
     's.photo.1': "Fac o poză la stricăciune.", // nieuw, nalezen
     's.photo.2': "Poza e neclară. Mai fac una.", // nieuw, nalezen
     's.photo.3': "Am voie să fac poze aici?", // nieuw, nalezen
     'c.photo.q': "Ce nu e în regulă cu utilajul?", // nieuw, nalezen
-    'c.photo.a': "Beculețul ăsta clipește. Îți trimit o poză.", // nieuw, nalezen
+    'c.photo.a': "Clipește un beculeț roșu. Îți trimit o poză.", // nieuw, nalezen
     'c.photo': "Arată problema cu o poză", // nieuw, nalezen
-    'c.photo.b': "Ceva e stricat sau deteriorat și e greu de explicat în olandeză? Fă o poză și trimite-o șefului, cu o propoziție scurtă: ce și unde. Întreabă mai întâi dacă ai voie să faci poze. În unele locuri nu ai voie, de exemplu unde sunt pacienți, copii sau produse secrete. Nu fotografia niciodată o persoană fără să întrebi. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.photo.b': "Ceva e stricat sau deteriorat și e greu de explicat în olandeză? Fă o poză și trimite-o șefului, cu o propoziție scurtă: ce și unde. Întreabă mai întâi dacă ai voie să faci poze. În unele locuri nu ai voie, de exemplu unde sunt pacienți, copii sau produse secrete. Nu fotografia niciodată o persoană fără să întrebi și nu pune niciodată poze de la muncă pe internet. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
     'c.photo.p': "Îți trimit o poză cu problema.", // nieuw, nalezen
     'c.photo.s': "Vine o livrare cu o cutie stricată. Șeful tău nu e acolo. Ce faci?", // nieuw, nalezen
     'c.photo.o1': "Faci o poză și o trimiți șefului.", // nieuw, nalezen
-    'c.photo.o2': "Arunci cutia stricată.", // nieuw, nalezen
+    'c.photo.o2': "Pui cutia pe raft, cu restul.", // nieuw, nalezen
     'c.photo.o3': "Aștepți până te întreabă șeful.", // nieuw, nalezen
-    'c.photo.w': "O poză arată imediat ce nu e în regulă. Șeful poate decide repede, iar poza arată că stricăciunea era deja acolo la livrare.", // nieuw, nalezen
+    'c.photo.w': "O poză arată imediat ce nu e în regulă. Șeful poate decide repede, iar poza arată că stricăciunea era deja acolo la livrare. Șoferul mai e acolo? Atunci roagă-l pe șofer să noteze și stricăciunea pe documentul de livrare.", // nieuw, nalezen
     // "Klanten helpen" (u.customers, 4 December 2026).
     'u.customers': "Să ajuți clienții", // nieuw, nalezen
     'l.greetvisitor': "Un vizitator te întreabă ceva", // nieuw, nalezen

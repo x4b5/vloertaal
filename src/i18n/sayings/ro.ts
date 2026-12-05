@@ -160,8 +160,8 @@ const t: CultureTranslation = {
     'w.rolletjes.lit': "a merge pe rotițe", // nieuw, nalezen
     'w.kantjes': "a munci cât mai puțin", // nieuw, nalezen
     'w.kantjes.lit': "a alerga mărginuțele de pe ceva", // nieuw, nalezen
-    'w.klokrond': "toată ziua și toată noaptea", // nieuw, nalezen
-    'w.klokrond.lit': "ceasul împrejur", // nieuw, nalezen
+    'w.klokrond': "a munci zi și noapte, fără oprire", // nieuw, nalezen
+    'w.klokrond.lit': "a munci ceasul împrejur", // nieuw, nalezen
     's.busyday.1': "Trebuie să lucrăm puțin mai repede.", // nieuw, nalezen
     's.busyday.2': "Scapă de sub control. Am nevoie de ajutor.", // nieuw, nalezen
     's.busyday.3': "Din fericire, totul merge iar fără probleme.", // nieuw, nalezen
@@ -174,7 +174,7 @@ const t: CultureTranslation = {
     'c.busyday.o1': "Trebuie să lucrăm puțin mai repede.", // nieuw, nalezen
     'c.busyday.o2': "Trebuie să reparăm un utilaj.", // nieuw, nalezen
     'c.busyday.o3': "Putem pleca mai devreme acasă.", // nieuw, nalezen
-    'c.busyday.w': "„Een tandje bijzetten” vine de la roțile dințate ale unui utilaj sau ale unei biciclete. Înseamnă: puțin mai repede.", // nieuw, nalezen
+    'c.busyday.w': "„Een tandje bijzetten” vine probabil de la roțile dințate ale unui utilaj sau ale unei biciclete. Înseamnă: puțin mai repede.", // nieuw, nalezen
     'c.busyday.a.why': "Ești gata să schimbi și întrebi ce e mai întâi.", // nieuw, nalezen
     'l.oops': "Când ceva nu merge bine", // nieuw, nalezen
     'w.steekje': "a face o mică greșeală", // nieuw, nalezen
@@ -191,11 +191,11 @@ const t: CultureTranslation = {
     'w.puinruimen.lit': "a strânge molozul", // nieuw, nalezen
     's.oops.1': "Scuze, am făcut o mică greșeală.", // nieuw, nalezen
     's.oops.2': "Hai să vorbim împreună ca să găsim o soluție.", // nieuw, nalezen
-    's.oops.3': "N-am voie să fac asta. Atunci fac mai mult decât am voie.", // nieuw, nalezen
+    's.oops.3': "Nu decid eu asta. Ar fi mai mult decât am voie să fac.", // nieuw, nalezen
     'c.oops.q': "S-a terminat cu bine. Hai să uităm!", // nieuw, nalezen
     'c.oops.a': "Mulțumesc. Data viitoare o să am mai multă grijă.", // nieuw, nalezen
     'c.oops': "După o greșeală: „zand erover”", // nieuw, nalezen
-    'c.oops.b': "Toată lumea face greșeli la muncă. Spune imediat și cere-ți scuze. Des, răspunsul e o expresie: „Zand erover.” Asta înseamnă: e iertat, hai să uităm. „Een steekje laten vallen” înseamnă: a face o mică greșeală. Aici, o greșeală nu e o rușine. Să o ascunzi e mai rău.", // nieuw, nalezen
+    'c.oops.b': "Toată lumea face greșeli la muncă. Spune imediat și cere-ți scuze. Des, răspunsul e o expresie: „Zand erover.” Asta înseamnă: e iertat, hai să uităm. „Een steekje laten vallen” înseamnă: a face o mică greșeală. Aici nu trebuie să-ți fie rușine de o greșeală. Să o ascunzi e mai rău.", // nieuw, nalezen
     'c.oops.p': "Scuze, a fost greșeala mea.", // nieuw, nalezen
     'c.oops.s': "Ai făcut o greșeală și ți-ai cerut scuze. Șefa ta spune: „Zand erover.” Ce vrea să spună?", // nieuw, nalezen
     'c.oops.o1': "E iertat, hai să uităm.", // nieuw, nalezen

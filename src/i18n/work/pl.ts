@@ -5334,43 +5334,43 @@ const t: CultureTranslation = {
     'l.lastday': "Twój ostatni dzień pracy", // nieuw, nalezen
     'w.inleveren': "oddawać (zwracać)", // nieuw, nalezen
     'w.laatstewerkdag': "ostatni dzień pracy", // nieuw, nalezen
-    'w.ontvangstbewijs': "potwierdzenie odbioru (papier, że coś zostało oddane)", // nieuw, nalezen
+    'w.ontvangstbewijs': "potwierdzenie odbioru, dowód (papier, że dostali to od ciebie)", // nieuw, nalezen
     'w.spullen': "rzeczy", // nieuw, nalezen
-    'w.samenwerking': "współpraca", // nieuw, nalezen
+    'w.samenwerking': "praca razem, współpraca", // nieuw, nalezen
     'w.missen': "tęsknić (za kimś)", // nieuw, nalezen
     's.lastday.1': "Gdzie mam oddać kartę i ubranie robocze?", // nieuw, nalezen
-    's.lastday.2': "Dziękuję za dobrą współpracę.", // nieuw, nalezen
+    's.lastday.2': "Dziękuję za miłą współpracę.", // nieuw, nalezen
     's.lastday.3': "Czy dostanę z powrotem kaucję?", // nieuw, nalezen
     'c.lastday.q': "Dziś jest twój ostatni dzień pracy, prawda?", // nieuw, nalezen
     'c.lastday.a': "Tak. Będę za wami tęsknić!", // nieuw, nalezen
-    'c.lastday': "Ostatni dzień: oddaj rzeczy i się pożegnaj", // nieuw, nalezen
+    'c.lastday': "Twój ostatni dzień: oddaj rzeczy i się pożegnaj", // nieuw, nalezen
     'c.lastday.b': { m: "W ostatni dzień oddaj to, co należy do firmy: kartę, klucze, ubranie robocze i narzędzia. Poproś o potwierdzenie odbioru (ontvangstbewijs) albo o krótki e-mail, że wszystko jest oddane. Wpłaciłeś kaucję (borg)? Zapytaj, kiedy ją odzyskasz. Pożegnaj się z kolegami i z przełożonym. Krótkie podziękowanie zostawia dobre wspomnienie, a później możesz potrzebować referencji. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", f: "W ostatni dzień oddaj to, co należy do firmy: kartę, klucze, ubranie robocze i narzędzia. Poproś o potwierdzenie odbioru (ontvangstbewijs) albo o krótki e-mail, że wszystko jest oddane. Wpłaciłaś kaucję (borg)? Zapytaj, kiedy ją odzyskasz. Pożegnaj się z kolegami i z przełożonym. Krótkie podziękowanie zostawia dobre wspomnienie, a później możesz potrzebować referencji. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", x: "W ostatni dzień oddaj to, co należy do firmy: kartę, klucze, ubranie robocze i narzędzia. Poproś o potwierdzenie odbioru (ontvangstbewijs) albo o krótki e-mail, że wszystko jest oddane. Jest kaucja (borg) do zwrotu? Zapytaj, kiedy ją odzyskasz. Pożegnaj się z kolegami i z przełożonym. Krótkie podziękowanie zostawia dobre wspomnienie, a później możesz potrzebować referencji. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy." }, // nieuw, nalezen
     'c.lastday.p': { m: "Czy mogę dostać potwierdzenie, że wszystko oddałem?", f: "Czy mogę dostać potwierdzenie, że wszystko oddałam?", x: "Czy mogę dostać potwierdzenie, że wszystko zostało oddane?" }, // nieuw, nalezen
     'c.lastday.s': "To twój ostatni dzień. Oddajesz klucze i ubranie robocze. Nikt nic nie zapisuje. Co robisz?", // nieuw, nalezen
     'c.lastday.o1': "Prosisz o potwierdzenie albo krótki e-mail.", // nieuw, nalezen
     'c.lastday.o2': "Nic: i tak będą pamiętać.", // nieuw, nalezen
-    'c.lastday.o3': "Zatrzymujesz ubranie, aż o nie poproszą.", // nieuw, nalezen
-    'c.lastday.w': "Czasem firma mówi później, że czegoś brakuje, i potrąca pieniądze z ostatniej wypłaty. Potwierdzenie pokazuje, że wszystko zostało oddane.", // nieuw, nalezen
+    'c.lastday.o3': "Wychodzisz: sprawdzanie to ich zadanie.", // nieuw, nalezen
+    'c.lastday.w': "Czasem firma mówi później, że czegoś brakuje, i chce za to pieniędzy. Potwierdzenie pokazuje, że wszystko zostało oddane.", // nieuw, nalezen
     'l.photo': "Pokaż to na zdjęciu", // nieuw, nalezen
     'w.fotomaken': "robić zdjęcie", // nieuw, nalezen
-    'w.beschadiging': "uszkodzenie", // nieuw, nalezen
+    'w.beschadiging': "uszkodzone miejsce (na przykład wgniecenie albo rysa)", // nieuw, nalezen
     'w.knipperen': "migać (o światełku)", // nieuw, nalezen
     'w.wazig': "nieostry, rozmazany", // nieuw, nalezen
     'w.scheur': "pęknięcie, rozdarcie", // nieuw, nalezen
-    'w.vastleggen': "utrwalić (żeby nie zapomnieć)", // nieuw, nalezen
+    'w.vastleggen': "utrwalić (na zdjęciu albo na piśmie, żeby nie zapomnieć)", // nieuw, nalezen
     's.photo.1': "Robię zdjęcie uszkodzenia.", // nieuw, nalezen
     's.photo.2': "Zdjęcie jest nieostre. Zrobię jeszcze jedno.", // nieuw, nalezen
     's.photo.3': "Czy mogę tu robić zdjęcia?", // nieuw, nalezen
     'c.photo.q': "Co jest nie tak z maszyną?", // nieuw, nalezen
-    'c.photo.a': "Ta lampka miga. Wyślę ci zdjęcie.", // nieuw, nalezen
+    'c.photo.a': "Miga czerwona lampka. Wyślę ci zdjęcie.", // nieuw, nalezen
     'c.photo': "Pokaż problem na zdjęciu", // nieuw, nalezen
-    'c.photo.b': "Coś jest zepsute albo uszkodzone i trudno to wyjaśnić po niderlandzku? Zrób zdjęcie i wyślij je przełożonemu z jednym krótkim zdaniem: co i gdzie. Najpierw zapytaj, czy wolno robić zdjęcia. W niektórych miejscach nie wolno, na przykład tam, gdzie są pacjenci, dzieci albo tajne produkty. Nigdy nie fotografuj człowieka bez pytania. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.photo.b': "Coś jest zepsute albo uszkodzone i trudno to wyjaśnić po niderlandzku? Zrób zdjęcie i wyślij je przełożonemu z jednym krótkim zdaniem: co i gdzie. Najpierw zapytaj, czy wolno robić zdjęcia. W niektórych miejscach nie wolno, na przykład tam, gdzie są pacjenci, dzieci albo tajne produkty. Nigdy nie fotografuj człowieka bez pytania i nigdy nie wrzucaj zdjęć z pracy do internetu. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
     'c.photo.p': "Wyślę ci zdjęcie problemu.", // nieuw, nalezen
     'c.photo.s': "Przychodzi dostawa z uszkodzonym kartonem. Przełożonego nie ma. Co robisz?", // nieuw, nalezen
     'c.photo.o1': "Robisz zdjęcie i wysyłasz je przełożonemu.", // nieuw, nalezen
-    'c.photo.o2': "Wyrzucasz uszkodzony karton.", // nieuw, nalezen
+    'c.photo.o2': "Stawiasz karton na półce z resztą.", // nieuw, nalezen
     'c.photo.o3': "Czekasz, aż przełożony o to zapyta.", // nieuw, nalezen
-    'c.photo.w': "Zdjęcie od razu pokazuje, co jest nie tak. Przełożony może szybko zdecydować, a zdjęcie pokazuje, że uszkodzenie było już przy dostawie.", // nieuw, nalezen
+    'c.photo.w': "Zdjęcie od razu pokazuje, co jest nie tak. Przełożony może szybko zdecydować, a zdjęcie pokazuje, że uszkodzenie było już przy dostawie. Kierowca jest jeszcze na miejscu? To poproś go też, żeby wpisał uszkodzenie do dokumentu dostawy.", // nieuw, nalezen
     // "Klanten helpen" (u.customers, 4 December 2026).
     'u.customers': "Pomoc klientom", // nieuw, nalezen
     'l.greetvisitor': "Gość cię o coś pyta", // nieuw, nalezen

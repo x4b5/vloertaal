@@ -160,8 +160,8 @@ const t: CultureTranslation = {
     'w.rolletjes.lit': "върви на колелца", // nieuw, nalezen
     'w.kantjes': "работя възможно най-малко", // nieuw, nalezen
     'w.kantjes.lit': "обхождам ръбчетата му", // nieuw, nalezen
-    'w.klokrond': "цял ден и цяла нощ", // nieuw, nalezen
-    'w.klokrond.lit': "часовникът в кръг", // nieuw, nalezen
+    'w.klokrond': "работя ден и нощ, без спиране", // nieuw, nalezen
+    'w.klokrond.lit': "работя часовника в кръг", // nieuw, nalezen
     's.busyday.1': "Трябва да работим малко по-бързо.", // nieuw, nalezen
     's.busyday.2': "Излиза извън контрол. Имам нужда от помощ.", // nieuw, nalezen
     's.busyday.3': "За щастие, всичко пак върви гладко.", // nieuw, nalezen
@@ -174,7 +174,7 @@ const t: CultureTranslation = {
     'c.busyday.o1': "Трябва да работим малко по-бързо.", // nieuw, nalezen
     'c.busyday.o2': "Трябва да поправим една машина.", // nieuw, nalezen
     'c.busyday.o3': "Можем да си тръгнем по-рано.", // nieuw, nalezen
-    'c.busyday.w': "„Een tandje bijzetten“ идва от зъбните колела на машина или велосипед. Означава: малко по-бързо.", // nieuw, nalezen
+    'c.busyday.w': "„Een tandje bijzetten“ вероятно идва от зъбните колела на машина или велосипед. Означава: малко по-бързо.", // nieuw, nalezen
     'c.busyday.a.why': "Съгласяваш се на промяната и питаш какво е първо.", // nieuw, nalezen
     'l.oops': "Когато нещо се обърка", // nieuw, nalezen
     'w.steekje': "правя малка грешка", // nieuw, nalezen
@@ -191,11 +191,11 @@ const t: CultureTranslation = {
     'w.puinruimen.lit': "разчиствам развалините", // nieuw, nalezen
     's.oops.1': "Извинявай, направих малка грешка.", // nieuw, nalezen
     's.oops.2': "Нека поговорим заедно и да намерим решение.", // nieuw, nalezen
-    's.oops.3': "Нямам право на това. Тогава правя повече, отколкото ми е позволено.", // nieuw, nalezen
+    's.oops.3': "Това не го решавам аз. Това би било повече, отколкото ми е позволено.", // nieuw, nalezen
     'c.oops.q': "Всичко се оправи. Да го забравим!", // nieuw, nalezen
     'c.oops.a': "Благодаря. Следващия път ще внимавам повече.", // nieuw, nalezen
     'c.oops': "След грешка: „zand erover“", // nieuw, nalezen
-    'c.oops.b': "Всеки прави грешки на работа. Кажи го веднага и се извини. Често отговорът е поговорка: „Zand erover.“ Това означава: простено е, да го забравим. „Een steekje laten vallen“ означава: да направиш малка грешка. Тук грешката не е срам. По-лошо е да я скриеш.", // nieuw, nalezen
+    'c.oops.b': "Всеки прави грешки на работа. Кажи го веднага и се извини. Често отговорът е поговорка: „Zand erover.“ Това означава: простено е, да го забравим. „Een steekje laten vallen“ означава: да направиш малка грешка. Тук не е нужно да се срамуваш от грешка. По-лошо е да я скриеш.", // nieuw, nalezen
     'c.oops.p': "Извинявай, това беше моя грешка.", // nieuw, nalezen
     'c.oops.s': { m: "Направил си грешка и си се извинил. Началничката ти казва: „Zand erover.“ Какво иска да каже?", f: "Направила си грешка и си се извинила. Началничката ти казва: „Zand erover.“ Какво иска да каже?", x: "Правиш грешка и се извиняваш. Началничката ти казва: „Zand erover.“ Какво иска да каже?" }, // nieuw, nalezen
     'c.oops.o1': "Простено е, да го забравим.", // nieuw, nalezen
