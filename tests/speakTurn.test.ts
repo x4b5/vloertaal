@@ -238,13 +238,14 @@ describe('"Wat zeg je?" on screen (Speaking.tsx)', () => {
   // 5 December 2026 (the owner's choice after the didactics review): instead of a free judgement,
   // two fixed questions to check yourself, each a tap to tick; nothing is graded or blocked.
   it('asks "Zei je alle woorden?" and "Zou je collega het verstaan?" after saying it, unticked, never blocking Continue', () => {
-    const answers: ({ correct: boolean } | null)[] = [];
     const pl = getHelpLanguage('pl');
-    const review = renderToStaticMarkup(createElement(SpeakExercise, { ex, lang: pl, onAnswer: (a) => answers.push(a), phaseForShot: 'review' }));
+    const review = renderToStaticMarkup(createElement(SpeakExercise, { ex, lang: pl, onAnswer: () => {}, phaseForShot: 'review' }));
     expect(review).toContain('say-check');
-    expect(review).toContain('Zei je alle woorden?');
-    expect(review).toContain('Zou je collega het verstaan?');
     expect(review).toContain('Czy wszystkie słowa zostały powiedziane?');
+    expect(review).toContain('Czy koledzy z pracy by cię zrozumieli?');
+    const nl = renderToStaticMarkup(createElement(SpeakExercise, { ex, lang: getHelpLanguage('nl'), onAnswer: () => {}, phaseForShot: 'review' }));
+    expect(nl).toContain('Zei je alle woorden?');
+    expect(nl).toContain('Zou je collega het verstaan?');
     expect(review.match(/aria-pressed="false"/g)?.length).toBeGreaterThanOrEqual(2);
     expect(review).not.toContain('say-check-q is-yes');
     // Said out loud ("say it out loud", no recording): the questions once the answer was heard.
