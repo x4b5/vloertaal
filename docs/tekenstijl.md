@@ -160,6 +160,10 @@ splash and the app icons.
   dark card his silhouette reads. The stranger's dark suit (`StrangerBust`, `Figure who="stranger"`)
   has the same rule with `PAL.steelDark`. Any new dark navy, slate or black shape whose edge meets the
   background gets it too.
+- **A black object at icon size** (5 December 2026): a rim in `PAL.steelDark` is lost at 48 px on the
+  dark card. "de zonnebril" (black frame, dark lenses) has a rim in `PAL.steel`, 3.4 wide under the
+  fill (1.7 outside), and its brow line the same. Check a black object in the dark tile of the
+  picture sheet (`?shot=pictures&ids=…`).
 - **Busts side by side** (2 December 2026): since the shoulders got broader, keep every bust's
   shoulders inside x 7–113 (only the bottom edge may run off the card), and let two busts side by side
   overlap by at most half a shoulder (a shoulder is 37 × the scale). Two busts on one card fit at
