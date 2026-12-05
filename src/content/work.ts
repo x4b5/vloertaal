@@ -3568,11 +3568,11 @@ const safeworkUnit = unit('safework', 'Safety at work', 'Veiligheid op het werk'
       ['hoogwerker', 'de hoogwerker', 'the aerial work platform (a machine with a basket that lifts you up)', '🏗️'],
     ],
     [
-      ['Sta niet op de bovenste trede.', 'Do not stand on the top step.'],
+      ['Sta niet op de bovenste treden.', 'Do not stand on the top steps.'],
       ['Hier is geen leuning. Blijf weg van de rand.', 'There is no railing here. Stay away from the edge.'],
       ['Dit werk duurt lang. We nemen de hoogwerker.', 'This work takes long. We take the aerial work platform.'],
     ],
-    [['De ladder wiebelt. Houd je hem even vast?', 'The ladder wobbles. Will you hold it for a moment?'], ['Ja. Ik blijf staan tot je beneden bent.', 'Yes. I will stay until you are down.']],
+    [['De ladder wiebelt. Houd je hem even vast?', 'The ladder wobbles. Will you hold it for a moment?'], ['Ja. Ik houd hem vast tot je beneden bent.', 'Yes. I will hold it until you are down.']],
   ),
 ]);
 

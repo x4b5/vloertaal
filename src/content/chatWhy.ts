@@ -237,7 +237,7 @@ const reasons: Record<string, string> = {
   'c.shortlong.a': 'An egg is offered: a polite no, with a reason.',
   'c.roundsounds.a': 'Asked if the door is open: this reply says it is not.',
   'c.pbgk.a': 'Asked how you are: an answer, and how you feel.',
-  'c.vowels.a': 'Asked what is for lunch: the dish, in a few words.',
+  'c.vowels.a': 'Asked what we eat today: the dish, in a few words.',
   'c.details.a': 'Asked for a last name: this reply gives it and offers to spell it.',
   'c.dates.a': 'Asked for the date: this reply gives the day and the date.',
   'c.permit.a': 'A no is fine with a reason. Offering another day helps.',

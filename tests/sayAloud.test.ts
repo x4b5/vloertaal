@@ -274,7 +274,7 @@ describe('"Jouw beurt": the label and its bar after the sound (styles.css, sayAl
   });
   it('lasts about as long as saying it again: longer for a sentence, 1.6 to 6 s', () => {
     expect(turnMs('helm')).toBe(1600);
-    expect(turnMs('Sta niet op de bovenste trede.')).toBeGreaterThan(turnMs('de helm'));
+    expect(turnMs('Sta niet op de bovenste treden.')).toBeGreaterThan(turnMs('de helm'));
     expect(turnMs('Hier is geen leuning. Blijf weg van de rand.')).toBeLessThanOrEqual(6000);
   });
   it('never holds Continue up: the line has no say over the footer', () => {

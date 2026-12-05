@@ -4318,7 +4318,7 @@ const safeworkTips: CultureTip[] = [
     'height',
     '🧗',
     'A ladder is for a short job',
-    'Falling from a height is one of the most common causes of serious accidents at work. A ladder is for short, light work. For longer work, the company gives you a scaffold or an aerial work platform (hoogwerker). Put the ladder on a flat, firm floor. Does it wobble? Ask a colleague to hold it. Climb with your face to the ladder, and keep three points of contact: two feet and one hand, or two hands and one foot. Do not stand on the top steps. Near an edge where you can fall, there must be a railing, or you wear fall protection. Does it feel unsafe? Say so before you go up.',
+    'Falling from a height is one of the most common causes of serious accidents at work. A ladder is for short, light work. For longer work, the company gives you a scaffold or an aerial work platform (hoogwerker). Put the ladder on a flat, firm floor. Does it wobble? Come down and put it right. Still not steady? Ask a colleague to hold it. Climb with your face to the ladder, and keep three points of contact: two feet and one hand, or two hands and one foot. Do not stand on the top steps. Near an edge where you can fall, there must be a railing, or you wear fall protection. Does it feel unsafe? Say so before you go up.',
     ['Wie houdt de ladder vast?', 'Who will hold the ladder?'],
     'You must work high up on a wall for two hours. There is only a ladder. What do you do?',
     [

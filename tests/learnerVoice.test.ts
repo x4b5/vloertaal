@@ -328,11 +328,11 @@ const PENDING_RECORDING = new Set<string>([
   'Blijf rustig. Wat heeft hij aan? Ik meld het meteen.',
   // "Veiligheid" at five lessons (l.lift, l.nearmiss, 5 December 2026):
   'Ja. Op drie tillen we tegelijk.',
-  'Nee, maar het was bijna mis.',
+  'Nee, maar het ging bijna mis.',
   // The fourth lesson of "Klanken" (l.vowels, 5 December 2026):
   'Vis met peen en aardappels.',
   // "Werken op hoogte" (l.height, 5 December 2026):
-  'Ja. Ik blijf staan tot je beneden bent.',
+  'Ja. Ik houd hem vast tot je beneden bent.',
 ]);
 
 
