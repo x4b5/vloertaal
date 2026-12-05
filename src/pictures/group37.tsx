@@ -304,7 +304,7 @@ export default {
   'w.verlengen': () => (
     <g strokeLinecap="round">
       <rect x="12" y="8" width="96" height="100" rx="2" fill={PAL.paperShade} transform="translate(0 3)" />
-      <rect x="12" y="8" width="96" height="100" rx="2" fill={PAL.white} />
+      <rect x="12" y="8" width="96" height="100" rx="2" fill={PAL.white} stroke={PAL.steel} strokeWidth="2" />
       <path d="M22 20H70M22 29H92M22 38H84" stroke={PAL.line} strokeWidth="3" />
       {/* The weeks, the bar of the contract's time, the old end */}
       <path d="M30 52V86M46 52V86M62 52V86M78 52V86M94 52V86" stroke={PAL.paperShade} strokeWidth="1.6" />

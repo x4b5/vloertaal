@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shade, Shine } from '../kit';
+import { Arrow, Ground, Move, PAL, Shade } from '../kit';
 
 /** A tomato centred on (x, y): red or still green, a calyx and a highlight. */
 function Tomato({ x, y, r, ripe = true }: { x: number; y: number; r: number; ripe?: boolean }) {
@@ -25,48 +25,37 @@ const crate = (x: number, y: number, w: number, h: number, c: string, sh: string
 );
 
 export default {
-  // "de sorteermachine": the sorting machine — a dark conveyor belt carries red and green
-  // tomatoes under a grey camera head with a yellow lamp; below it two steel chutes drop them
-  // into two crates: the green ones in a small crate on the left, the red ones in a big one.
+  // "de sorteermachine": the sorting machine (round 8, 5 December 2026) — one belt brings red and
+  // green tomatoes mixed; at its end a steel splitter sends them two ways: a big red arrow down to the
+  // left into a crate of red tomatoes, a big green arrow down to the right into a crate of green ones.
+  // Before, a camera, a belt, chutes and two crates: too many small parts.
+  // On the intro card a red tomato drops into the left crate.
   'w.sorteermachine': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={104} rx={46} ry={4} />
-      {/* The chutes under the belt */}
-      <path d="M24 60H48L42 78H30Z" fill={PAL.steel} />
-      <path d="M62 60H96L88 76H70Z" fill={PAL.steel} />
-      <path d="M42 60L36 78H42L48 60Z" fill={PAL.slate} opacity=".35" />
-      <path d="M90 60L82 76H88L96 60Z" fill={PAL.slate} opacity=".35" />
-      {/* The crates and what is already in them */}
-      <Tomato x={28} y={79} r={6} ripe={false} />
-      <Tomato x={40} y={80} r={6} ripe={false} />
-      <Tomato x={66} y={77} r={7} />
-      {/* This one drops from under the belt down the chute into the crate (Move) */}
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={60} cy={105} rx={54} ry={4} />
+      {/* The belt with the mixed tomatoes */}
+      <rect x="22" y="30" width="76" height="9" rx="2" fill={PAL.slateDark} />
+      <rect x="22" y="30" width="76" height="3" rx="1.4" fill={PAL.steel} />
+      <Tomato x={34} y={22} r={7} />
+      <Tomato x={52} y={22} r={7} ripe={false} />
+      <Tomato x={70} y={22} r={7} />
+      <Tomato x={88} y={22} r={7} ripe={false} />
+      {/* The splitter under the belt's end */}
+      <path d="M52 40H68L60 54Z" fill={PAL.steel} stroke={PAL.slate} strokeWidth="1.6" paintOrder="stroke" />
+      {/* The two ways */}
+      <Arrow from={[52, 50]} to={[28, 72]} color={PAL.red} width={8} head={14} />
+      <Arrow from={[68, 50]} to={[92, 72]} color={PAL.leaf} width={8} head={14} />
+      {/* The crates and the tomatoes in them */}
+      <Tomato x={16} y={82} r={7} />
+      <Tomato x={30} y={81} r={7} />
       <Move kind="drop" dy={-22}>
-        <Tomato x={78} y={77} r={7} />
+        <Tomato x={42} y={82} r={7} />
       </Move>
-      <Tomato x={90} y={77} r={7} />
-      {crate(16, 80, 34, 22, PAL.blue, PAL.blueShade)}
-      {crate(58, 78, 44, 24, PAL.blue, PAL.blueShade)}
-      {/* The lamp's light on the belt */}
-      <path d="M38 30L26 50H58L48 30Z" fill={PAL.yellowLight} opacity=".55" />
-      {/* The belt: a dark band with a lighter top, a roller at each end */}
-      <rect x="12" y="48" width="96" height="12" rx="6" fill={PAL.slateDark} />
-      <rect x="15" y="48" width="90" height="4" rx="2" fill={PAL.steel} />
-      <circle cx="18" cy="54" r="3" fill={PAL.mist} />
-      <circle cx="102" cy="54" r="3" fill={PAL.mist} />
-      {/* The tomatoes riding on the belt */}
-      <Tomato x={24} y={40} r={8} ripe={false} />
-      <Tomato x={68} y={40} r={8} />
-      <Tomato x={90} y={40} r={8} />
-      {/* The camera head on its arm, with the yellow lamp underneath */}
-      <path d="M10 48V14H24" fill="none" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <Shade color={PAL.steel} opacity={1} at={[58, 22, 10, 16]}>
-        <rect x="22" y="10" width="40" height="20" rx="4" fill={PAL.mist} />
-      </Shade>
-      <rect x="35" y="28" width="14" height="5" rx="2" fill={PAL.yellow} />
-      <circle cx="31" cy="20" r="5" fill={PAL.slate} />
-      <circle cx="31" cy="20" r="2" fill={PAL.ice} />
-      <Shine d="M27 13H45" width={2.4} opacity={0.8} />
+      <Tomato x={78} y={82} r={7} ripe={false} />
+      <Tomato x={92} y={81} r={7} ripe={false} />
+      <Tomato x={104} y={82} r={7} ripe={false} />
+      {crate(6, 84, 46, 20, PAL.blue, PAL.blueShade)}
+      {crate(68, 84, 46, 20, PAL.blue, PAL.blueShade)}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

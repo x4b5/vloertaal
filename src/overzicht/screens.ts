@@ -28,6 +28,7 @@ export const TABS: Record<Tab, string> = {
 export const START_STEPS: Record<OnbStep, string> = {
   language: 'Kies je taal (of "Ik spreek al Nederlands").',
   gender: 'Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.',
+  read: 'Lees je makkelijk in je eigen taal? Alleen met een hulptaal. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen).',
   gate: 'De code. Staat uit zolang alles open is voor iedereen.',
   sector: 'In welke sector werk je (of wil je werken)?',
   country: 'In welk land werk je: Nederland of België?',

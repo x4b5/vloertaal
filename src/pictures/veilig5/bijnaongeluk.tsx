@@ -1,30 +1,30 @@
 import type { JSX } from 'react';
-import { ExclaimMark, Ground, PAL } from '../kit';
+import { Arrow, ExclaimMark, Ground, PAL } from '../kit';
 import { Figure } from '../bust';
 import { Forklift } from '../gear';
 
 export default {
-  // "het bijna-ongeluk": the near-accident — a forklift (forks to the left) has braked hard just in
-  // front of Amina: black skid marks on the floor behind its wheels, short brake lines at the wheels.
-  // She leans back with both hands up, startled; a red exclamation mark over the small gap between her
-  // hands and the forks: nobody is hit.
+  // "het bijna-ongeluk": the near-accident — round 8, 5 December 2026, bigger and closer: a forklift
+  // (forks to the left) has braked hard right in front of Amina: black skid marks behind its wheels,
+  // and over it a big arrow of its drive that stops dead at a short bar. She leans back with both
+  // hands up, startled, a hand's width from the forks; a red exclamation mark: nobody is hit.
   'w.bijnaongeluk': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={70} cy={104.6} rx={34} ry={3.8} />
-      <Ground cx={20} cy={104.6} rx={12} ry={3} />
+      <Ground cx={78} cy={105} rx={40} ry={3.8} />
+      <Ground cx={22} cy={105} rx={14} ry={3} />
       {/* Skid marks on the floor behind both wheels */}
-      <path d="M72 105.4H90M88 105.4H108" stroke={PAL.ink} strokeWidth="3" opacity=".55" />
-      <g transform="translate(29 33.3) scale(0.68)">
+      <path d="M78 106H96M98 106H118" stroke={PAL.ink} strokeWidth="3" opacity=".55" />
+      <g transform="translate(30 23) scale(0.82)">
         <Forklift load={false} />
       </g>
-      {/* Brake lines: short strokes behind the back wheel */}
-      <path d="M103 93.6H110M104.6 99H110" stroke={PAL.line} strokeWidth="2.6" />
+      {/* Its drive, stopping dead */}
+      <Arrow from={[112, 14]} to={[60, 14]} color={PAL.sky} width={7} head={12} />
+      <path d="M54 4V24" stroke={PAL.red} strokeWidth="4" />
       {/* Amina, leaning back from the forks, hands up */}
-      <g transform="rotate(-6 18 104)">
-        <Figure who="amina" x={18} y={104} s={0.78} step={0.3} expr="disappointed" near={[[17, -60], [22, -76]]} far={[[8, -62], [14, -79]]} />
+      <g transform="rotate(-7 22 104)">
+        <Figure who="amina" x={22} y={104} s={0.9} step={0.3} expr="disappointed" near={[[17, -60], [22, -76]]} far={[[8, -62], [14, -79]]} />
       </g>
-      {/* Almost! */}
-      <ExclaimMark x={34} y={34} size={22} color={PAL.red} />
+      <ExclaimMark x={47} y={44} size={18} color={PAL.red} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

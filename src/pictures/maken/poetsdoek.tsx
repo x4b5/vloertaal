@@ -62,11 +62,11 @@ export default {
         </Move>
         {/* The rag, crumpled under the flat hand, the hand wiping with it */}
         <Move kind="from" dx={-26}>
-          <path d="M20 90Q16 82 24 78Q30 70 42 73Q52 68 62 74Q72 74 72 83Q76 92 66 95Q54 99 42 96Q28 98 20 90Z" fill={PAL.red} />
-          <path d="M72 83Q76 92 66 95Q54 99 42 96Q28 98 20 90Q34 93 46 90Q60 92 72 83Z" fill={PAL.redShade} />
-          <path d="M30 80Q38 84 46 80M50 78Q58 84 66 80" fill="none" stroke={RED_TOP} strokeWidth="2.6" strokeLinecap="round" />
-          <path d="M28 92Q40 94 50 92Q60 94 68 90" fill="none" stroke={RED_DEEP} strokeWidth="2.2" strokeLinecap="round" />
-          <Hand pose="side" x={18} y={70} rotate={84} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
+          <path d={blob([[0.2, 0.12], [0.42, 0.06], [0.62, 0.14], [0.64, 0.46], [0.6, 0.8], [0.4, 0.86], [0.24, 0.8], [0.18, 0.46]])} fill={PAL.redShade} transform="translate(0 2.4)" />
+          <path d={blob([[0.2, 0.12], [0.42, 0.06], [0.62, 0.14], [0.64, 0.46], [0.6, 0.8], [0.4, 0.86], [0.24, 0.8], [0.18, 0.46]])} fill={PAL.red} />
+          <path d={`${line(top(0.26, 0.3), top(0.5, 0.22))}${line(top(0.3, 0.62), top(0.56, 0.6))}`} stroke={RED_TOP} strokeWidth="2.4" strokeLinecap="round" />
+          <path d={`${line(top(0.24, 0.5), top(0.44, 0.44))}`} stroke={RED_DEEP} strokeWidth="2" strokeLinecap="round" />
+          <Hand pose="side" x={30} y={84} rotate={74} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
         </Move>
       </g>
     );

@@ -573,6 +573,11 @@ const lang: HelpLanguageSource = {
     cueShort: 'قصير', // nieuw, nalezen
     cueLong: 'طويل', // nieuw, nalezen
     commLabel: "التواصل", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
+    readEasyTitle: { m: "هل تقرأ بسهولة بلغتك؟", f: "هل تقرئين بسهولة بلغتك؟", x: "هل القراءة سهلة بلغتك؟" }, // nieuw, nalezen
+    readEasyHint: { m: "إذا لا، ستسمع المزيد بلغتك.", f: "إذا لا، ستسمعين المزيد بلغتك.", x: "إذا لا، يُقرأ المزيد بصوت عالٍ بلغتك." }, // nieuw, nalezen
+    readEasyYes: "نعم، أقرأ بسهولة", // nieuw, nalezen
+    readEasyNo: "لا، اقرأ لي", // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)

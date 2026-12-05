@@ -3,6 +3,7 @@ import { units } from '../content/curriculum';
 import { hasGender } from '../i18n';
 import { type Access, OPEN_TO_ALL } from './access';
 import { shouldAskGender } from './askGender';
+import { asksReading } from './readAloud';
 import type { Progress } from './progress';
 import type { Track } from './track';
 
@@ -34,11 +35,11 @@ export const trialLessonAllowed = (lessonId: string, track: Track = 'taal') => l
  * what a learner does lives on one device). 'done' is the home. The colour is not asked in the
  * first run (since 5 November 2026): Zand until the learner picks another in Settings > Weergave.
  */
-export type OnbStep = 'language' | 'gender' | 'gate' | 'sector' | 'country' | 'phone' | 'done';
-export const ONB_ORDER: readonly OnbStep[] = ['language', 'gender', 'gate', 'sector', 'country', 'phone', 'done'];
+export type OnbStep = 'language' | 'gender' | 'read' | 'gate' | 'sector' | 'country' | 'phone' | 'done';
+export const ONB_ORDER: readonly OnbStep[] = ['language', 'gender', 'read', 'gate', 'sector', 'country', 'phone', 'done'];
 export const stepIndex = (s: OnbStep) => ONB_ORDER.indexOf(s);
 
-type OnbProgress = Pick<Progress, 'onboarded' | 'helpLang' | 'gender' | 'genderAsked' | 'sector'> & Partial<Pick<Progress, 'country' | 'phoneNotice' | 'completed' | 'xp'>>;
+type OnbProgress = Pick<Progress, 'onboarded' | 'helpLang' | 'gender' | 'genderAsked' | 'sector'> & Partial<Pick<Progress, 'country' | 'phoneNotice' | 'completed' | 'xp' | 'readAsked'>>;
 
 /** Has the learner begun (a lesson done, or points)? Then the first run is over. */
 const started = (p: Partial<Pick<Progress, 'completed' | 'xp'>>) => Object.keys(p.completed ?? {}).length > 0 || (p.xp ?? 0) > 0;
@@ -60,6 +61,9 @@ export function onboardingStep(p: OnbProgress, access: Access | null, gateAgain 
   if (!p.onboarded) return 'language';
   // In the first run (no sector yet) the gender question comes before the password.
   if (p.sector === undefined && shouldAskGender(p)) return 'gender';
+  // Then, in the first run only (no sector yet: a learner from before the question is not asked),
+  // "Lees je makkelijk in je eigen taal?" for a help language.
+  if (p.sector === undefined && asksReading(p.helpLang) && !p.readAsked) return 'read';
   // Open to all (src/lib/access.ts): no password page, also not on the way back from the sector.
   if (!access || (gateAgain && !OPEN_TO_ALL)) return 'gate';
   if (p.sector === undefined) return 'sector';
@@ -76,7 +80,10 @@ export function previousStep(step: OnbStep, p: OnbProgress): OnbStep | null {
   switch (step) {
     case 'gender':
       return 'language';
+    case 'read':
+      return hasGender(p.helpLang) ? 'gender' : 'language';
     case 'gate':
+      if (p.sector === undefined && asksReading(p.helpLang)) return 'read';
       return p.sector === undefined && hasGender(p.helpLang) ? 'gender' : 'language';
     case 'sector':
       // Open to all: no password page, so back goes to the page before it.

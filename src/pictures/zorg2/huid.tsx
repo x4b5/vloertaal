@@ -4,27 +4,22 @@ import { Hand, PAL, SKIN, Shine } from '../kit';
 const [SK, SKS] = SKIN.amina;
 
 export default {
-  // "de huid": the skin — a bare forearm and hand lying flat, and a big magnifying glass over the arm that
-  // shows the skin close up: its fine lines and little pores.
+  // "de huid": the skin — a big bare forearm and hand lying across the picture; a finger from above points
+  // at the skin of the forearm, where a ring marks a patch of it with its fine lines.
   'w.huid': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The forearm (a sleeve at the left) and the hand */}
-      <rect x="2" y="68" width="22" height="30" rx="4" fill={PAL.green} />
-      <rect x="20" y="68" width="6" height="30" rx="2" fill={PAL.greenShade} />
-      <path d="M24 70Q52 71 80 76V90Q52 96 24 96Z" fill={SK} />
-      <path d="M24 88Q52 90 80 87V90Q52 96 24 96Z" fill={SKS} />
-      {/* The hand lying flat, seen from the side, palm down (5 December 2026, pose "side") */}
-      <Hand pose="side" x={78} y={83} rotate={90} scale={0.74} skin={SKIN.amina} />
-      {/* The magnifying glass */}
-      <path d="M30 52L12 24" stroke={PAL.slate} strokeWidth="9" />
-      <circle cx="46" cy="72" r="26" fill={PAL.slate} />
-      <circle cx="46" cy="72" r="21" fill={SK} />
-      {/* The skin close up: lines and pores */}
-      <path d="M30 62Q38 58 46 62Q54 66 62 62M28 74Q36 70 44 74Q52 78 64 74M30 86Q38 82 46 86Q54 90 60 86" fill="none" stroke={SKS} strokeWidth="1.8" />
-      {[[36, 67], [52, 68], [40, 80], [56, 81], [46, 92], [34, 55], [58, 56]].map(([x, y], i) => (
-        <circle key={i} cx={x} cy={y} r="1.6" fill={SKS} />
-      ))}
-      <Shine d="M30 60Q34 52 42 50" width={3.4} opacity={0.7} />
+      <rect x="2" y="62" width="22" height="38" rx="4" fill={PAL.green} />
+      <rect x="20" y="62" width="6" height="38" rx="2" fill={PAL.greenShade} />
+      <path d="M24 64Q54 66 84 72V92Q54 100 24 98Z" fill={SK} />
+      <path d="M24 90Q54 92 84 88V92Q54 100 24 98Z" fill={SKS} />
+      <Hand pose="side" x={82} y={82} rotate={90} scale={0.8} skin={SKIN.amina} />
+      <Shine d="M30 68Q46 68 62 71" color={PAL.white} width={2.4} opacity={0.35} />
+      {/* The patch of skin, ringed, with its fine lines */}
+      <circle cx="50" cy="80" r="11" fill="none" stroke={PAL.sky} strokeWidth="2.6" />
+      <path d="M42 77Q46 75 50 77Q54 79 58 77M42 83Q46 81 50 83Q54 85 58 83" fill="none" stroke={SKS} strokeWidth="1.4" />
+      {/* The finger pointing at it */}
+      <Hand pose="point" x={50} y={40} rotate={180} scale={0.6} skin={SKIN.henk} sleeve={[PAL.white, PAL.paperShade]} arm={20} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

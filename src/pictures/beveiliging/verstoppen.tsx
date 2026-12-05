@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Move, PAL } from '../kit';
+import { Box, Move } from '../kit';
 import { Bust } from '../bust';
 
 export default {

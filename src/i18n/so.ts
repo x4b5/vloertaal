@@ -573,6 +573,11 @@ const lang: HelpLanguageSource = {
     cueBack: 'gadaal', // nieuw, nalezen
     cueShort: 'gaaban', // nieuw, nalezen
     cueLong: 'dheer', // nieuw, nalezen
+    // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
+    readEasyTitle: "Si fudud ma ugu akhridaa luqaddaada?", // nieuw, nalezen
+    readEasyHint: "Haddii kale, wax badan ayaad ku maqli doontaa luqaddaada.", // nieuw, nalezen
+    readEasyYes: "Haa, si fudud ayaan wax u akhriyaa", // nieuw, nalezen
+    readEasyNo: "Maya, ii akhri", // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)

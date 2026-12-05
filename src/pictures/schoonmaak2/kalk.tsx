@@ -24,31 +24,32 @@ const crust = (cx: number, cy: number, r: number, k = 0.6, seed = 1) => {
 };
 
 export default {
-  // "de kalk": the limescale — a chrome tap on a blue-tiled wall, its spout and arm thick with lumpy
-  // white crust, and white chalky spots on the tiles around it.
+  // "de kalk": the limescale — close up, a chrome tap over a white sink: its spout and arm thick with a
+  // lumpy grey-white crust, and a folded yellow cleaning cloth lying ready on the sink's rim.
   'w.kalk': () => (
     <g strokeLinejoin="round">
-      {/* The tiles */}
-      <rect x="10" y="12" width="100" height="94" rx="4" fill={PAL.sky} />
-      <path d="M10 43H110M10 74H110M43 12V106M76 12V106" stroke={PAL.skyShade} strokeWidth="2.4" />
-      {/* Chalky stains on the tiles */}
-      {crust(26, 90, 9, 0.7)}
-      {crust(96, 26, 8, 0.8, 4)}
-      {crust(95, 94, 7, 0.8, 5)}
+      {/* The wall and the sink */}
+      <rect x="6" y="8" width="108" height="72" rx="3" fill={PAL.ice} />
+      <rect x="6" y="78" width="108" height="10" rx="2" fill={PAL.white} />
+      <rect x="6" y="86" width="108" height="20" rx="2" fill={PAL.paperShade} />
+      <rect x="30" y="88" width="66" height="14" rx="6" fill={PAL.mist} />
       {/* The tap: wall flange, arm, spout, handle */}
-      <rect x="14" y="40" width="14" height="24" rx="4" fill={PAL.steel} />
-      <rect x="24" y="44" width="56" height="12" rx="6" fill={PAL.steel} />
-      <rect x="24" y="44" width="56" height="4" rx="2" fill={PAL.mist} />
-      <rect x="68" y="44" width="14" height="30" rx="5" fill={PAL.steel} />
-      <rect x="77" y="46" width="5" height="28" rx="2.5" fill={PAL.slate} />
-      <rect x="44" y="30" width="6" height="14" rx="2" fill={PAL.slate} />
-      <rect x="36" y="26" width="22" height="7" rx="3.5" fill={PAL.steel} />
-      <Shine d="M30 46H50" width={2.4} opacity={0.9} />
+      <rect x="8" y="26" width="14" height="28" rx="4" fill={PAL.steel} />
+      <rect x="16" y="32" width="66" height="14" rx="7" fill={PAL.steel} />
+      <rect x="16" y="32" width="66" height="5" rx="2.5" fill={PAL.mist} />
+      <rect x="68" y="32" width="16" height="36" rx="6" fill={PAL.steel} />
+      <rect x="78" y="34" width="6" height="34" rx="3" fill={PAL.slate} />
+      <rect x="40" y="18" width="7" height="14" rx="2" fill={PAL.slate} />
+      <rect x="32" y="13" width="24" height="7" rx="3.5" fill={PAL.steel} />
+      <Shine d="M24 35H44" width={2.4} opacity={0.9} />
       {/* The thick crust on the arm and round the spout's mouth */}
-      {crust(42, 56, 11, 0.35)}
-      {crust(75, 72, 14, 0.75, 2)}
-      {crust(76, 84, 7, 0.9, 3)}
-      <path d="M70 88V96M80 90V100" stroke={PAL.paper} strokeWidth="3.4" strokeLinecap="round" />
+      {crust(46, 44, 12, 0.35)}
+      {crust(76, 66, 15, 0.7, 2)}
+      {crust(77, 78, 8, 0.6, 3)}
+      {/* The cleaning cloth on the rim */}
+      <path d="M88 80H112V88Q112 90 110 90H90Q88 90 88 88Z" fill={PAL.yellowShade} />
+      <rect x="86" y="73" width="26" height="10" rx="2.4" fill={PAL.yellow} />
+      <path d="M90 78H108" stroke={PAL.yellowShade} strokeWidth="1.6" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

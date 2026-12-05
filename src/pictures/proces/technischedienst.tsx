@@ -1,57 +1,42 @@
 import type { JSX } from 'react';
-import { CastHead, type CharacterId } from '../../components/Characters';
 import { Ground, PAL, Shade, Shine } from '../kit';
-
-/** A cast member's own head, its neck base at (x, y). */
-const head = (who: CharacterId, x: number, y: number, s = 0.42) => (
-  <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -96)`}>
-    <CastHead who={who} expr="neutral" gaze={[0, 0]} bold />
-  </g>
-);
-
-/** A technician in blue overalls standing at x, the neck at y 50. */
-const tech = (x: number, who: CharacterId) => (
-  <g>
-    <path d={`M${x - 5} 78L${x - 6} 101M${x + 5} 78L${x + 6} 101`} stroke={PAL.blue} strokeWidth="9" />
-    <path d={`M${x + 5} 78L${x + 6} 101`} stroke={PAL.blueShade} strokeWidth="9" />
-    <ellipse cx={x - 7} cy="102.5" rx="6" ry="3.2" fill={PAL.slateDark} />
-    <ellipse cx={x + 7} cy="102.5" rx="6" ry="3.2" fill={PAL.slateDark} />
-    <Shade color={PAL.blueShade} opacity={1} at={[x + 14, 64, 7, 24]}>
-      <rect x={x - 13} y="48" width="26" height="35" rx="9" fill={PAL.blue} />
-    </Shade>
-    <path d={`M${x - 13} 74H${x + 13}`} stroke={PAL.slate} strokeWidth="3" strokeLinecap="butt" />
-    <rect x={x + 2} y="54" width="7" height="6" rx="1.2" fill={PAL.blueLight} />
-    {head(who, x, 50)}
-  </g>
-);
+import { Figure } from '../bust';
 
 export default {
-  // "de technische dienst": the maintenance department — the workshop door with a round blue sign over it
-  // (a white spanner), a red toolbox in front of it, and two technicians in blue overalls (Amina and Bram)
-  // standing on either side: a team, not one person.
+  // "de technische dienst": the maintenance department (round 8, 5 December 2026) — Bram, the
+  // technician, has opened the side panel of a grey machine: the panel hangs open on its hinges, the
+  // cogs and wires inside show, and he reaches in with a screwdriver; his red toolbox stands open at
+  // his feet. Before, Amina and Bram stiff beside a door: it read as "team".
   'w.technischedienst': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={104} rx={54} ry={4} />
-      {/* The workshop door and its sign */}
-      <rect x="38" y="34" width="44" height="70" rx="3" fill={PAL.slate} />
-      <rect x="43" y="39" width="34" height="65" rx="1.5" fill={PAL.steel} />
-      <path d="M43 52H77M43 65H77M43 78H77" stroke={PAL.line} strokeWidth="2" />
-      <circle cx="60" cy="22" r="13" fill={PAL.blueShade} />
-      <circle cx="60" cy="20" r="13" fill={PAL.blue} />
-      <g transform="rotate(40 60 20)">
-        <rect x="57.6" y="14" width="4.8" height="17" rx="2" fill={PAL.white} />
-        <circle cx="60" cy="12" r="6.4" fill={PAL.white} />
-        <rect x="57.6" y="4" width="4.8" height="8.6" rx="1" fill={PAL.blue} />
-      </g>
-      {/* The two technicians */}
-      {tech(22, 'amina')}
-      {tech(98, 'bram')}
-      {/* The red toolbox */}
-      <path d="M52 86V82Q52 79 55 79H65Q68 79 68 82V86" fill="none" stroke={PAL.slate} strokeWidth="3" />
-      <rect x="44" y="86" width="32" height="18" rx="2.5" fill={PAL.red} />
-      <rect x="44" y="86" width="32" height="6" rx="2" fill={PAL.redShade} />
-      <rect x="70" y="86" width="6" height="18" rx="2" fill={PAL.redShade} />
-      <Shine d="M47 96H60" width={2.4} opacity={0.6} />
+      <Ground cx={60} cy={104} rx={56} ry={4} />
+      {/* The machine and its open inside */}
+      <Shade color={PAL.slateDark} opacity={1} at={[64, 64, 10, 80]}>
+        <rect x="14" y="22" width="52" height="82" rx="2" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
+      </Shade>
+      <rect x="22" y="34" width="36" height="44" rx="1.6" fill={PAL.slateDark} />
+      <circle cx="34" cy="48" r="7" fill={PAL.steel} stroke={PAL.mist} strokeWidth="2" strokeDasharray="3 2" />
+      <circle cx="46" cy="60" r="5" fill={PAL.steel} stroke={PAL.mist} strokeWidth="2" strokeDasharray="3 2" />
+      <path d="M26 70Q36 64 40 72T56 68" fill="none" stroke={PAL.red} strokeWidth="2.4" />
+      <path d="M26 74Q38 70 44 76T56 74" fill="none" stroke={PAL.yellow} strokeWidth="2.4" />
+      <circle cx="58" cy="28" r="3" fill={PAL.orange} />
+      {/* The panel, hanging open on the left */}
+      <path d="M22 34L6 40V84L22 78Z" fill={PAL.steel} stroke={PAL.mist} strokeWidth="1.6" paintOrder="stroke" />
+      <circle cx="10" cy="44" r="1.6" fill={PAL.slateDark} />
+      <circle cx="10" cy="78" r="1.6" fill={PAL.slateDark} />
+      {/* Bram reaching in with the screwdriver */}
+      <Figure who="bram" x={84} y={104} s={0.92} step={0.3} left expr="thinking" near={[[16, -66], [28, -64]]}>
+        <g transform="translate(28 -64) rotate(180)">
+          <rect x="-2" y="-3" width="12" height="6" rx="1.4" fill={PAL.red} />
+          <path d="M10 0H22" stroke={PAL.steel} strokeWidth="2.4" />
+        </g>
+      </Figure>
+      {/* The red toolbox, open, at his feet */}
+      <path d="M96 88V84Q96 81 99 81H107Q110 81 110 84V88" fill="none" stroke={PAL.slate} strokeWidth="2.6" />
+      <rect x="90" y="88" width="26" height="16" rx="2" fill={PAL.red} />
+      <rect x="110" y="88" width="6" height="16" rx="1.6" fill={PAL.redShade} />
+      <rect x="90" y="88" width="26" height="4" rx="1.4" fill={PAL.redShade} />
+      <Shine d="M93 97H102" width={2.2} opacity={0.6} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

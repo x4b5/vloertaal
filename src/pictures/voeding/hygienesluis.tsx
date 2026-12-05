@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade } from '../kit';
+import { Figure } from '../bust';
 
 /** A door in its steel frame, the leaf's left edge at x: `fill` / `shade` the leaf, `glass` a small window in it. */
 const door = (x: number, fill: string, shade: string, glass: boolean) => (
@@ -14,31 +15,24 @@ const door = (x: number, fill: string, shade: string, glass: boolean) => (
 );
 
 export default {
-  // "de hygiënesluis": the hygiene lock (the room where you get clean before you go in) — two doors one
-  // after the other in a light wall: the grey door you come in by on the left, the green door to the
-  // production hall on the right, and between them the wash basin with its tap on the wall and the
-  // blue brushes of the boot washer on the floor; a blue arrow runs through it all, from the first
-  // door to the second.
+  // "de hygiënesluis": the hygiene lock (the room where you get clean before you go in) — round 8,
+  // 5 December 2026: only the way in: a green door to the production hall, a wash basin with its tap
+  // right in front of it, and Bram walking up to it, past the basin, to go through. Before, a whole room
+  // with two doors, brushes and an arrow: at 48 px a grey-green blot.
   'w.hygienesluis': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The wall and the floor */}
-      <rect x="8" y="16" width="104" height="88" rx="2" fill={PAL.paper} />
-      <rect x="8" y="98" width="104" height="8" rx="1.5" fill={PAL.mist} />
-      {door(14, PAL.mist, PAL.steel, false)}
-      {door(82, PAL.green, PAL.greenShade, true)}
-      {/* The wash basin and the tap */}
-      <path d="M50 36V30Q50 27 54 27H60" fill="none" stroke={PAL.steel} strokeWidth="3.6" />
-      <path d="M44 42H76L72 54H48Z" fill={PAL.paperShade} />
-      <path d="M44 42H76L74.4 46.6H45.6Z" fill={PAL.white} />
-      <rect x="57" y="54" width="6" height="10" rx="1.2" fill={PAL.mist} />
-      <path d="M50 36.6V39.6" stroke={PAL.sky} strokeWidth="2.4" />
-      {/* The boot washer's brushes on the floor */}
-      <rect x="46" y="82" width="28" height="16" rx="2" fill={PAL.steel} />
-      <rect x="49" y="86" width="22" height="10" rx="1.6" fill={PAL.blue} />
-      <path d="M53 88V94M58 88V94M63 88V94M68 88V94" stroke={PAL.blueLight} strokeWidth="1.6" />
-      <Shine d="M12 22H28" width={2.4} opacity={0.8} color={PAL.white} />
-      {/* The way through: in at the first door, past the basin and the brushes, out at the second */}
-      <Arrow from={[16, 74]} to={[108, 74]} color={PAL.sky} width={6.4} head={11} />
+      <Ground cx={60} cy={105} rx={54} ry={4} />
+      {/* The wall, and the green door in it */}
+      <rect x="4" y="10" width="112" height="96" fill={PAL.paper} />
+      {door(78, PAL.green, PAL.greenShade, true)}
+      {/* The wash basin on its stand, the tap over it */}
+      <path d="M48 46V38Q48 34 54 34H60" fill="none" stroke={PAL.steel} strokeWidth="3.6" />
+      <path d="M40 52H72L68 64H44Z" fill={PAL.paperShade} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
+      <path d="M40 52H72L70.4 56.6H41.6Z" fill={PAL.white} />
+      <rect x="53" y="64" width="6" height="40" rx="1.2" fill={PAL.steel} />
+      <path d="M48 47V50" stroke={PAL.sky} strokeWidth="2.4" />
+      {/* Bram on his way in */}
+      <Figure who="bram" x={26} y={104} s={0.86} step={0.7} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -2507,6 +2507,17 @@ svg.emoji-xl { width: 140px; height: 140px; }
 .help-say:active { transform: translateY(1px); filter: brightness(0.94); }
 .help-say-row { display: flex; align-items: flex-start; gap: 8px; }
 .help-say-row > :not(.help-say) { flex: 1; min-width: 0; }
+/* "Voorlezen" (src/lib/readAloud.ts): the question with its listen button in the help language
+   beside it; the meaning on a word card with its own; in a chat after the meaning. */
+.prompt-say { display: flex; align-items: flex-start; gap: 8px; min-width: 0; }
+.prompt-say > .prompt { flex: 0 1 auto; min-width: 0; }
+.prompt-row > .prompt-say { flex: 0 1 auto; }
+.pic-question .prompt-say > .prompt { margin: 0; }
+.intro-meaning-row { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
+.chat-hint:has(> .help-say) { display: flex; align-items: center; gap: 8px; }
+.chat-hint:has(> .help-say) > .bi { flex: 1 1 auto; min-width: 0; }
+.choice-wrap > .help-say { flex: none; }
+.player.is-answered .choice-wrap.faded > .help-say { opacity: 0.4; }
 /* Short phones (360×640): tighter spacing, so the options, tiles and controls of every exercise
    fit above the footer as far as possible (the "more" chevron covers what still does not). */
 @media (max-height: 700px) {

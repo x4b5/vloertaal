@@ -1,29 +1,35 @@
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 
+/** A peanut in its shell, centred on (x, y), lying a little turned: two round halves with a waist. */
+const peanut = (x: number, y: number) => (
+  <g transform={`translate(${x} ${y}) rotate(-30)`}>
+    <Shade color={PAL.clayShade} opacity={1} at={[14, 6, 6, 14]}>
+      <path d="M-20 0A11 11 0 0 1 -4 -9Q0 -7 4 -9A11 11 0 1 1 4 9Q0 7 -4 9A11 11 0 0 1 -20 0Z" fill={PAL.clay} />
+    </Shade>
+    <path d="M-14 -4H-8M-15 3H-9M6 -4H12M5 3H11" stroke={PAL.clayShade} strokeWidth="1.6" strokeLinecap="round" />
+    <path d="M-2 -6V6" stroke={PAL.clayShade} strokeWidth="1.6" strokeLinecap="round" />
+  </g>
+);
+
 export default {
-  // "het allergeen": the allergen (food that makes some people very ill) — a food package with its label
-  // (grey lines); one line of the label is ringed in red, and a big yellow warning triangle with an
-  // exclamation mark stands in front: this food has something in it that makes some people ill.
+  // "het allergeen": the allergen (a food that makes some people very ill: nuts, wheat, milk...) — a plate of
+  // food on the left; on the right a big peanut under a red no-sign: this one must not be in it.
   'w.allergeen': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={105} rx={46} ry={4} />
-      {/* The package */}
-      <path d="M22 26L32 18H82L72 26Z" fill={PAL.cardShade} />
-      <path d="M72 26L82 18V96L72 104Z" fill={PAL.cardDark} />
-      <Shade color={PAL.cardShade} opacity={0.5} at={[78, 64, 6, 40]}>
-        <rect x="22" y="26" width="50" height="78" rx="2" fill={PAL.card} />
-      </Shade>
-      {/* The label */}
-      <rect x="28" y="34" width="38" height="44" rx="3" fill={PAL.white} />
-      <path d="M33 42H61M33 50H55M33 58H61M33 66H50" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-      <rect x="29" y="53" width="36" height="10" rx="5" fill="none" stroke={PAL.red} strokeWidth="2.6" />
-      <Shine d="M26 30H40" width={2.6} opacity={0.5} />
-      {/* The warning triangle */}
-      <path d="M82 46L108 92H56Z" fill={PAL.yellowShade} transform="translate(0 3)" strokeWidth="8" stroke={PAL.yellowShade} />
-      <path d="M82 46L108 92H56Z" fill={PAL.yellow} strokeWidth="8" stroke={PAL.yellow} />
-      <path d="M82 60V76" stroke={PAL.ink} strokeWidth="5.4" strokeLinecap="round" />
-      <circle cx="82" cy="85" r="3.2" fill={PAL.ink} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={60} cy={104} rx={50} ry={4} />
+      {/* The plate of food */}
+      <ellipse cx="34" cy="90" rx="26" ry="9" fill={PAL.paperShade} />
+      <ellipse cx="34" cy="88" rx="26" ry="9" fill={PAL.white} />
+      <ellipse cx="28" cy="84" rx="10" ry="5" fill={PAL.wood} />
+      <circle cx="42" cy="85" r="4.4" fill={PAL.yellow} />
+      <circle cx="47" cy="89" r="3.6" fill={PAL.yellowShade} />
+      <path d="M22 91L32 89" stroke={PAL.leaf} strokeWidth="3.6" />
+      {/* The peanut under the no-sign */}
+      {peanut(76, 46)}
+      <circle cx="76" cy="46" r="27" fill="none" stroke={PAL.red} strokeWidth="7" />
+      <path d="M57 27L95 65" stroke={PAL.red} strokeWidth="7" />
+      <Shine d="M58 36A22 22 0 0 1 66 26" width={2.4} opacity={0.5} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

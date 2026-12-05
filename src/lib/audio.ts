@@ -1003,3 +1003,46 @@ function speakHelpDevice(text: string, code: string): void {
   u.rate = 0.95;
   window.speechSynthesis.speak(u);
 }
+
+/** Nothing of ours is being said right now (no line started and not yet ended). */
+export function nothingSaying(): boolean {
+  return sounding.size === 0;
+}
+
+/**
+ * "Voorlezen" (src/lib/readAloud.ts): a help-language text said by itself (a lesson's question the
+ * first time its kind comes, the first-run question "Lees je makkelijk in je eigen taal?"), after
+ * the Dutch that starts with the same screen has ended, so the two never cut each other off.
+ * Silent in "Without sound". `onStart`: called when it really starts. Returns a cancel (the
+ * screen was left before it started).
+ */
+export function autoSpeakHelp(text: string, code: string, onStart?: () => void): () => void {
+  if (quietAudio || typeof window === 'undefined') return () => {};
+  let done = false;
+  let t = 0;
+  const started = Date.now();
+  const tryNow = () => {
+    if (done) return;
+    // A Dutch line still playing: its end tries again; one that never reports an end is waited
+    // for at most a few seconds, then the question is left to its button.
+    if (!nothingSaying()) {
+      if (Date.now() - started > 6000) stop();
+      else t = window.setTimeout(tryNow, 400);
+      return;
+    }
+    stop();
+    // Nothing to say it with (no recording, no voice for the language): no sound, and nothing cut off.
+    if (!helpClipUrl(code, text) && !helpVoice(code)) return;
+    onStart?.();
+    speakHelp(text, code);
+  };
+  const off = onSpeech((_, speaking) => {
+    if (speaking || done) return;
+    window.clearTimeout(t);
+    t = window.setTimeout(tryNow, 350);
+  });
+  const stop = () => { done = true; off(); window.clearTimeout(t); };
+  // A moment for the screen's own Dutch to start first.
+  t = window.setTimeout(tryNow, 600);
+  return stop;
+}

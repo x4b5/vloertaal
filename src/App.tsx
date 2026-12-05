@@ -34,6 +34,8 @@ import { shouldAskGender } from './lib/askGender';
 import { onboardingStep, previousStep, shouldAskCountry, stepIndex, trialLessonAllowed, type OnbStep } from './lib/onboarding';
 import { CountryScreen } from './components/Country';
 import { OnePhoneScreen } from './components/OnePhone';
+import { ReadEasyScreen } from './components/ReadEasy';
+import { readAloudOn } from './lib/readAloud';
 import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
@@ -305,6 +307,10 @@ export default function App() {
     } else if (to === 'gender') {
       if (access) setGateAgain(true);
       setProgress((p) => ({ ...p, gender: undefined, genderAsked: false }));
+    } else if (to === 'read') {
+      // "Lees je makkelijk in je eigen taal?" again (its answer stays until another is given).
+      if (access) setGateAgain(true);
+      setProgress((p) => ({ ...p, readAsked: undefined }));
     } else if (to === 'gate') {
       setGateAgain(true);
     } else if (to === 'sector') {
@@ -883,6 +889,17 @@ export default function App() {
       />
     );
   }
+  // "Lees je makkelijk in je eigen taal?" (help languages only): "Nee" turns "Voorlezen" on
+  // (src/lib/readAloud.ts); Settings › Lessen › Voorlezen can change it later.
+  if (step === 'read') {
+    return (
+      <ReadEasyScreen
+        lang={lang}
+        onDone={(easy) => setProgress((p) => ({ ...p, readAsked: true, readAloud: easy ? undefined : true }))}
+        onBack={onbBack}
+      />
+    );
+  }
   if (step === 'gate') {
     // Back here with a code that counts (also after a reload, when the typed code is gone): it
     // stays accepted, never "No code?" that would drop it. The sneak preview has no code to keep.
@@ -1056,6 +1073,7 @@ export default function App() {
           backSignal={lessonBack}
           quiet={Boolean(progress.quiet)}
           onQuiet={setQuiet}
+          readAloud={readAloudOn(progress)}
           onQuit={({ step, steps }) => {
             if (!view.admin) count('lesson-quit', { lesson: view.lessonId, quarter: quarterOf(step, steps) });
             leaving.current = true;
@@ -1229,6 +1247,7 @@ export default function App() {
             onTheme={(theme) => setProgress((p) => ({ ...p, theme }))}
             onSfeer={(sfeer) => setProgress((p) => withSfeer(p, sfeer))}
             onTextSize={(textSize) => setProgress((p) => ({ ...p, textSize }))}
+            onReadAloud={(on) => setProgress((p) => ({ ...p, readAloud: on ? true : undefined }))}
             onVoice={(voice) => setProgress((p) => ({ ...p, voice }))}
             onQuiet={setQuiet}
             onTempo={(tempo) => setProgress((p) => ({ ...p, tempo }))}
@@ -1245,6 +1264,8 @@ export default function App() {
               setProgress((p) => ({
                 ...emptyProgress, onboarded: p.onboarded, helpLang: p.helpLang, theme: p.theme, voice: p.voice, quiet: p.quiet,
                 sector: p.sector, region: p.region, country: p.country, rulesNotice: p.rulesNotice, textSize: p.textSize, tempo: p.tempo, gender: p.gender, genderAsked: p.genderAsked,
+                // "Voorlezen" is a setting too (src/lib/readAloud.ts).
+                readAloud: p.readAloud, readAsked: p.readAsked,
                 // The first day and the notices seen stay: wiping the lessons does not make old notices new.
                 firstDay: p.firstDay, noticesSeen: p.noticesSeen,
                 // "Sneller leren" is a setting: it stays (the count of lessons starts again).
@@ -1278,6 +1299,7 @@ export default function App() {
           backSignal={lessonBack}
           quiet={Boolean(progress.quiet)}
           onQuiet={setQuiet}
+          readAloud={readAloudOn(progress)}
           onQuit={() => { leaving.current = true; back(); }}
           // Nothing is kept yet: ticking off is the learner's choice on the next screen.
           onFinish={({ right, total }) => replace({ name: 'check-result', unit: unit.id, right, total })}

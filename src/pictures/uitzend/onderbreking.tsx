@@ -1,40 +1,29 @@
 import type { JSX } from 'react';
-import { PAL, Shade, Shine } from '../kit';
-
-/** A small contract sheet, its top left at (x, y). */
-const sheet = (x: number, y: number) => (
-  <g key={x}>
-    <rect x={x} y={y + 3} width="28" height="34" rx="3" fill={PAL.mist} />
-    <Shade color={PAL.paperShade} opacity={1} at={[x + 30, y + 17, 6, 26]}>
-      <rect x={x} y={y} width="28" height="34" rx="3" fill={PAL.paper} />
-    </Shade>
-    <path d={`M${x + 5} ${y + 8}H${x + 20}M${x + 5} ${y + 14}H${x + 23}M${x + 5} ${y + 20}H${x + 17}`} stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
-    <path d={`M${x + 5} ${y + 28}c2 -5 3 -6 4 -3s-1 4 1 2 3 -4 4 -2 2 3 4 0`} fill="none" stroke={PAL.navy} strokeWidth="1.6" strokeLinecap="round" />
-  </g>
-);
+import { PAL, Shine } from '../kit';
 
 export default {
-  // "de onderbreking": the break (a time without work between two contracts) — a row of weeks with two
-  // blue contract bars and an empty gap between them; above the gap an orange pause sign, above each
-  // bar its contract.
+  // "de onderbreking": the break (a time without work between two contracts) — a time line with two blue
+  // blocks of work and a clear empty gap between them (a dashed, empty slot); over the gap an orange pause
+  // sign.
   'w.onderbreking': () => (
     <g strokeLinejoin="round">
-      {sheet(12, 14)}
-      {sheet(80, 14)}
-      {/* The row of weeks */}
-      {[0, 1, 2, 3, 4, 5].map((i) => <rect key={i} x={10 + i * 17} y="86" width="14" height="14" rx="2.4" fill={PAL.mist} />)}
-      {/* The two contracts, with the gap between them */}
-      <rect x="10" y="66" width="31" height="13" rx="4" fill={PAL.blueShade} transform="translate(0 2.4)" />
-      <rect x="10" y="66" width="31" height="13" rx="4" fill={PAL.blue} />
-      <rect x="78" y="66" width="31" height="13" rx="4" fill={PAL.blueShade} transform="translate(0 2.4)" />
-      <rect x="78" y="66" width="31" height="13" rx="4" fill={PAL.blue} />
-      <path d="M47 72.5H72" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" strokeDasharray="3 5" />
+      {/* The time line and its ticks */}
+      <path d="M8 98H112" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
+      <path d={[16, 30, 44, 58, 72, 86, 100].map((x) => `M${x} 94V102`).join('')} stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+      {/* The two blocks of work */}
+      <rect x="8" y="66" width="38" height="22" rx="4" fill={PAL.blueShade} transform="translate(0 2.6)" />
+      <rect x="8" y="66" width="38" height="22" rx="4" fill={PAL.blue} />
+      <rect x="74" y="66" width="38" height="22" rx="4" fill={PAL.blueShade} transform="translate(0 2.6)" />
+      <rect x="74" y="66" width="38" height="22" rx="4" fill={PAL.blue} />
+      <Shine d="M13 71H30M79 71H96" width={2.4} opacity={0.5} />
+      {/* The gap: an empty slot */}
+      <rect x="50" y="66" width="20" height="22" rx="4" fill="none" stroke={PAL.line} strokeWidth="2.4" strokeDasharray="4 4" />
       {/* The pause sign over the gap */}
-      <circle cx="60" cy="40" r="17" fill={PAL.orangeShade} transform="translate(0 2.6)" />
-      <circle cx="60" cy="40" r="17" fill={PAL.orange} />
-      <rect x="52" y="31" width="6" height="18" rx="2" fill={PAL.white} />
-      <rect x="62" y="31" width="6" height="18" rx="2" fill={PAL.white} />
-      <Shine d="M47 36A13 13 0 0 1 54 27" width={2.6} opacity={0.45} />
+      <circle cx="60" cy="34" r="19" fill={PAL.orangeShade} transform="translate(0 2.6)" />
+      <circle cx="60" cy="34" r="19" fill={PAL.orange} />
+      <rect x="51" y="24" width="6.6" height="20" rx="2" fill={PAL.white} />
+      <rect x="62.4" y="24" width="6.6" height="20" rx="2" fill={PAL.white} />
+      <Shine d="M45 30A15 15 0 0 1 53 20" width={2.6} opacity={0.45} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

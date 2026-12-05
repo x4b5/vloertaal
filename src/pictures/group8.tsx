@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
-import { Clock, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
 
 /** Word pictures, group 8 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -182,7 +182,8 @@ function ClockingScene({ out }: { out: boolean }) {
         </g>
         <Hand pose="hold" x={52} y={106} rotate={60} scale={0.72} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
       </Move>
-      <DoorBadge x={34} y={34} r={26} out />
+      {/* One arrow going out, away from the clock (round 8, 5 December 2026: no exit sign) */}
+      <Arrow from={[58, 34]} to={[8, 34]} color={color} width={10} head={17} />
     </g>
   ) : (
     <g>
@@ -299,39 +300,47 @@ const pictures: Record<string, () => JSX.Element> = {
     </g>
   ),
 
-  // "stoffen": to dust — a hand sweeps a feather duster along a shelf, dust puffs fly off.
-  // On the intro card the duster sweeps along the shelf from the left, then the dust puffs show.
+  // "stoffen": to dust (round 8, 5 December 2026) — a hand wipes a yellow duster cloth along a wall
+  // shelf: ahead of it the shelf is grey with dust, behind it clean and shining, and grey dust puffs
+  // fly up off the cloth. Before, a purple feather duster: it read as a flower. ("de lap" is the blue
+  // rag on a worktop with a dirty spot: wet work, no puffs.)
+  // On the intro card the cloth wipes along the shelf from the left, then the dust puffs show.
   'w.stoffen': () => (
-    <g>
-      {/* Shelf with a plant pot and a jar on it */}
-      <rect x="10" y="80" width="78" height="9" rx="3" fill={PAL.wood} />
-      <rect x="10" y="85" width="78" height="4" rx="2" fill={PAL.cardDark} />
-      <path d="M22 89V98H30" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M76 89V98H68" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M16 62H34L32 80H18Z" fill={PAL.clay} />
-      <path d="M28 62H34L32 80H28Z" fill={PAL.clayShade} />
-      <path d="M25 62Q20 50 14 48M25 62Q28 48 36 44" fill="none" stroke={PAL.leaf} strokeWidth="4" strokeLinecap="round" />
+    <g strokeLinecap="round" strokeLinejoin="round">
+      {/* The wall shelf on two brackets, a jar at its far end */}
+      <rect x="6" y="74" width="108" height="9" rx="1.6" fill={PAL.wood} />
+      <rect x="6" y="80" width="108" height="3" fill={PAL.woodShade} />
+      <path d="M18 83V96H28" fill="none" stroke={PAL.steel} strokeWidth="4" />
+      <path d="M102 83V96H92" fill="none" stroke={PAL.steel} strokeWidth="4" />
+      <rect x="96" y="52" width="14" height="22" rx="2" fill={PAL.sky} />
+      <rect x="96" y="50" width="14" height="5" rx="1.4" fill={PAL.slate} />
+      {/* The dust lying ahead of the cloth, the clean shine behind it */}
+      <rect x="66" y="72" width="28" height="3.4" rx="1.4" fill={PAL.steel} />
+      <g fill={PAL.steel}>
+        <circle cx="72" cy="71.4" r="1.4" />
+        <circle cx="84" cy="71.6" r="1.2" />
+      </g>
+      <path d="M10 76.6H34" stroke={PAL.white} strokeWidth="2" />
+      <Sparkle x={20} y={66} r={6} color={PAL.white} />
       {/* Dust puffs */}
       <Move kind="show">
-        <g fill={PAL.mist}>
-          <circle cx="50" cy="72" r="5.5" />
-          <circle cx="44" cy="60" r="4" />
-          <circle cx="54" cy="52" r="3.2" />
-          <circle cx="40" cy="72" r="3" />
+        <g fill={PAL.mist} stroke={PAL.steel} strokeWidth="1.4">
+          <circle cx="74" cy="62" r="6" />
+          <circle cx="82" cy="50" r="4.6" />
+          <circle cx="72" cy="44" r="3.6" />
+          <circle cx="88" cy="64" r="3.4" />
         </g>
       </Move>
-      {/* Duster: a fan of feathers on the shelf, handle up to the hand */}
       <Move kind="from" dx={-22}>
-      <path d="M74 66L104 31" stroke={PAL.cardDark} strokeWidth="5" strokeLinecap="round" />
-      {[-70, -40, -10, 20, 50].map((a, i) => (
-        <ellipse key={a} cx="74" cy="56" rx="6" ry="17" fill={i % 2 ? PAL.purple : PAL.purpleLight} transform={`rotate(${a - 40} 74 68) translate(0 -2)`} />
-      ))}
-      <circle cx="74" cy="68" r="5" fill={PAL.purpleShade} />
-      {/* The kit's gripping hand (5 December 2026) round the handle, the handle showing on both sides */}
-      <Hand pose="grip" x={102.9} y={48.9} rotate={-49} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+        {/* The cloth, bunched on the shelf under the hand */}
+        <path d="M36 74Q34 64 42 60Q50 56 58 60Q66 62 64 74Z" fill={PAL.yellow} />
+        <path d="M56 60Q66 62 64 74H56Q60 66 56 60Z" fill={PAL.yellowShade} />
+        <path d="M42 68Q48 64 54 68" fill="none" stroke={PAL.yellowShade} strokeWidth="2" />
+        <Hand pose="side" x={36} y={43} rotate={120} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={50} />
       </Move>
     </g>
   ),
+
 
   // "het bordje": the sign — a yellow wet-floor sign with the slipping-person pictogram
   'w.bordje': () => (
@@ -341,11 +350,12 @@ const pictures: Record<string, () => JSX.Element> = {
     </g>
   ),
 
-  // "mengen": to mix — two cleaning bottles poured together into one bucket (and a red warning
-  // cross). On the intro card (docs/tekenstijl.md "Beweging", second round, 5 November 2026) the
-  // two bottles tip over the bucket, and then the streams and the cross come: two products
-  // together, no. No cloud rising from the bucket: it would look like "de damp" of the same lesson.
-  // Once and slowly (something spills together: it happens once).
+  // "mengen": to mix — two products poured together into one bucket: a blue and a yellow bottle tip
+  // over it, their streams meet, and in the bucket the two colours swirl round into one green.
+  // Round 8 (5 December 2026): the red cross is gone (it said "do not mix", the opposite).
+  // On the intro card the two bottles tip over the bucket, then the streams and the swirl come.
+  // No cloud rising from the bucket: it would look like "de damp" of the same lesson.
+  // Once and slowly (something is poured together: it happens once).
   'w.mengen': () => (
     <g>
       <Ground cx={60} cy={106} rx={26} ry={4} />
@@ -356,7 +366,9 @@ const pictures: Record<string, () => JSX.Element> = {
       </Move>
       <Bucket x={60} y={104} s={0.95} color={PAL.mist} shade={PAL.steel} />
       <Move kind="show">
-        <ellipse cx="60" cy="75.5" rx="13" ry="2.6" fill={PAL.green} opacity=".7" />
+        <ellipse cx="60" cy="76" rx="15" ry="4" fill={PAL.green} />
+        <path d="M46 76Q50 72 58 73Q66 74 66 77" fill="none" stroke={PAL.sky} strokeWidth="2.6" strokeLinecap="round" />
+        <path d="M74 76Q70 80 62 79Q54 78 54 75.5" fill="none" stroke={PAL.yellow} strokeWidth="2.6" strokeLinecap="round" />
       </Move>
       {/* Left bottle, tipped to the right */}
       <Move kind="turn" turn={-62} at={[26, 44]}>
@@ -375,9 +387,6 @@ const pictures: Record<string, () => JSX.Element> = {
           <rect x="88" y="20" width="12" height="10" rx="2" fill={PAL.paper} />
           <rect x="86" y="40" width="16" height="12" rx="2" fill={PAL.white} />
         </g>
-      </Move>
-      <Move kind="show">
-        <Cross x={60} y={20} r={12} />
       </Move>
     </g>
   ),
@@ -634,8 +643,8 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.inklokken': () => <ClockingScene out={false} />,
 
   // "uitklokken": to clock out — the other way round: the clock (5:00) on the right, the card from
-  // the left, a big red badge with the arrow going out of the door. On the intro card: the same,
-  // with the arrow going out.
+  // the left, and one big red arrow going away from the clock, out (round 8, 5 December 2026: the
+  // exit sign made it four things). On the intro card the hand brings the card to the clock.
   'w.uitklokken': () => <ClockingScene out />,
 
   // "op tijd": on time — Bram arrives as the clock shows exactly the start time; green tick

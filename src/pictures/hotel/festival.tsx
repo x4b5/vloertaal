@@ -4,9 +4,9 @@ import { PAL, Shine } from '../kit';
 export default {
   // "het festival": the festival — an open-air stage on a green field: a big dark arched roof, its
   // lights shining down on the stage and three coloured beams shining up into the sky, a string of
-  // pennants over it from pole to pole and a flag on top of each pole. No crowd: at 48 px a crowd is a
-  // bright blur; the field, the flags and the beams say "outdoor party" (de podium is the bare stage
-  // with its truss and speakers).
+  // pennants over it from pole to pole and a flag on top of each pole; in front, a row of people
+  // seen from behind, dark heads and shoulders, some with their hands raised (round 8, 5 December
+  // 2026: without them the stage alone read as "het podium").
   'w.festival': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The light beams, up into the sky */}
@@ -30,6 +30,17 @@ export default {
       <path d="M12 44Q60 62 108 44" fill="none" stroke={PAL.mist} strokeWidth="1.8" />
       <path d="M22 47.4L29 49.6L24.6 57.6ZM42 53.8L50 55L46 63.4ZM66 55L74 53.6L70.8 62.2ZM88 50.2L95.4 47.6L93.6 56.2Z" fill={PAL.orange} />
       <path d="M32 51L39.4 52.6L35 60.8ZM54 55.6L62 55.8L58 64.2ZM77 52.8L85 50.8L82.6 59.4ZM98 46.8L104.6 44.8L104 52.4Z" fill={PAL.yellow} />
+      {/* The crowd in front, seen from behind: heads and shoulders, a few hands up */}
+      <g fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke">
+        {[[14, 0], [32, 1], [50, 0], [68, 1], [86, 0], [104, 1]].map(([x, up]) => (
+          <g key={x}>
+            {up ? <path d={`M${x + 6} 96L${x + 10} 72`} stroke={PAL.slateDark} strokeWidth="4.4" /> : null}
+            {up ? <circle cx={x + 10.4} cy={70} r="3.4" /> : null}
+            <path d={`M${x - 11} 112V100Q${x - 11} 94 ${x - 4} 94H${x + 4}Q${x + 11} 94 ${x + 11} 100V112Z`} />
+            <circle cx={x} cy={86} r="7" />
+          </g>
+        ))}
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

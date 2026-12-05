@@ -1,27 +1,33 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Move, PAL, Shade } from '../kit';
+import { Arrow, Box, Clock, Move, PAL, Shade } from '../kit';
 import { Bust } from '../bust';
 
 export default {
-  // "doorwerken": to keep working (at the same place) — Bram at work with a box, in front of the same
-  // factory; above, a green arrow goes on past the dashed line where his time could have ended. On
-  // the intro card the green arrow grows on past the line, once.
+  // "doorwerken": to keep working (at the same place) — round 8, 5 December 2026: Bram goes on packing
+  // a box in front of the same factory; above him a small clock, and from it a green arrow runs on past
+  // the dashed line under a blue break sign (a white cup): he does not stop, he works on. Before,
+  // without the clock and the sign it read as "going to work".
+  // On the intro card the green arrow grows on past the break line, once.
   'w.doorwerken': () => (
-    <g strokeLinejoin="round">
+    <g strokeLinejoin="round" strokeLinecap="round">
       {/* The factory behind him */}
-      <rect x="96" y="40" width="7" height="18" rx="1.6" fill={PAL.slate} />
+      <rect x="96" y="44" width="7" height="18" rx="1.6" fill={PAL.slate} />
       <Shade color={PAL.blueShade} opacity={1} at={[112, 86, 8, 40]}>
-        <path d="M58 106V62L74 52V62L90 52V62L106 52V106Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="2" />
+        <path d="M58 106V66L74 56V66L90 56V66L106 56V106Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="2" />
       </Shade>
-      <rect x="84" y="80" width="16" height="26" rx="1.6" fill={PAL.slateDark} />
-      <rect x="64" y="70" width="10" height="8" rx="1.6" fill={PAL.ice} />
+      <rect x="84" y="82" width="16" height="24" rx="1.6" fill={PAL.slateDark} />
+      <rect x="64" y="74" width="10" height="8" rx="1.6" fill={PAL.ice} />
       {/* Bram with a box */}
-      <Bust who="bram" x={44} y={120} scale={0.6} expr="pleased" bold />
-      <Box x={22} y={88} w={30} h={22} depth={8} />
-      {/* The dashed end line and the arrow going on past it */}
-      <path d="M62 10V40" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" strokeDasharray="5 6" />
+      <Bust who="bram" x={50} y={124} scale={0.6} expr="pleased" bold />
+      <Box x={2} y={94} w={28} h={20} depth={8} />
+      {/* The clock, the break sign over the dashed line, and the arrow going on past it */}
+      <Clock cx={16} cy={30} r={12} hour={10} minute={0} />
+      <rect x="54" y="2" width="20" height="18" rx="2" fill={PAL.blue} />
+      <path d="M58 8H68V14Q68 17 65 17H61Q58 17 58 14Z" fill={PAL.white} />
+      <path d="M68 10Q72 10 71 13Q70 15 68 15" fill="none" stroke={PAL.white} strokeWidth="1.6" />
+      <path d="M64 22V44" stroke={PAL.line} strokeWidth="3" strokeDasharray="4 5" />
       <Move kind="grow" grow={0.4} once>
-        <Arrow from={[14, 25]} to={[108, 25]} color={PAL.ok} width={9} head={14} />
+        <Arrow from={[32, 32]} to={[110, 32]} color={PAL.ok} width={8} head={13} />
       </Move>
     </g>
   ),

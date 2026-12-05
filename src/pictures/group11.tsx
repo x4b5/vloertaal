@@ -1,6 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Arrow, Bubble, Clock, CurveArrow, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
-import { HardHat, Vest } from './gear';
+import { Arrow, Bubble, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { HardHat } from './gear';
 import { Bust } from './bust';
 
 /** Word pictures, group 11 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */

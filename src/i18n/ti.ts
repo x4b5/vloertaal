@@ -574,6 +574,11 @@ const lang: HelpLanguageSource = {
     cueShort: 'ሓጺር', // nieuw, nalezen
     cueLong: 'ነዊሕ', // nieuw, nalezen
     commLabel: "ምዝርራብ", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
+    readEasyTitle: { m: "ብቋንቋኻ ብቐሊሉ ተንብብ ዶ?", f: "ብቋንቋኺ ብቐሊሉ ተንብቢ ዶ?", x: "ብቋንቋኹም ብቐሊሉ ተንብቡ ዶ?" }, // nieuw, nalezen
+    readEasyHint: { m: "እንተዘይኮይኑ፡ ብቋንቋኻ ዝያዳ ክትሰምዕ ኢኻ።", f: "እንተዘይኮይኑ፡ ብቋንቋኺ ዝያዳ ክትሰምዒ ኢኺ።", x: "እንተዘይኮይኑ፡ ብቋንቋኹም ዝያዳ ክትሰምዑ ኢኹም።" }, // nieuw, nalezen
+    readEasyYes: "እወ፡ ብቐሊሉ የንብብ", // nieuw, nalezen
+    readEasyNo: "ኣይፋል፡ ኣንብበለይ", // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)

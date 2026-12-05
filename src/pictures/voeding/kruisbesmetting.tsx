@@ -1,50 +1,47 @@
 import type { JSX } from 'react';
-import { CurveArrow, ExclaimMark, Ground, Move, PAL, Shade } from '../kit';
+import { CurveArrow, Ground, Move, PAL, Shine } from '../kit';
 
-/** A bowl seen a little from above, centred on cx, its rim at y 64. */
-const bowl = (cx: number, fill: string, shade: string, inner: string) => (
-  <g>
-    <ellipse cx={cx} cy={65} rx={26} ry={8} fill={inner} />
-    <Shade color={shade} opacity={1} at={[cx + 26, 86, 10, 26]}>
-      <path d={`M${cx - 26} 66Q${cx - 24} 100 ${cx} 100Q${cx + 24} 100 ${cx + 26} 66Q${cx} 78 ${cx - 26} 66Z`} fill={fill} />
-    </Shade>
+/** A germ: a small red dot with a darker edge. */
+const germ = (x: number, y: number, r = 3) => (
+  <g key={`${x}-${y}`}>
+    <circle cx={x} cy={y} r={r + 0.8} fill={PAL.redShade} />
+    <circle cx={x} cy={y} r={r} fill={PAL.red} />
   </g>
 );
 
 export default {
-  // "de kruisbesmetting": the cross-contamination (something gets into food where it should not be) — two
-  // bowls: on the left one full of peanuts, on the right a clean white one (rice); a curved arrow goes from
-  // the nuts to the clean bowl, and a few peanut bits now lie in the white rice; a red exclamation mark.
-  // On the intro card the peanut bits fly over into the clean bowl. Once (it happens, then it is in there).
+  // "de kruisbesmetting": the cross-contamination (germs going from raw food into food where they should not
+  // be) — one wooden cutting board: on its left raw pink chicken with red germ dots on it, on its right sliced
+  // green cucumber; a curved arrow goes from the chicken to the cucumber, and red dots now sit on the slices.
+  // On the intro card the dots jump over onto the cucumber. Once (it happens, then it is in there).
   'w.kruisbesmetting': () => (
     <g strokeLinejoin="round">
-      <Ground cx={60} cy={103} rx={54} ry={4} />
-      {/* The bowl of peanuts */}
-      {bowl(32, PAL.sky, PAL.skyShade, PAL.clay)}
-      <g fill={PAL.clay}>
-        <ellipse cx="20" cy="62" rx="6.4" ry="5.4" />
-        <ellipse cx="32" cy="58" rx="6.4" ry="5.4" />
-        <ellipse cx="44" cy="62" rx="6" ry="5" />
-        <ellipse cx="27" cy="66" rx="6" ry="4.4" />
-        <ellipse cx="39" cy="67" rx="6" ry="4.4" />
-      </g>
-      <g fill={PAL.clayLight}>
-        <circle cx="18" cy="60" r="2" />
-        <circle cx="30" cy="56" r="2" />
-      </g>
-      {/* The clean bowl of white rice */}
-      {bowl(88, PAL.green, PAL.greenShade, PAL.white)}
-      <path d="M66 64Q88 54 110 64Q88 73 66 64Z" fill={PAL.paper} />
-      <CurveArrow from={[32, 44]} to={[84, 48]} bend={24} color={PAL.line} width={6} head={12} />
-      {/* The peanut bits that got in */}
-      <Move kind="from" dx={-52} dy={-6} once>
-        <g fill={PAL.clay}>
-          <ellipse cx="82" cy="62" rx="4.4" ry="3.6" />
-          <ellipse cx="95" cy="64" rx="3.8" ry="3.2" />
-          <ellipse cx="88" cy="68" rx="3.2" ry="2.6" />
+      <Ground cx={60} cy={100} rx={54} ry={4} />
+      {/* The cutting board */}
+      <path d="M10 92L18 66H110L102 92Z" fill={PAL.wood} />
+      <rect x="10" y="92" width="92" height="6" rx="1.4" fill={PAL.woodShade} />
+      <path d="M102 92L110 66V72L102 98Z" fill={PAL.woodShade} />
+      <Shine d="M22 70H50" width={2} opacity={0.4} />
+      {/* The raw chicken */}
+      <path d="M22 84Q18 74 30 70Q44 66 52 72Q58 80 48 86Q36 90 22 84Z" fill="#f3b6a6" />
+      <path d="M48 86Q36 90 22 84Q34 86 46 82Q54 78 52 72Q58 80 48 86Z" fill="#dc8f7f" />
+      {germ(30, 76)}
+      {germ(42, 74, 2.6)}
+      {germ(38, 82, 2.4)}
+      {/* The cucumber slices */}
+      {[[72, 80], [84, 76], [96, 80], [80, 86], [92, 87]].map(([x, y]) => (
+        <g key={`${x}-${y}`}>
+          <ellipse cx={x} cy={y} rx="7" ry="4.4" fill={PAL.greenShade} />
+          <ellipse cx={x} cy={y - 0.6} rx="5.6" ry="3.4" fill={PAL.lime} />
         </g>
+      ))}
+      <CurveArrow from={[38, 58]} to={[82, 60]} bend={22} color={PAL.red} width={5} head={10} />
+      {/* The germs that got onto the cucumber */}
+      <Move kind="from" dx={-46} dy={-4} once>
+        {germ(74, 79, 2.6)}
+        {germ(86, 75, 2.6)}
+        {germ(92, 86, 2.4)}
       </Move>
-      <ExclaimMark x={104} y={26} size={32} color={PAL.red} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

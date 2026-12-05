@@ -140,6 +140,10 @@ export const uiNl: Record<UiKey, UiText> = {
   onePhoneTitle: 'Wat je leert, staat alleen op deze telefoon.',
   onePhoneText: 'Gebruik steeds deze telefoon.',
   countryNl: 'Nederland',
+  readEasyTitle: 'Lees je makkelijk in je eigen taal?', // nieuw, nalezen
+  readEasyHint: 'Zo niet, dan hoor je meer in je eigen taal.', // nieuw, nalezen
+  readEasyYes: 'Ja, ik lees makkelijk', // nieuw, nalezen
+  readEasyNo: 'Nee, lees het me voor', // nieuw, nalezen
   countryBe: 'België (Vlaanderen)',
   tipsNote: 'Deze tips gaan over werk in Nederland. Algemene informatie, geen juridisch advies.',
   sectorHint: 'De lessen voor jouw werk komen al vroeg. Je kunt dit later veranderen bij Instellingen.',

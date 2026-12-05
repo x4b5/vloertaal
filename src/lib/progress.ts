@@ -55,6 +55,14 @@ export interface Progress {
   textSize?: TextSize;
   /** "Rustig scherm" in Settings (src/lib/calm.ts). Missing = auto (as the phone's "less motion"). */
   calm?: CalmChoice;
+  /**
+   * "Voorlezen" (src/lib/readAloud.ts): the learner does not read easily in their own language, so
+   * the lessons give the help-language texts a listen button and ask fewer things to read. Set
+   * by "Lees je makkelijk in je eigen taal?" (first run, or Settings › Lessen). Missing = off.
+   */
+  readAloud?: true;
+  /** "Lees je makkelijk in je eigen taal?" was answered in the first run: not asked again. Missing = not asked. */
+  readAsked?: true;
   /** "Spelmodus" (src/lib/play.ts): points, combos, more sound and movement. Missing = off. */
   play?: true;
   /** The home's "Hoe wil je oefenen?" was answered, or the game mode chosen in Settings: not asked again. */
@@ -303,6 +311,9 @@ const FIELDS: { [K in keyof Progress]-?: Check<Progress[K]> } = {
   quiet: bool,
   textSize: oneOf(TEXT_SIZES),
   calm: oneOf(CALM_CHOICES),
+  // "Voorlezen" came later (5 December 2026): anything but true is off, as before.
+  readAloud: (v) => (v === true ? true : undefined),
+  readAsked: (v) => (v === true ? true : undefined),
   play: (v) => (v === true ? true : undefined),
   playAsked: (v) => (v === true ? true : undefined),
   playPoints: count,

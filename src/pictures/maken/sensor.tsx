@@ -1,110 +1,43 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine } from '../kit';
+import { Box, Ground, Move, PAL, Shine } from '../kit';
 
-/** The depth axis of the slanted view (as in group55): one unit of depth goes this far right and up. */
-const DX = 0.6;
-const DY = -0.8;
-
-const pts = (p: [number, number][]) => p.map(([a, b]) => `${a},${b}`).join(' ');
-
-type SlabProps = { x: number; y: number; w: number; d: number; h: number; top: string; front: string; side: string };
-
-/** A box in the slanted view: a light top, a front and a darker right side. */
-function Slab({ x, y, w, d, h, top, front, side }: SlabProps) {
-  const ox = d * DX;
-  const oy = d * DY;
-  return (
-    <g>
-      <polygon points={pts([[x, y - h], [x + w, y - h], [x + w + ox, y - h + oy], [x + ox, y - h + oy]])} fill={top} />
-      <rect x={x} y={y - h} width={w} height={h} fill={front} />
-      <polygon points={pts([[x + w, y], [x + w, y - h], [x + w + ox, y - h + oy], [x + w + ox, y + oy]])} fill={side} />
-    </g>
-  );
-}
-
-/** A light step of cardboard for the top of the box (tekenstijl: cardboard light). */
-const CARD_LIGHT = '#f0c48a';
-/** Darker steel for the underside of the barrel (as STEEL_DARK in group53). */
-const STEEL_DARK = '#5d6a75';
-/** The core of the light beam: one step lighter than PAL.ice. */
-const ICE_LIGHT = '#d4f3ff';
-
-/** The barrel lies along the x axis of a group turned this far, round the point where it goes through the bracket. */
-const TILT = -30;
-const PIVOT: [number, number] = [82, 48];
-/** Along the barrel: the lens tip, the threaded part, the plastic back end. */
-const TIP = -38;
-const THREAD: [number, number] = [-34, 14];
-const BACK = 22;
-const R = 10;
-
-/** One hex nut seen from the side, its three flats as bands, centred on x along the barrel. */
-const nut = (x: number) => (
+/** A conveyor belt across the card, its top at y 78: the dark band, its light top, the rollers, the legs. */
+const belt = (
   <g>
-    <rect x={x - 3.5} y={-14.5} width="7" height="29" rx="1.5" fill={PAL.steel} />
-    <rect x={x - 3.5} y={-14.5} width="7" height="9" rx="1.5" fill={PAL.mist} />
-    <rect x={x - 3.5} y={5.5} width="7" height="9" rx="1.5" fill={PAL.slate} />
+    <rect x="4" y="78" width="112" height="10" rx="2" fill={PAL.slateDark} />
+    <rect x="4" y="78" width="112" height="3" rx="1.4" fill={PAL.steel} />
+    {[12, 36, 60, 84, 108].map((x) => <circle key={x} cx={x} cy={84.5} r="2" fill={PAL.mist} />)}
+    <rect x="14" y="88" width="5" height="16" fill={PAL.steelDark} />
+    <rect x="100" y="88" width="5" height="16" fill={PAL.steelDark} />
   </g>
 );
 
-/** A band of light from the lens tip to x = x1 (it goes on under the box), widening from w0 to w1. */
-const beam = (w0: number, w1: number, x1: number) => pts([[TIP, -w0], [x1, -w1], [x1, w1], [TIP, w0]]);
-
 export default {
-  // "de sensor": the sensor — a big steel threaded sensor barrel held by two hex nuts in a yellow
-  // bracket, a green light and a black cable at the back; from its pale lens a band of light falls
-  // on the corner of a cardboard box.
+  // "de sensor": the sensor (round 8, 5 December 2026) — at the side of a conveyor belt a small yellow
+  // sensor head on a steel post looks across the belt with its dark lens; waves go out from it to the
+  // cardboard box riding past, and its green light is on: it sees the box. Before, a big threaded
+  // barrel with a beam of light: it read as a lamp.
+  // On the intro card the box rides in along the belt, then the waves and the green light show.
   'w.sensor': () => (
-    <g>
-      <Ground cx={88} cy={104} rx={22} ry={4} />
-      {/* A strip of belt under the box, and the box */}
-      <rect x="10" y="95" width="36" height="5" rx="1.5" fill={PAL.steel} />
-      <rect x="10" y="100" width="36" height="3" rx="1.5" fill={PAL.slateDark} />
-      {/* The light: a pale band with a lighter core from the lens to the box */}
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={60} cy={105} rx={54} ry={4} />
+      {belt}
+      <Move kind="from" dx={-30}>
+        <Box x={22} y={48} w={34} h={30} depth={10} />
+      </Move>
+      {/* The post and the sensor head */}
+      <rect x="96" y="40" width="6" height="64" rx="1" fill={PAL.steel} />
+      <rect x="80" y="38" width="26" height="20" rx="2" fill={PAL.yellow} />
+      <rect x="98" y="38" width="8" height="20" rx="2" fill={PAL.yellowShade} />
+      <rect x="76" y="42" width="6" height="12" rx="1.6" fill={PAL.slateDark} />
+      <Shine d="M84 42H94" color={PAL.yellowShine} width={2.4} opacity={0.9} />
       <Move kind="show">
-        <g transform={`translate(${PIVOT[0]} ${PIVOT[1]}) rotate(${TILT})`}>
-          <polygon points={beam(5, 8, -66)} fill={PAL.ice} />
-          <polygon points={beam(2, 3.4, -66)} fill={ICE_LIGHT} />
+        <circle cx="92" cy="34" r="3.4" fill={PAL.leaf} stroke={PAL.greenShade} strokeWidth="1.4" />
+        <g fill="none" stroke={PAL.sky} strokeWidth="3.4">
+          <path d="M70 42A10 10 0 0 0 70 54" />
+          <path d="M64 37A17 17 0 0 0 64 59" />
         </g>
       </Move>
-      <Move kind="from" dx={-24}>
-        <Slab x={12} y={95} w={16} d={10} h={26} top={CARD_LIGHT} front={PAL.card} side={PAL.cardShade} />
-      </Move>
-      {/* The yellow bracket: a foot on the floor and an upright plate */}
-      <Slab x={68} y={104} w={30} d={10} h={4} top={PAL.yellowLight} front={PAL.yellow} side={PAL.yellowShade} />
-      <Slab x={74} y={100} w={8} d={10} h={62} top={PAL.yellowLight} front={PAL.yellow} side={PAL.yellowShade} />
-      {/* The barrel through the plate */}
-      <g transform={`translate(${PIVOT[0]} ${PIVOT[1]}) rotate(${TILT})`}>
-        {/* The short black cable out of the back */}
-        <path d={`M${BACK} 0Q${BACK + 9} 0 ${BACK + 10} 9`} fill="none" stroke={PAL.slateDark} strokeWidth="5" strokeLinecap="round" />
-        <path d={`M${BACK} -1.4Q${BACK + 7.6} -1.4 ${BACK + 8.6} 6`} fill="none" stroke={PAL.steel} strokeWidth="1.4" strokeLinecap="round" />
-        {/* The plastic back end with its lit green light */}
-        <rect x={THREAD[1] - 2} y={-R + 1} width={BACK - THREAD[1] + 2} height={2 * R - 2} rx="3" fill={PAL.slate} />
-        <Move kind="show">
-          <circle cx={BACK - 4} cy={-R + 1.5} r="3" fill={PAL.leaf} />
-          <circle cx={BACK - 4.6} cy={-R + 0.9} r="1.2" fill={PAL.lime} />
-        </Move>
-        {/* The threaded steel barrel: light top, dark underside, thread bands */}
-        <rect x={THREAD[0]} y={-R} width={THREAD[1] - THREAD[0]} height={2 * R} rx="2" fill={PAL.steel} />
-        <rect x={THREAD[0]} y={3} width={THREAD[1] - THREAD[0]} height={R - 3} rx="2" fill={STEEL_DARK} />
-        <path
-          d={Array.from({ length: 11 }, (_, i) => `M${THREAD[0] + 3 + i * 4.4} ${-R + 1}V${R - 1}`).join('')}
-          stroke={PAL.mist}
-          strokeWidth="1.4"
-          strokeLinecap="round"
-        />
-        {/* The pale lens at the tip */}
-        <rect x={TIP} y={-6.5} width={6} height={13} rx="3" fill={PAL.ice} />
-        <rect x={TIP + 1.2} y={-4} width={2.4} height={5} rx="1.2" fill={PAL.white} />
-      </g>
-      {/* The plate's face hides the barrel where it goes through */}
-      <rect x="74" y="38" width="8" height="62" fill={PAL.yellow} />
-      <Shine d="M76.5 42V60" color={PAL.yellowShine} width={2.4} opacity={0.8} />
-      {/* The two nuts, one each side of the plate */}
-      <g transform={`translate(${PIVOT[0]} ${PIVOT[1]}) rotate(${TILT})`}>
-        {nut(-11)}
-        {nut(13)}
-      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

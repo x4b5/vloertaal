@@ -140,6 +140,11 @@ export const uiEn = {
   onePhoneText: 'Always use this phone.',
   countryNl: 'The Netherlands',
   countryBe: 'Belgium (Flanders)',
+  /* "Lees je makkelijk in je eigen taal?": the first run and Settings › Lessons › Read aloud (src/lib/readAloud.ts). "No" turns the read-aloud mode on. */
+  readEasyTitle: 'Do you read easily in your own language?',
+  readEasyHint: 'If not, you hear more in your own language.',
+  readEasyYes: 'Yes, I read easily',
+  readEasyNo: 'No, read it to me',
   tipsNote: 'These tips are about work in the Netherlands. General information, not legal advice.',
   sectorHint: 'The lessons for your work come early. You can change this later in Settings.',
   otherSectors: 'Other sectors',

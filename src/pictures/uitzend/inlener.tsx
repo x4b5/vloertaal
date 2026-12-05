@@ -1,14 +1,17 @@
 import type { JSX } from 'react';
 import { CurveArrow, Ground, PAL, Shade, Shine } from '../kit';
+import { Figure } from '../bust';
 
 export default {
   // "de inlener": the hirer (the company where the agency sends you to work) — a big factory with a
   // sawtooth roof and a chimney, and, small at its side, the agency's shop (striped awning, a job card
-  // in the window); an orange arrow goes from the agency to the factory: there you go to work.
+  // in the window); Bram walks from the agency to the factory, an orange arrow over him: there you go
+  // to work (round 8, 5 December 2026: without him the arrow was abstract).
   'w.inlener': () => (
     <g strokeLinejoin="round">
       <Ground cx={64} cy={105} rx={50} ry={4} />
       {/* The factory: chimney, sawtooth roof and wall */}
+      <g transform="translate(110 104) scale(.82) translate(-110 -104)">
       <rect x="94" y="22" width="9" height="24" rx="2" fill={PAL.slate} />
       <rect x="94" y="22" width="9" height="5" rx="2" fill={PAL.red} />
       <Shade color={PAL.blueShade} opacity={1} at={[114, 76, 14, 50]}>
@@ -19,6 +22,7 @@ export default {
       <rect x="66" y="78" width="26" height="26" rx="2" fill={PAL.slateDark} />
       <path d="M66 85H92M66 92H92M66 99H92" stroke={PAL.slate} strokeWidth="2" />
       <Shine d="M52 56V70" width={2.6} opacity={0.5} />
+      </g>
       {/* The agency, small at the side */}
       <Shade color={PAL.paperShade} opacity={1} at={[44, 92, 6, 20]}>
         <rect x="12" y="78" width="30" height="26" rx="2" fill={PAL.paper} />
@@ -28,7 +32,9 @@ export default {
       <rect x="16" y="84" width="22" height="13" rx="1.5" fill={PAL.ice} />
       <rect x="23" y="86" width="8" height="9" rx="1" fill={PAL.yellow} />
       {/* From the agency to the factory */}
-      <CurveArrow from={[22, 62]} to={[52, 34]} bend={14} color={PAL.orange} width={6} head={11} />
+      <CurveArrow from={[26, 60]} to={[66, 40]} bend={12} color={PAL.orange} width={6} head={11} />
+      {/* Bram on his way there */}
+      <Figure who="bram" x={52} y={104} s={0.6} step={0.75} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

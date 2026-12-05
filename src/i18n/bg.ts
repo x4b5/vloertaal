@@ -573,6 +573,11 @@ const lang: HelpLanguageSource = {
     cueBack: 'отзад', // nieuw, nalezen
     cueShort: 'кратко', // nieuw, nalezen
     cueLong: 'дълго', // nieuw, nalezen
+    // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
+    readEasyTitle: "Четеш ли лесно на своя език?", // nieuw, nalezen
+    readEasyHint: "Ако не, ще чуваш повече на своя език.", // nieuw, nalezen
+    readEasyYes: "Да, чета лесно", // nieuw, nalezen
+    readEasyNo: "Не, чети ми на глас", // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)

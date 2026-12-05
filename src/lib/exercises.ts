@@ -23,6 +23,7 @@ import { regionTaalLessons } from '../content/regio';
 import { type LessonSaying, sayingForLesson, sayingQuestion } from '../content/sayings';
 import { workTryLine } from './workTry';
 import { klankenForLesson, type KlankId } from '../content/klankMond';
+import { READ_ALOUD_TYPE_FROM } from './readAloud';
 
 export type Exercise =
   | { kind: 'intro'; word: Word }
@@ -1241,7 +1242,15 @@ export function buildLesson(lesson: Lesson, opts: LessonOptions): Exercise[] {
   return sounds.length ? [...sounds, ...list] : list;
 }
 
-type LessonOptions = { review: boolean; seed?: number; quiet?: boolean; speak?: boolean; nonLatin?: boolean; sector?: SectorChoice; sayings?: boolean; fast?: boolean; easy?: boolean; recorded?: (text: string) => boolean; snapFits?: (s: Sentence) => boolean };
+/**
+ * `readAloud` ("Voorlezen", src/lib/readAloud.ts): a learner who does not read easily. The lesson
+ * keeps its length and its draws, but asks less reading: "which one is …?" gets picture cards (or
+ * cards with their own speakers) as for a learner of another script, never the meaning as text with
+ * Dutch words to read; the last quiz of the new words stays "what does it mean" (whose meanings can
+ * be heard); and typing what you hear starts later (READ_ALOUD_TYPE_FROM): before it the word is
+ * heard and picked.
+ */
+type LessonOptions = { review: boolean; seed?: number; quiet?: boolean; speak?: boolean; nonLatin?: boolean; sector?: SectorChoice; sayings?: boolean; fast?: boolean; easy?: boolean; recorded?: (text: string) => boolean; snapFits?: (s: Sentence) => boolean; readAloud?: boolean };
 
 /**
  * "Hoe zeg je het?" in the Klanken lessons (the owner's request, 4 November 2026): a lesson
@@ -1295,7 +1304,9 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   const later = (from: number) => unitAt >= from;
   // The first units: no writing (PROGRESSION.type), in a lesson and in its unit's mixed review.
   const ownUnit = daily ? -1 : mix ? unitIndexOf(lesson, opts.sector) : unitAt;
-  const noWriting = ownUnit >= 0 && ownUnit < PROGRESSION.type;
+  const noWriting = ownUnit >= 0 && ownUnit < (opts.readAloud ? READ_ALOUD_TYPE_FROM : PROGRESSION.type);
+  // "Voorlezen": "which one is …?" as for a learner who reads another script (readableDutch).
+  const fewText = Boolean(opts.nonLatin || opts.readAloud);
   // The first units: the colleague's line is translated before the answer too (support that
   // fades: from PROGRESSION.chatHint on, the translation comes only after the answer).
   const chatHint = ownUnit >= 0 && ownUnit < PROGRESSION.chatHint;
@@ -1321,7 +1332,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
         // Later units: the last quiz (every word met by then) shows the meaning and asks for the
         // Dutch word. Without sound a learner who reads another script can't hear the cards: the
         // usual "what does it mean" then.
-        if (later(PROGRESSION.pickDutch) && i === words.length - 1 && !(opts.nonLatin && opts.quiet)) {
+        if (later(PROGRESSION.pickDutch) && i === words.length - 1 && !(opts.nonLatin && opts.quiet) && !opts.readAloud) {
           pickedDutch = target.id;
           out.push({ kind: 'dutch', word: target, options: opts3, textOnly: true });
         } else {
@@ -1344,7 +1355,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
       const cap = Math.max(2, Math.floor(graded * REVIEW_KIND_SHARE));
       const kinds = planReviewKinds(order.map((w) => lesson.boxes?.[w.id] ?? 1), { quiet: opts.quiet, offset, cap, taken, noType: order.map((w) => !typable(w)) });
       order.forEach((word, i) => {
-        out.push(reviewExercise(kinds[i], word, lesson, rng, opts.nonLatin, opts.quiet));
+        out.push(reviewExercise(kinds[i], word, lesson, rng, fewText, opts.quiet));
       });
     } else {
       for (const word of sample(words, 3, rng)) {
@@ -1413,7 +1424,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   // The picture choice asks for a word that has a picture (text cards if the lesson has none).
   const target = hasPicture(d1) || !pictured.length ? d1 : pictured[Math.floor(rng() * pictured.length)];
   // At most three answers on a screen (the "at most 3" rule).
-  const picture = readableDutch(target, lesson, rng, Boolean(opts.nonLatin), Boolean(opts.quiet), false);
+  const picture = readableDutch(target, lesson, rng, fewText, Boolean(opts.quiet), false);
   // From PROGRESSION.front on: "Zet het vooraan" takes the picture choice's
   // place, after the sentences. The picture choice is still made (the same draws), so the rest of
   // the lesson stays as it was.
@@ -1459,7 +1470,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
     turnedChat = { kind: 'chat', dialogue: turned, options: chatPromptOptions(turned, rng, 3, lesson), reverse: true };
     out.push(turnedChat);
   } else {
-    secondListen = opts.quiet ? readableDutch(l2, lesson, rng, Boolean(opts.nonLatin), true, false) : { kind: 'listen', word: l2, options: options(l2, lesson, rng) };
+    secondListen = opts.quiet ? readableDutch(l2, lesson, rng, fewText, true, false) : { kind: 'listen', word: l2, options: options(l2, lesson, rng) };
     out.push(secondListen);
   }
   // Typing what you hear has no reading twin; read the word and pick its meaning instead.
