@@ -408,7 +408,9 @@ export default defineConfig({
   // on a fast machine (tests/pictures.test.ts "no picture choice ever targets ... an abstract word",
   // 14.4 s), and the build on statichost.eu runs `npm test` first on a slower one: a test over its
   // time stops the build, and the site stays at the old version (from #398 on, the site did not update).
-  test: { exclude: ['.claude/**', 'node_modules/**', 'dist/**'], testTimeout: 60000, setupFiles: ['tests/setup.tips.ts'] },
+  // hookTimeout the same (5 December 2026): a beforeAll that loads every picture (tests/motionPictures.test.ts)
+  // took over the default 10 s next to tests/pictures.test.ts on a busy machine, and its file failed.
+  test: { exclude: ['.claude/**', 'node_modules/**', 'dist/**'], testTimeout: 60000, hookTimeout: 60000, setupFiles: ['tests/setup.tips.ts'] },
   plugins: [react(), beInventoryLean(), beLangSplit(), workSectorSplit(), nonBlockingCss(), bootRetry(), lazyScreenLinks(), voicesIndexFile(), notInDist(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile()],
   build: {
     // Old, cheap phones (Android 7–10 with an old Chrome or Samsung Internet, iPhones on iOS 13–15):
