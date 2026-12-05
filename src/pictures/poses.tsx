@@ -16,6 +16,11 @@ import { PAL, SKIN, limb, r1, type Pt } from './kit';
  * - back). A leg is [knee, ankle] and an arm [elbow, hand], in the same units (not turned with the
  * torso), so a hand can be put on a knee, a wheel or the floor. Standing straight, the knees are at
  * about (3, 21) and the ankles at (3, 40.5); the shoulders at (±9.6, -27.4) before the lean.
+ *
+ * The clothes, the torso, the arms and the shoes are copies of those of `Figure` (bust.tsx did not
+ * export them): change them there and here together. One addition: navy trousers get their lighter rim.
+ * Used by "gaan zitten", "opstaan" (group43), "vallen" (group7), "gevallen" (group9), "de rugpijn",
+ * "rechtop", "de zitmaaier" and "de fietser".
  */
 
 /** The clothes of the cast on a whole figure, as on `Figure`: [top, top shade, sleeve, back sleeve, trousers, trousers shade]. */
@@ -143,7 +148,19 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
       </g>
     </g>
   );
+  // Navy trousers get a lighter rim (docs/tekenstijl.md: dark clothes whose edge meets the background), as
+  // one layer under the whole figure: it shows only along the outside of the legs, never at a knee.
+  const rim = legs === PAL.navy || legs === PAL.navyLight ? (
+    <g fill={PAL.navyRim} stroke={PAL.navyRim} strokeWidth="2.6" strokeLinejoin="round">
+      <path d={limb(farHip, far[0], 10.6, 8.2)} />
+      <path d={limb(far[0], far[1], 8.2, 6.2)} />
+      <path d={limb(nearHip, near[0], 10.6, 8.2)} />
+      <path d={limb(near[0], near[1], 8.2, 6.2)} />
+    </g>
+  ) : null;
   return {
+    /** The trousers' rim: draw it first, under everything. */
+    legRim: rim,
     farArm: arm(farA, true),
     farThigh: thigh(farHip, far, legsShade),
     farShin: shin(far, legsShade),
@@ -167,6 +184,7 @@ export function Pose(props: PoseProps) {
   const front = props.thighFront;
   return (
     <PoseFrame x={props.x} y={props.y} s={props.s} left={props.left}>
+      {p.legRim}
       {p.farArm}
       {p.farThigh}
       {p.farShin}

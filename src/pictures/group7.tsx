@@ -275,15 +275,15 @@ export default {
     <g>
       <Ground cx={58} cy={106} rx={30} ry={4} />
       <Move kind="show" once>
-        <path d="M34 16V26M46 11V23M58 13V23" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" opacity=".75" />
+        <path d="M78 16V28M90 12V26M102 16V28" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" opacity=".75" />
       </Move>
       <Move kind="drop" dy={-44}>
         <Move kind="tip" turn={50} at={[62, 62]}>
           {/* Bram tipped over backwards, legs kicked up, arms flung up (the posed figure of ./poses.tsx) */}
-          <Pose who="bram" x={62} y={62} s={1.04} lean={-58} emotion="afraid" gaze={[0, -1]}
-            near={[[16, -10], [30.6, -6]]} far={[[14, 5], [24, 18.6]]}
+          <Pose who="bram" x={62} y={62} s={1.12} lean={-58} emotion="afraid" gaze={[0, -1]}
+            near={[[16, -10], [30, -6.4]]} far={[[14, 5], [23.4, 18]]}
             nearFoot={-66} farFoot={-40}
-            nearArm={[[-8, -38], [2, -46]]} farArm={[[-38, -18], [-46, -30]]}
+            nearArm={[[-5, -36], [7, -40.6]]} farArm={[[-36, -22], [-39, -35]]}
           />
         </Move>
       </Move>

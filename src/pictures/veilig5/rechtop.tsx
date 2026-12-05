@@ -17,10 +17,10 @@ export default {
         near={[[1.6, 20], [0.4, 39.8]]} far={[[-1.2, 20], [-2.4, 39.8]]}
         nearArm={[[28.4, 0.6], [29.6, 12.6]]} farArm={[[17.4, -11], [19.6, 0.6]]}
       />
-      <Cross x={16} y={30} r={10} />
+      <Cross x={16} y={28} r={11.5} />
       {/* Upright: the back straight, the chin level */}
       <Figure who="jada" x={86} y={103} s={0.94} step={0.2} expr="pleased" />
-      <Tick x={105} y={26} r={10} color={PAL.ok} shade={PAL.okShade} />
+      <Tick x={104} y={26} r={11.5} color={PAL.ok} shade={PAL.okShade} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

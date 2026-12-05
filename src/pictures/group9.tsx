@@ -3,6 +3,7 @@ import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import { Arrow, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, PINCH, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
+import { Pose } from './poses';
 
 /** Word pictures, group 9 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -401,32 +402,22 @@ export default {
     </g>
   ),
 
-  // "gevallen": fallen — an older man lies on the floor, his walking stick dropped beside him
+  // "gevallen": fallen — Henk has fallen and sits half up on the floor, leaning back on his hands,
+  // his knees bent, his face in pain; his walking stick lies on the floor beside him (the posed figure
+  // of ./poses.tsx). Red lines at his head, an exclamation mark.
   'w.gevallen': () => (
     <g>
-      <Ground cx={60} cy={102} rx={52} ry={5} />
-      <g transform="translate(60 90) scale(0.9) translate(-52 -90)">
-        {/* Walking stick */}
-        <path d="M44 110L92 100" stroke={PAL.wood} strokeWidth="4.5" strokeLinecap="round" />
-        <path d="M92 100Q100 98 99 104" fill="none" stroke={PAL.wood} strokeWidth="4.5" strokeLinecap="round" />
-        {/* Legs */}
-        <path d="M58 92H96" stroke={PAL.navyShade} strokeWidth="13" strokeLinecap="round" />
-        <path d="M58 86L92 74" stroke={PAL.navy} strokeWidth="13" strokeLinecap="round" />
-        <rect x="94" y="64" width="9" height="16" rx="4" fill={PAL.ink} transform="rotate(-20 98 72)" />
-        <rect x="98" y="83" width="9" height="16" rx="4" fill={PAL.ink} />
-        {/* Body */}
-        <rect x="26" y="76" width="40" height="24" rx="11" fill={PAL.purple} />
-        <rect x="26" y="90" width="40" height="10" rx="5" fill={PAL.purpleShade} />
-        {/* Arm reaching up */}
-        <path d="M46 80L54 58" stroke={PAL.purple} strokeWidth="9" strokeLinecap="round" />
-        <circle cx="55" cy="55" r="5.4" fill={SKIN.henk[0]} />
-        {/* Head: Henk, turned on his side */}
-        <g transform="translate(26 88) rotate(-90) scale(0.4) translate(-60 -92)">
-          <CastHead who="henk" expr="disappointed" />
-        </g>
-      </g>
+      <Ground cx={60} cy={103} rx={52} ry={4.6} />
+      {/* The walking stick on the floor */}
+      <path d="M64 102.4L104 98.6" stroke={PAL.woodShade} strokeWidth="4.2" strokeLinecap="round" />
+      <path d="M104 98.6Q110.4 98 110 103.2" fill="none" stroke={PAL.woodShade} strokeWidth="4.2" strokeLinecap="round" />
+      <Pose who="henk" x={56} y={97} s={1.08} lean={-52} emotion="pain" gaze={[1, -0.4]} thighFront
+        near={[[13, -17], [26, 0.6]]} far={[[21, -4], [36.4, 0.6]]}
+        nearFoot={-4} farFoot={0}
+        nearArm={[[-22.4, -8.6], [-25.6, 0]]} farArm={[[-30.6, -2.4], [-35.6, 1.4]]}
+      />
       <Motion x={30} y={58} dir={-90} spread={90} n={3} len={7} gap={10} color={PAL.red} width={3.4} />
-      <ExclaimMark x={86} y={36} size={30} />
+      <ExclaimMark x={88} y={40} size={30} />
     </g>
   ),
 

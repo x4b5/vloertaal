@@ -36,8 +36,9 @@ export default {
         <Shine d="M14 66V52" width={3} opacity={0.6} />
         {/* The driver's line of sight, over the person's head */}
         <path d="M46 42L106 52" stroke={PAL.slate} strokeWidth="3" strokeDasharray="1 7" />
-        {/* The person in the blind spot, small and low: a stranger (the kit's Figure) */}
-        <Figure who="stranger" x={90} y={103} s={0.5} step={0.2} left />
+        {/* The person in the blind spot, small and low: Bram, a loader in his hi-vis vest (the kit's Figure);
+            the bright vest does not help: the driver cannot see him there */}
+        <Figure who="bram" x={90} y={103} s={0.46} step={0.2} left expr="neutral" />
         {/* The red cross: not seen */}
         <circle cx="104" cy="36" r="11" fill={PAL.redShade} transform="translate(0 1.4)" />
         <circle cx="104" cy="36" r="11" fill={PAL.red} />
