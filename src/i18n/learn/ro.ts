@@ -310,7 +310,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "Ți se cere o poză pentru internet: un nu politicos.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Te întreabă de o aplicație nouă: întâi întrebi la departamentul IT.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Te întreabă ce înseamnă un indicator: atenție, și ce indicator e.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Te întreabă ce înseamnă un indicator: atenție, care e pericolul și ce să nu faci.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Te întreabă dacă e toxic: nu ghicești, te uiți.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Ți se spune că e foc: e mic, deci iei extinctorul.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Te întreabă cine stă afară: tu, și sarcina ta.", // nieuw, nalezen // nagelezen AI 28 nov

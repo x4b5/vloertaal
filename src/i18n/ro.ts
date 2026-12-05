@@ -361,7 +361,7 @@ const lang: HelpLanguageSource = {
     remindStoppedAndroid: 'Șterge tu reamintirea din Google Calendar.',
     resetKeeps: 'Lecțiile, cuvintele, zilele la rând și certificatele tale se șterg. Limba și setările tale rămân.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     /* The start screen when a file of the app did not load (src/components/Splash.tsx). */
-    loadFailed: 'Nu s-a încărcat. Este internet?',
+    loadFailed: 'Nu s-a încărcat. Ai internet?',
     retry: 'Încearcă din nou',
     /* The start screen when the app cannot start (src/components/Splash.tsx BootFailed). */
     bootFailed: 'Vloertaal nu poate porni.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -491,7 +491,7 @@ const lang: HelpLanguageSource = {
     sfeer: 'Atmosferă', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerCalm: 'Liniște', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerGame: 'Joc', // nieuw, nalezen // nagelezen AI 28 nov
-    sfeerHint: 'Liniște: nimic nu se mișcă, fără sărbători. Joc: puncte, sunete și multă mișcare.', // nieuw, nalezen // nagelezen AI 28 nov
+    sfeerHint: 'Liniște: nimic nu se mișcă, fără felicitări animate. Joc: puncte, sunete și multă mișcare.', // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupService: "Servicii și pază", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Munca în aer liber", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Creșă și grădiniță", // nieuw, nalezen // nagelezen AI 28 nov

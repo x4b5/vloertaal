@@ -3702,7 +3702,7 @@ const t: CultureTranslation = {
     'c.wastesafety.q': "Elimi kestim. Ne yapmalıyım?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.a': "Yarayı iyice yıka. Ve bana söyle.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety': "Bir torbayı asla sıkma", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesafety.b': "Bir çöp torbasında cam, bıçak ya da iğne olabilir. Bu yüzden bir torbayı asla vücuduna bastırma, asla sıkma ve asla bacağına dayayarak taşıma: onu üstünden, senden uzakta tut. Eldivenlerini giy. Dizlerini bükerek ve sırtın düz kaldır ve bir kutuyu taşıma, it. Bir şey sana battı mı ya da seni kesti mi? Yarayı suyla iyice yıka ve aynı gün amirine söyle.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesafety.b': "Bir çöp torbasında cam, bıçak ya da iğne olabilir. Bu yüzden bir torbayı asla vücuduna bastırma, asla sıkma ve asla bacağına dayayarak taşıma: onu üstünden, senden uzakta tut. Eldivenlerini giy. Dizlerini bükerek ve sırtını düz tutarak kaldır; çöp konteynerini taşıma, it. Bir şey sana battı mı ya da seni kesti mi? Yarayı suyla iyice yıka ve aynı gün amirine söyle.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.p': "Bana bir şey battı.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.s': "Bir torba yırtılıyor. İçinde bir iğne görüyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.o1': "Ona dokunmaz ve bildirirsin.", // nieuw, nalezen // nagelezen AI 28 nov

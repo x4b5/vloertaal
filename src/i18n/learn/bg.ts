@@ -310,7 +310,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "Искат снимка за интернет: учтиво „не“.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Питат за ново приложение: първо питай IT отдела.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Питат какво означава знак: внимание, и какъв е знакът.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Питат какво означава знак: внимание, каква е опасността и какво да не правиш.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Питат дали е отровно: не гадаеш, а проверяваш.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Казват, че има пожар: малък е, затова вземаш пожарогасителя.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Питат кой остава отвън: ти, и задачата ти.", // nieuw, nalezen // nagelezen AI 28 nov

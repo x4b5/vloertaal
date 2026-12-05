@@ -305,7 +305,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "Sawir internetka loogu talagalay ayaa la weydiiyay: maya edeb leh.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Waxaa la weydiiyay app cusub: marka hore weydii waaxda IT-ga.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Waxaa la weydiiyay waxa calaamad ka dhigan tahay: taxaddar, iyo calaamadda ay tahay.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Waxaa la weydiiyay waxa calaamad ka dhigan tahay: taxaddar, khatarta, iyo waxa aan la samaynayn.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Waxaa la weydiiyay in ay sun tahay: lama qiyaaso, waa la eegaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Waxaa la sheegay in dab jiro: waa yar yahay, sidaas darteed qalabka dab-demiska ayaa la keenaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Waxaa la weydiiyay cidda bannaanka ku haraysa: qofka laftiisa, iyo hawshiisa.", // nieuw, nalezen // nagelezen AI 28 nov

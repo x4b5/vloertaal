@@ -254,7 +254,7 @@ const lang: HelpLanguageSource = {
     chorusHint: "Diz ao mesmo tempo que a voz. Nada é gravado.", // nieuw, nalezen // nagelezen AI 28 nov
     chorusAlone: "Agora só tu", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave: "Errar faz parte de aprender. Não te perceberam? Diz mais uma vez.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    speakBrave2: "Sentes nervos? É normal. Diz mesmo assim.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    speakBrave2: "Estás com nervos? É normal. Diz mesmo assim.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     speakBrave3: "Não precisas de dizer na perfeição. Basta tentar.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     reasonTitle: "Porque aprendes neerlandês?", // nieuw, nalezen (AI-correctie 28 nov 2026)
     reasonHint: "Escolhe um ou dois.", // nieuw, nalezen (AI-correctie 28 nov 2026)

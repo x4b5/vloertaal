@@ -310,7 +310,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "Prośba o zdjęcie do internetu: grzeczne nie.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Pytanie o nową aplikację: najpierw zapytaj dział IT.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Pytanie, co oznacza znak: uwaga, i jaki to znak.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Pytanie, co oznacza znak: uwaga, jakie jest zagrożenie i czego nie robić.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Pytanie, czy to toksyczne: nie zgadujesz, tylko sprawdzasz.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Wiadomość o pożarze: jest mały, więc bierzesz gaśnicę.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Pytanie, kto zostaje na zewnątrz: ty i twoje zadanie.", // nieuw, nalezen // nagelezen AI 28 nov

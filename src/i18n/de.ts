@@ -540,7 +540,7 @@ const lang: HelpLanguageSource = {
     speakTurnPrompt: 'Was sagst du?', // nieuw, nalezen // nagelezen AI 28 nov
     speakTurnExample: 'Beispiel', // nieuw, nalezen // nagelezen AI 28 nov
     speakTurnReveal: 'Hör die Antwort', // nieuw, nalezen // nagelezen AI 28 nov
-    sceneTitle: 'Hör zu bei der Arbeit', // nieuw, nalezen // nagelezen AI 28 nov
+    sceneTitle: 'Zuhören bei der Arbeit', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'Es ist laut, wie bei der Arbeit. Hör zu. Dann kommen die Fragen.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'Stell das markierte Wort an den Anfang', // nieuw, nalezen // nagelezen AI 28 nov
     buildPast: 'Fertig! Sag, dass es erledigt ist', // nieuw, nalezen

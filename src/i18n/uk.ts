@@ -226,7 +226,7 @@ const lang: HelpLanguageSource = {
     switchTitle: 'Перейти до Werkregels?', // nieuw, nalezen // nagelezen AI 28 nov
     switchDutch: 'Усе буде нідерландською. Мова підказок вимкнеться.', // nieuw, nalezen // nagelezen AI 28 nov
     switchReview: 'Поки не повернешся, ти повторюєш правила, а не слова.', // nieuw, nalezen // nagelezen AI 28 nov
-    switchKept: 'Твій поступ збережеться. Повернутися можна тут.', // nieuw, nalezen // nagelezen AI 28 nov
+    switchKept: 'Твій прогрес збережеться. Повернутися можна тут.', // nieuw, nalezen // nagelezen AI 28 nov
     switchGo: 'Так, до Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'За розділами',
     inOrder: 'По порядку',
@@ -403,8 +403,8 @@ const lang: HelpLanguageSource = {
     toetsDurfAgain: 'За кілька тижнів ми запитаємо ще раз.', // nieuw, nalezen // nagelezen AI 28 nov
     tempo: 'Темп', // nieuw, nalezen // nagelezen AI 28 nov
     tempoCalm: 'Спокійно', // nieuw, nalezen // nagelezen AI 28 nov
-    tempoNormal: 'Звичайно', // nieuw, nalezen // nagelezen AI 28 nov
-    tempoHint: 'Спокійно — повільно і чітко. Звичайно — як говорять колеги. Вибирай «Звичайно», якщо вже багато розумієш.', // nieuw, nalezen // nagelezen AI 28 nov
+    tempoNormal: 'Нормально', // nieuw, nalezen // nagelezen AI 28 nov
+    tempoHint: 'Спокійно — повільно і чітко. Нормально — як говорять колеги. Вибирай «Нормально», якщо вже багато розумієш.', // nieuw, nalezen // nagelezen AI 28 nov
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: 'Покажи, як справи', // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: 'Ця картка показує твій прогрес. Покажи її вчителю, коучу або керівнику. Вирішуєш ти.', // nieuw, nalezen // nagelezen AI 28 nov

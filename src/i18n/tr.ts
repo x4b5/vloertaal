@@ -376,7 +376,7 @@ const lang: HelpLanguageSource = {
     toetsPartWords: 'Kelimeler', // nieuw, nalezen // nagelezen AI 28 nov
     toetsPartSentences: 'Cümleler', // nieuw, nalezen // nagelezen AI 28 nov
     toetsListenAsk: 'Dinle. Ne anlama geliyor?', // nieuw, nalezen // nagelezen AI 28 nov
-    toetsNotSure: 'Bilmiyor musun? «Bilmiyorum» seçeneğine dokun. Sorun değil.', // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNotSure: 'Bilmiyor musun? “Bilmiyorum” seçeneğine dokun. Sorun değil.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMicKeep: 'Kaydın sadece bu telefonda kalır. Sonra kendini tekrar dinleyebilirsin.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsStartDone: 'İyi bir başlangıç! Bunları zaten biliyorsun.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsEndDone: 'Aferin! Şimdi neler bildiğine bak.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -485,7 +485,7 @@ const lang: HelpLanguageSource = {
     keptNofM: '2 hafta veya daha önceki kelimeler: {m} kelimeden {n} tanesini hâlâ biliyordun.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Fiil 2. sıradadır.', // nieuw, nalezen // nagelezen AI 28 nov
     pastRule: 'Bitti: heb ya da ben 2. yerde, fiil sonda.', // nieuw, nalezen
-    pastRuleBen: 'Ben: gitmek, gelmek ve başlamak (gaan, komen, beginnen) ile, ve başka bir yere gidince.', // nieuw, nalezen
+    pastRuleBen: '“ben” şunlarla kullanılır: gitmek, gelmek ve başlamak (gaan, komen, beginnen), bir de başka bir yere gidince.', // nieuw, nalezen
     playPoints: 'Puan', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Tüm puanların', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ortam', // nieuw, nalezen // nagelezen AI 28 nov
@@ -525,7 +525,7 @@ const lang: HelpLanguageSource = {
     geluktAsk: 'Bunu işte söyledin mi?', // nieuw, nalezen // nagelezen AI 28 nov
     geluktYes: 'Evet, oldu', // nieuw, nalezen // nagelezen AI 28 nov
     geluktNotYet: 'Henüz değil', // nieuw, nalezen // nagelezen AI 28 nov
-    geluktDoneN: 'Aferin! İşte şimdiye kadar {n} cümle başardın.', // nieuw, nalezen // nagelezen AI 28 nov
+    geluktDoneN: 'Aferin! İşte şimdiye kadar {n} cümleyi başarıyla kullandın.', // nieuw, nalezen // nagelezen AI 28 nov
     geluktDoneOne: 'Aferin! İşteki ilk cümlen başarılı oldu.', // nieuw, nalezen // nagelezen AI 28 nov
     geluktWhere: 'Onları Ayarlar’da bulursun.', // nieuw, nalezen // nagelezen AI 28 nov
     geluktTitle: 'İşte başarılı', // nieuw, nalezen // nagelezen AI 28 nov

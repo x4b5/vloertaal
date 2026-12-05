@@ -563,7 +563,7 @@ const lang: HelpLanguageSource = {
     cueLipsRound: 'ቁሩብ ክቡብ', // nieuw, nalezen
     cueLipsWideTight: 'ሰፊሕን ዝተወጠረን', // nieuw, nalezen
     cueLipsWide: 'ሰፊሕ', // nieuw, nalezen
-    cueLipsRelaxed: 'ዝዘሓለ', // nieuw, nalezen
+    cueLipsRelaxed: 'ልሕሉሕ', // nieuw, nalezen
     cueHigh: 'ላዕሊ', // nieuw, nalezen
     cueMid: 'ኣብ ማእከል', // nieuw, nalezen
     cueLow: 'ታሕቲ', // nieuw, nalezen

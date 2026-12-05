@@ -266,7 +266,7 @@ const lang: HelpLanguageSource = {
     reasonJob: "Un trabajo mejor", // nieuw, nalezen // nagelezen AI 28 nov
     reasonHome: "Sentirme en casa en los Países Bajos", // nieuw, nalezen // nagelezen AI 28 nov
     speakMe: 'Yo',
-    speakingPractice: 'Práctica de hablar',
+    speakingPractice: 'Practicar a hablar',
     speakingHint: "Di palabras en voz alta y compara. Nadie más te oye: no se envía nada. Tu primera grabación de una frase se queda en tu teléfono, para comparar más tarde.", // nieuw, nalezen // nagelezen AI 28 nov
     savingOffline: 'Guardando…',
     savedOffline: 'Guardado sin conexión',

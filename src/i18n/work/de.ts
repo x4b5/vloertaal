@@ -971,7 +971,7 @@ const t: CultureTranslation = {
     'c.translate.o1': 'Bitte um eine Erklärung und frag, ob eine App okay ist.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.translate.o2': 'Sag „ja, ja“ und fang an zu arbeiten.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.translate.o3': 'Mach ein Foto und schick es deinen Freunden zum Übersetzen.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
-    'c.translate.w': 'Eine Übersetzungs-App hilft dir, schnell zu verstehen, aber sie kann Fehler machen. Bei Sicherheit ist eine Erklärung von einem Menschen die beste Kontrolle. Arbeitspapiere können vertraulich sein, also teile sie nicht ohne Erlaubnis.',
+    'c.translate.w': 'Eine Übersetzungs-App hilft dir, schnell zu verstehen, aber sie kann Fehler machen. Wenn es um Sicherheit geht, ist die Erklärung von einem Menschen die beste Kontrolle. Arbeitspapiere können vertraulich sein, also teile sie nicht ohne Erlaubnis.',
     'c.understood': 'Prüfe, ob du es verstanden hast',
     'c.understood.b': 'Dein Handy kann Sprache in Text verwandeln (Live-Untertitel): Live Transcribe auf Android, Live-Untertitel auf dem iPhone. Prüfe, welche Sprachen dein Handy kann. Du kannst auch jemanden bitten, es aufzuschreiben, es zu zeigen oder langsam zu sprechen. Frag, ob es eine Anleitung mit Bildern gibt, oder in deiner Sprache. Sag dann zurück, was du verstanden hast: „Dus ik moet eerst …?“ Das ist hier normal, und es verhindert Fehler.',
     'c.understood.p': 'Ich muss also zuerst die Kartons zählen?',
@@ -4418,14 +4418,14 @@ const t: CultureTranslation = {
     's.payparts.3': "Für welchen Zeitraum ist dieser Lohn?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.payparts.q': "Was ist deine Personalnummer?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.payparts.a': "Sie steht oben, neben meinem Namen.", // nieuw, nalezen // nagelezen AI 28 nov
-    'l.latepay': "Lohn zu spät, fehlt oder bar", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.latepay': "Lohn zu spät, unvollständig oder bar", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zwartwerken': "schwarzarbeiten (kein Vertrag, keine Steuer, keine Rechte auf Papier)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.voorschot': "der Vorschuss (ein Teil vom Lohn vor dem Zahltag)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nabetaling': "die Nachzahlung (Geld, das du später bekommst, um deinen Lohn zu korrigieren)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.tekort': "der Fehlbetrag (Geld, das fehlt)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.betaaldag': "der Zahltag", // nieuw, nalezen // nagelezen AI 28 nov
     'w.bankafschrift': "der Kontoauszug (eine Liste mit dem Geld, das rein- und rausgeht)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.latepay.1': "Mein Lohn ist zu spät.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.latepay.1': "Mein Lohn kommt zu spät.", // nieuw, nalezen // nagelezen AI 28 nov
     's.latepay.2': "Ich arbeite nicht schwarz.", // nieuw, nalezen // nagelezen AI 28 nov
     's.latepay.3': "Kann ich einen Vorschuss bekommen?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.latepay.q': "Das fehlende Geld bekommst du nächsten Monat.", // nieuw, nalezen // nagelezen AI 28 nov

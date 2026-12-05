@@ -6,7 +6,7 @@ const t: CultureTranslation = {
     sayAloud: "Mikrofon gerekmez. Sesli söyle, sonra devam et.",
     micRetry: "Mikrofonu tekrar dene",
     micFailed: "Mikrofon çalışmadı. Sesli söyle, sonra devam et.",
-    micRefused: "Uygulama mikrofonunu kullanamıyor. Mikrofonu açabilirsin.", // nieuw, nalezen // nagelezen AI 28 nov
+    micRefused: "Uygulamanın mikrofonunu kullanma izni yok. Mikrofonu açabilirsin.", // nieuw, nalezen // nagelezen AI 28 nov
     micTurnOn: "Mikrofonu aç", // nieuw, nalezen // nagelezen AI 28 nov
     micStepsIos: "Adres çubuğunda “•••” ya da “aA”ya dokun › Web Sitesi Ayarları › Mikrofon › İzin Ver. Ya da: Ayarlar › Uygulamalar › Safari › Mikrofon. Sonra aşağıdaki düğmeye dokun.", // nieuw, nalezen // nagelezen AI 28 nov
     micStepsIosOther: "Web adresinin solundaki simgeye dokun › İzinler › Mikrofon › İzin ver. Ya da: Ayarlar › Uygulamalar › {app} › Mikrofon. Sonra aşağıdaki düğmeye dokun.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -309,7 +309,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "İnternet için bir fotoğraf isteniyor: kibar bir hayır.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Yeni bir uygulama soruluyor: önce bilgi işlem bölümüne sor.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Bir işaretin ne demek olduğu soruluyor: dikkat, bir de hangi işaret olduğu.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Bir işaretin ne demek olduğu soruluyor: dikkat, tehlikenin ne olduğu, bir de ne yapılmaması gerektiği.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Zehirli olup olmadığı soruluyor: tahmin etmiyorsun, bakıyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Yangın olduğu söyleniyor: küçük, bu yüzden söndürücüyü getiriyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Dışarıda kimin kalacağı soruluyor: sen, bir de görevin.", // nieuw, nalezen // nagelezen AI 28 nov

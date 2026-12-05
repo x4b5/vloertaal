@@ -310,7 +310,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "طلب صورة للإنترنت: رفض مهذّب.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "السؤال عن تطبيق جديد: سؤال قسم تقنية المعلومات أولاً.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "السؤال عن معنى لافتة: انتباه، ونوع اللافتة.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "السؤال عن معنى لافتة: انتباه، وما الخطر، وما لا يجوز فعله.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "السؤال هل هي سامّة: لا تخمين، بل بحث عن الجواب.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "خبر عن حريق: إنه صغير، لذلك إحضار الطفاية.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "السؤال عمّن يبقى في الخارج: أنا، والمهمّة.", // nieuw, nalezen // nagelezen AI 28 nov

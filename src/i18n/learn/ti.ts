@@ -310,7 +310,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "ንኢንተርነት ስእሊ ተሓቲቱ: ብትሕትና ኣይፋል።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "ብዛዕባ ሓድሽ ኣፕ ተሓቲቱ: ቅድም ንክፍሊ IT ምሕታት።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "ሰሌዳ እንታይ ማለት ምዃኑ ተሓቲቱ: ጥንቃቐ፡ ኣየናይ ሰሌዳ ምዃኑ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "ሰሌዳ እንታይ ማለት ምዃኑ ተሓቲቱ: ጥንቃቐ፡ እንታይ ሓደጋ ምዃኑ፡ እንታይ ከም ዘይግበር ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "መርዛም ምዃኑ ተሓቲቱ: ምግማት ዘይኮነ፡ ምርኣይ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "ሓዊ ከም ዘሎ ተነጊሩ: ንእሽቶ እዩ፡ ስለዚ መጥፍኢ ሓዊ ምምጻእ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "መን ኣብ ደገ ከም ዝጸንሕ ተሓቲቱ: ኣነ፡ ዕማመይ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov

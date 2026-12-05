@@ -4188,7 +4188,7 @@ const t: CultureTranslation = {
     'c.liftaids.q': "Ma keligaa rogi kartaa marwada?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.a': "Go'a simbiriirixa ayaan ku samayn karaa. Hadda ayaan keenayaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids': "Qalabka u daa qaadista", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.liftaids.b': "Ka hor intaadan isticmaalin wiishka dadka, hubi: batariga ma dab ku jiraa, suunkuna ma cabbirka saxda ah yahay oo ma jeexna? Bareegga ku xir sariirta iyo kursiga taayirada leh. Sariirta keen dhererka sinahaaga, si aadan u foorarsan. Macmiilka u sheeg tallaabo kasta. Qorshaha daryeelka ayaa sheegaya qalabka uu macmiilku u baahan yahay. Qalab ma jaban yahay mise ma maqan yahay? Ha ka dhex shaqayn: soo sheeg, oo saaxiib shaqo ka codso inuu ku caawiyo. Laguma tusin sida qalab u shaqeeyo? Weydii ka hor intaadan bilaabin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.liftaids.b': "Ka hor intaadan isticmaalin wiishka dadka, hubi: batariga ma buuxaa, suunkuna ma cabbirka saxda ah yahay oo ma jeexna? Bareegga ku xir sariirta iyo kursiga taayirada leh. Sariirta keen dhererka sinahaaga, si aadan u foorarsan. Macmiilka u sheeg tallaabo kasta. Qorshaha daryeelka ayaa sheegaya qalabka uu macmiilku u baahan yahay. Qalab ma jaban yahay mise ma maqan yahay? Ha ka dhex shaqayn: soo sheeg, oo saaxiib shaqo ka codso inuu ku caawiyo. Laguma tusin sida qalab u shaqeeyo? Weydii ka hor intaadan bilaabin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.p': "Suunku wuu jaban yahay. Mid kale ayaan keenayaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.s': "Waxaad rabtaa inaad isticmaasho wiishka dadka. Suunku wuxuu leeyahay jeex yar. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.o1': "Qaado suun kale, oo soo sheeg jeexa.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4336,7 +4336,7 @@ const t: CultureTranslation = {
     'c.deductions.o1': "Wax ka weydii: tan lama oggola.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o2': "Waxba: maalin kasta baska ayaad raacdaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Jooji raacista baska, oo lugee.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.deductions.w': "Mushaharka ugu yar waxaa laga jari karaa oo keliya kirada iyo caymiska caafimaadka, oo keliya haa qoraal ah oo adiga kaa timid. Ururka shaqaalaha ama Juridisch Loket ayaa ku caawin kara.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.deductions.w': "Mushaharka ugu yar waxaa laga jari karaa oo keliya kirada iyo caymiska caafimaadka, oo keliya haddii aad qoraal ku oggolaatay. Ururka shaqaalaha ama Juridisch Loket ayaa ku caawin kara.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.agencyhome': "Guriga iyo caawimaadda", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "hoyga (meel lagu noolaado, oo xafiiska shaqo-qoristu diyaariyo)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "qofka guriga la deggan (qof isla guriga ku nool)", // nieuw, nalezen // nagelezen AI 28 nov

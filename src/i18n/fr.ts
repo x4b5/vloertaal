@@ -224,7 +224,7 @@ const lang: HelpLanguageSource = {
     routeRules: 'Je parle déjà néerlandais : seulement les règles du travail', // nieuw, nalezen // nagelezen AI 28 nov
     routeLearnShort: 'Apprendre le néerlandais', // nieuw, nalezen // nagelezen AI 28 nov
     switchTitle: 'Passer à Werkregels ?', // nieuw, nalezen // nagelezen AI 28 nov
-    switchDutch: 'Tout sera en néerlandais. Ta langue d’aide s’arrête.', // nieuw, nalezen // nagelezen AI 28 nov
+    switchDutch: 'Tout sera en néerlandais. Ta langue d’aide est désactivée.', // nieuw, nalezen // nagelezen AI 28 nov
     switchReview: 'Jusqu’à ton retour, tu révises des règles, pas des mots.', // nieuw, nalezen // nagelezen AI 28 nov
     switchKept: 'Ta progression reste enregistrée. Tu peux revenir ici.', // nieuw, nalezen // nagelezen AI 28 nov
     switchGo: 'Oui, aller à Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
@@ -343,7 +343,7 @@ const lang: HelpLanguageSource = {
     chatWhichQuestion: 'Quelle question va avec cette réponse ?',
     reviewWaiting: 'Encore des mots qui attendent : {n}. Ils reviennent dans les prochains jours.',
     factTitle: 'Le savais-tu ?',
-    fact3: { m: 'Tu n’es pas seul : plus de 3 millions d’adultes aux Pays-Bas ont du mal à lire, à calculer ou avec l’ordinateur. Pratiquer aide.', f: 'Tu n’es pas seule : plus de 3 millions d’adultes aux Pays-Bas ont du mal à lire, à calculer ou avec l’ordinateur. Pratiquer aide.', x: 'Tu n’es pas la seule personne dans ce cas : plus de 3 millions d’adultes aux Pays-Bas ont du mal à lire, à calculer ou avec l’ordinateur. Pratiquer aide.' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
+    fact3: { m: 'Tu n’es pas seul : plus de 3 millions d’adultes aux Pays-Bas ont du mal à lire, à calculer ou à utiliser un ordinateur. S’entraîner, ça aide.', f: 'Tu n’es pas seule : plus de 3 millions d’adultes aux Pays-Bas ont du mal à lire, à calculer ou à utiliser un ordinateur. S’entraîner, ça aide.', x: 'Tu n’es pas la seule personne dans ce cas : plus de 3 millions d’adultes aux Pays-Bas ont du mal à lire, à calculer ou à utiliser un ordinateur. S’entraîner, ça aide.' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     fact7: 'Parmi les migrants qui parlent très bien néerlandais, 69 sur 100 ont un travail payé.',
     fact14: 'Beaucoup de bibliothèques ont un Taalhuis : une aide gratuite pour continuer à apprendre le néerlandais.',
     fact30: 'Un peu de pratique chaque jour marche mieux que beaucoup de temps en temps. Ça fait déjà 30 jours que tu le fais !', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
@@ -388,7 +388,7 @@ const lang: HelpLanguageSource = {
     toetsMore: 'Plus qu’avant', // nieuw, nalezen // nagelezen AI 28 nov
     toetsSame: 'À peu près pareil', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMoreAll: 'Au total : tu en sais plus qu’avant.', // nieuw, nalezen // nagelezen AI 28 nov
-    toetsSameAll: 'Au total : à peu près pareil qu’avant.', // nieuw, nalezen // nagelezen AI 28 nov
+    toetsSameAll: 'Au total : à peu près comme avant.', // nieuw, nalezen // nagelezen AI 28 nov
     /* "Durf je dit?" (src/components/Toets.tsx DurfQuestion) */
     toetsDurfIntro: 'D’abord 5 questions sur toi. Il n’y a pas de bonne ou de mauvaise réponse.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsDurfAsk: 'Est-ce que tu oses le faire ?', // nieuw, nalezen // nagelezen AI 28 nov
@@ -484,7 +484,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Maintenant de mémoire : c’était quoi en néerlandais ?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Mots d’il y a 2 semaines ou plus : tu en connaissais encore {n} sur {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Le verbe est en 2e position.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    pastRule: 'Fait : heb ou ben à la place 2, le verbe à la fin.', // nieuw, nalezen
+    pastRule: 'Fait : heb ou ben en 2e position, le verbe à la fin.', // nieuw, nalezen
     pastRuleBen: 'Ben avec aller, venir et commencer (gaan, komen, beginnen), et quand tu vas vers un autre endroit.', // nieuw, nalezen
     playPoints: 'Points', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Tous tes points', // nieuw, nalezen // nagelezen AI 28 nov

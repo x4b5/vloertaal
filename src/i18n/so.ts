@@ -503,7 +503,7 @@ const lang: HelpLanguageSource = {
     sectorFacility: "Adeegyada dhismaha", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGreen: "Beeraha iyo meelaha cagaaran", // nieuw, nalezen // nagelezen AI 28 nov
     playLevel: "Heer", // nieuw, nalezen // nagelezen AI 28 nov
-    playLevel1: "Bilow", // nieuw, nalezen // nagelezen AI 28 nov
+    playLevel1: "Bilaabe", // nieuw, nalezen // nagelezen AI 28 nov
     playLevel2: "Barte", // nieuw, nalezen // nagelezen AI 28 nov
     playLevel3: "Saaxiib shaqo", // nieuw, nalezen // nagelezen AI 28 nov
     playLevel4: "Xirfadle", // nieuw, nalezen // nagelezen AI 28 nov
@@ -561,7 +561,7 @@ const lang: HelpLanguageSource = {
     cueJawOpen: 'aad u furan', // nieuw, nalezen
     cueLipsForward: 'wareegsan, hore u riixan', // nieuw, nalezen
     cueLipsRound: 'xoogaa wareegsan', // nieuw, nalezen
-    cueLipsWideTight: 'ballaaran oo adag', // nieuw, nalezen
+    cueLipsWideTight: 'ballaaran oo giigsan', // nieuw, nalezen
     cueLipsWide: 'ballaaran', // nieuw, nalezen
     cueLipsRelaxed: 'debecsan', // nieuw, nalezen
     cueHigh: 'sare', // nieuw, nalezen

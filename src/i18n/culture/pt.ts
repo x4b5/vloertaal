@@ -128,7 +128,7 @@ const t: CultureTranslation = {
     'c.time.w': 'Avisar cedo deixa a equipa organizar-se. Chegar atrasado sem avisar é visto como muito pior do que o atraso em si.',
     'c.sick': 'Como avisar que estás doente',
     'c.sick.b': 'Liga tu ao teu chefe, antes de o turno começar, a não ser que a tua empresa tenha outra regra. Trabalhas através de uma agência? Avisa também a agência. Não tens de dizer que doença tens. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.',
-    'c.sick.p': 'Estou doente. Hoje não posso vir trabalhar.',
+    'c.sick.p': 'Estou doente. Hoje não posso ir trabalhar.',
     'c.sick.s': 'Acordas com febre. O teu turno começa às 7:00. O que fazes?',
     'c.sick.o1': 'Ligas ao teu chefe antes das 7:00.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.sick.o2': 'Pedes a um colega que diga ao chefe mais tarde.',

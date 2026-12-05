@@ -3420,7 +3420,7 @@ const t: CultureTranslation = {
     'c.firstaid.q': "Gdzie jest AED?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.a': "Przy wejściu, obok windy.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid': "Zadzwoń pod 112, zacznij resuscytację, przynieś AED", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.b': "Ktoś upada i nie reaguje? Od razu zadzwoń pod 112 albo poproś kogoś, żeby zadzwonił. Sprawdź, czy ta osoba normalnie oddycha. Jeśli nie: zacznij resuscytację i poproś kogoś, żeby przyniósł AED. AED mówi i wyjaśnia ci, co robić, więc nie możesz zrobić nic źle. Nie przerywaj, aż przejmie karetka. Masz kurs pierwszej pomocy? Powiedz o tym kolegom, żeby wiedzieli, kogo wołać.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.firstaid.b': "Ktoś upada i nie reaguje? Od razu zadzwoń pod 112 albo poproś kogoś, żeby zadzwonił. Sprawdź, czy ta osoba normalnie oddycha. Jeśli nie: zacznij resuscytację i poproś kogoś, żeby przyniósł AED. AED mówi i wyjaśnia ci, co robić, więc nie możesz zrobić nic źle. Nie przerywaj, dopóki ratownicy nie przejmą akcji. Masz kurs pierwszej pomocy? Powiedz o tym kolegom, żeby wiedzieli, kogo wołać.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.p': "Zadzwoń pod 112 i przynieś AED.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.s': "W holu upada mężczyzna. Nie rusza się i nie oddycha. Co robisz?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.o1': "Dzwonisz pod 112 i zaczynasz resuscytację.", // nieuw, nalezen // nagelezen AI 28 nov

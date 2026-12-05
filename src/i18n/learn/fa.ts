@@ -309,7 +309,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "برای اینترنت عکس خواسته‌اند: یک «نه» مؤدبانه.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "دربارهٔ یک اپ جدید پرسیده‌اند: اول از بخش IT بپرس.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "پرسیده‌اند یک تابلو یعنی چه: مواظب باش، و کدام تابلو است.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "پرسیده‌اند یک تابلو یعنی چه: مواظب باش، خطر چیست، و چه کاری نباید کرد.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "پرسیده‌اند سمی است یا نه: حدس نمی‌زنی، نگاه می‌کنی.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "گفته‌اند آتش گرفته: کوچک است، پس کپسول را می‌آوری.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "پرسیده‌اند چه کسی بیرون می‌ماند: تو، و وظیفه‌ات.", // nieuw, nalezen // nagelezen AI 28 nov

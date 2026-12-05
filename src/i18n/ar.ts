@@ -253,11 +253,11 @@ const lang: HelpLanguageSource = {
     sayTogether: { m: "قلها معاً", f: "قوليها معاً", x: "النطق معاً" }, // nieuw, nalezen // nagelezen AI 28 nov
     chorusHint: { m: "قلها في نفس الوقت مع الصوت. لا يُسجَّل أي شيء.", f: "قوليها في نفس الوقت مع الصوت. لا يُسجَّل أي شيء.", x: "النطق في نفس الوقت مع الصوت. لا يُسجَّل أي شيء." }, // nieuw, nalezen // nagelezen AI 28 nov
     chorusAlone: "الآن وحدك", // nieuw, nalezen // nagelezen AI 28 nov
-    speakBrave: "الأخطاء جزء من التعلّم. لم يفهموك؟ قلها مرة أخرى.", // nieuw, nalezen // nagelezen AI 28 nov
-    speakBrave2: "متوتر؟ هذا طبيعي. قلها على أي حال.", // nieuw, nalezen // nagelezen AI 28 nov
+    speakBrave: { m: "الأخطاء جزء من التعلّم. لم يفهموك؟ قلها مرة أخرى.", f: "الأخطاء جزء من التعلّم. لم يفهموكِ؟ قوليها مرة أخرى.", x: "الأخطاء جزء من التعلّم. لم يُفهَم الكلام؟ مرة أخرى إذن." }, // nieuw, nalezen // nagelezen AI 28 nov
+    speakBrave2: { m: "متوتر؟ هذا طبيعي. قلها على أي حال.", f: "متوترة؟ هذا طبيعي. قوليها على أي حال.", x: "التوتر أمر طبيعي. المهم النطق بها." }, // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "ليس من الضروري أن تكون الجملة مثالية. المهم المحاولة.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonTitle: "لماذا تتعلّم الهولندية؟", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "اختر واحدًا أو اثنين.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonTitle: { m: "لماذا تتعلّم الهولندية؟", f: "لماذا تتعلّمين الهولندية؟", x: "لماذا تعلّم الهولندية؟" }, // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: { m: "اختر واحدًا أو اثنين.", f: "اختاري واحدًا أو اثنين.", x: "اختيار واحد أو اثنين." }, // nieuw, nalezen // nagelezen AI 28 nov
     reasonDone: "تم", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "أن أقوم بعملي جيدًا", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "أطفالي", // nieuw, nalezen // nagelezen AI 28 nov
@@ -327,7 +327,7 @@ const lang: HelpLanguageSource = {
     bramRested: 'أمس كان يوم راحتك. سلسلتك مستمرة.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     bramDueN: 'كلمات للمراجعة اليوم: {n}',
     bramDueOne: 'كلمة للمراجعة اليوم: {n}',
-    bramDayN: 'اليوم {n} على التوالي.',
+    bramDayN: 'هذا هو اليوم {n} على التوالي.',
     bramDone: { m: 'انتهيت لهذا اليوم. أراك غداً.', f: 'انتهيتِ لهذا اليوم. أراكِ غداً.', x: 'انتهى درس اليوم. أراك غداً.' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     bramPerfect: { m: 'جيد جداً. أنت تعرف هذه الكلمات.', f: 'جيد جداً. أنتِ تعرفين هذه الكلمات.', x: 'جيد جداً. هذه الكلمات صارت معروفة لديك.' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     bramGood: 'عمل جيد. خطوة بخطوة.',
@@ -547,7 +547,7 @@ const lang: HelpLanguageSource = {
     bridgeText: { m: 'أنت تعرف الآن الكثير من الهولندية. هل تريد أن تتعلم قواعد العمل أيضاً؟ عندها يكون كل شيء بالهولندية.', f: 'أنتِ تعرفين الآن الكثير من الهولندية. هل تريدين أن تتعلمي قواعد العمل أيضاً؟ عندها يكون كل شيء بالهولندية.', x: 'هناك الآن معرفة جيدة بالهولندية. ما رأيك في تعلّم قواعد العمل أيضاً؟ عندها يكون كل شيء بالهولندية.' }, // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: { m: 'نعم، أرني', f: 'نعم، أريني', x: 'نعم، لنرَ ذلك' }, // nieuw, nalezen // nagelezen AI 28 nov
     klankTitle: 'كيف يُقال؟', // nieuw, nalezen // nagelezen AI 28 nov
-    klankHint: 'لكل صوت: كيف يصنعه الفم.', // nieuw, nalezen // nagelezen AI 28 nov
+    klankHint: { m: 'اضغط على صوت. وانظر كيف يصنعه فمك.', f: 'اضغطي على صوت. وانظري كيف يصنعه فمك.', x: 'الضغط على صوت يُظهر كيف يصنعه الفم.' }, // nieuw, nalezen // nagelezen AI 28 nov
     klankSpeed: 'السرعة', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'الكلمة، صوتًا بصوت', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'صوت', // nieuw, nalezen // nagelezen AI 28 nov

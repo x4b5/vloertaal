@@ -308,7 +308,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "Te piden una foto para internet: un no educado.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Te preguntan por una app nueva: primero pregunta al departamento de informática.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Te preguntan qué significa una señal: cuidado, y qué señal es.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Te preguntan qué significa una señal: cuidado, cuál es el peligro y qué no hay que hacer.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Te preguntan si es tóxico: no adivinas, lo buscas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Te dicen que hay fuego: es pequeño, así que vas a por el extintor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Te preguntan quién se queda fuera: tú, y tu tarea.", // nieuw, nalezen // nagelezen AI 28 nov

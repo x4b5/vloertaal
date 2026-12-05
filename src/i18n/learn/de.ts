@@ -309,7 +309,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "Um ein Foto für das Internet gebeten: ein höfliches Nein.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Nach einer neuen App gefragt: zuerst die IT-Abteilung fragen.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Gefragt, was ein Schild bedeutet: Vorsicht, und welches Schild es ist.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Gefragt, was ein Schild bedeutet: Vorsicht, welche Gefahr es gibt und was man nicht tun darf.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Gefragt, ob es giftig ist: nicht raten, sondern nachschauen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Gesagt, dass es brennt: Es ist klein, also den Feuerlöscher holen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Gefragt, wer draußen bleibt: du, und deine Aufgabe.", // nieuw, nalezen (AI-correctie 28 nov 2026)

@@ -3419,7 +3419,7 @@ const t: CultureTranslation = {
     'c.firstaid.q': "Къде е дефибрилаторът?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.a': "На входа, до асансьора.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid': "Обади се на 112, започни реанимация, донеси дефибрилатора", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.b': "Някой пада и не реагира? Веднага се обади на 112 или накарай някой друг да се обади. Провери дали човекът диша нормално. Ако не: започни реанимация и накарай някого да донесе дефибрилатора. Дефибрилаторът говори и ти казва какво да правиш; не можеш да сбъркаш. Продължавай, докато линейката поеме. Имаш ли курс по първа помощ? Кажи на колегите си, за да знаят кого да повикат.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.firstaid.b': "Някой пада и не реагира? Веднага се обади на 112 или накарай някой друг да се обади. Провери дали човекът диша нормално. Ако не: започни реанимация и накарай някого да донесе дефибрилатора. Дефибрилаторът говори и ти казва какво да правиш; не можеш да сбъркаш. Продължавай, докато екипът на линейката не поеме. Имаш ли курс по първа помощ? Кажи на колегите си, за да знаят кого да повикат.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.p': "Обади се на 112 и донеси дефибрилатора.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.s': "Мъж пада във фоайето. Не се движи и не диша. Какво правиш?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.o1': "Обаждаш се на 112 и започваш реанимация.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4844,7 +4844,7 @@ const t: CultureTranslation = {
     'w.blusdeken': "противопожарното одеяло", // nieuw, nalezen // nagelezen AI 28 nov
     'w.openvuur': "откритият огън (пламък, например от запалка или газова горелка)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.brandslang': "пожарният маркуч (на макара в стената)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.firefight.1': "Никога не хвърляй вода върху горящо олио.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.firefight.1': "Никога не лей вода върху горящо олио.", // nieuw, nalezen // nagelezen AI 28 nov
     's.firefight.2': "Само малък пожар гасиш самостоятелно.", // nieuw, nalezen // nagelezen AI 28 nov
     's.firefight.3': "Сложи противопожарното одеяло върху тигана.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.q': "В кошчето има пожар!", // nieuw, nalezen // nagelezen AI 28 nov

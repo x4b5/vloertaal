@@ -101,7 +101,7 @@ const t: CultureTranslation = {
     'c.nearmiss.o1': "Räum das Kabel weg und sag es deinem Vorgesetzten.", // nieuw, nalezen
     'c.nearmiss.o2': "Lach mit ihm: Niemand wurde verletzt.", // nieuw, nalezen
     'c.nearmiss.o3': "Sag dem Chef, dass dein Kollege nicht aufpasst.", // nieuw, nalezen
-    'c.nearmiss.w': "Beim nächsten Mal kann jemand wirklich hinfallen. Die Meldung geht um das Kabel, nicht um deinen Kollegen: damit die Firma es sicher machen kann.", // nieuw, nalezen
+    'c.nearmiss.w': "Beim nächsten Mal kann jemand wirklich hinfallen. In der Meldung geht es um das Kabel, nicht um deinen Kollegen: damit die Firma es sicher machen kann.", // nieuw, nalezen
     'c.direct': 'Direkt ist nicht unhöflich',
     'c.direct.b': 'Niederländische Kollegen sagen Dinge oft sehr direkt, zum Beispiel „Dat is fout“ oder „Doe het zo“. Meistens meinen sie es nicht unhöflich. Du darfst auch direkt sein, solange du freundlich bleibst.',
     'c.direct.p': 'Okay, wie muss es dann gemacht werden?',

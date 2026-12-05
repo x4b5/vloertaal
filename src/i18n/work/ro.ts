@@ -3419,7 +3419,7 @@ const t: CultureTranslation = {
     'c.firstaid.q': "Unde e defibrilatorul?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.a': "La intrare, lângă lift.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid': "Sună la 112, începe resuscitarea, adu defibrilatorul", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.b': "Cineva cade și nu reacționează? Sună imediat la 112 sau roagă pe altcineva să sune. Verifică dacă persoana respiră normal. Dacă nu: începe resuscitarea și roagă pe cineva să aducă defibrilatorul. Defibrilatorul vorbește și îți spune ce să faci; nu poți greși. Continuă până preia ambulanța. Ai făcut un curs de prim ajutor? Spune-le colegilor, ca să știe pe cine să cheme.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.firstaid.b': "Cineva cade și nu reacționează? Sună imediat la 112 sau roagă pe altcineva să sune. Verifică dacă persoana respiră normal. Dacă nu: începe resuscitarea și roagă pe cineva să aducă defibrilatorul. Defibrilatorul vorbește și îți spune ce să faci; nu poți greși. Continuă până preiau cei de pe ambulanță. Ai făcut un curs de prim ajutor? Spune-le colegilor, ca să știe pe cine să cheme.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.p': "Sună la 112 și adu defibrilatorul.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.s': "Un bărbat cade în hol. Nu se mișcă și nu respiră. Ce faci?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.o1': "Suni la 112 și începi resuscitarea.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4195,7 +4195,7 @@ const t: CultureTranslation = {
     'c.liftaids.o1': "Iei alt ham și anunți ruptura.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.o2': "Îl folosești: ruptura e foarte mică.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.o3': "Faci un nod la ham.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.liftaids.w': "O ruptură mică se poate mări sub greutatea unei persoane. O cădere din lift îl poate răni grav pe client.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.liftaids.w': "O ruptură mică se poate mări sub greutatea unei persoane. O cădere din liftul pentru pacienți îl poate răni grav pe client.", // nieuw, nalezen // nagelezen AI 28 nov
     'u.shopfloor': "Casa, stocul și închiderea", // nieuw, nalezen // nagelezen AI 28 nov
     'l.returns': "Retururi și casa", // nieuw, nalezen // nagelezen AI 28 nov
     'w.terugbrengen': "a returna (un produs la magazin)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4820,7 +4820,7 @@ const t: CultureTranslation = {
     'w.pijl': "săgeata (pe un indicator verde arată drumul spre ieșire)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.alleenpersoneel': "doar pentru personal (un anunț pe o ușă: intră doar oamenii care lucrează aici)", // gewijzigd 29 nov (vloerwoorden), nalezen
     'w.pictogram': "pictograma (un desen simplu care spune ceva fără cuvinte)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.1': "Un indicator rotund roșu înseamnă: asta nu ai voie.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.safetysigns.1': "Un indicator rotund roșu înseamnă: asta e interzis.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Un indicator albastru spune ce trebuie să faci.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.3': "Urmează săgețile verzi până la ieșirea de urgență.", // gewijzigd 29 nov (vloerwoorden), nalezen
     'c.safetysigns.q': "Ce înseamnă indicatorul ăsta galben?", // nieuw, nalezen // nagelezen AI 28 nov

@@ -309,7 +309,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "برای انترنت عکس خواسته‌اند: یک «نی» با احترام.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "دربارهٔ یک اپ نو پرسیده شد: اول از بخش IT بپرسید.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "پرسیده شد که یک تابلو چه معنی دارد: هوش کنید، و کدام تابلو است.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "پرسیده شد که یک تابلو چه معنی دارد: هوش کنید، خطر چیست، و چه کاری نباید کرد.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "پرسیده شد که زهری است یا نی: حدس نمی‌زنید، نگاه می‌کنید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.firefight.a.why': "گفته شد که آتش است: کوچک است، پس کپسول را می‌آورید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.permitwork.a.why': "پرسیده شد که کی بیرون می‌ماند: خود تان، و وظیفهٔ تان.", // nieuw, nalezen (AI-correctie 28 nov 2026)
