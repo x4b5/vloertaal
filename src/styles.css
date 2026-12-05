@@ -4114,7 +4114,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 .keep3-page .keep3-center .bi { align-items: center; }
 .keep3-btn-gloss { order: 1; font-size: 1.1rem; font-weight: 600; }
 .keep3-btn-gloss .bi-help { --help-size: 0.78em; font-weight: 500; }
-.keep3-btn-nl { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.85; }
+.keep3-btn-nl { order: 2; font-size: 0.8rem; font-weight: 500; }
 .keep3-time {
   flex: none; font-family: var(--stencil); font-weight: 600; font-size: 1.6rem; line-height: 1;
   font-variant-numeric: tabular-nums; unicode-bidi: isolate;
