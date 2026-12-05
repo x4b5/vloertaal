@@ -551,6 +551,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'سرعت', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'کلمه، آواز به آواز', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'صدا', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'دهن', // nieuw, nalezen
+    cueLips: 'لب\u200cها', // nieuw, nalezen
+    cueTongue: 'زبان', // nieuw, nalezen
+    cueLength: 'مدت', // nieuw, nalezen
+    cueJawClosed: 'تقریباً بسته', // nieuw, nalezen
+    cueJawHalf: 'نیمه\u200cباز', // nieuw, nalezen
+    cueJawOpen: 'کاملاً باز', // nieuw, nalezen
+    cueLipsForward: 'گرد، به پیش', // nieuw, nalezen
+    cueLipsRound: 'کمی گرد', // nieuw, nalezen
+    cueLipsWideTight: 'کشیده و سخت', // nieuw, nalezen
+    cueLipsWide: 'کشیده', // nieuw, nalezen
+    cueLipsRelaxed: 'آرام', // nieuw, nalezen
+    cueHigh: 'بالا', // nieuw, nalezen
+    cueMid: 'در وسط', // nieuw, nalezen
+    cueLow: 'پایین', // nieuw, nalezen
+    cueFront: 'پیش', // nieuw, nalezen
+    cueBack: 'عقب', // nieuw, nalezen
+    cueShort: 'کوتاه', // nieuw, nalezen
+    cueLong: 'دراز', // nieuw, nalezen
     commLabel: "ارتباط", // nieuw, nalezen // nagelezen AI 28 nov
   },
   gloss: {

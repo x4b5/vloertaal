@@ -552,6 +552,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'ቅልጣፈ', // nieuw, nalezen (AI-correctie 28 nov 2026)
     klankScrub: 'ቃል፡ ድምጺ ብድምጺ', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'ድምጺ', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'ኣፍ', // nieuw, nalezen
+    cueLips: 'ከናፍር', // nieuw, nalezen
+    cueTongue: 'መልሓስ', // nieuw, nalezen
+    cueLength: 'ንውሓት', // nieuw, nalezen
+    cueJawClosed: 'ዳርጋ ዕጹው', // nieuw, nalezen
+    cueJawHalf: 'ፍርቂ ክፉት', // nieuw, nalezen
+    cueJawOpen: 'ብዙሕ ክፉት', // nieuw, nalezen
+    cueLipsForward: 'ክቡብ፡ ናብ ቅድሚት', // nieuw, nalezen
+    cueLipsRound: 'ቁሩብ ክቡብ', // nieuw, nalezen
+    cueLipsWideTight: 'ሰፊሕን ዝተወጠረን', // nieuw, nalezen
+    cueLipsWide: 'ሰፊሕ', // nieuw, nalezen
+    cueLipsRelaxed: 'ዝዘሓለ', // nieuw, nalezen
+    cueHigh: 'ላዕሊ', // nieuw, nalezen
+    cueMid: 'ኣብ ማእከል', // nieuw, nalezen
+    cueLow: 'ታሕቲ', // nieuw, nalezen
+    cueFront: 'ኣብ ቅድሚት', // nieuw, nalezen
+    cueBack: 'ኣብ ድሕሪት', // nieuw, nalezen
+    cueShort: 'ሓጺር', // nieuw, nalezen
+    cueLong: 'ነዊሕ', // nieuw, nalezen
     commLabel: "ምዝርራብ", // nieuw, nalezen // nagelezen AI 28 nov
   },
   gloss: {

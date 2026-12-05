@@ -552,6 +552,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'Viteză', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'Cuvântul, sunet cu sunet', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'Sunet', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'Gura', // nieuw, nalezen
+    cueLips: 'Buzele', // nieuw, nalezen
+    cueTongue: 'Limba', // nieuw, nalezen
+    cueLength: 'Durata', // nieuw, nalezen
+    cueJawClosed: 'aproape închisă', // nieuw, nalezen
+    cueJawHalf: 'pe jumătate deschisă', // nieuw, nalezen
+    cueJawOpen: 'larg deschisă', // nieuw, nalezen
+    cueLipsForward: 'rotunde, înainte', // nieuw, nalezen
+    cueLipsRound: 'puțin rotunde', // nieuw, nalezen
+    cueLipsWideTight: 'late și încordate', // nieuw, nalezen
+    cueLipsWide: 'late', // nieuw, nalezen
+    cueLipsRelaxed: 'relaxate', // nieuw, nalezen
+    cueHigh: 'sus', // nieuw, nalezen
+    cueMid: 'la mijloc', // nieuw, nalezen
+    cueLow: 'jos', // nieuw, nalezen
+    cueFront: 'în față', // nieuw, nalezen
+    cueBack: 'în spate', // nieuw, nalezen
+    cueShort: 'scurt', // nieuw, nalezen
+    cueLong: 'lung', // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)

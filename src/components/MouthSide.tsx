@@ -74,7 +74,15 @@ export function tonguePoints(p: MouthPose): { tip: P; hump: P } {
   return { tip, hump };
 }
 
-export function MouthSide({ pose, size = 180, className }: { pose: MouthPose; size?: number; className?: string }) {
+/** The blue of the card's marks (the speaker button's), for the dot on the tongue and the lips' arrow. */
+const MARK = '#2a6496';
+
+/**
+ * `mark` (the card at rest, not while it moves): a dot on the tongue's highest point, the place
+ * the tile "Tongue" names (src/components/KlankCues.tsx), and an arrow in front of lips that are
+ * pushed forward (oe, uu, oo).
+ */
+export function MouthSide({ pose, size = 180, className, mark = false }: { pose: MouthPose; size?: number; className?: string; mark?: boolean }) {
   const id = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const g = sideGeometry(pose);
   const { jaw } = g;
@@ -150,6 +158,14 @@ export function MouthSide({ pose, size = 180, className }: { pose: MouthPose; si
         <path d={upper} fill={LIP_UP} />
         {/* The nose's lower edge, as on the front view. */}
         <path d="M9.5 35.5Q15 37 19 36.4" fill="none" stroke={SKIN_SHADE} strokeWidth="1.6" strokeLinecap="round" />
+        {mark && (
+          <>
+            <circle cx={r(hump.x)} cy={r(hump.y + 2)} r="4.2" fill="#fff" stroke={MARK} strokeWidth="2.2" />
+            {g.fwd >= 0.4 && (
+              <path d={`M${r(g.upFront - 1)} 53.5H${r(g.upFront - 9)}M${r(g.upFront - 6)} 50.5L${r(g.upFront - 9.5)} 53.5L${r(g.upFront - 6)} 56.5`} fill="none" stroke={MARK} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+            )}
+          </>
+        )}
       </g>
     </svg>
   );

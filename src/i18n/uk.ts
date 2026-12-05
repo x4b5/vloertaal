@@ -552,6 +552,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'Швидкість', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'Слово, звук за звуком', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'Звук', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'Рот', // nieuw, nalezen
+    cueLips: 'Губи', // nieuw, nalezen
+    cueTongue: 'Язик', // nieuw, nalezen
+    cueLength: 'Тривалість', // nieuw, nalezen
+    cueJawClosed: 'майже закритий', // nieuw, nalezen
+    cueJawHalf: 'напіввідкритий', // nieuw, nalezen
+    cueJawOpen: 'широко відкритий', // nieuw, nalezen
+    cueLipsForward: 'круглі, вперед', // nieuw, nalezen
+    cueLipsRound: 'трохи круглі', // nieuw, nalezen
+    cueLipsWideTight: 'широкі й напружені', // nieuw, nalezen
+    cueLipsWide: 'широкі', // nieuw, nalezen
+    cueLipsRelaxed: 'розслаблені', // nieuw, nalezen
+    cueHigh: 'високо', // nieuw, nalezen
+    cueMid: 'посередині', // nieuw, nalezen
+    cueLow: 'низько', // nieuw, nalezen
+    cueFront: 'спереду', // nieuw, nalezen
+    cueBack: 'ззаду', // nieuw, nalezen
+    cueShort: 'коротко', // nieuw, nalezen
+    cueLong: 'довго', // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)

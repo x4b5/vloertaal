@@ -29,6 +29,19 @@
 .klank-arrow { font-size: 1.6rem; font-weight: 600; }
 [dir='rtl'] .klank-arrow { transform: scaleX(-1); }
 
+/* The four tiles under the mouths (KlankCues.tsx): two by two, a pictogram and a heading with its value. */
+.klank-cues { list-style: none; margin: 0; padding: 0; width: 100%; max-width: 26rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.klank-cue { display: flex; align-items: center; gap: 7px; padding: 6px 6px 6px 5px; border-radius: 12px; background: var(--concrete); border: 1.5px solid var(--line); min-width: 0; }
+.klank-cue > svg { flex: none; width: 36px; height: 36px; }
+.klank-cue-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; text-align: start; }
+.klank-cue-head { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+.klank-cue-value { font-size: 0.9rem; font-weight: 600; color: var(--ink); overflow-wrap: break-word; hyphens: auto; }
+/* In a lesson (compact): smaller pictograms and no headings, so the card and Continue fit a small phone. */
+.klank-compact .klank-cues { gap: 6px; }
+.klank-compact .klank-cue { padding: 4px 6px 4px 4px; gap: 6px; border-radius: 10px; }
+.klank-compact .klank-cue > svg { width: 30px; height: 30px; }
+.klank-compact .klank-cue-head { display: none; }
+.klank-compact .klank-cue-value { font-size: 0.85rem; }
 .klank-how { margin: 0; max-width: 24rem; text-align: center; font-size: var(--fs-answer); line-height: 1.4; }
 .klank-how .bi-en { font-weight: 600; }
 

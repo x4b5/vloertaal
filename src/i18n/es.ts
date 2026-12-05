@@ -552,6 +552,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'Velocidad', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'La palabra, sonido a sonido', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'Sonido', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'Boca', // nieuw, nalezen
+    cueLips: 'Labios', // nieuw, nalezen
+    cueTongue: 'Lengua', // nieuw, nalezen
+    cueLength: 'Duración', // nieuw, nalezen
+    cueJawClosed: 'casi cerrada', // nieuw, nalezen
+    cueJawHalf: 'medio abierta', // nieuw, nalezen
+    cueJawOpen: 'muy abierta', // nieuw, nalezen
+    cueLipsForward: 'redondos, hacia delante', // nieuw, nalezen
+    cueLipsRound: 'un poco redondos', // nieuw, nalezen
+    cueLipsWideTight: 'anchos y tensos', // nieuw, nalezen
+    cueLipsWide: 'anchos', // nieuw, nalezen
+    cueLipsRelaxed: 'relajados', // nieuw, nalezen
+    cueHigh: 'arriba', // nieuw, nalezen
+    cueMid: 'en el medio', // nieuw, nalezen
+    cueLow: 'abajo', // nieuw, nalezen
+    cueFront: 'delante', // nieuw, nalezen
+    cueBack: 'detrás', // nieuw, nalezen
+    cueShort: 'corto', // nieuw, nalezen
+    cueLong: 'largo', // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)

@@ -551,6 +551,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'السرعة', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'الكلمة، صوتًا بصوت', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'صوت', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'الفم', // nieuw, nalezen
+    cueLips: 'الشفتان', // nieuw, nalezen
+    cueTongue: 'اللسان', // nieuw, nalezen
+    cueLength: 'المدة', // nieuw, nalezen
+    cueJawClosed: 'شبه مغلق', // nieuw, nalezen
+    cueJawHalf: 'نصف مفتوح', // nieuw, nalezen
+    cueJawOpen: 'مفتوح على اتساعه', // nieuw, nalezen
+    cueLipsForward: 'مستديرتان، إلى الأمام', // nieuw, nalezen
+    cueLipsRound: 'مستديرتان قليلًا', // nieuw, nalezen
+    cueLipsWideTight: 'ممدودتان ومشدودتان', // nieuw, nalezen
+    cueLipsWide: 'ممدودتان', // nieuw, nalezen
+    cueLipsRelaxed: 'مرتخيتان', // nieuw, nalezen
+    cueHigh: 'عالٍ', // nieuw, nalezen
+    cueMid: 'في الوسط', // nieuw, nalezen
+    cueLow: 'منخفض', // nieuw, nalezen
+    cueFront: 'في الأمام', // nieuw, nalezen
+    cueBack: 'في الخلف', // nieuw, nalezen
+    cueShort: 'قصير', // nieuw, nalezen
+    cueLong: 'طويل', // nieuw, nalezen
     commLabel: "التواصل", // nieuw, nalezen // nagelezen AI 28 nov
   },
   gloss: {

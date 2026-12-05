@@ -552,6 +552,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: "Xawaaraha", // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: "Erayga, cod cod", // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: "Cod", // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'Afka', // nieuw, nalezen
+    cueLips: 'Bushimaha', // nieuw, nalezen
+    cueTongue: 'Carrabka', // nieuw, nalezen
+    cueLength: 'Dhererka', // nieuw, nalezen
+    cueJawClosed: 'ku dhowaad xiran', // nieuw, nalezen
+    cueJawHalf: 'badh furan', // nieuw, nalezen
+    cueJawOpen: 'aad u furan', // nieuw, nalezen
+    cueLipsForward: 'wareegsan, hore u riixan', // nieuw, nalezen
+    cueLipsRound: 'xoogaa wareegsan', // nieuw, nalezen
+    cueLipsWideTight: 'ballaaran oo adag', // nieuw, nalezen
+    cueLipsWide: 'ballaaran', // nieuw, nalezen
+    cueLipsRelaxed: 'debecsan', // nieuw, nalezen
+    cueHigh: 'sare', // nieuw, nalezen
+    cueMid: 'dhexda', // nieuw, nalezen
+    cueLow: 'hoose', // nieuw, nalezen
+    cueFront: 'hore', // nieuw, nalezen
+    cueBack: 'gadaal', // nieuw, nalezen
+    cueShort: 'gaaban', // nieuw, nalezen
+    cueLong: 'dheer', // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)

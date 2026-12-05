@@ -552,6 +552,25 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'Hız', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'Kelime, ses ses', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'Ses', // nieuw, nalezen // nagelezen AI 28 nov
+    cueMouth: 'Ağız', // nieuw, nalezen
+    cueLips: 'Dudaklar', // nieuw, nalezen
+    cueTongue: 'Dil', // nieuw, nalezen
+    cueLength: 'Süre', // nieuw, nalezen
+    cueJawClosed: 'neredeyse kapalı', // nieuw, nalezen
+    cueJawHalf: 'yarı açık', // nieuw, nalezen
+    cueJawOpen: 'tam açık', // nieuw, nalezen
+    cueLipsForward: 'yuvarlak, öne doğru', // nieuw, nalezen
+    cueLipsRound: 'biraz yuvarlak', // nieuw, nalezen
+    cueLipsWideTight: 'geniş ve gergin', // nieuw, nalezen
+    cueLipsWide: 'geniş', // nieuw, nalezen
+    cueLipsRelaxed: 'gevşek', // nieuw, nalezen
+    cueHigh: 'yukarıda', // nieuw, nalezen
+    cueMid: 'ortada', // nieuw, nalezen
+    cueLow: 'aşağıda', // nieuw, nalezen
+    cueFront: 'önde', // nieuw, nalezen
+    cueBack: 'arkada', // nieuw, nalezen
+    cueShort: 'kısa', // nieuw, nalezen
+    cueLong: 'uzun', // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
