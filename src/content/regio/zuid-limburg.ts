@@ -283,9 +283,11 @@ export const zlSocialMap: SocialMapEntry[] = [
     id: 'rg.zl.k.keurmerk', category: 'uitzend', emoji: '🏢',
     name: 'Een uitzendbureau met een keurmerk',
     // 14-11: "Voor werk betaal je nooit" stood here: a claim about a right, on none of the three sites, so it
-    //   is out. SNA and ABU are confirmed on their own sites; what an NBBU membership checks is not yet.
+    //   is out. SNA and ABU are confirmed on their own sites. 5-12: nbbu.nl/word-lid (own site): NBBU members
+    //   are inspected for the SNA-keurmerk (NEN 4400-1 and -2); its home page: members "beschikken over de
+    //   keurmerken die voor hun dienstverlening verplicht zijn". normeringarbeid.nl: the public SNA register.
     when: 'Kies een bureau met een keurmerk: SNA, of lid van ABU of NBBU.',
-    url: 'https://www.normeringarbeid.nl', area: ['all'], checked: C, source: 'other',
+    url: 'https://www.normeringarbeid.nl', area: ['all'], checked: '2026-12-05', source: 'official',
   },
   // ---- Buurt en welzijn ----
   {
