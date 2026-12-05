@@ -201,9 +201,8 @@ export default {
       <rect x="25.5" y="35" width="8" height="10" rx="2.5" fill={PAL.mist} />
       <rect x="82.5" y="35" width="8" height="10" rx="2.5" fill={PAL.steel} />
       <Shine d="M36 43L37.6 62" width={3.4} opacity={0.6} />
-      {/* The hand gripping it at its side, the thumb over the front */}
-      <Hand pose="hold" x={88} y={84} rotate={-6} scale={0.95} skin={SKIN.amina} sleeve={[PAL.navy, PAL.navyShade]} mirror />
-      <rect x="64" y="50" width="20" height="8" rx="3.8" fill={SKIN.amina[0]} transform="rotate(-14 74 54)" />
+      {/* The hand round its side, the fingers over the front (the hold pose, 5 December 2026) */}
+      <Hand pose="hold" x={80} y={88} rotate={-8} scale={0.9} skin={SKIN.amina} sleeve={[PAL.navy, PAL.navyShade]} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

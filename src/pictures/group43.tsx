@@ -143,13 +143,10 @@ export default {
       <OnBust x={54} y={128} scale={0.92}>
         <ellipse cx="49" cy="70.5" rx="5.6" ry="4.6" fill={PAL.leaf} opacity=".75" />
         <ellipse cx="71" cy="68" rx="5.4" ry="4.4" fill={PAL.leaf} opacity=".75" />
-        <Forearm who="bram" a={[98, 134]} b={[81, 83]} />
-        {/* The hand flat over the mouth, fingers across it */}
-        <g transform="translate(80 77) rotate(174) scale(1.12)">
-          <rect x="-3" y="-7" width="30" height="14" rx="4" fill={SKIN.bram[0]} />
-          <path d="M9 -2.4H25M9 2.2H25" stroke={SKIN.bram[1]} strokeWidth="1.4" strokeLinecap="round" />
-          <rect x="-3" y="-7" width="30" height="5" rx="2.5" fill={SKIN.bram[1]} opacity=".5" />
-        </g>
+        <Forearm who="bram" a={[100, 134]} b={[87, 92]} />
+        {/* The hand flat over the mouth, its back to us, the fingers across it (the kit's open hand,
+            5 December 2026) */}
+        <Hand pose="open" x={86} y={88} rotate={-74} scale={0.84} skin={SKIN.bram} />
       </OnBust>
       <path d="M90 24Q95 18 100 24T110 24M92 36Q96 31 100 36T108 36" fill="none" stroke={PAL.leaf} strokeWidth="4" strokeLinecap="round" />
     </g>

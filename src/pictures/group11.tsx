@@ -231,8 +231,9 @@ export default {
     </g>
   ),
 
-  // "het bericht": the message — a phone in the hand with one new chat message on the screen
-  // and a red "new" dot (not a paper letter).
+  // "het bericht": the message — a phone with one new chat message on the screen and a red "new"
+  // dot (not a paper letter). No hand (5 December 2026): the phone and the bubble say it, and a
+  // hand from the front could not close round so wide a phone.
   // On the intro card: the new message comes up into the chat (once: it arrives).
   'w.bericht': () => (
     <g>
@@ -245,7 +246,6 @@ export default {
       </Phone>
       <circle cx={85} cy={15} r={9} fill={PAL.redShade} />
       <circle cx={85} cy={13.5} r={9} fill={PAL.red} />
-      <Hand pose="hold" x={60} y={124} scale={1.1} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 
@@ -326,7 +326,8 @@ export default {
       <circle cx={61} cy={36} r={7} fill="none" stroke={PAL.sky} strokeWidth="3" />
       {/* Teacher */}
       <Bust who="henk" x={91.3} y={84} scale={0.42} expr="pleased" flip />
-      <Hand pose="point" x={80} y={70} rotate={-62} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      {/* His index finger points at the board (5 December 2026, pose "press") */}
+      <Hand pose="press" x={84} y={70} rotate={-62} scale={0.46} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       {/* Learners from behind */}
       <path d="M10 120L11.5 108Q13 100.5 21 99.5H43Q51 100.5 52.5 108L54 120Z" fill={PAL.green} />
       <path d="M21 90C21 81 25.6 76 32 76C38.4 76 43 81 43 90C43 96 41.6 100 39.5 102.5H24.5C22.4 100 21 96 21 90Z" fill={PAL.purple} />
@@ -511,13 +512,14 @@ export default {
       <Bust who="henk" x={87.5} y={122} scale={0.5} expr="thinking" flip />
       <Move kind="from" dy={26} once>
       <g transform="rotate(10 60 40)">
-        <rect x={44} y={18} width={34} height={46} rx="5" fill={PAL.slateDark} transform="translate(2 3)" />
-        <rect x={44} y={18} width={34} height={46} rx="5" fill={PAL.slate} />
-        <rect x={47.5} y={22} width={27} height={38} rx="3" fill={PAL.ice} />
-        <circle cx={66} cy={31} r={4} fill={PAL.yellow} />
-        <path d="M47.5 52Q55 40 62 48Q68 43 74.5 50V60H47.5Z" fill={PAL.green} />
+        <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slateDark} transform="translate(2 3)" />
+        <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slate} />
+        <rect x={49.8} y={22} width={20.4} height={34} rx="2.4" fill={PAL.ice} />
+        <circle cx={65} cy={29.5} r={3.6} fill={PAL.yellow} />
+        <path d="M49.8 45Q55 35 61 42Q66 38 70.2 43V56H49.8Z" fill={PAL.green} />
       </g>
-      <Hand pose="hold" x={52} y={88} rotate={12} scale={0.6} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers) */}
+      <Hand pose="hold" x={55} y={69.2} rotate={10} scale={0.62} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       </Move>
       <Move kind="show">
         <Motion x={62} y={40} dir={-90} spread={140} n={3} len={6} gap={32} color={PAL.sky} width={3.4} />
@@ -592,7 +594,6 @@ export default {
       </Sheet>
       {/* Hand holding the pencil, tip on the end of the written line */}
       <Move kind="from" dx={-26}>
-      <Hand pose="hold" x={84} y={91} rotate={-45} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
       <g transform="translate(53 63) rotate(38.8)">
         <path d="M0 0L9 -4V4Z" fill={PAL.card} />
         <path d="M0 0L3 -1.4V1.4Z" fill={PAL.ink} />
@@ -600,6 +601,8 @@ export default {
         <rect x={9} y={1} width={46} height={3} fill={PAL.yellowShade} />
         <rect x={53} y={-4} width={8} height={8} rx="2" fill={PAL.redLight} />
       </g>
+      {/* The pencil between thumb and index finger (5 December 2026, pose "pinch"), the arm in from the right */}
+      <Hand pose="pinch" x={101.2} y={73.3} rotate={-78} scale={0.9} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
       </Move>
     </g>
   ),
@@ -625,7 +628,8 @@ export default {
       <Bust who="bram" x={26} y={98} scale={0.37} expr="joy" squint />
       <Bust who="henk" x={46} y={98} scale={0.38} expr="joy" squint />
       <Bust who="amina" x={30} y={124} scale={0.4} expr="joy" squint />
-      <Hand pose="point" x={58} y={104} rotate={68} scale={0.55} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* Her index finger points at Jada (5 December 2026, pose "press") */}
+      <Hand pose="press" x={56} y={104} rotate={68} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
       <Bust who="jada" x={89.5} y={122} scale={0.46} expr="disappointed" flip />
       <path d="M86 70Q90 77 90 79A4 4 0 0 1 82 79Q82 77 86 70Z" fill={PAL.ice} />
     </g>
@@ -699,7 +703,8 @@ export default {
       <rect x={74} y={78} width={24} height={28} rx="5" fill={PAL.white} />
       <rect x={90} y={78} width={8} height={28} rx="4" fill={PAL.paperShade} />
       <ellipse cx={86} cy={80} rx={11} ry={3} fill={PAL.brown} />
-      <Hand pose="hold" x={84} y={124} scale={0.8} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      {/* Her fingers round the mug (the hold pose) */}
+      <Hand pose="hold" x={85} y={110} scale={0.66} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
     </g>
   ),
 
@@ -717,7 +722,8 @@ export default {
       <Bust who="henk" x={54} y={112} scale={0.52} expr="disappointed" />
       {/* Phone at his ear */}
       <rect x={70} y={46} width={12} height={22} rx="3" fill={PAL.slate} transform="rotate(16 76 57)" />
-      <Hand pose="hold" x={79} y={84} rotate={10} scale={0.46} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      {/* His fingers round the lower end of the phone (the hold pose) */}
+      <Hand pose="hold" x={70.9} y={74.9} rotate={16} scale={0.46} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <Waves x={86} y={46} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       {/* Blanket */}
       <path d="M14 90Q14 84 20 84H100Q106 84 106 90V104Q106 108 102 108H18Q14 108 14 104Z" fill={PAL.blueLight} />
@@ -732,7 +738,8 @@ export default {
     <g>
       <Bust who="bram" x={46} y={122} scale={0.68} expr="joy" />
       <rect x={68} y={50} width={14} height={26} rx="3" fill={PAL.slate} transform="rotate(18 75 63)" />
-      <Hand pose="hold" x={80} y={96} rotate={10} scale={0.56} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+      {/* His fingers round the lower end of the phone (the hold pose) */}
+      <Hand pose="hold" x={67.9} y={84.9} rotate={18} scale={0.56} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
       <Waves x={86} y={52} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       <Tick x={96} y={98} r={14} />
       <Sun cx={20} cy={22} r={9} />

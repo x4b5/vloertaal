@@ -71,7 +71,7 @@ export default {
     <g>
       <Bust who="jada" x={40} y={118} scale={0.66} expr="joy" squint />
       {/* Jada's hand on her heart */}
-      <Hand pose="open" x={34} y={124} rotate={28} scale={0.46} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      <Hand pose="side" x={36} y={115} rotate={52} scale={0.56} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       {/* The coffee, held out by Bram's hand */}
       <Move kind="rise" dy={12}>
         <path d="M80 44Q76 38 80 32Q84 26 80 20" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
@@ -85,7 +85,8 @@ export default {
       </Shade>
       <ellipse cx="86" cy="51" rx="13" ry="3" fill={PAL.brown} />
       <Shine d="M77 58V76" width={3.5} opacity={0.6} />
-      <Hand pose="hold" x={88} y={106} rotate={-10} scale={0.62} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
+      {/* Bram's fingers round the cup (the hold pose) */}
+      <Hand pose="hold" x={88} y={99} rotate={-8} scale={0.62} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
       <Sparkle x={62} y={18} r={7} />
     </g>
   ),
@@ -164,7 +165,8 @@ export default {
       <rect x="86" y="48" width="18" height="34" rx="5" fill={PAL.slate} />
       <rect x="90" y="54" width="10" height="9" rx="2" fill={PAL.ice} />
       <path d="M91 69H99M91 74H99" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
-      <Hand pose="hold" x={95} y={104} rotate={-6} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      {/* His fingers round the lower end of the radio (the hold pose) */}
+      <Hand pose="hold" x={95} y={93} rotate={-6} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <Motion x={98} y={36} dir={-50} spread={60} n={2} len={6} gap={7} color={PAL.sky} width={3.2} />
     </g>
   ),
@@ -179,7 +181,8 @@ export default {
         <path d="M88 86V30" stroke={PAL.wood} strokeWidth="8" strokeLinecap="round" />
         <rect x="70" y="18" width="36" height="15" rx="4" fill={PAL.slate} />
         <rect x="70" y="18" width="12" height="15" rx="4" fill={PAL.steel} />
-        <Hand pose="hold" x={88} y={84} scale={0.62} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+        {/* His fist round the handle (5 December 2026, pose "grip"), the arm from his shoulder */}
+        <Hand pose="grip" x={78.7} y={76} rotate={90} scale={0.62} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
       </g>
       </Move>
       <Motion x={70} y={14} dir={-150} spread={60} len={8} gap={8} color={PAL.sky} width={3.6} />

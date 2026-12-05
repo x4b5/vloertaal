@@ -249,8 +249,9 @@ export default {
       <polygon points="80,78 92,69 92,57 80,66" fill={PAL.slateDark} />
       <rect x="36" y="66" width="44" height="12" fill={PAL.slate} />
       <polygon points="36,66 80,66 92,57 48,57" fill={PAL.steel} />
-      {/* The hand flat on the block, fingers forward, the sleeve to the right */}
-      <Hand pose="open" x={88} y={58} rotate={-100} scale={0.82} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} />
+      {/* The hand flat on the block, seen from the side (5 December 2026, pose "side", palm down),
+          the fingers forward, the sleeve to the right */}
+      <Hand pose="side" x={98} y={55} rotate={-97} scale={0.84} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
       </Move>
       </Move>
       {/* Back and forth */}

@@ -33,16 +33,18 @@ export default {
       <ChildHead x={74} y={62} r={26} skin={SKIN.jada} hair="#2e201a" />
       {/* The ear thermometer: tip at the ear, body, screen */}
       <path d="M40 60L50 62L50 70L40 72Z" fill={PAL.paperShade} />
+      {/* A grey depth edge, so the white body reads on the white card */}
+      <path d="M16 54Q16 50 20 50H38Q44 50 44 56V76Q44 82 38 82H34V110H20V82Q16 82 16 76Z" fill={PAL.steel} transform="translate(2.4 2.4)" />
       <Shade color={PAL.paperShade} opacity={1} at={[42, 80, 6, 30]}>
-        <path d="M16 54Q16 50 20 50H38Q44 50 44 56V76Q44 82 38 82H34V104H20V82Q16 82 16 76Z" fill={PAL.white} />
+        <path d="M16 54Q16 50 20 50H38Q44 50 44 56V76Q44 82 38 82H34V110H20V82Q16 82 16 76Z" fill={PAL.white} />
       </Shade>
       <rect x="20" y="56" width="18" height="12" rx="2" fill={PAL.slate} />
       <Move kind="grow" grow={0.15}>
         <rect x="22" y="59" width="14" height="6" rx="1.5" fill={PAL.red} />
       </Move>
       <Shine d="M19 72V78" width={2.4} opacity={0.8} />
-      {/* The adult's hand round the handle */}
-      <Hand pose="fist" x={27} y={110} rotate={0} scale={0.56} skin={SKIN.bram} sleeve={[PAL.purple, PAL.purpleShade]} />
+      {/* The adult's fist round the handle, the arm in from the left (5 December 2026, pose "grip") */}
+      <Hand pose="grip" x={17.7} y={96} rotate={90} scale={0.62} skin={SKIN.bram} sleeve={[PAL.purple, PAL.purpleShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

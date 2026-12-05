@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, limb } from '../kit';
+import { Hand, PAL, SKIN } from '../kit';
 
 export default {
   // "de leuning": the railing — a yellow guard rail along the edge of a concrete platform: three
@@ -27,9 +27,9 @@ export default {
       <rect x="12" y="28" width="96" height="8" rx="1.5" fill={PAL.yellow} />
       <rect x="12" y="32.4" width="96" height="3.6" fill={PAL.yellowShade} />
       <path d="M15 29.6H32" stroke={PAL.yellowShine} strokeWidth="1.6" strokeLinecap="round" opacity=".9" />
-      {/* A hand holds on to it: the arm comes up from below, the fist round the rail */}
-      <path d={limb([47, 46], [36, 120], 12, 15)} fill={PAL.blue} />
-      <Hand pose="fist" x={47} y={46} rotate={4} scale={0.8} skin={SKIN.amina} />
+      {/* A hand holds on to it: the arm comes up from below, the fist round the rail (5 December
+          2026, pose "grip": the rail through the fist, the thumb over it) */}
+      <Hand pose="grip" x={47} y={44.8} rotate={6} scale={0.85} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={92} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

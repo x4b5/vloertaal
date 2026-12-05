@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, SKIN, Shade, Shine } from '../kit';
+import { Hand, PAL, SKIN, Shade, Shine } from '../kit';
 
 /** A child's head in the cast's flat style (as in group24), centred on (x, y), radius `r`. */
 function ChildHead({ x, y, r = 12, skin = SKIN.bram, hair = PAL.brown }: { x: number; y: number; r?: number; skin?: [string, string]; hair?: string }) {
@@ -24,7 +24,6 @@ export default {
   // "de leerling": the student (at school) — a school child with the straps of a backpack, at a
   // school desk, writing in an exercise book with a big yellow pencil.
   'w.leerling': () => {
-    const [s] = SKIN.amina;
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         {/* The body: a sky-blue sweater with backpack straps */}
@@ -41,11 +40,11 @@ export default {
         <path d="M30 80H88L92 96H26Z" fill={PAL.white} />
         <path d="M59 80L59 96" stroke={PAL.mist} strokeWidth="1.6" />
         <path d="M33 85H54M32 90H52M65 85H84" stroke={PAL.line} strokeWidth="1.6" />
-        {/* The hand with the pencil */}
-        <path d="M86 70L71 88" stroke={PAL.yellow} strokeWidth="5" />
+        {/* The pencil between thumb and index finger (5 December 2026, pose "pinch"), the arm in her sleeve */}
+        <path d="M91 64L71 88" stroke={PAL.yellow} strokeWidth="5" />
         <path d="M71 88L68 93L74 90Z" fill={PAL.ink} />
-        <path d="M86 70L89 66" stroke={PAL.redLight} strokeWidth="5" />
-        <ellipse cx="78" cy="84" rx="6.5" ry="5" fill={s} />
+        <path d="M91 64L94 60" stroke={PAL.redLight} strokeWidth="5" />
+        <Hand pose="pinch" x={90.9} y={71.6} rotate={-140} scale={0.55} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={24} />
         <Shine d="M32 66Q38 62 46 61" width={2.6} opacity={0.4} />
       </g>
     );

@@ -191,8 +191,9 @@ export default {
       <Bust who="jada" x={37.1} y={128} scale={0.6} expr="pleased" />
       {/* The tin held up to the gap on the middle board */}
       <Move kind="from" dx={-20} dy={16}>
-        <Hand pose="hold" x={70} y={92} rotate={8} scale={0.62} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} />
-        <Can x={63} y={80} w={14} h={19} color={PAL.red} shade={PAL.redShade} />
+        <Can x={63} y={78} w={14} h={19} color={PAL.red} shade={PAL.redShade} />
+        {/* Her fingers round the lower half of the tin (the hold pose), her yellow sleeve */}
+        <Hand pose="hold" x={70} y={107} scale={0.62} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       </Move>
     </g>
   ),

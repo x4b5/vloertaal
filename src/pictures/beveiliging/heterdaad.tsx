@@ -24,11 +24,12 @@ export default {
       <path d="M56 72H104" stroke={PAL.purpleLight} strokeWidth="4" strokeLinecap="round" />
       {/* The hand slipping the can in */}
       <Move kind="from" dy={-24} once>
-        <Hand pose="hold" x={80} y={48} rotate={180} scale={0.74} skin={SKIN.bram} sleeve={[PAL.steel, PAL.slate]} />
         <rect x="72" y="60" width="16" height="26" rx="3" fill={PAL.red} />
         <rect x="83" y="60" width="5" height="26" rx="2" fill={PAL.redShade} />
         <rect x="72" y="70" width="16" height="6" fill={PAL.white} opacity=".85" />
-        <Shine d="M75 64V80" width={2.2} opacity={0.5} />
+        <Shine d="M75 76V82" width={2.2} opacity={0.5} />
+        {/* The fingers closed round the top of the can, from above (the hold pose over the can) */}
+        <Hand pose="hold" x={80} y={40} rotate={180} scale={0.74} skin={SKIN.bram} sleeve={[PAL.steel, PAL.slate]} />
       </Move>
       {/* The bag's front edge over the can */}
       <path d="M56 84H104L102 106H58Z" fill={PAL.purple} />
