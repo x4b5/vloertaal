@@ -1259,7 +1259,7 @@ function ChatChoices({ ex, lang, locked, onAnswer, correctId, voice, onPick }: P
       // The tap is the answer; the right line is then said (LessonPlayer).
       onPick={onPick}
       side={(o) => (
-        <>
+        <span className="choice-sides">
           <button
             type="button"
             className="choice-say"
@@ -1271,7 +1271,7 @@ function ChatChoices({ ex, lang, locked, onAnswer, correctId, voice, onPick }: P
           {/* "Voorlezen": after the answer every line says what it means, and that can be heard
               in the help language too (before, it would give the answer away). */}
           {locked && <ModeSay text={gloss(o.id, o.en, lang).help} lang={lang} />}
-        </>
+        </span>
       )}
       // After Check every line says what it means (before, that would give the answer away).
       render={(o) => (

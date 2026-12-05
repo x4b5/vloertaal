@@ -134,11 +134,12 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 1. Kies je taal (of "Ik spreek al Nederlands").
 2. Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.
-3. De code. Staat uit zolang alles open is voor iedereen.
-4. In welke sector werk je (of wil je werken)?
-5. In welk land werk je: Nederland of België?
-6. Geen vraag maar een mededeling met één knop: wat je leert, staat alleen op deze telefoon.
-7. Klaar: de app opent het lespad.
+3. Lees je makkelijk in je eigen taal? Alleen met een hulptaal. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen).
+4. De code. Staat uit zolang alles open is voor iedereen.
+5. In welke sector werk je (of wil je werken)?
+6. In welk land werk je: Nederland of België?
+7. Geen vraag maar een mededeling met één knop: wat je leert, staat alleen op deze telefoon.
+8. Klaar: de app opent het lespad.
 
 ### Leren
 

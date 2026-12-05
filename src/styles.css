@@ -2517,6 +2517,11 @@ svg.emoji-xl { width: 140px; height: 140px; }
 .chat-hint:has(> .help-say) { display: flex; align-items: center; gap: 8px; }
 .chat-hint:has(> .help-say) > .bi { flex: 1 1 auto; min-width: 0; }
 .choice-wrap > .help-say { flex: none; }
+/* A chat line's own speakers: the Dutch one, and after the answer (in "Voorlezen") its meaning in
+   the help language under it, so the card keeps its width at 360 px. */
+.choice-sides { flex: none; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.choice-wrap.faded > .choice-sides > .choice-say { opacity: 0.6; }
+.player.is-answered .choice-wrap.faded > .choice-sides > :is(.choice-say, .help-say) { opacity: 0.4; }
 .player.is-answered .choice-wrap.faded > .help-say { opacity: 0.4; }
 /* Short phones (360×640): tighter spacing, so the options, tiles and controls of every exercise
    fit above the footer as far as possible (the "more" chevron covers what still does not). */

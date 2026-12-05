@@ -15,6 +15,7 @@ import { News } from '../components/News';
 import { SETTINGS_PARENT, type SettingsPage } from '../lib/settingsMenu';
 import { Admin } from '../components/Admin';
 import { Gate } from '../components/Gate';
+import { ReadEasyScreen } from '../components/ReadEasy';
 import { CountryScreen } from '../components/Country';
 import { SectorScreen } from '../components/Sector';
 import { isSectorGroupId, isSectorId, type SectorChoice } from '../content/sectors';
@@ -246,6 +247,8 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   }
   // "In welk land werk je?": /?shot=country (the first run, with its back arrow), &old=1 (a learner
   // from before the question, on opening the home: no back arrow).
+  // "Lees je makkelijk in je eigen taal?" (src/lib/readAloud.ts): /?shot=read&lang=ar.
+  if (shot === 'read') return <ReadEasyScreen lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} onBack={() => {}} />;
   if (shot === 'country') {
     return <CountryScreen lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} onBack={q.get('old') === '1' ? undefined : () => {}} />;
   }
@@ -388,7 +391,9 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
         lesson={picked}
         review={false}
         lang={getHelpLanguage(lang as LangCode, gender)}
-        exercises={buildLesson(picked, { review: false, seed: 1, quiet, sayings: q.get('sayings') === '1' })}
+        exercises={buildLesson(picked, { review: false, seed: 1, quiet, sayings: q.get('sayings') === '1', readAloud: q.get('read') === '1' })}
+        // &read=1: "Voorlezen" (src/lib/readAloud.ts).
+        readAloud={q.get('read') === '1'}
         startAt={at}
         onQuit={() => {}}
         onFinish={() => {}}
@@ -726,6 +731,7 @@ function SettingsShot({ progress: start, access }: { progress: Progress; access:
       onRegion={(region) => set({ region })}
       onTheme={(theme) => set({ theme })}
       onTextSize={pickSize}
+      onReadAloud={(on) => set({ readAloud: on ? true : undefined })}
       onSfeer={(sfeer) => { const next = withSfeer({ calm: undefined, play: undefined, playAsked: undefined }, sfeer); set({ calm: next.calm, play: next.play }); applyCalm(next.calm); }}
       onVoice={(voice) => set({ voice })}
       onQuiet={(quiet) => set({ quiet })}
