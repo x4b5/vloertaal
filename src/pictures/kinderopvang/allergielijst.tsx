@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Cross, PAL, SKIN, Shade, Shine } from '../kit';
+import { ChildBust } from '../child';
 
 export default {
   // "de allergielijst": the allergy list — a clipboard with a list: at the top a small photo of the
@@ -14,8 +15,7 @@ export default {
       <rect x="62" y="8" width="10" height="12" rx="3" fill={PAL.slate} />
       {/* The child's photo and a line for the name */}
       <rect x="28" y="26" width="16" height="16" rx="2" fill={PAL.ice} />
-      <circle cx="36" cy="33" r="5.4" fill={PAL.brown} />
-      <circle cx="36" cy="35" r="4.4" fill={SKIN.jada[0]} />
+      <ChildBust x={36} y={42} scale={0.17} age="toddler" skin={SKIN.jada} hair="curls" tone="dark" expr="pleased" shirt={[PAL.orange, PAL.orangeShade]} />
       <path d="M50 34H82" stroke={PAL.line} strokeWidth="2.6" />
       {/* The peanut */}
       <g transform="rotate(-20 36 54)">
