@@ -216,10 +216,10 @@ export default {
   // as a straight line on the corner; an orange arrow points at it. Before, a loose grey strip.
   'w.hoekprofiel': () => {
     // The corner of a wall in the slanted view: the front face, the right face going back, the top.
-    const [x0, x1, top, bottom, d] = [16, 60, 26, 104, 34];
+    const [x0, x1, top, bottom, d] = [18, 60, 34, 104, 28];
     const [ox, oy] = [d * DX, d * DY];
     // The plaster covers the wall from the floor up to here; above it the bare blocks and the bead.
-    const pl = 64;
+    const pl = 70;
     // The bead's wings: WF wide on the front, WD deep on the right face.
     const [wf, wd] = [11, 11];
     const [wx, wy] = [wd * DX, wd * DY];
@@ -235,7 +235,7 @@ export default {
         {/* The corner bead on the corner: a perforated steel wing on each face */}
         <rect x={x1 - wf} y={top} width={wf} height={bottom - top} fill={PAL.line} />
         <polygon points={pts([[x1, top], [x1 + wx, top + wy], [x1 + wx, bottom + wy], [x1, bottom]])} fill={PAL.steelDark} />
-        {[36, 48, 60].map((y) => (
+        {[42, 52, 62].map((y) => (
           <g key={y}>
             <ellipse cx={x1 - wf / 2} cy={y} rx={2.2} ry={3} fill={PAL.slate} />
             <ellipse cx={r1(x1 + wx / 2)} cy={r1(y + wy / 2)} rx={1.6} ry={3} fill={PAL.slateDark} />

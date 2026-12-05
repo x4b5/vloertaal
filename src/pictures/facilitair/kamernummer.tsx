@@ -9,7 +9,7 @@ function Plate({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
       <rect x={x} y={y + 2.6 * k} width={w} height={h} rx={2 * k} fill={PAL.navyShade} />
       <rect x={x} y={y} width={w} height={h} rx={2 * k} fill={PAL.blue} />
       <rect x={x + 2.8 * k} y={y + 2.8 * k} width={w - 5.6 * k} height={h - 5.6 * k} rx={1.4 * k} fill="none" stroke={PAL.white} strokeWidth={1.8 * k} />
-      <path d={`M${x + w * 0.3} ${y + h * 0.5}H${x + w * 0.44}M${x + w * 0.56} ${y + h * 0.5}H${x + w * 0.7}`} stroke={PAL.white} strokeWidth={4.6 * k} strokeLinecap="round" />
+      <path d={`M${x + w * 0.27} ${y + h * 0.5}H${x + w * 0.4}M${x + w * 0.6} ${y + h * 0.5}H${x + w * 0.73}`} stroke={PAL.white} strokeWidth={4 * k} strokeLinecap="round" />
     </g>
   );
 }
