@@ -35,6 +35,7 @@ import { be as stage } from './units/stage';
 import { be as society } from './units/society';
 import { be as online } from './units/online';
 import { be as uitzend } from './units/uitzend';
+import { be as evbike } from './units/evbike';
 
 /**
  * The language track for Belgium (Vlaanderen), docs/taal-belgie.md. Every Dutch unit with a B or C
@@ -52,7 +53,7 @@ const BY_NL: Record<string, BeTaal | undefined> = {
   'u.house': house, 'u.social': social, 'u.sayings': sayings, 'u.rights': rights, 'u.leave': leave, 'u.sick': sick, 'u.exploit': exploit,
   'u.grow': grow, 'u.health': health, 'u.money': money, 'u.travel': travel, 'u.lost': lost, 'u.shop': shop,
   'u.ai': ai, 'u.kas': kas, 'u.stage': stage, 'u.society': society, 'u.online': online,
-  'u.uitzend': uitzend,
+  'u.uitzend': uitzend, 'u.evbike': evbike,
 };
 
 /**
@@ -145,11 +146,11 @@ export function beTaalCourse(nlUnits: Unit[], files: Record<string, BeTaal | und
       changed.add(b.unit.id);
       return { ...b.unit, lessons: b.unit.lessons.filter((l) => !isMixLesson(l)) };
     }
-    if (!b?.lines && !b?.titles) return u;
+    if (!b?.lines && !b?.titles && !b?.titleNl) return u;
     const lessons = u.lessons.filter((l) => !isMixLesson(l)).map((l) => patchLesson(l, b.lines ?? {}, b.titles));
-    if (lessons.every((l, i) => l === u.lessons[i])) return u;
+    if (lessons.every((l, i) => l === u.lessons[i]) && !b.titleNl) return u;
     changed.add(u.id);
-    return { ...u, lessons };
+    return { ...u, ...(b.titleNl ? { titleNl: b.titleNl } : {}), lessons };
   });
   const mixes = teaching.map((u) => (changed.has(u.id) ? mixLesson(u, teaching) : undefined));
   return teaching.map((u, i) => (mixes[i] ? { ...u, lessons: [...u.lessons, mixes[i]!] } : u));

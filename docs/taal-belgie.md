@@ -50,7 +50,9 @@ vinden de Nederlandse tweeling van beide sporen op dezelfde manier. `r.be.` (Wer
    `picture: 'same'` (zelfde ding, ander woord: de refter = de kantine, zelfde tekening). In de
    Belgische cursus speelt die regel met id `be.<id>`; de les en de unit houden hun Nederlandse
    id. Plus een Belgische **tip** (`tips`, id `be.c.<slug>`, `lessonId` = de Nederlandse les).
-   Voorbeeld: `units/online.ts`.
+   Voorbeeld: `units/online.ts`. Zegt de Nederlandse titel van een B-unit iets Nederlands, dan
+   geeft `titleNl` de Vlaamse titel (de unit houdt haar id, Engelse titel en vertalingen; ook op de
+   begeleiderspagina, `kunOnderwerpenNu`), en `titles` de Engelse titel van een les (`be.<les>`).
 
    Waarom zo: dit is het kleinste patroon dat eerlijk werkt. De les telt in beide landen (ze leert
    op één woord na hetzelfde), maar het veranderde woord is een ander item: een eigen kaart in
@@ -186,6 +188,11 @@ ze in beide landen kloppen.*
   rechten-woorden of -zinnen die in België anders zijn (5 C, 13 B).
 - **Toets**: 2 items (loonstrook, kantine; tot november 2026 ook bedrijfsarts). **Wat kun je nu?**: 3 zinnen (loonstrook → loonbrief, pinnen → met de kaart betalen, beter
   melden → zeggen dat ik weer kan werken).
+- **Elektrisch, APK en de fiets** (u.evbike, 6 december 2026): B. België heeft geen APK: een auto
+  gaat naar de (technische) keuring in een keuringscentrum. In l.apk zijn drie woorden (de keuring,
+  de keurder, de pinker; zelfde plaatjes), twee zinnen, de lestitel ("The car inspection"), de tip en
+  de unittitel ("Elektrisch, de keuring en de fiets") Belgisch (`units/evbike.ts`). De vertalingen
+  wachten met die van de Nederlandse unit (`translationPending.ts`).
 - **Begeleiders**: de pagina "Voor begeleiders en werkgevers" en de begeleiderskaart tonen in België de
   Belgische titels ("Meedoen in België") en zinnen (`kunOnderwerpenNu`, tests/coachesBe.test.ts).
 

@@ -26,7 +26,7 @@ import { dailyLesson, dailyWordIds, dueIds } from '../src/lib/spaced';
 import { beClosing, BE_ABUSE_LINE, BE_ADVICE_LINE, tipBody } from '../src/lib/tipText';
 import { inCountry, toetsQuestions } from '../src/lib/toets';
 import { TOETS_VERSIONS } from '../src/content/toets';
-import { KUN_TAAL, kunJeNu } from '../src/content/kunJeNu';
+import { KUN_TAAL, kunJeNu, kunOnderwerpenNu } from '../src/content/kunJeNu';
 import { translationPending } from '../src/content/translationPending';
 
 /**
@@ -278,6 +278,25 @@ describe('the language course per country', () => {
     expect(login.sentences.find((s) => s.id === 'be.s.login.3')!.nl).toMatch(/itsme/);
     setRulesCountry('nl');
     expect(courseUnits('taal')).toBe(units);
+  });
+
+  it('plays a B unit with a Belgian Dutch title: "Elektrisch, de keuring en de fiets" (no APK in Belgium)', () => {
+    inCountryBe(true);
+    const evbike = courseUnits('taal').find((u) => u.id === 'u.evbike')!;
+    expect(evbike.titleNl).toBe('Elektrisch, de keuring en de fiets');
+    expect(evbike.title).toBe(units.find((u) => u.id === 'u.evbike')!.title);
+    const apk = evbike.lessons.find((l) => l.id === 'l.apk')!;
+    expect(apk.titleId).toBe('be.l.apk');
+    expect(apk.words.map((w) => w.nl)).toEqual(expect.arrayContaining(['de keuring', 'de keurder', 'de pinker', 'goedgekeurd']));
+    expect([...apk.words, ...apk.sentences].map((x) => x.nl).join(' ')).not.toMatch(/APK|knipperlicht|keurmeester/);
+    expect(pictureIdOf('be.w.knipperlicht')).toBe('w.knipperlicht');
+    expect(tipForLesson('l.apk')?.id).toBe('be.c.apk');
+    // The other lessons are the very same objects as in the Dutch course.
+    expect(evbike.lessons.find((l) => l.id === 'l.ebike')).toBe(units.find((u) => u.id === 'u.evbike')!.lessons.find((l) => l.id === 'l.ebike'));
+    expect(kunOnderwerpenNu(KUN_TAAL, courseUnits('taal')).find((o) => o.unit === 'u.evbike')?.titel).toBe('Elektrisch, de keuring en de fiets');
+    setRulesCountry('nl');
+    expect(courseUnits('taal').find((u) => u.id === 'u.evbike')!.titleNl).toBe('Elektrisch, APK en de fiets');
+    expect(kunOnderwerpenNu(KUN_TAAL, courseUnits('taal'))).toEqual(KUN_TAAL);
   });
 
   it('changes nothing with the switch off but the line, in Belgium too', () => {

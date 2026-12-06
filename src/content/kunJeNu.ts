@@ -673,7 +673,10 @@ export function kunOnderwerpenNu(lijst: KunOnderwerp[], cursus: { id: string; ti
     const be = byNl.get(o.unit);
     if (be) return { unit: be.id, titel: be.titleNl, zinnen: kunJeNu(be.id) };
     const zinnen = kunJeNu(o.unit);
-    return zinnen.some((z, i) => z !== o.zinnen[i]) ? { ...o, zinnen } : o;
+    // A B unit with a Belgian Dutch title ("Elektrisch, de keuring en de fiets", `titleNl` in
+    // src/content/taalBe) keeps its id and shows that title.
+    const titel = (!o.unit.startsWith('r.') && taalBeActive() && beTaalOf(o.unit)?.titleNl) || o.titel;
+    return zinnen.some((z, i) => z !== o.zinnen[i]) || titel !== o.titel ? { ...o, titel, zinnen } : o;
   });
 }
 

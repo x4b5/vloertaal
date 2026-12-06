@@ -24,7 +24,9 @@ import { workUnits } from './work';
  * Garage, u.homeinstall and u.evbike (6 December 2026); their English is in src/i18n/work/en.json.
  */
 export const TRANSLATION_PENDING_LESSONS: readonly string[] = [
-  // The third own units of Techniek and Garage (u.homeinstall and u.evbike, 6 December 2026).
+  // The third own units of Techniek and Garage (u.homeinstall and u.evbike, 6 December 2026). The
+  // Belgian l.apk (be.l.apk, be.w.apk, be.s.apk.1, be.c.apk …, src/content/taalBe/units/evbike.ts)
+  // waits with it: translationPending strips the "be.".
   'housecall', 'boiler', 'solar', 'roof', 'evcar', 'apk', 'carready', 'ebike',
 ];
 

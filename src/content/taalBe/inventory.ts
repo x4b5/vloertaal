@@ -473,12 +473,14 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.roof': L('A', 'A', 'nakijken: de dakgoot ("de goot"), het ankerpunt, het harnas ("het valharnas")'),
   } },
   // Elektrisch, APK en de fiets (6 December 2026): how the work is done is the same in Belgium, but
-  // the MOT is not: in Belgium it is "de autokeuring" (de technische keuring) at a keuringsstation,
-  // not "de APK" at the garage. Kind A for now (the tips name no Dutch body or law); l.apk is to
-  // check (B?). Flemish words to check.
-  'u.evbike': { kind: 'A', lessons: {
+  // the MOT is not: Belgium has no APK. A car goes to the technische keuring ("de keuring", "de
+  // autokeuring") at a keuringscentrum, where "de keurder" of the keuringscentrum does the test, not
+  // a garage. So l.apk is B (6 December 2026: ./units/evbike.ts, with the unit's Dutch title "Elektrisch,
+  // de keuring en de fiets" and the lesson's title "The car inspection"). The other lessons and tips
+  // name no Dutch body, law or word. Flemish words to check.
+  'u.evbike': { kind: 'B', lessons: {
     'l.evcar': L('A', 'A', 'nakijken: de laadpaal, de laadkabel, de hybride auto ("de hybride wagen")'),
-    'l.apk': L('A', 'A', 'nakijken: de APK (in België "de autokeuring", "de technische keuring", in een keuringsstation), de keurmeester ("de keurder"), het knipperlicht ("de pinker")'),
+    'l.apk': L('B', 'B', 'de APK heet in België de (technische) keuring, in een keuringscentrum: de keuring, de keurder, de pinker (zelfde plaatjes); tip: keuringscentrum, keuringsbewijs, herkeuring'),
     'l.carready': L('A', 'A', 'nakijken: de wasstraat ("de carwash"), de kilometerstand, de sleutelkast'),
     'l.ebike': L('A', 'A', 'nakijken: de e-bike ("de elektrische fiets"), de binnenband, plakken'),
   } },
