@@ -84,6 +84,17 @@ function foreheadReach(x: number, y: number, k: number, flip: boolean): Reach {
   return { side: flip ? 'r' : 'l', pose: 'side', x: wx, y: wy, rotate: flip ? -80 : 80, mirror: flip, scale: 0.8 * k, elbow: at([8, 76]) };
 }
 
+/**
+ * A reaching arm and its hand in the body's own size (6 December 2026, the owner: "de verhouding
+ * tussen het lijf en de arm is wel heel verschillend": the arm took its width from the hand, and
+ * the hands were drawn large, so a waving arm was nearly twice as thick as the one hanging beside
+ * it). FIT_HAND is the largest hand on a bust, per unit of the bust's scale (a hand given larger is
+ * drawn at this size); FIT_ARM the arm's least width at the shoulder and at the elbow, in the
+ * bust's own units (the hanging arm is 15 and 13 there).
+ */
+const FIT_HAND = 0.72;
+const FIT_ARM: [number, number] = [17, 15.5];
+
 /** Sample sheet switch (6 December 2026): busts with sloping shoulders and hanging arms; off until the owner chooses. */
 export const BUST_HANG = true;
 
@@ -159,6 +170,9 @@ export interface Reach {
   hold?: ReactNode;
   /** Drawn just after the hand (a thing that lies on the fingers). */
   over?: ReactNode;
+  /** The held thing keeps its place and size on the card when the hand is fitted to the body (see
+   *  FIT_HAND): it is sized to the scene, not to the hand (a sheet of paper, a jumper on someone). */
+  keep?: boolean;
   /** Drawn between the forearm and the hand, standing still when they move (a table the forearm is
    *  behind, with the hand over it). */
   front?: ReactNode;
@@ -189,10 +203,19 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   const skin = SKIN[who];
   const bare = who === 'jada';
   const S0: Pt = [bx + ((a.side === 'l' ? 29 : 91) - 60) * k, by + (101 - 134) * k];
-  const W: Pt = [a.x, a.y];
-  const along = a.elbow ? (Math.atan2(W[0] - a.elbow[0], a.elbow[1] - W[1]) * 180) / Math.PI : 0;
+  const W0: Pt = [a.x, a.y];
+  const along = a.elbow ? (Math.atan2(W0[0] - a.elbow[0], a.elbow[1] - W0[1]) * 180) / Math.PI : 0;
   const rot = a.rotate ?? along;
-  const hs = a.scale ?? 0.8;
+  const hs0 = a.scale ?? 0.8;
+  // The hand no larger than the body allows (FIT_HAND), its middle where it was given (so it still
+  // lies on the heart, the forehead, the thing it holds): the wrist moves up along the hand. A free
+  // hand (a wave) moves less, so the forearm does not grow long. What it holds shrinks with it,
+  // about the wrist, unless it is to `keep` its size.
+  const hs = Math.min(hs0, FIT_HAND * k);
+  const hr = (rot * Math.PI) / 180;
+  const up = (a.elbow || a.hold || a.over ? 26 : 8) * (hs0 - hs);
+  const W: Pt = [W0[0] + Math.sin(hr) * up, W0[1] - Math.cos(hr) * up];
+  const held = (part: ReactNode) => (part && hs !== hs0 && !a.keep ? <g transform={`translate(${r1(W[0])} ${r1(W[1])}) scale(${r1((hs / hs0) * 100) / 100}) translate(${r1(-W0[0])} ${r1(-W0[1])})`}>{part}</g> : part);
   const fore = a.fore ?? 28;
   const rad = ((a.elbow ? along : rot) * Math.PI) / 180;
   const E: Pt = a.elbow ?? [W[0] - Math.sin(rad) * fore, W[1] + Math.cos(rad) * fore];
@@ -200,8 +223,8 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   const back = bare ? 1.5 * hs : 6 * hs;
   const into: Pt = [W[0] - Math.sin(rad) * back, W[1] + Math.cos(rad) * back];
   const wW = (bare ? 15 : 22) * hs;
-  const wE = Math.max(wW * (bare ? 1.25 : 1.06), (bare ? 14 : 15) * (k / 0.72));
-  const wS = Math.max(wE * 1.1, (bare ? 16 : 18) * (k / 0.72));
+  const wE = Math.max(wW * (bare ? 1.2 : 1.04), (bare ? FIT_ARM[1] - 1 : FIT_ARM[1]) * k);
+  const wS = Math.max(wE * 1.08, (bare ? FIT_ARM[0] - 1 : FIT_ARM[0]) * k);
   // An arm that hangs down starts a little lower, so its round top is the shoulder itself and does
   // not stand up above the shoulder line (a raised or a level arm keeps the shoulder point).
   const d0 = Math.hypot(E[0] - S0[0], E[1] - S0[1]) || 1;
@@ -229,9 +252,9 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   );
   const hand = (
     <>
-      {a.hold}
+      {held(a.hold)}
       <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} />
-      {a.over}
+      {held(a.over)}
     </>
   );
   const m = a.move;
