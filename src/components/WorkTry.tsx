@@ -1,4 +1,4 @@
-import { gloss, ui } from '../i18n';
+import { gloss, mapText, ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { dropAsk } from '../lib/dropAsk';
 import { breakable } from '../lib/dutch';
@@ -20,7 +20,7 @@ export function WorkTry({ line, lang }: { line: WorkTryLine; lang?: HelpLanguage
   const when = line.when ? gloss(line.when.id, line.when.en, lang) : undefined;
   const moment = line.whenNl
     ? <span className="worktry-when-text" lang="nl">{line.whenNl}</span>
-    : when && <Bi className="worktry-when-text" text={{ ...when, en: dropAsk(when.en), ...(when.help ? { help: dropAsk(when.help) } : {}) }} />;
+    : when && <Bi className="worktry-when-text" text={mapText(when, dropAsk)} />;
   return (
     <div className="result-remember result-worktry" dir={lang?.dir === 'rtl' ? 'rtl' : undefined}>
       <span className="result-remember-label">

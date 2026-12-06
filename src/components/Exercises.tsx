@@ -1,7 +1,7 @@
 import { createContext, type RefObject, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { ChatLine } from '../content/types';
 import { sayingQuestion } from '../content/sayings';
-import { gloss, langTag, said as srText, saidLang, ui, type Bilingual } from '../i18n';
+import { gloss, langTag, mapText, said as srText, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage, UiKey } from '../i18n/types';
 import { checkTyped, nextTileOrder, orderLine, sentenceOrders, typoMarks } from '../lib/answers';
 import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
@@ -14,7 +14,7 @@ import { SpokenWords, useWordLight } from './SpokenWords';
 import { SpeedSlider } from './SpeedSlider';
 import { useSpeakSpeed } from './useSpeakSpeed';
 import { tilesMatchLine } from '../lib/wordLight';
-import { Bi, HelpText, withTerms } from './Bi';
+import { Bi, CoachLine, HelpText, withTerms } from './Bi';
 import { InfoMore } from './InfoMore';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
@@ -1512,7 +1512,8 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
   if (!read) {
     return (
       <div className="exercise tip tip-page-say">
-        <h2 className="prompt sr-only"><Bi text={gloss(tip.id, tip.title, lang)} /></h2>
+        {/* Without the coach's Dutch line: a screen reader would say the title twice. */}
+        <h2 className="prompt sr-only"><Bi text={{ ...gloss(tip.id, tip.title, lang), nl: undefined }} /></h2>
         {phrase}
       </div>
     );
@@ -1596,7 +1597,7 @@ function helpLines(text: string): string[] {
 }
 
 /** A shortened tip without its closing "…". */
-const noEllipsis = (t: Bilingual): Bilingual => ({ ...t, en: t.en.replace(/\s*…$/u, ''), help: t.help?.replace(/\s*…$/u, '') });
+const noEllipsis = (t: Bilingual): Bilingual => mapText(t, (line) => line.replace(/\s*…$/u, ''));
 
 /** Sentences of a tip shown in a lesson. */
 export const TIP_SENTENCES = 3;
@@ -1649,12 +1650,14 @@ export function shortTip(text: Bilingual, n = TIP_SENTENCES, lead?: readonly num
   const en = sentences(text.en);
   const idx = lead ?? Array.from({ length: n }, (_, i) => i);
   const cut = (parts: readonly string[], at: readonly number[]) => (parts.length <= n && !lead ? parts.join(' ') : pickSentences(parts, at));
-  const help = text.help === undefined ? undefined : (() => {
-    const parts = sentences(text.help);
+  // The help language, and the coach's Dutch line (src/lib/coachDutch.ts), each cut the same way.
+  const other = (line: string | undefined) => {
+    if (line === undefined) return undefined;
+    const parts = sentences(line);
     if (!lead || parts.length === en.length) return cut(parts, idx);
     return pickSentences(parts, fallbackLead(parts, keyTerms(idx.map((i) => en[i] ?? ''), phrase)));
-  })();
-  return { ...text, en: cut(en, idx), help };
+  };
+  return { ...text, en: cut(en, idx), help: other(text.help), nl: other(text.nl) };
 }
 
 /** The tip's text (no "more" button: Continue is the only choice on a tip). */
@@ -1675,6 +1678,7 @@ function TipBody({ text, lang, terms = [] }: { text: Bilingual; lang?: HelpLangu
                 ))}
               </span>
               <span className="bi-help" lang="en" dir={text.lang.dir === 'rtl' ? 'ltr' : undefined}>{text.en}</span>
+              <CoachLine nl={text.nl} />
             </span>
           ) : (
             // English only, or Dutch only (the work-rules track): one sentence per line too, as
@@ -1685,6 +1689,7 @@ function TipBody({ text, lang, terms = [] }: { text: Bilingual; lang?: HelpLangu
                   <span key={i} className="tip-line">{withTerms(line, undefined, terms, seen)}</span>
                 ))}
               </span>
+              {text.lang?.code !== 'nl' && <CoachLine nl={text.nl} />}
             </span>
           )}
         </p>
@@ -1705,7 +1710,7 @@ export function SituationExercise({ ex, lang, locked, onAnswer, verdict }: Props
   const said = tip.situation.nl;
   // The heading asks the question ("What do you do?"), so the text does not ask it again.
   const full = gloss(tip.situation.id, tip.situation.en, lang);
-  const text = tip.situation.ask === 'which' ? full : { ...full, en: dropAsk(full.en), ...(full.help ? { help: dropAsk(full.help) } : {}) };
+  const text = tip.situation.ask === 'which' ? full : mapText(full, dropAsk);
   // The Dutch in the situation ("Zeg maar je, hoor!") is said by the character, as in a chat.
   useEffect(() => { if (said) autoSpeak(said, false, 'nl', voiceFor(who)); }, [said, who]);
   const talking = useTalking(said ? [said] : [], Boolean(said));

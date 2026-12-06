@@ -64,7 +64,7 @@ export function Bi({ text, className }: { text: Bilingual; className?: string })
  * src/lib/coachDutch.ts). Only there once the Dutch texts are loaded; shown by styles.css while
  * <html> has `nl-on`, hidden (and not read out) otherwise.
  */
-function CoachLine({ nl }: { nl?: string }) {
+export function CoachLine({ nl }: { nl?: string }) {
   if (!nl) return null;
   return <span className="bi-nl" lang="nl" dir="ltr">{iconize(nl)}</span>;
 }

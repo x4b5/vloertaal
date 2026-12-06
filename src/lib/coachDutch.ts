@@ -11,7 +11,8 @@ import { KEYS } from './storageKeys';
  * The Dutch is the work-rules track's (src/i18n/nl.ts): every screen text is there already. It is
  * a file of its own, fetched the first time the button is on (loadCoachDutch). One mechanism for
  * every screen: Bi adds a `bi-nl` line once the texts are here, and styles.css shows it while
- * <html> has the class `nl-on`. The long texts of the tips have no Dutch yet.
+ * <html> has the class `nl-on`. The tips ("Zo werkt het hier", the situation, its answers and
+ * the why) have their Dutch in src/i18n/coach, loaded along: the tips of the first topics so far.
  */
 const KEY = KEYS.coachNl;
 export const NL_ON_CLASS = 'nl-on';
@@ -64,12 +65,14 @@ export function applyCoachDutch(langCode: string | null | undefined, on = wantsC
 let loading: Promise<void> | null = null;
 
 /**
- * Fetches the Dutch screen texts (once; again after a failure, e.g. offline) and puts them in
+ * Fetches the Dutch screen texts and the tips' Dutch (once; again after a failure, e.g. offline) and puts them in
  * place. The caller renders again when it resolves: only then do the screens have a Dutch line.
  */
 export function loadCoachDutch(): Promise<void> {
-  loading ??= import('../i18n/nl')
-    .then((m) => registerCoachDutch(m.default, RULES_ONLY))
+  // The tips' file not coming does not hold the screen texts back: they show without the tips.
+  const tips = import('../i18n/coach').then((m) => m.default, () => ({}));
+  loading ??= Promise.all([import('../i18n/nl'), tips])
+    .then(([screens, tipTexts]) => registerCoachDutch(screens.default, RULES_ONLY, tipTexts))
     .catch((err: unknown) => {
       loading = null;
       throw err;

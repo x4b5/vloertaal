@@ -4,7 +4,7 @@ import { taalBeActive } from '../content/taalBe';
 import { isTaalBeId } from '../content/taalBe/ids';
 import { dateLocale } from '../content/updateDate';
 import { ABUSE_LINE, ADVICE_LINE } from '../content/adviceLine';
-import { gloss, glossForms, ui, type Bilingual } from '../i18n';
+import { coachGloss, gloss, glossForms, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 
 /**
@@ -42,20 +42,31 @@ function closingIn(help: string | undefined, ids: string[], lang?: HelpLanguage)
  * The Belgian line is in the learner's gender (lang is resolved for it), whatever form the Dutch
  * line had: "Zeg ik liever niet" gets the neutral x form.
  */
-export function beClosing(en: string, help: string | undefined, lang?: HelpLanguage): { en: string; help?: string } {
+export function beClosing(en: string, help: string | undefined, lang?: HelpLanguage, coach?: string): { en: string; help?: string; nl?: string } {
   for (const [nl, be, glossNl, glossBe] of swaps) {
     if (!en.endsWith(nl)) continue;
     const beHelp = lang?.gloss[glossBe];
     const from = closingIn(help, glossNl, lang);
-    return { en: en.slice(0, en.length - nl.length) + be, help: help && from && beHelp ? help.slice(0, help.length - from.length) + beHelp : help };
+    // The coach's Dutch line (src/lib/coachDutch.ts) gets the Belgian closing too; without one, it
+    // loses its Dutch closing rather than name the wrong country's help.
+    const coachFrom = coachClosing(coach, glossNl);
+    const coachBe = coachGloss(glossBe);
+    const coachLine = coach && coachFrom ? coach.slice(0, coach.length - coachFrom.length) + (coachBe ?? '') : coach;
+    return { en: en.slice(0, en.length - nl.length) + be, help: help && from && beHelp ? help.slice(0, help.length - from.length) + beHelp : help, nl: coachLine?.trimEnd() };
   }
-  return { en, help };
+  return { en, help, nl: coach };
+}
+
+/** The Dutch closing line (one of these gloss ids, src/i18n/coach) that the coach's line ends with. */
+function coachClosing(coach: string | undefined, ids: string[]): string | undefined {
+  if (!coach) return undefined;
+  return ids.map(coachGloss).find((x): x is string => Boolean(x && coach.endsWith(x)));
 }
 
 /** A tip's body as shown, in English and the help language: in the Belgian course with the Belgian closing line. */
 export function tipBody(tip: CultureTip, lang?: HelpLanguage): Bilingual {
   const text = gloss(`${tip.id}.b`, tip.body, lang);
-  return taalBeActive() ? { ...text, ...beClosing(text.en, text.help, lang) } : text;
+  return taalBeActive() ? { ...text, ...beClosing(text.en, text.help, lang, text.nl) } : text;
 }
 
 /** The closing lines a tip can end with (in English) and the ids of their help-language text. */
@@ -82,6 +93,10 @@ export function splitClosing(text: Bilingual, lang?: HelpLanguage): { body: Bili
     if (text.help !== undefined && helpEnd) body.help = text.help.slice(0, text.help.length - helpEnd.length).trimEnd();
     const closing: Bilingual = { ...text, en };
     if (helpEnd) closing.help = helpEnd; else delete closing.help;
+    // The coach's Dutch line: cut the same way, or left whole when it has no closing line.
+    const nlEnd = coachClosing(text.nl, ids);
+    if (text.nl !== undefined && nlEnd) body.nl = text.nl.slice(0, text.nl.length - nlEnd.length).trimEnd();
+    if (nlEnd) closing.nl = nlEnd; else delete closing.nl;
     return { body, closing };
   }
   return { body: text };

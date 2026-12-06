@@ -40,7 +40,7 @@ import { clearSave, loadSave, makeSave, restoreSave, writeSave } from '../lib/re
 import { learnerCharacter, learnerVoice, voiceFor } from '../lib/voices';
 import { nonLatinHelp, pickInsteadOfTyping, typeAsPick, writingInput } from '../lib/writing';
 import { castFor, colleaguesOf, snapColleague, tipCast, type CharacterId } from './Characters';
-import { Bi, HelpText } from './Bi';
+import { Bi, CoachLine, HelpText } from './Bi';
 import { PlayName } from './SpeakButton';
 import { NlPair } from './NlPair';
 import { HelpSay } from './HelpSay';
@@ -337,6 +337,8 @@ export function WhyLine({ why, lang, rtl }: { why: Bilingual; lang?: HelpLanguag
       <div className="feedback-meaning feedback-why">
         <span className={`bi-en ${why.help && why.lang ? 'en-support' : ''}`} lang="en" dir={rtl ? 'ltr' : undefined}>{why.en}</span>
         {why.help && why.lang && <HelpText text={why.help} lang={why.lang} />}
+        {/* The coach's Dutch line (the "NL" button in a lesson). */}
+        {why.lang?.code !== 'nl' && <CoachLine nl={why.nl} />}
       </div>
       <HelpSay text={why.help} lang={lang} />
     </div>

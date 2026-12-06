@@ -3,6 +3,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, describe, expect, it } from 'vitest';
 import { Bi } from '../src/components/Bi';
+import { NlPair } from '../src/components/NlPair';
 import { MeaningExercise, setChoicePickForTest } from '../src/components/Exercises';
 import { findLesson } from '../src/content/curriculum';
 import { fillCount, fillN, joinUi, mapText, registerCoachDutch, registerPack, ui, uiCount, withoutN } from '../src/i18n';
@@ -134,5 +135,12 @@ describe('the "NL" button in a lesson: Dutch under the help line, for the coach'
       .map(([k]) => k)
       .sort();
     expect(found).toEqual(byHand);
+  });
+
+  it('a text that has its Dutch label already (NlPair) gets no second Dutch line', () => {
+    registerCoachDutch(dutch, RULES_ONLY);
+    const html = renderToStaticMarkup(createElement(NlPair, { nl: 'Zo werkt het hier', text: ui('cultureBadge', getHelpLanguage('ar')) }));
+    expect(html).toContain('Zo werkt het hier');
+    expect(html).not.toContain('bi-nl');
   });
 });
