@@ -909,6 +909,26 @@ export function castFor(seed: string, from: CharacterId[] = CAST): CharacterId {
   return from[h % from.length];
 }
 
+/** The first names people in the lessons call themselves, with who can say so: a woman or a man. */
+const SELF_NAMES: Record<string, 'f' | 'm'> = { sara: 'f', dewi: 'f', ali: 'm', mark: 'm', jayden: 'm' };
+const SELF_NAMED = new RegExp(`\\b(?:ik ben|ik heet|mijn naam is)\\s+(${Object.keys(SELF_NAMES).join('|')})\\b`, 'i');
+const WOMEN: CharacterId[] = ['amina', 'jada'];
+
+/**
+ * Who says a whole sentence: a colleague fixed per sentence (castFor), but a sentence in which the
+ * speaker says their own name ("Ik ben Sara. Wie ben jij?") is said by a woman or a man as the
+ * name is (the owner, 6 December 2026: Henk said he was Sara). The pick stays as it was when it
+ * already fits. A new name in such a sentence goes in SELF_NAMES.
+ */
+export function sentenceCast(sentence: { id: string; nl: string }, from: CharacterId[] = CAST): CharacterId {
+  const who = castFor(sentence.id, from);
+  const name = SELF_NAMED.exec(sentence.nl)?.[1].toLowerCase();
+  if (!name) return who;
+  const fits = (c: CharacterId) => WOMEN.includes(c) === (SELF_NAMES[name] === 'f');
+  const pool = from.filter(fits);
+  return fits(who) || !pool.length ? who : castFor(sentence.id, pool);
+}
+
 /**
  * Who says a single word in a quiz (meaning, picture, matching): one of the four colleagues, fixed
  * per word and kind of question. Over the lessons a word is heard in several voices, as at work,
@@ -944,11 +964,11 @@ export function colleaguesOf(gender?: Gender | null): CharacterId[] {
 
 /**
  * Who says the sentence of "Snap je het?" (Exercises.tsx SnapExercise): Henk or Jada, fixed per
- * sentence. Never the learner's own character, whatever the gender question says, so the step
+ * sentence (the one of them who can bear the name when the speaker says their own: sentenceCast). Never the learner's own character, whatever the gender question says, so the step
  * builder and the lesson's sound know the voice without it (lessonLines.ts heardVoice).
  */
-export function snapColleague(sentenceId: string): CharacterId {
-  return castFor(sentenceId, ['henk', 'jada']);
+export function snapColleague(sentence: { id: string; nl: string }): CharacterId {
+  return sentenceCast(sentence, ['henk', 'jada']);
 }
 
 /**

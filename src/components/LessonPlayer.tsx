@@ -39,7 +39,7 @@ import { barParts, nextMisses, nextRun, runStampFor } from '../lib/lessonRun';
 import { clearSave, loadSave, makeSave, restoreSave, writeSave } from '../lib/resume';
 import { learnerCharacter, learnerVoice, voiceFor } from '../lib/voices';
 import { nonLatinHelp, pickInsteadOfTyping, typeAsPick, writingInput } from '../lib/writing';
-import { castFor, colleaguesOf, snapColleague, tipCast, type CharacterId } from './Characters';
+import { castFor, sentenceCast, colleaguesOf, snapColleague, tipCast, type CharacterId } from './Characters';
 import { Bi, CoachLine, HelpText } from './Bi';
 import { PlayName } from './SpeakButton';
 import { NlPair } from './NlPair';
@@ -140,7 +140,7 @@ function answerVoice(ex: Exercise, gender?: Gender): CharacterId {
   // A reversed chat's answer is the colleague's question (their voice).
   return ex.kind === 'chat' && ex.reverse ? castFor(ex.dialogue.prompt.id, colleaguesOf(gender))
     : ex.kind === 'chat' ? learnerCharacter(gender)
-    : ex.kind === 'build' ? castFor(ex.sentence.id)
+    : ex.kind === 'build' ? sentenceCast(ex.sentence)
     : ex.kind === 'situation' || ex.kind === 'tip' ? tipCast(ex.tip, gender)
     : ex.kind === 'saying' ? tipCast(sayingQuestion(ex.saying), gender)
     : 'bram';
@@ -468,7 +468,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   // "Snap je het?" (today's review) only with a sentence recorded in its colleague's voice (said at
   // the real pace, a phone voice at that pace is hard even for a Dutch ear) and translated into the
   // help language (its meaning is the question).
-  const [snapFitsAtStart] = useState(() => (s: Sentence) => hasClip(s.nl, voiceFor(snapColleague(s.id))) && (!lang || dutchUi(lang) || Boolean(lang.gloss[s.id])));
+  const [snapFitsAtStart] = useState(() => (s: Sentence) => hasClip(s.nl, voiceFor(snapColleague(s))) && (!lang || dutchUi(lang) || Boolean(lang.gloss[s.id])));
   const initial = useMemo(
     // A learner who reads only another script gets picture cards (or cards with speakers) where
     // a review would show Latin-only text cards (lib/exercises.ts readableDutch).

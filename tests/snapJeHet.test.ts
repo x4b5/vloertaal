@@ -127,7 +127,7 @@ describe('the sentence', () => {
     setRecordedIndex(index as ElevenIndex, null);
     const pl = getHelpLanguage('pl')!;
     // As the lesson player asks it (LessonPlayer, snapFitsAtStart).
-    const fits = (s: { id: string; nl: string }) => hasClip(s.nl, voiceFor(snapColleague(s.id))) && Boolean(pl.gloss[s.id]);
+    const fits = (s: { id: string; nl: string }) => hasClip(s.nl, voiceFor(snapColleague(s))) && Boolean(pl.gloss[s.id]);
     const all = teachingLessons.map((l) => l.id);
     // 5 November 2026: the six lines of a day turn through all known sentences, and a stretch of
     // them still waits for a recording (the Entree lessons, a new lesson: PENDING_RECORDING in
@@ -205,7 +205,7 @@ describe('how it counts', () => {
   it('fetches the sentence in the colleague\'s voice and "Kunt u dat herhalen?" in yours', () => {
     const lines = exerciseLines(ex, 'f');
     expect(lines.map((l) => l.text)).toEqual([ex.sentence.nl, 'Kunt u dat herhalen?']);
-    expect(lines[0].voice).toBe(voiceFor(snapColleague(ex.sentence.id)));
+    expect(lines[0].voice).toBe(voiceFor(snapColleague(ex.sentence)));
   });
 });
 
