@@ -520,7 +520,7 @@ export default {
         </g>
       ) }]} />
       <Move kind="show">
-        <Motion x={62} y={40} dir={-90} spread={140} n={3} len={6} gap={32} color={PAL.sky} width={3.4} />
+        <Motion x={60} y={45.5} dir={-90} spread={140} n={3} len={5} gap={21} color={PAL.sky} width={3.2} />
       </Move>
     </g>
   ),
@@ -694,12 +694,13 @@ export default {
             <rect x={74} y={78} width={24} height={28} rx="5" fill={PAL.white} />
             <rect x={90} y={78} width={8} height={28} rx="4" fill={PAL.paperShade} />
             <ellipse cx={86} cy={80} rx={11} ry={3} fill={PAL.brown} />
+            {/* The steam, with the mug (it is as large as the hand lets the mug be) */}
+            <Move kind="rise" dy={14}>
+              <path d="M80 72Q76 66 80 60Q84 54 80 48M90 70Q86 64 90 58Q94 52 90 46" fill="none" stroke={PAL.mist} strokeWidth="3.4" strokeLinecap="round" />
+            </Move>
           </g>
         ) }]} />
       </g>
-      <Move kind="rise" dy={14}>
-        <path d="M80 72Q76 66 80 60Q84 54 80 48M90 70Q86 64 90 58Q94 52 90 46" fill="none" stroke={PAL.mist} strokeWidth="3.4" strokeLinecap="round" />
-      </Move>
     </g>
   ),
 
