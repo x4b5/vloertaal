@@ -218,12 +218,12 @@ describe('the screens show the themes as plain headers (never a button)', () => 
     expect(m).toContain('Twoja branża · Budownictwo');
     // The other sectors: a row each, Bouw itself not among them.
     expect([...m.matchAll(/data-sector="([^"]+)"/g)].map((x) => x[1])).toEqual(SECTOR_ORDER.filter((id) => id !== 'construction'));
-    // Above them the six domains of "Kies je sector" as plain headings (the owner's choice, 6 December
-    // 2026), each above its own sectors, never a button.
-    expect([...m.matchAll(/data-domain="([^"]+)"/g)].map((x) => x[1])).toEqual(sectorGroups.map((g) => g.id));
-    for (const li of m.match(/<li class="domain-head[\s\S]*?<\/li>/g) ?? []) expect(li).not.toMatch(/<(button|a)\b/);
+    // Above them the six kinds of work ("soorten werk") of "Waar werk je?" as plain headings (the
+    // owner's choice, 6 December 2026), each above its own sectors, never a button.
+    expect([...m.matchAll(/data-kind="([^"]+)"/g)].map((x) => x[1])).toEqual(sectorGroups.map((g) => g.id));
+    for (const li of m.match(/<li class="work-kind-head[\s\S]*?<\/li>/g) ?? []) expect(li).not.toMatch(/<(button|a)\b/);
     expect(m).toContain('aria-label="Budownictwo i technika · Bouw en techniek"');
-    const order = [...m.matchAll(/data-(domain|sector)="([^"]+)"/g)].map((x) => x[2]);
+    const order = [...m.matchAll(/data-(kind|sector)="([^"]+)"/g)].map((x) => x[2]);
     for (const g of sectorGroups) {
       const at = order.indexOf(g.id);
       const mine = g.sectors.filter((id) => id !== 'construction');

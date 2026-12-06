@@ -140,18 +140,19 @@ export function SectorBlockRow({ block, lang, completed, open, onToggle }: {
 }
 
 /**
- * A domain's heading above its sectors (the six domains of "Kies je sector": "Bouw en techniek"
- * above Bouw, Techniek and Garage; the owner's choice, 6 December 2026). A plain header like a
- * theme's, never a button: it costs no tap, it only shows which sectors belong together.
+ * A kind of work ("soort werk") above its sectors: the six kinds of work of "Waar werk je?"
+ * ("Bouw en techniek" above Bouw, Techniek and Garage; the owner's choice and name, 6 December
+ * 2026). A plain header like a theme's, never a button: it costs no tap, it only shows which
+ * sectors belong together.
  */
-export function DomainHeadRow({ domain, lang }: { domain: SectorGroup; lang?: HelpLanguage }) {
-  const text = ui(domain.key, lang);
+export function WorkKindHeadRow({ kind, lang }: { kind: SectorGroup; lang?: HelpLanguage }) {
+  const text = ui(kind.key, lang);
   const rtl = lang?.dir === 'rtl';
   return (
-    <li className="domain-head" data-domain={domain.id}>
-      <h3 className="domain-title" aria-label={dutchUi(lang) ? domain.nl : `${said(text)} · ${domain.nl}`} dir={rtl ? 'rtl' : undefined}>
-        <span className="domain-names" aria-hidden>
-          {dutchUi(lang) ? <span className="domain-nl" lang="nl">{domain.nl}</span> : <NlPair nlFirst nl={domain.nl} nlClass="domain-nl" dir={rtl ? 'ltr' : undefined} className="domain-help" text={text} />}
+    <li className="work-kind-head" data-kind={kind.id}>
+      <h3 className="work-kind-title" aria-label={dutchUi(lang) ? kind.nl : `${said(text)} · ${kind.nl}`} dir={rtl ? 'rtl' : undefined}>
+        <span className="work-kind-names" aria-hidden>
+          {dutchUi(lang) ? <span className="work-kind-nl" lang="nl">{kind.nl}</span> : <NlPair nlFirst nl={kind.nl} nlClass="work-kind-nl" dir={rtl ? 'ltr' : undefined} className="work-kind-help" text={text} />}
         </span>
       </h3>
     </li>

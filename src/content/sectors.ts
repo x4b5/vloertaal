@@ -234,8 +234,10 @@ export function sectorFirstFocus(sector: SectorChoice | undefined, track: Track 
 export const FOCUS_FOLLOW_UP: Readonly<Record<string, string>> = { 'u.safety': 'u.emergency' };
 
 /**
- * The sector choice in two small steps: first a list of one kind of row (the three kinds of work
- * and "Weet ik nog niet", the list exception of max 3), then the three sectors of the group picked.
+ * The sector choice in two small steps: first a list of one kind of row (the six kinds of work
+ * and "Weet ik nog niet"), then the three sectors of the group picked. A group is a "soort werk"
+ * (kind of work: the owner's name, 6 December 2026); All topics shows them as headings above the
+ * other sectors.
  * "Weet ik nog niet" is a row of its own on the first step: it gives the choice 'none'.
  */
 export type SectorGroupId = 'build' | 'make' | 'outdoor' | 'care' | 'service' | 'shop';
