@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { CastHead } from '../../components/Characters';
 import { Bust } from '../bust';
-import { Hand, PAL, SKIN } from '../kit';
+import { PAL } from '../kit';
 
 /** A heart, centred near (x, y), `s` times 1. */
 const heart = (x: number, y: number, s: number) =>
@@ -22,11 +22,9 @@ export default {
         <path d="M86 102C95 108 102 118 102 134H86Z" fill={PAL.purpleShade} opacity=".6" />
       </g>
       {/* Amina, his daughter */}
-      <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" />
-      {/* Her arm round his shoulders, behind his head, her flat hand on his far shoulder (5 December
-          2026, pose "side") */}
-      <path d="M46 106Q64 96 78.5 86.6" fill="none" stroke="#357646" strokeWidth="8" strokeLinecap="butt" />
-      <Hand pose="side" x={83.6} y={90.9} rotate={130} scale={0.56} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} arm={12} />
+      {/* Her arm round his shoulders, from her own shoulder, behind his head, her flat hand on his far
+          shoulder (pose "side", 6 December 2026) */}
+      <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 83.6, y: 90.9, rotate: 130, scale: 0.56, fore: 15 }]} />
       <g transform="translate(84.2 124) scale(0.56) translate(-60 -134)">
         <CastHead who="henk" expr="pleased" />
       </g>

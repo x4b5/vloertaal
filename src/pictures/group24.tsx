@@ -249,8 +249,8 @@ export default {
         <circle cx="65" cy="30" r="2" fill={PAL.line} />
         <circle cx="87" cy="30" r="2" fill={PAL.line} />
       </Bubble>
-      <Bust who="bram" x={36} y={124} scale={0.6} talk bold />
-      <Hand pose="point" x={78} y={112} rotate={-6} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={20} />
+      {/* His finger up, the arm from the shoulder (6 December 2026) */}
+      <Bust who="bram" x={36} y={124} scale={0.6} talk bold reach={[{ side: 'r', pose: 'point', x: 80, y: 92, rotate: -4, scale: 0.56, elbow: [78, 118] }]} />
     </g>
   ),
 
@@ -732,12 +732,9 @@ export default {
       <Tomato x={100} y={44} r={7} />
       <Tomato x={98} y={92} r={7} ripe={false} />
       <path d="M92 54L84 62" stroke={PAL.greenShade} strokeWidth="2.4" strokeLinecap="round" />
-      <Bust who="amina" x={39.2} y={126} scale={0.64} expr="pleased" bold />
-      {/* Her hand, holding the tomato she just picked */}
-      <Move kind="from" dx={8} dy={-20}>
-        <Hand pose="hold" x={74} y={98} rotate={14} scale={0.6} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
-        <Tomato x={78} y={83} r={9} />
-      </Move>
+      {/* Her hand, holding the tomato she just picked, brought down from the plant; her arm from the
+          shoulder (6 December 2026) */}
+      <Bust who="amina" x={39.2} y={126} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 74, y: 98, rotate: 14, scale: 0.6, elbow: [70, 122], move: { kind: 'turn', turn: 25 }, over: <Tomato x={78} y={83} r={9} /> }]} />
     </g>
   ),
 

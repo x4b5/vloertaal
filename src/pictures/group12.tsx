@@ -245,10 +245,8 @@ export default {
   // On the intro card it plays once and slowly (it happens once: one question is asked).
   'w.vraagstellen': () => (
     <g>
-      <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" />
-      <Move kind="from" dy={26} once>
-        <Hand pose="open" x={90} y={86} rotate={10} scale={0.74} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
-      </Move>
+      {/* Her hand goes up, the arm from the shoulder (6 December 2026) */}
+      <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 93, y: 64, rotate: 6, scale: 0.66, mirror: true, elbow: [89, 96], move: { kind: 'turn', turn: 40, once: true } }]} />
       <Move kind="show">
         <Bubble x={8} y={6} w={42} h={34} tail="right">
           <QuestionMark x={29} y={23} size={26} color={PAL.sky} />
@@ -355,8 +353,8 @@ export default {
     <g>
       <Bust who="amina" x={94} y={116} scale={0.44} expr="neutral" />
       <Bust who="jada" x={60} y={124} scale={0.48} tilt={-8} expr="joy" squint />
-      <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" />
-      <Hand pose="side" x={40} y={112} rotate={-4} scale={0.4} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={20} mirror />
+      {/* His hand beside his mouth, the arm from the shoulder (6 December 2026) */}
+      <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
       <Bubble x={8} y={12} w={40} h={24} tail="right" fill={PAL.paper} depth={PAL.mist}>
         <Dots cx={28} cy={24} gap={9} r={3} color={PAL.line} />
       </Bubble>
@@ -534,9 +532,9 @@ export default {
   // On the intro card it plays once and slowly (it happens once: it ends done, with the tick).
   'w.uitleggen': () => (
     <g>
-      <Bust who="henk" x={36.4} y={124} scale={0.58} expr="pleased" talk />
       <Bust who="jada" x={90.7} y={124} scale={0.44} expr="thinking" flip />
-      <Hand pose="open" x={60} y={104} rotate={30} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} mirror />
+      {/* His open hand explains, the arm from the shoulder (6 December 2026) */}
+      <Bust who="henk" x={36.4} y={124} scale={0.58} expr="pleased" talk reach={[{ side: 'r', x: 68, y: 106, rotate: 24, scale: 0.5, mirror: true, elbow: [63, 124] }]} />
       <Bubble x={40} y={6} w={72} h={40} tail="left">
         <rect x={48} y={16} width={16} height={16} rx="3" fill={PAL.card} />
         <path d="M54 16V22" stroke={PAL.cardShade} strokeWidth="3" />
@@ -576,16 +574,14 @@ export default {
   // On the intro card it plays once and slowly (it happens once: one no).
   'w.neezeggen': () => (
     <g>
-      <Bust who="bram" x={44} y={124} scale={0.66} expr="neutral" />
+      {/* His hand up: no. The arm from the shoulder (6 December 2026) */}
+      <Bust who="bram" x={44} y={124} scale={0.66} expr="neutral" reach={[{ side: 'r', x: 86, y: 88, rotate: 4, scale: 0.6, mirror: true, elbow: [86, 116], move: { kind: 'turn', turn: 30 } }]} />
       <Motion x={20} y={76} dir={180} spread={40} n={2} len={7} gap={8} color={PAL.line} width={3} />
       <Bubble x={64} y={8} w={46} h={38} tail="left" fill="#ffe1db" depth={PAL.redLight}>
         <Move kind="show" once>
           <Cross x={87} y={27} r={13} />
         </Move>
       </Bubble>
-      <Move kind="from" dy={24}>
-        <Hand pose="open" x={84} y={92} rotate={4} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={36} mirror />
-      </Move>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

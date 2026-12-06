@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Hand, PAL, SKIN, Shade } from '../kit';
+import { PAL, SKIN, Shade } from '../kit';
 
 /** A small molar (as in "het gaatje"), drawn at a third of its size. */
 const TOOTH =
@@ -12,12 +12,12 @@ export default {
   // injury, nothing sore drawn.
   'w.kiespijn': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bust who="henk" x={48} y={132} scale={0.84} emotion="pain" tilt={6} bold />
-      {/* The swollen cheek: a round bulge over the face's edge, a little red */}
-      <ellipse cx="62.5" cy="81" rx="9" ry="10.5" fill={SKIN.henk[0]} />
-      <ellipse cx="61.5" cy="82" rx="6.2" ry="7" fill={PAL.blush} opacity=".55" />
-      {/* His hand laid flat against it, the palm on the cheek (the kit's "side", 5 December 2026) */}
-      <Hand pose="side" x={76} y={104} rotate={-9} scale={0.72} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} mirror />
+      {/* The swollen cheek: a round bulge over the face's edge, a little red; his hand laid flat
+          against it, the palm on the cheek (the kit's "side"), the elbow down and out (6 December 2026) */}
+      <Bust who="henk" x={48} y={132} scale={0.84} emotion="pain" tilt={6} bold reach={[{ side: 'r', pose: 'side', x: 76, y: 104, rotate: -9, scale: 0.72, mirror: true, elbow: [88, 130], hold: <>
+        <ellipse cx="62.5" cy="81" rx="9" ry="10.5" fill={SKIN.henk[0]} />
+        <ellipse cx="61.5" cy="82" rx="6.2" ry="7" fill={PAL.blush} opacity=".55" />
+      </> }]} />
       {/* Throb marks by the jaw */}
       <path d="M90 70L99 66M92 80L102 80M90 90L99 94" stroke={PAL.red} strokeWidth="3.6" />
       {/* A small tooth: where it hurts */}

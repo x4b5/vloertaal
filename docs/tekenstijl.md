@@ -241,6 +241,15 @@ splash and the app icons.
   for the arms; `children` sit between the body and the near arm (a box in the hands). A stranger
   (the middleman, the bailiff) is `Figure who="stranger"` or `StrangerBust`: a man in a dark suit with
   an adult head but no face, never a new face. Two hands shaking are the kit's `Handshake`.
+- **Arms joined to the body** (owner's choice, 6 December 2026: "de arm staat los van het lijf"): a
+  cast member's own hand on a bust picture is drawn with `Bust reach`, never as a loose `Hand` with a
+  sleeve stub next to the bust. The arm runs from the shoulder: the upper arm under the clothes'
+  shoulder (the torso's shoulder bulge on that side is cut away, so the side never shows two arms),
+  an elbow below or level with the shoulder and out to the side, the forearm and the kit's hand over
+  the body. Give the wrist (`x`, `y`), the `pose` and, best, the `elbow`; a held thing goes in `hold`
+  (under the fingers) or `over` (over them), something between forearm and hand in `front`, a table
+  under the forearm in `under`, a vest that must follow the cut in `wear`. A hand of someone else (a
+  carer, a hand from off the card) stays a `Hand`.
 
 ### Kinderen (5 December 2026)
 

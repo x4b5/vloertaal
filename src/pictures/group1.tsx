@@ -41,9 +41,9 @@ export default {
       <Move kind="slow" dy={30} once>
         <Sun cx={30} cy={36} r={15} />
       </Move>
-      <Bust who="amina" x={50} y={116} scale={0.7} expr="joy" />
-      <Hand pose="open" x={96} y={82} rotate={14} scale={0.74} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      <Motion x={101} y={36} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
+      {/* She waves, her arm raised from the shoulder (6 December 2026, as "hallo") */}
+      <Bust who="amina" x={50} y={116} scale={0.7} expr="joy" reach={[{ side: 'r', x: 100, y: 58, rotate: 6, scale: 0.72, fore: 26 }]} />
+      <Motion x={106} y={22} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
     </g>
   ),
 
@@ -55,9 +55,8 @@ export default {
   // Round 8 (5 December 2026): Jada bigger and the cup half the size, so it no longer reads as "de koffie".
   'w.dankjewel': () => (
     <g>
-      <Bust who="jada" x={46} y={124} scale={0.8} expr="joy" squint tilt={-5} />
-      {/* Jada's hand on her heart */}
-      <Hand pose="side" x={36} y={124} rotate={52} scale={0.64} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      {/* Jada's hand on her heart, her arm from the shoulder (6 December 2026) */}
+      <Bust who="jada" x={46} y={124} scale={0.8} expr="joy" squint tilt={-5} reach={[{ side: 'l', pose: 'side', x: 33, y: 113, rotate: 58, scale: 0.64, elbow: [13, 127] }]} />
       {/* The coffee, small, held out by Bram's hand */}
       <g transform="translate(96 62) scale(0.56) translate(-86 -66)">
         <Move kind="rise" dy={12}>
@@ -103,10 +102,8 @@ export default {
   // hand waves to and fro around the wrist (the owner, 30 November 2026).
   'w.totmorgen': () => (
     <g>
-      <Bust who="bram" x={44} y={124} scale={0.72} expr="pleased" />
-      <Move kind="wave" turn={18} at={[88, 104]}>
-        <Hand pose="open" x={88} y={104} rotate={12} scale={0.66} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-      </Move>
+      {/* He waves, his arm from the shoulder (6 December 2026) */}
+      <Bust who="bram" x={44} y={124} scale={0.72} expr="pleased" reach={[{ side: 'r', x: 92, y: 80, rotate: 8, scale: 0.66, elbow: [90, 108], move: { kind: 'wave', turn: 14 } }]} />
       {/* Tomorrow on the calendar: a small page, the next day's square with a sun */}
       <rect x="80" y="12" width="30" height="30" rx="2" fill={PAL.paperShade} transform="translate(0 2.5)" />
       <rect x="80" y="12" width="30" height="30" rx="2" fill={PAL.white} />
@@ -127,10 +124,10 @@ export default {
   // "de baas": Henk stands above his team and points the way; two workers look up at him.
   'w.baas': () => (
     <g>
-      <Bust who="henk" x={58} y={84} scale={0.56} expr="neutral" />
+      {/* His finger points the way, the arm from the shoulder (6 December 2026) */}
+      <Bust who="henk" x={58} y={84} scale={0.56} expr="neutral" reach={[{ side: 'r', pose: 'point', x: 97, y: 60, rotate: 36, scale: 0.56, elbow: [88, 77] }]} />
       <path d="M56.3 70.6H59.7L60.6 73.3L59.1 82H56.9L55.4 73.3Z" fill={PAL.red} />
       <rect x="55.8" y="69.4" width="4.4" height="3.6" rx="1.2" fill={PAL.redShade} />
-      <Hand pose="point" x={94} y={64} rotate={40} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <Bust who="bram" x={33} y={124} scale={0.42} expr="neutral" />
       <Bust who="jada" x={88} y={124} scale={0.42} expr="neutral" flip />
     </g>
@@ -140,23 +137,23 @@ export default {
   // hi-vis vest, talking into his radio (unlike "de baas", Henk in his suit and tie).
   'w.leidinggevende': () => (
     <g>
-      <Bust who="henk" x={50} y={120} scale={0.7} expr="neutral" />
-      {/* Hi-vis vest over the jacket */}
-      <g transform="translate(50 120) scale(0.7) translate(-60 -134)">
-        <path d="M22 134C22 112 30 100 44 96L54 134Z M98 134C98 112 90 100 76 96L66 134Z" fill={PAL.orange} />
-        <path d="M24 118H51M69 118H96" stroke={PAL.silver} strokeWidth="7" />
-        <path d="M24 121H51M69 121H96" stroke={PAL.silverShade} strokeWidth="1.6" />
-        <path d="M86 102C94 108 98 120 98 134H86Z" fill={PAL.orangeShade} opacity=".7" />
-      </g>
+      {/* Hi-vis vest over the jacket; his fingers round the lower end of the radio (the hold pose),
+          his arm from the shoulder (6 December 2026) */}
+      <Bust who="henk" x={50} y={120} scale={0.7} expr="neutral"
+        wear={<>
+          <path d="M22 134C22 112 30 100 44 96L54 134Z M98 134C98 112 90 100 76 96L66 134Z" fill={PAL.orange} />
+          <path d="M24 118H51M69 118H96" stroke={PAL.silver} strokeWidth="7" />
+          <path d="M24 121H51M69 121H96" stroke={PAL.silverShade} strokeWidth="1.6" />
+          <path d="M86 102C94 108 98 120 98 134H86Z" fill={PAL.orangeShade} opacity=".7" />
+        </>}
+        reach={[{ side: 'r', pose: 'hold', x: 95, y: 93, rotate: -6, scale: 0.6, elbow: [96, 119], hold: <>
+          <path d="M96 50V36" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
+          <rect x="86" y="48" width="18" height="34" rx="5" fill={PAL.slate} />
+          <rect x="90" y="54" width="10" height="9" rx="2" fill={PAL.ice} />
+          <path d="M91 69H99M91 74H99" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
+        </> }]} />
       {/* White leader's helmet */}
       <HardHat x={50} y={55.5} s={0.54} worn color="white" />
-      {/* Radio */}
-      <path d="M96 50V36" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
-      <rect x="86" y="48" width="18" height="34" rx="5" fill={PAL.slate} />
-      <rect x="90" y="54" width="10" height="9" rx="2" fill={PAL.ice} />
-      <path d="M91 69H99M91 74H99" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
-      {/* His fingers round the lower end of the radio (the hold pose) */}
-      <Hand pose="hold" x={95} y={93} rotate={-6} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <Motion x={98} y={36} dir={-50} spread={60} n={2} len={6} gap={7} color={PAL.sky} width={3.2} />
     </g>
   ),
@@ -165,16 +162,14 @@ export default {
   // further back to where it is drawn.
   'w.werk': () => (
     <g>
-      <Bust who="bram" x={44} y={116} scale={0.68} expr="neutral" />
-      <Move kind="turn" turn={35} at={[88, 84]}>
-      <g transform="rotate(-24 88 78)">
-        <path d="M88 86V30" stroke={PAL.wood} strokeWidth="8" strokeLinecap="round" />
-        <rect x="70" y="18" width="36" height="15" rx="4" fill={PAL.slate} />
-        <rect x="70" y="18" width="12" height="15" rx="4" fill={PAL.steel} />
-        {/* His fist round the handle (5 December 2026, pose "grip"), the arm from his shoulder */}
-        <Hand pose="grip" x={78.7} y={76} rotate={90} scale={0.62} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
-      </g>
-      </Move>
+      {/* His fist round the handle (pose "grip"), the arm out from his shoulder swings it (6 December 2026) */}
+      <Bust who="bram" x={44} y={116} scale={0.68} expr="neutral" reach={[{ side: 'r', pose: 'grip', x: 78.7, y: 80, rotate: 66, scale: 0.62, elbow: [68, 88], move: { kind: 'turn', turn: 30 }, hold: (
+        <g transform="rotate(-24 88 78)">
+          <path d="M88 86V30" stroke={PAL.wood} strokeWidth="8" strokeLinecap="round" />
+          <rect x="70" y="18" width="36" height="15" rx="4" fill={PAL.slate} />
+          <rect x="70" y="18" width="12" height="15" rx="4" fill={PAL.steel} />
+        </g>
+      ) }]} />
       <Motion x={70} y={14} dir={-150} spread={60} len={8} gap={8} color={PAL.sky} width={3.6} />
     </g>
   ),

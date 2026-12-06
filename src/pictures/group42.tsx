@@ -1,6 +1,6 @@
 import type { JSX, ReactNode } from 'react';
 import { Bust } from './bust';
-import { Clock, Hand, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Clock, PAL, Shade, Shine, Sparkle } from './kit';
 
 /**
  * Word pictures, group 42 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

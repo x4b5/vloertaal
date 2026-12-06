@@ -516,14 +516,14 @@ export default {
   // "het telefoontje": the phone call — Bram on the phone, phone at his ear, talking
   'w.telefoontje': () => (
     <g>
-      <Bust who="bram" x={44} y={122} scale={0.74} expr="pleased" talk />
-      {/* Phone held to the ear */}
-      <g transform="translate(3 0) rotate(14 66 66)">
-        <rect x="58" y="46" width="15" height="32" rx="4" fill={PAL.slateDark} />
-        <rect x="56" y="44" width="15" height="32" rx="4" fill={PAL.slate} />
-      </g>
-      {/* His fingers round the back of the phone (5 December 2026, pose "hold") */}
-      <Hand pose="hold" x={67} y={77} rotate={14} scale={0.7} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={50} />
+      {/* Phone held to the ear, his fingers round its back (pose "hold"); his arm from the shoulder,
+          the elbow down and out (6 December 2026) */}
+      <Bust who="bram" x={44} y={122} scale={0.74} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 68, y: 80, rotate: 6, scale: 0.7, elbow: [80, 118], hold: (
+        <g transform="translate(3 2) rotate(6 66 66)">
+          <rect x="58" y="46" width="15" height="32" rx="4" fill={PAL.slateDark} />
+          <rect x="56" y="44" width="15" height="32" rx="4" fill={PAL.slate} />
+        </g>
+      ) }]} />
       <Bubble x={74} y={12} w={38} h={26} tail="left">
         <Dots cx={93} cy={25} gap={9} r={3.2} color={PAL.sky} />
       </Bubble>

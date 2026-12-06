@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Hand, PAL, SKIN } from '../kit';
+import { PAL } from '../kit';
 
 export default {
   // "de leraar": the teacher — Henk in front of a green school board with chalk shapes on it (a
@@ -18,10 +18,9 @@ export default {
       <circle cx="58" cy="36" r="8" fill="none" stroke={PAL.white} strokeWidth="2.6" opacity=".9" />
       <path d="M50 52H72M50 58H64" stroke={PAL.white} strokeWidth="2.4" opacity=".75" />
       {/* Henk, pointing at the board */}
-      <Bust who="henk" x={76.2} y={120} scale={0.72} expr="pleased" flip bold />
-      {/* His forearm in its sleeve up to the kit's pointing hand (pose "press", 5 December 2026): the
+      {/* His arm from the shoulder up to the kit's pointing hand (pose "press", 6 December 2026): the
           fingertip on the chalk lines */}
-      <Hand pose="press" x={61.6} y={84} rotate={-25} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={44} />
+      <Bust who="henk" x={76.2} y={120} scale={0.72} expr="pleased" flip bold reach={[{ side: 'l', pose: 'press', x: 47, y: 80, scale: 0.6, elbow: [40, 100] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

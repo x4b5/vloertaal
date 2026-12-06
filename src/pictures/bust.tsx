@@ -99,11 +99,16 @@ export interface Reach {
    *  along it unless `rotate` is given (then the wrist bends a little). */
   elbow?: Pt;
   /** The forearm and hand wave or turn about the elbow. */
-  move?: { kind: MoveKind; turn?: number; once?: boolean };
+  move?: { kind: MoveKind; turn?: number; once?: boolean; dx?: number; dy?: number };
   /** Drawn just before the hand (a held thing). */
   hold?: ReactNode;
   /** Drawn just after the hand (a thing that lies on the fingers). */
   over?: ReactNode;
+  /** Drawn between the forearm and the hand, standing still when they move (a table the forearm is
+   *  behind, with the hand over it). */
+  front?: ReactNode;
+  /** Drawn over the body but under the forearm, standing still (a table the forearm rests on). */
+  under?: ReactNode;
 }
 
 /** Like `limb`, but cut off straight at q (a sleeve's hem); `round` false cuts p straight as well. */
@@ -128,7 +133,7 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   const [sleeve, cuff] = BUST_SLEEVE[who];
   const skin = SKIN[who];
   const bare = who === 'jada';
-  const S: Pt = [bx + ((a.side === 'l' ? 29 : 91) - 60) * k, by + (101 - 134) * k];
+  const S0: Pt = [bx + ((a.side === 'l' ? 29 : 91) - 60) * k, by + (101 - 134) * k];
   const W: Pt = [a.x, a.y];
   const along = a.elbow ? (Math.atan2(W[0] - a.elbow[0], a.elbow[1] - W[1]) * 180) / Math.PI : 0;
   const rot = a.rotate ?? along;
@@ -142,6 +147,11 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   const wW = (bare ? 15 : 22) * hs;
   const wE = Math.max(wW * (bare ? 1.25 : 1.06), (bare ? 14 : 15) * (k / 0.72));
   const wS = Math.max(wE * 1.1, (bare ? 16 : 18) * (k / 0.72));
+  // An arm that hangs down starts a little lower, so its round top is the shoulder itself and does
+  // not stand up above the shoulder line (a raised or a level arm keeps the shoulder point).
+  const d0 = Math.hypot(E[0] - S0[0], E[1] - S0[1]) || 1;
+  const down = Math.max(0, (E[1] - S0[1]) / d0);
+  const S: Pt = [S0[0] + (a.side === 'l' ? -1 : 1) * down * 1.2 * k, S0[1] + down * (wS / 2 - 3.2 * k)];
   // Jada's short T-shirt sleeve over the top of the arm: cut off straight, with a hem in its shade,
   // so it reads apart from her body (not a ball on the shoulder).
   const upperLen = Math.hypot(E[0] - S[0], E[1] - S[1]);
@@ -156,16 +166,23 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
       {bare && <path d={stub(at(S, E, sl - hem), at(S, E, sl), wS * 1.13, wS * 1.12, false)} fill={cuff} />}
     </g>
   );
-  const lower = (
+  const forearm = (
     <>
       <circle cx={r1(E[0])} cy={r1(E[1])} r={r1(wE / 2)} fill={bare ? skin[0] : sleeve} />
       <path d={limb(E, into, wE, wW)} fill={bare ? skin[0] : sleeve} />
+    </>
+  );
+  const hand = (
+    <>
       {a.hold}
       <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} />
       {a.over}
     </>
   );
-  return { upper, lower: a.move ? <Move kind={a.move.kind} turn={a.move.turn} once={a.move.once} at={E}>{lower}</Move> : lower };
+  const m = a.move;
+  const moved = (part: ReactNode) => (m ? <Move kind={m.kind} turn={m.turn} dx={m.dx} dy={m.dy} once={m.once} at={E}>{part}</Move> : part);
+  // `front` (a table edge, a counter) lies between the forearm and the hand and stands still.
+  return { upper, lower: <>{a.under}{a.front ? <>{moved(forearm)}{a.front}{moved(hand)}</> : moved(<>{forearm}{hand}</>)}</> };
 }
 
 /**

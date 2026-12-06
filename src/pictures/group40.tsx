@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Box, Bubble, CurveArrow, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Box, Bubble, CurveArrow, Dots, Ground, Motion, Move, PAL, Shade, Shine, Sparkle } from './kit';
 
 /**
  * Word pictures, group 40 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -118,11 +118,8 @@ export default {
   // Once and slowly (the hand goes up: it happens once).
   'w.handopsteken': () => (
     <g>
-      <Bust who="jada" x={52} y={122} scale={0.66} expr="pleased" />
-      <Move kind="from" dy={30} once>
-        {/* The sleeve runs down to the card's edge: a raised arm, not a hand in the air (5 December 2026) */}
-        <Hand pose="open" x={90} y={46} rotate={4} scale={0.6} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={128} />
-      </Move>
+      {/* A raised arm from her shoulder, not a hand in the air (6 December 2026) */}
+      <Bust who="jada" x={52} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', x: 92, y: 52, rotate: 4, scale: 0.6, elbow: [94, 84], move: { kind: 'turn', turn: 50, once: true } }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

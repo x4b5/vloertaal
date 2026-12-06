@@ -349,16 +349,14 @@ export default {
   'w.solliciteren': () => (
     <g>
       {/* Henk behind his desk */}
-      <Bust who="henk" x={88} y={118} scale={0.58} expr="pleased" />
+      {/* His flat hand out across the desk, the elbow on it (6 December 2026) */}
+      <Bust who="henk" x={88} y={118} scale={0.58} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 82, y: 90, rotate: -90, scale: 0.5, elbow: [103, 96] }]} />
       <rect x="54" y="98" width="66" height="8" rx="1" fill={PAL.wood} />
       <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
-      <Hand pose="side" x={82} y={90} rotate={-90} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={20} />
-      {/* Jada, handing over her CV */}
-      <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" />
-      <Move kind="from" dx={-16} dy={14} once>
+      {/* Jada, handing over her CV, her arm from the shoulder brings it */}
+      <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 50, y: 108, rotate: 10, scale: 0.62, elbow: [52, 130], move: { kind: 'turn', turn: -25, once: true }, hold: (
         <CvSheet x={46} y={40} w={30} h={40} who="jada" rot={6} id="g10-sol-cv" />
-        <Hand pose="pinch" x={50} y={108} rotate={10} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={20} />
-      </Move>
+      ) }]} />
     </g>
   ),
 
@@ -411,14 +409,15 @@ export default {
   // On the intro card the phone in his hand rocks: it buzzes (three rounds).
   'w.oproepkracht': () => (
     <g>
-      <Bust who="bram" x={39.6} y={122} scale={0.64} expr="pleased" />
-      <Move kind="turn" turn={-25} at={[59, 84]}>
-        <g transform="rotate(14 62 72)">
-          <Phone x={54} y={54} w={16} h={30} />
-        </g>
-      </Move>
-      {/* His hand round the lower half of the phone (the hold pose, the phone over its gap) */}
-      <Hand pose="hold" x={63} y={95} rotate={14} scale={0.5} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+      {/* His hand round the lower half of the ringing phone (the hold pose, the phone over its gap),
+          his arm from the shoulder, the elbow down (6 December 2026) */}
+      <Bust who="bram" x={39.6} y={122} scale={0.64} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 63, y: 95, rotate: 14, scale: 0.5, elbow: [62, 121], hold: (
+        <Move kind="turn" turn={-25} at={[59, 84]}>
+          <g transform="rotate(14 62 72)">
+            <Phone x={54} y={54} w={16} h={30} />
+          </g>
+        </Move>
+      ) }]} />
       <Bubble x={60} y={6} w={52} h={54} tail="left">
         <Calendar x={70} y={17} w={32} h={38} mark={6} />
       </Bubble>
@@ -549,10 +548,9 @@ export default {
     <g>
       <Ground cx={78} cy={106} rx={30} ry={4} />
       <House x={82} y={106} s={1.02} />
-      <Bust who="henk" x={40} y={122} scale={0.62} expr="pleased" />
-      {/* He holds the ring up between thumb and finger; the keys hang behind his hand */}
-      <Keys x={72} y={58} s={1} />
-      <Hand pose="pinch" x={62.8} y={72.7} rotate={10} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={80} />
+      {/* He holds the ring up between thumb and finger; the keys hang behind his hand; his arm from
+          the shoulder (6 December 2026) */}
+      <Bust who="henk" x={40} y={122} scale={0.62} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 76, y: 75, rotate: -8, scale: 0.6, elbow: [80, 104], hold: <Keys x={78.3} y={58.5} s={1} /> }]} />
     </g>
   ),
 
@@ -569,10 +567,9 @@ export default {
   // last round) the passport goes from her hand away to his, at an even pace, once and slowly.
   'w.afpakken': () => (
     <g>
-      <Bust who="amina" x={28} y={124} scale={0.54} emotion="worried" />
+      {/* Her empty hand, reaching after it, the arm from her shoulder (6 December 2026) */}
+      <Bust who="amina" x={28} y={124} scale={0.54} emotion="worried" reach={[{ side: 'r', x: 56, y: 99, rotate: 22, scale: 0.46, elbow: [53, 115] }]} />
       <StrangerBust x={94} y={124} scale={0.54} />
-      {/* Her empty hand, reaching after it */}
-      <Hand pose="open" x={48} y={98} rotate={40} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={20} />
       <Move kind="from" dx={-30} dy={20} once>
         <Passport cx={80} cy={62} s={0.46} rot={8} />
         <Hand pose="pinch" x={80} y={98} rotate={-12} scale={0.6} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={20} />
@@ -680,13 +677,14 @@ export default {
       <rect x="62" y="38" width="46" height="50" rx="1" fill={TINT} />
       <JobCard x={64} y={42} icon="hat" rot={-3} />
       <JobCard x={80} y={52} icon="box" rot={4} />
-      <Bust who="amina" x={30} y={124} scale={0.6} expr="thinking" />
-      {/* The magnifier, big over the ads */}
-      <path d="M58 92L70 72" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
-      <circle cx="78" cy="58" r="17" fill={TINT} opacity=".45" />
-      <circle cx="78" cy="58" r="17" fill="none" stroke={PAL.slate} strokeWidth="5" />
-      <Shine d="M68 52A11 11 0 0 1 74 46" width={3} opacity={0.8} />
-      <Hand pose="grip" x={62.6} y={88.4} rotate={-59} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* The magnifier, big over the ads, its handle along her forearm (the hold pose); her arm from
+          the shoulder, the elbow down (6 December 2026) */}
+      <Bust who="amina" x={30} y={124} scale={0.6} expr="thinking" reach={[{ side: 'r', pose: 'hold', x: 61.5, y: 99.6, scale: 0.5, elbow: [51, 117], hold: <>
+        <path d="M66 92L78 72" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
+        <circle cx="86" cy="58" r="17" fill={TINT} opacity=".45" />
+        <circle cx="86" cy="58" r="17" fill="none" stroke={PAL.slate} strokeWidth="5" />
+        <Shine d="M76 52A11 11 0 0 1 82 46" width={3} opacity={0.8} />
+      </> }]} />
     </g>
   ),
 

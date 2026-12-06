@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, Shine } from '../kit';
+import { PAL, Shine } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -12,8 +12,7 @@ export default {
       <path d="M56 38L86 14L116 38Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="4" />
       <rect x="88" y="46" width="16" height="16" rx="1.5" fill={PAL.sky} />
       {/* Amina, waving */}
-      <Bust who="amina" x={52} y={124} scale={0.72} expr="pleased" bold />
-      <Hand pose="open" x={86} y={74} rotate={16} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Bust who="amina" x={52} y={124} scale={0.72} expr="pleased" bold reach={[{ side: 'r', x: 95, y: 68, scale: 0.56, elbow: [92, 96] }]} />
       {/* The garden fence in front */}
       {[12, 26, 40, 54, 68, 82, 96].map((x) => (
         <path key={x} d={`M${x} 110V90L${x + 5} 85L${x + 10} 90V110Z`} fill={PAL.white} />

@@ -221,22 +221,18 @@ export default {
   // Once and slowly (one drink: it happens once).
   'w.drinken': () => (
     <g>
-      <Bust who="amina" x={49.9} y={120} scale={0.84} />
-      {/* Her forearm comes up from below */}
-      <Move kind="from" dx={10} dy={28} once>
-      {/* The bottle, its cap at her lips, tipped up */}
-      <g transform="translate(56 73) rotate(-34)">
-        <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.blue} />
-        <rect x="5" y="-6.5" width="8" height="13" rx="2" fill={PAL.ice} />
-        <rect x="11" y="-10" width="40" height="20" rx="6" fill={PAL.ice} />
-        <rect x="11" y="-10" width="22" height="20" rx="6" fill={PAL.sky} opacity=".6" />
-        <rect x="11" y="2" width="40" height="8" rx="4" fill={PAL.sky} opacity=".35" />
-        <path d="M16 -6H44" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" opacity=".8" />
-      </g>
-      {/* Her hand round the bottle (5 December 2026: the kit's fist round a bar, pose "grip"), the
-          forearm in its sleeve up from below */}
-      <Hand pose="grip" x={90.4} y={63.2} rotate={-34} scale={0.74} skin={SKIN.amina} sleeve={[PAL.greenShade, '#2a5e38']} arm={90} />
-      </Move>
+      {/* The bottle, its cap at her lips, tipped up; her hand round it (the kit's fist round a bar,
+          pose "grip"), her arm from the shoulder, the elbow out to the side (6 December 2026) */}
+      <Bust who="amina" x={49.9} y={120} scale={0.84} reach={[{ side: 'r', pose: 'grip', x: 90.4, y: 63.2, rotate: -34, scale: 0.74, fore: 30, move: { kind: 'turn', turn: 22, once: true }, hold: (
+        <g transform="translate(56 73) rotate(-34)">
+          <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.blue} />
+          <rect x="5" y="-6.5" width="8" height="13" rx="2" fill={PAL.ice} />
+          <rect x="11" y="-10" width="40" height="20" rx="6" fill={PAL.ice} />
+          <rect x="11" y="-10" width="22" height="20" rx="6" fill={PAL.sky} opacity=".6" />
+          <rect x="11" y="2" width="40" height="8" rx="4" fill={PAL.sky} opacity=".35" />
+          <path d="M16 -6H44" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" opacity=".8" />
+        </g>
+      ) }]} />
     </g>
   ),
 

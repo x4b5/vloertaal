@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
 
 /** A crane hook on its block, hanging from a cable at x from the top. */
@@ -19,12 +19,9 @@ export default {
   'w.signaalgever': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {hook(94, 20)}
-      <Bust who="bram" x={52} y={124} scale={0.8} expr="neutral" />
-      <Move kind="turn" turn={-60} at={[30, 96]}>
-        {/* The open hand on his arm in its sleeve (5 December 2026: the kit's sleeve with its cuff, long
-            enough to reach his shoulder, no square block) */}
-        <Hand pose="open" x={28} y={62} rotate={0} scale={0.7} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={54} />
-      </Move>
+      {/* His raised arm from the shoulder, the elbow out, the open hand (6 December 2026); it swings up
+          about the shoulder */}
+      <Bust who="bram" x={52} y={124} scale={0.8} expr="neutral" reach={[{ side: 'l', x: 26, y: 58, rotate: 10, scale: 0.7, elbow: [11, 84], move: { kind: 'turn', turn: -60 } }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
