@@ -214,6 +214,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': { m: "Я можу сказати, де я щось знайшов.", f: "Я можу сказати, де я щось знайшла.", x: "Я можу сказати, де була знахідка." }, // nieuw, nalezen
     'kjn.u.recreation.1': "Я можу ввічливо пояснити відвідувачу, що щось заборонено.", // nieuw, nalezen
     'kjn.u.recreation.2': "Я можу сказати, у що вдягнена дитина.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "Я можу пояснити клієнту, що я буду робити.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "Я можу сказати, що тиск води занизький.", // nieuw, nalezen
+    'kjn.u.evbike.1': { m: "Я можу сказати, що я не уповноважений.", f: "Я можу сказати, що я не уповноважена.", x: "Я можу сказати, що в мене немає допуску." }, // nieuw, nalezen
+    'kjn.u.evbike.2': "Я можу запитати, чи авто пройшло техогляд.", // nieuw, nalezen
   },
 };
 

@@ -399,6 +399,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "Gefragt, ob du um zehn anfängst: nein, und die richtige Zeit.", // nieuw, nalezen
     'c.fourteen.a.why': "Nach deinem Alter gefragt: diese Antwort nennt eine Zahl.", // nieuw, nalezen
     'c.twenty.a.why': "Gefragt, ob es viel Arbeit ist: ja, aber nicht schwer.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "Gefragt, was du machst: der erste Schritt, und dass du es erklärst.", // nieuw, nalezen
+    'c.boiler.a.why': "Gefragt, ob du die Therme öffnest: nein, das macht der Techniker.", // nieuw, nalezen
+    'c.solar.a.why': "Gefragt nach einem roten Licht: eine Störung, und wen du anrufst.", // nieuw, nalezen
+    'c.roof.a.why': "Gefragt, ob jemand allein hochgeht: nein, nie, und zuerst der Gurt.", // nieuw, nalezen
+    'c.evcar.a.why': "Gefragt, ob du ein oranges Kabel abmachst: nein, du bist nicht befugt.", // nieuw, nalezen
+    'c.apk.a.why': "Gefragt, ob es bestanden hat: nein, und warum nicht.", // nieuw, nalezen
+    'c.carready.a.why': "Gefragt, ob das Auto fertig ist: fast, und was noch fehlt.", // nieuw, nalezen
+    'c.ebike.a.why': "Gefragt, ob du einen Reifen flickst: ja, und die ersten Schritte.", // nieuw, nalezen
   },
 };
 

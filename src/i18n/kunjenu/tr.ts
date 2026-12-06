@@ -213,6 +213,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "Bir şeyi nerede bulduğumu söyleyebilirim.", // nieuw, nalezen
     'kjn.u.recreation.1': "Bir ziyaretçiye bir şeyin yasak olduğunu kibarca açıklayabilirim.", // nieuw, nalezen
     'kjn.u.recreation.2': "Bir çocuğun üzerinde ne olduğunu söyleyebilirim.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "Bir müşteriye ne yapacağımı anlatabilirim.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "Su basıncının çok düşük olduğunu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.evbike.1': "Yetkili olmadığımı söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.evbike.2': "Bir arabanın muayeneden geçip geçmediğini sorabilirim.", // nieuw, nalezen
   },
 };
 

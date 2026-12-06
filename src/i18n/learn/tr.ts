@@ -399,6 +399,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "Saat onda başlayıp başlamadığın soruluyor: hayır, ve doğru saat.", // nieuw, nalezen
     'c.fourteen.a.why': "Yaşın soruluyor: bu cevap bir sayı veriyor.", // nieuw, nalezen
     'c.twenty.a.why': "Çok iş olup olmadığı soruluyor: evet, ama zor değil.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "Ne yapacağın soruluyor: ilk adım ve anlatacağın.", // nieuw, nalezen
+    'c.boiler.a.why': "Kombiyi açman isteniyor: hayır, onu teknisyen yapar.", // nieuw, nalezen
+    'c.solar.a.why': "Kırmızı ışık soruluyor: bir arıza ve kimi aradığın.", // nieuw, nalezen
+    'c.roof.a.why': "Biri tek başına çıkmak istiyor: hayır, asla, önce de emniyet kemeri.", // nieuw, nalezen
+    'c.evcar.a.why': "Turuncu bir kabloyu sökmen isteniyor: hayır, yetkili değilsin.", // nieuw, nalezen
+    'c.apk.a.why': "Geçip geçmediği soruluyor: hayır ve neden kaldığı.", // nieuw, nalezen
+    'c.carready.a.why': "Arabanın hazır olup olmadığı soruluyor: neredeyse ve geriye ne kaldığı.", // nieuw, nalezen
+    'c.ebike.a.why': "Lastiği yamaman isteniyor: evet ve ilk adımlar.", // nieuw, nalezen
   },
 };
 

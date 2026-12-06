@@ -215,6 +215,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': { m: "Umiem powiedzieć, gdzie coś znalazłem.", f: "Umiem powiedzieć, gdzie coś znalazłam.", x: "Umiem powiedzieć, gdzie coś zostało znalezione." }, // nieuw, nalezen
     'kjn.u.recreation.1': "Umiem uprzejmie wyjaśnić odwiedzającemu, że czegoś nie wolno.", // nieuw, nalezen
     'kjn.u.recreation.2': "Umiem powiedzieć, w co jest ubrane dziecko.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "Umiem wyjaśnić klientowi, co będę robić.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "Umiem powiedzieć, że ciśnienie wody jest za niskie.", // nieuw, nalezen
+    'kjn.u.evbike.1': { m: "Umiem powiedzieć, że nie jestem uprawniony.", f: "Umiem powiedzieć, że nie jestem uprawniona.", x: "Umiem powiedzieć, że nie mam uprawnień." }, // nieuw, nalezen
+    'kjn.u.evbike.2': "Umiem zapytać, czy samochód przeszedł przegląd techniczny.", // nieuw, nalezen
   },
 };
 

@@ -399,6 +399,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "پرسیده‌اند ساعت ده شروع می‌کنی یا نه: نه، و ساعت درست.", // nieuw, nalezen
     'c.fourteen.a.why': "سنت را پرسیده‌اند: این جواب یک عدد می‌گوید.", // nieuw, nalezen
     'c.twenty.a.why': "پرسیده‌اند کار زیاد است یا نه: بله، ولی سخت نیست.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "می‌پرسند چه کار می‌کنی: قدم اول، و اینکه توضیح می‌دهی.", // nieuw, nalezen
+    'c.boiler.a.why': "می‌خواهند پکیج را باز کنی: نه، این کار تعمیرکار است.", // nieuw, nalezen
+    'c.solar.a.why': "دربارهٔ چراغ قرمز می‌پرسند: خرابی است، و به چه کسی زنگ می‌زنی.", // nieuw, nalezen
+    'c.roof.a.why': "کسی می‌خواهد تنهایی بالا برود: نه، هرگز، و اول هارنس.", // nieuw, nalezen
+    'c.evcar.a.why': "می‌خواهند یک کابل نارنجی را باز کنی: نه، تو مجاز نیستی.", // nieuw, nalezen
+    'c.apk.a.why': "می‌پرسند قبول شد یا نه: نه، و چرا رد شد.", // nieuw, nalezen
+    'c.carready.a.why': "می‌پرسند خودرو آماده است: تقریباً، و چه کاری مانده.", // nieuw, nalezen
+    'c.ebike.a.why': "می‌خواهند لاستیک را پنچرگیری کنی: بله، و قدم‌های اول.", // nieuw, nalezen
   },
 };
 

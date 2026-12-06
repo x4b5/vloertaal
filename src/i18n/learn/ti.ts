@@ -400,6 +400,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "ሰዓት ዓሰርተ ትጅምሩ ዶ ተባሂሉ: ኣይፋል፡ እቲ ቅኑዕ ሰዓት ድማ።", // nieuw, nalezen
     'c.fourteen.a.why': "ዕድሜ ተሓቲቱ: እዚ መልሲ ቁጽሪ ይህብ።", // nieuw, nalezen
     'c.twenty.a.why': "ብዙሕ ስራሕ ድዩ ተባሂሉ: እወ፡ ግን ከቢድ ኣይኮነን።", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "እንታይ ከም ዝግበር ሕቶ: ቀዳማይ ስጉምቲ፡ ገለጻ ከም ዝስዕብ ድማ።", // nieuw, nalezen
+    'c.boiler.a.why': "ቦይለር ክኽፈት ተሓቲቱ: ኣይፋል፡ እዚ ቴክኒሻን ይገብሮ።", // nieuw, nalezen
+    'c.solar.a.why': "ብዛዕባ ቀይሕ መብራህቲ ሕቶ: ብልሽት፡ ንመን ከም እትድውል ድማ።", // nieuw, nalezen
+    'c.roof.a.why': "ሓደ ሰብ በይኑ ክድይብ ይደሊ: ኣይፋል፡ ፈጺሙ፡ ቅድም ድማ ሃርነስ።", // nieuw, nalezen
+    'c.evcar.a.why': "ብርቱኳናዊ ገመድ ክፍታሕ ተሓቲቱ: ኣይፋል፡ ፍቓድ የለን።", // nieuw, nalezen
+    'c.apk.a.why': "ሓሊፋ ዶ ተባሂሉ: ኣይፋል፡ ስለምንታይ ከም ዝወደቐት ድማ።", // nieuw, nalezen
+    'c.carready.a.why': "መኪና ተዳልያ ዶ ተባሂሉ: ተቓሪባ፡ እንታይ ከም ዝተረፈ ድማ።", // nieuw, nalezen
+    'c.ebike.a.why': "ጎማ ክልጠፍ ተሓቲቱ: እወ፡ ቀዳሞት ስጉምትታት ድማ።", // nieuw, nalezen
   },
 };
 

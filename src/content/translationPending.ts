@@ -20,15 +20,10 @@ import { workUnits } from './work';
  * the four lessons of "Klanten helpen" (4 December 2026; translated the same day). And the eight
  * lessons of the sector Dieren, u.livestock and u.animalcare (4 December 2026; translated the same day).
  * And the eight lessons of the sector Hotel en recreatie, u.hotel and u.recreation (4 December 2026;
- * translated the same day). Pending now: the eight lessons of the third own units of Techniek and
- * Garage, u.homeinstall and u.evbike (6 December 2026); their English is in src/i18n/work/en.json.
+ * translated the same day). And the eight lessons of the third own units of Techniek and Garage,
+ * u.homeinstall and u.evbike, with the Belgian l.apk (6 December 2026; translated the same day).
  */
-export const TRANSLATION_PENDING_LESSONS: readonly string[] = [
-  // The third own units of Techniek and Garage (u.homeinstall and u.evbike, 6 December 2026). The
-  // Belgian l.apk (be.l.apk, be.w.apk, be.s.apk.1, be.c.apk …, src/content/taalBe/units/evbike.ts)
-  // waits with it: translationPending strips the "be.".
-  'housecall', 'boiler', 'solar', 'roof', 'evcar', 'apk', 'carready', 'ebike',
-];
+export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
 
 /**
  * The words of the pending lessons of curriculum.ts ("Tijd en rooster", "Als het misgaat"): the
@@ -45,7 +40,7 @@ const PENDING_CURRICULUM_WORDS: readonly string[] = [];
 const PENDING_KJN: readonly string[] = [];
 
 /** Units whose title waits for its translations too. */
-const PENDING_UNITS: readonly string[] = ['u.homeinstall', 'u.evbike'];
+const PENDING_UNITS: readonly string[] = [];
 
 const pendingIds = new Set<string>([...PENDING_UNITS, ...PENDING_CURRICULUM_WORDS, ...PENDING_KJN]);
 for (const l of workUnits.flatMap((u) => u.lessons)) {

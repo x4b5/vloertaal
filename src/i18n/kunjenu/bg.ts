@@ -215,6 +215,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "Мога да кажа къде намерих нещо.", // nieuw, nalezen
     'kjn.u.recreation.1': "Мога любезно да обясня на посетител, че нещо не е позволено.", // nieuw, nalezen
     'kjn.u.recreation.2': "Мога да кажа с какво е облечено едно дете.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "Мога да обясня на клиент какво ще правя.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "Мога да кажа, че налягането на водата е твърде ниско.", // nieuw, nalezen
+    'kjn.u.evbike.1': { m: "Мога да кажа, че не съм упълномощен.", f: "Мога да кажа, че не съм упълномощена.", x: "Мога да кажа, че нямам разрешение." }, // nieuw, nalezen
+    'kjn.u.evbike.2': "Мога да попитам дали една кола е минала техническия преглед.", // nieuw, nalezen
   },
 };
 

@@ -214,6 +214,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "می‌توانم بگویم چیزی را کجا پیدا کرده‌ام.", // nieuw, nalezen
     'kjn.u.recreation.1': "می‌توانم مؤدبانه به یک بازدیدکننده توضیح دهم که چیزی اجازه نیست.", // nieuw, nalezen
     'kjn.u.recreation.2': "می‌توانم بگویم یک بچه چه پوشیده است.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "می‌توانم به مشتری توضیح بدهم چه کار می‌خواهم بکنم.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "می‌توانم بگویم که فشار آب خیلی پایین است.", // nieuw, nalezen
+    'kjn.u.evbike.1': "می‌توانم بگویم که مجاز نیستم.", // nieuw, nalezen
+    'kjn.u.evbike.2': "می‌توانم بپرسم که یک خودرو از معاینهٔ فنی قبول شده یا نه.", // nieuw, nalezen
   },
 };
 

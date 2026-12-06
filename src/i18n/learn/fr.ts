@@ -398,6 +398,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "On te demande si tu commences à dix heures : non, et la bonne heure.", // nieuw, nalezen
     'c.fourteen.a.why': "On te demande ton âge : cette réponse donne un nombre.", // nieuw, nalezen
     'c.twenty.a.why': "On te demande si c’est beaucoup de travail : oui, mais pas difficile.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "On te demande ce que tu vas faire : la première étape, et que tu vas expliquer.", // nieuw, nalezen
+    'c.boiler.a.why': "On te demande d’ouvrir la chaudière : non, c’est le technicien qui le fait.", // nieuw, nalezen
+    'c.solar.a.why': "Une question sur une lumière rouge : une panne, et qui tu appelles.", // nieuw, nalezen
+    'c.roof.a.why': "On veut monter sans collègue : non, jamais, et d’abord le harnais.", // nieuw, nalezen
+    'c.evcar.a.why': "On te demande de débrancher un câble orange : non, tu n’as pas l’habilitation.", // nieuw, nalezen
+    'c.apk.a.why': "On te demande si elle a passé : non, et pourquoi elle est refusée.", // nieuw, nalezen
+    'c.carready.a.why': "On te demande si la voiture est prête : presque, et ce qui reste.", // nieuw, nalezen
+    'c.ebike.a.why': "On te demande de réparer un pneu : oui, et les premières étapes.", // nieuw, nalezen
   },
 };
 

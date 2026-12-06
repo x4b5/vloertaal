@@ -213,6 +213,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "Je peux dire où j’ai trouvé quelque chose.", // nieuw, nalezen
     'kjn.u.recreation.1': "Je peux expliquer gentiment à un visiteur que quelque chose n’est pas permis.", // nieuw, nalezen
     'kjn.u.recreation.2': "Je peux dire ce que porte un enfant.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "Je peux expliquer à un client ce que je vais faire.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "Je peux dire que la pression d’eau est trop basse.", // nieuw, nalezen
+    'kjn.u.evbike.1': { m: "Je peux dire que je ne suis pas habilité.", f: "Je peux dire que je ne suis pas habilitée.", x: "Je peux dire que je n’ai pas l’habilitation." }, // nieuw, nalezen
+    'kjn.u.evbike.2': "Je peux demander si une voiture a passé le contrôle technique.", // nieuw, nalezen
   },
 };
 

@@ -215,6 +215,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "ገለ ነገር ኣበይ ከም ዝረኸብኩ ክብል እኽእል እየ።", // nieuw, nalezen
     'kjn.u.recreation.1': "ንበጻሒ ገለ ነገር ከም ዘይፍቀድ ብሕያውነት ከረድእ እኽእል እየ።", // nieuw, nalezen
     'kjn.u.recreation.2': "ቈልዓ እንታይ ከም ዝተኸደነ ክብል እኽእል እየ።", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "ንዓሚል እንታይ ክገብር ምዃነይ ክገልጸሉ ይኽእል እየ።", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "ጸቕጢ ማይ ኣዝዩ ትሑት ምዃኑ ክብል ይኽእል እየ።", // nieuw, nalezen
+    'kjn.u.evbike.1': "ፍቓድ ከም ዘይብለይ ክብል ይኽእል እየ።", // nieuw, nalezen
+    'kjn.u.evbike.2': "ሓንቲ መኪና ካብ ቴክኒካዊ ምርመራ ሓሊፋ እንተ ኾይና ክሓትት ይኽእል እየ።", // nieuw, nalezen
   },
 };
 

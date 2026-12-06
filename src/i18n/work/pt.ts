@@ -5798,6 +5798,169 @@ const t: CultureTranslation = {
     'c.lostchild.o2': "Dás-lhe a mão e procuras pelo parque.", // nieuw, nalezen
     'c.lostchild.o3': "Dizes-lhe para esperar aqui, e vais procurar.", // nieuw, nalezen
     'c.lostchild.w': "Os pais também estão à procura. Primeiro avisa: assim o parque sabe, e manda os pais para o mesmo sítio.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'u.homeinstall': "Em casa do cliente: aquecimento e painéis solares", // nieuw, nalezen
+    'l.housecall': "Em casa do cliente", // nieuw, nalezen
+    'w.deurbel': "a campainha", // nieuw, nalezen
+    'w.bedrijfspas': "o cartão da empresa (com o teu nome e a tua foto)", // nieuw, nalezen
+    'w.afdekfolie': "o plástico de proteção (para tapar o chão ou os móveis)", // nieuw, nalezen
+    'w.tapijt': "o tapete, a alcatifa", // nieuw, nalezen
+    'w.meubels': "os móveis", // nieuw, nalezen
+    'w.kruipruimte': "o desvão sanitário (o espaço baixo por baixo do chão de uma casa)", // nieuw, nalezen
+    's.housecall.1': "Toco à campainha e mostro o meu cartão da empresa.", // nieuw, nalezen
+    's.housecall.2': "Ponho um plástico de proteção em cima do tapete.", // nieuw, nalezen
+    's.housecall.3': "Posso afastar os móveis um momento?", // nieuw, nalezen
+    'c.housecall.q': "O que vai fazer?", // nieuw, nalezen
+    'c.housecall.a': "Primeiro vejo o espaço por baixo do chão. Depois explico-lhe.", // nieuw, nalezen
+    'c.housecall': "Tapa o chão, deixa tudo limpo", // nieuw, nalezen
+    'c.housecall.b': "Em casa de um cliente, trabalhas na casa dele. Toca à campainha, diz quem és e mostra o teu cartão da empresa. Põe proteções nos sapatos, ou pergunta se tens de tirar os sapatos. Antes de começar, tapa o chão e os móveis perto do teu trabalho com um plástico de proteção. Diz ao cliente o que vais fazer e quanto tempo demora. Quando acabares, limpa, leva o teu lixo e as peças velhas, e mostra o que fizeste. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.housecall.p': "Primeiro ponho um plástico no chão.", // nieuw, nalezen
+    'c.housecall.s': "Terminaste. No chão há pó e um bocado de cano velho. O que fazes?", // nieuw, nalezen
+    'c.housecall.o1': "Limpas, e levas o cano velho contigo.", // nieuw, nalezen
+    'c.housecall.o2': "Deixas ficar: o cliente pode limpar.", // nieuw, nalezen
+    'c.housecall.o3': "Deitas no lixo do cliente.", // nieuw, nalezen
+    'c.housecall.w': "O cliente vê como deixas a casa dele. Uma casa limpa faz parte de um bom trabalho.", // nieuw, nalezen
+    'l.boiler': "A caldeira", // nieuw, nalezen
+    'w.cvketel': "a caldeira (do aquecimento central)", // nieuw, nalezen
+    'w.radiator': "o radiador", // nieuw, nalezen
+    'w.waterdruk': "a pressão da água (do aquecimento)", // nieuw, nalezen
+    'w.ontluchten': "purgar (deixar sair o ar de um radiador)", // nieuw, nalezen
+    'w.thermostaat': "o termóstato (regula a temperatura da casa)", // nieuw, nalezen
+    'w.gasleiding': "o tubo do gás", // nieuw, nalezen
+    's.boiler.1': "A pressão da água está muito baixa. Encho a caldeira.", // nieuw, nalezen
+    's.boiler.2': "Primeiro purgo os radiadores.", // nieuw, nalezen
+    's.boiler.3': "Não trabalho no tubo do gás.", // nieuw, nalezen
+    'c.boiler.q': "A minha caldeira mostra uma avaria. Pode abri-la?", // nieuw, nalezen
+    'c.boiler.a': "Não, isso é com o técnico. Vou ligar-lhe agora.", // nieuw, nalezen
+    'c.boiler': "O gás é para o técnico", // nieuw, nalezen
+    'c.boiler.b': "Repor a pressão da água ou purgar um radiador é trabalho normal. Abrir a caldeira ou trabalhar no tubo do gás não é: só um técnico formado e certificado o pode fazer. A caldeira mostra uma avaria? Escreve o código e diz ao teu chefe. Cheira a gás? Não faças faíscas: não uses um interruptor da luz, a campainha nem um isqueiro. Abre as janelas e as portas, leva toda a gente para fora, e liga lá de fora. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.boiler.p': "Cheira a gás. Todos lá para fora!", // nieuw, nalezen
+    'c.boiler.s': "Uma caldeira mostra uma avaria. O cliente pergunta: \"Não pode só abrir e ver?\" O que fazes?", // nieuw, nalezen
+    'c.boiler.o1': "Dizes que não, e ligas ao técnico.", // nieuw, nalezen
+    'c.boiler.o2': "Abres: só queres ver.", // nieuw, nalezen
+    'c.boiler.o3': "Tiras a tampa, mas não tocas em nada.", // nieuw, nalezen
+    'c.boiler.w': "Atrás da tampa há gás e fogo. Só um técnico formado a pode abrir, para que tudo continue seguro.", // nieuw, nalezen
+    'l.solar': "Painéis solares e ventilação", // nieuw, nalezen
+    'w.zonnepaneel': "o painel solar", // nieuw, nalezen
+    'w.omvormer': "o inversor (transforma a corrente dos painéis solares em corrente para a casa)", // nieuw, nalezen
+    'w.zolder': "o sótão (a divisão debaixo do telhado)", // nieuw, nalezen
+    'w.ventilatiebox': "a unidade de ventilação (uma caixa que faz circular ar fresco pela casa)", // nieuw, nalezen
+    'w.filter': "o filtro (apanha o pó do ar)", // nieuw, nalezen
+    'w.schaduw': "a sombra", // nieuw, nalezen
+    's.solar.1': "O inversor está pendurado no sótão.", // nieuw, nalezen
+    's.solar.2': "O filtro está sujo. Vou pôr um novo.", // nieuw, nalezen
+    's.solar.3': "Este painel solar está à sombra.", // nieuw, nalezen
+    'c.solar.q': "Porque é que há uma luz vermelha no inversor?", // nieuw, nalezen
+    'c.solar.a': "Há uma avaria. Vou ligar ao meu chefe.", // nieuw, nalezen
+    'c.solar': "Os painéis solares dão sempre corrente", // nieuw, nalezen
+    'c.solar.b': "Um painel solar dá corrente assim que há luz, também num dia cinzento e também quando o inversor está desligado. Por isso, os cabos entre os painéis e o inversor podem ter tensão. Não abras o inversor e não puxes os cabos dele: isso é trabalho para um instalador formado. Limpar ou trocar o filtro de uma unidade de ventilação é mais simples: primeiro desliga a unidade, e usa uma máscara contra o pó quando há muito pó. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.solar.p': "Primeiro desligo a unidade de ventilação.", // nieuw, nalezen
+    'c.solar.s': "Um cabo dos painéis solares está solto junto ao inversor. O dia está cinzento. O que fazes?", // nieuw, nalezen
+    'c.solar.o1': "Não tocas em nada, e chamas um instalador formado.", // nieuw, nalezen
+    'c.solar.o2': "Voltas a ligá-lo: não há sol.", // nieuw, nalezen
+    'c.solar.o3': "Desligas o inversor, e depois ligas o cabo.", // nieuw, nalezen
+    'c.solar.w': "Os painéis dão corrente com qualquer bocadinho de luz. Desligar o inversor não torna esses cabos seguros.", // nieuw, nalezen
+    'l.roof': "Trabalhar no telhado", // nieuw, nalezen
+    'w.dak': "o telhado", // nieuw, nalezen
+    'w.dakpan': "a telha", // nieuw, nalezen
+    'w.dakgoot': "a caleira (apanha a chuva na beira do telhado)", // nieuw, nalezen
+    'w.ankerpunt': "o ponto de ancoragem (prendes lá a tua linha de segurança)", // nieuw, nalezen
+    'w.harnas': "o arnês de segurança", // nieuw, nalezen
+    'w.wind': "o vento", // nieuw, nalezen
+    's.roof.1': "Prende o teu arnês ao ponto de ancoragem.", // nieuw, nalezen
+    's.roof.2': "Há vento a mais. Hoje não subimos ao telhado.", // nieuw, nalezen
+    's.roof.3': "Não andes em cima das telhas. Podem partir-se.", // nieuw, nalezen
+    'c.roof.q': "Posso subir ao telhado sem ninguém? São só cinco minutos.", // nieuw, nalezen
+    'c.roof.a': "Não, nunca sem um colega. E primeiro põe o arnês.", // nieuw, nalezen
+    'c.roof': "No telhado: arnês preso, nunca sem colega", // nieuw, nalezen
+    'c.roof.b': "Uma queda de um telhado pode matar-te. Verifica o teu arnês antes de subir, e mantém-no preso a um ponto de ancoragem ou a uma linha de vida o tempo todo. Põe a escada em chão firme, prende-a em cima, e deixa-a passar acima da beira do telhado. Nunca trabalhes num telhado sem um colega. O vento, a chuva e a geada tornam um telhado perigoso: com vento forte ou num telhado escorregadio, ficas em baixo. É o teu chefe que decide quando é seguro. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.roof.p': "Há vento a mais. Não subo.", // nieuw, nalezen
+    'c.roof.s': "O telhado está molhado e há vento. Um colega diz: \"Anda, subimos depressa.\" O que fazes?", // nieuw, nalezen
+    'c.roof.o1': "Ficas em baixo, e perguntas ao teu chefe.", // nieuw, nalezen
+    'c.roof.o2': "Sobes, mas andas com muito cuidado.", // nieuw, nalezen
+    'c.roof.o3': "Sobes sem ninguém, é rápido.", // nieuw, nalezen
+    'c.roof.w': "Num telhado molhado e com vento podes escorregar, ou o vento pode empurrar-te pela beira. O teu chefe decide quando volta a ser seguro.", // nieuw, nalezen
+    'u.evbike': "Carros elétricos, inspeção técnica e bicicletas", // nieuw, nalezen
+    'l.evcar': "O carro elétrico", // nieuw, nalezen
+    'w.laadpaal': "o posto de carregamento (para um carro elétrico)", // nieuw, nalezen
+    'w.laadkabel': "o cabo de carregamento", // nieuw, nalezen
+    'w.hybride': "o carro híbrido (tem um motor e uma bateria grande)", // nieuw, nalezen
+    'w.bevoegd': "habilitado (tens a formação, e podes fazê-lo)", // nieuw, nalezen
+    'w.isolatiehandschoen': "as luvas isolantes (protegem contra um choque elétrico)", // nieuw, nalezen
+    'w.waarschuwingsbord': "o sinal de aviso", // nieuw, nalezen
+    's.evcar.1': "Primeiro tira o cabo de carregamento do carro.", // nieuw, nalezen
+    's.evcar.2': "Só um mecânico habilitado trabalha na alta tensão.", // nieuw, nalezen
+    's.evcar.3': "Há um sinal de aviso no carro. Não toques!", // nieuw, nalezen
+    'c.evcar.q': "Podes soltar este cabo cor de laranja?", // nieuw, nalezen
+    'c.evcar.a': { m: "Não, não estou habilitado. Só o Mark pode fazer isso.", f: "Não, não estou habilitada. Só o Mark pode fazer isso.", x: "Não, não tenho habilitação. Só o Mark pode fazer isso." }, // nieuw, nalezen
+    'c.evcar': "Alta tensão: só com a formação certa", // nieuw, nalezen
+    'c.evcar.b': "Um carro elétrico ou híbrido tem uma bateria com uma tensão muito alta. Só um mecânico com formação especial, habilitado pela empresa, pode pôr o carro em segurança ou trabalhar nas peças cor de laranja. Não tens essa formação? Então não tocas nos cabos cor de laranja, nem mesmo com luvas. Há um sinal de aviso no carro? Então não toques em nada. Um carro com a bateria danificada pode ficar muito quente ou começar a arder, mesmo dias depois: mantém-te longe e avisa o teu chefe. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.evcar.p': { m: "Não estou habilitado. Quem pode fazer isto?", f: "Não estou habilitada. Quem pode fazer isto?", x: "Não tenho habilitação. Quem pode fazer isto?" }, // nieuw, nalezen
+    'c.evcar.s': "Um colega pede-te ajuda para soltar um cabo cor de laranja. Não tens formação em alta tensão. O que fazes?", // nieuw, nalezen
+    'c.evcar.o1': "Dizes que não, e vais buscar um mecânico habilitado.", // nieuw, nalezen
+    'c.evcar.o2': "Ajudas: o teu colega sabe como se faz.", // nieuw, nalezen
+    'c.evcar.o3': "Ajudas, mas com luvas grossas.", // nieuw, nalezen
+    'c.evcar.w': "A alta tensão pode matar, também com o carro desligado. Só alguém com a formação e o equipamento certo o pode fazer.", // nieuw, nalezen
+    'l.apk': "A inspeção técnica do carro", // nieuw, nalezen
+    'w.apk': "a inspeção técnica (o teste oficial de que um carro é seguro na estrada)", // nieuw, nalezen
+    'w.keurmeester': "o inspetor (faz a inspeção técnica)", // nieuw, nalezen
+    'w.goedgekeurd': "aprovado (o carro está bem)", // nieuw, nalezen
+    'w.afgekeurd': "reprovado (o carro não está bem)", // nieuw, nalezen
+    'w.profielmeter': "o medidor de piso (mede os sulcos de um pneu)", // nieuw, nalezen
+    'w.knipperlicht': "o pisca (a luz que pisca quando viras)", // nieuw, nalezen
+    's.apk.1': "Este carro vai à inspeção técnica amanhã.", // nieuw, nalezen
+    's.apk.2': "O pisca da direita não funciona.", // nieuw, nalezen
+    's.apk.3': "Mede o piso com o medidor de piso.", // nieuw, nalezen
+    'c.apk.q': "O carro passou na inspeção?", // nieuw, nalezen
+    'c.apk.a': "Não, foi reprovado. O piso dos pneus está baixo demais.", // nieuw, nalezen
+    'c.apk': "Quem decide é o inspetor, não o cliente", // nieuw, nalezen
+    'c.apk.b': "Antes da inspeção técnica, verificas o carro: todas as luzes, os pneus, os travões, as escovas e a buzina. Escreve o que está mal, e repara só se o cliente concordar. Na inspeção, é o inspetor que decide se o carro passa. Nunca escondas uma avaria, e nunca faças uma reparação que só funciona para a inspeção: a inspeção existe para que os carros na estrada sejam seguros. O carro foi reprovado? O relatório diz o que tem de ser reparado. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.apk.p': "O que diz o relatório?", // nieuw, nalezen
+    'c.apk.s': "Antes da inspeção técnica, um cliente diz: \"Faça só com que passe. Ninguém vai ver.\" O que fazes?", // nieuw, nalezen
+    'c.apk.o1': "Dizes que não, e avisas o teu chefe.", // nieuw, nalezen
+    'c.apk.o2': "Escondes a avaria, só para a inspeção.", // nieuw, nalezen
+    'c.apk.o3': "Fazes: o cliente paga.", // nieuw, nalezen
+    'c.apk.w': "A inspeção técnica verifica se um carro é seguro. Uma avaria escondida põe em perigo o condutor e outras pessoas.", // nieuw, nalezen
+    'l.carready': "Preparar um carro", // nieuw, nalezen
+    'w.wasstraat': "a estação de lavagem", // nieuw, nalezen
+    'w.vloermat': "o tapete (de um carro)", // nieuw, nalezen
+    'w.beschermhoes': "a capa de proteção (para um banco ou o volante)", // nieuw, nalezen
+    'w.ruit': "o vidro (de um carro)", // nieuw, nalezen
+    'w.sleutelkast': "o armário das chaves", // nieuw, nalezen
+    'w.kilometerstand': "a quilometragem (quantos quilómetros o carro já fez)", // nieuw, nalezen
+    's.carready.1': "Tira os tapetes e aspira o carro.", // nieuw, nalezen
+    's.carready.2': "Limpa os vidros por dentro.", // nieuw, nalezen
+    's.carready.3': "Escreve a quilometragem na ordem de trabalho.", // nieuw, nalezen
+    'c.carready.q': "O carro está pronto? O cliente vem às quatro.", // nieuw, nalezen
+    'c.carready.a': "Quase. Ainda estou a tirar as capas de proteção.", // nieuw, nalezen
+    'c.carready': "O cliente vê primeiro o carro", // nieuw, nalezen
+    'c.carready.b': "Quando os clientes vêm buscar o carro, a primeira coisa que veem é se está limpo. Tira as capas dos bancos e as capas de proteção, e volta a pôr os tapetes. Procura marcas de dedos sujos ou óleo nos bancos, no volante e nas portas. Escreve a quilometragem quando o carro entra e quando sai. Deixa as coisas do cliente onde estavam. Volta a pôr a chave no armário das chaves, com a etiqueta. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.carready.p': "O carro está pronto. Aqui está a chave.", // nieuw, nalezen
+    'c.carready.s': "Estás a aspirar um carro. Entre os bancos encontras um anel e algum dinheiro. O que fazes?", // nieuw, nalezen
+    'c.carready.o1': "Dás ao teu chefe.", // nieuw, nalezen
+    'c.carready.o2': "Pões no porta-luvas.", // nieuw, nalezen
+    'c.carready.o3': "Ficas com o dinheiro: é uma gorjeta.", // nieuw, nalezen
+    'c.carready.w': "O cliente pode dar pela falta. O teu chefe avisa o cliente, e ninguém pode dizer que foste tu que tiraste.", // nieuw, nalezen
+    'l.ebike': "Bicicletas e bicicletas elétricas", // nieuw, nalezen
+    'w.ebike': "a bicicleta elétrica (uma bicicleta com motor e bateria)", // nieuw, nalezen
+    'w.ketting': "a corrente (de uma bicicleta)", // nieuw, nalezen
+    'w.binnenband': "a câmara de ar (o anel de borracha com ar dentro de um pneu)", // nieuw, nalezen
+    'w.plakken': "remendar (tapar um furo num pneu)", // nieuw, nalezen
+    'w.fietspomp': "a bomba da bicicleta", // nieuw, nalezen
+    'w.bandenlichter': "a espátula de pneus (para tirar um pneu da jante)", // nieuw, nalezen
+    's.ebike.1': "Tira a bateria antes de trabalhar na bicicleta elétrica.", // nieuw, nalezen
+    's.ebike.2': "Há um furo na câmara de ar. Vou remendá-lo.", // nieuw, nalezen
+    's.ebike.3': "A corrente está seca. Põe-lhe um pouco de óleo.", // nieuw, nalezen
+    'c.ebike.q': "Pode remendar este pneu?", // nieuw, nalezen
+    'c.ebike.a': "Sim. Primeiro encho-o, depois procuro o furo.", // nieuw, nalezen
+    'c.ebike': "Uma bateria danificada: põe-na à parte", // nieuw, nalezen
+    'c.ebike.b': "Antes de trabalhar numa bicicleta elétrica, desliga-a e tira a bateria. Uma bateria que caiu, se molhou ou tem uma racha pode aquecer e começar a arder, também horas depois. Não a carregues. Põe-na no sítio seguro que a tua oficina tem para isso, e avisa o teu chefe. Carrega uma bateria só com o carregador dessa bicicleta. E mantém os dedos longe da corrente quando alguém roda os pedais. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.ebike.p': "Esta bateria caiu. Onde é que a ponho?", // nieuw, nalezen
+    'c.ebike.s': "Um cliente traz uma bicicleta elétrica. A bateria caiu e tem uma racha. O que fazes?", // nieuw, nalezen
+    'c.ebike.o1': "Não a carregas, e avisas o teu chefe.", // nieuw, nalezen
+    'c.ebike.o2': "Carregas para ver se ainda funciona.", // nieuw, nalezen
+    'c.ebike.o3': "Pões na prateleira com as outras.", // nieuw, nalezen
+    'c.ebike.w': "Uma bateria danificada pode começar a arder, mesmo horas depois. O teu chefe sabe onde ela pode ficar em segurança.", // nieuw, nalezen
   },
 };
 

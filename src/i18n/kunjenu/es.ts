@@ -213,6 +213,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "Puedo decir dónde he encontrado algo.", // nieuw, nalezen
     'kjn.u.recreation.1': "Puedo explicar con amabilidad a un visitante que algo no está permitido.", // nieuw, nalezen
     'kjn.u.recreation.2': "Puedo decir qué ropa lleva un niño.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "Puedo explicar a un cliente lo que voy a hacer.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "Puedo decir que la presión del agua está demasiado baja.", // nieuw, nalezen
+    'kjn.u.evbike.1': { m: "Puedo decir que no estoy habilitado.", f: "Puedo decir que no estoy habilitada.", x: "Puedo decir que no tengo la habilitación." }, // nieuw, nalezen
+    'kjn.u.evbike.2': "Puedo preguntar si un coche ha pasado la inspección técnica.", // nieuw, nalezen
   },
 };
 

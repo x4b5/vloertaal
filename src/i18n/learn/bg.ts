@@ -400,6 +400,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "Питат дали започваш в десет: не, и правилният час.", // nieuw, nalezen
     'c.fourteen.a.why': "Питат на колко си години: този отговор казва число.", // nieuw, nalezen
     'c.twenty.a.why': "Питат дали е много работа: да, но не е трудно.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "Питат те какво ще правиш: първата стъпка и че ще обясниш.", // nieuw, nalezen
+    'c.boiler.a.why': "Молят те да отвориш котела: не, това го прави техникът.", // nieuw, nalezen
+    'c.solar.a.why': "Питат те за червена лампичка: повреда и на кого се обаждаш.", // nieuw, nalezen
+    'c.roof.a.why': "Някой иска да се качи без никого: не, никога, и първо коланът.", // nieuw, nalezen
+    'c.evcar.a.why': "Молят те да откачиш оранжев кабел: не, нямаш разрешение.", // nieuw, nalezen
+    'c.apk.a.why': "Питат те дали е минала: не, и защо.", // nieuw, nalezen
+    'c.carready.a.why': "Питат те дали колата е готова: почти, и какво остава.", // nieuw, nalezen
+    'c.ebike.a.why': "Молят те да залепиш гума: да, и първите стъпки.", // nieuw, nalezen
   },
 };
 

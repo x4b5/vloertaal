@@ -5798,6 +5798,169 @@ const t: CultureTranslation = {
     'c.lostchild.o2': "Nimm sie an die Hand und such im Park.", // nieuw, nalezen
     'c.lostchild.o3': "Sag ihr, sie soll hier warten, und geh suchen.", // nieuw, nalezen
     'c.lostchild.w': "Die Eltern suchen auch. Melde es zuerst: Dann weiß der Park Bescheid und schickt die Eltern an denselben Ort.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'u.homeinstall': "Beim Kunden: Heizung und Solaranlage", // nieuw, nalezen
+    'l.housecall': "Beim Kunden zu Hause", // nieuw, nalezen
+    'w.deurbel': "die Türklingel", // nieuw, nalezen
+    'w.bedrijfspas': "der Firmenausweis (mit deinem Namen und Foto)", // nieuw, nalezen
+    'w.afdekfolie': "die Abdeckfolie (Plastik, um den Boden oder die Möbel abzudecken)", // nieuw, nalezen
+    'w.tapijt': "der Teppich", // nieuw, nalezen
+    'w.meubels': "die Möbel", // nieuw, nalezen
+    'w.kruipruimte': "der Kriechkeller (der niedrige Raum unter dem Fußboden eines Hauses)", // nieuw, nalezen
+    's.housecall.1': "Ich klingle und zeige meinen Firmenausweis.", // nieuw, nalezen
+    's.housecall.2': "Ich lege eine Abdeckfolie auf den Teppich.", // nieuw, nalezen
+    's.housecall.3': "Darf ich die Möbel kurz zur Seite schieben?", // nieuw, nalezen
+    'c.housecall.q': "Was machen Sie jetzt?", // nieuw, nalezen
+    'c.housecall.a': "Zuerst schaue ich in den Kriechkeller. Dann erkläre ich es Ihnen.", // nieuw, nalezen
+    'c.housecall': "Boden abdecken, sauber hinterlassen", // nieuw, nalezen
+    'c.housecall.b': "Beim Kunden arbeitest du in seinem Haus. Klingle, sag, wer du bist, und zeig deinen Firmenausweis. Zieh Überschuhe an, oder frag, ob du die Schuhe ausziehen sollst. Bevor du anfängst, deck den Boden und die Möbel in der Nähe deiner Arbeit mit einer Abdeckfolie ab. Sag dem Kunden, was du machst und wie lange es dauert. Wenn du fertig bist, räum auf, nimm deinen Abfall und die alten Teile mit, und zeig, was du gemacht hast. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.housecall.p': "Zuerst lege ich eine Folie auf den Boden.", // nieuw, nalezen
+    'c.housecall.s': "Du bist fertig. Auf dem Boden liegen Staub und ein Stück altes Rohr. Was machst du?", // nieuw, nalezen
+    'c.housecall.o1': "Räum auf, und nimm das alte Rohr mit.", // nieuw, nalezen
+    'c.housecall.o2': "Lass es liegen: Der Kunde kann aufräumen.", // nieuw, nalezen
+    'c.housecall.o3': "Wirf es in den Mülleimer des Kunden.", // nieuw, nalezen
+    'c.housecall.w': "Der Kunde sieht, wie du sein Haus hinterlässt. Ein sauberes Haus gehört zu guter Arbeit.", // nieuw, nalezen
+    'l.boiler': "Die Heiztherme", // nieuw, nalezen
+    'w.cvketel': "die Heiztherme, der Heizkessel", // nieuw, nalezen
+    'w.radiator': "der Heizkörper", // nieuw, nalezen
+    'w.waterdruk': "der Wasserdruck (der Heizung)", // nieuw, nalezen
+    'w.ontluchten': "entlüften (die Luft aus einem Heizkörper lassen)", // nieuw, nalezen
+    'w.thermostaat': "das Thermostat (es stellt ein, wie warm das Haus ist)", // nieuw, nalezen
+    'w.gasleiding': "die Gasleitung", // nieuw, nalezen
+    's.boiler.1': "Der Wasserdruck ist zu niedrig. Ich fülle Wasser in die Therme nach.", // nieuw, nalezen
+    's.boiler.2': "Zuerst entlüfte ich die Heizkörper.", // nieuw, nalezen
+    's.boiler.3': "An der Gasleitung arbeite ich nicht.", // nieuw, nalezen
+    'c.boiler.q': "Meine Therme zeigt eine Störung. Können Sie sie aufmachen?", // nieuw, nalezen
+    'c.boiler.a': "Nein, das macht der Kundendiensttechniker. Ich rufe ihn jetzt an.", // nieuw, nalezen
+    'c.boiler': "Die Gasseite ist für den Fachmann", // nieuw, nalezen
+    'c.boiler.b': "Wasser nachfüllen oder einen Heizkörper entlüften ist normale Arbeit. Die Therme öffnen oder an der Gasleitung arbeiten ist es nicht: Das darf nur ein ausgebildeter und zugelassener Fachmann. Zeigt die Therme eine Störung? Schreib den Code auf und sag es deinem Vorgesetzten. Riechst du Gas? Mach keine Funken: keinen Lichtschalter, keine Türklingel und kein Feuerzeug benutzen. Öffne Fenster und Türen, bring alle nach draußen, und ruf von draußen an. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.boiler.p': "Ich rieche Gas. Alle raus!", // nieuw, nalezen
+    'c.boiler.s': "Eine Therme zeigt eine Störung. Der Kunde fragt: „Können Sie sie nicht einfach aufmachen und nachsehen?“ Was machst du?", // nieuw, nalezen
+    'c.boiler.o1': "Sag nein, und ruf den Kundendienst an.", // nieuw, nalezen
+    'c.boiler.o2': "Mach sie auf: Du willst ja nur schauen.", // nieuw, nalezen
+    'c.boiler.o3': "Nimm die Abdeckung ab, aber fass nichts an.", // nieuw, nalezen
+    'c.boiler.w': "Hinter der Abdeckung sind Gas und Feuer. Nur ein ausgebildeter Fachmann darf sie öffnen, damit es sicher bleibt.", // nieuw, nalezen
+    'l.solar': "Solaranlage und Lüftung", // nieuw, nalezen
+    'w.zonnepaneel': "das Solarmodul, die Solarplatte", // nieuw, nalezen
+    'w.omvormer': "der Wechselrichter (er macht aus dem Strom der Solarmodule Strom für das Haus)", // nieuw, nalezen
+    'w.zolder': "der Dachboden (der Raum unter dem Dach)", // nieuw, nalezen
+    'w.ventilatiebox': "das Lüftungsgerät (ein Kasten, der frische Luft durch das Haus bewegt)", // nieuw, nalezen
+    'w.filter': "der Filter (er fängt den Staub in der Luft)", // nieuw, nalezen
+    'w.schaduw': "der Schatten", // nieuw, nalezen
+    's.solar.1': "Der Wechselrichter hängt auf dem Dachboden.", // nieuw, nalezen
+    's.solar.2': "Der Filter ist schmutzig. Ich setze einen neuen ein.", // nieuw, nalezen
+    's.solar.3': "Dieses Solarmodul liegt im Schatten.", // nieuw, nalezen
+    'c.solar.q': "Warum leuchtet am Wechselrichter ein rotes Licht?", // nieuw, nalezen
+    'c.solar.a': "Es gibt eine Störung. Ich rufe meinen Vorgesetzten an.", // nieuw, nalezen
+    'c.solar': "Solarmodule machen immer Strom", // nieuw, nalezen
+    'c.solar.b': "Ein Solarmodul macht Strom, sobald es Licht gibt, auch an einem grauen Tag und auch, wenn der Wechselrichter aus ist. Darum können die Kabel zwischen den Modulen und dem Wechselrichter unter Spannung stehen. Öffne den Wechselrichter nicht und zieh nicht an seinen Kabeln: Das ist Arbeit für einen ausgebildeten Installateur. Den Filter eines Lüftungsgeräts reinigen oder wechseln ist einfacher: Schalte das Gerät zuerst aus, und trag eine Staubmaske, wenn viel Staub da ist. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.solar.p': "Zuerst schalte ich das Lüftungsgerät aus.", // nieuw, nalezen
+    'c.solar.s': "Ein Kabel der Solaranlage hängt lose am Wechselrichter. Es ist ein grauer Tag. Was machst du?", // nieuw, nalezen
+    'c.solar.o1': "Fass nichts an, und ruf einen ausgebildeten Installateur.", // nieuw, nalezen
+    'c.solar.o2': "Steck es wieder ein: Es scheint keine Sonne.", // nieuw, nalezen
+    'c.solar.o3': "Schalte den Wechselrichter aus, dann steck es ein.", // nieuw, nalezen
+    'c.solar.w': "Die Module machen bei jedem bisschen Licht Strom. Wenn du den Wechselrichter ausschaltest, sind diese Kabel trotzdem nicht sicher.", // nieuw, nalezen
+    'l.roof': "Arbeiten auf dem Dach", // nieuw, nalezen
+    'w.dak': "das Dach", // nieuw, nalezen
+    'w.dakpan': "der Dachziegel", // nieuw, nalezen
+    'w.dakgoot': "die Dachrinne (sie fängt den Regen am Rand des Dachs)", // nieuw, nalezen
+    'w.ankerpunt': "der Anschlagpunkt (dort hakst du dein Sicherungsseil ein)", // nieuw, nalezen
+    'w.harnas': "der Auffanggurt, das Sicherheitsgeschirr", // nieuw, nalezen
+    'w.wind': "der Wind", // nieuw, nalezen
+    's.roof.1': "Hak deinen Gurt am Anschlagpunkt ein.", // nieuw, nalezen
+    's.roof.2': "Es ist zu windig. Heute gehen wir nicht aufs Dach.", // nieuw, nalezen
+    's.roof.3': "Lauf nicht auf den Dachziegeln. Sie können brechen.", // nieuw, nalezen
+    'c.roof.q': "Darf ich allein aufs Dach? Es dauert nur fünf Minuten.", // nieuw, nalezen
+    'c.roof.a': "Nein, nie allein. Und zieh zuerst deinen Gurt an.", // nieuw, nalezen
+    'c.roof': "Auf dem Dach: eingehakt, nie allein", // nieuw, nalezen
+    'c.roof.b': "Ein Sturz vom Dach kann tödlich sein. Prüf deinen Gurt, bevor du hochgehst, und lass ihn die ganze Zeit an einem Anschlagpunkt oder an einem Sicherungsseil eingehakt. Stell die Leiter auf festen Boden, binde sie oben fest, und lass sie über den Rand des Dachs hinausragen. Arbeite nie allein auf einem Dach. Wind, Regen und Frost machen ein Dach gefährlich: Bei starkem Wind oder auf einem glatten Dach bleibst du unten. Dein Vorgesetzter entscheidet, wann es sicher ist. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.roof.p': "Es ist zu windig. Ich gehe nicht hoch.", // nieuw, nalezen
+    'c.roof.s': "Das Dach ist nass, und es ist windig. Ein Kollege sagt: „Komm, wir gehen schnell hoch.“ Was machst du?", // nieuw, nalezen
+    'c.roof.o1': "Bleib unten, und frag deinen Vorgesetzten.", // nieuw, nalezen
+    'c.roof.o2': "Geh hoch, aber lauf sehr vorsichtig.", // nieuw, nalezen
+    'c.roof.o3': "Geh allein hoch, es geht ja schnell.", // nieuw, nalezen
+    'c.roof.w': "Auf einem nassen, windigen Dach kannst du ausrutschen, oder der Wind drückt dich über den Rand. Dein Vorgesetzter entscheidet, wann es wieder sicher ist.", // nieuw, nalezen
+    'u.evbike': "Elektroautos, Fahrzeugprüfung und Fahrräder", // nieuw, nalezen
+    'l.evcar': "Das Elektroauto", // nieuw, nalezen
+    'w.laadpaal': "die Ladesäule (für ein Elektroauto)", // nieuw, nalezen
+    'w.laadkabel': "das Ladekabel", // nieuw, nalezen
+    'w.hybride': "das Hybridauto (es hat einen Motor und eine große Batterie)", // nieuw, nalezen
+    'w.bevoegd': "befugt (du hast die Ausbildung, und du darfst es tun)", // nieuw, nalezen
+    'w.isolatiehandschoen': "die isolierenden Handschuhe (sie schützen vor einem Stromschlag)", // nieuw, nalezen
+    'w.waarschuwingsbord': "das Warnschild", // nieuw, nalezen
+    's.evcar.1': "Zieh zuerst das Ladekabel aus dem Auto.", // nieuw, nalezen
+    's.evcar.2': "Nur ein befugter Mechaniker arbeitet an der Hochspannung.", // nieuw, nalezen
+    's.evcar.3': "Am Auto ist ein Warnschild. Nicht anfassen!", // nieuw, nalezen
+    'c.evcar.q': "Kannst du dieses orange Kabel abmachen?", // nieuw, nalezen
+    'c.evcar.a': "Nein, ich bin nicht befugt. Nur Mark darf das.", // nieuw, nalezen
+    'c.evcar': "Hochspannung: nur mit der richtigen Ausbildung", // nieuw, nalezen
+    'c.evcar.b': "Ein Elektro- oder Hybridauto hat eine Batterie mit sehr hoher Spannung. Nur ein Mechaniker mit einer besonderen Ausbildung, den die Firma dazu befugt hat, darf das Auto sicher machen oder an den orangen Teilen arbeiten. Keine Ausbildung? Dann fasst du keine orangen Kabel an, auch nicht mit Handschuhen. Hängt ein Warnschild am Auto? Dann fass nichts an. Ein Auto mit einer beschädigten Batterie kann sehr heiß werden oder anfangen zu brennen, sogar Tage später: Halte Abstand und sag es deinem Vorgesetzten. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.evcar.p': "Ich bin nicht befugt. Wer kann das machen?", // nieuw, nalezen
+    'c.evcar.s': "Ein Kollege bittet dich, beim Abmachen eines orangen Kabels zu helfen. Du hast keine Hochvolt-Ausbildung. Was machst du?", // nieuw, nalezen
+    'c.evcar.o1': "Sag nein, und hol einen befugten Mechaniker.", // nieuw, nalezen
+    'c.evcar.o2': "Hilf: Dein Kollege weiß, wie es geht.", // nieuw, nalezen
+    'c.evcar.o3': "Hilf, aber trag dicke Handschuhe.", // nieuw, nalezen
+    'c.evcar.w': "Hochspannung kann töten, auch wenn das Auto aus ist. Nur jemand mit der Ausbildung und der richtigen Ausrüstung darf das tun.", // nieuw, nalezen
+    'l.apk': "Die Fahrzeugprüfung", // nieuw, nalezen
+    'w.apk': "die Fahrzeugprüfung (die offizielle Prüfung, ob ein Auto auf der Straße sicher ist)", // nieuw, nalezen
+    'w.keurmeester': "der Prüfer (er macht die Fahrzeugprüfung)", // nieuw, nalezen
+    'w.goedgekeurd': "bestanden (das Auto ist in Ordnung)", // nieuw, nalezen
+    'w.afgekeurd': "nicht bestanden (das Auto ist nicht in Ordnung)", // nieuw, nalezen
+    'w.profielmeter': "der Profiltiefenmesser (er misst die Rillen in einem Reifen)", // nieuw, nalezen
+    'w.knipperlicht': "der Blinker (das Licht, das blinkt, wenn du abbiegst)", // nieuw, nalezen
+    's.apk.1': "Dieses Auto muss morgen zur Fahrzeugprüfung.", // nieuw, nalezen
+    's.apk.2': "Der rechte Blinker geht nicht.", // nieuw, nalezen
+    's.apk.3': "Miss das Profil mit dem Profiltiefenmesser.", // nieuw, nalezen
+    'c.apk.q': "Hat das Auto die Prüfung bestanden?", // nieuw, nalezen
+    'c.apk.a': "Nein, nicht bestanden. Das Profil der Reifen ist zu niedrig.", // nieuw, nalezen
+    'c.apk': "Der Prüfer entscheidet, nicht der Kunde", // nieuw, nalezen
+    'c.apk.b': "Vor der Fahrzeugprüfung kontrollierst du das Auto: alle Lichter, die Reifen, die Bremsen, die Scheibenwischer und die Hupe. Schreib auf, was nicht in Ordnung ist, und repariere es nur, wenn der Kunde einverstanden ist. Bei der Prüfung entscheidet der Prüfer, ob das Auto besteht. Versteck nie einen Mangel, und mach nie eine Reparatur, die nur für die Prüfung hält: Die Prüfung gibt es, damit Autos auf der Straße sicher sind. Hat das Auto nicht bestanden? Im Bericht steht, was repariert werden muss. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.apk.p': "Was steht im Bericht?", // nieuw, nalezen
+    'c.apk.s': "Vor der Fahrzeugprüfung sagt ein Kunde: „Sorgen Sie einfach dafür, dass er durchkommt. Das sieht doch keiner.“ Was machst du?", // nieuw, nalezen
+    'c.apk.o1': "Sag nein, und sag es deinem Vorgesetzten.", // nieuw, nalezen
+    'c.apk.o2': "Versteck den Mangel, nur für die Prüfung.", // nieuw, nalezen
+    'c.apk.o3': "Mach es: Der Kunde bezahlt.", // nieuw, nalezen
+    'c.apk.w': "Die Fahrzeugprüfung kontrolliert, ob ein Auto sicher ist. Ein versteckter Mangel bringt den Fahrer und andere Menschen in Gefahr.", // nieuw, nalezen
+    'l.carready': "Ein Auto fertig machen", // nieuw, nalezen
+    'w.wasstraat': "die Waschanlage", // nieuw, nalezen
+    'w.vloermat': "die Fußmatte (im Auto)", // nieuw, nalezen
+    'w.beschermhoes': "der Schonbezug (für einen Sitz oder das Lenkrad)", // nieuw, nalezen
+    'w.ruit': "die Scheibe (das Glas eines Autos)", // nieuw, nalezen
+    'w.sleutelkast': "der Schlüsselkasten", // nieuw, nalezen
+    'w.kilometerstand': "der Kilometerstand (wie viele Kilometer das Auto gefahren ist)", // nieuw, nalezen
+    's.carready.1': "Nimm die Fußmatten raus und saug das Auto.", // nieuw, nalezen
+    's.carready.2': "Putz die Scheiben innen.", // nieuw, nalezen
+    's.carready.3': "Schreib den Kilometerstand auf den Arbeitsauftrag.", // nieuw, nalezen
+    'c.carready.q': "Ist das Auto fertig? Der Kunde kommt um vier.", // nieuw, nalezen
+    'c.carready.a': "Fast. Ich nehme noch die Schonbezüge ab.", // nieuw, nalezen
+    'c.carready': "Der Kunde sieht zuerst das Auto", // nieuw, nalezen
+    'c.carready.b': "Wenn Kunden ihr Auto abholen, sehen sie zuerst, wie sauber es ist. Nimm die Sitzbezüge und die Schonbezüge ab, und leg die Fußmatten zurück. Such nach schmutzigen Fingerabdrücken oder Öl auf den Sitzen, dem Lenkrad und den Türen. Schreib den Kilometerstand auf, wenn das Auto kommt und wenn es geht. Lass die Sachen des Kunden, wo sie waren. Häng den Schlüssel mit seinem Anhänger zurück in den Schlüsselkasten. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.carready.p': "Das Auto ist fertig. Hier ist der Schlüssel.", // nieuw, nalezen
+    'c.carready.s': "Du saugst ein Auto. Zwischen den Sitzen findest du einen Ring und etwas Geld. Was machst du?", // nieuw, nalezen
+    'c.carready.o1': "Gib es deinem Vorgesetzten.", // nieuw, nalezen
+    'c.carready.o2': "Leg es ins Handschuhfach.", // nieuw, nalezen
+    'c.carready.o3': "Behalte das Geld: Es ist Trinkgeld.", // nieuw, nalezen
+    'c.carready.w': "Der Kunde vermisst es vielleicht. Dein Vorgesetzter sagt es dem Kunden, und niemand kann sagen, dass du es genommen hast.", // nieuw, nalezen
+    'l.ebike': "Fahrräder und E-Bikes", // nieuw, nalezen
+    'w.ebike': "das E-Bike (ein Fahrrad mit Motor und Akku)", // nieuw, nalezen
+    'w.ketting': "die Kette (eines Fahrrads)", // nieuw, nalezen
+    'w.binnenband': "der Schlauch (der Gummiring mit Luft in einem Reifen)", // nieuw, nalezen
+    'w.plakken': "flicken (ein Loch in einem Reifen schließen)", // nieuw, nalezen
+    'w.fietspomp': "die Fahrradpumpe", // nieuw, nalezen
+    'w.bandenlichter': "der Reifenheber (um einen Reifen von der Felge zu holen)", // nieuw, nalezen
+    's.ebike.1': "Nimm den Akku ab, bevor du am E-Bike arbeitest.", // nieuw, nalezen
+    's.ebike.2': "Im Schlauch ist ein Loch. Ich flicke es.", // nieuw, nalezen
+    's.ebike.3': "Die Kette ist trocken. Gib ein bisschen Öl drauf.", // nieuw, nalezen
+    'c.ebike.q': "Können Sie diesen Reifen flicken?", // nieuw, nalezen
+    'c.ebike.a': "Ja. Zuerst pumpe ich ihn auf, dann suche ich das Loch.", // nieuw, nalezen
+    'c.ebike': "Ein beschädigter Akku: getrennt lagern", // nieuw, nalezen
+    'c.ebike.b': "Bevor du an einem E-Bike arbeitest, schalte es aus und nimm den Akku ab. Ein Akku, der heruntergefallen ist, nass wurde oder einen Riss hat, kann heiß werden und anfangen zu brennen, auch Stunden später. Lade ihn nicht. Leg ihn an den sicheren Platz, den deine Werkstatt dafür hat, und sag es deinem Vorgesetzten. Lade einen Akku nur mit dem Ladegerät von diesem Fahrrad. Und halte deine Finger von der Kette weg, wenn jemand die Pedale dreht. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.ebike.p': "Dieser Akku ist runtergefallen. Wo muss er hin?", // nieuw, nalezen
+    'c.ebike.s': "Ein Kunde bringt ein E-Bike. Der Akku ist heruntergefallen und hat einen Riss. Was machst du?", // nieuw, nalezen
+    'c.ebike.o1': "Lade ihn nicht, und sag es deinem Vorgesetzten.", // nieuw, nalezen
+    'c.ebike.o2': "Lade ihn, um zu sehen, ob er noch geht.", // nieuw, nalezen
+    'c.ebike.o3': "Stell ihn zu den anderen ins Regal.", // nieuw, nalezen
+    'c.ebike.w': "Ein beschädigter Akku kann anfangen zu brennen, sogar Stunden später. Dein Vorgesetzter weiß, wo er sicher stehen kann.", // nieuw, nalezen
   },
 };
 
