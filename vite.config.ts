@@ -21,6 +21,7 @@ import { rulesPage, SECTOR_PAGES, sectorPage } from './src/lib/sectorPages';
 import { notFoundPage, siteLinks } from './src/lib/siteLinks';
 import { belgiumPage, faqScript, llmsTxt } from './src/lib/geoPages';
 import { privacyPage } from './src/lib/privacyPage';
+import { SITE_CSS } from './src/lib/plainPage';
 import { groepPage } from './src/lib/groepPage';
 import { briefjeFiles } from './src/lib/briefjePage';
 import { RULES_TOPIC_PAGES, rulesTopicPage } from './src/lib/rulesPages';
@@ -188,6 +189,8 @@ function langPagesPlugin(): Plugin {
     name: 'vloertaal-lang-pages',
     apply: 'build',
     generateBundle() {
+      // The plain pages' shared stylesheet (src/lib/plainPage.ts SITE_CSS).
+      this.emitFile({ type: 'asset', fileName: SITE_CSS.fileName, source: SITE_CSS.source });
       for (const p of LANG_PAGES) this.emitFile({ type: 'asset', fileName: `${p.code}/index.html`, source: langPage(p.code) });
       for (const p of LANG_PAGES) this.emitFile({ type: 'asset', fileName: `${p.code}/tip/index.html`, source: tipsIndexPage(p.code) });
       for (const t of TIP_PAGES) this.emitFile({ type: 'asset', fileName: `${t.path.slice(1)}index.html`, source: tipPage(t.code, t.tip) });

@@ -1,7 +1,8 @@
 /**
  * The shell of the plain pages made at build time for search engines (the language pages, the
  * sector pages, /werkregels): one look, one head. No app code, no tracking, no requests beyond the
- * icon. The /intro and /nieuw pages have their own (older) copy of the same look.
+ * icon and the pages' shared stylesheet (SITE_CSS). The /intro and /nieuw pages have their own
+ * (older) copy of the same look.
  */
 
 export const SITE = 'https://vloertaal.nl';
@@ -45,6 +46,21 @@ export const STYLE = `
   footer a { color: inherit; }
   .stripe { height: 12px; background: repeating-linear-gradient(-45deg, var(--yellow) 0 16px, #1e2226 16px 32px); }
 `;
+
+/** A short hash of a text (FNV-1a), so a file's name changes with what is in it. */
+function shortHash(text: string): string {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 0x01000193) >>> 0;
+  return h.toString(36);
+}
+
+/**
+ * The look of the plain pages as one file for all (vite.config.ts emits it), instead of a copy in
+ * each page (the owner's choice, 6 December 2026): about 1 kB gz of each of the 4,200 tip pages,
+ * the third of their size. A visitor downloads it once and keeps it (/assets/ is kept for a year,
+ * public/_headers); its name changes when the look does.
+ */
+export const SITE_CSS = { fileName: `assets/site-${shortHash(STYLE)}.css`, source: STYLE.trim() + '\n' } as const;
 
 export interface PageHead {
   /** The path on vloertaal.nl, e.g. "/bouw/". */
@@ -92,7 +108,7 @@ ${head.links ? `${head.links}\n` : ''}<meta property="og:type" content="website"
 <link rel="icon" href="/favicon.ico?v=4" sizes="48x48" />
 <link rel="icon" href="/icon.svg?v=4" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4" />
-${data}<style>${STYLE}</style>
+${data}<link rel="stylesheet" href="/${SITE_CSS.fileName}" />
 </head>
 <body>
 <div class="stripe" aria-hidden="true"></div>

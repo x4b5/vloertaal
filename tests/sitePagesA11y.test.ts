@@ -8,6 +8,10 @@ import { rulesPage, SECTOR_PAGES, sectorPage } from '../src/lib/sectorPages';
 import { notFoundPage, siteLinks } from '../src/lib/siteLinks';
 import { TOPIC_PAGES, topicPage, topicsIndexPage } from '../src/lib/topicPages';
 import { updatesPage } from '../src/lib/updatesPage';
+import { SITE_CSS } from '../src/lib/plainPage';
+
+/** A page with the shared stylesheet's text added when it links to it. */
+const withSiteCss = (html: string): string => (html.includes(`/${SITE_CSS.fileName}`) ? `${html}\n<style>${SITE_CSS.source}</style>` : html);
 
 /**
  * Accessibility of the plain pages made at build time (vite.config.ts): what a screen reader, a
@@ -50,7 +54,8 @@ describe.each(PAGES)('plain page $name', ({ name, html }) => {
   });
 
   it('breaks a long word at large text instead of scrolling sideways', () => {
-    expect(html).toMatch(/body \{[^}]*overflow-wrap: anywhere/);
+    // The page's own style, or the plain pages' shared stylesheet it links to (src/lib/plainPage.ts SITE_CSS).
+    expect(withSiteCss(html)).toMatch(/body \{[^}]*overflow-wrap: anywhere/);
   });
 
   it('gives every picture an alt text (empty for decoration)', () => {
