@@ -33,6 +33,8 @@ export function NlPair({ nl, text, className, nlClass, nlFirst = false, dir, con
   const rtl = !dir && text.lang?.dir === 'rtl';
   const label = <span className={nlClass} lang="nl" dir={dir}>{rtl ? <bdi dir="ltr">{nl}</bdi> : nl}</span>;
   if (dutchUi(text.lang)) return content ? label : <Bi className={className} text={text} />;
-  const help = <Bi className={className} text={text} />;
+  // The Dutch label is there already: no coach's Dutch line under the help line too (the "NL"
+  // button, src/lib/coachDutch.ts), which would say it twice, and sometimes in other words.
+  const help = <Bi className={className} text={{ ...text, nl: undefined }} />;
   return nlFirst ? <>{label}{help}</> : <>{help}{label}</>;
 }

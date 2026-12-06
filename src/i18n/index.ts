@@ -272,7 +272,9 @@ export function getHelpLanguage(code: UiCode | null | undefined, gender?: Gender
 /**
  * An English string plus, when available, the same string in the help language. And in Dutch
  * (`nl`), for the coach who reads along: only once the Dutch screen texts are loaded
- * (src/lib/coachDutch.ts), and only for the app's own texts (ui), not for a gloss.
+ * (src/lib/coachDutch.ts): for the app's own texts (ui) and for the texts of the tips that have
+ * a Dutch version (src/i18n/coach). Never for the meaning of a word or a sentence: its Dutch is
+ * the word itself, and would give the answer away.
  */
 export interface Bilingual {
   en: string;
@@ -281,14 +283,15 @@ export interface Bilingual {
   nl?: string;
 }
 
-/** The Dutch screen texts for the coach's line (src/lib/coachDutch.ts); none until loaded. */
-let coachNl: Pick<HelpLanguage, 'ui' | 'plural'> | undefined;
+/** The Dutch texts for the coach's line (src/lib/coachDutch.ts): the screens' and the tips'; none until loaded. */
+let coachNl: (Pick<HelpLanguage, 'ui' | 'plural'> & { gloss: Readonly<Record<string, string>> }) | undefined;
 
 /**
  * Puts the Dutch screen texts in place for the coach's line (or takes them away: undefined).
  * `skip`: keys whose Dutch says something else than the screen does (the work-rules track's own).
+ * `tips`: the tips' texts in Dutch, by gloss id.
  */
-export function registerCoachDutch(src: HelpLanguageSource | undefined, skip: ReadonlySet<UiKey> = new Set()): void {
+export function registerCoachDutch(src: HelpLanguageSource | undefined, skip: ReadonlySet<UiKey> = new Set(), tips: Readonly<Record<string, string>> = {}): void {
   if (!src) {
     coachNl = undefined;
     return;
@@ -296,7 +299,12 @@ export function registerCoachDutch(src: HelpLanguageSource | undefined, skip: Re
   const all = resolve(src);
   const keep = <T,>(texts: Partial<Record<string, T>> | undefined) =>
     Object.fromEntries(Object.entries(texts ?? {}).filter(([k]) => !skip.has(k as UiKey)));
-  coachNl = { ui: keep(all.ui) as HelpLanguage['ui'], plural: keep(all.plural) as HelpLanguage['plural'] };
+  coachNl = { ui: keep(all.ui) as HelpLanguage['ui'], plural: keep(all.plural) as HelpLanguage['plural'], gloss: tips };
+}
+
+/** A tip's text in Dutch for the coach's line (src/i18n/coach), by its id; undefined until loaded, or when it has none. */
+export function coachGloss(id: string): string | undefined {
+  return coachNl?.gloss[id];
 }
 
 export function ui(key: UiKey, lang?: HelpLanguage): Bilingual {
@@ -304,7 +312,7 @@ export function ui(key: UiKey, lang?: HelpLanguage): Bilingual {
 }
 
 export function gloss(id: string, en: string, lang?: HelpLanguage): Bilingual {
-  return { en, help: lang?.gloss[id], lang };
+  return { en, help: lang?.gloss[id], lang, nl: coachNl?.gloss[id] };
 }
 
 /**

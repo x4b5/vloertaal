@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from 'react';
-import { gloss, langTag, said, saidLang, ui, type Bilingual } from '../i18n';
+import { gloss, langTag, mapText, said, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { autoSpeak, onSpeech, speak, stopSpeech } from '../lib/audio';
 import { breakable } from '../lib/dutch';
@@ -655,7 +655,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   // On the sentence of "Probeer het vandaag": its moment as on the card ("When: …", without the
   // closing question of the situation), or, with none, its meaning (then not again under the Dutch).
   const when = work?.when ? gloss(work.when.id, work.when.en, lang) : undefined;
-  const moment = when && { ...when, en: dropAsk(when.en), ...(when.help ? { help: dropAsk(when.help) } : {}) };
+  const moment = when && mapText(when, dropAsk);
   const yours = revealed ? (
     <>
       {/* Your line, to hear again (after recording, the example and your try played by themselves). */}

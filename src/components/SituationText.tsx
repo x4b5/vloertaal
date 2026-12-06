@@ -2,7 +2,7 @@ import type { Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { breakable, splitQuote } from '../lib/dutch';
 import { voiceFor } from '../lib/voices';
-import { Bi, HelpText } from './Bi';
+import { Bi, CoachLine, HelpText } from './Bi';
 import type { CharacterId } from './Characters';
 import { HelpSay } from './HelpSay';
 import { SpeakButton } from './SpeakButton';
@@ -33,6 +33,9 @@ export function SituationText({ text, said, who, lang }: { text: Bilingual; said
       </>
     );
   }
+  // The coach's Dutch line (the "NL" button in a lesson) without the quote: it stands above, big.
+  const nlParts = text.nl ? splitQuote(text.nl, said) : null;
+  const coach = nlParts ? [nlParts.before, nlParts.after].filter(Boolean).join(' … ') : text.nl;
   const line = (t: string) => (text.help && text.lang ? <HelpText className="situation-line" text={t} lang={text.lang} /> : <span className="situation-line">{t}</span>);
   return (
     <span className="help-say-row">
@@ -44,6 +47,7 @@ export function SituationText({ text, said, who, lang }: { text: Bilingual; said
         </span>
         {/* The English under it (hidden unless "Show English" is on), as in every pair. */}
         {text.help && <span className="bi-help" lang="en" dir={rtl ? 'ltr' : undefined}>{text.en}</span>}
+        {text.lang?.code !== 'nl' && <CoachLine nl={coach || undefined} />}
       </span>
       <HelpSay text={text.help} lang={lang} />
     </span>
