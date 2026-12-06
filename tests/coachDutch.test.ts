@@ -4,7 +4,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, describe, expect, it } from 'vitest';
 import { Bi } from '../src/components/Bi';
 import { NlPair } from '../src/components/NlPair';
-import { MeaningExercise, setChoicePickForTest } from '../src/components/Exercises';
+import { COACH_WHICH_WORD, DutchExercise, MeaningExercise, setChoicePickForTest } from '../src/components/Exercises';
 import { findLesson } from '../src/content/curriculum';
 import { fillCount, fillN, joinUi, mapText, registerCoachDutch, registerPack, ui, uiCount, withoutN } from '../src/i18n';
 import { getHelpLanguage } from '../src/i18n/all';
@@ -105,6 +105,16 @@ describe('the "NL" button in a lesson: Dutch under the help line, for the coach'
     expect(third).toMatch(/coach-word">dank je wel</);
     // The right card's Dutch is the word in the bubble: not again.
     expect(right).not.toContain('coach-word');
+  });
+
+  it('"Welke is …?": before the answer the coach reads what is asked, not the word; after it the whole question', () => {
+    registerCoachDutch(dutch, RULES_ONLY);
+    const ex: Extract<Exercise, { kind: 'dutch' }> = { kind: 'dutch', word: ja, options: [ja, nee, dank], textOnly: true };
+    const render = (locked: boolean) => renderToStaticMarkup(createElement(DutchExercise, { ex, lang: getHelpLanguage('pl'), locked, onAnswer: noop }));
+    const before = render(false);
+    expect(before).toContain(`class="bi-nl" lang="nl" dir="ltr">${COACH_WHICH_WORD}<`);
+    expect(before).not.toMatch(/bi-nl[^<]*“ja”/);
+    expect(render(true)).toMatch(/class="bi-nl" lang="nl" dir="ltr">Welke is “ja”\?</);
   });
 
   it('a wrong pick keeps its own Dutch line (for everyone), without a second one for the coach', () => {
