@@ -55,7 +55,7 @@ const gloveHand = (fill: string) => (
 );
 
 /** The kind of glove: what it protects against decides what it looks like. */
-export type GloveKind = 'work' | 'mesh' | 'heat' | 'thermo';
+export type GloveKind = 'work' | 'mesh' | 'heat' | 'thermo' | 'rubber';
 
 /**
  * A work glove, wrist at (x, y), fingers up; about 31 wide and 77 tall at s = 1 (cuff included).
@@ -66,6 +66,8 @@ export type GloveKind = 'work' | 'mesh' | 'heat' | 'thermo';
  *  - `kind="mesh"`: the cut-resistant glove of steel rings, with a strap and buckle at the wrist.
  *  - `kind="heat"`: the aluminised heat glove: silver, with a long gauntlet over the sleeve.
  *  - `kind="thermo"`: the thick insulated glove for the freezer: quilted navy, a knitted cuff.
+ *  - `kind="rubber"`: the insulating glove for high-voltage work (6 December 2026): smooth red rubber,
+ *    a long flared gauntlet with a yellow label and a black lightning bolt on it.
  * All kinds have the same hand, so a glove is always recognisably the same shape.
  */
 export function Glove({ x, y, rotate = 0, s = 1, side = 'back', mirror = false, kind = 'work' }: {
@@ -79,6 +81,7 @@ export function Glove({ x, y, rotate = 0, s = 1, side = 'back', mirror = false, 
       mesh: [PAL.mist, PAL.steel, PAL.steel],
       heat: [PAL.silver, PAL.silverShade, PAL.silverShade],
       thermo: [PAL.navyLight, PAL.navy, PAL.navyShade],
+      rubber: [PAL.red, PAL.redShade, PAL.redShade],
     }[kind];
     return (
       <g transform={place}>
@@ -88,6 +91,15 @@ export function Glove({ x, y, rotate = 0, s = 1, side = 'back', mirror = false, 
             <path d="M-15 -4H16.5L19 22H-17.5Z" fill={PAL.silver} />
             <path d="M8 -4H16.5L19 22H10Z" fill={PAL.silverShade} />
             {fine && <path d="M-16 6H17.6" stroke={PAL.silverShade} strokeWidth="1.3" />}
+          </>
+        )}
+        {kind === 'rubber' && (
+          // The gauntlet: long and flared, smooth rubber; its yellow label with the lightning bolt
+          <>
+            <path d="M-15 -4H16.5L20 26H-18.5Z" fill={PAL.red} />
+            <path d="M8 -4H16.5L20 26H11Z" fill={PAL.redShade} />
+            <rect x="-10" y="5" width="15" height="14" rx="1.4" fill={PAL.yellow} />
+            <path d="M-1 7L-6 13H-2.6L-4.4 17.6L1.6 11H-1.8L0.6 7Z" fill={PAL.ink} />
           </>
         )}
         <mask id={id} style={{ maskType: 'alpha' }}>{gloveHand('#000')}</mask>
@@ -123,7 +135,7 @@ export function Glove({ x, y, rotate = 0, s = 1, side = 'back', mirror = false, 
             {fine && <path d="M-9 0V8M-3.5 0V8M2 0V8M7.5 0V8" stroke={PAL.slateDark} strokeWidth="1.3" strokeLinecap="round" />}
           </>
         )}
-        <Shine d="M-11.4 -52V-40" width={2.2} opacity={kind === 'thermo' ? 0.35 : 0.7} />
+        <Shine d="M-11.4 -52V-40" width={2.2} opacity={kind === 'thermo' ? 0.35 : kind === 'rubber' ? 0.5 : 0.7} />
       </g>
     );
   }
