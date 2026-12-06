@@ -180,6 +180,16 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '📃': 'w.apk',
   '🫧': 'w.wasstraat',
   '🔋': 'w.ebike',
+  // Ontvangst, bakken en vlees (u.foodintake) and Voorraad, retouren en de koelcel (u.stock), 6
+  // December 2026: each tip shows a word of its own lesson (placeholder drawings for now); the
+  // hazard sign of "gevaarlijk" (☣, c.freezer) as it is.
+  '📥': 'w.ontvangst',
+  '🍞': 'w.oven',
+  '🥩': 'w.gehaktmolen',
+  '⏳': 'w.tgt',
+  '↩': 'w.retourbon',
+  '🗃': 'w.inventarisatie',
+  '🖥': 'w.systeem',
   // The five units of 23 November 2026 (Schoonmaak, Horeca, Zorg, Winkel, uitzendwerk): each tip shows
   // a word of its own lesson (placeholder drawings for now); the bill (💶, the work-rules table: cash)
   // and home care (🗝, the bunch of keys above) keep the drawings those emoji already have.

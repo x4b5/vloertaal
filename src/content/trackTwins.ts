@@ -54,6 +54,7 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   // The sectors' own topics.
   ['u.warehouse', 'r.warehouse'],
   ['u.delivery', 'r.warehouse'],
+  ['u.stock', 'r.warehouse'],
   ['u.build', 'r.build'],
   ['u.afbouw', 'r.build'],
   ['u.ruwbouw', 'r.build'],
@@ -86,6 +87,7 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   ['u.incidents', 'r.beveiliging'],
   ['u.foodhygiene', 'r.voeding'],
   ['u.foodline', 'r.voeding'],
+  ['u.foodintake', 'r.voeding'],
   ['u.collection', 'r.afval'],
   ['u.recycling', 'r.afval'],
   ['u.toddlers', 'r.kinderopvang'],

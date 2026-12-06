@@ -10,7 +10,7 @@ import { PAL } from './kit';
  * docs/tekenstijl.md on purpose ("no text in pictures" and "only SVG, no emoji"), so a picture
  * choice can still be answered meanwhile. Illustrators replace each file in ./groen,
  * ./facilitair, ./beveiliging, ./voeding, ./afval, ./kinderopvang, ./schoonmaak2, ./horeca2, ./zorg2,
- * ./winkel2, ./uitzend, ./basis, ./veilig2, ./proces, ./top8, ./extra4, ./veilig5 and ./hoogte with a real drawing; when the last one is gone, this file goes too.
+ * ./winkel2, ./uitzend, ./basis, ./veilig2, ./proces, ./top8, ./extra4, ./veilig5, ./hoogte, ./foodintake and ./stock with a real drawing; when the last one is gone, this file goes too.
  */
 const TINT = {
   groen: [PAL.lime, PAL.leafShade],
@@ -40,6 +40,10 @@ const TINT = {
   // The two new lessons of "Veiligheid", 5 December 2026 (src/pictures/groupVeilig5.tsx), and
   // "Werken op hoogte" the same day (src/pictures/groupHoogte.tsx).
   veilig5: [PAL.yellowLight, PAL.yellowShade],
+  // The third own units of Voedingsindustrie and Logistiek (6 December 2026):
+  // src/pictures/groupFoodintake.tsx and src/pictures/groupStock.tsx.
+  foodintake: [PAL.yellowShine, PAL.orangeShade],
+  stock: [PAL.blueLight, PAL.slateDark],
 } as const;
 
 export const placeholder = (emoji: string, kind: keyof typeof TINT) => (): JSX.Element => (

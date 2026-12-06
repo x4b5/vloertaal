@@ -96,6 +96,10 @@ export const relatedUnits: Record<string, [string, string]> = {
   // working at a customer's home (Klanten helpen) or safety.
   'u.homeinstall': ['u.install', 'u.customers'],
   'u.evbike': ['u.carservice', 'u.safety'],
+  // The third own units of Voedingsindustrie and Logistiek (6 December 2026): their sector's second
+  // unit, and safety (the machines, the oven, dangerous goods).
+  'u.foodintake': ['u.foodline', 'u.safety'],
+  'u.stock': ['u.warehouse', 'u.safety'],
   // The new sectors Groen and Facilitair (23 November 2026): each other's unit and safety (Groen:
   // working outside, the weather); the facility units with the cleaning work in the same building.
   'u.mowing': ['u.planting', 'u.safety'],
@@ -171,6 +175,10 @@ const relatedWords: Record<string, string[]> = {
   // battery and orange (in its sentences and chat).
   'u.homeinstall': ['w.monteur', 'w.storing'],
   'u.evbike': ['w.accu', 'w.oranje'],
+  // Ontvangst, bakken en vlees: the temperature and the meat; Voorraad, retouren en de koelcel: the
+  // stock and the freezer (in their sentences and chats).
+  'u.foodintake': ['w.temperatuur', 'w.vlees'],
+  'u.stock': ['w.voorraad', 'w.vriescel'],
   // Groen: the motor and filling up (Maaien en snoeien), the vest and the municipality (Planten,
   // onkruid en de straat). Facilitair: the parcel and the coffee; the fault and the hand truck.
   'u.mowing': ['w.motor', 'w.tanken'],

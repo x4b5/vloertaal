@@ -80,6 +80,8 @@ import groupDieren from './groupDieren';
 import groupHotel from './groupHotel';
 import groupHomeinstall from './groupHomeinstall';
 import groupEvbike from './groupEvbike';
+import groupFoodintake from './groupFoodintake';
+import groupStock from './groupStock';
 import group53 from './group53';
 import group54 from './group54';
 import group55 from './group55';
@@ -209,6 +211,9 @@ const words: Record<string, () => JSX.Element> = {
   // The third own units of Techniek and Garage (6 December 2026, placeholders for now).
   ...groupHomeinstall,
   ...groupEvbike,
+  // The third own units of Voedingsindustrie and Logistiek (6 December 2026, placeholders for now).
+  ...groupFoodintake,
+  ...groupStock,
   // "Tegels, stuc en verf" (u.afbouw, 20 November 2026): l.tiletools, l.tiling and l.plaster.
   ...group53,
   ...group54,

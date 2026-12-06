@@ -43,7 +43,8 @@ export interface Sector {
 export const sectors: Sector[] = [
   // "Vervoer en bezorging" (u.delivery, 5 November 2026): the second own unit of Logistiek (parcels,
   // the van, the road), right after the warehouse in the sector slot.
-  { id: 'logistics', nl: 'Logistiek', key: 'sectorLogistics', units: ['u.warehouse', 'u.delivery'], focus: ['u.safety', 'u.time'],
+  // "Voorraad, retouren en de koelcel" (u.stock, 6 December 2026): the third.
+  { id: 'logistics', nl: 'Logistiek', key: 'sectorLogistics', units: ['u.warehouse', 'u.delivery', 'u.stock'], focus: ['u.safety', 'u.time'],
     rules: { units: ['r.warehouse'], focus: ['r.veilig', 'r.tijd'] } },
   // "Tegels, stuc en verf" (u.afbouw, 20 November 2026): the second own unit of Bouw (the finishing
   // work: tiles, plaster, paint), right after "Op de bouw" in the sector slot; "Metselen, hout en
@@ -103,7 +104,8 @@ export const sectors: Sector[] = [
   // Appended, so every existing sector keeps its path.
   { id: 'security', nl: 'Beveiliging', key: 'sectorSecurity', units: ['u.guarding', 'u.incidents'], focus: ['u.safety', 'u.time'],
     rules: { units: ['r.beveiliging'], focus: ['r.veilig', 'r.tijd'] } },
-  { id: 'food', nl: 'Voedingsindustrie', key: 'sectorFood', units: ['u.foodhygiene', 'u.foodline'], focus: ['u.safety', 'u.time'],
+  // "Ontvangst, bakken en vlees" (u.foodintake, 6 December 2026): the third own unit of Voedingsindustrie.
+  { id: 'food', nl: 'Voedingsindustrie', key: 'sectorFood', units: ['u.foodhygiene', 'u.foodline', 'u.foodintake'], focus: ['u.safety', 'u.time'],
     rules: { units: ['r.voeding'], focus: ['r.veilig', 'r.tijd'] } },
   { id: 'waste', nl: 'Afval en recycling', key: 'sectorWaste', units: ['u.collection', 'u.recycling'], focus: ['u.safety', 'u.time'],
     rules: { units: ['r.afval'], focus: ['r.veilig', 'r.tijd'] } },

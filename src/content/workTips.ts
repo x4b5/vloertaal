@@ -5395,8 +5395,147 @@ const homeinstallEvbikeTips: CultureTip[] = [
   ),
 ];
 
+// ---- Goods in, baking and meat (u.foodintake) and Stock, returns and the cold store (u.stock) ----
+// The owner's request, 6 December 2026: one tip per lesson of the third own units of
+// Voedingsindustrie and Logistiek (./work.ts foodintakeUnit, stockUnit). None of them states a right,
+// a law, an amount or a body (no NVWA or FAVV): they are about how the work is done safely, and who
+// may do what differs per company (HOUSE_LINE: who may accept a delivery, who may work on a meat
+// machine, what happens with a return, typing a code by hand, who cleans up a leak). The short
+// situations are in tests/situationLength.test.ts.
+
+const foodintakeStockTips: CultureTip[] = [
+  tipFor(
+    'goodsin',
+    '📥',
+    'Check first, then sign',
+    'At goods in you are the first check of the food. Before the driver leaves, check the delivery: is it cold enough, is the packing whole and clean, is the date good, and does it match the packing slip? Measure the temperature the way your company does it, and write it down. Is something wrong? Do not take it in: tell your shift leader, and write it on the packing slip. Sign only when everything is right. Cold and frozen food goes to the cold room at once: it does not wait at the door.',
+    ['Ik teken pas als alles klopt.', 'I only sign when everything is right.'],
+    'A delivery of meat comes in. The driver is in a hurry: “Just sign, it is fine.” What do you do?',
+    [
+      'Check it first, then sign.',
+      'Sign: the driver knows it.',
+      'Sign now, and check it later.',
+    ],
+    'After you sign, it is hard to send it back. A warm or damaged delivery goes back with the driver.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'dough',
+    '🍞',
+    'Hot trays, and hands out of the mixer',
+    'In a bakery the oven and the dough mixer are the big dangers. Take hot trays only with dry oven gloves: heat goes through a wet glove. Mark a hot tray the way your bakery does it, and say “Heet!” when you put it down. Open the oven door and step back for a moment: hot steam comes out. Never put your hand in a dough mixer that is running: switch it off and wait until it stands still. Flour dust is bad for your lungs: do not blow it away, and do not shake the bags hard.',
+    ['Pas op, heet!', 'Careful, hot!'],
+    'The dough mixer is running. Some dough sticks to the side of the bowl. What do you do?',
+    [
+      'Switch it off, wait, then scrape it off.',
+      'Scrape it off quickly while it turns.',
+      'Push it down with a spoon.',
+    ],
+    'A dough mixer is strong. It can pull in your hand or your sleeve in a second.',
+    HOUSE_LINE,
+  ),
+  // Knife safety itself (cut away from you, never catch a falling knife) is in the tips of l.cutting
+  // and l.knives; this one is about the machines for meat, and the knife back in its place.
+  tipFor(
+    'meat',
+    '🥩',
+    'Meat machines: never your hand',
+    'A mincer and a meat saw cut through meat and bone in a second, and through a hand too. Only work with them after you were shown how. Push the meat into the mincer with the pusher, never with your fingers. At the saw, keep your hands away from the blade and use the guard. Is something stuck, or do you want to clean the machine? Switch it off, make sure nobody can switch it on, and wait until it stands still. When you cut by hand, wear the chain-mail glove, and put every knife back in the knife holder.',
+    ['Wacht, de machine draait nog!', 'Wait, the machine is still running!'],
+    'You want to clean the meat saw. It is off, but the blade still turns slowly. What do you do?',
+    [
+      'Wait until the blade stands still.',
+      'Stop the blade with a cloth.',
+      'Clean around the blade carefully.',
+    ],
+    'A blade that turns slowly still cuts deep. Wait until it stands still.',
+    HOUSE_LINE,
+  ),
+  // The two dates are the words on the label, the same in the Netherlands and Belgium; what a company
+  // does with food past its date is its own rule: HOUSE_LINE.
+  tipFor(
+    'fifo',
+    '⏳',
+    'Two dates, and the oldest first',
+    'FIFO means: what came in first, goes out first. Put new stock behind the old stock, and use the oldest first. Look at the date on every box, bag or tub. “Te gebruiken tot” (use by) is about safety: after that date the food is not safe any more. “Ten minste houdbaar tot” (best before) is about quality. Is something past its date? Do not use it: put it apart and tell your shift leader. When you open a bag or a tub, write the date on it.',
+    ['Deze is over de datum. Ik zet hem apart.', 'This one is past its date. I am putting it aside.'],
+    'You bring new boxes of cheese. Old boxes of the same cheese are still on the shelf. What do you do?',
+    [
+      'Put the new boxes behind the old ones.',
+      'Put the new boxes in front.',
+      'Put them where there is room.',
+    ],
+    'Then the old cheese is used first, before its date has passed.',
+    HOUSE_LINE,
+  ),
+  // What happens with a return differs per company: HOUSE_LINE.
+  tipFor(
+    'restock',
+    '↩️',
+    'A return: check it before it goes back',
+    'A return is a product that a customer sent back. Before it goes back into stock, check it: is it complete, unused and clean, and is the packing whole? Read the reason on the returns slip. Only a product that is as new goes back to its location. Is it used, faulty or not complete? Put it in the place for returns, and follow what your company does with it. Is there something strange in a parcel, like a leaking bottle or a battery that is hot or swollen? Do not open it further, and get your team leader.',
+    ['Deze is gebruikt. Hij kan niet terug.', 'This one has been used. It cannot go back.'],
+    'A returned phone box is open. The phone looks new, but the charger is missing. What do you do?',
+    [
+      'Do not put it back; report what is missing.',
+      'Put it back: the phone is new.',
+      'Take a charger from another box.',
+    ],
+    'The next customer must get a complete product. Your company decides what happens with this one.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'stockcount',
+    '🗃️',
+    'Count what you see',
+    'At a stocktake you count every location, also when it looks full or empty. Count what you really see, not what the list or the scanner says. Count a pallet by layers: the boxes of one layer times the number of layers. Then check for a gap in the middle. Is there a difference? Count again, and then report it. Never change a number to make it fit. Do not move stock during the count, unless your team leader asks you to.',
+    ['Ik heb het twee keer geteld.', 'I have counted it twice.'],
+    'You count 38 boxes. The list says 40. A colleague says: “Just write 40.” What do you do?',
+    [
+      'Count again, then write what you see.',
+      'Write 40, the same as the list.',
+      'Write 39, in the middle.',
+    ],
+    'A count only helps when it is true. A difference must be found, not hidden.',
+    HOUSE_LINE,
+  ),
+  // Typing a code by hand, and logging in, are set per company: HOUSE_LINE.
+  tipFor(
+    'handscanner',
+    '🖥️',
+    'The system only knows what you scan',
+    'The system only knows what you scan. Scan every item and every location, also when you are in a hurry: one wrong scan means a wrong order for a customer, or wrong stock. Does the scanner show an error? Read it, and do not just press OK. Do you not understand it? Ask, and show the screen. Type a code by hand only when your company allows it. Log in with your own code, never with a colleague’s: the system writes down who did what.',
+    ['Ik begrijp deze foutmelding niet. Kun je even kijken?', 'I don’t understand this error message. Can you have a look?'],
+    'Your scanner shows an error. You are in a hurry. A colleague says: “Just press OK.” What do you do?',
+    [
+      'Read it, and ask if it is not clear.',
+      'Press OK and go on.',
+      'Switch the scanner off and on.',
+    ],
+    'An error says that something is wrong: a wrong item or a wrong place. Pressing OK hides the mistake.',
+    HOUSE_LINE,
+  ),
+  // Who cleans up a leak, and how the freezer door and its emergency button work, differ per
+  // warehouse: HOUSE_LINE. The hazard symbols themselves are in l.substances (Veiligheid op het werk).
+  tipFor(
+    'freezer',
+    '☣️',
+    'A leak or the freezer: know what to do',
+    'Dangerous goods have a pictogram on the box: it shows the danger, like fire, poison or a liquid that burns your skin. They have their own place. Does something leak, or is there a strange smell? Do not touch it and do not smell it. Keep away, keep others away, and report it at once. Before you go into the freezer, know where the emergency button is and how the door opens from the inside. Tell a colleague when you go in. Wear the warm clothes, gloves and hat you get, warm up in time, and watch out for ice on the floor.',
+    ['Er lekt iets. Blijf weg!', 'Something is leaking. Stay away!'],
+    'A box with a flame pictogram is wet at the bottom. There is a strange smell. What do you do?',
+    [
+      'Keep away, and report it at once.',
+      'Wipe it up with a cloth.',
+      'Smell it to find out what it is.',
+    ],
+    'You do not know what it is. People with the training and the right gear clean it up.',
+    HOUSE_LINE,
+  ),
+];
+
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips].sort(
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

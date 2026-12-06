@@ -236,6 +236,10 @@ const SEAMS: [whole: string, at: number | number[]][] = [
   ['isolatiehandschoenen', [8, 12]],
   ['kilometerstand', 9],
   ['beschermhoezen', 8],
+  // Ontvangst, bakken en vlees and Voorraad, retouren en de koelcel (6 December 2026).
+  ['maliënhandschoen', 6],
+  ['veiligheidskast', 11],
+  ['inventarisatie', 9],
 ];
 
 export const SHY = '\u00ad';
