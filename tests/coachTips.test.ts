@@ -9,6 +9,8 @@ import { beTaalTips } from '../src/content/taalBe';
 import { workTips as workTipList } from '../src/content/workTips';
 import workEn from '../src/i18n/work/en.json';
 import { workNl } from '../src/i18n/coach/work';
+import workPl from '../src/i18n/work/pl';
+import workTr from '../src/i18n/work/tr';
 import { cultureTips } from '../src/content/culture';
 import { setRulesCountry } from '../src/content/rulesCourse';
 import { setBeTaal } from '../src/content/taalBe/live';
@@ -170,6 +172,11 @@ describe('the tips of the work topics, the sectors, Belgium and the regions in D
   const source2: Record<string, string> = { ...work, ...own };
   const nlOf: Record<string, string> = { ...workNl };
   const PARTS = ['', '.b', '.s', '.o1', '.o2', '.o3', '.w'];
+  /** The help language's text for `key` has `inner` word for word (a Belgian or regional tip, not in these files: yes). */
+  const keptIn = (file: { gloss: Record<string, unknown> }, key: string, inner: string) => {
+    const t = file.gloss[key];
+    return t === undefined || JSON.stringify(t).includes(JSON.stringify(inner).slice(1, -1));
+  };
 
   it('every tip has its title, text, situation, answers and why', () => {
     expect(workTipIds.length).toBeGreaterThan(280);
@@ -199,7 +206,12 @@ describe('the tips of the work topics, the sectors, Belgium and the regions in D
       const text = source2[key];
       if (/\.(b|s|w)$/.test(key)) expect(sentences(nl).length, `${key}: ${nl}`).toBe(sentences(text).length);
       for (const n of text.match(/\d+(?:[:.,]\d+)*/g) ?? []) expect(nl, `${key}: ${n}`).toContain(n);
-      for (const quote of text.match(/"[A-Z][^"]*[.?!]"/g) ?? []) expect(nl, `${key}: ${quote}`).toContain(quote);
+      // A quote that stays Dutch in the help languages too (Polish and Turkish keep it as it is) is
+      // Dutch speech: it stays the same. English speech in a situation is translated, as any text.
+      for (const quote of text.match(/"[A-Z][^"]*[.?!]"/g) ?? []) {
+        const inner = quote.slice(1, -1);
+        if (keptIn(workPl, key, inner) && keptIn(workTr, key, inner)) expect(nl, `${key}: ${quote}`).toContain(quote);
+      }
       for (const [en, d] of ends) expect(nl.endsWith(d), key).toBe(text.endsWith(en));
     }
   });
