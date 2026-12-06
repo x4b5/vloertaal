@@ -1,6 +1,6 @@
 import { useId, type CSSProperties, type ReactNode } from 'react';
-import { Boot, Capsule, MascotHead, r1, type HeadId, type MitKind, type V } from './Mascot';
-import { Hand, PAL, SKIN } from '../pictures/kit';
+import { Boot, Capsule, MascotHead, r1, type HeadId, type V } from './Mascot';
+import { Hand, PAL, SKIN, type HandPose } from '../pictures/kit';
 import { FlameArt } from "./StreakArt";
 
 /**
@@ -9,18 +9,18 @@ import { FlameArt } from "./StreakArt";
  * with. The tone is calm and professional (a work tool, not a game):
  *
  *  - LessonCelebration (lesson complete): Bram and Jada stand on the shop floor; Bram gives a
- *    thumb up.
+ *    thumb up, Jada raises an open hand.
  *  - StreakHero (day-streak milestone): Bram stands on the podium beside the streak flame, thumb up.
  *
  * Choreography (styles.css, "Celebrations"): the scene fades up once, the thumb comes up once,
- * then only a blink. No confetti, bursts, leaps or loops. The settled pose is the base style, so
+ * Jada's hand just after it, then only a blink. No confetti, bursts, leaps or loops. The settled pose is the base style, so
  * with prefers-reduced-motion the still scene is complete.
  */
 
 /* ------------------------------------------------------------------------------------------
  * Full-body action rig, built from the flat primitives in Mascot.tsx: slim capsule limbs that
- * start inside a slim, straight-shouldered torso (so shoulders and hips attach cleanly), squarish
- * hands, block boots, and the cast's own head. The torso is drawn upright around the pelvis and tilted along the line of action.
+ * start inside a slim, straight-shouldered torso (so shoulders and hips attach cleanly), the word
+ * pictures' hands, work boots, and the cast's own head. The torso is drawn upright around the pelvis and tilted along the line of action.
  * All angles are screen angles: 0 right, 90 down.
  * ---------------------------------------------------------------------------------------- */
 
@@ -127,7 +127,8 @@ const OUTFITS: Record<HeadId, Outfit> = {
   },
 };
 
-type ArmSpec = { a: number; e: number; hand: MitKind; flip?: boolean };
+/** `flip` puts the thumb on the other side of the forearm. */
+type ArmSpec = { a: number; e: number; hand: HandPose; flip?: boolean };
 type LegSpec = { t: number; s: number };
 interface ActionPose {
   pelvis: V;
@@ -172,7 +173,7 @@ function Arm({ o, pose, side, cls, seg }: { o: Outfit; pose: ActionPose; side: '
       <g className="fig-hand" style={origin(W)}>
         <g transform={`translate(${r1(W[0])} ${r1(W[1])}) rotate(${spec.e}) scale(1 ${spec.flip ? -1 : 1})`}>
           {/* The word pictures' hand: along the forearm, thumb up for a thumb up whatever the arm does */}
-          <Hand pose={spec.hand} x={0} y={0} rotate={spec.hand === 'thumb' ? -spec.e : 90} scale={r1(w / 17)} skin={[o.skin, o.shade]} mirror />
+          <Hand pose={spec.hand} x={0} y={0} rotate={spec.hand === 'thumb' ? -spec.e : 90} scale={r1((w / 17) * (spec.hand === 'side' ? 0.84 : 1))} skin={[o.skin, o.shade]} mirror />
         </g>
       </g>
     </g>
@@ -236,35 +237,39 @@ function Figure({ who, pose, blink }: { who: HeadId; pose: ActionPose; blink?: n
   );
 }
 
-/** Bram stands relaxed, one hand down, the other a thumb up at chest height. */
+/**
+ * Bram stands relaxed, one hand down, the other a thumb up at chest height. The hanging hand is
+ * the flat hand seen from the side (palm to the thigh), as a relaxed hand looks from the front:
+ * the fist of before read as a loose paw (owner, 6 December 2026).
+ */
 const BRAM_STAND: ActionPose = {
   pelvis: [100, 203],
   tilt: 0,
   head: 3,
   gaze: [0.4, 0],
-  armL: { a: 100, e: 92, hand: 'fist', flip: true },
+  armL: { a: 103, e: 96, hand: 'side' },
   armR: { a: 72, e: -28, hand: 'thumb' },
-  legL: { t: 96, s: 92 },
-  legR: { t: 85, s: 88 },
+  legL: { t: 97, s: 93 },
+  legR: { t: 84, s: 90 },
   facing: [-1, 1],
   behind: [],
 };
 
-/** Jada stands beside him, a hand on her hip. */
+/** Jada stands beside him and raises an open hand: a small, friendly wave. */
 const JADA_STAND: ActionPose = {
   pelvis: [178, 209],
   tilt: 0,
   head: -4,
   gaze: [-0.6, 0],
-  armL: { a: 96, e: 88, hand: 'fist' },
-  armR: { a: 42, e: 136, hand: 'fist' },
+  armL: { a: 102, e: 95, hand: 'side' },
+  armR: { a: 58, e: -78, hand: 'open', flip: true },
   legL: { t: 95, s: 91 },
   legR: { t: 84, s: 88 },
   facing: [-1, 1],
   behind: [],
 };
 
-/** Lesson complete: Bram and Jada stand on the floor; Bram gives a thumb up. */
+/** Lesson complete: Bram and Jada stand on the floor; Bram gives a thumb up, Jada a small wave. */
 export function LessonCelebration({ className }: { className?: string }) {
   return (
     <div className={`cel-scene ${className ?? ''}`} aria-hidden>

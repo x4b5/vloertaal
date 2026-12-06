@@ -1492,6 +1492,8 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 /* Bram's thumb comes up once, 200 ms after the scene (a 240 ms turn of the forearm, no bounce). */
 .lv-bram .fig-armR, .sk-bram .fig-armR { animation: cel-thumb 0.24s 0.3s var(--ease-out) backwards; }
 @keyframes cel-thumb { from { transform: rotate(18deg); } }
+/* Jada's hand comes up the same way just after him: one small wave, no waving loop. */
+.lv-jada .fig-armR { animation: cel-thumb 0.24s 0.45s var(--ease-out) backwards; }
 
 /* Streak milestone: the podium, the flame and Bram are there together (one fade-up); the flame
    is still; when the new day is counted the number just changes (a short fade-up). */

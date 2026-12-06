@@ -23,12 +23,19 @@ export function Capsule({ a, b, w, w2 = w, fill }: { a: V; b: V; w: number; w2?:
 
 export type MitKind = 'fist' | 'open' | 'thumb';
 
-/** A work boot: a low block with a straight sole, toes along +x. */
+/**
+ * A work boot, toes along +x, the ankle at (0, 0): a short shaft with a collar, an instep that
+ * curves down into a round toe cap, and a darker sole. (The block boot of before
+ * read as a brick under the leg: owner, 6 December 2026.)
+ */
 export function Boot({ w, fill }: { w: number; fill: string }) {
+  const k = (n: number) => r1(n * w);
   return (
     <g>
-      <path d={`M${r1(-w * 0.55)} ${r1(-w * 0.5)}H${r1(w * 0.45)}L${r1(w * 1.15)} ${r1(-w * 0.05)}V${r1(w * 0.5)}H${r1(-w * 0.55)}Z`} fill={fill} />
-      <rect x={r1(-w * 0.6)} y={r1(w * 0.3)} width={r1(w * 1.8)} height={r1(w * 0.22)} rx={r1(w * 0.05)} fill="#000" opacity=".25" />
+      <path d={`M${k(-0.55)} ${k(-0.62)}H${k(0.4)}Q${k(0.5)} ${k(-0.2)} ${k(0.82)} ${k(-0.14)}Q${k(1.24)} ${k(-0.08)} ${k(1.26)} ${k(0.3)}V${k(0.5)}Q${k(1.26)} ${k(0.6)} ${k(1.16)} ${k(0.6)}H${k(-0.56)}Q${k(-0.6)} ${k(0.6)} ${k(-0.6)} ${k(0.54)}V${k(-0.5)}Q${k(-0.6)} ${k(-0.62)} ${k(-0.55)} ${k(-0.62)}Z`} fill={fill} />
+      <rect x={k(-0.55)} y={k(-0.62)} width={k(0.95)} height={k(0.16)} fill="#000" opacity=".14" />
+      <path d={`M${k(0.72)} ${k(-0.04)}Q${k(1.02)} ${k(-0.02)} ${k(1.1)} ${k(0.16)}`} fill="none" stroke="#fff" strokeWidth={k(0.09)} strokeLinecap="round" opacity=".22" />
+      <path d={`M${k(-0.64)} ${k(0.34)}H${k(1.28)}V${k(0.5)}Q${k(1.28)} ${k(0.6)} ${k(1.18)} ${k(0.6)}H${k(-0.58)}Q${k(-0.64)} ${k(0.6)} ${k(-0.64)} ${k(0.54)}Z`} fill="#000" opacity=".3" />
     </g>
   );
 }
