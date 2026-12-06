@@ -218,6 +218,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "Ich kann sagen, dass der Wasserdruck zu niedrig ist.", // nieuw, nalezen
     'kjn.u.evbike.1': "Ich kann sagen, dass ich nicht befugt bin.", // nieuw, nalezen
     'kjn.u.evbike.2': "Ich kann fragen, ob ein Auto die Fahrzeugprüfung bestanden hat.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "Ich kann fragen, ob eine Lieferung mit dem Lieferschein übereinstimmt.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "Ich kann sagen, dass eine Maschine zuerst aus sein muss.", // nieuw, nalezen
+    'kjn.u.stock.1': "Ich kann sagen, dass der Bestand nicht stimmt.", // nieuw, nalezen
+    'kjn.u.stock.2': "Ich kann fragen, was eine Fehlermeldung bedeutet.", // nieuw, nalezen
   },
 };
 

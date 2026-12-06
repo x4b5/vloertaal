@@ -218,6 +218,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "Je peux dire que la pression d’eau est trop basse.", // nieuw, nalezen
     'kjn.u.evbike.1': { m: "Je peux dire que je ne suis pas habilité.", f: "Je peux dire que je ne suis pas habilitée.", x: "Je peux dire que je n’ai pas l’habilitation." }, // nieuw, nalezen
     'kjn.u.evbike.2': "Je peux demander si une voiture a passé le contrôle technique.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "Je peux demander si une livraison correspond au bon de livraison.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "Je peux dire qu’une machine doit d’abord être éteinte.", // nieuw, nalezen
+    'kjn.u.stock.1': "Je peux dire que le stock n’est pas juste.", // nieuw, nalezen
+    'kjn.u.stock.2': "Je peux demander ce que veut dire un message d’erreur.", // nieuw, nalezen
   },
 };
 
