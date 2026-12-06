@@ -215,6 +215,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "أستطيع أن أقول أين وجدتُ شيئاً.", // nieuw, nalezen
     'kjn.u.recreation.1': "أستطيع أن أشرح لزائر بلطف أن شيئاً غير مسموح.", // nieuw, nalezen
     'kjn.u.recreation.2': "أستطيع أن أقول ماذا يلبس طفل.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "أستطيع أن أشرح لزبون ماذا سأفعل.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "أستطيع أن أقول إن ضغط الماء منخفض جداً.", // nieuw, nalezen
+    'kjn.u.evbike.1': { m: "أستطيع أن أقول إنني لست مخوَّلاً.", f: "أستطيع أن أقول إنني لست مخوَّلة.", x: "أستطيع أن أقول إنه ليس عندي تصريح." }, // nieuw, nalezen
+    'kjn.u.evbike.2': "أستطيع أن أسأل هل نجحت سيارة في الفحص الفني.", // nieuw, nalezen
   },
 };
 

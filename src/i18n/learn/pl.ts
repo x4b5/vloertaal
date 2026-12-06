@@ -400,6 +400,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "Pytanie, czy zaczynasz o dziesiątej: nie, i właściwa godzina.", // nieuw, nalezen
     'c.fourteen.a.why': "Pytanie o wiek: ta odpowiedź podaje liczbę.", // nieuw, nalezen
     'c.twenty.a.why': "Pytanie, czy to dużo pracy: tak, ale nie jest trudne.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "Pytanie, co będziesz robić: pierwszy krok i to, że wyjaśnisz.", // nieuw, nalezen
+    'c.boiler.a.why': "Prośba o otwarcie pieca: nie, to robi serwisant.", // nieuw, nalezen
+    'c.solar.a.why': "Pytanie o czerwoną lampkę: awaria i do kogo dzwonisz.", // nieuw, nalezen
+    'c.roof.a.why': "Ktoś chce wejść w pojedynkę: nie, nigdy, i najpierw szelki.", // nieuw, nalezen
+    'c.evcar.a.why': "Prośba o odłączenie pomarańczowego kabla: nie, nie masz uprawnień.", // nieuw, nalezen
+    'c.apk.a.why': "Pytanie, czy przeszedł: nie, i dlaczego.", // nieuw, nalezen
+    'c.carready.a.why': "Pytanie, czy samochód jest gotowy: prawie, i co jeszcze zostało.", // nieuw, nalezen
+    'c.ebike.a.why': "Prośba o załatanie opony: tak, i pierwsze kroki.", // nieuw, nalezen
   },
 };
 

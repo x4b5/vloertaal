@@ -74,10 +74,12 @@ export const sectors: Sector[] = [
   // (30 October 2026, docs/werkregels-curriculum.md deel 7): sparks, noise and power (Safety), and
   // the work order (Je werk afronden). Appended, so every existing sector keeps its path.
   // "Elektra, leidingen en metaal" (u.install, 21 November 2026): the second own unit of Techniek.
-  { id: 'technical', nl: 'Techniek', key: 'sectorTechnical', units: ['u.tech', 'u.install'], focus: ['u.safety', 'u.finish'],
+  // "Bij de klant: verwarming en zonnepanelen" (u.homeinstall, 6 December 2026): the third.
+  { id: 'technical', nl: 'Techniek', key: 'sectorTechnical', units: ['u.tech', 'u.install', 'u.homeinstall'], focus: ['u.safety', 'u.finish'],
     rules: { units: ['r.techniek'], focus: ['r.veilig', 'r.afronden'] } },
   // "Banden, olie en remmen" (u.carservice, 22 November 2026): the second own unit of Garage.
-  { id: 'garage', nl: 'Garage', key: 'sectorGarage', units: ['u.garage', 'u.carservice'], focus: ['u.safety', 'u.finish'],
+  // "Elektrisch, APK en de fiets" (u.evbike, 6 December 2026): the third.
+  { id: 'garage', nl: 'Garage', key: 'sectorGarage', units: ['u.garage', 'u.carservice', 'u.evbike'], focus: ['u.safety', 'u.finish'],
     rules: { units: ['r.werkplaats'], focus: ['r.veilig', 'r.afronden'] } },
   // De winkel (31 October 2026): was a basis unit for everyone ("Je baan"); now a sector of its
   // own, so who works in a shop or supermarket gets it early. The roster (evenings and weekends)

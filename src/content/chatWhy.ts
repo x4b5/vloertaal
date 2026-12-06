@@ -362,6 +362,15 @@ const reasons: Record<string, string> = {
   'c.themepark.a': 'Asked to bend the rule: a kind no, and why.',
   'c.festival.a': 'Asked to come in anyway: not your call, and where to go.',
   'c.lostchild.a': 'A worried parent: calm, a question, and a report.',
+  // The third own units of Techniek and Garage (u.homeinstall and u.evbike, 6 December 2026).
+  'c.housecall.a': 'Asked what you will do: the first step, and that you will explain.',
+  'c.boiler.a': 'Asked to open the boiler: no, the service engineer does that.',
+  'c.solar.a': 'Asked about a red light: a fault, and who you call.',
+  'c.roof.a': 'Asked to go up alone: no, never, and the harness first.',
+  'c.evcar.a': 'Asked to undo an orange cable: no, you are not authorised.',
+  'c.apk.a': 'Asked if it passed: no, and why it failed.',
+  'c.carready.a': 'Asked if the car is ready: almost, and what is left.',
+  'c.ebike.a': 'Asked to patch a tyre: yes, and the first steps.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

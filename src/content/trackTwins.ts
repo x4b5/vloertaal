@@ -71,8 +71,10 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   ['u.kweek', 'r.kas'],
   ['u.tech', 'r.techniek'],
   ['u.install', 'r.techniek'],
+  ['u.homeinstall', 'r.techniek'],
   ['u.garage', 'r.werkplaats'],
   ['u.carservice', 'r.werkplaats'],
+  ['u.evbike', 'r.werkplaats'],
   ['u.shop', 'r.winkel'],
   ['u.shopfloor', 'r.winkel'],
   // The six sectors of 23 November 2026: each pair of own units with the sector's rules unit.

@@ -5262,8 +5262,141 @@ const recreationTips: CultureTip[] = [
   ),
 ];
 
+// ---- At the customer's (u.homeinstall) and Electric cars, the MOT and bikes (u.evbike) ----
+// The owner's request, 6 December 2026: one tip per lesson of the third own units of Techniek and
+// Garage (./work.ts homeinstallUnit, evbikeUnit). None of them states a right, a law or an amount:
+// they are about how the work is done safely, and who may do what differs per company (HOUSE_LINE:
+// the gas side of a boiler, the inverter, the roof, high voltage, where a damaged battery goes).
+// The short situations are in tests/situationLength.test.ts.
+
+const homeinstallEvbikeTips: CultureTip[] = [
+  tipFor(
+    'housecall',
+    '🥾',
+    'Cover the floor, leave it clean',
+    'At a customer’s home you work in their house. Ring the bell, say who you are and show your company card. Put on shoe covers, or ask if you must take your shoes off. Before you start, cover the floor and the furniture near your work with a protective sheet. Tell the customer what you are going to do and how long it takes. When you are done, clean up, take your rubbish and the old parts with you, and show what you did.',
+    ['Ik leg eerst folie op de vloer.', 'First I put a sheet on the floor.'],
+    'You are done. On the floor lie dust and a piece of old pipe. What do you do?',
+    [
+      'Clean up, and take the old pipe with you.',
+      'Leave it: the customer can clean it.',
+      'Put it in the customer’s bin.',
+    ],
+    'The customer sees how you leave their home. A clean home is part of good work.',
+    HOUSE_LINE,
+  ),
+  // Who may open a boiler is set per company (and by the gas rules): HOUSE_LINE, no law named.
+  tipFor(
+    'boiler',
+    '🟨',
+    'The gas side is for the service engineer',
+    'Topping up the water pressure or bleeding a radiator is normal work. Opening the boiler or working on the gas pipe is not: only a trained and qualified engineer may do that. Does the boiler show a fault? Write down the code and tell your supervisor. Do you smell gas? Make no sparks: do not use a light switch, the doorbell or a lighter. Open the windows and doors, get everybody outside, and call from outside.',
+    ['Ik ruik gas. Iedereen naar buiten!', 'I smell gas. Everybody outside!'],
+    'A boiler shows a fault. The customer asks: "Can you just open it and look?" What do you do?',
+    [
+      'Say no, and call the service engineer.',
+      'Open it: you only want to look.',
+      'Take the cover off, but touch nothing.',
+    ],
+    'Behind the cover are gas and fire. Only a trained engineer may open it, so that it stays safe.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'solar',
+    '🔆',
+    'Solar panels always make power',
+    'A solar panel makes power as soon as there is light, also on a grey day and also when the inverter is off. So the cables between the panels and the inverter can be live. Do not open the inverter and do not pull out its cables: that is work for a trained installer. Cleaning or changing the filter of a ventilation unit is simpler: switch the unit off first, and wear a dust mask when there is a lot of dust.',
+    ['Ik zet de ventilatiebox eerst uit.', 'First I switch off the ventilation unit.'],
+    'A cable of the solar panels hangs loose at the inverter. It is a grey day. What do you do?',
+    [
+      'Touch nothing, and call a trained installer.',
+      'Push it back in: there is no sun.',
+      'Switch off the inverter, then push it back.',
+    ],
+    'Panels make power with every bit of light. Switching off the inverter does not make those cables safe.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'roof',
+    '⚓',
+    'On the roof: hooked on, never alone',
+    'A fall from a roof can kill you. Check your harness before you go up, and keep it hooked to an anchor point or a safety line the whole time. Put the ladder on firm ground, tie it at the top, and let it stick out above the edge of the roof. Never work on a roof alone. Wind, rain and frost make a roof dangerous: in strong wind or on a slippery roof you stay down. Your supervisor decides when it is safe.',
+    ['Er is te veel wind. Ik ga niet naar boven.', 'There is too much wind. I am not going up.'],
+    'The roof is wet and it is windy. A colleague says: "Come, we go up quickly." What do you do?',
+    [
+      'Stay down, and ask your supervisor.',
+      'Go up, but walk very carefully.',
+      'Go up alone, it is quick.',
+    ],
+    'On a wet, windy roof you can slip, or the wind can push you over the edge. Your supervisor decides when it is safe again.',
+    HOUSE_LINE,
+  ),
+  // Who is authorised for high-voltage work is set per company, after a training: HOUSE_LINE.
+  tipFor(
+    'evcar',
+    '🪧',
+    'High voltage: only with the right training',
+    'An electric or hybrid car has a battery with a very high voltage. Only a mechanic with special training, who is authorised by the company, may make the car safe or work on the orange parts. Not trained? Then you do not touch orange cables, also not with gloves on. Is there a warning sign on the car? Then touch nothing. A car with a damaged battery can get very hot or start to burn, even days later: keep away and tell your supervisor.',
+    ['Ik ben niet bevoegd. Wie kan dit doen?', 'I am not authorised. Who can do this?'],
+    'A colleague asks you to help undo an orange cable. You have no high-voltage training. What do you do?',
+    [
+      'Say no, and get an authorised mechanic.',
+      'Help: your colleague knows how.',
+      'Help, but wear thick gloves.',
+    ],
+    'High voltage can kill, also when the car is off. Only someone with the training and the right gear may do this.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'apk',
+    '📃',
+    'The inspector decides, not the customer',
+    'Before the MOT you check the car: all the lights, the tyres, the brakes, the wipers and the horn. Write down what is wrong, and repair it only when the customer agrees. At the test the inspector decides if the car passes. Never hide a fault, and never make a repair that only works for the test: the MOT is there so that cars on the road are safe. Did the car fail? The report says what must be repaired.',
+    ['Wat staat er in het rapport?', 'What does the report say?'],
+    'Before the MOT a customer says: "Just make sure it passes. Nobody will see it." What do you do?',
+    [
+      'Say no, and tell your supervisor.',
+      'Hide the fault, just for the test.',
+      'Do it: the customer pays.',
+    ],
+    'The MOT checks that a car is safe. A hidden fault puts the driver and other people in danger.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'carready',
+    '🫧',
+    'The customer sees the car first',
+    'When customers pick up their car, they first see how clean it is. Take off the seat covers and the protective covers, and put the floor mats back. Look for dirty fingerprints or oil on the seats, the steering wheel and the doors. Write down the mileage when the car comes in and when it leaves. Leave the customer’s things where they were. Put the key back in the key cabinet, with its label.',
+    ['De auto is klaar. Hier is de sleutel.', 'The car is ready. Here is the key.'],
+    'You vacuum a car. Between the seats you find a ring and some money. What do you do?',
+    [
+      'Give it to your supervisor.',
+      'Put it in the glove box.',
+      'Keep the money: it is a tip.',
+    ],
+    'The customer may miss it. Your supervisor tells the customer, and nobody can say that you took it.',
+    HOUSE_LINE,
+  ),
+  // Where a damaged battery goes differs per workshop: HOUSE_LINE.
+  tipFor(
+    'ebike',
+    '🔋',
+    'A damaged battery: keep it apart',
+    'Before you work on an e-bike, switch it off and take the battery off. A battery that fell, got wet or has a crack can get hot and start to burn, also hours later. Do not charge it. Put it in the safe place your workshop has for it, and tell your supervisor. Charge a battery only with the charger of that bike. And keep your fingers away from the chain when someone turns the pedals.',
+    ['Deze accu is gevallen. Waar moet hij heen?', 'This battery fell. Where must it go?'],
+    'A customer brings an e-bike. The battery fell and has a crack. What do you do?',
+    [
+      'Do not charge it, and tell your supervisor.',
+      'Charge it to see if it still works.',
+      'Put it on the shelf with the others.',
+    ],
+    'A damaged battery can start to burn, even hours later. Your supervisor knows where it can stand safely.',
+    HOUSE_LINE,
+  ),
+];
+
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips, ...animalsTips, ...recreationTips].sort(
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

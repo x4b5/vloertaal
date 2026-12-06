@@ -212,6 +212,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "Waan sheegi karaa meesha aan wax ka helay.", // nieuw, nalezen
     'kjn.u.recreation.1': "Booqde waan si edeb leh ugu sharxi karaa in wax aan la oggolayn.", // nieuw, nalezen
     'kjn.u.recreation.2': "Waan sheegi karaa waxa ilmo xiran yahay.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "Waxaan u sharxi karaa macmiil waxa aan samaynayo.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "Waxaan odhan karaa cadaadiska biyuhu aad buu u hooseeyaa.", // nieuw, nalezen
+    'kjn.u.evbike.1': "Waxaan odhan karaa ogolaansho ma lihi.", // nieuw, nalezen
+    'kjn.u.evbike.2': "Waxaan weydiin karaa in baabuur uu ka gudbay baaritaanka farsamada.", // nieuw, nalezen
   },
 };
 export default t;

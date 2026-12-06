@@ -213,6 +213,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "Consigo dizer onde encontrei uma coisa.", // nieuw, nalezen
     'kjn.u.recreation.1': "Consigo explicar com simpatia a um visitante que uma coisa não é permitida.", // nieuw, nalezen
     'kjn.u.recreation.2': "Consigo dizer o que uma criança tem vestido.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "Sei explicar a um cliente o que vou fazer.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "Sei dizer que a pressão da água está baixa demais.", // nieuw, nalezen
+    'kjn.u.evbike.1': { m: "Sei dizer que não estou habilitado.", f: "Sei dizer que não estou habilitada.", x: "Sei dizer que não tenho habilitação." }, // nieuw, nalezen
+    'kjn.u.evbike.2': "Sei perguntar se um carro passou na inspeção técnica.", // nieuw, nalezen
   },
 };
 

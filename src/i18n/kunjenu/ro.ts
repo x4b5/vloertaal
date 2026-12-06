@@ -215,6 +215,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "Pot să spun unde am găsit ceva.", // nieuw, nalezen
     'kjn.u.recreation.1': "Pot să-i explic frumos unui vizitator că ceva nu e voie.", // nieuw, nalezen
     'kjn.u.recreation.2': "Pot să spun ce poartă un copil.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "Pot să-i explic unui client ce o să fac.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "Pot să spun că presiunea apei e prea mică.", // nieuw, nalezen
+    'kjn.u.evbike.1': { m: "Pot să spun că nu sunt autorizat.", f: "Pot să spun că nu sunt autorizată.", x: "Pot să spun că nu am autorizare." }, // nieuw, nalezen
+    'kjn.u.evbike.2': "Pot să întreb dacă o mașină a trecut inspecția tehnică.", // nieuw, nalezen
   },
 };
 

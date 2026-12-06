@@ -213,6 +213,11 @@ const t: CultureTranslation = {
     'kjn.u.hotel.2': "Ich kann sagen, wo ich etwas gefunden habe.", // nieuw, nalezen
     'kjn.u.recreation.1': "Ich kann einem Besucher freundlich erklären, dass etwas nicht erlaubt ist.", // nieuw, nalezen
     'kjn.u.recreation.2': "Ich kann sagen, was ein Kind anhat.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'kjn.u.homeinstall.1': "Ich kann einem Kunden erklären, was ich mache.", // nieuw, nalezen
+    'kjn.u.homeinstall.2': "Ich kann sagen, dass der Wasserdruck zu niedrig ist.", // nieuw, nalezen
+    'kjn.u.evbike.1': "Ich kann sagen, dass ich nicht befugt bin.", // nieuw, nalezen
+    'kjn.u.evbike.2': "Ich kann fragen, ob ein Auto die Fahrzeugprüfung bestanden hat.", // nieuw, nalezen
   },
 };
 

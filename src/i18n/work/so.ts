@@ -5798,6 +5798,169 @@ const t: CultureTranslation = {
     'c.lostchild.o2': "Gacanta qabo oo baarka ka raadi.", // nieuw, nalezen
     'c.lostchild.o3': "U sheeg inay halkan sugto, oo raadi.", // nieuw, nalezen
     'c.lostchild.w': "Waalidkuna way raadinayaan. Marka hore soo sheeg: markaas baarku wuu ogaanayaa, waalidkana meel isku mid ah ayuu u dirayaa.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'u.homeinstall': "Macmiilka gurigiisa: kululeynta iyo looxyada qorraxda", // nieuw, nalezen
+    'l.housecall': "Guriga macmiilka", // nieuw, nalezen
+    'w.deurbel': "gambaleelka albaabka", // nieuw, nalezen
+    'w.bedrijfspas': "kaarka shirkadda (oo leh magacaaga iyo sawirkaaga)", // nieuw, nalezen
+    'w.afdekfolie': "balaastikada ilaalinta (in lagu daboolo dhulka ama alaabta guriga)", // nieuw, nalezen
+    'w.tapijt': "rooga, darmada", // nieuw, nalezen
+    'w.meubels': "alaabta guriga (kuraasta, miisaska)", // nieuw, nalezen
+    'w.kruipruimte': "meesha hoose ee dhulka hoostiisa (boos hooseeya oo ka hooseeya sagxadda guriga)", // nieuw, nalezen
+    's.housecall.1': "Gambaleelka ayaan garaacayaa, kaarka shirkaddaydana waan tusayaa.", // nieuw, nalezen
+    's.housecall.2': "Balaastik ilaalin ah ayaan rooga saarayaa.", // nieuw, nalezen
+    's.housecall.3': "Ma dhinac u dhigi karaa alaabta guriga wax yar?", // nieuw, nalezen
+    'c.housecall.q': "Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.housecall.a': "Marka hore waxaan eegayaa sagxadda hoosteeda. Kadib waan kuu sharxayaa.", // nieuw, nalezen
+    'c.housecall': "Dhulka dabool, nadiif uga tag", // nieuw, nalezen
+    'c.housecall.b': "Macmiilka gurigiisa ayaad ka shaqaynaysaa. Gambaleelka garaac, sheeg cidda aad tahay oo tus kaarka shirkaddaada. Kabaha daboolayaal geli, ama weydii inaad kabaha iska siibto. Intaadan bilaabin, dhulka iyo alaabta u dhow shaqadaada ku dabool balaastik ilaalin ah. U sheeg macmiilka waxa aad samaynayso iyo inta ay qaadanayso. Markaad dhammayso, nadiifi, qaado qashinkaaga iyo qalabka duugga ah, oo tus waxa aad samaysay. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.housecall.p': "Marka hore balaastik ayaan dhulka saarayaa.", // nieuw, nalezen
+    'c.housecall.s': "Shaqada waad dhammaysay. Dhulka waxaa yaal boodh iyo gabal tuubo duug ah. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.housecall.o1': "Nadiifi, oo tuubada duugga ah qaado.", // nieuw, nalezen
+    'c.housecall.o2': "Iska daa: macmiilka ayaa nadiifin kara.", // nieuw, nalezen
+    'c.housecall.o3': "Ku tuur qashin-qubka macmiilka.", // nieuw, nalezen
+    'c.housecall.w': "Macmiilku wuxuu arkaa sida aad gurigiisa uga tagto. Guri nadiif ah waa qayb ka mid ah shaqo wanaagsan.", // nieuw, nalezen
+    'l.boiler': "Kululeeyaha biyaha (boilerka)", // nieuw, nalezen
+    'w.cvketel': "kululeeyaha guriga (boilerka)", // nieuw, nalezen
+    'w.radiator': "radiyaatarka (kululeeyaha qolka)", // nieuw, nalezen
+    'w.waterdruk': "cadaadiska biyaha (ee kululeynta)", // nieuw, nalezen
+    'w.ontluchten': "hawo ka saarid (hawada ka saar radiyaatarka)", // nieuw, nalezen
+    'w.thermostaat': "termostaatka (wuxuu dejiyaa inta uu gurigu kulul yahay)", // nieuw, nalezen
+    'w.gasleiding': "tuubada gaaska", // nieuw, nalezen
+    's.boiler.1': "Cadaadiska biyuhu aad buu u hooseeyaa. Boilerka biyo ayaan ku shubayaa.", // nieuw, nalezen
+    's.boiler.2': "Marka hore hawada ayaan ka saarayaa radiyaatarada.", // nieuw, nalezen
+    's.boiler.3': "Kuma shaqeeyo tuubada gaaska.", // nieuw, nalezen
+    'c.boiler.q': "Boilerkaygu cillad ayuu muujinayaa. Ma furi kartaa?", // nieuw, nalezen
+    'c.boiler.a': "Maya, taas waxaa sameeya farsamoyaqaanka adeegga. Hadda ayaan wacayaa.", // nieuw, nalezen
+    'c.boiler': "Dhinaca gaasku waa shaqada farsamoyaqaanka", // nieuw, nalezen
+    'c.boiler.b': "Cadaadiska biyaha oo la buuxiyo ama hawo laga saaro radiyaatar waa shaqo caadi ah. Boilerka oo la furo ama tuubada gaaska oo laga shaqeeyo maaha: kaliya farsamoyaqaan tababaran oo ogolaansho leh ayaa samayn kara. Boilerku cillad ma muujinayaa? Qor koodka oo u sheeg madaxaaga. Gaas ma uraysaa? Dhimbiil ha samayn: ha taaban furaha nalka, gambaleelka ama laydhka. Fur daaqadaha iyo albaabada, qof walba bannaanka u saar, oo bannaanka ka wac. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.boiler.p': "Gaas ayaan urayaa. Qof walba bannaanka u bax!", // nieuw, nalezen
+    'c.boiler.s': "Boiler ayaa cillad muujinaya. Macmiilku wuxuu weydiiyay: “Miyaadan kaliya furi oo eegi karin?” Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.boiler.o1': "Maya dheh, oo wac farsamoyaqaanka adeegga.", // nieuw, nalezen
+    'c.boiler.o2': "Fur: kaliya waxaad rabtaa inaad eegto.", // nieuw, nalezen
+    'c.boiler.o3': "Daboolka ka qaad, laakiin waxba ha taaban.", // nieuw, nalezen
+    'c.boiler.w': "Daboolka gadaashiisa waxaa ku jira gaas iyo dab. Kaliya farsamoyaqaan tababaran ayaa furi kara, si ay ammaan u ahaato.", // nieuw, nalezen
+    'l.solar': "Looxyada qorraxda iyo hawo-wareejinta", // nieuw, nalezen
+    'w.zonnepaneel': "looxa qorraxda", // nieuw, nalezen
+    'w.omvormer': "inverterka (wuxuu korontada looxyada qorraxda u beddelaa koronto guriga)", // nieuw, nalezen
+    'w.zolder': "qolka saqafka hoostiisa (qolka ka hooseeya saqafka)", // nieuw, nalezen
+    'w.ventilatiebox': "sanduuqa hawo-wareejinta (sanduuq hawo nadiif ah guriga dhex mariya)", // nieuw, nalezen
+    'w.filter': "shaandhada (waxay qabataa boodhka hawada ku jira)", // nieuw, nalezen
+    'w.schaduw': "hooska", // nieuw, nalezen
+    's.solar.1': "Inverterku wuxuu ku dheggan yahay qolka saqafka hoostiisa.", // nieuw, nalezen
+    's.solar.2': "Shaandhadu way wasakh tahay. Mid cusub ayaan gelinayaa.", // nieuw, nalezen
+    's.solar.3': "Looxan qorraxdu wuxuu ku jiraa hooska.", // nieuw, nalezen
+    'c.solar.q': "Maxaa iftiin cas uga shidan yahay inverterka?", // nieuw, nalezen
+    'c.solar.a': "Cillad ayaa jirta. Madaxayga ayaan wacayaa.", // nieuw, nalezen
+    'c.solar': "Looxyada qorraxdu had iyo jeer koronto ayay sameeyaan", // nieuw, nalezen
+    'c.solar.b': "Looxa qorraxdu koronto ayuu sameeyaa marka uu iftiin jiro, xitaa maalin daruur ah iyo xitaa marka inverterku dansan yahay. Sidaas darteed fiilooyinka u dhexeeya looxyada iyo inverterka koronto ayaa ku jiri karta. Ha furin inverterka, hana ka siibin fiilooyinkiisa: taasi waa shaqada rakibe tababaran. Nadiifinta ama beddelidda shaandhada sanduuqa hawo-wareejinta way ka fudud tahay: marka hore dami sanduuqa, oo xiro maaskaro boodh marka boodh badan jiro. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.solar.p': "Marka hore waxaan damiyayaa sanduuqa hawo-wareejinta.", // nieuw, nalezen
+    'c.solar.s': "Fiilo ka mid ah looxyada qorraxda ayaa inverterka ka furan oo laalaadda. Waa maalin daruur ah. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.solar.o1': "Waxba ha taaban, oo wac rakibe tababaran.", // nieuw, nalezen
+    'c.solar.o2': "Dib u geli: qorraxdu ma jirto.", // nieuw, nalezen
+    'c.solar.o3': "Dami inverterka, kadibna dib u geli.", // nieuw, nalezen
+    'c.solar.w': "Looxyadu koronto ayay ka sameeyaan iftiin kasta oo yar. Damitaanka inverterku fiilooyinkaas ammaan kama dhigo.", // nieuw, nalezen
+    'l.roof': "Ka shaqaynta saqafka", // nieuw, nalezen
+    'w.dak': "saqafka", // nieuw, nalezen
+    'w.dakpan': "jaajuurka saqafka", // nieuw, nalezen
+    'w.dakgoot': "marinka biyaha (wuxuu qabtaa roobka cidhifka saqafka)", // nieuw, nalezen
+    'w.ankerpunt': "barta xidhitaanka (halkaas ayaad ku xidhaa xadhigga badbaadada)", // nieuw, nalezen
+    'w.harnas': "suunka badbaadada (oo jidhka oo dhan lagu xidho)", // nieuw, nalezen
+    'w.wind': "dabaysha", // nieuw, nalezen
+    's.roof.1': "Suunkaaga ku xidh barta xidhitaanka.", // nieuw, nalezen
+    's.roof.2': "Dabayl badan ayaa jirta. Maanta saqafka ma fuulayno.", // nieuw, nalezen
+    's.roof.3': "Ha ku socon jaajuurka. Way jabi karaan.", // nieuw, nalezen
+    'c.roof.q': "Ma kaligay ayaan saqafka fuuli karaa? Shan daqiiqo oo kaliya ayay qaadanaysaa.", // nieuw, nalezen
+    'c.roof.a': "Maya, weligaa kaligaa ma aha. Marka hore suunkaaga xidho.", // nieuw, nalezen
+    'c.roof': "Saqafka korkiisa: ku xidhan, weligaa kaligaa ma aha", // nieuw, nalezen
+    'c.roof.b': "Ka dhicitaanka saqafka wuu ku dili karaa. Hubi suunkaaga intaadan fuulin, oo had iyo jeer ku xidhnaan barta xidhitaanka ama xadhig badbaado. Jaranjarada dhig dhul adag, xagga sare ka xidh, oo ha ka dheeraato cidhifka saqafka. Weligaa saqaf kaligaa ha ka shaqayn. Dabaysha, roobka iyo barafku saqafka khatar ayay ka dhigaan: marka dabayl xoog leh jirto ama saqafku sibiibix leeyahay, hoos ayaad joogaysaa. Madaxaaga ayaa go’aamiya goorta ay ammaan tahay. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.roof.p': "Dabayl badan ayaa jirta. Ma fuulayo.", // nieuw, nalezen
+    'c.roof.s': "Saqafku waa qoyan yahay, dabaylna way jirtaa. Shaqaale kale ayaa yidhi: “Kaalay, si dhakhso ah aan u fuulno.” Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.roof.o1': "Hoos joog, oo weydii madaxaaga.", // nieuw, nalezen
+    'c.roof.o2': "Fuul, laakiin si taxaddar leh u soco.", // nieuw, nalezen
+    'c.roof.o3': "Kaligaa fuul, waa dhakhso.", // nieuw, nalezen
+    'c.roof.w': "Saqaf qoyan oo dabayl leh waad ka sibiibixan kartaa, ama dabayshu waxay kaa riixi kartaa cidhifka. Madaxaaga ayaa go’aamiya goorta ay mar kale ammaan tahay.", // nieuw, nalezen
+    'u.evbike': "Baabuurta korontada, baaritaanka baabuurka iyo baaskiilada", // nieuw, nalezen
+    'l.evcar': "Baabuurka korontada", // nieuw, nalezen
+    'w.laadpaal': "tiirka dallacaadda (baabuurka korontada)", // nieuw, nalezen
+    'w.laadkabel': "fiilada dallacaadda", // nieuw, nalezen
+    'w.hybride': "baabuurka haybriidka (wuxuu leeyahay matoor iyo baytari weyn)", // nieuw, nalezen
+    'w.bevoegd': "ogolaansho leh (tababar ayaad leedahay, waana laguu ogol yahay)", // nieuw, nalezen
+    'w.isolatiehandschoen': "galoofyada korontada ka ilaaliya (waxay kaa ilaaliyaan koronto ku qabata)", // nieuw, nalezen
+    'w.waarschuwingsbord': "calaamadda digniinta", // nieuw, nalezen
+    's.evcar.1': "Marka hore fiilada dallacaadda ka saar baabuurka.", // nieuw, nalezen
+    's.evcar.2': "Kaliya makaaniig ogolaansho leh ayaa ka shaqeeya korontada sare.", // nieuw, nalezen
+    's.evcar.3': "Baabuurka calaamad digniin ah ayaa saaran. Ha taaban!", // nieuw, nalezen
+    'c.evcar.q': "Ma furi kartaa fiiladan oranjada ah?", // nieuw, nalezen
+    'c.evcar.a': "Maya, ogolaansho ma lihi. Kaliya Mark ayaa samayn kara.", // nieuw, nalezen
+    'c.evcar': "Koronto sare: kaliya tababar sax ah", // nieuw, nalezen
+    'c.evcar.b': "Baabuurka korontada ama haybriidka wuxuu leeyahay baytari koronto aad u sarreysa leh. Kaliya makaaniig tababar gaar ah leh, oo shirkaddu ogolaansho siisay, ayaa baabuurka ammaan ka dhigi kara ama ka shaqayn kara qaybaha oranjada ah. Tababar ma lihid? Markaas ha taaban fiilooyinka oranjada ah, xitaa adigoo galoof xidhan. Baabuurka calaamad digniin ah ma saaran tahay? Markaas waxba ha taaban. Baabuur baytarigiisu dhaawacan yahay aad buu u kululaan karaa ama dab qaadi karaa, xitaa maalmo kadib: ka fogow oo u sheeg madaxaaga. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.evcar.p': "Ogolaansho ma lihi. Yaa samayn kara tan?", // nieuw, nalezen
+    'c.evcar.s': "Shaqaale kale ayaa kaa codsanaya inaad ka caawiso furitaanka fiilo oranjo ah. Tababar koronto sare ma lihid. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.evcar.o1': "Maya dheh, oo keen makaaniig ogolaansho leh.", // nieuw, nalezen
+    'c.evcar.o2': "Caawi: saaxiibkaa ayaa garanaya sida loo sameeyo.", // nieuw, nalezen
+    'c.evcar.o3': "Caawi, laakiin xidho galoofyo qaro weyn.", // nieuw, nalezen
+    'c.evcar.w': "Korontada sare way dili kartaa, xitaa marka baabuurku dansan yahay. Kaliya qof tababarka iyo qalabka saxda ah leh ayaa samayn kara.", // nieuw, nalezen
+    'l.apk': "Baaritaanka farsamada baabuurka", // nieuw, nalezen
+    'w.apk': "baaritaanka farsamada baabuurka (baaritaanka rasmiga ah ee hubiya in baabuurku waddada ku ammaan yahay)", // nieuw, nalezen
+    'w.keurmeester': "baaraha (wuxuu sameeyaa baaritaanka baabuurka)", // nieuw, nalezen
+    'w.goedgekeurd': "la ansixiyay (baabuurku waa hagaagsan yahay)", // nieuw, nalezen
+    'w.afgekeurd': "la diiday (baabuurku ma hagaagsana)", // nieuw, nalezen
+    'w.profielmeter': "cabbirka ilkaha taayirka (wuxuu cabbiraa jeexjeexyada taayirka)", // nieuw, nalezen
+    'w.knipperlicht': "nalka isbeddelka (nalka libiqsada marka aad leexanayso)", // nieuw, nalezen
+    's.apk.1': "Baabuurkan berri ayuu baaritaan galayaa.", // nieuw, nalezen
+    's.apk.2': "Nalka isbeddelka midig ma shaqaynayo.", // nieuw, nalezen
+    's.apk.3': "Ilkaha taayirka ku cabbir cabbirka ilkaha.", // nieuw, nalezen
+    'c.apk.q': "Baabuurku ma ka gudbay baaritaanka?", // nieuw, nalezen
+    'c.apk.a': "Maya, waa la diiday. Ilkaha taayirada aad bay u yar yihiin.", // nieuw, nalezen
+    'c.apk': "Baaraha ayaa go’aamiya, ma aha macmiilka", // nieuw, nalezen
+    'c.apk.b': "Baaritaanka baabuurka ka hor, baabuurka ayaad hubisaa: nalalka oo dhan, taayirada, bareegyada, masaxayaasha iyo hoonka. Qor waxa khaldan, oo hagaaji kaliya marka macmiilku ogolaado. Baaritaanka, baaraha ayaa go’aamiya in baabuurku gudbo. Weligaa cillad ha qarin, weligaana ha samayn dayactir kaliya baaritaanka u shaqeeya: baaritaanku wuxuu u jiraa in baabuurta waddada ku jirta ay ammaan ahaadaan. Baabuurka ma la diiday? Warbixinta ayaa sheegaysa waxa la hagaajinayo. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.apk.p': "Maxay warbixintu sheegaysaa?", // nieuw, nalezen
+    'c.apk.s': "Baaritaanka ka hor, macmiil ayaa yidhi: “Kaliya hubi inuu gudbo. Cidna ma arki doonto.” Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.apk.o1': "Maya dheh, oo u sheeg madaxaaga.", // nieuw, nalezen
+    'c.apk.o2': "Qari cilladda, kaliya baaritaanka darteed.", // nieuw, nalezen
+    'c.apk.o3': "Samee: macmiilka ayaa lacagta bixinaya.", // nieuw, nalezen
+    'c.apk.w': "Baaritaanku wuxuu hubiyaa in baabuurku ammaan yahay. Cillad la qariyay waxay khatar gelisaa darawalka iyo dadka kale.", // nieuw, nalezen
+    'l.carready': "Diyaarinta baabuur", // nieuw, nalezen
+    'w.wasstraat': "meesha baabuurta lagu dhaqo", // nieuw, nalezen
+    'w.vloermat': "rooga baabuurka (dhulka baabuurka)", // nieuw, nalezen
+    'w.beschermhoes': "daboolka ilaalinta (kursiga ama shaagga wadista)", // nieuw, nalezen
+    'w.ruit': "muraayadda (quraaradda baabuurka)", // nieuw, nalezen
+    'w.sleutelkast': "armaajada furayaasha", // nieuw, nalezen
+    'w.kilometerstand': "tirada kiiloomitirada (inta kiiloomitir ee baabuurku socday)", // nieuw, nalezen
+    's.carready.1': "Roogagga ka saar oo baabuurka nadiifi (fiiq).", // nieuw, nalezen
+    's.carready.2': "Muraayadaha gudaha ka nadiifi.", // nieuw, nalezen
+    's.carready.3': "Tirada kiiloomitirada ku qor warqadda shaqada.", // nieuw, nalezen
+    'c.carready.q': "Baabuurku ma diyaar yahay? Macmiilku afarta ayuu imanayaa.", // nieuw, nalezen
+    'c.carready.a': "Ku dhowaad. Weli daboolada ilaalinta ayaan ka qaadayaa.", // nieuw, nalezen
+    'c.carready': "Macmiilku marka hore baabuurka ayuu arkaa", // nieuw, nalezen
+    'c.carready.b': "Marka macmiilku baabuurkiisa qaadanayo, marka hore wuxuu arkaa sida uu u nadiif yahay. Ka qaad daboolada kuraasta iyo daboolada ilaalinta, oo roogagga dib u dhig. Raadi raad farood wasakh ah ama saliid ku taal kuraasta, shaagga wadista iyo albaabada. Qor tirada kiiloomitirada marka baabuurku yimaado iyo marka uu baxo. Alaabta macmiilka uga tag meeshii ay joogeen. Furaha dib ugu celi armaajada furayaasha, oo calaamaddiisa wata. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.carready.p': "Baabuurku waa diyaar. Waa kan furihii.", // nieuw, nalezen
+    'c.carready.s': "Baabuur ayaad nadiifinaysaa (fiiqaysaa). Kuraasta dhexdooda waxaad ka heshay faraanti iyo lacag yar. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.carready.o1': "Sii madaxaaga.", // nieuw, nalezen
+    'c.carready.o2': "Geli sanduuqa yar ee baabuurka.", // nieuw, nalezen
+    'c.carready.o3': "Lacagta hayso: waa bakhshiish.", // nieuw, nalezen
+    'c.carready.w': "Macmiilku waa laga yaabaa inuu raadiyo. Madaxaaga ayaa u sheegaya macmiilka, cidna ma odhan karto adigaa qaatay.", // nieuw, nalezen
+    'l.ebike': "Baaskiilada iyo baaskiilada korontada", // nieuw, nalezen
+    'w.ebike': "baaskiilka korontada (baaskiil leh matoor iyo baytari)", // nieuw, nalezen
+    'w.ketting': "silsiladda (baaskiilka)", // nieuw, nalezen
+    'w.binnenband': "taayirka gudaha (giraanta cinjirka ah ee hawada ku jirto)", // nieuw, nalezen
+    'w.plakken': "dhejin (daloolka taayirka xidhid)", // nieuw, nalezen
+    'w.fietspomp': "bambada baaskiilka", // nieuw, nalezen
+    'w.bandenlichter': "birta taayirka lagu furo (in taayirka laga saaro rimka)", // nieuw, nalezen
+    's.ebike.1': "Baytariga ka saar intaadan ka shaqayn baaskiilka korontada.", // nieuw, nalezen
+    's.ebike.2': "Taayirka gudaha dalool ayaa ku yaal. Waan dhejinayaa.", // nieuw, nalezen
+    's.ebike.3': "Silsiladdu way qallalan tahay. Saliid yar mari.", // nieuw, nalezen
+    'c.ebike.q': "Ma dhejin kartaa taayirkan?", // nieuw, nalezen
+    'c.ebike.a': "Haa. Marka hore hawo ayaan ku shubayaa, kadib daloolka ayaan raadinayaa.", // nieuw, nalezen
+    'c.ebike': "Baytari dhaawacan: gooni u dhig", // nieuw, nalezen
+    'c.ebike.b': "Intaadan ka shaqayn baaskiil koronto, dami oo baytariga ka saar. Baytari dhacay, qoyay ama dillaac leh wuu kululaan karaa oo dab qaadi karaa, xitaa saacado kadib. Ha dallacin. Dhig meesha ammaanka ah ee goobta dayactirku u samaysay, oo u sheeg madaxaaga. Baytari ku dallac kaliya dallacaha baaskiilkaas. Farahaaga ka fogee silsiladda marka qof uu wareejinayo bedaalada. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.ebike.p': "Baytarigan wuu dhacay. Xaggee la geeyaa?", // nieuw, nalezen
+    'c.ebike.s': "Macmiil ayaa keenay baaskiil koronto. Baytarigu wuu dhacay, dillaacna wuu leeyahay. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.ebike.o1': "Ha dallacin, oo u sheeg madaxaaga.", // nieuw, nalezen
+    'c.ebike.o2': "Dallac si aad u ogaato inuu weli shaqeeyo.", // nieuw, nalezen
+    'c.ebike.o3': "Saar khaanadda kuwa kale agtooda.", // nieuw, nalezen
+    'c.ebike.w': "Baytari dhaawacan dab ayuu qaadi karaa, xitaa saacado kadib. Madaxaaga ayaa garanaya meel uu si ammaan ah u joogi karo.", // nieuw, nalezen
   },
 };
 

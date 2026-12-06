@@ -5799,6 +5799,169 @@ const t: CultureTranslation = {
     'c.lostchild.o2': "O iei de mână și cauți prin parc.", // nieuw, nalezen
     'c.lostchild.o3': "Îi spui să aștepte aici și te duci să cauți.", // nieuw, nalezen
     'c.lostchild.w': "Și părinții caută. Mai întâi anunță: atunci parcul știe și îi trimite pe părinți în același loc.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'u.homeinstall': "La client: încălzire și panouri solare", // nieuw, nalezen
+    'l.housecall': "La client acasă", // nieuw, nalezen
+    'w.deurbel': "soneria", // nieuw, nalezen
+    'w.bedrijfspas': "legitimația firmei (cu numele și poza ta)", // nieuw, nalezen
+    'w.afdekfolie': "folia de protecție (plastic pentru a acoperi podeaua sau mobila)", // nieuw, nalezen
+    'w.tapijt': "covorul, mocheta", // nieuw, nalezen
+    'w.meubels': "mobila", // nieuw, nalezen
+    'w.kruipruimte': "spațiul de sub podea (spațiul jos de sub podeaua unei case)", // nieuw, nalezen
+    's.housecall.1': "Sun la ușă și arăt legitimația firmei.", // nieuw, nalezen
+    's.housecall.2': "Pun o folie de protecție pe covor.", // nieuw, nalezen
+    's.housecall.3': "Pot să mut puțin mobila într-o parte?", // nieuw, nalezen
+    'c.housecall.q': "Ce o să faceți?", // nieuw, nalezen
+    'c.housecall.a': "Mai întâi mă uit în spațiul de sub podea. Apoi vă explic.", // nieuw, nalezen
+    'c.housecall': "Acoperă podeaua, lasă totul curat", // nieuw, nalezen
+    'c.housecall.b': "La un client, lucrezi în casa lui. Sună la ușă, spune cine ești și arată legitimația firmei. Pune-ți huse pe pantofi, sau întreabă dacă trebuie să te descalți. Înainte să începi, acoperă podeaua și mobila de lângă locul de muncă cu o folie de protecție. Spune-i clientului ce o să faci și cât durează. Când ai terminat, fă curat, ia-ți gunoiul și piesele vechi, și arată ce ai făcut. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.housecall.p': "Mai întâi pun o folie pe podea.", // nieuw, nalezen
+    'c.housecall.s': "Ai terminat. Pe podea sunt praf și o bucată de țeavă veche. Ce faci?", // nieuw, nalezen
+    'c.housecall.o1': "Faci curat și iei țeava veche cu tine.", // nieuw, nalezen
+    'c.housecall.o2': "Lași așa: clientul poate face curat.", // nieuw, nalezen
+    'c.housecall.o3': "O arunci la coșul de gunoi al clientului.", // nieuw, nalezen
+    'c.housecall.w': "Clientul vede cum îi lași casa. O casă curată face parte dintr-o muncă bună.", // nieuw, nalezen
+    'l.boiler': "Centrala termică", // nieuw, nalezen
+    'w.cvketel': "centrala termică", // nieuw, nalezen
+    'w.radiator': "caloriferul", // nieuw, nalezen
+    'w.waterdruk': "presiunea apei (a încălzirii)", // nieuw, nalezen
+    'w.ontluchten': "a aerisi (a scoate aerul dintr-un calorifer)", // nieuw, nalezen
+    'w.thermostaat': "termostatul (setează cât de cald e în casă)", // nieuw, nalezen
+    'w.gasleiding': "conducta de gaz", // nieuw, nalezen
+    's.boiler.1': "Presiunea apei e prea mică. Completez apa în centrală.", // nieuw, nalezen
+    's.boiler.2': "Mai întâi aerisesc caloriferele.", // nieuw, nalezen
+    's.boiler.3': "Nu lucrez la conducta de gaz.", // nieuw, nalezen
+    'c.boiler.q': "Centrala mea arată o eroare. Puteți s-o deschideți?", // nieuw, nalezen
+    'c.boiler.a': "Nu, asta face tehnicianul de service. Îl sun acum.", // nieuw, nalezen
+    'c.boiler': "Partea de gaz e pentru tehnician", // nieuw, nalezen
+    'c.boiler.b': "Să completezi presiunea apei sau să aerisești un calorifer e muncă normală. Să deschizi centrala sau să lucrezi la conducta de gaz nu e: doar un tehnician instruit și autorizat are voie. Centrala arată o eroare? Notează codul și spune-i șefului. Simți miros de gaz? Nu face scântei: nu folosi întrerupătorul, soneria sau o brichetă. Deschide ferestrele și ușile, scoate pe toată lumea afară, și sună de afară. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.boiler.p': "Miroase a gaz. Toată lumea afară!", // nieuw, nalezen
+    'c.boiler.s': "O centrală arată o eroare. Clientul întreabă: „Nu puteți doar s-o deschideți și să vă uitați?” Ce faci?", // nieuw, nalezen
+    'c.boiler.o1': "Spui nu și suni tehnicianul de service.", // nieuw, nalezen
+    'c.boiler.o2': "O deschizi: vrei doar să te uiți.", // nieuw, nalezen
+    'c.boiler.o3': "Scoți capacul, dar nu atingi nimic.", // nieuw, nalezen
+    'c.boiler.w': "În spatele capacului sunt gaz și foc. Doar un tehnician instruit are voie s-o deschidă, ca să rămână sigură.", // nieuw, nalezen
+    'l.solar': "Panouri solare și ventilație", // nieuw, nalezen
+    'w.zonnepaneel': "panoul solar", // nieuw, nalezen
+    'w.omvormer': "invertorul (transformă curentul panourilor solare în curent pentru casă)", // nieuw, nalezen
+    'w.zolder': "podul (camera de sub acoperiș)", // nieuw, nalezen
+    'w.ventilatiebox': "unitatea de ventilație (o cutie care mișcă aer proaspăt prin casă)", // nieuw, nalezen
+    'w.filter': "filtrul (prinde praful din aer)", // nieuw, nalezen
+    'w.schaduw': "umbra", // nieuw, nalezen
+    's.solar.1': "Invertorul e montat în pod.", // nieuw, nalezen
+    's.solar.2': "Filtrul e murdar. Pun unul nou.", // nieuw, nalezen
+    's.solar.3': "Panoul ăsta solar e în umbră.", // nieuw, nalezen
+    'c.solar.q': "De ce e o lumină roșie pe invertor?", // nieuw, nalezen
+    'c.solar.a': "E o defecțiune. Îl sun pe șeful meu.", // nieuw, nalezen
+    'c.solar': "Panourile solare fac mereu curent", // nieuw, nalezen
+    'c.solar.b': "Un panou solar face curent imediat ce e lumină, și într-o zi gri, și când invertorul e oprit. Deci cablurile dintre panouri și invertor pot fi sub tensiune. Nu deschide invertorul și nu trage de cablurile lui: asta e munca unui instalator instruit. Să cureți sau să schimbi filtrul unei unități de ventilație e mai simplu: mai întâi oprește unitatea, și poartă o mască de praf când e mult praf. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.solar.p': "Mai întâi opresc unitatea de ventilație.", // nieuw, nalezen
+    'c.solar.s': "Un cablu de la panourile solare atârnă desprins la invertor. E o zi gri. Ce faci?", // nieuw, nalezen
+    'c.solar.o1': "Nu atingi nimic și chemi un instalator instruit.", // nieuw, nalezen
+    'c.solar.o2': "Îl bagi la loc: nu e soare.", // nieuw, nalezen
+    'c.solar.o3': "Oprești invertorul, apoi îl bagi la loc.", // nieuw, nalezen
+    'c.solar.w': "Panourile fac curent cu orice pic de lumină. Dacă oprești invertorul, cablurile acelea tot nu sunt sigure.", // nieuw, nalezen
+    'l.roof': "Lucrul pe acoperiș", // nieuw, nalezen
+    'w.dak': "acoperișul", // nieuw, nalezen
+    'w.dakpan': "țigla", // nieuw, nalezen
+    'w.dakgoot': "jgheabul (prinde ploaia la marginea acoperișului)", // nieuw, nalezen
+    'w.ankerpunt': "punctul de ancorare (acolo îți prinzi frânghia de siguranță)", // nieuw, nalezen
+    'w.harnas': "hamul de siguranță", // nieuw, nalezen
+    'w.wind': "vântul", // nieuw, nalezen
+    's.roof.1': "Prinde-ți hamul de punctul de ancorare.", // nieuw, nalezen
+    's.roof.2': "E vânt prea tare. Azi nu urcăm pe acoperiș.", // nieuw, nalezen
+    's.roof.3': "Nu călca pe țigle. Se pot sparge.", // nieuw, nalezen
+    'c.roof.q': "Pot să urc pe acoperiș fără nimeni? Durează doar cinci minute.", // nieuw, nalezen
+    'c.roof.a': "Nu, niciodată fără un coleg. Și pune-ți mai întâi hamul.", // nieuw, nalezen
+    'c.roof': "Pe acoperiș: hamul prins, niciodată fără coleg", // nieuw, nalezen
+    'c.roof.b': "O cădere de pe acoperiș te poate omorî. Verifică-ți hamul înainte să urci, și ține-l prins tot timpul de un punct de ancorare sau de o linie de siguranță. Pune scara pe teren tare, leag-o sus, și las-o să iasă peste marginea acoperișului. Nu lucra niciodată pe un acoperiș fără un coleg. Vântul, ploaia și gerul fac un acoperiș periculos: pe vânt puternic sau pe un acoperiș alunecos, rămâi jos. Șeful decide când e sigur. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.roof.p': "E vânt prea tare. Nu urc.", // nieuw, nalezen
+    'c.roof.s': "Acoperișul e ud și bate vântul. Un coleg spune: „Hai, urcăm repede.” Ce faci?", // nieuw, nalezen
+    'c.roof.o1': "Rămâi jos și îl întrebi pe șef.", // nieuw, nalezen
+    'c.roof.o2': "Urci, dar mergi foarte atent.", // nieuw, nalezen
+    'c.roof.o3': "Urci fără nimeni, e repede.", // nieuw, nalezen
+    'c.roof.w': "Pe un acoperiș ud, cu vânt, poți să aluneci, sau vântul te poate împinge peste margine. Șeful decide când e din nou sigur.", // nieuw, nalezen
+    'u.evbike': "Mașini electrice, inspecția tehnică și biciclete", // nieuw, nalezen
+    'l.evcar': "Mașina electrică", // nieuw, nalezen
+    'w.laadpaal': "stația de încărcare (pentru o mașină electrică)", // nieuw, nalezen
+    'w.laadkabel': "cablul de încărcare", // nieuw, nalezen
+    'w.hybride': "mașina hibridă (are motor și o baterie mare)", // nieuw, nalezen
+    'w.bevoegd': "autorizat (ai pregătirea și ai voie s-o faci)", // nieuw, nalezen
+    'w.isolatiehandschoen': "mănușile izolante (protejează de un șoc electric)", // nieuw, nalezen
+    'w.waarschuwingsbord': "semnul de avertizare", // nieuw, nalezen
+    's.evcar.1': "Mai întâi scoate cablul de încărcare din mașină.", // nieuw, nalezen
+    's.evcar.2': "Doar un mecanic autorizat lucrează la înalta tensiune.", // nieuw, nalezen
+    's.evcar.3': "Pe mașină e un semn de avertizare. Nu atinge!", // nieuw, nalezen
+    'c.evcar.q': "Poți să desfaci cablul ăsta portocaliu?", // nieuw, nalezen
+    'c.evcar.a': { m: "Nu, nu sunt autorizat. Doar Mark are voie.", f: "Nu, nu sunt autorizată. Doar Mark are voie.", x: "Nu, nu am autorizare. Doar Mark are voie." }, // nieuw, nalezen
+    'c.evcar': "Înaltă tensiune: doar cu pregătirea potrivită", // nieuw, nalezen
+    'c.evcar.b': "O mașină electrică sau hibridă are o baterie cu tensiune foarte mare. Doar un mecanic cu o pregătire specială, autorizat de firmă, are voie să pună mașina în siguranță sau să lucreze la piesele portocalii. N-ai pregătirea asta? Atunci nu atingi cablurile portocalii, nici cu mănuși. E un semn de avertizare pe mașină? Atunci nu atinge nimic. O mașină cu bateria deteriorată se poate încălzi tare sau poate lua foc, chiar și după câteva zile: stai departe și spune-i șefului. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.evcar.p': { m: "Nu sunt autorizat. Cine poate face asta?", f: "Nu sunt autorizată. Cine poate face asta?", x: "Nu am autorizare. Cine poate face asta?" }, // nieuw, nalezen
+    'c.evcar.s': "Un coleg te roagă să-l ajuți să desfacă un cablu portocaliu. N-ai pregătire pentru înaltă tensiune. Ce faci?", // nieuw, nalezen
+    'c.evcar.o1': "Spui nu și chemi un mecanic autorizat.", // nieuw, nalezen
+    'c.evcar.o2': "Ajuți: colegul știe cum se face.", // nieuw, nalezen
+    'c.evcar.o3': "Ajuți, dar cu mănuși groase.", // nieuw, nalezen
+    'c.evcar.w': "Înalta tensiune poate ucide, și când mașina e oprită. Doar cineva cu pregătirea și echipamentul potrivit are voie să facă asta.", // nieuw, nalezen
+    'l.apk': "Inspecția tehnică a mașinii", // nieuw, nalezen
+    'w.apk': "inspecția tehnică (testul oficial că o mașină e sigură pe drum)", // nieuw, nalezen
+    'w.keurmeester': "inspectorul (face inspecția tehnică)", // nieuw, nalezen
+    'w.goedgekeurd': "admis (mașina e în regulă)", // nieuw, nalezen
+    'w.afgekeurd': "respins (mașina nu e în regulă)", // nieuw, nalezen
+    'w.profielmeter': "aparatul de măsurat profilul (măsoară canalele unei anvelope)", // nieuw, nalezen
+    'w.knipperlicht': "semnalizarea (lumina care clipește când faci la stânga sau la dreapta)", // nieuw, nalezen
+    's.apk.1': "Mașina asta are mâine inspecția tehnică.", // nieuw, nalezen
+    's.apk.2': "Semnalizarea din dreapta nu merge.", // nieuw, nalezen
+    's.apk.3': "Măsoară profilul cu aparatul de măsurat profilul.", // nieuw, nalezen
+    'c.apk.q': "Mașina a trecut inspecția?", // nieuw, nalezen
+    'c.apk.a': "Nu, a fost respinsă. Profilul anvelopelor e prea mic.", // nieuw, nalezen
+    'c.apk': "Decide inspectorul, nu clientul", // nieuw, nalezen
+    'c.apk.b': "Înainte de inspecția tehnică, verifici mașina: toate luminile, anvelopele, frânele, ștergătoarele și claxonul. Notează ce nu e în regulă, și repară doar dacă clientul e de acord. La inspecție, inspectorul decide dacă mașina trece. Nu ascunde niciodată un defect, și nu face niciodată o reparație care ține doar pentru inspecție: inspecția există ca mașinile de pe drum să fie sigure. Mașina a fost respinsă? Raportul spune ce trebuie reparat. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.apk.p': "Ce scrie în raport?", // nieuw, nalezen
+    'c.apk.s': "Înainte de inspecția tehnică, un client spune: „Faceți doar să treacă. Nu vede nimeni.” Ce faci?", // nieuw, nalezen
+    'c.apk.o1': "Spui nu și îi spui șefului.", // nieuw, nalezen
+    'c.apk.o2': "Ascunzi defectul, doar pentru inspecție.", // nieuw, nalezen
+    'c.apk.o3': "O faci: clientul plătește.", // nieuw, nalezen
+    'c.apk.w': "Inspecția tehnică verifică dacă o mașină e sigură. Un defect ascuns îl pune în pericol pe șofer și pe alți oameni.", // nieuw, nalezen
+    'l.carready': "Pregătirea unei mașini", // nieuw, nalezen
+    'w.wasstraat': "spălătoria auto", // nieuw, nalezen
+    'w.vloermat': "covorașul (dintr-o mașină)", // nieuw, nalezen
+    'w.beschermhoes': "husa de protecție (pentru un scaun sau volan)", // nieuw, nalezen
+    'w.ruit': "geamul (sticla unei mașini)", // nieuw, nalezen
+    'w.sleutelkast': "dulapul cu chei", // nieuw, nalezen
+    'w.kilometerstand': "kilometrajul (câți kilometri a mers mașina)", // nieuw, nalezen
+    's.carready.1': "Scoate covorașele și aspiră mașina.", // nieuw, nalezen
+    's.carready.2': "Curăță geamurile pe dinăuntru.", // nieuw, nalezen
+    's.carready.3': "Scrie kilometrajul pe fișa de lucru.", // nieuw, nalezen
+    'c.carready.q': "E gata mașina? Clientul vine la patru.", // nieuw, nalezen
+    'c.carready.a': "Aproape. Mai scot husele de protecție.", // nieuw, nalezen
+    'c.carready': "Clientul vede întâi mașina", // nieuw, nalezen
+    'c.carready.b': "Când clienții își iau mașina, văd mai întâi cât de curată e. Scoate husele de pe scaune și husele de protecție, și pune covorașele la loc. Caută urme de degete murdare sau ulei pe scaune, pe volan și pe uși. Notează kilometrajul când mașina vine și când pleacă. Lasă lucrurile clientului unde erau. Pune cheia înapoi în dulapul cu chei, cu eticheta ei. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.carready.p': "Mașina e gata. Poftim cheia.", // nieuw, nalezen
+    'c.carready.s': "Aspiri o mașină. Între scaune găsești un inel și niște bani. Ce faci?", // nieuw, nalezen
+    'c.carready.o1': "Le dai șefului.", // nieuw, nalezen
+    'c.carready.o2': "Le pui în torpedou.", // nieuw, nalezen
+    'c.carready.o3': "Păstrezi banii: e un bacșiș.", // nieuw, nalezen
+    'c.carready.w': "Clientului s-ar putea să-i lipsească. Șeful îi spune clientului, și nimeni nu poate zice că le-ai luat tu.", // nieuw, nalezen
+    'l.ebike': "Biciclete și biciclete electrice", // nieuw, nalezen
+    'w.ebike': "bicicleta electrică (o bicicletă cu motor și baterie)", // nieuw, nalezen
+    'w.ketting': "lanțul (unei biciclete)", // nieuw, nalezen
+    'w.binnenband': "camera (inelul de cauciuc cu aer dintr-o anvelopă)", // nieuw, nalezen
+    'w.plakken': "a petici (a astupa o gaură într-o cameră)", // nieuw, nalezen
+    'w.fietspomp': "pompa de bicicletă", // nieuw, nalezen
+    'w.bandenlichter': "levierul pentru anvelope (ca să scoți anvelopa de pe jantă)", // nieuw, nalezen
+    's.ebike.1': "Scoate bateria înainte să lucrezi la bicicleta electrică.", // nieuw, nalezen
+    's.ebike.2': "E o gaură în cameră. O peticesc.", // nieuw, nalezen
+    's.ebike.3': "Lanțul e uscat. Pune puțin ulei pe el.", // nieuw, nalezen
+    'c.ebike.q': "Puteți să peticiți roata asta?", // nieuw, nalezen
+    'c.ebike.a': "Da. Mai întâi o umflu, apoi caut gaura.", // nieuw, nalezen
+    'c.ebike': "O baterie deteriorată: pune-o deoparte", // nieuw, nalezen
+    'c.ebike.b': "Înainte să lucrezi la o bicicletă electrică, oprește-o și scoate bateria. O baterie care a căzut, s-a udat sau are o fisură se poate încălzi și poate lua foc, chiar și după câteva ore. Nu o încărca. Pune-o la locul sigur pe care atelierul îl are pentru asta, și spune-i șefului. Încarcă o baterie doar cu încărcătorul acelei biciclete. Și ține degetele departe de lanț când cineva învârte pedalele. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.ebike.p': "Bateria asta a căzut. Unde trebuie pusă?", // nieuw, nalezen
+    'c.ebike.s': "Un client aduce o bicicletă electrică. Bateria a căzut și are o fisură. Ce faci?", // nieuw, nalezen
+    'c.ebike.o1': "Nu o încarci și îi spui șefului.", // nieuw, nalezen
+    'c.ebike.o2': "O încarci ca să vezi dacă mai merge.", // nieuw, nalezen
+    'c.ebike.o3': "O pui pe raft cu celelalte.", // nieuw, nalezen
+    'c.ebike.w': "O baterie deteriorată poate lua foc, chiar și după câteva ore. Șeful știe unde poate sta în siguranță.", // nieuw, nalezen
   },
 };
 

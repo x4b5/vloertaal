@@ -3088,3 +3088,92 @@ Een vijfde les in Veiligheid op het werk (`u.safework`), na de werkvergunning (`
 - **pt:** *de ladder* is 'escada'; 'escadote' is de trap van `c.repairs`.
 - **so / prs:** *de leuning*: so 'gacan-qabsi', prs 'کتاره': check of dit de gewone woorden zijn.
 - **ti:** de vrouwelijke en meervoudige gebiedende wijs (f en x) in de tip nalezen.
+
+## Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" en "Elektrisch, APK en de fiets" (6 december 2026)
+
+Twee nieuwe onderwerpen: "Bij de klant: verwarming en zonnepanelen" (`u.homeinstall`: aanbellen
+bij de klant, de cv-ketel, zonnepanelen en ventilatie, werken op het dak) en "Elektrisch, APK en de
+fiets" (`u.evbike`: de elektrische auto, de APK, een auto klaarmaken, de e-bike). Per les de woorden,
+zinnen, tip, het gesprekje met de uitleg en twee regels "Kun je nu" per onderwerp; daarbij de
+Belgische les `l.apk` (de keuring) in `src/i18n/be/units/evbike.ts`. Alles met AI vertaald en nog
+niet nagelezen (`// nieuw, nalezen`).
+
+- **Alle talen: veiligheid.** Deze zinnen moeten precies kloppen: hoogspanning (niet zelf aan
+  werken), *nooit de oranje kabels aanraken*, *gaslucht: geen vonk (geen lichtschakelaar, bel of aansteker), iedereen naar buiten*,
+  *het harnas aan het ankerpunt*, en *een beschadigde accu apart zetten en niet laden*. Graag
+  nalezen op betekenis, niet alleen op woordkeus.
+- **Alle talen: de APK** is vertaald als de gewone technische keuring van het land van de lezer
+  ('Fahrzeugprüfung', 'contrôle technique', 'inspección técnica', 'przegląd techniczny', 'техогляд',
+  'araç muayenesi', 'الفحص الفني', 'معاینهٔ فنی' ...), niet als het Britse 'MOT'. In de Belgische les
+  blijven *de keuring*, *het keuringscentrum*, *de keurder*, *het keuringsbewijs* en *de herkeuring*
+  Nederlands, met een uitleg in de hulptaal.
+- **Alle talen: bevoegd.** "Ik ben niet bevoegd" heeft in de talen met geslacht een
+  genderneutrale x-vorm (es 'no tengo la habilitación', pl 'nie mam uprawnień', uk 'у мене немає
+  допуску', ro 'nu am autorizare', bg 'нямам разрешение', pt 'não tenho habilitação', fr 'je n’ai pas
+  l’habilitation', ar 'ليس عندي تصريح'). Klinkt dat natuurlijk?
+- **Alle talen: "alleen"** (niet alleen op het dak) is omschreven als "zonder collega" om het
+  geslacht te vermijden: fr 'sans collègue', es 'a solas', pt 'sem um colega', pl 'w pojedynkę',
+  uk 'наодинці', ro 'fără un coleg', bg 'без колега'.
+- **Alle talen: de kruipruimte** bestaat niet in elk land. Waar geen gewoon woord is, staat een
+  omschrijving ("de ruimte onder de vloer"). Check of de woorden die er wel staan gangbaar zijn: de
+  'Kriechkeller', fr 'vide sanitaire', es 'forjado sanitario', pt 'desvão sanitário'.
+- **Alle talen: situaties met een citaat** eindigen met een punt na het aanhalingsteken als er nog
+  een zin volgt (zo telt de app de zinnen goed); in ar, fa en prs dus «...». ماذا تفعل؟.
+
+### ar
+- Termen nakijken: «غلّاية التدفئة المركزية» (cv-ketel), «المِشعاع» (radiator), «نقطة التثبيت»
+  (ankerpunt), «حزام الأمان الكامل» (harnas), «مخوَّل» (bevoegd), «الغمّاز» (knipperlicht),
+  «مقياس عمق النقشة» (profielmeter), «رافعة الإطار» (bandenlichter).
+- Gebiedende wijs en situaties in m/f/x; de x-vorm is een masdar of onpersoonlijke vorm («ما التصرف
+  الصحيح؟», «قرع الجرس»). Nakijken of de x-vormen natuurlijk lezen.
+### ti
+- Het hele Tigrinya graag laten nalezen: grammatica en woordkeus, vooral de vrouwelijke en
+  meervoudige vormen (f en x) in tips en situaties.
+- Woordkeus nakijken: ፍሬቻ (knipperlicht), ቦይለር (cv-ketel), ኢንቨርተር (omvormer), መአሰሪ ነጥቢ
+  (ankerpunt), ናይ ድሕንነት ዓጢቕ (harnas), ቴጎላ (dakpan), መለክዒ ዕምቆት ጎማ (profielmeter).
+### so
+- Woordkeus nakijken: looxa qorraxda (zonnepanelen), inverterka (omvormer), suunka badbaadada
+  (harnas), barta xidhitaanka (ankerpunt), nalka isbeddelka (knipperlicht), cabbirka ilkaha taayirka
+  (profielmeter), kululeeyaha guriga / boilerka (cv-ketel).
+- Somalisch heeft geen beleefde u-vorm; de klant wordt met 'adiga' aangesproken, zoals elders.
+### fa
+- 'cv-ketel' is 'پکیج، دیگ شوفاژ' (in Iran is 'پکیج' het gewone woord); 'harnas' 'کمربند ایمنی کار
+  در ارتفاع (هارنس)'; 'profielmeter' 'عمق‌سنج آج'; 'ankerpunt' 'نقطهٔ مهار'. Check of dat gangbaar is.
+- Tegen de klant de beleefde 'شما'-vorm; in tips en tegen collega's 'تو', zoals de rest van het bestand.
+### prs
+- Dari-woorden nakijken: بایلر (cv-ketel)، انورتر (omvormer)، مفتش (keurmeester)، معاینهٔ تخنیکی
+  (APK)، پایدان (vloermat)، اشارهٔ موتر (knipperlicht)، نقطهٔ بند (ankerpunt)، عمق‌سنج تایر
+  (profielmeter).
+- Alles in de beleefde 'شما'-vorm, zoals de rest van het Dari-bestand.
+### tr
+- Nakijken: 'muayene uzmanı' (keurmeester), 'ankraj noktası' (ankerpunt), 'emniyet kemeri (paraşüt
+  tipi)' (harnas), 'diş derinliği ölçer' (profielmeter), 'lastik sökme levyesi' (bandenlichter).
+- Tegen de klant 'siz', in de tips 'sen', zoals de rest van het bestand.
+### de
+- Nakijken: 'der Kriechkeller' (kruipruimte), 'der Anschlagpunkt' (ankerpunt), 'der Auffanggurt'
+  (harnas), 'die Heiztherme' (cv-ketel), 'die Fahrzeugprüfung' (APK; in Duitsland zegt men ook 'der
+  TÜV', bewust niet gebruikt).
+- Tegen de klant 'Sie' ("Sorgen Sie einfach dafür ..."), elders 'du'.
+### uk
+- Nakijken: 'глибиномір протектора' (profielmeter), 'страхувальна обв’язка' (harnas), 'точка
+  кріплення' (ankerpunt), 'монтажка для шин' (bandenlichter).
+### pl
+- De klant spreekt de leerling met 'pan/pani' aan (m/f/x); klopt die keuze?
+- Nakijken: 'diagnosta' (keurmeester), 'centrala wentylacyjna' (ventilatiebox), 'szelki
+  bezpieczeństwa' (harnas), 'punkt kotwiczenia' (ankerpunt).
+### bg
+- Nakijken: 'дълбокомерът за грайфер' (profielmeter), 'упълномощен' (bevoegd), 'точката за
+  закрепване' (ankerpunt), 'предпазният колан, сбруята' (harnas).
+### ro
+- Nakijken: 'aparatul de măsurat profilul' (profielmeter), 'centrala termică' (cv-ketel), 'punctul de
+  ancorare' (ankerpunt).
+### es
+- Nakijken: 'el forjado sanitario' (kruipruimte), 'el medidor de dibujo' (profielmeter), 'el
+  desmontable' (bandenlichter); Spaans uit Spanje, check of het voor Latijns-Amerikaanse leerders
+  duidelijk is.
+### pt
+- Nakijken: 'o desvão sanitário' (kruipruimte), 'o medidor de piso' (profielmeter), 'a espátula de
+  pneus' (bandenlichter), 'o pisca' (knipperlicht).
+### fr
+- Nakijken: 'le vide sanitaire' (kruipruimte), 'habilité' (bevoegd), 'la jauge de profondeur'
+  (profielmeter), 'le démonte-pneu' (bandenlichter).

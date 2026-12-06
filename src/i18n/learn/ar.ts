@@ -400,6 +400,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "السؤال إن كان البدء في العاشرة: لا، والوقت الصحيح.", // nieuw, nalezen
     'c.fourteen.a.why': "السؤال عن العمر: هذا الجواب يعطي رقماً.", // nieuw, nalezen
     'c.twenty.a.why': "السؤال إن كان العمل كثيراً: نعم، لكنه ليس صعباً.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "السؤال عمّا سيتمّ: الخطوة الأولى، ووعد بالشرح.", // nieuw, nalezen
+    'c.boiler.a.why': "طلب فتح الغلّاية: لا، هذا عمل فنّي الصيانة.", // nieuw, nalezen
+    'c.solar.a.why': "سؤال عن ضوء أحمر: عطل، ومن سيتمّ الاتّصال به.", // nieuw, nalezen
+    'c.roof.a.why': "شخص يريد الصعود وحده: لا، أبداً، والحزام أولاً.", // nieuw, nalezen
+    'c.evcar.a.why': "طلب فكّ كابل برتقالي: لا، لا يوجد تخويل.", // nieuw, nalezen
+    'c.apk.a.why': "السؤال هل نجحت: لا، وسبب الرسوب.", // nieuw, nalezen
+    'c.carready.a.why': "السؤال هل السيارة جاهزة: تقريباً، وما الذي بقي.", // nieuw, nalezen
+    'c.ebike.a.why': "طلب ترقيع إطار: نعم، والخطوات الأولى.", // nieuw, nalezen
   },
 };
 

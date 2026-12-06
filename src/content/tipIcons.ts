@@ -170,6 +170,16 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '🎢': 'w.attractie',
   '🎪': 'w.festival',
   '📍': 'w.ontmoetingspunt',
+  // Bij de klant (u.homeinstall) and Elektrisch, APK en de fiets (u.evbike), 6 December 2026: each tip
+  // shows a word of its own lesson (placeholder drawings for now); the shoe covers of "Klanten
+  // helpen" (c.housecall), and the high-voltage sign of the work rules (🪧, c.evcar) as it is.
+  '🥾': 'w.overschoen',
+  '🟨': 'w.gasleiding',
+  '🔆': 'w.zonnepaneel',
+  '⚓': 'w.ankerpunt',
+  '📃': 'w.apk',
+  '🫧': 'w.wasstraat',
+  '🔋': 'w.ebike',
   // The five units of 23 November 2026 (Schoonmaak, Horeca, Zorg, Winkel, uitzendwerk): each tip shows
   // a word of its own lesson (placeholder drawings for now); the bill (💶, the work-rules table: cash)
   // and home care (🗝, the bunch of keys above) keep the drawings those emoji already have.

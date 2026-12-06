@@ -6171,6 +6171,180 @@ const recreationUnit = unit('recreation', 'Campsite, park and events', 'Recreati
   ),
 ]);
 
+// ---- At the customer's: heating and solar panels (the owner's request, 6 December 2026) ----
+// The third own unit of the sector Techniek (src/content/sectors.ts `technical`): the installer at a
+// customer's home: ringing the bell, covering the floor and leaving it clean, the central-heating
+// boiler (water pressure, bleeding a radiator; the gas side is for the service engineer), solar
+// panels and ventilation, and working on the roof (harness, anchor point, never alone, not in
+// strong wind). In the path of a learner who chose Techniek it comes right after "Elektra,
+// leidingen en metaal"; in every other course it is appended at the very end (workUnits below), so
+// no existing course changes. Already words of other lessons, used here in a sentence, the chat or
+// the tip only: "aanbellen", "de overschoen", "uitleggen", "de storing", "de monteur", "de
+// leidinggevende", "het lampje" and "de ladder". The drawings (placeholders for now):
+// src/pictures/groupHomeinstall.tsx.
+
+const homeinstallUnit = unit('homeinstall', 'At the customer’s: heating and solar panels', 'Bij de klant: verwarming en zonnepanelen', '🏠', '#b5532a', [
+  lesson(
+    'housecall',
+    'At the customer’s home',
+    [
+      ['deurbel', 'de deurbel', 'the doorbell', '🔔'],
+      ['bedrijfspas', 'de bedrijfspas', 'the company ID card (with your name and photo)', '🪪'],
+      ['afdekfolie', 'de afdekfolie', 'the protective sheet (plastic to cover the floor or the furniture)', '🧻'],
+      ['tapijt', 'het tapijt', 'the carpet', '🟥'],
+      ['meubels', 'de meubels', 'the furniture', '🛋️'],
+      ['kruipruimte', 'de kruipruimte', 'the crawl space (the low space under the floor of a house)', '🕳️'],
+    ],
+    [
+      ['Ik bel aan en laat mijn bedrijfspas zien.', 'I ring the bell and show my company ID card.'],
+      ['Ik leg afdekfolie op het tapijt.', 'I put a protective sheet on the carpet.'],
+      ['Mag ik de meubels even opzij zetten?', 'May I move the furniture aside for a moment?'],
+    ],
+    [['Wat gaat u doen?', 'What are you going to do?'], ['Eerst kijk ik in de kruipruimte. Daarna leg ik het uit.', 'First I look in the crawl space. Then I will explain it.']],
+  ),
+  lesson(
+    'boiler',
+    'The central-heating boiler',
+    [
+      ['cvketel', 'de cv-ketel', 'the central-heating boiler', '🔥'],
+      ['radiator', 'de radiator', 'the radiator', '♨️'],
+      ['waterdruk', 'de waterdruk', 'the water pressure (of the heating)', '⏲️'],
+      ['ontluchten', 'ontluchten', 'to bleed (to let the air out of a radiator)', '💨'],
+      ['thermostaat', 'de thermostaat', 'the thermostat (it sets how warm the house is)', '🌡️'],
+      ['gasleiding', 'de gasleiding', 'the gas pipe', '🟨'],
+    ],
+    [
+      ['De waterdruk is te laag. Ik vul de cv-ketel bij.', 'The water pressure is too low. I top up the boiler.'],
+      ['Ik ontlucht eerst de radiatoren.', 'First I bleed the radiators.'],
+      ['Aan de gasleiding werk ik niet.', 'I do not work on the gas pipe.'],
+    ],
+    [['Mijn cv-ketel geeft een storing. Kunt u hem openmaken?', 'My boiler shows a fault. Can you open it?'], ['Nee, dat doet de monteur. Ik bel hem nu.', 'No, the service engineer does that. I will call him now.']],
+  ),
+  lesson(
+    'solar',
+    'Solar panels and ventilation',
+    [
+      ['zonnepaneel', 'het zonnepaneel', 'the solar panel', '🔆'],
+      ['omvormer', 'de omvormer', 'the inverter (it turns the power of the solar panels into power for the house)', '🔲'],
+      ['zolder', 'de zolder', 'the attic (the room under the roof)', '🏚️'],
+      ['ventilatiebox', 'de ventilatiebox', 'the ventilation unit (a box that moves fresh air through the house)', '🌀'],
+      ['filter', 'het filter', 'the filter (it catches the dust in the air)', '🧽'],
+      ['schaduw', 'de schaduw', 'the shade, the shadow', '🌥️'],
+    ],
+    [
+      ['De omvormer hangt op zolder.', 'The inverter hangs in the attic.'],
+      ['Het filter is vies. Ik zet er een nieuw in.', 'The filter is dirty. I am putting a new one in.'],
+      ['Dit zonnepaneel ligt in de schaduw.', 'This solar panel is in the shade.'],
+    ],
+    [['Waarom brandt er een rood lampje op de omvormer?', 'Why is there a red light on the inverter?'], ['Er is een storing. Ik bel mijn leidinggevende.', 'There is a fault. I will call my supervisor.']],
+  ),
+  lesson(
+    'roof',
+    'Working on the roof',
+    [
+      ['dak', 'het dak', 'the roof', '🏠'],
+      ['dakpan', 'de dakpan', 'the roof tile', '🧱'],
+      ['dakgoot', 'de dakgoot', 'the gutter (it catches the rain at the edge of the roof)', '🌧️'],
+      ['ankerpunt', 'het ankerpunt', 'the anchor point (you hook your safety line to it)', '⚓'],
+      ['harnas', 'het harnas', 'the safety harness', '🦺'],
+      ['wind', 'de wind', 'the wind', '🌬️'],
+    ],
+    [
+      ['Haak je harnas vast aan het ankerpunt.', 'Hook your harness onto the anchor point.'],
+      ['Er is te veel wind. Vandaag gaan we het dak niet op.', 'There is too much wind. Today we are not going on the roof.'],
+      ['Loop niet op de dakpannen. Ze kunnen breken.', 'Do not walk on the roof tiles. They can break.'],
+    ],
+    [['Mag ik even alleen het dak op? Het duurt maar vijf minuten.', 'May I go on the roof alone? It only takes five minutes.'], ['Nee, nooit alleen. En eerst je harnas aan.', 'No, never alone. And put your harness on first.']],
+  ),
+]);
+
+// ---- Electric cars, the MOT and bikes (the owner's request, 6 December 2026) ----
+// The third own unit of the sector Garage (src/content/sectors.ts `garage`): the electric car (high
+// voltage: only an authorised, trained mechanic; never touch an orange cable), the MOT (de APK:
+// passed or failed, the lights, the tread, the report), getting a car ready for the customer, and
+// bikes and e-bikes (the battery off first, a damaged battery apart). In the path of a learner who
+// chose Garage it comes right after "Banden, olie en remmen"; in every other course it is appended
+// at the very end (workUnits below), so no existing course changes. Already words of other
+// lessons, used here in a sentence, the chat or the tip only: "de elektrische auto", "oranje", "de
+// kabel", "hoogspanning", "de monteur", "het profiel", "de band", "de werkorder", "stofzuigen",
+// "de accu", "het gat" and "de olie" (u.travel has "de fiets"). The drawings
+// (placeholders for now): src/pictures/groupEvbike.tsx.
+
+const evbikeUnit = unit('evbike', 'Electric cars, the MOT and bikes', 'Elektrisch, APK en de fiets', '🚲', '#2f6e4f', [
+  lesson(
+    'evcar',
+    'The electric car',
+    [
+      ['laadpaal', 'de laadpaal', 'the charging point (for an electric car)', '🔌'],
+      ['laadkabel', 'de laadkabel', 'the charging cable', '🪢'],
+      ['hybride', 'de hybride auto', 'the hybrid car (it has an engine and a big battery)', '🚙'],
+      ['bevoegd', 'bevoegd', 'authorised (you have the training, and you may do it)', '🎓'],
+      ['isolatiehandschoen', 'de isolatiehandschoenen', 'the insulating gloves (they protect against an electric shock)', '🧤'],
+      ['waarschuwingsbord', 'het waarschuwingsbord', 'the warning sign', '🪧'],
+    ],
+    [
+      ['Haal eerst de laadkabel uit de auto.', 'First take the charging cable out of the car.'],
+      ['Alleen een bevoegde monteur werkt aan de hoogspanning.', 'Only an authorised mechanic works on the high voltage.'],
+      ['Er staat een waarschuwingsbord op de auto. Niet aanraken!', 'There is a warning sign on the car. Do not touch!'],
+    ],
+    [['Kun jij deze oranje kabel losmaken?', 'Can you undo this orange cable?'], ['Nee, ik ben niet bevoegd. Dat mag alleen Mark.', 'No, I am not authorised. Only Mark may do that.']],
+  ),
+  lesson(
+    'apk',
+    'The MOT',
+    [
+      ['apk', 'de APK', 'the MOT (the official test that a car is safe on the road)', '📃'],
+      ['keurmeester', 'de keurmeester', 'the inspector (he does the MOT test)', '🕵️'],
+      ['goedgekeurd', 'goedgekeurd', 'passed (the car is OK)', '✅'],
+      ['afgekeurd', 'afgekeurd', 'failed (the car is not OK)', '❌'],
+      ['profielmeter', 'de profielmeter', 'the tread depth gauge (it measures the grooves in a tyre)', '📏'],
+      ['knipperlicht', 'het knipperlicht', 'the indicator (the light that blinks when you turn)', '↔️'],
+    ],
+    [
+      ['Deze auto moet morgen voor de APK.', 'This car is due for the MOT tomorrow.'],
+      ['Het rechter knipperlicht doet het niet.', 'The right indicator does not work.'],
+      ['Meet het profiel met de profielmeter.', 'Measure the tread with the tread depth gauge.'],
+    ],
+    [['Is de auto goedgekeurd?', 'Has the car passed?'], ['Nee, afgekeurd. Het profiel van de banden is te laag.', 'No, it failed. The tread of the tyres is too low.']],
+  ),
+  lesson(
+    'carready',
+    'Getting a car ready',
+    [
+      ['wasstraat', 'de wasstraat', 'the car wash', '🫧'],
+      ['vloermat', 'de vloermat', 'the floor mat (in a car)', '🟫'],
+      ['beschermhoes', 'de beschermhoes', 'the protective cover (for a seat or the steering wheel)', '🛡️'],
+      ['ruit', 'de ruit', 'the window (the glass of a car)', '🪟'],
+      ['sleutelkast', 'de sleutelkast', 'the key cabinet', '🔑'],
+      ['kilometerstand', 'de kilometerstand', 'the mileage (how many kilometres the car has driven)', '🔢'],
+    ],
+    [
+      ['Haal de vloermatten eruit en stofzuig de auto.', 'Take the floor mats out and vacuum the car.'],
+      ['Maak de ruiten van binnen schoon.', 'Clean the windows on the inside.'],
+      ['Schrijf de kilometerstand op de werkorder.', 'Write the mileage on the job card.'],
+    ],
+    [['Is de auto klaar? De klant komt om vier uur.', 'Is the car ready? The customer is coming at four.'], ['Bijna. Ik haal de beschermhoezen er nog af.', 'Almost. I am still taking off the protective covers.']],
+  ),
+  lesson(
+    'ebike',
+    'Bikes and e-bikes',
+    [
+      ['ebike', 'de e-bike', 'the e-bike (a bike with a motor and a battery)', '🚲'],
+      ['ketting', 'de ketting', 'the chain (of a bike)', '⛓️'],
+      ['binnenband', 'de binnenband', 'the inner tube (the rubber ring with air inside a tyre)', '🛟'],
+      ['plakken', 'plakken', 'to patch (to close a hole in a tyre)', '🩹'],
+      ['fietspomp', 'de fietspomp', 'the bike pump', '🎈'],
+      ['bandenlichter', 'de bandenlichter', 'the tyre lever (to get a tyre off the rim)', '🥄'],
+    ],
+    [
+      ['Haal de accu eraf voor je aan de e-bike werkt.', 'Take the battery off before you work on the e-bike.'],
+      ['Er zit een gat in de binnenband. Ik plak hem.', 'There is a hole in the inner tube. I will patch it.'],
+      ['De ketting is droog. Doe er een beetje olie op.', 'The chain is dry. Put a little oil on it.'],
+    ],
+    [['Kun je deze band plakken?', 'Can you patch this tyre?'], ['Ja. Eerst pomp ik hem op, dan zoek ik het gat.', 'Yes. First I pump it up, then I look for the hole.']],
+  ),
+]);
+
 // ---- Course order of everything in this file ----
 
 const byId = (id: string) => coreUnits.find((u) => u.id === id)!;
@@ -6270,6 +6444,10 @@ export const workUnits: Unit[] = [
   // "Hotel and recreation" above).
   hotelUnit,
   recreationUnit,
+  // The third own units of Techniek and Garage (6 December 2026), at the very end (see "At the
+  // customer's: heating and solar panels" and "Electric cars, the MOT and bikes" above).
+  homeinstallUnit,
+  evbikeUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

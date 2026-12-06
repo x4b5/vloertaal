@@ -395,6 +395,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "Waxaa la weydiiyay inaad tobanka bilaabayso: maya, iyo waqtiga saxda ah.", // nieuw, nalezen
     'c.fourteen.a.why': "Da’daada ayaa la weydiiyay: jawaabtani waxay bixisaa tiro.", // nieuw, nalezen
     'c.twenty.a.why': "Waxaa la weydiiyay inay shaqo badan tahay: haa, laakiin ma adka.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "Waxa lagu weydiiyay waxa aad samaynayso: tallaabada koowaad, iyo inaad sharxi doonto.", // nieuw, nalezen
+    'c.boiler.a.why': "Waxa lagaa codsaday inaad boilerka furto: maya, farsamoyaqaanka ayaa sameeya.", // nieuw, nalezen
+    'c.solar.a.why': "Su’aal ku saabsan iftiin cas: cillad, iyo cidda aad wacayso.", // nieuw, nalezen
+    'c.roof.a.why': "Qof ayaa doonaya inuu kaligiis fuulo: maya, weligaa, oo marka hore suunka.", // nieuw, nalezen
+    'c.evcar.a.why': "Waxa lagaa codsaday inaad furto fiilo oranjo ah: maya, ogolaansho ma lihid.", // nieuw, nalezen
+    'c.apk.a.why': "Su’aal ah in uu gudbay: maya, iyo sababta.", // nieuw, nalezen
+    'c.carready.a.why': "Su’aal ah in baabuurku diyaar yahay: ku dhowaad, iyo waxa haray.", // nieuw, nalezen
+    'c.ebike.a.why': "Waxa lagaa codsaday inaad taayir dhejiso: haa, iyo tallaabooyinka koowaad.", // nieuw, nalezen
   },
 };
 export default t;

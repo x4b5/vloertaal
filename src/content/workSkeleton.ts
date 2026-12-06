@@ -439,4 +439,16 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.festival", title: "At a festival" },
       { id: "l.lostchild", title: "A child is lost" },
   ] },
+  { id: "u.homeinstall", title: "At the customer’s: heating and solar panels", titleNl: "Bij de klant: verwarming en zonnepanelen", emoji: "🏠", color: "#b5532a", lessons: [
+      { id: "l.housecall", title: "At the customer’s home" },
+      { id: "l.boiler", title: "The central-heating boiler" },
+      { id: "l.solar", title: "Solar panels and ventilation" },
+      { id: "l.roof", title: "Working on the roof" },
+  ] },
+  { id: "u.evbike", title: "Electric cars, the MOT and bikes", titleNl: "Elektrisch, APK en de fiets", emoji: "🚲", color: "#2f6e4f", lessons: [
+      { id: "l.evcar", title: "The electric car" },
+      { id: "l.apk", title: "The MOT" },
+      { id: "l.carready", title: "Getting a car ready" },
+      { id: "l.ebike", title: "Bikes and e-bikes" },
+  ] },
 ];

@@ -464,6 +464,26 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.brakes': L('A', 'A', 'nakijken: het remblok ("de remblok"), de remklauw, de achterlamp ("het achterlicht")'),
     'l.diagnosis': L('A', 'A', 'nakijken: de werkorder ("de werkfiche"), de kentekenplaat ("de nummerplaat"; in België wit met rode letters)'),
   } },
+  // Bij de klant: verwarming en zonnepanelen (6 December 2026): how the work is done, the same in
+  // Belgium; the tips name no rule, right, amount or Dutch body. Flemish words to check.
+  'u.homeinstall': { kind: 'A', lessons: {
+    'l.housecall': L('A', 'A', 'nakijken: de bedrijfspas ("de badge"), de afdekfolie ("het afdekzeil"), de kruipruimte ("de kruipkelder")'),
+    'l.boiler': L('A', 'A', 'nakijken: de cv-ketel ("de verwarmingsketel", "de chaudière"), ontluchten, de waterdruk'),
+    'l.solar': L('A', 'A', 'nakijken: de omvormer, de ventilatiebox ("het ventilatiesysteem", "systeem D"), de zolder'),
+    'l.roof': L('A', 'A', 'nakijken: de dakgoot ("de goot"), het ankerpunt, het harnas ("het valharnas")'),
+  } },
+  // Elektrisch, APK en de fiets (6 December 2026): how the work is done is the same in Belgium, but
+  // the MOT is not: Belgium has no APK. A car goes to the technische keuring ("de keuring", "de
+  // autokeuring") at a keuringscentrum, where "de keurder" of the keuringscentrum does the test, not
+  // a garage. So l.apk is B (6 December 2026: ./units/evbike.ts, with the unit's Dutch title "Elektrisch,
+  // de keuring en de fiets" and the lesson's title "The car inspection"). The other lessons and tips
+  // name no Dutch body, law or word. Flemish words to check.
+  'u.evbike': { kind: 'B', lessons: {
+    'l.evcar': L('A', 'A', 'nakijken: de laadpaal, de laadkabel, de hybride auto ("de hybride wagen")'),
+    'l.apk': L('B', 'B', 'de APK heet in België de (technische) keuring, in een keuringscentrum: de keuring, de keurder, de pinker (zelfde plaatjes); tip: keuringscentrum, keuringsbewijs, herkeuring'),
+    'l.carready': L('A', 'A', 'nakijken: de wasstraat ("de carwash"), de kilometerstand, de sleutelkast'),
+    'l.ebike': L('A', 'A', 'nakijken: de e-bike ("de elektrische fiets"), de binnenband, plakken'),
+  } },
   // Maaien en snoeien and Planten, onkruid en de straat (Groen, 23 November 2026): how the work is
   // done, the same in Belgium. The tips name no rule, right, amount or Dutch body. Flemish words to check.
   'u.mowing': { kind: 'A', lessons: {

@@ -47,4 +47,10 @@ export interface BeTaal {
    * translations are the gloss of "be.<lesson id>"; the lesson keeps its id (and its progress).
    */
   titles?: Record<string, string>;
+  /**
+   * The unit's Dutch title said otherwise in Belgium (a B unit whose Dutch title names a Dutch
+   * thing: "Elektrisch, APK en de fiets" → "Elektrisch, de keuring en de fiets"). The unit keeps its
+   * id, its English title and their translations (they say the same in both countries).
+   */
+  titleNl?: string;
 }

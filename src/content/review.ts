@@ -92,6 +92,10 @@ export const relatedUnits: Record<string, [string, string]> = {
   // Kweken, sorteren en de kas and Banden, olie en remmen (22 November 2026): their sector's first unit and safety.
   'u.kweek': ['u.kas', 'u.safety'],
   'u.carservice': ['u.garage', 'u.safety'],
+  // The third own units of Techniek and Garage (6 December 2026): their sector's second unit, and
+  // working at a customer's home (Klanten helpen) or safety.
+  'u.homeinstall': ['u.install', 'u.customers'],
+  'u.evbike': ['u.carservice', 'u.safety'],
   // The new sectors Groen and Facilitair (23 November 2026): each other's unit and safety (Groen:
   // working outside, the weather); the facility units with the cleaning work in the same building.
   'u.mowing': ['u.planting', 'u.safety'],
@@ -163,6 +167,10 @@ const relatedWords: Record<string, string[]> = {
   // Kweken, sorteren en de kas: the crate and the tomato; Banden, olie en remmen: the tyre and the oil.
   'u.kweek': ['w.krat', 'w.tomaat'],
   'u.carservice': ['w.band', 'w.olie'],
+  // Bij de klant: the mechanic and the fault (in its chats); Elektrisch, APK en de fiets: the
+  // battery and orange (in its sentences and chat).
+  'u.homeinstall': ['w.monteur', 'w.storing'],
+  'u.evbike': ['w.accu', 'w.oranje'],
   // Groen: the motor and filling up (Maaien en snoeien), the vest and the municipality (Planten,
   // onkruid en de straat). Facilitair: the parcel and the coffee; the fault and the hand truck.
   'u.mowing': ['w.motor', 'w.tanken'],

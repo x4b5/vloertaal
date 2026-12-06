@@ -399,6 +399,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "پرسیده شد که آیا ساعت ده شروع می‌کنید: نی، و ساعت درست.", // nieuw, nalezen
     'c.fourteen.a.why': "سن شما پرسیده شد: این جواب یک عدد می‌گوید.", // nieuw, nalezen
     'c.twenty.a.why': "پرسیده شد که آیا کار زیاد است: بلی، مگر سخت نیست.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "می‌پرسند چه کار می‌کنید: قدم اول، و اینکه توضیح می‌دهید.", // nieuw, nalezen
+    'c.boiler.a.why': "می‌خواهند بایلر را باز کنید: نی، این کار تخنیکر است.", // nieuw, nalezen
+    'c.solar.a.why': "دربارهٔ چراغ سرخ می‌پرسند: خرابی است، و به کی زنگ می‌زنید.", // nieuw, nalezen
+    'c.roof.a.why': "کسی می‌خواهد تنها بالا برود: نی، هرگز، و اول هارنس.", // nieuw, nalezen
+    'c.evcar.a.why': "می‌خواهند یک سیم نارنجی را باز کنید: نی، شما صلاحیت ندارید.", // nieuw, nalezen
+    'c.apk.a.why': "می‌پرسند قبول شد یا نه: نی، و چرا رد شد.", // nieuw, nalezen
+    'c.carready.a.why': "می‌پرسند موتر آماده است: تقریباً، و چه کار مانده.", // nieuw, nalezen
+    'c.ebike.a.why': "می‌خواهند پنچری تایر را بگیرید: بلی، و قدم‌های اول.", // nieuw, nalezen
   },
 };
 

@@ -400,6 +400,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "Te întreabă dacă începi la zece: nu, și ora corectă.", // nieuw, nalezen
     'c.fourteen.a.why': "Te întreabă câți ani ai: răspunsul dă un număr.", // nieuw, nalezen
     'c.twenty.a.why': "Te întreabă dacă e multă muncă: da, dar nu e greu.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "Cineva te întreabă ce o să faci: primul pas, și că o să explici.", // nieuw, nalezen
+    'c.boiler.a.why': "Ți se cere să deschizi centrala: nu, asta face tehnicianul.", // nieuw, nalezen
+    'c.solar.a.why': "O întrebare despre o lumină roșie: o defecțiune, și pe cine suni.", // nieuw, nalezen
+    'c.roof.a.why': "Cineva vrea să urce fără nimeni: nu, niciodată, și mai întâi hamul.", // nieuw, nalezen
+    'c.evcar.a.why': "Ți se cere să desfaci un cablu portocaliu: nu, n-ai autorizare.", // nieuw, nalezen
+    'c.apk.a.why': "O întrebare dacă a trecut: nu, și de ce.", // nieuw, nalezen
+    'c.carready.a.why': "O întrebare dacă mașina e gata: aproape, și ce mai rămâne.", // nieuw, nalezen
+    'c.ebike.a.why': "Ți se cere să peticești o roată: da, și primii pași.", // nieuw, nalezen
   },
 };
 

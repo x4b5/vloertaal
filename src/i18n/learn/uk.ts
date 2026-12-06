@@ -400,6 +400,15 @@ const t: CultureTranslation = {
     'c.ninetotwelve.a.why': "Питають, чи ти починаєш о десятій: ні, і правильний час.", // nieuw, nalezen
     'c.fourteen.a.why': "Питають про вік: ця відповідь називає число.", // nieuw, nalezen
     'c.twenty.a.why': "Питають, чи це багато роботи: так, але не важко.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'c.housecall.a.why': "Питання, що ти робитимеш: перший крок і те, що ти поясниш.", // nieuw, nalezen
+    'c.boiler.a.why': "Прохання відкрити котел: ні, це робить майстер.", // nieuw, nalezen
+    'c.solar.a.why': "Питання про червоний вогник: несправність і кому ти дзвониш.", // nieuw, nalezen
+    'c.roof.a.why': "Хтось хоче лізти наодинці: ні, ніколи, і спершу обв’язка.", // nieuw, nalezen
+    'c.evcar.a.why': "Прохання від’єднати помаранчевий кабель: ні, у тебе немає допуску.", // nieuw, nalezen
+    'c.apk.a.why': "Питання, чи пройшло: ні, і чому.", // nieuw, nalezen
+    'c.carready.a.why': "Питання, чи авто готове: майже, і що ще лишилося.", // nieuw, nalezen
+    'c.ebike.a.why': "Прохання заклеїти колесо: так, і перші кроки.", // nieuw, nalezen
   },
 };
 

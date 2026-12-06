@@ -345,6 +345,15 @@ const PENDING_RECORDING = new Set<string>([
   // The language critic of the whole course (5 December 2026):
   'Laat hem even gaan liggen. Ik haal hulp.',
   'Bij het papier. Haal er eerst het eten uit.',
+  // The third own units of Techniek and Garage (u.homeinstall and u.evbike, 6 December 2026):
+  'Eerst kijk ik in de kruipruimte. Daarna leg ik het uit.',
+  'Nee, dat doet de monteur. Ik bel hem nu.',
+  'Er is een storing. Ik bel mijn leidinggevende.',
+  'Nee, nooit alleen. En eerst je harnas aan.',
+  'Nee, ik ben niet bevoegd. Dat mag alleen Mark.',
+  'Nee, afgekeurd. Het profiel van de banden is te laag.',
+  'Bijna. Ik haal de beschermhoezen er nog af.',
+  'Ja. Eerst pomp ik hem op, dan zoek ik het gat.',
 ]);
 
 

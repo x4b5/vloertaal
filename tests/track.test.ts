@@ -106,15 +106,17 @@ const PAST = ['u.customers'];
 const DIEREN = ['u.livestock', 'u.animalcare'];
 /** Hotel en recreatie (4 December 2026), appended after Dieren in the same way. */
 const RECREATIE = ['u.hotel', 'u.recreation'];
+/** The third own units of Techniek and Garage (6 December 2026), appended after Hotel en recreatie in the same way. */
+const DERDE = ['u.homeinstall', 'u.evbike'];
 const expectedOrder = (own: string | string[] | null) => {
   const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id));
   const rest = SECTOR_UNITS.filter((id) => !main.includes(id));
-  const late = [...LATE_SECTOR_UNITS, ...LATE_OWN, ...NEWEST_SECTOR_UNITS, ...NEWEST_AFTER_BASIS, ...DIEREN, ...RECREATIE].filter((id) => !main.includes(id));
+  const late = [...LATE_SECTOR_UNITS, ...LATE_OWN, ...NEWEST_SECTOR_UNITS, ...NEWEST_AFTER_BASIS, ...DIEREN, ...RECREATIE, ...DERDE].filter((id) => !main.includes(id));
   // "In de winkel" became the own unit of Winkel (31 October 2026): with a sector it now waits with
   // the other sectors' units (in its course place, after Schoonmaak), unless it is the own one.
   return own
     ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...PAST, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
-    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE];
+    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE, ...DERDE];
 };
 
 /** routeOrder for every sector, written out from the course as it was before the work-rules track. */
@@ -128,8 +130,8 @@ const TAAL_ORDER: Record<string, string[]> = {
   hospitality: expectedOrder(['u.horeca', 'u.cooking']),
   cleaning: expectedOrder(['u.clean', 'u.housekeeping']),
   horticulture: expectedOrder(['u.kas', 'u.kweek']),
-  technical: expectedOrder(['u.tech', 'u.install']),
-  garage: expectedOrder(['u.garage', 'u.carservice']),
+  technical: expectedOrder(['u.tech', 'u.install', 'u.homeinstall']),
+  garage: expectedOrder(['u.garage', 'u.carservice', 'u.evbike']),
   retail: expectedOrder(['u.shop', 'u.shopfloor']),
   green: expectedOrder(['u.mowing', 'u.planting']),
   facility: expectedOrder(['u.frontdesk', 'u.maintenance']),

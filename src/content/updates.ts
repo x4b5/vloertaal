@@ -17,6 +17,14 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-06',
+    items: [
+      'Nieuw onderwerp in Taal voor de Techniek: "Bij de klant: verwarming en zonnepanelen". Wie Techniek kiest, krijgt het direct na Elektra, leidingen en metaal. Vier lessen: bij de klant thuis (aanbellen, de vloer afdekken, netjes achterlaten), de cv-ketel (de waterdruk, een radiator ontluchten; aan de gaskant werkt alleen de monteur), zonnepanelen en ventilatie, en werken op het dak (het harnas aan het ankerpunt, nooit alleen, niet bij harde wind).',
+      'Nieuw onderwerp in Taal voor de Garage: "Elektrisch, APK en de fiets". Wie Garage kiest, krijgt het direct na Banden, olie en remmen. Vier lessen: de elektrische auto (aan de hoogspanning werkt alleen een bevoegde monteur), de APK (goedgekeurd of afgekeurd), een auto klaarmaken voor de klant, en fietsen en e-bikes (eerst de accu eraf).',
+      'Bij elke les hoort een tip van "Zo werkt het hier". De tekeningen, de vertalingen en de stemmen volgen: tot dan zie je een voorlopig plaatje, lees je de uitleg in het Engels en leest de stem van je telefoon de nieuwe zinnen voor.',
+    ],
+  },
+  {
     date: '2026-12-05',
     items: [
       'Na een woord of zin licht "Zeg het hardop" even geel op. Een dun balkje loopt vol: zo lang heb je om het na te zeggen. De knop "Doorgaan" staat er meteen. Wil je snel verder? Tik er dan op. Kies je bij Sfeer voor Kalm? Dan beweegt er niets.',

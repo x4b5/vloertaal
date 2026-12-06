@@ -5799,6 +5799,169 @@ const t: CultureTranslation = {
     'c.lostchild.o2': "Elinden tutar, parkta etrafa bakarsın.", // nieuw, nalezen
     'c.lostchild.o3': "Burada beklemesini söyler, gidip ararsın.", // nieuw, nalezen
     'c.lostchild.w': "Anne ve baba da arıyor. Önce haber ver: o zaman park bilir ve anne babayı aynı yere gönderir.", // nieuw, nalezen
+    // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
+    'u.homeinstall': "Müşterinin evinde: kalorifer ve güneş panelleri", // nieuw, nalezen
+    'l.housecall': "Müşterinin evinde", // nieuw, nalezen
+    'w.deurbel': "kapı zili", // nieuw, nalezen
+    'w.bedrijfspas': "şirket kartı (adın ve fotoğrafın olan kart)", // nieuw, nalezen
+    'w.afdekfolie': "koruyucu örtü (zemini ya da mobilyaları örtmek için naylon)", // nieuw, nalezen
+    'w.tapijt': "halı", // nieuw, nalezen
+    'w.meubels': "mobilyalar", // nieuw, nalezen
+    'w.kruipruimte': "döşeme altı boşluğu (bir evin zemininin altındaki alçak boşluk)", // nieuw, nalezen
+    's.housecall.1': "Zili çalıyorum ve şirket kartımı gösteriyorum.", // nieuw, nalezen
+    's.housecall.2': "Halının üstüne koruyucu örtü seriyorum.", // nieuw, nalezen
+    's.housecall.3': "Mobilyaları biraz kenara çekebilir miyim?", // nieuw, nalezen
+    'c.housecall.q': "Ne yapacaksınız?", // nieuw, nalezen
+    'c.housecall.a': "Önce döşeme altına bakacağım. Sonra size anlatacağım.", // nieuw, nalezen
+    'c.housecall': "Zemini ört, temiz bırak", // nieuw, nalezen
+    'c.housecall.b': "Müşterinin evinde, onun evinde çalışırsın. Zili çal, kim olduğunu söyle ve şirket kartını göster. Ayakkabılarına galoş giy ya da ayakkabılarını çıkarman gerekip gerekmediğini sor. Başlamadan önce, çalışacağın yerin yakınındaki zemini ve mobilyaları koruyucu örtüyle ört. Müşteriye ne yapacağını ve ne kadar süreceğini söyle. İşin bitince temizle, çöplerini ve eski parçaları yanında götür ve ne yaptığını göster. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.housecall.p': "Önce zemine bir örtü seriyorum.", // nieuw, nalezen
+    'c.housecall.s': "İşin bitti. Yerde toz ve eski bir boru parçası var. Ne yaparsın?", // nieuw, nalezen
+    'c.housecall.o1': "Temizler, eski boruyu da yanında götürürsün.", // nieuw, nalezen
+    'c.housecall.o2': "Öyle bırakırsın: müşteri temizleyebilir.", // nieuw, nalezen
+    'c.housecall.o3': "Müşterinin çöp kutusuna atarsın.", // nieuw, nalezen
+    'c.housecall.w': "Müşteri evini nasıl bıraktığını görür. Temiz bir ev, iyi işin bir parçasıdır.", // nieuw, nalezen
+    'l.boiler': "Kombi", // nieuw, nalezen
+    'w.cvketel': "kombi (kalorifer kazanı)", // nieuw, nalezen
+    'w.radiator': "radyatör, petek", // nieuw, nalezen
+    'w.waterdruk': "su basıncı (kaloriferin)", // nieuw, nalezen
+    'w.ontluchten': "havasını almak (bir radyatörden havayı çıkarmak)", // nieuw, nalezen
+    'w.thermostaat': "termostat (evin ne kadar sıcak olacağını ayarlar)", // nieuw, nalezen
+    'w.gasleiding': "gaz borusu", // nieuw, nalezen
+    's.boiler.1': "Su basıncı çok düşük. Kombiye su basıyorum.", // nieuw, nalezen
+    's.boiler.2': "Önce peteklerin havasını alıyorum.", // nieuw, nalezen
+    's.boiler.3': "Gaz borusunda çalışmıyorum.", // nieuw, nalezen
+    'c.boiler.q': "Kombim arıza gösteriyor. Açabilir misiniz?", // nieuw, nalezen
+    'c.boiler.a': "Hayır, onu servis teknisyeni yapar. Şimdi onu arıyorum.", // nieuw, nalezen
+    'c.boiler': "Gaz tarafı servis teknisyeninin işi", // nieuw, nalezen
+    'c.boiler.b': "Su basıncını tamamlamak ya da bir radyatörün havasını almak normal iştir. Kombiyi açmak ya da gaz borusunda çalışmak değildir: bunu sadece eğitimli ve yetkili bir teknisyen yapabilir. Kombi arıza mı gösteriyor? Kodu not et ve amirine söyle. Gaz kokusu mu alıyorsun? Kıvılcım çıkarma: ışık düğmesine, kapı ziline ya da çakmağa dokunma. Pencereleri ve kapıları aç, herkesi dışarı çıkar ve dışarıdan ara. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.boiler.p': "Gaz kokuyor. Herkes dışarı!", // nieuw, nalezen
+    'c.boiler.s': "Bir kombi arıza gösteriyor. Müşteri soruyor: “Şöyle bir açıp bakamaz mısınız?” Ne yaparsın?", // nieuw, nalezen
+    'c.boiler.o1': "Hayır der, servis teknisyenini ararsın.", // nieuw, nalezen
+    'c.boiler.o2': "Açarsın: sadece bakmak istiyorsun.", // nieuw, nalezen
+    'c.boiler.o3': "Kapağı çıkarırsın ama hiçbir şeye dokunmazsın.", // nieuw, nalezen
+    'c.boiler.w': "Kapağın arkasında gaz ve ateş var. Güvenli kalsın diye onu sadece eğitimli bir teknisyen açabilir.", // nieuw, nalezen
+    'l.solar': "Güneş panelleri ve havalandırma", // nieuw, nalezen
+    'w.zonnepaneel': "güneş paneli", // nieuw, nalezen
+    'w.omvormer': "invertör (güneş panellerinin elektriğini evin kullanacağı elektriğe çevirir)", // nieuw, nalezen
+    'w.zolder': "çatı katı (çatının altındaki oda)", // nieuw, nalezen
+    'w.ventilatiebox': "havalandırma ünitesi (evin içinde temiz hava dolaştıran kutu)", // nieuw, nalezen
+    'w.filter': "filtre (havadaki tozu tutar)", // nieuw, nalezen
+    'w.schaduw': "gölge", // nieuw, nalezen
+    's.solar.1': "İnvertör çatı katında asılı.", // nieuw, nalezen
+    's.solar.2': "Filtre kirli. Yenisini takıyorum.", // nieuw, nalezen
+    's.solar.3': "Bu güneş paneli gölgede.", // nieuw, nalezen
+    'c.solar.q': "İnvertörde neden kırmızı ışık yanıyor?", // nieuw, nalezen
+    'c.solar.a': "Bir arıza var. Amirimi arıyorum.", // nieuw, nalezen
+    'c.solar': "Güneş panelleri hep elektrik üretir", // nieuw, nalezen
+    'c.solar.b': "Bir güneş paneli ışık olur olmaz elektrik üretir, kapalı bir günde de, invertör kapalıyken de. Yani paneller ile invertör arasındaki kablolarda elektrik olabilir. İnvertörü açma ve kablolarını çekme: bu, eğitimli bir tesisatçının işidir. Bir havalandırma ünitesinin filtresini temizlemek ya da değiştirmek daha basittir: önce üniteyi kapat ve çok toz varsa toz maskesi tak. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.solar.p': "Önce havalandırma ünitesini kapatıyorum.", // nieuw, nalezen
+    'c.solar.s': "Güneş panellerinin bir kablosu invertörün yanında gevşek sallanıyor. Hava kapalı. Ne yaparsın?", // nieuw, nalezen
+    'c.solar.o1': "Hiçbir şeye dokunmaz, eğitimli bir tesisatçı çağırırsın.", // nieuw, nalezen
+    'c.solar.o2': "Geri takarsın: güneş yok.", // nieuw, nalezen
+    'c.solar.o3': "İnvertörü kapatır, sonra geri takarsın.", // nieuw, nalezen
+    'c.solar.w': "Paneller en az ışıkta bile elektrik üretir. İnvertörü kapatmak o kabloları güvenli yapmaz.", // nieuw, nalezen
+    'l.roof': "Çatıda çalışmak", // nieuw, nalezen
+    'w.dak': "çatı", // nieuw, nalezen
+    'w.dakpan': "kiremit", // nieuw, nalezen
+    'w.dakgoot': "yağmur oluğu (çatının kenarında yağmuru toplar)", // nieuw, nalezen
+    'w.ankerpunt': "ankraj noktası (güvenlik halatını oraya takarsın)", // nieuw, nalezen
+    'w.harnas': "emniyet kemeri (paraşüt tipi)", // nieuw, nalezen
+    'w.wind': "rüzgâr", // nieuw, nalezen
+    's.roof.1': "Emniyet kemerini ankraj noktasına tak.", // nieuw, nalezen
+    's.roof.2': "Rüzgâr çok sert. Bugün çatıya çıkmıyoruz.", // nieuw, nalezen
+    's.roof.3': "Kiremitlerin üstünde yürüme. Kırılabilirler.", // nieuw, nalezen
+    'c.roof.q': "Çatıya tek başıma çıkabilir miyim? Sadece beş dakika sürer.", // nieuw, nalezen
+    'c.roof.a': "Hayır, asla tek başına. Önce de emniyet kemerini tak.", // nieuw, nalezen
+    'c.roof': "Çatıda: kemer takılı, asla tek başına", // nieuw, nalezen
+    'c.roof.b': "Çatıdan düşmek seni öldürebilir. Çıkmadan önce emniyet kemerini kontrol et ve onu bütün zaman boyunca bir ankraj noktasına ya da güvenlik halatına takılı tut. Merdiveni sağlam zemine koy, üstten bağla ve çatının kenarından yukarı taşmasını sağla. Çatıda asla tek başına çalışma. Rüzgâr, yağmur ve don çatıyı tehlikeli yapar: sert rüzgârda ya da kaygan bir çatıda aşağıda kalırsın. Ne zaman güvenli olduğuna amirin karar verir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.roof.p': "Rüzgâr çok sert. Yukarı çıkmıyorum.", // nieuw, nalezen
+    'c.roof.s': "Çatı ıslak ve rüzgâr var. Bir iş arkadaşın diyor ki: “Hadi, hızlıca çıkalım.” Ne yaparsın?", // nieuw, nalezen
+    'c.roof.o1': "Aşağıda kalır, amirine sorarsın.", // nieuw, nalezen
+    'c.roof.o2': "Çıkarsın ama çok dikkatli yürürsün.", // nieuw, nalezen
+    'c.roof.o3': "Tek başına çıkarsın, çabuk biter.", // nieuw, nalezen
+    'c.roof.w': "Islak ve rüzgârlı bir çatıda kayabilirsin ya da rüzgâr seni kenardan itebilir. Ne zaman yeniden güvenli olduğuna amirin karar verir.", // nieuw, nalezen
+    'u.evbike': "Elektrikli araçlar, araç muayenesi ve bisikletler", // nieuw, nalezen
+    'l.evcar': "Elektrikli araba", // nieuw, nalezen
+    'w.laadpaal': "şarj istasyonu (elektrikli araba için)", // nieuw, nalezen
+    'w.laadkabel': "şarj kablosu", // nieuw, nalezen
+    'w.hybride': "hibrit araba (motoru ve büyük bir aküsü var)", // nieuw, nalezen
+    'w.bevoegd': "yetkili (eğitimin var ve bunu yapmana izin var)", // nieuw, nalezen
+    'w.isolatiehandschoen': "yalıtkan eldivenler (elektrik çarpmasına karşı korur)", // nieuw, nalezen
+    'w.waarschuwingsbord': "uyarı levhası", // nieuw, nalezen
+    's.evcar.1': "Önce şarj kablosunu arabadan çıkar.", // nieuw, nalezen
+    's.evcar.2': "Yüksek gerilimde sadece yetkili bir tamirci çalışır.", // nieuw, nalezen
+    's.evcar.3': "Arabanın üstünde uyarı levhası var. Dokunma!", // nieuw, nalezen
+    'c.evcar.q': "Şu turuncu kabloyu sökebilir misin?", // nieuw, nalezen
+    'c.evcar.a': "Hayır, yetkili değilim. Bunu sadece Mark yapabilir.", // nieuw, nalezen
+    'c.evcar': "Yüksek gerilim: sadece doğru eğitimle", // nieuw, nalezen
+    'c.evcar.b': "Elektrikli ya da hibrit bir arabanın çok yüksek gerilimli bir aküsü vardır. Arabayı güvenli hâle getirmeyi ya da turuncu parçalarda çalışmayı sadece özel eğitimi olan ve şirketin yetki verdiği bir tamirci yapabilir. Eğitimin yok mu? O zaman turuncu kablolara dokunmazsın, eldivenle bile. Arabanın üstünde uyarı levhası mı var? O zaman hiçbir şeye dokunma. Aküsü hasarlı bir araba çok ısınabilir ya da yanmaya başlayabilir, günler sonra bile: uzak dur ve amirine söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.evcar.p': "Yetkili değilim. Bunu kim yapabilir?", // nieuw, nalezen
+    'c.evcar.s': "Bir iş arkadaşın turuncu bir kabloyu sökmek için yardım istiyor. Yüksek gerilim eğitimin yok. Ne yaparsın?", // nieuw, nalezen
+    'c.evcar.o1': "Hayır der, yetkili bir tamirci getirirsin.", // nieuw, nalezen
+    'c.evcar.o2': "Yardım edersin: arkadaşın nasıl yapılacağını biliyor.", // nieuw, nalezen
+    'c.evcar.o3': "Yardım edersin ama kalın eldiven takarsın.", // nieuw, nalezen
+    'c.evcar.w': "Yüksek gerilim öldürebilir, araba kapalıyken de. Bunu sadece eğitimi ve doğru ekipmanı olan biri yapabilir.", // nieuw, nalezen
+    'l.apk': "Araç muayenesi", // nieuw, nalezen
+    'w.apk': "araç muayenesi (bir arabanın yolda güvenli olduğunu gösteren resmî kontrol)", // nieuw, nalezen
+    'w.keurmeester': "muayene uzmanı (araç muayenesini yapar)", // nieuw, nalezen
+    'w.goedgekeurd': "geçti (araba sağlam)", // nieuw, nalezen
+    'w.afgekeurd': "kaldı (araba sağlam değil)", // nieuw, nalezen
+    'w.profielmeter': "diş derinliği ölçer (lastikteki oyukları ölçer)", // nieuw, nalezen
+    'w.knipperlicht': "sinyal lambası (dönerken yanıp sönen ışık)", // nieuw, nalezen
+    's.apk.1': "Bu araba yarın muayeneye girecek.", // nieuw, nalezen
+    's.apk.2': "Sağ sinyal lambası çalışmıyor.", // nieuw, nalezen
+    's.apk.3': "Lastik dişini diş derinliği ölçerle ölç.", // nieuw, nalezen
+    'c.apk.q': "Araba muayeneden geçti mi?", // nieuw, nalezen
+    'c.apk.a': "Hayır, kaldı. Lastiklerin dişi çok az.", // nieuw, nalezen
+    'c.apk': "Karar muayene uzmanının, müşterinin değil", // nieuw, nalezen
+    'c.apk.b': "Araç muayenesinden önce arabayı kontrol edersin: bütün ışıkları, lastikleri, frenleri, silecekleri ve kornayı. Neyin bozuk olduğunu not et ve sadece müşteri kabul ederse onar. Muayenede arabanın geçip geçmediğine muayene uzmanı karar verir. Bir arızayı asla saklama ve sadece muayene için işe yarayan bir tamir asla yapma: muayene, yoldaki arabalar güvenli olsun diye vardır. Araba kaldı mı? Raporda neyin onarılması gerektiği yazar. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.apk.p': "Raporda ne yazıyor?", // nieuw, nalezen
+    'c.apk.s': "Muayeneden önce bir müşteri diyor ki: “Siz geçmesini sağlayın yeter. Kimse görmez.” Ne yaparsın?", // nieuw, nalezen
+    'c.apk.o1': "Hayır der, amirine söylersin.", // nieuw, nalezen
+    'c.apk.o2': "Arızayı saklarsın, sadece muayene için.", // nieuw, nalezen
+    'c.apk.o3': "Yaparsın: parayı müşteri ödüyor.", // nieuw, nalezen
+    'c.apk.w': "Araç muayenesi bir arabanın güvenli olup olmadığını kontrol eder. Saklanan bir arıza sürücüyü ve başka insanları tehlikeye atar.", // nieuw, nalezen
+    'l.carready': "Bir arabayı hazırlamak", // nieuw, nalezen
+    'w.wasstraat': "oto yıkama", // nieuw, nalezen
+    'w.vloermat': "paspas (arabada)", // nieuw, nalezen
+    'w.beschermhoes': "koruyucu kılıf (koltuk ya da direksiyon için)", // nieuw, nalezen
+    'w.ruit': "cam (arabanın camı)", // nieuw, nalezen
+    'w.sleutelkast': "anahtar dolabı", // nieuw, nalezen
+    'w.kilometerstand': "kilometre (arabanın kaç kilometre yaptığı)", // nieuw, nalezen
+    's.carready.1': "Paspasları çıkar ve arabayı süpür.", // nieuw, nalezen
+    's.carready.2': "Camları içeriden temizle.", // nieuw, nalezen
+    's.carready.3': "Kilometreyi iş emrine yaz.", // nieuw, nalezen
+    'c.carready.q': "Araba hazır mı? Müşteri saat dörtte geliyor.", // nieuw, nalezen
+    'c.carready.a': "Neredeyse. Koruyucu kılıfları çıkarıyorum hâlâ.", // nieuw, nalezen
+    'c.carready': "Müşteri önce arabayı görür", // nieuw, nalezen
+    'c.carready.b': "Müşteriler arabalarını almaya gelince önce ne kadar temiz olduğunu görürler. Koltuk kılıflarını ve koruyucu kılıfları çıkar, paspasları geri koy. Koltuklarda, direksiyonda ve kapılarda kirli parmak izi ya da yağ var mı diye bak. Araba geldiğinde ve gittiğinde kilometreyi not et. Müşterinin eşyalarını oldukları yerde bırak. Anahtarı etiketiyle birlikte anahtar dolabına geri koy. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.carready.p': "Araba hazır. Buyurun anahtar.", // nieuw, nalezen
+    'c.carready.s': "Bir arabayı süpürüyorsun. Koltukların arasında bir yüzük ve biraz para buluyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.carready.o1': "Amirine verirsin.", // nieuw, nalezen
+    'c.carready.o2': "Torpido gözüne koyarsın.", // nieuw, nalezen
+    'c.carready.o3': "Parayı alırsın: bahşiş sayılır.", // nieuw, nalezen
+    'c.carready.w': "Müşteri onları arayabilir. Amirin müşteriye haber verir ve kimse senin aldığını söyleyemez.", // nieuw, nalezen
+    'l.ebike': "Bisikletler ve elektrikli bisikletler", // nieuw, nalezen
+    'w.ebike': "elektrikli bisiklet (motoru ve bataryası olan bisiklet)", // nieuw, nalezen
+    'w.ketting': "zincir (bisikletin)", // nieuw, nalezen
+    'w.binnenband': "iç lastik (dış lastiğin içindeki havalı lastik halka)", // nieuw, nalezen
+    'w.plakken': "yamamak (lastikteki deliği kapatmak)", // nieuw, nalezen
+    'w.fietspomp': "bisiklet pompası", // nieuw, nalezen
+    'w.bandenlichter': "lastik sökme levyesi (lastiği janttan çıkarmak için)", // nieuw, nalezen
+    's.ebike.1': "Elektrikli bisiklette çalışmadan önce bataryayı çıkar.", // nieuw, nalezen
+    's.ebike.2': "İç lastikte bir delik var. Onu yamayacağım.", // nieuw, nalezen
+    's.ebike.3': "Zincir kuru. Biraz yağ sür.", // nieuw, nalezen
+    'c.ebike.q': "Bu lastiği yamayabilir misiniz?", // nieuw, nalezen
+    'c.ebike.a': "Evet. Önce şişiriyorum, sonra deliği arıyorum.", // nieuw, nalezen
+    'c.ebike': "Hasarlı batarya: ayrı koy", // nieuw, nalezen
+    'c.ebike.b': "Elektrikli bir bisiklette çalışmadan önce onu kapat ve bataryayı çıkar. Düşmüş, ıslanmış ya da çatlamış bir batarya ısınabilir ve yanmaya başlayabilir, saatler sonra bile. Onu şarj etme. Atölyenin bunun için ayırdığı güvenli yere koy ve amirine söyle. Bir bataryayı sadece o bisikletin şarj aletiyle şarj et. Ve biri pedalları çevirirken parmaklarını zincirden uzak tut. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.ebike.p': "Bu batarya düştü. Nereye koymam gerekiyor?", // nieuw, nalezen
+    'c.ebike.s': "Bir müşteri elektrikli bisiklet getiriyor. Batarya düşmüş ve çatlamış. Ne yaparsın?", // nieuw, nalezen
+    'c.ebike.o1': "Şarj etmez, amirine söylersin.", // nieuw, nalezen
+    'c.ebike.o2': "Hâlâ çalışıyor mu diye şarj edersin.", // nieuw, nalezen
+    'c.ebike.o3': "Diğerleriyle birlikte rafa koyarsın.", // nieuw, nalezen
+    'c.ebike.w': "Hasarlı bir batarya saatler sonra bile yanmaya başlayabilir. Amirin onun güvenle nerede durabileceğini bilir.", // nieuw, nalezen
   },
 };
 
