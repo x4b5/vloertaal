@@ -3,7 +3,18 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, describe, expect, it } from 'vitest';
 import { SituationExercise, TipCard, shortTip } from '../src/components/Exercises';
 import { WhyLine } from '../src/components/LessonPlayer';
-import { ADVICE_LINE, HOUSE_LINE } from '../src/content/adviceLine';
+import { ABUSE_LINE, ADVICE_LINE, HOUSE_LINE } from '../src/content/adviceLine';
+import { zlTaalTips } from '../src/content/regio/zuid-limburg';
+import { beTaalTips } from '../src/content/taalBe';
+import { workTips as workTipList } from '../src/content/workTips';
+import workEn from '../src/i18n/work/en.json';
+import { workNl } from '../src/i18n/coach/workTips';
+import bePl from '../src/i18n/be/pl';
+import beTr from '../src/i18n/be/tr';
+import regioPl from '../src/i18n/regio/pl';
+import regioTr from '../src/i18n/regio/tr';
+import workPl from '../src/i18n/work/pl';
+import workTr from '../src/i18n/work/tr';
 import { cultureTips } from '../src/content/culture';
 import { setRulesCountry } from '../src/content/rulesCourse';
 import { setBeTaal } from '../src/content/taalBe/live';
@@ -16,7 +27,7 @@ import en from '../src/i18n/culture/en.json';
 import dutch from '../src/i18n/nl';
 import { RULES_ONLY } from '../src/lib/coachDutch';
 import { sentences } from '../src/lib/dutch';
-import { splitClosing, tipBody } from '../src/lib/tipText';
+import { BE_ABUSE_LINE, BE_ADVICE_LINE, splitClosing, tipBody } from '../src/lib/tipText';
 
 /**
  * The tips in Dutch for the coach who reads along (the "NL" button in a lesson; src/i18n/coach).
@@ -144,5 +155,96 @@ describe('the tips in Dutch, for the coach', () => {
     expect(splitClosing(tipBody(tip, ar), ar).closing?.nl).toBeUndefined();
     expect(renderToStaticMarkup(createElement(TipCard, { ex: { kind: 'tip', tip, part: 'read' }, lang: ar, locked: false, onAnswer: noop }))).not.toContain('bi-nl');
     expect(renderToStaticMarkup(createElement(SituationExercise, { ex: { kind: 'situation', tip, options: [...tip.options] }, lang: ar, locked: true, onAnswer: noop }))).not.toContain('bi-nl');
+  });
+});
+
+/**
+ * The tips of the work topics and the sectors (src/i18n/work), of the Belgian course
+ * (src/content/taalBe) and of the regions (src/content/regio): the same rules as the first topics.
+ */
+describe('the tips of the work topics, the sectors, Belgium and the regions in Dutch, for the coach', () => {
+  const work = workEn.gloss as Record<string, string>;
+  const workTipIds = Object.keys(work).filter((k) => /^c\.[a-z0-9]+\.s$/.test(k)).map((k) => k.slice(0, -2));
+  const own: Record<string, string> = {};
+  for (const t of [...beTaalTips, ...zlTaalTips]) {
+    own[t.id] = t.title;
+    own[`${t.id}.b`] = t.body;
+    own[t.situation.id] = t.situation.en;
+    for (const o of t.options) own[o.id] = o.en;
+    own[t.why.id] = t.why.en;
+  }
+  const source2: Record<string, string> = { ...work, ...own };
+  const nlOf: Record<string, string> = { ...workNl };
+  const PARTS = ['', '.b', '.s', '.o1', '.o2', '.o3', '.w'];
+  const glossPl: Record<string, unknown> = { ...workPl.gloss, ...bePl.gloss, ...regioPl.gloss };
+  const glossTr: Record<string, unknown> = { ...workTr.gloss, ...beTr.gloss, ...regioTr.gloss };
+  /** The help language's text for `key` has `inner` word for word: Dutch speech, said the same in every language. */
+  const keptIn = (gloss: Record<string, unknown>, key: string, inner: string) =>
+    gloss[key] !== undefined && JSON.stringify(gloss[key]).includes(JSON.stringify(inner).slice(1, -1));
+  /** An answer that is all one quoted Dutch sentence, kept as it is in every language. */
+  const dutchAlready = (key: string) => {
+    const m = /\.o[123]$/.test(key) && /^"([^"]*)"$/.exec(source2[key] ?? '');
+    return Boolean(m && keptIn(glossPl, key, m[1]) && keptIn(glossTr, key, m[1]));
+  };
+
+  it('every tip has its title, text, situation, answers and why', () => {
+    expect(workTipIds.length).toBeGreaterThan(280);
+    for (const id of workTipIds) {
+      for (const part of PARTS) {
+        const key = id + part;
+        // An answer that is a Dutch sentence in every language has no line: it would say it twice.
+        if (dutchAlready(key)) expect(nlOf[key], key).toBeUndefined();
+        else expect(nlOf[key]?.trim(), key).toBeTruthy();
+      }
+    }
+    for (const t of [...beTaalTips, ...zlTaalTips]) {
+      for (const key of [t.id, `${t.id}.b`, t.situation.id, ...t.options.map((o) => o.id), t.why.id]) {
+        if (dutchAlready(key)) expect(nlOf[key], key).toBeUndefined();
+        else expect(nlOf[key]?.trim(), key).toBeTruthy();
+      }
+    }
+  });
+
+  it('has no text the English does not have, never a word, a sentence or a phrase, and no id twice', () => {
+    for (const key of Object.keys(nlOf)) {
+      expect(source2[key], key).toBeDefined();
+      expect(key, key).not.toMatch(/^(w|s|d)\.|\.(p|q|a)$/);
+      expect(cultureNl[key], key).toBeUndefined();
+    }
+  });
+
+  it('follows the English sentence for sentence, keeps every number and quoted Dutch phrase, ends with the same closing line', () => {
+    const ends: [string, string][] = [
+      [ADVICE_LINE, closingsNl['be.closing.advice.nl']],
+      [ABUSE_LINE, closingsNl['be.closing.abuse.nl']],
+      [HOUSE_LINE, 'Regels verschillen per bedrijf: vraag je leidinggevende welke regels er op jouw werk gelden.'],
+      [BE_ADVICE_LINE, closingsNl['be.closing.advice']],
+      [BE_ABUSE_LINE, closingsNl['be.closing.abuse']],
+    ];
+    for (const [key, nl] of Object.entries(nlOf)) {
+      const text = source2[key];
+      if (/\.(b|s|w)$/.test(key)) expect(sentences(nl).length, `${key}: ${nl}`).toBe(sentences(text).length);
+      // A decimal point in English is a decimal comma in Dutch (5.5 → 5,5).
+      for (const n of text.match(/\d+(?:[:.,]\d+)*/g) ?? []) expect(nl.includes(n) || nl.includes(n.replace(/(\d)\.(\d)/g, '$1,$2')), `${key}: ${n}`).toBe(true);
+      // A quote that stays Dutch in the help languages too (Polish and Turkish keep it as it is) is
+      // Dutch speech: it stays the same. English speech in a situation is translated, as any text.
+      for (const quote of text.match(/"[A-Z][^"]*[.?!]"/g) ?? []) {
+        const inner = quote.slice(1, -1);
+        if (keptIn(glossPl, key, inner) && keptIn(glossTr, key, inner)) expect(nl, `${key}: ${quote}`).toContain(quote);
+      }
+      for (const [en, d] of ends) expect(nl.endsWith(d), key).toBe(text.endsWith(en));
+    }
+  });
+
+  it('the toolbox meeting: the situation and its answers in Dutch under the Turkish', () => {
+    registerCoachDutch(dutch, RULES_ONLY, coachTips);
+    const tr = getHelpLanguage('tr');
+    const tip = workTipList.find((t) => t.id === 'c.tools')!;
+    const html = renderToStaticMarkup(createElement(SituationExercise, { ex: { kind: 'situation', tip, options: [...tip.options] }, lang: tr, locked: true, onAnswer: noop }));
+    expect(html).toContain('class="bi-nl" lang="nl" dir="ltr">Wat doe je?<');
+    for (const id of [tip.situation.id, ...tip.options.map((o) => o.id)]) {
+      const nl = coachTips[id].replace(/\s*Wat doe je\?$/, '');
+      expect(html, id).toContain(nl);
+    }
   });
 });

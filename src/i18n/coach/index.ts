@@ -1,10 +1,11 @@
 import { closingsNl } from './closings';
 import { basisNl } from './basis';
+import { workNl } from './workTips';
 
 /**
  * The tips in Dutch for the coach's line, by gloss id: one file, fetched with the Dutch screen
- * texts the first time the "NL" button is on (src/lib/coachDutch.ts loadCoachDutch). So far the
- * tips of the first topics; the work topics and the sectors follow.
+ * texts the first time the "NL" button is on (src/lib/coachDutch.ts loadCoachDutch): the tips of
+ * the first topics, of the work topics and the sectors, of the Belgian course and of the regions.
  */
-const coachTips: Readonly<Record<string, string>> = { ...closingsNl, ...basisNl };
+const coachTips: Readonly<Record<string, string>> = { ...closingsNl, ...basisNl, ...workNl };
 export default coachTips;
