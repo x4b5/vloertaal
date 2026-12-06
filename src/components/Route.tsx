@@ -5,7 +5,7 @@ import { COMMUNICATION_LESSONS } from '../content/communication';
 import { lessonNlOnly, unitNlOnly } from '../content/taalBe';
 import { Character } from './Characters';
 import { unitIcon } from '../content/unitIcons';
-import { coursePlan, unitSector, type SectorId } from '../content/sectors';
+import { coursePlan, sectorGroupOf, sectorGroups, unitSector, type SectorId } from '../content/sectors';
 import type { Unit } from '../content/types';
 import { fillCount, gloss, said, saidLang, ui, uiCount, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
@@ -34,7 +34,7 @@ import { lessonMinutes } from '../lib/lessonTime';
 import { speakingOn } from '../lib/speaking';
 import { PocketIcon } from './Offline';
 import { countedUnits, planGroups, type ThemeGroup } from '../content/themes';
-import { SectorBlockRow, ThemeHeadRow } from './Themes';
+import { DomainHeadRow, SectorBlockRow, ThemeHeadRow } from './Themes';
 import { loadTopicsOrder, saveTopicsOrder, type TopicsOrder } from '../lib/topicsOrder';
 import { SEARCH_MIN, searchKey, searchTopics } from '../lib/topicSearch';
 
@@ -524,9 +524,14 @@ export function AllTopics({ progress, lang, access = 'full', onBack, onOpen }: {
     return next;
   });
   /** A group's rows: its topics, or (split per sector) each sector's row with its topics when open. */
+  // Above the first sector of each domain its heading ("Bouw en techniek"; the blocks come in the
+  // order of the sector choice, so a domain's sectors are together).
   const groupRows = (group: ThemeGroup) => group.blocks
-    ? group.blocks.map((b) => (
+    ? group.blocks.map((b, i) => (
       <Fragment key={b.sector}>
+        {(i === 0 || sectorGroupOf(group.blocks![i - 1].sector) !== sectorGroupOf(b.sector)) && (
+          <DomainHeadRow domain={sectorGroups.find((g) => g.id === sectorGroupOf(b.sector))!} lang={lang} />
+        )}
         <SectorBlockRow block={b} lang={lang} completed={completed} open={openSectors.has(b.sector)} onToggle={() => toggleSector(b.sector)} />
         {openSectors.has(b.sector) && (
           <li className="sector-topics" id={`sector-${b.sector}`}>

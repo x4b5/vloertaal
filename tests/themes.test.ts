@@ -8,7 +8,7 @@ import { registerRulesCourse } from '../src/content/courses';
 import { units } from '../src/content/curriculum';
 import { rulesUnits, sectorRulesUnits } from '../src/content/regels';
 import { toCourseUnits } from '../src/content/regels/course';
-import { coursePlan, sectors, type SectorChoice } from '../src/content/sectors';
+import { coursePlan, sectorGroups, sectors, type SectorChoice } from '../src/content/sectors';
 import { EMPTY_ON_PURPOSE, groupByTheme, planGroups, SECTOR_ORDER, sectorBlocks, THEME_UNITS, THEMES, themeOf, type ThemeId } from '../src/content/themes';
 import { RULES_STUB } from '../src/dev/rulesStub';
 import { getHelpLanguage, helpLanguageSources, registerPack } from '../src/i18n/all';
@@ -218,6 +218,17 @@ describe('the screens show the themes as plain headers (never a button)', () => 
     expect(m).toContain('Twoja branża · Budownictwo');
     // The other sectors: a row each, Bouw itself not among them.
     expect([...m.matchAll(/data-sector="([^"]+)"/g)].map((x) => x[1])).toEqual(SECTOR_ORDER.filter((id) => id !== 'construction'));
+    // Above them the six domains of "Kies je sector" as plain headings (the owner's choice, 6 December
+    // 2026), each above its own sectors, never a button.
+    expect([...m.matchAll(/data-domain="([^"]+)"/g)].map((x) => x[1])).toEqual(sectorGroups.map((g) => g.id));
+    for (const li of m.match(/<li class="domain-head[\s\S]*?<\/li>/g) ?? []) expect(li).not.toMatch(/<(button|a)\b/);
+    expect(m).toContain('aria-label="Budownictwo i technika · Bouw en techniek"');
+    const order = [...m.matchAll(/data-(domain|sector)="([^"]+)"/g)].map((x) => x[2]);
+    for (const g of sectorGroups) {
+      const at = order.indexOf(g.id);
+      const mine = g.sectors.filter((id) => id !== 'construction');
+      expect(order.slice(at + 1, at + 1 + mine.length), g.id).toEqual(mine);
+    }
   });
 
   it('the home: no theme label above the block (the theme is in All topics; the home stays calm)', () => {

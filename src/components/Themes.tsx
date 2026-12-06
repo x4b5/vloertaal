@@ -2,7 +2,7 @@ import { WordPicture } from '../pictures';
 import { gloss, said, ui, uiCount, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import type { SectorBlock, Theme, ThemeGroup } from '../content/themes';
-import { sectors, type SectorId } from '../content/sectors';
+import { sectors, type SectorGroup, type SectorId } from '../content/sectors';
 import { SECTOR_PICTURES } from './Sector';
 import type { Unit } from '../content/types';
 import { unitDone } from '../lib/certificate';
@@ -135,6 +135,25 @@ export function SectorBlockRow({ block, lang, completed, open, onToggle }: {
           <ChevronDownIcon size={20} className="sector-chev" />
         </span>
       </button>
+    </li>
+  );
+}
+
+/**
+ * A domain's heading above its sectors (the six domains of "Kies je sector": "Bouw en techniek"
+ * above Bouw, Techniek and Garage; the owner's choice, 6 December 2026). A plain header like a
+ * theme's, never a button: it costs no tap, it only shows which sectors belong together.
+ */
+export function DomainHeadRow({ domain, lang }: { domain: SectorGroup; lang?: HelpLanguage }) {
+  const text = ui(domain.key, lang);
+  const rtl = lang?.dir === 'rtl';
+  return (
+    <li className="domain-head" data-domain={domain.id}>
+      <h3 className="domain-title" aria-label={dutchUi(lang) ? domain.nl : `${said(text)} · ${domain.nl}`} dir={rtl ? 'rtl' : undefined}>
+        <span className="domain-names" aria-hidden>
+          {dutchUi(lang) ? <span className="domain-nl" lang="nl">{domain.nl}</span> : <NlPair nlFirst nl={domain.nl} nlClass="domain-nl" dir={rtl ? 'ltr' : undefined} className="domain-help" text={text} />}
+        </span>
+      </h3>
     </li>
   );
 }
