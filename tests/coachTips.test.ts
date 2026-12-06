@@ -279,8 +279,9 @@ describe('the sayings and the chat reasons in Dutch, for the coach', () => {
     expect(chatWhyIds.length).toBeGreaterThan(300);
     for (const [key, en] of Object.entries(source)) {
       const all = /^"([^"]*)"$/.exec(en);
-      if (/\.o[123]$/.test(key) && all && dutchQuote(key, all[1])) expect(talkNl[key], key).toBeUndefined();
-      else expect(talkNl[key]?.trim(), key).toBeTruthy();
+      // In talk.ts, or in the file of a newer round (work6.ts): any file of src/i18n/coach.
+      if (/\.o[123]$/.test(key) && all && dutchQuote(key, all[1])) expect(coachTips[key], key).toBeUndefined();
+      else expect(coachTips[key]?.trim(), key).toBeTruthy();
     }
     for (const key of Object.keys(talkNl)) expect(source[key], key).toBeDefined();
   });
