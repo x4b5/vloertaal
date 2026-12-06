@@ -9,6 +9,10 @@ import { beTaalTips } from '../src/content/taalBe';
 import { workTips as workTipList } from '../src/content/workTips';
 import workEn from '../src/i18n/work/en.json';
 import { workNl } from '../src/i18n/coach/work';
+import bePl from '../src/i18n/be/pl';
+import beTr from '../src/i18n/be/tr';
+import regioPl from '../src/i18n/regio/pl';
+import regioTr from '../src/i18n/regio/tr';
 import workPl from '../src/i18n/work/pl';
 import workTr from '../src/i18n/work/tr';
 import { cultureTips } from '../src/content/culture';
@@ -172,17 +176,32 @@ describe('the tips of the work topics, the sectors, Belgium and the regions in D
   const source2: Record<string, string> = { ...work, ...own };
   const nlOf: Record<string, string> = { ...workNl };
   const PARTS = ['', '.b', '.s', '.o1', '.o2', '.o3', '.w'];
-  /** The help language's text for `key` has `inner` word for word (a Belgian or regional tip, not in these files: yes). */
-  const keptIn = (file: { gloss: Record<string, unknown> }, key: string, inner: string) => {
-    const t = file.gloss[key];
-    return t === undefined || JSON.stringify(t).includes(JSON.stringify(inner).slice(1, -1));
+  const glossPl: Record<string, unknown> = { ...workPl.gloss, ...bePl.gloss, ...regioPl.gloss };
+  const glossTr: Record<string, unknown> = { ...workTr.gloss, ...beTr.gloss, ...regioTr.gloss };
+  /** The help language's text for `key` has `inner` word for word: Dutch speech, said the same in every language. */
+  const keptIn = (gloss: Record<string, unknown>, key: string, inner: string) =>
+    gloss[key] !== undefined && JSON.stringify(gloss[key]).includes(JSON.stringify(inner).slice(1, -1));
+  /** An answer that is all one quoted Dutch sentence, kept as it is in every language. */
+  const dutchAlready = (key: string) => {
+    const m = /\.o[123]$/.test(key) && /^"([^"]*)"$/.exec(source2[key] ?? '');
+    return Boolean(m && keptIn(glossPl, key, m[1]) && keptIn(glossTr, key, m[1]));
   };
 
   it('every tip has its title, text, situation, answers and why', () => {
     expect(workTipIds.length).toBeGreaterThan(280);
-    for (const id of workTipIds) for (const part of PARTS) expect(nlOf[id + part]?.trim(), id + part).toBeTruthy();
+    for (const id of workTipIds) {
+      for (const part of PARTS) {
+        const key = id + part;
+        // An answer that is a Dutch sentence in every language has no line: it would say it twice.
+        if (dutchAlready(key)) expect(nlOf[key], key).toBeUndefined();
+        else expect(nlOf[key]?.trim(), key).toBeTruthy();
+      }
+    }
     for (const t of [...beTaalTips, ...zlTaalTips]) {
-      for (const key of [t.id, `${t.id}.b`, t.situation.id, ...t.options.map((o) => o.id), t.why.id]) expect(nlOf[key]?.trim(), key).toBeTruthy();
+      for (const key of [t.id, `${t.id}.b`, t.situation.id, ...t.options.map((o) => o.id), t.why.id]) {
+        if (dutchAlready(key)) expect(nlOf[key], key).toBeUndefined();
+        else expect(nlOf[key]?.trim(), key).toBeTruthy();
+      }
     }
   });
 
@@ -205,12 +224,13 @@ describe('the tips of the work topics, the sectors, Belgium and the regions in D
     for (const [key, nl] of Object.entries(nlOf)) {
       const text = source2[key];
       if (/\.(b|s|w)$/.test(key)) expect(sentences(nl).length, `${key}: ${nl}`).toBe(sentences(text).length);
-      for (const n of text.match(/\d+(?:[:.,]\d+)*/g) ?? []) expect(nl, `${key}: ${n}`).toContain(n);
+      // A decimal point in English is a decimal comma in Dutch (5.5 → 5,5).
+      for (const n of text.match(/\d+(?:[:.,]\d+)*/g) ?? []) expect(nl.includes(n) || nl.includes(n.replace(/(\d)\.(\d)/g, '$1,$2')), `${key}: ${n}`).toBe(true);
       // A quote that stays Dutch in the help languages too (Polish and Turkish keep it as it is) is
       // Dutch speech: it stays the same. English speech in a situation is translated, as any text.
       for (const quote of text.match(/"[A-Z][^"]*[.?!]"/g) ?? []) {
         const inner = quote.slice(1, -1);
-        if (keptIn(workPl, key, inner) && keptIn(workTr, key, inner)) expect(nl, `${key}: ${quote}`).toContain(quote);
+        if (keptIn(glossPl, key, inner) && keptIn(glossTr, key, inner)) expect(nl, `${key}: ${quote}`).toContain(quote);
       }
       for (const [en, d] of ends) expect(nl.endsWith(d), key).toBe(text.endsWith(en));
     }
