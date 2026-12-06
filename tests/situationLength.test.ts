@@ -33,7 +33,9 @@ const SHORT = ['c.translate', 'c.harvest', 'c.shelves', 'c.garage', 'c.illness',
   'c.patrol', 'c.access', 'c.cameras', 'c.report', 'c.evacuation', 'c.firstaid', 'c.shoplifting', 'c.aggression',
   'c.hygienelock', 'c.allergens', 'c.coldroom', 'c.foreignbody', 'c.cutting', 'c.labels', 'c.linecleaning', 'c.haccp',
   'c.binlorry', 'c.reversing', 'c.wastesorting', 'c.wastesafety', 'c.yard', 'c.hazardous', 'c.baler', 'c.shovel',
-  'c.nappies', 'c.mealtime', 'c.naptime', 'c.playtime', 'c.pickup', 'c.childsafety', 'c.sickchild', 'c.grouprules'];
+  'c.nappies', 'c.mealtime', 'c.naptime', 'c.playtime', 'c.pickup', 'c.childsafety', 'c.sickchild', 'c.grouprules',
+  // The third own units of Techniek and Garage (6 December 2026): short from the start.
+  'c.housecall', 'c.boiler', 'c.solar', 'c.roof', 'c.evcar', 'c.apk', 'c.carready', 'c.ebike'];
 const SITUATION_MAX = 18; // words, without the question at the end
 const ANSWER_MAX = 10;
 const SCREEN_MAX = 42; // the situation and its three answers together

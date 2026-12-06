@@ -82,6 +82,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -167,6 +169,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -252,6 +256,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -337,6 +343,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -422,6 +430,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -507,6 +517,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -592,6 +604,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -606,6 +620,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.emergency",
   "u.garage",
   "u.carservice",
+  "u.evbike",
   "u.data",
   "u.time",
   "u.sounds",
@@ -677,6 +692,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
 ]
 `;
 
@@ -762,6 +778,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -847,6 +865,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -932,6 +952,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -1017,6 +1039,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -1102,6 +1126,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -1187,6 +1213,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -1272,6 +1300,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.process",
   "u.livestock",
   "u.animalcare",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -1357,6 +1387,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -1442,6 +1474,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -1456,6 +1490,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.emergency",
   "u.tech",
   "u.install",
+  "u.homeinstall",
   "u.data",
   "u.time",
   "u.sounds",
@@ -1527,6 +1562,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.evbike",
 ]
 `;
 
@@ -1612,6 +1648,8 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;
 
@@ -1697,5 +1735,7 @@ exports[`the Dutch course ('taal') is exactly as before > snapshots routeOrder f
   "u.animalcare",
   "u.hotel",
   "u.recreation",
+  "u.homeinstall",
+  "u.evbike",
 ]
 `;

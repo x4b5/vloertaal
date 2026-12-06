@@ -360,6 +360,16 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan zeggen dat het waarschuwingslampje brandt.', 'A1', 'spreken', 'I can say that the warning light is on.'],
     ['Ik kan vragen hoeveel olie erin moet.', 'A1', 'gesprekken', 'I can ask how much oil must go in.'],
   ]),
+  // Bij de klant: verwarming en zonnepanelen and Elektrisch, APK en de fiets (6 December 2026): two
+  // lines each; the translations follow with those of their lessons (src/content/translationPending.ts).
+  onderwerp('u.homeinstall', 'Bij de klant: verwarming en zonnepanelen', [
+    ['Ik kan een klant uitleggen wat ik ga doen.', 'A1', 'gesprekken', 'I can explain to a customer what I am going to do.'],
+    ['Ik kan zeggen dat de waterdruk te laag is.', 'A1', 'spreken', 'I can say that the water pressure is too low.'],
+  ]),
+  onderwerp('u.evbike', 'Elektrisch, APK en de fiets', [
+    ['Ik kan zeggen dat ik niet bevoegd ben.', 'A1', 'spreken', 'I can say that I am not authorised.'],
+    ['Ik kan vragen of een auto is goedgekeurd.', 'A1', 'gesprekken', 'I can ask if a car has passed the MOT.'],
+  ]),
   // Maaien en snoeien (23 November 2026, the new sector Groen): two lines.
   onderwerp('u.mowing', 'Maaien en snoeien', [
     ['Ik kan zeggen dat het gras te nat is.', 'A1', 'spreken', 'I can say that the grass is too wet.'],

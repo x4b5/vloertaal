@@ -231,6 +231,11 @@ const SEAMS: [whole: string, at: number | number[]][] = [
   ['nachtdienst', 5],
   ['goedemiddag', 5],
   ['goedenavond', 6],
+  // Bij de klant: verwarming en zonnepanelen and Elektrisch, APK en de fiets (6 December 2026).
+  ['waarschuwingsbord', 13],
+  ['isolatiehandschoenen', [8, 12]],
+  ['kilometerstand', 9],
+  ['beschermhoezen', 8],
 ];
 
 export const SHY = '\u00ad';

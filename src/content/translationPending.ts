@@ -20,9 +20,13 @@ import { workUnits } from './work';
  * the four lessons of "Klanten helpen" (4 December 2026; translated the same day). And the eight
  * lessons of the sector Dieren, u.livestock and u.animalcare (4 December 2026; translated the same day).
  * And the eight lessons of the sector Hotel en recreatie, u.hotel and u.recreation (4 December 2026;
- * translated the same day).
+ * translated the same day). Pending now: the eight lessons of the third own units of Techniek and
+ * Garage, u.homeinstall and u.evbike (6 December 2026); their English is in src/i18n/work/en.json.
  */
-export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
+export const TRANSLATION_PENDING_LESSONS: readonly string[] = [
+  // The third own units of Techniek and Garage (u.homeinstall and u.evbike, 6 December 2026).
+  'housecall', 'boiler', 'solar', 'roof', 'evcar', 'apk', 'carready', 'ebike',
+];
 
 /**
  * The words of the pending lessons of curriculum.ts ("Tijd en rooster", "Als het misgaat"): the
@@ -39,7 +43,7 @@ const PENDING_CURRICULUM_WORDS: readonly string[] = [];
 const PENDING_KJN: readonly string[] = [];
 
 /** Units whose title waits for its translations too. */
-const PENDING_UNITS: readonly string[] = [];
+const PENDING_UNITS: readonly string[] = ['u.homeinstall', 'u.evbike'];
 
 const pendingIds = new Set<string>([...PENDING_UNITS, ...PENDING_CURRICULUM_WORDS, ...PENDING_KJN]);
 for (const l of workUnits.flatMap((u) => u.lessons)) {

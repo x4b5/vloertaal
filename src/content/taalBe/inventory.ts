@@ -464,6 +464,24 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.brakes': L('A', 'A', 'nakijken: het remblok ("de remblok"), de remklauw, de achterlamp ("het achterlicht")'),
     'l.diagnosis': L('A', 'A', 'nakijken: de werkorder ("de werkfiche"), de kentekenplaat ("de nummerplaat"; in België wit met rode letters)'),
   } },
+  // Bij de klant: verwarming en zonnepanelen (6 December 2026): how the work is done, the same in
+  // Belgium; the tips name no rule, right, amount or Dutch body. Flemish words to check.
+  'u.homeinstall': { kind: 'A', lessons: {
+    'l.housecall': L('A', 'A', 'nakijken: de bedrijfspas ("de badge"), de afdekfolie ("het afdekzeil"), de kruipruimte ("de kruipkelder")'),
+    'l.boiler': L('A', 'A', 'nakijken: de cv-ketel ("de verwarmingsketel", "de chaudière"), ontluchten, de waterdruk'),
+    'l.solar': L('A', 'A', 'nakijken: de omvormer, de ventilatiebox ("het ventilatiesysteem", "systeem D"), de zolder'),
+    'l.roof': L('A', 'A', 'nakijken: de dakgoot ("de goot"), het ankerpunt, het harnas ("het valharnas")'),
+  } },
+  // Elektrisch, APK en de fiets (6 December 2026): how the work is done is the same in Belgium, but
+  // the MOT is not: in Belgium it is "de autokeuring" (de technische keuring) at a keuringsstation,
+  // not "de APK" at the garage. Kind A for now (the tips name no Dutch body or law); l.apk is to
+  // check (B?). Flemish words to check.
+  'u.evbike': { kind: 'A', lessons: {
+    'l.evcar': L('A', 'A', 'nakijken: de laadpaal, de laadkabel, de hybride auto ("de hybride wagen")'),
+    'l.apk': L('A', 'A', 'nakijken: de APK (in België "de autokeuring", "de technische keuring", in een keuringsstation), de keurmeester ("de keurder"), het knipperlicht ("de pinker")'),
+    'l.carready': L('A', 'A', 'nakijken: de wasstraat ("de carwash"), de kilometerstand, de sleutelkast'),
+    'l.ebike': L('A', 'A', 'nakijken: de e-bike ("de elektrische fiets"), de binnenband, plakken'),
+  } },
   // Maaien en snoeien and Planten, onkruid en de straat (Groen, 23 November 2026): how the work is
   // done, the same in Belgium. The tips name no rule, right, amount or Dutch body. Flemish words to check.
   'u.mowing': { kind: 'A', lessons: {
