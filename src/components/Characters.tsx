@@ -129,8 +129,8 @@ const RIG_WIDTH = RIG_VARIANT === 'A' ? 0.84 : 0.76;
  * 0.84) and the shoulder joints up into the shoulder caps (y 108.5 -> 104.5), so an arm hangs from
  * the shoulder instead of growing out of the side of the chest.
  */
-const RIG_JX = RIG_VARIANT === 'A' ? 32 : RIG_VARIANT === 'B' ? 28 : 26;
-const RIG_SHOULDERS: [[number, number], [number, number]] = [[60 - RIG_JX, 104], [60 + RIG_JX, 104]];
+const RIG_JX = RIG_VARIANT === 'A' ? 32 : RIG_VARIANT === 'B' ? 28 : 22.5;
+const RIG_SHOULDERS: [[number, number], [number, number]] = [[60 - RIG_JX, 103], [60 + RIG_JX, 103]];
 const ARM_W = RIG_VARIANT === 'A' ? 1 : 0.86;
 
 const LOOKS: Record<CharacterId, Look> = {
@@ -754,7 +754,7 @@ export function Character({ who, mood = 'idle', talking: talkingProp, size = 120
                           so they are cut to a chest that narrows a little to the waist; the rig's
                           own arms hang over them. */}
                       <clipPath id={`${torsoClip}-flank`}>
-                        <path d="M0 0H120V97Q104 99 101.5 106L97 136H23L18.5 106Q16 99 0 97Z" />
+                        <path d="M0 0H120V92.6H76Q93 94 96.6 102.4L95.4 136H24.6L23.4 102.4Q27 94 44 92.6H0Z" />
                       </clipPath>
                       <g clipPath={`url(#${torsoClip}-flank)`}>{BUST_TORSO[who](torsoClip)}</g>
                     </>
