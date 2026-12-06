@@ -923,7 +923,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Можеш ли да покараш малко ричтрака?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Не, нямам право. Нямам обучение за това.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "Основи", // nieuw, nalezen
+    'u.basis': "(Повтори) основите", // nieuw, nalezen
     'l.pronouns': "аз, ти, ние, те", // nieuw, nalezen
     'w.ik': "аз", // nieuw, nalezen
     'w.jij': "ти (също: je)", // nieuw, nalezen

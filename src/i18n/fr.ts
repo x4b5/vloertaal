@@ -926,7 +926,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Tu peux conduire le chariot à mât rétractable un moment ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Non, je n’ai pas le droit. Je n’ai pas de formation pour ça.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "Les bases", // nieuw, nalezen
+    'u.basis': "(Révise) les bases", // nieuw, nalezen
     'l.pronouns': "je, tu, nous, ils", // nieuw, nalezen
     'w.ik': "je, moi", // nieuw, nalezen
     'w.jij': "tu, toi (aussi : je)", // nieuw, nalezen

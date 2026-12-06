@@ -924,7 +924,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': { m: "ንቑሩብ ብሪች ትራክ ክትዝውር ትኽእል ዶ?", f: "ንቑሩብ ብሪች ትራክ ክትዝውሪ ትኽእሊ ዶ?", x: "ንቑሩብ ብሪች ትራክ ክትዝውሩ ትኽእሉ ዶ?" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "ኣይፋል፡ ኣይፍቀደለይን እዩ። ስልጠና የብለይን።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "መሰረታት", // nieuw, nalezen
+    'u.basis': "(ምድጋም) መሰረታት", // nieuw, nalezen
     'l.pronouns': "ኣነ፡ ንስኻ፡ ንሕና፡ ንሳቶም", // nieuw, nalezen
     'w.ik': "ኣነ", // nieuw, nalezen
     'w.jij': "ንስኻ፡ ንስኺ (ከምኡ ውን: je)", // nieuw, nalezen

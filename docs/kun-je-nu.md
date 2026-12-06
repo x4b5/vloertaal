@@ -36,7 +36,7 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan vragen of iemand het opnieuw laat zien. | A1 · spreken |
 | Hulp vragen | Ik kan zeggen dat ik het niet begrijp. | A1 · gesprekken |
 |  | Ik kan vragen of iemand langzamer praat. | A1 · spreken |
-| Basis | Ik kan de getallen tot twintig verstaan en zeggen. | A1 · luisteren |
+| (Herhaal) de basis | Ik kan de getallen tot twintig verstaan en zeggen. | A1 · luisteren |
 |  | Ik kan zeggen wie ik ben en wat ik heb. | A1 · spreken |
 |  | Ik kan zeggen wat ik moet, mag en wil. | A1 · gesprekken |
 | Instructies | Ik kan een korte opdracht verstaan, zoals "Zet het neer". | A1 · luisteren |

@@ -71,7 +71,7 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan vragen of iemand langzamer praat.', 'A1', 'spreken', 'I can ask someone to speak more slowly.'],
   ]),
   // "Basis" (5 December 2026): the small words and the numbers 1 to 20.
-  onderwerp('u.basis', 'Basis', [
+  onderwerp('u.basis', '(Herhaal) de basis', [
     ['Ik kan de getallen tot twintig verstaan en zeggen.', 'A1', 'luisteren', 'I can understand and say the numbers up to twenty.'],
     ['Ik kan zeggen wie ik ben en wat ik heb.', 'A1', 'spreken', 'I can say who I am and what I have.'],
     ['Ik kan zeggen wat ik moet, mag en wil.', 'A1', 'gesprekken', 'I can say what I must, may and want to do.'],

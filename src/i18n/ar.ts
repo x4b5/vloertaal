@@ -923,7 +923,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': { m: "هل تستطيع أن تقود رافعة reachtruck قليلاً؟", f: "هل تستطيعين أن تقودي رافعة reachtruck قليلاً؟", x: "هل من الممكن قيادة رافعة reachtruck قليلاً؟" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "لا، هذا غير مسموح لي. ليس عندي تدريب عليها.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "الأساسيات", // nieuw, nalezen
+    'u.basis': "(مراجعة) الأساسيات", // nieuw, nalezen
     'l.pronouns': "أنا، أنت، نحن، هم", // nieuw, nalezen
     'w.ik': "أنا", // nieuw, nalezen
     'w.jij': "أنتَ، أنتِ (أيضاً: je)", // nieuw, nalezen

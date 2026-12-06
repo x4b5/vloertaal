@@ -252,8 +252,9 @@ export const units: Unit[] = [
   // Belgium: the same Dutch (src/content/taalBe/inventory.ts).
   {
     id: 'u.basis',
-    title: 'The basics',
-    titleNl: 'Basis',
+    // "(Herhaal)": for many learners these words are easy, but repeating them is never wasted (the owner, 6 December 2026).
+    title: '(Repeat) the basics',
+    titleNl: '(Herhaal) de basis',
     emoji: '🧱',
     color: '#5b6abf',
     lessons: [

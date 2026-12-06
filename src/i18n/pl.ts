@@ -926,7 +926,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Możesz na chwilę poprowadzić wózek wysokiego składowania?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Nie, nie wolno mi. Nie mam do tego szkolenia.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "Podstawy", // nieuw, nalezen
+    'u.basis': "(Powtórz) podstawy", // nieuw, nalezen
     'l.pronouns': "ja, ty, my, oni", // nieuw, nalezen
     'w.ik': "ja", // nieuw, nalezen
     'w.jij': "ty (też: je)", // nieuw, nalezen
