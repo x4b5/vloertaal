@@ -99,7 +99,7 @@ const A: ToetsItem[] = [
 
 /** Version B: the end ("eind"), after 4 weeks or 3 topics. Question k is the pair of A's question k. */
 const B: ToetsItem[] = [
-  L('s.hello.2', 's.arrive.1', 's.directions.2'), //            Goedemorgen, ik ben Ali.
+  L('s.hello.2', 's.arrive.1', 's.directions.2'), //            Goedemorgen, ik ben Amina.
   L('s.arrive.3', 's.people.3', 's.people.1'), //               Wie is mijn buddy vandaag?
   L('s.shift.3', 's.danger.2', 's.things.3'), //                Sorry, ik ben te laat.
   L('s.sick.2', 's.directions.1', 's.gear.3'), //               Ik heb pijn in mijn rug.

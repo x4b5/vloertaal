@@ -297,7 +297,7 @@ const t: CultureTranslation = {
     'w.reden': 'ምኽንያት',
     'w.overmorgen': 'ድሕሪ ጽባሕ',
     'w.inspreken': 'ናይ ድምጺ መልእኽቲ ምግዳፍ',
-    's.callin.1': 'ሰላም፡ Ali እየ።',
+    's.callin.1': 'ሰላም፡ Bram እየ።',
     's.callin.2': 'ድሕሪ ጽባሕ ክምለስ እየ ዝመስለኒ።',
     's.callin.3': 'ተመሊስኩም ክትድውሉለይ ትኽእሉ ዶ?',
     'c.callin.q': { m: 'መዓስ ኢኻ ትምለስ?', f: 'መዓስ ኢኺ ትምለሲ?', x: 'መዓስ ኢኹም ትምለሱ?' }, // x: nieuw, nalezen // nagelezen AI 28 nov

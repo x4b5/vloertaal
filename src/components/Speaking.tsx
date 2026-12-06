@@ -17,7 +17,7 @@ import { hasPicture } from '../lib/wordPicture';
 import { pictureCast, WordPicture } from '../pictures';
 import { Bi } from './Bi';
 import { NlPair } from './NlPair';
-import { castFor, Character, colleaguesOf, MeAvatar, tipCast, type CharacterId } from './Characters';
+import { castFor, Character, colleaguesOf, sentenceCast, MeAvatar, tipCast, type CharacterId } from './Characters';
 import { dropAsk } from '../lib/dropAsk';
 import { HelpSay } from './HelpSay';
 import { SituationText } from './SituationText';
@@ -178,7 +178,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   // or Bram's for a man); the colleague who asks is the one of that chat (ChatExercise). On the
   // sentence of "Probeer het vandaag" (`work`) the person in the situation is the tip's (as in its
   // "What do you do?"), and the sentence is "yours" too (the card plays it in your voice).
-  const who: CharacterId = asks ? learnerCharacter(lang?.gender) : (picture && pictureCast(picture.id)) || (isWord(item) ? 'bram' : castFor(item.id));
+  const who: CharacterId = asks ? learnerCharacter(lang?.gender) : (picture && pictureCast(picture.id)) || (isWord(item) ? 'bram' : sentenceCast(item));
   const voice = voiceFor(who);
   const them = turn ? castFor(turn.prompt.id, colleaguesOf(lang?.gender)) : work ? tipCast(work.tip, lang?.gender) : undefined;
   const themVoice = them ? voiceFor(them) : undefined;

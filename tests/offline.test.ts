@@ -10,6 +10,11 @@ const firstDay = units.find((u) => u.id === 'u.firstday')!;
 const elevenIndex = JSON.parse(readFileSync('public/audio-el/voices.json', 'utf8'));
 /** Lines of the first unit still to be recorded (the phone voice says them meanwhile); as in tests/g4b3Clips.test.ts. */
 const PENDING_RECORDING = new Set<string>([
+  // A colleague says their own name (6 December 2026): these four lines named someone else.
+  'Goedemorgen, ik ben Amina.',
+  'Mijn naam is Henk.',
+  'Ik ben Jada. Wie ben jij?',
+  'Hallo, met Bram.',
   // New lesson "De eerste dag: je weg vinden" (l.arrive, 18 October 2026):
   'de ingang',
   'de receptie',

@@ -17,7 +17,7 @@ import { tilesMatchLine } from '../lib/wordLight';
 import { Bi, CoachLine, HelpText, withTerms } from './Bi';
 import { InfoMore } from './InfoMore';
 import { NlPair } from './NlPair';
-import { CAST, castFor, Character, colleaguesOf, MeAvatar, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
+import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
 import { CheckIcon, ChevronDownIcon, CloseIcon, MouthIcon, SpeakerIcon } from './Icons';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
@@ -817,7 +817,7 @@ function PastLine({ nl, verb }: { nl: string; verb: readonly string[] }) {
  */
 export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'build'>) {
   // One voice per exercise: the speaker says the words and, when it is done, the whole sentence.
-  const who = castFor(ex.sentence.id);
+  const who = sentenceCast(ex.sentence);
   const pic = useMemo(() => sentencePicture(ex.sentence), [ex.sentence]);
   // Every right order (the sentence's own, then its `alt` ones): a tap that fits another order
   // goes on in that order, with that order's words offered from then on.
@@ -1331,7 +1331,7 @@ const SNAP_NL: Partial<Record<UiKey, string>> = {
  */
 export function SnapExercise({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'snap'>) {
   const { sentence, ask } = ex;
-  const them = snapColleague(sentence.id);
+  const them = snapColleague(sentence);
   const theirVoice = voiceFor(them);
   const myVoice = learnerVoice(lang?.gender);
   const [step, setStep] = useState<'heard' | 'ok' | 'asked'>(() => snapStepForTest ?? 'heard');

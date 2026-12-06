@@ -297,7 +297,7 @@ const t: CultureTranslation = {
     'w.reden': 'der Grund',
     'w.overmorgen': 'übermorgen',
     'w.inspreken': 'auf die Mailbox sprechen',
-    's.callin.1': 'Hallo, hier ist Ali.',
+    's.callin.1': 'Hallo, hier ist Bram.',
     's.callin.2': 'Ich glaube, ich komme übermorgen wieder.',
     's.callin.3': 'Können Sie mich zurückrufen?',
     'c.callin.q': 'Wann bist du wieder da?',

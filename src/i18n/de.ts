@@ -599,7 +599,7 @@ const lang: HelpLanguageSource = {
     'w.nee': 'nein',
     'w.totmorgen': 'bis morgen',
     's.hello.1': 'Hallo, ich bin neu.',
-    's.hello.2': 'Guten Morgen, ich bin Ali.',
+    's.hello.2': 'Guten Morgen, ich bin Amina.',
     's.hello.3': 'Danke, bis morgen!',
     'l.people': 'Menschen bei der Arbeit',
     'w.collega': 'der Kollege / die Kollegin',
@@ -608,7 +608,7 @@ const lang: HelpLanguageSource = {
     'w.werk': 'die Arbeit',
     'w.naam': 'der Name',
     'w.nieuw': 'neu',
-    's.people.1': 'Mein Name ist Sara.',
+    's.people.1': 'Mein Name ist Henk.',
     's.people.2': 'Wer ist der Chef?',
     's.people.3': 'Ich bin neu im Team.',
 
@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "du (auch: je)", // nieuw, nalezen
     'w.wij': "wir (auch: we)", // nieuw, nalezen
     'w.ze': "sie (mehrere; auch: sie, eine Frau)", // nieuw, nalezen
-    's.pronouns.1': "Ich bin Sara. Wer bist du?", // nieuw, nalezen
+    's.pronouns.1': "Ich bin Jada. Wer bist du?", // nieuw, nalezen
     's.pronouns.2': "Wir sind Kollegen.", // nieuw, nalezen
     's.pronouns.3': "Sie helfen mir.", // nieuw, nalezen
     'c.pronouns.q': "Sind sie neu?", // nieuw, nalezen

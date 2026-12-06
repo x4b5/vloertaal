@@ -599,7 +599,7 @@ const lang: HelpLanguageSource = {
     'w.nee': "maya", // nieuw, nalezen // nagelezen AI 28 nov
     'w.totmorgen': "berri ayaan is aragnaa", // nieuw, nalezen // nagelezen AI 28 nov
     's.hello.1': "Salaan, waxaan ahay qof cusub.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.hello.2': "Subax wanaagsan, waxaan ahay Ali.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.hello.2': "Subax wanaagsan, waxaan ahay Amina.", // nieuw, nalezen // nagelezen AI 28 nov
     's.hello.3': "Mahadsanid, berri ayaan is aragnaa!", // nieuw, nalezen // nagelezen AI 28 nov
     'l.people': "Dadka shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     'w.collega': "saaxiibka shaqada", // nieuw, nalezen // nagelezen AI 28 nov
@@ -608,7 +608,7 @@ const lang: HelpLanguageSource = {
     'w.werk': "shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     'w.naam': "magaca", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nieuw': "cusub", // nieuw, nalezen // nagelezen AI 28 nov
-    's.people.1': "Magacaygu waa Sara.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.people.1': "Magacaygu waa Henk.", // nieuw, nalezen // nagelezen AI 28 nov
     's.people.2': "Yaa madaxa ah?", // nieuw, nalezen // nagelezen AI 28 nov
     's.people.3': "Waxaan ahay saaxiib shaqo oo cusub.", // nieuw, nalezen // nagelezen AI 28 nov
 
@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "adiga (sidoo kale: je)", // nieuw, nalezen
     'w.wij': "annaga (sidoo kale: we)", // nieuw, nalezen
     'w.ze': "iyaga (sidoo kale: iyada)", // nieuw, nalezen
-    's.pronouns.1': "Waxaan ahay Sara. Adigu yaad tahay?", // nieuw, nalezen
+    's.pronouns.1': "Waxaan ahay Jada. Adigu yaad tahay?", // nieuw, nalezen
     's.pronouns.2': "Waxaan nahay saaxiibbo shaqo.", // nieuw, nalezen
     's.pronouns.3': "Iyagu way i caawiyaan.", // nieuw, nalezen
     'c.pronouns.q': "Ma cusub yihiin?", // nieuw, nalezen

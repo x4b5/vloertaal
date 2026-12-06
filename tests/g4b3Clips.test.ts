@@ -10,6 +10,11 @@ import { BRAM_HELLO, BRAM_VOICE } from '../src/lib/voices';
 
 /** Lines whose recording is still to be made (the owner re-records them); the device voice says them meanwhile. */
 const PENDING_RECORDING = new Set<string>([
+  // A colleague says their own name (6 December 2026): these four lines named someone else.
+  'Goedemorgen, ik ben Amina.',
+  'Mijn naam is Henk.',
+  'Ik ben Jada. Wie ben jij?',
+  'Hallo, met Bram.',
   // Add a changed or new line here until the next 'Record ElevenLabs voices' run.
   // The language critic of the whole course (5 December 2026): spelling and wording fixed.
   'De lamp linksvoor is kapot.',

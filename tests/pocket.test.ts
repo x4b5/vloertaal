@@ -61,6 +61,11 @@ describe('pocket card phrases', () => {
     const said = new Set(voices.flatMap((v) => Object.values(v.said)));
     // Changed text, recorded on the next "Record ElevenLabs voices" run (the phone voice says it meanwhile).
     const pending = new Set<string>([
+      // A colleague says their own name (6 December 2026): these four lines named someone else.
+      'Goedemorgen, ik ben Amina.',
+      'Mijn naam is Henk.',
+      'Ik ben Jada. Wie ben jij?',
+      'Hallo, met Bram.',
       // Add a new phrase here until the next 'Record ElevenLabs voices' run.
       'Kunt u langzamer praten?',
       'Ik ben het niet met je eens.',

@@ -599,7 +599,7 @@ const lang: HelpLanguageSource = {
     'w.nee': 'hayır',
     'w.totmorgen': 'yarın görüşürüz',
     's.hello.1': 'Merhaba, ben yeniyim.',
-    's.hello.2': 'Günaydın, ben Ali.',
+    's.hello.2': 'Günaydın, ben Amina.',
     's.hello.3': 'Teşekkür ederim, yarın görüşürüz!',
     'l.people': 'İş yerindeki insanlar',
     'w.collega': 'iş arkadaşı',
@@ -608,7 +608,7 @@ const lang: HelpLanguageSource = {
     'w.werk': 'iş',
     'w.naam': 'isim',
     'w.nieuw': 'yeni',
-    's.people.1': 'Benim adım Sara.',
+    's.people.1': 'Benim adım Henk.',
     's.people.2': 'Patron kim?',
     's.people.3': 'Ben yeni bir iş arkadaşıyım.',
 
@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "sen (ayrıca: je)", // nieuw, nalezen
     'w.wij': "biz (ayrıca: we)", // nieuw, nalezen
     'w.ze': "onlar (ayrıca: o, bir kadın)", // nieuw, nalezen
-    's.pronouns.1': "Ben Sara. Sen kimsin?", // nieuw, nalezen
+    's.pronouns.1': "Ben Jada. Sen kimsin?", // nieuw, nalezen
     's.pronouns.2': "Biz iş arkadaşıyız.", // nieuw, nalezen
     's.pronouns.3': "Onlar bana yardım ediyor.", // nieuw, nalezen
     'c.pronouns.q': "Onlar yeni mi?", // nieuw, nalezen

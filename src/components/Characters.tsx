@@ -942,13 +942,33 @@ export function colleaguesOf(gender?: Gender | null): CharacterId[] {
   return me === 'amina' ? ['bram', 'henk', 'jada'] : CAST.filter((c) => c !== me);
 }
 
+/** The four colleagues by the name they say themselves. */
+const CAST_NAMES: Record<string, CharacterId> = { Bram: 'bram', Amina: 'amina', Henk: 'henk', Jada: 'jada' };
+
+/**
+ * The colleague who gives their own name in a line ("Goedemorgen, ik ben Amina.", "Mijn naam is
+ * Henk.", "Ik heet Jada.", "Hallo, met Bram." on the phone): that line is always theirs, so nobody says another colleague's name as
+ * their own (the owner's request of 6 December 2026: "Gebruik de naam van het personage zelf").
+ * "Ik werk met Henk." names Henk but is not his: only "ik ben", "ik heet", "mijn naam is" and a greeting's "met" count.
+ */
+export function namedSpeaker(nl: string): CharacterId | undefined {
+  const m = /\b(?:[Ii]k ben|[Ii]k heet|[Mm]ijn naam is) (Bram|Amina|Henk|Jada)\b/.exec(nl) ?? /^\p{L}+, met (Bram|Amina|Henk|Jada)\b/u.exec(nl);
+  return m ? CAST_NAMES[m[1]] : undefined;
+}
+
+/** Who says a sentence (build, speaking, the test): the colleague it names (namedSpeaker), else a stable pick. */
+export function sentenceCast(s: { id: string; nl: string }): CharacterId {
+  return namedSpeaker(s.nl) ?? castFor(s.id);
+}
+
 /**
  * Who says the sentence of "Snap je het?" (Exercises.tsx SnapExercise): Henk or Jada, fixed per
  * sentence. Never the learner's own character, whatever the gender question says, so the step
- * builder and the lesson's sound know the voice without it (lessonLines.ts heardVoice).
+ * builder and the lesson's sound know the voice without it (lessonLines.ts heardVoice). A line
+ * with a colleague's own name is theirs (namedSpeaker), whoever that is.
  */
-export function snapColleague(sentenceId: string): CharacterId {
-  return castFor(sentenceId, ['henk', 'jada']);
+export function snapColleague(s: { id: string; nl: string }): CharacterId {
+  return namedSpeaker(s.nl) ?? castFor(s.id, ['henk', 'jada']);
 }
 
 /**

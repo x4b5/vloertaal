@@ -673,9 +673,9 @@ const lang: HelpLanguageSource = {
 
     // Sentences
     's.hello.1': 'سلام، من نو آمده‌ام.',
-    's.hello.2': 'صبح بخیر، من علی هستم.',
+    's.hello.2': 'صبح بخیر، من Amina هستم.',
     's.hello.3': 'تشکر، تا فردا!',
-    's.people.1': 'نام من سارا است.',
+    's.people.1': 'نام من Henk است.',
     's.people.2': 'آمر کیست؟',
     's.people.3': 'من یک همکار نو هستم.',
     's.understand.1': 'می‌توانید آن را دوباره بگویید؟',
@@ -929,7 +929,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "تو (همچنان: je)", // nieuw, nalezen
     'w.wij': "ما (همچنان: we)", // nieuw, nalezen
     'w.ze': "آن‌ها (همچنان: او، یک زن)", // nieuw, nalezen
-    's.pronouns.1': "من سارا هستم. تو کی هستی؟", // nieuw, nalezen
+    's.pronouns.1': "من Jada هستم. تو کی هستی؟", // nieuw, nalezen
     's.pronouns.2': "ما همکار هستیم.", // nieuw, nalezen
     's.pronouns.3': "آن‌ها با من کمک می‌کنند.", // nieuw, nalezen
     'c.pronouns.q': "آیا آن‌ها نو آمده‌اند؟", // nieuw, nalezen

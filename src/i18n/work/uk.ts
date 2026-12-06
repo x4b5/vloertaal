@@ -297,7 +297,7 @@ const t: CultureTranslation = {
     'w.reden': 'причина',
     'w.overmorgen': 'післязавтра',
     'w.inspreken': 'залишити голосове повідомлення',
-    's.callin.1': 'Добрий день, це Алі.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
+    's.callin.1': 'Добрий день, це Bram.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     's.callin.2': 'Думаю, я повернуся післязавтра.',
     's.callin.3': 'Можете мені передзвонити?',
     'c.callin.q': 'Коли ти повернешся?',

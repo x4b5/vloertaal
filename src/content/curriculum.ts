@@ -40,7 +40,7 @@ export const units: Unit[] = [
         ],
         sentences: [
           { id: 's.hello.1', nl: 'Hallo, ik ben nieuw.', en: 'Hello, I am new.' },
-          { id: 's.hello.2', nl: 'Goedemorgen, ik ben Ali.', en: 'Good morning, I am Ali.' },
+          { id: 's.hello.2', nl: 'Goedemorgen, ik ben Amina.', en: 'Good morning, I am Amina.' },
           { id: 's.hello.3', nl: 'Dank je wel, tot morgen!', en: 'Thank you, see you tomorrow!' },
         ],
         dialogues: [
@@ -62,7 +62,7 @@ export const units: Unit[] = [
           { id: 'w.nieuw', nl: 'nieuw', en: 'new', emoji: '🆕' },
         ],
         sentences: [
-          { id: 's.people.1', nl: 'Mijn naam is Sara.', en: 'My name is Sara.' },
+          { id: 's.people.1', nl: 'Mijn naam is Henk.', en: 'My name is Henk.' },
           { id: 's.people.2', nl: 'Wie is de baas?', en: 'Who is the boss?' },
           { id: 's.people.3', nl: 'Ik ben een nieuwe collega.', en: 'I am a new colleague.' },
         ],
@@ -268,7 +268,7 @@ export const units: Unit[] = [
           { id: 'w.ze', nl: 'ze', en: 'they (also: she)', emoji: '👫', picture: false },
         ],
         sentences: [
-          { id: 's.pronouns.1', nl: 'Ik ben Sara. Wie ben jij?', en: 'I am Sara. Who are you?' },
+          { id: 's.pronouns.1', nl: 'Ik ben Jada. Wie ben jij?', en: 'I am Jada. Who are you?' },
           { id: 's.pronouns.2', nl: 'Wij zijn collega’s.', en: 'We are colleagues.' },
           { id: 's.pronouns.3', nl: 'Ze helpen mij.', en: 'They help me.' },
         ],

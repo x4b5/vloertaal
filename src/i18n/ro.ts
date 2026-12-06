@@ -673,9 +673,9 @@ const lang: HelpLanguageSource = {
 
     // Sentences
     's.hello.1': { m: 'Salut, sunt nou.', f: 'Salut, sunt nouă.', x: 'Salut, sunt o persoană nouă aici.' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    's.hello.2': 'Bună dimineața, sunt Ali.',
+    's.hello.2': 'Bună dimineața, sunt Amina.',
     's.hello.3': 'Mulțumesc, pe mâine!',
-    's.people.1': 'Numele meu este Sara.',
+    's.people.1': 'Numele meu este Henk.',
     's.people.2': 'Cine este șeful?',
     's.people.3': { m: 'Sunt un coleg nou.', f: 'Sunt o colegă nouă.', x: 'Sunt o persoană nouă în echipă.' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     's.understand.1': 'Puteți repeta?',
@@ -929,7 +929,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "tu (și: je)", // nieuw, nalezen
     'w.wij': "noi (și: we)", // nieuw, nalezen
     'w.ze': "ei, ele (și: ea)", // nieuw, nalezen
-    's.pronouns.1': "Eu sunt Sara. Tu cine ești?", // nieuw, nalezen
+    's.pronouns.1': "Eu sunt Jada. Tu cine ești?", // nieuw, nalezen
     's.pronouns.2': "Suntem colegi.", // nieuw, nalezen
     's.pronouns.3': "Ei mă ajută.", // nieuw, nalezen
     'c.pronouns.q': "Sunt noi?", // nieuw, nalezen
