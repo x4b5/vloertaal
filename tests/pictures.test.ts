@@ -186,7 +186,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // Hotel en recreatie (4 December 2026): 4 more (395). "Veiligheid" at five lessons (5 December
     // 2026): 1 more, onveilig (396). "Basis" (5 December 2026; owner's choice, 5 December 2026,
     // after the didactics review): 13 more with no picture (409) and 1 more memory picture (veel: 17).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(409);
+    // "Ontvangst, bakken en vlees" (6 December 2026): vooraan, like achteraan (410).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(410);
     expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(17);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',

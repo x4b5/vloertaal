@@ -1,6 +1,6 @@
 import { closingsNl } from './closings';
 import { basisNl } from './basis';
-import { workNl } from './work';
+import { workNl } from './workTips';
 
 /**
  * The tips in Dutch for the coach's line, by gloss id: one file, fetched with the Dutch screen

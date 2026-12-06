@@ -8,7 +8,7 @@ import { zlTaalTips } from '../src/content/regio/zuid-limburg';
 import { beTaalTips } from '../src/content/taalBe';
 import { workTips as workTipList } from '../src/content/workTips';
 import workEn from '../src/i18n/work/en.json';
-import { workNl } from '../src/i18n/coach/work';
+import { workNl } from '../src/i18n/coach/workTips';
 import bePl from '../src/i18n/be/pl';
 import beTr from '../src/i18n/be/tr';
 import regioPl from '../src/i18n/regio/pl';
