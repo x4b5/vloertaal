@@ -354,7 +354,7 @@ export default {
       <rect x="54" y="98" width="66" height="8" rx="1" fill={PAL.wood} />
       <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
       {/* Jada, handing over her CV, her arm from the shoulder brings it */}
-      <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 50, y: 108, rotate: 10, scale: 0.62, elbow: [52, 130], move: { kind: 'turn', turn: -25, once: true }, hold: (
+      <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 50, y: 108, rotate: 10, scale: 0.62, elbow: [52, 130], move: { kind: 'turn', turn: -25, once: true }, keep: true, hold: (
         <CvSheet x={46} y={40} w={30} h={40} who="jada" rot={6} id="g10-sol-cv" />
       ) }]} />
     </g>

@@ -798,7 +798,7 @@ export default {
       />
       {/* The jumper, bunched round his neck and shoulders, comes down; her hand on its hem, her arm
           from the shoulder (6 December 2026) */}
-      <Bust who="amina" x={26} y={126} scale={0.46} expr="pleased" flip reach={[{ side: 'r', pose: 'hold', x: 38, y: 118, rotate: 20, scale: 0.5, elbow: [36, 136], hold: (
+      <Bust who="amina" x={26} y={126} scale={0.46} expr="pleased" flip reach={[{ side: 'r', pose: 'hold', x: 38, y: 118, rotate: 20, scale: 0.5, elbow: [36, 136], keep: true, hold: (
         <Move kind="from" dy={-22} once>
           <g transform="translate(0 20)">
             {/* The sleeves hanging down, still empty */}
