@@ -1,6 +1,6 @@
 import { allWords, beOnlyTaalLessons, taalCourseUnits, teachingLessons } from '../content/curriculum';
 import { isMixLesson } from '../content/review';
-import { taalBeActive } from '../content/taalBe';
+import { beTaalLoaded, taalBeActive } from '../content/taalBe';
 import { courseUnits } from '../content/courses';
 import { allRegionUnits, regionTaalLessons } from '../content/regio';
 import type { RuleStep } from '../content/regels/types';
@@ -48,12 +48,14 @@ export function addDays(day: string, n: number): string {
 
 // With the words of the regions' lessons (src/content/regio): they come back like any other word.
 // A region's file loads late (only for a learner of that region): rebuilt when one comes in.
-let wordIndex: { regions: number; byId: Map<string, Word> } | null = null;
+// So is the Belgian lessons' file (src/content/taalBe loadBeTaal).
+let wordIndex: { key: string; byId: Map<string, Word> } | null = null;
 function wordById(): Map<string, Word> {
   const regionLessons = regionTaalLessons();
-  if (wordIndex?.regions !== regionLessons.length) {
+  const key = `${regionLessons.length}:${beTaalLoaded()}`;
+  if (wordIndex?.key !== key) {
     // With the Belgian course's own words ("be.w.…", src/content/taalBe): their cards are found in either country.
-    wordIndex = { regions: regionLessons.length, byId: new Map([...allWords, ...beOnlyTaalLessons().filter((l) => !isMixLesson(l)).flatMap((l) => l.words), ...regionLessons.flatMap((l) => l.words)].map((w) => [w.id, w])) };
+    wordIndex = { key, byId: new Map([...allWords, ...beOnlyTaalLessons().filter((l) => !isMixLesson(l)).flatMap((l) => l.words), ...regionLessons.flatMap((l) => l.words)].map((w) => [w.id, w])) };
   }
   return wordIndex.byId;
 }
@@ -537,11 +539,12 @@ export const speakCardId = (sentenceId: string): string => SPEAK_PREFIX + senten
 export const isSpeakCard = (id: string): boolean => id.startsWith(SPEAK_PREFIX);
 
 // Every sentence of the language course (and of the regions' lessons) by id.
-let sentenceIndex: { regions: number; byId: Map<string, Sentence> } | null = null;
+let sentenceIndex: { key: string; byId: Map<string, Sentence> } | null = null;
 function sentenceById(): Map<string, Sentence> {
   const regionLessons = regionTaalLessons();
-  if (sentenceIndex?.regions !== regionLessons.length) {
-    sentenceIndex = { regions: regionLessons.length, byId: new Map([...teachingLessons, ...beOnlyTaalLessons().filter((l) => !isMixLesson(l)), ...regionLessons].flatMap((l) => l.sentences).map((s) => [s.id, s])) };
+  const key = `${regionLessons.length}:${beTaalLoaded()}`;
+  if (sentenceIndex?.key !== key) {
+    sentenceIndex = { key, byId: new Map([...teachingLessons, ...beOnlyTaalLessons().filter((l) => !isMixLesson(l)), ...regionLessons].flatMap((l) => l.sentences).map((s) => [s.id, s])) };
   }
   return sentenceIndex.byId;
 }

@@ -5,7 +5,7 @@ import { soundsUnit } from './sounds';
 import { addMixLessons, isMixLesson, mixLessonFor } from './review';
 import type { ChatLine, Dialogue, Lesson, Sentence, Unit, Word } from './types';
 import { rulesCourseUnits } from './rulesCourse';
-import { beTaalCourse, taalBeActive } from './taalBe';
+import { beTaalCourse, beTaalLoaded, taalBeActive } from './taalBe';
 import { allRegionUnits, regionTaalLessons } from './regio';
 import type { Track } from '../lib/track';
 
@@ -980,8 +980,12 @@ addMixLessons(units);
 /* ---- The course per country (docs/taal-belgie.md) ---- */
 
 let beCourse: Unit[] | null = null;
-/** The Belgian language course (src/content/taalBe): the Dutch one with the Belgian units and lines. */
+/**
+ * The Belgian language course (src/content/taalBe): the Dutch one with the Belgian units and lines.
+ * Until the Belgian lessons' own file is here (src/content/taalBe loadBeTaal), the Dutch one.
+ */
 export function beTaalUnits(): Unit[] {
+  if (!beTaalLoaded()) return units;
   return (beCourse ??= beTaalCourse(units));
 }
 
