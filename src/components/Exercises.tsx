@@ -563,15 +563,22 @@ function PictureFromDutch({ ex, lang, locked, onAnswer, verdict, run, misses }: 
   );
 }
 
+/** The coach's line under "Which one is …?" before the answer (the question itself would give the word away). */
+export const COACH_WHICH_WORD = 'Welk Nederlands woord betekent dit? Na het antwoord zie je het woord.';
+
 /** The meaning shown → pick the Dutch word (text cards). */
 function DutchFromMeaning({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'dutch'>) {
   const meaning = gloss(ex.word.id, ex.word.en, lang);
   const fill = (template: string | undefined, word: string | undefined) =>
     template && word ? template.replace('{word}', word) : undefined;
+  // For the coach who reads along ("NL" on, src/lib/coachDutch.ts): "Welke is “de stempas”?" names
+  // the answer, so before the answer the line only says what is asked; after it, the whole question.
+  const coach = ui('whichOneIs', lang).nl;
   const question: Bilingual = {
     en: ui('whichOneIs').en.replace('{word}', ex.word.en),
     help: fill(lang?.ui.whichOneIs, meaning.help),
     lang,
+    ...(coach ? { nl: locked ? coach.replace('{word}', ex.word.nl) : COACH_WHICH_WORD } : {}),
   };
   return (
     <div className="exercise">
@@ -1433,7 +1440,8 @@ export function SnapExercise({ ex, lang, locked, onAnswer, verdict, run, misses 
               <span className="choice-num" aria-hidden>{i + 1}</span>
               <span className="choice-text">
                 <span lang="nl" className="choice-nl">{a.nl}</span>
-                <Bi className="choice-gloss" text={a.text} />
+                {/* The Dutch is the answer itself, above: no second Dutch line for the coach. */}
+                <Bi className="choice-gloss" text={{ ...a.text, nl: undefined }} />
               </span>
             </button>
           ))}

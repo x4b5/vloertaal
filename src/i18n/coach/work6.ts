@@ -61,13 +61,4 @@ export const work6Nl: Readonly<Record<string, string>> = {
   'c.freezer.o2': 'Het opvegen met een doek.',
   'c.freezer.o3': 'Eraan ruiken om te weten wat het is.',
   'c.freezer.w': 'Je weet niet wat het is. Mensen met de opleiding en de juiste spullen ruimen het op.',
-  // The reasons after a chat answer of these lessons (as src/i18n/coach/talk.ts for the others).
-  'c.goodsin.a.why': 'De vraag gaat over een warme levering: nee, die gaat terug.',
-  'c.dough.a.why': 'Iemand wil een bakplaat pakken: nee, hij is heet, en waarom.',
-  'c.meat.a.why': 'De gehaktmolen zit vast: eerst uit, nooit je hand erin.',
-  'c.fifo.a.why': 'De vraag is welke doos eerst: de oudste, en waar die staat.',
-  'c.restock.a.why': 'De vraag gaat over gebruikte schoenen: niet terug op voorraad, en wie beslist.',
-  'c.stockcount.a.why': 'De vraag is hoeveel: het aantal, en het verschil met de lijst.',
-  'c.handscanner.a.why': 'De vraag is waarom de order openstaat: wat je oversloeg, en waarom.',
-  'c.freezer.a.why': 'Er lekt iets: niet aanraken, en meteen melden.',
 };

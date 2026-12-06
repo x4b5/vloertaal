@@ -9,6 +9,13 @@ import { beTaalTips } from '../src/content/taalBe';
 import { workTips as workTipList } from '../src/content/workTips';
 import workEn from '../src/i18n/work/en.json';
 import { workNl } from '../src/i18n/coach/sectorTips';
+import { talkNl } from '../src/i18n/coach/talk';
+import { chatWhy, chatWhyIds } from '../src/content/chatWhy';
+import { lessonSayings, sayingQuestion } from '../src/content/sayings';
+import sayingsPl from '../src/i18n/sayings/pl';
+import sayingsTr from '../src/i18n/sayings/tr';
+import learnPl from '../src/i18n/learn/pl';
+import learnTr from '../src/i18n/learn/tr';
 import bePl from '../src/i18n/be/pl';
 import beTr from '../src/i18n/be/tr';
 import regioPl from '../src/i18n/regio/pl';
@@ -224,8 +231,8 @@ describe('the tips of the work topics, the sectors, Belgium and the regions in D
     for (const [key, nl] of Object.entries(nlOf)) {
       const text = source2[key];
       if (/\.(b|s|w)$/.test(key)) expect(sentences(nl).length, `${key}: ${nl}`).toBe(sentences(text).length);
-      // A decimal point in English is a decimal comma in Dutch (5.5 → 5,5).
-      for (const n of text.match(/\d+(?:[:.,]\d+)*/g) ?? []) expect(nl.includes(n) || nl.includes(n.replace(/(\d)\.(\d)/g, '$1,$2')), `${key}: ${n}`).toBe(true);
+      // A decimal point in English is a decimal comma in Dutch (5.5 → 5,5), a thousands comma a point (1,000 → 1.000).
+      for (const n of text.match(/\d+(?:[:.,]\d+)*/g) ?? []) expect(nl.includes(n) || nl.includes(n.replace(/(\d)\.(\d)/g, '$1,$2')) || nl.includes(n.replace(/(\d),(\d{3})/g, '$1.$2')), `${key}: ${n}`).toBe(true);
       // A quote that stays Dutch in the help languages too (Polish and Turkish keep it as it is) is
       // Dutch speech: it stays the same. English speech in a situation is translated, as any text.
       for (const quote of text.match(/"[A-Z][^"]*[.?!]"/g) ?? []) {
@@ -246,5 +253,56 @@ describe('the tips of the work topics, the sectors, Belgium and the regions in D
       const nl = coachTips[id].replace(/\s*Wat doe je\?$/, '');
       expect(html, id).toContain(nl);
     }
+  });
+});
+
+/** The sayings' questions and meanings (src/content/sayings.ts) and the reasons after a chat answer (src/content/chatWhy.ts). */
+describe('the sayings and the chat reasons in Dutch, for the coach', () => {
+  const source: Record<string, string> = {};
+  for (const s of lessonSayings) {
+    source[`${s.id}.m`] = s.meaning;
+    source[`${s.id}.s`] = s.situation;
+    s.options.forEach((o, i) => { source[`${s.id}.o${i + 1}`] = o; });
+    source[`${s.id}.w`] = s.why;
+  }
+  for (const id of chatWhyIds) {
+    const r = chatWhy(id.replace(/\.why$/, ''));
+    if (r) source[r.id] = r.en;
+  }
+  const pl: Record<string, unknown> = { ...sayingsPl.gloss, ...learnPl.gloss };
+  const tr: Record<string, unknown> = { ...sayingsTr.gloss, ...learnTr.gloss };
+  const kept = (g: Record<string, unknown>, key: string, inner: string) =>
+    g[key] !== undefined && JSON.stringify(g[key]).includes(JSON.stringify(inner).slice(1, -1));
+  const dutchQuote = (key: string, inner: string) => kept(pl, key, inner) && kept(tr, key, inner);
+
+  it('every saying and every chat reason has its Dutch (an answer that is one Dutch sentence: none)', () => {
+    expect(chatWhyIds.length).toBeGreaterThan(300);
+    for (const [key, en] of Object.entries(source)) {
+      const all = /^"([^"]*)"$/.exec(en);
+      // In talk.ts, or in the file of a newer round (work6.ts): any file of src/i18n/coach.
+      if (/\.o[123]$/.test(key) && all && dutchQuote(key, all[1])) expect(coachTips[key], key).toBeUndefined();
+      else expect(coachTips[key]?.trim(), key).toBeTruthy();
+    }
+    for (const key of Object.keys(talkNl)) expect(source[key], key).toBeDefined();
+  });
+
+  it('follows the English sentence for sentence, keeps the numbers and the Dutch speech', () => {
+    for (const [key, nl] of Object.entries(talkNl)) {
+      const text = source[key];
+      if (/\.(s|w|why)$/.test(key)) expect(sentences(nl).length, `${key}: ${nl}`).toBe(sentences(text).length);
+      for (const n of text.match(/\d+(?:[:.,]\d+)*/g) ?? []) expect(nl.includes(n) || nl.includes(n.replace(/(\d)\.(\d)/g, '$1,$2')) || nl.includes(n.replace(/(\d),(\d{3})/g, '$1.$2')), `${key}: ${n}`).toBe(true);
+      for (const quote of text.match(/"[A-Z][^"]*[.?!]"/g) ?? []) if (dutchQuote(key, quote.slice(1, -1))) expect(nl, `${key}: ${quote}`).toContain(quote);
+    }
+  });
+
+  it('a saying question: the situation without the quote a second time, and the answers, in Dutch', () => {
+    registerCoachDutch(dutch, RULES_ONLY, coachTips);
+    const tr = getHelpLanguage('tr');
+    const saying = lessonSayings.find((s) => s.id === 'zg.koning') ?? lessonSayings[0];
+    const tip = sayingQuestion(saying);
+    const html = renderToStaticMarkup(createElement(SituationExercise, { ex: { kind: 'situation', tip, options: [...tip.options] }, lang: tr, locked: true, onAnswer: noop }));
+    expect(html).toContain('class="bi-nl" lang="nl" dir="ltr">Wat klopt?<');
+    for (const o of tip.options) if (talkNl[o.id]) expect(html, o.id).toContain(`class="bi-nl" lang="nl" dir="ltr">${talkNl[o.id]}<`);
+    expect(html).toMatch(/class="bi-nl" lang="nl" dir="ltr">[^<]*…/);
   });
 });
