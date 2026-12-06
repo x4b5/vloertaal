@@ -7,7 +7,7 @@ import { isWord } from '../lib/speaking';
 import { learnerCharacter, learnerVoice, voiceFor, type VoiceRef } from '../lib/voices';
 import { hasPicture } from '../lib/wordPicture';
 import { pictureCast } from '../pictures';
-import { CAST, castFor, colleaguesOf, snapColleague, tipCast, wordCast, type CharacterId } from './Characters';
+import { CAST, castFor, sentenceCast, colleaguesOf, snapColleague, tipCast, wordCast, type CharacterId } from './Characters';
 import { findKlank } from '../content/klankMond';
 import { klankVoice, soundText } from './KlankCard';
 
@@ -52,7 +52,7 @@ export function exerciseLines(ex: Exercise, gender?: Gender): Line[] {
     case 'build': {
       // The sentence and its own words (each right tile says its word), by the sentence's speaker;
       // not the tiles that do not fit (only heard when the learner taps their speaker).
-      const voice = by(castFor(ex.sentence.id));
+      const voice = by(sentenceCast(ex.sentence));
       return [ex.sentence.nl, ...tokenize(ex.sentence.nl)].map((text) => ({ text, voice }));
     }
     case 'chat': {
@@ -78,12 +78,12 @@ export function exerciseLines(ex: Exercise, gender?: Gender): Line[] {
     }
     // "Snap je het?": the colleague's sentence (at the real pace, and slowly), and "Kunt u dat herhalen?" in your voice.
     case 'snap':
-      return [{ text: ex.sentence.nl, voice: by(snapColleague(ex.sentence.id)) }, { text: ex.ask.nl, voice: learnerVoice(gender) }];
+      return [{ text: ex.sentence.nl, voice: by(snapColleague(ex.sentence)) }, { text: ex.ask.nl, voice: learnerVoice(gender) }];
     case 'speak': {
       const { item, turn } = ex;
       if (turn) return [{ text: turn.prompt.nl, voice: by(castFor(turn.prompt.id, colleaguesOf(gender))) }, { text: item.nl, voice: by(learnerCharacter(gender)) }];
       const picture = isWord(item) ? (hasPicture(item) ? item : undefined) : sentencePicture(item);
-      const who = (picture && pictureCast(picture.id)) || (isWord(item) ? 'bram' : castFor(item.id));
+      const who = (picture && pictureCast(picture.id)) || (isWord(item) ? 'bram' : sentenceCast(item));
       return [{ text: item.nl, voice: by(who) }];
     }
   }
@@ -117,5 +117,5 @@ export function lessonLines(exercises: readonly Exercise[], gender?: Gender): Li
  * step in the learner's own.
  */
 export function heardVoice(ex: Exercise): VoiceRef | undefined {
-  return ex.kind === 'build' ? by(castFor(ex.sentence.id)) : ex.kind === 'snap' ? by(snapColleague(ex.sentence.id)) : undefined;
+  return ex.kind === 'build' ? by(sentenceCast(ex.sentence)) : ex.kind === 'snap' ? by(snapColleague(ex.sentence)) : undefined;
 }

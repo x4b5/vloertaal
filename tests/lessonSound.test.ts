@@ -113,14 +113,14 @@ async function lesson(id: string, seed = 7): Promise<Exercise[]> {
 describe('the lines a lesson plays (fetched ahead)', () => {
   it('has each exercise\'s Dutch in the voice it is said with, in the order of the lesson', async () => {
     const { voiceFor } = await import('../src/lib/voices');
-    const { castFor, wordCast } = await import('../src/components/Characters');
+    const { castFor, sentenceCast, wordCast } = await import('../src/components/Characters');
     const exercises = await lesson('l.hello');
     const all = lines.lessonLines(exercises);
     const has = (text: string, voice?: string | null) => all.some((l) => l.text === text.trim() && l.voice === voice);
     for (const ex of exercises) {
       if (ex.kind === 'intro' || ex.kind === 'listen' || ex.kind === 'type') expect(has(ex.word.nl), ex.word.id).toBe(true);
       if (ex.kind === 'meaning') expect(has(ex.word.nl, voiceFor(wordCast(ex.word.id, 'meaning'))), ex.word.id).toBe(true);
-      if (ex.kind === 'build') expect(has(ex.sentence.nl, voiceFor(castFor(ex.sentence.id))), ex.sentence.id).toBe(true);
+      if (ex.kind === 'build') expect(has(ex.sentence.nl, voiceFor(sentenceCast(ex.sentence))), ex.sentence.id).toBe(true);
       if (ex.kind === 'chat') expect(has(ex.dialogue.prompt.nl) || all.some((l) => l.text === ex.dialogue.prompt.nl.trim()), ex.dialogue.id).toBe(true);
     }
     // Once each, and the first exercise's line first.
@@ -149,11 +149,11 @@ describe('the lines a lesson plays (fetched ahead)', () => {
 
   it('knows the voice a step is heard in: a sentence by ear in its speaker\'s, a word in the learner\'s', async () => {
     const { voiceFor } = await import('../src/lib/voices');
-    const { castFor } = await import('../src/components/Characters');
+    const { sentenceCast } = await import('../src/components/Characters');
     const exercises = await lesson('l.hello');
     const build = exercises.find((e) => e.kind === 'build')!;
     const listen = exercises.find((e) => e.kind === 'listen')!;
-    expect(lines.heardVoice(build)).toBe(voiceFor(castFor((build as Extract<Exercise, { kind: 'build' }>).sentence.id)));
+    expect(lines.heardVoice(build)).toBe(voiceFor(sentenceCast((build as Extract<Exercise, { kind: 'build' }>).sentence)));
     expect(lines.heardVoice(listen)).toBeUndefined();
   });
 });

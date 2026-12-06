@@ -17,7 +17,7 @@ import { dutchUi } from '../lib/track';
 import { voiceFor } from '../lib/voices';
 import { WordPicture } from '../pictures';
 import { Bi } from './Bi';
-import { castFor } from './Characters';
+import { sentenceCast } from './Characters';
 import { ChromeBack } from './ChromeBack';
 import { type Answer, BuildExercise, ChatExercise, ChoiceGrid, TypeExercise } from './Exercises';
 import { HelpSay } from './HelpSay';
@@ -143,7 +143,7 @@ export function BarsGlyph({ size = 24 }: { size?: number }) {
 
 /** Hear a sentence (it is not shown), pick what it means. */
 function ListenQuestion({ q, lang, onAnswer }: { q: Extract<ToetsQuestion, { part: 'listen' }>; lang?: HelpLanguage; onAnswer: (a: Answer | null) => void }) {
-  const voice = voiceFor(castFor(q.sentence.id));
+  const voice = voiceFor(sentenceCast(q.sentence));
   useEffect(() => { autoSpeak(q.sentence.nl, false, 'nl', voice); }, [q.sentence.nl, voice]);
   return (
     <div className="exercise toets-listen">
