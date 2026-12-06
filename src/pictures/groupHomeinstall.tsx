@@ -1,7 +1,8 @@
 /**
  * Word pictures of "Bij de klant: verwarming en zonnepanelen" (u.homeinstall), the third own unit of
- * Techniek (6 December 2026): one file per word in ./homeinstall. Placeholders for now
- * (src/pictures/placeholder.tsx) until they are drawn in the house style.
+ * Techniek (6 December 2026): one file per word in ./homeinstall. Drawn in the house style
+ * (docs/tekenstijl.md) on 6 December 2026; the parts they share (./homeinstall/parts.tsx) keep the same
+ * drawing in every picture of the unit.
  */
 import deurbel from './homeinstall/deurbel';
 import bedrijfspas from './homeinstall/bedrijfspas';

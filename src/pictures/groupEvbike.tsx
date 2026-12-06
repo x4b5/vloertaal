@@ -1,7 +1,8 @@
 /**
  * Word pictures of "Elektrisch, APK en de fiets" (u.evbike), the third own unit of
- * Garage (6 December 2026): one file per word in ./evbike. Placeholders for now
- * (src/pictures/placeholder.tsx) until they are drawn in the house style.
+ * Garage (6 December 2026): one file per word in ./evbike. Drawn in the house style
+ * (docs/tekenstijl.md) on 6 December 2026; the parts they share (./evbike/parts.tsx) keep the same
+ * drawing in every picture of the unit.
  */
 import laadpaal from './evbike/laadpaal';
 import laadkabel from './evbike/laadkabel';

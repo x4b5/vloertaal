@@ -13,7 +13,7 @@ export default {
   'w.profielmeter': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The tyre */}
-      <circle cx="60" cy={CY} r={R + 3} fill={PAL.slateDark} />
+      <circle cx="60" cy={CY} r={R + 2} fill={PAL.steelDark} />
       <circle cx="60" cy={CY} r={R} fill={PAL.slate} />
       {/* The grooves */}
       {[24, 42, 60, 78, 96].map((x) => (
