@@ -325,9 +325,8 @@ export default {
       <path d="M22 28H48M22 37H42M22 46H52" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
       <circle cx={61} cy={36} r={7} fill="none" stroke={PAL.sky} strokeWidth="3" />
       {/* Teacher */}
-      <Bust who="henk" x={91.3} y={84} scale={0.42} expr="pleased" flip />
-      {/* His index finger points at the board (5 December 2026, pose "press") */}
-      <Hand pose="press" x={84} y={70} rotate={-62} scale={0.46} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
+      {/* His index finger points at the board (pose "press"), his arm from the shoulder (6 December 2026) */}
+      <Bust who="henk" x={91.3} y={84} scale={0.42} expr="pleased" flip reach={[{ side: 'l', pose: 'press', x: 64, y: 70, rotate: -52, scale: 0.44, mirror: true, elbow: [67, 85] }]} />
       {/* Learners from behind */}
       <path d="M10 120L11.5 108Q13 100.5 21 99.5H43Q51 100.5 52.5 108L54 120Z" fill={PAL.green} />
       <path d="M21 90C21 81 25.6 76 32 76C38.4 76 43 81 43 90C43 96 41.6 100 39.5 102.5H24.5C22.4 100 21 96 21 90Z" fill={PAL.purple} />
@@ -508,19 +507,18 @@ export default {
   // On the intro card it plays once and slowly (it happens once: she shows it once).
   'w.latenzien': () => (
     <g>
-      <Bust who="jada" x={32.5} y={122} scale={0.5} expr="pleased" />
       <Bust who="henk" x={87.5} y={122} scale={0.5} expr="thinking" flip />
-      <Move kind="from" dy={26} once>
-      <g transform="rotate(10 60 40)">
-        <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slateDark} transform="translate(2 3)" />
-        <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slate} />
-        <rect x={49.8} y={22} width={20.4} height={34} rx="2.4" fill={PAL.ice} />
-        <circle cx={65} cy={29.5} r={3.6} fill={PAL.yellow} />
-        <path d="M49.8 45Q55 35 61 42Q66 38 70.2 43V56H49.8Z" fill={PAL.green} />
-      </g>
-      {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers) */}
-      <Hand pose="hold" x={55} y={69.2} rotate={10} scale={0.62} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
-      </Move>
+      {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers);
+          her arm from the shoulder lifts it up (6 December 2026) */}
+      <Bust who="jada" x={32.5} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 55, y: 69.2, rotate: 10, scale: 0.62, elbow: [63, 98], move: { kind: 'turn', turn: 34, once: true }, hold: (
+        <g transform="rotate(10 60 40)">
+          <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slateDark} transform="translate(2 3)" />
+          <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slate} />
+          <rect x={49.8} y={22} width={20.4} height={34} rx="2.4" fill={PAL.ice} />
+          <circle cx={65} cy={29.5} r={3.6} fill={PAL.yellow} />
+          <path d="M49.8 45Q55 35 61 42Q66 38 70.2 43V56H49.8Z" fill={PAL.green} />
+        </g>
+      ) }]} />
       <Move kind="show">
         <Motion x={62} y={40} dir={-90} spread={140} n={3} len={6} gap={32} color={PAL.sky} width={3.4} />
       </Move>
@@ -627,9 +625,8 @@ export default {
   'w.pesten': () => (
     <g>
       <Bust who="henk" x={22} y={104} scale={0.42} expr="joy" squint />
-      <Bust who="bram" x={36} y={126} scale={0.5} expr="joy" squint />
-      {/* His index finger points at Jada (pose "press") */}
-      <Hand pose="press" x={56} y={110} rotate={72} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      {/* His index finger points at Jada (pose "press"), his arm from the shoulder (6 December 2026) */}
+      <Bust who="bram" x={36} y={126} scale={0.5} expr="joy" squint reach={[{ side: 'r', pose: 'press', x: 62, y: 108, rotate: 66, scale: 0.44, elbow: [59, 122] }]} />
       <Bust who="jada" x={94} y={122} scale={0.5} expr="disappointed" tilt={8} />
       <path d="M101 88Q103.6 92 103.6 93.4A2.6 2.6 0 0 1 98.4 93.4Q98.4 92 101 88Z" fill={PAL.ice} />
     </g>
@@ -688,19 +685,21 @@ export default {
   // drawn under the mug, so it comes up from behind it.
   'w.rust': () => (
     <g>
+      {/* Her fingers round the mug (the hold pose), her arm from the shoulder (6 December 2026);
+          the bust leans, the mug and the hand stand upright */}
       <g transform="rotate(-7 50 122)">
-        <Bust who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold />
+        <Bust who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold reach={[{ side: 'r', pose: 'hold', x: 86.2, y: 114.4, rotate: 7, scale: 0.66, elbow: [92, 138], hold: (
+          <g transform="rotate(7 50 122)">
+            <path d="M96 84A8 8 0 0 1 96 100" fill="none" stroke={PAL.paperShade} strokeWidth="4.5" strokeLinecap="round" />
+            <rect x={74} y={78} width={24} height={28} rx="5" fill={PAL.white} />
+            <rect x={90} y={78} width={8} height={28} rx="4" fill={PAL.paperShade} />
+            <ellipse cx={86} cy={80} rx={11} ry={3} fill={PAL.brown} />
+          </g>
+        ) }]} />
       </g>
       <Move kind="rise" dy={14}>
         <path d="M80 72Q76 66 80 60Q84 54 80 48M90 70Q86 64 90 58Q94 52 90 46" fill="none" stroke={PAL.mist} strokeWidth="3.4" strokeLinecap="round" />
       </Move>
-      {/* Mug */}
-      <path d="M96 84A8 8 0 0 1 96 100" fill="none" stroke={PAL.paperShade} strokeWidth="4.5" strokeLinecap="round" />
-      <rect x={74} y={78} width={24} height={28} rx="5" fill={PAL.white} />
-      <rect x={90} y={78} width={8} height={28} rx="4" fill={PAL.paperShade} />
-      <ellipse cx={86} cy={80} rx={11} ry={3} fill={PAL.brown} />
-      {/* Her fingers round the mug (the hold pose) */}
-      <Hand pose="hold" x={85} y={110} scale={0.66} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
     </g>
   ),
 
@@ -715,11 +714,11 @@ export default {
       <rect x={100} y={38} width={10} height={72} rx="4" fill={PAL.cardDark} />
       <rect x={24} y={54} width={72} height={24} rx="11" fill={PAL.paperShade} />
       <rect x={24} y={52} width={72} height={22} rx="11" fill={PAL.white} />
-      <Bust who="henk" x={54} y={112} scale={0.52} expr="disappointed" />
-      {/* Phone at his ear */}
-      <rect x={70} y={46} width={12} height={22} rx="3" fill={PAL.slate} transform="rotate(16 76 57)" />
-      {/* His fingers round the lower end of the phone (the hold pose) */}
-      <Hand pose="hold" x={70.9} y={74.9} rotate={16} scale={0.46} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      {/* Phone at his ear, his fingers round its lower end (the hold pose); his arm from the shoulder,
+          the elbow under the blanket (6 December 2026) */}
+      <Bust who="henk" x={54} y={112} scale={0.52} expr="disappointed" reach={[{ side: 'r', pose: 'hold', x: 70.9, y: 74.9, rotate: 16, scale: 0.46, elbow: [66, 96], hold: (
+        <rect x={70} y={46} width={12} height={22} rx="3" fill={PAL.slate} transform="rotate(16 76 57)" />
+      ) }]} />
       <Waves x={86} y={46} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       {/* Blanket */}
       <path d="M14 90Q14 84 20 84H100Q106 84 106 90V104Q106 108 102 108H18Q14 108 14 104Z" fill={PAL.blueLight} />
@@ -732,10 +731,11 @@ export default {
   // "beter melden": to say you are better — Bram, happy, on the phone; a green tick and the sun.
   'w.betermelden': () => (
     <g>
-      <Bust who="bram" x={46} y={122} scale={0.68} expr="joy" />
-      <rect x={68} y={50} width={14} height={26} rx="3" fill={PAL.slate} transform="rotate(18 75 63)" />
-      {/* His fingers round the lower end of the phone (the hold pose) */}
-      <Hand pose="hold" x={67.9} y={84.9} rotate={18} scale={0.56} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+      {/* His fingers round the lower end of the phone (the hold pose); his arm from the shoulder, the
+          elbow down and out (6 December 2026) */}
+      <Bust who="bram" x={46} y={122} scale={0.68} expr="joy" reach={[{ side: 'r', pose: 'hold', x: 68, y: 86, rotate: 8, scale: 0.56, elbow: [82, 114], hold: (
+        <rect x={66} y={50} width={14} height={26} rx="3" fill={PAL.slate} transform="rotate(8 73 63)" />
+      ) }]} />
       <Waves x={86} y={52} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       <Tick x={96} y={98} r={14} />
       <Sun cx={20} cy={22} r={9} />

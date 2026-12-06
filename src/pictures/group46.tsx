@@ -221,24 +221,25 @@ export default {
       <rect x="88" y="52" width="28" height="24" rx="2" fill={PAL.slate} />
       <rect x="92" y="38" width="18" height="12" rx="1.6" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" />
       <rect x="95" y="41" width="12" height="6" rx="1" fill={PAL.lime} />
-      <Bust who="amina" x={52} y={122} scale={0.8} expr="pleased" />
+      {/* The clipboard she holds up, a list of tick boxes on it, her flat hand under it; her arm from
+          the shoulder (6 December 2026) */}
+      <Bust who="amina" x={52} y={122} scale={0.8} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 70, y: 104, rotate: -80, scale: 0.62, elbow: [100, 112], hold: (
+        <g transform="rotate(8 86 88)">
+          <rect x="70" y="66" width="32" height="42" rx="2" fill={PAL.wood} />
+          <rect x="73" y="70" width="26" height="35" rx="1" fill={PAL.white} />
+          <rect x="79" y="64" width="14" height="6" rx="1.4" fill={PAL.steelDark} />
+          <g fill={PAL.green}>
+            <rect x="76" y="75" width="5" height="5" rx="1" />
+            <rect x="76" y="84" width="5" height="5" rx="1" />
+          </g>
+          <rect x="76" y="93" width="5" height="5" rx="1" fill={PAL.paperShade} />
+          <path d="M84 77.5H95M84 86.5H95M84 95.5H93" stroke={PAL.line} strokeWidth="2" />
+        </g>
+      ) }]} />
       <OnBust x={52} y={122} scale={0.8}>
         {/* The star badge on her chest */}
         <polygon points="40,104 43,110.5 50,111 44.6,115.4 46.4,122 40,118.2 33.6,122 35.4,115.4 30,111 37,110.5" fill={PAL.yellow} stroke={PAL.yellowShade} strokeWidth="1.4" />
       </OnBust>
-      {/* The clipboard she holds up, a list of tick boxes on it */}
-      <g transform="rotate(8 86 88)">
-        <rect x="70" y="66" width="32" height="42" rx="2" fill={PAL.wood} />
-        <rect x="73" y="70" width="26" height="35" rx="1" fill={PAL.white} />
-        <rect x="79" y="64" width="14" height="6" rx="1.4" fill={PAL.steelDark} />
-        <g fill={PAL.green}>
-          <rect x="76" y="75" width="5" height="5" rx="1" />
-          <rect x="76" y="84" width="5" height="5" rx="1" />
-        </g>
-        <rect x="76" y="93" width="5" height="5" rx="1" fill={PAL.paperShade} />
-        <path d="M84 77.5H95M84 86.5H95M84 95.5H93" stroke={PAL.line} strokeWidth="2" />
-      </g>
-      <Hand pose="side" x={70} y={104} rotate={-80} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 

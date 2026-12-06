@@ -199,6 +199,12 @@ splash and the app icons.
 - **Faces**: small eyes under an upper lid crease, one nose line, calm closed mouths; pleased lifts
   the cheeks and shows the folds from nose to mouth (no blush). The nine feelings (`emotion`) are
   drawn from the same places.
+  - **The eyes** (owner's choice of variant D, 6 December 2026: "pupils alone look absent and
+    distant"): a little warm eye white, a coloured iris with a fine dark rim, a dark pupil and a
+    small white catch-light. Bram and Henk have blue-grey irises, Amina and Jada brown ones. The eye
+    keeps its small size, so the faces stay calm and adult.
+  - **The mouth** sits about a third of the way from the nose to the chin, also in the enlarged
+    (`bold`) faces of the word pictures (6 December 2026).
 - **The shapes**: one face (`facePath`: straight cheeks, a jaw corner, a narrow chin) and one pair
   of shoulders (`BUST` in the kit) for all four. The neck base is at (60, 96) of the 120 × 140
   character box, the eyes at y 60, the chin at y 86, as before: a hat, a hand or a bubble placed at a
@@ -235,6 +241,23 @@ splash and the app icons.
   for the arms; `children` sit between the body and the near arm (a box in the hands). A stranger
   (the middleman, the bailiff) is `Figure who="stranger"` or `StrangerBust`: a man in a dark suit with
   an adult head but no face, never a new face. Two hands shaking are the kit's `Handshake`.
+- **Arms joined to the body** (owner's choice, 6 December 2026: "de arm staat los van het lijf"): a
+  cast member's own hand on a bust picture is drawn with `Bust reach`, never as a loose `Hand` with a
+  sleeve stub next to the bust. The arm runs from the shoulder: the upper arm under the clothes'
+  shoulder (the torso's shoulder bulge on that side is cut away, so the side never shows two arms),
+  an elbow below or level with the shoulder and out to the side, the forearm and the kit's hand over
+  the body. Give the wrist (`x`, `y`), the `pose` and, best, the `elbow`; a held thing goes in `hold`
+  (under the fingers) or `over` (over them), something between forearm and hand in `front`, a table
+  under the forearm in `under`, a vest that must follow the cut in `wear`. A hand of someone else (a
+  carer, a hand from off the card) stays a `Hand`.
+- **The hanging bust** (sample sheet, 6 December 2026, `BUST_HANG` in `src/pictures/bust.tsx`): the
+  bust has sloping shoulders, a narrower torso (about 80 wide with its arms at scale 1, not 101) and two
+  sleeved upper arms hanging along its sides by default. A `reach` arm replaces the hanging arm on
+  its side; `arms` (body language) keeps the old shoulders. Never draw a separate hand or forearm on
+  a side that already has an arm: make it that side's `reach` (a hand on the heart is a `reach` with
+  the elbow under the card's edge). Put a badge, strap or tool against the chest or the hanging
+  arm, not where the old broad shoulder was; an arm that comes in from the card's edge (a
+  handshake) starts at the person's own shoulder, not past it.
 
 ### Kinderen (5 December 2026)
 

@@ -14,9 +14,9 @@ export default {
       <rect x="30" y="32" width="6" height="6" rx="1" fill={PAL.ice} />
       <Bust who="jada" x={42} y={120} scale={0.7} expr="pleased" bold />
       {/* The badge on her chest */}
-      <rect x="48" y="96" width="14" height="18" rx="2" fill={PAL.white} />
-      <rect x="48" y="96" width="14" height="5" rx="2" fill={PAL.green} />
-      <rect x="51" y="103" width="5" height="6" rx="1" fill={PAL.mist} />
+      <rect x="43" y="96" width="14" height="18" rx="2" fill={PAL.white} />
+      <rect x="43" y="96" width="14" height="5" rx="2" fill={PAL.green} />
+      <rect x="46" y="103" width="5" height="6" rx="1" fill={PAL.mist} />
       {/* The contract */}
       <rect x="76" y="30" width="34" height="46" rx="3" fill={PAL.mist} transform="translate(1.6 2.6)" />
       <Shade color={PAL.paperShade} opacity={1} at={[112, 50, 6, 36]}>

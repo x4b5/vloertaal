@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN } from '../kit';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
 
 /** A red zigzag of throbbing pain, from (x, y), pointing out to the side `dir` (-1 left, 1 right). */
@@ -18,10 +18,12 @@ export default {
   // red zigzags of throbbing pain stand out on both sides of her head.
   'w.hoofdpijn': () => (
     <g strokeLinejoin="round">
-      <Bust who="amina" x={60} y={126} scale={0.82} emotion="pain" bold />
-      {/* Both flat hands seen from the side (5 December 2026, pose "side"), the palms on her temples */}
-      <Hand pose="side" x={36} y={92} rotate={6} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      <Hand pose="side" x={84} y={92} rotate={-6} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} mirror />
+      {/* Both flat hands seen from the side (pose "side"), the palms on her temples, her arms from the
+          shoulders, the elbows down and out (6 December 2026) */}
+      <Bust who="amina" x={60} y={126} scale={0.82} emotion="pain" bold reach={[
+        { side: 'l', pose: 'side', x: 36, y: 92, rotate: 6, scale: 0.62, elbow: [24, 122] },
+        { side: 'r', pose: 'side', x: 84, y: 92, rotate: -6, scale: 0.62, mirror: true, elbow: [96, 122] },
+      ]} />
       {throb(20, 46, -1)}
       {throb(100, 46, 1)}
     </g>

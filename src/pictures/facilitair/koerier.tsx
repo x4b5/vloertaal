@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Hand, PAL, SKIN } from '../kit';
+import { Box } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -7,13 +7,12 @@ export default {
   // both hands in front of her.
   'w.koerier': () => (
     <g strokeLinejoin="round">
-      <Bust who="amina" x={58} y={116} scale={0.76} expr="pleased" bold />
-      {/* The box in her hands */}
-      <Box x={30} y={86} w={46} h={26} depth={14} label />
-      {/* Her flat hands on the two sides of the box, palms in, the thumbs over its front (hands of 5
-          December 2026, pose "side") */}
-      <Hand pose="side" x={29} y={117} rotate={4} scale={0.64} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      <Hand pose="side" x={90} y={114} rotate={-4} scale={0.64} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
+      {/* The box in her hands: her flat hands on its two sides, palms in, the thumbs over its front
+          (pose "side"), her arms from the shoulders (6 December 2026) */}
+      <Bust who="amina" x={58} y={116} scale={0.76} expr="pleased" bold reach={[
+        { side: 'l', pose: 'side', x: 29, y: 115, rotate: 4, scale: 0.64, elbow: [24, 132], hold: <Box x={30} y={86} w={46} h={26} depth={14} label /> },
+        { side: 'r', pose: 'side', x: 90, y: 113, rotate: -4, scale: 0.64, mirror: true, elbow: [96, 130] },
+      ]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

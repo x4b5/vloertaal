@@ -408,9 +408,8 @@ const pictures: Record<string, () => JSX.Element> = {
           <path d="M42 50Q48 42 42 34" />
         </g>
       </Move>
-      <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint />
-      {/* Her fingers pinch her nose shut (the kit's pinching hand, 5 December 2026) */}
-      <Hand pose="pinch" x={104.2} y={100.8} rotate={-50} scale={0.46} skin={SKIN.amina} sleeve={[PAL.greenShade, '#2a5e38']} arm={40} mirror />
+      {/* Her fingers pinch her nose shut (the kit's pinching hand), the elbow down and out (6 December 2026) */}
+      <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'pinch', x: 104.2, y: 100.8, rotate: -50, scale: 0.46, mirror: true, elbow: [114, 118] }]} />
     </g>
   ),
 

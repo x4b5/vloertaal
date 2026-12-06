@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, CurveArrow, Ground, Move, PAL, Shade, Shine, Sparkle, Tick } from './kit';
 import { Vest } from './gear';
 import { Bust } from './bust';
 
@@ -132,9 +132,9 @@ export default {
   // Jada, the new colleague; both pleased: he is her buddy.
   'w.buddy': () => (
     <g>
-      <Bust who="jada" x={38} y={124} scale={0.58} expr="pleased" />
-      <Bust who="bram" x={84} y={122} scale={0.62} expr="pleased" flip />
-      <Hand pose="side" x={70} y={104} rotate={-96} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={22} mirror />
+      <Bust who="jada" x={35} y={124} scale={0.58} expr="pleased" />
+      {/* His flat hand on her shoulder, his arm from his own shoulder (6 December 2026) */}
+      <Bust who="bram" x={86} y={122} scale={0.62} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 58, y: 106, rotate: -96, scale: 0.46, mirror: true, elbow: [62, 121] }]} />
     </g>
   ),
 
@@ -142,15 +142,13 @@ export default {
   // On the intro card his hand comes up with the key, then the sparkles show (once: it is found once).
   'w.vinden': () => (
     <g>
-      <Bust who="bram" x={40} y={124} scale={0.66} expr="joy" />
-      <Move kind="from" dy={30} once>
-        {/* The key, between finger and thumb */}
-        <g transform="translate(90 70) rotate(28)">
+      {/* The key, between finger and thumb; his arm from the shoulder brings it up (6 December 2026) */}
+      <Bust who="bram" x={40} y={124} scale={0.66} expr="joy" reach={[{ side: 'r', pose: 'pinch', x: 88, y: 94, rotate: -8, scale: 0.62, elbow: [86, 120], move: { kind: 'turn', turn: 30, once: true }, hold: (
+        <g transform="translate(90 68) rotate(28)">
           <circle cx="0" cy="0" r="8" fill="none" stroke={PAL.brass} strokeWidth="5" />
           <path d="M0 -9V-36M0 -30H7M0 -24H5" stroke={PAL.brass} strokeWidth="5" strokeLinecap="round" />
         </g>
-        <Hand pose="pinch" x={88} y={96} rotate={-8} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={20} />
-      </Move>
+      ) }]} />
       <Move kind="show">
         <Sparkle x={70} y={26} r={7} />
         <Sparkle x={110} y={22} r={6} />
@@ -163,20 +161,19 @@ export default {
   // an arrow, a shelf), with an empty box to tick when it is done.
   'w.taak': () => (
     <g>
-      <Bust who="bram" x={84} y={126} scale={0.56} expr="thinking" flip />
-      {/* The clipboard and its one job */}
-      <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.woodShade} transform="translate(2 3)" />
-      <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.wood} />
-      <rect x="14" y="18" width="56" height="72" rx="1" fill={PAL.paper} />
-      <rect x="32" y="7" width="20" height="9" rx="1.5" fill={PAL.steel} />
-      <rect x="18" y="34" width="16" height="14" rx="1" fill={PAL.card} />
-      <rect x="18" y="34" width="16" height="4" fill={PAL.cardShade} />
-      <Arrow from={[37, 41]} to={[50, 41]} color={PAL.sky} width={4} head={7} />
-      <path d="M54 30V52M54 40H67M54 51H67M67 30V52" stroke={PAL.steelDark} strokeWidth="2.4" strokeLinecap="round" />
-      <rect x="22" y="64" width="14" height="14" rx="1.5" fill={PAL.white} stroke={PAL.line} strokeWidth="2.4" />
-      <path d="M42 71H62" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-      {/* His hand holding it */}
-      <Hand pose="hold" x={72} y={104} rotate={-20} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={20} />
+      {/* The clipboard and its one job, his hand round its corner, the arm from the shoulder (6 December 2026) */}
+      <Bust who="bram" x={84} y={126} scale={0.56} expr="thinking" flip reach={[{ side: 'l', pose: 'hold', x: 70, y: 105, rotate: -2, scale: 0.5, elbow: [62, 127], hold: <>
+        <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.woodShade} transform="translate(2 3)" />
+        <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.wood} />
+        <rect x="14" y="18" width="56" height="72" rx="1" fill={PAL.paper} />
+        <rect x="32" y="7" width="20" height="9" rx="1.5" fill={PAL.steel} />
+        <rect x="18" y="34" width="16" height="14" rx="1" fill={PAL.card} />
+        <rect x="18" y="34" width="16" height="4" fill={PAL.cardShade} />
+        <Arrow from={[37, 41]} to={[50, 41]} color={PAL.sky} width={4} head={7} />
+        <path d="M54 30V52M54 40H67M54 51H67M67 30V52" stroke={PAL.steelDark} strokeWidth="2.4" strokeLinecap="round" />
+        <rect x="22" y="64" width="14" height="14" rx="1.5" fill={PAL.white} stroke={PAL.line} strokeWidth="2.4" />
+        <path d="M42 71H62" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
+      </> }]} />
     </g>
   ),
 

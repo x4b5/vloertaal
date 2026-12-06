@@ -221,22 +221,18 @@ export default {
   // Once and slowly (one drink: it happens once).
   'w.drinken': () => (
     <g>
-      <Bust who="amina" x={49.9} y={120} scale={0.84} />
-      {/* Her forearm comes up from below */}
-      <Move kind="from" dx={10} dy={28} once>
-      {/* The bottle, its cap at her lips, tipped up */}
-      <g transform="translate(56 73) rotate(-34)">
-        <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.blue} />
-        <rect x="5" y="-6.5" width="8" height="13" rx="2" fill={PAL.ice} />
-        <rect x="11" y="-10" width="40" height="20" rx="6" fill={PAL.ice} />
-        <rect x="11" y="-10" width="22" height="20" rx="6" fill={PAL.sky} opacity=".6" />
-        <rect x="11" y="2" width="40" height="8" rx="4" fill={PAL.sky} opacity=".35" />
-        <path d="M16 -6H44" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" opacity=".8" />
-      </g>
-      {/* Her hand round the bottle (5 December 2026: the kit's fist round a bar, pose "grip"), the
-          forearm in its sleeve up from below */}
-      <Hand pose="grip" x={90.4} y={63.2} rotate={-34} scale={0.74} skin={SKIN.amina} sleeve={[PAL.greenShade, '#2a5e38']} arm={90} />
-      </Move>
+      {/* The bottle, its cap at her lips, tipped up; her hand round it (the kit's fist round a bar,
+          pose "grip"), her arm from the shoulder, the elbow out to the side (6 December 2026) */}
+      <Bust who="amina" x={49.9} y={120} scale={0.84} reach={[{ side: 'r', pose: 'grip', x: 90.4, y: 63.2, rotate: -34, scale: 0.74, fore: 30, move: { kind: 'turn', turn: 22, once: true }, hold: (
+        <g transform="translate(56 73) rotate(-34)">
+          <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.blue} />
+          <rect x="5" y="-6.5" width="8" height="13" rx="2" fill={PAL.ice} />
+          <rect x="11" y="-10" width="40" height="20" rx="6" fill={PAL.ice} />
+          <rect x="11" y="-10" width="22" height="20" rx="6" fill={PAL.sky} opacity=".6" />
+          <rect x="11" y="2" width="40" height="8" rx="4" fill={PAL.sky} opacity=".35" />
+          <path d="M16 -6H44" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" opacity=".8" />
+        </g>
+      ) }]} />
     </g>
   ),
 
@@ -531,8 +527,8 @@ export default {
       <Badge x={92} y={30} r={17} fill={PAL.navy} depth={PAL.navyShade}>
         <Bolt x={92} y={30} s={24} />
       </Badge>
-      {/* Tester screwdriver */}
-      <g transform="rotate(28 96 82)">
+      {/* Tester screwdriver, its handle against her arm (the narrower bust, 6 December 2026) */}
+      <g transform="translate(-6 0) rotate(28 96 82)">
         <rect x="93.5" y="52" width="5" height="22" rx="2" fill={PAL.steel} />
         <rect x="90" y="70" width="12" height="34" rx="4" fill={PAL.red} />
         <rect x="93" y="76" width="6" height="12" rx="2" fill={PAL.redLight} />
@@ -690,11 +686,11 @@ export default {
     <g>
       <Bust who="henk" x={90} y={104} scale={0.5} expr="pleased" talk flip />
       <Bust who="jada" x={44} y={126} scale={0.66} expr="pleased" />
-      {/* The learner badge: a mortarboard on green */}
-      <rect x="23" y="98" width="15" height="11" rx="1.4" fill={PAL.okShade} transform="translate(0 1.5)" />
-      <rect x="23" y="98" width="15" height="11" rx="1.4" fill={PAL.ok} />
-      <path d="M25 102.6L30.5 100L36 102.6L30.5 105.2Z" fill={PAL.white} />
-      <path d="M27.6 104V106.6Q30.5 108 33.4 106.6V104" fill={PAL.white} />
+      {/* The learner badge: a mortarboard on green, on her chest (in from the hanging arm, 6 December 2026) */}
+      <rect x="29" y="99" width="15" height="11" rx="1.4" fill={PAL.okShade} transform="translate(0 1.5)" />
+      <rect x="29" y="99" width="15" height="11" rx="1.4" fill={PAL.ok} />
+      <path d="M31 103.6L36.5 101L42 103.6L36.5 106.2Z" fill={PAL.white} />
+      <path d="M33.6 105V107.6Q36.5 109 39.4 107.6V105" fill={PAL.white} />
       {/* Her notebook */}
       <g transform="rotate(-8 64 100)">
         <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.paperShade} transform="translate(2 2)" />

@@ -121,13 +121,22 @@ const ln = (d: string, stroke: string, w: number, opacity?: number) => (
  * old, narrower body had them, so the arms came out of the middle of the vest (the owner: "het hesje
  * zit vreemd").
  */
-const RIG_WIDTH = 0.76;
-const RIG_SHOULDERS: [[number, number], [number, number]] = [[60 - 41 * RIG_WIDTH, 108.5], [60 + 41 * RIG_WIDTH, 108.5]];
+/** Sample sheet 6 December 2026: 'A' (wide, arms beside), 'B' (narrower), 'C' (narrower, the flanks cut so the arms hang over them). */
+const RIG_VARIANT = 'C' as 'A' | 'B' | 'C';
+const RIG_WIDTH = RIG_VARIANT === 'A' ? 0.84 : 0.76;
+/**
+ * 6 December 2026 (the owner: "het lichaam klopt niet altijd"): the body a little wider again (0.76 ->
+ * 0.84) and the shoulder joints up into the shoulder caps (y 108.5 -> 104.5), so an arm hangs from
+ * the shoulder instead of growing out of the side of the chest.
+ */
+const RIG_JX = RIG_VARIANT === 'A' ? 32 : RIG_VARIANT === 'B' ? 28 : 22.5;
+const RIG_SHOULDERS: [[number, number], [number, number]] = [[60 - RIG_JX, 103], [60 + RIG_JX, 103]];
+const ARM_W = RIG_VARIANT === 'A' ? 1 : 0.86;
 
 const LOOKS: Record<CharacterId, Look> = {
   bram: {
     shoulders: RIG_SHOULDERS,
-    arm: [16.5, 14.5],
+    arm: [17.5, 15.5],
     skin: '#f0c19c',
     shade: '#d8a079',
     brow: '#6b3f22',
@@ -162,7 +171,7 @@ const LOOKS: Record<CharacterId, Look> = {
   },
   amina: {
     shoulders: RIG_SHOULDERS,
-    arm: [16.5, 14.5],
+    arm: [17.5, 15.5],
     skin: '#b47b55',
     shade: '#976244',
     brow: '#2b1d14',
@@ -199,7 +208,7 @@ const LOOKS: Record<CharacterId, Look> = {
   },
   henk: {
     shoulders: RIG_SHOULDERS,
-    arm: [16.5, 14.5],
+    arm: [17.5, 15.5],
     skin: '#ebb590',
     shade: '#cf9470',
     brow: '#8b939a',
@@ -237,7 +246,7 @@ const LOOKS: Record<CharacterId, Look> = {
   },
   jada: {
     shoulders: RIG_SHOULDERS,
-    arm: [16, 14.5],
+    arm: [17, 15.5],
     bareForearm: true,
     skin: '#8a5739',
     shade: '#6b4129',
@@ -548,11 +557,12 @@ function Arm({ pose, who, side }: { pose: ArmPose; who: CharacterId; side: 'l' |
   return (
     <g className={`ch-arm ch-arm-${side} ${pose.act ? `ch-act-${pose.act}` : ''}`} style={at(sx, sy)}>
       <g className="ch-j" style={rot(pose.a, sx, sy)}>
-        {bare && <path d={limb([sx, sy], [ex + 1, sy], 9.4, 7.6)} fill={look.skin} />}
-        <path d={limb([sx, sy], [bare ? sx + U * 0.55 : ex + 1, sy], 12.4, bare ? 11 : 10)} fill={sleeve} />
+        {/* A thin darker rim round the upper arm, so it reads apart from the clothes behind it */}
+        {bare && <path d={limb([sx, sy], [ex + 1, sy], 10.6 * ARM_W, 9 * ARM_W)} fill={look.skin} stroke={look.shade} strokeWidth="1.1" paintOrder="stroke" />}
+        <path d={limb([sx, sy], [bare ? sx + U * 0.55 : ex + 1, sy], 12.4 * ARM_W, (bare ? 11 : 10) * ARM_W)} fill={sleeve} stroke={cuff} strokeWidth="1.3" paintOrder="stroke" />
         <g className={`ch-fore ${pose.beat ? 'ch-beat' : ''}`} style={at(ex, sy)}>
           <g className="ch-j" style={rot(pose.e - pose.a, ex, sy)}>
-            <path d={limb([ex, sy], [wx - 1, sy], bare ? 7.6 : 10, bare ? 6.2 : 8.6)} fill={fore} />
+            <path d={limb([ex, sy], [wx - 1, sy], (bare ? 9.2 : 10) * ARM_W, (bare ? 7.6 : 8.6) * ARM_W)} fill={fore} />
             {!bare && <path d={limb([wx - 4.4, sy], [wx - 1, sy], 8.8, 8.6)} fill={cuff} />}
             <g className="ch-j" style={rot(pose.w - pose.e, wx, sy)}>
               <g className="ch-hand" style={at(wx, sy)}>
@@ -672,7 +682,11 @@ function HeadArt({ who, expr, emotion, eyes, mouth, turn = 0, blink, neck = true
           <g className="ch-brows">{feel ? feel.brows : f.brows(expr, look.brow)}</g>
           {f.nose(look.shade)}
           {!feel && f.lines(expr, look.shade)}
-          <g className="ch-mouth">{mouth ?? (feel ? feel.mouth : f.mouth(expr))}</g>
+          {/* The bold face grows about (60, 66), which would push the mouth towards the chin; lift it
+              back so it stays about a third of the way from the nose to the chin. */}
+          <g transform={bold ? 'translate(0 -1.6)' : undefined}>
+            <g className="ch-mouth">{mouth ?? (feel ? feel.mouth : f.mouth(expr))}</g>
+          </g>
         </g>
       </g>
       {look.front}
@@ -708,19 +722,47 @@ export function Character({ who, mood = 'idle', talking: talkingProp, size = 120
   const arms = [<Arm key="l" pose={pose.l} who={who} side="l" />, <Arm key="r" pose={pose.r} who={who} side="r" />];
   const figure = (
     <>
-      {crop !== 'head' && <ellipse className="ch-shadow" cx="60" cy="135" rx="40" ry="3.6" fill="#000" opacity=".16" />}
+      {/* The shadow only shows while the figure jumps (styles.css, ch-jump-shadow): a bust that is cut
+          off at the chest does not stand on the ground (6 December 2026). */}
+      {crop !== 'head' && <ellipse className="ch-shadow" cx="60" cy="135" rx="40" ry="3.6" fill="#000" opacity="0" />}
+      {crop !== 'head' && (
+        <defs>
+          <linearGradient id={`${torsoClip}-g`} x1="0" y1="126" x2="0" y2="136" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stopColor="#fff" />
+            <stop offset="1" stopColor="#fff" stopOpacity="0" />
+          </linearGradient>
+          <mask id={`${torsoClip}-m`} maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="140">
+            <rect x="0" y="0" width="120" height="140" fill={`url(#${torsoClip}-g)`} />
+          </mask>
+        </defs>
+      )}
       <g className="ch-fig">
-        <g className="ch-j" style={rot(pose.lean, 60, 134)}>
+        {/* The bust stays upright (its cut-off lower edge level with the ground); the weight shift
+            (lean) goes into the head's tilt instead (6 December 2026). */}
+        {/* The lower edge fades out, like a portrait, instead of a hard cut */}
+        <g className="ch-j" mask={crop !== 'head' ? `url(#${torsoClip}-m)` : undefined}>
           <g className="ch-pulse">
             {crop !== 'head' && (
               <>
                 {arms.filter((_, i) => (i === 0 ? pose.l : pose.r).back)}
                 {/* The bust's broad clothes, a quarter narrower: the rig's arms hang from its shoulders
                     (RIG_SHOULDERS) and still fit the 120-wide box when they point or wave. */}
-                <g transform={`translate(60 0) scale(${RIG_WIDTH} 1) translate(-60 0)`}>{BUST_TORSO[who](torsoClip)}</g>
+                <g transform={`translate(60 0) scale(${RIG_WIDTH} 1) translate(-60 0)`}>
+                  {RIG_VARIANT === 'C' ? (
+                    <>
+                      {/* The flanks: the bust's rounded sides would read as arms glued to the body,
+                          so they are cut to a chest that narrows a little to the waist; the rig's
+                          own arms hang over them. */}
+                      <clipPath id={`${torsoClip}-flank`}>
+                        <path d="M0 0H120V92.6H76Q93 94 96.6 102.4L95.4 136H24.6L23.4 102.4Q27 94 44 92.6H0Z" />
+                      </clipPath>
+                      <g clipPath={`url(#${torsoClip}-flank)`}>{BUST_TORSO[who](torsoClip)}</g>
+                    </>
+                  ) : BUST_TORSO[who](torsoClip)}
+                </g>
               </>
             )}
-            <g className="ch-j" style={rot(pose.tilt, 60, 94)}>
+            <g className="ch-j" style={rot(pose.tilt + pose.lean, 60, 94)}>
               <g className="ch-head">
                 <HeadArt
                   who={who}

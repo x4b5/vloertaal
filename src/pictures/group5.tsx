@@ -128,15 +128,14 @@ export default {
   // On the intro card it plays once and slowly (it happens once: one call).
   'w.bellen': () => (
     <g>
-      <Bust who="henk" x={50} y={124} scale={0.8} expr="pleased" talk />
-      <Move kind="from" dy={22} once>
-        {/* The phone along his cheek, the hand round it (pose "hold": the thumb up its near edge) */}
-        <g transform="rotate(10 76 60)">
+      {/* The phone along his cheek, the hand round it (pose "hold": the thumb up its near edge); his
+          arm from the shoulder brings it up, the elbow down and out (6 December 2026) */}
+      <Bust who="henk" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 81, y: 92, rotate: 2, scale: 0.72, mirror: true, elbow: [94, 121], move: { kind: 'turn', turn: 30, once: true }, hold: (
+        <g transform="rotate(4 76 60)">
           <rect x="68" y="38" width="17" height="38" rx="3" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2.4" />
           <rect x="70.6" y="42" width="11.8" height="28" rx="1.4" fill={PAL.skyShade} />
         </g>
-        <Hand pose="hold" x={80} y={92} rotate={8} scale={0.72} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={40} mirror />
-      </Move>
+      ) }]} />
       <Move kind="show">
         <Motion x={88} y={44} dir={-40} spread={70} n={3} len={8} gap={8} color={PAL.sky} width={3.8} />
       </Move>

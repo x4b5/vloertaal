@@ -9,15 +9,16 @@
  *    the mouth sits lower, under the moustache.
  *  - Jada: a fine lash line, her right brow a touch higher.
  *
- * Eyes are small solid ovals under a lid crease in the skin's shade (no white discs, no
- * catch-lights), the nose one shade line, and every calm mouth stays closed. Expressions are
+ * Eyes are small, under a lid crease in the skin's shade: since 6 December 2026 (the owner's choice,
+ * variant D) a little eye white, a coloured iris, a dark pupil and a small catch-light; the nose one shade line, and every calm mouth stays closed. Expressions are
  * subtle: thinking lifts one brow and looks aside; pleased narrows the eyes, lifts the cheeks and
  * shows the folds from nose to mouth (no blush); disappointed lifts the inner brows and turns the
  * mouth down; joy opens the smile. While talking the mouth only opens a little (TALK_SEQUENCE in
  * Characters.tsx).
  *
  * Coordinates are in the 120×140 character box; the face sits in x 42–78, y 31–86, with the eyes on
- * y 60.4 at x 52.2 and 67.8 and the mouth around y 77.
+ * y 60.4 at x 52.2 and 67.8 and the mouth around y 76: about a third of the way from the nose (70.4)
+ * to the chin (84), not halfway (raised on 6 December 2026: the owner saw mouths sitting too low).
  */
 import type { ReactNode } from 'react';
 
@@ -68,12 +69,35 @@ const R = 67.8;
 const Y = 60.4;
 const EX = 1.46;
 const EY = 1.57;
+/** The eye style. The owner chose 'iris-white' (variant D) from the sample sheet of 6 December 2026; the others stay for comparison sheets. */
+export const EYE_STYLE: 'dot' | 'glint' | 'iris' | 'iris-white' = 'iris-white';
+
+/**
+ * One open eye: a dark pupil in a coloured iris with a small catch-light, so the eye looks at
+ * someone instead of staring (6 December 2026, the owner: pupils alone looked absent and distant).
+ */
+function eyeBall(cx: number, cy: number, rx: number, ry: number, iris: string) {
+  const glint = <circle cx={r(cx + rx * 0.38)} cy={r(cy - ry * 0.42)} r={r(Math.min(rx, ry) * 0.3)} fill="#fff" opacity=".9" />;
+  if (EYE_STYLE === 'dot') return <ellipse cx={r(cx)} cy={r(cy)} rx={r(rx)} ry={r(ry)} fill={INK} />;
+  if (EYE_STYLE === 'glint') return <>{<ellipse cx={r(cx)} cy={r(cy)} rx={r(rx)} ry={r(ry)} fill={INK} />}{glint}</>;
+  const white = EYE_STYLE === 'iris-white';
+  return (
+    <>
+      {white && <ellipse cx={r(cx)} cy={r(cy)} rx={r(rx * 1.75)} ry={r(ry * 0.98)} fill="#f4ece2" />}
+      <ellipse cx={r(cx)} cy={r(cy)} rx={r(rx * (white ? 1 : 1.08))} ry={r(ry * (white ? 0.98 : 1.05))} fill={iris} stroke={INK} strokeWidth=".35" />
+      <ellipse cx={r(cx)} cy={r(cy)} rx={r(rx * 0.52)} ry={r(ry * 0.55)} fill={INK} />
+      {glint}
+    </>
+  );
+}
 /** Half the mouth's width. */
 const W = 3.9;
 
 interface Spec {
   /** A fine lash line over the outer half of each eye. */
   lash?: boolean;
+  /** The colour of the iris. */
+  iris: string;
   brow: Record<Expr, string>;
   browW: number;
   mouthY: number;
@@ -105,7 +129,7 @@ function kit(s: Spec): FaceKit {
     const side = cx < 60 ? -1 : 1;
     return (
       <g key={cx}>
-        <ellipse cx={r(cx + gx)} cy={r(Y + gy + (narrow(e) ? 0.2 : 0))} rx={EX} ry={narrow(e) ? 1.13 : EY} fill={INK} />
+        {eyeBall(cx + gx, Y + gy + (narrow(e) ? 0.2 : 0), EX, narrow(e) ? 1.13 : EY, s.iris)}
         {lid(cx, shade, e === 'disappointed')}
         {s.lash && line(`M${r(cx + side * 0.4)} 57.9Q${r(cx + side * 2.4)} 57.8 ${r(cx + side * 3.6)} 58.9`, INK, 1.1)}
       </g>
@@ -181,8 +205,8 @@ function emote(s: Spec, e: Emotion, color: string, shade: string) {
   /** Open eyes under their lids. */
   const dots = (sx = 1, sy = 1, dx = 0, dy = 0) => (
     <>
-      <ellipse cx={r(L + dx)} cy={r(Y + dy)} rx={r(EX * sx)} ry={r(EY * sy)} fill={INK} />
-      <ellipse cx={r(R + dx)} cy={r(Y + dy)} rx={r(EX * sx)} ry={r(EY * sy)} fill={INK} />
+      {eyeBall(L + dx, Y + dy, EX * sx, EY * sy, s.iris)}
+      {eyeBall(R + dx, Y + dy, EX * sx, EY * sy, s.iris)}
       {lid(L, shade)}
       {lid(R, shade)}
     </>
@@ -332,32 +356,36 @@ const BROWS: Record<Expr, string> = {
 /* ---------- Bram: straight, fairly thick brows ---------- */
 
 const bram = kit({
+  iris: '#4f7a96',
   browW: 2.2,
   brow: BROWS,
-  mouthY: 77.4, lip: '#9a5a48', folds: 0.45,
+  mouthY: 76, lip: '#9a5a48', folds: 0.45,
 });
 
 /* ---------- Amina: thin arched brows and a lash line ---------- */
 
 const amina = kit({
+  iris: '#6b4428',
   lash: true,
   browW: 1.6,
   brow: BROWS,
-  mouthY: 77.4, lip: '#6e3a2c', folds: 0.45,
+  mouthY: 76, lip: '#6e3a2c', folds: 0.45,
 });
 
 /* ---------- Henk: grey brows, frown lines, the mouth under the moustache ---------- */
 
 const henk = kit({
+  iris: '#5f7f8f',
   browW: 1.8,
   frown: true,
   brow: BROWS,
-  mouthY: 78.1, lip: '#9a5a48', folds: 0.75,
+  mouthY: 77.6, lip: '#9a5a48', folds: 0.75,
 });
 
 /* ---------- Jada: lash line, her right brow a little higher ---------- */
 
 const jada = kit({
+  iris: '#5c3a22',
   lash: true,
   browW: 1.7,
   brow: {
@@ -367,7 +395,7 @@ const jada = kit({
     disappointed: 'M47.7 53.4Q52 52.6 56.3 51.3M63.7 50.4Q68 51.7 72.3 52.5',
     joy: 'M47.7 51.7Q52 50 56.3 51.3M63.7 50.4Q68 49.1 72.3 50.8',
   },
-  mouthY: 77.4, lip: '#4a241a', folds: 0.45,
+  mouthY: 76, lip: '#4a241a', folds: 0.45,
 });
 
 export const FACES = { bram, amina, henk, jada };

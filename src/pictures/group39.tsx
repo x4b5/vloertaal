@@ -119,11 +119,10 @@ export default {
   // Once and slowly (someone arrives: it happens once).
   'w.komen': () => (
     <g>
-      <Bust who="jada" x={80} y={120} scale={0.66} expr="pleased" />
-      <Hand pose="open" x={44} y={80} rotate={-24} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} mirror />
-      <Motion x={36} y={42} dir={-150} spread={50} n={3} len={6} gap={6} color={PAL.sky} width={3.4} />
+      <Bust who="jada" x={80} y={120} scale={0.66} expr="pleased" reach={[{ side: 'l', x: 33, y: 70, rotate: -16, scale: 0.6, mirror: true, elbow: [38, 103] }]} />
+      <Motion x={24} y={30} dir={-150} spread={50} n={3} len={6} gap={6} color={PAL.sky} width={3.4} />
       <Move kind="from" dx={-26} once>
-        <Arrow from={[8, 98]} to={[46, 98]} color={PAL.green} width={8} head={13} />
+        <Arrow from={[2, 114]} to={[30, 114]} color={PAL.green} width={8} head={12} />
       </Move>
     </g>
   ),

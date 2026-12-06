@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Pose } from './poses';
-import { Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Box, CurveArrow, Ground, Motion, Move, PAL, Shade, Shine, Sparkle } from './kit';
 
 /**
  * Word pictures, group 38 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -29,11 +29,8 @@ export default {
   // above it say that it goes up easily. On the intro card the box goes up quickly, then the lines.
   'w.lichtwerk': () => (
     <g>
-      <Bust who="amina" x={44} y={120} scale={0.68} expr="pleased" />
-      <Move kind="fast" dy={18}>
-        <Hand pose="hold" x={90} y={86} rotate={4} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-        <Box x={76} y={52} w={26} h={20} depth={8} />
-      </Move>
+      {/* The light box lies on her hand; her arm from the shoulder lifts it with ease (6 December 2026) */}
+      <Bust who="amina" x={44} y={120} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 90, y: 86, rotate: 4, scale: 0.6, elbow: [88, 113], move: { kind: 'turn', turn: 24 }, over: <Box x={76} y={52} w={26} h={20} depth={8} /> }]} />
       <Move kind="show">
       <Motion x={92} y={36} dir={-90} spread={50} n={3} len={7} gap={6} color={PAL.sky} width={3.4} />
       </Move>
@@ -63,11 +60,9 @@ export default {
   // arrow turns round and comes back. On the intro card his hand waves to and fro (the owner, 30 November 2026).
   'w.welkomterug': () => (
     <g>
-      <Bust who="henk" x={54} y={120} scale={0.7} expr="joy" squint />
-      <Move kind="wave" turn={-18} at={[100, 80]}>
-        <Hand pose="open" x={100} y={80} rotate={14} scale={0.72} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
-      </Move>
-      <Motion x={104} y={33} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
+      {/* He waves, his arm raised from the shoulder (6 December 2026, as "hallo") */}
+      <Bust who="henk" x={54} y={120} scale={0.7} expr="joy" squint reach={[{ side: 'r', x: 104, y: 62, rotate: 6, scale: 0.72, fore: 26, move: { kind: 'wave', turn: -14 } }]} />
+      <Motion x={108} y={26} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
       <CurveArrow from={[14, 14]} to={[12, 50]} bend={30} color={PAL.green} width={6} head={11} />
       <Sparkle x={76} y={16} r={6} />
     </g>

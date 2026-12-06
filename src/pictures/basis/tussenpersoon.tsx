@@ -26,9 +26,7 @@ export default {
       <Hand pose="grip" x={104} y={54} scale={0.46} skin={SKIN.henk} />
       <Hand pose="side" x={100} y={98} rotate={-90} scale={0.62} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={14} />
       {/* Jada, who pays: her hand over his, palm down */}
-      <Bust who="jada" x={28} y={124} scale={0.5} expr="neutral" />
-      <path d={limb([42, 112], [44, 80], 7.4, 5.6)} fill={SKIN.jada[0]} />
-      <Hand pose="side" x={44} y={80} rotate={90} scale={0.5} skin={SKIN.jada} />
+      <Bust who="jada" x={28} y={124} scale={0.5} expr="neutral" reach={[{ side: 'r', pose: 'side', x: 44, y: 80, rotate: 90, scale: 0.5, elbow: [50, 112] }]} />
       {/* The coin, going from her fingers into his hand */}
       <Move kind="slow" dx={-4} dy={-12} once>
         {coin(70, 90)}

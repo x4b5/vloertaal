@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Hand, PAL, SKIN, Shade } from '../kit';
+import { Ground, PAL, Shade } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -18,15 +18,15 @@ export default {
       <rect x="90" y="80" width="12" height="24" rx="2" fill={PAL.wood} />
       <rect x="92" y="64" width="11" height="10" rx="1.6" fill={PAL.sky} />
       {/* Bram */}
-      <Bust who="bram" x={46} y={122} scale={0.68} expr="pleased" bold />
-      {/* The wrench in his raised hand */}
-      <g transform="translate(5 0) rotate(20 22 40)">
-        <rect x="18" y="20" width="8" height="48" rx="3" fill={PAL.steel} />
-        <path d="M12 14A10 10 0 0 1 32 14L28 22H16Z" fill={PAL.steel} />
-        <path d="M18 8H26V16H18Z" fill={PAL.paper} />
-      </g>
-      {/* His fist round the handle, the end of the handle showing under it (5 December 2026) */}
-      <Hand pose="hold" x={19.4} y={61.6} rotate={20} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      {/* The wrench in his raised hand, his fist round the handle, the end of the handle showing under
+          it; his arm from the shoulder (6 December 2026) */}
+      <Bust who="bram" x={46} y={122} scale={0.68} expr="pleased" bold reach={[{ side: 'l', pose: 'hold', x: 17, y: 66, rotate: 20, scale: 0.62, elbow: [8, 92], hold: (
+        <g transform="translate(2.6 4.4) rotate(20 22 40)">
+          <rect x="18" y="20" width="8" height="48" rx="3" fill={PAL.steel} />
+          <path d="M12 14A10 10 0 0 1 32 14L28 22H16Z" fill={PAL.steel} />
+          <path d="M18 8H26V16H18Z" fill={PAL.paper} />
+        </g>
+      ) }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

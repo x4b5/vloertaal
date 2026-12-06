@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, Shade, Shine, Tick } from './kit';
 import { Bust } from './bust';
 import { Boot, Glove, HardHat, Vest } from './gear';
 
@@ -137,11 +137,12 @@ export default {
   // "help": Jada calls for help — both arms up, waving her hands, mouth open in a shout
   'w.help': () => (
     <g>
-      {/* Arms raised high in a V: the kit's open hands in their sleeves (5 December 2026), about as
-          long as her face, the sleeves running down behind her shoulders */}
-      <Hand pose="open" x={25} y={60} rotate={-16} scale={0.6} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={78} />
-      <Hand pose="open" x={95} y={60} rotate={16} scale={0.6} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={78} mirror />
-      <Bust who="jada" x={60} y={124} scale={0.62} expr="thinking" />
+      {/* Arms raised high in a V, from her shoulders (6 December 2026): the kit's open hands, about
+          as long as her face */}
+      <Bust who="jada" x={60} y={124} scale={0.62} expr="thinking" reach={[
+        { side: 'l', x: 25, y: 60, rotate: -16, scale: 0.6, elbow: [30, 85] },
+        { side: 'r', x: 95, y: 60, rotate: 16, scale: 0.6, mirror: true, elbow: [90, 85] },
+      ]} />
       {/* Mouth a little open: calling out */}
       <g transform="translate(60 124) scale(0.62) translate(-60 -134)">
         <ellipse cx="60" cy="76.6" rx="3.4" ry="2.4" fill="#5a2a24" />

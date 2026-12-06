@@ -6011,18 +6011,18 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   100% { transform: none; }
 }
 @keyframes ch-jump-shadow {
-  0% { transform: scale(1.15, 1); }
+  0% { transform: scale(1.15, 1); opacity: 0.16; }
   28%, 50% { transform: scale(0.55); opacity: 0.08; }
-  72% { transform: scale(1.2, 1); }
-  100% { transform: none; }
+  72% { transform: scale(1.2, 1); opacity: 0.16; }
+  100% { transform: none; opacity: 0; }
 }
 @keyframes ch-jump-shadow-big {
-  0% { transform: scale(1.15, 1); }
+  0% { transform: scale(1.15, 1); opacity: 0.16; }
   20%, 36% { transform: scale(0.45); opacity: 0.06; }
-  52% { transform: scale(1.25, 1); }
+  52% { transform: scale(1.25, 1); opacity: 0.16; }
   64% { transform: scale(0.8); }
-  78% { transform: scale(1.1, 1); }
-  100% { transform: none; }
+  78% { transform: scale(1.1, 1); opacity: 0.16; }
+  100% { transform: none; opacity: 0; }
 }
 @keyframes ch-slump {
   0% { transform: none; }

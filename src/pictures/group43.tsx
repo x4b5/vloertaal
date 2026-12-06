@@ -1,7 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import type { CharacterId } from '../components/Characters';
 import { Bust } from './bust';
-import { Arrow, BUST_SLEEVE, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle, limb, r1, type Pt } from './kit';
+import { Arrow, Ground, Move, PAL, Shade, Shine, Sparkle, r1, type Pt } from './kit';
 import { Pose, PoseFrame, poseParts } from './poses';
 
 /**
@@ -27,19 +26,6 @@ import { Pose, PoseFrame, poseParts } from './poses';
 /** Extra art in the bust's own 120 x 134 box (see Bust: the same placing). */
 function OnBust({ x, y, scale, children }: { x: number; y: number; scale: number; children: ReactNode }) {
   return <g transform={`translate(${r1(x)} ${r1(y)}) scale(${scale}) translate(-60 -134)`}>{children}</g>;
-}
-
-/** A forearm from a to b in a sleeve, with a darker cuff at b (bust box units): tapered, as on the busts. */
-function Forearm({ who, a, b, t = 13 }: { who: CharacterId; a: Pt; b: Pt; t?: number }) {
-  const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
-  const c: Pt = [b[0] - ((b[0] - a[0]) * 5) / len, b[1] - ((b[1] - a[1]) * 5) / len];
-  const bare = who === 'jada';
-  return (
-    <g>
-      <path d={limb(a, b, t, t * 0.82)} fill={bare ? SKIN[who][0] : BUST_SLEEVE[who][0]} />
-      {!bare && <path d={limb(c, b, t * 0.85, t * 0.82)} fill={BUST_SLEEVE[who][1]} />}
-    </g>
-  );
 }
 
 /** A spiral (the sign of "everything turns"), centred on (cx, cy). */
@@ -158,15 +144,15 @@ export default {
   // "misselijk": sick, about to throw up — Bram with green cheeks, a hand over his mouth, a green wavy line.
   'w.misselijk': () => (
     <g>
-      <Bust who="bram" x={54} y={128} scale={0.92} emotion="sick" tilt={-5} bold />
-      <OnBust x={54} y={128} scale={0.92}>
-        <ellipse cx="49" cy="70.5" rx="5.6" ry="4.6" fill={PAL.leaf} opacity=".75" />
-        <ellipse cx="71" cy="68" rx="5.4" ry="4.4" fill={PAL.leaf} opacity=".75" />
-        <Forearm who="bram" a={[100, 134]} b={[87, 92]} />
-        {/* The hand flat over the mouth, its back to us, the fingers across it (the kit's open hand,
-            5 December 2026) */}
-        <Hand pose="open" x={86} y={88} rotate={-74} scale={0.84} skin={SKIN.bram} />
-      </OnBust>
+      {/* The hand flat over the mouth, its back to us, the fingers across it (the kit's open hand,
+          5 December 2026), his arm from the shoulder, the elbow down (6 December 2026); the green
+          cheeks under it */}
+      <Bust who="bram" x={54} y={128} scale={0.92} emotion="sick" tilt={-5} bold reach={[{ side: 'r', pose: 'open', x: 77.9, y: 85.7, rotate: -74, scale: 0.77, elbow: [92, 124], under: (
+        <OnBust x={54} y={128} scale={0.92}>
+          <ellipse cx="49" cy="70.5" rx="5.6" ry="4.6" fill={PAL.leaf} opacity=".75" />
+          <ellipse cx="71" cy="68" rx="5.4" ry="4.4" fill={PAL.leaf} opacity=".75" />
+        </OnBust>
+      ) }]} />
       <path d="M90 24Q95 18 100 24T110 24M92 36Q96 31 100 36T108 36" fill="none" stroke={PAL.leaf} strokeWidth="4" strokeLinecap="round" />
     </g>
   ),
@@ -174,11 +160,8 @@ export default {
   // "benauwd": short of breath — Amina, her mouth open, a hand flat on her chest; short breath puffs.
   'w.benauwd': () => (
     <g>
-      <Bust who="amina" x={50} y={128} scale={0.84} emotion="worried" talk bold />
-      <OnBust x={50} y={128} scale={0.84}>
-        <Forearm who="amina" a={[100, 132]} b={[80, 114]} />
-        <Hand pose="open" x={82} y={113} rotate={-80} scale={0.7} skin={SKIN.amina} />
-      </OnBust>
+      {/* Her hand flat on her chest, her arm from the shoulder, the elbow down (6 December 2026) */}
+      <Bust who="amina" x={50} y={128} scale={0.84} emotion="worried" talk bold reach={[{ side: 'r', pose: 'open', x: 68.9, y: 110.4, rotate: -80, scale: 0.59, elbow: [84, 125] }]} />
       {/* Breath: three short puffs going out from the mouth */}
       <g fill="none" stroke={PAL.blueLight} strokeWidth="4.6" strokeLinecap="round">
         <path d="M82 79L91 73M84 89H94M82 99L91 105" />

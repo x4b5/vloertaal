@@ -1,5 +1,5 @@
 import type { JSX, ReactNode } from 'react';
-import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 
 /**
@@ -188,13 +188,11 @@ export default {
     <g>
       <Ground cx={78} cy={108} rx={32} ry={4} />
       <ShopShelf x={58} y={16} w={50} h={90} full={false} />
-      <Bust who="jada" x={37.1} y={128} scale={0.6} expr="pleased" />
-      {/* The tin held up to the gap on the middle board */}
-      <Move kind="from" dx={-20} dy={16}>
-        <Can x={63} y={78} w={14} h={19} color={PAL.red} shade={PAL.redShade} />
-        {/* Her fingers round the lower half of the tin (the hold pose), her yellow sleeve */}
-        <Hand pose="hold" x={70} y={107} scale={0.62} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
-      </Move>
+      {/* The tin held up to the gap on the middle board, her fingers round its lower half (the hold
+          pose); her arm from the shoulder brings it up (6 December 2026) */}
+      <Bust who="jada" x={37.1} y={128} scale={0.6} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 70, y: 104, rotate: 0, scale: 0.62, elbow: [72, 126], move: { kind: 'turn', turn: -30 }, hold: (
+        <Can x={63} y={88} w={14} h={19} color={PAL.red} shade={PAL.redShade} />
+      ) }]} />
     </g>
   ),
 

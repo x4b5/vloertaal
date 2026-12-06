@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Motion, PAL, SKIN } from '../kit';
+import { Motion, PAL } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -7,9 +7,8 @@ export default {
   // his head, ready to hit; red jagged anger lines burst out around him.
   'w.agressie': () => (
     <g strokeLinejoin="round">
-      <Bust who="bram" x={52} y={120} scale={0.74} emotion="angry" bold />
-      {/* The raised fist */}
-      <Hand pose="fist" x={92} y={68} rotate={8} scale={0.76} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={70} />
+      {/* The raised fist, the arm from the shoulder (6 December 2026) */}
+      <Bust who="bram" x={52} y={120} scale={0.74} emotion="angry" bold reach={[{ side: 'r', pose: 'fist', x: 96, y: 68, scale: 0.76, elbow: [100, 98] }]} />
       <Motion x={94} y={36} dir={-70} spread={70} n={3} len={8} gap={8} color={PAL.red} width={3.4} />
       {/* Anger bursting out */}
       <path d="M12 30L20 36L14 42L24 46" fill="none" stroke={PAL.red} strokeWidth="4" strokeLinecap="round" />

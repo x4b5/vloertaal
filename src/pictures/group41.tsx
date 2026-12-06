@@ -215,16 +215,16 @@ export default {
   // holding a blue building plan.
   'w.uitvoerder': () => (
     <g>
-      <Bust who="henk" x={44} y={120} scale={0.7} expr="pleased" />
+      {/* The plan: a blue sheet with the white lines of a floor plan. His hand holds the sheet by its
+          edge, between finger and thumb (pose "pinch"), his arm from the shoulder (6 December 2026) */}
+      <Bust who="henk" x={44} y={120} scale={0.7} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 69.7, y: 124.5, rotate: -8, scale: 0.62, elbow: [84, 138], hold: (
+        <g transform="rotate(-6 84 82)">
+          <rect x="58" y="62" width="52" height="42" rx="3" fill={PAL.blueShade} />
+          <rect x="58" y="60" width="52" height="42" rx="3" fill={PAL.blue} />
+          <path d="M67 69H101V93H67ZM67 81H84M84 69V86M92 93V84" fill="none" stroke={PAL.white} strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
+        </g>
+      ) }]} />
       <HardHat x={44} y={55.5} s={0.56} worn />
-      {/* The plan: a blue sheet with the white lines of a floor plan */}
-      <g transform="rotate(-6 84 82)">
-        <rect x="58" y="62" width="52" height="42" rx="3" fill={PAL.blueShade} />
-        <rect x="58" y="60" width="52" height="42" rx="3" fill={PAL.blue} />
-        <path d="M67 69H101V93H67ZM67 81H84M84 69V86M92 93V84" fill="none" stroke={PAL.white} strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
-      </g>
-      {/* His hand holds the sheet by its edge, between finger and thumb (5 December 2026, pose "pinch") */}
-      <Hand pose="pinch" x={69.7} y={124.5} rotate={-8} scale={0.62} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
     </g>
   ),
 

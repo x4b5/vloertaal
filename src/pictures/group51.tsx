@@ -153,13 +153,13 @@ export default {
   // On the intro card the finger comes to his shoulder, then the tap lines.
   'w.storen': () => (
     <g>
-      <Bust who="henk" x={74} y={124} scale={0.64} talk bold />
-      {/* The phone at his ear, his fingers round its back (5 December 2026, pose "hold") */}
-      <g transform="rotate(8 99 74)">
-        <rect x="93" y="54" width="13" height="38" rx="4" fill={PAL.slate} />
-        <rect x="93" y="54" width="4" height="38" rx="2" fill={PAL.steel} />
-      </g>
-      <Hand pose="hold" x={98.1} y={86} rotate={8} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={60} />
+      {/* The phone at his ear, his fingers round its back (pose "hold"), his arm from the shoulder (6 December 2026) */}
+      <Bust who="henk" x={74} y={124} scale={0.64} talk bold reach={[{ side: 'r', pose: 'hold', x: 96, y: 86, rotate: 4, scale: 0.6, elbow: [106, 114], hold: (
+        <g transform="rotate(4 97 74)">
+          <rect x="91" y="54" width="13" height="38" rx="4" fill={PAL.slate} />
+          <rect x="91" y="54" width="4" height="38" rx="2" fill={PAL.steel} />
+        </g>
+      ) }]} />
       {/* A finger taps his shoulder, seen from the side (5 December 2026, pose "press") */}
       <Move kind="from" dx={-18} dy={12}>
         <Hand pose="press" x={13.5} y={113} rotate={70} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={40} />
