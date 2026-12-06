@@ -156,7 +156,7 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 | Vervoer en bezorging | Ik kan zeggen dat de klant niet thuis is. | A1 · spreken |
 |  | Ik kan de buren vragen een pakket aan te nemen. | op weg naar A2 · gesprekken |
 |  | Ik kan vragen wie mijn route en mijn tijden bepaalt. | op weg naar A2 · spreken |
-| Voorraad, retouren en de koelcel | Ik kan zeggen dat er een verschil is in de voorraad. | A1 · spreken |
+| Voorraad, retouren en de koelcel | Ik kan zeggen dat de voorraad niet klopt. | A1 · spreken |
 |  | Ik kan vragen wat een foutmelding betekent. | A1 · gesprekken |
 | Tegels, stuc en verf | Ik kan om de lijmkam of de troffel vragen. | A1 · spreken |
 |  | Ik kan vragen waar ik met de tegels begin. | A1 · gesprekken |

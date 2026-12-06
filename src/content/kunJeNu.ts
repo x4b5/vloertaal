@@ -325,7 +325,7 @@ export const KUN_TAAL: KunOnderwerp[] = [
   // Voorraad, retouren en de koelcel (6 December 2026, the third own unit of Logistiek): two lines;
   // the translations follow with those of its lessons (src/content/translationPending.ts).
   onderwerp('u.stock', 'Voorraad, retouren en de koelcel', [
-    ['Ik kan zeggen dat er een verschil is in de voorraad.', 'A1', 'spreken', 'I can say that there is a difference in the stock.'],
+    ['Ik kan zeggen dat de voorraad niet klopt.', 'A1', 'spreken', 'I can say that the stock is not right.'],
     ['Ik kan vragen wat een foutmelding betekent.', 'A1', 'gesprekken', 'I can ask what an error message means.'],
   ]),
   // Tegels, stuc en verf (20 November 2026): one line per lesson, the next lessons add theirs.

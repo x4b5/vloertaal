@@ -5410,7 +5410,7 @@ const foodintakeStockTips: CultureTip[] = [
     'Check first, then sign',
     'At goods in you are the first check of the food. Before the driver leaves, check the delivery: is it cold enough, is the packing whole and clean, is the date good, and does it match the packing slip? Measure the temperature the way your company does it, and write it down. Is something wrong? Do not take it in: tell your shift leader, and write it on the packing slip. Sign only when everything is right. Cold and frozen food goes to the cold room at once: it does not wait at the door.',
     ['Ik teken pas als alles klopt.', 'I only sign when everything is right.'],
-    'A delivery of meat comes in. The driver is in a hurry: “Just sign, it is fine.” What do you do?',
+    'A delivery of meat comes in. The driver is in a hurry: "Just sign, it is fine." What do you do?',
     [
       'Check it first, then sign.',
       'Sign: the driver knows it.',
@@ -5423,7 +5423,7 @@ const foodintakeStockTips: CultureTip[] = [
     'dough',
     '🍞',
     'Hot trays, and hands out of the mixer',
-    'In a bakery the oven and the dough mixer are the big dangers. Take hot trays only with dry oven gloves: heat goes through a wet glove. Mark a hot tray the way your bakery does it, and say “Heet!” when you put it down. Open the oven door and step back for a moment: hot steam comes out. Never put your hand in a dough mixer that is running: switch it off and wait until it stands still. Flour dust is bad for your lungs: do not blow it away, and do not shake the bags hard.',
+    'In a bakery the oven and the dough mixer are the big dangers. Take hot trays only with dry oven gloves: heat goes through a wet glove. Mark a hot tray the way your bakery does it, and say "Heet!" when you put it down. Open the oven door and step back for a moment: hot steam comes out. Never put your hand in a dough mixer that is running: switch it off and wait until it stands still. Flour dust is bad for your lungs: do not blow it away, and do not shake the bags hard.',
     ['Pas op, heet!', 'Careful, hot!'],
     'The dough mixer is running. Some dough sticks to the side of the bowl. What do you do?',
     [
@@ -5457,12 +5457,12 @@ const foodintakeStockTips: CultureTip[] = [
     'fifo',
     '⏳',
     'Two dates, and the oldest first',
-    'FIFO means: what came in first, goes out first. Put new stock behind the old stock, and use the oldest first. Look at the date on every box, bag or tub. “Te gebruiken tot” (use by) is about safety: after that date the food is not safe any more. “Ten minste houdbaar tot” (best before) is about quality. Is something past its date? Do not use it: put it apart and tell your shift leader. When you open a bag or a tub, write the date on it.',
+    'FIFO means: what came in first, goes out first. Put new stock behind the old stock, and use the oldest first. Look at the date on every box, bag or tub. "Te gebruiken tot" (use by) is about safety: after that date the food is not safe any more. "Ten minste houdbaar tot" (best before) is about quality. Is something past its date? Do not use it: put it apart and tell your shift leader. When you open a bag or a tub, write the date on it.',
     ['Deze is over de datum. Ik zet hem apart.', 'This one is past its date. I am putting it aside.'],
     'You bring new boxes of cheese. Old boxes of the same cheese are still on the shelf. What do you do?',
     [
       'Put the new boxes behind the old ones.',
-      'Put the new boxes in front.',
+      'Put the new boxes in front of the old ones.',
       'Put them where there is room.',
     ],
     'Then the old cheese is used first, before its date has passed.',
@@ -5477,9 +5477,9 @@ const foodintakeStockTips: CultureTip[] = [
     ['Deze is gebruikt. Hij kan niet terug.', 'This one has been used. It cannot go back.'],
     'A returned phone box is open. The phone looks new, but the charger is missing. What do you do?',
     [
-      'Do not put it back; report what is missing.',
+      'Keep it apart, and report what is missing.',
       'Put it back: the phone is new.',
-      'Take a charger from another box.',
+      'Take a charger from another phone box.',
     ],
     'The next customer must get a complete product. Your company decides what happens with this one.',
     HOUSE_LINE,
@@ -5490,7 +5490,7 @@ const foodintakeStockTips: CultureTip[] = [
     'Count what you see',
     'At a stocktake you count every location, also when it looks full or empty. Count what you really see, not what the list or the scanner says. Count a pallet by layers: the boxes of one layer times the number of layers. Then check for a gap in the middle. Is there a difference? Count again, and then report it. Never change a number to make it fit. Do not move stock during the count, unless your team leader asks you to.',
     ['Ik heb het twee keer geteld.', 'I have counted it twice.'],
-    'You count 38 boxes. The list says 40. A colleague says: “Just write 40.” What do you do?',
+    'You count 38 boxes. The list says 40. A colleague says: "Just write 40." What do you do?',
     [
       'Count again, then write what you see.',
       'Write 40, the same as the list.',
@@ -5506,7 +5506,7 @@ const foodintakeStockTips: CultureTip[] = [
     'The system only knows what you scan',
     'The system only knows what you scan. Scan every item and every location, also when you are in a hurry: one wrong scan means a wrong order for a customer, or wrong stock. Does the scanner show an error? Read it, and do not just press OK. Do you not understand it? Ask, and show the screen. Type a code by hand only when your company allows it. Log in with your own code, never with a colleague’s: the system writes down who did what.',
     ['Ik begrijp deze foutmelding niet. Kun je even kijken?', 'I don’t understand this error message. Can you have a look?'],
-    'Your scanner shows an error. You are in a hurry. A colleague says: “Just press OK.” What do you do?',
+    'Your scanner shows an error. You are in a hurry. A colleague says: "Just press OK." What do you do?',
     [
       'Read it, and ask if it is not clear.',
       'Press OK and go on.',

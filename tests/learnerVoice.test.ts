@@ -354,6 +354,15 @@ const PENDING_RECORDING = new Set<string>([
   'Nee, afgekeurd. Het profiel van de banden is te laag.',
   'Bijna. Ik haal de beschermhoezen er nog af.',
   'Ja. Eerst pomp ik hem op, dan zoek ik het gat.',
+  // The third own units of Voedingsindustrie and Logistiek (u.foodintake and u.stock, 6 December 2026):
+  'Nee, die sturen we terug.',
+  'Nee, die komt net uit de oven. Hij is heet.',
+  'Zet hem eerst uit. Nooit met je hand erin!',
+  'De oudste. Die staat vooraan.',
+  'Niet terug op voorraad. Ik vraag het aan de teamleider.',
+  'Veertig. Maar op de lijst staat vijftig.',
+  'Ik heb een artikel overgeslagen. Het vak was leeg.',
+  'Niet aanraken. Ik meld het meteen.',
 ]);
 
 
