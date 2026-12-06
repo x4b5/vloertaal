@@ -19,9 +19,8 @@ export default {
   // "nog een keer": one more time — Jada cups her hand to her ear: "say it again?"
   'w.nogeenkeer': () => (
     <g>
-      <Bust who="jada" x={46} y={118} scale={0.72} expr="thinking" />
-      {/* Hand cupped behind the ear */}
-      <Hand pose="open" x={68.5} y={94} rotate={-14} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} mirror />
+      {/* Hand cupped behind the ear, the elbow down and out (6 December 2026) */}
+      <Bust who="jada" x={46} y={118} scale={0.72} expr="thinking" reach={[{ side: 'r', x: 67, y: 90, rotate: -12, scale: 0.62, mirror: true, elbow: [86, 112] }]} />
       {/* Sound arriving at the ear */}
       <path d="M92 54Q97 62 92 70M100 50Q108 62 100 76" fill="none" stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" />
       {/* Her question: "again?" — a bubble with a loop-back arrow */}
@@ -63,13 +62,13 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the box is lifted up once).
   'w.helpen': () => (
     <g>
-      <Bust who="amina" x={36} y={114} scale={0.6} expr="disappointed" />
+      {/* Her hand on the side of the box, her arm from the shoulder (6 December 2026) */}
+      <Bust who="amina" x={36} y={114} scale={0.6} expr="disappointed" reach={[{ side: 'r', pose: 'side', x: 40, y: 110, rotate: 12, scale: 0.5, elbow: [50, 130], hold: (
+        <Move kind="from" dy={18} once><Box x={44} y={86} w={44} h={22} depth={11} /></Move>
+      ) }]} />
       {/* Amina is straining: sweat drops */}
       <path d="M12 40Q8 46 12 48Q16 46 12 40ZM58 36Q54 42 58 44Q62 42 58 36Z" fill={PAL.sky} />
       <Move kind="from" dy={18} once>
-        <Box x={44} y={86} w={44} h={22} depth={11} />
-        {/* Amina's hand on the side of the box */}
-        <Hand pose="side" x={38} y={114} rotate={12} scale={0.5} skin={SKIN.amina} sleeve={[PAL.greenShade, '#2a5e38']} />
         {/* The helping hand: flat, palm up, under the box */}
         <Hand pose="side" x={116} y={112} rotate={-92} scale={0.66} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
       </Move>

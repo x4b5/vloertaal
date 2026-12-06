@@ -108,21 +108,21 @@ export default {
     <g>
       <Bust who="bram" x={31} y={72} scale={0.46} expr="pleased" />
       <Bust who="jada" x={89} y={72} scale={0.46} expr="pleased" flip />
-      <Bust who="amina" x={54} y={122} scale={0.8} expr="pleased" />
-      {/* Hi-vis vest over her fleece, in the bust's own box */}
-      <g transform="translate(54 122) scale(0.8) translate(-60 -134)">
-        <path d="M25 134L26.5 112Q29 101 40 97L53 134ZM95 134L93.5 112Q91 101 80 97L67 134Z" fill={PAL.yellow} />
-        <path d="M84 100Q91 103 93.5 112L95 134H86Z" fill={PAL.yellowShade} />
-        <path d="M27 121H49M71 121H93" stroke={PAL.silver} strokeWidth="6" />
-        <path d="M27 123.4H49M71 123.4H93" stroke={PAL.silverShade} strokeWidth="1.4" />
-      </g>
-      {/* Clipboard */}
-      <rect x="77" y="73" width="30" height="38" rx="3" fill={PAL.cardDark} />
-      <rect x="80" y="77" width="24" height="31" rx="1.6" fill={PAL.white} />
-      <rect x="85.5" y="70" width="13" height="7.5" rx="2.4" fill={PAL.steel} />
-      <path d="M85 86H99M85 93H99M85 100H94" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-      {/* Her hand holds the board by its edge, between finger and thumb (5 December 2026, pose "pinch") */}
-      <Hand pose="pinch" x={75.3} y={121.8} rotate={-4} scale={0.58} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* Hi-vis vest over her fleece, in the bust's own box; her own arm holds the board by its
+          edge, between finger and thumb (pose "pinch"), from her shoulder (6 December 2026) */}
+      <Bust who="amina" x={54} y={122} scale={0.8} expr="pleased"
+        wear={<>
+          <path d="M25 134L26.5 112Q29 101 40 97L53 134ZM95 134L93.5 112Q91 101 80 97L67 134Z" fill={PAL.yellow} />
+          <path d="M84 100Q91 103 93.5 112L95 134H86Z" fill={PAL.yellowShade} />
+          <path d="M27 121H49M71 121H93" stroke={PAL.silver} strokeWidth="6" />
+          <path d="M27 123.4H49M71 123.4H93" stroke={PAL.silverShade} strokeWidth="1.4" />
+        </>}
+        reach={[{ side: 'r', pose: 'pinch', x: 75.3, y: 121.8, rotate: -4, scale: 0.58, elbow: [92, 134], hold: <>
+          <rect x="77" y="73" width="30" height="38" rx="3" fill={PAL.cardDark} />
+          <rect x="80" y="77" width="24" height="31" rx="1.6" fill={PAL.white} />
+          <rect x="85.5" y="70" width="13" height="7.5" rx="2.4" fill={PAL.steel} />
+          <path d="M85 86H99M85 93H99M85 100H94" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+        </> }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

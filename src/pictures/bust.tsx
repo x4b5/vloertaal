@@ -102,7 +102,21 @@ export interface Reach {
   move?: { kind: MoveKind; turn?: number; once?: boolean };
   /** Drawn just before the hand (a held thing). */
   hold?: ReactNode;
+  /** Drawn just after the hand (a thing that lies on the fingers). */
+  over?: ReactNode;
 }
+
+/** Like `limb`, but cut off straight at q (a sleeve's hem); `round` false cuts p straight as well. */
+function stub([x1, y1]: Pt, [x2, y2]: Pt, w1: number, w2: number, round = true): string {
+  const len = Math.hypot(x2 - x1, y2 - y1);
+  const nx = -(y2 - y1) / len;
+  const ny = (x2 - x1) / len;
+  const p = (x: number, y: number, s: number, w: number) => `${r1(x + (s * nx * w) / 2)} ${r1(y + (s * ny * w) / 2)}`;
+  return `M${p(x1, y1, 1, w1)}L${p(x2, y2, 1, w2)}L${p(x2, y2, -1, w2)}L${p(x1, y1, -1, w1)}${round ? `A${r1(w1 / 2)} ${r1(w1 / 2)} 0 0 0 ${p(x1, y1, 1, w1)}` : ''}Z`;
+}
+
+/** The point a fraction t of the way from p to q. */
+const at = (p: Pt, q: Pt, t: number): Pt => [p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t];
 
 /**
  * The parts of a reaching arm (6 December 2026, the owner: "zorg dat de arm niet los staat van het
@@ -127,13 +141,19 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   const into: Pt = [W[0] - Math.sin(rad) * back, W[1] + Math.cos(rad) * back];
   const wW = (bare ? 15 : 22) * hs;
   const wE = Math.max(wW * (bare ? 1.25 : 1.06), (bare ? 14 : 15) * (k / 0.72));
-  const wS = Math.max(wE * 1.1, 18 * (k / 0.72));
+  const wS = Math.max(wE * 1.1, (bare ? 16 : 18) * (k / 0.72));
+  // Jada's short T-shirt sleeve over the top of the arm: cut off straight, with a hem in its shade,
+  // so it reads apart from her body (not a ball on the shoulder).
+  const upperLen = Math.hypot(E[0] - S[0], E[1] - S[1]);
+  const sl = Math.min(0.5, (13 * k) / 0.72 / upperLen);
+  const hem = (2.4 * k) / 0.72 / upperLen;
   const upper = (
     <g>
       <path d={limb(S, E, wS, wE)} fill={bare ? skin[0] : sleeve} />
-      {bare && <path d={limb(S, [S[0] + (E[0] - S[0]) * 0.42, S[1] + (E[1] - S[1]) * 0.42], wS * 1.14, wS * 1.06)} fill={sleeve} />}
       {/* The shade on the underside of the upper arm */}
       <path d={limb([S[0] + (E[0] - S[0]) * 0.25, S[1] + (E[1] - S[1]) * 0.25], E, wS * 0.34, wE * 0.3)} fill={bare ? skin[1] : cuff} opacity=".45" transform={`translate(0 ${r1(wE * 0.3)})`} />
+      {bare && <path d={stub(S, at(S, E, sl), wS * 1.16, wS * 1.12)} fill={sleeve} />}
+      {bare && <path d={stub(at(S, E, sl - hem), at(S, E, sl), wS * 1.13, wS * 1.12, false)} fill={cuff} />}
     </g>
   );
   const lower = (
@@ -142,6 +162,7 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
       <path d={limb(E, into, wE, wW)} fill={bare ? skin[0] : sleeve} />
       {a.hold}
       <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} />
+      {a.over}
     </>
   );
   return { upper, lower: a.move ? <Move kind={a.move.kind} turn={a.move.turn} once={a.move.once} at={E}>{lower}</Move> : lower };

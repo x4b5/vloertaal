@@ -132,9 +132,9 @@ export default {
   // Jada, the new colleague; both pleased: he is her buddy.
   'w.buddy': () => (
     <g>
-      <Bust who="jada" x={38} y={124} scale={0.58} expr="pleased" />
-      <Bust who="bram" x={84} y={122} scale={0.62} expr="pleased" flip />
-      <Hand pose="side" x={70} y={104} rotate={-96} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={22} mirror />
+      <Bust who="jada" x={35} y={124} scale={0.58} expr="pleased" />
+      {/* His flat hand on her shoulder, his arm from his own shoulder (6 December 2026) */}
+      <Bust who="bram" x={86} y={122} scale={0.62} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 58, y: 106, rotate: -96, scale: 0.46, mirror: true, elbow: [62, 121] }]} />
     </g>
   ),
 
