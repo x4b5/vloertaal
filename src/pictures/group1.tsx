@@ -29,11 +29,8 @@ export default {
   // as a real wave (the owner, 30 November 2026: it used to snap back to the side between rounds).
   'w.hallo': () => (
     <g>
-      <Bust who="bram" x={48} y={112} scale={0.72} expr="joy" />
-      <Move kind="wave" turn={-18} at={[92, 100]}>
-        <Hand pose="open" x={95} y={74} rotate={14} scale={0.78} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-      </Move>
-      <Motion x={100} y={26} dir={-40} spread={70} len={8} gap={8} color={PAL.sky} width={3.8} />
+      <Bust who="bram" x={48} y={112} scale={0.72} expr="joy" reach={[{ side: 'r', x: 101, y: 60, rotate: 6, scale: 0.74, fore: 27, move: { kind: 'wave', turn: -14 } }]} />
+      <Motion x={106} y={22} dir={-40} spread={70} len={8} gap={8} color={PAL.sky} width={3.8} />
     </g>
   ),
 

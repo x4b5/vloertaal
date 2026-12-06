@@ -1,7 +1,7 @@
 import { useId, type ReactNode } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Emotion, Expr } from '../components/Faces';
-import { BUST, BUST_TORSO, BustArmsArt, PAL, SKIN, limb, r1, type BustArms } from './kit';
+import { BUST, BUST_SLEEVE, BUST_TORSO, BustArmsArt, Hand, Move, PAL, SKIN, limb, r1, type BustArms, type HandPose, type MoveKind, type Pt } from './kit';
 
 // Out of the kit (./kit.tsx) since 4 November 2026: the cast's head is app code, and the kit stays
 // free of it, so the kit can sit in the file that does not change with each deploy (vite.config.ts).
@@ -13,7 +13,7 @@ import { BUST, BUST_TORSO, BustArmsArt, PAL, SKIN, limb, r1, type BustArms } fro
  * For pictures about feelings: `emotion` gives a clear (still calm, adult) face, `tilt` tilts
  * the head (degrees, + is clockwise) and `arms` adds body language (see BustArms).
  */
-export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emotion, squint = false, flip = false, talk = false, tilt = 0, arms, bold = false }: {
+export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emotion, squint = false, flip = false, talk = false, tilt = 0, arms, bold = false, reach = [] }: {
   who: CharacterId; x?: number; y?: number; scale?: number; expr?: Expr; squint?: boolean;
   /** A clear feeling instead of the calm `expr`. */
   emotion?: Emotion;
@@ -27,17 +27,83 @@ export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emot
   arms?: BustArms;
   /** Features a little larger and bolder, for small pictures. */
   bold?: boolean;
+  /** Arms that reach out to a hand on the card, joined at the shoulder (see Reach). */
+  reach?: Reach[];
 }) {
   const id = `bt-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  const parts = reach.map((a) => reachParts(who, x, y, scale, a));
   return (
-    <g transform={`translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
-      {BUST_TORSO[who](id)}
-      <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
-        <CastHead who={who} expr={expr} emotion={emotion} squint={squint} talk={talk} bold={bold} gaze={[0, 0]} collar />
+    <g>
+      {parts.map((p, i) => <g key={i}>{p.upper}</g>)}
+      <g transform={`translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
+        {BUST_TORSO[who](id)}
+        <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
+          <CastHead who={who} expr={expr} emotion={emotion} squint={squint} talk={talk} bold={bold} gaze={[0, 0]} collar />
+        </g>
+        {arms && <BustArmsArt who={who} arms={arms} />}
       </g>
-      {arms && <BustArmsArt who={who} arms={arms} />}
+      {parts.map((p, i) => <g key={i}>{p.lower}</g>)}
     </g>
   );
+}
+
+/** One arm of a bust that reaches out to a hand (see Bust's `reach`). */
+export interface Reach {
+  /** The bust's shoulder on the viewer's left ('l') or right ('r'). */
+  side: 'l' | 'r';
+  /** The hand as the kit's Hand draws it: the wrist at (x, y), fingers up turned by `rotate`. */
+  x: number;
+  y: number;
+  rotate?: number;
+  scale?: number;
+  pose?: HandPose;
+  mirror?: boolean;
+  /** Forearm length on the card, from the wrist back to the elbow (straight on from the hand). */
+  fore?: number;
+  /** The forearm and hand wave or turn about the elbow. */
+  move?: { kind: MoveKind; turn?: number };
+  /** Drawn just before the hand (a held thing). */
+  hold?: ReactNode;
+}
+
+/**
+ * The parts of a reaching arm (6 December 2026, the owner: "zorg dat de arm niet los staat van het
+ * lijf maar als een onderdeel werkt"): the upper arm starts inside the shoulder, under the clothes'
+ * shoulder (drawn before the torso), the elbow sits where the forearm (straight on from the hand)
+ * ends, and the forearm and the kit's hand are drawn over the body.
+ */
+function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reach) {
+  const [sleeve, cuff] = BUST_SLEEVE[who];
+  const skin = SKIN[who];
+  const bare = who === 'jada';
+  const S: Pt = [bx + ((a.side === 'l' ? 29 : 91) - 60) * k, by + (101 - 134) * k];
+  const rot = a.rotate ?? 0;
+  const hs = a.scale ?? 0.8;
+  const fore = a.fore ?? 28;
+  const rad = (rot * Math.PI) / 180;
+  const W: Pt = [a.x, a.y];
+  const E: Pt = [W[0] - Math.sin(rad) * fore, W[1] + Math.cos(rad) * fore];
+  const into: Pt = [W[0] - Math.sin(rad) * 6 * hs, W[1] + Math.cos(rad) * 6 * hs];
+  const wW = 22 * hs;
+  const wE = Math.max(wW * 1.06, 15 * (k / 0.72));
+  const wS = Math.max(wE * 1.1, 18 * (k / 0.72));
+  const upper = (
+    <g>
+      <path d={limb(S, E, wS, wE)} fill={bare ? skin[0] : sleeve} />
+      {bare && <path d={limb(S, [S[0] + (E[0] - S[0]) * 0.42, S[1] + (E[1] - S[1]) * 0.42], wS * 1.14, wS * 1.06)} fill={sleeve} />}
+      {/* The shade on the underside of the upper arm */}
+      <path d={limb([S[0] + (E[0] - S[0]) * 0.25, S[1] + (E[1] - S[1]) * 0.25], E, wS * 0.34, wE * 0.3)} fill={bare ? skin[1] : cuff} opacity=".45" transform={`translate(0 ${r1(wE * 0.3)})`} />
+    </g>
+  );
+  const lower = (
+    <>
+      <circle cx={r1(E[0])} cy={r1(E[1])} r={r1(wE / 2)} fill={bare ? skin[0] : sleeve} />
+      <path d={limb(E, into, wE, wW)} fill={bare ? skin[0] : sleeve} />
+      {a.hold}
+      <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} />
+    </>
+  );
+  return { upper, lower: a.move ? <Move kind={a.move.kind} turn={a.move.turn} at={E}>{lower}</Move> : lower };
 }
 
 /**
