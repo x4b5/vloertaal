@@ -1,12 +1,15 @@
 import { WordPicture } from '../pictures';
 import { gloss, said, ui, uiCount, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
-import type { Theme, ThemeGroup } from '../content/themes';
+import type { SectorBlock, Theme, ThemeGroup } from '../content/themes';
+import { sectors, type SectorId } from '../content/sectors';
+import { SECTOR_PICTURES } from './Sector';
 import type { Unit } from '../content/types';
 import { unitDone } from '../lib/certificate';
 import { dutchUi } from '../lib/track';
-import { CheckIcon } from './Icons';
+import { CheckIcon, ChevronDownIcon } from './Icons';
 import { NlPair } from './NlPair';
+import { HelpText } from './Bi';
 import { BeNote } from './BeNote';
 import { lifeThemeHere } from '../content/taalBe';
 
@@ -31,10 +34,24 @@ export function themeNl(theme: Theme, lang?: HelpLanguage): string {
   return theme.id === 'theme.life' && !dutchUi(lang) && lifeThemeHere() === 'be' ? BE_LIFE.titleNl : theme.titleNl;
 }
 
-/** A group's Dutch name and its help-language name ("Andere sectoren" for the other sectors). */
+/** A sector's Dutch name and its help-language name. */
+export function sectorNames(id: SectorId, lang?: HelpLanguage): { nl: string; text: Bilingual } {
+  const s = sectors.find((x) => x.id === id)!;
+  return { nl: s.nl, text: dutchUi(lang) ? { en: s.nl, lang } : ui(s.key, lang) };
+}
+
+/** A group's Dutch name and its help-language name ("Andere sectoren" for the other sectors;
+ *  "Jouw sector · Bouw" for the learner's own sector). */
 function groupNames(group: ThemeGroup, lang?: HelpLanguage): { nl: string; text: Bilingual } {
   if (!group.theme) return { nl: 'Andere sectoren', text: ui('otherSectors', lang) };
-  return { nl: themeNl(group.theme, lang), text: themeText(group.theme, lang) };
+  const nl = themeNl(group.theme, lang);
+  const text = themeText(group.theme, lang);
+  if (!group.sector) return { nl, text };
+  const s = sectorNames(group.sector, lang);
+  // Both halves in the help language, or both in English (never half and half).
+  const help = text.help && s.text.help ? `${text.help} · ${s.text.help}` : undefined;
+  const en = dutchUi(lang) ? `${text.en} · ${s.nl}` : `${text.en} · ${s.text.en}`;
+  return { nl: `${nl} · ${s.nl}`, text: { en, help, lang: text.lang ?? lang } };
 }
 
 /** How many of these topics are finished. */
@@ -79,3 +96,45 @@ export function ThemeHeadRow({ group, lang, completed, counted = group.units, du
   );
 }
 
+
+/**
+ * One sector inside "Andere sectoren" (or inside "Jouw sector" with no sector chosen): a row that
+ * opens and closes that sector's topics (the owner's choice, 6 December 2026: each sector a theme
+ * of its own, closed until tapped, so the list is 18 short rows instead of 37 cards). Its picture
+ * is the sector's own (as on "Kies je sector"), its names Dutch and help language, then how many
+ * topics, and a calm check once all of them are finished.
+ */
+export function SectorBlockRow({ block, lang, completed, open, onToggle }: {
+  block: SectorBlock;
+  lang?: HelpLanguage;
+  completed: Record<string, unknown>;
+  open: boolean;
+  onToggle: () => void;
+}) {
+  const { nl, text } = sectorNames(block.sector, lang);
+  const of = block.units.length;
+  const n = groupDone(block.units, completed);
+  const done = of > 0 && n === of;
+  const word = uiCount('topicsUnit', of, lang);
+  const rtl = lang?.dir === 'rtl';
+  const spoken = `${dutchUi(lang) ? nl : `${said(text)} · ${nl}`} · ${n} / ${of} ${said(word)}`;
+  return (
+    <li className={`sector-block ${open ? 'is-open' : ''}`} data-sector={block.sector}>
+      <button type="button" className={`sector-row ${done ? 'sector-row-done' : ''}`} aria-expanded={open} aria-controls={`sector-${block.sector}`} aria-label={spoken} onClick={onToggle}>
+        <WordPicture className="sector-pic" id={SECTOR_PICTURES[block.sector]} emoji="" size={36} />
+        <span className="sector-names" dir={rtl ? 'rtl' : undefined} aria-hidden>
+          {/* The work-rules track (all Dutch): the Dutch name alone, as big as in the language course. */}
+          {dutchUi(lang) ? <span className="sector-nl" lang="nl">{nl}</span> : <NlPair nlFirst nl={nl} nlClass="sector-nl" dir={rtl ? 'ltr' : undefined} className="sector-help" text={text} />}
+          <span className="rb-count sector-count">
+            <b className="rb-count-n" dir="ltr">{n > 0 ? `${n} / ${of}` : of}</b>
+            {word.help && lang ? <HelpText className="rb-count-word" text={word.help} lang={lang} /> : <span className="rb-count-word" lang="en">{word.en}</span>}
+          </span>
+        </span>
+        <span className="sector-end" aria-hidden>
+          {done && <span className="theme-check"><CheckIcon size={14} /></span>}
+          <ChevronDownIcon size={20} className="sector-chev" />
+        </span>
+      </button>
+    </li>
+  );
+}

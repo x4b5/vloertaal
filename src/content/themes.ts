@@ -1,4 +1,5 @@
 import { nlId } from './regels/be/ids';
+import { sectorGroups, unitSector, type SectorChoice, type SectorId } from './sectors';
 import type { Track } from '../lib/track';
 import type { Unit } from './types';
 
@@ -123,12 +124,39 @@ export function themeUnitIds(theme: ThemeId, track: Track): string[] {
   return THEME_UNITS[theme][track];
 }
 
+/** One sector's topics inside a group (All topics: a row that opens and closes them). */
+export interface SectorBlock {
+  sector: SectorId;
+  units: Unit[];
+}
+
 /** One group of a list: a theme (or the other sectors, `theme` undefined) and its units. */
 export interface ThemeGroup {
   /** 'other' for "Andere sectoren", else the theme's id. */
   key: ThemeId | 'other';
   theme?: Theme;
   units: Unit[];
+  /** "Jouw sector" with a sector chosen: that sector, named in the header ("Jouw sector · Bouw"). */
+  sector?: SectorId;
+  /** Many sectors' topics (the other sectors, or every sector with none chosen): split per sector,
+   *  each sector a theme of its own (the owner's choice, 6 December 2026). */
+  blocks?: SectorBlock[];
+}
+
+/** The sectors in the order of the sector choice ("Kies je sector": Bouw, Techniek, Garage, ...). */
+export const SECTOR_ORDER: SectorId[] = sectorGroups.flatMap((g) => g.sectors);
+
+/**
+ * Units split per sector, in SECTOR_ORDER, each sector's units in the order given; sectors with no
+ * unit left out. A unit of no sector (none should be here) goes in a block of the last sector it
+ * follows, so it is never lost.
+ */
+export function sectorBlocks(list: Unit[]): SectorBlock[] {
+  const blocks: SectorBlock[] = SECTOR_ORDER.map((sector) => ({ sector, units: list.filter((u) => unitSector(u.id) === sector) }));
+  const loose = list.filter((u) => unitSector(u.id) === undefined);
+  const kept = blocks.filter((b) => b.units.length > 0);
+  if (loose.length && kept.length) kept[kept.length - 1].units.push(...loose);
+  return kept;
 }
 
 /**
@@ -146,12 +174,20 @@ export function groupByTheme(list: Unit[]): ThemeGroup[] {
 
 /**
  * The groups of All topics: the learner's own course (`main`, in route order) by theme, then the
- * other sectors' units as one group of their own ("Andere sectoren"), as before. So "Jouw sector"
- * holds the learner's own sector unit(s), and the others stay apart at the foot.
+ * other sectors' units as one group of their own ("Andere sectoren"). So "Jouw sector" holds the
+ * learner's own sector unit(s), and the others stay apart at the foot. Since 6 December 2026 (the
+ * owner's choice) each sector there is a theme of its own: the group's `blocks`, one per sector,
+ * in the order of the sector choice; a learner with no sector gets the same blocks under "Jouw
+ * sector". With `sector` given, "Jouw sector" names it.
  */
-export function planGroups(plan: { main: Unit[]; other: Unit[] }): ThemeGroup[] {
-  const groups = groupByTheme(plan.main);
-  if (plan.other.length) groups.push({ key: 'other', units: plan.other });
+export function planGroups(plan: { main: Unit[]; other: Unit[] }, sector?: SectorChoice): ThemeGroup[] {
+  const groups = groupByTheme(plan.main).map((g): ThemeGroup => {
+    if (g.key !== 'theme.sector') return g;
+    // With a sector: "Jouw sector · Bouw". With none ("Weet ik nog niet"): every sector a block of its own.
+    if (sector && sector !== 'none') return { ...g, sector };
+    return { ...g, blocks: sectorBlocks(g.units) };
+  });
+  if (plan.other.length) groups.push({ key: 'other', units: plan.other, blocks: sectorBlocks(plan.other) });
   return groups;
 }
 
