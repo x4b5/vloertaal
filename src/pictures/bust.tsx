@@ -74,7 +74,7 @@ export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emot
 }
 
 /** Sample sheet switch (6 December 2026): busts with sloping shoulders and hanging arms; off until the owner chooses. */
-export const BUST_HANG = false;
+export const BUST_HANG = true;
 
 /**
  * The torso in the box with sloping shoulders: each side either ends in a rounded shoulder that a
