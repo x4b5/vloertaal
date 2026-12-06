@@ -41,15 +41,20 @@ export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emot
   // the viewer's right is the box's left when the bust is flipped.
   const cutR = reach.some((a) => a.side === (flip ? 'l' : 'r'));
   const cutL = reach.some((a) => a.side === (flip ? 'r' : 'l'));
+  // Sample sheet 6 December 2026: the bust with sloping shoulders and hanging upper arms (as the app's
+  // cast), instead of the broad round shoulders that read as arms flattened against the body.
+  const hang = BUST_HANG && !arms;
+  const hangL = hang && !cutL;
+  const hangR = hang && !cutR;
   const shadeFlank = reach.some((a) => a.side === 'r');
   return (
     <g>
       {parts.map((p, i) => <g key={i}>{p.upper}</g>)}
       <g transform={`translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
-        {cutR || cutL ? (
+        {cutR || cutL || hang ? (
           <>
             <defs>
-              <clipPath id={`${id}-cut`}><path d={flankClip(cutL, cutR)} /></clipPath>
+              <clipPath id={`${id}-cut`}><path d={hang ? shoulderClip(cutL ? 'reach' : 'hang', cutR ? 'reach' : 'hang') : flankClip(cutL, cutR)} /></clipPath>
             </defs>
             <g clipPath={`url(#${id}-cut)`}>{BUST_TORSO[who](id)}{wear}</g>
             {shadeFlank && <path d={FLANK_SHADE} fill="#1b2329" opacity=".2" transform={flip ? 'translate(120 0) scale(-1 1)' : undefined} />}
@@ -57,6 +62,7 @@ export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emot
             {who === 'henk' && cutL && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" transform="translate(120 0) scale(-1 1)" />}
           </>
         ) : <>{BUST_TORSO[who](id)}{wear}</>}
+        {(hangL || hangR) && <HangArms who={who} id={id} left={hangL} right={hangR} />}
         <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
           <CastHead who={who} expr={expr} emotion={emotion} squint={squint} talk={talk} bold={bold} gaze={[0, 0]} collar />
         </g>
@@ -64,6 +70,44 @@ export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emot
       </g>
       {parts.map((p, i) => <g key={i}>{p.lower}</g>)}
     </g>
+  );
+}
+
+/** Sample sheet switch (6 December 2026): busts with sloping shoulders and hanging arms; off until the owner chooses. */
+export const BUST_HANG = false;
+
+/**
+ * The torso in the box with sloping shoulders: each side either ends in a rounded shoulder that a
+ * hanging arm covers ('hang'), or in the flank under a reaching arm ('reach').
+ */
+function shoulderClip(left: 'hang' | 'reach', right: 'hang' | 'reach') {
+  const [[ax, ay], [bx, by]] = FLANK;
+  const r = right === 'hang' ? 'L76 -40L76 92.6Q93 94 96.6 102.4L95.4 180' : `L${ax} -40L${ax} ${ay}L${bx} ${by}L${bx} 180`;
+  const l = left === 'hang' ? 'L24.6 180L23.4 102.4Q27 94 44 92.6L44 -40' : `L${120 - bx} 180L${120 - bx} ${by}L${120 - ax} ${ay}L${120 - ax} -40`;
+  return `M60 -40${r}${l}Z`;
+}
+
+/** The upper arms hanging from the shoulders, a little in front of the flanks, cut at the bust's lower edge. */
+function HangArms({ who, id, left, right }: { who: CharacterId; id: string; left: boolean; right: boolean }) {
+  const [sleeve, cuff] = BUST_SLEEVE[who];
+  const [skin, shade] = SKIN[who];
+  const bare = who === 'jada';
+  const arm = (sx: number, ex: number) => (
+    <g key={sx}>
+      <path d={limb([sx, 102.4], [ex, 142], 15, 13)} fill={bare ? skin : sleeve} stroke={bare ? shade : cuff} strokeWidth="1.3" paintOrder="stroke" />
+      {bare && <path d={limb([sx, 102.4], [sx + (ex - sx) * 0.42, 118.6], 16.6, 15.6)} fill={sleeve} stroke={cuff} strokeWidth="1.3" paintOrder="stroke" />}
+    </g>
+  );
+  return (
+    <>
+      <defs>
+        <clipPath id={`${id}-arms`}><rect x="-20" y="60" width="160" height="74" /></clipPath>
+      </defs>
+      <g clipPath={`url(#${id}-arms)`}>
+        {left && arm(30.4, 27.6)}
+        {right && arm(89.6, 92.4)}
+      </g>
+    </>
   );
 }
 
