@@ -3106,6 +3106,13 @@ waar?": 8 waar, 9 niet waar. "Wie vraag je het?": 4 (B 2, C 2).
 Wie een andere sector koos, vindt ze onder "Andere sectoren"; zonder sectorkeuze (of "Weet ik nog
 niet") staan ze in het hele lespad. Een opgeslagen keuze blijft geldig.
 
+**Soorten werk.** De groepen van stap 1 heten **soorten werk** (besluit van de eigenaar, 6 december
+2026; sinds 23 november zijn het er zes: Bouw en techniek, Maken en verplaatsen, Buiten werken,
+Zorg, kinderen en dieren, Service en veiligheid, Winkel, horeca en recreatie). Niet "richting"
+(dat is in de lessen links, rechts en rechtdoor) en niet "domein" of "branche". In Alle onderwerpen
+is elke sector een eigen regel die je openklapt, met de soort werk als klein kopje erboven
+(`src/components/Themes.tsx`); "Jouw sector" noemt de eigen sector ("Jouw sector · Bouw").
+
 ## Unit 7 · Veilig en gezond werken (erbij: 7.4 en 7.5)
 
 *Entree, burgerschap (vitaal). Slapen, eten, bewegen, en werken onder invloed. In de app achter les 7.3 (`src/content/regels/units/veilig.ts`).*

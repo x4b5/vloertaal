@@ -4115,6 +4115,15 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 /* One sector of "Andere sectoren" (src/components/Themes.tsx SectorBlockRow): a row that opens and
    closes its topics (the owner's choice, 6 December 2026). Lighter than a topic row (no card
    until open), so the eye reads it as a heading that can be tapped, its topics indented under it. */
+/* A kind of work ("soort werk") above its sectors ("Bouw en techniek"): plain and small, a step
+   under the theme's header ("Andere sectoren"). */
+.work-kind-head { list-style: none; margin: 10px 0 0; padding: 0 4px; }
+.work-kind-title { margin: 0; line-height: 1.2; }
+.work-kind-names { display: flex; flex-direction: column; gap: 0; overflow-wrap: anywhere; }
+.work-kind-nl { font-size: 0.875rem; font-weight: 700; color: var(--muted); }
+.work-kind-help { font-size: 0.8125rem; font-weight: 400; color: var(--muted); }
+.work-kind-help > .bi-en { color: inherit; font-weight: 400; }
+.work-kind-help .bi-help { --help-size: 0.75rem; }
 .sector-block { list-style: none; }
 .sector-row {
   width: 100%; display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 12px;

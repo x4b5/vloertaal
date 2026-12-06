@@ -2,7 +2,7 @@ import { WordPicture } from '../pictures';
 import { gloss, said, ui, uiCount, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import type { SectorBlock, Theme, ThemeGroup } from '../content/themes';
-import { sectors, type SectorId } from '../content/sectors';
+import { sectors, type SectorGroup, type SectorId } from '../content/sectors';
 import { SECTOR_PICTURES } from './Sector';
 import type { Unit } from '../content/types';
 import { unitDone } from '../lib/certificate';
@@ -135,6 +135,26 @@ export function SectorBlockRow({ block, lang, completed, open, onToggle }: {
           <ChevronDownIcon size={20} className="sector-chev" />
         </span>
       </button>
+    </li>
+  );
+}
+
+/**
+ * A kind of work ("soort werk") above its sectors: the six kinds of work of "Waar werk je?"
+ * ("Bouw en techniek" above Bouw, Techniek and Garage; the owner's choice and name, 6 December
+ * 2026). A plain header like a theme's, never a button: it costs no tap, it only shows which
+ * sectors belong together.
+ */
+export function WorkKindHeadRow({ kind, lang }: { kind: SectorGroup; lang?: HelpLanguage }) {
+  const text = ui(kind.key, lang);
+  const rtl = lang?.dir === 'rtl';
+  return (
+    <li className="work-kind-head" data-kind={kind.id}>
+      <h3 className="work-kind-title" aria-label={dutchUi(lang) ? kind.nl : `${said(text)} · ${kind.nl}`} dir={rtl ? 'rtl' : undefined}>
+        <span className="work-kind-names" aria-hidden>
+          {dutchUi(lang) ? <span className="work-kind-nl" lang="nl">{kind.nl}</span> : <NlPair nlFirst nl={kind.nl} nlClass="work-kind-nl" dir={rtl ? 'ltr' : undefined} className="work-kind-help" text={text} />}
+        </span>
+      </h3>
     </li>
   );
 }
