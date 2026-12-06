@@ -219,6 +219,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "می‌توانم بگویم که فشار آب بسیار پایین است.", // nieuw, nalezen
     'kjn.u.evbike.1': "می‌توانم بگویم که صلاحیت ندارم.", // nieuw, nalezen
     'kjn.u.evbike.2': "می‌توانم بپرسم که یک موتر از معاینهٔ تخنیکی قبول شده یا نه.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "می‌توانم بپرسم که یک محموله با بارنامه برابر است یا نه.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "می‌توانم بگویم که اول باید ماشین خاموش شود.", // nieuw, nalezen
+    'kjn.u.stock.1': "می‌توانم بگویم که ذخیره درست نیست.", // nieuw, nalezen
+    'kjn.u.stock.2': "می‌توانم بپرسم که یک پیام خطا چه معنی دارد.", // nieuw, nalezen
   },
 };
 

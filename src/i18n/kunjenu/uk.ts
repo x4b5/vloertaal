@@ -219,6 +219,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "Я можу сказати, що тиск води занизький.", // nieuw, nalezen
     'kjn.u.evbike.1': { m: "Я можу сказати, що я не уповноважений.", f: "Я можу сказати, що я не уповноважена.", x: "Я можу сказати, що в мене немає допуску." }, // nieuw, nalezen
     'kjn.u.evbike.2': "Я можу запитати, чи авто пройшло техогляд.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "Я можу запитати, чи поставка збігається з накладною.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "Я можу сказати, що машину треба спершу вимкнути.", // nieuw, nalezen
+    'kjn.u.stock.1': "Я можу сказати, що запас не збігається.", // nieuw, nalezen
+    'kjn.u.stock.2': "Я можу запитати, що означає повідомлення про помилку.", // nieuw, nalezen
   },
 };
 

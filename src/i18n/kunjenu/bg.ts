@@ -220,6 +220,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "Мога да кажа, че налягането на водата е твърде ниско.", // nieuw, nalezen
     'kjn.u.evbike.1': { m: "Мога да кажа, че не съм упълномощен.", f: "Мога да кажа, че не съм упълномощена.", x: "Мога да кажа, че нямам разрешение." }, // nieuw, nalezen
     'kjn.u.evbike.2': "Мога да попитам дали една кола е минала техническия преглед.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "Мога да попитам дали доставката съвпада със стоковата разписка.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "Мога да кажа, че първо трябва да се изключи машината.", // nieuw, nalezen
+    'kjn.u.stock.1': "Мога да кажа, че наличността не съвпада.", // nieuw, nalezen
+    'kjn.u.stock.2': "Мога да попитам какво означава едно съобщение за грешка.", // nieuw, nalezen
   },
 };
 

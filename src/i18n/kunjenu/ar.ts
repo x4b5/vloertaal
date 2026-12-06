@@ -220,6 +220,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "أستطيع أن أقول إن ضغط الماء منخفض جداً.", // nieuw, nalezen
     'kjn.u.evbike.1': { m: "أستطيع أن أقول إنني لست مخوَّلاً.", f: "أستطيع أن أقول إنني لست مخوَّلة.", x: "أستطيع أن أقول إنه ليس عندي تصريح." }, // nieuw, nalezen
     'kjn.u.evbike.2': "أستطيع أن أسأل هل نجحت سيارة في الفحص الفني.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "أستطيع أن أسأل هل الشحنة مطابقة لورقة التسليم.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "أستطيع أن أقول إن الآلة يجب أن تُطفأ أولاً.", // nieuw, nalezen
+    'kjn.u.stock.1': "أستطيع أن أقول إن المخزون غير صحيح.", // nieuw, nalezen
+    'kjn.u.stock.2': "أستطيع أن أسأل ماذا تعني رسالة خطأ.", // nieuw, nalezen
   },
 };
 

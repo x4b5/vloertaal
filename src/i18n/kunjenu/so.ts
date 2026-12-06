@@ -217,6 +217,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "Waxaan odhan karaa cadaadiska biyuhu aad buu u hooseeyaa.", // nieuw, nalezen
     'kjn.u.evbike.1': "Waxaan odhan karaa ogolaansho ma lihi.", // nieuw, nalezen
     'kjn.u.evbike.2': "Waxaan weydiin karaa in baabuur uu ka gudbay baaritaanka farsamada.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "Waxaan weydiin karaa in alaabta la keenay ay la mid tahay warqadda alaabta.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "Waxaan odhan karaa in mashiin marka hore la damiyo.", // nieuw, nalezen
+    'kjn.u.stock.1': "Waxaan odhan karaa in kaydku aanu sax ahayn.", // nieuw, nalezen
+    'kjn.u.stock.2': "Waxaan weydiin karaa waxa fariinta khaladku ka dhigan tahay.", // nieuw, nalezen
   },
 };
 export default t;

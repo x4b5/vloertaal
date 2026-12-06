@@ -409,6 +409,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "Pytanie, czy przeszedł: nie, i dlaczego.", // nieuw, nalezen
     'c.carready.a.why': "Pytanie, czy samochód jest gotowy: prawie, i co jeszcze zostało.", // nieuw, nalezen
     'c.ebike.a.why': "Prośba o załatanie opony: tak, i pierwsze kroki.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "Pytanie o ciepłą dostawę: nie, wraca.", // nieuw, nalezen
+    'c.dough.a.why': "Pytanie, czy wziąć blachę: nie, jest gorąca, i dlaczego.", // nieuw, nalezen
+    'c.meat.a.why': "Wiadomość, że maszynka się zablokowała: najpierw wyłączyć, nigdy ręka w środku.", // nieuw, nalezen
+    'c.fifo.a.why': "Pytanie, który karton najpierw: najstarszy, i gdzie stoi.", // nieuw, nalezen
+    'c.restock.a.why': "Pytanie o używane buty: nie z powrotem na stan, i kto decyduje.", // nieuw, nalezen
+    'c.stockcount.a.why': "Pytanie, ile jest: liczba i różnica z listą.", // nieuw, nalezen
+    'c.handscanner.a.why': "Pytanie, dlaczego zamówienie jest otwarte: co jest pominięte i dlaczego.", // nieuw, nalezen
+    'c.freezer.a.why': "Wiadomość o wycieku: nie dotykać i od razu zgłosić.", // nieuw, nalezen
   },
 };
 

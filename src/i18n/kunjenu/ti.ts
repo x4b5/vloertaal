@@ -220,6 +220,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "ጸቕጢ ማይ ኣዝዩ ትሑት ምዃኑ ክብል ይኽእል እየ።", // nieuw, nalezen
     'kjn.u.evbike.1': "ፍቓድ ከም ዘይብለይ ክብል ይኽእል እየ።", // nieuw, nalezen
     'kjn.u.evbike.2': "ሓንቲ መኪና ካብ ቴክኒካዊ ምርመራ ሓሊፋ እንተ ኾይና ክሓትት ይኽእል እየ።", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "ጽዕነት ምስቲ ወረቐት ኣቕሓ ይሰማማዕ እንተ ኾይኑ ክሓትት እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.foodintake.2': "ማሽን ቅድም ክጠፍእ ከም ዘለዎ ክብል እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.stock.1': "እቲ ክዝና ቅኑዕ ከም ዘይኮነ ክብል እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.stock.2': "መልእኽቲ ጌጋ እንታይ ማለት ምዃኑ ክሓትት እኽእል እየ።", // nieuw, nalezen
   },
 };
 

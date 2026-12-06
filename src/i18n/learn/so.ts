@@ -404,6 +404,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "Su’aal ah in uu gudbay: maya, iyo sababta.", // nieuw, nalezen
     'c.carready.a.why': "Su’aal ah in baabuurku diyaar yahay: ku dhowaad, iyo waxa haray.", // nieuw, nalezen
     'c.ebike.a.why': "Waxa lagaa codsaday inaad taayir dhejiso: haa, iyo tallaabooyinka koowaad.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "Waxa lagu weydiiyay alaab kulul oo la keenay: maya, dib ayay u noqonaysaa.", // nieuw, nalezen
+    'c.dough.a.why': "Waxa lagu weydiiyay in saxan la qaado: maya, wuu kulul yahay, iyo sababta.", // nieuw, nalezen
+    'c.meat.a.why': "Waxa laguu sheegay in mashiinka hilib-shiidku xayiran yahay: marka hore dami, weligaa gacanta ha gelin.", // nieuw, nalezen
+    'c.fifo.a.why': "Waxa lagu weydiiyay kartoonka marka hore: kan ugu da’da weyn, iyo meesha uu yaal.", // nieuw, nalezen
+    'c.restock.a.why': "Waxa lagu weydiiyay kabo la xidhay: kaydka dib uma galaan, iyo cidda go’aamisa.", // nieuw, nalezen
+    'c.stockcount.a.why': "Waxa lagu weydiiyay imisa: tirada, iyo farqiga liiska.", // nieuw, nalezen
+    'c.handscanner.a.why': "Waxa lagu weydiiyay sababta dalabku u furan yahay: waxa aad ka booday, iyo sababta.", // nieuw, nalezen
+    'c.freezer.a.why': "Waxa laguu sheegay daadasho: ha taaban, oo isla markiiba soo sheeg.", // nieuw, nalezen
   },
 };
 export default t;

@@ -5963,6 +5963,169 @@ const t: CultureTranslation = {
     'c.ebike.o2': "Naładuj go, żeby sprawdzić, czy jeszcze działa.", // nieuw, nalezen
     'c.ebike.o3': "Postaw go na półce z innymi.", // nieuw, nalezen
     'c.ebike.w': "Uszkodzony akumulator może zacząć się palić, nawet po kilku godzinach. Przełożony wie, gdzie może bezpiecznie stać.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'u.foodintake': "Przyjęcie towaru, piekarnia i mięso", // nieuw, nalezen
+    'l.goodsin': "Przyjmowanie towaru", // nieuw, nalezen
+    'w.ontvangst': "przyjęcie towaru (miejsce, gdzie przychodzą i są sprawdzane dostawy)", // nieuw, nalezen
+    'w.leverancier': "dostawca (firma, która wysyła towar)", // nieuw, nalezen
+    'w.levering': "dostawa (towar, który przychodzi)", // nieuw, nalezen
+    'w.pakbon': "dowód dostawy (papier, na którym jest, co jest w dostawie)", // nieuw, nalezen
+    'w.koelwagen': "samochód chłodnia (ciężarówka, która trzyma jedzenie w zimnie)", // nieuw, nalezen
+    'w.terugsturen': "odesłać", // nieuw, nalezen
+    's.goodsin.1': "Samochód chłodnia dostawcy stoi przy przyjęciu towaru.", // nieuw, nalezen
+    's.goodsin.2': "Mierzę temperaturę dostawy.", // nieuw, nalezen
+    's.goodsin.3': "Czy dostawa zgadza się z dowodem dostawy?", // nieuw, nalezen
+    'c.goodsin.q': "Dostawa jest za ciepła. Przyjmujemy ją?", // nieuw, nalezen
+    'c.goodsin.a': "Nie, odsyłamy ją.", // nieuw, nalezen
+    'c.goodsin': "Najpierw sprawdź, potem podpisz", // nieuw, nalezen
+    'c.goodsin.b': "Przy przyjęciu towaru jesteś pierwszą kontrolą jedzenia. Zanim kierowca odjedzie, sprawdź dostawę: czy jest wystarczająco zimna, czy opakowanie jest całe i czyste, czy data jest dobra i czy zgadza się z dowodem dostawy? Zmierz temperaturę tak, jak robi to twoja firma, i zapisz ją. Coś jest nie tak? Nie przyjmuj tego: powiedz kierownikowi zmiany i zapisz to na dowodzie dostawy. Podpisz dopiero, kiedy wszystko się zgadza. Jedzenie chłodzone i mrożone idzie od razu do chłodni: nie czeka przy drzwiach. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.goodsin.p': "Podpisuję dopiero, kiedy wszystko się zgadza.", // nieuw, nalezen
+    'c.goodsin.s': "Przychodzi dostawa mięsa. Kierowca się spieszy: „Podpisz i już, wszystko jest w porządku”. Co robisz?", // nieuw, nalezen
+    'c.goodsin.o1': "Najpierw sprawdź, potem podpisz.", // nieuw, nalezen
+    'c.goodsin.o2': "Podpisz: kierowca wie, co robi.", // nieuw, nalezen
+    'c.goodsin.o3': "Podpisz teraz, a sprawdź później.", // nieuw, nalezen
+    'c.goodsin.w': "Po podpisaniu trudno ją odesłać. Ciepła albo uszkodzona dostawa wraca z kierowcą.", // nieuw, nalezen
+    'l.dough': "Ciasto i piec", // nieuw, nalezen
+    'w.deeg': "ciasto", // nieuw, nalezen
+    'w.kneedmachine': "miesiarka (maszyna, która wyrabia ciasto)", // nieuw, nalezen
+    'w.rijzen': "rosnąć (ciasto robi się większe)", // nieuw, nalezen
+    'w.oven': "piec", // nieuw, nalezen
+    'w.bakplaat': "blacha do pieczenia", // nieuw, nalezen
+    'w.ovenwanten': "rękawice do pieca", // nieuw, nalezen
+    's.dough.1': "Ciasto musi rosnąć godzinę.", // nieuw, nalezen
+    's.dough.2': "Wyłącz miesiarkę, zanim weźmiesz ciasto.", // nieuw, nalezen
+    's.dough.3': "Weź blachę w rękawicach do pieca.", // nieuw, nalezen
+    'c.dough.q': "Mogę wziąć tę blachę?", // nieuw, nalezen
+    'c.dough.a': "Nie, dopiero wyszła z pieca. Jest gorąca.", // nieuw, nalezen
+    'c.dough': "Gorące blachy, a ręce z dala od miesiarki", // nieuw, nalezen
+    'c.dough.b': "W piekarni największe niebezpieczeństwa to piec i miesiarka. Gorące blachy bierz tylko w suchych rękawicach do pieca: przez mokrą rękawicę przechodzi ciepło. Oznacz gorącą blachę tak, jak robi to twoja piekarnia, i mów „Heet!”, kiedy ją odstawiasz. Otwórz drzwi pieca i na chwilę się cofnij: wychodzi gorąca para. Nigdy nie wkładaj ręki do pracującej miesiarki: wyłącz ją i poczekaj, aż całkiem stanie. Pył z mąki szkodzi płucom: nie zdmuchuj go i nie trzep mocno workami. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.dough.p': "Uwaga, gorące!", // nieuw, nalezen
+    'c.dough.s': "Miesiarka pracuje. Trochę ciasta przykleiło się do brzegu dzieży. Co robisz?", // nieuw, nalezen
+    'c.dough.o1': "Wyłącz ją, poczekaj, potem zeskrob ciasto.", // nieuw, nalezen
+    'c.dough.o2': "Szybko zeskrob ciasto, kiedy się kręci.", // nieuw, nalezen
+    'c.dough.o3': "Zepchnij je łyżką w dół.", // nieuw, nalezen
+    'c.dough.w': "Miesiarka ma dużą siłę. W sekundę może wciągnąć twoją rękę albo rękaw.", // nieuw, nalezen
+    'l.meat': "Mięso: rękawica kolcza i maszynka do mielenia", // nieuw, nalezen
+    'w.malienhandschoen': "rękawica kolcza (rękawica ze stalowych kółek, która chroni rękę przed nożem)", // nieuw, nalezen
+    'w.aanzetstaal': "stalka (stalowy pręt, którym utrzymuje się nóż ostry)", // nieuw, nalezen
+    'w.messenhouder': "uchwyt na noże (stałe miejsce na noże)", // nieuw, nalezen
+    'w.vleeshaak': "hak do mięsa", // nieuw, nalezen
+    'w.gehaktmolen': "maszynka do mielenia mięsa (maszyna, która mieli mięso)", // nieuw, nalezen
+    'w.vleeszaag': "piła do mięsa (maszyna z ostrzem, które tnie mięso i kości)", // nieuw, nalezen
+    's.meat.1': "Załóż rękawicę kolczą na drugą rękę.", // nieuw, nalezen
+    's.meat.2': "Odwieś nóż do uchwytu na noże.", // nieuw, nalezen
+    's.meat.3': "Trzymaj ręce z dala od piły do mięsa.", // nieuw, nalezen
+    'c.meat.q': "Mięso utknęło w maszynce.", // nieuw, nalezen
+    'c.meat.a': "Najpierw ją wyłącz. Nigdy nie wkładaj ręki!", // nieuw, nalezen
+    'c.meat': "Maszyny do mięsa: nigdy ręką", // nieuw, nalezen
+    'c.meat.b': "Maszynka do mielenia i piła do mięsa tną mięso i kości w sekundę, i rękę też. Pracuj z nimi dopiero wtedy, gdy ktoś ci pokaże jak. Wpychaj mięso do maszynki popychaczem, nigdy palcami. Przy pile trzymaj ręce z dala od ostrza i używaj osłony. Coś utknęło albo chcesz wyczyścić maszynę? Wyłącz ją, zabezpiecz tak, żeby nikt jej nie włączył, i poczekaj, aż całkiem stanie. Kiedy kroisz ręcznie, noś rękawicę kolczą i odkładaj każdy nóż do uchwytu. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.meat.p': "Czekaj, maszyna jeszcze chodzi!", // nieuw, nalezen
+    'c.meat.s': "Chcesz wyczyścić piłę do mięsa. Jest wyłączona, ale ostrze jeszcze powoli się kręci. Co robisz?", // nieuw, nalezen
+    'c.meat.o1': "Poczekaj, aż ostrze całkiem stanie.", // nieuw, nalezen
+    'c.meat.o2': "Zatrzymaj ostrze ścierką.", // nieuw, nalezen
+    'c.meat.o3': "Ostrożnie wyczyść wokół ostrza.", // nieuw, nalezen
+    'c.meat.w': "Ostrze, które kręci się powoli, dalej tnie głęboko. Poczekaj, aż całkiem stanie.", // nieuw, nalezen
+    'l.fifo': "Pierwsze przyszło, pierwsze wychodzi", // nieuw, nalezen
+    'w.fifo': "FIFO: pierwsze weszło, pierwsze wychodzi (co przyszło pierwsze, wychodzi pierwsze)", // nieuw, nalezen
+    'w.vooraan': "z przodu", // nieuw, nalezen
+    'w.opslag': "magazyn (miejsce, gdzie trzyma się zapas)", // nieuw, nalezen
+    'w.geopend': "otwarty", // nieuw, nalezen
+    'w.tgt': "należy spożyć do (po tej dacie już nie używać)", // nieuw, nalezen
+    'w.tht': "najlepiej spożyć przed (do tej daty jakość jest dobra)", // nieuw, nalezen
+    's.fifo.1': "Nowe kartony postaw z tyłu, a stare z przodu.", // nieuw, nalezen
+    's.fifo.2': "Ta torba jest otwarta. Napisz na niej datę.", // nieuw, nalezen
+    's.fifo.3': "W magazynie pracujemy według FIFO.", // nieuw, nalezen
+    'c.fifo.q': "Który karton biorę najpierw?", // nieuw, nalezen
+    'c.fifo.a': "Najstarszy. Stoi z przodu.", // nieuw, nalezen
+    'c.fifo': "Dwie daty i najstarsze najpierw", // nieuw, nalezen
+    'c.fifo.b': "FIFO znaczy: co przyszło pierwsze, wychodzi pierwsze. Nowy towar stawiaj za starym i najpierw używaj najstarszego. Patrz na datę na każdym kartonie, torbie albo pojemniku. „Te gebruiken tot” (należy spożyć do) dotyczy bezpieczeństwa: po tej dacie jedzenie nie jest już bezpieczne. „Ten minste houdbaar tot” (najlepiej spożyć przed) dotyczy jakości. Coś jest po terminie? Nie używaj tego: odłóż to osobno i powiedz kierownikowi zmiany. Kiedy otwierasz torbę albo pojemnik, napisz na nim datę. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.fifo.p': "To jest po terminie. Odkładam to osobno.", // nieuw, nalezen
+    'c.fifo.s': "Przynosisz nowe kartony sera. Na półce stoją jeszcze stare kartony tego samego sera. Co robisz?", // nieuw, nalezen
+    'c.fifo.o1': "Postaw nowe kartony za starymi.", // nieuw, nalezen
+    'c.fifo.o2': "Postaw nowe kartony przed starymi.", // nieuw, nalezen
+    'c.fifo.o3': "Postaw je tam, gdzie jest miejsce.", // nieuw, nalezen
+    'c.fifo.w': "Wtedy stary ser zostanie zużyty najpierw, zanim minie jego data.", // nieuw, nalezen
+    'u.stock': "Zapas, zwroty i chłodnia", // nieuw, nalezen
+    'l.restock': "Zwroty", // nieuw, nalezen
+    'w.retourbon': "formularz zwrotu (kartka w odesłanej paczce, z powodem)", // nieuw, nalezen
+    'w.ongeopend': "nieotwarty (jeszcze zamknięty, jak nowy)", // nieuw, nalezen
+    'w.gebruikt': "używany (ktoś go używał)", // nieuw, nalezen
+    'w.defect': "zepsuty, wadliwy (nie działa)", // nieuw, nalezen
+    'w.handleiding': "instrukcja obsługi (książeczka, która mówi, jak to działa)", // nieuw, nalezen
+    'w.verzegeling': "plomba (naklejka albo taśma, która pokazuje, że pudełko nigdy nie było otwarte)", // nieuw, nalezen
+    's.restock.1': "Najpierw przeczytaj formularz zwrotu. Jaki jest powód?", // nieuw, nalezen
+    's.restock.2': "To pudełko jest nieotwarte. Może wrócić na stan.", // nieuw, nalezen
+    's.restock.3': "Brakuje instrukcji obsługi.", // nieuw, nalezen
+    'c.restock.q': "Te buty były noszone. Co mam z nimi zrobić?", // nieuw, nalezen
+    'c.restock.a': "Nie z powrotem na stan. Zapytam kierownika zespołu.", // nieuw, nalezen
+    'c.restock': "Zwrot: sprawdź, zanim wróci na stan", // nieuw, nalezen
+    'c.restock.b': "Zwrot to produkt, który klient odesłał. Zanim wróci na stan, sprawdź go: czy jest kompletny, nieużywany i czysty, i czy opakowanie jest całe? Przeczytaj powód na formularzu zwrotu. Tylko produkt jak nowy wraca na swoją lokalizację. Jest używany, zepsuty albo niekompletny? Odłóż go w miejsce na zwroty i zrób z nim to, co robi twoja firma. Jest w paczce coś dziwnego, na przykład butelka, która cieknie, albo bateria, która jest gorąca albo spuchnięta? Nie otwieraj dalej i zawołaj kierownika zespołu. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.restock.p': "To było używane. Nie może wrócić.", // nieuw, nalezen
+    'c.restock.s': "Odesłane pudełko po telefonie jest otwarte. Telefon wygląda na nowy, ale brakuje ładowarki. Co robisz?", // nieuw, nalezen
+    'c.restock.o1': "Odłóż je osobno i zgłoś, czego brakuje.", // nieuw, nalezen
+    'c.restock.o2': "Odłóż je z powrotem: telefon jest nowy.", // nieuw, nalezen
+    'c.restock.o3': "Weź ładowarkę z innego pudełka po telefonie.", // nieuw, nalezen
+    'c.restock.w': "Następny klient musi dostać kompletny produkt. Twoja firma decyduje, co się stanie z tym.", // nieuw, nalezen
+    'l.stockcount': "Liczenie zapasu", // nieuw, nalezen
+    'w.inventarisatie': "inwentaryzacja (wszyscy liczą cały zapas)", // nieuw, nalezen
+    'w.hertellen': "przeliczyć jeszcze raz", // nieuw, nalezen
+    'w.verschil': "różnica", // nieuw, nalezen
+    'w.stuk': "sztuka (jedna rzecz: „twaalf stuks” to dwanaście sztuk)", // nieuw, nalezen
+    'w.laag': "warstwa (na palecie: jeden poziom kartonów)", // nieuw, nalezen
+    'w.stapel': "stos (rzeczy jedna na drugiej)", // nieuw, nalezen
+    's.stockcount.1': "Na palecie jest pięć warstw po dziesięć kartonów.", // nieuw, nalezen
+    's.stockcount.2': "W każdym kartonie jest dwanaście sztuk.", // nieuw, nalezen
+    's.stockcount.3': "Jest różnica. Przeliczę jeszcze raz.", // nieuw, nalezen
+    'c.stockcount.q': "Ile kartonów jest w tej lokalizacji?", // nieuw, nalezen
+    'c.stockcount.a': "Czterdzieści. Ale na liście jest pięćdziesiąt.", // nieuw, nalezen
+    'c.stockcount': "Licz to, co widzisz", // nieuw, nalezen
+    'c.stockcount.b': "Przy inwentaryzacji liczysz każdą lokalizację, także kiedy wygląda na pełną albo pustą. Licz to, co naprawdę widzisz, a nie to, co mówi lista albo skaner. Paletę licz warstwami: kartony z jednej warstwy razy liczba warstw. Potem sprawdź, czy w środku nie ma dziury. Jest różnica? Przelicz jeszcze raz, a potem to zgłoś. Nigdy nie zmieniaj liczby, żeby się zgadzało. Nie przestawiaj towaru w czasie liczenia, chyba że kierownik zespołu cię o to poprosi. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.stockcount.p': { m: "Policzyłem to dwa razy.", f: "Policzyłam to dwa razy.", x: "To jest policzone dwa razy." }, // nieuw, nalezen
+    'c.stockcount.s': "Liczysz 38 kartonów. Na liście jest 40. Kolega mówi: „Napisz po prostu 40”. Co robisz?", // nieuw, nalezen
+    'c.stockcount.o1': "Przelicz jeszcze raz, potem napisz to, co widzisz.", // nieuw, nalezen
+    'c.stockcount.o2': "Napisz 40, tak jak na liście.", // nieuw, nalezen
+    'c.stockcount.o3': "Napisz 39, pośrodku.", // nieuw, nalezen
+    'c.stockcount.w': "Liczenie pomaga tylko wtedy, kiedy jest prawdziwe. Różnicę trzeba znaleźć, a nie ukryć.", // nieuw, nalezen
+    'l.handscanner': "Skaner i system", // nieuw, nalezen
+    'w.ringscanner': "skaner na palec (mały skaner, który nosisz na palcu)", // nieuw, nalezen
+    'w.foutmelding': "komunikat o błędzie", // nieuw, nalezen
+    'w.systeem': "system (program komputerowy, który zna cały zapas)", // nieuw, nalezen
+    'w.order': "zamówienie (to, co zamówił jeden klient)", // nieuw, nalezen
+    'w.handmatig': "ręcznie (nie skanerem)", // nieuw, nalezen
+    'w.overslaan': "pominąć (na razie zostawić)", // nieuw, nalezen
+    's.handscanner.1': "Mój skaner pokazuje komunikat o błędzie.", // nieuw, nalezen
+    's.handscanner.2': "Kod kreskowy jest uszkodzony. Czy mogę wpisać go ręcznie?", // nieuw, nalezen
+    's.handscanner.3': "System mówi, że lokalizacja jest pusta.", // nieuw, nalezen
+    'c.handscanner.q': "Dlaczego twoje zamówienie jest jeszcze otwarte?", // nieuw, nalezen
+    'c.handscanner.a': { m: "Pominąłem jeden artykuł. Lokalizacja była pusta.", f: "Pominęłam jeden artykuł. Lokalizacja była pusta.", x: "Jeden artykuł jest pominięty. Lokalizacja była pusta." }, // nieuw, nalezen
+    'c.handscanner': "System zna tylko to, co zeskanujesz", // nieuw, nalezen
+    'c.handscanner.b': "System zna tylko to, co zeskanujesz. Skanuj każdy artykuł i każdą lokalizację, także kiedy się spieszysz: jeden zły skan to złe zamówienie dla klienta albo zły stan magazynu. Skaner pokazuje błąd? Przeczytaj go i nie naciskaj po prostu OK. Nie rozumiesz go? Zapytaj i pokaż ekran. Wpisuj kod ręcznie tylko wtedy, gdy twoja firma na to pozwala. Loguj się swoim własnym kodem, nigdy kodem kolegi: system zapisuje, kto co zrobił. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.handscanner.p': "Nie rozumiem tego komunikatu o błędzie. Możesz zerknąć?", // nieuw, nalezen
+    'c.handscanner.s': "Twój skaner pokazuje błąd. Spieszysz się. Kolega mówi: „Naciśnij po prostu OK”. Co robisz?", // nieuw, nalezen
+    'c.handscanner.o1': "Przeczytaj go i zapytaj, jeśli nie jest jasny.", // nieuw, nalezen
+    'c.handscanner.o2': "Naciśnij OK i pracuj dalej.", // nieuw, nalezen
+    'c.handscanner.o3': "Wyłącz skaner i włącz go znowu.", // nieuw, nalezen
+    'c.handscanner.w': "Błąd mówi, że coś jest nie tak: zły artykuł albo złe miejsce. Naciśnięcie OK ukrywa pomyłkę.", // nieuw, nalezen
+    'l.freezer': "Mroźnia i towary niebezpieczne", // nieuw, nalezen
+    'w.noodknop': "przycisk alarmowy (w środku chłodni: naciskasz go, kiedy potrzebujesz pomocy)", // nieuw, nalezen
+    'w.ijs': "lód", // nieuw, nalezen
+    'w.muts': "czapka (ciepła czapka)", // nieuw, nalezen
+    'w.gevaarlijkestoffen': "towary niebezpieczne (rzeczy, które mogą się palić, truć albo uszkodzić skórę)", // nieuw, nalezen
+    'w.veiligheidskast': "szafa bezpieczeństwa (mocna szafa na towary niebezpieczne)", // nieuw, nalezen
+    'w.geur': "zapach", // nieuw, nalezen
+    's.freezer.1': "Wiesz, gdzie w mroźni jest przycisk alarmowy?", // nieuw, nalezen
+    's.freezer.2': "Uwaga, na podłodze jest lód.", // nieuw, nalezen
+    's.freezer.3': "Z tego kartonu dochodzi dziwny zapach.", // nieuw, nalezen
+    'c.freezer.q': "Przy towarach niebezpiecznych cieknie butelka.", // nieuw, nalezen
+    'c.freezer.a': "Nie dotykaj jej. Zaraz to zgłoszę.", // nieuw, nalezen
+    'c.freezer': "Wyciek albo mroźnia: wiedz, co robić", // nieuw, nalezen
+    'c.freezer.b': "Towary niebezpieczne mają na kartonie piktogram: pokazuje niebezpieczeństwo, na przykład ogień, truciznę albo płyn, który parzy skórę. Mają swoje własne miejsce. Coś cieknie albo jest dziwny zapach? Nie dotykaj i nie wąchaj. Trzymaj się z daleka, nie pozwól innym podejść i od razu to zgłoś. Zanim wejdziesz do mroźni, musisz wiedzieć, gdzie jest przycisk alarmowy i jak otwierają się drzwi od środka. Powiedz koledze, kiedy wchodzisz. Noś ciepłe ubranie, rękawice i czapkę, które dostajesz, w porę idź się ogrzać i uważaj na lód na podłodze. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.freezer.p': "Coś cieknie. Nie podchodźcie!", // nieuw, nalezen
+    'c.freezer.s': "Karton z piktogramem płomienia jest mokry od spodu. Jest dziwny zapach. Co robisz?", // nieuw, nalezen
+    'c.freezer.o1': "Trzymaj się z daleka i od razu to zgłoś.", // nieuw, nalezen
+    'c.freezer.o2': "Wytrzyj to ścierką.", // nieuw, nalezen
+    'c.freezer.o3': "Powąchaj, żeby sprawdzić, co to jest.", // nieuw, nalezen
+    'c.freezer.w': "Nie wiesz, co to jest. Sprzątają to ludzie, którzy mają przeszkolenie i odpowiedni sprzęt.", // nieuw, nalezen
   },
 };
 

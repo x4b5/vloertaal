@@ -409,6 +409,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "Питат те дали е минала: не, и защо.", // nieuw, nalezen
     'c.carready.a.why': "Питат те дали колата е готова: почти, и какво остава.", // nieuw, nalezen
     'c.ebike.a.why': "Молят те да залепиш гума: да, и първите стъпки.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "Питат те за топла доставка: не, тя се връща.", // nieuw, nalezen
+    'c.dough.a.why': "Питат те дали може да се вземе тава: не, гореща е, и защо.", // nieuw, nalezen
+    'c.meat.a.why': "Казват ти, че месомелачката е заседнала: първо изключване, никога ръка вътре.", // nieuw, nalezen
+    'c.fifo.a.why': "Питат те кой кашон първо: най-стария, и къде е.", // nieuw, nalezen
+    'c.restock.a.why': "Питат те за носени обувки: не обратно в наличността, и кой решава.", // nieuw, nalezen
+    'c.stockcount.a.why': "Питат те колко: числото и разликата със списъка.", // nieuw, nalezen
+    'c.handscanner.a.why': "Питат те защо поръчката е отворена: какво е пропуснато и защо.", // nieuw, nalezen
+    'c.freezer.a.why': "Казват ти за теч: не пипай и веднага съобщи.", // nieuw, nalezen
   },
 };
 

@@ -408,6 +408,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "Geçip geçmediği soruluyor: hayır ve neden kaldığı.", // nieuw, nalezen
     'c.carready.a.why': "Arabanın hazır olup olmadığı soruluyor: neredeyse ve geriye ne kaldığı.", // nieuw, nalezen
     'c.ebike.a.why': "Lastiği yamaman isteniyor: evet ve ilk adımlar.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "Sıcak bir teslimat soruluyor: hayır, geri gidiyor.", // nieuw, nalezen
+    'c.dough.a.why': "Bir tepsiyi almak isteniyor: hayır, sıcak, ve nedeni.", // nieuw, nalezen
+    'c.meat.a.why': "Kıyma makinesinin sıkıştığı söyleniyor: önce kapat, asla el sokma.", // nieuw, nalezen
+    'c.fifo.a.why': "Önce hangi koli soruluyor: en eskisi ve nerede olduğu.", // nieuw, nalezen
+    'c.restock.a.why': "Giyilmiş ayakkabılar soruluyor: stoğa geri değil, ve kimin karar vereceği.", // nieuw, nalezen
+    'c.stockcount.a.why': "Kaç tane olduğu soruluyor: sayı ve listeyle fark.", // nieuw, nalezen
+    'c.handscanner.a.why': "Siparişin neden açık olduğu soruluyor: neyi atladığın ve neden.", // nieuw, nalezen
+    'c.freezer.a.why': "Bir sızıntı söyleniyor: dokunma ve hemen bildir.", // nieuw, nalezen
   },
 };
 

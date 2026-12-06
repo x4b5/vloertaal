@@ -409,6 +409,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "ሓሊፋ ዶ ተባሂሉ: ኣይፋል፡ ስለምንታይ ከም ዝወደቐት ድማ።", // nieuw, nalezen
     'c.carready.a.why': "መኪና ተዳልያ ዶ ተባሂሉ: ተቓሪባ፡ እንታይ ከም ዝተረፈ ድማ።", // nieuw, nalezen
     'c.ebike.a.why': "ጎማ ክልጠፍ ተሓቲቱ: እወ፡ ቀዳሞት ስጉምትታት ድማ።", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "ብዛዕባ ውዑይ ጽዕነት ሕቶ: ኣይፋል፡ ይምለስ።", // nieuw, nalezen
+    'c.dough.a.why': "ጻሕሊ ክውሰድ ሕቶ: ኣይፋል፡ ውዑይ እዩ፡ ምኽንያቱ ድማ።", // nieuw, nalezen
+    'c.meat.a.why': "መጽሓኒ ስጋ ከም ዝተጸግዐ ዜና: ቅድም ምጥፋእ፡ ፈጺሙ ኢድ ኣይእቶን።", // nieuw, nalezen
+    'c.fifo.a.why': "ቅድም ኣየናይ ካርቶን ሕቶ: እቲ ዝኣረገ፡ ኣበይ ከም ዘሎ ድማ።", // nieuw, nalezen
+    'c.restock.a.why': "ብዛዕባ ዝተጠቐመሎም ሳእኒ ሕቶ: ናብ ክዝና ኣይምለሱን፡ መን ከም ዝውስን ድማ።", // nieuw, nalezen
+    'c.stockcount.a.why': "ክንደይ ሕቶ: እቲ ቁጽሪ፡ ምስቲ ዝርዝር ዘሎ ፍልልይ ድማ።", // nieuw, nalezen
+    'c.handscanner.a.why': "ስለምንታይ እቲ ትእዛዝ ክፉት ከም ዘሎ ሕቶ: እንታይ ከም ዝሓለፈ፡ ስለምንታይ ድማ።", // nieuw, nalezen
+    'c.freezer.a.why': "ብዛዕባ ምንጣብ ዜና: ኣይትንከፍን፡ ብቕጽበት ድማ ይሕበር።", // nieuw, nalezen
   },
 };
 

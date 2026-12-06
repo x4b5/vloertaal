@@ -218,6 +218,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "Su basıncının çok düşük olduğunu söyleyebilirim.", // nieuw, nalezen
     'kjn.u.evbike.1': "Yetkili olmadığımı söyleyebilirim.", // nieuw, nalezen
     'kjn.u.evbike.2': "Bir arabanın muayeneden geçip geçmediğini sorabilirim.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "Bir teslimatın irsaliyeye uyup uymadığını sorabilirim.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "Bir makinenin önce kapanması gerektiğini söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.stock.1': "Stoğun tutmadığını söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.stock.2': "Bir hata mesajının ne demek olduğunu sorabilirim.", // nieuw, nalezen
   },
 };
 

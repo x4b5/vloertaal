@@ -5962,6 +5962,169 @@ const t: CultureTranslation = {
     'c.ebike.o2': "O încarci ca să vezi dacă mai merge.", // nieuw, nalezen
     'c.ebike.o3': "O pui pe raft cu celelalte.", // nieuw, nalezen
     'c.ebike.w': "O baterie deteriorată poate lua foc, chiar și după câteva ore. Șeful știe unde poate sta în siguranță.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'u.foodintake': "Recepția mărfii, brutăria și carnea", // nieuw, nalezen
+    'l.goodsin': "Primirea mărfii", // nieuw, nalezen
+    'w.ontvangst': "recepția mărfii (locul unde vin livrările și sunt verificate)", // nieuw, nalezen
+    'w.leverancier': "furnizorul (firma care trimite marfa)", // nieuw, nalezen
+    'w.levering': "livrarea (marfa care vine)", // nieuw, nalezen
+    'w.pakbon': "avizul de însoțire (hârtia care spune ce e în livrare)", // nieuw, nalezen
+    'w.koelwagen': "camionul frigorific (un camion care ține mâncarea rece)", // nieuw, nalezen
+    'w.terugsturen': "a trimite înapoi", // nieuw, nalezen
+    's.goodsin.1': "Camionul frigorific al furnizorului e la recepție.", // nieuw, nalezen
+    's.goodsin.2': "Măsor temperatura livrării.", // nieuw, nalezen
+    's.goodsin.3': "Livrarea se potrivește cu avizul?", // nieuw, nalezen
+    'c.goodsin.q': "Livrarea e prea caldă. O primim?", // nieuw, nalezen
+    'c.goodsin.a': "Nu, o trimitem înapoi.", // nieuw, nalezen
+    'c.goodsin': "Întâi verifici, apoi semnezi", // nieuw, nalezen
+    'c.goodsin.b': "La recepție tu ești primul control al mâncării. Înainte să plece șoferul, verifică livrarea: e destul de rece, ambalajul e întreg și curat, data e bună, și se potrivește cu avizul? Măsoară temperatura așa cum face firma ta, și noteaz-o. Ceva nu e în regulă? Nu primi marfa: spune-i șefului de tură, și scrie pe aviz. Semnează doar când totul e în regulă. Mâncarea refrigerată și congelată merge imediat în camera frigorifică: nu așteaptă la ușă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.goodsin.p': "Semnez doar când totul e în regulă.", // nieuw, nalezen
+    'c.goodsin.s': "Vine o livrare de carne. Șoferul se grăbește: „Semnează și gata, e în regulă.” Ce faci?", // nieuw, nalezen
+    'c.goodsin.o1': "Întâi verifici, apoi semnezi.", // nieuw, nalezen
+    'c.goodsin.o2': "Semnezi: șoferul știe.", // nieuw, nalezen
+    'c.goodsin.o3': "Semnezi acum, și verifici mai târziu.", // nieuw, nalezen
+    'c.goodsin.w': "După ce ai semnat, e greu s-o trimiți înapoi. O livrare caldă sau deteriorată se întoarce cu șoferul.", // nieuw, nalezen
+    'l.dough': "Aluatul și cuptorul", // nieuw, nalezen
+    'w.deeg': "aluatul", // nieuw, nalezen
+    'w.kneedmachine': "malaxorul (o mașină care frământă aluatul)", // nieuw, nalezen
+    'w.rijzen': "a crește (aluatul se face mai mare)", // nieuw, nalezen
+    'w.oven': "cuptorul", // nieuw, nalezen
+    'w.bakplaat': "tava de copt", // nieuw, nalezen
+    'w.ovenwanten': "mănușile de cuptor", // nieuw, nalezen
+    's.dough.1': "Aluatul trebuie să crească o oră.", // nieuw, nalezen
+    's.dough.2': "Oprește malaxorul înainte să iei aluatul.", // nieuw, nalezen
+    's.dough.3': "Ia tava cu mănușile de cuptor.", // nieuw, nalezen
+    'c.dough.q': "Pot să iau tava asta?", // nieuw, nalezen
+    'c.dough.a': "Nu, abia a ieșit din cuptor. E fierbinte.", // nieuw, nalezen
+    'c.dough': "Tăvi fierbinți, și mâinile afară din malaxor", // nieuw, nalezen
+    'c.dough.b': "Într-o brutărie, cuptorul și malaxorul sunt marile pericole. Ia tăvile fierbinți doar cu mănuși de cuptor uscate: căldura trece printr-o mănușă udă. Marchează o tavă fierbinte cum face brutăria ta, și spune „Heet!” când o pui jos. Deschide ușa cuptorului și dă-te puțin înapoi: iese abur fierbinte. Nu băga niciodată mâna într-un malaxor care merge: oprește-l și așteaptă până stă complet pe loc. Praful de făină e rău pentru plămâni: nu-l sufla, și nu scutura tare sacii. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.dough.p': "Atenție, fierbinte!", // nieuw, nalezen
+    'c.dough.s': "Malaxorul merge. Puțin aluat s-a lipit de marginea cuvei. Ce faci?", // nieuw, nalezen
+    'c.dough.o1': "Îl oprești, aștepți, apoi îl răzuiești.", // nieuw, nalezen
+    'c.dough.o2': "Îl răzuiești repede cât timp se învârte.", // nieuw, nalezen
+    'c.dough.o3': "Îl împingi în jos cu o lingură.", // nieuw, nalezen
+    'c.dough.w': "Un malaxor e puternic. Îți poate trage mâna sau mâneca într-o secundă.", // nieuw, nalezen
+    'l.meat': "Carnea: mănușa de zale și mașina de tocat", // nieuw, nalezen
+    'w.malienhandschoen': "mănușa de zale (o mănușă din inele de oțel care îți apără mâna de cuțit)", // nieuw, nalezen
+    'w.aanzetstaal': "masatul (o vergea de oțel care ține cuțitul ascuțit)", // nieuw, nalezen
+    'w.messenhouder': "suportul de cuțite (locul fix pentru cuțite)", // nieuw, nalezen
+    'w.vleeshaak': "cârligul de carne", // nieuw, nalezen
+    'w.gehaktmolen': "mașina de tocat carne (o mașină care toacă carnea)", // nieuw, nalezen
+    'w.vleeszaag': "fierăstrăul de carne (o mașină cu o lamă care taie carne și os)", // nieuw, nalezen
+    's.meat.1': "Pune mănușa de zale pe cealaltă mână.", // nieuw, nalezen
+    's.meat.2': "Pune cuțitul înapoi în suportul de cuțite.", // nieuw, nalezen
+    's.meat.3': "Ține mâinile departe de fierăstrăul de carne.", // nieuw, nalezen
+    'c.meat.q': "Carnea s-a blocat în mașina de tocat.", // nieuw, nalezen
+    'c.meat.a': "Întâi oprește-o. Nu băga niciodată mâna!", // nieuw, nalezen
+    'c.meat': "Mașinile de carne: niciodată cu mâna", // nieuw, nalezen
+    'c.meat.b': "O mașină de tocat și un fierăstrău de carne taie carne și os într-o secundă, și o mână la fel. Lucrează cu ele doar după ce ți s-a arătat cum. Împinge carnea în mașina de tocat cu împingătorul, niciodată cu degetele. La fierăstrău, ține mâinile departe de lamă și folosește apărătoarea. S-a blocat ceva, sau vrei să cureți mașina? Oprește-o, asigură-te că nimeni n-o poate porni, și așteaptă până stă complet pe loc. Când tai cu mâna, poartă mănușa de zale, și pune fiecare cuțit înapoi în suport. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.meat.p': "Stai, mașina încă merge!", // nieuw, nalezen
+    'c.meat.s': "Vrei să cureți fierăstrăul de carne. E oprit, dar lama se mai învârte încet. Ce faci?", // nieuw, nalezen
+    'c.meat.o1': "Aștepți până lama stă complet pe loc.", // nieuw, nalezen
+    'c.meat.o2': "Oprești lama cu o cârpă.", // nieuw, nalezen
+    'c.meat.o3': "Cureți atent în jurul lamei.", // nieuw, nalezen
+    'c.meat.w': "O lamă care se învârte încet tot taie adânc. Așteaptă până stă complet pe loc.", // nieuw, nalezen
+    'l.fifo': "Primul intrat, primul ieșit", // nieuw, nalezen
+    'w.fifo': "FIFO: primul intrat, primul ieșit (ce a venit primul iese primul)", // nieuw, nalezen
+    'w.vooraan': "în față", // nieuw, nalezen
+    'w.opslag': "depozitul (locul unde se ține stocul)", // nieuw, nalezen
+    'w.geopend': "deschis", // nieuw, nalezen
+    'w.tgt': "a se consuma până la (după data asta nu se mai folosește)", // nieuw, nalezen
+    'w.tht': "a se consuma de preferință înainte de (până la data asta calitatea e bună)", // nieuw, nalezen
+    's.fifo.1': "Pune cutiile noi în spate și pe cele vechi în față.", // nieuw, nalezen
+    's.fifo.2': "Punga asta e deschisă. Scrie data pe ea.", // nieuw, nalezen
+    's.fifo.3': "În depozit lucrăm cu FIFO.", // nieuw, nalezen
+    'c.fifo.q': "Ce cutie iau întâi?", // nieuw, nalezen
+    'c.fifo.a': "Pe cea mai veche. E în față.", // nieuw, nalezen
+    'c.fifo': "Două date, și cel mai vechi primul", // nieuw, nalezen
+    'c.fifo.b': "FIFO înseamnă: ce a venit primul iese primul. Pune marfa nouă în spatele mărfii vechi, și folosește întâi ce e mai vechi. Uită-te la data de pe fiecare cutie, pungă sau caserolă. „Te gebruiken tot” (a se consuma până la) e despre siguranță: după data asta mâncarea nu mai e sigură. „Ten minste houdbaar tot” (a se consuma de preferință înainte de) e despre calitate. A trecut ceva de dată? Nu-l folosi: pune-l deoparte și spune-i șefului de tură. Când deschizi o pungă sau o caserolă, scrie data pe ea. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.fifo.p': "Asta a trecut de dată. O pun deoparte.", // nieuw, nalezen
+    'c.fifo.s': "Aduci cutii noi de brânză. Pe raft mai sunt cutii vechi cu aceeași brânză. Ce faci?", // nieuw, nalezen
+    'c.fifo.o1': "Pui cutiile noi în spatele celor vechi.", // nieuw, nalezen
+    'c.fifo.o2': "Pui cutiile noi în fața celor vechi.", // nieuw, nalezen
+    'c.fifo.o3': "Le pui unde e loc.", // nieuw, nalezen
+    'c.fifo.w': "Așa se folosește întâi brânza veche, înainte să-i treacă data.", // nieuw, nalezen
+    'u.stock': "Stocul, retururile și camera frigorifică", // nieuw, nalezen
+    'l.restock': "Retururile", // nieuw, nalezen
+    'w.retourbon': "bonul de retur (hârtia dintr-un colet trimis înapoi, cu motivul)", // nieuw, nalezen
+    'w.ongeopend': "nedeschis (încă închis, ca nou)", // nieuw, nalezen
+    'w.gebruikt': "folosit (cineva l-a folosit)", // nieuw, nalezen
+    'w.defect': "defect (nu funcționează)", // nieuw, nalezen
+    'w.handleiding': "manualul de utilizare (broșura care spune cum funcționează)", // nieuw, nalezen
+    'w.verzegeling': "sigiliul (un autocolant sau o bandă care arată că cutia n-a fost deschisă niciodată)", // nieuw, nalezen
+    's.restock.1': "Citește întâi bonul de retur. Care e motivul?", // nieuw, nalezen
+    's.restock.2': "Cutia asta e nedeschisă. Poate să meargă înapoi în stoc.", // nieuw, nalezen
+    's.restock.3': "Lipsește manualul de utilizare.", // nieuw, nalezen
+    'c.restock.q': "Pantofii ăștia au fost purtați. Ce fac cu ei?", // nieuw, nalezen
+    'c.restock.a': "Nu înapoi în stoc. Îl întreb pe șeful de echipă.", // nieuw, nalezen
+    'c.restock': "Un retur: verifici înainte să meargă înapoi", // nieuw, nalezen
+    'c.restock.b': "Un retur e un produs pe care un client l-a trimis înapoi. Înainte să meargă înapoi în stoc, verifică-l: e complet, nefolosit și curat, și ambalajul e întreg? Citește motivul pe bonul de retur. Doar un produs ca nou merge înapoi la locația lui. E folosit, defect sau incomplet? Pune-l la locul pentru retururi, și fă ce face firma ta cu el. E ceva ciudat într-un colet, de exemplu o sticlă care curge sau o baterie fierbinte sau umflată? Nu-l mai deschide, și cheamă-l pe șeful de echipă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.restock.p': "Ăsta a fost folosit. Nu poate merge înapoi.", // nieuw, nalezen
+    'c.restock.s': "O cutie de telefon returnată e deschisă. Telefonul arată nou, dar lipsește încărcătorul. Ce faci?", // nieuw, nalezen
+    'c.restock.o1': "O pui deoparte, și anunți ce lipsește.", // nieuw, nalezen
+    'c.restock.o2': "O pui înapoi: telefonul e nou.", // nieuw, nalezen
+    'c.restock.o3': "Iei un încărcător din altă cutie de telefon.", // nieuw, nalezen
+    'c.restock.w': "Următorul client trebuie să primească un produs complet. Firma ta decide ce se întâmplă cu acesta.", // nieuw, nalezen
+    'l.stockcount': "Numărarea stocului", // nieuw, nalezen
+    'w.inventarisatie': "inventarul (toată lumea numără tot stocul)", // nieuw, nalezen
+    'w.hertellen': "a renumăra (a număra din nou)", // nieuw, nalezen
+    'w.verschil': "diferența", // nieuw, nalezen
+    'w.stuk': "bucata (un articol: „twaalf stuks” înseamnă douăsprezece bucăți)", // nieuw, nalezen
+    'w.laag': "stratul (pe un palet: un rând de cutii)", // nieuw, nalezen
+    'w.stapel': "teancul, stiva (lucruri puse unul peste altul)", // nieuw, nalezen
+    's.stockcount.1': "Pe palet sunt cinci straturi de câte zece cutii.", // nieuw, nalezen
+    's.stockcount.2': "În fiecare cutie sunt douăsprezece bucăți.", // nieuw, nalezen
+    's.stockcount.3': "Este o diferență. O să număr din nou.", // nieuw, nalezen
+    'c.stockcount.q': "Câte cutii sunt pe locația asta?", // nieuw, nalezen
+    'c.stockcount.a': "Patruzeci. Dar pe listă scrie cincizeci.", // nieuw, nalezen
+    'c.stockcount': "Numără ce vezi", // nieuw, nalezen
+    'c.stockcount.b': "La un inventar numeri fiecare locație, și când pare plină sau goală. Numără ce vezi cu adevărat, nu ce spune lista sau scannerul. Numără un palet pe straturi: cutiile dintr-un strat înmulțite cu numărul de straturi. Apoi verifică dacă nu e un gol la mijloc. Este o diferență? Numără din nou, și apoi anunț-o. Nu schimba niciodată un număr ca să iasă bine. Nu muta marfă în timpul numărării, decât dacă îți cere șeful de echipă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.stockcount.p': "Am numărat de două ori.", // nieuw, nalezen
+    'c.stockcount.s': "Numeri 38 de cutii. Pe listă scrie 40. Un coleg spune: „Scrie 40 și gata.” Ce faci?", // nieuw, nalezen
+    'c.stockcount.o1': "Numeri din nou, apoi scrii ce vezi.", // nieuw, nalezen
+    'c.stockcount.o2': "Scrii 40, ca pe listă.", // nieuw, nalezen
+    'c.stockcount.o3': "Scrii 39, la mijloc.", // nieuw, nalezen
+    'c.stockcount.w': "O numărare ajută doar când e adevărată. O diferență trebuie găsită, nu ascunsă.", // nieuw, nalezen
+    'l.handscanner': "Scannerul și sistemul", // nieuw, nalezen
+    'w.ringscanner': "scannerul inel (un scanner mic pe care îl porți pe deget)", // nieuw, nalezen
+    'w.foutmelding': "mesajul de eroare", // nieuw, nalezen
+    'w.systeem': "sistemul (programul de calculator care știe tot stocul)", // nieuw, nalezen
+    'w.order': "comanda (ce a comandat un client)", // nieuw, nalezen
+    'w.handmatig': "manual (nu cu scannerul)", // nieuw, nalezen
+    'w.overslaan': "a sări peste (a lăsa deocamdată)", // nieuw, nalezen
+    's.handscanner.1': "Scannerul meu arată un mesaj de eroare.", // nieuw, nalezen
+    's.handscanner.2': "Codul de bare e deteriorat. Pot să-l introduc manual?", // nieuw, nalezen
+    's.handscanner.3': "Sistemul spune că locația e goală.", // nieuw, nalezen
+    'c.handscanner.q': "De ce e comanda ta încă deschisă?", // nieuw, nalezen
+    'c.handscanner.a': "Am sărit peste un articol. Locația era goală.", // nieuw, nalezen
+    'c.handscanner': "Sistemul știe doar ce scanezi", // nieuw, nalezen
+    'c.handscanner.b': "Sistemul știe doar ce scanezi. Scanează fiecare articol și fiecare locație, și când te grăbești: o scanare greșită înseamnă o comandă greșită pentru un client, sau un stoc greșit. Scannerul arată o eroare? Citește-o, și nu apăsa pur și simplu OK. Nu o înțelegi? Întreabă, și arată ecranul. Introdu un cod manual doar dacă firma ta permite. Intră cu codul tău, niciodată cu al unui coleg: sistemul notează cine ce a făcut. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.handscanner.p': "Nu înțeleg mesajul ăsta de eroare. Te poți uita?", // nieuw, nalezen
+    'c.handscanner.s': "Scannerul tău arată o eroare. Te grăbești. Un coleg spune: „Apasă OK și gata.” Ce faci?", // nieuw, nalezen
+    'c.handscanner.o1': "O citești, și întrebi dacă nu e clar.", // nieuw, nalezen
+    'c.handscanner.o2': "Apeși OK și continui.", // nieuw, nalezen
+    'c.handscanner.o3': "Oprești scannerul și îl pornești din nou.", // nieuw, nalezen
+    'c.handscanner.w': "O eroare spune că ceva nu e în regulă: un articol greșit sau un loc greșit. Dacă apeși OK, ascunzi greșeala.", // nieuw, nalezen
+    'l.freezer': "Camera de congelare și mărfurile periculoase", // nieuw, nalezen
+    'w.noodknop': "butonul de urgență (în camera frigorifică: îl apeși când ai nevoie de ajutor)", // nieuw, nalezen
+    'w.ijs': "gheața", // nieuw, nalezen
+    'w.muts': "căciula (o căciulă caldă)", // nieuw, nalezen
+    'w.gevaarlijkestoffen': "mărfurile periculoase (lucruri care pot arde, otrăvi sau răni pielea)", // nieuw, nalezen
+    'w.veiligheidskast': "dulapul de siguranță (un dulap rezistent pentru mărfuri periculoase)", // nieuw, nalezen
+    'w.geur': "mirosul", // nieuw, nalezen
+    's.freezer.1': "Știi unde e butonul de urgență în camera de congelare?", // nieuw, nalezen
+    's.freezer.2': "Atenție, e gheață pe jos.", // nieuw, nalezen
+    's.freezer.3': "Din cutia asta vine un miros ciudat.", // nieuw, nalezen
+    'c.freezer.q': "O sticlă curge lângă mărfurile periculoase.", // nieuw, nalezen
+    'c.freezer.a': "Nu o atinge. Anunț imediat.", // nieuw, nalezen
+    'c.freezer': "O scurgere sau camera de congelare: să știi ce faci", // nieuw, nalezen
+    'c.freezer.b': "Mărfurile periculoase au o pictogramă pe cutie: arată pericolul, de exemplu foc, otravă sau un lichid care arde pielea. Au locul lor. Curge ceva, sau e un miros ciudat? Nu atinge și nu mirosi. Stai departe, ține-i și pe ceilalți departe, și anunță imediat. Înainte să intri în camera de congelare, trebuie să știi unde e butonul de urgență și cum se deschide ușa din interior. Spune-i unui coleg când intri. Poartă hainele calde, mănușile și căciula pe care le primești, ieși să te încălzești la timp, și ai grijă la gheața de pe jos. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.freezer.p': "Curge ceva. Stați departe!", // nieuw, nalezen
+    'c.freezer.s': "O cutie cu pictograma cu flacără e udă dedesubt. E un miros ciudat. Ce faci?", // nieuw, nalezen
+    'c.freezer.o1': "Stai departe, și anunți imediat.", // nieuw, nalezen
+    'c.freezer.o2': "Ștergi cu o cârpă.", // nieuw, nalezen
+    'c.freezer.o3': "Miroși ca să afli ce e.", // nieuw, nalezen
+    'c.freezer.w': "Nu știi ce e. Curățenia o fac oameni care au pregătirea și echipamentul potrivit.", // nieuw, nalezen
   },
 };
 

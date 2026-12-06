@@ -220,6 +220,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "Umiem powiedzieć, że ciśnienie wody jest za niskie.", // nieuw, nalezen
     'kjn.u.evbike.1': { m: "Umiem powiedzieć, że nie jestem uprawniony.", f: "Umiem powiedzieć, że nie jestem uprawniona.", x: "Umiem powiedzieć, że nie mam uprawnień." }, // nieuw, nalezen
     'kjn.u.evbike.2': "Umiem zapytać, czy samochód przeszedł przegląd techniczny.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "Umiem zapytać, czy dostawa zgadza się z dowodem dostawy.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "Umiem powiedzieć, że maszyna musi być najpierw wyłączona.", // nieuw, nalezen
+    'kjn.u.stock.1': "Umiem powiedzieć, że stan się nie zgadza.", // nieuw, nalezen
+    'kjn.u.stock.2': "Umiem zapytać, co znaczy komunikat o błędzie.", // nieuw, nalezen
   },
 };
 
