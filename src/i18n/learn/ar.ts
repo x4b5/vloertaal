@@ -409,6 +409,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "السؤال هل نجحت: لا، وسبب الرسوب.", // nieuw, nalezen
     'c.carready.a.why': "السؤال هل السيارة جاهزة: تقريباً، وما الذي بقي.", // nieuw, nalezen
     'c.ebike.a.why': "طلب ترقيع إطار: نعم، والخطوات الأولى.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "السؤال عن شحنة دافئة: لا، ترجع.", // nieuw, nalezen
+    'c.dough.a.why': "السؤال عن أخذ صينية: لا، إنها ساخنة، والسبب.", // nieuw, nalezen
+    'c.meat.a.why': "خبر أن الفرّامة عالقة: الإطفاء أولاً، وأبداً لا يد فيها.", // nieuw, nalezen
+    'c.fifo.a.why': "السؤال أيّ صندوق أولاً: الأقدم، وأين هو.", // nieuw, nalezen
+    'c.restock.a.why': "السؤال عن حذاء مستعمَل: لا يرجع إلى المخزون، ومن يقرّر.", // nieuw, nalezen
+    'c.stockcount.a.why': "السؤال كم: العدد، والفرق مع القائمة.", // nieuw, nalezen
+    'c.handscanner.a.why': "السؤال لماذا الطلبية مفتوحة: ما الذي تمّ تخطّيه، ولماذا.", // nieuw, nalezen
+    'c.freezer.a.why': "خبر عن تسرّب: لا لمس، والتبليغ فوراً.", // nieuw, nalezen
   },
 };
 

@@ -409,6 +409,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "Питання, чи пройшло: ні, і чому.", // nieuw, nalezen
     'c.carready.a.why': "Питання, чи авто готове: майже, і що ще лишилося.", // nieuw, nalezen
     'c.ebike.a.why': "Прохання заклеїти колесо: так, і перші кроки.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "Питання про теплу поставку: ні, вона їде назад.", // nieuw, nalezen
+    'c.dough.a.why': "Питання, чи можна взяти деко: ні, воно гаряче, і чому.", // nieuw, nalezen
+    'c.meat.a.why': "Повідомлення, що м’ясорубка застрягла: спершу вимкнути, ніколи рукою туди.", // nieuw, nalezen
+    'c.fifo.a.why': "Питання, яку коробку першою: найстарішу, і де вона.", // nieuw, nalezen
+    'c.restock.a.why': "Питання про ношені черевики: не назад на склад, і хто вирішує.", // nieuw, nalezen
+    'c.stockcount.a.why': "Питання, скільки: число і різниця зі списком.", // nieuw, nalezen
+    'c.handscanner.a.why': "Питання, чому замовлення відкрите: що пропущено і чому.", // nieuw, nalezen
+    'c.freezer.a.why': "Повідомлення про витік: не чіпати й зараз же повідомити.", // nieuw, nalezen
   },
 };
 

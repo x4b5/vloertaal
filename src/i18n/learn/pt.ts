@@ -407,6 +407,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "Perguntam se passou: não, e porquê.", // nieuw, nalezen
     'c.carready.a.why': "Perguntam se o carro está pronto: quase, e o que falta.", // nieuw, nalezen
     'c.ebike.a.why': "Pedem para remendar um pneu: sim, e os primeiros passos.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "Perguntam por uma entrega quente: não, volta para trás.", // nieuw, nalezen
+    'c.dough.a.why': "Perguntam se podem pegar num tabuleiro: não, está quente, e porquê.", // nieuw, nalezen
+    'c.meat.a.why': "Dizem que a picadora está presa: primeiro desligar, nunca meter a mão.", // nieuw, nalezen
+    'c.fifo.a.why': "Perguntam que caixa primeiro: a mais antiga, e onde está.", // nieuw, nalezen
+    'c.restock.a.why': "Perguntam por sapatos usados: não voltam para o stock, e quem decide.", // nieuw, nalezen
+    'c.stockcount.a.why': "Perguntam quantas: o número, e a diferença com a lista.", // nieuw, nalezen
+    'c.handscanner.a.why': "Perguntam porque é que a encomenda está aberta: o que saltaste, e porquê.", // nieuw, nalezen
+    'c.freezer.a.why': "Falam de uma fuga: não tocar, e avisar logo.", // nieuw, nalezen
   },
 };
 

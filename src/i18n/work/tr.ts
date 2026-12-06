@@ -5962,6 +5962,169 @@ const t: CultureTranslation = {
     'c.ebike.o2': "Hâlâ çalışıyor mu diye şarj edersin.", // nieuw, nalezen
     'c.ebike.o3': "Diğerleriyle birlikte rafa koyarsın.", // nieuw, nalezen
     'c.ebike.w': "Hasarlı bir batarya saatler sonra bile yanmaya başlayabilir. Amirin onun güvenle nerede durabileceğini bilir.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'u.foodintake': "Mal kabul, fırın ve et", // nieuw, nalezen
+    'l.goodsin': "Mal kabul etmek", // nieuw, nalezen
+    'w.ontvangst': "mal kabul (teslimatların geldiği ve kontrol edildiği yer)", // nieuw, nalezen
+    'w.leverancier': "tedarikçi (malı gönderen firma)", // nieuw, nalezen
+    'w.levering': "teslimat (gelen mal)", // nieuw, nalezen
+    'w.pakbon': "irsaliye (teslimatta ne olduğunu yazan kâğıt)", // nieuw, nalezen
+    'w.koelwagen': "frigorifik kamyon (yiyeceği soğuk tutan kamyon)", // nieuw, nalezen
+    'w.terugsturen': "geri göndermek", // nieuw, nalezen
+    's.goodsin.1': "Tedarikçinin frigorifik kamyonu mal kabulde.", // nieuw, nalezen
+    's.goodsin.2': "Teslimatın sıcaklığını ölçüyorum.", // nieuw, nalezen
+    's.goodsin.3': "Teslimat irsaliyeye uyuyor mu?", // nieuw, nalezen
+    'c.goodsin.q': "Teslimat fazla sıcak. Kabul ediyor muyuz?", // nieuw, nalezen
+    'c.goodsin.a': "Hayır, geri gönderiyoruz.", // nieuw, nalezen
+    'c.goodsin': "Önce kontrol et, sonra imzala", // nieuw, nalezen
+    'c.goodsin.b': "Mal kabulde yiyeceğin ilk kontrolü sensin. Şoför gitmeden önce teslimatı kontrol et: yeterince soğuk mu, ambalaj sağlam ve temiz mi, tarih iyi mi ve irsaliyeye uyuyor mu? Sıcaklığı şirketin nasıl yapıyorsa öyle ölç ve yaz. Bir şey yanlış mı? Kabul etme: vardiya şefine söyle ve irsaliyeye yaz. Ancak her şey doğruysa imzala. Soğuk ve donmuş yiyecek hemen soğuk odaya gider: kapıda beklemez. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.goodsin.p': "Ancak her şey doğruysa imzalarım.", // nieuw, nalezen
+    'c.goodsin.s': "Bir et teslimatı geliyor. Şoför acele ediyor: “İmzala gitsin, sorun yok.” Ne yaparsın?", // nieuw, nalezen
+    'c.goodsin.o1': "Önce kontrol eder, sonra imzalarsın.", // nieuw, nalezen
+    'c.goodsin.o2': "İmzalarsın: şoför biliyordur.", // nieuw, nalezen
+    'c.goodsin.o3': "Şimdi imzalar, sonra kontrol edersin.", // nieuw, nalezen
+    'c.goodsin.w': "İmzaladıktan sonra geri göndermek zordur. Sıcak ya da hasarlı bir teslimat şoförle geri gider.", // nieuw, nalezen
+    'l.dough': "Hamur ve fırın", // nieuw, nalezen
+    'w.deeg': "hamur", // nieuw, nalezen
+    'w.kneedmachine': "hamur yoğurma makinesi (hamuru yoğuran makine)", // nieuw, nalezen
+    'w.rijzen': "mayalanmak (hamur büyür)", // nieuw, nalezen
+    'w.oven': "fırın", // nieuw, nalezen
+    'w.bakplaat': "fırın tepsisi", // nieuw, nalezen
+    'w.ovenwanten': "fırın eldivenleri", // nieuw, nalezen
+    's.dough.1': "Hamurun bir saat mayalanması gerekiyor.", // nieuw, nalezen
+    's.dough.2': "Hamuru almadan önce yoğurma makinesini kapat.", // nieuw, nalezen
+    's.dough.3': "Fırın tepsisini fırın eldivenleriyle al.", // nieuw, nalezen
+    'c.dough.q': "Bu tepsiyi alabilir miyim?", // nieuw, nalezen
+    'c.dough.a': "Hayır, fırından yeni çıktı. Sıcak.", // nieuw, nalezen
+    'c.dough': "Sıcak tepsiler, eller makineden uzak", // nieuw, nalezen
+    'c.dough.b': "Bir fırında büyük tehlikeler fırın ve yoğurma makinesidir. Sıcak tepsileri sadece kuru fırın eldivenleriyle al: ıslak bir eldivenden sıcaklık geçer. Sıcak bir tepsiyi fırınının yaptığı gibi işaretle ve yere koyarken “Heet!” de. Fırın kapağını aç ve bir an geri çekil: sıcak buhar çıkar. Çalışan bir yoğurma makinesine asla elini sokma: kapat ve tamamen durana kadar bekle. Un tozu ciğerlerine zararlıdır: üfleme ve çuvalları sert silkeleme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.dough.p': "Dikkat, sıcak!", // nieuw, nalezen
+    'c.dough.s': "Yoğurma makinesi çalışıyor. Biraz hamur kazanın kenarına yapışmış. Ne yaparsın?", // nieuw, nalezen
+    'c.dough.o1': "Kapatır, bekler, sonra kazırsın.", // nieuw, nalezen
+    'c.dough.o2': "Dönerken hızlıca kazırsın.", // nieuw, nalezen
+    'c.dough.o3': "Bir kaşıkla aşağı itersin.", // nieuw, nalezen
+    'c.dough.w': "Yoğurma makinesi güçlüdür. Elini ya da kolunu bir saniyede içine çekebilir.", // nieuw, nalezen
+    'l.meat': "Et: çelik eldiven ve kıyma makinesi", // nieuw, nalezen
+    'w.malienhandschoen': "çelik örgü eldiven (elini bıçaktan koruyan, çelik halkalardan bir eldiven)", // nieuw, nalezen
+    'w.aanzetstaal': "masat (bıçağı keskin tutan çelik çubuk)", // nieuw, nalezen
+    'w.messenhouder': "bıçaklık (bıçakların sabit yeri)", // nieuw, nalezen
+    'w.vleeshaak': "et kancası", // nieuw, nalezen
+    'w.gehaktmolen': "kıyma makinesi (eti çeken makine)", // nieuw, nalezen
+    'w.vleeszaag': "et testeresi (eti ve kemiği kesen bıçaklı makine)", // nieuw, nalezen
+    's.meat.1': "Çelik eldiveni öbür eline tak.", // nieuw, nalezen
+    's.meat.2': "Bıçağı bıçaklığa geri as.", // nieuw, nalezen
+    's.meat.3': "Ellerini et testeresinden uzak tut.", // nieuw, nalezen
+    'c.meat.q': "Et kıyma makinesinde sıkıştı.", // nieuw, nalezen
+    'c.meat.a': "Önce kapat. Asla elini sokma!", // nieuw, nalezen
+    'c.meat': "Et makineleri: asla elle", // nieuw, nalezen
+    'c.meat.b': "Kıyma makinesi ve et testeresi eti ve kemiği bir saniyede keser, bir eli de. Onlarla ancak sana nasıl yapıldığı gösterildikten sonra çalış. Eti kıyma makinesine itici ile it, asla parmaklarınla değil. Testerede ellerini bıçaktan uzak tut ve korumayı kullan. Bir şey mi sıkıştı, ya da makineyi mi temizlemek istiyorsun? Kapat, kimsenin açamayacağından emin ol ve tamamen durana kadar bekle. Elle keserken çelik eldiveni tak ve her bıçağı bıçaklığa geri koy. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.meat.p': "Bekle, makine hâlâ çalışıyor!", // nieuw, nalezen
+    'c.meat.s': "Et testeresini temizlemek istiyorsun. Kapalı, ama bıçak hâlâ yavaşça dönüyor. Ne yaparsın?", // nieuw, nalezen
+    'c.meat.o1': "Bıçak tamamen durana kadar beklersin.", // nieuw, nalezen
+    'c.meat.o2': "Bıçağı bir bezle durdurursun.", // nieuw, nalezen
+    'c.meat.o3': "Bıçağın etrafını dikkatlice temizlersin.", // nieuw, nalezen
+    'c.meat.w': "Yavaş dönen bir bıçak da derin keser. Tamamen durana kadar bekle.", // nieuw, nalezen
+    'l.fifo': "İlk giren ilk çıkar", // nieuw, nalezen
+    'w.fifo': "FIFO: ilk giren ilk çıkar (önce gelen önce çıkar)", // nieuw, nalezen
+    'w.vooraan': "önde", // nieuw, nalezen
+    'w.opslag': "depo (stoğun durduğu yer)", // nieuw, nalezen
+    'w.geopend': "açılmış", // nieuw, nalezen
+    'w.tgt': "son tüketim tarihi (bu tarihten sonra artık kullanma)", // nieuw, nalezen
+    'w.tht': "tavsiye edilen tüketim tarihi (bu tarihe kadar kalite iyidir)", // nieuw, nalezen
+    's.fifo.1': "Yeni kolileri arkaya, eskileri öne koy.", // nieuw, nalezen
+    's.fifo.2': "Bu poşet açılmış. Üstüne tarihi yaz.", // nieuw, nalezen
+    's.fifo.3': "Depoda FIFO ile çalışıyoruz.", // nieuw, nalezen
+    'c.fifo.q': "Önce hangi koliyi alayım?", // nieuw, nalezen
+    'c.fifo.a': "En eskisini. Önde duruyor.", // nieuw, nalezen
+    'c.fifo': "İki tarih ve önce en eskisi", // nieuw, nalezen
+    'c.fifo.b': "FIFO şu demek: önce gelen önce çıkar. Yeni stoğu eskinin arkasına koy ve önce en eskisini kullan. Her kolinin, poşetin ya da kabın üstündeki tarihe bak. “Te gebruiken tot” (son tüketim tarihi) güvenlikle ilgilidir: bu tarihten sonra yiyecek artık güvenli değildir. “Ten minste houdbaar tot” (tavsiye edilen tüketim tarihi) kaliteyle ilgilidir. Bir şeyin tarihi geçmiş mi? Kullanma: ayrı koy ve vardiya şefine söyle. Bir poşeti ya da kabı açtığında üstüne tarihi yaz. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.fifo.p': "Bunun tarihi geçmiş. Kenara koyuyorum.", // nieuw, nalezen
+    'c.fifo.s': "Yeni peynir kolileri getiriyorsun. Rafta hâlâ aynı peynirin eski kolileri var. Ne yaparsın?", // nieuw, nalezen
+    'c.fifo.o1': "Yeni kolileri eskilerin arkasına koyarsın.", // nieuw, nalezen
+    'c.fifo.o2': "Yeni kolileri eskilerin önüne koyarsın.", // nieuw, nalezen
+    'c.fifo.o3': "Yer olan bir yere koyarsın.", // nieuw, nalezen
+    'c.fifo.w': "Böylece eski peynir, tarihi geçmeden önce kullanılır.", // nieuw, nalezen
+    'u.stock': "Stok, iadeler ve soğuk oda", // nieuw, nalezen
+    'l.restock': "İadeler", // nieuw, nalezen
+    'w.retourbon': "iade formu (geri gönderilen bir koliden çıkan, sebebi yazan kâğıt)", // nieuw, nalezen
+    'w.ongeopend': "açılmamış (hâlâ kapalı, yeni gibi)", // nieuw, nalezen
+    'w.gebruikt': "kullanılmış (biri kullanmış)", // nieuw, nalezen
+    'w.defect': "arızalı (çalışmıyor)", // nieuw, nalezen
+    'w.handleiding': "kullanım kılavuzu (nasıl çalıştığını anlatan kitapçık)", // nieuw, nalezen
+    'w.verzegeling': "mühür (kutunun hiç açılmadığını gösteren etiket ya da bant)", // nieuw, nalezen
+    's.restock.1': "Önce iade formunu oku. Sebep ne?", // nieuw, nalezen
+    's.restock.2': "Bu kutu açılmamış. Stoğa geri dönebilir.", // nieuw, nalezen
+    's.restock.3': "Kullanım kılavuzu eksik.", // nieuw, nalezen
+    'c.restock.q': "Bu ayakkabılar giyilmiş. Bunları ne yapayım?", // nieuw, nalezen
+    'c.restock.a': "Stoğa geri değil. Ekip liderine soracağım.", // nieuw, nalezen
+    'c.restock': "İade: geri gitmeden önce kontrol et", // nieuw, nalezen
+    'c.restock.b': "İade, bir müşterinin geri gönderdiği üründür. Stoğa geri gitmeden önce kontrol et: eksiksiz, kullanılmamış ve temiz mi, ambalajı sağlam mı? İade formundaki sebebi oku. Sadece yeni gibi olan bir ürün yerine geri gider. Kullanılmış, arızalı ya da eksik mi? İadeler için olan yere koy ve şirketinin onunla yaptığı şeyi uygula. Kolide garip bir şey mi var, mesela sızdıran bir şişe ya da sıcak veya şişmiş bir pil? Daha fazla açma ve ekip liderini çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.restock.p': "Bu kullanılmış. Geri gidemez.", // nieuw, nalezen
+    'c.restock.s': "Geri gelen bir telefon kutusu açık. Telefon yeni görünüyor ama şarj aleti eksik. Ne yaparsın?", // nieuw, nalezen
+    'c.restock.o1': "Ayrı koyar, neyin eksik olduğunu bildirirsin.", // nieuw, nalezen
+    'c.restock.o2': "Geri koyarsın: telefon yeni.", // nieuw, nalezen
+    'c.restock.o3': "Başka bir telefon kutusundan şarj aleti alırsın.", // nieuw, nalezen
+    'c.restock.w': "Sonraki müşteri eksiksiz bir ürün almalı. Bununla ne olacağına şirketin karar verir.", // nieuw, nalezen
+    'l.stockcount': "Stok saymak", // nieuw, nalezen
+    'w.inventarisatie': "envanter sayımı (herkes bütün stoğu sayar)", // nieuw, nalezen
+    'w.hertellen': "yeniden saymak", // nieuw, nalezen
+    'w.verschil': "fark", // nieuw, nalezen
+    'w.stuk': "adet (tek bir ürün: “twaalf stuks” on iki adet demek)", // nieuw, nalezen
+    'w.laag': "kat (palette: bir sıra koli)", // nieuw, nalezen
+    'w.stapel': "yığın (üst üste duran şeyler)", // nieuw, nalezen
+    's.stockcount.1': "Palette onar koliden beş kat var.", // nieuw, nalezen
+    's.stockcount.2': "Her kolide on iki adet var.", // nieuw, nalezen
+    's.stockcount.3': "Bir fark var. Yeniden sayacağım.", // nieuw, nalezen
+    'c.stockcount.q': "Bu yerde kaç koli var?", // nieuw, nalezen
+    'c.stockcount.a': "Kırk. Ama listede elli yazıyor.", // nieuw, nalezen
+    'c.stockcount': "Gördüğünü say", // nieuw, nalezen
+    'c.stockcount.b': "Envanter sayımında, dolu ya da boş görünse bile her yeri sayarsın. Listenin ya da okuyucunun söylediğini değil, gerçekten gördüğünü say. Bir paleti kat kat say: bir kattaki koliler çarpı kat sayısı. Sonra ortada boşluk var mı diye kontrol et. Bir fark mı var? Yeniden say, sonra bildir. Tutsun diye bir sayıyı asla değiştirme. Ekip liderin istemedikçe sayım sırasında stoğu yerinden oynatma. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.stockcount.p': "İki kez saydım.", // nieuw, nalezen
+    'c.stockcount.s': "38 koli sayıyorsun. Listede 40 yazıyor. Bir iş arkadaşın diyor ki: “40 yaz gitsin.” Ne yaparsın?", // nieuw, nalezen
+    'c.stockcount.o1': "Yeniden sayar, sonra gördüğünü yazarsın.", // nieuw, nalezen
+    'c.stockcount.o2': "Listedeki gibi 40 yazarsın.", // nieuw, nalezen
+    'c.stockcount.o3': "Ortasını bulup 39 yazarsın.", // nieuw, nalezen
+    'c.stockcount.w': "Sayım ancak doğruysa işe yarar. Bir fark saklanmamalı, bulunmalı.", // nieuw, nalezen
+    'l.handscanner': "El okuyucu ve sistem", // nieuw, nalezen
+    'w.ringscanner': "yüzük okuyucu (parmağına taktığın küçük bir barkod okuyucu)", // nieuw, nalezen
+    'w.foutmelding': "hata mesajı", // nieuw, nalezen
+    'w.systeem': "sistem (bütün stoğu bilen bilgisayar programı)", // nieuw, nalezen
+    'w.order': "sipariş (bir müşterinin sipariş ettiği)", // nieuw, nalezen
+    'w.handmatig': "elle (okuyucuyla değil)", // nieuw, nalezen
+    'w.overslaan': "atlamak (şimdilik bırakmak)", // nieuw, nalezen
+    's.handscanner.1': "Okuyucum bir hata mesajı gösteriyor.", // nieuw, nalezen
+    's.handscanner.2': "Barkod hasarlı. Elle girebilir miyim?", // nieuw, nalezen
+    's.handscanner.3': "Sistem gözün boş olduğunu söylüyor.", // nieuw, nalezen
+    'c.handscanner.q': "Siparişin neden hâlâ açık?", // nieuw, nalezen
+    'c.handscanner.a': "Bir ürünü atladım. Göz boştu.", // nieuw, nalezen
+    'c.handscanner': "Sistem sadece okuttuğunu bilir", // nieuw, nalezen
+    'c.handscanner.b': "Sistem sadece okuttuğunu bilir. Acelen olsa bile her ürünü ve her yeri okut: yanlış bir okutma, bir müşteri için yanlış sipariş ya da yanlış stok demektir. Okuyucu bir hata mı gösteriyor? Oku ve hemen OK’e basma. Anlamıyor musun? Sor ve ekranı göster. Bir kodu ancak şirketin izin veriyorsa elle gir. Kendi kodunla giriş yap, asla bir iş arkadaşınınkiyle değil: sistem kimin ne yaptığını kaydeder. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.handscanner.p': "Bu hata mesajını anlamıyorum. Bir bakabilir misin?", // nieuw, nalezen
+    'c.handscanner.s': "Okuyucun bir hata gösteriyor. Acelen var. Bir iş arkadaşın diyor ki: “OK’e bas gitsin.” Ne yaparsın?", // nieuw, nalezen
+    'c.handscanner.o1': "Okur, anlaşılır değilse sorarsın.", // nieuw, nalezen
+    'c.handscanner.o2': "OK’e basar, devam edersin.", // nieuw, nalezen
+    'c.handscanner.o3': "Okuyucuyu kapatıp yeniden açarsın.", // nieuw, nalezen
+    'c.handscanner.w': "Hata, bir şeyin yanlış olduğunu söyler: yanlış ürün ya da yanlış yer. OK’e basmak hatayı saklar.", // nieuw, nalezen
+    'l.freezer': "Dondurucu oda ve tehlikeli maddeler", // nieuw, nalezen
+    'w.noodknop': "acil durum düğmesi (soğuk odanın içinde: yardıma ihtiyacın olunca basarsın)", // nieuw, nalezen
+    'w.ijs': "buz", // nieuw, nalezen
+    'w.muts': "bere (sıcak tutan bir bere)", // nieuw, nalezen
+    'w.gevaarlijkestoffen': "tehlikeli maddeler (yanabilen, zehirleyebilen ya da cildine zarar verebilen şeyler)", // nieuw, nalezen
+    'w.veiligheidskast': "güvenlik dolabı (tehlikeli maddeler için sağlam bir dolap)", // nieuw, nalezen
+    'w.geur': "koku", // nieuw, nalezen
+    's.freezer.1': "Dondurucu odadaki acil durum düğmesinin nerede olduğunu biliyor musun?", // nieuw, nalezen
+    's.freezer.2': "Dikkat, yerde buz var.", // nieuw, nalezen
+    's.freezer.3': "Bu koliden garip bir koku geliyor.", // nieuw, nalezen
+    'c.freezer.q': "Tehlikeli maddelerin yanında bir şişe sızdırıyor.", // nieuw, nalezen
+    'c.freezer.a': "Dokunma. Hemen bildiriyorum.", // nieuw, nalezen
+    'c.freezer': "Sızıntı ya da dondurucu oda: ne yapacağını bil", // nieuw, nalezen
+    'c.freezer.b': "Tehlikeli maddelerin kolisinde bir piktogram vardır: tehlikeyi gösterir, mesela ateş, zehir ya da cildi yakan bir sıvı. Kendi yerleri vardır. Bir şey sızdırıyor mu, ya da garip bir koku mu var? Dokunma ve koklama. Uzak dur, başkalarını da uzak tut ve hemen bildir. Dondurucu odaya girmeden önce acil durum düğmesinin nerede olduğunu ve kapının içeriden nasıl açıldığını bil. Girerken bir iş arkadaşına söyle. Sana verilen sıcak giysileri, eldivenleri ve bereyi giy, zamanında ısınmaya çık ve yerdeki buza dikkat et. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.freezer.p': "Bir şey sızdırıyor. Uzak durun!", // nieuw, nalezen
+    'c.freezer.s': "Üstünde alev piktogramı olan bir koli alttan ıslak. Garip bir koku var. Ne yaparsın?", // nieuw, nalezen
+    'c.freezer.o1': "Uzak durur, hemen bildirirsin.", // nieuw, nalezen
+    'c.freezer.o2': "Bir bezle silersin.", // nieuw, nalezen
+    'c.freezer.o3': "Ne olduğunu anlamak için koklarsın.", // nieuw, nalezen
+    'c.freezer.w': "Ne olduğunu bilmiyorsun. Eğitimi ve doğru ekipmanı olan kişiler temizler.", // nieuw, nalezen
   },
 };
 

@@ -926,7 +926,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "¿Puedes llevar un momento la carretilla retráctil?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "No, no me está permitido. No tengo formación para eso.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "Lo básico", // nieuw, nalezen
+    'u.basis': "(Repasa) lo básico", // nieuw, nalezen
     'l.pronouns': "yo, tú, nosotros, ellos", // nieuw, nalezen
     'w.ik': "yo", // nieuw, nalezen
     'w.jij': "tú (también: je)", // nieuw, nalezen

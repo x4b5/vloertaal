@@ -425,4 +425,12 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.apk.a.why': 'De vraag is of hij is goedgekeurd: nee, en waarom hij is afgekeurd.',
   'c.carready.a.why': 'De vraag is of de auto klaar is: bijna, en wat er nog moet.',
   'c.ebike.a.why': 'Iemand vraagt een band te plakken: ja, en de eerste stappen.',
+  'c.goodsin.a.why': 'De vraag gaat over een warme levering: nee, die gaat terug.',
+  'c.dough.a.why': 'Iemand wil een bakplaat pakken: nee, hij is heet, en waarom.',
+  'c.meat.a.why': 'De gehaktmolen zit vast: eerst uit, nooit je hand erin.',
+  'c.fifo.a.why': 'De vraag is welke doos eerst: de oudste, en waar die staat.',
+  'c.restock.a.why': 'De vraag gaat over gebruikte schoenen: niet terug op voorraad, en wie beslist.',
+  'c.stockcount.a.why': 'De vraag is hoeveel: het aantal, en het verschil met de lijst.',
+  'c.handscanner.a.why': 'De vraag is waarom de order openstaat: wat je oversloeg, en waarom.',
+  'c.freezer.a.why': 'Er lekt iets: niet aanraken, en meteen melden.',
 };

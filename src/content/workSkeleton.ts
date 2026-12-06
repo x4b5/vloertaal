@@ -451,4 +451,16 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.carready", title: "Getting a car ready" },
       { id: "l.ebike", title: "Bikes and e-bikes" },
   ] },
+  { id: "u.foodintake", title: "Goods in, baking and meat", titleNl: "Ontvangst, bakken en vlees", emoji: "🥖", color: "#9c6b2f", lessons: [
+      { id: "l.goodsin", title: "Receiving goods" },
+      { id: "l.dough", title: "Dough and the oven" },
+      { id: "l.meat", title: "Meat: chain mail and the mincer" },
+      { id: "l.fifo", title: "First in, first out" },
+  ] },
+  { id: "u.stock", title: "Stock, returns and the cold store", titleNl: "Voorraad, retouren en de koelcel", emoji: "📊", color: "#3c6e91", lessons: [
+      { id: "l.restock", title: "Returns" },
+      { id: "l.stockcount", title: "Counting stock" },
+      { id: "l.handscanner", title: "The scanner and the system" },
+      { id: "l.freezer", title: "The freezer and dangerous goods" },
+  ] },
 ];

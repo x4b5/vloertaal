@@ -27,7 +27,7 @@ niveau**, geen toets en geen bewijs van een niveau.
 De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Starten, Veilig werken, Werk vinden, Je baan, Samenwerken, Je rechten, Leven in Nederland, Jouw sector
 (`src/i18n/kunjenu/`, gemarkeerd met "nieuw, nalezen"). Werkregels is alleen Nederlands.
 
-## Taal (82 onderwerpen, 187 zinnen)
+## Taal (84 onderwerpen, 191 zinnen)
 
 | Onderwerp | Zinnen | Past bij |
 |---|---|---|
@@ -36,7 +36,7 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan vragen of iemand het opnieuw laat zien. | A1 · spreken |
 | Hulp vragen | Ik kan zeggen dat ik het niet begrijp. | A1 · gesprekken |
 |  | Ik kan vragen of iemand langzamer praat. | A1 · spreken |
-| Basis | Ik kan de getallen tot twintig verstaan en zeggen. | A1 · luisteren |
+| (Herhaal) de basis | Ik kan de getallen tot twintig verstaan en zeggen. | A1 · luisteren |
 |  | Ik kan zeggen wie ik ben en wat ik heb. | A1 · spreken |
 |  | Ik kan zeggen wat ik moet, mag en wil. | A1 · gesprekken |
 | Instructies | Ik kan een korte opdracht verstaan, zoals "Zet het neer". | A1 · luisteren |
@@ -156,6 +156,8 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 | Vervoer en bezorging | Ik kan zeggen dat de klant niet thuis is. | A1 · spreken |
 |  | Ik kan de buren vragen een pakket aan te nemen. | op weg naar A2 · gesprekken |
 |  | Ik kan vragen wie mijn route en mijn tijden bepaalt. | op weg naar A2 · spreken |
+| Voorraad, retouren en de koelcel | Ik kan zeggen dat de voorraad niet klopt. | A1 · spreken |
+|  | Ik kan vragen wat een foutmelding betekent. | A1 · gesprekken |
 | Tegels, stuc en verf | Ik kan om de lijmkam of de troffel vragen. | A1 · spreken |
 |  | Ik kan vragen waar ik met de tegels begin. | A1 · gesprekken |
 |  | Ik kan zeggen dat de muur nog niet droog is. | A1 · spreken |
@@ -191,6 +193,8 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan vragen of er noten in zitten. | A1 · gesprekken |
 | De productielijn | Ik kan zeggen dat het etiket niet klopt. | A1 · spreken |
 |  | Ik kan vragen hoeveel er in een bakje moet. | A1 · gesprekken |
+| Ontvangst, bakken en vlees | Ik kan vragen of een levering klopt met de pakbon. | A1 · gesprekken |
+|  | Ik kan zeggen dat een machine eerst uit moet. | A1 · spreken |
 | Afval ophalen | Ik kan de chauffeur helpen met achteruitrijden. | A1 · gesprekken |
 |  | Ik kan zeggen dat een kliko te zwaar is. | A1 · spreken |
 | De milieustraat | Ik kan een bezoeker vertellen waar zijn afval heen moet. | A1 · gesprekken |

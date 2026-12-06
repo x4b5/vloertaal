@@ -106,8 +106,8 @@ const PAST = ['u.customers'];
 const DIEREN = ['u.livestock', 'u.animalcare'];
 /** Hotel en recreatie (4 December 2026), appended after Dieren in the same way. */
 const RECREATIE = ['u.hotel', 'u.recreation'];
-/** The third own units of Techniek and Garage (6 December 2026), appended after Hotel en recreatie in the same way. */
-const DERDE = ['u.homeinstall', 'u.evbike'];
+/** The third own units of Techniek and Garage, then of Voedingsindustrie and Logistiek (6 December 2026), appended after Hotel en recreatie in the same way. */
+const DERDE = ['u.homeinstall', 'u.evbike', 'u.foodintake', 'u.stock'];
 const expectedOrder = (own: string | string[] | null) => {
   const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id));
   const rest = SECTOR_UNITS.filter((id) => !main.includes(id));
@@ -123,7 +123,7 @@ const expectedOrder = (own: string | string[] | null) => {
 const TAAL_ORDER: Record<string, string[]> = {
   undefined: expectedOrder(null),
   none: expectedOrder(null),
-  logistics: expectedOrder(['u.warehouse', 'u.delivery']),
+  logistics: expectedOrder(['u.warehouse', 'u.delivery', 'u.stock']),
   construction: expectedOrder(['u.build', 'u.afbouw', 'u.ruwbouw']),
   production: expectedOrder(['u.factory', 'u.machines', 'u.montage', 'u.process']),
   care: expectedOrder(['u.care', 'u.carework']),
@@ -136,7 +136,7 @@ const TAAL_ORDER: Record<string, string[]> = {
   green: expectedOrder(['u.mowing', 'u.planting']),
   facility: expectedOrder(['u.frontdesk', 'u.maintenance']),
   security: expectedOrder(['u.guarding', 'u.incidents']),
-  food: expectedOrder(['u.foodhygiene', 'u.foodline']),
+  food: expectedOrder(['u.foodhygiene', 'u.foodline', 'u.foodintake']),
   waste: expectedOrder(['u.collection', 'u.recycling']),
   childcare: expectedOrder(['u.toddlers', 'u.daycare']),
   animals: expectedOrder(['u.livestock', 'u.animalcare']),

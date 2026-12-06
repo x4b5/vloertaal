@@ -100,7 +100,9 @@ describe('the sentence of "Probeer het vandaag" said at the end of its lesson', 
     // about 43%: 0.4 until their recordings are in.
     // 4 December 2026: "Wat is er gebeurd?" and "Waarom? Een reden geven" (eight lessons, none recorded
     // yet): about 39.5%, so 0.35 until their recordings are in.
-    expect(got.length / lines.length).toBeGreaterThan(0.35);
+    // 6 December 2026: the third own units of Techniek and Garage, then of Voedingsindustrie and
+    // Logistiek (sixteen lessons, none recorded yet): about 34.7%, so 0.33 until their recordings are in.
+    expect(got.length / lines.length).toBeGreaterThan(0.33);
   });
 
   it('gets a spoken-sentence card, so it is said again in "Herhaal vandaag"', () => {

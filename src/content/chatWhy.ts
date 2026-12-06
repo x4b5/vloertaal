@@ -371,6 +371,15 @@ const reasons: Record<string, string> = {
   'c.apk.a': 'Asked if it passed: no, and why it failed.',
   'c.carready.a': 'Asked if the car is ready: almost, and what is left.',
   'c.ebike.a': 'Asked to patch a tyre: yes, and the first steps.',
+  // The third own units of Voedingsindustrie and Logistiek (u.foodintake and u.stock, 6 December 2026).
+  'c.goodsin.a': 'Asked about a warm delivery: no, it goes back.',
+  'c.dough.a': 'Asked to take a tray: no, it is hot, and why.',
+  'c.meat.a': 'Told the mincer is stuck: off first, never a hand in it.',
+  'c.fifo.a': 'Asked which box first: the oldest, and where it is.',
+  'c.restock.a': 'Asked about used shoes: not back into stock, and who decides.',
+  'c.stockcount.a': 'Asked how many: the number, and the difference with the list.',
+  'c.handscanner.a': 'Asked why the order is open: what you skipped, and why.',
+  'c.freezer.a': 'Told about a leak: do not touch it, and report it at once.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

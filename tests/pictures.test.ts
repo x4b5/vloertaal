@@ -160,7 +160,9 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // niet, geen, meer dan) and "veel" a memory picture; its 18 numbers are drawn as labels.
     for (const id of ['w.ik', 'w.ikben', 'w.niet', 'w.meerdan', 'w.veel']) expect(abstract).toContain(id);
     for (const id of ['w.een', 'w.twaalf', 'w.twintig']) expect(abstract).not.toContain(id);
-    expect(abstract.length).toBe(440);
+    // 441 with "Ontvangst, bakken en vlees" (6 December 2026): vooraan, like achteraan.
+    expect(abstract).toContain('w.vooraan');
+    expect(abstract.length).toBe(441);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -184,7 +186,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // Hotel en recreatie (4 December 2026): 4 more (395). "Veiligheid" at five lessons (5 December
     // 2026): 1 more, onveilig (396). "Basis" (5 December 2026; owner's choice, 5 December 2026,
     // after the didactics review): 13 more with no picture (409) and 1 more memory picture (veel: 17).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(409);
+    // "Ontvangst, bakken en vlees" (6 December 2026): vooraan, like achteraan (410).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(410);
     expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(17);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',

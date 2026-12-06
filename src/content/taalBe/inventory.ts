@@ -406,6 +406,15 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.vancheck': L('A', 'A', 'alleen de slotregel; nakijken: in Vlaanderen vaak "de bestelwagen" en "de bluts" (de deuk wordt begrepen)'),
     'l.delay': L('A', 'A', 'telefoon in de hand verboden ook in België (Wegverkeersreglement art. 8.4); alleen de slotregel; nakijken: in Vlaanderen ook "de wegomlegging" (de omleiding) en "de gps" (de navigatie)'),
   } },
+  // Voorraad, retouren en de koelcel (6 December 2026): how the work is done, the same in Belgium; the
+  // tips name no rule, right, amount or body. Flemish words to check (Belgians say "de stock" and
+  // "het order").
+  'u.stock': { kind: 'A', lessons: {
+    'l.restock': L('A', 'A', 'nakijken: de retourbon ("het retourformulier"), de verzegeling ("de zegel"), de voorraad ("de stock")'),
+    'l.stockcount': L('A', 'A', 'nakijken: de inventarisatie ("de inventaris"), hertellen, de stapel'),
+    'l.handscanner': L('A', 'A', 'nakijken: de order (in Vlaanderen "het order"), de ringscanner, de foutmelding'),
+    'l.freezer': L('A', 'A', 'nakijken: de noodknop, de muts, de veiligheidskast; de vriescel ("de diepvriescel")'),
+  } },
   // Tegels, stuc en verf (20 November 2026): how the work is done, the same in Belgium. The tips
   // name no rule, right or amount. Flemish words to check, by a Flemish NT2 teacher.
   'u.afbouw': { kind: 'A', lessons: {
@@ -567,6 +576,15 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.labels': L('A', 'A', 'nakijken: het lotnummer, de omdoos ("de buitendoos"), de schaal ("de schotel")'),
     'l.linecleaning': L('A', 'A', 'nakijken: de hogedrukspuit ("de hogedrukreiniger"), naspoelen'),
     'l.haccp': L('A', 'A', 'nakijken: de kwaliteitsdienst ("de kwaliteitsafdeling"), de prikthermometer ("de insteekthermometer")'),
+  } },
+  // Ontvangst, bakken en vlees (6 December 2026): how the work is done, the same in Belgium. The
+  // tips name no rule, right, amount or body (no NVWA, no FAVV); "te gebruiken tot" and "ten minste
+  // houdbaar tot" are the words on a label in Belgium too. Flemish words to check.
+  'u.foodintake': { kind: 'A', lessons: {
+    'l.goodsin': L('A', 'A', 'nakijken: de pakbon ("de leveringsbon", "de afleveringsbon"), de koelwagen ("de frigowagen", "de koelcamion"), de ontvangst'),
+    'l.dough': L('A', 'A', 'nakijken: de kneedmachine ("de deegmenger"), de bakplaat, de ovenwanten ("de ovenhandschoenen")'),
+    'l.meat': L('A', 'A', 'nakijken: de gehaktmolen ("de vleesmolen"), de vleeszaag ("de beenderzaag"), de aanzetstaal ("het aanzetstaal", "de slijpstaal")'),
+    'l.fifo': L('A', 'A', 'nakijken: FIFO, de opslag ("de stockage"); te gebruiken tot en ten minste houdbaar tot staan in België ook zo op het etiket'),
   } },
   // Afval ophalen and De milieustraat (Afval en recycling, 23 November 2026): how the work is done,
   // the same in Belgium; the names of the bins and the sorting differ (PMD), so these are words to check.

@@ -923,7 +923,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "می‌توانی یک لحظه با ریچ‌تراک کار کنی؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "نه، اجازه ندارم. برایش آموزش ندیده‌ام.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "پایه", // nieuw, nalezen
+    'u.basis': "(مرور) پایه‌ها", // nieuw, nalezen
     'l.pronouns': "من، تو، ما، آن‌ها", // nieuw, nalezen
     'w.ik': "من", // nieuw, nalezen
     'w.jij': "تو (همچنین: je)", // nieuw, nalezen

@@ -71,7 +71,7 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan vragen of iemand langzamer praat.', 'A1', 'spreken', 'I can ask someone to speak more slowly.'],
   ]),
   // "Basis" (5 December 2026): the small words and the numbers 1 to 20.
-  onderwerp('u.basis', 'Basis', [
+  onderwerp('u.basis', '(Herhaal) de basis', [
     ['Ik kan de getallen tot twintig verstaan en zeggen.', 'A1', 'luisteren', 'I can understand and say the numbers up to twenty.'],
     ['Ik kan zeggen wie ik ben en wat ik heb.', 'A1', 'spreken', 'I can say who I am and what I have.'],
     ['Ik kan zeggen wat ik moet, mag en wil.', 'A1', 'gesprekken', 'I can say what I must, may and want to do.'],
@@ -322,6 +322,12 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan de buren vragen een pakket aan te nemen.', 'A2', 'gesprekken', 'I can ask the neighbours to take in a parcel.'],
     ['Ik kan vragen wie mijn route en mijn tijden bepaalt.', 'A2', 'spreken', 'I can ask who decides my route and my times.'],
   ]),
+  // Voorraad, retouren en de koelcel (6 December 2026, the third own unit of Logistiek): two lines;
+  // the translations follow with those of its lessons (src/content/translationPending.ts).
+  onderwerp('u.stock', 'Voorraad, retouren en de koelcel', [
+    ['Ik kan zeggen dat de voorraad niet klopt.', 'A1', 'spreken', 'I can say that the stock is not right.'],
+    ['Ik kan vragen wat een foutmelding betekent.', 'A1', 'gesprekken', 'I can ask what an error message means.'],
+  ]),
   // Tegels, stuc en verf (20 November 2026): one line per lesson, the next lessons add theirs.
   onderwerp('u.afbouw', 'Tegels, stuc en verf', [
     ['Ik kan om de lijmkam of de troffel vragen.', 'A1', 'spreken', 'I can ask for the notched trowel or the trowel.'],
@@ -409,6 +415,12 @@ export const KUN_TAAL: KunOnderwerp[] = [
   onderwerp('u.foodline', 'De productielijn', [
     ['Ik kan zeggen dat het etiket niet klopt.', 'A1', 'spreken', 'I can say that the label is not right.'],
     ['Ik kan vragen hoeveel er in een bakje moet.', 'A1', 'gesprekken', 'I can ask how much must go in a tub.'],
+  ]),
+  // Ontvangst, bakken en vlees (6 December 2026, the third own unit of Voedingsindustrie): two lines;
+  // the translations follow with those of its lessons (src/content/translationPending.ts).
+  onderwerp('u.foodintake', 'Ontvangst, bakken en vlees', [
+    ['Ik kan vragen of een levering klopt met de pakbon.', 'A1', 'gesprekken', 'I can ask if a delivery matches the packing slip.'],
+    ['Ik kan zeggen dat een machine eerst uit moet.', 'A1', 'spreken', 'I can say that a machine must be switched off first.'],
   ]),
   // Afval ophalen (23 November 2026, the new sector Afval en recycling): two lines.
   onderwerp('u.collection', 'Afval ophalen', [

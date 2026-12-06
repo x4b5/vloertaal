@@ -218,6 +218,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "Sei dizer que a pressão da água está baixa demais.", // nieuw, nalezen
     'kjn.u.evbike.1': { m: "Sei dizer que não estou habilitado.", f: "Sei dizer que não estou habilitada.", x: "Sei dizer que não tenho habilitação." }, // nieuw, nalezen
     'kjn.u.evbike.2': "Sei perguntar se um carro passou na inspeção técnica.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "Consigo perguntar se uma entrega está de acordo com a guia de remessa.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "Consigo dizer que uma máquina tem de ser desligada primeiro.", // nieuw, nalezen
+    'kjn.u.stock.1': "Consigo dizer que o stock não está certo.", // nieuw, nalezen
+    'kjn.u.stock.2': "Consigo perguntar o que quer dizer uma mensagem de erro.", // nieuw, nalezen
   },
 };
 

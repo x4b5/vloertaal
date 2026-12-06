@@ -3177,3 +3177,96 @@ niet nagelezen (`// nieuw, nalezen`).
 ### fr
 - Nakijken: 'le vide sanitaire' (kruipruimte), 'habilité' (bevoegd), 'la jauge de profondeur'
   (profielmeter), 'le démonte-pneu' (bandenlichter).
+
+## Voedingsindustrie en Logistiek: "Ontvangst, bakken en vlees" en "Voorraad, retouren en de koelcel" (6 december 2026)
+
+Twee nieuwe onderwerpen: "Ontvangst, bakken en vlees" (`u.foodintake`: goederenontvangst, deeg en de
+oven, vlees met de malienhandschoen en de gehaktmolen, FIFO en de twee datums) en "Voorraad, retouren
+en de koelcel" (`u.stock`: retouren, inventarisatie, de handscanner en het systeem, de vriescel en
+gevaarlijke stoffen). Per les de woorden, zinnen, tip, het gesprekje met de uitleg en twee regels "Kun
+je nu" per onderwerp. Geen Belgische les (soort A). Alles met AI vertaald en nog niet nagelezen
+(`// nieuw, nalezen`).
+
+- **Alle talen: veiligheid.** Deze zinnen moeten precies kloppen: *nooit een hand in een draaiende
+  kneedmachine of gehaktmolen, het vlees met de stopper aanduwen*; *uitzetten, zorgen dat niemand hem
+  aanzet, en wachten tot hij helemaal stilstaat* voor je iets losmaakt of schoonmaakt (ook een
+  uitlopend zaagblad); *de malienhandschoen* bij snijden met de hand; *een lekkend of heet/opgezwollen
+  batterijpakket: niet verder openmaken, de teamleider halen*; *iets lekt of ruikt vreemd: niet
+  aanraken, niet aan ruiken, afstand houden, meteen melden*; *de noodknop en de deur die van binnen
+  opengaat* in de vriescel. Graag nalezen op betekenis, niet alleen op woordkeus.
+- **Alle talen: de twee datums.** "Te gebruiken tot" (veiligheid) en "Ten minste houdbaar tot"
+  (kwaliteit) blijven in de tip Nederlands, met de wettelijke etiketterm van de taal ertussen (EU):
+  de 'zu verbrauchen bis' / 'mindestens haltbar bis', fr 'à consommer jusqu’au' / 'à consommer de
+  préférence avant', es 'fecha de caducidad' / 'consumir preferentemente antes de', pt 'consumir até'
+  / 'consumir de preferência antes de', pl 'należy spożyć do' / 'najlepiej spożyć przed', ro 'a se
+  consuma până la' / 'a se consuma de preferință înainte de', bg 'да се консумира до' / 'най-добър
+  до', uk 'вжити до' / 'найкраще до', tr 'son tüketim tarihi' / 'tavsiye edilen tüketim tarihi', ar
+  'يُستهلك قبل' / 'يُفضَّل استهلاكه قبل'. Klopt het verschil (veiligheid tegenover kwaliteit) in elke
+  taal, en zijn dit de termen die op de verpakking staan?
+- **Alle talen: "Heet!"** blijft in de deegtip Nederlands tussen aanhalingstekens, net als de twee
+  datums en "twaalf stuks" (`w.stuk`).
+- **Alle talen: "ik heb geteld / overgeslagen".** In pl en uk heeft de verleden tijd van de spreker een
+  geslacht: `c.stockcount.p` en `c.handscanner.a` hebben m/f/x (x: 'To jest policzone dwa razy',
+  'Jeden artykuł jest pominięty'; 'Це пораховано двічі', 'Один товар пропущено'). Klinkt dat
+  natuurlijk? In fr is "je bent gehaast" omschreven als 'tu dois faire vite' (geen pressé/pressée).
+- **Alle talen: situaties met een citaat** eindigen met een punt na het aanhalingsteken als er nog een
+  zin volgt (zo telt de app de zinnen goed); in ar, fa en prs dus «...». ماذا تفعل؟.
+
+### ar
+- Termen nakijken: «العجّانة» (kneedmachine), «القفّاز المعدني» (malienhandschoen), «المِسَنّ الفولاذي»
+  (aanzetstaal), «المِدفع» (de stopper van de gehaktmolen), «ورقة التسليم» (pakbon), «الماسح الخاتم»
+  (ringscanner), «الخانة» (het vak in de stelling), «الجرد» (inventarisatie).
+- Gebiedende wijs in tips, situaties en zinnen in m/f/x; de x-vorm is een masdar of onpersoonlijke
+  vorm. Titels zonder gebiedende wijs (bv. «العدّ: ما تراه العين فقط») zodat ze geen geslacht nodig hebben.
+### ti
+- Het hele Tigrinya graag laten nalezen: grammatica en woordkeus, vooral de vrouwelijke en
+  meervoudige vormen (f en x) in tips, situaties en antwoorden.
+- Woordkeus nakijken: ማሽን ምብኳዕ ሊጥ (kneedmachine), ናይ ሓጺን ጓንቲ (malienhandschoen), መስሓሊ ካራ
+  (aanzetstaal), መጽሓኒ ስጋ (gehaktmolen), መጋዝ ስጋ (vleeszaag), መድፍኢ (stopper), ወረቐት ኣቕሓ
+  (pakbon), ክዝና (voorraad), ቆጸራ ክዝና (inventarisatie), ናይ ህጹጽ መጠወቒ (noodknop), ክሳብ ዕለቱ
+  ተጠቐም / ቅድሚ ዕለቱ ዝበለጸ (de twee datums; er is geen vaste etiketterm).
+### so
+- Woordkeus nakijken: mashiinka cajiinka (kneedmachine), gacmo-gashiga birta (malienhandschoen), birta
+  mindida lagu soofeeyo (aanzetstaal), mashiinka hilib-shiidka (gehaktmolen), miinshaarka hilibka
+  (vleeszaag), warqadda alaabta (pakbon), iskaankarka (scanner), isticmaal ilaa / ugu fiican ka hor
+  (de twee datums), badhanka gurmadka (noodknop).
+### fa
+- Nakijken: 'دستگاه خمیرگیر' (kneedmachine), 'دستکش زره‌ای' (malienhandschoen), 'مسن چاقو'
+  (aanzetstaal), 'برگهٔ تحویل' (pakbon), 'انبارگردانی' (inventarisatie), 'مصرف تا' / 'بهتر است تا این
+  تاریخ مصرف شود' (de twee datums: welke termen staan in Iran op de verpakking?).
+- In tips en tegen collega's 'تو', zoals de rest van het bestand.
+### prs
+- Dari-woorden nakijken: پتنوس (bakplaat)، ماشین قیمه (gehaktmolen)، بارنامه (pakbon)، سکنر
+  (scanner)، ذخیره (voorraad)، قطار (laag op een pallet)، آمر نوبت کاری (ploegleider)، دکمهٔ عاجل
+  (noodknop)، پُندیده (opgezwollen).
+- Alles in de beleefde 'شما'-vorm, zoals de rest van het Dari-bestand; het citaat van een collega in de
+  situatie in de gewone vorm («همان ۴۰ را بنویس»).
+### tr
+- Nakijken: 'hamur yoğurma makinesi' (kneedmachine), 'çelik örgü eldiven' (malienhandschoen), 'masat'
+  (aanzetstaal), 'irsaliye' (pakbon), 'okuyucu / yüzük okuyucu' (scanner, ringscanner; in magazijnen
+  zegt men ook 'el terminali'), 'göz' (het vak in de stelling).
+### de
+- Nakijken: 'die Knochensäge' (vleeszaag), 'der Stopfer' (stopper), 'der Wetzstahl' (aanzetstaal),
+  'der Lieferschein' (pakbon), 'das Fach' (het vak in de stelling).
+### uk
+- Nakijken: 'тістоміс' (kneedmachine), 'кольчужна рукавиця' (malienhandschoen), 'мусат' (aanzetstaal),
+  'пилка для м’яса' en 'полотно' (vleeszaag en zaagblad), 'комірка' (vak), 'накладна' (pakbon).
+### pl
+- Nakijken: 'miesiarka' en 'dzieża' (kneedmachine en kom), 'rękawica kolcza', 'stalka' (aanzetstaal),
+  'samochód chłodnia' (koelwagen), 'dowód dostawy' (pakbon), 'stan' (voorraad: "wraca na stan").
+### bg
+- Nakijken: 'банцигът за месо' (vleeszaag), 'масатът' (aanzetstaal), 'плетената метална ръкавица'
+  (malienhandschoen), 'стоковата разписка' (pakbon), 'редът' (laag op een pallet).
+### ro
+- Nakijken: 'malaxorul' (kneedmachine), 'masatul' (aanzetstaal), 'mănușa de zale' (malienhandschoen),
+  'avizul de însoțire' (pakbon), 'locația' (vak).
+### es
+- Nakijken: 'la amasadora', 'la chaira', 'el guante de malla', 'el albarán' (pakbon), 'el hueco' (vak);
+  Spaans uit Spanje ('coger', 'móvil', 'alejaos'), check of het voor Latijns-Amerikaanse leerders
+  duidelijk is.
+### pt
+- Nakijken: 'a amassadeira', 'a chaira, o fuzil' (aanzetstaal), 'o calcador' (stopper), 'a guia de
+  remessa' (pakbon); Portugees uit Portugal ('telemóvel', 'ecrã', 'camião').
+### fr
+- Nakijken: 'le pétrin' (kneedmachine), 'le fusil à aiguiser' (aanzetstaal), 'la scie à os'
+  (vleeszaag), 'le poussoir' (stopper), 'le bon de livraison' (pakbon), 'le scanner bague'.

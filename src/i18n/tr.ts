@@ -926,7 +926,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Biraz reach truck’ı kullanabilir misin?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Hayır, buna iznim yok. Bunun için eğitimim yok.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "Temel bilgiler", // nieuw, nalezen
+    'u.basis': "(Tekrar) temel bilgiler", // nieuw, nalezen
     'l.pronouns': "ben, sen, biz, onlar", // nieuw, nalezen
     'w.ik': "ben", // nieuw, nalezen
     'w.jij': "sen (ayrıca: je)", // nieuw, nalezen

@@ -408,6 +408,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "می‌پرسند قبول شد یا نه: نی، و چرا رد شد.", // nieuw, nalezen
     'c.carready.a.why': "می‌پرسند موتر آماده است: تقریباً، و چه کار مانده.", // nieuw, nalezen
     'c.ebike.a.why': "می‌خواهند پنچری تایر را بگیرید: بلی، و قدم‌های اول.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "دربارهٔ محمولهٔ گرم می‌پرسند: نی، پس فرستاده می‌شود.", // nieuw, nalezen
+    'c.dough.a.why': "می‌خواهند پتنوس را بگیرند: نی، داغ است، و چرا.", // nieuw, nalezen
+    'c.meat.a.why': "می‌گویند ماشین قیمه گیر کرده: اول خاموش کردن، هرگز دست داخلش.", // nieuw, nalezen
+    'c.fifo.a.why': "می‌پرسند اول کدام کارتن: کهنه‌ترین، و کجاست.", // nieuw, nalezen
+    'c.restock.a.why': "دربارهٔ بوت‌های پوشیده‌شده می‌پرسند: به ذخیره پس نمی‌روند، و کی فیصله می‌کند.", // nieuw, nalezen
+    'c.stockcount.a.why': "می‌پرسند چند تا: عدد، و فرق با لست.", // nieuw, nalezen
+    'c.handscanner.a.why': "می‌پرسند چرا فرمایش باز است: از چه تیر شدید، و چرا.", // nieuw, nalezen
+    'c.freezer.a.why': "از یک چکه خبر می‌دهند: دست نزنید، و فوراً گزارش بدهید.", // nieuw, nalezen
   },
 };
 

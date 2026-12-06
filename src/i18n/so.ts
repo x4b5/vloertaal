@@ -926,7 +926,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Wax yar ma kaxayn kartaa reachtruck-ga?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Maya, layguma oggola. Tababar uma lihi.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "Aasaaska", // nieuw, nalezen
+    'u.basis': "(Ku celi) aasaaska", // nieuw, nalezen
     'l.pronouns': "aniga, adiga, annaga, iyaga", // nieuw, nalezen
     'w.ik': "aniga", // nieuw, nalezen
     'w.jij': "adiga (sidoo kale: je)", // nieuw, nalezen

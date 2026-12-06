@@ -926,7 +926,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Kannst du kurz mit dem Schubmaststapler fahren?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Nein, das darf ich nicht. Ich habe keine Schulung dafür.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "Grundlagen", // nieuw, nalezen
+    'u.basis': "(Wiederhole) die Grundlagen", // nieuw, nalezen
     'l.pronouns': "ich, du, wir, sie", // nieuw, nalezen
     'w.ik': "ich", // nieuw, nalezen
     'w.jij': "du (auch: je)", // nieuw, nalezen

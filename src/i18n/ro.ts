@@ -923,7 +923,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Poți să conduci puțin stivuitorul retractabil?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Nu, n-am voie. N-am făcut instruirea pentru asta.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "Bazele", // nieuw, nalezen
+    'u.basis': "(Repetă) bazele", // nieuw, nalezen
     'l.pronouns': "eu, tu, noi, ei", // nieuw, nalezen
     'w.ik': "eu", // nieuw, nalezen
     'w.jij': "tu (și: je)", // nieuw, nalezen

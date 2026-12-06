@@ -408,6 +408,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "Gefragt, ob es bestanden hat: nein, und warum nicht.", // nieuw, nalezen
     'c.carready.a.why': "Gefragt, ob das Auto fertig ist: fast, und was noch fehlt.", // nieuw, nalezen
     'c.ebike.a.why': "Gefragt, ob du einen Reifen flickst: ja, und die ersten Schritte.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "Gefragt nach einer warmen Lieferung: nein, sie geht zurück.", // nieuw, nalezen
+    'c.dough.a.why': "Gefragt, ob jemand ein Blech nimmt: nein, es ist heiß, und warum.", // nieuw, nalezen
+    'c.meat.a.why': "Gesagt, dass der Fleischwolf feststeckt: zuerst aus, nie mit der Hand hinein.", // nieuw, nalezen
+    'c.fifo.a.why': "Gefragt, welcher Karton zuerst: der älteste, und wo er steht.", // nieuw, nalezen
+    'c.restock.a.why': "Gefragt nach benutzten Schuhen: nicht zurück in den Bestand, und wer entscheidet.", // nieuw, nalezen
+    'c.stockcount.a.why': "Gefragt, wie viele: die Zahl, und der Unterschied zur Liste.", // nieuw, nalezen
+    'c.handscanner.a.why': "Gefragt, warum der Auftrag offen ist: was du übersprungen hast, und warum.", // nieuw, nalezen
+    'c.freezer.a.why': "Gesagt, dass etwas ausläuft: nicht anfassen, und sofort melden.", // nieuw, nalezen
   },
 };
 

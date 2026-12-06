@@ -926,7 +926,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Podes conduzir o empilhador retrátil um bocadinho?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Não, não posso. Não tenho formação para isso.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "O básico", // nieuw, nalezen
+    'u.basis': "(Revê) o básico", // nieuw, nalezen
     'l.pronouns': "eu, tu, nós, eles", // nieuw, nalezen
     'w.ik': "eu", // nieuw, nalezen
     'w.jij': "tu, você (também: je)", // nieuw, nalezen

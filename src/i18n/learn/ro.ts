@@ -409,6 +409,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "O întrebare dacă a trecut: nu, și de ce.", // nieuw, nalezen
     'c.carready.a.why': "O întrebare dacă mașina e gata: aproape, și ce mai rămâne.", // nieuw, nalezen
     'c.ebike.a.why': "Ți se cere să peticești o roată: da, și primii pași.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "Cineva te întreabă de o livrare caldă: nu, se trimite înapoi.", // nieuw, nalezen
+    'c.dough.a.why': "Cineva vrea să ia o tavă: nu, e fierbinte, și de ce.", // nieuw, nalezen
+    'c.meat.a.why': "Ți se spune că mașina de tocat s-a blocat: întâi oprită, niciodată mâna înăuntru.", // nieuw, nalezen
+    'c.fifo.a.why': "Cineva te întreabă ce cutie întâi: cea mai veche, și unde e.", // nieuw, nalezen
+    'c.restock.a.why': "Cineva te întreabă de pantofi purtați: nu înapoi în stoc, și cine decide.", // nieuw, nalezen
+    'c.stockcount.a.why': "Cineva te întreabă câte sunt: numărul, și diferența față de listă.", // nieuw, nalezen
+    'c.handscanner.a.why': "Cineva te întreabă de ce comanda e deschisă: ce ai sărit, și de ce.", // nieuw, nalezen
+    'c.freezer.a.why': "Ți se spune de o scurgere: nu atingi, și anunți imediat.", // nieuw, nalezen
   },
 };
 

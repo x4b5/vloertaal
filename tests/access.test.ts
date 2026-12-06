@@ -107,8 +107,9 @@ describe('access', () => {
       // en recycling and Kinderopvang (the same day); 41 with the second units of Schoonmaak, Horeca,
       // Zorg and Winkel (the same day); 42 with the fourth own unit of Productie, "Operator in de
       // procesindustrie" (the same day); 44 with the two units of Dieren (4 December 2026); 48 with
-      // the third own units of Techniek and Garage (6 December 2026).
-      expect(sampleLessons('taal').length).toBeLessThan(49);
+      // the third own units of Techniek and Garage (6 December 2026); 50 with those of
+      // Voedingsindustrie and Logistiek (the same day).
+      expect(sampleLessons('taal').length).toBeLessThan(51);
     });
 
     it('locks the rest, whatever the progress says; the daily review stays open', () => {

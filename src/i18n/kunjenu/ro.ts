@@ -220,6 +220,11 @@ const t: CultureTranslation = {
     'kjn.u.homeinstall.2': "Pot să spun că presiunea apei e prea mică.", // nieuw, nalezen
     'kjn.u.evbike.1': { m: "Pot să spun că nu sunt autorizat.", f: "Pot să spun că nu sunt autorizată.", x: "Pot să spun că nu am autorizare." }, // nieuw, nalezen
     'kjn.u.evbike.2': "Pot să întreb dacă o mașină a trecut inspecția tehnică.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'kjn.u.foodintake.1': "Pot să întreb dacă o livrare se potrivește cu avizul.", // nieuw, nalezen
+    'kjn.u.foodintake.2': "Pot să spun că o mașină trebuie întâi oprită.", // nieuw, nalezen
+    'kjn.u.stock.1': "Pot să spun că stocul nu e corect.", // nieuw, nalezen
+    'kjn.u.stock.2': "Pot să întreb ce înseamnă un mesaj de eroare.", // nieuw, nalezen
   },
 };
 

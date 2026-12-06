@@ -926,7 +926,7 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Можеш ненадовго сісти за кермо річтрака?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Ні, мені не можна. Мене цього не навчали.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "Основи", // nieuw, nalezen
+    'u.basis': "(Повтори) основи", // nieuw, nalezen
     'l.pronouns': "я, ти, ми, вони", // nieuw, nalezen
     'w.ik': "я", // nieuw, nalezen
     'w.jij': "ти (також: je)", // nieuw, nalezen

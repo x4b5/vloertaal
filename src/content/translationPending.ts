@@ -22,6 +22,8 @@ import { workUnits } from './work';
  * And the eight lessons of the sector Hotel en recreatie, u.hotel and u.recreation (4 December 2026;
  * translated the same day). And the eight lessons of the third own units of Techniek and Garage,
  * u.homeinstall and u.evbike, with the Belgian l.apk (6 December 2026; translated the same day).
+ * And the eight lessons of the third own units of Voedingsindustrie and Logistiek, u.foodintake and
+ * u.stock (6 December 2026; translated the same day).
  */
 export const TRANSLATION_PENDING_LESSONS: readonly string[] = [];
 

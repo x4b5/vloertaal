@@ -407,6 +407,15 @@ const t: CultureTranslation = {
     'c.apk.a.why': "Te preguntan si ha pasado: no, y por qué no.", // nieuw, nalezen
     'c.carready.a.why': "Te preguntan si el coche está listo: casi, y qué falta.", // nieuw, nalezen
     'c.ebike.a.why': "Te piden parchear una rueda: sí, y los primeros pasos.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'c.goodsin.a.why': "Te preguntan por una entrega caliente: no, se devuelve.", // nieuw, nalezen
+    'c.dough.a.why': "Te preguntan si se puede coger una bandeja: no, está caliente, y por qué.", // nieuw, nalezen
+    'c.meat.a.why': "Te dicen que la picadora está atascada: primero apagar, nunca meter la mano.", // nieuw, nalezen
+    'c.fifo.a.why': "Te preguntan qué caja primero: la más vieja, y dónde está.", // nieuw, nalezen
+    'c.restock.a.why': "Te preguntan por unos zapatos usados: no vuelven a las existencias, y quién decide.", // nieuw, nalezen
+    'c.stockcount.a.why': "Te preguntan cuántas: el número, y la diferencia con la lista.", // nieuw, nalezen
+    'c.handscanner.a.why': "Te preguntan por qué el pedido está abierto: qué te saltaste, y por qué.", // nieuw, nalezen
+    'c.freezer.a.why': "Te hablan de una fuga: no tocarla, y avisar enseguida.", // nieuw, nalezen
   },
 };
 
