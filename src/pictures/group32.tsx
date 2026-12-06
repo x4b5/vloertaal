@@ -182,10 +182,10 @@ export default {
   // they treat each other with respect (no heart shape: that said love).
   'e.respect': () => (
     <g>
-      <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" tilt={10} />
-      <Bust who="bram" x={84.2} y={124} scale={0.56} expr="pleased" tilt={-10} flip />
-      <Hand pose="side" x={48} y={124} rotate={-40} scale={0.5} skin={SKIN.amina} sleeve={[PAL.greenShade, '#2a5e38']} arm={16} />
-      <Hand pose="side" x={72} y={124} rotate={40} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={16} mirror />
+      {/* Each hand on the heart is the arm on that side, from the shoulder, the elbow under the
+          card's edge (the hanging bust, 6 December 2026) */}
+      <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" tilt={10} reach={[{ side: 'r', pose: 'side', x: 48, y: 124, rotate: -40, scale: 0.5, elbow: [56, 136] }]} />
+      <Bust who="bram" x={84.2} y={124} scale={0.56} expr="pleased" tilt={-10} flip reach={[{ side: 'l', pose: 'side', x: 72, y: 124, rotate: 40, scale: 0.5, mirror: true, elbow: [64, 136] }]} />
     </g>
   ),
 

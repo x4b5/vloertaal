@@ -126,9 +126,10 @@ export default {
         </g>
         {/* Sling strap round the neck */}
         <path d="M30 108L46 94M90 108L74 94" stroke={PAL.paperShade} strokeWidth="7" strokeLinecap="round" />
-        {/* The forearm across the chest: elbow out on the left, the hand out on the right */}
-        <rect x="16" y="98" width="92" height="16" rx="8" fill={SKIN.jada[0]} />
-        <rect x="16" y="107" width="92" height="7" rx="3.5" fill={SKIN.jada[1]} />
+        {/* The forearm across the chest: the elbow at the bottom of her hanging upper arm on the left,
+            the hand on her other arm on the right (no longer past the narrower bust, 6 December 2026) */}
+        <rect x="20" y="98" width="80" height="16" rx="8" fill={SKIN.jada[0]} />
+        <rect x="20" y="107" width="80" height="7" rx="3.5" fill={SKIN.jada[1]} />
         {/* The white sling cradling it, with a red stain */}
         <path d="M30 96H92L90 112Q62 128 32 112Z" fill={PAL.paperShade} transform="translate(0 3)" />
         <path d="M30 96H92L90 112Q62 128 32 112Z" fill={PAL.white} />

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { BUST_SLEEVE, Bubble, Hand, Motion, PAL, SKIN, limb } from '../kit';
+import { Bubble, Motion, PAL } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -7,11 +7,8 @@ export default {
   // his speech bubble a yellow warning triangle with a red edge and a red exclamation mark (no letters).
   'w.waarschuwen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bust who="bram" x={40} y={124} scale={0.62} talk bold />
-      {/* The raised hand, palm out: a forearm in his blue sleeve with its darker cuff */}
-      <path d={limb([70, 126], [82, 92], 9, 7.6)} fill={BUST_SLEEVE.bram[0]} />
-      <path d={limb([80.7, 95.8], [82, 92], 7.2, 7.4)} fill={BUST_SLEEVE.bram[1]} />
-      <Hand pose="open" x={82.4} y={93} rotate={12} scale={0.56} skin={SKIN.bram} mirror />
+      {/* The raised hand, palm out, his arm from the shoulder, the elbow down and out (6 December 2026) */}
+      <Bust who="bram" x={40} y={124} scale={0.62} talk bold reach={[{ side: 'r', pose: 'open', x: 82.4, y: 93, rotate: 12, scale: 0.56, mirror: true, elbow: [76, 118] }]} />
       {/* Calling: short lines from the mouth side */}
       <Motion x={20} y={84} dir={-170} spread={60} n={3} len={6} gap={5} color={PAL.red} width={3} />
       {/* The speech bubble with the warning in it */}

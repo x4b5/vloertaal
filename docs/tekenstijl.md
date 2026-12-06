@@ -250,6 +250,14 @@ splash and the app icons.
   (under the fingers) or `over` (over them), something between forearm and hand in `front`, a table
   under the forearm in `under`, a vest that must follow the cut in `wear`. A hand of someone else (a
   carer, a hand from off the card) stays a `Hand`.
+- **The hanging bust** (sample sheet, 6 December 2026, `BUST_HANG` in `src/pictures/bust.tsx`): the
+  bust has sloping shoulders, a narrower torso (about 80 wide with its arms at scale 1, not 101) and two
+  sleeved upper arms hanging along its sides by default. A `reach` arm replaces the hanging arm on
+  its side; `arms` (body language) keeps the old shoulders. Never draw a separate hand or forearm on
+  a side that already has an arm: make it that side's `reach` (a hand on the heart is a `reach` with
+  the elbow under the card's edge). Put a badge, strap or tool against the chest or the hanging
+  arm, not where the old broad shoulder was; an arm that comes in from the card's edge (a
+  handshake) starts at the person's own shoulder, not past it.
 
 ### Kinderen (5 December 2026)
 

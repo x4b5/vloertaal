@@ -12,8 +12,8 @@ const unitPictures: Record<string, () => JSX.Element> = {
   'u.firstday': () => (
     <g>
       <Halo />
-      <Bust who="bram" x={50} y={113} scale={0.74} expr="pleased" />
-      <Hand pose="open" x={95} y={64} rotate={16} scale={0.74} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      {/* His waving hand is his own arm, from the shoulder (the hanging bust, 6 December 2026) */}
+      <Bust who="bram" x={50} y={113} scale={0.74} expr="pleased" reach={[{ side: 'r', pose: 'open', x: 95, y: 64, rotate: 16, scale: 0.74, fore: 27 }]} />
       <Motion x={98} y={20} dir={-30} spread={70} len={8} gap={6} color={PAL.white} width={3.8} />
     </g>
   ),

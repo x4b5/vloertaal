@@ -232,9 +232,13 @@ export default {
       <Bust who="henk" x={84.2} y={114} scale={0.56} expr="pleased" flip />
       {/* Their hands come up and meet in the middle, big, in front of them (round 7: the kit's
           handshake large, the busts behind it at the kit's two-bust places) */}
-      <Move kind="from" dy={14} once>
-        <Handshake x={60} y={93} s={1.02} rotate={-4} left={SKIN.amina} right={SKIN.henk} leftSleeve={[PAL.green, PAL.greenShade]} rightSleeve={[PAL.navyLight, PAL.navyShade]} />
-      </Move>
+      {/* The arms start at their own shoulders: cut off at the outer side of their hanging arms (the
+          narrower bust, 6 December 2026), so no sleeve runs on past a shoulder to the card's edge */}
+      <svg x={17} y={0} width={86} height={120} viewBox="17 0 86 120" overflow="hidden">
+        <Move kind="from" dy={14} once>
+          <Handshake x={60} y={93} s={1.02} rotate={-4} left={SKIN.amina} right={SKIN.henk} leftSleeve={[PAL.green, PAL.greenShade]} rightSleeve={[PAL.navyLight, PAL.navyShade]} />
+        </Move>
+      </svg>
     </g>
   ),
 
@@ -478,7 +482,8 @@ export default {
   'w.aanraken': () => (
     <g>
       <Bust who="amina" x={48} y={124} scale={0.76} expr="thinking" />
-      <Hand pose="side" x={97} y={101} rotate={-66} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} mirror />
+      {/* Henk's hand from off the card, flat on her sloping shoulder */}
+      <Hand pose="side" x={95} y={105} rotate={-66} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} mirror />
     </g>
   ),
 

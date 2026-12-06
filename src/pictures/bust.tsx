@@ -34,19 +34,22 @@ export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emot
   wear?: ReactNode;
 }) {
   const id = `bt-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  const parts = reach.map((a) => reachParts(who, x, y, scale, a));
+  // With the sloping shoulders, `arms="forehead"` is an arm from the shoulder like a Reach (6 December 2026).
+  const arm = BUST_HANG && arms === 'forehead' ? [foreheadReach(x, y, scale, flip)] : [];
+  const reaches = [...reach, ...arm];
+  const parts = reaches.map((a) => reachParts(who, x, y, scale, a));
   // A side with a reaching arm loses the round shoulder that runs down to the bottom edge (it read as
   // a second arm hanging there, the owner on w.hallo, 6 December 2026): the body ends in its flank
   // under the armpit, and the upper arm (drawn before the torso) is the shoulder there. In the box,
   // the viewer's right is the box's left when the bust is flipped.
-  const cutR = reach.some((a) => a.side === (flip ? 'l' : 'r'));
-  const cutL = reach.some((a) => a.side === (flip ? 'r' : 'l'));
+  const cutR = reaches.some((a) => a.side === (flip ? 'l' : 'r'));
+  const cutL = reaches.some((a) => a.side === (flip ? 'r' : 'l'));
   // Sample sheet 6 December 2026: the bust with sloping shoulders and hanging upper arms (as the app's
   // cast), instead of the broad round shoulders that read as arms flattened against the body.
-  const hang = BUST_HANG && !arms;
+  const hang = BUST_HANG;
   const hangL = hang && !cutL;
   const hangR = hang && !cutR;
-  const shadeFlank = reach.some((a) => a.side === 'r');
+  const shadeFlank = reaches.some((a) => a.side === 'r');
   return (
     <g>
       {parts.map((p, i) => <g key={i}>{p.upper}</g>)}
@@ -66,11 +69,19 @@ export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emot
         <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
           <CastHead who={who} expr={expr} emotion={emotion} squint={squint} talk={talk} bold={bold} gaze={[0, 0]} collar />
         </g>
-        {arms && <BustArmsArt who={who} arms={arms} />}
+        {arms && <BustArmsArt who={who} arms={arms} hang={BUST_HANG} />}
       </g>
       {parts.map((p, i) => <g key={i}>{p.lower}</g>)}
     </g>
   );
+}
+
+/** `arms="forehead"` on the sloping bust: the arm from the box's left shoulder, the elbow up and out,
+ *  a flat hand (pose "side") across the forehead, the back of the hand to us; placed as the bust. */
+function foreheadReach(x: number, y: number, k: number, flip: boolean): Reach {
+  const at = ([bx, by]: Pt): Pt => [x + (flip ? -1 : 1) * (bx - 60) * k, y + (by - 134) * k];
+  const [wx, wy] = at([34, 51]);
+  return { side: flip ? 'r' : 'l', pose: 'side', x: wx, y: wy, rotate: flip ? -80 : 80, mirror: flip, scale: 0.8 * k, elbow: at([8, 76]) };
 }
 
 /** Sample sheet switch (6 December 2026): busts with sloping shoulders and hanging arms; off until the owner chooses. */

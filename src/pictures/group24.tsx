@@ -537,9 +537,10 @@ export default {
       <g transform="translate(20 66) rotate(-90)">
         <Bust who="henk" x={0} y={44} scale={0.56} emotion="rest" />
       </g>
-      <path d="M50 62Q50 54 58 54H104Q110 54 110 60V94H50Z" fill={PAL.blueLight} />
-      <path d="M50 62Q50 54 58 54H64V94H50Z" fill={PAL.ice} />
-      <path d="M88 54H104Q110 54 110 60V94H88Z" fill={PAL.blue} opacity=".35" />
+      {/* The blanket up over his shoulders (the sloping bust's upper arm, 6 December 2026) */}
+      <path d="M48 54Q48 45 56 45H104Q110 45 110 51V94H48Z" fill={PAL.blueLight} />
+      <path d="M48 54Q48 45 56 45H62V94H48Z" fill={PAL.ice} />
+      <path d="M88 45H104Q110 45 110 51V94H88Z" fill={PAL.blue} opacity=".35" />
       <path d="M92 14A14 14 0 1 0 104 36A11 11 0 1 1 92 14Z" fill={PAL.yellow} />
       <Sparkle x={74} y={22} r={6} color={PAL.yellowLight} />
     </g>

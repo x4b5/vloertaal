@@ -527,8 +527,8 @@ export default {
       <Badge x={92} y={30} r={17} fill={PAL.navy} depth={PAL.navyShade}>
         <Bolt x={92} y={30} s={24} />
       </Badge>
-      {/* Tester screwdriver */}
-      <g transform="rotate(28 96 82)">
+      {/* Tester screwdriver, its handle against her arm (the narrower bust, 6 December 2026) */}
+      <g transform="translate(-6 0) rotate(28 96 82)">
         <rect x="93.5" y="52" width="5" height="22" rx="2" fill={PAL.steel} />
         <rect x="90" y="70" width="12" height="34" rx="4" fill={PAL.red} />
         <rect x="93" y="76" width="6" height="12" rx="2" fill={PAL.redLight} />
@@ -686,11 +686,11 @@ export default {
     <g>
       <Bust who="henk" x={90} y={104} scale={0.5} expr="pleased" talk flip />
       <Bust who="jada" x={44} y={126} scale={0.66} expr="pleased" />
-      {/* The learner badge: a mortarboard on green */}
-      <rect x="23" y="98" width="15" height="11" rx="1.4" fill={PAL.okShade} transform="translate(0 1.5)" />
-      <rect x="23" y="98" width="15" height="11" rx="1.4" fill={PAL.ok} />
-      <path d="M25 102.6L30.5 100L36 102.6L30.5 105.2Z" fill={PAL.white} />
-      <path d="M27.6 104V106.6Q30.5 108 33.4 106.6V104" fill={PAL.white} />
+      {/* The learner badge: a mortarboard on green, on her chest (in from the hanging arm, 6 December 2026) */}
+      <rect x="29" y="99" width="15" height="11" rx="1.4" fill={PAL.okShade} transform="translate(0 1.5)" />
+      <rect x="29" y="99" width="15" height="11" rx="1.4" fill={PAL.ok} />
+      <path d="M31 103.6L36.5 101L42 103.6L36.5 106.2Z" fill={PAL.white} />
+      <path d="M33.6 105V107.6Q36.5 109 39.4 107.6V105" fill={PAL.white} />
       {/* Her notebook */}
       <g transform="rotate(-8 64 100)">
         <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.paperShade} transform="translate(2 2)" />
