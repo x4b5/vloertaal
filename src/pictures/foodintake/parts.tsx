@@ -130,10 +130,10 @@ export function DoughBall({ cx, foot, w, h }: { cx: number; foot: number; w: num
   const r = cx + w / 2;
   return (
     <g>
-      <Shade color={DOUGH.shade} opacity={1} at={[r, foot, w * 0.32, h * 0.9]}>
-        <path d={`M${r1(l)} ${foot}Q${r1(l - 2)} ${r1(foot - h)} ${cx} ${r1(foot - h)}Q${r1(r + 2)} ${r1(foot - h)} ${r1(r)} ${foot}Z`} fill={DOUGH.base} />
+      <Shade color={DOUGH.shade} opacity={0.75} at={[r + w * 0.06, foot, w * 0.34, h * 1.1]}>
+        <path d={`M${r1(l + 4)} ${foot}C${r1(l - 4)} ${foot} ${r1(l - 2)} ${r1(foot - h * 0.55)} ${r1(l + w * 0.18)} ${r1(foot - h * 0.82)}C${r1(l + w * 0.32)} ${r1(foot - h * 1.02)} ${r1(r - w * 0.3)} ${r1(foot - h * 1.02)} ${r1(r - w * 0.16)} ${r1(foot - h * 0.8)}C${r1(r + 2)} ${r1(foot - h * 0.55)} ${r1(r + 4)} ${foot} ${r1(r - 4)} ${foot}Z`} fill={DOUGH.base} />
       </Shade>
-      <Shine d={`M${r1(l + w * 0.16)} ${r1(foot - h * 0.5)}Q${r1(l + w * 0.2)} ${r1(foot - h * 0.86)} ${r1(cx - w * 0.08)} ${r1(foot - h * 0.92)}`} color={DOUGH.light} width={3.6} opacity={0.9} />
+      <Shine d={`M${r1(l + w * 0.1)} ${r1(foot - h * 0.45)}Q${r1(l + w * 0.16)} ${r1(foot - h * 0.78)} ${r1(cx - w * 0.12)} ${r1(foot - h * 0.9)}`} color={DOUGH.light} width={3.6} opacity={0.9} />
     </g>
   );
 }

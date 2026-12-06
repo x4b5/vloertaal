@@ -1,10 +1,10 @@
 import type { JSX } from 'react';
-import { Ground, PAL } from '../kit';
-import { DOUGH, DoughBall } from './parts';
+import { Ground, Hand, PAL, SKIN } from '../kit';
+import { DoughBall } from './parts';
 
 export default {
-  // "het deeg": the dough — a big soft ball of dough on a floured wooden board, a fold where it was
-  // kneaded, flour dusted round it, and the steel dough scraper beside it.
+  // "het deeg": the dough — a big soft ball of dough on a floured wooden board, a flat hand pressing
+  // down on it to knead it, flour dusted round it, and the steel dough scraper beside it.
   'w.deeg': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={104} rx={52} ry={4} />
@@ -17,12 +17,12 @@ export default {
       <g fill={PAL.paper}>
         <circle cx="26" cy="80" r="1.6" /><circle cx="94" cy="76" r="1.6" /><circle cx="86" cy="92" r="1.4" /><circle cx="34" cy="92" r="1.4" />
       </g>
-      <DoughBall cx={56} foot={88} w={64} h={46} />
-      {/* The fold where it was kneaded */}
-      <path d="M44 56Q56 64 70 52" fill="none" stroke={DOUGH.shade} strokeWidth="2.2" />
+      <DoughBall cx={56} foot={90} w={84} h={50} />
+      {/* A hand kneading it: the flat hand pressing down on its top */}
+      <Hand pose="side" x={24} y={40} rotate={106} scale={0.9} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} />
       {/* The dough scraper */}
-      <path d="M88 64L104 58L106 70L92 74Z" fill={PAL.mist} />
-      <path d="M100 56L110 52L112 66L104 70Z" fill={PAL.slate} />
+      <path d="M94 74L106 70L108 80L96 84Z" fill={PAL.mist} />
+      <path d="M104 68L112 65L114 76L106 79Z" fill={PAL.slate} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

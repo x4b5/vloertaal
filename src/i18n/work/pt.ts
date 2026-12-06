@@ -5961,6 +5961,169 @@ const t: CultureTranslation = {
     'c.ebike.o2': "Carregas para ver se ainda funciona.", // nieuw, nalezen
     'c.ebike.o3': "Pões na prateleira com as outras.", // nieuw, nalezen
     'c.ebike.w': "Uma bateria danificada pode começar a arder, mesmo horas depois. O teu chefe sabe onde ela pode ficar em segurança.", // nieuw, nalezen
+    // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
+    'u.foodintake': "Receção, padaria e carne", // nieuw, nalezen
+    'l.goodsin': "Receber mercadoria", // nieuw, nalezen
+    'w.ontvangst': "a receção de mercadoria (o sítio onde as entregas chegam e são verificadas)", // nieuw, nalezen
+    'w.leverancier': "o fornecedor (a empresa que envia a mercadoria)", // nieuw, nalezen
+    'w.levering': "a entrega (a mercadoria que chega)", // nieuw, nalezen
+    'w.pakbon': "a guia de remessa (o papel que diz o que vem na entrega)", // nieuw, nalezen
+    'w.koelwagen': "o camião frigorífico (um camião que mantém a comida fria)", // nieuw, nalezen
+    'w.terugsturen': "devolver", // nieuw, nalezen
+    's.goodsin.1': "O camião frigorífico do fornecedor está na receção.", // nieuw, nalezen
+    's.goodsin.2': "Meço a temperatura da entrega.", // nieuw, nalezen
+    's.goodsin.3': "A entrega está de acordo com a guia de remessa?", // nieuw, nalezen
+    'c.goodsin.q': "A entrega está quente demais. Aceitamos?", // nieuw, nalezen
+    'c.goodsin.a': "Não, devolvemos.", // nieuw, nalezen
+    'c.goodsin': "Primeiro verificar, depois assinar", // nieuw, nalezen
+    'c.goodsin.b': "Na receção, tu és o primeiro controlo da comida. Antes de o motorista ir embora, verifica a entrega: está fria que chegue, a embalagem está inteira e limpa, a data está boa, e está de acordo com a guia de remessa? Mede a temperatura como a tua empresa faz, e aponta-a. Alguma coisa está mal? Não aceites: diz ao teu chefe de turno, e escreve na guia de remessa. Assina só quando estiver tudo certo. A comida refrigerada e congelada vai logo para a câmara frigorífica: não fica à espera na porta. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.goodsin.p': "Só assino quando estiver tudo certo.", // nieuw, nalezen
+    'c.goodsin.s': "Chega uma entrega de carne. O motorista tem pressa: \"Assina lá, está tudo bem.\" O que fazes?", // nieuw, nalezen
+    'c.goodsin.o1': "Verificas primeiro, e depois assinas.", // nieuw, nalezen
+    'c.goodsin.o2': "Assinas: o motorista sabe.", // nieuw, nalezen
+    'c.goodsin.o3': "Assinas já, e verificas mais tarde.", // nieuw, nalezen
+    'c.goodsin.w': "Depois de assinares, é difícil devolver. Uma entrega quente ou estragada volta com o motorista.", // nieuw, nalezen
+    'l.dough': "A massa e o forno", // nieuw, nalezen
+    'w.deeg': "a massa", // nieuw, nalezen
+    'w.kneedmachine': "a amassadeira (uma máquina que amassa a massa)", // nieuw, nalezen
+    'w.rijzen': "levedar (a massa fica maior)", // nieuw, nalezen
+    'w.oven': "o forno", // nieuw, nalezen
+    'w.bakplaat': "o tabuleiro de forno", // nieuw, nalezen
+    'w.ovenwanten': "as luvas de forno", // nieuw, nalezen
+    's.dough.1': "A massa tem de levedar durante uma hora.", // nieuw, nalezen
+    's.dough.2': "Desliga a amassadeira antes de tirares a massa.", // nieuw, nalezen
+    's.dough.3': "Pega no tabuleiro com as luvas de forno.", // nieuw, nalezen
+    'c.dough.q': "Posso pegar neste tabuleiro?", // nieuw, nalezen
+    'c.dough.a': "Não, acabou de sair do forno. Está quente.", // nieuw, nalezen
+    'c.dough': "Tabuleiros quentes, e as mãos fora da amassadeira", // nieuw, nalezen
+    'c.dough.b': "Numa padaria, o forno e a amassadeira são os grandes perigos. Pega nos tabuleiros quentes só com luvas de forno secas: o calor passa por uma luva molhada. Marca um tabuleiro quente como a tua padaria faz, e diz \"Heet!\" quando o pousares. Abre a porta do forno e dá um passo atrás por um momento: sai vapor quente. Nunca metas a mão numa amassadeira a trabalhar: desliga-a e espera até estar completamente parada. O pó de farinha faz mal aos pulmões: não o sopres, e não sacudas os sacos com força. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.dough.p': "Cuidado, está quente!", // nieuw, nalezen
+    'c.dough.s': "A amassadeira está a trabalhar. Há massa colada à borda da cuba. O que fazes?", // nieuw, nalezen
+    'c.dough.o1': "Desligas, esperas, e depois raspas.", // nieuw, nalezen
+    'c.dough.o2': "Raspas depressa enquanto ela gira.", // nieuw, nalezen
+    'c.dough.o3': "Empurras a massa para baixo com uma colher.", // nieuw, nalezen
+    'c.dough.w': "Uma amassadeira tem muita força. Pode puxar a tua mão ou a tua manga num segundo.", // nieuw, nalezen
+    'l.meat': "Carne: a luva de malha e a picadora", // nieuw, nalezen
+    'w.malienhandschoen': "a luva de malha de aço (uma luva de anéis de aço que protege a mão da faca)", // nieuw, nalezen
+    'w.aanzetstaal': "a chaira, o fuzil (uma vara de aço que mantém a faca afiada)", // nieuw, nalezen
+    'w.messenhouder': "o suporte de facas (o sítio fixo para as facas)", // nieuw, nalezen
+    'w.vleeshaak': "o gancho de carne", // nieuw, nalezen
+    'w.gehaktmolen': "a picadora de carne (uma máquina que pica a carne)", // nieuw, nalezen
+    'w.vleeszaag': "a serra de carne (uma máquina com uma lâmina que corta carne e osso)", // nieuw, nalezen
+    's.meat.1': "Põe a luva de malha na outra mão.", // nieuw, nalezen
+    's.meat.2': "Pendura a faca outra vez no suporte de facas.", // nieuw, nalezen
+    's.meat.3': "Mantém as mãos longe da serra de carne.", // nieuw, nalezen
+    'c.meat.q': "A carne está presa na picadora.", // nieuw, nalezen
+    'c.meat.a': "Desliga-a primeiro. Nunca metas a mão!", // nieuw, nalezen
+    'c.meat': "Máquinas de carne: nunca a mão", // nieuw, nalezen
+    'c.meat.b': "Uma picadora e uma serra de carne cortam carne e osso num segundo, e uma mão também. Só trabalhes com elas depois de te mostrarem como. Empurra a carne para dentro da picadora com o calcador, nunca com os dedos. Na serra, mantém as mãos longe da lâmina e usa a proteção. Alguma coisa está presa, ou queres limpar a máquina? Desliga-a, garante que ninguém a pode ligar, e espera até estar completamente parada. Quando cortas à mão, usa a luva de malha, e põe cada faca de volta no suporte de facas. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.meat.p': "Espera, a máquina ainda está a trabalhar!", // nieuw, nalezen
+    'c.meat.s': "Queres limpar a serra de carne. Está desligada, mas a lâmina ainda gira devagar. O que fazes?", // nieuw, nalezen
+    'c.meat.o1': "Esperas até a lâmina estar completamente parada.", // nieuw, nalezen
+    'c.meat.o2': "Paras a lâmina com um pano.", // nieuw, nalezen
+    'c.meat.o3': "Limpas à volta da lâmina com cuidado.", // nieuw, nalezen
+    'c.meat.w': "Uma lâmina que gira devagar ainda corta fundo. Espera até estar completamente parada.", // nieuw, nalezen
+    'l.fifo': "Primeiro a entrar, primeiro a sair", // nieuw, nalezen
+    'w.fifo': "FIFO: primeiro a entrar, primeiro a sair (o que chegou primeiro sai primeiro)", // nieuw, nalezen
+    'w.vooraan': "à frente", // nieuw, nalezen
+    'w.opslag': "o armazém (o sítio onde se guarda o stock)", // nieuw, nalezen
+    'w.geopend': "aberto", // nieuw, nalezen
+    'w.tgt': "consumir até (depois desta data, já não se usa)", // nieuw, nalezen
+    'w.tht': "consumir de preferência antes de (até esta data a qualidade é boa)", // nieuw, nalezen
+    's.fifo.1': "Põe as caixas novas atrás e as velhas à frente.", // nieuw, nalezen
+    's.fifo.2': "Este saco foi aberto. Escreve a data nele.", // nieuw, nalezen
+    's.fifo.3': "No armazém trabalhamos com FIFO.", // nieuw, nalezen
+    'c.fifo.q': "Que caixa tiro primeiro?", // nieuw, nalezen
+    'c.fifo.a': "A mais antiga. Está à frente.", // nieuw, nalezen
+    'c.fifo': "Duas datas, e o mais antigo primeiro", // nieuw, nalezen
+    'c.fifo.b': "FIFO quer dizer: o que chegou primeiro sai primeiro. Põe o stock novo atrás do antigo, e usa primeiro o mais antigo. Vê a data em cada caixa, saco ou caixa de plástico. \"Te gebruiken tot\" (consumir até) tem a ver com segurança: depois dessa data, a comida já não é segura. \"Ten minste houdbaar tot\" (consumir de preferência antes de) tem a ver com qualidade. Alguma coisa passou da data? Não a uses: põe-na à parte e diz ao teu chefe de turno. Quando abres um saco ou uma caixa, escreve a data nele. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.fifo.p': "Este passou da data. Vou pô-lo à parte.", // nieuw, nalezen
+    'c.fifo.s': "Trazes caixas novas de queijo. Na prateleira ainda há caixas antigas do mesmo queijo. O que fazes?", // nieuw, nalezen
+    'c.fifo.o1': "Pões as caixas novas atrás das antigas.", // nieuw, nalezen
+    'c.fifo.o2': "Pões as caixas novas à frente das antigas.", // nieuw, nalezen
+    'c.fifo.o3': "Pões onde houver espaço.", // nieuw, nalezen
+    'c.fifo.w': "Assim o queijo antigo é usado primeiro, antes de passar da data.", // nieuw, nalezen
+    'u.stock': "Stock, devoluções e a câmara frigorífica", // nieuw, nalezen
+    'l.restock': "Devoluções", // nieuw, nalezen
+    'w.retourbon': "a guia de devolução (o papel numa encomenda devolvida, com o motivo)", // nieuw, nalezen
+    'w.ongeopend': "por abrir (ainda fechado, como novo)", // nieuw, nalezen
+    'w.gebruikt': "usado (alguém o usou)", // nieuw, nalezen
+    'w.defect': "avariado (não funciona)", // nieuw, nalezen
+    'w.handleiding': "o manual de instruções (o livrinho que diz como funciona)", // nieuw, nalezen
+    'w.verzegeling': "o selo (um autocolante ou fita que mostra que a caixa nunca foi aberta)", // nieuw, nalezen
+    's.restock.1': "Primeiro lê a guia de devolução. Qual é o motivo?", // nieuw, nalezen
+    's.restock.2': "Esta caixa está por abrir. Pode voltar para o stock.", // nieuw, nalezen
+    's.restock.3': "Falta o manual de instruções.", // nieuw, nalezen
+    'c.restock.q': "Estes sapatos foram usados. O que faço com eles?", // nieuw, nalezen
+    'c.restock.a': "Não voltam para o stock. Vou perguntar ao chefe de equipa.", // nieuw, nalezen
+    'c.restock': "Uma devolução: verificar antes de voltar", // nieuw, nalezen
+    'c.restock.b': "Uma devolução é um produto que um cliente mandou de volta. Antes de voltar para o stock, verifica-o: está completo, sem uso e limpo, e a embalagem está inteira? Lê o motivo na guia de devolução. Só um produto como novo volta para a sua localização. Está usado, avariado ou incompleto? Põe-no no sítio das devoluções, e segue o que a tua empresa faz com ele. Há alguma coisa estranha numa encomenda, como uma garrafa a pingar ou uma bateria quente ou inchada? Não abras mais, e chama o teu chefe de equipa. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.restock.p': "Este foi usado. Não pode voltar.", // nieuw, nalezen
+    'c.restock.s': "Uma caixa de telemóvel devolvida está aberta. O telemóvel parece novo, mas falta o carregador. O que fazes?", // nieuw, nalezen
+    'c.restock.o1': "Pões à parte, e avisas o que falta.", // nieuw, nalezen
+    'c.restock.o2': "Pões de volta: o telemóvel é novo.", // nieuw, nalezen
+    'c.restock.o3': "Tiras um carregador de outra caixa de telemóvel.", // nieuw, nalezen
+    'c.restock.w': "O próximo cliente tem de receber um produto completo. A tua empresa decide o que acontece com este.", // nieuw, nalezen
+    'l.stockcount': "Contar o stock", // nieuw, nalezen
+    'w.inventarisatie': "o inventário (todos contam o stock todo)", // nieuw, nalezen
+    'w.hertellen': "contar outra vez", // nieuw, nalezen
+    'w.verschil': "a diferença", // nieuw, nalezen
+    'w.stuk': "a unidade (um artigo: \"twaalf stuks\" são doze unidades)", // nieuw, nalezen
+    'w.laag': "a camada (numa palete: um nível de caixas)", // nieuw, nalezen
+    'w.stapel': "a pilha (coisas umas em cima das outras)", // nieuw, nalezen
+    's.stockcount.1': "Na palete há cinco camadas de dez caixas.", // nieuw, nalezen
+    's.stockcount.2': "Em cada caixa há doze unidades.", // nieuw, nalezen
+    's.stockcount.3': "Há uma diferença. Vou contar outra vez.", // nieuw, nalezen
+    'c.stockcount.q': "Quantas caixas há nesta localização?", // nieuw, nalezen
+    'c.stockcount.a': "Quarenta. Mas a lista diz cinquenta.", // nieuw, nalezen
+    'c.stockcount': "Conta o que vês", // nieuw, nalezen
+    'c.stockcount.b': "Num inventário contas cada localização, também quando parece cheia ou vazia. Conta o que vês de verdade, não o que diz a lista ou o scanner. Conta uma palete por camadas: as caixas de uma camada vezes o número de camadas. Depois vê se há um buraco no meio. Há uma diferença? Conta outra vez, e depois avisa. Nunca mudes um número para bater certo. Não mexas no stock durante a contagem, a não ser que o teu chefe de equipa te peça. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.stockcount.p': "Contei duas vezes.", // nieuw, nalezen
+    'c.stockcount.s': "Contas 38 caixas. A lista diz 40. Um colega diz: \"Escreve 40 e pronto.\" O que fazes?", // nieuw, nalezen
+    'c.stockcount.o1': "Contas outra vez, e depois escreves o que vês.", // nieuw, nalezen
+    'c.stockcount.o2': "Escreves 40, como na lista.", // nieuw, nalezen
+    'c.stockcount.o3': "Escreves 39, a meio.", // nieuw, nalezen
+    'c.stockcount.w': "Uma contagem só ajuda quando é verdadeira. Uma diferença tem de ser encontrada, não escondida.", // nieuw, nalezen
+    'l.handscanner': "O scanner e o sistema", // nieuw, nalezen
+    'w.ringscanner': "o scanner de anel (um scanner pequeno que usas no dedo)", // nieuw, nalezen
+    'w.foutmelding': "a mensagem de erro", // nieuw, nalezen
+    'w.systeem': "o sistema (o programa de computador que conhece o stock todo)", // nieuw, nalezen
+    'w.order': "a encomenda (o que um cliente encomendou)", // nieuw, nalezen
+    'w.handmatig': "à mão (não com o scanner)", // nieuw, nalezen
+    'w.overslaan': "saltar (deixar para depois)", // nieuw, nalezen
+    's.handscanner.1': "O meu scanner mostra uma mensagem de erro.", // nieuw, nalezen
+    's.handscanner.2': "O código de barras está estragado. Posso escrevê-lo à mão?", // nieuw, nalezen
+    's.handscanner.3': "O sistema diz que o lugar está vazio.", // nieuw, nalezen
+    'c.handscanner.q': "Porque é que a tua encomenda ainda está aberta?", // nieuw, nalezen
+    'c.handscanner.a': "Saltei um artigo. O lugar estava vazio.", // nieuw, nalezen
+    'c.handscanner': "O sistema só sabe o que tu lês com o scanner", // nieuw, nalezen
+    'c.handscanner.b': "O sistema só sabe o que tu lês com o scanner. Lê cada artigo e cada localização com o scanner, também quando tens pressa: uma leitura errada é uma encomenda errada para um cliente, ou um stock errado. O scanner mostra um erro? Lê-o, e não carregues só em OK. Não o percebes? Pergunta, e mostra o ecrã. Escreve um código à mão só se a tua empresa deixar. Entra com o teu próprio código, nunca com o de um colega: o sistema regista quem fez o quê. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.handscanner.p': "Não percebo esta mensagem de erro. Podes ver?", // nieuw, nalezen
+    'c.handscanner.s': "O teu scanner mostra um erro. Tens pressa. Um colega diz: \"Carrega em OK e pronto.\" O que fazes?", // nieuw, nalezen
+    'c.handscanner.o1': "Lês, e perguntas se não estiver claro.", // nieuw, nalezen
+    'c.handscanner.o2': "Carregas em OK e continuas.", // nieuw, nalezen
+    'c.handscanner.o3': "Desligas o scanner e voltas a ligá-lo.", // nieuw, nalezen
+    'c.handscanner.w': "Um erro diz que alguma coisa está mal: um artigo errado ou um lugar errado. Carregar em OK esconde o erro.", // nieuw, nalezen
+    'l.freezer': "A câmara de congelação e as mercadorias perigosas", // nieuw, nalezen
+    'w.noodknop': "o botão de emergência (dentro da câmara: carregas nele quando precisas de ajuda)", // nieuw, nalezen
+    'w.ijs': "o gelo", // nieuw, nalezen
+    'w.muts': "o gorro (um gorro quente)", // nieuw, nalezen
+    'w.gevaarlijkestoffen': "as mercadorias perigosas (coisas que podem arder, envenenar ou ferir a pele)", // nieuw, nalezen
+    'w.veiligheidskast': "o armário de segurança (um armário forte para mercadorias perigosas)", // nieuw, nalezen
+    'w.geur': "o cheiro", // nieuw, nalezen
+    's.freezer.1': "Sabes onde está o botão de emergência na câmara de congelação?", // nieuw, nalezen
+    's.freezer.2': "Cuidado, há gelo no chão.", // nieuw, nalezen
+    's.freezer.3': "Desta caixa sai um cheiro estranho.", // nieuw, nalezen
+    'c.freezer.q': "Uma garrafa está a pingar ao pé das mercadorias perigosas.", // nieuw, nalezen
+    'c.freezer.a': "Não lhe toques. Vou avisar já.", // nieuw, nalezen
+    'c.freezer': "Uma fuga ou a câmara de congelação: saber o que fazer", // nieuw, nalezen
+    'c.freezer.b': "As mercadorias perigosas têm um pictograma na caixa: mostra o perigo, como fogo, veneno ou um líquido que queima a pele. Têm o seu próprio lugar. Alguma coisa está a pingar, ou há um cheiro estranho? Não toques e não cheires. Afasta-te, mantém os outros afastados, e avisa logo. Antes de entrares na câmara de congelação, tens de saber onde está o botão de emergência e como a porta abre por dentro. Diz a um colega quando entras. Veste a roupa quente, as luvas e o gorro que te dão, vai aquecer a tempo, e tem cuidado com o gelo no chão. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.freezer.p': "Está alguma coisa a pingar. Afastem-se!", // nieuw, nalezen
+    'c.freezer.s': "Uma caixa com um pictograma de chama está molhada por baixo. Há um cheiro estranho. O que fazes?", // nieuw, nalezen
+    'c.freezer.o1': "Afastas-te, e avisas logo.", // nieuw, nalezen
+    'c.freezer.o2': "Limpas com um pano.", // nieuw, nalezen
+    'c.freezer.o3': "Cheiras para saber o que é.", // nieuw, nalezen
+    'c.freezer.w': "Não sabes o que é. Quem limpa são pessoas com formação e o equipamento certo.", // nieuw, nalezen
   },
 };
 

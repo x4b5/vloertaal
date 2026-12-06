@@ -21,20 +21,18 @@ export default {
       {/* Buttons */}
       <circle cx="95" cy="44" r="5" fill={PAL.green} />
       <circle cx="95" cy="58" r="5" fill={PAL.red} />
-      {/* The bowl and the dough in it */}
-      <ellipse cx="50" cy="54" rx="30" ry="6" fill={PAL.steelDark} />
-      <path d="M22 54Q28 50 50 50Q72 50 78 54Q66 48 50 46Q34 48 22 54Z" fill={DOUGH.base} />
-      <ellipse cx="50" cy="55" rx="27" ry="4" fill={DOUGH.base} />
-      {/* The spiral hook, from the head down into the dough */}
-      <path d="M52 34V40Q60 42 52 45Q44 48 52 51Q58 53 52 56" fill="none" stroke={PAL.steelDark} strokeWidth="3" />
+      {/* The dough heaped in the bowl, the spiral hook from the head down into it */}
+      <path d="M22 56Q24 44 40 42Q50 38 60 42Q76 44 78 56Z" fill={DOUGH.base} />
+      <path d="M62 43Q76 45 78 56H66Z" fill={DOUGH.shade} />
+      <path d="M50 34V38Q58 40 50 44Q42 47 50 50Q56 52 50 55" fill="none" stroke={PAL.steelDark} strokeWidth="3.4" />
+      {/* The bowl */}
       <Shade color={PAL.steel} opacity={1} at={[80, 70, 10, 20]}>
         <path d="M20 54H80L74 86H26Z" fill={PAL.mist} />
       </Shade>
-      <path d="M20 54H80" stroke={PAL.steel} strokeWidth="2.4" />
+      <path d="M20 54H80" stroke={PAL.steel} strokeWidth="3" />
       <Shine d="M28 60L31 80" width={3} opacity={0.8} />
       {/* The safety guard: a wire hood closed over the bowl */}
-      <path d="M18 54Q18 36 40 34M82 54V36M30 54Q32 40 44 36M50 54V36M66 54V36" fill="none" stroke={PAL.slate} strokeWidth="2.2" />
-      <path d="M18 46H82" stroke={PAL.slate} strokeWidth="2.2" />
+      <path d="M19 54Q19 36 34 34M34 54V34M66 54V34" fill="none" stroke={PAL.slate} strokeWidth="2.4" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
