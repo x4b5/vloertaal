@@ -162,15 +162,17 @@ export default {
   // further back to where it is drawn.
   'w.werk': () => (
     <g>
-      {/* His fist round the handle (pose "grip"), the arm out from his shoulder swings it (6 December 2026) */}
-      <Bust who="bram" x={44} y={116} scale={0.68} expr="neutral" reach={[{ side: 'r', pose: 'grip', x: 78.7, y: 80, rotate: 66, scale: 0.62, elbow: [68, 88], move: { kind: 'turn', turn: 30 }, hold: (
-        <g transform="rotate(-24 88 78)">
-          <path d="M88 86V30" stroke={PAL.wood} strokeWidth="8" strokeLinecap="round" />
-          <rect x="70" y="18" width="36" height="15" rx="4" fill={PAL.slate} />
-          <rect x="70" y="18" width="12" height="15" rx="4" fill={PAL.steel} />
+      {/* His fist round the handle (pose "grip"), the handle straight across the fist. A real elbow by
+          his side (before, the elbow sat in the shoulder and the whole arm turned from the chest:
+          owner, 6 December 2026); the forearm swings the hammer about it. */}
+      <Bust who="bram" x={42} y={116} scale={0.68} expr="neutral" reach={[{ side: 'r', pose: 'grip', x: 100, y: 92, scale: 0.62, elbow: [80, 104], move: { kind: 'turn', turn: 14 }, hold: (
+        <g transform="rotate(-31 108 87.2)">
+          <path d="M108 94V36" stroke={PAL.wood} strokeWidth="8" strokeLinecap="round" />
+          <rect x="90" y="24" width="36" height="15" rx="4" fill={PAL.slate} />
+          <rect x="90" y="24" width="12" height="15" rx="4" fill={PAL.steel} />
         </g>
       ) }]} />
-      <Motion x={70} y={14} dir={-150} spread={60} len={8} gap={8} color={PAL.sky} width={3.6} />
+      <Motion x={70} y={28} dir={-150} spread={60} len={8} gap={8} color={PAL.sky} width={3.6} />
     </g>
   ),
 
