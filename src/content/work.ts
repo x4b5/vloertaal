@@ -6345,6 +6345,182 @@ const evbikeUnit = unit('evbike', 'Electric cars, the MOT and bikes', 'Elektrisc
   ),
 ]);
 
+// ---- Goods in, baking and meat (the owner's request, 6 December 2026) ----
+// The third own unit of the sector Voedingsindustrie (src/content/sectors.ts `food`): receiving goods
+// (the refrigerated truck, the packing slip, sending a warm delivery back), the bakery (the dough, the
+// dough mixer, the oven and oven gloves), meat machines (the chain-mail glove, the mincer, the meat
+// saw; knife safety itself is in l.cutting and l.knives already, so this lesson is about the
+// machines and the knife holder), and first in, first out with the two dates on a label. In the path
+// of a learner who chose Voedingsindustrie it comes right after "De productielijn"; in every other
+// course it is appended at the very end (workUnits below), so no existing course changes. Already
+// words of other lessons, used here in a sentence, the chat or the tip only: "de temperatuur", "de
+// koelcel", "het vlees", "het mes", "de datum", "de doos", "achteraan" and "heet". The drawings
+// (placeholders for now): src/pictures/groupFoodintake.tsx.
+
+const foodintakeUnit = unit('foodintake', 'Goods in, baking and meat', 'Ontvangst, bakken en vlees', '🥖', '#9c6b2f', [
+  lesson(
+    'goodsin',
+    'Receiving goods',
+    [
+      ['ontvangst', 'de ontvangst', 'goods in (the place where deliveries come in and are checked)', '📥'],
+      ['leverancier', 'de leverancier', 'the supplier (the company that sends the goods)', '🏢'],
+      ['levering', 'de levering', 'the delivery (the goods that come in)', '📦'],
+      ['pakbon', 'de pakbon', 'the packing slip (the paper that says what is in the delivery)', '🧾'],
+      ['koelwagen', 'de koelwagen', 'the refrigerated truck (a truck that keeps the food cold)', '🚚'],
+      ['terugsturen', 'terugsturen', 'to send back', '↩️'],
+    ],
+    [
+      ['De koelwagen van de leverancier staat bij de ontvangst.', 'The supplier’s refrigerated truck is at goods in.'],
+      ['Ik meet de temperatuur van de levering.', 'I measure the temperature of the delivery.'],
+      ['Klopt de levering met de pakbon?', 'Does the delivery match the packing slip?'],
+    ],
+    [['De levering is te warm. Nemen we hem aan?', 'The delivery is too warm. Do we accept it?'], ['Nee, die sturen we terug.', 'No, we send it back.']],
+  ),
+  lesson(
+    'dough',
+    'Dough and the oven',
+    [
+      ['deeg', 'het deeg', 'the dough', '🫓'],
+      ['kneedmachine', 'de kneedmachine', 'the dough mixer (a machine that kneads the dough)', '🌀'],
+      ['rijzen', 'rijzen', 'to rise (the dough gets bigger)', '⏫'],
+      ['oven', 'de oven', 'the oven', '🍞'],
+      ['bakplaat', 'de bakplaat', 'the baking tray', '🍪'],
+      ['ovenwanten', 'de ovenwanten', 'the oven gloves', '🧤'],
+    ],
+    [
+      ['Het deeg moet een uur rijzen.', 'The dough must rise for an hour.'],
+      ['Zet de kneedmachine uit voor je het deeg pakt.', 'Switch off the dough mixer before you take the dough.'],
+      ['Pak de bakplaat met de ovenwanten.', 'Take the baking tray with the oven gloves.'],
+    ],
+    [['Kan ik deze bakplaat pakken?', 'Can I take this baking tray?'], ['Nee, die komt net uit de oven. Hij is heet.', 'No, it has just come out of the oven. It is hot.']],
+  ),
+  lesson(
+    'meat',
+    'Meat: chain mail and the mincer',
+    [
+      ['malienhandschoen', 'de maliënhandschoen', 'the chain-mail glove (a glove of steel rings that protects your hand from the knife)', '🛡️'],
+      ['aanzetstaal', 'de aanzetstaal', 'the sharpening steel (a steel rod that keeps a knife sharp)', '🗡️'],
+      ['messenhouder', 'de messenhouder', 'the knife holder (the fixed place for the knives)', '🔪'],
+      ['vleeshaak', 'de vleeshaak', 'the meat hook', '🪝'],
+      ['gehaktmolen', 'de gehaktmolen', 'the mincer (a machine that grinds meat)', '⚙️'],
+      ['vleeszaag', 'de vleeszaag', 'the meat saw (a machine with a blade that cuts through meat and bone)', '🪚'],
+    ],
+    [
+      ['Doe de maliënhandschoen aan je andere hand.', 'Put the chain-mail glove on your other hand.'],
+      ['Hang het mes terug in de messenhouder.', 'Hang the knife back in the knife holder.'],
+      ['Blijf met je handen weg van de vleeszaag.', 'Keep your hands away from the meat saw.'],
+    ],
+    [['Het vlees zit vast in de gehaktmolen.', 'The meat is stuck in the mincer.'], ['Zet hem eerst uit. Nooit met je hand erin!', 'Switch it off first. Never put your hand in!']],
+  ),
+  lesson(
+    'fifo',
+    'First in, first out',
+    [
+      ['fifo', 'FIFO', 'FIFO: first in, first out (what came in first, goes out first)', '🔄'],
+      ['vooraan', 'vooraan', 'at the front', '🔜', false],
+      ['opslag', 'de opslag', 'the storage (the place where the stock is kept)', '🏬'],
+      ['geopend', 'geopend', 'opened', '📭'],
+      ['tgt', 'te gebruiken tot', 'use by (after this date, do not use it any more)', '⛔'],
+      ['tht', 'ten minste houdbaar tot', 'best before (until this date the quality is good)', '📆'],
+    ],
+    [
+      ['Zet de nieuwe dozen achteraan en de oude vooraan.', 'Put the new boxes at the back and the old ones at the front.'],
+      ['Deze zak is geopend. Schrijf de datum erop.', 'This bag has been opened. Write the date on it.'],
+      ['In de opslag werken we met FIFO.', 'In the storage we work with FIFO.'],
+    ],
+    [['Welke doos pak ik eerst?', 'Which box do I take first?'], ['De oudste. Die staat vooraan.', 'The oldest. It is at the front.']],
+  ),
+]);
+
+// ---- Stock, returns and the cold store (the owner's request, 6 December 2026) ----
+// The third own unit of the sector Logistiek (src/content/sectors.ts `logistics`): returns (checking
+// a returned product before it goes back into stock), counting stock (layers, pieces, a difference,
+// counting again), the scanner and the system (an error message, an order, typing a code by hand,
+// skipping an item), and the freezer and dangerous goods (the emergency button, ice, a leak: keep
+// away and report). Order picking, the reach truck, the scanner itself and the thermal clothes are
+// in "In het magazijn" already; the hazard symbols in "Veiligheid op het werk". In the path of a
+// learner who chose Logistiek it comes right after "Vervoer en bezorging"; in every other course it
+// is appended at the very end (workUnits below), so no existing course changes. Already words of
+// other lessons, used here in a sentence, the chat or the tip only: "de voorraad", "de reden",
+// "ontbreken", "de pallet", "de locatie", "de lijst", "de streepjescode", "kapot", "het vak", "het
+// artikel", "de vriescel", "lekken" and "aanraken". The drawings (placeholders for now):
+// src/pictures/groupStock.tsx.
+
+const stockUnit = unit('stock', 'Stock, returns and the cold store', 'Voorraad, retouren en de koelcel', '📊', '#3c6e91', [
+  lesson(
+    'restock',
+    'Returns',
+    [
+      ['retourbon', 'de retourbon', 'the returns slip (the paper in a returned parcel, with the reason)', '🧾'],
+      ['ongeopend', 'ongeopend', 'unopened (still closed, as new)', '📦'],
+      ['gebruikt', 'gebruikt', 'used (someone has used it)', '👟'],
+      ['defect', 'defect', 'faulty (it does not work)', '🔧'],
+      ['handleiding', 'de handleiding', 'the manual (the booklet that says how it works)', '📖'],
+      ['verzegeling', 'de verzegeling', 'the seal (a sticker or tape that shows the box was never opened)', '🔒'],
+    ],
+    [
+      ['Lees eerst de retourbon. Wat is de reden?', 'First read the returns slip. What is the reason?'],
+      ['Deze doos is ongeopend. Hij kan terug op voorraad.', 'This box is unopened. It can go back into stock.'],
+      ['De handleiding ontbreekt.', 'The manual is missing.'],
+    ],
+    [['Deze schoenen zijn gebruikt. Wat doe ik ermee?', 'These shoes have been used. What do I do with them?'], ['Niet terug op voorraad. Ik vraag het aan de teamleider.', 'Not back into stock. I will ask the team leader.']],
+  ),
+  lesson(
+    'stockcount',
+    'Counting stock',
+    [
+      ['inventarisatie', 'de inventarisatie', 'the stocktake (everybody counts all the stock)', '📋'],
+      ['hertellen', 'hertellen', 'to count again', '🔁'],
+      ['verschil', 'het verschil', 'the difference', '↔️'],
+      ['stuk', 'het stuk', 'the piece (one item: “twaalf stuks” is twelve pieces)', '🧩'],
+      ['laag', 'de laag', 'the layer (on a pallet: one level of boxes)', '🥞'],
+      ['stapel', 'de stapel', 'the stack (things on top of each other)', '📚'],
+    ],
+    [
+      ['Op de pallet staan vijf lagen van tien dozen.', 'On the pallet there are five layers of ten boxes.'],
+      ['In elke doos zitten twaalf stuks.', 'There are twelve pieces in every box.'],
+      ['Er is een verschil. Ik ga hertellen.', 'There is a difference. I am going to count again.'],
+    ],
+    [['Hoeveel dozen staan er op deze locatie?', 'How many boxes are there at this location?'], ['Veertig. Maar op de lijst staat vijftig.', 'Forty. But the list says fifty.']],
+  ),
+  lesson(
+    'handscanner',
+    'The scanner and the system',
+    [
+      ['ringscanner', 'de ringscanner', 'the ring scanner (a small scanner you wear on your finger)', '💍'],
+      ['foutmelding', 'de foutmelding', 'the error message', '⚠️'],
+      ['systeem', 'het systeem', 'the system (the computer program that knows all the stock)', '🖥️'],
+      ['order', 'de order', 'the order (what one customer ordered)', '🗒️'],
+      ['handmatig', 'handmatig', 'by hand (not with the scanner)', '✍️'],
+      ['overslaan', 'overslaan', 'to skip (to leave out for now)', '⏭️'],
+    ],
+    [
+      ['Mijn scanner geeft een foutmelding.', 'My scanner shows an error message.'],
+      ['De streepjescode is kapot. Mag ik hem handmatig intypen?', 'The barcode is damaged. May I type it in by hand?'],
+      ['Het systeem zegt dat het vak leeg is.', 'The system says that the slot is empty.'],
+    ],
+    [['Waarom staat jouw order nog open?', 'Why is your order still open?'], ['Ik heb een artikel overgeslagen. Het vak was leeg.', 'I skipped an item. The slot was empty.']],
+  ),
+  lesson(
+    'freezer',
+    'The freezer and dangerous goods',
+    [
+      ['noodknop', 'de noodknop', 'the emergency button (inside the cold store: you press it when you need help)', '🆘'],
+      ['ijs', 'het ijs', 'the ice', '🧊'],
+      ['muts', 'de muts', 'the hat (a warm hat)', '🧢'],
+      ['gevaarlijkestoffen', 'de gevaarlijke stoffen', 'the dangerous goods (things that can burn, poison or hurt your skin)', '☣️'],
+      ['veiligheidskast', 'de veiligheidskast', 'the safety cabinet (a strong cupboard for dangerous goods)', '🗄️'],
+      ['geur', 'de geur', 'the smell', '👃'],
+    ],
+    [
+      ['Weet je waar de noodknop in de vriescel zit?', 'Do you know where the emergency button in the freezer is?'],
+      ['Pas op, er ligt ijs op de vloer.', 'Careful, there is ice on the floor.'],
+      ['Er komt een vreemde geur uit deze doos.', 'A strange smell is coming out of this box.'],
+    ],
+    [['Er lekt een fles bij de gevaarlijke stoffen.', 'A bottle is leaking by the dangerous goods.'], ['Niet aanraken. Ik meld het meteen.', 'Don’t touch it. I will report it at once.']],
+  ),
+]);
+
 // ---- Course order of everything in this file ----
 
 const byId = (id: string) => coreUnits.find((u) => u.id === id)!;
@@ -6448,6 +6624,10 @@ export const workUnits: Unit[] = [
   // customer's: heating and solar panels" and "Electric cars, the MOT and bikes" above).
   homeinstallUnit,
   evbikeUnit,
+  // The third own units of Voedingsindustrie and Logistiek (6 December 2026), at the very end (see
+  // "Goods in, baking and meat" and "Stock, returns and the cold store" above).
+  foodintakeUnit,
+  stockUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.
