@@ -9,7 +9,7 @@ import { units } from '../src/content/curriculum';
 import { rulesUnits, sectorRulesUnits } from '../src/content/regels';
 import { toCourseUnits } from '../src/content/regels/course';
 import { coursePlan, sectors, type SectorChoice } from '../src/content/sectors';
-import { EMPTY_ON_PURPOSE, groupByTheme, planGroups, THEME_UNITS, THEMES, themeOf, type ThemeId } from '../src/content/themes';
+import { EMPTY_ON_PURPOSE, groupByTheme, planGroups, SECTOR_ORDER, sectorBlocks, THEME_UNITS, THEMES, themeOf, type ThemeId } from '../src/content/themes';
 import { RULES_STUB } from '../src/dev/rulesStub';
 import { getHelpLanguage, helpLanguageSources, registerPack } from '../src/i18n/all';
 import nlPack from '../src/i18n/packs/nl';
@@ -89,6 +89,25 @@ describe('grouping keeps the course order inside a theme, and changes no route',
     }
   });
 
+  it('the other sectors split per sector, in the order of the sector choice, every unit once', () => {
+    for (const track of TRACKS) {
+      for (const sector of SECTORS) {
+        const plan = coursePlan(sector, track);
+        for (const g of planGroups(plan, sector)) {
+          if (!g.blocks) continue;
+          expect(g.blocks.flatMap((b) => b.units.map((u) => u.id)).sort(), `${track} ${sector} ${g.key}`).toEqual(g.units.map((u) => u.id).sort());
+          const order = g.blocks.map((b) => SECTOR_ORDER.indexOf(b.sector));
+          expect(order).toEqual([...order].sort((a, b) => a - b));
+          if (sector && sector !== 'none') expect(g.blocks.map((b) => b.sector)).not.toContain(sector);
+        }
+        const own = planGroups(plan, sector).find((g) => g.key === 'theme.sector');
+        if (sector && sector !== 'none') expect(own?.sector, `${track} ${sector}`).toBe(sector);
+        else expect(own?.blocks?.length, `${track} ${sector}`).toBe(sectors.filter((s) => (track === 'regels' ? s.rules.units : s.units).length).length);
+      }
+    }
+    expect(sectorBlocks([])).toEqual([]);
+  });
+
   it('a unit not mapped yet is never lost: it goes to the last group', () => {
     const fake = { ...units[0], id: 'u.nieuw' };
     const groups = groupByTheme([...units, fake]);
@@ -123,7 +142,13 @@ describe('the screens show the themes as plain headers (never a button)', () => 
     expect(headers(m)).toEqual(THEMES.map((t) => t.id));
     plain(m);
     expect(m.match(/<ul /g)).toHaveLength(1);
-    expect(m.match(/class="topic-row/g)).toHaveLength(units.length);
+    // With no sector chosen, "Jouw sector" holds every sector as a row of its own (the owner's
+    // choice, 6 December 2026), closed: their topics show once the row is tapped.
+    const sectorUnits = units.filter((u) => sectors.some((x) => x.units.includes(u.id)));
+    expect(m.match(/class="topic-row/g)).toHaveLength(units.length - sectorUnits.length);
+    expect([...m.matchAll(/data-sector="([^"]+)"/g)].map((x) => x[1])).toEqual(SECTOR_ORDER);
+    expect(m.match(/class="sector-row[^"]*" aria-expanded="false"/g)).toHaveLength(sectors.length);
+    expect(m).toContain('aria-label="Budownictwo · Bouw · 0 / 3 tematy"');
     expect(m).toContain('Pierwsze kroki');
     // Starten: Eerste werkdag, Hulp vragen, Basis, Instructies, Slimme hulpmiddelen, Getallen en
     // gegevens, Klanken ("Basis": owner's choice, 5 December 2026, after the didactics review).
@@ -150,7 +175,10 @@ describe('the screens show the themes as plain headers (never a button)', () => 
       expect(headers(m)).toEqual(['other']);
       const { main, other } = coursePlan('care');
       const rows = [...m.matchAll(/id="unit-([^"]+)"/g)].map((r) => `u.${r[1]}`);
-      expect(rows).toEqual([...main, ...other].map((u) => u.id));
+      // The other sectors closed, one row each (the owner's choice, 6 December 2026).
+      expect(rows).toEqual(main.map((u) => u.id));
+      expect([...m.matchAll(/data-sector="([^"]+)"/g)].map((x) => x[1])).toEqual(SECTOR_ORDER.filter((id) => id !== 'care'));
+      expect(new Set(other.map((u) => sectors.find((x) => x.units.includes(u.id))!.id)).size).toBe(sectors.length - 1);
     } finally {
       (globalThis as { localStorage?: unknown }).localStorage = was;
     }
@@ -185,6 +213,11 @@ describe('the screens show the themes as plain headers (never a button)', () => 
     const m = html(createElement(AllTopics, { progress: progress({ sector: 'construction' }), lang: pl(), onBack: () => {}, onOpen: () => {} }));
     expect(headers(m)).toEqual([...THEMES.map((t) => t.id), 'other']);
     expect(m).toContain('Inne branże');
+    // "Jouw sector" names the sector, in Dutch and in the help language.
+    expect(m).toContain('Jouw sector · Bouw');
+    expect(m).toContain('Twoja branża · Budownictwo');
+    // The other sectors: a row each, Bouw itself not among them.
+    expect([...m.matchAll(/data-sector="([^"]+)"/g)].map((x) => x[1])).toEqual(SECTOR_ORDER.filter((id) => id !== 'construction'));
   });
 
   it('the home: no theme label above the block (the theme is in All topics; the home stays calm)', () => {

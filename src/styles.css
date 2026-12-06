@@ -4112,6 +4112,27 @@ button.unit-tool:hover { border-color: var(--ink-3); }
   flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
   background: var(--solid); color: var(--on-solid-mark);
 }
+/* One sector of "Andere sectoren" (src/components/Themes.tsx SectorBlockRow): a row that opens and
+   closes its topics (the owner's choice, 6 December 2026). Lighter than a topic row (no card
+   until open), so the eye reads it as a heading that can be tapped, its topics indented under it. */
+.sector-block { list-style: none; }
+.sector-row {
+  width: 100%; display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 12px;
+  text-align: start; color: var(--ink); background: transparent; border: 2px solid var(--line); border-radius: var(--radius);
+  transition: border-color 0.12s, background 0.12s;
+}
+.sector-row:hover { border-color: var(--ink-3); }
+.sector-block.is-open .sector-row { background: var(--card); border-color: var(--ink-3); }
+.sector-pic { flex: none; width: 36px; height: 36px; }
+.sector-names { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; overflow-wrap: anywhere; }
+.sector-nl { font-size: 1rem; font-weight: 700; line-height: 1.2; }
+.sector-help .bi-help { --help-size: 0.875rem; font-weight: 400; color: var(--muted); }
+.sector-count { font-size: 0.875rem; color: var(--muted); }
+.sector-end { flex: none; display: flex; align-items: center; gap: 8px; color: var(--ink-3); }
+.sector-chev { transition: transform 0.15s var(--ease-out); }
+.sector-block.is-open .sector-chev { transform: rotate(180deg); }
+.sector-topics { list-style: none; padding-inline-start: 14px; border-inline-start: 3px solid var(--line); margin-inline-start: 18px; }
+@media (prefers-reduced-motion: reduce) { .sector-chev, .sector-row { transition: none; } }
 .coach-links .theme-head { display: block; min-height: 0; margin-top: 14px; }
 .coach-links .theme-head:first-child { margin-top: 0; }
 .cert-list .theme-head { margin-top: 8px; }

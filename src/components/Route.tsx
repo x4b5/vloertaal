@@ -5,7 +5,7 @@ import { COMMUNICATION_LESSONS } from '../content/communication';
 import { lessonNlOnly, unitNlOnly } from '../content/taalBe';
 import { Character } from './Characters';
 import { unitIcon } from '../content/unitIcons';
-import { coursePlan } from '../content/sectors';
+import { coursePlan, unitSector, type SectorId } from '../content/sectors';
 import type { Unit } from '../content/types';
 import { fillCount, gloss, said, saidLang, ui, uiCount, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
@@ -33,8 +33,8 @@ import { lessonPace, reviewFirst } from '../lib/pace';
 import { lessonMinutes } from '../lib/lessonTime';
 import { speakingOn } from '../lib/speaking';
 import { PocketIcon } from './Offline';
-import { countedUnits, planGroups } from '../content/themes';
-import { ThemeHeadRow } from './Themes';
+import { countedUnits, planGroups, type ThemeGroup } from '../content/themes';
+import { SectorBlockRow, ThemeHeadRow } from './Themes';
 import { loadTopicsOrder, saveTopicsOrder, type TopicsOrder } from '../lib/topicsOrder';
 import { SEARCH_MIN, searchKey, searchTopics } from '../lib/topicSearch';
 
@@ -510,7 +510,32 @@ export function AllTopics({ progress, lang, access = 'full', onBack, onOpen }: {
     setOrder(o);
     saveTopicsOrder(o);
   };
-  const groups = planGroups({ main, other });
+  const groups = planGroups({ main, other }, sector);
+  // Each sector of "Andere sectoren" (and of "Jouw sector" with none chosen) is closed until tapped;
+  // the sector of the current topic starts open, so the learner sees where they are.
+  const [openSectors, setOpenSectors] = useState<ReadonlySet<SectorId>>(() => {
+    const at = block ? unitSector(block.id) : undefined;
+    return new Set(at && groups.some((g) => g.blocks?.some((b) => b.sector === at)) ? [at] : []);
+  });
+  const toggleSector = (id: SectorId) => setOpenSectors((was) => {
+    const next = new Set(was);
+    if (next.has(id)) next.delete(id);
+    else next.add(id);
+    return next;
+  });
+  /** A group's rows: its topics, or (split per sector) each sector's row with its topics when open. */
+  const groupRows = (group: ThemeGroup) => group.blocks
+    ? group.blocks.map((b) => (
+      <Fragment key={b.sector}>
+        <SectorBlockRow block={b} lang={lang} completed={completed} open={openSectors.has(b.sector)} onToggle={() => toggleSector(b.sector)} />
+        {openSectors.has(b.sector) && (
+          <li className="sector-topics" id={`sector-${b.sector}`}>
+            <ul className="topic-list">{b.units.map((unit) => row(unit))}</ul>
+          </li>
+        )}
+      </Fragment>
+    ))
+    : group.units.map((unit) => row(unit));
   const [query, setQuery] = useState('');
   const searching = searchKey(query).length >= SEARCH_MIN;
   const found = searching ? searchTopics([...main, ...other], query, lang) : [];
@@ -587,7 +612,7 @@ export function AllTopics({ progress, lang, access = 'full', onBack, onOpen }: {
             ? groups.map((group) => (
               <Fragment key={group.key}>
                 <ThemeHeadRow group={group} lang={lang} completed={completed} counted={countedUnits(group, sector, completed)} />
-                {group.units.map((unit) => row(unit))}
+                {groupRows(group)}
               </Fragment>
             ))
             : (
@@ -596,7 +621,7 @@ export function AllTopics({ progress, lang, access = 'full', onBack, onOpen }: {
                 {groups.filter((g) => g.key === 'other').map((group) => (
                   <Fragment key={group.key}>
                     <ThemeHeadRow group={group} lang={lang} completed={completed} counted={countedUnits(group, sector, completed)} />
-                    {group.units.map((unit) => row(unit))}
+                    {groupRows(group)}
                   </Fragment>
                 ))}
               </>
