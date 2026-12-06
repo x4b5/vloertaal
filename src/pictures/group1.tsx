@@ -153,7 +153,7 @@ export default {
           <path d="M91 69H99M91 74H99" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
         </> }]} />
       {/* White leader's helmet */}
-      <HardHat x={50} y={55.5} s={0.54} worn color="white" />
+      <HardHat x={50} y={63} s={0.56} worn color="white" />
       <Motion x={98} y={36} dir={-50} spread={60} n={2} len={6} gap={7} color={PAL.sky} width={3.2} />
     </g>
   ),

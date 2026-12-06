@@ -98,7 +98,7 @@ export default {
         <path d="M24 122H53M67 122H96" stroke={PAL.silver} strokeWidth="7" />
         <path d="M24 125H53M67 125H96" stroke={PAL.silverShade} strokeWidth="2" />
       </g>
-      <HardHat x={56} y={43} s={0.42} worn />
+      <HardHat x={56} y={48.5} s={0.44} worn />
       <Tick x={96} y={84} r={14} />
     </g>
   ),
