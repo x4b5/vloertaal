@@ -1,28 +1,35 @@
 import type { JSX } from 'react';
-import { Ground, Hand, PAL, SKIN } from '../kit';
-import { DoughBall } from './parts';
+import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { DOUGH } from './parts';
 
 export default {
-  // "het deeg": the dough — a big soft ball of dough on a floured wooden board, a flat hand pressing
-  // down on it to knead it, flour dusted round it, and the steel dough scraper beside it.
+  // "het deeg": the dough — a wide, soft lump of dough slumping on a floured wooden board, flour on
+  // it, and a baker's flat hand pressing into its top to knead it (a dent where the heel goes in); the
+  // steel dough scraper beside it.
   'w.deeg': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={104} rx={52} ry={4} />
+      <Ground cx={60} cy={104} rx={54} ry={4} />
       {/* The board */}
-      <path d="M8 96L20 72H112L100 96Z" fill={PAL.wood} />
-      <path d="M8 96H100V102H8Z" fill={PAL.woodShade} />
-      <path d="M100 96L112 72V78L100 102Z" fill={PAL.woodShade} />
-      {/* Flour on it */}
-      <path d="M22 88Q40 80 70 84Q92 80 98 84L96 90H20Z" fill={PAL.paper} opacity=".8" />
-      <g fill={PAL.paper}>
-        <circle cx="26" cy="80" r="1.6" /><circle cx="94" cy="76" r="1.6" /><circle cx="86" cy="92" r="1.4" /><circle cx="34" cy="92" r="1.4" />
+      <path d="M6 96L18 70H114L102 96Z" fill={PAL.wood} />
+      <path d="M6 96H102V102H6Z" fill={PAL.woodShade} />
+      <path d="M102 96L114 70V76L102 102Z" fill={PAL.woodShade} />
+      <path d="M12 92Q30 84 60 88Q88 84 104 88L102 94H10Z" fill={PAL.paper} opacity=".85" />
+      {/* The dough */}
+      <g transform="translate(0 90) scale(1 1.36) translate(0 -90)">
+      <Shade color={DOUGH.shade} opacity={0.8} at={[108, 90, 30, 40]}>
+        <path d="M16 90C6 90 8 74 18 66C26 56 36 52 44 56C50 60 56 60 62 54C78 42 100 52 106 70C110 84 106 90 96 90Z" fill={DOUGH.base} />
+      </Shade>
+      <path d="M38 88Q60 92 84 88" fill="none" stroke={DOUGH.shade} strokeWidth="2" />
+      <Shine d="M16 74Q20 64 30 60" color={DOUGH.light} width={3.4} opacity={0.9} />
+      <g fill={PAL.white} opacity=".9">
+        <circle cx="74" cy="56" r="1.6" /><circle cx="84" cy="62" r="1.4" /><circle cx="70" cy="66" r="1.4" /><circle cx="92" cy="70" r="1.6" /><circle cx="28" cy="70" r="1.4" />
       </g>
-      <DoughBall cx={56} foot={90} w={84} h={50} />
-      {/* A hand kneading it: the flat hand pressing down on its top */}
-      <Hand pose="side" x={24} y={40} rotate={106} scale={0.9} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} />
+      </g>
+      {/* A hand kneading it: the flat hand pressing into its top */}
+      <Hand pose="side" x={14} y={26} rotate={114} scale={0.9} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} />
       {/* The dough scraper */}
-      <path d="M94 74L106 70L108 80L96 84Z" fill={PAL.mist} />
-      <path d="M104 68L112 65L114 76L106 79Z" fill={PAL.slate} />
+      <path d="M96 78L108 74L110 84L98 88Z" fill={PAL.mist} />
+      <path d="M106 72L113 69L115 80L108 83Z" fill={PAL.slate} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

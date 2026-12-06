@@ -1,7 +1,8 @@
 /**
  * Word pictures of "Ontvangst, bakken en vlees" (u.foodintake), the third own unit of
- * Voedingsindustrie (6 December 2026): one file per word in ./foodintake. Placeholders for now
- * (src/pictures/placeholder.tsx) until they are drawn in the house style.
+ * Voedingsindustrie (6 December 2026): one file per word in ./foodintake, drawn in the house style
+ * (docs/tekenstijl.md), with the shared lorry, pallet, knife, meat, dough and date label in
+ * ./foodintake/parts.tsx. "vooraan" has no picture (like "achteraan").
  */
 import ontvangst from './foodintake/ontvangst';
 import leverancier from './foodintake/leverancier';

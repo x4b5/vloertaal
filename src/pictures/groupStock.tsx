@@ -1,7 +1,8 @@
 /**
  * Word pictures of "Voorraad, retouren en de koelcel" (u.stock), the third own unit of
- * Logistiek (6 December 2026): one file per word in ./stock. Placeholders for now
- * (src/pictures/placeholder.tsx) until they are drawn in the house style.
+ * Logistiek (6 December 2026): one file per word in ./stock, drawn in the house style
+ * (docs/tekenstijl.md), with the shared scanner, screen, kettle, rack, jerrycan and hazard diamond in
+ * ./stock/parts.tsx.
  */
 import retourbon from './stock/retourbon';
 import ongeopend from './stock/ongeopend';
