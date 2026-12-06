@@ -349,6 +349,18 @@ h2 { font-size: 1.25rem; }
 .bi-swap > .bi-help { --help-min: 13px; }
 /* Right-to-left main line: the small English line lines up under it on the right. */
 .bi-swap:has(> .bi-en[dir='rtl']) > .bi-help { text-align: right; }
+/* The coach's Dutch line (the "NL" button in a lesson, src/lib/coachDutch.ts): in the page once
+   the Dutch texts are loaded, shown only in a lesson while <html> has nl-on. Small and quiet,
+   like the English line: the learner's own language stays the main line. */
+.bi-nl { display: none; }
+:root.nl-on .player .bi-nl {
+  display: block; color: var(--muted); font-weight: 400; font-size: max(13px, 0.85em);
+}
+:root.nl-on .player .bi-swap:has(> .bi-en[dir='rtl']) > .bi-nl { text-align: right; }
+/* After the answer, the Dutch word of a meaning not picked (Exercises.tsx MeaningExercise): for
+   the coach only, so hidden until "NL" is on. */
+.coach-word { display: none; }
+:root.nl-on .player .coach-word { display: block; font-size: 0.92rem; font-weight: 600; line-height: 1.3; color: var(--muted); }
 
 /* Buttons: flat, ink-bordered, printed. The main lesson buttons carry a square block at
    the end (a check before answering, an arrow after). */
@@ -637,6 +649,22 @@ h2 { font-size: 1.25rem; }
   color: var(--ink); background: var(--tag-bg); text-decoration: none;
 }
 .player-top .lesson-report:hover { background: var(--concrete-2); }
+/* "NL" (src/components/CoachNl.tsx): the coach's button at the far end, a full touch target. */
+.lesson-nl {
+  flex: none; min-width: 44px; min-height: 44px; padding: 0 8px; border-radius: 12px; cursor: pointer;
+  border: 2px solid var(--line); background: var(--card); color: var(--muted);
+  font: inherit; font-weight: 600; font-size: 0.95rem; letter-spacing: 0.04em;
+}
+.lesson-nl[aria-pressed='true'] { border-color: var(--ink); background: var(--tag-bg); color: var(--ink); }
+/* "No connection" under the "NL" button (CoachNl): the note of "Melden", its arrow one button on. */
+.player-top > .nl-hint { text-align: left; }
+.player-top > .nl-hint::before { inset-inline-end: 84px; }
+/* A narrow phone with "NL", the points and "Melden" in the header: the flag alone (its name is
+   in its aria-label and in the first-time hint), so the progress bar keeps its length. */
+@media (max-width: 430px) {
+  .player-top:has(.lesson-nl) .lesson-report-label { display: none; }
+  .player-top:has(.lesson-nl) .lesson-report { padding: 6px 8px; }
+}
 .lesson-report-label { font-size: 0.85rem; font-weight: 600; line-height: 1; }
 /* Once: what "Melden" is for, a note under the header at the flag's end (not tappable). */
 .player-top > .report-hint {

@@ -199,5 +199,6 @@ export function firstDayText(text: Bilingual, at: number, now = new Date()): Bil
     ...text,
     en: text.en.replace('{date}', firstDay(at, 'en-GB', now)),
     help: text.help?.replace('{date}', firstDay(at, dateLocale(text.lang?.code ?? 'nl'), now)),
+    nl: text.nl?.replace('{date}', firstDay(at, 'nl-NL', now)),
   };
 }

@@ -49,9 +49,9 @@ export const MIC_STEPS: Record<MicPlatform, 'micStepsIos' | 'micStepsIosOther' |
 };
 
 /** This device's steps, with the browser's name where they need it ("{app}"). */
-export function micSteps<T extends { en: string; help?: string }>(text: T, ua?: string): T {
+export function micSteps<T extends { en: string; help?: string; nl?: string }>(text: T, ua?: string): T {
   const app = iosBrowser(ua) ?? 'Safari';
-  return { ...text, en: text.en.replace('{app}', app), help: text.help?.replace('{app}', app) };
+  return { ...text, en: text.en.replace('{app}', app), help: text.help?.replace('{app}', app), nl: text.nl?.replace('{app}', app) };
 }
 
 /**

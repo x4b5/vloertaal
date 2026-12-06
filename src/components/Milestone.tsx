@@ -301,7 +301,7 @@ const noop = () => {};
  */
 export function withoutCount(t: Bilingual): Bilingual {
   const cut = (s: string | undefined) => (s && /!\s*\S/.test(s) ? s.replace(/^[^!]*!\s*/, '') : s);
-  return { ...t, en: cut(t.en) ?? t.en, help: cut(t.help) };
+  return { ...t, en: cut(t.en) ?? t.en, help: cut(t.help), nl: cut(t.nl) };
 }
 
 /**

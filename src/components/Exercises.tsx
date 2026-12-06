@@ -498,6 +498,14 @@ export function MeaningExercise({ ex, lang, locked, onAnswer, verdict, run, miss
                 <Bi className="choice-label" text={gloss(w.id, w.en, lang)} />
                 <span lang="nl" className="choice-gloss choice-gloss-nl">{breakable(w.nl)}</span>
               </span>
+            ) : locked && state !== 'right' ? (
+              // For the coach who reads along (the "NL" button, src/lib/coachDutch.ts): after the
+              // answer the cards not picked say their Dutch word too. Never before: it would give
+              // the answer away. Shown by styles.css only while "NL" is on.
+              <span className="choice-text">
+                <Bi className="choice-label" text={gloss(w.id, w.en, lang)} />
+                <span lang="nl" className="coach-word">{breakable(w.nl)}</span>
+              </span>
             ) : <Bi className="choice-label" text={gloss(w.id, w.en, lang)} />}
           </>
         )}

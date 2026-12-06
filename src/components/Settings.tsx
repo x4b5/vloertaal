@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { stillMotion } from '../lib/calm';
 import { NOT_SURE, sectorGroups, sectors, type SectorChoice } from '../content/sectors';
 import { REGIONS, regionMetaOf, regionsOn, type RegionChoice } from '../content/regio';
-import { ensureLanguage, hasGender, isLanguageLoaded, langTag, said, saidLang, ui, type Bilingual } from '../i18n';
+import { ensureLanguage, hasGender, isLanguageLoaded, langTag, mapText, said, saidLang, ui, type Bilingual } from '../i18n';
 import type { Gender, HelpLanguage, UiCode } from '../i18n/types';
 import { dutchUi, rulesTrackOn } from '../lib/track';
 import { oneAppOn } from '../lib/oneApp';
@@ -847,7 +847,7 @@ function ReminderNow({ time, lang, onOther, onStopped }: {
     <>
       <p className="max3-hint max3-hint-top set-remind-now">
         <CalendarIcon size={22} />
-        <Bi text={{ ...every, en: at(every.en), help: every.help && at(every.help) }} />
+        <Bi text={mapText(every, at)} />
       </p>
       <ChoiceCards
         label={said(ui('remindTitle', lang))}
