@@ -69,12 +69,35 @@ const R = 67.8;
 const Y = 60.4;
 const EX = 1.46;
 const EY = 1.57;
+/** Proefblad 6 December 2026: 'dot' (the old solid eye), 'glint', 'iris', 'iris-white'. */
+export const EYE_STYLE: 'dot' | 'glint' | 'iris' | 'iris-white' = 'dot';
+
+/**
+ * One open eye: a dark pupil in a coloured iris with a small catch-light, so the eye looks at
+ * someone instead of staring (6 December 2026, the owner: pupils alone looked absent and distant).
+ */
+function eyeBall(cx: number, cy: number, rx: number, ry: number, iris: string) {
+  const glint = <circle cx={r(cx + rx * 0.38)} cy={r(cy - ry * 0.42)} r={r(Math.min(rx, ry) * 0.3)} fill="#fff" opacity=".9" />;
+  if (EYE_STYLE === 'dot') return <ellipse cx={r(cx)} cy={r(cy)} rx={r(rx)} ry={r(ry)} fill={INK} />;
+  if (EYE_STYLE === 'glint') return <>{<ellipse cx={r(cx)} cy={r(cy)} rx={r(rx)} ry={r(ry)} fill={INK} />}{glint}</>;
+  const white = EYE_STYLE === 'iris-white';
+  return (
+    <>
+      {white && <ellipse cx={r(cx)} cy={r(cy)} rx={r(rx * 1.75)} ry={r(ry * 0.98)} fill="#f4ece2" />}
+      <ellipse cx={r(cx)} cy={r(cy)} rx={r(rx * (white ? 1 : 1.08))} ry={r(ry * (white ? 0.98 : 1.05))} fill={iris} stroke={INK} strokeWidth=".35" />
+      <ellipse cx={r(cx)} cy={r(cy)} rx={r(rx * 0.52)} ry={r(ry * 0.55)} fill={INK} />
+      {glint}
+    </>
+  );
+}
 /** Half the mouth's width. */
 const W = 3.9;
 
 interface Spec {
   /** A fine lash line over the outer half of each eye. */
   lash?: boolean;
+  /** The colour of the iris. */
+  iris: string;
   brow: Record<Expr, string>;
   browW: number;
   mouthY: number;
@@ -106,7 +129,7 @@ function kit(s: Spec): FaceKit {
     const side = cx < 60 ? -1 : 1;
     return (
       <g key={cx}>
-        <ellipse cx={r(cx + gx)} cy={r(Y + gy + (narrow(e) ? 0.2 : 0))} rx={EX} ry={narrow(e) ? 1.13 : EY} fill={INK} />
+        {eyeBall(cx + gx, Y + gy + (narrow(e) ? 0.2 : 0), EX, narrow(e) ? 1.13 : EY, s.iris)}
         {lid(cx, shade, e === 'disappointed')}
         {s.lash && line(`M${r(cx + side * 0.4)} 57.9Q${r(cx + side * 2.4)} 57.8 ${r(cx + side * 3.6)} 58.9`, INK, 1.1)}
       </g>
@@ -182,8 +205,8 @@ function emote(s: Spec, e: Emotion, color: string, shade: string) {
   /** Open eyes under their lids. */
   const dots = (sx = 1, sy = 1, dx = 0, dy = 0) => (
     <>
-      <ellipse cx={r(L + dx)} cy={r(Y + dy)} rx={r(EX * sx)} ry={r(EY * sy)} fill={INK} />
-      <ellipse cx={r(R + dx)} cy={r(Y + dy)} rx={r(EX * sx)} ry={r(EY * sy)} fill={INK} />
+      {eyeBall(L + dx, Y + dy, EX * sx, EY * sy, s.iris)}
+      {eyeBall(R + dx, Y + dy, EX * sx, EY * sy, s.iris)}
       {lid(L, shade)}
       {lid(R, shade)}
     </>
@@ -333,6 +356,7 @@ const BROWS: Record<Expr, string> = {
 /* ---------- Bram: straight, fairly thick brows ---------- */
 
 const bram = kit({
+  iris: '#4f7a96',
   browW: 2.2,
   brow: BROWS,
   mouthY: 76, lip: '#9a5a48', folds: 0.45,
@@ -341,6 +365,7 @@ const bram = kit({
 /* ---------- Amina: thin arched brows and a lash line ---------- */
 
 const amina = kit({
+  iris: '#6b4428',
   lash: true,
   browW: 1.6,
   brow: BROWS,
@@ -350,6 +375,7 @@ const amina = kit({
 /* ---------- Henk: grey brows, frown lines, the mouth under the moustache ---------- */
 
 const henk = kit({
+  iris: '#5f7f8f',
   browW: 1.8,
   frown: true,
   brow: BROWS,
@@ -359,6 +385,7 @@ const henk = kit({
 /* ---------- Jada: lash line, her right brow a little higher ---------- */
 
 const jada = kit({
+  iris: '#5c3a22',
   lash: true,
   browW: 1.7,
   brow: {
