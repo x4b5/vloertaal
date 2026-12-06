@@ -228,17 +228,21 @@ export default {
   // On the intro card it plays once and slowly (it happens once: one handshake).
   'w.begroeten': () => (
     <g>
-      <Bust who="amina" x={35.8} y={114} scale={0.56} expr="pleased" />
-      <Bust who="henk" x={84.2} y={114} scale={0.56} expr="pleased" flip />
-      {/* Their hands come up and meet in the middle, big, in front of them (round 7: the kit's
-          handshake large, the busts behind it at the kit's two-bust places) */}
-      {/* The arms start at their own shoulders: cut off at the outer side of their hanging arms (the
-          narrower bust, 6 December 2026), so no sleeve runs on past a shoulder to the card's edge */}
-      <svg x={17} y={0} width={86} height={120} viewBox="17 0 86 120" overflow="hidden">
-        <Move kind="from" dy={14} once>
-          <Handshake x={60} y={93} s={1.02} rotate={-4} left={SKIN.amina} right={SKIN.henk} leftSleeve={[PAL.green, PAL.greenShade]} rightSleeve={[PAL.navyLight, PAL.navyShade]} />
-        </Move>
-      </svg>
+      {/* Their arms from the shoulders, the elbows down, into the clasped hands in the middle (6 December
+          2026, like w.zand): only the hands and wrists of the kit's handshake, over their own forearms */}
+      <Bust who="amina" x={34} y={120} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 46, y: 99, rotate: 60, scale: 0.36, elbow: [49, 118] }]} />
+      <Bust who="henk" x={86} y={120} scale={0.56} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 74, y: 99, rotate: -60, scale: 0.36, mirror: true, elbow: [71, 118], over: (
+        <>
+          <defs>
+            <clipPath id="begroeten-hands"><rect x="45.4" y="76" width="29.2" height="40" /></clipPath>
+          </defs>
+          <g clipPath="url(#begroeten-hands)">
+            <Move kind="from" dy={6} once>
+              <Handshake x={60} y={94} s={0.62} left={SKIN.amina} right={SKIN.henk} leftSleeve={[PAL.green, PAL.greenShade]} rightSleeve={[PAL.navyLight, PAL.navy]} />
+            </Move>
+          </g>
+        </>
+      ) }]} />
     </g>
   ),
 
