@@ -672,7 +672,11 @@ function HeadArt({ who, expr, emotion, eyes, mouth, turn = 0, blink, neck = true
           <g className="ch-brows">{feel ? feel.brows : f.brows(expr, look.brow)}</g>
           {f.nose(look.shade)}
           {!feel && f.lines(expr, look.shade)}
-          <g className="ch-mouth">{mouth ?? (feel ? feel.mouth : f.mouth(expr))}</g>
+          {/* The bold face grows about (60, 66), which would push the mouth towards the chin; lift it
+              back so it stays about a third of the way from the nose to the chin. */}
+          <g transform={bold ? 'translate(0 -1.6)' : undefined}>
+            <g className="ch-mouth">{mouth ?? (feel ? feel.mouth : f.mouth(expr))}</g>
+          </g>
         </g>
       </g>
       {look.front}

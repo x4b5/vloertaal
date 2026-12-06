@@ -17,7 +17,8 @@
  * Characters.tsx).
  *
  * Coordinates are in the 120×140 character box; the face sits in x 42–78, y 31–86, with the eyes on
- * y 60.4 at x 52.2 and 67.8 and the mouth around y 77.
+ * y 60.4 at x 52.2 and 67.8 and the mouth around y 76: about a third of the way from the nose (70.4)
+ * to the chin (84), not halfway (raised on 6 December 2026: the owner saw mouths sitting too low).
  */
 import type { ReactNode } from 'react';
 
@@ -334,7 +335,7 @@ const BROWS: Record<Expr, string> = {
 const bram = kit({
   browW: 2.2,
   brow: BROWS,
-  mouthY: 77.4, lip: '#9a5a48', folds: 0.45,
+  mouthY: 76, lip: '#9a5a48', folds: 0.45,
 });
 
 /* ---------- Amina: thin arched brows and a lash line ---------- */
@@ -343,7 +344,7 @@ const amina = kit({
   lash: true,
   browW: 1.6,
   brow: BROWS,
-  mouthY: 77.4, lip: '#6e3a2c', folds: 0.45,
+  mouthY: 76, lip: '#6e3a2c', folds: 0.45,
 });
 
 /* ---------- Henk: grey brows, frown lines, the mouth under the moustache ---------- */
@@ -352,7 +353,7 @@ const henk = kit({
   browW: 1.8,
   frown: true,
   brow: BROWS,
-  mouthY: 78.1, lip: '#9a5a48', folds: 0.75,
+  mouthY: 77.6, lip: '#9a5a48', folds: 0.75,
 });
 
 /* ---------- Jada: lash line, her right brow a little higher ---------- */
@@ -367,7 +368,7 @@ const jada = kit({
     disappointed: 'M47.7 53.4Q52 52.6 56.3 51.3M63.7 50.4Q68 51.7 72.3 52.5',
     joy: 'M47.7 51.7Q52 50 56.3 51.3M63.7 50.4Q68 49.1 72.3 50.8',
   },
-  mouthY: 77.4, lip: '#4a241a', folds: 0.45,
+  mouthY: 76, lip: '#4a241a', folds: 0.45,
 });
 
 export const FACES = { bram, amina, henk, jada };
