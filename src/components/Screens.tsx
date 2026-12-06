@@ -16,7 +16,7 @@ import { regionTips } from '../content/regio';
 import { allWords, findLesson } from '../content/curriculum';
 import { DAILY_MAX, showKept, type DailyCard } from '../lib/spaced';
 import { Flag } from './Flag';
-import { fillCount, fillN, getHelpLanguage, gloss, langMeta, languageMark, languageMeta, metaLanguage, NL_MORE, ui, uiCount, withoutN, type Bilingual, said, saidLang, langTag } from '../i18n';
+import { fillCount, fillN, getHelpLanguage, gloss, langMeta, languageMark, languageMeta, mapText, metaLanguage, NL_MORE, ui, uiCount, withoutN, type Bilingual, said, saidLang, langTag } from '../i18n';
 import type { HelpLanguage, LangCode, UiCode, UiKey } from '../i18n/types';
 import { levelOf, PERFECT_BONUS, type PlayOutcome } from '../lib/play';
 import { helpRowsFor, helpShow, type HelpRow } from '../content/regels/help';
@@ -863,6 +863,7 @@ function lastUpdatedText(day: string, lang?: HelpLanguage): Bilingual {
     ...t,
     en: t.en.replace('{date}', updateDate(day, 'en-GB')),
     help: t.help?.replace('{date}', updateDate(day, dateLocale(lang?.code ?? 'nl'))),
+    nl: t.nl?.replace('{date}', updateDate(day, 'nl-NL')),
   };
 }
 
@@ -1080,7 +1081,7 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
         {kept && showKept(kept) && (
           <p className="result-line result-kept" dir={rtl ? 'rtl' : undefined}>
             <span className="result-kept-icon" aria-hidden><CheckIcon size={20} /></span>
-            <Bi text={fillN({ ...ui('keptNofM', lang), en: ui('keptNofM', lang).en.replace('{m}', String(kept.of)), help: ui('keptNofM', lang).help?.replace('{m}', String(kept.of)) }, kept.right)} />
+            <Bi text={fillN(mapText(ui('keptNofM', lang), (s) => s.replace('{m}', String(kept.of))), kept.right)} />
           </p>
         )}
         {/* Back after a long absence: the words still waiting come in the next days (calm, no

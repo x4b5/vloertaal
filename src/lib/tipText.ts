@@ -108,6 +108,7 @@ function withMonth(text: Bilingual, lang?: HelpLanguage): Bilingual {
     ...text,
     en: text.en.replace('{month}', lawCheckMonth('en-GB')),
     help: text.help?.replace('{month}', lawCheckMonth(dateLocale(lang?.code ?? 'nl'))),
+    nl: text.nl?.replace('{month}', lawCheckMonth('nl-NL')),
   };
 }
 

@@ -32,6 +32,7 @@ import { feedbackMeaningKey, feedbackTitle } from '../lib/feedbackTitle';
 import { offerSkipSound } from '../lib/skipSound';
 import { deviceLabel, firstReportHint, reportMail } from '../lib/report';
 import { dutchUi } from '../lib/track';
+import { CoachNl } from './CoachNl';
 import { sayingQuestion } from '../content/sayings';
 import { chatWhy } from '../lib/tips';
 import { barParts, nextMisses, nextRun, runStampFor } from '../lib/lessonRun';
@@ -646,6 +647,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   // The "Melden" hint, once per phone (src/lib/report.ts), for 8 seconds at most; only for who
   // reads Dutch and came to test (explainReport).
   const [reportHint, setReportHint] = useState(() => report && explain && firstReportHint());
+  // The coach's Dutch texts arrived (the "NL" button, CoachNl): render again, so every text gets its Dutch line.
+  const [, setCoachNl] = useState(0);
   useEffect(() => {
     if (!reportHint) return;
     const t = window.setTimeout(() => setReportHint(false), 8000);
@@ -1283,6 +1286,9 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         <span className="lesson-name" aria-hidden>
           <Bi text={gloss(lesson.titleId ?? lesson.id, lesson.title, lang)} />
         </span>
+        {/* "NL", for the coach who reads along: the Dutch under every question and button
+            (src/lib/coachDutch.ts). Not in the work-rules track: its screens are Dutch already. */}
+        {!dutchUi(lang) && <CoachNl langCode={lang?.code} onLoaded={() => setCoachNl((n) => n + 1)} />}
         {/* "Melden" (off by default, on for testers with ?test or the switch under Over, src/lib/report.ts): mail this place (lesson, step, word) to hoi@vloertaal.nl. In Dutch. */}
         {report && (
           <a

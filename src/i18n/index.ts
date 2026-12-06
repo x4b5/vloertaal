@@ -269,36 +269,68 @@ export function getHelpLanguage(code: UiCode | null | undefined, gender?: Gender
   return lang;
 }
 
-/** An English string plus, when available, the same string in the help language. */
+/**
+ * An English string plus, when available, the same string in the help language. And in Dutch
+ * (`nl`), for the coach who reads along: only once the Dutch screen texts are loaded
+ * (src/lib/coachDutch.ts), and only for the app's own texts (ui), not for a gloss.
+ */
 export interface Bilingual {
   en: string;
   help?: string;
   lang?: HelpLanguage;
+  nl?: string;
+}
+
+/** The Dutch screen texts for the coach's line (src/lib/coachDutch.ts); none until loaded. */
+let coachNl: Pick<HelpLanguage, 'ui' | 'plural'> | undefined;
+
+/**
+ * Puts the Dutch screen texts in place for the coach's line (or takes them away: undefined).
+ * `skip`: keys whose Dutch says something else than the screen does (the work-rules track's own).
+ */
+export function registerCoachDutch(src: HelpLanguageSource | undefined, skip: ReadonlySet<UiKey> = new Set()): void {
+  if (!src) {
+    coachNl = undefined;
+    return;
+  }
+  const all = resolve(src);
+  const keep = <T,>(texts: Partial<Record<string, T>> | undefined) =>
+    Object.fromEntries(Object.entries(texts ?? {}).filter(([k]) => !skip.has(k as UiKey)));
+  coachNl = { ui: keep(all.ui) as HelpLanguage['ui'], plural: keep(all.plural) as HelpLanguage['plural'] };
 }
 
 export function ui(key: UiKey, lang?: HelpLanguage): Bilingual {
-  return { en: uiEn[key], help: lang?.ui[key], lang };
+  return { en: uiEn[key], help: lang?.ui[key], lang, nl: coachNl?.ui[key] };
 }
 
 export function gloss(id: string, en: string, lang?: HelpLanguage): Bilingual {
   return { en, help: lang?.gloss[id], lang };
 }
 
+/**
+ * One change applied to every line of a text: the English, the help language and the coach's
+ * Dutch. For a change that is the same in each language (a number, a name); a date is written
+ * per language, so those fill each line themselves.
+ */
+export function mapText(text: Bilingual, change: (line: string) => string): Bilingual {
+  return { ...text, en: change(text.en), help: text.help === undefined ? undefined : change(text.help), nl: text.nl === undefined ? undefined : change(text.nl) };
+}
+
 /** Two UI strings as one text (a space between), in both languages. */
 export function joinUi(a: Bilingual, b: Bilingual): Bilingual {
-  return { ...a, en: `${a.en} ${b.en}`, help: a.help && b.help ? `${a.help} ${b.help}` : a.help ?? b.help };
+  return { ...a, en: `${a.en} ${b.en}`, help: a.help && b.help ? `${a.help} ${b.help}` : a.help ?? b.help, nl: a.nl && b.nl ? `${a.nl} ${b.nl}` : undefined };
 }
 
 /** Fills {n} in both languages of a UI string. */
 export function fillN(text: Bilingual, n: number): Bilingual {
-  return { ...text, en: text.en.replace('{n}', String(n)), help: text.help?.replace('{n}', String(n)) };
+  return { ...text, en: text.en.replace('{n}', String(n)), help: text.help?.replace('{n}', String(n)), nl: text.nl?.replace('{n}', String(n)) };
 }
 
 /** A {n} string without its number, for places that show the number big on its own
  *  ("3" + "in a row"): no "label: n" punctuation to wrap or reorder in right-to-left text. */
 export function withoutN(text: Bilingual): Bilingual {
   const drop = (s: string) => s.replace(/\s*\{n\}\s*/, ' ').replace(/\s+/g, ' ').trim();
-  return { ...text, en: drop(text.en), help: text.help && drop(text.help) };
+  return { ...text, en: drop(text.en), help: text.help && drop(text.help), nl: text.nl && drop(text.nl) };
 }
 
 /** Strings with a count that have their own singular form ("1 day", not "1 days"). */
@@ -347,7 +379,9 @@ export function uiCount(key: UiKey, n: number, lang?: HelpLanguage): Bilingual {
   const pair = n === 1 ? SINGULAR[key] ?? key : key;
   const forms = lang?.plural?.[key];
   const help = forms ? forms[pluralCategory(lang!.code, n)] ?? forms.other : lang?.ui[pair];
-  return { en: uiEn[pair], help, lang };
+  const nlForms = coachNl?.plural?.[key];
+  const nl = nlForms ? nlForms[pluralCategory('nl', n)] ?? nlForms.other : coachNl?.ui[pair];
+  return { en: uiEn[pair], help, lang, nl };
 }
 
 /** uiCount with the number filled in. */

@@ -59,6 +59,7 @@ describe('what the phone remembers', () => {
         "KEYS.backupNudge": "vloertaal:backup-nudge",
         "KEYS.be": "vloertaal:be",
         "KEYS.certName": "vloertaal:cert-name",
+        "KEYS.coachNl": "vloertaal:coach-nl",
         "KEYS.countDays": "vloertaal:count-dagen",
         "KEYS.countFirst": "vloertaal:count-eerste",
         "KEYS.countOff": "vloertaal:count-off",

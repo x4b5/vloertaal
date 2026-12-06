@@ -46,6 +46,7 @@ export function Bi({ text, className }: { text: Bilingual; className?: string })
         {/* Shown only where a context lays the pair out on one line (see .bi-sep). */}
         <span className="bi-sep" aria-hidden>·</span>
         <span className="bi-help" lang="en" dir={rtl ? 'ltr' : undefined}>{iconize(text.en)}</span>
+        <CoachLine nl={text.nl} />
       </span>
     );
   }
@@ -53,8 +54,19 @@ export function Bi({ text, className }: { text: Bilingual; className?: string })
     <span className={`bi ${className ?? ''}`}>
       {/* English only: English (the page itself is Dutch, lang="nl"). */}
       <span className="bi-en" lang="en">{iconize(text.en)}</span>
+      <CoachLine nl={text.nl} />
     </span>
   );
+}
+
+/**
+ * The same text in Dutch, for the coach who reads along (the "NL" button in a lesson,
+ * src/lib/coachDutch.ts). Only there once the Dutch texts are loaded; shown by styles.css while
+ * <html> has `nl-on`, hidden (and not read out) otherwise.
+ */
+function CoachLine({ nl }: { nl?: string }) {
+  if (!nl) return null;
+  return <span className="bi-nl" lang="nl" dir="ltr">{iconize(nl)}</span>;
 }
 
 /** Help languages written in the Latin script: a Dutch phrase in them needs no isolating. */

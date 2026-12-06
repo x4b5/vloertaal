@@ -63,6 +63,7 @@ const KEY_LINES: Record<KeyName, Line> = {
   showEnglish: { store: 'telefoon', kind: 'keuze', file: 'src/lib/english.ts', wat: 'Ook Engels laten zien naast de hulptaal.' },
   topicsOrder: { store: 'telefoon', kind: 'keuze', file: 'src/lib/topicsOrder.ts', wat: 'Alle onderwerpen: op thema of op volgorde.' },
   aboutNl: { store: 'telefoon', kind: 'keuze', file: 'src/lib/aboutDutch.ts', wat: 'De pagina Over in eenvoudig Nederlands lezen.' },
+  coachNl: { store: 'telefoon', kind: 'keuze', file: 'src/lib/coachDutch.ts', wat: 'In de les ook de Nederlandse tekst tonen, voor de begeleider die meeleest.' },
   samenHelp: { store: 'telefoon', kind: 'keuze', file: 'src/components/Samen.tsx', wat: 'Oefen samen: de vertaling onder elke zin aan of uit.' },
   reminderTime: { store: 'telefoon', kind: 'keuze', file: 'src/lib/reminder.ts', wat: 'Het tijdstip van de herinnering in de agenda.' },
   offlineAuto: { store: 'telefoon', kind: 'keuze', file: 'src/lib/offline.ts', wat: '"Lessen op deze telefoon" aan of uit.' },
