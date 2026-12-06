@@ -235,26 +235,22 @@ export default {
     </g>
   ),
 
-  // "de cent": the cent — one small copper coin (not the big navy euro).
+  // "de cent": the cent — one small copper cent standing in front, its thick rim and its shine, and behind
+  // it a big euro coin (silver ring, gold centre) for the size: the cent is the small one.
   'w.cent': () => (
     <g>
-      <Ground cx={62} cy={104} rx={40} ry={4} />
-      {/* a second cent lying behind it */}
-      <ellipse cx="88" cy="94" rx="20" ry="8" fill={PAL.clayShade} />
-      <ellipse cx="88" cy="91" rx="20" ry="8" fill={PAL.clay} />
-      <ellipse cx="88" cy="91" rx="13" ry="5" fill="none" stroke={PAL.clayLight} strokeWidth="1.8" />
-      {/* the cent standing up: copper, with its edge, the ring of little stars and a small globe */}
-      <ellipse cx="52" cy="60" rx="36" ry="38" fill={PAL.clayShade} />
-      <Shade color={PAL.clayShade} opacity={0.9} at={[86, 56, 10, 38]}>
-        <ellipse cx="48" cy="58" rx="36" ry="38" fill={PAL.clay} />
-      </Shade>
-      {Array.from({ length: 12 }, (_, k) => {
-        const [sx, sy] = at(48, 58, 28, k / 12);
-        return <circle key={k} cx={sx} cy={sy} r="2.6" fill={PAL.clayLight} />;
-      })}
-      <circle cx="48" cy="58" r="13" fill={PAL.clayLight} opacity=".75" />
-      <path d="M36 55Q42 50 48 53Q54 57 60 53M38 63Q44 60 50 63Q55 66 59 63" fill="none" stroke={PAL.clayShade} strokeWidth="2" strokeLinecap="round" />
-      <Shine d="M20 50Q23 32 38 24" width={3.5} opacity={0.55} />
+      <Ground cx={62} cy={104} rx={46} ry={4} />
+      {/* The euro behind: its edge, then its face */}
+      <circle cx="46" cy="58" r="36" fill={PAL.steel} />
+      <circle cx="42" cy="56" r="36" fill={PAL.mist} />
+      <circle cx="42" cy="56" r="24" fill={PAL.yellowShade} />
+      <circle cx="42" cy="56" r="21" fill={PAL.yellow} />
+      <Shine d="M16 46Q20 30 34 24" width={3.5} opacity={0.7} />
+      {/* The cent in front: its edge, its face with the raised rim */}
+      <circle cx="84" cy="82" r="20" fill={PAL.clayShade} />
+      <circle cx="81" cy="80" r="20" fill={PAL.clay} />
+      <circle cx="81" cy="80" r="14.5" fill="none" stroke={PAL.clayLight} strokeWidth="3" />
+      <Shine d="M68 76Q70 68 77 65" width={3} opacity={0.6} />
     </g>
   ),
 

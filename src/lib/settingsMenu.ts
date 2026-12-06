@@ -12,6 +12,9 @@ export type SettingsPage =
   | 'switch'
   | 'language' | 'gender' | 'sector' | 'sector-build' | 'sector-make' | 'sector-care' | 'sector-shop' | 'sector-outdoor' | 'sector-service' | 'region' | 'country' | 'english' | 'certificates'
   | 'sound' | 'voice' | 'tempo' | 'speaking' | 'writing' | 'text' | 'theme'
+  /** "Voorlezen" (src/lib/readAloud.ts): "Lees je makkelijk in je eigen taal?" again, from Lessen,
+   *  under Geluid. Only with a help language (not English only, not Werkregels). */
+  | 'reading'
   /** "Sfeer" (src/lib/play.ts): Kalm ("Rustig scherm", src/lib/calm.ts), Standaard or Spel (the game
    *  mode), from Lessen, under Weergave. One setting since 23 November 2026 (the owner's choice). */
   | 'sfeer'
@@ -53,6 +56,7 @@ export const SETTINGS_PARENT: Record<SettingsPage, SettingsPage | null> = {
   english: 'me',
   certificates: 'me',
   sound: 'lessons',
+  reading: 'lessons',
   voice: 'lessons',
   tempo: 'lessons',
   speaking: 'lessons',
@@ -122,7 +126,7 @@ export interface SettingsContext {
 export function settingsRows(list: SettingsList, ctx: SettingsContext): SettingsPage[] {
   const rows: (SettingsPage | false)[] =
     list === 'me' ? [ctx.routes === true && 'route', (!ctx.rules || ctx.routes !== true) && 'language', !ctx.rules && ctx.gender && 'gender', 'sector', ctx.region === true && 'region', 'country', !ctx.rules && ctx.helpLang && 'english', 'certificates', ctx.gelukt === true && 'gelukt', ctx.toolbox === true && 'toolbox', 'kaart']
-    : list === 'lessons' ? ['sound', (!ctx.rules || ctx.recorded !== false) && 'voice', !ctx.rules && 'tempo', !ctx.rules && 'speaking', !ctx.rules && ctx.listen === true && 'listen', !ctx.rules && 'writing', 'text', 'theme', 'sfeer', !ctx.rules && 'toets']
+    : list === 'lessons' ? ['sound', !ctx.rules && ctx.helpLang && 'reading', (!ctx.rules || ctx.recorded !== false) && 'voice', !ctx.rules && 'tempo', !ctx.rules && 'speaking', !ctx.rules && ctx.listen === true && 'listen', !ctx.rules && 'writing', 'text', 'theme', 'sfeer', !ctx.rules && 'toets']
     : [ctx.preview && 'unlock', ctx.offline && 'offline', 'reminder', ctx.install && 'install', 'backup', 'counting', 'reset'];
   return rows.filter((r): r is SettingsPage => Boolean(r));
 }

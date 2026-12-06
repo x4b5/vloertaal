@@ -14,7 +14,7 @@ export function PlayStrip({ progress, today, lang }: { progress: Progress; today
     <section className="play-strip" dir={lang?.dir === 'rtl' ? 'rtl' : undefined}>
       <LevelBar points={progress.playPoints ?? 0} lang={lang} />
       <span className={`level-bar-wrap day-goal ${done ? 'day-goal-done' : ''}`}>
-        <span className="level-name" lang={saidLang(ui('playDayGoal', lang))}><span aria-hidden>{done ? '☀ ' : ''}</span>{said(ui(done ? 'playDayGoalDone' : 'playDayGoal', lang))} <span dir="ltr">{day} / {DAY_GOAL}</span></span>
+        <span className="level-name" lang={saidLang(ui('playDayGoal', lang))}><span aria-hidden>{done ? '☀ ' : ''}</span>{said(ui(done ? 'playDayGoalDone' : 'playDayGoal', lang))} <span dir="ltr" className="nowrap">{day} / {DAY_GOAL}</span></span>
         <span className="level-bar" role="img" aria-label={`${day} / ${DAY_GOAL}`}><span className="level-bar-fill" style={{ transform: `scaleX(${day / DAY_GOAL})` }} /></span>
       </span>
     </section>

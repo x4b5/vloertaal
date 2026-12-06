@@ -93,7 +93,7 @@ const t: CultureTranslation = {
     'c.lift.o1': "Czekasz na kolegę albo używasz podestu lub urządzenia do podnoszenia.", // nieuw, nalezen
     'c.lift.o2': "Szybko podnosisz go bez pomocy: to tylko jeden karton.", // nieuw, nalezen
     'c.lift.o3': "Wypychasz go od dołu nad głowę.", // nieuw, nalezen
-    'c.lift.w': "Jedno złe podniesienie może uszkodzić plecy na całe tygodnie. Minuta czekania na pomoc to mniej niż zwolnienie lekarskie.", // nieuw, nalezen
+    'c.lift.w': "Jedno złe podniesienie może uszkodzić plecy na całe tygodnie. Minuta czekania na pomoc zajmie mniej czasu niż zwolnienie lekarskie.", // nieuw, nalezen
     'c.nearmiss': "Zgłaszanie to nie donoszenie", // nieuw, nalezen
     'c.nearmiss.b': "Wiele firm chce wiedzieć o każdym prawie wypadku: kiedy prawie coś się stało, ale nikt nie ucierpiał. Mówisz o tym przełożonemu albo wypełniasz formularz lub aplikację. Nie chodzi o szukanie winnych. Firma chce wiedzieć, co może pójść źle, żeby to naprawić, zanim ktoś ucierpi. Najpierw ostrzeż ludzi w pobliżu. Potem to zgłoś.", // nieuw, nalezen
     'c.nearmiss.p': "Gdzie mogę zgłosić prawie wypadek?", // nieuw, nalezen

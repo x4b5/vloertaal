@@ -1,7 +1,6 @@
 import { useId, type JSX } from 'react';
-import { Arrow, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
-import { HardHat } from './gear';
-import { Bust } from './bust';
+import { Arrow, BUST, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Bust, StrangerBust } from './bust';
 
 /**
  * Word pictures, group 25 (keyed by id): the Entree topics at the end of the Taal track that
@@ -177,6 +176,37 @@ function Envelope({ x, y, w, h }: { x: number; y: number; w: number; h: number }
       <rect x={x} y={y + 3} width={w} height={h} rx="4" fill={PAL.paperShade} />
       <rect x={x} y={y} width={w} height={h} rx="4" fill={PAL.white} />
       <path d={`M${x + 2} ${y + 3}L${x + w / 2} ${y + h * 0.58}L${x + w - 2} ${y + 3}`} fill="none" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
+    </g>
+  );
+}
+
+/** The stranger (StrangerBust) as a police officer: the uniform, the cap and the badge over his suit. */
+function PoliceOfficer() {
+  const id = `po-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  return (
+    <g>
+      <StrangerBust x={60} y={124} scale={0.8} />
+      <g transform="translate(60 124) scale(0.8) translate(-60 -134)">
+        <defs>
+          <clipPath id={id}><path d={BUST} /></clipPath>
+        </defs>
+        {/* The uniform: navy with its lighter rim, the light-blue shirt in the V */}
+        <path d={BUST} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" strokeLinejoin="round" />
+        <g clipPath={`url(#${id})`}>
+          <path d="M90.2 98.8Q107.1 102.9 109 116.5L110.5 134H92.4Z" fill={PAL.navyShade} />
+          <path d="M48 92.8L60 112L72 92.8Z" fill={PAL.blueLight} />
+          <path d="M60 112V134" stroke={PAL.navyShade} strokeWidth="1.6" />
+          <rect x="18" y="104" width="16" height="9" rx="1.6" fill={PAL.sky} />
+        </g>
+        {/* The gold badge on the chest */}
+        <path d="M74 110L80 107L86 110V117Q86 121 80 124Q74 121 74 117Z" fill={PAL.yellow} />
+        <path d="M80 107L86 110V117Q86 121 80 124Z" fill={PAL.yellowShade} />
+        {/* The peaked cap */}
+        <path d="M40 42Q40 20 60 19Q80 20 80 42Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2" />
+        <rect x="40" y="37" width="40" height="7" fill={PAL.blue} />
+        <path d="M38 44H82Q80 52 60 52Q40 52 38 44Z" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1.6" />
+        <path d="M60 25L64 28V32Q64 34 60 36Q56 34 56 32V28Z" fill={PAL.yellow} />
+      </g>
     </g>
   );
 }
@@ -468,22 +498,29 @@ export default {
     </g>
   ),
 
-  // "de stekker": the plug — a grey plug with two pins, on its black cable
+  // "de stekker": the plug — round 8 (5 December 2026): a grey plug lying on its side, its two pins
+  // pointing right at a wall socket on the right edge (so it reads as a plug, not a hook or a funnel),
+  // its black cable trailing off to the left.
   'w.stekker': () => (
-    <g>
-      <path d="M60 86Q60 104 42 104Q22 104 22 90" fill="none" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
-      {/* Pins */}
-      <rect x="45" y="14" width="8" height="28" rx="4" fill={PAL.steel} />
-      <rect x="67" y="14" width="8" height="28" rx="4" fill={PAL.steel} />
-      <path d="M48 18V36M70 18V36" stroke={PAL.white} strokeWidth="2" strokeLinecap="round" opacity=".6" />
-      {/* Body: the round front plate, then the grip */}
-      <ellipse cx="60" cy="42" rx="32" ry="9" fill={PAL.paperShade} />
-      <Shade color={PAL.steel} opacity={0.8} at={[96, 60, 16, 30]}>
-        <path d="M28 42H92V58Q92 64 86 66L72 72V86H48V72L34 66Q28 64 28 58Z" fill={PAL.mist} />
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Ground cx={54} cy={96} rx={44} ry={4} />
+      {/* The socket on the wall, at the right edge */}
+      <rect x="92" y="34" width="22" height="46" rx="3" fill={PAL.paperShade} transform="translate(2 3)" />
+      <rect x="92" y="34" width="22" height="46" rx="3" fill={PAL.paper} />
+      <circle cx="104" cy="57" r="9" fill={PAL.mist} />
+      <circle cx="104" cy="52" r="2" fill={PAL.slateDark} />
+      <circle cx="104" cy="62" r="2" fill={PAL.slateDark} />
+      {/* The cable */}
+      <path d="M30 57Q14 58 12 74Q10 88 26 90" fill="none" stroke={PAL.slate} strokeWidth="6" />
+      {/* The plug: the grip with its ribs, the round front plate, the two pins */}
+      <rect x="66" y="50.5" width="20" height="4" rx="1.6" fill={PAL.steel} />
+      <rect x="66" y="59.5" width="20" height="4" rx="1.6" fill={PAL.steel} />
+      <Shade color={PAL.steel} opacity={0.7} at={[50, 74, 30, 10]}>
+        <path d="M28 50Q28 46 32 46H50L58 40H66V74H58L50 68H32Q28 68 28 64Z" fill={PAL.mist} />
       </Shade>
-      <ellipse cx="60" cy="41" rx="30" ry="7" fill={PAL.white} />
-      <path d="M50 74H70M50 80H70" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" />
-      <Shine d="M33 50Q34 58 40 62" opacity={0.7} />
+      <path d="M36 48V66M42 48V66" stroke={PAL.steel} strokeWidth="1.8" />
+      <rect x="62" y="38" width="7" height="38" rx="2" fill={PAL.paperShade} />
+      <Shine d="M33 50H48" width={2.4} opacity={0.8} />
     </g>
   ),
 
@@ -646,20 +683,24 @@ export default {
    * l.placement / l.review: the placement, feedback
    * ------------------------------------------------------------------------------------- */
 
-  // "de stage": the work placement — a school bag with a hard hat on it (learning at work)
+  // "de stage": the work placement — round 8 (5 December 2026): Jada, the trainee, in front with a
+  // notebook in her hand and a green learner badge (a mortarboard) on her chest; behind her Henk, her
+  // mentor at the company, explains something.
   'w.stage': () => (
     <g>
-      <Ground cy={106} rx={34} />
-      {/* The bag */}
-      <path d="M44 46V40Q44 32 52 32H68Q76 32 76 40V46" fill="none" stroke={PAL.purpleShade} strokeWidth="5" />
-      <Shade color={PAL.purpleShade} opacity={1} at={[100, 80, 16, 40]}>
-        <rect x="26" y="44" width="68" height="62" rx="14" fill={PAL.purple} />
-      </Shade>
-      <rect x="36" y="74" width="48" height="26" rx="7" fill={PAL.purpleShade} />
-      <rect x="36" y="74" width="48" height="7" rx="3.5" fill={PAL.purpleLight} />
-      <Shine d="M31 60Q32 52 38 50" opacity={0.5} />
-      {/* The hard hat on top */}
-      <HardHat x={60} y={46.6} s={0.64} worn />
+      <Bust who="henk" x={90} y={104} scale={0.5} expr="pleased" talk flip />
+      <Bust who="jada" x={44} y={126} scale={0.66} expr="pleased" />
+      {/* The learner badge: a mortarboard on green */}
+      <rect x="23" y="98" width="15" height="11" rx="1.4" fill={PAL.okShade} transform="translate(0 1.5)" />
+      <rect x="23" y="98" width="15" height="11" rx="1.4" fill={PAL.ok} />
+      <path d="M25 102.6L30.5 100L36 102.6L30.5 105.2Z" fill={PAL.white} />
+      <path d="M27.6 104V106.6Q30.5 108 33.4 106.6V104" fill={PAL.white} />
+      {/* Her notebook */}
+      <g transform="rotate(-8 64 100)">
+        <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.paperShade} transform="translate(2 2)" />
+        <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.white} />
+        <path d="M58 95H72M58 101H72M58 107H67" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
+      </g>
     </g>
   ),
 
@@ -759,24 +800,10 @@ export default {
     </g>
   ),
 
-  // "de agent": the police officer — Henk in a dark-blue police cap and uniform, with a badge
-  // (neutral, friendly, no weapon)
-  'w.agent': () => (
-    <g>
-      <Bust who="henk" x={60} y={118} scale={0.76} />
-      {/* The cap */}
-      <g>
-        <path d="M34 32Q34 14 60 13Q86 14 86 32Z" fill={PAL.navy} />
-        <rect x="34" y="30" width="52" height="9" fill={PAL.white} />
-        <rect x="34" y="31.5" width="52" height="6" fill={PAL.blue} />
-        <path d="M34 38H86Q84 46 60 46Q36 46 34 38Z" fill={PAL.slateDark} />
-        <circle cx="60" cy="25" r="5" fill={PAL.yellow} />
-      </g>
-      {/* Badge on the chest and the shoulder patch */}
-      <path d="M78 96L84 93L90 96V103Q90 107 84 110Q78 107 78 103Z" fill={PAL.yellow} />
-      <rect x="31" y="92" width="10" height="5" rx="2" fill={PAL.blue} />
-    </g>
-  ),
+  // "de agent": the police officer — round 8 (5 December 2026): not one of the cast (Henk is the boss),
+  // but the faceless stranger in a dark-blue police uniform: a peaked cap with a badge, a light-blue
+  // shirt collar, a gold badge on the chest and a shoulder patch (neutral, no weapon).
+  'w.agent': () => <PoliceOfficer />,
 
   /* ---------------------------------------------------------------------------------------
    * l.login / l.phish: logging in; fake e-mails

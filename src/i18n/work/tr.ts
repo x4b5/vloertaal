@@ -3702,7 +3702,7 @@ const t: CultureTranslation = {
     'c.wastesafety.q': "Elimi kestim. Ne yapmalıyım?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.a': "Yarayı iyice yıka. Ve bana söyle.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety': "Bir torbayı asla sıkma", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesafety.b': "Bir çöp torbasında cam, bıçak ya da iğne olabilir. Bu yüzden bir torbayı asla vücuduna bastırma, asla sıkma ve asla bacağına dayayarak taşıma: onu üstünden, senden uzakta tut. Eldivenlerini giy. Dizlerini bükerek ve sırtın düz kaldır ve bir kutuyu taşıma, it. Bir şey sana battı mı ya da seni kesti mi? Yarayı suyla iyice yıka ve aynı gün amirine söyle.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesafety.b': "Bir çöp torbasında cam, bıçak ya da iğne olabilir. Bu yüzden bir torbayı asla vücuduna bastırma, asla sıkma ve asla bacağına dayayarak taşıma: onu üstünden, senden uzakta tut. Eldivenlerini giy. Dizlerini bükerek ve sırtını düz tutarak kaldır; çöp konteynerini taşıma, it. Bir şey sana battı mı ya da seni kesti mi? Yarayı suyla iyice yıka ve aynı gün amirine söyle.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.p': "Bana bir şey battı.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.s': "Bir torba yırtılıyor. İçinde bir iğne görüyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.o1': "Ona dokunmaz ve bildirirsin.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5209,7 +5209,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "yanlışlıkla (bilerek değil)", // nieuw, nalezen
     's.happened.1': "Ne oldu?", // nieuw, nalezen
     's.happened.2': "Makine durdu.", // nieuw, nalezen
-    's.happened.3': "Yanlışlıkla bir bardak kırdım.", // nieuw, nalezen
+    's.happened.3': "Yanlışlıkla bir düğmeyi kırdım.", // nieuw, nalezen
     'c.happened.q': "Kim gördü?", // nieuw, nalezen
     'c.happened.a': "Ben. Hemen bildirdim.", // nieuw, nalezen
     'l.yesterday': "Dün", // nieuw, nalezen
@@ -5221,7 +5221,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "gönderdi, gönderilmiş (sturen fiilinden: göndermek)", // nieuw, nalezen
     's.yesterday.1': "Dün hastaydım.", // nieuw, nalezen
     's.yesterday.2': "Doktora gittim.", // nieuw, nalezen
-    's.yesterday.3': "İki gün önce bir e-posta gönderdim.", // nieuw, nalezen
+    's.yesterday.3': "İki gün önce bir fotoğraf gönderdim.", // nieuw, nalezen
     'c.yesterday.q': "Dün neredeydin?", // nieuw, nalezen
     'c.yesterday.a': "Hastaydım. Saat yedide aradım.", // nieuw, nalezen
     'l.howwasit': "Nasıl geçti?", // nieuw, nalezen
@@ -5279,9 +5279,9 @@ const t: CultureTranslation = {
     'w.wekker': "çalar saat", // nieuw, nalezen
     's.because.1': "Geç kaldım, çünkü lastiğim patlak.", // nieuw, nalezen
     's.because.2': "Uyuyakaldım, çünkü çalar saatim çalmadı.", // nieuw, nalezen
-    's.because.3': "Otobüs çalışmıyor, çünkü grev var.", // nieuw, nalezen
+    's.because.3': "Gelmiyorum, çünkü hastayım.", // nieuw, nalezen
     'c.because.q': "Neden arıyorsun?", // nieuw, nalezen
-    'c.because.a': "Biraz geç kalacağım, çünkü trafik sıkışıklığı var.", // nieuw, nalezen
+    'c.because.a': "Geç kalacağım, çünkü grev var.", // nieuw, nalezen
     'l.safereason': "Kuralın bir sebebi var", // nieuw, nalezen
     'w.omdat': "çünkü (fiil sona gider)", // nieuw, nalezen
     'w.beschermen': "korumak", // nieuw, nalezen
@@ -5289,11 +5289,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "kaymak", // nieuw, nalezen
     'w.veiligheid': "güvenlik", // nieuw, nalezen
     'w.nat': "ıslak", // nieuw, nalezen
-    's.safereason.1': "Eldiven takıyorum, çünkü bıçak keskin.", // nieuw, nalezen
+    's.safereason.1': "Eldiven takıyorum, çünkü tehlikeli.", // nieuw, nalezen
     's.safereason.2': "Yavaş yürüyorum, çünkü zemin ıslak.", // nieuw, nalezen
     's.safereason.3': "Kutuyu birlikte kaldırıyoruz, çünkü ağır.", // nieuw, nalezen
-    'c.safereason.q': "O koniyi neden oraya koyuyorsun?", // nieuw, nalezen
-    'c.safereason.a': "Çünkü zemin ıslak. Böylece kimse kaymaz.", // nieuw, nalezen
+    'c.safereason.q': "Kapı neden kapalı?", // nieuw, nalezen
+    'c.safereason.a': "Çünkü zemin ıslak. Böylece kaymazsın.", // nieuw, nalezen
     'l.thatswhy': "Bu yüzden", // nieuw, nalezen
     'w.daarom': "bu yüzden, o yüzden", // nieuw, nalezen
     'w.afzetten': "kapatmak (bir yerin etrafına şerit ya da çit koymak)", // nieuw, nalezen
@@ -5301,11 +5301,11 @@ const t: CultureTranslation = {
     'w.omlopen': "etrafından dolaşmak (başka yoldan gitmek)", // nieuw, nalezen
     'w.voorlopig': "şimdilik (değişene kadar)", // nieuw, nalezen
     'w.gevolg': "sonuç", // nieuw, nalezen
-    's.thatswhy.1': "Yerde cam var. Bu yüzden onu hemen süpürüyorum.", // nieuw, nalezen
-    's.thatswhy.2': "Makine yağ sızdırıyor. Bu yüzden onu kapatıyorum.", // nieuw, nalezen
-    's.thatswhy.3': "Çok yorgunum. Bu yüzden kısa bir mola istiyorum.", // nieuw, nalezen
+    's.thatswhy.1': "Yerde çöp var. Bu yüzden onu hemen süpürüyorum.", // nieuw, nalezen
+    's.thatswhy.2': "Makine bozuk. Bu yüzden onu kapatıyorum.", // nieuw, nalezen
+    's.thatswhy.3': "Sırtım ağrıyor. Bu yüzden bir mola istiyorum.", // nieuw, nalezen
     'c.thatswhy.q': "Koridor neden kapatıldı?", // nieuw, nalezen
-    'c.thatswhy.a': "Yerde yağ var. Bu yüzden etrafından dolaşman gerekiyor.", // nieuw, nalezen
+    'c.thatswhy.a': "Yerde su var. Bu yüzden etrafından dolaşman gerekiyor.", // nieuw, nalezen
     'l.askwhy': "Nedenini sorabilir miyim?", // nieuw, nalezen
     'w.zodat': "böylece, -sın diye (fiil sona gider)", // nieuw, nalezen
     'w.bedoeling': "amaç, niyet (birinin olmasını istediği şey)", // nieuw, nalezen
@@ -5314,7 +5314,7 @@ const t: CultureTranslation = {
     'w.nut': "fayda, anlam (bir şeyin ne işe yaradığı)", // nieuw, nalezen
     'w.voorstel': "öneri (verdiğin bir fikir)", // nieuw, nalezen
     's.askwhy.1': "Nedenini sorabilir miyim?", // nieuw, nalezen
-    's.askwhy.2': "Bu kuralın amacı ne?", // nieuw, nalezen
+    's.askwhy.2': "Bu formun amacı ne?", // nieuw, nalezen
     's.askwhy.3': "Şimdi anladım. Bu mantıklı.", // nieuw, nalezen
     'c.askwhy.q': "Burada neden yelek giyiyoruz?", // nieuw, nalezen
     'c.askwhy.a': "Şoför bizi iyi görsün diye.", // nieuw, nalezen

@@ -6,7 +6,7 @@ const t: CultureTranslation = {
     sayAloud: "Mikrofon gerekmez. Sesli söyle, sonra devam et.",
     micRetry: "Mikrofonu tekrar dene",
     micFailed: "Mikrofon çalışmadı. Sesli söyle, sonra devam et.",
-    micRefused: "Uygulama mikrofonunu kullanamıyor. Mikrofonu açabilirsin.", // nieuw, nalezen // nagelezen AI 28 nov
+    micRefused: "Uygulamanın mikrofonunu kullanma izni yok. Mikrofonu açabilirsin.", // nieuw, nalezen // nagelezen AI 28 nov
     micTurnOn: "Mikrofonu aç", // nieuw, nalezen // nagelezen AI 28 nov
     micStepsIos: "Adres çubuğunda “•••” ya da “aA”ya dokun › Web Sitesi Ayarları › Mikrofon › İzin Ver. Ya da: Ayarlar › Uygulamalar › Safari › Mikrofon. Sonra aşağıdaki düğmeye dokun.", // nieuw, nalezen // nagelezen AI 28 nov
     micStepsIosOther: "Web adresinin solundaki simgeye dokun › İzinler › Mikrofon › İzin ver. Ya da: Ayarlar › Uygulamalar › {app} › Mikrofon. Sonra aşağıdaki düğmeye dokun.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -309,7 +309,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "İnternet için bir fotoğraf isteniyor: kibar bir hayır.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Yeni bir uygulama soruluyor: önce bilgi işlem bölümüne sor.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Bir işaretin ne demek olduğu soruluyor: dikkat, bir de hangi işaret olduğu.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Bir işaretin ne demek olduğu soruluyor: dikkat, tehlikenin ne olduğu, bir de ne yapılmaması gerektiği.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Zehirli olup olmadığı soruluyor: tahmin etmiyorsun, bakıyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Yangın olduğu söyleniyor: küçük, bu yüzden söndürücüyü getiriyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Dışarıda kimin kalacağı soruluyor: sen, bir de görevin.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -361,8 +361,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "Nasıl geçtiği soruluyor: iyi, ve ne yaptığınız.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Neden aradığın soruluyor: geç kalacağını ve sebebini söylemek.", // nieuw, nalezen
-    'c.safereason.a.why': "Koniyi neden koyduğun soruluyor: zemin ıslak.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Koridorun neden kapalı olduğu soruluyor: yağ var, etrafından dolaşmak gerek.", // nieuw, nalezen
+    'c.safereason.a.why': "Kapının neden kapalı olduğu soruluyor: zemin ıslak.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Koridorun neden kapalı olduğu soruluyor: su var, etrafından dolaşmak gerek.", // nieuw, nalezen
     'c.askwhy.a.why': "Neden yelek giydiğin soruluyor: şoför seni görsün diye.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Son günde sıcak bir veda.", // nieuw, nalezen
@@ -390,6 +390,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "Kuralın esnetilmesi isteniyor: kibar bir hayır ve nedeni.", // nieuw, nalezen
     'c.festival.a.why': "Yine de girmek isteniyor: karar senin değil ve nereye gidileceği.", // nieuw, nalezen
     'c.lostchild.a.why': "Endişeli bir anne ya da baba: sakinlik, bir soru ve bir bildirim.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "Yeni olup olmadıkları soruluyor: evet, ve biz onlara yardım ediyoruz.", // nieuw, nalezen
+    'c.haveandbe.a.why': "Biraz vakit isteniyor: şimdi olmaz, kibarca söyleniyor.", // nieuw, nalezen
+    'c.onetofour.a.why': "Üç kişi olup olmadığınız soruluyor: hayır, ve doğru sayı.", // nieuw, nalezen
+    'c.mustcan.a.why': "Yardım isteniyor: evet, ve ne yapman gerektiği.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "Kaç kişi olduğu soruluyor: bir sayı, ve kimler olduğu.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "Saat onda başlayıp başlamadığın soruluyor: hayır, ve doğru saat.", // nieuw, nalezen
+    'c.fourteen.a.why': "Yaşın soruluyor: bu cevap bir sayı veriyor.", // nieuw, nalezen
+    'c.twenty.a.why': "Çok iş olup olmadığı soruluyor: evet, ama zor değil.", // nieuw, nalezen
   },
 };
 

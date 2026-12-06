@@ -1,41 +1,42 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine } from '../kit';
+import { Arrow, Ground, Move, PAL, Shine } from '../kit';
 
 /** The seat seen from the side, facing left: cushion, backrest and headrest. */
-const CUSHION = 'M26 70Q24 64 32 63H78Q86 63 86 71V78Q86 84 80 84H32Q26 84 26 78Z';
-const BACK = 'M72 72L80 26Q81 20 87 21L92 22Q97 23 96 29L89 78Q88 84 82 84H76Q70 84 72 72Z';
+const CUSHION = 'M22 72Q20 64 28 63H74Q84 63 84 72V78Q84 86 76 86H30Q22 86 22 80Z';
+const BACK = 'M70 74L78 28Q79 22 85 23L92 24Q98 25 97 31L90 80Q89 86 82 86H76Q68 86 70 74Z';
 const HEAD = 'M80 8Q81 4 86 5L95 6.5Q99 7.5 98 12L97 17Q96 21 91 20.5L83 19.5Q78 19 79 14Z';
-/** The plastic cover pulled over the backrest and headrest and down over the cushion. */
-const COVER =
-  'M23 70Q21 61 31 60H70L76 25Q77 1 90 3L96 4Q102 5 101 12L93 79Q92 87 84 87H31Q23 87 23 79Z';
+/** The light-blue plastic cover over the headrest and the top half of the backrest. */
+const COVER = 'M76 3Q77 0 82 1L98 3Q103 4 102 10L97 46Q86 50 73 45L76 26Z';
 
 export default {
-  // "de stoelhoes": the seat cover — a dark car seat seen from the side, with a white see-through plastic
-  // cover pulled over it (grey edge and folds), and the edge of the steering wheel on the left.
-  // On the intro card: the plastic cover slides down over the seat, once and slowly (it is put on: it happens once).
+  // "de stoelhoes": the seat cover — a dark car seat seen from the side (headrest, backrest, cushion on
+  // its rail), with a light-blue plastic cover pulled down over the headrest and the backrest, halfway:
+  // its hem sits across the backrest, and an arrow beside it points down the way it goes on.
+  // On the intro card: the cover slides down over the seat, once and slowly (it is put on: it happens once).
   'w.stoelhoes': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={104} rx={40} ry={4} />
-      {/* The steering wheel's edge on the left */}
-      <path d="M12 26Q24 40 20 62" stroke={PAL.slateDark} strokeWidth="7" strokeLinecap="round" fill="none" />
-      {/* The seat rail and its foot */}
-      <rect x="34" y="84" width="46" height="8" rx="2" fill={PAL.slate} />
-      <rect x="30" y="96" width="56" height="6" rx="2" fill={PAL.steel} />
-      <rect x="42" y="90" width="6" height="8" fill={PAL.slate} />
-      <rect x="68" y="90" width="6" height="8" fill={PAL.slate} />
-      {/* The seat */}
-      <path d="M86 18V24" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" />
-      <path d={BACK} fill={PAL.slate} />
-      <path d={HEAD} fill={PAL.slate} />
-      <path d={CUSHION} fill={PAL.slateDark} />
-      {/* The plastic cover: its grey edge, the white see-through sheet, a few folds (on the intro
-          card it slides down over the seat) */}
-      <Move kind="from" dy={-26} once>
-        <path d={COVER} fill="none" stroke={PAL.mist} strokeWidth="3.4" />
-        <path d={COVER} fill={PAL.white} opacity=".45" />
-        <path d="M40 66L46 82M60 66L58 82M84 34L80 64M90 14L88 22" stroke={PAL.mist} strokeWidth="1.8" strokeLinecap="round" />
-        <Shine d="M30 66H52" width={3} opacity={0.9} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={58} cy={105} rx={42} ry={4} />
+      {/* The rail and its feet */}
+      <rect x="30" y="86" width="50" height="6" rx="1.6" fill={PAL.steelDark} />
+      <rect x="26" y="98" width="60" height="5" rx="1.6" fill={PAL.steel} />
+      <rect x="38" y="90" width="5" height="9" fill={PAL.steelDark} />
+      <rect x="68" y="90" width="5" height="9" fill={PAL.steelDark} />
+      {/* The seat: dark, with a lighter rim so it reads on the dark card */}
+      <g stroke={PAL.steelDark} strokeWidth="2.6" paintOrder="stroke">
+        <path d={BACK} fill={PAL.slate} />
+        <path d={HEAD} fill={PAL.slate} />
+        <path d={CUSHION} fill={PAL.slateDark} />
+      </g>
+      <path d="M86 18V24" stroke={PAL.steel} strokeWidth="3" />
+      {/* The cover (slides down on the intro card) */}
+      <Move kind="from" dx={4} dy={-24} once>
+        <path d={COVER} fill={PAL.ice} opacity=".82" />
+        <path d="M98 3Q103 4 102 10L97 46Q93 48 89 48L94 8Z" fill={PAL.blueLight} opacity=".9" />
+        <path d="M73 45Q86 50 97 46" fill="none" stroke={PAL.blueLight} strokeWidth="3.4" />
+        <path d="M82 12L79 38" stroke={PAL.blueLight} strokeWidth="1.6" />
+        <Shine d="M79 8L77 22" width={2.6} opacity={0.9} />
       </Move>
+      <Arrow from={[58, 18]} to={[58, 54]} color={PAL.sky} width={7} head={12} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

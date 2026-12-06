@@ -513,7 +513,9 @@ h2 { font-size: 1.25rem; }
 .stat .icon { color: var(--ink-3); }
 .stat-num { font-size: 1.05rem; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
 .stat-unit { font-size: 0.85rem; }
-@media (max-width: 370px) { .stat-unit { display: none; } .topbar { gap: 12px; } }
+/* A 360-px phone keeps the units ("0 gün", "0 kelime"): a flame and a crate with a bare 0 tell a
+   new learner nothing (the UX critic, 5 December 2026). Tighter gaps and a smaller unit instead. */
+@media (max-width: 400px) { .topbar { gap: 10px; padding-inline: 12px; } .stat { gap: 4px; } .stat-unit { font-size: 0.8rem; } }
 @media (min-width: 560px) { .topbar-wordmark { display: inline; } }
 
 /* Learning path: the warehouse aisle. Units are ink signs, lessons are bays along a track. */
@@ -2164,6 +2166,11 @@ svg.emoji-xl { width: 140px; height: 140px; }
   .result .cel-svg { inset: auto 0 0; height: auto; aspect-ratio: 320 / 260; }
   .result { padding-top: 8px; }
   .result-stats { margin-top: 16px; }
+  /* With "Probeer het vandaag op je werk" under the title: a lower scene, so the work sentence
+     and both cards stay above Continue on a 360×640 phone. */
+  .result-has-worktry .result .cel-scene { aspect-ratio: 320 / 132; }
+  .result-has-worktry .result-title { margin-top: 2px; }
+  .result-has-worktry .result-stats { margin-top: 12px; }
 }
 .result-line {
   display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 8px;
@@ -2500,6 +2507,22 @@ svg.emoji-xl { width: 140px; height: 140px; }
 .help-say:active { transform: translateY(1px); filter: brightness(0.94); }
 .help-say-row { display: flex; align-items: flex-start; gap: 8px; }
 .help-say-row > :not(.help-say) { flex: 1; min-width: 0; }
+/* "Voorlezen" (src/lib/readAloud.ts): the question with its listen button in the help language
+   beside it; the meaning on a word card with its own; in a chat after the meaning. */
+.prompt-say { display: flex; align-items: flex-start; gap: 8px; min-width: 0; }
+.prompt-say > .prompt { flex: 0 1 auto; min-width: 0; }
+.prompt-row > .prompt-say { flex: 0 1 auto; }
+.pic-question .prompt-say > .prompt { margin: 0; }
+.intro-meaning-row { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
+.chat-hint:has(> .help-say) { display: flex; align-items: center; gap: 8px; }
+.chat-hint:has(> .help-say) > .bi { flex: 1 1 auto; min-width: 0; }
+.choice-wrap > .help-say { flex: none; }
+/* A chat line's own speakers: the Dutch one, and after the answer (in "Voorlezen") its meaning in
+   the help language under it, so the card keeps its width at 360 px. */
+.choice-sides { flex: none; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.choice-wrap.faded > .choice-sides > .choice-say { opacity: 0.6; }
+.player.is-answered .choice-wrap.faded > .choice-sides > :is(.choice-say, .help-say) { opacity: 0.4; }
+.player.is-answered .choice-wrap.faded > .help-say { opacity: 0.4; }
 /* Short phones (360×640): tighter spacing, so the options, tiles and controls of every exercise
    fit above the footer as far as possible (the "more" chevron covers what still does not). */
 @media (max-height: 700px) {
@@ -4214,9 +4237,10 @@ button.unit-tool:hover { border-color: var(--ink-3); }
   white-space: normal; overflow: visible; text-overflow: clip;
 }
 :root[data-text='xl'] .set-row-chev { grid-column: 3; grid-row: 1 / span 2; }
-/* The same on a narrow screen (320 px, a phone zoomed in): no room beside the name, so the value
-   goes under it rather than "Automatyczn…". */
-@media (max-width: 359px) {
+/* The same on a narrow screen (up to 400 px: the 360-px phones too, where the name broke mid-word,
+   "çalışıyors|un?", and the value was cut, "Henüz bilmiyor…"; the UX critic, 5 December 2026):
+   no room beside the name, so the value goes under it. */
+@media (max-width: 400px) {
   .set-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 12px; row-gap: 4px; align-items: center; }
   .set-row-icon { grid-column: 1; grid-row: 1 / span 2; }
   .set-row-names { grid-column: 2; grid-row: 1; }
@@ -5272,6 +5296,8 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* "Probeer het vandaag op je werk" (src/components/WorkTry.tsx): the "Onthoud" label of a rules
    result, with the meaning under the sentence and the speaker beside all three lines. */
 .result-worktry .worktry-label-nl { font-weight: 600; }
+/* Under the title now (above the cards): it comes in with them, not a second later. */
+.result-worktry { animation-delay: 0.2s; margin-top: 10px; }
 .result-worktry .worktry-gloss { grid-column: 1; --help-size: 0.9rem; color: var(--ink); }
 .result-worktry .speak-glyph { grid-row: 1 / span 3; }
 /* As an if-then plan: "Als:" with the moment, then "Zeg dan:" with the sentence; the speaker beside
@@ -5359,6 +5385,21 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .say-review-row { display: flex; flex-wrap: wrap; gap: 10px; }
 .say-review-row > .btn { flex: 1 1 100%; }
 .say-hear-mine { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; }
+/* Check yourself (Speaking.tsx SelfCheck, 5 December 2026): two questions, each a tap to tick.
+   Never graded; the footer's Continue is always there. */
+.say-check { display: flex; flex-direction: column; gap: 8px; margin: 12px 0 0; }
+.say-check-q {
+  display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 8px 14px;
+  border: 2px solid var(--choice-edge); border-radius: var(--radius); background: var(--card);
+  color: var(--ink); font: inherit; font-weight: 600; text-align: start; cursor: pointer;
+}
+.say-check-q .bi-help { --help-size: 0.85em; font-weight: 400; }
+.say-check-box {
+  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px;
+  border: 2px solid var(--choice-edge); border-radius: 8px; background: var(--card);
+}
+.say-check-q.is-yes { border-color: var(--green); background: var(--green-bg); color: var(--right-ink); }
+.say-check-q.is-yes .say-check-box { border-color: var(--green); background: var(--green); color: var(--card); }
 /* "Toen en nu" (src/lib/firstVoice.ts): the day of the first try, small, over its button. */
 .say-then-day { margin: 0 0 8px; text-align: center; font-size: var(--fs-small); font-weight: 600; color: var(--ink-2); }
 /* "Zeg het samen" (src/lib/chorus.ts): one big yellow button where the microphone goes; on it the
@@ -5841,6 +5882,8 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .level-bar-wrap { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
 .level-name { font-weight: 700; font-size: 0.92rem; color: var(--ink); }
 .level-name .bi-help { --help-size: 0.9em; }
+/* "0 / 100" stays on one line (not "0 /" over "100" on a 360-px phone). */
+.level-name .nowrap { white-space: nowrap; }
 .level-bar { display: block; height: 10px; border-radius: 999px; background: var(--tag-bg, #eadfca); overflow: hidden; }
 .level-bar-fill { display: block; height: 100%; border-radius: inherit; background: var(--yellow); transform-origin: 0 50%; transition: transform 0.6s var(--ease-out, ease-out); }
 [dir="rtl"] .level-bar-fill { transform-origin: 100% 50%; }

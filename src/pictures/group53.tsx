@@ -165,10 +165,10 @@ export default {
     );
   },
 
-  // "de tegelsnijder": the tile cutter — a long blue base with a white tile on it, a steel rail on
-  // posts over it, and a red slide with a big orange lever.
+  // "de tegelsnijder": the tile cutter — big: a long blue base with a white tile on it, a steel rail on
+  // posts over it, and a red slide whose big orange lever is pressed down to score and snap the tile.
   'w.tegelsnijder': () => (
-    <g>
+    <g transform="translate(60 64) scale(1.22) translate(-60 -64)">
       <path d="M15.1 88.8L90.1 88.8L104.9 69.4L29.9 69.4Z" fill="#000" opacity="0.14" />
       {/* The base */}
       {face('M17.7 86.3L88 86.3L88 81.2L17.7 81.2Z', PAL.blueShade)}
@@ -196,9 +196,9 @@ export default {
         {face('M60.2 63.9L70.4 63.9L70.4 56.1L60.2 56.1Z', PAL.redShade)}
         {face('M70.4 63.9L75 57.9L75 50.1L70.4 56.1Z', RED_DEEP)}
         {face('M60.2 56.1L70.4 56.1L75 50.1L64.8 50.1Z', PAL.red)}
-        {line('M68 53.1L91.4 31.2', PAL.slate, 3.9)}
-        {line('M81.3 40.7L91.4 31.2', PAL.orange, 7.4)}
-        {line('M82.8 37.9L89.8 31.4', PAL.orangeLight, 1.9)}
+        {line('M68 53.1L96 46', PAL.slate, 3.9)}
+        {line('M84 49L96 46', PAL.orange, 7.4)}
+        {line('M85 47.6L95 45', PAL.orangeLight, 1.9)}
       </Move>
     </g>
   ),

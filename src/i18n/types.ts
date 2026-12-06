@@ -140,6 +140,11 @@ export const uiEn = {
   onePhoneText: 'Always use this phone.',
   countryNl: 'The Netherlands',
   countryBe: 'Belgium (Flanders)',
+  /* "Lees je makkelijk in je eigen taal?": the first run and Settings › Lessons › Read aloud (src/lib/readAloud.ts). "No" turns the read-aloud mode on. */
+  readEasyTitle: 'Do you read easily in your own language?',
+  readEasyHint: 'If not, you hear more in your own language.',
+  readEasyYes: 'Yes, I read easily',
+  readEasyNo: 'No, read it to me',
   tipsNote: 'These tips are about work in the Netherlands. General information, not legal advice.',
   sectorHint: 'The lessons for your work come early. You can change this later in Settings.',
   otherSectors: 'Other sectors',
@@ -311,6 +316,10 @@ export const uiEn = {
   sayAgain: 'Say it again',
   /** After recording: play your own try again (the owner's request, 4 November 2026). */
   hearMine: 'Hear yourself',
+  /** After saying it (Speaking.tsx SelfCheck, 5 December 2026, the didactics review): two questions to check
+   *  yourself, each a tap to tick; nothing is stored, Continue is always there. */
+  speakCheckWords: 'Did you say all the words?',
+  speakCheckColleague: 'Would your colleague understand it?',
   /** "Toen en nu" (src/lib/firstVoice.ts): in the place of hearMine when this sentence's first
    *  recording is a week old or more: plays that one, then this one (the owner's request, 5 November 2026). */
   thenNow: 'Then and now',

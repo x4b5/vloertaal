@@ -1,26 +1,32 @@
 import type { JSX } from 'react';
-import { PAL, Shine } from '../kit';
+import { PAL, SKIN, Shine } from '../kit';
+import { ChildBust } from '../child';
 
-/** The bib: a round shape with the neck hole cut out at the top and two ties. */
-const BIB = 'M60 46Q50 46 48 34L40 18Q24 18 20 34Q14 52 16 72Q20 104 60 104Q100 104 104 72Q106 52 100 34Q96 18 80 18L72 34Q70 46 60 46Z';
+/** The bib round the baby's neck, in the bust's own box (the neck base at (60, 96), the bust's bottom at 134). */
+const BIB = 'M47 97Q60 108 73 97L80 100Q88 112 84 124Q78 134 60 134Q42 134 36 124Q32 112 40 100Z';
 
 export default {
-  // "het slabbetje": the bib — a round red bib for a toddler, lying flat: the neck cut out at the
-  // top, two straps with a press stud, and a yellow catch pocket along the bottom.
+  // "het slabbetje": the bib (round 8, 5 December 2026) — a baby sits in a high chair, the tray in
+  // front of it, and wears a round red bib tied round its neck, a yellow catch pocket at the bottom.
+  // Before, the bib lying flat alone: it read as a helmet or a bowl.
   'w.slabbetje': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The depth edge and the bib */}
-      <path d={BIB} fill={PAL.redShade} stroke={PAL.redShade} strokeWidth="4" transform="translate(0 4)" />
-      <path d={BIB} fill={PAL.red} stroke={PAL.red} strokeWidth="4" />
-      <path d="M84 40Q98 50 98 72Q96 96 70 102Q96 92 102 72Q104 54 96 36Z" fill={PAL.redShade} opacity=".6" />
-      {/* The press stud on the strap */}
-      <circle cx="30" cy="24" r="4" fill={PAL.white} />
-      <circle cx="30" cy="24" r="1.8" fill={PAL.paperShade} />
-      {/* The catch pocket */}
-      <path d="M20 76Q60 70 100 76Q98 100 60 102Q22 100 20 76Z" fill={PAL.yellow} />
-      <path d="M20 76Q60 70 100 76" fill="none" stroke={PAL.yellowShade} strokeWidth="3" />
-      <path d="M86 78Q98 78 99 80Q96 98 70 101Q92 92 86 78Z" fill={PAL.yellowShade} opacity=".7" />
-      <Shine d="M22 50Q24 38 32 36" width={3.6} opacity={0.6} />
+      {/* The high chair's back behind the baby */}
+      <path d="M26 104V24Q26 10 40 10H80Q94 10 94 24V104Z" fill={PAL.green} />
+      <path d="M84 10Q94 10 94 24V104H86Z" fill={PAL.greenShade} />
+      <ChildBust x={60} y={104} scale={0.78} age="baby" skin={SKIN.bram} hair="baby" tone="blond" expr="joy" shirt={[PAL.sky, PAL.skyShade]} />
+      {/* The bib over its chest */}
+      <g transform="translate(60 104) scale(0.78) translate(-60 -134)">
+        <path d={BIB} fill={PAL.red} />
+        <path d="M73 97L80 100Q88 112 84 124Q80 130 72 133Q82 118 76 100Z" fill={PAL.redShade} />
+        <path d="M38 118Q60 112 82 118Q80 132 60 134Q40 132 38 118Z" fill={PAL.yellow} />
+        <path d="M38 118Q60 112 82 118" fill="none" stroke={PAL.yellowShade} strokeWidth="2.6" />
+        <circle cx="74" cy="99" r="3" fill={PAL.white} />
+        <Shine d="M42 106Q44 102 48 101" width={2.6} opacity={0.7} />
+      </g>
+      {/* The tray in front */}
+      <rect x="8" y="102" width="104" height="10" rx="2" fill={PAL.white} stroke={PAL.steel} strokeWidth="2" paintOrder="stroke" />
+      <rect x="8" y="108" width="104" height="4" rx="1.4" fill={PAL.mist} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,10 +1,10 @@
 import type { JSX } from 'react';
-import { PAL, Shine, limb, type Pt } from '../kit';
+import { PAL, Sparkle, limb, type Pt } from '../kit';
 import { Glove } from '../gear';
 
-/** The elbow (just off the card) and the wrist of the forearm, coming in from the left, rising a little. */
-const ELBOW: Pt = [-6, 78];
-const WRIST: Pt = [72, 58];
+/** The elbow and the wrist of the forearm, rising a little to the right; the upper arm comes in from the left edge. */
+const ELBOW: Pt = [26, 84];
+const WRIST: Pt = [90, 56];
 /** The turn of the forearm (degrees from straight up), for the glove and the rib lines. */
 const TURN = (Math.atan2(WRIST[0] - ELBOW[0], ELBOW[1] - WRIST[1]) * 180) / Math.PI;
 
@@ -26,25 +26,32 @@ const seg = (t: number, half: number) => {
 };
 
 export default {
-  // "de armbeschermer": the arm guard (a sleeve that protects your arm against cuts) — a forearm coming
-  // in from the left edge (the elbow just off the card): from the wrist to the elbow it wears a long
-  // grey knitted cut-resistant sleeve (ribbed, with darker bands at both ends), the hand in an orange
-  // work glove; a small knife lies under it: what the sleeve protects against.
+  // "de armbeschermer": the arm guard (a sleeve that protects your arm against cuts) — round 8, 5 December
+  // 2026: a whole forearm: the blue work-shirt sleeve comes in from the left edge to the elbow; from the
+  // elbow to the wrist it wears a long grey knitted cut-resistant sleeve (ribbed, darker bands at both
+  // ends), the hand in an orange work glove; a knife's edge presses on the sleeve and is stopped there
+  // (a small spark). Before, the sleeve alone with a loose knife: it read as a syringe or a torch.
   'w.armbeschermer': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The knife, small, lying at the bottom right */}
-      <path d="M58 100.4L82 96.6V102.6Q69 103 58 100.4Z" fill={PAL.mist} stroke={PAL.steel} strokeWidth="1.4" />
-      <rect x="81" y="95.4" width="21" height="8.4" rx="2" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.8" paintOrder="stroke" />
+      {/* The shirt sleeve: the upper arm up to the elbow */}
+      <path d={limb([-10, 96], ELBOW, 30, 28)} fill={PAL.blue} />
+      <path d={limb([-10, 102], [ELBOW[0], ELBOW[1] + 6], 12, 12)} fill={PAL.blueShade} />
       {/* The cut-resistant sleeve from the elbow to the wrist: grey knit, a shade side underneath, ribs */}
-      <path d={limb(ELBOW, WRIST, 28, 20)} fill={PAL.mist} />
-      <path d={limb(along(0, 7), along(1, 5), 13, 9.6)} fill={PAL.steel} opacity=".75" />
-      <path className="pic-fine" d={[0.24, 0.36, 0.48, 0.6, 0.72].map((t) => seg(t, 11.6 - t * 3.6)).join('')} stroke={PAL.steel} strokeWidth="1.3" opacity=".8" />
+      <path d={limb(ELBOW, WRIST, 26, 19)} fill={PAL.mist} />
+      <path d={limb(along(0, 7), along(1, 5), 12, 9)} fill={PAL.steel} opacity=".75" />
+      <path className="pic-fine" d={[0.24, 0.36, 0.48, 0.6, 0.72].map((t) => seg(t, 11 - t * 3.6)).join('')} stroke={PAL.steel} strokeWidth="1.3" opacity=".8" />
       {/* Its darker knitted bands at the elbow and the wrist */}
-      <path d={band(0.08, 0.18, 13.6, 13)} fill={PAL.coat} />
-      <path d={band(0.86, 0.97, 10.6, 10.2)} fill={PAL.coat} />
-      <Shine d={`M${along(0.22, -8.4)[0].toFixed(1)} ${along(0.22, -8.4)[1].toFixed(1)}L${along(0.72, -6.4)[0].toFixed(1)} ${along(0.72, -6.4)[1].toFixed(1)}`} width={2.6} opacity={0.9} />
+      <path d={band(0.04, 0.14, 13, 12.6)} fill={PAL.coat} />
+      <path d={band(0.86, 0.97, 10, 9.6)} fill={PAL.coat} />
       {/* The hand in the work glove */}
-      <Glove x={WRIST[0] + 1} y={WRIST[1] - 1} rotate={TURN} s={0.6} />
+      <Glove x={WRIST[0] + 1} y={WRIST[1] - 1} rotate={TURN} s={0.56} />
+      {/* The knife, its edge pressing on the sleeve and stopped there */}
+      <g transform="rotate(-24 56 58)">
+        <path d="M24 60H62V46Q40 46 24 60Z" fill={PAL.mist} stroke={PAL.slate} strokeWidth="1.8" />
+        <path d="M30 56H60" stroke={PAL.white} strokeWidth="2" />
+        <rect x="62" y="46" width="28" height="11" rx="2" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.8" paintOrder="stroke" />
+      </g>
+      <Sparkle x={42} y={70} r={7} color={PAL.yellow} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

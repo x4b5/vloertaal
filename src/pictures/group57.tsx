@@ -261,40 +261,34 @@ export default {
     </g>
   ),
 
-  // "afplakken": to mask off (round 7, 5 December 2026) — a wall next to a white window frame (glass
-  // with a shine, a crossbar, the steel handle); a strip of blue painter's tape runs along the edge
-  // of the frame, the roll at its top end. The green paint on the wall runs onto the tape, so the
-  // frame stays clean. On the intro card the roll goes up along the frame and the tape grows behind
-  // it, then the paint. (No brush: "de kwast" is in the same lesson.)
+  // "afplakken": to mask off — a wall above a white skirting board: a hand runs a roll of blue painter's
+  // tape along the top of the skirting, the strip of tape behind it covers that edge; the green paint on
+  // the wall runs onto the tape, so the skirting stays clean. On the intro card the roll goes along the
+  // skirting and the tape grows behind it, then the paint. (No brush: "de kwast" is in the same lesson.)
   // On the intro card it plays once and slowly (it happens once: a job with an end: taped, then painted).
   'w.afplakken': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The wall */}
-      <rect x="10" y="10" width="100" height="100" rx="2" fill={PAL.paperShade} />
-      {/* The window: the white frame, the glass with a crossbar and a shine, the handle */}
-      <rect x="66" y="10" width="44" height="100" fill={PAL.white} />
-      <rect x="66" y="10" width="44" height="100" fill="none" stroke={PAL.mist} strokeWidth="1.6" />
-      <rect x="80" y="10" width="30" height="100" fill={PAL.ice} />
-      <rect x="80" y="56" width="30" height="8" fill={PAL.white} />
-      <rect x="80" y="10" width="4" height="100" fill={PAL.mist} />
-      <Shine d="M92 20L102 30M92 72L104 84" width={3} opacity={0.8} />
-      <rect x="70" y="66" width="5" height="16" rx="1.5" fill={PAL.steel} />
-      {/* The tape along the frame, from the bottom up to the roll */}
-      <Move kind="sag" grow={0.3} once>
-        <rect x="58" y="34" width="13" height="76" fill={PAL.sky} />
-        <rect x="58" y="34" width="3" height="76" fill={PAL.ice} opacity="0.7" />
-      </Move>
-      {/* Green paint on the wall; it runs onto the tape, the frame stays clean */}
+      {/* The wall, the skirting board and the floor */}
+      <rect x="6" y="10" width="108" height="76" fill={PAL.paperShade} />
+      <rect x="6" y="82" width="108" height="16" fill={PAL.white} />
+      <rect x="6" y="96" width="108" height="3" fill={PAL.mist} />
+      <rect x="6" y="99" width="108" height="9" fill={PAL.wood} />
+      {/* Green paint on the wall; it runs onto the tape, the skirting stays clean */}
       <Move kind="show">
-        <path d="M10 62Q12 56 18 56H64V110H14Q10 110 10 106Z" fill={PAL.green} />
-        <path d="M18 61H40" stroke={PAL.lime} strokeWidth="2.6" />
+        <path d="M6 10H62V86H6Z" fill={PAL.green} />
+        <path d="M12 18H40" stroke={PAL.lime} strokeWidth="2.6" />
       </Move>
-      {/* The roll at the top end */}
-      <Move kind="slow" dy={52}>
-        <circle cx="65" cy="27" r="13" fill={PAL.skyShade} />
-        <circle cx="63.5" cy="25.5" r="12" fill={PAL.sky} />
-        <circle cx="63.5" cy="25.5" r="5" fill={PAL.card} />
-        <circle cx="63.5" cy="25.5" r="3" fill={PAL.paperShade} />
+      {/* The tape along the top of the skirting, from the left up to the roll */}
+      <Move kind="grow" grow={0.2} once>
+        <rect x="6" y="80" width="76" height="9" fill={PAL.sky} />
+        <rect x="6" y="80" width="76" height="2.4" fill={PAL.ice} opacity="0.7" />
+      </Move>
+      {/* The roll in the hand, at the end of the strip */}
+      <Move kind="slow" dx={-56}>
+        <circle cx="86" cy="78" r="12" fill={PAL.skyShade} />
+        <circle cx="84.5" cy="76.5" r="11" fill={PAL.sky} />
+        <circle cx="84.5" cy="76.5" r="5" fill={PAL.card} />
+        <Hand pose="hold" x={86} y={98} rotate={4} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={30} />
       </Move>
     </g>
   ),

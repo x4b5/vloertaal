@@ -23,6 +23,7 @@ import { regionTaalLessons } from '../content/regio';
 import { type LessonSaying, sayingForLesson, sayingQuestion } from '../content/sayings';
 import { workTryLine } from './workTry';
 import { klankenForLesson, type KlankId } from '../content/klankMond';
+import { READ_ALOUD_TYPE_FROM } from './readAloud';
 
 export type Exercise =
   | { kind: 'intro'; word: Word }
@@ -62,12 +63,14 @@ export type Exercise =
   | { kind: 'saying'; saying: LessonSaying }
   /** "What do you do?": the tip's situation with shuffled options. */
   | { kind: 'situation'; tip: CultureTip; options: CultureTip['options'] }
-  /** "Say it": hear the Dutch, record yourself, compare, rate yourself. Never graded (lib/speaking.ts).
+  /** "Say it": hear the Dutch, record yourself, compare, check yourself on two questions ("Zei je
+   *  alle woorden?", "Zou je collega het verstaan?"). Never graded (lib/speaking.ts).
    *  `turn` ("Wat zeg je?", right after that chat): the colleague's line is heard and the learner
    *  says the reply (`item`) first; only then is the reply shown and played as the example.
-   *  `work` ("Wat zeg je?" on the sentence of "Probeer het vandaag", workTurn): the same, with the
-   *  moment of that card as the question. */
-  | { kind: 'speak'; item: SpeakItem; turn?: Dialogue; work?: WorkTurn }
+   *  `before` (with `turn`): the chat is the one of the lesson before, said again from memory
+   *  before this lesson's sentences (withBeforeTurn). `work` ("Wat zeg je?" on the sentence of
+   *  "Probeer het vandaag", workTurn): the same, with the moment of that card as the question. */
+  | { kind: 'speak'; item: SpeakItem; turn?: Dialogue; before?: true; work?: WorkTurn }
   /** "Hoe zeg je het?": the card of one sound (src/components/KlankCard.tsx), at the start of a
    *  Klanken lesson (klankStepsFor). Only looked at and listened to: never graded. */
   | { kind: 'klank'; klank: KlankId }
@@ -1033,7 +1036,7 @@ export function buildRuleLesson(lesson: Lesson, opts: { seed?: number; review?: 
  * - `type`: "type what you hear" is written (keyboard or letter tiles, Settings). In the units
  *   before it (their lessons and mixed reviews) it is "hear and pick the written word" for every
  *   learner: no writing in the first topics (many learners read little).
- * - `front` (stap 3, the second half of the path): "Zet het vooraan". A line met before (this
+ * - `front` (stap 3; from topic 14 on since 5 December 2026): "Zet het vooraan". A line met before (this
  *   lesson's own, else one of an earlier lesson on the path; src/content/patterns.ts) is built
  *   again with its time or place words first ("Morgen verstuur ik de mail."), three words for each
  *   place as usual. It comes after the lesson's own sentences, in the place of the picture choice
@@ -1059,7 +1062,17 @@ export function buildRuleLesson(lesson: Lesson, opts: { seed?: number; review?: 
 // so they stay: a learner has still had that many topics before each step.
 // past ("Zeg dat het klaar is", docs/verleden-tijd.md, 4 December 2026): from the same topic as
 // front. A lesson that could have both gets one of the two (pickPattern), so no lesson grows.
-export const PROGRESSION = { pickDutch: 4, type: 4, chatHint: 4, audioBuild: 7, reverseChat: 10, front: 47, past: 47, buildAll: 48 } as const;
+// front and past 14 (were 47) since 5 December 2026, the owner's choice after the didactics review:
+// saying what happened and putting the time first are needed on the work floor right away, and at
+// topic 47 most learners never got there. "Wat is er gebeurd?" (u.past) now comes right after
+// "Samenwerken" (src/content/curriculum.ts): topic 11 to 14 on the paths, so from 14 on the learner
+// has had it (on Productie's path, with four own units early, it is u.past itself, which teaches
+// that form). buildAll stays 48: all tiles at once is a step of its own, late on the path.
+// The early steps 5, 8 and 11 (were 4, 7 and 10) and front and past 15 (were 14) since "Basis"
+// (u.basis, 5 December 2026, the owner's choice after the didactics review) came in as the third
+// topic: it adds easy words at the start, so every later topic keeps the steps it had (the start
+// must get lighter, not the harder exercises sooner). buildAll stays 48.
+export const PROGRESSION = { pickDutch: 5, type: 5, chatHint: 5, audioBuild: 8, reverseChat: 11, front: 15, past: 15, buildAll: 48 } as const;
 
 /** A line of a lesson that can be built: its sentences and the lines of its chats. */
 function linesOf(lesson: Lesson): Sentence[] {
@@ -1121,7 +1134,7 @@ export function pastSource(lesson: Lesson, sector?: SectorChoice): { line: Sente
 }
 
 /**
- * Which of the two patterns a lesson of the second half gets: "Zet het vooraan" or "Zeg dat het
+ * Which of the two patterns a lesson from PROGRESSION.front on gets: "Zet het vooraan" or "Zeg dat het
  * klaar is", never both (the lesson stays as long). A lesson whose own line has a done form gets
  * that one; else, when both have a line, the lesson decides (the same lesson, the same choice);
  * else the one that has a line.
@@ -1233,7 +1246,15 @@ export function buildLesson(lesson: Lesson, opts: LessonOptions): Exercise[] {
   return sounds.length ? [...sounds, ...list] : list;
 }
 
-type LessonOptions = { review: boolean; seed?: number; quiet?: boolean; speak?: boolean; nonLatin?: boolean; sector?: SectorChoice; sayings?: boolean; fast?: boolean; easy?: boolean; recorded?: (text: string) => boolean; snapFits?: (s: Sentence) => boolean };
+/**
+ * `readAloud` ("Voorlezen", src/lib/readAloud.ts): a learner who does not read easily. The lesson
+ * keeps its length and its draws, but asks less reading: "which one is …?" gets picture cards (or
+ * cards with their own speakers) as for a learner of another script, never the meaning as text with
+ * Dutch words to read; the last quiz of the new words stays "what does it mean" (whose meanings can
+ * be heard); and typing what you hear starts later (READ_ALOUD_TYPE_FROM): before it the word is
+ * heard and picked.
+ */
+type LessonOptions = { review: boolean; seed?: number; quiet?: boolean; speak?: boolean; nonLatin?: boolean; sector?: SectorChoice; sayings?: boolean; fast?: boolean; easy?: boolean; recorded?: (text: string) => boolean; snapFits?: (s: Sentence) => boolean; readAloud?: boolean };
 
 /**
  * "Hoe zeg je het?" in the Klanken lessons (the owner's request, 4 November 2026): a lesson
@@ -1287,7 +1308,9 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   const later = (from: number) => unitAt >= from;
   // The first units: no writing (PROGRESSION.type), in a lesson and in its unit's mixed review.
   const ownUnit = daily ? -1 : mix ? unitIndexOf(lesson, opts.sector) : unitAt;
-  const noWriting = ownUnit >= 0 && ownUnit < PROGRESSION.type;
+  const noWriting = ownUnit >= 0 && ownUnit < (opts.readAloud ? READ_ALOUD_TYPE_FROM : PROGRESSION.type);
+  // "Voorlezen": "which one is …?" as for a learner who reads another script (readableDutch).
+  const fewText = Boolean(opts.nonLatin || opts.readAloud);
   // The first units: the colleague's line is translated before the answer too (support that
   // fades: from PROGRESSION.chatHint on, the translation comes only after the answer).
   const chatHint = ownUnit >= 0 && ownUnit < PROGRESSION.chatHint;
@@ -1313,7 +1336,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
         // Later units: the last quiz (every word met by then) shows the meaning and asks for the
         // Dutch word. Without sound a learner who reads another script can't hear the cards: the
         // usual "what does it mean" then.
-        if (later(PROGRESSION.pickDutch) && i === words.length - 1 && !(opts.nonLatin && opts.quiet)) {
+        if (later(PROGRESSION.pickDutch) && i === words.length - 1 && !(opts.nonLatin && opts.quiet) && !opts.readAloud) {
           pickedDutch = target.id;
           out.push({ kind: 'dutch', word: target, options: opts3, textOnly: true });
         } else {
@@ -1336,7 +1359,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
       const cap = Math.max(2, Math.floor(graded * REVIEW_KIND_SHARE));
       const kinds = planReviewKinds(order.map((w) => lesson.boxes?.[w.id] ?? 1), { quiet: opts.quiet, offset, cap, taken, noType: order.map((w) => !typable(w)) });
       order.forEach((word, i) => {
-        out.push(reviewExercise(kinds[i], word, lesson, rng, opts.nonLatin, opts.quiet));
+        out.push(reviewExercise(kinds[i], word, lesson, rng, fewText, opts.quiet));
       });
     } else {
       for (const word of sample(words, 3, rng)) {
@@ -1357,7 +1380,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   // lesson has needs no draw (the same lesson, the same answer).
   const first = !opts.review && !mix;
   const asked = () => new Set(out.flatMap((e) => wordsAsked(e).map((w) => w.id)));
-  // The second half of the path: "Zet het vooraan" or "Zeg dat het klaar is", one of the two.
+  // From PROGRESSION.front on: "Zet het vooraan" or "Zeg dat het klaar is", one of the two.
   const { front, past } = pickPattern(
     lesson,
     later(PROGRESSION.front) && !easy ? frontSource(lesson, opts.sector) : undefined,
@@ -1387,7 +1410,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
     const snap = !opts.quiet ? snapExercise(lesson, rng, opts.snapFits) : undefined;
     if (snap) out.push(snap);
     // A spoken-sentence card (lesson.say) is said again; else a sentence or word as usual.
-    if (opts.speak && !opts.quiet) return withSpeaking<Exercise>(out, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0, lesson.say);
+    if (opts.speak && !opts.quiet) return withMoreSpeaking(withSpeaking<Exercise>(out, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0, lesson.say), lesson.sayMore ?? []);
     return out;
   }
 
@@ -1405,8 +1428,8 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   // The picture choice asks for a word that has a picture (text cards if the lesson has none).
   const target = hasPicture(d1) || !pictured.length ? d1 : pictured[Math.floor(rng() * pictured.length)];
   // At most three answers on a screen (the "at most 3" rule).
-  const picture = readableDutch(target, lesson, rng, Boolean(opts.nonLatin), Boolean(opts.quiet), false);
-  // The second half of the path (PROGRESSION.front): "Zet het vooraan" takes the picture choice's
+  const picture = readableDutch(target, lesson, rng, fewText, Boolean(opts.quiet), false);
+  // From PROGRESSION.front on: "Zet het vooraan" takes the picture choice's
   // place, after the sentences. The picture choice is still made (the same draws), so the rest of
   // the lesson stays as it was.
   const pictureChoice = front || past ? undefined : picture;
@@ -1451,7 +1474,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
     turnedChat = { kind: 'chat', dialogue: turned, options: chatPromptOptions(turned, rng, 3, lesson), reverse: true };
     out.push(turnedChat);
   } else {
-    secondListen = opts.quiet ? readableDutch(l2, lesson, rng, Boolean(opts.nonLatin), true, false) : { kind: 'listen', word: l2, options: options(l2, lesson, rng) };
+    secondListen = opts.quiet ? readableDutch(l2, lesson, rng, fewText, true, false) : { kind: 'listen', word: l2, options: options(l2, lesson, rng) };
     out.push(secondListen);
   }
   // Typing what you hear has no reading twin; read the word and pick its meaning instead.
@@ -1471,10 +1494,16 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   const spoken = work ? [...out, work] : withSpeaking<Exercise>(out, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0);
   // "Wat zeg je?" after a chat: in a lesson of its own (not a review of a topic, not today's
   // review, not the shorter lesson after many mistakes), for a chat whose two lines are recorded.
-  const turnFor = !mix && !easy && opts.recorded ? dialogues.find((d) => opts.recorded!(d.prompt.nl) && opts.recorded!(d.reply.nl)) : undefined;
+  const both = (d: Dialogue) => opts.recorded!(d.prompt.nl) && opts.recorded!(d.reply.nl);
+  const turnFor = !mix && !easy && opts.recorded ? dialogues.find(both) : undefined;
   // With "Zet het vooraan" there is no picture choice: the reversed chat (a chat of the lesson
   // before) then makes room, so the lesson never grows past its 21.
-  return unwritten(turnFor ? withTurn(spoken, turnFor, [secondListen, pictureChoice, turnedChat]) : spoken);
+  const turned1 = turnFor ? withTurn(spoken, turnFor, [secondListen, pictureChoice, turnedChat]) : spoken;
+  // A second "Wat zeg je?" (the didactics review, 5 December 2026: two or three turns a lesson
+  // instead of one): the chat of the lesson before, said again from memory (withBeforeTurn).
+  const earlier = !mix && !easy && opts.recorded ? reverseDialogue(lesson) : undefined;
+  const sayIt = spoken.find((e) => e.kind === 'speak' && !e.turn && !e.work);
+  return unwritten(earlier && both(earlier) && !dialogues.includes(earlier) ? withBeforeTurn(turned1, earlier, [pictureChoice, secondListen, turnedChat, sayIt]) : turned1);
 }
 
 /**
@@ -1526,6 +1555,50 @@ export function withTurn(list: Exercise[], dialogue: Dialogue, instead: readonly
   const out = [...list.slice(0, at + 1), turn, ...list.slice(at + 1)].filter((e) => e !== drop);
   const next = out.indexOf(turn) + 1;
   if (out[next]?.kind === 'speak' && out[next + 1]) [out[next], out[next + 1]] = [out[next + 1], out[next]];
+  return out;
+}
+
+/**
+ * Today's review with more spoken-sentence cards (lib/spaced.ts SPEAK_DAILY_MAX, 3 since 5 December
+ * 2026): the first is said near the end (withSpeaking), each other one earlier, spread over the
+ * review (after a third, after two thirds), never right next to another speaking exercise and
+ * never first. A card that finds no such place waits for another day.
+ */
+export function withMoreSpeaking(list: Exercise[], more: readonly Sentence[]): Exercise[] {
+  let out = list;
+  more.forEach((item, k) => {
+    const want = Math.max(1, Math.round((out.length * (k + 1)) / (more.length + 2)));
+    const fits = (at: number) => at >= 1 && at <= out.length && out[at - 1]?.kind !== 'speak' && out[at]?.kind !== 'speak';
+    const at = [want, want + 1, want - 1, want + 2].find(fits);
+    if (at !== undefined) out = [...out.slice(0, at), { kind: 'speak', item: { id: item.id, nl: item.nl, en: item.en } }, ...out.slice(at)];
+  });
+  return out;
+}
+
+/**
+ * The second "Wat zeg je?" of a lesson (the owner's choice after the didactics review, 5 December
+ * 2026: two or three speaking turns a lesson instead of one, and more speaking than recognising):
+ * the colleague says the line of the chat of the lesson before (`dialogue`, the one a later unit
+ * also asks the other way round), and the learner says its reply from memory, then hears it. It
+ * comes before this lesson's first sentence to build (else before its chat), so it is never next
+ * to the other speaking exercises at the end, and it asks a reply learned a lesson ago (spaced
+ * retrieval). In a long lesson (TURN_LONG) it takes the place of the first of `instead` still in
+ * it (the picture choice, the second "what do you hear", the reversed chat of that same chat, or
+ * else the plain "say it", so the lesson keeps as many speaking exercises); with none left it is
+ * not added (the lesson never grows past its 21). Nothing else moves.
+ */
+export function withBeforeTurn(list: Exercise[], dialogue: Dialogue, instead: readonly (Exercise | undefined)[]): Exercise[] {
+  const long = list.length >= TURN_LONG;
+  const drop = long ? instead.find((e) => e && list.includes(e)) : undefined;
+  if (long && !drop) return list;
+  const rest = list.filter((e) => e !== drop);
+  const build = rest.findIndex((e) => e.kind === 'build');
+  const at = build >= 0 ? build : rest.findIndex((e) => e.kind === 'chat' && !e.reverse);
+  if (at < 0) return list;
+  const turn: Exercise = { kind: 'speak', item: { id: dialogue.reply.id, nl: dialogue.reply.nl, en: dialogue.reply.en }, turn: dialogue, before: true };
+  const out = [...rest.slice(0, at), turn, ...rest.slice(at)];
+  // Never two speaking exercises in a row (a lesson without sentences: its chat comes next).
+  if (out[at - 1]?.kind === 'speak') return list;
   return out;
 }
 

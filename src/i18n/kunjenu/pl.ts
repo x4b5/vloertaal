@@ -18,6 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Umiem zapytać, u kogo mam się zgłosić.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Umiem powiedzieć, że nie rozumiem.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Umiem poprosić, żeby ktoś mówił wolniej.", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "Potrafię zrozumieć i powiedzieć liczby do dwudziestu.", // nieuw, nalezen
+    'kjn.u.basis.2': "Potrafię powiedzieć, kim jestem i co mam.", // nieuw, nalezen
+    'kjn.u.basis.3': "Potrafię powiedzieć, co muszę, co mi wolno i co chcę.", // nieuw, nalezen
     'kjn.u.do.1': "Rozumiem krótkie polecenie takie jak „Zet het neer”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': { m: "Umiem powiedzieć, że skończyłem zadanie.", f: "Umiem powiedzieć, że skończyłam zadanie.", x: "Umiem powiedzieć, że zadanie jest gotowe." }, // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Umiem poprosić, żeby ktoś to zapisał albo pokazał.", // nieuw, nalezen // nagelezen AI 28 nov

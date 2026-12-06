@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow, Box, Ground, Motion, Move, PAL, Shade, Shine } from './kit';
+import { Figure as CastFigure } from './bust';
 
 /**
  * Word pictures, group 35 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -15,29 +16,18 @@ import { Arrow, Ground, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
  *    2026 a moving one on its intro card only, `picture: 'motion'`).
  */
 
-/** A small walking person in work clothes, feet at (x, y), about 40 tall. */
-function Walker({ x, y, skin, coat, coatShade }: { x: number; y: number; skin: [string, string]; coat: string; coatShade: string }) {
-  return (
-    <g>
-      <path d={`M${x - 2} ${y - 12}L${x - 7} ${y - 1}M${x + 2} ${y - 12}L${x + 7} ${y - 1}`} stroke={PAL.navy} strokeWidth="5.4" strokeLinecap="round" />
-      <path d={`M${x - 4} ${y - 30}L${x - 9} ${y - 18}`} stroke={coatShade} strokeWidth="4.6" strokeLinecap="round" />
-      <Shade color={coatShade} opacity={1} at={[x + 8, y - 20, 4, 12]}>
-        <rect x={x - 7} y={y - 32} width="14" height="22" rx="6" fill={coat} />
-      </Shade>
-      <path d={`M${x + 4} ${y - 30}L${x + 10} ${y - 19}`} stroke={coat} strokeWidth="4.6" strokeLinecap="round" />
-      <circle cx={x} cy={y - 39} r="6.5" fill={skin[0]} />
-      <circle cx={x + 2.4} cy={y - 38} r="4" fill={skin[1]} opacity=".45" />
-    </g>
-  );
-}
-
 /** The strokes of a digit, centred on (0, 0): about 18 wide and 26 tall (as in e.cijfers). */
 const DIGIT: Readonly<Record<string, string>> = {
   '0': 'M0 -13Q9 -13 9 0Q9 13 0 13Q-9 13 -9 0Q-9 -13 0 -13Z',
   '1': 'M-5 -8L2 -13V13',
+  '2': 'M-8 -6Q-8 -13 0 -13Q8 -13 8 -6Q8 -1 -9 13H9',
   '3': 'M-8 -13H7L-1 -2Q9 -2 9 5Q9 13 0 13Q-6 13 -9 9',
   '4': 'M4 13V-13L-9 5H10',
+  '5': 'M7 -13H-6L-8 -1Q-4 -4 1 -4Q9 -4 9 4.5Q9 13 0 13Q-6 13 -9 9',
+  '6': 'M6 -12Q3 -13 0 -13Q-9 -13 -9 2Q-9 13 0 13Q9 13 9 4.5Q9 -4 0 -4Q-6 -4 -9 1',
   '7': 'M-9 -13H9L-2 13',
+  '8': 'M0 -1Q-8 -1 -8 -7Q-8 -13 0 -13Q8 -13 8 -7Q8 -1 0 -1Q-9 -1 -9 6Q-9 13 0 13Q9 13 9 6Q9 -1 0 -1Z',
+  '9': 'M9 -4Q9 4 0 4Q-9 4 -9 -4.5Q-9 -13 0 -13Q9 -13 9 -4V3Q9 13 0 13Q-5 13 -8 10',
 };
 
 /** A yellow label with a number in big dark digits (two digits). */
@@ -78,6 +68,39 @@ function Figure({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 }
 
 export default {
+  // "één" … "twintig": the numbers of "Basis" (u.basis, 5 December 2026), each on its own label as
+  // the numbers of l.counting below (a single digit in the middle of the label).
+  'w.een': () => <NumberLabel digits="1" />,
+  'w.twee': () => <NumberLabel digits="2" />,
+  'w.drie': () => <NumberLabel digits="3" />,
+  'w.vier': () => <NumberLabel digits="4" />,
+  'w.vijf': () => <NumberLabel digits="5" />,
+  'w.zes': () => <NumberLabel digits="6" />,
+  'w.zeven': () => <NumberLabel digits="7" />,
+  'w.acht': () => <NumberLabel digits="8" />,
+  'w.negen': () => <NumberLabel digits="9" />,
+  'w.tien': () => <NumberLabel digits="10" />,
+  'w.elf': () => <NumberLabel digits="11" />,
+  'w.twaalf': () => <NumberLabel digits="12" />,
+  'w.veertien': () => <NumberLabel digits="14" />,
+  'w.vijftien': () => <NumberLabel digits="15" />,
+  'w.zestien': () => <NumberLabel digits="16" />,
+  'w.achttien': () => <NumberLabel digits="18" />,
+  'w.negentien': () => <NumberLabel digits="19" />,
+  'w.twintig': () => <NumberLabel digits="20" />,
+
+  // "veel" (u.basis, a memory picture on its intro card only, `picture: 'hook'`): a high pile of
+  // boxes, three, two and one, as in a warehouse. It does not say "veel" on its own (it could be
+  // "de dozen"), so it is never in a picture choice.
+  'w.veel': () => (
+    <g>
+      <Ground cx={60} cy={108} rx={48} ry={5} />
+      {[14, 42, 70].map((x) => <Box key={`a${x}`} x={x} y={84} w={26} h={22} depth={8} />)}
+      {[28, 56].map((x) => <Box key={`b${x}`} x={x} y={62} w={26} h={22} depth={8} />)}
+      <Box x={42} y={40} w={26} h={22} depth={8} />
+    </g>
+  ),
+
   // "dertien" … "vierenzeventig": the numbers of l.counting, each on its own label.
   'w.dertien': () => <NumberLabel digits="13" />,
   'w.dertig': () => <NumberLabel digits="30" />,
@@ -163,33 +186,31 @@ export default {
     </g>
   ),
 
-  // "ontruimen": to evacuate — two people have gone out of the building through the exit (the
-  // green sign over the door) and stand at the flag of the assembly point. A moving picture
-  // (`picture: 'motion'`, docs/tekenstijl.md "Beweging"): on the intro card they walk from the
-  // doorway to the flag. Standing still it would look like "de nooduitgang" or "de
-  // verzamelplaats" of the same lesson, so it is only on the intro card.
+  // "ontruimen": to evacuate — round 8 (5 December 2026): a big green emergency-exit sign (a white
+  // arrow into a white door) over the open exit on the right, and a stream of three colleagues one
+  // behind the other walking out through it: everyone leaves the building. A moving picture
+  // (`picture: 'motion'`, docs/tekenstijl.md "Beweging"): on the intro card they walk towards the
+  // door. Standing still it would look like "de nooduitgang" or "de verzamelplaats" of the same
+  // lesson, so it is only on the intro card.
   // On the intro card it plays once and slowly (it happens once: they leave the building).
   'w.ontruimen': () => (
     <g>
-      <Ground cx={64} cy={106} rx={54} ry={3.5} />
-      {/* The building's wall, with the open exit door and the green sign over it */}
-      <Shade color={PAL.steel} opacity={0.45} at={[46, 66, 8, 44]}>
-        <rect x="8" y="24" width="36" height="82" rx="3" fill={PAL.mist} />
-      </Shade>
-      <rect x="14" y="58" width="22" height="48" rx="2" fill={PAL.slate} />
-      <path d="M36 58L46 62V103L36 106Z" fill={PAL.paperShade} />
-      <rect x="14" y="40" width="22" height="13" rx="3" fill={PAL.green} />
-      <Arrow from={[19, 46.5]} to={[31, 46.5]} color={PAL.white} width={3} head={6} />
-      {/* The flag of the assembly point */}
-      <rect x="92" y="28" width="4" height="78" rx="2" fill={PAL.steel} />
-      <path d="M96 30H110L104 38L110 46H96Z" fill={PAL.green} />
-      <path d="M96 41H108L110 46H96Z" fill={PAL.greenShade} opacity=".7" />
+      <Ground cx={58} cy={106} rx={54} ry={3.5} />
+      {/* The open exit on the right, and the big green sign over it */}
+      <rect x="84" y="40" width="26" height="66" rx="1.6" fill={PAL.paperShade} />
+      <rect x="88" y="44" width="18" height="62" fill={PAL.slate} />
+      <rect x="10" y="8" width="100" height="26" rx="2" fill={PAL.okShade} transform="translate(0 2.5)" />
+      <rect x="10" y="8" width="100" height="26" rx="2" fill={PAL.ok} />
+      <Arrow from={[22, 21]} to={[74, 21]} color={PAL.white} width={6} head={11} />
+      <rect x="82" y="12" width="20" height="18" rx="1" fill="none" stroke={PAL.white} strokeWidth="3" />
+      <rect x="85" y="15" width="7" height="12" fill={PAL.white} />
       <Move kind="show" once>
-        <Motion x={56} y={84} dir={180} spread={24} n={2} len={8} gap={4} color={PAL.line} width={3} />
+        <Motion x={14} y={70} dir={180} spread={24} n={2} len={8} gap={4} color={PAL.line} width={3} />
       </Move>
       <Move kind="from" dx={-46}>
-        <Walker x={68} y={104} skin={SKIN.amina} coat={PAL.purple} coatShade={PAL.purpleShade} />
-        <Walker x={82} y={104} skin={SKIN.bram} coat={PAL.orange} coatShade={PAL.orangeShade} />
+        <CastFigure who="jada" x={30} y={104} s={0.62} step={0.9} />
+        <CastFigure who="amina" x={52} y={104} s={0.62} step={0.9} />
+        <CastFigure who="bram" x={74} y={104} s={0.62} step={0.9} />
       </Move>
     </g>
   ),

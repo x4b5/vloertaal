@@ -50,7 +50,8 @@ export const THEMES: Theme[] = [
  */
 export const THEME_UNITS: Record<ThemeId, Record<Track, string[]>> = {
   'theme.start': {
-    taal: ['u.firstday', 'u.help', 'u.do', 'u.tools', 'u.data', 'u.sounds'],
+    // "Basis" (u.basis, 5 December 2026): the small words and the numbers 1 to 20, after "Hulp vragen".
+    taal: ['u.firstday', 'u.help', 'u.basis', 'u.do', 'u.tools', 'u.data', 'u.sounds'],
     regels: ['r.start'],
   },
   'theme.safe': {

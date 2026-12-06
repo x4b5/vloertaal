@@ -3,24 +3,33 @@ import { PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
 
 export default {
-  // "de vaste kracht": the permanent worker (a worker employed by the hirer itself) — Jada in front of the
-  // hirer's own factory (green, her company), with a green badge with the infinity sign: she stays,
-  // her job has no end date.
+  // "de vaste kracht": the permanent worker (a worker employed by the hirer itself) — Jada with the
+  // company's green badge on her chest; beside her a contract with a closed padlock on it (it is fixed,
+  // permanent); small behind her, the company's green factory.
   'w.vastekracht': () => (
     <g strokeLinejoin="round">
-      {/* The hirer's factory behind her */}
-      <rect x="92" y="18" width="8" height="22" rx="1.6" fill={PAL.slate} />
-      <Shade color={PAL.greenShade} opacity={1} at={[112, 70, 10, 50]}>
-        <path d="M40 104V46L58 34V46L76 34V46L106 34V104Z" fill={PAL.green} stroke={PAL.green} strokeWidth="2" />
+      {/* The factory, small */}
+      <rect x="28" y="12" width="5" height="12" rx="1" fill={PAL.slate} />
+      <path d="M8 46V26L18 20V26L28 20V26L40 20V46Z" fill={PAL.green} />
+      <rect x="30" y="32" width="6" height="6" rx="1" fill={PAL.ice} />
+      <Bust who="jada" x={42} y={120} scale={0.7} expr="pleased" bold />
+      {/* The badge on her chest */}
+      <rect x="48" y="96" width="14" height="18" rx="2" fill={PAL.white} />
+      <rect x="48" y="96" width="14" height="5" rx="2" fill={PAL.green} />
+      <rect x="51" y="103" width="5" height="6" rx="1" fill={PAL.mist} />
+      {/* The contract */}
+      <rect x="76" y="30" width="34" height="46" rx="3" fill={PAL.mist} transform="translate(1.6 2.6)" />
+      <Shade color={PAL.paperShade} opacity={1} at={[112, 50, 6, 36]}>
+        <rect x="76" y="30" width="34" height="46" rx="3" fill={PAL.paper} />
       </Shade>
-      <rect x="84" y="56" width="14" height="10" rx="1.6" fill={PAL.ice} />
-      <rect x="84" y="74" width="14" height="10" rx="1.6" fill={PAL.ice} />
-      <Bust who="jada" x={56} y={120} scale={0.7} expr="pleased" bold />
-      {/* The badge with the infinity sign */}
-      <circle cx="26" cy="32" r="17" fill={PAL.okShade} transform="translate(0 2.6)" />
-      <circle cx="26" cy="32" r="17" fill={PAL.ok} />
-      <path d="M16 32C16 26 21.6 26 26 32C30.4 38 36 38 36 32C36 26 30.4 26 26 32C21.6 38 16 38 16 32Z" fill="none" stroke={PAL.white} strokeWidth="3.6" />
-      <Shine d="M13 26A13 13 0 0 1 20 18" width={2.6} opacity={0.4} />
+      <path d="M81 38H100M81 45H104M81 52H96" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
+      {/* The padlock, closed */}
+      <path d="M90 74V67A8 8 0 0 1 106 67V74" fill="none" stroke={PAL.steel} strokeWidth="4" />
+      <rect x="85" y="72" width="26" height="20" rx="3" fill={PAL.yellowShade} />
+      <rect x="85" y="72" width="26" height="17" rx="3" fill={PAL.yellow} />
+      <circle cx="98" cy="79" r="2.6" fill={PAL.ink} />
+      <rect x="97" y="80" width="2" height="5" rx="1" fill={PAL.ink} />
+      <Shine d="M88 76V84" width={2} opacity={0.6} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

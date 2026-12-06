@@ -5601,7 +5601,9 @@ const withExtraFour = (u: Unit): Unit => (extraFour[u.id] ? { ...u, lessons: [..
 // English ("gedaan: done (from doen)"), so a learner sees the pair; the rule itself is the exercise
 // "Zeg dat het klaar is" (src/lib/exercises.ts pastExercise). Already words of other lessons, used
 // here in a sentence or the chat only: "nog niet" (l.notyet), "druk"
-// (l.calm), "ziek", "de dokter" and "vandaag" (l.sick), "melden" (l.gethelp). A basis unit right
+// (l.calm), "ziek", "de dokter" and "vandaag" (l.sick), "melden" (l.gethelp), "de knop" (l.onoff) and
+// "de foto" (l.photo): since the unit came to the start of the route (5 December 2026) a button
+// breaks and a photo is sent, not a glass and an e-mail, words taught much later (tests/newForms.test.ts). A basis unit right
 // after "Je werk afronden" in the theme "Je baan" (src/content/themes.ts). The drawings
 // src/pictures/groupPast.tsx; what has no picture is a time word or a verb
 // form you cannot draw. Belgium: the same Dutch (src/content/taalBe/inventory.ts).
@@ -5638,7 +5640,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
     [
       ['Wat is er gebeurd?', 'What has happened?'],
       ['De machine is gestopt.', 'The machine has stopped.'],
-      ['Ik heb per ongeluk een glas gebroken.', 'I have broken a glass by accident.'],
+      ['Ik heb per ongeluk een knop gebroken.', 'I have broken a button by accident.'],
     ],
     [['Wie heeft het gezien?', 'Who saw it?'], ['Ik. Ik heb het meteen gemeld.', 'Me. I reported it straight away.']],
   ),
@@ -5656,7 +5658,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
     [
       ['Ik was gisteren ziek.', 'I was ill yesterday.'],
       ['Ik ben bij de dokter geweest.', 'I have been to the doctor.'],
-      ['Ik heb twee dagen geleden een mail gestuurd.', 'I sent an e-mail two days ago.'],
+      ['Ik heb twee dagen geleden een foto gestuurd.', 'I sent a photo two days ago.'],
     ],
     [['Waar was je gisteren?', 'Where were you yesterday?'], ['Ik was ziek. Ik heb om zeven uur gebeld.', 'I was ill. I called at seven o’clock.']],
   ),
@@ -5685,10 +5687,12 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
 // lessons, from easy to harder word order: "want" keeps the order of a normal sentence; "omdat" and
 // "zodat" send the verb to the end (the same "klem" as "Zeg dat het klaar is", docs/verleden-tijd.md);
 // "daarom" pulls the verb right after it (as "Zet het vooraan"). And asking why yourself. Already words
-// of other lessons, used here in a sentence or the chat only: "de file" (l.delay), "scherp"
-// (l.wastesafety), "het mes" (l.food), "zwaar" (l.road), "de pion" (l.roadside), "lekken"
-// (l.hazardous), "de olie" (l.garage), "moe" (l.healthy), "de pauze" (l.shift), "het hesje"
-// (l.gear), "de chauffeur" (l.loading), "het glas" (l.dishes). A basis unit in the theme "Samenwerken",
+// of other lessons, used here in a sentence or the chat only: "zwaar" (l.road), "de pauze"
+// (l.shift), "het hesje" (l.gear), "de chauffeur" (l.loading). Since the unit came to the start of
+// the route (5 December 2026, after the didactics review) its lines use words met before it
+// (gevaarlijk, de deur, het afval, kapot, de rug, het formulier, tests/newForms.test.ts), not words
+// taught much later (de file, de bus, het mes, scherp, de pion, de olie, moe, het glas, de regel).
+// A basis unit in the theme "Samenwerken",
 // after "Goed communiceren" (src/content/themes.ts). Drawings: src/pictures/groupReason.tsx.
 const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden geven', '💡', '#3d7a6e', [
   lesson(
@@ -5705,9 +5709,9 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
     [
       ['Ik ben te laat, want ik heb een lekke band.', 'I am late, because I have a flat tyre.'],
       ['Ik heb me verslapen, want mijn wekker ging niet af.', 'I overslept, because my alarm clock did not go off.'],
-      ['De bus rijdt niet, want er is een staking.', 'The bus is not running, because there is a strike.'],
+      ['Ik kom niet, want ik ben ziek.', 'I am not coming, because I am ill.'],
     ],
-    [['Waarom bel je?', 'Why are you calling?'], ['Ik ben iets later, want er staat een file.', 'I will be a bit later, because there is a traffic jam.']],
+    [['Waarom bel je?', 'Why are you calling?'], ['Ik ben te laat, want er is een staking.', 'I am late, because there is a strike.']],
   ),
   lesson(
     'safereason',
@@ -5721,11 +5725,11 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
       ['nat', 'nat', 'wet', '💧'],
     ],
     [
-      ['Ik draag handschoenen, omdat het mes scherp is.', 'I wear gloves, because the knife is sharp.'],
+      ['Ik draag handschoenen, omdat het gevaarlijk is.', 'I wear gloves, because it is dangerous.'],
       ['Ik loop langzaam, omdat de vloer nat is.', 'I walk slowly, because the floor is wet.'],
       ['We tillen de doos samen, omdat hij zwaar is.', 'We lift the box together, because it is heavy.'],
     ],
-    [['Waarom zet je die pion neer?', 'Why are you putting that cone down?'], ['Omdat de vloer nat is. Zo glijdt niemand uit.', 'Because the floor is wet. That way nobody slips.']],
+    [['Waarom is de deur dicht?', 'Why is the door closed?'], ['Omdat de vloer nat is. Zo glijd je niet uit.', 'Because the floor is wet. That way you do not slip.']],
   ),
   lesson(
     'thatswhy',
@@ -5739,11 +5743,11 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
       ['gevolg', 'het gevolg', 'the result, the consequence', '🔗', false],
     ],
     [
-      ['Er ligt glas op de vloer. Daarom veeg ik het meteen op.', 'There is glass on the floor. That is why I sweep it up straight away.'],
-      ['De machine lekt olie. Daarom zet ik hem uit.', 'The machine is leaking oil. That is why I switch it off.'],
-      ['Ik ben erg moe. Daarom vraag ik om een korte pauze.', 'I am very tired. That is why I ask for a short break.'],
+      ['Er ligt afval op de vloer. Daarom veeg ik het meteen op.', 'There is rubbish on the floor. That is why I sweep it up straight away.'],
+      ['De machine is kapot. Daarom zet ik hem uit.', 'The machine is broken. That is why I switch it off.'],
+      ['Mijn rug doet pijn. Daarom vraag ik om een pauze.', 'My back hurts. That is why I ask for a break.'],
     ],
-    [['Waarom is de gang afgezet?', 'Why is the corridor closed off?'], ['Er ligt olie op de vloer. Daarom moet je even omlopen.', 'There is oil on the floor. So you have to walk around.']],
+    [['Waarom is de gang afgezet?', 'Why is the corridor closed off?'], ['Er ligt water op de vloer. Daarom moet je even omlopen.', 'There is water on the floor. So you have to walk around.']],
   ),
   lesson(
     'askwhy',
@@ -5758,7 +5762,7 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
     ],
     [
       ['Mag ik vragen waarom?', 'May I ask why?'],
-      ['Wat is de bedoeling van die regel?', 'What is the idea behind that rule?'],
+      ['Wat is de bedoeling van dit formulier?', 'What is the idea behind this form?'],
       ['Nu snap ik het. Dat is logisch.', 'Now I get it. That makes sense.'],
     ],
     [['Waarom dragen we hier een hesje?', 'Why do we wear a vest here?'], ['Zodat de chauffeur ons goed ziet.', 'So that the driver can see us well.']],
@@ -6172,6 +6176,13 @@ const recreationUnit = unit('recreation', 'Campsite, park and events', 'Recreati
 const byId = (id: string) => coreUnits.find((u) => u.id === id)!;
 
 export const workUnits: Unit[] = [
+  // "Wat is er gebeurd?" and "Waarom? Een reden geven" (4 December 2026) first: the course puts them
+  // right after "Samenwerken" (src/content/curriculum.ts), not after the units of this list. Telling
+  // what happened and giving a reason are core tasks on the work floor (the owner's choice, 5
+  // December 2026, after the didactics review); before, they came at the very end of the path.
+  // Only their place changed: their ids, and so saved progress, are the same.
+  pastUnit,
+  reasonUnit,
   applyUnit,
   { ...byId('u.contract'), lessons: [...byId('u.contract').lessons, ...contractMore] },
   // "Werken via een uitzendbureau" (23 November 2026, the owner's request): a basis unit right after
@@ -6249,10 +6260,6 @@ export const workUnits: Unit[] = [
   safeworkUnit,
   // Productie's fourth own unit (23 November 2026), at the very end (see "Operator in the process industry" above).
   processUnit,
-  // "Wat is er gebeurd?" (4 December 2026), a basis unit at the very end (see "What happened?" above).
-  pastUnit,
-  // "Waarom? Een reden geven" (4 December 2026), a basis unit at the very end (see "Why? Giving a reason" above).
-  reasonUnit,
   // "Klanten helpen" (4 December 2026), a basis unit at the very end (see "Helping customers" above).
   customersUnit,
   // The own units of the new sector Dieren (4 December 2026), at the very end (see "Animals: the

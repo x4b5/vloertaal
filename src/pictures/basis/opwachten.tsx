@@ -1,33 +1,23 @@
 import type { JSX } from 'react';
-import { Ground, Hand, Move, PAL, SKIN, Shade } from '../kit';
-import { Bust } from '../bust';
+import { Clock, Ground, Move, PAL } from '../kit';
+import { Figure } from '../bust';
 
 export default {
-  // "opwachten": to wait for someone and meet them at the door — Bram stands in his open front door and
-  // waves; an ambulance comes up the street to him. On the intro card the ambulance drives in once
-  // from the right and stops in front of him.
+  // "opwachten": to wait for someone and meet them at the door — Bram stands at the open door of the
+  // building (a small clock over it: he is there in time) and raises his hand to a visitor who walks
+  // up to him from the right. On the intro card the visitor walks in once and stops in front of him.
   'w.opwachten': () => (
-    <g strokeLinejoin="round">
-      {/* The open door: frame, dark hall, the door swung open */}
-      <rect x="12" y="16" width="52" height="92" rx="3" fill={PAL.paper} />
-      <rect x="18" y="22" width="40" height="86" rx="2" fill={PAL.slate} />
-      <path d="M12 16L4 22V108L12 108Z" fill={PAL.wood} />
-      {/* Bram in the door, waving */}
-      <Bust who="bram" x={38} y={122} scale={0.6} expr="pleased" bold />
-      <Hand pose="open" x={62} y={62} rotate={18} scale={0.48} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-      {/* The ambulance coming in */}
-      <Ground cx={90} cy={105} rx={24} ry={3.5} />
-      <Move kind="from" dx={40} once>
-        <rect x="83" y="62" width="10" height="6" rx="2" fill={PAL.sky} />
-        <Shade color={PAL.paperShade} opacity={1} at={[112, 84, 8, 30]}>
-          <path d="M70 100V72Q70 68 74 68H106Q110 68 110 72V100Z" fill={PAL.white} />
-        </Shade>
-        <path d="M70 76H64Q60 76 60 80V100H70Z" fill={PAL.paperShade} />
-        <path d="M70 79H63V86H70Z" fill={PAL.ice} />
-        <rect x="70" y="86" width="40" height="6" fill={PAL.red} />
-        <path d="M90 72V82M85 77H95" stroke={PAL.red} strokeWidth="3.6" strokeLinecap="round" />
-        <circle cx="70" cy="101" r="5.5" fill={PAL.slateDark} />
-        <circle cx="100" cy="101" r="5.5" fill={PAL.slateDark} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={60} cy={105} rx={52} ry={4} />
+      {/* The open door: white frame, dark hall */}
+      <rect x="10" y="30" width="38" height="75" rx="1.6" fill={PAL.paperShade} />
+      <rect x="15" y="35" width="28" height="70" fill={PAL.slate} />
+      <Clock cx={29} cy={17} r={11} hour={9} minute={0} />
+      {/* Bram in front of the door, his hand raised */}
+      <Figure who="bram" x={38} y={104} s={0.92} step={0} expr="pleased" near={[[19, -82], [22, -98]]} />
+      {/* The visitor walking up */}
+      <Move kind="from" dx={36} once>
+        <Figure who="stranger" x={88} y={104} s={0.92} step={0.8} left />
       </Move>
     </g>
   ),

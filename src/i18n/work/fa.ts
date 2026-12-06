@@ -5208,7 +5208,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "ناخواسته، اتفاقی (نه از عمد)", // nieuw, nalezen
     's.happened.1': "چه اتفاقی افتاده؟", // nieuw, nalezen
     's.happened.2': "دستگاه از کار افتاده.", // nieuw, nalezen
-    's.happened.3': "ناخواسته یک لیوان را شکستم.", // nieuw, nalezen
+    's.happened.3': "ناخواسته یک دکمه را شکستم.", // nieuw, nalezen
     'c.happened.q': "چه کسی دیدش؟", // nieuw, nalezen
     'c.happened.a': "من. فوراً گزارشش دادم.", // nieuw, nalezen
     'l.yesterday': "دیروز", // nieuw, nalezen
@@ -5220,7 +5220,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "فرستاده (از sturen: فرستادن)", // nieuw, nalezen
     's.yesterday.1': "دیروز مریض بودم.", // nieuw, nalezen
     's.yesterday.2': "پیش دکتر رفته‌ام.", // nieuw, nalezen
-    's.yesterday.3': "دو روز پیش یک ایمیل فرستادم.", // nieuw, nalezen
+    's.yesterday.3': "دو روز پیش یک عکس فرستادم.", // nieuw, nalezen
     'c.yesterday.q': "دیروز کجا بودی؟", // nieuw, nalezen
     'c.yesterday.a': "مریض بودم. ساعت هفت زنگ زدم.", // nieuw, nalezen
     'l.howwasit': "چطور پیش رفت؟", // nieuw, nalezen
@@ -5278,9 +5278,9 @@ const t: CultureTranslation = {
     'w.wekker': "ساعت زنگ‌دار", // nieuw, nalezen
     's.because.1': "دیر کرده‌ام، چون لاستیکم پنچر شده.", // nieuw, nalezen
     's.because.2': "خواب ماندم، چون ساعت زنگ‌دارم زنگ نزد.", // nieuw, nalezen
-    's.because.3': "اتوبوس نمی‌آید، چون اعتصاب است.", // nieuw, nalezen
+    's.because.3': "نمی‌آیم، چون مریضم.", // nieuw, nalezen
     'c.because.q': "چرا زنگ می‌زنی؟", // nieuw, nalezen
-    'c.because.a': "کمی دیرتر می‌رسم، چون ترافیک است.", // nieuw, nalezen
+    'c.because.a': "دیر می‌رسم، چون اعتصاب است.", // nieuw, nalezen
     'l.safereason': "هر قانونی دلیلی دارد", // nieuw, nalezen
     'w.omdat': "چون، چونکه (فعل به آخر می‌رود)", // nieuw, nalezen
     'w.beschermen': "محافظت کردن", // nieuw, nalezen
@@ -5288,11 +5288,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "لیز خوردن", // nieuw, nalezen
     'w.veiligheid': "ایمنی", // nieuw, nalezen
     'w.nat': "خیس", // nieuw, nalezen
-    's.safereason.1': "دستکش می‌پوشم، چون چاقو تیز است.", // nieuw, nalezen
+    's.safereason.1': "دستکش می‌پوشم، چون خطرناک است.", // nieuw, nalezen
     's.safereason.2': "آهسته راه می‌روم، چون زمین خیس است.", // nieuw, nalezen
     's.safereason.3': "جعبه را با هم بلند می‌کنیم، چون سنگین است.", // nieuw, nalezen
-    'c.safereason.q': "چرا آن مخروط را آنجا می‌گذاری؟", // nieuw, nalezen
-    'c.safereason.a': "چون زمین خیس است. این‌طوری کسی لیز نمی‌خورد.", // nieuw, nalezen
+    'c.safereason.q': "چرا در بسته است؟", // nieuw, nalezen
+    'c.safereason.a': "چون زمین خیس است. این‌طوری لیز نمی‌خوری.", // nieuw, nalezen
     'l.thatswhy': "برای همین", // nieuw, nalezen
     'w.daarom': "برای همین، به همین دلیل", // nieuw, nalezen
     'w.afzetten': "بستن (دور جایی نوار یا نرده کشیدن)", // nieuw, nalezen
@@ -5300,11 +5300,11 @@ const t: CultureTranslation = {
     'w.omlopen': "دور زدن (از راه دیگری رفتن)", // nieuw, nalezen
     'w.voorlopig': "فعلاً (تا وقتی که عوض شود)", // nieuw, nalezen
     'w.gevolg': "نتیجه، پیامد", // nieuw, nalezen
-    's.thatswhy.1': "روی زمین شیشه هست. برای همین فوراً جارویش می‌کنم.", // nieuw, nalezen
-    's.thatswhy.2': "دستگاه روغن نشت می‌دهد. برای همین خاموشش می‌کنم.", // nieuw, nalezen
-    's.thatswhy.3': "خیلی خسته‌ام. برای همین یک استراحت کوتاه درخواست می‌کنم.", // nieuw, nalezen
+    's.thatswhy.1': "روی زمین آشغال هست. برای همین فوراً جارویش می‌کنم.", // nieuw, nalezen
+    's.thatswhy.2': "دستگاه خراب است. برای همین خاموشش می‌کنم.", // nieuw, nalezen
+    's.thatswhy.3': "کمرم درد می‌کند. برای همین یک استراحت درخواست می‌کنم.", // nieuw, nalezen
     'c.thatswhy.q': "چرا راهرو را بسته‌اند؟", // nieuw, nalezen
-    'c.thatswhy.a': "روی زمین روغن ریخته. برای همین باید از راه دیگری بروی.", // nieuw, nalezen
+    'c.thatswhy.a': "روی زمین آب ریخته. برای همین باید از راه دیگری بروی.", // nieuw, nalezen
     'l.askwhy': "می‌توانم بپرسم چرا؟", // nieuw, nalezen
     'w.zodat': "تا، برای اینکه (فعل به آخر می‌رود)", // nieuw, nalezen
     'w.bedoeling': "هدف، منظور (چیزی که کسی می‌خواهد اتفاق بیفتد)", // nieuw, nalezen
@@ -5313,7 +5313,7 @@ const t: CultureTranslation = {
     'w.nut': "فایده (اینکه چیزی به چه دردی می‌خورد)", // nieuw, nalezen
     'w.voorstel': "پیشنهاد (فکری که می‌دهی)", // nieuw, nalezen
     's.askwhy.1': "می‌توانم بپرسم چرا؟", // nieuw, nalezen
-    's.askwhy.2': "هدف از این قانون چیست؟", // nieuw, nalezen
+    's.askwhy.2': "هدف از این فرم چیست؟", // nieuw, nalezen
     's.askwhy.3': "حالا فهمیدم. منطقی است.", // nieuw, nalezen
     'c.askwhy.q': "چرا اینجا جلیقه می‌پوشیم؟", // nieuw, nalezen
     'c.askwhy.a': "تا راننده ما را خوب ببیند.", // nieuw, nalezen

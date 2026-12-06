@@ -5,7 +5,7 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vites
 import { getHelpLanguage, ui } from '../src/i18n/all';
 import { languageMeta } from '../src/i18n/meta';
 import type { HelpLanguage, LangCode } from '../src/i18n/types';
-import { HELP_CLIP_KEYS, helpClipList, helpClipsFor } from '../scripts/help-clips-list';
+import { FIRST_PAGES, HELP_CLIP_KEYS, helpClipList, helpClipsFor } from '../scripts/help-clips-list';
 // @ts-expect-error: a plain .mjs script without types
 import { helpCredits, helpTodo, withRecorded } from '../scripts/voices/help-todo.mjs';
 
@@ -145,7 +145,8 @@ describe('the list of lines to record (scripts/help-clips-list.ts)', () => {
     for (const [code, clips] of Object.entries(list)) {
       expect(new Set(clips.map((c) => c.id)).size, code).toBe(clips.length);
       expect(new Set(clips.map((c) => c.text)).size, code).toBe(clips.length);
-      for (const c of clips) expect(c.id, code).toMatch(/^[A-Za-z]+(\.[fmx])?$/);
+      // A key ("genderTitle"), or a word's id without dots ("w_hallo"), with ".f", ".m" or ".x" for a gender form.
+      for (const c of clips) expect(c.id, code).toMatch(/^[A-Za-z][A-Za-z0-9_]*(\.[fmx])?$/);
     }
   });
 
@@ -166,13 +167,18 @@ describe('the list of lines to record (scripts/help-clips-list.ts)', () => {
     expect(arClips.find((c) => c.id === 'chooseSector.f')?.text).toBe(getHelpLanguage('ar', 'f')!.ui.chooseSector);
     expect(arClips.find((c) => c.id === 'chooseSector.m')?.text).toBe(getHelpLanguage('ar', 'm')!.ui.chooseSector);
     // Turkish has no gender: one file per line.
-    expect(helpClipsFor('tr')).toHaveLength(HELP_CLIP_KEYS.length);
+    expect(helpClipsFor('tr').filter((c) => FIRST_PAGES.includes(c.page))).toHaveLength(HELP_CLIP_KEYS.length);
   });
 
   it('stays short: the questions and short hints, not every text', () => {
-    for (const [code, clips] of Object.entries(list)) {
+    for (const [code, all] of Object.entries(list)) {
+      // The first pages.
+      const clips = all.filter((c) => FIRST_PAGES.includes(c.page));
       expect(clips.length, code).toBeLessThanOrEqual(20);
       expect(clips.reduce((n, c) => n + c.text.length, 0), code).toBeLessThan(800);
+      // With "Voorlezen" (its questions and the meanings of the first topics): one run of the
+      // recording workflow per language stays under its default credit limit (8000).
+      expect(all.reduce((n, c) => n + c.text.length, 0), code).toBeLessThan(4000);
     }
   });
 

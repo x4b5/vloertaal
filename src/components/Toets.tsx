@@ -25,6 +25,7 @@ import { ArrowIcon, BubblesIcon, ChevronIcon, CloseIcon, EarIcon, HourglassIcon,
 import { NlPair } from './NlPair';
 import { SpeakExercise } from './Speaking';
 import { PlayName, SpeakButton } from './SpeakButton';
+import { useMoreBelow } from './useMoreBelow';
 import '../toets.css';
 
 /**
@@ -660,31 +661,6 @@ export function ToetsResult({ moment, now, before, lang, onDone }: { moment: Toe
       </footer>
     </div>
   );
-}
-
-/** True while the page can still scroll down (the pinned footer then shows a soft shadow). */
-function useMoreBelow(): boolean {
-  const [more, setMore] = useState(false);
-  useEffect(() => {
-    const root = document.documentElement;
-    let raf = 0;
-    const measure = () => {
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => setMore(root.scrollHeight - (window.scrollY + window.innerHeight) > 4));
-    };
-    measure();
-    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(measure) : null;
-    ro?.observe(document.body);
-    window.addEventListener('scroll', measure, { passive: true });
-    window.addEventListener('resize', measure);
-    return () => {
-      cancelAnimationFrame(raf);
-      ro?.disconnect();
-      window.removeEventListener('scroll', measure);
-      window.removeEventListener('resize', measure);
-    };
-  }, []);
-  return more;
 }
 
 /** The three parts as bars; then and now: and under them the whole test in one line. */

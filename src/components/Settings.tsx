@@ -47,8 +47,11 @@ import { GenderPicker, NeutralIcon } from './Gender';
 import {
   AlertIcon, AutoThemeIcon, BubblesIcon, CalendarIcon, CheckIcon, ChevronIcon, CloseIcon, CrateIcon, GlobeIcon, KeyboardIcon,
   LettersIcon, LockIcon, PencilIcon, RouteIcon, SpeakerIcon, SpeakerOffIcon,
-  PlayIcon,
+  PlayIcon, HelpVoiceIcon,
 } from './Icons';
+import { HelpSay } from './HelpSay';
+import { readEasyOptions } from './ReadEasy';
+import { readAloudOn } from '../lib/readAloud';
 import { BackupCard, ClockGlyph, InstallCard, OwnTime, addReminder, remindAddedKey, remindStoppedKey, stopReminder } from './Keep';
 import { DownloadIcon, OfflineSettingCard } from './Offline';
 import { LogoMark } from './Logo';
@@ -167,6 +170,7 @@ const ROWS: Record<SettingsPage, { nl: string; key: Parameters<typeof ui>[0]; ic
   english: { nl: 'Ook Engels tonen', key: 'showEnglish', icon: <span className="set-en" lang="en">EN</span> },
   certificates: { nl: 'Mijn certificaten', key: 'myCertificates', icon: <CertIcon size={24} /> },
   sound: { nl: 'Geluid', key: 'sound', icon: <SpeakerIcon size={24} /> },
+  reading: { nl: 'Voorlezen', key: 'readAloud', icon: <HelpVoiceIcon size={24} /> },
   voice: { nl: 'Stem', key: 'voice', icon: <MicIcon size={24} /> },
   tempo: { nl: 'Tempo', key: 'tempo', icon: <TempoIcon size={24} /> },
   speaking: { nl: 'Spreken oefenen', key: 'speakingPractice', icon: <MicIcon size={24} /> },
@@ -213,7 +217,7 @@ function Head({ page, lang, onBack }: { page: SettingsPage | null; lang?: HelpLa
 
 export function Settings({
   progress, lang, page, onPage, onReturn, onLang, onGender, onSector, onRegion, onCountry, onTheme, onTextSize, onSfeer, onVoice, onQuiet, onTempo, onReset,
-  onRestore, access = 'full', onAccess, onCertificate, onFaster,
+  onRestore, access = 'full', onAccess, onCertificate, onFaster, onReadAloud,
 }: {
   progress: Progress;
   lang?: HelpLanguage;
@@ -249,6 +253,8 @@ export function Settings({
   onCertificate: (unitId: string) => void;
   /** "Sneller leren" (src/lib/pace.ts) on or off. */
   onFaster?: (on: boolean) => void;
+  /** "Voorlezen" (src/lib/readAloud.ts) on or off. */
+  onReadAloud?: (on: boolean) => void;
 }) {
   const { device, recorded } = useVoices();
   /** Bumped when a stored-on-this-device switch changes, so the page shows it at once. */
@@ -374,6 +380,7 @@ export function Settings({
       case 'gelukt': return <span className="set-row-value">{progress.gelukt?.length ?? 0}</span>;
       case 'toolbox': return <span className="set-row-value" dir="ltr">{toolsFor(progress.playLessons ?? 0).length} / {TOOLS.length}</span>;
       case 'sound': return <Value text={say(progress.quiet ? 'withoutSound' : 'soundOn')} />;
+      case 'reading': return <Value text={say(readAloudOn(progress) ? 'settingOn' : 'settingOff')} />;
       case 'tempo': return <Value text={say(TEMPO_KEYS[tempoChoiceOf(progress)])} />;
       case 'voice': return voice ? <Value text={say(voice === 'f' ? 'voiceWoman' : voice === 'm' ? 'voiceMan' : 'voiceAuto')} /> : null;
       case 'speaking': return <Value text={say(speakingOn() ? 'settingOn' : 'settingOff')} />;
@@ -576,6 +583,23 @@ export function Settings({
             <NoVoiceNote lang={lang} />
           </>
         );
+      case 'reading': {
+        // The first run's question again, with its two cards ("Nee, lees het me voor" = on).
+        const title = say('readEasyTitle');
+        return (
+          <>
+            <p className="max3-hint max3-hint-top help-say-row"><Bi text={title} /><HelpSay text={title.help} lang={lang} /></p>
+            <ChoiceCards
+              label={said(title)}
+              current={readAloudOn(progress) ? 'no' : 'yes'}
+              onPick={(id) => { onReadAloud?.(id === 'no'); answered(); }}
+              options={readEasyOptions(lang)}
+              dir={lang?.dir}
+            />
+            <p className="max3-hint"><Bi text={say('readEasyHint')} /></p>
+          </>
+        );
+      }
       case 'voice': {
         const refOf = (id: VoiceChoice): string | null => (id === 'auto' ? null : refs[id] ?? null);
         const base: ChoiceOption<VoiceChoice>[] = [

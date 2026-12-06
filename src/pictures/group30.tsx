@@ -215,19 +215,24 @@ export default {
     </g>
   ),
 
-  // ⛓ "uitbuiting": exploitation — a heavy chain of three links
-  'e.ketting': () => (
-    <g fill="none" strokeLinecap="round" transform="rotate(45 60 60)">
-      {/* Three links along one line: a ring seen flat, one seen from the side, a ring */}
-      <ellipse cx="24" cy="60" rx="20" ry="13" stroke={PAL.steel} strokeWidth="9" />
-      <ellipse cx="96" cy="60" rx="20" ry="13" stroke={PAL.steel} strokeWidth="9" />
-      <rect x="34" y="55" width="52" height="10" rx="5" fill={PAL.slate} stroke="none" />
-      <path d="M42 60H78" stroke={PAL.slateDark} strokeWidth="3" />
-      {/* Where the flat rings pass over the middle link again */}
-      <path d="M44 56V64M76 56V64" stroke={PAL.steel} strokeWidth="9" />
-      <path d="M8 56A20 13 0 0 1 22 47M80 56A20 13 0 0 1 94 47" stroke={PAL.white} strokeWidth="2.6" opacity=".6" />
-    </g>
-  ),
+  // ⛓ "uitbuiting": exploitation — a heavy steel chain: four equal oval links in a row, each one through
+  // the next (no bar: that read as handcuffs or a dumbbell).
+  'e.ketting': () => {
+    const xs = [22, 46, 70, 94];
+    const link = (x: number, k: number) => (
+      <ellipse key={k} cx={x} cy="60" rx="15" ry={k % 2 ? 7 : 11} fill="none" stroke={k % 2 ? PAL.steelDark : PAL.steel} strokeWidth="6.4" />
+    );
+    return (
+      <g strokeLinecap="round" transform="rotate(-24 60 60)">
+        {xs.map((x, k) => link(x, k))}
+        {/* Where each link passes over the next one again */}
+        {xs.slice(0, 3).map((x, k) => (
+          <path key={k} d={`M${x + 13} ${k % 2 ? 56 : 54}Q${x + 15.5} 60 ${x + 13} ${k % 2 ? 64 : 66}`} fill="none" stroke={k % 2 ? PAL.steelDark : PAL.steel} strokeWidth="6.4" />
+        ))}
+        <path d="M10 54Q14 49.5 20 49.4M58 54Q62 49.5 68 49.4" fill="none" stroke={PAL.white} strokeWidth="2.2" opacity=".6" />
+      </g>
+    );
+  },
 
   // ⭐ "de kwaliteit": quality, good work — a big yellow star
   'e.ster': () => {

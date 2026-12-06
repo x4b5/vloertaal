@@ -73,19 +73,28 @@ export default {
     </g>
   ),
 
-  // "de maat": the measure, the size — a steel part with one bold blue dimension line over its
-  // whole length, arrow heads at both ends, between two marks at the ends of the part.
+  // "de maat": the measure — a steel tape measure laid along a steel part: the yellow case at the left,
+  // the tape with its marks running to the part's far end, where a red line marks the measure; the blue
+  // dimension line above gives the whole length.
   'w.maat': () => (
     <g>
-      <Ground cx={60} cy={102} rx={46} ry={4} />
-      <Shade color={PAL.slate} opacity={0.5} at={[108, 80, 26, 40]}>
-        <rect x="14" y="64" width="92" height="36" rx="4" fill={PAL.steel} />
+      <Ground cx={60} cy={104} rx={50} ry={4} />
+      <Shade color={PAL.slate} opacity={0.5} at={[108, 90, 20, 30]}>
+        <rect x="22" y="70" width="84" height="32" rx="2" fill={PAL.steel} />
       </Shade>
-      <circle cx="32" cy="82" r="6" fill={PAL.slate} />
-      <circle cx="88" cy="82" r="6" fill={PAL.slate} />
-      <Shine d="M20 70H52" width={3} opacity={0.5} />
-      <path d="M16 56V20M104 56V20" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
-      <Dim from={[20, 36]} to={[100, 36]} color={PAL.sky} width={7} head={15} />
+      <Shine d="M28 96H52" width={2.6} opacity={0.5} />
+      {/* The tape along the top of the part */}
+      <rect x="20" y="64" width="88" height="8" rx="1" fill={PAL.yellow} />
+      <path d="M30 64V68M40 64V70M50 64V68M60 64V70M70 64V68M80 64V70M90 64V68M100 64V70" stroke={PAL.ink} strokeWidth="1.4" />
+      <rect x="104" y="62" width="4" height="12" rx="1" fill={PAL.steelDark} />
+      {/* The case */}
+      <rect x="6" y="52" width="24" height="26" rx="3" fill={PAL.yellowShade} />
+      <rect x="6" y="52" width="22" height="24" rx="3" fill={PAL.yellow} />
+      <circle cx="17" cy="64" r="6" fill={PAL.slate} />
+      {/* The measure: a red mark and the dimension line */}
+      <path d="M106 58V80" stroke={PAL.red} strokeWidth="3" strokeLinecap="round" />
+      <path d="M22 48V30M106 48V30" stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
+      <Dim from={[24, 38]} to={[104, 38]} color={PAL.sky} width={6} head={12} />
     </g>
   ),
 
@@ -255,20 +264,27 @@ export default {
     </g>
   ),
 
-  // "afkoelen": to cool down — a metal bar that glows at one end and is grey at the other; the
-  // heat waves above it get smaller and fade, a blue arrow points down.
+  // "afkoelen": to cool down — a hot mug with the last thin wisps of steam, and beside it a thermometer
+  // whose column has gone down from the red top to the blue bottom, a blue arrow down beside it.
   'w.afkoelen': () => (
     <g>
-      <Ground cx={48} cy={102} rx={42} ry={4} />
-      <rect x="10" y="78" width="76" height="22" rx="5" fill={PAL.steel} />
-      <rect x="10" y="78" width="52" height="22" rx="5" fill={PAL.clayShade} />
-      <rect x="10" y="78" width="30" height="22" rx="5" fill={PAL.orange} />
-      <rect x="10" y="92" width="76" height="8" rx="4" fill="#000" opacity=".14" />
-      <Shine d="M16 84H32" color={PAL.yellowShine} width={3.4} opacity={0.85} />
-      <Wave x={22} y={68} h={44} color={PAL.orange} />
-      <Wave x={44} y={68} h={30} color={PAL.orangeLight} opacity={0.8} />
-      <Wave x={64} y={68} h={18} color={PAL.line} opacity={0.8} />
-      <Arrow from={[100, 26]} to={[100, 96]} color={PAL.sky} width={9} head={15} />
+      <Ground cx={40} cy={102} rx={30} ry={4} />
+      {/* The mug */}
+      <path d="M58 62H70Q80 62 80 74Q80 86 68 86" fill="none" stroke={PAL.mist} strokeWidth="6" />
+      <Shade color={PAL.paperShade} opacity={1} at={[64, 82, 10, 26]}>
+        <path d="M16 56H62L58 96Q57 101 52 101H26Q21 101 20 96Z" fill={PAL.paper} />
+      </Shade>
+      <path d="M16 56H62" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
+      <path d="M22 62H54" stroke={PAL.brown} strokeWidth="4" strokeLinecap="round" />
+      <Wave x={30} y={46} h={22} color={PAL.line} opacity={0.8} />
+      <Wave x={46} y={46} h={14} color={PAL.line} opacity={0.6} />
+      {/* The thermometer, the column low and blue */}
+      <rect x="84" y="12" width="12" height="76" rx="6" fill={PAL.paper} stroke={PAL.line} strokeWidth="2" />
+      <circle cx="90" cy="94" r="10" fill={PAL.sky} />
+      <rect x="87" y="60" width="6" height="30" rx="2" fill={PAL.sky} />
+      <rect x="87" y="18" width="6" height="14" rx="2" fill={PAL.redLight} />
+      <path d="M96 24H100M96 40H100M96 56H100M96 72H100" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+      <Arrow from={[108, 30]} to={[108, 82]} color={PAL.sky} width={6} head={11} />
     </g>
   ),
 

@@ -138,17 +138,6 @@ function NameCard({ x, y, w, h, band = PAL.red, rot = 0 }: { x: number; y: numbe
   );
 }
 
-/** A drawn capital letter (stroke paths, no font) centred on (x, y), about 12 tall. */
-function Letter({ ch, x, y, color = PAL.navy }: { ch: 'A' | 'B' | 'C'; x: number; y: number; color?: string }) {
-  const d = {
-    A: 'M-4.6 6L0 -6L4.6 6M-2.8 1.8H2.8',
-    B: 'M-3.6 6V-6H1Q4.2 -6 4.2 -3Q4.2 0 1 0H-3.6M1 0Q4.8 0 4.8 3Q4.8 6 1 6H-3.6',
-    C: 'M4.4 -3.8Q3 -6 0.4 -6Q-4.8 -6 -4.8 0Q-4.8 6 0.4 6Q3 6 4.4 3.8',
-  }[ch];
-  return <path d={d} transform={`translate(${x} ${y})`} fill="none" stroke={color} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />;
-}
-
-
 /** A thermometer, bulb at (x, y), leaning `rot` degrees, the red column high (fever). */
 function Thermometer({ x, y, rot = 18, len = 40 }: { x: number; y: number; rot?: number; len?: number }) {
   return (
@@ -226,32 +215,42 @@ export default {
     </g>
   ),
 
-  // "de achternaam": the last name, the family name — a family of three under one shared name card
+  // "de achternaam": the last name, the family name — a name card with two lines, a short grey one
+  // (the first name) and a long one marked in yellow (the last name), and from that long line a bracket
+  // over the whole family under it: the name they all share.
   'w.achternaam': () => (
     <g>
-      <NameCard x={26} y={10} w={68} h={28} band={PAL.sky} />
-      {/* A bracket from the card over all three of them */}
-      <path d="M20 54V47H100V54M60 47V41" fill="none" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
-      <Bust who="amina" x={34} y={124} scale={0.5} expr="pleased" bold />
-      <Bust who="bram" x={86} y={124} scale={0.5} expr="pleased" bold />
-      {/* Their child in front, between them */}
+      <rect x="18" y="9" width="84" height="34" rx="2" fill={PAL.paperShade} />
+      <rect x="18" y="6" width="84" height="34" rx="2" fill={PAL.white} />
+      <rect x="18" y="6" width="84" height="8" rx="2" fill={PAL.sky} />
+      <path d="M28 22H48" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
+      <rect x="52" y="27" width="44" height="9" rx="1.5" fill={PAL.yellowLight} />
+      <path d="M56 31.5H92" stroke={PAL.ink} strokeWidth="4.4" strokeLinecap="round" />
+      {/* A bracket from the last name over all three of them */}
+      <path d="M18 58V51H102V58M74 51V41" fill="none" stroke={PAL.yellowShade} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
+      <Bust who="amina" x={30} y={124} scale={0.5} expr="pleased" bold />
+      <Bust who="bram" x={90} y={124} scale={0.5} expr="pleased" bold />
       <ChildBust x={60} y={124} scale={0.42} skin={SKIN.henk} hair="short" tone="brown" expr="pleased" shirt={[PAL.orange, PAL.orangeShade]} />
     </g>
   ),
 
-  // "spellen": to spell — Bram says the letters one by one: A, B, C in tiles in his bubble
+  // "spellen": to spell — Bram says a word one letter at a time: in his bubble three separate letter
+  // blocks with a dot between each (no letters drawn: no text in pictures), and his finger up: one by one.
   'w.spellen': () => (
     <g>
-      <Bubble x={42} y={12} w={68} h={40} tail="left">
-        {[56, 76, 96].map((cx, i) => (
+      <Bubble x={40} y={10} w={72} h={40} tail="left">
+        {[54, 76, 98].map((cx) => (
           <g key={cx}>
-            <rect x={cx - 8} y={25} width="16" height="17" rx="3" fill={PAL.yellowShade} />
-            <rect x={cx - 8} y={23} width="16" height="17" rx="3" fill={PAL.yellowShine} />
-            <Letter ch={(['A', 'B', 'C'] as const)[i]} x={cx} y={31.5} />
+            <rect x={cx - 8} y={23} width="16" height="17" rx="1.5" fill={PAL.yellowShade} />
+            <rect x={cx - 8} y={20} width="16" height="17" rx="1.5" fill={PAL.yellow} />
+            <rect x={cx - 4.5} y={23.5} width="9" height="10" rx="1" fill={PAL.yellowShine} />
           </g>
         ))}
+        <circle cx="65" cy="30" r="2" fill={PAL.line} />
+        <circle cx="87" cy="30" r="2" fill={PAL.line} />
       </Bubble>
-      <Bust who="bram" x={37.4} y={124} scale={0.6} talk bold />
+      <Bust who="bram" x={36} y={124} scale={0.6} talk bold />
+      <Hand pose="point" x={78} y={112} rotate={-6} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={20} />
     </g>
   ),
 
@@ -335,23 +334,24 @@ export default {
     </g>
   ),
 
-  // "de taalles": the language class — a board with a picture (an apple) and its word next to it,
-  // Amina in class in front of it
+  // "de taalles": the language class — Amina, big, says the word for what is on the board: the board
+  // shows an apple and its word (two thick lines), and her speech bubble holds the same apple.
   'w.taalles': () => (
     <g>
-      <rect x="10" y="10" width="100" height="62" rx="5" fill={PAL.slate} />
-      <rect x="15" y="15" width="90" height="52" rx="3" fill={PAL.white} />
-      {/* The apple */}
-      <path d="M38 30Q36 23 41 20" fill="none" stroke={PAL.brown} strokeWidth="2.6" strokeLinecap="round" />
-      <ellipse cx="45" cy="23" rx="6" ry="3" fill={PAL.leaf} transform="rotate(-25 45 23)" />
-      <Shade color={PAL.redShade} opacity={1} at={[48, 44, 8, 16]}>
-        <circle cx="38" cy="42" r="13" fill={PAL.red} />
+      <rect x="46" y="8" width="66" height="50" rx="2" fill={PAL.slate} />
+      <rect x="50" y="12" width="58" height="42" rx="1" fill={PAL.white} />
+      <Shade color={PAL.redShade} opacity={1} at={[72, 38, 6, 12]}>
+        <circle cx="64" cy="34" r="10" fill={PAL.red} />
       </Shade>
-      <Shine d="M30 38Q31 33 35 32" opacity={0.6} width={3} />
-      {/* Its word: two thick lines */}
-      <path d="M60 36H94M60 50H82" stroke={PAL.navy} strokeWidth="5" strokeLinecap="round" />
-      <rect x="20" y="70" width="80" height="5" rx="2.5" fill={PAL.slateDark} />
-      <Bust who="amina" x={60} y={128} scale={0.5} expr="pleased" bold />
+      <path d="M64 25Q63 20 66 18" fill="none" stroke={PAL.brown} strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M80 28H102M80 40H96" stroke={PAL.navy} strokeWidth="4.4" strokeLinecap="round" />
+      <Bust who="amina" x={40} y={126} scale={0.66} expr="pleased" talk />
+      <Bubble x={68} y={66} w={40} h={30} tail="left">
+        <Shade color={PAL.redShade} opacity={1} at={[94, 84, 5, 10]}>
+          <circle cx="88" cy="81" r="8" fill={PAL.red} />
+        </Shade>
+        <path d="M88 73Q87 69 90 67" fill="none" stroke={PAL.brown} strokeWidth="2" strokeLinecap="round" />
+      </Bubble>
     </g>
   ),
 
@@ -741,32 +741,35 @@ export default {
     </g>
   ),
 
-  // "sorteren": to sort — Jada puts the red tomatoes in one crate and the green ones in the other.
-  // On the intro card (docs/tekenstijl.md "Beweging", second round, 5 November 2026) the two
-  // tomatoes go out from her hands, the red one to the left and the green one to the right, and
-  // the arrows come when they are there.
+  // "sorteren": to sort — two hands (Amina's green sleeves) come down from above, the left one puts a red
+  // tomato into the crate of red ones, the right one a green tomato into the crate of green ones; two
+  // small arrows into the crates.
+  // On the intro card (docs/tekenstijl.md "Beweging", second round) the two hands with their tomatoes
+  // go out from the middle, the red one to the left and the green one to the right, and the arrows come
+  // when they are there.
   'w.sorteren': () => (
     <g>
-      <Bust who="jada" x={60} y={84} scale={0.5} expr="thinking" bold />
-      <Crate x={10} y={80} w={40} h={24} color={PAL.blue} shade={PAL.blueShade}>
-        <Tomato x={20} y={76} r={6} />
-        <Tomato x={32} y={76} r={6} />
-        <Tomato x={44} y={76} r={6} />
+      <Crate x={6} y={80} w={44} h={26} color={PAL.blue} shade={PAL.blueShade}>
+        <Tomato x={16} y={76} r={6.5} />
+        <Tomato x={29} y={76} r={6.5} />
+        <Tomato x={42} y={76} r={6.5} />
       </Crate>
-      <Crate x={66} y={80} w={40} h={24} color={PAL.blue} shade={PAL.blueShade}>
-        <Tomato x={76} y={76} r={6} ripe={false} />
-        <Tomato x={88} y={76} r={6} ripe={false} />
-        <Tomato x={100} y={76} r={6} ripe={false} />
+      <Crate x={64} y={80} w={44} h={26} color={PAL.blue} shade={PAL.blueShade}>
+        <Tomato x={74} y={76} r={6.5} ripe={false} />
+        <Tomato x={87} y={76} r={6.5} ripe={false} />
+        <Tomato x={100} y={76} r={6.5} ripe={false} />
       </Crate>
       <Move kind="show">
-        <CurveArrow from={[44, 56]} to={[28, 66]} bend={8} color={PAL.sky} width={5} head={9} />
-        <CurveArrow from={[76, 56]} to={[92, 66]} bend={-8} color={PAL.sky} width={5} head={9} />
+        <path d="M14 52V62M100 52V62" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" />
+        <path d="M10 59L14 64L18 59M96 59L100 64L104 59" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
       </Move>
-      <Move kind="from" dx={30} dy={14}>
-        <Tomato x={20} y={48} r={7} />
+      <Move kind="from" dx={20} dy={4}>
+        <Tomato x={30} y={52} r={8} />
+        <Hand pose="hold" x={32} y={26} rotate={172} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
       </Move>
-      <Move kind="from" dx={-30} dy={14}>
-        <Tomato x={100} y={48} r={7} ripe={false} />
+      <Move kind="from" dx={-20} dy={4}>
+        <Tomato x={86} y={52} r={8} ripe={false} />
+        <Hand pose="hold" x={84} y={26} rotate={-172} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} mirror />
       </Move>
     </g>
   ),

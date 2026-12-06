@@ -5208,7 +5208,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "sin querer (no a propósito)", // nieuw, nalezen
     's.happened.1': "¿Qué ha pasado?", // nieuw, nalezen
     's.happened.2': "La máquina se ha parado.", // nieuw, nalezen
-    's.happened.3': "He roto un vaso sin querer.", // nieuw, nalezen
+    's.happened.3': "He roto un botón sin querer.", // nieuw, nalezen
     'c.happened.q': "¿Quién lo ha visto?", // nieuw, nalezen
     'c.happened.a': "Yo. Lo he avisado enseguida.", // nieuw, nalezen
     'l.yesterday': "Ayer", // nieuw, nalezen
@@ -5220,7 +5220,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "enviado (de sturen: enviar)", // nieuw, nalezen
     's.yesterday.1': { m: "Ayer estuve enfermo.", f: "Ayer estuve enferma.", x: "Ayer no me encontraba bien." }, // nieuw, nalezen
     's.yesterday.2': "He ido al médico.", // nieuw, nalezen
-    's.yesterday.3': "Envié un correo hace dos días.", // nieuw, nalezen
+    's.yesterday.3': "Envié una foto hace dos días.", // nieuw, nalezen
     'c.yesterday.q': "¿Dónde estuviste ayer?", // nieuw, nalezen
     'c.yesterday.a': { m: "Estuve enfermo. Llamé a las siete.", f: "Estuve enferma. Llamé a las siete.", x: "No me encontraba bien. Llamé a las siete." }, // nieuw, nalezen
     'l.howwasit': "¿Cómo ha ido?", // nieuw, nalezen
@@ -5278,9 +5278,9 @@ const t: CultureTranslation = {
     'w.wekker': "el despertador", // nieuw, nalezen
     's.because.1': "Llego tarde, porque tengo una rueda pinchada.", // nieuw, nalezen
     's.because.2': { m: "Me he quedado dormido, porque mi despertador no sonó.", f: "Me he quedado dormida, porque mi despertador no sonó.", x: "Se me han pegado las sábanas, porque mi despertador no sonó." }, // nieuw, nalezen
-    's.because.3': "El autobús no pasa, porque hay huelga.", // nieuw, nalezen
+    's.because.3': { m: "No vengo, porque estoy enfermo.", f: "No vengo, porque estoy enferma.", x: "No vengo, porque no me encuentro bien." }, // nieuw, nalezen
     'c.because.q': "¿Por qué llamas?", // nieuw, nalezen
-    'c.because.a': "Llegaré un poco más tarde, porque hay un atasco.", // nieuw, nalezen
+    'c.because.a': "Llego tarde, porque hay huelga.", // nieuw, nalezen
     'l.safereason': "Una norma tiene un motivo", // nieuw, nalezen
     'w.omdat': "porque (el verbo va al final)", // nieuw, nalezen
     'w.beschermen': "proteger", // nieuw, nalezen
@@ -5288,11 +5288,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "resbalar", // nieuw, nalezen
     'w.veiligheid': "la seguridad", // nieuw, nalezen
     'w.nat': "mojado", // nieuw, nalezen
-    's.safereason.1': "Llevo guantes, porque el cuchillo está afilado.", // nieuw, nalezen
+    's.safereason.1': "Llevo guantes, porque es peligroso.", // nieuw, nalezen
     's.safereason.2': "Camino despacio, porque el suelo está mojado.", // nieuw, nalezen
     's.safereason.3': "Levantamos la caja entre dos, porque pesa mucho.", // nieuw, nalezen
-    'c.safereason.q': "¿Por qué pones ese cono?", // nieuw, nalezen
-    'c.safereason.a': "Porque el suelo está mojado. Así nadie resbala.", // nieuw, nalezen
+    'c.safereason.q': "¿Por qué está cerrada la puerta?", // nieuw, nalezen
+    'c.safereason.a': "Porque el suelo está mojado. Así no resbalas.", // nieuw, nalezen
     'l.thatswhy': "Por eso", // nieuw, nalezen
     'w.daarom': "por eso, así que", // nieuw, nalezen
     'w.afzetten': "acordonar (poner cinta o una valla alrededor de un sitio)", // nieuw, nalezen
@@ -5300,11 +5300,11 @@ const t: CultureTranslation = {
     'w.omlopen': "dar la vuelta (ir por otro camino)", // nieuw, nalezen
     'w.voorlopig': "por ahora (hasta que cambie)", // nieuw, nalezen
     'w.gevolg': "el resultado, la consecuencia", // nieuw, nalezen
-    's.thatswhy.1': "Hay cristales en el suelo. Por eso los barro enseguida.", // nieuw, nalezen
-    's.thatswhy.2': "La máquina pierde aceite. Por eso la apago.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Estoy muy cansado. Por eso pido una pequeña pausa.", f: "Estoy muy cansada. Por eso pido una pequeña pausa.", x: "Tengo mucho cansancio. Por eso pido una pequeña pausa." }, // nieuw, nalezen
+    's.thatswhy.1': "Hay basura en el suelo. Por eso la barro enseguida.", // nieuw, nalezen
+    's.thatswhy.2': "La máquina está estropeada. Por eso la apago.", // nieuw, nalezen
+    's.thatswhy.3': "Me duele la espalda. Por eso pido una pausa.", // nieuw, nalezen
     'c.thatswhy.q': "¿Por qué está cerrado el pasillo?", // nieuw, nalezen
-    'c.thatswhy.a': "Hay aceite en el suelo. Por eso tienes que dar la vuelta.", // nieuw, nalezen
+    'c.thatswhy.a': "Hay agua en el suelo. Por eso tienes que dar la vuelta.", // nieuw, nalezen
     'l.askwhy': "¿Puedo preguntar por qué?", // nieuw, nalezen
     'w.zodat': "para que (el verbo va al final)", // nieuw, nalezen
     'w.bedoeling': "la idea, el objetivo (lo que alguien quiere que pase)", // nieuw, nalezen
@@ -5313,7 +5313,7 @@ const t: CultureTranslation = {
     'w.nut': "la utilidad, el sentido (para qué sirve algo)", // nieuw, nalezen
     'w.voorstel': "la propuesta (una idea que das)", // nieuw, nalezen
     's.askwhy.1': "¿Puedo preguntar por qué?", // nieuw, nalezen
-    's.askwhy.2': "¿Cuál es la idea de esta norma?", // nieuw, nalezen
+    's.askwhy.2': "¿Cuál es la idea de este formulario?", // nieuw, nalezen
     's.askwhy.3': "Ahora lo entiendo. Tiene sentido.", // nieuw, nalezen
     'c.askwhy.q': "¿Por qué llevamos chaleco aquí?", // nieuw, nalezen
     'c.askwhy.a': "Para que el conductor nos vea bien.", // nieuw, nalezen

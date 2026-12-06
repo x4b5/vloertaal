@@ -226,7 +226,7 @@ const lang: HelpLanguageSource = {
     switchTitle: 'Перейти до Werkregels?', // nieuw, nalezen // nagelezen AI 28 nov
     switchDutch: 'Усе буде нідерландською. Мова підказок вимкнеться.', // nieuw, nalezen // nagelezen AI 28 nov
     switchReview: 'Поки не повернешся, ти повторюєш правила, а не слова.', // nieuw, nalezen // nagelezen AI 28 nov
-    switchKept: 'Твій поступ збережеться. Повернутися можна тут.', // nieuw, nalezen // nagelezen AI 28 nov
+    switchKept: 'Твій прогрес збережеться. Повернутися можна тут.', // nieuw, nalezen // nagelezen AI 28 nov
     switchGo: 'Так, до Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'За розділами',
     inOrder: 'По порядку',
@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Звучить так само',
     sayAgain: 'Скажи ще раз',
     hearMine: 'Послухай себе', // nieuw, nalezen // nagelezen AI 28 nov
+    speakCheckWords: { m: 'Ти сказав усі слова?', f: 'Ти сказала всі слова?', x: 'Усі слова сказано?' }, // nieuw, nalezen
+    speakCheckColleague: 'Чи зрозуміли б тебе колеги?', // nieuw, nalezen
     thenNow: 'Тоді й зараз', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Твоя перша спроба: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Скажи разом", // nieuw, nalezen // nagelezen AI 28 nov
@@ -403,8 +405,8 @@ const lang: HelpLanguageSource = {
     toetsDurfAgain: 'За кілька тижнів ми запитаємо ще раз.', // nieuw, nalezen // nagelezen AI 28 nov
     tempo: 'Темп', // nieuw, nalezen // nagelezen AI 28 nov
     tempoCalm: 'Спокійно', // nieuw, nalezen // nagelezen AI 28 nov
-    tempoNormal: 'Звичайно', // nieuw, nalezen // nagelezen AI 28 nov
-    tempoHint: 'Спокійно — повільно і чітко. Звичайно — як говорять колеги. Вибирай «Звичайно», якщо вже багато розумієш.', // nieuw, nalezen // nagelezen AI 28 nov
+    tempoNormal: 'Нормально', // nieuw, nalezen // nagelezen AI 28 nov
+    tempoHint: 'Спокійно — повільно і чітко. Нормально — як говорять колеги. Вибирай «Нормально», якщо вже багато розумієш.', // nieuw, nalezen // nagelezen AI 28 nov
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: 'Покажи, як справи', // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: 'Ця картка показує твій прогрес. Покажи її вчителю, коучу або керівнику. Вирішуєш ти.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -571,6 +573,11 @@ const lang: HelpLanguageSource = {
     cueBack: 'ззаду', // nieuw, nalezen
     cueShort: 'коротко', // nieuw, nalezen
     cueLong: 'довго', // nieuw, nalezen
+    // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
+    readEasyTitle: "Ти легко читаєш своєю мовою?", // nieuw, nalezen
+    readEasyHint: "Якщо ні, ти більше чутимеш своєю мовою.", // nieuw, nalezen
+    readEasyYes: "Так, читаю легко", // nieuw, nalezen
+    readEasyNo: "Ні, читай мені вголос", // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -918,6 +925,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "У морозильній камері я ношу термоодяг.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': "Можеш ненадовго сісти за кермо річтрака?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Ні, мені не можна. Мене цього не навчали.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "Основи", // nieuw, nalezen
+    'l.pronouns': "я, ти, ми, вони", // nieuw, nalezen
+    'w.ik': "я", // nieuw, nalezen
+    'w.jij': "ти (також: je)", // nieuw, nalezen
+    'w.wij': "ми (також: we)", // nieuw, nalezen
+    'w.ze': "вони (також: вона)", // nieuw, nalezen
+    's.pronouns.1': "Я Сара. А ти хто?", // nieuw, nalezen
+    's.pronouns.2': "Ми колеги.", // nieuw, nalezen
+    's.pronouns.3': "Вони мені допомагають.", // nieuw, nalezen
+    'c.pronouns.q': "Вони нові?", // nieuw, nalezen
+    'c.pronouns.a': "Так. Ми їм допомагаємо.", // nieuw, nalezen
+    'l.haveandbe': "Я є, я маю", // nieuw, nalezen
+    'w.ikben': "я є (від zijn: бути)", // nieuw, nalezen
+    'w.ikheb': "я маю (від hebben: мати)", // nieuw, nalezen
+    'w.niet': "не", // nieuw, nalezen
+    'w.geen': "жодного, немає (перед річчю: geen tijd = немає часу)", // nieuw, nalezen
+    's.haveandbe.1': "У мене немає часу.", // nieuw, nalezen
+    's.haveandbe.2': "Я не начальник.", // nieuw, nalezen
+    's.haveandbe.3': "Я тут недавно. У мене ще немає buddy.", // nieuw, nalezen
+    'c.haveandbe.q': "Маєш хвилинку?", // nieuw, nalezen
+    'c.haveandbe.a': "Ні, вибач. Не зараз.", // nieuw, nalezen
+    'l.onetofour': "Від одного до чотирьох", // nieuw, nalezen
+    'w.een': "один (1)", // nieuw, nalezen
+    'w.twee': "два (2)", // nieuw, nalezen
+    'w.drie': "три (3)", // nieuw, nalezen
+    'w.vier': "чотири (4)", // nieuw, nalezen
+    's.onetofour.1': "У мене двоє колег.", // nieuw, nalezen
+    's.onetofour.2': "У нас один начальник.", // nieuw, nalezen
+    's.onetofour.3': "Один, два, три, чотири: правильно.", // nieuw, nalezen
+    'c.onetofour.q': "Вас троє?", // nieuw, nalezen
+    'c.onetofour.a': "Ні, нас четверо.", // nieuw, nalezen
+    'l.mustcan': "Я мушу, я можу", // nieuw, nalezen
+    'w.ikmoet': "я мушу (від moeten: мусити)", // nieuw, nalezen
+    'w.ikkan': "я можу, я вмію (від kunnen)", // nieuw, nalezen
+    'w.ikwil': "я хочу (від willen: хотіти)", // nieuw, nalezen
+    'w.ikmag': "мені можна (від mogen: мати дозвіл)", // nieuw, nalezen
+    's.mustcan.1': "Мені треба в туалет.", // nieuw, nalezen
+    's.mustcan.2': "Я не можу це знайти.", // nieuw, nalezen
+    's.mustcan.3': "Я хочу допомогти. Можна?", // nieuw, nalezen
+    'c.mustcan.q': "Ти можеш мені допомогти?", // nieuw, nalezen
+    'c.mustcan.a': "Так, можу. Що мені робити?", // nieuw, nalezen
+    'l.fivetoeight': "Від пʼяти до восьми", // nieuw, nalezen
+    'w.vijf': "пʼять (5)", // nieuw, nalezen
+    'w.zes': "шість (6)", // nieuw, nalezen
+    'w.zeven': "сім (7)", // nieuw, nalezen
+    'w.acht': "вісім (8)", // nieuw, nalezen
+    's.fivetoeight.1': "Я починаю о сьомій.", // nieuw, nalezen
+    's.fivetoeight.2': "Шість і два буде вісім.", // nieuw, nalezen
+    's.fivetoeight.3': "Ще пʼять разів.", // nieuw, nalezen
+    'c.fivetoeight.q': "Скільки колег сьогодні на роботі?", // nieuw, nalezen
+    'c.fivetoeight.a': "Вісім: сім колег і я.", // nieuw, nalezen
+    'l.ninetotwelve': "Від девʼяти до дванадцяти", // nieuw, nalezen
+    'w.negen': "девʼять (9)", // nieuw, nalezen
+    'w.tien': "десять (10)", // nieuw, nalezen
+    'w.elf': "одинадцять (11)", // nieuw, nalezen
+    'w.twaalf': "дванадцять (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "О дванадцятій я тут.", // nieuw, nalezen
+    's.ninetotwelve.2': "Одинадцять чи дванадцять? Ще раз, будь ласка.", // nieuw, nalezen
+    's.ninetotwelve.3': "Нас десятеро.", // nieuw, nalezen
+    'c.ninetotwelve.q': "Ти починаєш о десятій?", // nieuw, nalezen
+    'c.ninetotwelve.a': "Ні, о девʼятій.", // nieuw, nalezen
+    'l.fourteen': "Від чотирнадцяти до вісімнадцяти", // nieuw, nalezen
+    'w.veertien': "чотирнадцять (14)", // nieuw, nalezen
+    'w.vijftien': "пʼятнадцять (15)", // nieuw, nalezen
+    'w.zestien': "шістнадцять (16)", // nieuw, nalezen
+    'w.achttien': "вісімнадцять (18)", // nieuw, nalezen
+    's.fourteen.1': "Я працюю пʼятнадцять годин.", // nieuw, nalezen
+    's.fourteen.2': "Ні, не шістнадцять: чотирнадцять.", // nieuw, nalezen
+    's.fourteen.3': "Нас шістнадцять колег.", // nieuw, nalezen
+    'c.fourteen.q': "Скільки тобі років?", // nieuw, nalezen
+    'c.fourteen.a': "Мені вісімнадцять.", // nieuw, nalezen
+    'l.twenty': "Двадцять, багато, більше", // nieuw, nalezen
+    'w.negentien': "девʼятнадцять (19)", // nieuw, nalezen
+    'w.twintig': "двадцять (20)", // nieuw, nalezen
+    'w.veel': "багато", // nieuw, nalezen
+    'w.meerdan': "більше ніж", // nieuw, nalezen
+    's.twenty.1': "Двадцять — це більше ніж десять.", // nieuw, nalezen
+    's.twenty.2': "У мене багато запитань.", // nieuw, nalezen
+    's.twenty.3': "Мені девʼятнадцять, а не двадцять.", // nieuw, nalezen
+    'c.twenty.q': "Це багато роботи?", // nieuw, nalezen
+    'c.twenty.a': "Так, багато. Але це не важко.", // nieuw, nalezen
   },
 };
 

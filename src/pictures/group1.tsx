@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
-import { Bubble, Cross, CurveArrow, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { Bubble, Cross, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 
@@ -23,20 +23,6 @@ function Sun({ cx = 60, cy = 60, r = 16 }: { cx?: number; cy?: number; r?: numbe
   );
 }
 
-/** A yellow crescent moon around (x, y). */
-function Moon({ x, y, r = 20 }: { x: number; y: number; r?: number }) {
-  const d =
-    `M${x + r * 0.15} ${y - r}A${r} ${r} 0 1 0 ${x + r * 0.95} ${y + r * 0.35}` +
-    `A${r * 0.82} ${r * 0.82} 0 0 1 ${x + r * 0.15} ${y - r}Z`;
-  return (
-    <g>
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[x + r * 0.5, y + r * 1.1, r * 0.9, r * 0.5]}>
-        <path d={d} fill={PAL.yellow} />
-      </Shade>
-      <Shine d={`M${x - r * 0.72} ${y + r * 0.1}A${r * 0.74} ${r * 0.74} 0 0 1 ${x - r * 0.3} ${y - r * 0.6}`} color={PAL.yellowShine} width={Math.max(3, r * 0.2)} opacity={0.9} />
-    </g>
-  );
-}
 
 export default {
   // "hallo": Bram smiles and waves. On the intro card his hand waves to and fro around the wrist,
@@ -64,31 +50,33 @@ export default {
     </g>
   ),
 
-  // "dank je wel": Bram hands Jada a hot coffee; she takes it with a big smile and a hand on her heart.
+  // "dank je wel": Jada says thank you — she is the subject, big: a warm smile, her head a little bowed,
+  // her hand on her heart. What she was given is small at the side: a hot coffee held out to her by
+  // Bram's hand from the bottom right edge.
   // On the intro card: the steam comes up from behind the cup and dissolves as it rises, two wisps
   // one after the other, so it keeps steaming (the owner, 30 November 2026: "de damp moet oplossen").
-  // Round 7 (5 December 2026): one clear handover — Bram's arm comes in from the bottom right edge
-  // (his blue sleeve runs off the card) and holds the cup out to her, no longer a loose hand.
+  // Round 8 (5 December 2026): Jada bigger and the cup half the size, so it no longer reads as "de koffie".
   'w.dankjewel': () => (
     <g>
-      <Bust who="jada" x={36} y={120} scale={0.66} expr="joy" squint />
+      <Bust who="jada" x={46} y={124} scale={0.8} expr="joy" squint tilt={-5} />
       {/* Jada's hand on her heart */}
-      <Hand pose="side" x={30} y={117} rotate={52} scale={0.54} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
-      {/* The coffee, held out by Bram's hand */}
-      <Move kind="rise" dy={12}>
-        <path d="M80 40Q76 34 80 28Q84 22 80 16" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
-      </Move>
-      <Move kind="rise" dy={12} late>
-        <path d="M92 40Q88 34 92 28Q96 22 92 18" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
-      </Move>
-      <path d="M74 58Q66 58 66 66Q66 74 74 74" fill="none" stroke={PAL.skyShade} strokeWidth="5" strokeLinecap="round" />
-      <Shade color={PAL.skyShade} opacity={1} at={[102, 66, 9, 30]}>
-        <path d="M72 46H100L97 84Q96 88 92 88H80Q76 88 75 84Z" fill={PAL.sky} />
-      </Shade>
-      <ellipse cx="86" cy="47" rx="13" ry="3" fill={PAL.brown} />
-      <Shine d="M77 54V72" width={3.5} opacity={0.6} />
-      {/* Bram's fingers round the cup (the hold pose), his arm from the bottom right edge */}
-      <Hand pose="hold" x={95} y={96} rotate={-24} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} mirror />
+      <Hand pose="side" x={36} y={124} rotate={52} scale={0.64} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      {/* The coffee, small, held out by Bram's hand */}
+      <g transform="translate(96 62) scale(0.56) translate(-86 -66)">
+        <Move kind="rise" dy={12}>
+          <path d="M80 40Q76 34 80 28Q84 22 80 16" fill="none" stroke={PAL.mist} strokeWidth="4.6" strokeLinecap="round" />
+        </Move>
+        <Move kind="rise" dy={12} late>
+          <path d="M92 40Q88 34 92 28Q96 22 92 18" fill="none" stroke={PAL.mist} strokeWidth="4.6" strokeLinecap="round" />
+        </Move>
+        <path d="M74 58Q66 58 66 66Q66 74 74 74" fill="none" stroke={PAL.skyShade} strokeWidth="5" strokeLinecap="round" />
+        <Shade color={PAL.skyShade} opacity={1} at={[102, 66, 9, 30]}>
+          <path d="M72 46H100L97 84Q96 88 92 88H80Q76 88 75 84Z" fill={PAL.sky} />
+        </Shade>
+        <ellipse cx="86" cy="47" rx="13" ry="3" fill={PAL.brown} />
+        {/* Bram's fingers round the cup (the hold pose), his arm from the bottom right edge */}
+        <Hand pose="hold" x={95} y={96} rotate={-24} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={80} mirror />
+      </g>
     </g>
   ),
 
@@ -113,18 +101,21 @@ export default {
     </g>
   ),
 
-  // "tot morgen": a hand waves goodbye; the moon goes over to the next day's sun. On the intro
-  // card the hand waves to and fro around the wrist (the owner, 30 November 2026).
+  // "tot morgen": see you tomorrow — Bram, at the end of his day, waves goodbye; beside him a small
+  // calendar page with tomorrow's day marked by a sun: he comes back tomorrow. On the intro card the
+  // hand waves to and fro around the wrist (the owner, 30 November 2026).
   'w.totmorgen': () => (
     <g>
-      <Moon x={76} y={26} r={13} />
-      <CurveArrow from={[94, 22]} to={[102, 64]} bend={12} color={PAL.sky} width={6.5} head={11} />
-      <Sun cx={86} cy={88} r={11} />
-      <Move kind="wave" turn={18} at={[38, 110]}>
-        <Hand pose="open" x={38} y={116} rotate={-12} scale={1.08} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} />
+      <Bust who="bram" x={44} y={124} scale={0.72} expr="pleased" />
+      <Move kind="wave" turn={18} at={[88, 104]}>
+        <Hand pose="open" x={88} y={104} rotate={12} scale={0.66} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       </Move>
-      <Motion x={22} y={36} dir={-130} spread={70} len={8} gap={10} color={PAL.sky} width={3.8} />
-      <Motion x={60} y={30} dir={-40} spread={60} n={2} len={8} gap={10} color={PAL.sky} width={3.8} />
+      {/* Tomorrow on the calendar: a small page, the next day's square with a sun */}
+      <rect x="80" y="12" width="30" height="30" rx="2" fill={PAL.paperShade} transform="translate(0 2.5)" />
+      <rect x="80" y="12" width="30" height="30" rx="2" fill={PAL.white} />
+      <path d="M80 14A2 2 0 0 1 82 12H108A2 2 0 0 1 110 14V19H80Z" fill={PAL.red} />
+      <path d="M95 22.4V24.6M95 37.4V39.6M86.4 31H88.6M101.4 31H103.6M88.9 24.9L90.5 26.5M99.5 35.5L101.1 37.1M88.9 37.1L90.5 35.5M99.5 26.5L101.1 24.9" stroke={PAL.orangeLight} strokeWidth="2" strokeLinecap="round" />
+      <circle cx="95" cy="31" r="4.8" fill={PAL.yellow} />
     </g>
   ),
 

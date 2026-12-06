@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine, r1 } from '../kit';
+import { Ground, Hand, Move, PAL, SKIN, Shine, r1 } from '../kit';
 
 /** The depth axis of the slanted view (as group55): one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -35,8 +35,8 @@ const blob = (uv: P[]) => {
 };
 
 export default {
-  // "de poetsdoek": the cleaning rag — a red shop rag, gathered to a crumpled tuft, its corners spread on
-  // a flat steel plate, its hem soaked black: the left half wiped clean and shiny, the right still oily.
+  // "de poetsdoek": the cleaning rag — a hand, flat on a crumpled red shop rag, wipes an oily steel machine
+  // plate: the left half behind it wiped clean and shiny, the right half still black with oil.
   'w.poetsdoek': () => {
     const { x, y, w, d, t } = PLATE;
     const ox = d * DX;
@@ -60,22 +60,13 @@ export default {
           <Shine d={line(top(0.1, 0.8), top(0.34, 0.8))} width={3.4} opacity={0.9} />
           <Shine d={line(top(0.04, 0.5), top(0.16, 0.5))} width={3.4} opacity={0.9} />
         </Move>
-        {/* The rag: a red cloth gathered up in the middle, its corners spread on the steel */}
+        {/* The rag, crumpled under the flat hand, the hand wiping with it */}
         <Move kind="from" dx={-26}>
-          <path d="M50 40Q66 56 84 76Q86 70 90 66Q70 54 50 40Z" fill={RED_DEEP} />
-          <path d="M50 40Q36 60 16 84Q26 83 30 89Q33 93 36 96Q42 70 50 40Z" fill={RED_TOP} />
-          <path d="M50 40Q42 70 36 96Q46 90 54 93Q62 96 70 94Q60 66 50 40Z" fill={PAL.red} />
-          <path d="M50 40Q60 66 70 94Q74 85 84 76Q66 58 50 40Z" fill={PAL.redShade} />
-          {/* The gathered top: a crumpled tuft */}
-          <path d="M41 50Q36 42 43 39Q43 31 51 33Q57 28 60 36Q67 39 62 47Q57 53 50 51Q45 54 41 50Z" fill={PAL.red} />
-          <path d="M60 36Q67 39 62 47Q57 53 50 51Q56 46 60 36Z" fill={PAL.redShade} />
-          <path d="M43 45Q42 40 46 39M47 36Q49 33 53 34" fill="none" stroke={RED_TOP} strokeWidth="3" strokeLinecap="round" />
-          {/* Folds running down from the top */}
-          <path d="M46 56Q38 70 28 82M52 56Q52 72 50 88M58 58Q66 72 74 82" fill="none" stroke={PAL.redShade} strokeWidth="2.4" strokeLinecap="round" />
-          {/* Oil soaked into the cloth where it wipes */}
-          <path d="M44 91Q54 88 62 92Q68 90 72 88Q76 82 82 78L84 76Q74 85 70 94Q62 96 54 93Q46 90 36 96Q40 92 44 91Z" fill={PAL.slateDark} />
-          <path d="M53 70Q58 63 64 68Q70 70 68 77Q63 82 57 79Q51 76 53 70Z" fill={PAL.slate} />
-          <path d="M30 76Q35 73 38 77Q35 81 31 80Z" fill={PAL.slate} />
+          <path d={blob([[0.2, 0.12], [0.42, 0.06], [0.62, 0.14], [0.64, 0.46], [0.6, 0.8], [0.4, 0.86], [0.24, 0.8], [0.18, 0.46]])} fill={PAL.redShade} transform="translate(0 2.4)" />
+          <path d={blob([[0.2, 0.12], [0.42, 0.06], [0.62, 0.14], [0.64, 0.46], [0.6, 0.8], [0.4, 0.86], [0.24, 0.8], [0.18, 0.46]])} fill={PAL.red} />
+          <path d={`${line(top(0.26, 0.3), top(0.5, 0.22))}${line(top(0.3, 0.62), top(0.56, 0.6))}`} stroke={RED_TOP} strokeWidth="2.4" strokeLinecap="round" />
+          <path d={`${line(top(0.24, 0.5), top(0.44, 0.44))}`} stroke={RED_DEEP} strokeWidth="2" strokeLinecap="round" />
+          <Hand pose="side" x={30} y={84} rotate={74} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
         </Move>
       </g>
     );

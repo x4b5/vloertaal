@@ -10,7 +10,7 @@ export interface SkeletonUnit {
   lessons: { id: string; title: string; titleId?: string }[];
 }
 
-/** doUnit, toolsUnit and dataUnit (the first three), then workUnits, in course order. */
+/** doUnit, toolsUnit and dataUnit (the first three), then workUnits, in course order (its first two, u.past and u.reason, come right after "Samenwerken": src/content/curriculum.ts). */
 export const workSkeleton: SkeletonUnit[] = [
   { id: "u.do", title: "Instructions", titleNl: "Instructies", emoji: "👉", color: "#b45309", lessons: [
       { id: "l.putdown", title: "Put it there" },
@@ -29,6 +29,18 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.details", title: "Your details" },
       { id: "l.dates", title: "Days and dates" },
       { id: "l.forms", title: "Filling in a form" },
+  ] },
+  { id: "u.past", title: "What happened?", titleNl: "Wat is er gebeurd?", emoji: "⏪", color: "#6b5b95", lessons: [
+      { id: "l.donetoday", title: "Done! What did you do?" },
+      { id: "l.happened", title: "Something has happened" },
+      { id: "l.yesterday", title: "Yesterday" },
+      { id: "l.howwasit", title: "How did it go?" },
+  ] },
+  { id: "u.reason", title: "Why? Giving a reason", titleNl: "Waarom? Een reden geven", emoji: "💡", color: "#3d7a6e", lessons: [
+      { id: "l.because", title: "Late? Say why" },
+      { id: "l.safereason", title: "A rule has a reason" },
+      { id: "l.thatswhy", title: "That is why" },
+      { id: "l.askwhy", title: "May I ask why?" },
   ] },
   { id: "u.apply", title: "Applying for a job", titleNl: "Solliciteren", emoji: "📨", color: "#4a6fa5", lessons: [
       { id: "l.cv", title: "Your CV and letter" },
@@ -396,18 +408,6 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.heatdust", title: "Heat, steam and dust" },
       { id: "l.kiln", title: "Kiln, glass and ceramics" },
       { id: "l.mixlab", title: "The mixing hall and the lab" },
-  ] },
-  { id: "u.past", title: "What happened?", titleNl: "Wat is er gebeurd?", emoji: "⏪", color: "#6b5b95", lessons: [
-      { id: "l.donetoday", title: "Done! What did you do?" },
-      { id: "l.happened", title: "Something has happened" },
-      { id: "l.yesterday", title: "Yesterday" },
-      { id: "l.howwasit", title: "How did it go?" },
-  ] },
-  { id: "u.reason", title: "Why? Giving a reason", titleNl: "Waarom? Een reden geven", emoji: "💡", color: "#3d7a6e", lessons: [
-      { id: "l.because", title: "Late? Say why" },
-      { id: "l.safereason", title: "A rule has a reason" },
-      { id: "l.thatswhy", title: "That is why" },
-      { id: "l.askwhy", title: "May I ask why?" },
   ] },
   { id: "u.customers", title: "Helping customers", titleNl: "Klanten helpen", emoji: "🛎️", color: "#8a5a2b", lessons: [
       { id: "l.greetvisitor", title: "A visitor asks you something" },

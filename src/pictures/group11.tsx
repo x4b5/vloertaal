@@ -1,6 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Arrow, Bubble, Clock, CurveArrow, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
-import { HardHat, Vest } from './gear';
+import { Arrow, Bubble, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { HardHat } from './gear';
 import { Bust } from './bust';
 
 /** Word pictures, group 11 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -622,35 +622,31 @@ export default {
     </g>
   ),
 
-  // "pesten": to bully — three laugh at one and point; she stands apart, sad.
+  // "pesten": to bully — two laugh at one and point at her: Bram and Henk (big, in front on the left)
+  // grin, Bram's finger aimed at Jada; she stands apart on the right, turned away, sad, a tear.
   'w.pesten': () => (
     <g>
-      <Bust who="bram" x={26} y={98} scale={0.37} expr="joy" squint />
-      <Bust who="henk" x={46} y={98} scale={0.38} expr="joy" squint />
-      <Bust who="amina" x={30} y={124} scale={0.4} expr="joy" squint />
-      {/* Her index finger points at Jada (5 December 2026, pose "press") */}
-      <Hand pose="press" x={56} y={104} rotate={68} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      <Bust who="jada" x={89.5} y={122} scale={0.46} expr="disappointed" flip />
-      <path d="M86 70Q90 77 90 79A4 4 0 0 1 82 79Q82 77 86 70Z" fill={PAL.ice} />
+      <Bust who="henk" x={22} y={104} scale={0.42} expr="joy" squint />
+      <Bust who="bram" x={36} y={126} scale={0.5} expr="joy" squint />
+      {/* His index finger points at Jada (pose "press") */}
+      <Hand pose="press" x={56} y={110} rotate={72} scale={0.5} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Bust who="jada" x={94} y={122} scale={0.5} expr="disappointed" tilt={8} />
+      <path d="M101 88Q103.6 92 103.6 93.4A2.6 2.6 0 0 1 98.4 93.4Q98.4 92 101 88Z" fill={PAL.ice} />
     </g>
   ),
 
-  // "de vertrouwenspersoon": the confidential adviser — behind a closed door, Henk listens
-  // calmly while Amina tells him something.
+  // "de vertrouwenspersoon": the confidential adviser — Amina tells Henk something in private, calm
+  // and listening; behind them their closed door, with a small heart on it: a safe place to talk.
   'w.vertrouwenspersoon': () => (
     <g>
-      {/* Closed door with a "do not disturb" sign */}
-      <rect x={40} y={8} width={40} height={86} rx="3" fill={PAL.cardDark} />
-      <rect x={44} y={12} width={32} height={82} rx="2" fill={PAL.wood} />
-      <rect x={66} y={12} width={10} height={82} fill={PAL.cardDark} opacity=".35" />
-      <circle cx={70} cy={56} r={3} fill={PAL.yellow} />
-      <circle cx={60} cy={30} r={9} fill={PAL.red} />
-      <path d="M55 30H65" stroke={PAL.white} strokeWidth="3.4" strokeLinecap="round" />
-      <Bust who="amina" x={32.5} y={122} scale={0.5} expr="disappointed" />
-      <Bust who="henk" x={87.5} y={122} scale={0.5} expr="pleased" flip />
-      <Bubble x={6} y={12} w={30} h={20} tail="left">
-        <Dots cx={21} cy={22} gap={7} r={2.4} color={PAL.skyShade} />
-      </Bubble>
+      {/* The closed door behind them, a heart on it */}
+      <rect x={38} y={8} width={44} height={90} rx="2" fill={PAL.cardDark} />
+      <rect x={42} y={12} width={36} height={86} rx="1.6" fill={PAL.wood} />
+      <rect x={68} y={12} width={10} height={86} fill={PAL.cardDark} opacity=".35" />
+      <circle cx={72} cy={58} r={2.6} fill={PAL.yellow} />
+      <path d="M60 36Q60 30 54.6 30Q50 30 50 35Q50 40 60 47Q70 40 70 35Q70 30 65.4 30Q60 30 60 36Z" fill={PAL.red} />
+      <Bust who="amina" x={32} y={124} scale={0.56} expr="neutral" talk />
+      <Bust who="henk" x={88} y={124} scale={0.56} expr="pleased" flip />
     </g>
   ),
 
@@ -788,13 +784,33 @@ export default {
     </g>
   ),
 
-  // "de dienst": the shift — the hi-vis work vest and the clock: your time in work clothes.
-  'w.dienst': () => (
-    <g>
-      <Vest x={48} y={22} s={0.9} />
-      <Clock cx={90} cy={34} r={22} hour={7} minute={0} />
-    </g>
-  ),
+  // "de dienst": the shift — the three shifts of a work day side by side, early (the sun coming up),
+  // late (the sun going down) and night (the moon); the middle one is Bram's: it is orange and
+  // stands out, and Bram in his work vest is under it.
+  'w.dienst': () => {
+    const block = (x: number, mine: boolean, icon: ReactNode) => (
+      <g>
+        <rect x={x} y={10} width={30} height={34} rx="2" fill={mine ? PAL.orangeShade : PAL.paperShade} transform="translate(0 3)" />
+        <rect x={x} y={10} width={30} height={34} rx="2" fill={mine ? PAL.orange : PAL.paper} />
+        {icon}
+      </g>
+    );
+    const sun = (cx: number, cy: number) => (
+      <g>
+        <path d={`M${cx - 10} ${cy}H${cx + 10}`} stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+        <path d={`M${cx - 7} ${cy}A7 7 0 0 1 ${cx + 7} ${cy}Z`} fill={PAL.yellow} />
+        <path d={`M${cx} ${cy - 10}V${cy - 12.4}M${cx - 8} ${cy - 6.6}L${cx - 9.6} ${cy - 8.2}M${cx + 8} ${cy - 6.6}L${cx + 9.6} ${cy - 8.2}`} stroke={PAL.yellowShade} strokeWidth="2" strokeLinecap="round" />
+      </g>
+    );
+    return (
+      <g>
+        {block(8, false, <g>{sun(23, 32)}<path d="M19 22L23 18L27 22" fill="none" stroke={PAL.orangeShade} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></g>)}
+        {block(45, true, <g>{sun(60, 32)}<path d="M56 18L60 22L64 18" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></g>)}
+        {block(82, false, <path d="M98 18A9 9 0 1 0 106 32A7 7 0 0 1 98 18Z" fill={PAL.slate} />)}
+        <Bust who="bram" x={60} y={128} scale={0.62} expr="pleased" />
+      </g>
+    );
+  },
 
   // "morgen": tomorrow — a calendar: today has a ring, an arrow jumps to the next day,
   // which is filled in.

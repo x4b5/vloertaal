@@ -1,34 +1,44 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, PAL, Shade, Shine } from '../kit';
+import { Arrow, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Bust } from '../bust';
 
 export default {
-  // "de transferplank": the transfer board — a smooth wooden board with hand holes, bridging from the edge of
-  // the bed (left) to the seat of a wheelchair (right); a curved arrow shows the slide from bed to chair.
+  // "de transferplank": the transfer board — a smooth wooden board bridges from the seat of a wheelchair (left)
+  // to the edge of the bed (right); Henk, the client, sits on it facing us and slides over it to the bed (an
+  // arrow to the right); Amina, behind the bed, helps with a hand at his shoulder.
   'w.transferplank': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={106} rx={52} ry={4} />
+      {/* Amina behind the bed */}
+      <Bust who="amina" x={100} y={78} scale={0.42} expr="pleased" />
       {/* The bed's end */}
-      <rect x="6" y="60" width="38" height="16" rx="5" fill={PAL.mist} />
-      <rect x="6" y="60" width="38" height="6" rx="3" fill={PAL.paper} />
-      <rect x="6" y="76" width="38" height="8" rx="3" fill={PAL.slate} />
-      <rect x="16" y="84" width="6" height="16" rx="2" fill={PAL.steel} />
+      <rect x="76" y="66" width="40" height="14" rx="5" fill={PAL.mist} />
+      <rect x="76" y="66" width="40" height="5" rx="2.5" fill={PAL.paper} />
+      <rect x="76" y="80" width="40" height="7" rx="3" fill={PAL.slate} />
+      <rect x="104" y="87" width="6" height="14" rx="2" fill={PAL.steel} />
       {/* The wheelchair */}
-      <path d="M100 30V70H72" fill="none" stroke={PAL.steel} strokeWidth="4" />
-      <rect x="94" y="32" width="10" height="38" rx="4" fill={PAL.blue} />
-      <rect x="70" y="68" width="34" height="9" rx="4" fill={PAL.blueShade} />
-      <circle cx="94" cy="86" r="18" fill={PAL.slate} />
-      <circle cx="94" cy="86" r="12" fill="none" stroke={PAL.mist} strokeWidth="2.4" />
-      <circle cx="94" cy="86" r="3" fill={PAL.steel} />
-      <circle cx="70" cy="100" r="4.6" fill={PAL.slate} />
+      <path d="M12 30V70H40" fill="none" stroke={PAL.steel} strokeWidth="4" />
+      <rect x="8" y="32" width="10" height="38" rx="4" fill={PAL.blue} />
+      <rect x="8" y="66" width="34" height="8" rx="4" fill={PAL.blueShade} />
+      <circle cx="20" cy="86" r="17" fill={PAL.slate} />
+      <circle cx="20" cy="86" r="11" fill="none" stroke={PAL.mist} strokeWidth="2.4" />
+      <circle cx="20" cy="86" r="3" fill={PAL.steel} />
       {/* The board */}
-      <path d="M26 64Q24 56 34 56L86 62Q94 64 92 70Q90 74 82 74L32 72Q26 70 26 64Z" fill={PAL.cardDark} transform="translate(1 3)" />
-      <Shade color={PAL.cardShade} opacity={1} at={[92, 70, 10, 12]}>
-        <path d="M26 64Q24 56 34 56L86 62Q94 64 92 70Q90 74 82 74L32 72Q26 70 26 64Z" fill={PAL.card} />
+      <path d="M24 66L96 68Q100 68 100 71Q100 74 96 74L24 72Q20 72 20 69Q20 66 24 66Z" fill={PAL.cardDark} transform="translate(0 2.4)" />
+      <Shade color={PAL.cardShade} opacity={1} at={[100, 70, 8, 8]}>
+        <path d="M24 66L96 68Q100 68 100 71Q100 74 96 74L24 72Q20 72 20 69Q20 66 24 66Z" fill={PAL.card} />
       </Shade>
-      <ellipse cx="38" cy="63" rx="5" ry="2.6" fill={PAL.cardDark} />
-      <ellipse cx="80" cy="67" rx="5" ry="2.6" fill={PAL.cardDark} />
-      <Shine d="M34 59L60 61.5" color={PAL.white} width={2} opacity={0.6} />
-      <CurveArrow from={[22, 44]} to={[84, 48]} bend={-18} color={PAL.sky} width={6} head={11} />
+      <Shine d="M28 68L50 68.6" color={PAL.white} width={1.6} opacity={0.6} />
+      {/* Henk on the board, facing us: upper body, his lap, his legs hanging down */}
+      <Bust who="henk" x={56} y={72} scale={0.44} expr="pleased" />
+      <rect x="42" y="66" width="28" height="12" rx="5" fill={PAL.steelDark} />
+      <rect x="44" y="74" width="10" height="24" rx="3" fill={PAL.steelDark} />
+      <rect x="58" y="74" width="10" height="24" rx="3" fill={PAL.slate} />
+      <ellipse cx="48" cy="100" rx="7" ry="3.4" fill={PAL.slateDark} />
+      <ellipse cx="64" cy="100" rx="7" ry="3.4" fill={PAL.slateDark} />
+      {/* Amina's hand at his shoulder */}
+      <Hand pose="open" x={88} y={58} rotate={-100} scale={0.36} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={18} />
+      <Arrow from={[40, 12]} to={[78, 12]} width={5} head={10} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -476,7 +476,9 @@ describe('the side view (what the tongue does)', () => {
     const out = html(createElement(KlankCard, { klank: byId.uu }));
     const button = out.slice(out.indexOf('klank-play'), out.indexOf('</button>'));
     expect(button).toContain('mouth-side');
-    expect(button.match(/<svg/g)?.length).toBe(2);
+    // The two mouths, and the speaker that shows the mouth is the button (no second button).
+    expect(button.match(/<svg/g)?.length).toBe(3);
+    expect(button).toContain('klank-play-cue');
   });
 });
 

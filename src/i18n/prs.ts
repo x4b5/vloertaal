@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'مثل هم است',
     sayAgain: 'دوباره بگویید',
     hearMine: 'صدای خود را بشنوید', // nieuw, nalezen // nagelezen AI 28 nov
+    speakCheckWords: 'همه کلمه‌ها را گفتید؟', // nieuw, nalezen
+    speakCheckColleague: 'آیا همکاران شما گپ شما را می‌فهمند؟', // nieuw, nalezen
     thenNow: 'قبلاً و حالا', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'بار اول شما: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "با هم بگویید", // nieuw, nalezen // nagelezen AI 28 nov
@@ -414,7 +416,7 @@ const lang: HelpLanguageSource = {
     coachTopics: 'موضوعات تمام‌شده', // nieuw, nalezen // nagelezen AI 28 nov
     coachDays: 'روزهای تمرین در 4 هفتهٔ گذشته', // nieuw, nalezen // nagelezen AI 28 nov
     coachLast: 'آخرین درس، با تاریخ', // nieuw, nalezen // nagelezen AI 28 nov
-    coachCode: 'کود: همان عددها، کوتاه، برای خلاصهٔ گروپ. بدون نام.', // nieuw, nalezen // nagelezen AI 28 nov
+    coachCode: 'کد: همان عددها، کوتاه، برای خلاصهٔ گروپ. بدون نام.', // nieuw, nalezen // nagelezen AI 28 nov
     // "Laat de telefoon luisteren (proef)": on-device recognition (src/lib/listen.ts).
     listenTrial: 'گوش دادن تیلفون (آزمایشی)', // nieuw, nalezen // nagelezen AI 28 nov
     listenHint: 'بعد از گپ زدن، تیلفون می‌گوید که گپ شما را فهمید یا نی. این کار در خود تیلفون انجام می‌شود. هیچ چیزی به ما یا دیگران فرستاده نمی‌شود.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -571,6 +573,11 @@ const lang: HelpLanguageSource = {
     cueShort: 'کوتاه', // nieuw, nalezen
     cueLong: 'دراز', // nieuw, nalezen
     commLabel: "ارتباط", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
+    readEasyTitle: "آیا به زبان خود به آسانی خوانده می‌توانید؟", // nieuw, nalezen
+    readEasyHint: "اگر نه، بیشتر به زبان خود می‌شنوید.", // nieuw, nalezen
+    readEasyYes: "بلی، به آسانی می‌خوانم", // nieuw, nalezen
+    readEasyNo: "نه، برایم بخوان", // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -915,6 +922,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "در اتاق انجماد لباس گرم می‌پوشم.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': "آیا می‌توانید یک لحظه با ریچ‌تراک کار کنید؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "نی، اجازه ندارم. برای آن آموزش ندیده‌ام.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "اساسات", // nieuw, nalezen
+    'l.pronouns': "من، تو، ما، آن‌ها", // nieuw, nalezen
+    'w.ik': "من", // nieuw, nalezen
+    'w.jij': "تو (همچنان: je)", // nieuw, nalezen
+    'w.wij': "ما (همچنان: we)", // nieuw, nalezen
+    'w.ze': "آن‌ها (همچنان: او، یک زن)", // nieuw, nalezen
+    's.pronouns.1': "من سارا هستم. تو کی هستی؟", // nieuw, nalezen
+    's.pronouns.2': "ما همکار هستیم.", // nieuw, nalezen
+    's.pronouns.3': "آن‌ها با من کمک می‌کنند.", // nieuw, nalezen
+    'c.pronouns.q': "آیا آن‌ها نو آمده‌اند؟", // nieuw, nalezen
+    'c.pronouns.a': "بلی. ما با آن‌ها کمک می‌کنیم.", // nieuw, nalezen
+    'l.haveandbe': "من هستم، من دارم", // nieuw, nalezen
+    'w.ikben': "من هستم (از zijn: بودن)", // nieuw, nalezen
+    'w.ikheb': "من دارم (از hebben: داشتن)", // nieuw, nalezen
+    'w.niet': "نی، نَ… (منفی)", // nieuw, nalezen
+    'w.geen': "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)", // nieuw, nalezen
+    's.haveandbe.1': "وقت ندارم.", // nieuw, nalezen
+    's.haveandbe.2': "من آمر نیستم.", // nieuw, nalezen
+    's.haveandbe.3': "من تازه شروع کرده‌ام. هنوز buddy ندارم.", // nieuw, nalezen
+    'c.haveandbe.q': "یک لحظه وقت دارید؟", // nieuw, nalezen
+    'c.haveandbe.a': "نی، ببخشید. حالا نی.", // nieuw, nalezen
+    'l.onetofour': "یک تا چهار", // nieuw, nalezen
+    'w.een': "یک (1)", // nieuw, nalezen
+    'w.twee': "دو (2)", // nieuw, nalezen
+    'w.drie': "سه (3)", // nieuw, nalezen
+    'w.vier': "چهار (4)", // nieuw, nalezen
+    's.onetofour.1': "دو همکار دارم.", // nieuw, nalezen
+    's.onetofour.2': "ما یک آمر داریم.", // nieuw, nalezen
+    's.onetofour.3': "یک، دو، سه، چهار: درست است.", // nieuw, nalezen
+    'c.onetofour.q': "شما سه نفر هستید؟", // nieuw, nalezen
+    'c.onetofour.a': "نی، ما چهار نفر هستیم.", // nieuw, nalezen
+    'l.mustcan': "باید، می‌توانم", // nieuw, nalezen
+    'w.ikmoet': "باید (از moeten)", // nieuw, nalezen
+    'w.ikkan': "می‌توانم (از kunnen)", // nieuw, nalezen
+    'w.ikwil': "می‌خواهم (از willen)", // nieuw, nalezen
+    'w.ikmag': "اجازه دارم (از mogen)", // nieuw, nalezen
+    's.mustcan.1': "باید به تشناب بروم.", // nieuw, nalezen
+    's.mustcan.2': "نمی‌توانم پیدایش کنم.", // nieuw, nalezen
+    's.mustcan.3': "می‌خواهم کمک کنم. اجازه است؟", // nieuw, nalezen
+    'c.mustcan.q': "می‌توانید با من کمک کنید؟", // nieuw, nalezen
+    'c.mustcan.a': "بلی، می‌توانم. چه کار باید بکنم؟", // nieuw, nalezen
+    'l.fivetoeight': "پنج تا هشت", // nieuw, nalezen
+    'w.vijf': "پنج (5)", // nieuw, nalezen
+    'w.zes': "شش (6)", // nieuw, nalezen
+    'w.zeven': "هفت (7)", // nieuw, nalezen
+    'w.acht': "هشت (8)", // nieuw, nalezen
+    's.fivetoeight.1': "ساعت هفت شروع می‌کنم.", // nieuw, nalezen
+    's.fivetoeight.2': "شش و دو می‌شود هشت.", // nieuw, nalezen
+    's.fivetoeight.3': "پنج بار دیگر.", // nieuw, nalezen
+    'c.fivetoeight.q': "امروز چند همکار هستند؟", // nieuw, nalezen
+    'c.fivetoeight.a': "هشت نفر: هفت همکار و من.", // nieuw, nalezen
+    'l.ninetotwelve': "نه تا دوازده", // nieuw, nalezen
+    'w.negen': "نه (9)", // nieuw, nalezen
+    'w.tien': "ده (10)", // nieuw, nalezen
+    'w.elf': "یازده (11)", // nieuw, nalezen
+    'w.twaalf': "دوازده (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "ساعت دوازده اینجا هستم.", // nieuw, nalezen
+    's.ninetotwelve.2': "یازده یا دوازده؟ لطفاً یک بار دیگر.", // nieuw, nalezen
+    's.ninetotwelve.3': "ما ده نفر هستیم.", // nieuw, nalezen
+    'c.ninetotwelve.q': "ساعت ده شروع می‌کنید؟", // nieuw, nalezen
+    'c.ninetotwelve.a': "نی، ساعت نه.", // nieuw, nalezen
+    'l.fourteen': "چهارده تا هژده", // nieuw, nalezen
+    'w.veertien': "چهارده (14)", // nieuw, nalezen
+    'w.vijftien': "پانزده (15)", // nieuw, nalezen
+    'w.zestien': "شانزده (16)", // nieuw, nalezen
+    'w.achttien': "هژده (18)", // nieuw, nalezen
+    's.fourteen.1': "پانزده ساعت کار می‌کنم.", // nieuw, nalezen
+    's.fourteen.2': "نی، شانزده نی: چهارده.", // nieuw, nalezen
+    's.fourteen.3': "ما شانزده همکار هستیم.", // nieuw, nalezen
+    'c.fourteen.q': "چند سال دارید؟", // nieuw, nalezen
+    'c.fourteen.a': "هژده سال دارم.", // nieuw, nalezen
+    'l.twenty': "بیست، زیاد، بیشتر", // nieuw, nalezen
+    'w.negentien': "نزده (19)", // nieuw, nalezen
+    'w.twintig': "بیست (20)", // nieuw, nalezen
+    'w.veel': "زیاد، بسیار", // nieuw, nalezen
+    'w.meerdan': "بیشتر از", // nieuw, nalezen
+    's.twenty.1': "بیست بیشتر از ده است.", // nieuw, nalezen
+    's.twenty.2': "سوال‌های زیاد دارم.", // nieuw, nalezen
+    's.twenty.3': "نزده سال دارم، نه بیست.", // nieuw, nalezen
+    'c.twenty.q': "کار زیاد است؟", // nieuw, nalezen
+    'c.twenty.a': "بلی، زیاد. مگر سخت نیست.", // nieuw, nalezen
   },
 };
 

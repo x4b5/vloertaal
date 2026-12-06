@@ -2,37 +2,41 @@ import type { JSX } from 'react';
 import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
-  // "de spoelkeuken": the dish room (where the washing-up is done) — a steel washing-up counter: on the left a
-  // deep sink with the tall pre-rinse tap and its coiled hose, on the right the hood dishwasher with a rack of
-  // plates going in, steam rising from it.
+  // "de spoelkeuken": the dish room (where the washing-up is done) — the big hood dishwasher alone, its hood
+  // raised; a blue rack of plates slides in along the steel counter from the left, half inside already, and
+  // steam rises from the machine.
   // On the intro card the steam rises from the machine: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.spoelkeuken': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={54} ry={4} />
-      {/* The pre-rinse tap: the pipe, the arm, the coiled hose */}
-      <path d="M18 70V18H36" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />
-      <path d="M36 18V26L32 29L40 32L32 35L40 38L32 41L40 44L36 47V52" fill="none" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
-      <rect x="32" y="50" width="8" height="12" rx="2.5" fill={PAL.slate} />
-      {/* The counter with the sink */}
-      <path d="M6 70L12 64H62V70Z" fill={PAL.mist} />
-      <path d="M6 70H62V104H6Z" fill={PAL.steel} />
-      <path d="M14 68L17 65H50L48 68Z" fill={PAL.slateDark} />
-      <Shine d="M10 76V96" width={2.4} opacity={0.6} />
       {/* The steam */}
       <Move kind="rise" dy={14}>
-        <path d="M70 18Q64 12 70 6M86 18Q80 12 86 6M102 18Q96 12 102 6" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
+        <path d="M68 16Q62 10 68 4M82 16Q76 10 82 4M96 16Q90 10 96 4" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
       </Move>
-      {/* The hood dishwasher */}
-      <Shade color={PAL.steel} opacity={0.8} at={[110, 60, 8, 50]}>
-        <rect x="60" y="22" width="52" height="40" rx="4" fill={PAL.mist} />
+      {/* The counter on the left */}
+      <rect x="8" y="72" width="52" height="5" rx="1" fill={PAL.mist} />
+      <rect x="12" y="77" width="44" height="27" fill={PAL.steel} />
+      <Shine d="M16 82V98" width={2.4} opacity={0.6} />
+      {/* The machine: the base, the dark inside, the raised hood */}
+      <rect x="54" y="70" width="56" height="34" rx="2" fill={PAL.steel} />
+      <rect x="60" y="78" width="44" height="6" rx="2" fill={PAL.slate} />
+      <circle cx="98" cy="94" r="3" fill={PAL.green} />
+      <rect x="56" y="42" width="52" height="30" fill={PAL.slateDark} />
+      <Shade color={PAL.steel} opacity={0.8} at={[108, 40, 8, 26]}>
+        <rect x="52" y="18" width="60" height="26" rx="4" fill={PAL.mist} />
       </Shade>
-      <rect x="62" y="28" width="48" height="5" rx="2.5" fill={PAL.steel} />
-      <rect x="60" y="60" width="52" height="44" rx="2" fill={PAL.steel} />
-      <rect x="64" y="66" width="44" height="34" rx="2" fill={PAL.slateDark} />
-      {/* The rack of plates inside */}
-      {[70, 79, 88, 97].map((x) => <ellipse key={x} cx={x} cy={80} rx="3.4" ry="11" fill={PAL.white} />)}
-      <path d="M66 90H106" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
-      <Shine d="M65 26H86" width={2.4} opacity={0.9} />
+      <rect x="56" y="38" width="52" height="5" rx="2" fill={PAL.steel} />
+      <Shine d="M57 23H80" width={2.4} opacity={0.9} />
+      {/* The rack of plates, half in */}
+      {[30, 46, 62, 78].map((x) => (
+        <g key={x}>
+          <ellipse cx={x + 2} cy={51} rx="8" ry="14" fill={PAL.paperShade} transform={`rotate(-14 ${x + 2} 51)`} />
+          <ellipse cx={x} cy={50} rx="8" ry="14" fill={PAL.white} transform={`rotate(-14 ${x} 50)`} />
+          <ellipse cx={x} cy={50} rx="4.4" ry="8.4" fill="none" stroke={PAL.ice} strokeWidth="2" transform={`rotate(-14 ${x} 50)`} />
+        </g>
+      ))}
+      <rect x="18" y="58" width="70" height="14" rx="2" fill={PAL.blue} />
+      {[23, 34, 45, 56, 67, 78].map((x) => <rect key={x} x={x} y="62" width="7" height="6" rx="1.5" fill={PAL.navy} />)}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -17,10 +17,13 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   'w.moeilijk', 'w.makkelijk',
   // "stoppen" (l.onoff, 14 November 2026, src/pictures/group52.tsx): also to stop working, to quit;
   // as a pictured word its red bar took over the picture of "Ik denk erover om te stoppen".
-  'w.stoppen'];
+  'w.stoppen',
+  // "veel" (u.basis, 5 December 2026, src/pictures/group35.tsx): a high pile of boxes, which alone
+  // could be "de dozen". Owner's choice, 5 December 2026, after the didactics review.
+  'w.veel'];
 
 describe('memory pictures', () => {
-  it('sixteen hard words have one, and each has its drawing', async () => {
+  it('seventeen hard words have one, and each has its drawing', async () => {
     const hooks = allWords.filter((w) => w.picture === 'hook').map((w) => w.id);
     expect(new Set(hooks)).toEqual(new Set(HOOKS));
     const words = (await import('../src/pictures/words')).default as Record<string, unknown>;

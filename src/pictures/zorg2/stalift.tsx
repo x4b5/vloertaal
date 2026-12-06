@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine } from '../kit';
+import { Ground, Move, PAL } from '../kit';
+import { Figure } from '../bust';
 
 /** A castor wheel under the base. */
 const castor = (cx: number, cy: number) => (
@@ -10,36 +11,33 @@ const castor = (cx: number, cy: number) => (
 );
 
 export default {
-  // "de stalift": the standing hoist — from the side: a low base on castors with a grey foot plate, a sky-blue
-  // column with a black knee pad, and at the top an arm with a hand grip and a purple belt loop that goes round
-  // the client's back to help them up.
+  // "de stalift": the standing hoist — round 8, 5 December 2026: from the side: a low base on castors,
+  // a sky-blue column with a black knee pad and at the top an arm with a purple belt; Henk, the client,
+  // stands on the foot plate, his knees against the pad, his hands on the grip, the belt round his
+  // back; Amina stands behind the column and works it. Before, the hoist alone: it read as a coat stand.
   // On the intro card the arm lifts the belt up from low. Once and slowly (it helps the client stand up once).
   'w.stalift': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={48} ry={4} />
+      <Ground cx={60} cy={106} rx={54} ry={4} />
       {/* The base, the castors, the foot plate */}
-      <path d="M16 96H100" stroke={PAL.steel} strokeWidth="7" />
+      <path d="M16 96H96" stroke={PAL.steel} strokeWidth="7" />
       {castor(20, 101)}
-      {castor(96, 101)}
-      <rect x="40" y="88" width="30" height="7" rx="2.5" fill={PAL.slate} />
-      <rect x="40" y="86" width="30" height="5" rx="2" fill={PAL.line} />
+      {castor(92, 101)}
+      <rect x="34" y="86" width="34" height="7" rx="2" fill={PAL.slate} />
+      {/* The client, standing on the plate, hands forward on the grip */}
+      <Figure who="henk" x={48} y={90} s={0.74} step={0} expr="pleased" near={[[18, -58], [30, -64]]} far={[[14, -58], [26, -64]]} />
       {/* The column and the knee pad */}
-      <path d="M80 96V30" stroke={PAL.skyShade} strokeWidth="11" />
-      <path d="M78 94V32" stroke={PAL.sky} strokeWidth="7" />
-      <rect x="62" y="62" width="12" height="20" rx="5" fill={PAL.slateDark} />
-      <path d="M74 72H78" stroke={PAL.steel} strokeWidth="4" />
-      {/* The arm, the grip and the belt */}
-      <Move kind="turn" turn={-28} at={[80, 30]} once>
-        <path d="M80 30L36 22" stroke={PAL.sky} strokeWidth="9" />
-        <Shine d="M74 26L44 21" width={2.4} opacity={0.6} />
-        <path d="M60 25V36" stroke={PAL.slate} strokeWidth="6" />
-        <Move kind="turn" turn={28} at={[36, 22]}>
-          <path d="M36 22V34" stroke={PAL.slate} strokeWidth="4" />
-          <path d="M28 34Q20 64 36 64Q52 64 44 34" fill="none" stroke={PAL.purpleShade} strokeWidth="9" />
-          <path d="M28 33Q21 61 36 61Q51 61 44 33" fill="none" stroke={PAL.purple} strokeWidth="6" />
-          <path d="M28 34H44" stroke={PAL.slate} strokeWidth="4" />
-        </Move>
+      <path d="M76 96V12" stroke={PAL.skyShade} strokeWidth="11" />
+      <path d="M74 94V14" stroke={PAL.sky} strokeWidth="7" />
+      <rect x="62" y="62" width="9" height="18" rx="2" fill={PAL.slateDark} />
+      {/* The arm, the grip and the belt round his back */}
+      <Move kind="turn" turn={-28} at={[76, 12]} once>
+        <path d="M76 12L34 8" stroke={PAL.sky} strokeWidth="7" />
+        <path d="M34 8V50" stroke={PAL.purpleShade} strokeWidth="3" />
+        <rect x="34" y="48" width="30" height="9" rx="2" fill={PAL.purple} stroke={PAL.purpleShade} strokeWidth="1.6" paintOrder="stroke" />
       </Move>
+      {/* Amina behind the column, working it */}
+      <Figure who="amina" x={102} y={104} s={0.82} step={0.1} left expr="pleased" near={[[16, -60], [22, -70]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

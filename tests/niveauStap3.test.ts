@@ -8,7 +8,7 @@ import { niveauLabel, pastBij } from '../src/content/kunJeNu';
 import { FRONT_LINES, frontLine } from '../src/content/patterns';
 import { proSections } from '../src/content/pro';
 import { isMixLesson } from '../src/content/review';
-import { mainLessons } from '../src/content/sectors';
+import { mainLessons, sectors } from '../src/content/sectors';
 import type { Lesson, Sentence } from '../src/content/types';
 import { getHelpLanguage } from '../src/i18n/all';
 import { LANG_CODES } from '../src/i18n/meta';
@@ -65,8 +65,15 @@ describe('"Zet het vooraan": the lines (src/content/patterns.ts)', () => {
 });
 
 describe('"Zet het vooraan" in the lessons (PROGRESSION.front)', () => {
-  it('comes in every lesson of the second half of the path, in the picture choice\'s place, and never before', () => {
-    expect(PROGRESSION.front).toBeGreaterThanOrEqual(Math.floor(new Set(teaching.map((l) => unitIndexOf(l))).size / 2));
+  it('comes in every lesson from PROGRESSION.front on, in the picture choice\'s place, and never before', () => {
+    // Until 5 December 2026 from the second half of the path (front 47). The owner chose then, after
+    // the didactics review, to bring it forward: from the topic where the learner has had "Wat is er
+    // gebeurd?" (u.past, now right after Samenwerken), on every sector's path, and not later than 15.
+    for (const sector of [undefined, ...sectors.map((s) => s.id)]) {
+      const past = allCountriesTaalUnits().find((u) => u.id === 'u.past')!.lessons[0];
+      expect(PROGRESSION.front, String(sector)).toBeGreaterThanOrEqual(unitIndexOf(past, sector));
+    }
+    expect(PROGRESSION.front).toBeLessThanOrEqual(15);
     for (const l of teaching) {
       const at = unitIndexOf(l);
       for (const seed of [1, 7]) {

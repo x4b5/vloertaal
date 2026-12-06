@@ -269,6 +269,15 @@ const reasons: Record<string, string> = {
   'c.breaks.a': 'Asked about the lunch break: the time, and how long.',
   'c.wound.a': 'About to faint: let him lie down, and get help.',
   'c.callhelp.a': 'Asked if he responds: no, he does not react.',
+  // "Basis" (u.basis, 5 December 2026).
+  'c.pronouns.a': 'Asked if they are new: yes, and we help them.',
+  'c.haveandbe.a': 'Asked for a moment: not now, said politely.',
+  'c.onetofour.a': 'Asked if you are three: no, and the right number.',
+  'c.mustcan.a': 'Asked for help: yes, and what you must do.',
+  'c.fivetoeight.a': 'Asked how many: a number, and who they are.',
+  'c.ninetotwelve.a': 'Asked if you start at ten: no, and the right time.',
+  'c.fourteen.a': 'Asked your age: this reply gives a number.',
+  'c.twenty.a': 'Asked if it is a lot of work: yes, but not hard.',
   // "Veiligheid" at five lessons (5 December 2026).
   'c.lift.a': 'Asked to lift together: yes, and you count to lift at once.',
   'c.nearmiss.a': 'Asked if anyone is hurt: no, but it was close.',
@@ -327,8 +336,8 @@ const reasons: Record<string, string> = {
   'c.howwasit.a': 'Asked how it went: well, and what you did.',
   // "Waarom? Een reden geven" (u.reason, 4 December 2026).
   'c.because.a': 'Asked why you call: you are later, and the reason.',
-  'c.safereason.a': 'Asked why you put the cone there: the wet floor.',
-  'c.thatswhy.a': 'Asked why the corridor is closed: oil, so walk around.',
+  'c.safereason.a': 'Asked why the door is closed: the wet floor.',
+  'c.thatswhy.a': 'Asked why the corridor is closed: water, so walk around.',
   'c.askwhy.a': 'Asked why you wear a vest: so the driver sees you.',
   // "Klanten helpen" (u.customers, 4 December 2026).
   'c.greetvisitor.a': 'Asked the way: the floor, and where to turn.',

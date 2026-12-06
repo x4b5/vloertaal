@@ -8,7 +8,7 @@ import { buildLesson, type Exercise } from '../src/lib/exercises';
 import { EASE_MIN, FLAWLESS_RUN, fasterOn, lessonPace, paceAfterLesson, readPace, reviewSoon, setFaster } from '../src/lib/pace';
 import { emptyProgress, loadProgress, parseBackup, backupFile } from '../src/lib/progress';
 import {
-  SENTENCE_DAILY_MAX, addDays, addLessonSentences, addLessonWords, applyReview, dailyCard, dailyIds, dailyLesson,
+  SENTENCE_DAILY_MAX, SPEAK_DAILY_MAX, addDays, addLessonSentences, addLessonWords, applyReview, dailyCard, dailyIds, dailyLesson,
   dailySentenceIds, dailySpeakIds, isSentenceCard, reviewResults, seedSentenceCards, speakCardId, strongerCount, wordResultCount, type Cards,
 } from '../src/lib/spaced';
 
@@ -31,17 +31,20 @@ describe('Herhaal vandaag: zinnen en de spreekzin in de kaartenbak', () => {
     expect(addLessonSentences(later, first.sentences, { [first.sentences[0].id]: false }, TODAY)[first.sentences[0].id]).toEqual({ box: 1, due: addDays(TODAY, 1) });
   });
 
-  it('brings at most 2 sentences and 1 spoken sentence a day, only with words', () => {
+  // 3 spoken sentences a day (was 1) since 5 December 2026: the owner chose this after the
+  // didactics review (more speaking; never graded, and Continue is always there).
+  it('brings at most 2 sentences and 3 spoken sentences a day, only with words', () => {
     const due = (ids: string[]): Cards => Object.fromEntries(ids.map((id, i) => [id, { box: 1, due: addDays(TODAY, -1 - i) }]));
     const sentences = [...first.sentences, ...second.sentences].map((s) => s.id);
-    const said = sentences.slice(0, 3).map(speakCardId);
+    const said = sentences.slice(0, 5).map(speakCardId);
     const words = first.words.map((w) => w.id);
     const cards = { ...due(words), ...due(sentences), ...due(said) };
     expect(dailySentenceIds(cards, TODAY)).toHaveLength(SENTENCE_DAILY_MAX);
-    expect(dailySpeakIds(cards, TODAY)).toHaveLength(1);
+    expect(SPEAK_DAILY_MAX).toBe(3);
+    expect(dailySpeakIds(cards, TODAY)).toHaveLength(SPEAK_DAILY_MAX);
     const ids = dailyIds(cards, TODAY);
     expect(ids.filter((id) => !isSentenceCard(id))).toEqual(expect.arrayContaining(words));
-    expect(ids.filter(isSentenceCard)).toHaveLength(3);
+    expect(ids.filter(isSentenceCard)).toHaveLength(SENTENCE_DAILY_MAX + SPEAK_DAILY_MAX);
     // No word due: no review (the sentences wait for the next one).
     expect(dailyIds({ ...due(sentences), ...due(said) }, TODAY)).toEqual([]);
     // The home card counts words, as before.
@@ -60,6 +63,14 @@ describe('Herhaal vandaag: zinnen en de spreekzin in de kaartenbak', () => {
     const spoken = ex.filter((e): e is Extract<Exercise, { kind: 'speak' }> => e.kind === 'speak');
     expect(spoken).toHaveLength(1);
     expect(spoken[0].item.id).toBe(second.sentences[0].id);
+    // Three spoken-sentence cards (SPEAK_DAILY_MAX): each said once, never two in a row.
+    const three = dailyLesson([...ids, speakCardId(second.sentences[1].id), speakCardId(first.sentences[1].id)], {}, TODAY);
+    expect(three.say?.id).toBe(second.sentences[0].id);
+    expect(three.sayMore?.map((s) => s.id)).toEqual([second.sentences[1].id, first.sentences[1].id]);
+    const said3 = buildLesson(three, { review: true, seed: 3, speak: true });
+    expect(said3.filter((e) => e.kind === 'speak').map((e) => e.kind === 'speak' && e.item.id).sort()).toEqual([second.sentences[0].id, second.sentences[1].id, first.sentences[1].id].sort());
+    said3.forEach((e, i) => { if (e.kind === 'speak') expect(said3[i + 1]?.kind).not.toBe('speak'); });
+    expect(said3[0].kind).not.toBe('speak');
     // Without sound nothing is said.
     expect(kinds(buildLesson(lesson, { review: true, seed: 3, speak: true, quiet: true }))).not.toContain('speak');
   });

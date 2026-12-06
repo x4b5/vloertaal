@@ -3,7 +3,9 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import { SpeakExercise } from '../src/components/Speaking';
 import { getHelpLanguage } from '../src/i18n/all';
-import { allLessons, findLesson } from '../src/content/curriculum';
+import { uiNl } from '../src/i18n/nl';
+import { allCountriesTaalUnits, allLessons, findLesson } from '../src/content/curriculum';
+import type { Dialogue, Lesson } from '../src/content/types';
 import { isMixLesson } from '../src/content/review';
 import { hasClip, setRecordedIndex, type ElevenIndex } from '../src/lib/audio';
 import { buildLesson, TURN_LONG, type Exercise } from '../src/lib/exercises';
@@ -24,6 +26,13 @@ const recorded = (text: string) => hasClip(text, 'piper:ariel');
 const all = () => true;
 
 type Speak = Extract<Exercise, { kind: 'speak' }>;
+/** The chat of the lesson before in the unit (not a mixed review), as the second turn asks it. */
+function earlierChat(lesson: Lesson): Dialogue | undefined {
+  const unit = allCountriesTaalUnits().find((u) => u.lessons.includes(lesson));
+  const at = unit ? unit.lessons.indexOf(lesson) : -1;
+  const before = at > 0 ? unit!.lessons[at - 1] : undefined;
+  return before && !isMixLesson(before) ? before.dialogues?.[0] : undefined;
+}
 const turnOf = (list: Exercise[]) => list.filter((e): e is Speak => e.kind === 'speak' && Boolean(e.turn));
 const ownLessons = allLessons.filter((l) => !l.steps?.length && !isMixLesson(l) && !l.repeat);
 
@@ -83,7 +92,8 @@ describe('"Wat zeg je?" after the chat', () => {
     for (const lesson of ownLessons) {
       for (const seed of [1, 42]) {
         const list = buildLesson(lesson, { review: false, seed, speak: true, recorded: all });
-        for (const t of turnOf(list)) {
+        // The second turn (`before`, 5 December 2026) asks the chat of the lesson before: below.
+        for (const t of turnOf(list).filter((x) => !x.before)) {
           const chatAt = list.findIndex((e) => e.kind === 'chat' && !e.reverse && e.dialogue === t.turn);
           expect(chatAt, lesson.id).toBeGreaterThanOrEqual(0);
           expect(chatAt, lesson.id).toBe(list.indexOf(t) - 1);
@@ -98,41 +108,51 @@ describe('"Wat zeg je?" after the chat', () => {
   });
 
   for (const lesson of ownLessons) {
-    it(`${lesson.id}: makes the lesson at most one longer, and takes the place of a less important exercise in a long one`, () => {
+    it(`${lesson.id}: makes the lesson at most one longer per turn, and takes the place of a less important exercise in a long one`, () => {
+      // The chat of the lesson before in the unit: since 5 December 2026 a second "Wat zeg je?" (the
+      // owner's choice after the didactics review: two or three turns a lesson instead of one).
+      const earlier = earlierChat(lesson);
       for (const review of [false, true]) {
         for (const seed of [1, 42, 999]) {
-          // The same lesson without the chat's turn: its colleague's line not recorded (the
-          // sentence of "Probeer het vandaag" still is, so its own turn is in both).
-          const prompts = new Set((lesson.dialogues ?? []).map((d) => d.prompt.nl));
+          // The same lesson without the turns: the colleague's lines of its chat and of the chat
+          // before not recorded (the sentence of "Probeer het vandaag" still is, so its own turn is in both).
+          const prompts = new Set([...(lesson.dialogues ?? []), ...(earlier ? [earlier] : [])].map((d) => d.prompt.nl));
           const without = buildLesson(lesson, { review, seed, speak: true, recorded: (t) => !prompts.has(t) });
           const list = buildLesson(lesson, { review, seed, speak: true, recorded: all });
           const turns = turnOf(list);
-          expect(turns).toHaveLength(lesson.dialogues?.length ? 1 : 0);
+          const own = turns.filter((t) => !t.before);
+          const before = turns.filter((t) => t.before);
+          expect(own).toHaveLength(lesson.dialogues?.length ? 1 : 0);
+          expect(before.length).toBeLessThanOrEqual(earlier ? 1 : 0);
+          if (before.length) expect(before[0].turn).toBe(earlier);
           if (!turns.length) { expect(list).toEqual(without); continue; }
-          const rest = list.filter((e) => e !== turns[0]);
+          const rest = list.filter((e) => !turns.includes(e as Speak));
           // A "say it" right after the turn moves one place on (never two speaking exercises in a
           // row); everything else keeps its order.
           const plain = (xs: Exercise[]) => xs.filter((e) => e.kind !== 'speak');
-          expect(rest.filter((e) => e.kind === 'speak')).toEqual(without.filter((e) => e.kind === 'speak'));
+          const gone = without.filter((e) => !rest.some((r) => JSON.stringify(r) === JSON.stringify(e)));
+          // Each turn adds one exercise or takes the place of one; never more.
+          expect(list.length + gone.length).toBe(without.length + turns.length);
+          expect(gone.length).toBeLessThanOrEqual(turns.length);
           // The sound cards in front of a Klanken lesson are not counted (lib/exercises.ts klankStepsFor).
-          if (without.filter((e) => e.kind !== 'klank').length >= TURN_LONG) {
-            // Same length; one exercise out: the second "what do you hear", else the picture choice.
-            expect(list).toHaveLength(without.length);
-            const gone = without.filter((e) => !rest.some((r) => JSON.stringify(r) === JSON.stringify(e)));
-            expect(gone).toHaveLength(1);
-            expect(['listen', 'dutch', 'meaning', 'chat']).toContain(gone[0].kind);
-            if (gone[0].kind === 'dutch') expect(without.some((e) => e.kind === 'chat' && e.reverse)).toBe(true);
-            // Stap 3: with "Zet het vooraan" in the picture choice's place, the reversed chat makes room.
-            if (gone[0].kind === 'chat') {
-              expect(gone[0].kind === 'chat' && gone[0].reverse).toBe(true);
-              expect(without.some((e) => e.kind === 'build' && (e.front || e.past))).toBe(true);
+          if (without.filter((e) => e.kind !== 'klank').length >= TURN_LONG) expect(list).toHaveLength(without.length);
+          for (const g of gone) {
+            // Out: the second "what do you hear", the picture choice, the reversed chat, or (for the
+            // second turn only) the plain "say it", so the lesson keeps as many speaking exercises.
+            expect(['listen', 'dutch', 'meaning', 'chat', 'speak']).toContain(g.kind);
+            if (g.kind === 'speak') { expect(before).toHaveLength(1); expect(g.turn ?? g.work).toBeUndefined(); }
+            if (g.kind === 'dutch' && !before.length) expect(without.some((e) => e.kind === 'chat' && e.reverse)).toBe(true);
+            if (g.kind === 'chat') {
+              expect(g.reverse).toBe(true);
+              // Stap 3: with "Zet het vooraan" in the picture choice's place, the reversed chat makes
+              // room; else only for the second turn (that same chat, now said).
+              if (!before.length) expect(without.some((e) => e.kind === 'build' && (e.front || e.past))).toBe(true);
             }
-            // Everything else the same, in the same order.
-            expect(plain(rest)).toEqual(plain(without.filter((e) => e !== gone[0])));
-          } else {
-            expect(list).toHaveLength(without.length + 1);
-            expect(plain(rest)).toEqual(plain(without));
           }
+          // The other speaking exercises stay (but a "say it" the second turn took the place of).
+          expect(rest.filter((e) => e.kind === 'speak')).toEqual(without.filter((e) => e.kind === 'speak' && !gone.includes(e)));
+          // Everything else the same, in the same order.
+          expect(plain(rest)).toEqual(plain(without.filter((e) => !gone.includes(e))));
           // 21 exercises, plus the tip's second page ("Zeg het zo", only a phrase to hear) since the tip has two pages,
           // or (a Klanken lesson, without a tip) its sound cards in front.
           expect(list.length - list.filter((e) => (e.kind === 'tip' && e.part === 'say') || e.kind === 'klank').length).toBeLessThanOrEqual(21);
@@ -142,6 +162,48 @@ describe('"Wat zeg je?" after the chat', () => {
       }
     });
   }
+});
+
+describe('a second "Wat zeg je?": the chat of the lesson before, from memory (5 December 2026)', () => {
+  // The owner's choice after the didactics review: two or three "Wat zeg je?" a lesson instead of one.
+  it('gives every lesson of its own two or three turns (but a unit\'s first lesson without a work sentence)', () => {
+    let three = 0;
+    for (const lesson of ownLessons) {
+      const list = buildLesson(lesson, { review: false, seed: 1, speak: true, recorded: all });
+      const asks = list.filter((e) => e.kind === 'speak' && (e.turn || e.work));
+      expect(asks.length, lesson.id).toBeLessThanOrEqual(3);
+      if (asks.length === 3) three++;
+      if (!lesson.dialogues?.length) continue;
+      if (earlierChat(lesson) || list.some((e) => e.kind === 'speak' && e.work)) expect(asks.length, lesson.id).toBeGreaterThanOrEqual(2);
+    }
+    expect(three).toBeGreaterThan(20);
+  });
+
+  it('asks the chat of the lesson before, before this lesson\'s first sentence, never next to another speaking exercise', () => {
+    let some = 0;
+    for (const lesson of ownLessons) {
+      for (const seed of [1, 42]) {
+        const list = buildLesson(lesson, { review: false, seed, speak: true, recorded: all });
+        for (const t of turnOf(list).filter((x) => x.before)) {
+          some++;
+          expect(t.turn, lesson.id).toBe(earlierChat(lesson));
+          expect(t.item).toEqual({ id: t.turn!.reply.id, nl: t.turn!.reply.nl, en: t.turn!.reply.en });
+          const at = list.indexOf(t);
+          expect(['build', 'chat'], lesson.id).toContain(list[at + 1].kind);
+          expect(list.slice(0, at).some((e) => e.kind === 'build'), lesson.id).toBe(false);
+          expect(list[at - 1].kind, lesson.id).not.toBe('speak');
+        }
+      }
+    }
+    expect(some).toBeGreaterThan(100);
+  });
+
+  it('is only there with a recording of both lines of that chat', () => {
+    const lesson = ownLessons.find((l) => earlierChat(l) && turnOf(buildLesson(l, { review: false, seed: 1, speak: true, recorded: all })).some((t) => t.before))!;
+    const earlier = earlierChat(lesson)!;
+    const list = buildLesson(lesson, { review: false, seed: 1, speak: true, recorded: (t) => t !== earlier.reply.nl });
+    expect(turnOf(list).some((t) => t.before)).toBe(false);
+  });
 });
 
 describe('"Wat zeg je?" on screen (Speaking.tsx)', () => {
@@ -172,6 +234,27 @@ describe('"Wat zeg je?" on screen (Speaking.tsx)', () => {
     expect(review).not.toContain('say-play-me');
     // "You" are still the neutral person icon in the chat, never a cast member's face.
     expect(review).toContain('ch-me');
+  });
+
+  // 5 December 2026 (the owner's choice after the didactics review): instead of a free judgement,
+  // two fixed questions to check yourself, each a tap to tick; nothing is graded or blocked.
+  it('asks "Zei je alle woorden?" and "Zou je collega het verstaan?" after saying it, unticked, never blocking Continue', () => {
+    const pl = getHelpLanguage('pl');
+    const review = renderToStaticMarkup(createElement(SpeakExercise, { ex, lang: pl, onAnswer: () => {}, phaseForShot: 'review' }));
+    expect(review).toContain('say-check');
+    expect(review).toContain('Czy wszystkie słowa zostały powiedziane?');
+    expect(review).toContain('Czy koledzy z pracy by cię zrozumieli?');
+    expect(uiNl.speakCheckWords).toBe('Zei je alle woorden?');
+    expect(uiNl.speakCheckColleague).toBe('Zou je collega het verstaan?');
+    expect(review.match(/aria-pressed="false"/g)?.length).toBeGreaterThanOrEqual(2);
+    expect(review).not.toContain('say-check-q is-yes');
+    // Said out loud ("say it out loud", no recording): the questions once the answer was heard.
+    const off = renderToStaticMarkup(createElement(SpeakExercise, { ex, lang: pl, onAnswer: () => {}, phaseForShot: 'off' }));
+    expect(off).not.toContain('say-check');
+    const plain: Speak = { kind: 'speak', item: { ...findLesson('l.hello')!.lesson.sentences[0] } };
+    expect(renderToStaticMarkup(createElement(SpeakExercise, { ex: plain, lang: pl, onAnswer: () => {}, phaseForShot: 'off' }))).toContain('say-check');
+    // Before saying it: no questions yet.
+    expect(render('idle')).not.toContain('say-check');
   });
 });
 

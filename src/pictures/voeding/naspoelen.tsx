@@ -1,37 +1,41 @@
 import type { JSX } from 'react';
-import { Move, PAL, Sparkle } from '../kit';
+import { Hand, Move, PAL, SKIN, Sparkle } from '../kit';
 
 export default {
-  // "naspoelen": to rinse (to wash off with clean water) — a hose nozzle above a steel work table pours a
-  // soft shower of clean water down; on the right the white foam is still there, on the left behind the
-  // water the steel is clean and shines.
-  // On the intro card the water moves along the table from left to right (three rounds: work you do
-  // again and again).
+  // "naspoelen": to rinse (to wash off with clean water) — a hand holds a white plate tilted under the
+  // stream of the rinse nozzle: where the water runs the plate is clean and shines, at its lower edge the
+  // white foam runs off and falls away in bubbles.
+  // On the intro card the foam bubbles fall from the plate's edge (three rounds: work you do again and again).
   'w.naspoelen': () => (
-    <g strokeLinejoin="round">
-      {/* The steel table */}
-      <path d="M8 78H112L106 90H14Z" fill={PAL.mist} />
-      <rect x="14" y="90" width="92" height="7" rx="2" fill={PAL.steel} />
-      <path d="M22 97V108M98 97V108" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      {/* The foam still left on the right */}
-      {[[78, 74, 8], [90, 70, 10], [102, 74, 7], [86, 78, 6]].map(([x, y, r]) => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The rinse nozzle and its hose */}
+      <path d="M30 6Q48 6 52 18" fill="none" stroke={PAL.steel} strokeWidth="6" />
+      <path d="M46 16H62L60 26H48Z" fill={PAL.slate} />
+      {/* The stream of clean water */}
+      <path d="M48 26H60L66 64H44Z" fill={PAL.ice} />
+      <path d="M50 30L47 60M54 30V62M58 30L62 60" stroke={PAL.sky} strokeWidth="2.2" strokeDasharray="6 5" />
+      {/* The plate, tilted: its underside edge, its face, the clean shining part */}
+      <ellipse cx="64" cy="70" rx="36" ry="15" fill={PAL.steel} transform="rotate(10 64 70) translate(0 4)" />
+      <ellipse cx="64" cy="70" rx="36" ry="15" fill={PAL.white} transform="rotate(10 64 70)" />
+      <ellipse cx="64" cy="70" rx="33" ry="13" fill="none" stroke={PAL.blueLight} strokeWidth="2.4" transform="rotate(10 64 70)" />
+      <ellipse cx="64" cy="70" rx="22" ry="8.4" fill={PAL.paper} transform="rotate(10 64 70)" />
+      <Sparkle x={44} y={64} r={6} color={PAL.sky} />
+      {/* The foam running off at the lower edge */}
+      {[[88, 78, 6], [98, 80, 5], [80, 81, 4.4]].map(([x, y, r]) => (
         <g key={`${x}${y}`}>
-          <circle cx={x + 1} cy={y + 2.5} r={r} fill={PAL.paperShade} />
+          <circle cx={x + 0.8} cy={y + 2} r={r} fill={PAL.paperShade} />
           <circle cx={x} cy={y} r={r} fill={PAL.white} />
         </g>
       ))}
-      {/* Clean and shining on the left */}
-      <path d="M16 84H34" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" />
-      <Sparkle x={24} y={64} r={7} color={PAL.sky} />
-      <Move kind="from" dx={-26}>
-        {/* The hose and its nozzle */}
-        <path d="M30 10Q44 12 48 26" fill="none" stroke={PAL.green} strokeWidth="6" strokeLinecap="round" />
-        <path d="M44 24H60L58 34H46Z" fill={PAL.slate} />
-        {/* The shower of water */}
-        <path d="M46 34H58L70 78H36Z" fill={PAL.ice} opacity=".8" />
-        <path d="M48 38L42 74M52 38V74M56 38L62 74" stroke={PAL.sky} strokeWidth="2.4" strokeLinecap="round" strokeDasharray="6 5" />
-        <path d="M34 80Q40 76 46 80M58 80Q64 76 70 80" fill="none" stroke={PAL.sky} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M64 64Q76 68 84 74" fill="none" stroke={PAL.sky} strokeWidth="2.4" />
+      {/* The bubbles falling away */}
+      <Move kind="from" dy={-14}>
+        {[[98, 96, 4], [90, 102, 3], [104, 104, 2.6]].map(([x, y, r]) => (
+          <circle key={`${x}${y}`} cx={x} cy={y} r={r} fill={PAL.white} stroke={PAL.mist} strokeWidth="1.4" />
+        ))}
       </Move>
+      {/* The hand holding the plate's rim */}
+      <Hand pose="pinch" x={10} y={62.8} rotate={80} scale={0.5} skin={SKIN.amina} sleeve={[PAL.white, PAL.paperShade]} arm={18} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

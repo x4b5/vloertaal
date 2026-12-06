@@ -118,33 +118,6 @@ function Pen({ x, y, angle = -45, len = 40, color = PAL.blue, shade = PAL.blueSh
   );
 }
 
-/** A cast member seen from behind: hair or headscarf and shoulders, no face. */
-function BackView({ who, x, y, s }: { who: CharacterId; x: number; y: number; s: number }) {
-  const look: Record<CharacterId, [string, string, string, string]> = {
-    // [shirt, shirt shade, hair/scarf, hair/scarf shade]
-    amina: [PAL.green, PAL.greenShade, PAL.purple, PAL.purpleShade],
-    bram: [PAL.orange, PAL.orangeShade, PAL.brown, '#4f2e18'],
-    henk: [PAL.navy, PAL.navyShade, PAL.mist, PAL.steel],
-    jada: ['#f0bb22', PAL.yellowShade, PAL.ink, '#1d1a19'],
-  };
-  const [c, cs, h, hs] = look[who];
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -134)`}>
-      {/* Slim, straight shoulders and an oval head (the scarf falls in a straight drape) */}
-      <path d="M25 134L26.5 109Q28.5 96.5 42 93.5H78Q91.5 96.5 93.5 109L95 134Z" fill={c} />
-      <path d="M81 94L86 95Q92 98 93.5 109L95 134H84Z" fill={cs} opacity=".7" />
-      <Shade color={hs} opacity={0.9} at={[90, 60, 12, 50]}>
-        <path
-          d={who === 'amina'
-            ? 'M36.5 58C36.5 35 46.5 24.5 60 24.5C73.5 24.5 83.5 35 83.5 58C83.5 74 81.5 87 77 96L84 105H36L43 96C38.5 87 36.5 74 36.5 58Z'
-            : 'M40 52C40 37 49 30 60 30C71 30 80 37 80 52V64C80 75 72 84 60 86C48 84 40 75 40 64Z'}
-          fill={h}
-        />
-      </Shade>
-    </g>
-  );
-}
-
 export default {
   // "de camera": the camera — a compact camera with a big lens, a flash and a shutter button.
   'w.camera': () => (
@@ -376,16 +349,17 @@ export default {
     </g>
   ),
 
-  // "roddelen": to gossip — Bram whispers to Jada behind Amina's back (Amina is seen from behind).
+  // "roddelen": to gossip — Bram whispers to Jada with his hand beside his mouth, Jada laughs; Amina,
+  // a little apart and further back, does not hear it: they talk about her.
   'w.roddelen': () => (
     <g>
-      <Bust who="jada" x={55} y={124} scale={0.48} expr="joy" squint />
-      <Bust who="bram" x={33} y={124} scale={0.5} expr="pleased" />
-      <Hand pose="open" x={48} y={111} rotate={-20} scale={0.42} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
-      <Bubble x={10} y={14} w={40} h={24} tail="right" fill={PAL.paper} depth={PAL.mist}>
-        <Dots cx={30} cy={26} gap={9} r={3} color={PAL.line} />
+      <Bust who="amina" x={94} y={116} scale={0.44} expr="neutral" />
+      <Bust who="jada" x={60} y={124} scale={0.48} tilt={-8} expr="joy" squint />
+      <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" />
+      <Hand pose="side" x={40} y={112} rotate={-4} scale={0.4} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={20} mirror />
+      <Bubble x={8} y={12} w={40} h={24} tail="right" fill={PAL.paper} depth={PAL.mist}>
+        <Dots cx={28} cy={24} gap={9} r={3} color={PAL.line} />
       </Bubble>
-      <BackView who="amina" x={87} y={124} s={0.5} />
     </g>
   ),
 
@@ -510,25 +484,18 @@ export default {
     </g>
   ),
 
-  // "de opmerking": the remark — Bram makes a sharp remark (a spiky speech bubble) to Amina,
-  // who does not like it.
-  'w.opmerking': () => {
-    const spikes = Array.from({ length: 16 }, (_, k) => {
-      const a = (k * Math.PI) / 8;
-      const r = k % 2 ? 1 : 1.32;
-      return `${k ? 'L' : 'M'}${r1(66 + Math.cos(a) * 30 * r)} ${r1(32 + Math.sin(a) * 19 * r)}`;
-    }).join('') + 'Z';
-    return (
-      <g>
-        <Bust who="bram" x={35.4} y={124} scale={0.56} expr="joy" squint />
-        <Bust who="amina" x={88} y={124} scale={0.49} expr="disappointed" flip />
-        <path d="M44 48L36 70L56 52Z" fill={PAL.yellow} />
-        <path d={spikes} fill={PAL.yellowShade} transform="translate(0 3)" stroke={PAL.yellowShade} strokeWidth="3" strokeLinejoin="round" />
-        <path d={spikes} fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="3" strokeLinejoin="round" />
-        <path d="M50 28H82M50 37H72" stroke={PAL.orangeShade} strokeWidth="4" strokeLinecap="round" />
-      </g>
-    );
-  },
+  // "de opmerking": the remark — Bram says something to Amina: one plain speech bubble from him with an
+  // exclamation mark and a line; Amina, who hears it, does not like it.
+  'w.opmerking': () => (
+    <g>
+      <Bust who="bram" x={32} y={124} scale={0.56} expr="neutral" talk />
+      <Bust who="amina" x={90} y={124} scale={0.5} expr="disappointed" flip />
+      <Bubble x={36} y={8} w={58} h={40} tail="left">
+        <ExclaimMark x={52} y={28} size={24} color={PAL.red} />
+        <path d="M64 22H84M64 33H78" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
+      </Bubble>
+    </g>
+  ),
 
   // "de getuige": the witness — Jada saw what happened and tells it: an eye and a red
   // warning mark in her speech bubble.
@@ -603,19 +570,21 @@ export default {
     </g>
   ),
 
-  // "nee zeggen": to say no — Bram says no: a red cross in his speech bubble, his hand up.
+  // "nee zeggen": to say no — Bram says no: his own hand up in front of him, palm out, his head shaking
+  // (short lines beside it), and a red cross in his speech bubble.
   // On the intro card his hand comes up, then the red cross appears in the bubble.
   // On the intro card it plays once and slowly (it happens once: one no).
   'w.neezeggen': () => (
     <g>
-      <Bust who="bram" x={39.4} y={124} scale={0.64} expr="neutral" />
-      <Bubble x={58} y={8} w={52} h={44} tail="left" fill="#ffe1db" depth={PAL.redLight}>
+      <Bust who="bram" x={44} y={124} scale={0.66} expr="neutral" />
+      <Motion x={20} y={76} dir={180} spread={40} n={2} len={7} gap={8} color={PAL.line} width={3} />
+      <Bubble x={64} y={8} w={46} h={38} tail="left" fill="#ffe1db" depth={PAL.redLight}>
         <Move kind="show" once>
-          <Cross x={84} y={30} r={15} />
+          <Cross x={87} y={27} r={13} />
         </Move>
       </Bubble>
       <Move kind="from" dy={24}>
-        <Hand pose="open" x={86} y={118} rotate={6} scale={0.62} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
+        <Hand pose="open" x={84} y={92} rotate={4} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={36} mirror />
       </Move>
     </g>
   ),

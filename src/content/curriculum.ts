@@ -17,7 +17,8 @@ import type { Track } from '../lib/track';
  * load right after the start (src/content/lessonTexts.ts), and the lists of all words, chats and
  * replies below are filled then.
  */
-const [doUnit, toolsUnit, dataUnit, ...workUnits] = workSkeleton.map(skeletonUnit);
+// The first two of work.ts's workUnits: "Wat is er gebeurd?" and "Waarom? Een reden geven" (below).
+const [doUnit, toolsUnit, dataUnit, pastUnit, reasonUnit, ...workUnits] = workSkeleton.map(skeletonUnit);
 export const units: Unit[] = [
   {
     id: 'u.firstday',
@@ -231,6 +232,196 @@ export const units: Unit[] = [
           {
             prompt: { id: 'c.whereis.q', nl: 'Kun je het vinden?', en: 'Can you find it?' },
             reply: { id: 'c.whereis.a', nl: 'Nee. Kun je het aanwijzen?', en: 'No. Can you point at it?' },
+          },
+        ],
+      },
+    ],
+  },
+  // "Basis" (u.basis, 5 December 2026, the owner's choice after the didactics review): the small
+  // words that every sentence of the course uses (ik, jij, wij, ze; ik ben, ik heb, ik moet, ik kan,
+  // ik wil, ik mag; niet, geen, veel, meer dan) and the numbers 1 to 20 as words, in lessons of four
+  // new words (not six: the start of the route was too full). Right after "Hulp vragen": the first
+  // day and asking for help come first, then the building blocks, before the instructions, Safety,
+  // the sector's own unit and "om zeven uur" in "Tijd en rooster". The verbs are taught as "ik"
+  // forms (a fixed chunk a learner can use at once), so "mogen" (w.mogen, l.notyet) and "moeten"
+  // (w.moeten, l.mustmay) keep their own lessons; "meer dan" next to "meer" (w.meer, l.order).
+  // "dertien" and "zeventien" stay in l.counting (heard against dertig and zeventig). The sentences
+  // and chats use only these words and words of "Eerste werkdag" and "Hulp vragen", with "uur" and
+  // "oud" new (tests/newForms.test.ts). A number is its yellow label with the digits as strokes
+  // (src/pictures/group35.tsx); the small words have no picture, "veel" a memory picture.
+  // Belgium: the same Dutch (src/content/taalBe/inventory.ts).
+  {
+    id: 'u.basis',
+    title: 'The basics',
+    titleNl: 'Basis',
+    emoji: '🧱',
+    color: '#5b6abf',
+    lessons: [
+      {
+        id: 'l.pronouns',
+        title: 'I, you, we, they',
+        words: [
+          { id: 'w.ik', nl: 'ik', en: 'I', emoji: '🙋', picture: false },
+          { id: 'w.jij', nl: 'jij', en: 'you (also: je)', emoji: '👉', picture: false },
+          { id: 'w.wij', nl: 'wij', en: 'we (also: we)', emoji: '👥', picture: false },
+          { id: 'w.ze', nl: 'ze', en: 'they (also: she)', emoji: '👫', picture: false },
+        ],
+        sentences: [
+          { id: 's.pronouns.1', nl: 'Ik ben Sara. Wie ben jij?', en: 'I am Sara. Who are you?' },
+          { id: 's.pronouns.2', nl: 'Wij zijn collega’s.', en: 'We are colleagues.' },
+          { id: 's.pronouns.3', nl: 'Ze helpen mij.', en: 'They help me.' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.pronouns.q', nl: 'Zijn ze nieuw?', en: 'Are they new?' },
+            reply: { id: 'c.pronouns.a', nl: 'Ja. Wij helpen ze.', en: 'Yes. We are helping them.' },
+          },
+        ],
+      },
+      {
+        id: 'l.haveandbe',
+        title: 'I am, I have',
+        words: [
+          { id: 'w.ikben', nl: 'ik ben', en: 'I am (from zijn: to be)', emoji: '🧍', picture: false },
+          { id: 'w.ikheb', nl: 'ik heb', en: 'I have (from hebben: to have)', emoji: '🤲', picture: false },
+          { id: 'w.niet', nl: 'niet', en: 'not', emoji: '🚫', picture: false },
+          { id: 'w.geen', nl: 'geen', en: 'no, not a (before a thing: geen tijd = no time)', emoji: '0️⃣', picture: false },
+        ],
+        sentences: [
+          { id: 's.haveandbe.1', nl: 'Ik heb geen tijd.', en: 'I have no time.' },
+          { id: 's.haveandbe.2', nl: 'Ik ben niet de baas.', en: 'I am not the boss.' },
+          { id: 's.haveandbe.3', nl: 'Ik ben nieuw. Ik heb nog geen buddy.', en: 'I am new. I do not have a buddy yet.' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.haveandbe.q', nl: 'Heb je even tijd?', en: 'Do you have a moment?' },
+            reply: { id: 'c.haveandbe.a', nl: 'Nee, sorry. Nu niet.', en: 'No, sorry. Not now.' },
+          },
+        ],
+      },
+      {
+        id: 'l.onetofour',
+        title: 'One to four',
+        words: [
+          { id: 'w.een', nl: 'één', en: 'one (1)', emoji: '1️⃣' },
+          { id: 'w.twee', nl: 'twee', en: 'two (2)', emoji: '2️⃣' },
+          { id: 'w.drie', nl: 'drie', en: 'three (3)', emoji: '3️⃣' },
+          { id: 'w.vier', nl: 'vier', en: 'four (4)', emoji: '4️⃣' },
+        ],
+        sentences: [
+          { id: 's.onetofour.1', nl: 'Ik heb twee collega’s.', en: 'I have two colleagues.' },
+          { id: 's.onetofour.2', nl: 'Wij hebben één baas.', en: 'We have one boss.' },
+          { id: 's.onetofour.3', nl: 'Eén, twee, drie, vier: dat klopt.', en: 'One, two, three, four: that is right.' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.onetofour.q', nl: 'Zijn jullie met drie?', en: 'Are there three of you?' },
+            reply: { id: 'c.onetofour.a', nl: 'Nee, wij zijn met vier.', en: 'No, there are four of us.' },
+          },
+        ],
+      },
+      {
+        id: 'l.mustcan',
+        title: 'I must, I can',
+        words: [
+          { id: 'w.ikmoet', nl: 'ik moet', en: 'I must, I have to (from moeten)', emoji: '❗', picture: false },
+          { id: 'w.ikkan', nl: 'ik kan', en: 'I can (from kunnen)', emoji: '💪', picture: false },
+          { id: 'w.ikwil', nl: 'ik wil', en: 'I want (from willen)', emoji: '🙏', picture: false },
+          { id: 'w.ikmag', nl: 'ik mag', en: 'I may, I am allowed to (from mogen)', emoji: '🆗', picture: false },
+        ],
+        sentences: [
+          { id: 's.mustcan.1', nl: 'Ik moet naar de wc.', en: 'I have to go to the toilet.' },
+          { id: 's.mustcan.2', nl: 'Ik kan het niet vinden.', en: 'I cannot find it.' },
+          { id: 's.mustcan.3', nl: 'Ik wil helpen. Mag dat?', en: 'I want to help. Is that allowed?' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.mustcan.q', nl: 'Kun je mij helpen?', en: 'Can you help me?' },
+            reply: { id: 'c.mustcan.a', nl: 'Ja, dat kan. Wat moet ik doen?', en: 'Yes, I can. What do I have to do?' },
+          },
+        ],
+      },
+      {
+        id: 'l.fivetoeight',
+        title: 'Five to eight',
+        words: [
+          { id: 'w.vijf', nl: 'vijf', en: 'five (5)', emoji: '5️⃣' },
+          { id: 'w.zes', nl: 'zes', en: 'six (6)', emoji: '6️⃣' },
+          { id: 'w.zeven', nl: 'zeven', en: 'seven (7)', emoji: '7️⃣' },
+          { id: 'w.acht', nl: 'acht', en: 'eight (8)', emoji: '8️⃣' },
+        ],
+        sentences: [
+          { id: 's.fivetoeight.1', nl: 'Ik begin om zeven uur.', en: 'I start at seven o’clock.' },
+          { id: 's.fivetoeight.2', nl: 'Zes en twee is acht.', en: 'Six and two is eight.' },
+          { id: 's.fivetoeight.3', nl: 'Nog vijf keer.', en: 'Five more times.' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.fivetoeight.q', nl: 'Hoeveel collega’s zijn er vandaag?', en: 'How many colleagues are there today?' },
+            reply: { id: 'c.fivetoeight.a', nl: 'Acht: zeven collega’s en ik.', en: 'Eight: seven colleagues and me.' },
+          },
+        ],
+      },
+      {
+        id: 'l.ninetotwelve',
+        title: 'Nine to twelve',
+        words: [
+          { id: 'w.negen', nl: 'negen', en: 'nine (9)', emoji: '9️⃣' },
+          { id: 'w.tien', nl: 'tien', en: 'ten (10)', emoji: '🔟' },
+          { id: 'w.elf', nl: 'elf', en: 'eleven (11)', emoji: '1️⃣1️⃣' },
+          { id: 'w.twaalf', nl: 'twaalf', en: 'twelve (12)', emoji: '1️⃣2️⃣' },
+        ],
+        sentences: [
+          { id: 's.ninetotwelve.1', nl: 'Om twaalf uur ben ik hier.', en: 'At twelve o’clock I am here.', alt: ['Ik ben om twaalf uur hier.'] },
+          { id: 's.ninetotwelve.2', nl: 'Elf of twaalf? Nog een keer graag.', en: 'Eleven or twelve? Once more, please.' },
+          { id: 's.ninetotwelve.3', nl: 'Wij zijn met tien.', en: 'There are ten of us.' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.ninetotwelve.q', nl: 'Begin je om tien uur?', en: 'Do you start at ten o’clock?' },
+            reply: { id: 'c.ninetotwelve.a', nl: 'Nee, om negen uur.', en: 'No, at nine o’clock.' },
+          },
+        ],
+      },
+      {
+        id: 'l.fourteen',
+        title: 'Fourteen to eighteen',
+        words: [
+          { id: 'w.veertien', nl: 'veertien', en: 'fourteen (14)', emoji: '1️⃣4️⃣' },
+          { id: 'w.vijftien', nl: 'vijftien', en: 'fifteen (15)', emoji: '1️⃣5️⃣' },
+          { id: 'w.zestien', nl: 'zestien', en: 'sixteen (16)', emoji: '1️⃣6️⃣' },
+          { id: 'w.achttien', nl: 'achttien', en: 'eighteen (18)', emoji: '1️⃣8️⃣' },
+        ],
+        sentences: [
+          { id: 's.fourteen.1', nl: 'Ik werk vijftien uur.', en: 'I work fifteen hours.' },
+          { id: 's.fourteen.2', nl: 'Nee, niet zestien: veertien.', en: 'No, not sixteen: fourteen.' },
+          { id: 's.fourteen.3', nl: 'Wij zijn met zestien collega’s.', en: 'We are sixteen colleagues.' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.fourteen.q', nl: 'Hoe oud ben je?', en: 'How old are you?' },
+            reply: { id: 'c.fourteen.a', nl: 'Ik ben achttien.', en: 'I am eighteen.' },
+          },
+        ],
+      },
+      {
+        id: 'l.twenty',
+        title: 'Twenty, many, more',
+        words: [
+          { id: 'w.negentien', nl: 'negentien', en: 'nineteen (19)', emoji: '1️⃣9️⃣' },
+          { id: 'w.twintig', nl: 'twintig', en: 'twenty (20)', emoji: '2️⃣0️⃣' },
+          { id: 'w.veel', nl: 'veel', en: 'a lot, many, much', emoji: '📦', picture: 'hook' },
+          { id: 'w.meerdan', nl: 'meer dan', en: 'more than', emoji: '⚖️', picture: false },
+        ],
+        sentences: [
+          { id: 's.twenty.1', nl: 'Twintig is meer dan tien.', en: 'Twenty is more than ten.' },
+          { id: 's.twenty.2', nl: 'Ik heb veel vragen.', en: 'I have a lot of questions.' },
+          { id: 's.twenty.3', nl: 'Ik ben negentien, niet twintig.', en: 'I am nineteen, not twenty.' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.twenty.q', nl: 'Is het veel werk?', en: 'Is it a lot of work?' },
+            reply: { id: 'c.twenty.a', nl: 'Ja, veel. Maar het is niet moeilijk.', en: 'Yes, a lot. But it is not difficult.' },
           },
         ],
       },
@@ -747,6 +938,13 @@ export const units: Unit[] = [
   // learner's own sector stay early. On All topics it sits under Starten (src/content/themes.ts).
   soundsUnit,
   teamworkUnit,
+  // "Wat is er gebeurd?" (u.past: the past tense, "heb … gedaan") and "Waarom? Een reden geven"
+  // (u.reason: want, omdat) right after "Samenwerken" since 5 December 2026 (the owner's choice
+  // after the didactics review): telling what happened and giving a reason are core tasks on the
+  // work floor, and at the very end of the path most learners never got there. Their ids are
+  // the same, so saved progress keeps working.
+  pastUnit,
+  reasonUnit,
   // "Goed communiceren" and "Feedback en overleg" (5 November 2026): right after "Samenwerken",
   // on All topics and on the path: teamwork, communicate, feedback.
   communicateUnit,

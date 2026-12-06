@@ -305,7 +305,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "Sawir internetka loogu talagalay ayaa la weydiiyay: maya edeb leh.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Waxaa la weydiiyay app cusub: marka hore weydii waaxda IT-ga.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Waxaa la weydiiyay waxa calaamad ka dhigan tahay: taxaddar, iyo calaamadda ay tahay.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Waxaa la weydiiyay waxa calaamad ka dhigan tahay: taxaddar, khatarta, iyo waxa aan la samaynayn.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Waxaa la weydiiyay in ay sun tahay: lama qiyaaso, waa la eegaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Waxaa la sheegay in dab jiro: waa yar yahay, sidaas darteed qalabka dab-demiska ayaa la keenaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Waxaa la weydiiyay cidda bannaanka ku haraysa: qofka laftiisa, iyo hawshiisa.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -357,8 +357,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "Waxaa la weydiiyay sida ay ahayd: si fiican, iyo waxa aad samayseen.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Waxaa la weydiiyay sababta aad u wacayso: waad daahaysaa, iyo sababta.", // nieuw, nalezen
-    'c.safereason.a.why': "Waxaa la weydiiyay sababta aad koonka u dhigtay: dhulka qoyan.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Waxaa la weydiiyay sababta marinka loo xiray: saliid, sidaas darteed wareeg.", // nieuw, nalezen
+    'c.safereason.a.why': "Waxaa la weydiiyay sababta albaabku u xiran yahay: dhulka qoyan.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Waxaa la weydiiyay sababta marinka loo xiray: biyo, sidaas darteed wareeg.", // nieuw, nalezen
     'c.askwhy.a.why': "Waxaa la weydiiyay sababta aad jaakadda u xiranaysaan: si uu darawalku idiin arko.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Nabadgelyo diirran maalintaada ugu dambaysa.", // nieuw, nalezen
@@ -386,6 +386,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "Waxaa la codsaday in xeerka la leexiyo: maya edeb leh, iyo sababta.", // nieuw, nalezen
     'c.festival.a.why': "Waxaa la codsaday in si kastaba loo galo: go'aankaagu ma aha, iyo meesha loo tago.", // nieuw, nalezen
     'c.lostchild.a.why': "Waalid walwalsan: degganaan, su'aal, iyo warbixin.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "Waxaa la weydiiyay inay cusub yihiin: haa, annagaana caawinayna.", // nieuw, nalezen
+    'c.haveandbe.a.why': "Waqti yar ayaa lagaa codsaday: hadda maya, si edeb leh.", // nieuw, nalezen
+    'c.onetofour.a.why': "Waxaa la weydiiyay inaad saddex tihiin: maya, iyo tirada saxda ah.", // nieuw, nalezen
+    'c.mustcan.a.why': "Caawin ayaa lagaa codsaday: haa, iyo waxaad samaynayso.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "Waxaa la weydiiyay immisa: tiro, iyo cidda ay yihiin.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "Waxaa la weydiiyay inaad tobanka bilaabayso: maya, iyo waqtiga saxda ah.", // nieuw, nalezen
+    'c.fourteen.a.why': "Da’daada ayaa la weydiiyay: jawaabtani waxay bixisaa tiro.", // nieuw, nalezen
+    'c.twenty.a.why': "Waxaa la weydiiyay inay shaqo badan tahay: haa, laakiin ma adka.", // nieuw, nalezen
   },
 };
 export default t;

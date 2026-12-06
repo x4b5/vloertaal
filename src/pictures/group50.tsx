@@ -41,8 +41,6 @@ import { Arrow, Box, Clock, ExclaimMark, Ground, Hand, Move, PAL, QuestionMark, 
  */
 
 const TINT = '#e3f5ff';
-/** The floor of a dent: a step between the palette's steel and mist. */
-const DENT = '#aab6bf';
 
 /** A wheel seen from the side. */
 function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
@@ -244,29 +242,31 @@ export default {
     </g>
   ),
 
-  // "verzamelen": to collect — products in a blue picking bin; one more goes in (an arrow down).
-  // On the intro card: the red product comes in from the right (off the rack) to above the bin.
+  // "verzamelen": to collect — three different products from round about each go, along their own arrow,
+  // into one blue picking bin that already holds a few.
+  // On the intro card: the red product comes in from the right to above the bin.
   'w.verzamelen': () => (
     <g>
       <Ground cx={60} cy={105} rx={42} ry={4.5} />
       {/* What is in the bin already */}
-      <rect x="26" y="34" width="24" height="34" rx="2.5" fill={PAL.purple} />
-      <rect x="43" y="34" width="7" height="34" rx="2.5" fill={PAL.purpleShade} />
-      <rect x="54" y="44" width="20" height="24" rx="2.5" fill={PAL.yellow} />
-      <rect x="68" y="44" width="6" height="24" rx="2.5" fill={PAL.yellowShade} />
+      <rect x="34" y="52" width="16" height="16" rx="1.5" fill={PAL.yellow} />
+      <rect x="54" y="48" width="14" height="20" rx="1.5" fill={PAL.green} />
       {/* The bin */}
       <Shade color={PAL.blueShade} opacity={1} at={[104, 82, 20, 30]}>
-        <path d="M17 60H103L95 102H25Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="3" strokeLinejoin="round" />
+        <path d="M17 62H103L95 102H25Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="3" strokeLinejoin="round" />
       </Shade>
-      <rect x="13" y="56" width="94" height="10" rx="4" fill={PAL.blueShade} />
-      <rect x="47" y="76" width="26" height="8" rx="4" fill={PAL.blueShade} />
-      <Shine d="M19 59.500H50" color={PAL.blueLight} width={2.6} opacity={0.8} />
-      {/* One more */}
+      <rect x="13" y="58" width="94" height="10" rx="2" fill={PAL.blueShade} />
+      <rect x="47" y="78" width="26" height="8" rx="2" fill={PAL.blueShade} />
+      {/* Three more, from three sides */}
+      <rect x="6" y="10" width="16" height="20" rx="1.5" fill={PAL.purple} />
+      <Arrow from={[20, 34]} to={[34, 50]} color={PAL.sky} width={5} head={9} />
+      <rect x="52" y="6" width="16" height="16" rx="1.5" fill={PAL.orange} />
+      <Arrow from={[60, 26]} to={[60, 44]} color={PAL.sky} width={5} head={9} />
       <Move kind="from" dx={24}>
-        <rect x="80" y="10" width="16" height="22" rx="4" fill={PAL.red} />
-        <rect x="80" y="17" width="16" height="8" fill={PAL.paper} />
+        <rect x="96" y="10" width="16" height="22" rx="2" fill={PAL.red} />
+        <rect x="96" y="17" width="16" height="8" fill={PAL.paper} />
       </Move>
-      <Arrow from={[88, 36]} to={[88, 54]} color={PAL.sky} width={7} head={10} />
+      <Arrow from={[98, 36]} to={[86, 50]} color={PAL.sky} width={5} head={9} />
     </g>
   ),
 
@@ -488,22 +488,26 @@ export default {
     </g>
   ),
 
-  // "de deuk": the dent — a grey door panel seen close up, with one round hollow pressed into it
-  // (dark at the top left, light on its lower edge).
+  // "de deuk": the dent — a small car from the side, and in its front door a clear dent: a hollow pressed
+  // in, dark at the top left, light on its lower edge, with a red ring round it.
   'w.deuk': () => (
     <g>
-      <Shade color={PAL.steel} opacity={0.45} at={[114, 60, 18, 60]}>
-        <rect x="10" y="12" width="100" height="94" rx="9" fill={PAL.mist} />
-      </Shade>
-      <rect x="10" y="86" width="100" height="9" fill={PAL.orange} />
-      <rect x="10" y="92" width="100" height="3" fill={PAL.orangeShade} />
-      <rect x="82" y="22" width="20" height="7" rx="3.500" fill={PAL.slate} />
-      {/* The dent */}
-      <ellipse cx="52" cy="53" rx="29" ry="23" fill={PAL.steel} />
-      <ellipse cx="56" cy="57" rx="23" ry="17" fill={DENT} />
-      <path d="M34 72Q54 84 76 66" fill="none" stroke={PAL.white} strokeWidth="3.4" strokeLinecap="round" opacity=".85" />
-      {/* Creases round it */}
-      <path d="M16 38L23 42M17 68L24 64M52 20V26M86 44L80 47M84 70L78 67" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
+      <Ground cx={60} cy={100} rx={52} ry={4} />
+      {/* The car: body, roof and windows, wheels */}
+      <path d="M8 84V66Q8 58 16 56L32 52L44 36Q48 32 54 32H82Q88 32 92 38L102 52Q112 54 112 64V84Z" fill={PAL.sky} />
+      <path d="M8 76H112V86H8Z" fill={PAL.skyShade} />
+      <path d="M48 38H66V54H38Z" fill={PAL.ice} />
+      <path d="M70 38H84Q88 38 90 42L96 54H70Z" fill={PAL.ice} />
+      <path d="M68 36V84" stroke={PAL.skyShade} strokeWidth="2" />
+      <path d="M30 56V84" stroke={PAL.skyShade} strokeWidth="2" />
+      <circle cx="28" cy="88" r="11" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.6" />
+      <circle cx="28" cy="88" r="4.5" fill={PAL.steel} />
+      <circle cx="92" cy="88" r="11" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.6" />
+      <circle cx="92" cy="88" r="4.5" fill={PAL.steel} />
+      {/* The dent in the front door */}
+      <ellipse cx="50" cy="68" rx="11" ry="8" fill={PAL.skyShade} />
+      <path d="M41 72Q50 79 60 70" fill="none" stroke={PAL.ice} strokeWidth="2.4" strokeLinecap="round" />
+      <circle cx="50" cy="68" r="17" fill="none" stroke={PAL.red} strokeWidth="3.6" />
     </g>
   ),
 

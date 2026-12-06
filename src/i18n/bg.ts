@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Звучи еднакво',
     sayAgain: 'Кажи отново',
     hearMine: 'Чуй себе си', // nieuw, nalezen // nagelezen AI 28 nov
+    speakCheckWords: 'Каза ли всички думи?', // nieuw, nalezen
+    speakCheckColleague: 'Колегите ти биха ли те разбрали?', // nieuw, nalezen
     thenNow: 'Тогава и сега', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Първият ти опит: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Кажи го заедно", // nieuw, nalezen // nagelezen AI 28 nov
@@ -571,6 +573,11 @@ const lang: HelpLanguageSource = {
     cueBack: 'отзад', // nieuw, nalezen
     cueShort: 'кратко', // nieuw, nalezen
     cueLong: 'дълго', // nieuw, nalezen
+    // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
+    readEasyTitle: "Четеш ли лесно на своя език?", // nieuw, nalezen
+    readEasyHint: "Ако не, ще чуваш повече на своя език.", // nieuw, nalezen
+    readEasyYes: "Да, чета лесно", // nieuw, nalezen
+    readEasyNo: "Не, чети ми на глас", // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -915,6 +922,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "Във фризерната камера нося термо облекло.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': "Можеш ли да покараш малко ричтрака?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Не, нямам право. Нямам обучение за това.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "Основи", // nieuw, nalezen
+    'l.pronouns': "аз, ти, ние, те", // nieuw, nalezen
+    'w.ik': "аз", // nieuw, nalezen
+    'w.jij': "ти (също: je)", // nieuw, nalezen
+    'w.wij': "ние (също: we)", // nieuw, nalezen
+    'w.ze': "те (също: тя)", // nieuw, nalezen
+    's.pronouns.1': "Аз съм Сара. Ти кой си?", // nieuw, nalezen
+    's.pronouns.2': "Ние сме колеги.", // nieuw, nalezen
+    's.pronouns.3': "Те ми помагат.", // nieuw, nalezen
+    'c.pronouns.q': "Нови ли са?", // nieuw, nalezen
+    'c.pronouns.a': "Да. Ние им помагаме.", // nieuw, nalezen
+    'l.haveandbe': "Аз съм, аз имам", // nieuw, nalezen
+    'w.ikben': "аз съм (от zijn: съм)", // nieuw, nalezen
+    'w.ikheb': "аз имам (от hebben: имам)", // nieuw, nalezen
+    'w.niet': "не", // nieuw, nalezen
+    'w.geen': "никакъв, нямам (пред нещо: geen tijd = нямам време)", // nieuw, nalezen
+    's.haveandbe.1': "Нямам време.", // nieuw, nalezen
+    's.haveandbe.2': "Аз не съм шефът.", // nieuw, nalezen
+    's.haveandbe.3': "Току-що започвам. Още нямам buddy.", // nieuw, nalezen
+    'c.haveandbe.q': "Имаш ли малко време?", // nieuw, nalezen
+    'c.haveandbe.a': "Не, съжалявам. Не сега.", // nieuw, nalezen
+    'l.onetofour': "От едно до четири", // nieuw, nalezen
+    'w.een': "едно (1)", // nieuw, nalezen
+    'w.twee': "две (2)", // nieuw, nalezen
+    'w.drie': "три (3)", // nieuw, nalezen
+    'w.vier': "четири (4)", // nieuw, nalezen
+    's.onetofour.1': "Имам двама колеги.", // nieuw, nalezen
+    's.onetofour.2': "Имаме един шеф.", // nieuw, nalezen
+    's.onetofour.3': "Едно, две, три, четири: точно така.", // nieuw, nalezen
+    'c.onetofour.q': "Трима ли сте?", // nieuw, nalezen
+    'c.onetofour.a': "Не, четирима сме.", // nieuw, nalezen
+    'l.mustcan': "Трябва, мога", // nieuw, nalezen
+    'w.ikmoet': "трябва (от moeten)", // nieuw, nalezen
+    'w.ikkan': "мога (от kunnen)", // nieuw, nalezen
+    'w.ikwil': "искам (от willen)", // nieuw, nalezen
+    'w.ikmag': "може ли, разрешено ми е (от mogen)", // nieuw, nalezen
+    's.mustcan.1': "Трябва да отида до тоалетната.", // nieuw, nalezen
+    's.mustcan.2': "Не мога да го намеря.", // nieuw, nalezen
+    's.mustcan.3': "Искам да помогна. Може ли?", // nieuw, nalezen
+    'c.mustcan.q': "Можеш ли да ми помогнеш?", // nieuw, nalezen
+    'c.mustcan.a': "Да, мога. Какво трябва да направя?", // nieuw, nalezen
+    'l.fivetoeight': "От пет до осем", // nieuw, nalezen
+    'w.vijf': "пет (5)", // nieuw, nalezen
+    'w.zes': "шест (6)", // nieuw, nalezen
+    'w.zeven': "седем (7)", // nieuw, nalezen
+    'w.acht': "осем (8)", // nieuw, nalezen
+    's.fivetoeight.1': "Започвам в седем часа.", // nieuw, nalezen
+    's.fivetoeight.2': "Шест и две прави осем.", // nieuw, nalezen
+    's.fivetoeight.3': "Още пет пъти.", // nieuw, nalezen
+    'c.fivetoeight.q': "Колко колеги има днес?", // nieuw, nalezen
+    'c.fivetoeight.a': "Осем: седем колеги и аз.", // nieuw, nalezen
+    'l.ninetotwelve': "От девет до дванайсет", // nieuw, nalezen
+    'w.negen': "девет (9)", // nieuw, nalezen
+    'w.tien': "десет (10)", // nieuw, nalezen
+    'w.elf': "единайсет (11)", // nieuw, nalezen
+    'w.twaalf': "дванайсет (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "В дванайсет часа съм тук.", // nieuw, nalezen
+    's.ninetotwelve.2': "Единайсет или дванайсет? Още веднъж, моля.", // nieuw, nalezen
+    's.ninetotwelve.3': "Ние сме десет души.", // nieuw, nalezen
+    'c.ninetotwelve.q': "Започваш ли в десет часа?", // nieuw, nalezen
+    'c.ninetotwelve.a': "Не, в девет часа.", // nieuw, nalezen
+    'l.fourteen': "От четиринайсет до осемнайсет", // nieuw, nalezen
+    'w.veertien': "четиринайсет (14)", // nieuw, nalezen
+    'w.vijftien': "петнайсет (15)", // nieuw, nalezen
+    'w.zestien': "шестнайсет (16)", // nieuw, nalezen
+    'w.achttien': "осемнайсет (18)", // nieuw, nalezen
+    's.fourteen.1': "Работя петнайсет часа.", // nieuw, nalezen
+    's.fourteen.2': "Не, не шестнайсет: четиринайсет.", // nieuw, nalezen
+    's.fourteen.3': "Ние сме шестнайсет колеги.", // nieuw, nalezen
+    'c.fourteen.q': "На колко години си?", // nieuw, nalezen
+    'c.fourteen.a': "На осемнайсет съм.", // nieuw, nalezen
+    'l.twenty': "Двайсет, много, повече", // nieuw, nalezen
+    'w.negentien': "деветнайсет (19)", // nieuw, nalezen
+    'w.twintig': "двайсет (20)", // nieuw, nalezen
+    'w.veel': "много", // nieuw, nalezen
+    'w.meerdan': "повече от", // nieuw, nalezen
+    's.twenty.1': "Двайсет е повече от десет.", // nieuw, nalezen
+    's.twenty.2': "Имам много въпроси.", // nieuw, nalezen
+    's.twenty.3': "На деветнайсет съм, не на двайсет.", // nieuw, nalezen
+    'c.twenty.q': "Много работа ли е?", // nieuw, nalezen
+    'c.twenty.a': "Да, много. Но не е трудно.", // nieuw, nalezen
   },
 };
 

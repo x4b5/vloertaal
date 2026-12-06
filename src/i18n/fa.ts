@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'مثل هم شنیده می‌شود',
     sayAgain: 'دوباره بگویید',
     hearMine: 'صدای خودتان را بشنوید', // nieuw, nalezen // nagelezen AI 28 nov
+    speakCheckWords: 'همه کلمه‌ها را گفتید؟', // nieuw, nalezen
+    speakCheckColleague: 'آیا همکارانتان حرفتان را می‌فهمند؟', // nieuw, nalezen
     thenNow: 'قبلاً و حالا', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'بار اول شما: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "با هم بگویید", // nieuw, nalezen // nagelezen AI 28 nov
@@ -571,6 +573,11 @@ const lang: HelpLanguageSource = {
     cueShort: 'کوتاه', // nieuw, nalezen
     cueLong: 'بلند', // nieuw, nalezen
     commLabel: "ارتباط", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
+    readEasyTitle: "آیا به زبان خودتان راحت می‌خوانید؟", // nieuw, nalezen
+    readEasyHint: "اگر نه، بیشتر به زبان خودتان می‌شنوید.", // nieuw, nalezen
+    readEasyYes: "بله، راحت می‌خوانم", // nieuw, nalezen
+    readEasyNo: "نه، برایم بخوان", // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -915,6 +922,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "در اتاق انجماد لباس گرم می‌پوشم.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': "می‌توانی یک لحظه با ریچ‌تراک کار کنی؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "نه، اجازه ندارم. برایش آموزش ندیده‌ام.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "پایه", // nieuw, nalezen
+    'l.pronouns': "من، تو، ما، آن‌ها", // nieuw, nalezen
+    'w.ik': "من", // nieuw, nalezen
+    'w.jij': "تو (همچنین: je)", // nieuw, nalezen
+    'w.wij': "ما (همچنین: we)", // nieuw, nalezen
+    'w.ze': "آن‌ها (همچنین: او، یک زن)", // nieuw, nalezen
+    's.pronouns.1': "من سارا هستم. تو کی هستی؟", // nieuw, nalezen
+    's.pronouns.2': "ما همکاریم.", // nieuw, nalezen
+    's.pronouns.3': "آن‌ها به من کمک می‌کنند.", // nieuw, nalezen
+    'c.pronouns.q': "آن‌ها تازه‌واردند؟", // nieuw, nalezen
+    'c.pronouns.a': "بله. ما به آن‌ها کمک می‌کنیم.", // nieuw, nalezen
+    'l.haveandbe': "من هستم، من دارم", // nieuw, nalezen
+    'w.ikben': "من هستم (از zijn: بودن)", // nieuw, nalezen
+    'w.ikheb': "من دارم (از hebben: داشتن)", // nieuw, nalezen
+    'w.niet': "نه، نَ… (منفی)", // nieuw, nalezen
+    'w.geen': "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)", // nieuw, nalezen
+    's.haveandbe.1': "وقت ندارم.", // nieuw, nalezen
+    's.haveandbe.2': "من رئیس نیستم.", // nieuw, nalezen
+    's.haveandbe.3': "من تازه شروع کرده‌ام. هنوز buddy ندارم.", // nieuw, nalezen
+    'c.haveandbe.q': "یک لحظه وقت داری؟", // nieuw, nalezen
+    'c.haveandbe.a': "نه، ببخشید. الان نه.", // nieuw, nalezen
+    'l.onetofour': "یک تا چهار", // nieuw, nalezen
+    'w.een': "یک (1)", // nieuw, nalezen
+    'w.twee': "دو (2)", // nieuw, nalezen
+    'w.drie': "سه (3)", // nieuw, nalezen
+    'w.vier': "چهار (4)", // nieuw, nalezen
+    's.onetofour.1': "دو همکار دارم.", // nieuw, nalezen
+    's.onetofour.2': "ما یک رئیس داریم.", // nieuw, nalezen
+    's.onetofour.3': "یک، دو، سه، چهار: درست است.", // nieuw, nalezen
+    'c.onetofour.q': "شما سه نفرید؟", // nieuw, nalezen
+    'c.onetofour.a': "نه، ما چهار نفریم.", // nieuw, nalezen
+    'l.mustcan': "باید، می‌توانم", // nieuw, nalezen
+    'w.ikmoet': "باید (از moeten)", // nieuw, nalezen
+    'w.ikkan': "می‌توانم (از kunnen)", // nieuw, nalezen
+    'w.ikwil': "می‌خواهم (از willen)", // nieuw, nalezen
+    'w.ikmag': "اجازه دارم (از mogen)", // nieuw, nalezen
+    's.mustcan.1': "باید به دستشویی بروم.", // nieuw, nalezen
+    's.mustcan.2': "نمی‌توانم پیدایش کنم.", // nieuw, nalezen
+    's.mustcan.3': "می‌خواهم کمک کنم. اجازه هست؟", // nieuw, nalezen
+    'c.mustcan.q': "می‌توانی به من کمک کنی؟", // nieuw, nalezen
+    'c.mustcan.a': "بله، می‌توانم. چه کار باید بکنم؟", // nieuw, nalezen
+    'l.fivetoeight': "پنج تا هشت", // nieuw, nalezen
+    'w.vijf': "پنج (5)", // nieuw, nalezen
+    'w.zes': "شش (6)", // nieuw, nalezen
+    'w.zeven': "هفت (7)", // nieuw, nalezen
+    'w.acht': "هشت (8)", // nieuw, nalezen
+    's.fivetoeight.1': "ساعت هفت شروع می‌کنم.", // nieuw, nalezen
+    's.fivetoeight.2': "شش و دو می‌شود هشت.", // nieuw, nalezen
+    's.fivetoeight.3': "پنج بار دیگر.", // nieuw, nalezen
+    'c.fivetoeight.q': "امروز چند همکار هستند؟", // nieuw, nalezen
+    'c.fivetoeight.a': "هشت نفر: هفت همکار و من.", // nieuw, nalezen
+    'l.ninetotwelve': "نه تا دوازده", // nieuw, nalezen
+    'w.negen': "نه (9)", // nieuw, nalezen
+    'w.tien': "ده (10)", // nieuw, nalezen
+    'w.elf': "یازده (11)", // nieuw, nalezen
+    'w.twaalf': "دوازده (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "ساعت دوازده اینجا هستم.", // nieuw, nalezen
+    's.ninetotwelve.2': "یازده یا دوازده؟ لطفاً یک بار دیگر.", // nieuw, nalezen
+    's.ninetotwelve.3': "ما ده نفریم.", // nieuw, nalezen
+    'c.ninetotwelve.q': "ساعت ده شروع می‌کنی؟", // nieuw, nalezen
+    'c.ninetotwelve.a': "نه، ساعت نه.", // nieuw, nalezen
+    'l.fourteen': "چهارده تا هجده", // nieuw, nalezen
+    'w.veertien': "چهارده (14)", // nieuw, nalezen
+    'w.vijftien': "پانزده (15)", // nieuw, nalezen
+    'w.zestien': "شانزده (16)", // nieuw, nalezen
+    'w.achttien': "هجده (18)", // nieuw, nalezen
+    's.fourteen.1': "پانزده ساعت کار می‌کنم.", // nieuw, nalezen
+    's.fourteen.2': "نه، شانزده نه: چهارده.", // nieuw, nalezen
+    's.fourteen.3': "ما شانزده همکاریم.", // nieuw, nalezen
+    'c.fourteen.q': "چند سالت است؟", // nieuw, nalezen
+    'c.fourteen.a': "هجده سالم است.", // nieuw, nalezen
+    'l.twenty': "بیست، زیاد، بیشتر", // nieuw, nalezen
+    'w.negentien': "نوزده (19)", // nieuw, nalezen
+    'w.twintig': "بیست (20)", // nieuw, nalezen
+    'w.veel': "زیاد، خیلی", // nieuw, nalezen
+    'w.meerdan': "بیشتر از", // nieuw, nalezen
+    's.twenty.1': "بیست بیشتر از ده است.", // nieuw, nalezen
+    's.twenty.2': "خیلی سؤال دارم.", // nieuw, nalezen
+    's.twenty.3': "نوزده سالم است، نه بیست.", // nieuw, nalezen
+    'c.twenty.q': "کار زیادی است؟", // nieuw, nalezen
+    'c.twenty.a': "بله، زیاد. ولی سخت نیست.", // nieuw, nalezen
   },
 };
 

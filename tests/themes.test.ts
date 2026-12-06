@@ -125,8 +125,9 @@ describe('the screens show the themes as plain headers (never a button)', () => 
     expect(m.match(/<ul /g)).toHaveLength(1);
     expect(m.match(/class="topic-row/g)).toHaveLength(units.length);
     expect(m).toContain('Pierwsze kroki');
-    // Starten: Eerste werkdag, Hulp vragen, Instructies, Slimme hulpmiddelen, Getallen en gegevens, Klanken.
-    expect(m).toContain('aria-label="Pierwsze kroki · Starten · 2 / 6 tematów"');
+    // Starten: Eerste werkdag, Hulp vragen, Basis, Instructies, Slimme hulpmiddelen, Getallen en
+    // gegevens, Klanken ("Basis": owner's choice, 5 December 2026, after the didactics review).
+    expect(m).toContain('aria-label="Pierwsze kroki · Starten · 2 / 7 tematów"');
     // The count is for screen readers only: no "2 / 3" under a header, no check until all are done.
     const start = m.match(/<li class="theme-head[^"]*" data-theme="theme.start"[\s\S]*?<\/li>/)![0];
     expect(start).not.toMatch(/\d+ \/ \d+<|rb-count/);
@@ -156,11 +157,12 @@ describe('the screens show the themes as plain headers (never a button)', () => 
   });
 
   it('All topics: a calm check once every topic of a theme is done', () => {
-    const m = html(createElement(AllTopics, { progress: progress({ completed: done('u.firstday', 'u.help', 'u.do', 'u.tools', 'u.data', 'u.sounds') }), lang: pl(), onBack: () => {}, onOpen: () => {} }));
+    const m = html(createElement(AllTopics, { progress: progress({ completed: done('u.firstday', 'u.help', 'u.basis', 'u.do', 'u.tools', 'u.data', 'u.sounds') }), lang: pl(), onBack: () => {}, onOpen: () => {} }));
     const start = m.match(/<li class="theme-head[^"]*" data-theme="theme.start"[\s\S]*?<\/li>/)![0];
     expect(start).toContain('theme-head-done');
     expect(start).toContain('theme-check');
-    expect(start).toContain('aria-label="Pierwsze kroki · Starten · 6 / 6 tematów"');
+    // owner's choice, 5 December 2026, after the didactics review: "Basis" makes Starten 7 topics.
+    expect(start).toContain('aria-label="Pierwsze kroki · Starten · 7 / 7 tematów"');
   });
 
   it('"Jouw sector" without a sector: only the sector topics the learner started count', () => {

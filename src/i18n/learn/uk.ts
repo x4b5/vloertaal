@@ -310,7 +310,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "Просять фото для інтернету: ввічливе «ні».", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Питають про новий застосунок: спершу запитай IT-відділ.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Питають, що означає знак: обережно, і який це знак.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Питають, що означає знак: обережно, яка небезпека і чого не робити.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Питають, чи це отруйне: ти не вгадуєш, а перевіряєш.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Кажуть про пожежу: вона невелика, тож ти береш вогнегасник.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Питають, хто залишається зовні: ти, і твоє завдання.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -362,8 +362,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "Питають, як усе пройшло: добре, і що ви робили.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Питають, чому ти дзвониш: ти будеш пізніше, і причина.", // nieuw, nalezen
-    'c.safereason.a.why': "Питають, чому ти ставиш конус: мокра підлога.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Питають, чому коридор загороджено: мастило, тож треба обійти.", // nieuw, nalezen
+    'c.safereason.a.why': "Питають, чому двері зачинені: мокра підлога.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Питають, чому коридор загороджено: вода, тож треба обійти.", // nieuw, nalezen
     'c.askwhy.a.why': "Питають, навіщо жилет: щоб водій тебе бачив.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Тепле прощання в останній день.", // nieuw, nalezen
@@ -391,6 +391,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "Просять порушити правило: ввічливе «ні», і чому.", // nieuw, nalezen
     'c.festival.a.why': "Просять пустити все одно: не тобі вирішувати, і куди йти.", // nieuw, nalezen
     'c.lostchild.a.why': "Батьки хвилюються: спокій, запитання й повідомлення.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "Питають, чи вони нові: так, і ми їм допомагаємо.", // nieuw, nalezen
+    'c.haveandbe.a.why': "Просять хвилинку: не зараз, сказано ввічливо.", // nieuw, nalezen
+    'c.onetofour.a.why': "Питають, чи вас троє: ні, і правильне число.", // nieuw, nalezen
+    'c.mustcan.a.why': "Просять допомогти: так, і що треба робити.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "Питають, скільки: число, і хто це.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "Питають, чи ти починаєш о десятій: ні, і правильний час.", // nieuw, nalezen
+    'c.fourteen.a.why': "Питають про вік: ця відповідь називає число.", // nieuw, nalezen
+    'c.twenty.a.why': "Питають, чи це багато роботи: так, але не важко.", // nieuw, nalezen
   },
 };
 

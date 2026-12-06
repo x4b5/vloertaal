@@ -4695,7 +4695,7 @@ const t: CultureTranslation = {
     'c.unwell.o3': "Tu le dis à ton employeur quand tu reviens.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.unwell.w': "Si tu préviens à temps, en général les jours de maladie ne comptent pas comme jours de congé. Alors tu peux encore utiliser ces jours plus tard.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.injury': "Blessure au travail : note tout", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.injury.b': "Tu t’es fait mal au travail ? Note ce qui s’est passé, quand et où, et qui l’a vu. Prends des photos, et garde tous les papiers du médecin. Demande une copie du rapport d’accident. Tu t’es fait mal parce que le travail n’était pas sûr ? Alors, en général, ton employeur doit payer ton dommage. Tu n’as pas besoin de prouver que c’était sa faute : l’employeur doit montrer qu’il a fait assez pour ta sécurité. Demande conseil avant de signer quoi que ce soit. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.injury.b': "Tu t’es fait mal au travail ? Note ce qui s’est passé, quand et où, et qui l’a vu. Prends des photos, et garde tous les papiers du médecin. Demande une copie du rapport d’accident. Tu t’es fait mal parce que le travail n’était pas sûr ? Alors, en général, ton employeur doit t’indemniser. Tu n’as pas besoin de prouver que c’était sa faute : l’employeur doit montrer qu’il a fait assez pour ta sécurité. Demande conseil avant de signer quoi que ce soit. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.injury.p': "Je peux avoir une copie du rapport ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.injury.s': "Tu te blesses à la main sur une machine sans protection. Plus tard, ton patron te demande de signer un papier : “C’était ma propre faute.” Que fais-tu ?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.injury.o1': "Tu ne signes pas. Tu demandes d’abord conseil.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5208,7 +5208,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "par accident (pas exprès)", // nieuw, nalezen
     's.happened.1': "Qu’est-ce qui s’est passé ?", // nieuw, nalezen
     's.happened.2': "La machine s’est arrêtée.", // nieuw, nalezen
-    's.happened.3': "J’ai cassé un verre par accident.", // nieuw, nalezen
+    's.happened.3': "J’ai cassé un bouton par accident.", // nieuw, nalezen
     'c.happened.q': "Qui l’a vu ?", // nieuw, nalezen
     'c.happened.a': "Moi. Je l’ai signalé tout de suite.", // nieuw, nalezen
     'l.yesterday': "Hier", // nieuw, nalezen
@@ -5220,7 +5220,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "envoyé (de sturen : envoyer)", // nieuw, nalezen
     's.yesterday.1': "J’étais malade hier.", // nieuw, nalezen
     's.yesterday.2': { m: "Je suis allé chez le médecin.", f: "Je suis allée chez le médecin.", x: "J’ai vu le médecin." }, // nieuw, nalezen
-    's.yesterday.3': "J’ai envoyé un mail il y a deux jours.", // nieuw, nalezen
+    's.yesterday.3': "J’ai envoyé une photo il y a deux jours.", // nieuw, nalezen
     'c.yesterday.q': "Tu étais où hier ?", // nieuw, nalezen
     'c.yesterday.a': "J’étais malade. J’ai appelé à sept heures.", // nieuw, nalezen
     'l.howwasit': "Comment ça s’est passé ?", // nieuw, nalezen
@@ -5278,9 +5278,9 @@ const t: CultureTranslation = {
     'w.wekker': "le réveil", // nieuw, nalezen
     's.because.1': "Je suis en retard, car j’ai un pneu crevé.", // nieuw, nalezen
     's.because.2': "J’ai dormi trop longtemps, car mon réveil n’a pas sonné.", // nieuw, nalezen
-    's.because.3': "Le bus ne circule pas, car il y a une grève.", // nieuw, nalezen
+    's.because.3': "Je ne viens pas, car je suis malade.", // nieuw, nalezen
     'c.because.q': "Pourquoi tu appelles ?", // nieuw, nalezen
-    'c.because.a': "J’aurai un peu de retard, car il y a un bouchon.", // nieuw, nalezen
+    'c.because.a': "Je suis en retard, car il y a une grève.", // nieuw, nalezen
     'l.safereason': "Une règle a une raison", // nieuw, nalezen
     'w.omdat': "parce que (le verbe va à la fin)", // nieuw, nalezen
     'w.beschermen': "protéger", // nieuw, nalezen
@@ -5288,11 +5288,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "glisser", // nieuw, nalezen
     'w.veiligheid': "la sécurité", // nieuw, nalezen
     'w.nat': "mouillé", // nieuw, nalezen
-    's.safereason.1': "Je porte des gants, parce que le couteau est coupant.", // nieuw, nalezen
+    's.safereason.1': "Je porte des gants, parce que c’est dangereux.", // nieuw, nalezen
     's.safereason.2': "Je marche lentement, parce que le sol est mouillé.", // nieuw, nalezen
     's.safereason.3': "On soulève le carton ensemble, parce qu’il est lourd.", // nieuw, nalezen
-    'c.safereason.q': "Pourquoi tu poses ce cône ?", // nieuw, nalezen
-    'c.safereason.a': "Parce que le sol est mouillé. Comme ça, personne ne glisse.", // nieuw, nalezen
+    'c.safereason.q': "Pourquoi la porte est fermée ?", // nieuw, nalezen
+    'c.safereason.a': "Parce que le sol est mouillé. Comme ça, tu ne glisses pas.", // nieuw, nalezen
     'l.thatswhy': "C’est pour ça", // nieuw, nalezen
     'w.daarom': "c’est pour ça, donc", // nieuw, nalezen
     'w.afzetten': "fermer, baliser (mettre un ruban ou une barrière autour d’un endroit)", // nieuw, nalezen
@@ -5300,11 +5300,11 @@ const t: CultureTranslation = {
     'w.omlopen': "faire le tour (prendre un autre chemin)", // nieuw, nalezen
     'w.voorlopig': "pour l’instant (jusqu’à ce que ça change)", // nieuw, nalezen
     'w.gevolg': "le résultat, la conséquence", // nieuw, nalezen
-    's.thatswhy.1': "Il y a du verre par terre. C’est pour ça que je le balaie tout de suite.", // nieuw, nalezen
-    's.thatswhy.2': "La machine perd de l’huile. C’est pour ça que je l’éteins.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Je suis très fatigué. C’est pour ça que je demande une petite pause.", f: "Je suis très fatiguée. C’est pour ça que je demande une petite pause.", x: "Je n’ai plus d’énergie. C’est pour ça que je demande une petite pause." }, // nieuw, nalezen
+    's.thatswhy.1': "Il y a des déchets par terre. C’est pour ça que je les balaie tout de suite.", // nieuw, nalezen
+    's.thatswhy.2': "La machine est en panne. C’est pour ça que je l’éteins.", // nieuw, nalezen
+    's.thatswhy.3': "J’ai mal au dos. C’est pour ça que je demande une pause.", // nieuw, nalezen
     'c.thatswhy.q': "Pourquoi le couloir est fermé ?", // nieuw, nalezen
-    'c.thatswhy.a': "Il y a de l’huile par terre. C’est pour ça que tu dois faire le tour.", // nieuw, nalezen
+    'c.thatswhy.a': "Il y a de l’eau par terre. C’est pour ça que tu dois faire le tour.", // nieuw, nalezen
     'l.askwhy': "Je peux demander pourquoi ?", // nieuw, nalezen
     'w.zodat': "pour que (le verbe va à la fin)", // nieuw, nalezen
     'w.bedoeling': "l’idée, le but (ce que quelqu’un veut qu’il se passe)", // nieuw, nalezen
@@ -5313,7 +5313,7 @@ const t: CultureTranslation = {
     'w.nut': "l’utilité, l’intérêt (à quoi sert quelque chose)", // nieuw, nalezen
     'w.voorstel': "la proposition (une idée que tu donnes)", // nieuw, nalezen
     's.askwhy.1': "Je peux demander pourquoi ?", // nieuw, nalezen
-    's.askwhy.2': "Quel est le but de cette règle ?", // nieuw, nalezen
+    's.askwhy.2': "Quel est le but de ce formulaire ?", // nieuw, nalezen
     's.askwhy.3': "Maintenant je comprends. C’est logique.", // nieuw, nalezen
     'c.askwhy.q': "Pourquoi on porte un gilet ici ?", // nieuw, nalezen
     'c.askwhy.a': "Pour que le chauffeur nous voie bien.", // nieuw, nalezen

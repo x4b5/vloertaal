@@ -1,9 +1,9 @@
 import type { JSX, ReactNode } from 'react';
 import { CastHead } from '../components/Characters';
 import type { CharacterId } from '../components/Characters';
-import { Arrow, Bubble, Calendar, Clock, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { Arrow, Bubble, Calendar, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { HardHat } from './gear';
-import { Bust } from './bust';
+import { Bust, StrangerBust } from './bust';
 
 /** Word pictures, group 10 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -343,19 +343,22 @@ export default {
     </g>
   ),
 
-  // "solliciteren": to apply — Amina's hand hands over her CV, Henk's hand reaches for it.
-  // On the intro card her hand brings the CV up from below, towards Henk.
-  // On the intro card it plays once and slowly (it happens once: the CV is handed over).
+  // "solliciteren": to apply — Jada hands her CV across the desk to Henk, who sits behind it and
+  // reaches for it with an open hand.
+  // On the intro card her hand brings the CV over to Henk, once and slowly (it happens once).
   'w.solliciteren': () => (
     <g>
-      <Move kind="from" dx={-16} dy={26} once>
-        <CvSheet x={20} y={32} w={44} h={58} who="amina" rot={-8} id="g10-sol-cv" />
-        {/* Her hand holds the sheet by its lower edge, between thumb and finger (hands of 5 December 2026) */}
-        <Hand pose="pinch" x={28.2} y={115.8} rotate={8} scale={0.7} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
+      {/* Henk behind his desk */}
+      <Bust who="henk" x={88} y={118} scale={0.58} expr="pleased" />
+      <rect x="54" y="98" width="66" height="8" rx="1" fill={PAL.wood} />
+      <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
+      <Hand pose="side" x={82} y={90} rotate={-90} scale={0.5} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={20} />
+      {/* Jada, handing over her CV */}
+      <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" />
+      <Move kind="from" dx={-16} dy={14} once>
+        <CvSheet x={46} y={40} w={30} h={40} who="jada" rot={6} id="g10-sol-cv" />
+        <Hand pose="pinch" x={50} y={108} rotate={10} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={20} />
       </Move>
-      {/* His flat hand, palm up, ready to take it */}
-      <Hand pose="side" x={104} y={114} rotate={-52} scale={0.72} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={40} />
-      <CurveArrow from={[64, 24]} to={[98, 52]} bend={14} color={PAL.sky} width={6} head={11} />
     </g>
   ),
 
@@ -560,25 +563,24 @@ export default {
     </g>
   ),
 
-  // "afpakken": to take away — a hand snatches the passport from an open hand. Warning sign. On
-  // the intro card (docs/tekenstijl.md "Beweging", the last round, 5 November 2026) the passport goes from her open hand away to his, at an
-  // even pace (one slide, nothing rough): away from someone, which "pakken" (to take) does not say.
-  // On the intro card it plays once and slowly (it happens once: it is taken away).
+  // "afpakken": to take away — two people: a man in a dark suit (the faceless stranger) has taken
+  // Amina's passport out of her hand and holds it up, away from her; her empty hand still reaches for
+  // it, and one red arrow says where it went. On the intro card (docs/tekenstijl.md "Beweging", the
+  // last round) the passport goes from her hand away to his, at an even pace, once and slowly.
   'w.afpakken': () => (
     <g>
-      <Hand pose="open" x={30} y={118} rotate={32} scale={0.72} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      <Move kind="from" dx={-30} dy={24} once>
-        <Passport cx={78} cy={52} s={0.48} rot={12} />
-        {/* His hand has the passport by its edge, thumb on top */}
-        <Hand pose="pinch" x={115.8} y={66.7} rotate={-78} scale={0.72} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} />
+      <Bust who="amina" x={28} y={124} scale={0.54} emotion="worried" />
+      <StrangerBust x={94} y={124} scale={0.54} />
+      {/* Her empty hand, reaching after it */}
+      <Hand pose="open" x={48} y={98} rotate={40} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={20} />
+      <Move kind="from" dx={-30} dy={20} once>
+        <Passport cx={80} cy={62} s={0.46} rot={8} />
+        <Hand pose="pinch" x={80} y={98} rotate={-12} scale={0.6} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={20} />
       </Move>
       <Move kind="show">
-        <Motion x={58} y={52} dir={180} spread={50} n={3} len={8} gap={4} color={PAL.line} width={3.4} />
+        <Motion x={60} y={62} dir={180} spread={50} n={3} len={7} gap={4} color={PAL.line} width={3.2} />
       </Move>
-      <Arrow from={[56, 18]} to={[100, 18]} color={PAL.red} width={6} head={10} />
-      <circle cx="22" cy="28" r="13" fill={PAL.redShade} transform="translate(0 1.5)" />
-      <circle cx="22" cy="28" r="13" fill={PAL.red} />
-      <ExclaimMark x={22} y={28} size={18} color={PAL.white} />
+      <Arrow from={[34, 26]} to={[70, 26]} color={PAL.red} width={6} head={10} />
     </g>
   ),
 
@@ -668,35 +670,42 @@ export default {
     </g>
   ),
 
-  // "de werkzoekende": the job seeker — Amina looks at the job ads through a magnifier.
+  // "de werkzoekende": the job seeker — Amina at a laptop with job ads on its screen (a card with a
+  // hard hat, one with a box), holding a big magnifier over them: she is looking for work.
   'w.werkzoekende': () => (
     <g>
-      <rect x="58" y="10" width="54" height="62" rx="5" fill={PAL.cardShade} transform="translate(0 3)" />
-      <rect x="58" y="10" width="54" height="62" rx="5" fill={PAL.card} />
-      <JobCard x={62} y={16} icon="box" rot={-3} />
-      <JobCard x={84} y={34} icon="hat" rot={4} />
-      <Bust who="amina" x={37.6} y={122} scale={0.6} expr="thinking" />
-      <path d="M61 93L76 72" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
-      <circle cx="84" cy="58" r="16" fill={TINT} opacity=".55" />
-      <circle cx="84" cy="58" r="16" fill="none" stroke={PAL.slate} strokeWidth="5" />
-      <Shine d="M75 52A10 10 0 0 1 80 47" width={3} opacity={0.8} />
-      {/* Her fist round the handle (the grip pose) */}
-      <Hand pose="grip" x={75.4} y={86.5} rotate={-54.5} scale={0.52} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* The laptop, its screen turned a little to us */}
+      <path d="M52 92H116L112 100H48Z" fill={PAL.steel} />
+      <rect x="58" y="34" width="54" height="58" rx="2" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.4" />
+      <rect x="62" y="38" width="46" height="50" rx="1" fill={TINT} />
+      <JobCard x={64} y={42} icon="hat" rot={-3} />
+      <JobCard x={80} y={52} icon="box" rot={4} />
+      <Bust who="amina" x={30} y={124} scale={0.6} expr="thinking" />
+      {/* The magnifier, big over the ads */}
+      <path d="M58 92L70 72" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
+      <circle cx="78" cy="58" r="17" fill={TINT} opacity=".45" />
+      <circle cx="78" cy="58" r="17" fill="none" stroke={PAL.slate} strokeWidth="5" />
+      <Shine d="M68 52A11 11 0 0 1 74 46" width={3} opacity={0.8} />
+      <Hand pose="grip" x={62.6} y={88.4} rotate={-59} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 
-  // "de training": the training — Henk teaches at the whiteboard; two co-workers listen.
+  // "de training": the training (practice on the job, not the classroom of "de cursus") — Henk and Bram
+  // at the control panel of a machine, each with a finger on a button: Henk shows how it goes and Bram
+  // does it with him: he learns by doing it.
   'w.training': () => (
     <g>
-      <rect x="40" y="10" width="70" height="50" rx="4" fill={PAL.steel} />
-      <rect x="43" y="13" width="64" height="44" rx="2" fill={PAL.white} />
-      <rect x="54" y="30" width="18" height="16" rx="1.5" fill={PAL.card} />
-      <Arrow from={[64, 26]} to={[64, 16]} color={PAL.sky} width={4} head={7} />
-      <Tick x={92} y={35} r={9} />
-      <Bust who="henk" x={28.7} y={88} scale={0.42} expr="pleased" />
-      <path d="M32 66L52 42" stroke={PAL.cardDark} strokeWidth="3" strokeLinecap="round" />
-      <Bust who="amina" x={62} y={122} scale={0.36} expr="neutral" />
-      <Bust who="bram" x={94.5} y={122} scale={0.36} expr="neutral" flip />
+      <Bust who="henk" x={28} y={104} scale={0.52} expr="pleased" />
+      <Bust who="bram" x={92} y={104} scale={0.52} expr="thinking" flip />
+      {/* The control panel between them, in front */}
+      <rect x="22" y="82" width="76" height="30" rx="2" fill={PAL.steelDark} transform="translate(2 3)" />
+      <rect x="22" y="82" width="76" height="30" rx="2" fill={PAL.steel} />
+      <rect x="26" y="86" width="68" height="22" rx="1" fill={PAL.mist} />
+      <circle cx="46" cy="97" r="6" fill={PAL.ok} />
+      <circle cx="74" cy="97" r="6" fill={PAL.red} />
+      {/* Henk's finger on the green button, Bram's on the red one: he does it with him */}
+      <Hand pose="press" x={42} y={124} rotate={12} scale={0.52} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={12} />
+      <Hand pose="press" x={76} y={124} rotate={-12} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={12} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

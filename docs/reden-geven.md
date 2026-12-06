@@ -30,7 +30,7 @@ meteen ernaast (de regel van "Zet het woord vooraan").
 |---|---|---|---|
 | `because` | Te laat? Zeg waarom | *want* | te laat, lekke band, staking, verslapen |
 | `safereason` | Een regel heeft een reden | *omdat* | handschoenen, natte vloer, zwaar tillen |
-| `thatswhy` | Daarom | *daarom* | glas opvegen, machine uitzetten, gang afgezet |
+| `thatswhy` | Daarom | *daarom* | afval opvegen, machine uitzetten, gang afgezet |
 | `askwhy` | Mag ik vragen waarom? | *zodat* | vragen naar de bedoeling, een voorstel doen |
 
 Elke les heeft een tip van "Zo werkt het hier": de reden en de tijd geven, een veiligheidsregel
@@ -50,6 +50,15 @@ Een onafhankelijke review vond geen fouten in de woordvolgorde na *want*, *omdat
   omdat het glad is.*), en de tipzin bij "Mag ik vragen waarom?" past nu bij de situatie (*Mag ik
   vragen waarom dat zo moet?*).
 - De uitleg hierboven zegt nu wat de vier woorden doen (oorzaak, gevolg, doel).
+
+## Na de didactische review (5 december 2026)
+
+De zinnen gebruikten woorden die pas veel later in de route komen (*glas, mail, bus, file, mes,
+scherp, pion, olie, moe, regel*). Ze zijn vervangen door woorden die de cursist al kent, zodat elke
+les hooguit twee nieuwe woordvormen brengt (`tests/newForms.test.ts`): *Ik kom niet, want ik ben
+ziek.* · *Ik draag handschoenen, omdat het gevaarlijk is.* · *Waarom is de deur dicht?* · *Er ligt
+afval op de vloer. Daarom veeg ik het meteen op.* · *De machine is kapot. Daarom zet ik hem uit.* ·
+*Mijn rug doet pijn. Daarom vraag ik om een pauze.* · *Wat is de bedoeling van dit formulier?*
 
 ## Nog te doen
 

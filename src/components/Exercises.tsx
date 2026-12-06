@@ -4,7 +4,7 @@ import { sayingQuestion } from '../content/sayings';
 import { gloss, langTag, said as srText, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage, UiKey } from '../i18n/types';
 import { checkTyped, nextTileOrder, orderLine, sentenceOrders, typoMarks } from '../lib/answers';
-import { autoSpeak, autoSpeakAt, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
+import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
 import { dutchUi } from '../lib/track';
 import { allTiles, buildSteps, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
@@ -117,17 +117,19 @@ function Speaker({ who, lines, verdict, run, misses, size, quietUntilChecked = f
 }
 
 /** Bram beside a question that has no speech bubble (picture choice, listening, typing). */
-function PromptWithBram({ text, verdict, run, misses, word, quietUntilChecked }: {
+function PromptWithBram({ text, verdict, run, misses, word, quietUntilChecked, kind }: {
   text: Bilingual;
   verdict?: Verdict;
   run?: number;
   misses?: number;
   word: string;
   quietUntilChecked?: boolean;
+  /** "Voorlezen": the kind of question, said by itself once per lesson (Prompt). */
+  kind?: string;
 }) {
   return (
     <div className="prompt-row">
-      <Prompt text={text} />
+      <Prompt text={text} kind={kind} />
       <Speaker who="bram" lines={[word]} verdict={verdict} run={run} misses={misses} size={68} quietUntilChecked={quietUntilChecked} />
     </div>
   );
@@ -135,6 +137,21 @@ function PromptWithBram({ text, verdict, run, misses, word, quietUntilChecked }:
 
 /** Does a wrong answer here come back later in the lesson (its first round), or not (the retry round)? */
 export const ComesBack = createContext(true);
+
+/**
+ * "Voorlezen" (src/lib/readAloud.ts), from the lesson player: `on` gives the help-language texts
+ * of a lesson a listen button (HelpSay: its recording, else the phone's voice; none without
+ * either) and says a question by itself the first time its kind comes in the lesson; `heard`
+ * holds the kinds said so far in this lesson.
+ */
+export interface ReadAloudState { on: boolean; heard: Set<string> }
+export const READ_ALOUD_OFF: ReadAloudState = { on: false, heard: new Set() };
+export const ReadAloudMode = createContext<ReadAloudState>(READ_ALOUD_OFF);
+
+/** A help-language text's listen button, only in "Voorlezen". */
+function ModeSay({ text, lang }: { text?: string; lang?: HelpLanguage }) {
+  return useContext(ReadAloudMode).on ? <HelpSay text={text} lang={lang} /> : null;
+}
 
 /** The one rubber stamp in a lesson, brick-red on a wrong pick: STRAKS WEER when the question
  *  comes back at the end of the lesson, NIET GOED in the retry round. A right answer gets no stamp
@@ -198,14 +215,28 @@ function useMiss<T>(): [T | null, (v: T | null) => void] {
   return [miss ? miss.v : null, (v) => setMiss(v === null ? null : { v })];
 }
 
-/** The question. Focus moves here on a new exercise (tabIndex -1), see LessonPlayer. */
-function Prompt({ text, quiet = false }: { text: Bilingual; quiet?: boolean }) {
+/**
+ * The question. Focus moves here on a new exercise (tabIndex -1), see LessonPlayer.
+ * In "Voorlezen" (ReadAloudMode) it has a listen button in the help language beside it, and the
+ * first time a kind of question comes in the lesson it is said by itself, after the exercise's own
+ * Dutch (`kind`: the key it is counted by; by default the question itself).
+ */
+function Prompt({ text, quiet = false, kind }: { text: Bilingual; quiet?: boolean; kind?: string }) {
+  const mode = useContext(ReadAloudMode);
+  const say = mode.on && !quiet && Boolean(text.help && text.lang) && !dutchUi(text.lang);
+  const key = kind ?? text.en;
+  useEffect(() => {
+    if (!say || mode.heard.has(key)) return;
+    // Counted when it really starts (a screen left before that, or React's second run, does not count).
+    return autoSpeakHelp(text.help!, text.lang!.code, () => mode.heard.add(key));
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // `quiet`: only for a screen reader (a hint the learner has seen often enough).
-  return (
+  const heading = (
     <h2 className={quiet ? 'prompt sr-only' : 'prompt'} tabIndex={-1}>
       <Bi text={text} />
     </h2>
   );
+  return say ? <div className="prompt-say">{heading}<HelpSay text={text.help} lang={text.lang} /></div> : heading;
 }
 
 export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Props<'intro'> & {
@@ -249,7 +280,11 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: 
           // A saying: what the words say (the picture shows that too), then what it means.
           <SayingLines literal={gloss(`${word.id}.lit`, word.literal, lang)} meaning={gloss(word.id, word.en, lang)} lang={lang} />
         ) : (
-          <Bi className="intro-meaning" text={gloss(word.id, word.en, lang)} />
+          <span className="intro-meaning-row">
+            <Bi className="intro-meaning" text={gloss(word.id, word.en, lang)} />
+            {/* "Voorlezen": the meaning can be heard in the help language. */}
+            <ModeSay text={gloss(word.id, word.en, lang).help} lang={lang} />
+          </span>
         )}
       </div>
       {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). */}
@@ -426,6 +461,7 @@ export function ChoiceGrid<T extends { id: string }>({ options, render, correctI
 /** Dutch word shown → pick the English meaning. */
 export function MeaningExercise({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'meaning'>) {
   const who = wordCast(ex.word.id, 'meaning');
+  const readAloud = useContext(ReadAloudMode).on;
   useEffect(() => { autoSpeak(ex.word.nl, false, 'nl', voiceFor(who)); }, [ex.word, who]);
   const pics = choicePictures(ex.word, ex.options);
   return (
@@ -445,6 +481,9 @@ export function MeaningExercise({ ex, lang, locked, onAnswer, verdict, run, miss
         locked={locked}
         lang={lang}
         onAnswer={onAnswer}
+        // "Voorlezen": each meaning can be heard in the help language, beside its card and outside
+        // its tap area (as the answers of a situation): hearing never picks it.
+        side={readAloud ? (w) => <HelpSay text={gloss(w.id, w.en, lang).help} lang={lang} /> : undefined}
         render={(w, state) => (
           <>
             {/* A small picture of each option (abstract words keep a text-only row). When the
@@ -529,7 +568,7 @@ function DutchFromMeaning({ ex, lang, locked, onAnswer, verdict, run, misses }: 
   return (
     <div className="exercise">
       <div className="pic-question">
-        <PromptWithBram text={question} word={ex.word.nl} verdict={verdict} run={run} misses={misses} quietUntilChecked />
+        <PromptWithBram text={question} word={ex.word.nl} verdict={verdict} run={run} misses={misses} quietUntilChecked kind="whichOneIs" />
       </div>
       <ChoiceGrid
         className="choices-rows choices-words hear-pick-choices"
@@ -664,7 +703,7 @@ export function MatchExercise({ ex, lang, onAnswer }: Props<'match'>) {
 
   return (
     <div className="exercise match-guided">
-      <Prompt text={ui('whatDoesThisMean', lang)} />
+      <Prompt text={ui('whatDoesThisMean', lang)} kind="match" />
       <div className={`speaker speaker-word ${wordSize(current.nl)}`}>
         <Speaker who={who} lines={finished ? [] : [current.nl]} />
         <div className="speaker-bubble match-on" key={current.id}>
@@ -1146,6 +1185,7 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
             {(locked || ex.hint) && (
               <span className="chat-hint">
                 <Bi text={gloss(prompt.id, prompt.en, lang)} />
+                <ModeSay text={gloss(prompt.id, prompt.en, lang).help} lang={lang} />
               </span>
             )}
           </div>
@@ -1191,6 +1231,7 @@ function ChatReversed({ ex, lang, locked, onAnswer, verdict, run, misses }: Prop
             {/* What you answered, always under it. */}
             <span className="chat-hint">
               <Bi text={gloss(reply.id, reply.en, lang)} />
+              <ModeSay text={gloss(reply.id, reply.en, lang).help} lang={lang} />
             </span>
           </div>
           <span className="chat-char"><MeAvatar className={reactClass(verdict, run, misses)} /></span>
@@ -1218,14 +1259,19 @@ function ChatChoices({ ex, lang, locked, onAnswer, correctId, voice, onPick }: P
       // The tap is the answer; the right line is then said (LessonPlayer).
       onPick={onPick}
       side={(o) => (
-        <button
-          type="button"
-          className="choice-say"
-          onClick={() => speak(o.nl, false, 'nl', voice)}
-        >
-          <PlayName text={o.nl} help={lang} />
-          <SpeakerIcon size={24} />
-        </button>
+        <span className="choice-sides">
+          <button
+            type="button"
+            className="choice-say"
+            onClick={() => speak(o.nl, false, 'nl', voice)}
+          >
+            <PlayName text={o.nl} help={lang} />
+            <SpeakerIcon size={24} />
+          </button>
+          {/* "Voorlezen": after the answer every line says what it means, and that can be heard
+              in the help language too (before, it would give the answer away). */}
+          {locked && <ModeSay text={gloss(o.id, o.en, lang).help} lang={lang} />}
+        </span>
       )}
       // After Check every line says what it means (before, that would give the answer away).
       render={(o) => (

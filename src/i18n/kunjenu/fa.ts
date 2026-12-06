@@ -18,6 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "می‌توانم بپرسم پیش چه کسی باید خودم را معرفی کنم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "می‌توانم بگویم که متوجه نمی‌شوم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "می‌توانم از کسی بخواهم آهسته‌تر حرف بزند.", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "می‌توانم عددها را تا بیست بفهمم و بگویم.", // nieuw, nalezen
+    'kjn.u.basis.2': "می‌توانم بگویم کی هستم و چه دارم.", // nieuw, nalezen
+    'kjn.u.basis.3': "می‌توانم بگویم چه باید بکنم، چه اجازه دارم و چه می‌خواهم.", // nieuw, nalezen
     'kjn.u.do.1': "می‌توانم دستور کوتاهی مثل «Zet het neer» را بفهمم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "می‌توانم بگویم که کارم تمام شده.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "می‌توانم از کسی بخواهم آن را بنویسد یا نشانم بدهد.", // nieuw, nalezen // nagelezen AI 28 nov

@@ -61,9 +61,9 @@ describe('reflow at 320 px and text spacing: nothing runs off the side or is cut
     expect(css).toMatch(/\n:is\(h1, h2, h3, p, li, button, label\) \{ overflow-wrap: break-word; \}/);
   });
 
-  it('the settings rows stay as wide as the screen; below 360 px the value goes under the name, not "Automatyczn…"', () => {
+  it('the settings rows stay as wide as the screen; up to 400 px (the 360-px phones too) the value goes under the name, not "Automatyczn…"', () => {
     expect(rule('.set-rows')).toContain('grid-template-columns: minmax(0, 1fr)');
-    const narrow = css.slice(css.indexOf('@media (max-width: 359px) {\n  .set-row {'));
+    const narrow = css.slice(css.indexOf('@media (max-width: 400px) {\n  .set-row {'));
     expect(narrow.length).toBeLessThan(css.length);
     const block = narrow.slice(0, narrow.indexOf('\n}\n'));
     expect(block).toMatch(/\.set-row-value \{[^}]*grid-row: 2;[^}]*white-space: normal; overflow: visible; text-overflow: clip;/);

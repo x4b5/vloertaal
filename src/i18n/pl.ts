@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Brzmi tak samo',
     sayAgain: 'Powiedz jeszcze raz',
     hearMine: 'Posłuchaj siebie', // nieuw, nalezen // nagelezen AI 28 nov
+    speakCheckWords: { m: 'Powiedziałeś wszystkie słowa?', f: 'Powiedziałaś wszystkie słowa?', x: 'Czy wszystkie słowa zostały powiedziane?' }, // nieuw, nalezen
+    speakCheckColleague: 'Czy koledzy z pracy by cię zrozumieli?', // nieuw, nalezen
     thenNow: 'Wtedy i teraz', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Pierwsza próba: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Powiedz to razem", // nieuw, nalezen // nagelezen AI 28 nov
@@ -571,6 +573,11 @@ const lang: HelpLanguageSource = {
     cueBack: 'z tyłu', // nieuw, nalezen
     cueShort: 'krótko', // nieuw, nalezen
     cueLong: 'długo', // nieuw, nalezen
+    // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
+    readEasyTitle: "Czy łatwo czytasz w swoim języku?", // nieuw, nalezen
+    readEasyHint: "Jeśli nie, więcej usłyszysz w swoim języku.", // nieuw, nalezen
+    readEasyYes: "Tak, czytam łatwo", // nieuw, nalezen
+    readEasyNo: "Nie, czytaj mi na głos", // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -918,6 +925,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "W mroźni noszę odzież termiczną.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': "Możesz na chwilę poprowadzić wózek wysokiego składowania?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Nie, nie wolno mi. Nie mam do tego szkolenia.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "Podstawy", // nieuw, nalezen
+    'l.pronouns': "ja, ty, my, oni", // nieuw, nalezen
+    'w.ik': "ja", // nieuw, nalezen
+    'w.jij': "ty (też: je)", // nieuw, nalezen
+    'w.wij': "my (też: we)", // nieuw, nalezen
+    'w.ze': "oni, one (też: ona)", // nieuw, nalezen
+    's.pronouns.1': "Jestem Sara. A ty kim jesteś?", // nieuw, nalezen
+    's.pronouns.2': "Jesteśmy kolegami z pracy.", // nieuw, nalezen
+    's.pronouns.3': "Oni mi pomagają.", // nieuw, nalezen
+    'c.pronouns.q': "Czy oni są nowi?", // nieuw, nalezen
+    'c.pronouns.a': "Tak. My im pomagamy.", // nieuw, nalezen
+    'l.haveandbe': "Jestem, mam", // nieuw, nalezen
+    'w.ikben': "jestem (od zijn: być)", // nieuw, nalezen
+    'w.ikheb': "mam (od hebben: mieć)", // nieuw, nalezen
+    'w.niet': "nie", // nieuw, nalezen
+    'w.geen': "żaden, nie … (przed rzeczą: geen tijd = nie mam czasu)", // nieuw, nalezen
+    's.haveandbe.1': "Nie mam czasu.", // nieuw, nalezen
+    's.haveandbe.2': "Nie jestem szefem.", // nieuw, nalezen
+    's.haveandbe.3': "Dopiero zaczynam. Nie mam jeszcze buddy’ego.", // nieuw, nalezen
+    'c.haveandbe.q': "Masz chwilę?", // nieuw, nalezen
+    'c.haveandbe.a': "Nie, przepraszam. Nie teraz.", // nieuw, nalezen
+    'l.onetofour': "Od jednego do czterech", // nieuw, nalezen
+    'w.een': "jeden (1)", // nieuw, nalezen
+    'w.twee': "dwa (2)", // nieuw, nalezen
+    'w.drie': "trzy (3)", // nieuw, nalezen
+    'w.vier': "cztery (4)", // nieuw, nalezen
+    's.onetofour.1': "Mam dwóch kolegów.", // nieuw, nalezen
+    's.onetofour.2': "Mamy jednego szefa.", // nieuw, nalezen
+    's.onetofour.3': "Jeden, dwa, trzy, cztery: zgadza się.", // nieuw, nalezen
+    'c.onetofour.q': "Jest was trzech?", // nieuw, nalezen
+    'c.onetofour.a': "Nie, jest nas czterech.", // nieuw, nalezen
+    'l.mustcan': "Muszę, mogę", // nieuw, nalezen
+    'w.ikmoet': "muszę (od moeten: musieć)", // nieuw, nalezen
+    'w.ikkan': "mogę, potrafię (od kunnen)", // nieuw, nalezen
+    'w.ikwil': "chcę (od willen: chcieć)", // nieuw, nalezen
+    'w.ikmag': "mogę, wolno mi (od mogen)", // nieuw, nalezen
+    's.mustcan.1': "Muszę iść do toalety.", // nieuw, nalezen
+    's.mustcan.2': "Nie mogę tego znaleźć.", // nieuw, nalezen
+    's.mustcan.3': "Chcę pomóc. Czy mogę?", // nieuw, nalezen
+    'c.mustcan.q': "Możesz mi pomóc?", // nieuw, nalezen
+    'c.mustcan.a': "Tak, mogę. Co mam zrobić?", // nieuw, nalezen
+    'l.fivetoeight': "Od pięciu do ośmiu", // nieuw, nalezen
+    'w.vijf': "pięć (5)", // nieuw, nalezen
+    'w.zes': "sześć (6)", // nieuw, nalezen
+    'w.zeven': "siedem (7)", // nieuw, nalezen
+    'w.acht': "osiem (8)", // nieuw, nalezen
+    's.fivetoeight.1': "Zaczynam o siódmej.", // nieuw, nalezen
+    's.fivetoeight.2': "Sześć i dwa to osiem.", // nieuw, nalezen
+    's.fivetoeight.3': "Jeszcze pięć razy.", // nieuw, nalezen
+    'c.fivetoeight.q': "Ilu kolegów jest dzisiaj?", // nieuw, nalezen
+    'c.fivetoeight.a': "Ośmiu: siedmiu kolegów i ja.", // nieuw, nalezen
+    'l.ninetotwelve': "Od dziewięciu do dwunastu", // nieuw, nalezen
+    'w.negen': "dziewięć (9)", // nieuw, nalezen
+    'w.tien': "dziesięć (10)", // nieuw, nalezen
+    'w.elf': "jedenaście (11)", // nieuw, nalezen
+    'w.twaalf': "dwanaście (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "O dwunastej jestem tutaj.", // nieuw, nalezen
+    's.ninetotwelve.2': "Jedenaście czy dwanaście? Proszę jeszcze raz.", // nieuw, nalezen
+    's.ninetotwelve.3': "Jest nas dziesięcioro.", // nieuw, nalezen
+    'c.ninetotwelve.q': "Zaczynasz o dziesiątej?", // nieuw, nalezen
+    'c.ninetotwelve.a': "Nie, o dziewiątej.", // nieuw, nalezen
+    'l.fourteen': "Od czternastu do osiemnastu", // nieuw, nalezen
+    'w.veertien': "czternaście (14)", // nieuw, nalezen
+    'w.vijftien': "piętnaście (15)", // nieuw, nalezen
+    'w.zestien': "szesnaście (16)", // nieuw, nalezen
+    'w.achttien': "osiemnaście (18)", // nieuw, nalezen
+    's.fourteen.1': "Pracuję piętnaście godzin.", // nieuw, nalezen
+    's.fourteen.2': "Nie, nie szesnaście: czternaście.", // nieuw, nalezen
+    's.fourteen.3': "Jest nas szesnaścioro w pracy.", // nieuw, nalezen
+    'c.fourteen.q': "Ile masz lat?", // nieuw, nalezen
+    'c.fourteen.a': "Mam osiemnaście lat.", // nieuw, nalezen
+    'l.twenty': "Dwadzieścia, dużo, więcej", // nieuw, nalezen
+    'w.negentien': "dziewiętnaście (19)", // nieuw, nalezen
+    'w.twintig': "dwadzieścia (20)", // nieuw, nalezen
+    'w.veel': "dużo, wiele", // nieuw, nalezen
+    'w.meerdan': "więcej niż", // nieuw, nalezen
+    's.twenty.1': "Dwadzieścia to więcej niż dziesięć.", // nieuw, nalezen
+    's.twenty.2': "Mam dużo pytań.", // nieuw, nalezen
+    's.twenty.3': "Mam dziewiętnaście lat, nie dwadzieścia.", // nieuw, nalezen
+    'c.twenty.q': "Czy to dużo pracy?", // nieuw, nalezen
+    'c.twenty.a': "Tak, dużo. Ale to nie jest trudne.", // nieuw, nalezen
   },
 };
 

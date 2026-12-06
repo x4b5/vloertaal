@@ -308,7 +308,7 @@ const t: CultureTranslation = {
     'c.workphotos.a.why': "Te piden una foto para internet: un no educado.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "Te preguntan por una app nueva: primero pregunta al departamento de informática.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
-    'c.safetysigns.a.why': "Te preguntan qué significa una señal: cuidado, y qué señal es.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.safetysigns.a.why': "Te preguntan qué significa una señal: cuidado, cuál es el peligro y qué no hay que hacer.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a.why': "Te preguntan si es tóxico: no adivinas, lo buscas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firefight.a.why': "Te dicen que hay fuego: es pequeño, así que vas a por el extintor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Te preguntan quién se queda fuera: tú, y tu tarea.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -360,8 +360,8 @@ const t: CultureTranslation = {
     'c.howwasit.a.why': "Te preguntan cómo ha ido: bien, y lo que habéis hecho.", // nieuw, nalezen
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
     'c.because.a.why': "Te preguntan por qué llamas: llegas más tarde, y el motivo.", // nieuw, nalezen
-    'c.safereason.a.why': "Te preguntan por qué pones el cono: el suelo está mojado.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Te preguntan por qué el pasillo está cerrado: hay aceite, así que hay que dar la vuelta.", // nieuw, nalezen
+    'c.safereason.a.why': "Te preguntan por qué está cerrada la puerta: el suelo está mojado.", // nieuw, nalezen
+    'c.thatswhy.a.why': "Te preguntan por qué el pasillo está cerrado: hay agua, así que hay que dar la vuelta.", // nieuw, nalezen
     'c.askwhy.a.why': "Te preguntan por qué llevas chaleco: para que el conductor te vea.", // nieuw, nalezen
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
     'c.lastday.a.why': "Una despedida cariñosa en tu último día.", // nieuw, nalezen
@@ -389,6 +389,15 @@ const t: CultureTranslation = {
     'c.themepark.a.why': "Te piden saltarse la norma: un no amable, y por qué.", // nieuw, nalezen
     'c.festival.a.why': "Te piden entrar de todos modos: no lo decides tú, y adónde ir.", // nieuw, nalezen
     'c.lostchild.a.why': "Un padre preocupado: calma, una pregunta y un aviso.", // nieuw, nalezen
+    // "Basis" (u.basis, 5 December 2026).
+    'c.pronouns.a.why': "Te preguntan si son nuevos: sí, y los ayudamos.", // nieuw, nalezen
+    'c.haveandbe.a.why': "Te piden un momento: ahora no, dicho con educación.", // nieuw, nalezen
+    'c.onetofour.a.why': "Te preguntan si sois tres: no, y el número correcto.", // nieuw, nalezen
+    'c.mustcan.a.why': "Te piden ayuda: sí, y qué tienes que hacer.", // nieuw, nalezen
+    'c.fivetoeight.a.why': "Te preguntan cuántos: un número, y quiénes son.", // nieuw, nalezen
+    'c.ninetotwelve.a.why': "Te preguntan si empiezas a las diez: no, y la hora correcta.", // nieuw, nalezen
+    'c.fourteen.a.why': "Te preguntan la edad: esta respuesta da un número.", // nieuw, nalezen
+    'c.twenty.a.why': "Te preguntan si es mucho trabajo: sí, pero no es difícil.", // nieuw, nalezen
   },
 };
 

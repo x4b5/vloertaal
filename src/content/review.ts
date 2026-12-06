@@ -12,6 +12,8 @@ import type { Dialogue, Lesson, Sentence, Unit, Word } from './types';
 export const relatedUnits: Record<string, [string, string]> = {
   'u.firstday': ['u.help', 'u.teamwork'],
   'u.help': ['u.firstday', 'u.tools'],
+  // "Basis" (5 December 2026): the people and the questions of the first two topics.
+  'u.basis': ['u.firstday', 'u.help'],
   // Instructies (14 November 2026): asking how and where (Hulp vragen), and the first names and places.
   'u.do': ['u.help', 'u.firstday'],
   'u.tools': ['u.help', 'u.contact'],

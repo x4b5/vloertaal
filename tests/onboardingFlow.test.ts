@@ -27,35 +27,41 @@ describe('first-run order: language, gender (gendered only), password, sector', 
     expect(onboardingStep(fresh, null)).toBe('language');
     const pl = { ...fresh, onboarded: true, helpLang: 'pl' as const };
     expect(onboardingStep(pl, null)).toBe('gender');
-    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true }, null)).toBe('gate');
-    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true }, 'preview')).toBe('sector');
+    // Then "Lees je makkelijk in je eigen taal?" (a help language), then the password.
+    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true }, null)).toBe('read');
+    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true, readAsked: true }, null)).toBe('gate');
+    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true, readAsked: true }, 'preview')).toBe('sector');
     // Then "In welk land werk je?", the page "use this one phone" and then the home (no colour page).
-    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true, sector: 'none' }, 'preview')).toBe('country');
-    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true, sector: 'none', country: 'be' }, 'preview')).toBe('phone');
-    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true, sector: 'none', country: 'be', phoneNotice: true }, 'preview')).toBe('done');
+    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true, readAsked: true, sector: 'none' }, 'preview')).toBe('country');
+    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true, readAsked: true, sector: 'none', country: 'be' }, 'preview')).toBe('phone');
+    expect(onboardingStep({ ...pl, gender: 'f', genderAsked: true, readAsked: true, sector: 'none', country: 'be', phoneNotice: true }, 'preview')).toBe('done');
   });
 
   it('goes straight to the password for a help language without gender, and for English only', () => {
-    expect(onboardingStep({ ...fresh, onboarded: true, helpLang: 'tr' }, null)).toBe('gate');
-    expect(onboardingStep({ ...fresh, onboarded: true, helpLang: 'fa' }, null)).toBe('gate');
+    expect(onboardingStep({ ...fresh, onboarded: true, helpLang: 'tr', readAsked: true }, null)).toBe('gate');
+    expect(onboardingStep({ ...fresh, onboarded: true, helpLang: 'fa', readAsked: true }, null)).toBe('gate');
     expect(onboardingStep({ ...fresh, onboarded: true, helpLang: null }, null)).toBe('gate');
   });
 
   it('back from the sector shows the password page again, with the code kept (not while open to all)', () => {
-    const p = { ...fresh, onboarded: true, helpLang: 'ar' as const, gender: 'm' as const, genderAsked: true };
+    const p = { ...fresh, onboarded: true, helpLang: 'ar' as const, gender: 'm' as const, genderAsked: true, readAsked: true as const };
     expect(onboardingStep(p, 'full', true)).toBe(OPEN_TO_ALL ? 'sector' : 'gate');
-    expect(previousStep('sector', p)).toBe(OPEN_TO_ALL ? 'gender' : 'gate');
+    expect(previousStep('sector', p)).toBe(OPEN_TO_ALL ? 'read' : 'gate');
   });
 
   it('every back arrow goes to the page before it', () => {
     const pl = { ...fresh, onboarded: true, helpLang: 'pl' as const };
     const tr = { ...fresh, onboarded: true, helpLang: 'tr' as const };
     expect(previousStep('gender', pl)).toBe('language');
-    expect(previousStep('gate', pl)).toBe('gender');
-    expect(previousStep('gate', tr)).toBe('language');
+    expect(previousStep('read', pl)).toBe('gender');
+    expect(previousStep('read', tr)).toBe('language');
+    expect(previousStep('gate', pl)).toBe('read');
+    expect(previousStep('gate', tr)).toBe('read');
+    expect(previousStep('gate', { ...fresh, onboarded: true })).toBe('language');
     expect(previousStep('language', pl)).toBeNull();
     expect(stepIndex('language')).toBeLessThan(stepIndex('gender'));
-    expect(stepIndex('gender')).toBeLessThan(stepIndex('gate'));
+    expect(stepIndex('gender')).toBeLessThan(stepIndex('read'));
+    expect(stepIndex('read')).toBeLessThan(stepIndex('gate'));
     expect(stepIndex('gate')).toBeLessThan(stepIndex('sector'));
   });
 

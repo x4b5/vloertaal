@@ -1,51 +1,43 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine, r1 } from '../kit';
-
-/** The depth axis of the slanted view: one unit of depth goes this far right and up. */
-const DX = 0.6;
-const DY = -0.8;
-
-/** Rockwool fibres (the block's top) and the shade of its white wrap. */
-const WOOL = '#f0c48a';
-
-/** A block in the slanted view: front rectangle (x, y, w, h), its top and right faces `d` deep. */
-const block = (x: number, y: number, w: number, h: number, d: number, front: string, top: string, side: string) => {
-  const ox = r1(d * DX);
-  const oy = r1(d * DY);
-  return (
-    <g>
-      <path d={`M${x} ${y}L${x + w} ${y}L${r1(x + w + ox)} ${r1(y + oy)}L${r1(x + ox)} ${r1(y + oy)}Z`} fill={top} />
-      <path d={`M${x + w} ${y}L${r1(x + w + ox)} ${r1(y + oy)}L${r1(x + w + ox)} ${r1(y + h + oy)}L${x + w} ${y + h}Z`} fill={side} />
-      <rect x={x} y={y} width={w} height={h} fill={front} />
-    </g>
-  );
-};
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
-  // "de druppelaar": the dripper — a black drip line with a dark emitter, a thin tube down to a dripper
-  // peg stuck into a rockwool block, and a big blue drop falling from the peg onto the block.
+  // "de druppelaar": the dripper (round 8, 5 December 2026) — a young tomato plant in a terracotta pot;
+  // a black drip line comes in over the top from the right, a thin tube runs down from it to a dark
+  // dripper peg stuck into the soil, and a big blue drop falls from the peg onto the soil. Before, the
+  // line over a white block: no plant, no pot.
+  // On the intro card the drop falls, then the wet spot on the soil shows.
   'w.druppelaar': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={58} cy={104} rx={44} ry={4} />
-      {/* The rockwool block: white wrap, fibrous top, a wet spot */}
-      {block(18, 70, 66, 32, 26, PAL.paperShade, WOOL, PAL.mist)}
-      <path d="M18 70H84" stroke={WOOL} strokeWidth="3" />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={52} cy={105} rx={40} ry={4} />
+      {/* The plant: a stem and leaves */}
+      <path d="M44 74V16" stroke={PAL.leafShade} strokeWidth="4" />
+      <g fill={PAL.leaf}>
+        <path d="M44 60Q30 60 22 48Q36 44 44 56Z" />
+        <path d="M44 46Q58 46 64 34Q50 30 44 42Z" />
+        <path d="M44 32Q32 30 28 18Q40 16 44 28Z" />
+        <path d="M44 22Q52 14 58 8Q60 18 46 24Z" />
+      </g>
+      <path d="M44 60Q34 58 26 50M44 46Q54 44 60 36" fill="none" stroke={PAL.leafShade} strokeWidth="1.6" />
+      {/* The pot and its soil */}
+      <Shade color={PAL.clayShade} opacity={1} at={[78, 88, 12, 36]}>
+        <path d="M14 70H76L70 104H20Z" fill={PAL.clay} />
+      </Shade>
+      <rect x="11" y="66" width="68" height="9" rx="1.6" fill={PAL.clay} />
+      <rect x="11" y="72" width="68" height="3" fill={PAL.clayShade} />
+      <ellipse cx="45" cy="67" rx="30" ry="3.4" fill={PAL.brown} />
       <Move kind="show">
-        <ellipse cx="54" cy="61" rx="16" ry="5" fill={PAL.cardShade} opacity=".55" />
+        <ellipse cx="60" cy="67" rx="9" ry="2.4" fill={PAL.slateDark} opacity=".6" />
       </Move>
-      <Shine d="M22 76V94" width={3} opacity={0.9} />
-      {/* The black drip line across the top, with the emitter on it */}
-      <path d="M10 22Q60 30 110 20" fill="none" stroke={PAL.slateDark} strokeWidth="7" strokeLinecap="round" />
-      <rect x="28" y="18" width="14" height="13" rx="3" fill={PAL.slate} />
-      {/* The thin tube from the emitter down to the peg */}
-      <path d="M35 30C35 44 70 30 72 44" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" strokeLinecap="round" />
-      {/* The dripper peg, stuck slanting into the block */}
-      <path d="M72 46L62 62" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-      <rect x="66.5" y="40" width="10" height="8" rx="2.4" fill={PAL.slateDark} transform="rotate(32 71.5 44)" />
-      {/* The falling water drop: it falls onto the block (Move), then the wet spot shows */}
+      {/* The black drip line over the top, a tube down to the peg in the soil */}
+      <path d="M116 30H94Q86 30 86 38" fill="none" stroke={PAL.slateDark} strokeWidth="7" />
+      <rect x="80" y="36" width="12" height="9" rx="2" fill={PAL.slate} />
+      <path d="M86 45Q86 54 74 52Q66 50 66 58" fill="none" stroke={PAL.slateDark} strokeWidth="3" />
+      <path d="M66 56L62 68" stroke={PAL.slate} strokeWidth="4.4" />
+      {/* The big drop, falling from the peg onto the soil */}
       <Move kind="drop" dy={-16}>
-      <path d="M50 36Q58 47 58 51.5A8 8 0 0 1 42 51.5Q42 47 50 36Z" fill={PAL.sky} />
-      <path d="M45.6 52Q45.8 48.8 47.6 46.8" stroke={PAL.ice} strokeWidth="1.8" strokeLinecap="round" fill="none" />
+        <path d="M58 40Q67 52 67 57A9 9 0 0 1 49 57Q49 52 58 40Z" fill={PAL.sky} />
+        <Shine d="M53 57Q53 53 55 51" color={PAL.ice} width={1.8} opacity={1} />
       </Move>
     </g>
   ),

@@ -89,6 +89,691 @@
    "id": "countryHint.m",
    "text": "ستحصل على كلمات ونصائح هذا البلد.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "هل القراءة سهلة بلغتك؟",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyTitle.f",
+   "text": "هل تقرئين بسهولة بلغتك؟",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyTitle.m",
+   "text": "هل تقرأ بسهولة بلغتك؟",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "إذا لا، يُقرأ المزيد بصوت عالٍ بلغتك.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint.f",
+   "text": "إذا لا، ستسمعين المزيد بلغتك.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint.m",
+   "text": "إذا لا، ستسمع المزيد بلغتك.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "نعم، أقرأ بسهولة",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "لا، اقرأ لي",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "اضغط للاستماع",
+   "page": "les"
+  },
+  {
+   "id": "tapToHear.f",
+   "text": "اضغطي للاستماع",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "ما معنى هذا؟",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "أيّ صورة هي؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "ماذا تسمع؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear.f",
+   "text": "ماذا تسمعين؟",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "اكتب ما تسمعه",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear.f",
+   "text": "اكتبي ما تسمعينه",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "كوّن هذه الجملة بالهولندية",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence.f",
+   "text": "كوّني هذه الجملة بالهولندية",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "استمع وكوّن الجملة",
+   "page": "les"
+  },
+  {
+   "id": "buildListen.f",
+   "text": "استمعي وكوّني الجملة",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "الكلمة المُعلَّمة في البداية",
+   "page": "les"
+  },
+  {
+   "id": "buildFront.f",
+   "text": "ضعي الكلمة المُعلَّمة في البداية",
+   "page": "les"
+  },
+  {
+   "id": "buildFront.m",
+   "text": "ضع الكلمة المُعلَّمة في البداية",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "انتهى! التعبير عن أنّ العمل انتهى",
+   "page": "les"
+  },
+  {
+   "id": "buildPast.f",
+   "text": "انتهى! قولي إنّ العمل انتهى",
+   "page": "les"
+  },
+  {
+   "id": "buildPast.m",
+   "text": "انتهى! قل إنّ العمل انتهى",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "أكمل المحادثة",
+   "page": "les"
+  },
+  {
+   "id": "completeChat.f",
+   "text": "أكملي المحادثة",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "أيّ سؤال يناسب هذا الجواب؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "ماذا تفعل؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo.f",
+   "text": "ماذا تفعلين؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "ماذا تقول؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay.f",
+   "text": "ماذا تقولين؟",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "ما الصحيح؟",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "مرحباً",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "صباح الخير",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "شكراً",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "لا",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "أراك غداً",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "الزميل، الزميلة",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "المدير",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "المشرف",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "العمل",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "الاسم",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "جديد",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "المدخل",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "الاستقبال (مكتب الاستقبال)",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "المقصف، مطعم العاملين",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "غرفة تبديل الملابس",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "الزميل المرافق (زميل يساعدك في البداية)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "يجد",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "الجولة التعريفية (شخص يُري المبنى للعامل الجديد)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "المرافق (الزميل الذي يساعد في الأسابيع الأولى)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "الدفتر الصغير",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "يرافق زميلاً (ويشاهد كيف يعمل)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "يتذكّر، يحفظ في ذاكرته",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "بشكل مستقلّ (بدون مساعدة)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "لا أفهم",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "مرة أخرى",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "ببطء",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "يساعد",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "أين",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "المرحاض",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "كيف",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "هكذا، بهذه الطريقة",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "صعب",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "سهل",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "يعرف",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "هذا صحيح",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "يسأل",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "مَن",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "لحظة، لوقت قصير",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "الوقت",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "يزعج (شخصاً مشغولاً)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "يشكّ (ليس متأكداً)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "هنا",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "هناك",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "ضائع (لا يمكن إيجاده)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "المخرج",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "يشير إلى (يُري أين هو)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "بجانب",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "أنا",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "أنتَ، أنتِ (أيضاً: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "نحن (أيضاً: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "هم، هنّ (أيضاً: هي)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "أنا (من zijn: يكون)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "عندي (من hebben: يملك)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "لا، ليس",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "لا … أيّ (قبل شيء: geen tijd = ليس عندي وقت)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "واحد (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "اثنان (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "ثلاثة (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "أربعة (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "يجب عليّ (من moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "أستطيع (من kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "أريد (من willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "يُسمح لي (من mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "خمسة (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "ستة (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "سبعة (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "ثمانية (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "تسعة (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "عشرة (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "أحد عشر (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "اثنا عشر (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "أربعة عشر (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "خمسة عشر (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "ستة عشر (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "ثمانية عشر (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "تسعة عشر (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "عشرون (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "كثير",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "أكثر من",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "يضع (شيئاً يقف: صندوقاً، دلواً)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "يضع (شيئاً بشكل مسطّح، ممدوداً)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "يأخذ، يوصل (إلى مكان أو إلى شخص)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "يعطي",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "يمسك",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "يُفلت، يترك من يده",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "يشغّل",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "يفتح",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "يغلق",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "يضغط (على زر)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "يدير، يلفّ",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "يتوقف",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "يدفع (إلى الأمام)",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "يسحب",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "يملأ",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "يُفرغ",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "ينظّف",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "ممتلئ",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "الآن",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "ثم، بعد ذلك",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "دائماً",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "كافٍ، يكفي",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "أكثر",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "كل شيء",
+   "page": "woord"
   }
  ],
  "ti": [
@@ -186,6 +871,766 @@
    "id": "countryHint.m",
    "text": "ቃላትን ምኽርታትን ናይታ ሃገር ክትረክብ ኢኻ።",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "ብቋንቋኹም ብቐሊሉ ተንብቡ ዶ?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyTitle.f",
+   "text": "ብቋንቋኺ ብቐሊሉ ተንብቢ ዶ?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyTitle.m",
+   "text": "ብቋንቋኻ ብቐሊሉ ተንብብ ዶ?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "እንተዘይኮይኑ፡ ብቋንቋኹም ዝያዳ ክትሰምዑ ኢኹም።",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint.f",
+   "text": "እንተዘይኮይኑ፡ ብቋንቋኺ ዝያዳ ክትሰምዒ ኢኺ።",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint.m",
+   "text": "እንተዘይኮይኑ፡ ብቋንቋኻ ዝያዳ ክትሰምዕ ኢኻ።",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "እወ፡ ብቐሊሉ የንብብ",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "ኣይፋል፡ ኣንብበለይ",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "ክትሰምዑ ጠውቑ",
+   "page": "les"
+  },
+  {
+   "id": "tapToHear.f",
+   "text": "ክትሰምዒ ጠውቒ",
+   "page": "les"
+  },
+  {
+   "id": "tapToHear.m",
+   "text": "ክትሰምዕ ጠውቕ",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "እዚ እንታይ ማለት እዩ?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "ኣየናይ ስእሊ እዩ?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "እንታይ ትሰምዑ ኣለኹም?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear.f",
+   "text": "እንታይ ትሰምዒ ኣለኺ?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear.m",
+   "text": "እንታይ ትሰምዕ ኣለኻ?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "ዝሰማዕካዮ ጽሓፍ",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear.f",
+   "text": "ዝሰማዕክዮ ጽሓፊ",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "ነዚ ሓረግ ብሆላንድኛ ስርሑ",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence.f",
+   "text": "ነዚ ሓረግ ብሆላንድኛ ስርሒ",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence.m",
+   "text": "ነዚ ሓረግ ብሆላንድኛ ስራሕ",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "ስምዑ እሞ ነቲ ሓረግ ስርሑ",
+   "page": "les"
+  },
+  {
+   "id": "buildListen.f",
+   "text": "ስምዒ እሞ ነቲ ሓረግ ስርሒ",
+   "page": "les"
+  },
+  {
+   "id": "buildListen.m",
+   "text": "ስማዕ እሞ ነቲ ሓረግ ስራሕ",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "ነታ ምልክት ዘለዋ ቃል ኣብ መጀመርታ ኣቐምጥዋ",
+   "page": "les"
+  },
+  {
+   "id": "buildFront.f",
+   "text": "ነታ ምልክት ዘለዋ ቃል ኣብ መጀመርታ ኣቐምጥያ",
+   "page": "les"
+  },
+  {
+   "id": "buildFront.m",
+   "text": "ነታ ምልክት ዘለዋ ቃል ኣብ መጀመርታ ኣቐምጣ",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "ተወዲኡ! ከም ዝተወድአ ተዛረቡ",
+   "page": "les"
+  },
+  {
+   "id": "buildPast.f",
+   "text": "ተወዲኡ! ከም ዝተወድአ ተዛረቢ",
+   "page": "les"
+  },
+  {
+   "id": "buildPast.m",
+   "text": "ተወዲኡ! ከም ዝተወድአ ተዛረብ",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "ዝርርብ ኣማልኡ",
+   "page": "les"
+  },
+  {
+   "id": "completeChat.f",
+   "text": "ዝርርብ ኣማልኢ",
+   "page": "les"
+  },
+  {
+   "id": "completeChat.m",
+   "text": "ዝርርብ ኣማልእ",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "ምስዚ መልሲ ዝኸይድ ኣየናይ ሕቶ እዩ?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "እንታይ ትገብሩ?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo.f",
+   "text": "እንታይ ትገብሪ?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo.m",
+   "text": "እንታይ ትገብር?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "እንታይ ትብሉ?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay.f",
+   "text": "እንታይ ትብሊ?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay.m",
+   "text": "እንታይ ትብል?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "ኣየናይ ቅኑዕ እዩ?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "ሰላም",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "ከመይ ሓዲርኩም",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen.f",
+   "text": "ከመይ ሓዲርኪ",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen.m",
+   "text": "ከመይ ሓዲርካ",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "የቐንየለይ",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "ኣይፋል",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "ጽባሕ ክንራኸብ",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "ብጻይ ስራሕ",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "ሓላፊ",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "ተቖጻጻሪ",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "ስራሕ",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "ስም",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "ሓድሽ",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "መእተዊ",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "መቐበሊ ኣጋይሽ (ረሰፕሽን)",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "መመገቢ ሰራሕተኛታት (ካንቲን)",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "ክፍሊ ምቕያር ክዳን",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "ሓጋዚ ብጻይ (ኣብ መጀመርታ ዝሕግዝ ብጻይ ስራሕ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "ምርካብ",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረኩም)",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding.f",
+   "text": "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረኪ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding.m",
+   "text": "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረካ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "መራሒ (ኣብ ቀዳሞት ሰሙናትኩም ዝሕግዘኩም ብጻይ ስራሕ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider.f",
+   "text": "መራሒ (ኣብ ቀዳሞት ሰሙናትኪ ዝሕግዘኪ ብጻይ ስራሕ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider.m",
+   "text": "መራሒ (ኣብ ቀዳሞት ሰሙናትካ ዝሕግዘካ ብጻይ ስራሕ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "መጽሓፍ ማስታወሻ",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "ምስ ብጻይ ስራሕ ምኻድ (ከመይ ከም ዝሰርሕ ምዕዛብ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "ምዝካር",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "ብነብስኹም (ብዘይ ሓገዝ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig.f",
+   "text": "ብነብስኺ (ብዘይ ሓገዝ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig.m",
+   "text": "ብነብስኻ (ብዘይ ሓገዝ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "ኣይተረድኣንን",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "ሓንሳብ ከኣ",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "ብቐስታ",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "ምሕጋዝ",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "ኣበይ",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "ሽቓቕ",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "ከመይ",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "ከምዚ፡ ብኸምዚ",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "ኣጸጋሚ፡ ከቢድ",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "ቀሊል",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "ምፍላጥ",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "ቅኑዕ እዩ",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "ምሕታት",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "መን",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "ንሓጺር ግዜ",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "ግዜ",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "ምርባሽ (ንስራሕ ሒዙ ዘሎ ሰብ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "ምጥርጣር (ርግጸኛ ዘይምዃን)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "ኣብዚ",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "ኣብኡ",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "ዝጠፍአ (ክርከብ ዘይከኣለ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "መውጽኢ",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "ምምልካት (ኣበይ ከም ዘሎ ምሕባር)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "ኣብ ጎድኒ",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "ኣነ",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ንስኻ፡ ንስኺ (ከምኡ ውን: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ንሕና (ከምኡ ውን: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ንሳቶም (ከምኡ ውን: ንሳ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "ኣነ እየ (ካብ zijn: ምዃን)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "ኣለኒ (ካብ hebben: ምህላው)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "ኣይ…ን (ኣሉታ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "ዋላ ሓደ … የብለይን (ቅድሚ ነገር: geen tijd = ግዜ የብለይን)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "ሓደ (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "ክልተ (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "ሰለስተ (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "ኣርባዕተ (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "ግድን እዩ (ካብ moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "ይኽእል እየ (ካብ kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "ደልየ (ካብ willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "ይፍቀደለይ እዩ (ካብ mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "ሓሙሽተ (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "ሽዱሽተ (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "ሸውዓተ (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "ሸሞንተ (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "ትሽዓተ (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "ዓሰርተ (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "ዓሰርተ ሓደ (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "ዓሰርተ ክልተ (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "ዓሰርተ ኣርባዕተ (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "ዓሰርተ ሓሙሽተ (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "ዓሰርተ ሽዱሽተ (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "ዓሰርተ ሸሞንተ (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "ዓሰርተ ትሽዓተ (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "ዕስራ (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "ብዙሕ",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "ካብ … ንላዕሊ",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "ምቕማጥ (ደው ዝብል ነገር፡ ሳጹን፡ ባልዲ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "ምቕማጥ፡ ምግዳም (ተጋዲሙ ዝቕመጥ ነገር)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "ምብጻሕ፡ ምውሳድ (ናብ ቦታ ወይ ናብ ሰብ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "ምሃብ",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "ምሓዝ",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "ምልቃቕ",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "ምውላዕ",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "ምኽፋት",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "ምዕጻው",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "ምጥዋቕ (መጠወቒ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "ምዝዋር፡ ምጥዋይ",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "ደው ምባል",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "ምድፋእ",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "ምስሓብ",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "ምምላእ",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "ባዶ ምግባር",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "ምጽራይ",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "ምሉእ",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "ሕጂ",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "ድሕሪኡ፡ ሽዑ",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "ኩሉ ግዜ",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "እኹል",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "ዝያዳ",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "ኩሉ",
+   "page": "woord"
   }
  ],
  "fa": [
@@ -248,6 +1693,611 @@
    "id": "countryHint",
    "text": "کلمات و نکته‌های همان کشور را می‌بینید.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "آیا به زبان خودتان راحت می‌خوانید؟",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "اگر نه، بیشتر به زبان خودتان می‌شنوید.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "بله، راحت می‌خوانم",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "نه، برایم بخوان",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "برای شنیدن ضربه بزنید",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "این یعنی چه؟",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "کدام تصویر است؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "چه می‌شنوید؟",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "چیزی را که می‌شنوید بنویسید",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "این جمله را به هلندی بسازید",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "گوش کنید و جمله را بسازید",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "کلمهٔ علامت‌دار را اول بگذارید",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "تمام شد! بگویید که کار تمام شده است",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "گفتگو را کامل کنید",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "کدام سؤال با این جواب جور است؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "چه کار می‌کنید؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "چه می‌گویید؟",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "کدام درست است؟",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "سلام",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "صبح بخیر",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "ممنون",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "نه",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "تا فردا، خداحافظ",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "همکار",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "رئیس",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "سرپرست",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "کار",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "اسم",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "جدید",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "ورودی",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "پذیرش",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "غذاخوری (سلف)",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "رختکن",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "همراه (همکاری که اوایل کار کمکت می‌کند)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "پیدا کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "بازدید آشنایی (کسی ساختمان را به تو نشان می‌دهد)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "راهنما (همکاری که در هفته‌های اول کمکت می‌کند)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "دفترچهٔ یادداشت",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "همراه یک همکار رفتن (و دیدن اینکه چطور کار می‌کند)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "به خاطر سپردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "مستقل (بدون کمک)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "نمی‌فهمم",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "یک بار دیگر",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "آهسته",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "کمک کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "کجا",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "دستشویی",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "چطور",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "این‌طور، این‌جوری",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "سخت",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "آسان",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "دانستن",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "درست است",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "پرسیدن",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "چه کسی، کی",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "یک لحظه",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "وقت",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "مزاحم شدن (مزاحم کسی که سرش شلوغ است)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "شک داشتن (مطمئن نیستی)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "اینجا",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "آنجا",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "گم‌شده (نمی‌توانی پیدایش کنی)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "خروجی",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "نشان دادن (نشان بدهی کجاست)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "کنارِ",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "من",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "تو (همچنین: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ما (همچنین: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "آن‌ها (همچنین: او، یک زن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "من هستم (از zijn: بودن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "من دارم (از hebben: داشتن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "نه، نَ… (منفی)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "یک (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "دو (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "سه (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "چهار (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "باید (از moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "می‌توانم (از kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "می‌خواهم (از willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "اجازه دارم (از mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "پنج (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "شش (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "هفت (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "هشت (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "نه (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "ده (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "یازده (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "دوازده (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "چهارده (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "پانزده (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "شانزده (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "هجده (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "نوزده (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "بیست (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "زیاد، خیلی",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "بیشتر از",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "گذاشتن (چیزی که می‌ایستد: جعبه، سطل)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "گذاشتن، خواباندن (چیزی که صاف و خوابیده قرار می‌گیرد)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "بردن، آوردن (به یک جا یا پیش کسی)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "دادن",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "نگه داشتن",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "ول کردن، رها کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "روشن کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "باز کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "بستن",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "فشار دادن (یک دکمه)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "چرخاندن",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "ایستادن، دست نگه داشتن",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "هل دادن",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "کشیدن",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "پر کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "خالی کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "تمیز کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "پر",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "الان، حالا",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "بعد",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "همیشه",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "کافی، بس",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "بیشتر",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "همه‌چیز",
+   "page": "woord"
   }
  ],
  "prs": [
@@ -310,6 +2360,611 @@
    "id": "countryHint",
    "text": "کلمات و نکته‌های همان کشور را می‌بینید.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "آیا به زبان خود به آسانی خوانده می‌توانید؟",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "اگر نه، بیشتر به زبان خود می‌شنوید.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "بلی، به آسانی می‌خوانم",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "نه، برایم بخوان",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "برای شنیدن لمس کنید",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "این چه معنی دارد؟",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "کدام عکس است؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "چه می‌شنوید؟",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "آنچه را می‌شنوید بنویسید",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "این جمله را به هالندی بسازید",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "گوش کنید و جمله را بسازید",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "کلمهٔ نشانی‌شده را اول بگذارید",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "تمام شد! بگویید که کار تمام شده است",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "گفتگو را تکمیل کنید",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "کدام سوال با این جواب جور می‌آید؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "شما چه می‌کنید؟",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "شما چه می‌گویید؟",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "کدام درست است؟",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "سلام",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "صبح بخیر",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "تشکر",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "نخیر",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "تا فردا",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "همکار",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "آمر",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "سرپرست",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "کار",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "نام",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "نو",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "دروازهٔ ورود",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "پذیرش (ریسپشن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "طعام‌خانه (کانتین)",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "اتاق تبدیل لباس",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "همراه (همکاری که در شروع به شما کمک می‌کند)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "پیدا کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "گشت معرفی (کسی ساختمان را به شما نشان می‌دهد)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "رهنما (همکاری که در هفته‌های اول به شما کمک می‌کند)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "کتابچهٔ یادداشت",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "همراه یک همکار رفتن (و دیدن که چطور کار می‌کند)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "به یاد نگه داشتن",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "مستقل (بدون کمک)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "نمی‌فهمم",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "یک بار دیگر",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "آهسته",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "کمک کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "کجا",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "تشناب",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "چطور",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "همین‌طور، این رقم",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "مشکل",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "آسان",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "دانستن",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "درست است",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "پرسیدن",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "کی",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "یک لحظه",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "وقت",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "مزاحم شدن (مزاحم کسی که مصروف است)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "شک داشتن (مطمئن نیستید)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "اینجا",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "آنجا",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "گم (پیدا کرده نمی‌توانید)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "دروازهٔ خروج",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "نشان دادن (نشان بدهید که کجاست)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "پهلوی",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "من",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "تو (همچنان: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ما (همچنان: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "آن‌ها (همچنان: او، یک زن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "من هستم (از zijn: بودن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "من دارم (از hebben: داشتن)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "نی، نَ… (منفی)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "یک (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "دو (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "سه (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "چهار (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "باید (از moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "می‌توانم (از kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "می‌خواهم (از willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "اجازه دارم (از mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "پنج (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "شش (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "هفت (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "هشت (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "نه (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "ده (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "یازده (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "دوازده (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "چهارده (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "پانزده (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "شانزده (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "هژده (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "نزده (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "بیست (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "زیاد، بسیار",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "بیشتر از",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "گذاشتن، ماندن (چیزی که ایستاده می‌ماند: قطی، بالتی)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "گذاشتن، هموار ماندن (چیزی که هموار و افتاده می‌ماند)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "بردن، آوردن (به یک جا یا پیش کسی)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "دادن",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "محکم گرفتن، نگه داشتن",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "ایلا کردن، رها کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "روشن کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "باز کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "بسته کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "فشار دادن (یک دکمه)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "دور دادن",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "ایستاد شدن، بس کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "تیله کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "کش کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "پر کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "خالی کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "پاک کردن",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "پر",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "حالا",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "بعد، باز",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "همیشه",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "بس، کافی",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "بیشتر، زیادتر",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "همه چیز",
+   "page": "woord"
   }
  ],
  "so": [
@@ -372,6 +3027,616 @@
    "id": "countryHint",
    "text": "Waxaad helaysaa erayada iyo talooyinka dalkaas.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "Si fudud ma ugu akhridaa luqaddaada?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "Haddii kale, wax badan ayaad ku maqli doontaa luqaddaada.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "Haa, si fudud ayaan wax u akhriyaa",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "Maya, ii akhri",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "Riix si aad u maqasho",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "Maxay tani ka dhigan tahay?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "Waa sawirkee?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "Maxaad maqlaysaa?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "Qor waxa aad maqlayso",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "Weedhan Af-Holandiis ku samee",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "Dhegeyso oo samee weedha",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "Erayga calaamadsan hore u dhig",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "Waa dhammaaday! Dheh in uu dhammaaday",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "Dhammaystir wadahadalka",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "Su'aashee ayaa ku habboon jawaabtan?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "Maxaad samaynaysaa?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "Maxaad dhahaysaa?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "Maxaa sax ah?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "salaan",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "subax wanaagsan",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "mahadsanid",
+   "page": "woord"
+  },
+  {
+   "id": "w_ja",
+   "text": "haa",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "maya",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "berri ayaan is aragnaa",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "saaxiibka shaqada",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "madaxa",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "madaxa (qofka shaqada maamula)",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "shaqada",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "magaca",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "cusub",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "albaabka laga soo galo",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "qaabilaadda (miiska soo dhaweynta)",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "makhaayadda shaqada",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "qolka dharka lagu beddesho",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "buddy-ga (saaxiib shaqo oo ku caawiya bilowga)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "helid",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "wareegga tusidda (qof ayaa ku tusa dhismaha oo dhan)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "hagaha (saaxiibka shaqo ee kaa caawiya toddobaadyadaada ugu horreeya)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "buugga yar ee xusuus-qorka",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "la socod (inaad raacdo saaxiib shaqo oo aad daawato sida uu u shaqeeyo)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "xasuusasho",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "kaligaa (caawimaad la'aan)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "ma fahmin",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "mar kale",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "tartiib",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "caawin",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "xaggee",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "musqusha",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "sidee",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "sidan, habkan",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "adag",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "fudud",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "ogaan",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "waa sax",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "weydiin",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "yaa",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "wax yar, in yar",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "waqtiga",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "dhibid (qof mashquul ah oo la dhibo)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "shakiyid (ma hubtid)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "halkan",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "halkaas",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "lumay (ma heli kartid)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "albaabka laga baxo",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "tilmaamid (muuji meesha uu ku yaal)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "agtiisa, dhinaciisa",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "aniga",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "adiga (sidoo kale: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "annaga (sidoo kale: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "iyaga (sidoo kale: iyada)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "waxaan ahay (ka yimid zijn: ahaan)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "waxaan haystaa (ka yimid hebben: haysasho)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "ma, maya (diidmo)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "ma jiro, ma haysto (shay hortiis: geen tijd = waqti ma haysto)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "kow (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "laba (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "saddex (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "afar (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "waa inaan (ka yimid moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "waan awoodaa (ka yimid kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "waan rabaa (ka yimid willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "waa la ii oggol yahay (ka yimid mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "shan (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "lix (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "toddoba (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "siddeed (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "sagaal (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "toban (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "kow iyo toban (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "laba iyo toban (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "afar iyo toban (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "shan iyo toban (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "lix iyo toban (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "siddeed iyo toban (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "sagaal iyo toban (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "labaatan (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "badan",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "ka badan",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "dhigid (wax taagan: kartoon, baaldi)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "dhigid, jiifin (wax fidsan oo jiifa)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "geyn, keenid (meel ama qof)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "siin",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "hayn",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "sii deyn",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "shidid",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "furid",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "xirid",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "riixid (badhan)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "wareejin",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "joogsasho, joojin",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "riixid, durkin",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "jiidid",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "buuxin",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "faaruqin",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "nadiifin",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "buuxa",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "hadda",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "kadib, markaas",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "mar walba, had iyo jeer",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "ku filan",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "ka badan, dheeraad",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "wax walba",
+   "page": "woord"
   }
  ],
  "uk": [
@@ -434,6 +3699,616 @@
    "id": "countryHint",
    "text": "Ти отримаєш слова й поради цієї країни.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "Ти легко читаєш своєю мовою?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "Якщо ні, ти більше чутимеш своєю мовою.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "Так, читаю легко",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "Ні, читай мені вголос",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "Натисни, щоб почути",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "Що це означає?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "Яка це картинка?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "Що ти чуєш?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "Напиши, що чуєш",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "Склади це речення нідерландською",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "Послухай і склади речення",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "Постав позначене слово на початок",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "Готово! Скажи, що це вже зроблено",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "Заверши розмову",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "Яке запитання підходить до цієї відповіді?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "Що ти зробиш?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "Що ти скажеш?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "Що правильно?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "привіт",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "доброго ранку",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "дякую",
+   "page": "woord"
+  },
+  {
+   "id": "w_ja",
+   "text": "так",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "ні",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "до завтра",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "колега",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "начальник",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "керівник",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "робота",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "імʼя",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "новий",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "вхід",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "рецепція",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "їдальня",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "роздягальня",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "наставник, бадді (колега, який допомагає на початку)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "знаходити",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "ознайомча екскурсія (хтось показує тобі будівлю)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "наставник (колега, який допомагає тобі в перші тижні)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "блокнот",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "ходити з колегою (і дивитися, як він працює)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "запам’ятати",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "самостійно (без допомоги)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "я не розумію",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "ще раз",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "повільно",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "допомагати",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "де",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "туалет",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "як",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "так, ось так",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "складний",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "простий, легкий",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "знати",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "це правильно",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "питати",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "хто",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "на хвилинку",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "час",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "заважати (тому, хто зайнятий)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "сумніватися (ти не знаєш напевно)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "тут",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "там",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "загублений (ти не можеш це знайти)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "вихід",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "показувати рукою (показати, де це)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "біля, поруч із",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "я",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ти (також: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ми (також: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "вони (також: вона)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "я є (від zijn: бути)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "я маю (від hebben: мати)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "не",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "жодного, немає (перед річчю: geen tijd = немає часу)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "один (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "два (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "три (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "чотири (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "я мушу (від moeten: мусити)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "я можу, я вмію (від kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "я хочу (від willen: хотіти)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "мені можна (від mogen: мати дозвіл)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "пʼять (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "шість (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "сім (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "вісім (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "девʼять (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "десять (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "одинадцять (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "дванадцять (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "чотирнадцять (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "пʼятнадцять (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "шістнадцять (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "вісімнадцять (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "девʼятнадцять (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "двадцять (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "багато",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "більше ніж",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "ставити (те, що стоїть: коробку, відро)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "класти (те, що лежить)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "приносити, відносити (кудись або комусь)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "давати",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "тримати",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "відпускати",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "вмикати",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "відчиняти, відкривати",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "зачиняти, закривати",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "натискати (кнопку)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "крутити, повертати",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "зупинятися, зупиняти",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "штовхати",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "тягнути",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "наповнювати",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "спорожняти",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "чистити, прибирати",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "повний",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "зараз",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "потім",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "завжди",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "досить, достатньо",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "більше",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "все",
+   "page": "woord"
   }
  ],
  "tr": [
@@ -496,6 +4371,616 @@
    "id": "countryHint",
    "text": "O ülkenin kelimelerini ve ipuçlarını görürsün.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "Kendi dilinde kolay okuyor musun?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "Değilse, kendi dilinde daha çok şey duyarsın.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "Evet, kolay okuyorum",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "Hayır, bana oku",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "Dinlemek için dokun",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "Bu ne demek?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "Hangi resim?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "Ne duyuyorsun?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "Duyduğunu yaz",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "Bu cümleyi Hollandaca kur",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "Dinle ve cümleyi kur",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "İşaretli kelimeyi başa koy",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "Bitti! Bunun bittiğini söyle",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "Konuşmayı tamamla",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "Bu cevaba hangi soru uyuyor?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "Ne yaparsın?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "Ne dersin?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "Hangisi doğru?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "merhaba",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "günaydın",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "teşekkür ederim",
+   "page": "woord"
+  },
+  {
+   "id": "w_ja",
+   "text": "evet",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "hayır",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "yarın görüşürüz",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "iş arkadaşı",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "patron",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "amir",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "iş",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "isim",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "yeni",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "giriş",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "resepsiyon, danışma",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "yemekhane",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "soyunma odası",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "rehber iş arkadaşı (başta yardım eden iş arkadaşı)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "bulmak",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "tanıtım turu (biri sana binayı gezdirir)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "rehber (ilk haftalarında sana yardım eden iş arkadaşı)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "not defteri",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "bir iş arkadaşına eşlik etmek (ve nasıl çalıştığını izlemek)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "hatırlamak, aklında tutmak",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "tek başına (yardım almadan)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "anlamıyorum",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "bir kez daha",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "yavaşça",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "yardım etmek",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "nerede",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "tuvalet",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "nasıl",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "böyle, bu şekilde",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "zor",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "kolay",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "bilmek",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "bu doğru",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "sormak",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "kim",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "biraz, kısa bir süre",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "zaman",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "rahatsız etmek (meşgul olan birini)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "tereddüt etmek (emin değilsin)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "burada",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "orada",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "kayıp (bulamıyorsun)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "çıkış",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "parmakla göstermek (nerede olduğunu göstermek)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "yanında",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "ben",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "sen (ayrıca: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "biz (ayrıca: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "onlar (ayrıca: o, bir kadın)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "ben …im (zijn: olmak)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "benim … var (hebben: sahip olmak)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "değil, -me/-ma",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "hiç … yok (bir şeyden önce: geen tijd = hiç vaktim yok)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "bir (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "iki (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "üç (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "dört (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "zorundayım, -meliyim (moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "yapabilirim (kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "istiyorum (willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "izinliyim, -ebilirim (mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "beş (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "altı (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "yedi (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "sekiz (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "dokuz (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "on (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "on bir (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "on iki (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "on dört (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "on beş (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "on altı (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "on sekiz (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "on dokuz (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "yirmi (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "çok",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "daha fazla, -den fazla",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "koymak (dik duran bir şey: kutu, kova)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "koymak, yatırmak (düz yatan bir şey)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "getirmek, götürmek (bir yere ya da bir kişiye)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "vermek",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "tutmak",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "bırakmak",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "çalıştırmak, açmak (bir makineyi, ışığı)",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "açmak",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "kapatmak",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "basmak (bir düğmeye)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "çevirmek",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "durmak, durdurmak",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "itmek",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "çekmek",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "doldurmak",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "boşaltmak",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "temizlemek",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "dolu",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "şimdi",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "sonra",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "her zaman",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "yeterli, yeter",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "daha fazla",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "her şey",
+   "page": "woord"
   }
  ],
  "pl": [
@@ -558,6 +5043,611 @@
    "id": "countryHint",
    "text": "Dostaniesz słowa i wskazówki tego kraju.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "Czy łatwo czytasz w swoim języku?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "Jeśli nie, więcej usłyszysz w swoim języku.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "Tak, czytam łatwo",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "Nie, czytaj mi na głos",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "Dotknij, aby usłyszeć",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "Co to znaczy?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "Który to obrazek?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "Co słyszysz?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "Wpisz, co słyszysz",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "Ułóż to zdanie po niderlandzku",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "Posłuchaj i ułóż zdanie",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "Postaw zaznaczone słowo na początku",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "Gotowe! Powiedz, że to już zrobione",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "Dokończ rozmowę",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "Które pytanie pasuje do tej odpowiedzi?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "Co robisz?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "Co mówisz?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "Co się zgadza?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "cześć",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "dzień dobry (rano)",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "dziękuję",
+   "page": "woord"
+  },
+  {
+   "id": "w_ja",
+   "text": "tak",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "nie",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "do jutra",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "kolega / koleżanka z pracy",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "szef",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "przełożony",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "praca",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "imię",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "nowy",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "wejście",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "recepcja",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "stołówka",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "szatnia",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "opiekun, buddy (osoba z pracy, która pomaga na początku)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "znaleźć, znajdować",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "oprowadzanie (ktoś pokazuje ci budynek)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "opiekun (kolega, który pomaga ci w pierwszych tygodniach)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "notes",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "chodzić z kolegą (i patrzeć, jak pracuje)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "zapamiętać",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "samodzielnie (bez pomocy)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "nie rozumiem",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "jeszcze raz",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "powoli",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "pomagać",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "gdzie",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "toaleta",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "jak",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "tak, w ten sposób",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "trudny",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "łatwy",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "wiedzieć",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "to się zgadza",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "pytać",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "kto",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "na chwilę",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "czas",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "przeszkadzać (komuś, kto jest zajęty)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "mieć wątpliwości (nie masz pewności)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "tutaj",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "tam",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "zgubiony (nie możesz tego znaleźć)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "wyjście",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "wskazać (pokazać, gdzie to jest)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "obok",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "ja",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ty (też: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "my (też: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "oni, one (też: ona)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "jestem (od zijn: być)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "mam (od hebben: mieć)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "żaden, nie … (przed rzeczą: geen tijd = nie mam czasu)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "jeden (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "dwa (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "trzy (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "cztery (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "muszę (od moeten: musieć)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "mogę, potrafię (od kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "chcę (od willen: chcieć)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "mogę, wolno mi (od mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "pięć (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "sześć (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "siedem (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "osiem (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "dziewięć (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "dziesięć (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "jedenaście (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "dwanaście (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "czternaście (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "piętnaście (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "szesnaście (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "osiemnaście (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "dziewiętnaście (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "dwadzieścia (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "dużo, wiele",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "więcej niż",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "stawiać (coś, co stoi: karton, wiadro)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "kłaść (coś, co leży płasko)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "przynosić, zanosić (w jakieś miejsce albo do kogoś)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "dawać",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "trzymać",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "puszczać",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "włączyć",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "otwierać",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "zamykać",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "naciskać (przycisk)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "kręcić, obracać",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "zatrzymać (się), przestać",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "pchać",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "ciągnąć",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "napełniać",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "opróżniać",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "czyścić, sprzątać",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "pełny",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "teraz",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "potem",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "zawsze",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "dość, wystarczy",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "więcej",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "wszystko",
+   "page": "woord"
   }
  ],
  "ro": [
@@ -620,6 +5710,611 @@
    "id": "countryHint",
    "text": "Primești cuvintele și sfaturile din acea țară.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "Citești ușor în limba ta?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "Dacă nu, vei auzi mai mult în limba ta.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "Da, citesc ușor",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "Nu, citește-mi cu voce tare",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "Atinge ca să asculți",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "Ce înseamnă asta?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "Care imagine este?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "Ce auzi?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "Scrie ce auzi",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "Formează această propoziție în olandeză",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "Ascultă și formează propoziția",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "Pune cuvântul marcat la început",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "Gata! Spune că e gata",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "Completează conversația",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "Ce întrebare se potrivește cu acest răspuns?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "Ce faci?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "Ce spui?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "Ce este corect?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "salut",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "bună dimineața",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "mulțumesc",
+   "page": "woord"
+  },
+  {
+   "id": "w_ja",
+   "text": "da",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "nu",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "pe mâine",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "colegul",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "șeful",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "supervizorul",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "munca",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "numele",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "nou",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "intrarea",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "recepția",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "cantina",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "vestiarul",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "colegul îndrumător (un coleg care te ajută la început)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "a găsi",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "turul (cineva îți arată clădirea)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "îndrumătorul (colegul care te ajută în primele săptămâni)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "carnețelul",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "a însoți un coleg (și a te uita cum lucrează)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "a ține minte",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "independent (fără ajutor)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "nu înțeleg",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "încă o dată",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "încet",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "a ajuta",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "unde",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "toaleta",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "cum",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "așa, în felul ăsta",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "greu, dificil",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "ușor",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "a ști",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "așa e, e corect",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "a întreba",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "cine",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "puțin, un moment",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "timpul",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "a deranja (pe cineva care e ocupat)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "a avea îndoieli (nu știi sigur)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "aici",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "acolo",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "pierdut (nu îl găsești)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "ieșirea",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "a arăta cu degetul (a arăta unde este)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "lângă",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "eu",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tu (și: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "noi (și: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ei, ele (și: ea)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "eu sunt (de la zijn: a fi)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "eu am (de la hebben: a avea)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "niciun, nicio, nu … (înaintea unui lucru: geen tijd = nu am timp)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "unu (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "doi (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "trei (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "patru (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "trebuie (de la moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "pot (de la kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "vreau (de la willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "am voie (de la mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "cinci (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "șase (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "șapte (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "opt (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "nouă (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "zece (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "unsprezece (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "doisprezece (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "paisprezece (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "cincisprezece (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "șaisprezece (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "optsprezece (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "nouăsprezece (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "douăzeci (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "mult, mulți",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "mai mult decât",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "a pune (ceva care stă în picioare: o cutie, o găleată)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "a pune, a așeza (ceva care stă culcat)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "a aduce, a duce (într-un loc sau la o persoană)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "a da",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "a ține",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "a da drumul",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "a porni",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "a deschide",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "a închide",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "a apăsa (un buton)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "a învârti, a roti",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "a opri, a se opri",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "a împinge",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "a trage",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "a umple",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "a goli",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "a curăța",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "plin",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "acum",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "apoi",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "mereu, întotdeauna",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "destul",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "mai mult",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "tot, totul",
+   "page": "woord"
   }
  ],
  "bg": [
@@ -682,6 +6377,611 @@
    "id": "countryHint",
    "text": "Ще получиш думите и съветите за тази страна.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "Четеш ли лесно на своя език?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "Ако не, ще чуваш повече на своя език.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "Да, чета лесно",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "Не, чети ми на глас",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "Докосни, за да чуеш",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "Какво означава това?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "Коя е правилната картинка?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "Какво чуваш?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "Напиши какво чуваш",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "Състави това изречение на нидерландски",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "Слушай и състави изречението",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "Сложи отбелязаната дума в началото",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "Готово! Кажи, че е готово",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "Довърши разговора",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "Кой въпрос подхожда на този отговор?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "Какво правиш?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "Какво казваш?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "Кое е вярно?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "здравей",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "добро утро",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "благодаря",
+   "page": "woord"
+  },
+  {
+   "id": "w_ja",
+   "text": "да",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "не",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "до утре",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "колегата",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "шефът",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "прекият ръководител",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "работата",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "името",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "нов",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "входът",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "рецепцията",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "столът",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "съблекалнята",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "наставникът (колега, който ти помага в началото)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "намирам",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "обиколката (някой те развежда из сградата)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "наставникът (колегата, който ти помага през първите седмици)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "тефтерчето",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "ходя с колега (и гледам как работи)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "запомням",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "самостоятелно (без помощ)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "не разбирам",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "още веднъж",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "бавно",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "помагам",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "къде",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "тоалетната",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "как",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "така, по този начин",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "труден",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "лесен",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "знам",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "вярно е",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "питам",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "кой",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "за малко",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "времето",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "преча (на някого, който е зает)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "колебая се (не знаеш със сигурност)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "тук",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "там",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "изгубен (не можеш да го намериш)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "изходът",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "посочвам (показвам къде е)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "до",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "аз",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ти (също: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ние (също: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "те (също: тя)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "аз съм (от zijn: съм)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "аз имам (от hebben: имам)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "никакъв, нямам (пред нещо: geen tijd = нямам време)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "едно (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "две (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "три (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "четири (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "трябва (от moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "мога (от kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "искам (от willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "може ли, разрешено ми е (от mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "пет (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "шест (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "седем (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "осем (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "девет (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "десет (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "единайсет (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "дванайсет (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "четиринайсет (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "петнайсет (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "шестнайсет (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "осемнайсет (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "деветнайсет (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "двайсет (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "много",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "повече от",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "слагам, поставям (нещо, което стои: кашон, кофа)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "слагам, полагам (нещо, което лежи)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "нося, занасям (до място или до човек)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "давам",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "държа",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "пускам",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "включвам",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "отварям",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "затварям",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "натискам (бутон)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "въртя, завъртам",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "спирам",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "бутам",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "дърпам",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "пълня",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "изпразвам",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "почиствам, чистя",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "пълен",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "сега",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "после",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "винаги",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "достатъчно",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "повече",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "всичко",
+   "page": "woord"
   }
  ],
  "es": [
@@ -744,6 +7044,616 @@
    "id": "countryHint",
    "text": "Así recibes las palabras y los consejos de ese país.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "¿Lees con facilidad en tu idioma?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "Si no, oirás más cosas en tu idioma.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "Sí, leo con facilidad",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "No, léemelo",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "Toca para escuchar",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "¿Qué significa esto?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "¿Qué imagen es?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "¿Qué oyes?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "Escribe lo que oyes",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "Forma esta frase en neerlandés",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "Escucha y forma la frase",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "Pon la palabra marcada al principio",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "¡Listo! Di que ya está hecho",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "Completa la conversación",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "¿Qué pregunta va con esta respuesta?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "¿Qué haces?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "¿Qué dices?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "¿Qué es correcto?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "hola",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "buenos días",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "gracias",
+   "page": "woord"
+  },
+  {
+   "id": "w_ja",
+   "text": "sí",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "no",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "hasta mañana",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "el compañero, la compañera (de trabajo)",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "el jefe",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "el encargado, la encargada (tu superior)",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "el trabajo",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "el nombre",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "nuevo",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "la entrada",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "la recepción",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "el comedor",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "el vestuario",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "el buddy (un compañero que te ayuda al principio)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "encontrar",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "la visita guiada (alguien te enseña el edificio)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "el tutor, la tutora (el compañero que te ayuda en tus primeras semanas)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "la libreta",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "acompañar a un compañero (y mirar cómo trabaja)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "recordar, acordarse",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "por tu cuenta (sin ayuda)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "no lo entiendo",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "otra vez",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "despacio",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "ayudar",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "dónde",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "el baño",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "cómo",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "así, de esta manera",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "difícil",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "fácil",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "saber",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "eso es correcto",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "preguntar",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "quién",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "un momento",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "el tiempo",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "molestar (a alguien que está ocupado)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "dudar (no lo sabes seguro)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "aquí",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "ahí, allí",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "perdido (no lo encuentras)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "la salida",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "señalar (mostrar dónde está)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "al lado de",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "yo",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tú (también: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "nosotros (también: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ellos, ellas (también: ella)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "yo soy, yo estoy (de zijn: ser, estar)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "yo tengo (de hebben: tener)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "no (delante de un verbo o de una palabra)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "ningún, ninguna, no … (delante de una cosa: geen tijd = no tengo tiempo)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "uno (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "dos (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "tres (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "cuatro (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "tengo que, debo (de moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "puedo (de kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "quiero (de willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "puedo, me dejan (de mogen: tener permiso)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "cinco (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "seis (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "siete (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "ocho (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "nueve (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "diez (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "once (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "doce (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "catorce (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "quince (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "dieciséis (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "dieciocho (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "diecinueve (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "veinte (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "mucho, muchos",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "más que, más de",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "poner (algo que queda de pie: una caja, un cubo)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "poner, colocar (algo que queda tumbado, plano)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "llevar, traer (a un lugar o a una persona)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "dar",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "sujetar, sostener",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "soltar",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "encender",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "abrir",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "cerrar",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "pulsar, apretar (un botón)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "girar",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "parar",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "empujar",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "tirar (hacia ti), jalar",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "llenar",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "vaciar",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "limpiar",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "lleno",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "ahora",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "luego, después",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "siempre",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "suficiente, bastante",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "más",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "todo",
+   "page": "woord"
   }
  ],
  "pt": [
@@ -806,6 +7716,626 @@
    "id": "countryHint",
    "text": "Recebes as palavras e as dicas desse país.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "Lês com facilidade na tua língua?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "Se não, vais ouvir mais coisas na tua língua.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "Sim, leio com facilidade",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "Não, lê para mim",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "Toca para ouvir",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "O que quer dizer isto?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "Qual é a imagem?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "O que ouves?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "Escreve o que ouves",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "Faz esta frase em neerlandês",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "Ouve e faz a frase",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "Põe a palavra marcada no início",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "Pronto! Diz que já está feito",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "Completa a conversa",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "Que pergunta combina com esta resposta?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "O que fazes?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "O que dizes?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "O que está certo?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "olá",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "bom dia",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "agradeço",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel.f",
+   "text": "obrigada",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel.m",
+   "text": "obrigado",
+   "page": "woord"
+  },
+  {
+   "id": "w_ja",
+   "text": "sim",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "não",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "até amanhã",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "o colega / a colega",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "o patrão / a patroa",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "o chefe / a chefe (supervisor)",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "o trabalho",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "o nome",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "novo",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "a entrada",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "a receção",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "a cantina",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "o vestiário",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "o buddy (um colega que te ajuda no início)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "encontrar",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "a visita guiada (alguém mostra-te o edifício)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "o tutor / a tutora (o colega que te ajuda nas tuas primeiras semanas)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "o caderno de notas",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "acompanhar um colega (e ver como trabalha)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "lembrar-se, memorizar",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "de forma autónoma (sem ajuda)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "não percebo",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "mais uma vez",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "devagar",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "ajudar",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "onde",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "a casa de banho",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "como",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "assim, desta maneira",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "difícil",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "fácil",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "saber",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "está certo",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "perguntar",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "quem",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "um momento",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "o tempo",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "incomodar (alguém que está ocupado)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "duvidar (não tens a certeza)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "aqui",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "ali",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "perdido (não o encontras)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "a saída",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "apontar (mostrar onde está)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "ao lado de",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "eu",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tu, você (também: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "nós (também: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "eles, elas (também: ela)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "eu sou, eu estou (de zijn: ser, estar)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "eu tenho (de hebben: ter)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "não (antes de um verbo ou de uma palavra)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "nenhum, nenhuma, não … (antes de uma coisa: geen tijd = não tenho tempo)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "um (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "dois (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "três (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "quatro (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "tenho de, devo (de moeten)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "posso, consigo (de kunnen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "quero (de willen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "posso, tenho autorização (de mogen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "cinco (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "seis (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "sete (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "oito (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "nove (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "dez (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "onze (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "doze (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "catorze (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "quinze (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "dezasseis (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "dezoito (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "dezanove (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "vinte (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "muito, muitos",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "mais do que, mais de",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "pôr (uma coisa que fica de pé: uma caixa, um balde)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "pôr, pousar (uma coisa que fica deitada)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "levar, trazer (a um sítio ou a uma pessoa)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "dar",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "segurar",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "largar, soltar",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "ligar",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "abrir",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "fechar",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "carregar (num botão)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "rodar",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "parar",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "empurrar",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "puxar",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "encher",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "esvaziar",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "limpar",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "cheio",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "agora",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "depois, a seguir",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "sempre",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "suficiente, bastante",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "mais",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "tudo",
+   "page": "woord"
   }
  ],
  "fr": [
@@ -868,6 +8398,616 @@
    "id": "countryHint",
    "text": "Tu reçois alors les mots et les conseils de ce pays.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "Tu lis facilement dans ta langue ?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "Sinon, tu entendras plus de choses dans ta langue.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "Oui, je lis facilement",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "Non, lis-le-moi",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "Touche pour écouter",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "Qu’est-ce que ça veut dire ?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "C’est quelle image ?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "Qu’est-ce que tu entends ?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "Écris ce que tu entends",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "Fais cette phrase en néerlandais",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "Écoute et fais la phrase",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "Mets le mot marqué au début",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "Fini ! Dis que c’est fait",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "Complète la conversation",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "Quelle question va avec cette réponse ?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "Que fais-tu ?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "Que dis-tu ?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "Qu’est-ce qui est juste ?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "bonjour, salut",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "bonjour (le matin)",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "merci",
+   "page": "woord"
+  },
+  {
+   "id": "w_ja",
+   "text": "oui",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "non",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "à demain",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "le / la collègue",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "le patron",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "le / la responsable",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "le travail",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "le nom",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "nouveau",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "l’entrée",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "l’accueil",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "la cantine",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "le vestiaire",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "le parrain, la marraine (un collègue qui t’aide au début)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "trouver",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "la visite (quelqu’un te fait visiter le bâtiment)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "l’accompagnateur, l’accompagnatrice (le collègue qui t’aide pendant tes premières semaines)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "le petit carnet",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "suivre un collègue (et regarder comment il travaille)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "retenir, se souvenir",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "seul, en autonomie (sans aide)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "je ne comprends pas",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "encore une fois",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "lentement",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "aider",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "où",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "les toilettes",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "comment",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "comme ça, de cette façon",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "difficile",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "facile",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "savoir",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "c’est correct",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "demander",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "qui",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "un moment",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "le temps",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "déranger (quelqu’un qui est occupé)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "douter (tu ne sais pas bien)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "ici",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "là, là-bas",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "perdu (tu ne le trouves pas)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "la sortie",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "montrer du doigt (montrer où c’est)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "à côté de",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "je, moi",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tu, toi (aussi : je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "nous (aussi : we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ils, elles (aussi : elle)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "je suis (de zijn : être)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "j’ai (de hebben : avoir)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "ne … pas, pas",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "pas de, aucun (devant une chose : geen tijd = pas de temps)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "un (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "deux (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "trois (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "quatre (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "je dois (de moeten : devoir)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "je peux (de kunnen : pouvoir)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "je veux (de willen : vouloir)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "j’ai le droit, je peux (de mogen : avoir le droit)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "cinq (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "six (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "sept (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "huit (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "neuf (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "dix (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "onze (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "douze (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "quatorze (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "quinze (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "seize (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "dix-huit (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "dix-neuf (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "vingt (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "beaucoup",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "plus que, plus de",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "mettre, poser (quelque chose qui tient debout : un carton, un seau)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "poser, mettre à plat (quelque chose qui reste couché)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "apporter, porter (à un endroit ou à une personne)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "donner",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "tenir",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "lâcher",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "allumer, mettre en marche",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "ouvrir",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "fermer",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "appuyer (sur un bouton)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "tourner",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "arrêter, s’arrêter",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "pousser",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "tirer",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "remplir",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "vider",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "nettoyer",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "plein",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "maintenant",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "ensuite, puis",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "toujours",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "assez",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "plus",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "tout",
+   "page": "woord"
   }
  ],
  "de": [
@@ -930,6 +9070,616 @@
    "id": "countryHint",
    "text": "Dann bekommst du die Wörter und Tipps dieses Landes.",
    "page": "land"
+  },
+  {
+   "id": "readEasyTitle",
+   "text": "Liest du leicht in deiner Sprache?",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyHint",
+   "text": "Wenn nicht, hörst du mehr in deiner Sprache.",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyYes",
+   "text": "Ja, ich lese leicht",
+   "page": "lezen"
+  },
+  {
+   "id": "readEasyNo",
+   "text": "Nein, lies es mir vor",
+   "page": "lezen"
+  },
+  {
+   "id": "tapToHear",
+   "text": "Tippe zum Anhören",
+   "page": "les"
+  },
+  {
+   "id": "whatDoesThisMean",
+   "text": "Was bedeutet das?",
+   "page": "les"
+  },
+  {
+   "id": "whichPicture",
+   "text": "Welches Bild ist es?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouHear",
+   "text": "Was hörst du?",
+   "page": "les"
+  },
+  {
+   "id": "typeWhatYouHear",
+   "text": "Schreib, was du hörst",
+   "page": "les"
+  },
+  {
+   "id": "buildSentence",
+   "text": "Bilde diesen Satz auf Niederländisch",
+   "page": "les"
+  },
+  {
+   "id": "buildListen",
+   "text": "Hör zu und bilde den Satz",
+   "page": "les"
+  },
+  {
+   "id": "buildFront",
+   "text": "Stell das markierte Wort an den Anfang",
+   "page": "les"
+  },
+  {
+   "id": "buildPast",
+   "text": "Fertig! Sag, dass es erledigt ist",
+   "page": "les"
+  },
+  {
+   "id": "completeChat",
+   "text": "Ergänze das Gespräch",
+   "page": "les"
+  },
+  {
+   "id": "chatWhichQuestion",
+   "text": "Welche Frage passt zu dieser Antwort?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouDo",
+   "text": "Was machst du?",
+   "page": "les"
+  },
+  {
+   "id": "whatDoYouSay",
+   "text": "Was sagst du?",
+   "page": "les"
+  },
+  {
+   "id": "whatIsRight",
+   "text": "Was ist richtig?",
+   "page": "les"
+  },
+  {
+   "id": "w_hallo",
+   "text": "hallo",
+   "page": "woord"
+  },
+  {
+   "id": "w_goedemorgen",
+   "text": "guten Morgen",
+   "page": "woord"
+  },
+  {
+   "id": "w_dankjewel",
+   "text": "danke",
+   "page": "woord"
+  },
+  {
+   "id": "w_ja",
+   "text": "ja",
+   "page": "woord"
+  },
+  {
+   "id": "w_nee",
+   "text": "nein",
+   "page": "woord"
+  },
+  {
+   "id": "w_totmorgen",
+   "text": "bis morgen",
+   "page": "woord"
+  },
+  {
+   "id": "w_collega",
+   "text": "der Kollege / die Kollegin",
+   "page": "woord"
+  },
+  {
+   "id": "w_baas",
+   "text": "der Chef / die Chefin",
+   "page": "woord"
+  },
+  {
+   "id": "w_leidinggevende",
+   "text": "der Vorgesetzte / die Vorgesetzte",
+   "page": "woord"
+  },
+  {
+   "id": "w_werk",
+   "text": "die Arbeit",
+   "page": "woord"
+  },
+  {
+   "id": "w_naam",
+   "text": "der Name",
+   "page": "woord"
+  },
+  {
+   "id": "w_nieuw",
+   "text": "neu",
+   "page": "woord"
+  },
+  {
+   "id": "w_ingang",
+   "text": "der Eingang",
+   "page": "woord"
+  },
+  {
+   "id": "w_receptie",
+   "text": "der Empfang",
+   "page": "woord"
+  },
+  {
+   "id": "w_kantine",
+   "text": "die Kantine",
+   "page": "woord"
+  },
+  {
+   "id": "w_kleedkamer",
+   "text": "der Umkleideraum",
+   "page": "woord"
+  },
+  {
+   "id": "w_buddy",
+   "text": "der Buddy (ein Kollege, der dir am Anfang hilft)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vinden",
+   "text": "finden",
+   "page": "woord"
+  },
+  {
+   "id": "w_rondleiding",
+   "text": "der Rundgang (jemand zeigt dir das Gebäude)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begeleider",
+   "text": "der Betreuer (der Kollege, der dir in deinen ersten Wochen hilft)",
+   "page": "woord"
+  },
+  {
+   "id": "w_notitieboekje",
+   "text": "das Notizbuch",
+   "page": "woord"
+  },
+  {
+   "id": "w_meelopen",
+   "text": "mitlaufen (mit einem Kollegen mitgehen und schauen, wie er arbeitet)",
+   "page": "woord"
+  },
+  {
+   "id": "w_onthouden",
+   "text": "sich merken",
+   "page": "woord"
+  },
+  {
+   "id": "w_zelfstandig",
+   "text": "selbstständig (ohne Hilfe)",
+   "page": "woord"
+  },
+  {
+   "id": "w_begrijpniet",
+   "text": "ich verstehe es nicht",
+   "page": "woord"
+  },
+  {
+   "id": "w_nogeenkeer",
+   "text": "noch einmal",
+   "page": "woord"
+  },
+  {
+   "id": "w_langzaam",
+   "text": "langsam",
+   "page": "woord"
+  },
+  {
+   "id": "w_helpen",
+   "text": "helfen",
+   "page": "woord"
+  },
+  {
+   "id": "w_waar",
+   "text": "wo",
+   "page": "woord"
+  },
+  {
+   "id": "w_wc",
+   "text": "die Toilette",
+   "page": "woord"
+  },
+  {
+   "id": "w_hoe",
+   "text": "wie",
+   "page": "woord"
+  },
+  {
+   "id": "w_zo",
+   "text": "so, auf diese Weise",
+   "page": "woord"
+  },
+  {
+   "id": "w_moeilijk",
+   "text": "schwierig",
+   "page": "woord"
+  },
+  {
+   "id": "w_makkelijk",
+   "text": "einfach, leicht",
+   "page": "woord"
+  },
+  {
+   "id": "w_weten",
+   "text": "wissen",
+   "page": "woord"
+  },
+  {
+   "id": "w_klopt",
+   "text": "das stimmt",
+   "page": "woord"
+  },
+  {
+   "id": "w_vragen",
+   "text": "fragen",
+   "page": "woord"
+  },
+  {
+   "id": "w_wie",
+   "text": "wer",
+   "page": "woord"
+  },
+  {
+   "id": "w_even",
+   "text": "kurz, einen Moment",
+   "page": "woord"
+  },
+  {
+   "id": "w_tijd",
+   "text": "die Zeit",
+   "page": "woord"
+  },
+  {
+   "id": "w_storen",
+   "text": "stören (jemanden, der beschäftigt ist)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twijfelen",
+   "text": "zweifeln (du bist nicht sicher)",
+   "page": "woord"
+  },
+  {
+   "id": "w_hier",
+   "text": "hier",
+   "page": "woord"
+  },
+  {
+   "id": "w_daar",
+   "text": "dort, da",
+   "page": "woord"
+  },
+  {
+   "id": "w_kwijt",
+   "text": "verloren, weg (du findest es nicht)",
+   "page": "woord"
+  },
+  {
+   "id": "w_uitgang",
+   "text": "der Ausgang",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanwijzen",
+   "text": "auf etwas zeigen (zeigen, wo es ist)",
+   "page": "woord"
+  },
+  {
+   "id": "w_naast",
+   "text": "neben",
+   "page": "woord"
+  },
+  {
+   "id": "w_ik",
+   "text": "ich",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "du (auch: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "wir (auch: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "sie (mehrere; auch: sie, eine Frau)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikben",
+   "text": "ich bin (von zijn: sein)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikheb",
+   "text": "ich habe (von hebben: haben)",
+   "page": "woord"
+  },
+  {
+   "id": "w_niet",
+   "text": "nicht",
+   "page": "woord"
+  },
+  {
+   "id": "w_geen",
+   "text": "kein, keine (vor einer Sache: geen tijd = keine Zeit)",
+   "page": "woord"
+  },
+  {
+   "id": "w_een",
+   "text": "eins (1)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twee",
+   "text": "zwei (2)",
+   "page": "woord"
+  },
+  {
+   "id": "w_drie",
+   "text": "drei (3)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vier",
+   "text": "vier (4)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmoet",
+   "text": "ich muss (von moeten: müssen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikkan",
+   "text": "ich kann (von kunnen: können)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikwil",
+   "text": "ich will (von willen: wollen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ikmag",
+   "text": "ich darf (von mogen: dürfen)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijf",
+   "text": "fünf (5)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zes",
+   "text": "sechs (6)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zeven",
+   "text": "sieben (7)",
+   "page": "woord"
+  },
+  {
+   "id": "w_acht",
+   "text": "acht (8)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negen",
+   "text": "neun (9)",
+   "page": "woord"
+  },
+  {
+   "id": "w_tien",
+   "text": "zehn (10)",
+   "page": "woord"
+  },
+  {
+   "id": "w_elf",
+   "text": "elf (11)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twaalf",
+   "text": "zwölf (12)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veertien",
+   "text": "vierzehn (14)",
+   "page": "woord"
+  },
+  {
+   "id": "w_vijftien",
+   "text": "fünfzehn (15)",
+   "page": "woord"
+  },
+  {
+   "id": "w_zestien",
+   "text": "sechzehn (16)",
+   "page": "woord"
+  },
+  {
+   "id": "w_achttien",
+   "text": "achtzehn (18)",
+   "page": "woord"
+  },
+  {
+   "id": "w_negentien",
+   "text": "neunzehn (19)",
+   "page": "woord"
+  },
+  {
+   "id": "w_twintig",
+   "text": "zwanzig (20)",
+   "page": "woord"
+  },
+  {
+   "id": "w_veel",
+   "text": "viel, viele",
+   "page": "woord"
+  },
+  {
+   "id": "w_meerdan",
+   "text": "mehr als",
+   "page": "woord"
+  },
+  {
+   "id": "w_zetten",
+   "text": "stellen (etwas, das steht: ein Karton, ein Eimer)",
+   "page": "woord"
+  },
+  {
+   "id": "w_leggen",
+   "text": "legen (etwas, das flach liegt)",
+   "page": "woord"
+  },
+  {
+   "id": "w_brengen",
+   "text": "bringen (an einen Ort oder zu einer Person)",
+   "page": "woord"
+  },
+  {
+   "id": "w_geven",
+   "text": "geben",
+   "page": "woord"
+  },
+  {
+   "id": "w_vasthouden",
+   "text": "festhalten, halten",
+   "page": "woord"
+  },
+  {
+   "id": "w_loslaten",
+   "text": "loslassen",
+   "page": "woord"
+  },
+  {
+   "id": "w_aanzetten",
+   "text": "einschalten, anmachen",
+   "page": "woord"
+  },
+  {
+   "id": "w_opendoen",
+   "text": "aufmachen, öffnen",
+   "page": "woord"
+  },
+  {
+   "id": "w_dichtdoen",
+   "text": "zumachen, schließen",
+   "page": "woord"
+  },
+  {
+   "id": "w_drukken",
+   "text": "drücken (einen Knopf)",
+   "page": "woord"
+  },
+  {
+   "id": "w_draaien",
+   "text": "drehen",
+   "page": "woord"
+  },
+  {
+   "id": "w_stoppen",
+   "text": "stoppen, aufhören",
+   "page": "woord"
+  },
+  {
+   "id": "w_duwen",
+   "text": "schieben",
+   "page": "woord"
+  },
+  {
+   "id": "w_trekken",
+   "text": "ziehen",
+   "page": "woord"
+  },
+  {
+   "id": "w_vullen",
+   "text": "füllen",
+   "page": "woord"
+  },
+  {
+   "id": "w_leegmaken",
+   "text": "leeren, leer machen",
+   "page": "woord"
+  },
+  {
+   "id": "w_schoonmaken",
+   "text": "sauber machen, putzen",
+   "page": "woord"
+  },
+  {
+   "id": "w_vol",
+   "text": "voll",
+   "page": "woord"
+  },
+  {
+   "id": "w_nu",
+   "text": "jetzt",
+   "page": "woord"
+  },
+  {
+   "id": "w_dan",
+   "text": "dann",
+   "page": "woord"
+  },
+  {
+   "id": "w_altijd",
+   "text": "immer",
+   "page": "woord"
+  },
+  {
+   "id": "w_genoeg",
+   "text": "genug",
+   "page": "woord"
+  },
+  {
+   "id": "w_meer",
+   "text": "mehr",
+   "page": "woord"
+  },
+  {
+   "id": "w_alles",
+   "text": "alles",
+   "page": "woord"
   }
  ]
 }

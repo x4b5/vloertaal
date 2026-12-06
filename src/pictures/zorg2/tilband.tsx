@@ -1,24 +1,27 @@
 import type { JSX } from 'react';
-import { PAL, Shade, Shine } from '../kit';
-
-/** The sling laid out flat: a wide back part at the top, two leg flaps below with a gap between them. */
-const SLING = 'M22 26Q22 16 32 16H88Q98 16 98 26V92Q98 102 88 102H78Q70 102 70 92V68Q60 60 50 68V92Q50 102 42 102H32Q22 102 22 92Z';
+import { Ground, PAL } from '../kit';
+import { Bust } from '../bust';
 
 export default {
-  // "de tilband": the sling — the purple padded sling of the hoist laid out flat: a wide back part, two leg
-  // flaps with a gap between them, quilted seams, and coloured loops at the corners to hang it on the hoist.
+  // "de tilband": the sling — round 8, 5 December 2026: Henk, the client, sits in the purple padded
+  // sling, which hangs by its coloured loops on the hooks of the hoist's spreader bar; the hoist's boom
+  // comes over from its mast on the right. Before, the sling laid out flat: unreadable without a client
+  // and a hoist.
   'w.tilband': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The loops */}
-      <path d="M28 18Q16 4 26 2Q36 2 36 16M92 18Q104 4 94 2Q84 2 84 16" fill="none" stroke={PAL.orange} strokeWidth="5" />
-      <path d="M28 98Q14 112 26 116Q38 116 38 100M92 98Q106 112 94 116Q82 116 82 100" fill="none" stroke={PAL.green} strokeWidth="5" />
-      <path d={SLING} fill={PAL.purpleShade} transform="translate(2 3)" />
-      <Shade color={PAL.purpleShade} opacity={1} at={[104, 60, 14, 60]}>
-        <path d={SLING} fill={PAL.purple} />
-      </Shade>
-      {/* Quilted seams and the soft edge */}
-      <path d="M30 40H90M30 54H90M36 70V94M84 70V94M60 24V52" fill="none" stroke={PAL.purpleLight} strokeWidth="2" opacity=".8" />
-      <Shine d="M28 34Q28 24 36 22" color={PAL.purpleLight} width={3.4} opacity={0.9} />
+      <Ground cx={70} cy={106} rx={46} ry={4} />
+      {/* The hoist: base, mast, boom, the strap down to the spreader bar */}
+      <path d="M70 104H118" stroke={PAL.steel} strokeWidth="6" />
+      <path d="M110 104V12H56" fill="none" stroke={PAL.sky} strokeWidth="8" />
+      <path d="M58 12V22" stroke={PAL.slate} strokeWidth="3" />
+      <rect x="32" y="22" width="52" height="6" rx="1.6" fill={PAL.steelDark} />
+      <path d="M34 28V33M82 28V33" stroke={PAL.steelDark} strokeWidth="3" />
+      {/* The loops from the sling up to the hooks */}
+      <path d="M36 74L34 34M80 74L82 34" stroke={PAL.orange} strokeWidth="4" />
+      {/* Henk sitting in the sling */}
+      <Bust who="henk" x={58} y={108} scale={0.5} expr="pleased" />
+      <path d="M30 70Q28 110 58 112Q88 110 86 70L80 72Q80 104 58 104Q36 104 36 72Z" fill={PAL.purple} stroke={PAL.purpleShade} strokeWidth="2" paintOrder="stroke" />
+      <path d="M36 88Q58 96 80 88" fill="none" stroke={PAL.purpleLight} strokeWidth="2" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

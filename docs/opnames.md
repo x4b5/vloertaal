@@ -209,6 +209,8 @@ Eén of een paar talen: `LANGS=ar,fa node scripts/voices/elevenlabs-help.mjs all
 `MAX_CREDITS=3000` (standaard 8000) stopt de run voordat hij meer uitgeeft.
 Commit daarna `public/audio-help/` (de mp3's en `manifest.json`).
 
+Of zonder eigen computer: GitHub → Actions → **Record ElevenLabs help voices** → Run workflow (eerst `check`, dan `sample`, dan `all`). Die maakt de lijst, neemt op wat ontbreekt en commit `public/audio-help/`.
+
 **Credits (schatting).** Ongeveer 1 credit per teken (`eleven_multilingual_v2` en `eleven_v3`):
 
 - `sample`: ongeveer **260** credits (12 zinnen);

@@ -95,7 +95,7 @@ const t: CultureTranslation = {
     'c.lift.o2': "Keligaa si degdeg ah u qaad: waa hal kartoon oo keliya.", // nieuw, nalezen
     'c.lift.o3': "Hoos ka riix ilaa madaxaaga korkiisa.", // nieuw, nalezen
     'c.lift.w': "Hal qaadis oo khaldan ayaa dhabarkaaga dhaawici karta toddobaadyo. Daqiiqad aad caawimaad sugto ayaa ka dhaqso badan inaad jirro darteed shaqada ka maqnaato.", // nieuw, nalezen
-    'c.nearmiss': "Soo sheegiddu ma aha qof la gudbiyo", // nieuw, nalezen
+    'c.nearmiss': "Soo sheegiddu ma aha qof la eedeeyo", // nieuw, nalezen
     'c.nearmiss.b': "Shirkado badan waxay rabaan inay ka war helaan shil kasta oo ku dhowaaday: marka wax xun ku sigteen, laakiin cidna dhaawacmin. Waxaad u sheegaysaa madaxaaga, ama waxaad buuxinaysaa foom ama app. Ma aha eed raadin. Shirkaddu waxay rabtaa inay ogaato waxa khaldami kara, si ay u hagaajiso ka hor inta aan qof dhaawacmin. Marka hore uga dig dadka kuu dhow. Kadib soo sheeg.", // nieuw, nalezen
     'c.nearmiss.p': "Xaggee ka soo sheegi karaa shil ku dhowaaday?", // nieuw, nalezen
     'c.nearmiss.s': "Saaxiib shaqo ayaa fiilo ku turunturooday oo ku sigtay inuu dhaco. Wuu qoslayaa: “Niks aan de hand.” Maxaad samaynaysaa?", // nieuw, nalezen

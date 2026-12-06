@@ -1,40 +1,41 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine } from '../kit';
+import { Arrow, GRIP, Ground, Hand, Move, PAL, SKIN, Shine } from '../kit';
+
+/** The shovel is drawn lying flat along y 60 (blade left, handle right), then tilted up to the right. */
+const TILT = -38;
+const S = 0.66;
 
 export default {
-  // "opscheppen": to scoop up — the front of the yellow wheel loader (its big front tyre on the right)
-  // has just scooped into a sand heap: the steel bucket, full to the brim with sand, comes up on the
-  // lift arm, a few lumps still falling back onto the heap.
-  // On the intro card the bucket swings up out of the heap (three rounds: the machine at work).
+  // "opscheppen": to scoop up — two hands in work sleeves lift a shovel full of sand out of a heap:
+  // the steel blade heaped with sand comes up on the left, a few grains fall back, an arrow points up.
+  // On the intro card the shovel swings up out of the heap (three rounds: the work done again and again).
   'w.opscheppen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={104} rx={52} ry={4} />
-      {/* The heap, a bite taken out of its top */}
-      <path d="M6 104Q10 84 24 82Q32 90 44 88Q50 80 58 82Q70 86 74 104Z" fill={PAL.cardShade} />
-      <path d="M12 96Q16 88 24 86" fill="none" stroke={PAL.card} strokeWidth="3" />
-      {/* The front of the loader: frame and front tyre */}
-      <path d="M86 50H116V88H80Z" fill={PAL.yellowShade} />
-      <path d="M90 40H116V52H86Z" fill={PAL.yellow} />
-      <circle cx="98" cy="88" r="17" fill={PAL.slateDark} />
-      <circle cx="98" cy="88" r="8" fill={PAL.yellowShade} />
-      <circle cx="98" cy="88" r="3.4" fill={PAL.slate} />
-      <Move kind="turn" turn={-30} at={[94, 58]}>
-        {/* The lift arm */}
-        <path d="M56 46L94 58" stroke={PAL.yellow} strokeWidth="11" />
-        <path d="M58 51L94 63" stroke={PAL.yellowShade} strokeWidth="3.4" />
-        {/* The bucket and the sand in it */}
-        <path d="M10 42Q22 30 38 36Q50 32 60 40L56 62Q52 70 42 70H20Q8 68 8 54Z" fill={PAL.card} />
-        <path d="M8 44L60 40L56 62Q52 70 42 70H20Q8 68 8 54Z" fill={PAL.slate} />
-        <path d="M50 42L60 40L56 62Q52 70 44 70Z" fill={PAL.slateDark} />
-        <path d="M6 44L62 40" stroke={PAL.steel} strokeWidth="4" />
-        <path d="M12 40Q22 34 32 36" fill="none" stroke="#f0c48a" strokeWidth="3" />
-        <Shine d="M14 52Q15 60 20 63" width={3} opacity={0.4} />
-        {/* A few lumps falling back */}
-        <g fill={PAL.cardShade}>
-          <circle cx="24" cy="78" r="3" />
-          <circle cx="38" cy="76" r="2.4" />
+      <Ground cx={50} cy={105} rx={46} ry={4} />
+      {/* The heap of sand, a bite taken out of its top */}
+      <path d="M4 105Q8 90 18 90Q26 94 34 92Q46 84 58 90Q70 96 74 105Z" fill={PAL.card} />
+      <path d="M44 88Q58 86 66 94Q72 99 74 105H52Q54 96 44 88Z" fill={PAL.cardShade} />
+      <Arrow from={[20, 54]} to={[20, 16]} color={PAL.sky} width={7} head={12} />
+      <Move kind="turn" turn={22} at={[92, 30]}>
+        <g transform={`rotate(${TILT} 60 60)`}>
+          {/* The wooden shaft and its D-handle */}
+          <rect x="38" y="57.6" width="70" height="4.8" rx="1" fill={PAL.wood} />
+          <path d="M108 54H118V66H108" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
+          {/* The blade seen from the side, heaped with sand */}
+          <path d="M4 64L38 58V64Q24 72 6 72Z" fill={PAL.steelDark} />
+          <path d="M4 64Q8 40 24 42Q36 46 38 58Z" fill={PAL.card} />
+          <path d="M24 42Q36 46 38 58L30 60Q32 50 24 42Z" fill={PAL.cardShade} />
+          <Shine d="M10 56Q14 48 20 46" color={PAL.cardLight} width={2.6} opacity={0.9} />
+          {/* The two hands round the shaft, the sleeves running off the card */}
+          <Hand pose="grip" x={64} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
+          <Hand pose="grip" x={96} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
         </g>
       </Move>
+      {/* Grains falling back from the blade */}
+      <g fill={PAL.cardShade}>
+        <circle cx="16" cy="98" r="2.2" />
+        <circle cx="26" cy="94" r="1.8" />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -4188,7 +4188,7 @@ const t: CultureTranslation = {
     'c.liftaids.q': "Ma keligaa rogi kartaa marwada?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.a': "Go'a simbiriirixa ayaan ku samayn karaa. Hadda ayaan keenayaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids': "Qalabka u daa qaadista", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.liftaids.b': "Ka hor intaadan isticmaalin wiishka dadka, hubi: batariga ma dab ku jiraa, suunkuna ma cabbirka saxda ah yahay oo ma jeexna? Bareegga ku xir sariirta iyo kursiga taayirada leh. Sariirta keen dhererka sinahaaga, si aadan u foorarsan. Macmiilka u sheeg tallaabo kasta. Qorshaha daryeelka ayaa sheegaya qalabka uu macmiilku u baahan yahay. Qalab ma jaban yahay mise ma maqan yahay? Ha ka dhex shaqayn: soo sheeg, oo saaxiib shaqo ka codso inuu ku caawiyo. Laguma tusin sida qalab u shaqeeyo? Weydii ka hor intaadan bilaabin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.liftaids.b': "Ka hor intaadan isticmaalin wiishka dadka, hubi: batariga ma buuxaa, suunkuna ma cabbirka saxda ah yahay oo ma jeexna? Bareegga ku xir sariirta iyo kursiga taayirada leh. Sariirta keen dhererka sinahaaga, si aadan u foorarsan. Macmiilka u sheeg tallaabo kasta. Qorshaha daryeelka ayaa sheegaya qalabka uu macmiilku u baahan yahay. Qalab ma jaban yahay mise ma maqan yahay? Ha ka dhex shaqayn: soo sheeg, oo saaxiib shaqo ka codso inuu ku caawiyo. Laguma tusin sida qalab u shaqeeyo? Weydii ka hor intaadan bilaabin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.p': "Suunku wuu jaban yahay. Mid kale ayaan keenayaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.s': "Waxaad rabtaa inaad isticmaasho wiishka dadka. Suunku wuxuu leeyahay jeex yar. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.o1': "Qaado suun kale, oo soo sheeg jeexa.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4336,7 +4336,7 @@ const t: CultureTranslation = {
     'c.deductions.o1': "Wax ka weydii: tan lama oggola.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o2': "Waxba: maalin kasta baska ayaad raacdaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Jooji raacista baska, oo lugee.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.deductions.w': "Mushaharka ugu yar waxaa laga jari karaa oo keliya kirada iyo caymiska caafimaadka, oo keliya haa qoraal ah oo adiga kaa timid. Ururka shaqaalaha ama Juridisch Loket ayaa ku caawin kara.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.deductions.w': "Mushaharka ugu yar waxaa laga jari karaa oo keliya kirada iyo caymiska caafimaadka, oo keliya haddii aad qoraal ku oggolaatay. Ururka shaqaalaha ama Juridisch Loket ayaa ku caawin kara.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.agencyhome': "Guriga iyo caawimaadda", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "hoyga (meel lagu noolaado, oo xafiiska shaqo-qoristu diyaariyo)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "qofka guriga la deggan (qof isla guriga ku nool)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5208,7 +5208,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "si kama' ah (ulakac ma aha)", // nieuw, nalezen
     's.happened.1': "Maxaa dhacay?", // nieuw, nalezen
     's.happened.2': "Mashiinku wuu istaagay.", // nieuw, nalezen
-    's.happened.3': "Galaas ayaan si kama' ah u jebiyay.", // nieuw, nalezen
+    's.happened.3': "Badhan ayaan si kama’ ah u jebiyay.", // nieuw, nalezen
     'c.happened.q': "Yaa arkay?", // nieuw, nalezen
     'c.happened.a': "Aniga. Isla markiiba waan soo sheegay.", // nieuw, nalezen
     'l.yesterday': "Shalay", // nieuw, nalezen
@@ -5220,7 +5220,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "diray (ka yimid sturen: dirid)", // nieuw, nalezen
     's.yesterday.1': "Shalay waan xanuunsanaa.", // nieuw, nalezen
     's.yesterday.2': "Dhakhtarka ayaan u tegay.", // nieuw, nalezen
-    's.yesterday.3': "Laba maalmood ka hor iimayl ayaan diray.", // nieuw, nalezen
+    's.yesterday.3': "Laba maalmood ka hor sawir ayaan diray.", // nieuw, nalezen
     'c.yesterday.q': "Shalay xaggee joogtay?", // nieuw, nalezen
     'c.yesterday.a': "Waan xanuunsanaa. Saacadda toddobada ayaan wacay.", // nieuw, nalezen
     'l.howwasit': "Sidee bay ahayd?", // nieuw, nalezen
@@ -5278,9 +5278,9 @@ const t: CultureTranslation = {
     'w.wekker': "saacadda toosinta", // nieuw, nalezen
     's.because.1': "Waan soo daahay, maxaa yeelay taayirkaygu wuu daloolay.", // nieuw, nalezen
     's.because.2': "Hurdo ayaan ku daahay, maxaa yeelay saacaddayda toosintu ma dhawaaqin.", // nieuw, nalezen
-    's.because.3': "Basku ma socdo, maxaa yeelay shaqo joojin ayaa jirta.", // nieuw, nalezen
+    's.because.3': "Ma imanayo, maxaa yeelay waan xanuunsanahay.", // nieuw, nalezen
     'c.because.q': "Maxaad u wacaysaa?", // nieuw, nalezen
-    'c.because.a': "Wax yar ayaan soo daahayaa, maxaa yeelay saxmad gaadiid ayaa jirta.", // nieuw, nalezen
+    'c.because.a': "Waan soo daahayaa, maxaa yeelay shaqo joojin ayaa jirta.", // nieuw, nalezen
     'l.safereason': "Xeer wuxuu leeyahay sabab", // nieuw, nalezen
     'w.omdat': "maxaa yeelay (falku wuxuu aadaa dhammaadka)", // nieuw, nalezen
     'w.beschermen': "ilaalin, difaacid", // nieuw, nalezen
@@ -5288,11 +5288,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "siibmid, simbiriirixasho", // nieuw, nalezen
     'w.veiligheid': "badbaado, ammaan", // nieuw, nalezen
     'w.nat': "qoyan", // nieuw, nalezen
-    's.safereason.1': "Galoofyo ayaan xirtaa, maxaa yeelay mindidu way fiiqan tahay.", // nieuw, nalezen
+    's.safereason.1': "Galoofyo ayaan xirtaa, maxaa yeelay waa khatar.", // nieuw, nalezen
     's.safereason.2': "Si tartiib ah ayaan u socdaa, maxaa yeelay dhulku wuu qoyan yahay.", // nieuw, nalezen
     's.safereason.3': "Sanduuqa waan wada qaadaynaa, maxaa yeelay wuu culus yahay.", // nieuw, nalezen
-    'c.safereason.q': "Maxaad koonkaas digniinta halkaas u dhigaysaa?", // nieuw, nalezen
-    'c.safereason.a': "Maxaa yeelay dhulku wuu qoyan yahay. Sidaas cidna uma siibmayso.", // nieuw, nalezen
+    'c.safereason.q': "Maxay albaabku u xiran yahay?", // nieuw, nalezen
+    'c.safereason.a': "Maxaa yeelay dhulku wuu qoyan yahay. Sidaas kuma siibmaysid.", // nieuw, nalezen
     'l.thatswhy': "Sidaas darteed", // nieuw, nalezen
     'w.daarom': "sidaas darteed, sidaa awgeed", // nieuw, nalezen
     'w.afzetten': "xirid (cajalad ama deyr meel ku wareejin)", // nieuw, nalezen
@@ -5300,11 +5300,11 @@ const t: CultureTranslation = {
     'w.omlopen': "wareegid (waddo kale qaadasho)", // nieuw, nalezen
     'w.voorlopig': "hadda (ilaa ay wax is beddelaan)", // nieuw, nalezen
     'w.gevolg': "natiijada, cawaaqibta", // nieuw, nalezen
-    's.thatswhy.1': "Dhulka dhalo ayaa yaal. Sidaas darteed isla markiiba waan xaaqayaa.", // nieuw, nalezen
-    's.thatswhy.2': "Mashiinku saliid ayuu daadinayaa. Sidaas darteed waan damiyaa.", // nieuw, nalezen
-    's.thatswhy.3': "Aad baan u daallanahay. Sidaas darteed nasasho gaaban ayaan codsanayaa.", // nieuw, nalezen
+    's.thatswhy.1': "Dhulka qashin ayaa yaal. Sidaas darteed isla markiiba waan xaaqayaa.", // nieuw, nalezen
+    's.thatswhy.2': "Mashiinku waa jaban yahay. Sidaas darteed waan damiyaa.", // nieuw, nalezen
+    's.thatswhy.3': "Dhabarka ayaa i xanuunaya. Sidaas darteed nasasho ayaan codsanayaa.", // nieuw, nalezen
     'c.thatswhy.q': "Maxaa marinka loo xiray?", // nieuw, nalezen
-    'c.thatswhy.a': "Dhulka saliid ayaa ku jirta. Sidaas darteed waa inaad wareegtaa.", // nieuw, nalezen
+    'c.thatswhy.a': "Dhulka biyo ayaa ku jira. Sidaas darteed waa inaad wareegtaa.", // nieuw, nalezen
     'l.askwhy': "Ma weydiin karaa sababta?", // nieuw, nalezen
     'w.zodat': "si, si ay u (falku wuxuu aadaa dhammaadka)", // nieuw, nalezen
     'w.bedoeling': "ujeeddada (waxa qof doonayo inay dhacdo)", // nieuw, nalezen
@@ -5313,7 +5313,7 @@ const t: CultureTranslation = {
     'w.nut': "faa'iidada (waxa uu shay u fiican yahay)", // nieuw, nalezen
     'w.voorstel': "soo jeedin (fikrad la bixiyo)", // nieuw, nalezen
     's.askwhy.1': "Ma weydiin karaa sababta?", // nieuw, nalezen
-    's.askwhy.2': "Waa maxay ujeeddada xeerkaas?", // nieuw, nalezen
+    's.askwhy.2': "Waa maxay ujeeddada foomkan?", // nieuw, nalezen
     's.askwhy.3': "Hadda waan fahmay. Taasi waa macquul.", // nieuw, nalezen
     'c.askwhy.q': "Maxaynu halkan jaakad digniin u xiranaa?", // nieuw, nalezen
     'c.askwhy.a': "Si uu darawalku noo arko si fiican.", // nieuw, nalezen

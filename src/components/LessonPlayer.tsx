@@ -69,6 +69,8 @@ import {
   TipCard,
   SayingCard,
   ComesBack,
+  READ_ALOUD_OFF,
+  ReadAloudMode,
 } from './Exercises';
 import { KlankStep } from './KlankStep';
 
@@ -363,7 +365,7 @@ export function LessonPlayer(props: PlayerProps) {
   return <LessonRun {...props} />;
 }
 
-function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats, startAt = 0, backSignal = 0, quiet = false, onQuiet, resumable = false, fresh = false, sector, sayings, report = false, reportHint: explain = false, fast = false, easy = false, check: isCheck = false, speakTogether, speakBrave, onSpeak }: {
+function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats, startAt = 0, backSignal = 0, quiet = false, onQuiet, resumable = false, fresh = false, sector, sayings, report = false, reportHint: explain = false, fast = false, easy = false, check: isCheck = false, speakTogether, speakBrave, onSpeak, readAloud = false }: {
   lesson: Lesson;
   review: boolean;
   /** Fixed exercise list (used by the screenshot harness); normally built from the lesson. */
@@ -413,6 +415,9 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   speakBrave?: BraveLine | null;
   /** What this lesson's "Zeg het" tells (met, skipped, recorded), kept on this phone (src/lib/chorus.ts). */
   onSpeak?: (what: SpeakEvent) => void;
+  /** "Voorlezen" (src/lib/readAloud.ts): help-language texts get a listen button, the question is
+   *  said the first time its kind comes, and the lesson asks fewer things to read. */
+  readAloud?: boolean;
 }) {
   const persist = resumable && !exercises;
   // An interrupted run of this lesson (same review mode), less than two days old.
@@ -450,6 +455,10 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const [nonLatinAtStart] = useState(() => nonLatinHelp(lang));
   const [sayingsAtStart] = useState(() => Boolean(sayings));
   const [paceAtStart] = useState(() => ({ fast, easy }));
+  // "Voorlezen" as the lesson started (it plans the lesson, as "Without sound" does).
+  const [readAloudAtStart] = useState(() => Boolean(readAloud));
+  /** The questions said by themselves in this lesson so far (once per kind; ReadAloudMode). */
+  const [readMode] = useState(() => ({ heard: new Set<string>() }));
   // "Wat zeg je?" only for a chat whose lines are recorded (public/audio-el/voices.json), checked
   // once at the start: the colleague's line and the reply are then heard, never the phone voice.
   const [recordedAtStart] = useState(() => (text: string) => hasClip(text, learnerVoice(lang?.gender)));
@@ -460,8 +469,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const initial = useMemo(
     // A learner who reads only another script gets picture cards (or cards with speakers) where
     // a review would show Latin-only text cards (lib/exercises.ts readableDutch).
-    () => exercises ?? buildLesson(lesson, { review, seed, quiet: quietAtStart, speak: speakAtStart, nonLatin: nonLatinAtStart, sector, sayings: sayingsAtStart, ...paceAtStart, recorded: recordedAtStart, snapFits: snapFitsAtStart }),
-    [exercises, lesson, review, seed, quietAtStart, speakAtStart, nonLatinAtStart, sector, sayingsAtStart, paceAtStart, recordedAtStart, snapFitsAtStart],
+    () => exercises ?? buildLesson(lesson, { review, seed, quiet: quietAtStart, speak: speakAtStart, nonLatin: nonLatinAtStart, sector, sayings: sayingsAtStart, ...paceAtStart, recorded: recordedAtStart, snapFits: snapFitsAtStart, readAloud: readAloudAtStart }),
+    [exercises, lesson, review, seed, quietAtStart, speakAtStart, nonLatinAtStart, sector, sayingsAtStart, paceAtStart, recordedAtStart, snapFitsAtStart, readAloudAtStart],
   );
   // The saved place in that list, with the mistakes queued then (null: start from the top).
   // A mistake comes back in a new form made from its place in the queue (forRetry, as check() does).
@@ -585,11 +594,12 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const [onPhone, setOnPhone] = useState(0);
   const ex: Exercise = useMemo(() => {
     if (queued && queued.kind === 'build' && queued.audio && (audioOff || cantBeHeard(queued))) return { ...queued, audio: undefined };
-    if (queued && queued.kind === 'dutch' && queued.textOnly && nonLatinAtStart && (audioOff || surelySilent(queued.word.nl))) {
+    // (As in "Voorlezen": Dutch text cards that can't be heard would have to be read.)
+    if (queued && queued.kind === 'dutch' && queued.textOnly && (nonLatinAtStart || readAloudAtStart) && (audioOff || surelySilent(queued.word.nl))) {
       return { kind: 'meaning', word: queued.word, options: queued.options };
     }
     return queued;
-  }, [queued, audioOff, nonLatinAtStart, voices.device, voices.recorded, onPhone]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [queued, audioOff, nonLatinAtStart, readAloudAtStart, voices.device, voices.recorded, onPhone]); // eslint-disable-line react-hooks/exhaustive-deps
   // The lesson's sound, ready before it is tapped (src/lib/lessonClips.ts): its clips are looked
   // for on the phone, and online fetched ahead in the background, from the exercise on screen on.
   // Once, as the lesson opens; stopped when it closes.
@@ -1317,6 +1327,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       </header>
 
       {/* A wrong answer in the first round comes back at the end; in the retry round it does not (the stamp says which). */}
+      <ReadAloudMode.Provider value={readAloud ? { on: true, heard: readMode.heard } : READ_ALOUD_OFF}>
       <ComesBack.Provider value={index < initial.length && comesBack(ex)}>
       <div className="player-body" ref={bodyRef} inert={askQuit}>
         <div className="ex-ghost" ref={ghostRef} aria-hidden />
@@ -1356,6 +1367,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         </div>
       </div>
       </ComesBack.Provider>
+      </ReadAloudMode.Provider>
       {/* With nothing in it yet (an answer is a tap on an option), the footer takes no room, so it
           never covers the last option; a still chevron (not a button) then says there is more. */}
       <footer className={`player-foot ${footStatic ? 'foot-static' : ''} ${moreBelow ? 'foot-more' : ''} ${!showGo && !feedback ? 'foot-empty' : ''}`} ref={footRef} inert={askQuit}>

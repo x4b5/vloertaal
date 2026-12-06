@@ -18,6 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Geldiğimde kime haber vermem gerektiğini sorabilirim.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     'kjn.u.help.1': "Anlamadığımı söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Birinden daha yavaş konuşmasını isteyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
+    'kjn.u.basis.1': "Yirmiye kadar sayıları anlayıp söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.basis.2': "Kim olduğumu ve neyim olduğunu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.basis.3': "Ne yapmam gerektiğini, neye iznim olduğunu ve ne istediğimi söyleyebilirim.", // nieuw, nalezen
     'kjn.u.do.1': "“Zet het neer” gibi kısa bir talimatı anlayabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "Bir işi bitirdiğimi söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Birinden yazmasını ya da göstermesini isteyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov

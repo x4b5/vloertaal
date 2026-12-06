@@ -155,7 +155,12 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // l.lift and l.nearmiss are drawn.
     expect(abstract).toContain('w.onveilig');
     for (const id of ['w.knieen', 'w.snoer', 'w.bijnaongeluk', 'w.omvallen']) expect(abstract).not.toContain(id);
-    expect(abstract.length).toBe(426);
+    // 440 with "Basis" (u.basis, 5 December 2026; owner's choice, 5 December 2026, after the
+    // didactics review): its 13 small words have no picture (ik, jij, wij, ze, the six "ik" forms,
+    // niet, geen, meer dan) and "veel" a memory picture; its 18 numbers are drawn as labels.
+    for (const id of ['w.ik', 'w.ikben', 'w.niet', 'w.meerdan', 'w.veel']) expect(abstract).toContain(id);
+    for (const id of ['w.een', 'w.twaalf', 'w.twintig']) expect(abstract).not.toContain(id);
+    expect(abstract.length).toBe(440);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -177,9 +182,10 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // The four new lessons of 4 December 2026: 3 more (378).
     // "Klanten helpen" (4 December 2026): 9 more (387). Dieren (4 December 2026): 4 more (391).
     // Hotel en recreatie (4 December 2026): 4 more (395). "Veiligheid" at five lessons (5 December
-    // 2026): 1 more, onveilig (396).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(396);
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(16);
+    // 2026): 1 more, onveilig (396). "Basis" (5 December 2026; owner's choice, 5 December 2026,
+    // after the didactics review): 13 more with no picture (409) and 1 more memory picture (veel: 17).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(409);
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(17);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
       'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen',

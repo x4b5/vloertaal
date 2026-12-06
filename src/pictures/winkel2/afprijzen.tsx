@@ -2,32 +2,37 @@ import type { JSX } from 'react';
 import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
-  // "afprijzen": to mark down (to give a lower price) — a meat tray under film with its white price
-  // label (grey lines), and over the label a hand presses a round red sticker with a big white arrow
-  // pointing down (a lower price, no digits). Not the green % tag of "de korting": the act of stickering.
-  // On the intro card the hand brings the sticker down onto the pack: three rounds (pack after pack).
+  // "afprijzen": to mark down (to give a lower price) — round 8, 5 December 2026: in the shop a carton of
+  // juice stands on the shelf edge; its yellow price label (grey bars, no digits) is struck through with
+  // a red line, and a hand presses a round red sticker with a big white arrow pointing down over it: a
+  // lower price. Before, a meat tray: it read as a cake.
+  // On the intro card the hand brings the sticker down onto the carton: three rounds (pack after pack).
   'w.afprijzen': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={58} cy={104} rx={48} ry={4} />
-      {/* The tray: rim, film, the meat under it */}
-      <path d="M8 74L18 100H98L108 74Z" fill={PAL.paperShade} />
-      <Shade color={PAL.paperShade} opacity={1} at={[112, 86, 14, 20]}>
-        <path d="M8 74L18 100H98L108 74Z" fill={PAL.paper} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={56} cy={100} rx={50} ry={3} />
+      {/* The shelf edge */}
+      <rect x="2" y="96" width="116" height="10" rx="1.6" fill={PAL.steel} />
+      <rect x="2" y="96" width="116" height="3" rx="1.2" fill={PAL.mist} />
+      {/* The carton: front, side, the gable top */}
+      <Shade color={PAL.orangeShade} opacity={1} at={[76, 70, 10, 60]}>
+        <rect x="20" y="36" width="56" height="60" rx="1.6" fill={PAL.orange} />
       </Shade>
-      <ellipse cx="58" cy="74" rx="50" ry="8" fill={PAL.mist} />
-      <path d="M22 74Q30 62 50 64Q66 60 82 66Q94 68 94 74Q80 80 58 80Q34 80 22 74Z" fill={PAL.clay} />
-      <path d="M36 70Q48 66 60 69" fill="none" stroke={PAL.clayLight} strokeWidth="3" strokeLinecap="round" />
-      {/* The old price label */}
-      <rect x="16" y="80" width="38" height="16" rx="2" fill={PAL.white} />
-      <path d="M20 85H44M20 90H36" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+      <path d="M76 36L90 28V88L76 96Z" fill={PAL.orangeShade} />
+      <path d="M20 36L30 18H66L76 36Z" fill={PAL.orangeLight} />
+      <path d="M76 36L66 18L80 12L90 28Z" fill={PAL.orange} />
+      <circle cx="48" cy="52" r="9" fill={PAL.yellow} />
+      <path d="M44 46Q48 40 52 44" fill="none" stroke={PAL.leaf} strokeWidth="2.6" />
+      {/* The old price label, struck through */}
+      <rect x="26" y="68" width="40" height="20" rx="2" fill={PAL.yellowLight} stroke={PAL.yellowShade} strokeWidth="1.6" />
+      <path d="M31 75H58M31 81H50" stroke={PAL.line} strokeWidth="2.6" />
+      <path d="M24 88L68 66" stroke={PAL.red} strokeWidth="3.6" />
       {/* The red sticker with the down arrow, and the hand that puts it on */}
       <Move kind="from" dy={-30}>
-        <circle cx="64" cy="64" r="18" fill={PAL.redShade} />
-        <circle cx="64" cy="61" r="18" fill={PAL.red} />
-        <path d="M64 50V70M56 63L64 71L72 63" fill="none" stroke={PAL.white} strokeWidth="5" strokeLinecap="round" />
-        <Shine d="M51 55Q54 47 61 45" width={2.6} opacity={0.5} />
-        {/* The index finger presses the sticker on (hands of 5 December 2026, pose "press") */}
-        <Hand pose="press" x={103} y={36.5} rotate={-125} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
+        <circle cx="74" cy="58" r="15" fill={PAL.redShade} />
+        <circle cx="74" cy="56" r="15" fill={PAL.red} />
+        <path d="M74 47V64M67 58L74 65L81 58" fill="none" stroke={PAL.white} strokeWidth="4.4" />
+        <Shine d="M63 51Q66 44 72 43" width={2.4} opacity={0.5} />
+        <Hand pose="press" x={110} y={30} rotate={-125} scale={0.7} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       </Move>
     </g>
   ),

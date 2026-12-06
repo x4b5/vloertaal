@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, PAL } from '../kit';
+import { Arrow, Ground, PAL } from '../kit';
 import { Figure } from '../bust';
 
 /** A steel bar of the tent frame as a thick stroke with a light top edge. */
@@ -11,33 +11,30 @@ const bar = (d: string, w = 4.4) => (
 );
 
 export default {
-  // "afbouwen": to take down, to dismantle — after the event Bram takes apart the steel frame of a
-  // party tent. On the left what still stands: one leg and one half of the roof; dashed lines show
-  // the bars that are already gone. Bram walks away from it to the right, a bar low in his hands, to
-  // the neat pile of bars on the ground; a big arrow goes from the frame over him down to the pile.
+  // "afbouwen": to take down, to dismantle (round 8, 5 December 2026) — after the event a big blue and
+  // white party tent is half taken down: its left half still has the canvas roof and wall, its right
+  // half is only the bare steel frame. Bram stands under the bare half and lifts a roof bar off, a
+  // big arrow beside him points down. Before, thin bars and a small figure: empty at 48 px.
   'w.afbouwen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={104} rx={54} ry={3.4} />
-      {/* The bars already gone: dashed where they stood */}
-      <path d="M42 102V58L28 46" fill="none" stroke={PAL.steel} strokeWidth="2.6" strokeDasharray="4 4" />
-      {/* What still stands: one leg and the left half of the roof, with its joints */}
-      {bar('M14 103V58')}
-      {bar('M14 58L28 46')}
-      <rect x="10.5" y="54.5" width="7" height="7" rx="1" fill={PAL.steelDark} />
-      <rect x="24.5" y="42.5" width="7" height="7" rx="1" fill={PAL.steelDark} />
-      <rect x="9" y="101" width="10" height="3" rx="1" fill={PAL.steelDark} />
-      <rect x="37" y="101" width="10" height="3" rx="1" fill={PAL.steelDark} />
-      {/* The pile of bars already taken off, neat on the ground */}
-      {bar('M80 101.6H112', 4.6)}
-      {bar('M82 96.4H110', 4.6)}
-      {bar('M86 91.2H106', 4.6)}
-      {/* Bram walking away from the frame with a bar low in both hands */}
-      <Figure who="bram" x={62} y={104} s={0.68} step={0.65} expr="neutral" far={[[-8, -56], [6, -50]]} near={[[16, -58], [22, -50]]}>
-        <path d="M-14 -48H40" stroke={PAL.steel} strokeWidth="5.4" />
-        <path d="M-14 -49.6H40" stroke={PAL.mist} strokeWidth="1.5" />
+      <Ground cx={60} cy={104} rx={56} ry={3.4} />
+      {/* The bare right half: legs, roof bars and the ridge */}
+      {bar('M54 103V48', 5)}
+      {bar('M100 103V48', 5)}
+      {bar('M54 48L77 26L100 48', 5)}
+      {bar('M54 48H100', 3.6)}
+      {/* The left half, still covered: the white wall and the roof canvas over its frame */}
+      <path d="M8 50L31 26H56L56 104H8Z" fill={PAL.skyShade} />
+      <rect x="8" y="54" width="48" height="50" fill={PAL.ice} />
+      <path d="M24 54V104M40 54V104" stroke={PAL.sky} strokeWidth="2.4" />
+      <path d="M4 54L31 22L58 50V58L31 30L4 62Z" fill={PAL.sky} />
+      <path d="M31 22L58 50V58L31 30Z" fill={PAL.skyShade} />
+      {/* Bram under the bare half, lifting a roof bar down */}
+      <Figure who="bram" x={78} y={104} s={0.82} step={0.2} expr="neutral" near={[[14, -82], [15, -96]]} far={[[-12, -82], [-13, -96]]}>
+        <path d="M-26 -97H30" stroke={PAL.steel} strokeWidth="5.4" />
+        <path d="M-26 -98.6H30" stroke={PAL.mist} strokeWidth="1.5" />
       </Figure>
-      {/* From the frame, over him, down to the pile */}
-      <CurveArrow from={[30, 30]} to={[98, 84]} bend={50} color={PAL.sky} width={5.4} head={10} />
+      <Arrow from={[110, 30]} to={[110, 82]} color={PAL.sky} width={8} head={14} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

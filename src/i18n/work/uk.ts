@@ -2800,7 +2800,7 @@ const t: CultureTranslation = {
     'w.typeplaatje': "заводська табличка (маленька металева табличка з типом і номером)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stempel': "штамп", // nieuw, nalezen // nagelezen AI 28 nov
     'w.testbank': "випробувальний стенд", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.goedkeursticker': "наклейка «ОК» (зелена наклейка: виріб хороший)", // nieuw, nalezen // nagelezen AI 28 nov
+    'w.goedkeursticker': "наліпка «ОК» (зелена наліпка: виріб хороший)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.kras': "подряпина", // nieuw, nalezen // nagelezen AI 28 nov
     'w.barst': "тріщина", // nieuw, nalezen // nagelezen AI 28 nov
     's.finalcheck.1': "Заводська табличка висить криво.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3419,7 +3419,7 @@ const t: CultureTranslation = {
     'c.firstaid.q': "Де дефібрилятор?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.a': "Біля входу, поруч із ліфтом.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid': "Подзвони 112, почни реанімацію, принеси дефібрилятор", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.b': "Хтось падає і не реагує? Одразу подзвони 112 або попроси когось іншого подзвонити. Перевір, чи людина дихає нормально. Якщо ні: почни реанімацію, а когось відправ по дефібрилятор. Дефібрилятор говорить і каже тобі, що робити; ти не можеш помилитися. Продовжуй, поки бригада швидкої не перейме. У тебе є курс першої допомоги? Скажи колегам, щоб вони знали, кого кликати.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.firstaid.b': "Хтось падає і не реагує? Одразу подзвони 112 або попроси когось іншого подзвонити. Перевір, чи людина дихає нормально. Якщо ні: почни реанімацію, а когось відправ по дефібрилятор. Дефібрилятор говорить і каже тобі, що робити; ти не можеш помилитися. Продовжуй, поки бригада швидкої не перейме допомогу. У тебе є курс першої допомоги? Скажи колегам, щоб вони знали, кого кликати.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.firstaid.p': "Подзвони 112 і принеси дефібрилятор.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.s': "У холі падає чоловік. Він не рухається і не дихає. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.o1': "Подзвониш 112 і почнеш реанімацію.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3702,7 +3702,7 @@ const t: CultureTranslation = {
     'c.wastesafety.q': { m: "Я порізався. Що мені робити?", f: "Я порізалася. Що мені робити?", x: "У мене поріз. Що мені робити?" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.a': "Добре промий рану. І скажи мені.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety': "Ніколи не стискай мішок", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wastesafety.b': "У мішку для сміття може бути скло, ножі чи голки. Тому ніколи не притискай мішок до тіла, ніколи не стискай його і ніколи не неси його на нозі: тримай його зверху, подалі від себе. Носи рукавиці. Піднімай із зігнутими колінами і рівною спиною, а бак штовхай, не неси. Щось тебе вкололо чи порізало? Добре промий рану водою і того ж дня скажи керівнику.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wastesafety.b': "У мішку для сміття може бути скло, ножі чи голки. Тому ніколи не притискай мішок до тіла, ніколи не стискай його і ніколи не неси його впритул до ноги: тримай його зверху, подалі від себе. Носи рукавиці. Піднімай із зігнутими колінами і рівною спиною, а бак штовхай, не неси. Щось тебе вкололо чи порізало? Добре промий рану водою і того ж дня скажи керівнику.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.p': { m: "Я вколовся.", f: "Я вкололася.", x: "Мене щось вкололо." }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.s': "Мішок рветься. Ти бачиш у ньому голку. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wastesafety.o1': "Не торкатимешся її і повідомиш про це.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3922,7 +3922,7 @@ const t: CultureTranslation = {
     's.sickchild.1': "У Сема температура. Я дзвоню його татові.", // nieuw, nalezen // nagelezen AI 28 nov
     's.sickchild.2': "Перед їжею подивись у список алергій.", // nieuw, nalezen // nagelezen AI 28 nov
     's.sickchild.3': "Ніколи не давай ліків без дозволу.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.sickchild.q': "Як там Йіп?", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.sickchild.q': "Як там Їп?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sickchild.a': "Він дуже гарячий. Я зараз поміряю йому температуру.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sickchild': "Хвора дитина: кажи, не вгадуй", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sickchild.b': "Стеж, як почуваються діти. Дитина гаряча, дуже втомлена, блює чи в неї висип? Поміряй їй температуру, скажи колезі й подзвони батькам. Давай ліки лише з письмовим дозволом батьків і запиши, які ліки й о котрій дитина отримала. Знай, у яких дітей алергія і де їхні ліки. Дитина із сильною алергічною реакцією: застосуй шприц-ручку з адреналіном, якщо тебе цього навчили, і подзвони 112. У кожній фірмі свої правила: запитай керівника, які правила там, де ти працюєш.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5209,7 +5209,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "випадково (не навмисно)", // nieuw, nalezen
     's.happened.1': "Що сталося?", // nieuw, nalezen
     's.happened.2': "Машина зупинилася.", // nieuw, nalezen
-    's.happened.3': { m: "Я випадково розбив склянку.", f: "Я випадково розбила склянку.", x: "У мене випадково розбилася склянка." }, // nieuw, nalezen
+    's.happened.3': { m: "Я випадково зламав кнопку.", f: "Я випадково зламала кнопку.", x: "У мене випадково зламалася кнопка." }, // nieuw, nalezen
     'c.happened.q': "Хто це бачив?", // nieuw, nalezen
     'c.happened.a': { m: "Я. Я одразу повідомив.", f: "Я. Я одразу повідомила.", x: "Я. Про це одразу повідомлено." }, // nieuw, nalezen
     'l.yesterday': "Учора", // nieuw, nalezen
@@ -5221,7 +5221,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "надіслано (від sturen: надсилати)", // nieuw, nalezen
     's.yesterday.1': { m: "Учора я був хворий.", f: "Учора я була хвора.", x: "Учора мені було погано." }, // nieuw, nalezen
     's.yesterday.2': { m: "Я був у лікаря.", f: "Я була в лікаря.", x: "У мене був візит до лікаря." }, // nieuw, nalezen
-    's.yesterday.3': { m: "Два дні тому я надіслав імейл.", f: "Два дні тому я надіслала імейл.", x: "Два дні тому від мене пішов імейл." }, // nieuw, nalezen
+    's.yesterday.3': { m: "Два дні тому я надіслав фото.", f: "Два дні тому я надіслала фото.", x: "Два дні тому від мене пішло фото." }, // nieuw, nalezen
     'c.yesterday.q': { m: "Де ти був учора?", f: "Де ти була вчора?", x: "Чому тебе вчора не було?" }, // nieuw, nalezen
     'c.yesterday.a': { m: "Я був хворий. Я подзвонив о сьомій.", f: "Я була хвора. Я подзвонила о сьомій.", x: "Мені було погано. Мій дзвінок був о сьомій." }, // nieuw, nalezen
     'l.howwasit': "Як усе пройшло?", // nieuw, nalezen
@@ -5279,9 +5279,9 @@ const t: CultureTranslation = {
     'w.wekker': "будильник", // nieuw, nalezen
     's.because.1': "Я запізнююся, бо в мене спущене колесо.", // nieuw, nalezen
     's.because.2': { m: "Я проспав, бо мій будильник не задзвонив.", f: "Я проспала, бо мій будильник не задзвонив.", x: "Мені не вдалося прокинутися вчасно, бо мій будильник не задзвонив." }, // nieuw, nalezen
-    's.because.3': "Автобус не ходить, бо зараз страйк.", // nieuw, nalezen
+    's.because.3': { m: "Я не прийду, бо я хворий.", f: "Я не прийду, бо я хвора.", x: "Я не прийду, бо погано почуваюся." }, // nieuw, nalezen
     'c.because.q': "Чому ти дзвониш?", // nieuw, nalezen
-    'c.because.a': "Я буду трохи пізніше, бо на дорозі затор.", // nieuw, nalezen
+    'c.because.a': "Я спізнюся, бо зараз страйк.", // nieuw, nalezen
     'l.safereason': "У правила є причина", // nieuw, nalezen
     'w.omdat': "бо, тому що (дієслово йде в кінець)", // nieuw, nalezen
     'w.beschermen': "захищати", // nieuw, nalezen
@@ -5289,11 +5289,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "посковзнутися", // nieuw, nalezen
     'w.veiligheid': "безпека", // nieuw, nalezen
     'w.nat': "мокрий", // nieuw, nalezen
-    's.safereason.1': "Я вдягаю рукавиці, бо ніж гострий.", // nieuw, nalezen
+    's.safereason.1': "Я вдягаю рукавиці, бо це небезпечно.", // nieuw, nalezen
     's.safereason.2': "Я йду повільно, бо підлога мокра.", // nieuw, nalezen
     's.safereason.3': "Ми піднімаємо коробку разом, бо вона важка.", // nieuw, nalezen
-    'c.safereason.q': "Чому ти ставиш цей конус?", // nieuw, nalezen
-    'c.safereason.a': "Бо підлога мокра. Так ніхто не посковзнеться.", // nieuw, nalezen
+    'c.safereason.q': "Чому двері зачинені?", // nieuw, nalezen
+    'c.safereason.a': "Бо підлога мокра. Так ти не посковзнешся.", // nieuw, nalezen
     'l.thatswhy': "Ось чому", // nieuw, nalezen
     'w.daarom': "тому, через це", // nieuw, nalezen
     'w.afzetten': "загородити (поставити стрічку або огорожу навколо місця)", // nieuw, nalezen
@@ -5301,11 +5301,11 @@ const t: CultureTranslation = {
     'w.omlopen': "обійти (піти іншим шляхом)", // nieuw, nalezen
     'w.voorlopig': "поки що (доки щось не зміниться)", // nieuw, nalezen
     'w.gevolg': "наслідок, результат", // nieuw, nalezen
-    's.thatswhy.1': "На підлозі скло. Тому я одразу його змітаю.", // nieuw, nalezen
-    's.thatswhy.2': "З машини тече мастило. Тому я її вимикаю.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Я дуже втомився. Тому я прошу про коротку перерву.", f: "Я дуже втомилася. Тому я прошу про коротку перерву.", x: "У мене зовсім немає сил. Тому я прошу про коротку перерву." }, // nieuw, nalezen
+    's.thatswhy.1': "На підлозі сміття. Тому я одразу його змітаю.", // nieuw, nalezen
+    's.thatswhy.2': "Машина зламана. Тому я її вимикаю.", // nieuw, nalezen
+    's.thatswhy.3': "У мене болить спина. Тому я прошу про перерву.", // nieuw, nalezen
     'c.thatswhy.q': "Чому коридор загороджено?", // nieuw, nalezen
-    'c.thatswhy.a': "На підлозі мастило. Тому треба піти іншим шляхом.", // nieuw, nalezen
+    'c.thatswhy.a': "На підлозі вода. Тому треба піти іншим шляхом.", // nieuw, nalezen
     'l.askwhy': "Можна запитати чому?", // nieuw, nalezen
     'w.zodat': "щоб (дієслово йде в кінець)", // nieuw, nalezen
     'w.bedoeling': "мета, задум (чого хтось хоче)", // nieuw, nalezen
@@ -5314,7 +5314,7 @@ const t: CultureTranslation = {
     'w.nut': "користь, сенс (для чого щось потрібне)", // nieuw, nalezen
     'w.voorstel': "пропозиція (ідея, яку ти даєш)", // nieuw, nalezen
     's.askwhy.1': "Можна запитати чому?", // nieuw, nalezen
-    's.askwhy.2': "Яка мета цього правила?", // nieuw, nalezen
+    's.askwhy.2': "Яка мета цього бланка?", // nieuw, nalezen
     's.askwhy.3': "Тепер я розумію. Це логічно.", // nieuw, nalezen
     'c.askwhy.q': "Чому ми тут носимо жилет?", // nieuw, nalezen
     'c.askwhy.a': "Щоб водій нас добре бачив.", // nieuw, nalezen

@@ -1,32 +1,38 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Shine, limb } from '../kit';
+import { GRIP, Ground, Hand, Move, PAL, SKIN, Shine } from '../kit';
+import { Pose } from '../poses';
+
+/** Jada's hip on the chair, and the scale of her figure. */
+const HIP: [number, number] = [40, 74];
+const S = 1.12;
 
 export default {
-  // "de adrenalinepen": the adrenaline pen — a leg from the side, sitting (blue trousers): the thigh
-  // level from the left, the knee, the shin going down to a shoe. A fat yellow medicine pen with a blue safety
-  // cap at the top and a big orange tip stands straight on the outside of the thigh, its orange tip
-  // pressed against it, held in a fist (pose "grip") from the right. No needle is shown.
+  // "de adrenalinepen": the adrenaline pen (round 8, 5 December 2026) — Jada sits on a chair, a little
+  // worried, and presses a fat yellow medicine pen with a blue safety cap and a big orange tip
+  // straight down onto the outside of her thigh, her fist round it. No needle is shown. Before, only
+  // a leg in blue trousers: the thigh read as a tap or a boot.
   // On the intro card the pen is pressed down onto the thigh, once.
   'w.adrenalinepen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The leg in blue trousers: the thigh level from the left, the knee, the shin down to the shoe */}
-      <path d={limb([84, 82], [92, 102], 24, 18)} fill={PAL.blueShade} />
-      <path d="M86 100H104Q110 100 110 106V108H84Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
-      <path d={limb([-8, 82], [84, 82], 34, 26)} fill={PAL.blue} />
-      <path d="M-8 92H90Q96 92 97 86Q99 96 88 96H-8Z" fill={PAL.blueShade} />
-      <path d="M6 70H66" stroke={PAL.blueLight} strokeWidth="3" opacity=".7" />
-      <path className="pic-fine" d="M16 83H78" stroke={PAL.blueShade} strokeWidth="1.4" opacity=".7" />
-      <Move kind="fast" dy={-22} once>
+      <Ground cx={56} cy={105} rx={46} ry={4} />
+      {/* The chair: back, seat, legs */}
+      <rect x="14" y="40" width="7" height="40" rx="1.6" fill={PAL.steelDark} />
+      <rect x="14" y="76" width="46" height="7" rx="1.6" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
+      <rect x="18" y="83" width="5" height="22" fill={PAL.steelDark} />
+      <rect x="52" y="83" width="5" height="22" fill={PAL.steelDark} />
+      <Pose who="jada" x={HIP[0]} y={HIP[1]} s={S} emotion="worried" gaze={[0.6, 1]} thighFront
+        near={[[24, 0], [25, 22]]} far={[[23, 0.6], [23, 22]]}
+        nearArm={[[12, -8], [15, -18]]} farArm={[[6, -10], [16, -6]]} />
+      <Move kind="fast" dy={-18} once>
         {/* The pen: the big orange tip on the thigh, the yellow body, the blue cap */}
-        <rect x="47" y="52" width="20" height="18" rx="2.4" fill={PAL.orange} />
-        <rect x="59" y="52" width="8" height="18" rx="2" fill={PAL.orangeShade} />
-        <rect x="46" y="10" width="22" height="46" rx="3" fill={PAL.yellow} />
-        <rect x="60" y="10" width="8" height="46" rx="2.4" fill={PAL.yellowShade} />
-        <rect x="49" y="2" width="16" height="11" rx="2.4" fill={PAL.sky} />
-        <rect x="59" y="2" width="6" height="11" rx="2" fill={PAL.skyShade} />
-        <Shine d="M50 16V24" color={PAL.yellowShine} width={2.8} opacity={0.9} />
-        {/* The fist round the pen, from the right: the pen shows above and below it (pose "grip") */}
-        <Hand pose="grip" x={70.6} y={34} rotate={-90} scale={0.9} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} />
+        <rect x="52" y="62" width="12" height="11" rx="2" fill={PAL.orange} />
+        <rect x="59" y="62" width="5" height="11" rx="1.6" fill={PAL.orangeShade} />
+        <rect x="51" y="36" width="14" height="28" rx="2.4" fill={PAL.yellow} />
+        <rect x="60" y="36" width="5" height="28" rx="2" fill={PAL.yellowShade} />
+        <rect x="53" y="28" width="10" height="9" rx="2" fill={PAL.sky} />
+        <Shine d="M54 40V46" color={PAL.yellowShine} width={2.4} opacity={0.9} />
+        {/* Her fist round the pen */}
+        <Hand pose="grip" x={58} y={50 - GRIP[1] * 0.5} scale={0.5} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={8} />
       </Move>
     </g>
   ),

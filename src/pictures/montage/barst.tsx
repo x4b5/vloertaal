@@ -5,20 +5,23 @@ const STEEL_DARK = '#5d6a75';
 const INK_DARK = '#1b232a';
 
 export default {
-  // "de barst": the crack — a thick grey cast disc (a flange) in a slanted view, split by a dark
-  // zigzag crack that runs over the top and down the front edge.
+  // "de barst": the crack — a wall of white tiles seen from the front, a dark jagged crack running from the
+  // top left down across three tiles to the bottom, splitting at its end.
   'w.barst': () => (
     <g strokeLinejoin="round">
-      <ellipse cx="60" cy="98" rx="48" ry="9" fill="#000" opacity="0.14" />
-      {/* The side of the disc, then its top */}
-      <path d="M14 56V78A46 20 0 0 0 106 78V56Z" fill={STEEL_DARK} />
-      <path d="M14 56V78A46 20 0 0 0 60 98V76A46 20 0 0 1 14 56Z" fill={PAL.steel} />
-      <ellipse cx="60" cy="56" rx="46" ry="20" fill={PAL.mist} />
-      {/* The hole in the middle */}
-      <ellipse cx="60" cy="56" rx="12" ry="5.5" fill={PAL.slate} />
-      <Shine d="M24 50Q34 40 50 38" opacity={0.7} width={3.4} />
-      {/* The crack: a jagged dark wedge from the back rim to the front, and on down the side */}
-      <path d="M43 36.5L53 44L46 50L51 52L50 61.5L62 66L56 70L66 76L61 86L65 96L59 96.5L55 86L58 77L48 71L54 67L43 62L44 53L39 50L46 44L40 37Z" fill={INK_DARK} />
+      {/* The wall: grout, then the tiles */}
+      <rect x="10" y="12" width="100" height="94" rx="2" fill={PAL.steel} />
+      {[0, 1, 2].map((c) => [0, 1, 2].map((r) => (
+        <g key={`${c}${r}`}>
+          <rect x={12 + c * 33} y={14 + r * 30.6} width="30" height="28" rx="1.4" fill={PAL.white} />
+          <rect x={12 + c * 33} y={39 + r * 30.6} width="30" height="3" rx="1" fill={PAL.paperShade} />
+        </g>
+      )))}
+      <Shine d="M16 18H30" width={2.4} opacity={0.7} />
+      {/* The crack: a jagged dark wedge, wide at the top, thin and split at the bottom */}
+      <path d="M30 14L38 28L33 33L46 46L42 52L58 62L54 68L70 80L66 86L78 104L73 104L62 87L65 81L50 69L53 63L37 53L40 47L27 34L31 29L24 14Z" fill={INK_DARK} />
+      <path d="M66 86L60 100L58 99L64 85Z" fill={INK_DARK} />
+      <path d="M45 46L54 44L54 46L46 48Z" fill={STEEL_DARK} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

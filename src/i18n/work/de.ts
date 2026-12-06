@@ -971,7 +971,7 @@ const t: CultureTranslation = {
     'c.translate.o1': 'Bitte um eine Erklärung und frag, ob eine App okay ist.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.translate.o2': 'Sag „ja, ja“ und fang an zu arbeiten.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.translate.o3': 'Mach ein Foto und schick es deinen Freunden zum Übersetzen.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
-    'c.translate.w': 'Eine Übersetzungs-App hilft dir, schnell zu verstehen, aber sie kann Fehler machen. Bei Sicherheit ist eine Erklärung von einem Menschen die beste Kontrolle. Arbeitspapiere können vertraulich sein, also teile sie nicht ohne Erlaubnis.',
+    'c.translate.w': 'Eine Übersetzungs-App hilft dir, schnell zu verstehen, aber sie kann Fehler machen. Wenn es um Sicherheit geht, ist die Erklärung von einem Menschen die beste Kontrolle. Arbeitspapiere können vertraulich sein, also teile sie nicht ohne Erlaubnis.',
     'c.understood': 'Prüfe, ob du es verstanden hast',
     'c.understood.b': 'Dein Handy kann Sprache in Text verwandeln (Live-Untertitel): Live Transcribe auf Android, Live-Untertitel auf dem iPhone. Prüfe, welche Sprachen dein Handy kann. Du kannst auch jemanden bitten, es aufzuschreiben, es zu zeigen oder langsam zu sprechen. Frag, ob es eine Anleitung mit Bildern gibt, oder in deiner Sprache. Sag dann zurück, was du verstanden hast: „Dus ik moet eerst …?“ Das ist hier normal, und es verhindert Fehler.',
     'c.understood.p': 'Ich muss also zuerst die Kartons zählen?',
@@ -4418,14 +4418,14 @@ const t: CultureTranslation = {
     's.payparts.3': "Für welchen Zeitraum ist dieser Lohn?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.payparts.q': "Was ist deine Personalnummer?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.payparts.a': "Sie steht oben, neben meinem Namen.", // nieuw, nalezen // nagelezen AI 28 nov
-    'l.latepay': "Lohn zu spät, fehlt oder bar", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.latepay': "Lohn zu spät, unvollständig oder bar", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zwartwerken': "schwarzarbeiten (kein Vertrag, keine Steuer, keine Rechte auf Papier)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.voorschot': "der Vorschuss (ein Teil vom Lohn vor dem Zahltag)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nabetaling': "die Nachzahlung (Geld, das du später bekommst, um deinen Lohn zu korrigieren)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.tekort': "der Fehlbetrag (Geld, das fehlt)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.betaaldag': "der Zahltag", // nieuw, nalezen // nagelezen AI 28 nov
     'w.bankafschrift': "der Kontoauszug (eine Liste mit dem Geld, das rein- und rausgeht)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.latepay.1': "Mein Lohn ist zu spät.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.latepay.1': "Mein Lohn kommt zu spät.", // nieuw, nalezen // nagelezen AI 28 nov
     's.latepay.2': "Ich arbeite nicht schwarz.", // nieuw, nalezen // nagelezen AI 28 nov
     's.latepay.3': "Kann ich einen Vorschuss bekommen?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.latepay.q': "Das fehlende Geld bekommst du nächsten Monat.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5208,7 +5208,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "aus Versehen (nicht mit Absicht)", // nieuw, nalezen
     's.happened.1': "Was ist passiert?", // nieuw, nalezen
     's.happened.2': "Die Maschine ist stehen geblieben.", // nieuw, nalezen
-    's.happened.3': "Ich habe aus Versehen ein Glas kaputt gemacht.", // nieuw, nalezen
+    's.happened.3': "Ich habe aus Versehen einen Knopf kaputt gemacht.", // nieuw, nalezen
     'c.happened.q': "Wer hat es gesehen?", // nieuw, nalezen
     'c.happened.a': "Ich. Ich habe es sofort gemeldet.", // nieuw, nalezen
     'l.yesterday': "Gestern", // nieuw, nalezen
@@ -5220,7 +5220,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "geschickt (von sturen: schicken)", // nieuw, nalezen
     's.yesterday.1': "Ich war gestern krank.", // nieuw, nalezen
     's.yesterday.2': "Ich war beim Arzt.", // nieuw, nalezen
-    's.yesterday.3': "Ich habe vor zwei Tagen eine Mail geschickt.", // nieuw, nalezen
+    's.yesterday.3': "Ich habe vor zwei Tagen ein Foto geschickt.", // nieuw, nalezen
     'c.yesterday.q': "Wo warst du gestern?", // nieuw, nalezen
     'c.yesterday.a': "Ich war krank. Ich habe um sieben Uhr angerufen.", // nieuw, nalezen
     'l.howwasit': "Wie ist es gelaufen?", // nieuw, nalezen
@@ -5278,9 +5278,9 @@ const t: CultureTranslation = {
     'w.wekker': "der Wecker", // nieuw, nalezen
     's.because.1': "Ich bin zu spät, denn ich habe einen Platten.", // nieuw, nalezen
     's.because.2': "Ich habe verschlafen, denn mein Wecker hat nicht geklingelt.", // nieuw, nalezen
-    's.because.3': "Der Bus fährt nicht, denn es gibt einen Streik.", // nieuw, nalezen
+    's.because.3': "Ich komme nicht, denn ich bin krank.", // nieuw, nalezen
     'c.because.q': "Warum rufst du an?", // nieuw, nalezen
-    'c.because.a': "Ich komme etwas später, denn es gibt Stau.", // nieuw, nalezen
+    'c.because.a': "Ich komme zu spät, denn es gibt einen Streik.", // nieuw, nalezen
     'l.safereason': "Eine Regel hat einen Grund", // nieuw, nalezen
     'w.omdat': "weil (das Verb kommt ans Ende)", // nieuw, nalezen
     'w.beschermen': "schützen", // nieuw, nalezen
@@ -5288,11 +5288,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "ausrutschen", // nieuw, nalezen
     'w.veiligheid': "die Sicherheit", // nieuw, nalezen
     'w.nat': "nass", // nieuw, nalezen
-    's.safereason.1': "Ich trage Handschuhe, weil das Messer scharf ist.", // nieuw, nalezen
+    's.safereason.1': "Ich trage Handschuhe, weil es gefährlich ist.", // nieuw, nalezen
     's.safereason.2': "Ich gehe langsam, weil der Boden nass ist.", // nieuw, nalezen
     's.safereason.3': "Wir heben die Kiste zusammen, weil sie schwer ist.", // nieuw, nalezen
-    'c.safereason.q': "Warum stellst du das Hütchen da hin?", // nieuw, nalezen
-    'c.safereason.a': "Weil der Boden nass ist. So rutscht niemand aus.", // nieuw, nalezen
+    'c.safereason.q': "Warum ist die Tür zu?", // nieuw, nalezen
+    'c.safereason.a': "Weil der Boden nass ist. So rutschst du nicht aus.", // nieuw, nalezen
     'l.thatswhy': "Deshalb", // nieuw, nalezen
     'w.daarom': "deshalb, darum", // nieuw, nalezen
     'w.afzetten': "absperren (ein Band oder einen Zaun um einen Ort machen)", // nieuw, nalezen
@@ -5300,11 +5300,11 @@ const t: CultureTranslation = {
     'w.omlopen': "herumgehen (einen anderen Weg nehmen)", // nieuw, nalezen
     'w.voorlopig': "vorläufig (bis es sich ändert)", // nieuw, nalezen
     'w.gevolg': "die Folge", // nieuw, nalezen
-    's.thatswhy.1': "Auf dem Boden liegt Glas. Deshalb fege ich es sofort auf.", // nieuw, nalezen
-    's.thatswhy.2': "Die Maschine verliert Öl. Deshalb schalte ich sie aus.", // nieuw, nalezen
-    's.thatswhy.3': "Ich bin sehr müde. Deshalb bitte ich um eine kurze Pause.", // nieuw, nalezen
+    's.thatswhy.1': "Auf dem Boden liegt Abfall. Deshalb fege ich ihn sofort auf.", // nieuw, nalezen
+    's.thatswhy.2': "Die Maschine ist kaputt. Deshalb schalte ich sie aus.", // nieuw, nalezen
+    's.thatswhy.3': "Mein Rücken tut weh. Deshalb bitte ich um eine Pause.", // nieuw, nalezen
     'c.thatswhy.q': "Warum ist der Flur abgesperrt?", // nieuw, nalezen
-    'c.thatswhy.a': "Auf dem Boden ist Öl. Deshalb musst du kurz außen herumgehen.", // nieuw, nalezen
+    'c.thatswhy.a': "Auf dem Boden ist Wasser. Deshalb musst du kurz außen herumgehen.", // nieuw, nalezen
     'l.askwhy': "Darf ich fragen, warum?", // nieuw, nalezen
     'w.zodat': "damit, sodass (das Verb kommt ans Ende)", // nieuw, nalezen
     'w.bedoeling': "die Absicht, der Zweck (was jemand erreichen will)", // nieuw, nalezen
@@ -5313,7 +5313,7 @@ const t: CultureTranslation = {
     'w.nut': "der Nutzen, der Sinn (wofür etwas gut ist)", // nieuw, nalezen
     'w.voorstel': "der Vorschlag (eine Idee, die du einbringst)", // nieuw, nalezen
     's.askwhy.1': "Darf ich fragen, warum?", // nieuw, nalezen
-    's.askwhy.2': "Was ist der Zweck dieser Regel?", // nieuw, nalezen
+    's.askwhy.2': "Was ist der Zweck dieses Formulars?", // nieuw, nalezen
     's.askwhy.3': "Jetzt verstehe ich es. Das ist logisch.", // nieuw, nalezen
     'c.askwhy.q': "Warum tragen wir hier eine Warnweste?", // nieuw, nalezen
     'c.askwhy.a': "Damit der Fahrer uns gut sieht.", // nieuw, nalezen

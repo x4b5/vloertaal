@@ -1,4 +1,5 @@
 import type { JSX } from 'react';
+import { Pose } from './poses';
 import { Ground, PAL, Shade, Shine, r1 } from './kit';
 
 /**
@@ -110,33 +111,44 @@ export default {
     </g>
   ),
 
-  // "de tegelplaat": the tiling board — a thin wooden board lying at an angle, its thin edges show it
-  // is a board; four blue tiles with white spacers set in one corner, combed glue on the rest.
+  // "de tegelplaat": the tiling board (round 8, 5 December 2026) — Bram kneels on the floor at a thin
+  // wooden practice board and sets a blue tile on it: five tiles with white spacers already set,
+  // combed glue on the rest, the next tile in his hand going down on the glue. Before, the board alone: nobody could tell what it was for.
   'w.tegelplaat': () => {
     const W = 70;
     const D = 66;
     const T = 6;
+    const tile = (u: number, v: number, z = T) => (
+      <g key={`${u}-${v}`}>
+        <path d={quad(iso(u, v, z), iso(u + 20, v, z), iso(u + 20, v, z + 2.6), iso(u, v, z + 2.6))} fill={PAL.sky} />
+        <path d={quad(iso(u + 20, v, z), iso(u + 20, v + 16, z), iso(u + 20, v + 16, z + 2.6), iso(u + 20, v, z + 2.6))} fill={PAL.skyShade} />
+        <path d={quad(iso(u, v, z + 2.6), iso(u + 20, v, z + 2.6), iso(u + 20, v + 16, z + 2.6), iso(u, v + 16, z + 2.6))} fill={PAL.ice} />
+      </g>
+    );
     return (
-      <g>
-        <path d={quad(iso(-3, -4), iso(W + 3, -4), iso(W + 3, D + 2), iso(-3, D + 2))} fill="#000" opacity="0.14" />
-        {/* The board: front edge, side edge, top */}
-        <path d={quad(iso(0, 0, 0), iso(W, 0, 0), iso(W, 0, T), iso(0, 0, T))} fill={PAL.cardShade} />
-        <path d={quad(iso(W, 0, 0), iso(W, D, 0), iso(W, D, T), iso(W, 0, T))} fill={PAL.cardDark} />
-        <path d={quad(iso(0, 0, T), iso(W, 0, T), iso(W, D, T), iso(0, D, T))} fill={PAL.card} />
-        {/* Combed glue on the back half: grey ridges */}
-        {[44, 51, 58].map((v) => (
-          <path key={v} d={`M${iso(4, v, T).join(' ')}L${iso(W - 4, v, T).join(' ')}`} stroke={MORTAR} strokeWidth="4" strokeLinecap="round" />
-        ))}
-        {/* Four tiles in the front left corner, white spacers in the joints */}
-        {[[5, 5], [27, 5], [5, 23], [27, 23]].map(([u, v]) => (
-          <g key={`${u}-${v}`}>
-            <path d={quad(iso(u, v, T), iso(u + 20, v, T), iso(u + 20, v, T + 2.6), iso(u, v, T + 2.6))} fill={PAL.sky} />
-            <path d={quad(iso(u + 20, v, T), iso(u + 20, v + 16, T), iso(u + 20, v + 16, T + 2.6), iso(u + 20, v, T + 2.6))} fill={PAL.skyShade} />
-            <path d={quad(iso(u, v, T + 2.6), iso(u + 20, v, T + 2.6), iso(u + 20, v + 16, T + 2.6), iso(u, v + 16, T + 2.6))} fill={PAL.ice} />
-          </g>
-        ))}
-        <path d={`M${iso(26, 3, T + 3).join(' ')}L${iso(26, 41, T + 3).join(' ')}M${iso(3, 22, T + 3).join(' ')}L${iso(49, 22, T + 3).join(' ')}`} stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" />
-        <path d={`M${iso(4, 2, T).join(' ')}L${iso(W - 6, 2, T).join(' ')}`} stroke={WOOD_LIGHT} strokeWidth="2.4" strokeLinecap="round" opacity="0.9" />
+      <g transform="translate(-5 -12) scale(1.12)">
+        <Ground cx={58} cy={105} rx={50} ry={4} />
+        <g transform="translate(-6 43) scale(.62)">
+          {/* The board: front edge, side edge, top */}
+          <path d={quad(iso(0, 0, 0), iso(W, 0, 0), iso(W, 0, T), iso(0, 0, T))} fill={PAL.cardShade} />
+          <path d={quad(iso(W, 0, 0), iso(W, D, 0), iso(W, D, T), iso(W, 0, T))} fill={PAL.cardDark} />
+          <path d={quad(iso(0, 0, T), iso(W, 0, T), iso(W, D, T), iso(0, D, T))} fill={PAL.card} />
+          {/* Combed glue on the back half and under the next tile: grey ridges */}
+          {[44, 51, 58].map((v) => (
+            <path key={v} d={`M${iso(4, v, T).join(' ')}L${iso(W - 4, v, T).join(' ')}`} stroke={MORTAR} strokeWidth="4" strokeLinecap="round" />
+          ))}
+          {[27, 34].map((v) => (
+            <path key={v} d={`M${iso(50, v, T).join(' ')}L${iso(W - 4, v, T).join(' ')}`} stroke={MORTAR} strokeWidth="4" strokeLinecap="round" />
+          ))}
+          {/* The tiles already set, white spacers in the joints */}
+          {[[5, 5], [27, 5], [49, 5], [5, 23], [27, 23]].map(([u, v]) => tile(u, v))}
+          <path d={`M${iso(26, 3, T + 3).join(' ')}L${iso(26, 41, T + 3).join(' ')}M${iso(48, 3, T + 3).join(' ')}L${iso(48, 22, T + 3).join(' ')}M${iso(3, 22, T + 3).join(' ')}L${iso(68, 22, T + 3).join(' ')}`} stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" />
+        </g>
+        {/* Bram kneeling at the board, setting the next tile */}
+        <Pose who="bram" x={88} y={76} s={0.9} left lean={48} expr="pleased" gaze={[1, 0.6]}
+          near={[[8, 30], [-14, 27]]} far={[[18, 12], [17, 31]]} nearFoot={85}
+          nearArm={[[22, 2], [39, 10]]} farArm={[[12, 2], [20, 10]]} />
+        <g transform="translate(-6 43) scale(.62)">{tile(49, 23, T + 10)}</g>
       </g>
     );
   },

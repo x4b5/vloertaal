@@ -75,7 +75,7 @@ export const uiNl: Record<UiKey, UiText> = {
   readAloud: 'Voorlezen',
   lessonComplete: 'Les klaar!',
   phrasebook: 'Wie bel je?', // regels: the Hulp tab's list of who to call (RulesHelp)
-  phrasebookHint: 'Tik op een nummer om te bellen. Tik op een site om hem te openen.', // regels
+  phrasebookHint: 'Bel 112 zelf met je telefoon. Tik op een ander nummer om te bellen. Tik op een site om hem te openen.', // regels (112 is no link: src/content/regels/help.ts)
   whoToCall: 'Problemen op je werk? Wie kan helpen',
   who112: 'Bij nood: levensgevaar, brand of een misdrijf dat nu gebeurt.',
   whoLegal: 'Gratis advies over je contract, je loon of ontslag.',
@@ -140,6 +140,10 @@ export const uiNl: Record<UiKey, UiText> = {
   onePhoneTitle: 'Wat je leert, staat alleen op deze telefoon.',
   onePhoneText: 'Gebruik steeds deze telefoon.',
   countryNl: 'Nederland',
+  readEasyTitle: 'Lees je makkelijk in je eigen taal?', // nieuw, nalezen
+  readEasyHint: 'Zo niet, dan hoor je meer in je eigen taal.', // nieuw, nalezen
+  readEasyYes: 'Ja, ik lees makkelijk', // nieuw, nalezen
+  readEasyNo: 'Nee, lees het me voor', // nieuw, nalezen
   countryBe: 'België (Vlaanderen)',
   tipsNote: 'Deze tips gaan over werk in Nederland. Algemene informatie, geen juridisch advies.',
   sectorHint: 'De lessen voor jouw werk komen al vroeg. Je kunt dit later veranderen bij Instellingen.',
@@ -291,6 +295,8 @@ export const uiNl: Record<UiKey, UiText> = {
   soundsSame: 'Klinkt hetzelfde',
   sayAgain: 'Zeg het nog eens',
   hearMine: 'Luister naar jezelf',
+  speakCheckWords: 'Zei je alle woorden?',
+  speakCheckColleague: 'Zou je collega het verstaan?',
   thenNow: 'Toen en nu',
   thenNowFirst: 'Je eerste keer: {date}',
   sayTogether: 'Zeg het samen',

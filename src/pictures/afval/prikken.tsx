@@ -1,35 +1,30 @@
 import type { JSX } from 'react';
-import { Hand, Motion, Move, PAL, Shade, Shine } from '../kit';
-
-/** A yellow work glove for the Hand: [base, shade]. */
-const GLOVE: [string, string] = [PAL.yellow, PAL.yellowShade];
+import { Hand, Motion, Move, PAL, SKIN } from '../kit';
 
 export default {
-  // "prikken": to prick — a hand in a yellow work glove reaches in from the left to a black rubbish bag; a
-  // needle sticks out of the bag and its point goes into the fingertip, with a red mark and short red lines.
-  // On the intro card the hand comes to the needle, then the mark: once (an accident happens once).
+  // "prikken": to prick — a big hand, the index finger up; a used needle from the rubbish (a syringe with
+  // its orange cap off) comes in from the right and its point goes into the fingertip: one red drop of blood
+  // and short red lines.
+  // On the intro card the needle comes to the finger, then the drop: once (an accident happens once).
   'w.prikken': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The rubbish bag */}
-      <path d="M78 70Q72 58 80 54Q86 60 86 68Z" fill={PAL.slateDark} />
-      <Shade color={PAL.slateDark} opacity={1} at={[112, 92, 12, 30]}>
-        <path d="M56 106Q50 84 66 74Q80 66 96 70Q112 76 112 92Q112 106 106 106Z" fill={PAL.slate} />
-      </Shade>
-      <path d="M70 92Q78 88 84 96" fill="none" stroke={PAL.slateDark} strokeWidth="2.2" />
-      <Shine d="M62 92Q64 82 72 78" width={3.4} opacity={0.35} />
-      <ellipse cx="82" cy="107" rx="30" ry="3.5" fill="#000" opacity=".14" />
-      {/* The needle, sticking out of the bag */}
-      <path d="M90 78L74 50" stroke={PAL.steel} strokeWidth="2.8" />
-      <rect x="88" y="74" width="8" height="14" rx="2" fill={PAL.orange} transform="rotate(-30 92 80)" />
-      {/* The gloved hand from the side, its index finger stretched out onto the needle's point (the
-          press pose of 5 December 2026) */}
-      <Move kind="from" dx={-24} once>
-        <Hand pose="press" x={26} y={54.7} rotate={90} scale={1} skin={GLOVE} sleeve={[PAL.navy, PAL.navyShade]} />
+      <Hand pose="point" x={65} y={120} rotate={0} scale={1.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} />
+      {/* The syringe */}
+      <Move kind="from" dx={24} dy={-10} once>
+        <g transform="translate(2 -14) rotate(-24 82 46)">
+          <path d="M51 46H66" stroke={PAL.steel} strokeWidth="2.6" />
+          <rect x="66" y="41" width="8" height="10" rx="1" fill={PAL.orange} />
+          <rect x="74" y="39" width="30" height="14" rx="2" fill="#e3f5ff" />
+          <rect x="74" y="47" width="30" height="6" rx="1" fill={PAL.ice} />
+          <path d="M82 39V44M90 39V44M98 39V44" stroke={PAL.line} strokeWidth="1.4" />
+          <rect x="104" y="43" width="8" height="6" fill={PAL.steel} />
+          <rect x="111" y="37" width="3" height="18" rx="1" fill={PAL.steelDark} />
+        </g>
       </Move>
-      {/* The prick */}
+      {/* The prick: one drop of blood */}
       <Move kind="show">
-        <circle cx="73" cy="48" r="3.6" fill={PAL.red} />
-        <Motion x={74} y={46} dir={-70} spread={70} n={3} len={8} gap={8} color={PAL.red} width={3.2} />
+        <path d="M47 26Q53 34 53 38A6 6 0 0 1 41 38Q41 34 47 26Z" fill={PAL.red} />
+        <Motion x={38} y={34} dir={-150} spread={70} n={3} len={7} gap={8} color={PAL.red} width={3} />
       </Move>
     </g>
   ),

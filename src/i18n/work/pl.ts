@@ -3420,7 +3420,7 @@ const t: CultureTranslation = {
     'c.firstaid.q': "Gdzie jest AED?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.a': "Przy wejściu, obok windy.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid': "Zadzwoń pod 112, zacznij resuscytację, przynieś AED", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.b': "Ktoś upada i nie reaguje? Od razu zadzwoń pod 112 albo poproś kogoś, żeby zadzwonił. Sprawdź, czy ta osoba normalnie oddycha. Jeśli nie: zacznij resuscytację i poproś kogoś, żeby przyniósł AED. AED mówi i wyjaśnia ci, co robić, więc nie możesz zrobić nic źle. Nie przerywaj, aż przejmie karetka. Masz kurs pierwszej pomocy? Powiedz o tym kolegom, żeby wiedzieli, kogo wołać.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.firstaid.b': "Ktoś upada i nie reaguje? Od razu zadzwoń pod 112 albo poproś kogoś, żeby zadzwonił. Sprawdź, czy ta osoba normalnie oddycha. Jeśli nie: zacznij resuscytację i poproś kogoś, żeby przyniósł AED. AED mówi i wyjaśnia ci, co robić, więc nie możesz zrobić nic źle. Nie przerywaj, dopóki ratownicy nie przejmą akcji. Masz kurs pierwszej pomocy? Powiedz o tym kolegom, żeby wiedzieli, kogo wołać.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.p': "Zadzwoń pod 112 i przynieś AED.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.s': "W holu upada mężczyzna. Nie rusza się i nie oddycha. Co robisz?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.o1': "Dzwonisz pod 112 i zaczynasz resuscytację.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5210,7 +5210,7 @@ const t: CultureTranslation = {
     'w.perongeluk': "niechcący, przez przypadek (nie specjalnie)", // nieuw, nalezen
     's.happened.1': "Co się stało?", // nieuw, nalezen
     's.happened.2': "Maszyna się zatrzymała.", // nieuw, nalezen
-    's.happened.3': { m: "Niechcący stłukłem szklankę.", f: "Niechcący stłukłam szklankę.", x: "Niechcący stłukła mi się szklanka." }, // nieuw, nalezen
+    's.happened.3': { m: "Niechcący zepsułem przycisk.", f: "Niechcący zepsułam przycisk.", x: "Niechcący zepsuł mi się przycisk." }, // nieuw, nalezen
     'c.happened.q': "Kto to widział?", // nieuw, nalezen
     'c.happened.a': { m: "Ja. Od razu to zgłosiłem.", f: "Ja. Od razu to zgłosiłam.", x: "Ja. Zgłoszenie poszło od razu." }, // nieuw, nalezen
     'l.yesterday': "Wczoraj", // nieuw, nalezen
@@ -5222,7 +5222,7 @@ const t: CultureTranslation = {
     'w.gestuurd': "wysłane (od sturen: wysyłać)", // nieuw, nalezen
     's.yesterday.1': { m: "Wczoraj byłem chory.", f: "Wczoraj byłam chora.", x: "Wczoraj dopadła mnie choroba." }, // nieuw, nalezen
     's.yesterday.2': { m: "Byłem u lekarza.", f: "Byłam u lekarza.", x: "Mam za sobą wizytę u lekarza." }, // nieuw, nalezen
-    's.yesterday.3': { m: "Dwa dni temu wysłałem maila.", f: "Dwa dni temu wysłałam maila.", x: "Mój mail poszedł dwa dni temu." }, // nieuw, nalezen
+    's.yesterday.3': { m: "Dwa dni temu wysłałem zdjęcie.", f: "Dwa dni temu wysłałam zdjęcie.", x: "Moje zdjęcie poszło dwa dni temu." }, // nieuw, nalezen
     'c.yesterday.q': { m: "Gdzie byłeś wczoraj?", f: "Gdzie byłaś wczoraj?", x: "Czemu cię wczoraj nie było?" }, // nieuw, nalezen
     'c.yesterday.a': { m: "Byłem chory. Zadzwoniłem o siódmej.", f: "Byłam chora. Zadzwoniłam o siódmej.", x: "Dopadła mnie choroba. Telefon ode mnie był o siódmej." }, // nieuw, nalezen
     'l.howwasit': "Jak poszło?", // nieuw, nalezen
@@ -5280,9 +5280,9 @@ const t: CultureTranslation = {
     'w.wekker': "budzik", // nieuw, nalezen
     's.because.1': "Spóźniam się, bo mam przebitą oponę.", // nieuw, nalezen
     's.because.2': { m: "Zaspałem, bo mój budzik nie zadzwonił.", f: "Zaspałam, bo mój budzik nie zadzwonił.", x: "Nie udało mi się wstać na czas, bo mój budzik nie zadzwonił." }, // nieuw, nalezen
-    's.because.3': "Autobus nie jeździ, bo jest strajk.", // nieuw, nalezen
+    's.because.3': { m: "Nie przyjdę, bo jestem chory.", f: "Nie przyjdę, bo jestem chora.", x: "Nie przyjdę, bo źle się czuję." }, // nieuw, nalezen
     'c.because.q': "Dlaczego dzwonisz?", // nieuw, nalezen
-    'c.because.a': "Będę trochę później, bo jest korek.", // nieuw, nalezen
+    'c.because.a': "Spóźnię się, bo jest strajk.", // nieuw, nalezen
     'l.safereason': "Zasada ma swój powód", // nieuw, nalezen
     'w.omdat': "ponieważ, bo (czasownik idzie na koniec)", // nieuw, nalezen
     'w.beschermen': "chronić", // nieuw, nalezen
@@ -5290,11 +5290,11 @@ const t: CultureTranslation = {
     'w.uitglijden': "poślizgnąć się", // nieuw, nalezen
     'w.veiligheid': "bezpieczeństwo", // nieuw, nalezen
     'w.nat': "mokry", // nieuw, nalezen
-    's.safereason.1': "Noszę rękawice, bo nóż jest ostry.", // nieuw, nalezen
+    's.safereason.1': "Noszę rękawice, bo to jest niebezpieczne.", // nieuw, nalezen
     's.safereason.2': "Idę powoli, bo podłoga jest mokra.", // nieuw, nalezen
     's.safereason.3': "Podnosimy pudło razem, bo jest ciężkie.", // nieuw, nalezen
-    'c.safereason.q': "Dlaczego stawiasz ten pachołek?", // nieuw, nalezen
-    'c.safereason.a': "Bo podłoga jest mokra. Wtedy nikt się nie poślizgnie.", // nieuw, nalezen
+    'c.safereason.q': "Dlaczego drzwi są zamknięte?", // nieuw, nalezen
+    'c.safereason.a': "Bo podłoga jest mokra. Wtedy się nie poślizgniesz.", // nieuw, nalezen
     'l.thatswhy': "Dlatego", // nieuw, nalezen
     'w.daarom': "dlatego, więc", // nieuw, nalezen
     'w.afzetten': "odgrodzić (dać taśmę albo płotek wokół miejsca)", // nieuw, nalezen
@@ -5302,11 +5302,11 @@ const t: CultureTranslation = {
     'w.omlopen': "obejść (pójść inną drogą)", // nieuw, nalezen
     'w.voorlopig': "na razie (dopóki się nie zmieni)", // nieuw, nalezen
     'w.gevolg': "skutek, konsekwencja", // nieuw, nalezen
-    's.thatswhy.1': "Na podłodze leży szkło. Dlatego od razu je zamiatam.", // nieuw, nalezen
-    's.thatswhy.2': "Z maszyny cieknie olej. Dlatego ją wyłączam.", // nieuw, nalezen
-    's.thatswhy.3': { m: "Jestem bardzo zmęczony. Dlatego proszę o krótką przerwę.", f: "Jestem bardzo zmęczona. Dlatego proszę o krótką przerwę.", x: "Bardzo brakuje mi sił. Dlatego proszę o krótką przerwę." }, // nieuw, nalezen
+    's.thatswhy.1': "Na podłodze leżą śmieci. Dlatego od razu je zamiatam.", // nieuw, nalezen
+    's.thatswhy.2': "Maszyna jest zepsuta. Dlatego ją wyłączam.", // nieuw, nalezen
+    's.thatswhy.3': "Bolą mnie plecy. Dlatego proszę o przerwę.", // nieuw, nalezen
     'c.thatswhy.q': "Dlaczego korytarz jest odgrodzony?", // nieuw, nalezen
-    'c.thatswhy.a': "Na podłodze jest olej. Dlatego trzeba pójść inną drogą.", // nieuw, nalezen
+    'c.thatswhy.a': "Na podłodze jest woda. Dlatego trzeba pójść inną drogą.", // nieuw, nalezen
     'l.askwhy': "Mogę zapytać dlaczego?", // nieuw, nalezen
     'w.zodat': "żeby, aby (czasownik idzie na koniec)", // nieuw, nalezen
     'w.bedoeling': "cel, zamiar (czego ktoś chce)", // nieuw, nalezen
@@ -5315,7 +5315,7 @@ const t: CultureTranslation = {
     'w.nut': "sens, pożytek (do czego coś służy)", // nieuw, nalezen
     'w.voorstel': "propozycja (pomysł, który dajesz)", // nieuw, nalezen
     's.askwhy.1': "Mogę zapytać dlaczego?", // nieuw, nalezen
-    's.askwhy.2': "Jaki jest cel tej zasady?", // nieuw, nalezen
+    's.askwhy.2': "Jaki jest cel tego formularza?", // nieuw, nalezen
     's.askwhy.3': "Teraz rozumiem. To logiczne.", // nieuw, nalezen
     'c.askwhy.q': "Dlaczego nosimy tu kamizelkę?", // nieuw, nalezen
     'c.askwhy.a': "Żeby kierowca dobrze nas widział.", // nieuw, nalezen

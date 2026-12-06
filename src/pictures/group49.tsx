@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 
 /**
  * Word pictures, group 49 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -23,7 +23,7 @@ import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './ki
  */
 
 /** The rag: a red shop rag, crumpled (its fold in the red shade, a turned-over corner lighter). */
-const RAG = { base: PAL.red, shade: PAL.redShade, light: PAL.redLight } as const;
+const RAG = { base: PAL.blue, shade: PAL.blueShade, light: PAL.blueLight } as const;
 
 /**
  * A splat of paint with loose drops round it: the shape of the colour words in ./group45.tsx
@@ -147,33 +147,44 @@ export default {
     </g>
   ),
 
-  // "de motorkap": the bonnet — a grey car from the side; its bonnet, in green, stands open on a
-  // rod over the dark engine bay.
-  // On the intro card: the bonnet swings open from closed, then the prop rod appears.
-  // On the intro card it plays once and slowly (it happens once: the bonnet opens).
+  // "de motorkap": the bonnet (round 8, 5 December 2026) — a red car seen from the front, its red
+  // bonnet standing open above it on a prop rod (we see its darker underside), and under it the open
+  // engine bay: the grey engine with a yellow cap, a black battery. Headlights, grille and the two
+  // front tyres below. Before, a car from the side with a green rod: the bonnet read as a stick.
+  // On the intro card the bonnet rises open from the car, once and slowly, then the rod appears.
   'w.motorkap': () => (
-    <g>
-      <Ground cx={60} cy={105} rx={50} ry={4} />
-      {/* Engine in the open bay */}
-      <rect x="24" y="52" width="24" height="14" rx="4" fill={PAL.slateDark} />
-      {/* Car body */}
-      <Shade color={PAL.steel} opacity={1} at={[112, 66, 20, 44]}>
-        <path d="M12 88V72Q12 66 20 65L52 62L60 42Q62 37 68 37H92Q100 37 102 44L106 62Q110 63 110 70V88Q110 92 106 92H16Q12 92 12 88Z" fill={PAL.mist} />
-      </Shade>
-      <path d="M58 61L64 45Q65 42 68 42H79V61Z" fill={PAL.ice} />
-      <path d="M84 42H92Q96 42 97 46L100 61H84Z" fill={PAL.ice} />
-      <path d="M16 66L52 62V69H14Z" fill={PAL.slate} />
-      <rect x="12" y="71" width="7" height="8" rx="2.5" fill={PAL.yellow} />
-      <Wheel cx={34} cy={92} r={11.5} />
-      <Wheel cx={88} cy={92} r={11.5} />
-      {/* Prop rod and the open bonnet */}
-      <Move kind="show" once>
-        <path d="M21 65L31 38" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={60} cy={106} rx={52} ry={4} />
+      {/* The tyres under the corners */}
+      <rect x="16" y="86" width="18" height="18" rx="2" fill={PAL.slateDark} />
+      <rect x="86" y="86" width="18" height="18" rx="2" fill={PAL.slateDark} />
+      {/* The windscreen and roof behind the bonnet */}
+      <path d="M28 52L36 30Q37 27 41 27H79Q83 27 84 30L92 52Z" fill={PAL.redShade} />
+      <path d="M33 52L39 33H81L87 52Z" fill={PAL.ice} />
+      {/* The body: the wings either side of the bay, the front with grille and lights */}
+      <path d="M10 64Q10 54 18 53H102Q110 54 110 64V88Q110 92 106 92H14Q10 92 10 88Z" fill={PAL.red} />
+      <path d="M100 53Q110 54 110 64V88Q110 92 106 92H98Z" fill={PAL.redShade} />
+      <rect x="14" y="66" width="18" height="10" rx="2" fill={PAL.yellowLight} />
+      <rect x="88" y="66" width="18" height="10" rx="2" fill={PAL.yellowLight} />
+      <rect x="38" y="68" width="44" height="10" rx="2" fill={PAL.slateDark} />
+      <path d="M42 73H78" stroke={PAL.slate} strokeWidth="2" />
+      <rect x="12" y="82" width="96" height="6" rx="2" fill={PAL.steelDark} />
+      {/* The open bay and the engine in it */}
+      <path d="M22 54H98L94 64H26Z" fill={PAL.slateDark} />
+      <rect x="40" y="52" width="40" height="11" rx="2" fill={PAL.steel} />
+      <rect x="40" y="52" width="40" height="3" rx="1.4" fill={PAL.mist} />
+      <circle cx="54" cy="51" r="3.4" fill={PAL.yellow} />
+      <rect x="84" y="52" width="10" height="9" rx="1.4" fill={PAL.line} />
+      <rect x="26" y="56" width="10" height="6" rx="1.4" fill={PAL.blueLight} />
+      {/* The bonnet standing open, its underside to us, and the rod that holds it */}
+      <Move kind="sag" grow={0.15} once>
+        <path d="M20 54L14 12Q14 8 18 8H102Q106 8 106 12L100 54Z" fill={PAL.red} />
+        <path d="M24 50L19 14H101L96 50Z" fill={PAL.redShade} />
+        <path d="M34 20V44M60 18V46M86 20V44M26 32H94" stroke={PAL.red} strokeWidth="3" />
+        <Shine d="M18 14L22 46" opacity={0.5} width={2.6} />
       </Move>
-      <Move kind="turn" turn={-55} at={[53, 60]}>
-        <path d="M53 60L22 27" stroke={PAL.greenShade} strokeWidth="10" strokeLinecap="round" />
-        <path d="M54.5 58.500L23.5 25.500" stroke={PAL.green} strokeWidth="7" strokeLinecap="round" />
-        <Shine d="M27 28L38 40" opacity={0.5} width={2.6} />
+      <Move kind="show" once>
+        <path d="M88 56L94 30" stroke={PAL.steelDark} strokeWidth="3" />
       </Move>
     </g>
   ),
@@ -412,25 +423,33 @@ export default {
     </g>
   ),
 
-  // "de lap": the rag (a cloth for dirty work; round 7, 5 December 2026) — seen from above, a crumpled
-  // red shop rag with a dark oil smear lies next to a puddle of spilled oil; a flat hand on it (the
-  // kit's side hand, palm down, a navy sleeve from the top) wipes: motion lines. A clean, folded
-  // cloth is "de doek"; before, a grey crumpled cloth with holes, which read as a stone.
+  // "de lap": the rag (round 8, 5 December 2026) — a blue cleaning rag under a flat hand (a navy
+  // sleeve from the top left) wipes along a grey worktop towards a brown dirty spot on the right;
+  // behind the rag the top is clean and shines, motion lines trail behind. A clean, folded cloth is
+  // "de doek"; before, a red rag with a smear on it, which read as a bag.
   'w.lap': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The oil on the floor, partly wiped: a puddle and the wiped streak */}
-      <path d="M70 92Q76 80 92 82Q110 84 108 96Q106 108 88 106Q72 104 70 92Z" fill={PAL.yellowShade} />
-      <path d="M84 88Q96 86 102 92" fill="none" stroke={PAL.yellowLight} strokeWidth="2.6" opacity=".8" />
-      {/* The rag seen from above, flat and crumpled: a square of cloth with wavy edges, its folds,
-          one corner turned over, a dark oil smear */}
-      <path d="M14 46Q30 40 46 42Q62 36 80 40Q78 56 84 70Q78 84 82 98Q64 96 48 102Q34 98 20 102Q24 86 18 74Q20 60 14 46Z" fill={RAG.base} />
-      <path d="M80 40Q78 56 84 70Q78 84 82 98Q72 96 66 98Q72 84 70 70Q74 56 70 41Z" fill={RAG.shade} />
-      <path d="M14 46Q30 40 46 42L36 56Z" fill={RAG.light} />
-      <path d="M30 66Q42 72 40 86M54 54Q58 66 54 78M62 82Q56 90 60 96" fill="none" stroke={RAG.shade} strokeWidth="2.4" />
-      <path d="M40 74Q52 66 62 74Q66 84 54 88Q42 88 40 74Z" fill={PAL.brown} opacity=".8" />
-      {/* The hand on the rag, wiping, and its motion */}
-      <Hand pose="side" x={40} y={28} rotate={146} scale={0.88} skin={SKIN.amina} sleeve={[PAL.navyLight, PAL.navyShade]} arm={40} />
-      <Motion x={86} y={56} dir={0} spread={50} n={3} len={9} gap={6} color={PAL.line} width={3.2} />
+      {/* The worktop, seen from the front and a little above */}
+      <path d="M4 62H116V92H4Z" fill={PAL.mist} />
+      <rect x="4" y="92" width="112" height="10" rx="1.6" fill={PAL.steel} />
+      {/* The dirty spot ahead of the rag */}
+      <g fill={PAL.brown} opacity=".85">
+        <path d="M84 70Q92 64 102 68Q112 72 108 80Q104 88 94 86Q82 84 84 70Z" />
+        <circle cx="80" cy="84" r="2.6" />
+        <circle cx="112" cy="66" r="2" />
+      </g>
+      {/* The clean, shining track behind it */}
+      <path d="M10 70H40" stroke={PAL.white} strokeWidth="3" />
+      <path d="M14 80H38" stroke={PAL.white} strokeWidth="3" />
+      <Sparkle x={18} y={74} r={6} color={PAL.white} />
+      <Motion x={34} y={58} dir={180} spread={40} n={3} len={10} gap={7} color={PAL.line} width={3.2} />
+      {/* The rag, bunched up under the hand */}
+      <path d="M40 88Q36 76 42 66Q52 58 64 62Q76 60 80 70Q84 80 76 88Q60 94 40 88Z" fill={RAG.base} />
+      <path d="M64 62Q76 60 80 70Q84 80 76 88Q70 90 66 90Q74 80 70 70Z" fill={RAG.shade} />
+      <path d="M46 80Q54 74 60 80M50 70Q58 66 64 70" fill="none" stroke={RAG.shade} strokeWidth="2.2" />
+      <path d="M42 86L36 94L46 92Z" fill={RAG.light} />
+      {/* The hand flat on it, palm down, the arm from the top left */}
+      <Hand pose="side" x={40} y={44} rotate={124} scale={0.8} skin={SKIN.amina} sleeve={[PAL.navyLight, PAL.navyShade]} arm={50} />
     </g>
   ),
 

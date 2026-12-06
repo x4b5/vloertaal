@@ -2,6 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import { Arrow, Calendar, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Bust } from './bust';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -522,33 +523,32 @@ export default {
     </g>
   ),
 
-  // "wassen": to wash (a client) — the carer washes Henk's face with a soapy washcloth; a bowl
-  // of water in front
-  // On the intro card: the hand with the washcloth rubs up and back down once, then the foam.
+  // "wassen": to wash — two hands rub a blue shirt in a tub of soapy water, foam bubbles round them.
+  // (Before: a carer washing Henk's face, where what was washed stayed vague.)
+  // On the intro card: the hands rub forward and back once, then the foam.
   'w.wassen': () => (
     <g>
-      <Person who="henk" x={42} y={118} scale={0.64} expr="pleased" torso={CARDIGAN(PAL.purple, PAL.purpleShade)} />
-      {/* Carer's hand with the washcloth, foam */}
-      <Move kind="from" dy={18}>
-        <Move kind="then" dy={-18}>
-          <g transform="rotate(-14 72 70)">
-            <rect x="60" y="60" width="24" height="20" rx="5" fill={PAL.blue} />
-            <path d="M64 66H80M64 73H80" stroke={PAL.blueLight} strokeWidth="1.8" strokeLinecap="round" />
-          </g>
-          {/* The flat hand on the washcloth, pressing it to his face (5 December 2026, pose "side") */}
-          <Hand pose="side" x={92.3} y={76.1} rotate={-62} scale={0.72} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={30} mirror />
+      <ellipse cx="60" cy="106" rx="50" ry="4" fill="#000" opacity=".14" />
+      {/* The tub and the water in it */}
+      <path d="M10 66H110L102 104Q101 106 98 106H22Q19 106 18 104Z" fill={PAL.sky} />
+      <path d="M90 66H110L102 104Q101 106 98 106H86Z" fill={PAL.skyShade} />
+      <ellipse cx="60" cy="66" rx="50" ry="10" fill={PAL.skyShade} />
+      <ellipse cx="60" cy="67" rx="46" ry="8" fill={PAL.ice} />
+      {/* The shirt in the water */}
+      <path d="M30 66Q36 56 50 58L60 62L72 56Q86 56 92 66Q80 72 60 72Q40 72 30 66Z" fill={PAL.blue} />
+      <path d="M50 58L60 62L72 56" fill="none" stroke={PAL.blueShade} strokeWidth="2" strokeLinecap="round" />
+      {/* The two hands rubbing it */}
+      <Move kind="from" dx={-12}>
+        <Move kind="then" dx={12}>
+          <Hand pose="side" x={22} y={50} rotate={110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={30} />
+          <Hand pose="side" x={98} y={48} rotate={-110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={30} mirror />
         </Move>
       </Move>
       <Move kind="show">
-        {[[58, 58, 6], [52, 68, 4.4], [64, 47, 4.6], [76, 50, 3.4], [50, 50, 3.2], [70, 38, 2.8]].map(([cx, cy, r], i) => (
+        {[[40, 60, 5], [48, 52, 3.6], [74, 52, 4.4], [84, 60, 3.4], [62, 50, 3], [32, 54, 2.8]].map(([cx, cy, r], i) => (
           <circle key={i} cx={cx} cy={cy} r={r} fill={PAL.white} stroke={PAL.ice} strokeWidth="1.6" />
         ))}
       </Move>
-      {/* Wash bowl */}
-      <path d="M72 96H112L106 110H78Z" fill={PAL.skyShade} />
-      <ellipse cx="92" cy="96" rx="20" ry="4.6" fill={PAL.ice} />
-      <circle cx="87" cy="94" r="2.4" fill={PAL.white} />
-      <circle cx="96" cy="93" r="2" fill={PAL.white} />
     </g>
   ),
 
@@ -775,17 +775,19 @@ export default {
     </g>
   ),
 
-  // "aankleden": helping someone get dressed — the carer's hands pull a jumper down over
-  // Henk's head; he sits in his vest, the arrows show the jumper going on
-  // On the intro card: the carer's hands pull the jumper down from above to over Henk's head.
+  // "aankleden": helping someone get dressed — Amina (on the left) pulls a jumper down over Henk's
+  // head: her hand has its hem, his head is already through the neck, the jumper still bunched on his
+  // shoulders over his white vest; an arrow beside him points down.
+  // On the intro card: her hand pulls the jumper down from above to over his head.
   // Once and slowly (it is put on: it happens once).
   'w.aankleden': () => (
     <g>
+      <Bust who="amina" x={26} y={126} scale={0.46} expr="pleased" flip />
       <Person
         who="henk"
-        x={60}
-        y={126}
-        scale={0.64}
+        x={72}
+        y={112}
+        scale={0.62}
         expr="pleased"
         torso={(
           <>
@@ -795,21 +797,20 @@ export default {
           </>
         )}
       />
-      {/* The jumper, held up over his head */}
+      {/* The jumper, bunched round his neck and shoulders, and her hand on its hem */}
       <Move kind="from" dy={-22} once>
-      <path d="M50 8Q60 14 70 8L88 14L106 36L96 43L82 30V46H38V30L24 43L14 36L32 14Z" fill={PAL.clayShade} transform="translate(0 2.5)" stroke={PAL.clayShade} strokeWidth="3" strokeLinejoin="round" />
-      <Shade color={PAL.clayShade} opacity={0.8} at={[100, 30, 14, 26]}>
-        <path d="M50 8Q60 14 70 8L88 14L106 36L96 43L82 30V46H38V30L24 43L14 36L32 14Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="3" strokeLinejoin="round" />
-      </Shade>
-      <path d="M40 42H80" stroke={PAL.clayShade} strokeWidth="5" strokeLinecap="round" />
-      <path d="M50 8Q60 14 70 8" fill="none" stroke={PAL.clayShade} strokeWidth="3" strokeLinecap="round" />
-      <Shine d="M30 20L40 16" width={3} opacity={0.5} />
-      {/* The carer's hands on the hem */}
-      <Hand pose="hold" x={22} y={50} rotate={70} scale={0.5} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      <Hand pose="hold" x={98} y={50} rotate={-70} scale={0.5} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
+        <g transform="translate(0 20)">
+        {/* The sleeves hanging down, still empty */}
+        <path d="M37 78L45 82L42 96L32 94Z" fill={PAL.clayShade} />
+        <path d="M107 78L99 82L102 96L112 94Z" fill={PAL.clayShade} />
+        <path d="M44 66Q72 58 100 66L108 76L104 86Q72 78 40 86L36 76Z" fill={PAL.clayShade} transform="translate(0 2.5)" />
+        <path d="M44 66Q72 58 100 66L108 76L104 86Q72 78 40 86L36 76Z" fill={PAL.clay} />
+        <path d="M62 64Q72 70 82 64" fill="none" stroke={PAL.clayShade} strokeWidth="3" strokeLinecap="round" />
+        <path d="M40 84Q72 76 104 84" fill="none" stroke={PAL.clayShade} strokeWidth="3" strokeLinecap="round" />
+        <Hand pose="hold" x={38} y={100} rotate={20} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+        </g>
       </Move>
-      <Arrow from={[12, 68]} to={[12, 94]} color={PAL.sky} width={5} head={8} />
-      <Arrow from={[108, 68]} to={[108, 94]} color={PAL.sky} width={5} head={8} />
+      <Arrow from={[112, 62]} to={[112, 94]} color={PAL.sky} width={5} head={8} />
     </g>
   ),
 

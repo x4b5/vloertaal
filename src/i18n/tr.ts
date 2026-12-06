@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Aynı gibi',
     sayAgain: 'Tekrar söyle',
     hearMine: 'Kendini dinle', // nieuw, nalezen // nagelezen AI 28 nov
+    speakCheckWords: 'Bütün kelimeleri söyledin mi?', // nieuw, nalezen
+    speakCheckColleague: 'İş arkadaşların seni anlar mıydı?', // nieuw, nalezen
     thenNow: 'O zaman ve şimdi', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'İlk denemen: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Birlikte söyle", // nieuw, nalezen // nagelezen AI 28 nov
@@ -376,7 +378,7 @@ const lang: HelpLanguageSource = {
     toetsPartWords: 'Kelimeler', // nieuw, nalezen // nagelezen AI 28 nov
     toetsPartSentences: 'Cümleler', // nieuw, nalezen // nagelezen AI 28 nov
     toetsListenAsk: 'Dinle. Ne anlama geliyor?', // nieuw, nalezen // nagelezen AI 28 nov
-    toetsNotSure: 'Bilmiyor musun? «Bilmiyorum» seçeneğine dokun. Sorun değil.', // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNotSure: 'Bilmiyor musun? “Bilmiyorum” seçeneğine dokun. Sorun değil.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMicKeep: 'Kaydın sadece bu telefonda kalır. Sonra kendini tekrar dinleyebilirsin.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsStartDone: 'İyi bir başlangıç! Bunları zaten biliyorsun.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsEndDone: 'Aferin! Şimdi neler bildiğine bak.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -485,7 +487,7 @@ const lang: HelpLanguageSource = {
     keptNofM: '2 hafta veya daha önceki kelimeler: {m} kelimeden {n} tanesini hâlâ biliyordun.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Fiil 2. sıradadır.', // nieuw, nalezen // nagelezen AI 28 nov
     pastRule: 'Bitti: heb ya da ben 2. yerde, fiil sonda.', // nieuw, nalezen
-    pastRuleBen: 'Ben: gitmek, gelmek ve başlamak (gaan, komen, beginnen) ile, ve başka bir yere gidince.', // nieuw, nalezen
+    pastRuleBen: '“ben” şunlarla kullanılır: gitmek, gelmek ve başlamak (gaan, komen, beginnen), bir de başka bir yere gidince.', // nieuw, nalezen
     playPoints: 'Puan', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Tüm puanların', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ortam', // nieuw, nalezen // nagelezen AI 28 nov
@@ -525,7 +527,7 @@ const lang: HelpLanguageSource = {
     geluktAsk: 'Bunu işte söyledin mi?', // nieuw, nalezen // nagelezen AI 28 nov
     geluktYes: 'Evet, oldu', // nieuw, nalezen // nagelezen AI 28 nov
     geluktNotYet: 'Henüz değil', // nieuw, nalezen // nagelezen AI 28 nov
-    geluktDoneN: 'Aferin! İşte şimdiye kadar {n} cümle başardın.', // nieuw, nalezen // nagelezen AI 28 nov
+    geluktDoneN: 'Aferin! İşte şimdiye kadar {n} cümleyi başarıyla kullandın.', // nieuw, nalezen // nagelezen AI 28 nov
     geluktDoneOne: 'Aferin! İşteki ilk cümlen başarılı oldu.', // nieuw, nalezen // nagelezen AI 28 nov
     geluktWhere: 'Onları Ayarlar’da bulursun.', // nieuw, nalezen // nagelezen AI 28 nov
     geluktTitle: 'İşte başarılı', // nieuw, nalezen // nagelezen AI 28 nov
@@ -571,6 +573,11 @@ const lang: HelpLanguageSource = {
     cueBack: 'arkada', // nieuw, nalezen
     cueShort: 'kısa', // nieuw, nalezen
     cueLong: 'uzun', // nieuw, nalezen
+    // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
+    readEasyTitle: "Kendi dilinde kolay okuyor musun?", // nieuw, nalezen
+    readEasyHint: "Değilse, kendi dilinde daha çok şey duyarsın.", // nieuw, nalezen
+    readEasyYes: "Evet, kolay okuyorum", // nieuw, nalezen
+    readEasyNo: "Hayır, bana oku", // nieuw, nalezen
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -918,6 +925,88 @@ const lang: HelpLanguageSource = {
     's.orderpick.3': "Dondurucu odada termal kıyafet giyiyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.q': "Biraz reach truck’ı kullanabilir misin?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Hayır, buna iznim yok. Bunun için eğitimim yok.", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Basis" (u.basis, 5 December 2026).
+    'u.basis': "Temel bilgiler", // nieuw, nalezen
+    'l.pronouns': "ben, sen, biz, onlar", // nieuw, nalezen
+    'w.ik': "ben", // nieuw, nalezen
+    'w.jij': "sen (ayrıca: je)", // nieuw, nalezen
+    'w.wij': "biz (ayrıca: we)", // nieuw, nalezen
+    'w.ze': "onlar (ayrıca: o, bir kadın)", // nieuw, nalezen
+    's.pronouns.1': "Ben Sara. Sen kimsin?", // nieuw, nalezen
+    's.pronouns.2': "Biz iş arkadaşıyız.", // nieuw, nalezen
+    's.pronouns.3': "Onlar bana yardım ediyor.", // nieuw, nalezen
+    'c.pronouns.q': "Onlar yeni mi?", // nieuw, nalezen
+    'c.pronouns.a': "Evet. Biz onlara yardım ediyoruz.", // nieuw, nalezen
+    'l.haveandbe': "Ben …im, benim … var", // nieuw, nalezen
+    'w.ikben': "ben …im (zijn: olmak)", // nieuw, nalezen
+    'w.ikheb': "benim … var (hebben: sahip olmak)", // nieuw, nalezen
+    'w.niet': "değil, -me/-ma", // nieuw, nalezen
+    'w.geen': "hiç … yok (bir şeyden önce: geen tijd = hiç vaktim yok)", // nieuw, nalezen
+    's.haveandbe.1': "Vaktim yok.", // nieuw, nalezen
+    's.haveandbe.2': "Ben şef değilim.", // nieuw, nalezen
+    's.haveandbe.3': "Yeniyim. Henüz buddy’m yok.", // nieuw, nalezen
+    'c.haveandbe.q': "Biraz vaktin var mı?", // nieuw, nalezen
+    'c.haveandbe.a': "Hayır, kusura bakma. Şimdi olmaz.", // nieuw, nalezen
+    'l.onetofour': "Birden dörde", // nieuw, nalezen
+    'w.een': "bir (1)", // nieuw, nalezen
+    'w.twee': "iki (2)", // nieuw, nalezen
+    'w.drie': "üç (3)", // nieuw, nalezen
+    'w.vier': "dört (4)", // nieuw, nalezen
+    's.onetofour.1': "İki iş arkadaşım var.", // nieuw, nalezen
+    's.onetofour.2': "Bir şefimiz var.", // nieuw, nalezen
+    's.onetofour.3': "Bir, iki, üç, dört: doğru.", // nieuw, nalezen
+    'c.onetofour.q': "Üç kişi misiniz?", // nieuw, nalezen
+    'c.onetofour.a': "Hayır, dört kişiyiz.", // nieuw, nalezen
+    'l.mustcan': "Zorundayım, yapabilirim", // nieuw, nalezen
+    'w.ikmoet': "zorundayım, -meliyim (moeten)", // nieuw, nalezen
+    'w.ikkan': "yapabilirim (kunnen)", // nieuw, nalezen
+    'w.ikwil': "istiyorum (willen)", // nieuw, nalezen
+    'w.ikmag': "izinliyim, -ebilirim (mogen)", // nieuw, nalezen
+    's.mustcan.1': "Tuvalete gitmem lazım.", // nieuw, nalezen
+    's.mustcan.2': "Onu bulamıyorum.", // nieuw, nalezen
+    's.mustcan.3': "Yardım etmek istiyorum. Olur mu?", // nieuw, nalezen
+    'c.mustcan.q': "Bana yardım edebilir misin?", // nieuw, nalezen
+    'c.mustcan.a': "Evet, olur. Ne yapmam gerekiyor?", // nieuw, nalezen
+    'l.fivetoeight': "Beşten sekize", // nieuw, nalezen
+    'w.vijf': "beş (5)", // nieuw, nalezen
+    'w.zes': "altı (6)", // nieuw, nalezen
+    'w.zeven': "yedi (7)", // nieuw, nalezen
+    'w.acht': "sekiz (8)", // nieuw, nalezen
+    's.fivetoeight.1': "Saat yedide başlıyorum.", // nieuw, nalezen
+    's.fivetoeight.2': "Altı artı iki sekiz eder.", // nieuw, nalezen
+    's.fivetoeight.3': "Beş kez daha.", // nieuw, nalezen
+    'c.fivetoeight.q': "Bugün kaç iş arkadaşı var?", // nieuw, nalezen
+    'c.fivetoeight.a': "Sekiz: yedi iş arkadaşı ve ben.", // nieuw, nalezen
+    'l.ninetotwelve': "Dokuzdan on ikiye", // nieuw, nalezen
+    'w.negen': "dokuz (9)", // nieuw, nalezen
+    'w.tien': "on (10)", // nieuw, nalezen
+    'w.elf': "on bir (11)", // nieuw, nalezen
+    'w.twaalf': "on iki (12)", // nieuw, nalezen
+    's.ninetotwelve.1': "Saat on ikide buradayım.", // nieuw, nalezen
+    's.ninetotwelve.2': "On bir mi, on iki mi? Bir kez daha lütfen.", // nieuw, nalezen
+    's.ninetotwelve.3': "On kişiyiz.", // nieuw, nalezen
+    'c.ninetotwelve.q': "Saat onda mı başlıyorsun?", // nieuw, nalezen
+    'c.ninetotwelve.a': "Hayır, saat dokuzda.", // nieuw, nalezen
+    'l.fourteen': "On dörtten on sekize", // nieuw, nalezen
+    'w.veertien': "on dört (14)", // nieuw, nalezen
+    'w.vijftien': "on beş (15)", // nieuw, nalezen
+    'w.zestien': "on altı (16)", // nieuw, nalezen
+    'w.achttien': "on sekiz (18)", // nieuw, nalezen
+    's.fourteen.1': "On beş saat çalışıyorum.", // nieuw, nalezen
+    's.fourteen.2': "Hayır, on altı değil: on dört.", // nieuw, nalezen
+    's.fourteen.3': "On altı iş arkadaşıyız.", // nieuw, nalezen
+    'c.fourteen.q': "Kaç yaşındasın?", // nieuw, nalezen
+    'c.fourteen.a': "On sekiz yaşındayım.", // nieuw, nalezen
+    'l.twenty': "Yirmi, çok, daha fazla", // nieuw, nalezen
+    'w.negentien': "on dokuz (19)", // nieuw, nalezen
+    'w.twintig': "yirmi (20)", // nieuw, nalezen
+    'w.veel': "çok", // nieuw, nalezen
+    'w.meerdan': "daha fazla, -den fazla", // nieuw, nalezen
+    's.twenty.1': "Yirmi, ondan fazladır.", // nieuw, nalezen
+    's.twenty.2': "Çok sorum var.", // nieuw, nalezen
+    's.twenty.3': "On dokuz yaşındayım, yirmi değil.", // nieuw, nalezen
+    'c.twenty.q': "Çok iş var mı?", // nieuw, nalezen
+    'c.twenty.a': "Evet, çok. Ama zor değil.", // nieuw, nalezen
   },
 };
 

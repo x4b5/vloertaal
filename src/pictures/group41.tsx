@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, type Pt } from './kit';
-import { Boot as SafetyBoot, HardHat } from './gear';
+import { Pose } from './poses';
+import { ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { HardHat } from './gear';
 
 /**
  * Word pictures, group 41 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -26,10 +27,6 @@ import { Boot as SafetyBoot, HardHat } from './gear';
  *    "vallen" and no ice as "glad").
  */
 
-/** A limb or bar from a to b with round ends. */
-const cap = (a: Pt, b: Pt, w: number, fill: string) => (
-  <path d={`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`} stroke={fill} strokeWidth={w} strokeLinecap="round" />
-);
 
 /** A piece of brick wall: `rows` courses of `rh` high, the joints in the shade colour. */
 function Bricks({ x, y, w, rows, rh = 10, bw = 16 }: { x: number; y: number; w: number; rows: number; rh?: number; bw?: number }) {
@@ -73,14 +70,6 @@ function Tape({ x0, x1, y, h = 12 }: { x0: number; x1: number; y: number; h?: nu
   );
 }
 
-/** A safety boot on a walking leg: ankle at (x, y), toe to the right (the kit's Boot, small). */
-function LegBoot({ x, y, rotate = 0 }: { x: number; y: number; rotate?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rotate})`}>
-      <SafetyBoot x={-14} y={-19.6} s={0.4} />
-    </g>
-  );
-}
 
 export default {
   // "de rolmaat": the tape measure — a square yellow case, the tape pulled out to the right with
@@ -306,30 +295,25 @@ export default {
     </g>
   ),
 
-  // "struikelen": to trip over something — a walking leg: the boot catches on a plank lying on
-  // the ground, with lines at the bump and a warning mark. On the intro card the front leg swings
-  // forward from behind and catches on the plank; then the lines and the mark show.
+  // "struikelen": to trip over something — Bram, walking, catches his front foot on a cable lying across
+  // the floor and pitches forward, arms out; lines at the foot and a warning mark. On the intro card he
+  // tips forward over the cable from upright; then the lines and the mark show.
   // On the intro card it plays once and slowly (it happens once: one trip).
   'w.struikelen': () => (
     <g>
-      <Ground cx={58} cy={107} rx={50} ry={4} />
-      {/* The back leg, still on the ground */}
-      {cap([30, 14], [24, 82], 15, '#3d5a80')}
-      <LegBoot x={22} y={86} />
-      {/* The plank it catches on */}
-      <g transform="rotate(-7 92 96)">
-        <rect x="76" y="92" width="34" height="12" rx="2" fill={PAL.card} />
-        <rect x="76" y="100" width="34" height="4" rx="2" fill={PAL.cardShade} />
-      </g>
-      {/* The front leg: swinging forward, the toe hits the plank */}
-      <Move kind="turn" turn={30} at={[36, 14]} once>
-        {cap([36, 14], [48, 48], 15, PAL.blue)}
-        {cap([48, 48], [54, 76], 14, PAL.blue)}
-        <LegBoot x={54} y={78} rotate={14} />
+      <Ground cx={58} cy={106} rx={48} ry={4} />
+      {/* The cable on the floor */}
+      <path d="M6 104Q30 98 52 103Q64 106 70 100Q76 94 84 102Q96 108 114 102" fill="none" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
+      <path d="M6 104Q30 98 52 103Q64 106 70 100Q76 94 84 102Q96 108 114 102" fill="none" stroke={PAL.orange} strokeWidth="1.6" strokeLinecap="round" />
+      <Move kind="turn" turn={-30} at={[72, 100]} once>
+        <Pose who="bram" x={52} y={66} s={0.94} lean={48} expr="disappointed" gaze={[1, 0.4]}
+          near={[[14, 18], [21, 36]]} far={[[-12, 14], [-28, 20]]} farFoot={-30}
+          nearArm={[[36, -10], [46, 0]]} farArm={[[30, -20], [44, -18]]}
+        />
       </Move>
       <Move kind="show">
-        <Motion x={84} y={84} dir={-60} spread={80} n={3} len={9} gap={6} color={PAL.orange} width={3.6} />
-        <ExclaimMark x={100} y={40} size={30} />
+        <Motion x={74} y={94} dir={-60} spread={80} n={3} len={7} gap={5} color={PAL.orange} width={3.2} />
+        <ExclaimMark x={100} y={30} size={28} />
       </Move>
     </g>
   ),
