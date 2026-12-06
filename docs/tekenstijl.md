@@ -199,6 +199,12 @@ splash and the app icons.
 - **Faces**: small eyes under an upper lid crease, one nose line, calm closed mouths; pleased lifts
   the cheeks and shows the folds from nose to mouth (no blush). The nine feelings (`emotion`) are
   drawn from the same places.
+  - **The eyes** (owner's choice of variant D, 6 December 2026: "pupils alone look absent and
+    distant"): a little warm eye white, a coloured iris with a fine dark rim, a dark pupil and a
+    small white catch-light. Bram and Henk have blue-grey irises, Amina and Jada brown ones. The eye
+    keeps its small size, so the faces stay calm and adult.
+  - **The mouth** sits about a third of the way from the nose to the chin, also in the enlarged
+    (`bold`) faces of the word pictures (6 December 2026).
 - **The shapes**: one face (`facePath`: straight cheeks, a jaw corner, a narrow chin) and one pair
   of shoulders (`BUST` in the kit) for all four. The neck base is at (60, 96) of the 120 × 140
   character box, the eyes at y 60, the chin at y 86, as before: a hat, a hand or a bubble placed at a

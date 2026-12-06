@@ -9,8 +9,8 @@
  *    the mouth sits lower, under the moustache.
  *  - Jada: a fine lash line, her right brow a touch higher.
  *
- * Eyes are small solid ovals under a lid crease in the skin's shade (no white discs, no
- * catch-lights), the nose one shade line, and every calm mouth stays closed. Expressions are
+ * Eyes are small, under a lid crease in the skin's shade: since 6 December 2026 (the owner's choice,
+ * variant D) a little eye white, a coloured iris, a dark pupil and a small catch-light; the nose one shade line, and every calm mouth stays closed. Expressions are
  * subtle: thinking lifts one brow and looks aside; pleased narrows the eyes, lifts the cheeks and
  * shows the folds from nose to mouth (no blush); disappointed lifts the inner brows and turns the
  * mouth down; joy opens the smile. While talking the mouth only opens a little (TALK_SEQUENCE in
@@ -69,8 +69,8 @@ const R = 67.8;
 const Y = 60.4;
 const EX = 1.46;
 const EY = 1.57;
-/** Proefblad 6 December 2026: 'dot' (the old solid eye), 'glint', 'iris', 'iris-white'. */
-export const EYE_STYLE: 'dot' | 'glint' | 'iris' | 'iris-white' = 'dot';
+/** The eye style. The owner chose 'iris-white' (variant D) from the sample sheet of 6 December 2026; the others stay for comparison sheets. */
+export const EYE_STYLE: 'dot' | 'glint' | 'iris' | 'iris-white' = 'iris-white';
 
 /**
  * One open eye: a dark pupil in a coloured iris with a small catch-light, so the eye looks at
