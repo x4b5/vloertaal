@@ -121,13 +121,17 @@ const ln = (d: string, stroke: string, w: number, opacity?: number) => (
  * old, narrower body had them, so the arms came out of the middle of the vest (the owner: "het hesje
  * zit vreemd").
  */
-const RIG_WIDTH = 0.84;
+/** Sample sheet 6 December 2026: 'A' (wide, arms beside), 'B' (narrower), 'C' (narrower, the flanks cut so the arms hang over them). */
+const RIG_VARIANT = 'C' as 'A' | 'B' | 'C';
+const RIG_WIDTH = RIG_VARIANT === 'A' ? 0.84 : 0.76;
 /**
  * 6 December 2026 (the owner: "het lichaam klopt niet altijd"): the body a little wider again (0.76 ->
  * 0.84) and the shoulder joints up into the shoulder caps (y 108.5 -> 104.5), so an arm hangs from
  * the shoulder instead of growing out of the side of the chest.
  */
-const RIG_SHOULDERS: [[number, number], [number, number]] = [[60 - 32, 104.5], [60 + 32, 104.5]];
+const RIG_JX = RIG_VARIANT === 'A' ? 32 : RIG_VARIANT === 'B' ? 28 : 26;
+const RIG_SHOULDERS: [[number, number], [number, number]] = [[60 - RIG_JX, 104], [60 + RIG_JX, 104]];
+const ARM_W = RIG_VARIANT === 'A' ? 1 : 0.86;
 
 const LOOKS: Record<CharacterId, Look> = {
   bram: {
@@ -554,11 +558,11 @@ function Arm({ pose, who, side }: { pose: ArmPose; who: CharacterId; side: 'l' |
     <g className={`ch-arm ch-arm-${side} ${pose.act ? `ch-act-${pose.act}` : ''}`} style={at(sx, sy)}>
       <g className="ch-j" style={rot(pose.a, sx, sy)}>
         {/* A thin darker rim round the upper arm, so it reads apart from the clothes behind it */}
-        {bare && <path d={limb([sx, sy], [ex + 1, sy], 10.6, 9)} fill={look.skin} stroke={look.shade} strokeWidth="1.1" paintOrder="stroke" />}
-        <path d={limb([sx, sy], [bare ? sx + U * 0.55 : ex + 1, sy], 12.4, bare ? 11 : 10)} fill={sleeve} stroke={cuff} strokeWidth="1.3" paintOrder="stroke" />
+        {bare && <path d={limb([sx, sy], [ex + 1, sy], 10.6 * ARM_W, 9 * ARM_W)} fill={look.skin} stroke={look.shade} strokeWidth="1.1" paintOrder="stroke" />}
+        <path d={limb([sx, sy], [bare ? sx + U * 0.55 : ex + 1, sy], 12.4 * ARM_W, (bare ? 11 : 10) * ARM_W)} fill={sleeve} stroke={cuff} strokeWidth="1.3" paintOrder="stroke" />
         <g className={`ch-fore ${pose.beat ? 'ch-beat' : ''}`} style={at(ex, sy)}>
           <g className="ch-j" style={rot(pose.e - pose.a, ex, sy)}>
-            <path d={limb([ex, sy], [wx - 1, sy], bare ? 9.2 : 10, bare ? 7.6 : 8.6)} fill={fore} />
+            <path d={limb([ex, sy], [wx - 1, sy], (bare ? 9.2 : 10) * ARM_W, (bare ? 7.6 : 8.6) * ARM_W)} fill={fore} />
             {!bare && <path d={limb([wx - 4.4, sy], [wx - 1, sy], 8.8, 8.6)} fill={cuff} />}
             <g className="ch-j" style={rot(pose.w - pose.e, wx, sy)}>
               <g className="ch-hand" style={at(wx, sy)}>
@@ -743,7 +747,19 @@ export function Character({ who, mood = 'idle', talking: talkingProp, size = 120
                 {arms.filter((_, i) => (i === 0 ? pose.l : pose.r).back)}
                 {/* The bust's broad clothes, a quarter narrower: the rig's arms hang from its shoulders
                     (RIG_SHOULDERS) and still fit the 120-wide box when they point or wave. */}
-                <g transform={`translate(60 0) scale(${RIG_WIDTH} 1) translate(-60 0)`}>{BUST_TORSO[who](torsoClip)}</g>
+                <g transform={`translate(60 0) scale(${RIG_WIDTH} 1) translate(-60 0)`}>
+                  {RIG_VARIANT === 'C' ? (
+                    <>
+                      {/* The flanks: the bust's rounded sides would read as arms glued to the body,
+                          so they are cut to a chest that narrows a little to the waist; the rig's
+                          own arms hang over them. */}
+                      <clipPath id={`${torsoClip}-flank`}>
+                        <path d="M0 0H120V97Q104 99 101.5 106L97 136H23L18.5 106Q16 99 0 97Z" />
+                      </clipPath>
+                      <g clipPath={`url(#${torsoClip}-flank)`}>{BUST_TORSO[who](torsoClip)}</g>
+                    </>
+                  ) : BUST_TORSO[who](torsoClip)}
+                </g>
               </>
             )}
             <g className="ch-j" style={rot(pose.tilt + pose.lean, 60, 94)}>
