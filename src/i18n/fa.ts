@@ -673,9 +673,9 @@ const lang: HelpLanguageSource = {
 
     // Sentences
     's.hello.1': 'سلام، من تازه‌واردم.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    's.hello.2': 'صبح بخیر، من علی هستم.',
+    's.hello.2': 'صبح بخیر، من Amina هستم.',
     's.hello.3': 'ممنون، تا فردا!',
-    's.people.1': 'اسم من سارا است.',
+    's.people.1': 'اسم من Henk است.',
     's.people.2': 'رئیس کیست؟',
     's.people.3': 'من همکار جدید هستم.',
     's.understand.1': 'می‌شود آن را تکرار کنید؟',
@@ -929,7 +929,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "تو (همچنین: je)", // nieuw, nalezen
     'w.wij': "ما (همچنین: we)", // nieuw, nalezen
     'w.ze': "آن‌ها (همچنین: او، یک زن)", // nieuw, nalezen
-    's.pronouns.1': "من سارا هستم. تو کی هستی؟", // nieuw, nalezen
+    's.pronouns.1': "من Jada هستم. تو کی هستی؟", // nieuw, nalezen
     's.pronouns.2': "ما همکاریم.", // nieuw, nalezen
     's.pronouns.3': "آن‌ها به من کمک می‌کنند.", // nieuw, nalezen
     'c.pronouns.q': "آن‌ها تازه‌واردند؟", // nieuw, nalezen

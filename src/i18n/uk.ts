@@ -599,7 +599,7 @@ const lang: HelpLanguageSource = {
     'w.nee': 'ні',
     'w.totmorgen': 'до завтра',
     's.hello.1': { m: 'Привіт, я тут новенький.', f: 'Привіт, я тут новенька.', x: 'Привіт, я тут недавно.' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    's.hello.2': 'Доброго ранку, я Алі.',
+    's.hello.2': 'Доброго ранку, я Amina.',
     's.hello.3': 'Дякую, до завтра!',
     'l.people': 'Люди на роботі',
     'w.collega': 'колега',
@@ -608,7 +608,7 @@ const lang: HelpLanguageSource = {
     'w.werk': 'робота',
     'w.naam': 'імʼя',
     'w.nieuw': 'новий',
-    's.people.1': 'Мене звати Сара.',
+    's.people.1': 'Мене звати Henk.',
     's.people.2': 'Хто тут начальник?',
     's.people.3': { m: 'Я новий колега.', f: 'Я нова колега.', x: 'Я нова людина в колективі.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
 
@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "ти (також: je)", // nieuw, nalezen
     'w.wij': "ми (також: we)", // nieuw, nalezen
     'w.ze': "вони (також: вона)", // nieuw, nalezen
-    's.pronouns.1': "Я Сара. А ти хто?", // nieuw, nalezen
+    's.pronouns.1': "Я Jada. А ти хто?", // nieuw, nalezen
     's.pronouns.2': "Ми колеги.", // nieuw, nalezen
     's.pronouns.3': "Вони мені допомагають.", // nieuw, nalezen
     'c.pronouns.q': "Вони нові?", // nieuw, nalezen

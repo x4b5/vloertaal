@@ -297,7 +297,7 @@ const t: CultureTranslation = {
     'w.reden': "sababta", // nieuw, nalezen // nagelezen AI 28 nov
     'w.overmorgen': "saadambe", // nieuw, nalezen // nagelezen AI 28 nov
     'w.inspreken': "fariin cod ah ka tegid", // nieuw, nalezen // nagelezen AI 28 nov
-    's.callin.1': "Haloo, waa Ali.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.callin.1': "Haloo, waa Bram.", // nieuw, nalezen // nagelezen AI 28 nov
     's.callin.2': "Waxaan u malaynayaa inaan soo laaban doono saadambe.", // nieuw, nalezen // nagelezen AI 28 nov
     's.callin.3': "Dib ma ii soo wici kartaa?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callin.q': "Goorma ayaad soo laabanaysaa?", // nieuw, nalezen // nagelezen AI 28 nov

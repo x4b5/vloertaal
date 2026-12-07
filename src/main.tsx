@@ -27,6 +27,8 @@ import { setDeviceRate } from './lib/audio';
 import { loadPictures } from './pictures';
 import { loadTips } from './lib/tips';
 import { loadLessonTexts } from './content/lessonTexts';
+import { loadBeTaal } from './content/taalBe';
+import { beTaalOn } from './content/taalBe/live';
 import { ensureUpdates } from './content/updatesLive';
 import '@fontsource-variable/lexend';
 import '@fontsource/big-shoulders-stencil-display/800';
@@ -74,6 +76,9 @@ void loadLessonTexts().catch(() => {});
 // The logbook (src/content/updatesLive.ts, not in the start file): a returning learner's home may
 // show a notice from it ("Er is iets veranderd"), so it loads alongside. A new visitor never sees one.
 const newsBoot = loadProgress().onboarded ? ensureUpdates().catch(() => {}) : null;
+// The Belgian lessons (their own file, src/content/taalBe loadBeTaal): only for a learner in
+// Belgium, whose first screen waits for them (App.tsx beReady).
+const beBoot = loadProgress().country === 'be' && beTaalOn() ? loadBeTaal().catch(() => {}) : null;
 // The stylesheet loads without blocking the splash (vite.config.ts): React waits for it. Its link
 // notes a failure itself (data-failed), as it may come before this script runs.
 const appCss = document.querySelector<HTMLLinkElement>('link[data-app-css]');
@@ -122,7 +127,7 @@ if (import.meta.env.DEV && params.get('shot')) {
   if (params.get('lang') === 'nl') setDeviceRate('regels');
   const shotLang: UiCode | undefined = params.get('lang') === 'nl' ? 'nl' : LANG_CODES.find((c) => c === params.get('lang'));
   // The region Zuid-Limburg's file and texts too (development only: its shots, &region=zl).
-  void Promise.all([import('./dev/ShotHarness'), loadPictures(), loadTips(), loadLessonTexts(), ensureLanguage(shotLang), ensureRegion('zl'), ensureRegionTexts(shotLang)]).then(([{ ShotHarness }]) =>
+  void Promise.all([import('./dev/ShotHarness'), loadPictures(), loadTips(), loadLessonTexts(), loadBeTaal(), ensureLanguage(shotLang), ensureRegion('zl'), ensureRegionTexts(shotLang)]).then(([{ ShotHarness }]) =>
     render(<ShotHarness shot={params.get('shot')!} lang={params.get('lang')} word={params.get('word')} />));
 } else {
   // The saved help language's texts first (index.html's static splash stays up meanwhile), so the
@@ -133,7 +138,7 @@ if (import.meta.env.DEV && params.get('shot')) {
   const screensBoot = Promise.race([startScreens(), new Promise<void>((done) => window.setTimeout(done, 2500))]);
   // The help language's file, the region and the pictures wait at most 8 s (a connection that hangs):
   // then App draws its own splash, which offers "Try again" and goes on when the file comes.
-  const filesBoot = Promise.race([Promise.all([langBoot, workBoot, regionBoot, loadProgress().onboarded ? picsBoot : null, newsBoot]), new Promise<void>((done) => window.setTimeout(done, 8000))]);
+  const filesBoot = Promise.race([Promise.all([langBoot, workBoot, regionBoot, loadProgress().onboarded ? picsBoot : null, newsBoot, beBoot]), new Promise<void>((done) => window.setTimeout(done, 8000))]);
   // (With the note for when saving the progress fails: src/components/SaveFailedNote.tsx.)
   void Promise.all([cssBoot, filesBoot, screensBoot]).then(([css]) => (css ? render(<><App /><SaveFailedNote /></>) : cssFailed())).catch(bootFailed);
 }
@@ -144,7 +149,7 @@ if (import.meta.env.PROD && 'serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
     // Units saved for offline use get the app files of this version (src/lib/offline.ts).
     // (After the help language's file is here: it is part of the app saved with them.)
-    void Promise.all([langBoot, workBoot, regionBoot, picsBoot]).then(() => window.setTimeout(() => { refreshOfflineShell(); }, 3000));
+    void Promise.all([langBoot, workBoot, regionBoot, picsBoot, beBoot]).then(() => window.setTimeout(() => { refreshOfflineShell(); }, 3000));
     // The help language's file may have loaded before the service worker ran: let it keep a copy.
     navigator.serviceWorker.ready.then(() => window.setTimeout(warmLanguageCache, 1500)).catch(() => {});
     // The emergency phrases of the language course, for offline (not in the work-rules track).

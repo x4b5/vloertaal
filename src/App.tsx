@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { findLesson, playLesson, taalCourseUnits } from './content/curriculum';
 import { ensureLanguage, ensureWorkSectors, getHelpLanguage, isLanguageLoaded, isWorkSectorsLoaded, langTag } from './i18n';
 import { setRulesCountry } from './content/rulesCourse';
@@ -6,6 +6,9 @@ import { Splash } from './components/Splash';
 import { loadPictures, usePicturesLoaded } from './pictures';
 import { loadTips, useTipsLoaded } from './lib/tips';
 import { loadLessonTexts, useLessonTextsLoaded } from './content/lessonTexts';
+import { beTaalLoaded, loadBeTaal, onBeTaal } from './content/taalBe';
+import { isTaalBeId } from './content/taalBe/ids';
+import { beTaalOn } from './content/taalBe/live';
 import { workNeedFor } from './lib/workNeed';
 import { warmLanguageCache } from './lib/offline';
 import type { UiCode } from './i18n/types';
@@ -581,6 +584,18 @@ export default function App() {
     setLangFailed(false);
     loadLessonTexts().catch((e: unknown) => { void recoverFromLoadError(e).then((reloading) => { if (!reloading) setLangFailed(true); }); });
   }, [textsReady, langTry]);
+  // The Belgian lessons (their own file, src/content/taalBe loadBeTaal): only for a learner in
+  // Belgium (or with cards of the Belgian course from before a move), and every screen after the
+  // first-run pages waits for them, so the Belgian course never shows as the Dutch one meanwhile.
+  // main.tsx starts them for a returning learner in Belgium.
+  const beHere = useSyncExternalStore(onBeTaal, beTaalLoaded, beTaalLoaded);
+  const beWanted = progress.onboarded && ((progress.country === 'be' && beTaalOn()) || Object.keys(progress.cards ?? {}).some(isTaalBeId));
+  const beReady = beHere || !beWanted;
+  useEffect(() => {
+    if (beReady) return;
+    setLangFailed(false);
+    loadBeTaal().catch((e: unknown) => { void recoverFromLoadError(e).then((reloading) => { if (!reloading) setLangFailed(true); }); });
+  }, [beReady, langTry]);
   // The work translations of the sectors' own units (a file per sector in the build,
   // scripts/workSectors.ts): the home waits for the learner's own sector and the sectors of the
   // lessons they finished (loaded with the first screen, src/main.tsx), a lesson, a list or a
@@ -611,7 +626,7 @@ export default function App() {
   // "Try again" too (a reload), and still goes on by itself if the file comes after all.
   // Only a button: no reload when the connection comes back (that is for a file that failed), and
   // nothing left behind once the file is here.
-  const waiting = !langReady || !textsReady || (progress.onboarded && (!picsReady || !tipsReady)) || !workReady;
+  const waiting = !langReady || !textsReady || (progress.onboarded && (!picsReady || !tipsReady)) || !workReady || !beReady;
   const [stalled, setStalled] = useState(false);
   useEffect(() => {
     if (!waiting || langFailed) return;
@@ -860,7 +875,7 @@ export default function App() {
     const leave = () => { history.replaceState({ view: HOME, depth: 0 } satisfies Entry, '', location.pathname + location.search); setCoachDirect(false); setView(HOME); };
     return <Coaches onBack={leave} lang={langReady && progress.onboarded ? lang : undefined} />;
   }
-  if ((!langReady || !textsReady || (progress.onboarded && (!picsReady || !tipsReady)) || !introDone) && view.name !== 'admin') return <Splash failed={langFailed || stalled} onRetry={() => location.reload()} lang={progress.helpLang} />;
+  if ((!langReady || !textsReady || (progress.onboarded && (!picsReady || !tipsReady || !beReady)) || !introDone) && view.name !== 'admin') return <Splash failed={langFailed || stalled} onRetry={() => location.reload()} lang={progress.helpLang} />;
   // The admin page opens lessons too: it waits for the lesson texts (a moment, they load from the start).
   if (view.name === 'admin' && !textsReady) return <Splash failed={langFailed || stalled} onRetry={() => location.reload()} lang={progress.helpLang} />;
   if (view.name === 'admin') {

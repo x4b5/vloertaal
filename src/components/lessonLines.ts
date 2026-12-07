@@ -7,7 +7,7 @@ import { isWord } from '../lib/speaking';
 import { learnerCharacter, learnerVoice, voiceFor, type VoiceRef } from '../lib/voices';
 import { hasPicture } from '../lib/wordPicture';
 import { pictureCast } from '../pictures';
-import { CAST, castFor, sentenceCast, colleaguesOf, snapColleague, tipCast, wordCast, type CharacterId } from './Characters';
+import { CAST, castFor, colleaguesOf, sentenceCast, snapColleague, tipCast, wordCast, type CharacterId } from './Characters';
 import { findKlank } from '../content/klankMond';
 import { klankVoice, soundText } from './KlankCard';
 

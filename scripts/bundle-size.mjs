@@ -128,11 +128,22 @@ import { gzipSync } from 'node:zlib';
  * inventory (src/content/taalBe/inventory.ts, `why`: what changes in Belgium, for the authors) were
  * in the start file of every learner, though the app never reads them: the build now leaves them
  * out (scripts/beInventoryLean.ts). Start file 267.1 -> 258.2 kB, start 392.1 -> 383.2 kB.
+ * 6 December 2026 (the owner's choice, before the four remaining sector rounds): the start was at
+ * 399.1 kB, 0.9 kB under its limit. The Belgian lessons and tips (src/content/taalBe/units, about
+ * 24 kB gz), which only a learner in Belgium plays, are now a file of their own, loaded only for
+ * such a learner (src/content/taalBe loadBeTaal, tests/beTaalApart.test.ts): start file 271.0 ->
+ * 248.0 kB, start 399.1 -> 376.2 kB. The plain pages' look is one shared file (src/lib/plainPage.ts
+ * SITE_CSS) instead of a copy in each page: tip pages 14296.8 -> 10158.0 kB (about 1 kB less per
+ * page), dist 6782.8 -> 6620.5 kB.
+ * dist 7000 -> 7600 (the same day, the owner's choice): the four remaining sector rounds (Buiten
+ * werken; Zorg, kinderen en dieren; Service en veiligheid; Winkel, horeca en recreatie: 12 topics in
+ * 14 help languages, with their pictures) add about 150 kB of dist each. Raised once for the four
+ * of them; a phone loads one help language, never all of dist.
  */
 export const LIMITS = {
   'start file': 280,
   start: 400,
-  dist: 7000,
+  dist: 7600,
   // 10 November 2026: 76 tips in 15 languages (1140 pages and 15 lists) at 3872 kB, about 3.4 kB a page.
   // 14 November 2026: 93 tips in 15 languages at 4746 kB; later that day 97 tips at 4900 kB.
   // 14 November 2026: room for the basis units at four lessons (see above).

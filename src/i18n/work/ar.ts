@@ -297,7 +297,7 @@ const t: CultureTranslation = {
     'w.reden': 'السبب',
     'w.overmorgen': 'بعد غد',
     'w.inspreken': 'يترك رسالة صوتية',
-    's.callin.1': 'مرحباً، أنا علي.',
+    's.callin.1': 'مرحباً، أنا Bram.',
     's.callin.2': 'أظن أنني سأعود بعد غد.',
     's.callin.3': 'هل تستطيع أن تعاود الاتصال بي؟',
     'c.callin.q': { m: 'متى ستعود؟', f: 'متى ستعودين؟' },

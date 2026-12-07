@@ -673,9 +673,9 @@ const lang: HelpLanguageSource = {
 
     // Sentences
     's.hello.1': { m: 'Здравей, нов съм.', f: 'Здравей, нова съм.', x: 'Здравей, аз съм нов човек тук.' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    's.hello.2': 'Добро утро, аз съм Али.',
+    's.hello.2': 'Добро утро, аз съм Amina.',
     's.hello.3': 'Благодаря, до утре!',
-    's.people.1': 'Казвам се Сара.',
+    's.people.1': 'Казвам се Henk.',
     's.people.2': 'Кой е шефът?',
     's.people.3': { m: 'Аз съм нов колега.', f: 'Аз съм нова колежка.', x: 'Аз съм нов човек в екипа.' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     's.understand.1': 'Може ли да повторите?',
@@ -929,7 +929,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "ти (също: je)", // nieuw, nalezen
     'w.wij': "ние (също: we)", // nieuw, nalezen
     'w.ze': "те (също: тя)", // nieuw, nalezen
-    's.pronouns.1': "Аз съм Сара. Ти кой си?", // nieuw, nalezen
+    's.pronouns.1': "Аз съм Jada. Ти кой си?", // nieuw, nalezen
     's.pronouns.2': "Ние сме колеги.", // nieuw, nalezen
     's.pronouns.3': "Те ми помагат.", // nieuw, nalezen
     'c.pronouns.q': "Нови ли са?", // nieuw, nalezen

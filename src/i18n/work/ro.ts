@@ -297,7 +297,7 @@ const t: CultureTranslation = {
     'w.reden': 'motivul',
     'w.overmorgen': 'poimâine',
     'w.inspreken': 'a lăsa un mesaj vocal',
-    's.callin.1': 'Bună, sunt Ali.',
+    's.callin.1': 'Bună, sunt Bram.',
     's.callin.2': 'Cred că mă întorc poimâine.',
     's.callin.3': 'Mă puteți suna înapoi?',
     'c.callin.q': 'Când te întorci?',

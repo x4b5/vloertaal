@@ -6,10 +6,12 @@ test('a first start, to lesson 1.1 finished', async ({ page }) => {
   test.setTimeout(90_000);
   await page.goto('/');
   // The first page is the list of languages (on this Dutch test phone with "Ik spreek al
-  // Nederlands" on top); then the sector, the country, and the page "use this one phone" with
+  // Nederlands" on top); then "Lees je makkelijk in je eigen taal?", the sector, the country, and the page "use this one phone" with
   // its one button.
   // (A page ignores a tap that came in the moment it opened, meant for the page before: tap again.)
   await tapUntilChanged(page, page.locator('.onb-lang-list .lang-btn', { hasText: 'Türkçe' }));
+  // "Lees je makkelijk in je eigen taal?" (a help language only): "Ja", so nothing is read aloud.
+  await tapUntilChanged(page, page.locator('.read-easy-screen .max3-card').first());
   await tapUntilChanged(page, page.locator('.sector-group-row[data-group="none"]'));
   await tapUntilChanged(page, page.locator('.country-screen .max3-card').first());
   await expect(page.locator('.one-phone .one-phone-title')).toBeVisible();

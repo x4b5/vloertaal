@@ -19,6 +19,11 @@ describe('who says a sentence with the speaker\'s own name', () => {
     expect(snapColleague(ali)).toBe('henk');
   });
 
+  it('a colleague who says their own name says the line, even against the pick', () => {
+    expect(sentenceCast({ id: 's.pronouns.1', nl: 'Ik ben Jada. Wie ben jij?' })).toBe('jada');
+    expect(snapColleague({ id: 's.hello.2', nl: 'Goedemorgen, ik ben Amina.' })).toBe('amina');
+  });
+
   it('every other sentence keeps its colleague', () => {
     const plain = { id: 's.pronouns.2', nl: 'Wij zijn collega’s.' };
     expect(sentenceCast(plain)).toBe(castFor(plain.id));
@@ -27,7 +32,8 @@ describe('who says a sentence with the speaker\'s own name', () => {
 
   it('knows every first name a lesson sentence introduces itself with', () => {
     const named = /\b(?:ik ben|ik heet|mijn naam is)\s+([A-Z][a-zë]+)/;
-    const known = /\b(?:ik ben|ik heet|mijn naam is)\s+(Sara|Dewi|Ali|Mark|Jayden)\b/i;
+    // The cast's own names too: those lines are the colleague's own (namedSpeaker).
+    const known = /\b(?:ik ben|ik heet|mijn naam is)\s+(Sara|Dewi|Ali|Mark|Jayden|Bram|Amina|Henk|Jada)\b/i;
     for (const unit of units) for (const lesson of unit.lessons) for (const s of lesson.sentences ?? []) {
       if (named.test(s.nl)) expect(known.test(s.nl), s.nl).toBe(true);
     }

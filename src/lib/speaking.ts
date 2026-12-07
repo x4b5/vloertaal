@@ -158,8 +158,27 @@ export function isWord(item: SpeakItem): item is Word {
   return 'emoji' in item;
 }
 
-/** A recording format this browser can make (Safari: mp4; others: webm/ogg). */
+/** Apple's engine (Safari, and every browser and home-screen app on an iPhone). */
+const appleWebKit = (): boolean => typeof navigator !== 'undefined' && /Apple/.test(navigator.vendor ?? '');
+
+/** Can this browser play a recording of this type back ("Hear yourself")? Unknown: yes. */
+function canPlay(type: string): boolean {
+  try {
+    return typeof document === 'undefined' || document.createElement('audio').canPlayType(type) !== '';
+  } catch {
+    return true;
+  }
+}
+
+/**
+ * A recording format this browser can make and play back: MP4 on Apple's engine, WebM or Ogg
+ * elsewhere. Safari records WebM too since 18.4, and WebM came first here, but an iPhone does not
+ * play a recorded WebM back: "Hear yourself" stayed silent (the owner, 6 December 2026).
+ */
 export function recordMime(): string | undefined {
   if (typeof MediaRecorder === 'undefined' || typeof MediaRecorder.isTypeSupported !== 'function') return undefined;
-  return ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus'].find((t) => MediaRecorder.isTypeSupported(t));
+  const order = appleWebKit()
+    ? ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg;codecs=opus']
+    : ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus'];
+  return order.find((t) => MediaRecorder.isTypeSupported(t) && canPlay(t));
 }

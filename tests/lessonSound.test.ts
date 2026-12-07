@@ -113,7 +113,7 @@ async function lesson(id: string, seed = 7): Promise<Exercise[]> {
 describe('the lines a lesson plays (fetched ahead)', () => {
   it('has each exercise\'s Dutch in the voice it is said with, in the order of the lesson', async () => {
     const { voiceFor } = await import('../src/lib/voices');
-    const { castFor, sentenceCast, wordCast } = await import('../src/components/Characters');
+    const { sentenceCast, wordCast } = await import('../src/components/Characters');
     const exercises = await lesson('l.hello');
     const all = lines.lessonLines(exercises);
     const has = (text: string, voice?: string | null) => all.some((l) => l.text === text.trim() && l.voice === voice);

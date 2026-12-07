@@ -297,7 +297,7 @@ const t: CultureTranslation = {
     'w.reden': 'دلیل',
     'w.overmorgen': 'پس‌فردا',
     'w.inspreken': 'پیام صوتی گذاشتن',
-    's.callin.1': 'سلام، علی هستم.',
+    's.callin.1': 'سلام، Bram هستم.',
     's.callin.2': 'فکر کنم پس‌فردا برمی‌گردم.',
     's.callin.3': 'می‌شود دوباره به من زنگ بزنید؟', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     'c.callin.q': 'کی برمی‌گردی؟',

@@ -674,9 +674,9 @@ const lang: HelpLanguageSource = {
 
     // Sentences
     's.hello.1': { m: 'ሰላም፡ ኣነ ሓድሽ እየ።', f: 'ሰላም፡ ኣነ ሓዳስ እየ።' },
-    's.hello.2': 'ከመይ ሓዲርኩም፡ ኣነ ዓሊ እየ።',
+    's.hello.2': 'ከመይ ሓዲርኩም፡ ኣነ Amina እየ።',
     's.hello.3': 'የቐንየለይ፡ ጽባሕ ክንራኸብ!',
-    's.people.1': 'ስመይ ሳራ እዩ።',
+    's.people.1': 'ስመይ Henk እዩ።',
     's.people.2': 'ሓላፊ መን እዩ?',
     's.people.3': { m: 'ኣነ ሓድሽ ብጻይ ስራሕ እየ።', f: 'ኣነ ሓዳስ ብጸይቲ ስራሕ እየ።' },
     's.understand.1': 'ክትደግምዎ ትኽእሉ ዶ?',
@@ -930,7 +930,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "ንስኻ፡ ንስኺ (ከምኡ ውን: je)", // nieuw, nalezen
     'w.wij': "ንሕና (ከምኡ ውን: we)", // nieuw, nalezen
     'w.ze': "ንሳቶም (ከምኡ ውን: ንሳ)", // nieuw, nalezen
-    's.pronouns.1': "ኣነ ሳራ እየ። ንስኹም መን ኢኹም?", // nieuw, nalezen
+    's.pronouns.1': "ኣነ Jada እየ። ንስኹም መን ኢኹም?", // nieuw, nalezen
     's.pronouns.2': "ንሕና ብጾት ስራሕ ኢና።", // nieuw, nalezen
     's.pronouns.3': "ንሳቶም ይሕግዙኒ።", // nieuw, nalezen
     'c.pronouns.q': "ንሳቶም ሓደስቲ ድዮም?", // nieuw, nalezen

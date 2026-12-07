@@ -17,7 +17,7 @@ import { hasPicture } from '../lib/wordPicture';
 import { pictureCast, WordPicture } from '../pictures';
 import { Bi } from './Bi';
 import { NlPair } from './NlPair';
-import { castFor, sentenceCast, Character, colleaguesOf, MeAvatar, tipCast, type CharacterId } from './Characters';
+import { castFor, Character, colleaguesOf, sentenceCast, MeAvatar, tipCast, type CharacterId } from './Characters';
 import { dropAsk } from '../lib/dropAsk';
 import { HelpSay } from './HelpSay';
 import { SituationText } from './SituationText';

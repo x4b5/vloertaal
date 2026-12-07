@@ -599,7 +599,7 @@ const lang: HelpLanguageSource = {
     'w.nee': 'no',
     'w.totmorgen': 'hasta mañana',
     's.hello.1': { m: 'Hola, soy nuevo.', f: 'Hola, soy nueva.', x: 'Hola, acabo de llegar.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-    's.hello.2': 'Buenos días, soy Ali.',
+    's.hello.2': 'Buenos días, soy Amina.',
     's.hello.3': 'Gracias, ¡hasta mañana!',
     'l.people': 'Personas en el trabajo',
     'w.collega': 'el compañero, la compañera (de trabajo)',
@@ -608,7 +608,7 @@ const lang: HelpLanguageSource = {
     'w.werk': 'el trabajo',
     'w.naam': 'el nombre',
     'w.nieuw': 'nuevo',
-    's.people.1': 'Me llamo Sara.',
+    's.people.1': 'Me llamo Henk.',
     's.people.2': '¿Quién es el jefe?',
     's.people.3': { m: 'Soy un compañero nuevo.', f: 'Soy una compañera nueva.', x: 'Acabo de empezar en el equipo.' }, // x: nieuw, nalezen // nagelezen AI 28 nov
 
@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "tú (también: je)", // nieuw, nalezen
     'w.wij': "nosotros (también: we)", // nieuw, nalezen
     'w.ze': "ellos, ellas (también: ella)", // nieuw, nalezen
-    's.pronouns.1': "Soy Sara. ¿Quién eres tú?", // nieuw, nalezen
+    's.pronouns.1': "Soy Jada. ¿Quién eres tú?", // nieuw, nalezen
     's.pronouns.2': "Somos compañeros de trabajo.", // nieuw, nalezen
     's.pronouns.3': "Ellos me ayudan.", // nieuw, nalezen
     'c.pronouns.q': "¿Son nuevos?", // nieuw, nalezen

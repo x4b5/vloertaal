@@ -39,7 +39,7 @@ import { barParts, nextMisses, nextRun, runStampFor } from '../lib/lessonRun';
 import { clearSave, loadSave, makeSave, restoreSave, writeSave } from '../lib/resume';
 import { learnerCharacter, learnerVoice, voiceFor } from '../lib/voices';
 import { nonLatinHelp, pickInsteadOfTyping, typeAsPick, writingInput } from '../lib/writing';
-import { castFor, sentenceCast, colleaguesOf, snapColleague, tipCast, type CharacterId } from './Characters';
+import { castFor, colleaguesOf, sentenceCast, snapColleague, tipCast, type CharacterId } from './Characters';
 import { Bi, CoachLine, HelpText } from './Bi';
 import { PlayName } from './SpeakButton';
 import { NlPair } from './NlPair';

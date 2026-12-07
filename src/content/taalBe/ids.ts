@@ -40,3 +40,10 @@ export function setSamePicture(beWordId: string, nlWordId: string): void {
 
 /** The picture id for a word: its own, or the Dutch twin's when the Belgian word keeps that drawing. */
 export const pictureIdOf = (id: string): string => samePicture.get(id) ?? id;
+
+/**
+ * The ids of the Belgian units written anew (C), known before their file is here: the help
+ * languages give each its "Mixed review" title (src/i18n/index.ts). tests/beTaalApart.test.ts
+ * checks this list against the files (./files.ts).
+ */
+export const beTaalUnitIds: readonly string[] = ['be.u.society'];

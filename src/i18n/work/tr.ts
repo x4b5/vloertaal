@@ -297,7 +297,7 @@ const t: CultureTranslation = {
     'w.reden': 'sebep',
     'w.overmorgen': 'öbür gün',
     'w.inspreken': 'sesli mesaj bırakmak',
-    's.callin.1': 'Merhaba, ben Ali.',
+    's.callin.1': 'Merhaba, ben Bram.',
     's.callin.2': 'Sanırım öbür gün geri gelirim.',
     's.callin.3': 'Beni geri arayabilir misiniz?',
     'c.callin.q': 'Ne zaman geri geleceksin?',

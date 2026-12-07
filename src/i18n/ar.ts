@@ -673,9 +673,9 @@ const lang: HelpLanguageSource = {
 
     // Sentences
     's.hello.1': { m: 'مرحباً، أنا جديد.', f: 'مرحباً، أنا جديدة.' },
-    's.hello.2': 'صباح الخير، أنا علي.',
+    's.hello.2': 'صباح الخير، أنا Amina.',
     's.hello.3': 'شكراً، أراك غداً!',
-    's.people.1': 'اسمي سارة.',
+    's.people.1': 'اسمي Henk.',
     's.people.2': 'من هو المدير؟',
     's.people.3': { m: 'أنا زميل جديد.', f: 'أنا زميلة جديدة.' },
     's.understand.1': 'هل يمكنك أن تعيد ذلك؟',
@@ -929,7 +929,7 @@ const lang: HelpLanguageSource = {
     'w.jij': "أنتَ، أنتِ (أيضاً: je)", // nieuw, nalezen
     'w.wij': "نحن (أيضاً: we)", // nieuw, nalezen
     'w.ze': "هم، هنّ (أيضاً: هي)", // nieuw, nalezen
-    's.pronouns.1': "أنا سارة. ومن أنت؟", // nieuw, nalezen
+    's.pronouns.1': "أنا Jada. ومن أنت؟", // nieuw, nalezen
     's.pronouns.2': "نحن زملاء.", // nieuw, nalezen
     's.pronouns.3': "هم يساعدونني.", // nieuw, nalezen
     'c.pronouns.q': "هل هم جدد؟", // nieuw, nalezen

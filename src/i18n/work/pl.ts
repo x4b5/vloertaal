@@ -297,7 +297,7 @@ const t: CultureTranslation = {
     'w.reden': 'powód',
     'w.overmorgen': 'pojutrze',
     'w.inspreken': 'nagrać wiadomość głosową',
-    's.callin.1': 'Dzień dobry, mówi Ali.',
+    's.callin.1': 'Dzień dobry, mówi Bram.',
     's.callin.2': 'Myślę, że wrócę pojutrze.',
     's.callin.3': 'Czy może pan/pani do mnie oddzwonić?',
     'c.callin.q': 'Kiedy wrócisz?',

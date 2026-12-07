@@ -3,39 +3,11 @@ import { learnerCountry } from '../country';
 import { isMixLesson, mixLesson } from '../review';
 import type { Dialogue, Lesson, Unit } from '../types';
 import { isTaalBeId, setSamePicture, taalBeId, taalNlId } from './ids';
+
+export { beTaalUnitIds } from './ids';
 import { TAAL_BE_INVENTORY } from './inventory';
 import { beTaalOn } from './live';
 import type { BeLine, BeTaal } from './types';
-import { be as firstday } from './units/firstday';
-import { be as tools } from './units/tools';
-import { be as emergency } from './units/emergency';
-import { be as warehouse } from './units/warehouse';
-import { be as data } from './units/data';
-import { be as time } from './units/time';
-import { be as teamwork } from './units/teamwork';
-import { be as contract } from './units/contract';
-import { be as papers } from './units/papers';
-import { be as pay } from './units/pay';
-import { be as house } from './units/house';
-import { be as sayings } from './units/sayings';
-import { be as social } from './units/social';
-import { be as rights } from './units/rights';
-import { be as leave } from './units/leave';
-import { be as sick } from './units/sick';
-import { be as exploit } from './units/exploit';
-import { be as grow } from './units/grow';
-import { be as health } from './units/health';
-import { be as money } from './units/money';
-import { be as travel } from './units/travel';
-import { be as lost } from './units/lost';
-import { be as shop } from './units/shop';
-import { be as ai } from './units/ai';
-import { be as kas } from './units/kas';
-import { be as stage } from './units/stage';
-import { be as society } from './units/society';
-import { be as online } from './units/online';
-import { be as uitzend } from './units/uitzend';
-import { be as evbike } from './units/evbike';
 
 /**
  * The language track for Belgium (Vlaanderen), docs/taal-belgie.md. Every Dutch unit with a B or C
@@ -46,15 +18,11 @@ import { be as evbike } from './units/evbike';
  * units from BE_TAAL_TODO below.
  */
 
-/** Each Belgian file by the id of its Dutch unit. */
-const BY_NL: Record<string, BeTaal | undefined> = {
-  'u.firstday': firstday, 'u.tools': tools, 'u.emergency': emergency, 'u.warehouse': warehouse, 'u.data': data,
-  'u.time': time, 'u.teamwork': teamwork, 'u.contract': contract, 'u.papers': papers, 'u.pay': pay,
-  'u.house': house, 'u.social': social, 'u.sayings': sayings, 'u.rights': rights, 'u.leave': leave, 'u.sick': sick, 'u.exploit': exploit,
-  'u.grow': grow, 'u.health': health, 'u.money': money, 'u.travel': travel, 'u.lost': lost, 'u.shop': shop,
-  'u.ai': ai, 'u.kas': kas, 'u.stage': stage, 'u.society': society, 'u.online': online,
-  'u.uitzend': uitzend, 'u.evbike': evbike,
-};
+/**
+ * Each Belgian file by the id of its Dutch unit: empty until the Belgian lessons' own file is here
+ * (./files.ts, loaded only for a learner in Belgium: loadBeTaal below).
+ */
+const BY_NL: Record<string, BeTaal | undefined> = {};
 
 /**
  * The Dutch units with a B or C whose Belgian file is not written yet. It gets shorter: remove a
@@ -94,24 +62,77 @@ export const BE_LESSON_TODO: readonly string[] = [
   'l.forms', 'l.dentist',
 ];
 
-/** Every Belgian file written so far. */
-export const beTaalFiles: BeTaal[] = Object.values(BY_NL).filter((b): b is BeTaal => b !== undefined);
+/** Every Belgian file written so far (once ./files.ts is here). */
+export const beTaalFiles: BeTaal[] = [];
 
 /** The Belgian file of a Dutch unit, or undefined (not written yet, or an A unit). */
 export const beTaalOf = (nlUnitId: string): BeTaal | undefined => BY_NL[taalNlId(nlUnitId)];
 
-/** The ids of the Belgian units written anew (C: "be.u.society"). */
-export const beTaalUnitIds: string[] = beTaalFiles.flatMap((b) => (b.unit ? [b.unit.id] : []));
+/** Every Belgian tip written so far (once ./files.ts is here). */
+export const beTaalTips: CultureTip[] = [];
 
-/** Every Belgian tip written so far. */
-export const beTaalTips: CultureTip[] = beTaalFiles.flatMap((b) => b.tips ?? []);
+/* ---- The Belgian lessons' own file ---- */
 
-for (const b of beTaalFiles) for (const [id, line] of Object.entries(b.lines ?? {})) if (line.picture === 'same') setSamePicture(taalBeId(id), id);
+/*
+ * The Belgian lessons and tips (./units, about 24 kB gz) were in the start file of every learner,
+ * while only a learner in Belgium plays them (the owner's choice, 6 December 2026: the start was at
+ * 399 of its 400 kB). They are now a file of their own (./files.ts), loaded like a region's file:
+ * at the start for a learner in Belgium (src/main.tsx), and the app waits for it before a screen
+ * of the course (App.tsx beTaalWanted). Until it is here the Belgian course is off
+ * (taalBeActive), so nothing half-Belgian shows.
+ */
+type Files = typeof import('./files');
+let filesUrl: string | undefined;
+let loading: Promise<void> | undefined;
+const waiting = new Set<() => void>();
+
+/** Is the Belgian lessons' file here? */
+export const beTaalLoaded = (): boolean => filesUrl !== undefined;
+
+/** Puts the Belgian files in place (the app: loadBeTaal; Node and tests: ./filesNode.ts). */
+export function registerBeTaal(m: Files): void {
+  if (filesUrl !== undefined) return;
+  Object.assign(BY_NL, m.BY_NL);
+  beTaalFiles.push(...Object.values(BY_NL).filter((b): b is BeTaal => b !== undefined));
+  beTaalTips.push(...beTaalFiles.flatMap((b) => b.tips ?? []));
+  for (const b of beTaalFiles) for (const [id, line] of Object.entries(b.lines ?? {})) if (line.picture === 'same') setSamePicture(taalBeId(id), id);
+  filesUrl = m.url;
+  waiting.forEach((fn) => fn());
+}
+
+/** Loads the Belgian lessons' file (once; again after a failure). */
+export function loadBeTaal(): Promise<void> {
+  if (filesUrl !== undefined) return Promise.resolve();
+  loading ??= import('./files').then(registerBeTaal, (e: unknown) => {
+    loading = undefined;
+    throw e;
+  });
+  return loading;
+}
+
+/** The file, when loaded on this visit (saved with the app for offline use). */
+export function loadedBeTaalUrl(): string | undefined {
+  return filesUrl && /^https?:/.test(filesUrl) ? filesUrl : undefined;
+}
+
+/** Calls `fn` when the file comes in; returns the unsubscribe (useSyncExternalStore). */
+export function onBeTaal(fn: () => void): () => void {
+  waiting.add(fn);
+  return () => {
+    waiting.delete(fn);
+  };
+}
 
 /* ---- On or off ---- */
 
-/** Does this learner play the Belgian language course: in Belgium, with the switch on? */
-export const taalBeActive = (): boolean => learnerCountry() === 'be' && beTaalOn();
+/**
+ * Does this learner play the Belgian language course: in Belgium, with the switch on, and its file
+ * here (the app waits for it, so a learner in Belgium never sees the Dutch course meanwhile)?
+ */
+export const taalBeActive = (): boolean => learnerCountry() === 'be' && beTaalOn() && beTaalLoaded();
+
+/** Does this learner need the Belgian lessons' file: in Belgium, with the switch on? */
+export const beTaalWanted = (): boolean => learnerCountry() === 'be' && beTaalOn();
 
 /* ---- The course ---- */
 

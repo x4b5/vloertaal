@@ -11,6 +11,10 @@ import { LANG_PAGES } from '../src/lib/langPages';
 import { packText } from '../src/lib/pageTexts';
 import { qrCode } from '../src/lib/qr';
 import { sitemap } from '../src/lib/sitemap';
+import { SITE_CSS } from '../src/lib/plainPage';
+
+/** A page with the shared stylesheet's text added when it links to it. */
+const withSiteCss = (html: string): string => (html.includes(`/${SITE_CSS.fileName}`) ? `${html}\n<style>${SITE_CSS.source}</style>` : html);
 
 /**
  * vloertaal.nl/briefje: the printed note for day 1 (src/lib/briefjePage.ts), one A4 page per
@@ -94,7 +98,8 @@ describe('the note, one page per language', () => {
       expect(html).toContain('<main>');
       expect(html).toContain('<meta name="robots" content="noindex" />');
       expect(html).not.toContain('rel="canonical"');
-      expect(html).toMatch(/body \{[^}]*overflow-wrap: anywhere/);
+      // The page's own style, or the plain pages' shared stylesheet it links to (src/lib/plainPage.ts SITE_CSS).
+      expect(withSiteCss(html)).toMatch(/body \{[^}]*overflow-wrap: anywhere/);
       for (const img of html.match(/<img [^>]*>/g) ?? []) expect(img).toMatch(/ alt="/);
     }
     const titles = pages.map((h) => h.match(/<title>([^<]*)/)![1]);
