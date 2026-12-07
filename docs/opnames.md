@@ -34,6 +34,19 @@ De sleutels van de Nederlandse stemmen bleven gelijk; alleen de stem erachter ve
 | `c.` | chats | ⏳ nog oude stem |
 | `be.` | Belgische route | blijft zo: krijgt de Vlaamse stemmen |
 
+**Telling op 7 december 2026** (`missing.mjs --counts`). Sinds de tabel hierboven kwamen er veel
+lessen bij, dus er ontbreekt weer meer:
+
+| Stem | Ontbreekt | Waarvan zinnen en chats / woorden / tegels |
+|---|---|---|
+| Thijmen | 1.050 | 977 / 3 / 70 |
+| Sandrine | 2.145 | 1.388 / 418 / 339 |
+| Simon | 3.848 | 1.388 / 1.235 / 1.225 |
+| Iris | 3.848 | 1.388 / 1.235 / 1.225 |
+
+Thijmen heeft sinds 7 december de woorden van de basislessen (ik, jij, één, twee, ik moet).
+De telling rekent ook 126 `be.`-clips per Nederlandse stem mee; die nemen we niet op.
+
 **Vlaamse stemmen** (alleen voor wie in België werkt; zie `src/lib/voices.ts`). Wat een Vlaamse
 stem nog niet heeft, speelt eerst een andere Vlaamse stem van hetzelfde geslacht (zo spreekt
 Philip voorlopig ook voor Henk, en Evie voor Jada), en anders de Nederlandse stem van hetzelfde personage.
@@ -53,6 +66,9 @@ node scripts/voices/missing.mjs --counts --voice philip    # één Vlaamse stem
 ```
 
 **Let op bij het opnemen.**
+- Open na elke opname meteen een PR. De opnames van 15 november (tak `stem/lessen-nov`) bleven
+  drie weken op hun tak liggen; op 7 december haalden we er 1.152 terug die de app nog miste.
+  Kijk dus vóór een nieuwe ronde of er op een `stem/`-tak nog opnames liggen die `main` niet heeft.
 - Het script zet de taal vast op Nederlands (`language_code: nl`) en geeft losse tegels (`t.`)
   géén zinnetje vooraf mee. Zonder taal schoten woorden als "heb", "band" en "wc" naar het
   Engels; met het zinnetje gingen losse woordjes als "ben" en "per" mis (8 november 2026).
