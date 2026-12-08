@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { currentScreenCut } from '../lib/screenCut';
+import { currentScreenCut, layoutHeight } from '../lib/screenCut';
 
 /**
  * The screen's measurements, under "Versie" after a tap on it: for a phone whose lesson footer
@@ -24,7 +24,7 @@ function measure(): string[] {
   return [
     `app ${standalone ? 'beginscherm' : 'browser'} · iOS ${ios ? `${ios[1]}.${ios[2]}` : '–'}`,
     `scherm ${screen.width}×${screen.height} · venster ${window.innerWidth}×${window.innerHeight}`,
-    `client ${document.documentElement.clientHeight} · zicht ${vv ? `${Math.round(vv.height)} (+${Math.round(vv.offsetTop)})` : '–'}`,
+    `client ${document.documentElement.clientHeight} · vast ${css('bottom:0')} · opmaak ${Math.round(layoutHeight())} · zicht ${vv ? `${Math.round(vv.height)} (+${Math.round(vv.offsetTop)})` : '–'}`,
     `vh ${css('height:100vh')} · dvh ${css('height:100dvh')} · svh ${css('height:100svh')} · lvh ${css('height:100lvh')}`,
     `rand boven ${css('height:env(safe-area-inset-top)')} · onder ${css('height:env(safe-area-inset-bottom)')} · weg onder ${currentScreenCut()}`,
   ];

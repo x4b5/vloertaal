@@ -9,6 +9,12 @@
  * This measures that strip and puts it in --screen-cut on <html> (with the class screen-cut);
  * styles.css lifts the bottom bars by it and keeps a short page within the screen. Everywhere
  * else neither is set. A window taller than the screen itself counts the same way.
+ *
+ * Measured on a phone (8 December 2026, iPhone 393×852): the strip was still there after the
+ * first fix. window.innerHeight need not be the height the page is laid out in: the height of
+ * a fixed full-window box (and 100dvh) can be the taller one. So the window's height here is the
+ * largest of those, and its top on the screen is 0 when the app draws under the status bar
+ * (a safe area on top) or the status bar's height when it starts under it.
  */
 
 /** The status bar's height in points of an iPhone, by its portrait screen size (the safe-area top it reports when drawn under). */
@@ -33,9 +39,14 @@ export interface ScreenFacts {
   screenH: number;
   innerW: number;
   innerH: number;
+  /** The height the page is laid out in: the largest of a fixed full-window box, 100dvh and 100vh (px). */
+  viewH: number;
   /** env(safe-area-inset-top) in px. */
   insetTop: number;
 }
+
+/** More than this is a measurement gone wrong, not a strip under the edge. */
+const MAX_CUT = 140;
 
 /** How many px of the window's bottom are past the screen's edge (0 when none). */
 export function screenCut(f: ScreenFacts): number {
@@ -43,22 +54,32 @@ export function screenCut(f: ScreenFacts): number {
   const portrait = f.innerW <= f.innerH;
   const w = Math.min(f.screenW, f.screenH);
   const h = Math.max(f.screenW, f.screenH);
+  const tall = Math.max(f.innerH, f.viewH);
   // Landscape: iOS hides the status bar there; only a window taller than the screen counts.
-  if (!portrait) return Math.max(0, Math.round(f.innerH - w));
-  // A window taller than the screen.
-  if (f.innerH > h + 1) return Math.round(f.innerH - h);
-  // The window starts under the status bar (no safe area on top) but is as tall as the screen.
-  if (f.insetTop < 1 && f.innerH >= h - 1) return STATUS_BAR[`${w}x${h}`] ?? 0;
-  return 0;
+  if (!portrait) return clamp(tall - w);
+  // Where the window starts on the screen: at the top when it draws under the status bar, else under it.
+  const top = f.insetTop >= 1 ? 0 : STATUS_BAR[`${w}x${h}`] ?? 0;
+  return clamp(top + tall - h);
 }
 
-function insetTop(): number {
+function clamp(px: number): number {
+  const cut = Math.round(px);
+  return cut > 1 && cut <= MAX_CUT ? cut : 0;
+}
+
+/** The height of a hidden fixed box with these styles (px). */
+function box(style: string): number {
   const el = document.createElement('div');
-  el.style.cssText = 'position:fixed;left:0;top:0;width:1px;height:env(safe-area-inset-top);visibility:hidden;pointer-events:none';
+  el.style.cssText = `position:fixed;left:0;top:0;width:1px;visibility:hidden;pointer-events:none;${style}`;
   document.body.appendChild(el);
   const px = el.getBoundingClientRect().height;
   el.remove();
   return px;
+}
+
+/** The height the page is laid out in (see ScreenFacts.viewH). */
+export function layoutHeight(): number {
+  return Math.max(box('bottom:0'), box('height:100dvh'), box('height:100vh'));
 }
 
 function facts(): ScreenFacts {
@@ -70,7 +91,8 @@ function facts(): ScreenFacts {
     screenH: screen.height,
     innerW: window.innerWidth,
     innerH: window.innerHeight,
-    insetTop: insetTop(),
+    viewH: layoutHeight(),
+    insetTop: box('height:env(safe-area-inset-top)'),
   };
 }
 
@@ -90,6 +112,11 @@ export function watchScreenCut(): void {
     else root.style.removeProperty('--screen-cut');
   };
   apply();
+  // iOS can settle the window's size a moment after the start, or after coming back to the app.
+  setTimeout(apply, 400);
   window.addEventListener('resize', apply);
+  window.visualViewport?.addEventListener('resize', apply);
+  window.addEventListener('pageshow', apply);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) apply(); });
   window.addEventListener('orientationchange', () => setTimeout(apply, 300));
 }
