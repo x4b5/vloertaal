@@ -108,7 +108,7 @@ describe('"Wat zeg je?" after the chat', () => {
   });
 
   for (const lesson of ownLessons) {
-    it(`${lesson.id}: makes the lesson at most one longer per turn, and takes the place of a less important exercise in a long one`, () => {
+    it(`${lesson.id}: makes the lesson at most one longer per turn (and its choice of three), and takes the place of a less important exercise in a long one`, () => {
       // The chat of the lesson before in the unit: since 5 December 2026 a second "Wat zeg je?" (the
       // owner's choice after the didactics review: two or three turns a lesson instead of one).
       const earlier = earlierChat(lesson);
@@ -126,16 +126,26 @@ describe('"Wat zeg je?" after the chat', () => {
           expect(before.length).toBeLessThanOrEqual(earlier ? 1 : 0);
           if (before.length) expect(before[0].turn).toBe(earlier);
           if (!turns.length) { expect(list).toEqual(without); continue; }
-          const rest = list.filter((e) => !turns.includes(e as Speak));
+          // The second turn comes with its chat as a choice of three right before it (8 December 2026).
+          const recall = before.length ? list[list.indexOf(before[0]) - 1] : undefined;
+          if (before.length) expect(recall).toMatchObject({ kind: 'chat', dialogue: earlier });
+          if (recall?.kind === 'chat') expect(recall.reverse).toBeUndefined();
+          const added = turns.length + (recall ? 1 : 0);
+          const rest = list.filter((e) => !turns.includes(e as Speak) && e !== recall);
           // A "say it" right after the turn moves one place on (never two speaking exercises in a
           // row); everything else keeps its order.
           const plain = (xs: Exercise[]) => xs.filter((e) => e.kind !== 'speak');
           const gone = without.filter((e) => !rest.some((r) => JSON.stringify(r) === JSON.stringify(e)));
-          // Each turn adds one exercise or takes the place of one; never more.
-          expect(list.length + gone.length).toBe(without.length + turns.length);
-          expect(gone.length).toBeLessThanOrEqual(turns.length);
+          // Each exercise added (a turn, the choice before the second) is new or takes the place of one; never more.
+          expect(list.length + gone.length).toBe(without.length + added);
+          expect(gone.length).toBeLessThanOrEqual(added);
           // The sound cards in front of a Klanken lesson are not counted (lib/exercises.ts klankStepsFor).
-          if (without.filter((e) => e.kind !== 'klank').length >= TURN_LONG) expect(list).toHaveLength(without.length);
+          // A long lesson keeps its length, or (the second turn and its choice, the owner's choice of
+          // 8 December 2026) is one exercise longer.
+          if (without.filter((e) => e.kind !== 'klank').length >= TURN_LONG) {
+            expect(list.length).toBeGreaterThanOrEqual(without.length);
+            expect(list.length).toBeLessThanOrEqual(without.length + (recall ? 1 : 0));
+          }
           for (const g of gone) {
             // Out: the second "what do you hear", the picture choice, the reversed chat, or (for the
             // second turn only) the plain "say it", so the lesson keeps as many speaking exercises.
@@ -153,9 +163,10 @@ describe('"Wat zeg je?" after the chat', () => {
           expect(rest.filter((e) => e.kind === 'speak')).toEqual(without.filter((e) => e.kind === 'speak' && !gone.includes(e)));
           // Everything else the same, in the same order.
           expect(plain(rest)).toEqual(plain(without.filter((e) => !gone.includes(e))));
-          // 21 exercises, plus the tip's second page ("Zeg het zo", only a phrase to hear) since the tip has two pages,
-          // or (a Klanken lesson, without a tip) its sound cards in front.
-          expect(list.length - list.filter((e) => (e.kind === 'tip' && e.part === 'say') || e.kind === 'klank').length).toBeLessThanOrEqual(21);
+          // 21 exercises (22 with the second turn's choice of three), plus the tip's second page ("Zeg het
+          // zo", only a phrase to hear) since the tip has two pages, or (a Klanken lesson, without a tip)
+          // its sound cards in front.
+          expect(list.length - list.filter((e) => (e.kind === 'tip' && e.part === 'say') || e.kind === 'klank').length).toBeLessThanOrEqual(recall ? 22 : 21);
           // Never two speaking exercises in a row.
           list.forEach((e, i) => { if (e.kind === 'speak') expect(list[i + 1]?.kind).not.toBe('speak'); });
         }
@@ -164,7 +175,7 @@ describe('"Wat zeg je?" after the chat', () => {
   }
 });
 
-describe('a second "Wat zeg je?": the chat of the lesson before, from memory (5 December 2026)', () => {
+describe('a second "Wat zeg je?": the chat of the lesson before, first as a choice of three (5 and 8 December 2026)', () => {
   // The owner's choice after the didactics review: two or three "Wat zeg je?" a lesson instead of one.
   it('gives every lesson of its own two or three turns (but a unit\'s first lesson without a work sentence)', () => {
     let three = 0;
@@ -191,7 +202,17 @@ describe('a second "Wat zeg je?": the chat of the lesson before, from memory (5 
           const at = list.indexOf(t);
           expect(['build', 'chat'], lesson.id).toContain(list[at + 1].kind);
           expect(list.slice(0, at).some((e) => e.kind === 'build'), lesson.id).toBe(false);
-          expect(list[at - 1].kind, lesson.id).not.toBe('speak');
+          // First that chat as a choice of three (8 December 2026: from memory alone, a lesson
+          // later, the learner did not know what to say), then the turn.
+          const chat = list[at - 1];
+          expect(chat.kind, lesson.id).toBe('chat');
+          if (chat.kind === 'chat') {
+            expect(chat.dialogue).toBe(t.turn);
+            expect(chat.reverse).toBeUndefined();
+            expect(chat.options).toHaveLength(3);
+            expect(chat.options.map((o) => o.id)).toContain(t.turn!.reply.id);
+          }
+          expect(list[at - 2].kind, lesson.id).not.toBe('speak');
         }
       }
     }

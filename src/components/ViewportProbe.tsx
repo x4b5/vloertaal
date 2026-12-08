@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { currentScreenCut } from '../lib/screenCut';
+import { currentScreenCut, layoutHeight } from '../lib/screenCut';
 
 /**
  * The screen's measurements, under "Versie" after a tap on it: for a phone whose lesson footer
@@ -24,7 +24,7 @@ function measure(): string[] {
   return [
     `app ${standalone ? 'beginscherm' : 'browser'} · iOS ${ios ? `${ios[1]}.${ios[2]}` : '–'}`,
     `scherm ${screen.width}×${screen.height} · venster ${window.innerWidth}×${window.innerHeight}`,
-    `client ${document.documentElement.clientHeight} · zicht ${vv ? `${Math.round(vv.height)} (+${Math.round(vv.offsetTop)})` : '–'}`,
+    `client ${document.documentElement.clientHeight} · vast ${css('bottom:0')} · opmaak ${Math.round(layoutHeight())} · zicht ${vv ? `${Math.round(vv.height)} (+${Math.round(vv.offsetTop)})` : '–'}`,
     `vh ${css('height:100vh')} · dvh ${css('height:100dvh')} · svh ${css('height:100svh')} · lvh ${css('height:100lvh')}`,
     `rand boven ${css('height:env(safe-area-inset-top)')} · onder ${css('height:env(safe-area-inset-bottom)')} · weg onder ${currentScreenCut()}`,
   ];
@@ -34,8 +34,18 @@ export function ViewportProbe() {
   const [lines, setLines] = useState<string[]>(measure);
   useEffect(() => {
     const again = () => setLines(measure());
+    // Also while scrolling: iOS 26 can slide the whole window up at the bottom of a page.
+    const vv = window.visualViewport;
     window.addEventListener('resize', again);
-    return () => window.removeEventListener('resize', again);
+    window.addEventListener('scroll', again, { passive: true });
+    vv?.addEventListener('scroll', again);
+    vv?.addEventListener('resize', again);
+    return () => {
+      window.removeEventListener('resize', again);
+      window.removeEventListener('scroll', again);
+      vv?.removeEventListener('scroll', again);
+      vv?.removeEventListener('resize', again);
+    };
   }, []);
   return (
     <pre className="viewport-probe muted small" dir="ltr" lang="nl">

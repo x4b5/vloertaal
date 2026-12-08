@@ -1503,7 +1503,11 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   // instead of one): the chat of the lesson before, said again from memory (withBeforeTurn).
   const earlier = !mix && !easy && opts.recorded ? reverseDialogue(lesson) : undefined;
   const sayIt = spoken.find((e) => e.kind === 'speak' && !e.turn && !e.work);
-  return unwritten(earlier && both(earlier) && !dialogues.includes(earlier) ? withBeforeTurn(turned1, earlier, [pictureChoice, secondListen, turnedChat, sayIt]) : turned1);
+  if (!earlier || !both(earlier) || dialogues.includes(earlier)) return unwritten(turned1);
+  // First that chat again as a choice of three (the owner's request, 8 December 2026), from its
+  // own generator so the rest of the lesson stays the same.
+  const recall: Exercise = { kind: 'chat', dialogue: earlier, options: chatOptions(earlier, createRng(((opts.seed ?? 0) ^ 0xbef0e) >>> 0), 3, lesson) };
+  return unwritten(withBeforeTurn(turned1, earlier, recall, [turnedChat, pictureChoice, secondListen, sayIt]));
 }
 
 /**
@@ -1579,27 +1583,35 @@ export function withMoreSpeaking(list: Exercise[], more: readonly Sentence[]): E
  * The second "Wat zeg je?" of a lesson (the owner's choice after the didactics review, 5 December
  * 2026: two or three speaking turns a lesson instead of one, and more speaking than recognising):
  * the colleague says the line of the chat of the lesson before (`dialogue`, the one a later unit
- * also asks the other way round), and the learner says its reply from memory, then hears it. It
- * comes before this lesson's first sentence to build (else before its chat), so it is never next
- * to the other speaking exercises at the end, and it asks a reply learned a lesson ago (spaced
- * retrieval). In a long lesson (TURN_LONG) it takes the place of the first of `instead` still in
- * it (the picture choice, the second "what do you hear", the reversed chat of that same chat, or
- * else the plain "say it", so the lesson keeps as many speaking exercises); with none left it is
- * not added (the lesson never grows past its 21). Nothing else moves.
+ * also asks the other way round), and the learner says its reply, then hears it. Said from memory
+ * alone, a lesson later, the learner often did not know what to say (the owner, 8 December 2026):
+ * so `recall`, that chat as a choice of three, comes first and the turn right after it, as after
+ * this lesson's own chat (withTurn). The two come before this lesson's first sentence to build
+ * (else before its chat), so they are never next to the other speaking exercises at the end.
+ * In a long lesson (TURN_LONG) they take the place of the first two of `instead` still in it (the
+ * reversed chat of that same chat, the picture choice, the second "what do you hear", or else the
+ * plain "say it", so the lesson keeps as many speaking exercises). Most lessons have only one of
+ * those left; the lesson is then one exercise longer (the owner's choice, 8 December 2026: rather
+ * that than a word no longer asked). With none left neither is added. Nothing else moves.
  */
-export function withBeforeTurn(list: Exercise[], dialogue: Dialogue, instead: readonly (Exercise | undefined)[]): Exercise[] {
-  const long = list.length >= TURN_LONG;
-  const drop = long ? instead.find((e) => e && list.includes(e)) : undefined;
-  if (long && !drop) return list;
-  const rest = list.filter((e) => e !== drop);
+export function withBeforeTurn(list: Exercise[], dialogue: Dialogue, recall: Exercise, instead: readonly (Exercise | undefined)[]): Exercise[] {
+  const want = Math.max(0, list.length + 2 - Math.max(list.length, TURN_LONG));
+  // Never one whose place would put two speaking exercises next to each other.
+  const drop: Exercise[] = [];
+  for (const e of instead) {
+    if (drop.length >= want || !e || !list.includes(e)) continue;
+    const left = list.filter((x) => x !== e && !drop.includes(x));
+    if (left.some((x, i) => x.kind === 'speak' && left[i + 1]?.kind === 'speak')) continue;
+    drop.push(e);
+  }
+  // One exercise longer at most.
+  if (drop.length < want - 1) return list;
+  const rest = list.filter((e) => !drop.includes(e));
   const build = rest.findIndex((e) => e.kind === 'build');
   const at = build >= 0 ? build : rest.findIndex((e) => e.kind === 'chat' && !e.reverse);
   if (at < 0) return list;
   const turn: Exercise = { kind: 'speak', item: { id: dialogue.reply.id, nl: dialogue.reply.nl, en: dialogue.reply.en }, turn: dialogue, before: true };
-  const out = [...rest.slice(0, at), turn, ...rest.slice(at)];
-  // Never two speaking exercises in a row (a lesson without sentences: its chat comes next).
-  if (out[at - 1]?.kind === 'speak') return list;
-  return out;
+  return [...rest.slice(0, at), recall, turn, ...rest.slice(at)];
 }
 
 /**

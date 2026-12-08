@@ -42,11 +42,13 @@ describe('the sentence of "Probeer het vandaag" said at the end of its lesson', 
         expect(list.at(-1)).toBe(work[0]);
         expect(work[0].item).toEqual({ id: line.id, nl: line.nl, en: line.en });
         expect(work[0].work!.when).toEqual(line.when);
-        // No plain "say it" next to it, and the lesson keeps its 21 (plus the tip's second page).
+        // No plain "say it" next to it, and the lesson keeps its 21 (plus the tip's second page; 22 with
+        // the chat of the lesson before to pick and then say, the owner's choice of 8 December 2026).
         expect(list.filter((e) => e.kind === 'speak' && !e.turn && !e.work), lesson.id).toHaveLength(0);
-        expect(list.length - list.filter((e) => e.kind === 'tip' && e.part === 'say').length).toBeLessThanOrEqual(21);
+        const recall = list.some((e) => e.kind === 'speak' && e.before) ? 1 : 0;
+        expect(list.length - list.filter((e) => e.kind === 'tip' && e.part === 'say').length).toBeLessThanOrEqual(21 + recall);
         const before = buildLesson(lesson, { review: false, seed, speak: true });
-        expect(list.length - (list.some((e) => e.kind === 'speak' && e.turn) ? 1 : 0)).toBeLessThanOrEqual(before.length);
+        expect(list.length - (list.some((e) => e.kind === 'speak' && e.turn) ? 1 : 0) - recall).toBeLessThanOrEqual(before.length);
         // Never two speaking exercises in a row.
         list.forEach((e, i) => { if (e.kind === 'speak') expect(list[i + 1]?.kind, lesson.id).not.toBe('speak'); });
       }
