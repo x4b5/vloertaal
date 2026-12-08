@@ -6094,10 +6094,11 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* The screen's measurements under "Versie" (ViewportProbe.tsx): plain lines, wrapping on a phone. */
 .viewport-probe { margin: 4px 0 0; white-space: pre-wrap; font: inherit; line-height: 1.5; }
 /* iPhone home-screen app whose window reaches past the screen's bottom edge (src/lib/screenCut.ts,
-   iOS 26): the bottom bars stand on the screen's edge instead of the window's, and a short page
-   (a lesson with little on it) ends at the screen's edge, so Continue needs no swipe. */
+   iOS 26): the bottom bars stand on the screen's edge instead of the window's (--screen-cut, the
+   strip as it is now, also while scrolling), and a short page (a lesson with little on it) ends at
+   the screen's edge, so Continue needs no swipe (--screen-short, the same at every scroll). */
 :root.screen-cut #root, :root.screen-cut .player, :root.screen-cut .gate {
-  min-height: min(100dvh, calc(100vh - var(--screen-cut, 0px)));
+  min-height: min(100dvh, calc(100vh - var(--screen-short, 0px)));
 }
 :root.screen-cut .player-foot, :root.screen-cut .bottom-nav { bottom: var(--screen-cut, 0px); }
 :root.screen-cut .sheet-backdrop { bottom: var(--screen-cut, 0px); }

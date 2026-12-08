@@ -34,8 +34,18 @@ export function ViewportProbe() {
   const [lines, setLines] = useState<string[]>(measure);
   useEffect(() => {
     const again = () => setLines(measure());
+    // Also while scrolling: iOS 26 can slide the whole window up at the bottom of a page.
+    const vv = window.visualViewport;
     window.addEventListener('resize', again);
-    return () => window.removeEventListener('resize', again);
+    window.addEventListener('scroll', again, { passive: true });
+    vv?.addEventListener('scroll', again);
+    vv?.addEventListener('resize', again);
+    return () => {
+      window.removeEventListener('resize', again);
+      window.removeEventListener('scroll', again);
+      vv?.removeEventListener('scroll', again);
+      vv?.removeEventListener('resize', again);
+    };
   }, []);
   return (
     <pre className="viewport-probe muted small" dir="ltr" lang="nl">

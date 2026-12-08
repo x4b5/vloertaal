@@ -1,20 +1,26 @@
 /**
- * iPhone, Vloertaal on the home screen, iOS 26 (December 2026): the lesson's Continue button
- * stood under the screen's bottom edge, so the learner had to swipe up to reach it. Since
- * iOS 26.1 a home-screen web app no longer draws under the status bar (env(safe-area-inset-top)
- * reads 0), but its window keeps the height of the whole screen. The window then reaches the
- * status bar's height past the bottom edge, and everything pinned to its bottom (the lesson's
- * footer, the bottom navigation, the "Stop?" sheet) is cut off by that much.
+ * iPhone, Vloertaal on the home screen, iOS 26 (December 2026): the lesson's Continue button and
+ * the bottom navigation stood partly under the screen's bottom edge. The window the page is laid
+ * out in is taller than what shows: everything pinned to its bottom (the lesson's footer, the
+ * bottom navigation, the "Stop?" sheet) is cut off by the difference.
  *
- * This measures that strip and puts it in --screen-cut on <html> (with the class screen-cut);
- * styles.css lifts the bottom bars by it and keeps a short page within the screen. Everywhere
- * else neither is set. A window taller than the screen itself counts the same way.
+ * Measured on a phone (8 December 2026, iPhone 393×852): the page draws under the status bar
+ * (a safe area of 59 px on top) but is laid out 59 px taller than the screen. At the top of a page
+ * the bottom 59 px are under the edge; scrolled down, iOS slides the whole window up by those
+ * 59 px, so the bottom bar shows whole and the top bar goes off the top. A fixed lift was right
+ * at the top of a page and left a gap under the bar further down (the owner: the bar must not
+ * change while scrolling). So the strip is measured as it is now: the part of the laid-out window
+ * under the bottom of what shows (the visual viewport), at every scroll.
  *
- * Measured on a phone (8 December 2026, iPhone 393×852): the strip was still there after the
- * first fix. window.innerHeight need not be the height the page is laid out in: the height of
- * a fixed full-window box (and 100dvh) can be the taller one. So the window's height here is the
- * largest of those, and its top on the screen is 0 when the app draws under the status bar
- * (a safe area on top) or the status bar's height when it starts under it.
+ * A window that starts under the status bar (no safe area on top) while what shows is as tall as
+ * the screen reaches the status bar's height past the edge as well (the first fix, 5 December 2026).
+ *
+ * Two values go on <html> (with the class screen-cut while either is there):
+ *  --screen-cut: the strip now, by which styles.css lifts the bottom bars;
+ *  --screen-short: the strip with the window not slid (at the top of a page), by which a short
+ *    page (a lesson with little on it) ends within the screen. It does not change while scrolling,
+ *    so the page's height does not either.
+ * Everywhere else neither is set.
  */
 
 /** The status bar's height in points of an iPhone, by its portrait screen size (the safe-area top it reports when drawn under). */
@@ -43,23 +49,32 @@ export interface ScreenFacts {
   viewH: number;
   /** env(safe-area-inset-top) in px. */
   insetTop: number;
+  /** What shows of the window (window.visualViewport): its height, how far it is slid down, its zoom. */
+  shownH?: number;
+  shownTop?: number;
+  scale?: number;
 }
 
-/** More than this is a measurement gone wrong, not a strip under the edge. */
+/** More than this is a measurement gone wrong, or the keyboard, not a strip under the edge. */
 const MAX_CUT = 140;
 
-/** How many px of the window's bottom are past the screen's edge (0 when none). */
+/** How many px of the window's bottom are under the screen's edge now (0 when none). */
 export function screenCut(f: ScreenFacts): number {
   if (!f.iphone || !f.standalone) return 0;
+  // Zoomed in with two fingers: what shows is a part of the page on purpose.
+  if (f.scale !== undefined && Math.abs(f.scale - 1) > 0.01) return 0;
   const portrait = f.innerW <= f.innerH;
   const w = Math.min(f.screenW, f.screenH);
   const h = Math.max(f.screenW, f.screenH);
-  const tall = Math.max(f.innerH, f.viewH);
-  // Landscape: iOS hides the status bar there; only a window taller than the screen counts.
-  if (!portrait) return clamp(tall - w);
-  // Where the window starts on the screen: at the top when it draws under the status bar, else under it.
-  const top = f.insetTop >= 1 ? 0 : STATUS_BAR[`${w}x${h}`] ?? 0;
-  return clamp(top + tall - h);
+  const shownH = f.shownH ?? f.innerH;
+  const shownTop = f.shownTop ?? 0;
+  // The laid-out window under the bottom of what shows.
+  const below = Math.max(0, f.viewH - (shownTop + shownH));
+  // What shows itself past the screen's edge: it starts under the status bar (no safe area on top;
+  // iOS hides the status bar in landscape) or is taller than the screen.
+  const top = portrait && f.insetTop < 1 ? STATUS_BAR[`${w}x${h}`] ?? 0 : 0;
+  const past = Math.max(0, top + shownH - (portrait ? h : w));
+  return clamp(below + past);
 }
 
 function clamp(px: number): number {
@@ -82,7 +97,8 @@ export function layoutHeight(): number {
   return Math.max(box('bottom:0'), box('height:100dvh'), box('height:100vh'));
 }
 
-function facts(): ScreenFacts {
+/** The sizes that change only when the window does (measured with boxes: not at every scroll). */
+function sizes(): Omit<ScreenFacts, 'shownH' | 'shownTop' | 'scale'> {
   const nav = navigator as Navigator & { standalone?: boolean };
   return {
     iphone: /iPhone|iPod/.test(nav.userAgent),
@@ -96,27 +112,46 @@ function facts(): ScreenFacts {
   };
 }
 
-/** The strip measured now (for the measurements under "Versie"). */
-export function currentScreenCut(): number {
-  return screenCut(facts());
+function shown(): Pick<ScreenFacts, 'shownH' | 'shownTop' | 'scale'> {
+  const vv = window.visualViewport;
+  return vv ? { shownH: vv.height, shownTop: vv.offsetTop, scale: vv.scale } : {};
 }
 
-/** Keeps --screen-cut up to date (start, turning the phone, the window changing size). */
+/** The strip measured now (for the measurements under "Versie"). */
+export function currentScreenCut(): number {
+  return screenCut({ ...sizes(), ...shown() });
+}
+
+/** Keeps --screen-cut and --screen-short up to date (start, scrolling, turning the phone, the window changing size). */
 export function watchScreenCut(): void {
   if (typeof window === 'undefined' || !/iPhone|iPod/.test(navigator.userAgent)) return;
   const root = document.documentElement;
-  const apply = () => {
-    const cut = currentScreenCut();
-    root.classList.toggle('screen-cut', cut > 0);
-    if (cut > 0) root.style.setProperty('--screen-cut', `${cut}px`);
-    else root.style.removeProperty('--screen-cut');
+  let base = sizes();
+  let frame = 0;
+  const set = (name: string, px: number) => {
+    if (px > 0) root.style.setProperty(name, `${px}px`);
+    else root.style.removeProperty(name);
   };
-  apply();
+  const apply = () => {
+    frame = 0;
+    const now = shown();
+    const cut = screenCut({ ...base, ...now });
+    const short = screenCut({ ...base, ...now, shownTop: 0 });
+    root.classList.toggle('screen-cut', cut > 0 || short > 0);
+    set('--screen-cut', cut);
+    set('--screen-short', short);
+  };
+  // Scrolling: only what shows is measured again, once a frame.
+  const soon = () => { if (!frame) frame = requestAnimationFrame(apply); };
+  const again = () => { base = sizes(); apply(); };
+  again();
   // iOS can settle the window's size a moment after the start, or after coming back to the app.
-  setTimeout(apply, 400);
-  window.addEventListener('resize', apply);
-  window.visualViewport?.addEventListener('resize', apply);
-  window.addEventListener('pageshow', apply);
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) apply(); });
-  window.addEventListener('orientationchange', () => setTimeout(apply, 300));
+  setTimeout(again, 400);
+  window.addEventListener('resize', again);
+  window.visualViewport?.addEventListener('resize', again);
+  window.visualViewport?.addEventListener('scroll', soon);
+  window.addEventListener('scroll', soon, { passive: true });
+  window.addEventListener('pageshow', again);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) again(); });
+  window.addEventListener('orientationchange', () => setTimeout(again, 300));
 }

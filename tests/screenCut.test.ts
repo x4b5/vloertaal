@@ -36,4 +36,16 @@ describe('screenCut (the iOS 26 home-screen window past the bottom edge)', () =>
   it('ignores a measurement that cannot be a strip under the edge', () => {
     expect(screenCut({ ...base, viewH: 1400 })).toBe(0);
   });
+  // 8 December 2026, the same phone: scrolled down, iOS slid the whole window up by the strip,
+  // so the bottom bar showed whole; a fixed lift would then leave a gap under it.
+  it('follows the window sliding up while scrolling', () => {
+    const tall = { ...base, viewH: 911 };
+    expect(screenCut({ ...tall, shownH: 852, shownTop: 0, scale: 1 })).toBe(59);
+    expect(screenCut({ ...tall, shownH: 852, shownTop: 30, scale: 1 })).toBe(29);
+    expect(screenCut({ ...tall, shownH: 852, shownTop: 59, scale: 1 })).toBe(0);
+  });
+  it('leaves the keyboard and a pinch zoom alone', () => {
+    expect(screenCut({ ...base, shownH: 852 - 336, shownTop: 0, scale: 1 })).toBe(0);
+    expect(screenCut({ ...base, shownH: 426, shownTop: 100, scale: 2 })).toBe(0);
+  });
 });
