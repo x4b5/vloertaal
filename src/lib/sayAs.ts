@@ -8,7 +8,9 @@ import { sayNumbers } from './sayNumbers';
 
 // A tile (one word on its own) that a voice says wrong as it is written (the owner, 8 November
 // 2026): "tot." was read as the abbreviation "total"; "wc" and "digid" are spelled out.
-const ALONE: Record<string, string> = { tot: 'tot!', wc: 'wee cee', digid: 'die-gie-dee' };
+// "de" on its own was said as the letter, "dee" (the owner, 9 December 2026): it is "duh", with
+// the short, dull vowel of "de man".
+const ALONE: Record<string, string> = { tot: 'tot!', wc: 'wee cee', digid: 'die-gie-dee', de: 'duh' };
 // A tile fixed again later gets a higher take: "wee-cee" still came out English (take 7).
 const TILE_TAKE: Record<string, number> = { wc: 8 };
 // Tiles whose recording came out wrong by chance ("ben", or English "trap"): recorded again as
