@@ -90,7 +90,7 @@ const coreUnits: Unit[] = [
           { id: 'w.urenbriefje', nl: 'het urenbriefje', en: 'the timesheet', emoji: '🗒️' },
           { id: 'w.opdracht', nl: 'de opdracht', en: 'the assignment (the job at a company)', emoji: '📋', picture: false },
           { id: 'w.verlengen', nl: 'verlengen', en: 'to extend (make longer)', emoji: '⏩', picture: 'motion' },
-          { id: 'w.uitbetalen', nl: 'uitbetalen', en: 'to pay out', emoji: '💰', picture: false },
+          { id: 'w.uitbetalen', nl: 'uitbetalen', en: 'to pay out', emoji: '💰', picture: 'hook' },
         ],
         sentences: [
           { id: 's.agency.1', nl: 'Ik werk via een uitzendbureau.', en: 'I work through a temp agency.' },
@@ -197,7 +197,7 @@ const coreUnits: Unit[] = [
         words: [
           { id: 'w.vakantiegeld', nl: 'het vakantiegeld', en: 'the holiday pay', emoji: '🏖️' },
           { id: 'w.overuren', nl: 'de overuren', en: 'the overtime hours', emoji: '🕘' },
-          { id: 'w.toeslag', nl: 'de toeslag', en: 'the extra pay', emoji: '➕', picture: false },
+          { id: 'w.toeslag', nl: 'de toeslag', en: 'the extra pay', emoji: '➕', picture: 'hook' },
           { id: 'w.minimumloon', nl: 'het minimumloon', en: 'the minimum wage', emoji: '📏', picture: false },
           { id: 'w.bankrekening', nl: 'de bankrekening', en: 'the bank account', emoji: '🏦' },
           { id: 'w.betalen', nl: 'betalen', en: 'to pay', emoji: '💳' },
@@ -310,7 +310,7 @@ const coreUnits: Unit[] = [
           { id: 'w.vakbond', nl: 'de vakbond', en: 'the union', emoji: '✊', picture: false },
           { id: 'w.juridischloket', nl: 'het Juridisch Loket', en: 'the free legal help desk', emoji: '⚖️', picture: false },
           { id: 'w.klacht', nl: 'de klacht', en: 'the complaint', emoji: '📣', picture: false },
-          { id: 'w.ontslag', nl: 'het ontslag', en: 'the dismissal', emoji: '🚪', picture: false },
+          { id: 'w.ontslag', nl: 'het ontslag', en: 'the dismissal', emoji: '🚪', picture: 'hook' },
         ],
         sentences: [
           { id: 's.rights.1', nl: 'Ik wil een klacht indienen.', en: 'I want to make a complaint.' },
@@ -3681,7 +3681,7 @@ const shopUnit = unit('shop', 'In the shop', 'In de winkel', '🛒', '#2a9d8f', 
       ['voorraad', 'de voorraad', 'the stock', '📦'],
       ['houdbaarheidsdatum', 'de houdbaarheidsdatum', 'the best-before date', '📅'],
       ['prijskaartje', 'het prijskaartje', 'the price tag', '🏷️'],
-      ['achteraan', 'achteraan', 'at the back', '🔙', false],
+      ['achteraan', 'achteraan', 'at the back', '🔙', 'hook'],
     ],
     [
       ['Zet de nieuwe producten achteraan.', 'Put the new products at the back.'],
@@ -4393,7 +4393,7 @@ const finishUnit = unit('finish', 'Finishing your work', 'Je werk afronden', '�
       ['lezen', 'lezen', 'to read', '👓'],
       ['aantal', 'het aantal', 'the number (how many)', '#️⃣', false],
       ['materiaal', 'het materiaal', 'the materials (what you need for the work)', '🧱', false],
-      ['klaarleggen', 'klaarleggen', 'to put ready (put out what you need)', '🗂️', false],
+      ['klaarleggen', 'klaarleggen', 'to put ready (put out what you need)', '🗂️', 'hook'],
       ['handtekening', 'de handtekening', 'the signature', '🖋️'],
     ],
     [
@@ -4450,8 +4450,8 @@ const techUnit = unit('tech', 'In the workshop', 'In de werkplaats', '🔩', '#5
       ['stroom', 'de stroom', 'the power, electricity', '⚡'],
       ['kabel', 'de kabel', 'the cable', '➰'],
       ['stekker', 'de stekker', 'the plug', '🔌'],
-      ['onderspanning', 'onder spanning', 'live (with power on it)', '⚡', false],
-      ['spanningsloos', 'spanningsloos', 'dead, safe (with no power on it)', '🚫', false],
+      ['onderspanning', 'onder spanning', 'live (with power on it)', '⚡', 'hook'],
+      ['spanningsloos', 'spanningsloos', 'dead, safe (with no power on it)', '🚫', 'hook'],
       ['elektricien', 'de elektricien', 'the electrician', '🧑‍🔧'],
     ],
     [
@@ -4468,7 +4468,7 @@ const techUnit = unit('tech', 'In the workshop', 'In de werkplaats', '🔩', '#5
     [
       ['tekening', 'de tekening', 'the drawing (it shows how the part must be)', '📐'],
       ['maat', 'de maat', 'the measure, the size', '📏'],
-      ['millimeter', 'de millimeter', 'the millimetre', '🔬', false],
+      ['millimeter', 'de millimeter', 'the millimetre', '🔬', 'hook'],
       ['schuifmaat', 'de schuifmaat', 'the caliper (it measures very exactly)', '🗜️'],
       ['passen', 'passen', 'to fit', '🧩'],
       ['bout', 'de bout', 'the bolt', '🔩'],
@@ -5199,9 +5199,9 @@ const basisFour: Record<string, Lesson[]> = {
         ['station', 'het station', 'the station', '🚉'],
         ['perron', 'het perron', 'the platform (where you get on the train)', '🛤️'],
         ['overstappen', 'overstappen', 'to change (to another train or bus)', '🔁'],
-        ['uitvallen', 'uitvallen', 'to be cancelled (the train does not go)', '🚫', false],
+        ['uitvallen', 'uitvallen', 'to be cancelled (the train does not go)', '🚫'],
         ['kaartje', 'het kaartje', 'the ticket', '🎫'],
-        ['reisplanner', 'de reisplanner', 'the journey planner (an app that shows trains and buses)', '🗺️', false],
+        ['reisplanner', 'de reisplanner', 'the journey planner (an app that shows trains and buses)', '🗺️', 'hook'],
       ],
       [
         ['Mijn trein valt uit.', 'My train is cancelled.'],
@@ -5261,8 +5261,8 @@ const basisFour: Record<string, Lesson[]> = {
       'Every day at your placement',
       [
         ['stageplek', 'de stageplek', 'the placement (the company where you do your placement)', '🏢'],
-        ['afwezig', 'afwezig', 'absent (not there)', '🚷', false],
-        ['aanwezig', 'aanwezig', 'present (there)', '🙌', false],
+        ['afwezig', 'afwezig', 'absent (not there)', '🚷', 'hook'],
+        ['aanwezig', 'aanwezig', 'present (there)', '🙌', 'hook'],
         ['stagevergoeding', 'de stagevergoeding', 'the placement allowance (money you may get at your placement)', '💴', false],
         ['begeleiding', 'de begeleiding', 'the guidance (help from your guide)', '🧑‍🏫', false],
         ['leerling', 'de leerling', 'the student (at school)', '✏️'],
@@ -5800,7 +5800,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
     'checkfirst',
     'Not sure? Check first',
     [
-      ['momentje', 'een momentje', 'one moment (please wait)', '⏳', false],
+      ['momentje', 'een momentje', 'one moment (please wait)', '⏳', 'hook'],
       ['terugkomen', 'terugkomen', 'to come back', '↩️'],
       ['beloven', 'beloven', 'to promise', '🤞', false],
       ['prijs', 'de prijs', 'the price', '🏷️'],
@@ -6031,7 +6031,7 @@ const hotelUnit = unit('hotel', 'Working in a hotel', 'Werken in een hotel', '�
       ['servet', 'het servet', 'the napkin', '🧻'],
       ['dekken', 'de tafel dekken', 'to lay the table', '🍽️'],
       ['koffiekan', 'de koffiekan', 'the coffee pot', '☕'],
-      ['op', 'op', 'used up, finished (nothing left)', '🫙', false],
+      ['op', 'op', 'used up, finished (nothing left)', '🫙', 'hook'],
     ],
     [
       ['Het roerei is bijna op. Ik haal nieuw.', 'The scrambled eggs are almost finished. I will get new ones.'],
@@ -6124,7 +6124,7 @@ const recreationUnit = unit('recreation', 'Campsite, park and events', 'Recreati
       ['beugel', 'de beugel', 'the safety bar (on a ride)', '🔒'],
       ['meetlat', 'de meetlat', 'the height board (how tall you must be)', '📏'],
       ['draaimolen', 'de draaimolen', 'the merry-go-round', '🎠'],
-      ['groot', 'groot genoeg', 'tall enough', '🧒', false],
+      ['groot', 'groot genoeg', 'tall enough', '🧒', 'hook'],
     ],
     [
       ['Doe de beugel naar beneden, tot u een klik hoort.', 'Pull the safety bar down until you hear a click.'],
@@ -6417,7 +6417,7 @@ const foodintakeUnit = unit('foodintake', 'Goods in, baking and meat', 'Ontvangs
     'First in, first out',
     [
       ['fifo', 'FIFO', 'FIFO: first in, first out (what came in first, goes out first)', '🔄'],
-      ['vooraan', 'vooraan', 'at the front', '🔜', false],
+      ['vooraan', 'vooraan', 'at the front', '🔜', 'hook'],
       ['opslag', 'de opslag', 'the storage (the place where the stock is kept)', '🏬'],
       ['geopend', 'geopend', 'opened', '📭'],
       ['tgt', 'te gebruiken tot', 'use by (after this date, do not use it any more)', '⛔'],

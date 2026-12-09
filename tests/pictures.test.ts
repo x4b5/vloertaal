@@ -162,7 +162,10 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     for (const id of ['w.een', 'w.twaalf', 'w.twintig']) expect(abstract).not.toContain(id);
     // 441 with "Ontvangst, bakken en vlees" (6 December 2026): vooraan, like achteraan.
     expect(abstract).toContain('w.vooraan');
-    expect(abstract.length).toBe(441);
+    // 439 with more words with a picture (the owner, 9 December 2026, src/pictures/groupBeeld.tsx):
+    // de hulpdiensten and uitvallen are drawn; 17 others got a memory picture and stay here.
+    for (const id of ['w.hulpdiensten', 'w.uitvallen']) expect(abstract).not.toContain(id);
+    expect(abstract.length).toBe(439);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -187,8 +190,9 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // 2026): 1 more, onveilig (396). "Basis" (5 December 2026; owner's choice, 5 December 2026,
     // after the didactics review): 13 more with no picture (409) and 1 more memory picture (veel: 17).
     // "Ontvangst, bakken en vlees" (6 December 2026): vooraan, like achteraan (410).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(410);
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(17);
+    // More words with a picture (the owner, 9 December 2026): 2 drawn, 17 memory pictures (391, 34).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(391);
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(34);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
       'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen',

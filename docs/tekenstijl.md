@@ -584,3 +584,28 @@ Simple test with two or three learners or coaches:
 
 The first eleven memory pictures (`src/pictures/group34.tsx`): de huur, de borg, de boete, het verlof,
 de wachtdag, bruto, netto, de feestdag, de allergie, de belasting, de zorgverzekering.
+
+### Meer woorden met een plaatje (9 December 2026)
+
+The owner: "more words get a picture, unless it only causes more confusion". Of the 410 words
+without a picture, the first round (`src/pictures/groupBeeld.tsx`) gave 19 one:
+
+- **Job 1** (the picture says the word): de hulpdiensten (fire engine, police car and ambulance),
+  uitvallen (the train with a red cross).
+- **Job 2** (`'hook'`): welkom, onder vier ogen, uitbetalen, de toeslag, het ontslag, de reisplanner,
+  achteraan, vooraan, klaarleggen, onder spanning, spanningsloos, de millimeter, aanwezig, afwezig,
+  een momentje, op, groot genoeg. Most have a scene that would explain them, but a word of the same
+  lesson looks too much like it in a choice (de meetlat / groot genoeg, de stroom / onder spanning,
+  het roerei / op), or they come in a pair that only reads side by side (aanwezig / afwezig).
+
+Where it fits, a new picture reuses the app's own drawing of a thing (the train, the ambulance, the
+door mat), standing still (`Reuse` in groupBeeld.tsx): its movement belongs on its own intro card.
+
+Still without a picture, on purpose (step 4): the small words (ik, jij, niet, geen, dus, hoe, al,
+nu), the verb forms (ik ben, gedaan, ging), feelings (je zorgen maken, somber, heimwee), and rights,
+laws and bodies (het recht, de cao, de Arbowet, de vakbond, het UWV), where a picture would point to
+a wrong meaning.
+
+Candidates for a next round (one plain scene, to check against their lesson first): de bijrijder,
+wachten, aanspreekbaar, inwerken, nadoen, onderbreken, de vraag, de rusttijd, de verkiezing,
+verdwalen, wissen, installeren, de update, de overdracht, slagen and gezakt.
