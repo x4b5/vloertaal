@@ -36,3 +36,21 @@ describe('SpokenWords at rest', () => {
     expect(plain(markup(''))).toBe('');
   });
 });
+
+describe('the lines of a chat', () => {
+  // The owner, 9 December 2026: the words of the right answer light up while it is said, as
+  // everywhere else. Every reply to pick is written word by word, and so is a given reply.
+  it('are written word by word, in the choices and in a given reply', async () => {
+    const { ChatExercise } = await import('../src/components/Exercises');
+    const { findLesson } = await import('../src/content/curriculum');
+    const { getHelpLanguage } = await import('../src/i18n/all');
+    const d = findLesson('l.shift')!.lesson.dialogues![0];
+    const render = (reverse: boolean) => renderToStaticMarkup(createElement(ChatExercise as never, {
+      ex: { kind: 'chat', dialogue: d, options: [d.reply, d.prompt], reverse }, lang: getHelpLanguage('pl'), locked: false, onAnswer: () => {},
+    } as never));
+    const choices = (html: string) => html.match(/<span lang="nl" class="choice-nl">.*?<\/span><\/span>/g) ?? [];
+    for (const c of choices(render(false))) expect(c).toContain('class="spoken-word"');
+    expect(choices(render(false))).toHaveLength(2);
+    expect(render(true)).toMatch(/chat-bubble-given"><span class="chat-line" lang="nl"><span class="spoken-word">/);
+  });
+});

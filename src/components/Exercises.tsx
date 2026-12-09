@@ -1207,7 +1207,8 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
         </div>
         <div className="chat-row chat-me">
           <div className={`chat-bubble chat-bubble-me ${mine}`} aria-live="polite">
-            {picked ? <span className="chat-line" lang="nl">{breakable(picked.nl)}</span> : <span className="chat-blank" aria-hidden />}
+            {/* Word by word light (the owner, 9 December 2026): the reply lights up as it is said. */}
+            {picked ? <span className="chat-line" lang="nl"><SpokenWords text={picked.nl} /></span> : <span className="chat-blank" aria-hidden />}
           </div>
           <span className="chat-char"><MeAvatar className={reactClass(verdict, run, misses)} /></span>
         </div>
@@ -1236,12 +1237,12 @@ function ChatReversed({ ex, lang, locked, onAnswer, verdict, run, misses }: Prop
         <div className="chat-row chat-them">
           <span className="chat-char"><Character who={them} mood={moodFor(verdict, 'idle', true)} talking={themTalking && !meTalking} /></span>
           <div className={`chat-bubble chat-bubble-ask ${theirs}`} aria-live="polite">
-            {picked ? <span className="chat-line" lang="nl">{breakable(picked.nl)}</span> : <span className="chat-blank chat-blank-q" aria-hidden>?</span>}
+            {picked ? <span className="chat-line" lang="nl"><SpokenWords text={picked.nl} /></span> : <span className="chat-blank chat-blank-q" aria-hidden>?</span>}
           </div>
         </div>
         <div className="chat-row chat-me">
           <div className="chat-bubble chat-bubble-me chat-bubble-given">
-            <span className="chat-line" lang="nl">{breakable(reply.nl)}</span>
+            <span className="chat-line" lang="nl"><SpokenWords text={reply.nl} /></span>
             <SpeakButton glyph text={reply.nl} help={lang} voice={myVoice} />
             {/* What you answered, always under it. */}
             <span className="chat-hint">
@@ -1289,9 +1290,11 @@ function ChatChoices({ ex, lang, locked, onAnswer, correctId, voice, onPick }: P
         </span>
       )}
       // After Check every line says what it means (before, that would give the answer away).
+      // Each line lights up word by word while it is said: by its own speaker, or the right one
+      // after the answer (the owner, 9 December 2026).
       render={(o) => (
         <span className="choice-text">
-          <span lang="nl" className="choice-nl">{breakable(o.nl)}</span>
+          <span lang="nl" className="choice-nl"><SpokenWords text={o.nl} /></span>
           {locked && <Bi className="choice-gloss" text={gloss(o.id, o.en, lang)} />}
         </span>
       )}
