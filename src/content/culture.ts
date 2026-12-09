@@ -116,7 +116,7 @@ export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
  * names or whole sentences. Each term is in the English text of the page (tests/tipTerms.test.ts).
  */
 export const TIP_TERMS: Readonly<Record<string, readonly string[]>> = {
-  'c.je': ['je', 'u'],
+  'c.je': ['jij', 'u'],
   'c.arrive': ['buddy'],
   'c.accident': ['BHV’er'],
   'c.counting': ['vijfentwintig'],

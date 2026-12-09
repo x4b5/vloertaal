@@ -13,14 +13,14 @@ const t: CultureTranslation = {
     cultureTipsHint: 'Comment les choses se passent en général au travail aux Pays-Bas. Touche un conseil pour le relire.',
   },
   gloss: {
-    'c.je': '“Je” ou “u” ?',
-    'c.je.b': 'Au travail, la plupart des gens se disent “je”, souvent aussi au patron. Si tu as un doute, commence par “u” et écoute ce que font les autres. Dire “je” n’est pas impoli ici.',
-    'c.je.p': 'Je peux te dire “je” ?',
-    'c.je.s': 'Ta nouvelle responsable dit : “Zeg maar je, hoor!” Qu’est-ce qu’elle veut dire ?',
-    'c.je.o1': 'Elle veut que tu lui dises “je”.',
+    'c.je': '“Jij” ou “u” ?',
+    'c.je.b': 'Au travail, la plupart des gens se disent “jij”, souvent aussi au patron. Si tu as un doute, commence par “u” et écoute ce que font les autres. Dire “jij” n’est pas impoli ici.',
+    'c.je.p': 'Je peux te dire “jij” ?',
+    'c.je.s': 'Ta nouvelle responsable dit : “Zeg maar jij, hoor!” Qu’est-ce qu’elle veut dire ?',
+    'c.je.o1': 'Elle veut que tu lui dises “jij”.',
     'c.je.o2': 'Elle te demande de dire quelque chose.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.je.o3': 'Elle veut que tu parles plus poliment.', // nagelezen (2e lezing) // nagelezen AI 22 nov
-    'c.je.w': '“Zeg maar je”, c’est gentil : elle veut moins de distance. Dans beaucoup d’entreprises néerlandaises, c’est normal de dire “je” à un responsable.',
+    'c.je.w': '“Zeg maar jij”, c’est gentil : elle veut moins de distance. Dans beaucoup d’entreprises néerlandaises, c’est normal de dire “jij” à un responsable.',
     'c.names': 'Le prénom et une poignée de main',
     'c.names.b': 'Le premier jour, serre la main rapidement, regarde la personne et dis ton prénom. Les collègues et les responsables utilisent en général les prénoms.',
     'c.names.p': { m: 'Salut, je suis Ali. Je suis nouveau ici.', f: 'Salut, je suis Ali. Je suis nouvelle ici.', x: 'Salut, je suis Ali. Je viens d’arriver ici.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)

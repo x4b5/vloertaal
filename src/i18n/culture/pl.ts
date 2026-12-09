@@ -13,14 +13,14 @@ const t: CultureTranslation = {
     cultureTipsHint: 'Jak zwykle wygląda praca w holenderskiej firmie. Dotknij wskazówki, aby przeczytać ją jeszcze raz.',
   },
   gloss: {
-    'c.je': '„Je” czy „u”?',
-    'c.je.b': 'W pracy większość ludzi mówi do siebie „je”, często także do szefa. Jeśli nie masz pewności, zacznij od „u” i posłuchaj, jak mówią inni. Mówienie „je” nie jest tu niegrzeczne.',
-    'c.je.p': 'Czy mogę mówić do ciebie „je”?',
-    'c.je.s': 'Twoja nowa kierowniczka mówi: „Zeg maar je, hoor!” Co ma na myśli?',
-    'c.je.o1': { m: 'Chce, żebyś mówił do niej „je”.', f: 'Chce, żebyś mówiła do niej „je”.', x: 'Chce, żeby mówiono do niej „je”.' }, // x: nieuw, nalezen // nagelezen AI 31 okt // nagelezen AI 22 nov
+    'c.je': '„Jij” czy „u”?',
+    'c.je.b': 'W pracy większość ludzi mówi do siebie „jij”, często także do szefa. Jeśli nie masz pewności, zacznij od „u” i posłuchaj, jak mówią inni. Mówienie „jij” nie jest tu niegrzeczne.',
+    'c.je.p': 'Czy mogę mówić do ciebie „jij”?',
+    'c.je.s': 'Twoja nowa kierowniczka mówi: „Zeg maar jij, hoor!” Co ma na myśli?',
+    'c.je.o1': { m: 'Chce, żebyś mówił do niej „jij”.', f: 'Chce, żebyś mówiła do niej „jij”.', x: 'Chce, żeby mówiono do niej „jij”.' }, // x: nieuw, nalezen // nagelezen AI 31 okt // nagelezen AI 22 nov
     'c.je.o2': { m: 'Prosi, żebyś coś powiedział.', f: 'Prosi, żebyś coś powiedziała.', x: 'Prosi cię o kilka słów.' }, // nagelezen (2e lezing) // x: nieuw, nalezen // nagelezen AI 22 nov
     'c.je.o3': { m: 'Chce, żebyś mówił grzeczniej.', f: 'Chce, żebyś mówiła grzeczniej.', x: 'Chce, żeby mówiono do niej grzeczniej.' }, // nagelezen (2e lezing) // x: nieuw, nalezen // nagelezen AI 31 okt // nagelezen AI 22 nov
-    'c.je.w': '„Zeg maar je” to coś miłego: chce mniejszego dystansu. W wielu holenderskich firmach mówienie „je” do przełożonego jest normalne.',
+    'c.je.w': '„Zeg maar jij” to coś miłego: chce mniejszego dystansu. W wielu holenderskich firmach mówienie „jij” do przełożonego jest normalne.',
     'c.names': 'Imiona i uścisk dłoni',
     'c.names.b': 'Pierwszego dnia krótko uściśnij dłoń, spójrz na tę osobę i powiedz swoje imię. Koledzy i kierownicy zwykle mówią do siebie po imieniu.',
     'c.names.p': 'Cześć, jestem Ali. Jestem tu nowy.',

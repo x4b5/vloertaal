@@ -13,14 +13,14 @@ const t: CultureTranslation = {
     cultureTipsHint: 'Wie es an einem niederländischen Arbeitsplatz meistens läuft. Tippe auf einen Tipp, um ihn noch einmal zu lesen.',
   },
   gloss: {
-    'c.je': '„Je“ oder „u“?',
-    'c.je.b': 'Bei der Arbeit sagen die meisten Leute „je“ zueinander, oft auch zum Chef. Wenn du nicht sicher bist, fang mit „u“ an und hör, was die anderen machen. „Je“ sagen ist hier nicht unhöflich.',
-    'c.je.p': 'Darf ich „je“ zu dir sagen?',
-    'c.je.s': 'Deine neue Vorgesetzte sagt: „Zeg maar je, hoor!“ Was meint sie?',
-    'c.je.o1': 'Sie möchte, dass du „je“ zu ihr sagst.',
+    'c.je': '„Jij“ oder „u“?',
+    'c.je.b': 'Bei der Arbeit sagen die meisten Leute „jij“ zueinander, oft auch zum Chef. Wenn du nicht sicher bist, fang mit „u“ an und hör, was die anderen machen. „Jij“ sagen ist hier nicht unhöflich.',
+    'c.je.p': 'Darf ich „jij“ zu dir sagen?',
+    'c.je.s': 'Deine neue Vorgesetzte sagt: „Zeg maar jij, hoor!“ Was meint sie?',
+    'c.je.o1': 'Sie möchte, dass du „jij“ zu ihr sagst.',
     'c.je.o2': 'Sie bittet dich, etwas zu sagen.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.je.o3': 'Sie möchte, dass du höflicher sprichst.', // nagelezen (2e lezing) // nagelezen AI 22 nov
-    'c.je.w': '„Zeg maar je“ ist freundlich: Sie möchte weniger Abstand. In vielen niederländischen Firmen ist es normal, „je“ zur Vorgesetzten oder zum Vorgesetzten zu sagen.',
+    'c.je.w': '„Zeg maar jij“ ist freundlich: Sie möchte weniger Abstand. In vielen niederländischen Firmen ist es normal, „jij“ zur Vorgesetzten oder zum Vorgesetzten zu sagen.',
     'c.names': 'Vornamen und Händeschütteln',
     'c.names.b': 'Gib am ersten Tag kurz die Hand, schau die Person an und sag deinen Vornamen. Kollegen und Chefs sprechen sich meistens mit dem Vornamen an.',
     'c.names.p': 'Hallo, ich bin Ali. Ich bin neu hier.',
