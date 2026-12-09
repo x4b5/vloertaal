@@ -63,6 +63,14 @@ describe('a word that reads as an abbreviation when it stands alone (the owner, 
     expect(sayAs('digid')).toBe('die-gie-dee');
   });
 
+  it('says the tile "de" as "duh", not as the letter "dee" (the owner, 9 December 2026)', () => {
+    expect(sayAs('de')).toBe('duh');
+    expect(sayAs('De')).toBe('duh');
+    expect(minTake('de')).toBe(ALONE_TAKE);
+    expect(sayAs('de helm')).toBe('de helm');
+    expect(minTake('Pak de helm.')).toBe(0);
+  });
+
   it('leaves the word alone inside a line', () => {
     expect(sayAs('tot ziens')).toBe('tot ziens');
     expect(sayAs('Ik werk tot vijf uur.')).toBe('Ik werk tot vijf uur.');
