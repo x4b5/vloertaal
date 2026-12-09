@@ -1190,7 +1190,7 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
         <div className="chat-row chat-them">
           <span className="chat-char"><Character who={them} mood={moodFor(verdict, 'idle', true)} talking={themTalking && !meTalking} /></span>
           <div className="chat-bubble">
-            <span className="chat-line" lang="nl">{breakable(prompt.nl)}</span>
+            <span className="chat-line" lang="nl"><SpokenWords text={prompt.nl} /></span>
             <SpeakButton glyph text={prompt.nl} help={lang} voice={voiceFor(them)} />
             {/* What was asked: only after the answer. First the learner listens and reads the
                 Dutch (the speaker, and every reply has its own); with the translation in view
@@ -1410,7 +1410,7 @@ export function SnapExercise({ ex, lang, locked, onAnswer, verdict, run, misses 
           <div className="chat-bubble snap-bubble">
             {locked ? (
               <>
-                <span className="chat-line" lang="nl">{breakable(sentence.nl)}</span>
+                <span className="chat-line" lang="nl"><SpokenWords text={sentence.nl} /></span>
                 <SpeakButton glyph slow text={sentence.nl} help={lang} voice={theirVoice} />
                 <span className="chat-hint">
                   <Bi text={gloss(sentence.id, sentence.en, lang)} />

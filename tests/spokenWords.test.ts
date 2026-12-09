@@ -54,3 +54,21 @@ describe('the lines of a chat', () => {
     expect(render(true)).toMatch(/chat-bubble-given"><span class="chat-line" lang="nl"><span class="spoken-word">/);
   });
 });
+
+describe('the lines of "Wat zeg je?"', () => {
+  // The owner, 9 December 2026: tapping a speaker lights the words of its line while it is said,
+  // also in the speaking turn: the colleague's line and, once said, your reply.
+  it('are written word by word', async () => {
+    const { SpeakExercise } = await import('../src/components/Speaking');
+    const { findLesson } = await import('../src/content/curriculum');
+    const { getHelpLanguage } = await import('../src/i18n/all');
+    const d = findLesson('l.hello')!.lesson.dialogues![0];
+    const html = renderToStaticMarkup(createElement(SpeakExercise as never, {
+      ex: { kind: 'speak', item: { ...d.reply }, turn: d }, lang: getHelpLanguage('pl'), onAnswer: () => {}, phaseForShot: 'review',
+    } as never));
+    const lines = html.match(/<span class="chat-line" lang="nl">.*?<\/span><\/span>/g) ?? [];
+    expect(lines).toHaveLength(2);
+    for (const l of lines) expect(l).toContain('class="spoken-word"');
+    expect(plain(lines.join('|'))).toBe(`${d.prompt.nl}|${d.reply.nl}`);
+  });
+});

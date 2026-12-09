@@ -2,7 +2,6 @@ import { useCallback, useEffect, useRef, useState, type MouseEvent as ReactMouse
 import { gloss, langTag, mapText, said, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { autoSpeak, onSpeech, speak, stopSpeech } from '../lib/audio';
-import { breakable } from '../lib/dutch';
 import type { Exercise } from '../lib/exercises';
 import { sentencePicture } from '../lib/exercises';
 import {
@@ -23,6 +22,7 @@ import { HelpSay } from './HelpSay';
 import { SituationText } from './SituationText';
 import { CheckIcon, LockIcon, SpeakerIcon } from './Icons';
 import { SpeakButton } from './SpeakButton';
+import { SpokenWords } from './SpokenWords';
 import { focusIsLost } from './useFocusLost';
 
 /** Held this long (ms) before letting go: a hold (let go = done), not a tap. */
@@ -659,7 +659,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   const yours = revealed ? (
     <>
       {/* Your line, to hear again (after recording, the example and your try played by themselves). */}
-      <span className="chat-line" lang="nl">{breakable(item.nl)}</span>
+      <span className="chat-line" lang="nl"><SpokenWords text={item.nl} /></span>
       <SpeakButton glyph text={item.nl} help={lang} voice={voice} />
       {!(work && !moment) && <span className="chat-hint"><Bi text={meaning} /></span>}
     </>
@@ -674,7 +674,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
             <span className="chat-char"><Character who={them} /></span>
             <div className="chat-bubble">
               {/* Hidden while recording (its sound would be recorded too), its place kept. */}
-              <span className="chat-line" lang="nl">{breakable(turn.prompt.nl)}</span>
+              <span className="chat-line" lang="nl"><SpokenWords text={turn.prompt.nl} /></span>
               <SpeakButton glyph text={turn.prompt.nl} help={lang} voice={themVoice} className={recording ? 'say-model-off' : undefined} />
               <span className="chat-hint"><Bi text={gloss(turn.prompt.id, turn.prompt.en, lang)} /></span>
             </div>
@@ -725,7 +725,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
               <Bi className="say-meaning" text={meaning} />
             </>
           ) : (
-            <NlPair content nlFirst nl={breakable(item.nl)} nlClass="say-nl" dir="ltr" className="say-meaning" text={meaning} />
+            <NlPair content nlFirst nl={<SpokenWords text={item.nl} />} nlClass="say-nl" dir="ltr" className="say-meaning" text={meaning} />
           )}
         </div>
         {/* The model is one tap away, also after recording. Hidden while recording (its sound
