@@ -72,7 +72,7 @@ const lines: Record<string, string> = {
   'Online gekocht? Dan heb je meestal 14 dagen bedenktijd. Bewaar je bonnetje.': 'Zakupy przez internet? Wtedy masz zwykle 14 dni na namysł. Zachowaj paragon.',
   'Onveilig? Zeg het meteen. Bij groot gevaar mag je stoppen.': 'Niebezpiecznie? Powiedz to od razu. Przy dużym zagrożeniu możesz przerwać pracę.',
   'Ook bij stukloon krijg je minstens het minimumloon per uur.': 'Także przy pracy na akord (stukloon) dostajesz co najmniej płacę minimalną za godzinę.',
-  'Op het werk zeg je meestal "je", ook tegen de baas.': 'W pracy zwykle mówisz „je” (na ty), także do szefa.',
+  'Op het werk zeg je meestal "jij", ook tegen de baas.': 'W pracy zwykle mówisz „jij” (na ty), także do szefa.',
   'Oud naar voren, nieuw naar achteren. Houd de paden vrij.': 'Stare do przodu, nowe do tyłu. Nie zastawiaj przejść.',
   'Overwerk? Schrijf de uren op, met datum en tijd.': 'Nadgodziny? Zapisz je, z datą i godziną.',
   'Pijn door je werk? Wacht niet. Zeg het op tijd.': 'Ból przez pracę? Nie czekaj. Powiedz o tym na czas.',
