@@ -11,6 +11,7 @@ import { allTiles, buildSteps, choicePictures, frontSteps, matchAsked, pastSteps
 import { shuffle } from '../lib/random';
 import { breakable, sentences, wordSize } from '../lib/dutch';
 import { SpokenWords, useWordLight } from './SpokenWords';
+import { RecordYourself } from './RecordYourself';
 import { SpeedSlider } from './SpeedSlider';
 import { useSpeakSpeed } from './useSpeakSpeed';
 import { tilesMatchLine } from '../lib/wordLight';
@@ -249,7 +250,8 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: 
   const card = useRef<HTMLDivElement>(null);
   // "Zeg het hardop" under the card (src/lib/sayAloud.ts). Followed before the word is said
   // (this effect runs before the one that says it), so its start is never missed.
-  const say = useSayAloud(word.nl, sayMode(soundOff, surelySilent(word.nl)), () => stillInMs(card.current?.querySelector('.word-pic')));
+  const mode = sayMode(soundOff, surelySilent(word.nl));
+  const say = useSayAloud(word.nl, mode, () => stillInMs(card.current?.querySelector('.word-pic')));
   useEffect(() => { if (say.shown) onSayShown?.(); }, [say.shown]); // eslint-disable-line react-hooks/exhaustive-deps
   // "Tap to hear" on the word cards of the first lessons only: the word plays by itself, and after
   // a few cards the big speaker says it (the owner's choice, 2 November 2026). A screen reader
@@ -289,6 +291,9 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: 
       </div>
       {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). */}
       {!dutchUi(lang) && <SayAloudLine {...say} lang={lang} />}
+      {/* "Neem jezelf op" (the owner, 9 December 2026): say it, and hear yourself. Its place is kept
+          until the line shows. Not without sound (nothing to hear back). */}
+      {!dutchUi(lang) && mode === 'aloud' && <RecordYourself lang={lang} hidden={say.shown !== 'aloud'} />}
     </div>
   );
 }
@@ -1483,7 +1488,8 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
   const [speed] = useSpeakSpeed();
   // "Zeg het hardop" under "Zeg het zo" too (the owner, 5 November 2026): at once (the phrase does
   // not play by itself), the "your turn" sign after the learner has heard it.
-  const sayLine = useSayAloud(tip.phrase.nl, sayMode(soundOff, surelySilent(tip.phrase.nl)), () => 0, true);
+  const sayModeHere = sayMode(soundOff, surelySilent(tip.phrase.nl));
+  const sayLine = useSayAloud(tip.phrase.nl, sayModeHere, () => 0, true);
   useEffect(() => { if (part === 'say' && sayLine.shown) onSayShown?.(); }, [part, sayLine.shown]); // eslint-disable-line react-hooks/exhaustive-deps
   const talking = useTalking([tip.phrase.nl]);
   useEffect(() => { onAnswer({ correct: true }); }, [tip, part, onAnswer]);
@@ -1516,6 +1522,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
       {/* Slow the voice down to say it along with the lit words. */}
       {part === 'say' && <SpeedSlider lang={lang} />}
       {part === 'say' && !dutchUi(lang) && <SayAloudLine {...sayLine} lang={lang} />}
+      {part === 'say' && !dutchUi(lang) && sayModeHere === 'aloud' && <RecordYourself lang={lang} hidden={sayLine.shown !== 'aloud'} />}
     </div>
   );
   // Page 2 of the tip: only "Say it like this" and the phrase, big. The badge and the title were on

@@ -32,9 +32,22 @@ export function firstTimes(hint: string, n: number): boolean {
   return true;
 }
 
+/** The hint has done its work (the learner did what it explains): never show it again. */
+export function finishFirstTimes(hint: string, n: number): void {
+  const next = { ...counts(), [hint]: n };
+  memory = next;
+  try {
+    localStorage.setItem(KEY, JSON.stringify(next));
+  } catch {
+    // Private mode: for this visit only.
+  }
+}
+
 /** How often the hint was shown (tests). */
 export const timesShown = (hint: string): number => counts()[hint] ?? 0;
 
 /** Hints and how many times each is shown. */
 export const TAP_TO_HEAR_TIMES = 12; // about the word cards of the first two lessons
 export const STAMP_LATER_TIMES = 3;
+/** "Neem jezelf op" (src/components/RecordYourself.tsx): how it works, until the first recording. */
+export const RECORD_YOURSELF_TIMES = 3;

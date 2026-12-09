@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Звучить так само',
     sayAgain: 'Скажи ще раз',
     hearMine: 'Послухай себе', // nieuw, nalezen // nagelezen AI 28 nov
+    recordYourself: 'Запиши себе', // nieuw, nalezen
+    recordYourselfHow: 'Нове: торкнися мікрофона і скажи це. Потім почуєш себе. Ніхто інший цього не чує: нічого не надсилається.', // nieuw, nalezen
     speakCheckWords: { m: 'Ти сказав усі слова?', f: 'Ти сказала всі слова?', x: 'Усі слова сказано?' }, // nieuw, nalezen
     speakCheckColleague: 'Чи зрозуміли б тебе колеги?', // nieuw, nalezen
     thenNow: 'Тоді й зараз', // nieuw, nalezen // nagelezen AI 28 nov

@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'مثل هم است',
     sayAgain: 'دوباره بگویید',
     hearMine: 'صدای خود را بشنوید', // nieuw, nalezen // nagelezen AI 28 nov
+    recordYourself: 'صدای خود را ثبت کنید', // nieuw, nalezen
+    recordYourselfHow: 'جدید: روی میکروفون بزنید و آن را بگویید. بعد صدای خود را می‌شنوید. هیچ کس دیگر آن را نمی‌شنود: چیزی فرستاده نمی‌شود.', // nieuw, nalezen
     speakCheckWords: 'همه کلمه‌ها را گفتید؟', // nieuw, nalezen
     speakCheckColleague: 'آیا همکاران شما گپ شما را می‌فهمند؟', // nieuw, nalezen
     thenNow: 'قبلاً و حالا', // nieuw, nalezen // nagelezen AI 28 nov
