@@ -17,11 +17,20 @@ export const monthYear = (day: string): string => `${MONTHS[Number(day.slice(5, 
 export const RULES_CHECKED = monthYear(LAW_CHECKED);
 
 /**
+ * Werkregels has no recorded voices yet (docs/opnames.md: the recordings are for the Taal track):
+ * the phone's own voice reads every text, so a word can sound odd ("plannen", "appt") and it
+ * differs per phone. Said in the beta line and on "Goed om te weten", so a learner or a tester
+ * knows it is the voice, not the text (the owner, 9 December 2026). Drop it once the track has
+ * recordings.
+ */
+export const RULES_VOICE = 'De stem is nog een computerstem. Soms klinkt een woord vreemd.';
+
+/**
  * Werkregels is live as a beta (src/lib/track.ts): experts have not checked every fact yet. The
  * first line of the disclaimer says so, with where to report a mistake. Drop it (and the "bèta"
  * tag in the language list) once the expert check of docs/werkregels-bronnen.md is done.
  */
-export const RULES_BETA = 'Werkregels is nog een bètaversie. De uitleg is nog niet nagekeken door een expert. Zie je een fout? Mail naar hoi@vloertaal.nl.';
+export const RULES_BETA = `Werkregels is nog een bètaversie. De uitleg is nog niet nagekeken door een expert. ${RULES_VOICE} Zie je een fout? Mail naar hoi@vloertaal.nl.`;
 
 /** Shown under every `rule` step with `rule: 'geschreven'` (law, contract or cao). */
 export const RULES_ADVICE = 'Algemene informatie. Vraag voor jouw situatie je werkgever, een vakbond of het Juridisch Loket.';
@@ -57,6 +66,7 @@ export const RULES_NOTICE = [
   RULES_COUNTRY,
   'Regels kunnen veranderen. Bijgewerkt: ' + RULES_CHECKED + '.',
   'Gaat het om jouw situatie? Vraag je werkgever, een vakbond of het Juridisch Loket.',
+  RULES_VOICE,
 ];
 
 /** Shown in the Hulp tab to a learner who works in Belgium (Settings: "In welk land werk je?"). */
@@ -225,6 +235,7 @@ export const RULES_NOTICE_BE = [
   RULES_COUNTRY_BE,
   'Regels kunnen veranderen. Bijgewerkt: ' + RULES_CHECKED + '.',
   'Gaat het om jouw situatie? Vraag je werkgever, een vakbond of het justitiehuis.',
+  RULES_VOICE,
 ];
 
 /** The disclaimer of the Belgian course (RULES_DISCLAIMER). */
