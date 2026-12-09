@@ -273,8 +273,11 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
         <>
           {fan.map(([fx, top, w0, w1, turn]) => <path key={fx} d={fingerPath(fx, -22, top, w0, w1)} fill={s} transform={`rotate(${turn} ${fx} -22)`} />)}
           <path d="M-9.8 -26.4H9.8Q11.8 -26.4 11.9 -24.4L12.1 -10Q12 -5 8.4 0.6H-8L-12.4 -6V-24.4Q-12.2 -26.4 -9.8 -26.4Z" fill={s} />
-          {/* The thumb, from low on the side of the palm, out and up */}
-          <path d={fingerPath(-9.8, -4, -26, 9.4, 6.4)} fill={s} transform="rotate(-30 -9.8 -4)" />
+          {/* The thumb, from low on the side of the palm, out and up. One shape with the ball of the
+              thumb: its outer edge runs in a curve into the wrist. As a straight finger laid over the
+              palm, its flat end stuck out next to the palm's cut corner and read as a bite out of
+              the hand (9 December 2026). */}
+          <path d="M-15.9 -5.9L-22 -18.7A3.2 3.2 0 0 1 -16.4 -21.9L-5.7 -6.4L-8 0.6C-11 0.6 -14 -1.9 -15.9 -5.9Z" fill={s} />
           {crease('M-5.4 -30V-25.6M0.6 -31.4V-26M6.2 -29.4V-25.4', 1.1, 0.6, true)}
           {crease('M-7 -20Q-4 -10 0 -4', 1.4, 0.7)}
           {crease('M-9.8 -38.4Q-8.4 -37.9 -7 -38.5M-3.8 -41Q-2.4 -40.5 -1 -41.1M2.4 -39.5Q3.8 -39 5.2 -39.4M8.2 -34.6Q9.5 -34 10.6 -34.3', 1.1, 0.45, true)}
