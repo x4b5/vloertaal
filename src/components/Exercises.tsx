@@ -1213,7 +1213,13 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
         <div className="chat-row chat-me">
           <div className={`chat-bubble chat-bubble-me ${mine}`} aria-live="polite">
             {/* Word by word light (the owner, 9 December 2026): the reply lights up as it is said. */}
-            {picked ? <span className="chat-line" lang="nl"><SpokenWords text={picked.nl} /></span> : <span className="chat-blank" aria-hidden />}
+            {/* With its own speaker, as the colleague's line (the owner, 9 December 2026): hear the reply again. */}
+            {picked ? (
+              <>
+                <span className="chat-line" lang="nl"><SpokenWords text={picked.nl} /></span>
+                <SpeakButton glyph text={picked.nl} help={lang} voice={myVoice} />
+              </>
+            ) : <span className="chat-blank" aria-hidden />}
           </div>
           <span className="chat-char"><MeAvatar className={reactClass(verdict, run, misses)} /></span>
         </div>
@@ -1242,7 +1248,12 @@ function ChatReversed({ ex, lang, locked, onAnswer, verdict, run, misses }: Prop
         <div className="chat-row chat-them">
           <span className="chat-char"><Character who={them} mood={moodFor(verdict, 'idle', true)} talking={themTalking && !meTalking} /></span>
           <div className={`chat-bubble chat-bubble-ask ${theirs}`} aria-live="polite">
-            {picked ? <span className="chat-line" lang="nl"><SpokenWords text={picked.nl} /></span> : <span className="chat-blank chat-blank-q" aria-hidden>?</span>}
+            {picked ? (
+              <>
+                <span className="chat-line" lang="nl"><SpokenWords text={picked.nl} /></span>
+                <SpeakButton glyph text={picked.nl} help={lang} voice={voiceFor(them)} />
+              </>
+            ) : <span className="chat-blank chat-blank-q" aria-hidden>?</span>}
           </div>
         </div>
         <div className="chat-row chat-me">
