@@ -79,6 +79,7 @@ import groupCustomers from './groupCustomers';
 import groupDieren from './groupDieren';
 import groupHotel from './groupHotel';
 import groupBeeld from './groupBeeld';
+import groupAbstract from './groupAbstract';
 import groupHomeinstall from './groupHomeinstall';
 import groupEvbike from './groupEvbike';
 import groupFoodintake from './groupFoodintake';
@@ -235,6 +236,8 @@ const words: Record<string, () => JSX.Element> = {
   ...group66,
   // More words with a picture (the owner, 9 December 2026): words that had none but do have one plain scene.
   ...groupBeeld,
+  // Abstract words in five families (the owner, 9 December 2026): one template per family.
+  ...groupAbstract,
 };
 export default words;
 export const url: string = import.meta.url;

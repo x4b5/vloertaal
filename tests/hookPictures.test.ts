@@ -24,10 +24,22 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   // More words with a picture (the owner, 9 December 2026, src/pictures/groupBeeld.tsx): one plain
   // scene each, but a word of the same lesson looks too much like it, or it needs the gloss.
   'w.welkom', 'w.ondervierogen', 'w.uitbetalen', 'w.toeslag', 'w.ontslag', 'w.reisplanner', 'w.achteraan', 'w.vooraan',
-  'w.klaarleggen', 'w.onderspanning', 'w.spanningsloos', 'w.millimeter', 'w.aanwezig', 'w.afwezig', 'w.momentje', 'w.op', 'w.groot'];
+  'w.klaarleggen', 'w.onderspanning', 'w.spanningsloos', 'w.millimeter', 'w.aanwezig', 'w.afwezig', 'w.momentje', 'w.op', 'w.groot',
+  // Abstract words in five families (the owner, 9 December 2026, src/pictures/groupAbstract.tsx):
+  // one template per family, the meaning in the difference, so never one alone as an answer.
+  // Wie (overrides the owner's choice of 5 December 2026 for ik, jij, wij, ze):
+  'w.ik', 'w.jij', 'w.wij', 'w.ze',
+  // Borden:
+  'w.moeten', 'w.mogen', 'w.verplicht', 'w.ikmoet', 'w.ikmag',
+  // Gesprek:
+  'w.klopt', 'w.vraag', 'w.onderbreken', 'w.uitpraten', 'w.doorvragen', 'w.misverstand', 'w.uitleg',
+  // Tijd:
+  'w.gisteren', 'w.vanochtend', 'w.nu', 'w.meteen', 'w.straks', 'w.later', 'w.al', 'w.nogniet', 'w.altijd', 'w.nooit',
+  // Hoeveelheid:
+  'w.genoeg', 'w.teveel', 'w.meer', 'w.meerdan', 'w.alles'];
 
 describe('memory pictures', () => {
-  it('thirty-four hard words have one, and each has its drawing', async () => {
+  it('sixty-five hard words have one, and each has its drawing', async () => {
     const hooks = allWords.filter((w) => w.picture === 'hook').map((w) => w.id);
     expect(new Set(hooks)).toEqual(new Set(HOOKS));
     const words = (await import('../src/pictures/words')).default as Record<string, unknown>;
@@ -45,7 +57,8 @@ describe('memory pictures', () => {
   });
 
   it('never stand as a picture in a choice or a match', () => {
-    for (const id of ['l.housing', 'l.payslip', 'l.leave', 'l.illness', 'l.backtowork', 'l.howto', 'l.onoff', 'l.power', 'l.stagedays', 'l.themepark', 'l.extra', 'l.rights', 'l.shelves', 'l.fifo']) {
+    for (const id of ['l.housing', 'l.payslip', 'l.leave', 'l.illness', 'l.backtowork', 'l.howto', 'l.onoff', 'l.power', 'l.stagedays', 'l.themepark', 'l.extra', 'l.rights', 'l.shelves', 'l.fifo',
+      'l.pronouns', 'l.mustcan', 'l.mustmay', 'l.listen', 'l.clear', 'l.order', 'l.yesterday', 'l.notyet', 'l.calm']) {
       const { lesson } = findLesson(id)!;
       for (const seed of [1, 2, 3, 7, 42]) {
         for (const ex of buildLesson(lesson, { review: false, seed })) {

@@ -158,6 +158,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // 440 with "Basis" (u.basis, 5 December 2026; owner's choice, 5 December 2026, after the
     // didactics review): its 13 small words have no picture (ik, jij, wij, ze, the six "ik" forms,
     // niet, geen, meer dan) and "veel" a memory picture; its 18 numbers are drawn as labels.
+    // Since 9 December 2026 (the owner: "work out all families") ik, jij, wij, ze, ik moet, ik mag
+    // and meer dan have a memory picture too (src/pictures/groupAbstract.tsx); niet and geen still none.
     for (const id of ['w.ik', 'w.ikben', 'w.niet', 'w.meerdan', 'w.veel']) expect(abstract).toContain(id);
     for (const id of ['w.een', 'w.twaalf', 'w.twintig']) expect(abstract).not.toContain(id);
     // 441 with "Ontvangst, bakken en vlees" (6 December 2026): vooraan, like achteraan.
@@ -165,6 +167,11 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // 439 with more words with a picture (the owner, 9 December 2026, src/pictures/groupBeeld.tsx):
     // de hulpdiensten and uitvallen are drawn; 17 others got a memory picture and stay here.
     for (const id of ['w.hulpdiensten', 'w.uitvallen']) expect(abstract).not.toContain(id);
+    // Abstract words in five families (the owner, 9 December 2026, src/pictures/groupAbstract.tsx):
+    // 31 got a memory picture (wie, borden, gesprek, tijd, hoeveelheid) and stay here; grammar words
+    // (dus, want, omdat, niet, geen) and rights stay without.
+    for (const id of ['w.ik', 'w.moeten', 'w.klopt', 'w.nu', 'w.genoeg']) expect(abstract).toContain(id);
+    for (const id of ['w.niet', 'w.geen', 'w.want', 'w.recht']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe(false);
     expect(abstract.length).toBe(439);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
@@ -191,8 +198,9 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // after the didactics review): 13 more with no picture (409) and 1 more memory picture (veel: 17).
     // "Ontvangst, bakken en vlees" (6 December 2026): vooraan, like achteraan (410).
     // More words with a picture (the owner, 9 December 2026): 2 drawn, 17 memory pictures (391, 34).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(391);
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(34);
+    // Abstract words in five families (the owner, 9 December 2026): 31 more memory pictures (360, 65).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(360);
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(65);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
       'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen',

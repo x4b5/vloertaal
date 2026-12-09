@@ -332,7 +332,7 @@ const coreUnits: Unit[] = [
         id: 'l.mustmay',
         title: 'Must, or may you choose?',
         words: [
-          { id: 'w.moeten', nl: 'moeten', en: 'to have to, must', emoji: '🟥', picture: false },
+          { id: 'w.moeten', nl: 'moeten', en: 'to have to, must', emoji: '🟥', picture: 'hook' },
           { id: 'w.niethoeven', nl: 'niet hoeven', en: 'not to have to', emoji: '⬜', picture: false },
           { id: 'w.nodig', nl: 'nodig', en: 'needed, necessary', emoji: '❗', picture: false },
           { id: 'w.vrijwillig', nl: 'vrijwillig', en: 'voluntary, by choice', emoji: '🙋', picture: false },
@@ -748,7 +748,7 @@ const laterUnits: Unit[] = [
         ['diploma', 'het diploma', 'the diploma', '📜'],
         ['waarderen', 'laten waarderen', 'to have (a diploma) assessed', '🔎', false],
         ['training', 'de training', 'the training', '🏋️'],
-        ['verplicht', 'verplicht', 'required, compulsory', '❗', false],
+        ['verplicht', 'verplicht', 'required, compulsory', '❗', 'hook'],
         ['werktijd', 'de werktijd', 'the working time', '🕰️'],
         ['verderkomen', 'verder komen', 'to get ahead', '📈', false],
       ],
@@ -958,7 +958,7 @@ const laterUnits: Unit[] = [
         ['bewaren', 'bewaren', 'to keep', '🗄️'],
         ['bijwerken', 'bijwerken', 'to update', '🔃', false],
         ['gratis', 'gratis', 'free (no cost)', '🎁'],
-        ['nooit', 'nooit', 'never', '⛔', false],
+        ['nooit', 'nooit', 'never', '⛔', 'hook'],
       ],
       [
         ['Ik zoek een nieuwe baan.', 'I am looking for a new job.'],
@@ -4115,12 +4115,12 @@ export const doUnit = unit('do', 'Instructions', 'Instructies', '👉', '#b45309
     'order',
     'First this, then that',
     [
-      ['nu', 'nu', 'now', '⏰', false],
+      ['nu', 'nu', 'now', '⏰', 'hook'],
       ['dan', 'dan', 'then', '⏩', false],
-      ['altijd', 'altijd', 'always', '♾️', false],
-      ['genoeg', 'genoeg', 'enough', '👌', false],
-      ['meer', 'meer', 'more', '➕', false],
-      ['alles', 'alles', 'everything', '💯', false],
+      ['altijd', 'altijd', 'always', '♾️', 'hook'],
+      ['genoeg', 'genoeg', 'enough', '👌', 'hook'],
+      ['meer', 'meer', 'more', '➕', 'hook'],
+      ['alles', 'alles', 'everything', '💯', 'hook'],
     ],
     [
       ['Eerst dit, dan dat.', 'First this, then that.'],
@@ -5616,7 +5616,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
       ['opgeruimd', 'opgeruimd', 'tidied up (from opruimen: to tidy up)', '🧹'],
       ['schoongemaakt', 'schoongemaakt', 'cleaned (from schoonmaken: to clean)', '🧽'],
       ['gecontroleerd', 'gecontroleerd', 'checked (from controleren: to check)', '☑️'],
-      ['al', 'al', 'already', '⏱️', false],
+      ['al', 'al', 'already', '⏱️', 'hook'],
       ['afgemaakt', 'afgemaakt', 'finished (from afmaken: to finish a task)', '🏁', false],
     ],
     [
@@ -5648,7 +5648,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
     'yesterday',
     'Yesterday',
     [
-      ['gisteren', 'gisteren', 'yesterday', '📅', false],
+      ['gisteren', 'gisteren', 'yesterday', '📅', 'hook'],
       ['geleden', 'geleden', 'ago ("twee dagen geleden" = two days ago)', '⏳', false],
       ['was', 'was', 'was (from zijn: to be)', '🔙', false],
       ['geweest', 'geweest', 'been (from zijn: to be)', '🚶', false],
@@ -5666,7 +5666,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
     'howwasit',
     'How did it go?',
     [
-      ['vanochtend', 'vanochtend', 'this morning', '🌅', false],
+      ['vanochtend', 'vanochtend', 'this morning', '🌅', 'hook'],
       ['ging', 'ging', 'went (from gaan: to go)', '↩️', false],
       ['gewerkt', 'gewerkt', 'worked (from werken: to work)', '👷'],
       ['geholpen', 'geholpen', 'helped (from helpen: to help)', '🤝'],
@@ -6067,7 +6067,7 @@ const hotelUnit = unit('hotel', 'Working in a hotel', 'Werken in een hotel', '�
       ['schoonmaakkar', 'de schoonmaakkar', 'the cleaning trolley', '🛒'],
       ['minibar', 'de minibar', 'the minibar (a small fridge in a hotel room)', '🧃'],
       ['sleutelkaart', 'de sleutelkaart', 'the key card', '💳'],
-      ['later', 'later', 'later', '⏳', false],
+      ['later', 'later', 'later', '⏳', 'hook'],
     ],
     [
       ['Klop twee keer aan, en zeg wie je bent.', 'Knock twice, and say who you are.'],
