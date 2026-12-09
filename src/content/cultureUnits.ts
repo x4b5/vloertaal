@@ -103,8 +103,8 @@ export const teamworkUnit: Unit = {
         { id: 'w.duidelijk', nl: 'duidelijk', en: 'clear', emoji: '🔍', picture: false },
         { id: 'w.belangrijkste', nl: 'het belangrijkste', en: 'the most important thing', emoji: '⭐', picture: false },
         { id: 'w.rustig', nl: 'rustig', en: 'calm, calmly', emoji: '😌', picture: false },
-        { id: 'w.teveel', nl: 'te veel', en: 'too much', emoji: '➕', picture: false },
-        { id: 'w.vraag', nl: 'de vraag', en: 'the question', emoji: '🙋', picture: false },
+        { id: 'w.teveel', nl: 'te veel', en: 'too much', emoji: '➕', picture: 'hook' },
+        { id: 'w.vraag', nl: 'de vraag', en: 'the question', emoji: '🙋', picture: 'hook' },
       ],
       sentences: [
         { id: 's.clear.1', nl: 'Ik zeg het kort: de machine is kapot.', en: 'I will keep it short: the machine is broken.' },
@@ -179,7 +179,7 @@ export const communicateUnit: Unit = {
         { id: 'w.lampje', nl: 'het lampje', en: 'the (warning) light', emoji: '🚨' },
         { id: 'w.komen', nl: 'komen', en: 'to come', emoji: '🫴' },
         { id: 'w.nodighebben', nl: 'nodig hebben', en: 'to need', emoji: '🤲', picture: false },
-        { id: 'w.meteen', nl: 'meteen', en: 'right away, at once', emoji: '⚡', picture: false },
+        { id: 'w.meteen', nl: 'meteen', en: 'right away, at once', emoji: '⚡', picture: 'hook' },
       ],
       sentences: [
         { id: 's.explain.1', nl: 'De band staat stil. Bij lijn twee. Kun je komen?', en: 'The belt has stopped. At line two. Can you come?' },
@@ -200,12 +200,12 @@ export const communicateUnit: Unit = {
       id: 'l.listen',
       title: 'Listening well',
       words: [
-        { id: 'w.uitpraten', nl: 'uitpraten', en: 'to finish talking (let someone finish)', emoji: '🤐', picture: false },
-        { id: 'w.onderbreken', nl: 'onderbreken', en: 'to interrupt', emoji: '✋', picture: false },
+        { id: 'w.uitpraten', nl: 'uitpraten', en: 'to finish talking (let someone finish)', emoji: '🤐', picture: 'hook' },
+        { id: 'w.onderbreken', nl: 'onderbreken', en: 'to interrupt', emoji: '✋', picture: 'hook' },
         { id: 'w.aankijken', nl: 'aankijken', en: 'to look at (someone)', emoji: '👀' },
         { id: 'w.bedoelen', nl: 'bedoelen', en: 'to mean', emoji: '💭', picture: false },
         { id: 'w.dus', nl: 'dus', en: 'so (to check what you heard)', emoji: '🔁', picture: false },
-        { id: 'w.doorvragen', nl: 'doorvragen', en: 'to ask more (until it is clear)', emoji: '❓', picture: false },
+        { id: 'w.doorvragen', nl: 'doorvragen', en: 'to ask more (until it is clear)', emoji: '❓', picture: 'hook' },
       ],
       sentences: [
         { id: 's.listen.1', nl: 'Dus eerst de dozen tellen, en dan inpakken?', en: 'So first count the boxes, and then pack?' },
@@ -229,8 +229,8 @@ export const communicateUnit: Unit = {
         { id: 'w.ademhalen', nl: 'ademhalen', en: 'to breathe', emoji: '🌬️' },
         { id: 'w.oplossen', nl: 'oplossen', en: 'to solve, to sort out', emoji: '🧩', picture: false },
         { id: 'w.druk', nl: 'druk', en: 'busy (a lot to do)', emoji: '🐝', picture: false },
-        { id: 'w.straks', nl: 'straks', en: 'later (today), in a moment', emoji: '⏳', picture: false },
-        { id: 'w.misverstand', nl: 'het misverstand', en: 'the misunderstanding', emoji: '🔀', picture: false },
+        { id: 'w.straks', nl: 'straks', en: 'later (today), in a moment', emoji: '⏳', picture: 'hook' },
+        { id: 'w.misverstand', nl: 'het misverstand', en: 'the misunderstanding', emoji: '🔀', picture: 'hook' },
       ],
       sentences: [
         { id: 's.calm.1', nl: 'Ik wil het rustig oplossen.', en: 'I want to sort it out calmly.' },
