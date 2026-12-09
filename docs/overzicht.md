@@ -31,7 +31,7 @@ Omzetten: verander `true` of `false` in het bestand uit de laatste kolom, en zet
 | --- | --- |
 | `?test` | Zet de knop Melden aan op deze telefoon. Uit met ?test=0. |
 | `?nieuw=1` | Zet "Eén app" aan op deze telefoon. Uit met ?nieuw=0. |
-| `?taal=nl` | Zet "Ik spreek al Nederlands" bovenaan de lijst met talen. |
+| `?taal=nl` | Zet "Ik spreek al (een beetje) Nederlands" bovenaan de lijst met talen. |
 | `?unit=pay` | Opent het lespad bij één onderwerp (een link van de begeleider). |
 | `#begeleiders` | Opent de pagina voor begeleiders. |
 | `#beheer` | Opent de beheerpagina (met wachtwoord). |
@@ -42,7 +42,7 @@ De hulptaal bepaalt de cursus. Deze tabel is het antwoord van de app zelf: één
 
 |  | **Taal** | **Werkregels** | **Taal met "Eén app" aan** |
 | --- | --- | --- | --- |
-| Kiest bij de start | een hulptaal (of alleen Engels) | "Ik spreek al Nederlands" | een hulptaal, op een telefoon met ?nieuw=1 |
+| Kiest bij de start | een hulptaal (of alleen Engels) | "Ik spreek al (een beetje) Nederlands" | een hulptaal, op een telefoon met ?nieuw=1 |
 | Welke cursus (lespad, onderwerpen, voortgang) | Taal | Werkregels | Taal |
 | Leert Nederlands: woorden, zinnen, gesprekjes, met spreken, tempo en "Oefen samen" | ja | nee | ja |
 | De cursus is de werkregels: verhalen, regelkaarten, "wat doe je?" | nee | ja | nee |
@@ -132,7 +132,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 ### De start, één vraag per pagina
 
-1. Kies je taal (of "Ik spreek al Nederlands").
+1. Kies je taal (of "Ik spreek al (een beetje) Nederlands").
 2. Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.
 3. Lees je makkelijk in je eigen taal? Alleen met een hulptaal. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen).
 4. De code. Staat uit zolang alles open is voor iedereen.

@@ -113,7 +113,7 @@ export const uiNl: Record<UiKey, UiText> = {
   privacyLink: 'Lees de privacyverklaring',
   routeTitle: 'Wat wil je leren?',
   routeLearn: 'Nederlands leren voor je werk, en hoe werk hier gaat',
-  routeRules: 'Ik spreek al Nederlands: alleen de werkregels',
+  routeRules: 'Ik spreek al (een beetje) Nederlands: alleen de werkregels',
   routeLearnShort: 'Nederlands leren',
   switchTitle: 'Naar Werkregels?', // nieuw, nalezen
   switchDutch: 'Alles wordt Nederlands. Je hulptaal gaat uit.', // nieuw, nalezen

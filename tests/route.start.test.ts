@@ -9,8 +9,8 @@ const html = (el: ReturnType<typeof createElement>) => renderToStaticMarkup(el);
 afterEach(() => setRulesTrack(null));
 
 /** The two learning routes (owner's choice, 31 October 2026). Since 2 November 2026 the first run
- *  has no page "Wat wil je leren?": "Ik spreek al Nederlands" is the last card of the language list. */
-describe('the first page: the language, with "Ik spreek al Nederlands" in the list', () => {
+ *  has no page "Wat wil je leren?": "Ik spreek al (een beetje) Nederlands" is the last card of the language list. */
+describe('the first page: the language, with "Ik spreek al (een beetje) Nederlands" in the list', () => {
   it('opens on the language page, also while the track is on', () => {
     setRulesTrack(true);
     const first = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
@@ -18,15 +18,15 @@ describe('the first page: the language, with "Ik spreek al Nederlands" in the li
     expect(first).not.toContain('route-page');
     expect(first).not.toContain('Wat wil je leren?');
     setRulesTrack(false);
-    expect(html(createElement(Onboarding, { onDone: () => {}, guess: null }))).not.toContain('Ik spreek al Nederlands');
+    expect(html(createElement(Onboarding, { onDone: () => {}, guess: null }))).not.toContain('Ik spreek al (een beetje) Nederlands');
   });
 
-  it('under the list, in a band fixed at the bottom: "Ik spreek al Nederlands", while the track is on', () => {
+  it('under the list, in a band fixed at the bottom: "Ik spreek al (een beetje) Nederlands", while the track is on', () => {
     setRulesTrack(true);
     const m = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
     expect(m.indexOf('>English<')).toBeLessThan(m.indexOf('onb-nl-dock'));
     expect(m.indexOf('onb-nl-dock')).toBeLessThan(m.indexOf(NL_KNOWN));
-    expect(m).toMatch(/lang-btn-nl[\s\S]*Werkregels[\s\S]*Ik spreek al Nederlands/);
+    expect(m).toMatch(/lang-btn-nl[\s\S]*Werkregels[\s\S]*Ik spreek al \(een beetje\) Nederlands/);
   });
 
   it('the guess page keeps two answers (yes, other language)', () => {

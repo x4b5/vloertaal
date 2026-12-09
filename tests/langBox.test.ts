@@ -22,7 +22,7 @@ describe('the first-run language list in its own scroll box', () => {
     expect(m.indexOf('lang-btn-missing')).toBeGreaterThan(m.indexOf('>English<'));
   });
 
-  it('"Ik spreek al Nederlands" stays outside the box, under it', () => {
+  it('"Ik spreek al (een beetje) Nederlands" stays outside the box, under it', () => {
     setRulesTrack(true);
     const m = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
     const dock = m.indexOf('onb-nl-dock');

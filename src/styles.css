@@ -1532,12 +1532,12 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .wordmark { font-family: 'Lexend Variable', 'Lexend', system-ui, sans-serif; font-weight: 700; /* the logo: keeps its own weight */ color: var(--ink-strong); letter-spacing: -0.02em; }
 .wordmark-dot { color: var(--yellow); }
 /* "Nederlands" in the language list: what the work-rules track teaches (src/i18n/meta.ts NL_MORE). */
-/* "Ik spreek al Nederlands" is the work-rules track, not a help language: in the kraft colour of
+/* "Ik spreek al (een beetje) Nederlands" is the work-rules track, not a help language: in the kraft colour of
    the labels, with the word "Werkregels" as a small tag. */
 .lang-btn.lang-btn-nl { width: 100%; flex-direction: row; align-items: center; gap: 12px; background: color-mix(in srgb, var(--kraft-light) 55%, var(--card)); border-color: var(--kraft); text-align: start; }
 .lang-btn-nl .lang-names { flex: 1; min-width: 0; }
 /* First run: the list page itself does not scroll. The head, then the languages in a box that
-   scrolls inside (src/components/ScrollBox.tsx), then "Ik spreek al Nederlands" at the bottom of
+   scrolls inside (src/components/ScrollBox.tsx), then "Ik spreek al (een beetje) Nederlands" at the bottom of
    the screen, outside the box. On a very low screen (a phone on its side) the page scrolls too. */
 .onb-lang-list {
   display: flex; flex-direction: column; box-sizing: border-box;

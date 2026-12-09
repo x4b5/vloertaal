@@ -12,7 +12,7 @@ kandidaat weten welk spoor die volgt.
 
 ## Gedaan: fase 0 (9 november 2026, zonder het model te veranderen)
 
-- **"Ik spreek al Nederlands" bovenaan** op een telefoon die Nederlands voorop zet
+- **"Ik spreek al (een beetje) Nederlands" bovenaan** op een telefoon die Nederlands voorop zet
   (`src/lib/langGuess.ts` `dutchFirst`): meteen de talenlijst, met die kaart bovenaan in plaats van
   onderaan. Eerst was dit de vraag "Spreek je Nederlands?", maar die kan juist wie geen Nederlands
   leest niet lezen (de eigenaar, 9 november). Elke taal staat in het eigen schrift: zo vindt

@@ -114,7 +114,7 @@ ${unitSections(own)}
 <p>Kies je in de app bij de vraag waar je werkt voor ‘${esc(group.nl)}’ en dan ‘${esc(page.name)}’? Dan staat ${names} al vroeg in je lespad, meteen na de eerste basisonderwerpen. Ook ${esc(focus.map((f) => `‘${f}’`).join(' en '))} komen eerder aan de beurt. Alle andere onderwerpen blijven open: je kiest zelf.</p>
 <p>Leidinggevende of werkgever in ${esc(page.short)}? Stuur je nieuwe collega’s de link naar deze pagina, of naar de pagina in hun eigen taal (hieronder). Meer tips staan bij <a href="${COACH_PATH}">Voor begeleiders en werkgevers</a>.</p></section>
 ${rules.length ? `<section aria-labelledby="rules"><h2 id="rules">Werkregels voor ${esc(page.phrase)}</h2>
-<p>Spreek je al Nederlands? Kies dan in de app “Ik spreek al Nederlands”. Dan leer je de regels op het werk, ook voor ${esc(page.phrase)}:</p>
+<p>Spreek je al Nederlands? Kies dan in de app “Ik spreek al (een beetje) Nederlands”. Dan leer je de regels op het werk, ook voor ${esc(page.phrase)}:</p>
 ${rules.map((l) => `<h3>${esc(l.title)}</h3><p>${esc(l.goal)}</p><p class="remember">Onthoud: ${esc(l.remember)}</p>`).join('\n')}
 <p><a href="${RULES_PATH}">Alle werkregels</a></p></section>` : ''}
 <a class="cta" href="${appLink(own[0].id)}">Oefen ${names} in Vloertaal →</a>
@@ -123,7 +123,7 @@ ${footer(page.path)}`,
 }
 
 /** /werkregels: the work-rules track for who speaks Dutch already, every unit and its lessons. Its
- *  button opens the app with "Ik spreek al Nederlands" on top (?taal=nl, src/lib/langGuess.ts phoneDutchFirst);
+ *  button opens the app with "Ik spreek al (een beetje) Nederlands" on top (?taal=nl, src/lib/langGuess.ts phoneDutchFirst);
  *  the Dutch dag-1 note points here (src/lib/briefjePage.ts briefjeNlPage). */
 export function rulesPage(): string {
   const all = [...rulesUnits, ...sectorRulesUnits];

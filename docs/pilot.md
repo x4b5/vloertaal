@@ -46,7 +46,7 @@ nummer, geen naam.
 2. Zeg alleen: *„Open deze link en begin. Ik kijk mee. Ik help als je echt niet verder kunt.”*
 3. De leerling doorloopt zelf de start: **taal kiezen → vrouw of man (alleen in talen die dat
    nodig hebben) → waar werk je → Nederland of België → welke kleur → les 1** („Say hello”, unit
-   „Eerste werkdag”). Wie al Nederlands spreekt, kiest onder de talen „Ik spreek al Nederlands”
+   „Eerste werkdag”). Wie al Nederlands spreekt, kiest onder de talen „Ik spreek al (een beetje) Nederlands”
    (het spoor Werkregels).
 4. De coach vult het waarneemformulier in.
 5. **Helpen pas als iemand vastzit:** ongeveer een minuut niets doen, of zelf om hulp vragen. Help

@@ -30,13 +30,13 @@ describe('"Naar Werkregels?": what changes, before the switch', () => {
     expect(settingsDepth('switch')).toBe(3);
   });
 
-  it('from the language course, "Ik spreek al Nederlands" leads on (a chevron), it does not switch at once', () => {
+  it('from the language course, "Ik spreek al (een beetje) Nederlands" leads on (a chevron), it does not switch at once', () => {
     const m = settings('route');
     const cards = m.split('max3-card-wrap').slice(1);
-    const rules = cards.find((c) => c.includes('Ik spreek al Nederlands'))!;
+    const rules = cards.find((c) => c.includes('Ik spreek al (een beetje) Nederlands'))!;
     expect(rules).toContain('max3-chev');
     // In Werkregels itself it is the current choice (no page in between).
-    expect(settings('route', 'nl').split('max3-card-wrap').slice(1).find((c) => c.includes('Ik spreek al Nederlands'))).not.toContain('max3-chev');
+    expect(settings('route', 'nl').split('max3-card-wrap').slice(1).find((c) => c.includes('Ik spreek al (een beetje) Nederlands'))).not.toContain('max3-chev');
   });
 
   it('says in the help language, with the Dutch under it, what goes and what stays; two buttons', () => {
@@ -73,6 +73,6 @@ describe('the work-rules card under the languages', () => {
     const m = html(createElement(NlCard, { onPick: () => {} }));
     expect(m).toContain('lang-mark-rules');
     expect(m).not.toContain('lang-flag');
-    expect(m).toContain('Ik spreek al Nederlands');
+    expect(m).toContain('Ik spreek al (een beetje) Nederlands');
   });
 });

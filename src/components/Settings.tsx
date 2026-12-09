@@ -429,7 +429,7 @@ export function Settings({
         return rowsOf(settingsRows(page as SettingsList, ctx));
       case 'route':
         // Two cards: "Nederlands leren" leads on to the help language (in Werkregels: to choose one
-        // first; already there: the check, and back), "Ik spreek al Nederlands" is Werkregels. From
+        // first; already there: the check, and back), "Ik spreek al (een beetje) Nederlands" is Werkregels. From
         // the language course it leads on to "Naar Werkregels?" first, which says what changes
         // (review, 9 November 2026: one tap used to switch the whole app to Dutch, unasked).
         return (
@@ -443,7 +443,7 @@ export function Settings({
             }}
             options={[
               { id: 'taal', nl: 'Nederlands leren', text: say('routeLearn'), picture: <WordPicture id="w.hallo" emoji="🗣️" size={52} />, next: dutchUi(lang) },
-              { id: 'regels', nl: 'Ik spreek al Nederlands', text: say('routeRules'), picture: <WordPicture id="w.contract" emoji="📘" size={52} />, next: !dutchUi(lang) },
+              { id: 'regels', nl: 'Ik spreek al (een beetje) Nederlands', text: say('routeRules'), picture: <WordPicture id="w.contract" emoji="📘" size={52} />, next: !dutchUi(lang) },
             ]}
           />
         );
