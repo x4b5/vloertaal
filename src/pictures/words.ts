@@ -78,6 +78,7 @@ import groupKlank4 from './groupKlank4';
 import groupCustomers from './groupCustomers';
 import groupDieren from './groupDieren';
 import groupHotel from './groupHotel';
+import groupBeeld from './groupBeeld';
 import groupHomeinstall from './groupHomeinstall';
 import groupEvbike from './groupEvbike';
 import groupFoodintake from './groupFoodintake';
@@ -232,6 +233,8 @@ const words: Record<string, () => JSX.Element> = {
   ...group64,
   ...group65,
   ...group66,
+  // More words with a picture (the owner, 9 December 2026): words that had none but do have one plain scene.
+  ...groupBeeld,
 };
 export default words;
 export const url: string = import.meta.url;

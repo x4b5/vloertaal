@@ -20,10 +20,14 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   'w.stoppen',
   // "veel" (u.basis, 5 December 2026, src/pictures/group35.tsx): a high pile of boxes, which alone
   // could be "de dozen". Owner's choice, 5 December 2026, after the didactics review.
-  'w.veel'];
+  'w.veel',
+  // More words with a picture (the owner, 9 December 2026, src/pictures/groupBeeld.tsx): one plain
+  // scene each, but a word of the same lesson looks too much like it, or it needs the gloss.
+  'w.welkom', 'w.ondervierogen', 'w.uitbetalen', 'w.toeslag', 'w.ontslag', 'w.reisplanner', 'w.achteraan', 'w.vooraan',
+  'w.klaarleggen', 'w.onderspanning', 'w.spanningsloos', 'w.millimeter', 'w.aanwezig', 'w.afwezig', 'w.momentje', 'w.op', 'w.groot'];
 
 describe('memory pictures', () => {
-  it('seventeen hard words have one, and each has its drawing', async () => {
+  it('thirty-four hard words have one, and each has its drawing', async () => {
     const hooks = allWords.filter((w) => w.picture === 'hook').map((w) => w.id);
     expect(new Set(hooks)).toEqual(new Set(HOOKS));
     const words = (await import('../src/pictures/words')).default as Record<string, unknown>;
@@ -41,7 +45,7 @@ describe('memory pictures', () => {
   });
 
   it('never stand as a picture in a choice or a match', () => {
-    for (const id of ['l.housing', 'l.payslip', 'l.leave', 'l.illness', 'l.backtowork', 'l.howto', 'l.onoff']) {
+    for (const id of ['l.housing', 'l.payslip', 'l.leave', 'l.illness', 'l.backtowork', 'l.howto', 'l.onoff', 'l.power', 'l.stagedays', 'l.themepark', 'l.extra', 'l.rights', 'l.shelves', 'l.fifo']) {
       const { lesson } = findLesson(id)!;
       for (const seed of [1, 2, 3, 7, 42]) {
         for (const ex of buildLesson(lesson, { review: false, seed })) {

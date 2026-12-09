@@ -128,7 +128,7 @@ export const teamworkUnit: Unit = {
       id: 'l.newcolleague',
       title: 'Helping a new colleague',
       words: [
-        { id: 'w.welkom', nl: 'welkom', en: 'welcome', emoji: '🙌', picture: false },
+        { id: 'w.welkom', nl: 'welkom', en: 'welcome', emoji: '🙌', picture: 'hook' },
         { id: 'w.inwerken', nl: 'inwerken', en: 'to show a new colleague the work (in the first days)', emoji: '🧭', picture: false },
         { id: 'w.stap', nl: 'de stap', en: 'the step (one small part of a task)', emoji: '👣', picture: false },
         { id: 'w.nadoen', nl: 'nadoen', en: 'to copy (do what someone showed you)', emoji: '🪞', picture: false },
@@ -362,7 +362,7 @@ export const feedbackUnit: Unit = {
         { id: 'w.scheef', nl: 'scheef', en: 'crooked, not straight', emoji: '📐' },
         { id: 'w.vriendelijk', nl: 'vriendelijk', en: 'friendly, kind', emoji: '🙂', picture: false },
         { id: 'w.concreet', nl: 'concreet', en: 'concrete, specific (with a clear example)', emoji: '🔎', picture: false },
-        { id: 'w.ondervierogen', nl: 'onder vier ogen', en: 'in private (just the two of you)', emoji: '👥', picture: false },
+        { id: 'w.ondervierogen', nl: 'onder vier ogen', en: 'in private (just the two of you)', emoji: '👥', picture: 'hook' },
       ],
       sentences: [
         { id: 's.givefeedback.1', nl: 'Dat doe je goed.', en: 'You do that well.' },

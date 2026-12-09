@@ -1,7 +1,7 @@
 /**
  * Word pictures of the sector Hotel en recreatie (u.hotel and u.recreation, 4 December 2026): one
- * file per word in ./hotel. The abstract words (op, later, groot genoeg, de beschrijving) have no
- * picture.
+ * file per word in ./hotel. The abstract words (later, de beschrijving) have no picture; "op" and
+ * "groot genoeg" have a memory picture since 9 December 2026 (./groupBeeld.tsx).
  */
 import buffet from './hotel/buffet';
 import roerei from './hotel/roerei';

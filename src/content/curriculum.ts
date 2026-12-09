@@ -669,7 +669,7 @@ export const units: Unit[] = [
         id: 'l.callhelp',
         title: 'Calling 112',
         words: [
-          { id: 'w.hulpdiensten', nl: 'de hulpdiensten', en: 'the emergency services (ambulance, fire brigade, police)', emoji: '🚑', picture: false },
+          { id: 'w.hulpdiensten', nl: 'de hulpdiensten', en: 'the emergency services (ambulance, fire brigade, police)', emoji: '🚑' },
           { id: 'w.straatnaam', nl: 'de straatnaam', en: 'the street name', emoji: '🪧' },
           { id: 'w.huisnummer', nl: 'het huisnummer', en: 'the house number', emoji: '🏡' },
           { id: 'w.aanspreekbaar', nl: 'aanspreekbaar', en: 'responsive (the person reacts when you talk to them)', emoji: '👂', picture: false },
