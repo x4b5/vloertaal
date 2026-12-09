@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Ça sonne pareil',
     sayAgain: 'Redis-le',
     hearMine: 'Écoute-toi', // nieuw, nalezen // nagelezen AI 28 nov
+    recordYourself: "Enregistre-toi", // nieuw, nalezen
+    recordYourselfHow: "Nouveau : touche le micro et dis-le. Ensuite, tu t'écoutes. Personne d'autre ne l'entend : rien n'est envoyé.", // nieuw, nalezen
     speakCheckWords: 'As-tu dit tous les mots ?', // nieuw, nalezen
     speakCheckColleague: 'Tes collègues le comprendraient-ils ?', // nieuw, nalezen
     thenNow: 'Avant et maintenant', // nieuw, nalezen // nagelezen AI 28 nov

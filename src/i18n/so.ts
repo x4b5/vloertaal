@@ -248,6 +248,8 @@ const lang: HelpLanguageSource = {
     soundsSame: "Waa isku cod", // nieuw, nalezen // nagelezen AI 28 nov
     sayAgain: "Mar kale dheh", // nieuw, nalezen // nagelezen AI 28 nov
     hearMine: "Is maqal", // nieuw, nalezen // nagelezen AI 28 nov
+    recordYourself: "Is duub", // nieuw, nalezen
+    recordYourselfHow: "Cusub: taabo makarafoonka oo dheh. Kadib waad is maqlaysaa. Qof kale ma maqlo: waxba lama diro.", // nieuw, nalezen
     speakCheckWords: "Erayada oo dhan ma dhahday?", // nieuw, nalezen
     speakCheckColleague: "Asxaabtaada shaqada ma ku fahmi lahaayeen?", // nieuw, nalezen
     thenNow: "Markaas iyo hadda", // nieuw, nalezen // nagelezen AI 28 nov
