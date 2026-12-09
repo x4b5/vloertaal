@@ -601,11 +601,43 @@ without a picture, the first round (`src/pictures/groupBeeld.tsx`) gave 19 one:
 Where it fits, a new picture reuses the app's own drawing of a thing (the train, the ambulance, the
 door mat), standing still (`Reuse` in groupBeeld.tsx): its movement belongs on its own intro card.
 
-Still without a picture, on purpose (step 4): the small words (ik, jij, niet, geen, dus, hoe, al,
-nu), the verb forms (ik ben, gedaan, ging), feelings (je zorgen maken, somber, heimwee), and rights,
+Still without a picture, on purpose (step 4): the small words (niet, geen, dus, hoe), the verb forms (ik ben, gedaan, ging), feelings (je zorgen maken, somber, heimwee), and rights,
 laws and bodies (het recht, de cao, de Arbowet, de vakbond, het UWV), where a picture would point to
 a wrong meaning.
 
 Candidates for a next round (one plain scene, to check against their lesson first): de bijrijder,
 wachten, aanspreekbaar, inwerken, nadoen, onderbreken, de vraag, de rusttijd, de verkiezing,
-verdwalen, wissen, installeren, de update, de overdracht, slagen and gezakt.
+verdwalen, wissen, installeren, de update, de overdracht, slagen and gezakt. (Onderbreken and de
+vraag went into the Gesprek family below.)
+
+### Abstracte woorden in families (9 December 2026)
+
+The owner: "think about picturing abstract words without it causing confusion", then "work out all
+families". 31 abstract words got a memory picture (`'hook'`, `src/pictures/groupAbstract.tsx`). The
+rules:
+
+1. **Build on codes the learner already knows.** The conversation of "vragen" (Bram left, Henk
+   right, a bubble each), the calendar of "morgen" and "vandaag", the round signs of the work floor
+   (blue: you must, green: you may).
+2. **One template per family; only one thing changes.** That one change is the word. Learners see
+   the template again and again, and learn to look for the change.
+3. **The meaning lies in the difference.** So a family picture is never the answer of a picture
+   choice or in a match (`'hook'`): the intro card shows it next to the gloss.
+4. **Reserved meanings.** Within these families: a yellow glow = who or what is meant; a green round
+   sign = mogen; a green tick in a bubble = "dat klopt"; a blue tick = done; an orange dot on the time
+   line = the thing; a dashed outline = not (yet) there.
+5. **Grammar words and rights stay without** (dus, want, omdat, niet, geen; het recht, de cao): a
+   picture would point to a wrong meaning.
+
+The families:
+
+| Family | Template | What changes | Words |
+|---|---|---|---|
+| Wie | Bram talks to Henk | where the yellow glow is | ik, jij, wij, ze |
+| Borden | round work sign | colour and sign; with Bram in the glow for "ik" | moeten, mogen, verplicht, ik moet, ik mag |
+| Gesprek | Bram and Henk, bubbles | the bubbles | dat klopt, de vraag, onderbreken, uitpraten, doorvragen, het misverstand, de uitleg |
+| Tijd | calendar (days); time line with a clock on "now" | where the orange dot is | gisteren, vanochtend, nu, meteen, straks, later, al, nog niet, altijd, nooit |
+| Hoeveelheid | a glass with a line; boxes | how full, how many | genoeg, te veel, meer, meer dan, alles |
+
+Ik, jij, wij and ze had no picture by the owner's choice of 5 December 2026; the owner's request of
+9 December 2026 to work out all families overrides that for these four.

@@ -175,7 +175,7 @@ export const units: Unit[] = [
           { id: 'w.moeilijk', nl: 'moeilijk', en: 'difficult', emoji: '😓', picture: 'hook' },
           { id: 'w.makkelijk', nl: 'makkelijk', en: 'easy', emoji: '😌', picture: 'hook' },
           { id: 'w.weten', nl: 'weten', en: 'to know', emoji: '💡', picture: false },
-          { id: 'w.klopt', nl: 'dat klopt', en: 'that is right', emoji: '✅', picture: false },
+          { id: 'w.klopt', nl: 'dat klopt', en: 'that is right', emoji: '✅', picture: 'hook' },
         ],
         sentences: [
           { id: 's.howto.1', nl: 'Hoe moet dit?', en: 'How do I do this?' },
@@ -262,10 +262,10 @@ export const units: Unit[] = [
         id: 'l.pronouns',
         title: 'I, you, we, they',
         words: [
-          { id: 'w.ik', nl: 'ik', en: 'I', emoji: '🙋', picture: false },
-          { id: 'w.jij', nl: 'jij', en: 'you (also: je)', emoji: '👉', picture: false },
-          { id: 'w.wij', nl: 'wij', en: 'we (also: we)', emoji: '👥', picture: false },
-          { id: 'w.ze', nl: 'ze', en: 'they (also: she)', emoji: '👫', picture: false },
+          { id: 'w.ik', nl: 'ik', en: 'I', emoji: '🙋', picture: 'hook' },
+          { id: 'w.jij', nl: 'jij', en: 'you (also: je)', emoji: '👉', picture: 'hook' },
+          { id: 'w.wij', nl: 'wij', en: 'we (also: we)', emoji: '👥', picture: 'hook' },
+          { id: 'w.ze', nl: 'ze', en: 'they (also: she)', emoji: '👫', picture: 'hook' },
         ],
         sentences: [
           { id: 's.pronouns.1', nl: 'Ik ben Jada. Wie ben jij?', en: 'I am Jada. Who are you?' },
@@ -325,10 +325,10 @@ export const units: Unit[] = [
         id: 'l.mustcan',
         title: 'I must, I can',
         words: [
-          { id: 'w.ikmoet', nl: 'ik moet', en: 'I must, I have to (from moeten)', emoji: '❗', picture: false },
+          { id: 'w.ikmoet', nl: 'ik moet', en: 'I must, I have to (from moeten)', emoji: '❗', picture: 'hook' },
           { id: 'w.ikkan', nl: 'ik kan', en: 'I can (from kunnen)', emoji: '💪', picture: false },
           { id: 'w.ikwil', nl: 'ik wil', en: 'I want (from willen)', emoji: '🙏', picture: false },
-          { id: 'w.ikmag', nl: 'ik mag', en: 'I may, I am allowed to (from mogen)', emoji: '🆗', picture: false },
+          { id: 'w.ikmag', nl: 'ik mag', en: 'I may, I am allowed to (from mogen)', emoji: '🆗', picture: 'hook' },
         ],
         sentences: [
           { id: 's.mustcan.1', nl: 'Ik moet naar de wc.', en: 'I have to go to the toilet.' },
@@ -412,7 +412,7 @@ export const units: Unit[] = [
           { id: 'w.negentien', nl: 'negentien', en: 'nineteen (19)', emoji: '1️⃣9️⃣' },
           { id: 'w.twintig', nl: 'twintig', en: 'twenty (20)', emoji: '2️⃣0️⃣' },
           { id: 'w.veel', nl: 'veel', en: 'a lot, many, much', emoji: '📦', picture: 'hook' },
-          { id: 'w.meerdan', nl: 'meer dan', en: 'more than', emoji: '⚖️', picture: false },
+          { id: 'w.meerdan', nl: 'meer dan', en: 'more than', emoji: '⚖️', picture: 'hook' },
         ],
         sentences: [
           { id: 's.twenty.1', nl: 'Twintig is meer dan tien.', en: 'Twenty is more than ten.' },
@@ -495,12 +495,12 @@ export const units: Unit[] = [
         id: 'l.notyet',
         title: 'I have not learned this yet',
         words: [
-          { id: 'w.nogniet', nl: 'nog niet', en: 'not yet', emoji: '⏳', picture: false },
-          { id: 'w.mogen', nl: 'mogen', en: 'to be allowed to, may', emoji: '🆗', picture: false },
+          { id: 'w.nogniet', nl: 'nog niet', en: 'not yet', emoji: '⏳', picture: 'hook' },
+          { id: 'w.mogen', nl: 'mogen', en: 'to be allowed to, may', emoji: '🆗', picture: 'hook' },
           { id: 'w.proberen', nl: 'proberen', en: 'to try', emoji: '🤞', picture: false },
           { id: 'w.voordoen', nl: 'voordoen', en: 'to show how (by doing it first)', emoji: '🧑‍🔧', picture: 'motion' },
           { id: 'w.gevaarlijk', nl: 'gevaarlijk', en: 'dangerous', emoji: '☠️' },
-          { id: 'w.uitleg', nl: 'de uitleg', en: 'the explanation', emoji: '💬', picture: false },
+          { id: 'w.uitleg', nl: 'de uitleg', en: 'the explanation', emoji: '💬', picture: 'hook' },
         ],
         sentences: [
           { id: 's.notyet.1', nl: 'Dit heb ik nog niet geleerd.', en: 'I have not learned this yet.', alt: ['Ik heb dit nog niet geleerd.'] },
