@@ -4,6 +4,10 @@
 schrijfregels in [`werkregels-curriculum.md`](werkregels-curriculum.md#schrijfregels-checklist-voor-redactie).
 Concept: de docent kijkt deze meetlat nog na.*
 
+*Aangevuld 9 december 2026 (regel 1, 2 en 7, nieuw: regel 8 tot en met 10), nadat dezelfde docent
+niveau 1 van Werkregels zin voor zin had nagelopen. Het patroon in haar opmerkingen: ze maakte onze
+zinnen niet korter, maar vollediger.*
+
 Vloertaal gaat uit van A2. Op dat niveau moet een tekst te volgen zijn zonder woordenboek. Deze
 meetlat zegt wanneer een zin goed genoeg is, en wanneer hij korter of eenvoudiger moet.
 
@@ -15,6 +19,8 @@ Daarom staat bij een A2-zin van "Wat kun je nu?" in de app "op weg naar A2"
 ## De regels
 
 1. **Korte zinnen.** Hooguit ongeveer 12 woorden per zin. Eén idee per zin. Twee ideeën? Twee zinnen.
+   Kort is niet hetzelfde als eenvoudig: een hele zin van 9 woorden is makkelijker dan een halve
+   van 5 (regel 8).
 2. **Gewone woorden.** Geen woorden boven A2 als er een gewoon alternatief is. Liever een paar
    woorden meer dan één moeilijk woord.
 
@@ -25,6 +31,8 @@ Daarom staat bij een A2-zin van "Wat kun je nu?" in de app "op weg naar A2"
    | eventueel, indien, mits | misschien, als, alleen als |
    | echter, desondanks | maar |
    | betreffende, inzake | over |
+   | leidinggevende | baas |
+   | beleefd, beleefder | met respect |
 
 3. **Een vakwoord mag, met uitleg.** Hoort een woord bij het onderwerp (cao, loonstrook,
    proeftijd), dan blijft het staan. De eerste keer in een les staat er één korte uitlegzin bij.
@@ -37,6 +45,30 @@ Daarom staat bij een A2-zin van "Wat kun je nu?" in de app "op weg naar A2"
 6. **Bedrijvende vorm.** "De baas betaalt je loon", niet "Je loon wordt betaald".
 7. **Woorden die de stem slecht uitspreekt, vermijden.** Bijvoorbeeld "appje" klinkt als
    "eepeetje". Is er een gewoon alternatief ("bericht"), gebruik dat.
+   Schrijf ook verder voor het oor. Een woord dat los staat, krijgt de vorm met klemtoon: "Zeg
+   maar jij", niet "Zeg maar je". Een vraag is een hele zin, dan gaat de stem omhoog: "Is het
+   duidelijk voor jou?", niet "Duidelijk?". Luister een nieuwe zin een keer af op een telefoon.
+8. **Hele zinnen.** Geen kop, spreuk of losse woorden. In een zin staat wie wat doet, in de
+   gewone volgorde. Een lezer die de taal al kent, vult een weggelaten woord vanzelf in; wie
+   leert, kan dat nog niet.
+
+   | Niet | Wel |
+   |---|---|
+   | Op tijd, en alles bij je | Ben je op tijd en heb je alles bij je? |
+   | Je ID geef je nooit af. | Je baas mag je ID niet houden. |
+   | Duidelijk? | Is het duidelijk voor jou? |
+
+9. **Zeg wat je doet of zegt.** Niet de regel in het algemeen, maar de handeling, of de zin die
+   de leerling zelf kan uitspreken.
+
+   | Niet | Wel |
+   |---|---|
+   | Laat het weten vóór je dienst begint. | Bel of app je baas vóór je dienst begint. |
+   | Knikken zonder te snappen geeft fouten. | Zeg gewoon: sorry, ik snap het nog niet. |
+
+10. **Eén lijn per les.** Eén onderwerp tegelijk, niet door elkaar. De laatste zin van het
+    verhaaltje stelt de vraag die de regelkaart beantwoordt, en de eerste vraag gaat over die
+    kaart.
 
 ## Wat niet verandert
 

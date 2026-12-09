@@ -61,7 +61,7 @@ dan dat het antwoord goed is (NT2-review, 8 november 2026: 58 keer vervangen doo
 Zie ook de meetlat voor A2-niveau: [`taal-a2.md`](taal-a2.md).
 
 
-- Taalniveau 1F (ongeveer A2). Zinnen van hooguit ongeveer 12 woorden. Eén idee per zin.
+- Taalniveau 1F (ongeveer A2). Zinnen van hooguit ongeveer 12 woorden. Eén idee per zin. Hele zinnen, geen telegramstijl: kort is niet hetzelfde als eenvoudig (meetlat, regel 8 en 9).
 - Gewone woorden. Eén vakwoord per keer, met één korte uitlegzin erbij ("Een cao is een afspraak over loon en regels voor jouw soort werk.").
 - Altijd "je", behalve als het verhaal over een ander gaat: dan gaan de vraag en de antwoorden over die persoon ("Wat kan Kevin het beste doen?"). Zie [`taal-a2.md`](taal-a2.md), regel 5. Zo min mogelijk lijdende vorm.
 - Namen wisselen: Sanne, Mohammed, Kevin, Fatima, Dewi, Piotr, Esra, Jayden (soms Malik of Ewa). Leidinggevenden: Linda, Mark, Henk. De leerling is "je", nooit standaard één naam.
