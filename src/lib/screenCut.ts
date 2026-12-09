@@ -45,7 +45,7 @@ export interface ScreenFacts {
   screenH: number;
   innerW: number;
   innerH: number;
-  /** The height the page is laid out in: the largest of a fixed full-window box, 100dvh and 100vh (px). */
+  /** The height the page is laid out in: that of a fixed box from the window's top to its bottom (px). */
   viewH: number;
   /** env(safe-area-inset-top) in px. */
   insetTop: number;
@@ -92,9 +92,14 @@ function box(style: string): number {
   return px;
 }
 
-/** The height the page is laid out in (see ScreenFacts.viewH). */
+/**
+ * The height the page is laid out in (see ScreenFacts.viewH): that of a fixed box from the window's
+ * top to its bottom, the box the bottom bars stand in. Not 100vh or 100dvh: on the same phone
+ * (9 December 2026) those read 59 px more while the fixed box was as tall as the screen, and the
+ * bottom bar then stood 59 px above the edge with nothing under it.
+ */
 export function layoutHeight(): number {
-  return Math.max(box('bottom:0'), box('height:100dvh'), box('height:100vh'));
+  return box('bottom:0');
 }
 
 /** The sizes that change only when the window does (measured with boxes: not at every scroll). */
