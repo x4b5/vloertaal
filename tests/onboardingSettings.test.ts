@@ -38,7 +38,7 @@ describe('the first-run language guess', () => {
     expect(guessHelpLang([])).toBeNull();
     expect(guessHelpLang(undefined)).toBeNull();
   });
-  it('puts "Ik spreek al Nederlands" on top only when Dutch comes before any help language', () => {
+  it('puts "Ik spreek al (een beetje) Nederlands" on top only when Dutch comes before any help language', () => {
     expect(dutchFirst(['nl-NL'])).toBe(true);
     expect(dutchFirst(['nl-BE', 'fr-BE'])).toBe(true);
     // English is passed over, as in the guess: a Dutch speaker with an English phone.

@@ -185,7 +185,7 @@ function defineStates(LANG) {
   add('onb:language', shot('language', null), null, { list: true }); // no guess from the phone: the list
   add('onb:language-guess', shot(`language&guess=${LANG}`, null)); // "Polski?" [Yes] [Other language]
   add('onb:language-list', shot(`language&guess=${LANG}&list=1`, null), null, { list: true, expect: '.chrome-back' }); // the list, with Back
-  // A phone set to Dutch: the list with "Ik spreek al Nederlands" on top (review, 9 November 2026).
+  // A phone set to Dutch: the list with "Ik spreek al (een beetje) Nederlands" on top (review, 9 November 2026).
   add('onb:language-nl-top', shot('language&nl=1', null), null, { list: true, expect: '.onb-nl-top .lang-btn-nl' });
   add('onb:gate', shot('gate'));
   add('onb:gate-typed', shot('gate'), async (p) => { await p.fill('.pw-input', 'abc'); await settle(p, 200); });
@@ -209,9 +209,9 @@ function defineStates(LANG) {
     await p.evaluate(([x, lang]) => { localStorage.setItem('vloertaal.access', 'full'); localStorage.setItem('vloertaal:v1', JSON.stringify({ onboarded: true, helpLang: lang, ...x })); }, [extra, LANG]);
     await p.reload(); await settle(p, 900);
   };
-  // The real first page is the language (since 1 November 2026); "Ik spreek al Nederlands" is the
+  // The real first page is the language (since 1 November 2026); "Ik spreek al (een beetje) Nederlands" is the
   // last card of the list (since 2 November 2026; before, a page "Wat wil je leren?" followed).
-  // The test browser is Dutch: the real first page is the list, "Ik spreek al Nederlands" on top
+  // The test browser is Dutch: the real first page is the list, "Ik spreek al (een beetje) Nederlands" on top
   // (since 9 November 2026).
   const toLangs = async () => {};
   const pickLang = async (p, name) => { await toLangs(p); await tapText(p, 'button', name); await settle(p); };
@@ -1098,11 +1098,11 @@ function defineRuleStates() {
     await p.evaluate((x) => { localStorage.setItem('vloertaal.access', 'full'); localStorage.setItem('vloertaal:v1', JSON.stringify({ onboarded: true, helpLang: 'nl', country: 'nl', ...x })); }, extra);
     await p.reload(); await settle(p, 900);
   };
-  // "Ik spreek al Nederlands": the last card of the language list (since 2 November 2026).
+  // "Ik spreek al (een beetje) Nederlands": the last card of the language list (since 2 November 2026).
   const toNlList = async (p) => { if (await p.$('.lang-guess')) { await tap(p, '.lang-guess .max3-card', 1); await settle(p); } };
   const toNlGate = async (p) => { await toNlList(p); await tap(p, '.lang-btn-nl'); await settle(p); };
   add('flow:nl-language', RULES, toNlList, { list: true, expect: '.lang-btn-nl' });
-  // Open to all (OPEN_TO_ALL): after "Ik spreek al Nederlands" the sector, no code page.
+  // Open to all (OPEN_TO_ALL): after "Ik spreek al (een beetje) Nederlands" the sector, no code page.
   add('flow:nl-gate', RULES, toNlGate, { list: true, expect: '.sector-groups' });
   // Back from the sector: the language list (Dutch has no gender page in between).
   add('flow:nl-gate-back', RULES, async (p) => { await toNlGate(p); await tap(p, '.chrome-back'); await settle(p); }, { list: true, expect: '.onb-lang-list' });

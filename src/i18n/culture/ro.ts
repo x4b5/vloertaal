@@ -13,14 +13,14 @@ const t: CultureTranslation = {
     cultureTipsHint: 'Cum merg de obicei lucrurile la un loc de muncă în Olanda. Atinge un sfat ca să-l citești din nou.',
   },
   gloss: {
-    'c.je': '„Je” sau „u”?',
-    'c.je.b': { m: 'La muncă, cei mai mulți își spun „je” unul altuia, des și șefului. Dacă nu ești sigur, începe cu „u” și ascultă ce fac ceilalți. Aici nu e nepoliticos să spui „je”.', f: 'La muncă, cei mai mulți își spun „je” unul altuia, des și șefului. Dacă nu ești sigură, începe cu „u” și ascultă ce fac ceilalți. Aici nu e nepoliticos să spui „je”.', x: 'La muncă, cei mai mulți își spun „je” unul altuia, des și șefului. Dacă nu știi sigur, începe cu „u” și ascultă ce fac ceilalți. Aici nu e nepoliticos să spui „je”.' }, // x: nieuw, nalezen // nagelezen AI 22 nov
-    'c.je.p': 'Pot să-ți spun „je”?',
-    'c.je.s': 'Noua ta șefă îți spune: „Zeg maar je, hoor!” Ce vrea să spună?',
-    'c.je.o1': 'Vrea să-i spui „je”.',
+    'c.je': '„Jij” sau „u”?',
+    'c.je.b': { m: 'La muncă, cei mai mulți își spun „jij” unul altuia, des și șefului. Dacă nu ești sigur, începe cu „u” și ascultă ce fac ceilalți. Aici nu e nepoliticos să spui „jij”.', f: 'La muncă, cei mai mulți își spun „jij” unul altuia, des și șefului. Dacă nu ești sigură, începe cu „u” și ascultă ce fac ceilalți. Aici nu e nepoliticos să spui „jij”.', x: 'La muncă, cei mai mulți își spun „jij” unul altuia, des și șefului. Dacă nu știi sigur, începe cu „u” și ascultă ce fac ceilalți. Aici nu e nepoliticos să spui „jij”.' }, // x: nieuw, nalezen // nagelezen AI 22 nov
+    'c.je.p': 'Pot să-ți spun „jij”?',
+    'c.je.s': 'Noua ta șefă îți spune: „Zeg maar jij, hoor!” Ce vrea să spună?',
+    'c.je.o1': 'Vrea să-i spui „jij”.',
     'c.je.o2': 'Îți cere să spui ceva.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.je.o3': 'Vrea să vorbești mai politicos.', // nagelezen (2e lezing) // nagelezen AI 22 nov
-    'c.je.w': '„Zeg maar je” e prietenos: vrea mai puțină distanță. În multe locuri de muncă din Olanda e normal să-i spui „je” șefului.',
+    'c.je.w': '„Zeg maar jij” e prietenos: vrea mai puțină distanță. În multe locuri de muncă din Olanda e normal să-i spui „jij” șefului.',
     'c.names': 'Prenumele și o strângere de mână',
     'c.names.b': 'În prima zi, dă scurt mâna, uită-te la persoană și spune-ți prenumele. Colegii și șefii își spun de obicei pe prenume.',
     'c.names.p': { m: 'Salut, sunt Ali. Sunt nou aici.', f: 'Salut, sunt Ali. Sunt nouă aici.', x: 'Salut, sunt Ali. Abia am început aici.' }, // x: nieuw, nalezen // nagelezen AI 22 nov

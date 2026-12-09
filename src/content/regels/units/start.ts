@@ -13,9 +13,9 @@ export const startUnit: RuleUnit = {
   color: '#ff7a00',
   lessons: [
     {
-      // Les 2.1 · Op tijd, en alles bij je
+      // Les 2.1 · Ben je op tijd en heb je alles bij je?
       id: 'r.l.start.1',
-      title: 'Op tijd, en alles bij je',
+      title: 'Ben je op tijd en heb je alles bij je?',
       goal: 'Je weet wat je meeneemt en wat "op tijd" hier betekent. Je weet wat je doet als je te laat bent.',
       remember: 'Te laat? Bel of app vóór je dienst begint.',
       steps: [
@@ -28,7 +28,7 @@ export const startUnit: RuleUnit = {
             'Haar dienst begint om 7 uur.',
             'Ze zet twee wekkers.',
             'Ze wil om kwart voor 7 binnen zijn.',
-            'Wat neemt ze mee?',
+            'En als ze toch te laat is?',
           ],
         },
         {
@@ -37,9 +37,10 @@ export const startUnit: RuleUnit = {
           emoji: '📞',
           title: 'Te laat? Bel of app vóór je dienst begint.',
           body: [
-            'Laat het weten vóór je dienst begint.',
+            'Bel of app je baas vóór je dienst begint.',
             'Dan kan het team plannen.',
-            'Te laat, zonder bericht? Dat vinden mensen hier erger dan te laat komen.',
+            'Te laat, zonder bericht?',
+            'Dat vinden mensen hier erger dan te laat komen.',
           ],
           rule: 'ongeschreven',
           key: true,
@@ -47,30 +48,30 @@ export const startUnit: RuleUnit = {
         {
           kind: 'whatdo',
           id: 'r.l.start.1.wd1',
+          situation: 'De bus is te laat. Dewi is 15 minuten te laat. Wat kan Dewi het beste doen?',
+          options: [
+            { id: 'a', text: 'Ze legt het uit als ze binnen is.', best: false, feedback: 'Dan weet het team te laat dat ze later komt.' },
+            { id: 'b', text: 'Ze rent extra hard en zegt er niets over.', best: false, feedback: 'Rennen is niet nodig. Even bellen of appen wel.' },
+            { id: 'c', text: 'Ze belt haar baas meteen, of ze stuurt een berichtje.', best: true, feedback: 'Goed. Dan kan het team plannen.' },
+          ],
+          why: 'Bel of app je baas vóór je dienst begint. Dan kan het team plannen.', whyMore: 'Te laat, zonder bericht? Dat vinden mensen hier erger dan te laat komen. Afspraak is afspraak: lukt het niet? Zeg het op tijd.',
+        },
+        {
+          kind: 'whatdo',
+          id: 'r.l.start.1.wd2',
           situation: 'Wat neemt Dewi mee op haar eerste dag?',
           options: [
             { id: 'a', text: 'Haar ID-kaart en haar bankrekeningnummer.', best: true, feedback: 'Goed. Die heeft haar werkgever nodig.' },
             { id: 'b', text: 'Haar paspoort, om bij de baas achter te laten.', best: false, feedback: 'Niet doen. Haar paspoort houdt ze altijd zelf.' },
             { id: 'c', text: 'Alleen haar telefoon. De rest staat online.', best: false, feedback: 'Haar werkgever moet haar ID echt zien.' },
           ],
-          why: 'Je werkgever moet je ID-kaart of paspoort zien en een kopie maken. Je ID geef je nooit af.', whyMore: 'Hij heeft ook je BSN nodig. Je BSN is je burgerservicenummer: je persoonlijke nummer bij de overheid. Het staat op een Nederlandse ID-kaart of paspoort. Heb je die niet? Dan staat het in de brief van de gemeente.',
-        },
-        {
-          kind: 'whatdo',
-          id: 'r.l.start.1.wd2',
-          situation: 'De bus is te laat. Dewi is 15 minuten te laat. Wat kan Dewi het beste doen?',
-          options: [
-            { id: 'a', text: 'Ze legt het uit als ze binnen is.', best: false, feedback: 'Dan weet het team te laat dat ze later komt.' },
-            { id: 'b', text: 'Ze rent extra hard en zegt er niets over.', best: false, feedback: 'Rennen is niet nodig. Even laten weten wel.' },
-            { id: 'c', text: 'Ze belt of appt haar leidinggevende meteen.', best: true, feedback: 'Goed. Dan kan het team plannen.' },
-          ],
-          why: 'Laat het weten vóór je dienst begint. Dan kan het team plannen.', whyMore: 'Te laat, zonder bericht? Dat vinden mensen hier erger dan te laat komen. Afspraak is afspraak: lukt het niet? Zeg het op tijd.',
+          why: 'Je werkgever moet je ID-kaart of paspoort zien en een kopie maken. Je baas mag je ID niet houden.', whyMore: 'Hij heeft ook je BSN nodig. Je BSN is je burgerservicenummer: je persoonlijke nummer bij de overheid. Het staat op een Nederlandse ID-kaart of paspoort. Heb je die niet? Dan staat het in de brief van de gemeente.',
         },
         // ⚖️ check: Een regel moet wel een goede reden hebben ⚖️.
         {
           kind: 'truefalse',
           id: 'r.l.start.1.tf1',
-          statement: 'Op je werk mag je altijd dragen wat je wilt.',
+          statement: 'Op je werk kies je altijd zelf je kleren.',
           answer: false,
           why: 'Veel werk heeft regels voor kleding, vaak voor veiligheid of hygiëne.', whyMore: 'Een regel moet wel een goede reden hebben. Vraag op je eerste dag naar de regels.',
         },
@@ -81,8 +82,8 @@ export const startUnit: RuleUnit = {
       // Les 2.2 · Kennismaken
       id: 'r.l.start.2',
       title: 'Kennismaken',
-      goal: 'Je weet hoe je je voorstelt en wanneer je "je" zegt. Je weet ook dat je zelf kiest over aanraken.',
-      remember: 'Op het werk zeg je meestal "je", ook tegen de baas.',
+      goal: 'Je weet hoe je je voorstelt en wanneer je "jij" zegt. Je weet ook dat je zelf kiest over aanraken.',
+      remember: 'Op het werk zeg je meestal "jij", ook tegen de baas.',
       steps: [
         {
           kind: 'scene',
@@ -91,7 +92,7 @@ export const startUnit: RuleUnit = {
           lines: [
             'Jayden begint in de keuken van een restaurant.',
             'De chef heet Sanne.',
-            'Ze zegt: "Hoi, ik ben Sanne. Zeg maar je, hoor."',
+            'Ze zegt: "Hoi, ik ben Sanne. Zeg maar jij, hoor."',
             'Jayden weet niet goed wat hij moet doen.',
           ],
         },
@@ -99,9 +100,9 @@ export const startUnit: RuleUnit = {
           kind: 'rule',
           id: 'r.l.start.2.ru1',
           emoji: '🙂',
-          title: 'Op het werk zeg je meestal "je", ook tegen de baas.',
+          title: 'Op het werk zeg je meestal "jij", ook tegen de baas.',
           body: [
-            'Op het werk zeggen de meeste mensen "je".',
+            'Op het werk zeggen de meeste mensen "jij".',
             'Ook tegen de baas.',
             'Weet je het niet zeker? Begin met "u", en luister wat anderen doen.',
             'Tegen klanten en cliënten zeg je vaak wel "u".',
@@ -111,13 +112,13 @@ export const startUnit: RuleUnit = {
         {
           kind: 'whatdo',
           id: 'r.l.start.2.wd1',
-          situation: 'Wat bedoelt Sanne met "Zeg maar je"?',
+          situation: 'Wat bedoelt Sanne met "Zeg maar jij"?',
           options: [
-            { id: 'a', text: 'Ze vraagt of hij iets wil zeggen.', best: false, feedback: 'Nee. "Zeg maar je" betekent: noem mij "je".' },
-            { id: 'b', text: 'Ze wil dat hij beleefder praat.', best: false, feedback: 'Nee. "Hoor" klinkt hier juist vriendelijk.' },
-            { id: 'c', text: 'Ze wil dat hij "je" zegt, en niet "u".', best: true, feedback: 'Goed. Ze wil minder afstand.' },
+            { id: 'a', text: 'Ze vraagt of hij iets wil zeggen.', best: false, feedback: 'Nee. "Zeg maar jij" betekent: noem mij "jij".' },
+            { id: 'b', text: 'Ze wil dat hij met respect praat.', best: false, feedback: 'Nee. "Hoor" klinkt hier juist vriendelijk.' },
+            { id: 'c', text: 'Ze wil dat hij "jij" zegt, en niet "u".', best: true, feedback: 'Goed. Ze wil minder afstand.' },
           ],
-          why: 'Op het werk zeggen de meeste mensen "je". Ook tegen de baas.', whyMore: 'Weet je het niet zeker? Begin met "u". Luister wat anderen doen. Tegen klanten en cliënten zeg je vaak wel "u".',
+          why: 'Op het werk zeggen de meeste mensen "jij". Ook tegen de baas.', whyMore: 'Weet je het niet zeker? Begin met "u". Luister wat anderen doen. Tegen klanten en cliënten zeg je vaak wel "u".',
         },
         {
           kind: 'whatdo',
@@ -156,7 +157,7 @@ export const startUnit: RuleUnit = {
             'Zijn collega Mark legt een machine uit.',
             'Mark praat snel.',
             'Piotr begrijpt maar de helft.',
-            'Mark vraagt: "Duidelijk?"',
+            'Mark vraagt: "Is het duidelijk voor jou?"',
           ],
         },
         {
@@ -168,7 +169,7 @@ export const startUnit: RuleUnit = {
             'Vragen stellen is hier normaal.',
             'Het laat zien dat je het goed wilt doen.',
             'Zeg in je eigen woorden terug wat je gaat doen.',
-            'Knikken zonder te snappen geeft fouten.',
+            'Zeg gewoon: sorry, ik snap het nog niet.',
           ],
           rule: 'ongeschreven',
         },
@@ -181,7 +182,7 @@ export const startUnit: RuleUnit = {
             { id: 'b', text: 'Hij zegt "ja", en hij vraagt het later aan iemand anders.', best: false, feedback: 'Dan denkt Mark dat het goed gaat.' },
             { id: 'c', text: 'Hij zegt: "Nog een keer graag, iets langzamer."', best: true, feedback: 'Goed. Zo leert hij het meteen goed.' },
           ],
-          why: 'Vragen stellen is hier normaal. Knikken zonder te snappen geeft fouten.', whyMore: 'Vragen laat zien dat je het goed wilt doen. Bij machines kan een fout gevaarlijk zijn.',
+          why: 'Vragen stellen is hier normaal. Zeg gewoon: sorry, ik snap het nog niet.', whyMore: 'Vragen laat zien dat je het goed wilt doen. Bij machines kan een fout gevaarlijk zijn.',
         },
         {
           kind: 'whatdo',
@@ -197,7 +198,7 @@ export const startUnit: RuleUnit = {
         {
           kind: 'truefalse',
           id: 'r.l.start.3.tf1',
-          statement: 'Hier vinden de meeste leidinggevenden het goed als je veel vraagt.',
+          statement: 'Op het werk is het goed als je veel vraagt.',
           answer: true,
           why: 'Beter twee keer vragen dan één fout. Schrijf het antwoord op.', whyMore: 'Vragen laat zien dat je het goed wilt doen. Staat het antwoord op papier? Dan hoef je het niet steeds te vragen.',
         },

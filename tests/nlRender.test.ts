@@ -97,12 +97,12 @@ describe('the work-rules track renders in Dutch only', () => {
 describe('the language list', () => {
   const count = (m: string) => (m.match(/class="lang-btn/g) ?? []).length;
 
-  it('offers "Ik spreek al Nederlands" only while RULES_TRACK is on, under the list, not in it', () => {
+  it('offers "Ik spreek al (een beetje) Nederlands" only while RULES_TRACK is on, under the list, not in it', () => {
     setRulesTrack(false);
     const off = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
     // 15 languages (Somali since 5 November 2026) and "Is your language missing?".
     expect(count(off)).toBe(16);
-    expect(off).not.toContain('Ik spreek al Nederlands');
+    expect(off).not.toContain('Ik spreek al (een beetje) Nederlands');
     expect(off).not.toContain('onb-nl-dock');
     setRulesTrack(true);
     // Settings' list never has it ("Wat wil je leren?" is there for it).
@@ -113,7 +113,7 @@ describe('the language list', () => {
     // word "Werkregels": another part of the app, not one more help language.
     expect(on.indexOf('>English<')).toBeLessThan(on.indexOf('onb-nl-dock'));
     expect(on.indexOf('</div><div class="onb-nl-dock">')).toBeGreaterThan(0);
-    expect(on).toMatch(/onb-nl-dock[\s\S]*lang="nl"[\s\S]*Werkregels[\s\S]*Ik spreek al Nederlands/);
+    expect(on).toMatch(/onb-nl-dock[\s\S]*lang="nl"[\s\S]*Werkregels[\s\S]*Ik spreek al \(een beetje\) Nederlands/);
   });
 
   it('shows flags as decoration (hidden from screen readers), never as an extra button', () => {

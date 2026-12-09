@@ -1740,7 +1740,7 @@ export function SituationExercise({ ex, lang, locked, onAnswer, verdict }: Props
   // The heading asks the question ("What do you do?"), so the text does not ask it again.
   const full = gloss(tip.situation.id, tip.situation.en, lang);
   const text = tip.situation.ask === 'which' ? full : mapText(full, dropAsk);
-  // The Dutch in the situation ("Zeg maar je, hoor!") is said by the character, as in a chat.
+  // The Dutch in the situation ("Zeg maar jij, hoor!") is said by the character, as in a chat.
   useEffect(() => { if (said) autoSpeak(said, false, 'nl', voiceFor(who)); }, [said, who]);
   const talking = useTalking(said ? [said] : [], Boolean(said));
   // First the situation alone, then "Show the answers" and the three answers on the same page: the

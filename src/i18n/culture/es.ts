@@ -13,14 +13,14 @@ const t: CultureTranslation = {
     cultureTipsHint: 'Cómo suelen ser las cosas en un trabajo en los Países Bajos. Toca un consejo para leerlo otra vez.',
   },
   gloss: {
-    'c.je': '¿“Je” o “u”?',
-    'c.je.b': 'En el trabajo, la mayoría de la gente se dice “je”, muchas veces también al jefe. Si tienes dudas, empieza con “u” y escucha lo que hacen los demás. Aquí decir “je” no es de mala educación.',
-    'c.je.p': '¿Puedo decirte “je”?',
-    'c.je.s': 'Tu nueva encargada dice: “Zeg maar je, hoor!”. ¿Qué quiere decir?', // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.je.o1': 'Quiere que le digas “je”.',
+    'c.je': '¿“Jij” o “u”?',
+    'c.je.b': 'En el trabajo, la mayoría de la gente se dice “jij”, muchas veces también al jefe. Si tienes dudas, empieza con “u” y escucha lo que hacen los demás. Aquí decir “jij” no es de mala educación.',
+    'c.je.p': '¿Puedo decirte “jij”?',
+    'c.je.s': 'Tu nueva encargada dice: “Zeg maar jij, hoor!”. ¿Qué quiere decir?', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.je.o1': 'Quiere que le digas “jij”.',
     'c.je.o2': 'Te pide que digas algo.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.je.o3': 'Quiere que hables con más educación.', // nagelezen (2e lezing) // nagelezen AI 22 nov
-    'c.je.w': '“Zeg maar je” es algo amable: quiere menos distancia. En muchos trabajos en los Países Bajos es normal decir “je” al encargado.',
+    'c.je.w': '“Zeg maar jij” es algo amable: quiere menos distancia. En muchos trabajos en los Países Bajos es normal decir “jij” al encargado.',
     'c.names': 'El nombre de pila y un apretón de manos',
     'c.names.b': 'El primer día, da un apretón de manos corto, mira a la persona y di tu nombre. Los compañeros y los jefes normalmente se llaman por el nombre de pila.',
     'c.names.p': 'Hola, soy Ali. Soy nuevo aquí.',

@@ -159,10 +159,10 @@ export function LanguagePicker({ current, onPick, showBeta = false, compact = fa
 }
 
 /** The work-rules card under the language list (the same words as on "Wat wil je leren?" in Settings). */
-export const NL_KNOWN = 'Ik spreek al Nederlands';
+export const NL_KNOWN = 'Ik spreek al (een beetje) Nederlands';
 
 /**
- * "Ik spreek al Nederlands": the work-rules track, always said in Dutch, in its own colour and
+ * "Ik spreek al (een beetje) Nederlands": the work-rules track, always said in Dutch, in its own colour and
  * with the word "Werkregels": another part of the app, not one more help language. On the first
  * run it stays at the bottom of the screen, under a line, while the languages scroll above it
  * (the owner's choice, 2 November 2026).
@@ -204,7 +204,7 @@ function LangMark({ code }: { code: UiCode | null }) {
  * [Yes] [Other language]); "Other language", or no guess, shows the list of all languages, each
  * name in its own script (the list is the one place with more than three choices), one under the
  * other in a box that scrolls inside (ScrollBox). Under the box, at the bottom of the screen,
- * "Ik spreek al Nederlands": the work-rules track (the owner's choice, 2 November 2026; before,
+ * "Ik spreek al (een beetje) Nederlands": the work-rules track (the owner's choice, 2 November 2026; before,
  * a page "Wat wil je leren?" came after the language). On a phone that puts Dutch first, the list
  * comes at once with that card on top (9 November 2026). The gender question, the sector and the
  * country follow on their own pages (App.tsx).
@@ -213,12 +213,12 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
   onDone: (code: UiCode | null) => void;
   /** The guessed help language (from navigator.languages); null = no guess, the list right away. */
   guess?: LangCode | null;
-  /** The phone puts Dutch first (src/lib/langGuess.ts dutchFirst): the list at once, "Ik spreek al Nederlands" on top. */
+  /** The phone puts Dutch first (src/lib/langGuess.ts dutchFirst): the list at once, "Ik spreek al (een beetje) Nederlands" on top. */
   dutch?: boolean;
   /** Back from the next page: open on the list (the guess was already seen). */
   startWithList?: boolean;
 }) {
-  /** The phone puts Dutch first: the list at once, with "Ik spreek al Nederlands" at the top. Not a
+  /** The phone puts Dutch first: the list at once, with "Ik spreek al (een beetje) Nederlands" at the top. Not a
    *  question in Dutch: who does not read Dutch could not read it either (the owner, 9 November
    *  2026). Every name in the list is in its own script, so everyone finds their own. */
   const nlTop = dutch && rulesTrackOn();
@@ -267,7 +267,7 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
           <h1 className="hero-logo"><LogoMark size={52} /><Wordmark /></h1>
           <p className="tagline" lang="en">{ui('appTagline').en}</p>
         </div>
-        {/* A phone that puts Dutch first: "Ik spreek al Nederlands" on top, above the question. */}
+        {/* A phone that puts Dutch first: "Ik spreek al (een beetje) Nederlands" on top, above the question. */}
         {nlTop && (
           <div className="onb-nl-dock onb-nl-top">
             <NlCard onPick={() => onDone('nl')} />
@@ -276,7 +276,7 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
         <h2 className="onboarding-title" lang="en">{ui('chooseLanguage').en}</h2>
         {/* The languages in a framed box that scrolls inside, with a scroll bar that is always
             there (the owner's request, 2 November 2026: a clear menu); under it, outside the box,
-            "Ik spreek al Nederlands". */}
+            "Ik spreek al (een beetje) Nederlands". */}
         <ScrollBox className="lang-box" moreLabel="More languages">
           <LanguagePicker onPick={onDone} onMissing={() => setMissing(true)} />
         </ScrollBox>

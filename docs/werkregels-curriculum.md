@@ -89,7 +89,7 @@ Zie ook de meetlat voor A2-niveau: [`taal-a2.md`](taal-a2.md).
 | Unit | Titel | Lessen |
 |---|---|---|
 | 1 | Werk zoeken en solliciteren | 1.1 Waar vind je werk? · 1.2 Je cv: kort en eerlijk · 1.3 Het sollicitatiegesprek · 1.4 Proefdag en het aanbod |
-| 2 | Je eerste dag | 2.1 Op tijd, en alles bij je · 2.2 Kennismaken · 2.3 Vragen stellen en terugzeggen |
+| 2 | Je eerste dag | 2.1 Ben je op tijd en heb je alles bij je? · 2.2 Kennismaken · 2.3 Vragen stellen en terugzeggen |
 | 3 | Contract en soorten werk | 3.1 Je contract: wat staat erin? · 3.2 Proeftijd, tijdelijk en vast · 3.3 Oproepwerk en uitzendwerk · 3.4 Stage, leerwerkbaan en zzp · 3.5 Gedetacheerd: de A1-verklaring |
 | 4 | Loon en loonstrook | 4.1 Bruto en netto · 4.2 Je loonstrook checken · 4.3 Vakantiegeld, toeslag en overwerk · 4.4 Wonen, vervoer en boetes via het bureau |
 | 5 | Werktijden, pauze en vrij | 5.1 Je rooster en je werktijden · 5.2 Pauze · 5.3 Overwerk en nee zeggen · 5.4 Vrij vragen en verlof · 5.5 Kinderen en zorg |
@@ -316,22 +316,36 @@ iemand die je vertrouwt.
 
 *In deze unit: op tijd komen, wat je meeneemt, kennismaken, en vragen stellen.*
 
-### Les 2.1 · Op tijd, en alles bij je
+### Les 2.1 · Ben je op tijd en heb je alles bij je?
 
 **Leerdoel:** je weet wat je meeneemt en wat "op tijd" hier betekent. Je weet wat je doet als je te laat bent.
 
 **Scène** · *Beeld: Dewi bij de voordeur. In haar hand: een tas, haar ID-kaart en een broodtrommel.*
 
 > Dewi begint morgen in een verzorgingshuis. Haar dienst begint om 7 uur. Ze zet twee wekkers. Ze
-> wil om kwart voor 7 binnen zijn. Wat neemt ze mee?
+> wil om kwart voor 7 binnen zijn. En als ze toch te laat is?
 
 **Regelkaart** · 📞 *Te laat? Bel of app vóór je dienst begint.*
 
-- Laat het weten vóór je dienst begint.
+- Bel of app je baas vóór je dienst begint.
 - Dan kan het team plannen.
-- Te laat, zonder bericht? Dat vinden mensen hier erger dan te laat komen.
+- Te laat, zonder bericht?
+- Dat vinden mensen hier erger dan te laat komen.
 
-**Vraag 1 · Wat is het beste?** Wat neemt Dewi mee op haar eerste dag?
+**Vraag 1 · Wat is het beste?** De bus is te laat. Dewi is 15 minuten te laat. Wat kan Dewi het beste doen?
+
+- **A.** Ze legt het uit als ze binnen is.
+  → *Dan weet het team te laat dat ze later komt.*
+- **B.** Ze rent extra hard en zegt er niets over.
+  → *Rennen is niet nodig. Even bellen of appen wel.*
+- **C.** Ze belt haar baas meteen, of ze stuurt een berichtje.
+  → *Goed. Dan kan het team plannen.*
+
+**Goed antwoord: C.**
+**Waarom:** Bel of app je baas vóór je dienst begint. Dan kan het team plannen. Te laat, zonder bericht?
+Dat vinden mensen hier erger dan te laat komen. Afspraak is afspraak: lukt het niet? Zeg het op tijd.
+
+**Vraag 2 · Wat is het beste?** Wat neemt Dewi mee op haar eerste dag?
 
 - **A.** Haar ID-kaart en haar bankrekeningnummer.
   → *Goed. Die heeft haar werkgever nodig.*
@@ -342,22 +356,9 @@ iemand die je vertrouwt.
 
 **Goed antwoord: A.**
 **Waarom:** Je werkgever moet je ID-kaart of paspoort zien en een kopie maken. Hij heeft ook je BSN
-nodig. Je BSN is je burgerservicenummer: je persoonlijke nummer bij de overheid. Het staat op je ID-kaart. Je ID geef je nooit af.
+nodig. Je BSN is je burgerservicenummer: je persoonlijke nummer bij de overheid. Het staat op je ID-kaart. Je baas mag je ID niet houden.
 
-**Vraag 2 · Wat is het beste?** De bus is te laat. Dewi is 15 minuten te laat. Wat kan Dewi het beste doen?
-
-- **A.** Ze legt het uit als ze binnen is.
-  → *Dan weet het team te laat dat ze later komt.*
-- **B.** Ze rent extra hard en zegt er niets over.
-  → *Rennen is niet nodig. Even laten weten wel.*
-- **C.** Ze belt of appt haar leidinggevende meteen.
-  → *Goed. Dan kan het team plannen.*
-
-**Goed antwoord: C.**
-**Waarom:** Laat het weten vóór je dienst begint. Dan kan het team plannen. Te laat, zonder bericht?
-Dat vinden mensen hier erger dan te laat komen. Afspraak is afspraak: lukt het niet? Zeg het op tijd.
-
-**Vraag 3 · Waar of niet waar?** "Op je werk mag je altijd dragen wat je wilt."
+**Vraag 3 · Waar of niet waar?** "Op je werk kies je altijd zelf je kleren."
 
 **Antwoord: niet waar.**
 **Waarom:** Veel werk heeft regels voor kleding. Vaak is dat voor veiligheid of hygiëne. Een regel
@@ -371,24 +372,24 @@ moet wel een goede reden hebben ⚖️. Vraag op je eerste dag naar de regels.
 
 ### Les 2.2 · Kennismaken
 
-**Leerdoel:** je weet hoe je je voorstelt en wanneer je "je" zegt. Je weet ook dat je zelf kiest over aanraken.
+**Leerdoel:** je weet hoe je je voorstelt en wanneer je "jij" zegt. Je weet ook dat je zelf kiest over aanraken.
 
 **Scène** · *Beeld: Jayden in de keuken van een restaurant. Chef Sanne steekt haar hand uit.*
 
 > Jayden begint in de keuken van een restaurant. De chef heet Sanne. Ze zegt: "Hoi, ik ben Sanne.
-> Zeg maar je, hoor." Jayden weet niet goed wat hij moet doen.
+> Zeg maar jij, hoor." Jayden weet niet goed wat hij moet doen.
 
-**Vraag 1 · Wat is het beste?** Wat bedoelt Sanne met "Zeg maar je"?
+**Vraag 1 · Wat is het beste?** Wat bedoelt Sanne met "Zeg maar jij"?
 
 - **A.** Ze vraagt of hij iets wil zeggen.
-  → *Nee. "Zeg maar je" betekent: noem mij "je".*
-- **B.** Ze wil dat hij beleefder praat.
+  → *Nee. "Zeg maar jij" betekent: noem mij "jij".*
+- **B.** Ze wil dat hij met respect praat.
   → *Nee. "Hoor" klinkt hier juist vriendelijk.*
-- **C.** Ze wil dat hij "je" zegt, en niet "u".
+- **C.** Ze wil dat hij "jij" zegt, en niet "u".
   → *Goed. Ze wil minder afstand.*
 
 **Goed antwoord: C.**
-**Waarom:** Op het werk zeggen de meeste mensen "je". Ook tegen de baas. Weet je het niet zeker? Begin met "u".
+**Waarom:** Op het werk zeggen de meeste mensen "jij". Ook tegen de baas. Weet je het niet zeker? Begin met "u".
 Luister wat anderen doen. Tegen klanten en cliënten zeg je vaak wel "u".
 
 **Vraag 2 · Wat is het beste?** Een collega wil je een hand geven. Jij geeft liever geen hand.
@@ -412,7 +413,7 @@ normaal.
 
 **Zo zeg je het:** "Hoi, ik ben Jayden. Ik ben nieuw. Hoe heet jij?"
 
-**Onthoud:** Op het werk zeg je meestal "je", ook tegen de baas.
+**Onthoud:** Op het werk zeg je meestal "jij", ook tegen de baas.
 
 ---
 
@@ -423,7 +424,7 @@ normaal.
 **Scène** · *Beeld: Piotr bij een machine in een fabriek. Collega Mark wijst en praat snel.*
 
 > Piotr werkt in een fabriek. Zijn collega Mark legt een machine uit. Mark praat snel. Piotr
-> begrijpt maar de helft. Mark vraagt: "Duidelijk?"
+> begrijpt maar de helft. Mark vraagt: "Is het duidelijk voor jou?"
 
 **Vraag 1 · Wat is het beste?** Piotr snapt het niet goed. Wat kan Piotr het beste doen?
 
@@ -435,8 +436,7 @@ normaal.
   → *Goed. Zo leert hij het meteen goed.*
 
 **Goed antwoord: C.**
-**Waarom:** Vragen stellen is hier normaal. Het laat zien dat je het goed wilt doen. Knikken zonder
-te snappen geeft fouten. Bij machines kan dat gevaarlijk zijn.
+**Waarom:** Vragen stellen is hier normaal. Het laat zien dat je het goed wilt doen. Zeg gewoon: sorry, ik snap het nog niet. Bij machines kan dat gevaarlijk zijn.
 
 **Vraag 2 · Wat is het beste?** Mark legt het opnieuw uit. Hoe checkt Piotr dat hij het snapt?
 
@@ -450,7 +450,7 @@ te snappen geeft fouten. Bij machines kan dat gevaarlijk zijn.
 **Goed antwoord: A.**
 **Waarom:** Terugzeggen is slim. "Dus eerst dit, en dan dat?" Zo merk je meteen of je iets mist.
 
-**Vraag 3 · Waar of niet waar?** "Hier vinden de meeste leidinggevenden het goed als je veel vraagt."
+**Vraag 3 · Waar of niet waar?** "Op het werk is het goed als je veel vraagt."
 
 **Antwoord: waar.**
 **Waarom:** Vragen laat zien dat je het goed wilt doen. Beter twee keer vragen dan één fout. Schrijf het

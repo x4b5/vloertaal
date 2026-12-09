@@ -82,7 +82,7 @@ export function HelpText({ text, lang, className = 'bi-help' }: { text: string; 
 }
 
 // A run of Latin-script words (a Dutch phrase quoted in an Arabic or Persian sentence), with
-// the "!", "?" or "…" that closes it when a quote mark follows ("«Zeg maar je, hoor!»"). A
+// the "!", "?" or "…" that closes it when a quote mark follows ("«Zeg maar jij, hoor!»"). A
 // quoted message of a few sentences is one run too ("«… te laat. Sorry! Groet, Ali»").
 const L = 'A-Za-z\\u00C0-\\u024F';
 const WORD = `[${L}0-9][${L}0-9'’\\-]*`;
@@ -98,7 +98,7 @@ const LATIN_RUN = new RegExp(`${TOKEN}(?:[.,:;!?…]?\\s+${TOKEN})*(?:\\s?(?:…
 
 /**
  * In right-to-left text the bidi algorithm reorders the punctuation around an embedded
- * left-to-right phrase ("«!Zeg maar je, hoor»"). Isolating each Latin run in a <bdi dir="ltr">
+ * left-to-right phrase ("«!Zeg maar jij, hoor»"). Isolating each Latin run in a <bdi dir="ltr">
  * keeps the phrase intact and puts it in its place in the sentence. Done at render time so the
  * translation files stay plain text.
  */
@@ -109,7 +109,7 @@ export function isolateLatin(text: string): ReactNode {
     let at = m.index ?? 0;
     let end = at + m[0].length;
     // A quoted phrase takes its quote marks along, so they stay with it (and the right way
-    // round) in right-to-left text: «Zeg maar je, hoor!», never «!Zeg … hoor» split up.
+    // round) in right-to-left text: «Zeg maar jij, hoor!», never «!Zeg … hoor» split up.
     const quoted = at > last && OPEN_QUOTE.includes(text[at - 1]) && CLOSE_QUOTE.includes(text[end] ?? '');
     if (quoted) { at -= 1; end += 1; }
     if (at > last) parts.push(text.slice(last, at));

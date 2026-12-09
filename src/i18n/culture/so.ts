@@ -14,14 +14,14 @@ const t: CultureTranslation = {
     cultureTipsHint: "Sida ay wax inta badan uga dhacaan goob shaqo oo Holland ah. Riix talo si aad mar kale u akhrido.", // nieuw, nalezen // nagelezen AI 28 nov
   },
   gloss: {
-    'c.je': "“Je” mise “u”?", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.je.b': "Shaqada dadka intooda badan waxay isu yiraahdaan “je”, inta badan xitaa madaxa. Haddii aadan hubin, ku bilow “u” oo dhegeyso waxa kuwa kale sameeyaan. “Je” in la yiraahdo halkan edeb darro ma aha.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.je.p': "Ma kugu dhihi karaa “je”?", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.je.s': "Madaxaaga cusub waxay tiri: “Zeg maar je, hoor!” Maxay uga jeeddaa?", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.je.o1': "Waxay rabtaa inaad ku dhahdo “je”.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.je': "“Jij” mise “u”?", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.je.b': "Shaqada dadka intooda badan waxay isu yiraahdaan “jij”, inta badan xitaa madaxa. Haddii aadan hubin, ku bilow “u” oo dhegeyso waxa kuwa kale sameeyaan. “Jij” in la yiraahdo halkan edeb darro ma aha.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.je.p': "Ma kugu dhihi karaa “jij”?", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.je.s': "Madaxaaga cusub waxay tiri: “Zeg maar jij, hoor!” Maxay uga jeeddaa?", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.je.o1': "Waxay rabtaa inaad ku dhahdo “jij”.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.je.o2': "Waxay kaa codsanaysaa inaad wax tiraahdo.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.je.o3': "Waxay rabtaa inaad si edeb badan u hadasho.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.je.w': "“Zeg maar je” waa saaxiibtinimo: waxay rabtaa fogaansho yar. Goobo shaqo oo badan oo Holland ah waa caadi in madaxa lagu yiraahdo “je”.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.je.w': "“Zeg maar jij” waa saaxiibtinimo: waxay rabtaa fogaansho yar. Goobo shaqo oo badan oo Holland ah waa caadi in madaxa lagu yiraahdo “jij”.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.names': "Magacyada hore iyo gacan qaad", // nieuw, nalezen // nagelezen AI 22 nov
     'c.names.b': "Maalintaada ugu horraysa, gacan qaad gaaban sii, qofka eeg oo sheeg magacaaga hore. Saaxiibada shaqada iyo maamulayaashu inta badan waxay isticmaalaan magacyada hore.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.names.p': "Haye, waxaan ahay Ali. Halkan cusub baan ku ahay.", // nieuw, nalezen // nagelezen AI 22 nov

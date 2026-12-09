@@ -6,7 +6,7 @@ import { type Learner, learnerOf } from '../lib/learner';
  */
 export const LEARNER_KINDS: { naam: string; kiest: string; me: Learner }[] = [
   { naam: 'Taal', kiest: 'een hulptaal (of alleen Engels)', me: learnerOf({ helpLang: 'pl' }, false) },
-  { naam: 'Werkregels', kiest: '"Ik spreek al Nederlands"', me: learnerOf({ helpLang: 'nl' }, false) },
+  { naam: 'Werkregels', kiest: '"Ik spreek al (een beetje) Nederlands"', me: learnerOf({ helpLang: 'nl' }, false) },
   { naam: 'Taal met "Eén app" aan', kiest: 'een hulptaal, op een telefoon met ?nieuw=1', me: learnerOf({ helpLang: 'pl' }, true) },
 ];
 

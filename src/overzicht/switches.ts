@@ -33,7 +33,7 @@ export const SWITCHES: Switch[] = [
 export const ADDRESSES: { adres: string; wat: string }[] = [
   { adres: '?test', wat: 'Zet de knop Melden aan op deze telefoon. Uit met ?test=0.' },
   { adres: '?nieuw=1', wat: 'Zet "Eén app" aan op deze telefoon. Uit met ?nieuw=0.' },
-  { adres: '?taal=nl', wat: 'Zet "Ik spreek al Nederlands" bovenaan de lijst met talen.' },
+  { adres: '?taal=nl', wat: 'Zet "Ik spreek al (een beetje) Nederlands" bovenaan de lijst met talen.' },
   { adres: '?unit=pay', wat: 'Opent het lespad bij één onderwerp (een link van de begeleider).' },
   { adres: '#begeleiders', wat: 'Opent de pagina voor begeleiders.' },
   { adres: '#beheer', wat: 'Opent de beheerpagina (met wachtwoord).' },

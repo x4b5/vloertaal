@@ -13,14 +13,14 @@ const t: CultureTranslation = {
     cultureTipsHint: 'Hollanda’da bir iş yerinde işler genelde nasıl yürür. Tekrar okumak için bir ipucuna dokun.',
   },
   gloss: {
-    'c.je': '“Je” mi, “u” mu?',
-    'c.je.b': 'İş yerinde çoğu kişi birbirine “je” der, çoğu zaman patrona da. Emin değilsen “u” ile başla ve diğerlerinin nasıl konuştuğunu dinle. Burada “je” demek kaba değildir.',
-    'c.je.p': 'Sana “je” diyebilir miyim?',
-    'c.je.s': 'Yeni amirin diyor ki: “Zeg maar je, hoor!” Ne demek istiyor?',
-    'c.je.o1': 'Ona “je” demeni istiyor.',
+    'c.je': '“Jij” mi, “u” mu?',
+    'c.je.b': 'İş yerinde çoğu kişi birbirine “jij” der, çoğu zaman patrona da. Emin değilsen “u” ile başla ve diğerlerinin nasıl konuştuğunu dinle. Burada “jij” demek kaba değildir.',
+    'c.je.p': 'Sana “jij” diyebilir miyim?',
+    'c.je.s': 'Yeni amirin diyor ki: “Zeg maar jij, hoor!” Ne demek istiyor?',
+    'c.je.o1': 'Ona “jij” demeni istiyor.',
     'c.je.o2': 'Bir şey söylemeni istiyor.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.je.o3': 'Daha kibar konuşmanı istiyor.', // nagelezen (2e lezing) // nagelezen AI 22 nov
-    'c.je.w': '“Zeg maar je” samimi bir sözdür: aradaki mesafeyi azaltmak istiyor. Birçok Hollanda iş yerinde amire “je” demek normaldir.',
+    'c.je.w': '“Zeg maar jij” samimi bir sözdür: aradaki mesafeyi azaltmak istiyor. Birçok Hollanda iş yerinde amire “jij” demek normaldir.',
     'c.names': 'İsimler ve tokalaşma',
     'c.names.b': 'İlk gününde kısaca tokalaş, kişinin yüzüne bak ve adını söyle. İş arkadaşları ve yöneticiler genelde birbirine adıyla hitap eder.',
     'c.names.p': 'Merhaba, ben Ali. Burada yeniyim.',

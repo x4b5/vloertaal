@@ -13,14 +13,14 @@ const t: CultureTranslation = {
     cultureTipsHint: 'Como as coisas costumam ser num local de trabalho nos Países Baixos. Toca numa dica para a ler outra vez.',
   },
   gloss: {
-    'c.je': '"Je" ou "u"?',
-    'c.je.b': 'No trabalho, a maioria das pessoas trata-se por "je", muitas vezes também ao chefe. Se não tiveres a certeza, começa com "u" e ouve o que os outros fazem. Dizer "je" aqui não é falta de educação.',
-    'c.je.p': 'Posso tratar-te por "je"?',
-    'c.je.s': 'A tua nova chefe diz: "Zeg maar je, hoor!" O que quer ela dizer?',
-    'c.je.o1': 'Ela quer que a trates por "je".',
+    'c.je': '"Jij" ou "u"?',
+    'c.je.b': 'No trabalho, a maioria das pessoas trata-se por "jij", muitas vezes também ao chefe. Se não tiveres a certeza, começa com "u" e ouve o que os outros fazem. Dizer "jij" aqui não é falta de educação.',
+    'c.je.p': 'Posso tratar-te por "jij"?',
+    'c.je.s': 'A tua nova chefe diz: "Zeg maar jij, hoor!" O que quer ela dizer?',
+    'c.je.o1': 'Ela quer que a trates por "jij".',
     'c.je.o2': 'Ela pede-te para dizeres alguma coisa.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.je.o3': 'Ela quer que fales com mais educação.', // nagelezen (2e lezing) // nagelezen AI 22 nov
-    'c.je.w': '"Zeg maar je" é simpático: ela quer menos distância. Em muitos locais de trabalho nos Países Baixos é normal dizer "je" ao chefe.',
+    'c.je.w': '"Zeg maar jij" é simpático: ela quer menos distância. Em muitos locais de trabalho nos Países Baixos é normal dizer "jij" ao chefe.',
     'c.names': 'Nomes próprios e um aperto de mão',
     'c.names.b': 'No primeiro dia, dá um aperto de mão curto, olha para a pessoa e diz o teu primeiro nome. Os colegas e os chefes costumam tratar-se pelo primeiro nome.',
     'c.names.p': { m: 'Olá, sou Ali. Sou novo aqui.', f: 'Olá, sou Ali. Sou nova aqui.', x: 'Olá, sou Ali. Comecei há pouco tempo aqui.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)

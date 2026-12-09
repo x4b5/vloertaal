@@ -72,7 +72,7 @@ const lines: Record<string, string> = {
   'Online gekocht? Dan heb je meestal 14 dagen bedenktijd. Bewaar je bonnetje.': 'Ai cumpărat online? De obicei ai 14 zile să te răzgândești. Păstrează bonul.',
   'Onveilig? Zeg het meteen. Bij groot gevaar mag je stoppen.': 'Nu e sigur? Spune imediat. Dacă e un pericol mare, ai voie să te oprești.',
   'Ook bij stukloon krijg je minstens het minimumloon per uur.': 'Și la plata pe bucată (stukloon) primești cel puțin salariul minim pe oră.',
-  'Op het werk zeg je meestal "je", ook tegen de baas.': 'La muncă spui de obicei „je” (tu), chiar și șefului.',
+  'Op het werk zeg je meestal "jij", ook tegen de baas.': 'La muncă spui de obicei „jij” (tu), chiar și șefului.',
   'Oud naar voren, nieuw naar achteren. Houd de paden vrij.': 'Produsele vechi în față, cele noi în spate. Ține culoarele libere.',
   'Overwerk? Schrijf de uren op, met datum en tijd.': 'Ore suplimentare? Notează orele, cu data și ora.',
   'Pijn door je werk? Wacht niet. Zeg het op tijd.': 'Te doare ceva din cauza muncii? Nu aștepta. Spune din timp.',

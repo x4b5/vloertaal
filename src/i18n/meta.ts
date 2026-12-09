@@ -72,11 +72,11 @@ export const NL_META: LangMeta<'nl'> = {
   dir: 'ltr',
   gendered: false,
   reviewed: true,
-  ui: { chooseLanguage: 'Kies je taal', langGuessYes: 'Ja', langGuessOther: 'Andere taal', appTagline: 'Werken in Nederland: zo gaat het', loadFailed: 'Niet geladen. Is er internet?', retry: 'Opnieuw proberen', routeTitle: 'Wat wil je leren?', routeLearn: 'Nederlands leren voor je werk, en hoe werk hier gaat', routeRules: 'Ik spreek al Nederlands: alleen de werkregels' },
+  ui: { chooseLanguage: 'Kies je taal', langGuessYes: 'Ja', langGuessOther: 'Andere taal', appTagline: 'Werken in Nederland: zo gaat het', loadFailed: 'Niet geladen. Is er internet?', retry: 'Opnieuw proberen', routeTitle: 'Wat wil je leren?', routeLearn: 'Nederlands leren voor je werk, en hoe werk hier gaat', routeRules: 'Ik spreek al (een beetje) Nederlands: alleen de werkregels' },
   flag: '🇳🇱',
 };
 
-/** Under "Ik spreek al Nederlands" in the language list: the rest of the same sentence, what that
+/** Under "Ik spreek al (een beetje) Nederlands" in the language list: the rest of the same sentence, what that
  *  track teaches (not the language, the work: src/content/regels), so a learner who speaks Dutch
  *  knows to go there (the owner's wording, 2 November 2026). */
 export const NL_MORE = '…en ik wil meer leren over werk: regels, rechten en geld.';

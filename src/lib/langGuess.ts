@@ -44,7 +44,7 @@ export function askedHelpLang(search: string): LangCode | null {
 
 /**
  * Does the phone put Dutch first, before any help language? Then the first run shows the list of
- * languages at once with "Ik spreek al Nederlands" on top (src/components/Screens.tsx Onboarding),
+ * languages at once with "Ik spreek al (een beetje) Nederlands" on top (src/components/Screens.tsx Onboarding),
  * so a learner who speaks Dutch finds it first (review, 9 November 2026). Not a question in Dutch:
  * a newcomer with a phone set to Dutch could not read it; every name in the list is in its own
  * script. English and other languages the app has no help for are passed over, as in guessHelpLang.

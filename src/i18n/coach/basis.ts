@@ -13,13 +13,13 @@
  * New, to be read through (6 December 2026).
  */
 export const basisNl: Readonly<Record<string, string>> = {
-  'c.je': '"Je" of "u"?',
-  'c.je.b': 'Op het werk zeggen de meeste mensen "je" tegen elkaar, vaak ook tegen de baas. Weet je het niet zeker, begin dan met "u" en luister hoe anderen het doen. "Je" zeggen is hier niet onbeleefd.',
-  'c.je.s': 'Je nieuwe leidinggevende zegt: "Zeg maar je, hoor!" Wat bedoelt ze?',
-  'c.je.o1': 'Ze wil dat je "je" tegen haar zegt.',
+  'c.je': '"Jij" of "u"?',
+  'c.je.b': 'Op het werk zeggen de meeste mensen "jij" tegen elkaar, vaak ook tegen de baas. Weet je het niet zeker, begin dan met "u" en luister hoe anderen het doen. "Jij" zeggen is hier niet onbeleefd.',
+  'c.je.s': 'Je nieuwe leidinggevende zegt: "Zeg maar jij, hoor!" Wat bedoelt ze?',
+  'c.je.o1': 'Ze wil dat je "jij" tegen haar zegt.',
   'c.je.o2': 'Ze vraagt of je iets wilt zeggen.',
   'c.je.o3': 'Ze wil dat je beleefder praat.',
-  'c.je.w': '"Zeg maar je" is vriendelijk bedoeld: ze wil minder afstand. Op veel Nederlandse werkplekken is het normaal om "je" te zeggen tegen een leidinggevende.',
+  'c.je.w': '"Zeg maar jij" is vriendelijk bedoeld: ze wil minder afstand. Op veel Nederlandse werkplekken is het normaal om "jij" te zeggen tegen een leidinggevende.',
   'c.names': 'Voornamen en een hand',
   'c.names.b': 'Geef op je eerste dag kort een hand, kijk de ander aan en zeg je voornaam. Collega’s en leidinggevenden gebruiken meestal voornamen.',
   'c.names.s': 'Een collega loopt naar je toe: "Hoi, ik ben Mark." Wat doe je?',

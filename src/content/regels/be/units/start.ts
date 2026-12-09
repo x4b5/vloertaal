@@ -21,9 +21,9 @@ export const be: BeUnit = {
     color: '#ff7a00',
     lessons: [
       {
-        // Les 2.1 · Op tijd, en alles bij je
+        // Les 2.1 · Ben je op tijd en heb je alles bij je?
         id: 'r.be.l.start.1',
-        title: 'Op tijd, en alles bij je',
+        title: 'Ben je op tijd en heb je alles bij je?',
         goal: 'Je weet wat je meeneemt en wat "op tijd" hier betekent. Je weet wat je doet als je te laat bent.',
         remember: 'Te laat? Bel of stuur een bericht vóór je dienst begint.',
         steps: [
@@ -36,7 +36,7 @@ export const be: BeUnit = {
               'Haar dienst begint om 7 uur.',
               'Ze zet twee wekkers.',
               'Ze wil om kwart voor 7 binnen zijn.',
-              'Wat neemt ze mee?',
+              'En als ze toch te laat is?',
             ],
           },
           {
@@ -45,12 +45,24 @@ export const be: BeUnit = {
             emoji: '📞',
             title: 'Te laat? Bel of stuur een bericht vóór je dienst begint.',
             body: [
-              'Laat het weten vóór je dienst begint.',
+              'Bel je baas of stuur een bericht vóór je dienst begint.',
               'Dan kan het team plannen.',
-              'Te laat, zonder bericht? Dat vinden mensen erger dan te laat komen.',
+              'Te laat, zonder bericht?',
+              'Dat vinden mensen erger dan te laat komen.',
             ],
             rule: 'ongeschreven',
             key: true,
+          },
+          {
+            kind: 'whatdo',
+            id: 'r.be.l.start.1.wd1',
+            situation: 'De bus is te laat. Dewi is 15 minuten te laat. Wat kan Dewi het beste doen?',
+            options: [
+              { id: 'a', text: 'Ze legt het uit als ze binnen is.', best: false, feedback: 'Dan weet het team te laat dat ze later komt.' },
+              { id: 'b', text: 'Ze loopt extra hard en zegt er niets over.', best: false, feedback: 'Lopen is niet nodig. Even bellen of een bericht sturen wel.' },
+              { id: 'c', text: 'Ze belt haar verantwoordelijke meteen.', best: true, feedback: 'Goed. Dan kan het team plannen.' },
+            ],
+            why: 'Bel je baas of stuur een bericht vóór je dienst begint. Dan kan het team plannen. Te laat, zonder bericht? Dat vinden mensen erger dan te laat komen. Afspraak is afspraak: lukt het niet? Zeg het op tijd.',
           },
           // ⚖️ check: de werkgever heeft het rijksregisternummer nodig (het INSZ-nummer, voor de
           //   sociale zekerheid); het staat op de identiteitskaart (eID) (socialsecurity.be; ksz-bcss.fgov.be)
@@ -63,25 +75,14 @@ export const be: BeUnit = {
           //   verblijfstitel bewaren, wet 30 april 1999)
           {
             kind: 'whatdo',
-            id: 'r.be.l.start.1.wd1',
+            id: 'r.be.l.start.1.wd2',
             situation: 'Wat neemt Dewi mee op haar eerste dag?',
             options: [
               { id: 'a', text: 'Haar identiteitskaart en haar rekeningnummer.', best: true, feedback: 'Goed. Die heeft haar werkgever nodig.' },
               { id: 'b', text: 'Haar paspoort, om bij de baas achter te laten.', best: false, feedback: 'Niet doen. Haar paspoort houdt ze altijd zelf.' },
               { id: 'c', text: 'Alleen haar gsm. De rest staat online.', best: false, feedback: 'Haar werkgever heeft haar nummer en haar kaart nodig.' },
             ],
-            why: 'Je werkgever heeft je rijksregisternummer nodig. Dat is je persoonlijke nummer bij de overheid. Het staat op je identiteitskaart. Heb je geen Belgisch nummer? Dan krijg je een bisnummer. Je identiteitskaart geef je nooit af.',
-          },
-          {
-            kind: 'whatdo',
-            id: 'r.be.l.start.1.wd2',
-            situation: 'De bus is te laat. Dewi is 15 minuten te laat. Wat kan Dewi het beste doen?',
-            options: [
-              { id: 'a', text: 'Ze legt het uit als ze binnen is.', best: false, feedback: 'Dan weet het team te laat dat ze later komt.' },
-              { id: 'b', text: 'Ze loopt extra hard en zegt er niets over.', best: false, feedback: 'Lopen is niet nodig. Even laten weten wel.' },
-              { id: 'c', text: 'Ze belt haar verantwoordelijke meteen.', best: true, feedback: 'Goed. Dan kan het team plannen.' },
-            ],
-            why: 'Laat het weten vóór je dienst begint. Dan kan het team plannen. Te laat, zonder bericht? Dat vinden mensen erger dan te laat komen. Afspraak is afspraak: lukt het niet? Zeg het op tijd.',
+            why: 'Je werkgever heeft je rijksregisternummer nodig. Dat is je persoonlijke nummer bij de overheid. Het staat op je identiteitskaart. Heb je geen Belgisch nummer? Dan krijg je een bisnummer. Je baas mag je identiteitskaart niet houden.',
           },
           // ⚖️ check: regels over kleding staan vaak in het arbeidsreglement; vaak voor veiligheid of
           //   hygiëne; een regel moet een goede reden hebben (Wet 8 april 1965 arbeidsreglementen;
@@ -89,7 +90,7 @@ export const be: BeUnit = {
           {
             kind: 'truefalse',
             id: 'r.be.l.start.1.tf1',
-            statement: 'Op je werk mag je altijd dragen wat je wilt.',
+            statement: 'Op je werk kies je altijd zelf je kleren.',
             answer: false,
             why: 'Veel werk heeft regels voor kleding. Vaak is dat voor veiligheid of hygiëne. Een regel moet wel een goede reden hebben. De regels van je bedrijf staan in het arbeidsreglement. Vraag op je eerste dag naar de regels.',
           },
@@ -178,7 +179,7 @@ export const be: BeUnit = {
               'Zijn collega Mark legt een machine uit.',
               'Mark praat snel.',
               'Piotr begrijpt maar de helft.',
-              'Mark vraagt: "Duidelijk?"',
+              'Mark vraagt: "Is het duidelijk voor jou?"',
             ],
           },
           {
@@ -190,7 +191,7 @@ export const be: BeUnit = {
               'Vragen stellen is normaal.',
               'Het laat zien dat je het goed wilt doen.',
               'Zeg in je eigen woorden terug wat je gaat doen.',
-              'Knikken zonder te snappen geeft fouten.',
+              'Zeg gewoon: sorry, ik snap het nog niet.',
             ],
             rule: 'ongeschreven',
           },
@@ -203,7 +204,7 @@ export const be: BeUnit = {
               { id: 'b', text: 'Hij zegt "ja", en hij vraagt het later aan iemand anders.', best: false, feedback: 'Dan denkt Mark dat het goed gaat.' },
               { id: 'c', text: 'Hij zegt: "Nog eens graag, wat trager."', best: true, feedback: 'Goed. Zo leert hij het meteen goed.' },
             ],
-            why: 'Vragen stellen is normaal. Het laat zien dat je het goed wilt doen. Knikken zonder te snappen geeft fouten. Bij machines kan dat gevaarlijk zijn.',
+            why: 'Vragen stellen is normaal. Het laat zien dat je het goed wilt doen. Zeg gewoon: sorry, ik snap het nog niet. Bij machines kan dat gevaarlijk zijn.',
           },
           {
             kind: 'whatdo',
