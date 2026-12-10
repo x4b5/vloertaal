@@ -268,10 +268,11 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   }
   // Screens outside the lesson flow (phase-3 house-style review).
   // The language: /?shot=language is the list (no guess); &guess=pl asks "Polski?" first;
-  // &guess=pl&list=1 is the list opened from "Other language" (with Back). &nl=1 asks "Spreek je
-  // Nederlands?" first (a phone set to Dutch); without it never, whatever the browser's language.
+  // &guess=pl&list=1 is the list opened from "Other language" (with Back). &nl=1 is a phone
+  // set to Dutch (the list at once, the Werkregels card at the bottom); &top=1 is the link ?taal=nl
+  // (that card on top). Without them never, whatever the browser's language.
   if (shot === 'onboarding' || shot === 'language') {
-    return <Onboarding onDone={() => {}} guess={(q.get('guess') as LangCode | null) ?? null} dutch={q.get('nl') === '1'} startWithList={q.get('list') === '1'} />;
+    return <Onboarding onDone={() => {}} guess={(q.get('guess') as LangCode | null) ?? null} dutch={q.get('nl') === '1'} rulesTop={q.get('top') === '1'} startWithList={q.get('list') === '1'} />;
   }
   // "Voor begeleiders" (from About): a link per topic.
   if (shot === 'coaches') return <Coaches onBack={() => {}} />;

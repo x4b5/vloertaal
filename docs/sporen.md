@@ -17,6 +17,10 @@ kandidaat weten welk spoor die volgt.
   onderaan. Eerst was dit de vraag "Spreek je Nederlands?", maar die kan juist wie geen Nederlands
   leest niet lezen (de eigenaar, 9 november). Elke taal staat in het eigen schrift: zo vindt
   iedereen de eigen taal. `vloertaal.nl/?taal=nl` zet de kaart ook bovenaan.
+  **Teruggedraaid op 10 december 2026:** op een Nederlandse telefoon staat de kaart weer onderaan,
+  zoals op elke andere telefoon (de talenlijst komt nog wel meteen). Vloertaal is in de eerste
+  plaats voor anderstaligen; de kaart bovenaan stuurde ook hen, en wie de app komt bekijken, naar
+  Werkregels. Alleen `vloertaal.nl/?taal=nl` zet de kaart nog bovenaan.
 - **"Naar Werkregels?"**: wie vanuit Taal wisselt, ziet eerst wat er verandert (Instellingen, pagina
   `switch`): alles Nederlands, hulptaal uit, regels herhalen in plaats van woorden, voortgang blijft.
 - **Werkregels met een sector** begint bij "Je eerste dag"; "Werk zoeken" komt na "Samenwerken"
