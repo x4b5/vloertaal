@@ -44,10 +44,12 @@ export function askedHelpLang(search: string): LangCode | null {
 
 /**
  * Does the phone put Dutch first, before any help language? Then the first run shows the list of
- * languages at once with "Ik spreek al (een beetje) Nederlands" on top (src/components/Screens.tsx Onboarding),
- * so a learner who speaks Dutch finds it first (review, 9 November 2026). Not a question in Dutch:
- * a newcomer with a phone set to Dutch could not read it; every name in the list is in its own
- * script. English and other languages the app has no help for are passed over, as in guessHelpLang.
+ * languages at once, without a guess page (src/components/Screens.tsx Onboarding). Not a question
+ * in Dutch: a newcomer with a phone set to Dutch could not read it; every name in the list is in
+ * its own script. "Ik spreek al (een beetje) Nederlands" stays at the bottom, as on every other
+ * phone: the app is for people who learn Dutch first, so their languages come first (the owner,
+ * 10 December 2026; from 9 November it stood on top). English and other languages the app has no
+ * help for are passed over, as in guessHelpLang.
  */
 export function dutchFirst(languages: readonly string[] | undefined): boolean {
   for (const tag of languages ?? []) {
@@ -59,13 +61,25 @@ export function dutchFirst(languages: readonly string[] | undefined): boolean {
 }
 
 /**
- * Dutch on top for this phone: vloertaal.nl/?taal=nl puts it there (the link on the Werkregels page),
- * another ?taal= never does, else the phone's own languages decide.
+ * A page asked for Werkregels: vloertaal.nl/?taal=nl (the button on the Werkregels pages,
+ * src/lib/sectorPages.ts). Only then "Ik spreek al (een beetje) Nederlands" stands on top of the list.
+ */
+export function askedRules(search: string): boolean {
+  return new URLSearchParams(search).get('taal')?.toLowerCase() === 'nl';
+}
+
+/** This visit asked for Werkregels (none outside a browser). */
+export function phoneAskedRules(): boolean {
+  return typeof location !== 'undefined' && askedRules(location.search);
+}
+
+/**
+ * The list at once for this phone: vloertaal.nl/?taal=nl asks for it, another ?taal= never does,
+ * else the phone's own languages decide.
  */
 export function phoneDutchFirst(): boolean {
   if (typeof location !== 'undefined') {
-    const asked = new URLSearchParams(location.search).get('taal')?.toLowerCase();
-    if (asked === 'nl') return true;
+    if (askedRules(location.search)) return true;
     if (askedHelpLang(location.search)) return false;
   }
   if (typeof navigator === 'undefined') return false;

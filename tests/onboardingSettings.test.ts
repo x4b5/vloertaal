@@ -2,7 +2,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import { SectorCards, SectorGroupHead, SectorGroupList } from '../src/components/Sector';
-import { dutchFirst, guessHelpLang } from '../src/lib/langGuess';
+import { askedRules, dutchFirst, guessHelpLang } from '../src/lib/langGuess';
 import { Onboarding } from '../src/components/Screens';
 import { sectorGroupOf, sectorGroups, sectors, type SectorChoice } from '../src/content/sectors';
 import { SETTINGS_PARENT, settingsDepth, settingsRows, voiceChoiceOf, voiceRefs, type SettingsContext } from '../src/lib/settingsMenu';
@@ -38,7 +38,7 @@ describe('the first-run language guess', () => {
     expect(guessHelpLang([])).toBeNull();
     expect(guessHelpLang(undefined)).toBeNull();
   });
-  it('puts "Ik spreek al (een beetje) Nederlands" on top only when Dutch comes before any help language', () => {
+  it('shows the list at once (no guess page) only when Dutch comes before any help language', () => {
     expect(dutchFirst(['nl-NL'])).toBe(true);
     expect(dutchFirst(['nl-BE', 'fr-BE'])).toBe(true);
     // English is passed over, as in the guess: a Dutch speaker with an English phone.
@@ -49,20 +49,32 @@ describe('the first-run language guess', () => {
     expect(dutchFirst([])).toBe(false);
     expect(dutchFirst(undefined)).toBe(false);
   });
-  it('a phone set to Dutch: the list at once, the Dutch card on top, never a question only Dutch speakers can read', () => {
-    const page = renderToStaticMarkup(createElement(Onboarding, { onDone: () => {}, guess: 'pl', dutch: true }));
-    expect(page).toContain('onb-nl-top');
+  it('a phone set to Dutch: the list at once, the Dutch card at the bottom, as on every other phone', () => {
+    const page = renderToStaticMarkup(createElement(Onboarding, { onDone: () => {}, guess: 'pl', dutch: true, rulesTop: false }));
+    // The app is for people who learn Dutch first: their languages come first (the owner, 10 December 2026).
+    expect(page).not.toContain('onb-nl-top');
     expect(page).toContain('lang-btn-nl');
     // Every language in the list, in its own script; no guess page in between.
     expect(page).toContain('Polski');
     expect(page).toContain('العربية');
-    expect(page.indexOf('lang-btn-nl')).toBeLessThan(page.indexOf('Polski'));
+    expect(page.indexOf('lang-btn-nl')).toBeGreaterThan(page.indexOf('Polski'));
     // The first page: no back arrow.
     expect(page).not.toContain('chrome-back');
     // Without Dutch first nothing changes: the card at the bottom.
-    const plain = renderToStaticMarkup(createElement(Onboarding, { onDone: () => {}, guess: null, dutch: false }));
+    const plain = renderToStaticMarkup(createElement(Onboarding, { onDone: () => {}, guess: null, dutch: false, rulesTop: false }));
     expect(plain).not.toContain('onb-nl-top');
     expect(plain.indexOf('lang-btn-nl')).toBeGreaterThan(plain.indexOf('Polski'));
+  });
+  it('the link vloertaal.nl/?taal=nl asked for Werkregels: the list at once, the Dutch card on top', () => {
+    expect(askedRules('?taal=nl')).toBe(true);
+    expect(askedRules('?taal=NL')).toBe(true);
+    expect(askedRules('?taal=pl')).toBe(false);
+    expect(askedRules('?les=u.do')).toBe(false);
+    expect(askedRules('')).toBe(false);
+    const page = renderToStaticMarkup(createElement(Onboarding, { onDone: () => {}, guess: 'pl', dutch: false, rulesTop: true }));
+    expect(page).toContain('onb-nl-top');
+    expect(page.indexOf('lang-btn-nl')).toBeLessThan(page.indexOf('Polski'));
+    expect(page).not.toContain('chrome-back');
   });
   it('every guess can be asked in its own language', () => {
     for (const l of helpLanguages) {

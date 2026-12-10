@@ -62,8 +62,9 @@ export const LANG_CODES: readonly LangCode[] = languageMeta.map((l) => l.code);
  * "Nederlands – ik spreek al Nederlands": the work-rules track (src/lib/track.ts). Not a help
  * language, so not in languageMeta (or LANG_CODES): the language list shows it as its own option,
  * only while RULES_TRACK is on. The phone's languages never guess it as a help language: a phone
- * that puts Dutch first gets the list at once with this card on top (src/lib/langGuess.ts
- * dutchFirst), never a question in Dutch, which a newcomer with a Dutch phone could not read.
+ * that puts Dutch first gets the list at once, with this card at the bottom as on every phone
+ * (src/lib/langGuess.ts dutchFirst), never a question in Dutch, which a newcomer with a Dutch
+ * phone could not read. Only vloertaal.nl/?taal=nl puts the card on top (askedRules).
  */
 export const NL_META: LangMeta<'nl'> = {
   code: 'nl',

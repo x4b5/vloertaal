@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-10',
+    items: [
+      'Staat je telefoon op Nederlands? Dan staat "Ik spreek al (een beetje) Nederlands" (Werkregels) bij de start weer onder de lijst met talen, zoals op elke andere telefoon. Vloertaal is in de eerste plaats voor wie Nederlands leert: de talen staan daarom bovenaan. Open je de app via de knop op de pagina Werkregels? Dan staat Werkregels nog wel bovenaan.',
+    ],
+  },
+  {
     date: '2026-12-06',
     items: [
       'Nieuw onderwerp in Taal voor de Voedingsindustrie: "Ontvangst, bakken en vlees". Wie Voedingsindustrie kiest, krijgt het direct na De productielijn. Vier lessen: goederen ontvangen (de koelwagen, de pakbon, een te warme levering terugsturen), deeg en de oven (hete bakplaten alleen met ovenwanten, nooit je hand in de kneedmachine), vlees en de machines (de maliënhandschoen, de gehaktmolen en de vleeszaag: eerst uit, nooit je hand erin) en FIFO (de oudste eerst, en het verschil tussen "te gebruiken tot" en "ten minste houdbaar tot").',

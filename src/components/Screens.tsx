@@ -58,7 +58,7 @@ import { useVoices } from './useVoices';
 import { voiceCreditLine, voiceCredits } from '../lib/voiceCredits';
 import { setTesterSwitch, testerSwitch } from '../lib/report';
 import { ChoiceCards } from './Choice';
-import { phoneDutchFirst, phoneHelpLang } from '../lib/langGuess';
+import { phoneAskedRules, phoneDutchFirst, phoneHelpLang } from '../lib/langGuess';
 import { CoachHubCard } from './CoachHubCard';
 import { AbroadLine } from './AbroadLine';
 import { useRuleHelp } from '../i18n/regelHulp';
@@ -206,23 +206,28 @@ function LangMark({ code }: { code: UiCode | null }) {
  * other in a box that scrolls inside (ScrollBox). Under the box, at the bottom of the screen,
  * "Ik spreek al (een beetje) Nederlands": the work-rules track (the owner's choice, 2 November 2026; before,
  * a page "Wat wil je leren?" came after the language). On a phone that puts Dutch first, the list
- * comes at once with that card on top (9 November 2026). The gender question, the sector and the
- * country follow on their own pages (App.tsx).
+ * comes at once, with that card still at the bottom: the app is for people who learn Dutch first
+ * (the owner, 10 December 2026). Only the link vloertaal.nl/?taal=nl puts the card on top. The
+ * gender question, the sector and the country follow on their own pages (App.tsx).
  */
-export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutchFirst(), startWithList = false }: {
+export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutchFirst(), rulesTop = phoneAskedRules(), startWithList = false }: {
   onDone: (code: UiCode | null) => void;
   /** The guessed help language (from navigator.languages); null = no guess, the list right away. */
   guess?: LangCode | null;
-  /** The phone puts Dutch first (src/lib/langGuess.ts dutchFirst): the list at once, "Ik spreek al (een beetje) Nederlands" on top. */
+  /** The phone puts Dutch first (src/lib/langGuess.ts dutchFirst): the list at once, no guess page. */
   dutch?: boolean;
+  /** The page asked for Werkregels (vloertaal.nl/?taal=nl): "Ik spreek al (een beetje) Nederlands" on top. */
+  rulesTop?: boolean;
   /** Back from the next page: open on the list (the guess was already seen). */
   startWithList?: boolean;
 }) {
-  /** The phone puts Dutch first: the list at once, with "Ik spreek al (een beetje) Nederlands" at the top. Not a
+  /** The phone puts Dutch first, or the page asked for Werkregels: the list at once. Not a
    *  question in Dutch: who does not read Dutch could not read it either (the owner, 9 November
    *  2026). Every name in the list is in its own script, so everyone finds their own. */
-  const nlTop = dutch && rulesTrackOn();
-  const [list, setList] = useState(startWithList || !guess || nlTop);
+  const listNow = (dutch || rulesTop) && rulesTrackOn();
+  /** "Ik spreek al (een beetje) Nederlands" on top: only for who asked for Werkregels. */
+  const nlTop = rulesTop && rulesTrackOn();
+  const [list, setList] = useState(startWithList || !guess || listNow);
   /** "Is your language missing?" open (its own page, with its own history entry). */
   const [missing, setMissing] = useState(false);
   useEffect(() => {
@@ -236,7 +241,7 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
   // Nothing is chosen yet: the English stays next to every line.
   useEffect(() => { applyEnglish(null); }, []);
   // The list after the guess has its own history entry: the phone's Back returns to the guess.
-  const hasGuess = Boolean(guess) && !nlTop;
+  const hasGuess = Boolean(guess) && !listNow;
   useEffect(() => {
     if (!list || !hasGuess) return;
     if (!(history.state as { langList?: number } | null)?.langList) pushSubStep({ langList: 1 });
@@ -262,12 +267,12 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
   if (list || !g) {
     return (
       <div className="screen onboarding max3-page onb-lang-list">
-        {g && !nlTop && <ChromeHead onBack={() => ((history.state as { langList?: number } | null)?.langList ? history.back() : setList(false))} />}
+        {g && !listNow && <ChromeHead onBack={() => ((history.state as { langList?: number } | null)?.langList ? history.back() : setList(false))} />}
         <div className="hero">
           <h1 className="hero-logo"><LogoMark size={52} /><Wordmark /></h1>
           <p className="tagline" lang="en">{ui('appTagline').en}</p>
         </div>
-        {/* A phone that puts Dutch first: "Ik spreek al (een beetje) Nederlands" on top, above the question. */}
+        {/* The page asked for Werkregels: "Ik spreek al (een beetje) Nederlands" on top, above the question. */}
         {nlTop && (
           <div className="onb-nl-dock onb-nl-top">
             <NlCard onPick={() => onDone('nl')} />

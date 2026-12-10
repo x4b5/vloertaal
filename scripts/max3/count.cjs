@@ -185,8 +185,10 @@ function defineStates(LANG) {
   add('onb:language', shot('language', null), null, { list: true }); // no guess from the phone: the list
   add('onb:language-guess', shot(`language&guess=${LANG}`, null)); // "Polski?" [Yes] [Other language]
   add('onb:language-list', shot(`language&guess=${LANG}&list=1`, null), null, { list: true, expect: '.chrome-back' }); // the list, with Back
-  // A phone set to Dutch: the list with "Ik spreek al (een beetje) Nederlands" on top (review, 9 November 2026).
-  add('onb:language-nl-top', shot('language&nl=1', null), null, { list: true, expect: '.onb-nl-top .lang-btn-nl' });
+  // A phone set to Dutch: the list at once, "Ik spreek al (een beetje) Nederlands" at the bottom as on
+  // every phone (the owner, 10 December 2026). Only the link ?taal=nl puts it on top.
+  add('onb:language-nl', shot('language&nl=1', null), null, { list: true, expect: '.onb-nl-dock:not(.onb-nl-top) .lang-btn-nl' });
+  add('onb:language-nl-top', shot('language&top=1', null), null, { list: true, expect: '.onb-nl-top .lang-btn-nl' });
   add('onb:gate', shot('gate'));
   add('onb:gate-typed', shot('gate'), async (p) => { await p.fill('.pw-input', 'abc'); await settle(p, 200); });
   add('onb:gate-try', shot('gate&try=1'), async (p) => { await p.fill('.pw-input', 'abc'); await settle(p, 200); }, { expect: '.gate-try' });
@@ -211,11 +213,12 @@ function defineStates(LANG) {
   };
   // The real first page is the language (since 1 November 2026); "Ik spreek al (een beetje) Nederlands" is the
   // last card of the list (since 2 November 2026; before, a page "Wat wil je leren?" followed).
-  // The test browser is Dutch: the real first page is the list, "Ik spreek al (een beetje) Nederlands" on top
-  // (since 9 November 2026).
+  // The test browser is Dutch: the real first page is the list, "Ik spreek al (een beetje) Nederlands" at
+  // the bottom (since 10 December 2026); the link ?taal=nl puts it on top.
   const toLangs = async () => {};
   const pickLang = async (p, name) => { await toLangs(p); await tapText(p, 'button', name); await settle(p); };
-  add('flow:language-nl-top', '/', null, { list: true, expect: '.onb-nl-top .lang-btn-nl' });
+  add('flow:language-nl', '/', null, { list: true, expect: '.onb-nl-dock:not(.onb-nl-top) .lang-btn-nl' });
+  add('flow:language-nl-top', '/?taal=nl', null, { list: true, expect: '.onb-nl-top .lang-btn-nl' });
   add('flow:language', '/', toLangs, { list: true });
   add('flow:lang-list', '/', async (p) => { await toLangs(p); if (await p.$('.lang-guess')) { await tap(p, '.lang-guess .max3-card', 1); await settle(p); } }, { list: true, expect: '.onb-lang-list .lang-btn-nl' });
   // "Is your language missing?" (since 2 November 2026): a field and Send, then thanks and back.

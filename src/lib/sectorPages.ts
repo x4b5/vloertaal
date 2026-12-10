@@ -123,7 +123,7 @@ ${footer(page.path)}`,
 }
 
 /** /werkregels: the work-rules track for who speaks Dutch already, every unit and its lessons. Its
- *  button opens the app with "Ik spreek al (een beetje) Nederlands" on top (?taal=nl, src/lib/langGuess.ts phoneDutchFirst);
+ *  button opens the app with "Ik spreek al (een beetje) Nederlands" on top (?taal=nl, src/lib/langGuess.ts askedRules);
  *  the Dutch dag-1 note points here (src/lib/briefjePage.ts briefjeNlPage). */
 export function rulesPage(): string {
   const all = [...rulesUnits, ...sectorRulesUnits];
