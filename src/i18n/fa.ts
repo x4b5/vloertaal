@@ -929,7 +929,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "من", // nieuw, nalezen
     'w.jij': "تو (همچنین: je)", // nieuw, nalezen
     'w.wij': "ما (همچنین: we)", // nieuw, nalezen
-    'w.ze': "آن‌ها (همچنین: او، یک زن)", // nieuw, nalezen
+    'w.ze': "آن‌ها (همچنین: ze)", // nieuw, nalezen
     's.pronouns.1': "من Jada هستم. تو کی هستی؟", // nieuw, nalezen
     's.pronouns.2': "ما همکاریم.", // nieuw, nalezen
     's.pronouns.3': "آن‌ها به من کمک می‌کنند.", // nieuw, nalezen

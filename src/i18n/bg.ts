@@ -929,7 +929,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "аз", // nieuw, nalezen
     'w.jij': "ти (също: je)", // nieuw, nalezen
     'w.wij': "ние (също: we)", // nieuw, nalezen
-    'w.ze': "те (също: тя)", // nieuw, nalezen
+    'w.ze': "те (също: ze)", // nieuw, nalezen
     's.pronouns.1': "Аз съм Jada. Ти кой си?", // nieuw, nalezen
     's.pronouns.2': "Ние сме колеги.", // nieuw, nalezen
     's.pronouns.3': "Те ми помагат.", // nieuw, nalezen

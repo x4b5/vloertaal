@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "yo", // nieuw, nalezen
     'w.jij': "tú (también: je)", // nieuw, nalezen
     'w.wij': "nosotros (también: we)", // nieuw, nalezen
-    'w.ze': "ellos, ellas (también: ella)", // nieuw, nalezen
+    'w.ze': "ellos, ellas (también: ze)", // nieuw, nalezen
     's.pronouns.1': "Soy Jada. ¿Quién eres tú?", // nieuw, nalezen
     's.pronouns.2': "Somos compañeros de trabajo.", // nieuw, nalezen
     's.pronouns.3': "Ellos me ayudan.", // nieuw, nalezen

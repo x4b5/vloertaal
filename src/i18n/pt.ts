@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "eu", // nieuw, nalezen
     'w.jij': "tu, você (também: je)", // nieuw, nalezen
     'w.wij': "nós (também: we)", // nieuw, nalezen
-    'w.ze': "eles, elas (também: ela)", // nieuw, nalezen
+    'w.ze': "eles, elas (também: ze)", // nieuw, nalezen
     's.pronouns.1': "Sou a Jada. Quem és tu?", // nieuw, nalezen
     's.pronouns.2': "Somos colegas.", // nieuw, nalezen
     's.pronouns.3': "Eles ajudam-me.", // nieuw, nalezen

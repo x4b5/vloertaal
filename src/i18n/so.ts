@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "aniga", // nieuw, nalezen
     'w.jij': "adiga (sidoo kale: je)", // nieuw, nalezen
     'w.wij': "annaga (sidoo kale: we)", // nieuw, nalezen
-    'w.ze': "iyaga (sidoo kale: iyada)", // nieuw, nalezen
+    'w.ze': "iyaga (sidoo kale: ze)", // nieuw, nalezen
     's.pronouns.1': "Waxaan ahay Jada. Adigu yaad tahay?", // nieuw, nalezen
     's.pronouns.2': "Waxaan nahay saaxiibbo shaqo.", // nieuw, nalezen
     's.pronouns.3': "Iyagu way i caawiyaan.", // nieuw, nalezen

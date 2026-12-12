@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "je, moi", // nieuw, nalezen
     'w.jij': "tu, toi (aussi : je)", // nieuw, nalezen
     'w.wij': "nous (aussi : we)", // nieuw, nalezen
-    'w.ze': "ils, elles (aussi : elle)", // nieuw, nalezen
+    'w.ze': "ils, elles (aussi : ze)", // nieuw, nalezen
     's.pronouns.1': "Je suis Jada. Et toi, qui es-tu ?", // nieuw, nalezen
     's.pronouns.2': "Nous sommes collègues.", // nieuw, nalezen
     's.pronouns.3': "Ils m’aident.", // nieuw, nalezen

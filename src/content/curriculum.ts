@@ -265,16 +265,17 @@ export const units: Unit[] = [
           { id: 'w.ik', nl: 'ik', en: 'I', emoji: '🙋', picture: 'hook' },
           { id: 'w.jij', nl: 'jij', en: 'you (also: je)', emoji: '👉', picture: 'hook' },
           { id: 'w.wij', nl: 'wij', en: 'we (also: we)', emoji: '👥', picture: 'hook' },
-          { id: 'w.ze', nl: 'ze', en: 'they (also: she)', emoji: '👫', picture: 'hook' },
+          // "zij" as the form to learn, "ze" as the short one (the owner, 12 December 2026), as jij/je and wij/we.
+          { id: 'w.ze', nl: 'zij', en: 'they (also: ze)', emoji: '👫', picture: 'hook' },
         ],
         sentences: [
           { id: 's.pronouns.1', nl: 'Ik ben Jada. Wie ben jij?', en: 'I am Jada. Who are you?' },
           { id: 's.pronouns.2', nl: 'Wij zijn collega’s.', en: 'We are colleagues.' },
-          { id: 's.pronouns.3', nl: 'Ze helpen mij.', en: 'They help me.' },
+          { id: 's.pronouns.3', nl: 'Zij helpen mij.', en: 'They help me.' },
         ],
         dialogues: [
           {
-            prompt: { id: 'c.pronouns.q', nl: 'Zijn ze nieuw?', en: 'Are they new?' },
+            prompt: { id: 'c.pronouns.q', nl: 'Zijn zij nieuw?', en: 'Are they new?' },
             reply: { id: 'c.pronouns.a', nl: 'Ja. Wij helpen ze.', en: 'Yes. We are helping them.' },
           },
         ],
