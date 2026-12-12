@@ -7288,7 +7288,7 @@
     "t.naam": 3,
     "t.is": 3,
     "t.sara": 3,
-    "t.de": 7,
+    "t.de": 13,
     "t.baas": 3,
     "t.een": 3,
     "t.nieuwe": 3,
@@ -7390,7 +7390,7 @@
     "t.ergens": 3,
     "t.mee": 3,
     "t.kunnen": 3,
-    "t.we": 3,
+    "t.we": 10,
     "t.vind": 3,
     "t.probleem": 3,
     "t.fijn": 3,
@@ -19927,7 +19927,7 @@
     "t.ergens": 3,
     "t.mee": 3,
     "t.kunnen": 3,
-    "t.we": 3,
+    "t.we": 10,
     "t.even": 3,
     "t.vind": 3,
     "t.probleem": 3,
@@ -22411,7 +22411,7 @@
     "c.carsafe.p": 3,
     "c.vancheck.p": 3,
     "c.delay.p": 3,
-    "t.de": 7,
+    "t.de": 13,
     "t.stoor": 3,
     "t.uitgang": 3,
     "t.breng": 3,
@@ -32983,7 +32983,7 @@
     "t.naam": 3,
     "t.is": 3,
     "t.sara": 3,
-    "t.de": 7,
+    "t.de": 13,
     "t.baas": 3,
     "t.een": 3,
     "t.nieuwe": 3,
@@ -33058,7 +33058,7 @@
     "t.ergens": 3,
     "t.mee": 3,
     "t.kunnen": 3,
-    "t.we": 3,
+    "t.we": 10,
     "t.vind": 3,
     "t.probleem": 3,
     "t.fijn": 3,
@@ -46117,7 +46117,7 @@
     "t.is": 3,
     "t.sara": 3,
     "t.wie": 3,
-    "t.de": 7,
+    "t.de": 13,
     "t.baas": 3,
     "t.een": 3,
     "t.nieuwe": 3,
@@ -46194,7 +46194,7 @@
     "t.ergens": 3,
     "t.mee": 3,
     "t.kunnen": 3,
-    "t.we": 3,
+    "t.we": 10,
     "t.even": 3,
     "t.vind": 3,
     "t.probleem": 3,
@@ -56661,7 +56661,7 @@
     "t.is": 3,
     "t.sara": 3,
     "t.wie": 3,
-    "t.de": 3,
+    "t.de": 13,
     "t.baas": 3,
     "t.een": 3,
     "t.nieuwe": 3,
@@ -56743,7 +56743,7 @@
     "t.doen": 3,
     "t.hangt": 3,
     "t.brandblusser": 3,
-    "t.we": 3,
+    "t.we": 10,
     "t.gebouw": 3,
     "t.neem": 3,
     "t.trap": 7,
@@ -57601,7 +57601,9 @@
     "be.s.police.1": "Ik heb mijn identiteitskaart altijd bij me.",
     "be.s.police.3": "Ik wil eerst met een advocaat praten.",
     "be.s.login.3": "Mijn itsme-code geef ik aan niemand.",
-    "be.s.transit.1.front": "In de bus betaal ik met mijn bankkaart."
+    "be.s.transit.1.front": "In de bus betaal ik met mijn bankkaart.",
+    "t.de": "de",
+    "t.we": "we"
    },
    "takes": {
     "be.w.kantine": 3,
@@ -57695,7 +57697,9 @@
     "be.s.police.1": 3,
     "be.s.police.3": 3,
     "be.s.login.3": 3,
-    "be.s.transit.1.front": 3
+    "be.s.transit.1.front": 3,
+    "t.de": 13,
+    "t.we": 10
    }
   },
   {
@@ -61841,7 +61845,7 @@
     "t.is": 3,
     "t.sara": 3,
     "t.wie": 3,
-    "t.de": 3,
+    "t.de": 13,
     "t.baas": 3,
     "t.een": 3,
     "t.nieuwe": 3,
@@ -61923,7 +61927,7 @@
     "t.doen": 3,
     "t.hangt": 3,
     "t.brandblusser": 3,
-    "t.we": 3,
+    "t.we": 10,
     "t.gebouw": 3,
     "t.neem": 3,
     "t.trap": 7,
@@ -62781,7 +62785,9 @@
     "be.s.police.1": "Ik heb mijn identiteitskaart altijd bij me.",
     "be.s.police.3": "Ik wil eerst met een advocaat praten.",
     "be.s.login.3": "Mijn itsme-code geef ik aan niemand.",
-    "be.s.transit.1.front": "In de bus betaal ik met mijn bankkaart."
+    "be.s.transit.1.front": "In de bus betaal ik met mijn bankkaart.",
+    "t.de": "de",
+    "t.we": "we"
    },
    "takes": {
     "be.w.kantine": 3,
@@ -62875,7 +62881,9 @@
     "be.s.police.1": 3,
     "be.s.police.3": 3,
     "be.s.login.3": 3,
-    "be.s.transit.1.front": 3
+    "be.s.transit.1.front": 3,
+    "t.de": 13,
+    "t.we": 10
    }
   }
  ]

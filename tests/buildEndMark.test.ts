@@ -39,3 +39,17 @@ describe('the end mark of "Make the sentence"', () => {
     expect(marked.length).toBeGreaterThan(sentences.length * 0.8);
   });
 });
+
+describe('the marks inside the sentence (the owner, 12 December 2026: "De band staat stil" lacked its full stop)', () => {
+  it('gives each word the mark right after it, the last one left to the end mark', async () => {
+    const { wordMarks } = await import('../src/lib/answers');
+    expect(wordMarks('De band staat stil. Bij lijn twee. Kun je komen?')).toEqual(['', '', '', '.', '', '', '.', '', '', '']);
+    expect(wordMarks('Ja, dat klopt: hier.')).toEqual([',', '', ':', '']);
+    expect(wordMarks('Hij zegt: "Kom maar."')).toEqual(['', ':', '', '']);
+    expect(wordMarks('Goedemorgen')).toEqual(['']);
+  });
+  it('lines up with the tiles, for every sentence of the course', async () => {
+    const { wordMarks } = await import('../src/lib/answers');
+    for (const s of sentences) expect(wordMarks(s.nl), s.nl).toHaveLength(tokenize(s.nl).length);
+  });
+});

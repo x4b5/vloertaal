@@ -3,7 +3,7 @@ import type { ChatLine } from '../content/types';
 import { sayingQuestion } from '../content/sayings';
 import { gloss, langTag, mapText, said as srText, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage, UiKey } from '../i18n/types';
-import { checkTyped, nextTileOrder, orderLine, sentenceOrders, tokenize, typoMarks } from '../lib/answers';
+import { checkTyped, nextTileOrder, orderLine, sentenceOrders, tokenize, typoMarks, wordMarks } from '../lib/answers';
 import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
 import { dutchUi } from '../lib/track';
@@ -19,7 +19,8 @@ import { Bi, CoachLine, HelpText, withTerms } from './Bi';
 import { InfoMore } from './InfoMore';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
-import { ArrowIcon, CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SpeakerIcon } from './Icons';
+import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SpeakerIcon } from './Icons';
+import { PointingHand } from './ShowHow';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
 import { WordPicture } from '../pictures';
@@ -881,6 +882,8 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
   const [miss, setMiss] = useMiss<string>();
   const complete = at >= words.length;
   const mark = endMark(ex.sentence.nl);
+  // The marks inside the sentence, per word of the order being built (its own line, or an `alt`).
+  const marks = useMemo(() => wordMarks(orderLine(ex.sentence, words)), [ex.sentence, words]);
   // A long sentence keeps room for two rows from the start, so the words below never jump.
   const twoRows = ex.sentence.nl.length > 24;
   // Built by ear (later units): the sentence is played at the start and its speaker is there all
@@ -989,7 +992,16 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
         {verdict === 'right' && (
           <span className="sr-only" lang={saidLang(ui('correctAnswer', lang))}>{srText(ui('correctAnswer', lang))}</span>
         )}
-        {words.slice(0, at).map((w, i) => <span key={i} className={`tile tile-placed${i < given && path === 0 ? ' tile-given' : ''}${i === lit ? ' tile-lit' : ''}`}>{breakable(w)}</span>)}
+        {words.slice(0, at).map((w, i) => (
+          marks[i] ? (
+            // The mark after this word in the sentence ("stil."), once it is placed (wordMarks): kept
+            // with its word, so a new row never starts with it.
+            <span key={i} className="tile-with-dot">
+              <span className={`tile tile-placed${i < given && path === 0 ? ' tile-given' : ''}${i === lit ? ' tile-lit' : ''}`}>{breakable(w)}</span>
+              <span className="answer-dot" aria-hidden>{marks[i]}</span>
+            </span>
+          ) : <span key={i} className={`tile tile-placed${i < given && path === 0 ? ' tile-given' : ''}${i === lit ? ' tile-lit' : ''}`}>{breakable(w)}</span>
+        ))}
         {!complete && <span className="tile-next" aria-hidden />}
         {/* The sentence's end mark, there from the start (lib/exercises.ts endMark): a question shows
             it is one. Not a tile; dimmed until the sentence is done. */}
@@ -1596,7 +1608,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
           <span className="tip-speak">
             <SpeakButton glyph text={tip.phrase.nl} help={lang} voice={voiceFor(tipCast(tip, lang?.gender))} speed={part === 'say' ? speed : undefined} />
             {/* "Tap here first": until the phrase is played, on the "Zeg het zo" page with sound. */}
-            {part === 'say' && listenFirst && !tapped && !dutchUi(lang) && <span className="tip-speak-arrow" aria-hidden><ArrowIcon size={30} /></span>}
+            {part === 'say' && listenFirst && !tapped && !dutchUi(lang) && <span className="tip-speak-hand" aria-hidden><PointingHand width={38} /></span>}
           </span>
         </div>
       </div>

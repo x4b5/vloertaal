@@ -198,7 +198,7 @@ export const units: Unit[] = [
           { id: 'w.even', nl: 'even', en: 'for a moment', emoji: '⏱️', picture: false },
           { id: 'w.tijd', nl: 'de tijd', en: 'the time', emoji: '🕐' },
           { id: 'w.storen', nl: 'storen', en: 'to disturb (someone who is busy)', emoji: '✋' },
-          { id: 'w.twijfelen', nl: 'twijfelen', en: 'to doubt (you are not sure)', emoji: '🤔', picture: false },
+          { id: 'w.twijfelen', nl: 'twijfelen', en: 'to doubt (you are not sure)', emoji: '🤔', picture: 'hook' },
         ],
         sentences: [
           { id: 's.mayask.1', nl: 'Mag ik iets vragen?', en: 'May I ask something?' },
@@ -504,7 +504,7 @@ export const units: Unit[] = [
         words: [
           { id: 'w.nogniet', nl: 'nog niet', en: 'not yet', emoji: '⏳', picture: 'hook' },
           { id: 'w.mogen', nl: 'mogen', en: 'to be allowed to, may', emoji: '🆗', picture: 'hook' },
-          { id: 'w.proberen', nl: 'proberen', en: 'to try', emoji: '🤞', picture: false },
+          { id: 'w.proberen', nl: 'proberen', en: 'to try', emoji: '🤞', picture: 'hook' },
           { id: 'w.voordoen', nl: 'voordoen', en: 'to show how (by doing it first)', emoji: '🧑‍🔧', picture: 'motion' },
           { id: 'w.gevaarlijk', nl: 'gevaarlijk', en: 'dangerous', emoji: '☠️' },
           { id: 'w.uitleg', nl: 'de uitleg', en: 'the explanation', emoji: '💬', picture: 'hook' },
@@ -555,7 +555,7 @@ export const units: Unit[] = [
         id: 'l.nearmiss',
         title: 'Warn and report',
         words: [
-          { id: 'w.onveilig', nl: 'onveilig', en: 'unsafe', emoji: '🚫', picture: false },
+          { id: 'w.onveilig', nl: 'onveilig', en: 'unsafe', emoji: '🚫', picture: 'hook' },
           { id: 'w.waarschuwen', nl: 'waarschuwen', en: 'to warn', emoji: '📢' },
           { id: 'w.bijnaongeluk', nl: 'het bijna-ongeluk', en: 'the near-accident (it almost went wrong, nobody was hurt)', emoji: '😮' },
           { id: 'w.snoer', nl: 'het snoer', en: 'the cord (the cable of a machine or a lamp)', emoji: '🔌' },
@@ -900,8 +900,8 @@ export const units: Unit[] = [
         words: [
           { id: 'w.weekrooster', nl: 'het weekrooster', en: 'the weekly roster (who works when this week)', emoji: '📅' },
           { id: 'w.roosterapp', nl: 'de rooster-app', en: 'the roster app (your shifts on your phone)', emoji: '📲' },
-          { id: 'w.beschikbaar', nl: 'beschikbaar', en: 'available (you can work then)', emoji: '🙆', picture: false },
-          { id: 'w.wijziging', nl: 'de wijziging', en: 'the change', emoji: '🔀', picture: false },
+          { id: 'w.beschikbaar', nl: 'beschikbaar', en: 'available (you can work then)', emoji: '🙆', picture: 'hook' },
+          { id: 'w.wijziging', nl: 'de wijziging', en: 'the change', emoji: '🔀', picture: 'hook' },
           { id: 'w.invallen', nl: 'invallen', en: 'to fill in (work for someone who is away)', emoji: '🔄' },
           { id: 'w.vrijedag', nl: 'de vrije dag', en: 'the day off', emoji: '🛋️' },
         ],
