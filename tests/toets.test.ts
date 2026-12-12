@@ -78,17 +78,6 @@ describe('"Wat ken je al?": the items', () => {
   const PENDING_RECORDING = new Set([
     'Goedemorgen, ik ben Amina.',
     'Mijn naam is Henk.',
-    // Whole sentences in the rest of the route (docs/taal-drie-regels-niveau1.md, 12 December 2026). Not recorded yet.
-    'Ik ben om kwart over vier klaar.',
-    'Ik kom met de fiets. Ik fiets twintig minuten.',
-    'De boor ligt in de bus, achterin.',
-    'De plank is precies twee meter lang.',
-    'De doos moet op de pallet.',
-    'Ja, mijn vorige baas is mijn referentie.',
-    'Mijn dienst begint morgen om zeven uur.',
-    'Is het links of rechts?',
-    'Ja, ik heb ze gisteren doorgegeven in de app.',
-    'Het is rechts, bij de stelling.',
   ]);
   it('every line has a recording in every voice (no line still to be recorded)', () => {
     // The Dutch cast: a Flemish voice (country) records only what it is asked to.

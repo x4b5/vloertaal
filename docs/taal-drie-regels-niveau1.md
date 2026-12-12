@@ -314,6 +314,10 @@ Wat meeveranderde:
   wachtlijst: die waren nog niet in alle stemmen opgenomen.
 - De geluidsscènes (`src/content/geluidsscenes.ts`) hebben eigen tekst en zijn niet aangeraakt.
 
+**Stand 12 december, middag:** vertaald (gemarkeerd `nieuw, nalezen (taalregels 12 dec 2026)`) en
+opgenomen in de vier Nederlandse stemmen. De wachtlijsten in de tests zijn weer leeg voor deze
+regels. Wat hieronder staat, was de stand vóór die twee stappen.
+
 Nog nodig vóór samenvoegen, voor deze 51 en de vier van de eerste ronde: het Engels bij de zin en
 de 14 hulptalen (55 × 15 = 825 vertaalregels), en de opnames. `npx vitest run`: 5067 geslaagd, 4
 mislukt, dezelfde vier als op `origin/main`.

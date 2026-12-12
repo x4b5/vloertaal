@@ -47,6 +47,11 @@ lessen bij, dus er ontbreekt weer meer:
 Thijmen heeft sinds 7 december de woorden van de basislessen (ik, jij, één, twee, ik moet).
 De telling rekent ook 126 `be.`-clips per Nederlandse stem mee; die nemen we niet op.
 
+**12 december 2026:** de 56 regels die hele zinnen werden (`docs/taal-drie-regels-niveau1.md`) zijn
+opgenomen in de vier Nederlandse stemmen: 224 clips, in één run met `clips` als lijst van hun ids
+(`^(c\.agency\.a|…)$`). Tegoed vooraf 25.303; `check` schatte 9.692. Daarna ontbreekt per stem
+alleen nog `c.je.s.nl` en `t.de`, plus de `be.`-clips die we in Nederlandse stemmen niet opnemen.
+
 **Vlaamse stemmen** (alleen voor wie in België werkt; zie `src/lib/voices.ts`). Wat een Vlaamse
 stem nog niet heeft, speelt eerst een andere Vlaamse stem van hetzelfde geslacht (zo spreekt
 Philip voorlopig ook voor Henk, en Evie voor Jada), en anders de Nederlandse stem van hetzelfde personage.
