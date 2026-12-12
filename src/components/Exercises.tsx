@@ -19,7 +19,7 @@ import { Bi, CoachLine, HelpText, withTerms } from './Bi';
 import { InfoMore } from './InfoMore';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
-import { CheckIcon, ChevronDownIcon, CloseIcon, MouthIcon, SpeakerIcon } from './Icons';
+import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SpeakerIcon } from './Icons';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
 import { WordPicture } from '../pictures';
@@ -326,8 +326,9 @@ export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, 
  *  would put the whole Dutch UI in the start bundle (5 November 2026, the bundle-size check). */
 const SAY_NL = { sayItAloud: 'Zeg het hardop.', sayItQuietly: 'Zeg het zachtjes, of in je hoofd.' } as const;
 
-/** "Zeg het hardop." (or softly, in your head) in Dutch and the help language, with three dots
- *  that light up after each other once ("your turn"), then stand still. Not a button. */
+/** "Zeg het hardop." (or softly, in your head) in Dutch and the help language, after the lips with
+ *  their sound waves: on "your turn" the lips move and the waves light up once, then all stands
+ *  still. Not a button. */
 export function SayAloudLine({ shown, pulse, turn = 0, lang, dutchOnly = false }: { shown: SayMode | null; pulse: number; turn?: number; lang?: HelpLanguage; dutchOnly?: boolean }) {
   const key = shown === 'quiet' ? 'sayItQuietly' : 'sayItAloud';
   const text = ui(key, lang);
@@ -341,17 +342,14 @@ export function SayAloudLine({ shown, pulse, turn = 0, lang, dutchOnly = false }
       style={pulse && turn ? ({ '--turn-ms': `${turn}ms` } as React.CSSProperties) : undefined}
       aria-hidden={shown ? undefined : true}
     >
-      <MouthIcon size={22} />
+      {/* A new key replays the lips and waves (a new element starts its animation again). */}
+      <SayIcon key={pulse} size={28} className={pulse ? 'is-pulsing' : ''} />
       <span className="say-aloud-text">
         {/* The Dutch keeps its own direction in a right-to-left screen (its full stop at its end,
             also when it wraps), set to the right there (styles.css). */}
         <span className="say-aloud-nl" lang="nl" dir="ltr">{SAY_NL[key]}</span>
         {/* The work-rules track is Dutch only (dutchOnly): no translation under it. */}
         {dutchOnly ? null : text.help && text.lang ? <HelpText text={text.help} lang={text.lang} /> : <span className="bi-help" lang="en">{text.en}</span>}
-      </span>
-      {/* A new key replays the dots (a new element starts its animation again). */}
-      <span key={pulse} className={`say-aloud-dots ${pulse ? 'is-pulsing' : ''}`} aria-hidden>
-        <i /><i /><i />
       </span>
       {pulse && turn ? <span className="say-aloud-bar" aria-hidden /> : null}
     </p>
