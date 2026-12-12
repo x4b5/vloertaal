@@ -752,7 +752,7 @@ const t: CultureTranslation = {
     'c.gethelp.w': 'Hay ayuda para todas las personas que trabajan en los Países Bajos. También se puede denunciar sin dar nombres.',
     'c.callin': 'Llamar a tu encargado',
     'c.callin.b': 'Cuando llamas a tu encargado, di tu nombre, el motivo y cuándo crees que vuelves. ¿Enfermedad? Solo tienes que decir que no puedes ir por enfermedad, no qué enfermedad tienes. Llama: no mandes solo un mensaje, a no ser que tu empresa diga que un mensaje está bien. ¿No contestan? Deja un mensaje de voz e inténtalo otra vez. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.',
-    'c.callin.p': 'Hola, soy Ali. Hoy no puedo ir.',
+    'c.callin.p': 'Hola, soy Henk. Hoy no puedo ir.',
     'c.callin.s': 'Tu hijo está enfermo y no puedes ir a trabajar. Tu empresa quiere que llames. ¿Qué haces?',
     'c.callin.o1': 'Llamas a tu encargado antes de tu turno.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.callin.o2': 'Mandas un mensaje corto al empezar tu turno.',

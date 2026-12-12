@@ -33,7 +33,7 @@ export const baseTips: CultureTip[] = [
     emoji: '🤝',
     title: 'First names and a handshake',
     body: 'On your first day, give a short handshake, look at the person and say your first name. Colleagues and managers usually use first names.',
-    phrase: { id: 'c.names.p', nl: 'Hoi, ik ben Ali. Ik ben nieuw hier.', en: 'Hi, I am Ali. I am new here.' },
+    phrase: { id: 'c.names.p', nl: 'Hoi, ik ben Henk. Ik ben nieuw hier.', en: 'Hi, I am Henk. I am new here.' },
     situation: { id: 'c.names.s', en: 'A colleague walks up to you: "Hoi, ik ben Mark." What do you do?', nl: 'Hoi, ik ben Mark.' },
     options: [
       { id: 'c.names.o1', en: 'Shake hands, say your name.', best: true },
@@ -48,7 +48,7 @@ export const baseTips: CultureTip[] = [
     emoji: '🧭',
     title: 'Your first day: where to go',
     body: 'On your first day, go to the reception or the main entrance first. Say your name, your agency if you have one, and who you must see. Many companies give you a buddy: you may ask them everything.',
-    phrase: { id: 'c.arrive.p', nl: 'Goedemorgen, ik ben Ali. Ik begin vandaag. Bij wie moet ik zijn?', en: 'Good morning, I am Ali. I start today. Who should I go to?' },
+    phrase: { id: 'c.arrive.p', nl: 'Goedemorgen, ik ben Henk. Ik begin vandaag. Bij wie moet ik zijn?', en: 'Good morning, I am Henk. I start today. Who should I go to?' },
     situation: { id: 'c.arrive.s', en: 'It is 6:45 on your first day. The gate is shut. There is an intercom. What do you do?' },
     options: [
       { id: 'c.arrive.o1', en: 'Ring, say your name and that you start today.', best: true },

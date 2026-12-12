@@ -23,7 +23,7 @@ const t: CultureTranslation = {
     'c.je.w': '„Zeg maar jij” to coś miłego: chce mniejszego dystansu. W wielu holenderskich firmach mówienie „jij” do przełożonego jest normalne.',
     'c.names': 'Imiona i uścisk dłoni',
     'c.names.b': 'Pierwszego dnia krótko uściśnij dłoń, spójrz na tę osobę i powiedz swoje imię. Koledzy i kierownicy zwykle mówią do siebie po imieniu.',
-    'c.names.p': 'Cześć, jestem Ali. Jestem tu nowy.',
+    'c.names.p': 'Cześć, jestem Henk. Jestem tu nowy.',
     'c.names.s': 'Podchodzi do ciebie kolega: „Hoi, ik ben Mark.” Co robisz?',
     'c.names.o1': 'Podajesz rękę i mówisz swoje imię.',
     'c.names.o2': 'Kiwasz głową, uśmiechasz się i czekasz na pytania.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -31,7 +31,7 @@ const t: CultureTranslation = {
     'c.names.w': 'Krótkie przedstawienie się imieniem to normalny początek. Dzięki temu koledzy łatwiej cię zapamiętają i będą cię zapraszać.',
     'c.arrive': 'Pierwszy dzień: dokąd iść',
     'c.arrive.b': 'Pierwszego dnia najpierw idź do recepcji albo do głównego wejścia. Powiedz, jak się nazywasz, z jakiej jesteś agencji (jeśli pracujesz przez agencję) i do kogo masz przyjść. Wiele firm daje ci opiekuna (buddy): możesz go pytać o wszystko.',
-    'c.arrive.p': 'Dzień dobry, jestem Ali. Zaczynam dzisiaj. Do kogo mam przyjść?',
+    'c.arrive.p': 'Dzień dobry, jestem Henk. Zaczynam dzisiaj. Do kogo mam przyjść?',
     'c.arrive.s': 'Jest 6:45, twój pierwszy dzień. Brama jest zamknięta. Jest domofon. Co robisz?',
     'c.arrive.o1': 'Dzwonisz, mówisz, jak się nazywasz, i że zaczynasz dzisiaj.',
     'c.arrive.o2': 'Czekasz przy bramie, aż ktoś wyjdzie.',

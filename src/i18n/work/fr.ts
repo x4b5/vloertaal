@@ -752,7 +752,7 @@ const t: CultureTranslation = {
     'c.gethelp.w': 'L’aide existe pour toute personne qui travaille aux Pays-Bas. On peut aussi faire un signalement sans donner de noms.',
     'c.callin': 'Appeler ton responsable',
     'c.callin.b': 'Quand tu appelles ton responsable, dis ton nom, la raison, et quand tu penses revenir. Malade ? Tu dois seulement dire que tu es malade, pas quelle maladie tu as. Appelle : n’envoie pas seulement un message, sauf si ton entreprise dit qu’un message suffit. Pas de réponse ? Laisse un message vocal et réessaie. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.',
-    'c.callin.p': 'Bonjour, c’est Ali. Je ne peux pas venir aujourd’hui.',
+    'c.callin.p': 'Bonjour, c’est Henk. Je ne peux pas venir aujourd’hui.',
     'c.callin.s': 'Ton enfant est malade et tu ne peux pas venir travailler. Ton entreprise veut que tu appelles. Que fais-tu ?',
     'c.callin.o1': 'Appelle ton responsable avant ton service.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.callin.o2': 'Envoie un petit message au début de ton service.',

@@ -752,7 +752,7 @@ const t: CultureTranslation = {
     'c.gethelp.w': 'Hollanda’da çalışan herkes için yardım vardır. Bildirim isim vermeden de yapılabilir.',
     'c.callin': 'Amirini aramak',
     'c.callin.b': 'Amirini aradığında adını, sebebi ve ne zaman geri gelmeyi düşündüğünü söyle. Hasta mısın? Sadece hasta olduğunu söylemen yeterli, hangi hastalığın olduğunu değil. Telefonla ara: şirketin mesajın yeterli olduğunu söylemiyorsa sadece mesaj atma. Cevap yok mu? Sesli mesaj bırak ve tekrar dene. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.',
-    'c.callin.p': 'Merhaba, ben Ali. Bugün gelemiyorum.',
+    'c.callin.p': 'Merhaba, ben Henk. Bugün gelemiyorum.',
     'c.callin.s': 'Çocuğun hasta ve işe gelemiyorsun. Şirketin aramanı istiyor. Ne yaparsın?',
     'c.callin.o1': 'Vardiyandan önce amirini ararsın.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.callin.o2': 'Vardiyanın başında kısa bir mesaj atarsın.',

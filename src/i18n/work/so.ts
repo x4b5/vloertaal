@@ -752,7 +752,7 @@ const t: CultureTranslation = {
     'c.gethelp.w': "Caawimaad ayaa u diyaar ah qof kasta oo Holland ka shaqeeya. Warbixin waxaa sidoo kale la samayn karaa magacyo la'aan.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.callin': "Wicitaanka madaxaaga", // nieuw, nalezen // nagelezen AI 22 nov
     'c.callin.b': "Marka aad wacdo madaxaaga, sheeg magacaaga, sababta, iyo goorta aad filayso inaad soo noqoto. Ma xanuunsan tahay? Waxaad sheegaysaa oo keliya inaad xanuunsan tahay, ma aha xanuunka aad qabto. Wac: ha dirin fariin qoraal ah oo keliya, haddii aysan shirkaddaadu oran fariin qoraal ah waa caadi. Jawaab ma jirto? Kaga tag fariin cod ah oo mar kale isku day. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.callin.p': "Haloo, waa Ali. Maanta ma iman karo.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.callin.p': "Haloo, waa Henk. Maanta ma iman karo.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.callin.s': "Ilmahaagu waa xanuunsan yahay mana iman kartid shaqada. Shirkaddaadu waxay rabtaa inaad wacdo. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.callin.o1': "Wac madaxaaga kahor wareeggaaga shaqada.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.callin.o2': "Dir fariin gaaban marka wareeggaaga shaqo bilaabmayo.", // nieuw, nalezen // nagelezen AI 22 nov
