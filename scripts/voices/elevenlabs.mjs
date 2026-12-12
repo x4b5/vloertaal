@@ -93,7 +93,7 @@ const spoken = (text) => (/[.!?…]$/.test(text.trim()) ? text.trim() : `${text.
  * ElevenLabs gives each letter's start time (with-timestamps), and the sound is kept up to the start
  * of letter `cutAt` (the next word), with a short fade out and a little silence after (ffmpeg).
  */
-async function ttsCut(voice, text, id, cutAt, stretch = 1) {
+async function ttsCut(voice, text, id, cutAt, target) {
   const json = await tts(voice, text, id, '/with-timestamps');
   const { audio_base64: b64, alignment } = JSON.parse(json.toString('utf8'));
   const end = alignment?.character_start_times_seconds?.[cutAt];
@@ -107,9 +107,13 @@ async function ttsCut(voice, text, id, cutAt, stretch = 1) {
       '-af', 'silencedetect=n=-40dB:d=0.04', '-f', 'null', '-'], { encoding: 'utf8' });
     const quiet = [...(probe.stderr ?? '').matchAll(/silence_start: ([\d.]+)/g)].map((m) => Number(m[1])).find((t) => t > 0.08);
     const stop = quiet && quiet < end ? quiet : end;
-    const length = stop / stretch;
+    // Stretched to `target` seconds of sound (RECORD_CUT length), never shortened. atempo goes down
+    // to 0.5 per step: a slower factor is split in two equal steps.
+    const factor = target ? Math.max(0.25, Math.min(1, stop / target)) : 1;
+    const length = stop / factor;
     const fade = Math.min(0.06, length / 3);
-    const tempo = stretch !== 1 ? `atempo=${stretch},` : '';
+    const step = factor < 0.5 ? Math.sqrt(factor) : factor;
+    const tempo = factor === 1 ? '' : factor < 0.5 ? `atempo=${step.toFixed(4)},atempo=${step.toFixed(4)},` : `atempo=${factor.toFixed(4)},`;
     execFileSync('ffmpeg', ['-v', 'error', '-y', '-t', stop.toFixed(3), '-i', join(dir, 'in.mp3'),
       '-af', `${tempo}afade=t=out:st=${(length - fade).toFixed(3)}:d=${fade.toFixed(3)},adelay=60:all=1,apad=pad_dur=0.2`,
       '-ar', '44100', '-b:a', '128k', join(dir, 'out.mp3')]);
@@ -162,7 +166,7 @@ try {
   for (const { voice, clip } of todo) {
     mkdirSync(`${OUT}/${voice.key}`, { recursive: true });
     // `say`: how the line is pronounced when the spelling would mislead the voice ("app" → "ep").
-    writeFileSync(`${OUT}/${voice.key}/${clip.id}.mp3`, clip.cutAt ? await ttsCut(voice, clip.say, clip.id, clip.cutAt, clip.stretch) : await tts(voice, clip.say ?? clip.text, clip.id));
+    writeFileSync(`${OUT}/${voice.key}/${clip.id}.mp3`, clip.cutAt ? await ttsCut(voice, clip.say, clip.id, clip.cutAt, clip.length) : await tts(voice, clip.say ?? clip.text, clip.id));
     (said[voice.key] ??= {})[clip.id] = clip.text;
     (takes[voice.key] ??= {})[clip.id] = Math.max(take, clip.take ?? 0);
     if (++done % 20 === 0) { save(); console.log(`${done}/${todo.length}`); }
