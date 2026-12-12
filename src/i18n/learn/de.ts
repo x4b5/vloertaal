@@ -149,6 +149,8 @@ const t: CultureTranslation = {
     // u.communicate en u.feedback (5 november 2026).
     'd.explain.a.why': "Gefragt, was nicht stimmt: Diese Antwort sagt, was los ist und was gebraucht wird.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Nicht sicher, ob es ein Witz ist: Fragen ist besser als raten.", // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "Gefragt, ob du wütend bist: Nein, und was das ernste Gesicht bedeutet.", // nieuw, nalezen
+    'd.handsigns.a.why': "Gefragt, welche Zeichen: jetzt das wichtigste, den Rest später.", // nieuw, nalezen
     'd.calm.a.why': "Gefragt, warum es nicht fertig ist: ein ruhiger Grund, und was zuerst kommt.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Jemand bittet um einen Moment: ein Ja, und eine Frage, damit die Person es erzählen kann.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Rückruf nach einem verpassten Anruf: ein Gruß, und warum du anrufst.", // nieuw, nalezen // nagelezen AI 22 nov
