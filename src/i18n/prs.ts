@@ -260,7 +260,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "تشویش دارید؟ عادی است. باز هم بگویید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     speakBrave3: "لازم نیست بی‌نقص بگویید. فقط کوشش کنید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     reasonTitle: "چرا هالندی یاد می‌گیرید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "یکی یا دو تا را انتخاب کنید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonHint: "هر کدام که به شما مناسب است انتخاب کنید.", // nieuw, nalezen
+    reasonOwnLabel: "یا دلیل خود را بنویسید:", // nieuw, nalezen
     reasonDone: "تمام", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "کارم را خوب انجام بدهم", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "اولادهایم", // nieuw, nalezen // nagelezen AI 28 nov

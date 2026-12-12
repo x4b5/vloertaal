@@ -260,7 +260,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Притесняваш ли се? Това е нормално. Кажи го въпреки това.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     speakBrave3: "Не е нужно да го казваш перфектно. Просто опитай.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "Защо учиш нидерландски?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Избери едно или две.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Избери каквото ти подхожда.", // nieuw, nalezen
+    reasonOwnLabel: "Или напиши своя причина:", // nieuw, nalezen
     reasonDone: "Готово", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Да върша добре работата си", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Децата ми", // nieuw, nalezen // nagelezen AI 28 nov

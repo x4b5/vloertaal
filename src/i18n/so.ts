@@ -260,7 +260,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Ma walwalsan tahay? Taasi waa caadi. Haddana dheh.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Uma baahnid inaad si qumman u dhahdo. Isku day oo keliya.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "Maxaad u baranaysaa Af-Holandiiska?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "Dooro mid ama laba.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Dooro waxa adiga kugu habboon.", // nieuw, nalezen
+    reasonOwnLabel: "Ama qor sababtaada:", // nieuw, nalezen
     reasonDone: "Dhammaad", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Inaan shaqadayda si fiican u qabto", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Carruurtayda", // nieuw, nalezen // nagelezen AI 28 nov

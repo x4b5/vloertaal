@@ -260,7 +260,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "¿Te dan nervios? Es normal. Dilo de todos modos.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     speakBrave3: "No tienes que decirlo perfecto. Solo inténtalo.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "¿Por qué aprendes neerlandés?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Elige uno o dos.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Elige lo que va contigo.", // nieuw, nalezen
+    reasonOwnLabel: "O escribe tu propia razón:", // nieuw, nalezen
     reasonDone: "Listo", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Hacer bien mi trabajo", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Mis hijos", // nieuw, nalezen // nagelezen AI 28 nov
