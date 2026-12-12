@@ -743,7 +743,8 @@ function playClip(url: string, text: string, slow: boolean, lang: 'nl' | 'en', v
     if (turn === speechTurn) clearTimeout(clipGuard);
     end();
   });
-  emitSpeech(text, true, slow);
+  // With the speed it plays at (the slider), so a talking mouth lasts as long as the clip.
+  emitSpeech(text, true, slow, voicePace);
 }
 
 /** The default recorded voice and its "hallo" (committed in public/audio-el, like every clip). */
