@@ -13,7 +13,7 @@ import { taalBeActive, tipNlOnly } from '../content/taalBe';
 import { rightsTipNotes, tipBody } from '../lib/tipText';
 import { BeNote } from './BeNote';
 import { regionTips } from '../content/regio';
-import { allWords, findLesson } from '../content/curriculum';
+import { findLesson } from '../content/curriculum';
 import { DAILY_MAX, showKept, type DailyCard } from '../lib/spaced';
 import { Flag } from './Flag';
 import { fillCount, fillN, getHelpLanguage, gloss, langMeta, languageMark, languageMeta, mapText, metaLanguage, NL_MORE, ui, uiCount, withoutN, type Bilingual, said, saidLang, langTag } from '../i18n';
@@ -1321,8 +1321,8 @@ export function Confetti() {
 
 /**
  * "Spelmodus" on the result (src/lib/play.ts): the lesson's points, all points and the level's bar,
- * and up to three moments, each a chip: no mistakes (+50), a new level, the day's goal, and the
- * tool this lesson put in the toolbox (its picture and name, the word's own gloss). Nothing to tap.
+ * and up to three moments, each a chip: no mistakes (+50), a new level, the day's goal (the tool for
+ * the toolbox went with it on 12 December 2026). Nothing to tap.
  */
 function PlayResult({ play, lang }: { play: PlayOutcome; lang?: HelpLanguage }) {
   const rtl = lang?.dir === 'rtl';
@@ -1338,25 +1338,8 @@ function PlayResult({ play, lang }: { play: PlayOutcome; lang?: HelpLanguage }) 
         {play.perfect && <li className="play-moment"><span aria-hidden>✔</span> <Bi text={ui('playPerfect', lang)} /> <span dir="ltr">+{PERFECT_BONUS}</span></li>}
         {play.levelUp && <li className="play-moment play-moment-big"><span aria-hidden>▲</span> <Bi text={ui('playLevelUp', lang)} /> <b><Bi text={ui(level.name.key, lang)} />{level.stars > 1 ? ` ${level.stars}` : ''}</b></li>}
         {play.dayGoal && <li className="play-moment"><span aria-hidden>☀</span> <Bi text={ui('playDayGoalDone', lang)} /></li>}
-        {play.tool && (
-          <li className="play-moment play-moment-tool">
-            <WordPicture id={play.tool} emoji={allWords.find((w) => w.id === play.tool)?.emoji ?? '🧰'} size={44} />
-            <span><Bi text={ui('playNewTool', lang)} /> <ToolName id={play.tool} lang={lang} /></span>
-          </li>
-        )}
       </ul>
     </div>
   );
 }
 
-/** A tool's name: the word in Dutch, big, with its gloss in the help language under it. */
-export function ToolName({ id, lang }: { id: string; lang?: HelpLanguage }) {
-  const w = allWords.find((x) => x.id === id);
-  if (!w) return null;
-  return (
-    <span className="tool-name">
-      <b lang="nl">{w.nl}</b>
-      <Bi className="tool-gloss" text={gloss(id, w.en, lang)} />
-    </span>
-  );
-}

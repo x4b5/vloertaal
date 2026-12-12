@@ -669,9 +669,6 @@ export const uiEn = {
   playPerfect: 'No mistakes:',
   playDayGoal: "Today's goal",
   playDayGoalDone: "Today's goal reached!",
-  playNewTool: 'New in your toolbox:',
-  playToolbox: 'My toolbox',
-  playToolboxEmpty: 'Finish a lesson with the game: then you get your first tool.',
   /* An ⓘ that opens a side matter in place (src/components/InfoMore.tsx): its label says what is behind it. */
   infoMore: 'More explanation',
   tipsAbout: 'About these tips',

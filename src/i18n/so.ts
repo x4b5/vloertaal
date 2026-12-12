@@ -515,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: "Khalad la'aan:", // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: "Hadafka maanta", // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: "Hadafka maanta waad gaartay!", // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: "Cusub sanduuqaaga qalabka:", // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: "Sanduuqayga qalabka", // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: "Cashar ku dhammee ciyaarta. Markaas waxaad helaysaa qalabkaaga ugu horreeya.", // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: "Sharax dheeraad ah", // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: "Ku saabsan talooyinkan", // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: "Khabiir weli ma hubin sharraxaaddan.", // nieuw, nalezen // nagelezen AI 28 nov

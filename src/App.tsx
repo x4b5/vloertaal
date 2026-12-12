@@ -1014,7 +1014,7 @@ export default function App() {
         const feel = question === 'feel' ? due.feel : undefined;
         if (feel) markFeelAsked(feel);
         // "Spelmodus": the lesson's points join all the points (shown on the result).
-        // A lesson without a mistake earns a bonus; the day's goal, the level and the toolbox move on.
+        // A lesson without a mistake earns a bonus; the day's goal and the level move on.
         const played = points !== undefined ? finishPlayLesson(next, points, total > 0 && right === total, today) : undefined;
         setProgress(played?.next ?? next);
         if (played && (played.outcome.levelUp || played.outcome.dayGoal)) playSounds.levelUp();

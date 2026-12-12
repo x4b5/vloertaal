@@ -515,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Sin errores:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Meta de hoy', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: '¡Meta de hoy cumplida!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'Nuevo en tu caja de herramientas:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'Mi caja de herramientas', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'Termina una lección con juego. Así recibes tu primera herramienta.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'Más explicación', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Sobre estos consejos', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Un experto todavía no ha revisado esta explicación.', // nieuw, nalezen // nagelezen AI 28 nov

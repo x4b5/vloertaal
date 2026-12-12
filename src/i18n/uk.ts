@@ -515,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Без помилок:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Мета на сьогодні', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Мету на сьогодні досягнуто!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'Нове у твоєму ящику:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'Мій ящик з інструментами', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'Закінчи урок з грою. Тоді отримаєш перший інструмент.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'Більше пояснень', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Про ці поради', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Експерт ще не перевірив це пояснення.', // nieuw, nalezen // nagelezen AI 28 nov

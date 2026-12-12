@@ -71,7 +71,7 @@ export interface Progress {
   playPoints?: number;
   /** Today's points in the game mode, for the day's goal (src/lib/play.ts DAY_GOAL). */
   playDay?: { day: string; points: number };
-  /** Lessons finished in the game mode: each put a tool in the toolbox (src/lib/play.ts TOOLS). */
+  /** Lessons finished in the game mode (until 12 December 2026 each put a tool in the toolbox). */
   playLessons?: number;
   /** "Tempo" in Settings (src/lib/tempo.ts): 'calm' ("Rustig") or 'normal' ("Normaal"). Missing in
    *  older saves = calm, the pace from before. */
