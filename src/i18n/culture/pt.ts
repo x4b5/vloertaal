@@ -260,6 +260,30 @@ const t: CultureTranslation = {
     's.listen.3': 'Desculpa, acaba de falar.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': 'Amanhã já começas às quatro.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': 'A sério? Ou era uma piada?', // nieuw, nalezen // nagelezen AI 28 nov
+    'l.bodylang': "Linguagem corporal", // nieuw, nalezen
+    'w.handgeven': "apertar a mão, dar um aperto de mão", // nieuw, nalezen
+    'w.knikken': "acenar com a cabeça", // nieuw, nalezen
+    'w.glimlachen': "sorrir", // nieuw, nalezen
+    'w.armenoverelkaar': "os braços cruzados", // nieuw, nalezen
+    'w.serieus': "sério (uma cara séria)", // nieuw, nalezen
+    'w.lichaamstaal': "a linguagem corporal", // nieuw, nalezen
+    's.bodylang.1': "Olho para ti, porque estou a ouvir.", // nieuw, nalezen
+    's.bodylang.2': { m: "Tenho um ar sério, mas não estou zangado.", f: "Tenho um ar sério, mas não estou zangada.", x: "Tenho um ar sério, mas não me zanguei." }, // nieuw, nalezen
+    's.bodylang.3': "Aperto-lhe a mão e digo o meu nome.", // nieuw, nalezen
+    'd.bodylang.q': { m: "Estás zangado?", f: "Estás zangada?", x: "Zangaste-te?" }, // nieuw, nalezen
+    'd.bodylang.a': "Não, nada disso. Só estou a pensar.", // nieuw, nalezen
+    'l.handsigns': "Gestos no trabalho", // nieuw, nalezen
+    'w.gebaar': "o gesto, o sinal", // nieuw, nalezen
+    'w.duimomhoog': "o polegar para cima (ok, tudo bem)", // nieuw, nalezen
+    'w.zwaaien': "acenar (com a mão)", // nieuw, nalezen
+    'w.verstaan': "ouvir (o que alguém diz)", // nieuw, nalezen
+    'w.omhoog': "para cima", // nieuw, nalezen
+    'w.omlaag': "para baixo", // nieuw, nalezen
+    's.handsigns.1': "Aqui há muito barulho. Falamos por gestos.", // nieuw, nalezen
+    's.handsigns.2': "Não te ouço. Podes mostrar?", // nieuw, nalezen
+    's.handsigns.3': "Mão levantada é stop. Polegar para cima é: tudo bem.", // nieuw, nalezen
+    'd.handsigns.q': "Que gestos usam aqui?", // nieuw, nalezen
+    'd.handsigns.a': "Mão levantada é stop. O resto mostro-te já a seguir.", // nieuw, nalezen
     'l.calm': 'Manter a calma', // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': 'pensar (em alguma coisa)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': 'respirar', // nieuw, nalezen // nagelezen AI 28 nov
@@ -312,6 +336,22 @@ const t: CultureTranslation = {
     'c.listen.o2': 'Começas logo a falar, para não te esqueceres.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': 'Dizes que sim a tudo e não perguntas nada.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': 'Quando ela acaba, conheces a tarefa toda. Repetir mostra que ouviste, e ela ainda te pode corrigir.', // nieuw, nalezen // nagelezen AI 22 nov
+    'c.bodylang': "O teu corpo também fala", // nieuw, nalezen
+    'c.bodylang.b': "Aqui, um aperto de mão curto e um sorriso são um cumprimento normal. Olha para a pessoa que fala contigo: isso mostra que estás a ouvir. Acenar com a cabeça quer dizer \"estou a ouvir-te\". Não quer dizer \"percebo\". Tens dúvidas? Diz isso. Braços cruzados ou uma cara séria normalmente não querem dizer que alguém está zangado. Talvez a pessoa tenha frio, esteja cansada ou esteja a pensar. Tens dúvidas? Pergunta: \"Is er iets?\" Quando falam, as pessoas costumam ficar mais ou menos à distância de um braço.", // nieuw, nalezen
+    'c.bodylang.p': "Estou a acenar com a cabeça, mas ainda não percebo.", // nieuw, nalezen
+    'c.bodylang.s': "Um colega está de braços cruzados e não sorri. Está zangado contigo? O que fazes?", // nieuw, nalezen
+    'c.bodylang.o1': "Perguntas: \"Is er iets?\"", // nieuw, nalezen
+    'c.bodylang.o2': "Ficas longe dele o dia todo.", // nieuw, nalezen
+    'c.bodylang.o3': "Devolves-lhe um olhar zangado.", // nieuw, nalezen
+    'c.bodylang.w': "Braços cruzados e uma cara séria muitas vezes não querem dizer nada. Talvez ele tenha frio ou esteja a pensar. Se perguntares, ficas a saber.", // nieuw, nalezen
+    'c.handsigns': "Falar com as mãos", // nieuw, nalezen
+    'c.handsigns.b': "Onde há muito barulho, ou quando usas proteção auditiva, as pessoas falam com as mãos. Uma mão aberta levantada quer dizer stop. Uma mão que acena na tua direção quer dizer vem. Uma mão espalmada que desce devagar quer dizer mais devagar. Um polegar para cima quer dizer ok, tudo bem. Uma mão atrás da orelha quer dizer: não te ouço. Em alguns países, o polegar para cima é falta de educação. Aqui quer dizer: bem. Cada local de trabalho pode ter os seus próprios gestos, por exemplo para a grua. Pergunta que gestos se usam aqui. Não sabes o que quer dizer um gesto? Para, e pergunta.", // nieuw, nalezen
+    'c.handsigns.p': "Que gesto quer dizer stop?", // nieuw, nalezen
+    'c.handsigns.s': "Um condutor de empilhador levanta uma mão aberta na tua direção. O que fazes?", // nieuw, nalezen
+    'c.handsigns.o1': "Paras e esperas.", // nieuw, nalezen
+    'c.handsigns.o2': "Acenas de volta e continuas a andar.", // nieuw, nalezen
+    'c.handsigns.o3': "Passas depressa, para sair do caminho.", // nieuw, nalezen
+    'c.handsigns.w': "Uma mão aberta levantada quer dizer stop. O condutor pode ver uma coisa que tu não vês. Espera até te fazer sinal de que podes avançar.", // nieuw, nalezen
     'c.calm': 'Mantém a calma, também quando é difícil', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': 'Toda a gente se zanga às vezes, também no trabalho. Alguém está zangado contigo? Primeiro ouve, e mantém a calma. Não tens de responder logo: "Mag ik even nadenken?" Sentes que te estás a irritar? Respira devagar, e diz: "Kunnen we straks praten?" Depois conversem, quando a calma voltar. Muito trabalho? Pergunta o que tem de ser feito primeiro. Gritar, ameaçar ou empurrar nunca está bem no trabalho. Diz para parar, e avisa o teu chefe (mais nas lições "Respeito por todos" e "Passar dos limites").', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': 'Acho que é um mal-entendido.', // nieuw, nalezen // nagelezen AI 22 nov

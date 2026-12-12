@@ -260,6 +260,30 @@ const t: CultureTranslation = {
     's.listen.3': 'Perdón, termina de hablar.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': 'Mañana ya empiezas a las cuatro.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': '¿En serio? ¿O era una broma?', // nieuw, nalezen // nagelezen AI 28 nov
+    'l.bodylang': "Lenguaje corporal", // nieuw, nalezen
+    'w.handgeven': "dar la mano", // nieuw, nalezen
+    'w.knikken': "asentir (con la cabeza)", // nieuw, nalezen
+    'w.glimlachen': "sonreír", // nieuw, nalezen
+    'w.armenoverelkaar': "los brazos cruzados", // nieuw, nalezen
+    'w.serieus': "serio (una cara seria)", // nieuw, nalezen
+    'w.lichaamstaal': "el lenguaje corporal", // nieuw, nalezen
+    's.bodylang.1': "Te miro, porque te estoy escuchando.", // nieuw, nalezen
+    's.bodylang.2': { m: "Tengo la cara seria, pero no estoy enfadado.", f: "Tengo la cara seria, pero no estoy enfadada.", x: "Tengo la cara seria, pero no me he enfadado." }, // nieuw, nalezen
+    's.bodylang.3': "Le doy la mano y digo mi nombre.", // nieuw, nalezen
+    'd.bodylang.q': { m: "¿Estás enfadado?", f: "¿Estás enfadada?", x: "¿Te has enfadado?" }, // nieuw, nalezen
+    'd.bodylang.a': "No, qué va. Solo estoy pensando.", // nieuw, nalezen
+    'l.handsigns': "Gestos en el trabajo", // nieuw, nalezen
+    'w.gebaar': "el gesto, la seña", // nieuw, nalezen
+    'w.duimomhoog': "el pulgar hacia arriba (vale, todo bien)", // nieuw, nalezen
+    'w.zwaaien': "saludar con la mano, hacer señas", // nieuw, nalezen
+    'w.verstaan': "oír (lo que alguien dice)", // nieuw, nalezen
+    'w.omhoog': "arriba, hacia arriba", // nieuw, nalezen
+    'w.omlaag': "abajo, hacia abajo", // nieuw, nalezen
+    's.handsigns.1': "Aquí hay mucho ruido. Hablamos con gestos.", // nieuw, nalezen
+    's.handsigns.2': "No te oigo. ¿Me lo puedes enseñar?", // nieuw, nalezen
+    's.handsigns.3': "La mano levantada es stop. El pulgar hacia arriba es: todo bien.", // nieuw, nalezen
+    'd.handsigns.q': "¿Qué gestos usáis aquí?", // nieuw, nalezen
+    'd.handsigns.a': "La mano levantada es stop. El resto te lo enseño enseguida.", // nieuw, nalezen
     'l.calm': 'Mantener la calma', // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': 'pensar (en algo)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': 'respirar', // nieuw, nalezen // nagelezen AI 28 nov
@@ -312,6 +336,22 @@ const t: CultureTranslation = {
     'c.listen.o2': 'Empiezas a hablar enseguida, para no olvidarlo.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': 'Dices que sí a todo y no preguntas nada.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': 'Cuando ella ha terminado, conoces toda la tarea. Repetirlo muestra que has escuchado, y ella todavía te puede corregir.', // nieuw, nalezen // nagelezen AI 22 nov
+    'c.bodylang': "Tu cuerpo también habla", // nieuw, nalezen
+    'c.bodylang.b': "Aquí, un apretón de manos corto y una sonrisa son un saludo normal. Mira a la persona que te habla: eso muestra que estás escuchando. Asentir con la cabeza significa “te oigo”. No significa “lo entiendo”. ¿Tienes dudas? Dilo. Los brazos cruzados o una cara seria normalmente no significan que alguien esté enfadado. Quizás la persona tiene frío, está cansada o está pensando. ¿Tienes dudas? Pregunta: “Is er iets?” Al hablar, la gente suele estar a más o menos un brazo de distancia.", // nieuw, nalezen
+    'c.bodylang.p': "Asiento con la cabeza, pero todavía no lo entiendo.", // nieuw, nalezen
+    'c.bodylang.s': "Un compañero está de brazos cruzados y no sonríe. ¿Está enfadado contigo? ¿Qué haces?", // nieuw, nalezen
+    'c.bodylang.o1': "Preguntas: “Is er iets?”", // nieuw, nalezen
+    'c.bodylang.o2': "Te mantienes lejos de él todo el día.", // nieuw, nalezen
+    'c.bodylang.o3': "Le devuelves una mirada de enfado.", // nieuw, nalezen
+    'c.bodylang.w': "Los brazos cruzados y una cara seria muchas veces no significan nada. Quizás tiene frío o está pensando. Si preguntas, lo sabes.", // nieuw, nalezen
+    'c.handsigns': "Hablar con las manos", // nieuw, nalezen
+    'c.handsigns.b': "Donde hay mucho ruido, o cuando llevas protección auditiva, la gente habla con las manos. Una mano abierta levantada significa stop. Una mano que te hace señas hacia sí significa ven. Una mano plana que baja despacio significa más despacio. Un pulgar hacia arriba significa vale, todo bien. Una mano detrás de la oreja significa: no te oigo. En algunos países, el pulgar hacia arriba es de mala educación. Aquí significa: bien. Cada lugar de trabajo puede tener sus propios gestos, por ejemplo para la grúa. Pregunta qué gestos se usan aquí. ¿No sabes qué significa un gesto? Para, y pregunta.", // nieuw, nalezen
+    'c.handsigns.p': "¿Qué gesto significa stop?", // nieuw, nalezen
+    'c.handsigns.s': "Un conductor de carretilla elevadora levanta una mano abierta hacia ti. ¿Qué haces?", // nieuw, nalezen
+    'c.handsigns.o1': "Te paras y esperas.", // nieuw, nalezen
+    'c.handsigns.o2': "Le saludas con la mano y sigues andando.", // nieuw, nalezen
+    'c.handsigns.o3': "Pasas deprisa, para quitarte de en medio.", // nieuw, nalezen
+    'c.handsigns.w': "Una mano abierta levantada significa stop. Puede que el conductor vea algo que tú no ves. Espera hasta que te indique que puedes seguir.", // nieuw, nalezen
     'c.calm': 'Mantén la calma, también cuando es difícil', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': 'Todo el mundo se enfada a veces, también en el trabajo. ¿Alguien se enfada contigo? Primero escucha, y mantén la calma. No tienes que contestar enseguida: “Mag ik even nadenken?”. ¿Te estás enfadando tú? Respira despacio, y di: “Kunnen we straks praten?” Luego, cuando haya calma, habla con la otra persona. ¿Hay mucho trabajo? Pregunta qué hay que hacer primero. Gritar, amenazar o empujar nunca está bien en el trabajo. Di que pare, y avisa a tu encargado (más en las lecciones “Respeto para todos” y “Pasarse de la raya”).', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': 'Creo que es un malentendido.', // nieuw, nalezen // nagelezen AI 22 nov
