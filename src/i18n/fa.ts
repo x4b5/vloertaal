@@ -249,8 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'دوباره بگویید',
     hearMine: 'صدای خودتان را بشنوید', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'صدای خودتان را ضبط کنید', // nieuw, nalezen
-    speakCheckWords: 'همه کلمه‌ها را گفتید؟', // nieuw, nalezen
-    speakCheckColleague: 'آیا همکارانتان حرفتان را می‌فهمند؟', // nieuw, nalezen
     thenNow: 'قبلاً و حالا', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'بار اول شما: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "با هم بگویید", // nieuw, nalezen // nagelezen AI 28 nov

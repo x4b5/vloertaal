@@ -249,8 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: { m: 'قلها مرة أخرى', f: 'قوليها مرة أخرى' },
     hearMine: { m: 'استمع إلى نفسك', f: 'استمعي إلى نفسك' }, // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: { m: 'سجّل صوتك', f: 'سجّلي صوتك', x: 'تسجيل صوتك' }, // nieuw, nalezen
-    speakCheckWords: { m: 'هل قلتَ كل الكلمات؟', f: 'هل قلتِ كل الكلمات؟', x: 'هل قيلت كل الكلمات؟' }, // nieuw, nalezen
-    speakCheckColleague: 'هل سيفهمك زملاؤك؟', // nieuw, nalezen
     thenNow: 'سابقاً والآن', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'محاولتك الأولى: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: { m: "قلها معاً", f: "قوليها معاً", x: "النطق معاً" }, // nieuw, nalezen // nagelezen AI 28 nov

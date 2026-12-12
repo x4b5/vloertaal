@@ -249,8 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Кажи отново',
     hearMine: 'Чуй себе си', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Запиши се', // nieuw, nalezen
-    speakCheckWords: 'Каза ли всички думи?', // nieuw, nalezen
-    speakCheckColleague: 'Колегите ти биха ли те разбрали?', // nieuw, nalezen
     thenNow: 'Тогава и сега', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Първият ти опит: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Кажи го заедно", // nieuw, nalezen // nagelezen AI 28 nov

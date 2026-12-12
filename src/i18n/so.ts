@@ -249,8 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: "Mar kale dheh", // nieuw, nalezen // nagelezen AI 28 nov
     hearMine: "Is maqal", // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: "Is duub", // nieuw, nalezen
-    speakCheckWords: "Erayada oo dhan ma dhahday?", // nieuw, nalezen
-    speakCheckColleague: "Asxaabtaada shaqada ma ku fahmi lahaayeen?", // nieuw, nalezen
     thenNow: "Markaas iyo hadda", // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: "Isku daygaagii ugu horreeyay: {date}", // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Wada jir u dheh", // nieuw, nalezen // nagelezen AI 28 nov

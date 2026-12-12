@@ -296,8 +296,6 @@ export const uiNl: Record<UiKey, UiText> = {
   sayAgain: 'Zeg het nog eens',
   hearMine: 'Luister naar jezelf',
   recordYourself: 'Neem jezelf op',
-  speakCheckWords: 'Zei je alle woorden?',
-  speakCheckColleague: 'Zou je collega het verstaan?',
   thenNow: 'Toen en nu',
   thenNowFirst: 'Je eerste keer: {date}',
   sayTogether: 'Zeg het samen',
