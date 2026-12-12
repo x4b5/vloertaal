@@ -296,7 +296,9 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.haveandbe.q', nl: 'Heb je even tijd?', en: 'Do you have a moment?' },
-            reply: { id: 'c.haveandbe.a', nl: 'Nee, sorry. Nu niet.', en: 'No, sorry. Not now.' },
+            // A whole sentence (docs/taal-drie-regels-niveau1.md, rule A): was "Nee, sorry. Nu niet."
+            // The translations and `en` still say "Not now": to be read through, and recorded again.
+            reply: { id: 'c.haveandbe.a', nl: 'Nee, sorry. Ik heb nu geen tijd.', en: 'No, sorry. Not now.' },
           },
         ],
       },
@@ -359,7 +361,9 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.fivetoeight.q', nl: 'Hoeveel collega’s zijn er vandaag?', en: 'How many colleagues are there today?' },
-            reply: { id: 'c.fivetoeight.a', nl: 'Acht: zeven collega’s en ik.', en: 'Eight: seven colleagues and me.' },
+            // A whole sentence (docs/taal-drie-regels-niveau1.md, rule A): was "Acht: zeven collega’s en ik."
+            // "Wij zijn met …" is the pattern of c.onetofour.a. Translations and `en`: to be read through.
+            reply: { id: 'c.fivetoeight.a', nl: 'Wij zijn met acht: zeven collega’s en ik.', en: 'Eight: seven colleagues and me.' },
           },
         ],
       },
@@ -380,7 +384,9 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.ninetotwelve.q', nl: 'Begin je om tien uur?', en: 'Do you start at ten o’clock?' },
-            reply: { id: 'c.ninetotwelve.a', nl: 'Nee, om negen uur.', en: 'No, at nine o’clock.' },
+            // A whole sentence (docs/taal-drie-regels-niveau1.md, rule A): was "Nee, om negen uur."
+            // "Ik begin om … uur" is s.fivetoeight.1. Translations and `en`: to be read through.
+            reply: { id: 'c.ninetotwelve.a', nl: 'Nee, ik begin om negen uur.', en: 'No, at nine o’clock.' },
           },
         ],
       },

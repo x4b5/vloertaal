@@ -4168,7 +4168,10 @@ export const toolsUnit = unit('tools', 'Smart tools', 'Slimme hulpmiddelen', 'ðŸ
       ['Kunt u het laten zien?', 'Can you show it?'],
       ['Is er een instructie met plaatjes?', 'Is there an instruction with pictures?'],
     ],
-    [['Eerst opruimen, dan inpakken.', 'First tidy up, then pack.'], ['Dus ik moet eerst opruimen?', 'So I must tidy up first?']],
+    // A whole sentence (docs/taal-drie-regels-niveau1.md, rule A): was "Eerst opruimen, dan inpakken."
+    // The reply says it back with "ik moet". The translations and the English still give the short
+    // instruction: to be read through, and recorded again.
+    [['Je moet eerst opruimen en dan inpakken.', 'First tidy up, then pack.'], ['Dus ik moet eerst opruimen?', 'So I must tidy up first?']],
   ),
   lesson(
     'keeplearning',

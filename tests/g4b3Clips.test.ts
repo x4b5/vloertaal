@@ -16,6 +16,12 @@ const PENDING_RECORDING = new Set<string>([
   'Ik ben Jada. Wie ben jij?',
   'Hallo, met Bram.',
   // Add a changed or new line here until the next 'Record ElevenLabs voices' run.
+  // Whole sentences at the start of the route (docs/taal-drie-regels-niveau1.md, 12 December 2026):
+  // four chat lines changed, their old clips no longer play. Not recorded: the owner decides first.
+  'Nee, sorry. Ik heb nu geen tijd.',
+  'Wij zijn met acht: zeven collega’s en ik.',
+  'Nee, ik begin om negen uur.',
+  'Je moet eerst opruimen en dan inpakken.',
   // The language critic of the whole course (5 December 2026): spelling and wording fixed.
   'De lamp linksvoor is kapot.',
   'De linkerachterlamp doet het niet.',

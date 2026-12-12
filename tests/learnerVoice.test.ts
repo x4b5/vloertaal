@@ -17,6 +17,11 @@ const chats = [...allLessons, ...allRegionUnits('taal').flatMap((u) => u.lessons
  *  Zuid-Limburg": recorded on the next 'Record ElevenLabs voices' run (the phone voice says them meanwhile). */
 const PENDING_RECORDING = new Set<string>([
   // Add a new reply here until the next 'Record ElevenLabs voices' run.
+  // Whole sentences at the start of the route (docs/taal-drie-regels-niveau1.md, 12 December 2026):
+  // three replies changed. Not recorded: the owner decides first.
+  'Nee, sorry. Ik heb nu geen tijd.',
+  'Wij zijn met acht: zeven collega’s en ik.',
+  'Nee, ik begin om negen uur.',
   // Every sector unit at four lessons (17 new lessons, 14 November 2026):
   'Negentig centimeter. Ik schrijf het op.',
   'In de container bij de ingang.',
