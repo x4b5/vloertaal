@@ -250,8 +250,6 @@ const lang: HelpLanguageSource = {
     sayAgain: { m: 'ደጊምካ በሎ', f: 'ደጊምኪ በልዮ' },
     hearMine: { m: 'ንርእስኻ ስማዕ', f: 'ንርእስኺ ስምዒ' }, // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: { m: 'ድምጽኻ ቅዳሕ', f: 'ድምጽኺ ቅድሒ' }, // nieuw, nalezen
-    speakCheckWords: { m: 'ኩሉ ቃላት በሊኻዶ?', f: 'ኩሉ ቃላት በሊኺዶ?', x: 'ኩሉ ቃላት በሊኹምዶ?' }, // nieuw, nalezen
-    speakCheckColleague: { m: 'መሳርሕትኻ ምተረድኡኻዶ?', f: 'መሳርሕትኺ ምተረድኡኺዶ?', x: 'መሳርሕትኹም ምተረድኡኹምዶ?' }, // nieuw, nalezen
     thenNow: 'ቅድምን ሕጅን', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: { m: 'ቀዳማይ ፈተነኻ: {date}', f: 'ቀዳማይ ፈተነኺ: {date}', x: 'ቀዳማይ ፈተነኹም: {date}' }, // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: { m: "ብሓባር በሎ", f: "ብሓባር በልዮ", x: "ብሓባር በልዎ" }, // nieuw, nalezen // nagelezen AI 28 nov
