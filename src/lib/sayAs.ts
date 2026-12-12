@@ -14,7 +14,7 @@ const ALONE: Record<string, string> = { tot: 'tot!', wc: 'wee cee', digid: 'die-
 // A tile fixed again later gets a higher take: "wee-cee" still came out English (take 7); "duh"
 // came out as a long, disapproving "Duhhh" (the owner, 12 December 2026): take 8 records "de" itself
 // with RECORD_NEXT.
-const TILE_TAKE: Record<string, number> = { wc: 8, de: 8 };
+const TILE_TAKE: Record<string, number> = { wc: 8, de: 9 };
 /**
  * A tile recorded as it is written, with the words that would follow it given to the voice as
  * context only (ElevenLabs next_text, not spoken): "de" then is the short, dull article of "de man",
@@ -22,11 +22,16 @@ const TILE_TAKE: Record<string, number> = { wc: 8, de: 8 };
  * ALONE (it has no such context).
  */
 const RECORD_NEXT: Record<string, string> = { de: 'man is er ook.' };
+/** A tile said slower (ElevenLabs voice speed, 0.7 to 1.2): take 8 of "de" was too short, cut off
+ *  even when stretched afterwards (the owner listened, 12 December 2026). Take 9 is said at 0.7. */
+const RECORD_SPEED: Record<string, number> = { de: 0.7 };
 
-/** How a clip is recorded: the text the voice says, and context after it that is not said. */
-export function recordAs(text: string): { say: string; next?: string } {
-  const next = RECORD_NEXT[text.trim().toLowerCase()];
-  return next ? { say: text, next } : { say: sayAs(text) };
+/** How a clip is recorded: the text the voice says, context after it that is not said, its speed. */
+export function recordAs(text: string): { say: string; next?: string; speed?: number } {
+  const tile = text.trim().toLowerCase();
+  const next = RECORD_NEXT[tile];
+  const speed = RECORD_SPEED[tile];
+  return next ? { say: text, next, ...(speed ? { speed } : {}) } : { say: sayAs(text) };
 }
 // Tiles whose recording came out wrong by chance ("ben", or English "trap"): recorded again as
 // they are written (the owner listened, 8 November 2026).

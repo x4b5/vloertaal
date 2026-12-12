@@ -85,7 +85,7 @@ if (cost > maxCredits) throw new Error(`Would spend ${cost} credits, more than M
 // like a question; a full stop makes it a plain statement. Only the spoken text changes.
 const spoken = (text) => (/[.!?…]$/.test(text.trim()) ? text.trim() : `${text.trim()}.`);
 
-async function tts(voice, text, id, next) {
+async function tts(voice, text, id, next, speed) {
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(`${API}/text-to-speech/${voice.voiceId}?output_format=${config.format}`, {
       method: 'POST',
@@ -102,7 +102,7 @@ async function tts(voice, text, id, next) {
         // What would follow, as context only (clips.json `next`, src/lib/sayAs.ts RECORD_NEXT): the
         // tile "de" is then said as the article of "de man", short, not "dee" nor "duh".
         ...(next ? { next_text: next } : {}),
-        voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true },
+        voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true, ...(speed ? { speed } : {}) },
       }),
     });
     if (res.ok) return Buffer.from(await res.arrayBuffer());
@@ -131,7 +131,7 @@ try {
   for (const { voice, clip } of todo) {
     mkdirSync(`${OUT}/${voice.key}`, { recursive: true });
     // `say`: how the line is pronounced when the spelling would mislead the voice ("app" → "ep").
-    writeFileSync(`${OUT}/${voice.key}/${clip.id}.mp3`, await tts(voice, clip.say ?? clip.text, clip.id, clip.next));
+    writeFileSync(`${OUT}/${voice.key}/${clip.id}.mp3`, await tts(voice, clip.say ?? clip.text, clip.id, clip.next, clip.speed));
     (said[voice.key] ??= {})[clip.id] = clip.text;
     (takes[voice.key] ??= {})[clip.id] = Math.max(take, clip.take ?? 0);
     if (++done % 20 === 0) { save(); console.log(`${done}/${todo.length}`); }
