@@ -1,4 +1,4 @@
-import { onSoundNeedsInternet, onSpeech } from './audio';
+import { autoSpeak, onSoundNeedsInternet, onSpeech } from './audio';
 
 /**
  * "Zeg het hardop" on a new word's card (the owner's request, 5 November 2026): saying a word
@@ -13,11 +13,12 @@ import { onSoundNeedsInternet, onSpeech } from './audio';
  *    "Ik kan nu niet luisteren" sets the same), or nothing on this phone can say the word: the
  *    line is there at once, without waiting for a sound that will not come.
  *
- * The "your turn" sign (three dots that light up one after the other, about 2 s, then stand still)
+ * The "your turn" sign (the lips move and their two sound waves light up, about 2 s, then stand still;
+ * three dots until 12 December 2026, which read as "busy" or "more")
  * waits until the word's picture has stopped moving (docs/tekenstijl.md "Beweging": a moving
  * picture plays 0.4 s after it is drawn, up to 2.4 s): one movement at a time, first the picture,
- * then the learner. The text itself does not move; with less motion or "Rustig scherm" the dots
- * stand still (styles.css), the line stays.
+ * then the learner. The text itself does not move; with less motion or "Rustig scherm" the lips
+ * and waves stand still (styles.css), the line stays.
  */
 export type SayMode = 'aloud' | 'quiet';
 
@@ -55,6 +56,36 @@ export function turnMs(text: string): number {
   return Math.round(Math.min(6000, Math.max(1600, 800 + syllables * 300)));
 }
 
+/**
+ * "Klopte het?" (the owner, 12 December 2026): once the "your turn" bar is full, the voice says
+ * the word once more, so the learner hears at once whether theirs sounded the same (shadowing:
+ * listen, say it, listen again). No recording, no score: like a ball off a wall. Only:
+ *  - once per card, after the first "your turn", and only with sound ('aloud');
+ *  - when the learner does nothing meanwhile: a tap or a key anywhere (the speaker, "Neem jezelf
+ *    op", Continue) or another sound starting takes over, and then no echo comes on this card;
+ *  - the echo itself is not a new turn: it plays no sign and no bar.
+ * It comes ECHO_GAP_MS after the bar is full (the bar starts TURN_BAR_DELAY_MS after the sign).
+ */
+export const ECHO_GAP_MS = 400;
+/** The bar's own delay in styles.css (.say-aloud-bar: say-bar ... 0.15s). */
+export const TURN_BAR_DELAY_MS = 150;
+
+/** When the echo comes, counted from the "your turn" sign. */
+export function echoAfterMs(text: string): number {
+  return TURN_BAR_DELAY_MS + turnMs(text) + ECHO_GAP_MS;
+}
+
+/** A tap or a key anywhere: the learner acts (no echo then). Returns a stop. */
+function onUserAct(fn: () => void): () => void {
+  if (typeof window === 'undefined') return () => {};
+  window.addEventListener('pointerdown', fn, true);
+  window.addEventListener('keydown', fn, true);
+  return () => {
+    window.removeEventListener('pointerdown', fn, true);
+    window.removeEventListener('keydown', fn, true);
+  };
+}
+
 export interface SayEvents {
   /** The line shows, with the text for `mode` (again with 'quiet' if the sound turns out to need internet). */
   shown: (mode: SayMode) => void;
@@ -69,11 +100,17 @@ export interface SayEnv {
   onSoundNeedsInternet: typeof onSoundNeedsInternet;
   setTimeout: (fn: () => void, ms: number) => unknown;
   clearTimeout: (id: unknown) => void;
+  /** Says the word once more (the echo; silent in "Zonder geluid"). */
+  speak: (text: string) => void;
+  /** A tap or a key anywhere. Returns a stop. */
+  onUserAct: (fn: () => void) => () => void;
 }
 
 const defaults: Omit<SayEnv, 'stillIn'> = {
   onSpeech,
   onSoundNeedsInternet,
+  speak: (text) => autoSpeak(text),
+  onUserAct,
   setTimeout: (fn, ms) => setTimeout(fn, ms),
   clearTimeout: (id) => clearTimeout(id as ReturnType<typeof setTimeout>),
 };
@@ -94,19 +131,49 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
   let shown = wasShown;
   /** The word started to sound since the last end (an end without a start is another line's stop). */
   let sounding = false;
+  // The echo ("Klopte het?"): 'none' not planned yet, 'due' planned, 'over' played or given up.
+  let echo: 'none' | 'due' | 'over' = mode === 'aloud' ? 'none' : 'over';
+  let echoTimer: unknown;
+  /** The echo is sounding now: its start and end are not the learner's play. */
+  let echoing = false;
+  const dropEcho = () => {
+    if (echo !== 'due') return;
+    echo = 'over';
+    e.clearTimeout(echoTimer);
+    timers.delete(echoTimer);
+  };
+  const planEcho = () => {
+    if (echo !== 'none') return;
+    echo = 'due';
+    const id = e.setTimeout(() => {
+      timers.delete(id);
+      if (echo !== 'due') return;
+      echo = 'over';
+      echoing = true;
+      // A voice that never reports its end: the next play counts as the learner's again.
+      later(SAY_FALLBACK_MS, () => { echoing = false; });
+      e.speak(text);
+    }, echoAfterMs(text));
+    echoTimer = id;
+    timers.add(id);
+  };
+  const offAct = e.onUserAct(dropEcho);
   const showLine = (m: SayMode) => {
     if (!shown) { shown = true; on.shown(m); }
   };
   const show = (m: SayMode) => {
     showLine(m);
-    later(e.stillIn(), on.pulse);
+    later(e.stillIn(), () => { on.pulse(); planEcho(); });
   };
   if (wasShown) on.shown(mode);
   else if (mode === 'quiet') show('quiet');
   else later(SAY_FALLBACK_MS, () => { if (!shown) show('aloud'); });
   const offSpeech = e.onSpeech((said, speaking) => {
-    if (said !== text) return;
+    // Another sound (the meaning read out, a next card): no echo over it.
+    if (said !== text) { if (speaking) dropEcho(); return; }
+    if (echoing) { if (!speaking) echoing = false; return; }
     if (speaking) {
+      dropEcho();
       sounding = true;
       // The line comes while the word sounds; the sign after it.
       later(SAY_EARLY_MS, () => showLine(mode));
@@ -122,12 +189,14 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
   const offNet = e.onSoundNeedsInternet(() => {
     if (shown) return;
     shown = true;
+    echo = 'over';
     on.shown('quiet');
     later(e.stillIn(), on.pulse);
   });
   return () => {
     offSpeech();
     offNet();
+    offAct();
     timers.forEach((id) => e.clearTimeout(id));
     timers.clear();
   };
