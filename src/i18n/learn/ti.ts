@@ -338,7 +338,7 @@ const t: CultureTranslation = {
     'c.dentist.a.why': "ብዛዕባ ናይ መወዳእታ ምብጻሕ ተሓቲቱ: መዓስ፡ ፍተሻ ድማ ይሕተት።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
     's.handover.1.past': "ቦታ ስራሐይ ኣጽሪየዮ።", // nieuw, nalezen
-    's.handover.3.past': "ስራሐይ ከም ዝወዳእኩ ንተቖጻጻሪ ሓቢረዮ።", // nieuw, nalezen
+    's.handover.3.past': "ስራሐይ ከም ዝወዳእኩ ንሓላፊ ሓቢረዮ።", // nieuw, nalezen (taalregels 12 dec 2026)
     's.checklist.1.past': "ኣብ ዝርዝር ምርግጋጽ ንኹሉ ምልክት ገይረሉ።", // nieuw, nalezen
     's.workorder.3.past': "ነቲ ኣቑሑ ኣዳልየዮ።", // nieuw, nalezen
     's.parcel.1.past': "ነፍሲ ወከፍ ጥቕሊል ስካን ገይረ።", // nieuw, nalezen

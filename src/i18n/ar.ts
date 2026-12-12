@@ -753,11 +753,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': { m: 'جرّب فقط، الأمر سهل.', f: 'جرّبي فقط، الأمر سهل.' },
     'c.notyet.a': 'هل يمكنك أن تريني كيف أولاً؟',
     'c.things.q': 'أين يوضع الصندوق؟',
-    'c.things.a': 'على المنصة الخشبية (البالِت).',
-    'c.directions.q': 'يسار أم يمين؟',
-    'c.directions.a': 'يمين، عند رف التخزين.',
+    'c.things.a': 'يوضع الصندوق على المنصة الخشبية (البالِت).', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.q': 'هل هو على اليسار أم على اليمين؟', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.a': 'هو على اليمين، عند رف التخزين.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shift.q': 'متى تبدأ نوبتك؟', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    'c.shift.a': 'غداً الساعة السابعة.',
+    'c.shift.a': 'تبدأ نوبتي غداً الساعة السابعة.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sick.q': { m: 'هل أنت مريض؟', f: 'هل أنت مريضة؟' },
     'c.sick.a': 'نعم، سأبقى في البيت اليوم.',
     // Emergency phrases (phrasebook only)
@@ -775,7 +775,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "هذه السلعة ناقصة. الخانة فارغة.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "الملصق يجب أن يكون على الصندوق.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "أي موقع هو؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "الممر ثلاثة، الخانة اثنا عشر.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.picking.a': "هو الممر ثلاثة، الخانة اثنا عشر.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.loading': "التحميل والتفريغ", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "الشاحنة", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "السائق", // nieuw, nalezen // nagelezen AI 28 nov
@@ -898,7 +898,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "هل يمكنني أن أغادر قبل ساعة اليوم؟", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "عملت ستة أيام متتالية.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "متى استراحة غدائك؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "في الساعة الثانية عشرة، نصف ساعة.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaks.a': "استراحة غدائي في الساعة الثانية عشرة. عندي نصف ساعة.", // nieuw, nalezen (taalregels 12 dec 2026)
     // eight new lessons (26 November 2026).
     'l.firstweeks': "أسابيعك الأولى", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "الجولة التعريفية (شخص يُري المبنى للعامل الجديد)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -945,7 +945,7 @@ const lang: HelpLanguageSource = {
     's.haveandbe.2': "لستُ المدير.", // nieuw, nalezen
     's.haveandbe.3': "بدأتُ العمل للتوّ. ليس عندي buddy بعد.", // nieuw, nalezen
     'c.haveandbe.q': "هل عندك قليل من الوقت؟", // nieuw, nalezen
-    'c.haveandbe.a': "لا، آسف. ليس الآن.", // nieuw, nalezen
+    'c.haveandbe.a': "لا، آسف. ليس عندي وقت الآن.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.onetofour': "من واحد إلى أربعة", // nieuw, nalezen
     'w.een': "واحد (1)", // nieuw, nalezen
     'w.twee': "اثنان (2)", // nieuw, nalezen
@@ -975,7 +975,7 @@ const lang: HelpLanguageSource = {
     's.fivetoeight.2': "ستة واثنان يساوي ثمانية.", // nieuw, nalezen
     's.fivetoeight.3': "خمس مرات أخرى.", // nieuw, nalezen
     'c.fivetoeight.q': "كم زميلاً موجود اليوم؟", // nieuw, nalezen
-    'c.fivetoeight.a': "ثمانية: سبعة زملاء وأنا.", // nieuw, nalezen
+    'c.fivetoeight.a': "نحن ثمانية: سبعة زملاء وأنا.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.ninetotwelve': "من تسعة إلى اثني عشر", // nieuw, nalezen
     'w.negen': "تسعة (9)", // nieuw, nalezen
     'w.tien': "عشرة (10)", // nieuw, nalezen
@@ -985,7 +985,7 @@ const lang: HelpLanguageSource = {
     's.ninetotwelve.2': "أحد عشر أم اثنا عشر؟ مرة أخرى من فضلك.", // nieuw, nalezen
     's.ninetotwelve.3': "نحن عشرة.", // nieuw, nalezen
     'c.ninetotwelve.q': "هل يبدأ عملك في الساعة العاشرة؟", // nieuw, nalezen
-    'c.ninetotwelve.a': "لا، في الساعة التاسعة.", // nieuw, nalezen
+    'c.ninetotwelve.a': "لا، أبدأ في الساعة التاسعة.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.fourteen': "من أربعة عشر إلى ثمانية عشر", // nieuw, nalezen
     'w.veertien': "أربعة عشر (14)", // nieuw, nalezen
     'w.vijftien': "خمسة عشر (15)", // nieuw, nalezen

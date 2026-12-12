@@ -56,7 +56,7 @@ const t: CultureTranslation = {
     's.vowels.2': "نزدیک ماشین دود می‌بینم.", // nieuw, nalezen
     's.vowels.3': "یک قلم برای من دارید؟", // nieuw, nalezen
     'c.vowels.q': "امروز چه می‌خوریم؟", // nieuw, nalezen
-    'c.vowels.a': "ماهی با زردک و کچالو.", // nieuw, nalezen
+    'c.vowels.a': "ماهی با زردک و کچالو می‌خوریم.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.vowels.a.why': "می‌پرسند نان چاشت چیست: نام غذا، در چند کلمه.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'دهن را باز کنید، کمی کمتر از «aa». زبان به عقب می‌رود. کوتاه بگویید.', // nieuw, nalezen // nagelezen AI 28 nov

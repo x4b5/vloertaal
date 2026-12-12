@@ -753,11 +753,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': 'Просто опитай, лесно е.',
     'c.notyet.a': 'Можеш ли първо да ми покажеш как?',
     'c.things.q': 'Къде да отиде кашонът?',
-    'c.things.a': 'На палета.',
-    'c.directions.q': 'Наляво или надясно?',
-    'c.directions.a': 'Надясно, до стелажа.',
+    'c.things.a': 'Кашонът отива на палета.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.q': 'Наляво ли е, или надясно?', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.a': 'Надясно е, до стелажа.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shift.q': 'Кога започва твоята смяна?',
-    'c.shift.a': 'Утре в седем часа.',
+    'c.shift.a': 'Моята смяна започва утре в седем часа.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sick.q': { m: 'Болен ли си?', f: 'Болна ли си?', x: 'Зле ли се чувстваш?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     'c.sick.a': 'Да, днес оставам вкъщи.',
     // Emergency phrases (phrasebook only)
@@ -775,7 +775,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "Този артикул липсва. Клетката е празна.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "Стикерът трябва да е на кашона.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "Коя е локацията?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "Пътека три, клетка дванайсет.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.picking.a': "Това е пътека три, клетка дванайсет.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.loading': "Товарене и разтоварване", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "камионът", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "шофьорът", // nieuw, nalezen // nagelezen AI 28 nov
@@ -898,7 +898,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "Може ли днес да си тръгна един час по-рано?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "Работих шест дни подред.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "Кога ти е обедната почивка?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "В дванадесет, половин час.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaks.a': "Обедната ми почивка е в дванадесет. Имам половин час.", // nieuw, nalezen (taalregels 12 dec 2026)
     // eight new lessons (26 November 2026).
     'l.firstweeks': "Първите ти седмици", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "обиколката (някой те развежда из сградата)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -945,7 +945,7 @@ const lang: HelpLanguageSource = {
     's.haveandbe.2': "Аз не съм шефът.", // nieuw, nalezen
     's.haveandbe.3': "Току-що започвам. Още нямам buddy.", // nieuw, nalezen
     'c.haveandbe.q': "Имаш ли малко време?", // nieuw, nalezen
-    'c.haveandbe.a': "Не, съжалявам. Не сега.", // nieuw, nalezen
+    'c.haveandbe.a': "Не, съжалявам. Сега нямам време.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.onetofour': "От едно до четири", // nieuw, nalezen
     'w.een': "едно (1)", // nieuw, nalezen
     'w.twee': "две (2)", // nieuw, nalezen
@@ -975,7 +975,7 @@ const lang: HelpLanguageSource = {
     's.fivetoeight.2': "Шест и две прави осем.", // nieuw, nalezen
     's.fivetoeight.3': "Още пет пъти.", // nieuw, nalezen
     'c.fivetoeight.q': "Колко колеги има днес?", // nieuw, nalezen
-    'c.fivetoeight.a': "Осем: седем колеги и аз.", // nieuw, nalezen
+    'c.fivetoeight.a': "Осем сме: седем колеги и аз.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.ninetotwelve': "От девет до дванайсет", // nieuw, nalezen
     'w.negen': "девет (9)", // nieuw, nalezen
     'w.tien': "десет (10)", // nieuw, nalezen
@@ -985,7 +985,7 @@ const lang: HelpLanguageSource = {
     's.ninetotwelve.2': "Единайсет или дванайсет? Още веднъж, моля.", // nieuw, nalezen
     's.ninetotwelve.3': "Ние сме десет души.", // nieuw, nalezen
     'c.ninetotwelve.q': "Започваш ли в десет часа?", // nieuw, nalezen
-    'c.ninetotwelve.a': "Не, в девет часа.", // nieuw, nalezen
+    'c.ninetotwelve.a': "Не, започвам в девет часа.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.fourteen': "От четиринайсет до осемнайсет", // nieuw, nalezen
     'w.veertien': "четиринайсет (14)", // nieuw, nalezen
     'w.vijftien': "петнайсет (15)", // nieuw, nalezen

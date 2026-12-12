@@ -56,7 +56,7 @@ const t: CultureTranslation = {
     's.vowels.2': "Văd fum lângă utilaj.", // nieuw, nalezen
     's.vowels.3': "Ai un pix pentru mine?", // nieuw, nalezen
     'c.vowels.q': "Ce mâncăm azi?", // nieuw, nalezen
-    'c.vowels.a': "Pește cu morcovi și cartofi.", // nieuw, nalezen
+    'c.vowels.a': "Mâncăm pește cu morcovi și cartofi.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.vowels.a.why': "Întrebarea e ce e la prânz: felul de mâncare, în câteva cuvinte.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Deschide gura, puțin mai puțin decât la „aa”. Limba merge în spate. Spune-l scurt.', // nieuw, nalezen // nagelezen AI 28 nov

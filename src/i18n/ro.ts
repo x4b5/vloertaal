@@ -753,11 +753,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': 'Încearcă, e ușor.',
     'c.notyet.a': 'Poți să-mi arăți întâi cum se face?',
     'c.things.q': 'Unde trebuie pusă cutia?',
-    'c.things.a': 'Pe palet.',
-    'c.directions.q': 'Stânga sau dreapta?',
-    'c.directions.a': 'Dreapta, lângă raft.',
+    'c.things.a': 'Cutia trebuie pusă pe palet.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.q': 'E la stânga sau la dreapta?', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.a': 'E la dreapta, lângă raft.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shift.q': 'Când începe tura ta?',
-    'c.shift.a': 'Mâine la ora șapte.',
+    'c.shift.a': 'Tura mea începe mâine la ora șapte.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sick.q': { m: 'Ești bolnav?', f: 'Ești bolnavă?', x: 'Nu te simți bine?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     'c.sick.a': 'Da, azi rămân acasă.',
     // Emergency phrases (phrasebook only)
@@ -775,7 +775,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "Articolul ăsta lipsește. Locul e gol.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "Autocolantul trebuie pus pe cutie.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "Care e locația?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "Culoarul trei, locul doisprezece.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.picking.a': "E culoarul trei, locul doisprezece.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.loading': "Încărcare și descărcare", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "camionul", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "șoferul", // nieuw, nalezen // nagelezen AI 28 nov
@@ -898,7 +898,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "Pot pleca azi cu o oră mai devreme?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "Am lucrat șase zile la rând.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "Când ai pauza de prânz?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "La ora douăsprezece, o jumătate de oră.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaks.a': "Pauza mea de prânz e la ora douăsprezece. Am o jumătate de oră.", // nieuw, nalezen (taalregels 12 dec 2026)
     // eight new lessons (26 November 2026).
     'l.firstweeks': "Primele tale săptămâni", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "turul (cineva îți arată clădirea)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -945,7 +945,7 @@ const lang: HelpLanguageSource = {
     's.haveandbe.2': "Nu sunt eu șeful.", // nieuw, nalezen
     's.haveandbe.3': "Abia am început. Încă nu am un buddy.", // nieuw, nalezen
     'c.haveandbe.q': "Ai un moment?", // nieuw, nalezen
-    'c.haveandbe.a': "Nu, scuze. Nu acum.", // nieuw, nalezen
+    'c.haveandbe.a': "Nu, scuze. Nu am timp acum.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.onetofour': "De la unu la patru", // nieuw, nalezen
     'w.een': "unu (1)", // nieuw, nalezen
     'w.twee': "doi (2)", // nieuw, nalezen
@@ -975,7 +975,7 @@ const lang: HelpLanguageSource = {
     's.fivetoeight.2': "Șase și cu doi fac opt.", // nieuw, nalezen
     's.fivetoeight.3': "Încă de cinci ori.", // nieuw, nalezen
     'c.fivetoeight.q': "Câți colegi sunt azi?", // nieuw, nalezen
-    'c.fivetoeight.a': "Opt: șapte colegi și eu.", // nieuw, nalezen
+    'c.fivetoeight.a': "Suntem opt: șapte colegi și eu.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.ninetotwelve': "De la nouă la doisprezece", // nieuw, nalezen
     'w.negen': "nouă (9)", // nieuw, nalezen
     'w.tien': "zece (10)", // nieuw, nalezen
@@ -985,7 +985,7 @@ const lang: HelpLanguageSource = {
     's.ninetotwelve.2': "Unsprezece sau doisprezece? Încă o dată, vă rog.", // nieuw, nalezen
     's.ninetotwelve.3': "Suntem zece.", // nieuw, nalezen
     'c.ninetotwelve.q': "Începi la ora zece?", // nieuw, nalezen
-    'c.ninetotwelve.a': "Nu, la ora nouă.", // nieuw, nalezen
+    'c.ninetotwelve.a': "Nu, încep la ora nouă.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.fourteen': "De la paisprezece la optsprezece", // nieuw, nalezen
     'w.veertien': "paisprezece (14)", // nieuw, nalezen
     'w.vijftien': "cincisprezece (15)", // nieuw, nalezen

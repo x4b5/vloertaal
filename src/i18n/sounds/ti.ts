@@ -56,7 +56,7 @@ const t: CultureTranslation = {
     's.vowels.2': "ኣብ ጥቓ እቲ ማሽን ትኪ ይርኢ ኣለኹ።", // nieuw, nalezen
     's.vowels.3': { m: "ንዓይ ዝኸውን ብርዒ ኣለካ ዶ?", f: "ንዓይ ዝኸውን ብርዒ ኣለኪ ዶ?", x: "ንዓይ ዝኸውን ብርዒ ኣለኩም ዶ?" }, // nieuw, nalezen
     'c.vowels.q': "ሎሚ እንታይ ኢና ንበልዕ?", // nieuw, nalezen
-    'c.vowels.a': "ዓሳ ምስ ካሮትን ድንሽን።", // nieuw, nalezen
+    'c.vowels.a': "ዓሳ ምስ ካሮትን ድንሽን ኢና ንበልዕ።", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.vowels.a.why': "ምሳሕ እንታይ ከም ዘሎ ተሓቲቱ፡ እቲ መግቢ፡ ብውሑዳት ቃላት።", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'ኣፍ ክፉት እዩ፣ ካብ «aa» ቁሩብ ውሑድ። ልሳን ናብ ድሕሪት ይኸይድ። ድምጹ ሓጺር እዩ።', // nieuw, nalezen // nagelezen AI 28 nov

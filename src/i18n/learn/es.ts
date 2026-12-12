@@ -336,7 +336,7 @@ const t: CultureTranslation = {
     'c.dentist.a.why': "Te preguntan por tu última visita: cuándo, y pides una revisión.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
     's.handover.1.past': "He recogido mi sitio.", // nieuw, nalezen
-    's.handover.3.past': "He avisado al encargado de que he terminado.", // nieuw, nalezen
+    's.handover.3.past': "He avisado al jefe de que he terminado.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.checklist.1.past': "He marcado todo en la lista de control.", // nieuw, nalezen
     's.workorder.3.past': "He preparado el material.", // nieuw, nalezen
     's.parcel.1.past': "He escaneado cada paquete.", // nieuw, nalezen

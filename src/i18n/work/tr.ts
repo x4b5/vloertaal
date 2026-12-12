@@ -16,7 +16,7 @@ const t: CultureTranslation = {
     's.cv.2': 'İnşaatta deneyimim var.',
     's.cv.3': 'Üç dil konuşuyorum.',
     'c.cv.q': 'Referansın var mı?',
-    'c.cv.a': 'Evet, önceki patronum.',
+    'c.cv.a': 'Evet, önceki patronum referansım.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.interview': 'İş görüşmesi',
     'w.sollicitatiegesprek': 'iş görüşmesi',
     'w.begroeten': 'selamlamak',
@@ -65,7 +65,7 @@ const t: CultureTranslation = {
     's.agency.2': 'Görevlendirmem uzatılacak mı?',
     's.agency.3': 'Görevlendirmem ne zaman bitiyor?',
     'c.agency.q': 'Saatlerini bildirdin mi?',
-    'c.agency.a': 'Evet, dün uygulamadan.',
+    'c.agency.a': 'Evet, dün uygulamadan bildirdim.', // nieuw, nalezen (taalregels 12 dec 2026)
     'u.papers': 'Konut ve belgeler',
     'l.bsn': 'BSN’in ve belgelerin',
     'w.bsn': 'vatandaş hizmet numarası',
@@ -127,7 +127,7 @@ const t: CultureTranslation = {
     's.phone.1': 'Telefonum dolabımda.',
     's.phone.2': 'Telefonumu kapatıyorum.',
     's.phone.3': 'Burada fotoğraf çekebilir miyim?',
-    'c.phone.q': 'Makinenin yanında telefon yok, tamam mı?',
+    'c.phone.q': 'Makinenin yanında telefon kullanma, tamam mı?', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.phone.a': 'Tamam, mesajları molada atarım.',
     'l.smoking': 'Sigara içmek',
     'w.roken': 'sigara içmek',
@@ -251,7 +251,7 @@ const t: CultureTranslation = {
     's.leave.2': 'Resmî tatilde izinli miyim?',
     's.leave.3': 'Evde acil bir durum var.',
     'c.leave.q': 'Ne zaman tatile gitmek istiyorsun?',
-    'c.leave.a': 'Temmuzda, üç hafta.',
+    'c.leave.a': 'Temmuzda üç hafta tatile gitmek istiyorum.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.illness': 'Evde hasta',
     'w.ziekmelden': 'hastalık bildirmek',
     'w.betermelden': 'iyileştiğini bildirmek',
@@ -401,7 +401,7 @@ const t: CultureTranslation = {
     's.bike.2': 'Lambanı yak!',
     's.bike.3': 'Bisikletini kilitle.',
     'c.bike.q': 'İşe nasıl gidiyorsun?',
-    'c.bike.a': 'Bisikletle, yirmi dakika.',
+    'c.bike.a': 'Bisikletle geliyorum. Yirmi dakika sürüyorum.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.transit': 'Toplu taşıma ve yol masrafları',
     'w.bus': 'otobüs',
     'w.trein': 'tren',
@@ -451,7 +451,7 @@ const t: CultureTranslation = {
     's.tools.2': 'Merdiven iskeleye dayalı.',
     's.tools.3': 'Beton hâlâ ıslak.',
     'c.tools.q': 'Matkap nerede?',
-    'c.tools.a': 'Kamyonette, arkada.',
+    'c.tools.a': 'Matkap kamyonette, arkada.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.site': 'Şantiyede güvenlik',
     'w.valbeveiliging': 'düşme koruması (emniyet kemeri)',
     'w.last': 'yük',
@@ -463,7 +463,7 @@ const t: CultureTranslation = {
     's.site.2': 'Düşme korumanı tak.',
     's.site.3': 'İşe başlamadan önce risk kontrolü (LMRA) yapıyorum.',
     'c.site.q': 'Bir saniye çatıda yardım edebilir misin?',
-    'c.site.a': 'Evet, ama önce düşme korumamı takayım.',
+    'c.site.a': 'Evet, ama önce düşme korumamı takıyorum.', // nieuw, nalezen (taalregels 12 dec 2026)
     'u.factory': 'Fabrikada',
     'l.line': 'Bant ve makineler',
     'w.lopendeband': 'yürüyen bant, üretim hattı',
@@ -551,7 +551,7 @@ const t: CultureTranslation = {
     's.cleaning.2': 'Koridoru süpüreceğim.',
     's.cleaning.3': 'Çöp kutusunu boşalt.',
     'c.cleaning.q': 'Tuvaletleri bitirdin mi?',
-    'c.cleaning.a': 'Neredeyse, iki tane daha.',
+    'c.cleaning.a': 'Neredeyse. İki tane daha yapmam lazım.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.cleansafe': 'Güvenli temizlik',
     'w.glad': 'kaygan',
     'w.bordje': 'uyarı levhası',
@@ -950,7 +950,7 @@ const t: CultureTranslation = {
     's.understood.1': 'Bunu yazar mısınız?',
     's.understood.2': 'Gösterebilir misiniz?',
     's.understood.3': 'Resimli bir talimat var mı?',
-    'c.understood.q': 'Önce ortalığı topla, sonra paketle.',
+    'c.understood.q': 'Önce ortalığı toplaman, sonra paketlemen gerekiyor.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.understood.a': 'Yani önce toparlamam mı gerekiyor?',
     'l.keeplearning': 'Öğrenmeye devam et',
     'w.bibliotheek': 'kütüphane (halk kütüphanesi)',
@@ -1077,7 +1077,7 @@ const t: CultureTranslation = {
     's.hours.2': 'Bugün sekiz saat çalışıyorum.',
     's.hours.3': 'Mola yarım saat sürüyor.',
     'c.hours.q': 'Saat kaçta bitiriyorsun?',
-    'c.hours.a': 'Dördü çeyrek geçe.',
+    'c.hours.a': 'Dördü çeyrek geçe bitiriyorum.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.measures': 'Para ve ölçüler',
     'w.euro': 'euro',
     'w.cent': 'sent',
@@ -1089,7 +1089,7 @@ const t: CultureTranslation = {
     's.measures.2': 'Bu kutu on kilo geliyor.',
     's.measures.3': 'Kırk kutu saydım.',
     'c.measures.q': 'O tahta ne kadar uzun?',
-    'c.measures.a': 'Tam iki metre.',
+    'c.measures.a': 'Tahta tam iki metre uzunluğunda.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shelves': 'Eskiler öne',
     'c.shelves.b': 'Rafları doldururken ürünlerin üzerindeki tarihe bak. Tarihi daha yakın olan ürünleri öne, yenileri arkaya koy. Müşteriler önden alır, böylece eski ürünler önce satılır. Bir ürünün tarihi geçmiş mi, ya da hasarlı mı? Onu raftan al ve ne yapacağını sor. Koridorları kutulardan ve arabalardan boş tut. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.',
     'c.shelves.p': 'Tarihi geçmiş ürünlerle ne yapayım?',
@@ -1142,7 +1142,7 @@ const t: CultureTranslation = {
     's.aihelp.2': 'Bu cevap doğru mu?',
     's.aihelp.3': 'Benimle birlikte bir bakabilir misiniz?',
     'c.aihelp.q': 'Bunu kendin mi yazdın?',
-    'c.aihelp.a': 'Evet, yapay zekânın yardımıyla.',
+    'c.aihelp.a': 'Evet, yapay zekânın yardımıyla yazdım.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.aiprivate': 'Paylaşmadıkların',
     'w.persoonlijk': 'kişisel',
     'w.gegevens': 'bilgiler, veriler (ad, adres, numara)',
@@ -1224,7 +1224,7 @@ const t: CultureTranslation = {
     's.harvest.2': "Hangi sıradan başlıyorum?", // nagelezen (2e lezing)
     's.harvest.3': "Kasa dolu.", // nagelezen (2e lezing)
     'c.harvest.q': "Kaç sıra yaptın?", // nagelezen (2e lezing)
-    'c.harvest.a': "Dört. İki tane daha kaldı.", // nagelezen (2e lezing)
+    'c.harvest.a': "Dört sıra yaptım. İki tane daha yapmam lazım.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.greensafe': "Serada güvenlik", // nagelezen (2e lezing)
     'w.spuitmiddelen': "tarım ilaçları (bitkiler için kimyasallar)", // nagelezen (2e lezing)
     'w.bespoten': "ilaçlanmış (tarım ilacıyla)", // nagelezen (2e lezing)
@@ -1398,7 +1398,7 @@ const t: CultureTranslation = {
     'w.bijzonderheid': "kapı", // nieuw, nalezen // nagelezen AI 28 nov
     's.handover.1': "Yerimi topluyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     's.handover.2': "İşimi kontrol edebilir misiniz?", // nieuw, nalezen // nagelezen AI 28 nov
-    's.handover.3': "Amirime işi bitirdiğimi bildiriyorum.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.handover.3': "Patronuma işi bitirdiğimi bildiriyorum.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.handover.q': "Her şey bitti mi?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.handover.a': "Neredeyse. Dört numaralı oda kilitliydi.", // nieuw, nalezen // nagelezen AI 28 nov
     'u.tech': "Atölyede", // nieuw, nalezen // nagelezen AI 28 nov
@@ -1856,7 +1856,7 @@ const t: CultureTranslation = {
     's.siteday.2': "Şantiye şefi barakada.", // nieuw, nalezen // nagelezen AI 28 nov
     's.siteday.3': "Dikkat, burada ayağın takılabilir.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.siteday.q': "Bu tahtalar nereye gidecek?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.siteday.a': "Girişteki konteynere.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.siteday.a': "Bu tahtalar girişteki konteynere gidecek.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.siteday': "Düzenli şantiye, güvenli şantiyedir", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.b': "Şantiyede ortalığı toplamak işin bir parçasıdır, herkes için. Ortada duran tahtalar, kablolar ve atıklar insanların takılıp düşmesine yol açar. Bu yüzden kendi yerini sadece gün sonunda değil, gün içinde de topla. Atıklar ayrılır: ahşap, taş ve metal çoğu zaman ayrı konteynerlere gider. Hangisi olduğundan emin değil misin? Sor. Dışarı çıkmış bir çivi ya da kapağı olmayan bir çukur mu görüyorsun? Güvenli bir şekilde yapabiliyorsan düzelt, ya da şantiye şefine (de uitvoerder) söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.p': "Burayı topluyorum. Böylece kimse takılıp düşmez.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2300,7 +2300,7 @@ const t: CultureTranslation = {
     's.tiletools.2': "Fayansı fayans kesiciyle kesiyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiletools.3': "Önce katlanır metreyle ölç.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiletools.q': "Mikser nerede?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiletools.a': "Kovanın orada, kapının yanında.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.tiletools.a': "Mikser kovanın orada, kapının yanında.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.tiletools': "Yapıştırıcı sertleşmeden aletlerini temizle", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.b': "Fayans yapıştırıcısı ve sıva çabuk sertleşir, aletlerinin üstünde de. Bu yüzden dişli malayı, malayı ve mikseri hemen bir kova suda temizle, moladan önce de. Sertleşmiş yapıştırıcı çıkmaz ve üstünde sert yapıştırıcı olan dişli mala kötü çizgiler yapar. Kirli suyu lavaboya ya da gidere dökme: tıkanır. Suyun nereye dökülebileceğini sor. Mikser: iki elinle tut ve yavaş çalıştır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.p': "Dişli malayı bir temizliyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2320,7 +2320,7 @@ const t: CultureTranslation = {
     's.tiling.2': "Fayansların arasına derz artısı koy.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiling.3': "Önce kurşun kalemle orta çizgiyi çiz.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiling.q': "Fayanslara nereden başlıyorum?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiling.a': "Ortadan, orta çizgiden.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.tiling.a': "Ortadan, orta çizgiden başlıyorsun.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.tiling': "Orta çizgiden başla, az yapıştırıcıyla", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.b': "Fayansçı bir köşeden başlamaz. Önce kurşun kalem ve su terazisiyle orta çizgiyi çizersin ve oradan başlarsın. O zaman iki uçtaki kesik fayanslar aynı boyda olur. Sadece kısa sürede fayansla kapatabileceğin kadar yapıştırıcı sür. Çok uzun bekleyen yapıştırıcının üstünde kuru bir kabuk oluşur ve o zaman fayanslar iyi yapışmaz. Her kesişme noktasına bir derz artısı koy, böylece bütün derzler aynı olur. Sık sık su terazisiyle kontrol et: eğri bir fayansı şimdi düzeltmek kolay, yarın zor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.p': "Bir seferde çok fazla yapıştırıcı sürmüyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2383,7 +2383,7 @@ const t: CultureTranslation = {
     's.angles.2': "Açıyı iletkili gönyeyle ölç.", // nieuw, nalezen // nagelezen AI 28 nov
     's.angles.3': "Borunun şekli silindirdir.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.angles.q': "Bu açı kaç derece?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.angles.a': "Kırk beş. Dik açının yarısı.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.angles.a': "Bu açı kırk beş derece. Bu, dik açının yarısı.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.angles': "Büyük bir köşeyi 3, 4 ve 5 ile kontrol et", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.b': "Şantiyede çoğu zaman dik açıyı kontrol edersin: zemindeki bir duvar, bir odanın köşesi. Küçük bir köşeyi gönyeyle ya da iletkili gönyeyle kontrol edersin. Büyük bir köşe için eski bir yöntem var. Bir tarafta 3 metre, öbür tarafta 4 metre ölç ve ikisine de bir işaret koy. İşaretten işarete tam 5 metre mi? O zaman açı 90 derecedir. Daha küçük de olur: 30, 40 ve 50 santimetre.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.p': "Bu açı dik değil.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2403,7 +2403,7 @@ const t: CultureTranslation = {
     's.size.2': "Hacim, uzunluk çarpı genişlik çarpı yüksekliktir.", // nieuw, nalezen // nagelezen AI 28 nov
     's.size.3': "On milimetre bir santimetredir.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.size.q': "Zemin kaç metrekare?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.size.a': "Dörde beş metre, yani yirmi metrekare.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.size.a': "Zemin dörde beş metre. Bu da yirmi metrekare eder.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.size': "Ne kadar gerektiğini hesapla, biraz da ekle", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.b': "Kaç fayans, ne kadar boya, ne kadar kum? Bunu alanla ya da hacimle hesaplarsın. Alan: uzunluk çarpı genişlik, metrekare olarak. Hacim: uzunluk çarpı genişlik çarpı yükseklik, metreküp olarak. Her şeyi aynı birimle ölç: hepsi metre ya da hepsi santimetre. Ölçüleri yaz, aklında tutma. Sonra kesilen parçalar ve hatalar için biraz fazlasını ekle. Emin değil misin? Bir iş arkadaşından hesabını kontrol etmesini iste.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.p': "Ölçüleri yazıyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2423,7 +2423,7 @@ const t: CultureTranslation = {
     's.paint.2': "Kenarı bantla kapat.", // nieuw, nalezen // nagelezen AI 28 nov
     's.paint.3': "Boya kabına biraz boya koy.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.paint.q': "Hangi fırçayı alayım?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.paint.a': "Duvar için geniş olanı, köşeler için ince fırçayı.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.paint.a': "Duvar için geniş fırçayı, köşeler için ince fırçayı al.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.paint': "İyice karıştır ve yukarıdan aşağı boya", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.b': "Bir süre bekleyen boya, kutunun dibinde koyu olur. Bu yüzden önce karıştırma çubuğuyla, renk her yerde aynı olana kadar iyice karıştır. Büyük kutudan boyama: boya kabına biraz boya koy ve kutuyu yeniden kapat. O zaman boya bozulmaz. Yukarıdan aşağı boya, böylece damlalar ıslak boyanın üstüne düşer ve onları hâlâ fırçayla düzeltebilirsin. Duvar için geniş fırçayı, köşeler için ince fırçayı kullan. Sonunda fırçaları hemen temizle.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.p': "Önce boyayı iyice karıştırıyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2443,7 +2443,7 @@ const t: CultureTranslation = {
     's.prep.2': "Ahşabı zımparalayıp pürüzsüz yap.", // nieuw, nalezen // nagelezen AI 28 nov
     's.prep.3': "Tozu küçük süpürge fırçasıyla süpür.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.prep.q': "Artık boyayabilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.prep.a': "Hayır, önce zımparala ve deliği kapat.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.prep.a': "Hayır, önce zımparalaman ve deliği kapatman gerekiyor.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.prep': "İyi boya işi boyadan önce başlar", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.b': "Boya kirin, tozun ya da gevşek eski boyanın üstüne iyi yapışmaz. Bu yüzden önce gevşek boyayı boya kazıyıcıyla kazı. Delikleri macun ve macun spatulasıyla doldur ve macunun kurumasını bekle. Sonra zımparalayıp pürüzsüz yap. Zımparadan sonra tozu küçük süpürge fırçasıyla süpür, kenarlardan da. En son, temiz kalması gereken yerleri bantla kapat, mesela pencereleri ve prizleri. Zımpara ince toz yapar: toz maskesi tak ve hangisi olduğunu sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.p': "Önce zımpara, sonra boya.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2463,7 +2463,7 @@ const t: CultureTranslation = {
     's.brick.2': "Derzi derz demiriyle düzle.", // nieuw, nalezen // nagelezen AI 28 nov
     's.brick.3': "Duvarı el fırçasıyla temizle.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.brick.q': "Kaç tuğlan kaldı?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.brick.a': "Bir palet daha. Bugün için yeter.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.brick.a': "Bir paletim daha var. Bugün için yeter.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.brick': "Çalışırken duvarı temiz tut", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.b': "Tuğlaları dizerken harç ıslaktır ve birkaç saatte sertleşir. Bu yüzden temiz çalış. Derzden taşan harcı hemen malayla kazı. Derzleri, harç biraz katılaşınca derz demiriyle düzle, harç hâlâ ıslakken değil. Sonra duvarı el fırçasıyla fırçala. Tuğlanın önündeki sert harcı çıkarmak çok zordur. Gün sonunda duvarın üstünü ört, böylece yağmur harcı yıkamaz.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.p': "Derzleri düzlüyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2503,7 +2503,7 @@ const t: CultureTranslation = {
     's.wood.2': "Kenarı rendeleyip pürüzsüz yap.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wood.3': "Keskiye tokmakla vur.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wood.q': "Hangi testere lazım?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wood.a': "Sırtlı testere, bu küçük parça için.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wood.a': "Bu küçük parça için sırtlı testere lazım.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.wood': "Kısa kalan düzeltilemez", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.b': "Çok kısa kesilen ahşap yeniden uzatılamaz. Bu yüzden iki kez ölç ve kesmeden önce çizgiyi çiz. Çizginin yanından, ihtiyacın olmayan parçanın tarafından kes. Ahşabı sabit tut: tezgâhta ya da bir işkenceyle, dizinin üstünde değil. Bırak işi testere yapsın, uzun ve sakin hareketlerle. Keskiyi vücudundan ve öbür elinden uzağa doğru it. Keskiyi ve rendeyi keskin tut: kör bir alet daha kolay kayar.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.p': "Bir kez daha ölçüyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2563,7 +2563,7 @@ const t: CultureTranslation = {
     's.fix.2': "Cıvatayı alyan anahtarıyla sık.", // nieuw, nalezen // nagelezen AI 28 nov
     's.fix.3': "Düz tornavidayı al, yıldızı değil.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.fix.q': "Bu rafı nasıl sabitlerim?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.fix.a': "İki dübel ve iki vidayla.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.fix.a': "İki dübel ve iki vidayla sabitlersin.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.fix': "Sıkı, ama fazla sıkı değil", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.b': "Bir vida ya da cıvata sıkı olmalı, ama fazla sıkı değil. Çok sert çevirirsen diş bozulur ya da ahşap yarılır. Artık dönmeyene kadar çevir, sonra dur. Akülü matkapta önce numaralı halkayı düşük bir sayıya getir. Duvardaki bir raf, duvara uygun dübel ister: taş duvar, ince bir levha duvardan başka dübel ister. Yapıştırıcı zaman ister: parçaları birbirine bastır, bir işkenceyle tut ve yapıştırıcı kuruyana kadar bekle.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.p': "Raf iyi sabitlendi mi?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2643,7 +2643,7 @@ const t: CultureTranslation = {
     's.upkeep.2': "Yağı temizlik beziyle sil.", // nieuw, nalezen // nagelezen AI 28 nov
     's.upkeep.3': "Hava tabancasını asla birine doğru tutma.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.upkeep.q': "Makineyi ne zaman yağlıyoruz?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.upkeep.a': "Her pazartesi, ilk vardiyadan önce.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.upkeep.a': "Makineyi her pazartesi, ilk vardiyadan önce yağlıyoruz.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.upkeep': "Temiz bir makine sorunlarını gösterir", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.b': "Küçük bakım çoğu zaman işin bir parçasıdır: silmek, yağlamak ve gres yapmak. Bunu sadece makine kapalıyken ve nasıl yapıldığını öğrendiysen yap. Temiz bir makineyi kontrol etmek kolaydır: bir sızıntıyı ya da gevşek bir parçayı hemen görürsün. Yerdeki yağ kaygandır. Sızıntının altına bir damlama tavası koy, yeri sil ve ekip liderine söyle. Yağlı bezleri özel çöp kutusuna at. Hava tabancasını asla bir insana doğru tutma ve onunla asla giysilerini ya da cildini temizleme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.p': "Makine yağ sızdırıyor.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2665,7 +2665,7 @@ const t: CultureTranslation = {
     's.wiring.2': "Telleri klemense sabitle.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wiring.3': "Kablolar kablo kanalına girer.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wiring.q': "Hangi tel nereye gidiyor?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wiring.a': "Kahverengi kahverengiye, mavi maviye.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wiring.a': "Kahverengi kahverengiye, mavi maviye gider.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.wiring': "Renkler telin ne yaptığını söyler", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.b': "Bir binada tellerin sabit renkleri vardır. Kahverengi (bazen siyah ya da gri) elektriği getirir. Mavi geri döner. Yeşil-sarı topraktır: insanları korur ve asla başka bir şey için kullanılmaz. Aynı rengi aynı renge bağla. Teli sadece klemense sığacak kadar soy: dışarıda hiç çıplak bakır kalmamalı. Teli içeri it, sonra sabit olduğunu kontrol etmek için hafifçe çek. Hangi telin hangisi olduğundan emin değil misin? Dur ve sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.p': "Toprak hangi renk?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2787,7 +2787,7 @@ const t: CultureTranslation = {
     's.handling.2': "Kaldırma kancası iyice kapandı mı?", // nieuw, nalezen // nagelezen AI 28 nov
     's.handling.3': "Parça arabasını it, çekme.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.handling.q': "Caraskalın altında durabilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.handling.a': "Hayır, asılı bir yükün altında asla.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.handling.a': "Hayır, asılı bir yükün altında asla durmamalısın.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.handling': "Ağır işi caraskal yapsın", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.b': "Ağır parçalar sırtınla değil, bir caraskal ya da kaldırma yardımcısıyla kaldırılır. Kaldırmadan önce kancayı kontrol et: emniyet mandalı kapanmalı. Yavaş kaldır ve ellerini ve ayaklarını yükten uzak tut. Asılı bir yükün altında asla durma ya da yürüme. Bir parçayı döndürmek için döner tablayı kullan: o zaman sırtını bükmen gerekmez. Bir arabayı ya da tekerlekli kafesi it: nereye gittiğini görürsün ve sırtın daha az yorulur. Caraskalı sadece nasıl kullanılacağını öğrendiysen kullan. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.p': "Caraskalı kullanıyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2829,7 +2829,7 @@ const t: CultureTranslation = {
     's.sowing.2': "Çeliği saksı toprağına koy.", // nieuw, nalezen // nagelezen AI 28 nov
     's.sowing.3': "Genç bitkilere biraz su ver.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sowing.q': "Tohum ne kadar derine girmeli?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.sowing.a': "Yarım santimetre. Daha derine değil.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.sowing.a': "Tohum yarım santimetre derine girmeli, daha derine değil.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sowing': "Küçük bitkiler nazik bir el ister", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.b': "Genç bitkiler zayıftır. Bir çeliği ya da fideyi saptan değil, yapraktan tut: yaprak yeniden büyür, kırık bir sap büyümez. Toprağı sert değil, hafifçe bastır. Tohumlar akıp gitmesin diye suyu yavaşça, ince bir püskürtmeyle ver. Temiz ellerle ve temiz viyollerle çalış: genç bitkiler kolayca hastalanır. Herkes içinde ne olduğunu bilsin diye her viyolün üstüne tarihi ve bitki çeşidini yaz.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.p': "Onu yapraktan tutuyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -3012,7 +3012,7 @@ const t: CultureTranslation = {
     's.pruning.2': "Bu dal kuru. Onu testereyle kes.", // nieuw, nalezen // nagelezen AI 28 nov
     's.pruning.3': "Dalları bir yığına koy.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.q': "Hangi dallar kesilmeli?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.pruning.a': "Sadece kuru dallar.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.pruning.a': "Sadece kuru dallar kesilmeli.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.pruning': "Temiz bir kesik en iyi iyileşir", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.b': "Keskin ve temiz bir makasla buda. Temiz bir kesik hızla iyileşir; yırtılmış bir dal hastalanır. Bir tomurcuğun ya da yan dalın hemen üstünden kes ve uzun bir parça bırakma. Önce kuru ve kırık dalları kes. Öbür elini bıçaklardan uzak tut. Eldiven giy: bazı bitkilerin dikeni vardır ya da cildini kızartır. İşten sonra makası temizle.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.p': "Nereden kesmem gerekiyor?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3032,7 +3032,7 @@ const t: CultureTranslation = {
     's.hedge.2': "Çiti güzel ve düz kes.", // nieuw, nalezen // nagelezen AI 28 nov
     's.hedge.3': "Bahçe atığını el arabasıyla götür.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.q': "Çit ne kadar yüksek kalmalı?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.hedge.a': "İpe kadar. Daha alçak değil.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.hedge.a': "Çit ipe kadar kalmalı, daha alçak değil.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.hedge': "Önce yuva var mı bak", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.b': "İlkbaharda ve yazın kuşlar çitlere ve çalılara yuva yapar. Kuşların kullandığı yuvalar koruma altındadır. Bu yüzden kesmeden önce çitin içine bak. Yumurtalı ya da yavru kuşlu bir yuva mı görüyorsun? Orayı kesme ve amirine söyle. Çit budama makinesini iki elinle tut. Yerde ya da sağlam bir merdivende dur, asla bir sandalyede ya da bir kovanın üstünde durma. Kabloyu arkanda tut.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.p': "Burada bir yuva var.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3093,7 +3093,7 @@ const t: CultureTranslation = {
     's.planting.2': "Ağacı kazığın yanına dik olarak koy.", // nieuw, nalezen // nagelezen AI 28 nov
     's.planting.3': "Yeni bitkilere bol su ver.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.q': "Bu bitki nereye gidiyor?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.planting.a': "Çiçek tarhının arkasına, duvarın yanına.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.planting.a': "Bu bitki çiçek tarhının arkasına, duvarın yanına gidiyor.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.planting': "Toprağın altında: kablolar ve borular", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.b': "Çimin ve kaldırımın altında çoğu zaman kablolar ve borular vardır: elektrik, gaz, su ve internet için. Bu yüzden dikkatlice kaz. Toprakta renkli bir şerit ya da plastik bir levha mı görüyorsun, ya da sert bir şeye mi çarpıyorsun? Kazmayı durdur ve amirine söyle. Asla zorla kazmaya devam etme. Ağır bir ağacı ya da büyük bir kök topunu birlikte ve dizlerini bükerek kaldırın. Yeni bir bitkiye aynı gün su ver. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.p': "Sert bir şeye çarpıyorum.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3174,7 +3174,7 @@ const t: CultureTranslation = {
     's.visitors.2': "Buyurun, ziyaretçi kartınız.", // nieuw, nalezen // nagelezen AI 28 nov
     's.visitors.3': "Sizi asansöre götüreyim.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.q': "Montumu nereye bırakabilirim?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.visitors.a': "Vestiyere, asansörün yanında.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.visitors.a': "Montunuzu vestiyere, asansörün yanına bırakabilirsiniz.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.visitors': "Her ziyaretçi kayıt yaptırır", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.b': "Her ziyaretçi adını listeye yazar ya da ekranda kayıt yaptırır ve bir ziyaretçi kartı alır. Böylece binada kimin olduğunu bilirsin. Yangın olduğunda bu önemlidir: herkes dışarı çıkmalıdır ve biri listeyi kontrol eder. Ziyaretin sonunda ziyaretçi kartı geri verir. Tanımadığın insanları arkandan içeri alma: kime geldiklerini kibarca sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.p': "Kime geldiniz?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3194,7 +3194,7 @@ const t: CultureTranslation = {
     's.mailroom.2': "Mektupları doğru posta gözüne koy.", // nieuw, nalezen // nagelezen AI 28 nov
     's.mailroom.3': "Bu paket hasarlı.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.q': "Bu paket kimin için?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.mailroom.a': "Mali işler için, ikinci katta.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.mailroom.a': "Bu paket mali işler için, ikinci katta.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.mailroom': "Posta özeldir", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.b': "Posta ve paketler özeldir. Başkası için gelen bir mektubu ya da paketi asla açma. Her parçanın üstündeki adı ve bölümü kontrol et ve onu doğru posta gözüne koy. Bir kurye paket getirdiğinde, imzalamadan önce ona bak: hasarlı mı? Bunu not et. Bir paket garip mi: kokuyor mu, sızdırıyor mu ya da göndereni yok mu? Onu açma ve amirine söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.p': "Kutu ıslak ve yırtık.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3417,7 +3417,7 @@ const t: CultureTranslation = {
     's.firstaid.2': "AED’yi resepsiyondan getir.", // nieuw, nalezen // nagelezen AI 28 nov
     's.firstaid.3': "Nefes almıyor. Kalp masajı yapacağım.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.q': "AED nerede?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.a': "Girişte, asansörün yanında.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.firstaid.a': "AED girişte, asansörün yanında.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.firstaid': "112’yi ara, kalp masajına başla, AED’yi getir", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.b': "Biri yere düşüyor ve tepki vermiyor mu? Hemen 112’yi ara ya da başka birine arat. Kişinin normal nefes alıp almadığını kontrol et. Almıyorsa: kalp masajına başla ve birine AED’yi getirt. AED konuşur ve sana ne yapacağını söyler; yanlış yapamazsın. Ambulans devralana kadar devam et. İlk yardım kursun var mı? İş arkadaşlarına söyle, böylece kimi çağıracaklarını bilirler.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.p': "112’yi ara ve AED’yi getir.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3721,7 +3721,7 @@ const t: CultureTranslation = {
     's.yard.2': "Atık kartınızı görebilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
     's.yard.3': "Önce kantarın üstünden geçin.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.q': "Bu yatak nereye gider?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.yard.a': "Arkadaki büyük atık konteynerine.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.yard.a': "Bu yatak arkadaki büyük atık konteynerine gider.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.yard': "Yardım et, ama alanı güvenli tut", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.b': "Atık getirme merkezinde ziyaretçilere atıklarının nereye gittiğini söylersin ve iyi ayrılıp ayrılmadığını kontrol edersin. Güler yüzlü ol: birçok insan yılda sadece birkaç kez gelir ve kuralları bilmez. Çocukları ve ziyaretçileri makinelerden ve yüksek konteynerlerin kenarından uzak tut. Ağır şeyleri birlikte kaldırın ya da ziyaretçinin kendi eşyasını taşımasına izin ver. Biri tanımadığın bir şey mi getiriyor? İçeri girmeden önce sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.p': "Bu dört numaralı konteynere gider.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3860,7 +3860,7 @@ const t: CultureTranslation = {
     'w.buitenspelen': "dışarıda oynamak", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.1': "Dışarıda oynayacağız. Montlar giyilsin!", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.2': "Oyuncakları topla.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.playtime.3': "Kaydırağa aynı anda tek çocuk.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.playtime.3': "Kaydırağa aynı anda tek çocuk çıkabilir.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.playtime.q': "Yapbozla oynayabilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime.a': "Evet, masada. Sonra onu toplarsın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime': "Güvenli oyun: bak, say, kontrol et", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4224,7 +4224,7 @@ const t: CultureTranslation = {
     'w.diepvries': "dondurucu", // nieuw, nalezen // nagelezen AI 28 nov
     'w.uitpakken': "paketten çıkarmak", // nieuw, nalezen // nagelezen AI 28 nov
     'w.schapkaartje': "raf etiketi (raftaki fiyat kartı)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.facing.1': "Önce soğutma rafı, sonra geri kalanı.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.facing.1': "Önce soğutma rafını, sonra geri kalanı yap.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.facing.2': "Her şeyi düzgünce öne çek.", // nieuw, nalezen // nagelezen AI 28 nov
     's.facing.3': "Bugünkü ürünlerin fiyatını düşür.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.facing.q': "Soğutma rafıyla işin bitti mi?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4857,7 +4857,7 @@ const t: CultureTranslation = {
     'w.signaalgever': "işaretçi (vinç operatörüne el işaretleri veren kişi)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.hijsen': "kaldırmak (bir yükü vinçle)", // nieuw, nalezen // nagelezen AI 28 nov
     's.permitwork.1': "İş güvenliği izni olmadan başlamayız.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.permitwork.2': "Önce gaz ölçümü, ancak ondan sonra kapalı alana giriş.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.permitwork.2': "Önce gaz ölçümü yapıyoruz. Ancak ondan sonra kapalı alana giriyoruz.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.permitwork.3': "İşaretçiye bak: kaldır, indir, dur.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.q': "Tankın yanında dışarıda kim kalıyor?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a': "Ben. Giriş gözcüsü benim.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5424,7 +5424,7 @@ const t: CultureTranslation = {
     's.checkfirst.2': "Emin değilim. Bunun sözünü veremem.", // nieuw, nalezen
     's.checkfirst.3': "Biraz bekler misiniz? Hemen geri geliyorum.", // nieuw, nalezen
     'c.checkfirst.q': "Bugün içinde hazır olabilir mi?", // nieuw, nalezen
-    'c.checkfirst.a': "Emin değilim. Amirime bir sorayım.", // nieuw, nalezen
+    'c.checkfirst.a': "Emin değilim. Patronuma bir sorayım.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.checkfirst': "Emin olmadığın şeyin sözünü verme", // nieuw, nalezen
     'c.checkfirst.b': "Bir müşteri soruyor: “Bugün hazır olur mu?” ya da “İndirim alabilir miyim?” Emin değil misin? O zaman evet deme. Şunu söyle: “Een momentje, ik vraag het na.” Amirine sor ve cevapla geri gel. Daha uzun mu sürüyor? Yine de geri gel ve hâlâ sorduğunu söyle. Yanlış bir söz, kısa bir beklemeden daha çok sorun çıkarır.", // nieuw, nalezen
     'c.checkfirst.p': "Sorup öğreneyim. Hemen geri geliyorum.", // nieuw, nalezen
@@ -5442,9 +5442,9 @@ const t: CultureTranslation = {
     'w.weglopen': "uzaklaşmak, çekip gitmek", // nieuw, nalezen
     's.complaint.1': "Bunu duyduğuma üzüldüm.", // nieuw, nalezen
     's.complaint.2': "Memnun olmadığınızı anlıyorum.", // nieuw, nalezen
-    's.complaint.3': "Şikâyetinizi amirime ileteceğim.", // nieuw, nalezen
+    's.complaint.3': "Şikâyetinizi patronuma ileteceğim.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.complaint.q': "Bu zaten ikinci kez ters gitti!", // nieuw, nalezen
-    'c.complaint.a': "Bunu duyduğuma üzüldüm. Amirimi çağırıyorum.", // nieuw, nalezen
+    'c.complaint.a': "Bunu duyduğuma üzüldüm. Patronumu çağırıyorum.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.complaint': "Şikâyet sana karşı değil", // nieuw, nalezen
     'c.complaint.b': "Kızgın bir müşteri sana değil, soruna kızgındır. Sakin kal, dinle ve sözünü bitirmesine izin ver. Şunu söyle: “Wat vervelend voor u.” Sorunu kendin çözmek zorunda değilsin: amirine ilet. Bir müşteri sana küfür ediyor ya da seni tehdit ediyor mu? O zaman uzaklaşabilir ve yardım çağırabilirsin. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.complaint.p': "Amirimi çağırıyorum.", // nieuw, nalezen
@@ -5852,7 +5852,7 @@ const t: CultureTranslation = {
     's.solar.2': "Filtre kirli. Yenisini takıyorum.", // nieuw, nalezen
     's.solar.3': "Bu güneş paneli gölgede.", // nieuw, nalezen
     'c.solar.q': "İnvertörde neden kırmızı ışık yanıyor?", // nieuw, nalezen
-    'c.solar.a': "Bir arıza var. Amirimi arıyorum.", // nieuw, nalezen
+    'c.solar.a': "Bir arıza var. Patronumu arıyorum.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.solar': "Güneş panelleri hep elektrik üretir", // nieuw, nalezen
     'c.solar.b': "Bir güneş paneli ışık olur olmaz elektrik üretir, kapalı bir günde de, invertör kapalıyken de. Yani paneller ile invertör arasındaki kablolarda elektrik olabilir. İnvertörü açma ve kablolarını çekme: bu, eğitimli bir tesisatçının işidir. Bir havalandırma ünitesinin filtresini temizlemek ya da değiştirmek daha basittir: önce üniteyi kapat ve çok toz varsa toz maskesi tak. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.solar.p': "Önce havalandırma ünitesini kapatıyorum.", // nieuw, nalezen
@@ -5872,7 +5872,7 @@ const t: CultureTranslation = {
     's.roof.2': "Rüzgâr çok sert. Bugün çatıya çıkmıyoruz.", // nieuw, nalezen
     's.roof.3': "Kiremitlerin üstünde yürüme. Kırılabilirler.", // nieuw, nalezen
     'c.roof.q': "Çatıya tek başıma çıkabilir miyim? Sadece beş dakika sürer.", // nieuw, nalezen
-    'c.roof.a': "Hayır, asla tek başına. Önce de emniyet kemerini tak.", // nieuw, nalezen
+    'c.roof.a': "Hayır, çatıya asla tek başına çıkmazsın. Önce de emniyet kemerini tak.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.roof': "Çatıda: kemer takılı, asla tek başına", // nieuw, nalezen
     'c.roof.b': "Çatıdan düşmek seni öldürebilir. Çıkmadan önce emniyet kemerini kontrol et ve onu bütün zaman boyunca bir ankraj noktasına ya da güvenlik halatına takılı tut. Merdiveni sağlam zemine koy, üstten bağla ve çatının kenarından yukarı taşmasını sağla. Çatıda asla tek başına çalışma. Rüzgâr, yağmur ve don çatıyı tehlikeli yapar: sert rüzgârda ya da kaygan bir çatıda aşağıda kalırsın. Ne zaman güvenli olduğuna amirin karar verir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
     'c.roof.p': "Rüzgâr çok sert. Yukarı çıkmıyorum.", // nieuw, nalezen

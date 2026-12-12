@@ -756,11 +756,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': 'Просто спробуй, це легко.',
     'c.notyet.a': 'Можеш спершу показати, як?',
     'c.things.q': 'Куди поставити коробку?',
-    'c.things.a': 'На піддон.',
-    'c.directions.q': 'Ліворуч чи праворуч?',
-    'c.directions.a': 'Праворуч, біля стелажа.',
+    'c.things.a': 'Коробку треба поставити на піддон.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.q': 'Це ліворуч чи праворуч?', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.a': 'Це праворуч, біля стелажа.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shift.q': 'Коли починається твоя зміна?',
-    'c.shift.a': 'Завтра о сьомій.',
+    'c.shift.a': 'Моя зміна починається завтра о сьомій.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sick.q': { m: 'Ти хворий?', f: 'Ти хвора?', x: 'Ти погано почуваєшся?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     'c.sick.a': 'Так, сьогодні я залишаюся вдома.',
     // Emergency phrases (phrasebook only)
@@ -778,7 +778,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "Цього товару немає. Комірка порожня.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "Наліпка має бути на коробці.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "Яка це локація?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "Ряд три, комірка дванадцять.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.picking.a': "Це ряд три, комірка дванадцять.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.loading': "Завантаження і розвантаження", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "вантажівка", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "водій", // nieuw, nalezen // nagelezen AI 28 nov
@@ -901,7 +901,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "Можна мені сьогодні піти на годину раніше?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': { m: "Я відпрацював шість днів поспіль.", f: "Я відпрацювала шість днів поспіль.", x: "У мене вже шість робочих днів поспіль." }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "Коли в тебе обідня перерва?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "О дванадцятій, пів години.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaks.a': "Моя обідня перерва о дванадцятій. Я маю пів години.", // nieuw, nalezen (taalregels 12 dec 2026)
     // eight new lessons (26 November 2026).
     'l.firstweeks': "Твої перші тижні", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "ознайомча екскурсія (хтось показує тобі будівлю)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -948,7 +948,7 @@ const lang: HelpLanguageSource = {
     's.haveandbe.2': "Я не начальник.", // nieuw, nalezen
     's.haveandbe.3': "Я тут недавно. У мене ще немає buddy.", // nieuw, nalezen
     'c.haveandbe.q': "Маєш хвилинку?", // nieuw, nalezen
-    'c.haveandbe.a': "Ні, вибач. Не зараз.", // nieuw, nalezen
+    'c.haveandbe.a': "Ні, вибач. Зараз я не маю часу.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.onetofour': "Від одного до чотирьох", // nieuw, nalezen
     'w.een': "один (1)", // nieuw, nalezen
     'w.twee': "два (2)", // nieuw, nalezen
@@ -978,7 +978,7 @@ const lang: HelpLanguageSource = {
     's.fivetoeight.2': "Шість і два буде вісім.", // nieuw, nalezen
     's.fivetoeight.3': "Ще пʼять разів.", // nieuw, nalezen
     'c.fivetoeight.q': "Скільки колег сьогодні на роботі?", // nieuw, nalezen
-    'c.fivetoeight.a': "Вісім: сім колег і я.", // nieuw, nalezen
+    'c.fivetoeight.a': "Нас восьмеро: сім колег і я.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.ninetotwelve': "Від девʼяти до дванадцяти", // nieuw, nalezen
     'w.negen': "девʼять (9)", // nieuw, nalezen
     'w.tien': "десять (10)", // nieuw, nalezen
@@ -988,7 +988,7 @@ const lang: HelpLanguageSource = {
     's.ninetotwelve.2': "Одинадцять чи дванадцять? Ще раз, будь ласка.", // nieuw, nalezen
     's.ninetotwelve.3': "Нас десятеро.", // nieuw, nalezen
     'c.ninetotwelve.q': "Ти починаєш о десятій?", // nieuw, nalezen
-    'c.ninetotwelve.a': "Ні, о девʼятій.", // nieuw, nalezen
+    'c.ninetotwelve.a': "Ні, я починаю о девʼятій.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.fourteen': "Від чотирнадцяти до вісімнадцяти", // nieuw, nalezen
     'w.veertien': "чотирнадцять (14)", // nieuw, nalezen
     'w.vijftien': "пʼятнадцять (15)", // nieuw, nalezen

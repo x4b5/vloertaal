@@ -56,7 +56,7 @@ const t: CultureTranslation = {
     's.vowels.2': "Widzę dym przy maszynie.", // nieuw, nalezen
     's.vowels.3': "Masz dla mnie długopis?", // nieuw, nalezen
     'c.vowels.q': "Co dziś jemy?", // nieuw, nalezen
-    'c.vowels.a': "Rybę z marchewką i ziemniakami.", // nieuw, nalezen
+    'c.vowels.a': "Jemy rybę z marchewką i ziemniakami.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.vowels.a.why': "Pytanie, co jest na obiad: danie w kilku słowach.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Otwórz usta, trochę mniej niż przy „aa”. Język cofnij do tyłu. Mów krótko.', // nieuw, nalezen // nagelezen AI 28 nov

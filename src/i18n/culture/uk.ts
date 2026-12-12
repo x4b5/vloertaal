@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': { m: 'Я закінчив це завдання.', f: 'Я закінчила це завдання.', x: 'Це завдання виконано.' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     's.task.3': 'Можете показати це ще раз?',
     'd.task.q': { m: 'Ти закінчив?', f: 'Ти закінчила?', x: 'Готово?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
-    'd.task.a': 'Майже. Ще п’ять хвилин.',
+    'd.task.a': 'Майже. Мені потрібно ще п’ять хвилин.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'Коротко і ясно', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'короткий, коротко', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'зрозумілий, ясний', // nieuw, nalezen // nagelezen AI 28 nov
@@ -257,7 +257,7 @@ const t: CultureTranslation = {
     'w.bedoelen': "мати на увазі", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "отже, тобто (щоб перевірити почуте)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "розпитувати далі (поки не стане зрозуміло)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Тобто спершу порахувати коробки, а потім пакувати?", // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': "Тобто спершу я маю порахувати коробки, а потім пакувати?", // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': "Що ти маєш на увазі під цим словом?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Вибач, договорюй.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Завтра ти починаєш уже о четвертій.", // nieuw, nalezen // nagelezen AI 28 nov

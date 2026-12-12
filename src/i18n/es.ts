@@ -756,11 +756,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': 'Pruébalo, es fácil.',
     'c.notyet.a': '¿Me puedes enseñar primero cómo se hace?',
     'c.things.q': '¿Adónde va la caja?',
-    'c.things.a': 'En el palé.',
-    'c.directions.q': '¿A la izquierda o a la derecha?',
-    'c.directions.a': 'A la derecha, junto a la estantería.',
+    'c.things.a': 'La caja va en el palé.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.q': '¿Es a la izquierda o a la derecha?', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.a': 'Es a la derecha, junto a la estantería.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shift.q': '¿Cuándo empieza tu turno?',
-    'c.shift.a': 'Mañana a las siete.',
+    'c.shift.a': 'Mi turno empieza mañana a las siete.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sick.q': { m: '¿Estás enfermo?', f: '¿Estás enferma?', x: '¿Te encuentras mal?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     'c.sick.a': 'Sí, hoy me quedo en casa.',
     // Emergency phrases (phrasebook only)
@@ -778,7 +778,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "Falta este artículo. El hueco está vacío.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "La pegatina tiene que ir en la caja.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "¿Qué ubicación es?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "Pasillo tres, hueco doce.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.picking.a': "Es el pasillo tres, hueco doce.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.loading': "Cargar y descargar", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "el camión", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "el conductor", // nieuw, nalezen // nagelezen AI 28 nov
@@ -901,7 +901,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "¿Me puedo ir hoy una hora antes?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "He trabajado seis días seguidos.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "¿Cuándo es tu pausa para comer?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "A las doce, media hora.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaks.a': "Mi pausa para comer es a las doce. Tengo media hora.", // nieuw, nalezen (taalregels 12 dec 2026)
     // eight new lessons (26 November 2026).
     'l.firstweeks': "Tus primeras semanas", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "la visita guiada (alguien te enseña el edificio)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -948,7 +948,7 @@ const lang: HelpLanguageSource = {
     's.haveandbe.2': "No soy el jefe.", // nieuw, nalezen
     's.haveandbe.3': "Acabo de empezar. Todavía no tengo buddy.", // nieuw, nalezen
     'c.haveandbe.q': "¿Tienes un momento?", // nieuw, nalezen
-    'c.haveandbe.a': "No, lo siento. Ahora no.", // nieuw, nalezen
+    'c.haveandbe.a': "No, lo siento. Ahora no tengo tiempo.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.onetofour': "Del uno al cuatro", // nieuw, nalezen
     'w.een': "uno (1)", // nieuw, nalezen
     'w.twee': "dos (2)", // nieuw, nalezen
@@ -978,7 +978,7 @@ const lang: HelpLanguageSource = {
     's.fivetoeight.2': "Seis y dos son ocho.", // nieuw, nalezen
     's.fivetoeight.3': "Cinco veces más.", // nieuw, nalezen
     'c.fivetoeight.q': "¿Cuántos compañeros hay hoy?", // nieuw, nalezen
-    'c.fivetoeight.a': "Ocho: siete compañeros y yo.", // nieuw, nalezen
+    'c.fivetoeight.a': "Somos ocho: siete compañeros y yo.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.ninetotwelve': "Del nueve al doce", // nieuw, nalezen
     'w.negen': "nueve (9)", // nieuw, nalezen
     'w.tien': "diez (10)", // nieuw, nalezen
@@ -988,7 +988,7 @@ const lang: HelpLanguageSource = {
     's.ninetotwelve.2': "¿Once o doce? Otra vez, por favor.", // nieuw, nalezen
     's.ninetotwelve.3': "Somos diez.", // nieuw, nalezen
     'c.ninetotwelve.q': "¿Empiezas a las diez?", // nieuw, nalezen
-    'c.ninetotwelve.a': "No, a las nueve.", // nieuw, nalezen
+    'c.ninetotwelve.a': "No, empiezo a las nueve.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.fourteen': "Del catorce al dieciocho", // nieuw, nalezen
     'w.veertien': "catorce (14)", // nieuw, nalezen
     'w.vijftien': "quince (15)", // nieuw, nalezen

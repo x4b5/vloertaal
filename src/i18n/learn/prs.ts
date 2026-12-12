@@ -337,7 +337,7 @@ const t: CultureTranslation = {
     'c.dentist.a.why': "دربارهٔ آخرین مراجعه پرسیده شد: چه وقت، و یک معاینه می‌خواهید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
     's.handover.1.past': "جای کار خود را جمع و جور کرده‌ام.", // nieuw, nalezen
-    's.handover.3.past': "به سرپرست گفته‌ام که کارم تمام است.", // nieuw, nalezen
+    's.handover.3.past': "به آمر گفته‌ام که کارم تمام است.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.checklist.1.past': "همه چیز را در چک‌لست نشانی کرده‌ام.", // nieuw, nalezen
     's.workorder.3.past': "سامان را آماده گذاشته‌ام.", // nieuw, nalezen
     's.parcel.1.past': "هر بسته را سکن کرده‌ام.", // nieuw, nalezen

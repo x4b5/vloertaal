@@ -56,7 +56,7 @@ const t: CultureTranslation = {
     's.vowels.2': "أرى دخاناً قرب الآلة.", // nieuw, nalezen
     's.vowels.3': { m: "هل عندكَ قلم لي؟", f: "هل عندكِ قلم لي؟", x: "هل يوجد قلم لي؟" }, // nieuw, nalezen
     'c.vowels.q': "ماذا سنأكل اليوم؟", // nieuw, nalezen
-    'c.vowels.a': "سمك مع جزر وبطاطا.", // nieuw, nalezen
+    'c.vowels.a': "سنأكل سمكاً مع جزر وبطاطا.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.vowels.a.why': "السؤال عن طعام الغداء: الطبق، بكلمات قليلة.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'الفم مفتوح، أقلّ قليلًا من «aa». اللسان إلى الخلف. الصوت قصير.', // nieuw, nalezen // nagelezen AI 28 nov

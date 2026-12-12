@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'Приключих с тази задача.',
     's.task.3': 'Може ли да ми го покажете още веднъж?',
     'd.task.q': 'Приключи ли?',
-    'd.task.a': 'Почти. Още пет минути.',
+    'd.task.a': 'Почти. Трябват ми още пет минути.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'Кратко и ясно', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'кратък, кратко', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'ясен, ясно', // nieuw, nalezen // nagelezen AI 28 nov
@@ -257,7 +257,7 @@ const t: CultureTranslation = {
     'w.bedoelen': "имам предвид", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "значи (за да провериш какво чуваш)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "питам още (докато стане ясно)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Значи първо броя кашоните, и после опаковам?", // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': "Значи първо трябва да преброя кашоните и после да опаковам?", // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': "Какво имаш предвид с тази дума?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Извинявай, довърши, моля.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Утре започваш още в четири.", // nieuw, nalezen // nagelezen AI 28 nov

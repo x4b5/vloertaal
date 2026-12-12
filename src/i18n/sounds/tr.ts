@@ -56,7 +56,7 @@ const t: CultureTranslation = {
     's.vowels.2': "Makinenin yanında duman görüyorum.", // nieuw, nalezen
     's.vowels.3': "Bana verecek bir kalemin var mı?", // nieuw, nalezen
     'c.vowels.q': "Bugün ne yiyoruz?", // nieuw, nalezen
-    'c.vowels.a': "Havuçlu ve patatesli balık.", // nieuw, nalezen
+    'c.vowels.a': "Havuçlu ve patatesli balık yiyoruz.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.vowels.a.why': "Öğle yemeğinde ne olduğu soruluyor: yemek, birkaç kelimeyle.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Ağzını aç, “aa” sesinden biraz daha az. Dilin geriye gider. Kısa söyle.', // nieuw, nalezen // nagelezen AI 28 nov

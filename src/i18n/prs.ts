@@ -753,11 +753,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': 'امتحانش کنید، آسان است.',
     'c.notyet.a': 'می‌توانید اول برایم نشان بدهید که چطور انجام می‌شود؟', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.things.q': 'این قطی کجا برود؟',
-    'c.things.a': 'بالای پالت.',
-    'c.directions.q': 'چپ یا راست؟',
-    'c.directions.a': 'راست، پهلوی رف.',
+    'c.things.a': 'این قطی باید بالای پالت برود.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.q': 'چپ است یا راست؟', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.a': 'راست است، پهلوی رف.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shift.q': 'نوبت کاری تو چه وقت شروع می‌شود؟',
-    'c.shift.a': 'فردا ساعت هفت.',
+    'c.shift.a': 'نوبت کاری من فردا ساعت هفت شروع می‌شود.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sick.q': 'مریض هستی؟',
     'c.sick.a': 'بلی، امروز خانه می‌مانم.',
     // Emergency phrases (phrasebook only)
@@ -775,7 +775,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "این جنس نیست. خانهٔ رف خالی است.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "ستیکر باید سر قطی باشد.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "کدام موقعیت است؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "راهروی سه، خانهٔ دوازده.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.picking.a': "راهروی سه، خانهٔ دوازده است.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.loading': "بار کردن و خالی کردن بار", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "لاری (موتر باربری کلان)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "دریور", // nieuw, nalezen // nagelezen AI 28 nov
@@ -898,7 +898,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "امروز یک ساعت زودتر رفته می‌توانم؟", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "شش روز پشت سر هم کار کرده‌ام.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "وقت نان چاشت شما چه وقت است؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "ساعت دوازده، نیم ساعت.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaks.a': "وقت نان چاشت من ساعت دوازده است. نیم ساعت وقت دارم.", // nieuw, nalezen (taalregels 12 dec 2026)
     // eight new lessons (26 November 2026).
     'l.firstweeks': "هفته‌های اول شما", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "گشت معرفی (کسی ساختمان را به شما نشان می‌دهد)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -945,7 +945,7 @@ const lang: HelpLanguageSource = {
     's.haveandbe.2': "من آمر نیستم.", // nieuw, nalezen
     's.haveandbe.3': "من تازه شروع کرده‌ام. هنوز buddy ندارم.", // nieuw, nalezen
     'c.haveandbe.q': "یک لحظه وقت دارید؟", // nieuw, nalezen
-    'c.haveandbe.a': "نی، ببخشید. حالا نی.", // nieuw, nalezen
+    'c.haveandbe.a': "نی، ببخشید. حالا وقت ندارم.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.onetofour': "یک تا چهار", // nieuw, nalezen
     'w.een': "یک (1)", // nieuw, nalezen
     'w.twee': "دو (2)", // nieuw, nalezen
@@ -975,7 +975,7 @@ const lang: HelpLanguageSource = {
     's.fivetoeight.2': "شش و دو می‌شود هشت.", // nieuw, nalezen
     's.fivetoeight.3': "پنج بار دیگر.", // nieuw, nalezen
     'c.fivetoeight.q': "امروز چند همکار هستند؟", // nieuw, nalezen
-    'c.fivetoeight.a': "هشت نفر: هفت همکار و من.", // nieuw, nalezen
+    'c.fivetoeight.a': "ما هشت نفر هستیم: هفت همکار و من.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.ninetotwelve': "نه تا دوازده", // nieuw, nalezen
     'w.negen': "نه (9)", // nieuw, nalezen
     'w.tien': "ده (10)", // nieuw, nalezen
@@ -985,7 +985,7 @@ const lang: HelpLanguageSource = {
     's.ninetotwelve.2': "یازده یا دوازده؟ لطفاً یک بار دیگر.", // nieuw, nalezen
     's.ninetotwelve.3': "ما ده نفر هستیم.", // nieuw, nalezen
     'c.ninetotwelve.q': "ساعت ده شروع می‌کنید؟", // nieuw, nalezen
-    'c.ninetotwelve.a': "نی، ساعت نه.", // nieuw, nalezen
+    'c.ninetotwelve.a': "نی، ساعت نه شروع می‌کنم.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.fourteen': "چهارده تا هژده", // nieuw, nalezen
     'w.veertien': "چهارده (14)", // nieuw, nalezen
     'w.vijftien': "پانزده (15)", // nieuw, nalezen

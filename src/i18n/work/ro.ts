@@ -16,7 +16,7 @@ const t: CultureTranslation = {
     's.cv.2': 'Am experiență în construcții.',
     's.cv.3': 'Vorbesc trei limbi.',
     'c.cv.q': 'Ai o referință?',
-    'c.cv.a': 'Da, fostul meu șef.',
+    'c.cv.a': 'Da, fostul meu șef e referința mea.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.interview': 'Interviul de angajare',
     'w.sollicitatiegesprek': 'interviul de angajare',
     'w.begroeten': 'a saluta',
@@ -65,7 +65,7 @@ const t: CultureTranslation = {
     's.agency.2': 'Mi se va prelungi misiunea?',
     's.agency.3': 'Când se termină misiunea mea?',
     'c.agency.q': 'Ți-ai transmis orele?',
-    'c.agency.a': 'Da, ieri, în aplicație.',
+    'c.agency.a': 'Da, le-am transmis ieri în aplicație.', // nieuw, nalezen (taalregels 12 dec 2026)
     'u.papers': 'Locuința și actele',
     'l.bsn': 'BSN-ul și actele tale',
     'w.bsn': 'numărul de identificare (numărul de serviciu cetățean)',
@@ -127,7 +127,7 @@ const t: CultureTranslation = {
     's.phone.1': 'Telefonul meu e în dulăpior.',
     's.phone.2': 'Îmi închid telefonul.',
     's.phone.3': 'Am voie să fac o poză aici?',
-    'c.phone.q': 'Fără telefon lângă utilaj, bine?',
+    'c.phone.q': 'Nu folosi telefonul lângă utilaj, bine?', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.phone.a': 'Bine, trimit mesaje în pauză.',
     'l.smoking': 'Fumatul',
     'w.roken': 'a fuma',
@@ -251,7 +251,7 @@ const t: CultureTranslation = {
     's.leave.2': { m: 'Sunt liber de sărbătoarea legală?', f: 'Sunt liberă de sărbătoarea legală?', x: 'Am liber de sărbătoarea legală?' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     's.leave.3': 'Am o urgență acasă.',
     'c.leave.q': 'Când vrei să pleci în concediu?',
-    'c.leave.a': 'În iulie, trei săptămâni.',
+    'c.leave.a': 'Vreau să plec în concediu trei săptămâni în iulie.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.illness': { m: 'Bolnav acasă', f: 'Bolnavă acasă', x: 'Acasă din cauza bolii' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     'w.ziekmelden': { m: 'a anunța că ești bolnav', f: 'a anunța că ești bolnavă', x: 'a anunța că te-ai îmbolnăvit' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     'w.betermelden': 'a anunța că te-ai făcut bine',
@@ -401,7 +401,7 @@ const t: CultureTranslation = {
     's.bike.2': 'Aprinde-ți lumina!',
     's.bike.3': 'Încuie-ți bicicleta.',
     'c.bike.q': 'Cum ajungi la muncă?',
-    'c.bike.a': 'Cu bicicleta, douăzeci de minute.',
+    'c.bike.a': 'Vin cu bicicleta. Fac douăzeci de minute.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.transit': 'Transport public și costuri de drum',
     'w.bus': 'autobuzul',
     'w.trein': 'trenul',
@@ -451,7 +451,7 @@ const t: CultureTranslation = {
     's.tools.2': 'Scara e sprijinită de schelă.',
     's.tools.3': 'Betonul e încă ud.',
     'c.tools.q': 'Unde e bormașina?',
-    'c.tools.a': 'În dubă, în spate.',
+    'c.tools.a': 'Bormașina e în dubă, în spate.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.site': 'Siguranța pe șantier',
     'w.valbeveiliging': 'protecția împotriva căderii (hamul)',
     'w.last': 'încărcătura',
@@ -551,7 +551,7 @@ const t: CultureTranslation = {
     's.cleaning.2': 'Dau cu aspiratorul pe hol.',
     's.cleaning.3': 'Golește coșul de gunoi.',
     'c.cleaning.q': 'Ai terminat cu toaletele?',
-    'c.cleaning.a': 'Aproape, mai sunt două.',
+    'c.cleaning.a': 'Aproape. Mai am de făcut două.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.cleansafe': 'Curățenie în siguranță',
     'w.glad': 'alunecos',
     'w.bordje': 'semnul (panoul)',
@@ -950,7 +950,7 @@ const t: CultureTranslation = {
     's.understood.1': 'Puteți să-mi scrieți asta?',
     's.understood.2': 'Puteți să-mi arătați?',
     's.understood.3': 'Există o instrucțiune cu imagini?',
-    'c.understood.q': 'Întâi faci ordine, apoi împachetezi.',
+    'c.understood.q': 'Întâi trebuie să faci ordine și apoi să împachetezi.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.understood.a': 'Deci trebuie să fac ordine întâi?',
     'l.keeplearning': 'Învață mai departe',
     'w.bibliotheek': 'biblioteca (publică)',
@@ -1077,7 +1077,7 @@ const t: CultureTranslation = {
     's.hours.2': 'Azi lucrez opt ore.',
     's.hours.3': 'Pauza durează o jumătate de oră.',
     'c.hours.q': 'La ce oră termini?',
-    'c.hours.a': 'La patru și un sfert.',
+    'c.hours.a': 'Termin la patru și un sfert.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.measures': 'Bani și măsuri',
     'w.euro': 'euro',
     'w.cent': 'centul',
@@ -1089,7 +1089,7 @@ const t: CultureTranslation = {
     's.measures.2': 'Cutia asta cântărește zece kilograme.',
     's.measures.3': 'Am numărat patruzeci de cutii.',
     'c.measures.q': 'Cât de lungă e scândura aia?',
-    'c.measures.a': 'Exact doi metri.',
+    'c.measures.a': 'Scândura are exact doi metri lungime.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shelves': 'Cele vechi în față',
     'c.shelves.b': 'Când umpli rafturile, uită-te la data de pe produse. Pune produsele cu data cea mai apropiată în față, iar pe cele noi în spate. Clienții iau din față, așa că produsele vechi se vând primele. Un produs a expirat sau e deteriorat? Ia-l de pe raft și întreabă ce să faci cu el. Ține culoarele libere de cutii și cărucioare. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.',
     'c.shelves.p': 'Ce fac cu produsele expirate?',
@@ -1142,7 +1142,7 @@ const t: CultureTranslation = {
     's.aihelp.2': 'Este corect răspunsul acesta?',
     's.aihelp.3': 'Vă puteți uita puțin împreună cu mine?',
     'c.aihelp.q': { m: 'Ai scris asta singur?', f: 'Ai scris asta singură?', x: 'Ai scris asta tu?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
-    'c.aihelp.a': 'Da, cu ajutorul AI.',
+    'c.aihelp.a': 'Da, am scris-o cu ajutorul AI.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.aiprivate': 'Ce nu împărtășești',
     'w.persoonlijk': 'personal',
     'w.gegevens': 'datele (nume, adresă, număr)',
@@ -1224,7 +1224,7 @@ const t: CultureTranslation = {
     's.harvest.2': "În ce rând încep?", // nagelezen (2e lezing)
     's.harvest.3': "Lada e plină.", // nagelezen (2e lezing)
     'c.harvest.q': "Câte rânduri ai făcut?", // nagelezen (2e lezing)
-    'c.harvest.a': "Patru. Mai am două.", // nagelezen (2e lezing)
+    'c.harvest.a': "Am făcut patru rânduri. Mai am de făcut două.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.greensafe': "În siguranță în seră", // nagelezen (2e lezing)
     'w.spuitmiddelen': "pesticidele (substanțe chimice pentru plante)", // nagelezen (2e lezing)
     'w.bespoten': "stropit (cu pesticide)", // nagelezen (2e lezing)
@@ -1856,7 +1856,7 @@ const t: CultureTranslation = {
     's.siteday.2': "Șeful de șantier e în baracă.", // nieuw, nalezen // nagelezen AI 28 nov
     's.siteday.3': "Atenție, aici te poți împiedica.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.siteday.q': "Unde trebuie dus lemnul ăsta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.siteday.a': "În containerul de la intrare.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.siteday.a': "Lemnul ăsta trebuie dus în containerul de la intrare.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.siteday': "Un șantier ordonat e un șantier sigur", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.b': "Pe șantier, curățenia face parte din muncă, pentru toți. Scândurile lăsate pe jos, cablurile și deșeurile îi fac pe oameni să se împiedice și să cadă. Așa că strânge la locul tău în timpul zilei, nu doar la sfârșit. Deșeurile se sortează: lemnul, piatra și metalul merg adesea în containere diferite. Nu știi sigur în care? Întreabă. Vezi un cui care iese în afară sau o gaură fără capac? Rezolvă dacă poți face asta în siguranță, sau spune-i șefului de șantier (de uitvoerder). Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.p': "Strâng eu asta. Așa nu se împiedică nimeni.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2300,7 +2300,7 @@ const t: CultureTranslation = {
     's.tiletools.2': "Tai placa cu mașina de tăiat plăci.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiletools.3': "Măsoară întâi cu metrul pliant.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiletools.q': "Unde e mixerul?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiletools.a': "La găleată, lângă ușă.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.tiletools.a': "Mixerul e la găleată, lângă ușă.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.tiletools': "Curăță sculele înainte să se întărească adezivul", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.b': "Adezivul pentru plăci și tencuiala se întăresc repede, și pe scule. Așa că spală imediat gletiera zimțată, mistria și mixerul într-o găleată cu apă, și înainte de pauză. Adezivul întărit nu mai iese, iar o gletieră zimțată cu adeziv întărit face dungi proaste. Nu turna apa murdară în chiuvetă sau în scurgere: se înfundă. Întreabă unde se poate arunca apa. Mixerul: ține-l cu ambele mâini și pornește-l încet. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.p': "Curăț repede gletiera zimțată.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2320,7 +2320,7 @@ const t: CultureTranslation = {
     's.tiling.2': "Pune o cruciuliță între plăci.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiling.3': "Trasează întâi linia de mijloc cu creionul.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiling.q': "De unde încep cu plăcile?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiling.a': "Din mijloc, de pe linia de mijloc.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.tiling.a': "Începi din mijloc, de pe linia de mijloc.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.tiling': "Începe de la linia de mijloc, cu puțin adeziv", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.b': "La plăci nu se începe dintr-un colț. Întâi trasezi linia de mijloc, cu un creion și cu nivela, și începi de acolo. Atunci plăcile tăiate de la cele două capete au aceeași mărime. Întinde doar atâta adeziv cât poți acoperi cu plăci în scurt timp. Adezivul care stă prea mult face o pieliță uscată, și atunci plăcile nu se lipesc bine. Pune o cruciuliță la fiecare încrucișare, ca toate rosturile să fie la fel. Verifică des cu nivela: o placă strâmbă e ușor de îndreptat acum, și greu mâine.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.p': "Nu întind prea mult adeziv deodată.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2383,7 +2383,7 @@ const t: CultureTranslation = {
     's.angles.2': "Măsoară unghiul cu echerul cu raportor.", // nieuw, nalezen // nagelezen AI 28 nov
     's.angles.3': "Țeava are forma unui cilindru.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.angles.q': "Câte grade are unghiul ăsta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.angles.a': "Patruzeci și cinci. Jumătate dintr-un unghi drept.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.angles.a': "Unghiul are patruzeci și cinci de grade. E jumătate dintr-un unghi drept.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.angles': "Verifică un colț mare cu 3, 4 și 5", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.b': "Pe șantier verifici des un unghi drept: un perete pe o podea, colțul unei camere. Un colț mic îl verifici cu un echer de tâmplărie sau cu un echer cu raportor. Pentru un colț mare există un truc vechi. Măsoară 3 metri pe o latură și 4 metri pe cealaltă latură, și fă un semn la amândouă. De la un semn la celălalt sunt exact 5 metri? Atunci unghiul are 90 de grade. Merge și mai mic: 30, 40 și 50 de centimetri.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.p': "Unghiul ăsta nu e drept.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2403,7 +2403,7 @@ const t: CultureTranslation = {
     's.size.2': "Volumul este lungimea înmulțită cu lățimea și cu înălțimea.", // nieuw, nalezen // nagelezen AI 28 nov
     's.size.3': "Zece milimetri fac un centimetru.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.size.q': "Câți metri pătrați are podeaua?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.size.a': "Patru pe cinci metri, deci douăzeci de metri pătrați.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.size.a': "Podeaua are patru pe cinci metri. Sunt douăzeci de metri pătrați.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.size': "Calculează ce îți trebuie, apoi pune puțin în plus", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.b': "Câte plăci, câtă vopsea, cât nisip? Calculezi cu suprafața sau cu volumul. Suprafața: lungimea înmulțită cu lățimea, în metri pătrați. Volumul: lungimea înmulțită cu lățimea și cu înălțimea, în metri cubi. Măsoară totul în aceeași unitate: totul în metri sau totul în centimetri. Notează măsurile, nu le ține în minte. Apoi adaugă puțin în plus, pentru bucățile tăiate și pentru greșeli. Nu știi sigur? Roagă un coleg să-ți verifice calculul.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.p': "Notez măsurile.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2423,7 +2423,7 @@ const t: CultureTranslation = {
     's.paint.2': "Acoperă marginea cu bandă de mascare.", // nieuw, nalezen // nagelezen AI 28 nov
     's.paint.3': "Pune puțină vopsea în găletușă.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.paint.q': "Ce pensulă iau?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.paint.a': "Pe cea lată pentru perete, pensula mică pentru colțuri.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.paint.a': "Ia pensula lată pentru perete și pensula mică pentru colțuri.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.paint': "Amestecă bine și vopsește de sus în jos", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.b': "Vopseaua care a stat o vreme e groasă pe fundul cutiei. Așa că amestec-o întâi bine, cu un băț de amestecat, până când culoarea e la fel peste tot. Nu vopsi din cutia mare: pune puțină vopsea în găletușă și închide din nou cutia. Așa vopseaua rămâne bună. Vopsește de sus în jos, ca picăturile să cadă pe vopsea udă și să le mai poți întinde cu pensula. Folosește pensula lată pentru perete și pensula mică pentru colțuri. La sfârșit, curăță imediat pensulele.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.p': "Întâi amestec bine vopseaua.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2443,7 +2443,7 @@ const t: CultureTranslation = {
     's.prep.2': "Șlefuiește lemnul până e neted.", // nieuw, nalezen // nagelezen AI 28 nov
     's.prep.3': "Mătură praful cu mătura mică.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.prep.q': "Pot să vopsesc deja?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.prep.a': "Nu, întâi șlefuiești și astupi gaura.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.prep.a': "Nu, întâi trebuie să șlefuiești și să astupi gaura.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.prep': "O vopsire bună începe înainte de vopsea", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.b': "Vopseaua nu se prinde bine pe murdărie, praf sau vopsea veche care se desprinde. Așa că întâi răzuiește vopseaua desprinsă cu răzuitoarea. Umple găurile cu chit și cu șpaclul, și lasă chitul să se usuce. Apoi șlefuiește până e neted. După șlefuire, mătură praful cu mătura mică, și de pe margini. La sfârșit, maschează ce trebuie să rămână curat, de exemplu ferestrele și prizele. Șlefuirea face praf fin: poartă o mască de praf și întreabă care. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.p': "Întâi șlefuim, apoi vopsim.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2463,7 +2463,7 @@ const t: CultureTranslation = {
     's.brick.2': "Netezește rostul cu rostuitorul.", // nieuw, nalezen // nagelezen AI 28 nov
     's.brick.3': "Curăță zidul cu peria de mână.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.brick.q': "Câte cărămizi mai ai?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.brick.a': "Încă un palet. Destul pentru azi.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.brick.a': "Mai am un palet. E destul pentru azi.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.brick': "Ține zidul curat în timp ce lucrezi", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.b': "Mortarul e ud când pui cărămizile și se întărește în câteva ore. Așa că lucrează curat. Ia imediat cu mistria mortarul care iese din rost. Netezește rosturile cu rostuitorul când mortarul e puțin tare, nu când e încă ud. Apoi perie zidul cu peria de mână. Mortarul întărit pe fața unei cărămizi se scoate foarte greu. La sfârșitul zilei, acoperă partea de sus a zidului, ca ploaia să nu spele mortarul.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.p': "Netezesc rosturile.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2503,7 +2503,7 @@ const t: CultureTranslation = {
     's.wood.2': "Dă la rindea marginea până e netedă.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wood.3': "Lovește dalta cu maiul.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wood.q': "Ce fierăstrău îmi trebuie?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wood.a': "Fierăstrăul cu spate, pentru bucata asta mică.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wood.a': "Îți trebuie fierăstrăul cu spate pentru bucata asta mică.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.wood': "Prea scurt nu se mai repară", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.b': "Lemnul tăiat prea scurt nu mai poate fi făcut lung. Așa că măsoară de două ori și trage linia înainte să tai. Taie lângă linie, pe partea bucății de care nu ai nevoie. Ține lemnul nemișcat: pe un banc de lucru sau cu o clemă, nu pe genunchi. Lasă fierăstrăul să lucreze, cu mișcări lungi și calme. Împinge dalta departe de corp și de cealaltă mână. Și ține dalta și rindeaua ascuțite: o sculă tocită alunecă mai ușor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.p': "O mai măsor o dată.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2563,7 +2563,7 @@ const t: CultureTranslation = {
     's.fix.2': "Strânge bolțul cu cheia imbus.", // nieuw, nalezen // nagelezen AI 28 nov
     's.fix.3': "Ia șurubelnița dreaptă, nu pe cea în cruce.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.fix.q': "Cum fixez raftul ăsta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.fix.a': "Cu două dibluri și două șuruburi.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.fix.a': "Îl fixezi cu două dibluri și două șuruburi.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.fix': "Strâns, dar nu prea strâns", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.b': "Un șurub sau un bolț trebuie să fie strâns, dar nu prea strâns. Dacă strângi prea tare, se strică filetul sau crapă lemnul. Rotește până nu se mai mișcă, apoi oprește-te. La bormașina cu acumulator, rotește întâi inelul cu numere la un număr mic. Un raft pe perete are nevoie de dibluri potrivite pentru perete: piatra are nevoie de alte dibluri decât un perete subțire din plăci. Adezivul are nevoie de timp: presează piesele una pe alta, ține-le cu o clemă și așteaptă până se usucă adezivul.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.p': "E bine fixat raftul?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2643,7 +2643,7 @@ const t: CultureTranslation = {
     's.upkeep.2': "Șterge uleiul cu o cârpă.", // nieuw, nalezen // nagelezen AI 28 nov
     's.upkeep.3': "Nu îndrepta niciodată pistolul de aer comprimat spre cineva.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.upkeep.q': "Când gresăm mașina?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.upkeep.a': "În fiecare luni, înainte de prima tură.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.upkeep.a': "Gresăm mașina în fiecare luni, înainte de prima tură.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.upkeep': "O mașină curată își arată problemele", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.b': "Întreținerea mică face des parte din muncă: șters, uns cu ulei și gresat. Fă asta doar când mașina e oprită și când ai învățat cum. O mașină curată e ușor de verificat: vezi imediat o scurgere sau o piesă slăbită. Uleiul pe jos e alunecos. Pune o tavă de scurgere sub locul unde curge, șterge podeaua și spune-i șefului de echipă. Aruncă cârpele cu ulei în coșul special. Nu îndrepta niciodată pistolul de aer comprimat spre o persoană și nu-ți curăța niciodată hainele sau pielea cu el. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.p': "Mașina pierde ulei.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2665,7 +2665,7 @@ const t: CultureTranslation = {
     's.wiring.2': "Fixează firele în clema de conexiune.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wiring.3': "Cablurile merg în canalul pentru cabluri.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wiring.q': "Care fir unde merge?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wiring.a': "Maro la maro, albastru la albastru.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wiring.a': "Maro merge la maro și albastru merge la albastru.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.wiring': "Culorile spun ce face un fir", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.b': "Într-o clădire, firele au culori fixe. Maro (uneori negru sau gri) aduce curentul. Albastru merge înapoi. Verde-galben e împământarea: îi protejează pe oameni și nu se folosește niciodată pentru altceva. Leagă aceeași culoare la aceeași culoare. Dezizolează doar cât intră în clemă: nu are voie să iasă cupru gol. Împinge firul înăuntru, apoi trage ușor de el ca să verifici că e fixat. Nu știi sigur care fir e care? Oprește-te și întreabă.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.p': "Ce culoare are împământarea?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2787,7 +2787,7 @@ const t: CultureTranslation = {
     's.handling.2': "Cârligul de ridicare e bine închis?", // nieuw, nalezen // nagelezen AI 28 nov
     's.handling.3': "Împinge căruciorul cu piese, nu-l trage.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.handling.q': "Am voie să stau sub palan?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.handling.a': "Nu, niciodată sub o sarcină suspendată.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.handling.a': "Nu, nu ai voie niciodată să stai sub o sarcină suspendată.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.handling': "Lasă palanul să facă munca grea", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.b': "Piesele grele se ridică cu un palan sau cu un dispozitiv de ridicare, nu cu spatele. Verifică cârligul înainte să ridici: clapeta de siguranță trebuie să se închidă. Ridică încet și ține mâinile și picioarele departe de sarcină. Nu sta și nu trece niciodată pe sub o sarcină suspendată. Folosește masa rotativă ca să întorci o piesă: atunci nu trebuie să-ți răsucești spatele. Împinge un cărucior sau un container cu role: vezi unde mergi, iar spatele tău muncește mai puțin. Folosește un palan doar când ai învățat cum. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.p': "Folosesc palanul.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2829,7 +2829,7 @@ const t: CultureTranslation = {
     's.sowing.2': "Pune butașul în pământul pentru ghivece.", // nieuw, nalezen // nagelezen AI 28 nov
     's.sowing.3': "Dă-le plantelor tinere puțină apă.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sowing.q': "Cât de adânc trebuie pusă sămânța?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.sowing.a': "O jumătate de centimetru. Nu mai adânc.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.sowing.a': "Sămânța trebuie pusă la o jumătate de centimetru, nu mai adânc.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sowing': "Plantele mici au nevoie de o mână blândă", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.b': "Plantele tinere sunt slabe. Ține un butaș sau un răsad de o frunză, nu de tulpină: o frunză crește la loc, o tulpină ruptă nu. Apasă pământul ușor, nu tare. Udă încet, cu un jet fin, ca să nu fie spălate semințele. Lucrează cu mâini curate și tăvi curate: plantele tinere se îmbolnăvesc ușor. Scrie data și felul plantei pe fiecare tavă, ca toată lumea să știe ce e în ea.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.p': "Îl țin de frunză.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -3012,7 +3012,7 @@ const t: CultureTranslation = {
     's.pruning.2': "Creanga asta e uscată. Tai-o cu fierăstrăul.", // nieuw, nalezen // nagelezen AI 28 nov
     's.pruning.3': "Pune crengile grămadă.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.q': "Ce crengi trebuie tăiate?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.pruning.a': "Doar crengile uscate.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.pruning.a': "Trebuie tăiate doar crengile uscate.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.pruning': "O tăietură curată se vindecă cel mai bine", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.b': "Taie cu o foarfecă ascuțită și curată. O tăietură curată se vindecă repede; o creangă ruptă se îmbolnăvește. Taie chiar deasupra unui mugure sau a unei crengi laterale și nu lăsa o bucată lungă. Întâi taie crengile uscate și rupte. Ține cealaltă mână departe de lame. Poartă mănuși: unele plante au spini sau îți înroșesc pielea. Curăță foarfeca după lucru.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.p': "Unde trebuie să tai?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3032,7 +3032,7 @@ const t: CultureTranslation = {
     's.hedge.2': "Tunde gardul viu frumos și drept.", // nieuw, nalezen // nagelezen AI 28 nov
     's.hedge.3': "Du resturile vegetale cu roaba.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.q': "Cât de înalt trebuie să rămână gardul viu?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.hedge.a': "Până la sfoară. Nu mai jos.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.hedge.a': "Gardul viu trebuie să rămână până la sfoară, nu mai jos.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.hedge': "Caută întâi cuiburi", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.b': "Primăvara și vara, păsările își fac cuiburi în gardurile vii și în tufișuri. Cuiburile pe care le folosesc păsările sunt protejate. Așa că uită-te în gardul viu înainte să tai. Vezi un cuib cu ouă sau cu pui? Nu tăia acolo și spune-i șefului. Ține mașina de tuns gardul viu cu ambele mâini. Stai bine pe pământ sau pe o scară bună, niciodată pe un scaun sau pe o găleată. Ține cablul în spatele tău.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.p': "Aici e un cuib.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3093,7 +3093,7 @@ const t: CultureTranslation = {
     's.planting.2': "Pune copacul drept, lângă tutore.", // nieuw, nalezen // nagelezen AI 28 nov
     's.planting.3': "Dă multă apă plantelor noi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.q': "Unde se pune planta asta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.planting.a': "În spatele stratului de flori, lângă zid.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.planting.a': "Planta asta se pune în spatele stratului de flori, lângă zid.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.planting': "Sub pământ: cabluri și conducte", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.b': "Sub iarbă și sub pavaj sunt des cabluri și conducte: pentru curent, gaz, apă și internet. Așa că sapă cu grijă. Vezi o bandă colorată sau o placă de plastic în pământ, sau dai de ceva tare? Oprește-te din săpat și spune-i șefului. Nu continua niciodată să sapi cu forța. Ridicați împreună un copac greu sau un balot de pământ mare, cu genunchii îndoiți. Dă apă unei plante noi chiar în aceeași zi. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.p': "Dau de ceva tare.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3174,7 +3174,7 @@ const t: CultureTranslation = {
     's.visitors.2': "Poftiți ecusonul de vizitator.", // nieuw, nalezen // nagelezen AI 28 nov
     's.visitors.3': "Vă conduc la lift.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.q': "Unde îmi pot lăsa haina?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.visitors.a': "La garderobă, lângă lift.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.visitors.a': "Vă puteți lăsa haina la garderobă, lângă lift.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.visitors': "Fiecare vizitator se înregistrează", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.b': "Fiecare vizitator își scrie numele pe listă sau se înregistrează pe ecran și primește un ecuson de vizitator. Așa știi cine e în clădire. Asta e important când e un incendiu: toată lumea trebuie să iasă, iar cineva verifică lista. La sfârșitul vizitei, vizitatorul dă ecusonul înapoi. Nu lăsa să intre după tine oameni pe care nu-i cunoști: întreabă-i politicos la cine au venit. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.p': "La cine ați venit?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3194,7 +3194,7 @@ const t: CultureTranslation = {
     's.mailroom.2': "Pune scrisorile în căsuța poștală potrivită.", // nieuw, nalezen // nagelezen AI 28 nov
     's.mailroom.3': "Coletul ăsta e deteriorat.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.q': "Pentru cine e coletul ăsta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.mailroom.a': "Pentru Financiar, la etajul doi.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.mailroom.a': "Coletul e pentru Financiar, la etajul doi.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.mailroom': "Poșta e privată", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.b': "Poșta și coletele sunt private. Nu deschide niciodată o scrisoare sau un colet pentru altcineva. Verifică numele și departamentul pe fiecare plic sau colet și pune-l în căsuța poștală potrivită. Când un curier aduce un colet, uită-te la el înainte să semnezi: e deteriorat? Notează asta. E un colet ciudat: miroase, curge din el sau nu are expeditor? Nu-l deschide și spune-i șefului. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.p': "Cutia e udă și ruptă.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3417,7 +3417,7 @@ const t: CultureTranslation = {
     's.firstaid.2': "Adu defibrilatorul de la recepție.", // nieuw, nalezen // nagelezen AI 28 nov
     's.firstaid.3': "Nu respiră. Încep resuscitarea.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.q': "Unde e defibrilatorul?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.a': "La intrare, lângă lift.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.firstaid.a': "Defibrilatorul e la intrare, lângă lift.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.firstaid': "Sună la 112, începe resuscitarea, adu defibrilatorul", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.b': "Cineva cade și nu reacționează? Sună imediat la 112 sau roagă pe altcineva să sune. Verifică dacă persoana respiră normal. Dacă nu: începe resuscitarea și roagă pe cineva să aducă defibrilatorul. Defibrilatorul vorbește și îți spune ce să faci; nu poți greși. Continuă până preiau cei de pe ambulanță. Ai făcut un curs de prim ajutor? Spune-le colegilor, ca să știe pe cine să cheme.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.p': "Sună la 112 și adu defibrilatorul.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3721,7 +3721,7 @@ const t: CultureTranslation = {
     's.yard.2': "Pot să văd cardul dumneavoastră de deșeuri?", // nieuw, nalezen // nagelezen AI 28 nov
     's.yard.3': "Întâi treceți cu mașina peste cântarul pod.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.q': "Unde se pune salteaua asta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.yard.a': "În containerul pentru deșeuri voluminoase, în spate.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.yard.a': "Salteaua asta se pune în containerul pentru deșeuri voluminoase, în spate.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.yard': "Ajută, dar ține centrul în siguranță", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.b': "La centrul de colectare le spui vizitatorilor unde merge gunoiul lor și verifici dacă e sortat bine. Vorbește prietenos: mulți oameni vin doar de câteva ori pe an și nu știu regulile. Ține copiii și vizitatorii departe de mașini și de marginea containerelor înalte. Ridicați lucrurile grele împreună sau lasă vizitatorul să-și care singur lucrurile. Aduce cineva ceva ce nu cunoști? Întreabă înainte să intre în container. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.p': "Asta merge în containerul patru.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3860,7 +3860,7 @@ const t: CultureTranslation = {
     'w.buitenspelen': "a se juca afară", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.1': "Mergem să ne jucăm afară. Gecile pe voi!", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.2': "Strânge jucăriile.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.playtime.3': "Câte un copil pe tobogan.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.playtime.3': "Pe tobogan are voie câte un singur copil.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.playtime.q': "Pot să mă joc cu puzzle-ul?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime.a': "Da, la masă. Apoi îl strângi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime': "Joacă sigură: uită-te, numără, verifică", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4224,7 +4224,7 @@ const t: CultureTranslation = {
     'w.diepvries': "congelatorul", // nieuw, nalezen // nagelezen AI 28 nov
     'w.uitpakken': "a despacheta", // nieuw, nalezen // nagelezen AI 28 nov
     'w.schapkaartje': "eticheta de raft (eticheta cu prețul de pe raft)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.facing.1': "Întâi raftul frigorific, apoi restul.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.facing.1': "Fă întâi raftul frigorific și apoi restul.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.facing.2': "Pune totul frumos în față.", // nieuw, nalezen // nagelezen AI 28 nov
     's.facing.3': "Redu prețul la produsele de azi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.facing.q': "Ai terminat cu raftul frigorific?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4857,7 +4857,7 @@ const t: CultureTranslation = {
     'w.signaalgever': "semnalizatorul (persoana care îi face macaragiului semne cu mâna)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.hijsen': "a ridica (o încărcătură cu macaraua)", // nieuw, nalezen // nagelezen AI 28 nov
     's.permitwork.1': "Fără autorizație de lucru nu începem.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.permitwork.2': "Întâi măsurarea gazelor, abia apoi intrăm în spațiul închis.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.permitwork.2': "Întâi facem măsurarea gazelor. Abia apoi intrăm în spațiul închis.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.permitwork.3': "Uită-te la semnalizator: ridică, coboară, stop.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.q': "Cine stă afară lângă rezervor?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a': { m: "Eu. Eu sunt supraveghetorul de la intrare.", f: "Eu. Eu sunt supraveghetoarea de la intrare.", x: "Eu. Eu stau de pază la intrare." }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -5872,7 +5872,7 @@ const t: CultureTranslation = {
     's.roof.2': "E vânt prea tare. Azi nu urcăm pe acoperiș.", // nieuw, nalezen
     's.roof.3': "Nu călca pe țigle. Se pot sparge.", // nieuw, nalezen
     'c.roof.q': "Pot să urc pe acoperiș fără nimeni? Durează doar cinci minute.", // nieuw, nalezen
-    'c.roof.a': "Nu, niciodată fără un coleg. Și pune-ți mai întâi hamul.", // nieuw, nalezen
+    'c.roof.a': "Nu, nu urci niciodată pe acoperiș fără un coleg. Și pune-ți mai întâi hamul.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.roof': "Pe acoperiș: hamul prins, niciodată fără coleg", // nieuw, nalezen
     'c.roof.b': "O cădere de pe acoperiș te poate omorî. Verifică-ți hamul înainte să urci, și ține-l prins tot timpul de un punct de ancorare sau de o linie de siguranță. Pune scara pe teren tare, leag-o sus, și las-o să iasă peste marginea acoperișului. Nu lucra niciodată pe un acoperiș fără un coleg. Vântul, ploaia și gerul fac un acoperiș periculos: pe vânt puternic sau pe un acoperiș alunecos, rămâi jos. Șeful decide când e sigur. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
     'c.roof.p': "E vânt prea tare. Nu urc.", // nieuw, nalezen

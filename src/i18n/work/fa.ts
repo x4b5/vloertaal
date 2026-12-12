@@ -16,7 +16,7 @@ const t: CultureTranslation = {
     's.cv.2': 'من در ساختمان‌سازی تجربه دارم.',
     's.cv.3': 'من سه زبان بلدم.',
     'c.cv.q': 'معرف داری؟',
-    'c.cv.a': 'بله، رئیس قبلی‌ام.',
+    'c.cv.a': 'بله، رئیس قبلی‌ام معرف من است.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.interview': 'مصاحبهٔ کاری',
     'w.sollicitatiegesprek': 'مصاحبهٔ کاری',
     'w.begroeten': 'سلام و احوالپرسی کردن',
@@ -65,7 +65,7 @@ const t: CultureTranslation = {
     's.agency.2': 'آیا کارم در این شرکت تمدید می‌شود؟',
     's.agency.3': 'کارم در این شرکت کی تمام می‌شود؟',
     'c.agency.q': 'ساعت‌هایت را اعلام کردی؟',
-    'c.agency.a': 'بله، دیروز در اپ.',
+    'c.agency.a': 'بله، دیروز در اپ اعلام کردم.', // nieuw, nalezen (taalregels 12 dec 2026)
     'u.papers': 'مسکن و مدارک',
     'l.bsn': 'BSN و مدارک تو',
     'w.bsn': 'شمارهٔ شناسایی شخصی (BSN)',
@@ -127,7 +127,7 @@ const t: CultureTranslation = {
     's.phone.1': 'گوشی‌ام در کمدم است.',
     's.phone.2': 'گوشی‌ام را خاموش می‌کنم.',
     's.phone.3': 'اینجا می‌توانم عکس بگیرم؟',
-    'c.phone.q': 'نزدیک دستگاه گوشی نباشد، باشه؟',
+    'c.phone.q': 'نزدیک دستگاه از گوشی استفاده نکن، باشه؟', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.phone.a': 'باشه، در وقت استراحت پیام می‌دهم.',
     'l.smoking': 'سیگار کشیدن',
     'w.roken': 'سیگار کشیدن',
@@ -251,7 +251,7 @@ const t: CultureTranslation = {
     's.leave.2': 'روز تعطیل رسمی آزادم؟',
     's.leave.3': 'در خانه یک مشکل اضطراری دارم.',
     'c.leave.q': 'کی می‌خواهی به تعطیلات بروی؟',
-    'c.leave.a': 'ماه ژوئیه (جولای)، سه هفته.',
+    'c.leave.a': 'می‌خواهم ماه ژوئیه (جولای) سه هفته به تعطیلات بروم.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.illness': 'بیمار در خانه',
     'w.ziekmelden': 'خبر دادن بیماری',
     'w.betermelden': 'خبر دادن خوب شدن',
@@ -401,7 +401,7 @@ const t: CultureTranslation = {
     's.bike.2': 'چراغت را روشن کن!',
     's.bike.3': 'دوچرخه‌ات را قفل کن.',
     'c.bike.q': 'چطور سر کار می‌آیی؟',
-    'c.bike.a': 'با دوچرخه، بیست دقیقه.',
+    'c.bike.a': 'با دوچرخه می‌آیم. بیست دقیقه رکاب می‌زنم.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.transit': 'حمل‌ونقل عمومی و هزینهٔ رفت‌وآمد',
     'w.bus': 'اتوبوس',
     'w.trein': 'قطار',
@@ -451,7 +451,7 @@ const t: CultureTranslation = {
     's.tools.2': 'نردبان به داربست تکیه داده شده.',
     's.tools.3': 'بتن هنوز خیس است.',
     'c.tools.q': 'دریل کجاست؟',
-    'c.tools.a': 'در ون، عقب.',
+    'c.tools.a': 'دریل در ون است، عقب.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.site': 'ایمنی در کارگاه',
     'w.valbeveiliging': 'وسیلهٔ ضد سقوط (کمربند ضد سقوط، هارنس)',
     'w.last': 'بار',
@@ -551,7 +551,7 @@ const t: CultureTranslation = {
     's.cleaning.2': 'می‌روم راهرو را جاروبرقی بکشم.',
     's.cleaning.3': 'سطل زباله را خالی کن.',
     'c.cleaning.q': 'کار دستشویی‌ها تمام شد؟',
-    'c.cleaning.a': 'تقریباً، دو تا مانده.',
+    'c.cleaning.a': 'تقریباً. دو تای دیگر باید انجام بدهم.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.cleansafe': 'نظافت ایمن',
     'w.glad': 'لیز',
     'w.bordje': 'تابلو، علامت',
@@ -950,7 +950,7 @@ const t: CultureTranslation = {
     's.understood.1': 'می‌شود آن را بنویسید؟',
     's.understood.2': 'می‌توانید نشانش بدهید؟',
     's.understood.3': 'دستورالعمل با تصویر هست؟',
-    'c.understood.q': 'اول مرتب کن، بعد بسته‌بندی کن.',
+    'c.understood.q': 'اول باید مرتب کنی، بعد بسته‌بندی کنی.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.understood.a': 'پس اول باید مرتب کنم؟',
     'l.keeplearning': 'به یادگیری ادامه بده',
     'w.bibliotheek': 'کتابخانه (عمومی)',
@@ -1077,7 +1077,7 @@ const t: CultureTranslation = {
     's.hours.2': 'امروز هشت ساعت کار می‌کنم.',
     's.hours.3': 'استراحت نیم ساعت طول می‌کشد.',
     'c.hours.q': 'ساعت چند کارت تمام می‌شود؟',
-    'c.hours.a': 'ساعت چهار و ربع.',
+    'c.hours.a': 'ساعت چهار و ربع کارم تمام می‌شود.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.measures': 'پول و اندازه‌ها',
     'w.euro': 'یورو',
     'w.cent': 'سنت',
@@ -1089,7 +1089,7 @@ const t: CultureTranslation = {
     's.measures.2': 'این جعبه ده کیلو وزن دارد.',
     's.measures.3': 'چهل جعبه شمردم.',
     'c.measures.q': 'آن تخته چقدر طول دارد؟',
-    'c.measures.a': 'دقیقاً دو متر.',
+    'c.measures.a': 'طول تخته دقیقاً دو متر است.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shelves': 'قدیمی‌ها جلو',
     'c.shelves.b': 'وقتی قفسه‌ها را پر می‌کنی، به تاریخ روی محصولات نگاه کن. محصولاتی را که تاریخشان نزدیک‌تر است جلو بگذار، و جدیدها را عقب. مشتری‌ها از جلو برمی‌دارند، پس محصولات قدیمی زودتر فروخته می‌شوند. تاریخ محصولی گذشته، یا خراب شده است؟ آن را از قفسه بردار و بپرس با آن چه کار کنی. راهروها را از جعبه و چرخ‌دستی خالی نگه دار. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.',
     'c.shelves.p': 'با محصولاتی که تاریخشان گذشته چه کار کنم؟',
@@ -1142,7 +1142,7 @@ const t: CultureTranslation = {
     's.aihelp.2': 'این جواب درست است؟',
     's.aihelp.3': 'می‌شود با من یک نگاهی بیندازید؟',
     'c.aihelp.q': 'این را خودت نوشتی؟',
-    'c.aihelp.a': 'بله، با کمک هوش مصنوعی.',
+    'c.aihelp.a': 'بله، با کمک هوش مصنوعی نوشتم.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.aiprivate': 'چیزهایی که به اشتراک نمی‌گذاری',
     'w.persoonlijk': 'شخصی',
     'w.gegevens': 'اطلاعات (اسم، نشانی، شماره)',
@@ -1224,7 +1224,7 @@ const t: CultureTranslation = {
     's.harvest.2': "از کدام ردیف شروع کنم؟", // nagelezen (2e lezing)
     's.harvest.3': "جعبه پر است.", // nagelezen (2e lezing)
     'c.harvest.q': "چند ردیف انجام دادی؟", // nagelezen (2e lezing)
-    'c.harvest.a': "چهار تا. دو تا دیگر مانده.", // nagelezen (2e lezing)
+    'c.harvest.a': "چهار ردیف انجام دادم. دو تای دیگر باید انجام بدهم.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.greensafe': "ایمنی در گلخانه", // nagelezen (2e lezing)
     'w.spuitmiddelen': "سم‌ها (مواد شیمیایی برای گیاهان)", // nagelezen (2e lezing)
     'w.bespoten': "سم‌پاشی‌شده", // nagelezen (2e lezing)
@@ -1398,7 +1398,7 @@ const t: CultureTranslation = {
     'w.bijzonderheid': "در (درِ خانه)", // nieuw, nalezen // nagelezen AI 28 nov
     's.handover.1': "جای کارم را جمع‌وجور می‌کنم.", // nieuw, nalezen // nagelezen AI 28 nov
     's.handover.2': "می‌شود کارم را بررسی کنید؟", // nieuw, nalezen // nagelezen AI 28 nov
-    's.handover.3': "به سرپرست می‌گویم که کارم تمام است.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.handover.3': "به رئیس می‌گویم که کارم تمام است.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.handover.q': "همه‌چیز تمام شد؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.handover.a': "تقریباً. اتاق چهار قفل بود.", // nieuw, nalezen // nagelezen AI 28 nov
     'u.tech': "در کارگاه", // nieuw, nalezen // nagelezen AI 28 nov
@@ -1855,7 +1855,7 @@ const t: CultureTranslation = {
     's.siteday.2': "مسئول کارگاه در کانکس است.", // nieuw, nalezen // nagelezen AI 28 nov
     's.siteday.3': "مواظب باش، اینجا ممکن است پایت گیر کند.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.siteday.q': "این چوب‌ها را کجا باید بگذارم؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.siteday.a': "در کانتینر، کنار ورودی.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.siteday.a': "این چوب‌ها باید در کانتینر کنار ورودی بروند.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.siteday': "کارگاه مرتب، کارگاه ایمن است", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.b': "در کارگاه ساختمانی، جمع‌وجور کردن بخشی از کار است، برای همه. تخته‌های رهاشده، کابل‌ها و زباله باعث می‌شوند آدم‌ها پایشان گیر کند و بیفتند. پس جای کار خودت را در طول روز مرتب کن، نه فقط آخر روز. زباله را جدا می‌کنند: چوب، سنگ و فلز اغلب در کانتینرهای جدا می‌روند. نمی‌دانی کدام کانتینر؟ بپرس. میخی می‌بینی که بیرون زده، یا سوراخی که درپوش ندارد؟ اگر می‌توانی بی‌خطر درستش کنی، درستش کن، یا به مسئول کارگاه (de uitvoerder) بگو. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.p': "این را جمع می‌کنم. آن وقت پای کسی گیر نمی‌کند.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2299,7 +2299,7 @@ const t: CultureTranslation = {
     's.tiletools.2': "کاشی را با کاشی‌بُر می‌بُرم.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiletools.3': "اول با متر تاشو اندازه بگیر.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiletools.q': "همزن کجاست؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiletools.a': "کنار سطل، بغل در.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.tiletools.a': "همزن کنار سطل است، بغل در.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.tiletools': "ابزارت را قبل از سفت شدن چسب تمیز کن", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.b': "چسب کاشی و گچ زود سفت می‌شوند، روی ابزارت هم. پس مالهٔ دندانه‌دار، کمچه و همزن را فوراً در یک سطل آب تمیز کن، قبل از استراحتت هم. چسب سفت‌شده پاک نمی‌شود، و مالهٔ دندانه‌داری که چسب سفت رویش مانده، شیارهای بد درست می‌کند. آب کثیف را در سینک یا آبراه نریز: لوله می‌گیرد. بپرس آب را کجا می‌شود ریخت. همزن: آن را با دو دست بگیر، و آرام روشنش کن. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.p': "دارم مالهٔ دندانه‌دار را تمیز می‌کنم.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2319,7 +2319,7 @@ const t: CultureTranslation = {
     's.tiling.2': "بین کاشی‌ها یک صلیبی بگذار.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiling.3': "اول خط وسط را با مداد بکش.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiling.q': "با کاشی‌ها از کجا شروع کنم؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiling.a': "از وسط، روی خط وسط.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.tiling.a': "از وسط شروع می‌کنی، روی خط وسط.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.tiling': "از خط وسط شروع کن، با کمی چسب", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.b': "کاشی‌کار از گوشه شروع نمی‌کند. اول خط وسط را با مداد و تراز می‌کشی، و از همان‌جا شروع می‌کنی. آن وقت کاشی‌های بریده در دو سر، یک اندازه می‌شوند. فقط به اندازه‌ای چسب پهن کن که بتوانی زود با کاشی بپوشانی. چسبی که زیاد بماند، رویش یک پوستهٔ خشک می‌بندد، و آن وقت کاشی‌ها خوب نمی‌چسبند. هر جا که درزها به هم می‌رسند یک صلیبی بگذار، تا همهٔ درزها یک اندازه باشند. زیاد با تراز نگاه کن: کاشی کج را الان راحت می‌شود درست کرد، و فردا سخت.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.p': "یک‌دفعه چسب زیادی پهن نمی‌کنم.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2382,7 +2382,7 @@ const t: CultureTranslation = {
     's.angles.2': "زاویه را با گونیای نقاله‌دار اندازه بگیر.", // nieuw, nalezen // nagelezen AI 28 nov
     's.angles.3': "لوله شکل استوانه دارد.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.angles.q': "این زاویه چند درجه است؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.angles.a': "چهل و پنج. نصف یک زاویهٔ قائمه.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.angles.a': "این زاویه چهل و پنج درجه است. این نصف یک زاویهٔ قائمه است.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.angles': "گوشهٔ بزرگ را با 3، 4 و 5 بررسی کن", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.b': "در کارگاه ساختمانی اغلب زاویهٔ قائمه را بررسی می‌کنی: دیوار روی کف، گوشهٔ یک اتاق. گوشهٔ کوچک را با گونیا یا گونیای نقاله‌دار بررسی می‌کنی. برای گوشهٔ بزرگ یک راه قدیمی هست. روی یک طرف 3 متر و روی طرف دیگر 4 متر اندازه بگیر، و سر هر دو علامت بزن. از علامت تا علامت دقیقاً 5 متر است؟ پس زاویه 90 درجه است. کوچک‌تر هم می‌شود: 30، 40 و 50 سانتی‌متر.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.p': "این زاویه قائمه نیست.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2402,7 +2402,7 @@ const t: CultureTranslation = {
     's.size.2': "حجم یعنی طول ضرب در عرض ضرب در ارتفاع.", // nieuw, nalezen // nagelezen AI 28 nov
     's.size.3': "ده میلی‌متر یک سانتی‌متر است.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.size.q': "کف چند متر مربع است؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.size.a': "چهار در پنج متر، پس بیست متر مربع.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.size.a': "کف چهار در پنج متر است. می‌شود بیست متر مربع.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.size': "حساب کن چقدر لازم داری، بعد کمی اضافه کن", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.b': "چند تا کاشی، چقدر رنگ، چقدر ماسه؟ این را با مساحت یا حجم حساب می‌کنی. مساحت: طول ضرب در عرض، به متر مربع. حجم: طول ضرب در عرض ضرب در ارتفاع، به متر مکعب. همه‌چیز را با یک واحد اندازه بگیر: همه به متر، یا همه به سانتی‌متر. اندازه‌ها را بنویس، در ذهنت نگه ندار. بعد کمی اضافه بگذار، برای تکه‌های بریده و برای اشتباه‌ها. مطمئن نیستی؟ از یک همکار بخواه حسابت را بررسی کند.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.p': "اندازه‌ها را می‌نویسم.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2422,7 +2422,7 @@ const t: CultureTranslation = {
     's.paint.2': "لبه را با نوار چسب بپوشان.", // nieuw, nalezen // nagelezen AI 28 nov
     's.paint.3': "کمی رنگ در ظرف کوچک رنگ بریز.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.paint.q': "کدام قلم‌مو را بردارم؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.paint.a': "پهن را برای دیوار، قلم‌موی کوچک را برای گوشه‌ها.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.paint.a': "قلم‌موی پهن را برای دیوار بردار و قلم‌موی کوچک را برای گوشه‌ها.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.paint': "خوب هم بزن، و از بالا به پایین رنگ بزن", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.b': "رنگی که مدتی مانده، ته قوطی غلیظ می‌شود. پس اول آن را با چوب هم‌زدن خوب هم بزن، تا رنگش همه‌جا یکی شود. از قوطی بزرگ رنگ نزن: کمی رنگ در ظرف کوچک رنگ بریز، و در قوطی را دوباره ببند. آن وقت رنگ خوب می‌ماند. از بالا به پایین رنگ بزن، تا قطره‌ها روی رنگ خیس بیفتند و هنوز بتوانی با قلم‌مو پاکشان کنی. قلم‌موی پهن را برای دیوار و قلم‌موی کوچک را برای گوشه‌ها به کار ببر. آخر کار، قلم‌موها را فوراً تمیز کن.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.p': "اول رنگ را خوب هم می‌زنم.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2442,7 +2442,7 @@ const t: CultureTranslation = {
     's.prep.2': "چوب را با سنباده صاف کن.", // nieuw, nalezen // nagelezen AI 28 nov
     's.prep.3': "گرد و خاک را با فرچهٔ کوچک جارو کن.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.prep.q': "می‌توانم دیگر رنگ بزنم؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.prep.a': "نه، اول سنباده بزن و سوراخ را پر کن.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.prep.a': "نه، اول باید سنباده بزنی و سوراخ را پر کنی.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.prep': "رنگ‌کاری خوب قبل از رنگ شروع می‌شود", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.b': "رنگ روی کثیفی، گرد و خاک یا رنگ قدیمیِ شل خوب نمی‌چسبد. پس اول رنگ شل را با رنگ‌تراش بتراش. سوراخ‌ها را با بتونه و کاردک بتونه پر کن، و بگذار بتونه خشک شود. بعد آن را با سنباده صاف کن. بعد از سنباده زدن، گرد و خاک را با فرچهٔ کوچک جارو کن، از لبه‌ها هم. آخر سر، چیزهایی را که باید تمیز بمانند، مثل پنجره‌ها و پریزها، با نوار چسب بپوشان. سنباده زدن گرد و خاک ریز درست می‌کند: ماسک گرد و غبار بزن، و بپرس کدام ماسک. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.p': "اول سنباده، بعد رنگ.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2462,7 +2462,7 @@ const t: CultureTranslation = {
     's.brick.2': "درز را با ابزار بندکشی صاف کن.", // nieuw, nalezen // nagelezen AI 28 nov
     's.brick.3': "دیوار را با جارو دستی تمیز کن.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.brick.q': "چند تا آجر برایت مانده؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.brick.a': "یک پالت دیگر. برای امروز بس است.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.brick.a': "یک پالت دیگر دارم. برای امروز بس است.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.brick': "دیوار را موقع کار تمیز نگه دار", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.b': "ملات موقع چیدن آجرها خیس است، و در چند ساعت سفت می‌شود. پس تمیز کار کن. ملاتی را که از درز بیرون می‌زند فوراً با کمچه بتراش. درزها را وقتی با ابزار بندکشی صاف کن که ملات کمی سفت شده، نه وقتی هنوز خیس است. بعد دیوار را با جارو دستی تمیز کن. ملات سفت روی نمای آجر خیلی سخت پاک می‌شود. آخر روز، بالای دیوار را بپوشان، تا باران ملات را نشوید.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.p': "درزها را صاف می‌کنم.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2502,7 +2502,7 @@ const t: CultureTranslation = {
     's.wood.2': "لبه را با رنده صاف کن.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wood.3': "با تخماق روی مغار بزن.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wood.q': "کدام اره را لازم دارم؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wood.a': "ارهٔ پشت‌دار، برای این تکهٔ کوچک.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wood.a': "برای این تکهٔ کوچک ارهٔ پشت‌دار لازم داری.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.wood': "چوبِ کوتاه‌شده را نمی‌شود درست کرد", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.b': "چوبی که کوتاه بریده شده، دیگر بلند نمی‌شود. پس دو بار اندازه بگیر، و قبل از اره کردن خط را بکش. کنار خط اره کن، در طرف تکه‌ای که لازم نداری. چوب را ثابت نگه دار: روی میز کار یا با گیره، نه روی زانویت. بگذار اره کار را بکند، با حرکت‌های بلند و آرام. مغار را رو به بیرون از بدنت و دست دیگرت فشار بده. و مغار و رنده را تیز نگه دار: ابزار کُند راحت‌تر لیز می‌خورد.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.p': "یک بار دیگر اندازه‌اش می‌گیرم.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2562,7 +2562,7 @@ const t: CultureTranslation = {
     's.fix.2': "پیچ را با آچار آلن سفت کن.", // nieuw, nalezen // nagelezen AI 28 nov
     's.fix.3': "پیچ‌گوشتی دوسو را بردار، نه چهارسو را.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.fix.q': "این قفسه را چطور محکم کنم؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.fix.a': "با دو رول‌پلاک و دو پیچ.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.fix.a': "با دو رول‌پلاک و دو پیچ محکمش می‌کنی.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.fix': "سفت، ولی نه خیلی سفت", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.b': "پیچ یا پیچ مهره‌خور باید سفت باشد، ولی نه خیلی سفت. اگر خیلی زور بدهی، رزوه خراب می‌شود یا چوب ترک می‌خورد. بچرخان تا دیگر تکان نخورد، بعد دست نگه دار. روی دریل شارژی، اول حلقهٔ شماره‌دار را روی یک عدد کم بگذار. قفسه روی دیوار رول‌پلاکی لازم دارد که به دیوار بخورد: دیوار سنگی رول‌پلاک دیگری می‌خواهد تا دیوار نازک تخته‌ای. چسب وقت لازم دارد: قطعه‌ها را به هم فشار بده، با گیره نگهشان دار، و صبر کن تا چسب خشک شود.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.p': "قفسه خوب محکم شده؟", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2642,7 +2642,7 @@ const t: CultureTranslation = {
     's.upkeep.2': "روغن را با دستمال تمیزکاری پاک کن.", // nieuw, nalezen // nagelezen AI 28 nov
     's.upkeep.3': "هیچ‌وقت بادپاش را به طرف کسی نگیر.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.upkeep.q': "کی دستگاه را گریس‌کاری می‌کنیم؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.upkeep.a': "هر دوشنبه، قبل از شیفت اول.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.upkeep.a': "هر دوشنبه، قبل از شیفت اول، دستگاه را گریس‌کاری می‌کنیم.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.upkeep': "دستگاه تمیز مشکلاتش را نشان می‌دهد", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.b': "نگهداری کوچک اغلب بخشی از کار است: پاک کردن، روغن‌کاری و گریس‌کاری. فقط وقتی این کار را بکن که دستگاه خاموش است، و وقتی یاد گرفته‌ای چطور. دستگاه تمیز را راحت می‌شود بررسی کرد: نشتی یا قطعهٔ شل را فوراً می‌بینی. روغن روی زمین لیز است. زیر نشتی یک سینی نشتی بگذار، زمین را پاک کن، و به سرپرست تیمت بگو. دستمال‌های روغنی را در سطل مخصوص بینداز. هیچ‌وقت بادپاش را به طرف کسی نگیر، و هیچ‌وقت لباس یا پوستت را با آن تمیز نکن. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.p': "دستگاه روغن نشت می‌کند.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2664,7 +2664,7 @@ const t: CultureTranslation = {
     's.wiring.2': "سیم‌ها را در ترمینال اهرمی محکم کن.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wiring.3': "کابل‌ها داخل داکت کابل می‌روند.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wiring.q': "کدام سیم کجا می‌رود؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wiring.a': "قهوه‌ای به قهوه‌ای، آبی به آبی.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wiring.a': "قهوه‌ای به قهوه‌ای می‌رود و آبی به آبی.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.wiring': "رنگ‌ها می‌گویند سیم چه کار می‌کند", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.b': "در ساختمان، سیم‌ها رنگ‌های ثابتی دارند. قهوه‌ای (گاهی سیاه یا خاکستری) برق را می‌آورد. آبی برمی‌گردد. سبز و زرد سیم ارت است: از آدم‌ها محافظت می‌کند، و هیچ‌وقت برای کار دیگری استفاده نمی‌شود. هر رنگ را به همان رنگ وصل کن. فقط به اندازه‌ای لخت کن که در ترمینال جا شود: هیچ مس لختی نباید بیرون بماند. سیم را داخل فشار بده، بعد آرام بکشش تا مطمئن شوی محکم است. نمی‌دانی کدام سیم کدام است؟ دست نگه دار و بپرس.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.p': "سیم ارت کدام رنگ است؟", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2786,7 +2786,7 @@ const t: CultureTranslation = {
     's.handling.2': "قلاب جرثقیل درست بسته شده؟", // nieuw, nalezen // nagelezen AI 28 nov
     's.handling.3': "چرخ دستی قطعات را هل بده، نکشش.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.handling.q': "اجازه دارم زیر جرثقیل بایستم؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.handling.a': "نه، هیچ‌وقت زیر بار آویزان.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.handling.a': "نه، هیچ‌وقت نباید زیر بار آویزان بایستی.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.handling': "بگذار جرثقیل کار سنگین را بکند", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.b': "قطعه‌های سنگین را با جرثقیل زنجیری یا بالابر کمکی بلند می‌کنند، نه با کمرت. قبل از بلند کردن قلاب را بررسی کن: زبانهٔ ایمنی قلاب باید بسته شود. آرام بلند کن، و دست‌ها و پاهایت را از بار دور نگه دار. هیچ‌وقت زیر بار آویزان نایست و از زیرش رد نشو. برای چرخاندن قطعه از میز گردان استفاده کن: آن وقت لازم نیست کمرت را بپیچانی. چرخ دستی یا قفسهٔ چرخ‌دار را هل بده: می‌بینی کجا می‌روی، و کمرت کمتر زحمت می‌کشد. فقط وقتی از جرثقیل زنجیری استفاده کن که یاد گرفته‌ای چطور. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.p': "از جرثقیل زنجیری استفاده می‌کنم.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2828,7 +2828,7 @@ const t: CultureTranslation = {
     's.sowing.2': "قلمه را در خاک گلدان بگذار.", // nieuw, nalezen // nagelezen AI 28 nov
     's.sowing.3': "به گیاه‌های جوان کمی آب بده.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sowing.q': "بذر چقدر باید عمیق باشد؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.sowing.a': "نیم سانتی‌متر. نه عمیق‌تر.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.sowing.a': "بذر باید نیم سانتی‌متر عمیق باشد، نه عمیق‌تر.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sowing': "گیاه‌های کوچک دست نرم می‌خواهند", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.b': "گیاه‌های جوان ضعیف‌اند. قلمه یا نشا را از برگ بگیر، نه از ساقه: برگ دوباره رشد می‌کند، ساقهٔ شکسته نه. خاک را آرام فشار بده، نه محکم. آب را آهسته و با افشانهٔ ریز بده، تا بذرها شسته نشوند. با دست‌های تمیز و سینی‌های تمیز کار کن: گیاه‌های جوان زود مریض می‌شوند. روی هر سینی تاریخ و نوع گیاه را بنویس، تا همه بدانند در آن چیست.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.p': "از برگ نگهش می‌دارم.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -3011,7 +3011,7 @@ const t: CultureTranslation = {
     's.pruning.2': "این شاخه خشک شده. با اره ببُرش.", // nieuw, nalezen // nagelezen AI 28 nov
     's.pruning.3': "شاخه‌ها را روی هم بگذار.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.q': "کدام شاخه‌ها باید بریده شوند؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.pruning.a': "فقط شاخه‌های خشک.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.pruning.a': "فقط شاخه‌های خشک باید بریده شوند.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.pruning': "برش تمیز بهتر خوب می‌شود", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.b': "با قیچی تیز و تمیز هرس کن. برش تمیز زود خوب می‌شود؛ شاخهٔ پاره‌شده بیمار می‌شود. درست بالای یک جوانه یا یک شاخهٔ کناری ببُر، و تکهٔ بلند جا نگذار. اول شاخه‌های خشک و شکسته را ببُر. دست دیگرت را از تیغه‌ها دور نگه دار. دستکش بپوش: بعضی گیاه‌ها خار دارند، یا پوستت را قرمز می‌کنند. بعد از کار قیچی را تمیز کن.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.p': "کجا را باید ببُرم؟", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3031,7 +3031,7 @@ const t: CultureTranslation = {
     's.hedge.2': "پرچین را مرتب و صاف کوتاه کن.", // nieuw, nalezen // nagelezen AI 28 nov
     's.hedge.3': "زبالهٔ سبز را با فرغون ببر.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.q': "پرچین تا چه ارتفاعی باید بماند؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.hedge.a': "تا خط. پایین‌تر نه.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.hedge.a': "پرچین باید تا خط بماند، نه پایین‌تر.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.hedge': "اول دنبال لانه بگرد", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.b': "در بهار و تابستان، پرنده‌ها در پرچین‌ها و بوته‌ها لانه می‌سازند. لانه‌هایی که پرنده‌ها از آن‌ها استفاده می‌کنند حمایت قانونی دارند. پس قبل از بریدن، داخل پرچین را نگاه کن. لانه‌ای با تخم یا جوجه می‌بینی؟ آنجا را نبُر، و به سرپرستت بگو. شمشادزن را با هر دو دست بگیر. محکم روی زمین یا روی یک نردبان خوب بایست، هیچ‌وقت روی صندلی یا سطل. کابل را پشت سرت نگه دار.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.p': "اینجا یک لانه هست.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3092,7 +3092,7 @@ const t: CultureTranslation = {
     's.planting.2': "درخت را صاف، کنار قیم بگذار.", // nieuw, nalezen // nagelezen AI 28 nov
     's.planting.3': "به گیاه‌های تازه آب زیاد بده.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.q': "این گیاه کجا می‌رود؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.planting.a': "ته باغچه، کنار دیوار.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.planting.a': "این گیاه ته باغچه می‌رود، کنار دیوار.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.planting': "زیر زمین: کابل و لوله", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.b': "زیر چمن و پیاده‌رو اغلب کابل و لوله هست: برای برق، گاز، آب و اینترنت. پس با احتیاط بکَن. یک نوار رنگی یا یک صفحهٔ پلاستیکی در خاک می‌بینی، یا به چیز سفتی می‌خوری؟ کندن را متوقف کن، و به سرپرستت بگو. هیچ‌وقت با زور ادامه نده. درخت سنگین یا گلوله‌خاک بزرگ را با هم بلند کنید، با زانوی خم. به گیاه تازه همان روز آب بده. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.p': "به چیز سفتی می‌خورم.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3173,7 +3173,7 @@ const t: CultureTranslation = {
     's.visitors.2': "این کارت مهمان شماست.", // nieuw, nalezen // nagelezen AI 28 nov
     's.visitors.3': "شما را تا آسانسور همراهی می‌کنم.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.q': "کتم را کجا می‌توانم بگذارم؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.visitors.a': "در رختکن، کنار آسانسور.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.visitors.a': "می‌توانید کتتان را در رختکن بگذارید، کنار آسانسور.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.visitors': "هر مهمان ثبت‌نام می‌کند", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.b': "هر مهمان اسمش را در فهرست می‌نویسد، یا روی صفحه‌نمایش ثبت‌نام می‌کند، و یک کارت مهمان می‌گیرد. آن وقت می‌دانی چه کسی در ساختمان است. این وقتی آتش‌سوزی می‌شود مهم است: همه باید بیرون بروند، و کسی فهرست را بررسی می‌کند. آخر ملاقات، مهمان کارت را پس می‌دهد. نگذار کسانی که نمی‌شناسی پشت سرت وارد شوند: مؤدبانه بپرس با چه کسی کار دارند. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.p': "با چه کسی کار دارید؟", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3193,7 +3193,7 @@ const t: CultureTranslation = {
     's.mailroom.2': "نامه‌ها را در قفسهٔ نامهٔ درست بگذار.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     's.mailroom.3': "این بسته آسیب دیده.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.q': "این بسته مال کیست؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.mailroom.a': "برای واحد مالی، طبقهٔ دوم.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.mailroom.a': "این بسته برای واحد مالی است، طبقهٔ دوم.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.mailroom': "نامه خصوصی است", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.b': "نامه و بسته خصوصی است. هیچ‌وقت نامه یا بستهٔ کس دیگری را باز نکن. اسم و بخش را روی هر مرسوله بررسی کن، و آن را در قفسهٔ نامهٔ درست بگذار. وقتی پیک بسته‌ای می‌آورد، قبل از امضا نگاهش کن: آسیب دیده؟ این را یادداشت کن. بسته‌ای عجیب است: بو می‌دهد، نشت می‌کند، یا فرستنده ندارد؟ بازش نکن، و به سرپرستت بگو. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.mailroom.p': "جعبه خیس و پاره است.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3416,7 +3416,7 @@ const t: CultureTranslation = {
     's.firstaid.2': "دستگاه AED را از پذیرش بیاور.", // nieuw, nalezen // nagelezen AI 28 nov
     's.firstaid.3': "نفس نمی‌کشد. می‌خواهم احیای قلبی کنم.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.q': "دستگاه AED کجاست؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.a': "دم ورودی، کنار آسانسور.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.firstaid.a': "دستگاه AED دم ورودی است، کنار آسانسور.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.firstaid': "به ۱۱۲ زنگ بزن، احیا را شروع کن، AED را بیاور", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.b': "کسی زمین می‌خورد و واکنش نشان نمی‌دهد؟ فوراً به ۱۱۲ زنگ بزن، یا بگذار کس دیگری زنگ بزند. بررسی کن که آن آدم عادی نفس می‌کشد یا نه. اگر نه: احیای قلبی را شروع کن، و بگذار کسی دستگاه AED را بیاورد. دستگاه AED حرف می‌زند و به تو می‌گوید چه کار کنی؛ نمی‌توانی اشتباه کنی. ادامه بده تا آمبولانس کار را به دست بگیرد. دورهٔ کمک‌های اولیه دیده‌ای؟ به همکارانت بگو، تا بدانند چه کسی را صدا کنند.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.p': "به ۱۱۲ زنگ بزن و دستگاه AED را بیاور.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3720,7 +3720,7 @@ const t: CultureTranslation = {
     's.yard.2': "می‌توانم کارت زباله‌تان را ببینم؟", // nieuw, nalezen // nagelezen AI 28 nov
     's.yard.3': "اول از روی باسکول رد شوید.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.q': "این تشک کجا می‌رود؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.yard.a': "در مخزن زبالهٔ حجیم، آن ته.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.yard.a': "این تشک در مخزن زبالهٔ حجیم می‌رود، آن ته.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.yard': "کمک کن، ولی محوطه را ایمن نگه دار", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.b': "در مرکز بازیافت به مراجعه‌کننده‌ها می‌گویی زباله‌شان کجا می‌رود، و بررسی می‌کنی که درست تفکیک شده باشد. مهربان باش: خیلی‌ها فقط چند بار در سال می‌آیند و قانون‌ها را نمی‌دانند. بچه‌ها و مراجعه‌کننده‌ها را از دستگاه‌ها و از لبهٔ مخزن‌های بلند دور نگه دار. چیزهای سنگین را با هم بلند کنید، یا بگذار مراجعه‌کننده خودش وسایلش را ببرد. کسی چیزی می‌آورد که نمی‌شناسی؟ قبل از اینکه داخل برود بپرس. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.p': "این در مخزن چهار می‌رود.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3859,7 +3859,7 @@ const t: CultureTranslation = {
     'w.buitenspelen': "بیرون بازی کردن", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.1': "می‌رویم بیرون بازی کنیم. کاپشن‌ها را بپوشید!", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.2': "اسباب‌بازی‌ها را جمع کن.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.playtime.3': "روی سرسره هر بار یک بچه.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.playtime.3': "هر بار فقط یک بچه می‌تواند روی سرسره برود.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.playtime.q': "می‌توانم با پازل بازی کنم؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime.a': "بله، سر میز. بعد جمعش می‌کنی.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime': "بازی ایمن: نگاه کن، بشمار، بررسی کن", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4223,7 +4223,7 @@ const t: CultureTranslation = {
     'w.diepvries': "فریزر", // nieuw, nalezen // nagelezen AI 28 nov
     'w.uitpakken': "باز کردن بسته‌ها", // nieuw, nalezen // nagelezen AI 28 nov
     'w.schapkaartje': "برچسب قفسه (کارت قیمت روی قفسه)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.facing.1': "اول یخچال، بعد بقیه.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.facing.1': "اول یخچال را انجام بده، بعد بقیه را.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.facing.2': "همه چیز را مرتب جلو بکش.", // nieuw, nalezen // nagelezen AI 28 nov
     's.facing.3': "کالاهای امروز را تخفیف بزن.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.facing.q': "کارت با یخچال تمام شد؟", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4856,7 +4856,7 @@ const t: CultureTranslation = {
     'w.signaalgever': "علامت‌دهنده (کسی که با دست به رانندهٔ جرثقیل علامت می‌دهد)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.hijsen': "بالا بردن (یک بار با جرثقیل)", // nieuw, nalezen // nagelezen AI 28 nov
     's.permitwork.1': "بدون مجوز ایمنی کار شروع نمی‌کنیم.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.permitwork.2': "اول سنجش گاز، فقط بعد از آن وارد فضای بسته.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.permitwork.2': "اول گاز را می‌سنجیم. فقط بعد از آن وارد فضای بسته می‌شویم.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.permitwork.3': "به علامت‌دهنده نگاه کن: بالا، پایین، ایست.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.q': "چه کسی بیرون کنار مخزن می‌ماند؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a': "من. من نگهبان دریچه‌ام.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5423,7 +5423,7 @@ const t: CultureTranslation = {
     's.checkfirst.2': "مطمئن نیستم. این را نمی‌توانم قول بدهم.", // nieuw, nalezen
     's.checkfirst.3': "ممکن است کمی صبر کنید؟ زود برمی‌گردم.", // nieuw, nalezen
     'c.checkfirst.q': "ممکن است همین امروز آماده شود؟", // nieuw, nalezen
-    'c.checkfirst.a': "مطمئن نیستم. از سرپرستم می‌پرسم.", // nieuw, nalezen
+    'c.checkfirst.a': "مطمئن نیستم. از رئیسم می‌پرسم.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.checkfirst': "قولی نده که از آن مطمئن نیستی", // nieuw, nalezen
     'c.checkfirst.b': "یک مشتری می‌پرسد: «امروز آماده است؟» یا «می‌توانم تخفیف بگیرم؟». مطمئن نیستی؟ پس بله نگو. بگو: «Een momentje, ik vraag het na.». از سرپرستت بپرس، و با جواب برگرد. بیشتر طول می‌کشد؟ باز هم برگرد، و بگو که هنوز داری می‌پرسی. یک قول اشتباه بیشتر از یک انتظار کوتاه دردسر درست می‌کند.", // nieuw, nalezen
     'c.checkfirst.p': "می‌پرسم. زود برمی‌گردم.", // nieuw, nalezen
@@ -5441,9 +5441,9 @@ const t: CultureTranslation = {
     'w.weglopen': "دور شدن، رفتن", // nieuw, nalezen
     's.complaint.1': "متأسفم که این را می‌شنوم.", // nieuw, nalezen
     's.complaint.2': "می‌فهمم که شما ناراضی هستید.", // nieuw, nalezen
-    's.complaint.3': "شکایتتان را به سرپرستم منتقل می‌کنم.", // nieuw, nalezen
+    's.complaint.3': "شکایتتان را به رئیسم منتقل می‌کنم.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.complaint.q': "این دیگر دومین بار است که اشتباه شده!", // nieuw, nalezen
-    'c.complaint.a': "از شنیدنش متأسفم. سرپرستم را صدا می‌کنم.", // nieuw, nalezen
+    'c.complaint.a': "از شنیدنش متأسفم. رئیسم را صدا می‌کنم.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.complaint': "شکایت دربارهٔ تو نیست", // nieuw, nalezen
     'c.complaint.b': "مشتری عصبانی از مشکل عصبانی است، نه از تو. آرام بمان، گوش کن، و بگذار حرفش را تمام کند. بگو: «Wat vervelend voor u.». لازم نیست خودت آن را حل کنی: آن را به سرپرستت بگو. مشتری به تو فحش می‌دهد یا تهدیدت می‌کند؟ آن وقت می‌توانی دور شوی و کمک بیاوری. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
     'c.complaint.p': "سرپرستم را صدا می‌کنم.", // nieuw, nalezen
@@ -5851,7 +5851,7 @@ const t: CultureTranslation = {
     's.solar.2': "فیلتر کثیف است. یک فیلتر نو می‌گذارم.", // nieuw, nalezen
     's.solar.3': "این پنل خورشیدی در سایه است.", // nieuw, nalezen
     'c.solar.q': "چرا روی اینورتر چراغ قرمز روشن است؟", // nieuw, nalezen
-    'c.solar.a': "یک خرابی هست. به سرپرستم زنگ می‌زنم.", // nieuw, nalezen
+    'c.solar.a': "یک خرابی هست. به رئیسم زنگ می‌زنم.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.solar': "پنل‌های خورشیدی همیشه برق تولید می‌کنند", // nieuw, nalezen
     'c.solar.b': "پنل خورشیدی به محض اینکه نور باشد برق تولید می‌کند، حتی در روز ابری و حتی وقتی اینورتر خاموش است. پس کابل‌های بین پنل‌ها و اینورتر ممکن است برق داشته باشند. اینورتر را باز نکن و کابل‌هایش را نکش: این کار یک نصاب آموزش‌دیده است. تمیز کردن یا عوض کردن فیلتر دستگاه تهویه ساده‌تر است: اول دستگاه را خاموش کن، و وقتی گرد و خاک زیاد است ماسک ضدگرد بزن. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
     'c.solar.p': "اول دستگاه تهویه را خاموش می‌کنم.", // nieuw, nalezen
@@ -5871,7 +5871,7 @@ const t: CultureTranslation = {
     's.roof.2': "باد خیلی شدید است. امروز روی بام نمی‌رویم.", // nieuw, nalezen
     's.roof.3': "روی سفال‌ها راه نرو. ممکن است بشکنند.", // nieuw, nalezen
     'c.roof.q': "می‌توانم تنهایی بروم روی بام؟ فقط پنج دقیقه طول می‌کشد.", // nieuw, nalezen
-    'c.roof.a': "نه، هیچ‌وقت تنهایی. و اول هارنست را ببند.", // nieuw, nalezen
+    'c.roof.a': "نه، هیچ‌وقت تنهایی روی بام نمی‌روی. و اول هارنست را ببند.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.roof': "روی بام: قلاب‌شده، هرگز تنها", // nieuw, nalezen
     'c.roof.b': "افتادن از بام می‌تواند تو را بکشد. قبل از بالا رفتن هارنست را بررسی کن، و آن را تمام مدت به یک نقطهٔ مهار یا طناب ایمنی قلاب نگه دار. نردبان را روی زمین سفت بگذار، بالایش را ببند، و بگذار از لبهٔ بام بالاتر بیاید. هرگز تنهایی روی بام کار نکن. باد، باران و یخ‌زدگی بام را خطرناک می‌کنند: در باد شدید یا روی بام لغزنده پایین می‌مانی. سرپرستت تصمیم می‌گیرد کی امن است. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
     'c.roof.p': "باد خیلی شدید است. بالا نمی‌روم.", // nieuw, nalezen

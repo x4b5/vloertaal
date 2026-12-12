@@ -754,11 +754,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': { m: 'ፈትኖ ጥራይ፡ ቀሊል እዩ።', f: 'ፈትንዮ ጥራይ፡ ቀሊል እዩ።' },
     'c.notyet.a': 'ቅድም ገይርካ ከተርእየኒ ትኽእል ዲኻ?',
     'c.things.q': 'እዚ ሳጹን ናበይ ይኸይድ?',
-    'c.things.a': 'ኣብ ልዕሊ ፓለት።',
-    'c.directions.q': 'ጸጋም ዶ የማን?',
-    'c.directions.a': 'የማን፣ ኣብ ጥቓ መደርደሪ።',
+    'c.things.a': 'እዚ ሳጹን ኣብ ልዕሊ ፓለት ይኸይድ።', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.q': 'ጸጋም ድዩ ወይስ የማን?', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.a': 'የማን እዩ፣ ኣብ ጥቓ መደርደሪ።', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shift.q': { m: 'ፈረቓኻ መዓስ ይጅምር?', f: 'ፈረቓኺ መዓስ ይጅምር?', x: 'ፈረቓኹም መዓስ ይጅምር?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
-    'c.shift.a': 'ጽባሕ ሰዓት 7:00።',
+    'c.shift.a': 'ፈረቓይ ጽባሕ ሰዓት 7:00 ይጅምር።', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sick.q': { m: 'ሓሚምካ ዲኻ?', f: 'ሓሚምኪ ዲኺ?', x: 'ሓሚምኩም ዲኹም?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     'c.sick.a': 'እወ፣ ሎሚ ኣብ ገዛ እጸንሕ።',
     // Emergency phrases (phrasebook only)
@@ -776,7 +776,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "እዚ ኣቕሓ ጎዲሉ ኣሎ። እቲ ክፍሊ ጥርሑ እዩ።", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "እቲ ስቲከር ኣብ ልዕሊ እቲ ሳጹን ክኸውን ኣለዎ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "ኣየናይ ቦታ እዩ?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "ኮሪደር ሰለስተ፡ ክፍሊ ዓሰርተው ክልተ።", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.picking.a': "ኮሪደር ሰለስተ፡ ክፍሊ ዓሰርተው ክልተ እዩ።", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.loading': "ምጽዓንን ምርጋፍን", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "ናይ ጽዕነት መኪና", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "ዘዋሪ መኪና", // nieuw, nalezen // nagelezen AI 28 nov
@@ -899,7 +899,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "ሎሚ ሓደ ሰዓት ኣቐዲመ ክኸይድ ይኽእል ዶ?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "ሽዱሽተ መዓልቲ ብተኸታታሊ ሰሪሐ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': { m: "ዕረፍቲ ምሳሕካ መዓስ እዩ?", f: "ዕረፍቲ ምሳሕኪ መዓስ እዩ?", x: "ዕረፍቲ ምሳሕኩም መዓስ እዩ?" }, // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "ሰዓት ዓሰርተው ክልተ፡ ፍርቂ ሰዓት።", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaks.a': "ዕረፍቲ ምሳሐይ ሰዓት ዓሰርተው ክልተ እዩ። ፍርቂ ሰዓት ኣለኒ።", // nieuw, nalezen (taalregels 12 dec 2026)
     // eight new lessons (26 November 2026).
     'l.firstweeks': { m: "ቀዳሞት ሰሙናትካ", f: "ቀዳሞት ሰሙናትኪ", x: "ቀዳሞት ሰሙናትኩም" }, // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': { m: "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረካ)", f: "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረኪ)", x: "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረኩም)" }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -946,7 +946,7 @@ const lang: HelpLanguageSource = {
     's.haveandbe.2': "ኣነ ሓላፊ ኣይኮንኩን።", // nieuw, nalezen
     's.haveandbe.3': "ሕጂ እየ ጀሚረ። ገና buddy የብለይን።", // nieuw, nalezen
     'c.haveandbe.q': "ቁሩብ ግዜ ኣለኩም ድዩ?", // nieuw, nalezen
-    'c.haveandbe.a': "ኣይፋል፡ ይቕሬታ። ሕጂ ኣይኮነን።", // nieuw, nalezen
+    'c.haveandbe.a': "ኣይፋል፡ ይቕሬታ። ሕጂ ግዜ የብለይን።", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.onetofour': "ካብ ሓደ ክሳብ ኣርባዕተ", // nieuw, nalezen
     'w.een': "ሓደ (1)", // nieuw, nalezen
     'w.twee': "ክልተ (2)", // nieuw, nalezen
@@ -976,7 +976,7 @@ const lang: HelpLanguageSource = {
     's.fivetoeight.2': "ሽዱሽተን ክልተን ሸሞንተ እዩ።", // nieuw, nalezen
     's.fivetoeight.3': "ካልእ ሓሙሽተ ግዜ።", // nieuw, nalezen
     'c.fivetoeight.q': "ሎሚ ክንደይ ብጾት ስራሕ ኣለዉ?", // nieuw, nalezen
-    'c.fivetoeight.a': "ሸሞንተ: ሸውዓተ ብጾት ስራሕን ኣነን።", // nieuw, nalezen
+    'c.fivetoeight.a': "ሸሞንተ ኢና: ሸውዓተ ብጾት ስራሕን ኣነን።", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.ninetotwelve': "ካብ ትሽዓተ ክሳብ ዓሰርተ ክልተ", // nieuw, nalezen
     'w.negen': "ትሽዓተ (9)", // nieuw, nalezen
     'w.tien': "ዓሰርተ (10)", // nieuw, nalezen
@@ -986,7 +986,7 @@ const lang: HelpLanguageSource = {
     's.ninetotwelve.2': "ዓሰርተ ሓደ ድዩ ዓሰርተ ክልተ? በጃኹም ሓንሳብ ደጊምኩም።", // nieuw, nalezen
     's.ninetotwelve.3': "ዓሰርተ ኢና።", // nieuw, nalezen
     'c.ninetotwelve.q': "ሰዓት ዓሰርተ ትጅምሩ ዶ?", // nieuw, nalezen
-    'c.ninetotwelve.a': "ኣይፋል፡ ሰዓት ትሽዓተ።", // nieuw, nalezen
+    'c.ninetotwelve.a': "ኣይፋል፡ ሰዓት ትሽዓተ እየ ዝጅምር።", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.fourteen': "ካብ ዓሰርተ ኣርባዕተ ክሳብ ዓሰርተ ሸሞንተ", // nieuw, nalezen
     'w.veertien': "ዓሰርተ ኣርባዕተ (14)", // nieuw, nalezen
     'w.vijftien': "ዓሰርተ ሓሙሽተ (15)", // nieuw, nalezen

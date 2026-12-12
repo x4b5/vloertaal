@@ -336,7 +336,7 @@ const t: CultureTranslation = {
     'c.dentist.a.why': "Perguntam-te pela última consulta: quando, e pedes uma consulta de controlo.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
     's.handover.1.past': "Arrumei o meu sítio.", // nieuw, nalezen
-    's.handover.3.past': "Avisei o chefe de que terminei.", // nieuw, nalezen
+    's.handover.3.past': "Avisei o patrão de que terminei.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.checklist.1.past': "Assinalei tudo na lista de verificação.", // nieuw, nalezen
     's.workorder.3.past': "Preparei o material.", // nieuw, nalezen
     's.parcel.1.past': "Li cada encomenda com o scanner.", // nieuw, nalezen

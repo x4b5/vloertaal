@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'J’ai fini cette tâche.',
     's.task.3': 'Vous pouvez le montrer encore une fois ?',
     'd.task.q': 'Tu as fini ?',
-    'd.task.a': 'Presque. Encore cinq minutes.',
+    'd.task.a': 'Presque. J’ai encore besoin de cinq minutes.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'Court et clair', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'court', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'clair', // nieuw, nalezen // nagelezen AI 28 nov
@@ -255,7 +255,7 @@ const t: CultureTranslation = {
     'w.bedoelen': 'vouloir dire', // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': 'donc (pour vérifier ce que tu as entendu)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': 'poser d’autres questions (jusqu’à ce que ce soit clair)', // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': 'Donc d’abord compter les cartons, et puis emballer ?', // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': 'Donc je dois d’abord compter les cartons et puis emballer ?', // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': 'Qu’est-ce que tu veux dire par ce mot ?', // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': 'Pardon, finis ce que tu disais.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': 'Demain, tu commences déjà à quatre heures.', // nieuw, nalezen // nagelezen AI 28 nov

@@ -756,11 +756,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': "Isku day uun, waa fudud tahay.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.notyet.a': "Marka hore ma i tusi kartaa sida loo sameeyo?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.things.q': "Xaggee kartoonku aadayaa?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.things.a': "Baaleetka dushiisa.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.directions.q': "Bidix mise midig?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.directions.a': "Midig, khaanadaha agtooda.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.things.a': "Kartoonku wuxuu aadayaa baaleetka dushiisa.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.q': "Ma bidix baa mise waa midig?", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.a': "Waa midig, khaanadaha agtooda.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shift.q': "Goorma ayuu wareeggaaga shaqadu bilaabmayaa?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.shift.a': "Berri saacadda toddobada.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.shift.a': "Wareeggayga shaqadu wuxuu bilaabmayaa berri saacadda toddobada.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sick.q': "Ma xanuunsan tahay?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sick.a': "Haa, maanta guriga ayaan joogayaa.", // nieuw, nalezen // nagelezen AI 28 nov
     // Emergency phrases (phrasebook only)
@@ -778,7 +778,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "Shaygani waa maqan yahay. Boosku waa madhan yahay.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "Istiikarka waa in kartoonka lagu dhejiyaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "Waa goobtee?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "Marinka saddex, booska laba iyo toban.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.picking.a': "Waa marinka saddex, booska laba iyo toban.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.loading': "Raridda iyo dejinta", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "gaariga xamuulka", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "darawalka", // nieuw, nalezen // nagelezen AI 28 nov
@@ -901,7 +901,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "Maanta ma bixi karaa saacad ka hor?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "Lix maalmood oo isku xigta ayaan shaqeeyay.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "Goorma ayay tahay nasashadaada qadada?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "Saacadda laba iyo tobanka, nus saac.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaks.a': "Nasashadayda qadadu waa saacadda laba iyo tobanka. Nus saac ayaan haystaa.", // nieuw, nalezen (taalregels 12 dec 2026)
     // eight new lessons (26 November 2026).
     'l.firstweeks': "Toddobaadyadaada ugu horreeya", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "wareegga tusidda (qof ayaa ku tusa dhismaha oo dhan)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -948,7 +948,7 @@ const lang: HelpLanguageSource = {
     's.haveandbe.2': "Aniga ma ihi madaxa.", // nieuw, nalezen
     's.haveandbe.3': "Hadda ayaan bilaabay. Weli buddy ma haysto.", // nieuw, nalezen
     'c.haveandbe.q': "Wax yar oo waqti ah ma haysaa?", // nieuw, nalezen
-    'c.haveandbe.a': "Maya, raali ahow. Hadda maya.", // nieuw, nalezen
+    'c.haveandbe.a': "Maya, raali ahow. Hadda waqti ma hayo.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.onetofour': "Kow ilaa afar", // nieuw, nalezen
     'w.een': "kow (1)", // nieuw, nalezen
     'w.twee': "laba (2)", // nieuw, nalezen
@@ -978,7 +978,7 @@ const lang: HelpLanguageSource = {
     's.fivetoeight.2': "Lix iyo laba waa siddeed.", // nieuw, nalezen
     's.fivetoeight.3': "Shan jeer oo kale.", // nieuw, nalezen
     'c.fivetoeight.q': "Immisa saaxiib shaqo ayaa maanta jooga?", // nieuw, nalezen
-    'c.fivetoeight.a': "Siddeed: toddoba saaxiib shaqo iyo aniga.", // nieuw, nalezen
+    'c.fivetoeight.a': "Waxaan nahay siddeed: toddoba saaxiib shaqo iyo aniga.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.ninetotwelve': "Sagaal ilaa laba iyo toban", // nieuw, nalezen
     'w.negen': "sagaal (9)", // nieuw, nalezen
     'w.tien': "toban (10)", // nieuw, nalezen
@@ -988,7 +988,7 @@ const lang: HelpLanguageSource = {
     's.ninetotwelve.2': "Kow iyo toban mise laba iyo toban? Mar kale fadlan.", // nieuw, nalezen
     's.ninetotwelve.3': "Toban baan nahay.", // nieuw, nalezen
     'c.ninetotwelve.q': "Ma saacadda tobanka ayaad bilaabaysaa?", // nieuw, nalezen
-    'c.ninetotwelve.a': "Maya, saacadda sagaalka.", // nieuw, nalezen
+    'c.ninetotwelve.a': "Maya, waxaan bilaabayaa saacadda sagaalka.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.fourteen': "Afar iyo toban ilaa siddeed iyo toban", // nieuw, nalezen
     'w.veertien': "afar iyo toban (14)", // nieuw, nalezen
     'w.vijftien': "shan iyo toban (15)", // nieuw, nalezen

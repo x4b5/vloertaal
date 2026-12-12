@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'Ich bin mit dieser Aufgabe fertig.',
     's.task.3': 'Können Sie es noch einmal zeigen?',
     'd.task.q': 'Bist du fertig?',
-    'd.task.a': 'Fast. Noch fünf Minuten.',
+    'd.task.a': 'Fast. Ich brauche noch fünf Minuten.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'Kurz und klar', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'kurz', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'klar, deutlich', // nieuw, nalezen // nagelezen AI 28 nov
@@ -256,7 +256,7 @@ const t: CultureTranslation = {
     'w.bedoelen': "meinen", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "also (um zu prüfen, was du gehört hast)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "nachfragen (bis es klar ist)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Also zuerst die Kartons zählen und dann einpacken?", // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': "Ich muss also zuerst die Kartons zählen und dann einpacken?", // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': "Was meinst du mit diesem Wort?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Entschuldigung, red ruhig zu Ende.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Morgen fängst du schon um vier an.", // nieuw, nalezen // nagelezen AI 28 nov
