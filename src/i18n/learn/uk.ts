@@ -150,6 +150,8 @@ const t: CultureTranslation = {
     // u.communicate en u.feedback (5 november 2026).
     'd.explain.a.why': "Питають, що не так: ця відповідь каже, що сталося і що потрібно.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Незрозуміло, чи це жарт: краще запитати, ніж гадати.", // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "Питають, чи ти сердишся: ні, і що означає серйозне обличчя.", // nieuw, nalezen
+    'd.handsigns.a.why': "Питають про жести: зараз найважливіший, решту пізніше.", // nieuw, nalezen
     'd.calm.a.why': "Питають, чому не готово: спокійна причина і що робити спершу.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Хтось просить хвилинку: «так» і запитання, щоб людина могла розповісти.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Передзвонюєш після пропущеного дзвінка: привітання і чому ти дзвониш.", // nieuw, nalezen // nagelezen AI 22 nov

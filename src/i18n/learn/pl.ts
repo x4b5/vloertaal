@@ -150,6 +150,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 november 2026).
     'd.explain.a.why': "Pytanie, co jest nie tak: ta odpowiedź mówi co i czego potrzeba.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Nie wiadomo, czy to żart: lepiej zapytać, niż zgadywać.", // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "Pytanie, czy się złościsz: nie, i co znaczy poważna mina.", // nieuw, nalezen
+    'd.handsigns.a.why': "Pytanie o gesty: teraz najważniejszy, reszta później.", // nieuw, nalezen
     'd.calm.a.why': "Pytanie, dlaczego to nie jest gotowe: spokojny powód i co zrobić najpierw.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Ktoś prosi o chwilę: „tak” i pytanie, żeby ta osoba mogła opowiedzieć.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Oddzwaniasz po nieodebranym połączeniu: powitanie i powód telefonu.", // nieuw, nalezen // nagelezen AI 22 nov

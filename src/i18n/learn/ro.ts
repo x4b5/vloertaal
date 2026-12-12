@@ -150,6 +150,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 november 2026).
     'd.explain.a.why': "Întrebat ce nu e în regulă: răspunsul spune ce și de ce e nevoie.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Nu știi sigur dacă e o glumă: mai bine întrebi decât să ghicești.", // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "Întrebat dacă te-ai supărat: nu, și ce înseamnă fața serioasă.", // nieuw, nalezen
+    'd.handsigns.a.why': "Întrebat ce semne: acum cel mai important, restul mai târziu.", // nieuw, nalezen
     'd.calm.a.why': "Întrebat de ce nu e gata: un motiv spus calm și ce vine întâi.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Cineva cere puțin timp: un „da” și o întrebare, ca să poată povesti.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Suni înapoi după un apel pierdut: un salut și de ce suni.", // nieuw, nalezen // nagelezen AI 22 nov
