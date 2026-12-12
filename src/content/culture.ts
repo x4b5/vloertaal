@@ -96,6 +96,8 @@ export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
   // "Goed communiceren" (u.communicate, 5 November 2026).
   'c.explain': [0, 1, 2, 3], // the three steps: what is wrong, where, what you need
   'c.listen': [0, 1, 2, 3, 4, 5], // let them finish; look at them (in many countries not, out of respect); then say back what you heard
+  'c.bodylang': [0, 2, 3, 6, 8, 9], // handshake and smile; a nod is "I hear you", not "I understand"; crossed arms are not anger: ask
+  'c.handsigns': [0, 1, 4, 8, 9], // talking with hands; an open hand up is stop; thumbs up is good; each workplace its own signs: ask
   'c.calm': [0, 1, 2, 3], // everyone gets angry; someone angry at you: listen first, stay calm; you need not answer at once
   'c.talkintime': [0, 1, 5, 6, 7], // a small problem gets big; then suddenly angry or quitting; thinking of quitting: talk first, there is often a solution
   'c.reachable': [1, 2, 3, 4, 5], // the first who picks up or calls back gets the job; missed call: the same day; no phone at work: in your break

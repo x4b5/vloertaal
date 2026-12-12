@@ -128,6 +128,8 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   'u.communicate': { kind: 'A', lessons: {
     'l.explain': L('A', 'A'),
     'l.listen': L('A', 'A', 'de tip zegt "in many countries" en "here", zonder land'),
+    'l.bodylang': L('A', 'A', 'de tip zegt "here", zonder land; een hand geven en de afstand gelden in Vlaanderen ook'),
+    'l.handsigns': L('A', 'A', 'de tip zegt "here" en "every workplace", zonder land of regel; de duim omhoog betekent in Vlaanderen ook: goed'),
     'l.calm': L('A', 'A', 'de tip verwijst naar de lessen over respect en grenzen (in België met de preventieadviseur)'),
     'l.talkintime': L('A', 'A', 'de tip zegt "your benefit" en "a notice period" zonder wet of land (in België: de werkloosheidsuitkering bij vrijwillig ontslag, RVA; de opzegtermijn), en eindigt op de slotregel die de Belgische cursus zelf wisselt; de vertrouwenspersoon bestaat in België ook (naast de preventieadviseur psychosociale aspecten)'),
     'l.reachable': L('A', 'A', 'de tip zegt "the agency" (geen uitzendbureau of interimkantoor); "appen" en "het beltegoed" zeg je in Vlaanderen ook, al hoor je ook "sms’en" en "belkrediet" (nakijken door een Vlaamse NT2-docent)'),

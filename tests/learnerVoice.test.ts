@@ -330,6 +330,9 @@ const PENDING_RECORDING = new Set<string>([
   'Veertig. Maar op de lijst staat vijftig.',
   'Ik heb een artikel overgeslagen. Het vak was leeg.',
   'Niet aanraken. Ik meld het meteen.',
+  // "Lichaamstaal" and "Gebaren op de werkvloer" (u.communicate, 12 December 2026):
+  'Nee hoor. Ik denk even na.',
+  'Hand omhoog is stop. De rest laat ik zo zien.',
 ]);
 
 

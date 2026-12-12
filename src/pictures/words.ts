@@ -79,6 +79,7 @@ import groupCustomers from './groupCustomers';
 import groupDieren from './groupDieren';
 import groupHotel from './groupHotel';
 import groupBeeld from './groupBeeld';
+import groupBodylang from './groupBodylang';
 import groupAbstract from './groupAbstract';
 import groupHomeinstall from './groupHomeinstall';
 import groupEvbike from './groupEvbike';
@@ -238,6 +239,8 @@ const words: Record<string, () => JSX.Element> = {
   ...groupBeeld,
   // Abstract words in five families (the owner, 9 December 2026): one template per family.
   ...groupAbstract,
+  // "Lichaamstaal" and "Gebaren op de werkvloer" (u.communicate, 12 December 2026): their 10 drawn words.
+  ...groupBodylang,
 };
 export default words;
 export const url: string = import.meta.url;

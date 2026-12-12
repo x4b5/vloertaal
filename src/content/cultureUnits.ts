@@ -217,6 +217,62 @@ export const communicateUnit: Unit = {
       ],
     },
     {
+      // "Lichaamstaal" (the owner's request, 12 December 2026: lessons on gestures and body
+      // language, such as eye contact). Right after "Goed luisteren", which has "aankijken": here a
+      // nod means "I hear you" and not "I understand", a serious face or crossed arms are not
+      // anger, and a handshake and a smile greet. Not shaking hands is left out (the owner's choice,
+      // 12 December 2026). "aankijken" (l.listen) and "boos" (l.speakup) come back in the
+      // sentences, the chat and the tip; "beleefd" is a word of work.ts. Drawn (bodylang): the
+      // first five; "de lichaamstaal" has no one plain scene.
+      id: 'l.bodylang',
+      title: 'Body language',
+      words: [
+        { id: 'w.handgeven', nl: 'een hand geven', en: 'to shake hands', emoji: '🤝' },
+        { id: 'w.knikken', nl: 'knikken', en: 'to nod', emoji: '🙂' },
+        { id: 'w.glimlachen', nl: 'glimlachen', en: 'to smile', emoji: '😊' },
+        { id: 'w.armenoverelkaar', nl: 'de armen over elkaar', en: 'arms crossed', emoji: '🧍' },
+        { id: 'w.serieus', nl: 'serieus', en: 'serious (a serious face)', emoji: '😐' },
+        { id: 'w.lichaamstaal', nl: 'de lichaamstaal', en: 'body language', emoji: '🧍', picture: false },
+      ],
+      sentences: [
+        { id: 's.bodylang.1', nl: 'Ik kijk je aan, want ik luister.', en: 'I look at you, because I am listening.' },
+        { id: 's.bodylang.2', nl: 'Ik kijk serieus, maar ik ben niet boos.', en: 'I look serious, but I am not angry.' },
+        { id: 's.bodylang.3', nl: 'Ik geef haar een hand en zeg mijn naam.', en: 'I shake her hand and say my name.' },
+      ],
+      dialogues: [
+        chat(line('d.bodylang.q', 'Ben je boos?', 'Are you angry?'), line('d.bodylang.a', 'Nee hoor. Ik denk even na.', 'No, not at all. I am just thinking.')),
+      ],
+    },
+    {
+      // "Gebaren op de werkvloer" (the owner's request, 12 December 2026): talking with your hands
+      // where it is noisy or with ear protection. "stop", "langzaam" (l.understand), "komen"
+      // (l.explain), "het lawaai" and "de heftruck" are words of other lessons: here they come in
+      // the sentences and the tip. The official crane signals (w.signaalgever, l.permitwork) are
+      // apart: the tip says each workplace can have its own signs and to ask. Drawn (bodylang):
+      // all but "het gebaar", which has no one plain scene.
+      id: 'l.handsigns',
+      title: 'Hand signs at work',
+      words: [
+        { id: 'w.gebaar', nl: 'het gebaar', en: 'the hand sign, the gesture', emoji: '🤟', picture: false },
+        { id: 'w.duimomhoog', nl: 'de duim omhoog', en: 'thumbs up (OK, all good)', emoji: '👍' },
+        { id: 'w.zwaaien', nl: 'zwaaien', en: 'to wave', emoji: '👋' },
+        { id: 'w.verstaan', nl: 'verstaan', en: 'to hear (what someone says)', emoji: '👂' },
+        { id: 'w.omhoog', nl: 'omhoog', en: 'up', emoji: '⬆️' },
+        { id: 'w.omlaag', nl: 'omlaag', en: 'down', emoji: '⬇️' },
+      ],
+      sentences: [
+        { id: 's.handsigns.1', nl: 'Hier is veel lawaai. We praten met gebaren.', en: 'It is very noisy here. We talk with hand signs.' },
+        { id: 's.handsigns.2', nl: 'Ik versta je niet. Kun je het laten zien?', en: 'I cannot hear you. Can you show me?' },
+        { id: 's.handsigns.3', nl: 'Hand omhoog is stop. Duim omhoog is: alles goed.', en: 'A raised hand is stop. Thumbs up is: all good.' },
+      ],
+      dialogues: [
+        chat(
+          line('d.handsigns.q', 'Welke gebaren gebruiken jullie hier?', 'Which hand signs do you use here?'),
+          line('d.handsigns.a', 'Hand omhoog is stop. De rest laat ik zo zien.', 'A raised hand is stop. I will show you the rest in a moment.'),
+        ),
+      ],
+    },
+    {
       // "Rustig blijven": someone is angry at you, you get angry yourself, it is very busy. "boos"
       // (l.speakup), "rustig" (l.clear) and "praten" (l.speakup) are words of other lessons: here
       // they come in the sentences, the chat and the tip. Drawn: "nadenken" (Jada thinking, a
