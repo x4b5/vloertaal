@@ -951,6 +951,9 @@ export function wordCast(seed: string, kind: string): CharacterId {
  * voice in the chats: Amina's, or Bram's for a man; see learnerCharacter) never plays the other person.
  */
 export function tipCast(tip: CultureTip, gender?: Gender | null): CharacterId {
+  // A phrase that gives a colleague's name ("Hoi, ik ben Henk.") is theirs (the owner, 12 December 2026).
+  const named = namedSpeaker(tip.phrase.nl);
+  if (named) return named;
   const me = learnerCharacter(gender);
   const notMe = (ids: CharacterId[]) => ids.filter((c) => c !== me);
   const g = tipGender(tip);
