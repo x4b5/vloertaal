@@ -515,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Fără greșeli:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Ținta de azi', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Ținta de azi atinsă!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'Nou în cutia ta de scule:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'Cutia mea de scule', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'Termină o lecție cu joc. Atunci primești prima ta unealtă.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'Mai multe explicații', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Despre aceste sfaturi', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Un expert nu a verificat încă această explicație.', // nieuw, nalezen // nagelezen AI 28 nov

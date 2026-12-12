@@ -114,19 +114,8 @@ export function dayPoints(p: Pick<Progress, 'playDay'>, today: string): number {
   return p.playDay?.day === today ? p.playDay.points : 0;
 }
 
-/**
- * The toolbox: every lesson finished in the game mode puts the next tool in it, in this order
- * (word pictures that are already drawn and translated: the name is the word's own gloss).
- */
-export const TOOLS = [
-  'w.hamer', 'w.rolmaat', 'w.waterpas', 'w.schroevendraaier', 'w.handschaaf', 'w.handzaag', 'w.accuboor', 'w.duimstok',
-  'w.troffel', 'w.kwast', 'w.houtbeitel', 'w.afbreekmes', 'w.nijptang', 'w.waterpomptang', 'w.steeksleutel',
-  'w.momentsleutel', 'w.ijzerzaag', 'w.lijmkam', 'w.schuifmaat', 'w.spanningzoeker', 'w.striptang', 'w.bankschroef',
-  'w.gieter', 'w.tomatenschaar', 'w.krik', 'w.bandenspanningsmeter', 'w.trechter', 'w.takel', 'w.steekwagen', 'w.heftruck',
-] as const;
-
-/** The tools in the box after `lessons` lessons finished in the game mode. */
-export const toolsFor = (lessons: number): readonly string[] => TOOLS.slice(0, Math.min(lessons, TOOLS.length));
+/* The toolbox (a tool per lesson finished in the game mode) was removed on 12 December 2026 (the
+   owner: no added value). Progress.playLessons still counts those lessons. */
 
 /** What a finished lesson in the game mode brings: the moments its result shows. */
 export interface PlayOutcome {
@@ -137,13 +126,11 @@ export interface PlayOutcome {
   levelUp?: Level;
   /** The day's goal was reached with this lesson. */
   dayGoal: boolean;
-  /** The tool this lesson put in the box, or none (the box is full). */
-  tool?: string;
   /** All points now. */
   all: number;
 }
 
-/** A lesson finished in the game mode: its points (with the bonus), the day, the box; and what to show. */
+/** A lesson finished in the game mode: its points (with the bonus), the day, the count; and what to show. */
 export function finishPlayLesson<P extends Pick<Progress, 'playPoints' | 'playDay' | 'playLessons'>>(
   p: P, lessonPoints: number, perfect: boolean, today: string,
 ): { next: P; outcome: PlayOutcome } {
@@ -152,12 +139,11 @@ export function finishPlayLesson<P extends Pick<Progress, 'playPoints' | 'playDa
   const all = before + points;
   const dayBefore = dayPoints(p, today);
   const lessons = (p.playLessons ?? 0) + 1;
-  const tool = lessons <= TOOLS.length ? TOOLS[lessons - 1] : undefined;
   const lb = levelOf(before);
   const la = levelOf(all);
   return {
     next: { ...p, playPoints: all, playDay: { day: today, points: dayBefore + points }, playLessons: lessons },
-    outcome: { points, perfect, all, dayGoal: dayBefore < DAY_GOAL && dayBefore + points >= DAY_GOAL, tool, ...(la.n > lb.n ? { levelUp: la } : {}) },
+    outcome: { points, perfect, all, dayGoal: dayBefore < DAY_GOAL && dayBefore + points >= DAY_GOAL, ...(la.n > lb.n ? { levelUp: la } : {}) },
   };
 }
 

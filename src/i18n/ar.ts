@@ -514,9 +514,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'بلا أخطاء:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'هدف اليوم', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'تحقّق هدف اليوم!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'جديد في صندوق عدّتك:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'صندوق عدّتي', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: { m: 'أنهِ درساً مع لعبة. عندها تحصل على أول أداة لك.', f: 'أنهي درساً مع لعبة. عندها تحصلين على أول أداة لكِ.', x: 'بعد إنهاء درس مع لعبة تأتي أول أداة.' }, // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'مزيد من الشرح', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'عن هذه النصائح', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'لم يراجع خبيرٌ هذا الشرح بعد.', // nieuw, nalezen // nagelezen AI 28 nov

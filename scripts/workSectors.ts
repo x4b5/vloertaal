@@ -9,7 +9,6 @@ import { sectors, unitSector, type SectorId } from '../src/content/sectors';
 import { taalNlId } from '../src/content/taalBe/ids';
 import type { Lesson, Unit } from '../src/content/types';
 import { workTips } from '../src/content/workTips';
-import { TOOLS } from '../src/lib/play';
 
 /**
  * A help language's work translations in parts (vite.config.ts; the owner's request, 29 November
@@ -34,7 +33,7 @@ import { TOOLS } from '../src/lib/play';
  */
 
 /** Never in a sector's file: shown on screens that do not wait for the sector files (src/lib/workNeed.ts). */
-const CORE_ALWAYS: readonly string[] = [...TOOLS, ...phrasebookIds];
+const CORE_ALWAYS: readonly string[] = [...phrasebookIds];
 
 /** The translation ids a lesson shows: its words, sentences, chat lines and its tip's texts (src/content/workTips.ts). */
 export function lessonKeys(lesson: Lesson): string[] {

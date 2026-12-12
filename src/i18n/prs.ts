@@ -514,9 +514,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'بدون غلطی:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'هدف امروز', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'به هدف امروز رسیدید!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'نو در جعبهٔ افزار شما:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'جعبهٔ افزار من', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'یک درس را با بازی خلاص کنید. بعد اولین افزار خود را می‌گیرید.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'توضیح بیشتر', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'در بارهٔ این نکته‌ها', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'هنوز یک متخصص این توضیح را بررسی نکرده است.', // nieuw, nalezen // nagelezen AI 28 nov

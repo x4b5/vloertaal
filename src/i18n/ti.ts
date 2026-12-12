@@ -515,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'ብዘይ ጌጋ:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'ናይ ሎሚ ዕላማ', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'ናይ ሎሚ ዕላማ ተበጺሑ!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: { m: 'ሓድሽ ኣብ ሳንዱቕ መሳርሒኻ:', f: 'ሓድሽ ኣብ ሳንዱቕ መሳርሒኺ:', x: 'ሓድሽ ኣብ ሳንዱቕ መሳርሒኹም:' }, // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'ናተይ ሳንዱቕ መሳርሒ', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: { m: 'ምስ ጸወታ ሓደ ትምህርቲ ወድእ። ሽዑ ቀዳማይ መሳርሒኻ ትረኽብ።', f: 'ምስ ጸወታ ሓደ ትምህርቲ ወድኢ። ሽዑ ቀዳማይ መሳርሒኺ ትረኽቢ።', x: 'ምስ ጸወታ ሓደ ትምህርቲ ወድኡ። ሽዑ ቀዳማይ መሳርሒኹም ትረኽቡ።' }, // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'ተወሳኺ መብርሂ', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'ብዛዕባ እዞም ምኽርታት', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'እዚ መብርሂ ገና ብክኢላ ኣይተፈተሸን።', // nieuw, nalezen // nagelezen AI 28 nov
