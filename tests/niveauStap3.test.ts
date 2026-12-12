@@ -96,8 +96,9 @@ describe('"Zet het vooraan" in the lessons (PROGRESSION.front)', () => {
     for (const l of teaching.filter((x) => unitIndexOf(x) >= PROGRESSION.front)) {
       for (const recorded of [undefined, () => true]) {
         const ex = buildLesson(l, { review: false, seed: 3, speak: true, recorded });
-        const recall = ex.some((e) => e.kind === 'speak' && e.before);
-        expect(ex.length - ex.filter((e) => e.kind === 'tip' && e.part === 'say').length, l.id).toBeLessThanOrEqual(recall ? 22 : 21);
+        // One longer at most for each pick of three before a turn with no room left (8 and 12 December 2026).
+        const recall = (ex.some((e) => e.kind === 'speak' && e.before) ? 1 : 0) + (ex.some((e) => e.kind === 'chat' && e.work) ? 1 : 0);
+        expect(ex.length - ex.filter((e) => e.kind === 'tip' && e.part === 'say').length, l.id).toBeLessThanOrEqual(21 + recall);
       }
     }
   });

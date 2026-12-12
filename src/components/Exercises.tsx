@@ -1198,19 +1198,33 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
   // The colleague asks; "you" are a neutral person icon (MeAvatar), speaking with a voice that
   // follows the gender question (lib/voices.ts learnerVoice). The colleague talks while the line plays.
   const myVoice = learnerVoice(lang?.gender);
-  const them = castFor(prompt.id, colleaguesOf(lang?.gender));
-  useEffect(() => { autoSpeak(prompt.nl, false, 'nl', voiceFor(them)); }, [prompt, them]);
-  const themTalking = useTalking([prompt.nl]);
+  // The pick before "Wat zeg je?" on the sentence of "Probeer het vandaag" (lib/exercises.ts
+  // workPick): the tip's colleague, as on the turn after it, and the moment over their line.
+  const them = ex.work ? tipCast(ex.work.tip, lang?.gender) : castFor(prompt.id, colleaguesOf(lang?.gender));
+  const moment = ex.work ? mapText(gloss(ex.work.when.id, ex.work.when.en, lang), dropAsk) : undefined;
+  useEffect(() => { if (prompt.nl) autoSpeak(prompt.nl, false, 'nl', voiceFor(them)); }, [prompt, them]);
+  const themTalking = useTalking(prompt.nl ? [prompt.nl] : []);
   // After a right answer it's your turn: "you" say the reply (and talk while it is read out),
   // while the colleague listens. Before that you listen, then think about your answer.
   const replyTurn = verdict === 'right' && picked ? [picked.nl] : [];
   const meTalking = useTalking(replyTurn, replyTurn.length > 0);
   return (
     <div className="exercise">
-      <Prompt text={ui('completeChat', lang)} />
+      <Prompt text={ui(moment ? 'speakTurnPrompt' : 'completeChat', lang)} />
       <div className="chat">
         <div className="chat-row chat-them">
           <span className="chat-char"><Character who={them} mood={moodFor(verdict, 'idle', true)} talking={themTalking && !meTalking} /></span>
+          {moment ? (
+            <div className="chat-bubble situation-text say-work-when">
+              <span className="say-work-kicker"><Bi text={ui('workTryWhen', lang)} /></span>
+              {prompt.nl ? <SituationText text={moment} said={prompt.nl} who={them} lang={lang} /> : (
+                <span className="help-say-row">
+                  <Bi text={moment} />
+                  <HelpSay text={moment.help} lang={lang} />
+                </span>
+              )}
+            </div>
+          ) : (
           <div className="chat-bubble">
             <span className="chat-line" lang="nl"><SpokenWords text={prompt.nl} /></span>
             <SpeakButton glyph text={prompt.nl} help={lang} voice={voiceFor(them)} />
@@ -1226,6 +1240,7 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
               </span>
             )}
           </div>
+          )}
         </div>
         <div className="chat-row chat-me">
           <div className={`chat-bubble chat-bubble-me ${mine}`} aria-live="polite">
