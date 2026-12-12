@@ -126,6 +126,8 @@ const t: CultureTranslation = {
     'd.newcolleague.a.why': "\"Acho\" ainda não é certeza: pedir para ver confirma que funciona.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.explain.a.why': 'Perguntam o que está mal: esta resposta diz o quê, e o que é preciso.', // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': 'Não sabes se é uma piada: perguntar é melhor do que adivinhar.', // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "Perguntam se te zangaste: dizes que não, e explicas a cara séria.", // nieuw, nalezen
+    'd.handsigns.a.why': "Perguntam pelos gestos: agora o mais importante, o resto depois.", // nieuw, nalezen
     'd.calm.a.why': 'Perguntam porque não está feito: um motivo calmo, e o que vem primeiro.', // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': 'Alguém pede um momento: um sim, e uma pergunta para a pessoa poder contar.', // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': 'Ligas de volta depois de uma chamada perdida: um cumprimento, e porque ligas.', // nieuw, nalezen // nagelezen AI 22 nov

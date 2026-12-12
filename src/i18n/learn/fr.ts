@@ -126,6 +126,8 @@ const t: CultureTranslation = {
     'd.newcolleague.a.why': "“Je crois”, ce n’est pas encore sûr : demander à voir permet de vérifier que ça marche.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.explain.a.why': 'On demande ce qui ne va pas : cette réponse dit quoi, et ce qu’il faut.', // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': 'Tu ne sais pas si c’est une blague : demander vaut mieux que deviner.', // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "On te demande si tu es en colère : tu dis non, et tu expliques ton air sérieux.", // nieuw, nalezen
+    'd.handsigns.a.why': "On te demande les gestes : le plus important tout de suite, le reste plus tard.", // nieuw, nalezen
     'd.calm.a.why': 'On demande pourquoi ce n’est pas fini : une raison dite calmement, et ce qui passe d’abord.', // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': 'Quelqu’un demande un moment : un oui, et une question pour qu’il puisse raconter.', // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': 'Tu rappelles après un appel manqué : un bonjour, et pourquoi tu appelles.', // nieuw, nalezen // nagelezen AI 22 nov
