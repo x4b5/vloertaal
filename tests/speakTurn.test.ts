@@ -257,25 +257,15 @@ describe('"Wat zeg je?" on screen (Speaking.tsx)', () => {
     expect(review).toContain('ch-me');
   });
 
-  // 5 December 2026 (the owner's choice after the didactics review): instead of a free judgement,
-  // two fixed questions to check yourself, each a tap to tick; nothing is graded or blocked.
-  it('asks "Zei je alle woorden?" and "Zou je collega het verstaan?" after saying it, unticked, never blocking Continue', () => {
+  // 5 December 2026: two questions to check yourself ("Zei je alle woorden?", "Zou je collega het
+  // verstaan?"); removed 12 December 2026 (the owner: too much of a good thing).
+  it('asks no check-yourself questions after saying it', () => {
     const pl = getHelpLanguage('pl');
     const review = renderToStaticMarkup(createElement(SpeakExercise, { ex, lang: pl, onAnswer: () => {}, phaseForShot: 'review' }));
-    expect(review).toContain('say-check');
-    expect(review).toContain('Czy wszystkie słowa zostały powiedziane?');
-    expect(review).toContain('Czy koledzy z pracy by cię zrozumieli?');
-    expect(uiNl.speakCheckWords).toBe('Zei je alle woorden?');
-    expect(uiNl.speakCheckColleague).toBe('Zou je collega het verstaan?');
-    expect(review.match(/aria-pressed="false"/g)?.length).toBeGreaterThanOrEqual(2);
-    expect(review).not.toContain('say-check-q is-yes');
-    // Said out loud ("say it out loud", no recording): the questions once the answer was heard.
-    const off = renderToStaticMarkup(createElement(SpeakExercise, { ex, lang: pl, onAnswer: () => {}, phaseForShot: 'off' }));
-    expect(off).not.toContain('say-check');
+    expect(review).not.toContain('say-check');
+    expect(review).not.toContain('Czy wszystkie słowa zostały powiedziane?');
     const plain: Speak = { kind: 'speak', item: { ...findLesson('l.hello')!.lesson.sentences[0] } };
-    expect(renderToStaticMarkup(createElement(SpeakExercise, { ex: plain, lang: pl, onAnswer: () => {}, phaseForShot: 'off' }))).toContain('say-check');
-    // Before saying it: no questions yet.
-    expect(render('idle')).not.toContain('say-check');
+    expect(renderToStaticMarkup(createElement(SpeakExercise, { ex: plain, lang: pl, onAnswer: () => {}, phaseForShot: 'off' }))).not.toContain('say-check');
   });
 });
 
