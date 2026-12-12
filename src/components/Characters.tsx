@@ -1,6 +1,6 @@
 import { useEffect, useId, useLayoutEffect, useState } from 'react';
 import { stillMotion } from '../lib/calm';
-import { onSpeech } from '../lib/audio';
+import { onSpeech, onSpeechLength } from '../lib/audio';
 import { FACES, type Emotion, type Expr, type TalkFrame } from './Faces';
 import { BUST_SLEEVE, BUST_TORSO, Hand, limb, type HandPose } from '../pictures/kit';
 import { tipGender, type CultureTip } from '../content/tipTypes';
@@ -861,6 +861,16 @@ function prefersReducedMotion(): boolean {
 }
 
 /**
+ * Roughly how long a line takes at `speed` (the slider: 0.55 is slower), in ms: the guess until
+ * the clip's real length is known (onSpeechLength). Slower is longer in proportion, and so is the
+ * 8 s cap (the owner, 12 December 2026: at 0.55× the mouth stopped long before the voice).
+ */
+export function talkMs(text: string, slow: boolean, speed = 1): number {
+  const s = Math.max(0.25, speed);
+  return Math.min(((500 + text.length * 70) * (slow ? 1.6 : 1)) / s, 8000 / s);
+}
+
+/**
  * True while a character should move its mouth: for ~1.5 s when the exercise appears
  * (`intro`), and while one of its `lines` is being spoken aloud.
  * Never true with reduced motion, so the static pose stays calm.
@@ -881,21 +891,27 @@ export function useTalking(lines: string[], intro = true): boolean {
       if (left > 0) timer = window.setTimeout(update, left);
     };
     update();
-    const off = onSpeech((text, on, slow) => {
+    const off = onSpeech((text, on, slow, speed) => {
       if (!mine.has(text)) return;
       const now = Date.now();
       if (on) {
-        // Roughly how long the line takes; the end event cuts it short when it arrives.
-        const estimate = (500 + text.length * 70) * (slow ? 1.6 : 1);
-        until = Math.max(until, now + Math.min(estimate, 8000));
+        // Roughly how long the line takes at its speed; the end event cuts it short when it arrives.
+        until = Math.max(until, now + talkMs(text, slow, speed));
       } else {
         // The line ended (or failed to play): stop soon, but always finish the intro line.
         until = Math.max(introEnd, Math.min(until, now + 150));
       }
       update();
     });
+    // A recorded clip has started: its real length at the speed it plays replaces the guess.
+    const offLength = onSpeechLength((text, clipSeconds, rate) => {
+      if (!mine.has(text)) return;
+      until = Math.max(introEnd, Date.now() + (clipSeconds / (rate || 1)) * 1000);
+      update();
+    });
     return () => {
       off();
+      offLength();
       window.clearTimeout(timer);
     };
   }, [key, intro]);
