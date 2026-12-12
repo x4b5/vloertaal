@@ -149,6 +149,8 @@ const t: CultureTranslation = {
     // u.communicate en u.feedback (5 november 2026).
     'd.explain.a.why': "Sorunun ne olduğu soruluyor: bu cevap ne olduğunu ve neye ihtiyaç olduğunu söylüyor.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Şaka olup olmadığından emin değilsin: sormak, tahmin etmekten iyidir.", // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "Kızgın olup olmadığın soruluyor: hayır, bir de ciddi yüzün ne anlama geldiği.", // nieuw, nalezen
+    'd.handsigns.a.why': "Hangi işaretlerin kullanıldığı soruluyor: şimdi en önemlisi, gerisi sonra.", // nieuw, nalezen
     'd.calm.a.why': "Neden bitmediği soruluyor: sakin bir sebep, bir de önce ne yapılacağı.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Biri biraz zaman istiyor: bir evet, bir de anlatabilmesi için bir soru.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Cevapsız bir aramadan sonra geri arıyorsun: bir selam, bir de neden aradığın.", // nieuw, nalezen // nagelezen AI 22 nov

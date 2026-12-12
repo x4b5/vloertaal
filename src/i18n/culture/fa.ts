@@ -262,6 +262,30 @@ const t: CultureTranslation = {
     's.listen.3': "ببخشید، حرفت را تمام کن.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "فردا زود شروع می‌کنی، ساعت چهار.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "واقعاً؟ یا شوخی بود؟", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.bodylang': "زبان بدن", // nieuw, nalezen
+    'w.handgeven': "دست دادن", // nieuw, nalezen
+    'w.knikken': "سر تکان دادن (به نشانهٔ تأیید)", // nieuw, nalezen
+    'w.glimlachen': "لبخند زدن", // nieuw, nalezen
+    'w.armenoverelkaar': "دست به سینه (دست‌ها روی هم)", // nieuw, nalezen
+    'w.serieus': "جدی (قیافهٔ جدی)", // nieuw, nalezen
+    'w.lichaamstaal': "زبان بدن", // nieuw, nalezen
+    's.bodylang.1': "به تو نگاه می‌کنم، چون دارم گوش می‌دهم.", // nieuw, nalezen
+    's.bodylang.2': "جدی به نظر می‌رسم، ولی عصبانی نیستم.", // nieuw, nalezen
+    's.bodylang.3': "با او دست می‌دهم و اسمم را می‌گویم.", // nieuw, nalezen
+    'd.bodylang.q': "عصبانی هستی؟", // nieuw, nalezen
+    'd.bodylang.a': "نه، اصلاً. فقط دارم کمی فکر می‌کنم.", // nieuw, nalezen
+    'l.handsigns': "علامت‌های دست در محل کار", // nieuw, nalezen
+    'w.gebaar': "علامت دست، اشاره", // nieuw, nalezen
+    'w.duimomhoog': "شست بالا (یعنی: باشه، همه چیز خوب است)", // nieuw, nalezen
+    'w.zwaaien': "دست تکان دادن", // nieuw, nalezen
+    'w.verstaan': "شنیدن (حرف کسی را درست شنیدن)", // nieuw, nalezen
+    'w.omhoog': "بالا", // nieuw, nalezen
+    'w.omlaag': "پایین", // nieuw, nalezen
+    's.handsigns.1': "اینجا خیلی سر و صدا هست. با علامت‌های دست حرف می‌زنیم.", // nieuw, nalezen
+    's.handsigns.2': "صدایت را نمی‌شنوم. می‌توانی نشانم بدهی؟", // nieuw, nalezen
+    's.handsigns.3': "دست بالا یعنی ایست. شست بالا یعنی: همه چیز خوب است.", // nieuw, nalezen
+    'd.handsigns.q': "اینجا از چه علامت‌هایی استفاده می‌کنید؟", // nieuw, nalezen
+    'd.handsigns.a': "دست بالا یعنی ایست. بقیه را چند لحظه دیگر نشانت می‌دهم.", // nieuw, nalezen
     'l.calm': "آرام ماندن", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "فکر کردن (دربارهٔ چیزی)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "نفس کشیدن", // nieuw, nalezen // nagelezen AI 28 nov
@@ -350,6 +374,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "فوراً شروع کن به حرف زدن، تا یادت نرود.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "برای همه چیز سر تکان بده و هیچ سؤالی نپرس.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "وقتی حرفش تمام شد، کل کار را می‌دانی. دوباره گفتن نشان می‌دهد که گوش داده‌ای، و او هنوز می‌تواند اشتباهت را درست کند.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.bodylang': "بدنت هم حرف می‌زند", // nieuw, nalezen
+    'c.bodylang.b': "اینجا یک دست دادن کوتاه و یک لبخند، سلام معمولی است. به کسی که با تو حرف می‌زند نگاه کن: این نشان می‌دهد که گوش می‌دهی. سر تکان دادن یعنی «می‌شنوم». معنی‌اش «فهمیدم» نیست. مطمئن نیستی؟ بگو. دست به سینه بودن یا قیافهٔ جدی معمولاً به این معنی نیست که کسی عصبانی است. شاید سردش است، خسته است یا دارد فکر می‌کند. مطمئن نیستی؟ بپرس: «Is er iets?». وقتی با هم حرف می‌زنید، آدم‌ها معمولاً حدود یک بازو از هم فاصله دارند.", // nieuw, nalezen
+    'c.bodylang.p': "دارم سر تکان می‌دهم، ولی هنوز نفهمیده‌ام.", // nieuw, nalezen
+    'c.bodylang.s': "یک همکار دست به سینه ایستاده و لبخند نمی‌زند. آیا از دست تو عصبانی است؟ چه کار می‌کنی؟", // nieuw, nalezen
+    'c.bodylang.o1': "بپرس: «Is er iets?»", // nieuw, nalezen
+    'c.bodylang.o2': "تمام روز از او دوری کن.", // nieuw, nalezen
+    'c.bodylang.o3': "تو هم با عصبانیت نگاهش کن.", // nieuw, nalezen
+    'c.bodylang.w': "دست به سینه بودن و قیافهٔ جدی اغلب معنی خاصی ندارد. شاید سردش است یا دارد فکر می‌کند. وقتی بپرسی، می‌فهمی.", // nieuw, nalezen
+    'c.handsigns': "حرف زدن با دست‌ها", // nieuw, nalezen
+    'c.handsigns.b': "جایی که سر و صدا زیاد است، یا وقتی محافظ گوش داری، آدم‌ها با دست‌هایشان حرف می‌زنند. دست باز رو به بالا یعنی ایست. دستی که به طرف تو تکان می‌خورد یعنی بیا. دست صافی که آرام پایین می‌رود یعنی آهسته‌تر. شست بالا یعنی باشه، همه چیز خوب است. دست پشت گوش یعنی: صدایت را نمی‌شنوم. در بعضی کشورها شست بالا بی‌ادبی است. اینجا یعنی: خوب. هر محل کاری ممکن است علامت‌های خودش را داشته باشد، مثلاً برای جرثقیل. بپرس اینجا از چه علامت‌هایی استفاده می‌شود. مطمئن نیستی یک علامت یعنی چه؟ بایست و بپرس.", // nieuw, nalezen
+    'c.handsigns.p': "کدام علامت دست یعنی ایست؟", // nieuw, nalezen
+    'c.handsigns.s': "یک رانندهٔ لیفتراک دست بازش را رو به تو بالا می‌گیرد. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.handsigns.o1': "بایست و صبر کن.", // nieuw, nalezen
+    'c.handsigns.o2': "تو هم دست تکان بده و به راهت ادامه بده.", // nieuw, nalezen
+    'c.handsigns.o3': "سریع از کنارش رد شو، از سر راه برو کنار.", // nieuw, nalezen
+    'c.handsigns.w': "دست باز رو به بالا یعنی ایست. شاید راننده چیزی می‌بیند که تو نمی‌بینی. صبر کن تا نشان بدهد که می‌توانی بروی.", // nieuw, nalezen
     'c.calm': "آرام بمان، حتی وقتی سخت است", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "همه گاهی عصبانی می‌شوند، سر کار هم. کسی از دستت عصبانی است؟ اول گوش کن، و آرام بمان. لازم نیست فوراً جواب بدهی: «Mag ik even nadenken?». خودت داری عصبانی می‌شوی؟ آرام نفس بکش، و بگو: «Kunnen we straks praten?». بعد وقتی هر دو آرام شدید حرف بزنید. خیلی شلوغ است؟ بپرس اول چه کاری باید انجام شود. داد زدن، تهدید یا هل دادن سر کار هیچ‌وقت قابل قبول نیست. بگو بس است، و به سرپرستت خبر بده (بیشتر در درس‌های «احترام به همه» و «عبور از حد و مرز»).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "فکر می‌کنم سوءتفاهم شده.", // nieuw, nalezen // nagelezen AI 22 nov

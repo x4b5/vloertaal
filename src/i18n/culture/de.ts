@@ -261,6 +261,30 @@ const t: CultureTranslation = {
     's.listen.3': "Entschuldigung, red ruhig zu Ende.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Morgen fängst du schon um vier an.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "Wirklich? Oder war das ein Witz?", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.bodylang': "Körpersprache", // nieuw, nalezen
+    'w.handgeven': "die Hand geben", // nieuw, nalezen
+    'w.knikken': "nicken", // nieuw, nalezen
+    'w.glimlachen': "lächeln", // nieuw, nalezen
+    'w.armenoverelkaar': "die Arme verschränkt", // nieuw, nalezen
+    'w.serieus': "ernst (ein ernstes Gesicht)", // nieuw, nalezen
+    'w.lichaamstaal': "die Körpersprache", // nieuw, nalezen
+    's.bodylang.1': "Ich schaue dich an, weil ich zuhöre.", // nieuw, nalezen
+    's.bodylang.2': "Ich schaue ernst, aber ich bin nicht wütend.", // nieuw, nalezen
+    's.bodylang.3': "Ich gebe ihr die Hand und sage meinen Namen.", // nieuw, nalezen
+    'd.bodylang.q': "Bist du wütend?", // nieuw, nalezen
+    'd.bodylang.a': "Nein, gar nicht. Ich denke nur kurz nach.", // nieuw, nalezen
+    'l.handsigns': "Handzeichen bei der Arbeit", // nieuw, nalezen
+    'w.gebaar': "das Handzeichen, die Geste", // nieuw, nalezen
+    'w.duimomhoog': "Daumen hoch (okay, alles gut)", // nieuw, nalezen
+    'w.zwaaien': "winken", // nieuw, nalezen
+    'w.verstaan': "verstehen (hören, was jemand sagt)", // nieuw, nalezen
+    'w.omhoog': "nach oben, hoch", // nieuw, nalezen
+    'w.omlaag': "nach unten, runter", // nieuw, nalezen
+    's.handsigns.1': "Hier ist es sehr laut. Wir reden mit Handzeichen.", // nieuw, nalezen
+    's.handsigns.2': "Ich verstehe dich nicht. Kannst du es mir zeigen?", // nieuw, nalezen
+    's.handsigns.3': "Hand hoch heißt Stopp. Daumen hoch heißt: alles gut.", // nieuw, nalezen
+    'd.handsigns.q': "Welche Handzeichen benutzt ihr hier?", // nieuw, nalezen
+    'd.handsigns.a': "Hand hoch heißt Stopp. Den Rest zeige ich dir gleich.", // nieuw, nalezen
     'l.calm': "Ruhig bleiben", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "nachdenken (über etwas)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "atmen", // nieuw, nalezen // nagelezen AI 28 nov
@@ -313,6 +337,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "Fang sofort an zu reden, damit du es nicht vergisst.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "Nick zu allem und frag nichts.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "Wenn sie fertig ist, kennst du die ganze Aufgabe. Wenn du es wiederholst, zeigst du, dass du zugehört hast, und sie kann dich noch korrigieren.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.bodylang': "Dein Körper redet mit", // nieuw, nalezen
+    'c.bodylang.b': "Hier sind ein kurzer Händedruck und ein Lächeln eine normale Begrüßung. Schau die Person an, die mit dir spricht: Das zeigt, dass du zuhörst. Ein Nicken bedeutet „Ich höre dich“. Es bedeutet nicht „Ich habe es verstanden“. Nicht sicher? Sag es. Verschränkte Arme oder ein ernstes Gesicht bedeuten meistens nicht, dass jemand wütend ist. Vielleicht ist der Person kalt, oder sie ist müde oder denkt nach. Nicht sicher? Frag: „Is er iets?“ Wenn ihr miteinander redet, stehen die Leute meistens etwa eine Armlänge voneinander entfernt.", // nieuw, nalezen
+    'c.bodylang.p': "Ich nicke, aber ich verstehe es noch nicht.", // nieuw, nalezen
+    'c.bodylang.s': "Ein Kollege steht mit verschränkten Armen da und lächelt nicht. Ist er wütend auf dich? Was machst du?", // nieuw, nalezen
+    'c.bodylang.o1': "Frag: „Is er iets?“", // nieuw, nalezen
+    'c.bodylang.o2': "Geh ihm den ganzen Tag aus dem Weg.", // nieuw, nalezen
+    'c.bodylang.o3': "Schau wütend zurück.", // nieuw, nalezen
+    'c.bodylang.w': "Verschränkte Arme und ein ernstes Gesicht bedeuten oft nichts. Vielleicht ist ihm kalt oder er denkt nach. Wenn du fragst, weißt du es.", // nieuw, nalezen
+    'c.handsigns': "Mit den Händen reden", // nieuw, nalezen
+    'c.handsigns.b': "Wo es laut ist oder wenn du Gehörschutz trägst, reden die Leute mit den Händen. Eine offene Hand nach oben bedeutet Stopp. Eine Hand, die zu dir hin winkt, bedeutet: Komm. Eine flache Hand, die sich langsam nach unten bewegt, bedeutet langsamer. Ein Daumen nach oben bedeutet okay, alles gut. Eine Hand hinter dem Ohr bedeutet: Ich verstehe dich nicht. In manchen Ländern ist ein Daumen nach oben unhöflich. Hier bedeutet er: gut. Jeder Betrieb kann eigene Zeichen haben, zum Beispiel für den Kran. Frag, welche Zeichen hier gelten. Du weißt nicht genau, was ein Zeichen bedeutet? Bleib stehen und frag nach.", // nieuw, nalezen
+    'c.handsigns.p': "Welches Handzeichen bedeutet Stopp?", // nieuw, nalezen
+    'c.handsigns.s': "Ein Gabelstaplerfahrer hebt dir eine offene Hand entgegen. Was machst du?", // nieuw, nalezen
+    'c.handsigns.o1': "Bleib stehen und warte.", // nieuw, nalezen
+    'c.handsigns.o2': "Wink zurück und geh weiter.", // nieuw, nalezen
+    'c.handsigns.o3': "Geh schnell vorbei, aus dem Weg.", // nieuw, nalezen
+    'c.handsigns.w': "Eine offene Hand nach oben bedeutet Stopp. Der Fahrer sieht vielleicht etwas, das du nicht siehst. Warte, bis er dir zeigt, dass du weitergehen kannst.", // nieuw, nalezen
     'c.calm': "Bleib ruhig, auch wenn es schwer ist", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "Jeder wird mal wütend, auch bei der Arbeit. Ist jemand wütend auf dich? Hör zuerst zu und bleib ruhig. Du musst nicht sofort antworten: „Mag ik even nadenken?“ Wirst du selbst wütend? Atme langsam und sag: „Kunnen we straks praten?“ Redet dann, wenn ihr beide ruhig seid. Sehr viel los? Frag, was zuerst gemacht werden muss. Schreien, Drohungen oder Schubsen sind bei der Arbeit nie in Ordnung. Sag Stopp und sag es deinem Vorgesetzten (mehr in den Lektionen „Respekt für alle“ und „Grenzen überschreiten“).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "Ich glaube, das ist ein Missverständnis.", // nieuw, nalezen // nagelezen AI 22 nov

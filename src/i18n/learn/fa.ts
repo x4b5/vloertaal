@@ -149,6 +149,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 nov 2026)
     'd.explain.a.why': "پرسیده‌اند چه مشکلی هست: این جواب می‌گوید چه شده، و چه لازم است.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "مطمئن نیستی شوخی است یا نه: پرسیدن بهتر از حدس زدن است.", // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "پرسیده‌اند عصبانی هستی یا نه: نه، و اینکه قیافهٔ جدی یعنی چه.", // nieuw, nalezen
+    'd.handsigns.a.why': "پرسیده‌اند کدام علامت‌ها: مهم‌ترینش حالا، بقیه بعداً.", // nieuw, nalezen
     'd.calm.a.why': "پرسیده‌اند چرا تمام نشده: یک دلیل آرام، و اینکه اول چه کاری است.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "کسی کمی وقت می‌خواهد: یک بله، و یک سؤال تا بتواند تعریف کند.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "زنگ زدن بعد از یک تماس بی‌پاسخ: یک سلام، و اینکه چرا زنگ می‌زنی.", // nieuw, nalezen // nagelezen AI 22 nov
