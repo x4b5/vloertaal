@@ -12,7 +12,7 @@ import { getHelpLanguage } from '../src/i18n/all';
 import { uiEn } from '../src/i18n/types';
 import { uiNl } from '../src/i18n/nl';
 import { buildLesson, type Exercise } from '../src/lib/exercises';
-import { followSayAloud, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, SAY_EARLY_MS, turnMs } from '../src/lib/sayAloud';
+import { ECHO_GAP_MS, echoAfterMs, followSayAloud, TURN_BAR_DELAY_MS, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, SAY_EARLY_MS, turnMs } from '../src/lib/sayAloud';
 import { loadPictures } from '../src/pictures';
 
 /*
@@ -22,7 +22,8 @@ import { loadPictures } from '../src/pictures';
  *  - without sound, or when nothing can play the word: "Zeg het zachtjes, of in je hoofd.", at once;
  *  - only on the intro card: never in a choice, a listening question, a review; not in Werkregels;
  *  - no button of its own (max. 3 per screen), and its place is kept while it waits (no jump);
- *  - the dots light up once (about 2 s) and stand still; less motion stops them (styles.css).
+ *  - the lips and their waves move once (about 2 s) and stand still; less motion stops them (styles.css);
+ *  - once the bar is full, the word sounds once more ("Klopte het?"), unless the learner acts.
  */
 
 type SpeechFn = (text: string, speaking: boolean, slow: boolean) => void;
@@ -30,15 +31,21 @@ type SpeechFn = (text: string, speaking: boolean, slow: boolean) => void;
 function fakeEnv(stillIn = 0) {
   const speech = new Set<SpeechFn>();
   const net = new Set<() => void>();
+  const acts = new Set<() => void>();
+  const echoes: string[] = [];
   return {
     env: {
       stillIn: () => stillIn,
       onSpeech: (fn: SpeechFn) => { speech.add(fn); return () => { speech.delete(fn); }; },
       onSoundNeedsInternet: (fn: () => void) => { net.add(fn); return () => { net.delete(fn); }; },
+      speak: (text: string) => { echoes.push(text); },
+      onUserAct: (fn: () => void) => { acts.add(fn); return () => { acts.delete(fn); }; },
     },
     say: (text: string, speaking: boolean) => speech.forEach((fn) => fn(text, speaking, false)),
     noNet: () => net.forEach((fn) => fn()),
-    listeners: () => speech.size + net.size,
+    tap: () => acts.forEach((fn) => fn()),
+    echoes,
+    listeners: () => speech.size + net.size + acts.size,
   };
 }
 
@@ -297,20 +304,122 @@ describe('the "your turn" dots (styles.css)', () => {
     }
   });
 
-  it('light up once, only while pulsing, about 2 s in all, and end standing still', () => {
-    // The dots only: "Jouw beurt" (the label and its bar) has its own test below.
-    const moving = rules.filter((r) => r.sel.includes('say-aloud-dots') && /\banimation(-delay)?\b/.test(r.body));
+  it('the lips and their waves move once, only while pulsing, about 2 s in all, and end standing still', () => {
+    // No dots any more (12 December 2026): on a phone they read as "busy" or "more".
+    expect(rules.some((r) => r.sel.includes('say-aloud-dots'))).toBe(false);
+    const moving = rules.filter((r) => r.sel.includes('say-icon') && /\banimation(-delay)?\b/.test(r.body));
     expect(moving.length).toBeGreaterThan(0);
     for (const r of moving) expect(r.sel).toContain('.is-pulsing');
-    const main = moving.find((r) => /animation\s*:/.test(r.body))!;
-    const decl = /animation\s*:\s*([^;]+)/.exec(main.body)![1];
-    expect(decl).not.toMatch(/infinite|!important/);
-    expect(decl).toMatch(/\bbackwards\b/);
-    const times = [...decl.matchAll(/(\d*\.?\d+)s\b/g)].map((m) => Number(m[1]));
-    const delays = moving.flatMap((r) => [...r.body.matchAll(/animation-delay\s*:\s*(\d*\.?\d+)s/g)].map((m) => Number(m[1])));
-    const total = times[0] + Math.max(0, ...delays);
-    expect(total).toBeGreaterThanOrEqual(1.5);
-    expect(total).toBeLessThanOrEqual(2.5);
+    let end = 0;
+    for (const r of moving) {
+      const decl = /animation\s*:\s*([^;]+)/.exec(r.body)?.[1];
+      if (decl) expect(decl).not.toMatch(/infinite|!important/);
+      const times = [...(decl ?? '').matchAll(/(\d*\.?\d+)s\b/g)].map((m) => Number(m[1]));
+      const delays = [...r.body.matchAll(/animation-delay\s*:\s*(\d*\.?\d+)s/g)].map((m) => Number(m[1]));
+      if (times.length) end = Math.max(end, times[0] + Math.max(times[1] ?? 0, ...delays));
+    }
+    // The second wave: the first's length after its own delay.
+    const wave = moving.find((r) => /animation\s*:/.test(r.body) && r.sel.includes('wave'))!;
+    const waveLen = Number(/(\d*\.?\d+)s/.exec(/animation\s*:\s*([^;]+)/.exec(wave.body)![1])![1]);
+    const later = moving.flatMap((r) => [...r.body.matchAll(/animation-delay\s*:\s*(\d*\.?\d+)s/g)].map((m) => Number(m[1])));
+    end = Math.max(end, waveLen + Math.max(0, ...later));
+    expect(end).toBeGreaterThanOrEqual(1.5);
+    expect(end).toBeLessThanOrEqual(2.5);
+  });
+
+  it('the icon is the lips with sound waves, darker than before, mirrored in a right-to-left language', () => {
+    const hesje = findLesson('l.gear')!.lesson.words[3];
+    const out = renderToStaticMarkup(createElement(IntroCard as never, { ex: { kind: 'intro', word: hesje }, lang: getHelpLanguage('tr', 'f'), onAnswer: () => {}, soundOff: true } as never));
+    const line = /<p class="say-aloud[^"]*"[\s\S]*?<\/p>/.exec(out)?.[0] ?? '';
+    expect(line).toContain('say-icon');
+    expect((line.match(/say-icon-wave/g) ?? []).length).toBe(2);
+    expect(line).toMatch(/height="28"/);
+    expect(rules.find((r) => r.sel === '.say-aloud > .icon')?.body).toMatch(/var\(--ink\)/);
+    expect(rules.some((r) => r.sel.includes("[dir='rtl'] .say-icon") && /scaleX\(-1\)/.test(r.body))).toBe(true);
+  });
+});
+
+describe('"Klopte het?": the word once more after the bar (sayAloud.ts, 12 December 2026)', () => {
+  /** The word sounds and ends: the sign follows SAY_SETTLE_MS later. */
+  const sound = (t: ReturnType<typeof follow>) => { t.say('het hesje', true); t.say('het hesje', false); vi.advanceTimersByTime(SAY_SETTLE_MS + 1); };
+
+  it('comes once the bar is full, once per card, and is not a new turn', () => {
+    vi.useFakeTimers();
+    const t = follow('aloud');
+    sound(t);
+    expect(t.pulses()).toBe(1);
+    vi.advanceTimersByTime(echoAfterMs('het hesje') - 1);
+    expect(t.echoes).toEqual([]);
+    vi.advanceTimersByTime(1);
+    expect(t.echoes).toEqual(['het hesje']);
+    // The echo sounds: no sign, no bar, no second echo.
+    sound(t);
+    vi.advanceTimersByTime(10_000);
+    expect(t.pulses()).toBe(1);
+    // The learner plays it again: a turn as before, but the echo was had.
+    sound(t);
+    vi.advanceTimersByTime(10_000);
+    expect(t.pulses()).toBe(2);
+    expect(t.echoes).toEqual(['het hesje']);
+    t.stop();
+    vi.useRealTimers();
+  });
+
+  it('comes later for a longer sentence: after the bar, which lasts as long as saying it', () => {
+    expect(echoAfterMs('het hesje')).toBe(TURN_BAR_DELAY_MS + turnMs('het hesje') + ECHO_GAP_MS);
+    expect(echoAfterMs('Sta niet op de bovenste treden.')).toBeGreaterThan(echoAfterMs('de helm'));
+  });
+
+  it('a tap or a key (the speaker, "Neem jezelf op", Continue) takes over: no echo on this card', () => {
+    vi.useFakeTimers();
+    const t = follow('aloud');
+    sound(t);
+    t.tap();
+    vi.advanceTimersByTime(10_000);
+    expect(t.echoes).toEqual([]);
+    sound(t);
+    vi.advanceTimersByTime(10_000);
+    expect(t.echoes).toEqual([]);
+    t.stop();
+    vi.useRealTimers();
+  });
+
+  it('a tap before the turn changes nothing: the echo still comes after it', () => {
+    vi.useFakeTimers();
+    const t = follow('aloud');
+    t.tap();
+    sound(t);
+    vi.advanceTimersByTime(10_000);
+    expect(t.echoes).toEqual(['het hesje']);
+    t.stop();
+    vi.useRealTimers();
+  });
+
+  it('another sound starting (the meaning read out) takes over too', () => {
+    vi.useFakeTimers();
+    const t = follow('aloud');
+    sound(t);
+    t.say('vest', true);
+    vi.advanceTimersByTime(10_000);
+    expect(t.echoes).toEqual([]);
+    t.stop();
+    vi.useRealTimers();
+  });
+
+  it('never without sound, and never after the card is left', () => {
+    vi.useFakeTimers();
+    const quiet = follow('quiet');
+    vi.advanceTimersByTime(20_000);
+    expect(quiet.pulses()).toBe(1);
+    expect(quiet.echoes).toEqual([]);
+    quiet.stop();
+    const left = follow('aloud');
+    sound(left);
+    left.stop();
+    vi.advanceTimersByTime(20_000);
+    expect(left.echoes).toEqual([]);
+    expect(left.listeners()).toBe(0);
+    vi.useRealTimers();
   });
 });
 

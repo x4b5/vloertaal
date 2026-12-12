@@ -412,6 +412,23 @@ export const MouthIcon = (p: IconProps) => (
   </Svg>
 );
 
+/**
+ * "Zeg het hardop" (src/components/Exercises.tsx SayAloudLine): the lips, with two sound waves
+ * coming out (the owner, 12 December 2026: it replaces three dots, which on a phone read as
+ * "busy" or "more"). Standing still it already says "speak"; on "your turn" the lips move and
+ * the waves light up one after the other (styles.css). Wider than high: `size` is its height.
+ */
+export const SayIcon = ({ size = 24, className }: IconProps) => (
+  <svg className={`icon say-icon ${className ?? ''}`} viewBox="0 0 34 24" width={Math.round((size * 34) / 24)} height={size} aria-hidden focusable="false">
+    <g className="say-icon-lips">
+      <path d="M2.6 12c2.4-3.6 5.2-5.2 7.3-4.5.8.3 1.4.9 2.1.9s1.3-.6 2.1-.9c2.1-.7 4.9.9 7.3 4.5-2.4 4-5.6 5.8-9.4 5.8S5 16 2.6 12z" {...stroke} strokeWidth={2.4} />
+      <path d="M5.4 12.1c2.2.9 4.4 1.3 6.6 1.3s4.4-.4 6.6-1.3" {...stroke} strokeWidth={2.2} />
+    </g>
+    <path className="say-icon-wave" d="M25 9.2a3.6 3.6 0 0 1 0 5.6" {...stroke} strokeWidth={2.4} />
+    <path className="say-icon-wave" d="M28.6 6.4a7.4 7.4 0 0 1 0 11.2" {...stroke} strokeWidth={2.4} />
+  </svg>
+);
+
 /** Writing: a pencil (dictation's "I can't write this yet"). */
 export const PencilIcon = (p: IconProps) => (
   <Svg {...p}>
