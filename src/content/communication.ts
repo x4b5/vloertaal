@@ -25,8 +25,10 @@ export const COMMUNICATION: readonly CommunicationTopic[] = [
   },
   {
     unit: 'u.communicate', titleNl: 'Goed communiceren', lessons: [
-      ['l.explain', 'Zeggen wat er mis is'], ['l.listen', 'Goed luisteren'], ['l.calm', 'Rustig blijven'],
-      ['l.talkintime', 'Praat er op tijd over'], ['l.reachable', 'Bereikbaar zijn'],
+      ['l.explain', 'Zeggen wat er mis is'], ['l.listen', 'Goed luisteren'],
+      // 12 December 2026.
+      ['l.bodylang', 'Lichaamstaal'], ['l.handsigns', 'Gebaren op de werkvloer'],
+      ['l.calm', 'Rustig blijven'], ['l.talkintime', 'Praat er op tijd over'], ['l.reachable', 'Bereikbaar zijn'],
     ],
   },
   {

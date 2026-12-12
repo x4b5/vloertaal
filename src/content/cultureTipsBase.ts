@@ -581,6 +581,43 @@ export const baseTips: CultureTip[] = [
     ],
     why: { id: 'c.listen.w', en: 'When she has finished, you know the whole task. Saying it back shows that you listened, and she can still correct you.' },
   }),
+  // "Lichaamstaal" (the owner's request, 12 December 2026). Looking at someone is in c.listen and
+  // the handshake on the first day in c.names: here they are said in a few words, and the tip is
+  // about what people often read wrong: a nod, a serious face, crossed arms, and the distance.
+  // Not shaking hands is left out (the owner's choice, 12 December 2026).
+  tip({
+    id: 'c.bodylang',
+    lessonId: 'l.bodylang',
+    emoji: '🧍',
+    title: 'Your body talks too',
+    body: 'Here, a short handshake and a smile are a normal greeting. Look at the person who talks to you: that shows that you are listening. A nod means "I hear you". It does not mean "I understand". Not sure? Say it. Crossed arms or a serious face usually do not mean that someone is angry. Maybe they are cold, tired or thinking. Not sure? Ask: "Is er iets?" When you talk, people usually stand about an arm apart.',
+    phrase: { id: 'c.bodylang.p', nl: 'Ik knik, maar ik begrijp het nog niet.', en: 'I am nodding, but I do not understand it yet.' },
+    situation: { id: 'c.bodylang.s', en: 'A colleague stands with crossed arms and does not smile. Is he angry with you? What do you do?' },
+    options: [
+      { id: 'c.bodylang.o1', en: 'Ask: "Is er iets?"', best: true },
+      { id: 'c.bodylang.o2', en: 'Stay away from him all day.', best: false },
+      { id: 'c.bodylang.o3', en: 'Look angry back.', best: false },
+    ],
+    why: { id: 'c.bodylang.w', en: 'Crossed arms and a serious face often mean nothing. Maybe he is cold or thinking. When you ask, you know.' },
+  }),
+  // "Gebaren op de werkvloer" (the owner's request, 12 December 2026): the common hand signs where
+  // it is noisy. The official signs for the crane (l.permitwork, the signaalgever) and the
+  // forklift are the workplace's own: the tip says to ask which signs are used here.
+  tip({
+    id: 'c.handsigns',
+    lessonId: 'l.handsigns',
+    emoji: '✋',
+    title: 'Talking with your hands',
+    body: 'Where it is noisy, or when you wear ear protection, people talk with their hands. An open hand up means stop. A hand that waves towards you means come. A flat hand that moves slowly down means slower. A thumb up means OK, all good. A hand behind your ear means: I cannot hear you. In some countries a thumb up is rude. Here it means: good. Every workplace can have its own signs, for example for the crane. Ask which signs are used here. Not sure what a sign means? Stop, and ask.',
+    phrase: { id: 'c.handsigns.p', nl: 'Welk gebaar is stop?', en: 'Which hand sign is stop?' },
+    situation: { id: 'c.handsigns.s', en: 'A forklift driver holds up an open hand towards you. What do you do?' },
+    options: [
+      { id: 'c.handsigns.o1', en: 'Stop and wait.', best: true },
+      { id: 'c.handsigns.o2', en: 'Wave back and walk on.', best: false },
+      { id: 'c.handsigns.o3', en: 'Walk past quickly, out of the way.', best: false },
+    ],
+    why: { id: 'c.handsigns.w', en: 'An open hand up means stop. The driver may see something you do not see. Wait until they show that you can go.' },
+  }),
   // "Rustig blijven": someone is angry at you, you get angry yourself, it is very busy. No
   // judgement of anger. Shouting, threats and pushing: only pointed to the lessons that already
   // have it (c.respect "Respect for everyone", c.boundaries "Crossing the line", with the

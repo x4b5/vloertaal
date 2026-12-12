@@ -39,6 +39,8 @@ const reasons: Record<string, string> = {
   // "Goed communiceren" (u.communicate, 5 November 2026).
   'd.explain.a': 'Asked what is wrong: this reply says what, and what is needed.',
   'd.listen.a': 'Not sure if it is a joke: asking is better than guessing.',
+  'd.bodylang.a': 'Asked if you are angry: no, and what the serious face means.',
+  'd.handsigns.a': 'Asked which signs: the most important one now, the rest later.',
   'd.calm.a': 'Asked why it is not done: a calm reason, and what comes first.',
   'd.talkintime.a': 'Someone asks for a moment: a yes, and a question so they can tell it.',
   'd.reachable.a': 'Calling back after a missed call: a greeting, and why you call.',

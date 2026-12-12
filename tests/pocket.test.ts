@@ -2955,6 +2955,9 @@ describe('pocket card phrases', () => {
       'Er lekt een fles bij de gevaarlijke stoffen.',
       'Niet aanraken. Ik meld het meteen.',
       'Er lekt iets. Blijf weg!',
+      // "Lichaamstaal" and "Gebaren op de werkvloer" (u.communicate, 12 December 2026), with their tips' phrases:
+      'Ik knik, maar ik begrijp het nog niet.',
+      'Welk gebaar is stop?',
     ]);
     for (const unit of [...units, ...allRegionUnits('taal')]) for (const p of pocketPhrases(unit)) if (!pending.has(p.nl)) expect(said.has(p.nl), `${unit.id} ${p.nl}`).toBe(true);
   });
