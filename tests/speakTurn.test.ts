@@ -144,19 +144,24 @@ describe('"Wat zeg je?" after the chat', () => {
           // 8 December 2026) is one exercise longer.
           if (without.filter((e) => e.kind !== 'klank').length >= TURN_LONG) {
             expect(list.length).toBeGreaterThanOrEqual(without.length);
-            expect(list.length).toBeLessThanOrEqual(without.length + (recall ? 1 : 0));
+            // (and the pick before the sentence of "Probeer het vandaag", one longer where the turns
+            // took the room: the owner's choice of 12 December 2026)
+            expect(list.length).toBeLessThanOrEqual(without.length + (recall ? 1 : 0) + (list.some((e) => e.kind === 'chat' && e.work) ? 1 : 0));
           }
           for (const g of gone) {
             // Out: the second "what do you hear", the picture choice, the reversed chat, or (for the
             // second turn only) the plain "say it", so the lesson keeps as many speaking exercises.
             expect(['listen', 'dutch', 'meaning', 'chat', 'speak']).toContain(g.kind);
             if (g.kind === 'speak') { expect(before).toHaveLength(1); expect(g.turn ?? g.work).toBeUndefined(); }
-            if (g.kind === 'dutch' && !before.length) expect(without.some((e) => e.kind === 'chat' && e.reverse)).toBe(true);
+            // The picture choice goes too where the pick before the sentence of "Probeer het vandaag" took
+            // the second "what do you hear" already (workPick, 12 December 2026).
+            const workPicked = without.some((e) => e.kind === 'chat' && e.work);
+            if (g.kind === 'dutch' && !before.length && !workPicked) expect(without.some((e) => e.kind === 'chat' && e.reverse)).toBe(true);
             if (g.kind === 'chat') {
               expect(g.reverse).toBe(true);
               // Stap 3: with "Zet het vooraan" in the picture choice's place, the reversed chat makes
               // room; else only for the second turn (that same chat, now said).
-              if (!before.length) expect(without.some((e) => e.kind === 'build' && (e.front || e.past))).toBe(true);
+              if (!before.length && !workPicked) expect(without.some((e) => e.kind === 'build' && (e.front || e.past))).toBe(true);
             }
           }
           // The other speaking exercises stay (but a "say it" the second turn took the place of).
@@ -166,7 +171,7 @@ describe('"Wat zeg je?" after the chat', () => {
           // 21 exercises (22 with the second turn's choice of three), plus the tip's second page ("Zeg het
           // zo", only a phrase to hear) since the tip has two pages, or (a Klanken lesson, without a tip)
           // its sound cards in front.
-          expect(list.length - list.filter((e) => (e.kind === 'tip' && e.part === 'say') || e.kind === 'klank').length).toBeLessThanOrEqual(recall ? 22 : 21);
+          expect(list.length - list.filter((e) => (e.kind === 'tip' && e.part === 'say') || e.kind === 'klank').length).toBeLessThanOrEqual(21 + (recall ? 1 : 0) + (list.some((e) => e.kind === 'chat' && e.work) ? 1 : 0));
           // Never two speaking exercises in a row.
           list.forEach((e, i) => { if (e.kind === 'speak') expect(list[i + 1]?.kind).not.toBe('speak'); });
         }
