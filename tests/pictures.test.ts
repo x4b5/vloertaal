@@ -200,7 +200,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // "Ontvangst, bakken en vlees" (6 December 2026): vooraan, like achteraan (410).
     // More words with a picture (the owner, 9 December 2026): 2 drawn, 17 memory pictures (391, 34).
     // Abstract words in five families (the owner, 9 December 2026): 31 more memory pictures (360, 65).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(360);
+    // "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026): de lichaamstaal and het gebaar (362).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(362);
     expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(65);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
