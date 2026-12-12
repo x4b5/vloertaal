@@ -337,7 +337,7 @@ const t: CultureTranslation = {
     'c.dentist.a.why': "Son ziyaretin soruluyor: ne zaman, bir de bir kontrol istiyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
     's.handover.1.past': "Yerimi topladım.", // nieuw, nalezen
-    's.handover.3.past': "Amirime işi bitirdiğimi bildirdim.", // nieuw, nalezen
+    's.handover.3.past': "Patronuma işi bitirdiğimi bildirdim.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.checklist.1.past': "Kontrol listesindeki her şeyi işaretledim.", // nieuw, nalezen
     's.workorder.3.past': "Malzemeyi hazırladım.", // nieuw, nalezen
     's.parcel.1.past': "Her paketi okuttum.", // nieuw, nalezen

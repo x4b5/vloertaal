@@ -56,7 +56,7 @@ const t: CultureTranslation = {
     's.vowels.2': "Je vois de la fumée près de la machine.", // nieuw, nalezen
     's.vowels.3': "Tu as un stylo pour moi ?", // nieuw, nalezen
     'c.vowels.q': "Qu’est-ce qu’on mange aujourd’hui ?", // nieuw, nalezen
-    'c.vowels.a': "Du poisson avec des carottes et des pommes de terre.", // nieuw, nalezen
+    'c.vowels.a': "On mange du poisson avec des carottes et des pommes de terre.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.vowels.a.why': "On demande ce qu’on mange à midi : le plat, en quelques mots.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Ouvre la bouche, un peu moins que pour « aa ». La langue va vers l’arrière. Dis-le court.', // nieuw, nalezen // nagelezen AI 28 nov

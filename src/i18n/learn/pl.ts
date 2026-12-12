@@ -338,7 +338,7 @@ const t: CultureTranslation = {
     'c.dentist.a.why': "Pytanie o ostatnią wizytę: kiedy, i prośba o przegląd.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
     's.handover.1.past': { m: "Posprzątałem swoje miejsce.", f: "Posprzątałam swoje miejsce.", x: "Moje miejsce jest posprzątane." }, // nieuw, nalezen
-    's.handover.3.past': { m: "Zgłosiłem przełożonemu koniec pracy.", f: "Zgłosiłam przełożonemu koniec pracy.", x: "Koniec pracy zgłoszony przełożonemu." }, // nieuw, nalezen
+    's.handover.3.past': { m: "Zgłosiłem szefowi koniec pracy.", f: "Zgłosiłam szefowi koniec pracy.", x: "Koniec pracy zgłoszony szefowi." }, // nieuw, nalezen (taalregels 12 dec 2026)
     's.checklist.1.past': { m: "Odhaczyłem wszystko na liście kontrolnej.", f: "Odhaczyłam wszystko na liście kontrolnej.", x: "Wszystko na liście kontrolnej jest odhaczone." }, // nieuw, nalezen
     's.workorder.3.past': { m: "Przygotowałem materiały.", f: "Przygotowałam materiały.", x: "Materiały są przygotowane." }, // nieuw, nalezen
     's.parcel.1.past': { m: "Zeskanowałem każdą paczkę.", f: "Zeskanowałam każdą paczkę.", x: "Każda paczka jest zeskanowana." }, // nieuw, nalezen

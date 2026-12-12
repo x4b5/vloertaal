@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'انتهيت من هذه المهمة.',
     's.task.3': 'هل يمكنك أن تُريني مرة أخرى؟',
     'd.task.q': 'هل انتهيت؟',
-    'd.task.a': 'تقريباً. بقيت خمس دقائق.',
+    'd.task.a': 'تقريباً. أحتاج إلى خمس دقائق أخرى.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'باختصار ووضوح', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'قصير', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'واضح', // nieuw, nalezen // nagelezen AI 28 nov
@@ -258,7 +258,7 @@ const t: CultureTranslation = {
     'w.bedoelen': "يقصد", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "إذن، يعني (للتأكد مما سمعته)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "يسأل أكثر (حتى يصبح الأمر واضحاً)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "يعني أولاً أعدّ الصناديق، ثم أغلّفها؟", // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': "يعني يجب أن أعدّ الصناديق أولاً، ثم أغلّفها؟", // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': "ماذا تقصد بهذه الكلمة؟", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "عفواً، أكمل كلامك.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': { m: "غداً تبدأ باكراً، في الساعة الرابعة.", f: "غداً تبدئين باكراً، في الساعة الرابعة.", x: "غداً يبدأ العمل باكراً، في الساعة الرابعة." }, // nieuw, nalezen // nagelezen AI 28 nov

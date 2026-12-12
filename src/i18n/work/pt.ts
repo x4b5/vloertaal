@@ -16,7 +16,7 @@ const t: CultureTranslation = {
     's.cv.2': 'Tenho experiência na construção.',
     's.cv.3': 'Falo três línguas.',
     'c.cv.q': 'Tens uma referência?',
-    'c.cv.a': 'Sim, o meu antigo patrão.',
+    'c.cv.a': 'Sim, o meu antigo patrão é a minha referência.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.interview': 'A entrevista de emprego',
     'w.sollicitatiegesprek': 'a entrevista de emprego',
     'w.begroeten': 'cumprimentar',
@@ -65,7 +65,7 @@ const t: CultureTranslation = {
     's.agency.2': 'A minha missão vai ser prolongada?',
     's.agency.3': 'Quando acaba a minha missão?',
     'c.agency.q': 'Já entregaste as tuas horas?',
-    'c.agency.a': 'Sim, ontem, na app.',
+    'c.agency.a': 'Sim, entreguei-as ontem na app.', // nieuw, nalezen (taalregels 12 dec 2026)
     'u.papers': 'Casa e papéis',
     'l.bsn': 'O teu BSN e os papéis',
     'w.bsn': 'o número de cidadão (BSN)',
@@ -127,7 +127,7 @@ const t: CultureTranslation = {
     's.phone.1': 'O meu telemóvel está no meu cacifo.',
     's.phone.2': 'Vou desligar o meu telemóvel.',
     's.phone.3': 'Posso tirar uma fotografia aqui?',
-    'c.phone.q': 'Nada de telemóvel junto à máquina, está bem?',
+    'c.phone.q': 'Não uses o telemóvel junto à máquina, está bem?', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.phone.a': 'Está bem, mando mensagens na pausa.',
     'l.smoking': 'Fumar',
     'w.roken': 'fumar',
@@ -251,7 +251,7 @@ const t: CultureTranslation = {
     's.leave.2': 'Estou de folga no feriado?',
     's.leave.3': 'Tenho uma emergência em casa.',
     'c.leave.q': 'Quando queres ir de férias?',
-    'c.leave.a': 'Em julho, três semanas.',
+    'c.leave.a': 'Quero ir três semanas de férias em julho.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.illness': 'Doente em casa',
     'w.ziekmelden': 'avisar que se está doente',
     'w.betermelden': 'avisar que já se está melhor',
@@ -401,7 +401,7 @@ const t: CultureTranslation = {
     's.bike.2': 'Liga a tua luz!',
     's.bike.3': 'Põe o cadeado na tua bicicleta.',
     'c.bike.q': 'Como vais para o trabalho?',
-    'c.bike.a': 'De bicicleta, vinte minutos.',
+    'c.bike.a': 'Vou de bicicleta. Demoro vinte minutos.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.transit': 'Transportes públicos e custos de viagem',
     'w.bus': 'o autocarro',
     'w.trein': 'o comboio',
@@ -451,7 +451,7 @@ const t: CultureTranslation = {
     's.tools.2': 'A escada está encostada ao andaime.',
     's.tools.3': 'O betão ainda está molhado.',
     'c.tools.q': 'Onde está o berbequim?',
-    'c.tools.a': 'Na carrinha, atrás.',
+    'c.tools.a': 'O berbequim está na carrinha, atrás.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.site': 'Segurança na obra',
     'w.valbeveiliging': 'a proteção contra quedas (arnês)',
     'w.last': 'a carga',
@@ -463,7 +463,7 @@ const t: CultureTranslation = {
     's.site.2': 'Usa a tua proteção contra quedas.',
     's.site.3': 'Primeiro faço uma verificação rápida de riscos (LMRA).',
     'c.site.q': 'Podes ajudar um momento no telhado?',
-    'c.site.a': 'Sim, mas primeiro a minha proteção contra quedas.',
+    'c.site.a': 'Sim, mas primeiro ponho a minha proteção contra quedas.', // nieuw, nalezen (taalregels 12 dec 2026)
     'u.factory': 'Na fábrica',
     'l.line': 'A linha e as máquinas',
     'w.lopendeband': 'o tapete rolante, a linha de produção',
@@ -551,7 +551,7 @@ const t: CultureTranslation = {
     's.cleaning.2': 'Vou aspirar o corredor.',
     's.cleaning.3': 'Esvazia o caixote do lixo.',
     'c.cleaning.q': 'Já acabaste as casas de banho?',
-    'c.cleaning.a': 'Quase, faltam duas.',
+    'c.cleaning.a': 'Quase. Ainda tenho de fazer duas.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.cleansafe': 'Limpar em segurança',
     'w.glad': 'escorregadio',
     'w.bordje': 'a placa (de aviso)',
@@ -950,7 +950,7 @@ const t: CultureTranslation = {
     's.understood.1': 'Pode escrever isso?',
     's.understood.2': 'Pode mostrar?',
     's.understood.3': 'Há uma instrução com imagens?',
-    'c.understood.q': 'Primeiro arrumar, depois embalar.',
+    'c.understood.q': 'Primeiro tens de arrumar e depois embalar.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.understood.a': 'Então primeiro tenho de arrumar?',
     'l.keeplearning': 'Continuar a aprender',
     'w.bibliotheek': 'a biblioteca (pública)',
@@ -1077,7 +1077,7 @@ const t: CultureTranslation = {
     's.hours.2': 'Hoje trabalho oito horas.',
     's.hours.3': 'A pausa dura meia hora.',
     'c.hours.q': 'A que horas acabas?',
-    'c.hours.a': 'Às quatro e um quarto.',
+    'c.hours.a': 'Acabo às quatro e um quarto.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.measures': 'Dinheiro e medidas',
     'w.euro': 'o euro',
     'w.cent': 'o cêntimo',
@@ -1089,7 +1089,7 @@ const t: CultureTranslation = {
     's.measures.2': 'Esta caixa pesa dez quilos.',
     's.measures.3': 'Contei quarenta caixas.',
     'c.measures.q': 'Que comprimento tem essa tábua?',
-    'c.measures.a': 'Exatamente dois metros.',
+    'c.measures.a': 'A tábua tem exatamente dois metros de comprimento.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shelves': 'O mais antigo à frente',
     'c.shelves.b': 'Quando repões as prateleiras, olha para a data dos produtos. Põe à frente os produtos com a data mais próxima, e os novos atrás. Os clientes tiram da frente, por isso os produtos mais antigos saem primeiro. Um produto passou da data, ou está danificado? Tira-o da prateleira e pergunta o que fazer com ele. Mantém os corredores livres de caixas e carrinhos. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.',
     'c.shelves.p': 'O que faço com os produtos fora da data?',
@@ -1142,7 +1142,7 @@ const t: CultureTranslation = {
     's.aihelp.2': 'Esta resposta está certa?',
     's.aihelp.3': 'Pode ver isto comigo?',
     'c.aihelp.q': 'Foste tu que escreveste isto?',
-    'c.aihelp.a': 'Sim, com a ajuda da IA.',
+    'c.aihelp.a': 'Sim, escrevi-o com a ajuda da IA.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.aiprivate': 'O que não partilhas',
     'w.persoonlijk': 'pessoal',
     'w.gegevens': 'os dados (nome, morada, número)',
@@ -1224,7 +1224,7 @@ const t: CultureTranslation = {
     's.harvest.2': "Em que fila começo?", // nagelezen (2e lezing)
     's.harvest.3': "A caixa está cheia.", // nagelezen (2e lezing)
     'c.harvest.q': "Quantas filas já fizeste?", // nagelezen (2e lezing)
-    'c.harvest.a': "Quatro. Faltam duas.", // nagelezen (2e lezing)
+    'c.harvest.a': "Fiz quatro filas. Ainda tenho de fazer duas.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.greensafe': "Segurança na estufa", // nagelezen (2e lezing)
     'w.spuitmiddelen': "os produtos fitofarmacêuticos (químicos para as plantas)", // nagelezen (2e lezing)
     'w.bespoten': "pulverizado (com produtos para as plantas)", // nagelezen (2e lezing)
@@ -1398,7 +1398,7 @@ const t: CultureTranslation = {
     'w.bijzonderheid': "a porta", // nieuw, nalezen // nagelezen AI 28 nov
     's.handover.1': "Estou a arrumar o meu sítio.", // nieuw, nalezen // nagelezen AI 28 nov
     's.handover.2': "Pode verificar o meu trabalho?", // nieuw, nalezen // nagelezen AI 28 nov
-    's.handover.3': "Aviso o chefe de que terminei.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.handover.3': "Aviso o patrão de que terminei.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.handover.q': "Está tudo pronto?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.handover.a': "Quase. O quarto quatro estava fechado à chave.", // nieuw, nalezen // nagelezen AI 28 nov
     'u.tech': "Na oficina", // nieuw, nalezen // nagelezen AI 28 nov
@@ -1855,7 +1855,7 @@ const t: CultureTranslation = {
     's.siteday.2': "O encarregado está na barraca da obra.", // nieuw, nalezen // nagelezen AI 28 nov
     's.siteday.3': "Cuidado, aqui podes tropeçar.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.siteday.q': "Para onde vai esta madeira?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.siteday.a': "Para o contentor que está à entrada.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.siteday.a': "Esta madeira vai para o contentor que está à entrada.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.siteday': "Uma obra arrumada é uma obra segura", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.b': "Numa obra, arrumar faz parte do trabalho, para todos. Tábuas soltas, cabos e lixo fazem as pessoas tropeçar e cair. Por isso, arruma o teu lugar durante o dia, não só no fim. O lixo é separado: madeira, pedra e metal vão muitas vezes para contentores diferentes. Não sabes qual? Pergunta. Vês um prego de fora, ou um buraco sem tampa? Resolve tu, se o puderes fazer em segurança, ou diz ao encarregado da obra (de uitvoerder). As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.p': "Eu arrumo isto. Assim ninguém tropeça.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2299,7 +2299,7 @@ const t: CultureTranslation = {
     's.tiletools.2': "Corto o azulejo com o cortador de azulejos.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiletools.3': "Mede primeiro com o metro articulado.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiletools.q': "Onde está o misturador?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiletools.a': "Ao pé do balde, ao lado da porta.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.tiletools.a': "O misturador está ao pé do balde, ao lado da porta.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.tiletools': "Limpa as ferramentas antes de o cimento-cola endurecer", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.b': "O cimento-cola e o estuque endurecem depressa, também nas ferramentas. Por isso, limpa logo a talocha dentada, a colher e o misturador num balde de água, também antes da tua pausa. O cimento-cola duro já não sai, e uma talocha dentada com cimento-cola duro faz sulcos maus. Não deites a água suja num lava-loiça nem num ralo: fica entupido. Pergunta onde se pode deitar a água. O misturador: segura-o com as duas mãos, e liga-o devagar. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.p': "Estou só a limpar a talocha dentada.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2319,7 +2319,7 @@ const t: CultureTranslation = {
     's.tiling.2': "Põe uma cruzeta entre os azulejos.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiling.3': "Primeiro risca a linha central com o lápis.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiling.q': "Por onde começo com os azulejos?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiling.a': "No meio, na linha central.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.tiling.a': "Começas no meio, na linha central.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.tiling': "Começa na linha central, com pouco cimento-cola", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.b': "Um ladrilhador não começa num canto. Primeiro riscas a linha central, com um lápis e o nível, e começas aí. Assim, os azulejos cortados nas duas pontas ficam do mesmo tamanho. Espalha só o cimento-cola que consegues cobrir com azulejos em pouco tempo. O cimento-cola que fica muito tempo parado ganha uma pele seca, e então os azulejos não colam bem. Põe uma cruzeta em cada cruzamento, para todas as juntas ficarem iguais. Verifica muitas vezes com o nível: um azulejo torto é fácil de corrigir agora, e difícil de corrigir amanhã.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.p': "Não espalho cimento-cola demais de uma vez.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2382,7 +2382,7 @@ const t: CultureTranslation = {
     's.angles.2': "Mede o ângulo com o esquadro com transferidor.", // nieuw, nalezen // nagelezen AI 28 nov
     's.angles.3': "O tubo tem a forma de um cilindro.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.angles.q': "Quantos graus tem este ângulo?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.angles.a': "Quarenta e cinco. Metade de um ângulo reto.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.angles.a': "O ângulo tem quarenta e cinco graus. É metade de um ângulo reto.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.angles': "Verifica um canto grande com 3, 4 e 5", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.b': "Numa obra, verificas muitas vezes um ângulo reto: uma parede num chão, um canto de uma sala. Um canto pequeno verificas com um esquadro ou com o esquadro com transferidor. Para um canto grande, há um truque antigo. Mede 3 metros ao longo de um lado e 4 metros ao longo do outro lado, e faz uma marca nos dois. De marca a marca dá exatamente 5 metros? Então o ângulo tem 90 graus. Mais pequeno também funciona: 30, 40 e 50 centímetros.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.p': "Este ângulo não está reto.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2402,7 +2402,7 @@ const t: CultureTranslation = {
     's.size.2': "O volume é comprimento vezes largura vezes altura.", // nieuw, nalezen // nagelezen AI 28 nov
     's.size.3': "Dez milímetros são um centímetro.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.size.q': "Quantos metros quadrados tem o chão?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.size.a': "Quatro por cinco metros, portanto vinte metros quadrados.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.size.a': "O chão tem quatro por cinco metros. São vinte metros quadrados.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.size': "Calcula o que precisas, e junta um pouco mais", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.b': "Quantos azulejos, quanta tinta, quanta areia? Calculas isso com a área ou com o volume. Área: o comprimento vezes a largura, em metros quadrados. Volume: o comprimento vezes a largura vezes a altura, em metros cúbicos. Mede tudo na mesma unidade: tudo em metros, ou tudo em centímetros. Escreve as medidas, não as guardes na cabeça. Depois junta um pouco mais, para os bocados cortados e para os erros. Não tens a certeza? Pede a um colega para verificar a tua conta.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.p': "Eu escrevo as medidas.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2422,7 +2422,7 @@ const t: CultureTranslation = {
     's.paint.2': "Tapa a borda com fita.", // nieuw, nalezen // nagelezen AI 28 nov
     's.paint.3': "Põe um pouco de tinta no balde pequeno.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.paint.q': "Que pincel é que uso?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.paint.a': "A trincha larga para a parede, o pincel pequeno para os cantos.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.paint.a': "Usa a trincha larga para a parede e o pincel pequeno para os cantos.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.paint': "Mexe bem, e pinta de cima para baixo", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.b': "A tinta que esteve parada algum tempo fica grossa no fundo da lata. Por isso, primeiro mexe-a bem, com um pau de mexer, até a cor ser igual em todo o lado. Não pintes da lata grande: põe um pouco de tinta no balde pequeno, e fecha outra vez a lata. Assim a tinta fica boa. Pinta de cima para baixo: assim os pingos caem em tinta molhada e ainda os consegues espalhar. Usa a trincha larga para a parede e o pincel pequeno para os cantos. No fim, limpa logo os pincéis.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.p': "Primeiro mexo bem a tinta.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2442,7 +2442,7 @@ const t: CultureTranslation = {
     's.prep.2': "Lixa a madeira até ficar lisa.", // nieuw, nalezen // nagelezen AI 28 nov
     's.prep.3': "Varre o pó com a escova pequena.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.prep.q': "Já posso pintar?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.prep.a': "Não, primeiro lixar e tapar o buraco.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.prep.a': "Não, primeiro tens de lixar e tapar o buraco.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.prep': "Uma boa pintura começa antes da tinta", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.b': "A tinta não pega bem em sujidade, pó ou tinta velha solta. Por isso, primeiro raspa a tinta solta com o raspador. Tapa os buracos com massa e a espátula, e deixa a massa secar. Depois lixa até ficar liso. Depois de lixar, varre o pó com a escova pequena, também das bordas. Por fim, protege com fita o que tem de ficar limpo, como janelas e tomadas. Lixar faz um pó fino: usa uma máscara contra o pó, e pergunta qual. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.p': "Primeiro lixar, depois pintar.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2462,7 +2462,7 @@ const t: CultureTranslation = {
     's.brick.2': "Alisa a junta com o ferro de juntas.", // nieuw, nalezen // nagelezen AI 28 nov
     's.brick.3': "Limpa a parede com a escova de mão.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.brick.q': "Quantos tijolos ainda tens?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.brick.a': "Mais uma palete. Chega para hoje.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.brick.a': "Ainda tenho uma palete. Chega para hoje.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.brick': "Mantém a parede limpa enquanto trabalhas", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.b': "A argamassa está molhada quando assentas os tijolos, e endurece em poucas horas. Por isso, trabalha limpo. Raspa logo com a colher a argamassa que sai da junta. Alisa as juntas com o ferro de juntas quando a argamassa já está um pouco firme, não quando ainda está molhada. Depois passa a escova de mão pela parede. A argamassa dura na frente de um tijolo é muito difícil de tirar. No fim do dia, tapa o cimo da parede, para a chuva não lavar a argamassa.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.p': "Estou a alisar as juntas.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2502,7 +2502,7 @@ const t: CultureTranslation = {
     's.wood.2': "Aplaina a borda até ficar lisa.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wood.3': "Bate no formão com o maço.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wood.q': "De que serrote preciso?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wood.a': "O serrote de costas, para esta peça pequena.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wood.a': "Precisas do serrote de costas para esta peça pequena.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.wood': "Curto demais não tem conserto", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.b': "A madeira serrada curta demais não volta a ficar comprida. Por isso, mede duas vezes, e risca a linha antes de serrar. Serra ao lado da linha, do lado da peça de que não precisas. Segura bem a madeira: numa bancada ou com um grampo, não no teu joelho. Deixa o serrote fazer o trabalho, com movimentos longos e calmos. Empurra o formão para longe do teu corpo e da tua outra mão. E mantém o formão e a plaina afiados: uma ferramenta sem fio escorrega mais facilmente.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.p': "Vou medir mais uma vez.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2562,7 +2562,7 @@ const t: CultureTranslation = {
     's.fix.2': "Aperta o parafuso com a chave Allen.", // nieuw, nalezen // nagelezen AI 28 nov
     's.fix.3': "Pega na chave de fendas plana, não na de estrela.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.fix.q': "Como é que fixo esta prateleira?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.fix.a': "Com duas buchas e dois parafusos.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.fix.a': "Fixas com duas buchas e dois parafusos.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.fix': "Apertado, mas não demais", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.b': "Um parafuso tem de ficar apertado, mas não demais. Se rodares com muita força, a rosca parte-se ou a madeira racha. Roda até não mexer mais, e depois para. No berbequim sem fio, primeiro roda o anel com os números para um número baixo. Uma prateleira na parede precisa de buchas que sirvam para essa parede: a pedra precisa de outras buchas do que uma parede fina de placas. A cola precisa de tempo: aperta as peças uma contra a outra, segura-as com um grampo, e espera até a cola estar seca.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.p': "A prateleira está bem fixa?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2642,7 +2642,7 @@ const t: CultureTranslation = {
     's.upkeep.2': "Limpa o óleo com um pano de limpeza.", // nieuw, nalezen // nagelezen AI 28 nov
     's.upkeep.3': "Nunca apontes a pistola de ar comprimido a ninguém.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.upkeep.q': "Quando é que lubrificamos a máquina?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.upkeep.a': "Todas as segundas-feiras, antes do primeiro turno.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.upkeep.a': "Lubrificamos a máquina todas as segundas-feiras, antes do primeiro turno.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.upkeep': "Uma máquina limpa mostra os seus problemas", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.b': "A pequena manutenção faz muitas vezes parte do trabalho: limpar, pôr óleo e lubrificar. Só o faças com a máquina desligada, e quando já aprendeste como. Uma máquina limpa é fácil de verificar: vês logo uma fuga ou uma peça solta. O óleo no chão escorrega. Põe um tabuleiro de pingos por baixo de uma fuga, limpa o chão, e avisa o teu chefe de equipa. Deita os panos com óleo no caixote especial. Nunca apontes uma pistola de ar comprimido a uma pessoa, e nunca a uses para limpar a tua roupa ou a tua pele. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.p': "A máquina está a perder óleo.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2664,7 +2664,7 @@ const t: CultureTranslation = {
     's.wiring.2': "Prende os fios no ligador de alavanca.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wiring.3': "Os cabos vão na calha.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wiring.q': "Que fio vai para onde?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wiring.a': "Castanho com castanho, azul com azul.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.wiring.a': "O castanho vai com o castanho e o azul vai com o azul.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.wiring': "As cores dizem para que serve um fio", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.b': "Num edifício, os fios têm cores fixas. O castanho (às vezes preto ou cinzento) traz a corrente. O azul é o retorno. O verde e amarelo é a terra: protege as pessoas, e nunca se usa para mais nada. Liga a mesma cor à mesma cor. Descarna só o que cabe no ligador: não pode ficar cobre à vista. Mete o fio, e depois puxa-o devagar para ver se está preso. Não sabes que fio é qual? Para e pergunta.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.p': "De que cor é a terra?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2786,7 +2786,7 @@ const t: CultureTranslation = {
     's.handling.2': "O gancho de elevação está bem fechado?", // nieuw, nalezen // nagelezen AI 28 nov
     's.handling.3': "Empurra o carrinho de peças, não o puxes.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.handling.q': "Posso ficar debaixo da talha?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.handling.a': "Não, nunca debaixo de uma carga suspensa.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.handling.a': "Não, nunca podes ficar debaixo de uma carga suspensa.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.handling': "Deixa a talha fazer o trabalho pesado", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.b': "As peças pesadas levantam-se com uma talha ou um auxiliar de elevação, não com as tuas costas. Verifica o gancho antes de levantar: a patilha de segurança tem de fechar. Levanta devagar, e mantém as mãos e os pés longe da carga. Nunca fiques nem passes debaixo de uma carga suspensa. Usa a mesa giratória para rodar uma peça: assim não tens de torcer as costas. Empurra um carrinho ou um carro gaiola: vês para onde vais, e as tuas costas trabalham menos. Usa uma talha só quando já aprendeste como. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.p': "Uso a talha.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2828,7 +2828,7 @@ const t: CultureTranslation = {
     's.sowing.2': "Põe a estaca na terra para vasos.", // nieuw, nalezen // nagelezen AI 28 nov
     's.sowing.3': "Dá um pouco de água às plantas novas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sowing.q': "A que profundidade vai a semente?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.sowing.a': "Meio centímetro. Não mais fundo.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.sowing.a': "A semente vai a meio centímetro de profundidade, não mais fundo.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sowing': "As plantas pequenas precisam de uma mão leve", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.b': "As plantas novas são fracas. Pega numa estaca ou numa plântula por uma folha, não pelo caule: uma folha volta a crescer, um caule partido não. Aperta a terra com cuidado, sem força. Rega devagar, com um borrifo fino, para a água não levar as sementes. Trabalha com as mãos limpas e com tabuleiros limpos: as plantas novas ficam doentes com facilidade. Escreve a data e o tipo de planta em cada tabuleiro, para todos saberem o que lá está.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.p': "Pego nela pela folha.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -3011,7 +3011,7 @@ const t: CultureTranslation = {
     's.pruning.2': "Este ramo está seco. Serra-o.", // nieuw, nalezen // nagelezen AI 28 nov
     's.pruning.3': "Põe os ramos num monte.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.q': "Que ramos têm de sair?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.pruning.a': "Só os ramos secos.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.pruning.a': "Só os ramos secos têm de sair.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.pruning': "Um corte limpo cura melhor", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.b': "Poda com uma tesoura afiada e limpa. Um corte limpo cura depressa; um ramo rasgado fica doente. Corta logo acima de um gomo ou de um ramo lateral, e não deixes um pedaço comprido. Tira primeiro os ramos secos e partidos. Mantém a outra mão longe das lâminas. Usa luvas: algumas plantas têm espinhos, ou deixam a pele vermelha. Limpa a tesoura depois do trabalho.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.p': "Onde tenho de cortar?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3031,7 +3031,7 @@ const t: CultureTranslation = {
     's.hedge.2': "Corta a sebe bem direita.", // nieuw, nalezen // nagelezen AI 28 nov
     's.hedge.3': "Leva os resíduos verdes no carrinho de mão.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.q': "A que altura tem de ficar a sebe?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.hedge.a': "Até à corda. Não mais baixo.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.hedge.a': "A sebe tem de ficar à altura da corda, não mais baixo.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.hedge': "Procura primeiro ninhos", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.b': "Na primavera e no verão, os pássaros fazem ninhos nas sebes e nos arbustos. Os ninhos que os pássaros usam são protegidos. Por isso olha para dentro da sebe antes de cortares. Vês um ninho com ovos ou pássaros pequenos? Não cortes aí, e diz ao teu chefe. Segura o corta-sebes com as duas mãos. Põe-te bem firme no chão ou numa boa escada, nunca numa cadeira ou num balde. Mantém o cabo atrás de ti.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.p': "Há um ninho aqui.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3092,7 +3092,7 @@ const t: CultureTranslation = {
     's.planting.2': "Põe a árvore direita, ao lado da estaca.", // nieuw, nalezen // nagelezen AI 28 nov
     's.planting.3': "Dá muita água às plantas novas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.q': "Onde vai esta planta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.planting.a': "Ao fundo do canteiro, junto ao muro.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.planting.a': "Esta planta vai ao fundo do canteiro, junto ao muro.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.planting': "Debaixo do chão: cabos e canos", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.b': "Debaixo da relva e do passeio há muitas vezes cabos e canos: de eletricidade, gás, água e internet. Por isso cava com cuidado. Vês uma fita de cor ou uma placa de plástico na terra, ou bates em alguma coisa dura? Para de cavar, e diz ao teu chefe. Nunca continues a cavar à força. Levanta uma árvore pesada ou um torrão grande com outra pessoa, com os joelhos dobrados. Dá água a uma planta nova no mesmo dia. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.p': "Estou a bater em alguma coisa dura.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3173,7 +3173,7 @@ const t: CultureTranslation = {
     's.visitors.2': "Aqui está o seu cartão de visitante.", // nieuw, nalezen // nagelezen AI 28 nov
     's.visitors.3': "Vou consigo até ao elevador.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.q': "Onde posso deixar o casaco?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.visitors.a': "No bengaleiro, ao lado do elevador.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.visitors.a': "Pode deixar o casaco no bengaleiro, ao lado do elevador.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.visitors': "Todos os visitantes se registam", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.b': "Cada visitante escreve o nome na lista, ou regista-se no ecrã, e recebe um cartão de visitante. Assim sabes quem está no edifício. Isto é importante quando há um incêndio: todos têm de sair, e alguém verifica a lista. No fim da visita, o visitante devolve o cartão. Não deixes entrar atrás de ti pessoas que não conheces: pergunta com simpatia com quem vêm falar. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.p': "Vem falar com quem?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3193,7 +3193,7 @@ const t: CultureTranslation = {
     's.mailroom.2': "Põe as cartas no cacifo certo.", // nieuw, nalezen // nagelezen AI 28 nov
     's.mailroom.3': "Esta encomenda está danificada.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.q': "Para quem é esta encomenda?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.mailroom.a': "Para as Finanças, no segundo andar.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.mailroom.a': "A encomenda é para as Finanças, no segundo andar.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.mailroom': "O correio é privado", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.b': "O correio e as encomendas são privados. Nunca abras uma carta ou uma encomenda de outra pessoa. Verifica o nome e o departamento em cada coisa, e põe-na no cacifo certo. Quando um estafeta traz uma encomenda, olha para ela antes de assinares: está danificada? Escreve isso. Uma encomenda é estranha: cheira, pinga, ou não tem remetente? Não a abras, e diz ao teu chefe. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.p': "A caixa está molhada e rasgada.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3416,7 +3416,7 @@ const t: CultureTranslation = {
     's.firstaid.2': "Vai buscar o desfibrilhador à receção.", // nieuw, nalezen // nagelezen AI 28 nov
     's.firstaid.3': "Ele não está a respirar. Vou fazer reanimação.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.q': "Onde está o desfibrilhador?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.a': "Na entrada, ao lado do elevador.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.firstaid.a': "O desfibrilhador está na entrada, ao lado do elevador.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.firstaid': "Liga para o 112, começa a reanimação, vai buscar o desfibrilhador", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.b': "Alguém cai e não reage? Liga logo para o 112, ou pede a outra pessoa para ligar. Vê se a pessoa respira normalmente. Se não: começa a reanimação, e pede a alguém para ir buscar o desfibrilhador. O desfibrilhador fala e diz-te o que fazer; não podes fazer mal. Continua até a ambulância assumir. Tens um curso de primeiros socorros? Diz aos teus colegas, para saberem a quem chamar.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.p': "Liga para o 112 e vai buscar o desfibrilhador.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3720,7 +3720,7 @@ const t: CultureTranslation = {
     's.yard.2': "Posso ver o seu cartão de resíduos?", // nieuw, nalezen // nagelezen AI 28 nov
     's.yard.3': "Primeiro passe pela báscula.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.q': "Para onde vai este colchão?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.yard.a': "Para o contentor dos monstros, lá atrás.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.yard.a': "Este colchão vai para o contentor dos monstros, lá atrás.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.yard': "Ajuda, mas mantém o ecocentro seguro", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.b': "No ecocentro dizes aos visitantes para onde vai o lixo deles, e verificas se está bem separado. Trata as pessoas com simpatia: muitas vêm só algumas vezes por ano e não conhecem as regras. Mantém as crianças e os visitantes longe das máquinas e da borda dos contentores altos. Levanta as coisas pesadas com outra pessoa, ou deixa o visitante levar as suas. Alguém traz uma coisa que não conheces? Pergunta antes de ir para dentro. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.p': "Isto vai para o contentor quatro.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3859,7 +3859,7 @@ const t: CultureTranslation = {
     'w.buitenspelen': "brincar lá fora", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.1': "Vamos brincar lá fora. Casacos vestidos!", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.2': "Arruma os brinquedos.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.playtime.3': "Uma criança de cada vez no escorrega.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.playtime.3': "Só pode ir uma criança de cada vez no escorrega.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.playtime.q': "Posso brincar com o puzzle?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime.a': "Sim, à mesa. Depois arrumas.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime': "Brincar em segurança: olha, conta, verifica", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4223,7 +4223,7 @@ const t: CultureTranslation = {
     'w.diepvries': "a arca congeladora", // nieuw, nalezen // nagelezen AI 28 nov
     'w.uitpakken': "desembalar", // nieuw, nalezen // nagelezen AI 28 nov
     'w.schapkaartje': "a etiqueta da prateleira (o cartão do preço na prateleira)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.facing.1': "Primeiro a prateleira refrigerada, depois o resto.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.facing.1': "Faz primeiro a prateleira refrigerada e depois o resto.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.facing.2': "Põe tudo bem arrumado para a frente.", // nieuw, nalezen // nagelezen AI 28 nov
     's.facing.3': "Baixa o preço dos produtos de hoje.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.facing.q': "Já acabaste a prateleira refrigerada?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4856,7 +4856,7 @@ const t: CultureTranslation = {
     'w.signaalgever': "o sinaleiro (a pessoa que faz sinais com as mãos ao operador da grua)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.hijsen': "içar (uma carga com a grua)", // nieuw, nalezen // nagelezen AI 28 nov
     's.permitwork.1': "Sem licença de trabalho não começamos.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.permitwork.2': "Primeiro uma medição de gases, só depois entrar no espaço confinado.", // nieuw, nalezen // nagelezen AI 28 nov
+    's.permitwork.2': "Primeiro fazemos uma medição de gases. Só depois entramos no espaço confinado.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.permitwork.3': "Olha para o sinaleiro: içar, baixar, parar.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.q': "Quem fica cá fora junto ao tanque?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a': { m: "Eu. Sou o vigia da entrada.", f: "Eu. Sou a vigia da entrada.", x: "Eu. Fico eu a vigiar a entrada." }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -5423,7 +5423,7 @@ const t: CultureTranslation = {
     's.checkfirst.2': "Não tenho a certeza. Não posso prometer isso.", // nieuw, nalezen
     's.checkfirst.3': "Pode esperar um momento? Volto já.", // nieuw, nalezen
     'c.checkfirst.q': "Pode ficar pronto ainda hoje?", // nieuw, nalezen
-    'c.checkfirst.a': "Não tenho a certeza. Vou perguntar ao meu chefe.", // nieuw, nalezen
+    'c.checkfirst.a': "Não tenho a certeza. Vou perguntar ao meu patrão.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.checkfirst': "Nunca prometas o que não sabes ao certo", // nieuw, nalezen
     'c.checkfirst.b': "Um cliente pergunta: \"Está pronto hoje?\" ou \"Pode fazer-me um desconto?\" Não tens a certeza? Então não digas que sim. Diz: \"Een momentje, ik vraag het na.\" Pergunta ao teu chefe, e volta com a resposta. Demora mais? Volta na mesma, e diz que ainda estás a confirmar. Uma promessa errada dá mais problemas do que uma espera curta.", // nieuw, nalezen
     'c.checkfirst.p': "Vou confirmar. Volto já.", // nieuw, nalezen
@@ -5441,9 +5441,9 @@ const t: CultureTranslation = {
     'w.weglopen': "afastar-se, sair", // nieuw, nalezen
     's.complaint.1': "Lamento muito ouvir isso.", // nieuw, nalezen
     's.complaint.2': "Compreendo que não esteja contente.", // nieuw, nalezen
-    's.complaint.3': "Vou passar a sua queixa ao meu chefe.", // nieuw, nalezen
+    's.complaint.3': "Vou passar a sua queixa ao meu patrão.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.complaint.q': "Já é a segunda vez que isto correu mal!", // nieuw, nalezen
-    'c.complaint.a': "Lamento ouvir isso. Vou chamar o meu chefe.", // nieuw, nalezen
+    'c.complaint.a': "Lamento ouvir isso. Vou chamar o meu patrão.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.complaint': "Uma queixa não é contra ti", // nieuw, nalezen
     'c.complaint.b': "Um cliente zangado está zangado com o problema, não contigo. Mantém a calma, ouve, e deixa-o acabar de falar. Diz: \"Wat vervelend voor u.\" Não és tu que tens de resolver: passa ao teu chefe. Um cliente insulta-te ou ameaça-te? Então podes afastar-te e ir buscar ajuda. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.complaint.p': "Vou chamar o meu chefe.", // nieuw, nalezen
@@ -5851,7 +5851,7 @@ const t: CultureTranslation = {
     's.solar.2': "O filtro está sujo. Vou pôr um novo.", // nieuw, nalezen
     's.solar.3': "Este painel solar está à sombra.", // nieuw, nalezen
     'c.solar.q': "Porque é que há uma luz vermelha no inversor?", // nieuw, nalezen
-    'c.solar.a': "Há uma avaria. Vou ligar ao meu chefe.", // nieuw, nalezen
+    'c.solar.a': "Há uma avaria. Vou ligar ao meu patrão.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.solar': "Os painéis solares dão sempre corrente", // nieuw, nalezen
     'c.solar.b': "Um painel solar dá corrente assim que há luz, também num dia cinzento e também quando o inversor está desligado. Por isso, os cabos entre os painéis e o inversor podem ter tensão. Não abras o inversor e não puxes os cabos dele: isso é trabalho para um instalador formado. Limpar ou trocar o filtro de uma unidade de ventilação é mais simples: primeiro desliga a unidade, e usa uma máscara contra o pó quando há muito pó. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.solar.p': "Primeiro desligo a unidade de ventilação.", // nieuw, nalezen
@@ -5871,7 +5871,7 @@ const t: CultureTranslation = {
     's.roof.2': "Há vento a mais. Hoje não subimos ao telhado.", // nieuw, nalezen
     's.roof.3': "Não andes em cima das telhas. Podem partir-se.", // nieuw, nalezen
     'c.roof.q': "Posso subir ao telhado sem ninguém? São só cinco minutos.", // nieuw, nalezen
-    'c.roof.a': "Não, nunca sem um colega. E primeiro põe o arnês.", // nieuw, nalezen
+    'c.roof.a': "Não, nunca sobes ao telhado sem um colega. E primeiro põe o arnês.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.roof': "No telhado: arnês preso, nunca sem colega", // nieuw, nalezen
     'c.roof.b': "Uma queda de um telhado pode matar-te. Verifica o teu arnês antes de subir, e mantém-no preso a um ponto de ancoragem ou a uma linha de vida o tempo todo. Põe a escada em chão firme, prende-a em cima, e deixa-a passar acima da beira do telhado. Nunca trabalhes num telhado sem um colega. O vento, a chuva e a geada tornam um telhado perigoso: com vento forte ou num telhado escorregadio, ficas em baixo. É o teu chefe que decide quando é seguro. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
     'c.roof.p': "Há vento a mais. Não subo.", // nieuw, nalezen

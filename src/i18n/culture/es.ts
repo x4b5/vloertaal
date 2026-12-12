@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'He terminado esta tarea.',
     's.task.3': '¿Me lo puede enseñar otra vez?',
     'd.task.q': '¿Has terminado?',
-    'd.task.a': 'Casi. Cinco minutos más.',
+    'd.task.a': 'Casi. Necesito cinco minutos más.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'Corto y claro', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'corto, breve', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'claro', // nieuw, nalezen // nagelezen AI 28 nov
@@ -255,7 +255,7 @@ const t: CultureTranslation = {
     'w.bedoelen': 'querer decir', // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': 'entonces (para comprobar lo que has oído)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': 'seguir preguntando (hasta que esté claro)', // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': 'Entonces, ¿primero contar las cajas y luego empaquetar?', // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': 'Entonces, ¿primero tengo que contar las cajas y luego empaquetar?', // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': '¿Qué quieres decir con esa palabra?', // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': 'Perdón, termina de hablar.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': 'Mañana ya empiezas a las cuatro.', // nieuw, nalezen // nagelezen AI 28 nov

@@ -56,7 +56,7 @@ const t: CultureTranslation = {
     's.vowels.2': "Виждам дим до машината.", // nieuw, nalezen
     's.vowels.3': "Имаш ли химикалка за мен?", // nieuw, nalezen
     'c.vowels.q': "Какво ядем днес?", // nieuw, nalezen
-    'c.vowels.a': "Риба с моркови и картофи.", // nieuw, nalezen
+    'c.vowels.a': "Ядем риба с моркови и картофи.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.vowels.a.why': "Питат какво има за обяд: ястието, с няколко думи.", // nieuw, nalezen
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Отвори уста, малко по-малко, отколкото за „aa“. Езикът отива назад. Кажи го кратко.', // nieuw, nalezen // nagelezen AI 28 nov

@@ -19,7 +19,6 @@ const PENDING_RECORDING = new Set<string>([
   // Add a new reply here until the next 'Record ElevenLabs voices' run.
   // Every sector unit at four lessons (17 new lessons, 14 November 2026):
   'Negentig centimeter. Ik schrijf het op.',
-  'In de container bij de ingang.',
   'Ja. De band stond een half uur stil.',
   'Hij is verward. Dat is anders dan gisteren.',
   'Niet alleen. Ik pak de tillift.',
@@ -44,23 +43,18 @@ const PENDING_RECORDING = new Set<string>([
   // New lesson "Moet het of mag het?" (l.mustmay, 8 November 2026):
   'Nee, dat is niet nodig. Het is vrijwillig.',
   'Ik ben het niet met je eens.',
-  'Morgen om zeven uur.',
   // New lesson "Een ongeluk melden" (l.accident, 17 October 2026):
   'Hij is gevallen. Hij bloedt.',
   // New lesson "Werken via een uitzendbureau" (l.agency, 17 October 2026):
-  'Ja, gisteren in de app.',
   // New lesson "Opdrachten van je leidinggevende" (l.task, 17 October 2026):
-  'Bijna. Nog vijf minuten.',
   // New lessons "De eerste dag: je weg vinden" (l.arrive) and "Dit heb ik nog niet geleerd" (l.notyet), 18 October 2026:
   'Ik ben nieuw. Ik begin vandaag.',
   'Kun je het eerst voordoen?',
   // New unit "Slimme apps en AI" (u.ai, 19 October 2026):
-  'Ja, met hulp van AI.',
   'Liever niet, er staan namen van klanten in.',
   'Ik bel je eerst op je oude nummer.',
   'Kan ik er met een mens over praten?',
   // New sector unit "In de kas" (u.kas, 30 October 2026):
-  'Vier. Nog twee te gaan.',
   'Nee, nog niet. Die is net bespoten.',
   // New unit "Getallen en gegevens" (u.data) and the lessons l.permit, l.kids, l.body and
   // l.jobends (30 October 2026):
@@ -113,7 +107,6 @@ const PENDING_RECORDING = new Set<string>([
   'Netjes! Alleen de dozen staan scheef.',
   'Ja. Wanneer komt het nieuwe rooster?',
   // Logistiek at four lessons per unit (l.picking, l.loading, l.vancheck, l.delay, 14 November 2026):
-  'Gang drie, vak twaalf.',
   'Nee, er moet nog folie om.',
   'Nee, de spiegel is kapot.',
   'Bij de omleiding. Ik ben tien minuten later.',
@@ -127,38 +120,25 @@ const PENDING_RECORDING = new Set<string>([
   'Ja. Ik maak hem leeg.',
   'Ja. Eerst dit, en dan?',
   // "Tegels, stuc en verf", a new sector unit of Bouw (u.afbouw, 20 November 2026):
-  'Bij de emmer, naast de deur.',
-  'In het midden, op de hartlijn.',
   'Nee, wacht nog een dag.',
   // l.paint, l.prep, "Metselen, hout en vastmaken" and three lessons of Rekenen (20 November 2026):
-  'De brede voor de muur, het penseel voor de hoekjes.',
-  'Nee, eerst schuren en het gat dichtmaken.',
-  'Nog één pallet. Genoeg voor vandaag.',
   'Kijk op de lagenmaatlat.',
-  'De kapzaag, voor dit kleine stuk.',
   'Ja, de winkelhaak past precies.',
   'Aan de lader, hij is bijna vol.',
-  'Met twee pluggen en twee schroeven.',
   'Nee, een rechthoek. Hij is langer dan breed.',
-  'Vijfenveertig. De helft van een rechte hoek.',
-  'Vier bij vijf meter, dus twintig vierkante meter.',
   // "Machines en gereedschap" (u.machines, 21 November 2026):
   'De sensor ziet de doos niet goed.',
   'Elk uur één. Schrijf het op de lijst.',
   'Twaalf. Dat staat op de lijst.',
-  'Elke maandag, voor de eerste dienst.',
   // "Elektra, leidingen en metaal" (u.install, 21 November 2026):
-  'Bruin bij bruin, blauw bij blauw.',
   'Nee, dat doet de elektricien.',
   'Een beetje. Ik draai hem nog wat vaster.',
   'Er zit nog een braam aan.',
   // "Assemblage en montage" (u.montage, 21 November 2026):
   'Stap vier. Kijk op de werkinstructie.',
   'Tot de momentsleutel klikt.',
-  'Nee, nooit onder een hangende last.',
   'Nee, er zit een barst in.',
   // "Kweken, sorteren en de kas" and "Banden, olie en remmen" (22 November 2026):
-  'Een halve centimeter. Niet dieper.',
   'Nee, nog te groen. Laat hem hangen.',
   'Het scherm is dicht, en de ramen ook.',
   'Nee, dat is een sluipwesp. Die helpt ons.',
@@ -168,16 +148,11 @@ const PENDING_RECORDING = new Set<string>([
   'Kijk op de werkorder.',
   // The new sectors Groen and Facilitair (23 November 2026):
   'Ja, maar haal eerst de stenen weg.',
-  'Alleen de dode takken.',
-  'Tot het touw. Niet lager.',
   'Nog niet. Eerst krijg je een cursus.',
   'Nee, dat is een plant. Laat hem staan.',
-  'Achter in het perk, bij de muur.',
   'Nee, wacht. Er komt een vrachtwagen.',
   'Dat weet ik niet. Vraag het aan de gemeente.',
   'Een moment. Ik bel haar even.',
-  'In de garderobe, naast de lift.',
-  'Voor Financiën, op de tweede verdieping.',
   'Om tien uur. Zorg dat alles klaarstaat.',
   'De verwarming is kapot. De monteur komt morgen.',
   'Ja, de batterij is bijna leeg.',
@@ -189,7 +164,6 @@ const PENDING_RECORDING = new Set<string>([
   'Een man bij het hek. Ik stuur een collega.',
   'Wat er gebeurde, waar en hoe laat.',
   'Nee, ik mis nog twee mensen van de lijst.',
-  'Bij de ingang, naast de lift.',
   'Nee. Dat doet de politie.',
   'U hebt hier een huisverbod.',
   'Nee, alle sieraden gaan af.',
@@ -204,7 +178,6 @@ const PENDING_RECORDING = new Set<string>([
   'Ja, ik sta links. Kijk in je spiegel.',
   'Bij het restafval. Er zit vet op.',
   'Was de wond goed. En zeg het tegen mij.',
-  'In de container voor grofvuil, achteraan.',
   'Ik weet het niet. Zet hem apart.',
   'Nee. Eerst gaat de stroom eraf.',
   'Alleen als de chauffeur je ziet.',
@@ -241,7 +214,6 @@ const PENDING_RECORDING = new Set<string>([
   'Laat hem even liggen. Ik haal hulp.',
   'Nee. Hij reageert niet.',
   'Oké. Welke dag moet ik werken?',
-  'Om twaalf uur, een half uur.',
   'Ik bel over uw vacature. Is die nog open?',
   'Jammer. Mag ik vragen waarom?',
   'Dan vraag ik meteen een nieuwe aan.',
@@ -314,8 +286,6 @@ const PENDING_RECORDING = new Set<string>([
   'Dank je. Volgende keer let ik beter op.',
   // "Klanten helpen" (u.customers, 4 December 2026):
   'Op de tweede verdieping. Neem de lift en ga dan linksaf.',
-  'Dat weet ik niet zeker. Ik vraag het even aan mijn leidinggevende.',
-  'Wat vervelend. Ik haal mijn leidinggevende erbij.',
   'Ongeveer een uur. Daarna ruim ik alles netjes op.',
   // Dieren (u.livestock and u.animalcare, 4 December 2026):
   'Ja, en ik heb de drinkbakken gecontroleerd.',
@@ -339,7 +309,6 @@ const PENDING_RECORDING = new Set<string>([
   'Ja. Op drie tillen we tegelijk.',
   'Nee, maar het ging bijna mis.',
   // The fourth lesson of "Klanken" (l.vowels, 5 December 2026):
-  'Vis met peen en aardappels.',
   // "Werken op hoogte" (l.height, 5 December 2026):
   'Ja. Ik houd hem vast tot je beneden bent.',
   // The language critic of the whole course (5 December 2026):
@@ -348,8 +317,6 @@ const PENDING_RECORDING = new Set<string>([
   // The third own units of Techniek and Garage (u.homeinstall and u.evbike, 6 December 2026):
   'Eerst kijk ik in de kruipruimte. Daarna leg ik het uit.',
   'Nee, dat doet de monteur. Ik bel hem nu.',
-  'Er is een storing. Ik bel mijn leidinggevende.',
-  'Nee, nooit alleen. En eerst je harnas aan.',
   'Nee, ik ben niet bevoegd. Dat mag alleen Mark.',
   'Nee, afgekeurd. Het profiel van de banden is te laag.',
   'Bijna. Ik haal de beschermhoezen er nog af.',

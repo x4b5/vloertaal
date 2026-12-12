@@ -100,7 +100,7 @@ const coreUnits: Unit[] = [
         dialogues: [
           chat(
             line('c.agency.q', 'Heb je je uren doorgegeven?', 'Have you handed in your hours?'),
-            line('c.agency.a', 'Ja, gisteren in de app.', 'Yes, yesterday in the app.'),
+            line('c.agency.a', 'Ja, ik heb ze gisteren doorgegeven in de app.', 'Yes, I submitted them yesterday in the app.'),
           ),
         ],
       },
@@ -241,7 +241,7 @@ const coreUnits: Unit[] = [
         ],
         dialogues: [
           chat(
-            line('c.phone.q', 'Geen telefoon bij de machine, oké?', 'No phone near the machine, okay?'),
+            line('c.phone.q', 'Gebruik geen telefoon bij de machine, oké?', 'Do not use a phone near the machine, okay?'),
             line('c.phone.a', 'Oké, ik app in de pauze.', 'Okay, I will send messages in the break.'),
           ),
         ],
@@ -384,7 +384,7 @@ const coreUnits: Unit[] = [
         dialogues: [
           chat(
             line('c.leave.q', 'Wanneer wil je op vakantie?', 'When do you want to go on holiday?'),
-            line('c.leave.a', 'In juli, drie weken.', 'In July, three weeks.'),
+            line('c.leave.a', 'Ik wil in juli drie weken op vakantie.', 'I want to go on holiday for three weeks in July.'),
           ),
         ],
       },
@@ -475,7 +475,7 @@ const applyUnit = unit('apply', 'Applying for a job', 'Solliciteren', '📨', '#
       ['Ik heb ervaring in de bouw.', 'I have experience in construction.'],
       ['Ik spreek drie talen.', 'I speak three languages.'],
     ],
-    [['Heb je een referentie?', 'Do you have a reference?'], ['Ja, mijn vorige baas.', 'Yes, my previous boss.']],
+    [['Heb je een referentie?', 'Do you have a reference?'], ['Ja, mijn vorige baas is mijn referentie.', 'Yes, my previous boss is my reference.']],
   ),
   lesson(
     'interview',
@@ -879,7 +879,7 @@ const laterUnits: Unit[] = [
         ['Doe je licht aan!', 'Turn on your light!'],
         ['Zet je fiets op slot.', 'Lock your bike.'],
       ],
-      [['Hoe kom je naar je werk?', 'How do you get to work?'], ['Met de fiets, twintig minuten.', 'By bike, twenty minutes.']],
+      [['Hoe kom je naar je werk?', 'How do you get to work?'], ['Ik kom met de fiets. Ik fiets twintig minuten.', 'I come by bike. I cycle for twenty minutes.']],
     ),
     lesson(
       'transit',
@@ -1012,7 +1012,7 @@ const sectorUnits: Unit[] = [
         ['De ladder staat tegen de steiger.', 'The ladder is against the scaffold.'],
         ['Het beton is nog nat.', 'The concrete is still wet.'],
       ],
-      [['Waar ligt de boor?', 'Where is the drill?'], ['In de bus, achterin.', 'In the van, in the back.']],
+      [['Waar ligt de boor?', 'Where is the drill?'], ['De boor ligt in de bus, achterin.', 'The drill is in the van, in the back.']],
     ),
     lesson(
       'site',
@@ -1030,7 +1030,7 @@ const sectorUnits: Unit[] = [
         ['Draag je valbeveiliging.', 'Wear your fall protection.'],
         ['Ik doe eerst een LMRA.', 'First I do a last-minute risk check.'],
       ],
-      [['Kun je even op het dak helpen?', 'Can you help on the roof for a moment?'], ['Ja, maar eerst mijn valbeveiliging.', 'Yes, but first my fall protection.']],
+      [['Kun je even op het dak helpen?', 'Can you help on the roof for a moment?'], ['Ja, maar ik doe eerst mijn valbeveiliging aan.', 'Yes, but I am putting on my fall protection first.']],
     ),
     // "Measuring" (l.measure, 14 November 2026, the owner's request: every sector unit grows to four lessons).
     lesson(
@@ -1067,7 +1067,7 @@ const sectorUnits: Unit[] = [
         ['De uitvoerder is in de keet.', 'The site manager is in the cabin.'],
         ['Pas op, hier kun je struikelen.', 'Careful, you can trip here.'],
       ],
-      [['Waar moet dit hout naartoe?', 'Where must this wood go?'], ['In de container bij de ingang.', 'In the skip at the entrance.']],
+      [['Waar moet dit hout naartoe?', 'Where must this wood go?'], ['Het hout moet in de container bij de ingang.', 'The wood goes in the skip at the entrance.']],
     ),
   ]),
   unit('factory', 'In the factory', 'In de productie', '🏭', '#4b5563', [
@@ -1321,7 +1321,7 @@ const sectorUnits: Unit[] = [
         ['Ik ga de gang stofzuigen.', 'I am going to vacuum the hallway.'],
         ['Leeg de prullenbak.', 'Empty the bin.'],
       ],
-      [['Ben je klaar met de wc’s?', 'Are you finished with the toilets?'], ['Bijna, nog twee.', 'Almost, two more.']],
+      [['Ben je klaar met de wc’s?', 'Are you finished with the toilets?'], ['Bijna. Ik moet er nog twee doen.', 'Almost. I still have to do two.']],
     ),
     lesson(
       'cleansafe',
@@ -1409,7 +1409,7 @@ const afbouwLessons: Lesson[] = [
       ['Ik snijd de tegel met de tegelsnijder.', 'I cut the tile with the tile cutter.'],
       ['Meet eerst met de duimstok.', 'Measure with the folding ruler first.'],
     ],
-    [['Waar is de mixer?', 'Where is the mixer?'], ['Bij de emmer, naast de deur.', 'By the bucket, next to the door.']],
+    [['Waar is de mixer?', 'Where is the mixer?'], ['De mixer staat bij de emmer, naast de deur.', 'The mixer is by the bucket, next to the door.']],
   ),
   lesson(
     'tiling',
@@ -1427,7 +1427,7 @@ const afbouwLessons: Lesson[] = [
       ['Zet een tegelkruisje tussen de tegels.', 'Put a tile spacer between the tiles.'],
       ['Teken eerst de hartlijn met het potlood.', 'First draw the centre line with the pencil.'],
     ],
-    [['Waar begin ik met de tegels?', 'Where do I start with the tiles?'], ['In het midden, op de hartlijn.', 'In the middle, on the centre line.']],
+    [['Waar begin ik met de tegels?', 'Where do I start with the tiles?'], ['Je begint in het midden, op de hartlijn.', 'You start in the middle, on the centre line.']],
   ),
   lesson(
     'plaster',
@@ -1463,7 +1463,7 @@ const afbouwLessons: Lesson[] = [
       ['Plak de rand af met tape.', 'Mask the edge with tape.'],
       ['Doe een beetje verf in het strijkvaatje.', 'Put a little paint in the paint kettle.'],
     ],
-    [['Welke kwast pak ik?', 'Which brush do I take?'], ['De brede voor de muur, het penseel voor de hoekjes.', 'The wide one for the wall, the small brush for the corners.']],
+    [['Welke kwast pak ik?', 'Which brush do I take?'], ['Pak de brede kwast voor de muur en het penseel voor de hoekjes.', 'Take the wide brush for the wall and the small brush for the corners.']],
   ),
   // "het plamuurmes" and "het spackmes" (l.plaster) are nearly the same tool: the same emoji, so a
   // picture choice never offers the two side by side.
@@ -1483,7 +1483,7 @@ const afbouwLessons: Lesson[] = [
       ['Schuur het hout glad.', 'Sand the wood smooth.'],
       ['Veeg het stof weg met het stoffertje.', 'Sweep the dust away with the small brush.'],
     ],
-    [['Mag ik al verven?', 'May I paint already?'], ['Nee, eerst schuren en het gat dichtmaken.', 'No, first sand and fill the hole.']],
+    [['Mag ik al verven?', 'May I paint already?'], ['Nee, je moet eerst schuren en het gat dichtmaken.', 'No, you must first sand and fill the hole.']],
   ),
 ];
 
@@ -1514,7 +1514,7 @@ const ruwbouwUnit = unit('ruwbouw', 'Bricks, wood and fixing', 'Metselen, hout e
       ['Maak de voeg glad met het voegijzer.', 'Make the joint smooth with the jointer.'],
       ['Veeg de muur schoon met de handveger.', 'Brush the wall clean with the hand brush.'],
     ],
-    [['Hoeveel bakstenen heb je nog?', 'How many bricks do you have left?'], ['Nog één pallet. Genoeg voor vandaag.', 'One more pallet. Enough for today.']],
+    [['Hoeveel bakstenen heb je nog?', 'How many bricks do you have left?'], ['Ik heb nog één pallet. Dat is genoeg voor vandaag.', 'I have one more pallet. That is enough for today.']],
   ),
   lesson(
     'wall',
@@ -1550,7 +1550,7 @@ const ruwbouwUnit = unit('ruwbouw', 'Bricks, wood and fixing', 'Metselen, hout e
       ['Schaaf de rand glad.', 'Plane the edge smooth.'],
       ['Sla met de houten hamer op de beitel.', 'Hit the chisel with the mallet.'],
     ],
-    [['Welke zaag moet ik hebben?', 'Which saw do I need?'], ['De kapzaag, voor dit kleine stuk.', 'The tenon saw, for this small piece.']],
+    [['Welke zaag moet ik hebben?', 'Which saw do I need?'], ['Je hebt de kapzaag nodig voor dit kleine stuk.', 'You need the tenon saw for this small piece.']],
   ),
   lesson(
     'square',
@@ -1604,7 +1604,7 @@ const ruwbouwUnit = unit('ruwbouw', 'Bricks, wood and fixing', 'Metselen, hout e
       ['Zet de bout vast met de inbussleutel.', 'Tighten the bolt with the Allen key.'],
       ['Pak de platte schroevendraaier, niet de kruis.', 'Take the flat screwdriver, not the cross one.'],
     ],
-    [['Hoe maak ik deze plank vast?', 'How do I fix this shelf?'], ['Met twee pluggen en twee schroeven.', 'With two wall plugs and two screws.']],
+    [['Hoe maak ik deze plank vast?', 'How do I fix this shelf?'], ['Je maakt hem vast met twee pluggen en twee schroeven.', 'You fix it with two wall plugs and two screws.']],
   ),
 ]);
 
@@ -1690,7 +1690,7 @@ const machinesUnit = unit('machines', 'Machines and tools', 'Machines en gereeds
       ['Veeg de olie weg met een poetsdoek.', 'Wipe the oil away with a cleaning rag.'],
       ['Richt het persluchtpistool nooit op iemand.', 'Never point the air blow gun at someone.'],
     ],
-    [['Wanneer smeren we de machine?', 'When do we grease the machine?'], ['Elke maandag, voor de eerste dienst.', 'Every Monday, before the first shift.']],
+    [['Wanneer smeren we de machine?', 'When do we grease the machine?'], ['We smeren de machine elke maandag, voor de eerste dienst.', 'We grease the machine every Monday, before the first shift.']],
   ),
 ]);
 
@@ -1720,7 +1720,7 @@ const installUnit = unit('install', 'Electrics, pipes and metal', 'Elektra, leid
       ['Zet de draden vast in de lasklem.', 'Fix the wires in the lever connector.'],
       ['De kabels gaan in de kabelgoot.', 'The cables go in the cable duct.'],
     ],
-    [['Welke draad gaat waar?', 'Which wire goes where?'], ['Bruin bij bruin, blauw bij blauw.', 'Brown to brown, blue to blue.']],
+    [['Welke draad gaat waar?', 'Which wire goes where?'], ['Bruin gaat bij bruin en blauw gaat bij blauw.', 'Brown goes to brown and blue goes to blue.']],
   ),
   lesson(
     'testing',
@@ -1840,7 +1840,7 @@ const montageUnit = unit('montage', 'Assembly', 'Assemblage en montage', '🔧',
       ['Is de hijshaak goed dicht?', 'Is the lifting hook closed properly?'],
       ['Duw de onderdelenkar, trek hem niet.', 'Push the parts trolley, do not pull it.'],
     ],
-    [['Mag ik onder de takel staan?', 'May I stand under the hoist?'], ['Nee, nooit onder een hangende last.', 'No, never under a hanging load.']],
+    [['Mag ik onder de takel staan?', 'May I stand under the hoist?'], ['Nee, je mag nooit onder een hangende last staan.', 'No, you must never stand under a hanging load.']],
   ),
   lesson(
     'finalcheck',
@@ -1887,7 +1887,7 @@ const kweekUnit = unit('kweek', 'Growing, sorting and the greenhouse', 'Kweken, 
       ['Zet de stek in de potgrond.', 'Put the cutting in the potting soil.'],
       ['Geef de jonge planten een beetje water.', 'Give the young plants a little water.'],
     ],
-    [['Hoe diep moet het zaad?', 'How deep must the seed go?'], ['Een halve centimeter. Niet dieper.', 'Half a centimetre. Not deeper.']],
+    [['Hoe diep moet het zaad?', 'How deep must the seed go?'], ['Het zaad moet een halve centimeter diep, niet dieper.', 'The seed must go half a centimetre deep, not deeper.']],
   ),
   lesson(
     'sorting',
@@ -2072,7 +2072,7 @@ const mowingUnit = unit('mowing', 'Mowing and pruning', 'Maaien en snoeien', '�
       ['Deze tak is dood. Zaag hem eraf.', 'This branch is dead. Saw it off.'],
       ['Leg de takken op een hoop.', 'Put the branches on a pile.'],
     ],
-    [['Welke takken moeten eraf?', 'Which branches must come off?'], ['Alleen de dode takken.', 'Only the dead branches.']],
+    [['Welke takken moeten eraf?', 'Which branches must come off?'], ['Alleen de dode takken moeten eraf.', 'Only the dead branches must come off.']],
   ),
   lesson(
     'hedge',
@@ -2090,7 +2090,7 @@ const mowingUnit = unit('mowing', 'Mowing and pruning', 'Maaien en snoeien', '�
       ['Knip de heg mooi recht.', 'Cut the hedge nice and straight.'],
       ['Breng het snoeiafval weg met de kruiwagen.', 'Take the green waste away with the wheelbarrow.'],
     ],
-    [['Hoe hoog moet de heg blijven?', 'How high must the hedge stay?'], ['Tot het touw. Niet lager.', 'Up to the line. Not lower.']],
+    [['Hoe hoog moet de heg blijven?', 'How high must the hedge stay?'], ['De heg moet tot het touw blijven, niet lager.', 'The hedge must stay up to the line, not lower.']],
   ),
   lesson(
     'chainsaw',
@@ -2147,7 +2147,7 @@ const plantingUnit = unit('planting', 'Planting, weeds and the street', 'Planten
       ['Zet de boom recht, naast de boompaal.', 'Put the tree straight, next to the stake.'],
       ['Geef de nieuwe planten veel water.', 'Give the new plants a lot of water.'],
     ],
-    [['Waar moet deze plant?', 'Where does this plant go?'], ['Achter in het perk, bij de muur.', 'At the back of the flower bed, by the wall.']],
+    [['Waar moet deze plant?', 'Where does this plant go?'], ['De plant moet achter in het perk, bij de muur.', 'The plant goes at the back of the flower bed, by the wall.']],
   ),
   lesson(
     'roadside',
@@ -2233,7 +2233,7 @@ const frontdeskUnit = unit('frontdesk', 'Reception, post and meetings', 'Recepti
       ['Hier is uw bezoekerspasje.', 'Here is your visitor pass.'],
       ['Ik breng u naar de lift.', 'I will take you to the lift.'],
     ],
-    [['Waar kan ik mijn jas laten?', 'Where can I leave my coat?'], ['In de garderobe, naast de lift.', 'In the cloakroom, next to the lift.']],
+    [['Waar kan ik mijn jas laten?', 'Where can I leave my coat?'], ['Uw jas kan in de garderobe, naast de lift.', 'Your coat can go in the cloakroom, next to the lift.']],
   ),
   lesson(
     'mailroom',
@@ -2251,7 +2251,7 @@ const frontdeskUnit = unit('frontdesk', 'Reception, post and meetings', 'Recepti
       ['Leg de brieven in het goede postvak.', 'Put the letters in the right pigeonhole.'],
       ['Dit pakket is beschadigd.', 'This parcel is damaged.'],
     ],
-    [['Voor wie is dit pakket?', 'Who is this parcel for?'], ['Voor Financiën, op de tweede verdieping.', 'For Finance, on the second floor.']],
+    [['Voor wie is dit pakket?', 'Who is this parcel for?'], ['Het pakket is voor Financiën, op de tweede verdieping.', 'The parcel is for Finance, on the second floor.']],
   ),
   lesson(
     'meetingroom',
@@ -2470,7 +2470,7 @@ const incidentsUnit = unit('incidents', 'Emergencies and the shop', 'Noodgevalle
       ['Haal de AED bij de receptie.', 'Get the AED from the reception.'],
       ['Hij ademt niet. Ik ga reanimeren.', 'He is not breathing. I am going to do CPR.'],
     ],
-    [['Waar hangt de AED?', 'Where is the AED?'], ['Bij de ingang, naast de lift.', 'At the entrance, next to the lift.']],
+    [['Waar hangt de AED?', 'Where is the AED?'], ['De AED hangt bij de ingang, naast de lift.', 'The AED is at the entrance, next to the lift.']],
   ),
   lesson(
     'shoplifting',
@@ -2775,7 +2775,7 @@ const recyclingUnit = unit('recycling', 'The recycling yard', 'De milieustraat',
       ['Mag ik uw afvalpas zien?', 'May I see your waste pass?'],
       ['Rijd eerst over de weegbrug.', 'First drive over the weighbridge.'],
     ],
-    [['Waar moet deze matras heen?', 'Where does this mattress go?'], ['In de container voor grofvuil, achteraan.', 'In the container for bulky waste, at the back.']],
+    [['Waar moet deze matras heen?', 'Where does this mattress go?'], ['De matras moet in de container voor grofvuil, achteraan.', 'The mattress goes in the container for bulky waste, at the back.']],
   ),
   lesson(
     'hazardous',
@@ -2913,7 +2913,7 @@ const toddlersUnit = unit('toddlers', 'The children', 'De kinderen', '🧸', '#c
     [
       ['We gaan buitenspelen. Jassen aan!', 'We are going to play outside. Coats on!'],
       ['Ruim het speelgoed op.', 'Tidy up the toys.'],
-      ['Eén kind tegelijk op de glijbaan.', 'One child at a time on the slide.'],
+      ['Er mag één kind tegelijk op de glijbaan.', 'Only one child at a time may go on the slide.'],
     ],
     [['Mag ik met de puzzel spelen?', 'May I play with the puzzle?'], ['Ja, aan tafel. Daarna ruim je hem op.', 'Yes, at the table. Then you tidy it up.']],
   ),
@@ -3286,7 +3286,7 @@ const shopfloorUnit = unit('shopfloor', 'Till, stock and closing', 'Kassa, voorr
       ['schapkaartje', 'het schapkaartje', 'the shelf label (the price card on the shelf)', '💲'],
     ],
     [
-      ['Eerst het koelvak, dan de rest.', 'The fridge shelf first, then the rest.'],
+      ['Doe eerst het koelvak en dan de rest.', 'Do the fridge shelf first and then the rest.'],
       ['Zet alles netjes naar voren.', 'Put everything neatly to the front.'],
       ['Prijs de producten van vandaag af.', 'Mark down today’s products.'],
     ],
@@ -3545,7 +3545,7 @@ const safeworkUnit = unit('safework', 'Safety at work', 'Veiligheid op het werk'
     ],
     [
       ['Zonder werkvergunning beginnen we niet.', 'We do not start without a permit to work.'],
-      ['Eerst een gasmeting, dan pas de besloten ruimte in.', 'First a gas test, only then into the confined space.'],
+      ['We doen eerst een gasmeting. Dan pas gaan we de besloten ruimte in.', 'We do a gas test first. Only then do we go into the confined space.'],
       ['Kijk naar de signaalgever: hijsen, zakken, stop.', 'Watch the banksman: lift, lower, stop.'],
     ],
     [['Wie blijft er buiten bij de tank?', 'Who stays outside at the tank?'], ['Ik. Ik ben de mangatwacht.', 'Me. I am the hole watch.']],
@@ -3804,7 +3804,7 @@ const numbersUnit = unit('numbers', 'Time, money and measures', 'Rekenen: tijd, 
       ['Ik werk vandaag acht uur.', 'I work eight hours today.'],
       ['De pauze duurt een half uur.', 'The break lasts half an hour.'],
     ],
-    [['Hoe laat ben je klaar?', 'What time do you finish?'], ['Om kwart over vier.', 'At a quarter past four.']],
+    [['Hoe laat ben je klaar?', 'What time do you finish?'], ['Ik ben om kwart over vier klaar.', 'I am done at a quarter past four.']],
   ),
   lesson(
     'measures',
@@ -3822,7 +3822,7 @@ const numbersUnit = unit('numbers', 'Time, money and measures', 'Rekenen: tijd, 
       ['Deze doos weegt tien kilo.', 'This box weighs ten kilos.'],
       ['Ik heb veertig dozen geteld.', 'I counted forty boxes.'],
     ],
-    [['Hoe lang is die plank?', 'How long is that plank?'], ['Precies twee meter.', 'Exactly two metres.']],
+    [['Hoe lang is die plank?', 'How long is that plank?'], ['De plank is precies twee meter lang.', 'The plank is exactly two metres long.']],
   ),
   // Shapes, angles and sizes (the owner's request, 20 November 2026): three lessons before the
   // mixed review, drawn as the shapes themselves (src/pictures/group64.tsx to group66.tsx). "de
@@ -3861,7 +3861,7 @@ const numbersUnit = unit('numbers', 'Time, money and measures', 'Rekenen: tijd, 
       ['Meet de hoek met de geodriehoek.', 'Measure the angle with the set square.'],
       ['De buis heeft de vorm van een cilinder.', 'The pipe has the shape of a cylinder.'],
     ],
-    [['Hoeveel graden is deze hoek?', 'How many degrees is this angle?'], ['Vijfenveertig. De helft van een rechte hoek.', 'Forty-five. Half a right angle.']],
+    [['Hoeveel graden is deze hoek?', 'How many degrees is this angle?'], ['De hoek is vijfenveertig graden. Dat is de helft van een rechte hoek.', 'The angle is forty-five degrees. That is half a right angle.']],
   ),
   lesson(
     'size',
@@ -3879,7 +3879,7 @@ const numbersUnit = unit('numbers', 'Time, money and measures', 'Rekenen: tijd, 
       ['De inhoud is lengte keer breedte keer hoogte.', 'The volume is length times width times height.'],
       ['Tien millimeter is één centimeter.', 'Ten millimetres is one centimetre.'],
     ],
-    [['Hoeveel vierkante meter is de vloer?', 'How many square metres is the floor?'], ['Vier bij vijf meter, dus twintig vierkante meter.', 'Four by five metres, so twenty square metres.']],
+    [['Hoeveel vierkante meter is de vloer?', 'How many square metres is the floor?'], ['De vloer is vier bij vijf meter. Dat is twintig vierkante meter.', 'The floor is four by five metres. That is twenty square metres.']],
   ),
 ]);
 
@@ -3904,7 +3904,7 @@ const aiUnit = unit('ai', 'AI and smart apps', 'Slimme apps en AI', '🤖', '#5a
       ['Klopt dit antwoord?', 'Is this answer right?'],
       ['Kunt u even meekijken?', 'Could you have a look with me?'],
     ],
-    [['Heb je dit zelf geschreven?', 'Did you write this yourself?'], ['Ja, met hulp van AI.', 'Yes, with help from AI.']],
+    [['Heb je dit zelf geschreven?', 'Did you write this yourself?'], ['Ja, ik heb het geschreven met hulp van AI.', 'Yes, I wrote it with help from AI.']],
   ),
   lesson(
     'aiprivate',
@@ -3986,7 +3986,7 @@ const kasUnit = unit('kas', 'In the greenhouse', 'In de kas', '🌱', '#4d7c0f',
       ['In welke rij begin ik?', 'Which row do I start in?'],
       ['De krat is vol.', 'The crate is full.'],
     ],
-    [['Hoeveel rijen heb je gedaan?', 'How many rows have you done?'], ['Vier. Nog twee te gaan.', 'Four. Two more to go.']],
+    [['Hoeveel rijen heb je gedaan?', 'How many rows have you done?'], ['Ik heb vier rijen gedaan. Ik moet er nog twee doen.', 'I have done four rows. I still have to do two.']],
   ),
   lesson(
     'greensafe',
@@ -4168,7 +4168,10 @@ export const toolsUnit = unit('tools', 'Smart tools', 'Slimme hulpmiddelen', '�
       ['Kunt u het laten zien?', 'Can you show it?'],
       ['Is er een instructie met plaatjes?', 'Is there an instruction with pictures?'],
     ],
-    [['Eerst opruimen, dan inpakken.', 'First tidy up, then pack.'], ['Dus ik moet eerst opruimen?', 'So I must tidy up first?']],
+    // A whole sentence (docs/taal-drie-regels-niveau1.md, rule A): was "Eerst opruimen, dan inpakken."
+    // The reply says it back with "ik moet". Translated 12 December 2026 (marked "nieuw, nalezen");
+    // still to be recorded.
+    [['Je moet eerst opruimen en dan inpakken.', 'You must first tidy up and then pack.'], ['Dus ik moet eerst opruimen?', 'So I must tidy up first?']],
   ),
   lesson(
     'keeplearning',
@@ -4418,7 +4421,7 @@ const finishUnit = unit('finish', 'Finishing your work', 'Je werk afronden', '�
     [
       ['Ik ruim mijn plek op.', 'I am tidying up my place.'],
       ['Kunt u mijn werk even nakijken?', 'Could you check my work?'],
-      ['Ik meld me af bij de leidinggevende.', 'I am signing off with the supervisor.'],
+      ['Ik meld me af bij de baas.', 'I am signing off with the boss.'],
     ],
     [['Is alles klaar?', 'Is everything done?'], ['Bijna. Kamer vier zat op slot.', 'Almost. Room four was locked.']],
   ),
@@ -5812,7 +5815,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
       ['Ik weet het niet zeker. Dat kan ik niet beloven.', 'I am not sure. I cannot promise that.'],
       ['Wilt u even wachten? Ik kom zo terug.', 'Would you wait a moment? I will be right back.'],
     ],
-    [['Kan het vandaag nog klaar zijn?', 'Can it be ready today?'], ['Dat weet ik niet zeker. Ik vraag het even aan mijn leidinggevende.', 'I am not sure. I will ask my supervisor.']],
+    [['Kan het vandaag nog klaar zijn?', 'Can it be ready today?'], ['Dat weet ik niet zeker. Ik vraag het even aan mijn baas.', 'I am not sure. I will ask my boss.']],
   ),
   lesson(
     'complaint',
@@ -5828,9 +5831,9 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
     [
       ['Wat vervelend voor u.', 'I am sorry to hear that.'],
       ['Ik begrijp dat u ontevreden bent.', 'I understand that you are not happy.'],
-      ['Ik geef uw klacht door aan mijn leidinggevende.', 'I will pass your complaint on to my supervisor.'],
+      ['Ik geef uw klacht door aan mijn baas.', 'I will pass your complaint on to my boss.'],
     ],
-    [['Dit is al de tweede keer dat het fout gaat!', 'This is already the second time it has gone wrong!'], ['Wat vervelend. Ik haal mijn leidinggevende erbij.', 'I am sorry to hear that. I will get my supervisor.']],
+    [['Dit is al de tweede keer dat het fout gaat!', 'This is already the second time it has gone wrong!'], ['Wat vervelend. Ik haal mijn baas erbij.', 'I am sorry to hear that. I will get my boss.']],
   ),
   lesson(
     'athome',
@@ -6236,7 +6239,7 @@ const homeinstallUnit = unit('homeinstall', 'At the customer’s: heating and so
       ['Het filter is vies. Ik zet er een nieuw in.', 'The filter is dirty. I am putting a new one in.'],
       ['Dit zonnepaneel ligt in de schaduw.', 'This solar panel is in the shade.'],
     ],
-    [['Waarom brandt er een rood lampje op de omvormer?', 'Why is there a red light on the inverter?'], ['Er is een storing. Ik bel mijn leidinggevende.', 'There is a fault. I will call my supervisor.']],
+    [['Waarom brandt er een rood lampje op de omvormer?', 'Why is there a red light on the inverter?'], ['Er is een storing. Ik bel mijn baas.', 'There is a fault. I will call my boss.']],
   ),
   lesson(
     'roof',
@@ -6254,7 +6257,7 @@ const homeinstallUnit = unit('homeinstall', 'At the customer’s: heating and so
       ['Er is te veel wind. Vandaag gaan we het dak niet op.', 'There is too much wind. Today we are not going on the roof.'],
       ['Loop niet op de dakpannen. Ze kunnen breken.', 'Do not walk on the roof tiles. They can break.'],
     ],
-    [['Mag ik even alleen het dak op? Het duurt maar vijf minuten.', 'May I go on the roof alone? It only takes five minutes.'], ['Nee, nooit alleen. En eerst je harnas aan.', 'No, never alone. And put your harness on first.']],
+    [['Mag ik even alleen het dak op? Het duurt maar vijf minuten.', 'May I go on the roof alone? It only takes five minutes.'], ['Nee, je gaat nooit alleen het dak op. En doe eerst je harnas aan.', 'No, you never go onto the roof alone. And put your harness on first.']],
   ),
 ]);
 

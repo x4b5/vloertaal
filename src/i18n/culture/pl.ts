@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': { m: 'Skończyłem to zadanie.', f: 'Skończyłam to zadanie.', x: 'To zadanie jest już skończone.' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     's.task.3': 'Czy może mi pan/pani pokazać to jeszcze raz?',
     'd.task.q': { m: 'Skończyłeś?', f: 'Skończyłaś?', x: 'Gotowe?' }, // x: nieuw, nalezen // x: nagelezen AI 28 nov
-    'd.task.a': 'Prawie. Jeszcze pięć minut.',
+    'd.task.a': 'Prawie. Potrzebuję jeszcze pięciu minut.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'Krótko i jasno', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'krótki, krótko', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'jasny, jasno', // nieuw, nalezen // nagelezen AI 28 nov
@@ -257,7 +257,7 @@ const t: CultureTranslation = {
     'w.bedoelen': "mieć na myśli", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "czyli, więc (żeby sprawdzić, czy dobrze słyszysz)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "dopytywać (aż będzie jasne)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Czyli najpierw policzyć kartony, a potem pakować?", // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': "Czyli najpierw muszę policzyć kartony, a potem pakować?", // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': "Co rozumiesz przez to słowo?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Przepraszam, dokończ, proszę.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Jutro zaczynasz już o czwartej.", // nieuw, nalezen // nagelezen AI 28 nov

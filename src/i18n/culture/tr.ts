@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'Bu işi bitirdim.',
     's.task.3': 'Bir kez daha gösterebilir misiniz?',
     'd.task.q': 'Bitirdin mi?',
-    'd.task.a': 'Neredeyse. Beş dakika daha.',
+    'd.task.a': 'Neredeyse. Beş dakikaya daha ihtiyacım var.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'Kısa ve net', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'kısa', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'net, açık', // nieuw, nalezen // nagelezen AI 28 nov
@@ -256,7 +256,7 @@ const t: CultureTranslation = {
     'w.bedoelen': "kastetmek, demek istemek", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "yani (duyduğunu kontrol etmek için)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "sormaya devam etmek (anlaşılana kadar)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Yani önce kutuları sayacağım, sonra paketleyeceğim, öyle mi?", // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': "Yani önce kutuları saymam, sonra paketlemem gerekiyor, öyle mi?", // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': "O kelimeyle ne demek istiyorsun?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Pardon, sen sözünü bitir.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Yarın daha saat dörtte başlıyorsun.", // nieuw, nalezen // nagelezen AI 28 nov

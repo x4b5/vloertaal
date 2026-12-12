@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'Am terminat cu sarcina asta.',
     's.task.3': 'Puteți să-mi arătați încă o dată?',
     'd.task.q': 'Ai terminat?',
-    'd.task.a': 'Aproape. Încă cinci minute.',
+    'd.task.a': 'Aproape. Mai am nevoie de cinci minute.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'Scurt și clar', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'scurt', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'clar', // nieuw, nalezen // nagelezen AI 28 nov
@@ -257,7 +257,7 @@ const t: CultureTranslation = {
     'w.bedoelen': "a vrea să spună, a se referi la", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "deci (ca să verifici ce ai auzit)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "a mai întreba (până e clar)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Deci întâi număr cutiile, și apoi împachetez?", // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': "Deci întâi trebuie să număr cutiile și apoi să împachetez?", // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': "Ce vrei să spui cu cuvântul ăsta?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Scuze, te rog, termină ce spuneai.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Mâine începi deja la patru.", // nieuw, nalezen // nagelezen AI 28 nov

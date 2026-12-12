@@ -756,11 +756,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': 'Bir dene, kolay.',
     'c.notyet.a': 'Önce bir yapıp gösterebilir misin?',
     'c.things.q': 'Kutu nereye gidecek?',
-    'c.things.a': 'Paletin üstüne.',
-    'c.directions.q': 'Sol mu, sağ mı?',
-    'c.directions.a': 'Sağ, rafın yanında.',
+    'c.things.a': 'Kutu paletin üstüne gidecek.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.q': 'Solda mı, sağda mı?', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.directions.a': 'Sağda, rafın yanında.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.shift.q': 'Vardiyan ne zaman başlıyor?',
-    'c.shift.a': 'Yarın saat yedide.',
+    'c.shift.a': 'Vardiyam yarın saat yedide başlıyor.', // nieuw, nalezen (taalregels 12 dec 2026)
     'c.sick.q': 'Hasta mısın?',
     'c.sick.a': 'Evet, bugün evde kalıyorum.',
     // Emergency phrases (phrasebook only)
@@ -778,7 +778,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "Bu ürün eksik. Göz boş.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "Etiket kutunun üstüne yapıştırılmalı.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "Hangi konum?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "Üçüncü koridor, on ikinci göz.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.picking.a': "Konum üçüncü koridor, on ikinci göz.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.loading': "Yükleme ve boşaltma", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "kamyon", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "şoför", // nieuw, nalezen // nagelezen AI 28 nov
@@ -901,7 +901,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "Bugün bir saat erken çıkabilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "Art arda altı gün çalıştım.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "Öğle molan ne zaman?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "Saat on ikide, yarım saat.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaks.a': "Öğle molam saat on ikide. Yarım saatim var.", // nieuw, nalezen (taalregels 12 dec 2026)
     // eight new lessons (26 November 2026).
     'l.firstweeks': "İlk haftaların", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "tanıtım turu (biri sana binayı gezdirir)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -948,7 +948,7 @@ const lang: HelpLanguageSource = {
     's.haveandbe.2': "Ben şef değilim.", // nieuw, nalezen
     's.haveandbe.3': "Yeniyim. Henüz buddy’m yok.", // nieuw, nalezen
     'c.haveandbe.q': "Biraz vaktin var mı?", // nieuw, nalezen
-    'c.haveandbe.a': "Hayır, kusura bakma. Şimdi olmaz.", // nieuw, nalezen
+    'c.haveandbe.a': "Hayır, kusura bakma. Şimdi vaktim yok.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.onetofour': "Birden dörde", // nieuw, nalezen
     'w.een': "bir (1)", // nieuw, nalezen
     'w.twee': "iki (2)", // nieuw, nalezen
@@ -978,7 +978,7 @@ const lang: HelpLanguageSource = {
     's.fivetoeight.2': "Altı artı iki sekiz eder.", // nieuw, nalezen
     's.fivetoeight.3': "Beş kez daha.", // nieuw, nalezen
     'c.fivetoeight.q': "Bugün kaç iş arkadaşı var?", // nieuw, nalezen
-    'c.fivetoeight.a': "Sekiz: yedi iş arkadaşı ve ben.", // nieuw, nalezen
+    'c.fivetoeight.a': "Sekiz kişiyiz: yedi iş arkadaşı ve ben.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.ninetotwelve': "Dokuzdan on ikiye", // nieuw, nalezen
     'w.negen': "dokuz (9)", // nieuw, nalezen
     'w.tien': "on (10)", // nieuw, nalezen
@@ -988,7 +988,7 @@ const lang: HelpLanguageSource = {
     's.ninetotwelve.2': "On bir mi, on iki mi? Bir kez daha lütfen.", // nieuw, nalezen
     's.ninetotwelve.3': "On kişiyiz.", // nieuw, nalezen
     'c.ninetotwelve.q': "Saat onda mı başlıyorsun?", // nieuw, nalezen
-    'c.ninetotwelve.a': "Hayır, saat dokuzda.", // nieuw, nalezen
+    'c.ninetotwelve.a': "Hayır, saat dokuzda başlıyorum.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.fourteen': "On dörtten on sekize", // nieuw, nalezen
     'w.veertien': "on dört (14)", // nieuw, nalezen
     'w.vijftien': "on beş (15)", // nieuw, nalezen

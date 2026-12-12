@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'این کار را خلاص کردم.',
     's.task.3': 'می‌توانید یک بار دیگر نشان بدهید؟',
     'd.task.q': 'کار شما خلاص شد؟',
-    'd.task.a': 'نزدیک است. پنج دقیقهٔ دیگر.',
+    'd.task.a': 'نزدیک است. پنج دقیقهٔ دیگر ضرورت دارم.', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'کوتاه و واضح', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'کوتاه', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'واضح، روشن', // nieuw, nalezen // nagelezen AI 28 nov
@@ -257,7 +257,7 @@ const t: CultureTranslation = {
     'w.bedoelen': "منظور داشتن", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "پس (برای اطمینان از آنچه شنیدید)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "بیشتر پرسیدن (تا واضح شود)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "پس اول قطی‌ها را بشمارم، بعد بسته‌بندی کنم؟", // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': "پس اول باید قطی‌ها را بشمارم، بعد بسته‌بندی کنم؟", // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': "از این کلمه منظور تان چیست؟", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "ببخشید، گپ تان را تمام کنید.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "فردا وقت شروع می‌کنید، ساعت چهار.", // nieuw, nalezen // nagelezen AI 28 nov

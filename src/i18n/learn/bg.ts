@@ -338,7 +338,7 @@ const t: CultureTranslation = {
     'c.dentist.a.why': "Питат за последното посещение: кога, и молба за преглед.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
     's.handover.1.past': "Подредих мястото си.", // nieuw, nalezen
-    's.handover.3.past': "Казах на ръководителя, че приключих.", // nieuw, nalezen
+    's.handover.3.past': "Казах на шефа, че приключих.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.checklist.1.past': "Отметнах всичко в списъка за проверка.", // nieuw, nalezen
     's.workorder.3.past': "Подготвих материалите.", // nieuw, nalezen
     's.parcel.1.past': "Сканирах всяка пратка.", // nieuw, nalezen

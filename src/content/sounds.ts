@@ -101,7 +101,7 @@ export const soundLessons: Lesson[] = [
       ['Ik zie rook bij de machine.', 'I see smoke near the machine.'],
       ['Heb je een pen voor mij?', 'Do you have a pen for me?'],
     ],
-    [['Wat eten we vandaag?', 'What are we eating today?'], ['Vis met peen en aardappels.', 'Fish with carrots and potatoes.']],
+    [['Wat eten we vandaag?', 'What are we eating today?'], ['We eten vis met peen en aardappels.', 'We are eating fish with carrots and potatoes.']],
   ),
 ];
 

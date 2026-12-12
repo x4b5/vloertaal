@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'ነዚ ዕማም እዚ ወዲአዮ።',
     's.task.3': 'ሓንሳብ ደጊምኩም ከተርእዩኒ ትኽእሉ ዶ?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     'd.task.q': { m: 'ወዲእካ ዲኻ?', f: 'ወዲእኪ ዲኺ?', x: 'ወዲእኩም ዲኹም?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
-    'd.task.a': 'ዳርጋ። ሓሙሽተ ደቒቕ ተሪፉ።',
+    'd.task.a': 'ዳርጋ። ሓሙሽተ ደቒቕ ተወሳኺ የድልየኒ።', // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': 'ሓጺርን ንጹርን', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'ሓጺር', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'ንጹር', // nieuw, nalezen // nagelezen AI 28 nov
@@ -258,7 +258,7 @@ const t: CultureTranslation = {
     'w.bedoelen': "ማለት (እንታይ ማለት እዩ)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "ስለዚ (ዝተሰምዐ ንምርግጋጽ)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "ብዝያዳ ምሕታት (ክሳዕ ዝበርህ)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "ስለዚ ቅድም ሳጹናት ምቑጻር፡ ድሕሪኡ ምጥቕላል?", // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': "ስለዚ ቅድም ሳጹናት ክቖጽር ኣለኒ፡ ድሕሪኡ ክጥቕልል?", // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': "በዚ ቃል እንታይ ማለትካ እዩ?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "ይቕሬታ፡ ዘረባኻ ወድእ።", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': { m: "ጽባሕ ኣብ ሰዓት ኣርባዕተ ኢኻ ትጅምር።", f: "ጽባሕ ኣብ ሰዓት ኣርባዕተ ኢኺ ትጅምሪ።", x: "ጽባሕ ኣብ ሰዓት ኣርባዕተ ኢኹም ትጅምሩ።" }, // nieuw, nalezen // nagelezen AI 28 nov

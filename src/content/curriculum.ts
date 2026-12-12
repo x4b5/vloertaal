@@ -296,7 +296,9 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.haveandbe.q', nl: 'Heb je even tijd?', en: 'Do you have a moment?' },
-            reply: { id: 'c.haveandbe.a', nl: 'Nee, sorry. Nu niet.', en: 'No, sorry. Not now.' },
+            // A whole sentence (docs/taal-drie-regels-niveau1.md, rule A): was "Nee, sorry. Nu niet."
+            // Translated 12 December 2026 (marked "nieuw, nalezen"); still to be recorded.
+            reply: { id: 'c.haveandbe.a', nl: 'Nee, sorry. Ik heb nu geen tijd.', en: 'No, sorry. I have no time now.' },
           },
         ],
       },
@@ -359,7 +361,9 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.fivetoeight.q', nl: 'Hoeveel collega’s zijn er vandaag?', en: 'How many colleagues are there today?' },
-            reply: { id: 'c.fivetoeight.a', nl: 'Acht: zeven collega’s en ik.', en: 'Eight: seven colleagues and me.' },
+            // A whole sentence (docs/taal-drie-regels-niveau1.md, rule A): was "Acht: zeven collega’s en ik."
+            // "Wij zijn met …" is the pattern of c.onetofour.a. Translated 12 December 2026; still to be recorded.
+            reply: { id: 'c.fivetoeight.a', nl: 'Wij zijn met acht: zeven collega’s en ik.', en: 'There are eight of us: seven colleagues and me.' },
           },
         ],
       },
@@ -380,7 +384,9 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.ninetotwelve.q', nl: 'Begin je om tien uur?', en: 'Do you start at ten o’clock?' },
-            reply: { id: 'c.ninetotwelve.a', nl: 'Nee, om negen uur.', en: 'No, at nine o’clock.' },
+            // A whole sentence (docs/taal-drie-regels-niveau1.md, rule A): was "Nee, om negen uur."
+            // "Ik begin om … uur" is s.fivetoeight.1. Translated 12 December 2026; still to be recorded.
+            reply: { id: 'c.ninetotwelve.a', nl: 'Nee, ik begin om negen uur.', en: 'No, I start at nine o’clock.' },
           },
         ],
       },
@@ -716,7 +722,7 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.things.q', nl: 'Waar moet de doos heen?', en: 'Where does the box go?' },
-            reply: { id: 'c.things.a', nl: 'Op de pallet.', en: 'On the pallet.' },
+            reply: { id: 'c.things.a', nl: 'De doos moet op de pallet.', en: 'The box goes on the pallet.' },
           },
         ],
       },
@@ -738,8 +744,8 @@ export const units: Unit[] = [
         ],
         dialogues: [
           {
-            prompt: { id: 'c.directions.q', nl: 'Links of rechts?', en: 'Left or right?' },
-            reply: { id: 'c.directions.a', nl: 'Rechts, bij de stelling.', en: 'Right, by the rack.' },
+            prompt: { id: 'c.directions.q', nl: 'Is het links of rechts?', en: 'Is it left or right?' },
+            reply: { id: 'c.directions.a', nl: 'Het is rechts, bij de stelling.', en: 'It is on the right, by the rack.' },
           },
         ],
       },
@@ -766,7 +772,7 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.picking.q', nl: 'Welke locatie is het?', en: 'Which location is it?' },
-            reply: { id: 'c.picking.a', nl: 'Gang drie, vak twaalf.', en: 'Aisle three, slot twelve.' },
+            reply: { id: 'c.picking.a', nl: 'Het is gang drie, vak twaalf.', en: 'It is aisle three, slot twelve.' },
           },
         ],
       },
@@ -855,7 +861,7 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.shift.q', nl: 'Wanneer begint je dienst?', en: 'When does your shift start?' },
-            reply: { id: 'c.shift.a', nl: 'Morgen om zeven uur.', en: 'Tomorrow at seven o’clock.' },
+            reply: { id: 'c.shift.a', nl: 'Mijn dienst begint morgen om zeven uur.', en: 'My shift starts tomorrow at seven o’clock.' },
           },
         ],
       },
@@ -929,7 +935,7 @@ export const units: Unit[] = [
         dialogues: [
           {
             prompt: { id: 'c.breaks.q', nl: 'Wanneer is je lunchpauze?', en: 'When is your lunch break?' },
-            reply: { id: 'c.breaks.a', nl: 'Om twaalf uur, een half uur.', en: 'At twelve o’clock, half an hour.' },
+            reply: { id: 'c.breaks.a', nl: 'Mijn lunchpauze is om twaalf uur. Ik heb een half uur.', en: 'My lunch break is at twelve o’clock. I have half an hour.' },
           },
         ],
       },

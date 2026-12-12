@@ -56,7 +56,7 @@ const t: CultureTranslation = {
     's.vowels.2': "Waxaan arkaa qiiq u dhow mashiinka.", // nieuw, nalezen
     's.vowels.3': "Qalin ma ii haysaa?", // nieuw, nalezen
     'c.vowels.q': "Maanta maxaynu cunaynaa?", // nieuw, nalezen
-    'c.vowels.a': "Kalluun, karooto iyo baradho.", // nieuw, nalezen
+    'c.vowels.a': "Waxaynu cunaynaa kalluun, karooto iyo baradho.", // nieuw, nalezen (taalregels 12 dec 2026)
     'c.vowels.a.why': "Waxaa la weydiiyay waxa qado ah: cuntada, ereyo kooban.", // nieuw, nalezen
     'k.uitleg.a': "Afka fur, wax yar ka yar sida “aa”. Carrabku gadaal buu u dhaqaaqaa. Si gaaban u dheh.", // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': "Afka si ballaaran u fur. Bushimuhu way debecsan yihiin. Carrabku hoos buu u jiifaa oo waa siman yahay.", // nieuw, nalezen // nagelezen AI 28 nov

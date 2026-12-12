@@ -336,7 +336,7 @@ const t: CultureTranslation = {
     'c.dentist.a.why': "On demande la dernière visite : quand, et on demande un contrôle.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
     's.handover.1.past': "J’ai rangé mon poste.", // nieuw, nalezen
-    's.handover.3.past': "J’ai signalé au responsable que j’avais fini.", // nieuw, nalezen
+    's.handover.3.past': "J’ai signalé au patron que j’avais fini.", // nieuw, nalezen (taalregels 12 dec 2026)
     's.checklist.1.past': "J’ai tout coché sur la liste de contrôle.", // nieuw, nalezen
     's.workorder.3.past': "J’ai préparé le matériel.", // nieuw, nalezen
     's.parcel.1.past': "J’ai scanné chaque colis.", // nieuw, nalezen

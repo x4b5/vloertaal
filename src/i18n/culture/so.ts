@@ -203,7 +203,7 @@ const t: CultureTranslation = {
     's.task.2': "Hawshan waan dhammeeyay.", // nieuw, nalezen // nagelezen AI 28 nov
     's.task.3': "Mar kale ma i tusi kartaa?", // nieuw, nalezen // nagelezen AI 28 nov
     'd.task.q': "Ma dhammaysay?", // nieuw, nalezen // nagelezen AI 28 nov
-    'd.task.a': "Ku dhowaad. Shan daqiiqo oo kale.", // nieuw, nalezen // nagelezen AI 28 nov
+    'd.task.a': "Ku dhowaad. Waxaan u baahanahay shan daqiiqo oo kale.", // nieuw, nalezen (taalregels 12 dec 2026)
     'l.clear': "Gaaban oo cad", // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': "gaaban", // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': "cad", // nieuw, nalezen // nagelezen AI 28 nov
@@ -256,7 +256,7 @@ const t: CultureTranslation = {
     'w.bedoelen': "ula jeedid", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "markaa (si aad u hubiso waxaad maqashay)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "weydiin dheeraad ah (ilaa ay caddaato)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Markaa marka hore sanduuqyada tiri, kadibna xir?", // nieuw, nalezen // nagelezen AI 28 nov
+    's.listen.1': "Markaa waa inaan marka hore sanduuqyada tiriyaa, kadibna xiraa?", // nieuw, nalezen (taalregels 12 dec 2026)
     's.listen.2': "Maxaad ka wadaa ereygaas?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Waan ka xumahay, fadlan dhammee waxaad sheegaysay.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Berri waxaad bilaabaysaa goor hore, saacadda afarta.", // nieuw, nalezen // nagelezen AI 28 nov
