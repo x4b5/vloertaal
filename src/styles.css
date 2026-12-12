@@ -1663,6 +1663,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 }
 .tip-badge-nl { font-weight: 600; font-size: 1.05rem; line-height: 1.1; }
 .tip-badge-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.tip-pic { display: flex; justify-content: center; margin: 6px 0 2px; }
 .tip-title { margin-top: 4px; }
 .tip-body { font-size: 1.1rem; line-height: 1.5; margin: 0 0 20px; }
 .tip-body .bi { gap: 8px; }
