@@ -486,6 +486,9 @@ h2 { font-size: 1.25rem; }
 .one-phone-text { margin: 14px auto 0; max-width: 22em; text-align: center; font-size: 1.15rem; line-height: 1.4; color: var(--ink); }
 .one-phone-say { display: flex; justify-content: center; min-height: 8px; margin-top: 10px; }
 .one-phone-ok { width: 100%; margin-top: 28px; }
+/* OK comes after the two sentences (src/components/OnePhone.tsx): its place is kept meanwhile. */
+.one-phone-ok.btn-held { opacity: 0; pointer-events: none; }
+.one-phone-ok.btn-came { animation: btn-came 0.4s var(--ease-out) both; }
 .sector-btn { min-height: 0; }
 .sector-icon {
   display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px;
