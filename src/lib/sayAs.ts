@@ -14,7 +14,7 @@ const ALONE: Record<string, string> = { tot: 'tot!', wc: 'wee cee', digid: 'die-
 // A tile fixed again later gets a higher take: "wee-cee" still came out English (take 7); "duh"
 // came out as a long, disapproving "Duhhh" (the owner, 12 December 2026): take 10 cuts "de" and
 // "we" from a short line (RECORD_CUT).
-const TILE_TAKE: Record<string, number> = { wc: 8, de: 10, we: 10 };
+const TILE_TAKE: Record<string, number> = { wc: 8, de: 11, we: 10 };
 /**
  * A tile cut from a short line (the owner, 12 December 2026): on its own the voice says "de" as the
  * letter "dee", as a drawn-out "duh", or cut off; "we" as the English "wee". So the voice says a
@@ -22,7 +22,9 @@ const TILE_TAKE: Record<string, number> = { wc: 8, de: 10, we: 10 };
  * up to where the next word starts (ElevenLabs gives each letter's time), with a short fade out.
  * The phone's own voice still gets ALONE.
  */
-const RECORD_CUT: Record<string, string> = { de: 'De man.', we: 'We gaan.' };
+// "De tas." since take 11: cut before "man" the "m" was still heard ("de ma", the owner, 12 December
+// 2026); a "t" starts with a moment of silence (the tongue closes), so the cut is clean.
+const RECORD_CUT: Record<string, string> = { de: 'De tas.', we: 'We gaan.' };
 
 /**
  * How a clip is recorded: the text the voice says, and for a cut tile the letter where the kept
