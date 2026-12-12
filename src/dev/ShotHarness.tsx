@@ -16,6 +16,7 @@ import { SETTINGS_PARENT, type SettingsPage } from '../lib/settingsMenu';
 import { Admin } from '../components/Admin';
 import { Gate } from '../components/Gate';
 import { ReadEasyScreen } from '../components/ReadEasy';
+import { OnePhoneScreen } from '../components/OnePhone';
 import { CountryScreen } from '../components/Country';
 import { SectorScreen } from '../components/Sector';
 import { isSectorGroupId, isSectorId, type SectorChoice } from '../content/sectors';
@@ -248,6 +249,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // "In welk land werk je?": /?shot=country (the first run, with its back arrow), &old=1 (a learner
   // from before the question, on opening the home: no back arrow).
   // "Lees je makkelijk in je eigen taal?" (src/lib/readAloud.ts): /?shot=read&lang=ar.
+  if (shot === 'onephone') return <OnePhoneScreen lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} onBack={() => {}} />;
   if (shot === 'read') return <ReadEasyScreen lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} onBack={() => {}} />;
   if (shot === 'country') {
     return <CountryScreen lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} onBack={q.get('old') === '1' ? undefined : () => {}} />;
