@@ -249,7 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Sag es noch einmal',
     hearMine: 'Hör dir zu', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Nimm dich auf', // nieuw, nalezen
-    recordYourselfHow: 'Neu: Tippe auf das Mikrofon und sag es. Dann hörst du dich selbst. Niemand sonst hört es: Nichts wird gesendet.', // nieuw, nalezen
     speakCheckWords: 'Hast du alle Wörter gesagt?', // nieuw, nalezen
     speakCheckColleague: 'Würden deine Kollegen es verstehen?', // nieuw, nalezen
     thenNow: 'Damals und jetzt', // nieuw, nalezen // nagelezen AI 28 nov

@@ -249,7 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Tekrar söyle',
     hearMine: 'Kendini dinle', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Kendini kaydet', // nieuw, nalezen
-    recordYourselfHow: 'Yeni: Mikrofona dokun ve söyle. Sonra kendini dinlersin. Başka kimse duymaz: hiçbir şey gönderilmez.', // nieuw, nalezen
     speakCheckWords: 'Bütün kelimeleri söyledin mi?', // nieuw, nalezen
     speakCheckColleague: 'İş arkadaşların seni anlar mıydı?', // nieuw, nalezen
     thenNow: 'O zaman ve şimdi', // nieuw, nalezen // nagelezen AI 28 nov

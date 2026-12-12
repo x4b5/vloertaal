@@ -42,3 +42,22 @@ describe('the tip in a lesson: two pages', () => {
     expect(both).toContain('tip-say');
   });
 });
+
+describe('"Zeg het zo": first listen, then say it, then record (the owner, 12 December 2026)', () => {
+  it('first an arrow points at the speaker; "Zeg het hardop" and "Record yourself" wait, unseen', () => {
+    const say = render('say');
+    expect(say).toMatch(/tip-speak-arrow/);
+    expect(say).toMatch(/class="say-aloud is-waiting"/);
+  });
+  it('the arrow sits with the speaker button, not elsewhere on the page', () => {
+    const say = render('say');
+    const at = say.indexOf('tip-speak-arrow');
+    const wrap = say.lastIndexOf('class="tip-speak"', at);
+    expect(wrap).toBeGreaterThan(-1);
+    expect(say.slice(wrap, at)).toMatch(/<button/);
+  });
+  it('no arrow on the tip\'s first page', () => {
+    expect(render('read')).not.toContain('tip-speak-arrow');
+  });
+});
+

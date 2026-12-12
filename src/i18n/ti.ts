@@ -250,7 +250,6 @@ const lang: HelpLanguageSource = {
     sayAgain: { m: 'ደጊምካ በሎ', f: 'ደጊምኪ በልዮ' },
     hearMine: { m: 'ንርእስኻ ስማዕ', f: 'ንርእስኺ ስምዒ' }, // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: { m: 'ድምጽኻ ቅዳሕ', f: 'ድምጽኺ ቅድሒ' }, // nieuw, nalezen
-    recordYourselfHow: { m: 'ሓድሽ: ማይክሮፎን ጠውቕ እሞ በሎ። ድሕሪኡ ንርእስኻ ትሰምዕ። ካልእ ዝሰምዖ የለን: ዋላ ሓንቲ ኣይለኣኽን።', f: 'ሓድሽ: ማይክሮፎን ጠውቒ እሞ በልዮ። ድሕሪኡ ንርእስኺ ትሰምዒ። ካልእ ዝሰምዖ የለን: ዋላ ሓንቲ ኣይለኣኽን።' }, // nieuw, nalezen
     speakCheckWords: { m: 'ኩሉ ቃላት በሊኻዶ?', f: 'ኩሉ ቃላት በሊኺዶ?', x: 'ኩሉ ቃላት በሊኹምዶ?' }, // nieuw, nalezen
     speakCheckColleague: { m: 'መሳርሕትኻ ምተረድኡኻዶ?', f: 'መሳርሕትኺ ምተረድኡኺዶ?', x: 'መሳርሕትኹም ምተረድኡኹምዶ?' }, // nieuw, nalezen
     thenNow: 'ቅድምን ሕጅን', // nieuw, nalezen // nagelezen AI 28 nov

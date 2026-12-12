@@ -19,7 +19,7 @@ import { Bi, CoachLine, HelpText, withTerms } from './Bi';
 import { InfoMore } from './InfoMore';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
-import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SpeakerIcon } from './Icons';
+import { ArrowIcon, CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SpeakerIcon } from './Icons';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
 import { WordPicture } from '../pictures';
@@ -1518,7 +1518,23 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
   // not play by itself), the "your turn" sign after the learner has heard it.
   const sayModeHere = sayMode(soundOff, surelySilent(tip.phrase.nl));
   const sayLine = useSayAloud(tip.phrase.nl, sayModeHere, () => 0, true);
-  useEffect(() => { if (part === 'say' && sayLine.shown) onSayShown?.(); }, [part, sayLine.shown]); // eslint-disable-line react-hooks/exhaustive-deps
+  // First listen, then say it, then record (the owner, 12 December 2026): with sound, an arrow
+  // points at the speaker until the phrase is played; "Zeg het hardop" shows once it has sounded
+  // (the first "your turn"), and "Neem jezelf op" once its bar is full. Without sound: as before.
+  const listenFirst = sayModeHere === 'aloud';
+  const [tapped, setTapped] = useState(false);
+  useEffect(() => {
+    if (part === 'read' || !listenFirst) return undefined;
+    return onSpeech((said, speaking) => { if (speaking && said === tip.phrase.nl) setTapped(true); });
+  }, [part, listenFirst, tip.phrase.nl]);
+  const heard = !listenFirst || sayLine.pulse > 0;
+  const [recordReady, setRecordReady] = useState(false);
+  useEffect(() => {
+    if (!heard || recordReady) return undefined;
+    const id = setTimeout(() => setRecordReady(true), sayLine.turn);
+    return () => clearTimeout(id);
+  }, [heard, recordReady, sayLine.turn]);
+  useEffect(() => { if (part === 'say' && heard && sayLine.shown) onSayShown?.(); }, [part, heard, sayLine.shown]); // eslint-disable-line react-hooks/exhaustive-deps
   const talking = useTalking([tip.phrase.nl]);
   useEffect(() => { onAnswer({ correct: true }); }, [tip, part, onAnswer]);
   // On its own page the explanation grows into the room above Continue (src/components/useFitText.ts).
@@ -1543,13 +1559,17 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
           <span className="tip-phrase">
             <NlPair content nlFirst nl={<SpokenWords text={tip.phrase.nl} />} nlClass="tip-phrase-nl" text={gloss(tip.phrase.id, tip.phrase.en, lang)} />
           </span>
-          <SpeakButton glyph text={tip.phrase.nl} help={lang} voice={voiceFor(tipCast(tip, lang?.gender))} speed={part === 'say' ? speed : undefined} />
+          <span className="tip-speak">
+            <SpeakButton glyph text={tip.phrase.nl} help={lang} voice={voiceFor(tipCast(tip, lang?.gender))} speed={part === 'say' ? speed : undefined} />
+            {/* "Tap here first": until the phrase is played, on the "Zeg het zo" page with sound. */}
+            {part === 'say' && listenFirst && !tapped && !dutchUi(lang) && <span className="tip-speak-arrow" aria-hidden><ArrowIcon size={30} /></span>}
+          </span>
         </div>
       </div>
       {/* Slow the voice down to say it along with the lit words. */}
       {part === 'say' && <SpeedSlider lang={lang} />}
-      {part === 'say' && !dutchUi(lang) && <SayAloudLine {...sayLine} lang={lang} />}
-      {part === 'say' && !dutchUi(lang) && sayModeHere === 'aloud' && <RecordYourself lang={lang} hidden={sayLine.shown !== 'aloud'} />}
+      {part === 'say' && !dutchUi(lang) && <SayAloudLine {...sayLine} shown={heard ? sayLine.shown : null} lang={lang} />}
+      {part === 'say' && !dutchUi(lang) && sayModeHere === 'aloud' && <RecordYourself lang={lang} hidden={sayLine.shown !== 'aloud' || !recordReady} />}
     </div>
   );
   // Page 2 of the tip: only "Say it like this" and the phrase, big. The badge and the title were on

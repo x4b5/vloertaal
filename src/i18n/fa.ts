@@ -249,7 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'دوباره بگویید',
     hearMine: 'صدای خودتان را بشنوید', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'صدای خودتان را ضبط کنید', // nieuw, nalezen
-    recordYourselfHow: 'جدید: روی میکروفون بزنید و آن را بگویید. بعد صدای خودتان را می‌شنوید. هیچ‌کس دیگری آن را نمی‌شنود: چیزی فرستاده نمی‌شود.', // nieuw, nalezen
     speakCheckWords: 'همه کلمه‌ها را گفتید؟', // nieuw, nalezen
     speakCheckColleague: 'آیا همکارانتان حرفتان را می‌فهمند؟', // nieuw, nalezen
     thenNow: 'قبلاً و حالا', // nieuw, nalezen // nagelezen AI 28 nov

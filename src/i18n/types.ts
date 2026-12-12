@@ -319,7 +319,6 @@ export const uiEn = {
   /** Under "Say it out loud." (src/components/RecordYourself.tsx, the owner, 9 December 2026): record yourself and hear it back. */
   recordYourself: 'Record yourself',
   /** Its first times on this phone, until the first recording: how it works, and that nothing is sent. */
-  recordYourselfHow: 'New: tap the microphone and say it. Then you hear yourself. Nobody else hears it: nothing is sent.',
   /** After saying it (Speaking.tsx SelfCheck, 5 December 2026, the didactics review): two questions to check
    *  yourself, each a tap to tick; nothing is stored, Continue is always there. */
   speakCheckWords: 'Did you say all the words?',
