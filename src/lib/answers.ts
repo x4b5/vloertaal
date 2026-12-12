@@ -67,6 +67,23 @@ export function tokenize(sentence: string): string[] {
     .filter(Boolean);
 }
 
+/**
+ * The marks inside a sentence, one per tile (tokenize): the ".", ",", "?", "!", ":" or ";" right
+ * after that word, or "". The last word's is left out: "Make the sentence" shows the end mark at the
+ * end of the line from the start (lib/exercises.ts endMark). After a word is placed its mark shows
+ * behind it (the owner, 12 December 2026: "De band staat stil" lacked its full stop).
+ */
+export function wordMarks(sentence: string): string[] {
+  const marks: string[] = [];
+  for (const chunk of sentence.split(/\s+/)) {
+    const tail = (/[^\p{L}\p{N}]+$/u.exec(chunk)?.[0] ?? '').replace(/[^.,?!:;]/g, '');
+    if (/[\p{L}\p{N}]/u.test(chunk)) marks.push(tail);
+    else if (marks.length && tail) marks[marks.length - 1] += tail;
+  }
+  if (marks.length) marks[marks.length - 1] = '';
+  return marks;
+}
+
 /** The same tiles (written small), whatever their order. */
 export const sameTiles = (a: readonly string[], b: readonly string[]) => {
   const key = (t: readonly string[]) => t.map((w) => w.toLowerCase()).sort().join(' ');
