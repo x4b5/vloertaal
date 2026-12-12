@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "ben", // nieuw, nalezen
     'w.jij': "sen (ayrıca: je)", // nieuw, nalezen
     'w.wij': "biz (ayrıca: we)", // nieuw, nalezen
-    'w.ze': "onlar (ayrıca: o, bir kadın)", // nieuw, nalezen
+    'w.ze': "onlar (ayrıca: ze)", // nieuw, nalezen
     's.pronouns.1': "Ben Jada. Sen kimsin?", // nieuw, nalezen
     's.pronouns.2': "Biz iş arkadaşıyız.", // nieuw, nalezen
     's.pronouns.3': "Onlar bana yardım ediyor.", // nieuw, nalezen

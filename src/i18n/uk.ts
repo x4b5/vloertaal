@@ -932,7 +932,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "я", // nieuw, nalezen
     'w.jij': "ти (також: je)", // nieuw, nalezen
     'w.wij': "ми (також: we)", // nieuw, nalezen
-    'w.ze': "вони (також: вона)", // nieuw, nalezen
+    'w.ze': "вони (також: ze)", // nieuw, nalezen
     's.pronouns.1': "Я Jada. А ти хто?", // nieuw, nalezen
     's.pronouns.2': "Ми колеги.", // nieuw, nalezen
     's.pronouns.3': "Вони мені допомагають.", // nieuw, nalezen

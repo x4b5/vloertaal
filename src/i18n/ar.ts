@@ -929,7 +929,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "أنا", // nieuw, nalezen
     'w.jij': "أنتَ، أنتِ (أيضاً: je)", // nieuw, nalezen
     'w.wij': "نحن (أيضاً: we)", // nieuw, nalezen
-    'w.ze': "هم، هنّ (أيضاً: هي)", // nieuw, nalezen
+    'w.ze': "هم، هنّ (أيضاً: ze)", // nieuw, nalezen
     's.pronouns.1': "أنا Jada. ومن أنت؟", // nieuw, nalezen
     's.pronouns.2': "نحن زملاء.", // nieuw, nalezen
     's.pronouns.3': "هم يساعدونني.", // nieuw, nalezen

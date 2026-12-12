@@ -120,7 +120,7 @@ describe('new word forms per lesson along the route', () => {
     const taught = BASIS.lessons.filter((l) => !isMixLesson(l));
     for (const l of taught) expect(l.words, l.id).toHaveLength(4);
     const nl = new Set(taught.flatMap((l) => l.words.map((w) => w.nl)));
-    for (const w of ['ik', 'jij', 'wij', 'ze', 'ik ben', 'ik heb', 'ik moet', 'ik kan', 'ik wil', 'ik mag', 'niet', 'geen', 'veel', 'meer dan']) expect(nl, w).toContain(w);
+    for (const w of ['ik', 'jij', 'wij', 'zij', 'ik ben', 'ik heb', 'ik moet', 'ik kan', 'ik wil', 'ik mag', 'niet', 'geen', 'veel', 'meer dan']) expect(nl, w).toContain(w);
     // The numbers 1 to 20 as words: 13 and 17 in l.counting ("Getallen"), heard against 30 and 70.
     const numbers = ['één', 'twee', 'drie', 'vier', 'vijf', 'zes', 'zeven', 'acht', 'negen', 'tien', 'elf', 'twaalf', 'veertien', 'vijftien', 'zestien', 'achttien', 'negentien', 'twintig'];
     for (const n of numbers) expect(nl, n).toContain(n);

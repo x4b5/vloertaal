@@ -929,7 +929,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "eu", // nieuw, nalezen
     'w.jij': "tu (și: je)", // nieuw, nalezen
     'w.wij': "noi (și: we)", // nieuw, nalezen
-    'w.ze': "ei, ele (și: ea)", // nieuw, nalezen
+    'w.ze': "ei, ele (și: ze)", // nieuw, nalezen
     's.pronouns.1': "Eu sunt Jada. Tu cine ești?", // nieuw, nalezen
     's.pronouns.2': "Suntem colegi.", // nieuw, nalezen
     's.pronouns.3': "Ei mă ajută.", // nieuw, nalezen

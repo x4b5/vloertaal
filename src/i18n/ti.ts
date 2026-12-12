@@ -930,7 +930,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "ኣነ", // nieuw, nalezen
     'w.jij': "ንስኻ፡ ንስኺ (ከምኡ ውን: je)", // nieuw, nalezen
     'w.wij': "ንሕና (ከምኡ ውን: we)", // nieuw, nalezen
-    'w.ze': "ንሳቶም (ከምኡ ውን: ንሳ)", // nieuw, nalezen
+    'w.ze': "ንሳቶም (ከምኡ ውን: ze)", // nieuw, nalezen
     's.pronouns.1': "ኣነ Jada እየ። ንስኹም መን ኢኹም?", // nieuw, nalezen
     's.pronouns.2': "ንሕና ብጾት ስራሕ ኢና።", // nieuw, nalezen
     's.pronouns.3': "ንሳቶም ይሕግዙኒ።", // nieuw, nalezen
