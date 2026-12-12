@@ -224,7 +224,7 @@ export default {
           <path d="M67 69H101V93H67ZM67 81H84M84 69V86M92 93V84" fill="none" stroke={PAL.white} strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
         </g>
       ) }]} />
-      <HardHat x={44} y={63} s={0.58} worn />
+      <HardHat x={44} y={60.5} s={0.42} worn />
     </g>
   ),
 

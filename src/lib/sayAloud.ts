@@ -61,12 +61,15 @@ export function turnMs(text: string): number {
  * the word once more, so the learner hears at once whether theirs sounded the same (shadowing:
  * listen, say it, listen again). No recording, no score: like a ball off a wall. Only:
  *  - once per card, after the first "your turn", and only with sound ('aloud');
- *  - when the learner does nothing meanwhile: a tap or a key anywhere (the speaker, "Neem jezelf
- *    op", Continue) or another sound starting takes over, and then no echo comes on this card;
+ *  - when the learner does nothing meanwhile: a tap on a button or link (the speaker, "Neem
+ *    jezelf op", Continue), a key, or another sound starting takes over, and then no echo comes on
+ *    this card. A touch elsewhere (a thumb on the screen, a scroll) does not count (the owner,
+ *    12 December 2026: on a phone the echo often did not come);
  *  - the echo itself is not a new turn: it plays no sign and no bar.
  * It comes ECHO_GAP_MS after the bar is full (the bar starts TURN_BAR_DELAY_MS after the sign).
  */
-export const ECHO_GAP_MS = 400;
+// 400 -> 200 (12 December 2026): sooner, before the learner moves on.
+export const ECHO_GAP_MS = 200;
 /** The bar's own delay in styles.css (.say-aloud-bar: say-bar ... 0.15s). */
 export const TURN_BAR_DELAY_MS = 150;
 
@@ -75,14 +78,30 @@ export function echoAfterMs(text: string): number {
   return TURN_BAR_DELAY_MS + turnMs(text) + ECHO_GAP_MS;
 }
 
-/** A tap or a key anywhere: the learner acts (no echo then). Returns a stop. */
+/** What a learner taps to act: a button, a link, a field. A touch anywhere else is not an act. */
+const CONTROL = 'button, a[href], input, select, textarea, label, [role="button"], [role="link"]';
+
+/** Is this tap on a control (not a thumb on the screen, not a scroll)? */
+export function tapActs(target: EventTarget | null): boolean {
+  const el = target as Element | null;
+  return typeof el?.closest === 'function' && el.closest(CONTROL) !== null;
+}
+
+/** A key that does something (not Shift and the like alone). */
+export function keyActs(key: string): boolean {
+  return !['Shift', 'Control', 'Alt', 'Meta', 'CapsLock'].includes(key);
+}
+
+/** A tap on a control, or a key: the learner acts (no echo then). Returns a stop. */
 function onUserAct(fn: () => void): () => void {
   if (typeof window === 'undefined') return () => {};
-  window.addEventListener('pointerdown', fn, true);
-  window.addEventListener('keydown', fn, true);
+  const tap = (e: PointerEvent) => { if (tapActs(e.target)) fn(); };
+  const key = (e: KeyboardEvent) => { if (keyActs(e.key)) fn(); };
+  window.addEventListener('pointerdown', tap, true);
+  window.addEventListener('keydown', key, true);
   return () => {
-    window.removeEventListener('pointerdown', fn, true);
-    window.removeEventListener('keydown', fn, true);
+    window.removeEventListener('pointerdown', tap, true);
+    window.removeEventListener('keydown', key, true);
   };
 }
 
@@ -131,6 +150,8 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
   let shown = wasShown;
   /** The word started to sound since the last end (an end without a start is another line's stop). */
   let sounding = false;
+  /** How often the word started (a later start makes an earlier one's end guard void). */
+  let starts = 0;
   // The echo ("Klopte het?"): 'none' not planned yet, 'due' planned, 'over' played or given up.
   let echo: 'none' | 'due' | 'over' = mode === 'aloud' ? 'none' : 'over';
   let echoTimer: unknown;
@@ -175,8 +196,12 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
     if (speaking) {
       dropEcho();
       sounding = true;
+      const start = ++starts;
       // The line comes while the word sounds; the sign after it.
       later(SAY_EARLY_MS, () => showLine(mode));
+      // A phone voice that never reports its end (12 December 2026: then no "your turn" came, and
+      // no echo): after SAY_FALLBACK_MS it counts as ended, unless it was played again since.
+      later(SAY_FALLBACK_MS, () => { if (sounding && start === starts) { sounding = false; show(mode); } });
       return;
     }
     if (!sounding) return;

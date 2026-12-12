@@ -13,7 +13,9 @@ type Step = 'idle' | 'asking' | 'recording' | 'done' | 'gone';
 
 /**
  * "Neem jezelf op" under "Zeg het hardop." (the owner, 9 December 2026): the learner records the
- * word or the line and hears it back right away; "Luister naar jezelf" plays it again, the
+ * line and hears it back right away. Only on a tip's "Zeg het zo" page (a whole sentence): no
+ * longer under a word card since 12 December 2026 (too busy there; the word said once more after
+ * the bar lets the learner compare, src/lib/sayAloud.ts); "Luister naar jezelf" plays it again, the
  * microphone records it again. Nothing is judged or kept: the recording is a Blob behind an object
  * URL in this component, never uploaded, and let go (with the microphone) when the card closes.
  *
