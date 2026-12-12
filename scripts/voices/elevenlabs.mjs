@@ -85,13 +85,13 @@ if (cost > maxCredits) throw new Error(`Would spend ${cost} credits, more than M
 // like a question; a full stop makes it a plain statement. Only the spoken text changes.
 const spoken = (text) => (/[.!?…]$/.test(text.trim()) ? text.trim() : `${text.trim()}.`);
 
-async function tts(voice, text, id) {
+async function tts(voice, text, id, next) {
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(`${API}/text-to-speech/${voice.voiceId}?output_format=${config.format}`, {
       method: 'POST',
       headers,
       body: JSON.stringify({
-        text: spoken(text),
+        text: next ? text.trim() : spoken(text),
         model_id: config.model,
         // Dutch, also for a word that is English too ("band", "heb"); the voices drifted to English.
         language_code: 'nl',
@@ -99,6 +99,9 @@ async function tts(voice, text, id) {
         // tile (one word on its own): there it made the voice say "ben" and "per" wrong (the owner
         // listened, 8 November 2026).
         ...(id.startsWith('t.') ? {} : { previous_text: 'Dit is een les Nederlands.' }),
+        // What would follow, as context only (clips.json `next`, src/lib/sayAs.ts RECORD_NEXT): the
+        // tile "de" is then said as the article of "de man", short, not "dee" nor "duh".
+        ...(next ? { next_text: next } : {}),
         voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true },
       }),
     });
@@ -128,7 +131,7 @@ try {
   for (const { voice, clip } of todo) {
     mkdirSync(`${OUT}/${voice.key}`, { recursive: true });
     // `say`: how the line is pronounced when the spelling would mislead the voice ("app" → "ep").
-    writeFileSync(`${OUT}/${voice.key}/${clip.id}.mp3`, await tts(voice, clip.say ?? clip.text, clip.id));
+    writeFileSync(`${OUT}/${voice.key}/${clip.id}.mp3`, await tts(voice, clip.say ?? clip.text, clip.id, clip.next));
     (said[voice.key] ??= {})[clip.id] = clip.text;
     (takes[voice.key] ??= {})[clip.id] = Math.max(take, clip.take ?? 0);
     if (++done % 20 === 0) { save(); console.log(`${done}/${todo.length}`); }

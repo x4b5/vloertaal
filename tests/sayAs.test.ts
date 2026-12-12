@@ -63,10 +63,10 @@ describe('a word that reads as an abbreviation when it stands alone (the owner, 
     expect(sayAs('digid')).toBe('die-gie-dee');
   });
 
-  it('says the tile "de" as "duh", not as the letter "dee" (the owner, 9 December 2026)', () => {
+  it('gives the phone's voice "duh" for the tile "de", not the letter "dee" (the owner, 9 December 2026)', () => {
     expect(sayAs('de')).toBe('duh');
     expect(sayAs('De')).toBe('duh');
-    expect(minTake('de')).toBe(ALONE_TAKE);
+    expect(minTake('de')).toBe(8); // recorded again as "de" with context (12 December 2026)
     expect(sayAs('de helm')).toBe('de helm');
     expect(minTake('Pak de helm.')).toBe(0);
   });
@@ -87,5 +87,14 @@ describe('a word that reads as an abbreviation when it stands alone (the owner, 
       expect(minTake(t)).toBe(ALONE_TAKE);
     }
     expect(minTake('Ik ben Ali.')).toBe(0);
+  });
+});
+
+describe('the tile "de" (the owner, 12 December 2026: "duh" came out as a long, disapproving "Duhhh")', () => {
+  it('is recorded as "de" itself, with "man …" after it as context only, in a new take', async () => {
+    const { recordAs, minTake, sayAs } = await import('../src/lib/sayAs');
+    expect(recordAs('de')).toEqual({ say: 'de', next: 'man is er ook.' });
+    expect(minTake('de')).toBe(8);
+    expect(recordAs('Ik ben er.')).toEqual({ say: sayAs('Ik ben er.') });
   });
 });

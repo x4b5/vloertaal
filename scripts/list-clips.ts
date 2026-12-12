@@ -13,7 +13,7 @@ import { lessonSayings } from '../src/content/sayings';
 import { FRONT_LINES, PAST_LINES, pastId } from '../src/content/patterns';
 import { TOETS_DURF } from '../src/content/toets';
 import { tokenize } from '../src/lib/answers';
-import { minTake, sayAs } from '../src/lib/sayAs';
+import { minTake, recordAs } from '../src/lib/sayAs';
 import { hasDigitNumber } from '../src/lib/sayNumbers';
 import { BRAM_HELLO, BRAM_VOICE, VOICE_SAMPLE } from '../src/lib/voices';
 
@@ -112,11 +112,13 @@ writeFileSync(
   'public/audio/clips.json',
   JSON.stringify(
     [...clips].map(([id, text]) => {
-      const say = sayAs(text);
+      const { say, next } = recordAs(text);
       return {
         id,
         text,
         ...(say !== text ? { say, take: takeFor(text) } : minTake(text) ? { take: minTake(text) } : {}),
+        // Context after the line, not said (src/lib/sayAs.ts RECORD_NEXT: the tile "de").
+        ...(next ? { next } : {}),
         ...(onlyVoices.has(id) ? { voices: onlyVoices.get(id) } : {}),
       };
     }),
