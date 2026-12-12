@@ -262,6 +262,30 @@ const t: CultureTranslation = {
     's.listen.3': "Scuze, te rog, termină ce spuneai.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Mâine începi deja la patru.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "Serios? Sau era o glumă?", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.bodylang': "Limbajul corpului", // nieuw, nalezen
+    'w.handgeven': "a da mâna", // nieuw, nalezen
+    'w.knikken': "a da din cap", // nieuw, nalezen
+    'w.glimlachen': "a zâmbi", // nieuw, nalezen
+    'w.armenoverelkaar': "brațele încrucișate", // nieuw, nalezen
+    'w.serieus': "serios (o față serioasă)", // nieuw, nalezen
+    'w.lichaamstaal': "limbajul corpului", // nieuw, nalezen
+    's.bodylang.1': "Mă uit la tine, pentru că ascult.", // nieuw, nalezen
+    's.bodylang.2': { m: "Am o față serioasă, dar nu sunt supărat.", f: "Am o față serioasă, dar nu sunt supărată.", x: "Am o față serioasă, dar nu m-am supărat." }, // nieuw, nalezen
+    's.bodylang.3': "Îi dau mâna și îmi spun numele.", // nieuw, nalezen
+    'd.bodylang.q': { m: "Ești supărat?", f: "Ești supărată?", x: "Te-ai supărat?" }, // nieuw, nalezen
+    'd.bodylang.a': "Nu, deloc. Doar mă gândesc puțin.", // nieuw, nalezen
+    'l.handsigns': "Semne cu mâna la muncă", // nieuw, nalezen
+    'w.gebaar': "gestul, semnul cu mâna", // nieuw, nalezen
+    'w.duimomhoog': "degetul mare în sus (OK, totul e bine)", // nieuw, nalezen
+    'w.zwaaien': "a face cu mâna", // nieuw, nalezen
+    'w.verstaan': "a auzi (ce spune cineva)", // nieuw, nalezen
+    'w.omhoog': "în sus", // nieuw, nalezen
+    'w.omlaag': "în jos", // nieuw, nalezen
+    's.handsigns.1': "E foarte mult zgomot aici. Vorbim prin semne.", // nieuw, nalezen
+    's.handsigns.2': "Nu te aud. Poți să-mi arăți?", // nieuw, nalezen
+    's.handsigns.3': "Mâna ridicată înseamnă stop. Degetul mare în sus înseamnă: totul e bine.", // nieuw, nalezen
+    'd.handsigns.q': "Ce semne folosiți aici?", // nieuw, nalezen
+    'd.handsigns.a': "Mâna ridicată înseamnă stop. Restul ți-l arăt imediat.", // nieuw, nalezen
     'l.calm': "Să-ți păstrezi calmul", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "a se gândi (la ceva)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "a respira", // nieuw, nalezen // nagelezen AI 28 nov
@@ -314,6 +338,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "Începi imediat să vorbești, ca să nu uiți.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "Dai din cap la tot și nu întrebi nimic.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "Când ea a terminat, știi toată sarcina. Când repeți, arăți că ai ascultat, iar ea te mai poate corecta.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.bodylang': "Și corpul tău vorbește", // nieuw, nalezen
+    'c.bodylang.b': "Aici, o strângere de mână scurtă și un zâmbet sunt un salut obișnuit. Uită-te la persoana care îți vorbește: asta arată că asculți. Un semn din cap înseamnă „te aud”. Nu înseamnă „înțeleg”. Nu știi sigur? Spune asta. Brațele încrucișate sau o față serioasă de obicei nu înseamnă că cineva e supărat. Poate îi e frig, e obosit sau se gândește. Nu știi sigur? Întreabă: „Is er iets?” Când vorbesc, oamenii stau de obicei la cam o lungime de braț unul de altul.", // nieuw, nalezen
+    'c.bodylang.p': "Dau din cap, dar încă nu înțeleg.", // nieuw, nalezen
+    'c.bodylang.s': "Un coleg stă cu brațele încrucișate și nu zâmbește. E supărat pe tine? Ce faci?", // nieuw, nalezen
+    'c.bodylang.o1': "Întrebi: „Is er iets?”", // nieuw, nalezen
+    'c.bodylang.o2': "Stai departe de el toată ziua.", // nieuw, nalezen
+    'c.bodylang.o3': "Îi răspunzi cu o privire supărată.", // nieuw, nalezen
+    'c.bodylang.w': "Brațele încrucișate și o față serioasă adesea nu înseamnă nimic. Poate îi e frig sau se gândește. Când întrebi, afli.", // nieuw, nalezen
+    'c.handsigns': "Să vorbești cu mâinile", // nieuw, nalezen
+    'c.handsigns.b': "Unde e mult zgomot sau când porți protecție auditivă, oamenii vorbesc cu mâinile. O palmă deschisă ridicată înseamnă stop. O mână care face semn spre tine înseamnă: vino. O palmă întinsă care coboară încet înseamnă: mai încet. Degetul mare în sus înseamnă: OK, totul e bine. O mână pusă după ureche înseamnă: nu te aud. În unele țări, degetul mare în sus e nepoliticos. Aici înseamnă: bine. Fiecare loc de muncă poate avea semnele lui, de exemplu pentru macara. Întreabă ce semne se folosesc aici. Nu știi sigur ce înseamnă un semn? Oprește-te și întreabă.", // nieuw, nalezen
+    'c.handsigns.p': "Ce semn înseamnă stop?", // nieuw, nalezen
+    'c.handsigns.s': "Un stivuitorist ridică spre tine o palmă deschisă. Ce faci?", // nieuw, nalezen
+    'c.handsigns.o1': "Te oprești și aștepți.", // nieuw, nalezen
+    'c.handsigns.o2': "Îi faci și tu cu mâna și mergi mai departe.", // nieuw, nalezen
+    'c.handsigns.o3': "Treci repede pe lângă el, ca să nu încurci.", // nieuw, nalezen
+    'c.handsigns.w': "O palmă deschisă ridicată înseamnă stop. Poate stivuitoristul vede ceva ce tu nu vezi. Așteaptă până îți arată că poți merge mai departe.", // nieuw, nalezen
     'c.calm': "Păstrează-ți calmul, și când e greu", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "Toată lumea se enervează uneori, și la muncă. E cineva supărat pe tine? Întâi ascultă și păstrează-ți calmul. Nu trebuie să răspunzi imediat: „Mag ik even nadenken?” Te enervezi și tu? Respiră încet și spune: „Kunnen we straks praten?” Apoi vorbiți când v-ați liniștit amândoi. E foarte aglomerat? Întreabă ce trebuie făcut întâi. Țipetele, amenințările sau îmbrâncelile nu sunt niciodată în regulă la muncă. Spune stop și spune-i șefului (mai multe în lecțiile „Respect pentru toți” și „Depășirea limitelor”).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "Cred că e o neînțelegere.", // nieuw, nalezen // nagelezen AI 22 nov

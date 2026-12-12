@@ -150,6 +150,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 nov 2026)
     'd.explain.a.why': "السؤال عن المشكلة: هذا الرد يقول ما هي، وما المطلوب.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "عدم التأكد من المزحة: السؤال أفضل من التخمين.", // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "سؤال عن الغضب: النفي، وشرح معنى الوجه الجادّ.", // nieuw, nalezen
+    'd.handsigns.a.why': "سؤال عن الإشارات: الأهم الآن، والباقي لاحقاً.", // nieuw, nalezen
     'd.calm.a.why': "السؤال لماذا لم ينتهِ العمل: سبب هادئ، وما يأتي أولاً.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "شخص يطلب لحظة: «نعم»، وسؤال حتى يستطيع أن يحكي.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "معاودة الاتصال بعد مكالمة فائتة: تحية، وسبب الاتصال.", // nieuw, nalezen // nagelezen AI 22 nov
