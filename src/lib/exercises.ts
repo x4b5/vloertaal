@@ -51,7 +51,9 @@ export type Exercise =
   /** `reverse` (later units): the reply is given and the learner picks the colleague's question;
    *  `options` are then questions. */
   /** `hint`: the colleague's line is translated before the answer (the first units, PROGRESSION.chatHint). */
-  | { kind: 'chat'; dialogue: Dialogue; options: ChatLine[]; reverse?: true; hint?: true }
+  // `work`: the pick right before "Wat zeg je?" on the sentence of "Probeer het vandaag" (workPick):
+  // the tip's moment ("When: …") over the colleague's line, said by the tip's colleague.
+  | { kind: 'chat'; dialogue: Dialogue; options: ChatLine[]; reverse?: true; hint?: true; work?: { tip: CultureTip; when: { id: string; en: string } } }
   /** "How it works here": a workplace-culture card (not graded). */
   /**
    * "Zo werkt het hier" in two pages (owner's choice, 31 October 2026): `read` the tip itself,
@@ -1491,6 +1493,11 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   // The sentence of "Probeer het vandaag" (workTurn): said from memory as the last exercise, in
   // the place of the "say it" (the lesson keeps its length).
   const work = !mix && !easy ? workTurn(lesson, opts.recorded) : undefined;
+  // First that sentence as a pick of three (workPick); in a long lesson it takes the place of a
+  // less important exercise, as "Wat zeg je?" after a chat does (withTurn).
+  const pick = work && opts.recorded ? workPick(work, lesson, opts.recorded, opts.seed ?? 0) : undefined;
+  // It finds its place last (withWorkPick), so the turns after the chats keep theirs.
+  const picked = (list: Exercise[]) => (pick && work ? withWorkPick(list, pick, work, [secondListen, pictureChoice, turnedChat]) : list);
   const spoken = work ? [...out, work] : withSpeaking<Exercise>(out, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0);
   // "Wat zeg je?" after a chat: in a lesson of its own (not a review of a topic, not today's
   // review, not the shorter lesson after many mistakes), for a chat whose two lines are recorded.
@@ -1503,11 +1510,11 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   // instead of one): the chat of the lesson before, said again from memory (withBeforeTurn).
   const earlier = !mix && !easy && opts.recorded ? reverseDialogue(lesson) : undefined;
   const sayIt = spoken.find((e) => e.kind === 'speak' && !e.turn && !e.work);
-  if (!earlier || !both(earlier) || dialogues.includes(earlier)) return unwritten(turned1);
+  if (!earlier || !both(earlier) || dialogues.includes(earlier)) return unwritten(picked(turned1));
   // First that chat again as a choice of three (the owner's request, 8 December 2026), from its
   // own generator so the rest of the lesson stays the same.
   const recall: Exercise = { kind: 'chat', dialogue: earlier, options: chatOptions(earlier, createRng(((opts.seed ?? 0) ^ 0xbef0e) >>> 0), 3, lesson) };
-  return unwritten(withBeforeTurn(turned1, earlier, recall, [turnedChat, pictureChoice, secondListen, sayIt]));
+  return unwritten(picked(withBeforeTurn(turned1, earlier, recall, [turnedChat, pictureChoice, secondListen, sayIt])));
 }
 
 /**
@@ -1529,6 +1536,46 @@ export function workTurn(lesson: Lesson, recorded?: (text: string) => boolean): 
   if (!tip || !line || !recorded!(line.nl)) return undefined;
   const said = line.when ? tip.situation.nl : undefined;
   return { kind: 'speak', item: { id: line.id, nl: line.nl, en: line.en }, work: { tip, ...(line.when ? { when: line.when } : {}), ...(said ? { said } : {}) } };
+}
+
+/**
+ * The pick of three right before "Wat zeg je?" on the sentence of "Probeer het vandaag" (the owner,
+ * 12 December 2026: said from memory alone, the learner did not know what to say). The moment of
+ * the card and the colleague's line ("Hoi, ik ben Mark."), then three replies; after the pick the
+ * right one is shown and heard, and the turn right after it asks to say it. As a chat, so it looks
+ * and works like the chat before every other "Wat zeg je?" (withTurn). Only where the colleague says
+ * something (a Dutch quote, recorded) that line is in the bubble; with a moment only, the moment
+ * is the question. Not without a moment (a tip that asks what a line means). Its own generator:
+ * the rest of the lesson stays the same.
+ */
+export function workPick(work: Extract<Exercise, { kind: 'speak' }>, lesson: Lesson, recorded: (text: string) => boolean, seed: number): Extract<Exercise, { kind: 'chat' }> | undefined {
+  const w = work.work;
+  if (!w?.when || (w.said && !recorded(w.said))) return undefined;
+  // Without a colleague's line (a moment only: "You arrive at work…") the moment is the question.
+  const dialogue: Dialogue = { prompt: { id: w.tip.situation.id, nl: w.said ?? '', en: w.when.en }, reply: { id: work.item.id, nl: work.item.nl, en: work.item.en } };
+  const options = chatOptions(dialogue, createRng((seed ^ 0x3a1c7) >>> 0), 3, lesson);
+  return { kind: 'chat', dialogue, options, work: { tip: w.tip, when: w.when } };
+}
+
+/**
+ * The pick (workPick) put in right before "Wat zeg je?" on the sentence of "Probeer het vandaag".
+ * In a long lesson (TURN_LONG) it takes the place of the first of `instead` still in it (the second
+ * "what do you hear", the picture choice, the reversed chat), never one whose place would put two
+ * speaking exercises next to each other; with none left the lesson is one exercise longer (as with
+ * the second turn's choice, the owner's choice of 8 December 2026: rather that than a word no
+ * longer asked). It comes after the turns after the chats, so it never takes their place.
+ */
+export function withWorkPick(list: Exercise[], pick: Exercise, work: Exercise, instead: readonly (Exercise | undefined)[]): Exercise[] {
+  const at = list.indexOf(work);
+  if (at < 0) return list;
+  const out = [...list.slice(0, at), pick, ...list.slice(at)];
+  if (list.length < TURN_LONG) return out;
+  const drop = instead.find((e) => {
+    if (!e || !out.includes(e)) return false;
+    const left = out.filter((x) => x !== e);
+    return !left.some((x, i) => x.kind === 'speak' && left[i + 1]?.kind === 'speak');
+  });
+  return drop ? out.filter((e) => e !== drop) : out;
 }
 
 /**

@@ -442,6 +442,9 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   exercises.chat = { kind: 'chat', dialogue: coffee, options: [coffee.reply, byeReply], ...(q.get('hint') === '1' ? { hint: true as const } : {}) };
   // &reverse=1: the chat the other way round (the reply given, pick the colleague's question).
   if (q.get('reverse') === '1') exercises.chat = { kind: 'chat', dialogue: coffee, options: [coffee.prompt, { ...byeReply, nl: 'Ben je ziek?', en: 'Are you sick?' }], reverse: true };
+  // The pick before the sentence of "Probeer het vandaag" (workPick): &lesson=l.people (the default).
+  const workPickEx = buildLesson(findLesson(q.get('lesson') ?? 'l.people')!.lesson, { review: false, seed: 1, speak: true, recorded: () => true }).find((e) => e.kind === 'chat' && e.work);
+  if (workPickEx) exercises.workpick = workPickEx;
   // Workplace culture: the speak-up tip and its situation (best option listed first);
   // &tip=l.hello another lesson's tip (that one quotes Dutch: "Zeg maar jij, hoor!").
   const speakTip = tipForLesson(q.get('tip') ?? 'l.speakup') ?? tipForLesson('l.speakup')!;
