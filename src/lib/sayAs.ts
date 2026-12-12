@@ -11,8 +11,36 @@ import { sayNumbers } from './sayNumbers';
 // "de" on its own was said as the letter, "dee" (the owner, 9 December 2026): it is "duh", with
 // the short, dull vowel of "de man".
 const ALONE: Record<string, string> = { tot: 'tot!', wc: 'wee cee', digid: 'die-gie-dee', de: 'duh' };
-// A tile fixed again later gets a higher take: "wee-cee" still came out English (take 7).
-const TILE_TAKE: Record<string, number> = { wc: 8 };
+// A tile fixed again later gets a higher take: "wee-cee" still came out English (take 7); "duh"
+// came out as a long, disapproving "Duhhh" (the owner, 12 December 2026): take 10 cuts "de" and
+// "we" from a short line (RECORD_CUT).
+const TILE_TAKE: Record<string, number> = { wc: 8, de: 13, we: 10 };
+/**
+ * A tile cut from a short line (the owner, 12 December 2026): on its own the voice says "de" as the
+ * letter "dee", as a drawn-out "duh", or cut off; "we" as the English "wee". So the voice says a
+ * plain line that starts with the word ("De man.", "We gaan."), and the recording keeps the sound
+ * up to where the next word starts (ElevenLabs gives each letter's time), with a short fade out.
+ * The phone's own voice still gets ALONE.
+ */
+// "De tas." since take 11: cut before "man" the "m" was still heard ("de ma", the owner, 12 December
+// 2026); a "t" starts with a moment of silence, and the cut is made at the first silence after the
+// word. "de" is then stretched to 0.43 s of sound (the owner chose that length of three; take 13:
+// a fixed factor gave each recording another length).
+const RECORD_CUT: Record<string, { line: string; length?: number }> = {
+  de: { line: 'De tas.', length: 0.43 },
+  we: { line: 'We gaan.' },
+};
+
+/**
+ * How a clip is recorded: the text the voice says; for a cut tile the letter where the kept sound
+ * ends at the latest (the first letter of the next word, its index in `say`) and, when set, the
+ * length in seconds its sound is stretched to (never shortened; pitch kept).
+ */
+export function recordAs(text: string): { say: string; cutAt?: number; length?: number } {
+  const cut = RECORD_CUT[text.trim().toLowerCase()];
+  if (!cut) return { say: sayAs(text) };
+  return { say: cut.line, cutAt: cut.line.indexOf(' ') + 1, ...(cut.length ? { length: cut.length } : {}) };
+}
 // Tiles whose recording came out wrong by chance ("ben", or English "trap"): recorded again as
 // they are written (the owner listened, 8 November 2026).
 const REDO = new Set(['ben', 'heb', 'per', 'trap', 'band']);
@@ -52,6 +80,7 @@ const HAS_APP = /\b(groeps|vertaal)?app(en|e|je|jes|t|te|s)?\b/i;
 export function minTake(text: string): number {
   const tile = text.trim().toLowerCase();
   if (ALONE[tile] || REDO.has(tile)) return TILE_TAKE[tile] ?? ALONE_TAKE;
+  if (TILE_TAKE[tile]) return TILE_TAKE[tile];
   if (HAS_APP.test(text)) return APP_TAKE;
   return /\bcao('s)?\b/i.test(text) ? CAO_TAKE : 0;
 }
