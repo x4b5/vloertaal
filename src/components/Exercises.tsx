@@ -3,7 +3,7 @@ import type { ChatLine } from '../content/types';
 import { sayingQuestion } from '../content/sayings';
 import { gloss, langTag, mapText, said as srText, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage, UiKey } from '../i18n/types';
-import { checkTyped, nextTileOrder, orderLine, sentenceOrders, typoMarks } from '../lib/answers';
+import { checkTyped, nextTileOrder, orderLine, sentenceOrders, typoMarks, wordMarks } from '../lib/answers';
 import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
 import { dutchUi } from '../lib/track';
@@ -866,6 +866,8 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
   const [miss, setMiss] = useMiss<string>();
   const complete = at >= words.length;
   const mark = endMark(ex.sentence.nl);
+  // The marks inside the sentence, per word of the order being built (its own line, or an `alt`).
+  const marks = useMemo(() => wordMarks(orderLine(ex.sentence, words)), [ex.sentence, words]);
   // A long sentence keeps room for two rows from the start, so the words below never jump.
   const twoRows = ex.sentence.nl.length > 24;
   // Built by ear (later units): the sentence is played at the start and its speaker is there all
@@ -974,7 +976,16 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
         {verdict === 'right' && (
           <span className="sr-only" lang={saidLang(ui('correctAnswer', lang))}>{srText(ui('correctAnswer', lang))}</span>
         )}
-        {words.slice(0, at).map((w, i) => <span key={i} className={i === lit ? 'tile tile-placed tile-lit' : 'tile tile-placed'}>{breakable(w)}</span>)}
+        {words.slice(0, at).map((w, i) => (
+          marks[i] ? (
+            // The mark after this word in the sentence ("stil."), once it is placed (wordMarks): kept
+            // with its word, so a new row never starts with it.
+            <span key={i} className="tile-with-dot">
+              <span className={i === lit ? 'tile tile-placed tile-lit' : 'tile tile-placed'}>{breakable(w)}</span>
+              <span className="answer-dot" aria-hidden>{marks[i]}</span>
+            </span>
+          ) : <span key={i} className={i === lit ? 'tile tile-placed tile-lit' : 'tile tile-placed'}>{breakable(w)}</span>
+        ))}
         {!complete && <span className="tile-next" aria-hidden />}
         {/* The sentence's end mark, there from the start (lib/exercises.ts endMark): a question shows
             it is one. Not a tile; dimmed until the sentence is done. */}
