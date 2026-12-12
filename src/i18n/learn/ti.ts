@@ -150,6 +150,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 nov 2026)
     'd.explain.a.why': "እንታይ ጸገም ከም ዘሎ ተሓቲቱ: እዚ መልሲ እንታይ ምዃኑን እንታይ ከም ዘድሊን ይብል።", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "ቀልዲ ምዃኑ ርግጸኛ ዘይምዃን: ምሕታት ካብ ምግማት ይሓይሽ።", // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "ሕቶ ብዛዕባ ሕርቃን: ኣይፋል ምባልን፡ እቲ ጽኑዕ ገጽ እንታይ ማለት ምዃኑ ምግላጽን።", // nieuw, nalezen
+    'd.handsigns.a.why': "ሕቶ ብዛዕባ ምልክታት: ሕጂ እቲ ዝኣገደሰ፡ እቲ ዝተረፈ ደሓር።", // nieuw, nalezen
     'd.calm.a.why': "ስለምንታይ ከም ዘይተወድአ ተሓቲቱ: ህዱእ ምኽንያት፡ እንታይ ቅድም ከም ዝመጽእ ድማ።", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "ሓደ ሰብ ቁሩብ ግዜ ይሓትት: «እወ»፡ ክነግር ምእንቲ ድማ ሕቶ።", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "ድሕሪ ዘይተመለሰ ጻውዒት ምምላስ ጻውዒት: ሰላምታ፡ ምኽንያት ናይቲ ጻውዒት ድማ።", // nieuw, nalezen // nagelezen AI 22 nov

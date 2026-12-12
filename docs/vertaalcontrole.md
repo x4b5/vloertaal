@@ -3270,3 +3270,66 @@ je nu" per onderwerp. Geen Belgische les (soort A). Alles met AI vertaald en nog
 ### fr
 - Nakijken: 'le pétrin' (kneedmachine), 'le fusil à aiguiser' (aanzetstaal), 'la scie à os'
   (vleeszaag), 'le poussoir' (stopper), 'le bon de livraison' (pakbon), 'le scanner bague'.
+
+## Goed communiceren: "Lichaamstaal" en "Gebaren op de werkvloer" (12 december 2026)
+
+Twee nieuwe lessen (l.bodylang, l.handsigns) met hun tips (c.bodylang, c.handsigns), vertaald in alle
+dertien hulptalen, gemarkeerd `// nieuw, nalezen`.
+
+- **Alle talen: de duim omhoog.** De tip zegt dat een duim omhoog in sommige landen onbeleefd is (onder
+  andere in delen van het Midden-Oosten, Iran en Afghanistan), en hier "goed" betekent. Komt dat in ar,
+  fa en prs goed en zonder oordeel over?
+- **Alle talen: "Hand omhoog is stop."** In es, pt en fr is "stop" onvertaald gelaten ("La mano
+  levantada es stop"): is "alto" / "parar" / "arrêt" natuurlijker?
+- **Alle talen: wenken en knikken.** "Een hand die naar je toe wenkt" (c.handsigns.b, zin 3) en
+  "knikken" tegenover "zwaaien": in pt gebruiken beide "acenar" (com a cabeça / com a mão); in ti staat
+  bij knikken "(op en neer)", omdat het woord ook nee-schudden kan zijn. Duidelijk genoeg?
+- **Genderobjecten.** s.bodylang.2 ("Ik kijk serieus, maar ik ben niet boos.") en d.bodylang.q ("Ben je
+  boos?") hebben m/f/x in uk, pl, bg, ro, es, pt, fr (x: "ik word niet boos" / "word je boos?"); in ar
+  en ti ook de tips (gebiedende wijs; ti x = meervoud/beleefd, zoals c.listen). ro c.bodylang.o3 en es
+  c.bodylang.o3 zijn omschreven om geslacht te vermijden. Klinken de x-vormen natuurlijk?
+
+### ar
+- «الإبهام إلى الأعلى» (duim omhoog), «يسمع بوضوح» (verstaan), «الذراعان معقودتان» (armen over elkaar),
+  «جادّ» (serieus).
+### ti
+- «ዓባይ ኣጻብዕ ናብ ላዕሊ» (duim omhoog), «ምስማዕ» (verstaan), «ዝተጣመሩ ኣእዳው» (armen over elkaar), «ጽኑዕ»
+  (serieus), «ርእሲ ምንቕናቕ» (knikken), «ክሬን» (kraan). Het hele Tigrinya graag laten nalezen.
+### so
+- "suulka oo kor loo taago" (duim omhoog), "maqlid" (verstaan), "gacmo isku laaban" (armen over elkaar),
+  "dhab ah" (serieus), "dhoola caddayn" (glimlachen); kraan = "kareenka (wiishka alaabta qaada)", omdat
+  "wiishka" in dit bestand al "lift" is.
+### fa
+- «شست بالا», «سر تکان دادن» (knikken), «دست به سینه» (armen over elkaar), «شنیدن» (verstaan), «ایست»
+  (stop), «جرثقیل», «لیفتراک»; je-vorm «تو».
+### prs
+- «قهر» (boos), «روی جدی» (serieus gezicht), «مانده» (moe), «دست به سینه», «شست بالا», «دریور فورک‌لیفت»
+  (heftruckchauffeur), «کرین»; u-vorm «شما».
+### tr
+- "kollar kavuşturulmuş", "başparmak yukarı", "duymak (birinin ne dediğini)", "Kaldırılmış el: dur",
+  "el işareti, jest" (gebaar); de antwoorden in de -rsın-vorm, zoals c.listen.
+### de
+- "verstehen (hören, was jemand sagt)", "die Arme verschränkt", "Daumen hoch", "Bleib stehen und frag
+  nach", "Gabelstapler", "etwa eine Armlänge".
+### uk
+- «великий палець угору», «чути, розчути» (verstaan), «схрещені руки», «серйозний», «захист слуху»,
+  «водій навантажувача».
+### pl
+- „kciuk w górę”, „dosłyszeć” (verstaan), „skrzyżowane ręce (na piersi)”, „poważny (poważna mina)”,
+  „operator wózka widłowego”.
+### bg
+- „палец нагоре”, „чувам” (verstaan), „скръстени ръце”, „сериозен”, „антифони” (gehoorbescherming),
+  „мотокарист”.
+### ro
+- „degetul mare în sus”, „a auzi” (verstaan), „brațele încrucișate”, „serios”, „a da din cap”
+  (knikken), „stivuitorist”.
+### es
+- "el pulgar hacia arriba", "gesto/seña" (gebaar), "oír" (verstaan), "los brazos cruzados", "te hace
+  señas hacia sí" (wenken), "de mala educación" (onbeleefd).
+### pt
+- "o polegar para cima", "gesto/sinal", "ouvir", "condutor de empilhador", "acena na tua direção"
+  (wenken); x-vormen "não me zanguei", "Zangaste-te?".
+### fr
+- "le pouce levé", "le geste, le signe", "entendre" (verstaan), "sérieux (un air sérieux)", "cariste";
+  c.bodylang.o3 "Rends-lui un regard fâché" en d.handsigns.q "Vous utilisez quels gestes ici ?"
+  (spreektaal) nalezen.
