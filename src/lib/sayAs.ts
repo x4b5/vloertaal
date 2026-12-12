@@ -14,7 +14,7 @@ const ALONE: Record<string, string> = { tot: 'tot!', wc: 'wee cee', digid: 'die-
 // A tile fixed again later gets a higher take: "wee-cee" still came out English (take 7); "duh"
 // came out as a long, disapproving "Duhhh" (the owner, 12 December 2026): take 10 cuts "de" and
 // "we" from a short line (RECORD_CUT).
-const TILE_TAKE: Record<string, number> = { wc: 8, de: 11, we: 10 };
+const TILE_TAKE: Record<string, number> = { wc: 8, de: 12, we: 10 };
 /**
  * A tile cut from a short line (the owner, 12 December 2026): on its own the voice says "de" as the
  * letter "dee", as a drawn-out "duh", or cut off; "we" as the English "wee". So the voice says a
@@ -23,17 +23,22 @@ const TILE_TAKE: Record<string, number> = { wc: 8, de: 11, we: 10 };
  * The phone's own voice still gets ALONE.
  */
 // "De tas." since take 11: cut before "man" the "m" was still heard ("de ma", the owner, 12 December
-// 2026); a "t" starts with a moment of silence (the tongue closes), so the cut is clean.
-const RECORD_CUT: Record<string, string> = { de: 'De tas.', we: 'We gaan.' };
+// 2026); a "t" starts with a moment of silence, and the cut is made at the first silence after the
+// word. "de" is then stretched to twice its length (take 12: the owner chose 0.43 s of sound of three).
+const RECORD_CUT: Record<string, { line: string; stretch?: number }> = {
+  de: { line: 'De tas.', stretch: 0.5 },
+  we: { line: 'We gaan.' },
+};
 
 /**
- * How a clip is recorded: the text the voice says, and for a cut tile the letter where the kept
- * sound ends (the first letter of the next word, its index in `say`).
+ * How a clip is recorded: the text the voice says; for a cut tile the letter where the kept sound
+ * ends at the latest (the first letter of the next word, its index in `say`) and how much it is slowed
+ * (an ffmpeg atempo factor, 0.5 = twice as long, pitch kept).
  */
-export function recordAs(text: string): { say: string; cutAt?: number } {
-  const line = RECORD_CUT[text.trim().toLowerCase()];
-  if (!line) return { say: sayAs(text) };
-  return { say: line, cutAt: line.indexOf(' ') + 1 };
+export function recordAs(text: string): { say: string; cutAt?: number; stretch?: number } {
+  const cut = RECORD_CUT[text.trim().toLowerCase()];
+  if (!cut) return { say: sayAs(text) };
+  return { say: cut.line, cutAt: cut.line.indexOf(' ') + 1, ...(cut.stretch ? { stretch: cut.stretch } : {}) };
 }
 // Tiles whose recording came out wrong by chance ("ben", or English "trap"): recorded again as
 // they are written (the owner listened, 8 November 2026).
