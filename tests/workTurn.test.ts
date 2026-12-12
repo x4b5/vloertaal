@@ -9,6 +9,7 @@ import { getHelpLanguage } from '../src/i18n/all';
 import { hasClip, setRecordedIndex, type ElevenIndex } from '../src/lib/audio';
 import { dropAsk } from '../src/lib/dropAsk';
 import { buildLesson, workTurn, type Exercise } from '../src/lib/exercises';
+import { ChatExercise } from '../src/components/Exercises';
 import { addDays, addLessonSentences, dailyLesson, dailySpeakIds, speakCardId } from '../src/lib/spaced';
 import { workTryLine } from '../src/lib/workTry';
 import index from '../public/audio-el/voices.json';
@@ -45,7 +46,8 @@ describe('the sentence of "Probeer het vandaag" said at the end of its lesson', 
         // No plain "say it" next to it, and the lesson keeps its 21 (plus the tip's second page; 22 with
         // the chat of the lesson before to pick and then say, the owner's choice of 8 December 2026).
         expect(list.filter((e) => e.kind === 'speak' && !e.turn && !e.work), lesson.id).toHaveLength(0);
-        const recall = list.some((e) => e.kind === 'speak' && e.before) ? 1 : 0;
+        // The pick of three right before it (12 December 2026) may make the lesson one longer too.
+        const recall = (list.some((e) => e.kind === 'speak' && e.before) ? 1 : 0) + (list.some((e) => e.kind === 'chat' && e.work) ? 1 : 0);
         expect(list.length - list.filter((e) => e.kind === 'tip' && e.part === 'say').length).toBeLessThanOrEqual(21 + recall);
         const before = buildLesson(lesson, { review: false, seed, speak: true });
         expect(list.length - (list.some((e) => e.kind === 'speak' && e.turn) ? 1 : 0) - recall).toBeLessThanOrEqual(before.length);
@@ -116,6 +118,45 @@ describe('the sentence of "Probeer het vandaag" said at the end of its lesson', 
     expect(dailySpeakIds(cards, tomorrow)).toEqual([speakCardId(line.id)]);
     const gear = findLesson('l.gear')!.lesson;
     expect(dailyLesson([...gear.words.map((w) => w.id), speakCardId(line.id)], cards, tomorrow).say).toEqual({ id: line.id, nl: line.nl, en: line.en });
+  });
+});
+
+describe('first a pick of three, then say it (the owner, 12 December 2026: "you do not know what to say")', () => {
+  type Chat = Extract<Exercise, { kind: 'chat' }>;
+  it('right before the sentence: the same moment and colleague line, three replies, the sentence among them', () => {
+    let some = 0;
+    for (const lesson of own) {
+      for (const seed of [1, 42]) {
+        const list = buildLesson(lesson, { review: false, seed, speak: true, recorded: all });
+        const work = workOf(list)[0];
+        if (!work?.work?.when) continue;
+        some++;
+        const pick = list[list.indexOf(work) - 1] as Chat;
+        expect(pick.kind, lesson.id).toBe('chat');
+        expect(pick.work, lesson.id).toEqual({ tip: work.work.tip, when: work.work.when });
+        expect(pick.dialogue.prompt.nl).toBe(work.work.said ?? '');
+        expect(pick.dialogue.reply).toEqual(work.item);
+        expect(pick.options).toHaveLength(3);
+        expect(pick.options.filter((o) => o.id === work.item.id)).toHaveLength(1);
+        expect(new Set(pick.options.map((o) => o.nl)).size, lesson.id).toBe(3);
+      }
+    }
+    expect(some).toBeGreaterThan(150);
+  });
+  it('not without a moment (a tip that asks what a line means)', () => {
+    for (const lesson of own) {
+      const list = buildLesson(lesson, { review: false, seed: 1, speak: true, recorded: all });
+      const work = workOf(list)[0];
+      if (work && !work.work?.when) expect(list.some((e) => e.kind === 'chat' && e.work), lesson.id).toBe(false);
+    }
+  });
+  it('on screen: "When:" with the moment, the colleague of the tip, and no translation of the situation before the pick', () => {
+    const list = buildLesson(findLesson('l.people')!.lesson, { review: false, seed: 1, speak: true, recorded: all });
+    const pick = list.find((e): e is Chat => e.kind === 'chat' && Boolean(e.work))!;
+    const html = renderToStaticMarkup(createElement(ChatExercise, { ex: pick, lang: pl, onAnswer: () => {}, locked: false } as never));
+    expect(html).toContain('say-work-kicker');
+    expect(html).toContain('Hoi, ik ben Mark.');
+    expect(html).not.toContain('What do you do?');
   });
 });
 

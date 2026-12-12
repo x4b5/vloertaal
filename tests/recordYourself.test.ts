@@ -6,12 +6,11 @@ import { IntroCard, TipCard } from '../src/components/Exercises';
 import { cultureTips } from '../src/content/culture';
 import { findLesson } from '../src/content/curriculum';
 import { getHelpLanguage } from '../src/i18n/all';
-import { finishFirstTimes, RECORD_YOURSELF_TIMES, timesShown } from '../src/lib/firstTimes';
 import { setMicBlocked } from '../src/lib/speaking';
 
 /*
  * "Neem jezelf op" under "Zeg het hardop." (the owner, 9 December 2026): record yourself and hear
- * it back. The first times on this phone a line says how it works, until the first recording.
+ * it back. No line under it that explains it (removed 12 December 2026).
  */
 const pl = getHelpLanguage('pl');
 const recorder = () => {
@@ -42,13 +41,9 @@ describe('Neem jezelf op', () => {
     expect(html).toContain('Record yourself');
   });
 
-  it('explains itself the first times, then no more; at once no more after a recording', () => {
+  it('has no line under it that explains it (the owner, 12 December 2026: removed)', () => {
     recorder();
-    const before = timesShown('record-yourself');
-    for (let i = before; i < RECORD_YOURSELF_TIMES; i++) expect(render()).toContain('record-self-how');
-    expect(render()).not.toContain('record-self-how');
-    finishFirstTimes('record-yourself', RECORD_YOURSELF_TIMES);
-    expect(render()).not.toContain('record-self-how');
+    for (let i = 0; i < 4; i++) expect(render()).not.toContain('record-self-how');
   });
 
   it('keeps its place, unseen, until "Zeg het hardop." shows', () => {

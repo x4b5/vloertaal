@@ -319,11 +319,6 @@ export const uiEn = {
   /** Under "Say it out loud." (src/components/RecordYourself.tsx, the owner, 9 December 2026): record yourself and hear it back. */
   recordYourself: 'Record yourself',
   /** Its first times on this phone, until the first recording: how it works, and that nothing is sent. */
-  recordYourselfHow: 'New: tap the microphone and say it. Then you hear yourself. Nobody else hears it: nothing is sent.',
-  /** After saying it (Speaking.tsx SelfCheck, 5 December 2026, the didactics review): two questions to check
-   *  yourself, each a tap to tick; nothing is stored, Continue is always there. */
-  speakCheckWords: 'Did you say all the words?',
-  speakCheckColleague: 'Would your colleague understand it?',
   /** "Toen en nu" (src/lib/firstVoice.ts): in the place of hearMine when this sentence's first
    *  recording is a week old or more: plays that one, then this one (the owner's request, 5 November 2026). */
   thenNow: 'Then and now',
@@ -341,7 +336,8 @@ export const uiEn = {
   speakBrave2: "Nervous? That is normal. Say it anyway.",
   speakBrave3: "You don't have to say it perfectly. Just try.",
   reasonTitle: "Why do you learn Dutch?",
-  reasonHint: "Choose one or two.",
+  reasonHint: "Choose what fits you.",
+  reasonOwnLabel: "Or write your own reason:",
   reasonDone: "Done",
   reasonWork: "Doing my work well",
   reasonKids: "My children",
@@ -673,9 +669,6 @@ export const uiEn = {
   playPerfect: 'No mistakes:',
   playDayGoal: "Today's goal",
   playDayGoalDone: "Today's goal reached!",
-  playNewTool: 'New in your toolbox:',
-  playToolbox: 'My toolbox',
-  playToolboxEmpty: 'Finish a lesson with the game: then you get your first tool.',
   /* An ⓘ that opens a side matter in place (src/components/InfoMore.tsx): its label says what is behind it. */
   infoMore: 'More explanation',
   tipsAbout: 'About these tips',

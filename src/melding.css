@@ -76,3 +76,11 @@
 .reason-pick .bi-help { --help-size: 0.8em; font-weight: 400; }
 .reason-emoji { font-size: 1.5rem; line-height: 1; }
 :root[data-text='xl'] .reason-grid { grid-template-columns: 1fr; }
+
+/* "Waarom leer jij Nederlands?": a reason of one's own (ReasonCard, 12 December 2026). */
+.reason-own { display: flex; flex-direction: column; gap: 6px; margin: 14px 0 18px; }
+.reason-own-input {
+  width: 100%; min-height: 48px; padding: 10px 12px; border: 2px solid var(--choice-edge); border-radius: var(--radius);
+  background: var(--card); color: var(--ink); font: inherit; font-size: 1.05rem;
+}
+.reason-own-input:focus-visible { outline: 3px solid var(--focus, var(--ink)); outline-offset: 2px; }

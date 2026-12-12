@@ -8,7 +8,7 @@ import { findCourseUnit, isRulesLessonAnyCountry, unitOfLesson } from '../conten
 import { rulesCourseUnits } from '../content/rulesCourse';
 import type { Card, Cards } from './spaced';
 import { mergeToets, readToets, type ToetsState } from './toetsState';
-import { readReasons, type ReasonId } from './reason';
+import { readReasonOwn, readReasons, type ReasonId } from './reason';
 
 /** The country the learner works in (Settings): the work rules are those of the Netherlands. */
 export type Country = 'nl' | 'be';
@@ -71,7 +71,7 @@ export interface Progress {
   playPoints?: number;
   /** Today's points in the game mode, for the day's goal (src/lib/play.ts DAY_GOAL). */
   playDay?: { day: string; points: number };
-  /** Lessons finished in the game mode: each put a tool in the toolbox (src/lib/play.ts TOOLS). */
+  /** Lessons finished in the game mode (until 12 December 2026 each put a tool in the toolbox). */
   playLessons?: number;
   /** "Tempo" in Settings (src/lib/tempo.ts): 'calm' ("Rustig") or 'normal' ("Normaal"). Missing in
    *  older saves = calm, the pace from before. */
@@ -184,8 +184,10 @@ export interface Progress {
    * with "Voortgang wissen". Only on this phone. Missing = none yet.
    */
   gelukt?: GeluktEntry[];
-  /** "Waarom leer jij Nederlands?" (src/lib/reason.ts): the learner's own reasons, one or two. On this phone only: not in the backup. */
+  /** "Waarom leer jij Nederlands?" (src/lib/reason.ts): the learner's own reasons, as many as fit. On this phone only: not in the backup. */
   reasons?: ReasonId[];
+  /** A reason of one's own, typed on the same card (12 December 2026). On this phone only: not in the backup. */
+  reasonOwn?: string;
   /** The reason card was answered or put off ("Later"): it does not come back. On this phone only. */
   reasonAsked?: true;
 }
@@ -364,6 +366,7 @@ const FIELDS: { [K in keyof Progress]-?: Check<Progress[K]> } = {
   speakSkips: (v) => (isCount(v) && v >= 1 ? Math.min(SKIPS_KEEP, Math.floor(v)) : undefined),
   gelukt: readGelukt,
   reasons: readReasons,
+  reasonOwn: readReasonOwn,
   reasonAsked: (v) => (v === true ? true : undefined),
 };
 

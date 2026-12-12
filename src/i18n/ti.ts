@@ -250,9 +250,6 @@ const lang: HelpLanguageSource = {
     sayAgain: { m: 'ደጊምካ በሎ', f: 'ደጊምኪ በልዮ' },
     hearMine: { m: 'ንርእስኻ ስማዕ', f: 'ንርእስኺ ስምዒ' }, // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: { m: 'ድምጽኻ ቅዳሕ', f: 'ድምጽኺ ቅድሒ' }, // nieuw, nalezen
-    recordYourselfHow: { m: 'ሓድሽ: ማይክሮፎን ጠውቕ እሞ በሎ። ድሕሪኡ ንርእስኻ ትሰምዕ። ካልእ ዝሰምዖ የለን: ዋላ ሓንቲ ኣይለኣኽን።', f: 'ሓድሽ: ማይክሮፎን ጠውቒ እሞ በልዮ። ድሕሪኡ ንርእስኺ ትሰምዒ። ካልእ ዝሰምዖ የለን: ዋላ ሓንቲ ኣይለኣኽን።' }, // nieuw, nalezen
-    speakCheckWords: { m: 'ኩሉ ቃላት በሊኻዶ?', f: 'ኩሉ ቃላት በሊኺዶ?', x: 'ኩሉ ቃላት በሊኹምዶ?' }, // nieuw, nalezen
-    speakCheckColleague: { m: 'መሳርሕትኻ ምተረድኡኻዶ?', f: 'መሳርሕትኺ ምተረድኡኺዶ?', x: 'መሳርሕትኹም ምተረድኡኹምዶ?' }, // nieuw, nalezen
     thenNow: 'ቅድምን ሕጅን', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: { m: 'ቀዳማይ ፈተነኻ: {date}', f: 'ቀዳማይ ፈተነኺ: {date}', x: 'ቀዳማይ ፈተነኹም: {date}' }, // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: { m: "ብሓባር በሎ", f: "ብሓባር በልዮ", x: "ብሓባር በልዎ" }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -262,7 +259,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "ትሻቐሉ ዶ? እዚ ንቡር እዩ። ግን በልዎ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
     speakBrave3: "ብፍጹም ክትብልዎ የብልኩምን። ፈትኑ ጥራይ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
     reasonTitle: "ስለምንታይ ኢኹም ሆላንድኛ ትመሃሩ?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "ሓደ ወይ ክልተ ምረጹ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonHint: "ዝሰማማዓኩም ምረጹ።", // nieuw, nalezen
+    reasonOwnLabel: "ወይ ናይ ገዛእ ርእስኹም ምኽንያት ጽሓፉ፡", // nieuw, nalezen
     reasonDone: "ተወዲኡ", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "ስራሐይ ብጽቡቕ ምስራሕ", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "ደቀይ", // nieuw, nalezen // nagelezen AI 28 nov
@@ -517,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'ብዘይ ጌጋ:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'ናይ ሎሚ ዕላማ', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'ናይ ሎሚ ዕላማ ተበጺሑ!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: { m: 'ሓድሽ ኣብ ሳንዱቕ መሳርሒኻ:', f: 'ሓድሽ ኣብ ሳንዱቕ መሳርሒኺ:', x: 'ሓድሽ ኣብ ሳንዱቕ መሳርሒኹም:' }, // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'ናተይ ሳንዱቕ መሳርሒ', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: { m: 'ምስ ጸወታ ሓደ ትምህርቲ ወድእ። ሽዑ ቀዳማይ መሳርሒኻ ትረኽብ።', f: 'ምስ ጸወታ ሓደ ትምህርቲ ወድኢ። ሽዑ ቀዳማይ መሳርሒኺ ትረኽቢ።', x: 'ምስ ጸወታ ሓደ ትምህርቲ ወድኡ። ሽዑ ቀዳማይ መሳርሒኹም ትረኽቡ።' }, // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'ተወሳኺ መብርሂ', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'ብዛዕባ እዞም ምኽርታት', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'እዚ መብርሂ ገና ብክኢላ ኣይተፈተሸን።', // nieuw, nalezen // nagelezen AI 28 nov
@@ -931,7 +926,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "ኣነ", // nieuw, nalezen
     'w.jij': "ንስኻ፡ ንስኺ (ከምኡ ውን: je)", // nieuw, nalezen
     'w.wij': "ንሕና (ከምኡ ውን: we)", // nieuw, nalezen
-    'w.ze': "ንሳቶም (ከምኡ ውን: ንሳ)", // nieuw, nalezen
+    'w.ze': "ንሳቶም (ከምኡ ውን: ze)", // nieuw, nalezen
     's.pronouns.1': "ኣነ Jada እየ። ንስኹም መን ኢኹም?", // nieuw, nalezen
     's.pronouns.2': "ንሕና ብጾት ስራሕ ኢና።", // nieuw, nalezen
     's.pronouns.3': "ንሳቶም ይሕግዙኒ።", // nieuw, nalezen

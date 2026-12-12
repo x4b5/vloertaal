@@ -39,7 +39,7 @@ const coreUnits: Unit[] = [
           { id: 'w.solliciteren', nl: 'solliciteren', en: 'to apply for a job', emoji: '🙋' },
           { id: 'w.contract', nl: 'het contract', en: 'the contract', emoji: '📄' },
           { id: 'w.tekenen', nl: 'tekenen', en: 'to sign', emoji: '✍️' },
-          { id: 'w.tijdelijk', nl: 'tijdelijk', en: 'temporary', emoji: '⏳', picture: false },
+          { id: 'w.tijdelijk', nl: 'tijdelijk', en: 'temporary', emoji: '⏳', picture: 'hook' },
         ],
         sentences: [
           { id: 's.findwork.1', nl: 'Ik wil solliciteren.', en: 'I want to apply for a job.' },
@@ -283,7 +283,7 @@ const coreUnits: Unit[] = [
         title: 'Safe and healthy work',
         words: [
           { id: 'w.arbowet', nl: 'de Arbowet', en: 'the health and safety law', emoji: '📜', picture: false },
-          { id: 'w.veilig', nl: 'veilig', en: 'safe', emoji: '🛡️', picture: false },
+          { id: 'w.veilig', nl: 'veilig', en: 'safe', emoji: '🛡️', picture: 'hook' },
           { id: 'w.werktijden', nl: 'de werktijden', en: 'the working hours', emoji: '🕗' },
           { id: 'w.rust', nl: 'de rust', en: 'the rest', emoji: '😌' },
           { id: 'w.beschermingsmiddelen', nl: 'de beschermingsmiddelen', en: 'the protective equipment', emoji: '🦺' },
@@ -336,7 +336,7 @@ const coreUnits: Unit[] = [
           { id: 'w.niethoeven', nl: 'niet hoeven', en: 'not to have to', emoji: '⬜', picture: false },
           { id: 'w.nodig', nl: 'nodig', en: 'needed, necessary', emoji: '❗', picture: false },
           { id: 'w.vrijwillig', nl: 'vrijwillig', en: 'voluntary, by choice', emoji: '🙋', picture: false },
-          { id: 'w.keuze', nl: 'de keuze', en: 'the choice', emoji: '🤔', picture: false },
+          { id: 'w.keuze', nl: 'de keuze', en: 'the choice', emoji: '🤔', picture: 'hook' },
           { id: 'w.regel', nl: 'de regel', en: 'the rule', emoji: '📜', picture: false },
         ],
         sentences: [
@@ -371,9 +371,9 @@ const coreUnits: Unit[] = [
         words: [
           { id: 'w.vakantiedagen', nl: 'de vakantiedagen', en: 'the days off (holiday)', emoji: '🏝️' },
           { id: 'w.verlof', nl: 'het verlof', en: 'the leave', emoji: '🌴', picture: 'hook' },
-          { id: 'w.aanvragen', nl: 'aanvragen', en: 'to ask for, to apply for', emoji: '📝', picture: false },
+          { id: 'w.aanvragen', nl: 'aanvragen', en: 'to ask for, to apply for', emoji: '📝', picture: 'hook' },
           { id: 'w.feestdag', nl: 'de feestdag', en: 'the public holiday', emoji: '🎉', picture: 'hook' },
-          { id: 'w.vrij', nl: 'vrij', en: 'free, not working', emoji: '🆓', picture: false },
+          { id: 'w.vrij', nl: 'vrij', en: 'free, not working', emoji: '🆓', picture: 'hook' },
           { id: 'w.calamiteitenverlof', nl: 'het calamiteitenverlof', en: 'the emergency leave', emoji: '🚨', picture: false },
         ],
         sentences: [

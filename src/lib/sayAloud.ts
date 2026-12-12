@@ -34,13 +34,6 @@ export function sayMode(soundOff: boolean, silent: boolean): SayMode {
  */
 export const SAY_FALLBACK_MS = 8000;
 
-/**
- * The line shows this long after the word starts to sound, without waiting for its end (the owner,
- * 23 November 2026: "Zeg het hardop" and Continue came too late). The "your turn" sign still waits
- * for the end of the word and a still picture.
- */
-export const SAY_EARLY_MS = 500;
-
 /** An end counts when the word has not started again this soon after it. */
 export const SAY_SETTLE_MS = 150;
 
@@ -70,8 +63,8 @@ export function turnMs(text: string): number {
  */
 // 400 -> 200 (12 December 2026): sooner, before the learner moves on.
 export const ECHO_GAP_MS = 200;
-/** The bar's own delay in styles.css (.say-aloud-bar: say-bar ... 0.15s). */
-export const TURN_BAR_DELAY_MS = 150;
+/** The bar's own delay in styles.css (.say-aloud-bar: say-bar ... 0s; 0.15 s until 12 December 2026). */
+export const TURN_BAR_DELAY_MS = 0;
 
 /** When the echo comes, counted from the "your turn" sign. */
 export function echoAfterMs(text: string): number {
@@ -184,11 +177,15 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
   };
   const show = (m: SayMode) => {
     showLine(m);
-    later(e.stillIn(), () => { on.pulse(); planEcho(); });
+    // At once, without waiting for a moving picture (12 December 2026: the bar came too late).
+    on.pulse();
+    planEcho();
   };
   if (wasShown) on.shown(mode);
   else if (mode === 'quiet') show('quiet');
-  else later(SAY_FALLBACK_MS, () => { if (!shown) show('aloud'); });
+  // The word never even started (a clip that never plays): the line shows anyway. A word that did
+  // start has its own guard below, so the turn never comes twice.
+  else later(SAY_FALLBACK_MS, () => { if (!shown && starts === 0) show('aloud'); });
   const offSpeech = e.onSpeech((said, speaking) => {
     // Another sound (the meaning read out, a next card): no echo over it.
     if (said !== text) { if (speaking) dropEcho(); return; }
@@ -197,8 +194,8 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
       dropEcho();
       sounding = true;
       const start = ++starts;
-      // The line comes while the word sounds; the sign after it.
-      later(SAY_EARLY_MS, () => showLine(mode));
+      // The line and the sign come together once the word has sounded (the owner, 12 December
+      // 2026: the line a little later, the bar sooner; until then the line came 0.5 s into the word).
       // A phone voice that never reports its end (12 December 2026: then no "your turn" came, and
       // no echo): after SAY_FALLBACK_MS it counts as ended, unless it was played again since.
       later(SAY_FALLBACK_MS, () => { if (sounding && start === starts) { sounding = false; show(mode); } });

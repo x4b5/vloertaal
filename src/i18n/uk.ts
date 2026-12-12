@@ -249,9 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Скажи ще раз',
     hearMine: 'Послухай себе', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Запиши себе', // nieuw, nalezen
-    recordYourselfHow: 'Нове: торкнися мікрофона і скажи це. Потім почуєш себе. Ніхто інший цього не чує: нічого не надсилається.', // nieuw, nalezen
-    speakCheckWords: { m: 'Ти сказав усі слова?', f: 'Ти сказала всі слова?', x: 'Усі слова сказано?' }, // nieuw, nalezen
-    speakCheckColleague: 'Чи зрозуміли б тебе колеги?', // nieuw, nalezen
     thenNow: 'Тоді й зараз', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Твоя перша спроба: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Скажи разом", // nieuw, nalezen // nagelezen AI 28 nov
@@ -261,7 +258,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Хвилюєшся? Це нормально. Все одно скажи.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Не треба казати ідеально. Просто спробуй.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "Чому ти вчиш нідерландську?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Обери одне або два.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Обери те, що тобі підходить.", // nieuw, nalezen
+    reasonOwnLabel: "Або напиши свою причину:", // nieuw, nalezen
     reasonDone: "Готово", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Добре виконувати роботу", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Мої діти", // nieuw, nalezen // nagelezen AI 28 nov
@@ -517,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Без помилок:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Мета на сьогодні', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Мету на сьогодні досягнуто!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'Нове у твоєму ящику:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'Мій ящик з інструментами', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'Закінчи урок з грою. Тоді отримаєш перший інструмент.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'Більше пояснень', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Про ці поради', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Експерт ще не перевірив це пояснення.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -933,7 +928,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "я", // nieuw, nalezen
     'w.jij': "ти (також: je)", // nieuw, nalezen
     'w.wij': "ми (також: we)", // nieuw, nalezen
-    'w.ze': "вони (також: вона)", // nieuw, nalezen
+    'w.ze': "вони (також: ze)", // nieuw, nalezen
     's.pronouns.1': "Я Jada. А ти хто?", // nieuw, nalezen
     's.pronouns.2': "Ми колеги.", // nieuw, nalezen
     's.pronouns.3': "Вони мені допомагають.", // nieuw, nalezen

@@ -249,9 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Dilo otra vez',
     hearMine: 'Escúchate', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Grábate', // nieuw, nalezen
-    recordYourselfHow: 'Nuevo: toca el micrófono y dilo. Luego te escuchas. Nadie más lo oye: no se envía nada.', // nieuw, nalezen
-    speakCheckWords: '¿Dijiste todas las palabras?', // nieuw, nalezen
-    speakCheckColleague: '¿Te entenderían tus compañeros?', // nieuw, nalezen
     thenNow: 'Antes y ahora', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Tu primer intento: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Dilo a la vez", // nieuw, nalezen // nagelezen AI 28 nov
@@ -261,7 +258,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "¿Te dan nervios? Es normal. Dilo de todos modos.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     speakBrave3: "No tienes que decirlo perfecto. Solo inténtalo.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "¿Por qué aprendes neerlandés?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Elige uno o dos.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Elige lo que va contigo.", // nieuw, nalezen
+    reasonOwnLabel: "O escribe tu propia razón:", // nieuw, nalezen
     reasonDone: "Listo", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Hacer bien mi trabajo", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Mis hijos", // nieuw, nalezen // nagelezen AI 28 nov
@@ -517,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Sin errores:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Meta de hoy', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: '¡Meta de hoy cumplida!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'Nuevo en tu caja de herramientas:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'Mi caja de herramientas', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'Termina una lección con juego. Así recibes tu primera herramienta.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'Más explicación', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Sobre estos consejos', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Un experto todavía no ha revisado esta explicación.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -933,7 +928,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "yo", // nieuw, nalezen
     'w.jij': "tú (también: je)", // nieuw, nalezen
     'w.wij': "nosotros (también: we)", // nieuw, nalezen
-    'w.ze': "ellos, ellas (también: ella)", // nieuw, nalezen
+    'w.ze': "ellos, ellas (también: ze)", // nieuw, nalezen
     's.pronouns.1': "Soy Jada. ¿Quién eres tú?", // nieuw, nalezen
     's.pronouns.2': "Somos compañeros de trabajo.", // nieuw, nalezen
     's.pronouns.3': "Ellos me ayudan.", // nieuw, nalezen

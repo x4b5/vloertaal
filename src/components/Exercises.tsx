@@ -3,11 +3,11 @@ import type { ChatLine } from '../content/types';
 import { sayingQuestion } from '../content/sayings';
 import { gloss, langTag, mapText, said as srText, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage, UiKey } from '../i18n/types';
-import { checkTyped, nextTileOrder, orderLine, sentenceOrders, typoMarks } from '../lib/answers';
+import { checkTyped, nextTileOrder, orderLine, sentenceOrders, typoMarks, wordMarks } from '../lib/answers';
 import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
 import { dutchUi } from '../lib/track';
-import { allTiles, buildSteps, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
+import { allTiles, buildSteps, endMark, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/random';
 import { breakable, sentences, wordSize } from '../lib/dutch';
 import { SpokenWords, useWordLight } from './SpokenWords';
@@ -20,6 +20,7 @@ import { InfoMore } from './InfoMore';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
 import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SpeakerIcon } from './Icons';
+import { PointingHand } from './ShowHow';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
 import { WordPicture } from '../pictures';
@@ -865,6 +866,9 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
   /** The wrong word just tapped (a short shake and a cross). */
   const [miss, setMiss] = useMiss<string>();
   const complete = at >= words.length;
+  const mark = endMark(ex.sentence.nl);
+  // The marks inside the sentence, per word of the order being built (its own line, or an `alt`).
+  const marks = useMemo(() => wordMarks(orderLine(ex.sentence, words)), [ex.sentence, words]);
   // A long sentence keeps room for two rows from the start, so the words below never jump.
   const twoRows = ex.sentence.nl.length > 24;
   // Built by ear (later units): the sentence is played at the start and its speaker is there all
@@ -973,8 +977,20 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
         {verdict === 'right' && (
           <span className="sr-only" lang={saidLang(ui('correctAnswer', lang))}>{srText(ui('correctAnswer', lang))}</span>
         )}
-        {words.slice(0, at).map((w, i) => <span key={i} className={i === lit ? 'tile tile-placed tile-lit' : 'tile tile-placed'}>{breakable(w)}</span>)}
+        {words.slice(0, at).map((w, i) => (
+          marks[i] ? (
+            // The mark after this word in the sentence ("stil."), once it is placed (wordMarks): kept
+            // with its word, so a new row never starts with it.
+            <span key={i} className="tile-with-dot">
+              <span className={i === lit ? 'tile tile-placed tile-lit' : 'tile tile-placed'}>{breakable(w)}</span>
+              <span className="answer-dot" aria-hidden>{marks[i]}</span>
+            </span>
+          ) : <span key={i} className={i === lit ? 'tile tile-placed tile-lit' : 'tile tile-placed'}>{breakable(w)}</span>
+        ))}
         {!complete && <span className="tile-next" aria-hidden />}
+        {/* The sentence's end mark, there from the start (lib/exercises.ts endMark): a question shows
+            it is one. Not a tile; dimmed until the sentence is done. */}
+        {mark && <span className={complete ? 'answer-end is-done' : 'answer-end'} aria-hidden>{mark}</span>}
         {/* The replay speaker, at the end of the Dutch sentence. Not read out with the sentence (live region off). */}
         {sayShown && !byEar && !known && (
           <span className="answer-say" aria-live="off">
@@ -1198,19 +1214,33 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
   // The colleague asks; "you" are a neutral person icon (MeAvatar), speaking with a voice that
   // follows the gender question (lib/voices.ts learnerVoice). The colleague talks while the line plays.
   const myVoice = learnerVoice(lang?.gender);
-  const them = castFor(prompt.id, colleaguesOf(lang?.gender));
-  useEffect(() => { autoSpeak(prompt.nl, false, 'nl', voiceFor(them)); }, [prompt, them]);
-  const themTalking = useTalking([prompt.nl]);
+  // The pick before "Wat zeg je?" on the sentence of "Probeer het vandaag" (lib/exercises.ts
+  // workPick): the tip's colleague, as on the turn after it, and the moment over their line.
+  const them = ex.work ? tipCast(ex.work.tip, lang?.gender) : castFor(prompt.id, colleaguesOf(lang?.gender));
+  const moment = ex.work ? mapText(gloss(ex.work.when.id, ex.work.when.en, lang), dropAsk) : undefined;
+  useEffect(() => { if (prompt.nl) autoSpeak(prompt.nl, false, 'nl', voiceFor(them)); }, [prompt, them]);
+  const themTalking = useTalking(prompt.nl ? [prompt.nl] : []);
   // After a right answer it's your turn: "you" say the reply (and talk while it is read out),
   // while the colleague listens. Before that you listen, then think about your answer.
   const replyTurn = verdict === 'right' && picked ? [picked.nl] : [];
   const meTalking = useTalking(replyTurn, replyTurn.length > 0);
   return (
     <div className="exercise">
-      <Prompt text={ui('completeChat', lang)} />
+      <Prompt text={ui(moment ? 'speakTurnPrompt' : 'completeChat', lang)} />
       <div className="chat">
         <div className="chat-row chat-them">
           <span className="chat-char"><Character who={them} mood={moodFor(verdict, 'idle', true)} talking={themTalking && !meTalking} /></span>
+          {moment ? (
+            <div className="chat-bubble situation-text say-work-when">
+              <span className="say-work-kicker"><Bi text={ui('workTryWhen', lang)} /></span>
+              {prompt.nl ? <SituationText text={moment} said={prompt.nl} who={them} lang={lang} /> : (
+                <span className="help-say-row">
+                  <Bi text={moment} />
+                  <HelpSay text={moment.help} lang={lang} />
+                </span>
+              )}
+            </div>
+          ) : (
           <div className="chat-bubble">
             <span className="chat-line" lang="nl"><SpokenWords text={prompt.nl} /></span>
             <SpeakButton glyph text={prompt.nl} help={lang} voice={voiceFor(them)} />
@@ -1226,6 +1256,7 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
               </span>
             )}
           </div>
+          )}
         </div>
         <div className="chat-row chat-me">
           <div className={`chat-bubble chat-bubble-me ${mine}`} aria-live="polite">
@@ -1518,7 +1549,23 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
   // not play by itself), the "your turn" sign after the learner has heard it.
   const sayModeHere = sayMode(soundOff, surelySilent(tip.phrase.nl));
   const sayLine = useSayAloud(tip.phrase.nl, sayModeHere, () => 0, true);
-  useEffect(() => { if (part === 'say' && sayLine.shown) onSayShown?.(); }, [part, sayLine.shown]); // eslint-disable-line react-hooks/exhaustive-deps
+  // First listen, then say it, then record (the owner, 12 December 2026): with sound, an arrow
+  // points at the speaker until the phrase is played; "Zeg het hardop" shows once it has sounded
+  // (the first "your turn"), and "Neem jezelf op" once its bar is full. Without sound: as before.
+  const listenFirst = sayModeHere === 'aloud';
+  const [tapped, setTapped] = useState(false);
+  useEffect(() => {
+    if (part === 'read' || !listenFirst) return undefined;
+    return onSpeech((said, speaking) => { if (speaking && said === tip.phrase.nl) setTapped(true); });
+  }, [part, listenFirst, tip.phrase.nl]);
+  const heard = !listenFirst || sayLine.pulse > 0;
+  const [recordReady, setRecordReady] = useState(false);
+  useEffect(() => {
+    if (!heard || recordReady) return undefined;
+    const id = setTimeout(() => setRecordReady(true), sayLine.turn);
+    return () => clearTimeout(id);
+  }, [heard, recordReady, sayLine.turn]);
+  useEffect(() => { if (part === 'say' && heard && sayLine.shown) onSayShown?.(); }, [part, heard, sayLine.shown]); // eslint-disable-line react-hooks/exhaustive-deps
   const talking = useTalking([tip.phrase.nl]);
   useEffect(() => { onAnswer({ correct: true }); }, [tip, part, onAnswer]);
   // On its own page the explanation grows into the room above Continue (src/components/useFitText.ts).
@@ -1528,7 +1575,6 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
   const say = part !== 'read';
   const badge = (
     <div className="tip-badge">
-      <span className="tip-badge-emoji" aria-hidden><WordPicture id="" emoji={tip.emoji} size={28} /></span>
       {/* The help language large; the Dutch name is a small label under it. */}
       <span className="tip-badge-text tip-badge-swap">
         <NlPair nl="Zo werkt het hier" nlClass="tip-badge-nl" className="tip-badge-main" text={ui('cultureBadge', lang)} />
@@ -1544,13 +1590,17 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
           <span className="tip-phrase">
             <NlPair content nlFirst nl={<SpokenWords text={tip.phrase.nl} />} nlClass="tip-phrase-nl" text={gloss(tip.phrase.id, tip.phrase.en, lang)} />
           </span>
-          <SpeakButton glyph text={tip.phrase.nl} help={lang} voice={voiceFor(tipCast(tip, lang?.gender))} speed={part === 'say' ? speed : undefined} />
+          <span className="tip-speak">
+            <SpeakButton glyph text={tip.phrase.nl} help={lang} voice={voiceFor(tipCast(tip, lang?.gender))} speed={part === 'say' ? speed : undefined} />
+            {/* "Tap here first": until the phrase is played, on the "Zeg het zo" page with sound. */}
+            {part === 'say' && listenFirst && !tapped && !dutchUi(lang) && <span className="tip-speak-hand" aria-hidden><PointingHand width={38} /></span>}
+          </span>
         </div>
       </div>
       {/* Slow the voice down to say it along with the lit words. */}
       {part === 'say' && <SpeedSlider lang={lang} />}
-      {part === 'say' && !dutchUi(lang) && <SayAloudLine {...sayLine} lang={lang} />}
-      {part === 'say' && !dutchUi(lang) && sayModeHere === 'aloud' && <RecordYourself lang={lang} hidden={sayLine.shown !== 'aloud'} />}
+      {part === 'say' && !dutchUi(lang) && <SayAloudLine {...sayLine} shown={heard ? sayLine.shown : null} lang={lang} />}
+      {part === 'say' && !dutchUi(lang) && sayModeHere === 'aloud' && <RecordYourself lang={lang} hidden={sayLine.shown !== 'aloud' || !recordReady} />}
     </div>
   );
   // Page 2 of the tip: only "Say it like this" and the phrase, big. The badge and the title were on
@@ -1571,6 +1621,9 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
   return (
     <div ref={fitRef} className={`exercise tip ${part === 'read' ? 'tip-page-read' : ''}`}>
       {badge}
+      {/* The tip's drawing, big (the owner, 12 December 2026: so it is clear at a glance what the
+          tip is about; until then a 28 px stamp in the badge). */}
+      <div className="tip-pic" aria-hidden><WordPicture id="" emoji={tip.emoji} size={120} /></div>
       <h2 className="prompt tip-title"><Bi text={gloss(tip.id, tip.title, lang)} /></h2>
       {/* In Belgium (docs/taal-belgie.md): a Dutch tip that differs there says so; a Belgian tip says it is new. */}
       {tipNlOnly(tip) && <BeNote lang={lang} />}

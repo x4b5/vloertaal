@@ -24,7 +24,7 @@ const t: CultureTranslation = {
     'c.je.w': "“Zeg maar jij” waa saaxiibtinimo: waxay rabtaa fogaansho yar. Goobo shaqo oo badan oo Holland ah waa caadi in madaxa lagu yiraahdo “jij”.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.names': "Magacyada hore iyo gacan qaad", // nieuw, nalezen // nagelezen AI 22 nov
     'c.names.b': "Maalintaada ugu horraysa, gacan qaad gaaban sii, qofka eeg oo sheeg magacaaga hore. Saaxiibada shaqada iyo maamulayaashu inta badan waxay isticmaalaan magacyada hore.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.names.p': "Haye, waxaan ahay Ali. Halkan cusub baan ku ahay.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.names.p': "Haye, waxaan ahay Henk. Halkan cusub baan ku ahay.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.names.s': "Saaxiib shaqo ayaa kuu soo socda: “Hoi, ik ben Mark.” Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.names.o1': "Gacan qaad, sheeg magacaaga.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.names.o2': "Madaxa ruxo oo dhoola caddee, oo sug su'aalo.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -32,7 +32,7 @@ const t: CultureTranslation = {
     'c.names.w': "Is barasho gaaban oo leh magacaaga hore waa bilowga caadiga ah. Waxay ka caawisaa saaxiibada shaqada inay ku xusuustaan oo ay ku casuumaan.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.arrive': "Maalintaada ugu horraysa: meesha aad aadayso", // nieuw, nalezen // nagelezen AI 22 nov
     'c.arrive.b': "Maalintaada ugu horraysa, marka hore tag soo-dhaweynta ama albaabka weyn. Sheeg magacaaga, xafiiska shaqo-qorista haddii aad leedahay, iyo qofka aad u timid. Shirkado badan waxay ku siiyaan qof ku hagaya: wax walba waad weydiin kartaa.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.arrive.p': "Subax wanaagsan, waxaan ahay Ali. Maanta ayaan bilaabayaa. Yaan u tagaa?", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.arrive.p': "Subax wanaagsan, waxaan ahay Henk. Maanta ayaan bilaabayaa. Yaan u tagaa?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.arrive.s': "Waa 6:45 maalintaada ugu horraysa. Iriddu way xiran tahay. Waxaa jira intercom. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.arrive.o1': "Garaac jaraska, sheeg magacaaga iyo inaad maanta bilaabayso.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.arrive.o2': "Iridda ku sug ilaa qof soo baxo.", // nieuw, nalezen // nagelezen AI 22 nov

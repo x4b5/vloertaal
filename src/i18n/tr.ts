@@ -249,9 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Tekrar söyle',
     hearMine: 'Kendini dinle', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Kendini kaydet', // nieuw, nalezen
-    recordYourselfHow: 'Yeni: Mikrofona dokun ve söyle. Sonra kendini dinlersin. Başka kimse duymaz: hiçbir şey gönderilmez.', // nieuw, nalezen
-    speakCheckWords: 'Bütün kelimeleri söyledin mi?', // nieuw, nalezen
-    speakCheckColleague: 'İş arkadaşların seni anlar mıydı?', // nieuw, nalezen
     thenNow: 'O zaman ve şimdi', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'İlk denemen: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Birlikte söyle", // nieuw, nalezen // nagelezen AI 28 nov
@@ -261,7 +258,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Heyecanlı mısın? Bu normal. Yine de söyle.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Mükemmel söylemek zorunda değilsin. Sadece dene.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "Neden Hollandaca öğreniyorsun?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "Bir veya iki tane seç.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Sana uyanları seç.", // nieuw, nalezen
+    reasonOwnLabel: "Ya da kendi nedenini yaz:", // nieuw, nalezen
     reasonDone: "Tamam", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "İşimi iyi yapmak", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Çocuklarım", // nieuw, nalezen // nagelezen AI 28 nov
@@ -517,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Hatasız:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Bugünkü hedef', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Bugünkü hedefe ulaştın!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'Alet çantanda yeni:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'Alet çantam', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'Oyunla bir ders bitir. O zaman ilk aletini alırsın.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'Daha fazla açıklama', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Bu ipuçları hakkında', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Bu açıklama henüz bir uzman tarafından kontrol edilmedi.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -933,7 +928,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "ben", // nieuw, nalezen
     'w.jij': "sen (ayrıca: je)", // nieuw, nalezen
     'w.wij': "biz (ayrıca: we)", // nieuw, nalezen
-    'w.ze': "onlar (ayrıca: o, bir kadın)", // nieuw, nalezen
+    'w.ze': "onlar (ayrıca: ze)", // nieuw, nalezen
     's.pronouns.1': "Ben Jada. Sen kimsin?", // nieuw, nalezen
     's.pronouns.2': "Biz iş arkadaşıyız.", // nieuw, nalezen
     's.pronouns.3': "Onlar bana yardım ediyor.", // nieuw, nalezen

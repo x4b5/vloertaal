@@ -4,7 +4,7 @@ import type { HelpLanguage } from '../i18n/types';
 import { Bi } from './Bi';
 import { ChromeHead } from './ChromeBack';
 import { HelpSay } from './HelpSay';
-import { PhoneIcon } from './Icons';
+import { WordPicture } from '../pictures';
 
 /**
  * "Use this one phone": the last page of the first run, after the country (src/lib/onboarding.ts
@@ -38,7 +38,7 @@ export function OnePhoneScreen({ lang, onDone, onBack }: {
   return (
     <div className="screen onboarding one-phone" dir={lang?.dir}>
       <ChromeHead lang={lang} onBack={onBack} />
-      <div className="one-phone-pic" aria-hidden><PhoneIcon size={72} /></div>
+      <div className="one-phone-pic" aria-hidden><WordPicture id="w.telefoon" emoji="" size={140} /></div>
       <h2 className="onboarding-title one-phone-title"><Bi text={title} /></h2>
       <p className="one-phone-text"><Bi text={text} /></p>
       <div className="one-phone-say"><HelpSay text={both} lang={lang} /></div>

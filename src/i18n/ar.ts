@@ -249,9 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: { m: 'قلها مرة أخرى', f: 'قوليها مرة أخرى' },
     hearMine: { m: 'استمع إلى نفسك', f: 'استمعي إلى نفسك' }, // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: { m: 'سجّل صوتك', f: 'سجّلي صوتك', x: 'تسجيل صوتك' }, // nieuw, nalezen
-    recordYourselfHow: { m: 'جديد: اضغط على الميكروفون وقلها. بعد ذلك تسمع نفسك. لا أحد غيرك يسمعها: لا يُرسَل أي شيء.', f: 'جديد: اضغطي على الميكروفون وقوليها. بعد ذلك تسمعين نفسك. لا أحد غيرك يسمعها: لا يُرسَل أي شيء.', x: 'جديد: الضغط على الميكروفون ثم النطق. بعد ذلك يُسمَع التسجيل. لا أحد غيرك يسمعه: لا يُرسَل أي شيء.' }, // nieuw, nalezen
-    speakCheckWords: { m: 'هل قلتَ كل الكلمات؟', f: 'هل قلتِ كل الكلمات؟', x: 'هل قيلت كل الكلمات؟' }, // nieuw, nalezen
-    speakCheckColleague: 'هل سيفهمك زملاؤك؟', // nieuw, nalezen
     thenNow: 'سابقاً والآن', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'محاولتك الأولى: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: { m: "قلها معاً", f: "قوليها معاً", x: "النطق معاً" }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -261,7 +258,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: { m: "متوتر؟ هذا طبيعي. قلها على أي حال.", f: "متوترة؟ هذا طبيعي. قوليها على أي حال.", x: "التوتر أمر طبيعي. المهم النطق بها." }, // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "ليس من الضروري أن تكون الجملة مثالية. المهم المحاولة.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     reasonTitle: { m: "لماذا تتعلّم الهولندية؟", f: "لماذا تتعلّمين الهولندية؟", x: "لماذا تعلّم الهولندية؟" }, // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: { m: "اختر واحدًا أو اثنين.", f: "اختاري واحدًا أو اثنين.", x: "اختيار واحد أو اثنين." }, // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: { m: "اختر ما يناسبك.", f: "اختاري ما يناسبك.", x: "اختيار ما يناسبك." }, // nieuw, nalezen
+    reasonOwnLabel: { m: "أو اكتب سببك الخاص:", f: "أو اكتبي سببك الخاص:", x: "أو كتابة سببك الخاص:" }, // nieuw, nalezen
     reasonDone: "تم", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "أن أقوم بعملي جيدًا", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "أطفالي", // nieuw, nalezen // nagelezen AI 28 nov
@@ -516,9 +514,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'بلا أخطاء:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'هدف اليوم', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'تحقّق هدف اليوم!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'جديد في صندوق عدّتك:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'صندوق عدّتي', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: { m: 'أنهِ درساً مع لعبة. عندها تحصل على أول أداة لك.', f: 'أنهي درساً مع لعبة. عندها تحصلين على أول أداة لكِ.', x: 'بعد إنهاء درس مع لعبة تأتي أول أداة.' }, // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'مزيد من الشرح', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'عن هذه النصائح', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'لم يراجع خبيرٌ هذا الشرح بعد.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -930,7 +925,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "أنا", // nieuw, nalezen
     'w.jij': "أنتَ، أنتِ (أيضاً: je)", // nieuw, nalezen
     'w.wij': "نحن (أيضاً: we)", // nieuw, nalezen
-    'w.ze': "هم، هنّ (أيضاً: هي)", // nieuw, nalezen
+    'w.ze': "هم، هنّ (أيضاً: ze)", // nieuw, nalezen
     's.pronouns.1': "أنا Jada. ومن أنت؟", // nieuw, nalezen
     's.pronouns.2': "نحن زملاء.", // nieuw, nalezen
     's.pronouns.3': "هم يساعدونني.", // nieuw, nalezen

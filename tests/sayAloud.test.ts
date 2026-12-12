@@ -12,7 +12,7 @@ import { getHelpLanguage } from '../src/i18n/all';
 import { uiEn } from '../src/i18n/types';
 import { uiNl } from '../src/i18n/nl';
 import { buildLesson, type Exercise } from '../src/lib/exercises';
-import { ECHO_GAP_MS, echoAfterMs, followSayAloud, keyActs, tapActs, TURN_BAR_DELAY_MS, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, SAY_EARLY_MS, turnMs } from '../src/lib/sayAloud';
+import { ECHO_GAP_MS, echoAfterMs, followSayAloud, keyActs, tapActs, TURN_BAR_DELAY_MS, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, turnMs } from '../src/lib/sayAloud';
 import { loadPictures } from '../src/pictures';
 
 /*
@@ -58,18 +58,18 @@ function follow(mode: SayMode, stillIn = 0, wasShown = false) {
 }
 
 describe('when the line appears', () => {
-  it('the line comes SAY_EARLY_MS after the word starts to sound; the sign after its end', () => {
+  it('the line comes once the word has sounded, with the sign (12 December 2026: not while it sounds)', () => {
     vi.useFakeTimers();
     const t = follow('aloud');
     expect(t.shown).toEqual([]);
     t.say('het hesje', true);
-    vi.advanceTimersByTime(SAY_EARLY_MS - 1);
+    vi.advanceTimersByTime(1000);
+    expect(t.shown).toEqual([]);
+    t.say('het hesje', false);
+    vi.advanceTimersByTime(SAY_SETTLE_MS - 1);
     expect(t.shown).toEqual([]);
     vi.advanceTimersByTime(1);
     expect(t.shown).toEqual(['aloud']);
-    expect(t.pulses()).toBe(0);
-    t.say('het hesje', false);
-    vi.advanceTimersByTime(SAY_SETTLE_MS + 1);
     expect(t.pulses()).toBe(1);
     t.stop();
     vi.useRealTimers();
@@ -82,7 +82,7 @@ describe('when the line appears', () => {
     t.say('het hesje', false);
     t.say('het hesje', true);
     vi.advanceTimersByTime(1000);
-    expect(t.shown).toEqual(['aloud']);
+    expect(t.shown).toEqual([]);
     expect(t.pulses()).toBe(0);
     t.say('het hesje', false);
     vi.advanceTimersByTime(SAY_SETTLE_MS + 1);
@@ -114,16 +114,13 @@ describe('when the line appears', () => {
     vi.useRealTimers();
   });
 
-  it('the sign waits until the moving picture is still', () => {
+  it('the sign (and its bar) does not wait for a moving picture (12 December 2026)', () => {
     vi.useFakeTimers();
     const t = follow('aloud', 900);
     t.say('het hesje', true);
     t.say('het hesje', false);
     vi.advanceTimersByTime(SAY_SETTLE_MS);
     expect(t.shown).toEqual(['aloud']);
-    vi.advanceTimersByTime(899);
-    expect(t.pulses()).toBe(0);
-    vi.advanceTimersByTime(1);
     expect(t.pulses()).toBe(1);
     t.stop();
     vi.useRealTimers();
@@ -279,6 +276,11 @@ describe('"Jouw beurt": the label and its bar after the sound (styles.css, sayAl
     for (const r of turn) expect(r.body).not.toMatch(/infinite|!important/);
     expect(rules.some((r) => r.sel.includes('[data-calm] .say-aloud-bar') && /display:\s*none/.test(r.body))).toBe(true);
   });
+  it('the bar starts at once with the sign, no delay of its own', () => {
+    expect(TURN_BAR_DELAY_MS).toBe(0);
+    const bar = rules.find((r) => r.sel === '.say-aloud-bar');
+    expect(bar?.body).toMatch(/say-bar var\(--turn-ms, 2000ms\) linear 0s /);
+  });
   it('lasts about as long as saying it again: longer for a sentence, 1.6 to 6 s', () => {
     expect(turnMs('helm')).toBe(1600);
     expect(turnMs('Sta niet op de bovenste treden.')).toBeGreaterThan(turnMs('de helm'));
@@ -341,7 +343,7 @@ describe('the "your turn" dots (styles.css)', () => {
 
 describe('"Klopte het?": the word once more after the bar (sayAloud.ts, 12 December 2026)', () => {
   /** The word sounds and ends: the sign follows SAY_SETTLE_MS later. */
-  const sound = (t: ReturnType<typeof follow>) => { t.say('het hesje', true); t.say('het hesje', false); vi.advanceTimersByTime(SAY_SETTLE_MS + 1); };
+  const sound = (t: ReturnType<typeof follow>) => { t.say('het hesje', true); t.say('het hesje', false); vi.advanceTimersByTime(SAY_SETTLE_MS); };
 
   it('comes once the bar is full, once per card, and is not a new turn', () => {
     vi.useFakeTimers();
@@ -482,10 +484,9 @@ describe('"Zeg het hardop" under "Zeg het zo" and "Zo zeg je het" too (the owner
   const tipCard = (part: 'read' | 'say', extra: Record<string, unknown> = {}) =>
     renderToStaticMarkup(createElement(TipCard as never, { ex: { kind: 'tip', tip, part }, lang: pl, onAnswer: () => {}, ...extra } as never));
 
-  it('on the tip\'s "Zeg het zo" page, at once (the phrase does not play by itself), in Dutch and the help language', () => {
+  it('on the tip\'s "Zeg het zo" page: in place but unseen until the phrase is heard (12 December 2026), in Dutch and the help language', () => {
     const out = tipCard('say');
-    expect(out).toContain('class="say-aloud ');
-    expect(out).not.toContain('say-aloud is-waiting');
+    expect(out).toContain('say-aloud is-waiting');
     expect(out).toContain(uiNl.sayItAloud as string);
     expect(out).toContain(pl!.ui.sayItAloud as string);
   });

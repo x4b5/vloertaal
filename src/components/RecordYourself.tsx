@@ -2,11 +2,10 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { stopSpeech } from '../lib/audio';
-import { finishFirstTimes, firstTimes, RECORD_YOURSELF_TIMES } from '../lib/firstTimes';
 import { micRefusedError } from '../lib/micHelp';
 import { canRecord, MAX_RECORD_MS, micBlocked, recordMime, setMicBlocked, setMicRefused } from '../lib/speaking';
 import { Bi } from './Bi';
-import { LockIcon, SpeakerIcon } from './Icons';
+import { SpeakerIcon } from './Icons';
 import { MicIcon } from './Speaking';
 
 type Step = 'idle' | 'asking' | 'recording' | 'done' | 'gone';
@@ -19,13 +18,12 @@ type Step = 'idle' | 'asking' | 'recording' | 'done' | 'gone';
  * microphone records it again. Nothing is judged or kept: the recording is a Blob behind an object
  * URL in this component, never uploaded, and let go (with the microphone) when the card closes.
  *
- * The first times on this phone a line says how it works (and that nothing is sent), until the
- * learner has recorded once (src/lib/firstTimes.ts). Not there where the phone cannot record, or
+ * No line under it that explains it (the owner, 12 December 2026: removed; it said how it works
+ * and that nothing is sent). Not there where the phone cannot record, or
  * where the microphone failed or was refused in this visit (the speaking exercise helps there).
  */
 export function RecordYourself({ lang, hidden = false }: { lang?: HelpLanguage; /** Keeps its place, unseen (before "Zeg het hardop." shows). */ hidden?: boolean }) {
   const [step, setStep] = useState<Step>(() => (canRecord() && !micBlocked() ? 'idle' : 'gone'));
-  const [explain, setExplain] = useState(() => step !== 'gone' && firstTimes('record-yourself', RECORD_YOURSELF_TIMES));
   const [playing, setPlaying] = useState(false);
   const alive = useRef(true);
   const url = useRef<string | null>(null);
@@ -127,9 +125,6 @@ export function RecordYourself({ lang, hidden = false }: { lang?: HelpLanguage; 
       const blob = new Blob(chunks, { type: r.mimeType || 'audio/webm' });
       if (!blob.size) { setStep('idle'); return; }
       url.current = URL.createObjectURL(blob);
-      // Recorded once: the "how it works" line is not needed any more.
-      finishFirstTimes('record-yourself', RECORD_YOURSELF_TIMES);
-      setExplain(false);
       setStep('done');
       play();
     };
@@ -165,13 +160,6 @@ export function RecordYourself({ lang, hidden = false }: { lang?: HelpLanguage; 
           {recording && <span className="record-self-time" aria-hidden />}
         </button>
       </div>
-      {/* Under the button, so the button itself is in view on a small phone. */}
-      {explain && !recording && (
-        <p className="record-self-how">
-          <LockIcon size={18} />
-          <Bi text={ui('recordYourselfHow', lang)} />
-        </p>
-      )}
     </div>
   );
 }

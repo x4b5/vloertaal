@@ -23,7 +23,7 @@ const t: CultureTranslation = {
     'c.je.w': '„Zeg maar jij” e prietenos: vrea mai puțină distanță. În multe locuri de muncă din Olanda e normal să-i spui „jij” șefului.',
     'c.names': 'Prenumele și o strângere de mână',
     'c.names.b': 'În prima zi, dă scurt mâna, uită-te la persoană și spune-ți prenumele. Colegii și șefii își spun de obicei pe prenume.',
-    'c.names.p': { m: 'Salut, sunt Ali. Sunt nou aici.', f: 'Salut, sunt Ali. Sunt nouă aici.', x: 'Salut, sunt Ali. Abia am început aici.' }, // x: nieuw, nalezen // nagelezen AI 22 nov
+    'c.names.p': 'Salut, sunt Henk. Sunt nou aici.', // x: nieuw, nalezen // nagelezen AI 22 nov
     'c.names.s': 'Un coleg vine la tine: „Hoi, ik ben Mark.” Ce faci?',
     'c.names.o1': 'Îi dai mâna și îți spui numele.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.names.o2': 'Dai din cap, zâmbești și aștepți întrebări.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -31,7 +31,7 @@ const t: CultureTranslation = {
     'c.names.w': 'O prezentare scurtă cu prenumele e începutul normal. Îi ajută pe colegi să te țină minte și să te cheme cu ei.',
     'c.arrive': 'Prima zi: unde mergi',
     'c.arrive.b': 'În prima zi, mergi întâi la recepție sau la intrarea principală. Spune-ți numele, agenția, dacă ai una, și la cine trebuie să mergi. Multe firme îți dau un coleg îndrumător (buddy): îl poți întreba orice.',
-    'c.arrive.p': 'Bună dimineața, sunt Ali. Încep azi. La cine trebuie să merg?',
+    'c.arrive.p': 'Bună dimineața, sunt Henk. Încep azi. La cine trebuie să merg?',
     'c.arrive.s': 'E ora 6:45, prima ta zi. Poarta e închisă. Există un interfon. Ce faci?',
     'c.arrive.o1': 'Suni, îți spui numele și că începi azi.',
     'c.arrive.o2': 'Aștepți la poartă până iese cineva.',

@@ -249,9 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: "Mar kale dheh", // nieuw, nalezen // nagelezen AI 28 nov
     hearMine: "Is maqal", // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: "Is duub", // nieuw, nalezen
-    recordYourselfHow: "Cusub: taabo makarafoonka oo dheh. Kadib waad is maqlaysaa. Qof kale ma maqlo: waxba lama diro.", // nieuw, nalezen
-    speakCheckWords: "Erayada oo dhan ma dhahday?", // nieuw, nalezen
-    speakCheckColleague: "Asxaabtaada shaqada ma ku fahmi lahaayeen?", // nieuw, nalezen
     thenNow: "Markaas iyo hadda", // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: "Isku daygaagii ugu horreeyay: {date}", // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Wada jir u dheh", // nieuw, nalezen // nagelezen AI 28 nov
@@ -261,7 +258,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Ma walwalsan tahay? Taasi waa caadi. Haddana dheh.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Uma baahnid inaad si qumman u dhahdo. Isku day oo keliya.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "Maxaad u baranaysaa Af-Holandiiska?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "Dooro mid ama laba.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Dooro waxa adiga kugu habboon.", // nieuw, nalezen
+    reasonOwnLabel: "Ama qor sababtaada:", // nieuw, nalezen
     reasonDone: "Dhammaad", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Inaan shaqadayda si fiican u qabto", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Carruurtayda", // nieuw, nalezen // nagelezen AI 28 nov
@@ -517,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: "Khalad la'aan:", // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: "Hadafka maanta", // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: "Hadafka maanta waad gaartay!", // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: "Cusub sanduuqaaga qalabka:", // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: "Sanduuqayga qalabka", // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: "Cashar ku dhammee ciyaarta. Markaas waxaad helaysaa qalabkaaga ugu horreeya.", // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: "Sharax dheeraad ah", // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: "Ku saabsan talooyinkan", // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: "Khabiir weli ma hubin sharraxaaddan.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -933,7 +928,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "aniga", // nieuw, nalezen
     'w.jij': "adiga (sidoo kale: je)", // nieuw, nalezen
     'w.wij': "annaga (sidoo kale: we)", // nieuw, nalezen
-    'w.ze': "iyaga (sidoo kale: iyada)", // nieuw, nalezen
+    'w.ze': "iyaga (sidoo kale: ze)", // nieuw, nalezen
     's.pronouns.1': "Waxaan ahay Jada. Adigu yaad tahay?", // nieuw, nalezen
     's.pronouns.2': "Waxaan nahay saaxiibbo shaqo.", // nieuw, nalezen
     's.pronouns.3': "Iyagu way i caawiyaan.", // nieuw, nalezen

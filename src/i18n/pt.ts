@@ -249,9 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Diz outra vez',
     hearMine: 'Ouve-te', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Grava-te', // nieuw, nalezen
-    recordYourselfHow: 'Novo: toca no microfone e diz. Depois ouves-te. Mais ninguém ouve: nada é enviado.', // nieuw, nalezen
-    speakCheckWords: 'Disseste todas as palavras?', // nieuw, nalezen
-    speakCheckColleague: 'Os teus colegas iam perceber-te?', // nieuw, nalezen
     thenNow: 'Antes e agora', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'A tua primeira tentativa: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Diz ao mesmo tempo", // nieuw, nalezen // nagelezen AI 28 nov
@@ -261,7 +258,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Estás com nervos? É normal. Diz mesmo assim.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     speakBrave3: "Não precisas de dizer na perfeição. Basta tentar.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     reasonTitle: "Porque aprendes neerlandês?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "Escolhe um ou dois.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonHint: "Escolhe o que combina contigo.", // nieuw, nalezen
+    reasonOwnLabel: "Ou escreve a tua própria razão:", // nieuw, nalezen
     reasonDone: "Pronto", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Fazer bem o meu trabalho", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Os meus filhos", // nieuw, nalezen (AI-correctie 28 nov 2026)
@@ -517,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Sem erros:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Objetivo de hoje', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Objetivo de hoje cumprido!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'Novo na tua caixa de ferramentas:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'A minha caixa de ferramentas', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'Acaba uma lição com jogo. Assim recebes a tua primeira ferramenta.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'Mais explicação', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Sobre estas dicas', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Um especialista ainda não verificou esta explicação.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -933,7 +928,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "eu", // nieuw, nalezen
     'w.jij': "tu, você (também: je)", // nieuw, nalezen
     'w.wij': "nós (também: we)", // nieuw, nalezen
-    'w.ze': "eles, elas (também: ela)", // nieuw, nalezen
+    'w.ze': "eles, elas (também: ze)", // nieuw, nalezen
     's.pronouns.1': "Sou a Jada. Quem és tu?", // nieuw, nalezen
     's.pronouns.2': "Somos colegas.", // nieuw, nalezen
     's.pronouns.3': "Eles ajudam-me.", // nieuw, nalezen

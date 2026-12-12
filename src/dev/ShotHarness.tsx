@@ -16,6 +16,8 @@ import { SETTINGS_PARENT, type SettingsPage } from '../lib/settingsMenu';
 import { Admin } from '../components/Admin';
 import { Gate } from '../components/Gate';
 import { ReadEasyScreen } from '../components/ReadEasy';
+import { ReasonCard } from '../components/ReasonCard';
+import { OnePhoneScreen } from '../components/OnePhone';
 import { CountryScreen } from '../components/Country';
 import { SectorScreen } from '../components/Sector';
 import { isSectorGroupId, isSectorId, type SectorChoice } from '../content/sectors';
@@ -129,7 +131,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
         workTry={q.get('worktry') ? workTryLine(q.get('worktry')!) : undefined}
         // &play=1: "Spelmodus" (110 points, the day's goal reached, a tool: &tool=w.hammer); &easier=1:
         // "De volgende les is wat korter" (the result of the UX critic, 5 December 2026).
-        play={q.get('play') === '1' ? { points: 110, perfect: false, dayGoal: true, all: 110, tool: q.get('tool') ?? undefined } : undefined}
+        play={q.get('play') === '1' ? { points: 110, perfect: false, dayGoal: true, all: 110 } : undefined}
         easier={q.get('easier') === '1'}
       />
     );
@@ -250,6 +252,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // "In welk land werk je?": /?shot=country (the first run, with its back arrow), &old=1 (a learner
   // from before the question, on opening the home: no back arrow).
   // "Lees je makkelijk in je eigen taal?" (src/lib/readAloud.ts): /?shot=read&lang=ar.
+  if (shot === 'onephone') return <OnePhoneScreen lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} onBack={() => {}} />;
   if (shot === 'read') return <ReadEasyScreen lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} onBack={() => {}} />;
   if (shot === 'country') {
     return <CountryScreen lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} onBack={q.get('old') === '1' ? undefined : () => {}} />;
@@ -273,6 +276,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // &guess=pl&list=1 is the list opened from "Other language" (with Back). &nl=1 is a phone
   // set to Dutch (the list at once, the Werkregels card at the bottom); &top=1 is the link ?taal=nl
   // (that card on top). Without them never, whatever the browser's language.
+  if (shot === 'reason') return <ReasonCard lang={getHelpLanguage((lang ?? 'en') as LangCode, gender)} onDone={() => {}} />;
   if (shot === 'onboarding' || shot === 'language') {
     return <Onboarding onDone={() => {}} guess={(q.get('guess') as LangCode | null) ?? null} dutch={q.get('nl') === '1'} rulesTop={q.get('top') === '1'} startWithList={q.get('list') === '1'} />;
   }
@@ -428,7 +432,8 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
     // Guided matching: three pairs (lib/exercises.ts MATCH_PAIRS).
     match: { kind: 'match', words: [helm, handschoenen, hesje] },
     // &all=1: all the tiles at once (later units, PROGRESSION.buildAll).
-    build: { kind: 'build', sentence: lesson.sentences[0], tiles: buildTiles(lesson.sentences[0], lesson, createRng(3)), ...(q.get('all') === '1' ? { all: true as const } : {}) },
+    // &nl=… builds that Dutch line instead (with the first sentence's meaning), e.g. a question.
+    build: (() => { const sentence = q.get('nl') ? { ...lesson.sentences[0], nl: q.get('nl')! } : lesson.sentences[0]; return { kind: 'build' as const, sentence, tiles: buildTiles(sentence, lesson, createRng(3)), ...(q.get('all') === '1' ? { all: true as const } : {}) }; })(),
   };
   // "Zet het vooraan" (PROGRESSION.front): /?shot=front, the e-mail line "Ik verstuur de mail morgen.".
   const mail = findLesson('l.email')!.lesson;
@@ -442,6 +447,9 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   exercises.chat = { kind: 'chat', dialogue: coffee, options: [coffee.reply, byeReply], ...(q.get('hint') === '1' ? { hint: true as const } : {}) };
   // &reverse=1: the chat the other way round (the reply given, pick the colleague's question).
   if (q.get('reverse') === '1') exercises.chat = { kind: 'chat', dialogue: coffee, options: [coffee.prompt, { ...byeReply, nl: 'Ben je ziek?', en: 'Are you sick?' }], reverse: true };
+  // The pick before the sentence of "Probeer het vandaag" (workPick): &lesson=l.people (the default).
+  const workPickEx = buildLesson(findLesson(q.get('lesson') ?? 'l.people')!.lesson, { review: false, seed: 1, speak: true, recorded: () => true }).find((e) => e.kind === 'chat' && e.work);
+  if (workPickEx) exercises.workpick = workPickEx;
   // Workplace culture: the speak-up tip and its situation (best option listed first);
   // &tip=l.hello another lesson's tip (that one quotes Dutch: "Zeg maar jij, hoor!").
   const speakTip = tipForLesson(q.get('tip') ?? 'l.speakup') ?? tipForLesson('l.speakup')!;

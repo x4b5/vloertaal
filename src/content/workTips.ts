@@ -474,7 +474,7 @@ const laterTips = [
     '☎️',
     'Calling your supervisor',
     'When you call your supervisor, say your name, the reason, and when you expect to come back. Sick? You only have to say that you are sick, not what illness you have. Call: do not only send a text, unless your company says a text is fine. No answer? Leave a voice message and try again.',
-    ['Hallo, met Ali. Ik kan vandaag niet komen.', 'Hello, this is Ali. I cannot come today.'],
+    ['Hallo, met Henk. Ik kan vandaag niet komen.', 'Hello, this is Henk. I cannot come today.'],
     'Your child is sick and you cannot come to work. Your company wants you to call. What do you do?',
     [
       'Call your supervisor before your shift.',

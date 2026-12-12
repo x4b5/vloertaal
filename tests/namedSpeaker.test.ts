@@ -44,3 +44,20 @@ describe('a colleague says their own name', () => {
     expect(sentenceCast(hello)).toBe('amina');
   });
 });
+
+describe('a tip whose phrase gives a colleague\'s name (the owner, 12 December 2026: "ik ben Ali" from Henk was odd)', () => {
+  it('"Hoi, ik ben Henk." and "Goedemorgen, ik ben Henk." are said by Henk, for every learner', async () => {
+    const { tipCast } = await import('../src/components/Characters');
+    const { cultureTips } = await import('../src/content/culture');
+    for (const id of ['c.names', 'c.arrive', 'c.callin']) {
+      const tip = cultureTips.find((t) => t.id === id)!;
+      expect(tip.phrase.nl).toMatch(/(ik ben|met) Henk\./);
+      for (const g of [undefined, 'm', 'f', 'x'] as const) expect(tipCast(tip, g)).toBe('henk');
+    }
+  });
+  it('no tip phrase names someone who is not in the cast ("ik ben Ali")', async () => {
+    const { cultureTips } = await import('../src/content/culture');
+    // Not yet: c.neighbours ("Hallo, ik ben Ali. Ik woon hiernaast."), a neighbour, not a colleague (kept for now).
+    for (const t of cultureTips) if (t.id !== 'c.neighbours') expect(t.phrase.nl, t.id).not.toMatch(/\b(ik ben|met) Ali\b/i);
+  });
+});

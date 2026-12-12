@@ -249,9 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Powiedz jeszcze raz',
     hearMine: 'Posłuchaj siebie', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Nagraj się', // nieuw, nalezen
-    recordYourselfHow: 'Nowość: dotknij mikrofonu i powiedz to. Potem usłyszysz siebie. Nikt inny tego nie słyszy: nic nie jest wysyłane.', // nieuw, nalezen
-    speakCheckWords: { m: 'Powiedziałeś wszystkie słowa?', f: 'Powiedziałaś wszystkie słowa?', x: 'Czy wszystkie słowa zostały powiedziane?' }, // nieuw, nalezen
-    speakCheckColleague: 'Czy koledzy z pracy by cię zrozumieli?', // nieuw, nalezen
     thenNow: 'Wtedy i teraz', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Pierwsza próba: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Powiedz to razem", // nieuw, nalezen // nagelezen AI 28 nov
@@ -261,7 +258,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Stresujesz się? To normalne. Powiedz to mimo to.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Nie musisz mówić idealnie. Po prostu spróbuj.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "Dlaczego uczysz się niderlandzkiego?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Wybierz jedno lub dwa.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Wybierz to, co do ciebie pasuje.", // nieuw, nalezen
+    reasonOwnLabel: "Albo napisz własny powód:", // nieuw, nalezen
     reasonDone: "Gotowe", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Dobrze wykonywać pracę", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Moje dzieci", // nieuw, nalezen // nagelezen AI 28 nov
@@ -517,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Bez błędów:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Cel na dziś', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Cel na dziś osiągnięty!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'Nowe w twojej skrzynce:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'Moja skrzynka z narzędziami', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'Skończ lekcję z grą. Wtedy dostaniesz pierwsze narzędzie.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'Więcej wyjaśnień', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'O tych wskazówkach', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Ekspert jeszcze nie sprawdził tego wyjaśnienia.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -933,7 +928,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "ja", // nieuw, nalezen
     'w.jij': "ty (też: je)", // nieuw, nalezen
     'w.wij': "my (też: we)", // nieuw, nalezen
-    'w.ze': "oni, one (też: ona)", // nieuw, nalezen
+    'w.ze': "oni, one (też: ze)", // nieuw, nalezen
     's.pronouns.1': "Jestem Jada. A ty kim jesteś?", // nieuw, nalezen
     's.pronouns.2': "Jesteśmy kolegami z pracy.", // nieuw, nalezen
     's.pronouns.3': "Oni mi pomagają.", // nieuw, nalezen

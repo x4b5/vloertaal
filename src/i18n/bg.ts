@@ -249,9 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Кажи отново',
     hearMine: 'Чуй себе си', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Запиши се', // nieuw, nalezen
-    recordYourselfHow: 'Ново: докосни микрофона и го кажи. После ще чуеш себе си. Никой друг не го чува: нищо не се изпраща.', // nieuw, nalezen
-    speakCheckWords: 'Каза ли всички думи?', // nieuw, nalezen
-    speakCheckColleague: 'Колегите ти биха ли те разбрали?', // nieuw, nalezen
     thenNow: 'Тогава и сега', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Първият ти опит: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Кажи го заедно", // nieuw, nalezen // nagelezen AI 28 nov
@@ -261,7 +258,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Притесняваш ли се? Това е нормално. Кажи го въпреки това.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     speakBrave3: "Не е нужно да го казваш перфектно. Просто опитай.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "Защо учиш нидерландски?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Избери едно или две.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Избери каквото ти подхожда.", // nieuw, nalezen
+    reasonOwnLabel: "Или напиши своя причина:", // nieuw, nalezen
     reasonDone: "Готово", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Да върша добре работата си", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Децата ми", // nieuw, nalezen // nagelezen AI 28 nov
@@ -517,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Без грешки:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Цел за днес', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Целта за днес е постигната!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'Ново в кутията ти с инструменти:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'Моята кутия с инструменти', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'Завърши урок с игра. Тогава получаваш първия си инструмент.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'Повече обяснения', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'За тези съвети', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Експерт още не е проверил това обяснение.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -930,7 +925,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "аз", // nieuw, nalezen
     'w.jij': "ти (също: je)", // nieuw, nalezen
     'w.wij': "ние (също: we)", // nieuw, nalezen
-    'w.ze': "те (също: тя)", // nieuw, nalezen
+    'w.ze': "те (също: ze)", // nieuw, nalezen
     's.pronouns.1': "Аз съм Jada. Ти кой си?", // nieuw, nalezen
     's.pronouns.2': "Ние сме колеги.", // nieuw, nalezen
     's.pronouns.3': "Те ми помагат.", // nieuw, nalezen

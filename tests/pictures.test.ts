@@ -45,7 +45,7 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     for (const id of ['w.eerst', 'w.daarna', 'w.bijna']) expect(abstract).toContain(id);
     // 117: "nog niet", "mogen", "proberen", "voordoen" and "de uitleg" (l.notyet) have no picture
     // (🤞 would say "hope it goes well", 🧑‍🔧 "mechanic"); l.arrive has a picture for every word.
-    for (const id of ['w.nogniet', 'w.mogen', 'w.proberen', 'w.voordoen', 'w.uitleg']) expect(abstract).toContain(id);
+    for (const id of ['w.nogniet', 'w.mogen', 'w.voordoen', 'w.uitleg']) expect(abstract).toContain(id);
     // 125: kloppen, zeker, persoonlijk, de gegevens, echt, de haast, automatisch and het besluit (u.ai,
     // "Slimme apps en AI") have no picture.
     for (const id of ['w.kloppen', 'w.zeker', 'w.persoonlijk', 'w.gegevens', 'w.echt', 'w.haast', 'w.automatisch', 'w.besluit']) expect(abstract).toContain(id);
@@ -84,19 +84,19 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
         // 203 with the three of l.parcel/l.road above (5 November 2026): four words of "Je goed voelen op het werk" (l.feelwell) and five of
     // "Een nieuwe collega helpen" (l.newcolleague) are abstract; wakker liggen, de familie and de
     // kast are drawn (src/pictures/groupWelzijn.tsx).
-    for (const id of ['w.werkdruk', 'w.ploegendienst', 'w.heimwee', 'w.alleen', 'w.welkom', 'w.inwerken', 'w.stap', 'w.nadoen', 'w.geduld']) expect(abstract).toContain(id);
+    for (const id of ['w.werkdruk', 'w.ploegendienst', 'w.heimwee', 'w.alleen', 'w.welkom', 'w.inwerken', 'w.stap']) expect(abstract).toContain(id);
     for (const id of ['w.wakkerliggen', 'w.familie', 'w.kast']) expect(abstract).not.toContain(id);
         // 206 with the twelve above (5 November 2026): "herstellen" (l.backtowork) is abstract, and "opbouwen" and "halve
     // dagen" have a memory picture only (they count here, as w.verlof does); "licht werk", "zwaar
     // werk" and "welkom terug" have a drawing (group38).
     for (const id of ['w.herstellen', 'w.opbouwen', 'w.halvedagen']) expect(abstract).toContain(id);
     // "Feedback en overleg" (u.feedback, 5 November 2026): twelve words are abstract; dichtplakken, netjes, scheef, het werkoverleg, het idee and je hand opsteken are drawn (group40).
-    for (const id of ['w.tip', 'w.verbeterpunt', 'w.goedbedoeld', 'w.kritiek', 'w.normaal', 'w.vriendelijk', 'w.concreet', 'w.ondervierogen', 'w.beurt', 'w.mening', 'w.positief', 'w.agenda']) expect(abstract).toContain(id);
+    for (const id of ['w.tip', 'w.goedbedoeld', 'w.normaal', 'w.concreet', 'w.ondervierogen', 'w.mening', 'w.positief']) expect(abstract).toContain(id);
     for (const id of ['w.dichtplakken', 'w.netjes', 'w.scheef', 'w.werkoverleg', 'w.idee', 'w.handopsteken']) expect(abstract).not.toContain(id);
     // 236 with both (5 November 2026): "Goed communiceren" (u.communicate): 18 of its 30 words are abstract;
     // stilstaan, het lampje, komen, aankijken, nadenken, ademhalen, het gesprek, opnemen, de
     // gemiste oproep, de voicemail, het beltegoed and het bereik are drawn (group39).
-    for (const id of ['w.ietsmis', 'w.nodighebben', 'w.meteen', 'w.uitpraten', 'w.onderbreken', 'w.bedoelen', 'w.dus', 'w.doorvragen', 'w.oplossen', 'w.druk', 'w.straks', 'w.misverstand', 'w.onbekend', 'w.bespreken', 'w.zorgenmaken', 'w.oplossing', 'w.ineens', 'w.wegblijven']) expect(abstract).toContain(id);
+    for (const id of ['w.nodighebben', 'w.meteen', 'w.uitpraten', 'w.onderbreken', 'w.bedoelen', 'w.dus', 'w.doorvragen', 'w.oplossen', 'w.straks', 'w.misverstand', 'w.bespreken']) expect(abstract).toContain(id);
     for (const id of ['w.stilstaan', 'w.lampje', 'w.komen', 'w.aankijken', 'w.nadenken', 'w.ademhalen', 'w.gesprek', 'w.opnemen', 'w.gemisteoproep', 'w.voicemail', 'w.beltegoed', 'w.bereik']) expect(abstract).not.toContain(id);
     // 242 with "Moet het of mag het?" (l.mustmay, 8 November 2026): its 6 words are abstract.
     // 249 with the sector lessons of 14 November 2026: de overdracht, aflossen, verward, anders,
@@ -104,7 +104,7 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // 257 with "Hulp vragen" at four lessons (l.howto, l.mayask, l.whereis, 14 November 2026): hoe, zo,
     // weten, dat klopt, even and twijfelen have no picture; moeilijk and makkelijk a memory picture
     // only. The other ten words are drawn (group51).
-    for (const id of ['w.hoe', 'w.zo', 'w.weten', 'w.klopt', 'w.even', 'w.twijfelen', 'w.moeilijk', 'w.makkelijk']) expect(abstract).toContain(id);
+    for (const id of ['w.hoe', 'w.zo', 'w.weten', 'w.klopt', 'w.even', 'w.moeilijk', 'w.makkelijk']) expect(abstract).toContain(id);
     for (const id of ['w.vragen', 'w.wie', 'w.tijd', 'w.storen', 'w.hier', 'w.daar', 'w.kwijt', 'w.uitgang', 'w.aanwijzen', 'w.naast']) expect(abstract).not.toContain(id);
     // 264 with "Instructies" (u.do, 14 November 2026): the six words of l.order (nu, dan, altijd,
     // genoeg, meer, alles) have no picture: function words, and as pictured words they would take
@@ -200,9 +200,12 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // "Ontvangst, bakken en vlees" (6 December 2026): vooraan, like achteraan (410).
     // More words with a picture (the owner, 9 December 2026): 2 drawn, 17 memory pictures (391, 34).
     // Abstract words in five families (the owner, 9 December 2026): 31 more memory pictures (360, 65).
-    // "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026): de lichaamstaal and het gebaar (362).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(362);
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(65);
+    // Memory pictures for abstract words with one plain scene (the owner, 12 December 2026, "maak zelf
+    // de afweging"): 24 more (src/pictures/groupHookA-D.tsx), so 336 without and 89 with.
+    // "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026): de lichaamstaal and het gebaar (338).
+    for (const id of ['w.zorgenmaken', 'w.ineens', 'w.twijfelen', 'w.vriendelijk', 'w.geduld', 'w.druk', 'w.proberen', 'w.oplossing', 'w.kritiek', 'w.verbeterpunt', 'w.agenda', 'w.beurt', 'w.nadoen', 'w.onveilig', 'w.veilig', 'w.ietsmis', 'w.onbekend', 'w.wegblijven', 'w.keuze', 'w.wijziging', 'w.beschikbaar', 'w.aanvragen', 'w.tijdelijk', 'w.vrij']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe('hook');
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(338);
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(89);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
       'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen',

@@ -23,7 +23,7 @@ const t: CultureTranslation = {
     'c.je.w': '„Zeg maar jij“ ist freundlich: Sie möchte weniger Abstand. In vielen niederländischen Firmen ist es normal, „jij“ zur Vorgesetzten oder zum Vorgesetzten zu sagen.',
     'c.names': 'Vornamen und Händeschütteln',
     'c.names.b': 'Gib am ersten Tag kurz die Hand, schau die Person an und sag deinen Vornamen. Kollegen und Chefs sprechen sich meistens mit dem Vornamen an.',
-    'c.names.p': 'Hallo, ich bin Ali. Ich bin neu hier.',
+    'c.names.p': 'Hallo, ich bin Henk. Ich bin neu hier.',
     'c.names.s': 'Ein Kollege kommt zu dir: „Hoi, ik ben Mark.“ Was machst du?',
     'c.names.o1': 'Gib ihm die Hand und sag deinen Namen.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.names.o2': 'Nick, lächle und warte auf Fragen.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -31,7 +31,7 @@ const t: CultureTranslation = {
     'c.names.w': 'Eine kurze Vorstellung mit deinem Vornamen ist der normale Anfang. So merken sich die Kollegen dich leichter und fragen dich öfter, ob du mitkommst.',
     'c.arrive': 'Dein erster Tag: wohin gehen',
     'c.arrive.b': 'Geh am ersten Tag zuerst zum Empfang oder zum Haupteingang. Sag deinen Namen, deine Zeitarbeitsfirma (wenn du eine hast) und zu wem du sollst. Viele Firmen geben dir einen Buddy: Den darfst du alles fragen.',
-    'c.arrive.p': 'Guten Morgen, ich bin Ali. Ich fange heute an. Zu wem soll ich gehen?',
+    'c.arrive.p': 'Guten Morgen, ich bin Henk. Ich fange heute an. Zu wem soll ich gehen?',
     'c.arrive.s': 'Es ist 6:45 Uhr an deinem ersten Tag. Das Tor ist zu. Es gibt eine Gegensprechanlage. Was machst du?',
     'c.arrive.o1': 'Klingle, sag deinen Namen und dass du heute anfängst.',
     'c.arrive.o2': 'Warte am Tor, bis jemand herauskommt.',

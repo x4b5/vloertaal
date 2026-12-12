@@ -249,9 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'دوباره بگویید',
     hearMine: 'صدای خود را بشنوید', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'صدای خود را ثبت کنید', // nieuw, nalezen
-    recordYourselfHow: 'جدید: روی میکروفون بزنید و آن را بگویید. بعد صدای خود را می‌شنوید. هیچ کس دیگر آن را نمی‌شنود: چیزی فرستاده نمی‌شود.', // nieuw, nalezen
-    speakCheckWords: 'همه کلمه‌ها را گفتید؟', // nieuw, nalezen
-    speakCheckColleague: 'آیا همکاران شما گپ شما را می‌فهمند؟', // nieuw, nalezen
     thenNow: 'قبلاً و حالا', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'بار اول شما: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "با هم بگویید", // nieuw, nalezen // nagelezen AI 28 nov
@@ -261,7 +258,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "تشویش دارید؟ عادی است. باز هم بگویید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     speakBrave3: "لازم نیست بی‌نقص بگویید. فقط کوشش کنید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     reasonTitle: "چرا هالندی یاد می‌گیرید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "یکی یا دو تا را انتخاب کنید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonHint: "هر کدام که به شما مناسب است انتخاب کنید.", // nieuw, nalezen
+    reasonOwnLabel: "یا دلیل خود را بنویسید:", // nieuw, nalezen
     reasonDone: "تمام", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "کارم را خوب انجام بدهم", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "اولادهایم", // nieuw, nalezen // nagelezen AI 28 nov
@@ -516,9 +514,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'بدون غلطی:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'هدف امروز', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'به هدف امروز رسیدید!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'نو در جعبهٔ افزار شما:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'جعبهٔ افزار من', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'یک درس را با بازی خلاص کنید. بعد اولین افزار خود را می‌گیرید.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'توضیح بیشتر', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'در بارهٔ این نکته‌ها', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'هنوز یک متخصص این توضیح را بررسی نکرده است.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -930,7 +925,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "من", // nieuw, nalezen
     'w.jij': "تو (همچنان: je)", // nieuw, nalezen
     'w.wij': "ما (همچنان: we)", // nieuw, nalezen
-    'w.ze': "آن‌ها (همچنان: او، یک زن)", // nieuw, nalezen
+    'w.ze': "آن‌ها (همچنان: ze)", // nieuw, nalezen
     's.pronouns.1': "من Jada هستم. تو کی هستی؟", // nieuw, nalezen
     's.pronouns.2': "ما همکار هستیم.", // nieuw, nalezen
     's.pronouns.3': "آن‌ها با من کمک می‌کنند.", // nieuw, nalezen

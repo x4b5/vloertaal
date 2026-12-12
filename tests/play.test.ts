@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { addPoints, comboOf, DAY_GOAL, SFEER, sfeerOf, withSfeer, dayPoints, finishPlayLesson, levelOf, levelShare, PERFECT_BONUS, playOn, pointsFor, TOOLS, toolsFor } from '../src/lib/play';
+import { addPoints, comboOf, DAY_GOAL, SFEER, sfeerOf, withSfeer, dayPoints, finishPlayLesson, levelOf, levelShare, PERFECT_BONUS, playOn, pointsFor } from '../src/lib/play';
 
 /** "Spelmodus" (src/lib/play.ts): the owner's choice of 22 November 2026. */
 describe('the game mode', () => {
@@ -22,7 +22,7 @@ describe('the game mode', () => {
 
 });
 
-/** More game (the owner, 23 November 2026): levels, today's goal, the toolbox, a perfect lesson. */
+/** More game (the owner, 23 November 2026): levels, today's goal, a perfect lesson (the toolbox went on 12 December 2026). */
 describe('the game mode: more game', () => {
   it('levels by all points: Starter 0, Leerling 150 ... Expert 2200, then an Expert star every 1000', () => {
     expect(levelOf(0)).toMatchObject({ n: 1, stars: 0, from: 0, to: 150 });
@@ -35,25 +35,22 @@ describe('the game mode: more game', () => {
 
   it('a finished lesson: a bonus without mistakes, today\'s points, the next tool, a new level', () => {
     const { next, outcome } = finishPlayLesson({ playPoints: 100, playDay: { day: '2026-11-23', points: 60 } }, 70, true, '2026-11-23');
-    expect(outcome).toMatchObject({ points: 120, perfect: true, all: 220, dayGoal: true, tool: TOOLS[0] });
+    expect(outcome).toMatchObject({ points: 120, perfect: true, all: 220, dayGoal: true });
+    expect('tool' in outcome).toBe(false);
     expect(outcome.levelUp?.n).toBe(2);
     expect(next).toEqual({ playPoints: 220, playDay: { day: '2026-11-23', points: 180 }, playLessons: 1 });
     // Another day: today's points start again; the goal is reached once a day.
     const later = finishPlayLesson(next, 30, false, '2026-11-24');
-    expect(later.outcome).toMatchObject({ points: 30, perfect: false, dayGoal: false, tool: TOOLS[1] });
+    expect(later.outcome).toMatchObject({ points: 30, perfect: false, dayGoal: false });
     expect(later.outcome.levelUp).toBeUndefined();
     expect(dayPoints(later.next, '2026-11-24')).toBe(30);
     expect(finishPlayLesson({ playDay: { day: '2026-11-24', points: 120 } }, 40, false, '2026-11-24').outcome.dayGoal).toBe(false);
   });
 
-  it('the toolbox fills one tool a lesson and stops when it is full; every tool is a drawn word', () => {
-    expect(toolsFor(0)).toEqual([]);
-    expect(toolsFor(3)).toEqual(TOOLS.slice(0, 3));
-    expect(toolsFor(99)).toHaveLength(TOOLS.length);
-    expect(new Set(TOOLS).size).toBe(TOOLS.length);
-    expect(finishPlayLesson({ playLessons: TOOLS.length }, 10, false, '2026-11-23').outcome.tool).toBeUndefined();
-    expect(DAY_GOAL).toBe(100);
-    expect(PERFECT_BONUS).toBe(50);
+  it('puts no tool in a box any more (the owner, 12 December 2026: the toolbox is gone)', () => {
+    const { outcome, next } = finishPlayLesson({ playLessons: 3 }, 10, false, '2026-11-23');
+    expect('tool' in outcome).toBe(false);
+    expect(next.playLessons).toBe(4);
   });
 });
 
@@ -70,5 +67,12 @@ describe('Sfeer: Kalm or Spel', () => {
     for (const s of SFEER) expect(sfeerOf(withSfeer({ calm: 'on' }, s))).toBe(s);
     expect(withSfeer({ calm: 'on' }, 'game')).toEqual({ calm: 'off' });
     expect(withSfeer({}, 'calm')).toEqual({ calm: 'on' });
+  });
+});
+
+describe('no toolbox (the owner, 12 December 2026: "ik zie niet wat de toegevoegde waarde is")', () => {
+  it('has no page in the settings', async () => {
+    const menu = await import('../src/lib/settingsMenu');
+    expect(JSON.stringify(menu)).not.toContain('toolbox');
   });
 });

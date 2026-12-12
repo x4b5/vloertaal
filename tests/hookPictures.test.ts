@@ -15,6 +15,8 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   // "moeilijk" and "makkelijk" (l.howto, 14 November 2026, src/pictures/group51.tsx): a pair, a knot
   // against a straight line; alone neither picture says its word.
   'w.moeilijk', 'w.makkelijk',
+  // Abstract words with one plain scene (the owner, 12 December 2026: "maak zelf de afweging"), groupHookA-D.
+  'w.zorgenmaken', 'w.ineens', 'w.twijfelen', 'w.vriendelijk', 'w.geduld', 'w.druk', 'w.proberen', 'w.oplossing', 'w.kritiek', 'w.verbeterpunt', 'w.agenda', 'w.beurt', 'w.nadoen', 'w.onveilig', 'w.veilig', 'w.ietsmis', 'w.onbekend', 'w.wegblijven', 'w.keuze', 'w.wijziging', 'w.beschikbaar', 'w.aanvragen', 'w.tijdelijk', 'w.vrij',
   // "stoppen" (l.onoff, 14 November 2026, src/pictures/group52.tsx): also to stop working, to quit;
   // as a pictured word its red bar took over the picture of "Ik denk erover om te stoppen".
   'w.stoppen',
@@ -39,7 +41,7 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   'w.genoeg', 'w.teveel', 'w.meer', 'w.meerdan', 'w.alles'];
 
 describe('memory pictures', () => {
-  it('sixty-five hard words have one, and each has its drawing', async () => {
+  it('eighty-nine hard words have one, and each has its drawing', async () => {
     const hooks = allWords.filter((w) => w.picture === 'hook').map((w) => w.id);
     expect(new Set(hooks)).toEqual(new Set(HOOKS));
     const words = (await import('../src/pictures/words')).default as Record<string, unknown>;

@@ -249,9 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Spune din nou',
     hearMine: 'Ascultă-te', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Înregistrează-te', // nieuw, nalezen
-    recordYourselfHow: 'Nou: atinge microfonul și spune. Apoi te asculți. Nimeni altcineva nu aude: nu se trimite nimic.', // nieuw, nalezen
-    speakCheckWords: 'Ai spus toate cuvintele?', // nieuw, nalezen
-    speakCheckColleague: 'Te-ar înțelege colegii tăi?', // nieuw, nalezen
     thenNow: 'Atunci și acum', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Prima ta încercare: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Spune-o împreună", // nieuw, nalezen // nagelezen AI 28 nov
@@ -261,7 +258,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Emoții? E normal. Spune totuși.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Nu trebuie să spui perfect. Doar încearcă.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "De ce înveți olandeză?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Alege unul sau două.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Alege ce ți se potrivește.", // nieuw, nalezen
+    reasonOwnLabel: "Sau scrie propriul tău motiv:", // nieuw, nalezen
     reasonDone: "Gata", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Să-mi fac bine munca", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Copiii mei", // nieuw, nalezen // nagelezen AI 28 nov
@@ -517,9 +515,6 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Fără greșeli:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Ținta de azi', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Ținta de azi atinsă!', // nieuw, nalezen // nagelezen AI 28 nov
-    playNewTool: 'Nou în cutia ta de scule:', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolbox: 'Cutia mea de scule', // nieuw, nalezen // nagelezen AI 28 nov
-    playToolboxEmpty: 'Termină o lecție cu joc. Atunci primești prima ta unealtă.', // nieuw, nalezen // nagelezen AI 28 nov
     infoMore: 'Mai multe explicații', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Despre aceste sfaturi', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Un expert nu a verificat încă această explicație.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -930,7 +925,7 @@ const lang: HelpLanguageSource = {
     'w.ik': "eu", // nieuw, nalezen
     'w.jij': "tu (și: je)", // nieuw, nalezen
     'w.wij': "noi (și: we)", // nieuw, nalezen
-    'w.ze': "ei, ele (și: ea)", // nieuw, nalezen
+    'w.ze': "ei, ele (și: ze)", // nieuw, nalezen
     's.pronouns.1': "Eu sunt Jada. Tu cine ești?", // nieuw, nalezen
     's.pronouns.2': "Suntem colegi.", // nieuw, nalezen
     's.pronouns.3': "Ei mă ajută.", // nieuw, nalezen

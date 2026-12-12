@@ -21,7 +21,6 @@ import { ensureWorkSectors, getHelpLanguage, isWorkSectorsLoaded, LANG_CODES, re
 import type { LanguagePack } from '../src/i18n/packs/types';
 import type { HelpLanguage } from '../src/i18n/types';
 import { workSectorFiles } from '../src/i18n/workSectors';
-import { TOOLS } from '../src/lib/play';
 import { emptyProgress, type Progress } from '../src/lib/progress';
 import { SETTINGS_PARENT, type SettingsPage } from '../src/lib/settingsMenu';
 import { workTryLine } from '../src/lib/workTry';
@@ -42,7 +41,7 @@ const sectorIds = sectors.map((s) => s.id);
 describe('which texts go in a sector file', () => {
   it('only texts that one sector’s own units use, never a title, a tool or an emergency phrase', () => {
     expect(keys.size).toBeGreaterThan(1000);
-    const always = new Set<string>([...TOOLS, ...phrasebookIds]);
+    const always = new Set<string>([...phrasebookIds]);
     const uses = new Map<string, Set<string>>();
     // Both countries' language courses (a Belgian unit counts as its Dutch twin).
     for (const unit of new Set([...units, ...beTaalUnits()])) for (const lesson of unit.lessons) {

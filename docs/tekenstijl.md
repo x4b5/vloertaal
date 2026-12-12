@@ -601,12 +601,20 @@ without a picture, the first round (`src/pictures/groupBeeld.tsx`) gave 19 one:
 Where it fits, a new picture reuses the app's own drawing of a thing (the train, the ambulance, the
 door mat), standing still (`Reuse` in groupBeeld.tsx): its movement belongs on its own intro card.
 
-Still without a picture, on purpose (step 4): the small words (niet, geen, dus, hoe), the verb forms (ik ben, gedaan, ging), feelings (je zorgen maken, somber, heimwee), and rights,
+A third round (the owner, 12 December 2026: "maak zelf de afweging" over every word without a
+picture): 24 memory pictures in groupHookA-D.tsx. Feelings and doing: je zorgen maken, ineens,
+twijfelen, vriendelijk, het geduld, druk, proberen. Talking it over: de oplossing, de kritiek, het
+verbeterpunt, de agenda, de beurt, nadoen. Safety: onveilig and veilig (a pair: the same ladder),
+er is iets mis, onbekend (the caller), wegblijven, de keuze. The roster: de wijziging, beschikbaar,
+aanvragen, tijdelijk (a pair with het vaste contract), vrij. Eerlijk stays without: it means both
+"fair" and "honest", and a picture shows only one.
+
+Still without a picture, on purpose (step 4): the small words (niet, geen, dus, hoe), the verb forms (ik ben, gedaan, ging), feelings with no plain scene (somber, heimwee), and rights,
 laws and bodies (het recht, de cao, de Arbowet, de vakbond, het UWV), where a picture would point to
 a wrong meaning.
 
 Candidates for a next round (one plain scene, to check against their lesson first): de bijrijder,
-wachten, aanspreekbaar, inwerken, nadoen, onderbreken, de vraag, de rusttijd, de verkiezing,
+wachten, aanspreekbaar, inwerken, onderbreken, de vraag, de rusttijd, de verkiezing,
 verdwalen, wissen, installeren, de update, de overdracht, slagen and gezakt. (Onderbreken and de
 vraag went into the Gesprek family below.)
 
