@@ -19,7 +19,8 @@ import { Bi, CoachLine, HelpText, withTerms } from './Bi';
 import { InfoMore } from './InfoMore';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
-import { ArrowIcon, CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SpeakerIcon } from './Icons';
+import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SpeakerIcon } from './Icons';
+import { PointingHand } from './ShowHow';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
 import { WordPicture } from '../pictures';
@@ -1592,7 +1593,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
           <span className="tip-speak">
             <SpeakButton glyph text={tip.phrase.nl} help={lang} voice={voiceFor(tipCast(tip, lang?.gender))} speed={part === 'say' ? speed : undefined} />
             {/* "Tap here first": until the phrase is played, on the "Zeg het zo" page with sound. */}
-            {part === 'say' && listenFirst && !tapped && !dutchUi(lang) && <span className="tip-speak-arrow" aria-hidden><ArrowIcon size={30} /></span>}
+            {part === 'say' && listenFirst && !tapped && !dutchUi(lang) && <span className="tip-speak-hand" aria-hidden><PointingHand width={38} /></span>}
           </span>
         </div>
       </div>
