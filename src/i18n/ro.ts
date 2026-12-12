@@ -260,7 +260,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Emoții? E normal. Spune totuși.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Nu trebuie să spui perfect. Doar încearcă.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "De ce înveți olandeză?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Alege unul sau două.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Alege ce ți se potrivește.", // nieuw, nalezen
+    reasonOwnLabel: "Sau scrie propriul tău motiv:", // nieuw, nalezen
     reasonDone: "Gata", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Să-mi fac bine munca", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Copiii mei", // nieuw, nalezen // nagelezen AI 28 nov

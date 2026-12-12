@@ -260,7 +260,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: { m: "متوتر؟ هذا طبيعي. قلها على أي حال.", f: "متوترة؟ هذا طبيعي. قوليها على أي حال.", x: "التوتر أمر طبيعي. المهم النطق بها." }, // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "ليس من الضروري أن تكون الجملة مثالية. المهم المحاولة.", // nieuw, nalezen (AI-correctie 28 nov 2026)
     reasonTitle: { m: "لماذا تتعلّم الهولندية؟", f: "لماذا تتعلّمين الهولندية؟", x: "لماذا تعلّم الهولندية؟" }, // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: { m: "اختر واحدًا أو اثنين.", f: "اختاري واحدًا أو اثنين.", x: "اختيار واحد أو اثنين." }, // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: { m: "اختر ما يناسبك.", f: "اختاري ما يناسبك.", x: "اختيار ما يناسبك." }, // nieuw, nalezen
+    reasonOwnLabel: { m: "أو اكتب سببك الخاص:", f: "أو اكتبي سببك الخاص:", x: "أو كتابة سببك الخاص:" }, // nieuw, nalezen
     reasonDone: "تم", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "أن أقوم بعملي جيدًا", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "أطفالي", // nieuw, nalezen // nagelezen AI 28 nov

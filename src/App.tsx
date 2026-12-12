@@ -1531,7 +1531,7 @@ export default function App() {
                 onLater={() => { nudgeClosed(lessonsDone); setNudgeTick((n) => n + 1); }}
               />
             ) : card === 'reason' ? (
-              <ReasonCard lang={lang} onDone={(ids) => setProgress((p) => withReasons(p, ids))} />
+              <ReasonCard lang={lang} onDone={(ids, own) => setProgress((p) => withReasons(p, ids, own))} />
             ) : undefined}
           />
           <BottomNav current="route" onTab={tab} lang={lang} />
