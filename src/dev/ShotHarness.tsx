@@ -428,7 +428,8 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
     // Guided matching: three pairs (lib/exercises.ts MATCH_PAIRS).
     match: { kind: 'match', words: [helm, handschoenen, hesje] },
     // &all=1: all the tiles at once (later units, PROGRESSION.buildAll).
-    build: { kind: 'build', sentence: lesson.sentences[0], tiles: buildTiles(lesson.sentences[0], lesson, createRng(3)), ...(q.get('all') === '1' ? { all: true as const } : {}) },
+    // &nl=… builds that Dutch line instead (with the first sentence's meaning), e.g. a question.
+    build: (() => { const sentence = q.get('nl') ? { ...lesson.sentences[0], nl: q.get('nl')! } : lesson.sentences[0]; return { kind: 'build' as const, sentence, tiles: buildTiles(sentence, lesson, createRng(3)), ...(q.get('all') === '1' ? { all: true as const } : {}) }; })(),
   };
   // "Zet het vooraan" (PROGRESSION.front): /?shot=front, the e-mail line "Ik verstuur de mail morgen.".
   const mail = findLesson('l.email')!.lesson;

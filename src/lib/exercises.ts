@@ -628,6 +628,16 @@ export function nearMiss(tile: string, word: string): boolean {
 }
 
 /** Word tiles for a sentence: the real words plus a few plausible extras (never near-misses). */
+/**
+ * The mark a sentence ends with (".", "?" or "!"), also before a closing quote; "" for none. The
+ * tiles have no marks, so "Make the sentence" shows it at the end of the answer line from the start
+ * (the owner, 12 December 2026: a question built without its "?" read as a statement).
+ */
+export function endMark(nl: string): string {
+  const m = /([.?!])["'”’»)]*\s*$/.exec(nl);
+  return m ? m[1] : '';
+}
+
 export function buildTiles(sentence: Sentence, lesson: Lesson, rng: () => number): string[] {
   const real = tokenize(sentence.nl);
   const realSet = new Set(real.map((t) => t.toLowerCase()));
