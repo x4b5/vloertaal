@@ -931,7 +931,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .say-aloud-bar {
   position: absolute; inset-inline: 12px; bottom: 2px; height: 3px; border-radius: 2px;
   background: var(--ink-2); transform-origin: left center; transform: scaleX(0); opacity: 0;
-  animation: say-bar var(--turn-ms, 2000ms) linear 0.15s 1 both, say-bar-out 0.5s ease-out calc(var(--turn-ms, 2000ms) + 0.2s) 1 forwards;
+  animation: say-bar var(--turn-ms, 2000ms) linear 0s 1 both, say-bar-out 0.5s ease-out calc(var(--turn-ms, 2000ms) + 0.2s) 1 forwards;
 }
 [dir='rtl'] .say-aloud-bar { transform-origin: right center; }
 @keyframes say-turn {
