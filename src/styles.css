@@ -752,6 +752,10 @@ h2 { font-size: 1.25rem; }
 }
 .ex-enter > .ex-tag, .ex-enter .exercise > :first-child { --in: 0.12s; }
 @keyframes ex-in { from { opacity: 0; transform: translateX(calc(var(--fwd) * 8px)); } }
+/* "Which one is …?": the options wait until the question is read (src/components/Exercises.tsx
+   OPTIONS_HOLD_MS). Their place is kept (only invisible, no tap), then they come in softly. */
+.choices.choices-held { opacity: 0; pointer-events: none; }
+.choices.choices-came { animation: btn-came 0.4s var(--ease-out) both; }
 /* The question takes focus on a new exercise (for screen readers); it is not a control, so no ring. */
 .prompt:focus { outline: none; }
 /* A screen's heading gets the focus after a screen change (App.tsx): no ring around a heading. */

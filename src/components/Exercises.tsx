@@ -380,8 +380,17 @@ export function setChoicePickForTest(id: string | null): void {
   pickForTest = id;
 }
 
-export function ChoiceGrid<T extends { id: string }>({ options, render, correctId, locked, onAnswer, onPick, className, style, stamp = true, lang, side }: {
+/**
+ * How long the options of "Which one is …?" wait (ms) before they show (the owner, 12 December
+ * 2026): first the question is read, then the words to pick from come. Their place is kept
+ * meanwhile (only invisible, and no pick), so nothing moves; then they come in softly.
+ */
+export const OPTIONS_HOLD_MS = 1200;
+
+export function ChoiceGrid<T extends { id: string }>({ options, render, correctId, locked, onAnswer, onPick, className, style, stamp = true, lang, side, holdMs = 0 }: {
   options: T[];
+  /** The options wait this long (ms) before they show and can be picked (0: at once). */
+  holdMs?: number;
   lang?: HelpLanguage;
   /** A control beside each card (its own button, e.g. a speaker that only plays the option). */
   side?: (w: T) => React.ReactNode;
@@ -397,8 +406,16 @@ export function ChoiceGrid<T extends { id: string }>({ options, render, correctI
   onPick?: (w: T) => void;
 }) {
   const [picked, setPicked] = useState<string | null>(pickForTest);
+  // Held back at first (holdMs), not when the answer is there already (the question seen again).
+  const [held, setHeld] = useState(() => holdMs > 0 && !locked);
+  const [came] = useState(held);
+  useEffect(() => {
+    if (!held) return undefined;
+    const t = window.setTimeout(() => setHeld(false), holdMs);
+    return () => window.clearTimeout(t);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const pick = (w: T) => {
-    if (locked) return;
+    if (locked || held) return;
     sounds.tap();
     setPicked(w.id);
     onPick?.(w);
@@ -423,7 +440,7 @@ export function ChoiceGrid<T extends { id: string }>({ options, render, correctI
     return () => window.removeEventListener('keydown', onKey);
   });
   return (
-    <div className={`choices ${locked ? 'checked' : ''} ${className ?? ''}`} style={style}>
+    <div className={`choices ${locked ? 'checked' : ''} ${held ? 'choices-held' : came ? 'choices-came' : ''} ${className ?? ''}`} style={style} aria-hidden={held || undefined}>
       {options.map((w, i) => {
         const state: ChoiceState = locked
           ? w.id === correctId
@@ -595,6 +612,8 @@ function DutchFromMeaning({ ex, lang, locked, onAnswer, verdict, run, misses }: 
         locked={locked}
         lang={lang}
         onAnswer={onAnswer}
+        // The question first: the words come a moment later (OPTIONS_HOLD_MS).
+        holdMs={OPTIONS_HOLD_MS}
         // Every card has its own speaker (as in "hear and pick"): a learner who reads little, in
         // any script, can hear the words instead of having to read them (speakers are not one of
         // the three things to tap).
