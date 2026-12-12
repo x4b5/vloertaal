@@ -51,7 +51,13 @@ describe('the short recorded-voice index', () => {
     // 30 -> 64 kB (26 November 2026): the recordings of #404 brought the index to 5015 texts, and the
     // texts alone (said) are 47 kB gz; a voice's clips now go as runs (onlyRuns/withoutRuns), which
     // took the index from 79 to 49 kB. The bound still stops a voice falling back to its full list.
-    expect(gz(packVoices(long))).toBeLessThan(64 * 1024);
+    // 12 December 2026: the recordings since then brought the index to 6705 texts (said alone 68 kB
+    // gz), past the 64 kB bound, while each voice still adds less than 1 kB. So the bound is on what
+    // the packing decides, the voices beyond the shared texts: a voice that fell back to its full list
+    // adds tens of kB. And the whole stays under 96 kB.
+    const packed = packVoices(long);
+    expect(gz(packed) - gz(packed.said)).toBeLessThan(8 * 1024);
+    expect(gz(packed)).toBeLessThan(96 * 1024);
   });
 
   it('keeps which clip plays where two clips of a voice say the same text', () => {
