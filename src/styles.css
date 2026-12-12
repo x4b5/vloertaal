@@ -3961,6 +3961,8 @@ button.unit-tool:hover { border-color: var(--ink-3); }
    dimmed while building, so a question shows it is one; full once the sentence is done. */
 .answer-end { align-self: flex-end; margin-inline-start: -2px; padding-bottom: 6px; font-size: 1.6rem; font-weight: 700; line-height: 1; color: var(--ink-3); }
 .answer-end.is-done { color: var(--ink); }
+/* "Zet het vooraan": the marked words, placed from the start, in the colour of their mark in the bubble. */
+.tile-placed.tile-given { background: var(--yellow); color: var(--on-yellow); }
 /* The marks inside the sentence ("stil."), behind a placed word, tight against it (12 December 2026). */
 .tile-with-dot { display: inline-flex; align-items: flex-end; gap: 2px; }
 .answer-dot { padding-bottom: 4px; font-size: 1.9rem; font-weight: 800; line-height: 1; color: var(--ink); }
