@@ -3,7 +3,7 @@ import type { ChatLine } from '../content/types';
 import { sayingQuestion } from '../content/sayings';
 import { gloss, langTag, mapText, said as srText, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage, UiKey } from '../i18n/types';
-import { checkTyped, nextTileOrder, orderLine, sentenceOrders, typoMarks } from '../lib/answers';
+import { checkTyped, nextTileOrder, orderLine, sentenceOrders, tokenize, typoMarks } from '../lib/answers';
 import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
 import { dutchUi } from '../lib/track';
@@ -837,6 +837,18 @@ function PastLine({ nl, verb }: { nl: string; verb: readonly string[] }) {
  * again as done ("Ik heb mijn plek opgeruimd."), with "heb" beside "ben" and the verb as it was
  * beside its done form (pastSteps).
  */
+/**
+ * How many words of "Zet het vooraan" stand placed from the start: the marked words (`front.phrase`),
+ * when the line starts with them; 0 for any other sentence to build.
+ */
+export function frontGiven(nl: string, front: { phrase: string } | undefined): number {
+  if (!front) return 0;
+  const words = tokenize(nl);
+  const phrase = tokenize(front.phrase);
+  const fits = phrase.length < words.length && phrase.every((w, i) => w.toLowerCase() === words[i].toLowerCase());
+  return fits ? phrase.length : 0;
+}
+
 export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'build'>) {
   // One voice per exercise: the speaker says the words and, when it is done, the whole sentence.
   const who = sentenceCast(ex.sentence);
@@ -857,7 +869,10 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
   const [path, setPath] = useState(0);
   const words = orders[path];
   const steps = allSteps[path];
-  const [at, setAt] = useState(0);
+  // "Zet het vooraan": the marked words stand at the front of the line from the start (the owner,
+  // 12 December 2026: it makes clearer the sentence starts with them); the rest is built after them.
+  const given = useMemo(() => frontGiven(ex.sentence.nl, front), [ex.sentence.nl, front]);
+  const [at, setAt] = useState(given);
   const wrongTaps = useRef(0);
   /** Every wrong tap: the word tapped and the place it was tapped for (shown after the end). */
   const [wrongs, setWrongs] = useState<{ at: number; word: string }[]>([]);
@@ -974,7 +989,7 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
         {verdict === 'right' && (
           <span className="sr-only" lang={saidLang(ui('correctAnswer', lang))}>{srText(ui('correctAnswer', lang))}</span>
         )}
-        {words.slice(0, at).map((w, i) => <span key={i} className={i === lit ? 'tile tile-placed tile-lit' : 'tile tile-placed'}>{breakable(w)}</span>)}
+        {words.slice(0, at).map((w, i) => <span key={i} className={`tile tile-placed${i < given && path === 0 ? ' tile-given' : ''}${i === lit ? ' tile-lit' : ''}`}>{breakable(w)}</span>)}
         {!complete && <span className="tile-next" aria-hidden />}
         {/* The sentence's end mark, there from the start (lib/exercises.ts endMark): a question shows
             it is one. Not a tile; dimmed until the sentence is done. */}
