@@ -66,7 +66,7 @@ describe('a word that reads as an abbreviation when it stands alone (the owner, 
   it('gives the phone voice "duh" for the tile "de", not the letter "dee" (the owner, 9 December 2026)', () => {
     expect(sayAs('de')).toBe('duh');
     expect(sayAs('De')).toBe('duh');
-    expect(minTake('de')).toBe(9); // recorded again as "de" with context, slower (12 December 2026)
+    expect(minTake('de')).toBe(10); // cut from "De man." (12 December 2026)
     expect(sayAs('de helm')).toBe('de helm');
     expect(minTake('Pak de helm.')).toBe(0);
   });
@@ -90,11 +90,13 @@ describe('a word that reads as an abbreviation when it stands alone (the owner, 
   });
 });
 
-describe('the tile "de" (the owner, 12 December 2026: "duh" came out as a long, disapproving "Duhhh")', () => {
-  it('is recorded as "de" itself, with "man …" after it as context only, in a new take', async () => {
-    const { recordAs, minTake, sayAs } = await import('../src/lib/sayAs');
-    expect(recordAs('de')).toEqual({ say: 'de', next: 'man is er ook.', speed: 0.7 });
-    expect(minTake('de')).toBe(9);
-    expect(recordAs('Ik ben er.')).toEqual({ say: sayAs('Ik ben er.') });
+describe('the tiles "de" and "we" (the owner, 12 December 2026: "Duhhh", cut off; "we" as English "wee")', () => {
+  it('are cut from a short line, up to the next word, in a new take', async () => {
+    const { recordAs, minTake } = await import('../src/lib/sayAs');
+    expect(recordAs('de')).toEqual({ say: 'De man.', cutAt: 3 });
+    expect(recordAs('We')).toEqual({ say: 'We gaan.', cutAt: 3 });
+    expect(minTake('de')).toBe(10);
+    expect(minTake('we')).toBe(10);
+    expect(recordAs('Ik ben er.').cutAt).toBeUndefined();
   });
 });

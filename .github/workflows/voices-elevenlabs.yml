@@ -43,6 +43,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # ffmpeg cuts a tile from a short line (src/lib/sayAs.ts RECORD_CUT).
+      - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - run: npm run clips
       - name: Check
         if: inputs.mode == 'check'

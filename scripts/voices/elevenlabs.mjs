@@ -9,7 +9,10 @@
 // Needs ELEVENLABS_API_KEY and public/audio/clips.json (npm run clips).
 // MAX_CREDITS (default 12000) stops the run before it would spend more than that.
 // CLIPS (a pattern on the clip id) records only those clips.
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 
 const OUT = 'public/audio-el';
 const API = 'https://api.elevenlabs.io/v1';
@@ -85,13 +88,36 @@ if (cost > maxCredits) throw new Error(`Would spend ${cost} credits, more than M
 // like a question; a full stop makes it a plain statement. Only the spoken text changes.
 const spoken = (text) => (/[.!?…]$/.test(text.trim()) ? text.trim() : `${text.trim()}.`);
 
-async function tts(voice, text, id, next, speed) {
+/**
+ * A tile cut from a short line (src/lib/sayAs.ts RECORD_CUT): the voice says the line ("De man."),
+ * ElevenLabs gives each letter's start time (with-timestamps), and the sound is kept up to the start
+ * of letter `cutAt` (the next word), with a short fade out and a little silence after (ffmpeg).
+ */
+async function ttsCut(voice, text, id, cutAt) {
+  const json = await tts(voice, text, id, '/with-timestamps');
+  const { audio_base64: b64, alignment } = JSON.parse(json.toString('utf8'));
+  const end = alignment?.character_start_times_seconds?.[cutAt];
+  if (!b64 || !(end > 0)) throw new Error(`${id}: no letter times to cut at`);
+  const dir = mkdtempSync(join(tmpdir(), 'cut-'));
+  try {
+    writeFileSync(join(dir, 'in.mp3'), Buffer.from(b64, 'base64'));
+    const fade = Math.min(0.06, end / 3);
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-t', end.toFixed(3), '-i', join(dir, 'in.mp3'),
+      '-af', `afade=t=out:st=${(end - fade).toFixed(3)}:d=${fade.toFixed(3)},apad=pad_dur=0.2`,
+      '-ar', '44100', '-b:a', '128k', join(dir, 'out.mp3')]);
+    return readFileSync(join(dir, 'out.mp3'));
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+async function tts(voice, text, id, path = '') {
   for (let attempt = 1; ; attempt++) {
-    const res = await fetch(`${API}/text-to-speech/${voice.voiceId}?output_format=${config.format}`, {
+    const res = await fetch(`${API}/text-to-speech/${voice.voiceId}${path}?output_format=${config.format}`, {
       method: 'POST',
       headers,
       body: JSON.stringify({
-        text: next ? text.trim() : spoken(text),
+        text: spoken(text),
         model_id: config.model,
         // Dutch, also for a word that is English too ("band", "heb"); the voices drifted to English.
         language_code: 'nl',
@@ -99,10 +125,7 @@ async function tts(voice, text, id, next, speed) {
         // tile (one word on its own): there it made the voice say "ben" and "per" wrong (the owner
         // listened, 8 November 2026).
         ...(id.startsWith('t.') ? {} : { previous_text: 'Dit is een les Nederlands.' }),
-        // What would follow, as context only (clips.json `next`, src/lib/sayAs.ts RECORD_NEXT): the
-        // tile "de" is then said as the article of "de man", short, not "dee" nor "duh".
-        ...(next ? { next_text: next } : {}),
-        voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true, ...(speed ? { speed } : {}) },
+        voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true },
       }),
     });
     if (res.ok) return Buffer.from(await res.arrayBuffer());
@@ -131,7 +154,7 @@ try {
   for (const { voice, clip } of todo) {
     mkdirSync(`${OUT}/${voice.key}`, { recursive: true });
     // `say`: how the line is pronounced when the spelling would mislead the voice ("app" → "ep").
-    writeFileSync(`${OUT}/${voice.key}/${clip.id}.mp3`, await tts(voice, clip.say ?? clip.text, clip.id, clip.next, clip.speed));
+    writeFileSync(`${OUT}/${voice.key}/${clip.id}.mp3`, clip.cutAt ? await ttsCut(voice, clip.say, clip.id, clip.cutAt) : await tts(voice, clip.say ?? clip.text, clip.id));
     (said[voice.key] ??= {})[clip.id] = clip.text;
     (takes[voice.key] ??= {})[clip.id] = Math.max(take, clip.take ?? 0);
     if (++done % 20 === 0) { save(); console.log(`${done}/${todo.length}`); }

@@ -12,26 +12,26 @@ import { sayNumbers } from './sayNumbers';
 // the short, dull vowel of "de man".
 const ALONE: Record<string, string> = { tot: 'tot!', wc: 'wee cee', digid: 'die-gie-dee', de: 'duh' };
 // A tile fixed again later gets a higher take: "wee-cee" still came out English (take 7); "duh"
-// came out as a long, disapproving "Duhhh" (the owner, 12 December 2026): take 8 records "de" itself
-// with RECORD_NEXT.
-const TILE_TAKE: Record<string, number> = { wc: 8, de: 9 };
+// came out as a long, disapproving "Duhhh" (the owner, 12 December 2026): take 10 cuts "de" and
+// "we" from a short line (RECORD_CUT).
+const TILE_TAKE: Record<string, number> = { wc: 8, de: 10, we: 10 };
 /**
- * A tile recorded as it is written, with the words that would follow it given to the voice as
- * context only (ElevenLabs next_text, not spoken): "de" then is the short, dull article of "de man",
- * not the letter "dee" nor a drawn-out "duh" (12 December 2026). The phone's own voice still gets
- * ALONE (it has no such context).
+ * A tile cut from a short line (the owner, 12 December 2026): on its own the voice says "de" as the
+ * letter "dee", as a drawn-out "duh", or cut off; "we" as the English "wee". So the voice says a
+ * plain line that starts with the word ("De man.", "We gaan."), and the recording keeps the sound
+ * up to where the next word starts (ElevenLabs gives each letter's time), with a short fade out.
+ * The phone's own voice still gets ALONE.
  */
-const RECORD_NEXT: Record<string, string> = { de: 'man is er ook.' };
-/** A tile said slower (ElevenLabs voice speed, 0.7 to 1.2): take 8 of "de" was too short, cut off
- *  even when stretched afterwards (the owner listened, 12 December 2026). Take 9 is said at 0.7. */
-const RECORD_SPEED: Record<string, number> = { de: 0.7 };
+const RECORD_CUT: Record<string, string> = { de: 'De man.', we: 'We gaan.' };
 
-/** How a clip is recorded: the text the voice says, context after it that is not said, its speed. */
-export function recordAs(text: string): { say: string; next?: string; speed?: number } {
-  const tile = text.trim().toLowerCase();
-  const next = RECORD_NEXT[tile];
-  const speed = RECORD_SPEED[tile];
-  return next ? { say: text, next, ...(speed ? { speed } : {}) } : { say: sayAs(text) };
+/**
+ * How a clip is recorded: the text the voice says, and for a cut tile the letter where the kept
+ * sound ends (the first letter of the next word, its index in `say`).
+ */
+export function recordAs(text: string): { say: string; cutAt?: number } {
+  const line = RECORD_CUT[text.trim().toLowerCase()];
+  if (!line) return { say: sayAs(text) };
+  return { say: line, cutAt: line.indexOf(' ') + 1 };
 }
 // Tiles whose recording came out wrong by chance ("ben", or English "trap"): recorded again as
 // they are written (the owner listened, 8 November 2026).
@@ -72,6 +72,7 @@ const HAS_APP = /\b(groeps|vertaal)?app(en|e|je|jes|t|te|s)?\b/i;
 export function minTake(text: string): number {
   const tile = text.trim().toLowerCase();
   if (ALONE[tile] || REDO.has(tile)) return TILE_TAKE[tile] ?? ALONE_TAKE;
+  if (TILE_TAKE[tile]) return TILE_TAKE[tile];
   if (HAS_APP.test(text)) return APP_TAKE;
   return /\bcao('s)?\b/i.test(text) ? CAO_TAKE : 0;
 }

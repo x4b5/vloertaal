@@ -112,15 +112,13 @@ writeFileSync(
   'public/audio/clips.json',
   JSON.stringify(
     [...clips].map(([id, text]) => {
-      const { say, next, speed } = recordAs(text);
+      const { say, cutAt } = recordAs(text);
       return {
         id,
         text,
         ...(say !== text ? { say, take: takeFor(text) } : minTake(text) ? { take: minTake(text) } : {}),
-        // Context after the line, not said (src/lib/sayAs.ts RECORD_NEXT: the tile "de").
-        ...(next ? { next } : {}),
-        // Said slower (src/lib/sayAs.ts RECORD_SPEED: the tile "de").
-        ...(speed ? { speed } : {}),
+        // Cut from a short line up to this letter (src/lib/sayAs.ts RECORD_CUT: "de", "we").
+        ...(cutAt ? { cutAt, take: minTake(text) } : {}),
         ...(onlyVoices.has(id) ? { voices: onlyVoices.get(id) } : {}),
       };
     }),
