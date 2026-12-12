@@ -12,7 +12,7 @@ import { getHelpLanguage } from '../src/i18n/all';
 import { uiEn } from '../src/i18n/types';
 import { uiNl } from '../src/i18n/nl';
 import { buildLesson, type Exercise } from '../src/lib/exercises';
-import { ECHO_GAP_MS, echoAfterMs, followSayAloud, TURN_BAR_DELAY_MS, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, SAY_EARLY_MS, turnMs } from '../src/lib/sayAloud';
+import { ECHO_GAP_MS, echoAfterMs, followSayAloud, keyActs, tapActs, TURN_BAR_DELAY_MS, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, SAY_EARLY_MS, turnMs } from '../src/lib/sayAloud';
 import { loadPictures } from '../src/pictures';
 
 /*
@@ -380,6 +380,41 @@ describe('"Klopte het?": the word once more after the bar (sayAloud.ts, 12 Decem
     sound(t);
     vi.advanceTimersByTime(10_000);
     expect(t.echoes).toEqual([]);
+    t.stop();
+    vi.useRealTimers();
+  });
+
+  it('only a tap on a control counts, not a thumb on the screen; a key counts, Shift alone not', () => {
+    const at = (control: boolean) => ({ closest: (sel: string) => (control && sel.includes('button') ? {} : null) });
+    expect(tapActs(at(true) as never)).toBe(true);
+    expect(tapActs(at(false) as never)).toBe(false);
+    expect(tapActs(null)).toBe(false);
+    expect(keyActs('Enter')).toBe(true);
+    expect(keyActs(' ')).toBe(true);
+    expect(keyActs('Shift')).toBe(false);
+  });
+
+  it('a voice that never reports its end: the turn, and the echo, still come', () => {
+    vi.useFakeTimers();
+    const t = follow('aloud');
+    t.say('het hesje', true);
+    vi.advanceTimersByTime(SAY_FALLBACK_MS - 1);
+    expect(t.pulses()).toBe(0);
+    vi.advanceTimersByTime(2);
+    expect(t.pulses()).toBe(1);
+    vi.advanceTimersByTime(echoAfterMs('het hesje'));
+    expect(t.echoes).toEqual(['het hesje']);
+    t.stop();
+    vi.useRealTimers();
+  });
+
+  it('a word that does end: no second turn from that guard', () => {
+    vi.useFakeTimers();
+    const t = follow('aloud');
+    t.say('het hesje', true);
+    t.say('het hesje', false);
+    vi.advanceTimersByTime(SAY_FALLBACK_MS + 10_000);
+    expect(t.pulses()).toBe(1);
     t.stop();
     vi.useRealTimers();
   });
