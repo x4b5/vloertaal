@@ -892,8 +892,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 /* "Neem jezelf op" under the line (src/components/RecordYourself.tsx). */
 .record-self { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
 .record-self.is-waiting { visibility: hidden; }
-.record-self-how { display: flex; align-items: flex-start; gap: 8px; margin: 0; padding: 10px 12px; border-radius: 12px; background: var(--card); color: var(--ink-2); font-size: 0.95rem; text-align: start; }
-.record-self-how > .icon { flex: none; margin-top: 2px; color: var(--ink-3); }
 .record-self-row { display: flex; gap: 10px; }
 .record-self-row > .btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; position: relative; overflow: hidden; }
 .record-self-hear, .record-self-mic:not(.is-again) { flex: 1 1 auto; }
@@ -1683,6 +1681,16 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .tip-char .ch { height: 76px; width: auto; }
 .tip-bubble { flex: 1; min-width: 0; margin-bottom: 0; display: flex; align-items: flex-start; gap: 10px; padding-block: 10px; padding-inline: 14px 10px; }
 .tip-bubble::before { top: auto; bottom: 22px; }
+/* "Tap here first" (the owner, 12 December 2026): an arrow under the speaker, pointing up at it,
+   that bobs gently until the phrase is played. Still with less motion or "Rustig scherm". */
+.tip-speak { position: relative; display: inline-flex; flex: none; }
+.tip-speak-arrow {
+  position: absolute; top: calc(100% + 4px); left: 50%; color: var(--blue, #2f6a9a); pointer-events: none;
+  transform: translateX(-50%) rotate(-90deg); animation: tip-speak-bob 1.1s ease-in-out infinite alternate;
+}
+@keyframes tip-speak-bob { to { transform: translateX(-50%) translateY(-6px) rotate(-90deg); } }
+@media (prefers-reduced-motion: reduce) { .tip-speak-arrow { animation: none; } }
+:root[data-calm] .tip-speak-arrow { animation: none; }
 .tip-phrase { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .tip-phrase-nl { font-weight: 600; font-size: 1.2rem; }
 /* A saying (src/content/sayings.ts): on a new word's card, and the "Zo zeggen ze het" card. The

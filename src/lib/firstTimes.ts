@@ -49,5 +49,3 @@ export const timesShown = (hint: string): number => counts()[hint] ?? 0;
 /** Hints and how many times each is shown. */
 export const TAP_TO_HEAR_TIMES = 12; // about the word cards of the first two lessons
 export const STAMP_LATER_TIMES = 3;
-/** "Neem jezelf op" (src/components/RecordYourself.tsx): how it works, until the first recording. */
-export const RECORD_YOURSELF_TIMES = 3;

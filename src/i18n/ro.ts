@@ -249,7 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Spune din nou',
     hearMine: 'Ascultă-te', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Înregistrează-te', // nieuw, nalezen
-    recordYourselfHow: 'Nou: atinge microfonul și spune. Apoi te asculți. Nimeni altcineva nu aude: nu se trimite nimic.', // nieuw, nalezen
     speakCheckWords: 'Ai spus toate cuvintele?', // nieuw, nalezen
     speakCheckColleague: 'Te-ar înțelege colegii tăi?', // nieuw, nalezen
     thenNow: 'Atunci și acum', // nieuw, nalezen // nagelezen AI 28 nov

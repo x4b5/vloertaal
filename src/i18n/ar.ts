@@ -249,7 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: { m: 'قلها مرة أخرى', f: 'قوليها مرة أخرى' },
     hearMine: { m: 'استمع إلى نفسك', f: 'استمعي إلى نفسك' }, // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: { m: 'سجّل صوتك', f: 'سجّلي صوتك', x: 'تسجيل صوتك' }, // nieuw, nalezen
-    recordYourselfHow: { m: 'جديد: اضغط على الميكروفون وقلها. بعد ذلك تسمع نفسك. لا أحد غيرك يسمعها: لا يُرسَل أي شيء.', f: 'جديد: اضغطي على الميكروفون وقوليها. بعد ذلك تسمعين نفسك. لا أحد غيرك يسمعها: لا يُرسَل أي شيء.', x: 'جديد: الضغط على الميكروفون ثم النطق. بعد ذلك يُسمَع التسجيل. لا أحد غيرك يسمعه: لا يُرسَل أي شيء.' }, // nieuw, nalezen
     speakCheckWords: { m: 'هل قلتَ كل الكلمات؟', f: 'هل قلتِ كل الكلمات؟', x: 'هل قيلت كل الكلمات؟' }, // nieuw, nalezen
     speakCheckColleague: 'هل سيفهمك زملاؤك؟', // nieuw, nalezen
     thenNow: 'سابقاً والآن', // nieuw, nalezen // nagelezen AI 28 nov

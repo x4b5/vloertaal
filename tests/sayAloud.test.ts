@@ -482,10 +482,9 @@ describe('"Zeg het hardop" under "Zeg het zo" and "Zo zeg je het" too (the owner
   const tipCard = (part: 'read' | 'say', extra: Record<string, unknown> = {}) =>
     renderToStaticMarkup(createElement(TipCard as never, { ex: { kind: 'tip', tip, part }, lang: pl, onAnswer: () => {}, ...extra } as never));
 
-  it('on the tip\'s "Zeg het zo" page, at once (the phrase does not play by itself), in Dutch and the help language', () => {
+  it('on the tip\'s "Zeg het zo" page: in place but unseen until the phrase is heard (12 December 2026), in Dutch and the help language', () => {
     const out = tipCard('say');
-    expect(out).toContain('class="say-aloud ');
-    expect(out).not.toContain('say-aloud is-waiting');
+    expect(out).toContain('say-aloud is-waiting');
     expect(out).toContain(uiNl.sayItAloud as string);
     expect(out).toContain(pl!.ui.sayItAloud as string);
   });
