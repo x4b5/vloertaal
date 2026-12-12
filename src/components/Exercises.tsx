@@ -7,7 +7,7 @@ import { checkTyped, nextTileOrder, orderLine, sentenceOrders, typoMarks } from 
 import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
 import { dutchUi } from '../lib/track';
-import { allTiles, buildSteps, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
+import { allTiles, buildSteps, endMark, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/random';
 import { breakable, sentences, wordSize } from '../lib/dutch';
 import { SpokenWords, useWordLight } from './SpokenWords';
@@ -865,6 +865,7 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
   /** The wrong word just tapped (a short shake and a cross). */
   const [miss, setMiss] = useMiss<string>();
   const complete = at >= words.length;
+  const mark = endMark(ex.sentence.nl);
   // A long sentence keeps room for two rows from the start, so the words below never jump.
   const twoRows = ex.sentence.nl.length > 24;
   // Built by ear (later units): the sentence is played at the start and its speaker is there all
@@ -975,6 +976,9 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
         )}
         {words.slice(0, at).map((w, i) => <span key={i} className={i === lit ? 'tile tile-placed tile-lit' : 'tile tile-placed'}>{breakable(w)}</span>)}
         {!complete && <span className="tile-next" aria-hidden />}
+        {/* The sentence's end mark, there from the start (lib/exercises.ts endMark): a question shows
+            it is one. Not a tile; dimmed until the sentence is done. */}
+        {mark && <span className={complete ? 'answer-end is-done' : 'answer-end'} aria-hidden>{mark}</span>}
         {/* The replay speaker, at the end of the Dutch sentence. Not read out with the sentence (live region off). */}
         {sayShown && !byEar && !known && (
           <span className="answer-say" aria-live="off">
