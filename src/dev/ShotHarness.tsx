@@ -37,6 +37,7 @@ import { createRng } from '../lib/random';
 import { units } from '../content/curriculum';
 import { WordPicture, pictures, unitPictures } from '../pictures';
 import * as kit from '../pictures/kit';
+import { DepthShot } from './DepthShot';
 import { Bust } from '../pictures/bust';
 import { lessonSayings } from '../content/sayings';
 import { CertEarned, CertificateScreen, CoachCardScreen } from '../components/Certificate';
@@ -149,6 +150,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   if (shot === 'picgrid') return <PictureGrid q={q} />;
   // The kit's building blocks big, at 120 and at 48 px, light and dark: /?shot=kit&only=Hand&size=240.
   if (shot === 'kit') return <KitSheet q={q} />;
+  if (shot === 'diepte') return <DepthShot q={q} />;
   if (shot === 'pictures' && q.get('ids')) return <PictureIds ids={q.get('ids')!.split(',')} />;
   if (shot === 'pictures') return <PicturesSheet />;
   // "Vloertaal kan niet starten" (src/components/Splash.tsx BootFailed): /?shot=bootfailed. As the
