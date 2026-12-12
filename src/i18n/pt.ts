@@ -249,8 +249,6 @@ const lang: HelpLanguageSource = {
     sayAgain: 'Diz outra vez',
     hearMine: 'Ouve-te', // nieuw, nalezen // nagelezen AI 28 nov
     recordYourself: 'Grava-te', // nieuw, nalezen
-    speakCheckWords: 'Disseste todas as palavras?', // nieuw, nalezen
-    speakCheckColleague: 'Os teus colegas iam perceber-te?', // nieuw, nalezen
     thenNow: 'Antes e agora', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'A tua primeira tentativa: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Diz ao mesmo tempo", // nieuw, nalezen // nagelezen AI 28 nov
