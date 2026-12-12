@@ -1528,7 +1528,6 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
   const say = part !== 'read';
   const badge = (
     <div className="tip-badge">
-      <span className="tip-badge-emoji" aria-hidden><WordPicture id="" emoji={tip.emoji} size={28} /></span>
       {/* The help language large; the Dutch name is a small label under it. */}
       <span className="tip-badge-text tip-badge-swap">
         <NlPair nl="Zo werkt het hier" nlClass="tip-badge-nl" className="tip-badge-main" text={ui('cultureBadge', lang)} />
@@ -1571,6 +1570,9 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
   return (
     <div ref={fitRef} className={`exercise tip ${part === 'read' ? 'tip-page-read' : ''}`}>
       {badge}
+      {/* The tip's drawing, big (the owner, 12 December 2026: so it is clear at a glance what the
+          tip is about; until then a 28 px stamp in the badge). */}
+      <div className="tip-pic" aria-hidden><WordPicture id="" emoji={tip.emoji} size={120} /></div>
       <h2 className="prompt tip-title"><Bi text={gloss(tip.id, tip.title, lang)} /></h2>
       {/* In Belgium (docs/taal-belgie.md): a Dutch tip that differs there says so; a Belgian tip says it is new. */}
       {tipNlOnly(tip) && <BeNote lang={lang} />}
