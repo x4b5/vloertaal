@@ -6,7 +6,7 @@ import { getHelpLanguage, registerPack } from '../src/i18n/all';
 import nlPack from '../src/i18n/packs/nl';
 import { Gate } from '../src/components/Gate';
 import { CountryScreen } from '../src/components/Country';
-import { OnePhoneScreen } from '../src/components/OnePhone';
+import { ONE_PHONE_OK_DELAY_MS, OnePhoneScreen } from '../src/components/OnePhone';
 import { shownColour } from '../src/components/Colour';
 import {
   ONB_ORDER,
@@ -252,6 +252,14 @@ describe('"Use this one phone": a page of its own, the last of the first run (20
     expect(page).toContain('Gebruik steeds deze telefoon.');
     expect(page.indexOf('Wat je leert')).toBeLessThan(page.indexOf('Gebruik steeds'));
     expect(page.indexOf('Gebruik steeds')).toBeLessThan(page.indexOf('one-phone-ok'));
+  });
+
+  it('holds the OK button back at first, so the two sentences are read before it can be tapped', () => {
+    const tr = getHelpLanguage('tr', 'f');
+    const page = renderToStaticMarkup(createElement(OnePhoneScreen, { lang: tr, onDone: () => {}, onBack: () => {} }));
+    expect(page).toMatch(/class="[^"]*one-phone-ok[^"]*btn-held[^"]*"[^>]*disabled/);
+    expect(ONE_PHONE_OK_DELAY_MS).toBeGreaterThanOrEqual(1500);
+    expect(ONE_PHONE_OK_DELAY_MS).toBeLessThanOrEqual(3000);
   });
 });
 

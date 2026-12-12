@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { Bi } from './Bi';
@@ -11,7 +12,14 @@ import { PhoneIcon } from './Icons';
  * phone they would start again (or carry a file over: Settings > "Bewaar je voortgang"). It is a
  * page of its own with one button, not a line under a question: a line is read over, and nobody
  * should start without having seen this. In the help language, with its speaker.
+ *
+ * The button comes a little later (the owner, 12 December 2026): first the two sentences, so they
+ * are read and not tapped away. Like Continue on a say-it card (src/lib/goHold.ts): it keeps its
+ * place while it waits (only invisible, and `disabled`), so nothing moves, then it comes in softly.
  */
+/** How long the OK button waits (ms) before it shows. */
+export const ONE_PHONE_OK_DELAY_MS = 2000;
+
 export function OnePhoneScreen({ lang, onDone, onBack }: {
   lang?: HelpLanguage;
   /** The button: read, on to the lessons. */
@@ -22,6 +30,11 @@ export function OnePhoneScreen({ lang, onDone, onBack }: {
   const title = ui('onePhoneTitle', lang);
   const text = ui('onePhoneText', lang);
   const both = title.help && text.help ? `${title.help} ${text.help}` : undefined;
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const t = window.setTimeout(() => setReady(true), ONE_PHONE_OK_DELAY_MS);
+    return () => window.clearTimeout(t);
+  }, []);
   return (
     <div className="screen onboarding one-phone" dir={lang?.dir}>
       <ChromeHead lang={lang} onBack={onBack} />
@@ -29,7 +42,12 @@ export function OnePhoneScreen({ lang, onDone, onBack }: {
       <h2 className="onboarding-title one-phone-title"><Bi text={title} /></h2>
       <p className="one-phone-text"><Bi text={text} /></p>
       <div className="one-phone-say"><HelpSay text={both} lang={lang} /></div>
-      <button type="button" className="btn btn-primary one-phone-ok" onClick={onDone}>
+      <button
+        type="button"
+        className={`btn btn-primary one-phone-ok ${ready ? 'btn-came' : 'btn-held'}`}
+        disabled={!ready}
+        onClick={onDone}
+      >
         <Bi text={ui('noticeOk', lang)} />
       </button>
     </div>
