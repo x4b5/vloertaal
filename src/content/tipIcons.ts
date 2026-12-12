@@ -10,6 +10,8 @@ import { emojiArt } from './emojiArt';
  */
 export const tipIcons: Readonly<Record<string, string>> = {
   '👋': 'w.hallo',
+  // "Your body talks too" (c.bodylang, 12 December 2026): someone standing with folded arms and a calm face.
+  '🧍': 'w.armenoverelkaar',
   '⚠': 'w.gevaar',
   '📅': 'w.datum',
   '⏰': 'w.optijd',

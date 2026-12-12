@@ -260,6 +260,30 @@ const t: CultureTranslation = {
     's.listen.3': 'Pardon, finis ce que tu disais.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': 'Demain, tu commences déjà à quatre heures.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': 'C’est vrai ? Ou c’était une blague ?', // nieuw, nalezen // nagelezen AI 28 nov
+    'l.bodylang': "Le langage corporel", // nieuw, nalezen
+    'w.handgeven': "serrer la main", // nieuw, nalezen
+    'w.knikken': "hocher la tête", // nieuw, nalezen
+    'w.glimlachen': "sourire", // nieuw, nalezen
+    'w.armenoverelkaar': "les bras croisés", // nieuw, nalezen
+    'w.serieus': "sérieux (un air sérieux)", // nieuw, nalezen
+    'w.lichaamstaal': "le langage corporel", // nieuw, nalezen
+    's.bodylang.1': "Je te regarde, parce que je t’écoute.", // nieuw, nalezen
+    's.bodylang.2': { m: "J’ai l’air sérieux, mais je ne suis pas fâché.", f: "J’ai l’air sérieuse, mais je ne suis pas fâchée.", x: "J’ai le visage sérieux, mais je ne suis pas en colère." }, // nieuw, nalezen
+    's.bodylang.3': "Je lui serre la main et je dis mon nom.", // nieuw, nalezen
+    'd.bodylang.q': { m: "Tu es fâché ?", f: "Tu es fâchée ?", x: "Tu es en colère ?" }, // nieuw, nalezen
+    'd.bodylang.a': "Non, pas du tout. Je réfléchis, c’est tout.", // nieuw, nalezen
+    'l.handsigns': "Les gestes au travail", // nieuw, nalezen
+    'w.gebaar': "le geste, le signe", // nieuw, nalezen
+    'w.duimomhoog': "le pouce levé (OK, tout va bien)", // nieuw, nalezen
+    'w.zwaaien': "faire signe de la main", // nieuw, nalezen
+    'w.verstaan': "entendre (ce que quelqu’un dit)", // nieuw, nalezen
+    'w.omhoog': "vers le haut, en haut", // nieuw, nalezen
+    'w.omlaag': "vers le bas, en bas", // nieuw, nalezen
+    's.handsigns.1': "Ici, il y a beaucoup de bruit. On parle avec des gestes.", // nieuw, nalezen
+    's.handsigns.2': "Je ne t’entends pas. Tu peux me montrer ?", // nieuw, nalezen
+    's.handsigns.3': "La main levée, c’est stop. Le pouce levé, c’est : tout va bien.", // nieuw, nalezen
+    'd.handsigns.q': "Vous utilisez quels gestes ici ?", // nieuw, nalezen
+    'd.handsigns.a': "La main levée, c’est stop. Le reste, je te le montre dans un instant.", // nieuw, nalezen
     'l.calm': 'Rester calme', // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': 'réfléchir (à quelque chose)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': 'respirer', // nieuw, nalezen // nagelezen AI 28 nov
@@ -312,6 +336,22 @@ const t: CultureTranslation = {
     'c.listen.o2': 'Commence tout de suite à parler, pour ne pas oublier.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': 'Dis oui à tout et ne pose aucune question.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': 'Quand elle a fini, tu connais toute la tâche. Répéter montre que tu as écouté, et elle peut encore te corriger.', // nieuw, nalezen // nagelezen AI 22 nov
+    'c.bodylang': "Ton corps parle aussi", // nieuw, nalezen
+    'c.bodylang.b': "Ici, une poignée de main courte et un sourire sont une salutation normale. Regarde la personne qui te parle : ça montre que tu écoutes. Un hochement de tête veut dire “je t’entends”. Ça ne veut pas dire “je comprends”. Tu as un doute ? Dis-le. Les bras croisés ou un air sérieux ne veulent en général pas dire que quelqu’un est en colère. Peut-être que la personne a froid, est fatiguée ou réfléchit. Tu as un doute ? Demande : “Is er iets?” Quand on se parle, on se tient en général à environ un bras de distance.", // nieuw, nalezen
+    'c.bodylang.p': "Je hoche la tête, mais je ne comprends pas encore.", // nieuw, nalezen
+    'c.bodylang.s': "Un collègue se tient les bras croisés et ne sourit pas. Il est fâché contre toi ? Que fais-tu ?", // nieuw, nalezen
+    'c.bodylang.o1': "Demande : “Is er iets?”", // nieuw, nalezen
+    'c.bodylang.o2': "Reste loin de lui toute la journée.", // nieuw, nalezen
+    'c.bodylang.o3': "Rends-lui un regard fâché.", // nieuw, nalezen
+    'c.bodylang.w': "Les bras croisés et un air sérieux ne veulent souvent rien dire. Peut-être qu’il a froid ou qu’il réfléchit. Quand tu demandes, tu sais.", // nieuw, nalezen
+    'c.handsigns': "Parler avec les mains", // nieuw, nalezen
+    'c.handsigns.b': "Là où il y a beaucoup de bruit, ou quand tu portes des protections auditives, on parle avec les mains. Une main ouverte levée veut dire stop. Une main qui fait signe vers toi veut dire viens. Une main à plat qui descend lentement veut dire plus lentement. Un pouce levé veut dire OK, tout va bien. Une main derrière l’oreille veut dire : je ne t’entends pas. Dans certains pays, le pouce levé est impoli. Ici, il veut dire : bien. Chaque lieu de travail peut avoir ses propres gestes, par exemple pour la grue. Demande quels gestes sont utilisés ici. Tu ne sais pas ce que veut dire un geste ? Arrête-toi, et demande.", // nieuw, nalezen
+    'c.handsigns.p': "Quel geste veut dire stop ?", // nieuw, nalezen
+    'c.handsigns.s': "Un cariste lève une main ouverte vers toi. Que fais-tu ?", // nieuw, nalezen
+    'c.handsigns.o1': "Arrête-toi et attends.", // nieuw, nalezen
+    'c.handsigns.o2': "Fais-lui signe de la main et continue à marcher.", // nieuw, nalezen
+    'c.handsigns.o3': "Passe vite, pour dégager le passage.", // nieuw, nalezen
+    'c.handsigns.w': "Une main ouverte levée veut dire stop. Le cariste voit peut-être quelque chose que tu ne vois pas. Attends qu’il te fasse signe que tu peux avancer.", // nieuw, nalezen
     'c.calm': 'Reste calme, même quand c’est dur', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': 'Tout le monde se fâche parfois, au travail aussi. Quelqu’un est en colère contre toi ? Écoute d’abord, et reste calme. Tu n’as pas besoin de répondre tout de suite : “Mag ik even nadenken?” Tu t’énerves toi-même ? Respire lentement, et dis : “Kunnen we straks praten?” Ensuite, parle avec l’autre quand vous êtes calmes tous les deux. Beaucoup de travail ? Demande ce qui doit être fait d’abord. Crier, menacer ou pousser, ce n’est jamais acceptable au travail. Dis stop, et préviens ton responsable (plus dans les leçons “Le respect pour tout le monde” et “Dépasser les limites”).', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': 'Je pense que c’est un malentendu.', // nieuw, nalezen // nagelezen AI 22 nov

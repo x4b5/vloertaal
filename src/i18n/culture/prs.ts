@@ -262,6 +262,30 @@ const t: CultureTranslation = {
     's.listen.3': "ببخشید، گپ تان را تمام کنید.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "فردا وقت شروع می‌کنید، ساعت چهار.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "راستی؟ یا شوخی بود؟", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.bodylang': "زبان بدن", // nieuw, nalezen
+    'w.handgeven': "دست دادن", // nieuw, nalezen
+    'w.knikken': "سر تکان دادن (به نشانهٔ تأیید)", // nieuw, nalezen
+    'w.glimlachen': "لبخند زدن، تبسم کردن", // nieuw, nalezen
+    'w.armenoverelkaar': "دست به سینه (دست‌ها روی هم)", // nieuw, nalezen
+    'w.serieus': "جدی (روی جدی)", // nieuw, nalezen
+    'w.lichaamstaal': "زبان بدن", // nieuw, nalezen
+    's.bodylang.1': "سوی شما می‌بینم، چون گوش می‌دهم.", // nieuw, nalezen
+    's.bodylang.2': "جدی معلوم می‌شوم، اما قهر نیستم.", // nieuw, nalezen
+    's.bodylang.3': "با او دست می‌دهم و نام خود را می‌گویم.", // nieuw, nalezen
+    'd.bodylang.q': "قهر هستید؟", // nieuw, nalezen
+    'd.bodylang.a': "نی، اصلاً نی. فقط کمی فکر می‌کنم.", // nieuw, nalezen
+    'l.handsigns': "اشاره‌های دست در جای کار", // nieuw, nalezen
+    'w.gebaar': "اشارهٔ دست، اشاره", // nieuw, nalezen
+    'w.duimomhoog': "شست بالا (یعنی: خوب است، همه چیز درست است)", // nieuw, nalezen
+    'w.zwaaien': "دست تکان دادن", // nieuw, nalezen
+    'w.verstaan': "شنیدن (گپ کسی را درست شنیدن)", // nieuw, nalezen
+    'w.omhoog': "بالا", // nieuw, nalezen
+    'w.omlaag': "پایین", // nieuw, nalezen
+    's.handsigns.1': "اینجا سر و صدا زیاد است. با اشاره‌های دست گپ می‌زنیم.", // nieuw, nalezen
+    's.handsigns.2': "صدای شما را نمی‌شنوم. می‌توانید نشان بدهید؟", // nieuw, nalezen
+    's.handsigns.3': "دست بالا یعنی ایست. شست بالا یعنی: همه چیز خوب است.", // nieuw, nalezen
+    'd.handsigns.q': "اینجا از کدام اشاره‌ها استفاده می‌کنید؟", // nieuw, nalezen
+    'd.handsigns.a': "دست بالا یعنی ایست. باقی را کمی بعد به شما نشان می‌دهم.", // nieuw, nalezen
     'l.calm': "آرام ماندن", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "فکر کردن (دربارهٔ چیزی)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "نفس کشیدن", // nieuw, nalezen // nagelezen AI 28 nov
@@ -350,6 +374,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "فوراً گپ زدن را شروع کنید، تا فراموش نکنید.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "به همه چیز سر تکان بدهید و هیچ نپرسید.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "وقتی گپ او تمام شد، شما تمام کار را می‌دانید. دوباره گفتن نشان می‌دهد که گوش داده‌اید، و او هنوز می‌تواند شما را اصلاح کند.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.bodylang': "بدن شما هم گپ می‌زند", // nieuw, nalezen
+    'c.bodylang.b': "اینجا یک دست دادن کوتاه و یک لبخند، سلام عادی است. سوی کسی که با شما گپ می‌زند ببینید: این نشان می‌دهد که گوش می‌دهید. سر تکان دادن یعنی «می‌شنوم». معنی آن «فهمیدم» نیست. مطمئن نیستید؟ بگویید. دست به سینه بودن یا روی جدی اکثراً به این معنی نیست که کسی قهر است. شاید سردش است، مانده است یا فکر می‌کند. مطمئن نیستید؟ بپرسید: «Is er iets?». وقتی گپ می‌زنید، مردم اکثراً تقریباً به اندازهٔ یک بازو از هم دور می‌ایستند.", // nieuw, nalezen
+    'c.bodylang.p': "سر تکان می‌دهم، اما هنوز نفهمیده‌ام.", // nieuw, nalezen
+    'c.bodylang.s': "یک همکار دست به سینه ایستاده و لبخند نمی‌زند. آیا بالای شما قهر است؟ چه می‌کنید؟", // nieuw, nalezen
+    'c.bodylang.o1': "بپرسید: «Is er iets?»", // nieuw, nalezen
+    'c.bodylang.o2': "تمام روز از او دور بمانید.", // nieuw, nalezen
+    'c.bodylang.o3': "شما هم با قهر سوی او ببینید.", // nieuw, nalezen
+    'c.bodylang.w': "دست به سینه بودن و روی جدی اکثراً معنی خاصی ندارد. شاید سردش است یا فکر می‌کند. وقتی بپرسید، می‌فهمید.", // nieuw, nalezen
+    'c.handsigns': "گپ زدن با دست‌ها", // nieuw, nalezen
+    'c.handsigns.b': "جایی که سر و صدا زیاد است، یا وقتی محافظ گوش می‌پوشید، مردم با دست‌های خود گپ می‌زنند. دست باز رو به بالا یعنی ایست. دستی که سوی شما تکان می‌خورد یعنی بیایید. دست هموار که آهسته پایین می‌رود یعنی آهسته‌تر. شست بالا یعنی خوب است، همه چیز درست است. دست پشت گوش یعنی: صدای شما را نمی‌شنوم. در بعضی کشورها شست بالا بی‌ادبی است. اینجا یعنی: خوب. هر جای کار می‌تواند اشاره‌های خود را داشته باشد، مثلاً برای کرین. بپرسید که اینجا کدام اشاره‌ها استفاده می‌شود. مطمئن نیستید که یک اشاره چه معنی دارد؟ ایستاد شوید و بپرسید.", // nieuw, nalezen
+    'c.handsigns.p': "کدام اشارهٔ دست یعنی ایست؟", // nieuw, nalezen
+    'c.handsigns.s': "یک دریور فورک‌لیفت دست باز خود را سوی شما بالا می‌گیرد. چه می‌کنید؟", // nieuw, nalezen
+    'c.handsigns.o1': "ایستاد شوید و صبر کنید.", // nieuw, nalezen
+    'c.handsigns.o2': "شما هم دست تکان بدهید و به راه خود ادامه بدهید.", // nieuw, nalezen
+    'c.handsigns.o3': "زود از پهلویش بگذرید، از سر راه دور شوید.", // nieuw, nalezen
+    'c.handsigns.w': "دست باز رو به بالا یعنی ایست. شاید دریور چیزی را می‌بیند که شما نمی‌بینید. صبر کنید تا نشان بدهد که می‌توانید بروید.", // nieuw, nalezen
     'c.calm': "آرام بمانید، حتی وقتی سخت است", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "همه گاهی قهر می‌شوند، در کار هم. کسی بالای شما قهر است؟ اول گوش بدهید، و آرام بمانید. لازم نیست فوراً جواب بدهید: «Mag ik even nadenken?». خود تان قهر می‌شوید؟ آهسته نفس بکشید، و بگویید: «Kunnen we straks praten?». بعد وقتی هر دو آرام شدید گپ بزنید. کار خیلی زیاد است؟ بپرسید که اول چه کاری باید انجام شود. چیغ زدن، تهدید یا تیله کردن در کار هیچ وقت قابل قبول نیست. بگویید بس است، و به سرپرست خود خبر بدهید (بیشتر در درس‌های «احترام به همه» و «از حد گذشتن»).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "فکر می‌کنم غلط‌فهمی شده.", // nieuw, nalezen // nagelezen AI 22 nov

@@ -150,6 +150,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 november 2026).
     'd.explain.a.why': "На въпроса какво не е наред: този отговор казва какво и от какво има нужда.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Не е ясно дали е шега: по-добре питаш, отколкото да гадаеш.", // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "На въпроса дали се ядосваш: не, и какво значи сериозното лице.", // nieuw, nalezen
+    'd.handsigns.a.why': "На въпроса кои жестове: сега най-важният, останалите после.", // nieuw, nalezen
     'd.calm.a.why': "На въпроса защо не е готово: спокойна причина и кое е първо.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Някой моли за минутка: едно „да“ и въпрос, за да може да разкаже.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Връщаш пропуснато обаждане: поздрав и защо се обаждаш.", // nieuw, nalezen // nagelezen AI 22 nov

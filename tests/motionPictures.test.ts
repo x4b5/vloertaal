@@ -124,6 +124,8 @@ const MOTION_ROUND4 = [
   'w.afwegen', 'w.glazuur', 'w.gloeiend', 'w.meelopen', 'w.mengvat', 'w.opwarmen', 'w.orderpicker', 'w.pers', 'w.reachtruck', 'w.scannen', 'w.tunneloven',
   // Four new lessons (27 November 2026).
   'w.aankruisen', 'w.beluisteren', 'w.invullen', 'w.piep', 'w.voorbereiden', 'w.vulling',
+  // "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026): the hand waves, the arrow goes up or down.
+  'w.zwaaien', 'w.omhoog', 'w.omlaag',
 ];
 const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */

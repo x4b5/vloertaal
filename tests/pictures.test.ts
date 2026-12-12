@@ -172,7 +172,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // (dus, want, omdat, niet, geen) and rights stay without.
     for (const id of ['w.ik', 'w.moeten', 'w.klopt', 'w.nu', 'w.genoeg']) expect(abstract).toContain(id);
     for (const id of ['w.niet', 'w.geen', 'w.want', 'w.recht']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe(false);
-    expect(abstract.length).toBe(439);
+    // 441 with "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026): de lichaamstaal and het gebaar.
+    expect(abstract.length).toBe(441);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -201,8 +202,9 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // Abstract words in five families (the owner, 9 December 2026): 31 more memory pictures (360, 65).
     // Memory pictures for abstract words with one plain scene (the owner, 12 December 2026, "maak zelf
     // de afweging"): 24 more (src/pictures/groupHookA-D.tsx), so 336 without and 89 with.
+    // "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026): de lichaamstaal and het gebaar (338).
     for (const id of ['w.zorgenmaken', 'w.ineens', 'w.twijfelen', 'w.vriendelijk', 'w.geduld', 'w.druk', 'w.proberen', 'w.oplossing', 'w.kritiek', 'w.verbeterpunt', 'w.agenda', 'w.beurt', 'w.nadoen', 'w.onveilig', 'w.veilig', 'w.ietsmis', 'w.onbekend', 'w.wegblijven', 'w.keuze', 'w.wijziging', 'w.beschikbaar', 'w.aanvragen', 'w.tijdelijk', 'w.vrij']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe('hook');
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(336);
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(338);
     expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(89);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',

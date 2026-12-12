@@ -262,6 +262,30 @@ const t: CultureTranslation = {
     's.listen.3': "Przepraszam, dokończ, proszę.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Jutro zaczynasz już o czwartej.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "Naprawdę? Czy to był żart?", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.bodylang': "Mowa ciała", // nieuw, nalezen
+    'w.handgeven': "podać rękę", // nieuw, nalezen
+    'w.knikken': "kiwać głową", // nieuw, nalezen
+    'w.glimlachen': "uśmiechać się", // nieuw, nalezen
+    'w.armenoverelkaar': "skrzyżowane ręce (na piersi)", // nieuw, nalezen
+    'w.serieus': "poważny (poważna mina)", // nieuw, nalezen
+    'w.lichaamstaal': "mowa ciała", // nieuw, nalezen
+    's.bodylang.1': "Patrzę na ciebie, bo słucham.", // nieuw, nalezen
+    's.bodylang.2': { m: "Mam poważną minę, ale nie jestem zły.", f: "Mam poważną minę, ale nie jestem zła.", x: "Mam poważną minę, ale się nie złoszczę." }, // nieuw, nalezen
+    's.bodylang.3': "Podaję jej rękę i mówię, jak się nazywam.", // nieuw, nalezen
+    'd.bodylang.q': { m: "Jesteś zły?", f: "Jesteś zła?", x: "Złościsz się?" }, // nieuw, nalezen
+    'd.bodylang.a': "Nie, skąd. Po prostu się zastanawiam.", // nieuw, nalezen
+    'l.handsigns': "Gesty w pracy", // nieuw, nalezen
+    'w.gebaar': "gest, znak ręką", // nieuw, nalezen
+    'w.duimomhoog': "kciuk w górę (OK, wszystko dobrze)", // nieuw, nalezen
+    'w.zwaaien': "machać (ręką)", // nieuw, nalezen
+    'w.verstaan': "dosłyszeć (co ktoś mówi)", // nieuw, nalezen
+    'w.omhoog': "w górę", // nieuw, nalezen
+    'w.omlaag': "w dół", // nieuw, nalezen
+    's.handsigns.1': "Tu jest bardzo głośno. Rozmawiamy gestami.", // nieuw, nalezen
+    's.handsigns.2': "Nie słyszę cię. Możesz pokazać?", // nieuw, nalezen
+    's.handsigns.3': "Podniesiona ręka to stop. Kciuk w górę to: wszystko dobrze.", // nieuw, nalezen
+    'd.handsigns.q': "Jakich gestów tu używacie?", // nieuw, nalezen
+    'd.handsigns.a': "Podniesiona ręka to stop. Resztę zaraz ci pokażę.", // nieuw, nalezen
     'l.calm': "Zachowanie spokoju", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "zastanowić się, pomyśleć (o czymś)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "oddychać", // nieuw, nalezen // nagelezen AI 28 nov
@@ -314,6 +338,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "Od razu zaczynasz mówić, żeby nie zapomnieć.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "Kiwasz głową na wszystko i o nic nie pytasz.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "Kiedy ona skończy, znasz całe zadanie. Powtórzenie pokazuje, że słuchasz, a ona może cię jeszcze poprawić.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.bodylang': "Twoje ciało też mówi", // nieuw, nalezen
+    'c.bodylang.b': "Tutaj krótki uścisk dłoni i uśmiech to zwykłe powitanie. Patrz na osobę, która do ciebie mówi: to pokazuje, że słuchasz. Kiwnięcie głową znaczy „słyszę cię”. Nie znaczy „rozumiem”. Nie masz pewności? Powiedz to. Skrzyżowane ręce albo poważna mina zwykle nie znaczą, że ktoś jest zły. Może jest mu zimno, jest zmęczony albo się zastanawia. Nie masz pewności? Zapytaj: „Is er iets?” Kiedy ludzie rozmawiają, zwykle stoją mniej więcej na odległość ręki od siebie.", // nieuw, nalezen
+    'c.bodylang.p': "Kiwam głową, ale jeszcze tego nie rozumiem.", // nieuw, nalezen
+    'c.bodylang.s': "Kolega stoi ze skrzyżowanymi rękami i się nie uśmiecha. Jest na ciebie zły? Co robisz?", // nieuw, nalezen
+    'c.bodylang.o1': "Pytasz: „Is er iets?”", // nieuw, nalezen
+    'c.bodylang.o2': "Cały dzień trzymasz się od niego z daleka.", // nieuw, nalezen
+    'c.bodylang.o3': "Też patrzysz na niego ze złością.", // nieuw, nalezen
+    'c.bodylang.w': "Skrzyżowane ręce i poważna mina często nic nie znaczą. Może jest mu zimno albo się zastanawia. Kiedy zapytasz, będziesz wiedzieć.", // nieuw, nalezen
+    'c.handsigns': "Rozmowa rękami", // nieuw, nalezen
+    'c.handsigns.b': "Tam, gdzie jest głośno, albo kiedy nosisz ochronniki słuchu, ludzie rozmawiają rękami. Otwarta dłoń uniesiona w górę znaczy stop. Ręka, która macha w twoją stronę, znaczy: chodź. Płaska dłoń, która powoli opada, znaczy: wolniej. Kciuk w górę znaczy: OK, wszystko dobrze. Ręka za uchem znaczy: nie słyszę cię. W niektórych krajach kciuk w górę jest niegrzeczny. Tutaj znaczy: dobrze. Każdy zakład może mieć własne gesty, na przykład dla dźwigu. Zapytaj, jakie gesty obowiązują tutaj. Nie wiesz, co znaczy jakiś gest? Zatrzymaj się i zapytaj.", // nieuw, nalezen
+    'c.handsigns.p': "Który gest znaczy stop?", // nieuw, nalezen
+    'c.handsigns.s': "Operator wózka widłowego podnosi w twoją stronę otwartą dłoń. Co robisz?", // nieuw, nalezen
+    'c.handsigns.o1': "Zatrzymujesz się i czekasz.", // nieuw, nalezen
+    'c.handsigns.o2': "Machasz w odpowiedzi i idziesz dalej.", // nieuw, nalezen
+    'c.handsigns.o3': "Szybko przechodzisz obok, żeby nie przeszkadzać.", // nieuw, nalezen
+    'c.handsigns.w': "Otwarta dłoń w górę znaczy stop. Operator może widzieć coś, czego ty nie widzisz. Zaczekaj, aż pokaże, że możesz iść dalej.", // nieuw, nalezen
     'c.calm': "Zachowaj spokój, także kiedy jest trudno", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "Każdy czasem się złości, także w pracy. Ktoś jest na ciebie zły? Najpierw słuchaj i zachowaj spokój. Nie musisz od razu odpowiadać: „Mag ik even nadenken?” Ty też zaczynasz się złościć? Oddychaj powoli i powiedz: „Kunnen we straks praten?” Porozmawiajcie wtedy, kiedy obie strony się uspokoją. Bardzo dużo pracy? Zapytaj, co trzeba zrobić najpierw. Krzyk, groźby albo popychanie nigdy nie są w pracy w porządku. Powiedz stop i powiedz o tym przełożonemu (więcej w lekcjach „Szacunek dla wszystkich” i „Przekraczanie granic”).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "Myślę, że to nieporozumienie.", // nieuw, nalezen // nagelezen AI 22 nov

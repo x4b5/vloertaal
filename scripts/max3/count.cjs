@@ -587,7 +587,8 @@ function defineStates(LANG) {
   // "Goed communiceren" (u.communicate, seed 1, 5 November 2026): every screen of its five lessons
   // (abstract and drawn word cards, "what does it mean", the tip and its situation, the match,
   // listening, the Dutch word, building, the chat, typing) and of its mixed review.
-  for (const lesson of ['explain', 'listen', 'calm', 'talkintime', 'reachable']) {
+  // With "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026).
+  for (const lesson of ['explain', 'listen', 'bodylang', 'handsigns', 'calm', 'talkintime', 'reachable']) {
     for (let at = 0; at < 21; at++) add(`lesson:communicate-${lesson}-${at}`, shot(`lesson&lesson=l.${lesson}&at=${at}`));
   }
   for (let at = 0; at < 16; at++) add(`lesson:communicate-mix-${at}`, shot(`lesson&lesson=l.communicate.mix&at=${at}`));

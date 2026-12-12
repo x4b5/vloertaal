@@ -109,6 +109,8 @@ export const talkNl: Readonly<Record<string, string>> = {
   'd.newcolleague.a.why': '"Denk ik" is nog niet zeker: als je vraagt het te laten zien, check je of het goed gaat.',
   'd.explain.a.why': 'De vraag is wat er mis is: dit antwoord zegt wat, en wat er nodig is.',
   'd.listen.a.why': 'Niet zeker of het een grapje is: vragen is beter dan raden.',
+  'd.bodylang.a.why': 'Gevraagd of je boos bent: nee, en wat het serieuze gezicht betekent.',
+  'd.handsigns.a.why': 'Gevraagd welke gebaren: het belangrijkste nu, de rest later.',
   'd.calm.a.why': 'De vraag is waarom het nog niet klaar is: een rustige reden, en wat er eerst moet.',
   'd.talkintime.a.why': 'Iemand vraagt even tijd: ja, en een vraag zodat hij het kan vertellen.',
   'd.reachable.a.why': 'Je belt terug na een gemiste oproep: een groet, en waarom je belt.',

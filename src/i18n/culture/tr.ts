@@ -261,6 +261,30 @@ const t: CultureTranslation = {
     's.listen.3': "Pardon, sen sözünü bitir.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Yarın daha saat dörtte başlıyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "Gerçekten mi? Yoksa şaka mıydı?", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.bodylang': "Beden dili", // nieuw, nalezen
+    'w.handgeven': "el sıkışmak", // nieuw, nalezen
+    'w.knikken': "başını sallamak (onaylamak için)", // nieuw, nalezen
+    'w.glimlachen': "gülümsemek", // nieuw, nalezen
+    'w.armenoverelkaar': "kollar kavuşturulmuş", // nieuw, nalezen
+    'w.serieus': "ciddi (ciddi bir yüz)", // nieuw, nalezen
+    'w.lichaamstaal': "beden dili", // nieuw, nalezen
+    's.bodylang.1': "Sana bakıyorum, çünkü dinliyorum.", // nieuw, nalezen
+    's.bodylang.2': "Ciddi görünüyorum ama kızgın değilim.", // nieuw, nalezen
+    's.bodylang.3': "Onunla el sıkışıyorum ve adımı söylüyorum.", // nieuw, nalezen
+    'd.bodylang.q': "Kızgın mısın?", // nieuw, nalezen
+    'd.bodylang.a': "Yok, hiç değil. Sadece biraz düşünüyorum.", // nieuw, nalezen
+    'l.handsigns': "İş yerinde el işaretleri", // nieuw, nalezen
+    'w.gebaar': "el işareti, jest", // nieuw, nalezen
+    'w.duimomhoog': "başparmak yukarı (tamam, her şey yolunda)", // nieuw, nalezen
+    'w.zwaaien': "el sallamak", // nieuw, nalezen
+    'w.verstaan': "duymak (birinin ne dediğini)", // nieuw, nalezen
+    'w.omhoog': "yukarı", // nieuw, nalezen
+    'w.omlaag': "aşağı", // nieuw, nalezen
+    's.handsigns.1': "Burası çok gürültülü. El işaretleriyle konuşuyoruz.", // nieuw, nalezen
+    's.handsigns.2': "Seni duyamıyorum. Gösterebilir misin?", // nieuw, nalezen
+    's.handsigns.3': "Kaldırılmış el: dur. Başparmak yukarı: her şey yolunda.", // nieuw, nalezen
+    'd.handsigns.q': "Burada hangi el işaretlerini kullanıyorsunuz?", // nieuw, nalezen
+    'd.handsigns.a': "Kaldırılmış el: dur. Gerisini birazdan göstereceğim.", // nieuw, nalezen
     'l.calm': "Sakin kalmak", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "düşünmek (bir şey hakkında)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "nefes almak", // nieuw, nalezen // nagelezen AI 28 nov
@@ -313,6 +337,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "Unutmamak için hemen konuşmaya başlarsın.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "Her şeye başını sallarsın ve hiçbir şey sormazsın.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "Sözünü bitirdiğinde işin tamamını bilirsin. Tekrar söylemek dinlediğini gösterir, o da seni hâlâ düzeltebilir.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.bodylang': "Bedenin de konuşur", // nieuw, nalezen
+    'c.bodylang.b': "Burada kısa bir el sıkışma ve bir gülümseme normal bir selamlaşmadır. Seninle konuşan kişiye bak: bu, dinlediğini gösterir. Başını sallamak “seni duyuyorum” demektir. Bu, “anladım” demek değildir. Emin değil misin? Söyle. Kavuşturulmuş kollar veya ciddi bir yüz genelde birinin kızgın olduğu anlamına gelmez. Belki üşüyordur, yorgundur ya da düşünüyordur. Emin değil misin? Sor: “Is er iets?” Konuşurken insanlar genelde aralarında yaklaşık bir kol boyu mesafe bırakır.", // nieuw, nalezen
+    'c.bodylang.p': "Başımı sallıyorum ama henüz anlamadım.", // nieuw, nalezen
+    'c.bodylang.s': "Bir iş arkadaşın kollarını kavuşturmuş duruyor ve gülümsemiyor. Sana mı kızgın? Ne yaparsın?", // nieuw, nalezen
+    'c.bodylang.o1': "Sorarsın: “Is er iets?”", // nieuw, nalezen
+    'c.bodylang.o2': "Bütün gün ondan uzak durursun.", // nieuw, nalezen
+    'c.bodylang.o3': "Sen de ona kızgın kızgın bakarsın.", // nieuw, nalezen
+    'c.bodylang.w': "Kavuşturulmuş kollar ve ciddi bir yüz çoğu zaman hiçbir şey ifade etmez. Belki üşüyordur ya da düşünüyordur. Sorarsan öğrenirsin.", // nieuw, nalezen
+    'c.handsigns': "Ellerinle konuşmak", // nieuw, nalezen
+    'c.handsigns.b': "Gürültülü yerlerde ya da kulak koruyucu taktığında insanlar elleriyle konuşur. Yukarı kaldırılmış açık bir el dur demektir. Sana doğru sallanan bir el gel demektir. Yavaşça aşağı inen düz bir el daha yavaş demektir. Yukarı kalkmış başparmak tamam, her şey yolunda demektir. Kulağın arkasında tutulan bir el şu demektir: seni duyamıyorum. Bazı ülkelerde yukarı kalkmış başparmak kaba bir harekettir. Burada anlamı: iyi. Her iş yerinin kendi işaretleri olabilir, örneğin vinç için. Burada hangi işaretlerin kullanıldığını sor. Bir işaretin ne anlama geldiğinden emin değil misin? Dur ve sor.", // nieuw, nalezen
+    'c.handsigns.p': "Hangi el işareti dur demek?", // nieuw, nalezen
+    'c.handsigns.s': "Bir forklift şoförü açık elini sana doğru kaldırıyor. Ne yaparsın?", // nieuw, nalezen
+    'c.handsigns.o1': "Durur ve beklersin.", // nieuw, nalezen
+    'c.handsigns.o2': "Sen de el sallar ve yürümeye devam edersin.", // nieuw, nalezen
+    'c.handsigns.o3': "Hızlıca yanından geçip yoldan çekilirsin.", // nieuw, nalezen
+    'c.handsigns.w': "Yukarı kaldırılmış açık el dur demektir. Şoför senin görmediğin bir şeyi görüyor olabilir. Gidebileceğini gösterene kadar bekle.", // nieuw, nalezen
     'c.calm': "Zor olsa da sakin kal", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "Herkes bazen sinirlenir, işte de. Biri sana mı kızgın? Önce dinle ve sakin kal. Hemen cevap vermek zorunda değilsin: “Mag ik even nadenken?” Sen de mi sinirleniyorsun? Yavaşça nefes al ve şöyle de: “Kunnen we straks praten?” Sonra ikiniz de sakin olduğunuzda konuşun. Çok mu yoğun? Önce neyin yapılması gerektiğini sor. Bağırmak, tehdit etmek veya itmek işte asla kabul edilmez. Dur de ve amirine söyle (daha fazlası “Herkese saygı” ve “Sınırı aşmak” derslerinde).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "Bence bu bir yanlış anlaşılma.", // nieuw, nalezen // nagelezen AI 22 nov
