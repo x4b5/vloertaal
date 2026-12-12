@@ -145,6 +145,8 @@ const t: CultureTranslation = {
     'c.feelwell.a.why': "Waxaa lagu weydiiyay sidaad tahay: “aan sidaas u fiicnayn” daacad ah waa caadi.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.explain.a.why': "Waxaa la weydiiyay waxa qaldan: jawaabtani waxay sheegaysaa waxa, iyo waxa loo baahan yahay.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Ma hubtid inay kaftan tahay: inaad weydiiso ayaa ka wanaagsan inaad qiyaasto.", // nieuw, nalezen // nagelezen AI 22 nov
+    'd.bodylang.a.why': "Lagu weydiiyay inaad xanaaqsan tahay: maya, iyo waxa wejiga dhabta ahi macnihiisu yahay.", // nieuw, nalezen
+    'd.handsigns.a.why': "Lagu weydiiyay calaamadaha: kan ugu muhiimsan hadda, inta kale goor dambe.", // nieuw, nalezen
     'd.calm.a.why': "Waxaa la weydiiyay sababta aan loo dhammayn: sabab deggan, iyo waxa ka horreeya.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Qof ayaa in yar waqti codsaday: haa, iyo su'aal si uu u sheego.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Dib u wacid kadib wac aad seegtay: salaan, iyo sababta aad u wacayso.", // nieuw, nalezen // nagelezen AI 22 nov
