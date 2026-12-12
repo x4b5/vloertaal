@@ -291,9 +291,9 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: 
       </div>
       {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). */}
       {!dutchUi(lang) && <SayAloudLine {...say} lang={lang} />}
-      {/* "Neem jezelf op" (the owner, 9 December 2026): say it, and hear yourself. Its place is kept
-          until the line shows. Not without sound (nothing to hear back). */}
-      {!dutchUi(lang) && mode === 'aloud' && <RecordYourself lang={lang} hidden={say.shown !== 'aloud'} />}
+      {/* No "Neem jezelf op" on a word card since 12 December 2026 (the owner: the screen got too
+          busy, and the word said once more after the bar, "Klopte het?", lets the learner compare
+          without a recording). It stays on a tip's "Zeg het zo": a whole sentence. */}
     </div>
   );
 }

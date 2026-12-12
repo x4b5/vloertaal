@@ -2,7 +2,8 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { RecordYourself } from '../src/components/RecordYourself';
-import { IntroCard } from '../src/components/Exercises';
+import { IntroCard, TipCard } from '../src/components/Exercises';
+import { cultureTips } from '../src/content/culture';
 import { findLesson } from '../src/content/curriculum';
 import { getHelpLanguage } from '../src/i18n/all';
 import { finishFirstTimes, RECORD_YOURSELF_TIMES, timesShown } from '../src/lib/firstTimes';
@@ -56,11 +57,20 @@ describe('Neem jezelf op', () => {
     expect(render(true)).toContain('aria-hidden="true"');
   });
 
-  it('is under a word card with sound, not without sound', () => {
+  it('is on a tip\'s "Zeg het zo" (a sentence) with sound, not without sound', () => {
+    recorder();
+    const tip = cultureTips.find((t) => t.id === 'c.gear')!;
+    const say = (soundOff: boolean) => renderToStaticMarkup(createElement(TipCard as never, { ex: { kind: 'tip', tip, part: 'say' }, lang: pl, onAnswer: () => {}, soundOff } as never));
+    expect(say(false)).toContain('record-self');
+    expect(say(true)).not.toContain('record-self');
+  });
+
+  it('is not under a word card (12 December 2026: too busy; "Klopte het?" lets the learner compare)', () => {
     recorder();
     const word = findLesson('l.gear')!.lesson.words[0];
     const card = (soundOff: boolean) => renderToStaticMarkup(createElement(IntroCard as never, { ex: { kind: 'intro', word }, lang: pl, onAnswer: () => {}, soundOff } as never));
-    expect(card(false)).toContain('record-self');
+    expect(card(false)).toContain('say-aloud');
+    expect(card(false)).not.toContain('record-self');
     expect(card(true)).not.toContain('record-self');
   });
 });
