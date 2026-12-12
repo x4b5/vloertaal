@@ -23,7 +23,7 @@ const t: CultureTranslation = {
     'c.je.w': '“Zeg maar jij” es algo amable: quiere menos distancia. En muchos trabajos en los Países Bajos es normal decir “jij” al encargado.',
     'c.names': 'El nombre de pila y un apretón de manos',
     'c.names.b': 'El primer día, da un apretón de manos corto, mira a la persona y di tu nombre. Los compañeros y los jefes normalmente se llaman por el nombre de pila.',
-    'c.names.p': 'Hola, soy Ali. Soy nuevo aquí.',
+    'c.names.p': 'Hola, soy Henk. Soy nuevo aquí.',
     'c.names.s': 'Un compañero se acerca a ti: “Hoi, ik ben Mark”. ¿Qué haces?', // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.names.o1': 'Le das la mano y dices tu nombre.',
     'c.names.o2': 'Asientes, sonríes y esperas a que te pregunten.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -31,7 +31,7 @@ const t: CultureTranslation = {
     'c.names.w': 'Presentarte en pocas palabras con tu nombre es el comienzo normal. Así los compañeros te recuerdan y te invitan a ir con ellos.',
     'c.arrive': 'Tu primer día: adónde ir',
     'c.arrive.b': 'El primer día, ve primero a la recepción o a la entrada principal. Di tu nombre, tu agencia si tienes una, y a quién tienes que ver. Muchas empresas te dan un buddy: a esa persona le puedes preguntar todo.',
-    'c.arrive.p': 'Buenos días, soy Ali. Empiezo hoy. ¿Con quién tengo que hablar?',
+    'c.arrive.p': 'Buenos días, soy Henk. Empiezo hoy. ¿Con quién tengo que hablar?',
     'c.arrive.s': 'Son las 6:45 de tu primer día. La puerta está cerrada. Hay un portero automático. ¿Qué haces?',
     'c.arrive.o1': 'Llamas, dices tu nombre y que empiezas hoy.',
     'c.arrive.o2': 'Esperas en la puerta hasta que sale alguien.',

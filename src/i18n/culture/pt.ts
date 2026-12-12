@@ -23,7 +23,7 @@ const t: CultureTranslation = {
     'c.je.w': '"Zeg maar jij" é simpático: ela quer menos distância. Em muitos locais de trabalho nos Países Baixos é normal dizer "jij" ao chefe.',
     'c.names': 'Nomes próprios e um aperto de mão',
     'c.names.b': 'No primeiro dia, dá um aperto de mão curto, olha para a pessoa e diz o teu primeiro nome. Os colegas e os chefes costumam tratar-se pelo primeiro nome.',
-    'c.names.p': { m: 'Olá, sou Ali. Sou novo aqui.', f: 'Olá, sou Ali. Sou nova aqui.', x: 'Olá, sou Ali. Comecei há pouco tempo aqui.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.names.p': 'Olá, sou Henk. Sou novo aqui.', // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.names.s': 'Um colega vem ter contigo: "Hoi, ik ben Mark." O que fazes?',
     'c.names.o1': 'Dás-lhe a mão e dizes o teu nome.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.names.o2': 'Acenas com a cabeça, sorris e esperas que te façam perguntas.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -31,7 +31,7 @@ const t: CultureTranslation = {
     'c.names.w': 'Apresentares-te com o primeiro nome é o começo normal. Ajuda os colegas a lembrarem-se de ti e a convidarem-te.',
     'c.arrive': 'O teu primeiro dia: aonde ir',
     'c.arrive.b': 'No primeiro dia, vai primeiro à receção ou à entrada principal. Diz o teu nome, a tua agência (se trabalhares através de uma) e com quem tens de falar. Muitas empresas dão-te um buddy: podes perguntar-lhe tudo.',
-    'c.arrive.p': 'Bom dia, sou o Ali. Começo hoje. Com quem tenho de falar?',
+    'c.arrive.p': 'Bom dia, sou o Henk. Começo hoje. Com quem tenho de falar?',
     'c.arrive.s': 'São 6:45 do teu primeiro dia. O portão está fechado. Há um intercomunicador. O que fazes?',
     'c.arrive.o1': 'Tocas, dizes o teu nome e que começas hoje.',
     'c.arrive.o2': 'Esperas no portão até alguém sair.',

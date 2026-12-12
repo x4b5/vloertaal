@@ -752,7 +752,7 @@ const t: CultureTranslation = {
     'c.gethelp.w': 'Hilfe gibt es für alle, die in den Niederlanden arbeiten. Eine Meldung geht auch ohne Namen.',
     'c.callin': 'Deinen Vorgesetzten anrufen',
     'c.callin.b': 'Wenn du deinen Vorgesetzten anrufst, sag deinen Namen, den Grund und wann du wahrscheinlich wiederkommst. Krank? Du musst nur sagen, dass du krank bist, nicht welche Krankheit du hast. Ruf an: Schick nicht nur eine Nachricht, außer deine Firma sagt, dass eine Nachricht reicht. Keine Antwort? Sprich auf die Mailbox und versuch es noch einmal. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.',
-    'c.callin.p': 'Hallo, hier ist Ali. Ich kann heute nicht kommen.',
+    'c.callin.p': 'Hallo, hier ist Henk. Ich kann heute nicht kommen.',
     'c.callin.s': 'Dein Kind ist krank, und du kannst nicht zur Arbeit kommen. Deine Firma will, dass du anrufst. Was machst du?',
     'c.callin.o1': 'Ruf vor deiner Schicht deinen Vorgesetzten an.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.callin.o2': 'Schick zu Beginn deiner Schicht eine kurze Nachricht.',

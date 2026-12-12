@@ -23,7 +23,7 @@ const t: CultureTranslation = {
     'c.je.w': '“Zeg maar jij”, c’est gentil : elle veut moins de distance. Dans beaucoup d’entreprises néerlandaises, c’est normal de dire “jij” à un responsable.',
     'c.names': 'Le prénom et une poignée de main',
     'c.names.b': 'Le premier jour, serre la main rapidement, regarde la personne et dis ton prénom. Les collègues et les responsables utilisent en général les prénoms.',
-    'c.names.p': { m: 'Salut, je suis Ali. Je suis nouveau ici.', f: 'Salut, je suis Ali. Je suis nouvelle ici.', x: 'Salut, je suis Ali. Je viens d’arriver ici.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.names.p': 'Salut, je suis Henk. Je suis nouveau ici.', // nieuw, nalezen (AI-correctie 28 nov 2026)
     'c.names.s': 'Un collègue vient vers toi : “Hoi, ik ben Mark.” Que fais-tu ?',
     'c.names.o1': 'Serre-lui la main et dis ton nom.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.names.o2': 'Fais oui de la tête, souris et attends les questions.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -31,7 +31,7 @@ const t: CultureTranslation = {
     'c.names.w': 'Se présenter rapidement avec son prénom, c’est le début normal. Ça aide les collègues à se souvenir de toi et à t’inviter.',
     'c.arrive': 'Ton premier jour : où aller',
     'c.arrive.b': 'Le premier jour, va d’abord à l’accueil ou à l’entrée principale. Dis ton nom, ton agence si tu en as une, et qui tu dois voir. Beaucoup d’entreprises te donnent un parrain ou une marraine : tu peux tout lui demander.',
-    'c.arrive.p': 'Bonjour, je suis Ali. Je commence aujourd’hui. Je dois aller voir qui ?',
+    'c.arrive.p': 'Bonjour, je suis Henk. Je commence aujourd’hui. Je dois aller voir qui ?',
     'c.arrive.s': 'Il est 6 h 45, c’est ton premier jour. Le portail est fermé. Il y a un interphone. Que fais-tu ?',
     'c.arrive.o1': 'Sonne, dis ton nom et que tu commences aujourd’hui.',
     'c.arrive.o2': 'Attends au portail que quelqu’un sorte.',

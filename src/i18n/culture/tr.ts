@@ -23,7 +23,7 @@ const t: CultureTranslation = {
     'c.je.w': '“Zeg maar jij” samimi bir sözdür: aradaki mesafeyi azaltmak istiyor. Birçok Hollanda iş yerinde amire “jij” demek normaldir.',
     'c.names': 'İsimler ve tokalaşma',
     'c.names.b': 'İlk gününde kısaca tokalaş, kişinin yüzüne bak ve adını söyle. İş arkadaşları ve yöneticiler genelde birbirine adıyla hitap eder.',
-    'c.names.p': 'Merhaba, ben Ali. Burada yeniyim.',
+    'c.names.p': 'Merhaba, ben Henk. Burada yeniyim.',
     'c.names.s': 'Bir iş arkadaşın yanına geliyor: “Hoi, ik ben Mark.” Ne yaparsın?',
     'c.names.o1': 'Tokalaşır ve adını söylersin.',
     'c.names.o2': 'Başını sallar, gülümser ve soru sorulmasını beklersin.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -31,7 +31,7 @@ const t: CultureTranslation = {
     'c.names.w': 'Adınla kısaca tanışmak normal bir başlangıçtır. Böylece iş arkadaşların seni daha kolay hatırlar ve seni de aralarına katar.',
     'c.arrive': 'İlk günün: nereye gitmeli',
     'c.arrive.b': 'İlk gününde önce resepsiyona ya da ana girişe git. Adını, varsa iş ajansının adını ve kiminle görüşmen gerektiğini söyle. Birçok şirket sana bir rehber iş arkadaşı (buddy) verir: ona her şeyi sorabilirsin.',
-    'c.arrive.p': 'Günaydın, ben Ali. Bugün başlıyorum. Kime gitmem gerekiyor?',
+    'c.arrive.p': 'Günaydın, ben Henk. Bugün başlıyorum. Kime gitmem gerekiyor?',
     'c.arrive.s': 'İlk günün, saat 6:45. Kapı kapalı. Bir diyafon var. Ne yaparsın?',
     'c.arrive.o1': 'Zile basar, adını ve bugün başladığını söylersin.',
     'c.arrive.o2': 'Biri çıkana kadar kapıda beklersin.',

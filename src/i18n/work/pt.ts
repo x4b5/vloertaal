@@ -752,7 +752,7 @@ const t: CultureTranslation = {
     'c.gethelp.w': 'Há ajuda para todas as pessoas que trabalham nos Países Baixos. Uma denúncia também pode ser feita sem nomes.',
     'c.callin': 'Ligar ao teu chefe',
     'c.callin.b': 'Quando ligas ao teu chefe, diz o teu nome, a razão e quando achas que voltas. Doente? Só tens de dizer que estás doente, não que doença tens. Liga: não mandes só uma mensagem, a não ser que a tua empresa diga que uma mensagem chega. Ninguém atende? Deixa uma mensagem de voz e tenta outra vez. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.',
-    'c.callin.p': 'Olá, fala o Ali. Hoje não posso ir.',
+    'c.callin.p': 'Olá, fala o Henk. Hoje não posso ir.',
     'c.callin.s': 'O teu filho está doente e não podes ir trabalhar. A tua empresa quer que ligues. O que fazes?',
     'c.callin.o1': 'Ligas ao teu chefe antes do turno.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.callin.o2': 'Mandas uma mensagem curta quando o turno começa.',

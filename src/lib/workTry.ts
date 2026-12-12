@@ -68,9 +68,9 @@ export const hasName = (nl: string): boolean => PERSON.test(nl) || INTRODUCED.te
  * c.details (Ali's name spelled out).
  */
 const UNNAMED: Record<string, string> = {
-  'c.names': 's.people.3', // "Ik ben een nieuwe collega." for "Hoi, ik ben Ali. Ik ben nieuw hier."
-  'c.arrive': 'c.arrive.a', // "Ik ben nieuw. Ik begin vandaag." for "Goedemorgen, ik ben Ali. Ik begin vandaag. …"
-  'c.callin': 's.callin.2', // "Ik denk dat ik overmorgen weer kom." for "Hallo, met Ali. Ik kan vandaag niet komen."
+  'c.names': 's.people.3', // "Ik ben een nieuwe collega." for "Hoi, ik ben Henk. Ik ben nieuw hier."
+  'c.arrive': 'c.arrive.a', // "Ik ben nieuw. Ik begin vandaag." for "Goedemorgen, ik ben Henk. Ik begin vandaag. …"
+  'c.callin': 's.callin.2', // "Ik denk dat ik overmorgen weer kom." for "Hallo, met Henk. Ik kan vandaag niet komen."
 };
 
 /** The tip's line to say: its phrase, or (with a name in it) the line of UNNAMED, as the lesson plays it. */
