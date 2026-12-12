@@ -16,6 +16,7 @@ import { SETTINGS_PARENT, type SettingsPage } from '../lib/settingsMenu';
 import { Admin } from '../components/Admin';
 import { Gate } from '../components/Gate';
 import { ReadEasyScreen } from '../components/ReadEasy';
+import { ReasonCard } from '../components/ReasonCard';
 import { OnePhoneScreen } from '../components/OnePhone';
 import { CountryScreen } from '../components/Country';
 import { SectorScreen } from '../components/Sector';
@@ -273,6 +274,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // &guess=pl&list=1 is the list opened from "Other language" (with Back). &nl=1 is a phone
   // set to Dutch (the list at once, the Werkregels card at the bottom); &top=1 is the link ?taal=nl
   // (that card on top). Without them never, whatever the browser's language.
+  if (shot === 'reason') return <ReasonCard lang={getHelpLanguage((lang ?? 'en') as LangCode, gender)} onDone={() => {}} />;
   if (shot === 'onboarding' || shot === 'language') {
     return <Onboarding onDone={() => {}} guess={(q.get('guess') as LangCode | null) ?? null} dutch={q.get('nl') === '1'} rulesTop={q.get('top') === '1'} startWithList={q.get('list') === '1'} />;
   }

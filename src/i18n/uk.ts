@@ -260,7 +260,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Хвилюєшся? Це нормально. Все одно скажи.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Не треба казати ідеально. Просто спробуй.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "Чому ти вчиш нідерландську?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Обери одне або два.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Обери те, що тобі підходить.", // nieuw, nalezen
+    reasonOwnLabel: "Або напиши свою причину:", // nieuw, nalezen
     reasonDone: "Готово", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Добре виконувати роботу", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Мої діти", // nieuw, nalezen // nagelezen AI 28 nov

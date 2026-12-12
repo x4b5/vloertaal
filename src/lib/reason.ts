@@ -19,8 +19,17 @@ export const REASONS = [
 
 export type ReasonId = (typeof REASONS)[number]['id'];
 
-/** One or two: enough to be one's own, few enough to remember. */
-export const MAX_REASONS = 2;
+/** All of them may be chosen (the owner, 12 December 2026; one or two before). */
+export const MAX_REASONS = 6;
+/** A reason of one's own: one short line. */
+export const OWN_MAX = 120;
+
+/** A reason of one's own that can be read: a string, trimmed, at most OWN_MAX; "" is none. */
+export function readReasonOwn(v: unknown): string | undefined {
+  if (typeof v !== 'string') return undefined;
+  const own = v.trim().slice(0, OWN_MAX).trim();
+  return own || undefined;
+}
 /** Finished lessons before the card comes. */
 export const REASON_AFTER = 3;
 
@@ -40,9 +49,10 @@ export function reasonDue(p: ReasonState, lessonsDone: number): boolean {
   return !p.reasonAsked && lessonsDone >= REASON_AFTER;
 }
 
-/** The progress after the card: the chosen reasons (none = "Later"); it does not come back. */
-export function withReasons<P extends Pick<Progress, 'reasons' | 'reasonAsked'>>(p: P, ids: readonly ReasonId[]): P {
+/** The progress after the card: the chosen reasons and one's own (none = "Later"); it does not come back. */
+export function withReasons<P extends Pick<Progress, 'reasons' | 'reasonOwn' | 'reasonAsked'>>(p: P, ids: readonly ReasonId[], ownText?: string): P {
   const reasons = readReasons(ids);
-  const { reasons: _old, ...rest } = p;
-  return { ...rest, ...(reasons ? { reasons } : {}), reasonAsked: true } as P;
+  const own = readReasonOwn(ownText);
+  const { reasons: _old, reasonOwn: _oldOwn, ...rest } = p;
+  return { ...rest, ...(reasons ? { reasons } : {}), ...(own ? { reasonOwn: own } : {}), reasonAsked: true } as P;
 }

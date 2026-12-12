@@ -260,7 +260,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Heyecanlı mısın? Bu normal. Yine de söyle.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Mükemmel söylemek zorunda değilsin. Sadece dene.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "Neden Hollandaca öğreniyorsun?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "Bir veya iki tane seç.", // nieuw, nalezen // nagelezen AI 28 nov
+    reasonHint: "Sana uyanları seç.", // nieuw, nalezen
+    reasonOwnLabel: "Ya da kendi nedenini yaz:", // nieuw, nalezen
     reasonDone: "Tamam", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "İşimi iyi yapmak", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Çocuklarım", // nieuw, nalezen // nagelezen AI 28 nov

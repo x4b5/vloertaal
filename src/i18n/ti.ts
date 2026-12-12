@@ -261,7 +261,8 @@ const lang: HelpLanguageSource = {
     speakBrave2: "ትሻቐሉ ዶ? እዚ ንቡር እዩ። ግን በልዎ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
     speakBrave3: "ብፍጹም ክትብልዎ የብልኩምን። ፈትኑ ጥራይ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
     reasonTitle: "ስለምንታይ ኢኹም ሆላንድኛ ትመሃሩ?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "ሓደ ወይ ክልተ ምረጹ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonHint: "ዝሰማማዓኩም ምረጹ።", // nieuw, nalezen
+    reasonOwnLabel: "ወይ ናይ ገዛእ ርእስኹም ምኽንያት ጽሓፉ፡", // nieuw, nalezen
     reasonDone: "ተወዲኡ", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "ስራሐይ ብጽቡቕ ምስራሕ", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "ደቀይ", // nieuw, nalezen // nagelezen AI 28 nov
