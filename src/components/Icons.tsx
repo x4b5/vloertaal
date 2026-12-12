@@ -70,13 +70,21 @@ export const NoInternetIcon = (p: IconProps) => (
   </Svg>
 );
 
-/** Snail-pace speaker: a turtle shell, for "play slowly". */
+/**
+ * Snail-pace speaker: a turtle, for "play slowly". Drawn whole since 12 December 2026 (the owner:
+ * the shell alone did not read as a turtle): a domed shell with its plates and rim, a head with an
+ * eye on a raised neck, two feet and a tail.
+ */
 export const SlowIcon = (p: IconProps) => (
   <Svg {...p} viewBox="0 0 32 32">
-    <path d="M6 20c0-5.5 4.5-10 10-10s10 4.5 10 10z" fill="currentColor" />
-    <path d="M11 20l2.5-5h5l2.5 5M16 10v5" fill="none" stroke="var(--icon-cut, #fff)" strokeWidth="1.8" strokeLinejoin="round" opacity=".55" />
-    <circle cx="27.5" cy="17.5" r="2.5" fill="currentColor" />
-    <path d="M8 20v3M24 20v3" {...stroke} strokeWidth={2.6} />
+    <path d="M22 18.6c1.8-.3 3-1.6 3.6-3.4" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" />
+    <ellipse cx="27.3" cy="13.4" rx="3.4" ry="2.9" fill="currentColor" />
+    <circle cx="28.5" cy="12.6" r="1" fill="var(--icon-cut, #fff)" />
+    <path d="M4.4 19.4L1.2 21.4l3.8.1z" fill="currentColor" />
+    <path d="M6.6 20.6h3.8v3.4a1.4 1.4 0 0 1-1.4 1.4H8a1.4 1.4 0 0 1-1.4-1.4zM17.4 20.6h3.8v3.4a1.4 1.4 0 0 1-1.4 1.4h-1a1.4 1.4 0 0 1-1.4-1.4z" fill="currentColor" />
+    <path d="M4.4 19.6C4.4 12.4 8.7 7.6 14 7.6s9.6 4.8 9.6 12z" fill="currentColor" />
+    <rect x="3" y="19" width="22" height="2.6" rx="1.3" fill="currentColor" />
+    <path d="M11 14.6l1.6-2.9h2.8l1.6 2.9-1.6 2.9h-2.8zM11 14.6H5.6M17 14.6h5.4M12.6 11.7l-1.4-3M15.4 11.7l1.4-3M12.6 17.5l-.6 1.6M15.4 17.5l.6 1.6M4.6 19.1h18.8" fill="none" stroke="var(--icon-cut, #fff)" strokeWidth="1.1" strokeLinejoin="round" strokeLinecap="round" opacity=".7" />
   </Svg>
 );
 
