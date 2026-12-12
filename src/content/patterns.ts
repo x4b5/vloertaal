@@ -73,7 +73,7 @@ export interface PastLine {
 
 export const PAST_LINES: readonly PastLine[] = [
   { id: 's.handover.1', verb: ['ruim', 'op'], nl: 'Ik heb mijn plek opgeruimd.', en: 'I have tidied up my place.' },
-  { id: 's.handover.3', verb: ['meld', 'af'], nl: 'Ik heb me bij de leidinggevende afgemeld.', en: 'I have signed off with the supervisor.', alt: ['Ik heb me afgemeld bij de leidinggevende.'] },
+  { id: 's.handover.3', verb: ['meld', 'af'], nl: 'Ik heb me bij de baas afgemeld.', en: 'I have signed off with the supervisor.', alt: ['Ik heb me afgemeld bij de baas.'] },
   { id: 's.checklist.1', verb: ['vink', 'af'], nl: 'Ik heb alles op de checklist afgevinkt.', en: 'I have ticked off everything on the checklist.', alt: ['Ik heb alles afgevinkt op de checklist.'] },
   { id: 's.workorder.3', verb: ['leg', 'klaar'], nl: 'Ik heb het materiaal klaargelegd.', en: 'I have put the materials ready.' },
   { id: 's.parcel.1', verb: ['scan'], nl: 'Ik heb elk pakket gescand.', en: 'I have scanned every parcel.' },

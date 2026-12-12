@@ -237,3 +237,83 @@ de vier nieuwe zinnen geen opname hebben.
    wachtlijst in de twee tests halen.
 3. Per twijfelgeval beslissen. Elke zin die erbij komt, kost hetzelfde: 15 vertaalregels en 4
    opnames, en bij een bouwzin nieuwe tegels.
+
+## De rest van de route (12 december 2026, tweede ronde)
+
+De eigenaar besloot dat de vier zinnen doorgaan en dat de rest van de route ook wordt nagelopen.
+Alle 1.665 zinnen en gespreksregels na de eerste vijf onderwerpen zijn gelezen langs regel A; de
+woorden zijn doorzocht op regel C. Gewijzigd: **51 zinnen**, door de eigenaar per tien goedgekeurd.
+
+- 46 om regel A: de hele regel had geen onderwerp en geen werkwoord.
+- 5 om regel C: "leidinggevende" wordt "baas".
+- Niet gewijzigd: 55 regels met een los stukje en daarna een hele zin (wacht op het antwoord van
+  de docent over het vraag-opstapje), 16 met een kort antwoordwoord ("Bijna.", "Nog niet.") en 18
+  vaste formules (telefoon, waarschuwing, bord).
+
+| # | Onderwerp | Sleutel | Oud | Nieuw |
+|---|---|---|---|---|
+| 1 | In het magazijn | `c.things.a` | Op de pallet. | De doos moet op de pallet. |
+| 2 | In het magazijn | `c.directions.q` | Links of rechts? | Is het links of rechts? |
+| 3 | In het magazijn | `c.directions.a` | Rechts, bij de stelling. | Het is rechts, bij de stelling. |
+| 4 | In het magazijn | `c.picking.a` | Gang drie, vak twaalf. | Het is gang drie, vak twaalf. |
+| 5 | Tijd en rooster | `c.shift.a` | Morgen om zeven uur. | Mijn dienst begint morgen om zeven uur. |
+| 6 | Tijd en rooster | `c.breaks.a` | Om twaalf uur, een half uur. | Mijn lunchpauze is om twaalf uur. Ik heb een half uur. |
+| 7 | Klanken | `c.vowels.a` | Vis met peen en aardappels. | We eten vis met peen en aardappels. |
+| 8 | Samenwerken | `d.task.a` | Bijna. Nog vijf minuten. | Bijna. Ik heb nog vijf minuten nodig. |
+| 9 | Goed communiceren | `s.listen.1` | Dus eerst de dozen tellen, en dan inpakken? | Dus ik moet eerst de dozen tellen en dan inpakken? |
+| 10 | Solliciteren | `c.cv.a` | Ja, mijn vorige baas. | Ja, mijn vorige baas is mijn referentie. |
+| 11 | Werk en contract | `c.agency.a` | Ja, gisteren in de app. | Ja, ik heb ze gisteren doorgegeven in de app. |
+| 12 | Huisregels | `c.phone.q` | Geen telefoon bij de machine, oké? | Gebruik geen telefoon bij de machine, oké? |
+| 13 | Verlof | `c.leave.a` | In juli, drie weken. | Ik wil in juli drie weken op vakantie. |
+| 14 | Naar je werk | `c.bike.a` | Met de fiets, twintig minuten. | Ik kom met de fiets. Ik fiets twintig minuten. |
+| 15 | Op de bouw | `c.tools.a` | In de bus, achterin. | De boor ligt in de bus, achterin. |
+| 16 | Op de bouw | `c.site.a` | Ja, maar eerst mijn valbeveiliging. | Ja, maar ik doe eerst mijn valbeveiliging aan. |
+| 17 | Op de bouw | `c.siteday.a` | In de container bij de ingang. | Het hout moet in de container bij de ingang. |
+| 18 | Schoonmaken | `c.cleaning.a` | Bijna, nog twee. | Bijna. Ik moet er nog twee doen. |
+| 19 | Rekenen: tijd, geld, maten | `c.hours.a` | Om kwart over vier. | Ik ben om kwart over vier klaar. |
+| 20 | Rekenen: tijd, geld, maten | `c.measures.a` | Precies twee meter. | De plank is precies twee meter lang. |
+| 21 | Rekenen: tijd, geld, maten | `c.angles.a` | Vijfenveertig. De helft van een rechte hoek. | De hoek is vijfenveertig graden. Dat is de helft van een rechte hoek. |
+| 22 | Rekenen: tijd, geld, maten | `c.size.a` | Vier bij vijf meter, dus twintig vierkante meter. | De vloer is vier bij vijf meter. Dat is twintig vierkante meter. |
+| 23 | Slimme apps en AI | `c.aihelp.a` | Ja, met hulp van AI. | Ja, ik heb het geschreven met hulp van AI. |
+| 24 | In de kas | `c.harvest.a` | Vier. Nog twee te gaan. | Ik heb vier rijen gedaan. Ik moet er nog twee doen. |
+| 25 | Tegels, stuc en verf | `c.tiletools.a` | Bij de emmer, naast de deur. | De mixer staat bij de emmer, naast de deur. |
+| 26 | Tegels, stuc en verf | `c.tiling.a` | In het midden, op de hartlijn. | Je begint in het midden, op de hartlijn. |
+| 27 | Tegels, stuc en verf | `c.paint.a` | De brede voor de muur, het penseel voor de hoekjes. | Pak de brede kwast voor de muur en het penseel voor de hoekjes. |
+| 28 | Tegels, stuc en verf | `c.prep.a` | Nee, eerst schuren en het gat dichtmaken. | Nee, je moet eerst schuren en het gat dichtmaken. |
+| 29 | Metselen, hout en vastmaken | `c.brick.a` | Nog één pallet. Genoeg voor vandaag. | Ik heb nog één pallet. Dat is genoeg voor vandaag. |
+| 30 | Metselen, hout en vastmaken | `c.wood.a` | De kapzaag, voor dit kleine stuk. | Je hebt de kapzaag nodig voor dit kleine stuk. |
+| 31 | Metselen, hout en vastmaken | `c.fix.a` | Met twee pluggen en twee schroeven. | Je maakt hem vast met twee pluggen en twee schroeven. |
+| 32 | Machines en gereedschap | `c.upkeep.a` | Elke maandag, voor de eerste dienst. | We smeren de machine elke maandag, voor de eerste dienst. |
+| 33 | Elektra, leidingen en metaal | `c.wiring.a` | Bruin bij bruin, blauw bij blauw. | Bruin gaat bij bruin en blauw gaat bij blauw. |
+| 34 | Assemblage en montage | `c.handling.a` | Nee, nooit onder een hangende last. | Nee, je mag nooit onder een hangende last staan. |
+| 35 | Kweken, sorteren en de kas | `c.sowing.a` | Een halve centimeter. Niet dieper. | Het zaad moet een halve centimeter diep, niet dieper. |
+| 36 | Maaien en snoeien | `c.pruning.a` | Alleen de dode takken. | Alleen de dode takken moeten eraf. |
+| 37 | Maaien en snoeien | `c.hedge.a` | Tot het touw. Niet lager. | De heg moet tot het touw blijven, niet lager. |
+| 38 | Planten, onkruid en de straat | `c.planting.a` | Achter in het perk, bij de muur. | De plant moet achter in het perk, bij de muur. |
+| 39 | Receptie, post en vergaderen | `c.visitors.a` | In de garderobe, naast de lift. | Uw jas kan in de garderobe, naast de lift. |
+| 40 | Receptie, post en vergaderen | `c.mailroom.a` | Voor Financiën, op de tweede verdieping. | Het pakket is voor Financiën, op de tweede verdieping. |
+| 41 | Noodgevallen en de winkel | `c.firstaid.a` | Bij de ingang, naast de lift. | De AED hangt bij de ingang, naast de lift. |
+| 42 | De milieustraat | `c.yard.a` | In de container voor grofvuil, achteraan. | De matras moet in de container voor grofvuil, achteraan. |
+| 43 | De kinderen | `s.playtime.3` | Eén kind tegelijk op de glijbaan. | Er mag één kind tegelijk op de glijbaan. |
+| 44 | Kassa, voorraad en sluiten | `s.facing.1` | Eerst het koelvak, dan de rest. | Doe eerst het koelvak en dan de rest. |
+| 45 | Veiligheid op het werk | `s.permitwork.2` | Eerst een gasmeting, dan pas de besloten ruimte in. | We doen eerst een gasmeting. Dan pas gaan we de besloten ruimte in. |
+| 46 | Bij de klant: verwarming en zonnepanelen | `c.roof.a` | Nee, nooit alleen. En eerst je harnas aan. | Nee, je gaat nooit alleen het dak op. En doe eerst je harnas aan. |
+| 47 | Je werk afronden | `s.handover.3` | Ik meld me af bij de leidinggevende. | Ik meld me af bij de baas. |
+| 48 | Klanten helpen | `c.checkfirst.a` | Dat weet ik niet zeker. Ik vraag het even aan mijn leidinggevende. | Dat weet ik niet zeker. Ik vraag het even aan mijn baas. |
+| 49 | Klanten helpen | `s.complaint.3` | Ik geef uw klacht door aan mijn leidinggevende. | Ik geef uw klacht door aan mijn baas. |
+| 50 | Klanten helpen | `c.complaint.a` | Wat vervelend. Ik haal mijn leidinggevende erbij. | Wat vervelend. Ik haal mijn baas erbij. |
+| 51 | Bij de klant: verwarming en zonnepanelen | `c.solar.a` | Er is een storing. Ik bel mijn leidinggevende. | Er is een storing. Ik bel mijn baas. |
+
+Wat meeveranderde:
+
+- `c.tools.a` houdt het woord "achterin": vijf geluidsscènes gebruiken het, en dit was de enige
+  regel van de cursus waar het in staat.
+- `src/content/patterns.ts`, `s.handover.3` in de verleden tijd: "Ik heb me bij de baas afgemeld."
+- De wachtlijsten voor opnames in `tests/g4b3Clips.test.ts`, `tests/learnerVoice.test.ts`,
+  `tests/pocket.test.ts` en `tests/toets.test.ts`. Van de 51 oude zinnen stonden er 35 al op een
+  wachtlijst: die waren nog niet in alle stemmen opgenomen.
+- De geluidsscènes (`src/content/geluidsscenes.ts`) hebben eigen tekst en zijn niet aangeraakt.
+
+Nog nodig vóór samenvoegen, voor deze 51 en de vier van de eerste ronde: het Engels bij de zin en
+de 14 hulptalen (55 × 15 = 825 vertaalregels), en de opnames. `npx vitest run`: 5067 geslaagd, 4
+mislukt, dezelfde vier als op `origin/main`.

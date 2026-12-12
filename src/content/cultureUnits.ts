@@ -86,7 +86,7 @@ export const teamworkUnit: Unit = {
         { id: 's.task.3', nl: 'Kunt u het nog een keer laten zien?', en: 'Can you show it one more time?' },
       ],
       dialogues: [
-        chat(line('d.task.q', 'Ben je klaar?', 'Are you done?'), line('d.task.a', 'Bijna. Nog vijf minuten.', 'Almost. Five more minutes.')),
+        chat(line('d.task.q', 'Ben je klaar?', 'Are you done?'), line('d.task.a', 'Bijna. Ik heb nog vijf minuten nodig.', 'Almost. Five more minutes.')),
       ],
     },
     {
@@ -208,7 +208,7 @@ export const communicateUnit: Unit = {
         { id: 'w.doorvragen', nl: 'doorvragen', en: 'to ask more (until it is clear)', emoji: '❓', picture: 'hook' },
       ],
       sentences: [
-        { id: 's.listen.1', nl: 'Dus eerst de dozen tellen, en dan inpakken?', en: 'So first count the boxes, and then pack?' },
+        { id: 's.listen.1', nl: 'Dus ik moet eerst de dozen tellen en dan inpakken?', en: 'So first count the boxes, and then pack?' },
         { id: 's.listen.2', nl: 'Wat bedoel je met dat woord?', en: 'What do you mean by that word?' },
         { id: 's.listen.3', nl: 'Sorry, praat maar uit.', en: 'Sorry, please finish what you were saying.' },
       ],
