@@ -72,13 +72,22 @@ export function ShowHow({ kind, root }: { kind: HowKind | null; root: RefObject<
   return (
     <span className="show-how" style={{ left: at.x, top: at.y }} aria-hidden>
       <span className="show-how-ring" />
-      <svg className="show-how-hand" viewBox="0 0 48 56" width="48" height="56" focusable="false">
-        {/* A pointing hand, the fingertip at the top left (the spot it taps). */}
-        <path
-          d="M10 4c2.8 0 5 2.2 5 5v15.5l1.4-.7c2.4-1.2 5.3-.3 6.5 2l.3.6 1.7-.6c2.4-.8 5 .3 6 2.6l.2.5 1.5-.4c2.6-.6 5.2 1 5.8 3.6l2.5 11c1.4 6.3-2.6 12.5-8.9 13.9l-6.4 1.4c-4.4 1-9-.7-11.7-4.3L4.2 39.6c-1.5-2-1.1-4.9.9-6.4 1.6-1.2 3.8-1.2 5.4 0V9c0-2.8-1.3-5 .5-5z"
-          fill="#fffaf0" stroke="#26211c" strokeWidth="2.6" strokeLinejoin="round"
-        />
-      </svg>
+      <PointingHand className="show-how-hand" />
     </span>
+  );
+}
+
+/**
+ * A pointing hand, the fingertip at the top left (10, 4 of 48 × 56: the spot it taps). The app's one
+ * "tap here" sign: the show of how it works, and the speaker of "Zeg het zo" (12 December 2026).
+ */
+export function PointingHand({ className, width = 48 }: { className?: string; width?: number }) {
+  return (
+    <svg className={className} viewBox="0 0 48 56" width={width} height={(width * 56) / 48} focusable="false" aria-hidden>
+      <path
+        d="M10 4c2.8 0 5 2.2 5 5v15.5l1.4-.7c2.4-1.2 5.3-.3 6.5 2l.3.6 1.7-.6c2.4-.8 5 .3 6 2.6l.2.5 1.5-.4c2.6-.6 5.2 1 5.8 3.6l2.5 11c1.4 6.3-2.6 12.5-8.9 13.9l-6.4 1.4c-4.4 1-9-.7-11.7-4.3L4.2 39.6c-1.5-2-1.1-4.9.9-6.4 1.6-1.2 3.8-1.2 5.4 0V9c0-2.8-1.3-5 .5-5z"
+        fill="#fffaf0" stroke="#26211c" strokeWidth="2.6" strokeLinejoin="round"
+      />
+    </svg>
   );
 }
