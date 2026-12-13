@@ -259,8 +259,11 @@ async function stallCopy(req, url) {
  * the network first (on a slow line that was a wait of seconds at every tap).
  */
 async function audio(req) {
-  // Saved for offline: from the phone, no network needed (saved without a version: any version).
-  const saved = await caches.open(OFFLINE).then((c) => c.match(req.url, { ignoreSearch: true }));
+  // Saved for offline, this recording (its version): from the phone, no network needed. A copy of
+  // another recording (a unit saved before the line was recorded again, or saved without a version
+  // before 13 December 2026: "Hoi, ik ben Ali" kept playing after "Henk") is not taken here: the
+  // network first, and that copy only when the network fails (`older`, below).
+  const saved = await caches.open(OFFLINE).then((c) => c.match(req.url));
   if (saved) return ranged(saved, req);
   // The page is saving a unit (it puts the file in OFFLINE itself): no second copy here.
   if (req.headers.get('x-vloertaal-save')) return fetch(req).catch(() => Response.error());

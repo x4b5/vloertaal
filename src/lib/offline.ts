@@ -253,7 +253,43 @@ export function phrasebookTexts(): string[] {
 export async function unitFiles(unit: Unit, voices: VoiceRef[]): Promise<{ shell: string[]; clips: string[] }> {
   await recordedIndexReady();
   const phrases = trackOfId(unit.id) === 'taal' ? clipPaths(phrasebookTexts(), voices.slice(0, 1), clipUrl) : [];
-  return { shell: shellUrls(), clips: [...new Set([...clipPaths(unitTexts(unit), voices, clipUrl), ...phrases])].map(abs) };
+  // With the recording's version (?v=<take>.<text>, src/lib/audio.ts clipSrc), the address the app
+  // plays from: a line recorded again gets a new address, so the service worker never plays the
+  // saved copy of the old recording in its place (13 December 2026: "Hoi, ik ben Ali" after "Henk").
+  return { shell: shellUrls(), clips: [...new Set([...clipPaths(unitTexts(unit), voices, clipUrl), ...phrases])].map((p) => abs(clipSrc(p))) };
+}
+
+/** A saved clip's address for the recording there is now: the same file with its current ?v= (an
+ *  address of another kind stays as it is). */
+export function currentClipUrl(url: string, base: string = document.baseURI): string {
+  const u = new URL(url);
+  const at = u.pathname.indexOf('/audio-el/');
+  if (at < 0) return url;
+  return new URL(clipSrc(`.${u.pathname.slice(at)}`), base).href;
+}
+
+/**
+ * The saved units' clips follow the recordings there are now: a line recorded again (a new take,
+ * or a new text) is fetched at its new address and the old copy goes; a unit saved before 13
+ * December 2026 (clips kept without a version) gets the versioned addresses. A unit whose new clips
+ * can't all be fetched keeps what it had (the service worker plays that copy only offline).
+ */
+async function refreshSavedClips(cache: Cache): Promise<void> {
+  await recordedIndexReady();
+  for (const [id, unit] of Object.entries(loadSaved().units)) {
+    const next = [...new Set(unit.urls.map((u) => currentClipUrl(u)))];
+    if (next.length === unit.urls.length && next.every((u, i) => u === unit.urls[i])) continue;
+    try {
+      const bytes = await fill(cache, next, () => {}, new Set(unit.urls));
+      const now = loadSaved();
+      if (!now.units[id]) continue;
+      now.units[id] = { ...now.units[id], urls: next, bytes };
+      writeSaved(now);
+      await prune(cache, now, unit.urls);
+    } catch {
+      // Offline after all, a file missing or no room: this unit keeps its clips of before.
+    }
+  }
 }
 
 const isQuota = (e: unknown) => {
@@ -395,8 +431,9 @@ export function dismissOfflineError(unitId: string): void {
 
 /**
  * On opening the app online (production): when units are saved, the app files in the offline
- * cache follow the version now running, so a saved unit opens with the newest app. When the
- * browser cleared the cache, the list is cleared too.
+ * cache follow the version now running, so a saved unit opens with the newest app, and their clips
+ * follow the recordings there are now (refreshSavedClips). When the browser cleared the cache, the
+ * list is cleared too.
  */
 export async function refreshOfflineShell(): Promise<void> {
   const saved = loadSaved();
@@ -415,6 +452,7 @@ export async function refreshOfflineShell(): Promise<void> {
     const next = { ...loadSaved(), shell };
     writeSaved(next);
     await prune(cache, next, saved.shell);
+    await refreshSavedClips(cache);
   } catch {
     // Offline after all, or no room: the files saved before stay.
   }

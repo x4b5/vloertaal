@@ -103,11 +103,24 @@ describe('the service worker on a stalling link', () => {
     expect(await (await offline(`${SCOPE}audio-el/noa/abc.mp3?v=2.y`)).text()).toBe('take 1');
   });
 
-  it('plays a clip of a unit saved for offline (kept without a version) without the network', async () => {
+  it('plays a clip of a unit saved for offline (this recording) without the network', async () => {
     const asked: string[] = [];
-    const ask = worker({}, async (u) => (asked.push(u), new Response('net')), { 'vloertaal-offline-v1': { [`${SCOPE}audio-el/noa/abc.mp3`]: 'saved' } });
+    const ask = worker({}, async (u) => (asked.push(u), new Response('net')), { 'vloertaal-offline-v1': { [`${SCOPE}audio-el/noa/abc.mp3?v=3.z`]: 'saved' } });
     expect(await (await ask(`${SCOPE}audio-el/noa/abc.mp3?v=3.z`)).text()).toBe('saved');
     expect(asked).toEqual([]);
+  });
+
+  it('takes a new recording from the network over an older one saved for offline, and the saved one offline', async () => {
+    // The owner, 13 December 2026: "Hoi, ik ben Ali" became "Hoi, ik ben Henk" and was recorded
+    // again, but the unit saved on the phone (without a version) kept playing "Ali".
+    for (const savedUrl of [`${SCOPE}audio-el/noa/abc.mp3`, `${SCOPE}audio-el/noa/abc.mp3?v=1.x`]) {
+      const asked: string[] = [];
+      const ask = worker({}, async (u) => (asked.push(u), new Response('take 3')), { 'vloertaal-offline-v1': { [savedUrl]: 'take 1' } });
+      expect(await (await ask(`${SCOPE}audio-el/noa/abc.mp3?v=3.z`)).text()).toBe('take 3');
+      expect(asked).toEqual([`${SCOPE}audio-el/noa/abc.mp3?v=3.z`]);
+      const offline = worker({}, async () => Promise.reject(new TypeError('offline')), { 'vloertaal-offline-v1': { [savedUrl]: 'take 1' } });
+      expect(await (await offline(`${SCOPE}audio-el/noa/abc.mp3?v=3.z`)).text()).toBe('take 1');
+    }
   });
 
   it("answers this build's hashed files from the cache, without the network", async () => {
