@@ -1,16 +1,19 @@
 import type { Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
-import { breakable, splitQuote } from '../lib/dutch';
+import { splitQuote } from '../lib/dutch';
 import { voiceFor } from '../lib/voices';
 import { Bi, CoachLine, HelpText } from './Bi';
 import type { CharacterId } from './Characters';
 import { HelpSay } from './HelpSay';
 import { SpeakButton } from './SpeakButton';
+import { SpokenWords } from './SpokenWords';
 
 /**
  * The situation's text, with the Dutch said in it once: in its own place, on a line of its own
  * with its speaker ('Przełożony mówi:' / [🔊 Morgen begin je om half negen.] / 'O której …?').
  * A text that does not quote the Dutch as it is keeps the Dutch line above it.
+ * The Dutch lights up word by word while it is said, as every other Dutch line (the owner, 13
+ * December 2026: "Zorg dat ook in deze opdrachten de woorden oplichten van de zin").
  */
 export function SituationText({ text, said, who, lang }: { text: Bilingual; said: string; who: CharacterId; lang?: HelpLanguage }) {
   const main = text.help ?? text.en;
@@ -18,7 +21,7 @@ export function SituationText({ text, said, who, lang }: { text: Bilingual; said
   const rtl = text.help && text.lang?.dir === 'rtl';
   const quote = (
     <span className="situation-quote" dir="ltr">
-      <span lang="nl" className="situation-nl">{breakable(said)}</span>
+      <span lang="nl" className="situation-nl"><SpokenWords text={said} /></span>
       <SpeakButton glyph text={said} help={lang} voice={voiceFor(who)} />
     </span>
   );

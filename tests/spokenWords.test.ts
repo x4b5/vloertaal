@@ -72,3 +72,23 @@ describe('the lines of "Wat zeg je?"', () => {
     expect(plain(lines.join('|'))).toBe(`${d.prompt.nl}|${d.reply.nl}`);
   });
 });
+
+describe('the Dutch quoted in a situation', () => {
+  // The owner, 13 December 2026: "Zorg dat ook in deze opdrachten de woorden oplichten van de zin"
+  // (the pick before "Wat zeg je?": "When: A colleague walks up to you: Hoi, ik ben Mark."). The
+  // quote in the moment is written word by word, as in the tip's "What do you do?" (SituationText).
+  it('is written word by word', async () => {
+    const { SituationText } = await import('../src/components/SituationText');
+    const { getHelpLanguage } = await import('../src/i18n/all');
+    const said = 'Hoi, ik ben Mark.';
+    for (const text of [
+      { en: `A colleague walks up to you: ${said}` },
+      { en: 'A colleague walks up to you.' },
+    ]) {
+      const html = renderToStaticMarkup(createElement(SituationText, { text, said, who: 'mark' as never, lang: getHelpLanguage('en') }));
+      const quote = html.match(/<span lang="nl" class="situation-nl">.*?<\/span><\/span>/)?.[0] ?? '';
+      expect(quote.match(/class="spoken-word"/g)).toHaveLength(4);
+      expect(plain(quote)).toBe(said);
+    }
+  });
+});
