@@ -3601,8 +3601,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .say-mic {
   position: relative; display: grid; place-items: center; width: 96px; height: 96px; padding: 0;
   border: 3px solid var(--ink); border-radius: 50%; background: var(--yellow); color: var(--on-yellow);
-  cursor: pointer; touch-action: none;
-  /* Press and hold (as in WhatsApp): no text selection or callout menu on a long press. */
+  cursor: pointer; touch-action: manipulation;
   -webkit-touch-callout: none; -webkit-user-select: none; user-select: none;
 }
 .say-mic:active { transform: translateY(1px); }
@@ -3620,7 +3619,10 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   0%, 100% { opacity: 0.25; transform: scale(0.97); }
   50% { opacity: 0.7; transform: scale(1.03); }
 }
-/* The 6 seconds, filling clockwise (driven from script, so it also shows with reduced motion). */
+/* What a tap does: "Tik en praat", then "Stop" (under the button, also while recording). */
+.say-mic-label { margin: 10px 0 0; font-weight: 700; font-size: 1.05rem; text-align: center; }
+.say-mic-label .bi-help { --help-size: 0.8em; }
+/* The time limit, filling clockwise (driven from script, so it also shows with reduced motion). */
 .say-ring { position: absolute; inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px); transform: rotate(-90deg); pointer-events: none; }
 .say-ring circle { fill: none; stroke-width: 6; }
 .say-ring-track { stroke: var(--track); }

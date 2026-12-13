@@ -1,11 +1,11 @@
-import { useCallback, useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { gloss, langTag, mapText, said, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { autoSpeak, onSpeech, speak, stopSpeech } from '../lib/audio';
 import type { Exercise } from '../lib/exercises';
 import { sentencePicture } from '../lib/exercises';
 import {
-  canRecord, isWord, MAX_RECORD_MS, MIC_RETRIES, micBlocked, micRefusedNow, recordMime, setMicBlocked, setMicRefused, SILENCE_MS, speakMode,
+  canRecord, isWord, MAX_RECORD_MS, MIC_RETRIES, micBlocked, micRefusedNow, recordMime, setMicBlocked, setMicRefused, speakMode,
 } from '../lib/speaking';
 import { MIC_STEPS, micPlatform, micRefusedError, micSteps, watchMicPermission } from '../lib/micHelp';
 import { firstDayText, keepFirstVoice, markThenPlayed, thenVoice } from '../lib/firstVoice';
@@ -24,9 +24,6 @@ import { LockIcon, SpeakerIcon } from './Icons';
 import { SpeakButton } from './SpeakButton';
 import { SpokenWords } from './SpokenWords';
 import { focusIsLost } from './useFocusLost';
-
-/** Held this long (ms) before letting go: a hold (let go = done), not a tap. */
-const HOLD_MS = 450;
 
 /* Icons of this feature only (same stroke as Icons.tsx). */
 const stroke = { fill: 'none', stroke: 'currentColor', strokeWidth: 2.6, strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
@@ -246,13 +243,10 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   const mineRef = useRef<HTMLAudioElement | null>(null);
   const recRef = useRef<MediaRecorder | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
-  const ctxRef = useRef<AudioContext | null>(null);
   const tickRef = useRef<number | null>(null);
 
   const release = useCallback(() => {
     if (tickRef.current !== null) { window.clearInterval(tickRef.current); tickRef.current = null; }
-    ctxRef.current?.close().catch(() => {});
-    ctxRef.current = null;
     streamRef.current?.getTracks().forEach((t) => t.stop());
     streamRef.current = null;
   }, []);
@@ -572,35 +566,14 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
       }, () => {});
     }
 
-    // Stop after 6 s, or after a short silence once the learner has said something.
+    // One tap starts, the next one stops (the owner, 13 December 2026: "De opname knop werkt niet
+    // goed. Kunnen we dit eenvoudiger maken"). No stop on a short silence any more (it cut off a
+    // learner who paused to think in "Wat zeg je?"): only the tap, or the time limit as a safety.
     const began = Date.now();
-    let spoke = false;
-    let lastLoud = began;
-    let analyser: AnalyserNode | null = null;
-    let buf: Float32Array<ArrayBuffer> | null = null;
-    try {
-      // iOS before 14.5 has only the prefixed webkitAudioContext.
-      const Ctx = window.AudioContext ?? (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-      const ctx = new Ctx();
-      ctxRef.current = ctx;
-      analyser = ctx.createAnalyser();
-      analyser.fftSize = 1024;
-      ctx.createMediaStreamSource(stream).connect(analyser);
-      buf = new Float32Array(analyser.fftSize);
-    } catch {
-      analyser = null; // No Web Audio: the 6 s limit and the stop button still work.
-    }
     tickRef.current = window.setInterval(() => {
       const now = Date.now();
       setUsed(Math.min(1, (now - began) / MAX_RECORD_MS));
-      if (analyser && buf) {
-        analyser.getFloatTimeDomainData(buf);
-        let sum = 0;
-        for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i];
-        const rms = Math.sqrt(sum / buf.length);
-        if (rms > 0.03) { spoke = true; lastLoud = now; }
-      }
-      if (now - began >= MAX_RECORD_MS || (spoke && now - began > 800 && now - lastLoud > SILENCE_MS)) stop();
+      if (now - began >= MAX_RECORD_MS) stop();
     }, 100);
   }
 
@@ -620,32 +593,9 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   const recording = phase === 'recording';
   const listenFirst = phase === 'idle' || phase === 'asking' || phase === 'recording';
 
-  // The WhatsApp habit: press and hold the microphone, talk, let go (the owner's UX check, 2
-  // November 2026). The recording starts on the press, so nothing said while holding is lost;
-  // letting go after a hold ends it. A short tap works as before: it records until a short
-  // silence, 6 s, or a second tap. Keyboard (Enter, Space) and a screen reader's activation come
-  // as a click without a press just before it.
-  const press = useRef<{ at: number; attempt: number; stops: boolean } | null>(null);
-  const lastPress = useRef(0);
-  const onMicDown = (e: ReactPointerEvent<HTMLButtonElement>) => {
-    if (e.button !== 0 || phase === 'asking') return;
-    lastPress.current = Date.now();
-    e.currentTarget.setPointerCapture?.(e.pointerId);
-    if (recording) { press.current = { at: Date.now(), attempt: -1, stops: true }; stop(); return; }
-    press.current = { at: Date.now(), attempt: tryRef.current + 1, stops: false };
-    void start();
-  };
-  const onMicUp = () => {
-    lastPress.current = Date.now();
-    const p = press.current;
-    press.current = null;
-    if (!p || p.stops || Date.now() - p.at < HOLD_MS) return;
-    // Only the recording this press started, once it runs (not after the phone's permission question).
-    const rec = recRef.current;
-    if (tryRef.current === p.attempt && rec && rec.state === 'recording') stop();
-  };
-  const onMicClick = (e: ReactMouseEvent<HTMLButtonElement>) => {
-    if (Date.now() - lastPress.current < 1000) { e.preventDefault(); return; }
+  // Tap to start, tap to stop (keyboard and screen readers the same). Nothing happens while the
+  // phone asks for the microphone (the button is disabled then).
+  const onMicClick = () => {
     if (recording) stop(); else void start();
   };
   const meaning = gloss(item.id, item.en, lang);
@@ -756,11 +706,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
           <button
             type="button"
             className={`say-mic ${recording ? 'is-rec' : ''}`}
-            onPointerDown={onMicDown}
-            onPointerUp={onMicUp}
-            onPointerCancel={() => { press.current = null; }}
             onClick={onMicClick}
-            onContextMenu={(e) => e.preventDefault()}
             disabled={phase === 'asking'}
             aria-pressed={recording}
             aria-label={said(ui(recording ? 'stopRecording' : 'tapToSpeak', lang))}
@@ -774,6 +720,8 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
             )}
             <span className="say-mic-core">{recording ? <StopGlyph size={34} /> : <MicIcon size={40} />}</span>
           </button>
+          {/* What a tap does now, under the button: "Tik en praat", then "Stop". */}
+          <p className="say-mic-label" aria-hidden><Bi text={ui(recording ? 'stopRecording' : 'tapToSpeak', lang)} /></p>
           {!recording && (
             <p className="say-privacy">
               <LockIcon size={18} />

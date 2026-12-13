@@ -90,10 +90,9 @@ export function speakSkipped(soundOff: boolean): boolean {
   return soundOff;
 }
 
-/** A recording stops by itself after this long. */
-export const MAX_RECORD_MS = 6000;
-/** ... or after this much quiet once the learner has spoken. */
-export const SILENCE_MS = 1200;
+/** A recording stops by itself after this long (a safety: the learner taps to stop). Room for a
+ *  learner who pauses to think; a stop on a short silence cut such a try off. */
+export const MAX_RECORD_MS = 15000;
 
 /** What to say: a word or a short sentence of the lesson. */
 export type SpeakItem = Word | Sentence;
