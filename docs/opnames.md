@@ -60,7 +60,11 @@ antwoorden die hele zinnen werden en app/appen), en `be.s.details.3` in Hans en 
 Daarna is er in geen stem nog iets *outdated*, behalve `be.s.transit.1.front` in de Nederlandse
 stemmen (een `be.`-clip, die nemen we daar niet op). Ook `t.gebroken` van Simon en Iris kwam
 terug van `stem/lessen-nov`. De rest van die tak zijn `be.`-clips in Nederlandse stemmen.
-Nog niet opgenomen: de nieuwe lessen lichaamstaal en gebaren (±31 clips per Nederlandse stem).
+Later die dag (tak `stem/lichaamstaal-dec`): de twee lessen lichaamstaal (`l.bodylang`) en
+gebaren (`l.handsigns`) in de vier Nederlandse stemmen, 30 clips per stem (woorden, zinnen,
+gesprekje, chat en losse tegels). `check` schatte 2.336, werkelijk 1.072 (46%). Tegoed vooraf
+19.354, daarna 18.282. Per Nederlandse stem ontbreekt nu alleen nog `t.ze` (Simon en Iris),
+plus de `be.`-clips die we daar niet opnemen.
 
 **Vlaamse stemmen** (alleen voor wie in België werkt; zie `src/lib/voices.ts`). Wat een Vlaamse
 stem nog niet heeft, speelt eerst een andere Vlaamse stem van hetzelfde geslacht (zo spreekt
