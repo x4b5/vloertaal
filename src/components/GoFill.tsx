@@ -11,35 +11,39 @@ import { useEffect, useLayoutEffect, useRef } from 'react';
  * GoFill) that gives way from the start side. When the wait is over the parent takes both away and
  * the button is its normal self: the same yellow, so nothing flickers.
  *
- * `ms`: how long the fill takes. `hurry`: the wait turned out shorter (Continue on a say-it card
- * comes GO_DELAY_MS after "Zeg het hardop", src/lib/goHold.ts): from where it is, the fill then
- * runs full in `hurryMs`, so it never jumps. Without the Web Animations API (very old phones) the
- * button stays grey until the wait is over, then is yellow at once.
+ * Two ways:
+ *  - `ms` alone: the fill runs from the first frame and is full after `ms`.
+ *  - with `waitFor` (Continue on a say-it card, src/lib/goHold.ts): the button stays all grey until
+ *    `waitFor` is true ("Zeg het hardop" has shown; the owner, 14 December 2026), then fills in
+ *    `runMs`. The button opens after `ms` at the latest, so the fill starts by itself at
+ *    fillStartAt(ms, runMs) and is full exactly then, never cut off.
+ * Without the Web Animations API (very old phones) the button stays grey until the wait is over,
+ * then is yellow at once.
  */
-/** How much faster the fill runs so that, from `at` ms of `ms`, it is full in `hurryMs` (1: no hurry needed). */
-export function hurryRate(ms: number, at: number, hurryMs: number): number {
-  const left = ms - at;
-  return left > hurryMs ? left / hurryMs : 1;
+export function fillStartAt(ms: number, runMs: number): number {
+  return Math.max(0, ms - runMs);
 }
 
-export function GoFill({ ms, hurry = false, hurryMs = 800 }: { ms: number; hurry?: boolean; hurryMs?: number }) {
+export function GoFill({ ms, waitFor, runMs = 800 }: { ms: number; waitFor?: boolean; runMs?: number }) {
   const ref = useRef<HTMLSpanElement>(null);
   const anim = useRef<Animation | null>(null);
+  const waits = waitFor !== undefined;
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el || typeof el.animate !== 'function') return undefined;
     // The grey cover gives way towards the end side, so the yellow under it fills from the start side.
-    const a = el.animate([{ transform: 'scaleX(1)' }, { transform: 'scaleX(0)' }], { duration: ms, easing: 'linear', fill: 'forwards' });
+    const a = el.animate([{ transform: 'scaleX(1)' }, { transform: 'scaleX(0)' }], { duration: waits ? runMs : ms, easing: 'linear', fill: 'forwards' });
     anim.current = a;
-    return () => { a.cancel(); anim.current = null; };
-  }, [ms]);
+    let late: ReturnType<typeof setTimeout> | undefined;
+    if (waits) {
+      a.pause();
+      late = setTimeout(() => { if (a.playState === 'paused') a.play(); }, fillStartAt(ms, runMs));
+    }
+    return () => { clearTimeout(late); a.cancel(); anim.current = null; };
+  }, [ms, runMs, waits]);
   useEffect(() => {
     const a = anim.current;
-    if (!hurry || !a) return;
-    const rate = hurryRate(ms, Number(a.currentTime ?? 0), hurryMs);
-    if (rate === 1) return;
-    if (typeof a.updatePlaybackRate === 'function') a.updatePlaybackRate(rate);
-    else a.playbackRate = rate;
-  }, [hurry, ms, hurryMs]);
+    if (waitFor && a && a.playState === 'paused') a.play();
+  }, [waitFor]);
   return <span className="go-fill" ref={ref} aria-hidden />;
 }

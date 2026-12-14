@@ -194,8 +194,8 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
     expect(src).toContain('goHeld(holdId, key, goOpened)');
     expect(src).toContain('goClass(holdId, key, goOpened)');
     expect(src).toContain('disabled={!answer || held}');
-    // While held, the fill runs over the longest wait, and hurries once this card's say-it line showed.
-    expect(src).toContain('{held && <GoFill ms={GO_HOLD_MAX_MS} hurry={sayKey === key} hurryMs={GO_DELAY_MS} />}');
+    // While held: all grey until this card's say-it line showed, then filling in GO_DELAY_MS.
+    expect(src).toContain('{held && <GoFill ms={GO_HOLD_MAX_MS} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}');
     expect(src).toContain('if (held) return;');
     // Each card that shows "Zeg het hardop" tells the player when its line has shown.
     expect(src).toMatch(/<IntroCard [^>]*onSayShown=\{onSayShown\}/);

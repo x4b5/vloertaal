@@ -1025,8 +1025,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const verdict: 'right' | 'wrong' | undefined = checked && answer && isGraded(ex) ? (answer.correct ? 'right' : 'wrong') : undefined;
   const props = { lang, locked: checked, onAnswer, verdict, run, misses };
   const key = `${index}`;
-  // Continue comes a moment after "Zeg het hardop" on a card that asks it (src/lib/goHold.ts): grey and
-  // filling up meanwhile, only the first time the card comes by, and never for long.
+  // Continue comes a moment after "Zeg het hardop" on a card that asks it (src/lib/goHold.ts): grey
+  // until the line shows, then filling up; only the first time the card comes by, and never for long.
   const holdId = goHoldId(ex, lang);
   const [goOpened, setGoOpened] = useState('');
   const [sayTick, setSayTick] = useState(0);
@@ -1040,7 +1040,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   }, [key, holdId]);
   // The card tells that its say-it line has shown (after its own effects: the hold exists by then).
   useEffect(() => { if (sayTick > 0) goHold.current?.shown(); }, [sayTick]);
-  // (Which card's line showed: Continue's fill hurries on that card only.)
+  // (Which card's line showed: Continue starts to fill on that card only.)
   const [sayKey, setSayKey] = useState('');
   const onSayShown = () => { setSayTick((n) => n + 1); setSayKey(key); };
   // The footer button changes under the finger (Check becomes Continue; Continue brings a card
@@ -1462,8 +1462,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
                   Continue: its word only until it was used once; then the arrow alone. */}
               {!(goIsContinue && knowsGo) && <Bi className="btn-label" text={ui(goIsContinue ? 'continue' : 'check', lang)} />}
               <ButtonBlock icon={(checked && swapped) || autoContinue ? 'next' : 'check'} />
-              {/* Held: grey, filling up until it can be tapped (src/components/GoFill.tsx). */}
-              {held && <GoFill ms={GO_HOLD_MAX_MS} hurry={sayKey === key} hurryMs={GO_DELAY_MS} />}
+              {/* Held: all grey until "Zeg het hardop" shows, then filling up until it can be tapped (src/components/GoFill.tsx). */}
+              {held && <GoFill ms={GO_HOLD_MAX_MS} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}
             </button>}
           </div>
         </div>

@@ -10,8 +10,10 @@ import type { Exercise } from './exercises';
  *    after the card came (the line shows by itself after a sound that never ends: SAY_FALLBACK_MS);
  *  - only the first time a card comes by: a repeat, or going back to it, has Continue at once;
  *  - only on a card that really shows the line (goHoldId): the Dutch course has none on its word cards.
- * Continue is there at once while it waits: grey, not tappable, and filling up like a progress bar
- * until it can be tapped (src/components/GoFill.tsx; the owner, 14 December 2026). Nothing moves.
+ * Continue is there at once while it waits: grey and not tappable until "Zeg het hardop" shows, then
+ * filling up like a progress bar in GO_DELAY_MS until it can be tapped (src/components/GoFill.tsx;
+ * the owner, 14 December 2026). When the line is late, the fill starts by itself so that it is full
+ * at GO_HOLD_MAX_MS. Nothing moves.
  */
 // Shorter since 23 November 2026 (the owner: the line and Continue came too late): 1500 -> 800 and 5000 -> 3000.
 export const GO_DELAY_MS = 800;
