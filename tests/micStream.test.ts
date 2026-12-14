@@ -1,8 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { askMic, keepMic, MIC_KEEP_MS, openMic, releaseMic } from '../src/lib/micStream';
+import { askMic, releaseMic } from '../src/lib/micStream';
 
-/** A fake microphone: its track can be stopped, or end by itself (the phone took it). */
+/** A fake microphone: its track can be stopped. */
 function fakeStream() {
   const track = { readyState: 'live' as 'live' | 'ended', stop: vi.fn(() => { track.readyState = 'ended'; }) };
   return { track, stream: { getAudioTracks: () => [track], getTracks: () => [track] } as unknown as MediaStream };
@@ -14,76 +14,45 @@ const getUserMedia = vi.fn(async () => {
   made.push(f);
   return f.stream;
 });
-const listeners: Record<string, () => void> = {};
-let visibility = 'visible';
 
 beforeEach(() => {
-  vi.useFakeTimers();
   made = [];
   getUserMedia.mockClear();
   vi.stubGlobal('navigator', { mediaDevices: { getUserMedia } });
-  vi.stubGlobal('document', {
-    get visibilityState() { return visibility; },
-    addEventListener: (name: string, fn: () => void) => { listeners[name] = fn; },
-  });
-  visibility = 'visible';
 });
 afterEach(() => {
   releaseMic();
-  vi.useRealTimers();
   vi.unstubAllGlobals();
 });
 
-describe('the microphone kept open during a lesson (src/lib/micStream.ts)', () => {
-  it('asks the phone once; the next taps use the open microphone at once', async () => {
-    expect(openMic()).toBeNull();
+describe('the microphone for one recording (src/lib/micStream.ts)', () => {
+  it('is asked for per recording and let go of after it', async () => {
     const first = await askMic();
     expect(getUserMedia).toHaveBeenCalledTimes(1);
-    expect(openMic()).toBe(first);
+    // Asked again while still open (a double tap): the same microphone.
     expect(await askMic()).toBe(first);
-    expect(getUserMedia).toHaveBeenCalledTimes(1);
-  });
-
-  it('asks again when the phone took the microphone away (its track ended)', async () => {
-    await askMic();
-    made[0].track.readyState = 'ended';
-    expect(openMic()).toBeNull();
+    releaseMic();
+    expect(made[0].track.stop).toHaveBeenCalled();
     await askMic();
     expect(getUserMedia).toHaveBeenCalledTimes(2);
   });
 
-  it('lets go at the end of the lesson, in the background, and after a while without a recording', async () => {
-    await askMic();
-    releaseMic();
-    expect(made[0].track.stop).toHaveBeenCalled();
-    expect(openMic()).toBeNull();
-
-    await askMic();
-    visibility = 'hidden';
-    listeners.visibilitychange?.();
-    expect(made[1].track.stop).toHaveBeenCalled();
-
-    visibility = 'visible';
-    await askMic();
-    vi.advanceTimersByTime(MIC_KEEP_MS - 1000);
-    keepMic(); // a recording: the wait starts again
-    vi.advanceTimersByTime(MIC_KEEP_MS - 1000);
-    expect(made[2].track.stop).not.toHaveBeenCalled();
-    vi.advanceTimersByTime(1000);
-    expect(made[2].track.stop).toHaveBeenCalled();
-    expect(MIC_KEEP_MS).toBe(90_000);
-  });
-
-  it('is used by both recorders, and the lesson lets go of it; a tap records, letting go does not stop it', () => {
+  it('closes before anything plays: an open microphone sends an iPhone\'s sound to the quiet earpiece (14 December 2026)', () => {
     for (const f of ['src/components/Speaking.tsx', 'src/components/RecordYourself.tsx']) {
       const code = readFileSync(f, 'utf8');
-      expect(code, f).toContain('openMic()');
       expect(code, f).toContain('askMic()');
       expect(code, f).not.toContain('getUserMedia(');
+      expect(code, f).not.toContain('keepMic');
+      // The recording's end lets go of the microphone.
+      expect(code, f).toMatch(/if \((streamRef|stream)\.current\) releaseMic\(\);/);
     }
+    expect(readFileSync('src/lib/micStream.ts', 'utf8')).not.toMatch(/MIC_KEEP_MS|setTimeout\(releaseMic/);
+    expect(readFileSync('src/components/LessonPlayer.tsx', 'utf8')).toContain('return releaseMic;');
+  });
+
+  it('keeps one tap to start, and letting go does not stop the recording', () => {
     const speaking = readFileSync('src/components/Speaking.tsx', 'utf8');
     expect(speaking).not.toContain('onPointerUp');
     expect(speaking).not.toContain('HOLD_MS');
-    expect(readFileSync('src/components/LessonPlayer.tsx', 'utf8')).toContain('return releaseMic;');
   });
 });

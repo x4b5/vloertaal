@@ -3,7 +3,7 @@ import { ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { stopSpeech } from '../lib/audio';
 import { micRefusedError } from '../lib/micHelp';
-import { askMic, keepMic, openMic, releaseMic } from '../lib/micStream';
+import { askMic, releaseMic } from '../lib/micStream';
 import { canRecord, MAX_RECORD_MS, micBlocked, recordMime, setMicBlocked, setMicRefused } from '../lib/speaking';
 import { Bi } from './Bi';
 import { SpeakerIcon } from './Icons';
@@ -17,8 +17,8 @@ type Step = 'idle' | 'asking' | 'recording' | 'done' | 'gone';
  * longer under a word card since 12 December 2026 (too busy there; the word said once more after
  * the bar lets the learner compare, src/lib/sayAloud.ts); "Luister naar jezelf" plays it again, the
  * microphone records it again. Nothing is judged or kept: the recording is a Blob behind an object
- * URL in this component, never uploaded, and let go when the card closes; the microphone stays
- * open for the lesson (src/lib/micStream.ts), so a second tap records at once.
+ * URL in this component, never uploaded, and let go when the card closes; the microphone closes as
+ * soon as the recording is done (src/lib/micStream.ts).
  *
  * No line under it that explains it (the owner, 12 December 2026: removed; it said how it works
  * and that nothing is sent). Not there where the phone cannot record, or
@@ -36,8 +36,8 @@ export function RecordYourself({ lang, hidden = false }: { lang?: HelpLanguage; 
 
   const release = useCallback(() => {
     window.clearTimeout(timer.current);
-    // The microphone stays open for the lesson (src/lib/micStream.ts): the next tap records at once.
-    if (stream.current) keepMic();
+    // The microphone closes before the recording plays (an iPhone's open microphone sends sound to the earpiece).
+    if (stream.current) releaseMic();
     stream.current = null;
   }, []);
   const stopPlaying = useCallback(() => {
@@ -92,24 +92,22 @@ export function RecordYourself({ lang, hidden = false }: { lang?: HelpLanguage; 
     if (step === 'asking' || step === 'recording') return;
     stopSpeech();
     discard();
-    // Open already (an earlier recording in this lesson): record at once. Else ask the phone once.
-    let s = openMic();
-    if (!s) {
-      setStep('asking');
-      try {
-        s = await askMic();
-      } catch (e) {
-        setMicBlocked(true);
-        if (micRefusedError(e)) setMicRefused(true);
-        if (alive.current) setStep('gone');
-        return;
-      }
-      if (!alive.current) return;
-      if (document.visibilityState === 'hidden') { releaseMic(); setStep('idle'); return; }
+    setStep('asking');
+    let s: MediaStream;
+    try {
+      s = await askMic();
+    } catch (e) {
+      setMicBlocked(true);
+      if (micRefusedError(e)) setMicRefused(true);
+      if (alive.current) setStep('gone');
+      return;
+    }
+    if (!alive.current || document.visibilityState === 'hidden') {
+      releaseMic();
+      if (alive.current) setStep('idle');
+      return;
     }
     stream.current = s;
-    // (A recording now: the open microphone's wait starts again, so it never closes mid-recording.)
-    keepMic();
     let r: MediaRecorder;
     try {
       const mime = recordMime();

@@ -457,7 +457,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const [speakAtStart] = useState(speakingOn);
   // Every lesson tries the microphone again (a failure in an earlier lesson does not carry over).
   useState(resetMicForLesson);
-  // The microphone stays open between speaking exercises (src/lib/micStream.ts); the lesson's end lets go of it.
+  // The lesson's end lets go of the microphone, should a recording still hold it (src/lib/micStream.ts).
   useEffect(() => { return releaseMic; }, []);
   const [nonLatinAtStart] = useState(() => nonLatinHelp(lang));
   const [sayingsAtStart] = useState(() => Boolean(sayings));

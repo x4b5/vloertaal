@@ -12,7 +12,7 @@ import { setSpeakSpeed } from '../src/lib/speakSpeed';
 
 const TEXT = 'Staat de proeftijd in mijn contract?';
 
-type SpeechFn = (text: string, speaking: boolean, slow: boolean, speed?: number) => void;
+type SpeechFn = (text: string, speaking: boolean, slow: boolean, speed?: number, loading?: boolean) => void;
 type LengthFn = (text: string, seconds: number, rate: number, measured?: MeasuredPairs) => void;
 
 /** `speed`: the speed the sound was really given (the speech event carries it). */
@@ -34,6 +34,8 @@ function world(speed = 1) {
     lit,
     on: (i: number) => { lit.push(i); },
     start: (text = TEXT, slow = false) => speech.forEach((fn) => fn(text, true, slow, speed)),
+    /** A recording starts to load: its sound comes later (length). */
+    load: (text = TEXT) => speech.forEach((fn) => fn(text, true, false, speed, true)),
     end: (text = TEXT) => speech.forEach((fn) => fn(text, false, false)),
     /** The clip reports it plays, `ms` long once its silent end is taken off (rate 1). */
     length: (ms: number, text = TEXT) => length.forEach((fn) => fn(text, ms / 1000 + CLIP_TAIL_S, 1)),
@@ -46,6 +48,27 @@ function world(speed = 1) {
 }
 
 describe('followWordLight', () => {
+  it('lights nothing while a recording still loads, and starts with its sound (the owner, 14 December 2026)', () => {
+    const w = world();
+    followWordLight(TEXT, w.on, w.env);
+    w.load();
+    w.advance(1500); // a slow line: nothing heard yet, so nothing lit
+    expect(w.lit.filter((i) => i >= 0)).toEqual([]);
+    w.length(2000);
+    expect(w.lit[w.lit.length - 1]).toBe(0);
+    w.advance(1990);
+    expect(w.lit[w.lit.length - 1]).toBeGreaterThan(0);
+  });
+
+  it('a recording that never starts (it ends first): nothing lit at all', () => {
+    const w = world();
+    followWordLight(TEXT, w.on, w.env);
+    w.load();
+    w.end();
+    w.advance(3000);
+    expect(w.lit.filter((i) => i >= 0)).toEqual([]);
+  });
+
   it('lights nothing before the line is said', () => {
     const w = world();
     followWordLight(TEXT, w.on, w.env);

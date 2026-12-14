@@ -11,7 +11,7 @@ import { MIC_STEPS, micPlatform, micRefusedError, micSteps, watchMicPermission }
 import { firstDayText, keepFirstVoice, markThenPlayed, thenVoice } from '../lib/firstVoice';
 import { BRAVE_LINES, type BraveLine, type SpeakEvent } from '../lib/chorus';
 import { judge, localStatus, startListening, verdictOf, type Heard, type Listening, type Verdict } from '../lib/listen';
-import { askMic, keepMic, micAudio, openMic, releaseMic } from '../lib/micStream';
+import { askMic, micAudio, releaseMic } from '../lib/micStream';
 import { learnerCharacter, voiceFor } from '../lib/voices';
 import { hasPicture } from '../lib/wordPicture';
 import { pictureCast, WordPicture } from '../pictures';
@@ -247,13 +247,13 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   const sourceRef = useRef<MediaStreamAudioSourceNode | null>(null);
   const tickRef = useRef<number | null>(null);
 
-  // The microphone itself stays open for the lesson (src/lib/micStream.ts): the next tap records
-  // at once. Only this recording's silence check is let go of here.
+  // The microphone closes as soon as the recording is done, before anything plays: on an iPhone an
+  // open microphone sends all sound to the quiet earpiece (src/lib/micStream.ts, 14 December 2026).
   const release = useCallback(() => {
     if (tickRef.current !== null) { window.clearInterval(tickRef.current); tickRef.current = null; }
     try { sourceRef.current?.disconnect(); } catch { /* already gone */ }
     sourceRef.current = null;
-    if (streamRef.current) keepMic();
+    if (streamRef.current) releaseMic();
     streamRef.current = null;
   }, []);
 
@@ -494,27 +494,21 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
     stopSpeech();
     discard();
     if (!canRecord()) { setPhase('off'); return; }
-    // Open already (an earlier recording in this lesson): record at once. Else ask the phone once.
-    let stream = openMic();
-    if (!stream) {
-      setPhase('asking');
-      try {
-        stream = await askMic();
-      } catch (e) {
-        setMicBlocked(true);
-        const no = micRefusedError(e);
-        if (no) setMicRefused(true);
-        if (alive.current) { setFailed(true); setRefused(no); setPhase('off'); }
-        return;
-      }
-      // (Left while asking: the microphone stays open for the next exercise, or closes by itself.)
-      if (!alive.current) return;
-      // The app went to the background while the microphone was asked for: no recording there.
-      if (document.visibilityState === 'hidden') { releaseMic(); setPhase('idle'); return; }
+    setPhase('asking');
+    let stream: MediaStream;
+    try {
+      stream = await askMic();
+    } catch (e) {
+      setMicBlocked(true);
+      const no = micRefusedError(e);
+      if (no) setMicRefused(true);
+      if (alive.current) { setFailed(true); setRefused(no); setPhase('off'); }
+      return;
     }
+    if (!alive.current) { releaseMic(); return; }
+    // The app went to the background while the microphone was asked for: no recording there.
+    if (document.visibilityState === 'hidden') { releaseMic(); setPhase('idle'); return; }
     streamRef.current = stream;
-    // (A recording now: the open microphone's wait starts again, so it never closes mid-recording.)
-    keepMic();
     let rec: MediaRecorder;
     try {
       const mime = recordMime();
