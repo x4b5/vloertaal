@@ -7,7 +7,8 @@ import { finishLesson, openAsLearner, progress, tapUntilChanged } from './helper
  */
 
 test('a new learner scans the poster "Schilderen": the first run, then the painting lesson', async ({ page }) => {
-  test.setTimeout(90_000);
+  // Each new word card waits until "Zeg het hardop" is done (src/lib/goHold.ts, 14 December 2026).
+  test.setTimeout(150_000);
   await page.goto('/?les=paint');
   // The link is read once and taken out of the address.
   await expect(page).not.toHaveURL(/les=/);
@@ -24,7 +25,8 @@ test('a new learner scans the poster "Schilderen": the first run, then the paint
 });
 
 test('a learner who has the app already scans the poster: the painting lesson opens', async ({ page }) => {
-  test.setTimeout(90_000);
+  // Each new word card waits until "Zeg het hardop" is done (src/lib/goHold.ts, 14 December 2026).
+  test.setTimeout(150_000);
   await openAsLearner(page);
   await page.goto('/?les=paint');
   await expect(page.locator('.player .lbar')).toBeVisible();

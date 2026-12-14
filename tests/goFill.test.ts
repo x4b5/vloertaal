@@ -7,9 +7,9 @@ import { getHelpLanguage } from '../src/i18n';
 import { GO_DELAY_MS, GO_HOLD_MAX_MS } from '../src/lib/goHold';
 
 describe('a button that waits fills up like a progress bar (src/components/GoFill.tsx)', () => {
-  it('on a say-it card: grey until the line shows, and when it is late the fill still ends exactly when Continue opens', () => {
-    // The line shows: the fill runs GO_DELAY_MS, the time Continue waits after the line.
-    // No line yet: the fill starts by itself GO_DELAY_MS before the longest wait is over.
+  it('on a say-it card: grey until "Zeg het hardop" is done, and when it is late the fill still ends exactly when Continue opens', () => {
+    // "Zeg het hardop" is done: the fill runs GO_DELAY_MS (half a second), the time Continue waits then.
+    // Not done yet at the longest wait: the fill starts by itself GO_DELAY_MS before it is over.
     expect(fillStartAt(GO_HOLD_MAX_MS, GO_DELAY_MS) + GO_DELAY_MS).toBe(GO_HOLD_MAX_MS);
     expect(fillStartAt(500, GO_DELAY_MS)).toBe(0);
   });

@@ -241,11 +241,11 @@ function Prompt({ text, quiet = false, kind }: { text: Bilingual; quiet?: boolea
   return say ? <div className="prompt-say">{heading}<HelpSay text={text.help} lang={text.lang} /></div> : heading;
 }
 
-export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Props<'intro'> & {
+export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Props<'intro'> & {
   /** "Zonder geluid" (or "Ik kan nu niet luisteren"): the say-it line asks to say it softly, at once. */
   soundOff?: boolean;
-  /** The say-it line has shown: Continue comes a moment later (src/lib/goHold.ts). */
-  onSayShown?: () => void;
+  /** "Zeg het hardop" is done (its bar is full): Continue fills then (src/lib/goHold.ts). */
+  onSayDone?: () => void;
 }) {
   const { word } = ex;
   const card = useRef<HTMLDivElement>(null);
@@ -253,7 +253,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: 
   // (this effect runs before the one that says it), so its start is never missed.
   const mode = sayMode(soundOff, surelySilent(word.nl));
   const say = useSayAloud(word.nl, mode, () => stillInMs(card.current?.querySelector('.word-pic')));
-  useEffect(() => { if (say.shown) onSayShown?.(); }, [say.shown]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (say.done) onSayDone?.(); }, [say.done]); // eslint-disable-line react-hooks/exhaustive-deps
   // "Tap to hear" on the word cards of the first lessons only: the word plays by itself, and after
   // a few cards the big speaker says it (the owner's choice, 2 November 2026). A screen reader
   // still hears it as the card's heading.
@@ -303,7 +303,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: 
  * The say-it line's state on a word card: shown (with its text) and how often the "your turn"
  * sign has played. Before it shows, the line keeps its place (hidden), so nothing below moves.
  */
-export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, atOnce = false): { shown: SayMode | null; pulse: number; turn: number } {
+export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, atOnce = false): { shown: SayMode | null; pulse: number; turn: number; done: boolean } {
   // `atOnce`: a sentence that does not play by itself ("Zeg het zo" of a tip): the line shows at
   // once, and the "your turn" sign plays after the learner has heard it (the owner, 5 November 2026).
   const [shown, setShown] = useState<SayMode | null>(mode === 'quiet' || atOnce ? mode : null);
@@ -320,7 +320,16 @@ export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, 
     before.current = mode;
     return followSayAloud(text, mode, { shown: setShown, pulse: () => setPulse((n) => n + 1) }, { stillIn: () => still.current() }, was);
   }, [text, mode, atOnce]);
-  return { shown, pulse, turn: turnMs(text) };
+  // Done: the bar of the first "your turn" is full (Continue starts to fill then, src/lib/goHold.ts).
+  // A replay (a new pulse) does not start it again.
+  const [done, setDone] = useState(false);
+  const turned = pulse > 0;
+  useEffect(() => {
+    if (!turned || done) return undefined;
+    const id = setTimeout(() => setDone(true), turnMs(text));
+    return () => clearTimeout(id);
+  }, [turned, done, text]);
+  return { shown, pulse, turn: turnMs(text), done };
 }
 
 /** The Dutch of the two lines, written here (as NlPair's nl elsewhere): importing src/i18n/nl.ts
@@ -1551,11 +1560,11 @@ export function SnapExercise({ ex, lang, locked, onAnswer, verdict, run, misses 
 }
 
 /** "How it works here": one Dutch workplace custom, with the sentence to use. Not graded. */
-export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Props<'tip'> & {
+export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Props<'tip'> & {
   /** "Zonder geluid" (or "Ik kan nu niet luisteren"): the say-it line asks to say it softly. */
   soundOff?: boolean;
-  /** The say-it line has shown: Continue comes a moment later (src/lib/goHold.ts). */
-  onSayShown?: () => void;
+  /** "Zeg het hardop" is done (its bar is full): Continue fills then (src/lib/goHold.ts). */
+  onSayDone?: () => void;
 }) {
   const { tip, part } = ex;
   // The speed chosen on the slider of the "Zeg het zo" page (src/lib/speakSpeed.ts), shared with "Hoe zeg je het?".
@@ -1580,7 +1589,8 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayShown }: Pr
     const id = setTimeout(() => setRecordReady(true), sayLine.turn);
     return () => clearTimeout(id);
   }, [heard, recordReady, sayLine.turn]);
-  useEffect(() => { if (part === 'say' && heard && sayLine.shown) onSayShown?.(); }, [part, heard, sayLine.shown]); // eslint-disable-line react-hooks/exhaustive-deps
+  // "Zeg het hardop" is done when its bar is full, the moment "Neem jezelf op" comes (recordReady).
+  useEffect(() => { if (part === 'say' && recordReady) onSayDone?.(); }, [part, recordReady]); // eslint-disable-line react-hooks/exhaustive-deps
   const talking = useTalking([tip.phrase.nl]);
   useEffect(() => { onAnswer({ correct: true }); }, [tip, part, onAnswer]);
   // On its own page the explanation grows into the room above Continue (src/components/useFitText.ts).

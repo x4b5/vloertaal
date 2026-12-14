@@ -1025,8 +1025,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const verdict: 'right' | 'wrong' | undefined = checked && answer && isGraded(ex) ? (answer.correct ? 'right' : 'wrong') : undefined;
   const props = { lang, locked: checked, onAnswer, verdict, run, misses };
   const key = `${index}`;
-  // Continue comes a moment after "Zeg het hardop" on a card that asks it (src/lib/goHold.ts): grey
-  // until the line shows, then filling up; only the first time the card comes by, and never for long.
+  // Continue comes once "Zeg het hardop" is done on a card that asks it (src/lib/goHold.ts): grey until
+  // then, then filling in half a second; only the first time the card comes by.
   const holdId = goHoldId(ex, lang);
   const [goOpened, setGoOpened] = useState('');
   const [sayTick, setSayTick] = useState(0);
@@ -1038,11 +1038,11 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     goHold.current = h;
     return () => { h.stop(); goHold.current = null; };
   }, [key, holdId]);
-  // The card tells that its say-it line has shown (after its own effects: the hold exists by then).
-  useEffect(() => { if (sayTick > 0) goHold.current?.shown(); }, [sayTick]);
-  // (Which card's line showed: Continue starts to fill on that card only.)
+  // The card tells that its "Zeg het hardop" is done (after its own effects: the hold exists by then).
+  useEffect(() => { if (sayTick > 0) goHold.current?.done(); }, [sayTick]);
+  // (Which card's "Zeg het hardop" is done: Continue starts to fill on that card only.)
   const [sayKey, setSayKey] = useState('');
-  const onSayShown = () => { setSayTick((n) => n + 1); setSayKey(key); };
+  const onSayDone = () => { setSayTick((n) => n + 1); setSayKey(key); };
   // The footer button changes under the finger (Check becomes Continue; Continue brings a card
   // that answers itself, as a new word does): the second tap of a double tap is not a new tap.
   const footChanged = useRef(0);
@@ -1059,7 +1059,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   let body: React.ReactNode;
   switch (ex.kind) {
     // "Zeg het hardop" under a new word's card asks to say it softly without sound (src/lib/sayAloud.ts).
-    case 'intro': body = <IntroCard key={key} ex={ex} {...props} soundOff={soundOff} onSayShown={onSayShown} />; break;
+    case 'intro': body = <IntroCard key={key} ex={ex} {...props} soundOff={soundOff} onSayDone={onSayDone} />; break;
     case 'meaning': body = <MeaningExercise key={key} ex={ex} {...props} />; break;
     case 'dutch': body = <DutchExercise key={key} ex={ex} {...props} />; break;
     case 'listen': body = <ListenExercise key={key} ex={ex} {...props} />; break;
@@ -1067,7 +1067,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     case 'build': body = <BuildExercise key={key} ex={ex} {...props} />; break;
     case 'type': body = <TypeExercise key={key} ex={ex} {...props} />; break;
     case 'chat': body = <ChatExercise key={key} ex={ex} {...props} />; break;
-    case 'tip': body = <TipCard key={key} ex={ex} {...props} soundOff={soundOff} onSayShown={onSayShown} />; break;
+    case 'tip': body = <TipCard key={key} ex={ex} {...props} soundOff={soundOff} onSayDone={onSayDone} />; break;
     case 'saying': body = <SayingCard key={key} ex={ex} {...props} />; break;
     case 'klank': body = <KlankStep key={key} ex={ex} {...props} soundOff={soundOff} />; break;
     case 'situation': body = <SituationExercise key={key} ex={ex} {...props} />; break;
@@ -1081,7 +1081,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     case 'truefalse': body = <TrueFalse key={key} ex={ex} {...props} />; break;
     case 'whatdo': body = <WhatDo key={key} ex={ex} {...props} />; break;
     case 'whoask': body = <WhoAsk key={key} ex={ex} {...props} />; break;
-    case 'model': body = <ModelLine key={key} ex={ex} {...props} soundOff={soundOff} onSayShown={onSayShown} />; break;
+    case 'model': body = <ModelLine key={key} ex={ex} {...props} soundOff={soundOff} onSayDone={onSayDone} />; break;
     case 'payslip': body = <PayslipStep key={key} ex={ex} {...props} />; break;
     case 'card': body = <CardStep key={key} ex={ex} {...props} />; break;
   }
@@ -1462,7 +1462,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
                   Continue: its word only until it was used once; then the arrow alone. */}
               {!(goIsContinue && knowsGo) && <Bi className="btn-label" text={ui(goIsContinue ? 'continue' : 'check', lang)} />}
               <ButtonBlock icon={(checked && swapped) || autoContinue ? 'next' : 'check'} />
-              {/* Held: all grey until "Zeg het hardop" shows, then filling up until it can be tapped (src/components/GoFill.tsx). */}
+              {/* Held: all grey until "Zeg het hardop" is done, then filling in half a second (src/components/GoFill.tsx). */}
               {held && <GoFill ms={GO_HOLD_MAX_MS} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}
             </button>}
           </div>

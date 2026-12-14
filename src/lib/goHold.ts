@@ -6,18 +6,24 @@ import type { Exercise } from './exercises';
  * Continue comes a little later on a card that asks to say something out loud (the owner,
  * 17 November 2026): the learner first sees "Zeg het hardop" (src/lib/sayAloud.ts), is then more
  * inclined to say it, and only after that is Continue there. A soft nudge, never a lock:
- *  - Continue is there GO_DELAY_MS after the say-it line has shown, and at the latest GO_HOLD_MAX_MS
- *    after the card came (the line shows by itself after a sound that never ends: SAY_FALLBACK_MS);
+ *  - Continue waits until "Zeg het hardop" is done: the bar under the line that gives the time to
+ *    say it (turnMs, 1.6 to 6 s) is full (the owner, 14 December 2026: "pas vullen als zeg het
+ *    hardop klaar is"). Then it fills in GO_DELAY_MS (half a second: "heel snel") and can be tapped;
+ *  - at the latest GO_HOLD_MAX_MS after the card came, so nobody is ever stuck (a sound that never
+ *    ends, no "Zeg het hardop" at all);
  *  - only the first time a card comes by: a repeat, or going back to it, has Continue at once;
  *  - only on a card that really shows the line (goHoldId): the Dutch course has none on its word cards.
- * Continue is there at once while it waits: grey and not tappable until "Zeg het hardop" shows, then
- * filling up like a progress bar in GO_DELAY_MS until it can be tapped (src/components/GoFill.tsx;
- * the owner, 14 December 2026). When the line is late, the fill starts by itself so that it is full
- * at GO_HOLD_MAX_MS. Nothing moves.
+ * Continue is there at once while it waits: grey and not tappable, then filling like a progress bar
+ * (src/components/GoFill.tsx). Nothing moves.
  */
-// Shorter since 23 November 2026 (the owner: the line and Continue came too late): 1500 -> 800 and 5000 -> 3000.
-export const GO_DELAY_MS = 800;
-export const GO_HOLD_MAX_MS = 3000;
+// 23 November 2026: 1500 -> 800 ms after the line, at most 3 s. 14 December 2026 (the owner): only
+// once "Zeg het hardop" is done, then quickly: 500 ms after its bar is full.
+export const GO_DELAY_MS = 500;
+/**
+ * The longest wait: the line shows by itself after a sound that never ends (SAY_FALLBACK_MS, 8 s),
+ * and its bar takes at most 6 s (turnMs): Continue is there by then in any case.
+ */
+export const GO_HOLD_MAX_MS = 15_000;
 
 /** The cards whose Continue came once: they are not held again (a repeat, or going back). */
 const opened = new Set<string>();
@@ -33,8 +39,8 @@ export function forgetGoHolds(): void {
 }
 
 export interface GoHold {
-  /** The say-it line has shown: Continue comes GO_DELAY_MS later (at the first call only). */
-  shown: () => void;
+  /** "Zeg het hardop" is done (its bar is full): Continue comes GO_DELAY_MS later (at the first call only). */
+  done: () => void;
   /** The card is left: nothing opens, and it counts as not seen yet. */
   stop: () => void;
 }
@@ -43,27 +49,27 @@ export interface GoHold {
  * Starts holding the Continue of the card `id`. `onOpen` is told once, when Continue may show.
  */
 export function startGoHold(id: string, onOpen: () => void): GoHold {
-  let done = false;
+  let over = false;
   let afterLine: ReturnType<typeof setTimeout> | undefined;
   const clear = () => {
     clearTimeout(longest);
     clearTimeout(afterLine);
   };
   const open = () => {
-    if (done) return;
-    done = true;
+    if (over) return;
+    over = true;
     clear();
     opened.add(id);
     onOpen();
   };
   const longest = setTimeout(open, GO_HOLD_MAX_MS);
   return {
-    shown: () => {
-      if (done || afterLine !== undefined) return;
+    done: () => {
+      if (over || afterLine !== undefined) return;
       afterLine = setTimeout(open, GO_DELAY_MS);
     },
     stop: () => {
-      done = true;
+      over = true;
       clear();
     },
   };

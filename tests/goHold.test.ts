@@ -10,14 +10,15 @@ import { rulesUnits } from '../src/content/regels';
 import { getHelpLanguage } from '../src/i18n/all';
 import { uiNl } from '../src/i18n/nl';
 import { forgetGoHolds, GO_DELAY_MS, GO_HOLD_MAX_MS, goClass, goHeld, goHoldId, goOpenedKey, shouldHoldGo, startGoHold } from '../src/lib/goHold';
-import { SAY_FALLBACK_MS } from '../src/lib/sayAloud';
+import { SAY_FALLBACK_MS, turnMs } from '../src/lib/sayAloud';
 import { loadPictures } from '../src/pictures';
 
 /*
  * Continue comes a little later on a card that asks to say something out loud (the owner,
  * 17 November 2026; src/lib/goHold.ts): the learner first sees "Zeg het hardop", is then more
  * inclined to say it, and only after that is Continue there. A soft nudge, never a lock:
- *  - Continue waits GO_DELAY_MS after the line has shown, and never longer than GO_HOLD_MAX_MS in all;
+ *  - Continue waits until "Zeg het hardop" is done (its bar is full), then GO_DELAY_MS (half a
+ *    second, the owner, 14 December 2026), and never longer than GO_HOLD_MAX_MS in all;
  *  - only the first time a card comes by (a repeat, or going back, has Continue at once);
  *  - only on a card that really shows the line (the Dutch course has none on its word cards).
  */
@@ -26,24 +27,24 @@ beforeEach(() => { vi.useFakeTimers(); forgetGoHolds(); });
 afterEach(() => { vi.useRealTimers(); });
 
 describe('the wait', () => {
-  it('is short, and ends before the say-it line would give up on a sound that never ends', () => {
-    expect(GO_DELAY_MS).toBe(800);
-    expect(GO_HOLD_MAX_MS).toBeGreaterThan(GO_DELAY_MS);
-    expect(GO_HOLD_MAX_MS).toBeLessThan(SAY_FALLBACK_MS);
+  it('is quick once "Zeg het hardop" is done, and the longest wait covers the slowest one (a late line, the longest bar)', () => {
+    expect(GO_DELAY_MS).toBe(500);
+    expect(GO_HOLD_MAX_MS).toBeGreaterThanOrEqual(SAY_FALLBACK_MS + turnMs('een heel lange zin met veel lettergrepen erin') + GO_DELAY_MS);
+    expect(GO_HOLD_MAX_MS).toBeLessThanOrEqual(15_000);
   });
 
-  it('opens GO_DELAY_MS after the line has shown', () => {
+  it('opens GO_DELAY_MS after "Zeg het hardop" is done', () => {
     let open = 0;
     const hold = startGoHold('intro:w.hesje', () => { open += 1; });
     vi.advanceTimersByTime(1000);
-    hold.shown();
+    hold.done();
     vi.advanceTimersByTime(GO_DELAY_MS - 1);
     expect(open).toBe(0);
     vi.advanceTimersByTime(1);
     expect(open).toBe(1);
   });
 
-  it('opens anyway at the longest wait, when the line never shows (nobody gets stuck)', () => {
+  it('opens anyway at the longest wait, when "Zeg het hardop" never ends (nobody gets stuck)', () => {
     let open = 0;
     startGoHold('intro:w.hesje', () => { open += 1; });
     vi.advanceTimersByTime(GO_HOLD_MAX_MS - 1);
@@ -52,23 +53,24 @@ describe('the wait', () => {
     expect(open).toBe(1);
   });
 
-  it('never waits past the longest wait, also when the line shows late', () => {
+  it('never waits past the longest wait, also when "Zeg het hardop" is done late', () => {
     let open = 0;
     const hold = startGoHold('intro:w.hesje', () => { open += 1; });
     vi.advanceTimersByTime(GO_HOLD_MAX_MS - 500);
-    hold.shown(); // a normal wait would run to GO_HOLD_MAX_MS - 500 + GO_DELAY_MS, past the longest wait
-    vi.advanceTimersByTime(499);
+    vi.advanceTimersByTime(300);
+    hold.done(); // a normal wait would run to GO_HOLD_MAX_MS - 200 + GO_DELAY_MS, past the longest wait
+    vi.advanceTimersByTime(199);
     expect(open).toBe(0);
     vi.advanceTimersByTime(1);
     expect(open).toBe(1);
   });
 
-  it('counts from the first time the line shows, not from every time', () => {
+  it('counts from the first time it is done, not from every time', () => {
     let open = 0;
     const hold = startGoHold('intro:w.hesje', () => { open += 1; });
-    hold.shown();
+    hold.done();
     vi.advanceTimersByTime(1000);
-    hold.shown();
+    hold.done();
     vi.advanceTimersByTime(500);
     expect(open).toBe(1);
   });
@@ -76,7 +78,7 @@ describe('the wait', () => {
   it('opens once, whatever comes after', () => {
     let open = 0;
     const hold = startGoHold('intro:w.hesje', () => { open += 1; });
-    hold.shown();
+    hold.done();
     vi.advanceTimersByTime(GO_HOLD_MAX_MS * 2);
     expect(open).toBe(1);
   });
@@ -84,7 +86,7 @@ describe('the wait', () => {
   it('a card that is left before it opens does not open (and stays to be held next time)', () => {
     let open = 0;
     const hold = startGoHold('intro:w.hesje', () => { open += 1; });
-    hold.shown();
+    hold.done();
     hold.stop();
     vi.advanceTimersByTime(GO_HOLD_MAX_MS * 2);
     expect(open).toBe(0);
@@ -96,7 +98,7 @@ describe('only the first time a card comes by', () => {
   it('holds a new card, and not the same card again once Continue was there', () => {
     expect(shouldHoldGo('tip:c.gear')).toBe(true);
     const hold = startGoHold('tip:c.gear', () => {});
-    hold.shown();
+    hold.done();
     vi.advanceTimersByTime(GO_DELAY_MS);
     expect(shouldHoldGo('tip:c.gear')).toBe(false);
     expect(shouldHoldGo('tip:c.other')).toBe(true);
@@ -168,7 +170,7 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
 
   it('is not held on a card that was held before (a repeat, or going back): no class at all', () => {
     const hold = startGoHold('intro:w.hesje', () => {});
-    hold.shown();
+    hold.done();
     vi.advanceTimersByTime(GO_DELAY_MS);
     expect(goHeld('intro:w.hesje', '7', '')).toBe(false);
     expect(goClass('intro:w.hesje', '7', '')).toBe('');
@@ -194,12 +196,12 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
     expect(src).toContain('goHeld(holdId, key, goOpened)');
     expect(src).toContain('goClass(holdId, key, goOpened)');
     expect(src).toContain('disabled={!answer || held}');
-    // While held: all grey until this card's say-it line showed, then filling in GO_DELAY_MS.
+    // While held: all grey until this card's "Zeg het hardop" is done, then filling in GO_DELAY_MS.
     expect(src).toContain('{held && <GoFill ms={GO_HOLD_MAX_MS} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}');
     expect(src).toContain('if (held) return;');
-    // Each card that shows "Zeg het hardop" tells the player when its line has shown.
-    expect(src).toMatch(/<IntroCard [^>]*onSayShown=\{onSayShown\}/);
-    expect(src).toMatch(/<TipCard [^>]*onSayShown=\{onSayShown\}/);
-    expect(src).toMatch(/<ModelLine [^>]*onSayShown=\{onSayShown\}/);
+    // Each card that shows "Zeg het hardop" tells the player when it is done (its bar is full).
+    expect(src).toMatch(/<IntroCard [^>]*onSayDone=\{onSayDone\}/);
+    expect(src).toMatch(/<TipCard [^>]*onSayDone=\{onSayDone\}/);
+    expect(src).toMatch(/<ModelLine [^>]*onSayDone=\{onSayDone\}/);
   });
 });
