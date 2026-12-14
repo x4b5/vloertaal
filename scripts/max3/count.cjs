@@ -4,7 +4,9 @@
  *
  * Opens each named state in Chromium, counts the visible, enabled, tappable elements (in view or
  * reachable by scrolling), leaves out the fixed chrome (the bottom nav, the lesson ✕, the back
- * arrow `.chrome-back`, the "Melden" flag `.lesson-report` and its switch `.about-tester`, and the small
+ * arrow `.chrome-back`, the "Melden" flag `.lesson-report` and its switch `.about-tester`, the coach's
+ * "NL" button in the lesson's header `.lesson-nl` (the Dutch under every text, for who reads along; the
+ * owner, 14 December 2026: a header tool like the ✕ and the flag, not a choice), and the small
  * way out "Ik kan nu niet luisteren" `.skip-sound`, owner's choice 31 October 2026, and its twin in the test
  * "Wat ken je al?", "Ik weet het niet" `.toets-idk`, stap 3) and speaker/play buttons, and
  * prints screen -> count -> elements with PASS/FAIL against the limit.
@@ -1230,7 +1232,7 @@ function countInPage() {
     // Fixed chrome: the lesson ✕ and the back arrow (same component, same corner everywhere), and
     // the "Iets melden" flag (a tool, not a step of the lesson; src/lib/report.ts), and its
     // switch at the bottom of Over (after the credits, like the flag a tool).
-    if (el.matches('.lesson-close') || el.matches('.lesson-report') || el.matches('.about-tester') || el.matches('.skip-sound') || el.matches('.toets-idk') || (el.closest('.player-top') && el.getAttribute('aria-label') === 'Quit lesson') || el.matches('.chrome-back')) { chrome.push(item); continue; }
+    if (el.matches('.lesson-close') || el.matches('.lesson-report') || el.matches('.lesson-nl') || el.matches('.about-tester') || el.matches('.skip-sound') || el.matches('.toets-idk') || (el.closest('.player-top') && el.getAttribute('aria-label') === 'Quit lesson') || el.matches('.chrome-back')) { chrome.push(item); continue; }
     if (transparent(el)) { hiddenTappables.push(item); continue; }
     const al = el.getAttribute('aria-label') || '';
     if (/(^|\s)help-say(\s|$)/.test(cls)) { helpSpeakers.push(item); continue; }
