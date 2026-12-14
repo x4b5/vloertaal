@@ -309,10 +309,10 @@ export function WhoAsk({ ex, lang, locked, onAnswer, verdict, run, misses }: Rul
 }
 
 /** "Zo zeg je het": the situation, and the Dutch sentence "you" say, in a speech bubble. */
-export function ModelLine({ ex, lang, onAnswer, soundOff = false, onSayShown }: RuleProps<'model'> & {
+export function ModelLine({ ex, lang, onAnswer, soundOff = false, onSayDone }: RuleProps<'model'> & {
   soundOff?: boolean;
-  /** The say-it line has shown: Continue comes a moment later (src/lib/goHold.ts). */
-  onSayShown?: () => void;
+  /** "Zeg het hardop" is done (its bar is full): Continue fills then (src/lib/goHold.ts). */
+  onSayDone?: () => void;
 }) {
   const { step } = ex;
   // "Zeg het hardop" under the sentence (the owner, 5 November 2026), in Dutch only: it plays by
@@ -320,7 +320,7 @@ export function ModelLine({ ex, lang, onAnswer, soundOff = false, onSayShown }: 
   // The speed chosen on the slider (src/lib/speakSpeed.ts), shared with the other cards that have one.
   const [speed] = useSpeakSpeed();
   const sayLine = useSayAloud(step.nl, sayMode(soundOff, surelySilent(step.nl)), () => 0);
-  useEffect(() => { if (sayLine.shown) onSayShown?.(); }, [sayLine.shown]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (sayLine.done) onSayDone?.(); }, [sayLine.done]); // eslint-disable-line react-hooks/exhaustive-deps
   // "You" say it: a neutral person icon, with the voice of the learner's character. A recording
   // of the exact sentence is used when there is one (most "Zo zeg je het" lines of the course
   // tips have one); otherwise the phone's voice.

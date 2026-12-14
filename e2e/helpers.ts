@@ -82,6 +82,10 @@ export async function lessonStep(page: Page): Promise<void> {
   // "Schrijf wat je hoort": a word typed (right or wrong, as above); then Check is Continue's button.
   const typing = body.locator('input.type-input:not([readonly])');
   if ((await typing.isVisible()) && !(await typing.inputValue())) return typing.fill('x');
+  // "Zeg het zo" of a tip: a hand points at the speaker; listen first, as a learner does. "Zeg het
+  // hardop" starts then, and Continue fills once it is done (src/lib/goHold.ts).
+  const hand = body.locator('.tip-speak-hand');
+  if (await hand.isVisible()) return body.locator('.tip-speak .speak-glyph').click();
   // "Hoe zeg je het?" in a Klanken lesson: Continue comes after the word's speaker is played.
   for (const sel of ['.say-aloud-instead', '.situation-show', '.klank-step .klank-word .speak']) {
     const b = body.locator(sel);
@@ -124,8 +128,9 @@ export async function lessonStep(page: Page): Promise<void> {
   }
   const choice = body.locator('.choice:not([aria-disabled="true"])').first();
   if (await choice.isVisible()) return tapUntilChanged(page, choice);
-  // Nothing to tap yet (a screen still coming in): wait until something is.
-  await expect(page.locator('.player-foot .btn-go:not([disabled]), .player-body > .ex-slide .choice, .player-body > .ex-slide .tile-with-say, .player-body > .ex-slide .say-aloud-instead, .player-body > .ex-slide .situation-show, .player-body > .ex-slide .klank-step .klank-word .speak, .result-screen').first()).toBeVisible();
+  // Nothing to tap yet (a screen still coming in, or Continue waiting for "Zeg het hardop" to be
+  // done: GO_HOLD_MAX_MS, 15 s, at the longest): wait until something is.
+  await expect(page.locator('.player-foot .btn-go:not([disabled]), .player-body > .ex-slide .choice, .player-body > .ex-slide .tile-with-say, .player-body > .ex-slide .say-aloud-instead, .player-body > .ex-slide .situation-show, .player-body > .ex-slide .klank-step .klank-word .speak, .result-screen').first()).toBeVisible({ timeout: 16_000 });
 }
 
 /** Plays the open lesson to its end (the result screen). */
