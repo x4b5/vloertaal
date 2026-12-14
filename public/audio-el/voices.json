@@ -19689,7 +19689,8 @@
     "t.opgeschreven": "opgeschreven",
     "t.gefietst": "gefietst",
     "t.uitgestapt": "uitgestapt",
-    "t.begonnen": "begonnen"
+    "t.begonnen": "begonnen",
+    "t.gebroken": "gebroken"
    },
    "takes": {
     "w.hallo": 3,
@@ -26249,7 +26250,8 @@
     "t.opgeschreven": 3,
     "t.gefietst": 3,
     "t.uitgestapt": 3,
-    "t.begonnen": 3
+    "t.begonnen": 3,
+    "t.gebroken": 3
    }
   },
   {
@@ -45955,7 +45957,8 @@
     "t.opgeschreven": "opgeschreven",
     "t.gefietst": "gefietst",
     "t.uitgestapt": "uitgestapt",
-    "t.begonnen": "begonnen"
+    "t.begonnen": "begonnen",
+    "t.gebroken": "gebroken"
    },
    "takes": {
     "w.hallo": 3,
@@ -52515,7 +52518,8 @@
     "t.opgeschreven": 3,
     "t.gefietst": 3,
     "t.uitgestapt": 3,
-    "t.begonnen": 3
+    "t.begonnen": 3,
+    "t.gebroken": 3
    }
   },
   {
