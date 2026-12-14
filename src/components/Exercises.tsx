@@ -1234,7 +1234,10 @@ export function ChatExercise(props: Props<'chat'>) {
 function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'chat'>) {
   const { prompt, reply } = ex.dialogue;
   const [picked, setPicked] = useState<ChatLine | null>(null);
-  const mine = picked && locked ? (picked.id === reply.id ? 'right' : 'wrong') : '';
+  // Once answered, the bubble has the right reply, also after a wrong pick (the owner, 14 December
+  // 2026: only the right answer, shown once and said). The feedback below says it was wrong.
+  const said = picked && locked ? reply : picked;
+  const mine = picked && locked ? 'right' : '';
   // The colleague asks; "you" are a neutral person icon (MeAvatar), speaking with a voice that
   // follows the gender question (lib/voices.ts learnerVoice). The colleague talks while the line plays.
   const myVoice = learnerVoice(lang?.gender);
@@ -1286,10 +1289,12 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
           <div className={`chat-bubble chat-bubble-me ${mine}`} aria-live="polite">
             {/* Word by word light (the owner, 9 December 2026): the reply lights up as it is said. */}
             {/* With its own speaker, as the colleague's line (the owner, 9 December 2026): hear the reply again. */}
-            {picked ? (
+            {said ? (
               <>
-                <span className="chat-line" lang="nl"><SpokenWords text={picked.nl} /></span>
-                <SpeakButton glyph text={picked.nl} help={lang} voice={myVoice} />
+                <span className="chat-line" lang="nl"><SpokenWords text={said.nl} /></span>
+                <SpeakButton glyph text={said.nl} help={lang} voice={myVoice} />
+                {/* After the answer its meaning is here, once (the choices are gone then). */}
+                {locked && <ChatMeaning line={said} lang={lang} />}
               </>
             ) : <span className="chat-blank" aria-hidden />}
           </div>
@@ -1305,7 +1310,9 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
 function ChatReversed({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'chat'>) {
   const { prompt, reply } = ex.dialogue;
   const [picked, setPicked] = useState<ChatLine | null>(null);
-  const theirs = picked && locked ? (picked.id === prompt.id ? 'right' : 'wrong') : '';
+  // Once answered, the bubble has the right question, also after a wrong pick (as ChatForward).
+  const asked = picked && locked ? prompt : picked;
+  const theirs = picked && locked ? 'right' : '';
   const myVoice = learnerVoice(lang?.gender);
   const them = castFor(prompt.id, colleaguesOf(lang?.gender));
   // "You" say your answer first; after a right pick the colleague's question is said.
@@ -1320,10 +1327,11 @@ function ChatReversed({ ex, lang, locked, onAnswer, verdict, run, misses }: Prop
         <div className="chat-row chat-them">
           <span className="chat-char"><Character who={them} mood={moodFor(verdict, 'idle', true)} talking={themTalking && !meTalking} /></span>
           <div className={`chat-bubble chat-bubble-ask ${theirs}`} aria-live="polite">
-            {picked ? (
+            {asked ? (
               <>
-                <span className="chat-line" lang="nl"><SpokenWords text={picked.nl} /></span>
-                <SpeakButton glyph text={picked.nl} help={lang} voice={voiceFor(them)} />
+                <span className="chat-line" lang="nl"><SpokenWords text={asked.nl} /></span>
+                <SpeakButton glyph text={asked.nl} help={lang} voice={voiceFor(them)} />
+                {locked && <ChatMeaning line={asked} lang={lang} />}
               </>
             ) : <span className="chat-blank chat-blank-q" aria-hidden>?</span>}
           </div>
@@ -1346,12 +1354,28 @@ function ChatReversed({ ex, lang, locked, onAnswer, verdict, run, misses }: Prop
   );
 }
 
-/** The three lines to pick from in a chat, each with its own speaker (hearing never picks it). */
+/** A picked line's meaning under it in the chat, after the answer (with "Voorlezen" in the help language). */
+function ChatMeaning({ line, lang }: { line: ChatLine; lang?: HelpLanguage }) {
+  return (
+    <span className="chat-hint">
+      <Bi text={gloss(line.id, line.en, lang)} />
+      <ModeSay text={gloss(line.id, line.en, lang).help} lang={lang} />
+    </span>
+  );
+}
+
+/**
+ * The three lines to pick from in a chat, each with its own speaker (hearing never picks it). Gone
+ * once answered (the owner, 14 December 2026: "Ik heet Sara." stood there twice): the speech bubble
+ * then has the right line, with its meaning, also after a wrong pick (the feedback below says it
+ * was wrong), and it is said aloud (LessonPlayer). So the answer is on the screen once.
+ */
 function ChatChoices({ ex, lang, locked, onAnswer, correctId, voice, onPick }: Pick<Props<'chat'>, 'ex' | 'lang' | 'locked' | 'onAnswer'> & {
   correctId: string;
   voice: Parameters<typeof speak>[3];
   onPick: (o: ChatLine) => void;
 }) {
+  if (locked) return null;
   return (
     <ChoiceGrid
       className="choices-rows chat-choices"
@@ -1372,18 +1396,13 @@ function ChatChoices({ ex, lang, locked, onAnswer, correctId, voice, onPick }: P
             <PlayName text={o.nl} help={lang} />
             <SpeakerIcon size={24} />
           </button>
-          {/* "Voorlezen": after the answer every line says what it means, and that can be heard
-              in the help language too (before, it would give the answer away). */}
-          {locked && <ModeSay text={gloss(o.id, o.en, lang).help} lang={lang} />}
         </span>
       )}
-      // After Check every line says what it means (before, that would give the answer away).
-      // Each line lights up word by word while it is said: by its own speaker, or the right one
-      // after the answer (the owner, 9 December 2026).
+      // No meaning here: before the answer it would give it away, after it the choices are gone.
+      // Each line lights up word by word while its own speaker says it (the owner, 9 December 2026).
       render={(o) => (
         <span className="choice-text">
           <span lang="nl" className="choice-nl"><SpokenWords text={o.nl} /></span>
-          {locked && <Bi className="choice-gloss" text={gloss(o.id, o.en, lang)} />}
         </span>
       )}
     />
