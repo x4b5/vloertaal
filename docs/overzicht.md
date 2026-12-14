@@ -9,7 +9,7 @@ Vijf lijsten, in gewone taal:
 1. [Wat staat aan en uit](#1-wat-staat-aan-en-uit): 6 schakelaars
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
 3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 18 momenten
-4. [Alle schermen](#4-alle-schermen): 33 schermen
+4. [Alle schermen](#4-alle-schermen): 34 schermen
 5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 50 plekken
 
 ## 1. Wat staat aan en uit
@@ -126,7 +126,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 ### De vier tabbladen onderaan
 
 - Route: het lespad met de volgende les.
-- Hulp: noodzinnen, tips, klanken, en "Voor je begeleider".
+- Hulp: noodzinnen, tips, klanken, "Voor je begeleider", en meer Nederlands buiten de app.
 - Instellingen.
 - Over: wie erachter zit, privacy, wat is er nieuw.
 
@@ -178,6 +178,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | **Hoe zeg je het?** | Alle klankkaarten. | Hulp. |
 | **Eén klank** | Eén klankkaart, met de mond. | Hoe zeg je het? |
 | **Sociale kaart** | Instanties in de regio. Alleen met een regio gekozen. | Hulp. |
+| **Meer Nederlands, buiten de app** | Tips om ook buiten de app Nederlands te oefenen, met links naar sites. In België ook IK DOE MEE. | Hulp. |
 
 ### Toets
 

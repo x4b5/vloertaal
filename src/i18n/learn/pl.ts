@@ -17,6 +17,15 @@ const t: CultureTranslation = {
     sayAloudInstead: "Zamiast tego powiedz to na głos",
     wordsPractised: "Powtórzone słowa",
     reviewComplete: "Powtórka skończona!",
+    // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
+    moreDutch: "Więcej niderlandzkiego, poza aplikacją", // nieuw, nalezen (14 dec 2026)
+    moreDutchHint: "Ćwicz codziennie trochę, także poza aplikacją.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLibrary: "Biblioteka: zapytaj o kawiarnię językową. Tam rozmawiasz po niderlandzku z innymi ludźmi. Albo zapytaj o partnera językowego: kogoś, kto ćwiczy z tobą.", // nieuw, nalezen (14 dec 2026)
+    moreDutchIkdoemee: "Na tej stronie znajdziesz zajęcia we Flandrii. Razem spacerujecie, gotujecie albo rozmawiacie. Tak ćwiczysz niderlandzki.", // nieuw, nalezen (14 dec 2026)
+    moreDutchMusic: "Muzyka: słuchaj piosenek po niderlandzku. Śpiewaj z nimi, nawet jeśli nie wszystko rozumiesz.", // nieuw, nalezen (14 dec 2026)
+    moreDutchFilms: "Filmy i seriale: włącz niderlandzkie napisy. Wtedy słyszysz i czytasz słowa jednocześnie.", // nieuw, nalezen (14 dec 2026)
+    moreDutchBooks: "Książki dla dzieci: przeczytaj książkę dla dzieci. Zdania są krótkie, a słowa łatwe.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLetters: "Darmowa aplikacja do trudnych listów. Robisz zdjęcie listu. Aplikacja mówi prostymi słowami, co w nim jest. Najpierw zakryj swoje imię, nazwisko i adres.", // nieuw, nalezen (14 dec 2026)
   },
   gloss: {
     'c.hello.a.why': "Na pożegnanie odpowiada się pożegnaniem.",

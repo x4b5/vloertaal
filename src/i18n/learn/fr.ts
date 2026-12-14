@@ -17,6 +17,15 @@ const t: CultureTranslation = {
     sayAloudInstead: "Dis-le plutôt à voix haute",
     wordsPractised: "Mots pratiqués",
     reviewComplete: "Révision terminée !",
+    // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
+    moreDutch: "Plus de néerlandais, en dehors de l’appli", // nieuw, nalezen (14 dec 2026)
+    moreDutchHint: "Entraîne-toi un peu chaque jour, aussi en dehors de l’appli.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLibrary: "La bibliothèque : demande s’il y a un café des langues. Là, tu parles néerlandais avec d’autres personnes. Ou demande un partenaire de langue : quelqu’un qui s’entraîne avec toi.", // nieuw, nalezen (14 dec 2026)
+    moreDutchIkdoemee: "Sur ce site, tu trouves des activités en Flandre. Vous marchez, cuisinez ou parlez ensemble. C’est comme ça que tu pratiques le néerlandais.", // nieuw, nalezen (14 dec 2026)
+    moreDutchMusic: "La musique : écoute des chansons en néerlandais. Chante avec, même si tu ne comprends pas tout.", // nieuw, nalezen (14 dec 2026)
+    moreDutchFilms: "Films et séries : mets les sous-titres en néerlandais. Comme ça, tu entends et tu lis les mots en même temps.", // nieuw, nalezen (14 dec 2026)
+    moreDutchBooks: "Livres pour enfants : lis un livre pour enfants. Les phrases sont courtes et les mots sont faciles.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLetters: "Une appli gratuite pour les lettres difficiles. Tu prends une photo de la lettre. L’appli dit avec des mots simples ce qui est écrit. Cache d’abord ton nom et ton adresse.", // nieuw, nalezen (14 dec 2026)
   },
   gloss: {
     'c.hello.a.why': "À un au revoir, on répond par un au revoir.",

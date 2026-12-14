@@ -1,3 +1,4 @@
+import { MoreDutch, MoreDutchLink } from '../components/MoreDutch';
 import { tipForLesson } from '../content/culture';
 import { applyCalm } from '../lib/calm';
 import { withSfeer } from '../lib/play';
@@ -235,6 +236,16 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // path and All topics, its Sociale kaart on the Hulp tab. /?shot=socialmap is the map itself.
   const rp = q.get('region');
   const region: RegionChoice | undefined = isRegionChoice(rp) ? rp : undefined;
+  // "Meer Nederlands, buiten de app": /?shot=moredutch (&country=be: with IK DOE MEE).
+  if (shot === 'moredutch') {
+    const l = getHelpLanguage(lang as LangCode, gender);
+    return (
+      <>
+        <MoreDutch lang={l} country={q.get('country') === 'be' ? 'be' : undefined} onBack={() => {}} />
+        <BottomNav current="words" onTab={() => {}} lang={l} />
+      </>
+    );
+  }
   if (shot === 'socialmap') {
     const l = getHelpLanguage(lang as LangCode, gender);
     return (
@@ -309,7 +320,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
     const progress = { ...emptyProgress, onboarded: true, helpLang: (lang as LangCode) ?? null, sector, region, quiet, completed: done, gender, gelukt };
     const l = getHelpLanguage(lang as LangCode, gender);
     const zl = regionOf(region);
-    const mapLink = zl ? <SocialMapLink region={zl} lang={l} onOpen={() => {}} /> : undefined;
+    const mapLink = <><MoreDutchLink lang={l} onOpen={() => { location.search = `?shot=moredutch&lang=${lang ?? ''}`; }} />{zl && <SocialMapLink region={zl} lang={l} onOpen={() => {}} />}</>;
     if (shot === 'words' && lang === 'nl') {
       // The Hulp tab of the work-rules track ("Wie bel je?"); &shelf=1 is "Alle regels".
       if (q.get('shelf') === '1') return <RulesShelf progress={progress} lang={l} onBack={() => {}} />;

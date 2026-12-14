@@ -17,6 +17,15 @@ const t: CultureTranslation = {
     sayAloudInstead: "Kor u dheh beddelkeeda", // nieuw, nalezen // nagelezen AI 28 nov
     wordsPractised: "Ereyada lagu tababaray", // nieuw, nalezen // nagelezen AI 28 nov
     reviewComplete: "Dib-u-eegistu way dhammaatay!", // nieuw, nalezen // nagelezen AI 28 nov
+    // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
+    moreDutch: "Af-Holandiis dheeraad ah, barnaamijka dibaddiisa", // nieuw, nalezen (14 dec 2026)
+    moreDutchHint: "Maalin kasta wax yar ku tababar, barnaamijka dibaddiisana.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLibrary: "Maktabadda: weydii kafeega luqadda. Halkaas waxaad Af-Holandiis kula hadashaa dad kale. Ama weydii saaxiib luqadeed: qof kula tababarta.", // nieuw, nalezen (14 dec 2026)
+    moreDutchIkdoemee: "Boggan waxaad ka heleysaa hawlo ka dhaca Flanders. Wada socod, wada karin ama wada hadal ayaad samaysaan. Sidaas ayaad Af-Holandiis ugu tababarataa.", // nieuw, nalezen (14 dec 2026)
+    moreDutchMusic: "Muusig: dhegayso heeso Af-Holandiis ah. La qaad, xitaa haddii aadan wax walba fahmin.", // nieuw, nalezen (14 dec 2026)
+    moreDutchFilms: "Filimo iyo musalsallo: daar qoraalka Af-Holandiiska ah ee shaashadda hoose. Markaas ereyada waad maqashaa oo akhrisaa isku mar.", // nieuw, nalezen (14 dec 2026)
+    moreDutchBooks: "Buugaagta carruurta: akhri buug carruurta loogu talagalay. Weedhaha way gaaban yihiin, ereyaduna way fudud yihiin.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLetters: "Barnaamij bilaash ah oo loogu talagalay waraaqaha adag. Sawir ayaad ka qaadaysaa waraaqda. Barnaamijku wuxuu erayo fudud ku sheegaa waxa ku qoran. Marka hore qari magacaaga iyo cinwaankaaga.", // nieuw, nalezen (14 dec 2026)
   },
   gloss: {
     'c.hello.a.why': "Nabadgelyo waxaa looga jawaabaa nabadgelyo.", // nieuw, nalezen // nagelezen AI 22 nov
