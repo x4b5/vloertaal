@@ -155,7 +155,8 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
   it('is its normal self once it has opened, for that card only', () => {
     const opened = goOpenedKey('3', 'intro:w.hesje');
     expect(goHeld('intro:w.hesje', '3', opened)).toBe(false);
-    expect(goClass('intro:w.hesje', '3', opened)).toBe('');
+    // Its normal self, without the fade-in of a new Continue starting again.
+    expect(goClass('intro:w.hesje', '3', opened)).toBe('btn-filled');
     // The next card holds again (another place, or another card).
     expect(goHeld('intro:w.helm', '4', opened)).toBe(true);
   });
@@ -177,11 +178,15 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
     const css = readFileSync('src/styles.css', 'utf8');
     const rule = css.match(/\.btn\.btn-filling\s*\{([^}]*)\}/)?.[1] ?? '';
     expect(rule).toContain('pointer-events: none');
-    expect(rule).toContain('background: var(--disabled-bg)');
+    // Whole from the first frame (no fade-in), and its own yellow under the grey cover all along.
+    expect(rule).toContain('animation: none');
+    expect(rule).toContain('transition: none');
+    expect(rule).toContain('background: var(--yellow)');
     expect(rule).not.toContain('opacity: 0');
     expect(rule).not.toContain('visibility');
-    expect(css).toMatch(/\.go-fill \{[^}]*background: var\(--yellow\)[^}]*transform-origin: left center/);
-    expect(css).toContain("[dir='rtl'] .go-fill { transform-origin: right center; }");
+    expect(css).toMatch(/\.go-fill \{[^}]*background: var\(--disabled-bg\)[^}]*transform-origin: right center/);
+    expect(css).toContain("[dir='rtl'] .go-fill { transform-origin: left center; }");
+    expect(css).toContain('.btn.btn-filled { animation: none; }');
   });
 
   it('is what the lesson player uses for its footer button (held: invisible and not tappable)', () => {

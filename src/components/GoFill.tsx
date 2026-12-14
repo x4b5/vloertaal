@@ -7,13 +7,14 @@ import { useEffect, useLayoutEffect, useRef } from 'react';
  * button was invisible and appeared all at once, which confused: is there a button, and when?
  *
  * Put <GoFill> inside the button while it waits, and give the button the class `btn-filling`
- * (styles.css: grey, the content above the fill). When the wait is over the parent takes both away
- * and the button is its normal self.
+ * (styles.css): the button is whole and yellow from the first frame, under a grey cover (the
+ * GoFill) that gives way from the start side. When the wait is over the parent takes both away and
+ * the button is its normal self: the same yellow, so nothing flickers.
  *
  * `ms`: how long the fill takes. `hurry`: the wait turned out shorter (Continue on a say-it card
  * comes GO_DELAY_MS after "Zeg het hardop", src/lib/goHold.ts): from where it is, the fill then
  * runs full in `hurryMs`, so it never jumps. Without the Web Animations API (very old phones) the
- * button stays grey until the wait is over.
+ * button stays grey until the wait is over, then is yellow at once.
  */
 /** How much faster the fill runs so that, from `at` ms of `ms`, it is full in `hurryMs` (1: no hurry needed). */
 export function hurryRate(ms: number, at: number, hurryMs: number): number {
@@ -27,7 +28,8 @@ export function GoFill({ ms, hurry = false, hurryMs = 800 }: { ms: number; hurry
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el || typeof el.animate !== 'function') return undefined;
-    const a = el.animate([{ transform: 'scaleX(0)' }, { transform: 'scaleX(1)' }], { duration: ms, easing: 'linear', fill: 'forwards' });
+    // The grey cover gives way towards the end side, so the yellow under it fills from the start side.
+    const a = el.animate([{ transform: 'scaleX(1)' }, { transform: 'scaleX(0)' }], { duration: ms, easing: 'linear', fill: 'forwards' });
     anim.current = a;
     return () => { a.cancel(); anim.current = null; };
   }, [ms]);

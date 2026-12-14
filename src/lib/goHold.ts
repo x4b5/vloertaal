@@ -93,8 +93,11 @@ export function goHeld(id: string | undefined, key: string, opened: string): boo
 
 /**
  * The class of the footer button: grey and filling up while held (src/components/GoFill.tsx, the
- * owner, 14 December 2026: no longer invisible), else none.
+ * owner, 14 December 2026: no longer invisible); `btn-filled` once this card's fill is done (its
+ * normal self, without the fade-in of a new Continue playing again); else none.
  */
-export function goClass(id: string | undefined, key: string, opened: string): '' | 'btn-filling' {
-  return goHeld(id, key, opened) ? 'btn-filling' : '';
+export function goClass(id: string | undefined, key: string, opened: string): '' | 'btn-filling' | 'btn-filled' {
+  if (id === undefined) return '';
+  if (goHeld(id, key, opened)) return 'btn-filling';
+  return opened === goOpenedKey(key, id) ? 'btn-filled' : '';
 }
