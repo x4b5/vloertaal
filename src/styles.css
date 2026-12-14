@@ -400,8 +400,16 @@ h2 { font-size: 1.25rem; }
    invisible, but its place is kept, so nothing moves; then it comes in softly. Invisible by opacity,
    not visibility: the button is `disabled` meanwhile (no tap, no focus), and a screen reader still
    finds it, as "not available", instead of a card with no way on. */
-.btn-go.btn-held { opacity: 0; pointer-events: none; animation: none; }
-.btn-go.btn-came { animation: btn-came 0.4s var(--ease-out) both; }
+/* A button that waits a moment (src/components/GoFill.tsx, the owner, 14 December 2026): there at
+   once, grey and not tappable, while its own colour fills it from the start side like a progress
+   bar; full, it is its normal self (the class and the fill go). The content stays above the fill. */
+.btn.btn-filling { overflow: hidden; isolation: isolate; pointer-events: none; cursor: default; background: var(--disabled-bg); color: var(--on-yellow); border-color: var(--line); }
+.btn.btn-filling > :not(.go-fill) { z-index: 1; }
+.btn.btn-filling > :not(.go-fill):not(.btn-block) { position: relative; }
+.btn.btn-filling .btn-block { background: var(--line); color: var(--disabled-ink); }
+.btn.btn-filling .btn-label .bi-help, .btn.btn-filling .btn-label.bi-swap > .bi-help { color: inherit; opacity: 0.8; }
+.go-fill { position: absolute; inset: 0; z-index: 0; background: var(--yellow); transform: scaleX(0); transform-origin: left center; pointer-events: none; }
+[dir='rtl'] .go-fill { transform-origin: right center; }
 @keyframes btn-came { from { opacity: 0; } }
 @keyframes btn-in { from { opacity: 0.25; } }
 @keyframes btn-press { from { transform: scale(0.98); } }
@@ -487,8 +495,6 @@ h2 { font-size: 1.25rem; }
 .one-phone-say { display: flex; justify-content: center; min-height: 8px; margin-top: 10px; }
 .one-phone-ok { width: 100%; margin-top: 28px; }
 /* OK comes after the two sentences (src/components/OnePhone.tsx): its place is kept meanwhile. */
-.one-phone-ok.btn-held { opacity: 0; pointer-events: none; }
-.one-phone-ok.btn-came { animation: btn-came 0.4s var(--ease-out) both; }
 .sector-btn { min-height: 0; }
 .sector-icon {
   display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px;

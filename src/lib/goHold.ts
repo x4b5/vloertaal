@@ -10,7 +10,8 @@ import type { Exercise } from './exercises';
  *    after the card came (the line shows by itself after a sound that never ends: SAY_FALLBACK_MS);
  *  - only the first time a card comes by: a repeat, or going back to it, has Continue at once;
  *  - only on a card that really shows the line (goHoldId): the Dutch course has none on its word cards.
- * Continue keeps its place while it waits (the button is only invisible), so nothing moves.
+ * Continue is there at once while it waits: grey, not tappable, and filling up like a progress bar
+ * until it can be tapped (src/components/GoFill.tsx; the owner, 14 December 2026). Nothing moves.
  */
 // Shorter since 23 November 2026 (the owner: the line and Continue came too late): 1500 -> 800 and 5000 -> 3000.
 export const GO_DELAY_MS = 800;
@@ -90,9 +91,10 @@ export function goHeld(id: string | undefined, key: string, opened: string): boo
   return id !== undefined && opened !== goOpenedKey(key, id) && shouldHoldGo(id);
 }
 
-/** The class of the footer button: invisible while held, coming in softly once it opened, else none (styles.css). */
-export function goClass(id: string | undefined, key: string, opened: string): '' | 'btn-held' | 'btn-came' {
-  if (id === undefined) return '';
-  if (goHeld(id, key, opened)) return 'btn-held';
-  return opened === goOpenedKey(key, id) ? 'btn-came' : '';
+/**
+ * The class of the footer button: grey and filling up while held (src/components/GoFill.tsx, the
+ * owner, 14 December 2026: no longer invisible), else none.
+ */
+export function goClass(id: string | undefined, key: string, opened: string): '' | 'btn-filling' {
+  return goHeld(id, key, opened) ? 'btn-filling' : '';
 }

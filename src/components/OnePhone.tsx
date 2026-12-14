@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { Bi } from './Bi';
+import { GoFill } from './GoFill';
 import { ChromeHead } from './ChromeBack';
 import { HelpSay } from './HelpSay';
 import { WordPicture } from '../pictures';
@@ -14,8 +15,9 @@ import { WordPicture } from '../pictures';
  * should start without having seen this. In the help language, with its speaker.
  *
  * The button comes a little later (the owner, 12 December 2026): first the two sentences, so they
- * are read and not tapped away. Like Continue on a say-it card (src/lib/goHold.ts): it keeps its
- * place while it waits (only invisible, and `disabled`), so nothing moves, then it comes in softly.
+ * are read and not tapped away. Like Continue on a say-it card (src/lib/goHold.ts): it is there at
+ * once, grey and `disabled`, and fills up like a progress bar until it can be tapped
+ * (src/components/GoFill.tsx, the owner, 14 December 2026).
  */
 /** How long the OK button waits (ms) before it shows. */
 export const ONE_PHONE_OK_DELAY_MS = 2000;
@@ -44,11 +46,12 @@ export function OnePhoneScreen({ lang, onDone, onBack }: {
       <div className="one-phone-say"><HelpSay text={both} lang={lang} /></div>
       <button
         type="button"
-        className={`btn btn-primary one-phone-ok ${ready ? 'btn-came' : 'btn-held'}`}
+        className={`btn btn-primary one-phone-ok ${ready ? '' : 'btn-filling'}`}
         disabled={!ready}
         onClick={onDone}
       >
         <Bi text={ui('noticeOk', lang)} />
+        {!ready && <GoFill ms={ONE_PHONE_OK_DELAY_MS} />}
       </button>
     </div>
   );

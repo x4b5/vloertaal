@@ -75,6 +75,7 @@ import { PRIVACY_PATH } from '../lib/paths';
 import { AboutFooter } from './AboutFooter';
 import { aboutDutchRemembered, rememberAboutDutch } from '../lib/aboutDutch';
 import { WorkTry } from './WorkTry';
+import { GoFill } from './GoFill';
 import { ViewportProbe } from './ViewportProbe';
 import type { WorkTryLine } from '../lib/workTry';
 import type { Face } from '../lib/feel';
@@ -984,13 +985,16 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
   const shownRight = right;
   const shownNew = newWords;
   // A tap or Enter meant for the last exercise must not skip this screen: both are ignored for
-  // a moment (shorter with reduced motion), and the button fades in after about a second.
+  // a moment (shorter with reduced motion). Meanwhile Continue is grey and fills up like a progress
+  // bar (src/components/GoFill.tsx, the owner, 14 December 2026), so the wait can be seen.
   const still = stillMotion();
+  const waitMs = still ? 400 : 700;
   const ready = useRef(false);
+  const [goReady, setGoReady] = useState(false);
   useEffect(() => {
-    const t = window.setTimeout(() => { ready.current = true; }, still ? 400 : 700);
+    const t = window.setTimeout(() => { ready.current = true; setGoReady(true); }, waitMs);
     return () => window.clearTimeout(t);
-  }, [still]);
+  }, [waitMs]);
   const done = () => { if (ready.current) onDone(); };
   // The lesson's Continue is gone with the lesson: the focus goes to the title, so a screen
   // reader starts at "Lesson complete!" and the keyboard is not left on <body>.
@@ -1215,9 +1219,10 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
             </div>
           ) : (
           <div className="foot-actions">
-            <button type="button" className="btn btn-go btn-primary result-go" onClick={done} dir={rtl ? 'rtl' : undefined}>
+            <button type="button" className={`btn btn-go btn-primary result-go ${goReady ? '' : 'btn-filling'}`} onClick={done} dir={rtl ? 'rtl' : undefined} aria-disabled={goReady ? undefined : true}>
               <Bi className="btn-label" text={ui('continue', lang)} />
               <span className="btn-block" aria-hidden><ChevronIcon size={26} /></span>
+              {!goReady && <GoFill ms={waitMs} />}
             </button>
           </div>
           )}

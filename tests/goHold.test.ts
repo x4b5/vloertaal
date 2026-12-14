@@ -149,13 +149,13 @@ describe('goHoldId: which card holds Continue (the cards that show "Zeg het hard
 describe('the Continue button in the lesson (goHeld, goClass)', () => {
   it('is held on a card that holds, until it has opened', () => {
     expect(goHeld('intro:w.hesje', '3', '')).toBe(true);
-    expect(goClass('intro:w.hesje', '3', '')).toBe('btn-held');
+    expect(goClass('intro:w.hesje', '3', '')).toBe('btn-filling');
   });
 
-  it('comes in softly once it has opened, for that card only', () => {
+  it('is its normal self once it has opened, for that card only', () => {
     const opened = goOpenedKey('3', 'intro:w.hesje');
     expect(goHeld('intro:w.hesje', '3', opened)).toBe(false);
-    expect(goClass('intro:w.hesje', '3', opened)).toBe('btn-came');
+    expect(goClass('intro:w.hesje', '3', opened)).toBe('');
     // The next card holds again (another place, or another card).
     expect(goHeld('intro:w.helm', '4', opened)).toBe(true);
   });
@@ -173,12 +173,15 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
     expect(goClass('intro:w.hesje', '7', '')).toBe('');
   });
 
-  it('keeps a held Continue in the accessibility tree: invisible by opacity, never by visibility (a screen reader hears "not available", not nothing)', () => {
+  it('shows a held Continue grey and not tappable, filling up from the start side (the owner, 14 December 2026)', () => {
     const css = readFileSync('src/styles.css', 'utf8');
-    const rule = css.match(/\.btn-go\.btn-held\s*\{([^}]*)\}/)?.[1] ?? '';
-    expect(rule).toContain('opacity: 0');
+    const rule = css.match(/\.btn\.btn-filling\s*\{([^}]*)\}/)?.[1] ?? '';
     expect(rule).toContain('pointer-events: none');
+    expect(rule).toContain('background: var(--disabled-bg)');
+    expect(rule).not.toContain('opacity: 0');
     expect(rule).not.toContain('visibility');
+    expect(css).toMatch(/\.go-fill \{[^}]*background: var\(--yellow\)[^}]*transform-origin: left center/);
+    expect(css).toContain("[dir='rtl'] .go-fill { transform-origin: right center; }");
   });
 
   it('is what the lesson player uses for its footer button (held: invisible and not tappable)', () => {
@@ -186,6 +189,8 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
     expect(src).toContain('goHeld(holdId, key, goOpened)');
     expect(src).toContain('goClass(holdId, key, goOpened)');
     expect(src).toContain('disabled={!answer || held}');
+    // While held, the fill runs over the longest wait, and hurries once this card's say-it line showed.
+    expect(src).toContain('{held && <GoFill ms={GO_HOLD_MAX_MS} hurry={sayKey === key} hurryMs={GO_DELAY_MS} />}');
     expect(src).toContain('if (held) return;');
     // Each card that shows "Zeg het hardop" tells the player when its line has shown.
     expect(src).toMatch(/<IntroCard [^>]*onSayShown=\{onSayShown\}/);
