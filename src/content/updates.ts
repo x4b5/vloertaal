@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-14',
     items: [
+      'Moet je even wachten voordat je verder kunt? Dan staat de knop er meteen, eerst grijs. Hij loopt vol met geel, als een laadbalk. Is hij helemaal geel, dan kun je tikken. Zo zie je dat de knop komt, en hoe lang het nog duurt.',
       'Nieuw bij Hulp: "Meer Nederlands, buiten de app". Ideeën om elke dag een beetje te oefenen: een taalcafé of een taalmaatje via de bibliotheek, muziek, films met Nederlandse tekst in beeld en kinderboeken. Met de gratis app Lees Simpel voor moeilijke brieven. Werk je in België? Dan zie je ook IK DOE MEE: activiteiten in Vlaanderen waar je Nederlands oefent.',
     ],
   },

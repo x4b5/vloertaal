@@ -254,10 +254,12 @@ describe('"Use this one phone": a page of its own, the last of the first run (20
     expect(page.indexOf('Gebruik steeds')).toBeLessThan(page.indexOf('one-phone-ok'));
   });
 
-  it('holds the OK button back at first, so the two sentences are read before it can be tapped', () => {
+  it('holds the OK button back at first (grey, filling up), so the two sentences are read before it can be tapped', () => {
     const tr = getHelpLanguage('tr', 'f');
     const page = renderToStaticMarkup(createElement(OnePhoneScreen, { lang: tr, onDone: () => {}, onBack: () => {} }));
-    expect(page).toMatch(/class="[^"]*one-phone-ok[^"]*btn-held[^"]*"[^>]*disabled/);
+    expect(page).toMatch(/class="[^"]*one-phone-ok[^"]*btn-filling[^"]*"[^>]*disabled/);
+    // Grey, filling up until it can be tapped (src/components/GoFill.tsx).
+    expect(page).toContain('class="go-fill"');
     expect(ONE_PHONE_OK_DELAY_MS).toBeGreaterThanOrEqual(1500);
     expect(ONE_PHONE_OK_DELAY_MS).toBeLessThanOrEqual(3000);
   });
