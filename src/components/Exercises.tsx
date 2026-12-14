@@ -1,4 +1,4 @@
-import { createContext, type RefObject, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import { createContext, type RefObject, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { ChatLine } from '../content/types';
 import { sayingQuestion } from '../content/sayings';
 import { gloss, langTag, mapText, said as srText, saidLang, ui, type Bilingual } from '../i18n';
@@ -241,6 +241,13 @@ function Prompt({ text, quiet = false, kind }: { text: Bilingual; quiet?: boolea
   return say ? <div className="prompt-say">{heading}<HelpSay text={text.help} lang={text.lang} /></div> : heading;
 }
 
+/**
+ * The Dutch word comes this long after the card (the owner, 14 December 2026: "eerst het woord in
+ * de hulptaal, dan het Nederlandse woord met de uitspraak"): first the picture and the meaning, then
+ * the Dutch word appears under them and is said. Its place is kept meanwhile, so nothing moves.
+ */
+export const WORD_AFTER_MEANING_MS = 1000;
+
 export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Props<'intro'> & {
   /** "Zonder geluid" (or "Ik kan nu niet luisteren"): the say-it line asks to say it softly, at once. */
   soundOff?: boolean;
@@ -249,11 +256,6 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: P
 }) {
   const { word } = ex;
   const card = useRef<HTMLDivElement>(null);
-  // "Zeg het hardop" under the card (src/lib/sayAloud.ts). Followed before the word is said
-  // (this effect runs before the one that says it), so its start is never missed.
-  const mode = sayMode(soundOff, surelySilent(word.nl));
-  const say = useSayAloud(word.nl, mode, () => stillInMs(card.current?.querySelector('.word-pic')));
-  useEffect(() => { if (say.done) onSayDone?.(); }, [say.done]); // eslint-disable-line react-hooks/exhaustive-deps
   // "Tap to hear" on the word cards of the first lessons only: the word plays by itself, and after
   // a few cards the big speaker says it (the owner's choice, 2 November 2026). A screen reader
   // still hears it as the card's heading.
@@ -262,23 +264,29 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: P
   // once with the word's sound; a tap on the speaker says the word again and draws the picture
   // anew (a new key), so it moves again with it. No button of its own (max. 3 per screen).
   const [play, setPlay] = useState(0);
+  // First the meaning, then the Dutch word (WORD_AFTER_MEANING_MS).
+  const [nlShown, setNlShown] = useState(false);
+  useEffect(() => { onAnswer({ correct: true }); }, [word, onAnswer]);
   useEffect(() => {
+    setNlShown(false);
+    const t = window.setTimeout(() => setNlShown(true), WORD_AFTER_MEANING_MS);
+    return () => window.clearTimeout(t);
+  }, [word]);
+  // The word is said when it appears, by the say-it line (IntroSayLine), right after it starts to
+  // follow the word, so its start is never missed. The picture is drawn anew then, so a moving
+  // picture moves with the sound. Without that line (the Dutch-only track has no word cards) here.
+  const sayWord = useCallback(() => {
+    setPlay((n) => n + 1);
     autoSpeak(word.nl);
-    onAnswer({ correct: true });
-  }, [word, onAnswer]);
+  }, [word]);
+  const noLine = dutchUi(lang);
+  useEffect(() => { if (nlShown && noLine) sayWord(); }, [nlShown, noLine, sayWord]);
   return (
     <div className="exercise">
       <Prompt text={ui('tapToHear', lang)} quiet={!hint} />
-      {/* Abstract words get no picture (it would mislead): a calm word card, word + sound + gloss. */}
+      {/* Abstract words get no picture (it would mislead): a calm word card, gloss + word + sound. */}
       <div ref={card} className={`card intro-card ${introPicture(word) ? '' : 'intro-word-only'}`}>
         {introPicture(word) && <WordPicture key={play} className="emoji-xl" id={word.id} emoji={word.emoji} size={140} />}
-        <div className={`intro-nl ${wordSize(word.nl)}`}>
-          <span lang="nl">{breakable(word.nl)}</span>
-          {/* One speaker: normal speed, then slowly on the next tap (SpeakButton). */}
-          <span className="intro-sounds" onClickCapture={() => setPlay((n) => n + 1)}>
-            <SpeakButton text={word.nl} help={lang} />
-          </span>
-        </div>
         {word.literal ? (
           // A saying: what the words say (the picture shows that too), then what it means.
           <SayingLines literal={gloss(`${word.id}.lit`, word.literal, lang)} meaning={gloss(word.id, word.en, lang)} lang={lang} />
@@ -289,14 +297,38 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: P
             <ModeSay text={gloss(word.id, word.en, lang).help} lang={lang} />
           </span>
         )}
+        {/* The Dutch word, under its meaning, once the meaning has been seen; its place kept until then. */}
+        <div className={`intro-nl ${wordSize(word.nl)} ${nlShown ? 'is-in' : 'is-waiting'}`} aria-hidden={nlShown ? undefined : true}>
+          <span lang="nl">{breakable(word.nl)}</span>
+          {/* One speaker: normal speed, then slowly on the next tap (SpeakButton). */}
+          <span className="intro-sounds" onClickCapture={() => setPlay((n) => n + 1)}>
+            <SpeakButton text={word.nl} help={lang} />
+          </span>
+        </div>
       </div>
-      {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). */}
-      {!dutchUi(lang) && <SayAloudLine {...say} lang={lang} />}
+      {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). Followed
+          once the Dutch word is there (before, its place is kept). */}
+      {!dutchUi(lang) && (nlShown
+        ? <IntroSayLine text={word.nl} soundOff={soundOff} card={card} lang={lang} onSayDone={onSayDone} onStart={sayWord} />
+        : <SayAloudLine shown={null} pulse={0} lang={lang} />)}
       {/* No "Neem jezelf op" on a word card since 12 December 2026 (the owner: the screen got too
           busy, and the word said once more after the bar, "Klopte het?", lets the learner compare
           without a recording). It stays on a tip's "Zeg het zo": a whole sentence. */}
     </div>
   );
+}
+
+/**
+ * "Zeg het hardop" under a word card, from the moment the Dutch word is there (IntroCard). `onStart`
+ * says the word: called here, right after the line starts to follow it (the effects of one
+ * component run in order), so the line always hears the word start, also when an effect runs twice.
+ */
+export function IntroSayLine({ text, soundOff, card, lang, onSayDone, onStart }: { text: string; soundOff: boolean; card: RefObject<HTMLDivElement | null>; lang?: HelpLanguage; onSayDone?: () => void; onStart?: () => void }) {
+  const mode = sayMode(soundOff, surelySilent(text));
+  const say = useSayAloud(text, mode, () => stillInMs(card.current?.querySelector('.word-pic')));
+  useEffect(() => { onStart?.(); }, [text]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (say.done) onSayDone?.(); }, [say.done]); // eslint-disable-line react-hooks/exhaustive-deps
+  return <SayAloudLine {...say} lang={lang} />;
 }
 
 /**

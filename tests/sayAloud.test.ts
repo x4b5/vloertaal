@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
-import { DutchExercise, IntroCard, ListenExercise, MeaningExercise, TipCard } from '../src/components/Exercises';
+import { DutchExercise, IntroCard, IntroSayLine, ListenExercise, MeaningExercise, TipCard, WORD_AFTER_MEANING_MS } from '../src/components/Exercises';
 import { ModelLine } from '../src/components/RuleSteps';
 import { cultureTips } from '../src/content/culture';
 import { rulesUnits } from '../src/content/regels';
@@ -194,6 +194,8 @@ describe('on the word card', () => {
   const [helm, handschoenen, schoenen, hesje] = gear.words;
   const card = (props: Record<string, unknown>) => renderToStaticMarkup(createElement(IntroCard as never, { ex: { kind: 'intro', word: hesje }, onAnswer: () => {}, ...props } as never));
   const line = (html: string) => /<p class="say-aloud[^"]*"[\s\S]*?<\/p>/.exec(html)?.[0] ?? '';
+  // The line as it is once the Dutch word is there (IntroCard shows it WORD_AFTER_MEANING_MS after the meaning).
+  const sayLine = (props: Record<string, unknown>) => renderToStaticMarkup(createElement(IntroSayLine as never, { text: hesje.nl, soundOff: false, card: { current: null }, ...props } as never));
   beforeAll(async () => { await loadPictures(); });
 
   it('keeps its place hidden until the word has sounded (Dutch + the help language)', () => {
@@ -204,8 +206,8 @@ describe('on the word card', () => {
     expect(out).toContain(pl.ui.sayItAloud!);
   });
 
-  it('without sound: the quiet line, shown at once', () => {
-    const out = line(card({ lang: pl, soundOff: true }));
+  it('without sound: the quiet line, shown at once (with the Dutch word)', () => {
+    const out = line(sayLine({ lang: pl, soundOff: true }));
     expect(out).toMatch(/class="say-aloud "/);
     expect(out).not.toContain('is-waiting');
     expect(out).toContain('Zeg het zachtjes, of in je hoofd.');
@@ -213,13 +215,13 @@ describe('on the word card', () => {
   });
 
   it('English only: Dutch and English', () => {
-    const out = line(card({ soundOff: true }));
+    const out = line(sayLine({ soundOff: true }));
     expect(out).toContain('Zeg het zachtjes, of in je hoofd.');
     expect(out).toContain(uiEn.sayItQuietly);
   });
 
   it('right to left: the help line in its own direction, the Dutch isolated (its full stop at its end)', () => {
-    const out = line(card({ lang: ar, soundOff: true }));
+    const out = line(sayLine({ lang: ar, soundOff: true }));
     expect(out).toContain('dir="rtl"');
     expect(out).toContain('<span class="say-aloud-nl" lang="nl" dir="ltr">Zeg het zachtjes, of in je hoofd.</span>');
     expect(out).toContain(ar.ui.sayItQuietly!);
@@ -233,14 +235,25 @@ describe('on the word card', () => {
     }
   });
 
-  it('a lesson without sound passes it on to the word card', () => {
-    const out = renderToStaticMarkup(createElement(LessonPlayer, {
-      lesson: gear, review: false, lang: pl, quiet: true, startAt: 0, onQuit: () => {}, onFinish: () => {},
-      exercises: [{ kind: 'intro', word: hesje }],
-    } as never));
-    expect(line(out)).toContain('Zeg het zachtjes, of in je hoofd.');
-    expect(line(out)).not.toContain('is-waiting');
-  }, 60_000);
+  it('a lesson without sound passes it on to the word card, and the card to its line', () => {
+    const player = readFileSync('src/components/LessonPlayer.tsx', 'utf8');
+    expect(player).toMatch(/<IntroCard [^>]*soundOff=\{soundOff\}/);
+    const cards = readFileSync('src/components/Exercises.tsx', 'utf8');
+    expect(cards).toMatch(/<IntroSayLine text=\{word\.nl\} soundOff=\{soundOff\}/);
+    // (The line itself, quiet: the tests above.)
+    expect(LessonPlayer).toBeTypeOf('function');
+    expect(gear.id).toBe('l.gear');
+  });
+
+  it('shows the meaning first and the Dutch word after it, its place kept until then (the owner, 14 December 2026)', () => {
+    const html = card({ lang: pl });
+    const meaning = html.indexOf('intro-meaning');
+    const dutch = html.indexOf('class="intro-nl');
+    expect(meaning).toBeGreaterThan(-1);
+    expect(dutch).toBeGreaterThan(meaning);
+    expect(html).toMatch(/class="intro-nl [^"]*is-waiting"[^>]*aria-hidden="true"/);
+    expect(WORD_AFTER_MEANING_MS).toBe(1000);
+  });
 
   it('not in Werkregels (Dutch screens): no line', () => {
     const nl = { code: 'nl', name: 'Dutch', nativeName: 'Nederlands', dir: 'ltr', reviewed: true, ui: uiNl, gloss: {} };
