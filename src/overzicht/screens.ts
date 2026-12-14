@@ -19,7 +19,7 @@ export type Group = 'leren' | 'na de les' | 'hulp' | 'toets' | 'instellingen en 
 
 export const TABS: Record<Tab, string> = {
   route: 'Route: het lespad met de volgende les.',
-  words: 'Hulp: noodzinnen, tips, klanken, en "Voor je begeleider".',
+  words: 'Hulp: noodzinnen, tips, klanken, "Voor je begeleider", en meer Nederlands buiten de app.',
   me: 'Instellingen.',
   about: 'Over: wie erachter zit, privacy, wat is er nieuw.',
 };
@@ -60,6 +60,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   klanken: { groep: 'hulp', naam: 'Hoe zeg je het?', wat: 'Alle klankkaarten.', via: 'Hulp.' },
   klank: { groep: 'hulp', naam: 'Eén klank', wat: 'Eén klankkaart, met de mond.', via: 'Hoe zeg je het?' },
   socialmap: { groep: 'hulp', naam: 'Sociale kaart', wat: 'Instanties in de regio. Alleen met een regio gekozen.', via: 'Hulp.' },
+  moredutch: { groep: 'hulp', naam: 'Meer Nederlands, buiten de app', wat: 'Tips om ook buiten de app Nederlands te oefenen, met links naar sites. In België ook IK DOE MEE.', via: 'Hulp.' },
   gelukt: { groep: 'leren', naam: 'Gelukt?', wat: 'Heb je de zin van gisteren op je werk gezegd?', via: 'De regel onder de volgende les op Route.' },
   'gelukt-done': { groep: 'leren', naam: 'Gelukt!', wat: 'Bram zegt hoeveel zinnen je al op je werk hebt gezegd.', via: 'Na "Ja, gelukt".' },
 

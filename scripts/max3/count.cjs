@@ -779,6 +779,10 @@ function defineStates(LANG) {
   add('screen:news-all', shot('news&all=1'), null, { expect: '.news-day' });
   add('screen:coaches', shot('coaches'), null, { list: true });
   add('screen:tips', shot('tips'), null, { list: true });
+  // "Meer Nederlands, buiten de app" (src/components/MoreDutch.tsx): the list exception, one tap
+  // (a site) or one speaker (not counted) per row; in Belgium with IK DOE MEE.
+  add('screen:more-dutch', shot('moredutch'), null, { list: true, expect: '.md-rows' });
+  add('screen:more-dutch-be', shot('moredutch&country=be'), null, { list: true, expect: '.md-rows' });
   add('screen:tips-open', shot('tips'), async (p) => { await tap(p, '.tips-head', 0); await settle(p); }, { list: true });
 
   // The region Zuid-Limburg (src/content/regio, docs/regio-zuid-limburg.md): Settings › "Waar woon

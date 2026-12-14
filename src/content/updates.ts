@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-14',
+    items: [
+      'Nieuw bij Hulp: "Meer Nederlands, buiten de app". Ideeën om elke dag een beetje te oefenen: een taalcafé of een taalmaatje via de bibliotheek, muziek, films met Nederlandse tekst in beeld en kinderboeken. Met de gratis app Lees Simpel voor moeilijke brieven. Werk je in België? Dan zie je ook IK DOE MEE: activiteiten in Vlaanderen waar je Nederlands oefent.',
+    ],
+  },
+  {
     date: '2026-12-10',
     items: [
       'Staat je telefoon op Nederlands? Dan staat "Ik spreek al (een beetje) Nederlands" (Werkregels) bij de start weer onder de lijst met talen, zoals op elke andere telefoon. Vloertaal is in de eerste plaats voor wie Nederlands leert: de talen staan daarom bovenaan. Open je de app via de knop op de pagina Werkregels? Dan staat Werkregels nog wel bovenaan.',

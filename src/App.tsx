@@ -81,6 +81,7 @@ import { applyPlay, finishPlayLesson, playOn, withSfeer, type PlayOutcome } from
 import { PlayStrip } from './components/PlayStrip';
 import { applyEnglish, englishLangFor } from './lib/english';
 import { SocialMap, SocialMapLink } from './components/SocialMap';
+import { MoreDutch, MoreDutchLink } from './components/MoreDutch';
 import { regionOf, type RegionChoice } from './content/regio';
 import { ensureRegionFor, regionReady } from './lib/region';
 import { ToetsHomeLine, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult } from './components/Toets';
@@ -128,6 +129,8 @@ export type View =
   | { name: 'klank'; id: string }
   /** The region's "Sociale kaart" (from the Hulp tab, only with a region chosen in Settings). */
   | { name: 'socialmap' }
+  /** "Meer Nederlands, buiten de app" (src/components/MoreDutch.tsx): ideas and sites to practise Dutch, from the Hulp tab of both tracks. */
+  | { name: 'moredutch' }
   /** upgrade: opened from a locked unit, so the unlock card is scrolled into view. */
   /** Settings: the menu, a list or one setting's page. upgrade: opened from a locked topic (the
    *  unlock page). up: how many Settings pages lie between this one and the menu in history. */
@@ -816,7 +819,7 @@ export default function App() {
    *  Left the screens after a lesson another way (Back, the keep offer): forgotten. */
   const toRoute = useRef(false);
   // Left the screens after a lesson another way (the phone's Back): offered after the next one.
-  useEffect(() => { if (['home', 'topic', 'all', 'settings', 'words', 'tips', 'about', 'socialmap'].includes(view.name)) { keepDue.current = false; toRoute.current = false; } }, [view.name]);
+  useEffect(() => { if (['home', 'topic', 'all', 'settings', 'words', 'tips', 'about', 'socialmap', 'moredutch'].includes(view.name)) { keepDue.current = false; toRoute.current = false; } }, [view.name]);
   /** The end of the screens after a lesson (result, certificate, milestone): home, or the offer. */
   const afterLesson = () => {
     if (keepDue.current && !keepOffered()) { keepDue.current = false; replace({ name: 'keep' }); return; }
@@ -846,12 +849,19 @@ export default function App() {
   /** The learner's region (src/content/regio), for its Sociale kaart on the Hulp tab (once its file is here). */
   const region = regionOf(progress.region);
   const mapLink = region ? <SocialMapLink region={region} lang={lang} onOpen={() => go({ name: 'socialmap' })} /> : undefined;
+  /** Below the Hulp tab's own content (both tracks): "Meer Nederlands, buiten de app", then the region's map. */
+  const hubAfter = (
+    <>
+      <MoreDutchLink lang={lang} onOpen={() => go({ name: 'moredutch' })} />
+      {mapLink}
+    </>
+  );
   /** The Hulp tab. The work-rules track: who to call, and "Alle regels" (instead of the emergency phrases). */
   const hulpTab = () => (
     <>
       {me.help === 'whoToCall'
-        ? <RulesHelp lang={lang} country={progress.country} onShelf={() => go({ name: 'tips' })} onCoach={() => go({ name: 'kaart', fromHelp: true })} after={mapLink} />
-        : <WordsHub lang={lang} onTips={() => go({ name: 'tips' })} onKlanken={() => go({ name: 'klanken' })} onColleague={() => go({ name: 'colleague' })} onCoach={() => go({ name: 'kaart', fromHelp: true })} after={mapLink} />}
+        ? <RulesHelp lang={lang} country={progress.country} onShelf={() => go({ name: 'tips' })} onCoach={() => go({ name: 'kaart', fromHelp: true })} after={hubAfter} />
+        : <WordsHub lang={lang} onTips={() => go({ name: 'tips' })} onKlanken={() => go({ name: 'klanken' })} onColleague={() => go({ name: 'colleague' })} onCoach={() => go({ name: 'kaart', fromHelp: true })} after={hubAfter} />}
       <BottomNav current="words" onTab={tab} lang={lang} />
     </>
   );
@@ -1388,6 +1398,13 @@ export default function App() {
         </>
       );
       return hulpTab();
+    case 'moredutch':
+      return (
+        <>
+          <MoreDutch lang={lang} country={progress.country} onBack={back} />
+          <BottomNav current="words" onTab={tab} lang={lang} />
+        </>
+      );
     case 'words':
       return hulpTab();
     // The pages of the home's small lines (src/components/Route.tsx `lines`); no longer offered
