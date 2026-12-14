@@ -10,6 +10,7 @@ import { guessMs, measuredWordTimes, wordAt, wordsOf, wordTimes, type WordTime }
  * It knows only the text, never the card it is on, so every place that shows a Dutch line can use it.
  * It listens to the sound itself (src/lib/audio.ts):
  *  - onSpeech: the line starts to sound (the light starts at the first word) or stops (the light goes out);
+ *    a recording that still loads says so (`loading`): its light waits until the sound really starts;
  *  - onSpeechLength: a recording reports how long it sounds, once it really starts: from then on the
  *    words follow that length (src/lib/wordLight.ts wordTimes). The phone's voice reports nothing:
  *    its light goes on at a guess (guessMs, slowed by the speed the sound was given: the speech event
@@ -83,12 +84,19 @@ export function followWordLight(text: string, on: (index: number) => void, env: 
     show(-1);
   };
 
-  const offSpeech = e.onSpeech((said, speaking, slow, speed = 1) => {
+  const offSpeech = e.onSpeech((said, speaking, slow, speed = 1, loading = false) => {
     if (said !== text) return;
-    // The phone's voice reports no length: the guess is stretched by the speed this sound was given
-    // (a recording's length already has it).
     if (speaking) {
       sounding = true;
+      // A recording that still loads (the owner, 14 December 2026: "woorden lichten op maar er wordt
+      // nog niets uitgesproken"): no light yet; it starts with the sound itself (onSpeechLength).
+      if (loading) {
+        running = false;
+        cancel();
+        show(-1);
+        return;
+      }
+      // The phone's voice reports no length: the guess is stretched by the speed this sound was given.
       begin(guessMs(text, slow) / Math.max(SPEED_MIN, speed));
     } else stopLight();
   });

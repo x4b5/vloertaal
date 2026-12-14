@@ -21,7 +21,8 @@ export const UPDATES: Update[] = [
     items: [
       'Moet je even wachten voordat je verder kunt? Dan staat de knop er meteen, eerst grijs. Hij loopt vol met geel, als een laadbalk. Is hij helemaal geel, dan kun je tikken. Zo zie je dat de knop komt, en hoe lang het nog duurt.',
       'Nieuw bij Hulp: "Meer Nederlands, buiten de app". Ideeën om elke dag een beetje te oefenen: een taalcafé of een taalmaatje via de bibliotheek, muziek, films met Nederlandse tekst in beeld en kinderboeken. Met de gratis app Lees Simpel voor moeilijke brieven. Werk je in België? Dan zie je ook IK DOE MEE: activiteiten in Vlaanderen waar je Nederlands oefent.',
-      'Opnemen gaat nu sneller. Tik één keer op de microfoon en praat: na de eerste keer begint de opname meteen. Tik nog een keer om te stoppen, of stop gewoon met praten. Lang drukken stopt de opname niet meer per ongeluk. De microfoon blijft tijdens de les aan, maar de app neemt alleen op als jij tikt.',
+      'Opnemen gaat nu beter. Tik één keer op de microfoon en praat. Tik nog een keer om te stoppen, of stop gewoon met praten. Lang drukken stopt de opname niet meer per ongeluk.',
+      'Op een iPhone was het geluid soms niet te horen: de woorden lichtten op, maar je hoorde niets. Dat kwam doordat de microfoon na een opname nog aan bleef. Nu gaat hij meteen uit. En de woorden lichten pas op als je ze ook hoort.',
     ],
   },
   {

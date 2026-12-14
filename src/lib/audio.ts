@@ -444,8 +444,12 @@ function dutchVoice(uri?: string | null): SpeechSynthesisVoice | undefined {
   return voices.find((v) => v.voiceURI === uri) ?? voices[0];
 }
 
-/** `speed`: the factor this sound was given (1 as it is, 0.25 a quarter as fast); the word light stretches its guess by it. */
-type SpeechListener = (text: string, speaking: boolean, slow: boolean, speed?: number) => void;
+/**
+ * `speed`: the factor this sound was given (1 as it is, 0.25 a quarter as fast); the word light stretches its guess by it.
+ * `loading`: a recording that still has to load: its sound starts later, when onSpeechLength tells (the
+ * word light waits for that, so no word lights before anything is heard; the owner, 14 December 2026).
+ */
+type SpeechListener = (text: string, speaking: boolean, slow: boolean, speed?: number, loading?: boolean) => void;
 const speechListeners = new Set<SpeechListener>();
 
 /** Follow what is being spoken (characters move their mouth along). Returns an unsubscribe. */
@@ -472,10 +476,10 @@ let speechTurn = 0;
 
 /** The lines that started and did not end yet: a stop ends them (a talking mouth, a speaker button). */
 const sounding = new Map<string, boolean>();
-function emitSpeech(text: string, speaking: boolean, slow: boolean, speed = 1): void {
+function emitSpeech(text: string, speaking: boolean, slow: boolean, speed = 1, loading = false): void {
   if (speaking) sounding.set(text, slow);
   else sounding.delete(text);
-  speechListeners.forEach((fn) => fn(text, speaking, slow, speed));
+  speechListeners.forEach((fn) => fn(text, speaking, slow, speed, loading));
 }
 
 /**
@@ -743,8 +747,9 @@ function playClip(url: string, text: string, slow: boolean, lang: 'nl' | 'en', v
     if (turn === speechTurn) clearTimeout(clipGuard);
     end();
   });
-  // With the speed it plays at (the slider), so a talking mouth lasts as long as the clip.
-  emitSpeech(text, true, slow, voicePace);
+  // With the speed it plays at (the slider), so a talking mouth lasts as long as the clip. Still
+  // loading: the word light waits for the sound to really start (the length above).
+  emitSpeech(text, true, slow, voicePace, true);
 }
 
 /** The default recorded voice and its "hallo" (committed in public/audio-el, like every clip). */
