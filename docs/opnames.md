@@ -52,6 +52,16 @@ opgenomen in de vier Nederlandse stemmen: 224 clips, in één run met `clips` al
 (`^(c\.agency\.a|…)$`). Tegoed vooraf 25.303; `check` schatte 9.692. Daarna ontbreekt per stem
 alleen nog `c.je.s.nl` en `t.de`, plus de `be.`-clips die we in Nederlandse stemmen niet opnemen.
 
+**14 december 2026:** de zinnen waarvan de tekst veranderde, opnieuw ingesproken (tak
+`stem/gewijzigd-dec`, drie runs na elkaar). Nederlands: `c.je.s.nl` ("Zeg maar jij, hoor!") in de
+vier stemmen. Vlaams: 43 clips in Philip en Evie (onder meer de namen "ik ben Henk/Amina", de
+antwoorden die hele zinnen werden en app/appen), en `be.s.details.3` in Hans en Sare.
+`check` schatte 2.948, werkelijk ±1.300 (44%). Tegoed vooraf 20.652, daarna 19.354.
+Daarna is er in geen stem nog iets *outdated*, behalve `be.s.transit.1.front` in de Nederlandse
+stemmen (een `be.`-clip, die nemen we daar niet op). Ook `t.gebroken` van Simon en Iris kwam
+terug van `stem/lessen-nov`. De rest van die tak zijn `be.`-clips in Nederlandse stemmen.
+Nog niet opgenomen: de nieuwe lessen lichaamstaal en gebaren (±31 clips per Nederlandse stem).
+
 **Vlaamse stemmen** (alleen voor wie in België werkt; zie `src/lib/voices.ts`). Wat een Vlaamse
 stem nog niet heeft, speelt eerst een andere Vlaamse stem van hetzelfde geslacht (zo spreekt
 Philip voorlopig ook voor Henk, en Evie voor Jada), en anders de Nederlandse stem van hetzelfde personage.
