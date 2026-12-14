@@ -20,6 +20,7 @@ export const UPDATES: Update[] = [
     date: '2026-12-14',
     items: [
       'Nieuw bij Hulp: "Meer Nederlands, buiten de app". Ideeën om elke dag een beetje te oefenen: een taalcafé of een taalmaatje via de bibliotheek, muziek, films met Nederlandse tekst in beeld en kinderboeken. Met de gratis app Lees Simpel voor moeilijke brieven. Werk je in België? Dan zie je ook IK DOE MEE: activiteiten in Vlaanderen waar je Nederlands oefent.',
+      'Opnemen gaat nu sneller. Tik één keer op de microfoon en praat: na de eerste keer begint de opname meteen. Tik nog een keer om te stoppen, of stop gewoon met praten. Lang drukken stopt de opname niet meer per ongeluk. De microfoon blijft tijdens de les aan, maar de app neemt alleen op als jij tikt.',
     ],
   },
   {

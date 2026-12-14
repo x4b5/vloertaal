@@ -52,6 +52,7 @@ import {
 import { CardStep, cardTag, ModelLine, PayslipStep, RuleCard, RuleFeedbackBody, ruleAnnouncement, ruleVerdict, SceneCard, TrueFalse, WhatDo, WhoAsk } from './RuleSteps';
 import { MicIcon, SpeakExercise } from './Speaking';
 import { isWord, resetMicForLesson, speakingOn, speakSkipped } from '../lib/speaking';
+import { releaseMic } from '../lib/micStream';
 import { listenOn } from '../lib/listen';
 import { speakCardId } from '../lib/spaced';
 import type { BraveLine, SpeakEvent } from '../lib/chorus';
@@ -455,6 +456,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const [speakAtStart] = useState(speakingOn);
   // Every lesson tries the microphone again (a failure in an earlier lesson does not carry over).
   useState(resetMicForLesson);
+  // The microphone stays open between speaking exercises (src/lib/micStream.ts); the lesson's end lets go of it.
+  useEffect(() => { return releaseMic; }, []);
   const [nonLatinAtStart] = useState(() => nonLatinHelp(lang));
   const [sayingsAtStart] = useState(() => Boolean(sayings));
   const [paceAtStart] = useState(() => ({ fast, easy }));
