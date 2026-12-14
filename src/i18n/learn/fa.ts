@@ -17,6 +17,15 @@ const t: CultureTranslation = {
     sayAloudInstead: "به‌جایش بلند بگویید",
     wordsPractised: "کلمه‌های تمرین‌شده",
     reviewComplete: "مرور تمام شد!",
+    // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
+    moreDutch: "هلندی بیشتر، بیرون از اپ", // nieuw, nalezen (14 dec 2026)
+    moreDutchHint: "هر روز کمی تمرین کنید، بیرون از اپ هم.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLibrary: "کتابخانه: سراغ کافه زبان را بگیرید. آنجا با آدم‌های دیگر هلندی حرف می‌زنید. یا سراغ هم‌زبان تمرینی را بگیرید: کسی که با شما تمرین می‌کند.", // nieuw, nalezen (14 dec 2026)
+    moreDutchIkdoemee: "در این سایت فعالیت‌هایی در فلاندر پیدا می‌کنید. با هم قدم می‌زنید، آشپزی می‌کنید یا حرف می‌زنید. این‌طور هلندی تمرین می‌کنید.", // nieuw, nalezen (14 dec 2026)
+    moreDutchMusic: "موسیقی: به آهنگ‌های هلندی گوش بدهید. با آن‌ها بخوانید، حتی اگر همه‌چیز را نمی‌فهمید.", // nieuw, nalezen (14 dec 2026)
+    moreDutchFilms: "فیلم و سریال: زیرنویس هلندی را روشن کنید. این‌طور کلمه‌ها را هم‌زمان می‌شنوید و می‌خوانید.", // nieuw, nalezen (14 dec 2026)
+    moreDutchBooks: "کتاب کودک: یک کتاب برای بچه‌ها بخوانید. جمله‌ها کوتاه‌اند و کلمه‌ها آسان.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLetters: "یک اپ رایگان برای نامه‌های سخت. از نامه عکس می‌گیرید. اپ با کلمه‌های ساده می‌گوید در نامه چه نوشته شده. اول اسم و آدرس خودتان را بپوشانید.", // nieuw, nalezen (14 dec 2026)
   },
   gloss: {
     'c.hello.a.why': "به خداحافظی با خداحافظی جواب می‌دهند.",

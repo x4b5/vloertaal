@@ -17,6 +17,15 @@ const t: CultureTranslation = {
     sayAloudInstead: "Sag es stattdessen laut",
     wordsPractised: "Geübte Wörter",
     reviewComplete: "Wiederholung geschafft!",
+    // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
+    moreDutch: "Mehr Niederländisch, außerhalb der App", // nieuw, nalezen (14 dec 2026)
+    moreDutchHint: "Übe jeden Tag ein bisschen, auch außerhalb der App.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLibrary: "Die Bibliothek: Frag nach einem Sprachcafé. Dort sprichst du Niederländisch mit anderen Menschen. Oder frag nach einem Sprachpartner: jemand, der mit dir übt.", // nieuw, nalezen (14 dec 2026)
+    moreDutchIkdoemee: "Auf dieser Website findest du Aktivitäten in Flandern. Ihr geht spazieren, kocht oder redet zusammen. So übst du Niederländisch.", // nieuw, nalezen (14 dec 2026)
+    moreDutchMusic: "Musik: Hör Lieder auf Niederländisch. Sing mit, auch wenn du nicht alles verstehst.", // nieuw, nalezen (14 dec 2026)
+    moreDutchFilms: "Filme und Serien: Schalte die niederländischen Untertitel ein. Dann hörst und liest du die Wörter gleichzeitig.", // nieuw, nalezen (14 dec 2026)
+    moreDutchBooks: "Kinderbücher: Lies ein Buch für Kinder. Die Sätze sind kurz und die Wörter sind leicht.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLetters: "Eine kostenlose App für schwierige Briefe. Du machst ein Foto von dem Brief. Die App sagt in einfachen Worten, was darin steht. Deck vorher deinen Namen und deine Adresse ab.", // nieuw, nalezen (14 dec 2026)
   },
   gloss: {
     'c.hello.a.why': "Auf einen Abschiedsgruß antwortet man mit einem Abschiedsgruß.",

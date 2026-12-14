@@ -25,7 +25,7 @@ import type { WorkSectorNeed } from '../i18n';
  */
 
 /** Screens that show no text of a sector's own units. */
-export const CORE_VIEWS: ReadonlySet<string> = new Set(['settings', 'about', 'news', 'coaches', 'klanken', 'klank', 'socialmap', 'keep', 'streak']);
+export const CORE_VIEWS: ReadonlySet<string> = new Set(['settings', 'about', 'news', 'coaches', 'klanken', 'klank', 'socialmap', 'moredutch', 'keep', 'streak']);
 
 /** Screens that show titles and the lessons done: the learner's own sector and the sectors of those lessons. */
 export const START_VIEWS: ReadonlySet<string> = new Set(['home', 'topic']);

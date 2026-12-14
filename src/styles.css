@@ -5018,6 +5018,13 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .sm-head { list-style: none; margin: 14px 2px 0; }
 .sm-head:first-child { margin-top: 2px; }
 .sm-head-title { display: flex; flex-direction: column; gap: 1px; margin: 0; font-size: 1.1rem; font-weight: 600; line-height: 1.25; color: var(--ink-2); overflow-wrap: anywhere; }
+/* "Meer Nederlands, buiten de app" (src/components/MoreDutch.tsx): the Sociale kaart's rows, with
+   the Dutch line and its meaning in the help language under it. */
+.more-dutch-link { margin-top: 4px; }
+.words-hub .more-dutch-link { margin-top: 0; }
+.md-what { display: flex; flex-direction: column; gap: 2px; }
+.md-what-nl { display: block; }
+.md-what .bi { font-size: 0.95rem; color: var(--muted); }
 .sm-head-help .bi-en { font-size: 0.95rem; font-weight: 500; color: var(--muted); }
 .sm-area { font-size: 0.88rem; line-height: 1.3; color: var(--muted); }
 .sm-wrong { margin: 4px 0 0; line-height: 1.45; color: var(--ink-2); }

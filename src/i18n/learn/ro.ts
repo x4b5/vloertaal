@@ -17,6 +17,15 @@ const t: CultureTranslation = {
     sayAloudInstead: "Spune cu voce tare în schimb",
     wordsPractised: "Cuvinte exersate",
     reviewComplete: "Recapitularea s-a terminat!",
+    // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
+    moreDutch: "Mai multă olandeză, în afara aplicației", // nieuw, nalezen (14 dec 2026)
+    moreDutchHint: "Exersează puțin în fiecare zi, și în afara aplicației.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLibrary: "Biblioteca: întreabă de o cafenea lingvistică. Acolo vorbești olandeză cu alți oameni. Sau cere un partener de limbă: cineva care exersează cu tine.", // nieuw, nalezen (14 dec 2026)
+    moreDutchIkdoemee: "Pe acest site găsești activități în Flandra. Vă plimbați, gătiți sau vorbiți împreună. Așa exersezi olandeza.", // nieuw, nalezen (14 dec 2026)
+    moreDutchMusic: "Muzică: ascultă cântece în olandeză. Cântă și tu, chiar dacă nu înțelegi tot.", // nieuw, nalezen (14 dec 2026)
+    moreDutchFilms: "Filme și seriale: pune subtitrarea în olandeză. Așa auzi și citești cuvintele în același timp.", // nieuw, nalezen (14 dec 2026)
+    moreDutchBooks: "Cărți pentru copii: citește o carte pentru copii. Propozițiile sunt scurte și cuvintele sunt ușoare.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLetters: "O aplicație gratuită pentru scrisori grele. Faci o poză scrisorii. Aplicația îți spune în cuvinte simple ce scrie acolo. Acoperă mai întâi numele și adresa ta.", // nieuw, nalezen (14 dec 2026)
   },
   gloss: {
     'c.hello.a.why': "La un salut de rămas-bun se răspunde tot cu un salut de rămas-bun.",

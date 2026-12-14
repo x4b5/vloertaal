@@ -17,6 +17,15 @@ const t: CultureTranslation = {
     sayAloudInstead: "Bunun yerine sesli söyle",
     wordsPractised: "Tekrar edilen kelimeler",
     reviewComplete: "Tekrar bitti!",
+    // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
+    moreDutch: "Daha fazla Hollandaca, uygulamanın dışında", // nieuw, nalezen (14 dec 2026)
+    moreDutchHint: "Her gün biraz çalış, uygulamanın dışında da.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLibrary: "Kütüphane: bir dil kafesi olup olmadığını sor. Orada başka insanlarla Hollandaca konuşursun. Ya da bir dil arkadaşı iste: seninle pratik yapan biri.", // nieuw, nalezen (14 dec 2026)
+    moreDutchIkdoemee: "Bu sitede Flandre bölgesinde etkinlikler bulursun. Birlikte yürür, yemek yapar ya da sohbet edersiniz. Böylece Hollandaca pratik yaparsın.", // nieuw, nalezen (14 dec 2026)
+    moreDutchMusic: "Müzik: Hollandaca şarkılar dinle. Her şeyi anlamasan da şarkıya eşlik et.", // nieuw, nalezen (14 dec 2026)
+    moreDutchFilms: "Filmler ve diziler: Hollandaca altyazıyı aç. Böylece kelimeleri aynı anda hem duyar hem okursun.", // nieuw, nalezen (14 dec 2026)
+    moreDutchBooks: "Çocuk kitapları: çocuklar için bir kitap oku. Cümleler kısa, kelimeler kolaydır.", // nieuw, nalezen (14 dec 2026)
+    moreDutchLetters: "Zor mektuplar için ücretsiz bir uygulama. Mektubun fotoğrafını çekersin. Uygulama, mektupta ne yazdığını basit kelimelerle söyler. Önce adını ve adresini kapat.", // nieuw, nalezen (14 dec 2026)
   },
   gloss: {
     'c.hello.a.why': "Vedalaşmaya vedayla karşılık verilir.",
