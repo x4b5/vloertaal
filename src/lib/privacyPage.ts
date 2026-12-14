@@ -11,7 +11,7 @@ import { breadcrumbs, esc, plainPage, SITE } from './plainPage';
  */
 
 /** When this text last changed. A change also goes in the logbook (src/content/updates.ts). */
-export const PRIVACY_DATE = '2026-11-10';
+export const PRIVACY_DATE = '2026-12-14';
 
 export interface PrivacySection { id: string; title: string; paras: string[] }
 
@@ -67,6 +67,8 @@ export const PRIVACY: readonly PrivacySection[] = [
     title: 'Je stem',
     paras: [
       'Bij “Zeg het” neem je jezelf op. Die opname gaat nergens heen, en is weg als de oefening klaar is.',
+      // The microphone kept open during a lesson (src/lib/micStream.ts), the owner's request, 14 December 2026.
+      'Na je eerste opname in een les blijft de microfoon aan, zodat de volgende opname meteen begint. Je telefoon laat dat zien. De app neemt dan niets op: alleen als jij op de microfoon tikt. Aan het eind van de les, als je de app wegklikt, of na anderhalve minuut zonder opname gaat de microfoon uit.',
       // "Toen en nu" (src/lib/firstVoice.ts), the owner's request, 5 November 2026.
       'Eén opname blijft wel: de eerste keer dat je een zin zegt. Die blijft op je telefoon of computer, zodat je later kunt vergelijken. Zeg je dezelfde zin een week later of nog later weer? Dan hoor je bij “Toen en nu” eerst je eerste keer, en dan nu. We sturen die opname nooit naar ons of naar anderen. We bewaren hooguit 40 zinnen. Met “Voortgang wissen” zijn ze weg.',
       // "Zeg het samen" (src/lib/chorus.ts), the owner's request, 5 November 2026: only a count and a yes.

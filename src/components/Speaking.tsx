@@ -11,6 +11,7 @@ import { MIC_STEPS, micPlatform, micRefusedError, micSteps, watchMicPermission }
 import { firstDayText, keepFirstVoice, markThenPlayed, thenVoice } from '../lib/firstVoice';
 import { BRAVE_LINES, type BraveLine, type SpeakEvent } from '../lib/chorus';
 import { judge, localStatus, startListening, verdictOf, type Heard, type Listening, type Verdict } from '../lib/listen';
+import { askMic, keepMic, micAudio, openMic, releaseMic } from '../lib/micStream';
 import { learnerCharacter, voiceFor } from '../lib/voices';
 import { hasPicture } from '../lib/wordPicture';
 import { pictureCast, WordPicture } from '../pictures';
@@ -24,9 +25,6 @@ import { LockIcon, SpeakerIcon } from './Icons';
 import { SpeakButton } from './SpeakButton';
 import { SpokenWords } from './SpokenWords';
 import { focusIsLost } from './useFocusLost';
-
-/** Held this long (ms) before letting go: a hold (let go = done), not a tap. */
-const HOLD_MS = 450;
 
 /* Icons of this feature only (same stroke as Icons.tsx). */
 const stroke = { fill: 'none', stroke: 'currentColor', strokeWidth: 2.6, strokeLinecap: 'round', strokeLinejoin: 'round' } as const;
@@ -246,14 +244,16 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   const mineRef = useRef<HTMLAudioElement | null>(null);
   const recRef = useRef<MediaRecorder | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
-  const ctxRef = useRef<AudioContext | null>(null);
+  const sourceRef = useRef<MediaStreamAudioSourceNode | null>(null);
   const tickRef = useRef<number | null>(null);
 
+  // The microphone itself stays open for the lesson (src/lib/micStream.ts): the next tap records
+  // at once. Only this recording's silence check is let go of here.
   const release = useCallback(() => {
     if (tickRef.current !== null) { window.clearInterval(tickRef.current); tickRef.current = null; }
-    ctxRef.current?.close().catch(() => {});
-    ctxRef.current = null;
-    streamRef.current?.getTracks().forEach((t) => t.stop());
+    try { sourceRef.current?.disconnect(); } catch { /* already gone */ }
+    sourceRef.current = null;
+    if (streamRef.current) keepMic();
     streamRef.current = null;
   }, []);
 
@@ -494,27 +494,34 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
     stopSpeech();
     discard();
     if (!canRecord()) { setPhase('off'); return; }
-    setPhase('asking');
-    let stream: MediaStream;
-    try {
-      stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
-    } catch (e) {
-      setMicBlocked(true);
-      const no = micRefusedError(e);
-      if (no) setMicRefused(true);
-      if (alive.current) { setFailed(true); setRefused(no); setPhase('off'); }
-      return;
+    // Open already (an earlier recording in this lesson): record at once. Else ask the phone once.
+    let stream = openMic();
+    if (!stream) {
+      setPhase('asking');
+      try {
+        stream = await askMic();
+      } catch (e) {
+        setMicBlocked(true);
+        const no = micRefusedError(e);
+        if (no) setMicRefused(true);
+        if (alive.current) { setFailed(true); setRefused(no); setPhase('off'); }
+        return;
+      }
+      // (Left while asking: the microphone stays open for the next exercise, or closes by itself.)
+      if (!alive.current) return;
+      // The app went to the background while the microphone was asked for: no recording there.
+      if (document.visibilityState === 'hidden') { releaseMic(); setPhase('idle'); return; }
     }
-    if (!alive.current) { stream.getTracks().forEach((t) => t.stop()); return; }
-    // The app went to the background while the microphone was asked for: no recording there.
-    if (document.visibilityState === 'hidden') { stream.getTracks().forEach((t) => t.stop()); setPhase('idle'); return; }
     streamRef.current = stream;
+    // (A recording now: the open microphone's wait starts again, so it never closes mid-recording.)
+    keepMic();
     let rec: MediaRecorder;
     try {
       const mime = recordMime();
       rec = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
     } catch {
       release();
+      releaseMic();
       setMicBlocked(true);
       setFailed(true);
       setPhase('off');
@@ -579,13 +586,14 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
     let analyser: AnalyserNode | null = null;
     let buf: Float32Array<ArrayBuffer> | null = null;
     try {
-      // iOS before 14.5 has only the prefixed webkitAudioContext.
-      const Ctx = window.AudioContext ?? (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-      const ctx = new Ctx();
-      ctxRef.current = ctx;
+      // The one AudioContext of the open microphone (src/lib/micStream.ts).
+      const ctx = micAudio();
+      if (!ctx) throw new Error('no Web Audio');
       analyser = ctx.createAnalyser();
       analyser.fftSize = 1024;
-      ctx.createMediaStreamSource(stream).connect(analyser);
+      const source = ctx.createMediaStreamSource(stream);
+      source.connect(analyser);
+      sourceRef.current = source;
       buf = new Float32Array(analyser.fftSize);
     } catch {
       analyser = null; // No Web Audio: the 6 s limit and the stop button still work.
@@ -620,29 +628,16 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   const recording = phase === 'recording';
   const listenFirst = phase === 'idle' || phase === 'asking' || phase === 'recording';
 
-  // The WhatsApp habit: press and hold the microphone, talk, let go (the owner's UX check, 2
-  // November 2026). The recording starts on the press, so nothing said while holding is lost;
-  // letting go after a hold ends it. A short tap works as before: it records until a short
-  // silence, 6 s, or a second tap. Keyboard (Enter, Space) and a screen reader's activation come
-  // as a click without a press just before it.
-  const press = useRef<{ at: number; attempt: number; stops: boolean } | null>(null);
+  // One tap starts, one tap stops (the owner's request, 14 December 2026: simpler). The recording
+  // starts on the press itself, so nothing said right after the tap is lost; letting go does
+  // nothing (the "press and hold" of 2 November 2026 stopped a slow tap right after it began). It
+  // also stops by itself after a short silence or 6 s. Keyboard (Enter, Space) and a screen
+  // reader's activation come as a click without a press just before it.
   const lastPress = useRef(0);
   const onMicDown = (e: ReactPointerEvent<HTMLButtonElement>) => {
     if (e.button !== 0 || phase === 'asking') return;
     lastPress.current = Date.now();
-    e.currentTarget.setPointerCapture?.(e.pointerId);
-    if (recording) { press.current = { at: Date.now(), attempt: -1, stops: true }; stop(); return; }
-    press.current = { at: Date.now(), attempt: tryRef.current + 1, stops: false };
-    void start();
-  };
-  const onMicUp = () => {
-    lastPress.current = Date.now();
-    const p = press.current;
-    press.current = null;
-    if (!p || p.stops || Date.now() - p.at < HOLD_MS) return;
-    // Only the recording this press started, once it runs (not after the phone's permission question).
-    const rec = recRef.current;
-    if (tryRef.current === p.attempt && rec && rec.state === 'recording') stop();
+    if (recording) stop(); else void start();
   };
   const onMicClick = (e: ReactMouseEvent<HTMLButtonElement>) => {
     if (Date.now() - lastPress.current < 1000) { e.preventDefault(); return; }
@@ -757,8 +752,6 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
             type="button"
             className={`say-mic ${recording ? 'is-rec' : ''}`}
             onPointerDown={onMicDown}
-            onPointerUp={onMicUp}
-            onPointerCancel={() => { press.current = null; }}
             onClick={onMicClick}
             onContextMenu={(e) => e.preventDefault()}
             disabled={phase === 'asking'}

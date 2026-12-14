@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-14',
+    items: [
+      'Opnemen gaat nu sneller. Tik één keer op de microfoon en praat: na de eerste keer begint de opname meteen. Tik nog een keer om te stoppen, of stop gewoon met praten. Lang drukken stopt de opname niet meer per ongeluk. De microfoon blijft tijdens de les aan, maar de app neemt alleen op als jij tikt.',
+    ],
+  },
+  {
     date: '2026-12-10',
     items: [
       'Staat je telefoon op Nederlands? Dan staat "Ik spreek al (een beetje) Nederlands" (Werkregels) bij de start weer onder de lijst met talen, zoals op elke andere telefoon. Vloertaal is in de eerste plaats voor wie Nederlands leert: de talen staan daarom bovenaan. Open je de app via de knop op de pagina Werkregels? Dan staat Werkregels nog wel bovenaan.',
