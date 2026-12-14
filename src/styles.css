@@ -3254,6 +3254,9 @@ html:has(.topbar) { scroll-padding-top: 72px; }
    (shown from the start), never as a popover over "your" bubble. */
 .chat-them .chat-bubble { flex-wrap: wrap; }
 .chat-them .chat-line { flex: 1 1 0; }
+/* "Your" reply, once answered: its meaning under it too, on a line of its own (14 December 2026). */
+.chat-me .chat-bubble:has(> .chat-hint) { flex-wrap: wrap; justify-content: flex-start; }
+.chat-me .chat-bubble:has(> .chat-hint) > .chat-line { flex: 1 1 0; }
 .chat-hint {
   position: static; z-index: auto; flex: 1 1 100%; width: auto; max-width: none; margin: 4px 0 0; padding: 6px 0 0;
   border: 0; border-top: 2px dashed color-mix(in srgb, var(--ink-3) 45%, transparent); border-radius: 0;

@@ -174,3 +174,13 @@ describe('dictation input (Settings writing setting)', () => {
     expect(writingInput(undefined)).toBe('keys');
   });
 });
+
+describe('the fixed tools in a lesson\'s header are not among the three (scripts/max3/count.cjs)', () => {
+  it('leaves out the ✕, the "Melden" flag and the coach\'s "NL" button (the owner, 14 December 2026)', async () => {
+    const { readFileSync } = await import('node:fs');
+    const counter = readFileSync('scripts/max3/count.cjs', 'utf8');
+    for (const tool of ['.lesson-close', '.lesson-report', '.lesson-nl']) expect(counter, tool).toContain(`el.matches('${tool}')`);
+    // The button itself is the coach's tool in the header, with that class.
+    expect(readFileSync('src/components/CoachNl.tsx', 'utf8')).toContain('className="lesson-nl"');
+  });
+});
