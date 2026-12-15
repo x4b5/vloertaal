@@ -12,7 +12,7 @@ import { getHelpLanguage } from '../src/i18n/all';
 import { uiEn } from '../src/i18n/types';
 import { uiNl } from '../src/i18n/nl';
 import { buildLesson, type Exercise } from '../src/lib/exercises';
-import { ECHO_GAP_MS, echoAfterMs, followSayAloud, keyActs, tapActs, TURN_BAR_DELAY_MS, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, turnMs } from '../src/lib/sayAloud';
+import { CLIP_TAIL_MS, ECHO_GAP_MS, echoAfterMs, followSayAloud, VOICE_STILL_MS, voiceStillMs, keyActs, tapActs, TURN_BAR_DELAY_MS, SAY_FALLBACK_MS, SAY_SETTLE_MS, sayMode, type SayMode, turnMs } from '../src/lib/sayAloud';
 import { loadPictures } from '../src/pictures';
 
 /*
@@ -27,25 +27,29 @@ import { loadPictures } from '../src/pictures';
  */
 
 type SpeechFn = (text: string, speaking: boolean, slow: boolean) => void;
+type LengthFn = (text: string, clipSeconds: number, rate: number, measured?: readonly (readonly number[])[]) => void;
 
 function fakeEnv(stillIn = 0) {
   const speech = new Set<SpeechFn>();
   const net = new Set<() => void>();
   const acts = new Set<() => void>();
   const echoes: string[] = [];
+  const lengths = new Set<LengthFn>();
   return {
     env: {
       stillIn: () => stillIn,
       onSpeech: (fn: SpeechFn) => { speech.add(fn); return () => { speech.delete(fn); }; },
+      onSpeechLength: (fn: LengthFn) => { lengths.add(fn); return () => { lengths.delete(fn); }; },
       onSoundNeedsInternet: (fn: () => void) => { net.add(fn); return () => { net.delete(fn); }; },
       speak: (text: string) => { echoes.push(text); },
       onUserAct: (fn: () => void) => { acts.add(fn); return () => { acts.delete(fn); }; },
     },
     say: (text: string, speaking: boolean) => speech.forEach((fn) => fn(text, speaking, false)),
     noNet: () => net.forEach((fn) => fn()),
+    length: (text: string, seconds: number, rate: number, measured?: number[][]) => lengths.forEach((fn) => fn(text, seconds, rate, measured)),
     tap: () => acts.forEach((fn) => fn()),
     echoes,
-    listeners: () => speech.size + net.size + acts.size,
+    listeners: () => speech.size + net.size + acts.size + lengths.size,
   };
 }
 
@@ -56,6 +60,66 @@ function follow(mode: SayMode, stillIn = 0, wasShown = false) {
   const stop = followSayAloud('het hesje', mode, { shown: (m) => shown.push(m), pulse: () => { pulses++; } }, f.env, wasShown);
   return { ...f, shown, pulses: () => pulses, stop };
 }
+
+describe('the line comes when the voice is still (the owner, 15 December 2026: it came too late)', () => {
+  it('at the end of the last measured word, at the pace it plays at, not after the silence at the end', () => {
+    // "de naam" (noa): the word ends at 700 ms, the file at 1071 ms; played at 0.75.
+    expect(voiceStillMs(1.071, 0.75, [[0, 220], [220, 700]])).toBe(Math.round(700 / 0.75) + VOICE_STILL_MS);
+    expect(voiceStillMs(1.071, 1, [[0, 220], [220, 700]])).toBe(700 + VOICE_STILL_MS);
+  });
+
+  it('not measured: the length minus the usual silence; a short clip keeps most of itself', () => {
+    expect(voiceStillMs(1.5, 1)).toBe(1500 - CLIP_TAIL_MS + VOICE_STILL_MS);
+    expect(voiceStillMs(0.5, 1)).toBe(300 + VOICE_STILL_MS);
+    // A measurement that cannot be right (past the end) is not used.
+    expect(voiceStillMs(1, 1, [[0, 5000]])).toBe(1000 - CLIP_TAIL_MS + VOICE_STILL_MS);
+  });
+
+  it('the line and the sign come when the voice is still, once; the real end later brings no second one', () => {
+    vi.useFakeTimers();
+    const t = follow('aloud');
+    t.say('het hesje', true);
+    t.length('het hesje', 1.2, 1, [[0, 300], [300, 800]]);
+    vi.advanceTimersByTime(800 + VOICE_STILL_MS - 1);
+    expect(t.shown).toEqual([]);
+    vi.advanceTimersByTime(1);
+    expect(t.shown).toEqual(['aloud']);
+    expect(t.pulses()).toBe(1);
+    t.say('het hesje', false);
+    vi.advanceTimersByTime(SAY_SETTLE_MS + 10);
+    expect(t.pulses()).toBe(1);
+    t.stop();
+    vi.useRealTimers();
+  });
+
+  it('a replay before the voice is still: the first play brings no turn, the replay does', () => {
+    vi.useFakeTimers();
+    const t = follow('aloud');
+    t.say('het hesje', true);
+    t.length('het hesje', 1, 1, [[0, 700]]);
+    vi.advanceTimersByTime(300);
+    t.say('het hesje', false);
+    t.say('het hesje', true);
+    t.length('het hesje', 1, 1, [[0, 700]]);
+    vi.advanceTimersByTime(500);
+    expect(t.shown).toEqual([]);
+    vi.advanceTimersByTime(300);
+    expect(t.shown).toEqual(['aloud']);
+    expect(t.pulses()).toBe(1);
+    t.stop();
+    vi.useRealTimers();
+  });
+
+  it('another line\'s length, or the echo\'s, changes nothing', () => {
+    vi.useFakeTimers();
+    const t = follow('aloud');
+    t.length('iets anders', 0.5, 1);
+    vi.advanceTimersByTime(2000);
+    expect(t.shown).toEqual([]);
+    t.stop();
+    vi.useRealTimers();
+  });
+});
 
 describe('when the line appears', () => {
   it('the line comes once the word has sounded, with the sign (12 December 2026: not while it sounds)', () => {

@@ -1,4 +1,5 @@
-import { autoSpeakAgain, onSoundNeedsInternet, onSpeech } from './audio';
+import { autoSpeakAgain, onSoundNeedsInternet, onSpeech, onSpeechLength } from './audio';
+import type { MeasuredPairs } from './wordLight';
 
 /**
  * "Zeg het hardop" on a new word's card (the owner's request, 5 November 2026): saying a word
@@ -36,6 +37,25 @@ export const SAY_FALLBACK_MS = 8000;
 
 /** An end counts when the word has not started again this soon after it. */
 export const SAY_SETTLE_MS = 150;
+
+/**
+ * "Zeg het hardop" came too late (the owner, 15 December 2026): a recording ends in silence (about
+ * 0.4 s after the last word, measured over the voices; more at the slower pace it plays at), and
+ * the end was only counted after that silence and SAY_SETTLE_MS. Now the line comes when the voice
+ * is still: at the end of the last word measured in the recording (src/lib/clipWordTimes.ts), or,
+ * not measured, the clip's length minus CLIP_TAIL_MS. VOICE_STILL_MS after that: a breath, and room for a phone whose sound starts a little after it says so.
+ */
+export const CLIP_TAIL_MS = 300;
+export const VOICE_STILL_MS = 100;
+
+/** When the voice falls still, in ms after the recording starts, at the rate it plays at. */
+export function voiceStillMs(clipSeconds: number, rate: number, measured?: MeasuredPairs): number {
+  const r = rate > 0 ? rate : 1;
+  const clipMs = clipSeconds * 1000;
+  const lastWord = measured?.length ? measured[measured.length - 1][1] : undefined;
+  const spoken = lastWord !== undefined && lastWord > 0 && lastWord <= clipMs ? lastWord : Math.max(clipMs * 0.6, clipMs - CLIP_TAIL_MS);
+  return Math.round(spoken / r) + VOICE_STILL_MS;
+}
 
 /**
  * "Jouw beurt" (the owner, 5 December 2026: help people say it after the voice, aloud or in
@@ -109,6 +129,7 @@ export interface SayEnv {
   /** Milliseconds until the word's picture is still (0 when it does not move). */
   stillIn: () => number;
   onSpeech: typeof onSpeech;
+  onSpeechLength: typeof onSpeechLength;
   onSoundNeedsInternet: typeof onSoundNeedsInternet;
   setTimeout: (fn: () => void, ms: number) => unknown;
   clearTimeout: (id: unknown) => void;
@@ -120,6 +141,7 @@ export interface SayEnv {
 
 const defaults: Omit<SayEnv, 'stillIn'> = {
   onSpeech,
+  onSpeechLength,
   onSoundNeedsInternet,
   speak: (text) => autoSpeakAgain(text),
   onUserAct,
@@ -145,6 +167,8 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
   let sounding = false;
   /** How often the word started (a later start makes an earlier one's end guard void). */
   let starts = 0;
+  /** The play whose turn came already (when its voice fell still): its own end brings no second one. */
+  let turned = 0;
   // The echo ("Klopte het?"): 'none' not planned yet, 'due' planned, 'over' played or given up.
   let echo: 'none' | 'due' | 'over' = mode === 'aloud' ? 'none' : 'over';
   let echoTimer: unknown;
@@ -198,14 +222,24 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
       // 2026: the line a little later, the bar sooner; until then the line came 0.5 s into the word).
       // A phone voice that never reports its end (12 December 2026: then no "your turn" came, and
       // no echo): after SAY_FALLBACK_MS it counts as ended, unless it was played again since.
-      later(SAY_FALLBACK_MS, () => { if (sounding && start === starts) { sounding = false; show(mode); } });
+      later(SAY_FALLBACK_MS, () => { if (sounding && start === starts && turned !== start) { sounding = false; turned = start; show(mode); } });
       return;
     }
     if (!sounding) return;
     sounding = false;
+    const start = starts;
     // A play cut off by the next one (a tap on the speaker, the card drawn again) ends and starts
     // again at once: only an end the word does not start again after counts.
-    later(SAY_SETTLE_MS, () => { if (!sounding) show(mode); });
+    later(SAY_SETTLE_MS, () => { if (!sounding && start === starts && turned !== start) { turned = start; show(mode); } });
+  });
+  // A recording that starts to play tells its length: the turn comes when its voice is still,
+  // not after the silence at its end (15 December 2026). The phone's own voice tells nothing.
+  const offLength = e.onSpeechLength((said, clipSeconds, rate, measured) => {
+    if (said !== text || echoing || !sounding) return;
+    const start = starts;
+    later(voiceStillMs(clipSeconds, rate, measured), () => {
+      if (sounding && start === starts && turned !== start) { turned = start; show(mode); }
+    });
   });
   // The word could not be heard for want of internet (and nothing on the phone could say it).
   const offNet = e.onSoundNeedsInternet(() => {
@@ -217,6 +251,7 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
   });
   return () => {
     offSpeech();
+    offLength();
     offNet();
     offAct();
     timers.forEach((id) => e.clearTimeout(id));
