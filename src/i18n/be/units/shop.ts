@@ -5,18 +5,18 @@ import type { Gloss } from '../types';
 // "// = <id>": the same text as the Dutch translation of that id (src/i18n), unchanged.
 
 export const ar: Gloss = {
-    "be.w.pinnen": "الدفع بالبطاقة", // nieuw, nalezen
-    "be.w.bonnetje": "الإيصال", // nieuw, nalezen
-    "be.s.checkout.1": "هل تدفع بالبطاقة أم نقداً؟", // nieuw, nalezen
-    "be.c.checkout.q": "هل يمكنني الدفع بالبطاقة هنا؟", // nieuw, nalezen
+    "be.w.pinnen": "يدفع بالبطاقة", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    "be.w.bonnetje": "الإيصال", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "هل تدفع بالبطاقة أم نقداً؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "هل يمكنني الدفع بالبطاقة هنا؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "الهوية عند بيع الكحول والتبغ", // = c.checkout
-    "be.c.checkout.b": { m: 'لا يجوز بيع البيرة أو النبيذ لمن هو دون 16 سنة، ولا المشروبات القوية أو التبغ لمن هو دون 18: هذا هو القانون. هل عمر الزبون غير واضح؟ يُطلب منه إثبات الهوية (identiteitskaart). للتبغ، يُطلب إثبات الهوية من كل من يبدو أصغر من 25. لا هوية، أو صغير جداً؟ إذن لا بيع، مع البقاء مهذباً. القواعد تختلف من شركة لأخرى: اسأل مشرفك عن القواعد في مكان عملك.', f: 'لا يجوز بيع البيرة أو النبيذ لمن هو دون 16 سنة، ولا المشروبات القوية أو التبغ لمن هو دون 18: هذا هو القانون. هل عمر الزبون غير واضح؟ يُطلب منه إثبات الهوية (identiteitskaart). للتبغ، يُطلب إثبات الهوية من كل من يبدو أصغر من 25. لا هوية، أو صغير جداً؟ إذن لا بيع، مع البقاء مهذباً. القواعد تختلف من شركة لأخرى: اسألي مشرفك عن القواعد في مكان عملك.', x: 'لا يجوز بيع البيرة أو النبيذ لمن هو دون 16 سنة، ولا المشروبات القوية أو التبغ لمن هو دون 18: هذا هو القانون. هل عمر الزبون غير واضح؟ يُطلب منه إثبات الهوية (identiteitskaart). للتبغ، يُطلب إثبات الهوية من كل من يبدو أصغر من 25. لا هوية، أو صغير جداً؟ إذن لا بيع، مع البقاء مهذباً. القواعد تختلف من شركة لأخرى: السؤال عند المشرف عن القواعد في مكان العمل.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.checkout.b": { m: 'لا يجوز لك أن تبيع البيرة أو النبيذ لمن هو دون 16 سنة، ولا المشروبات القوية أو التبغ لمن هو دون 18: هذا هو القانون. هل عمر الزبون غير واضح؟ اطلب منه إثبات الهوية (identiteitskaart). للتبغ، اطلب إثبات الهوية من كل من يبدو أصغر من 25. لا هوية، أو صغير جداً؟ إذن لا تبِع، وابقَ مهذباً. القواعد تختلف من شركة لأخرى: اسأل مشرفك عن القواعد في مكان عملك.', f: 'لا يجوز لكِ أن تبيعي البيرة أو النبيذ لمن هو دون 16 سنة، ولا المشروبات القوية أو التبغ لمن هو دون 18: هذا هو القانون. هل عمر الزبون غير واضح؟ اطلبي منه إثبات الهوية (identiteitskaart). للتبغ، اطلبي إثبات الهوية من كل من يبدو أصغر من 25. لا هوية، أو صغير جداً؟ إذن لا تبيعي، وابقَي مهذبة. القواعد تختلف من شركة لأخرى: اسألي مشرفك عن القواعد في مكان عملك.', x: 'لا يجوز بيع البيرة أو النبيذ لمن هو دون 16 سنة، ولا المشروبات القوية أو التبغ لمن هو دون 18: هذا هو القانون. هل عمر الزبون غير واضح؟ يُطلب منه إثبات الهوية (identiteitskaart). للتبغ، يُطلب إثبات الهوية من كل من يبدو أصغر من 25. لا هوية، أو صغير جداً؟ إذن لا بيع، مع الحفاظ على الأدب. القواعد تختلف من شركة لأخرى: السؤال عند المشرف عن القواعد في مكان العمل.' }, // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.checkout.p": "بدون هوية لا يُسمح لي أن أبيع هذا.", // = c.checkout.p
-    "be.c.checkout.s": "شاب يريد شراء بيرة. يبدو عمره حوالي 14. يقول إن عمره 16، لكن ليس معه إثبات هوية. ما التصرف الصحيح؟", // nieuw, nalezen
+    "be.c.checkout.s": "شاب يريد شراء بيرة. يبدو عمره حوالي 14. يقول إن عمره 16، لكن ليس معه إثبات هوية. ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o1": { m: "قل: لا أستطيع بيعه بدون هوية.", f: "قولي: لا أستطيع بيعه بدون هوية." }, // = c.checkout.o1
     "be.c.checkout.o2": { m: 'بِعه، لأنه يقول إن عمره 16.', f: 'بيعيه، لأنه يقول إن عمره 16.', x: 'البيع، لأنه يقول إن عمره 16.' }, // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": { m: "بِعه، لكن علبة واحدة فقط.", f: "بيعيه، لكن علبة واحدة فقط." }, // = c.checkout.o3
-    "be.c.checkout.w": "من دون إثبات هوية لا يمكن معرفة عمره. بيع البيرة لمن هو دون 16 مخالف للقانون، ويمكن أن يدفع المحل غرامة.", // nieuw, nalezen
+    "be.c.checkout.w": "من دون إثبات هوية لا يمكن معرفة عمره. بيع البيرة لمن هو دون 16 مخالف للقانون، ويمكن أن يدفع المحل غرامة.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ti: Gloss = {
@@ -65,18 +65,18 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-    "be.w.pinnen": "платити карткою", // nieuw, nalezen
-    "be.w.bonnetje": "чек", // nieuw, nalezen
-    "be.s.checkout.1": "Ви платите карткою чи готівкою?", // nieuw, nalezen
-    "be.c.checkout.q": "Можна тут заплатити карткою?", // nieuw, nalezen
+    "be.w.pinnen": "платити карткою", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "чек", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "Ви платите карткою чи готівкою?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "Можна тут заплатити карткою?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "Документ для алкоголю й тютюну", // = c.checkout
-    "be.c.checkout.b": "Не можна продавати пиво чи вино тим, кому менше 16, а міцні напої чи тютюн — тим, кому менше 18: це закон. Не знаєш точно, скільки покупцеві років? Попроси посвідчення (identiteitskaart). Для тютюну проси посвідчення в усіх, хто виглядає молодшим за 25. Немає посвідчення або замолодий? Тоді не продавай і поводься ввічливо. У кожній фірмі свої правила: запитай керівника, які правила там, де ти працюєш.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.checkout.b": "Не можна продавати пиво чи вино тим, кому менше 16, а міцні напої чи тютюн — тим, кому менше 18: це закон. Не знаєш точно, скільки покупцеві років? Попроси посвідчення (identiteitskaart). Для тютюну проси посвідчення в усіх, хто виглядає молодшим за 25. Немає посвідчення або замолодий? Тоді не продавай і поводься ввічливо. У кожній фірмі свої правила: запитай керівника, які правила там, де ти працюєш.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.p": "Без документа я не можу це продати.", // = c.checkout.p
-    "be.c.checkout.s": "Молодий хлопець хоче купити пиво. На вигляд йому близько 14. Він каже, що йому 16, але посвідчення в нього немає. Що ти зробиш?", // nieuw, nalezen
+    "be.c.checkout.s": "Молодий хлопець хоче купити пиво. На вигляд йому близько 14. Він каже, що йому 16, але посвідчення в нього немає. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o1": "Скажеш, що без документа не можеш продати.", // = c.checkout.o1
     "be.c.checkout.o2": "Продаси, бо він каже, що йому 16.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": "Продаси, але тільки одну банку.", // = c.checkout.o3
-    "be.c.checkout.w": "Без посвідчення ти не можеш знати його вік. Продавати пиво тим, кому менше 16, — проти закону, і магазин може отримати штраф.", // nieuw, nalezen
+    "be.c.checkout.w": "Без посвідчення ти не можеш знати його вік. Продавати пиво тим, кому менше 16, — проти закону, і магазин може отримати штраф.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {
@@ -110,18 +110,18 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-    "be.w.pinnen": "a plăti cu cardul", // nieuw, nalezen
-    "be.w.bonnetje": "bonul", // nieuw, nalezen
-    "be.s.checkout.1": "Plătiți cu cardul sau cash?", // nieuw, nalezen
-    "be.c.checkout.q": "Pot plăti aici cu cardul?", // nieuw, nalezen
+    "be.w.pinnen": "a plăti cu cardul", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "bonul", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "Plătiți cu cardul sau cash?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "Pot plăti aici cu cardul?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "Act de identitate pentru alcool și tutun", // = c.checkout
-    "be.c.checkout.b": "Nu ai voie să vinzi bere sau vin cuiva sub 16 ani, nici băuturi tari sau tutun cuiva sub 18: asta e legea. Nu știi sigur câți ani are un client? Cere-i actul de identitate (identiteitskaart). La tutun, cere actul oricui pare mai tânăr de 25. Nu are act sau e prea tânăr? Atunci nu vinzi și vorbești politicos. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.checkout.b": "Nu ai voie să vinzi bere sau vin cuiva sub 16 ani, nici băuturi tari sau tutun cuiva sub 18: asta e legea. Nu știi sigur câți ani are un client? Cere-i actul de identitate (identiteitskaart). La tutun, cere actul oricui pare mai tânăr de 25. Nu are act sau e prea tânăr? Atunci nu vinzi și vorbești politicos. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.p": "Fără act de identitate nu am voie să vând asta.", // = c.checkout.p
-    "be.c.checkout.s": "Un tânăr vrea să cumpere bere. Pare să aibă vreo 14 ani. Spune că are 16, dar nu are act de identitate la el. Ce faci?", // nieuw, nalezen
+    "be.c.checkout.s": "Un tânăr vrea să cumpere bere. Pare să aibă vreo 14 ani. Spune că are 16, dar nu are act de identitate la el. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o1": "Îi spui că fără act nu poți să-i vinzi.", // = c.checkout.o1
     "be.c.checkout.o2": "Îi vinzi, fiindcă spune că are 16 ani.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": "Îi vinzi, dar doar o doză.", // = c.checkout.o3
-    "be.c.checkout.w": "Fără act nu poți ști câți ani are. Să vinzi bere cuiva sub 16 ani e împotriva legii, iar magazinul poate primi amendă.", // nieuw, nalezen
+    "be.c.checkout.w": "Fără act nu poți ști câți ani are. Să vinzi bere cuiva sub 16 ani e împotriva legii, iar magazinul poate primi amendă.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const bg: Gloss = {
@@ -170,18 +170,18 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-    "be.w.pinnen": "payer par carte", // nieuw, nalezen
-    "be.w.bonnetje": "le ticket de caisse", // nieuw, nalezen
-    "be.s.checkout.1": "Vous payez par carte ou en espèces ?", // nieuw, nalezen
-    "be.c.checkout.q": "Je peux payer par carte ici ?", // nieuw, nalezen
+    "be.w.pinnen": "payer par carte", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "le ticket de caisse", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "Vous payez par carte ou en espèces ?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "Je peux payer par carte ici ?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "Pièce d’identité pour l’alcool et le tabac", // = c.checkout
-    "be.c.checkout.b": "Tu ne peux pas vendre de bière ni de vin aux moins de 16 ans, ni d’alcool fort ni de tabac aux moins de 18 ans : c’est la loi. Tu n’es pas sûr de l’âge d’un client ? Demande sa carte d’identité (identiteitskaart). Pour le tabac, demande une pièce d’identité à tous ceux qui ont l’air d’avoir moins de 25 ans. Pas de pièce d’identité, ou trop jeune ? Alors tu ne vends pas, et tu restes poli. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    "be.c.checkout.b": "Tu ne peux pas vendre de bière ni de vin aux moins de 16 ans, ni d’alcool fort ni de tabac aux moins de 18 ans : c’est la loi. Tu as un doute sur l’âge d’un client ? Demande sa carte d’identité (identiteitskaart). Pour le tabac, demande une pièce d’identité à tous ceux qui ont l’air d’avoir moins de 25 ans. Pas de pièce d’identité, ou trop jeune ? Alors tu ne vends pas, et tu restes aimable. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.checkout.p": "Sans pièce d’identité, je n’ai pas le droit de vendre ça.", // = c.checkout.p
-    "be.c.checkout.s": "Un jeune homme veut acheter de la bière. Il a l’air d’avoir environ 14 ans. Il dit qu’il a 16 ans, mais il n’a pas de pièce d’identité sur lui. Que fais-tu ?", // nieuw, nalezen
+    "be.c.checkout.s": "Un jeune homme veut acheter de la bière. Il a l’air d’avoir environ 14 ans. Il dit qu’il a 16 ans, mais il n’a pas de pièce d’identité sur lui. Que fais-tu ?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o1": "Dis que tu ne peux pas vendre sans pièce d’identité.", // = c.checkout.o1
     "be.c.checkout.o2": "Vends, parce qu’il dit qu’il a 16 ans.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": "Vends, mais seulement une canette.", // = c.checkout.o3
-    "be.c.checkout.w": "Sans pièce d’identité, tu ne peux pas connaître son âge. Vendre de la bière à un moins de 16 ans est contre la loi, et le magasin peut recevoir une amende.", // nieuw, nalezen
+    "be.c.checkout.w": "Sans pièce d’identité, tu ne peux pas connaître son âge. Vendre de la bière à quelqu’un de moins de 16 ans est contre la loi, et le magasin peut recevoir une amende.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const de: Gloss = {

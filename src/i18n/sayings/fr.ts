@@ -43,7 +43,7 @@ const t: CultureTranslation = {
     'w.hart': 'des mots gentils qui donnent du courage',
     'w.hart.lit': 'un cœur sous la ceinture',
     's.plain.1': 'Préviens quand ce n’est pas sûr.',
-    's.plain.2': { m: 'Je suis vraiment très fatigué.', f: 'Je suis vraiment très fatiguée.', x: 'Je suis vraiment à bout de forces.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.plain.2': { m: 'Je suis vraiment très fatigué.', f: 'Je suis vraiment très fatiguée.', x: 'Je suis vraiment à bout de forces.' }, // nieuw, nalezen // nagelezen AI 15 dec
     's.plain.3': 'Je vais droit au but.',
     'c.plain.q': 'Il pleut très fort !',
     'c.plain.a': 'Alors aujourd’hui, je prends le bus.',
@@ -95,7 +95,7 @@ const t: CultureTranslation = {
     'zg.oefening.lit': 'La pratique donne naissance à l’art.',
     'zg.oefening.m': 'Plus on pratique, plus on devient bon.',
     'zg.oefening.s': 'Tu trouves le cours difficile. Ta professeure dit : “Oefening baart kunst.” Qu’est-ce qu’elle veut dire ?',
-    'zg.oefening.o1': { m: 'Continue à pratiquer, alors tu deviendras bon.', f: 'Continue à pratiquer, alors tu deviendras bonne.', x: 'Continue à pratiquer, alors tu feras des progrès.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'zg.oefening.o1': { m: 'Continue à pratiquer, alors tu deviendras bon.', f: 'Continue à pratiquer, alors tu deviendras bonne.', x: 'Continue à pratiquer, alors tu feras des progrès.' }, // nieuw, nalezen // nagelezen AI 15 dec
     'zg.oefening.o2': 'Tu dois aller à un cours d’art.',
     'zg.oefening.o3': 'Arrête, c’est trop difficile pour toi.',
     'zg.oefening.w': 'C’est un proverbe : avec la pratique, on devient meilleur. C’est vrai aussi pour apprendre le néerlandais.',
@@ -149,60 +149,60 @@ const t: CultureTranslation = {
     'zg.eindjes.o3': 'Elle apprend à coudre.',
     'zg.eindjes.w': 'Beaucoup de gens connaissent ça. Des problèmes d’argent ? Demande de l’aide tôt, par exemple à ta mairie (gemeente).',
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'l.busyday': "Quand il y a beaucoup de travail", // nieuw, nalezen
-    'w.tandje': "travailler un peu plus vite", // nieuw, nalezen
-    'w.tandje.lit': "ajouter une petite dent (d’un engrenage)", // nieuw, nalezen
-    'w.uitdehand': "devenir incontrôlable", // nieuw, nalezen
-    'w.uitdehand.lit': "marcher hors de la main", // nieuw, nalezen
-    'w.schakelen': "s’adapter vite à quelque chose de nouveau", // nieuw, nalezen
-    'w.schakelen.lit': "changer de vitesse vite", // nieuw, nalezen
-    'w.rolletjes': "bien se passer, sans problèmes", // nieuw, nalezen
-    'w.rolletjes.lit': "rouler sur des petites roues", // nieuw, nalezen
-    'w.kantjes': "travailler le moins possible", // nieuw, nalezen
-    'w.kantjes.lit': "en enlever les petits bords en marchant", // nieuw, nalezen
-    'w.klokrond': "travailler jour et nuit, sans s’arrêter", // nieuw, nalezen
-    'w.klokrond.lit': "travailler l’horloge en rond", // nieuw, nalezen
-    's.busyday.1': "On doit travailler un peu plus vite.", // nieuw, nalezen
-    's.busyday.2': "Ça devient incontrôlable. J’ai besoin d’aide.", // nieuw, nalezen
-    's.busyday.3': "Heureusement, tout se passe de nouveau bien.", // nieuw, nalezen
-    'c.busyday.q': "Le planning a changé. Tu peux t’adapter vite ?", // nieuw, nalezen
-    'c.busyday.a': "Oui, bien sûr. Je fais quoi en premier maintenant ?", // nieuw, nalezen
-    'c.busyday': "Les expressions quand il y a beaucoup de travail", // nieuw, nalezen
-    'c.busyday.b': "Quand il y a beaucoup de travail, tu entends souvent des expressions sur la vitesse. “Een tandje bijzetten” veut dire : travailler un peu plus vite. “Het loopt uit de hand” veut dire : ça devient incontrôlable. C’est trop pour toi ? Dis-le à temps. Travailler plus vite ne doit jamais rendre le travail moins sûr.", // nieuw, nalezen
-    'c.busyday.p': "Ça devient trop. Tu peux m’aider ?", // nieuw, nalezen
-    'c.busyday.s': "Ta responsable dit : “We moeten een tandje bijzetten.” Qu’est-ce qu’elle veut dire ?", // nieuw, nalezen
-    'c.busyday.o1': "On doit aller un peu plus vite.", // nieuw, nalezen
-    'c.busyday.o2': "On doit réparer une machine.", // nieuw, nalezen
-    'c.busyday.o3': "On peut rentrer plus tôt.", // nieuw, nalezen
-    'c.busyday.w': "“Een tandje bijzetten” vient sans doute des engrenages d’une machine ou d’un vélo. Ça veut dire : aller un peu plus vite.", // nieuw, nalezen
-    'c.busyday.a.why': "Accepter le changement, et demander ce qui passe en premier.", // nieuw, nalezen
-    'l.oops': "Quand quelque chose se passe mal", // nieuw, nalezen
-    'w.steekje': "faire une petite erreur", // nieuw, nalezen
-    'w.steekje.lit': "laisser tomber une petite maille", // nieuw, nalezen
-    'w.zand': "on oublie, c’est pardonné", // nieuw, nalezen
-    'w.zand.lit': "du sable dessus", // nieuw, nalezen
-    'w.mand': "être démasqué (un mensonge ou une ruse)", // nieuw, nalezen
-    'w.mand.lit': "tomber à travers le panier", // nieuw, nalezen
-    'w.koppen': "parler ensemble pour trouver une solution", // nieuw, nalezen
-    'w.koppen.lit': "mettre les têtes ensemble", // nieuw, nalezen
-    'w.boekje': "faire plus que ce qu’on a le droit de faire", // nieuw, nalezen
-    'w.boekje.lit': "sortir de son petit livre", // nieuw, nalezen
-    'w.puinruimen': "réparer un gâchis (souvent fait par quelqu’un d’autre)", // nieuw, nalezen
-    'w.puinruimen.lit': "déblayer les gravats", // nieuw, nalezen
-    's.oops.1': "Pardon, j’ai fait une petite erreur.", // nieuw, nalezen
-    's.oops.2': "Parlons ensemble pour trouver une solution.", // nieuw, nalezen
-    's.oops.3': "Ce n’est pas moi qui décide ça. Ce serait plus que ce qui m’est permis.", // nieuw, nalezen
-    'c.oops.q': "Tout s’est bien terminé. On oublie !", // nieuw, nalezen
-    'c.oops.a': "Merci. La prochaine fois, je ferai plus attention.", // nieuw, nalezen
-    'c.oops': "Après une erreur : “zand erover”", // nieuw, nalezen
-    'c.oops.b': "Tout le monde fait des erreurs au travail. Dis-le tout de suite, et excuse-toi. Souvent, la réponse est une expression : “Zand erover.” Ça veut dire : c’est pardonné, on oublie. “Een steekje laten vallen” veut dire : faire une petite erreur. Ici, tu n’as pas besoin d’avoir honte d’une erreur. La cacher, c’est pire.", // nieuw, nalezen
-    'c.oops.p': "Pardon, c’était mon erreur.", // nieuw, nalezen
-    'c.oops.s': "Tu as fait une erreur et tu as dit pardon. Ta responsable dit : “Zand erover.” Qu’est-ce qu’elle veut dire ?", // nieuw, nalezen
-    'c.oops.o1': "C’est pardonné, on oublie.", // nieuw, nalezen
-    'c.oops.o2': "Tu dois balayer le sol.", // nieuw, nalezen
-    'c.oops.o3': "Elle est encore fâchée contre toi.", // nieuw, nalezen
-    'c.oops.w': "“Zand erover” veut dire : on n’en parle plus. Ton erreur est pardonnée.", // nieuw, nalezen
-    'c.oops.a.why': "Remercier, et promettre de faire plus attention.", // nieuw, nalezen
+    'l.busyday': "Quand il y a beaucoup de travail", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tandje': "travailler un peu plus vite", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tandje.lit': "ajouter une petite dent (d’un engrenage)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uitdehand': "devenir incontrôlable", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uitdehand.lit': "marcher hors de la main", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.schakelen': "s’adapter vite à quelque chose de nouveau", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.schakelen.lit': "changer de vitesse vite", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rolletjes': "bien se passer, sans problèmes", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rolletjes.lit': "rouler sur des petites roues", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kantjes': "travailler le moins possible", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kantjes.lit': "en enlever les petits bords en marchant", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.klokrond': "travailler jour et nuit, sans s’arrêter", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.klokrond.lit': "travailler l’horloge en rond", // nieuw, nalezen // nagelezen AI 15 dec
+    's.busyday.1': "On doit travailler un peu plus vite.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.busyday.2': "Ça devient incontrôlable. J’ai besoin d’aide.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.busyday.3': "Heureusement, tout se passe de nouveau bien.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.q': "Le planning a changé. Tu peux t’adapter vite ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.a': "Oui, bien sûr. Je fais quoi en premier maintenant ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday': "Les expressions quand il y a beaucoup de travail", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.b': "Quand il y a beaucoup de travail, tu entends souvent des expressions sur la vitesse. “Een tandje bijzetten” veut dire : travailler un peu plus vite. “Het loopt uit de hand” veut dire : ça devient incontrôlable. C’est trop pour toi ? Dis-le à temps. Travailler plus vite ne doit jamais rendre le travail moins sûr.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.p': "Ça devient trop. Tu peux m’aider ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.s': "Ta responsable dit : “We moeten een tandje bijzetten.” Qu’est-ce qu’elle veut dire ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.o1': "On doit aller un peu plus vite.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.o2': "On doit réparer une machine.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.o3': "On peut rentrer plus tôt.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.w': "“Een tandje bijzetten” vient sans doute des engrenages d’une machine ou d’un vélo. Ça veut dire : aller un peu plus vite.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.a.why': "Accepter le changement, et demander ce qui passe en premier.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.oops': "Quand quelque chose se passe mal", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.steekje': "faire une petite erreur", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.steekje.lit': "laisser tomber une petite maille", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zand': "on oublie, c’est pardonné", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zand.lit': "du sable dessus", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.mand': "être démasqué (un mensonge ou une ruse)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.mand.lit': "tomber à travers le panier", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.koppen': "parler ensemble pour trouver une solution", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.koppen.lit': "mettre les têtes ensemble", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.boekje': "faire plus que ce qu’on a le droit de faire", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.boekje.lit': "sortir de son petit livre", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.puinruimen': "réparer les dégâts (souvent faits par quelqu’un d’autre)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'w.puinruimen.lit': "déblayer les gravats", // nieuw, nalezen // nagelezen AI 15 dec
+    's.oops.1': "Pardon, j’ai fait une petite erreur.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.oops.2': "Parlons ensemble pour trouver une solution.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.oops.3': "Ce n’est pas moi qui décide ça. Ce serait plus que ce qui m’est permis.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.q': "Tout s’est bien terminé. On oublie !", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.a': "Merci. La prochaine fois, je ferai plus attention.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops': "Après une erreur : “zand erover”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.b': "Tout le monde fait des erreurs au travail. Dis-le tout de suite, et excuse-toi. Souvent, la réponse est une expression : “Zand erover.” Ça veut dire : c’est pardonné, on oublie. “Een steekje laten vallen” veut dire : faire une petite erreur. Ici, tu n’as pas besoin d’avoir honte d’une erreur. La cacher, c’est pire.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.p': "Pardon, c’était mon erreur.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.s': "Tu as fait une erreur et tu as dit pardon. Ta responsable dit : “Zand erover.” Qu’est-ce qu’elle veut dire ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.o1': "C’est pardonné, on oublie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.o2': "Tu dois balayer le sol.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.o3': "Elle est encore fâchée contre toi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.w': "“Zand erover” veut dire : on n’en parle plus. Ton erreur est pardonnée.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.a.why': "Remercier, et promettre de faire plus attention.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 export default t;

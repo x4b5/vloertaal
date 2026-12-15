@@ -1,0 +1,241 @@
+{
+ "lang": "ro",
+ "oordelen": [
+  {
+   "id": "be.c.bsn",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.bsn.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.payslip.w",
+   "vorm": "",
+   "oordeel": "verbeterd",
+   "beter": "Greșelile pe fluturașul de salariu (loonbrief) se întâmplă. Să întrebi e normal și e dreptul tău. Notițele cu date și ore ajută mult. Tot nu e corect? Sindicatul te poate ajuta.",
+   "reden": "Loonbrief terugzetten is goed, maar met de Roemeense uitleg erbij blijft het voor de leerder begrijpelijk."
+  },
+  {
+   "id": "be.c.kids.b",
+   "vorm": "",
+   "oordeel": "verbeterd",
+   "beter": "Copilul tău s-a îmbolnăvit brusc? Spune-i imediat angajatorului. Poți lua concediu din motive urgente (verlof om dwingende redenen): cel mult 10 zile pe an, de obicei neplătit. Sectorul tău poate da mai mult. Copilul are nevoie de îngrijire mai mult timp? Atunci poți cere concediu parental (ouderschapsverlof): lucrezi mai puțin sau deloc, cu o indemnizație de la RVA. Însărcinată? Angajatorul nu te poate concedia din acest motiv. Înainte și după naștere ai concediu (moederschapsrust), cu bani de la ziekenfonds. Partenera ta naște un copil? Atunci ai 20 de zile de concediu de naștere (geboorteverlof). Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).",
+   "reden": "De verbetering klopt, maar de twee slotzinnen uit het Engels (algemene informatie, justitiehuis) ontbraken nog."
+  },
+  {
+   "id": "be.c.illness.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.backtowork.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.insurance",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.insurance.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.insurance.p",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.ww.b",
+   "vorm": "",
+   "oordeel": "verbeterd",
+   "beter": "Ți-ai pierdut locul de muncă? Angajatorul îți dă un C4, cel târziu în ultima ta zi de muncă. Înscrie-te imediat ca persoană care caută un loc de muncă la VDAB. Apoi cere ajutorul de șomaj printr-un sindicat (ABVV, ACV sau ACLVB) sau prin HVW, dacă nu ești membru. Nu îl ceri la RVA direct: RVA decide. Trebuie să fi lucrat mai întâi destul timp. Ajutorul este limitat în timp: cât durează depinde de cât ai lucrat. Ți-ai dat tu demisia, fără un motiv bun? Atunci de obicei nu primești ajutorul de șomaj o vreme. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).",
+   "reden": "De verbetering klopt, maar de twee slotzinnen uit het Engels (algemene informatie, justitiehuis) ontbraken nog."
+  },
+  {
+   "id": "be.c.ww.p",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.ww.o2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.haveandbe.3",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.pronouns.q",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.pronouns.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.vowels.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.knikken",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "d.bodylang.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "d.handsigns.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.busyday.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.happened.2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.thatswhy.2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.op",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.ebike.q",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.goodsin.1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.meat.a",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.s.contract.3",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.happened.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.checkfirst",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.complaint.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.boundaries.o1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.aiprivate.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.council",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.council.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.police.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.athome.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.sickanimal.s",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.housecall.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.boiler.o1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.boiler.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.apk.s",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.apk.s",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.fifo",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.goodsin.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.direct.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "kjn.u.foodintake.2",
+   "vorm": "",
+   "oordeel": "goed"
+  }
+ ]
+}

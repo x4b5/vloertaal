@@ -23,7 +23,7 @@ const t: CultureTranslation = {
     'c.je.w': '“Zeg maar jij”, c’est gentil : elle veut moins de distance. Dans beaucoup d’entreprises néerlandaises, c’est normal de dire “jij” à un responsable.',
     'c.names': 'Le prénom et une poignée de main',
     'c.names.b': 'Le premier jour, serre la main rapidement, regarde la personne et dis ton prénom. Les collègues et les responsables utilisent en général les prénoms.',
-    'c.names.p': 'Salut, je suis Henk. Je suis nouveau ici.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.names.p': 'Salut, je suis Henk. Je suis nouveau ici.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.names.s': 'Un collègue vient vers toi : “Hoi, ik ben Mark.” Que fais-tu ?',
     'c.names.o1': 'Serre-lui la main et dis ton nom.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.names.o2': 'Fais oui de la tête, souris et attends les questions.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -63,7 +63,7 @@ const t: CultureTranslation = {
     'c.unsafe.w': 'Un presque-accident est un avertissement. Le signaler aide à éviter un vrai accident. Ton employeur n’a pas le droit de te punir parce que tu l’as signalé.',
     'c.alarm': 'L’alarme sonne : arrête-toi et sors', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.b': 'Le premier jour, demande où sont les sorties de secours et le point de rassemblement. Quand l’alarme sonne, arrête tout de suite ton travail. Laisse tes affaires et sors par le chemin d’évacuation. Prends l’escalier, jamais l’ascenseur. Au point de rassemblement, on compte qui est dehors : donc reste là. Sors aussi quand tu penses que c’est seulement un exercice.', // nieuw, nalezen // nagelezen AI 22 nov
-    'c.alarm.p': { m: 'Je suis nouveau. Où est le point de rassemblement ?', f: 'Je suis nouvelle. Où est le point de rassemblement ?', x: 'Je viens d’arriver. Où est le point de rassemblement ?' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.alarm.p': { m: 'Je suis nouveau. Où est le point de rassemblement ?', f: 'Je suis nouvelle. Où est le point de rassemblement ?', x: 'Je viens d’arriver. Où est le point de rassemblement ?' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.alarm.s': 'L’alarme incendie sonne. Tu as presque fini une commande. Que fais-tu ?', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.o1': 'Arrête-toi tout de suite et va au point de rassemblement.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.o2': 'Finis d’abord la commande, puis sors.', // nieuw, nalezen // nagelezen AI 22 nov
@@ -86,22 +86,22 @@ const t: CultureTranslation = {
     'c.notyet.o3': 'Dis “ja” et espère que ça se passe bien.',
     'c.notyet.w': 'Un chariot élévateur sans formation, c’est dangereux, pour toi et pour les autres. Demander une formation ou un autre travail est normal, même quand il y a beaucoup de travail.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift': "Trop lourd ? Demande de l’aide", // nieuw, nalezen
-    'c.lift.b': "Mal soulever est une cause fréquente de mal de dos au travail. Plie les genoux, garde le dos droit et la charge près de toi. Ne fais pas de torsion : tourne-toi avec les pieds. Aucun poids n’est toujours sans danger : même un carton léger peut te faire mal au dos si tu le soulèves souvent. Trop lourd ou trop grand ? Utilise un chariot ou une autre aide à la manutention, ou soulève-le à deux. L’entreprise doit te donner des aides si besoin et t’expliquer comment soulever.", // nieuw, nalezen
-    'c.lift.p': { m: "C’est trop lourd pour moi tout seul. Qui peut m’aider un moment ?", f: "C’est trop lourd pour moi toute seule. Qui peut m’aider un moment ?", x: "C’est trop lourd pour une seule personne. Qui peut m’aider un moment ?" }, // nieuw, nalezen
-    'c.lift.s': "Un carton lourd doit aller sur une étagère en hauteur. Tu dois faire vite, et personne n’est à côté. Que fais-tu ?", // nieuw, nalezen
-    'c.lift.o1': "Attends un collègue, ou utilise un marchepied ou un appareil de levage.", // nieuw, nalezen
-    'c.lift.o2': "Soulève-le sans aide, vite : c’est juste un carton.", // nieuw, nalezen
-    'c.lift.o3': "Pousse-le au-dessus de ta tête, par en dessous.", // nieuw, nalezen
-    'c.lift.w': "Un seul mauvais geste peut te faire mal au dos pendant des semaines. Attendre une minute de l’aide, c’est plus rapide que d’être en arrêt maladie.", // nieuw, nalezen
-    'c.nearmiss': "Signaler, ce n’est pas dénoncer", // nieuw, nalezen
-    'c.nearmiss.b': "Beaucoup d’entreprises veulent connaître chaque presque-accident : quand ça a failli mal tourner, mais que personne n’a été blessé. Tu le dis à ton responsable, ou tu remplis un formulaire ou une appli. Il ne s’agit pas de chercher un coupable. L’entreprise veut savoir ce qui peut mal tourner, pour régler le problème avant que quelqu’un se blesse. D’abord, préviens les personnes autour de toi. Ensuite, signale-le.", // nieuw, nalezen
-    'c.nearmiss.p': "Où est-ce que je peux signaler un presque-accident ?", // nieuw, nalezen
-    'c.nearmiss.s': "Un collègue trébuche sur un fil et tombe presque. Il rit : “Niks aan de hand.” Que fais-tu ?", // nieuw, nalezen
-    'c.nearmiss.o1': "Range le fil, et dis-le à ton responsable.", // nieuw, nalezen
-    'c.nearmiss.o2': "Ris avec lui : personne n’est blessé.", // nieuw, nalezen
-    'c.nearmiss.o3': "Dis au patron que ton collègue ne fait pas attention.", // nieuw, nalezen
-    'c.nearmiss.w': "La prochaine fois, quelqu’un peut vraiment tomber. Le signalement parle du fil, pas de ton collègue : pour que l’entreprise rende l’endroit sûr.", // nieuw, nalezen
+    'c.lift': "Trop lourd ? Demande de l’aide", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.b': "Mal soulever est une cause fréquente de mal de dos au travail. Plie les genoux, garde le dos droit et la charge près de toi. Ne fais pas de torsion : tourne-toi avec les pieds. Aucun poids n’est toujours sans danger : même un carton léger peut te faire mal au dos si tu le soulèves souvent. Trop lourd ou trop grand ? Utilise un chariot ou une autre aide à la manutention, ou soulève-le à deux. L’entreprise doit te donner des aides si besoin et t’expliquer comment soulever.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.p': { m: "C’est trop lourd pour moi tout seul. Qui peut m’aider un moment ?", f: "C’est trop lourd pour moi toute seule. Qui peut m’aider un moment ?", x: "C’est trop lourd pour une seule personne. Qui peut m’aider un moment ?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.s': "Un carton lourd doit aller sur une étagère en hauteur. Tu dois faire vite, et personne n’est à côté. Que fais-tu ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o1': "Attends un collègue, ou utilise un marchepied ou un appareil de levage.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o2': "Soulève-le sans aide, vite : c’est juste un carton.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o3': "Pousse-le au-dessus de ta tête, par en dessous.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.w': "Un seul mauvais geste peut te faire mal au dos pendant des semaines. Attendre une minute de l’aide, c’est plus rapide que d’être en arrêt maladie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss': "Signaler, ce n’est pas dénoncer", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.b': "Beaucoup d’entreprises veulent connaître chaque presque-accident : quand ça a failli mal tourner, mais que personne n’a été blessé. Tu le dis à ton responsable, ou tu remplis un formulaire ou une appli. Il ne s’agit pas de chercher un coupable. L’entreprise veut savoir ce qui peut mal tourner, pour régler le problème avant que quelqu’un se blesse. D’abord, préviens les personnes autour de toi. Ensuite, signale-le.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.p': "Où est-ce que je peux signaler un presque-accident ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.s': "Un collègue trébuche sur un fil et tombe presque. Il rit : “Niks aan de hand.” Que fais-tu ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o1': "Range le fil, et dis-le à ton responsable.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o2': "Ris avec lui : personne n’est blessé.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o3': "Dis au patron que ton collègue ne fait pas attention.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.w': "La prochaine fois, quelqu’un peut vraiment tomber. Le signalement parle du fil, pas de ton collègue : pour que l’entreprise rende l’endroit sûr.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct': 'Direct, ce n’est pas impoli',
     'c.direct.b': 'Les collègues néerlandais disent souvent les choses très directement, comme “Dat is fout” ou “Doe het zo”. En général, ce n’est pas méchant. Toi aussi, tu peux parler directement, si tu restes aimable.',
     'c.direct.p': 'D’accord, alors comment il faut faire ?',
@@ -120,7 +120,7 @@ const t: CultureTranslation = {
     'c.limits.w': 'Demander de l’aide, c’est le travail d’équipe normal. Un dos blessé coûte bien plus cher qu’une minute d’aide.',
     'c.time': 'À l’heure veut dire un peu en avance',
     'c.time.b': 'Être à l’heure est très important. Beaucoup de gens arrivent cinq ou dix minutes avant le début du service. Si tu vas être en retard, envoie un message ou appelle avant le début de ton service, pas après.',
-    'c.time.p': { m: 'Désolé, le bus a du retard. Je serai là à huit heures.', f: 'Désolée, le bus a du retard. Je serai là à huit heures.', x: 'Pardon, le bus a du retard. Je serai là à huit heures.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.time.p': { m: 'Désolé, le bus a du retard. Je serai là à huit heures.', f: 'Désolée, le bus a du retard. Je serai là à huit heures.', x: 'Pardon, le bus a du retard. Je serai là à huit heures.' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.time.s': 'Ton bus a du retard et tu vas arriver 15 minutes en retard. Que fais-tu ?',
     'c.time.o1': 'Préviens tout de suite ton responsable.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.time.o2': 'Explique-le quand tu arrives.',
@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'J’ai fini cette tâche.',
     's.task.3': 'Vous pouvez le montrer encore une fois ?',
     'd.task.q': 'Tu as fini ?',
-    'd.task.a': 'Presque. J’ai encore besoin de cinq minutes.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'd.task.a': 'Presque. J’ai encore besoin de cinq minutes.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.clear': 'Court et clair', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'court', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'clair', // nieuw, nalezen // nagelezen AI 28 nov
@@ -255,35 +255,35 @@ const t: CultureTranslation = {
     'w.bedoelen': 'vouloir dire', // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': 'donc (pour vérifier ce que tu as entendu)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': 'poser d’autres questions (jusqu’à ce que ce soit clair)', // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': 'Donc je dois d’abord compter les cartons et puis emballer ?', // nieuw, nalezen (taalregels 12 dec 2026)
+    's.listen.1': 'Donc je dois d’abord compter les cartons et puis emballer ?', // nieuw, nalezen // nagelezen AI 15 dec
     's.listen.2': 'Qu’est-ce que tu veux dire par ce mot ?', // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': 'Pardon, finis ce que tu disais.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': 'Demain, tu commences déjà à quatre heures.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': 'C’est vrai ? Ou c’était une blague ?', // nieuw, nalezen // nagelezen AI 28 nov
-    'l.bodylang': "Le langage corporel", // nieuw, nalezen
-    'w.handgeven': "serrer la main", // nieuw, nalezen
-    'w.knikken': "hocher la tête", // nieuw, nalezen
-    'w.glimlachen': "sourire", // nieuw, nalezen
-    'w.armenoverelkaar': "les bras croisés", // nieuw, nalezen
-    'w.serieus': "sérieux (un air sérieux)", // nieuw, nalezen
-    'w.lichaamstaal': "le langage corporel", // nieuw, nalezen
-    's.bodylang.1': "Je te regarde, parce que je t’écoute.", // nieuw, nalezen
-    's.bodylang.2': { m: "J’ai l’air sérieux, mais je ne suis pas fâché.", f: "J’ai l’air sérieuse, mais je ne suis pas fâchée.", x: "J’ai le visage sérieux, mais je ne suis pas en colère." }, // nieuw, nalezen
-    's.bodylang.3': "Je lui serre la main et je dis mon nom.", // nieuw, nalezen
-    'd.bodylang.q': { m: "Tu es fâché ?", f: "Tu es fâchée ?", x: "Tu es en colère ?" }, // nieuw, nalezen
-    'd.bodylang.a': "Non, pas du tout. Je réfléchis, c’est tout.", // nieuw, nalezen
-    'l.handsigns': "Les gestes au travail", // nieuw, nalezen
-    'w.gebaar': "le geste, le signe", // nieuw, nalezen
-    'w.duimomhoog': "le pouce levé (OK, tout va bien)", // nieuw, nalezen
-    'w.zwaaien': "faire signe de la main", // nieuw, nalezen
-    'w.verstaan': "entendre (ce que quelqu’un dit)", // nieuw, nalezen
-    'w.omhoog': "vers le haut, en haut", // nieuw, nalezen
-    'w.omlaag': "vers le bas, en bas", // nieuw, nalezen
-    's.handsigns.1': "Ici, il y a beaucoup de bruit. On parle avec des gestes.", // nieuw, nalezen
-    's.handsigns.2': "Je ne t’entends pas. Tu peux me montrer ?", // nieuw, nalezen
-    's.handsigns.3': "La main levée, c’est stop. Le pouce levé, c’est : tout va bien.", // nieuw, nalezen
-    'd.handsigns.q': "Vous utilisez quels gestes ici ?", // nieuw, nalezen
-    'd.handsigns.a': "La main levée, c’est stop. Le reste, je te le montre dans un instant.", // nieuw, nalezen
+    'l.bodylang': "Le langage corporel", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handgeven': "serrer la main", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knikken': "hocher la tête", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.glimlachen': "sourire", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.armenoverelkaar': "les bras croisés", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.serieus': "sérieux (un air sérieux)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lichaamstaal': "le langage corporel", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.1': "Je te regarde, parce que je t’écoute.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.2': { m: "J’ai l’air sérieux, mais je ne suis pas fâché.", f: "J’ai l’air sérieuse, mais je ne suis pas fâchée.", x: "J’ai le visage sérieux, mais je ne suis pas en colère." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.3': "Je lui serre la main et je dis mon nom.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.q': { m: "Tu es fâché ?", f: "Tu es fâchée ?", x: "Tu es en colère ?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.a': "Non, pas du tout. Je réfléchis, c’est tout.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handsigns': "Les gestes au travail", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebaar': "le geste, le signe", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.duimomhoog': "le pouce levé (OK, tout va bien)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zwaaien': "faire signe de la main", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verstaan': "entendre (ce que quelqu’un dit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omhoog': "vers le haut, en haut", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlaag': "vers le bas, en bas", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.1': "Ici, il y a beaucoup de bruit. On parle avec des gestes.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.2': "Je ne t’entends pas. Tu peux me montrer ?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.3': "La main levée, c’est stop. Le pouce levé, c’est : tout va bien.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.q': "Vous utilisez quels gestes ici ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a': "La main levée, c’est stop. Le reste, je te le montre dans un instant.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.calm': 'Rester calme', // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': 'réfléchir (à quelque chose)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': 'respirer', // nieuw, nalezen // nagelezen AI 28 nov
@@ -302,7 +302,7 @@ const t: CultureTranslation = {
     'w.zorgenmaken': 's’inquiéter', // nieuw, nalezen // nagelezen AI 28 nov
     'w.oplossing': 'la solution', // nieuw, nalezen // nagelezen AI 28 nov
     'w.ineens': 'tout à coup, d’un coup', // nieuw, nalezen // nagelezen AI 28 nov
-    'w.wegblijven': 'rester absent (ne pas venir au travail)', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'w.wegblijven': 'rester absent (ne pas venir au travail)', // nieuw, nalezen // nagelezen AI 15 dec
     's.talkintime.1': 'Quelque chose me tracasse. Tu as un moment ?', // nieuw, nalezen // nagelezen AI 28 nov
     's.talkintime.2': 'Je veux parler de quelque chose avec toi.', // nieuw, nalezen // nagelezen AI 28 nov
     's.talkintime.3': 'Je pense à arrêter. On peut d’abord en parler ?', // nieuw, nalezen // nagelezen AI 28 nov
@@ -336,22 +336,22 @@ const t: CultureTranslation = {
     'c.listen.o2': 'Commence tout de suite à parler, pour ne pas oublier.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': 'Dis oui à tout et ne pose aucune question.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': 'Quand elle a fini, tu connais toute la tâche. Répéter montre que tu as écouté, et elle peut encore te corriger.', // nieuw, nalezen // nagelezen AI 22 nov
-    'c.bodylang': "Ton corps parle aussi", // nieuw, nalezen
-    'c.bodylang.b': "Ici, une poignée de main courte et un sourire sont une salutation normale. Regarde la personne qui te parle : ça montre que tu écoutes. Un hochement de tête veut dire “je t’entends”. Ça ne veut pas dire “je comprends”. Tu as un doute ? Dis-le. Les bras croisés ou un air sérieux ne veulent en général pas dire que quelqu’un est en colère. Peut-être que la personne a froid, est fatiguée ou réfléchit. Tu as un doute ? Demande : “Is er iets?” Quand on se parle, on se tient en général à environ un bras de distance.", // nieuw, nalezen
-    'c.bodylang.p': "Je hoche la tête, mais je ne comprends pas encore.", // nieuw, nalezen
-    'c.bodylang.s': "Un collègue se tient les bras croisés et ne sourit pas. Il est fâché contre toi ? Que fais-tu ?", // nieuw, nalezen
-    'c.bodylang.o1': "Demande : “Is er iets?”", // nieuw, nalezen
-    'c.bodylang.o2': "Reste loin de lui toute la journée.", // nieuw, nalezen
-    'c.bodylang.o3': "Rends-lui un regard fâché.", // nieuw, nalezen
-    'c.bodylang.w': "Les bras croisés et un air sérieux ne veulent souvent rien dire. Peut-être qu’il a froid ou qu’il réfléchit. Quand tu demandes, tu sais.", // nieuw, nalezen
-    'c.handsigns': "Parler avec les mains", // nieuw, nalezen
-    'c.handsigns.b': "Là où il y a beaucoup de bruit, ou quand tu portes des protections auditives, on parle avec les mains. Une main ouverte levée veut dire stop. Une main qui fait signe vers toi veut dire viens. Une main à plat qui descend lentement veut dire plus lentement. Un pouce levé veut dire OK, tout va bien. Une main derrière l’oreille veut dire : je ne t’entends pas. Dans certains pays, le pouce levé est impoli. Ici, il veut dire : bien. Chaque lieu de travail peut avoir ses propres gestes, par exemple pour la grue. Demande quels gestes sont utilisés ici. Tu ne sais pas ce que veut dire un geste ? Arrête-toi, et demande.", // nieuw, nalezen
-    'c.handsigns.p': "Quel geste veut dire stop ?", // nieuw, nalezen
-    'c.handsigns.s': "Un cariste lève une main ouverte vers toi. Que fais-tu ?", // nieuw, nalezen
-    'c.handsigns.o1': "Arrête-toi et attends.", // nieuw, nalezen
-    'c.handsigns.o2': "Fais-lui signe de la main et continue à marcher.", // nieuw, nalezen
-    'c.handsigns.o3': "Passe vite, pour dégager le passage.", // nieuw, nalezen
-    'c.handsigns.w': "Une main ouverte levée veut dire stop. Le cariste voit peut-être quelque chose que tu ne vois pas. Attends qu’il te fasse signe que tu peux avancer.", // nieuw, nalezen
+    'c.bodylang': "Ton corps parle aussi", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.b': "Ici, une poignée de main courte et un sourire sont une salutation normale. Regarde la personne qui te parle : ça montre que tu écoutes. Un hochement de tête veut dire “je t’entends”. Ça ne veut pas dire “je comprends”. Tu as un doute ? Dis-le. Les bras croisés ou un air sérieux ne veulent en général pas dire que quelqu’un est en colère. Peut-être que la personne a froid, est fatiguée ou réfléchit. Tu as un doute ? Demande : “Is er iets?” Quand on se parle, on se tient en général à environ un bras de distance.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.p': "Je hoche la tête, mais je ne comprends pas encore.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.s': "Un collègue se tient les bras croisés et ne sourit pas. Il est fâché contre toi ? Que fais-tu ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o1': "Demande : “Is er iets?”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o2': "Reste loin de lui toute la journée.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o3': "Rends-lui un regard fâché.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.w': "Les bras croisés et un air sérieux ne veulent souvent rien dire. Peut-être qu’il a froid ou qu’il réfléchit. Si tu demandes, tu sauras.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.handsigns': "Parler avec les mains", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.b': "Là où il y a beaucoup de bruit, ou quand tu portes des protections auditives, on parle avec les mains. Une main ouverte levée veut dire stop. Une main qui fait signe vers toi veut dire viens. Une main à plat qui descend lentement veut dire plus lentement. Un pouce levé veut dire OK, tout va bien. Une main derrière l’oreille veut dire : je ne t’entends pas. Dans certains pays, le pouce levé est impoli. Ici, il veut dire : bien. Chaque lieu de travail peut avoir ses propres gestes, par exemple pour la grue. Demande quels gestes sont utilisés ici. Tu ne sais pas ce que veut dire un geste ? Arrête-toi, et demande.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.p': "Quel geste veut dire stop ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.s': "Un cariste lève une main ouverte vers toi. Que fais-tu ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o1': "Arrête-toi et attends.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o2': "Fais-lui signe de la main et continue à marcher.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o3': "Passe vite, pour dégager le passage.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.w': "Une main ouverte levée veut dire stop. Le cariste voit peut-être quelque chose que tu ne vois pas. Attends qu’il te fasse signe que tu peux avancer.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.calm': 'Reste calme, même quand c’est dur', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': 'Tout le monde se fâche parfois, au travail aussi. Quelqu’un est en colère contre toi ? Écoute d’abord, et reste calme. Tu n’as pas besoin de répondre tout de suite : “Mag ik even nadenken?” Tu t’énerves toi-même ? Respire lentement, et dis : “Kunnen we straks praten?” Ensuite, parle avec l’autre quand vous êtes calmes tous les deux. Beaucoup de travail ? Demande ce qui doit être fait d’abord. Crier, menacer ou pousser, ce n’est jamais acceptable au travail. Dis stop, et préviens ton responsable (plus dans les leçons “Le respect pour tout le monde” et “Dépasser les limites”).', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': 'Je pense que c’est un malentendu.', // nieuw, nalezen // nagelezen AI 22 nov
@@ -447,7 +447,7 @@ const t: CultureTranslation = {
     'c.picking.o3': "Saute l’article et ne dis rien.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.picking.w': "Un mauvais article revient, et ça prend plus de temps que de demander. Quand tu le signales, quelqu’un peut remplir la case ou changer la commande.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.loading': "Jamais derrière un camion qui recule", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.loading.b': { m: "Le chauffeur ne peut pas tout voir derrière le camion. Ne passe jamais derrière un camion qui recule, et ne reste pas entre le camion et la porte. Attends que le camion soit à l’arrêt et que le chauffeur t’ait vu. Une palette manque ou est cassée quand tu décharges ? Dis-le avant que le chauffeur parte.", f: "Le chauffeur ne peut pas tout voir derrière le camion. Ne passe jamais derrière un camion qui recule, et ne reste pas entre le camion et la porte. Attends que le camion soit à l’arrêt et que le chauffeur t’ait vue. Une palette manque ou est cassée quand tu décharges ? Dis-le avant que le chauffeur parte.", x: "Le chauffeur ne peut pas tout voir derrière le camion. Ne passe jamais derrière un camion qui recule, et ne reste pas entre le camion et la porte. Attends que le camion soit à l’arrêt et que le chauffeur te voie. Une palette manque ou est cassée quand tu décharges ? Dis-le avant que le chauffeur parte." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.loading.b': { m: "Le chauffeur ne peut pas tout voir derrière le camion. Ne passe jamais derrière un camion qui recule, et ne reste pas entre le camion et la porte. Attends que le camion soit à l’arrêt et que le chauffeur t’ait vu. Une palette manque ou est cassée quand tu décharges ? Dis-le avant que le chauffeur parte.", f: "Le chauffeur ne peut pas tout voir derrière le camion. Ne passe jamais derrière un camion qui recule, et ne reste pas entre le camion et la porte. Attends que le camion soit à l’arrêt et que le chauffeur t’ait vue. Une palette manque ou est cassée quand tu décharges ? Dis-le avant que le chauffeur parte.", x: "Le chauffeur ne peut pas tout voir derrière le camion. Ne passe jamais derrière un camion qui recule, et ne reste pas entre le camion et la porte. Attends que le camion soit à l’arrêt et que le chauffeur te voie. Une palette manque ou est cassée quand tu décharges ? Dis-le avant que le chauffeur parte." }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.loading.p': "Attends un moment. Le camion recule.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.loading.s': "Un camion recule vers la porte. Tu veux vite traverser derrière lui. Que fais-tu ?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.loading.o1': "Attends que le camion soit à l’arrêt.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -458,7 +458,7 @@ const t: CultureTranslation = {
     'c.howto': "Vérifie si tu fais bien", // nieuw, nalezen // nagelezen AI 22 nov
     'c.howto.b': "Tu ne sais pas bien comment faire une tâche ? Demande comment, ou demande à un collègue de regarder ton travail un moment. Vérifier, c’est normal ici, même après une semaine ou un mois. Deviner prend plus de temps que demander : s’il y a une erreur, il faut refaire. “Doe ik het zo goed?” est une question que les collègues aiment entendre.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.howto.p': "Tu peux regarder un moment si c’est bien ?", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.howto.s': { m: "Tu fais une nouvelle tâche. Tu n’es pas sûr de bien la faire. Que fais-tu ?", f: "Tu fais une nouvelle tâche. Tu n’es pas sûre de bien la faire. Que fais-tu ?", x: "Tu fais une nouvelle tâche. Tu doutes de bien la faire. Que fais-tu ?" }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.howto.s': { m: "Tu fais une nouvelle tâche. Tu n’es pas sûr de bien la faire. Que fais-tu ?", f: "Tu fais une nouvelle tâche. Tu n’es pas sûre de bien la faire. Que fais-tu ?", x: "Tu fais une nouvelle tâche. Tu doutes de bien la faire. Que fais-tu ?" }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.howto.o1': "Demande à un collègue de regarder.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.howto.o2': "Continue : c’est peut-être bien.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.howto.o3': "Arrête et attends que quelqu’un vienne.", // nieuw, nalezen // nagelezen AI 22 nov

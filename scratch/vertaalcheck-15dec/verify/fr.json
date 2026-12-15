@@ -1,0 +1,311 @@
+{
+ "lang": "fr",
+ "oordelen": [
+  {
+   "id": "c.haveandbe.a",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.haveandbe.3",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.haveandbe.2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.onetofour.2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.jij",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.vowels.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.bsn",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.bsn.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.payslip.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.letters.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.gethelp.b",
+   "vorm": "",
+   "oordeel": "verbeterd",
+   "beter": "Tu vois des signes d’exploitation, dans ta situation ou dans celle de quelqu’un d’autre ? Demande de l’aide. Payoke (Anvers), PAG-ASA (Bruxelles) et Sürya (Liège) aident gratuitement les victimes d’exploitation. Tu peux le signaler à Toezicht op de Sociale Wetten (Contrôle des lois sociales) ou à la police. À l’inspection, ton nom reste secret. Tu dois travailler comme indépendant (zelfstandige), mais l’entreprise décide de tes horaires et de ton travail ? Alors tu es peut-être en fait salarié (schijnzelfstandigheid : faux indépendant) : demande au syndicat. Conseil juridique gratuit : le justitiehuis. En danger ? Appelle le 112. Toute personne qui travaille en Belgique peut recevoir de l’aide, même sans papiers valables.",
+   "reden": "'chez toi' is dubbelzinnig, maar 'pour toi' is onnatuurlijk Frans; 'dans ta situation ou dans celle de quelqu’un d’autre' is duidelijk."
+  },
+  {
+   "id": "be.c.harvest.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.illness.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.illness.o2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.puinruimen",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.checkfirst.2",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.checkfirst.a",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.aanspreken",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.levertijd",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.overschoen",
+   "vorm": "",
+   "oordeel": "verbeterd",
+   "beter": "la surchaussure (on la met sur les chaussures, à l’intérieur)",
+   "reden": "Goede aanvulling, maar 'se met par-dessus' zonder onderwerp is stroef; eenvoudiger met 'on la met'."
+  },
+  {
+   "id": "w.ontevreden",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.apk.a",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.ebike.q",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.restock.a",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.thatswhy.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.bodylang.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.howwasit.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.linnenkamer",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.uitmesten",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.mestkelder",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.oormerk",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.bedrijfskleding",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.meetlat",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.polsbandje",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.mank",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.police.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.police.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.police.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.feeding.o1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.milking.o3",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.animalsafe.o1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.animalsafe.o2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.sickanimal.p",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.lostfound.o1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.campsite.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.campsite.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.themepark.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.solar.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.meat.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.fifo.s",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.feelwell.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.checkout.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.checkout.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.council.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.review.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.police.p",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.login.o1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.login.o2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "ui.speakBrave",
+   "vorm": "",
+   "oordeel": "verbeterd",
+   "beter": "Les erreurs font partie de l’apprentissage. Pas compris ? Dis-le encore une fois.",
+   "reden": "'Redis-le encore une fois' is dubbelop (re- en encore); 'Dis-le encore une fois' is gewoon Frans."
+  },
+  {
+   "id": "kjn.u.basis.3",
+   "vorm": "",
+   "oordeel": "goed"
+  }
+ ]
+}

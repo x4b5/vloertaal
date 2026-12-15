@@ -12,9 +12,9 @@ export const ar: Gloss = {
     "be.c.speakup.o1": { m: "قل للزميل ما الذي يزعجك.", f: "قولي للزميل ما الذي يزعجك." }, // = c.speakup.o1
     "be.c.speakup.o2": { m: "اسكت وازدد غضباً أكثر فأكثر.", f: "اسكتي وازدادي غضباً أكثر فأكثر." }, // = c.speakup.o2
     "be.c.speakup.o3": { m: "اشتكِ منه لكل الزملاء الآخرين.", f: "اشتكي منه لكل الزملاء الآخرين." }, // = c.speakup.o3
-    "be.c.speakup.w": "في فلاندرن يقول الناس ذلك غالباً بحذر وفي لحظة هادئة، لكنهم يقولونه. قوله مبكراً وبهدوء يحافظ على علاقة جيدة.", // nieuw, nalezen
+    "be.c.speakup.w": "في فلاندرز يقول الناس ذلك غالباً بحذر وفي لحظة هادئة، لكنهم يقولونه. قوله مبكراً وبهدوء يحافظ على علاقة جيدة.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.task": { m: "قل عندما تنتهي، واسأل عندما لا يكون الأمر واضحاً", f: "قولي عندما تنتهين، واسألي عندما لا يكون الأمر واضحاً", x: "الإبلاغ عند الانتهاء، والسؤال عندما لا يكون الأمر واضحاً" }, // = c.task
-    "be.c.task.b": "المشرف غالباً يعطي مهمة بكلمات قليلة، وينتظر أن يُقال له متى انتهت. قول «ja» من دون فهم يؤدي غالباً إلى أخطاء. السؤال مرة أخرى، أو طلب أن يُعرض العمل، أمر عادي هنا وليس وقاحة.", // nieuw, nalezen
+    "be.c.task.b": "المشرف غالباً يعطي مهمة بكلمات قليلة، وينتظر أن يُقال له متى انتهت. قول «ja» من دون فهم يؤدي غالباً إلى أخطاء. السؤال مرة أخرى، أو طلب أن يُعرض العمل، أمر عادي هنا وليس وقاحة.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task.p": "انتهيت! ماذا أفعل الآن؟", // = c.task.p
     "be.c.task.s": { m: "مشرفك يشرح لك مهمة بسرعة كبيرة. فهمت النصف فقط. ماذا تفعل؟", f: "مشرفك يشرح لكِ مهمة بسرعة كبيرة. فهمتِ النصف فقط. ماذا تفعلين؟" }, // = c.task.s
     "be.c.task.o1": { m: "اطلب أن ترى ذلك مرة أخرى.", f: "اطلبي أن تري ذلك مرة أخرى." }, // = c.task.o1
@@ -88,7 +88,7 @@ export const uk: Gloss = {
     "be.c.speakup.o1": "Скажеш колезі, що тебе турбує.", // = c.speakup.o1
     "be.c.speakup.o2": "Мовчатимеш і злитимешся все більше.", // = c.speakup.o2
     "be.c.speakup.o3": "Скаржитимешся на нього всім іншим колегам.", // = c.speakup.o3
-    "be.c.speakup.w": "У Фландрії люди часто кажуть це обережно, у спокійну хвилину, але таки кажуть. Сказати рано і спокійно — значить зберегти добрі стосунки.", // nieuw, nalezen
+    "be.c.speakup.w": "У Фландрії люди часто кажуть це обережно, у спокійну хвилину, але таки кажуть. Сказати рано і спокійно — значить зберегти добрі стосунки.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "Скажи, коли закінчиш, і питай, коли щось незрозуміло", // = c.task
     "be.c.task.b": "Керівник часто дає завдання кількома словами й чекає, що ти скажеш, коли все готово. Сказати «ja», коли тобі щось незрозуміло, часто призводить до помилок. Перепитати або попросити показати — тут нормально і не грубо.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.task.p": "Готово! Що мені тепер робити?", // = c.task.p
@@ -145,9 +145,9 @@ export const ro: Gloss = {
     "be.c.speakup.o1": "Îi spui colegului ce te deranjează.", // = c.speakup.o1
     "be.c.speakup.o2": "Taci și te enervezi tot mai tare.", // = c.speakup.o2
     "be.c.speakup.o3": "Te plângi de el la toți ceilalți colegi.", // = c.speakup.o3
-    "be.c.speakup.w": "În Flandra oamenii spun asta des cu grijă, într-un moment liniștit, dar o spun. Dacă o spui devreme și calm, relația rămâne bună.", // nieuw, nalezen
+    "be.c.speakup.w": "În Flandra oamenii spun asta des cu grijă, într-un moment liniștit, dar o spun. Dacă o spui devreme și calm, relația rămâne bună.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "Spune când ai terminat, întreabă când nu e clar", // = c.task
-    "be.c.task.b": "Un șef dă des o sarcină în câteva cuvinte și așteaptă să-i spui când e gata. Să spui „ja” când nu ai înțeles duce des la greșeli. Să întrebi din nou sau să ceri să ți se arate e normal aici și nu e nepoliticos.", // nieuw, nalezen
+    "be.c.task.b": "Un șef dă des o sarcină în câteva cuvinte și așteaptă să-i spui când e gata. Să spui „ja” când nu ai înțeles duce des la greșeli. Să întrebi din nou sau să ceri să ți se arate e normal aici și nu e nepoliticos.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task.p": "Gata! Ce să fac acum?", // = c.task.p
     "be.c.task.s": "Șeful îți explică o sarcină foarte repede. Ai înțeles doar jumătate. Ce faci?", // = c.task.s
     "be.c.task.o1": "Ceri să-ți arate încă o dată.", // = c.task.o1
@@ -221,7 +221,7 @@ export const fr: Gloss = {
     "be.c.speakup.o1": "Dis au collègue ce qui te gêne.", // = c.speakup.o1
     "be.c.speakup.o2": "Tais-toi et énerve-toi de plus en plus.", // = c.speakup.o2
     "be.c.speakup.o3": "Plains-toi de lui à tous les autres collègues.", // = c.speakup.o3
-    "be.c.speakup.w": "En Flandre, les gens le disent souvent avec prudence, à un moment calme, mais ils le disent. Le dire tôt et calmement garde une bonne relation.", // nieuw, nalezen
+    "be.c.speakup.w": "En Flandre, les gens le disent souvent avec prudence, à un moment calme, mais ils le disent. Le dire tôt et calmement garde une bonne relation.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "Dis quand c’est fini, demande quand ce n’est pas clair", // = c.task
     "be.c.task.b": "Un responsable donne souvent une tâche en quelques mots, et attend que tu dises quand c’est fini. Dire “ja” sans avoir compris mène souvent à des erreurs. Redemander, ou demander qu’on te montre, est normal ici et pas impoli.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.task.p": "Fini ! Qu’est-ce que je dois faire maintenant ?", // = c.task.p

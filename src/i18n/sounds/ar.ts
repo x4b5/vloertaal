@@ -30,7 +30,7 @@ const t: CultureTranslation = {
     's.roundsounds.3': 'هذا المعطف غالٍ أكثر من اللازم.',
     'c.roundsounds.q': 'هل الباب مفتوح؟',
     'c.roundsounds.a': 'لا، إنه مغلق.',
-    'c.roundsounds.a.why': 'السؤال عمّا إذا كان الباب مفتوحاً، وهذا الرد يقول: لا.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.roundsounds.a.why': 'السؤال عمّا إذا كان الباب مفتوحاً، وهذا الرد يقول: لا.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.pbgk': "p أو b، g، k أو h", // nagelezen (2e lezing)
     'w.kl.pak': 'البدلة',
     'w.kl.bak': 'الصندوق، السلة',
@@ -45,19 +45,19 @@ const t: CultureTranslation = {
     'c.pbgk.a': 'بخير، لكنني أشعر بالبرد.',
     'c.pbgk.a.why': 'السؤال عن الحال: جواب، ثم وصف الشعور.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     // The fourth lesson (5 December 2026): l.vowels.
-    'l.vowels': "i أو ie، o أو oo، e أو ee", // nieuw, nalezen
-    'w.kl.vis': "السمكة", // nieuw, nalezen
-    'w.kl.vies': "وسخ، متّسخ", // nieuw, nalezen
-    'w.kl.rok': "التنورة", // nieuw, nalezen
-    'w.kl.rook': "الدخان", // nieuw, nalezen
-    'w.kl.pen': "القلم", // nieuw, nalezen
-    'w.kl.peen': "الجزرة", // nieuw, nalezen
-    's.vowels.1': { m: "اغسل يديك. إنهما متّسختان.", f: "اغسلي يديكِ. إنهما متّسختان.", x: "يُرجى غسل اليدين. إنهما متّسختان." }, // nieuw, nalezen
-    's.vowels.2': "أرى دخاناً قرب الآلة.", // nieuw, nalezen
-    's.vowels.3': { m: "هل عندكَ قلم لي؟", f: "هل عندكِ قلم لي؟", x: "هل يوجد قلم لي؟" }, // nieuw, nalezen
-    'c.vowels.q': "ماذا سنأكل اليوم؟", // nieuw, nalezen
-    'c.vowels.a': "سنأكل سمكاً مع جزر وبطاطا.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.vowels.a.why': "السؤال عن طعام الغداء: الطبق، بكلمات قليلة.", // nieuw, nalezen
+    'l.vowels': "i أو ie، o أو oo، e أو ee", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vis': "السمكة", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vies': "وسخ، متّسخ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rok': "التنورة", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rook': "الدخان", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.pen': "القلم", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.peen': "الجزرة", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.1': { m: "اغسل يديك. إنهما متّسختان.", f: "اغسلي يديكِ. إنهما متّسختان.", x: "يُرجى غسل اليدين. إنهما متّسختان." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.2': "أرى دخاناً قرب الآلة.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.3': { m: "هل عندكَ قلم لي؟", f: "هل عندكِ قلم لي؟", x: "هل يوجد قلم لي؟" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.q': "ماذا سنأكل اليوم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a': "سنأكل سمكاً مع جزر وبطاطا.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a.why': "السؤال عمّا سنأكله اليوم: الطبق، بكلمات قليلة.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'الفم مفتوح، أقلّ قليلًا من «aa». اللسان إلى الخلف. الصوت قصير.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'الفم مفتوح على وسعه. الشفتان مرتخيتان. اللسان منخفض ومسطّح.', // nieuw, nalezen // nagelezen AI 28 nov

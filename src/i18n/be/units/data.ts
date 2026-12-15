@@ -7,15 +7,15 @@ import type { Gloss } from '../types';
 // Every line: // nieuw, nalezen
 
 export const ar: Gloss = {
-    'be.s.details.3': "هذه الاستمارة لـFOD Financiën (مصلحة الضرائب).", // nieuw, nalezen
-    'be.c.details': "البيانات: إعطاؤها بشكل صحيح", // nieuw, nalezen
-    'be.c.details.b': "في بداية العمل تُعطى البيانات: الاسم والعنوان ورقم الهاتف وتاريخ الميلاد ورقم السجل الوطني (rijksregisternummer، أو bisnummer). تهجئة الاسم ببطء، حرفاً حرفاً. بعدها فحص الاسم في العقد وفي قسيمة الراتب (loonbrief). خطأ في الاسم أو الرقم قد يسبب مشاكل في الأجر أو الضريبة. عنوان أو رقم هاتف جديد؟ إبلاغ صاحب العمل.", // nieuw, nalezen
-    'be.c.details.p': "سأتهجّاه: A، L، I.", // nieuw, nalezen
-    'be.c.details.s': "على الهاتف، يكتب مكتب العمل المؤقت (interimkantoor) اسم العائلة. يبدو أنهم يكتبونه خطأ. ما التصرف الصحيح؟", // nieuw, nalezen
-    'be.c.details.o1': "تهجئة الاسم ببطء وطلب قراءته مرة أخرى.", // nieuw, nalezen
-    'be.c.details.o2': "السكوت: خطأ صغير في الاسم لا يهم.", // nieuw, nalezen
-    'be.c.details.o3': "إنهاء المكالمة، والأمل أن يجدوا الخطأ لاحقاً.", // nieuw, nalezen
-    'be.c.details.w': "يجب أن يكون الاسم نفسه في العقد وقسيمة الراتب (loonbrief) وبطاقة الهوية أو الإقامة. عندها يكون الأجر والضريبة صحيحين. التهجئة وسماع الاسم مرة أخرى فحص سريع.", // nieuw, nalezen
+    'be.s.details.3': "هذه الاستمارة لـFOD Financiën (مصلحة الضرائب).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details': "البيانات: إعطاؤها بشكل صحيح", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.b': "في بداية العمل تُعطى البيانات: الاسم والعنوان ورقم الهاتف وتاريخ الميلاد ورقم السجل الوطني (rijksregisternummer، أو bisnummer). تهجئة الاسم ببطء، حرفاً حرفاً. بعدها فحص الاسم في العقد وفي قسيمة الراتب (loonbrief). خطأ في الاسم أو الرقم قد يسبب مشاكل في الأجر أو الضريبة. عنوان أو رقم هاتف جديد؟ إبلاغ صاحب العمل.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.p': "سأتهجّاه: A، L، I.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.s': "على الهاتف، يكتب مكتب العمل المؤقت (interimkantoor) اسم العائلة. يبدو أنهم يكتبونه خطأ. ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o1': "تهجئة الاسم ببطء وطلب قراءته مرة أخرى.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o2': "السكوت: خطأ صغير في الاسم لا يهم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o3': "إنهاء المكالمة، والأمل أن يجدوا الخطأ لاحقاً.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.w': "يجب أن يكون الاسم نفسه في العقد وقسيمة الراتب (loonbrief) وبطاقة الهوية أو الإقامة. عندها يكون الأجر والضريبة صحيحين. التهجئة وسماع الاسم مرة أخرى فحص سريع.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ti: Gloss = {
@@ -55,15 +55,15 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-    'be.s.details.3': "Ця форма для FOD Financiën (податкової служби).", // nieuw, nalezen
-    'be.c.details': "Твої дані: подавай їх правильно", // nieuw, nalezen
-    'be.c.details.b': "На початку роботи ти даєш свої дані: ім’я, адресу, номер телефону, дату народження і номер національного реєстру (rijksregisternummer, або bisnummer). Повільно назви своє ім’я по літерах. Потім перевір своє ім’я в договорі й у розрахунковому листі (loonbrief). Помилка в імені чи номері може створити проблеми із зарплатою чи податком. Нова адреса чи новий номер телефону? Скажи роботодавцю.", // nieuw, nalezen
-    'be.c.details.p': "Я скажу по літерах: A, L, I.", // nieuw, nalezen
-    'be.c.details.s': "По телефону агентство (interimkantoor) записує твоє прізвище. Ти чуєш, що вони пишуть його неправильно. Що ти зробиш?", // nieuw, nalezen
-    'be.c.details.o1': "Повільно назвеш прізвище по літерах і попросиш прочитати його назад.", // nieuw, nalezen
-    'be.c.details.o2': "Нічого не скажеш: маленька помилка в імені не важлива.", // nieuw, nalezen
-    'be.c.details.o3': "Покладеш слухавку й сподіватимешся, що помилку знайдуть пізніше.", // nieuw, nalezen
-    'be.c.details.w': "Твоє ім’я має бути однаковим у договорі, у розрахунковому листі (loonbrief) і на посвідченні особи чи посвідці на проживання. Тоді зарплата й податок будуть правильні. Назвати по літерах і почути ще раз — це швидка перевірка.", // nieuw, nalezen
+    'be.s.details.3': "Ця форма для FOD Financiën (податкової служби).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details': "Твої дані: подавай їх правильно", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.b': "На початку роботи ти даєш свої дані: ім’я, адресу, номер телефону, дату народження і номер національного реєстру (rijksregisternummer, або bisnummer). Повільно назви своє ім’я по літерах. Потім перевір своє ім’я в договорі й у розрахунковому листі (loonbrief). Помилка в імені чи номері може створити проблеми із зарплатою чи податком. Нова адреса чи новий номер телефону? Скажи роботодавцю.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.p': "Я скажу по літерах: A, L, I.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.s': "По телефону агентство (interimkantoor) записує твоє прізвище. Ти чуєш, що вони пишуть його неправильно. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o1': "Повільно назвеш прізвище по літерах і попросиш прочитати його назад.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o2': "Нічого не скажеш: маленька помилка в імені не важлива.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o3': "Покладеш слухавку й сподіватимешся, що помилку знайдуть пізніше.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.w': "Твоє ім’я має бути однаковим у договорі, у розрахунковому листі (loonbrief) і на посвідченні особи чи посвідці на проживання. Тоді зарплата й податок будуть правильні. Назвати по літерах і почути ще раз — це швидка перевірка.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {
@@ -91,15 +91,15 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-    'be.s.details.3': "Acest formular e pentru FOD Financiën (fiscul).", // nieuw, nalezen
-    'be.c.details': "Datele tale: dă-le corect", // nieuw, nalezen
-    'be.c.details.b': "La începutul unui loc de muncă îți dai datele: numele, adresa, numărul de telefon, data nașterii și numărul de registru național (rijksregisternummer sau bisnummer). Spune-ți numele încet, literă cu literă. Apoi verifică-ți numele în contract și pe fluturașul de salariu (loonbrief). O greșeală în nume sau în număr poate face probleme cu salariul sau impozitul. Adresă sau număr de telefon nou? Spune-i angajatorului.", // nieuw, nalezen
-    'be.c.details.p': "Îl spun pe litere: A, L, I.", // nieuw, nalezen
-    'be.c.details.s': "La telefon, agenția de muncă temporară (interimkantoor) îți notează numele de familie. Auzi că îl scriu greșit. Ce faci?", // nieuw, nalezen
-    'be.c.details.o1': "Îți spui numele încet, pe litere, și le ceri să ți-l citească.", // nieuw, nalezen
-    'be.c.details.o2': "Nu spui nimic: o mică greșeală în nume nu contează.", // nieuw, nalezen
-    'be.c.details.o3': "Închizi și speri că vor găsi greșeala mai târziu.", // nieuw, nalezen
-    'be.c.details.w': "Numele tău trebuie să fie la fel în contract, pe fluturașul de salariu (loonbrief) și pe cartea de identitate sau de rezidență. Atunci salariul și impozitul ies corect. Să spui pe litere și să auzi din nou e o verificare rapidă.", // nieuw, nalezen
+    'be.s.details.3': "Acest formular e pentru FOD Financiën (fiscul).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details': "Datele tale: dă-le corect", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.b': "La începutul unui loc de muncă îți dai datele: numele, adresa, numărul de telefon, data nașterii și numărul de registru național (rijksregisternummer sau bisnummer). Spune-ți numele încet, literă cu literă. Apoi verifică-ți numele în contract și pe fluturașul de salariu (loonbrief). O greșeală în nume sau în număr poate face probleme cu salariul sau impozitul. Adresă sau număr de telefon nou? Spune-i angajatorului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.p': "Îl spun pe litere: A, L, I.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.s': "La telefon, agenția de muncă temporară (interimkantoor) îți notează numele de familie. Auzi că îl scriu greșit. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o1': "Îți spui numele încet, pe litere, și le ceri să ți-l citească.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o2': "Nu spui nimic: o mică greșeală în nume nu contează.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o3': "Închizi și speri că vor găsi greșeala mai târziu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.w': "Numele tău trebuie să fie la fel în contract, pe fluturașul de salariu (loonbrief) și pe cartea de identitate sau de rezidență. Atunci salariul și impozitul ies corect. Să spui pe litere și să auzi din nou e o verificare rapidă.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const bg: Gloss = {
@@ -139,15 +139,15 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-    'be.s.details.3': "Ce formulaire est pour le SPF Finances (FOD Financiën).", // nieuw, nalezen
-    'be.c.details': "Tes données : donne-les correctement", // nieuw, nalezen
-    'be.c.details.b': "Au début d’un travail, tu donnes tes données : ton nom, ton adresse, ton numéro de téléphone, ta date de naissance et ton numéro de registre national (rijksregisternummer, ou numéro bis : bisnummer). Épelle ton nom lentement, lettre par lettre. Ensuite, vérifie ton nom sur ton contrat et sur ta fiche de paie (loonbrief). Une erreur dans ton nom ou ton numéro peut créer des problèmes pour ton salaire ou tes impôts. Nouvelle adresse ou nouveau numéro de téléphone ? Dis-le à ton employeur.", // nieuw, nalezen
-    'be.c.details.p': "Je l’épelle : A, L, I.", // nieuw, nalezen
-    'be.c.details.s': "Au téléphone, l’agence d’intérim (interimkantoor) note ton nom de famille. Tu entends qu’ils l’écrivent mal. Qu’est-ce que tu fais ?", // nieuw, nalezen
-    'be.c.details.o1': "Tu épelles ton nom lentement et tu demandes de le relire.", // nieuw, nalezen
-    'be.c.details.o2': "Tu ne dis rien : une petite erreur dans ton nom, ce n’est pas grave.", // nieuw, nalezen
-    'be.c.details.o3': "Tu raccroches, en espérant qu’ils trouvent l’erreur plus tard.", // nieuw, nalezen
-    'be.c.details.w': "Ton nom doit être le même sur ton contrat, ta fiche de paie (loonbrief) et ta carte d’identité ou ta carte de séjour. Alors ton salaire et tes impôts sont justes. Épeler et faire relire, c’est une vérification rapide.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'be.s.details.3': "Ce formulaire est pour le SPF Finances (FOD Financiën).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details': "Tes données : donne-les correctement", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.b': "Au début d’un travail, tu donnes tes données : ton nom, ton adresse, ton numéro de téléphone, ta date de naissance et ton numéro de registre national (rijksregisternummer, ou numéro bis : bisnummer). Épelle ton nom lentement, lettre par lettre. Ensuite, vérifie ton nom sur ton contrat et sur ta fiche de paie (loonbrief). Une erreur dans ton nom ou ton numéro peut créer des problèmes pour ton salaire ou tes impôts. Nouvelle adresse ou nouveau numéro de téléphone ? Dis-le à ton employeur.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.p': "Je l’épelle : A, L, I.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.s': "Au téléphone, l’agence d’intérim (interimkantoor) note ton nom de famille. Tu entends qu’ils l’écrivent mal. Qu’est-ce que tu fais ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o1': "Tu épelles ton nom lentement et tu demandes de le relire.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o2': "Tu ne dis rien : une petite erreur dans ton nom, ce n’est pas grave.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o3': "Tu raccroches, en espérant qu’ils trouvent l’erreur plus tard.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.w': "Ton nom doit être le même sur ton contrat, ta fiche de paie (loonbrief) et ta carte d’identité ou ta carte de séjour. Alors ton salaire et tes impôts sont justes. Épeler et faire relire, c’est une vérification rapide.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {

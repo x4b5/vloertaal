@@ -7,22 +7,22 @@ import type { Gloss } from '../types';
 // polite plural). Every line: // nieuw, nalezen
 
 export const ar: Gloss = {
-    'be.c.aihelp': "الذكاء الاصطناعي يساعد، والإنسان يتحقق", // nieuw, nalezen
-    'be.c.aihelp.b': "تطبيقات الذكاء الاصطناعي وروبوتات الدردشة، مثل ChatGPT، تستطيع الترجمة وشرح رسالة أو المساعدة في كتابة رسالة. هذا مفيد. لكن الذكاء الاصطناعي يخطئ أحياناً، ويبدو مع ذلك واثقاً جداً. في الأمور المهمة، مثل العقد والأجر والدواء والسلامة، يجب دائماً التحقق من الجواب عند إنسان: المشرف، أو قسم شؤون الموظفين، أو النقابة، أو justitiehuis (استشارة قانونية مجانية).", // nieuw, nalezen
-    'be.c.aihelp.p': "هل هذا صحيح؟ هل يمكنك أن تلقي نظرة معي؟", // nieuw, nalezen
-    'be.c.aihelp.s': "سؤال لروبوت دردشة عن العقد. يقول إنه لا يوجد أجر عطلة (vakantiegeld). ما التصرف الصحيح؟", // nieuw, nalezen
-    'be.c.aihelp.o1': "طلب التحقق من قسم شؤون الموظفين أو النقابة.", // nieuw, nalezen
-    'be.c.aihelp.o2': "تصديقه: روبوت الدردشة يبدو واثقاً جداً.", // nieuw, nalezen
-    'be.c.aihelp.o3': "السكوت ونسيان الأمر.", // nieuw, nalezen
-    'be.c.aihelp.w': "روبوت الدردشة قد يخطئ في القواعد والعقود. في بلجيكا كل عامل يجمع أجر عطلة. شخص يعرف القواعد يستطيع التحقق.", // nieuw, nalezen
-    'be.c.aiprivate': "التفكير قبل الكتابة", // nieuw, nalezen
+    'be.c.aihelp': "الذكاء الاصطناعي يساعد، والإنسان يتحقق", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.b': "تطبيقات الذكاء الاصطناعي وروبوتات الدردشة، مثل ChatGPT، تستطيع الترجمة وشرح رسالة أو المساعدة في كتابة رسالة. هذا مفيد. لكن الذكاء الاصطناعي يخطئ أحياناً، ويبدو مع ذلك واثقاً جداً. في الأمور المهمة، مثل العقد والأجر والدواء والسلامة، يجب دائماً التحقق من الجواب عند إنسان: المشرف، أو قسم شؤون الموظفين، أو النقابة، أو justitiehuis (استشارة قانونية مجانية).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.p': "هل هذا صحيح؟ هل يمكنك أن تلقي نظرة معي؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.s': "سؤال لروبوت دردشة عن العقد. يقول إنه لا يوجد أجر عطلة (vakantiegeld). ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o1': "طلب التحقق من قسم شؤون الموظفين أو النقابة.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o2': "تصديقه: روبوت الدردشة يبدو واثقاً جداً.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o3': "السكوت ونسيان الأمر.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.w': "روبوت الدردشة قد يخطئ في القواعد والعقود. في بلجيكا كل عامل يجمع أجر عطلة. شخص يعرف القواعد يستطيع التحقق.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate': "التفكير قبل الكتابة", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.aiprivate.b': { m: 'ما يُكتب في روبوت الدردشة قد تحفظه وتستعمله الشركة التي صنعته. لذلك لا يُكتب أبداً رقم السجل الوطني (rijksregisternummer)، ولا كلمة مرور، ولا بيانات البنك. ولا أسماء أو صور الزبائن أو المرضى أو الزملاء، ولا أوراق العمل: هذه بيانات شخصية، وقانون الخصوصية (GDPR) يحميها. أصحاب عمل كثيرون لديهم قواعد عن الذكاء الاصطناعي. السؤال أولاً قبل استعماله في العمل. سؤال عن الخصوصية؟ هيئة حماية البيانات (GBA) تستطيع المساعدة. معاملة غير عادلة، حتى من تطبيق؟ Unia تستطيع المساعدة. القواعد تختلف من شركة لأخرى: اسأل مشرفك عن القواعد في مكان عملك.', f: 'ما يُكتب في روبوت الدردشة قد تحفظه وتستعمله الشركة التي صنعته. لذلك لا يُكتب أبداً رقم السجل الوطني (rijksregisternummer)، ولا كلمة مرور، ولا بيانات البنك. ولا أسماء أو صور الزبائن أو المرضى أو الزملاء، ولا أوراق العمل: هذه بيانات شخصية، وقانون الخصوصية (GDPR) يحميها. أصحاب عمل كثيرون لديهم قواعد عن الذكاء الاصطناعي. السؤال أولاً قبل استعماله في العمل. سؤال عن الخصوصية؟ هيئة حماية البيانات (GBA) تستطيع المساعدة. معاملة غير عادلة، حتى من تطبيق؟ Unia تستطيع المساعدة. القواعد تختلف من شركة لأخرى: اسألي مشرفك عن القواعد في مكان عملك.', x: 'ما يُكتب في روبوت الدردشة قد تحفظه وتستعمله الشركة التي صنعته. لذلك لا يُكتب أبداً رقم السجل الوطني (rijksregisternummer)، ولا كلمة مرور، ولا بيانات البنك. ولا أسماء أو صور الزبائن أو المرضى أو الزملاء، ولا أوراق العمل: هذه بيانات شخصية، وقانون الخصوصية (GDPR) يحميها. أصحاب عمل كثيرون لديهم قواعد عن الذكاء الاصطناعي. السؤال أولاً قبل استعماله في العمل. سؤال عن الخصوصية؟ هيئة حماية البيانات (GBA) تستطيع المساعدة. معاملة غير عادلة، حتى من تطبيق؟ Unia تستطيع المساعدة. القواعد تختلف من شركة لأخرى: السؤال عند المشرف عن القواعد في مكان العمل.' }, // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.aiprivate.p': "هل يُسمح لي باستخدام الذكاء الاصطناعي لهذا؟", // nieuw, nalezen
-    'be.c.aiprivate.s': "المطلوب أن يكتب روبوت دردشة تقريراً عن زبون. في التقرير اسم الزبون وعنوانه. ما التصرف الصحيح؟", // nieuw, nalezen
-    'be.c.aiprivate.o1': "السؤال أولاً، وحذف الاسم والعنوان.", // nieuw, nalezen
-    'be.c.aiprivate.o2': "وضع كل شيء في روبوت الدردشة: هذا أسرع.", // nieuw, nalezen
-    'be.c.aiprivate.o3': "إرسال التقرير إلى صديق ليتحقق منه.", // nieuw, nalezen
-    'be.c.aiprivate.w': "الأسماء والعناوين بيانات شخصية. لا يجوز أن تذهب ببساطة إلى شركة أخرى. صاحب العمل يعرف أي التطبيقات مسموح بها.", // nieuw, nalezen
+    'be.c.aiprivate.p': "هل يُسمح لي باستخدام الذكاء الاصطناعي لهذا؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.s': "المطلوب أن يكتب روبوت دردشة تقريراً عن زبون. في التقرير اسم الزبون وعنوانه. ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o1': "السؤال أولاً، وحذف الاسم والعنوان.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o2': "وضع كل شيء في روبوت الدردشة: هذا أسرع.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o3': "إرسال التقرير إلى صديق ليتحقق منه.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.w': "الأسماء والعناوين بيانات شخصية. لا يجوز أن تذهب ببساطة إلى شركة أخرى. صاحب العمل يعرف أي التطبيقات مسموح بها.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ti: Gloss = {
@@ -83,22 +83,22 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-    'be.c.aihelp': "ШІ допомагає, людина перевіряє", // nieuw, nalezen
-    'be.c.aihelp.b': "Застосунки зі штучним інтелектом і чат-боти, як-от ChatGPT, можуть перекладати, пояснити лист чи допомогти написати повідомлення. Це корисно. Але ШІ іноді помиляється і все одно звучить дуже впевнено. У важливих справах — твій договір, зарплата, ліки чи безпека — завжди перевіряй відповідь у людини: у керівника, у відділі кадрів, у профспілці або в justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen
-    'be.c.aihelp.p': "Це правильно? Можете глянути разом зі мною?", // nieuw, nalezen
-    'be.c.aihelp.s': "Ти питаєш чат-бота про свій договір. Він каже, що відпускних (vakantiegeld) у тебе немає. Що ти зробиш?", // nieuw, nalezen
-    'be.c.aihelp.o1': "Попросиш відділ кадрів чи профспілку перевірити.", // nieuw, nalezen
-    'be.c.aihelp.o2': "Повіриш: чат-бот звучить дуже впевнено.", // nieuw, nalezen
-    'be.c.aihelp.o3': "Нічого не скажеш і забудеш про це.", // nieuw, nalezen
-    'be.c.aihelp.w': "Чат-бот може помилятися щодо правил і договорів. У Бельгії кожен працівник накопичує відпускні. Людина, яка знає правила, може це перевірити.", // nieuw, nalezen
-    'be.c.aiprivate': "Подумай, перш ніж писати", // nieuw, nalezen
+    'be.c.aihelp': "ШІ допомагає, людина перевіряє", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.b': "Застосунки зі штучним інтелектом і чат-боти, як-от ChatGPT, можуть перекладати, пояснити лист чи допомогти написати повідомлення. Це корисно. Але ШІ іноді помиляється і все одно звучить дуже впевнено. У важливих справах — твій договір, зарплата, ліки чи безпека — завжди перевіряй відповідь у людини: у керівника, у відділі кадрів, у профспілці або в justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.p': "Це правильно? Можете глянути разом зі мною?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.s': "Ти питаєш чат-бота про свій договір. Він каже, що відпускних (vakantiegeld) у тебе немає. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o1': "Попросиш відділ кадрів чи профспілку перевірити.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o2': "Повіриш: чат-бот звучить дуже впевнено.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o3': "Нічого не скажеш і забудеш про це.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.w': "Чат-бот може помилятися щодо правил і договорів. У Бельгії кожен працівник накопичує відпускні. Людина, яка знає правила, може це перевірити.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate': "Подумай, перш ніж писати", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.aiprivate.b': "Те, що ти пишеш у чат-бот, компанія, яка його зробила, може зберігати й використовувати. Тому ніколи не пиши свій номер національного реєстру (rijksregisternummer), пароль чи банківські дані. Не вводь імена чи фото клієнтів, пацієнтів чи колег або робочі документи: це особисті дані, і закон про захист даних (GDPR) їх охороняє. У багатьох роботодавців є правила щодо ШІ. Спершу запитай, чи можна використовувати його для роботи. Маєш питання про приватність? Орган захисту даних (GBA) може допомогти. З тобою повелися несправедливо, навіть якщо це був застосунок? Unia може допомогти. У кожній фірмі свої правила: запитай керівника, які правила там, де ти працюєш.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.aiprivate.p': "Чи можна мені використати для цього ШІ?", // nieuw, nalezen
-    'be.c.aiprivate.s': "Ти хочеш, щоб чат-бот написав звіт про клієнта. У звіті є ім’я й адреса клієнта. Що ти зробиш?", // nieuw, nalezen
-    'be.c.aiprivate.o1': "Спершу запитаєш і прибереш ім’я та адресу.", // nieuw, nalezen
-    'be.c.aiprivate.o2': "Вставиш усе в чат-бот: так швидше.", // nieuw, nalezen
-    'be.c.aiprivate.o3': "Надішлеш звіт другові, щоб він перевірив.", // nieuw, nalezen
-    'be.c.aiprivate.w': "Імена й адреси — це особисті дані. Їх не можна просто так передавати іншій компанії. Твій роботодавець знає, які застосунки дозволені.", // nieuw, nalezen
+    'be.c.aiprivate.p': "Чи можна мені використати для цього ШІ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.s': "Ти хочеш, щоб чат-бот написав звіт про клієнта. У звіті є ім’я й адреса клієнта. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o1': "Спершу запитаєш і прибереш ім’я та адресу.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o2': "Вставиш усе в чат-бот: так швидше.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o3': "Надішлеш звіт другові, щоб він перевірив.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.w': "Імена й адреси — це особисті дані. Їх не можна просто так передавати іншій компанії. Твій роботодавець знає, які застосунки дозволені.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {
@@ -140,22 +140,22 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-    'be.c.aihelp': "AI ajută, un om verifică", // nieuw, nalezen
-    'be.c.aihelp.b': "Aplicațiile AI și chatboții, ca ChatGPT, pot traduce, pot explica o scrisoare sau te pot ajuta să scrii un mesaj. E util. Dar AI-ul greșește uneori și totuși sună foarte sigur. Pentru lucruri importante, ca contractul, salariul, medicamentele sau siguranța, verifică mereu răspunsul la un om: la șeful tău, la departamentul de personal, la sindicat sau la justitiehuis (sfat juridic gratuit).", // nieuw, nalezen
-    'be.c.aihelp.p': "E corect? Vă puteți uita împreună cu mine?", // nieuw, nalezen
-    'be.c.aihelp.s': "Întrebi un chatbot despre contractul tău. Spune că nu primești bani de concediu (vakantiegeld). Ce faci?", // nieuw, nalezen
-    'be.c.aihelp.o1': "Ceri departamentului de personal sau sindicatului să verifice.", // nieuw, nalezen
-    'be.c.aihelp.o2': "Îl crezi: chatbotul sună foarte sigur.", // nieuw, nalezen
-    'be.c.aihelp.o3': "Nu spui nimic și uiți de asta.", // nieuw, nalezen
-    'be.c.aihelp.w': "Un chatbot poate greși despre reguli și contracte. În Belgia, fiecare lucrător strânge bani de concediu. Cineva care știe regulile poate verifica.", // nieuw, nalezen
-    'be.c.aiprivate': "Gândește înainte să scrii", // nieuw, nalezen
-    'be.c.aiprivate.b': "Ce scrii într-un chatbot poate fi păstrat și folosit de firma care l-a făcut. Deci nu scrie niciodată numărul tău de registru național (rijksregisternummer), o parolă sau datele bancare. Nu pune nici nume sau poze de clienți, pacienți sau colegi, nici acte de la muncă: sunt date personale, iar legea confidențialității (GDPR) le protejează. Mulți angajatori au reguli despre AI. Întreabă întâi dacă îl poți folosi pentru munca ta. O întrebare despre confidențialitatea ta? Autoritatea pentru protecția datelor (GBA) te poate ajuta. Te-a tratat cineva nedrept, chiar și o aplicație? Unia te poate ajuta. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.aiprivate.p': "Am voie să folosesc AI pentru asta?", // nieuw, nalezen
-    'be.c.aiprivate.s': "Vrei ca un chatbot să scrie un raport despre un client. În raport sunt numele și adresa clientului. Ce faci?", // nieuw, nalezen
-    'be.c.aiprivate.o1': "Întrebi întâi și scoți numele și adresa.", // nieuw, nalezen
-    'be.c.aiprivate.o2': "Pui totul în chatbot: e mai repede.", // nieuw, nalezen
-    'be.c.aiprivate.o3': "Trimiți raportul unui prieten să-l verifice.", // nieuw, nalezen
-    'be.c.aiprivate.w': "Numele și adresele sunt date personale. Nu pot ajunge pur și simplu la altă firmă. Angajatorul tău știe ce aplicații sunt permise.", // nieuw, nalezen
+    'be.c.aihelp': "AI ajută, un om verifică", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.b': "Aplicațiile AI și chatboții, ca ChatGPT, pot traduce, pot explica o scrisoare sau te pot ajuta să scrii un mesaj. E util. Dar AI-ul greșește uneori și totuși sună foarte sigur. Pentru lucruri importante, ca contractul, salariul, medicamentele sau siguranța, verifică mereu răspunsul la un om: la șeful tău, la departamentul de personal, la sindicat sau la justitiehuis (sfat juridic gratuit).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.p': "E corect? Vă puteți uita împreună cu mine?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.s': "Întrebi un chatbot despre contractul tău. Spune că nu primești bani de concediu (vakantiegeld). Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o1': "Ceri departamentului de personal sau sindicatului să verifice.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o2': "Îl crezi: chatbotul sună foarte sigur.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o3': "Nu spui nimic și uiți de asta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.w': "Un chatbot poate greși despre reguli și contracte. În Belgia, fiecare lucrător strânge bani de concediu. Cineva care știe regulile poate verifica.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate': "Gândește înainte să scrii", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.b': "Ce scrii într-un chatbot poate fi păstrat și folosit de firma care l-a făcut. Deci nu scrie niciodată numărul tău de registru național (rijksregisternummer), o parolă sau datele bancare. Nu pune nici nume sau poze de clienți, pacienți sau colegi, nici acte de la muncă: sunt date personale, iar legea confidențialității (GDPR) le protejează. Mulți angajatori au reguli despre AI. Întreabă întâi dacă îl poți folosi pentru munca ta. O întrebare despre confidențialitatea ta? Autoritatea pentru protecția datelor (GBA) te poate ajuta. Te-a tratat cineva nedrept, chiar și o aplicație? Unia te poate ajuta. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.p': "Am voie să folosesc AI pentru asta?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.s': "Vrei ca un chatbot să scrie un raport despre un client. În raport sunt numele și adresa clientului. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o1': "Întrebi întâi și scoți numele și adresa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o2': "Pui totul în chatbot: e mai repede.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o3': "Trimiți raportul unui prieten să-l verifice.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.w': "Numele și adresele sunt date personale. Nu au voie să ajungă pur și simplu la altă firmă. Angajatorul tău știe ce aplicații sunt permise.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const bg: Gloss = {
@@ -216,22 +216,22 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-    'be.c.aihelp': "L’IA aide, une personne vérifie", // nieuw, nalezen
-    'be.c.aihelp.b': "Les applis d’IA et les chatbots, comme ChatGPT, peuvent traduire, expliquer une lettre ou t’aider à écrire un message. C’est utile. Mais l’IA se trompe parfois, et elle a quand même l’air très sûre. Pour les choses importantes, comme ton contrat, ton salaire, les médicaments ou la sécurité, vérifie toujours la réponse avec une personne : ton responsable, le service du personnel, le syndicat ou le justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen
-    'be.c.aihelp.p': "C’est juste ? Vous pouvez regarder avec moi ?", // nieuw, nalezen
-    'be.c.aihelp.s': "Tu poses une question à un chatbot sur ton contrat. Il dit que tu n’as pas de pécule de vacances (vakantiegeld). Qu’est-ce que tu fais ?", // nieuw, nalezen
-    'be.c.aihelp.o1': "Tu demandes au service du personnel ou au syndicat de vérifier.", // nieuw, nalezen
-    'be.c.aihelp.o2': "Tu le crois : le chatbot a l’air très sûr.", // nieuw, nalezen
-    'be.c.aihelp.o3': "Tu ne dis rien et tu oublies.", // nieuw, nalezen
-    'be.c.aihelp.w': "Un chatbot peut se tromper sur les règles et les contrats. En Belgique, chaque travailleur se constitue un pécule de vacances. Une personne qui connaît les règles peut vérifier.", // nieuw, nalezen
-    'be.c.aiprivate': "Réfléchis avant de taper", // nieuw, nalezen
+    'be.c.aihelp': "L’IA aide, une personne vérifie", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.b': "Les applis d’IA et les chatbots, comme ChatGPT, peuvent traduire, expliquer une lettre ou t’aider à écrire un message. C’est utile. Mais l’IA se trompe parfois, et elle a quand même l’air très sûre. Pour les choses importantes, comme ton contrat, ton salaire, les médicaments ou la sécurité, vérifie toujours la réponse avec une personne : ton responsable, le service du personnel, le syndicat ou le justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.p': "C’est juste ? Vous pouvez regarder avec moi ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.s': "Tu poses une question à un chatbot sur ton contrat. Il dit que tu n’as pas de pécule de vacances (vakantiegeld). Qu’est-ce que tu fais ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o1': "Tu demandes au service du personnel ou au syndicat de vérifier.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o2': "Tu le crois : le chatbot a l’air très sûr.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o3': "Tu ne dis rien et tu oublies.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.w': "Un chatbot peut se tromper sur les règles et les contrats. En Belgique, chaque travailleur se constitue un pécule de vacances. Une personne qui connaît les règles peut vérifier.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate': "Réfléchis avant de taper", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.aiprivate.b': "Ce que tu tapes dans un chatbot peut être gardé et utilisé par l’entreprise qui le fait. Alors ne tape jamais ton numéro de registre national (rijksregisternummer), un mot de passe ou tes données bancaires. Ne mets pas non plus de noms ou de photos de clients, de patients ou de collègues, ni de papiers du travail : ce sont des données personnelles, et la loi sur la vie privée (RGPD, GDPR) les protège. Beaucoup d’employeurs ont des règles sur l’IA. Demande d’abord si tu peux l’utiliser pour ton travail. Une question sur ta vie privée ? L’Autorité de protection des données (APD, GBA) peut aider. Un traitement injuste, même par une appli ? Unia peut aider. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.aiprivate.p': "Est-ce que je peux utiliser l’IA pour ça ?", // nieuw, nalezen
-    'be.c.aiprivate.s': "Tu veux qu’un chatbot écrive un rapport sur un client. Le rapport contient le nom et l’adresse du client. Qu’est-ce que tu fais ?", // nieuw, nalezen
-    'be.c.aiprivate.o1': "Tu demandes d’abord, et tu enlèves le nom et l’adresse.", // nieuw, nalezen
-    'be.c.aiprivate.o2': "Tu mets tout dans le chatbot : c’est plus rapide.", // nieuw, nalezen
-    'be.c.aiprivate.o3': "Tu envoies le rapport à un ami pour qu’il vérifie.", // nieuw, nalezen
-    'be.c.aiprivate.w': "Les noms et les adresses sont des données personnelles. Ils ne peuvent pas aller comme ça à une autre entreprise. Ton employeur sait quelles applis sont permises.", // nieuw, nalezen
+    'be.c.aiprivate.p': "Est-ce que je peux utiliser l’IA pour ça ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.s': "Tu veux qu’un chatbot écrive un rapport sur un client. Le rapport contient le nom et l’adresse du client. Qu’est-ce que tu fais ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o1': "Tu demandes d’abord, et tu enlèves le nom et l’adresse.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o2': "Tu mets tout dans le chatbot : c’est plus rapide.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o3': "Tu envoies le rapport à un ami pour qu’il vérifie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.w': "Les noms et les adresses sont des données personnelles. Ils ne peuvent pas aller comme ça à une autre entreprise. Ton employeur sait quelles applis sont permises.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {

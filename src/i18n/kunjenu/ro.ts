@@ -18,9 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Pot să întreb la cine trebuie să mă prezint.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Pot să spun că nu înțeleg.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Pot să rog pe cineva să vorbească mai rar.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "Pot să înțeleg și să spun numerele până la douăzeci.", // nieuw, nalezen
-    'kjn.u.basis.2': "Pot să spun cine sunt și ce am.", // nieuw, nalezen
-    'kjn.u.basis.3': "Pot să spun ce trebuie, ce am voie și ce vreau.", // nieuw, nalezen
+    'kjn.u.basis.1': "Pot să înțeleg și să spun numerele până la douăzeci.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.2': "Pot să spun cine sunt și ce am.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.3': "Pot să spun ce trebuie, ce am voie și ce vreau.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.do.1': "Pot să înțeleg o instrucțiune scurtă, ca „Zet het neer”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "Pot să spun că am terminat o treabă.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Pot să rog pe cineva să scrie sau să-mi arate.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -34,8 +34,8 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "Pot să înțeleg un avertisment ca „Pas op!”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Pot să spun că nu am învățat încă ceva.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "Pot să cer ajutor când ceva e prea greu.", // nieuw, nalezen
-    'kjn.u.emergency.1': "Pot să întreb unde este extinctorul.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.safety.3': "Pot să cer ajutor când ceva e prea greu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.emergency.1': "Pot să întreb unde este extinctorul.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.2': "Pot să raportez un accident.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Pot să spun ce experiență am.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.2': "Pot să vorbesc despre mine la un interviu de angajare.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -49,7 +49,7 @@ const t: CultureTranslation = {
     'kjn.u.stage.1': "Pot să întreb cine este îndrumătorul meu de la firmă.", // nieuw, nalezen // nagelezen AI 31 okt
     'kjn.u.stage.2': "Pot să cer feedback și un exemplu.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.time.1': "Pot să spun la ce oră începe tura mea.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.time.2': { m: "Pot să spun că sunt bolnav.", f: "Pot să spun că sunt bolnavă.", x: "Pot să spun că m-am îmbolnăvit." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.time.2': { m: "Pot să spun că sunt bolnav.", f: "Pot să spun că sunt bolnavă.", x: "Pot să spun că m-am îmbolnăvit." }, // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.pay.1': "Pot să spun că fluturașul de salariu nu e corect.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.pay.2': "Pot să citesc cuvinte ca bruto și netto.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.leave.1': "Pot să cer concediu.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -100,7 +100,7 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.1': "Pot să înțeleg instrucțiuni scurte în depozit.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.2': "Pot să spun unde e ceva: în stânga sau în dreapta.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.build.1': "Pot să înțeleg un avertisment pe șantier.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.build.2': "Pot să cer o unealtă.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.build.2': "Pot să cer o unealtă.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.factory.1': "Pot să spun că e o defecțiune.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.factory.2': "Pot să spun ce nu e în regulă cu un produs.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.factory.3': "Pot să anunț că am o tăietură mică.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -186,7 +186,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "Pot să recunosc câteva cuvinte despre indicatoarele de siguranță și despre foc.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Pot să întreb dacă un produs e toxic.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "Pot să-i cer unui coleg să țină scara.", // nieuw, nalezen
+    'kjn.u.safework.3': "Pot să-i cer unui coleg să țină scara.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Pot să spun că presiunea e prea mare.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Pot să spun la predarea turei ce s-a întâmplat.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -197,34 +197,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "Pot să spun că nu conduc un stivuitor retractabil fără instruire.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Pot să întreb cât trebuie să pun dintr-o materie primă.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': "Pot să spun ce am făcut.", // nieuw, nalezen
-    'kjn.u.past.2': "Pot să povestesc ce s-a întâmplat.", // nieuw, nalezen
+    'kjn.u.past.1': "Pot să spun ce am făcut.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "Pot să povestesc ce s-a întâmplat.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': "Pot să spun de ce întârzii.", // nieuw, nalezen
-    'kjn.u.reason.2': "Pot să întreb de ce trebuie făcut ceva.", // nieuw, nalezen
+    'kjn.u.reason.1': "Pot să spun de ce întârzii.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "Pot să întreb de ce trebuie făcut ceva.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "Pot să arăt drumul unui vizitator.", // nieuw, nalezen
-    'kjn.u.customers.2': "Pot să reacționez calm când un client se plânge.", // nieuw, nalezen
+    'kjn.u.customers.1': "Pot să arăt drumul unui vizitator.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "Pot să reacționez calm când un client se plânge.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "Pot să spun că o adăpătoare e stricată.", // nieuw, nalezen
-    'kjn.u.livestock.2': "Pot să întreb care vacă primește medicamente.", // nieuw, nalezen
-    'kjn.u.animalcare.1': "Pot să spun ce văd la un animal bolnav.", // nieuw, nalezen
-    'kjn.u.animalcare.2': "Pot să-i spun unui stăpân cum a fost.", // nieuw, nalezen
+    'kjn.u.livestock.1': "Pot să spun că o adăpătoare e stricată.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "Pot să întreb care vacă primește medicamente.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "Pot să spun ce văd la un animal bolnav.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "Pot să-i spun unui stăpân cum a fost.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "Pot să întreb un oaspete când să-i fac camera.", // nieuw, nalezen
-    'kjn.u.hotel.2': "Pot să spun unde am găsit ceva.", // nieuw, nalezen
-    'kjn.u.recreation.1': "Pot să-i explic frumos unui vizitator că ceva nu e voie.", // nieuw, nalezen
-    'kjn.u.recreation.2': "Pot să spun ce poartă un copil.", // nieuw, nalezen
+    'kjn.u.hotel.1': "Pot să întreb un oaspete când să-i fac camera.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': "Pot să spun unde am găsit ceva.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "Pot să-i explic frumos unui vizitator că ceva nu e voie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.2': "Pot să spun ce poartă un copil.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "Pot să-i explic unui client ce o să fac.", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "Pot să spun că presiunea apei e prea mică.", // nieuw, nalezen
-    'kjn.u.evbike.1': { m: "Pot să spun că nu sunt autorizat.", f: "Pot să spun că nu sunt autorizată.", x: "Pot să spun că nu am autorizare." }, // nieuw, nalezen
-    'kjn.u.evbike.2': "Pot să întreb dacă o mașină a trecut inspecția tehnică.", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "Pot să-i explic unui client ce o să fac.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.homeinstall.2': "Pot să spun că presiunea apei e prea mică.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.1': { m: "Pot să spun că nu sunt autorizat.", f: "Pot să spun că nu sunt autorizată.", x: "Pot să spun că nu am autorizare." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.2': "Pot să întreb dacă o mașină a trecut inspecția tehnică.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "Pot să întreb dacă o livrare se potrivește cu avizul.", // nieuw, nalezen
-    'kjn.u.foodintake.2': "Pot să spun că o mașină trebuie întâi oprită.", // nieuw, nalezen
-    'kjn.u.stock.1': "Pot să spun că stocul nu e corect.", // nieuw, nalezen
-    'kjn.u.stock.2': "Pot să întreb ce înseamnă un mesaj de eroare.", // nieuw, nalezen
+    'kjn.u.foodintake.1': "Pot să întreb dacă o livrare se potrivește cu avizul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "Pot să spun că un utilaj trebuie întâi oprit.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'kjn.u.stock.1': "Pot să spun că stocul nu e corect.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "Pot să întreb ce înseamnă un mesaj de eroare.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

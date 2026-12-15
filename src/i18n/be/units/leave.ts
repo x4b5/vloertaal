@@ -14,39 +14,39 @@ const end = (body: string, base: CultureTranslation, kind: 'advice' | 'abuse'): 
 };
 
 export const ar: Gloss = {
-  'be.w.calamiteitenverlof': "إجازة لأسباب طارئة (غالباً بدون أجر)", // nieuw, nalezen
-  'be.w.bedrijfsarts': "طبيب العمل (طبيب مكان العمل)", // nieuw, nalezen
-  'be.w.wachtdag': "الأجر المضمون (صاحب العمل يدفع الأيام الأولى من المرض)", // nieuw, nalezen
-  'be.w.doorbetalen': "الشهادة الطبية (ورقة المرض من الطبيب)", // nieuw, nalezen
-  'be.w.betermelden': "العودة (إلى العمل، بعد المرض)", // nieuw, nalezen
-  'be.s.illness.2': "عندي موعد مع طبيب العمل.", // nieuw, nalezen
-  'be.c.illness.a': "أفضّل ألّا أقول. عندي شهادة طبية.", // nieuw, nalezen
-  'be.s.kids.2': "هل يمكنني أخذ إجازة لأسباب طارئة؟", // nieuw, nalezen
-  'be.w.zorgverlof': "إجازة الولادة (للوالد الآخر، عند ولادة طفل)", // nieuw, nalezen
-  'be.c.leave': "العطل والإجازة لأسباب طارئة", // nieuw, nalezen
-  'be.c.leave.b': end("أيام العطلة المدفوعة تتوقف على مقدار العمل في السنة السابقة. سنة كاملة بدوام كامل، 5 أيام في الأسبوع؟ عندها توجد 20 يوم عطلة. يمكن للقطاع أن يعطي أكثر. بداية جديدة في العمل؟ السؤال عمّا يمكن الحصول عليه في السنة الأولى. التواريخ يُتّفق عليها مع صاحب العمل: الطلب في الوقت المناسب وكتابةً. بعض الشركات تُغلق بضعة أسابيع، مثل عطلة البناء (bouwverlof). حالة طارئة مفاجئة، مثل حادث أو مرض في العائلة؟ عندها يمكن أخذ إجازة لأسباب طارئة (verlof om dwingende redenen): 10 أيام في السنة على الأكثر، غالباً بدون أجر. عرس أو جنازة في العائلة؟ عندها توجد بضعة أيام عطلة مدفوعة (klein verlet). يجب إخبار صاحب العمل فوراً.", arBase, 'advice'), // nieuw, nalezen
+  'be.w.calamiteitenverlof': "إجازة لأسباب طارئة (غالباً بدون أجر)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bedrijfsarts': "طبيب العمل (طبيب مكان العمل)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wachtdag': "الأجر المضمون (صاحب العمل يدفع الأيام الأولى من المرض)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorbetalen': "الشهادة الطبية (ورقة المرض من الطبيب)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.betermelden': "يعود (إلى العمل، بعد المرض)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.s.illness.2': "عندي موعد مع طبيب العمل.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.a': "أفضّل ألّا أقول. عندي شهادة طبية.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.kids.2': "هل يمكنني أخذ إجازة لأسباب طارئة؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zorgverlof': "إجازة الولادة (للوالد الآخر، عند ولادة طفل)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave': "العطل والإجازة لأسباب طارئة", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.b': end("أيام العطلة المدفوعة تتوقف على مقدار العمل في السنة السابقة. سنة كاملة بدوام كامل، 5 أيام في الأسبوع؟ عندها توجد 20 يوم عطلة. يمكن للقطاع أن يعطي أكثر. بداية جديدة في العمل؟ السؤال عمّا يمكن الحصول عليه في السنة الأولى. التواريخ يُتّفق عليها مع صاحب العمل: الطلب في الوقت المناسب وكتابةً. بعض الشركات تُغلق بضعة أسابيع، مثل عطلة البناء (bouwverlof). حالة طارئة مفاجئة، مثل حادث أو مرض في العائلة؟ عندها يمكن أخذ إجازة لأسباب طارئة (verlof om dwingende redenen): 10 أيام في السنة على الأكثر، غالباً بدون أجر. عرس أو جنازة في العائلة؟ عندها توجد بضعة أيام عطلة مدفوعة (klein verlet). يجب إخبار صاحب العمل فوراً.", arBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.leave.p': 'أودّ أن أطلب إجازة في يوليو.',
   'be.c.leave.s': { m: 'تريد أن تزور عائلتك في الخارج ثلاثة أسابيع في الصيف. ماذا تفعل؟', f: 'تريدين أن تزوري عائلتك في الخارج ثلاثة أسابيع في الصيف. ماذا تفعلين؟' },
   'be.c.leave.o1': { m: 'اطلب الإجازة من صاحب العمل مبكراً، وكتابةً.', f: 'اطلبي الإجازة من صاحب العمل مبكراً، وكتابةً.' },
   'be.c.leave.o2': { m: 'سافر دون أن تسأل، وأخبر مديرك عندما تعود.', f: 'سافري دون أن تسألي، وأخبري مديرك عندما تعودين.' },
   'be.c.leave.o3': { m: 'اطلب من زميل أن يخبر المدير في اليوم السابق.', f: 'اطلبي من زميل أن يخبر المدير في اليوم السابق.' },
-  'be.c.leave.w': "تواريخ العطلة يُتّفق عليها مع صاحب العمل. السؤال المبكر يعطي أفضل فرصة للموافقة. السفر بدون موافقة قد يسبّب مشاكل كبيرة في العمل.", // nieuw, nalezen
-  'be.c.illness': { m: 'حقوقك عندما تكون مريضاً', f: 'حقوقك عندما تكونين مريضة', x: 'الحقوق في حال المرض' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.illness.b': end("مرض؟ يجب إخبار صاحب العمل فوراً، كما يقول نظام العمل الداخلي (arbeidsreglement). غالباً تلزم شهادة طبية (ziektebriefje) من الطبيب. يجب أن تصل إلى صاحب العمل خلال يومي عمل (2)، إلا إذا قال نظام العمل غير ذلك. الشهادة لا تذكر نوع المرض، ولا يحق للمدير أن يسأل. العمل هناك منذ شهر (1) على الأقل؟ عندها يُدفع في أول 30 يوماً الأجر أو معظمه (gewaarborgd loon). لا توجد أيام انتظار بدون أجر. بعد ذلك يدفع ziekenfonds (صندوق التأمين الصحي) إعانة: يجب إرسال استمارته في الوقت المناسب إلى طبيب ziekenfonds. يحق لصاحب العمل إرسال طبيب مراقبة (controlearts) للتأكد من أن العمل غير ممكن. طبيب العمل (arbeidsarts) يساعد على العودة إلى العمل، ولا يقول للمدير إلا نوع العمل الممكن.", arBase, 'advice'), // nieuw, nalezen
-  'be.c.illness.p': { m: "أنا مريض. سأرسل شهادتي الطبية اليوم.", f: "أنا مريضة. سأرسل شهادتي الطبية اليوم.", x: "أشعر بالمرض. سأرسل شهادتي الطبية اليوم." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.illness.s': "البقاء في البيت بسبب المرض. المدير يتصل ويسأل: «ما هو مرضك؟». ما التصرف الصحيح؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.illness.o1': "قول إن هناك مرضاً، وإرسال الشهادة في الوقت المناسب.", // nieuw, nalezen
-  'be.c.illness.o2': "قول كل شيء، لأن المدير يجب أن يعرف.", // nieuw, nalezen
-  'be.c.illness.o3': "إنهاء المكالمة، وعدم إرسال شيء حتى الشفاء.", // nieuw, nalezen
-  'be.c.illness.w': "ليس من الواجب قول نوع المرض. الشهادة تذكر فقط مدة المرض. يجب أن تصل إلى صاحب العمل خلال يومي عمل (2)، إلا إذا قال نظام العمل الداخلي غير ذلك.", // nieuw, nalezen
+  'be.c.leave.w': "تواريخ العطلة يُتّفق عليها مع صاحب العمل. السؤال المبكر يعطي أفضل فرصة للموافقة. السفر بدون موافقة قد يسبّب مشاكل كبيرة في العمل.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness': { m: 'حقوقك عندما تكون مريضاً', f: 'حقوقك عندما تكونين مريضة', x: 'الحقوق في حال المرض' }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.b': end("مرض؟ يجب إخبار صاحب العمل فوراً، كما يقول نظام العمل الداخلي (arbeidsreglement). غالباً تلزم شهادة طبية (ziektebriefje) من الطبيب. يجب أن تصل إلى صاحب العمل خلال يومي عمل (2)، إلا إذا قال نظام العمل غير ذلك. الشهادة لا تذكر نوع المرض، ولا يحق للمدير أن يسأل. العمل هناك منذ شهر (1) على الأقل؟ عندها يُدفع في أول 30 يوماً الأجر أو معظمه (gewaarborgd loon). لا توجد أيام انتظار بدون أجر. بعد ذلك يدفع ziekenfonds (صندوق التأمين الصحي) إعانة: يجب إرسال استمارته في الوقت المناسب إلى طبيب ziekenfonds. يحق لصاحب العمل إرسال طبيب مراقبة (controlearts) للتأكد من أن العمل غير ممكن. طبيب العمل (arbeidsarts) يساعد على العودة إلى العمل، ولا يقول للمدير إلا نوع العمل الممكن.", arBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.p': { m: "أنا مريض. سأرسل شهادتي الطبية اليوم.", f: "أنا مريضة. سأرسل شهادتي الطبية اليوم.", x: "أشعر بالمرض. سأرسل شهادتي الطبية اليوم." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.s': "البقاء في البيت بسبب المرض. المدير يتصل ويسأل: «ما هو مرضك؟». ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o1': "قول إن هناك مرضاً، وإرسال الشهادة في الوقت المناسب.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o2': "قول كل شيء، لأن المدير يجب أن يعرف.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o3': "إنهاء المكالمة، وعدم إرسال شيء حتى الشفاء.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.w': "ليس من الواجب قول نوع المرض. الشهادة تذكر فقط مدة المرض. يجب أن تصل إلى صاحب العمل خلال يومي عمل (2)، إلا إذا قال نظام العمل الداخلي غير ذلك.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids': "طفلك مريض",
-  'be.c.kids.b': end("الطفل مرض فجأة؟ يجب إخبار صاحب العمل فوراً. يمكن أخذ إجازة لأسباب طارئة (verlof om dwingende redenen): 10 أيام في السنة على الأكثر، غالباً بدون أجر. يمكن للقطاع أن يعطي أكثر. الطفل يحتاج إلى رعاية أطول؟ عندها يمكن طلب إجازة والدية (ouderschapsverlof): عمل أقل أو لا عمل، مع إعانة من RVA. حمل؟ لا يحق لصاحب العمل الفصل من العمل بسبب ذلك. قبل الولادة وبعدها توجد إجازة (moederschapsrust)، مع مال من ziekenfonds. الشريكة ستلد طفلاً؟ عندها توجد 20 يوم إجازة ولادة (geboorteverlof).", arBase, 'advice'), // nieuw, nalezen
+  'be.c.kids.b': end("الطفل مرض فجأة؟ يجب إخبار صاحب العمل فوراً. يمكن أخذ إجازة لأسباب طارئة (verlof om dwingende redenen): 10 أيام في السنة على الأكثر، غالباً بدون أجر. يمكن للقطاع أن يعطي أكثر. الطفل يحتاج إلى رعاية أطول؟ عندها يمكن طلب إجازة والدية (ouderschapsverlof): عمل أقل أو لا عمل، مع إعانة من RVA. حامل؟ لا يحق لصاحب العمل الفصل من العمل بسبب ذلك. قبل الولادة وبعدها توجد إجازة (moederschapsrust)، مع مال من ziekenfonds. الشريكة ستلد طفلاً؟ عندها توجد 20 يوم إجازة ولادة (geboorteverlof).", arBase, 'advice'), // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.kids.p': "طفلي مريض. هل يمكنني أن أخرج مبكراً اليوم؟",
   'be.c.kids.s': { m: "الحضانة (kinderopvang) تتصل بك في العمل. طفلك عنده حرارة ويجب أن يذهب إلى البيت. ماذا تفعل؟", f: "الحضانة (kinderopvang) تتصل بكِ في العمل. طفلكِ عنده حرارة ويجب أن يذهب إلى البيت. ماذا تفعلين؟" },
   'be.c.kids.o1': { m: 'أخبر المشرف، واطلب إجازة لأسباب طارئة.', f: 'أخبري المشرف، واطلبي إجازة لأسباب طارئة.', x: 'إخبار المشرف، وطلب إجازة لأسباب طارئة.' }, // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.kids.o2': { m: "اذهب دون كلمة، واشرح الأمر غداً.", f: "اذهبي دون كلمة، واشرحي الأمر غداً." },
   'be.c.kids.o3': { m: "ابقَ في العمل، ودع طفلك ينتظر حتى تنتهي نوبتك.", f: "ابقي في العمل، ودعي طفلكِ ينتظر حتى تنتهي نوبتكِ." },
-  'be.c.kids.w': "الطفل المريض حالة طارئة في البيت. إخبار المشرف أولاً يسمح له بتنظيم العمل. هذه الإجازة لمثل هذه اللحظات، لكنها غالباً بدون أجر.", // nieuw, nalezen
+  'be.c.kids.w': "الطفل المريض حالة طارئة في البيت. إخبار المشرف أولاً يسمح له بتنظيم العمل. هذه الإجازة لمثل هذه اللحظات، لكنها غالباً بدون أجر.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ti: Gloss = {
@@ -158,39 +158,39 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-  'be.w.calamiteitenverlof': "відпустка з невідкладних причин (часто без оплати)", // nieuw, nalezen
-  'be.w.bedrijfsarts': "лікар з медицини праці (лікар твоєї роботи)", // nieuw, nalezen
-  'be.w.wachtdag': "гарантована зарплата (роботодавець платить за перші дні хвороби)", // nieuw, nalezen
-  'be.w.doorbetalen': "лікарняна довідка (від лікаря)", // nieuw, nalezen
-  'be.w.betermelden': "повернутися (на роботу, після хвороби)", // nieuw, nalezen
-  'be.s.illness.2': "У мене прийом у лікаря з медицини праці.", // nieuw, nalezen
-  'be.c.illness.a': "Я краще не казатиму. У мене є лікарняна довідка.", // nieuw, nalezen
-  'be.s.kids.2': "Можна мені взяти відпустку з невідкладних причин?", // nieuw, nalezen
-  'be.w.zorgverlof': "відпустка у звʼязку з народженням (для другого з батьків, коли народжується дитина)", // nieuw, nalezen
-  'be.c.leave': "Відпустка і відпустка з невідкладних причин", // nieuw, nalezen
-  'be.c.leave.b': end("Скільки днів оплачуваної відпустки ти маєш, залежить від того, обсягу твоєї роботи минулого року. Цілий рік на повну ставку, 5 днів на тиждень? Тоді маєш 20 днів відпустки. Твоя галузь може дати більше. Щойно на новій роботі? Запитай, що тобі належить у перший рік. Дати ти погоджуєш із роботодавцем: проси вчасно й письмово. Деякі фірми зачиняються на кілька тижнів, як-от під час будівельної відпустки (bouwverlof). Раптова надзвичайна ситуація, наприклад нещасний випадок чи хвороба в родині? Тоді можеш узяти відпустку з невідкладних причин (verlof om dwingende redenen): не більше ніж 10 днів на рік, зазвичай без оплати. Весілля чи похорон у родині? Тоді маєш кілька оплачуваних вільних днів (klein verlet). Одразу скажи роботодавцю.", ukBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.w.calamiteitenverlof': "відпустка з невідкладних причин (часто без оплати)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bedrijfsarts': "лікар з медицини праці (лікар твоєї роботи)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wachtdag': "гарантована зарплата (роботодавець платить за перші дні хвороби)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorbetalen': "лікарняна довідка (від лікаря)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.betermelden': "повернутися (на роботу, після хвороби)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.illness.2': "У мене прийом у лікаря з медицини праці.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.a': "Я краще не казатиму. У мене є лікарняна довідка.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.kids.2': "Можна мені взяти відпустку з невідкладних причин?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zorgverlof': "відпустка у звʼязку з народженням (для другого з батьків, коли народжується дитина)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave': "Відпустка і відпустка з невідкладних причин", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.b': end("Скільки днів оплачуваної відпустки ти маєш, залежить від того, скільки роботи в тебе було минулого року. Цілий рік на повну ставку, 5 днів на тиждень? Тоді маєш 20 днів відпустки. Твоя галузь може дати більше. Щойно на новій роботі? Запитай, що тобі належить у перший рік. Дати ти погоджуєш із роботодавцем: проси вчасно й письмово. Деякі фірми зачиняються на кілька тижнів, як-от під час будівельної відпустки (bouwverlof). Раптова надзвичайна ситуація, наприклад нещасний випадок чи хвороба в родині? Тоді можеш узяти відпустку з невідкладних причин (verlof om dwingende redenen): не більше ніж 10 днів на рік, зазвичай без оплати. Весілля чи похорон у родині? Тоді маєш кілька оплачуваних вільних днів (klein verlet). Одразу скажи роботодавцю.", ukBase, 'advice'), // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.leave.p': { m: 'Я хотів би попросити відпустку на липень.', f: 'Я хотіла б попросити відпустку на липень.', x: 'Можна попросити відпустку на липень?' },
   'be.c.leave.s': 'Влітку ти хочеш на три тижні поїхати до родини за кордон. Що ти зробиш?',
   'be.c.leave.o1': 'Заздалегідь письмово попросиш у роботодавця відпустку.',
   'be.c.leave.o2': 'Просто поїдеш, а начальнику скажеш, коли повернешся.',
   'be.c.leave.o3': 'Попросиш колегу сказати начальнику за день до того.',
-  'be.c.leave.w': "Дати відпустки ти погоджуєш із роботодавцем. Якщо попросиш рано, найбільше шансів на «так». Якщо поїдеш без «так», можуть бути великі проблеми на роботі.", // nieuw, nalezen
+  'be.c.leave.w': "Дати відпустки ти погоджуєш із роботодавцем. Якщо попросиш рано, найбільше шансів на «так». Якщо поїдеш без «так», можуть бути великі проблеми на роботі.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness': { m: 'Твої права, коли ти хворий', f: 'Твої права, коли ти хвора', x: 'Твої права під час хвороби' },
-  'be.c.illness.b': end("Ти хворієш? Одразу скажи роботодавцю, як написано в правилах внутрішнього розпорядку (arbeidsreglement). Часто потрібна лікарняна довідка (ziektebriefje) від твого лікаря. Вона має потрапити до роботодавця протягом 2 робочих днів, якщо правила не кажуть інакше. У довідці не написано, яка в тебе хвороба, і начальник не має права про це питати. Ти працюєш там щонайменше 1 місяць? Тоді перші 30 днів ти отримуєш свою зарплату або більшу її частину (gewaarborgd loon). Днів очікування без оплати немає. Після цього ziekenfonds (лікарняна каса) платить тобі допомогу: вчасно надішли його форму лікареві ziekenfonds. Роботодавець може надіслати контрольного лікаря (controlearts), щоб перевірити, що ти хворієш. Лікар з медицини праці (arbeidsarts) допомагає повернутися до роботи й каже начальникові лише, яку роботу ти можеш робити.", ukBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.illness.p': "Я хворію. Свою лікарняну довідку надішлю сьогодні.", // nieuw, nalezen
-  'be.c.illness.s': "Ти хворієш удома. Дзвонить начальник і питає: «Яка в тебе хвороба?» Що ти зробиш?", // nieuw, nalezen
-  'be.c.illness.o1': "Скажеш, що хворієш, і вчасно надішлеш довідку.", // nieuw, nalezen
-  'be.c.illness.o2': "Розкажеш усе, бо начальник має це знати.", // nieuw, nalezen
-  'be.c.illness.o3': "Покладеш слухавку й нічого не надсилатимеш, поки не одужаєш.", // nieuw, nalezen
-  'be.c.illness.w': "Ти не мусиш казати, яка в тебе хвороба. У довідці написано лише, скільки часу ти хворієш. Вона має потрапити до роботодавця протягом 2 робочих днів, якщо правила внутрішнього розпорядку не кажуть інакше.", // nieuw, nalezen
+  'be.c.illness.b': end("Ти хворієш? Одразу скажи роботодавцю, як написано в правилах внутрішнього розпорядку (arbeidsreglement). Часто потрібна лікарняна довідка (ziektebriefje) від твого лікаря. Вона має потрапити до роботодавця протягом 2 робочих днів, якщо правила не кажуть інакше. У довідці не написано, яка в тебе хвороба, і начальник не має права про це питати. Ти працюєш там щонайменше 1 місяць? Тоді перші 30 днів ти отримуєш свою зарплату або більшу її частину (gewaarborgd loon). Днів очікування без оплати немає. Після цього ziekenfonds (лікарняна каса) платить тобі допомогу: вчасно надішли його форму лікареві ziekenfonds. Роботодавець може надіслати контрольного лікаря (controlearts), щоб перевірити, що ти хворієш. Лікар з медицини праці (arbeidsarts) допомагає повернутися до роботи й каже начальникові лише, яку роботу ти можеш робити.", ukBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.p': "Я хворію. Свою лікарняну довідку надішлю сьогодні.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.s': "Ти хворієш удома. Дзвонить начальник і питає: «Яка в тебе хвороба?» Що ти зробиш?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o1': "Скажеш, що хворієш, і вчасно надішлеш довідку.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o2': "Розкажеш усе, бо начальник має це знати.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o3': "Покладеш слухавку й нічого не надсилатимеш, поки не одужаєш.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.w': "Ти не мусиш казати, яка в тебе хвороба. У довідці написано лише, скільки часу ти хворієш. Вона має потрапити до роботодавця протягом 2 робочих днів, якщо правила внутрішнього розпорядку не кажуть інакше.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids': "Твоя дитина захворіла",
-  'be.c.kids.b': end("Твоя дитина раптово захворіла? Одразу скажи роботодавцю. Можеш узяти відпустку з невідкладних причин (verlof om dwingende redenen): не більше ніж 10 днів на рік, зазвичай без оплати. Твоя галузь може дати більше. Дитині потрібен довший догляд? Тоді можеш попросити відпустку для догляду за дитиною (ouderschapsverlof): ти працюєш менше або зовсім не працюєш, з допомогою від RVA. Вагітна? Роботодавець не має права звільнити тебе через це. До й після пологів ти маєш відпустку (moederschapsrust) з грошима від ziekenfonds. У твоєї партнерки народжується дитина? Тоді ти маєш 20 днів відпустки у звʼязку з народженням (geboorteverlof).", ukBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.kids.b': end("Твоя дитина раптово захворіла? Одразу скажи роботодавцю. Можеш узяти відпустку з невідкладних причин (verlof om dwingende redenen): не більше ніж 10 днів на рік, зазвичай без оплати. Твоя галузь може дати більше. Дитині потрібен довший догляд? Тоді можеш попросити відпустку для догляду за дитиною (ouderschapsverlof): ти працюєш менше або зовсім не працюєш, з допомогою від RVA. Вагітна? Роботодавець не має права звільнити тебе через це. До й після пологів ти маєш відпустку (moederschapsrust) з грошима від ziekenfonds. У твоєї партнерки народжується дитина? Тоді ти маєш 20 днів відпустки у звʼязку з народженням (geboorteverlof).", ukBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.p': "Моя дитина захворіла. Можна мені сьогодні піти раніше?",
   'be.c.kids.s': "Із садка (kinderopvang) тобі дзвонять на роботу. У дитини температура, і її треба забрати додому. Що ти зробиш?",
-  'be.c.kids.o1': "Скажеш керівнику й попросиш відпустку з невідкладних причин.", // nieuw, nalezen
+  'be.c.kids.o1': "Скажеш керівнику й попросиш відпустку з невідкладних причин.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.o2': "Підеш мовчки, а завтра поясниш.",
   'be.c.kids.o3': "Залишишся на роботі, а дитина чекатиме до кінця твоєї зміни.",
-  'be.c.kids.w': "Хвора дитина — це надзвичайна ситуація вдома. Якщо спершу скажеш керівнику, він зможе спланувати роботу. Ця відпустка саме для таких моментів, але вона часто без оплати.", // nieuw, nalezen
+  'be.c.kids.w': "Хвора дитина — це надзвичайна ситуація вдома. Якщо спершу скажеш керівнику, він зможе спланувати роботу. Ця відпустка саме для таких моментів, але вона часто без оплати.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {
@@ -266,39 +266,39 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-  'be.w.calamiteitenverlof': "concediul din motive urgente (deseori neplătit)", // nieuw, nalezen
-  'be.w.bedrijfsarts': "medicul de medicina muncii (medicul de la locul tău de muncă)", // nieuw, nalezen
-  'be.w.wachtdag': "salariul garantat (angajatorul plătește primele zile de boală)", // nieuw, nalezen
-  'be.w.doorbetalen': "adeverința medicală (de la medic)", // nieuw, nalezen
-  'be.w.betermelden': "a reveni (la muncă, după boală)", // nieuw, nalezen
-  'be.s.illness.2': "Am o programare la medicul de medicina muncii.", // nieuw, nalezen
-  'be.c.illness.a': "Prefer să nu spun. Am o adeverință medicală.", // nieuw, nalezen
-  'be.s.kids.2': "Pot să iau concediu din motive urgente?", // nieuw, nalezen
-  'be.w.zorgverlof': "concediul de naștere (pentru celălalt părinte, când se naște un copil)", // nieuw, nalezen
-  'be.c.leave': "Concediu și concediu din motive urgente", // nieuw, nalezen
-  'be.c.leave.b': end("Zilele tale libere plătite depind de cât ai lucrat în anul dinainte. Un an întreg cu normă întreagă, 5 zile pe săptămână? Atunci ai 20 de zile libere. Sectorul tău poate da mai multe. Abia ai început? Întreabă ce poți primi în primul an. Datele le stabilești cu angajatorul: cere la timp și în scris. Unele firme se închid câteva săptămâni, de exemplu în concediul din construcții (bouwverlof). O urgență bruscă, de exemplu un accident sau o boală în familie? Atunci poți lua concediu din motive urgente (verlof om dwingende redenen): cel mult 10 zile pe an, de obicei neplătit. O nuntă sau o înmormântare în familie? Atunci ai câteva zile libere plătite (klein verlet). Spune-i imediat angajatorului.", roBase, 'advice'), // nieuw, nalezen
+  'be.w.calamiteitenverlof': "concediul din motive urgente (deseori neplătit)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bedrijfsarts': "medicul de medicina muncii (medicul de la locul tău de muncă)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wachtdag': "salariul garantat (angajatorul plătește primele zile de boală)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorbetalen': "adeverința medicală (de la medic)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.betermelden': "a reveni (la muncă, după boală)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.illness.2': "Am o programare la medicul de medicina muncii.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.a': "Prefer să nu spun. Am o adeverință medicală.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.kids.2': "Pot să iau concediu din motive urgente?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zorgverlof': "concediul de naștere (pentru celălalt părinte, când se naște un copil)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave': "Concediu și concediu din motive urgente", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.b': end("Zilele tale libere plătite depind de cât ai lucrat în anul dinainte. Un an întreg cu normă întreagă, 5 zile pe săptămână? Atunci ai 20 de zile libere. Sectorul tău poate da mai multe. Abia ai început? Întreabă ce poți primi în primul an. Datele le stabilești cu angajatorul: cere la timp și în scris. Unele firme se închid câteva săptămâni, de exemplu în concediul din construcții (bouwverlof). O urgență bruscă, de exemplu un accident sau o boală în familie? Atunci poți lua concediu din motive urgente (verlof om dwingende redenen): cel mult 10 zile pe an, de obicei neplătit. O nuntă sau o înmormântare în familie? Atunci ai câteva zile libere plătite (klein verlet). Spune-i imediat angajatorului.", roBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.leave.p': 'Aș vrea să cer concediu pentru iulie.',
   'be.c.leave.s': 'Vrei să-ți vizitezi familia din străinătate trei săptămâni vara. Ce faci?',
   'be.c.leave.o1': 'Îi ceri angajatorului concediu din timp, în scris.',
   'be.c.leave.o2': 'Pur și simplu pleci și îi spui șefului când te întorci.',
   'be.c.leave.o3': 'Îl rogi pe un coleg să-i spună șefului cu o zi înainte.',
-  'be.c.leave.w': "Datele zilelor libere le stabilești cu angajatorul. Dacă întrebi devreme, ai cele mai mari șanse la un da. Dacă pleci fără un da, poți avea probleme mari la muncă.", // nieuw, nalezen
+  'be.c.leave.w': "Datele zilelor libere le stabilești cu angajatorul. Dacă întrebi devreme, ai cele mai mari șanse la un da. Dacă pleci fără un da, poți avea probleme mari la muncă.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness': { m: 'Drepturile tale când ești bolnav', f: 'Drepturile tale când ești bolnavă', x: 'Drepturile tale în caz de boală' },
-  'be.c.illness.b': end("Bolnav sau bolnavă? Spune-i imediat angajatorului, cum scrie în regulamentul de muncă (arbeidsreglement). Deseori ai nevoie de o adeverință medicală (ziektebriefje) de la medicul tău. Ea trebuie să ajungă la angajator în 2 zile lucrătoare, dacă regulamentul nu spune altceva. Pe adeverință nu scrie ce boală ai, iar șeful nu are voie să întrebe. Lucrezi acolo de cel puțin 1 lună? Atunci în primele 30 de zile primești salariul, sau cea mai mare parte din el (gewaarborgd loon). Nu există zile de așteptare fără plată. După aceea, ziekenfonds (casa de asigurări de sănătate) îți plătește o indemnizație: trimite la timp formularul lui la medicul de la ziekenfonds. Angajatorul poate trimite un medic de control (controlearts) ca să verifice că nu poți lucra. Medicul de medicina muncii (arbeidsarts) te ajută să te întorci la muncă și îi spune șefului doar ce muncă poți face.", roBase, 'advice'), // nieuw, nalezen
-  'be.c.illness.p': { m: "Sunt bolnav. Îmi trimit azi adeverința medicală.", f: "Sunt bolnavă. Îmi trimit azi adeverința medicală.", x: "M-am îmbolnăvit. Îmi trimit azi adeverința medicală." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.illness.s': { m: "Ești bolnav acasă. Șeful sună și întreabă: „Ce boală ai?” Ce faci?", f: "Ești bolnavă acasă. Șeful sună și întreabă: „Ce boală ai?” Ce faci?", x: "Stai acasă din cauza bolii. Șeful sună și întreabă: „Ce boală ai?” Ce faci?" }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.illness.o1': { m: "Spui că ești bolnav și trimiți adeverința la timp.", f: "Spui că ești bolnavă și trimiți adeverința la timp.", x: "Spui că te-ai îmbolnăvit și trimiți adeverința la timp." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.illness.o2': "Spui tot, pentru că șeful trebuie să știe.", // nieuw, nalezen
-  'be.c.illness.o3': "Închizi și nu trimiți nimic până te faci bine.", // nieuw, nalezen
-  'be.c.illness.w': "Nu trebuie să spui ce boală ai. Pe adeverință scrie doar cât durează boala. Ea trebuie să ajungă la angajator în 2 zile lucrătoare, dacă regulamentul de muncă nu spune altceva.", // nieuw, nalezen
+  'be.c.illness.b': end("Bolnav sau bolnavă? Spune-i imediat angajatorului, cum scrie în regulamentul de muncă (arbeidsreglement). Deseori ai nevoie de o adeverință medicală (ziektebriefje) de la medicul tău. Ea trebuie să ajungă la angajator în 2 zile lucrătoare, dacă regulamentul nu spune altceva. Pe adeverință nu scrie ce boală ai, iar șeful nu are voie să întrebe. Lucrezi acolo de cel puțin 1 lună? Atunci în primele 30 de zile primești salariul, sau cea mai mare parte din el (gewaarborgd loon). Nu există zile de așteptare fără plată. După aceea, ziekenfonds (casa de asigurări de sănătate) îți plătește o indemnizație: trimite la timp formularul lui la medicul de la ziekenfonds. Angajatorul poate trimite un medic de control (controlearts) ca să verifice că nu poți lucra. Medicul de medicina muncii (arbeidsarts) te ajută să te întorci la muncă și îi spune șefului doar ce muncă poți face.", roBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.p': { m: "Sunt bolnav. Îmi trimit azi adeverința medicală.", f: "Sunt bolnavă. Îmi trimit azi adeverința medicală.", x: "M-am îmbolnăvit. Îmi trimit azi adeverința medicală." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.s': { m: "Ești bolnav acasă. Șeful sună și întreabă: „Ce boală ai?” Ce faci?", f: "Ești bolnavă acasă. Șeful sună și întreabă: „Ce boală ai?” Ce faci?", x: "Stai acasă din cauza bolii. Șeful sună și întreabă: „Ce boală ai?” Ce faci?" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o1': { m: "Spui că ești bolnav și trimiți adeverința la timp.", f: "Spui că ești bolnavă și trimiți adeverința la timp.", x: "Spui că te-ai îmbolnăvit și trimiți adeverința la timp." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o2': "Spui tot, pentru că șeful trebuie să știe.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o3': "Închizi și nu trimiți nimic până te faci bine.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.w': "Nu e nevoie să spui ce boală ai. Pe adeverință scrie doar cât durează boala. Ea trebuie să ajungă la angajator în 2 zile lucrătoare, dacă regulamentul de muncă nu spune altceva.", // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.kids': "Copilul tău e bolnav",
-  'be.c.kids.b': end("Copilul tău s-a îmbolnăvit brusc? Spune-i imediat angajatorului. Poți lua concediu din motive urgente (verlof om dwingende redenen): cel mult 10 zile pe an, de obicei neplătit. Sectorul tău poate da mai mult. Copilul are nevoie de îngrijire mai mult timp? Atunci poți cere concediu parental (ouderschapsverlof): lucrezi mai puțin sau deloc, cu o indemnizație de la RVA. Însărcinată? Angajatorul nu te poate concedia din acest motiv. Înainte și după naștere ai concediu (moederschapsrust), cu bani de la ziekenfonds. Partenera ta are un copil? Atunci ai 20 de zile de concediu de naștere (geboorteverlof).", roBase, 'advice'), // nieuw, nalezen
+  'be.c.kids.b': end("Copilul tău s-a îmbolnăvit brusc? Spune-i imediat angajatorului. Poți lua concediu din motive urgente (verlof om dwingende redenen): cel mult 10 zile pe an, de obicei neplătit. Sectorul tău poate da mai mult. Copilul are nevoie de îngrijire mai mult timp? Atunci poți cere concediu parental (ouderschapsverlof): lucrezi mai puțin sau deloc, cu o indemnizație de la RVA. Însărcinată? Angajatorul nu te poate concedia din acest motiv. Înainte și după naștere ai concediu (moederschapsrust), cu bani de la ziekenfonds. Partenera ta naște un copil? Atunci ai 20 de zile de concediu de naștere (geboorteverlof).", roBase, 'advice'), // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.kids.p': "Copilul meu e bolnav. Pot să plec mai devreme azi?",
   'be.c.kids.s': "Creșa (kinderopvang) te sună la muncă. Copilul tău are febră și trebuie să meargă acasă. Ce faci?",
-  'be.c.kids.o1': "Îi spui șefului și ceri concediu din motive urgente.", // nieuw, nalezen
+  'be.c.kids.o1': "Îi spui șefului și ceri concediu din motive urgente.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.o2': "Pleci fără un cuvânt și explici mâine.",
   'be.c.kids.o3': "Rămâi la muncă și îți lași copilul să aștepte până se termină tura.",
-  'be.c.kids.w': "Un copil bolnav e o urgență acasă. Dacă îi spui întâi șefului, el poate organiza munca. Acest concediu e pentru asemenea momente, dar deseori e neplătit.", // nieuw, nalezen
+  'be.c.kids.w': "Un copil bolnav e o urgență acasă. Dacă îi spui întâi șefului, el poate organiza munca. Acest concediu e pentru asemenea momente, dar deseori e neplătit.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const bg: Gloss = {
@@ -410,39 +410,39 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-  'be.w.calamiteitenverlof': "le congé pour raisons impérieuses (souvent sans salaire)", // nieuw, nalezen
-  'be.w.bedrijfsarts': "le médecin du travail (le médecin de ton travail)", // nieuw, nalezen
-  'be.w.wachtdag': "le salaire garanti (ton employeur paie les premiers jours de maladie)", // nieuw, nalezen
-  'be.w.doorbetalen': "le certificat médical (du médecin)", // nieuw, nalezen
-  'be.w.betermelden': "revenir (au travail, après une maladie)", // nieuw, nalezen
-  'be.s.illness.2': "J’ai rendez-vous chez le médecin du travail.", // nieuw, nalezen
-  'be.c.illness.a': "Je préfère ne pas le dire. J’ai un certificat médical.", // nieuw, nalezen
-  'be.s.kids.2': "Est-ce que je peux prendre un congé pour raisons impérieuses ?", // nieuw, nalezen
-  'be.w.zorgverlof': "le congé de naissance (pour l’autre parent, quand un bébé naît)", // nieuw, nalezen
-  'be.c.leave': "Vacances et congé pour raisons impérieuses", // nieuw, nalezen
-  'be.c.leave.b': end("Tes jours de congé payés dépendent de ce que tu as travaillé l’année d’avant. Une année complète à temps plein, 5 jours par semaine ? Alors tu as 20 jours de congé. Ton secteur peut en donner plus. Nouveau ou nouvelle au travail ? Demande ce que tu peux avoir pendant ta première année. Tu fixes les dates avec ton employeur : demande à temps, et par écrit. Certaines entreprises ferment quelques semaines, comme pendant les congés du bâtiment (bouwverlof). Une urgence soudaine, comme un accident ou une maladie dans ta famille ? Alors tu peux prendre un congé pour raisons impérieuses (verlof om dwingende redenen) : au maximum 10 jours par an, en général sans salaire. Un mariage ou un enterrement dans ta famille ? Alors tu as quelques jours de congé payés (klein verlet : petit chômage). Préviens tout de suite ton employeur.", frBase, 'advice'), // nieuw, nalezen
+  'be.w.calamiteitenverlof': "le congé pour raisons impérieuses (souvent sans salaire)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bedrijfsarts': "le médecin du travail (le médecin de ton travail)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wachtdag': "le salaire garanti (ton employeur paie les premiers jours de maladie)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorbetalen': "le certificat médical (du médecin)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.betermelden': "revenir (au travail, après une maladie)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.illness.2': "J’ai rendez-vous chez le médecin du travail.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.a': "Je préfère ne pas le dire. J’ai un certificat médical.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.kids.2': "Est-ce que je peux prendre un congé pour raisons impérieuses ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zorgverlof': "le congé de naissance (pour l’autre parent, quand un bébé naît)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave': "Vacances et congé pour raisons impérieuses", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.b': end("Tes jours de congé payés dépendent de ce que tu as travaillé l’année d’avant. Une année complète à temps plein, 5 jours par semaine ? Alors tu as 20 jours de congé. Ton secteur peut en donner plus. Nouveau ou nouvelle au travail ? Demande ce que tu peux avoir pendant ta première année. Tu fixes les dates avec ton employeur : demande à temps, et par écrit. Certaines entreprises ferment quelques semaines, comme pendant les congés du bâtiment (bouwverlof). Une urgence soudaine, comme un accident ou une maladie dans ta famille ? Alors tu peux prendre un congé pour raisons impérieuses (verlof om dwingende redenen) : au maximum 10 jours par an, en général sans salaire. Un mariage ou un enterrement dans ta famille ? Alors tu as quelques jours de congé payés (klein verlet : petit chômage). Préviens tout de suite ton employeur.", frBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.leave.p': 'Je voudrais demander un congé pour juillet.',
   'be.c.leave.s': 'Tu veux rendre visite à ta famille à l’étranger pendant trois semaines cet été. Que fais-tu ?',
   'be.c.leave.o1': 'Demande ton congé tôt à ton employeur, par écrit.',
   'be.c.leave.o2': 'Pars, et préviens ton patron à ton retour.',
   'be.c.leave.o3': 'Demande à un collègue de prévenir le patron la veille.',
-  'be.c.leave.w': "Tu fixes les dates de tes congés avec ton employeur. Demander tôt donne le plus de chances d’avoir un oui. Partir sans un oui peut te causer de gros problèmes au travail.", // nieuw, nalezen
+  'be.c.leave.w': "Tu fixes les dates de tes congés avec ton employeur. Demander tôt donne le plus de chances d’avoir un oui. Partir sans un oui peut te causer de gros problèmes au travail.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness': 'Tes droits quand tu es malade',
-  'be.c.illness.b': end("Malade ? Préviens tout de suite ton employeur, comme le dit ton règlement de travail (arbeidsreglement). Souvent, il te faut un certificat médical (ziektebriefje) de ton médecin. Il doit arriver chez ton employeur dans les 2 jours ouvrables, sauf si ton règlement de travail dit autre chose. Le certificat ne dit pas quelle maladie tu as, et ton chef ne peut pas le demander. Tu travailles là depuis au moins 1 mois ? Alors, les 30 premiers jours, tu reçois ton salaire, ou la plus grande partie (gewaarborgd loon : salaire garanti). Il n’y a pas de jours de carence sans salaire. Après, ta mutuelle (ziekenfonds) te paie une indemnité : envoie son formulaire à temps au médecin de la mutuelle. Ton employeur peut envoyer un médecin contrôleur (controlearts) pour vérifier que tu es malade. Le médecin du travail (arbeidsarts) t’aide à reprendre le travail, et dit seulement à ton chef quel travail tu peux faire.", frBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.illness.p': "Je suis malade. J’envoie mon certificat médical aujourd’hui.", // nieuw, nalezen
+  'be.c.illness.b': end("Malade ? Préviens tout de suite ton employeur, comme le dit ton règlement de travail (arbeidsreglement). Souvent, il te faut un certificat médical (ziektebriefje) de ton médecin. Il doit arriver chez ton employeur dans les 2 jours ouvrables, sauf si ton règlement de travail dit autre chose. Le certificat ne dit pas quelle maladie tu as, et ton patron ne peut pas le demander. Tu travailles là depuis au moins 1 mois ? Alors, les 30 premiers jours, tu reçois ton salaire, ou la plus grande partie (gewaarborgd loon : salaire garanti). Il n’y a pas de jours de carence sans salaire. Après, ta mutuelle (ziekenfonds) te paie une indemnité : envoie son formulaire à temps au médecin de la mutuelle. Ton employeur peut envoyer un médecin contrôleur (controlearts) pour vérifier que tu es malade. Le médecin du travail (arbeidsarts) t’aide à reprendre le travail, et dit seulement à ton patron quel travail tu peux faire.", frBase, 'advice'), // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.illness.p': "Je suis malade. J’envoie mon certificat médical aujourd’hui.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness.s': "Tu es malade à la maison. Ton chef appelle et demande : “Tu as quelle maladie ?” Que fais-tu ?", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.illness.o1': "Dis que tu es malade, et envoie ton certificat à temps.", // nieuw, nalezen
-  'be.c.illness.o2': "Raconte tout, parce que ton chef doit le savoir.", // nieuw, nalezen
-  'be.c.illness.o3': "Raccroche, et n’envoie rien avant d’aller mieux.", // nieuw, nalezen
-  'be.c.illness.w': "Tu n’as pas à dire quelle maladie tu as. Ton certificat dit seulement combien de temps tu es malade. Il doit arriver chez ton employeur dans les 2 jours ouvrables, sauf si ton règlement de travail dit autre chose.", // nieuw, nalezen
+  'be.c.illness.o1': "Dis que tu es malade, et envoie ton certificat à temps.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o2': "Raconte tout, parce que ton patron doit le savoir.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.illness.o3': "Raccroche, et n’envoie rien avant d’aller mieux.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.w': "Tu n’as pas à dire quelle maladie tu as. Ton certificat dit seulement combien de temps tu es malade. Il doit arriver chez ton employeur dans les 2 jours ouvrables, sauf si ton règlement de travail dit autre chose.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids': "Ton enfant est malade",
-  'be.c.kids.b': end("Ton enfant est malade tout à coup ? Préviens tout de suite ton employeur. Tu peux prendre un congé pour raisons impérieuses (verlof om dwingende redenen) : au maximum 10 jours par an, en général sans salaire. Ton secteur peut donner plus. Ton enfant a besoin de soins plus longtemps ? Alors tu peux demander un congé parental (ouderschapsverlof) : tu travailles moins ou plus du tout, avec une allocation de la RVA (ONEM). Enceinte ? Ton employeur ne peut pas te licencier pour cette raison. Avant et après la naissance, tu as un congé (moederschapsrust : repos de maternité), avec de l’argent de ta mutuelle (ziekenfonds). Ta ou ton partenaire a un bébé ? Alors tu as 20 jours de congé de naissance (geboorteverlof).", frBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.kids.b': end("Ton enfant est malade tout à coup ? Préviens tout de suite ton employeur. Tu peux prendre un congé pour raisons impérieuses (verlof om dwingende redenen) : au maximum 10 jours par an, en général sans salaire. Ton secteur peut donner plus. Ton enfant a besoin de soins plus longtemps ? Alors tu peux demander un congé parental (ouderschapsverlof) : tu travailles moins ou plus du tout, avec une allocation de la RVA (ONEM). Enceinte ? Ton employeur ne peut pas te licencier pour cette raison. Avant et après la naissance, tu as un congé (moederschapsrust : repos de maternité), avec de l’argent de ta mutuelle (ziekenfonds). Ta ou ton partenaire a un bébé ? Alors tu as 20 jours de congé de naissance (geboorteverlof).", frBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.p': "Mon enfant est malade. Je peux partir plus tôt aujourd’hui ?",
   'be.c.kids.s': "La crèche (kinderopvang) t’appelle au travail. Ton enfant a de la fièvre et doit rentrer à la maison. Que fais-tu ?",
-  'be.c.kids.o1': "Préviens ton responsable, et demande un congé pour raisons impérieuses.", // nieuw, nalezen
+  'be.c.kids.o1': "Préviens ton responsable, et demande un congé pour raisons impérieuses.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.o2': "Pars sans rien dire, et explique-le demain.",
   'be.c.kids.o3': "Reste au travail, et laisse ton enfant attendre la fin de ton service.",
-  'be.c.kids.w': "Un enfant malade, c’est une urgence à la maison. Si tu préviens d’abord ton responsable, il peut organiser le travail. Ce congé est fait pour ces moments-là, mais il est souvent sans salaire.", // nieuw, nalezen
+  'be.c.kids.w': "Un enfant malade, c’est une urgence à la maison. Si tu préviens d’abord ton responsable, il peut organiser le travail. Ce congé est fait pour ces moments-là, mais il est souvent sans salaire.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {

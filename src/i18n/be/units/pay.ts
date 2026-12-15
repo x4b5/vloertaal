@@ -7,28 +7,28 @@ import type { Gloss } from '../types';
 // Every line: // nieuw, nalezen
 
 export const ar: Gloss = {
-    'be.w.loonstrook': "قسيمة الراتب (loonbrief)", // nieuw, nalezen
-    'be.s.payslip.2': "قسيمة راتبي ليست صحيحة.", // nieuw, nalezen
-    'be.c.payslip.q': "هل استلمت قسيمة راتبك؟", // nieuw, nalezen
-    'be.w.toeslag': "العلاوة، الأجر الإضافي (مثلاً للعمل الليلي)", // nieuw, nalezen
-    'be.w.minimumloon': "سلّم الأجور الأدنى (لقطاعك)", // nieuw, nalezen
-    'be.s.extra.1': "هل أحصل على علاوة للعمل الليلي؟", // nieuw, nalezen
-    'be.c.payslip': "فحص قسيمة الراتب (loonbrief)", // nieuw, nalezen
-    'be.c.payslip.b': { m: 'Brutoloon (الأجر الإجمالي) هو الأجر قبل أي خصم. Nettoloon (الأجر الصافي) هو ما يصل إلى الحساب البنكي. بينهما يُخصم شيئان: RSZ (الضمان الاجتماعي، 13.07% من الأجر الإجمالي) وbedrijfsvoorheffing (دفعة مسبقة من الضريبة). على صاحب العمل أن يعطي قسيمة راتب (loonbrief). عليها غالباً رقم الـparitair comité: اتفاقات القطاع، ومنها الأجر الأدنى. هل توجد قسائم وجبات (maaltijdcheques)؟ جزء صغير منها يُدفع من الأجر. المطلوب فحص الساعات والأجر في كل loonbrief، وتسجيل ساعات العمل. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'Brutoloon (الأجر الإجمالي) هو الأجر قبل أي خصم. Nettoloon (الأجر الصافي) هو ما يصل إلى الحساب البنكي. بينهما يُخصم شيئان: RSZ (الضمان الاجتماعي، 13.07% من الأجر الإجمالي) وbedrijfsvoorheffing (دفعة مسبقة من الضريبة). على صاحب العمل أن يعطي قسيمة راتب (loonbrief). عليها غالباً رقم الـparitair comité: اتفاقات القطاع، ومنها الأجر الأدنى. هل توجد قسائم وجبات (maaltijdcheques)؟ جزء صغير منها يُدفع من الأجر. المطلوب فحص الساعات والأجر في كل loonbrief، وتسجيل ساعات العمل. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'Brutoloon (الأجر الإجمالي) هو الأجر قبل أي خصم. Nettoloon (الأجر الصافي) هو ما يصل إلى الحساب البنكي. بينهما يُخصم شيئان: RSZ (الضمان الاجتماعي، 13.07% من الأجر الإجمالي) وbedrijfsvoorheffing (دفعة مسبقة من الضريبة). على صاحب العمل أن يعطي قسيمة راتب (loonbrief). عليها غالباً رقم الـparitair comité: اتفاقات القطاع، ومنها الأجر الأدنى. هل توجد قسائم وجبات (maaltijdcheques)؟ جزء صغير منها يُدفع من الأجر. المطلوب فحص الساعات والأجر في كل loonbrief، وتسجيل ساعات العمل. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.payslip.p': "عملت ساعات أكثر. هل يمكنك أن تتحقّق من ذلك؟", // nieuw, nalezen
-    'be.c.payslip.s': "قسيمة الراتب (loonbrief) فيها ساعات أقل من ساعات العمل. ما التصرف الصحيح؟", // nieuw, nalezen
-    'be.c.payslip.o1': "عرض الملاحظات على صاحب العمل وطلب التحقق.", // nieuw, nalezen
-    'be.c.payslip.o2': "السكوت، لتجنّب المشاكل.", // nieuw, nalezen
-    'be.c.payslip.o3': "انتظار شهر: ستكون صحيحة في القسيمة القادمة.", // nieuw, nalezen
-    'be.c.payslip.w': "الأخطاء في قسيمة الراتب تحدث. السؤال عنها أمر عادي وهو حق. الملاحظات عن التواريخ والساعات تساعد كثيراً. ما زالت غير صحيحة؟ النقابة تستطيع المساعدة.", // nieuw, nalezen
-    'be.c.extra': "أجر العطلة وعلاوة نهاية السنة", // nieuw, nalezen
-    'be.c.extra.b': { m: 'هناك أجر عطلة (vakantiegeld). يتوقف على العمل في السنة السابقة. موظف (bediende، غالباً عمل مكتبي أو في متجر)؟ صاحب العمل يدفعه: الأجر العادي أثناء العطلة، ومرة في السنة مال إضافي (dubbel vakantiegeld). عامل (arbeider، غالباً عمل يدوي)؟ صندوق العطل (vakantiekas أو RJV) يدفعه، ابتداءً من مايو. قطاعات كثيرة تعطي أيضاً علاوة نهاية السنة (eindejaarspremie). لا يجوز أبداً أن يكون الأجر أقل من الحد الأدنى للـparitair comité (barema). الساعات الإضافية تعطي 50% إضافية على الأقل، وغالباً وقت راحة لاحقاً. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'هناك أجر عطلة (vakantiegeld). يتوقف على العمل في السنة السابقة. موظفة (bediende، غالباً عمل مكتبي أو في متجر)؟ صاحب العمل يدفعه: الأجر العادي أثناء العطلة، ومرة في السنة مال إضافي (dubbel vakantiegeld). عاملة (arbeider، غالباً عمل يدوي)؟ صندوق العطل (vakantiekas أو RJV) يدفعه، ابتداءً من مايو. قطاعات كثيرة تعطي أيضاً علاوة نهاية السنة (eindejaarspremie). لا يجوز أبداً أن يكون الأجر أقل من الحد الأدنى للـparitair comité (barema). الساعات الإضافية تعطي 50% إضافية على الأقل، وغالباً وقت راحة لاحقاً. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'هناك أجر عطلة (vakantiegeld). يتوقف على العمل في السنة السابقة. العمل بصفة bediende (غالباً عمل مكتبي أو في متجر)؟ صاحب العمل يدفعه: الأجر العادي أثناء العطلة، ومرة في السنة مال إضافي (dubbel vakantiegeld). العمل بصفة arbeider (غالباً عمل يدوي)؟ صندوق العطل (vakantiekas أو RJV) يدفعه، ابتداءً من مايو. قطاعات كثيرة تعطي أيضاً علاوة نهاية السنة (eindejaarspremie). لا يجوز أبداً أن يكون الأجر أقل من الحد الأدنى للـparitair comité (barema). الساعات الإضافية تعطي 50% إضافية على الأقل، وغالباً وقت راحة لاحقاً. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.extra.p': "متى أحصل على أجر العطلة؟", // nieuw, nalezen
-    'be.c.extra.s': "العمل في مصنع بصفة arbeider. زميل يقول: «في مايو يأتي مال إضافي، لكن ليس من المدير». ما هو؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.extra.o1': "أجر العطلة، من صندوق العطل (vakantiekas).", // nieuw, nalezen
-    'be.c.extra.o2': "هدية من النقابة، لأعضائها.", // nieuw, nalezen
-    'be.c.extra.o3': "شهر ثالث عشر من المدير، للجميع.", // nieuw, nalezen
-    'be.c.extra.w': "للـarbeider، صندوق العطل يدفع أجر العطلة، لا المدير. هو حق، لا هدية: يتراكم مع العمل. علاوة نهاية السنة تتوقف على القطاع.", // nieuw, nalezen
+    'be.w.loonstrook': "قسيمة الراتب (loonbrief)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.payslip.2': "قسيمة راتبي ليست صحيحة.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.q': "هل استلمت قسيمة راتبك؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.toeslag': "العلاوة، الأجر الإضافي (مثلاً للعمل الليلي)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.minimumloon': "سلّم الأجور الأدنى (لقطاعك)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.extra.1': "هل أحصل على علاوة للعمل الليلي؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip': "فحص قسيمة الراتب (loonbrief)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.b': { m: 'Brutoloon (الأجر الإجمالي) هو الأجر قبل أي خصم. Nettoloon (الأجر الصافي) هو ما يصل إلى الحساب البنكي. بينهما يُخصم شيئان: RSZ (الضمان الاجتماعي، 13.07% من الأجر الإجمالي) وbedrijfsvoorheffing (دفعة مسبقة من الضريبة). على صاحب العمل أن يعطي قسيمة راتب (loonbrief). عليها غالباً رقم الـparitair comité: اتفاقات القطاع، ومنها الأجر الأدنى. هل توجد قسائم وجبات (maaltijdcheques)؟ جزء صغير منها يُدفع من الأجر. المطلوب فحص الساعات والأجر في كل loonbrief، وتسجيل ساعات العمل. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'Brutoloon (الأجر الإجمالي) هو الأجر قبل أي خصم. Nettoloon (الأجر الصافي) هو ما يصل إلى الحساب البنكي. بينهما يُخصم شيئان: RSZ (الضمان الاجتماعي، 13.07% من الأجر الإجمالي) وbedrijfsvoorheffing (دفعة مسبقة من الضريبة). على صاحب العمل أن يعطي قسيمة راتب (loonbrief). عليها غالباً رقم الـparitair comité: اتفاقات القطاع، ومنها الأجر الأدنى. هل توجد قسائم وجبات (maaltijdcheques)؟ جزء صغير منها يُدفع من الأجر. المطلوب فحص الساعات والأجر في كل loonbrief، وتسجيل ساعات العمل. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'Brutoloon (الأجر الإجمالي) هو الأجر قبل أي خصم. Nettoloon (الأجر الصافي) هو ما يصل إلى الحساب البنكي. بينهما يُخصم شيئان: RSZ (الضمان الاجتماعي، 13.07% من الأجر الإجمالي) وbedrijfsvoorheffing (دفعة مسبقة من الضريبة). على صاحب العمل أن يعطي قسيمة راتب (loonbrief). عليها غالباً رقم الـparitair comité: اتفاقات القطاع، ومنها الأجر الأدنى. هل توجد قسائم وجبات (maaltijdcheques)؟ جزء صغير منها يُدفع من الأجر. المطلوب فحص الساعات والأجر في كل loonbrief، وتسجيل ساعات العمل. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.p': "عملت ساعات أكثر. هل يمكنك أن تتحقّق من ذلك؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.s': "قسيمة الراتب (loonbrief) فيها ساعات أقل من ساعات العمل. ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o1': "عرض الملاحظات على صاحب العمل وطلب التحقق.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o2': "السكوت، لتجنّب المشاكل.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o3': "انتظار شهر: ستكون صحيحة في القسيمة القادمة.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.w': "الأخطاء في قسيمة الراتب تحدث. السؤال عنها أمر عادي وهو حق. الملاحظات عن التواريخ والساعات تساعد كثيراً. ما زالت غير صحيحة؟ النقابة تستطيع المساعدة.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra': "أجر العطلة وعلاوة نهاية السنة", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.b': { m: 'هناك أجر عطلة (vakantiegeld). يتوقف على العمل في السنة السابقة. موظف (bediende، غالباً عمل مكتبي أو في متجر)؟ صاحب العمل يدفعه: الأجر العادي أثناء العطلة، ومرة في السنة مال إضافي (dubbel vakantiegeld). عامل (arbeider، غالباً عمل يدوي)؟ صندوق العطل (vakantiekas أو RJV) يدفعه، ابتداءً من مايو. قطاعات كثيرة تعطي أيضاً علاوة نهاية السنة (eindejaarspremie). لا يجوز أبداً أن يكون الأجر أقل من الحد الأدنى للـparitair comité (barema). الساعات الإضافية تعطي 50% إضافية على الأقل، وغالباً وقت راحة لاحقاً. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'هناك أجر عطلة (vakantiegeld). يتوقف على العمل في السنة السابقة. موظفة (bediende، غالباً عمل مكتبي أو في متجر)؟ صاحب العمل يدفعه: الأجر العادي أثناء العطلة، ومرة في السنة مال إضافي (dubbel vakantiegeld). عاملة (arbeider، غالباً عمل يدوي)؟ صندوق العطل (vakantiekas أو RJV) يدفعه، ابتداءً من مايو. قطاعات كثيرة تعطي أيضاً علاوة نهاية السنة (eindejaarspremie). لا يجوز أبداً أن يكون الأجر أقل من الحد الأدنى للـparitair comité (barema). الساعات الإضافية تعطي 50% إضافية على الأقل، وغالباً وقت راحة لاحقاً. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'هناك أجر عطلة (vakantiegeld). يتوقف على العمل في السنة السابقة. العمل بصفة bediende (غالباً عمل مكتبي أو في متجر)؟ صاحب العمل يدفعه: الأجر العادي أثناء العطلة، ومرة في السنة مال إضافي (dubbel vakantiegeld). العمل بصفة arbeider (غالباً عمل يدوي)؟ صندوق العطل (vakantiekas أو RJV) يدفعه، ابتداءً من مايو. قطاعات كثيرة تعطي أيضاً علاوة نهاية السنة (eindejaarspremie). لا يجوز أبداً أن يكون الأجر أقل من الحد الأدنى للـparitair comité (barema). الساعات الإضافية تعطي 50% إضافية على الأقل، وغالباً وقت راحة لاحقاً. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.p': "متى أحصل على أجر العطلة؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.s': "العمل في مصنع بصفة arbeider. زميل يقول: «في مايو يأتي مال إضافي، لكن ليس من المدير». ما هو؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o1': "أجر العطلة، من صندوق العطل (vakantiekas).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o2': "هدية من النقابة، لأعضائها.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o3': "شهر ثالث عشر من المدير، للجميع.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.w': "للـarbeider، صندوق العطل يدفع أجر العطلة، لا المدير. هو حق، لا هدية: يتراكم مع العمل. علاوة نهاية السنة تتوقف على القطاع.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ti: Gloss = {
@@ -107,28 +107,28 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-    'be.w.loonstrook': "розрахунковий лист (loonbrief)", // nieuw, nalezen
-    'be.s.payslip.2': "Мій розрахунковий лист неправильний.", // nieuw, nalezen
-    'be.c.payslip.q': "Тобі вже дали розрахунковий лист?", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.w.toeslag': "премія, доплата (наприклад, за нічну роботу)", // nieuw, nalezen
-    'be.w.minimumloon': "шкала мінімальної оплати (твоєї галузі)", // nieuw, nalezen
+    'be.w.loonstrook': "розрахунковий лист (loonbrief)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.payslip.2': "Мій розрахунковий лист неправильний.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.q': "Тобі вже дали розрахунковий лист?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.toeslag': "премія, доплата (наприклад, за нічну роботу)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.minimumloon': "шкала мінімальної оплати (твоєї галузі)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.extra.1': "Чи отримую я премію за нічну роботу?", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.payslip': "Перевіряй свій loonbrief", // nieuw, nalezen
-    'be.c.payslip.b': "Brutoloon — це твоя зарплата до будь-яких відрахувань. Nettoloon — це те, що приходить на твій банківський рахунок. Між ними відраховують дві речі: RSZ (соціальне страхування, 13,07% від зарплати брутто) і bedrijfsvoorheffing (аванс податку). Роботодавець мусить давати тобі розрахунковий лист (loonbrief). Там часто є номер твого paritair comité: домовленості твоєї галузі, також про мінімальну оплату. Отримуєш талони на харчування (maaltijdcheques)? Невелику частину ти оплачуєш із власної кишені. Перевіряй години й оплату в кожному loonbrief і записуй свої робочі години. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.payslip.p': "У мене було більше робочих годин. Можете перевірити?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.payslip.s': "У твоєму loonbrief менше годин, ніж у тебе було насправді. Що ти зробиш?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.payslip.o1': "Покажеш свої записи й попросиш роботодавця перевірити.", // nieuw, nalezen
-    'be.c.payslip.o2': "Нічого не скажеш, бо не хочеш проблем.", // nieuw, nalezen
-    'be.c.payslip.o3': "Почекаєш місяць: у наступному loonbrief усе буде правильно.", // nieuw, nalezen
-    'be.c.payslip.w': "Помилки в розрахунковому листі бувають. Питати про це нормально, це твоє право. Твої записи дат і годин дуже допомагають. Досі неправильно? Профспілка може допомогти.", // nieuw, nalezen
-    'be.c.extra': "Відпускні й премія наприкінці року", // nieuw, nalezen
-    'be.c.extra.b': "Ти отримуєш відпускні (vakantiegeld). Вони залежать від роботи в попередньому році. Ти bediende (часто робота в офісі чи магазині)? Тоді платить роботодавець: звичайна зарплата під час відпустки, а раз на рік ще додаткові гроші (dubbel vakantiegeld). Ти arbeider (часто робота руками)? Тоді платить відпускна каса (vakantiekas або RJV), з травня. Багато галузей також дають премію наприкінці року (eindejaarspremie). Твоя зарплата ніколи не може бути нижчою за мінімум твого paritair comité (barema). Понаднормова робота дає щонайменше 50% доплати, а часто й відгули пізніше. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.extra.p': "Коли я отримаю відпускні?", // nieuw, nalezen
+    'be.c.payslip': "Перевіряй свій loonbrief", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.b': "Brutoloon — це твоя зарплата до будь-яких відрахувань. Nettoloon — це те, що приходить на твій банківський рахунок. Між ними відраховують дві речі: RSZ (соціальне страхування, 13,07% від зарплати брутто) і bedrijfsvoorheffing (аванс податку). Роботодавець мусить давати тобі розрахунковий лист (loonbrief). Там часто є номер твого paritair comité: домовленості твоєї галузі, також про мінімальну оплату. Отримуєш талони на харчування (maaltijdcheques)? Невелику частину ти оплачуєш із власної кишені. Перевіряй години й оплату в кожному loonbrief і записуй свої робочі години. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.p': "У мене було більше робочих годин. Можете перевірити?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.s': "У твоєму loonbrief менше годин, ніж у тебе було насправді. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o1': "Покажеш свої записи й попросиш роботодавця перевірити.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o2': "Нічого не скажеш, бо не хочеш проблем.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o3': "Почекаєш місяць: у наступному loonbrief усе буде правильно.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.w': "Помилки в розрахунковому листі бувають. Питати про це нормально, це твоє право. Твої записи дат і годин дуже допомагають. Досі неправильно? Профспілка може допомогти.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra': "Відпускні й премія наприкінці року", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.b': "Ти отримуєш відпускні (vakantiegeld). Вони залежать від роботи в попередньому році. Ти bediende (часто робота в офісі чи магазині)? Тоді платить роботодавець: звичайна зарплата під час відпустки, а раз на рік ще додаткові гроші (dubbel vakantiegeld). Ти arbeider (часто робота руками)? Тоді платить відпускна каса (vakantiekas або RJV), з травня. Багато галузей також дають премію наприкінці року (eindejaarspremie). Твоя зарплата ніколи не може бути нижчою за мінімум твого paritair comité (barema). Понаднормова робота дає щонайменше 50% доплати, а часто й відгули пізніше. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.p': "Коли я отримаю відпускні?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.extra.s': "Ти arbeider на фабриці. Колега каже: «У травні ти отримаєш додаткові гроші, але не від шефа.» Що це?", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.extra.o1': "Відпускні, від відпускної каси (vakantiekas).", // nieuw, nalezen
-    'be.c.extra.o2': "Подарунок від профспілки, для її членів.", // nieuw, nalezen
-    'be.c.extra.o3': "13-та зарплата від шефа, для всіх.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.extra.w': "Для arbeider відпускні платить відпускна каса, а не шеф. Це твоє право, не подарунок: ти накопичуєш їх своєю роботою. Премія наприкінці року залежить від твоєї галузі.", // nieuw, nalezen
+    'be.c.extra.o1': "Відпускні, від відпускної каси (vakantiekas).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o2': "Подарунок від профспілки, для її членів.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o3': "13-та зарплата від шефа, для всіх.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.w': "Для arbeider відпускні платить відпускна каса, а не шеф. Це твоє право, не подарунок: ти накопичуєш їх своєю роботою. Премія наприкінці року залежить від твоєї галузі.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {
@@ -182,28 +182,28 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-    'be.w.loonstrook': "fluturașul de salariu (loonbrief)", // nieuw, nalezen
-    'be.s.payslip.2': "Fluturașul meu de salariu nu e corect.", // nieuw, nalezen
-    'be.c.payslip.q': "Ți-ai primit fluturașul de salariu?", // nieuw, nalezen
-    'be.w.toeslag': "prima, plata în plus (de exemplu pentru munca de noapte)", // nieuw, nalezen
-    'be.w.minimumloon': "grila de salarii minime (a sectorului tău)", // nieuw, nalezen
-    'be.s.extra.1': "Primesc o primă pentru munca de noapte?", // nieuw, nalezen
-    'be.c.payslip': "Verifică-ți loonbrief-ul", // nieuw, nalezen
+    'be.w.loonstrook': "fluturașul de salariu (loonbrief)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.payslip.2': "Fluturașul meu de salariu nu e corect.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.q': "Ți-ai primit fluturașul de salariu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.toeslag': "prima, plata în plus (de exemplu pentru munca de noapte)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.minimumloon': "grila de salarii minime (a sectorului tău)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.extra.1': "Primesc o primă pentru munca de noapte?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip': "Verifică-ți loonbrief-ul", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.payslip.b': "Brutoloon e salariul tău înainte de orice reținere. Nettoloon e ce primești în contul bancar. Între ele se rețin două lucruri: RSZ (asigurările sociale, 13,07% din salariul brut) și bedrijfsvoorheffing (un avans din impozit). Angajatorul trebuie să-ți dea un fluturaș de salariu (loonbrief). Pe el vezi des numărul paritair comité-ului tău: înțelegerile sectorului tău, și despre salariul minim. Primești tichete de masă (maaltijdcheques)? O mică parte o plătești tu. Verifică orele și plata pe fiecare loonbrief și notează-ți orele lucrate. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.payslip.p': "Am lucrat mai multe ore. Puteți verifica?", // nieuw, nalezen
-    'be.c.payslip.s': "Pe loonbrief-ul tău sunt mai puține ore decât ai lucrat. Ce faci?", // nieuw, nalezen
-    'be.c.payslip.o1': "Îți arăți notițele și îi ceri angajatorului să verifice.", // nieuw, nalezen
-    'be.c.payslip.o2': "Nu spui nimic, pentru că nu vrei probleme.", // nieuw, nalezen
-    'be.c.payslip.o3': "Aștepți o lună: pe următorul loonbrief va fi corect.", // nieuw, nalezen
-    'be.c.payslip.w': "Greșelile pe fluturașul de salariu se întâmplă. Să întrebi e normal și e dreptul tău. Notițele cu date și ore ajută mult. Tot nu e corect? Sindicatul te poate ajuta.", // nieuw, nalezen
-    'be.c.extra': "Banii de concediu și prima de sfârșit de an", // nieuw, nalezen
-    'be.c.extra.b': "Primești bani de concediu (vakantiegeld). Ei depind de munca din anul dinainte. Ești bediende (des muncă de birou sau în magazin)? Atunci plătește angajatorul: salariul obișnuit în concediu, și o dată pe an bani în plus (dubbel vakantiegeld). Ești arbeider (des muncă fizică)? Atunci plătește o casă de concedii (vakantiekas sau RJV), din mai. Multe sectoare dau și o primă de sfârșit de an (eindejaarspremie). Salariul tău nu poate fi niciodată mai mic decât minimul paritair comité-ului tău (barema). Orele suplimentare aduc cel puțin 50% în plus, și des timp liber mai târziu. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen
-    'be.c.extra.p': "Când primesc banii de concediu?", // nieuw, nalezen
-    'be.c.extra.s': "Lucrezi ca arbeider într-o fabrică. Un coleg spune: „În mai primești bani în plus, dar nu de la șef.” Ce sunt?", // nieuw, nalezen
-    'be.c.extra.o1': "Banii de concediu, de la casa de concedii (vakantiekas).", // nieuw, nalezen
-    'be.c.extra.o2': "Un cadou de la sindicat, pentru membrii lui.", // nieuw, nalezen
-    'be.c.extra.o3': "Al 13-lea salariu de la șef, pentru toți.", // nieuw, nalezen
-    'be.c.extra.w': "Pentru un arbeider, casa de concedii plătește banii de concediu, nu șeful. E dreptul tău, nu un cadou: îi strângi prin munca ta. Prima de sfârșit de an depinde de sectorul tău.", // nieuw, nalezen
+    'be.c.payslip.p': "Am lucrat mai multe ore. Puteți verifica?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.s': "Pe loonbrief-ul tău sunt mai puține ore decât ai lucrat. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o1': "Îți arăți notițele și îi ceri angajatorului să verifice.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o2': "Nu spui nimic, pentru că nu vrei probleme.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o3': "Aștepți o lună: pe următorul loonbrief va fi corect.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.w': "Greșelile pe fluturașul de salariu (loonbrief) se întâmplă. Să întrebi e normal și e dreptul tău. Notițele cu date și ore ajută mult. Tot nu e corect? Sindicatul te poate ajuta.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.extra': "Banii de concediu și prima de sfârșit de an", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.b': "Primești bani de concediu (vakantiegeld). Ei depind de munca din anul dinainte. Ești bediende (des muncă de birou sau în magazin)? Atunci plătește angajatorul: salariul obișnuit în concediu, și o dată pe an bani în plus (dubbel vakantiegeld). Ești arbeider (des muncă fizică)? Atunci plătește o casă de concedii (vakantiekas sau RJV), din mai. Multe sectoare dau și o primă de sfârșit de an (eindejaarspremie). Salariul tău nu poate fi niciodată mai mic decât minimul paritair comité-ului tău (barema). Orele suplimentare aduc cel puțin 50% în plus, și des timp liber mai târziu. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.p': "Când primesc banii de concediu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.s': "Lucrezi ca arbeider într-o fabrică. Un coleg spune: „În mai primești bani în plus, dar nu de la șef.” Ce sunt?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o1': "Banii de concediu, de la casa de concedii (vakantiekas).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o2': "Un cadou de la sindicat, pentru membrii lui.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o3': "Al 13-lea salariu de la șef, pentru toți.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.w': "Pentru un arbeider, casa de concedii plătește banii de concediu, nu șeful. E dreptul tău, nu un cadou: îi strângi prin munca ta. Prima de sfârșit de an depinde de sectorul tău.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const bg: Gloss = {
@@ -282,28 +282,28 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-    'be.w.loonstrook': "la fiche de paie (loonbrief)", // nieuw, nalezen
-    'be.s.payslip.2': "Ma fiche de paie n’est pas correcte.", // nieuw, nalezen
-    'be.c.payslip.q': "Tu as reçu ta fiche de paie ?", // nieuw, nalezen
-    'be.w.toeslag': "la prime, le supplément (par exemple pour le travail de nuit)", // nieuw, nalezen
-    'be.w.minimumloon': "le barème (les salaires minimums de ton secteur)", // nieuw, nalezen
-    'be.s.extra.1': "Est-ce que j’ai une prime pour le travail de nuit ?", // nieuw, nalezen
-    'be.c.payslip': "Vérifie ta loonbrief", // nieuw, nalezen
+    'be.w.loonstrook': "la fiche de paie (loonbrief)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.payslip.2': "Ma fiche de paie n’est pas correcte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.q': "Tu as reçu ta fiche de paie ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.toeslag': "la prime, le supplément (par exemple pour le travail de nuit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.minimumloon': "le barème (les salaires minimums de ton secteur)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.extra.1': "Est-ce que j’ai une prime pour le travail de nuit ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip': "Vérifie ta loonbrief", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.payslip.b': "Le brutoloon, c’est ton salaire avant toute retenue. Le nettoloon, c’est ce qui arrive sur ton compte en banque. Entre les deux, on retire deux choses : l’ONSS (RSZ, la sécurité sociale, 13,07 % du salaire brut) et le précompte professionnel (bedrijfsvoorheffing, une avance sur ton impôt). Ton employeur doit te donner une fiche de paie (loonbrief). On y voit souvent le numéro de ta commission paritaire (paritair comité) : les accords de ton secteur, aussi sur le salaire minimum. Tu reçois des chèques-repas (maaltijdcheques) ? Tu en paies toi-même une petite partie. Vérifie les heures et le salaire sur chaque loonbrief, et note les heures que tu travailles. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.payslip.p': "J’ai travaillé plus d’heures. Vous pouvez vérifier ?", // nieuw, nalezen
-    'be.c.payslip.s': "Ta loonbrief montre moins d’heures que tu n’en as travaillé. Qu’est-ce que tu fais ?", // nieuw, nalezen
-    'be.c.payslip.o1': "Tu montres tes notes et tu demandes à l’employeur de vérifier.", // nieuw, nalezen
-    'be.c.payslip.o2': "Tu ne dis rien, parce que tu ne veux pas de problèmes.", // nieuw, nalezen
-    'be.c.payslip.o3': "Tu attends un mois : la prochaine loonbrief sera juste.", // nieuw, nalezen
-    'be.c.payslip.w': "Les erreurs sur une fiche de paie, ça arrive. Poser la question est normal, c’est ton droit. Tes notes avec les dates et les heures aident beaucoup. Toujours pas juste ? Le syndicat peut t’aider.", // nieuw, nalezen
-    'be.c.extra': "Pécule de vacances et prime de fin d’année", // nieuw, nalezen
+    'be.c.payslip.p': "J’ai travaillé plus d’heures. Vous pouvez vérifier ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.s': "Ta loonbrief montre moins d’heures que tu n’en as travaillé. Qu’est-ce que tu fais ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o1': "Tu montres tes notes et tu demandes à l’employeur de vérifier.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o2': "Tu ne dis rien, parce que tu ne veux pas de problèmes.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o3': "Tu attends un mois : la prochaine loonbrief sera juste.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.w': "Les erreurs sur une loonbrief, ça arrive. Poser la question est normal, c’est ton droit. Tes notes avec les dates et les heures aident beaucoup. Toujours pas juste ? Le syndicat peut t’aider.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.extra': "Pécule de vacances et prime de fin d’année", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.extra.b': "Tu reçois un pécule de vacances (vakantiegeld). Il dépend du travail de l’année d’avant. Tu es bediende (statut d’employé, souvent au bureau ou en magasin) ? Alors ton employeur le paie : ton salaire normal pendant les vacances, et une fois par an de l’argent en plus (le double pécule, dubbel vakantiegeld). Tu es arbeider (statut d’ouvrier, souvent un travail manuel) ? Alors une caisse de vacances (vakantiekas ou ONVA, RJV) le paie, à partir de mai. Beaucoup de secteurs donnent aussi une prime de fin d’année (eindejaarspremie). Ton salaire ne peut jamais être plus bas que le minimum de ta commission paritaire (barema). Les heures supplémentaires donnent au moins 50% en plus, et souvent du repos plus tard. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.extra.p': "Quand est-ce que je reçois mon pécule de vacances ?", // nieuw, nalezen
+    'be.c.extra.p': "Quand est-ce que je reçois mon pécule de vacances ?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.extra.s': "Tu travailles comme arbeider (ouvrier) dans une usine. Un collègue dit : “En mai, tu reçois de l’argent en plus, mais pas du patron.” Qu’est-ce que c’est ?", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.extra.o1': "Le pécule de vacances, de la caisse de vacances (vakantiekas).", // nieuw, nalezen
-    'be.c.extra.o2': "Un cadeau du syndicat, pour ses membres.", // nieuw, nalezen
-    'be.c.extra.o3': "Un 13e mois du patron, pour tout le monde.", // nieuw, nalezen
-    'be.c.extra.w': "Pour un arbeider, c’est la caisse de vacances qui paie le pécule, pas le patron. C’est ton droit, pas un cadeau : tu le gagnes avec ton travail. La prime de fin d’année dépend de ton secteur.", // nieuw, nalezen
+    'be.c.extra.o1': "Le pécule de vacances, de la caisse de vacances (vakantiekas).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o2': "Un cadeau du syndicat, pour ses membres.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o3': "Un 13e mois du patron, pour tout le monde.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.w': "Pour un arbeider, c’est la caisse de vacances qui paie le pécule, pas le patron. C’est ton droit, pas un cadeau : tu le gagnes avec ton travail. La prime de fin d’année dépend de ton secteur.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {

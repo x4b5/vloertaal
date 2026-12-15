@@ -30,7 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'كلمة جديدة',
     tapToHear: { m: 'اضغط للاستماع', f: 'اضغطي للاستماع' },
     sayItAloud: { m: 'قلها بصوت عالٍ.', f: 'قوليها بصوت عالٍ.', x: 'النطق بها بصوت عالٍ.' }, // nieuw, nalezen // nagelezen AI 28 nov
-    speakSayInDutch: { m: 'قلها بالهولندية.', f: 'قوليها بالهولندية.', x: 'النطق بها بالهولندية.' }, // nieuw, nalezen
+    speakSayInDutch: { m: 'قلها بالهولندية.', f: 'قوليها بالهولندية.', x: 'النطق بها بالهولندية.' }, // nieuw, nalezen // nagelezen AI 15 dec
     sayItQuietly: { m: 'قلها بصوت خافت، أو في ذهنك.', f: 'قوليها بصوت خافت، أو في ذهنكِ.', x: 'النطق بها بصوت خافت، أو في الذهن.' }, // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'ما معنى هذا؟',
     snapQuestion: { m: 'هل فهمت؟', f: 'هل فهمتِ؟', x: 'هل الأمر مفهوم؟' }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -112,7 +112,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'البناء',
     sectorProduction: 'الإنتاج',
     sectorCare: 'الرعاية',
-    sectorHospitality: 'المطاعم والمقاهي', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
+    sectorHospitality: 'المطاعم والمقاهي', // nieuw, nalezen // nagelezen AI 15 dec
     sectorRetail: 'المتاجر والسوبرماركت', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'التنظيف',
     sectorHorticulture: 'البستنة', // nagelezen (2e lezing)
@@ -249,7 +249,7 @@ const lang: HelpLanguageSource = {
     soundsSame: 'النطق نفسه',
     sayAgain: { m: 'قلها مرة أخرى', f: 'قوليها مرة أخرى' },
     hearMine: { m: 'استمع إلى نفسك', f: 'استمعي إلى نفسك' }, // nieuw, nalezen // nagelezen AI 28 nov
-    recordYourself: { m: 'سجّل صوتك', f: 'سجّلي صوتك', x: 'تسجيل صوتك' }, // nieuw, nalezen
+    recordYourself: { m: 'سجّل صوتك', f: 'سجّلي صوتك', x: 'تسجيل صوتك' }, // nieuw, nalezen // nagelezen AI 15 dec
     thenNow: 'سابقاً والآن', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'محاولتك الأولى: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: { m: "قلها معاً", f: "قوليها معاً", x: "النطق معاً" }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -257,10 +257,10 @@ const lang: HelpLanguageSource = {
     chorusAlone: "الآن وحدك", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave: { m: "الأخطاء جزء من التعلّم. لم يفهموك؟ قلها مرة أخرى.", f: "الأخطاء جزء من التعلّم. لم يفهموكِ؟ قوليها مرة أخرى.", x: "الأخطاء جزء من التعلّم. لم يُفهَم الكلام؟ مرة أخرى إذن." }, // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave2: { m: "متوتر؟ هذا طبيعي. قلها على أي حال.", f: "متوترة؟ هذا طبيعي. قوليها على أي حال.", x: "التوتر أمر طبيعي. المهم النطق بها." }, // nieuw, nalezen // nagelezen AI 28 nov
-    speakBrave3: "ليس من الضروري أن تكون الجملة مثالية. المهم المحاولة.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    speakBrave3: "ليس من الضروري أن تكون الجملة مثالية. المهم المحاولة.", // nieuw, nalezen // nagelezen AI 15 dec
     reasonTitle: { m: "لماذا تتعلّم الهولندية؟", f: "لماذا تتعلّمين الهولندية؟", x: "لماذا تعلّم الهولندية؟" }, // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: { m: "اختر ما يناسبك.", f: "اختاري ما يناسبك.", x: "اختيار ما يناسبك." }, // nieuw, nalezen
-    reasonOwnLabel: { m: "أو اكتب سببك الخاص:", f: "أو اكتبي سببك الخاص:", x: "أو كتابة سببك الخاص:" }, // nieuw, nalezen
+    reasonHint: { m: "اختر ما يناسبك.", f: "اختاري ما يناسبك.", x: "اختيار ما يناسبك." }, // nieuw, nalezen // nagelezen AI 15 dec
+    reasonOwnLabel: { m: "أو اكتب سببك الخاص:", f: "أو اكتبي سببك الخاص:", x: "أو كتابة سببك الخاص:" }, // nieuw, nalezen // nagelezen AI 15 dec
     reasonDone: "تم", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "أن أقوم بعملي جيدًا", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "أطفالي", // nieuw, nalezen // nagelezen AI 28 nov
@@ -295,8 +295,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'تشغيل',
     settingOff: 'إيقاف',
     sectorGroupMake: 'الصنع والنقل',
-    sectorGroupCare: "الرعاية والأطفال والحيوانات", // nieuw, nalezen
-    sectorGroupShop: 'المتاجر والمطاعم والترفيه', // nieuw, nalezen
+    sectorGroupCare: "الرعاية والأطفال والحيوانات", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorGroupShop: 'المتاجر والمطاعم والترفيه', // nieuw, nalezen // nagelezen AI 15 dec
     sectorGroupBuild: 'البناء والتقنية', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'صوت امرأة',
     voiceMan: 'صوت رجل',
@@ -466,9 +466,9 @@ const lang: HelpLanguageSource = {
     checkVia: 'عبر الاختبار', // nieuw, nalezen // nagelezen AI 28 nov
     checkUndo: { m: 'ادرس الدروس رغم ذلك', f: 'ادرسي الدروس رغم ذلك', x: 'القيام بالدروس رغم ذلك' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     shareInvite: 'أتعلّم الهولندية لعملي بتطبيق Vloertaal. إنه مجاني: {link}', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    briefjeWhat: 'Vloertaal تطبيق مجاني لتعلّم الهولندية للعمل.', // nieuw, nalezen
-    briefjeHow: 'دروس قصيرة على هاتفك، مع شرح بلغتك. بدون حساب.', // nieuw, nalezen
-    briefjeOpen: { m: 'افتح الرابط على هاتفك:', f: 'افتحي الرابط على هاتفك:', x: 'يُرجى فتح الرابط على الهاتف:' }, // nieuw, nalezen
+    briefjeWhat: 'Vloertaal تطبيق مجاني لتعلّم الهولندية للعمل.', // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeHow: 'دروس قصيرة على هاتفك، مع شرح بلغتك. بدون حساب.', // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeOpen: { m: 'افتح الرابط على هاتفك:', f: 'افتحي الرابط على هاتفك:', x: 'يُرجى فتح الرابط على الهاتف:' }, // nieuw, nalezen // nagelezen AI 15 dec
     workTry: { m: 'جرّبها اليوم في عملك', f: 'جرّبيها اليوم في عملك', x: 'للتجربة اليوم في العمل' }, // nieuw, nalezen // nagelezen AI 28 nov
     workTryWhen: 'عندما:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: { m: 'قُل حينها:', f: 'قولي حينها:', x: 'يُقال حينها:' }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -486,8 +486,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'الآن من الذاكرة: كيف كانت بالهولندية؟', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: { m: 'كلمات من قبل أسبوعين أو أكثر: ما زلتَ تعرف {n} من {m}.', f: 'كلمات من قبل أسبوعين أو أكثر: ما زلتِ تعرفين {n} من {m}.', x: 'كلمات من قبل أسبوعين أو أكثر: ما زالت {n} من {m} معروفة.' }, // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'الفعل في المكان الثاني.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'انتهى: heb أو ben في المكان الثاني، والفعل في النهاية.', // nieuw, nalezen
-    pastRuleBen: 'ben مع الذهاب والمجيء والبدء (gaan, komen, beginnen)، وعند الانتقال إلى مكان آخر.', // nieuw, nalezen
+    pastRule: 'انتهى: heb أو ben في المكان الثاني، والفعل في النهاية.', // nieuw, nalezen // nagelezen AI 15 dec
+    pastRuleBen: 'ben مع الذهاب والمجيء والبدء (gaan, komen, beginnen)، وعند الانتقال إلى مكان آخر.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'النقاط', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'كل نقاطك', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'الجو', // nieuw, nalezen // nagelezen AI 28 nov
@@ -497,8 +497,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "الخدمة والأمن", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "العمل في الخارج", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "رعاية الأطفال", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorAnimals: "الحيوانات والماشية", // nieuw, nalezen
-    sectorRecreation: "الفنادق والترفيه", // nieuw, nalezen
+    sectorAnimals: "الحيوانات والماشية", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorRecreation: "الفنادق والترفيه", // nieuw, nalezen // nagelezen AI 15 dec
     sectorWaste: "النفايات وإعادة التدوير", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "صناعة الأغذية", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "الأمن والحراسة", // nieuw, nalezen // nagelezen AI 28 nov
@@ -521,7 +521,7 @@ const lang: HelpLanguageSource = {
     lawStale: 'تاريخ هذا الشرح: {month}. أحدث القواعد موجودة لدى Juridisch Loket أو Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'تاريخ هذا الشرح: {month}. أحدث القواعد موجودة لدى justitiehuis أو على werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'قراءة المزيد عن Vloertaal', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    geluktAsk: { m: 'هل قلتَ هذا في العمل؟', f: 'هل قلتِ هذا في العمل؟', x: 'هل قيلت هذه الجملة في العمل؟' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    geluktAsk: { m: 'هل قلتَ هذا في العمل؟', f: 'هل قلتِ هذا في العمل؟', x: 'هل قيلت هذه الجملة في العمل؟' }, // nieuw, nalezen // nagelezen AI 15 dec
     geluktYes: 'نعم، نجح', // nieuw, nalezen // nagelezen AI 28 nov
     geluktNotYet: 'ليس بعد', // nieuw, nalezen // nagelezen AI 28 nov
     geluktDoneN: { m: 'أحسنت! الجمل التي نجحت في العمل: {n}', f: 'أحسنتِ! الجمل التي نجحت في العمل: {n}', x: 'عمل رائع! الجمل التي نجحت في العمل: {n}' }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -542,7 +542,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: { m: 'استمع في مكان العمل', f: 'استمعي في مكان العمل', x: 'الاستماع في مكان العمل' }, // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: { m: 'هناك ضجيج كما في العمل. استمع، ثم تأتي الأسئلة.', f: 'هناك ضجيج كما في العمل. استمعي، ثم تأتي الأسئلة.', x: 'هناك ضجيج كما في العمل. الاستماع أولاً، ثم الأسئلة.' }, // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: { m: 'ضع الكلمة المُعلَّمة في البداية', f: 'ضعي الكلمة المُعلَّمة في البداية', x: 'الكلمة المُعلَّمة في البداية' }, // nieuw, nalezen // nagelezen AI 28 nov
-    buildPast: { m: 'انتهى! قل إنّ العمل انتهى', f: 'انتهى! قولي إنّ العمل انتهى', x: 'انتهى! التعبير عن أنّ العمل انتهى' }, // nieuw, nalezen
+    buildPast: { m: 'انتهى! قل إنّ العمل انتهى', f: 'انتهى! قولي إنّ العمل انتهى', x: 'انتهى! التعبير عن أنّ العمل انتهى' }, // nieuw, nalezen // nagelezen AI 15 dec
     bridgeTitle: 'قواعد العمل', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: { m: 'أنت تعرف الآن الكثير من الهولندية. هل تريد أن تتعلم قواعد العمل أيضاً؟ عندها يكون كل شيء بالهولندية.', f: 'أنتِ تعرفين الآن الكثير من الهولندية. هل تريدين أن تتعلمي قواعد العمل أيضاً؟ عندها يكون كل شيء بالهولندية.', x: 'هناك الآن معرفة جيدة بالهولندية. ما رأيك في تعلّم قواعد العمل أيضاً؟ عندها يكون كل شيء بالهولندية.' }, // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: { m: 'نعم، أرني', f: 'نعم، أريني', x: 'نعم، لنرَ ذلك' }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -551,31 +551,31 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'السرعة', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'الكلمة، صوتًا بصوت', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'صوت', // nieuw, nalezen // nagelezen AI 28 nov
-    cueMouth: 'الفم', // nieuw, nalezen
-    cueLips: 'الشفتان', // nieuw, nalezen
-    cueTongue: 'اللسان', // nieuw, nalezen
-    cueLength: 'المدة', // nieuw, nalezen
-    cueJawClosed: 'شبه مغلق', // nieuw, nalezen
-    cueJawHalf: 'نصف مفتوح', // nieuw, nalezen
-    cueJawOpen: 'مفتوح على اتساعه', // nieuw, nalezen
-    cueLipsForward: 'مستديرتان، إلى الأمام', // nieuw, nalezen
-    cueLipsRound: 'مستديرتان قليلًا', // nieuw, nalezen
-    cueLipsWideTight: 'ممدودتان ومشدودتان', // nieuw, nalezen
-    cueLipsWide: 'ممدودتان', // nieuw, nalezen
-    cueLipsRelaxed: 'مرتخيتان', // nieuw, nalezen
-    cueHigh: 'عالٍ', // nieuw, nalezen
-    cueMid: 'في الوسط', // nieuw, nalezen
-    cueLow: 'منخفض', // nieuw, nalezen
-    cueFront: 'في الأمام', // nieuw, nalezen
-    cueBack: 'في الخلف', // nieuw, nalezen
-    cueShort: 'قصير', // nieuw, nalezen
-    cueLong: 'طويل', // nieuw, nalezen
+    cueMouth: 'الفم', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLips: 'الشفتان', // nieuw, nalezen // nagelezen AI 15 dec
+    cueTongue: 'اللسان', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLength: 'المدة', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawClosed: 'شبه مغلق', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawHalf: 'نصف مفتوح', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawOpen: 'مفتوح على اتساعه', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsForward: 'مستديرتان، إلى الأمام', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRound: 'مستديرتان قليلًا', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWideTight: 'ممدودتان ومشدودتان', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWide: 'ممدودتان', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRelaxed: 'مرتخيتان', // nieuw, nalezen // nagelezen AI 15 dec
+    cueHigh: 'عالٍ', // nieuw, nalezen // nagelezen AI 15 dec
+    cueMid: 'في الوسط', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLow: 'منخفض', // nieuw, nalezen // nagelezen AI 15 dec
+    cueFront: 'في الأمام', // nieuw, nalezen // nagelezen AI 15 dec
+    cueBack: 'في الخلف', // nieuw, nalezen // nagelezen AI 15 dec
+    cueShort: 'قصير', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLong: 'طويل', // nieuw, nalezen // nagelezen AI 15 dec
     commLabel: "التواصل", // nieuw, nalezen // nagelezen AI 28 nov
     // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
-    readEasyTitle: { m: "هل تقرأ بسهولة بلغتك؟", f: "هل تقرئين بسهولة بلغتك؟", x: "هل القراءة سهلة بلغتك؟" }, // nieuw, nalezen
-    readEasyHint: { m: "إذا لا، ستسمع المزيد بلغتك.", f: "إذا لا، ستسمعين المزيد بلغتك.", x: "إذا لا، يُقرأ المزيد بصوت عالٍ بلغتك." }, // nieuw, nalezen
-    readEasyYes: "نعم، أقرأ بسهولة", // nieuw, nalezen
-    readEasyNo: "لا، اقرأ لي", // nieuw, nalezen
+    readEasyTitle: { m: "هل تقرأ بسهولة بلغتك؟", f: "هل تقرئين بسهولة بلغتك؟", x: "هل القراءة سهلة بلغتك؟" }, // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyHint: { m: "إذا كان الجواب لا، ستسمع المزيد بلغتك.", f: "إذا كان الجواب لا، ستسمعين المزيد بلغتك.", x: "إذا كان الجواب لا، يُقرأ المزيد بصوت عالٍ بلغتك." }, // nieuw, nalezen (AI-correctie 15 dec 2026)
+    readEasyYes: "نعم، أقرأ بسهولة", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyNo: "لا، اقرأ لي", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -749,11 +749,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': { m: 'جرّب فقط، الأمر سهل.', f: 'جرّبي فقط، الأمر سهل.' },
     'c.notyet.a': 'هل يمكنك أن تريني كيف أولاً؟',
     'c.things.q': 'أين يوضع الصندوق؟',
-    'c.things.a': 'يوضع الصندوق على المنصة الخشبية (البالِت).', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.q': 'هل هو على اليسار أم على اليمين؟', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.a': 'هو على اليمين، عند رف التخزين.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.things.a': 'يوضع الصندوق على المنصة الخشبية (البالِت).', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.q': 'هل هو على اليسار أم على اليمين؟', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.a': 'هو على اليمين، عند رف التخزين.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.shift.q': 'متى تبدأ نوبتك؟', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    'c.shift.a': 'تبدأ نوبتي غداً الساعة السابعة.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.shift.a': 'تبدأ نوبتي غداً الساعة السابعة.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.sick.q': { m: 'هل أنت مريض؟', f: 'هل أنت مريضة؟' },
     'c.sick.a': 'نعم، سأبقى في البيت اليوم.',
     // Emergency phrases (phrasebook only)
@@ -771,7 +771,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "هذه السلعة ناقصة. الخانة فارغة.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "الملصق يجب أن يكون على الصندوق.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "أي موقع هو؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "هو الممر ثلاثة، الخانة اثنا عشر.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.picking.a': "هو الممر ثلاثة، الخانة اثنا عشر.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.loading': "التحميل والتفريغ", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "الشاحنة", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "السائق", // nieuw, nalezen // nagelezen AI 28 nov
@@ -847,30 +847,30 @@ const lang: HelpLanguageSource = {
     'c.callhelp.q': { m: "هل يستجيب عندما تكلّمه؟", f: "هل يستجيب عندما تكلّمينه؟", x: "هل يستجيب عند الكلام معه؟" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "لا. لا يستجيب.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'l.lift': "الرفع بأمان", // nieuw, nalezen
-    'w.knieen': "الركبتان", // nieuw, nalezen
-    'w.buigen': "يثني", // nieuw, nalezen
-    'w.rechtop': "منتصب (والظهر مستقيم)", // nieuw, nalezen
-    'w.dichtbij': "قريب (بالقرب منك)", // nieuw, nalezen
-    'w.hulpmiddel': "الأداة المساعدة (عربة أو رافعة تقوم بالعمل الثقيل)", // nieuw, nalezen
-    'w.tegelijk': "في الوقت نفسه", // nieuw, nalezen
-    's.lift.1': "اثنِ ركبتيك. أبقِ ظهرك مستقيماً.", // nieuw, nalezen
-    's.lift.2': "أبقِ الصندوق قريباً من جسمك.", // nieuw, nalezen
-    's.lift.3': "هذا الصندوق ثقيل جداً. هل يمكنك أن تساعدني قليلاً؟", // nieuw, nalezen
-    'c.lift.q': "هل نرفعه معاً؟", // nieuw, nalezen
-    'c.lift.a': "نعم. عند الثلاثة نرفع في الوقت نفسه.", // nieuw, nalezen
-    'l.nearmiss': "التحذير والإبلاغ", // nieuw, nalezen
-    'w.onveilig': "غير آمن", // nieuw, nalezen
-    'w.waarschuwen': "يحذّر", // nieuw, nalezen
-    'w.bijnaongeluk': "شبه الحادث (كاد شيء أن يحدث، ولم يُصب أحد)", // nieuw, nalezen
-    'w.snoer': "السلك (كابل آلة أو مصباح)", // nieuw, nalezen
-    'w.plas': "البركة الصغيرة (ماء أو زيت على الأرض)", // nieuw, nalezen
-    'w.omvallen': "يسقط، ينقلب", // nieuw, nalezen
-    's.nearmiss.1': "انتبِهْ، هناك سلك على الأرض.", // nieuw, nalezen
-    's.nearmiss.2': "تلك الكومة على وشك أن تسقط.", // nieuw, nalezen
-    's.nearmiss.3': "أريد أن أبلّغ عن شبه حادث.", // nieuw, nalezen
-    'c.nearmiss.q': "هل أُصيب أحد؟", // nieuw, nalezen
-    'c.nearmiss.a': "لا، لكن الأمر كاد أن يسوء.", // nieuw, nalezen
+    'l.lift': "الرفع بأمان", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knieen': "الركبتان", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.buigen': "يثني", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtop': "منتصب (والظهر مستقيم)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dichtbij': "قريب (بالقرب منك)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hulpmiddel': "الأداة المساعدة (عربة أو رافعة تقوم بالعمل الثقيل)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tegelijk': "في الوقت نفسه", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.1': "اثنِ ركبتيك. أبقِ ظهرك مستقيماً.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.2': "أبقِ الصندوق قريباً من جسمك.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.3': "هذا الصندوق ثقيل جداً. هل يمكنك أن تساعدني قليلاً؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.q': "هل نرفعه معاً؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.a': "نعم. عند الثلاثة نرفع في الوقت نفسه.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.nearmiss': "التحذير والإبلاغ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.onveilig': "غير آمن", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarschuwen': "يحذّر", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bijnaongeluk': "شبه الحادث (كاد شيء أن يحدث، ولم يُصب أحد)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.snoer': "السلك (كابل آلة أو مصباح)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.plas': "البركة الصغيرة (ماء أو زيت على الأرض)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omvallen': "يسقط، ينقلب", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.1': "انتبِهْ، هناك سلك على الأرض.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.2': "تلك الكومة على وشك أن تسقط.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.3': "أريد أن أبلّغ عن شبه حادث.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.q': "هل أُصيب أحد؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a': "لا، لكن الأمر كاد أن يسوء.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.roster': "جدول عملك", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "جدول الأسبوع (من يعمل ومتى هذا الأسبوع)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "تطبيق جدول العمل (نوباتك على هاتفك)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -894,7 +894,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "هل يمكنني أن أغادر قبل ساعة اليوم؟", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "عملت ستة أيام متتالية.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "متى استراحة غدائك؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "استراحة غدائي في الساعة الثانية عشرة. عندي نصف ساعة.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.breaks.a': "استراحة غدائي في الساعة الثانية عشرة. عندي نصف ساعة.", // nieuw, nalezen // nagelezen AI 15 dec
     // eight new lessons (26 November 2026).
     'l.firstweeks': "أسابيعك الأولى", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "الجولة التعريفية (شخص يُري المبنى للعامل الجديد)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -921,87 +921,87 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': { m: "هل تستطيع أن تقود رافعة reachtruck قليلاً؟", f: "هل تستطيعين أن تقودي رافعة reachtruck قليلاً؟", x: "هل من الممكن قيادة رافعة reachtruck قليلاً؟" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "لا، هذا غير مسموح لي. ليس عندي تدريب عليها.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "(مراجعة) الأساسيات", // nieuw, nalezen
-    'l.pronouns': "أنا، أنت، نحن، هم", // nieuw, nalezen
-    'w.ik': "أنا", // nieuw, nalezen
-    'w.jij': "أنتَ، أنتِ (أيضاً: je)", // nieuw, nalezen
-    'w.wij': "نحن (أيضاً: we)", // nieuw, nalezen
-    'w.ze': "هم، هنّ (أيضاً: ze)", // nieuw, nalezen
-    's.pronouns.1': "أنا Jada. ومن أنت؟", // nieuw, nalezen
-    's.pronouns.2': "نحن زملاء.", // nieuw, nalezen
-    's.pronouns.3': "هم يساعدونني.", // nieuw, nalezen
-    'c.pronouns.q': "هل هم جدد؟", // nieuw, nalezen
-    'c.pronouns.a': "نعم. نحن نساعدهم.", // nieuw, nalezen
-    'l.haveandbe': "أنا، عندي", // nieuw, nalezen
-    'w.ikben': "أنا (من zijn: يكون)", // nieuw, nalezen
-    'w.ikheb': "عندي (من hebben: يملك)", // nieuw, nalezen
-    'w.niet': "لا، ليس", // nieuw, nalezen
-    'w.geen': "لا … أيّ (قبل شيء: geen tijd = ليس عندي وقت)", // nieuw, nalezen
-    's.haveandbe.1': "ليس عندي وقت.", // nieuw, nalezen
-    's.haveandbe.2': "لستُ المدير.", // nieuw, nalezen
-    's.haveandbe.3': "بدأتُ العمل للتوّ. ليس عندي buddy بعد.", // nieuw, nalezen
-    'c.haveandbe.q': "هل عندك قليل من الوقت؟", // nieuw, nalezen
-    'c.haveandbe.a': "لا، آسف. ليس عندي وقت الآن.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.onetofour': "من واحد إلى أربعة", // nieuw, nalezen
-    'w.een': "واحد (1)", // nieuw, nalezen
-    'w.twee': "اثنان (2)", // nieuw, nalezen
-    'w.drie': "ثلاثة (3)", // nieuw, nalezen
-    'w.vier': "أربعة (4)", // nieuw, nalezen
-    's.onetofour.1': "عندي زميلان.", // nieuw, nalezen
-    's.onetofour.2': "عندنا مدير واحد.", // nieuw, nalezen
-    's.onetofour.3': "واحد، اثنان، ثلاثة، أربعة: هذا صحيح.", // nieuw, nalezen
-    'c.onetofour.q': "هل أنتم ثلاثة؟", // nieuw, nalezen
-    'c.onetofour.a': "لا، نحن أربعة.", // nieuw, nalezen
-    'l.mustcan': "يجب عليّ، أستطيع", // nieuw, nalezen
-    'w.ikmoet': "يجب عليّ (من moeten)", // nieuw, nalezen
-    'w.ikkan': "أستطيع (من kunnen)", // nieuw, nalezen
-    'w.ikwil': "أريد (من willen)", // nieuw, nalezen
-    'w.ikmag': "يُسمح لي (من mogen)", // nieuw, nalezen
-    's.mustcan.1': "يجب أن أذهب إلى الحمّام.", // nieuw, nalezen
-    's.mustcan.2': "لا أستطيع أن أجده.", // nieuw, nalezen
-    's.mustcan.3': "أريد أن أساعد. هل هذا مسموح؟", // nieuw, nalezen
-    'c.mustcan.q': "هل يمكن أن تساعدني؟", // nieuw, nalezen
-    'c.mustcan.a': "نعم، ممكن. ماذا يجب أن أفعل؟", // nieuw, nalezen
-    'l.fivetoeight': "من خمسة إلى ثمانية", // nieuw, nalezen
-    'w.vijf': "خمسة (5)", // nieuw, nalezen
-    'w.zes': "ستة (6)", // nieuw, nalezen
-    'w.zeven': "سبعة (7)", // nieuw, nalezen
-    'w.acht': "ثمانية (8)", // nieuw, nalezen
-    's.fivetoeight.1': "أبدأ في الساعة السابعة.", // nieuw, nalezen
-    's.fivetoeight.2': "ستة واثنان يساوي ثمانية.", // nieuw, nalezen
-    's.fivetoeight.3': "خمس مرات أخرى.", // nieuw, nalezen
-    'c.fivetoeight.q': "كم زميلاً موجود اليوم؟", // nieuw, nalezen
-    'c.fivetoeight.a': "نحن ثمانية: سبعة زملاء وأنا.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.ninetotwelve': "من تسعة إلى اثني عشر", // nieuw, nalezen
-    'w.negen': "تسعة (9)", // nieuw, nalezen
-    'w.tien': "عشرة (10)", // nieuw, nalezen
-    'w.elf': "أحد عشر (11)", // nieuw, nalezen
-    'w.twaalf': "اثنا عشر (12)", // nieuw, nalezen
-    's.ninetotwelve.1': "في الساعة الثانية عشرة أكون هنا.", // nieuw, nalezen
-    's.ninetotwelve.2': "أحد عشر أم اثنا عشر؟ مرة أخرى من فضلك.", // nieuw, nalezen
-    's.ninetotwelve.3': "نحن عشرة.", // nieuw, nalezen
-    'c.ninetotwelve.q': "هل يبدأ عملك في الساعة العاشرة؟", // nieuw, nalezen
-    'c.ninetotwelve.a': "لا، أبدأ في الساعة التاسعة.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.fourteen': "من أربعة عشر إلى ثمانية عشر", // nieuw, nalezen
-    'w.veertien': "أربعة عشر (14)", // nieuw, nalezen
-    'w.vijftien': "خمسة عشر (15)", // nieuw, nalezen
-    'w.zestien': "ستة عشر (16)", // nieuw, nalezen
-    'w.achttien': "ثمانية عشر (18)", // nieuw, nalezen
-    's.fourteen.1': "أعمل خمس عشرة ساعة.", // nieuw, nalezen
-    's.fourteen.2': "لا، ليس ستة عشر: أربعة عشر.", // nieuw, nalezen
-    's.fourteen.3': "نحن ستة عشر زميلاً.", // nieuw, nalezen
-    'c.fourteen.q': "كم عمرك؟", // nieuw, nalezen
-    'c.fourteen.a': "عمري ثمانية عشر عاماً.", // nieuw, nalezen
-    'l.twenty': "عشرون، كثير، أكثر", // nieuw, nalezen
-    'w.negentien': "تسعة عشر (19)", // nieuw, nalezen
-    'w.twintig': "عشرون (20)", // nieuw, nalezen
-    'w.veel': "كثير", // nieuw, nalezen
-    'w.meerdan': "أكثر من", // nieuw, nalezen
-    's.twenty.1': "عشرون أكثر من عشرة.", // nieuw, nalezen
-    's.twenty.2': "عندي أسئلة كثيرة.", // nieuw, nalezen
-    's.twenty.3': "عمري تسعة عشر عاماً، لا عشرون.", // nieuw, nalezen
-    'c.twenty.q': "هل هو عمل كثير؟", // nieuw, nalezen
-    'c.twenty.a': "نعم، كثير. لكنه ليس صعباً.", // nieuw, nalezen
+    'u.basis': "(مراجعة) الأساسيات", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.pronouns': "أنا، أنت، نحن، هم", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ik': "أنا", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.jij': "أنتَ، أنتِ (أيضاً: je)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wij': "نحن (أيضاً: we)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ze': "هم، هنّ (أيضاً: ze)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.1': "أنا Jada. ومن أنت؟", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.2': "نحن زملاء.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.3': "هم يساعدونني.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.q': "هل هم جدد؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.a': "نعم. نحن نساعدهم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.haveandbe': "أنا، عندي", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikben': "أنا (من zijn: يكون)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikheb': "عندي (من hebben: يملك)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.niet': "لا، ليس", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geen': "لا يوجد أيّ (قبل شيء: geen tijd = لا وقت)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.haveandbe.1': "ليس عندي وقت.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.2': "لستُ المدير.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.3': "بدأتُ العمل للتوّ. ليس عندي buddy بعد.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.q': "هل عندك قليل من الوقت؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a': "لا، عذراً. ليس عندي وقت الآن.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'l.onetofour': "من واحد إلى أربعة", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.een': "واحد (1)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twee': "اثنان (2)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.drie': "ثلاثة (3)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vier': "أربعة (4)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.1': "عندي زميلان.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.2': "عندنا مدير واحد.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.3': "واحد، اثنان، ثلاثة، أربعة: هذا صحيح.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.q': "هل أنتم ثلاثة؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a': "لا، نحن أربعة.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.mustcan': "يجب عليّ، أستطيع", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmoet': "يجب عليّ (من moeten)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikkan': "أستطيع (من kunnen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikwil': "أريد (من willen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmag': "يُسمح لي (من mogen)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.1': "يجب أن أذهب إلى الحمّام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.2': "لا أستطيع أن أجده.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.3': "أريد أن أساعد. هل هذا مسموح؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.q': "هل يمكن أن تساعدني؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a': "نعم، ممكن. ماذا يجب أن أفعل؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fivetoeight': "من خمسة إلى ثمانية", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijf': "خمسة (5)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zes': "ستة (6)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zeven': "سبعة (7)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.acht': "ثمانية (8)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.1': "أبدأ في الساعة السابعة.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.2': "ستة واثنان يساوي ثمانية.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.3': "خمس مرات أخرى.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.q': "كم زميلاً موجود اليوم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a': "نحن ثمانية: سبعة زملاء وأنا.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.ninetotwelve': "من تسعة إلى اثني عشر", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negen': "تسعة (9)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tien': "عشرة (10)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.elf': "أحد عشر (11)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twaalf': "اثنا عشر (12)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.1': "في الساعة الثانية عشرة أكون هنا.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.2': "أحد عشر أم اثنا عشر؟ مرة أخرى من فضلك.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.3': "نحن عشرة.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.q': "هل يبدأ عملك في الساعة العاشرة؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a': "لا، أبدأ في الساعة التاسعة.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fourteen': "من أربعة عشر إلى ثمانية عشر", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veertien': "أربعة عشر (14)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijftien': "خمسة عشر (15)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zestien': "ستة عشر (16)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.achttien': "ثمانية عشر (18)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.1': "أعمل خمس عشرة ساعة.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.2': "لا، ليس ستة عشر: أربعة عشر.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.3': "نحن ستة عشر زميلاً.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.q': "كم عمرك؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a': "عمري ثمانية عشر عاماً.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.twenty': "عشرون، كثير، أكثر", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negentien': "تسعة عشر (19)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twintig': "عشرون (20)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veel': "كثير", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meerdan': "أكثر من", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.1': "عشرون أكثر من عشرة.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.2': "عندي أسئلة كثيرة.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.3': "عمري تسعة عشر عاماً، لا عشرون.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.q': "هل هو عمل كثير؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a': "نعم، كثير. لكنه ليس صعباً.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

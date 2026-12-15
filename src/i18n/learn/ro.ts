@@ -18,19 +18,19 @@ const t: CultureTranslation = {
     wordsPractised: "Cuvinte exersate",
     reviewComplete: "Recapitularea s-a terminat!",
     // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
-    moreDutch: "Mai multă olandeză, în afara aplicației", // nieuw, nalezen (14 dec 2026)
-    moreDutchHint: "Exersează puțin în fiecare zi, și în afara aplicației.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLibrary: "Biblioteca: întreabă de o cafenea lingvistică. Acolo vorbești olandeză cu alți oameni. Sau cere un partener de limbă: cineva care exersează cu tine.", // nieuw, nalezen (14 dec 2026)
-    moreDutchIkdoemee: "Pe acest site găsești activități în Flandra. Vă plimbați, gătiți sau vorbiți împreună. Așa exersezi olandeza.", // nieuw, nalezen (14 dec 2026)
-    moreDutchMusic: "Muzică: ascultă cântece în olandeză. Cântă și tu, chiar dacă nu înțelegi tot.", // nieuw, nalezen (14 dec 2026)
-    moreDutchFilms: "Filme și seriale: pune subtitrarea în olandeză. Așa auzi și citești cuvintele în același timp.", // nieuw, nalezen (14 dec 2026)
-    moreDutchBooks: "Cărți pentru copii: citește o carte pentru copii. Propozițiile sunt scurte și cuvintele sunt ușoare.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLetters: "O aplicație gratuită pentru scrisori grele. Faci o poză scrisorii. Aplicația îți spune în cuvinte simple ce scrie acolo. Acoperă mai întâi numele și adresa ta.", // nieuw, nalezen (14 dec 2026)
+    moreDutch: "Mai multă olandeză, în afara aplicației", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchHint: "Exersează puțin în fiecare zi, și în afara aplicației.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLibrary: "Biblioteca: întreabă de o cafenea lingvistică. Acolo vorbești olandeză cu alți oameni. Sau cere un partener de limbă: cineva care exersează cu tine.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchIkdoemee: "Pe acest site găsești activități în Flandra. Vă plimbați, gătiți sau vorbiți împreună. Așa exersezi olandeza.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchMusic: "Muzică: ascultă cântece în olandeză. Cântă și tu, chiar dacă nu înțelegi tot.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchFilms: "Filme și seriale: pune subtitrarea în olandeză. Așa auzi și citești cuvintele în același timp.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchBooks: "Cărți pentru copii: citește o carte pentru copii. Propozițiile sunt scurte și cuvintele sunt ușoare.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLetters: "O aplicație gratuită pentru scrisori grele. Faci o poză scrisorii. Aplicația îți spune în cuvinte simple ce scrie acolo. Acoperă mai întâi numele și adresa ta.", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     'c.hello.a.why': "La un salut de rămas-bun se răspunde tot cu un salut de rămas-bun.",
     'c.people.a.why': "Întrebarea cere un nume. Acest răspuns îl dă.",
-    'c.arrive.a.why': "Întrebarea e de ce a venit cineva; răspunsul spune: e nou și începe azi.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.arrive.a.why': "Întrebarea e de ce a venit cineva; răspunsul spune: e nou și începe azi.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.understand.a.why': "Ceva neînțeles? E normal să ceri repetarea.",
     'c.translate.a.why': "Bilețelul încă nu e clar, așa că întâi se traduce.",
     'c.understood.a.why': "Repetarea sarcinii verifică dacă instrucțiunea e clară.",
@@ -65,7 +65,7 @@ const t: CultureTranslation = {
     'c.mistakes.a.why': "La un compliment se răspunde cu mulțumesc.",
     'c.respect.a.why': "Hărțuirea trebuie spusă, ca cineva să poată ajuta.",
     'c.gossip.a.why': "Neparticiparea la bârfe păstrează încrederea în echipă.",
-    'c.boundaries.a.why': "Ai voie să oprești clar o glumă care rănește.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.boundaries.a.why': "Ai voie să oprești clar o glumă care rănește.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.health.a.why': "Pauza protejează sănătatea, așa că se ia.",
     'c.rights.a.why': "O concediere nu se semnează niciodată pe loc. Întâi se cere sfat.",
     'c.mustmay.a.why': "Voluntar înseamnă că poți alege: nu e nevoie să lucrezi sâmbătă.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -95,11 +95,11 @@ const t: CultureTranslation = {
     'c.service.a.why': "Nota de plată cerută: un „da” scurt, și mergi imediat.",
     'c.cleaning.a.why': "Gata? Acest răspuns spune aproape, și câte au rămas.",
     'c.cleansafe.a.why': "O podea udă alunecă: un avertisment ajută.",
-    'c.shelves.a.why': "Întrebarea e „unde”: răspunsul spune culoarul și oferă ajutor.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shelves.a.why': "Întrebarea e „unde”: răspunsul spune culoarul și oferă ajutor.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.checkout.a.why': "Se întreabă dacă se poate plăti cu cardul: un „da” scurt și prietenos.",
     'c.counting.a.why': "Întrebarea e câte sunt: răspunsul dă numărul și îl verifică cifră cu cifră.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.hours.a.why': "Întrebarea e despre oră: răspunsul dă o oră.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.measures.a.why': "Întrebarea e despre lungime: răspunsul dă o lungime.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.hours.a.why': "Întrebarea e despre oră: răspunsul dă o oră.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.measures.a.why': "Întrebarea e despre lungime: răspunsul dă o lungime.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.aihelp.a.why': "Te întreabă cine a scris: un „da” sincer, care spune cine a ajutat.",
     'c.aiprivate.a.why': "Ți se cere să pui nume într-un chatbot: răspunsul spune „nu” și de ce.",
     'c.aifake.a.why': "Un număr nou cere bani: răspunsul verifică întâi.",
@@ -159,8 +159,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 november 2026).
     'd.explain.a.why': "Întrebat ce nu e în regulă: răspunsul spune ce și de ce e nevoie.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Nu știi sigur dacă e o glumă: mai bine întrebi decât să ghicești.", // nieuw, nalezen // nagelezen AI 22 nov
-    'd.bodylang.a.why': "Întrebat dacă te-ai supărat: nu, și ce înseamnă fața serioasă.", // nieuw, nalezen
-    'd.handsigns.a.why': "Întrebat ce semne: acum cel mai important, restul mai târziu.", // nieuw, nalezen
+    'd.bodylang.a.why': "Întrebarea e dacă te-ai supărat: nu, și ce înseamnă fața serioasă.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'd.handsigns.a.why': "Întrebarea e ce semne: acum cel mai important, restul mai târziu.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'd.calm.a.why': "Întrebat de ce nu e gata: un motiv spus calm și ce vine întâi.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Cineva cere puțin timp: un „da” și o întrebare, ca să poată povesti.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Suni înapoi după un apel pierdut: un salut și de ce suni.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -296,8 +296,8 @@ const t: CultureTranslation = {
     'c.wound.a.why': "Cineva e pe punctul să leșine: îl lași să stea întins și aduci ajutor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Te întreabă dacă răspunde: nu, nu reacționează.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift.a.why': "Întrebarea e dacă ridicați împreună: da, și numeri ca să ridicați în același timp.", // nieuw, nalezen
-    'c.nearmiss.a.why': "Întrebarea e dacă e cineva rănit: nu, dar a fost cât pe ce.", // nieuw, nalezen
+    'c.lift.a.why': "Întrebarea e dacă ridicați împreună: da, și numeri ca să ridicați în același timp.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a.why': "Întrebarea e dacă e cineva rănit: nu, dar a fost cât pe ce.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vacancy.a.why': "Te întreabă de ce suni: pentru postul liber, și mai e valabil?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Ți se spune nu: răspunzi calm și întrebi de ce.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Ți se spune că permisul expiră în curând: ceri imediat unul nou.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -326,7 +326,7 @@ const t: CultureTranslation = {
     'c.firefight.a.why': "Ți se spune că e foc: e mic, deci iei extinctorul.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Te întreabă cine stă afară: tu, și sarcina ta.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'c.height.a.why': "Te roagă să ții scara: da, și până când.", // nieuw, nalezen
+    'c.height.a.why': "Te roagă să ții scara: da, și până când.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vog.a.why': "Te întreabă de VOG: încă nu, și ce aștepți.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Te întreabă de alarmă: ce e prea mare și unde.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -348,87 +348,87 @@ const t: CultureTranslation = {
     'c.voicemail.a.why': "Ți se cer numele și numărul: numele tău, și ceri să te sune înapoi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Te întreabă de ultima vizită: când, și ceri un control.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
-    's.handover.1.past': "Am făcut ordine la locul meu.", // nieuw, nalezen
-    's.handover.3.past': "L-am anunțat pe șef că am terminat.", // nieuw, nalezen
-    's.checklist.1.past': "Am bifat totul pe lista de verificare.", // nieuw, nalezen
-    's.workorder.3.past': "Am pregătit materialele.", // nieuw, nalezen
-    's.parcel.1.past': "Am scanat fiecare colet.", // nieuw, nalezen
-    's.faults.1.past': "Am raportat defecțiunea.", // nieuw, nalezen
-    's.report.1.past': "Am scris un raport despre incident.", // nieuw, nalezen
-    's.observing.3.past': "Am scris asta în dosarul de îngrijire.", // nieuw, nalezen
-    's.privacy.2.past': "I-am transmis asistentei.", // nieuw, nalezen
-    's.sick.3.past': "L-am sunat pe doctor.", // nieuw, nalezen
-    's.illness.1.past': { m: "Am anunțat că sunt bolnav.", f: "Am anunțat că sunt bolnavă.", x: "Am anunțat că m-am îmbolnăvit." }, // nieuw, nalezen
-    's.service.3.past': "Am strâns masa.", // nieuw, nalezen
-    's.rounds.3.past': "Am completat săpunul.", // nieuw, nalezen
-    's.plantround.3.past': "Am notat valoarea.", // nieuw, nalezen
-    's.hours.2.past': "Azi am lucrat opt ore.", // nieuw, nalezen
-    's.bike.1.past': "Am venit cu bicicleta la muncă.", // nieuw, nalezen
-    's.carpool.3.past': "Am coborât la gară.", // nieuw, nalezen
-    's.hours.1.past': "Am început la șapte și jumătate (7:30).", // nieuw, nalezen
+    's.handover.1.past': "Am făcut ordine la locul meu.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handover.3.past': "L-am anunțat pe șef că am terminat.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checklist.1.past': "Am bifat totul pe lista de verificare.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.workorder.3.past': "Am pregătit materialele.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.parcel.1.past': "Am scanat fiecare colet.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.faults.1.past': "Am raportat defecțiunea.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.report.1.past': "Am scris un raport despre incident.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.observing.3.past': "Am scris asta în dosarul de îngrijire.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.privacy.2.past': "I-am transmis asistentei.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sick.3.past': "L-am sunat pe doctor.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.illness.1.past': { m: "Am anunțat că sunt bolnav.", f: "Am anunțat că sunt bolnavă.", x: "Am anunțat că m-am îmbolnăvit." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.service.3.past': "Am strâns masa.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.rounds.3.past': "Am completat săpunul.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.plantround.3.past': "Am notat valoarea.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.2.past': "Azi am lucrat opt ore.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bike.1.past': "Am venit cu bicicleta la muncă.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carpool.3.past': "Am coborât la gară.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.1.past': "Am început la șapte și jumătate (7:30).", // nieuw, nalezen // nagelezen AI 15 dec
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'c.donetoday.a.why': "Te întreabă dacă ai făcut podeaua: da, și ce ai mai făcut.", // nieuw, nalezen
-    'c.happened.a.why': "Te întreabă cine a văzut: tu, și ai anunțat deja.", // nieuw, nalezen
-    'c.yesterday.a.why': "Te întreabă unde ai fost: ți-a fost rău și ai sunat la ora șapte.", // nieuw, nalezen
-    'c.howwasit.a.why': "Te întreabă cum a mers: bine, și ce ați făcut.", // nieuw, nalezen
+    'c.donetoday.a.why': "Te întreabă dacă ai făcut podeaua: da, și ce ai mai făcut.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.a.why': "Te întreabă cine a văzut: tu, și ai anunțat deja.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.a.why': "Te întreabă unde ai fost: ți-a fost rău și ai sunat la ora șapte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.a.why': "Te întreabă cum a mers: bine, și ce ați făcut.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'c.because.a.why': "Te întreabă de ce suni: întârzii și motivul.", // nieuw, nalezen
-    'c.safereason.a.why': "Te întreabă de ce e ușa închisă: podeaua udă.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Te întreabă de ce e îngrădit holul: apă, deci ocolești.", // nieuw, nalezen
-    'c.askwhy.a.why': "Te întreabă de ce porți vestă: ca să te vadă șoferul.", // nieuw, nalezen
+    'c.because.a.why': "Te întreabă de ce suni: întârzii și motivul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.a.why': "Te întreabă de ce e ușa închisă: podeaua udă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.a.why': "Te întreabă de ce e îngrădit holul: apă, deci ocolești.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.a.why': "Te întreabă de ce porți vestă: ca să te vadă șoferul.", // nieuw, nalezen // nagelezen AI 15 dec
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'c.lastday.a.why': "Un rămas-bun cald în ultima zi.", // nieuw, nalezen
-    'c.photo.a.why': "Ce nu e în regulă: spus și arătat cu o poză.", // nieuw, nalezen
+    'c.lastday.a.why': "Un rămas-bun cald în ultima zi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.a.why': "Ce nu e în regulă: spus și arătat cu o poză.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'c.greetvisitor.a.why': "Te întreabă de drum: etajul și încotro s-o ia.", // nieuw, nalezen
-    'c.checkfirst.a.why': "Nu știi sigur: nicio promisiune, dar îl întrebi pe șef.", // nieuw, nalezen
-    'c.complaint.a.why': "Un client furios: o vorbă bună și șeful.", // nieuw, nalezen
-    'c.athome.a.why': "Te întreabă cât mai durează: cam o oră și ordine la final.", // nieuw, nalezen
+    'c.greetvisitor.a.why': "Te întreabă de drum: etajul și încotro s-o ia.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.a.why': "Nu știi sigur: nicio promisiune, dar îl întrebi pe șef.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.a.why': "Un client furios: o vorbă bună și șeful.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.a.why': "Te întreabă cât mai durează: cam o oră și ordine la final.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'c.feeding.a.why': "Te întreabă dacă i-ai hrănit: da, și adăpătorile verificate.", // nieuw, nalezen
-    'c.mucking.a.why': "Te întreabă de ce sunt ușile deschise: amestecarea eliberează gaz, așa că stai afară.", // nieuw, nalezen
-    'c.milking.a.why': "Te întreabă care vacă: numărul, și laptele ei nu intră în tanc.", // nieuw, nalezen
-    'c.farmhygiene.a.why': "Te întreabă dacă un prieten se poate uita: nu, și de ce.", // nieuw, nalezen
-    'c.kennel.a.why': "Te întreabă ce câine: numele și ce lesă să iei.", // nieuw, nalezen
-    'c.animalsafe.a.why': "Te întreabă dacă o poate mângâia: mai bine nu, și de ce.", // nieuw, nalezen
-    'c.sickanimal.a.why': "Te întreabă ce are: ce ai văzut, notat.", // nieuw, nalezen
-    'c.petowner.a.why': "Te întreabă cum a fost: a mâncat și s-a jucat.", // nieuw, nalezen
+    'c.feeding.a.why': "Te întreabă dacă i-ai hrănit: da, și adăpătorile verificate.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.a.why': "Te întreabă de ce sunt ușile deschise: amestecarea eliberează gaz, așa că stai afară.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.a.why': "Te întreabă care vacă: numărul, și laptele ei nu intră în tanc.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.a.why': "Te întreabă dacă un prieten se poate uita: nu, și de ce.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.a.why': "Te întreabă ce câine: numele și ce lesă să iei.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.a.why': "Te întreabă dacă o poate mângâia: mai bine nu, și de ce.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.a.why': "Te întreabă ce are: ce ai văzut, notat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.a.why': "Te întreabă cum a fost: a mâncat și s-a jucat.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'c.buffet.a.why': "Te întreabă de cafea: da, și imediat o cafetieră nouă.", // nieuw, nalezen
-    'c.linen.a.why': "Te întreabă de ce: o pată, și asta nu e pentru oaspeți.", // nieuw, nalezen
-    'c.knock.a.why': "Te roagă să vii mai târziu: desigur, și la ce oră.", // nieuw, nalezen
-    'c.lostfound.a.why': "Te întreabă de încărcător: din ce cameră, și îl predai.", // nieuw, nalezen
-    'c.campsite.a.why': "Te întreabă de gunoi: unde, și îl însoțești.", // nieuw, nalezen
-    'c.themepark.a.why': "Te roagă să încalci regula: un „nu” frumos, și de ce.", // nieuw, nalezen
-    'c.festival.a.why': "Te roagă să-l lași totuși să intre: nu decizi tu, și unde să meargă.", // nieuw, nalezen
-    'c.lostchild.a.why': "Un părinte îngrijorat: calm, o întrebare și un anunț.", // nieuw, nalezen
+    'c.buffet.a.why': "Te întreabă de cafea: da, și imediat o cafetieră nouă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.a.why': "Te întreabă de ce: o pată, și asta nu e pentru oaspeți.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.a.why': "Te roagă să vii mai târziu: desigur, și la ce oră.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.a.why': "Te întreabă de încărcător: din ce cameră, și îl predai.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.a.why': "Te întreabă de gunoi: unde, și îl însoțești.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.a.why': "Te roagă să încalci regula: un „nu” frumos, și de ce.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.a.why': "Te roagă să-l lași totuși să intre: nu decizi tu, și unde să meargă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.a.why': "Un părinte îngrijorat: calm, o întrebare și un anunț.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Basis" (u.basis, 5 December 2026).
-    'c.pronouns.a.why': "Te întreabă dacă sunt noi: da, și noi îi ajutăm.", // nieuw, nalezen
-    'c.haveandbe.a.why': "Ți se cere un moment: nu acum, spus politicos.", // nieuw, nalezen
-    'c.onetofour.a.why': "Te întreabă dacă sunteți trei: nu, și numărul corect.", // nieuw, nalezen
-    'c.mustcan.a.why': "Ți se cere ajutorul: da, și ce trebuie să faci.", // nieuw, nalezen
-    'c.fivetoeight.a.why': "Te întreabă câți: un număr, și cine sunt.", // nieuw, nalezen
-    'c.ninetotwelve.a.why': "Te întreabă dacă începi la zece: nu, și ora corectă.", // nieuw, nalezen
-    'c.fourteen.a.why': "Te întreabă câți ani ai: răspunsul dă un număr.", // nieuw, nalezen
-    'c.twenty.a.why': "Te întreabă dacă e multă muncă: da, dar nu e greu.", // nieuw, nalezen
+    'c.pronouns.a.why': "Te întreabă dacă ei sunt noi: da, și noi îi ajutăm.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.haveandbe.a.why': "Ți se cere un moment: nu acum, spus politicos.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a.why': "Te întreabă dacă sunteți trei: nu, și numărul corect.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a.why': "Ți se cere ajutorul: da, și ce trebuie să faci.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a.why': "Te întreabă câți: un număr, și cine sunt.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a.why': "Te întreabă dacă începi la zece: nu, și ora corectă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a.why': "Te întreabă câți ani ai: răspunsul dă un număr.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a.why': "Te întreabă dacă e multă muncă: da, dar nu e greu.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'c.housecall.a.why': "Cineva te întreabă ce o să faci: primul pas, și că o să explici.", // nieuw, nalezen
-    'c.boiler.a.why': "Ți se cere să deschizi centrala: nu, asta face tehnicianul.", // nieuw, nalezen
-    'c.solar.a.why': "O întrebare despre o lumină roșie: o defecțiune, și pe cine suni.", // nieuw, nalezen
-    'c.roof.a.why': "Cineva vrea să urce fără nimeni: nu, niciodată, și mai întâi hamul.", // nieuw, nalezen
-    'c.evcar.a.why': "Ți se cere să desfaci un cablu portocaliu: nu, n-ai autorizare.", // nieuw, nalezen
-    'c.apk.a.why': "O întrebare dacă a trecut: nu, și de ce.", // nieuw, nalezen
-    'c.carready.a.why': "O întrebare dacă mașina e gata: aproape, și ce mai rămâne.", // nieuw, nalezen
-    'c.ebike.a.why': "Ți se cere să peticești o roată: da, și primii pași.", // nieuw, nalezen
+    'c.housecall.a.why': "Cineva te întreabă ce o să faci: primul pas, și că o să explici.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.a.why': "Ți se cere să deschizi centrala: nu, asta face tehnicianul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.a.why': "O întrebare despre o lumină roșie: o defecțiune, și pe cine suni.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.a.why': "Cineva vrea să urce fără nimeni: nu, niciodată, și mai întâi hamul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.a.why': "Ți se cere să desfaci un cablu portocaliu: nu, n-ai autorizare.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.a.why': "O întrebare dacă a trecut: nu, și de ce.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.a.why': "O întrebare dacă mașina e gata: aproape, și ce mai rămâne.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.a.why': "Ți se cere să peticești o roată: da, și primii pași.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'c.goodsin.a.why': "Cineva te întreabă de o livrare caldă: nu, se trimite înapoi.", // nieuw, nalezen
-    'c.dough.a.why': "Cineva vrea să ia o tavă: nu, e fierbinte, și de ce.", // nieuw, nalezen
-    'c.meat.a.why': "Ți se spune că mașina de tocat s-a blocat: întâi oprită, niciodată mâna înăuntru.", // nieuw, nalezen
-    'c.fifo.a.why': "Cineva te întreabă ce cutie întâi: cea mai veche, și unde e.", // nieuw, nalezen
-    'c.restock.a.why': "Cineva te întreabă de pantofi purtați: nu înapoi în stoc, și cine decide.", // nieuw, nalezen
-    'c.stockcount.a.why': "Cineva te întreabă câte sunt: numărul, și diferența față de listă.", // nieuw, nalezen
-    'c.handscanner.a.why': "Cineva te întreabă de ce comanda e deschisă: ce ai sărit, și de ce.", // nieuw, nalezen
-    'c.freezer.a.why': "Ți se spune de o scurgere: nu atingi, și anunți imediat.", // nieuw, nalezen
+    'c.goodsin.a.why': "Cineva te întreabă de o livrare caldă: nu, se trimite înapoi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.a.why': "Cineva vrea să ia o tavă: nu, e fierbinte, și de ce.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.a.why': "Ți se spune că mașina de tocat s-a blocat: întâi oprită, niciodată mâna înăuntru.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.a.why': "Cineva te întreabă ce cutie întâi: cea mai veche, și unde e.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.a.why': "Cineva te întreabă de pantofi purtați: nu înapoi în stoc, și cine decide.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.a.why': "Cineva te întreabă câte sunt: numărul, și diferența față de listă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.a.why': "Cineva te întreabă de ce comanda e deschisă: ce ai sărit, și de ce.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.a.why': "Ți se spune de o scurgere: nu atingi, și anunți imediat.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

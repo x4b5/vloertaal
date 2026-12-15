@@ -16,7 +16,7 @@ const t: CultureTranslation = {
     's.cv.2': 'Am experiență în construcții.',
     's.cv.3': 'Vorbesc trei limbi.',
     'c.cv.q': 'Ai o referință?',
-    'c.cv.a': 'Da, fostul meu șef e referința mea.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.cv.a': 'Da, fostul meu șef e referința mea.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.interview': 'Interviul de angajare',
     'w.sollicitatiegesprek': 'interviul de angajare',
     'w.begroeten': 'a saluta',
@@ -65,7 +65,7 @@ const t: CultureTranslation = {
     's.agency.2': 'Mi se va prelungi misiunea?',
     's.agency.3': 'Când se termină misiunea mea?',
     'c.agency.q': 'Ți-ai transmis orele?',
-    'c.agency.a': 'Da, le-am transmis ieri în aplicație.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.agency.a': 'Da, le-am transmis ieri în aplicație.', // nieuw, nalezen // nagelezen AI 15 dec
     'u.papers': 'Locuința și actele',
     'l.bsn': 'BSN-ul și actele tale',
     'w.bsn': 'numărul de identificare (numărul de serviciu cetățean)',
@@ -127,7 +127,7 @@ const t: CultureTranslation = {
     's.phone.1': 'Telefonul meu e în dulăpior.',
     's.phone.2': 'Îmi închid telefonul.',
     's.phone.3': 'Am voie să fac o poză aici?',
-    'c.phone.q': 'Nu folosi telefonul lângă utilaj, bine?', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.phone.q': 'Nu folosi telefonul lângă utilaj, bine?', // nieuw, nalezen // nagelezen AI 15 dec
     'c.phone.a': 'Bine, trimit mesaje în pauză.',
     'l.smoking': 'Fumatul',
     'w.roken': 'a fuma',
@@ -251,7 +251,7 @@ const t: CultureTranslation = {
     's.leave.2': { m: 'Sunt liber de sărbătoarea legală?', f: 'Sunt liberă de sărbătoarea legală?', x: 'Am liber de sărbătoarea legală?' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     's.leave.3': 'Am o urgență acasă.',
     'c.leave.q': 'Când vrei să pleci în concediu?',
-    'c.leave.a': 'Vreau să plec în concediu trei săptămâni în iulie.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.leave.a': 'Vreau să plec în concediu trei săptămâni în iulie.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.illness': { m: 'Bolnav acasă', f: 'Bolnavă acasă', x: 'Acasă din cauza bolii' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     'w.ziekmelden': { m: 'a anunța că ești bolnav', f: 'a anunța că ești bolnavă', x: 'a anunța că te-ai îmbolnăvit' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     'w.betermelden': 'a anunța că te-ai făcut bine',
@@ -337,7 +337,7 @@ const t: CultureTranslation = {
     's.diploma.1': 'Am o diplomă din țara mea.',
     's.diploma.2': 'Această instruire e obligatorie?',
     's.diploma.3': 'Vreau să avansez în munca mea.',
-    'c.diploma.q': 'Vrei să urmezi un curs de formare?', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.diploma.q': 'Vrei să urmezi un curs de formare?', // nieuw, nalezen // nagelezen AI 15 dec
     'c.diploma.a': 'Da, te rog! Cine o plătește?',
     'u.health': 'Sănătatea',
     'l.doctor': 'Doctor sau 112?',
@@ -401,7 +401,7 @@ const t: CultureTranslation = {
     's.bike.2': 'Aprinde-ți lumina!',
     's.bike.3': 'Încuie-ți bicicleta.',
     'c.bike.q': 'Cum ajungi la muncă?',
-    'c.bike.a': 'Vin cu bicicleta. Fac douăzeci de minute.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.bike.a': 'Vin cu bicicleta. Fac douăzeci de minute.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.transit': 'Transport public și costuri de drum',
     'w.bus': 'autobuzul',
     'w.trein': 'trenul',
@@ -451,7 +451,7 @@ const t: CultureTranslation = {
     's.tools.2': 'Scara e sprijinită de schelă.',
     's.tools.3': 'Betonul e încă ud.',
     'c.tools.q': 'Unde e bormașina?',
-    'c.tools.a': 'Bormașina e în dubă, în spate.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.tools.a': 'Bormașina e în dubă, în spate.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.site': 'Siguranța pe șantier',
     'w.valbeveiliging': 'protecția împotriva căderii (hamul)',
     'w.last': 'încărcătura',
@@ -551,7 +551,7 @@ const t: CultureTranslation = {
     's.cleaning.2': 'Dau cu aspiratorul pe hol.',
     's.cleaning.3': 'Golește coșul de gunoi.',
     'c.cleaning.q': 'Ai terminat cu toaletele?',
-    'c.cleaning.a': 'Aproape. Mai am de făcut două.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.cleaning.a': 'Aproape. Mai am de făcut două.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.cleansafe': 'Curățenie în siguranță',
     'w.glad': 'alunecos',
     'w.bordje': 'semnul (panoul)',
@@ -950,7 +950,7 @@ const t: CultureTranslation = {
     's.understood.1': 'Puteți să-mi scrieți asta?',
     's.understood.2': 'Puteți să-mi arătați?',
     's.understood.3': 'Există o instrucțiune cu imagini?',
-    'c.understood.q': 'Întâi trebuie să faci ordine și apoi să împachetezi.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.understood.q': 'Întâi trebuie să faci ordine și apoi să împachetezi.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.understood.a': 'Deci trebuie să fac ordine întâi?',
     'l.keeplearning': 'Învață mai departe',
     'w.bibliotheek': 'biblioteca (publică)',
@@ -1077,7 +1077,7 @@ const t: CultureTranslation = {
     's.hours.2': 'Azi lucrez opt ore.',
     's.hours.3': 'Pauza durează o jumătate de oră.',
     'c.hours.q': 'La ce oră termini?',
-    'c.hours.a': 'Termin la patru și un sfert.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.hours.a': 'Termin la patru și un sfert.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.measures': 'Bani și măsuri',
     'w.euro': 'euro',
     'w.cent': 'centul',
@@ -1089,7 +1089,7 @@ const t: CultureTranslation = {
     's.measures.2': 'Cutia asta cântărește zece kilograme.',
     's.measures.3': 'Am numărat patruzeci de cutii.',
     'c.measures.q': 'Cât de lungă e scândura aia?',
-    'c.measures.a': 'Scândura are exact doi metri lungime.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.measures.a': 'Scândura are exact doi metri lungime.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.shelves': 'Cele vechi în față',
     'c.shelves.b': 'Când umpli rafturile, uită-te la data de pe produse. Pune produsele cu data cea mai apropiată în față, iar pe cele noi în spate. Clienții iau din față, așa că produsele vechi se vând primele. Un produs a expirat sau e deteriorat? Ia-l de pe raft și întreabă ce să faci cu el. Ține culoarele libere de cutii și cărucioare. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.',
     'c.shelves.p': 'Ce fac cu produsele expirate?',
@@ -1142,7 +1142,7 @@ const t: CultureTranslation = {
     's.aihelp.2': 'Este corect răspunsul acesta?',
     's.aihelp.3': 'Vă puteți uita puțin împreună cu mine?',
     'c.aihelp.q': { m: 'Ai scris asta singur?', f: 'Ai scris asta singură?', x: 'Ai scris asta tu?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
-    'c.aihelp.a': 'Da, am scris-o cu ajutorul AI.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.aihelp.a': 'Da, am scris-o cu ajutorul AI.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.aiprivate': 'Ce nu împărtășești',
     'w.persoonlijk': 'personal',
     'w.gegevens': 'datele (nume, adresă, număr)',
@@ -1224,7 +1224,7 @@ const t: CultureTranslation = {
     's.harvest.2': "În ce rând încep?", // nagelezen (2e lezing)
     's.harvest.3': "Lada e plină.", // nagelezen (2e lezing)
     'c.harvest.q': "Câte rânduri ai făcut?", // nagelezen (2e lezing)
-    'c.harvest.a': "Am făcut patru rânduri. Mai am de făcut două.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.harvest.a': "Am făcut patru rânduri. Mai am de făcut două.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.greensafe': "În siguranță în seră", // nagelezen (2e lezing)
     'w.spuitmiddelen': "pesticidele (substanțe chimice pentru plante)", // nagelezen (2e lezing)
     'w.bespoten': "stropit (cu pesticide)", // nagelezen (2e lezing)
@@ -1856,7 +1856,7 @@ const t: CultureTranslation = {
     's.siteday.2': "Șeful de șantier e în baracă.", // nieuw, nalezen // nagelezen AI 28 nov
     's.siteday.3': "Atenție, aici te poți împiedica.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.siteday.q': "Unde trebuie dus lemnul ăsta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.siteday.a': "Lemnul ăsta trebuie dus în containerul de la intrare.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.siteday.a': "Lemnul ăsta trebuie dus în containerul de la intrare.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.siteday': "Un șantier ordonat e un șantier sigur", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.b': "Pe șantier, curățenia face parte din muncă, pentru toți. Scândurile lăsate pe jos, cablurile și deșeurile îi fac pe oameni să se împiedice și să cadă. Așa că strânge la locul tău în timpul zilei, nu doar la sfârșit. Deșeurile se sortează: lemnul, piatra și metalul merg adesea în containere diferite. Nu știi sigur în care? Întreabă. Vezi un cui care iese în afară sau o gaură fără capac? Rezolvă dacă poți face asta în siguranță, sau spune-i șefului de șantier (de uitvoerder). Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.p': "Strâng eu asta. Așa nu se împiedică nimeni.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2300,7 +2300,7 @@ const t: CultureTranslation = {
     's.tiletools.2': "Tai placa cu mașina de tăiat plăci.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiletools.3': "Măsoară întâi cu metrul pliant.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiletools.q': "Unde e mixerul?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiletools.a': "Mixerul e la găleată, lângă ușă.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.tiletools.a': "Mixerul e la găleată, lângă ușă.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.tiletools': "Curăță sculele înainte să se întărească adezivul", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.b': "Adezivul pentru plăci și tencuiala se întăresc repede, și pe scule. Așa că spală imediat gletiera zimțată, mistria și mixerul într-o găleată cu apă, și înainte de pauză. Adezivul întărit nu mai iese, iar o gletieră zimțată cu adeziv întărit face dungi proaste. Nu turna apa murdară în chiuvetă sau în scurgere: se înfundă. Întreabă unde se poate arunca apa. Mixerul: ține-l cu ambele mâini și pornește-l încet. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.p': "Curăț repede gletiera zimțată.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2320,7 +2320,7 @@ const t: CultureTranslation = {
     's.tiling.2': "Pune o cruciuliță între plăci.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiling.3': "Trasează întâi linia de mijloc cu creionul.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiling.q': "De unde încep cu plăcile?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiling.a': "Începi din mijloc, de pe linia de mijloc.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.tiling.a': "Începi din mijloc, de pe linia de mijloc.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.tiling': "Începe de la linia de mijloc, cu puțin adeziv", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.b': "La plăci nu se începe dintr-un colț. Întâi trasezi linia de mijloc, cu un creion și cu nivela, și începi de acolo. Atunci plăcile tăiate de la cele două capete au aceeași mărime. Întinde doar atâta adeziv cât poți acoperi cu plăci în scurt timp. Adezivul care stă prea mult face o pieliță uscată, și atunci plăcile nu se lipesc bine. Pune o cruciuliță la fiecare încrucișare, ca toate rosturile să fie la fel. Verifică des cu nivela: o placă strâmbă e ușor de îndreptat acum, și greu mâine.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.p': "Nu întind prea mult adeziv deodată.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2383,7 +2383,7 @@ const t: CultureTranslation = {
     's.angles.2': "Măsoară unghiul cu echerul cu raportor.", // nieuw, nalezen // nagelezen AI 28 nov
     's.angles.3': "Țeava are forma unui cilindru.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.angles.q': "Câte grade are unghiul ăsta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.angles.a': "Unghiul are patruzeci și cinci de grade. E jumătate dintr-un unghi drept.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.angles.a': "Unghiul are patruzeci și cinci de grade. E jumătate dintr-un unghi drept.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.angles': "Verifică un colț mare cu 3, 4 și 5", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.b': "Pe șantier verifici des un unghi drept: un perete pe o podea, colțul unei camere. Un colț mic îl verifici cu un echer de tâmplărie sau cu un echer cu raportor. Pentru un colț mare există un truc vechi. Măsoară 3 metri pe o latură și 4 metri pe cealaltă latură, și fă un semn la amândouă. De la un semn la celălalt sunt exact 5 metri? Atunci unghiul are 90 de grade. Merge și mai mic: 30, 40 și 50 de centimetri.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.p': "Unghiul ăsta nu e drept.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2403,7 +2403,7 @@ const t: CultureTranslation = {
     's.size.2': "Volumul este lungimea înmulțită cu lățimea și cu înălțimea.", // nieuw, nalezen // nagelezen AI 28 nov
     's.size.3': "Zece milimetri fac un centimetru.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.size.q': "Câți metri pătrați are podeaua?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.size.a': "Podeaua are patru pe cinci metri. Sunt douăzeci de metri pătrați.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.size.a': "Podeaua are patru pe cinci metri. Sunt douăzeci de metri pătrați.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.size': "Calculează ce îți trebuie, apoi pune puțin în plus", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.b': "Câte plăci, câtă vopsea, cât nisip? Calculezi cu suprafața sau cu volumul. Suprafața: lungimea înmulțită cu lățimea, în metri pătrați. Volumul: lungimea înmulțită cu lățimea și cu înălțimea, în metri cubi. Măsoară totul în aceeași unitate: totul în metri sau totul în centimetri. Notează măsurile, nu le ține în minte. Apoi adaugă puțin în plus, pentru bucățile tăiate și pentru greșeli. Nu știi sigur? Roagă un coleg să-ți verifice calculul.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.p': "Notez măsurile.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2423,7 +2423,7 @@ const t: CultureTranslation = {
     's.paint.2': "Acoperă marginea cu bandă de mascare.", // nieuw, nalezen // nagelezen AI 28 nov
     's.paint.3': "Pune puțină vopsea în găletușă.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.paint.q': "Ce pensulă iau?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.paint.a': "Ia pensula lată pentru perete și pensula mică pentru colțuri.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.paint.a': "Ia pensula lată pentru perete și pensula mică pentru colțuri.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.paint': "Amestecă bine și vopsește de sus în jos", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.b': "Vopseaua care a stat o vreme e groasă pe fundul cutiei. Așa că amestec-o întâi bine, cu un băț de amestecat, până când culoarea e la fel peste tot. Nu vopsi din cutia mare: pune puțină vopsea în găletușă și închide din nou cutia. Așa vopseaua rămâne bună. Vopsește de sus în jos, ca picăturile să cadă pe vopsea udă și să le mai poți întinde cu pensula. Folosește pensula lată pentru perete și pensula mică pentru colțuri. La sfârșit, curăță imediat pensulele.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.p': "Întâi amestec bine vopseaua.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2443,7 +2443,7 @@ const t: CultureTranslation = {
     's.prep.2': "Șlefuiește lemnul până e neted.", // nieuw, nalezen // nagelezen AI 28 nov
     's.prep.3': "Mătură praful cu mătura mică.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.prep.q': "Pot să vopsesc deja?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.prep.a': "Nu, întâi trebuie să șlefuiești și să astupi gaura.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.prep.a': "Nu, întâi trebuie să șlefuiești și să astupi gaura.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.prep': "O vopsire bună începe înainte de vopsea", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.b': "Vopseaua nu se prinde bine pe murdărie, praf sau vopsea veche care se desprinde. Așa că întâi răzuiește vopseaua desprinsă cu răzuitoarea. Umple găurile cu chit și cu șpaclul, și lasă chitul să se usuce. Apoi șlefuiește până e neted. După șlefuire, mătură praful cu mătura mică, și de pe margini. La sfârșit, maschează ce trebuie să rămână curat, de exemplu ferestrele și prizele. Șlefuirea face praf fin: poartă o mască de praf și întreabă care. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.p': "Întâi șlefuim, apoi vopsim.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2463,7 +2463,7 @@ const t: CultureTranslation = {
     's.brick.2': "Netezește rostul cu rostuitorul.", // nieuw, nalezen // nagelezen AI 28 nov
     's.brick.3': "Curăță zidul cu peria de mână.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.brick.q': "Câte cărămizi mai ai?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.brick.a': "Mai am un palet. E destul pentru azi.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.brick.a': "Mai am un palet. E destul pentru azi.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.brick': "Ține zidul curat în timp ce lucrezi", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.b': "Mortarul e ud când pui cărămizile și se întărește în câteva ore. Așa că lucrează curat. Ia imediat cu mistria mortarul care iese din rost. Netezește rosturile cu rostuitorul când mortarul e puțin tare, nu când e încă ud. Apoi perie zidul cu peria de mână. Mortarul întărit pe fața unei cărămizi se scoate foarte greu. La sfârșitul zilei, acoperă partea de sus a zidului, ca ploaia să nu spele mortarul.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.p': "Netezesc rosturile.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2503,7 +2503,7 @@ const t: CultureTranslation = {
     's.wood.2': "Dă la rindea marginea până e netedă.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wood.3': "Lovește dalta cu maiul.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wood.q': "Ce fierăstrău îmi trebuie?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wood.a': "Îți trebuie fierăstrăul cu spate pentru bucata asta mică.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.wood.a': "Îți trebuie fierăstrăul cu spate pentru bucata asta mică.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.wood': "Prea scurt nu se mai repară", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.b': "Lemnul tăiat prea scurt nu mai poate fi făcut lung. Așa că măsoară de două ori și trage linia înainte să tai. Taie lângă linie, pe partea bucății de care nu ai nevoie. Ține lemnul nemișcat: pe un banc de lucru sau cu o clemă, nu pe genunchi. Lasă fierăstrăul să lucreze, cu mișcări lungi și calme. Împinge dalta departe de corp și de cealaltă mână. Și ține dalta și rindeaua ascuțite: o sculă tocită alunecă mai ușor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.p': "O mai măsor o dată.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2563,7 +2563,7 @@ const t: CultureTranslation = {
     's.fix.2': "Strânge bolțul cu cheia imbus.", // nieuw, nalezen // nagelezen AI 28 nov
     's.fix.3': "Ia șurubelnița dreaptă, nu pe cea în cruce.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.fix.q': "Cum fixez raftul ăsta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.fix.a': "Îl fixezi cu două dibluri și două șuruburi.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.fix.a': "Îl fixezi cu două dibluri și două șuruburi.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.fix': "Strâns, dar nu prea strâns", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.b': "Un șurub sau un bolț trebuie să fie strâns, dar nu prea strâns. Dacă strângi prea tare, se strică filetul sau crapă lemnul. Rotește până nu se mai mișcă, apoi oprește-te. La bormașina cu acumulator, rotește întâi inelul cu numere la un număr mic. Un raft pe perete are nevoie de dibluri potrivite pentru perete: piatra are nevoie de alte dibluri decât un perete subțire din plăci. Adezivul are nevoie de timp: presează piesele una pe alta, ține-le cu o clemă și așteaptă până se usucă adezivul.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.p': "E bine fixat raftul?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2643,7 +2643,7 @@ const t: CultureTranslation = {
     's.upkeep.2': "Șterge uleiul cu o cârpă.", // nieuw, nalezen // nagelezen AI 28 nov
     's.upkeep.3': "Nu îndrepta niciodată pistolul de aer comprimat spre cineva.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.upkeep.q': "Când gresăm mașina?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.upkeep.a': "Gresăm mașina în fiecare luni, înainte de prima tură.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.upkeep.a': "Gresăm mașina în fiecare luni, înainte de prima tură.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.upkeep': "O mașină curată își arată problemele", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.b': "Întreținerea mică face des parte din muncă: șters, uns cu ulei și gresat. Fă asta doar când mașina e oprită și când ai învățat cum. O mașină curată e ușor de verificat: vezi imediat o scurgere sau o piesă slăbită. Uleiul pe jos e alunecos. Pune o tavă de scurgere sub locul unde curge, șterge podeaua și spune-i șefului de echipă. Aruncă cârpele cu ulei în coșul special. Nu îndrepta niciodată pistolul de aer comprimat spre o persoană și nu-ți curăța niciodată hainele sau pielea cu el. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.p': "Mașina pierde ulei.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2665,7 +2665,7 @@ const t: CultureTranslation = {
     's.wiring.2': "Fixează firele în clema de conexiune.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wiring.3': "Cablurile merg în canalul pentru cabluri.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wiring.q': "Care fir unde merge?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wiring.a': "Maro merge la maro și albastru merge la albastru.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.wiring.a': "Maro merge la maro și albastru merge la albastru.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.wiring': "Culorile spun ce face un fir", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.b': "Într-o clădire, firele au culori fixe. Maro (uneori negru sau gri) aduce curentul. Albastru merge înapoi. Verde-galben e împământarea: îi protejează pe oameni și nu se folosește niciodată pentru altceva. Leagă aceeași culoare la aceeași culoare. Dezizolează doar cât intră în clemă: nu are voie să iasă cupru gol. Împinge firul înăuntru, apoi trage ușor de el ca să verifici că e fixat. Nu știi sigur care fir e care? Oprește-te și întreabă.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.p': "Ce culoare are împământarea?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2787,7 +2787,7 @@ const t: CultureTranslation = {
     's.handling.2': "Cârligul de ridicare e bine închis?", // nieuw, nalezen // nagelezen AI 28 nov
     's.handling.3': "Împinge căruciorul cu piese, nu-l trage.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.handling.q': "Am voie să stau sub palan?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.handling.a': "Nu, nu ai voie niciodată să stai sub o sarcină suspendată.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.handling.a': "Nu, nu ai voie niciodată să stai sub o sarcină suspendată.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handling': "Lasă palanul să facă munca grea", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.b': "Piesele grele se ridică cu un palan sau cu un dispozitiv de ridicare, nu cu spatele. Verifică cârligul înainte să ridici: clapeta de siguranță trebuie să se închidă. Ridică încet și ține mâinile și picioarele departe de sarcină. Nu sta și nu trece niciodată pe sub o sarcină suspendată. Folosește masa rotativă ca să întorci o piesă: atunci nu trebuie să-ți răsucești spatele. Împinge un cărucior sau un container cu role: vezi unde mergi, iar spatele tău muncește mai puțin. Folosește un palan doar când ai învățat cum. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.p': "Folosesc palanul.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2829,7 +2829,7 @@ const t: CultureTranslation = {
     's.sowing.2': "Pune butașul în pământul pentru ghivece.", // nieuw, nalezen // nagelezen AI 28 nov
     's.sowing.3': "Dă-le plantelor tinere puțină apă.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sowing.q': "Cât de adânc trebuie pusă sămânța?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.sowing.a': "Sămânța trebuie pusă la o jumătate de centimetru, nu mai adânc.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.sowing.a': "Sămânța trebuie pusă la o jumătate de centimetru, nu mai adânc.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.sowing': "Plantele mici au nevoie de o mână blândă", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.b': "Plantele tinere sunt slabe. Ține un butaș sau un răsad de o frunză, nu de tulpină: o frunză crește la loc, o tulpină ruptă nu. Apasă pământul ușor, nu tare. Udă încet, cu un jet fin, ca să nu fie spălate semințele. Lucrează cu mâini curate și tăvi curate: plantele tinere se îmbolnăvesc ușor. Scrie data și felul plantei pe fiecare tavă, ca toată lumea să știe ce e în ea.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.p': "Îl țin de frunză.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -3012,7 +3012,7 @@ const t: CultureTranslation = {
     's.pruning.2': "Creanga asta e uscată. Tai-o cu fierăstrăul.", // nieuw, nalezen // nagelezen AI 28 nov
     's.pruning.3': "Pune crengile grămadă.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.q': "Ce crengi trebuie tăiate?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.pruning.a': "Trebuie tăiate doar crengile uscate.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.pruning.a': "Trebuie tăiate doar crengile uscate.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.pruning': "O tăietură curată se vindecă cel mai bine", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.b': "Taie cu o foarfecă ascuțită și curată. O tăietură curată se vindecă repede; o creangă ruptă se îmbolnăvește. Taie chiar deasupra unui mugure sau a unei crengi laterale și nu lăsa o bucată lungă. Întâi taie crengile uscate și rupte. Ține cealaltă mână departe de lame. Poartă mănuși: unele plante au spini sau îți înroșesc pielea. Curăță foarfeca după lucru.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.p': "Unde trebuie să tai?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3032,7 +3032,7 @@ const t: CultureTranslation = {
     's.hedge.2': "Tunde gardul viu frumos și drept.", // nieuw, nalezen // nagelezen AI 28 nov
     's.hedge.3': "Du resturile vegetale cu roaba.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.q': "Cât de înalt trebuie să rămână gardul viu?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.hedge.a': "Gardul viu trebuie să rămână până la sfoară, nu mai jos.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.hedge.a': "Gardul viu trebuie să rămână până la sfoară, nu mai jos.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.hedge': "Caută întâi cuiburi", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.b': "Primăvara și vara, păsările își fac cuiburi în gardurile vii și în tufișuri. Cuiburile pe care le folosesc păsările sunt protejate. Așa că uită-te în gardul viu înainte să tai. Vezi un cuib cu ouă sau cu pui? Nu tăia acolo și spune-i șefului. Ține mașina de tuns gardul viu cu ambele mâini. Stai bine pe pământ sau pe o scară bună, niciodată pe un scaun sau pe o găleată. Ține cablul în spatele tău.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.p': "Aici e un cuib.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3066,7 +3066,7 @@ const t: CultureTranslation = {
     'w.onkruid': "buruienile (plante care trebuie scoase)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.wieden': "a plivi (a smulge buruienile)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.schoffel': "sapa", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.perk': "stratul de flori", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'w.perk': "stratul de flori", // nieuw, nalezen // nagelezen AI 15 dec
     'w.onkruidbrander': "arzătorul de buruieni (omoară buruienile cu căldură)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.wortel': "rădăcina (unei plante)", // nieuw, nalezen // nagelezen AI 28 nov
     's.weeding.1': "Smulge buruienile cu tot cu rădăcină.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3093,7 +3093,7 @@ const t: CultureTranslation = {
     's.planting.2': "Pune copacul drept, lângă tutore.", // nieuw, nalezen // nagelezen AI 28 nov
     's.planting.3': "Dă multă apă plantelor noi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.q': "Unde se pune planta asta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.planting.a': "Planta asta se pune în spatele stratului de flori, lângă zid.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.planting.a': "Planta asta se pune în spatele stratului de flori, lângă zid.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.planting': "Sub pământ: cabluri și conducte", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.b': "Sub iarbă și sub pavaj sunt des cabluri și conducte: pentru curent, gaz, apă și internet. Așa că sapă cu grijă. Vezi o bandă colorată sau o placă de plastic în pământ, sau dai de ceva tare? Oprește-te din săpat și spune-i șefului. Nu continua niciodată să sapi cu forța. Ridicați împreună un copac greu sau un balot de pământ mare, cu genunchii îndoiți. Dă apă unei plante noi chiar în aceeași zi. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.p': "Dau de ceva tare.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3174,7 +3174,7 @@ const t: CultureTranslation = {
     's.visitors.2': "Poftiți ecusonul de vizitator.", // nieuw, nalezen // nagelezen AI 28 nov
     's.visitors.3': "Vă conduc la lift.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.q': "Unde îmi pot lăsa haina?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.visitors.a': "Vă puteți lăsa haina la garderobă, lângă lift.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.visitors.a': "Vă puteți lăsa haina la garderobă, lângă lift.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.visitors': "Fiecare vizitator se înregistrează", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.b': "Fiecare vizitator își scrie numele pe listă sau se înregistrează pe ecran și primește un ecuson de vizitator. Așa știi cine e în clădire. Asta e important când e un incendiu: toată lumea trebuie să iasă, iar cineva verifică lista. La sfârșitul vizitei, vizitatorul dă ecusonul înapoi. Nu lăsa să intre după tine oameni pe care nu-i cunoști: întreabă-i politicos la cine au venit. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.p': "La cine ați venit?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3194,7 +3194,7 @@ const t: CultureTranslation = {
     's.mailroom.2': "Pune scrisorile în căsuța poștală potrivită.", // nieuw, nalezen // nagelezen AI 28 nov
     's.mailroom.3': "Coletul ăsta e deteriorat.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.q': "Pentru cine e coletul ăsta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.mailroom.a': "Coletul e pentru Financiar, la etajul doi.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.mailroom.a': "Coletul e pentru Financiar, la etajul doi.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.mailroom': "Poșta e privată", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.b': "Poșta și coletele sunt private. Nu deschide niciodată o scrisoare sau un colet pentru altcineva. Verifică numele și departamentul pe fiecare plic sau colet și pune-l în căsuța poștală potrivită. Când un curier aduce un colet, uită-te la el înainte să semnezi: e deteriorat? Notează asta. E un colet ciudat: miroase, curge din el sau nu are expeditor? Nu-l deschide și spune-i șefului. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.p': "Cutia e udă și ruptă.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3417,7 +3417,7 @@ const t: CultureTranslation = {
     's.firstaid.2': "Adu defibrilatorul de la recepție.", // nieuw, nalezen // nagelezen AI 28 nov
     's.firstaid.3': "Nu respiră. Încep resuscitarea.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.q': "Unde e defibrilatorul?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.a': "Defibrilatorul e la intrare, lângă lift.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.firstaid.a': "Defibrilatorul e la intrare, lângă lift.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.firstaid': "Sună la 112, începe resuscitarea, adu defibrilatorul", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.b': "Cineva cade și nu reacționează? Sună imediat la 112 sau roagă pe altcineva să sune. Verifică dacă persoana respiră normal. Dacă nu: începe resuscitarea și roagă pe cineva să aducă defibrilatorul. Defibrilatorul vorbește și îți spune ce să faci; nu poți greși. Continuă până preiau cei de pe ambulanță. Ai făcut un curs de prim ajutor? Spune-le colegilor, ca să știe pe cine să cheme.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.p': "Sună la 112 și adu defibrilatorul.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3721,7 +3721,7 @@ const t: CultureTranslation = {
     's.yard.2': "Pot să văd cardul dumneavoastră de deșeuri?", // nieuw, nalezen // nagelezen AI 28 nov
     's.yard.3': "Întâi treceți cu mașina peste cântarul pod.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.q': "Unde se pune salteaua asta?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.yard.a': "Salteaua asta se pune în containerul pentru deșeuri voluminoase, în spate.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.yard.a': "Salteaua asta se pune în containerul pentru deșeuri voluminoase, în spate.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.yard': "Ajută, dar ține centrul în siguranță", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.b': "La centrul de colectare le spui vizitatorilor unde merge gunoiul lor și verifici dacă e sortat bine. Vorbește prietenos: mulți oameni vin doar de câteva ori pe an și nu știu regulile. Ține copiii și vizitatorii departe de mașini și de marginea containerelor înalte. Ridicați lucrurile grele împreună sau lasă vizitatorul să-și care singur lucrurile. Aduce cineva ceva ce nu cunoști? Întreabă înainte să intre în container. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.p': "Asta merge în containerul patru.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3798,7 +3798,7 @@ const t: CultureTranslation = {
     'w.billendoekje': "șervețelul umed", // nieuw, nalezen // nagelezen AI 28 nov
     'w.potje': "olița", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zindelijk': "obișnuit cu oliță (copilul poate folosi toaleta)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.nappies.1': "Mă duc să-l schimb pe Sem.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.nappies.1': "Mă duc să-l schimb pe Sem.", // nieuw, nalezen // nagelezen AI 15 dec
     's.nappies.2': "Spală-te pe mâini după ce schimbi un scutec.", // nieuw, nalezen // nagelezen AI 28 nov
     's.nappies.3': "Nu lăsa niciodată un copil singur pe masa de înfășat.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.nappies.q': "Când ai schimbat-o pe Noor?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3860,7 +3860,7 @@ const t: CultureTranslation = {
     'w.buitenspelen': "a se juca afară", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.1': "Mergem să ne jucăm afară. Gecile pe voi!", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.2': "Strânge jucăriile.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.playtime.3': "Pe tobogan are voie câte un singur copil.", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.playtime.3': "Pe tobogan are voie câte un singur copil.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.playtime.q': "Pot să mă joc cu puzzle-ul?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime.a': "Da, la masă. Apoi îl strângi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime': "Joacă sigură: uită-te, numără, verifică", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3917,7 +3917,7 @@ const t: CultureTranslation = {
     'w.diarree': "diareea", // nieuw, nalezen // nagelezen AI 28 nov
     'w.overgeven': "a vomita", // nieuw, nalezen // nagelezen AI 28 nov
     'w.allergielijst': "lista cu alergii", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.adrenalinepen': "stiloul injector cu adrenalină (un stilou injector cu medicament pentru o alergie puternică)", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'w.adrenalinepen': "stiloul injector cu adrenalină (un stilou injector cu medicament pentru o alergie puternică)", // nieuw, nalezen // nagelezen AI 15 dec
     'w.temperaturen': "a lua temperatura", // nieuw, nalezen // nagelezen AI 28 nov
     's.sickchild.1': "Sem are febră. Îl sun pe tatăl lui.", // nieuw, nalezen // nagelezen AI 28 nov
     's.sickchild.2': "Uită-te pe lista cu alergii înainte de masă.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3925,7 +3925,7 @@ const t: CultureTranslation = {
     'c.sickchild.q': "Ce face Jip?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sickchild.a': "E foarte fierbinte. Îi iau temperatura.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sickchild': "Un copil bolnav: spune, nu ghici", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.sickchild.b': "Urmărește cum se simt copiii. E un copil fierbinte, foarte obosit, vomită sau are o iritație pe piele? Ia-i temperatura, spune-i colegului și sună-i pe părinți. Dă un medicament doar cu permisiunea scrisă a părinților și notează ce ai dat și când. Trebuie să știi ce copii au o alergie și unde e medicamentul lor. Un copil cu o reacție alergică puternică: folosește stiloul injector cu adrenalină dacă ai învățat cum și sună la 112. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.sickchild.b': "Urmărește cum se simt copiii. E un copil fierbinte, foarte obosit, vomită sau are o iritație pe piele? Ia-i temperatura, spune-i colegului și sună-i pe părinți. Dă un medicament doar cu permisiunea scrisă a părinților și notează ce ai dat și când. Trebuie să știi ce copii au o alergie și unde e medicamentul lor. Un copil cu o reacție alergică puternică: folosește stiloul injector cu adrenalină dacă ai învățat cum și sună la 112. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.sickchild.p': "Copilul dumneavoastră e bolnav. Puteți veni să-l luați?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sickchild.s': "O mamă zice: „Dă-i un sirop pentru febră la ora două.” Nu e niciun formular. Ce faci?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sickchild.o1': "O rogi să semneze întâi formularul.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4067,7 +4067,7 @@ const t: CultureTranslation = {
     's.rawcooked.3': "Acoperă recipientele din camera frigorifică.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.rawcooked.q': "Sosul ăsta e fără gluten?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.rawcooked.a': "Nu știu sigur. Mă uit pe lista de alergeni.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.rawcooked': "Mâncarea crudă și cea gata de mâncat nu se ating niciodată", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.rawcooked': "Mâncarea crudă și cea gata de mâncat nu se ating niciodată", // nieuw, nalezen // nagelezen AI 15 dec
     'c.rawcooked.b': "Carnea, peștele și ouăle crude pot avea microbi. Ține-le departe de mâncarea care e gata de mâncat. Folosește alt tocător și alt cuțit, sau codul de culori al bucătăriei tale, și spală-te pe mâini după ce atingi mâncare crudă. Carnea crudă se pune jos în frigider, ca să nu picure pe altă mâncare. Acoperă mâncarea și pune data pe ea. La alergii, o urmă poate fi de ajuns: folosește ustensile curate. Un restaurant trebuie să le poată spune oaspeților ce alergeni are un fel de mâncare: uită-te pe lista de alergeni. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.rawcooked.p': "Care tocător e pentru carne crudă?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.rawcooked.s': "Ai tăiat pui crud. Acum trebuie să tai roșii pentru o salată. Ce faci?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4129,7 +4129,7 @@ const t: CultureTranslation = {
     'c.washing.q': "Azi nu vreau să fac duș.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.washing.a': "E în regulă. Vă ajut la chiuvetă?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.washing': "Întreabă întâi, acoperă și lasă-l să aleagă", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.washing.b': "Să speli pe cineva e ceva foarte personal. Spune ce urmează să faci și întreabă întâi. Acoperă cu un prosop părțile corpului pe care nu le speli. Închide ușa sau perdeaua. Lasă clientul să aleagă: dușul sau spălatul la chiuvetă, și ce haine să poarte. Lasă clientul să facă ce mai poate face, chiar dacă merge mai încet. Clientul spune nu? Nu-l forța. Încearcă mai târziu, oferă altceva și spune-i asistentei.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.washing.b': "Să speli pe cineva e ceva foarte personal. Spune ce urmează să faci și întreabă întâi. Acoperă cu un prosop părțile corpului pe care nu le speli. Închide ușa sau perdeaua. Lasă clientul să aleagă: dușul sau spălatul la chiuvetă, și ce haine să poarte. Lasă clientul să facă ce mai poate face, chiar dacă merge mai încet. Clientul spune nu? Nu-l forța. Încearcă mai târziu, oferă altceva și spune-i asistentei.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.washing.p': "Ce ați vrea să purtați azi?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.washing.s': "O clientă spune că azi nu vrea să fie spălată. Ce faci?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.washing.o1': "Accepți și îi spui asistentei.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4149,7 +4149,7 @@ const t: CultureTranslation = {
     'c.observing.q': "E ceva deosebit cu doamna Jansen?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.observing.a': "Da. Azi aproape că n-a făcut pipi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.observing': "Scrie ce vezi, nu ce crezi", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.observing.b': "Ce scrii în dosarul de îngrijire citește colegul următor. Scrie fapte: ce ai văzut, auzit sau măsurat, și când. Nu „Mevrouw is lastig”, ci „Mevrouw wilde niet eten en duwde het bord weg.” Scrie în aceeași zi, cu propoziții scurte. Nu știi bine cum să scrii asta în olandeză? Spune-i asistentei și scrieți împreună. Uită-te la piele când speli pe cineva: o pată roșie care nu dispare poate fi începutul unei escare. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.observing.b': "Ce scrii în dosarul de îngrijire citește colegul următor. Scrie fapte: ce ai văzut, auzit sau măsurat, și când. Nu „Mevrouw is lastig”, ci „Mevrouw wilde niet eten en duwde het bord weg.” Scrie în aceeași zi, cu propoziții scurte. Nu știi bine cum să scrii asta în olandeză? Spune-i asistentei și scrieți împreună. Uită-te la piele când speli pe cineva: o pată roșie care nu dispare poate fi începutul unei escare. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.observing.p': "Scriu ce am văzut.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.observing.s': "O clientă a fost furioasă în timpul spălatului. Trebuie să scrii asta în dosar. Ce faci?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.observing.o1': "Scrii ce a spus și ce a făcut, și când.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4224,7 +4224,7 @@ const t: CultureTranslation = {
     'w.diepvries': "congelatorul", // nieuw, nalezen // nagelezen AI 28 nov
     'w.uitpakken': "a despacheta", // nieuw, nalezen // nagelezen AI 28 nov
     'w.schapkaartje': "eticheta de raft (eticheta cu prețul de pe raft)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.facing.1': "Fă întâi raftul frigorific și apoi restul.", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.facing.1': "Fă întâi raftul frigorific și apoi restul.", // nieuw, nalezen // nagelezen AI 15 dec
     's.facing.2': "Pune totul frumos în față.", // nieuw, nalezen // nagelezen AI 28 nov
     's.facing.3': "Redu prețul la produsele de azi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.facing.q': "Ai terminat cu raftul frigorific?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4624,7 +4624,7 @@ const t: CultureTranslation = {
     'c.device.q': "Pot să pun aplicația asta pe telefonul de serviciu?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a': "Întreabă întâi la departamentul IT.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vacancy': "Sună sau trimite un mesaj scurt", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.vacancy.b': "Citește bine anunțul: orele, locul și ce trebuie să ai, de exemplu permis de conducere sau un certificat. Nu trebuie să ai totul: dacă ai cea mai mare parte, încearcă oricum. Sună sau scrie un mesaj scurt: spune-ți numele, pentru ce post și de ce îl vrei. Nu plăti niciodată bani ca să primești un loc de muncă și nu trimite niciodată codurile tale de acces pentru un anunț.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.vacancy.b': "Citește bine anunțul: orele, locul și ce trebuie să ai, de exemplu permis de conducere sau un certificat. Nu trebuie să ai totul: dacă ai cea mai mare parte, încearcă oricum. Sună sau scrie un mesaj scurt: spune-ți numele, pentru ce post și de ce îl vrei. Nu plăti niciodată bani ca să primești un loc de muncă și nu trimite niciodată codurile tale de acces pentru un anunț.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vacancy.p': "Nu am diplomă, dar am multă experiență.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vacancy.s': "Un anunț cere 3 ani de experiență. Tu ai 2 ani. Ce faci?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vacancy.o1': "Aplici oricum și spui ce știi să faci.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4814,17 +4814,17 @@ const t: CultureTranslation = {
     'c.vog.q': "Agenția cere un VOG. Îl ai deja?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Nu. Încă aștept e-mailul de la Justis.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Indicatoare de siguranță", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodentoegang': "accesul interzis (un indicator rotund roșu pe o ușă sau un gard: nu ai voie să intri)", // gewijzigd 29 nov (vloerwoorden), nalezen
-    'w.oordoppen': "dopurile de urechi (un indicator rotund albastru cu urechi spune: poartă-le aici)", // gewijzigd 29 nov (vloerwoorden), nalezen
-    'w.hoogspanning': "înaltă tensiune (un indicator galben cu un fulger negru: pericol, curent)", // gewijzigd 29 nov (vloerwoorden), nalezen
-    'w.pijl': "săgeata (pe un indicator verde arată drumul spre ieșire)", // gewijzigd 29 nov (vloerwoorden), nalezen
-    'w.alleenpersoneel': "doar pentru personal (un anunț pe o ușă: intră doar oamenii care lucrează aici)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.verbodentoegang': "accesul interzis (un indicator rotund roșu pe o ușă sau un gard: nu ai voie să intri)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.oordoppen': "dopurile de urechi (un indicator rotund albastru cu urechi spune: poartă-le aici)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hoogspanning': "înaltă tensiune (un indicator galben cu un fulger negru: pericol, curent)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.pijl': "săgeata (pe un indicator verde arată drumul spre ieșire)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.alleenpersoneel': "doar pentru personal (un anunț pe o ușă: intră doar oamenii care lucrează aici)", // nieuw, nalezen // nagelezen AI 15 dec
     'w.pictogram': "pictograma (un desen simplu care spune ceva fără cuvinte)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Un indicator rotund roșu înseamnă: asta e interzis.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Un indicator albastru spune ce trebuie să faci.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Urmează săgețile verzi până la ieșirea de urgență.", // gewijzigd 29 nov (vloerwoorden), nalezen
+    's.safetysigns.3': "Urmează săgețile verzi până la ieșirea de urgență.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.safetysigns.q': "Ce înseamnă indicatorul ăsta galben?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Atenție, înaltă tensiune. Nu atinge.", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'c.safetysigns.a': "Atenție, înaltă tensiune. Nu atinge.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.substances': "Substanțe periculoase", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "masca de praf (îți acoperă nasul și gura)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "toxic, otrăvitor", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4838,7 +4838,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Produsul ăsta e toxic?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "Asta scrie în fișa cu date de securitate. Mă uit acum.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "Focul", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.ruiken': "a mirosi (de exemplu fum)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.ruiken': "a mirosi (de exemplu fum)", // nieuw, nalezen // nagelezen AI 15 dec
     'w.zuurstof': "oxigenul (e în aer; focul are nevoie de el)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "a stinge (un foc)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "pătura antiincendiu", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4857,7 +4857,7 @@ const t: CultureTranslation = {
     'w.signaalgever': "semnalizatorul (persoana care îi face macaragiului semne cu mâna)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.hijsen': "a ridica (o încărcătură cu macaraua)", // nieuw, nalezen // nagelezen AI 28 nov
     's.permitwork.1': "Fără autorizație de lucru nu începem.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.permitwork.2': "Întâi facem măsurarea gazelor. Abia apoi intrăm în spațiul închis.", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.permitwork.2': "Întâi facem măsurarea gazelor. Abia apoi intrăm în spațiul închis.", // nieuw, nalezen // nagelezen AI 15 dec
     's.permitwork.3': "Uită-te la semnalizator: ridică, coboară, stop.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.q': "Cine stă afară lângă rezervor?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a': { m: "Eu. Eu sunt supraveghetorul de la intrare.", f: "Eu. Eu sunt supraveghetoarea de la intrare.", x: "Eu. Eu stau de pază la intrare." }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -4902,26 +4902,26 @@ const t: CultureTranslation = {
     'c.permitwork.o3': "Aștepți câteva minute, apoi te uiți.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.w': "Gazul care i-a făcut rău colegului tău îți poate face rău și ție. Multe victime din rezervoare au fost oameni care voiau să ajute. După alarmă vine ajutor cu protecție.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'l.height': "Lucrul la înălțime", // nieuw, nalezen
-    'w.klimmen': "a urca (pe o scară sau pe o schelă)", // nieuw, nalezen
-    'w.trede': "treapta (la scară: partea pe care stai)", // nieuw, nalezen
-    'w.leuning': "balustrada, mâna curentă (te ții de ea și te oprește să cazi)", // nieuw, nalezen
-    'w.wiebelen': "a se clătina (se mișcă, nu stă fix)", // nieuw, nalezen
-    'w.rand': "marginea (unui acoperiș, a unui planșeu sau a unei găuri: poți cădea de acolo)", // nieuw, nalezen
-    'w.hoogwerker': "nacela (o mașină cu un coș care te ridică)", // nieuw, nalezen
-    's.height.1': "Nu sta pe treptele de sus.", // nieuw, nalezen
-    's.height.2': "Aici nu e balustradă. Stai departe de margine.", // nieuw, nalezen
-    's.height.3': "Lucrarea asta durează mult. Luăm nacela.", // nieuw, nalezen
-    'c.height.q': "Scara se clatină. Mi-o ții puțin?", // nieuw, nalezen
-    'c.height.a': "Da. O țin până cobori.", // nieuw, nalezen
-    'c.height': "Scara e pentru treburi scurte", // nieuw, nalezen
-    'c.height.b': "Căderea de la înălțime e una dintre cele mai frecvente cauze ale accidentelor grave de muncă. O scară e pentru lucrări scurte și ușoare. Pentru lucrări mai lungi, firma îți dă o schelă sau o nacelă (hoogwerker). Pune scara pe o podea dreaptă și tare. Se clatină? Coboară și așaz-o bine. Tot nu e stabilă? Roagă un coleg să ți-o țină. Urcă cu fața spre scară și păstrează trei puncte de sprijin: două picioare și o mână, sau două mâini și un picior. Nu sta pe treptele de sus. Lângă o margine de unde poți cădea trebuie să fie o balustradă, altfel porți protecție împotriva căderii. Nu ți se pare sigur? Spune asta înainte să urci. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.height.p': "Cine ține scara?", // nieuw, nalezen
-    'c.height.s': "Trebuie să lucrezi sus pe un perete timp de două ore. E doar o scară. Ce faci?", // nieuw, nalezen
-    'c.height.o1': "Ceri o schelă sau o nacelă.", // nieuw, nalezen
-    'c.height.o2': "Iei scara: e mai repede.", // nieuw, nalezen
-    'c.height.o3': "Pui scara pe o masă, ca să ajungi mai sus.", // nieuw, nalezen
-    'c.height.w': "O scară e pentru o treabă scurtă și ușoară. Două ore pe scară te obosesc, iar oamenii obosiți cad. O schelă sau o nacelă e mai sigură.", // nieuw, nalezen
+    'l.height': "Lucrul la înălțime", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.klimmen': "a urca (pe o scară sau pe o schelă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.trede': "treapta (la scară: partea pe care stai)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.leuning': "balustrada, mâna curentă (te ții de ea și te oprește să cazi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wiebelen': "a se clătina (se mișcă, nu stă fix)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rand': "marginea (unui acoperiș, a unui planșeu sau a unei găuri: poți cădea de acolo)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hoogwerker': "nacela (o mașină cu un coș care te ridică)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.height.1': "Nu sta pe treptele de sus.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.height.2': "Aici nu e balustradă. Stai departe de margine.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.height.3': "Lucrarea asta durează mult. Luăm nacela.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.q': "Scara se clatină. Mi-o ții puțin?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.a': "Da. O țin până cobori.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height': "Scara e pentru treburi scurte", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.b': "Căderea de la înălțime e una dintre cele mai frecvente cauze ale accidentelor grave de muncă. O scară e pentru lucrări scurte și ușoare. Pentru lucrări mai lungi, firma îți dă o schelă sau o nacelă (hoogwerker). Pune scara pe o podea dreaptă și tare. Se clatină? Coboară și așaz-o bine. Tot nu e stabilă? Roagă un coleg să ți-o țină. Urcă cu fața spre scară și păstrează trei puncte de sprijin: două picioare și o mână, sau două mâini și un picior. Nu sta pe treptele de sus. Lângă o margine de unde poți cădea trebuie să fie o balustradă, altfel porți protecție împotriva căderii. Nu ți se pare sigur? Spune asta înainte să urci. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.p': "Cine ține scara?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.s': "Trebuie să lucrezi sus pe un perete timp de două ore. E doar o scară. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.o1': "Ceri o schelă sau o nacelă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.o2': "Iei scara: e mai repede.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.o3': "Pui scara pe o masă, ca să ajungi mai sus.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.w': "O scară e pentru o treabă scurtă și ușoară. Două ore pe scară te obosesc, iar oamenii obosiți cad. O schelă sau o nacelă e mai sigură.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie", the fourth own unit of Productie (23 November 2026).
     'u.process': "Operator în industria de proces", // nieuw, nalezen // nagelezen AI 28 nov
     'l.plantround': "Runda și camera de comandă", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5078,7 +5078,7 @@ const t: CultureTranslation = {
     'c.mixlab.q': "Șarja a fost aprobată?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mixlab.a': "Încă nu. Laboratorul testează proba.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.discrimination': "Te tratează nedrept? Nu e vina ta", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.discrimination.b': "Discriminare înseamnă că te tratează altfel sau mai rău din cauza a ceea ce ești: originea ta, culoarea pielii, religia, genul, vârsta, un handicap sau persoana pe care o iubești. Intimidarea înseamnă, de exemplu, atingeri nedorite, remarci sexuale, amenințări sau insulte. Amândouă sunt interzise la muncă și nu e niciodată vina ta. Ai voie să spui nu, și șefului tău. Notează ce s-a întâmplat, când și cine a văzut. Vorbește cu șeful tău sau cu persoana de încredere (vertrouwenspersoon), dacă firma ta are una. În afara muncii, biroul antidiscriminare din orașul tău te ajută gratuit (discriminatie.nl). College voor de Rechten van de Mens poate da o hotărâre, tot gratuit. Violență sau o amenințare? Mergi la poliție. În pericol: sună la 112. Informații generale. Pentru situația ta: întreabă sindicatul, Juridisch Loket sau FairWork.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.discrimination.b': "Discriminare înseamnă că te tratează altfel sau mai rău din cauza a ceea ce ești: originea ta, culoarea pielii, religia, genul, vârsta, un handicap sau persoana pe care o iubești. Intimidarea înseamnă, de exemplu, atingeri nedorite, remarci sexuale, amenințări sau insulte. Amândouă sunt interzise la muncă și nu e niciodată vina ta. Ai voie să spui nu, și șefului tău. Notează ce s-a întâmplat, când și cine a văzut. Vorbește cu șeful tău sau cu persoana de încredere (vertrouwenspersoon), dacă firma ta are una. În afara muncii, biroul antidiscriminare din orașul tău te ajută gratuit (discriminatie.nl). College voor de Rechten van de Mens poate da o hotărâre, tot gratuit. Violență sau o amenințare? Mergi la poliție. În pericol: sună la 112. Informații generale. Pentru situația ta: întreabă sindicatul, Juridisch Loket sau FairWork.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.discrimination.p': "Vreau să raportez ceva. Pot să vorbesc confidențial cu dumneavoastră?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.discrimination.s': "Un coleg te insultă des din cauza locului de unde vii. Ceilalți râd. Ce faci?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.discrimination.o1': "Notezi totul și îi spui cuiva în care ai încredere.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5187,944 +5187,944 @@ const t: CultureTranslation = {
     'c.dentist.o3': "Aștepți până luni și iei mai multe calmante.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "În afara orelor de program, un dentist de gardă ajută cu durerea urgentă. 112 e doar pentru o urgență, cum ar fi pericol pentru viață.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'u.past': "Ce s-a întâmplat?", // nieuw, nalezen
-    'l.donetoday': "Gata! Ce ai făcut?", // nieuw, nalezen
-    'w.gedaan': "făcut (de la doen: a face)", // nieuw, nalezen
-    'w.opgeruimd': "făcut ordine, strâns (de la opruimen: a face ordine)", // nieuw, nalezen
-    'w.schoongemaakt': "curățat (de la schoonmaken: a curăța)", // nieuw, nalezen
-    'w.gecontroleerd': "verificat (de la controleren: a verifica)", // nieuw, nalezen
-    'w.al': "deja", // nieuw, nalezen
-    'w.afgemaakt': "terminat (de la afmaken: a termina o sarcină)", // nieuw, nalezen
-    's.donetoday.1': "Am curățat coridorul.", // nieuw, nalezen
-    's.donetoday.2': "Am verificat tot.", // nieuw, nalezen
-    's.donetoday.3': "Încă n-am făcut toaletele.", // nieuw, nalezen
-    'c.donetoday.q': "Ai făcut deja podeaua?", // nieuw, nalezen
-    'c.donetoday.a': "Da. Și am făcut ordine și în cantină.", // nieuw, nalezen
-    'l.happened': "S-a întâmplat ceva", // nieuw, nalezen
-    'w.gebeurd': "întâmplat (de la gebeuren: a se întâmpla)", // nieuw, nalezen
-    'w.gebroken': "spart, rupt (de la breken: a sparge, a rupe)", // nieuw, nalezen
-    'w.gestopt': "oprit (de la stoppen: a (se) opri)", // nieuw, nalezen
-    'w.gezien': "văzut (de la zien: a vedea)", // nieuw, nalezen
-    'w.gemeld': "anunțat, raportat (de la melden: a anunța, a raporta)", // nieuw, nalezen
-    'w.perongeluk': "din greșeală (nu intenționat)", // nieuw, nalezen
-    's.happened.1': "Ce s-a întâmplat?", // nieuw, nalezen
-    's.happened.2': "Mașina s-a oprit.", // nieuw, nalezen
-    's.happened.3': "Am stricat un buton din greșeală.", // nieuw, nalezen
-    'c.happened.q': "Cine a văzut?", // nieuw, nalezen
-    'c.happened.a': "Eu. Am anunțat imediat.", // nieuw, nalezen
-    'l.yesterday': "Ieri", // nieuw, nalezen
-    'w.gisteren': "ieri", // nieuw, nalezen
-    'w.geleden': "în urmă („twee dagen geleden” = acum două zile)", // nieuw, nalezen
-    'w.was': "eram, era (de la zijn: a fi)", // nieuw, nalezen
-    'w.geweest': "fost (de la zijn: a fi)", // nieuw, nalezen
-    'w.gebeld': "sunat (de la bellen: a suna)", // nieuw, nalezen
-    'w.gestuurd': "trimis (de la sturen: a trimite)", // nieuw, nalezen
-    's.yesterday.1': { m: "Ieri am fost bolnav.", f: "Ieri am fost bolnavă.", x: "Ieri mi-a fost rău." }, // nieuw, nalezen
-    's.yesterday.2': "Am fost la doctor.", // nieuw, nalezen
-    's.yesterday.3': "Am trimis o poză acum două zile.", // nieuw, nalezen
-    'c.yesterday.q': "Unde ai fost ieri?", // nieuw, nalezen
-    'c.yesterday.a': { m: "Am fost bolnav. Am sunat la ora șapte.", f: "Am fost bolnavă. Am sunat la ora șapte.", x: "Mi-a fost rău. Am sunat la ora șapte." }, // nieuw, nalezen
-    'l.howwasit': "Cum a mers?", // nieuw, nalezen
-    'w.vanochtend': "azi-dimineață", // nieuw, nalezen
-    'w.ging': "mergea, a mers (de la gaan: a merge)", // nieuw, nalezen
-    'w.gewerkt': "lucrat (de la werken: a lucra)", // nieuw, nalezen
-    'w.geholpen': "ajutat (de la helpen: a ajuta)", // nieuw, nalezen
-    'w.gewacht': "așteptat (de la wachten: a aștepta)", // nieuw, nalezen
-    'w.elkaar': "unul pe altul, reciproc", // nieuw, nalezen
-    's.howwasit.1': "Azi a fost mult de lucru.", // nieuw, nalezen
-    's.howwasit.2': "Ne-am ajutat unii pe alții.", // nieuw, nalezen
-    's.howwasit.3': "Am așteptat camionul o oră.", // nieuw, nalezen
-    'c.howwasit.q': "Cum a mers azi-dimineață?", // nieuw, nalezen
-    'c.howwasit.a': "Bine. Am muncit mult.", // nieuw, nalezen
-    'c.donetoday': "Gata sau nu încă? Spune sincer", // nieuw, nalezen
-    'c.donetoday.b': "La sfârșitul unei sarcini sau al unei ture, spune-i șefului sau colegului care vine după tine ce ai făcut. Spune și ce n-ai făcut încă și de ce. „Heb je de vloer al gedaan?” e o întrebare normală: le trebuie pentru planificare. Nu înseamnă că nu au încredere în tine. Răspunde cinstit: „nog niet” e mai bine decât un „ja” care nu e adevărat.", // nieuw, nalezen
-    'c.donetoday.p': "Asta am făcut. Asta încă nu.", // nieuw, nalezen
-    'c.donetoday.s': "Șeful te întreabă: „Heb je de kantine al gedaan?” Încă n-ai avut timp pentru asta. Ce faci?", // nieuw, nalezen
-    'c.donetoday.o1': "Spui „nog niet” și când o să faci asta.", // nieuw, nalezen
-    'c.donetoday.o2': "Spui „ja” și o faci repede acum.", // nieuw, nalezen
-    'c.donetoday.o3': "Nu spui nimic și speri că o să uite.", // nieuw, nalezen
-    'c.donetoday.w': "Un „nog niet” cinstit ajută la planificare. Un „ja” care nu e adevărat aduce probleme mai târziu, ție și echipei tale.", // nieuw, nalezen
-    'c.happened': "Spune ce s-a întâmplat, chiar dacă a fost greșeala ta", // nieuw, nalezen
-    'c.happened.b': "A mers ceva prost la muncă? S-a stricat sau a căzut ceva, sau s-a oprit o mașină? Spune-i imediat șefului, chiar și când a fost greșeala ta. Rămâi la fapte: ce s-a întâmplat, unde și când. Nu trebuie să dai vina pe nimeni. Multe firme au un formular sau o aplicație ca să anunți. E cineva rănit? Cheamă întâi ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.happened.p': "S-a întâmplat ceva. Puteți veni puțin?", // nieuw, nalezen
-    'c.happened.s': "Ai scăpat o cutie din greșeală. O sticlă din ea s-a spart. Nu a văzut nimeni. Ce faci?", // nieuw, nalezen
-    'c.happened.o1': "Faci locul sigur și îi spui șefului.", // nieuw, nalezen
-    'c.happened.o2': "Faci curat și nu spui nimic.", // nieuw, nalezen
-    'c.happened.o3': "O lași acolo: o găsește altcineva.", // nieuw, nalezen
-    'c.happened.w': "Toată lumea greșește uneori. Când spui, greșeala se poate repara și arăți că ești o persoană cinstită. O greșeală ascunsă devine tot mai mare.", // nieuw, nalezen
-    'c.yesterday': "Te-ai întors după o zi de absență? Întreabă ce ți-a scăpat", // nieuw, nalezen
-    'c.yesterday.b': { m: "Ieri ai fost bolnav sau ai avut zi liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu.", f: "Ieri ai fost bolnavă sau ai avut zi liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu.", x: "Ieri ți-a fost rău sau ai avut zi liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu." }, // nieuw, nalezen
-    'c.yesterday.p': "Ce mi-a scăpat?", // nieuw, nalezen
-    'c.yesterday.s': "Ai lipsit două zile. Dimineața, lucrurile arată altfel la locul de muncă. Ce faci?", // nieuw, nalezen
-    'c.yesterday.o1': "Îți întrebi echipa ce ți-a scăpat.", // nieuw, nalezen
-    'c.yesterday.o2': "Lucrezi cum lucrai înainte.", // nieuw, nalezen
-    'c.yesterday.o3': "Aștepți până îți spune cineva.", // nieuw, nalezen
-    'c.yesterday.w': "La muncă lucrurile se schimbă repede. Când întrebi, știi noul mod de lucru înainte să greșești.", // nieuw, nalezen
-    'c.howwasit': "Cum a mers? Spune, și când a fost greu", // nieuw, nalezen
-    'c.howwasit.b': "La sfârșitul zilei sau al săptămânii, șeful te poate întreba: „Hoe ging het?” E o întrebare adevărată. Spune ce a mers bine și ce a fost greu: a fost prea mult de lucru, a trebuit să aștepți sau lipsea ceva. Spune calm, cu un exemplu. Așa șeful poate face lucrurile mai bine data viitoare.", // nieuw, nalezen
-    'c.howwasit.p': "A mers bine, dar am așteptat mult.", // nieuw, nalezen
-    'c.howwasit.s': "Șeful te întreabă: „Hoe ging het vandaag?” Ai așteptat o oră o livrare și n-ai putut lucra. Ce faci?", // nieuw, nalezen
-    'c.howwasit.o1': "Spui că a mers bine, dar că ai așteptat o oră.", // nieuw, nalezen
-    'c.howwasit.o2': "Spui „goed” și nimic mai mult.", // nieuw, nalezen
-    'c.howwasit.o3': "Te plângi zece minute de livrare.", // nieuw, nalezen
-    'c.howwasit.w': "Un răspuns scurt și cinstit, cu un exemplu, îl ajută pe șef să planifice mai bine. Nu e o plângere.", // nieuw, nalezen
+    'u.past': "Ce s-a întâmplat?", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.donetoday': "Gata! Ce ai făcut?", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gedaan': "făcut (de la doen: a face)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.opgeruimd': "făcut ordine, strâns (de la opruimen: a face ordine)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.schoongemaakt': "curățat (de la schoonmaken: a curăța)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gecontroleerd': "verificat (de la controleren: a verifica)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.al': "deja", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afgemaakt': "terminat (de la afmaken: a termina o sarcină)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.donetoday.1': "Am curățat coridorul.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.donetoday.2': "Am verificat tot.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.donetoday.3': "Încă n-am făcut toaletele.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.q': "Ai făcut deja podeaua?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.a': "Da. Și am făcut ordine și în cantină.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.happened': "S-a întâmplat ceva", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebeurd': "întâmplat (de la gebeuren: a se întâmpla)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebroken': "spart, rupt (de la breken: a sparge, a rupe)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gestopt': "oprit (de la stoppen: a (se) opri)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gezien': "văzut (de la zien: a vedea)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gemeld': "anunțat, raportat (de la melden: a anunța, a raporta)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.perongeluk': "din greșeală (nu intenționat)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.happened.1': "Ce s-a întâmplat?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.happened.2': "Utilajul s-a oprit.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.happened.3': "Am stricat un buton din greșeală.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.q': "Cine a văzut?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.a': "Eu. Am anunțat imediat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.yesterday': "Ieri", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gisteren': "ieri", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geleden': "în urmă („twee dagen geleden” = acum două zile)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.was': "eram, era (de la zijn: a fi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geweest': "fost (de la zijn: a fi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebeld': "sunat (de la bellen: a suna)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gestuurd': "trimis (de la sturen: a trimite)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.yesterday.1': { m: "Ieri am fost bolnav.", f: "Ieri am fost bolnavă.", x: "Ieri mi-a fost rău." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.yesterday.2': "Am fost la doctor.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.yesterday.3': "Am trimis o poză acum două zile.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.q': "Unde ai fost ieri?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.a': { m: "Am fost bolnav. Am sunat la ora șapte.", f: "Am fost bolnavă. Am sunat la ora șapte.", x: "Mi-a fost rău. Am sunat la ora șapte." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'l.howwasit': "Cum a mers?", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vanochtend': "azi-dimineață", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ging': "mergea, a mers (de la gaan: a merge)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gewerkt': "lucrat (de la werken: a lucra)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geholpen': "ajutat (de la helpen: a ajuta)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gewacht': "așteptat (de la wachten: a aștepta)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.elkaar': "unul pe altul, reciproc", // nieuw, nalezen // nagelezen AI 15 dec
+    's.howwasit.1': "Azi a fost mult de lucru.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.howwasit.2': "Ne-am ajutat unii pe alții.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.howwasit.3': "Am așteptat camionul o oră.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.q': "Cum a mers azi-dimineață?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.a': "Bine. Am muncit mult.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday': "Gata sau nu încă? Spune sincer", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.b': "La sfârșitul unei sarcini sau al unei ture, spune-i șefului sau colegului care vine după tine ce ai făcut. Spune și ce n-ai făcut încă și de ce. „Heb je de vloer al gedaan?” e o întrebare normală: le trebuie pentru planificare. Nu înseamnă că nu au încredere în tine. Răspunde cinstit: „nog niet” e mai bine decât un „ja” care nu e adevărat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.p': "Asta am făcut. Asta încă nu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.s': "Șeful te întreabă: „Heb je de kantine al gedaan?” Încă n-ai avut timp pentru asta. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.o1': "Spui „nog niet” și când o să faci asta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.o2': "Spui „ja” și o faci repede acum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.o3': "Nu spui nimic și speri că o să uite.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.w': "Un „nog niet” cinstit ajută la planificare. Un „ja” care nu e adevărat aduce probleme mai târziu, ție și echipei tale.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened': "Spune ce s-a întâmplat, chiar dacă a fost greșeala ta", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.b': "A mers ceva prost la muncă? S-a stricat sau a căzut ceva, sau s-a oprit o mașină? Spune-i imediat șefului, chiar și când a fost greșeala ta. Rămâi la fapte: ce s-a întâmplat, unde și când. Nu e nevoie să dai vina pe cineva. Multe firme au un formular sau o aplicație ca să anunți. E cineva rănit? Cheamă întâi ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.happened.p': "S-a întâmplat ceva. Puteți veni puțin?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.s': "Ai scăpat o cutie din greșeală. O sticlă din ea s-a spart. Nu a văzut nimeni. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.o1': "Faci locul sigur și îi spui șefului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.o2': "Faci curat și nu spui nimic.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.o3': "O lași acolo: o găsește altcineva.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.w': "Toată lumea greșește uneori. Când spui, greșeala se poate repara și arăți că ești o persoană cinstită. O greșeală ascunsă devine tot mai mare.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday': "Te-ai întors după o zi de absență? Întreabă ce ți-a scăpat", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.b': { m: "Ieri ai fost bolnav sau ai avut zi liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu.", f: "Ieri ai fost bolnavă sau ai avut zi liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu.", x: "Ieri ți-a fost rău sau ai avut zi liberă? Când te întorci, salută și întreabă ce ți-a scăpat: „Wat heb ik gemist?” Poate s-a schimbat planificarea sau e o instrucțiune nouă. Citește și mesajele din aplicația echipei. O întrebare la începutul zilei te scutește de greșeli mai târziu." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.p': "Ce mi-a scăpat?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.s': "Ai lipsit două zile. Dimineața, lucrurile arată altfel la locul de muncă. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.o1': "Îți întrebi echipa ce ți-a scăpat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.o2': "Lucrezi cum lucrai înainte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.o3': "Aștepți până îți spune cineva.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.w': "La muncă lucrurile se schimbă repede. Când întrebi, știi noul mod de lucru înainte să greșești.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit': "Cum a mers? Spune, și când a fost greu", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.b': "La sfârșitul zilei sau al săptămânii, șeful te poate întreba: „Hoe ging het?” E o întrebare adevărată. Spune ce a mers bine și ce a fost greu: a fost prea mult de lucru, a trebuit să aștepți sau lipsea ceva. Spune calm, cu un exemplu. Așa șeful poate face lucrurile mai bine data viitoare.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.p': "A mers bine, dar am așteptat mult.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.s': "Șeful te întreabă: „Hoe ging het vandaag?” Ai așteptat o oră o livrare și n-ai putut lucra. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.o1': "Spui că a mers bine, dar că ai așteptat o oră.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.o2': "Spui „goed” și nimic mai mult.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.o3': "Te plângi zece minute de livrare.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.w': "Un răspuns scurt și cinstit, cu un exemplu, îl ajută pe șef să planifice mai bine. Nu e o plângere.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'u.reason': "De ce? Cum spui motivul", // nieuw, nalezen
-    'l.because': "Întârzii? Spune de ce", // nieuw, nalezen
-    'w.want': "pentru că, căci", // nieuw, nalezen
-    'w.waarom': "de ce", // nieuw, nalezen
-    'w.staking': "greva (oamenii nu mai lucrează, de exemplu la autobuze)", // nieuw, nalezen
-    'w.lekkeband': "pana de cauciuc", // nieuw, nalezen
-    'w.verslapen': "a dormi prea mult", // nieuw, nalezen
-    'w.wekker': "ceasul deșteptător", // nieuw, nalezen
-    's.because.1': "Întârzii, pentru că am o pană de cauciuc.", // nieuw, nalezen
-    's.because.2': "Am dormit prea mult, pentru că ceasul meu deșteptător n-a sunat.", // nieuw, nalezen
-    's.because.3': { m: "Nu vin, pentru că sunt bolnav.", f: "Nu vin, pentru că sunt bolnavă.", x: "Nu vin, pentru că nu mă simt bine." }, // nieuw, nalezen
-    'c.because.q': "De ce suni?", // nieuw, nalezen
-    'c.because.a': "Întârzii, pentru că e grevă.", // nieuw, nalezen
-    'l.safereason': "O regulă are un motiv", // nieuw, nalezen
-    'w.omdat': "pentru că (verbul merge la sfârșit)", // nieuw, nalezen
-    'w.beschermen': "a proteja", // nieuw, nalezen
-    'w.voorkomen': "a preveni (a avea grijă să nu se întâmple)", // nieuw, nalezen
-    'w.uitglijden': "a aluneca", // nieuw, nalezen
-    'w.veiligheid': "siguranța", // nieuw, nalezen
-    'w.nat': "ud", // nieuw, nalezen
-    's.safereason.1': "Port mănuși, pentru că e periculos.", // nieuw, nalezen
-    's.safereason.2': "Merg încet, pentru că podeaua e udă.", // nieuw, nalezen
-    's.safereason.3': "Ridicăm cutia împreună, pentru că e grea.", // nieuw, nalezen
-    'c.safereason.q': "De ce e ușa închisă?", // nieuw, nalezen
-    'c.safereason.a': "Pentru că podeaua e udă. Așa nu aluneci.", // nieuw, nalezen
-    'l.thatswhy': "De aceea", // nieuw, nalezen
-    'w.daarom': "de aceea, așa că", // nieuw, nalezen
-    'w.afzetten': "a îngrădi (a pune bandă sau un gard în jurul unui loc)", // nieuw, nalezen
-    'w.opvegen': "a strânge cu mătura", // nieuw, nalezen
-    'w.omlopen': "a ocoli (a merge pe alt drum)", // nieuw, nalezen
-    'w.voorlopig': "deocamdată (până se schimbă)", // nieuw, nalezen
-    'w.gevolg': "urmarea, consecința", // nieuw, nalezen
-    's.thatswhy.1': "Pe jos e gunoi. De aceea îl strâng imediat cu mătura.", // nieuw, nalezen
-    's.thatswhy.2': "Mașina e stricată. De aceea o opresc.", // nieuw, nalezen
-    's.thatswhy.3': "Mă doare spatele. De aceea cer o pauză.", // nieuw, nalezen
-    'c.thatswhy.q': "De ce e îngrădit holul?", // nieuw, nalezen
-    'c.thatswhy.a': "E apă pe jos. De aceea trebuie să ocolești.", // nieuw, nalezen
-    'l.askwhy': "Pot să întreb de ce?", // nieuw, nalezen
-    'w.zodat': "ca să, astfel încât (verbul merge la sfârșit)", // nieuw, nalezen
-    'w.bedoeling': "scopul, intenția (ce vrea cineva să se întâmple)", // nieuw, nalezen
-    'w.snappen': "a pricepe, a înțelege", // nieuw, nalezen
-    'w.logisch': "logic, are sens", // nieuw, nalezen
-    'w.nut': "rostul, folosul (la ce e bun ceva)", // nieuw, nalezen
-    'w.voorstel': "propunerea (o idee pe care o dai)", // nieuw, nalezen
-    's.askwhy.1': "Pot să întreb de ce?", // nieuw, nalezen
-    's.askwhy.2': "Care e scopul acestui formular?", // nieuw, nalezen
-    's.askwhy.3': "Acum am priceput. E logic.", // nieuw, nalezen
-    'c.askwhy.q': "De ce purtăm vestă aici?", // nieuw, nalezen
-    'c.askwhy.a': "Ca să ne vadă bine șoferul.", // nieuw, nalezen
-    'c.because': "Întârzii? Spune motivul și ora", // nieuw, nalezen
-    'c.because.b': "Întârzii sau nu poți veni? Sună sau trimite un mesaj înainte de ora de începere. Spune motivul într-o propoziție scurtă, cu „want”: „Ik ben later, want ik heb een lekke band.” Apoi spune când ajungi. Un motiv clar e suficient: nu trebuie să spui o poveste lungă. Se va întâmpla mai des, de exemplu în timpul unei greve la autobuze? Spune-i șefului din timp și întreabă ce poți face.", // nieuw, nalezen
-    'c.because.p': "Ajung cu o jumătate de oră mai târziu, pentru că nu circulă autobuzul.", // nieuw, nalezen
-    'c.because.s': "Trenul tău e anulat. Vei întârzia 40 de minute. Ce faci?", // nieuw, nalezen
-    'c.because.o1': "Suni acum: motivul și când ajungi.", // nieuw, nalezen
-    'c.because.o2': "Vii mai târziu și explici atunci.", // nieuw, nalezen
-    'c.because.o3': "Rămâi acasă: nu e vina ta.", // nieuw, nalezen
-    'c.because.w': "Cu motivul și ora, șeful poate planifica lucrul. Un telefon scurt înainte să începi e suficient.", // nieuw, nalezen
-    'c.safereason': "O regulă de siguranță are un motiv", // nieuw, nalezen
-    'c.safereason.b': "Fiecare regulă de siguranță are un motiv: mănuși pentru că cuțitul e ascuțit, mers încet pentru că podeaua e udă. Când știi motivul, ții minte mai bine regula. Explică motivul și unui coleg nou, cu „omdat”. Nu știi de ce există o regulă? Întreabă-l pe șef. Nu sări niciodată peste o regulă doar pentru că e mai repede. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.safereason.p': "Aici mergem calm, pentru că e alunecos.", // nieuw, nalezen
-    'c.safereason.s': "Un coleg nou te întreabă: „Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Ce faci?", // nieuw, nalezen
-    'c.safereason.o1': "Îi spui motivul: pot sări bucăți în ochi.", // nieuw, nalezen
-    'c.safereason.o2': "Spui: „Asta e regula” și nimic mai mult.", // nieuw, nalezen
-    'c.safereason.o3': "Îi dai dreptate și îl lași să și-i scoată.", // nieuw, nalezen
-    'c.safereason.w': "O regulă cu un motiv e mai ușor de respectat. Când colegul tău știe de ce, o respectă și când tu nu ești acolo.", // nieuw, nalezen
-    'c.thatswhy': "Spune problema și ce ai făcut", // nieuw, nalezen
-    'c.thatswhy.b': "Când anunți o problemă, spune două lucruri: ce nu e în regulă și ce ai făcut. De exemplu: „De machine lekt olie. Daarom heb ik hem uitgezet.” Atunci șeful știe că deocamdată e sigur și ce mai trebuie făcut. N-ai făcut încă nimic? Spune și asta și întreabă ce să faci. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.thatswhy.p': "Mașina are o scurgere. De aceea am oprit-o.", // nieuw, nalezen
-    'c.thatswhy.s': "Găsești cioburi de sticlă pe hol și le mături. Ce îi spui șefului?", // nieuw, nalezen
-    'c.thatswhy.o1': "De cioburi și că le-ai măturat.", // nieuw, nalezen
-    'c.thatswhy.o2': "Nimic: acum e deja curat.", // nieuw, nalezen
-    'c.thatswhy.o3': "Doar că erau cioburi pe jos.", // nieuw, nalezen
-    'c.thatswhy.w': "Poate au căzut mai multe cioburi sau s-a rănit cineva. Când șeful știe ce s-a întâmplat și ce ai făcut, poate verifica restul.", // nieuw, nalezen
-    'c.askwhy': "Ai voie să întrebi de ce", // nieuw, nalezen
-    'c.askwhy.b': "Aici la lucru ai voie să întrebi „waarom?”. Întreabă calm și prietenos: „Mag ik vragen waarom?” De obicei, șeful îți explică. Nu e nepoliticos: arată că te gândești și tu. Ai o idee mai bună? Spune: „Mag ik een voorstel doen?” Când e vorba de siguranță, fă întâi ce ți se cere, apoi întreabă de ce.", // nieuw, nalezen
-    'c.askwhy.p': "Pot să întreb de ce trebuie făcut așa?", // nieuw, nalezen
-    'c.askwhy.s': "Șeful tău spune: „Vanaf morgen beginnen we om zeven uur.” Nu înțelegi de ce. Ce faci?", // nieuw, nalezen
-    'c.askwhy.o1': "Întrebi calm: „Mag ik vragen waarom?”", // nieuw, nalezen
-    'c.askwhy.o2': "Nu spui nimic și te plângi colegilor.", // nieuw, nalezen
-    'c.askwhy.o3': "Spui: „E o idee proastă.”", // nieuw, nalezen
-    'c.askwhy.w': "O întrebare calmă primește un răspuns. Plângerile la colegi nu schimbă nimic, iar șeful nu știe ce crezi.", // nieuw, nalezen
+    'u.reason': "De ce? Cum spui motivul", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.because': "Întârzii? Spune de ce", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.want': "pentru că, căci", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarom': "de ce", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.staking': "greva (oamenii nu mai lucrează, de exemplu la autobuze)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lekkeband': "pana de cauciuc", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verslapen': "a dormi prea mult", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wekker': "ceasul deșteptător", // nieuw, nalezen // nagelezen AI 15 dec
+    's.because.1': "Întârzii, pentru că am o pană de cauciuc.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.because.2': "Am dormit prea mult, pentru că ceasul meu deșteptător n-a sunat.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.because.3': { m: "Nu vin, pentru că sunt bolnav.", f: "Nu vin, pentru că sunt bolnavă.", x: "Nu vin, pentru că nu mă simt bine." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.q': "De ce suni?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.a': "Întârzii, pentru că e grevă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.safereason': "O regulă are un motiv", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omdat': "pentru că (verbul merge la sfârșit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beschermen': "a proteja", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voorkomen': "a preveni (a avea grijă să nu se întâmple)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uitglijden': "a aluneca", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veiligheid': "siguranța", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.nat': "ud", // nieuw, nalezen // nagelezen AI 15 dec
+    's.safereason.1': "Port mănuși, pentru că e periculos.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.safereason.2': "Merg încet, pentru că podeaua e udă.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.safereason.3': "Ridicăm cutia împreună, pentru că e grea.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.q': "De ce e ușa închisă?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.a': "Pentru că podeaua e udă. Așa nu aluneci.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.thatswhy': "De aceea", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.daarom': "de aceea, așa că", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afzetten': "a îngrădi (a pune bandă sau un gard în jurul unui loc)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.opvegen': "a strânge cu mătura", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlopen': "a ocoli (a merge pe alt drum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voorlopig': "deocamdată (până se schimbă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gevolg': "urmarea, consecința", // nieuw, nalezen // nagelezen AI 15 dec
+    's.thatswhy.1': "Pe jos e gunoi. De aceea îl strâng imediat cu mătura.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.thatswhy.2': "Utilajul e stricat. De aceea îl opresc.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.thatswhy.3': "Mă doare spatele. De aceea cer o pauză.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.q': "De ce e îngrădit holul?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.a': "E apă pe jos. De aceea trebuie să ocolești.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.askwhy': "Pot să întreb de ce?", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zodat': "ca să, astfel încât (verbul merge la sfârșit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bedoeling': "scopul, intenția (ce vrea cineva să se întâmple)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.snappen': "a pricepe, a înțelege", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.logisch': "logic, are sens", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.nut': "rostul, folosul (la ce e bun ceva)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voorstel': "propunerea (o idee pe care o dai)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.askwhy.1': "Pot să întreb de ce?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.askwhy.2': "Care e scopul acestui formular?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.askwhy.3': "Acum am priceput. E logic.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.q': "De ce purtăm vestă aici?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.a': "Ca să ne vadă bine șoferul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because': "Întârzii? Spune motivul și ora", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.b': "Întârzii sau nu poți veni? Sună sau trimite un mesaj înainte de ora de începere. Spune motivul într-o propoziție scurtă, cu „want”: „Ik ben later, want ik heb een lekke band.” Apoi spune când ajungi. Un motiv clar e suficient: nu trebuie să spui o poveste lungă. Se va întâmpla mai des, de exemplu în timpul unei greve la autobuze? Spune-i șefului din timp și întreabă ce poți face.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.p': "Ajung cu o jumătate de oră mai târziu, pentru că nu circulă autobuzul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.s': "Trenul tău e anulat. Vei întârzia 40 de minute. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.o1': "Suni acum: motivul și când ajungi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.o2': "Vii mai târziu și explici atunci.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.o3': "Rămâi acasă: nu e vina ta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.w': "Cu motivul și ora, șeful poate planifica lucrul. Un telefon scurt înainte să începi e suficient.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason': "O regulă de siguranță are un motiv", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.b': "Fiecare regulă de siguranță are un motiv: mănuși pentru că cuțitul e ascuțit, mers încet pentru că podeaua e udă. Când știi motivul, ții minte mai bine regula. Explică motivul și unui coleg nou, cu „omdat”. Nu știi de ce există o regulă? Întreabă-l pe șef. Nu sări niciodată peste o regulă doar pentru că e mai repede. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.p': "Aici mergem calm, pentru că e alunecos.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.s': "Un coleg nou te întreabă: „Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.o1': "Îi spui motivul: pot sări bucăți în ochi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.o2': "Spui: „Asta e regula” și nimic mai mult.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.o3': "Îi dai dreptate și îl lași să și-i scoată.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.w': "O regulă cu un motiv e mai ușor de respectat. Când colegul tău știe de ce, o respectă și când tu nu ești acolo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy': "Spune problema și ce ai făcut", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.b': "Când anunți o problemă, spune două lucruri: ce nu e în regulă și ce ai făcut. De exemplu: „De machine lekt olie. Daarom heb ik hem uitgezet.” Atunci șeful știe că deocamdată e sigur și ce mai trebuie făcut. N-ai făcut încă nimic? Spune și asta și întreabă ce să faci. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.p': "Mașina are o scurgere. De aceea am oprit-o.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.s': "Găsești cioburi de sticlă pe hol și le mături. Ce îi spui șefului?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.o1': "De cioburi și că le-ai măturat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.o2': "Nimic: acum e deja curat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.o3': "Doar că erau cioburi pe jos.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.w': "Poate au căzut mai multe cioburi sau s-a rănit cineva. Când șeful știe ce s-a întâmplat și ce ai făcut, poate verifica restul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy': "Ai voie să întrebi de ce", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.b': "Aici la lucru ai voie să întrebi „waarom?”. Întreabă calm și prietenos: „Mag ik vragen waarom?” De obicei, șeful îți explică. Nu e nepoliticos: arată că te gândești și tu. Ai o idee mai bună? Spune: „Mag ik een voorstel doen?” Când e vorba de siguranță, fă întâi ce ți se cere, apoi întreabă de ce.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.p': "Pot să întreb de ce trebuie făcut așa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.s': "Șeful tău spune: „Vanaf morgen beginnen we om zeven uur.” Nu înțelegi de ce. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.o1': "Întrebi calm: „Mag ik vragen waarom?”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.o2': "Nu spui nimic și te plângi colegilor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.o3': "Spui: „E o idee proastă.”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.w': "O întrebare calmă primește un răspuns. Plângerile la colegi nu schimbă nimic, iar șeful nu știe ce crezi.", // nieuw, nalezen // nagelezen AI 15 dec
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'l.lastday': "Ultima ta zi de lucru", // nieuw, nalezen
-    'w.inleveren': "a preda (a da înapoi)", // nieuw, nalezen
-    'w.laatstewerkdag': "ultima zi de lucru", // nieuw, nalezen
-    'w.ontvangstbewijs': "dovada de primire, confirmarea (o hârtie care arată că au primit ceva de la tine)", // nieuw, nalezen
-    'w.spullen': "lucrurile", // nieuw, nalezen
-    'w.samenwerking': "lucrul împreună, colaborarea", // nieuw, nalezen
-    'w.missen': "a-ți fi dor (de cineva)", // nieuw, nalezen
-    's.lastday.1': "Unde trebuie să predau cardul și hainele de lucru?", // nieuw, nalezen
-    's.lastday.2': "Mulțumesc pentru colaborarea plăcută.", // nieuw, nalezen
-    's.lastday.3': "Primesc garanția înapoi?", // nieuw, nalezen
-    'c.lastday.q': "Azi e ultima ta zi de lucru, nu?", // nieuw, nalezen
-    'c.lastday.a': "Da. O să-mi fie dor de voi toți!", // nieuw, nalezen
-    'c.lastday': "Ultima ta zi: dă lucrurile înapoi și ia-ți rămas-bun", // nieuw, nalezen
-    'c.lastday.b': "În ultima zi, predă ce aparține firmei: cardul, cheile, hainele de lucru și uneltele. Cere o dovadă de primire (ontvangstbewijs) sau un e-mail scurt că totul a fost predat. Ai plătit o garanție (borg)? Întreabă când o primești înapoi. Ia-ți rămas-bun de la colegi și de la șef. Un scurt „mulțumesc” lasă o amintire bună, iar mai târziu s-ar putea să ai nevoie de o referință. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.lastday.p': "Pot primi o dovadă că am predat tot?", // nieuw, nalezen
-    'c.lastday.s': "E ultima ta zi. Predai cheile și hainele de lucru. Nimeni nu scrie nimic. Ce faci?", // nieuw, nalezen
-    'c.lastday.o1': "Ceri o dovadă sau un e-mail scurt.", // nieuw, nalezen
-    'c.lastday.o2': "Nimic: o să-și amintească ei.", // nieuw, nalezen
-    'c.lastday.o3': "Pleci: e treaba lor să verifice.", // nieuw, nalezen
-    'c.lastday.w': "Uneori firma spune mai târziu că lipsește ceva și vrea bani pentru asta. O dovadă de primire arată că ai predat tot.", // nieuw, nalezen
-    'l.photo': "Arată asta cu o poză", // nieuw, nalezen
-    'w.fotomaken': "a face o poză", // nieuw, nalezen
-    'w.beschadiging': "locul deteriorat (de exemplu o îndoitură sau o zgârietură)", // nieuw, nalezen
-    'w.knipperen': "a clipi (o lumină)", // nieuw, nalezen
-    'w.wazig': "neclar (nu e clar)", // nieuw, nalezen
-    'w.scheur': "crăpătura, ruptura", // nieuw, nalezen
-    'w.vastleggen': "a documenta (cu o poză sau în scris, ca să nu se uite)", // nieuw, nalezen
-    's.photo.1': "Fac o poză la stricăciune.", // nieuw, nalezen
-    's.photo.2': "Poza e neclară. Mai fac una.", // nieuw, nalezen
-    's.photo.3': "Am voie să fac poze aici?", // nieuw, nalezen
-    'c.photo.q': "Ce nu e în regulă cu utilajul?", // nieuw, nalezen
-    'c.photo.a': "Clipește un beculeț roșu. Îți trimit o poză.", // nieuw, nalezen
-    'c.photo': "Arată problema cu o poză", // nieuw, nalezen
-    'c.photo.b': "Ceva e stricat sau deteriorat și e greu de explicat în olandeză? Fă o poză și trimite-o șefului, cu o propoziție scurtă: ce și unde. Întreabă mai întâi dacă ai voie să faci poze. În unele locuri nu ai voie, de exemplu unde sunt pacienți, copii sau produse secrete. Nu fotografia niciodată o persoană fără să întrebi și nu pune niciodată poze de la muncă pe internet. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.photo.p': "Îți trimit o poză cu problema.", // nieuw, nalezen
-    'c.photo.s': "Vine o livrare cu o cutie stricată. Șeful tău nu e acolo. Ce faci?", // nieuw, nalezen
-    'c.photo.o1': "Faci o poză și o trimiți șefului.", // nieuw, nalezen
-    'c.photo.o2': "Pui cutia pe raft, cu restul.", // nieuw, nalezen
-    'c.photo.o3': "Aștepți până te întreabă șeful.", // nieuw, nalezen
-    'c.photo.w': "O poză arată imediat ce nu e în regulă. Șeful poate decide repede, iar poza arată că stricăciunea era deja acolo la livrare. Șoferul mai e acolo? Atunci roagă-l pe șofer să noteze și stricăciunea pe documentul de livrare.", // nieuw, nalezen
+    'l.lastday': "Ultima ta zi de lucru", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.inleveren': "a preda (a da înapoi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.laatstewerkdag': "ultima zi de lucru", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontvangstbewijs': "dovada de primire, confirmarea (o hârtie care arată că au primit ceva de la tine)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.spullen': "lucrurile", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.samenwerking': "lucrul împreună, colaborarea", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.missen': "a-ți fi dor (de cineva)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lastday.1': "Unde trebuie să predau cardul și hainele de lucru?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lastday.2': "Mulțumesc pentru colaborarea plăcută.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lastday.3': "Primesc garanția înapoi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.q': "Azi e ultima ta zi de lucru, nu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.a': "Da. O să-mi fie dor de voi toți!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday': "Ultima ta zi: dă lucrurile înapoi și ia-ți rămas-bun", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.b': "În ultima zi, predă ce aparține firmei: cardul, cheile, hainele de lucru și uneltele. Cere o dovadă de primire (ontvangstbewijs) sau un e-mail scurt că totul a fost predat. Ai plătit o garanție (borg)? Întreabă când o primești înapoi. Ia-ți rămas-bun de la colegi și de la șef. Un scurt „mulțumesc” lasă o amintire bună, iar mai târziu s-ar putea să ai nevoie de o referință. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.p': "Pot primi o dovadă că am predat tot?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.s': "E ultima ta zi. Predai cheile și hainele de lucru. Nimeni nu scrie nimic. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.o1': "Ceri o dovadă sau un e-mail scurt.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.o2': "Nimic: o să-și amintească ei.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.o3': "Pleci: e treaba lor să verifice.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.w': "Uneori firma spune mai târziu că lipsește ceva și vrea bani pentru asta. O dovadă de primire arată că ai predat tot.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.photo': "Arată asta cu o poză", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.fotomaken': "a face o poză", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beschadiging': "locul deteriorat (de exemplu o îndoitură sau o zgârietură)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knipperen': "a clipi (o lumină)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wazig': "neclar (nu e clar)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.scheur': "crăpătura, ruptura", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vastleggen': "a documenta (cu o poză sau în scris, ca să nu se uite)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.photo.1': "Fac o poză la stricăciune.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.photo.2': "Poza e neclară. Mai fac una.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.photo.3': "Am voie să fac poze aici?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.q': "Ce nu e în regulă cu utilajul?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.a': "Clipește un beculeț roșu. Îți trimit o poză.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo': "Arată problema cu o poză", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.b': "Ceva e stricat sau deteriorat și e greu de explicat în olandeză? Fă o poză și trimite-o șefului, cu o propoziție scurtă: ce și unde. Întreabă mai întâi dacă ai voie să faci poze. În unele locuri nu ai voie, de exemplu unde sunt pacienți, copii sau produse secrete. Nu fotografia niciodată o persoană fără să întrebi și nu pune niciodată poze de la muncă pe internet. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.p': "Îți trimit o poză cu problema.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.s': "Vine o livrare cu o cutie stricată. Șeful tău nu e acolo. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.o1': "Faci o poză și o trimiți șefului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.o2': "Pui cutia pe raft, cu restul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.o3': "Aștepți până te întreabă șeful.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.w': "O poză arată imediat ce nu e în regulă. Șeful poate decide repede, iar poza arată că stricăciunea era deja acolo la livrare. Șoferul mai e acolo? Atunci roagă-l pe șofer să noteze și stricăciunea pe documentul de livrare.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'u.customers': "Să ajuți clienții", // nieuw, nalezen
-    'l.greetvisitor': "Un vizitator te întreabă ceva", // nieuw, nalezen
-    'w.wegwijzen': "a arăta drumul", // nieuw, nalezen
-    'w.aanspreken': "a se adresa (cuiva)", // nieuw, nalezen
-    'w.rechtdoor': "drept înainte", // nieuw, nalezen
-    'w.linksaf': "la stânga", // nieuw, nalezen
-    'w.rechtsaf': "la dreapta", // nieuw, nalezen
-    'w.verdwalen': "a se rătăci", // nieuw, nalezen
-    's.greetvisitor.1': "Bună dimineața, vă pot ajuta?", // nieuw, nalezen
-    's.greetvisitor.2': "Liftul e acolo, la capătul holului.", // nieuw, nalezen
-    's.greetvisitor.3': "Nu știu. Puteți întreba la recepție.", // nieuw, nalezen
-    'c.greetvisitor.q': "Scuzați-mă, unde e sala de ședințe?", // nieuw, nalezen
-    'c.greetvisitor.a': "La etajul doi. Luați liftul și apoi faceți la stânga.", // nieuw, nalezen
-    'c.greetvisitor': "Un vizitator te întreabă de drum", // nieuw, nalezen
-    'c.greetvisitor.b': "Clienții și vizitatorii întreabă adesea prima persoană pe care o văd, și când faci curat, construiești sau livrezi. Oprește-te o clipă, uită-te la persoana respectivă și salut-o. Știi drumul? Spune-l în pași scurți: „Rechtdoor, dan linksaf.” Nu știi? Spune asta și trimite persoana la cineva care știe: la recepție, la ghișeu sau la un coleg. Spune „u” clienților și vizitatorilor, dacă nu te roagă să spui „je”.", // nieuw, nalezen
-    'c.greetvisitor.p': "Nu știu, dar la recepție vă pot ajuta.", // nieuw, nalezen
-    'c.greetvisitor.s': "Faci curat în holul unui birou. Un vizitator te întreabă unde e sala de ședințe. Nu știi. Ce faci?", // nieuw, nalezen
-    'c.greetvisitor.o1': "Spui că nu știi și îl trimiți la recepție.", // nieuw, nalezen
-    'c.greetvisitor.o2': "Lucrezi mai departe și te faci că n-ai auzit.", // nieuw, nalezen
-    'c.greetvisitor.o3': "Arăți spre o ușă și speri că e cea bună.", // nieuw, nalezen
-    'c.greetvisitor.w': "Un răspuns scurt și sincer și o persoană care știe îl ajută cel mai mult pe vizitator. Dacă ghicești, îl poți trimite în direcția greșită.", // nieuw, nalezen
-    'l.checkfirst': "Nu știi sigur? Verifică mai întâi", // nieuw, nalezen
-    'w.momentje': "un moment", // nieuw, nalezen
-    'w.terugkomen': "a reveni", // nieuw, nalezen
-    'w.beloven': "a promite", // nieuw, nalezen
-    'w.prijs': "prețul", // nieuw, nalezen
-    'w.levertijd': "termenul de livrare", // nieuw, nalezen
-    'w.vandaagnog': "chiar azi", // nieuw, nalezen
-    's.checkfirst.1': "Un moment, mă interesez.", // nieuw, nalezen
-    's.checkfirst.2': "Nu știu sigur. Nu pot să promit asta.", // nieuw, nalezen
-    's.checkfirst.3': "Puteți aștepta puțin? Mă întorc imediat.", // nieuw, nalezen
-    'c.checkfirst.q': "Poate fi gata chiar azi?", // nieuw, nalezen
-    'c.checkfirst.a': "Nu știu sigur. Îl întreb pe șeful meu.", // nieuw, nalezen
-    'c.checkfirst': "Nu promite ce nu știi sigur", // nieuw, nalezen
-    'c.checkfirst.b': "Un client întreabă: „E gata azi?” sau „Pot primi o reducere?” Nu știi sigur? Atunci nu spune „da”. Spune: „Een momentje, ik vraag het na.” Întreabă-l pe șef și revino cu răspunsul. Durează mai mult? Revino oricum și spune că încă verifici. O promisiune greșită face mai multe probleme decât o așteptare scurtă.", // nieuw, nalezen
-    'c.checkfirst.p': "Mă interesez. Mă întorc imediat.", // nieuw, nalezen
-    'c.checkfirst.s': "Un client întreabă dacă comanda lui poate fi livrată mâine. Crezi că da, dar nu știi sigur. Ce faci?", // nieuw, nalezen
-    'c.checkfirst.o1': "Spui că verifici mai întâi.", // nieuw, nalezen
-    'c.checkfirst.o2': "Spui „da”, ca să fie clientul mulțumit.", // nieuw, nalezen
-    'c.checkfirst.o3': "Spui „nu”, ca să nu riști.", // nieuw, nalezen
-    'c.checkfirst.w': "O promisiune pe care n-o poți ține îl supără pe client mai târziu. Verificarea durează un minut și dă un răspuns adevărat.", // nieuw, nalezen
-    'l.complaint': "Un client se plânge", // nieuw, nalezen
-    'w.klagen': "a se plânge", // nieuw, nalezen
-    'w.excuses': "scuzele („mijn excuses”: îmi pare rău)", // nieuw, nalezen
-    'w.ontevreden': "nemulțumit", // nieuw, nalezen
-    'w.vervelend': "neplăcut", // nieuw, nalezen
-    'w.agressief': "agresiv", // nieuw, nalezen
-    'w.weglopen': "a pleca", // nieuw, nalezen
-    's.complaint.1': "Ce neplăcut pentru dumneavoastră.", // nieuw, nalezen
-    's.complaint.2': "Înțeleg nemulțumirea dumneavoastră.", // nieuw, nalezen
-    's.complaint.3': "Îi transmit reclamația dumneavoastră șefului meu.", // nieuw, nalezen
-    'c.complaint.q': "E deja a doua oară când ceva a mers prost!", // nieuw, nalezen
-    'c.complaint.a': "Îmi pare rău să aud asta. Îl chem pe șeful meu.", // nieuw, nalezen
-    'c.complaint': "Reclamația nu e despre tine", // nieuw, nalezen
-    'c.complaint.b': "Un client furios e supărat pe problemă, nu pe tine. Păstrează-ți calmul, ascultă și lasă-l să termine. Spune: „Wat vervelend voor u.” Nu trebuie să rezolvi tu problema: transmite-o șefului. Un client te înjură sau te amenință? Atunci poți să pleci și să chemi ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.complaint.p': "Îl chem pe șeful meu.", // nieuw, nalezen
-    'c.complaint.s': "O clientă e supărată pentru că livrarea ei întârzie. Vorbește tare cu tine. Ce faci?", // nieuw, nalezen
-    'c.complaint.o1': "Asculți calm și îl chemi pe șef.", // nieuw, nalezen
-    'c.complaint.o2': "Îi răspunzi la fel de tare.", // nieuw, nalezen
-    'c.complaint.o3': "Pleci fără să spui nimic.", // nieuw, nalezen
-    'c.complaint.w': "Ascultarea îi calmează pe cei mai mulți clienți. Șeful poate decide ce e de făcut cu problema.", // nieuw, nalezen
-    'l.athome': "Acasă la client", // nieuw, nalezen
-    'w.binnenkomen': "a intra", // nieuw, nalezen
-    'w.overschoen': "botoșelul (pentru pantofi)", // nieuw, nalezen
-    'w.woonkamer': "sufrageria", // nieuw, nalezen
-    'w.stofzuigen': "a da cu aspiratorul", // nieuw, nalezen
-    'w.stof': "praful", // nieuw, nalezen
-    'w.reparatie': "reparația", // nieuw, nalezen
-    's.athome.1': "Pot să intru?", // nieuw, nalezen
-    's.athome.2': "Îmi pun repede botoșei.", // nieuw, nalezen
-    's.athome.3': "Am terminat. Vreți să semnați fișa de lucru?", // nieuw, nalezen
-    'c.athome.q': "Cât mai durează?", // nieuw, nalezen
-    'c.athome.a': "Cam o oră. După aceea strâng totul frumos.", // nieuw, nalezen
-    'c.athome': "Acasă la client ești musafir", // nieuw, nalezen
-    'c.athome.b': "Lucrezi în casa cuiva, de exemplu ca să repari, să faci curat, să livrezi sau să îngrijești? Sună la ușă și spune cine ești și de la ce firmă vii. Arată-ți cardul de firmă, chiar dacă nu ți-l cer. Întreabă unde îți poți pune lucrurile. Păstrează locul curat și nu intra în alte camere fără să întrebi. Când ai terminat, arată ce ai făcut și ia-ți la revedere. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.athome.p': "Bună dimineața, am venit pentru reparație.", // nieuw, nalezen
-    'c.athome.s': "Repari ceva în bucătăria unui client. Trebuie să mergi la toaletă. Ce faci?", // nieuw, nalezen
-    'c.athome.o1': "Întrebi politicos dacă o poți folosi.", // nieuw, nalezen
-    'c.athome.o2': "Cauți toaleta fără să întrebi.", // nieuw, nalezen
-    'c.athome.o3': "Aștepți până ajungi înapoi la dubă.", // nieuw, nalezen
-    'c.athome.w': "E casa lor. E politicos să întrebi mai întâi, și cei mai mulți clienți spun „da”.", // nieuw, nalezen
+    'u.customers': "Să ajuți clienții", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.greetvisitor': "Un vizitator te întreabă ceva", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wegwijzen': "a arăta drumul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.aanspreken': "a se adresa (cuiva)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtdoor': "drept înainte", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.linksaf': "la stânga", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtsaf': "la dreapta", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verdwalen': "a se rătăci", // nieuw, nalezen // nagelezen AI 15 dec
+    's.greetvisitor.1': "Bună dimineața, vă pot ajuta?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.greetvisitor.2': "Liftul e acolo, la capătul holului.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.greetvisitor.3': "Nu știu. Puteți întreba la recepție.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.q': "Scuzați-mă, unde e sala de ședințe?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.a': "La etajul doi. Luați liftul și apoi faceți la stânga.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor': "Un vizitator te întreabă de drum", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.b': "Clienții și vizitatorii întreabă adesea prima persoană pe care o văd, și când faci curat, construiești sau livrezi. Oprește-te o clipă, uită-te la persoana respectivă și salut-o. Știi drumul? Spune-l în pași scurți: „Rechtdoor, dan linksaf.” Nu știi? Spune asta și trimite persoana la cineva care știe: la recepție, la ghișeu sau la un coleg. Spune „u” clienților și vizitatorilor, dacă nu te roagă să spui „je”.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.p': "Nu știu, dar la recepție vă pot ajuta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.s': "Faci curat în holul unui birou. Un vizitator te întreabă unde e sala de ședințe. Nu știi. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.o1': "Spui că nu știi și îl trimiți la recepție.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.o2': "Lucrezi mai departe și te faci că n-ai auzit.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.o3': "Arăți spre o ușă și speri că e cea bună.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.w': "Un răspuns scurt și sincer și o persoană care știe îl ajută cel mai mult pe vizitator. Dacă ghicești, îl poți trimite în direcția greșită.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.checkfirst': "Nu știi sigur? Verifică mai întâi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.momentje': "un moment", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.terugkomen': "a reveni", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beloven': "a promite", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.prijs': "prețul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.levertijd': "termenul de livrare", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vandaagnog': "chiar azi", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checkfirst.1': "Un moment, mă interesez.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checkfirst.2': "Nu știu sigur. Nu pot să promit asta.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checkfirst.3': "Puteți aștepta puțin? Mă întorc imediat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.q': "Poate fi gata chiar azi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.a': "Nu știu sigur. Îl întreb pe șeful meu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst': "Nu promite niciodată ce nu știi sigur", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.checkfirst.b': "Un client întreabă: „E gata azi?” sau „Pot primi o reducere?” Nu știi sigur? Atunci nu spune „da”. Spune: „Een momentje, ik vraag het na.” Întreabă-l pe șef și revino cu răspunsul. Durează mai mult? Revino oricum și spune că încă verifici. O promisiune greșită face mai multe probleme decât o așteptare scurtă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.p': "Mă interesez. Mă întorc imediat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.s': "Un client întreabă dacă comanda lui poate fi livrată mâine. Crezi că da, dar nu știi sigur. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.o1': "Spui că verifici mai întâi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.o2': "Spui „da”, ca să fie clientul mulțumit.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.o3': "Spui „nu”, ca să nu riști.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.w': "O promisiune pe care n-o poți ține îl supără pe client mai târziu. Verificarea durează un minut și dă un răspuns adevărat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.complaint': "Un client se plânge", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.klagen': "a se plânge", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.excuses': "scuzele („mijn excuses”: îmi pare rău)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontevreden': "nemulțumit", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vervelend': "neplăcut", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.agressief': "agresiv", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.weglopen': "a pleca", // nieuw, nalezen // nagelezen AI 15 dec
+    's.complaint.1': "Ce neplăcut pentru dumneavoastră.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.complaint.2': "Înțeleg nemulțumirea dumneavoastră.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.complaint.3': "Îi transmit reclamația dumneavoastră șefului meu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.q': "E deja a doua oară când ceva a mers prost!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.a': "Îmi pare rău să aud asta. Îl chem pe șeful meu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint': "Reclamația nu e despre tine", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.b': "Un client furios e supărat pe problemă, nu pe tine. Păstrează-ți calmul, ascultă și lasă-l să termine. Spune: „Wat vervelend voor u.” Nu e nevoie să rezolvi tu problema: transmite-o șefului. Un client te înjură sau te amenință? Atunci poți să pleci și să chemi ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.complaint.p': "Îl chem pe șeful meu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.s': "O clientă e supărată pentru că livrarea ei întârzie. Vorbește tare cu tine. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.o1': "Asculți calm și îl chemi pe șef.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.o2': "Îi răspunzi la fel de tare.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.o3': "Pleci fără să spui nimic.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.w': "Ascultarea îi calmează pe cei mai mulți clienți. Șeful poate decide ce e de făcut cu problema.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.athome': "Acasă la client", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.binnenkomen': "a intra", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.overschoen': "botoșelul (pentru pantofi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.woonkamer': "sufrageria", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stofzuigen': "a da cu aspiratorul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stof': "praful", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.reparatie': "reparația", // nieuw, nalezen // nagelezen AI 15 dec
+    's.athome.1': "Pot să intru?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.athome.2': "Îmi pun repede botoșei.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.athome.3': "Am terminat. Vreți să semnați fișa de lucru?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.q': "Cât mai durează?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.a': "Cam o oră. După aceea strâng totul frumos.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome': "Acasă la client ești musafir", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.b': "Lucrezi în casa cuiva, de exemplu ca să repari, să faci curat, să livrezi sau să îngrijești? Sună la ușă și spune cine ești și de la ce firmă vii. Arată-ți cardul de firmă, chiar dacă nu ți-l cer. Întreabă unde îți poți pune lucrurile. Păstrează locul curat și nu intra în alte camere fără să întrebi. Când ai terminat, arată ce ai făcut și spune „la revedere”. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.athome.p': "Bună dimineața, am venit pentru reparație.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.s': "Repari ceva în bucătăria unui client. Trebuie să mergi la toaletă. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.o1': "Întrebi politicos dacă o poți folosi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.o2': "Cauți toaleta fără să întrebi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.o3': "Aștepți până ajungi înapoi la dubă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.w': "E casa lor. E politicos să întrebi mai întâi, și cei mai mulți clienți spun „da”.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'u.livestock': "Munca cu animalele de fermă", // nieuw, nalezen
-    'l.feeding': "Hrănirea animalelor", // nieuw, nalezen
-    'w.voer': "furajul", // nieuw, nalezen
-    'w.voeren': "a hrăni (animale)", // nieuw, nalezen
-    'w.drinkbak': "adăpătoarea", // nieuw, nalezen
-    'w.hooi': "fânul", // nieuw, nalezen
-    'w.stro': "paiele", // nieuw, nalezen
-    'w.kalf': "vițelul", // nieuw, nalezen
-    's.feeding.1': "Dă-le vițeilor lapte de două ori pe zi.", // nieuw, nalezen
-    's.feeding.2': "E goală adăpătoarea? Umple-o imediat.", // nieuw, nalezen
-    's.feeding.3': "Pune paie proaspete la viței.", // nieuw, nalezen
-    'c.feeding.q': "Ai hrănit deja vițeii?", // nieuw, nalezen
-    'c.feeding.a': "Da, și am verificat adăpătorile.", // nieuw, nalezen
-    'c.feeding': "Întâi apa, la fiecare tur", // nieuw, nalezen
-    'c.feeding.b': "Un animal poate sta o vreme fără mâncare, dar nu fără apă. Uită-te la fiecare adăpătoare la fiecare tur, și când e frig. O adăpătoare e goală, murdară sau stricată? Umple-o sau curăț-o imediat și spune-i șefului dacă e stricată. Un animal nu vine să mănânce? Notează și spune. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.feeding.p': "Adăpătoarea e stricată. Cine o poate repara?", // nieuw, nalezen
-    'c.feeding.s': "Când faci turul, vezi că o adăpătoare din grajdul vițeilor nu dă apă. Tura ta se termină în zece minute. Ce faci?", // nieuw, nalezen
-    'c.feeding.o1': "Le dai apă în alt fel și îi spui șefului.", // nieuw, nalezen
-    'c.feeding.o2': "O lași pentru tura următoare.", // nieuw, nalezen
-    'c.feeding.o3': "Le dai apă vițeilor mâine dimineață.", // nieuw, nalezen
-    'c.feeding.w': "Animalele fără apă suferă în câteva ore. Un mesaj scurt înainte să pleci face ca cineva s-o repare chiar azi.", // nieuw, nalezen
-    'l.mucking': "Curățenia în grajd", // nieuw, nalezen
-    'w.stal': "grajdul", // nieuw, nalezen
-    'w.uitmesten': "a curăța bălegarul", // nieuw, nalezen
-    'w.mest': "bălegarul, dejecțiile", // nieuw, nalezen
-    'w.mestkelder': "bazinul de dejecții", // nieuw, nalezen
-    'w.trekker': "tractorul", // nieuw, nalezen
-    'w.ventilatie': "ventilația", // nieuw, nalezen
-    's.mucking.1': "Curăț bălegarul din grajd în fiecare dimineață.", // nieuw, nalezen
-    's.mucking.2': "Nu intra niciodată în bazinul de dejecții.", // nieuw, nalezen
-    's.mucking.3': "Atenție, tractorul dă înapoi.", // nieuw, nalezen
-    'c.mucking.q': "De ce sunt toate ușile deschise?", // nieuw, nalezen
-    'c.mucking.a': "O să amestecăm dejecțiile. Atunci se eliberează gaz periculos. Stai afară.", // nieuw, nalezen
-    'c.mucking': "Gazul din dejecții: stai departe", // nieuw, nalezen
-    'c.mucking.b': "Dejecțiile eliberează gaze. Pe unele nu le simți după miros și te pot face să leșini în câteva secunde. Nu intra niciodată într-un bazin de dejecții, într-un rezervor de dejecții sau într-un siloz închis, nici măcar ca să ajuți pe cineva. Înainte să se amestece dejecțiile, deschide ușile și ieși din grajd. Stai afară până se termină. Cade cineva lângă dejecții? Nu intra după el: cheamă ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.mucking.p': "Cineva zace lângă bazinul de dejecții. Sună la 112!", // nieuw, nalezen
-    'c.mucking.s': "Un coleg își scapă telefonul în bazinul de dejecții. Te roagă să ții scara cât timp coboară el. Ce faci?", // nieuw, nalezen
-    'c.mucking.o1': "Refuzi și îi spui șefului.", // nieuw, nalezen
-    'c.mucking.o2': "Ții scara, durează doar un minut.", // nieuw, nalezen
-    'c.mucking.o3': "Intri tu în locul lui: e mai repede.", // nieuw, nalezen
-    'c.mucking.w': "Gazul dintr-un bazin de dejecții poate ucide în câteva secunde, iar cei care ajută mor adesea și ei. Un telefon nu merită niciodată asta.", // nieuw, nalezen
-    'l.milking': "Mulsul", // nieuw, nalezen
-    'w.koe': "vaca", // nieuw, nalezen
-    'w.melken': "a mulge", // nieuw, nalezen
-    'w.melkrobot': "robotul de muls", // nieuw, nalezen
-    'w.uier': "ugerul", // nieuw, nalezen
-    'w.melktank': "tancul de lapte", // nieuw, nalezen
-    'w.oormerk': "crotalia (din ureche)", // nieuw, nalezen
-    's.milking.1': "Mulg vacile la ora cinci.", // nieuw, nalezen
-    's.milking.2': "Uită-te întâi la crotalie.", // nieuw, nalezen
-    's.milking.3': "Laptele acestei vaci nu are voie să intre în tanc.", // nieuw, nalezen
-    'c.milking.q': "Care vacă primește medicamente?", // nieuw, nalezen
-    'c.milking.a': "Numărul 312. Laptele ei nu intră în tancul de lapte.", // nieuw, nalezen
-    'c.milking': "Laptele cu medicamente nu intră în tanc", // nieuw, nalezen
-    'c.milking.b': "O vacă ce primește medicamente, de exemplu antibiotice, dă câteva zile lapte care nu are voie să intre în tancul de lapte. La cele mai multe ferme, o astfel de vacă are un semn: o bandă la picior, o plăcuță sau o notă în robotul de muls. Uită-te mereu la crotalie și la semn înainte să mulgi. Ai dubii? Întreabă mai întâi. O singură greșeală poate strica un tanc întreg de lapte. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.milking.p': "Vaca aceasta primește medicamente?", // nieuw, nalezen
-    'c.milking.s': "Mulgi. O vacă are o bandă roșie la picior. Nu ți-a spus nimeni de ce. Ce faci?", // nieuw, nalezen
-    'c.milking.o1': "Întrebi înainte s-o mulgi.", // nieuw, nalezen
-    'c.milking.o2': "O mulgi ca pe celelalte vaci.", // nieuw, nalezen
-    'c.milking.o3': "O sari și nu spui nimic.", // nieuw, nalezen
-    'c.milking.w': "Banda poate însemna că laptele ei trebuie să rămână în afara tancului. Să întrebi durează un minut; un tanc stricat costă ferma mulți bani.", // nieuw, nalezen
-    'l.farmhygiene': "Curat la intrare, curat la ieșire", // nieuw, nalezen
-    'w.ontsmetten': "a dezinfecta", // nieuw, nalezen
-    'w.bedrijfskleding': "hainele de lucru ale fermei", // nieuw, nalezen
-    'w.varken': "porcul", // nieuw, nalezen
-    'w.kip': "găina", // nieuw, nalezen
-    'w.dierziekte': "boala animalelor", // nieuw, nalezen
-    'w.douchen': "a face duș", // nieuw, nalezen
-    's.farmhygiene.1': "Fac duș înainte să merg la porci.", // nieuw, nalezen
-    's.farmhygiene.2': "Îmbracă întâi hainele de lucru ale fermei.", // nieuw, nalezen
-    's.farmhygiene.3': "Dezinfectează-ți cizmele la ușă.", // nieuw, nalezen
-    'c.farmhygiene.q': "Poate prietenul meu să se uite puțin în grajd?", // nieuw, nalezen
-    'c.farmhygiene.a': "Nu, nu e voie. Așa nu intră nicio boală a animalelor.", // nieuw, nalezen
-    'c.farmhygiene': "Curat la intrare, curat la ieșire", // nieuw, nalezen
-    'c.farmhygiene.b': "Bolile animalelor se răspândesc repede, pe cizme, haine și mâini. Multe ferme au o zonă curată și o zonă murdară. Schimbă-te în hainele și cizmele fermei, iar la unele ferme faci întâi duș. Dezinfectează-ți cizmele la ușă. Nu lăsa prieteni sau rude în grajduri. Ai porci sau găini acasă? Spune-i angajatorului: unele ferme au reguli despre asta. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.farmhygiene.p': "Unde mă schimb în hainele fermei?", // nieuw, nalezen
-    'c.farmhygiene.s': "E prima ta zi la o fermă de porci. Te grăbești și porți deja haine de lucru curate de acasă. Ce faci?", // nieuw, nalezen
-    'c.farmhygiene.o1': "Te schimbi oricum în hainele fermei.", // nieuw, nalezen
-    'c.farmhygiene.o2': "Intri cu hainele tale.", // nieuw, nalezen
-    'c.farmhygiene.o3': "Pui hainele fermei peste ale tale.", // nieuw, nalezen
-    'c.farmhygiene.w': "Hainele de afară pot aduce o boală. Hainele fermei rămân la fermă, așa că animalele rămân sănătoase.", // nieuw, nalezen
-    'u.animalcare': "Îngrijirea animalelor", // nieuw, nalezen
-    'l.kennel': "Cuști și boxe", // nieuw, nalezen
-    'w.hond': "câinele", // nieuw, nalezen
-    'w.kat': "pisica", // nieuw, nalezen
-    'w.kooi': "cușca", // nieuw, nalezen
-    'w.voerbak': "castronul de mâncare", // nieuw, nalezen
-    'w.uitlaten': "a plimba (câinele)", // nieuw, nalezen
-    'w.riem': "lesa", // nieuw, nalezen
-    's.kennel.1': "Plimb câinii la ora opt.", // nieuw, nalezen
-    's.kennel.2': "Curăță cușca în fiecare zi.", // nieuw, nalezen
-    's.kennel.3': "Închide bine ușa cuștii.", // nieuw, nalezen
-    'c.kennel.q': "Ce câine mai trebuie scos afară?", // nieuw, nalezen
-    'c.kennel.a': "Max. Ia o lesă scurtă, trage tare.", // nieuw, nalezen
-    'c.kennel': "Închide fiecare ușă, verific-o de două ori", // nieuw, nalezen
-    'c.kennel.b': "Un animal care scapă se poate pierde, se poate răni pe drum sau se poate bate cu alt animal. Închide după tine fiecare cușcă, boxă și poartă, și când pleci doar o clipă. Verifică de două ori: e zăvorul chiar închis? A scăpat un animal? Spune-i imediat unui coleg și nu alerga după el: de multe ori asta îl face să fugă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.kennel.p': "A scăpat un câine!", // nieuw, nalezen
-    'c.kennel.s': "Duci un câine înapoi în boxa lui. Sună telefonul în birou. Ce faci?", // nieuw, nalezen
-    'c.kennel.o1': "Închizi întâi boxa, apoi răspunzi.", // nieuw, nalezen
-    'c.kennel.o2': "Răspunzi la telefon, câinele stă.", // nieuw, nalezen
-    'c.kennel.o3': "Lași ușa deschisă, te întorci repede.", // nieuw, nalezen
-    'c.kennel.w': "Un câine poate dispărea în câteva secunde. Telefonul poate aștepta o clipă; un animal pierdut sau rănit nu se mai poate repara.", // nieuw, nalezen
-    'l.animalsafe': "În siguranță cu animalele", // nieuw, nalezen
-    'w.bijten': "a mușca", // nieuw, nalezen
-    'w.krabben': "a zgâria", // nieuw, nalezen
-    'w.muilkorf': "botnița", // nieuw, nalezen
-    'w.grommen': "a mârâi", // nieuw, nalezen
-    'w.aaien': "a mângâia", // nieuw, nalezen
-    'w.trappen': "a da cu piciorul", // nieuw, nalezen
-    's.animalsafe.1': "Nu sta în spatele calului.", // nieuw, nalezen
-    's.animalsafe.2': "Câinele acesta mușcă. Pune-i întâi botnița.", // nieuw, nalezen
-    's.animalsafe.3': { m: "Am fost mușcat. Ce trebuie să fac?", f: "Am fost mușcată. Ce trebuie să fac?", x: "M-a mușcat un animal. Ce trebuie să fac?" }, // nieuw, nalezen
-    'c.animalsafe.q': "Pot s-o mângâi pe pisică?", // nieuw, nalezen
-    'c.animalsafe.a': "Mai bine nu. Îi e frică și zgârie repede.", // nieuw, nalezen
-    'c.animalsafe': "Mușcătură sau zgârietură: spune mereu", // nieuw, nalezen
-    'c.animalsafe.b': "Chiar și un animal prietenos poate mușca, zgâria sau lovi cu piciorul când îi e frică sau îl doare. Mișcă-te calm, vorbește încet și vino din lateral, niciodată din spate. Te-a mușcat sau te-a zgâriat un animal? Spală rana cu apă și săpun și spune-i șefului. A trecut mușcătura prin piele? Sună la medic în aceeași zi. O zgârietură: mergi la medic dacă se umflă, doare sau se înroșește. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.animalsafe.p': { m: "Am fost mușcat. Am spălat rana.", f: "Am fost mușcată. Am spălat rana.", x: "M-a mușcat un animal. Am spălat rana." }, // nieuw, nalezen
-    'c.animalsafe.s': "O pisică te zgârie pe mână. Sângerează puțin. Ai mult de lucru. Ce faci?", // nieuw, nalezen
-    'c.animalsafe.o1': "O speli bine și îi spui șefului.", // nieuw, nalezen
-    'c.animalsafe.o2': "O ignori, e doar o zgârietură.", // nieuw, nalezen
-    'c.animalsafe.o3': "Pui un plasture și nu spui nimic.", // nieuw, nalezen
-    'c.animalsafe.w': "Mușcăturile și zgârieturile de la animale se infectează ușor. Spălatul ajută, iar șeful știe ce e de făcut mai departe.", // nieuw, nalezen
-    'l.sickanimal': "Un animal bolnav", // nieuw, nalezen
-    'w.dierenarts': "veterinarul", // nieuw, nalezen
-    'w.mank': "șchiop", // nieuw, nalezen
-    'w.eetlust': "pofta de mâncare", // nieuw, nalezen
-    'w.lusteloos': "apatic", // nieuw, nalezen
-    'w.apartzetten': "a separa (de celelalte)", // nieuw, nalezen
-    'w.gedrag': "comportamentul", // nieuw, nalezen
-    's.sickanimal.1': "Câinele acesta șchiopătează.", // nieuw, nalezen
-    's.sickanimal.2': "Pisica nu mănâncă. Să vină veterinarul?", // nieuw, nalezen
-    's.sickanimal.3': "Separă animalul bolnav de celelalte.", // nieuw, nalezen
-    'c.sickanimal.q': "Ce are Bello?", // nieuw, nalezen
-    'c.sickanimal.a': "Nu mănâncă și stă culcat nemișcat toată ziua. Am notat asta.", // nieuw, nalezen
-    'c.sickanimal': "Spune ce observi", // nieuw, nalezen
-    'c.sickanimal.b': "Vezi animalele în fiecare zi, așa că observi adesea înaintea altora că ceva nu e în regulă. Un animal mănâncă mai puțin, șchiopătează, stă nemișcat sau se poartă altfel? Notează ce vezi, ce animal e și de când. Spune-i șefului sau veterinarului. Nu da niciodată medicamente de capul tău, nici măcar unele care au ajutat alt animal. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.sickanimal.p': "Numărul 12 nu mănâncă de azi-dimineață.", // nieuw, nalezen
-    'c.sickanimal.s': "Un iepure nu și-a mâncat hrana de ieri. Pe raft e un medicament care a ajutat alt iepure. Ce faci?", // nieuw, nalezen
-    'c.sickanimal.o1': "Îi spui șefului ce ai văzut.", // nieuw, nalezen
-    'c.sickanimal.o2': "Îi dai tu iepurelui medicamentul acela.", // nieuw, nalezen
-    'c.sickanimal.o3': "Aștepți câteva zile să vezi dacă mănâncă.", // nieuw, nalezen
-    'c.sickanimal.w': "Doar veterinarul decide despre medicamente. Ce ai văzut și de când îl ajută cel mai mult pe veterinar.", // nieuw, nalezen
-    'l.petowner': "Stăpânul și animalul de companie", // nieuw, nalezen
-    'w.eigenaar': "stăpânul, proprietarul", // nieuw, nalezen
-    'w.huisdier': "animalul de companie", // nieuw, nalezen
-    'w.vaccinatie': "vaccinarea", // nieuw, nalezen
-    'w.chip': "microcipul", // nieuw, nalezen
-    'w.borstelen': "a peria", // nieuw, nalezen
-    'w.vacht': "blana", // nieuw, nalezen
-    's.petowner.1': "Puteți să-l luați pe Bello la ora cinci.", // nieuw, nalezen
-    's.petowner.2': "Câinele dumneavoastră are toate vaccinurile?", // nieuw, nalezen
-    's.petowner.3': "I-am periat blana azi.", // nieuw, nalezen
-    'c.petowner.q': "Cum a fost cu Luna?", // nieuw, nalezen
-    'c.petowner.a': "Bine. A mâncat bine și s-a jucat mult.", // nieuw, nalezen
-    'c.petowner': "Spune-i stăpânului cum a fost", // nieuw, nalezen
-    'c.petowner.b': "Pentru mulți oameni, un animal de companie face parte din familie. Când un stăpân aduce sau ia un animal, salută animalul și stăpânul. Spune-i stăpânului „u”. Spune-i pe scurt cum a fost: a mâncat, s-a jucat, a dormit? Ai observat ceva, de exemplu o rană sau mai puțină poftă de mâncare? Spune asta calm și spune-i pe cine poate întreba.", // nieuw, nalezen
-    'c.petowner.p': "A mâncat bine și s-a jucat mult.", // nieuw, nalezen
-    'c.petowner.s': "O stăpână vine să-și ia câinele. Ai observat că acesta s-a scărpinat des la ureche. Ce faci?", // nieuw, nalezen
-    'c.petowner.o1': "Îi spui calm ce ai văzut.", // nieuw, nalezen
-    'c.petowner.o2': "Nu spui nimic, o să vadă singură.", // nieuw, nalezen
-    'c.petowner.o3': "Îi spui că câinele e bolnav.", // nieuw, nalezen
-    'c.petowner.w': "Stăpâna vrea să știe cum îi e animalul. Ce ai văzut o ajută să decidă dacă merge la veterinar.", // nieuw, nalezen
+    'u.livestock': "Munca cu animalele de fermă", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.feeding': "Hrănirea animalelor", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voer': "furajul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voeren': "a hrăni (animale)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.drinkbak': "adăpătoarea", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hooi': "fânul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stro': "paiele", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kalf': "vițelul", // nieuw, nalezen // nagelezen AI 15 dec
+    's.feeding.1': "Dă-le vițeilor lapte de două ori pe zi.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.feeding.2': "E goală adăpătoarea? Umple-o imediat.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.feeding.3': "Pune paie proaspete la viței.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.q': "Ai hrănit deja vițeii?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.a': "Da, și am verificat adăpătorile.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding': "Întâi apa, la fiecare tur", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.b': "Un animal poate sta o vreme fără mâncare, dar nu fără apă. Uită-te la fiecare adăpătoare la fiecare tur, și când e frig. O adăpătoare e goală, murdară sau stricată? Umple-o sau curăț-o imediat și spune-i șefului dacă e stricată. Un animal nu vine să mănânce? Notează și spune. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.p': "Adăpătoarea e stricată. Cine o poate repara?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.s': "Când faci turul, vezi că o adăpătoare din grajdul vițeilor nu dă apă. Tura ta se termină în zece minute. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.o1': "Le dai apă în alt fel și îi spui șefului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.o2': "O lași pentru tura următoare.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.o3': "Le dai apă vițeilor mâine dimineață.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.w': "Animalele fără apă suferă în câteva ore. Un mesaj scurt înainte să pleci face ca cineva s-o repare chiar azi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.mucking': "Curățenia în grajd", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stal': "grajdul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uitmesten': "a curăța bălegarul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.mest': "bălegarul, dejecțiile", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.mestkelder': "bazinul de dejecții", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.trekker': "tractorul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ventilatie': "ventilația", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mucking.1': "Curăț bălegarul din grajd în fiecare dimineață.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mucking.2': "Nu intra niciodată în bazinul de dejecții.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mucking.3': "Atenție, tractorul dă înapoi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.q': "De ce sunt toate ușile deschise?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.a': "O să amestecăm dejecțiile. Atunci se eliberează gaz periculos. Stai afară.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking': "Gazul din dejecții: stai departe", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.b': "Dejecțiile eliberează gaze. Pe unele nu le simți după miros și te pot face să leșini în câteva secunde. Nu intra niciodată într-un bazin de dejecții, într-un rezervor de dejecții sau într-un siloz închis, nici măcar ca să ajuți pe cineva. Înainte să se amestece dejecțiile, deschide ușile și ieși din grajd. Stai afară până se termină. Cade cineva lângă dejecții? Nu intra după el: cheamă ajutor. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.p': "Cineva zace lângă bazinul de dejecții. Sună la 112!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.s': "Un coleg își scapă telefonul în bazinul de dejecții. Te roagă să ții scara cât timp coboară el. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.o1': "Refuzi și îi spui șefului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.o2': "Ții scara, durează doar un minut.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.o3': "Intri tu în locul lui: e mai repede.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.w': "Gazul dintr-un bazin de dejecții poate ucide în câteva secunde, iar cei care ajută mor adesea și ei. Un telefon nu merită niciodată asta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.milking': "Mulsul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.koe': "vaca", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.melken': "a mulge", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.melkrobot': "robotul de muls", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uier': "ugerul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.melktank': "tancul de lapte", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.oormerk': "crotalia (din ureche)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.milking.1': "Mulg vacile la ora cinci.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.milking.2': "Uită-te întâi la crotalie.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.milking.3': "Laptele acestei vaci nu are voie să intre în tanc.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.q': "Care vacă primește medicamente?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.a': "Numărul 312. Laptele ei nu intră în tancul de lapte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking': "Laptele cu medicamente nu intră în tanc", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.b': "O vacă ce primește medicamente, de exemplu antibiotice, dă câteva zile lapte care nu are voie să intre în tancul de lapte. La cele mai multe ferme, o astfel de vacă are un semn: o bandă la picior, o plăcuță sau o notă în robotul de muls. Uită-te mereu la crotalie și la semn înainte să mulgi. Ai dubii? Întreabă mai întâi. O singură greșeală poate strica un tanc întreg de lapte. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.p': "Vaca aceasta primește medicamente?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.s': "Mulgi. O vacă are o bandă roșie la picior. Nu ți-a spus nimeni de ce. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.o1': "Întrebi înainte s-o mulgi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.o2': "O mulgi ca pe celelalte vaci.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.o3': "O sari și nu spui nimic.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.w': "Banda poate însemna că laptele ei trebuie să rămână în afara tancului. Să întrebi durează un minut; un tanc stricat costă ferma mulți bani.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.farmhygiene': "Curat la intrare, curat la ieșire", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontsmetten': "a dezinfecta", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bedrijfskleding': "hainele de lucru ale fermei", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.varken': "porcul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kip': "găina", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dierziekte': "boala animalelor", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.douchen': "a face duș", // nieuw, nalezen // nagelezen AI 15 dec
+    's.farmhygiene.1': "Fac duș înainte să merg la porci.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.farmhygiene.2': "Îmbracă întâi hainele de lucru ale fermei.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.farmhygiene.3': "Dezinfectează-ți cizmele la ușă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.q': "Poate prietenul meu să se uite puțin în grajd?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.a': "Nu, nu e voie. Așa nu intră nicio boală a animalelor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene': "Curat la intrare, curat la ieșire", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.b': "Bolile animalelor se răspândesc repede, pe cizme, haine și mâini. Multe ferme au o zonă curată și o zonă murdară. Schimbă-te în hainele și cizmele fermei, iar la unele ferme faci întâi duș. Dezinfectează-ți cizmele la ușă. Nu lăsa prieteni sau rude în grajduri. Ai porci sau găini acasă? Spune-i angajatorului: unele ferme au reguli despre asta. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.p': "Unde mă schimb în hainele fermei?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.s': "E prima ta zi la o fermă de porci. Te grăbești și porți deja haine de lucru curate de acasă. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.o1': "Te schimbi oricum în hainele fermei.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.o2': "Intri cu hainele tale.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.o3': "Pui hainele fermei peste ale tale.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.w': "Hainele de afară pot aduce o boală. Hainele fermei rămân la fermă, așa că animalele rămân sănătoase.", // nieuw, nalezen // nagelezen AI 15 dec
+    'u.animalcare': "Îngrijirea animalelor", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.kennel': "Cuști și boxe", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hond': "câinele", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kat': "pisica", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kooi': "cușca", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voerbak': "castronul de mâncare", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uitlaten': "a plimba (câinele)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.riem': "lesa", // nieuw, nalezen // nagelezen AI 15 dec
+    's.kennel.1': "Plimb câinii la ora opt.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.kennel.2': "Curăță cușca în fiecare zi.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.kennel.3': "Închide bine ușa cuștii.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.q': "Ce câine mai trebuie scos afară?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.a': "Max. Ia o lesă scurtă, trage tare.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel': "Închide fiecare ușă, verific-o de două ori", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.b': "Un animal care scapă se poate pierde, se poate răni pe drum sau se poate bate cu alt animal. Închide după tine fiecare cușcă, boxă și poartă, și când pleci doar o clipă. Verifică de două ori: e zăvorul chiar închis? A scăpat un animal? Spune-i imediat unui coleg și nu alerga după el: de multe ori asta îl face să fugă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.p': "A scăpat un câine!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.s': "Duci un câine înapoi în boxa lui. Sună telefonul în birou. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.o1': "Închizi întâi boxa, apoi răspunzi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.o2': "Răspunzi la telefon, câinele stă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.o3': "Lași ușa deschisă, te întorci repede.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.w': "Un câine poate dispărea în câteva secunde. Telefonul poate aștepta o clipă; un animal pierdut sau rănit nu se mai poate repara.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.animalsafe': "În siguranță cu animalele", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bijten': "a mușca", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.krabben': "a zgâria", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.muilkorf': "botnița", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.grommen': "a mârâi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.aaien': "a mângâia", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.trappen': "a da cu piciorul", // nieuw, nalezen // nagelezen AI 15 dec
+    's.animalsafe.1': "Nu sta în spatele calului.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.animalsafe.2': "Câinele acesta mușcă. Pune-i întâi botnița.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.animalsafe.3': { m: "Am fost mușcat. Ce trebuie să fac?", f: "Am fost mușcată. Ce trebuie să fac?", x: "M-a mușcat un animal. Ce trebuie să fac?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.q': "Pot s-o mângâi pe pisică?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.a': "Mai bine nu. Îi e frică și zgârie repede.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe': "Mușcătură sau zgârietură: spune mereu", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.b': "Chiar și un animal prietenos poate mușca, zgâria sau lovi cu piciorul când îi e frică sau îl doare. Mișcă-te calm, vorbește încet și vino din lateral, niciodată din spate. Te-a mușcat sau te-a zgâriat un animal? Spală rana cu apă și săpun și spune-i șefului. A trecut mușcătura prin piele? Sună la medic în aceeași zi. O zgârietură: mergi la medic dacă se umflă, doare sau se înroșește. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.p': { m: "Am fost mușcat. Am spălat rana.", f: "Am fost mușcată. Am spălat rana.", x: "M-a mușcat un animal. Am spălat rana." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.s': "O pisică te zgârie pe mână. Sângerează puțin. Ai mult de lucru. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.o1': "O speli bine și îi spui șefului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.o2': "O ignori, e doar o zgârietură.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.o3': "Pui un plasture și nu spui nimic.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.w': "Mușcăturile și zgârieturile de la animale se infectează ușor. Spălatul ajută, iar șeful știe ce e de făcut mai departe.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.sickanimal': "Un animal bolnav", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dierenarts': "veterinarul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.mank': "șchiop", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.eetlust': "pofta de mâncare", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lusteloos': "apatic", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.apartzetten': "a separa (de celelalte)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gedrag': "comportamentul", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sickanimal.1': "Câinele acesta șchiopătează.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sickanimal.2': "Pisica nu mănâncă. Să vină veterinarul?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sickanimal.3': "Separă animalul bolnav de celelalte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.q': "Ce are Bello?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.a': "Nu mănâncă și stă culcat nemișcat toată ziua. Am notat asta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal': "Spune ce observi", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.b': "Vezi animalele în fiecare zi, așa că observi adesea înaintea altora că ceva nu e în regulă. Un animal mănâncă mai puțin, șchiopătează, stă nemișcat sau se poartă altfel? Notează ce vezi, ce animal e și de când. Spune-i șefului sau veterinarului. Nu da niciodată medicamente de capul tău, nici măcar unele care au ajutat alt animal. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.p': "Numărul 12 nu mănâncă de azi-dimineață.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.s': "De ieri, un iepure nu și-a mâncat hrana. Pe raft e un medicament care a ajutat alt iepure. Ce faci?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.sickanimal.o1': "Îi spui șefului ce ai văzut.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.o2': "Îi dai tu iepurelui medicamentul acela.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.o3': "Aștepți câteva zile să vezi dacă mănâncă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.w': "Doar veterinarul decide despre medicamente. Ce ai văzut și de când îl ajută cel mai mult pe veterinar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.petowner': "Stăpânul și animalul de companie", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.eigenaar': "stăpânul, proprietarul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.huisdier': "animalul de companie", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vaccinatie': "vaccinarea", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.chip': "microcipul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.borstelen': "a peria", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vacht': "blana", // nieuw, nalezen // nagelezen AI 15 dec
+    's.petowner.1': "Puteți să-l luați pe Bello la ora cinci.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.petowner.2': "Câinele dumneavoastră are toate vaccinurile?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.petowner.3': "I-am periat blana azi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.q': "Cum a fost cu Luna?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.a': "Bine. A mâncat bine și s-a jucat mult.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner': "Spune-i stăpânului cum a fost", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.b': "Pentru mulți oameni, un animal de companie face parte din familie. Când un stăpân aduce sau ia un animal, salută animalul și stăpânul. Spune-i stăpânului „u”. Spune-i pe scurt cum a fost: a mâncat, s-a jucat, a dormit? Ai observat ceva, de exemplu o rană sau mai puțină poftă de mâncare? Spune asta calm și spune-i pe cine poate întreba.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.p': "A mâncat bine și s-a jucat mult.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.s': "O stăpână vine să-și ia câinele. Ai observat că acesta s-a scărpinat des la ureche. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.o1': "Îi spui calm ce ai văzut.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.o2': "Nu spui nimic, o să vadă singură.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.o3': "Îi spui că câinele e bolnav.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.w': "Stăpâna vrea să știe cum îi e animalul. Ce ai văzut o ajută să decidă dacă merge la veterinar.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'u.hotel': "Munca într-un hotel", // nieuw, nalezen
-    'l.buffet': "Bufetul de mic dejun", // nieuw, nalezen
-    'w.buffet': "bufetul", // nieuw, nalezen
-    'w.roerei': "ouăle jumări", // nieuw, nalezen
-    'w.servet': "șervețelul", // nieuw, nalezen
-    'w.dekken': "a pune masa", // nieuw, nalezen
-    'w.koffiekan': "cafetiera", // nieuw, nalezen
-    'w.op': "terminat", // nieuw, nalezen
-    's.buffet.1': "Ouăle jumări sunt aproape terminate. Aduc altele.", // nieuw, nalezen
-    's.buffet.2': "Pun mesele pentru micul dejun.", // nieuw, nalezen
-    's.buffet.3': "Bufetul se închide la zece și jumătate.", // nieuw, nalezen
-    'c.buffet.q': "Mai este cafea?", // nieuw, nalezen
-    'c.buffet.a': "Da, aduc imediat o cafetieră nouă.", // nieuw, nalezen
-    'c.buffet': "Întâi oaspeții, și pe hol", // nieuw, nalezen
-    'c.buffet.b': "Într-un hotel, oaspeții sunt pe primul loc: pe hol, în lift și la bufet. Oprește-te, dă-te la o parte și salută: „Goedemorgen”. Nu vorbi tare cu colegii sau la telefon acolo unde te aud oaspeții. Ține bufetul plin și ordonat și ia imediat vasele goale. Nu mânca de la bufet, decât dacă șeful îți spune că ai voie. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.buffet.p': "Bună dimineața. Poftiți, treceți dumneavoastră.", // nieuw, nalezen
-    'c.buffet.s': "Duci o tavă plină pe un hol îngust. Un oaspete vine spre tine. Ce faci?", // nieuw, nalezen
-    'c.buffet.o1': "Te oprești, te dai la o parte și saluți.", // nieuw, nalezen
-    'c.buffet.o2': "Mergi repede mai departe, tava e grea.", // nieuw, nalezen
-    'c.buffet.o3': "Îi ceri oaspetelui să se dea la o parte.", // nieuw, nalezen
-    'c.buffet.w': "Oaspeții observă cum îi tratează personalul. O oprire scurtă și un salut: asta așteaptă un hotel bun.", // nieuw, nalezen
-    'l.linen': "Camera de lenjerie", // nieuw, nalezen
-    'w.wasgoed': "rufele (de spălat)", // nieuw, nalezen
-    'w.linnenkamer': "camera de lenjerie", // nieuw, nalezen
-    'w.vouwen': "a împături", // nieuw, nalezen
-    'w.vlek': "pata", // nieuw, nalezen
-    'w.wasmachine': "mașina de spălat", // nieuw, nalezen
-    'w.droger': "uscătorul", // nieuw, nalezen
-    's.linen.1': "Împăturește prosoapele așa, cu marginea în față.", // nieuw, nalezen
-    's.linen.2': "Cearșaful acesta are o pată. Îl pun deoparte.", // nieuw, nalezen
-    's.linen.3': "Uscătorul a terminat. Scoate rufele.", // nieuw, nalezen
-    'c.linen.q': "De ce pui cearșaful acela deoparte?", // nieuw, nalezen
-    'c.linen.a': "Are o pată. Așa ceva nu dăm unui oaspete.", // nieuw, nalezen
-    'c.linen': "Rufele ude sunt grele", // nieuw, nalezen
-    'c.linen.b': "O încărcătură de cearșafuri și prosoape ude poate cântări mai mult decât crezi. Folosește căruciorul și nu-l umple prea sus: trebuie să vezi peste el. Îndoaie genunchii când scoți rufele dintr-o mașină. Nu băga niciodată mâna într-o mașină care încă se învârte. Un cearșaf cu o pată sau o gaură merge într-un sac separat, nu înapoi într-o cameră. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.linen.p': "Căruciorul e prea plin. Merg de două ori.", // nieuw, nalezen
-    'c.linen.s': "Căruciorul de rufe e foarte plin și nu vezi peste el. Liftul e la capătul holului. Ce faci?", // nieuw, nalezen
-    'c.linen.o1': "Iei o parte jos și faci două drumuri.", // nieuw, nalezen
-    'c.linen.o2': "Îl împingi oricum, încet și atent.", // nieuw, nalezen
-    'c.linen.o3': "Îl tragi după tine ca să vezi.", // nieuw, nalezen
-    'c.linen.w': "Un cărucior peste care nu vezi poate lovi un oaspete sau un coleg. Să-l tragi nu e mai bine: e rău pentru spate și nu vezi ce e în urma ta. Două drumuri durează câteva minute; un accident durează mult mai mult.", // nieuw, nalezen
-    'l.knock': "Bate întâi la ușă", // nieuw, nalezen
-    'w.aankloppen': "a bate (la ușă)", // nieuw, nalezen
-    'w.nietstoren': "nu deranjați", // nieuw, nalezen
-    'w.schoonmaakkar': "căruciorul de curățenie", // nieuw, nalezen
-    'w.minibar': "minibarul", // nieuw, nalezen
-    'w.sleutelkaart': "cardul de acces", // nieuw, nalezen
-    'w.later': "mai târziu", // nieuw, nalezen
-    's.knock.1': "Bate de două ori și spune cine ești.", // nieuw, nalezen
-    's.knock.2': "Pe ușă scrie „Nu deranjați”? Atunci nu intra.", // nieuw, nalezen
-    's.knock.3': "Cardul meu de acces nu merge la ușa asta.", // nieuw, nalezen
-    'c.knock.q': "Puteți să-mi faceți camera mai târziu?", // nieuw, nalezen
-    'c.knock.a': "Desigur. La ce oră vă convine?", // nieuw, nalezen
-    'c.knock': "Bate, așteaptă, spune cine ești", // nieuw, nalezen
-    'c.knock.b': "Înainte să intri în camera unui oaspete, bate de două ori, spune cine ești („Schoonmaak” sau „Housekeeping”) și așteaptă puțin. Bate din nou. Abia apoi deschide ușa și ține-o deschisă cât lucrezi. Oaspetele e încă înăuntru? Întreabă când poți reveni. Un semn „Niet storen” înseamnă: nu intra. Semnul stă acolo toată ziua? Spune-i șefului. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.knock.p': "Bună dimineața, curățenia. Pot să intru?", // nieuw, nalezen
-    'c.knock.s': "Bați la ușă și spui cine ești. Nu răspunde nimeni, dar auzi apă curgând în baie. Ce faci?", // nieuw, nalezen
-    'c.knock.o1': "Revii mai târziu și faci altă cameră.", // nieuw, nalezen
-    'c.knock.o2': "Intri încet și începi cu patul.", // nieuw, nalezen
-    'c.knock.o3': "Bați la ușa de la baie și întrebi.", // nieuw, nalezen
-    'c.knock.w': "Oaspetele e în cameră și nu te așteaptă. Dacă revii mai târziu, păstrezi intimitatea oaspetelui și pe a ta.", // nieuw, nalezen
-    'l.lostfound': "Ai găsit ceva? Predă-l", // nieuw, nalezen
-    'w.gevonden': "obiectul găsit", // nieuw, nalezen
-    'w.portemonnee': "portofelul", // nieuw, nalezen
-    'w.afgeven': "a preda", // nieuw, nalezen
-    'w.oplader': "încărcătorul", // nieuw, nalezen
-    'w.sieraad': "bijuteria", // nieuw, nalezen
-    'w.zonnebril': "ochelarii de soare", // nieuw, nalezen
-    's.lostfound.1': "Am găsit un portofel în camera 108.", // nieuw, nalezen
-    's.lostfound.2': "Predă-l la recepție.", // nieuw, nalezen
-    's.lostfound.3': "Notează unde și când l-ai găsit.", // nieuw, nalezen
-    'c.lostfound.q': "Ce faci cu încărcătorul acela?", // nieuw, nalezen
-    'c.lostfound.a': "Era în camera 12. Îl predau la recepție.", // nieuw, nalezen
-    'c.lostfound': "L-ai găsit? Predă-l mereu", // nieuw, nalezen
-    'c.lostfound.b': "Oaspeții uită lucruri: un încărcător, ochelari, un inel, bani. Orice găsești, chiar și ceva mic sau ieftin, predă imediat la recepție sau șefului. Spune sau notează în ce cameră și când l-ai găsit. Nu păstra niciodată nimic și nu da niciodată obiectul cuiva care spune că e al lui: recepția verifică asta. Dacă păstrezi un obiect găsit, îți poți pierde slujba. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.lostfound.p': "Am găsit asta în camera 12.", // nieuw, nalezen
-    'c.lostfound.s': "Sub patul dintr-o cameră găsești o bancnotă de 20 de euro. Oaspetele a plecat deja. Ce faci?", // nieuw, nalezen
-    'c.lostfound.o1': "O predai și spui din ce cameră e.", // nieuw, nalezen
-    'c.lostfound.o2': "O păstrezi, oaspetele n-o să observe.", // nieuw, nalezen
-    'c.lostfound.o3': "O lași acolo pentru următorul oaspete.", // nieuw, nalezen
-    'c.lostfound.w': "Și banii sunt obiecte găsite. Predarea lor te protejează: nimeni nu poate spune mai târziu că i-ai luat tu.", // nieuw, nalezen
-    'u.recreation': "Camping, parc și evenimente", // nieuw, nalezen
-    'l.campsite': "La camping", // nieuw, nalezen
-    'w.camping': "campingul", // nieuw, nalezen
-    'w.tent': "cortul", // nieuw, nalezen
-    'w.caravan': "rulota", // nieuw, nalezen
-    'w.sanitairgebouw': "blocul sanitar", // nieuw, nalezen
-    'w.standplaats': "locul de campare", // nieuw, nalezen
-    'w.bungalow': "căsuța de vacanță", // nieuw, nalezen
-    's.campsite.1': "Fac curat în blocul sanitar de trei ori pe zi.", // nieuw, nalezen
-    's.campsite.2': "Locul dumneavoastră este numărul 45, lângă peluză.", // nieuw, nalezen
-    's.campsite.3': "Căsuța trebuie să fie liberă la ora zece.", // nieuw, nalezen
-    'c.campsite.q': "Unde pot să arunc gunoiul?", // nieuw, nalezen
-    'c.campsite.a': "Containerele sunt la intrare. Vă însoțesc până acolo.", // nieuw, nalezen
-    'c.campsite': "Ei sunt în vacanță, tu ești la muncă", // nieuw, nalezen
-    'c.campsite.b': "La camping sau într-un parc de vacanță, oaspeții sunt relaxați și uneori gălăgioși. Poartă-te frumos, dar regulile casei sunt pentru toți: liniște noaptea, fără mașini pe iarbă, gunoiul în containere. Nu intra în ceartă. Explică regula calm și cheamă un coleg sau paza dacă un oaspete nu ascultă. Nu merge niciodată noaptea fără un coleg la un grup gălăgios. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.campsite.p': "Ați putea să dați muzica puțin mai încet? E ora de liniște.", // nieuw, nalezen
-    'c.campsite.s': "La unsprezece și jumătate noaptea, un grup de oaspeți ascultă muzică tare. Alți oaspeți se plâng la tine. Ce faci?", // nieuw, nalezen
-    'c.campsite.o1': "Mergi acolo cu un coleg și rogi frumos.", // nieuw, nalezen
-    'c.campsite.o2': "Le oprești tu muzica, fără să întrebi.", // nieuw, nalezen
-    'c.campsite.o3': "Aștepți, o să se oprească singuri.", // nieuw, nalezen
-    'c.campsite.w': "O rugăminte prietenoasă merge des, iar cu un coleg sunteți doi. Dacă tot continuă, preia paza: e treaba lor, nu o luptă pentru tine.", // nieuw, nalezen
-    'l.themepark': "La atracție", // nieuw, nalezen
-    'w.attractie': "atracția", // nieuw, nalezen
-    'w.wachtrij': "coada", // nieuw, nalezen
-    'w.beugel': "bara de siguranță", // nieuw, nalezen
-    'w.meetlat': "rigla de înălțime", // nieuw, nalezen
-    'w.draaimolen': "caruselul", // nieuw, nalezen
-    'w.groot': "destul de înalt", // nieuw, nalezen
-    's.themepark.1': "Coborâți bara de siguranță până auziți un clic.", // nieuw, nalezen
-    's.themepark.2': "Încă nu ai înălțimea necesară pentru această atracție. Îmi pare rău.", // nieuw, nalezen
-    's.themepark.3': "Stați jos până când atracția se oprește complet.", // nieuw, nalezen
-    'c.themepark.q': "Poate fiul meu să urce totuși? E aproape destul de înalt.", // nieuw, nalezen
-    'c.themepark.a': "Nu, îmi pare rău. E pentru siguranța lui.", // nieuw, nalezen
-    'c.themepark': "Regula de siguranță nu are excepții", // nieuw, nalezen
-    'c.themepark.b': "La o atracție, siguranța e mai importantă decât un oaspete mulțumit. Verifică tu fiecare bară de siguranță, și când oaspetele spune că e închisă. Rigla de înălțime e o regulă strictă: sub linie înseamnă „nu”, chiar dacă un părinte se enervează. Pornește atracția doar când toți stau jos și zona e liberă. Vezi ceva ciudat în timpul cursei? Apasă pe stop și cheamă-l pe șef. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.themepark.p': "Îmi pare rău, chiar nu e voie. E pentru siguranța lui.", // nieuw, nalezen
-    'c.themepark.s': "Un băiat e puțin sub linia de pe rigla de înălțime. Tatăl lui spune: „Haide, e doar un centimetru”. Ce faci?", // nieuw, nalezen
-    'c.themepark.o1': "Spui nu frumos și explici de ce.", // nieuw, nalezen
-    'c.themepark.o2': "Îl lași, un centimetru nu e nimic.", // nieuw, nalezen
-    'c.themepark.o3': "Îl lași dacă tatăl stă lângă el.", // nieuw, nalezen
-    'c.themepark.w': "Bara de siguranță e făcută pentru un corp de o anumită mărime. Sub linie, un copil poate aluneca afară.", // nieuw, nalezen
-    'l.festival': "La un festival", // nieuw, nalezen
-    'w.festival': "festivalul", // nieuw, nalezen
-    'w.podium': "scena", // nieuw, nalezen
-    'w.polsbandje': "brățara (bilet)", // nieuw, nalezen
-    'w.afbouwen': "a demonta", // nieuw, nalezen
-    'w.dranghek': "gardul de protecție", // nieuw, nalezen
-    'w.menigte': "mulțimea", // nieuw, nalezen
-    's.festival.1': "Arătați-mi brățara, vă rog.", // nieuw, nalezen
-    's.festival.2': "După festival demontăm scena.", // nieuw, nalezen
-    's.festival.3': "Ține mereu liberă ieșirea de urgență.", // nieuw, nalezen
-    'c.festival.q': "Mi-am pierdut brățara. Pot să intru totuși?", // nieuw, nalezen
-    'c.festival.a': "Nu am voie să decid asta. Vă rog să mergeți la casa de bilete de la intrare.", // nieuw, nalezen
-    'c.festival': "Apă, dopuri de urechi și ochii pe mulțime", // nieuw, nalezen
-    'c.festival.b': "Zilele de festival sunt lungi, calde și gălăgioase. Bea des apă și poartă dopurile de urechi pe care le primești. Află unde sunt ieșirile de urgență și punctul de prim ajutor. Ține ieșirile și aleile libere. Vezi pe cineva care pare să nu se simtă bine sau înghesuială la gard? Anunță imediat prin stație și rămâi cu persoana până vine ajutorul. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.festival.p': "Cuiva i se face rău lângă scenă. Trimiteți primul ajutor.", // nieuw, nalezen
-    'c.festival.s': "În fața scenei, o fată e foarte palidă. Se așază pe jos. Ce faci?", // nieuw, nalezen
-    'c.festival.o1': "Rămâi cu ea și chemi primul ajutor prin stație.", // nieuw, nalezen
-    'c.festival.o2': "Îi dai puțină apă și mergi mai departe.", // nieuw, nalezen
-    'c.festival.o3': "Le spui prietenilor ei s-o scoată afară.", // nieuw, nalezen
-    'c.festival.w': "Într-o mulțime, ajutorul poate ajunge greu. Apelul tău prin stație și prezența ta fac diferența.", // nieuw, nalezen
-    'l.lostchild': "Un copil s-a pierdut", // nieuw, nalezen
-    'w.verdwaald': "rătăcit", // nieuw, nalezen
-    'w.ontmoetingspunt': "punctul de întâlnire", // nieuw, nalezen
-    'w.omroepen': "a anunța (la difuzoare)", // nieuw, nalezen
-    'w.jas': "geaca", // nieuw, nalezen
-    'w.pet': "șapca", // nieuw, nalezen
-    'w.beschrijving': "descrierea", // nieuw, nalezen
-    's.lostchild.1': "Cum te cheamă? Unde sunt părinții tăi?", // nieuw, nalezen
-    's.lostchild.2': "Ce poartă? O geacă roșie și o șapcă albastră.", // nieuw, nalezen
-    's.lostchild.3': "Hai cu mine la punctul de întâlnire.", // nieuw, nalezen
-    'c.lostchild.q': "Nu-mi mai văd fiul!", // nieuw, nalezen
-    'c.lostchild.a': "Păstrați-vă calmul. Ce poartă? Anunț imediat.", // nieuw, nalezen
-    'c.lostchild': "Copil pierdut: rămâi, descrie, anunță", // nieuw, nalezen
-    'c.lostchild.b': "Un copil pierdut e speriat. Rămâi cu copilul, coboară la înălțimea lui și vorbește calm. Mai întâi anunță: cheamă prin stație punctul de întâlnire sau pe șef. Apoi fă ce îți spun ei: de multe ori duci copilul la punctul de întâlnire, pe alei aglomerate. Nu ieși niciodată din parc sau de pe teren cu un copil. Spune cum arată copilul: vârsta, hainele, culoarea părului. Dacă un părinte își caută copilul, întreabă același lucru și anunță imediat. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.lostchild.p': "Am găsit un copil, un băiat de vreo cinci ani, cu o geacă roșie.", // nieuw, nalezen
-    'c.lostchild.s': "Lângă carusel plânge o fetiță. Nu-și găsește mama. Ce faci?", // nieuw, nalezen
-    'c.lostchild.o1': "Rămâi cu ea și anunți punctul de întâlnire.", // nieuw, nalezen
-    'c.lostchild.o2': "O iei de mână și cauți prin parc.", // nieuw, nalezen
-    'c.lostchild.o3': "Îi spui să aștepte aici și te duci să cauți.", // nieuw, nalezen
-    'c.lostchild.w': "Și părinții caută. Mai întâi anunță: atunci parcul știe și îi trimite pe părinți în același loc.", // nieuw, nalezen
+    'u.hotel': "Munca într-un hotel", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.buffet': "Bufetul de mic dejun", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.buffet': "bufetul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.roerei': "ouăle jumări", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.servet': "șervețelul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dekken': "a pune masa", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.koffiekan': "cafetiera", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.op': "terminat (nu a mai rămas nimic)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.buffet.1': "Ouăle jumări sunt aproape terminate. Aduc altele.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.buffet.2': "Pun mesele pentru micul dejun.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.buffet.3': "Bufetul se închide la zece și jumătate.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.q': "Mai este cafea?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.a': "Da, aduc imediat o cafetieră nouă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet': "Întâi oaspeții, și pe hol", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.b': "Într-un hotel, oaspeții sunt pe primul loc: pe hol, în lift și la bufet. Oprește-te, dă-te la o parte și salută: „Goedemorgen”. Nu vorbi tare cu colegii sau la telefon acolo unde te aud oaspeții. Ține bufetul plin și ordonat și ia imediat vasele goale. Nu mânca de la bufet, decât dacă șeful îți spune că ai voie. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.p': "Bună dimineața. Poftiți, treceți dumneavoastră.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.s': "Duci o tavă plină pe un hol îngust. Un oaspete vine spre tine. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.o1': "Te oprești, te dai la o parte și saluți.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.o2': "Mergi repede mai departe, tava e grea.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.o3': "Îi ceri oaspetelui să se dea la o parte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.w': "Oaspeții observă cum îi tratează personalul. O oprire scurtă și un salut: asta așteaptă un hotel bun.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.linen': "Camera de lenjerie", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wasgoed': "rufele (de spălat)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.linnenkamer': "camera de lenjerie", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vouwen': "a împături", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vlek': "pata", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wasmachine': "mașina de spălat", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.droger': "uscătorul", // nieuw, nalezen // nagelezen AI 15 dec
+    's.linen.1': "Împăturește prosoapele așa, cu marginea în față.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.linen.2': "Cearșaful acesta are o pată. Îl pun deoparte.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.linen.3': "Uscătorul a terminat. Scoate rufele.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.q': "De ce pui cearșaful acela deoparte?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.a': "Are o pată. Așa ceva nu dăm unui oaspete.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen': "Rufele ude sunt grele", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.b': "O încărcătură de cearșafuri și prosoape ude poate cântări mai mult decât crezi. Folosește căruciorul și nu-l umple prea sus: trebuie să vezi peste el. Îndoaie genunchii când scoți rufele dintr-o mașină. Nu băga niciodată mâna într-o mașină care încă se învârte. Un cearșaf cu o pată sau o gaură merge într-un sac separat, nu înapoi într-o cameră. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.p': "Căruciorul e prea plin. Merg de două ori.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.s': "Căruciorul de rufe e foarte plin și nu vezi peste el. Liftul e la capătul holului. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.o1': "Iei o parte jos și faci două drumuri.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.o2': "Îl împingi oricum, încet și atent.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.o3': "Îl tragi după tine ca să vezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.w': "Un cărucior peste care nu vezi poate lovi un oaspete sau un coleg. Să-l tragi nu e mai bine: e rău pentru spate și nu vezi ce e în urma ta. Două drumuri durează câteva minute; un accident durează mult mai mult.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.knock': "Bate întâi la ușă", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.aankloppen': "a bate (la ușă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.nietstoren': "nu deranjați", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.schoonmaakkar': "căruciorul de curățenie", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.minibar': "minibarul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.sleutelkaart': "cardul de acces", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.later': "mai târziu", // nieuw, nalezen // nagelezen AI 15 dec
+    's.knock.1': "Bate de două ori și spune cine ești.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.knock.2': "Pe ușă scrie „Nu deranjați”? Atunci nu intra.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.knock.3': "Cardul meu de acces nu merge la ușa asta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.q': "Puteți să-mi faceți camera mai târziu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.a': "Desigur. La ce oră vă convine?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock': "Bate, așteaptă, spune cine ești", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.b': "Înainte să intri în camera unui oaspete, bate de două ori, spune cine ești („Schoonmaak” sau „Housekeeping”) și așteaptă puțin. Bate din nou. Abia apoi deschide ușa și ține-o deschisă cât lucrezi. Oaspetele e încă înăuntru? Întreabă când poți reveni. Un semn „Niet storen” înseamnă: nu intra. Semnul stă acolo toată ziua? Spune-i șefului. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.p': "Bună dimineața, curățenia. Pot să intru?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.s': "Bați la ușă și spui cine ești. Nu răspunde nimeni, dar auzi apă curgând în baie. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.o1': "Revii mai târziu și faci altă cameră.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.o2': "Intri încet și începi cu patul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.o3': "Bați la ușa de la baie și întrebi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.w': "Oaspetele e în cameră și nu te așteaptă. Dacă revii mai târziu, păstrezi intimitatea oaspetelui și pe a ta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.lostfound': "Ai găsit ceva? Predă-l", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gevonden': "obiectul găsit", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.portemonnee': "portofelul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afgeven': "a preda", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.oplader': "încărcătorul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.sieraad': "bijuteria", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zonnebril': "ochelarii de soare", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostfound.1': "Am găsit un portofel în camera 108.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostfound.2': "Predă-l la recepție.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostfound.3': "Notează unde și când l-ai găsit.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.q': "Ce faci cu încărcătorul acela?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.a': "Era în camera 12. Îl predau la recepție.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound': "L-ai găsit? Predă-l mereu", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.b': "Oaspeții uită lucruri: un încărcător, ochelari, un inel, bani. Orice găsești, chiar și ceva mic sau ieftin, predă imediat la recepție sau șefului. Spune sau notează în ce cameră și când l-ai găsit. Nu păstra niciodată nimic și nu da niciodată obiectul cuiva care spune că e al lui: recepția verifică asta. Dacă păstrezi un obiect găsit, îți poți pierde slujba. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.p': "Am găsit asta în camera 12.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.s': "Sub patul dintr-o cameră găsești o bancnotă de 20 de euro. Oaspetele a plecat deja. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.o1': "O predai și spui din ce cameră e.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.o2': "O păstrezi, oaspetele n-o să observe.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.o3': "O lași acolo pentru următorul oaspete.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.w': "Și banii sunt obiecte găsite. Predarea lor te protejează: nimeni nu poate spune mai târziu că i-ai luat tu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'u.recreation': "Camping, parc și evenimente", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.campsite': "La camping", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.camping': "campingul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tent': "cortul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.caravan': "rulota", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.sanitairgebouw': "blocul sanitar", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.standplaats': "locul de campare", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bungalow': "căsuța de vacanță", // nieuw, nalezen // nagelezen AI 15 dec
+    's.campsite.1': "Fac curat în blocul sanitar de trei ori pe zi.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.campsite.2': "Locul dumneavoastră este numărul 45, lângă peluză.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.campsite.3': "Căsuța trebuie să fie liberă la ora zece.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.q': "Unde pot să arunc gunoiul?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.a': "Containerele sunt la intrare. Vă însoțesc până acolo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite': "Ei sunt în vacanță, tu ești la muncă", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.b': "La camping sau într-un parc de vacanță, oaspeții sunt relaxați și uneori gălăgioși. Poartă-te frumos, dar regulile casei sunt pentru toți: liniște noaptea, fără mașini pe iarbă, gunoiul în containere. Nu intra în ceartă. Explică regula calm și cheamă un coleg sau paza dacă un oaspete nu ascultă. Nu merge niciodată noaptea fără un coleg la un grup gălăgios. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.p': "Ați putea să dați muzica puțin mai încet? E ora de liniște.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.s': "La unsprezece și jumătate noaptea, un grup de oaspeți ascultă muzică tare. Alți oaspeți se plâng la tine. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.o1': "Mergi acolo cu un coleg și rogi frumos.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.o2': "Le oprești tu muzica, fără să întrebi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.o3': "Aștepți, o să se oprească singuri.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.w': "O rugăminte prietenoasă merge des, iar cu un coleg sunteți doi. Dacă tot continuă, preia paza: e treaba lor, nu o luptă pentru tine.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.themepark': "La atracție", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.attractie': "atracția", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wachtrij': "coada", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beugel': "bara de siguranță", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meetlat': "rigla de înălțime", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.draaimolen': "caruselul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.groot': "destul de înalt", // nieuw, nalezen // nagelezen AI 15 dec
+    's.themepark.1': "Coborâți bara de siguranță până auziți un clic.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.themepark.2': "Încă nu ai înălțimea necesară pentru această atracție. Îmi pare rău.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.themepark.3': "Stați jos până când atracția se oprește complet.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.q': "Poate fiul meu să urce totuși? E aproape destul de înalt.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.a': "Nu, îmi pare rău. E pentru siguranța lui.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark': "Regula de siguranță nu are excepții", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.b': "La o atracție, siguranța e mai importantă decât un oaspete mulțumit. Verifică tu fiecare bară de siguranță, și când oaspetele spune că e închisă. Rigla de înălțime e o regulă strictă: sub linie înseamnă „nu”, chiar dacă un părinte se enervează. Pornește atracția doar când toți stau jos și zona e liberă. Vezi ceva ciudat în timpul cursei? Apasă pe stop și cheamă-l pe șef. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.p': "Îmi pare rău, chiar nu e voie. E pentru siguranța lui.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.s': "Un băiat e puțin sub linia de pe rigla de înălțime. Tatăl lui spune: „Haide, e doar un centimetru”. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.o1': "Spui nu frumos și explici de ce.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.o2': "Îl lași, un centimetru nu e nimic.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.o3': "Îl lași dacă tatăl stă lângă el.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.w': "Bara de siguranță e făcută pentru un corp de o anumită mărime. Sub linie, un copil poate aluneca afară.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.festival': "La un festival", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.festival': "festivalul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.podium': "scena", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.polsbandje': "brățara (bilet)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afbouwen': "a demonta", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dranghek': "gardul de protecție", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.menigte': "mulțimea", // nieuw, nalezen // nagelezen AI 15 dec
+    's.festival.1': "Arătați-mi brățara, vă rog.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.festival.2': "După festival demontăm scena.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.festival.3': "Ține mereu liberă ieșirea de urgență.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.q': "Mi-am pierdut brățara. Pot să intru totuși?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.a': "Nu am voie să decid asta. Vă rog să mergeți la casa de bilete de la intrare.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival': "Apă, dopuri de urechi și ochii pe mulțime", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.b': "Zilele de festival sunt lungi, calde și gălăgioase. Bea des apă și poartă dopurile de urechi pe care le primești. Află unde sunt ieșirile de urgență și punctul de prim ajutor. Ține ieșirile și aleile libere. Vezi pe cineva care pare să nu se simtă bine sau înghesuială la gard? Anunță imediat prin stație și rămâi cu persoana până vine ajutorul. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.p': "Cuiva i se face rău lângă scenă. Trimiteți primul ajutor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.s': "În fața scenei, o fată e foarte palidă. Se așază pe jos. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.o1': "Rămâi cu ea și chemi primul ajutor prin stație.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.o2': "Îi dai puțină apă și mergi mai departe.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.o3': "Le spui prietenilor ei s-o scoată afară.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.w': "Într-o mulțime, ajutorul poate ajunge greu. Apelul tău prin stație și prezența ta fac diferența.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.lostchild': "Un copil s-a pierdut", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verdwaald': "rătăcit", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontmoetingspunt': "punctul de întâlnire", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omroepen': "a anunța (la difuzoare)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.jas': "geaca", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.pet': "șapca", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beschrijving': "descrierea", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostchild.1': "Cum te cheamă? Unde sunt părinții tăi?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostchild.2': "Ce poartă? O geacă roșie și o șapcă albastră.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostchild.3': "Hai cu mine la punctul de întâlnire.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.q': "Nu-mi mai văd fiul!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.a': "Păstrați-vă calmul. Ce poartă? Anunț imediat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild': "Copil pierdut: rămâi, descrie, anunță", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.b': "Un copil pierdut e speriat. Rămâi cu copilul, coboară la înălțimea lui și vorbește calm. Mai întâi anunță: cheamă prin stație punctul de întâlnire sau pe șef. Apoi fă ce îți spun ei: de multe ori duci copilul la punctul de întâlnire, pe alei aglomerate. Nu ieși niciodată din parc sau de pe teren cu un copil. Spune cum arată copilul: vârsta, hainele, culoarea părului. Dacă un părinte își caută copilul, întreabă același lucru și anunță imediat. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.p': "Am găsit un copil, un băiat de vreo cinci ani, cu o geacă roșie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.s': "Lângă carusel plânge o fetiță. Nu-și găsește mama. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.o1': "Rămâi cu ea și anunți punctul de întâlnire.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.o2': "O iei de mână și cauți prin parc.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.o3': "Îi spui să aștepte aici și te duci să cauți.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.w': "Și părinții caută. Mai întâi anunță: atunci parcul știe și îi trimite pe părinți în același loc.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'u.homeinstall': "La client: încălzire și panouri solare", // nieuw, nalezen
-    'l.housecall': "La client acasă", // nieuw, nalezen
-    'w.deurbel': "soneria", // nieuw, nalezen
-    'w.bedrijfspas': "legitimația firmei (cu numele și poza ta)", // nieuw, nalezen
-    'w.afdekfolie': "folia de protecție (plastic pentru a acoperi podeaua sau mobila)", // nieuw, nalezen
-    'w.tapijt': "covorul, mocheta", // nieuw, nalezen
-    'w.meubels': "mobila", // nieuw, nalezen
-    'w.kruipruimte': "spațiul de sub podea (spațiul jos de sub podeaua unei case)", // nieuw, nalezen
-    's.housecall.1': "Sun la ușă și arăt legitimația firmei.", // nieuw, nalezen
-    's.housecall.2': "Pun o folie de protecție pe covor.", // nieuw, nalezen
-    's.housecall.3': "Pot să mut puțin mobila într-o parte?", // nieuw, nalezen
-    'c.housecall.q': "Ce o să faceți?", // nieuw, nalezen
-    'c.housecall.a': "Mai întâi mă uit în spațiul de sub podea. Apoi vă explic.", // nieuw, nalezen
-    'c.housecall': "Acoperă podeaua, lasă totul curat", // nieuw, nalezen
-    'c.housecall.b': "La un client, lucrezi în casa lui. Sună la ușă, spune cine ești și arată legitimația firmei. Pune-ți huse pe pantofi, sau întreabă dacă trebuie să te descalți. Înainte să începi, acoperă podeaua și mobila de lângă locul de muncă cu o folie de protecție. Spune-i clientului ce o să faci și cât durează. Când ai terminat, fă curat, ia-ți gunoiul și piesele vechi, și arată ce ai făcut. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.housecall.p': "Mai întâi pun o folie pe podea.", // nieuw, nalezen
-    'c.housecall.s': "Ai terminat. Pe podea sunt praf și o bucată de țeavă veche. Ce faci?", // nieuw, nalezen
-    'c.housecall.o1': "Faci curat și iei țeava veche cu tine.", // nieuw, nalezen
-    'c.housecall.o2': "Lași așa: clientul poate face curat.", // nieuw, nalezen
-    'c.housecall.o3': "O arunci la coșul de gunoi al clientului.", // nieuw, nalezen
-    'c.housecall.w': "Clientul vede cum îi lași casa. O casă curată face parte dintr-o muncă bună.", // nieuw, nalezen
-    'l.boiler': "Centrala termică", // nieuw, nalezen
-    'w.cvketel': "centrala termică", // nieuw, nalezen
-    'w.radiator': "caloriferul", // nieuw, nalezen
-    'w.waterdruk': "presiunea apei (a încălzirii)", // nieuw, nalezen
-    'w.ontluchten': "a aerisi (a scoate aerul dintr-un calorifer)", // nieuw, nalezen
-    'w.thermostaat': "termostatul (setează cât de cald e în casă)", // nieuw, nalezen
-    'w.gasleiding': "conducta de gaz", // nieuw, nalezen
-    's.boiler.1': "Presiunea apei e prea mică. Completez apa în centrală.", // nieuw, nalezen
-    's.boiler.2': "Mai întâi aerisesc caloriferele.", // nieuw, nalezen
-    's.boiler.3': "Nu lucrez la conducta de gaz.", // nieuw, nalezen
-    'c.boiler.q': "Centrala mea arată o eroare. Puteți s-o deschideți?", // nieuw, nalezen
-    'c.boiler.a': "Nu, asta face tehnicianul de service. Îl sun acum.", // nieuw, nalezen
-    'c.boiler': "Partea de gaz e pentru tehnician", // nieuw, nalezen
-    'c.boiler.b': "Să completezi presiunea apei sau să aerisești un calorifer e muncă normală. Să deschizi centrala sau să lucrezi la conducta de gaz nu e: doar un tehnician instruit și autorizat are voie. Centrala arată o eroare? Notează codul și spune-i șefului. Simți miros de gaz? Nu face scântei: nu folosi întrerupătorul, soneria sau o brichetă. Deschide ferestrele și ușile, scoate pe toată lumea afară, și sună de afară. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.boiler.p': "Miroase a gaz. Toată lumea afară!", // nieuw, nalezen
-    'c.boiler.s': "O centrală arată o eroare. Clientul întreabă: „Nu puteți doar s-o deschideți și să vă uitați?” Ce faci?", // nieuw, nalezen
-    'c.boiler.o1': "Spui nu și suni tehnicianul de service.", // nieuw, nalezen
-    'c.boiler.o2': "O deschizi: vrei doar să te uiți.", // nieuw, nalezen
-    'c.boiler.o3': "Scoți capacul, dar nu atingi nimic.", // nieuw, nalezen
-    'c.boiler.w': "În spatele capacului sunt gaz și foc. Doar un tehnician instruit are voie s-o deschidă, ca să rămână sigură.", // nieuw, nalezen
-    'l.solar': "Panouri solare și ventilație", // nieuw, nalezen
-    'w.zonnepaneel': "panoul solar", // nieuw, nalezen
-    'w.omvormer': "invertorul (transformă curentul panourilor solare în curent pentru casă)", // nieuw, nalezen
-    'w.zolder': "podul (camera de sub acoperiș)", // nieuw, nalezen
-    'w.ventilatiebox': "unitatea de ventilație (o cutie care mișcă aer proaspăt prin casă)", // nieuw, nalezen
-    'w.filter': "filtrul (prinde praful din aer)", // nieuw, nalezen
-    'w.schaduw': "umbra", // nieuw, nalezen
-    's.solar.1': "Invertorul e montat în pod.", // nieuw, nalezen
-    's.solar.2': "Filtrul e murdar. Pun unul nou.", // nieuw, nalezen
-    's.solar.3': "Panoul ăsta solar e în umbră.", // nieuw, nalezen
-    'c.solar.q': "De ce e o lumină roșie pe invertor?", // nieuw, nalezen
-    'c.solar.a': "E o defecțiune. Îl sun pe șeful meu.", // nieuw, nalezen
-    'c.solar': "Panourile solare fac mereu curent", // nieuw, nalezen
-    'c.solar.b': "Un panou solar face curent imediat ce e lumină, și într-o zi gri, și când invertorul e oprit. Deci cablurile dintre panouri și invertor pot fi sub tensiune. Nu deschide invertorul și nu trage de cablurile lui: asta e munca unui instalator instruit. Să cureți sau să schimbi filtrul unei unități de ventilație e mai simplu: mai întâi oprește unitatea, și poartă o mască de praf când e mult praf. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.solar.p': "Mai întâi opresc unitatea de ventilație.", // nieuw, nalezen
-    'c.solar.s': "Un cablu de la panourile solare atârnă desprins la invertor. E o zi gri. Ce faci?", // nieuw, nalezen
-    'c.solar.o1': "Nu atingi nimic și chemi un instalator instruit.", // nieuw, nalezen
-    'c.solar.o2': "Îl bagi la loc: nu e soare.", // nieuw, nalezen
-    'c.solar.o3': "Oprești invertorul, apoi îl bagi la loc.", // nieuw, nalezen
-    'c.solar.w': "Panourile fac curent cu orice pic de lumină. Dacă oprești invertorul, cablurile acelea tot nu sunt sigure.", // nieuw, nalezen
-    'l.roof': "Lucrul pe acoperiș", // nieuw, nalezen
-    'w.dak': "acoperișul", // nieuw, nalezen
-    'w.dakpan': "țigla", // nieuw, nalezen
-    'w.dakgoot': "jgheabul (prinde ploaia la marginea acoperișului)", // nieuw, nalezen
-    'w.ankerpunt': "punctul de ancorare (acolo îți prinzi frânghia de siguranță)", // nieuw, nalezen
-    'w.harnas': "hamul de siguranță", // nieuw, nalezen
-    'w.wind': "vântul", // nieuw, nalezen
-    's.roof.1': "Prinde-ți hamul de punctul de ancorare.", // nieuw, nalezen
-    's.roof.2': "E vânt prea tare. Azi nu urcăm pe acoperiș.", // nieuw, nalezen
-    's.roof.3': "Nu călca pe țigle. Se pot sparge.", // nieuw, nalezen
-    'c.roof.q': "Pot să urc pe acoperiș fără nimeni? Durează doar cinci minute.", // nieuw, nalezen
-    'c.roof.a': "Nu, nu urci niciodată pe acoperiș fără un coleg. Și pune-ți mai întâi hamul.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.roof': "Pe acoperiș: hamul prins, niciodată fără coleg", // nieuw, nalezen
-    'c.roof.b': "O cădere de pe acoperiș te poate omorî. Verifică-ți hamul înainte să urci, și ține-l prins tot timpul de un punct de ancorare sau de o linie de siguranță. Pune scara pe teren tare, leag-o sus, și las-o să iasă peste marginea acoperișului. Nu lucra niciodată pe un acoperiș fără un coleg. Vântul, ploaia și gerul fac un acoperiș periculos: pe vânt puternic sau pe un acoperiș alunecos, rămâi jos. Șeful decide când e sigur. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.roof.p': "E vânt prea tare. Nu urc.", // nieuw, nalezen
-    'c.roof.s': "Acoperișul e ud și bate vântul. Un coleg spune: „Hai, urcăm repede.” Ce faci?", // nieuw, nalezen
-    'c.roof.o1': "Rămâi jos și îl întrebi pe șef.", // nieuw, nalezen
-    'c.roof.o2': "Urci, dar mergi foarte atent.", // nieuw, nalezen
-    'c.roof.o3': "Urci fără nimeni, e repede.", // nieuw, nalezen
-    'c.roof.w': "Pe un acoperiș ud, cu vânt, poți să aluneci, sau vântul te poate împinge peste margine. Șeful decide când e din nou sigur.", // nieuw, nalezen
-    'u.evbike': "Mașini electrice, inspecția tehnică și biciclete", // nieuw, nalezen
-    'l.evcar': "Mașina electrică", // nieuw, nalezen
-    'w.laadpaal': "stația de încărcare (pentru o mașină electrică)", // nieuw, nalezen
-    'w.laadkabel': "cablul de încărcare", // nieuw, nalezen
-    'w.hybride': "mașina hibridă (are motor și o baterie mare)", // nieuw, nalezen
-    'w.bevoegd': "autorizat (ai pregătirea și ai voie s-o faci)", // nieuw, nalezen
-    'w.isolatiehandschoen': "mănușile izolante (protejează de un șoc electric)", // nieuw, nalezen
-    'w.waarschuwingsbord': "semnul de avertizare", // nieuw, nalezen
-    's.evcar.1': "Mai întâi scoate cablul de încărcare din mașină.", // nieuw, nalezen
-    's.evcar.2': "Doar un mecanic autorizat lucrează la înalta tensiune.", // nieuw, nalezen
-    's.evcar.3': "Pe mașină e un semn de avertizare. Nu atinge!", // nieuw, nalezen
-    'c.evcar.q': "Poți să desfaci cablul ăsta portocaliu?", // nieuw, nalezen
-    'c.evcar.a': { m: "Nu, nu sunt autorizat. Doar Mark are voie.", f: "Nu, nu sunt autorizată. Doar Mark are voie.", x: "Nu, nu am autorizare. Doar Mark are voie." }, // nieuw, nalezen
-    'c.evcar': "Înaltă tensiune: doar cu pregătirea potrivită", // nieuw, nalezen
-    'c.evcar.b': "O mașină electrică sau hibridă are o baterie cu tensiune foarte mare. Doar un mecanic cu o pregătire specială, autorizat de firmă, are voie să pună mașina în siguranță sau să lucreze la piesele portocalii. N-ai pregătirea asta? Atunci nu atingi cablurile portocalii, nici cu mănuși. E un semn de avertizare pe mașină? Atunci nu atinge nimic. O mașină cu bateria deteriorată se poate încălzi tare sau poate lua foc, chiar și după câteva zile: stai departe și spune-i șefului. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.evcar.p': { m: "Nu sunt autorizat. Cine poate face asta?", f: "Nu sunt autorizată. Cine poate face asta?", x: "Nu am autorizare. Cine poate face asta?" }, // nieuw, nalezen
-    'c.evcar.s': "Un coleg te roagă să-l ajuți să desfacă un cablu portocaliu. N-ai pregătire pentru înaltă tensiune. Ce faci?", // nieuw, nalezen
-    'c.evcar.o1': "Spui nu și chemi un mecanic autorizat.", // nieuw, nalezen
-    'c.evcar.o2': "Ajuți: colegul știe cum se face.", // nieuw, nalezen
-    'c.evcar.o3': "Ajuți, dar cu mănuși groase.", // nieuw, nalezen
-    'c.evcar.w': "Înalta tensiune poate ucide, și când mașina e oprită. Doar cineva cu pregătirea și echipamentul potrivit are voie să facă asta.", // nieuw, nalezen
-    'l.apk': "Inspecția tehnică a mașinii", // nieuw, nalezen
-    'w.apk': "inspecția tehnică (testul oficial că o mașină e sigură pe drum)", // nieuw, nalezen
-    'w.keurmeester': "inspectorul (face inspecția tehnică)", // nieuw, nalezen
-    'w.goedgekeurd': "admis (mașina e în regulă)", // nieuw, nalezen
-    'w.afgekeurd': "respins (mașina nu e în regulă)", // nieuw, nalezen
-    'w.profielmeter': "aparatul de măsurat profilul (măsoară canalele unei anvelope)", // nieuw, nalezen
-    'w.knipperlicht': "semnalizarea (lumina care clipește când faci la stânga sau la dreapta)", // nieuw, nalezen
-    's.apk.1': "Mașina asta are mâine inspecția tehnică.", // nieuw, nalezen
-    's.apk.2': "Semnalizarea din dreapta nu merge.", // nieuw, nalezen
-    's.apk.3': "Măsoară profilul cu aparatul de măsurat profilul.", // nieuw, nalezen
-    'c.apk.q': "Mașina a trecut inspecția?", // nieuw, nalezen
-    'c.apk.a': "Nu, a fost respinsă. Profilul anvelopelor e prea mic.", // nieuw, nalezen
-    'c.apk': "Decide inspectorul, nu clientul", // nieuw, nalezen
-    'c.apk.b': "Înainte de inspecția tehnică, verifici mașina: toate luminile, anvelopele, frânele, ștergătoarele și claxonul. Notează ce nu e în regulă, și repară doar dacă clientul e de acord. La inspecție, inspectorul decide dacă mașina trece. Nu ascunde niciodată un defect, și nu face niciodată o reparație care ține doar pentru inspecție: inspecția există ca mașinile de pe drum să fie sigure. Mașina a fost respinsă? Raportul spune ce trebuie reparat. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.apk.p': "Ce scrie în raport?", // nieuw, nalezen
-    'c.apk.s': "Înainte de inspecția tehnică, un client spune: „Faceți doar să treacă. Nu vede nimeni.” Ce faci?", // nieuw, nalezen
-    'c.apk.o1': "Spui nu și îi spui șefului.", // nieuw, nalezen
-    'c.apk.o2': "Ascunzi defectul, doar pentru inspecție.", // nieuw, nalezen
-    'c.apk.o3': "O faci: clientul plătește.", // nieuw, nalezen
-    'c.apk.w': "Inspecția tehnică verifică dacă o mașină e sigură. Un defect ascuns îl pune în pericol pe șofer și pe alți oameni.", // nieuw, nalezen
-    'l.carready': "Pregătirea unei mașini", // nieuw, nalezen
-    'w.wasstraat': "spălătoria auto", // nieuw, nalezen
-    'w.vloermat': "covorașul (dintr-o mașină)", // nieuw, nalezen
-    'w.beschermhoes': "husa de protecție (pentru un scaun sau volan)", // nieuw, nalezen
-    'w.ruit': "geamul (sticla unei mașini)", // nieuw, nalezen
-    'w.sleutelkast': "dulapul cu chei", // nieuw, nalezen
-    'w.kilometerstand': "kilometrajul (câți kilometri a mers mașina)", // nieuw, nalezen
-    's.carready.1': "Scoate covorașele și aspiră mașina.", // nieuw, nalezen
-    's.carready.2': "Curăță geamurile pe dinăuntru.", // nieuw, nalezen
-    's.carready.3': "Scrie kilometrajul pe fișa de lucru.", // nieuw, nalezen
-    'c.carready.q': "E gata mașina? Clientul vine la patru.", // nieuw, nalezen
-    'c.carready.a': "Aproape. Mai scot husele de protecție.", // nieuw, nalezen
-    'c.carready': "Clientul vede întâi mașina", // nieuw, nalezen
-    'c.carready.b': "Când clienții își iau mașina, văd mai întâi cât de curată e. Scoate husele de pe scaune și husele de protecție, și pune covorașele la loc. Caută urme de degete murdare sau ulei pe scaune, pe volan și pe uși. Notează kilometrajul când mașina vine și când pleacă. Lasă lucrurile clientului unde erau. Pune cheia înapoi în dulapul cu chei, cu eticheta ei. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.carready.p': "Mașina e gata. Poftim cheia.", // nieuw, nalezen
-    'c.carready.s': "Aspiri o mașină. Între scaune găsești un inel și niște bani. Ce faci?", // nieuw, nalezen
-    'c.carready.o1': "Le dai șefului.", // nieuw, nalezen
-    'c.carready.o2': "Le pui în torpedou.", // nieuw, nalezen
-    'c.carready.o3': "Păstrezi banii: e un bacșiș.", // nieuw, nalezen
-    'c.carready.w': "Clientului s-ar putea să-i lipsească. Șeful îi spune clientului, și nimeni nu poate zice că le-ai luat tu.", // nieuw, nalezen
-    'l.ebike': "Biciclete și biciclete electrice", // nieuw, nalezen
-    'w.ebike': "bicicleta electrică (o bicicletă cu motor și baterie)", // nieuw, nalezen
-    'w.ketting': "lanțul (unei biciclete)", // nieuw, nalezen
-    'w.binnenband': "camera (inelul de cauciuc cu aer dintr-o anvelopă)", // nieuw, nalezen
-    'w.plakken': "a petici (a astupa o gaură într-o cameră)", // nieuw, nalezen
-    'w.fietspomp': "pompa de bicicletă", // nieuw, nalezen
-    'w.bandenlichter': "levierul pentru anvelope (ca să scoți anvelopa de pe jantă)", // nieuw, nalezen
-    's.ebike.1': "Scoate bateria înainte să lucrezi la bicicleta electrică.", // nieuw, nalezen
-    's.ebike.2': "E o gaură în cameră. O peticesc.", // nieuw, nalezen
-    's.ebike.3': "Lanțul e uscat. Pune puțin ulei pe el.", // nieuw, nalezen
-    'c.ebike.q': "Puteți să peticiți roata asta?", // nieuw, nalezen
-    'c.ebike.a': "Da. Mai întâi o umflu, apoi caut gaura.", // nieuw, nalezen
-    'c.ebike': "O baterie deteriorată: pune-o deoparte", // nieuw, nalezen
-    'c.ebike.b': "Înainte să lucrezi la o bicicletă electrică, oprește-o și scoate bateria. O baterie care a căzut, s-a udat sau are o fisură se poate încălzi și poate lua foc, chiar și după câteva ore. Nu o încărca. Pune-o la locul sigur pe care atelierul îl are pentru asta, și spune-i șefului. Încarcă o baterie doar cu încărcătorul acelei biciclete. Și ține degetele departe de lanț când cineva învârte pedalele. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.ebike.p': "Bateria asta a căzut. Unde trebuie pusă?", // nieuw, nalezen
-    'c.ebike.s': "Un client aduce o bicicletă electrică. Bateria a căzut și are o fisură. Ce faci?", // nieuw, nalezen
-    'c.ebike.o1': "Nu o încarci și îi spui șefului.", // nieuw, nalezen
-    'c.ebike.o2': "O încarci ca să vezi dacă mai merge.", // nieuw, nalezen
-    'c.ebike.o3': "O pui pe raft cu celelalte.", // nieuw, nalezen
-    'c.ebike.w': "O baterie deteriorată poate lua foc, chiar și după câteva ore. Șeful știe unde poate sta în siguranță.", // nieuw, nalezen
+    'u.homeinstall': "La client: încălzire și panouri solare", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.housecall': "La client acasă", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.deurbel': "soneria", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bedrijfspas': "legitimația firmei (cu numele și poza ta)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afdekfolie': "folia de protecție (plastic pentru a acoperi podeaua sau mobila)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tapijt': "covorul, mocheta", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meubels': "mobila", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kruipruimte': "spațiul de sub podea (spațiul jos de sub podeaua unei case)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.housecall.1': "Sun la ușă și arăt legitimația firmei.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.housecall.2': "Pun o folie de protecție pe covor.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.housecall.3': "Pot să mut puțin mobila într-o parte?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.q': "Ce o să faceți?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.a': "Mai întâi mă uit în spațiul de sub podea. Apoi vă explic.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall': "Acoperă podeaua, lasă totul curat", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.b': "La un client, lucrezi în casa lui. Sună la ușă, spune cine ești și arată legitimația firmei. Pune-ți huse pe pantofi, sau întreabă dacă trebuie să te descalți. Înainte să începi, acoperă podeaua și mobila de lângă locul unde lucrezi cu o folie de protecție. Spune-i clientului ce o să faci și cât durează. Când ai terminat, fă curat, ia-ți gunoiul și piesele vechi, și arată ce ai făcut. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.housecall.p': "Mai întâi pun o folie pe podea.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.s': "Ai terminat. Pe podea sunt praf și o bucată de țeavă veche. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.o1': "Faci curat și iei țeava veche cu tine.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.o2': "Lași așa: clientul poate face curat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.o3': "O arunci la coșul de gunoi al clientului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.w': "Clientul vede cum îi lași casa. O casă curată face parte dintr-o muncă bună.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.boiler': "Centrala termică", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.cvketel': "centrala termică", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.radiator': "caloriferul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waterdruk': "presiunea apei (a încălzirii)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontluchten': "a aerisi (a scoate aerul dintr-un calorifer)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.thermostaat': "termostatul (setează cât de cald e în casă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gasleiding': "conducta de gaz", // nieuw, nalezen // nagelezen AI 15 dec
+    's.boiler.1': "Presiunea apei e prea mică. Completez apa în centrală.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.boiler.2': "Mai întâi aerisesc caloriferele.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.boiler.3': "Nu lucrez la conducta de gaz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.q': "Centrala mea arată o eroare. Puteți s-o deschideți?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.a': "Nu, asta face tehnicianul de service. Îl sun acum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler': "Partea de gaz e pentru tehnician", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.b': "Să completezi presiunea apei sau să aerisești un calorifer e muncă normală. Să deschizi centrala sau să lucrezi la conducta de gaz nu e: doar un tehnician instruit și autorizat are voie. Centrala arată o eroare? Notează codul și spune-i șefului. Simți miros de gaz? Nu face scântei: nu folosi întrerupătorul, soneria sau o brichetă. Deschide ferestrele și ușile, scoate pe toată lumea afară, și sună de afară. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.p': "Miroase a gaz. Toată lumea afară!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.s': "O centrală arată o eroare. Clientul întreabă: „Nu puteți doar s-o deschideți și să vă uitați?” Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.o1': "Spui nu și îl suni pe tehnicianul de service.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.boiler.o2': "O deschizi: vrei doar să te uiți.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.o3': "Scoți capacul, dar nu atingi nimic.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.w': "În spatele capacului sunt gaz și foc. Doar un tehnician instruit are voie să deschidă centrala, ca să rămână sigură.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'l.solar': "Panouri solare și ventilație", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zonnepaneel': "panoul solar", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omvormer': "invertorul (transformă curentul panourilor solare în curent pentru casă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zolder': "podul (camera de sub acoperiș)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ventilatiebox': "unitatea de ventilație (o cutie care mișcă aer proaspăt prin casă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.filter': "filtrul (prinde praful din aer)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.schaduw': "umbra", // nieuw, nalezen // nagelezen AI 15 dec
+    's.solar.1': "Invertorul e montat în pod.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.solar.2': "Filtrul e murdar. Pun unul nou.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.solar.3': "Panoul ăsta solar e în umbră.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.q': "De ce e o lumină roșie pe invertor?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.a': "E o defecțiune. Îl sun pe șeful meu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar': "Panourile solare fac mereu curent", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.b': "Un panou solar face curent imediat ce e lumină, și într-o zi gri, și când invertorul e oprit. Deci cablurile dintre panouri și invertor pot fi sub tensiune. Nu deschide invertorul și nu trage de cablurile lui: asta e munca unui instalator instruit. Să cureți sau să schimbi filtrul unei unități de ventilație e mai simplu: mai întâi oprește unitatea, și poartă o mască de praf când e mult praf. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.p': "Mai întâi opresc unitatea de ventilație.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.s': "Un cablu de la panourile solare atârnă desprins la invertor. E o zi gri. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.o1': "Nu atingi nimic și chemi un instalator instruit.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.o2': "Îl bagi la loc: nu e soare.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.o3': "Oprești invertorul, apoi îl bagi la loc.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.w': "Panourile fac curent cu orice pic de lumină. Dacă oprești invertorul, cablurile acelea tot nu sunt sigure.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.roof': "Lucrul pe acoperiș", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dak': "acoperișul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dakpan': "țigla", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dakgoot': "jgheabul (prinde ploaia la marginea acoperișului)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ankerpunt': "punctul de ancorare (acolo îți prinzi frânghia de siguranță)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.harnas': "hamul de siguranță", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wind': "vântul", // nieuw, nalezen // nagelezen AI 15 dec
+    's.roof.1': "Prinde-ți hamul de punctul de ancorare.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.roof.2': "E vânt prea tare. Azi nu urcăm pe acoperiș.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.roof.3': "Nu călca pe țigle. Se pot sparge.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.q': "Pot să urc pe acoperiș fără nimeni? Durează doar cinci minute.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.a': "Nu, nu urci niciodată pe acoperiș fără un coleg. Și pune-ți mai întâi hamul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof': "Pe acoperiș: hamul prins, niciodată fără coleg", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.b': "O cădere de pe acoperiș te poate omorî. Verifică-ți hamul înainte să urci, și ține-l prins tot timpul de un punct de ancorare sau de o linie de siguranță. Pune scara pe teren tare, leag-o sus, și las-o să iasă peste marginea acoperișului. Nu lucra niciodată pe un acoperiș fără un coleg. Vântul, ploaia și gerul fac un acoperiș periculos: pe vânt puternic sau pe un acoperiș alunecos, rămâi jos. Șeful decide când e sigur. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.p': "E vânt prea tare. Nu urc.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.s': "Acoperișul e ud și bate vântul. Un coleg spune: „Hai, urcăm repede.” Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.o1': "Rămâi jos și îl întrebi pe șef.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.o2': "Urci, dar mergi foarte atent.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.o3': "Urci fără nimeni, e repede.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.w': "Pe un acoperiș ud, cu vânt, poți să aluneci, sau vântul te poate împinge peste margine. Șeful decide când e din nou sigur.", // nieuw, nalezen // nagelezen AI 15 dec
+    'u.evbike': "Mașini electrice, inspecția tehnică și biciclete", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.evcar': "Mașina electrică", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.laadpaal': "stația de încărcare (pentru o mașină electrică)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.laadkabel': "cablul de încărcare", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hybride': "mașina hibridă (are motor și o baterie mare)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bevoegd': "autorizat (ai pregătirea și ai voie s-o faci)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.isolatiehandschoen': "mănușile izolante (protejează de un șoc electric)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarschuwingsbord': "semnul de avertizare", // nieuw, nalezen // nagelezen AI 15 dec
+    's.evcar.1': "Mai întâi scoate cablul de încărcare din mașină.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.evcar.2': "Doar un mecanic autorizat lucrează la înalta tensiune.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.evcar.3': "Pe mașină e un semn de avertizare. Nu atinge!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.q': "Poți să desfaci cablul ăsta portocaliu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.a': { m: "Nu, nu sunt autorizat. Doar Mark are voie.", f: "Nu, nu sunt autorizată. Doar Mark are voie.", x: "Nu, nu am autorizare. Doar Mark are voie." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar': "Înaltă tensiune: doar cu pregătirea potrivită", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.b': "O mașină electrică sau hibridă are o baterie cu tensiune foarte mare. Doar un mecanic cu o pregătire specială, autorizat de firmă, are voie să pună mașina în siguranță sau să lucreze la piesele portocalii. N-ai pregătirea asta? Atunci nu atingi cablurile portocalii, nici cu mănuși. E un semn de avertizare pe mașină? Atunci nu atinge nimic. O mașină cu bateria deteriorată se poate încălzi tare sau poate lua foc, chiar și după câteva zile: stai departe și spune-i șefului. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.p': { m: "Nu sunt autorizat. Cine poate face asta?", f: "Nu sunt autorizată. Cine poate face asta?", x: "Nu am autorizare. Cine poate face asta?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.s': "Un coleg te roagă să-l ajuți să desfacă un cablu portocaliu. N-ai pregătire pentru înaltă tensiune. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.o1': "Spui nu și chemi un mecanic autorizat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.o2': "Ajuți: colegul știe cum se face.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.o3': "Ajuți, dar cu mănuși groase.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.w': "Înalta tensiune poate ucide, și când mașina e oprită. Doar cineva cu pregătirea și echipamentul potrivit are voie să facă asta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.apk': "Inspecția tehnică a mașinii", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.apk': "inspecția tehnică (testul oficial că o mașină e sigură pe drum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.keurmeester': "inspectorul (face inspecția tehnică)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.goedgekeurd': "admis (mașina e în regulă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afgekeurd': "respins (mașina nu e în regulă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.profielmeter': "aparatul de măsurat profilul (măsoară canalele unei anvelope)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knipperlicht': "semnalizarea (lumina care clipește când faci la stânga sau la dreapta)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.apk.1': "Mașina asta are mâine inspecția tehnică.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.apk.2': "Semnalizarea din dreapta nu merge.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.apk.3': "Măsoară profilul cu aparatul de măsurat profilul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.q': "Mașina a trecut inspecția?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.a': "Nu, a fost respinsă. Profilul anvelopelor e prea mic.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk': "Decide inspectorul, nu clientul", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.b': "Înainte de inspecția tehnică, verifici mașina: toate luminile, anvelopele, frânele, ștergătoarele și claxonul. Notează ce nu e în regulă, și repară doar dacă clientul e de acord. La inspecție, inspectorul decide dacă mașina trece. Nu ascunde niciodată un defect, și nu face niciodată o reparație care ține doar pentru inspecție: inspecția există ca mașinile de pe drum să fie sigure. Mașina a fost respinsă? Raportul spune ce trebuie reparat. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.p': "Ce scrie în raport?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.s': "Înainte de inspecția tehnică, un client spune: „Faceți cumva să treacă. Nu vede nimeni.” Ce faci?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.apk.o1': "Spui nu și îi spui șefului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.o2': "Ascunzi defectul, doar pentru inspecție.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.o3': "O faci: clientul plătește.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.w': "Inspecția tehnică verifică dacă o mașină e sigură. Un defect ascuns îl pune în pericol pe șofer și pe alți oameni.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.carready': "Pregătirea unei mașini", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wasstraat': "spălătoria auto", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vloermat': "covorașul (dintr-o mașină)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beschermhoes': "husa de protecție (pentru un scaun sau volan)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ruit': "geamul (sticla unei mașini)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.sleutelkast': "dulapul cu chei", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kilometerstand': "kilometrajul (câți kilometri a mers mașina)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carready.1': "Scoate covorașele și aspiră mașina.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carready.2': "Curăță geamurile pe dinăuntru.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carready.3': "Scrie kilometrajul pe fișa de lucru.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.q': "E gata mașina? Clientul vine la patru.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.a': "Aproape. Mai scot husele de protecție.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready': "Clientul vede întâi mașina", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.b': "Când clienții își iau mașina, văd mai întâi cât de curată e. Scoate husele de pe scaune și husele de protecție, și pune covorașele la loc. Caută urme de degete murdare sau ulei pe scaune, pe volan și pe uși. Notează kilometrajul când mașina vine și când pleacă. Lasă lucrurile clientului unde erau. Pune cheia înapoi în dulapul cu chei, cu eticheta ei. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.p': "Mașina e gata. Poftim cheia.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.s': "Aspiri o mașină. Între scaune găsești un inel și niște bani. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.o1': "Le dai șefului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.o2': "Le pui în torpedou.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.o3': "Păstrezi banii: e un bacșiș.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.w': "Clientului s-ar putea să-i lipsească. Șeful îi spune clientului, și nimeni nu poate zice că le-ai luat tu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.ebike': "Biciclete și biciclete electrice", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ebike': "bicicleta electrică (o bicicletă cu motor și baterie)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ketting': "lanțul (unei biciclete)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.binnenband': "camera (inelul de cauciuc cu aer dintr-o anvelopă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.plakken': "a petici (a astupa o gaură într-o cameră)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.fietspomp': "pompa de bicicletă", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bandenlichter': "levierul pentru anvelope (ca să scoți anvelopa de pe jantă)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ebike.1': "Scoate bateria înainte să lucrezi la bicicleta electrică.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ebike.2': "E o gaură în cameră. O peticesc.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ebike.3': "Lanțul e uscat. Pune puțin ulei pe el.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.q': "Poți să peticești roata asta?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.ebike.a': "Da. Mai întâi o umflu, apoi caut gaura.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike': "O baterie deteriorată: pune-o deoparte", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.b': "Înainte să lucrezi la o bicicletă electrică, oprește-o și scoate bateria. O baterie care a căzut, s-a udat sau are o fisură se poate încălzi și poate lua foc, chiar și după câteva ore. Nu o încărca. Pune-o la locul sigur pe care atelierul îl are pentru asta, și spune-i șefului. Încarcă o baterie doar cu încărcătorul acelei biciclete. Și ține degetele departe de lanț când cineva învârte pedalele. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.p': "Bateria asta a căzut. Unde trebuie pusă?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.s': "Un client aduce o bicicletă electrică. Bateria a căzut și are o fisură. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.o1': "Nu o încarci și îi spui șefului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.o2': "O încarci ca să vezi dacă mai merge.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.o3': "O pui pe raft cu celelalte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.w': "O baterie deteriorată poate lua foc, chiar și după câteva ore. Șeful știe unde poate sta în siguranță.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'u.foodintake': "Recepția mărfii, brutăria și carnea", // nieuw, nalezen
-    'l.goodsin': "Primirea mărfii", // nieuw, nalezen
-    'w.ontvangst': "recepția mărfii (locul unde vin livrările și sunt verificate)", // nieuw, nalezen
-    'w.leverancier': "furnizorul (firma care trimite marfa)", // nieuw, nalezen
-    'w.levering': "livrarea (marfa care vine)", // nieuw, nalezen
-    'w.pakbon': "avizul de însoțire (hârtia care spune ce e în livrare)", // nieuw, nalezen
-    'w.koelwagen': "camionul frigorific (un camion care ține mâncarea rece)", // nieuw, nalezen
-    'w.terugsturen': "a trimite înapoi", // nieuw, nalezen
-    's.goodsin.1': "Camionul frigorific al furnizorului e la recepție.", // nieuw, nalezen
-    's.goodsin.2': "Măsor temperatura livrării.", // nieuw, nalezen
-    's.goodsin.3': "Livrarea se potrivește cu avizul?", // nieuw, nalezen
-    'c.goodsin.q': "Livrarea e prea caldă. O primim?", // nieuw, nalezen
-    'c.goodsin.a': "Nu, o trimitem înapoi.", // nieuw, nalezen
-    'c.goodsin': "Întâi verifici, apoi semnezi", // nieuw, nalezen
-    'c.goodsin.b': "La recepție tu ești primul control al mâncării. Înainte să plece șoferul, verifică livrarea: e destul de rece, ambalajul e întreg și curat, data e bună, și se potrivește cu avizul? Măsoară temperatura așa cum face firma ta, și noteaz-o. Ceva nu e în regulă? Nu primi marfa: spune-i șefului de tură, și scrie pe aviz. Semnează doar când totul e în regulă. Mâncarea refrigerată și congelată merge imediat în camera frigorifică: nu așteaptă la ușă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.goodsin.p': "Semnez doar când totul e în regulă.", // nieuw, nalezen
-    'c.goodsin.s': "Vine o livrare de carne. Șoferul se grăbește: „Semnează și gata, e în regulă.” Ce faci?", // nieuw, nalezen
-    'c.goodsin.o1': "Întâi verifici, apoi semnezi.", // nieuw, nalezen
-    'c.goodsin.o2': "Semnezi: șoferul știe.", // nieuw, nalezen
-    'c.goodsin.o3': "Semnezi acum, și verifici mai târziu.", // nieuw, nalezen
-    'c.goodsin.w': "După ce ai semnat, e greu s-o trimiți înapoi. O livrare caldă sau deteriorată se întoarce cu șoferul.", // nieuw, nalezen
-    'l.dough': "Aluatul și cuptorul", // nieuw, nalezen
-    'w.deeg': "aluatul", // nieuw, nalezen
-    'w.kneedmachine': "malaxorul (o mașină care frământă aluatul)", // nieuw, nalezen
-    'w.rijzen': "a crește (aluatul se face mai mare)", // nieuw, nalezen
-    'w.oven': "cuptorul", // nieuw, nalezen
-    'w.bakplaat': "tava de copt", // nieuw, nalezen
-    'w.ovenwanten': "mănușile de cuptor", // nieuw, nalezen
-    's.dough.1': "Aluatul trebuie să crească o oră.", // nieuw, nalezen
-    's.dough.2': "Oprește malaxorul înainte să iei aluatul.", // nieuw, nalezen
-    's.dough.3': "Ia tava cu mănușile de cuptor.", // nieuw, nalezen
-    'c.dough.q': "Pot să iau tava asta?", // nieuw, nalezen
-    'c.dough.a': "Nu, abia a ieșit din cuptor. E fierbinte.", // nieuw, nalezen
-    'c.dough': "Tăvi fierbinți, și mâinile afară din malaxor", // nieuw, nalezen
-    'c.dough.b': "Într-o brutărie, cuptorul și malaxorul sunt marile pericole. Ia tăvile fierbinți doar cu mănuși de cuptor uscate: căldura trece printr-o mănușă udă. Marchează o tavă fierbinte cum face brutăria ta, și spune „Heet!” când o pui jos. Deschide ușa cuptorului și dă-te puțin înapoi: iese abur fierbinte. Nu băga niciodată mâna într-un malaxor care merge: oprește-l și așteaptă până stă complet pe loc. Praful de făină e rău pentru plămâni: nu-l sufla, și nu scutura tare sacii. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.dough.p': "Atenție, fierbinte!", // nieuw, nalezen
-    'c.dough.s': "Malaxorul merge. Puțin aluat s-a lipit de marginea cuvei. Ce faci?", // nieuw, nalezen
-    'c.dough.o1': "Îl oprești, aștepți, apoi îl răzuiești.", // nieuw, nalezen
-    'c.dough.o2': "Îl răzuiești repede cât timp se învârte.", // nieuw, nalezen
-    'c.dough.o3': "Îl împingi în jos cu o lingură.", // nieuw, nalezen
-    'c.dough.w': "Un malaxor e puternic. Îți poate trage mâna sau mâneca într-o secundă.", // nieuw, nalezen
-    'l.meat': "Carnea: mănușa de zale și mașina de tocat", // nieuw, nalezen
-    'w.malienhandschoen': "mănușa de zale (o mănușă din inele de oțel care îți apără mâna de cuțit)", // nieuw, nalezen
-    'w.aanzetstaal': "masatul (o vergea de oțel care ține cuțitul ascuțit)", // nieuw, nalezen
-    'w.messenhouder': "suportul de cuțite (locul fix pentru cuțite)", // nieuw, nalezen
-    'w.vleeshaak': "cârligul de carne", // nieuw, nalezen
-    'w.gehaktmolen': "mașina de tocat carne (o mașină care toacă carnea)", // nieuw, nalezen
-    'w.vleeszaag': "fierăstrăul de carne (o mașină cu o lamă care taie carne și os)", // nieuw, nalezen
-    's.meat.1': "Pune mănușa de zale pe cealaltă mână.", // nieuw, nalezen
-    's.meat.2': "Pune cuțitul înapoi în suportul de cuțite.", // nieuw, nalezen
-    's.meat.3': "Ține mâinile departe de fierăstrăul de carne.", // nieuw, nalezen
-    'c.meat.q': "Carnea s-a blocat în mașina de tocat.", // nieuw, nalezen
-    'c.meat.a': "Întâi oprește-o. Nu băga niciodată mâna!", // nieuw, nalezen
-    'c.meat': "Mașinile de carne: niciodată cu mâna", // nieuw, nalezen
-    'c.meat.b': "O mașină de tocat și un fierăstrău de carne taie carne și os într-o secundă, și o mână la fel. Lucrează cu ele doar după ce ți s-a arătat cum. Împinge carnea în mașina de tocat cu împingătorul, niciodată cu degetele. La fierăstrău, ține mâinile departe de lamă și folosește apărătoarea. S-a blocat ceva, sau vrei să cureți mașina? Oprește-o, asigură-te că nimeni n-o poate porni, și așteaptă până stă complet pe loc. Când tai cu mâna, poartă mănușa de zale, și pune fiecare cuțit înapoi în suport. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.meat.p': "Stai, mașina încă merge!", // nieuw, nalezen
-    'c.meat.s': "Vrei să cureți fierăstrăul de carne. E oprit, dar lama se mai învârte încet. Ce faci?", // nieuw, nalezen
-    'c.meat.o1': "Aștepți până lama stă complet pe loc.", // nieuw, nalezen
-    'c.meat.o2': "Oprești lama cu o cârpă.", // nieuw, nalezen
-    'c.meat.o3': "Cureți atent în jurul lamei.", // nieuw, nalezen
-    'c.meat.w': "O lamă care se învârte încet tot taie adânc. Așteaptă până stă complet pe loc.", // nieuw, nalezen
-    'l.fifo': "Primul intrat, primul ieșit", // nieuw, nalezen
-    'w.fifo': "FIFO: primul intrat, primul ieșit (ce a venit primul iese primul)", // nieuw, nalezen
-    'w.vooraan': "în față", // nieuw, nalezen
-    'w.opslag': "depozitul (locul unde se ține stocul)", // nieuw, nalezen
-    'w.geopend': "deschis", // nieuw, nalezen
-    'w.tgt': "a se consuma până la (după data asta nu se mai folosește)", // nieuw, nalezen
-    'w.tht': "a se consuma de preferință înainte de (până la data asta calitatea e bună)", // nieuw, nalezen
-    's.fifo.1': "Pune cutiile noi în spate și pe cele vechi în față.", // nieuw, nalezen
-    's.fifo.2': "Punga asta e deschisă. Scrie data pe ea.", // nieuw, nalezen
-    's.fifo.3': "În depozit lucrăm cu FIFO.", // nieuw, nalezen
-    'c.fifo.q': "Ce cutie iau întâi?", // nieuw, nalezen
-    'c.fifo.a': "Pe cea mai veche. E în față.", // nieuw, nalezen
-    'c.fifo': "Două date, și cel mai vechi primul", // nieuw, nalezen
-    'c.fifo.b': "FIFO înseamnă: ce a venit primul iese primul. Pune marfa nouă în spatele mărfii vechi, și folosește întâi ce e mai vechi. Uită-te la data de pe fiecare cutie, pungă sau caserolă. „Te gebruiken tot” (a se consuma până la) e despre siguranță: după data asta mâncarea nu mai e sigură. „Ten minste houdbaar tot” (a se consuma de preferință înainte de) e despre calitate. A trecut ceva de dată? Nu-l folosi: pune-l deoparte și spune-i șefului de tură. Când deschizi o pungă sau o caserolă, scrie data pe ea. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.fifo.p': "Asta a trecut de dată. O pun deoparte.", // nieuw, nalezen
-    'c.fifo.s': "Aduci cutii noi de brânză. Pe raft mai sunt cutii vechi cu aceeași brânză. Ce faci?", // nieuw, nalezen
-    'c.fifo.o1': "Pui cutiile noi în spatele celor vechi.", // nieuw, nalezen
-    'c.fifo.o2': "Pui cutiile noi în fața celor vechi.", // nieuw, nalezen
-    'c.fifo.o3': "Le pui unde e loc.", // nieuw, nalezen
-    'c.fifo.w': "Așa se folosește întâi brânza veche, înainte să-i treacă data.", // nieuw, nalezen
-    'u.stock': "Stocul, retururile și camera frigorifică", // nieuw, nalezen
-    'l.restock': "Retururile", // nieuw, nalezen
-    'w.retourbon': "bonul de retur (hârtia dintr-un colet trimis înapoi, cu motivul)", // nieuw, nalezen
-    'w.ongeopend': "nedeschis (încă închis, ca nou)", // nieuw, nalezen
-    'w.gebruikt': "folosit (cineva l-a folosit)", // nieuw, nalezen
-    'w.defect': "defect (nu funcționează)", // nieuw, nalezen
-    'w.handleiding': "manualul de utilizare (broșura care spune cum funcționează)", // nieuw, nalezen
-    'w.verzegeling': "sigiliul (un autocolant sau o bandă care arată că cutia n-a fost deschisă niciodată)", // nieuw, nalezen
-    's.restock.1': "Citește întâi bonul de retur. Care e motivul?", // nieuw, nalezen
-    's.restock.2': "Cutia asta e nedeschisă. Poate să meargă înapoi în stoc.", // nieuw, nalezen
-    's.restock.3': "Lipsește manualul de utilizare.", // nieuw, nalezen
-    'c.restock.q': "Pantofii ăștia au fost purtați. Ce fac cu ei?", // nieuw, nalezen
-    'c.restock.a': "Nu înapoi în stoc. Îl întreb pe șeful de echipă.", // nieuw, nalezen
-    'c.restock': "Un retur: verifici înainte să meargă înapoi", // nieuw, nalezen
-    'c.restock.b': "Un retur e un produs pe care un client l-a trimis înapoi. Înainte să meargă înapoi în stoc, verifică-l: e complet, nefolosit și curat, și ambalajul e întreg? Citește motivul pe bonul de retur. Doar un produs ca nou merge înapoi la locația lui. E folosit, defect sau incomplet? Pune-l la locul pentru retururi, și fă ce face firma ta cu el. E ceva ciudat într-un colet, de exemplu o sticlă care curge sau o baterie fierbinte sau umflată? Nu-l mai deschide, și cheamă-l pe șeful de echipă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.restock.p': "Ăsta a fost folosit. Nu poate merge înapoi.", // nieuw, nalezen
-    'c.restock.s': "O cutie de telefon returnată e deschisă. Telefonul arată nou, dar lipsește încărcătorul. Ce faci?", // nieuw, nalezen
-    'c.restock.o1': "O pui deoparte, și anunți ce lipsește.", // nieuw, nalezen
-    'c.restock.o2': "O pui înapoi: telefonul e nou.", // nieuw, nalezen
-    'c.restock.o3': "Iei un încărcător din altă cutie de telefon.", // nieuw, nalezen
-    'c.restock.w': "Următorul client trebuie să primească un produs complet. Firma ta decide ce se întâmplă cu acesta.", // nieuw, nalezen
-    'l.stockcount': "Numărarea stocului", // nieuw, nalezen
-    'w.inventarisatie': "inventarul (toată lumea numără tot stocul)", // nieuw, nalezen
-    'w.hertellen': "a renumăra (a număra din nou)", // nieuw, nalezen
-    'w.verschil': "diferența", // nieuw, nalezen
-    'w.stuk': "bucata (un articol: „twaalf stuks” înseamnă douăsprezece bucăți)", // nieuw, nalezen
-    'w.laag': "stratul (pe un palet: un rând de cutii)", // nieuw, nalezen
-    'w.stapel': "teancul, stiva (lucruri puse unul peste altul)", // nieuw, nalezen
-    's.stockcount.1': "Pe palet sunt cinci straturi de câte zece cutii.", // nieuw, nalezen
-    's.stockcount.2': "În fiecare cutie sunt douăsprezece bucăți.", // nieuw, nalezen
-    's.stockcount.3': "Este o diferență. O să număr din nou.", // nieuw, nalezen
-    'c.stockcount.q': "Câte cutii sunt pe locația asta?", // nieuw, nalezen
-    'c.stockcount.a': "Patruzeci. Dar pe listă scrie cincizeci.", // nieuw, nalezen
-    'c.stockcount': "Numără ce vezi", // nieuw, nalezen
-    'c.stockcount.b': "La un inventar numeri fiecare locație, și când pare plină sau goală. Numără ce vezi cu adevărat, nu ce spune lista sau scannerul. Numără un palet pe straturi: cutiile dintr-un strat înmulțite cu numărul de straturi. Apoi verifică dacă nu e un gol la mijloc. Este o diferență? Numără din nou, și apoi anunț-o. Nu schimba niciodată un număr ca să iasă bine. Nu muta marfă în timpul numărării, decât dacă îți cere șeful de echipă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.stockcount.p': "Am numărat de două ori.", // nieuw, nalezen
-    'c.stockcount.s': "Numeri 38 de cutii. Pe listă scrie 40. Un coleg spune: „Scrie 40 și gata.” Ce faci?", // nieuw, nalezen
-    'c.stockcount.o1': "Numeri din nou, apoi scrii ce vezi.", // nieuw, nalezen
-    'c.stockcount.o2': "Scrii 40, ca pe listă.", // nieuw, nalezen
-    'c.stockcount.o3': "Scrii 39, la mijloc.", // nieuw, nalezen
-    'c.stockcount.w': "O numărare ajută doar când e adevărată. O diferență trebuie găsită, nu ascunsă.", // nieuw, nalezen
-    'l.handscanner': "Scannerul și sistemul", // nieuw, nalezen
-    'w.ringscanner': "scannerul inel (un scanner mic pe care îl porți pe deget)", // nieuw, nalezen
-    'w.foutmelding': "mesajul de eroare", // nieuw, nalezen
-    'w.systeem': "sistemul (programul de calculator care știe tot stocul)", // nieuw, nalezen
-    'w.order': "comanda (ce a comandat un client)", // nieuw, nalezen
-    'w.handmatig': "manual (nu cu scannerul)", // nieuw, nalezen
-    'w.overslaan': "a sări peste (a lăsa deocamdată)", // nieuw, nalezen
-    's.handscanner.1': "Scannerul meu arată un mesaj de eroare.", // nieuw, nalezen
-    's.handscanner.2': "Codul de bare e deteriorat. Pot să-l introduc manual?", // nieuw, nalezen
-    's.handscanner.3': "Sistemul spune că locația e goală.", // nieuw, nalezen
-    'c.handscanner.q': "De ce e comanda ta încă deschisă?", // nieuw, nalezen
-    'c.handscanner.a': "Am sărit peste un articol. Locația era goală.", // nieuw, nalezen
-    'c.handscanner': "Sistemul știe doar ce scanezi", // nieuw, nalezen
-    'c.handscanner.b': "Sistemul știe doar ce scanezi. Scanează fiecare articol și fiecare locație, și când te grăbești: o scanare greșită înseamnă o comandă greșită pentru un client, sau un stoc greșit. Scannerul arată o eroare? Citește-o, și nu apăsa pur și simplu OK. Nu o înțelegi? Întreabă, și arată ecranul. Introdu un cod manual doar dacă firma ta permite. Intră cu codul tău, niciodată cu al unui coleg: sistemul notează cine ce a făcut. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.handscanner.p': "Nu înțeleg mesajul ăsta de eroare. Te poți uita?", // nieuw, nalezen
-    'c.handscanner.s': "Scannerul tău arată o eroare. Te grăbești. Un coleg spune: „Apasă OK și gata.” Ce faci?", // nieuw, nalezen
-    'c.handscanner.o1': "O citești, și întrebi dacă nu e clar.", // nieuw, nalezen
-    'c.handscanner.o2': "Apeși OK și continui.", // nieuw, nalezen
-    'c.handscanner.o3': "Oprești scannerul și îl pornești din nou.", // nieuw, nalezen
-    'c.handscanner.w': "O eroare spune că ceva nu e în regulă: un articol greșit sau un loc greșit. Dacă apeși OK, ascunzi greșeala.", // nieuw, nalezen
-    'l.freezer': "Camera de congelare și mărfurile periculoase", // nieuw, nalezen
-    'w.noodknop': "butonul de urgență (în camera frigorifică: îl apeși când ai nevoie de ajutor)", // nieuw, nalezen
-    'w.ijs': "gheața", // nieuw, nalezen
-    'w.muts': "căciula (o căciulă caldă)", // nieuw, nalezen
-    'w.gevaarlijkestoffen': "mărfurile periculoase (lucruri care pot arde, otrăvi sau răni pielea)", // nieuw, nalezen
-    'w.veiligheidskast': "dulapul de siguranță (un dulap rezistent pentru mărfuri periculoase)", // nieuw, nalezen
-    'w.geur': "mirosul", // nieuw, nalezen
-    's.freezer.1': "Știi unde e butonul de urgență în camera de congelare?", // nieuw, nalezen
-    's.freezer.2': "Atenție, e gheață pe jos.", // nieuw, nalezen
-    's.freezer.3': "Din cutia asta vine un miros ciudat.", // nieuw, nalezen
-    'c.freezer.q': "O sticlă curge lângă mărfurile periculoase.", // nieuw, nalezen
-    'c.freezer.a': "Nu o atinge. Anunț imediat.", // nieuw, nalezen
-    'c.freezer': "O scurgere sau camera de congelare: să știi ce faci", // nieuw, nalezen
-    'c.freezer.b': "Mărfurile periculoase au o pictogramă pe cutie: arată pericolul, de exemplu foc, otravă sau un lichid care arde pielea. Au locul lor. Curge ceva, sau e un miros ciudat? Nu atinge și nu mirosi. Stai departe, ține-i și pe ceilalți departe, și anunță imediat. Înainte să intri în camera de congelare, trebuie să știi unde e butonul de urgență și cum se deschide ușa din interior. Spune-i unui coleg când intri. Poartă hainele calde, mănușile și căciula pe care le primești, ieși să te încălzești la timp, și ai grijă la gheața de pe jos. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
-    'c.freezer.p': "Curge ceva. Stați departe!", // nieuw, nalezen
-    'c.freezer.s': "O cutie cu pictograma cu flacără e udă dedesubt. E un miros ciudat. Ce faci?", // nieuw, nalezen
-    'c.freezer.o1': "Stai departe, și anunți imediat.", // nieuw, nalezen
-    'c.freezer.o2': "Ștergi cu o cârpă.", // nieuw, nalezen
-    'c.freezer.o3': "Miroși ca să afli ce e.", // nieuw, nalezen
-    'c.freezer.w': "Nu știi ce e. Curățenia o fac oameni care au pregătirea și echipamentul potrivit.", // nieuw, nalezen
+    'u.foodintake': "Recepția mărfii, brutăria și carnea", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.goodsin': "Primirea mărfii", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontvangst': "recepția mărfii (locul unde vin livrările și sunt verificate)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.leverancier': "furnizorul (firma care trimite marfa)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.levering': "livrarea (marfa care vine)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.pakbon': "avizul de însoțire (hârtia care spune ce e în livrare)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.koelwagen': "camionul frigorific (un camion care ține mâncarea rece)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.terugsturen': "a trimite înapoi", // nieuw, nalezen // nagelezen AI 15 dec
+    's.goodsin.1': "Camionul frigorific al furnizorului e la recepția mărfii.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.goodsin.2': "Măsor temperatura livrării.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.goodsin.3': "Livrarea se potrivește cu avizul?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.q': "Livrarea e prea caldă. O primim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.a': "Nu, o trimitem înapoi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin': "Întâi verifici, apoi semnezi", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.b': "La recepția mărfii tu ești primul control al mâncării. Înainte să plece șoferul, verifică livrarea: e destul de rece, ambalajul e întreg și curat, data e bună, și se potrivește cu avizul? Măsoară temperatura așa cum face firma ta, și noteaz-o. Ceva nu e în regulă? Nu primi marfa: spune-i șefului de tură, și scrie pe aviz. Semnează doar când totul e în regulă. Mâncarea refrigerată și congelată merge imediat în camera frigorifică: nu așteaptă la ușă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.goodsin.p': "Semnez doar când totul e în regulă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.s': "Vine o livrare de carne. Șoferul se grăbește: „Semnează și gata, e în regulă.” Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.o1': "Întâi verifici, apoi semnezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.o2': "Semnezi: șoferul știe.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.o3': "Semnezi acum, și verifici mai târziu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.w': "După ce ai semnat, e greu s-o trimiți înapoi. O livrare caldă sau deteriorată se întoarce cu șoferul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.dough': "Aluatul și cuptorul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.deeg': "aluatul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kneedmachine': "malaxorul (o mașină care frământă aluatul)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rijzen': "a crește (aluatul se face mai mare)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.oven': "cuptorul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bakplaat': "tava de copt", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ovenwanten': "mănușile de cuptor", // nieuw, nalezen // nagelezen AI 15 dec
+    's.dough.1': "Aluatul trebuie să crească o oră.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.dough.2': "Oprește malaxorul înainte să iei aluatul.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.dough.3': "Ia tava cu mănușile de cuptor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.q': "Pot să iau tava asta?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.a': "Nu, abia a ieșit din cuptor. E fierbinte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough': "Tăvi fierbinți, și mâinile afară din malaxor", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.b': "Într-o brutărie, cuptorul și malaxorul sunt marile pericole. Ia tăvile fierbinți doar cu mănuși de cuptor uscate: căldura trece printr-o mănușă udă. Marchează o tavă fierbinte cum face brutăria ta, și spune „Heet!” când o pui jos. Deschide ușa cuptorului și dă-te puțin înapoi: iese abur fierbinte. Nu băga niciodată mâna într-un malaxor care merge: oprește-l și așteaptă până stă complet pe loc. Praful de făină e rău pentru plămâni: nu-l sufla, și nu scutura tare sacii. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.p': "Atenție, fierbinte!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.s': "Malaxorul merge. Puțin aluat s-a lipit de marginea cuvei. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.o1': "Îl oprești, aștepți, apoi îl răzuiești.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.o2': "Îl răzuiești repede cât timp se învârte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.o3': "Îl împingi în jos cu o lingură.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.w': "Un malaxor e puternic. Îți poate trage mâna sau mâneca într-o secundă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.meat': "Carnea: mănușa de zale și mașina de tocat", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.malienhandschoen': "mănușa de zale (o mănușă din inele de oțel care îți apără mâna de cuțit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.aanzetstaal': "masatul (o vergea de oțel care ține cuțitul ascuțit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.messenhouder': "suportul de cuțite (locul fix pentru cuțite)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vleeshaak': "cârligul de carne", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gehaktmolen': "mașina de tocat carne (o mașină care toacă carnea)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vleeszaag': "fierăstrăul de carne (o mașină cu o lamă care taie carne și os)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.meat.1': "Pune mănușa de zale pe cealaltă mână.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.meat.2': "Pune cuțitul înapoi în suportul de cuțite.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.meat.3': "Ține mâinile departe de fierăstrăul de carne.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.q': "Carnea s-a blocat în mașina de tocat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.a': "Întâi oprește-o. Nu băga niciodată mâna înăuntru!", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.meat': "Mașinile de carne: niciodată cu mâna", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.b': "O mașină de tocat și un fierăstrău de carne taie carne și os într-o secundă, și o mână la fel. Lucrează cu ele doar după ce ți s-a arătat cum. Împinge carnea în mașina de tocat cu împingătorul, niciodată cu degetele. La fierăstrău, ține mâinile departe de lamă și folosește apărătoarea. S-a blocat ceva, sau vrei să cureți mașina? Oprește-o, asigură-te că nimeni n-o poate porni, și așteaptă până stă complet pe loc. Când tai cu mâna, poartă mănușa de zale, și pune fiecare cuțit înapoi în suport. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.p': "Stai, mașina încă merge!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.s': "Vrei să cureți fierăstrăul de carne. E oprit, dar lama se mai învârte încet. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.o1': "Aștepți până lama stă complet pe loc.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.o2': "Oprești lama cu o cârpă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.o3': "Cureți atent în jurul lamei.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.w': "O lamă care se învârte încet tot taie adânc. Așteaptă până stă complet pe loc.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fifo': "Primul intrat, primul ieșit", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.fifo': "FIFO: primul intrat, primul ieșit (ce a venit primul iese primul)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vooraan': "în față", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.opslag': "depozitul (locul unde se ține stocul)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geopend': "deschis", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tgt': "a se consuma până la (după data asta nu se mai folosește)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tht': "a se consuma de preferință înainte de (până la data asta calitatea e bună)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fifo.1': "Pune cutiile noi în spate și pe cele vechi în față.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fifo.2': "Punga asta e deschisă. Scrie data pe ea.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fifo.3': "În depozit lucrăm cu FIFO.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.q': "Ce cutie iau întâi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.a': "Pe cea mai veche. E în față.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo': "Două date, și întâi ce e mai vechi", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.fifo.b': "FIFO înseamnă: ce a venit primul iese primul. Pune marfa nouă în spatele mărfii vechi, și folosește întâi ce e mai vechi. Uită-te la data de pe fiecare cutie, pungă sau caserolă. „Te gebruiken tot” (a se consuma până la) e despre siguranță: după data asta mâncarea nu mai e sigură. „Ten minste houdbaar tot” (a se consuma de preferință înainte de) e despre calitate. A trecut ceva de dată? Nu-l folosi: pune-l deoparte și spune-i șefului de tură. Când deschizi o pungă sau o caserolă, scrie data pe ea. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.p': "Asta a trecut de dată. O pun deoparte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.s': "Aduci cutii noi de brânză. Pe raft mai sunt cutii vechi cu aceeași brânză. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.o1': "Pui cutiile noi în spatele celor vechi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.o2': "Pui cutiile noi în fața celor vechi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.o3': "Le pui unde e loc.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.w': "Așa se folosește întâi brânza veche, înainte să-i treacă data.", // nieuw, nalezen // nagelezen AI 15 dec
+    'u.stock': "Stocul, retururile și camera frigorifică", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.restock': "Retururile", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.retourbon': "bonul de retur (hârtia dintr-un colet trimis înapoi, cu motivul)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ongeopend': "nedeschis (încă închis, ca nou)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebruikt': "folosit (cineva l-a folosit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.defect': "defect (nu funcționează)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handleiding': "manualul de utilizare (broșura care spune cum funcționează)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verzegeling': "sigiliul (un autocolant sau o bandă care arată că cutia n-a fost deschisă niciodată)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.restock.1': "Citește întâi bonul de retur. Care e motivul?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.restock.2': "Cutia asta e nedeschisă. Poate să meargă înapoi în stoc.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.restock.3': "Lipsește manualul de utilizare.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.q': "Pantofii ăștia au fost purtați. Ce fac cu ei?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.a': "Nu înapoi în stoc. Îl întreb pe șeful de echipă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock': "Un retur: verifici înainte să meargă înapoi", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.b': "Un retur e un produs pe care un client l-a trimis înapoi. Înainte să meargă înapoi în stoc, verifică-l: e complet, nefolosit și curat, și ambalajul e întreg? Citește motivul pe bonul de retur. Doar un produs ca nou merge înapoi la locația lui. E folosit, defect sau incomplet? Pune-l la locul pentru retururi, și fă ce face firma ta cu el. E ceva ciudat într-un colet, de exemplu o sticlă care curge sau o baterie fierbinte sau umflată? Nu-l mai deschide, și cheamă-l pe șeful de echipă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.p': "Ăsta a fost folosit. Nu poate merge înapoi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.s': "O cutie de telefon returnată e deschisă. Telefonul arată nou, dar lipsește încărcătorul. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.o1': "O pui deoparte, și anunți ce lipsește.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.o2': "O pui înapoi: telefonul e nou.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.o3': "Iei un încărcător din altă cutie de telefon.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.w': "Următorul client trebuie să primească un produs complet. Firma ta decide ce se întâmplă cu acesta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.stockcount': "Numărarea stocului", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.inventarisatie': "inventarul (toată lumea numără tot stocul)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hertellen': "a renumăra (a număra din nou)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verschil': "diferența", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stuk': "bucata (un articol: „twaalf stuks” înseamnă douăsprezece bucăți)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.laag': "stratul (pe un palet: un rând de cutii)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stapel': "teancul, stiva (lucruri puse unul peste altul)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.stockcount.1': "Pe palet sunt cinci straturi de câte zece cutii.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.stockcount.2': "În fiecare cutie sunt douăsprezece bucăți.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.stockcount.3': "Este o diferență. O să număr din nou.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.q': "Câte cutii sunt pe locația asta?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.a': "Patruzeci. Dar pe listă scrie cincizeci.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount': "Numără ce vezi", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.b': "La un inventar numeri fiecare locație, și când pare plină sau goală. Numără ce vezi cu adevărat, nu ce spune lista sau scannerul. Numără un palet pe straturi: cutiile dintr-un strat înmulțite cu numărul de straturi. Apoi verifică dacă nu e un gol la mijloc. Este o diferență? Numără din nou, și apoi anunț-o. Nu schimba niciodată un număr ca să iasă bine. Nu muta marfă în timpul numărării, decât dacă îți cere șeful de echipă. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.p': "Am numărat de două ori.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.s': "Numeri 38 de cutii. Pe listă scrie 40. Un coleg spune: „Scrie 40 și gata.” Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.o1': "Numeri din nou, apoi scrii ce vezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.o2': "Scrii 40, ca pe listă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.o3': "Scrii 39, la mijloc.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.w': "O numărare ajută doar când e adevărată. O diferență trebuie găsită, nu ascunsă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handscanner': "Scannerul și sistemul", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ringscanner': "scannerul inel (un scanner mic pe care îl porți pe deget)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.foutmelding': "mesajul de eroare", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.systeem': "sistemul (programul de calculator care știe tot stocul)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.order': "comanda (ce a comandat un client)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handmatig': "manual (nu cu scannerul)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.overslaan': "a sări peste (a lăsa deocamdată)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handscanner.1': "Scannerul meu arată un mesaj de eroare.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handscanner.2': "Codul de bare e deteriorat. Pot să-l introduc manual?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handscanner.3': "Sistemul spune că locația e goală.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.q': "De ce e comanda ta încă deschisă?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.a': "Am sărit peste un articol. Locația era goală.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner': "Sistemul știe doar ce scanezi", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.b': "Sistemul știe doar ce scanezi. Scanează fiecare articol și fiecare locație, și când te grăbești: o scanare greșită înseamnă o comandă greșită pentru un client, sau un stoc greșit. Scannerul arată o eroare? Citește-o, și nu apăsa pur și simplu OK. Nu o înțelegi? Întreabă, și arată ecranul. Introdu un cod manual doar dacă firma ta permite. Intră cu codul tău, niciodată cu al unui coleg: sistemul notează cine ce a făcut. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.p': "Nu înțeleg mesajul ăsta de eroare. Te poți uita?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.s': "Scannerul tău arată o eroare. Te grăbești. Un coleg spune: „Apasă OK și gata.” Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.o1': "O citești, și întrebi dacă nu e clar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.o2': "Apeși OK și continui.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.o3': "Oprești scannerul și îl pornești din nou.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.w': "O eroare spune că ceva nu e în regulă: un articol greșit sau un loc greșit. Dacă apeși OK, ascunzi greșeala.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.freezer': "Camera de congelare și mărfurile periculoase", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.noodknop': "butonul de urgență (în camera frigorifică: îl apeși când ai nevoie de ajutor)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ijs': "gheața", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.muts': "căciula (o căciulă caldă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gevaarlijkestoffen': "mărfurile periculoase (lucruri care pot arde, otrăvi sau răni pielea)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veiligheidskast': "dulapul de siguranță (un dulap rezistent pentru mărfuri periculoase)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geur': "mirosul", // nieuw, nalezen // nagelezen AI 15 dec
+    's.freezer.1': "Știi unde e butonul de urgență în camera de congelare?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.freezer.2': "Atenție, e gheață pe jos.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.freezer.3': "Din cutia asta vine un miros ciudat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.q': "O sticlă curge lângă mărfurile periculoase.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.a': "Nu o atinge. Anunț imediat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer': "O scurgere sau camera de congelare: să știi ce faci", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.b': "Mărfurile periculoase au o pictogramă pe cutie: arată pericolul, de exemplu foc, otravă sau un lichid care arde pielea. Au locul lor. Curge ceva, sau e un miros ciudat? Nu atinge și nu mirosi. Stai departe, ține-i și pe ceilalți departe, și anunță imediat. Înainte să intri în camera de congelare, trebuie să știi unde e butonul de urgență și cum se deschide ușa din interior. Spune-i unui coleg când intri. Poartă hainele calde, mănușile și căciula pe care le primești, ieși să te încălzești la timp, și ai grijă la gheața de pe jos. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.p': "Curge ceva. Stați departe!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.s': "O cutie cu pictograma cu flacără e udă dedesubt. E un miros ciudat. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.o1': "Stai departe, și anunți imediat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.o2': "Ștergi cu o cârpă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.o3': "Miroși ca să afli ce e.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.w': "Nu știi ce e. Curățenia o fac oameni care au pregătirea și echipamentul potrivit.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

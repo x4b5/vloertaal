@@ -12,7 +12,7 @@ export const ar: Gloss = {
     "be.c.sick.o1": { m: "اتصل بمشرفك قبل الساعة 7:00.", f: "اتصلي بمشرفك قبل الساعة 7:00." }, // = c.sick.o1
     "be.c.sick.o2": { m: "اطلب من زميل أن يخبر المدير لاحقاً.", f: "اطلبي من زميل أن يخبر المدير لاحقاً." }, // = c.sick.o2
     "be.c.sick.o3": { m: "ابقَ في البيت واتصل غداً.", f: "ابقَي في البيت واتصلي غداً." }, // = c.sick.o3
-    "be.c.sick.w": "الإبلاغ عن المرض شخصياً وفي الوقت المناسب هو القاعدة في معظم أماكن العمل. يمكن لصاحب العمل أن يسأل كم سيستغرق، لكن ليس عن نوع المرض. السؤال عن الحاجة إلى شهادة طبية مفيد.", // nieuw, nalezen
+    "be.c.sick.w": "الإبلاغ عن المرض شخصياً وفي الوقت المناسب هو القاعدة في معظم أماكن العمل. يمكن لصاحب العمل أن يسأل كم سيستغرق، لكن ليس عن نوع المرض. السؤال عن الحاجة إلى شهادة طبية مفيد.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ti: Gloss = {
@@ -51,7 +51,7 @@ export const prs: Gloss = {
 export const uk: Gloss = {
     "be.c.sick": { m: "Як повідомити, що ти хворий", f: "Як повідомити, що ти хвора", x: "Як повідомити про хворобу" }, // = c.sick
     "be.c.sick.b": "Подзвони керівнику особисто, до початку зміни, якщо у фірмі немає іншого правила. Працюєш через агентство тимчасової роботи (interimkantoor)? Повідом і агентство. Ти не мусиш казати, яка в тебе хвороба. Часто потрібна довідка від лікаря (ziektebriefje), іноді з першого дня: коли саме, сказано в правилах внутрішнього розпорядку (arbeidsreglement). Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.sick.p": { m: "Я хворий. Сьогодні не можу прийти на роботу.", f: "Я хвора. Сьогодні не можу прийти на роботу.", x: "Я хворію. Сьогодні не можу прийти на роботу." }, // nieuw, nalezen (AI-correctie 28 nov 2026) = c.sick.p
+    "be.c.sick.p": { m: "Я хворий. Сьогодні не можу прийти на роботу.", f: "Я хвора. Сьогодні не можу прийти на роботу.", x: "Я хворію. Сьогодні не можу прийти на роботу." }, // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.sick.s": "Ти прокидаєшся з температурою. Твоя зміна починається о 7:00. Що ти зробиш?", // = c.sick.s
     "be.c.sick.o1": "Подзвониш керівнику до 7:00.", // = c.sick.o1
     "be.c.sick.o2": "Попросиш колегу пізніше сказати начальнику.", // = c.sick.o2
@@ -84,7 +84,7 @@ export const pl: Gloss = {
 export const ro: Gloss = {
     "be.c.sick": { m: "Cum anunți că ești bolnav", f: "Cum anunți că ești bolnavă", x: "Cum anunți că te-ai îmbolnăvit" }, // = c.sick
     "be.c.sick.b": "Sună-ți personal șeful, înainte să înceapă tura, dacă firma nu are altă regulă. Lucrezi printr-o agenție de muncă temporară (interimkantoor)? Anunță și agenția. Nu trebuie să spui ce boală ai. Deseori ai nevoie de o adeverință medicală (ziektebriefje), uneori din prima zi: regulamentul de muncă (arbeidsreglement) spune când. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.sick.p": { m: "Sunt bolnav. Azi nu pot veni la muncă.", f: "Sunt bolnavă. Azi nu pot veni la muncă.", x: "M-am îmbolnăvit. Azi nu pot veni la muncă." }, // nieuw, nalezen (AI-correctie 28 nov 2026) = c.sick.p
+    "be.c.sick.p": { m: "Sunt bolnav. Azi nu pot veni la muncă.", f: "Sunt bolnavă. Azi nu pot veni la muncă.", x: "M-am îmbolnăvit. Azi nu pot veni la muncă." }, // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.sick.s": "Te trezești cu febră. Tura ta începe la 7:00. Ce faci?", // = c.sick.s
     "be.c.sick.o1": "Îl suni pe șef înainte de 7:00.", // = c.sick.o1
     "be.c.sick.o2": "Îi ceri unui coleg să-i spună mai târziu șefului.", // = c.sick.o2
@@ -127,13 +127,13 @@ export const pt: Gloss = {
 
 export const fr: Gloss = {
     "be.c.sick": "Comment te déclarer malade", // = c.sick
-    "be.c.sick.b": "Appelle toi-même ton responsable, avant le début de ton service, sauf si ton entreprise a une autre règle. Tu travailles via une agence d’intérim (interimkantoor) ? Préviens aussi l’agence. Tu n’as pas à dire quelle maladie tu as. Souvent, il te faut un certificat médical (ziektebriefje), parfois dès le premier jour : le règlement de travail (arbeidsreglement) dit quand. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen (AI-correctie 2 nov 2026)
+    "be.c.sick.b": "Appelle toi-même ton responsable, avant le début de ton service, sauf si ton entreprise a une autre règle. Tu travailles via une agence d’intérim (interimkantoor) ? Préviens aussi l’agence. Tu n’as pas à dire quelle maladie tu as. Souvent, il te faut un certificat médical (ziektebriefje), parfois dès le premier jour : le règlement de travail (arbeidsreglement) dit quand. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.sick.p": "Je suis malade. Je ne peux pas venir travailler aujourd’hui.", // = c.sick.p
     "be.c.sick.s": "Tu te réveilles avec de la fièvre. Ton service commence à 7 h 00. Que fais-tu ?", // = c.sick.s
     "be.c.sick.o1": "Appelle ton responsable avant 7 h 00.", // = c.sick.o1
     "be.c.sick.o2": "Demande à un collègue de le dire au patron plus tard.", // = c.sick.o2
     "be.c.sick.o3": "Reste à la maison et appelle demain.", // = c.sick.o3
-    "be.c.sick.w": "Prévenir toi-même et à temps que tu es malade est la règle dans la plupart des entreprises. Ton employeur peut demander combien de temps ça va durer, mais pas quelle maladie c’est. Demande si tu as besoin d’un certificat médical.", // nieuw, nalezen
+    "be.c.sick.w": "Prévenir toi-même et à temps que tu es malade est la règle dans la plupart des entreprises. Ton employeur peut demander combien de temps ça va durer, mais pas quelle maladie c’est. Demande si tu as besoin d’un certificat médical.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {

@@ -149,60 +149,60 @@ const t: CultureTranslation = {
     'zg.eindjes.o3': 'Învață să coasă.',
     'zg.eindjes.w': 'Mulți oameni cunosc asta. Ai probleme cu banii? Cere ajutor din timp, de exemplu la primăria ta (gemeente).',
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'l.busyday': "Când e multă treabă", // nieuw, nalezen
-    'w.tandje': "a lucra puțin mai repede", // nieuw, nalezen
-    'w.tandje.lit': "a pune un dințișor (al unei roți dințate)", // nieuw, nalezen
-    'w.uitdehand': "a scăpa de sub control", // nieuw, nalezen
-    'w.uitdehand.lit': "a ieși mergând din mână", // nieuw, nalezen
-    'w.schakelen': "a te adapta repede la ceva nou", // nieuw, nalezen
-    'w.schakelen.lit': "a schimba repede viteza", // nieuw, nalezen
-    'w.rolletjes': "a merge fără probleme", // nieuw, nalezen
-    'w.rolletjes.lit': "a merge pe rotițe", // nieuw, nalezen
-    'w.kantjes': "a munci cât mai puțin", // nieuw, nalezen
-    'w.kantjes.lit': "a alerga mărginuțele de pe ceva", // nieuw, nalezen
-    'w.klokrond': "a munci zi și noapte, fără oprire", // nieuw, nalezen
-    'w.klokrond.lit': "a munci ceasul împrejur", // nieuw, nalezen
-    's.busyday.1': "Trebuie să lucrăm puțin mai repede.", // nieuw, nalezen
-    's.busyday.2': "Scapă de sub control. Am nevoie de ajutor.", // nieuw, nalezen
-    's.busyday.3': "Din fericire, totul merge iar fără probleme.", // nieuw, nalezen
-    'c.busyday.q': "Programul s-a schimbat. Poți să te adaptezi repede?", // nieuw, nalezen
-    'c.busyday.a': "Da, sigur. Ce trebuie să fac acum mai întâi?", // nieuw, nalezen
-    'c.busyday': "Expresii când e multă treabă", // nieuw, nalezen
-    'c.busyday.b': "Când e multă treabă, auzi des expresii despre viteză. „Een tandje bijzetten” înseamnă: a lucra puțin mai repede. „Het loopt uit de hand” înseamnă: scapă de sub control. E prea mult pentru tine? Spune la timp. Munca mai rapidă nu trebuie să fie niciodată mai puțin sigură.", // nieuw, nalezen
-    'c.busyday.p': "Devine prea mult. Poți să mă ajuți?", // nieuw, nalezen
-    'c.busyday.s': "Șefa ta spune: „We moeten een tandje bijzetten.” Ce vrea să spună?", // nieuw, nalezen
-    'c.busyday.o1': "Trebuie să lucrăm puțin mai repede.", // nieuw, nalezen
-    'c.busyday.o2': "Trebuie să reparăm un utilaj.", // nieuw, nalezen
-    'c.busyday.o3': "Putem pleca mai devreme acasă.", // nieuw, nalezen
-    'c.busyday.w': "„Een tandje bijzetten” vine probabil de la roțile dințate ale unui utilaj sau ale unei biciclete. Înseamnă: puțin mai repede.", // nieuw, nalezen
-    'c.busyday.a.why': "Ești gata să schimbi și întrebi ce e mai întâi.", // nieuw, nalezen
-    'l.oops': "Când ceva nu merge bine", // nieuw, nalezen
-    'w.steekje': "a face o mică greșeală", // nieuw, nalezen
-    'w.steekje.lit': "a scăpa un ochiuleț (la tricotat)", // nieuw, nalezen
-    'w.zand': "hai să uităm, e iertat", // nieuw, nalezen
-    'w.zand.lit': "nisip peste asta", // nieuw, nalezen
-    'w.mand': "a fi prins (cu o minciună sau un truc)", // nieuw, nalezen
-    'w.mand.lit': "a cădea prin coș", // nieuw, nalezen
-    'w.koppen': "a vorbi împreună ca să găsiți o soluție", // nieuw, nalezen
-    'w.koppen.lit': "a pune capetele laolaltă", // nieuw, nalezen
-    'w.boekje': "a face mai mult decât ai voie", // nieuw, nalezen
-    'w.boekje.lit': "a ieși din cărticica ta", // nieuw, nalezen
-    'w.puinruimen': "a repara o încurcătură (des făcută de altcineva)", // nieuw, nalezen
-    'w.puinruimen.lit': "a strânge molozul", // nieuw, nalezen
-    's.oops.1': "Scuze, am făcut o mică greșeală.", // nieuw, nalezen
-    's.oops.2': "Hai să vorbim împreună ca să găsim o soluție.", // nieuw, nalezen
-    's.oops.3': "Nu decid eu asta. Ar fi mai mult decât am voie să fac.", // nieuw, nalezen
-    'c.oops.q': "S-a terminat cu bine. Hai să uităm!", // nieuw, nalezen
-    'c.oops.a': "Mulțumesc. Data viitoare o să am mai multă grijă.", // nieuw, nalezen
-    'c.oops': "După o greșeală: „zand erover”", // nieuw, nalezen
-    'c.oops.b': "Toată lumea face greșeli la muncă. Spune imediat și cere-ți scuze. Des, răspunsul e o expresie: „Zand erover.” Asta înseamnă: e iertat, hai să uităm. „Een steekje laten vallen” înseamnă: a face o mică greșeală. Aici nu trebuie să-ți fie rușine de o greșeală. Să o ascunzi e mai rău.", // nieuw, nalezen
-    'c.oops.p': "Scuze, a fost greșeala mea.", // nieuw, nalezen
-    'c.oops.s': "Ai făcut o greșeală și ți-ai cerut scuze. Șefa ta spune: „Zand erover.” Ce vrea să spună?", // nieuw, nalezen
-    'c.oops.o1': "E iertat, hai să uităm.", // nieuw, nalezen
-    'c.oops.o2': "Trebuie să mături pe jos.", // nieuw, nalezen
-    'c.oops.o3': "Încă e supărată pe tine.", // nieuw, nalezen
-    'c.oops.w': "„Zand erover” înseamnă: nu mai vorbim despre asta. Greșeala ta e iertată.", // nieuw, nalezen
-    'c.oops.a.why': "Mulțumești și promiți că o să ai mai multă grijă.", // nieuw, nalezen
+    'l.busyday': "Când e multă treabă", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tandje': "a lucra puțin mai repede", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tandje.lit': "a pune un dințișor (al unei roți dințate)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uitdehand': "a scăpa de sub control", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uitdehand.lit': "a ieși mergând din mână", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.schakelen': "a te adapta repede la ceva nou", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.schakelen.lit': "a schimba repede viteza", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rolletjes': "a merge fără probleme", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rolletjes.lit': "a merge pe rotițe", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kantjes': "a munci cât mai puțin", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kantjes.lit': "a alerga mărginuțele de pe ceva", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.klokrond': "a munci zi și noapte, fără oprire", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.klokrond.lit': "a munci ceasul împrejur", // nieuw, nalezen // nagelezen AI 15 dec
+    's.busyday.1': "Trebuie să lucrăm puțin mai repede.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.busyday.2': "Scapă de sub control. Am nevoie de ajutor.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.busyday.3': "Din fericire, totul merge iar fără probleme.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.q': "Programul s-a schimbat. Poți să te adaptezi repede?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.a': "Da, sigur. Ce trebuie să fac acum mai întâi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday': "Expresii când e multă treabă", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.b': "Când e multă treabă, auzi des expresii despre viteză. „Een tandje bijzetten” înseamnă: a lucra puțin mai repede. „Het loopt uit de hand” înseamnă: scapă de sub control. E prea mult pentru tine? Spune la timp. Munca mai rapidă nu trebuie să fie niciodată mai puțin sigură.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.p': "Devine prea mult. Poți să mă ajuți?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.s': "Șefa ta spune: „We moeten een tandje bijzetten.” Ce vrea să spună?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.o1': "Trebuie să lucrăm puțin mai repede.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.o2': "Trebuie să reparăm un utilaj.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.o3': "Putem pleca mai devreme acasă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.w': "„Een tandje bijzetten” vine probabil de la roțile dințate ale unui utilaj sau ale unei biciclete. Înseamnă: puțin mai repede.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.busyday.a.why': "Ești gata să te adaptezi și întrebi ce e de făcut mai întâi.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'l.oops': "Când ceva nu merge bine", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.steekje': "a face o mică greșeală", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.steekje.lit': "a scăpa un ochiuleț (la tricotat)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zand': "hai să uităm, e iertat", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zand.lit': "nisip peste asta", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.mand': "a fi prins (cu o minciună sau un truc)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.mand.lit': "a cădea prin coș", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.koppen': "a vorbi împreună ca să găsiți o soluție", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.koppen.lit': "a pune capetele laolaltă", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.boekje': "a face mai mult decât ai voie", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.boekje.lit': "a ieși din cărticica ta", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.puinruimen': "a repara o încurcătură (des făcută de altcineva)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.puinruimen.lit': "a strânge molozul", // nieuw, nalezen // nagelezen AI 15 dec
+    's.oops.1': "Scuze, am făcut o mică greșeală.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.oops.2': "Hai să vorbim împreună ca să găsim o soluție.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.oops.3': "Nu decid eu asta. Ar fi mai mult decât am voie să fac.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.q': "S-a terminat cu bine. Hai să uităm!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.a': "Mulțumesc. Data viitoare o să am mai multă grijă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops': "După o greșeală: „zand erover”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.b': "Toată lumea face greșeli la muncă. Spune imediat și cere-ți scuze. Des, răspunsul e o expresie: „Zand erover.” Asta înseamnă: e iertat, hai să uităm. „Een steekje laten vallen” înseamnă: a face o mică greșeală. Aici nu trebuie să-ți fie rușine de o greșeală. Să o ascunzi e mai rău.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.p': "Scuze, a fost greșeala mea.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.s': "Ai făcut o greșeală și ți-ai cerut scuze. Șefa ta spune: „Zand erover.” Ce vrea să spună?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.o1': "E iertat, hai să uităm.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.o2': "Trebuie să mături pe jos.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.o3': "Încă e supărată pe tine.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.w': "„Zand erover” înseamnă: nu mai vorbim despre asta. Greșeala ta e iertată.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.oops.a.why': "Mulțumești și promiți că o să ai mai multă grijă.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 export default t;

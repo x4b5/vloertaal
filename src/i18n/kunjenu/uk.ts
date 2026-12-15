@@ -18,9 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Я можу запитати, до кого мені звернутися.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Я можу сказати, що не розумію.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Я можу попросити говорити повільніше.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "Я можу розуміти й називати числа до двадцяти.", // nieuw, nalezen
-    'kjn.u.basis.2': "Я можу сказати, хто я і що в мене є.", // nieuw, nalezen
-    'kjn.u.basis.3': "Я можу сказати, що я мушу, що мені можна і що я хочу.", // nieuw, nalezen
+    'kjn.u.basis.1': "Я можу розуміти й називати числа до двадцяти.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.2': "Я можу сказати, хто я і що в мене є.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.3': "Я можу сказати, що я мушу, що мені можна і що я хочу.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.do.1': "Я розумію коротку вказівку, як-от «Zet het neer».", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': { m: "Я можу сказати, що закінчив завдання.", f: "Я можу сказати, що закінчила завдання.", x: "Я можу сказати, що завдання готове." }, // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Я можу попросити записати це або показати.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -34,7 +34,7 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "Я розумію попередження, як-от «Pas op!».", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     'kjn.u.safety.2': "Я можу сказати, що мене цього ще не навчили.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "Я можу попросити про допомогу, коли щось занадто важке.", // nieuw, nalezen
+    'kjn.u.safety.3': "Я можу попросити про допомогу, коли щось занадто важке.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.1': "Я можу запитати, де висить вогнегасник.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Я можу повідомити про нещасний випадок.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Я можу розповісти, який у мене досвід.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -185,7 +185,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "Я можу впізнати деякі слова про знаки безпеки та пожежу.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Я можу запитати, чи засіб отруйний.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "Я можу попросити колегу потримати драбину.", // nieuw, nalezen
+    'kjn.u.safework.3': "Я можу попросити колегу потримати драбину.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Я можу сказати, що тиск занадто високий.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Я можу розповісти на передачі зміни, що сталося.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -196,34 +196,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "Я можу сказати, що без навчання не керую річтраком.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Я можу запитати, скільки сировини треба засипати.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': { m: "Я можу сказати, що я зробив.", f: "Я можу сказати, що я зробила.", x: "Я можу сказати, що вже зроблено." }, // nieuw, nalezen
-    'kjn.u.past.2': "Я можу розповісти, що сталося.", // nieuw, nalezen
+    'kjn.u.past.1': { m: "Я можу сказати, що я зробив.", f: "Я можу сказати, що я зробила.", x: "Я можу сказати, що вже зроблено." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "Я можу розповісти, що сталося.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': "Я можу сказати, чому я запізнююся.", // nieuw, nalezen
-    'kjn.u.reason.2': "Я можу запитати, чому щось треба робити.", // nieuw, nalezen
+    'kjn.u.reason.1': "Я можу сказати, чому я запізнююся.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "Я можу запитати, чому щось треба робити.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "Я можу показати відвідувачу дорогу.", // nieuw, nalezen
-    'kjn.u.customers.2': "Я можу спокійно реагувати, коли клієнт скаржиться.", // nieuw, nalezen
+    'kjn.u.customers.1': "Я можу показати відвідувачу дорогу.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "Я можу спокійно реагувати, коли клієнт скаржиться.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "Я можу сказати, що напувалка зламана.", // nieuw, nalezen
-    'kjn.u.livestock.2': "Я можу запитати, яка корова отримує ліки.", // nieuw, nalezen
-    'kjn.u.animalcare.1': "Я можу сказати, що я бачу в хворої тварини.", // nieuw, nalezen
-    'kjn.u.animalcare.2': "Я можу розповісти власнику, як усе пройшло.", // nieuw, nalezen
+    'kjn.u.livestock.1': "Я можу сказати, що напувалка зламана.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "Я можу запитати, яка корова отримує ліки.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "Я можу сказати, що я бачу в хворої тварини.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "Я можу розповісти власнику, як усе пройшло.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "Я можу запитати гостя, коли прибрати його номер.", // nieuw, nalezen
-    'kjn.u.hotel.2': { m: "Я можу сказати, де я щось знайшов.", f: "Я можу сказати, де я щось знайшла.", x: "Я можу сказати, де була знахідка." }, // nieuw, nalezen
-    'kjn.u.recreation.1': "Я можу ввічливо пояснити відвідувачу, що щось заборонено.", // nieuw, nalezen
-    'kjn.u.recreation.2': "Я можу сказати, у що вдягнена дитина.", // nieuw, nalezen
+    'kjn.u.hotel.1': "Я можу запитати гостя, коли прибрати його номер.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': { m: "Я можу сказати, де я щось знайшов.", f: "Я можу сказати, де я щось знайшла.", x: "Я можу сказати, де була знахідка." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "Я можу ввічливо пояснити відвідувачу, що щось заборонено.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.2': "Я можу сказати, у що вдягнена дитина.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "Я можу пояснити клієнту, що я буду робити.", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "Я можу сказати, що тиск води занизький.", // nieuw, nalezen
-    'kjn.u.evbike.1': { m: "Я можу сказати, що я не уповноважений.", f: "Я можу сказати, що я не уповноважена.", x: "Я можу сказати, що в мене немає допуску." }, // nieuw, nalezen
-    'kjn.u.evbike.2': "Я можу запитати, чи авто пройшло техогляд.", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "Я можу пояснити клієнту, що я буду робити.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.homeinstall.2': "Я можу сказати, що тиск води занизький.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.1': { m: "Я можу сказати, що я не уповноважений.", f: "Я можу сказати, що я не уповноважена.", x: "Я можу сказати, що в мене немає допуску." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.2': "Я можу запитати, чи авто пройшло техогляд.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "Я можу запитати, чи поставка збігається з накладною.", // nieuw, nalezen
-    'kjn.u.foodintake.2': "Я можу сказати, що машину треба спершу вимкнути.", // nieuw, nalezen
-    'kjn.u.stock.1': "Я можу сказати, що запас не збігається.", // nieuw, nalezen
-    'kjn.u.stock.2': "Я можу запитати, що означає повідомлення про помилку.", // nieuw, nalezen
+    'kjn.u.foodintake.1': "Я можу запитати, чи поставка збігається з накладною.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "Я можу сказати, що машину треба спершу вимкнути.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.1': "Я можу сказати, що запас не збігається.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "Я можу запитати, що означає повідомлення про помилку.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

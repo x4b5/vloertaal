@@ -7,32 +7,32 @@ import type { Gloss } from '../types';
 // the polite plural). Every line: // nieuw, nalezen
 
 export const ar: Gloss = {
-    'be.l.bsn': "رقم السجل الوطني وأوراقك", // nieuw, nalezen
-    'be.w.bsn': "رقم السجل الوطني (رقمك في بلجيكا)", // nieuw, nalezen
-    'be.w.identiteitsbewijs': "بطاقة الإقامة (لغير البلجيكيين)", // nieuw, nalezen
-    'be.w.zorgverzekering': "صندوق التأمين الصحي (mutualiteit)", // nieuw, nalezen
-    'be.s.bsn.3': "أسجّل الدخول بـitsme أو ببطاقة eID.", // nieuw, nalezen
-    'be.c.bsn.q': "هل يمكنني أن أرى بطاقة إقامتك؟", // nieuw, nalezen
-    'be.c.bsn.a': "نعم، تفضّل. رقم سجلي الوطني مكتوب عليها.", // nieuw, nalezen
+    'be.l.bsn': "رقم السجل الوطني وأوراقك", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.bsn': "رقم السجل الوطني (رقمك في بلجيكا)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.identiteitsbewijs': "بطاقة الإقامة (لغير البلجيكيين)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.zorgverzekering': "صندوق التأمين الصحي (mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.bsn.3': "أسجّل الدخول بـitsme أو ببطاقة eID.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.q': "هل يمكنني أن أرى بطاقة إقامتك؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.a': "نعم، تفضّل. رقم سجلي الوطني مكتوب عليها.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.borg': 'مبلغ ضمان الإيجار (huurwaarborg)', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.w.inhouden': "خصم (من الأجر)", // nieuw, nalezen
+    'be.w.inhouden': "يخصم (من أجرك)", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'be.s.housing.2': 'هل أسترجع مبلغ ضمان الإيجار؟', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.housing.q': "سنخصم الإيجار من أجرك.", // nieuw, nalezen
-    'be.c.bsn': "رقم السجل الوطني: الحفاظ عليه", // nieuw, nalezen
-    'be.c.bsn.b': { m: 'القدوم للعيش في بلجيكا؟ عندها يكون التسجيل في بلدية (gemeente) العنوان. تأتي بطاقة: بطاقة هوية (eID) للبلجيكيين، وبطاقة إقامة (verblijfskaart) للآخرين. عليها رقم السجل الوطني (rijksregisternummer). لا تسجيل في السجل بعد؟ عندها يُعطى bisnummer. هذا الرقم لازم للعمل: صاحب العمل يطلبه. البطاقة نفسها لا تُعطى أبداً لصاحب العمل. انتقال إلى بيت آخر؟ إبلاغ البلدية خلال 8 أيام عمل. الدخول إلى مواقع الحكومة يكون بـitsme أو بـeID: الرموز لا تُعطى لأحد أبداً. الانضمام بسرعة إلى صندوق تأمين صحي (ziekenfonds). معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'القدوم للعيش في بلجيكا؟ عندها يكون التسجيل في بلدية (gemeente) العنوان. تأتي بطاقة: بطاقة هوية (eID) للبلجيكيين، وبطاقة إقامة (verblijfskaart) للآخرين. عليها رقم السجل الوطني (rijksregisternummer). لا تسجيل في السجل بعد؟ عندها يُعطى bisnummer. هذا الرقم لازم للعمل: صاحب العمل يطلبه. البطاقة نفسها لا تُعطى أبداً لصاحب العمل. انتقال إلى بيت آخر؟ إبلاغ البلدية خلال 8 أيام عمل. الدخول إلى مواقع الحكومة يكون بـitsme أو بـeID: الرموز لا تُعطى لأحد أبداً. الانضمام بسرعة إلى صندوق تأمين صحي (ziekenfonds). معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'القدوم للعيش في بلجيكا؟ عندها يكون التسجيل في بلدية (gemeente) العنوان. تأتي بطاقة: بطاقة هوية (eID) للبلجيكيين، وبطاقة إقامة (verblijfskaart) للآخرين. عليها رقم السجل الوطني (rijksregisternummer). لا تسجيل في السجل بعد؟ عندها يُعطى bisnummer. هذا الرقم لازم للعمل: صاحب العمل يطلبه. البطاقة نفسها لا تُعطى أبداً لصاحب العمل. انتقال إلى بيت آخر؟ إبلاغ البلدية خلال 8 أيام عمل. الدخول إلى مواقع الحكومة يكون بـitsme أو بـeID: الرموز لا تُعطى لأحد أبداً. الانضمام بسرعة إلى صندوق تأمين صحي (ziekenfonds). معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.bsn.p': "لماذا تحتاج رقم سجلي الوطني؟", // nieuw, nalezen
-    'be.c.bsn.s': "شخص مجهول يعرض عملاً على واتساب. يطلب صورة بطاقة الإقامة ورمز itsme. ما التصرف الصحيح؟", // nieuw, nalezen
-    'be.c.bsn.o1': "عدم إعطاء رمز itsme أبداً. التحقق أولاً من هويته.", // nieuw, nalezen
-    'be.c.bsn.o2': "إرسال كل شيء بسرعة، للحصول على العمل.", // nieuw, nalezen
-    'be.c.bsn.o3': "إرسال صورة البطاقة فقط، لا رمز itsme.", // nieuw, nalezen
-    'be.c.bsn.w': "بـitsme أو بنسخة من البطاقة، يستطيع آخرون أن يستعملوا اسمك، مثلاً لقروض أو إعانات. صاحب العمل الحقيقي يحتاج رقم السجل الوطني، لكنه لا يحتاج أبداً رمز itsme.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.housing': "السكن من صاحب العمل", // nieuw, nalezen
-    'be.c.housing.b': { m: 'صاحب العمل أو مكتب العمل المؤقت (interimkantoor) يرتّب السكن؟ عندها يجب أن يكون عقد الإيجار منفصلاً عن عقد العمل. المطلوب عقد إيجار مكتوب وإثبات لما يُدفع. لا يجوز لصاحب العمل أن يخصم مالاً من الأجر إلا إذا سمح القانون بذلك: يمكن التحقق من ذلك في قسيمة الراتب (loonbrief). في فلاندرز مبلغ ضمان الإيجار (huurwaarborg) لا يزيد عن 3 أشهر إيجار، في حساب بنكي مجمّد باسم المستأجر. يُسترجع عند المغادرة، ناقص الضرر الحقيقي. تسجيل العنوان في البلدية (gemeente). سكن غير آمن، تهديدات أو تكاليف غير عادلة؟ CAW يساعد مجاناً. انتهى العمل؟ طلب النصيحة قبل مغادرة البيت. معلومات عامة. لوضعك أنت: اسأل النقابة أو justitiehuis (استشارة قانونية مجانية) أو Payoke.', f: 'صاحب العمل أو مكتب العمل المؤقت (interimkantoor) يرتّب السكن؟ عندها يجب أن يكون عقد الإيجار منفصلاً عن عقد العمل. المطلوب عقد إيجار مكتوب وإثبات لما يُدفع. لا يجوز لصاحب العمل أن يخصم مالاً من الأجر إلا إذا سمح القانون بذلك: يمكن التحقق من ذلك في قسيمة الراتب (loonbrief). في فلاندرز مبلغ ضمان الإيجار (huurwaarborg) لا يزيد عن 3 أشهر إيجار، في حساب بنكي مجمّد باسم المستأجر. يُسترجع عند المغادرة، ناقص الضرر الحقيقي. تسجيل العنوان في البلدية (gemeente). سكن غير آمن، تهديدات أو تكاليف غير عادلة؟ CAW يساعد مجاناً. انتهى العمل؟ طلب النصيحة قبل مغادرة البيت. معلومات عامة. لوضعك أنت: اسألي النقابة أو justitiehuis (استشارة قانونية مجانية) أو Payoke.', x: 'صاحب العمل أو مكتب العمل المؤقت (interimkantoor) يرتّب السكن؟ عندها يجب أن يكون عقد الإيجار منفصلاً عن عقد العمل. المطلوب عقد إيجار مكتوب وإثبات لما يُدفع. لا يجوز لصاحب العمل أن يخصم مالاً من الأجر إلا إذا سمح القانون بذلك: يمكن التحقق من ذلك في قسيمة الراتب (loonbrief). في فلاندرز مبلغ ضمان الإيجار (huurwaarborg) لا يزيد عن 3 أشهر إيجار، في حساب بنكي مجمّد باسم المستأجر. يُسترجع عند المغادرة، ناقص الضرر الحقيقي. تسجيل العنوان في البلدية (gemeente). سكن غير آمن، تهديدات أو تكاليف غير عادلة؟ CAW يساعد مجاناً. انتهى العمل؟ طلب النصيحة قبل مغادرة البيت. معلومات عامة. للوضع الشخصي: يمكن سؤال النقابة أو justitiehuis (استشارة قانونية مجانية) أو Payoke.' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.housing.p': "هل يمكنني الحصول على إثبات أنني دفعت؟", // nieuw, nalezen
-    'be.c.housing.s': "العمل انتهى. مكتب العمل المؤقت يقول: «يجب مغادرة البيت غداً». ما التصرف الصحيح؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.housing.o1': "طلب النصيحة أولاً من justitiehuis أو النقابة.", // nieuw, nalezen
+    'be.c.housing.q': "سنخصم الإيجار من أجرك.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn': "رقم السجل الوطني (rijksregisternummer): الحفاظ عليه", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.bsn.b': { m: 'القدوم للعيش في بلجيكا؟ عندها يكون التسجيل في بلدية (gemeente) العنوان. تأتي بطاقة: بطاقة هوية (eID) للبلجيكيين، وبطاقة إقامة (verblijfskaart) للآخرين. عليها رقم السجل الوطني (rijksregisternummer). لا تسجيل في السجل بعد؟ عندها يُعطى bisnummer. هذا الرقم لازم للعمل: صاحب العمل يطلبه. البطاقة نفسها لا تُعطى أبداً لصاحب العمل. انتقال إلى بيت آخر؟ إبلاغ البلدية خلال 8 أيام عمل. الدخول إلى مواقع الحكومة يكون بـitsme أو بـeID: الرموز لا تُعطى لأحد أبداً. الانضمام بسرعة إلى صندوق تأمين صحي (ziekenfonds). معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'القدوم للعيش في بلجيكا؟ عندها يكون التسجيل في بلدية (gemeente) العنوان. تأتي بطاقة: بطاقة هوية (eID) للبلجيكيين، وبطاقة إقامة (verblijfskaart) للآخرين. عليها رقم السجل الوطني (rijksregisternummer). لا تسجيل في السجل بعد؟ عندها يُعطى bisnummer. هذا الرقم لازم للعمل: صاحب العمل يطلبه. البطاقة نفسها لا تُعطى أبداً لصاحب العمل. انتقال إلى بيت آخر؟ إبلاغ البلدية خلال 8 أيام عمل. الدخول إلى مواقع الحكومة يكون بـitsme أو بـeID: الرموز لا تُعطى لأحد أبداً. الانضمام بسرعة إلى صندوق تأمين صحي (ziekenfonds). معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'القدوم للعيش في بلجيكا؟ عندها يكون التسجيل في بلدية (gemeente) العنوان. تأتي بطاقة: بطاقة هوية (eID) للبلجيكيين، وبطاقة إقامة (verblijfskaart) للآخرين. عليها رقم السجل الوطني (rijksregisternummer). لا تسجيل في السجل بعد؟ عندها يُعطى bisnummer. هذا الرقم لازم للعمل: صاحب العمل يطلبه. البطاقة نفسها لا تُعطى أبداً لصاحب العمل. انتقال إلى بيت آخر؟ إبلاغ البلدية خلال 8 أيام عمل. الدخول إلى مواقع الحكومة يكون بـitsme أو بـeID: الرموز لا تُعطى لأحد أبداً. الانضمام بسرعة إلى صندوق تأمين صحي (ziekenfonds). معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.p': "لماذا تحتاج رقم سجلي الوطني؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.s': "شخص مجهول يعرض عملاً على واتساب. يطلب صورة بطاقة الإقامة ورمز itsme. ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o1': "عدم إعطاء رمز itsme أبداً. التحقق أولاً من هويته.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o2': "إرسال كل شيء بسرعة، للحصول على العمل.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o3': "إرسال صورة البطاقة فقط، لا رمز itsme.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.w': "بـitsme أو بنسخة من البطاقة، يستطيع آخرون أن يستعملوا اسمك، مثلاً لقروض أو إعانات. صاحب العمل الحقيقي يحتاج رقم السجل الوطني، لكنه لا يحتاج أبداً رمز itsme.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing': "السكن من صاحب العمل", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.b': { m: 'صاحب العمل أو مكتب العمل المؤقت (interimkantoor) يرتّب السكن؟ عندها يجب أن يكون عقد الإيجار منفصلاً عن عقد العمل. المطلوب عقد إيجار مكتوب وإثبات لما يُدفع. لا يجوز لصاحب العمل أن يخصم مالاً من الأجر إلا إذا سمح القانون بذلك: يمكن التحقق من ذلك في قسيمة الراتب (loonbrief). في فلاندرز مبلغ ضمان الإيجار (huurwaarborg) لا يزيد عن 3 أشهر إيجار، في حساب بنكي مجمّد باسم المستأجر. يُسترجع عند المغادرة، ناقص الضرر الحقيقي. تسجيل العنوان في البلدية (gemeente). سكن غير آمن، تهديدات أو تكاليف غير عادلة؟ CAW يساعد مجاناً. انتهى العمل؟ طلب النصيحة قبل مغادرة البيت. معلومات عامة. لوضعك أنت: اسأل النقابة أو justitiehuis (استشارة قانونية مجانية) أو Payoke.', f: 'صاحب العمل أو مكتب العمل المؤقت (interimkantoor) يرتّب السكن؟ عندها يجب أن يكون عقد الإيجار منفصلاً عن عقد العمل. المطلوب عقد إيجار مكتوب وإثبات لما يُدفع. لا يجوز لصاحب العمل أن يخصم مالاً من الأجر إلا إذا سمح القانون بذلك: يمكن التحقق من ذلك في قسيمة الراتب (loonbrief). في فلاندرز مبلغ ضمان الإيجار (huurwaarborg) لا يزيد عن 3 أشهر إيجار، في حساب بنكي مجمّد باسم المستأجر. يُسترجع عند المغادرة، ناقص الضرر الحقيقي. تسجيل العنوان في البلدية (gemeente). سكن غير آمن، تهديدات أو تكاليف غير عادلة؟ CAW يساعد مجاناً. انتهى العمل؟ طلب النصيحة قبل مغادرة البيت. معلومات عامة. لوضعك أنت: اسألي النقابة أو justitiehuis (استشارة قانونية مجانية) أو Payoke.', x: 'صاحب العمل أو مكتب العمل المؤقت (interimkantoor) يرتّب السكن؟ عندها يجب أن يكون عقد الإيجار منفصلاً عن عقد العمل. المطلوب عقد إيجار مكتوب وإثبات لما يُدفع. لا يجوز لصاحب العمل أن يخصم مالاً من الأجر إلا إذا سمح القانون بذلك: يمكن التحقق من ذلك في قسيمة الراتب (loonbrief). في فلاندرز مبلغ ضمان الإيجار (huurwaarborg) لا يزيد عن 3 أشهر إيجار، في حساب بنكي مجمّد باسم المستأجر. يُسترجع عند المغادرة، ناقص الضرر الحقيقي. تسجيل العنوان في البلدية (gemeente). سكن غير آمن، تهديدات أو تكاليف غير عادلة؟ CAW يساعد مجاناً. انتهى العمل؟ طلب النصيحة قبل مغادرة البيت. معلومات عامة. للوضع الشخصي: يمكن سؤال النقابة أو justitiehuis (استشارة قانونية مجانية) أو Payoke.' }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.p': "هل يمكنني الحصول على إثبات أنني دفعت؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.s': "العمل انتهى. مكتب العمل المؤقت يقول: «يجب مغادرة البيت غداً». ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o1': "طلب النصيحة أولاً من justitiehuis أو النقابة.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.housing.o2': 'المغادرة فوراً ونسيان مبلغ الضمان.', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.housing.o3': "البقاء، والتوقف عن الرد على المكتب.", // nieuw, nalezen
+    'be.c.housing.o3': "البقاء، والتوقف عن الرد على المكتب.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.housing.w': 'لعقد الإيجار قواعده الخاصة، منفصلة عن العمل. فيه مدة البقاء المسموحة. النصيحة المجانية تساعد على معرفة الحقوق، ومنها مبلغ الضمان.', // nieuw, nalezen // nagelezen AI ronde 3
 };
 
@@ -127,33 +127,33 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-    'be.l.bsn': "Твій номер національного реєстру і документи", // nieuw, nalezen
-    'be.w.bsn': "номер національного реєстру (твій номер у Бельгії)", // nieuw, nalezen
-    'be.w.identiteitsbewijs': "посвідка на проживання (для тих, хто не бельгієць)", // nieuw, nalezen
-    'be.w.zorgverzekering': "лікарняна каса (mutualiteit)", // nieuw, nalezen
-    'be.s.bsn.3': "Я входжу через itsme або через свою eID.", // nieuw, nalezen
-    'be.c.bsn.q': "Можна подивитися твою посвідку на проживання?", // nieuw, nalezen
-    'be.c.bsn.a': "Так, ось. Мій номер національного реєстру є на ній.", // nieuw, nalezen
-    'be.w.borg': "орендна застава (huurwaarborg)", // nieuw, nalezen
-    'be.w.inhouden': "утримувати (із зарплати)", // nieuw, nalezen
+    'be.l.bsn': "Твій номер національного реєстру і документи", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.bsn': "номер національного реєстру (твій номер у Бельгії)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.identiteitsbewijs': "посвідка на проживання (для тих, хто не бельгієць)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.zorgverzekering': "лікарняна каса (mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.bsn.3': "Я входжу через itsme або через свою eID.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.q': "Можна подивитися твою посвідку на проживання?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.a': "Так, ось. Мій номер національного реєстру є на ній.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.borg': "орендна застава (huurwaarborg)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.inhouden': "утримувати (із зарплати)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.housing.2': "Чи отримаю я назад орендну заставу?", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.housing.q': "Оренду ми утримуємо з твоєї зарплати.", // nieuw, nalezen
-    'be.c.bsn': "Твій номер національного реєстру: бережи його", // nieuw, nalezen
-    'be.c.bsn.b': "Переїжджаєш жити в Бельгію? Тоді ти реєструєшся в муніципалітеті (gemeente) за своєю адресою. Ти отримуєш картку: посвідчення особи (eID) для бельгійців, посвідку на проживання (verblijfskaart) для інших. На ній є твій номер національного реєстру (rijksregisternummer). Тебе ще немає в реєстрі? Тоді ти отримуєш bisnummer. Цей номер потрібен для роботи: роботодавець його запитає. Саму картку ніколи не віддавай роботодавцю. Переїжджаєш? Повідом муніципалітет протягом 8 робочих днів. До сайтів держави ти входиш через itsme або eID: ніколи нікому не давай свої коди. Швидко вступи до лікарняної каси (ziekenfonds). Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.bsn.p': "Навіщо вам мій номер національного реєстру?", // nieuw, nalezen
-    'be.c.bsn.s': "Незнайомець пропонує тобі роботу у WhatsApp. Він просить фото твоєї посвідки на проживання і твій код itsme. Що ти зробиш?", // nieuw, nalezen
-    'be.c.bsn.o1': "Ніколи не даси код itsme. Спершу перевіриш, хто він.", // nieuw, nalezen
-    'be.c.bsn.o2': "Швидко надішлеш усе, щоб отримати роботу.", // nieuw, nalezen
-    'be.c.bsn.o3': "Надішлеш тільки фото картки, а не код itsme.", // nieuw, nalezen
-    'be.c.bsn.w': "З твоїм itsme або копією твоєї картки інші люди можуть користуватися твоїм ім’ям, наприклад для кредитів чи допомог. Справжньому роботодавцю потрібен твій номер національного реєстру, але ніколи — твій код itsme.", // nieuw, nalezen
-    'be.c.housing': "Житло від роботодавця", // nieuw, nalezen
-    'be.c.housing.b': "Твій роботодавець або агентство тимчасової роботи (interimkantoor) влаштовує тобі житло? Тоді договір оренди має бути окремо від трудового договору. Попроси письмовий договір оренди й підтвердження того, що ти платиш. Роботодавець має право утримувати гроші з зарплати тільки тоді, коли це дозволяє закон: перевір це у своєму loonbrief. У Фландрії застава (huurwaarborg) — щонайбільше 3 місяці оренди, на заблокованому банківському рахунку на твоє ім’я. Ти отримуєш її назад, коли виїжджаєш, мінус справжні пошкодження. Зареєструй свою адресу в муніципалітеті (gemeente). Небезпечне житло, погрози чи несправедливі витрати? CAW допомагає безкоштовно. Твоя робота закінчується? Попроси поради, перш ніж залишати житло. Це загальна інформація. Щодо твоєї ситуації запитай профспілку, justitiehuis (безкоштовна юридична порада) або Payoke.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.housing.p': "Можна мені отримати підтвердження оплати?", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'be.c.housing.q': "Оренду ми утримуємо з твоєї зарплати.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn': "Твій номер національного реєстру: бережи його", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.b': "Переїжджаєш жити в Бельгію? Тоді ти реєструєшся в муніципалітеті (gemeente) за своєю адресою. Ти отримуєш картку: посвідчення особи (eID) для бельгійців, посвідку на проживання (verblijfskaart) для інших. На ній є твій номер національного реєстру (rijksregisternummer). Тебе ще немає в реєстрі? Тоді ти отримуєш bisnummer. Цей номер потрібен для роботи: роботодавець його запитає. Саму картку ніколи не віддавай роботодавцю. Переїжджаєш? Повідом муніципалітет протягом 8 робочих днів. До сайтів держави ти входиш через itsme або eID: ніколи нікому не давай свої коди. Швидко вступи до лікарняної каси (ziekenfonds). Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.p': "Навіщо вам мій номер національного реєстру?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.s': "Незнайомець пропонує тобі роботу у WhatsApp. Він просить фото твоєї посвідки на проживання і твій код itsme. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o1': "Ніколи не даси код itsme. Спершу перевіриш, хто він.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o2': "Швидко надішлеш усе, щоб отримати роботу.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o3': "Надішлеш тільки фото картки, а не код itsme.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.w': "З твоїм itsme або копією твоєї картки інші люди можуть користуватися твоїм ім’ям, наприклад для кредитів чи допомог. Справжньому роботодавцю потрібен твій номер національного реєстру, але ніколи — твій код itsme.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing': "Житло від роботодавця", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.b': "Твій роботодавець або агентство тимчасової роботи (interimkantoor) влаштовує тобі житло? Тоді договір оренди має бути окремо від трудового договору. Попроси письмовий договір оренди й підтвердження того, що ти платиш. Роботодавець має право утримувати гроші з зарплати тільки тоді, коли це дозволяє закон: перевір це у своєму loonbrief. У Фландрії застава (huurwaarborg) — щонайбільше 3 місяці оренди, на заблокованому банківському рахунку на твоє ім’я. Ти отримуєш її назад, коли виїжджаєш, мінус справжні пошкодження. Зареєструй свою адресу в муніципалітеті (gemeente). Небезпечне житло, погрози чи несправедливі витрати? CAW допомагає безкоштовно. Твоя робота закінчується? Попроси поради, перш ніж залишати житло. Це загальна інформація. Щодо твоєї ситуації запитай профспілку, justitiehuis (безкоштовна юридична порада) або Payoke.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.p': "Можна мені отримати підтвердження оплати?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.housing.s': "Твоя робота закінчується. Агентство каже: «Завтра ти мусиш виїхати з житла.» Що ти зробиш?", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.housing.o1': "Спершу попросиш поради в justitiehuis або профспілці.", // nieuw, nalezen
-    'be.c.housing.o2': "Одразу поїдеш і забудеш про заставу.", // nieuw, nalezen
-    'be.c.housing.o3': "Залишишся й перестанеш відповідати агентству.", // nieuw, nalezen
-    'be.c.housing.w': "Договір оренди має власні правила, окремо від твоєї роботи. У ньому сказано, скільки ти ще можеш жити там. Безкоштовна порада допоможе знати свої права, також щодо застави.", // nieuw, nalezen
+    'be.c.housing.o1': "Спершу попросиш поради в justitiehuis або профспілці.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o2': "Одразу поїдеш і забудеш про заставу.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o3': "Залишишся й перестанеш відповідати агентству.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.w': "Договір оренди має власні правила, окремо від твоєї роботи. У ньому сказано, скільки ти ще можеш жити там. Безкоштовна порада допоможе знати свої права, також щодо застави.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {
@@ -217,33 +217,33 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-    'be.l.bsn': "Numărul de registru național și actele tale", // nieuw, nalezen
-    'be.w.bsn': "numărul de registru național (numărul tău în Belgia)", // nieuw, nalezen
-    'be.w.identiteitsbewijs': "cartea de rezidență (pentru cine nu e belgian)", // nieuw, nalezen
-    'be.w.zorgverzekering': "casa de asigurări de sănătate (mutualiteit)", // nieuw, nalezen
-    'be.s.bsn.3': "Intru în cont cu itsme sau cu eID-ul meu.", // nieuw, nalezen
-    'be.c.bsn.q': "Pot să-ți văd cartea de rezidență?", // nieuw, nalezen
-    'be.c.bsn.a': "Da, poftim. Numărul meu de registru național e pe ea.", // nieuw, nalezen
-    'be.w.borg': "garanția de chirie (huurwaarborg)", // nieuw, nalezen
-    'be.w.inhouden': "a reține (din salariu)", // nieuw, nalezen
-    'be.s.housing.2': "Primesc înapoi garanția de chirie?", // nieuw, nalezen
-    'be.c.housing.q': "Chiria o reținem din salariul tău.", // nieuw, nalezen
-    'be.c.bsn': "Numărul tău de registru național: păstrează-l în siguranță", // nieuw, nalezen
-    'be.c.bsn.b': "Vii să locuiești în Belgia? Atunci te înscrii la primăria (gemeente) adresei tale. Primești un card: o carte de identitate (eID) pentru belgieni, o carte de rezidență (verblijfskaart) pentru ceilalți. Pe el e numărul tău de registru național (rijksregisternummer). Nu ești încă în registru? Atunci primești un bisnummer. Ai nevoie de acest număr ca să lucrezi: angajatorul ți-l cere. Nu-i da niciodată angajatorului cardul în sine. Te muți? Anunță primăria în 8 zile lucrătoare. Pe site-urile statului intri cu itsme sau cu eID: nu-ți da niciodată codurile nimănui. Înscrie-te repede la o casă de asigurări de sănătate (ziekenfonds). Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen
-    'be.c.bsn.p': "De ce aveți nevoie de numărul meu de registru național?", // nieuw, nalezen
-    'be.c.bsn.s': "Cineva necunoscut îți oferă un loc de muncă pe WhatsApp. Îți cere o poză cu cartea de rezidență și codul tău itsme. Ce faci?", // nieuw, nalezen
-    'be.c.bsn.o1': "Nu dai niciodată codul itsme. Verifici întâi cine e.", // nieuw, nalezen
-    'be.c.bsn.o2': "Trimiți totul repede, ca să primești postul.", // nieuw, nalezen
-    'be.c.bsn.o3': "Trimiți doar poza cardului, nu și codul itsme.", // nieuw, nalezen
-    'be.c.bsn.w': "Cu itsme-ul tău sau cu o copie a cardului, alții îți pot folosi numele, de exemplu pentru credite sau ajutoare. Un angajator adevărat are nevoie de numărul tău de registru național, dar niciodată de codul itsme.", // nieuw, nalezen
-    'be.c.housing': "Locuință de la angajator", // nieuw, nalezen
-    'be.c.housing.b': "Angajatorul sau agenția de muncă temporară (interimkantoor) îți aranjează locuința? Atunci contractul de închiriere trebuie să fie separat de contractul de muncă. Cere un contract de închiriere scris și dovada a ceea ce plătești. Angajatorul poate reține bani din salariu doar când legea permite: verifică pe loonbrief. În Flandra, garanția (huurwaarborg) e de cel mult 3 luni de chirie, într-un cont bancar blocat pe numele tău. O primești înapoi când pleci, minus pagubele reale. Înregistrează-ți adresa la primărie (gemeente). Locuință nesigură, amenințări sau costuri nedrepte? CAW ajută gratuit. Ți se termină munca? Cere sfat înainte să pleci din locuință. Informații generale. Pentru situația ta: întreabă sindicatul, justitiehuis (sfat juridic gratuit) sau Payoke.", // nieuw, nalezen
-    'be.c.housing.p': "Pot primi o dovadă că am plătit?", // nieuw, nalezen
-    'be.c.housing.s': "Ți se termină munca. Agenția spune: „Mâine trebuie să pleci din casă.” Ce faci?", // nieuw, nalezen
-    'be.c.housing.o1': "Ceri întâi sfat la justitiehuis sau la sindicat.", // nieuw, nalezen
-    'be.c.housing.o2': "Pleci imediat și uiți de garanție.", // nieuw, nalezen
-    'be.c.housing.o3': "Rămâi și nu mai răspunzi agenției.", // nieuw, nalezen
-    'be.c.housing.w': "Contractul de închiriere are regulile lui, separate de munca ta. Scrie în el cât timp mai poți sta. Un sfat gratuit te ajută să-ți știi drepturile, și despre garanție.", // nieuw, nalezen
+    'be.l.bsn': "Numărul de registru național și actele tale", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.bsn': "numărul de registru național (numărul tău în Belgia)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.identiteitsbewijs': "cartea de rezidență (pentru cine nu e belgian)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.zorgverzekering': "casa de asigurări de sănătate (mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.bsn.3': "Intru în cont cu itsme sau cu eID-ul meu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.q': "Pot să-ți văd cartea de rezidență?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.a': "Da, poftim. Numărul meu de registru național e pe ea.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.borg': "garanția de chirie (huurwaarborg)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.inhouden': "a reține (din salariu)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.housing.2': "Primesc înapoi garanția de chirie?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.q': "Chiria o reținem din salariul tău.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn': "Numărul tău de registru național (rijksregisternummer): păstrează-l în siguranță", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.bsn.b': "Vii să locuiești în Belgia? Atunci te înscrii la primăria (gemeente) adresei tale. Primești un card: o carte de identitate (eID) pentru belgieni, o carte de rezidență (verblijfskaart) pentru ceilalți. Pe el e numărul tău de registru național (rijksregisternummer). Nu ești încă în registru? Atunci primești un bisnummer. Ai nevoie de acest număr ca să lucrezi: angajatorul ți-l cere. Nu-i da niciodată angajatorului cardul în sine. Te muți? Anunță primăria în 8 zile lucrătoare. Pe site-urile statului intri cu itsme sau cu eID: nu-ți da niciodată codurile nimănui. Înscrie-te repede la o casă de asigurări de sănătate (ziekenfonds). Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.p': "De ce aveți nevoie de numărul meu de registru național?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.s': "Cineva necunoscut îți oferă un loc de muncă pe WhatsApp. Îți cere o poză cu cartea de rezidență și codul tău itsme. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o1': "Nu dai niciodată codul itsme. Verifici întâi cine e.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o2': "Trimiți totul repede, ca să primești postul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o3': "Trimiți doar poza cardului, nu și codul itsme.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.w': "Cu itsme-ul tău sau cu o copie a cardului, alții îți pot folosi numele, de exemplu pentru credite sau ajutoare. Un angajator adevărat are nevoie de numărul tău de registru național (rijksregisternummer), dar niciodată de codul itsme.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.housing': "Locuință de la angajator", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.b': "Angajatorul sau agenția de muncă temporară (interimkantoor) îți aranjează locuința? Atunci contractul de închiriere trebuie să fie separat de contractul de muncă. Cere un contract de închiriere scris și dovada a ceea ce plătești. Angajatorul poate reține bani din salariu doar când legea permite: verifică pe loonbrief. În Flandra, garanția (huurwaarborg) e de cel mult 3 luni de chirie, într-un cont bancar blocat pe numele tău. O primești înapoi când pleci, minus pagubele reale. Înregistrează-ți adresa la primărie (gemeente). Locuință nesigură, amenințări sau costuri nedrepte? CAW ajută gratuit. Ți se termină munca? Cere sfat înainte să pleci din locuință. Informații generale. Pentru situația ta: întreabă sindicatul, justitiehuis (sfat juridic gratuit) sau Payoke.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.p': "Pot primi o dovadă că am plătit?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.s': "Ți se termină munca. Agenția spune: „Mâine trebuie să pleci din casă.” Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o1': "Ceri întâi sfat la justitiehuis sau la sindicat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o2': "Pleci imediat și uiți de garanție.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o3': "Rămâi și nu mai răspunzi agenției.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.w': "Contractul de închiriere are regulile lui, separate de munca ta. Scrie în el cât timp mai poți sta. Un sfat gratuit te ajută să-ți știi drepturile, și despre garanție.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const bg: Gloss = {
@@ -337,33 +337,33 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-    'be.l.bsn': "Ton numéro de registre national et tes papiers", // nieuw, nalezen
-    'be.w.bsn': "le numéro de registre national (ton numéro en Belgique)", // nieuw, nalezen
-    'be.w.identiteitsbewijs': "la carte de séjour (pour qui n’est pas belge)", // nieuw, nalezen
-    'be.w.zorgverzekering': "la mutuelle (mutualiteit)", // nieuw, nalezen
-    'be.s.bsn.3': "Je me connecte avec itsme ou avec mon eID.", // nieuw, nalezen
-    'be.c.bsn.q': "Je peux voir ta carte de séjour ?", // nieuw, nalezen
-    'be.c.bsn.a': "Oui, la voici. Mon numéro de registre national est dessus.", // nieuw, nalezen
-    'be.w.borg': "la garantie locative (huurwaarborg)", // nieuw, nalezen
-    'be.w.inhouden': "retenir (sur le salaire)", // nieuw, nalezen
-    'be.s.housing.2': "Est-ce que je récupère la garantie locative ?", // nieuw, nalezen
-    'be.c.housing.q': "Le loyer, on le retient sur ton salaire.", // nieuw, nalezen
-    'be.c.bsn': "Ton numéro de registre national : protège-le", // nieuw, nalezen
-    'be.c.bsn.b': "Tu viens vivre en Belgique ? Alors tu t’inscris à la commune (gemeente) de ton adresse. Tu reçois une carte : une carte d’identité (eID) pour les Belges, une carte de séjour (verblijfskaart) pour les autres. Dessus, il y a ton numéro de registre national (rijksregisternummer). Pas encore dans le registre ? Alors tu reçois un numéro bis (bisnummer). Tu as besoin de ce numéro pour travailler : ton employeur te le demande. Ne donne jamais la carte elle-même à ton employeur. Tu déménages ? Préviens la commune dans les 8 jours ouvrables. Sur les sites de l’État, tu te connectes avec itsme ou ton eID : ne donne jamais tes codes à quelqu’un. Inscris-toi vite à une mutuelle (ziekenfonds). Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen
-    'be.c.bsn.p': "Pourquoi avez-vous besoin de mon numéro de registre national ?", // nieuw, nalezen
-    'be.c.bsn.s': "Quelqu’un que tu ne connais pas t’offre un travail sur WhatsApp. Il demande une photo de ta carte de séjour et ton code itsme. Qu’est-ce que tu fais ?", // nieuw, nalezen
-    'be.c.bsn.o1': "Tu ne donnes jamais ton code itsme. Tu vérifies d’abord qui il est.", // nieuw, nalezen
-    'be.c.bsn.o2': "Tu envoies tout vite, pour avoir le travail.", // nieuw, nalezen
-    'be.c.bsn.o3': "Tu envoies seulement la photo de la carte, pas le code itsme.", // nieuw, nalezen
-    'be.c.bsn.w': "Avec ton itsme ou une copie de ta carte, d’autres personnes peuvent utiliser ton nom, par exemple pour des prêts ou des allocations. Un vrai employeur a besoin de ton numéro de registre national, mais jamais de ton code itsme.", // nieuw, nalezen
-    'be.c.housing': "Un logement par ton employeur", // nieuw, nalezen
-    'be.c.housing.b': "Ton employeur ou ton agence d’intérim (interimkantoor) s’occupe de ton logement ? Alors le contrat de bail doit être séparé du contrat de travail. Demande un bail écrit et une preuve de ce que tu paies. Ton employeur peut seulement retenir de l’argent sur ton salaire quand la loi le permet : vérifie-le sur ta loonbrief. En Flandre, la garantie locative (huurwaarborg) est de 3 mois de loyer au maximum, sur un compte bloqué à ton nom. Tu la récupères quand tu pars, moins les vrais dégâts. Inscris ton adresse à la commune (gemeente). Logement dangereux, menaces ou frais injustes ? Le CAW aide gratuitement. Ton travail se termine ? Demande conseil avant de quitter ton logement. Informations générales. Pour ta situation : demande au syndicat, au justitiehuis (maison de justice : conseil juridique gratuit) ou à Payoke.", // nieuw, nalezen
-    'be.c.housing.p': "Je peux avoir une preuve que j’ai payé ?", // nieuw, nalezen
+    'be.l.bsn': "Ton numéro de registre national et tes papiers", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.bsn': "le numéro de registre national (ton numéro en Belgique)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.identiteitsbewijs': "la carte de séjour (pour qui n’est pas belge)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.zorgverzekering': "la mutuelle (mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.bsn.3': "Je me connecte avec itsme ou avec mon eID.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.q': "Je peux voir ta carte de séjour ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.a': "Oui, la voici. Mon numéro de registre national est dessus.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.borg': "la garantie locative (huurwaarborg)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.inhouden': "retenir (sur le salaire)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.housing.2': "Est-ce que je récupère la garantie locative ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.q': "Le loyer, on le retient sur ton salaire.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn': "Ton rijksregisternummer : protège-le", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.bsn.b': "Tu viens vivre en Belgique ? Alors tu t’inscris à la commune (gemeente) de ton adresse. Tu reçois une carte : une carte d’identité (eID) pour les Belges, une carte de séjour (verblijfskaart) pour les autres. Dessus, il y a ton numéro de registre national (rijksregisternummer). Pas encore dans le registre ? Alors tu reçois un numéro bis (bisnummer). Tu as besoin de ce numéro pour travailler : ton employeur te le demande. Ne donne jamais la carte elle-même à ton employeur. Tu déménages ? Préviens la commune dans les 8 jours ouvrables. Sur les sites de l’État, tu te connectes avec itsme ou ton eID : ne donne jamais tes codes à quelqu’un. Inscris-toi vite à une mutuelle (ziekenfonds). Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.p': "Pourquoi avez-vous besoin de mon numéro de registre national ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.s': "Quelqu’un que tu ne connais pas t’offre un travail sur WhatsApp. Il demande une photo de ta carte de séjour et ton code itsme. Qu’est-ce que tu fais ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o1': "Tu ne donnes jamais ton code itsme. Tu vérifies d’abord qui il est.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o2': "Tu envoies tout vite, pour avoir le travail.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o3': "Tu envoies seulement la photo de la carte, pas le code itsme.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.w': "Avec ton itsme ou une copie de ta carte, d’autres personnes peuvent utiliser ton nom, par exemple pour des prêts ou des allocations. Un vrai employeur a besoin de ton rijksregisternummer (numéro de registre national), mais jamais de ton code itsme.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.housing': "Un logement par ton employeur", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.b': "Ton employeur ou ton agence d’intérim (interimkantoor) s’occupe de ton logement ? Alors le contrat de bail doit être séparé du contrat de travail. Demande un bail écrit et une preuve de ce que tu paies. Ton employeur peut seulement retenir de l’argent sur ton salaire quand la loi le permet : vérifie-le sur ta loonbrief. En Flandre, la garantie locative (huurwaarborg) est de 3 mois de loyer au maximum, sur un compte bloqué à ton nom. Tu la récupères quand tu pars, moins les vrais dégâts. Inscris ton adresse à la commune (gemeente). Logement dangereux, menaces ou frais injustes ? Le CAW aide gratuitement. Ton travail se termine ? Demande conseil avant de quitter ton logement. Informations générales. Pour ta situation : demande au syndicat, au justitiehuis (maison de justice : conseil juridique gratuit) ou à Payoke.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.p': "Je peux avoir une preuve que j’ai payé ?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.housing.s': "Ton travail se termine. L’agence dit : “Tu dois quitter la maison demain.” Qu’est-ce que tu fais ?", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.housing.o1': "Tu demandes d’abord conseil au justitiehuis ou au syndicat.", // nieuw, nalezen
-    'be.c.housing.o2': "Tu pars tout de suite et tu oublies ta garantie.", // nieuw, nalezen
-    'be.c.housing.o3': "Tu restes, et tu ne réponds plus à l’agence.", // nieuw, nalezen
-    'be.c.housing.w': "Ton bail a ses propres règles, séparées de ton travail. Il dit combien de temps tu peux encore rester. Un conseil gratuit t’aide à connaître tes droits, aussi pour ta garantie.", // nieuw, nalezen
+    'be.c.housing.o1': "Tu demandes d’abord conseil au justitiehuis ou au syndicat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o2': "Tu pars tout de suite et tu oublies ta garantie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o3': "Tu restes, et tu ne réponds plus à l’agence.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.w': "Ton bail a ses propres règles, séparées de ton travail. Il dit combien de temps tu peux encore rester. Un conseil gratuit t’aide à connaître tes droits, aussi pour ta garantie.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {

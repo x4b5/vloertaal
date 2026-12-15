@@ -6,88 +6,88 @@ import type { Gloss } from '../types';
 // Tigrinya the lines to "you" are written without a gender (as the x forms elsewhere).
 
 export const ar: Gloss = {
-  'be.u.society': 'المشاركة في بلجيكا', // nieuw, nalezen
-  'be.l.council': 'البلدية (gemeente) والتصويت', // nieuw, nalezen
-  'be.w.stemmen': 'يصوّت', // nieuw, nalezen
-  'be.w.gemeentehuis': 'مبنى البلدية', // nieuw, nalezen
-  'be.w.gemeenteraad': 'المجلس البلدي (يقرّر في شؤون مدينتك)', // nieuw, nalezen
-  'be.w.burgemeester': 'رئيس البلدية', // nieuw, nalezen
-  'be.w.oproepingsbrief': 'رسالة الدعوة إلى التصويت (فيها أين ومتى التصويت)', // nieuw, nalezen
-  'be.w.opkomstplicht': 'واجب الذهاب إلى التصويت', // nieuw, nalezen
-  'be.s.council.1': 'سأنتقل إلى بيت آخر. أعطي عنواني الجديد للبلدية.', // nieuw, nalezen
-  'be.s.council.2': 'هل يحق لي التصويت للمجلس البلدي؟', // nieuw, nalezen
-  'be.s.council.3': 'وصلتني رسالة الدعوة إلى التصويت بالبريد.', // nieuw, nalezen
+  'be.u.society': 'المشاركة في بلجيكا', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.council': 'البلدية (gemeente) والتصويت', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.stemmen': 'يصوّت', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeentehuis': 'مبنى البلدية', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeenteraad': 'المجلس البلدي (يقرّر في شؤون مدينتك)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.burgemeester': 'رئيس البلدية', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepingsbrief': 'رسالة الدعوة إلى التصويت (فيها أين ومتى التصويت)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opkomstplicht': 'واجب الذهاب إلى التصويت', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.1': 'سأنتقل إلى بيت آخر. أعطي عنواني الجديد للبلدية.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.2': 'هل يحق لي التصويت للمجلس البلدي؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.3': 'وصلتني رسالة الدعوة إلى التصويت بالبريد.', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.council.q': { m: 'هل ستذهب للتصويت يوم الأحد؟', f: 'هل ستذهبين للتصويت يوم الأحد؟', x: 'هل التصويت يوم الأحد ضمن خطتك؟' }, // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.council.a': 'نعم. معي رسالة الدعوة وبطاقة الهوية.', // nieuw, nalezen
-  'be.l.police': 'الشرطة والاعتراض وحقوقك', // nieuw, nalezen
-  'be.w.wijkagent': 'شرطي الحي', // nieuw, nalezen
-  'be.w.identiteitskaart': 'بطاقة الهوية (eID)', // nieuw, nalezen
-  'be.w.boete': 'الغرامة (مال تدفعه عقوبةً)', // nieuw, nalezen
-  'be.w.bezwaar': 'الاعتراض (تقول كتابةً إنك غير موافق)', // nieuw, nalezen
-  'be.w.advocaat': 'المحامي', // nieuw, nalezen
-  'be.w.recht': 'الحق (ما يسمح لك القانون أن تفعله أو تحصل عليه)', // nieuw, nalezen
-  'be.s.police.1': 'بطاقة هويتي معي دائماً.', // nieuw, nalezen
-  'be.s.police.2': 'أريد أن أقدّم اعتراضاً.', // nieuw, nalezen
-  'be.s.police.3': 'أريد أن أتكلم مع محامٍ أولاً.', // nieuw, nalezen
-  'be.c.police.q': 'هل يمكنني رؤية بطاقة هويتك؟', // nieuw, nalezen
-  'be.c.police.a': 'نعم، تفضّل. ماذا يحدث؟', // nieuw, nalezen
-  'be.c.council': 'البلدية، ومن يحق له التصويت', // nieuw, nalezen
-  'be.c.council.b': 'البلدية (gemeente) تحفظ عنوانك وتعطيك بطاقة الهوية. انتقال إلى بيت جديد؟ يجب إبلاغ بلدية البيت الجديد خلال 8 أيام عمل. بعدها يأتي شرطي الحي (wijkagent) ليتأكد أنك تسكن هناك. كل 6 سنوات تجري انتخابات المجلس البلدي (gemeenteraad). يحق التصويت فيها لمن هو من بلد آخر في الاتحاد الأوروبي، ولمن هو من خارج الاتحاد الأوروبي بعد 5 سنوات من الإقامة القانونية. أولاً يلزم التسجيل كناخب في البلدية. في فلاندرز التصويت للمجلس البلدي غير إلزامي. في الانتخابات الفيدرالية والفلمنكية والأوروبية يجب على البلجيكيين الذهاب للتصويت (opkomstplicht). تصل رسالة (oproepingsbrief): يجب أخذها مع بطاقة الهوية. هل هناك شك؟ يمكن السؤال في البلدية.', // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.council.p': 'هل يحق لي التصويت للمجلس البلدي؟ هل يجب أن أسجّل أولاً؟', // nieuw, nalezen
-  'be.c.council.s': 'الأصل من المغرب، والإقامة في خنت (Gent) قانونية منذ ست سنوات. لا جنسية بلجيكية. قريباً انتخابات للمجلس البلدي. ما الصحيح؟', // nieuw, nalezen
-  'be.c.council.o1': 'يحق التصويت، بعد التسجيل في البلدية.', // nieuw, nalezen
-  'be.c.council.o2': 'يحق التصويت للبرلمان الفدرالي أيضاً.', // nieuw, nalezen
-  'be.c.council.o3': 'بلا جواز سفر بلجيكي لا يحق التصويت أبداً.', // nieuw, nalezen
-  'be.c.council.w': 'بعد 5 سنوات من الإقامة القانونية يحق التصويت للمجلس البلدي. يلزم التسجيل كناخب أولاً. أما البرلمان الفدرالي فتلزم له الجنسية البلجيكية.', // nieuw, nalezen
-  'be.c.police': 'بطاقة هويتك وحقوقك', // nieuw, nalezen
+  'be.c.council.a': 'نعم. معي رسالة الدعوة وبطاقة الهوية.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.police': 'الشرطة والاعتراض وحقوقك', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wijkagent': 'شرطي الحي', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.identiteitskaart': 'بطاقة الهوية (eID)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.boete': 'الغرامة (مال تدفعه عقوبةً)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bezwaar': 'الاعتراض (تقول كتابةً إنك غير موافق)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.advocaat': 'المحامي', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.recht': 'الحق (ما يسمح لك القانون أن تفعله أو تحصل عليه)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.1': 'بطاقة هويتي معي دائماً.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.2': 'أريد أن أقدّم اعتراضاً.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.3': 'أريد أن أتكلم مع محامٍ أولاً.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.q': 'هل يمكنني رؤية بطاقة هويتك؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.a': 'نعم، تفضّل. ماذا يحدث؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council': 'البلدية، ومن يحق له التصويت', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.b': 'البلدية (gemeente) تحفظ عنوانك وتعطيك بطاقة الهوية. انتقال إلى بيت جديد؟ يجب إبلاغ بلدية البيت الجديد خلال 8 أيام عمل. بعدها يأتي شرطي الحي (wijkagent) ليتأكد أنك تسكن هناك. كل 6 سنوات تجري انتخابات المجلس البلدي (gemeenteraad). يحق التصويت فيها لمن هو من بلد آخر في الاتحاد الأوروبي، ولمن هو من خارج الاتحاد الأوروبي بعد 5 سنوات من الإقامة القانونية. أولاً يلزم التسجيل كناخب في البلدية. في فلاندرز التصويت للمجلس البلدي غير إلزامي. في الانتخابات الفيدرالية والفلمنكية والأوروبية يجب على البلجيكيين الذهاب للتصويت (opkomstplicht). تصل رسالة (oproepingsbrief): يجب أخذها مع بطاقة الهوية. هل هناك شك؟ يمكن السؤال في البلدية.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.p': 'هل يحق لي التصويت للمجلس البلدي؟ هل يجب أن أسجّل أولاً؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.s': 'الأصل من المغرب، والإقامة في خنت (Gent) قانونية منذ ست سنوات. لا جنسية بلجيكية. قريباً انتخابات للمجلس البلدي. ما الصحيح؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o1': 'يحق التصويت، بعد التسجيل في البلدية.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o2': 'يحق التصويت للبرلمان الفدرالي أيضاً.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o3': 'بلا جواز سفر بلجيكي لا يحق التصويت أبداً.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.w': 'بعد 5 سنوات من الإقامة القانونية يحق التصويت للمجلس البلدي. يلزم التسجيل كناخب أولاً. أما البرلمان الفدرالي فتلزم له الجنسية البلجيكية.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police': 'بطاقة هويتك وحقوقك', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.police.b': 'من عمر 15 سنة يجب أن تكون بطاقة الهوية (أو بطاقة الإقامة) معك دائماً، وأن تُظهرها عندما تطلبها الشرطة. وصلتك رسالة فيها قرار لا توافق عليه، مثلاً غرامة من البلدية؟ عندها يمكنك الرد كتابةً (bezwaar maken). الرسالة تقول كيف، وحتى متى. يجب أن يكون ذلك قبل ذلك التاريخ. الجميع متساوون أمام القانون. الشرطة تريد استجوابك؟ عندها يحق لك أن تتكلم مع محامٍ أولاً. الاستشارة الأولى من محامٍ مجانية، في justitiehuis. تمييز؟ Unia يمكنها المساعدة.', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.police.p': 'لا أوافق على هذا القرار. أقدّم اعتراضاً.', // nieuw, nalezen
-  'be.c.police.s': 'وصلت رسالة من البلدية فيها غرامة. الغرامة تبدو غير صحيحة. في الرسالة تاريخ أخير للرد. ما التصرف الصحيح؟', // nieuw, nalezen
-  'be.c.police.o1': 'الرد كتابةً، قبل التاريخ المذكور في الرسالة.', // nieuw, nalezen
-  'be.c.police.o2': 'الاتصال بهم مرة، وانتظار أن يعاودوا الاتصال.', // nieuw, nalezen
-  'be.c.police.o3': 'الانتظار: بعد ذلك التاريخ ينتهي الأمر وحده.', // nieuw, nalezen
-  'be.c.police.w': 'الرد يكون كتابةً، قبل التاريخ المذكور في الرسالة. بعد ذلك التاريخ يكون الوقت متأخراً غالباً. يمكن الحصول على استشارة أولى مجانية في justitiehuis.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.police.p': 'لا أوافق على هذا القرار. أقدّم اعتراضاً.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.s': 'وصلت رسالة من البلدية فيها غرامة. الغرامة تبدو غير صحيحة. في الرسالة تاريخ أخير للرد. ما التصرف الصحيح؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o1': 'الرد كتابةً، قبل التاريخ المذكور في الرسالة.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o2': 'الاتصال بهم مرة، وانتظار أن يعاودوا الاتصال.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o3': 'الانتظار: بعد ذلك التاريخ ينتهي الأمر وحده.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.w': 'الرد يكون كتابةً، قبل التاريخ المذكور في الرسالة. بعد ذلك التاريخ يكون الوقت متأخراً غالباً. يمكن الحصول على استشارة أولى مجانية في justitiehuis.', // nieuw, nalezen // nagelezen AI 15 dec
   // be.l.neighbours and be.l.join, the twins of l.neighbours and l.join (23 November 2026).
-  'be.l.neighbours': "حيّك", // nieuw, nalezen
-  'be.w.buurt': "الحيّ", // nieuw, nalezen
-  'be.w.buurthuis': "مركز الحيّ (بيت للأنشطة في حيّك)", // nieuw, nalezen
-  'be.w.straat': "الشارع", // nieuw, nalezen
-  'be.w.kennismaken': "يتعرّف على (يلتقي شخصاً لأول مرة)", // nieuw, nalezen
-  'be.w.overlast': "الإزعاج (ضجيج أو مشاكل للآخرين)", // nieuw, nalezen
-  'be.w.buurvrouw': "الجارة", // nieuw, nalezen
-  'be.s.neighbours.1': "أسكن في هذا الشارع منذ وقت قصير.", // nieuw, nalezen
-  'be.s.neighbours.2': "أتمرّن على الهولندية في المكتبة.", // nieuw, nalezen
-  'be.s.neighbours.3': "عذراً على الإزعاج.", // nieuw, nalezen
-  'be.c.neighbours.q': "مرحباً، أنا جارتك الجديدة.", // nieuw, nalezen
-  'be.c.neighbours.a': "تشرّفت بمعرفتك! أنا علي.", // nieuw, nalezen
-  'be.l.join': "المدرسة والرياضة والعمل التطوعي", // nieuw, nalezen
-  'be.w.vrijwilliger': "المتطوّع (شخص يساعد بدون أجر)", // nieuw, nalezen
-  'be.w.vrijwilligerswerk': "العمل التطوعي", // nieuw, nalezen
-  'be.w.sportclub': "النادي الرياضي", // nieuw, nalezen
-  'be.w.ouderavond': "اجتماع أولياء الأمور (في المدرسة)", // nieuw, nalezen
-  'be.w.leraar': "المعلّم", // nieuw, nalezen
-  'be.w.basisschool': "المدرسة الابتدائية", // nieuw, nalezen
-  'be.s.join.1': "ابني يذهب إلى المدرسة الابتدائية.", // nieuw, nalezen
-  'be.s.join.2': "ألعب كرة القدم في نادٍ رياضي.", // nieuw, nalezen
-  'be.s.join.3': "يوم السبت أقوم بعمل تطوعي.", // nieuw, nalezen
-  'be.c.join.q': { m: "هل ستأتي إلى اجتماع أولياء الأمور؟", f: "هل ستأتين إلى اجتماع أولياء الأمور؟", x: "هل سيكون هناك حضور في اجتماع أولياء الأمور؟" }, // nieuw, nalezen
-  'be.c.join.a': "نعم. أودّ أن أتكلم مع المعلّم.", // nieuw, nalezen
-  'be.c.neighbours': { m: "سلّم على جيرانك", f: "سلّمي على جيرانك", x: "إلقاء التحية على الجيران" }, // nieuw, nalezen
-  'be.c.neighbours.b': { m: "جديد في شارع؟ سلّم على جيرانك وقل لهم اسمك. هذا يجعل حلّ المشاكل أسهل لاحقاً. تعمل ليلاً، أو تسكن مع أشخاص كثيرين؟ حافظ على الهدوء في وقت متأخر من المساء وفي الليل. ضع القمامة في الخارج في اليوم الصحيح. في المكتبة ومركز الحيّ يمكنك غالباً أن تتمرّن على الهولندية، أحياناً مجاناً.", f: "جديدة في شارع؟ سلّمي على جيرانك وقولي لهم اسمك. هذا يجعل حلّ المشاكل أسهل لاحقاً. تعملين ليلاً، أو تسكنين مع أشخاص كثيرين؟ حافظي على الهدوء في وقت متأخر من المساء وفي الليل. ضعي القمامة في الخارج في اليوم الصحيح. في المكتبة ومركز الحيّ يمكنكِ غالباً أن تتمرّني على الهولندية، أحياناً مجاناً.", x: "سكن جديد في شارع؟ التسليم على الجيران وذكر الاسم لهم. هذا يجعل حلّ المشاكل أسهل لاحقاً. عمل ليلي، أو سكن مع أشخاص كثيرين؟ الحفاظ على الهدوء في وقت متأخر من المساء وفي الليل. وضع القمامة في الخارج في اليوم الصحيح. في المكتبة ومركز الحيّ يمكن غالباً التمرّن على الهولندية، أحياناً مجاناً." }, // nieuw, nalezen
-  'be.c.neighbours.p': "مرحباً، أنا علي. أسكن في البيت المجاور.", // nieuw, nalezen
-  'be.c.neighbours.s': { m: "تسكن مع خمسة زملاء. جار يقول إن هناك ضجيجاً كثيراً في الليل. ماذا تفعل؟", f: "تسكنين مع خمسة زملاء. جار يقول إن هناك ضجيجاً كثيراً في الليل. ماذا تفعلين؟", x: "السكن مع خمسة زملاء. جار يقول إن هناك ضجيجاً كثيراً في الليل. ما التصرف الصحيح؟" }, // nieuw, nalezen
-  'be.c.neighbours.o1': "الاعتذار، والاتفاق على الهدوء.", // nieuw, nalezen
-  'be.c.neighbours.o2': "القول إن الجميع يعملون ويحتاجون إلى الراحة.", // nieuw, nalezen
-  'be.c.neighbours.o3': "السكوت، وإغلاق الباب.", // nieuw, nalezen
-  'be.c.neighbours.w': "الكلام الجيد مبكراً يمنع مشاكل أكبر. الجيران الذين يعرفونك غالباً ألطف وأكثر استعداداً للمساعدة.", // nieuw, nalezen
-  'be.c.join': { m: "شارك: تتعلّم الهولندية أسرع", f: "شاركي: تتعلّمين الهولندية أسرع", x: "المشاركة: تعلُّم الهولندية أسرع" }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.join.b': { m: "خارج العمل، تتعلّم الهولندية بأسرع شكل عندما تفعل أشياء مع الناس: الرياضة، أو نادٍ، أو العمل التطوعي. طفلك في المدرسة؟ اذهب إلى اجتماع أولياء الأمور، حتى لو لم تكن هولنديتك ممتازة: المعلّم يريد أن يتعرّف عليك. يمكنك أن تطلب كلاماً بطيئاً بالهولندية، أو تستخدم تطبيق ترجمة. العمل التطوعي يبدو جيداً أيضاً في سيرتك الذاتية.", f: "خارج العمل، تتعلّمين الهولندية بأسرع شكل عندما تفعلين أشياء مع الناس: الرياضة، أو نادٍ، أو العمل التطوعي. طفلك في المدرسة؟ اذهبي إلى اجتماع أولياء الأمور، حتى لو لم تكن هولنديتك ممتازة: المعلّم يريد أن يتعرّف عليكِ. يمكنكِ أن تطلبي كلاماً بطيئاً بالهولندية، أو تستخدمي تطبيق ترجمة. العمل التطوعي يبدو جيداً أيضاً في سيرتك الذاتية.", x: "خارج العمل، أسرع طريقة لتعلّم الهولندية هي القيام بأشياء مع الناس: الرياضة، أو نادٍ، أو العمل التطوعي. طفل في المدرسة؟ الذهاب إلى اجتماع أولياء الأمور، حتى لو لم تكن الهولندية ممتازة: المعلّم يريد التعرّف على الأهل. طلب كلام بطيء بالهولندية مسموح، أو استخدام تطبيق ترجمة. العمل التطوعي يبدو جيداً أيضاً في السيرة الذاتية." }, // nieuw, nalezen
-  'be.c.join.p': "هل يمكنك أن تتكلم ببطء أكثر قليلاً؟", // nieuw, nalezen
-  'be.c.join.s': { m: "أنت مدعو إلى اجتماع أولياء الأمور. هولنديتك ليست جيدة بعد. ماذا تفعل؟", f: "أنتِ مدعوة إلى اجتماع أولياء الأمور. هولنديتك ليست جيدة بعد. ماذا تفعلين؟", x: "دعوة إلى اجتماع أولياء الأمور. الهولندية ليست جيدة بعد. ما التصرف الصحيح؟" }, // nieuw, nalezen
-  'be.c.join.o1': "الذهاب، واستخدام هولندية بسيطة أو تطبيق.", // nieuw, nalezen
-  'be.c.join.o2': "عدم الذهاب: المعلّم لن يفهم.", // nieuw, nalezen
-  'be.c.join.o3': "إرسال رسالة قصيرة عن الانشغال.", // nieuw, nalezen
-  'be.c.join.w': "المعلّم يريد أن يتكلم عن الطفل، وليس عن اللغة الهولندية. الحضور يُظهر الاهتمام.", // nieuw, nalezen
+  'be.l.neighbours': "حيّك", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurt': "الحيّ", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurthuis': "مركز الحيّ (بيت للأنشطة في حيّك)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.straat': "الشارع", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.kennismaken': "يتعرّف على (يلتقي شخصاً لأول مرة)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.overlast': "الإزعاج (ضجيج أو مشاكل للآخرين)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurvrouw': "الجارة", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.1': "أسكن في هذا الشارع منذ وقت قصير.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.2': "أتمرّن على الهولندية في المكتبة.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.3': "عذراً على الإزعاج.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.q': "مرحباً، أنا جارتك الجديدة.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.a': "تشرّفت بمعرفتك! أنا علي.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.join': "المدرسة والرياضة والعمل التطوعي", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilliger': "المتطوّع (شخص يساعد بدون أجر)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilligerswerk': "العمل التطوعي", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.sportclub': "النادي الرياضي", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.ouderavond': "اجتماع أولياء الأمور (في المدرسة)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leraar': "المعلّم", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.basisschool': "المدرسة الابتدائية", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.1': "ابني يذهب إلى المدرسة الابتدائية.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.2': "ألعب كرة القدم في نادٍ رياضي.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.3': "يوم السبت أقوم بعمل تطوعي.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.q': { m: "هل ستأتي إلى اجتماع أولياء الأمور؟", f: "هل ستأتين إلى اجتماع أولياء الأمور؟", x: "هل نراك في اجتماع أولياء الأمور؟" }, // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.join.a': "نعم. أودّ أن أتكلم مع المعلّم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours': { m: "سلّم على جيرانك", f: "سلّمي على جيرانك", x: "إلقاء التحية على الجيران" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.b': { m: "جديد في شارع؟ سلّم على جيرانك وقل لهم اسمك. هذا يجعل حلّ المشاكل أسهل لاحقاً. تعمل ليلاً، أو تسكن مع أشخاص كثيرين؟ حافظ على الهدوء في وقت متأخر من المساء وفي الليل. ضع القمامة في الخارج في اليوم الصحيح. في المكتبة ومركز الحيّ يمكنك غالباً أن تتمرّن على الهولندية، أحياناً مجاناً.", f: "جديدة في شارع؟ سلّمي على جيرانك وقولي لهم اسمك. هذا يجعل حلّ المشاكل أسهل لاحقاً. تعملين ليلاً، أو تسكنين مع أشخاص كثيرين؟ حافظي على الهدوء في وقت متأخر من المساء وفي الليل. ضعي القمامة في الخارج في اليوم الصحيح. في المكتبة ومركز الحيّ يمكنكِ غالباً أن تتمرّني على الهولندية، أحياناً مجاناً.", x: "سكن جديد في شارع؟ التسليم على الجيران وذكر الاسم لهم. هذا يجعل حلّ المشاكل أسهل لاحقاً. عمل ليلي، أو سكن مع أشخاص كثيرين؟ الحفاظ على الهدوء في وقت متأخر من المساء وفي الليل. وضع القمامة في الخارج في اليوم الصحيح. في المكتبة ومركز الحيّ يمكن غالباً التمرّن على الهولندية، أحياناً مجاناً." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.p': "مرحباً، أنا علي. أسكن في البيت المجاور.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.s': { m: "تسكن مع خمسة زملاء. جار يقول إن هناك ضجيجاً كثيراً في الليل. ماذا تفعل؟", f: "تسكنين مع خمسة زملاء. جار يقول إن هناك ضجيجاً كثيراً في الليل. ماذا تفعلين؟", x: "السكن مع خمسة زملاء. جار يقول إن هناك ضجيجاً كثيراً في الليل. ما التصرف الصحيح؟" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o1': "الاعتذار، والاتفاق على الهدوء.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o2': "القول إن الجميع يعملون ويحتاجون إلى الراحة.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o3': "السكوت، وإغلاق الباب.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.w': "الكلام الجيد مبكراً يمنع مشاكل أكبر. الجيران الذين يعرفونك غالباً ألطف وأكثر استعداداً للمساعدة.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join': { m: "شارك: تتعلّم الهولندية أسرع", f: "شاركي: تتعلّمين الهولندية أسرع", x: "المشاركة: تعلُّم الهولندية أسرع" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.b': { m: "خارج العمل، تتعلّم الهولندية بأسرع شكل عندما تفعل أشياء مع الناس: الرياضة، أو نادٍ، أو العمل التطوعي. طفلك في المدرسة؟ اذهب إلى اجتماع أولياء الأمور، حتى لو لم تكن هولنديتك ممتازة: المعلّم يريد أن يتعرّف عليك. يمكنك أن تطلب كلاماً بطيئاً بالهولندية، أو تستخدم تطبيق ترجمة. العمل التطوعي يبدو جيداً أيضاً في سيرتك الذاتية.", f: "خارج العمل، تتعلّمين الهولندية بأسرع شكل عندما تفعلين أشياء مع الناس: الرياضة، أو نادٍ، أو العمل التطوعي. طفلك في المدرسة؟ اذهبي إلى اجتماع أولياء الأمور، حتى لو لم تكن هولنديتك ممتازة: المعلّم يريد أن يتعرّف عليكِ. يمكنكِ أن تطلبي كلاماً بطيئاً بالهولندية، أو تستخدمي تطبيق ترجمة. العمل التطوعي يبدو جيداً أيضاً في سيرتك الذاتية.", x: "خارج العمل، أسرع طريقة لتعلّم الهولندية هي القيام بأشياء مع الناس: الرياضة، أو نادٍ، أو العمل التطوعي. طفل في المدرسة؟ الذهاب إلى اجتماع أولياء الأمور، حتى لو لم تكن الهولندية ممتازة: المعلّم يريد التعرّف على الأهل. طلب كلام بطيء بالهولندية مسموح، أو استخدام تطبيق ترجمة. العمل التطوعي يبدو جيداً أيضاً في السيرة الذاتية." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.p': "هل يمكنك أن تتكلم ببطء أكثر قليلاً؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.s': { m: "أنت مدعو إلى اجتماع أولياء الأمور. هولنديتك ليست جيدة بعد. ماذا تفعل؟", f: "أنتِ مدعوة إلى اجتماع أولياء الأمور. هولنديتك ليست جيدة بعد. ماذا تفعلين؟", x: "دعوة إلى اجتماع أولياء الأمور. الهولندية ليست جيدة بعد. ما التصرف الصحيح؟" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o1': "الذهاب، واستخدام هولندية بسيطة أو تطبيق.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o2': "عدم الذهاب: المعلّم لن يفهم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o3': "إرسال رسالة قصيرة عن الانشغال.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.w': "المعلّم يريد أن يتكلم عن الطفل، وليس عن اللغة الهولندية. الحضور يُظهر الاهتمام.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ti: Gloss = {
@@ -346,88 +346,88 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-  'be.u.society': 'Участь у житті Бельгії', // nieuw, nalezen
-  'be.l.council': 'Муніципалітет (gemeente) і вибори', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.w.stemmen': 'голосувати', // nieuw, nalezen
-  'be.w.gemeentehuis': 'будівля муніципалітету (ратуша)', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.w.gemeenteraad': 'муніципальна рада (вирішує питання твого міста)', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.w.burgemeester': 'мер, бургомістр', // nieuw, nalezen
-  'be.w.oproepingsbrief': 'запрошення на вибори (там сказано, де і коли голосувати)', // nieuw, nalezen
-  'be.w.opkomstplicht': 'обов’язок прийти на вибори', // nieuw, nalezen
-  'be.s.council.1': 'Я переїжджаю. Я повідомляю муніципалітет про свою нову адресу.', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.s.council.2': 'Чи маю я право голосувати на виборах до муніципальної ради?', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.s.council.3': 'Моє запрошення на вибори прийшло поштою.', // nieuw, nalezen
-  'be.c.council.q': 'Підеш у неділю голосувати?', // nieuw, nalezen
-  'be.c.council.a': 'Так. У мене є запрошення і моя ID-картка.', // nieuw, nalezen
-  'be.l.police': 'Поліція, заперечення і твої права', // nieuw, nalezen
-  'be.w.wijkagent': 'дільничний поліцейський', // nieuw, nalezen
-  'be.w.identiteitskaart': 'ID-картка (eID)', // nieuw, nalezen
-  'be.w.boete': 'штраф (гроші, які треба заплатити як покарання)', // nieuw, nalezen
+  'be.u.society': 'Участь у житті Бельгії', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.council': 'Муніципалітет (gemeente) і вибори', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.stemmen': 'голосувати', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeentehuis': 'будівля муніципалітету (ратуша)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeenteraad': 'муніципальна рада (вирішує питання твого міста)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.burgemeester': 'мер, бургомістр', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepingsbrief': 'запрошення на вибори (там сказано, де і коли голосувати)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opkomstplicht': 'обов’язок прийти на вибори', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.1': 'Я переїжджаю. Я повідомляю муніципалітет про свою нову адресу.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.2': 'Чи маю я право голосувати на виборах до муніципальної ради?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.3': 'Моє запрошення на вибори прийшло поштою.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.q': 'Підеш у неділю голосувати?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.a': 'Так. У мене є запрошення і моя ID-картка.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.police': 'Поліція, заперечення і твої права', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wijkagent': 'дільничний поліцейський', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.identiteitskaart': 'ID-картка (eID)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.boete': 'штраф (гроші, які треба заплатити як покарання)', // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.bezwaar': 'заперечення (ти письмово кажеш, що не погоджуєшся)', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.advocaat': 'адвокат', // nieuw, nalezen
-  'be.w.recht': 'право (що закон дозволяє тобі робити чи отримати)', // nieuw, nalezen
-  'be.s.police.1': 'Моя ID-картка завжди при мені.', // nieuw, nalezen
-  'be.s.police.2': 'Я хочу подати заперечення.', // nieuw, nalezen
-  'be.s.police.3': 'Я хочу спершу поговорити з адвокатом.', // nieuw, nalezen
-  'be.c.police.q': 'Можна побачити вашу ID-картку?', // nieuw, nalezen
-  'be.c.police.a': 'Так, ось вона. Що сталося?', // nieuw, nalezen
-  'be.c.council': 'Твоя громада і хто може голосувати', // nieuw, nalezen
+  'be.w.advocaat': 'адвокат', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.recht': 'право (що закон дозволяє тобі робити чи отримати)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.1': 'Моя ID-картка завжди при мені.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.2': 'Я хочу подати заперечення.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.3': 'Я хочу спершу поговорити з адвокатом.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.q': 'Можна побачити вашу ID-картку?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.a': 'Так, ось вона. Що сталося?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council': 'Твоя громада і хто може голосувати', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.council.b': 'Громада (gemeente) зберігає твою адресу і видає тобі ID-картку. Переїжджаєш? Повідом громаду нового житла протягом 8 робочих днів. Потім дільничний (wijkagent) приходить перевірити, що ти там живеш. Кожні 6 років відбуваються вибори до ради громади (gemeenteraad). Голосувати можуть люди з іншої країни ЄС, а люди з-поза ЄС — після 5 років законного перебування. Спершу треба зареєструватися як виборець у громаді. У Фландрії голосувати за раду громади не обов’язково. На федеральних, фламандських і європейських виборах бельгійці мусять прийти голосувати (opkomstplicht). Ти отримаєш лист (oproepingsbrief): візьми його разом з ID-карткою. Не знаєш точно? Запитай у громаді.', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.council.p': 'Чи маю я право голосувати за раду громади? Мені спершу треба зареєструватися?', // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.council.s': 'Ти з Марокко і вже шість років законно живеш у Генті (Gent). У тебе немає бельгійського громадянства. Скоро вибори до ради громади. Що правда?', // nieuw, nalezen
-  'be.c.council.o1': 'Можна голосувати, після реєстрації в громаді.', // nieuw, nalezen
-  'be.c.council.o2': 'Можна голосувати і за федеральний парламент.', // nieuw, nalezen
-  'be.c.council.o3': 'Без бельгійського паспорта взагалі не можна голосувати.', // nieuw, nalezen
-  'be.c.council.w': 'Після 5 років законного перебування можна голосувати за раду громади. Спершу треба зареєструватися як виборець. Для федерального парламенту потрібне бельгійське громадянство.', // nieuw, nalezen
-  'be.c.police': 'Твоя ID-картка і твої права', // nieuw, nalezen
+  'be.c.council.p': 'Чи маю я право голосувати за раду громади? Мені спершу треба зареєструватися?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.s': 'Ти з Марокко і вже шість років законно живеш у Генті (Gent). У тебе немає бельгійського громадянства. Скоро вибори до ради громади. Що правда?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o1': 'Можна голосувати, після реєстрації в громаді.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o2': 'Можна голосувати і за федеральний парламент.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o3': 'Без бельгійського паспорта взагалі не можна голосувати.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.w': 'Після 5 років законного перебування можна голосувати за раду громади. Спершу треба зареєструватися як виборець. Для федерального парламенту потрібне бельгійське громадянство.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police': 'Твоя ID-картка і твої права', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.police.b': 'З 15 років ID-картка (або картка на проживання) має бути завжди при тобі, і ти показуєш її, коли просить поліція. Отримуєш лист із рішенням, з яким не погоджуєшся, наприклад штраф від громади? Тоді можна відповісти письмово (bezwaar maken). У листі сказано, як і до якої дати. Зроби це до цієї дати. Усі рівні перед законом. Поліція хоче тебе допитати? Тоді ти маєш право спершу поговорити з адвокатом. Перша порада адвоката безкоштовна, у justitiehuis. Дискримінація? Unia може допомогти.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.p': 'Я не погоджуюся з цим рішенням. Я подаю заперечення.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.s': 'Ти отримуєш листом штраф від громади. Тобі здається, що це неправильно. У листі є дата для відповіді. Що ти зробиш?', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.o1': 'Відповіси письмово, до дати в листі.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.o2': 'Подзвониш один раз і чекатимеш, поки передзвонять.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.o3': 'Чекатимеш: після цієї дати все мине саме.', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.police.w': 'Відповідай письмово, до дати в листі. Після неї часто вже запізно. У justitiehuis дають першу пораду безкоштовно.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.police.w': 'Відповідай письмово, до дати в листі. Після неї часто вже запізно. У justitiehuis дають першу пораду безкоштовно.', // nieuw, nalezen // nagelezen AI 15 dec
   // be.l.neighbours and be.l.join, the twins of l.neighbours and l.join (23 November 2026).
-  'be.l.neighbours': "Твій район", // nieuw, nalezen
-  'be.w.buurt': "район, околиця", // nieuw, nalezen
-  'be.w.buurthuis': "будинок громади (будинок для занять у твоєму районі)", // nieuw, nalezen
-  'be.w.straat': "вулиця", // nieuw, nalezen
-  'be.w.kennismaken': "знайомитися (зустріти когось уперше)", // nieuw, nalezen
-  'be.w.overlast': "незручності (шум або клопіт для інших)", // nieuw, nalezen
-  'be.w.buurvrouw': "сусідка (жінка)", // nieuw, nalezen
-  'be.s.neighbours.1': "Я недавно живу на цій вулиці.", // nieuw, nalezen
-  'be.s.neighbours.2': "У бібліотеці я практикую нідерландську.", // nieuw, nalezen
-  'be.s.neighbours.3': "Вибачте за незручності.", // nieuw, nalezen
-  'be.c.neighbours.q': "Привіт, я твоя нова сусідка.", // nieuw, nalezen
-  'be.c.neighbours.a': "Приємно познайомитися! Я Алі.", // nieuw, nalezen
-  'be.l.join': "Школа, спорт і волонтерство", // nieuw, nalezen
-  'be.w.vrijwilliger': "волонтер (хтось, хто допомагає без оплати)", // nieuw, nalezen
-  'be.w.vrijwilligerswerk': "волонтерська робота", // nieuw, nalezen
-  'be.w.sportclub': "спортивний клуб", // nieuw, nalezen
-  'be.w.ouderavond': "батьківські збори (у школі)", // nieuw, nalezen
-  'be.w.leraar': "учитель", // nieuw, nalezen
-  'be.w.basisschool': "початкова школа", // nieuw, nalezen
-  'be.s.join.1': "Мій син ходить до початкової школи.", // nieuw, nalezen
-  'be.s.join.2': "Я граю у футбол у спортивному клубі.", // nieuw, nalezen
-  'be.s.join.3': "У суботу я займаюся волонтерською роботою.", // nieuw, nalezen
-  'be.c.join.q': "Ти прийдеш на батьківські збори?", // nieuw, nalezen
-  'be.c.join.a': "Так. Я хочу поговорити з учителем.", // nieuw, nalezen
-  'be.c.neighbours': "Привітайся із сусідами", // nieuw, nalezen
-  'be.c.neighbours.b': "Недавно живеш на новій вулиці? Привітайся із сусідами й скажи, як тебе звати. Так пізніше легше розв’язувати проблеми. Працюєш уночі або живеш із багатьма людьми? Пізно ввечері й уночі дотримуйся тиші. Виставляй сміття в правильний день. У бібліотеці й у будинку громади часто можна практикувати нідерландську, іноді безкоштовно.", // nieuw, nalezen
-  'be.c.neighbours.p': "Привіт, я Алі. Я живу поруч.", // nieuw, nalezen
-  'be.c.neighbours.s': "Ти живеш із п’ятьма колегами. Сусід каже, що вночі часто гучно. Що ти робиш?", // nieuw, nalezen
-  'be.c.neighbours.o1': "Вибачся і домовся, що буде тихіше.", // nieuw, nalezen
-  'be.c.neighbours.o2': "Скажи, що ви всі працюєте і вам треба відпочивати.", // nieuw, nalezen
-  'be.c.neighbours.o3': "Нічого не кажи й зачини двері.", // nieuw, nalezen
-  'be.c.neighbours.w': "Добра розмова на початку зупиняє більші проблеми. Сусіди, які тебе знають, часто привітніші й охочіше допомагають.", // nieuw, nalezen
-  'be.c.join': "Долучайся: так швидше вивчиш нідерландську", // nieuw, nalezen
-  'be.c.join.b': "Поза роботою найшвидше вчиш нідерландську, коли щось робиш разом із людьми: спорт, клуб або волонтерство. Твоя дитина ходить до школи? Іди на батьківські збори, навіть якщо твоя нідерландська не ідеальна: учитель хоче з тобою познайомитися. Можна попросити говорити повільніше або скористатися застосунком-перекладачем. Волонтерство також добре виглядає в резюме.", // nieuw, nalezen
-  'be.c.join.p': "Можна говорити трохи повільніше?", // nieuw, nalezen
-  'be.c.join.s': "Тебе запросили на батьківські збори. Твоя нідерландська ще не дуже добра. Що ти робиш?", // nieuw, nalezen
-  'be.c.join.o1': "Іди й говори простою нідерландською або користуйся застосунком.", // nieuw, nalezen
-  'be.c.join.o2': "Не йди: учитель тебе не зрозуміє.", // nieuw, nalezen
-  'be.c.join.o3': "Надішли коротке повідомлення, що в тебе немає часу.", // nieuw, nalezen
-  'be.c.join.w': "Учитель хоче говорити про твою дитину, а не про твою нідерландську. Твій прихід показує, що тобі не байдуже.", // nieuw, nalezen
+  'be.l.neighbours': "Твій район", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurt': "район, околиця", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurthuis': "будинок громади (будинок для занять у твоєму районі)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.straat': "вулиця", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.kennismaken': "знайомитися (зустріти когось уперше)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.overlast': "незручності (шум або клопіт для інших)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurvrouw': "сусідка (жінка)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.1': "Я недавно живу на цій вулиці.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.2': "У бібліотеці я практикую нідерландську.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.3': "Вибачте за незручності.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.q': "Привіт, я твоя нова сусідка.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.a': "Приємно познайомитися! Я Алі.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.join': "Школа, спорт і волонтерство", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilliger': "волонтер (хтось, хто допомагає без оплати)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilligerswerk': "волонтерська робота", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.sportclub': "спортивний клуб", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.ouderavond': "батьківські збори (у школі)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leraar': "учитель", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.basisschool': "початкова школа", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.1': "Мій син ходить до початкової школи.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.2': "Я граю у футбол у спортивному клубі.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.3': "У суботу я займаюся волонтерською роботою.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.q': "Ти прийдеш на батьківські збори?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.a': "Так. Я хочу поговорити з учителем.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours': "Привітайся із сусідами", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.b': "Недавно живеш на новій вулиці? Привітайся із сусідами й скажи, як тебе звати. Так пізніше легше розв’язувати проблеми. Працюєш уночі або живеш із багатьма людьми? Пізно ввечері й уночі дотримуйся тиші. Виставляй сміття в правильний день. У бібліотеці й у будинку громади часто можна практикувати нідерландську, іноді безкоштовно.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.p': "Привіт, я Алі. Я живу поруч.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.s': "Ти живеш із п’ятьма колегами. Сусід каже, що вночі часто гучно. Що ти робиш?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o1': "Вибачся і домовся, що буде тихіше.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o2': "Скажи, що ви всі працюєте і вам треба відпочивати.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o3': "Нічого не кажи й зачини двері.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.w': "Добра розмова на початку зупиняє більші проблеми. Сусіди, які тебе знають, часто привітніші й охочіше допомагають.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join': "Долучайся: так швидше вивчиш нідерландську", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.b': "Поза роботою найшвидше вчиш нідерландську, коли щось робиш разом із людьми: спорт, клуб або волонтерство. Твоя дитина ходить до школи? Іди на батьківські збори, навіть якщо твоя нідерландська не ідеальна: учитель хоче з тобою познайомитися. Можна попросити говорити повільніше або скористатися застосунком-перекладачем. Волонтерство також добре виглядає в резюме.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.p': "Можна говорити трохи повільніше?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.s': "Тебе запросили на батьківські збори. Твоя нідерландська ще не дуже добра. Що ти робиш?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o1': "Іди й говори простою нідерландською або користуйся застосунком.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o2': "Не йди: учитель тебе не зрозуміє.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o3': "Надішли коротке повідомлення, що в тебе немає часу.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.w': "Учитель хоче говорити про твою дитину, а не про твою нідерландську. Твій прихід показує, що тобі не байдуже.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {
@@ -601,88 +601,88 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-  'be.u.society': 'Participarea la viața din Belgia', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.l.council': 'Primăria (gemeente) și votul', // nieuw, nalezen
-  'be.w.stemmen': 'a vota', // nieuw, nalezen
-  'be.w.gemeentehuis': 'clădirea primăriei', // nieuw, nalezen
-  'be.w.gemeenteraad': 'consiliul local (decide pentru orașul tău)', // nieuw, nalezen
-  'be.w.burgemeester': 'primarul', // nieuw, nalezen
-  'be.w.oproepingsbrief': 'scrisoarea de convocare la vot (spune unde și când votezi)', // nieuw, nalezen
-  'be.w.opkomstplicht': 'obligația de a merge la vot', // nieuw, nalezen
-  'be.s.council.1': 'Mă mut. Îi dau primăriei noua mea adresă.', // nieuw, nalezen
-  'be.s.council.2': 'Am voie să votez pentru consiliul local?', // nieuw, nalezen
-  'be.s.council.3': 'Scrisoarea mea de convocare a venit prin poștă.', // nieuw, nalezen
-  'be.c.council.q': 'Mergi duminică la vot?', // nieuw, nalezen
-  'be.c.council.a': 'Da. Am scrisoarea de convocare și cartea de identitate.', // nieuw, nalezen
-  'be.l.police': 'Poliția, contestația și drepturile tale', // nieuw, nalezen
-  'be.w.wijkagent': 'polițistul de cartier', // nieuw, nalezen
-  'be.w.identiteitskaart': 'cartea de identitate (eID)', // nieuw, nalezen
-  'be.w.boete': 'amenda (bani pe care trebuie să-i plătești ca pedeapsă)', // nieuw, nalezen
-  'be.w.bezwaar': 'contestația (spui în scris că nu ești de acord)', // nieuw, nalezen
-  'be.w.advocaat': 'avocatul', // nieuw, nalezen
-  'be.w.recht': 'dreptul (ce îți permite legea să faci sau să primești)', // nieuw, nalezen
-  'be.s.police.1': 'Am mereu cartea de identitate la mine.', // nieuw, nalezen
-  'be.s.police.2': 'Vreau să fac o contestație.', // nieuw, nalezen
-  'be.s.police.3': 'Vreau să vorbesc mai întâi cu un avocat.', // nieuw, nalezen
-  'be.c.police.q': 'Pot să vă văd cartea de identitate?', // nieuw, nalezen
-  'be.c.police.a': 'Da, poftiți. Ce s-a întâmplat?', // nieuw, nalezen
-  'be.c.council': 'Primăria ta și cine are voie să voteze', // nieuw, nalezen
+  'be.u.society': 'Participarea la viața din Belgia', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.council': 'Primăria (gemeente) și votul', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.stemmen': 'a vota', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeentehuis': 'clădirea primăriei', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeenteraad': 'consiliul local (decide pentru orașul tău)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.burgemeester': 'primarul', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepingsbrief': 'scrisoarea de convocare la vot (spune unde și când votezi)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opkomstplicht': 'obligația de a merge la vot', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.1': 'Mă mut. Îi dau primăriei noua mea adresă.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.2': 'Am voie să votez pentru consiliul local?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.3': 'Scrisoarea mea de convocare a venit prin poștă.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.q': 'Mergi duminică la vot?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.a': 'Da. Am scrisoarea de convocare și cartea de identitate.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.police': 'Poliția, contestația și drepturile tale', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wijkagent': 'polițistul de cartier', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.identiteitskaart': 'cartea de identitate (eID)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.boete': 'amenda (bani pe care trebuie să-i plătești ca pedeapsă)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bezwaar': 'contestația (spui în scris că nu ești de acord)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.advocaat': 'avocatul', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.recht': 'dreptul (ce îți permite legea să faci sau să primești)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.1': 'Am mereu cartea de identitate la mine.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.2': 'Vreau să fac o contestație.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.3': 'Vreau să vorbesc mai întâi cu un avocat.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.q': 'Pot să vă văd cartea de identitate?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.a': 'Da, poftiți. Ce s-a întâmplat?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council': 'Primăria ta (gemeente) și cine are voie să voteze', // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.council.b': 'Primăria (gemeente) îți ține adresa și îți dă cartea de identitate. Te muți? Anunță primăria noii locuințe în 8 zile lucrătoare. Apoi polițistul de cartier (wijkagent) vine să verifice că locuiești acolo. La fiecare 6 ani sunt alegeri pentru consiliul local (gemeenteraad). Pot vota oamenii din altă țară UE, iar cei din afara UE după 5 ani de ședere legală. Mai întâi te înscrii ca alegător la primărie. În Flandra votul pentru consiliul local nu este obligatoriu. La alegerile federale, flamande și europene, belgienii trebuie să meargă la vot (opkomstplicht). Primești o scrisoare (oproepingsbrief): ia-o cu tine, împreună cu cartea de identitate. Nu știi sigur? Întreabă la primărie.', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.council.p': 'Am voie să votez pentru consiliul local? Trebuie să mă înscriu mai întâi?', // nieuw, nalezen
-  'be.c.council.s': 'Vii din Maroc și locuiești legal în Gent de șase ani. Nu ai cetățenie belgiană. În curând sunt alegeri pentru consiliul local. Ce este adevărat?', // nieuw, nalezen
-  'be.c.council.o1': 'Ai voie să votezi, după ce te înscrii la primărie.', // nieuw, nalezen
-  'be.c.council.o2': 'Ai voie să votezi și pentru parlamentul federal.', // nieuw, nalezen
-  'be.c.council.o3': 'Fără pașaport belgian nu ai voie deloc să votezi.', // nieuw, nalezen
-  'be.c.council.w': 'După 5 ani de ședere legală ai voie să votezi pentru consiliul local. Mai întâi trebuie să te înscrii ca alegător. Pentru parlamentul federal ai nevoie de cetățenie belgiană.', // nieuw, nalezen
-  'be.c.police': 'Cartea de identitate și drepturile tale', // nieuw, nalezen
-  'be.c.police.b': 'De la 15 ani trebuie să ai mereu la tine cartea de identitate (sau cartea de rezidență) și s-o arăți când îți cere poliția. Primești o scrisoare cu o decizie cu care nu ești de acord, de exemplu o amendă de la primărie? Atunci poți răspunde în scris (bezwaar maken). Scrisoarea spune cum și până când. Fă-o înainte de acea dată. Toți sunt egali în fața legii. Poliția vrea să te interogheze? Atunci ai dreptul să vorbești mai întâi cu un avocat. Primul sfat de la un avocat este gratuit, la justitiehuis. Discriminare? Unia te poate ajuta.', // nieuw, nalezen
-  'be.c.police.p': 'Nu sunt de acord cu această decizie. Fac o contestație.', // nieuw, nalezen
-  'be.c.police.s': 'Primești prin scrisoare o amendă de la primărie. Crezi că nu e corectă. Scrisoarea dă o dată pentru răspuns. Ce faci?', // nieuw, nalezen
-  'be.c.police.o1': 'Răspunzi în scris, înainte de data din scrisoare.', // nieuw, nalezen
-  'be.c.police.o2': 'Suni o dată și aștepți să te sune ei înapoi.', // nieuw, nalezen
-  'be.c.police.o3': 'Aștepți: după acea dată, se termină de la sine.', // nieuw, nalezen
-  'be.c.police.w': 'Răspunzi în scris, înainte de data din scrisoare. După acea dată e adesea prea târziu. La justitiehuis primul sfat este gratuit.', // nieuw, nalezen
+  'be.c.council.p': 'Am voie să votez pentru consiliul local? Trebuie să mă înscriu mai întâi?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.s': 'Vii din Maroc și locuiești legal în Gent de șase ani. Nu ai cetățenie belgiană. În curând sunt alegeri pentru consiliul local. Ce este adevărat?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o1': 'Ai voie să votezi, după ce te înscrii la primărie.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o2': 'Ai voie să votezi și pentru parlamentul federal.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o3': 'Fără pașaport belgian nu ai voie deloc să votezi.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.w': 'După 5 ani de ședere legală ai voie să votezi pentru consiliul local (gemeenteraad). Mai întâi trebuie să te înscrii ca alegător. Pentru parlamentul federal ai nevoie de cetățenie belgiană.', // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.police': 'Cartea de identitate și drepturile tale', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.b': 'De la 15 ani trebuie să ai mereu la tine cartea de identitate (sau cartea de rezidență) și s-o arăți când îți cere poliția. Primești o scrisoare cu o decizie cu care nu ești de acord, de exemplu o amendă de la primărie (gemeente)? Atunci poți răspunde în scris (bezwaar maken). Scrisoarea spune cum și până când. Fă-o înainte de acea dată. Toți sunt egali în fața legii. Poliția vrea să te interogheze? Atunci ai dreptul să vorbești mai întâi cu un avocat. Primul sfat de la un avocat este gratuit, la justitiehuis. Discriminare? Unia te poate ajuta.', // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.police.p': 'Nu sunt de acord cu această decizie. Fac o contestație.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.s': 'Primești prin scrisoare o amendă de la primărie. Crezi că nu e corectă. Scrisoarea dă o dată pentru răspuns. Ce faci?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o1': 'Răspunzi în scris, înainte de data din scrisoare.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o2': 'Suni o dată și aștepți să te sune ei înapoi.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o3': 'Aștepți: după acea dată, se termină de la sine.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.w': 'Răspunzi în scris, înainte de data din scrisoare. După acea dată e adesea prea târziu. La justitiehuis primul sfat este gratuit.', // nieuw, nalezen // nagelezen AI 15 dec
   // be.l.neighbours and be.l.join, the twins of l.neighbours and l.join (23 November 2026).
-  'be.l.neighbours': "Cartierul tău", // nieuw, nalezen
-  'be.w.buurt': "cartierul", // nieuw, nalezen
-  'be.w.buurthuis': "centrul comunitar (o casă pentru activități în cartierul tău)", // nieuw, nalezen
-  'be.w.straat': "strada", // nieuw, nalezen
-  'be.w.kennismaken': "a face cunoștință (a întâlni pe cineva pentru prima dată)", // nieuw, nalezen
-  'be.w.overlast': "deranjul (zgomot sau probleme pentru alții)", // nieuw, nalezen
-  'be.w.buurvrouw': "vecina (o femeie)", // nieuw, nalezen
-  'be.s.neighbours.1': "Locuiesc de puțin timp pe strada asta.", // nieuw, nalezen
-  'be.s.neighbours.2': "La bibliotecă exersez olandeza.", // nieuw, nalezen
-  'be.s.neighbours.3': "Scuze pentru deranj.", // nieuw, nalezen
-  'be.c.neighbours.q': "Bună, sunt noua ta vecină.", // nieuw, nalezen
-  'be.c.neighbours.a': "Mă bucur să te cunosc! Eu sunt Ali.", // nieuw, nalezen
-  'be.l.join': "Școala, sportul și voluntariatul", // nieuw, nalezen
-  'be.w.vrijwilliger': "voluntarul (cineva care ajută fără plată)", // nieuw, nalezen
-  'be.w.vrijwilligerswerk': "voluntariatul", // nieuw, nalezen
-  'be.w.sportclub': "clubul sportiv", // nieuw, nalezen
-  'be.w.ouderavond': "ședința cu părinții (la școală)", // nieuw, nalezen
-  'be.w.leraar': "profesorul", // nieuw, nalezen
-  'be.w.basisschool': "școala primară", // nieuw, nalezen
-  'be.s.join.1': "Fiul meu merge la școala primară.", // nieuw, nalezen
-  'be.s.join.2': "Joc fotbal la un club sportiv.", // nieuw, nalezen
-  'be.s.join.3': "Sâmbăta fac voluntariat.", // nieuw, nalezen
-  'be.c.join.q': "Vii la ședința cu părinții?", // nieuw, nalezen
-  'be.c.join.a': "Da. Aș vrea să vorbesc cu profesorul.", // nieuw, nalezen
-  'be.c.neighbours': "Salută-ți vecinii", // nieuw, nalezen
-  'be.c.neighbours.b': "Te-ai mutat de curând pe o stradă? Salută-ți vecinii și spune-le cum te cheamă. Așa problemele se rezolvă mai ușor mai târziu. Lucrezi noaptea sau locuiești cu mulți oameni? Fă liniște seara târziu și noaptea. Scoate gunoiul în ziua potrivită. La bibliotecă și la centrul comunitar poți exersa des olandeza, uneori gratuit.", // nieuw, nalezen
-  'be.c.neighbours.p': "Bună, eu sunt Ali. Locuiesc alături.", // nieuw, nalezen
-  'be.c.neighbours.s': "Locuiești cu cinci colegi. Un vecin spune că noaptea e des gălăgie. Ce faci?", // nieuw, nalezen
-  'be.c.neighbours.o1': "Îți ceri scuze și promiți să faceți liniște.", // nieuw, nalezen
-  'be.c.neighbours.o2': "Spui că toți lucrați și aveți nevoie să vă relaxați.", // nieuw, nalezen
-  'be.c.neighbours.o3': "Nu spui nimic și închizi ușa.", // nieuw, nalezen
-  'be.c.neighbours.w': "O discuție bună, din timp, oprește probleme mai mari. Vecinii care te cunosc sunt adesea mai prietenoși și mai săritori.", // nieuw, nalezen
-  'be.c.join': "Implică-te: înveți olandeza mai repede", // nieuw, nalezen
-  'be.c.join.b': "În afara muncii, înveți olandeza cel mai repede făcând lucruri cu alți oameni: sport, un club sau voluntariat. Copilul tău merge la școală? Mergi la ședința cu părinții, chiar dacă olandeza ta nu e perfectă: profesorul vrea să te cunoască. Poți cere să se vorbească rar în olandeză sau poți folosi o aplicație de traducere. Voluntariatul arată bine și în CV-ul tău.", // nieuw, nalezen
-  'be.c.join.p': "Ați putea vorbi puțin mai rar?", // nieuw, nalezen
-  'be.c.join.s': "Primești o invitație la ședința cu părinții. Olandeza ta nu e încă bună. Ce faci?", // nieuw, nalezen
-  'be.c.join.o1': "Te duci și folosești olandeză simplă sau o aplicație.", // nieuw, nalezen
-  'be.c.join.o2': "Nu te duci: profesorul nu te va înțelege.", // nieuw, nalezen
-  'be.c.join.o3': "Trimiți un mesaj scurt că nu ai timp.", // nieuw, nalezen
-  'be.c.join.w': "Profesorul vrea să vorbească despre copilul tău, nu despre olandeza ta. Dacă vii, arăți că îți pasă.", // nieuw, nalezen
+  'be.l.neighbours': "Cartierul tău", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurt': "cartierul", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurthuis': "centrul comunitar (o casă pentru activități în cartierul tău)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.straat': "strada", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.kennismaken': "a face cunoștință (a întâlni pe cineva pentru prima dată)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.overlast': "deranjul (zgomot sau probleme pentru alții)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurvrouw': "vecina (o femeie)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.1': "Locuiesc de puțin timp pe strada asta.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.2': "La bibliotecă exersez olandeza.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.3': "Scuze pentru deranj.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.q': "Bună, sunt noua ta vecină.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.a': "Mă bucur să te cunosc! Eu sunt Ali.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.join': "Școala, sportul și voluntariatul", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilliger': "voluntarul (cineva care ajută fără plată)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilligerswerk': "voluntariatul", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.sportclub': "clubul sportiv", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.ouderavond': "ședința cu părinții (la școală)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leraar': "profesorul", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.basisschool': "școala primară", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.1': "Fiul meu merge la școala primară.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.2': "Joc fotbal la un club sportiv.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.3': "Sâmbăta fac voluntariat.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.q': "Vii la ședința cu părinții?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.a': "Da. Aș vrea să vorbesc cu profesorul.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours': "Salută-ți vecinii", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.b': "Te-ai mutat de curând pe o stradă? Salută-ți vecinii și spune-le cum te cheamă. Așa problemele se rezolvă mai ușor mai târziu. Lucrezi noaptea sau locuiești cu mulți oameni? Fă liniște seara târziu și noaptea. Scoate gunoiul în ziua potrivită. La bibliotecă și la centrul comunitar poți exersa des olandeza, uneori gratuit.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.p': "Bună, eu sunt Ali. Locuiesc alături.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.s': "Locuiești cu cinci colegi. Un vecin spune că noaptea e des gălăgie. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o1': "Îți ceri scuze și promiți să faceți liniște.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o2': "Spui că toți lucrați și aveți nevoie să vă relaxați.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o3': "Nu spui nimic și închizi ușa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.w': "O discuție bună, din timp, oprește probleme mai mari. Vecinii care te cunosc sunt adesea mai prietenoși și mai săritori.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join': "Implică-te: înveți olandeza mai repede", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.b': "În afara muncii, înveți olandeza cel mai repede făcând lucruri cu alți oameni: sport, un club sau voluntariat. Copilul tău merge la școală? Mergi la ședința cu părinții, chiar dacă olandeza ta nu e perfectă: profesorul vrea să te cunoască. Poți cere să se vorbească rar în olandeză sau poți folosi o aplicație de traducere. Voluntariatul arată bine și în CV-ul tău.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.p': "Ați putea vorbi puțin mai rar?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.s': "Primești o invitație la ședința cu părinții. Olandeza ta nu e încă bună. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o1': "Te duci și folosești olandeză simplă sau o aplicație.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o2': "Nu te duci: profesorul nu te va înțelege.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o3': "Trimiți un mesaj scurt că nu ai timp.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.w': "Profesorul vrea să vorbească despre copilul tău, nu despre olandeza ta. Dacă vii, arăți că îți pasă.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const bg: Gloss = {
@@ -941,88 +941,88 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-  'be.u.society': 'Participer à la vie en Belgique', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.l.council': 'La commune (gemeente) et le vote', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.w.stemmen': 'voter', // nieuw, nalezen
-  'be.w.gemeentehuis': 'la maison communale', // nieuw, nalezen
-  'be.w.gemeenteraad': 'le conseil communal (il décide pour ta ville)', // nieuw, nalezen
-  'be.w.burgemeester': 'le bourgmestre', // nieuw, nalezen
-  'be.w.oproepingsbrief': 'la convocation électorale (elle dit où et quand tu votes)', // nieuw, nalezen
-  'be.w.opkomstplicht': 'l’obligation d’aller voter', // nieuw, nalezen
-  'be.s.council.1': 'Je déménage. Je donne ma nouvelle adresse à la commune.', // nieuw, nalezen
-  'be.s.council.2': 'Est-ce que je peux voter pour le conseil communal ?', // nieuw, nalezen
-  'be.s.council.3': 'Ma convocation est arrivée par la poste.', // nieuw, nalezen
-  'be.c.council.q': 'Tu vas voter dimanche ?', // nieuw, nalezen
-  'be.c.council.a': 'Oui. J’ai ma convocation et ma carte d’identité.', // nieuw, nalezen
-  'be.l.police': 'La police, contester et tes droits', // nieuw, nalezen
-  'be.w.wijkagent': 'l’agent de quartier', // nieuw, nalezen
-  'be.w.identiteitskaart': 'la carte d’identité (eID)', // nieuw, nalezen
-  'be.w.boete': 'l’amende (de l’argent à payer comme punition)', // nieuw, nalezen
-  'be.w.bezwaar': 'la contestation (tu dis par écrit que tu n’es pas d’accord)', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.w.advocaat': 'l’avocat', // nieuw, nalezen
-  'be.w.recht': 'le droit (ce que la loi te permet de faire ou de recevoir)', // nieuw, nalezen
-  'be.s.police.1': 'J’ai toujours ma carte d’identité sur moi.', // nieuw, nalezen
-  'be.s.police.2': 'Je veux contester la décision.', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.s.police.3': 'Je veux d’abord parler à un avocat.', // nieuw, nalezen
-  'be.c.police.q': 'Je peux voir votre carte d’identité ?', // nieuw, nalezen
-  'be.c.police.a': 'Oui, la voici. Qu’est-ce qui se passe ?', // nieuw, nalezen
-  'be.c.council': 'Ta commune, et qui peut voter', // nieuw, nalezen
-  'be.c.council.b': 'La commune (gemeente) garde ton adresse et te donne ta carte d’identité. Tu déménages ? Préviens la commune de ton nouveau logement dans les 8 jours ouvrables. Ensuite, l’agent de quartier (wijkagent) vient vérifier que tu habites là. Tous les 6 ans, il y a des élections pour le conseil communal (gemeenteraad). Les personnes d’un autre pays de l’UE peuvent y voter, et celles de hors UE après 5 ans de séjour légal. D’abord, tu t’inscris comme électeur à la commune. En Flandre, voter pour le conseil communal n’est pas obligatoire. Pour les élections fédérales, flamandes et européennes, les Belges doivent aller voter (opkomstplicht). Tu reçois une lettre (oproepingsbrief) : apporte-la avec ta carte d’identité. Pas sûr ? Demande à la commune.', // nieuw, nalezen
-  'be.c.council.p': 'Est-ce que je peux voter pour le conseil communal ? Je dois d’abord m’inscrire ?', // nieuw, nalezen
-  'be.c.council.s': 'Tu viens du Maroc et tu habites légalement à Gand (Gent) depuis six ans. Tu n’as pas la nationalité belge. Il y a bientôt des élections communales. Qu’est-ce qui est vrai ?', // nieuw, nalezen
-  'be.c.council.o1': 'Tu peux voter, après ton inscription à la commune.', // nieuw, nalezen
-  'be.c.council.o2': 'Tu peux aussi voter pour le parlement fédéral.', // nieuw, nalezen
-  'be.c.council.o3': 'Sans passeport belge, tu ne peux pas voter du tout.', // nieuw, nalezen
-  'be.c.council.w': 'Après 5 ans de séjour légal, tu peux voter pour le conseil communal. Tu dois d’abord t’inscrire comme électeur. Pour le parlement fédéral, il faut la nationalité belge.', // nieuw, nalezen
-  'be.c.police': 'Ta carte d’identité et tes droits', // nieuw, nalezen
-  'be.c.police.b': 'Dès 15 ans, tu dois toujours avoir sur toi ta carte d’identité (ou ta carte de séjour) et la montrer quand la police la demande. Tu reçois une lettre avec une décision avec laquelle tu n’es pas d’accord, par exemple une amende de la commune ? Alors tu peux répondre par écrit (bezwaar maken). La lettre dit comment et jusqu’à quand. Fais-le avant cette date. Tout le monde est égal devant la loi. La police veut t’interroger ? Alors tu peux d’abord parler à un avocat. Un premier conseil d’un avocat est gratuit, au justitiehuis (maison de justice). Discrimination ? Unia peut aider.', // nieuw, nalezen
-  'be.c.police.p': 'Je ne suis pas d’accord avec cette décision. Je fais une réclamation.', // nieuw, nalezen
-  'be.c.police.s': 'Tu reçois par lettre une amende de la commune. Tu penses qu’elle n’est pas juste. La lettre donne une date pour répondre. Que fais-tu ?', // nieuw, nalezen
+  'be.u.society': 'Participer à la vie en Belgique', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.council': 'La commune (gemeente) et le vote', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.stemmen': 'voter', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeentehuis': 'la maison communale', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeenteraad': 'le conseil communal (il décide pour ta ville)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.burgemeester': 'le bourgmestre', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepingsbrief': 'la convocation électorale (elle dit où et quand tu votes)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opkomstplicht': 'l’obligation d’aller voter', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.1': 'Je déménage. Je donne ma nouvelle adresse à la commune.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.2': 'Est-ce que je peux voter pour le conseil communal ?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.3': 'Ma convocation est arrivée par la poste.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.q': 'Tu vas voter dimanche ?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.a': 'Oui. J’ai ma convocation et ma carte d’identité.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.police': 'La police, contester et tes droits', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wijkagent': 'l’agent de quartier', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.identiteitskaart': 'la carte d’identité (eID)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.boete': 'l’amende (de l’argent à payer comme punition)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bezwaar': 'la contestation (tu dis par écrit que tu n’es pas d’accord)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.advocaat': 'l’avocat', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.recht': 'le droit (ce que la loi te permet de faire ou de recevoir)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.1': 'J’ai toujours ma carte d’identité sur moi.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.2': 'Je veux contester la décision.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.3': 'Je veux d’abord parler à un avocat.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.q': 'Je peux voir votre carte d’identité ?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.a': 'Oui, la voici. Qu’est-ce qui se passe ?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council': 'Ta commune, et qui peut voter', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.b': 'La commune (gemeente) garde ton adresse et te donne ta carte d’identité. Tu déménages ? Préviens la commune de ton nouveau logement dans les 8 jours ouvrables. Ensuite, l’agent de quartier (wijkagent) vient vérifier que tu habites là. Tous les 6 ans, il y a des élections pour le conseil communal (gemeenteraad). Les personnes d’un autre pays de l’UE peuvent y voter, et celles de hors UE après 5 ans de séjour légal. D’abord, tu t’inscris comme électeur à la commune. En Flandre, voter pour le conseil communal n’est pas obligatoire. Pour les élections fédérales, flamandes et européennes, les Belges doivent aller voter (opkomstplicht). Tu reçois une lettre (oproepingsbrief) : apporte-la avec ta carte d’identité. Tu as un doute ? Demande à la commune.', // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.council.p': 'Est-ce que je peux voter pour le conseil communal ? Je dois d’abord m’inscrire ?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.s': 'Tu viens du Maroc et tu habites légalement à Gand (Gent) depuis six ans. Tu n’as pas la nationalité belge. Il y a bientôt des élections communales. Qu’est-ce qui est vrai ?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o1': 'Tu peux voter, après ton inscription à la commune.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o2': 'Tu peux aussi voter pour le parlement fédéral.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o3': 'Sans passeport belge, tu ne peux pas voter du tout.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.w': 'Après 5 ans de séjour légal, tu peux voter pour le conseil communal. Tu dois d’abord t’inscrire comme électeur. Pour le parlement fédéral, il faut la nationalité belge.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police': 'Ta carte d’identité et tes droits', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.b': 'Dès 15 ans, tu dois toujours avoir sur toi ta carte d’identité (ou ta carte de séjour) et la montrer quand la police la demande. Tu reçois une lettre avec une décision avec laquelle tu n’es pas d’accord, par exemple une amende de la commune ? Alors tu peux répondre par écrit (bezwaar maken). La lettre dit comment et jusqu’à quand. Fais-le avant cette date. Tout le monde est égal devant la loi. La police veut t’interroger ? Alors tu peux d’abord parler à un avocat. Un premier conseil d’un avocat est gratuit, au justitiehuis (maison de justice). Discrimination ? Unia peut aider.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.p': 'Je ne suis pas d’accord avec cette décision. Je la conteste.', // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.police.s': 'Tu reçois par lettre une amende de la commune. Tu penses qu’elle n’est pas juste. La lettre donne une date pour répondre. Que fais-tu ?', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.police.o1': 'Réponds par écrit, avant la date indiquée dans la lettre.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.o2': 'Appelle une fois, et attends qu’ils te rappellent.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.o3': 'Attends : après cette date, ça s’arrête tout seul.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.w': 'On répond par écrit, avant la date indiquée dans la lettre. Après cette date, il est souvent trop tard. Le justitiehuis donne un premier conseil gratuit.', // nieuw, nalezen // nagelezen AI ronde 3
   // be.l.neighbours and be.l.join, the twins of l.neighbours and l.join (23 November 2026).
-  'be.l.neighbours': "Ton quartier", // nieuw, nalezen
-  'be.w.buurt': "le quartier", // nieuw, nalezen
-  'be.w.buurthuis': "la maison de quartier (une maison pour des activités dans ton quartier)", // nieuw, nalezen
-  'be.w.straat': "la rue", // nieuw, nalezen
-  'be.w.kennismaken': "faire connaissance (rencontrer quelqu’un pour la première fois)", // nieuw, nalezen
-  'be.w.overlast': "la nuisance (du bruit ou des problèmes pour les autres)", // nieuw, nalezen
-  'be.w.buurvrouw': "la voisine", // nieuw, nalezen
-  'be.s.neighbours.1': "J’habite dans cette rue depuis peu.", // nieuw, nalezen
-  'be.s.neighbours.2': "À la bibliothèque, je pratique le néerlandais.", // nieuw, nalezen
-  'be.s.neighbours.3': "Pardon pour le dérangement.", // nieuw, nalezen
-  'be.c.neighbours.q': "Bonjour, je suis ta nouvelle voisine.", // nieuw, nalezen
-  'be.c.neighbours.a': "C’est un plaisir de faire ta connaissance ! Je suis Ali.", // nieuw, nalezen
-  'be.l.join': "L’école, le sport et le bénévolat", // nieuw, nalezen
-  'be.w.vrijwilliger': "le bénévole (quelqu’un qui aide sans être payé)", // nieuw, nalezen
-  'be.w.vrijwilligerswerk': "le bénévolat", // nieuw, nalezen
-  'be.w.sportclub': "le club de sport", // nieuw, nalezen
-  'be.w.ouderavond': "la réunion de parents (à l’école)", // nieuw, nalezen
-  'be.w.leraar': "l’enseignant", // nieuw, nalezen
-  'be.w.basisschool': "l’école primaire", // nieuw, nalezen
-  'be.s.join.1': "Mon fils va à l’école primaire.", // nieuw, nalezen
-  'be.s.join.2': "Je joue au foot dans un club de sport.", // nieuw, nalezen
-  'be.s.join.3': "Le samedi, je fais du bénévolat.", // nieuw, nalezen
-  'be.c.join.q': "Tu viens à la réunion de parents ?", // nieuw, nalezen
-  'be.c.join.a': "Oui. J’aimerais parler avec l’enseignant.", // nieuw, nalezen
-  'be.c.neighbours': "Dis bonjour à tes voisins", // nieuw, nalezen
-  'be.c.neighbours.b': "Tu viens d’arriver dans une rue ? Dis bonjour à tes voisins et dis-leur ton nom. Comme ça, les problèmes sont plus faciles à régler plus tard. Tu travailles la nuit, ou tu vis avec beaucoup de gens ? Fais peu de bruit tard le soir et la nuit. Sors tes poubelles le bon jour. À la bibliothèque et à la maison de quartier, tu peux souvent pratiquer le néerlandais, parfois gratuitement.", // nieuw, nalezen
-  'be.c.neighbours.p': "Bonjour, je suis Ali. J’habite à côté.", // nieuw, nalezen
-  'be.c.neighbours.s': "Tu vis avec cinq collègues. Un voisin dit qu’il y a souvent du bruit la nuit. Que fais-tu ?", // nieuw, nalezen
-  'be.c.neighbours.o1': "Tu t’excuses, et tu promets de faire moins de bruit.", // nieuw, nalezen
-  'be.c.neighbours.o2': "Tu dis que vous travaillez tous et que vous avez besoin de vous détendre.", // nieuw, nalezen
-  'be.c.neighbours.o3': "Tu ne dis rien, et tu fermes la porte.", // nieuw, nalezen
-  'be.c.neighbours.w': "Une bonne discussion tôt évite des problèmes plus grands. Les voisins qui te connaissent sont souvent plus gentils et plus serviables.", // nieuw, nalezen
-  'be.c.join': "Participe : tu apprends le néerlandais plus vite", // nieuw, nalezen
-  'be.c.join.b': "En dehors du travail, tu apprends le néerlandais le plus vite en faisant des choses avec des gens : du sport, un club, ou du bénévolat. Ton enfant va à l’école ? Va à la réunion de parents, même si ton néerlandais n’est pas parfait : l’enseignant veut te rencontrer. Tu peux demander qu’on parle lentement, ou utiliser une appli de traduction. Le bénévolat fait aussi bien sur ton CV.", // nieuw, nalezen
-  'be.c.join.p': "Vous pouvez parler un peu plus lentement ?", // nieuw, nalezen
-  'be.c.join.s': "On t’invite à la réunion de parents. Ton néerlandais n’est pas encore bon. Que fais-tu ?", // nieuw, nalezen
-  'be.c.join.o1': "Tu y vas, et tu utilises un néerlandais simple ou une appli.", // nieuw, nalezen
-  'be.c.join.o2': "Tu n’y vas pas : l’enseignant ne va pas te comprendre.", // nieuw, nalezen
-  'be.c.join.o3': { m: "Tu envoies un petit message pour dire que tu es occupé.", f: "Tu envoies un petit message pour dire que tu es occupée.", x: "Tu envoies un petit message pour dire que tu n’as pas le temps." }, // nieuw, nalezen
-  'be.c.join.w': "L’enseignant veut parler de ton enfant, pas de ton néerlandais. Venir montre que ton enfant compte pour toi.", // nieuw, nalezen
+  'be.l.neighbours': "Ton quartier", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurt': "le quartier", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurthuis': "la maison de quartier (une maison pour des activités dans ton quartier)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.straat': "la rue", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.kennismaken': "faire connaissance (rencontrer quelqu’un pour la première fois)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.overlast': "la nuisance (du bruit ou des problèmes pour les autres)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurvrouw': "la voisine", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.1': "J’habite dans cette rue depuis peu.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.2': "À la bibliothèque, je pratique le néerlandais.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.3': "Pardon pour le dérangement.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.q': "Bonjour, je suis ta nouvelle voisine.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.a': "C’est un plaisir de faire ta connaissance ! Je suis Ali.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.join': "L’école, le sport et le bénévolat", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilliger': "le bénévole (quelqu’un qui aide sans être payé)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilligerswerk': "le bénévolat", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.sportclub': "le club de sport", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.ouderavond': "la réunion de parents (à l’école)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leraar': "l’enseignant", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.basisschool': "l’école primaire", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.1': "Mon fils va à l’école primaire.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.2': "Je joue au foot dans un club de sport.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.3': "Le samedi, je fais du bénévolat.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.q': "Tu viens à la réunion de parents ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.a': "Oui. J’aimerais parler avec l’enseignant.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours': "Dis bonjour à tes voisins", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.b': "Tu viens d’arriver dans une rue ? Dis bonjour à tes voisins et dis-leur ton nom. Comme ça, les problèmes sont plus faciles à régler plus tard. Tu travailles la nuit, ou tu vis avec beaucoup de gens ? Fais peu de bruit tard le soir et la nuit. Sors tes poubelles le bon jour. À la bibliothèque et à la maison de quartier, tu peux souvent pratiquer le néerlandais, parfois gratuitement.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.p': "Bonjour, je suis Ali. J’habite à côté.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.s': "Tu vis avec cinq collègues. Un voisin dit qu’il y a souvent du bruit la nuit. Que fais-tu ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o1': "Tu t’excuses, et tu promets de faire moins de bruit.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o2': "Tu dis que vous travaillez tous et que vous avez besoin de vous détendre.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o3': "Tu ne dis rien, et tu fermes la porte.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.w': "Une bonne discussion tôt évite des problèmes plus grands. Les voisins qui te connaissent sont souvent plus gentils et plus serviables.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join': "Participe : tu apprends le néerlandais plus vite", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.b': "En dehors du travail, tu apprends le néerlandais le plus vite en faisant des choses avec des gens : du sport, un club, ou du bénévolat. Ton enfant va à l’école ? Va à la réunion de parents, même si ton néerlandais n’est pas parfait : l’enseignant veut te rencontrer. Tu peux demander qu’on parle lentement, ou utiliser une appli de traduction. Le bénévolat fait aussi bien sur ton CV.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.p': "Vous pouvez parler un peu plus lentement ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.s': "On t’invite à la réunion de parents. Ton néerlandais n’est pas encore bon. Que fais-tu ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o1': "Tu y vas, et tu utilises un néerlandais simple ou une appli.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o2': "Tu n’y vas pas : l’enseignant ne va pas te comprendre.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o3': { m: "Tu envoies un petit message pour dire que tu es occupé.", f: "Tu envoies un petit message pour dire que tu es occupée.", x: "Tu envoies un petit message pour dire que tu n’as pas le temps." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.w': "L’enseignant veut parler de ton enfant, pas de ton néerlandais. Venir montre que ton enfant compte pour toi.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {

@@ -1,0 +1,242 @@
+{
+ "lang": "fr",
+ "chunk": 3,
+ "read": 526,
+ "changes": [
+  {
+   "id": "c.police.b",
+   "vorm": "m",
+   "soort": "B",
+   "was": "À partir de 14 ans, tu dois montrer ta pièce d’identité quand la police la demande. Alors garde-la toujours sur toi. Tu as reçu une lettre de la commune ou de l’UWV, par exemple ? Tu n’acceptes pas la décision dans cette lettre ? Alors tu peux faire une réclamation par écrit (bezwaar maken). Fais-le avant la date indiquée dans la lettre. La police et le juge doivent traiter tout le monde de la même façon. Tu es arrêté ? Tu peux demander un avocat. Le Juridisch Loket donne des conseils gratuits.",
+   "beter": "À partir de 14 ans, tu dois montrer ta pièce d’identité quand la police la demande. Alors garde-la toujours sur toi. Tu as reçu une lettre de la commune ou de l’UWV, par exemple ? Tu n’acceptes pas la décision dans cette lettre ? Alors tu peux la contester par écrit (bezwaar maken). Fais-le avant la date indiquée dans la lettre. La police et le juge doivent traiter tout le monde de la même façon. Tu es arrêté ? Tu peux demander un avocat. Le Juridisch Loket donne des conseils gratuits.",
+   "reden": "Bezwaar maken stond nog als 'faire une réclamation' (= klacht); vaste keuze is 'contester (la décision)'."
+  },
+  {
+   "id": "c.police.b",
+   "vorm": "f",
+   "soort": "B",
+   "was": "À partir de 14 ans, tu dois montrer ta pièce d’identité quand la police la demande. Alors garde-la toujours sur toi. Tu as reçu une lettre de la commune ou de l’UWV, par exemple ? Tu n’acceptes pas la décision dans cette lettre ? Alors tu peux faire une réclamation par écrit (bezwaar maken). Fais-le avant la date indiquée dans la lettre. La police et le juge doivent traiter tout le monde de la même façon. Tu es arrêtée ? Tu peux demander un avocat. Le Juridisch Loket donne des conseils gratuits.",
+   "beter": "À partir de 14 ans, tu dois montrer ta pièce d’identité quand la police la demande. Alors garde-la toujours sur toi. Tu as reçu une lettre de la commune ou de l’UWV, par exemple ? Tu n’acceptes pas la décision dans cette lettre ? Alors tu peux la contester par écrit (bezwaar maken). Fais-le avant la date indiquée dans la lettre. La police et le juge doivent traiter tout le monde de la même façon. Tu es arrêtée ? Tu peux demander un avocat. Le Juridisch Loket donne des conseils gratuits.",
+   "reden": "Bezwaar maken stond nog als 'faire une réclamation' (= klacht); vaste keuze is 'contester (la décision)'."
+  },
+  {
+   "id": "c.police.b",
+   "vorm": "x",
+   "soort": "B",
+   "was": "À partir de 14 ans, tu dois montrer ta pièce d’identité quand la police la demande. Alors garde-la toujours sur toi. Tu as reçu une lettre de la commune ou de l’UWV, par exemple ? Tu n’acceptes pas la décision dans cette lettre ? Alors tu peux faire une réclamation par écrit (bezwaar maken). Fais-le avant la date indiquée dans la lettre. La police et le juge doivent traiter tout le monde de la même façon. La police t’arrête ? Tu peux demander un avocat. Le Juridisch Loket donne des conseils gratuits.",
+   "beter": "À partir de 14 ans, tu dois montrer ta pièce d’identité quand la police la demande. Alors garde-la toujours sur toi. Tu as reçu une lettre de la commune ou de l’UWV, par exemple ? Tu n’acceptes pas la décision dans cette lettre ? Alors tu peux la contester par écrit (bezwaar maken). Fais-le avant la date indiquée dans la lettre. La police et le juge doivent traiter tout le monde de la même façon. La police t’arrête ? Tu peux demander un avocat. Le Juridisch Loket donne des conseils gratuits.",
+   "reden": "Bezwaar maken stond nog als 'faire une réclamation' (= klacht); vaste keuze is 'contester (la décision)'."
+  },
+  {
+   "id": "c.feeding.o1",
+   "vorm": "",
+   "soort": "B",
+   "was": "Tu les fais boire autrement et tu préviens le chef.",
+   "beter": "Tu les fais boire autrement et tu préviens ton responsable.",
+   "reden": "Leidinggevende is overal 'ton responsable'; hier stond 'le chef'."
+  },
+  {
+   "id": "c.milking.o3",
+   "vorm": "",
+   "soort": "B",
+   "was": "Tu la passes, et tu ne dis rien.",
+   "beter": "Tu ne la trais pas, et tu ne dis rien.",
+   "reden": "'Tu la passes' is onduidelijk voor 'skip her'; 'je melkt haar niet' is eenvoudig en duidelijk."
+  },
+  {
+   "id": "c.animalsafe.o1",
+   "vorm": "",
+   "soort": "B",
+   "was": "Tu laves bien, et tu préviens ton responsable.",
+   "beter": "Tu laves bien la plaie, et tu préviens ton responsable.",
+   "reden": "'Tu laves bien' zonder lijdend voorwerp is onnatuurlijk Frans."
+  },
+  {
+   "id": "c.animalsafe.o2",
+   "vorm": "",
+   "soort": "B",
+   "was": "Tu ignores, ce n’est qu’une griffure.",
+   "beter": "Tu n’y fais pas attention, ce n’est qu’une griffure.",
+   "reden": "'ignorer' zonder lijdend voorwerp is onnatuurlijk; eenvoudiger woorden."
+  },
+  {
+   "id": "c.sickanimal.p",
+   "vorm": "",
+   "soort": "B",
+   "was": "Le numéro 12 ne mange pas depuis ce matin.",
+   "beter": "Le numéro 12 ne mange plus depuis ce matin.",
+   "reden": "Met 'depuis' is 'ne mange plus' (eet niet meer) het natuurlijke Frans, ook zoals het Nederlands."
+  },
+  {
+   "id": "c.lostfound.o1",
+   "vorm": "",
+   "soort": "B",
+   "was": "Tu le remets, et tu dis quelle chambre.",
+   "beter": "Tu le remets, et tu dis dans quelle chambre.",
+   "reden": "Grammatica: 'dire dans quelle chambre', niet 'dire quelle chambre'."
+  },
+  {
+   "id": "c.campsite.b",
+   "vorm": "",
+   "soort": "B",
+   "was": "Dans un camping ou un parc de vacances, les clients sont détendus, et parfois bruyants. Sois aimable, mais le règlement compte pour tout le monde : calme la nuit, pas de voitures sur l’herbe, les déchets dans les conteneurs. N’entre pas dans une dispute. Explique la règle calmement, et appelle un collègue ou la sécurité si un client n’écoute pas. La nuit, ne va jamais sans collègue vers un groupe bruyant. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.",
+   "beter": "Dans un camping ou un parc de vacances, les clients sont détendus, et parfois bruyants. Sois aimable, mais le règlement compte pour tout le monde : calme la nuit, pas de voitures sur l’herbe, les déchets dans les conteneurs. Ne te dispute pas avec eux. Explique la règle calmement, et appelle un collègue ou la sécurité si un client n’écoute pas. La nuit, ne va jamais sans collègue vers un groupe bruyant. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.",
+   "reden": "'Entrer dans une dispute' is een letterlijke vertaling; 'ne te dispute pas' is gewoon Frans."
+  },
+  {
+   "id": "c.campsite.w",
+   "vorm": "",
+   "soort": "B",
+   "was": "Une demande aimable marche souvent, et avec un collègue, vous êtes deux. Si ça continue, la sécurité prend le relais : c’est son travail, pas une bagarre pour toi.",
+   "beter": "Une demande aimable marche souvent, et avec un collègue, vous êtes deux. Si ça continue, la sécurité prend le relais : c’est son travail, pas ton combat.",
+   "reden": "'pas une bagarre pour toi' is onnatuurlijk; 'pas ton combat' zegt 'not a fight for you'."
+  },
+  {
+   "id": "c.themepark.b",
+   "vorm": "",
+   "soort": "B",
+   "was": "À une attraction, la sécurité passe avant un client content. Vérifie toi-même chaque barre de sécurité, même quand le client dit qu’elle est fermée. La toise est une règle stricte : sous la ligne, c’est non, même quand un parent se fâche. Lance l’attraction seulement quand tout le monde est assis et que la zone est libre. Tu vois quelque chose de bizarre pendant le tour ? Appuie sur l’arrêt et appelle ton responsable. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.",
+   "beter": "À une attraction, la sécurité passe avant un client content. Vérifie toi-même chaque barre de sécurité, même quand le client dit qu’elle est fermée. La toise est une règle stricte : sous la ligne, c’est non, même quand un parent se fâche. Lance l’attraction seulement quand tout le monde est assis et que la zone est libre. Tu vois quelque chose de bizarre pendant le tour ? Appuie sur le bouton d’arrêt et appelle ton responsable. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.",
+   "reden": "'Appuie sur l’arrêt' is onduidelijk in een veiligheidstekst; 'le bouton d’arrêt' is wat bedoeld wordt."
+  },
+  {
+   "id": "c.solar.w",
+   "vorm": "",
+   "soort": "B",
+   "was": "Les panneaux font du courant avec chaque peu de lumière. Éteindre l’onduleur ne rend pas ces câbles sûrs.",
+   "beter": "Les panneaux font du courant même avec très peu de lumière. Éteindre l’onduleur ne rend pas ces câbles sûrs.",
+   "reden": "'avec chaque peu de lumière' is geen correct Frans."
+  },
+  {
+   "id": "c.meat.b",
+   "vorm": "",
+   "soort": "B",
+   "was": "Un hachoir et une scie à os coupent la viande et les os en une seconde, et une main aussi. Travaille avec seulement après qu’on t’a montré comment faire. Pousse la viande dans le hachoir avec le poussoir, jamais avec les doigts. À la scie, garde tes mains loin de la lame et utilise la protection. Quelque chose est coincé, ou tu veux nettoyer la machine ? Éteins-la, fais en sorte que personne ne puisse la rallumer, et attends qu’elle soit complètement arrêtée. Quand tu coupes à la main, porte le gant en cotte de mailles, et remets chaque couteau dans le porte-couteaux. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.",
+   "beter": "Un hachoir et une scie à os coupent la viande et les os en une seconde, et une main aussi. Utilise-les seulement après qu’on t’a montré comment faire. Pousse la viande dans le hachoir avec le poussoir, jamais avec les doigts. À la scie, garde tes mains loin de la lame et utilise la protection. Quelque chose est coincé, ou tu veux nettoyer la machine ? Éteins-la, fais en sorte que personne ne puisse la rallumer, et attends qu’elle soit complètement arrêtée. Quand tu coupes à la main, porte le gant en cotte de mailles, et remets chaque couteau dans le porte-couteaux. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.",
+   "reden": "'Travaille avec seulement' (los voorzetsel) is spreektaal en onduidelijk."
+  },
+  {
+   "id": "c.fifo.s",
+   "vorm": "",
+   "soort": "B",
+   "was": "Tu apportes de nouveaux cartons de fromage. Des anciens cartons du même fromage sont encore sur l’étagère. Que fais-tu ?",
+   "beter": "Tu apportes de nouveaux cartons de fromage. D’anciens cartons du même fromage sont encore sur l’étagère. Que fais-tu ?",
+   "reden": "Grammatica: 'de' voor bijvoeglijk naamwoord + meervoud ('d’anciens')."
+  },
+  {
+   "id": "be.c.feelwell.b",
+   "vorm": "",
+   "soort": "B",
+   "was": "Tout le monde se sent parfois fatigué, stressé ou triste. Trop de travail (werkdruk), un mauvais sommeil à cause du travail posté ou le manque de ta famille peuvent rendre les choses lourdes. Tu n’as pas à porter ça sans aide, et dire “c’est trop” n’est pas une faiblesse. Parle à quelqu’un de confiance : ton responsable, la personne de confiance (vertrouwenspersoon) ou le conseiller en prévention (preventieadviseur psychosociale aspecten), le médecin du travail (arbeidsarts) ou ton médecin généraliste (huisarts). Tu peux aussi demander toi-même un entretien avec le médecin du travail. Les médecins ne répètent pas à ton patron ce que tu as dit. Tu penses au suicide, ou tu t’inquiètes pour quelqu’un ? Appelle le 1813 (gratuit, jour et nuit), ou chatte sur zelfmoord1813.be.",
+   "beter": "Tout le monde se sent parfois fatigué, stressé ou triste. Trop de travail (werkdruk), un mauvais sommeil à cause du travail posté ou ta famille qui te manque peuvent rendre les choses lourdes. Tu n’as pas à porter ça sans aide, et dire “c’est trop” n’est pas une faiblesse. Parle à quelqu’un de confiance : ton responsable, la personne de confiance (vertrouwenspersoon) ou le conseiller en prévention (preventieadviseur psychosociale aspecten), le médecin du travail (arbeidsarts) ou ton médecin généraliste (huisarts). Tu peux aussi demander toi-même un entretien avec le médecin du travail. Les médecins ne répètent pas à ton patron ce que tu as dit. Tu penses au suicide, ou tu t’inquiètes pour quelqu’un ? Appelle le 1813 (gratuit, jour et nuit), ou chatte sur zelfmoord1813.be.",
+   "reden": "'le manque de ta famille' kan ook 'wat je familie mist' betekenen; 'ta famille qui te manque' is duidelijk."
+  },
+  {
+   "id": "be.c.checkout.b",
+   "vorm": "",
+   "soort": "B",
+   "was": "Tu ne peux pas vendre de bière ni de vin aux moins de 16 ans, ni d’alcool fort ni de tabac aux moins de 18 ans : c’est la loi. Tu n’es pas sûr de l’âge d’un client ? Demande sa carte d’identité (identiteitskaart). Pour le tabac, demande une pièce d’identité à tous ceux qui ont l’air d’avoir moins de 25 ans. Pas de pièce d’identité, ou trop jeune ? Alors tu ne vends pas, et tu restes poli. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.",
+   "beter": "Tu ne peux pas vendre de bière ni de vin aux moins de 16 ans, ni d’alcool fort ni de tabac aux moins de 18 ans : c’est la loi. Tu as un doute sur l’âge d’un client ? Demande sa carte d’identité (identiteitskaart). Pour le tabac, demande une pièce d’identité à tous ceux qui ont l’air d’avoir moins de 25 ans. Pas de pièce d’identité, ou trop jeune ? Alors tu ne vends pas, et tu restes aimable. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.",
+   "reden": "Tekst met één vorm sprak de lezer mannelijk aan ('sûr', 'poli'); neutraal zoals de vaste keuze 'Tu as un doute ?'."
+  },
+  {
+   "id": "be.c.checkout.w",
+   "vorm": "",
+   "soort": "B",
+   "was": "Sans pièce d’identité, tu ne peux pas connaître son âge. Vendre de la bière à un moins de 16 ans est contre la loi, et le magasin peut recevoir une amende.",
+   "beter": "Sans pièce d’identité, tu ne peux pas connaître son âge. Vendre de la bière à quelqu’un de moins de 16 ans est contre la loi, et le magasin peut recevoir une amende.",
+   "reden": "'à un moins de 16 ans' is onnatuurlijk Frans."
+  },
+  {
+   "id": "be.c.council.b",
+   "vorm": "",
+   "soort": "B",
+   "was": "La commune (gemeente) garde ton adresse et te donne ta carte d’identité. Tu déménages ? Préviens la commune de ton nouveau logement dans les 8 jours ouvrables. Ensuite, l’agent de quartier (wijkagent) vient vérifier que tu habites là. Tous les 6 ans, il y a des élections pour le conseil communal (gemeenteraad). Les personnes d’un autre pays de l’UE peuvent y voter, et celles de hors UE après 5 ans de séjour légal. D’abord, tu t’inscris comme électeur à la commune. En Flandre, voter pour le conseil communal n’est pas obligatoire. Pour les élections fédérales, flamandes et européennes, les Belges doivent aller voter (opkomstplicht). Tu reçois une lettre (oproepingsbrief) : apporte-la avec ta carte d’identité. Pas sûr ? Demande à la commune.",
+   "beter": "La commune (gemeente) garde ton adresse et te donne ta carte d’identité. Tu déménages ? Préviens la commune de ton nouveau logement dans les 8 jours ouvrables. Ensuite, l’agent de quartier (wijkagent) vient vérifier que tu habites là. Tous les 6 ans, il y a des élections pour le conseil communal (gemeenteraad). Les personnes d’un autre pays de l’UE peuvent y voter, et celles de hors UE après 5 ans de séjour légal. D’abord, tu t’inscris comme électeur à la commune. En Flandre, voter pour le conseil communal n’est pas obligatoire. Pour les élections fédérales, flamandes et européennes, les Belges doivent aller voter (opkomstplicht). Tu reçois une lettre (oproepingsbrief) : apporte-la avec ta carte d’identité. Tu as un doute ? Demande à la commune.",
+   "reden": "'Pas sûr ?' is mannelijk in een tekst met één vorm; vaste neutrale keuze is 'Tu as un doute ?'."
+  },
+  {
+   "id": "be.c.review.b",
+   "vorm": "",
+   "soort": "B",
+   "was": "En stage, on te dit ce qui va bien et ce qui peut être mieux : ce sont des retours (feedback). C’est normal, et ça t’aide à apprendre. Tu ne comprends pas ? Demande un exemple. Demande toi aussi des retours, par exemple une fois par semaine. Quelque chose va vraiment mal dans ton stage ? D’abord, parle à ton tuteur en entreprise. Ça n’aide pas ? Alors va voir ton référent de stage à l’école.",
+   "beter": "En stage, on te dit ce qui va bien et ce qui peut être mieux : ce sont des retours (feedback). C’est normal, et ça t’aide à apprendre. Tu ne comprends pas ? Demande un exemple. Demande toi aussi des retours, par exemple une fois par semaine. Quelque chose va vraiment mal dans ton stage ? D’abord, parle à ton tuteur en entreprise. Ça n’aide pas ? Alors va voir ton accompagnateur de stage à l’école.",
+   "reden": "Stagebegeleider is elders 'accompagnateur de stage' (be.c.placement); hier 'référent'."
+  },
+  {
+   "id": "be.c.police.p",
+   "vorm": "",
+   "soort": "B",
+   "was": "Je ne suis pas d’accord avec cette décision. Je fais une réclamation.",
+   "beter": "Je ne suis pas d’accord avec cette décision. Je la conteste.",
+   "reden": "Bezwaar maken = 'contester (la décision)', niet 'faire une réclamation' (= klacht)."
+  },
+  {
+   "id": "be.c.login.o1",
+   "vorm": "",
+   "soort": "B",
+   "was": "Tu dis non, et tu te connectes toi-même pendant qu’il aide.",
+   "beter": "Tu dis non, et tu te connectes toi-même pendant qu’il t’aide.",
+   "reden": "'pendant qu’il aide' zonder 'te' is vaag; het Engels zegt dat hij jou helpt."
+  },
+  {
+   "id": "be.c.login.o2",
+   "vorm": "",
+   "soort": "B",
+   "was": "Tu les donnes cette fois, parce que c’est ton chef.",
+   "beter": "Tu les donnes cette fois, parce que c’est ton patron.",
+   "reden": "De baas is overal 'patron'; hier stond 'chef'."
+  },
+  {
+   "id": "ui.speakBrave",
+   "vorm": "",
+   "soort": "B",
+   "was": "Les erreurs font partie de l’apprentissage. Pas compris ? Redis-le une fois.",
+   "beter": "Les erreurs font partie de l’apprentissage. Pas compris ? Redis-le encore une fois.",
+   "reden": "'Redis-le une fois' klinkt in Frankrijk vreemd (Belgisch 'une fois'); 'encore une fois' = nog een keer."
+  },
+  {
+   "id": "kjn.u.basis.3",
+   "vorm": "",
+   "soort": "B",
+   "was": "Je peux dire ce que je dois, ce que j’ai le droit et ce que je veux faire.",
+   "beter": "Je peux dire ce que je dois, ce que j’ai le droit de faire et ce que je veux faire.",
+   "reden": "Grammatica: 'avoir le droit' heeft 'de faire' nodig; de zin was onvolledig."
+  }
+ ],
+ "vragen": [
+  {
+   "id": "be.c.police.b",
+   "vorm": "",
+   "vraag": "Bezwaar maken staat hier als 'répondre par écrit' (het Engels zegt 'react'). Elders is de vaste keuze 'contester'. Gelijktrekken naar 'tu peux la contester par écrit'?"
+  },
+  {
+   "id": "s.carpool.3.past",
+   "vorm": "x",
+   "vraag": "x-vorm 'J’ai quitté la voiture à la gare': klinkt dit natuurlijk voor 'ik ben bij het station uitgestapt', of leest het als 'ik heb de auto bij het station achtergelaten'?"
+  },
+  {
+   "id": "c.feeding",
+   "vorm": "",
+   "vraag": "'à chaque ronde' voor een ronde in de stal: is 'à chaque tournée' natuurlijker op een boerderij?"
+  },
+  {
+   "id": "be.c.council.b",
+   "vorm": "",
+   "vraag": "'tu t’inscris comme électeur' (ook be.c.council.w) is mannelijk in een tekst met één vorm. Laten als algemene term, of 'sur la liste électorale'?"
+  },
+  {
+   "id": "c.themepark.b",
+   "vorm": "",
+   "vraag": "'À une attraction, la sécurité passe avant…': is 'Sur une attraction' of 'Dans une attraction' natuurlijker?"
+  }
+ ],
+ "opvallend": [
+  "Bezwaar maken stond nog als 'faire une réclamation' (= klacht), tegen het besluit 'contester la décision' in: c.police.b (m/f/x), be.c.police.p; be.c.police.b heeft 'répondre par écrit' (volgt het Engels 'react').",
+  "Mannelijke bijvoeglijke naamwoorden in teksten met één vorm die de lezer aanspreken: be.c.checkout.b ('sûr', 'poli'), be.c.council.b ('Pas sûr ?'). De vaste neutrale keuze is 'Tu as un doute ?'.",
+  "Keuzes waarin een lijdend voorwerp ontbreekt of de zin onvolledig is: c.animalsafe.o1/o2, c.lostfound.o1, be.c.login.o1; ook kjn.u.basis.3 ('ce que j’ai le droit').",
+  "Termen wisselen soms: leidinggevende 'le chef' (c.feeding.o1), baas 'ton chef' (be.c.login.o2), stagebegeleider 'référent' (be.c.review.b) tegenover 'accompagnateur' (be.c.placement). 'chef de poste' en 'chef d’équipe' (shift/team leader) zijn wel goed.",
+  "Alle teksten hebben hetzelfde aantal zinnen als het Engels en alle m/f/x-rijen hebben echte m/f-vormen en een neutrale x zonder schuine streep."
+ ],
+ "vertrouwen": "hoog"
+}

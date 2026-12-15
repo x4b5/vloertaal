@@ -86,22 +86,22 @@ const t: CultureTranslation = {
     'c.notyet.o3': 'Spui „ja” și speri că o să meargă bine.',
     'c.notyet.w': 'Un motostivuitor fără instruire e periculos, pentru tine și pentru alții. E normal să ceri instruire sau altă muncă, chiar și când e aglomerat.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift': "Prea greu? Cere ajutor", // nieuw, nalezen
-    'c.lift.b': "Ridicatul greșit e o cauză frecventă a durerilor de spate la muncă. Îndoaie genunchii, ține spatele drept și încărcătura aproape de tine. Nu te răsuci: întoarce-te mutând picioarele. Nu există o greutate care să fie mereu sigură: și o cutie ușoară îți poate afecta spatele dacă o ridici des. Prea greu sau prea mare? Folosește un cărucior sau alt mijloc ajutător, sau ridicați împreună. Firma trebuie să-ți dea mijloace ajutătoare când e nevoie și să-ți explice cum să ridici.", // nieuw, nalezen
-    'c.lift.p': { m: "E prea greu pentru mine singur. Cine mă ajută puțin?", f: "E prea greu pentru mine singură. Cine mă ajută puțin?", x: "E prea greu pentru o singură persoană. Cine mă ajută puțin?" }, // nieuw, nalezen
-    'c.lift.s': "O cutie grea trebuie pusă pe un raft înalt. Te grăbești și nu e nimeni prin apropiere. Ce faci?", // nieuw, nalezen
-    'c.lift.o1': "Aștepți un coleg sau folosești un taburet ori un dispozitiv de ridicat.", // nieuw, nalezen
-    'c.lift.o2': "O ridici repede fără ajutor: e doar o cutie.", // nieuw, nalezen
-    'c.lift.o3': "O împingi de jos peste cap.", // nieuw, nalezen
-    'c.lift.w': "O singură ridicare greșită îți poate afecta spatele săptămâni întregi. Să aștepți un minut după ajutor e mai rapid decât să stai în concediu medical.", // nieuw, nalezen
-    'c.nearmiss': "A raporta nu înseamnă a pârî", // nieuw, nalezen
-    'c.nearmiss.b': "Multe firme vor să afle de fiecare aproape-accident: când era să se întâmple ceva, dar nimeni nu s-a rănit. Îi spui șefului sau completezi un formular sau o aplicație. Nu e vorba de vină. Firma vrea să știe ce poate merge prost, ca să repare înainte să se rănească cineva. Întâi avertizează oamenii din jur. Apoi raportează.", // nieuw, nalezen
-    'c.nearmiss.p': "Unde pot să raportez un aproape-accident?", // nieuw, nalezen
-    'c.nearmiss.s': "Un coleg se împiedică de un cablu și aproape cade. Râde: „Niks aan de hand.” Ce faci?", // nieuw, nalezen
-    'c.nearmiss.o1': "Strângi cablul și îi spui șefului.", // nieuw, nalezen
-    'c.nearmiss.o2': "Râzi cu el: nimeni nu s-a rănit.", // nieuw, nalezen
-    'c.nearmiss.o3': "Îi spui șefului că el umblă neatent.", // nieuw, nalezen
-    'c.nearmiss.w': "Data viitoare cineva poate cădea de-adevăratelea. Raportul e despre cablu, nu despre colegul tău: ca firma să poată face locul sigur.", // nieuw, nalezen
+    'c.lift': "Prea greu? Cere ajutor", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.b': "Ridicatul greșit e o cauză frecventă a durerilor de spate la muncă. Îndoaie genunchii, ține spatele drept și încărcătura aproape de tine. Nu te răsuci: întoarce-te mutând picioarele. Nu există o greutate care să fie mereu sigură: și o cutie ușoară îți poate afecta spatele dacă o ridici des. Prea greu sau prea mare? Folosește un cărucior sau alt mijloc ajutător, sau ridicați împreună. Firma trebuie să-ți dea mijloace ajutătoare când e nevoie și să-ți explice cum să ridici.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.p': { m: "E prea greu pentru mine singur. Cine mă ajută puțin?", f: "E prea greu pentru mine singură. Cine mă ajută puțin?", x: "E prea greu pentru o singură persoană. Cine mă ajută puțin?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.s': "O cutie grea trebuie pusă pe un raft înalt. Te grăbești și nu e nimeni prin apropiere. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o1': "Aștepți un coleg sau folosești un taburet ori un dispozitiv de ridicat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o2': "O ridici repede fără ajutor: e doar o cutie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o3': "O împingi de jos peste cap.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.w': "O singură ridicare greșită îți poate afecta spatele săptămâni întregi. Să aștepți un minut după ajutor e mai rapid decât să stai în concediu medical.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss': "A raporta nu înseamnă a pârî", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.b': "Multe firme vor să afle de fiecare aproape-accident: când era să se întâmple ceva, dar nimeni nu s-a rănit. Îi spui șefului sau completezi un formular sau o aplicație. Nu e vorba de vină. Firma vrea să știe ce poate merge prost, ca să repare înainte să se rănească cineva. Întâi avertizează oamenii din jur. Apoi raportează.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.p': "Unde pot să raportez un aproape-accident?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.s': "Un coleg se împiedică de un cablu și aproape cade. Râde: „Niks aan de hand.” Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o1': "Strângi cablul și îi spui șefului.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o2': "Râzi cu el: nimeni nu s-a rănit.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o3': "Îi spui șefului că el umblă neatent.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.w': "Data viitoare cineva poate cădea de-adevăratelea. Raportul e despre cablu, nu despre colegul tău: ca firma să poată face locul sigur.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct': 'Direct nu înseamnă nepoliticos',
     'c.direct.b': { m: 'Colegii din Olanda spun des lucrurile foarte direct, de exemplu „Dat is fout” sau „Doe het zo”. De obicei nu vor să fie nepoliticoși. Și tu poți fi direct, atâta timp cât rămâi prietenos.', f: 'Colegii din Olanda spun des lucrurile foarte direct, de exemplu „Dat is fout” sau „Doe het zo”. De obicei nu vor să fie nepoliticoși. Și tu poți fi directă, atâta timp cât rămâi prietenoasă.', x: 'Colegii din Olanda spun des lucrurile foarte direct, de exemplu „Dat is fout” sau „Doe het zo”. De obicei nu vor să fie nepoliticoși. Și tu poți vorbi direct, atâta timp cât vorbești prietenos.' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     'c.direct.p': 'Bine, atunci cum trebuie făcut?',
@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'Am terminat cu sarcina asta.',
     's.task.3': 'Puteți să-mi arătați încă o dată?',
     'd.task.q': 'Ai terminat?',
-    'd.task.a': 'Aproape. Mai am nevoie de cinci minute.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'd.task.a': 'Aproape. Mai am nevoie de cinci minute.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.clear': 'Scurt și clar', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'scurt', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'clar', // nieuw, nalezen // nagelezen AI 28 nov
@@ -211,7 +211,7 @@ const t: CultureTranslation = {
     'w.teveel': 'prea mult', // nieuw, nalezen // nagelezen AI 28 nov
     'w.vraag': 'întrebarea', // nieuw, nalezen // nagelezen AI 28 nov
     's.clear.1': 'O spun scurt: utilajul e stricat.', // nieuw, nalezen // nagelezen AI 28 nov
-    's.clear.2': { m: 'Întâi cel mai important: sunt bolnav.', f: 'Întâi cel mai important: sunt bolnavă.', x: 'Întâi cel mai important: m-am îmbolnăvit.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.clear.2': { m: 'Întâi cel mai important: sunt bolnav.', f: 'Întâi cel mai important: sunt bolnavă.', x: 'Întâi cel mai important: m-am îmbolnăvit.' }, // nieuw, nalezen // nagelezen AI 15 dec
     's.clear.3': 'Scuze, vorbesc prea repede și prea mult.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.clear.q': 'E clar?', // nieuw, nalezen // nagelezen AI 28 nov
     'd.clear.a': 'Da. Mai am o întrebare.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -257,35 +257,35 @@ const t: CultureTranslation = {
     'w.bedoelen': "a vrea să spună, a se referi la", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "deci (ca să verifici ce ai auzit)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "a mai întreba (până e clar)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Deci întâi trebuie să număr cutiile și apoi să împachetez?", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.listen.1': "Deci întâi trebuie să număr cutiile și apoi să împachetez?", // nieuw, nalezen // nagelezen AI 15 dec
     's.listen.2': "Ce vrei să spui cu cuvântul ăsta?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Scuze, te rog, termină ce spuneai.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Mâine începi deja la patru.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "Serios? Sau era o glumă?", // nieuw, nalezen // nagelezen AI 28 nov
-    'l.bodylang': "Limbajul corpului", // nieuw, nalezen
-    'w.handgeven': "a da mâna", // nieuw, nalezen
-    'w.knikken': "a da din cap", // nieuw, nalezen
-    'w.glimlachen': "a zâmbi", // nieuw, nalezen
-    'w.armenoverelkaar': "brațele încrucișate", // nieuw, nalezen
-    'w.serieus': "serios (o față serioasă)", // nieuw, nalezen
-    'w.lichaamstaal': "limbajul corpului", // nieuw, nalezen
-    's.bodylang.1': "Mă uit la tine, pentru că ascult.", // nieuw, nalezen
-    's.bodylang.2': { m: "Am o față serioasă, dar nu sunt supărat.", f: "Am o față serioasă, dar nu sunt supărată.", x: "Am o față serioasă, dar nu m-am supărat." }, // nieuw, nalezen
-    's.bodylang.3': "Îi dau mâna și îmi spun numele.", // nieuw, nalezen
-    'd.bodylang.q': { m: "Ești supărat?", f: "Ești supărată?", x: "Te-ai supărat?" }, // nieuw, nalezen
-    'd.bodylang.a': "Nu, deloc. Doar mă gândesc puțin.", // nieuw, nalezen
-    'l.handsigns': "Semne cu mâna la muncă", // nieuw, nalezen
-    'w.gebaar': "gestul, semnul cu mâna", // nieuw, nalezen
-    'w.duimomhoog': "degetul mare în sus (OK, totul e bine)", // nieuw, nalezen
-    'w.zwaaien': "a face cu mâna", // nieuw, nalezen
-    'w.verstaan': "a auzi (ce spune cineva)", // nieuw, nalezen
-    'w.omhoog': "în sus", // nieuw, nalezen
-    'w.omlaag': "în jos", // nieuw, nalezen
-    's.handsigns.1': "E foarte mult zgomot aici. Vorbim prin semne.", // nieuw, nalezen
-    's.handsigns.2': "Nu te aud. Poți să-mi arăți?", // nieuw, nalezen
-    's.handsigns.3': "Mâna ridicată înseamnă stop. Degetul mare în sus înseamnă: totul e bine.", // nieuw, nalezen
-    'd.handsigns.q': "Ce semne folosiți aici?", // nieuw, nalezen
-    'd.handsigns.a': "Mâna ridicată înseamnă stop. Restul ți-l arăt imediat.", // nieuw, nalezen
+    'l.bodylang': "Limbajul corpului", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handgeven': "a da mâna", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knikken': "a da din cap (în semn că da)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'w.glimlachen': "a zâmbi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.armenoverelkaar': "brațele încrucișate", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.serieus': "serios (o față serioasă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lichaamstaal': "limbajul corpului", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.1': "Mă uit la tine, pentru că ascult.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.2': { m: "Am o față serioasă, dar nu sunt supărat.", f: "Am o față serioasă, dar nu sunt supărată.", x: "Am o față serioasă, dar nu m-am supărat." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.3': "Îi dau mâna și îmi spun numele.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.q': { m: "Ești supărat?", f: "Ești supărată?", x: "Te-ai supărat?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.a': "Nu, deloc. Doar mă gândesc puțin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handsigns': "Semne cu mâna la muncă", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebaar': "gestul, semnul cu mâna", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.duimomhoog': "degetul mare în sus (OK, totul e bine)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zwaaien': "a face cu mâna", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verstaan': "a auzi (ce spune cineva)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omhoog': "în sus", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlaag': "în jos", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.1': "E foarte mult zgomot aici. Vorbim prin semne.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.2': "Nu te aud. Poți să-mi arăți?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.3': "Mâna ridicată înseamnă stop. Degetul mare în sus înseamnă: totul e bine.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.q': "Ce semne folosiți aici?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a': "Mâna ridicată înseamnă stop. Restul ți-l arăt imediat.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.calm': "Să-ți păstrezi calmul", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "a se gândi (la ceva)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "a respira", // nieuw, nalezen // nagelezen AI 28 nov
@@ -338,22 +338,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "Începi imediat să vorbești, ca să nu uiți.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "Dai din cap la tot și nu întrebi nimic.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "Când ea a terminat, știi toată sarcina. Când repeți, arăți că ai ascultat, iar ea te mai poate corecta.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.bodylang': "Și corpul tău vorbește", // nieuw, nalezen
-    'c.bodylang.b': "Aici, o strângere de mână scurtă și un zâmbet sunt un salut obișnuit. Uită-te la persoana care îți vorbește: asta arată că asculți. Un semn din cap înseamnă „te aud”. Nu înseamnă „înțeleg”. Nu știi sigur? Spune asta. Brațele încrucișate sau o față serioasă de obicei nu înseamnă că cineva e supărat. Poate îi e frig, e obosit sau se gândește. Nu știi sigur? Întreabă: „Is er iets?” Când vorbesc, oamenii stau de obicei la cam o lungime de braț unul de altul.", // nieuw, nalezen
-    'c.bodylang.p': "Dau din cap, dar încă nu înțeleg.", // nieuw, nalezen
-    'c.bodylang.s': "Un coleg stă cu brațele încrucișate și nu zâmbește. E supărat pe tine? Ce faci?", // nieuw, nalezen
-    'c.bodylang.o1': "Întrebi: „Is er iets?”", // nieuw, nalezen
-    'c.bodylang.o2': "Stai departe de el toată ziua.", // nieuw, nalezen
-    'c.bodylang.o3': "Îi răspunzi cu o privire supărată.", // nieuw, nalezen
-    'c.bodylang.w': "Brațele încrucișate și o față serioasă adesea nu înseamnă nimic. Poate îi e frig sau se gândește. Când întrebi, afli.", // nieuw, nalezen
-    'c.handsigns': "Să vorbești cu mâinile", // nieuw, nalezen
-    'c.handsigns.b': "Unde e mult zgomot sau când porți protecție auditivă, oamenii vorbesc cu mâinile. O palmă deschisă ridicată înseamnă stop. O mână care face semn spre tine înseamnă: vino. O palmă întinsă care coboară încet înseamnă: mai încet. Degetul mare în sus înseamnă: OK, totul e bine. O mână pusă după ureche înseamnă: nu te aud. În unele țări, degetul mare în sus e nepoliticos. Aici înseamnă: bine. Fiecare loc de muncă poate avea semnele lui, de exemplu pentru macara. Întreabă ce semne se folosesc aici. Nu știi sigur ce înseamnă un semn? Oprește-te și întreabă.", // nieuw, nalezen
-    'c.handsigns.p': "Ce semn înseamnă stop?", // nieuw, nalezen
-    'c.handsigns.s': "Un stivuitorist ridică spre tine o palmă deschisă. Ce faci?", // nieuw, nalezen
-    'c.handsigns.o1': "Te oprești și aștepți.", // nieuw, nalezen
-    'c.handsigns.o2': "Îi faci și tu cu mâna și mergi mai departe.", // nieuw, nalezen
-    'c.handsigns.o3': "Treci repede pe lângă el, ca să nu încurci.", // nieuw, nalezen
-    'c.handsigns.w': "O palmă deschisă ridicată înseamnă stop. Poate stivuitoristul vede ceva ce tu nu vezi. Așteaptă până îți arată că poți merge mai departe.", // nieuw, nalezen
+    'c.bodylang': "Și corpul tău vorbește", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.b': "Aici, o strângere de mână scurtă și un zâmbet sunt un salut obișnuit. Uită-te la persoana care îți vorbește: asta arată că asculți. Un semn din cap înseamnă „te aud”. Nu înseamnă „înțeleg”. Nu știi sigur? Spune asta. Brațele încrucișate sau o față serioasă de obicei nu înseamnă că cineva e supărat. Poate îi e frig, e obosit sau se gândește. Nu știi sigur? Întreabă: „Is er iets?” Când vorbesc, oamenii stau de obicei la cam o lungime de braț unul de altul.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.p': "Dau din cap, dar încă nu înțeleg.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.s': "Un coleg stă cu brațele încrucișate și nu zâmbește. E supărat pe tine? Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o1': "Întrebi: „Is er iets?”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o2': "Stai departe de el toată ziua.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o3': "Îi răspunzi cu o privire supărată.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.w': "Brațele încrucișate și o față serioasă adesea nu înseamnă nimic. Poate îi e frig sau se gândește. Când întrebi, afli.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns': "Să vorbești cu mâinile", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.b': "Unde e mult zgomot sau când porți protecție auditivă, oamenii vorbesc cu mâinile. O palmă deschisă ridicată înseamnă stop. O mână care face semn spre tine înseamnă: vino. O palmă întinsă care coboară încet înseamnă: mai încet. Degetul mare în sus înseamnă: OK, totul e bine. O mână pusă după ureche înseamnă: nu te aud. În unele țări, degetul mare în sus e nepoliticos. Aici înseamnă: bine. Fiecare loc de muncă poate avea semnele lui, de exemplu pentru macara. Întreabă ce semne se folosesc aici. Nu știi sigur ce înseamnă un semn? Oprește-te și întreabă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.p': "Ce semn înseamnă stop?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.s': "Un stivuitorist ridică spre tine o palmă deschisă. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o1': "Te oprești și aștepți.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o2': "Îi faci și tu cu mâna și mergi mai departe.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o3': "Treci repede pe lângă el, ca să nu încurci.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.w': "O palmă deschisă ridicată înseamnă stop. Poate stivuitoristul vede ceva ce tu nu vezi. Așteaptă până îți arată că poți merge mai departe.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.calm': "Păstrează-ți calmul, și când e greu", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "Toată lumea se enervează uneori, și la muncă. E cineva supărat pe tine? Întâi ascultă și păstrează-ți calmul. Nu trebuie să răspunzi imediat: „Mag ik even nadenken?” Te enervezi și tu? Respiră încet și spune: „Kunnen we straks praten?” Apoi vorbiți când v-ați liniștit amândoi. E foarte aglomerat? Întreabă ce trebuie făcut întâi. Țipetele, amenințările sau îmbrâncelile nu sunt niciodată în regulă la muncă. Spune stop și spune-i șefului (mai multe în lecțiile „Respect pentru toți” și „Depășirea limitelor”).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "Cred că e o neînțelegere.", // nieuw, nalezen // nagelezen AI 22 nov

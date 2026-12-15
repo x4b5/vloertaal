@@ -14,26 +14,26 @@ const end = (body: string, base: CultureTranslation, kind: 'advice' | 'abuse'): 
 };
 
 export const ar: Gloss = {
-  'be.w.arbowet': "قانون السلامة والصحة في العمل (Welzijnswet)", // nieuw, nalezen
-  'be.w.arbeidsinspectie': "تفتيش العمل (يراقب قواعد العمل)", // nieuw, nalezen
-  'be.s.health.3': "أبلّغ عن ذلك لتفتيش العمل.", // nieuw, nalezen
-  'be.w.juridischloket': "justitiehuis (أول استشارة قانونية مجانية)", // nieuw, nalezen
+  'be.w.arbowet': "قانون السلامة والصحة في العمل (Welzijnswet)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.arbeidsinspectie': "تفتيش العمل (يراقب قواعد العمل)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.health.3': "أبلّغ عن ذلك لتفتيش العمل.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.juridischloket': "justitiehuis (أول استشارة قانونية مجانية)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health': 'الاستراحات وساعات العمل',
-  'be.c.health.b': end("القانون يحمي السلامة والصحة في العمل (Welzijnswet). العمل أكثر من 6 ساعات؟ عندها توجد استراحة. إذا لم يكن في القطاع قاعدة أخرى، فهي 15 دقيقة على الأقل. عادةً يكون العمل 8 ساعات في اليوم على الأكثر، و38 ساعة في الأسبوع في المتوسط. يمكن أن تكون في القطاع قواعد أخرى. على صاحب العمل أن يعطي معدات الحماية مجاناً، مثل أحذية السلامة أو القفازات. عمل غير آمن؟ الإبلاغ يكون لدى Toezicht op het Welzijn op het Werk. ساعات طويلة جداً أو أجر قليل جداً؟ الإبلاغ يكون لدى Toezicht op de Sociale Wetten. الاسم يبقى سرّياً.", arBase, 'advice'), // nieuw, nalezen
+  'be.c.health.b': end("القانون يحمي السلامة والصحة في العمل (Welzijnswet). العمل أكثر من 6 ساعات؟ عندها توجد استراحة. إذا لم يكن في القطاع قاعدة أخرى، فهي 15 دقيقة على الأقل. عادةً يكون العمل 8 ساعات في اليوم على الأكثر، و38 ساعة في الأسبوع في المتوسط. يمكن أن تكون في القطاع قواعد أخرى. على صاحب العمل أن يعطي معدات الحماية مجاناً، مثل أحذية السلامة أو القفازات. عمل غير آمن؟ الإبلاغ يكون لدى Toezicht op het Welzijn op het Werk. ساعات طويلة جداً أو أجر قليل جداً؟ الإبلاغ يكون لدى Toezicht op de Sociale Wetten. الاسم يبقى سرّياً.", arBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.p': 'لم آخذ استراحة بعد.',
-  'be.c.health.s': "مرّت 7 ساعات من العمل بدون استراحة. المشرف يطلب الاستمرار. ما التصرف الصحيح؟", // nieuw, nalezen
+  'be.c.health.s': "مرّت 7 ساعات من العمل بدون استراحة. المشرف يطلب الاستمرار. ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.o1': { m: 'قل إنك تحتاج استراحتك الآن.', f: 'قولي إنك تحتاجين استراحتك الآن.' },
   'be.c.health.o2': { m: 'استمر، وخذ استراحة أطول لاحقاً.', f: 'استمري، وخذي استراحة أطول لاحقاً.' },
   'be.c.health.o3': { m: 'اترك العمل واذهب إلى البيت دون كلمة.', f: 'اتركي العمل واذهبي إلى البيت دون كلمة.' },
-  'be.c.health.w': "عند العمل أكثر من 6 ساعات، الاستراحة قانون وليست معروفاً. الراحة تساعد أيضاً على العمل بأمان.", // nieuw, nalezen
+  'be.c.health.w': "عند العمل أكثر من 6 ساعات، الاستراحة قانون وليست معروفاً. الراحة تساعد أيضاً على العمل بأمان.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights': 'التمييز والفصل من العمل',
   'be.c.rights.b': end("التمييز في العمل ممنوع، مثلاً بسبب الأصل أو الدين أو الجنس أو العمر أو الإعاقة. يمكن الإبلاغ عنه مجاناً لدى Unia. وفي ما يخصّ الخدمات الفلامندية، مثل VDAB، يكون التوجّه إلى Vlaams Mensenrechteninstituut. يحق لصاحب العمل إنهاء العقد، لكن عليه أن يعطي مهلة إشعار (opzegtermijn) أو أن يدفع الأجر عن تلك المدة (opzegvergoeding). غالباً يمكن السؤال عن الأسباب برسالة مسجّلة. عند انتهاء العمل تأتي ورقة C4: هي ضرورية لإعانة البطالة. لا توقيع على ورقة عن الفصل من العمل غير مفهومة. أولاً طلب المساعدة من النقابة (ABVV أو ACV أو ACLVB)، أو من ممثل النقابة في مكان العمل (syndicale afgevaardigde)، أو من justitiehuis.", arBase, 'abuse'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.rights.p': 'أريد أن أطلب النصيحة أولاً.',
-  'be.c.rights.s': { m: 'مديرك يعطيك ورقة: «وقّع اليوم، وتغادر باتفاق بيننا». أنت لا تفهمها جيداً. ماذا تفعل؟', f: 'مديرك يعطيك ورقة: «وقّعي اليوم، وتغادرين باتفاق بيننا». أنت لا تفهمينها جيداً. ماذا تفعلين؟' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.rights.s': { m: 'مديرك يعطيك ورقة: «وقّع اليوم، وتغادر باتفاق بيننا». أنت لا تفهمها جيداً. ماذا تفعل؟', f: 'مديرك يعطيك ورقة: «وقّعي اليوم، وتغادرين باتفاق بيننا». أنت لا تفهمينها جيداً. ماذا تفعلين؟' }, // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights.o1': { m: 'لا توقّع الآن. اطلب وقتاً واطلب النصيحة أولاً.', f: 'لا توقّعي الآن. اطلبي وقتاً واطلبي النصيحة أولاً.' },
   'be.c.rights.o2': { m: 'وقّعها، لأن المدير يقول إنها جيدة.', f: 'وقّعيها، لأن المدير يقول إنها جيدة.' },
   'be.c.rights.o3': { m: 'ضع الورقة جانباً ولا تتكلم عنها أبداً.', f: 'ضعي الورقة جانباً ولا تتكلمي عنها أبداً.' },
-  'be.c.rights.w': "التوقيع قد يؤدي إلى خسارة حقوق: مثلاً مهلة الإشعار، وإعانة البطالة لفترة. طلب وقت للاستشارة أمر عادي ومسموح.", // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.rights.w': "التوقيع قد يؤدي إلى خسارة حقوق: مثلاً مدة الإشعار، وإعانة البطالة لفترة. طلب وقت للاستشارة أمر عادي ومسموح.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const ti: Gloss = {
@@ -106,18 +106,18 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-  'be.w.arbowet': "закон про безпеку й здоровʼя на роботі (Welzijnswet)", // nieuw, nalezen
-  'be.w.arbeidsinspectie': "трудова інспекція (перевіряє правила на роботі)", // nieuw, nalezen
-  'be.s.health.3': "Я повідомляю про це інспекцію.", // nieuw, nalezen
-  'be.w.juridischloket': "justitiehuis (перша безкоштовна юридична порада)", // nieuw, nalezen
+  'be.w.arbowet': "закон про безпеку й здоровʼя на роботі (Welzijnswet)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.arbeidsinspectie': "трудова інспекція (перевіряє правила на роботі)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.health.3': "Я повідомляю про це інспекцію.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.juridischloket': "justitiehuis (перша безкоштовна юридична порада)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health': 'Перерви й робочий час',
-  'be.c.health.b': end("Закон захищає твою безпеку й здоровʼя на роботі (Welzijnswet). Працюєш більше ніж 6 годин? Тоді маєш перерву. Якщо у твоїй галузі немає іншого правила, вона триває щонайменше 15 хвилин. Зазвичай ти працюєш не більше ніж 8 годин на день і в середньому 38 годин на тиждень. У твоїй галузі можуть бути інші правила. Роботодавець має безкоштовно дати тобі засоби захисту, наприклад захисне взуття чи рукавиці. Небезпечна робота? Повідом Toezicht op het Welzijn op het Werk. Задовгі години чи замала зарплата? Повідом Toezicht op de Sociale Wetten. Твоє імʼя залишиться в таємниці.", ukBase, 'advice'), // nieuw, nalezen
+  'be.c.health.b': end("Закон захищає твою безпеку й здоровʼя на роботі (Welzijnswet). Працюєш більше ніж 6 годин? Тоді маєш перерву. Якщо у твоїй галузі немає іншого правила, вона триває щонайменше 15 хвилин. Зазвичай ти працюєш не більше ніж 8 годин на день і в середньому 38 годин на тиждень. У твоїй галузі можуть бути інші правила. Роботодавець має безкоштовно дати тобі засоби захисту, наприклад захисне взуття чи рукавиці. Небезпечна робота? Повідом Toezicht op het Welzijn op het Werk. Задовгі години чи замала зарплата? Повідом Toezicht op de Sociale Wetten. Твоє імʼя залишиться в таємниці.", ukBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.p': 'У мене ще не було перерви.',
-  'be.c.health.s': "Ти працюєш уже 7 годин без перерви. Керівник просить тебе працювати далі. Що ти зробиш?", // nieuw, nalezen
+  'be.c.health.s': "Ти працюєш уже 7 годин без перерви. Керівник просить тебе працювати далі. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.o1': 'Скажеш, що тобі зараз потрібна перерва.',
   'be.c.health.o2': 'Працюватимеш далі, а пізніше зробиш довшу перерву.',
   'be.c.health.o3': 'Мовчки підеш з роботи додому.',
-  'be.c.health.w': "Коли ти працюєш більше ніж 6 годин, перерва — це закон, а не ласка. Відпочинок також допомагає працювати безпечно.", // nieuw, nalezen
+  'be.c.health.w': "Коли ти працюєш більше ніж 6 годин, перерва — це закон, а не ласка. Відпочинок також допомагає працювати безпечно.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights': 'Дискримінація й звільнення',
   'be.c.rights.b': end("Дискримінація на роботі заборонена, наприклад через твоє походження, релігію, стать, вік чи інвалідність. Ти можеш безкоштовно повідомити про це Unia. Щодо фламандських служб, як-от VDAB, звертайся до Vlaams Mensenrechteninstituut. Роботодавець може розірвати твій договір, але має дати тобі строк попередження (opzegtermijn) або заплатити зарплату за цей час (opzegvergoeding). Часто ти можеш рекомендованим листом запитати причини. Коли твоя робота закінчується, ти отримуєш C4: він потрібен для допомоги з безробіття. Не підписуй папір про звільнення, якого не розумієш. Спершу попроси допомоги в профспілки (ABVV, ACV чи ACLVB), у профспілкового представника на роботі (syndicale afgevaardigde) або в justitiehuis.", ukBase, 'abuse'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.rights.p': 'Я хочу спершу порадитися.',
@@ -125,7 +125,7 @@ export const uk: Gloss = {
   'be.c.rights.o1': 'Поки не підписуватимеш. Попросиш час і спершу порадишся.',
   'be.c.rights.o2': 'Підпишеш, бо начальник каже, що все гаразд.',
   'be.c.rights.o3': 'Сховаєш папір і ніколи про нього не говоритимеш.',
-  'be.c.rights.w': "Якщо підпишеш, можеш утратити права: наприклад строк попередження і на якийсь час допомогу з безробіття. Попросити час, щоб порадитися, — це нормально й дозволено.", // nieuw, nalezen
+  'be.c.rights.w': "Якщо підпишеш, можеш утратити права: наприклад строк попередження і на якийсь час допомогу з безробіття. Попросити час, щоб порадитися, — це нормально й дозволено.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {
@@ -175,18 +175,18 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-  'be.w.arbowet': "legea privind siguranța și sănătatea la locul de muncă (Welzijnswet)", // nieuw, nalezen
-  'be.w.arbeidsinspectie': "inspecția muncii (verifică regulile la locul de muncă)", // nieuw, nalezen
-  'be.s.health.3': "Raportez asta la inspecția muncii.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.w.juridischloket': "justitiehuis (primul sfat juridic gratuit)", // nieuw, nalezen
+  'be.w.arbowet': "legea privind siguranța și sănătatea la locul de muncă (Welzijnswet)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.arbeidsinspectie': "inspecția muncii (verifică regulile la locul de muncă)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.health.3': "Raportez asta la inspecția muncii.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.juridischloket': "justitiehuis (primul sfat juridic gratuit)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health': 'Pauze și ore de lucru',
-  'be.c.health.b': end("Legea îți protejează siguranța și sănătatea la locul de muncă (Welzijnswet). Lucrezi mai mult de 6 ore? Atunci ai o pauză. Dacă sectorul tău nu are altă regulă, ea durează cel puțin 15 minute. De obicei lucrezi cel mult 8 ore pe zi și în medie 38 de ore pe săptămână. Sectorul tău poate avea alte reguli. Angajatorul trebuie să îți dea gratuit echipament de protecție, de exemplu încălțăminte de protecție sau mănuși. Muncă periculoasă? Raportează la Toezicht op het Welzijn op het Werk. Ore prea multe sau salariu prea mic? Raportează la Toezicht op de Sociale Wetten. Numele tău rămâne secret.", roBase, 'advice'), // nieuw, nalezen
+  'be.c.health.b': end("Legea îți protejează siguranța și sănătatea la locul de muncă (Welzijnswet). Lucrezi mai mult de 6 ore? Atunci ai o pauză. Dacă sectorul tău nu are altă regulă, ea durează cel puțin 15 minute. De obicei lucrezi cel mult 8 ore pe zi și în medie 38 de ore pe săptămână. Sectorul tău poate avea alte reguli. Angajatorul trebuie să îți dea gratuit echipament de protecție, de exemplu încălțăminte de protecție sau mănuși. Muncă periculoasă? Raportează la Toezicht op het Welzijn op het Werk. Ore prea multe sau salariu prea mic? Raportează la Toezicht op de Sociale Wetten. Numele tău rămâne secret.", roBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.p': 'Încă nu am avut pauză.',
-  'be.c.health.s': "Ai lucrat 7 ore fără pauză. Șeful îți cere să continui. Ce faci?", // nieuw, nalezen
+  'be.c.health.s': "Ai lucrat 7 ore fără pauză. Șeful îți cere să continui. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.o1': 'Spui că acum ai nevoie de pauză.',
   'be.c.health.o2': 'Lucrezi mai departe și iei mai târziu o pauză mai lungă.',
   'be.c.health.o3': 'Pleci de la muncă acasă fără un cuvânt.',
-  'be.c.health.w': "Când lucrezi mai mult de 6 ore, pauza e prevăzută de lege, nu e o favoare. Odihna te ajută și să lucrezi în siguranță.", // nieuw, nalezen
+  'be.c.health.w': "Când lucrezi mai mult de 6 ore, pauza e prevăzută de lege, nu e o favoare. Odihna te ajută și să lucrezi în siguranță.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights': 'Discriminare și concediere',
   'be.c.rights.b': end("Discriminarea la locul de muncă este interzisă, de exemplu din cauza originii, religiei, genului, vârstei sau a unui handicap. O poți raporta gratuit la Unia. Pentru serviciile flamande, de exemplu VDAB, te adresezi la Vlaams Mensenrechteninstituut. Angajatorul poate pune capăt contractului tău, dar trebuie să îți dea un preaviz (opzegtermijn) sau să îți plătească salariul pentru acea perioadă (opzegvergoeding). Deseori poți cere motivele printr-o scrisoare recomandată. Când munca ta se termină, primești un C4: ai nevoie de el pentru ajutorul de șomaj. Nu semna o hârtie despre concedierea ta pe care nu o înțelegi. Cere mai întâi ajutor de la sindicat (ABVV, ACV sau ACLVB), de la delegatul sindical de la firmă (syndicale afgevaardigde) sau de la justitiehuis.", roBase, 'abuse'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.rights.p': 'Vreau să cer întâi un sfat.',
@@ -194,7 +194,7 @@ export const ro: Gloss = {
   'be.c.rights.o1': 'Nu semnezi încă. Ceri timp și ceri întâi un sfat.',
   'be.c.rights.o2': 'O semnezi, pentru că șeful spune că e în regulă.',
   'be.c.rights.o3': 'Pui hârtia deoparte și nu mai vorbești niciodată despre ea.',
-  'be.c.rights.w': "Dacă semnezi, poți pierde drepturi: de exemplu preavizul și, pentru o vreme, ajutorul de șomaj. E normal și permis să ceri timp ca să te consulți.", // nieuw, nalezen
+  'be.c.rights.w': "Dacă semnezi, poți pierde drepturi: de exemplu preavizul și, pentru o vreme, ajutorul de șomaj. E normal și permis să ceri timp ca să te consulți.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const bg: Gloss = {
@@ -267,26 +267,26 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-  'be.w.arbowet': "la loi sur la sécurité et la santé au travail (Welzijnswet)", // nieuw, nalezen
-  'be.w.arbeidsinspectie': "l’inspection du travail (elle contrôle les règles au travail)", // nieuw, nalezen
-  'be.s.health.3': "Je le signale à l’inspection.", // nieuw, nalezen
-  'be.w.juridischloket': "le justitiehuis (maison de justice : premier conseil juridique gratuit)", // nieuw, nalezen
+  'be.w.arbowet': "la loi sur la sécurité et la santé au travail (Welzijnswet)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.arbeidsinspectie': "l’inspection du travail (elle contrôle les règles au travail)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.health.3': "Je le signale à l’inspection.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.juridischloket': "le justitiehuis (maison de justice : premier conseil juridique gratuit)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health': 'Les pauses et les horaires de travail',
-  'be.c.health.b': end("La loi protège ta sécurité et ta santé au travail (Welzijnswet). Tu travailles plus de 6 heures ? Alors tu as droit à une pause. Si ton secteur n’a pas d’autre règle, elle dure au moins 15 minutes. Normalement, tu travailles au maximum 8 heures par jour et 38 heures par semaine en moyenne. Ton secteur peut avoir d’autres règles. Ton employeur doit te donner gratuitement l’équipement de protection, comme des chaussures de sécurité ou des gants. Travail dangereux ? Signale-le à Toezicht op het Welzijn op het Werk (Contrôle du bien-être au travail). Horaires trop longs ou salaire trop bas ? Signale-le à Toezicht op de Sociale Wetten (Contrôle des lois sociales). Ton nom reste secret.", frBase, 'advice'), // nieuw, nalezen
+  'be.c.health.b': end("La loi protège ta sécurité et ta santé au travail (Welzijnswet). Tu travailles plus de 6 heures ? Alors tu as droit à une pause. Si ton secteur n’a pas d’autre règle, elle dure au moins 15 minutes. Normalement, tu travailles au maximum 8 heures par jour et 38 heures par semaine en moyenne. Ton secteur peut avoir d’autres règles. Ton employeur doit te donner gratuitement l’équipement de protection, comme des chaussures de sécurité ou des gants. Travail dangereux ? Signale-le à Toezicht op het Welzijn op het Werk (Contrôle du bien-être au travail). Horaires trop longs ou salaire trop bas ? Signale-le à Toezicht op de Sociale Wetten (Contrôle des lois sociales). Ton nom reste secret.", frBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.p': 'Je n’ai pas encore eu de pause.',
-  'be.c.health.s': "Tu as travaillé 7 heures sans pause. Ton responsable te demande de continuer. Que fais-tu ?", // nieuw, nalezen
+  'be.c.health.s': "Tu as travaillé 7 heures sans pause. Ton responsable te demande de continuer. Que fais-tu ?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.o1': 'Dis que tu as besoin de ta pause maintenant.',
   'be.c.health.o2': 'Continue, et prends une pause plus longue plus tard.',
   'be.c.health.o3': 'Quitte le travail et rentre chez toi sans rien dire.',
-  'be.c.health.w': "Quand tu travailles plus de 6 heures, la pause, c’est la loi, pas une faveur. Le repos t’aide aussi à travailler en sécurité.", // nieuw, nalezen
+  'be.c.health.w': "Quand tu travailles plus de 6 heures, la pause, c’est la loi, pas une faveur. Le repos t’aide aussi à travailler en sécurité.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights': 'Discrimination et licenciement',
-  'be.c.rights.b': end("La discrimination au travail est interdite, par exemple à cause de ton origine, de ta religion, de ton genre, de ton âge ou d’un handicap. Tu peux la signaler gratuitement à Unia. Pour les services flamands, comme le VDAB, tu t’adresses au Vlaams Mensenrechteninstituut. Ton employeur peut mettre fin à ton contrat, mais il doit te donner un préavis (opzegtermijn) ou te payer ton salaire pour cette période (opzegvergoeding : indemnité de préavis). Souvent, tu peux demander les motifs par lettre recommandée. Quand ton travail s’arrête, tu reçois un C4 : tu en as besoin pour les allocations de chômage. Ne signe pas un papier sur ton licenciement que tu ne comprends pas. Demande d’abord de l’aide au syndicat (ABVV, ACV ou ACLVB), au délégué syndical de ton entreprise (syndicale afgevaardigde) ou au justitiehuis.", frBase, 'abuse'), // nieuw, nalezen
+  'be.c.rights.b': end("La discrimination au travail est interdite, par exemple à cause de ton origine, de ta religion, de ton genre, de ton âge ou d’un handicap. Tu peux la signaler gratuitement à Unia. Pour les services flamands, comme le VDAB, tu t’adresses au Vlaams Mensenrechteninstituut. Ton employeur peut mettre fin à ton contrat, mais il doit te donner un préavis (opzegtermijn) ou te payer ton salaire pour cette période (opzegvergoeding : indemnité de préavis). Souvent, tu peux demander les motifs par lettre recommandée. Quand ton travail s’arrête, tu reçois un C4 : tu en as besoin pour les allocations de chômage. Ne signe pas un papier sur ton licenciement que tu ne comprends pas. Demande d’abord de l’aide au syndicat (ABVV, ACV ou ACLVB), au délégué syndical de ton entreprise (syndicale afgevaardigde) ou au justitiehuis.", frBase, 'abuse'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights.p': 'Je veux d’abord demander conseil.',
   'be.c.rights.s': 'Ton patron te donne un papier : “Signe aujourd’hui, et tu pars d’un commun accord.” Tu ne le comprends pas bien. Que fais-tu ?',
   'be.c.rights.o1': 'Ne signe pas encore. Demande du temps et demande d’abord conseil.',
   'be.c.rights.o2': 'Signe, parce que le patron dit que c’est bon.',
   'be.c.rights.o3': 'Range le papier et n’en parle jamais.',
-  'be.c.rights.w': "Si tu signes, tu peux perdre des droits : par exemple ton préavis, et pendant un temps tes allocations de chômage. Demander du temps pour te faire conseiller, c’est normal et permis.", // nieuw, nalezen
+  'be.c.rights.w': "Si tu signes, tu peux perdre des droits : par exemple ton préavis, et pendant un temps tes allocations de chômage. Demander du temps pour te faire conseiller, c’est normal et permis.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {

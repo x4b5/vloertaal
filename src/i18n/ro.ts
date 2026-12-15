@@ -30,7 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'Cuvânt nou',
     tapToHear: 'Atinge ca să asculți',
     sayItAloud: 'Spune-l cu voce tare.', // nieuw, nalezen // nagelezen AI 28 nov
-    speakSayInDutch: 'Spune-l în olandeză.', // nieuw, nalezen
+    speakSayInDutch: 'Spune-l în olandeză.', // nieuw, nalezen // nagelezen AI 15 dec
     sayItQuietly: 'Spune-l încet sau în gând.', // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'Ce înseamnă asta?',
     snapQuestion: 'Înțelegi?', // nieuw, nalezen // nagelezen AI 28 nov
@@ -112,7 +112,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Construcții',
     sectorProduction: 'Producție',
     sectorCare: 'Îngrijire',
-    sectorHospitality: 'Restaurante și cafenele', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
+    sectorHospitality: 'Restaurante și cafenele', // nieuw, nalezen // nagelezen AI 15 dec
     sectorRetail: 'Magazin și supermarket', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Curățenie',
     sectorHorticulture: 'Horticultură', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -249,7 +249,7 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Sună la fel',
     sayAgain: 'Spune din nou',
     hearMine: 'Ascultă-te', // nieuw, nalezen // nagelezen AI 28 nov
-    recordYourself: 'Înregistrează-te', // nieuw, nalezen
+    recordYourself: 'Înregistrează-te', // nieuw, nalezen // nagelezen AI 15 dec
     thenNow: 'Atunci și acum', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Prima ta încercare: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Spune-o împreună", // nieuw, nalezen // nagelezen AI 28 nov
@@ -259,15 +259,15 @@ const lang: HelpLanguageSource = {
     speakBrave2: "Emoții? E normal. Spune totuși.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Nu trebuie să spui perfect. Doar încearcă.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "De ce înveți olandeză?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Alege ce ți se potrivește.", // nieuw, nalezen
-    reasonOwnLabel: "Sau scrie propriul tău motiv:", // nieuw, nalezen
+    reasonHint: "Alege ce ți se potrivește.", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonOwnLabel: "Sau scrie propriul tău motiv:", // nieuw, nalezen // nagelezen AI 15 dec
     reasonDone: "Gata", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Să-mi fac bine munca", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Copiii mei", // nieuw, nalezen // nagelezen AI 28 nov
     reasonColleagues: "Să vorbesc cu colegii", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonArrange: "Să-mi rezolv treburile fără ajutor", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonArrange: "Să-mi rezolv treburile fără ajutor", // nieuw, nalezen // nagelezen AI 15 dec
     reasonJob: "Un loc de muncă mai bun", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHome: "Să mă simt acasă în Olanda", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonHome: "Să mă simt acasă în Olanda", // nieuw, nalezen // nagelezen AI 15 dec
     speakMe: 'Eu',
     speakingPractice: 'Exercițiu de vorbire',
     speakingHint: "Spune cuvintele cu voce tare și compară. Nimeni altcineva nu te aude: nimic nu este trimis. Prima ta înregistrare a unei propoziții rămâne pe telefon, ca să compari mai târziu.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -295,8 +295,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'Pornit',
     settingOff: 'Oprit',
     sectorGroupMake: 'Producție și transport',
-    sectorGroupCare: "Îngrijire, copii și animale", // nieuw, nalezen
-    sectorGroupShop: 'Magazine, restaurante și agrement', // nieuw, nalezen
+    sectorGroupCare: "Îngrijire, copii și animale", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorGroupShop: 'Magazine, restaurante și agrement', // nieuw, nalezen // nagelezen AI 15 dec
     sectorGroupBuild: 'Construcții și tehnică', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Voce de femeie',
     voiceMan: 'Voce de bărbat',
@@ -467,9 +467,9 @@ const lang: HelpLanguageSource = {
     checkUndo: 'Totuși fă lecțiile', // nieuw, nalezen // nagelezen AI 28 nov
     commLabel: 'Comunicare', // nieuw, nalezen // nagelezen AI 28 nov
     shareInvite: 'Învăț olandeză pentru munca mea cu Vloertaal. Gratuit: {link}', // nieuw, nalezen // nagelezen AI 28 nov
-    briefjeWhat: 'Vloertaal este o aplicație gratuită pentru a învăța olandeză pentru muncă.', // nieuw, nalezen
-    briefjeHow: 'Lecții scurte pe telefonul tău, cu ajutor în limba ta. Fără cont.', // nieuw, nalezen
-    briefjeOpen: 'Deschide pe telefon:', // nieuw, nalezen
+    briefjeWhat: 'Vloertaal este o aplicație gratuită pentru a învăța olandeză pentru muncă.', // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeHow: 'Lecții scurte pe telefonul tău, cu ajutor în limba ta. Fără cont.', // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeOpen: 'Deschide pe telefon:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Încearcă azi la muncă', // nieuw, nalezen // nagelezen AI 28 nov
     workTryWhen: 'Când:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Atunci spune:', // nieuw, nalezen // nagelezen AI 28 nov
@@ -487,8 +487,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Acum din memorie: cum era în olandeză?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Cuvinte de acum 2 săptămâni sau mai vechi: încă știai {n} din {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Verbul stă pe locul 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Gata: heb sau ben pe locul 2, verbul la sfârșit.', // nieuw, nalezen
-    pastRuleBen: 'Ben cu „a merge”, „a veni” și „a începe” (gaan, komen, beginnen) și când mergi în alt loc.', // nieuw, nalezen
+    pastRule: 'Gata: heb sau ben pe locul 2, verbul la sfârșit.', // nieuw, nalezen // nagelezen AI 15 dec
+    pastRuleBen: 'Ben cu „a merge”, „a veni” și „a începe” (gaan, komen, beginnen) și când mergi în alt loc.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'Puncte', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Toate punctele tale', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Atmosferă', // nieuw, nalezen // nagelezen AI 28 nov
@@ -498,8 +498,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Servicii și pază", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Munca în aer liber", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Creșă și grădiniță", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorAnimals: "Animale și ferme", // nieuw, nalezen
-    sectorRecreation: "Hotel și agrement", // nieuw, nalezen
+    sectorAnimals: "Animale și ferme", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorRecreation: "Hotel și agrement", // nieuw, nalezen // nagelezen AI 15 dec
     sectorWaste: "Deșeuri și reciclare", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Industria alimentară", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Pază și securitate", // nieuw, nalezen // nagelezen AI 28 nov
@@ -543,7 +543,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'Ascultă la locul de muncă', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'E zgomot, ca la muncă. Ascultă. Apoi vin întrebările.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'Pune cuvântul marcat la început', // nieuw, nalezen // nagelezen AI 28 nov
-    buildPast: 'Gata! Spune că e gata', // nieuw, nalezen
+    buildPast: 'Gata! Spune că e gata', // nieuw, nalezen // nagelezen AI 15 dec
     bridgeTitle: 'Regulile de muncă', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'Acum știi multă olandeză. Vrei să înveți și regulile de muncă? Atunci totul este în olandeză.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'Da, arată-mi', // nieuw, nalezen // nagelezen AI 28 nov
@@ -552,30 +552,30 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'Viteză', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'Cuvântul, sunet cu sunet', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'Sunet', // nieuw, nalezen // nagelezen AI 28 nov
-    cueMouth: 'Gura', // nieuw, nalezen
-    cueLips: 'Buzele', // nieuw, nalezen
-    cueTongue: 'Limba', // nieuw, nalezen
-    cueLength: 'Durata', // nieuw, nalezen
-    cueJawClosed: 'aproape închisă', // nieuw, nalezen
-    cueJawHalf: 'pe jumătate deschisă', // nieuw, nalezen
-    cueJawOpen: 'larg deschisă', // nieuw, nalezen
-    cueLipsForward: 'rotunde, înainte', // nieuw, nalezen
-    cueLipsRound: 'puțin rotunde', // nieuw, nalezen
-    cueLipsWideTight: 'late și încordate', // nieuw, nalezen
-    cueLipsWide: 'late', // nieuw, nalezen
-    cueLipsRelaxed: 'relaxate', // nieuw, nalezen
-    cueHigh: 'sus', // nieuw, nalezen
-    cueMid: 'la mijloc', // nieuw, nalezen
-    cueLow: 'jos', // nieuw, nalezen
-    cueFront: 'în față', // nieuw, nalezen
-    cueBack: 'în spate', // nieuw, nalezen
-    cueShort: 'scurt', // nieuw, nalezen
-    cueLong: 'lung', // nieuw, nalezen
+    cueMouth: 'Gura', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLips: 'Buzele', // nieuw, nalezen // nagelezen AI 15 dec
+    cueTongue: 'Limba', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLength: 'Durata', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawClosed: 'aproape închisă', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawHalf: 'pe jumătate deschisă', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawOpen: 'larg deschisă', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsForward: 'rotunde, înainte', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRound: 'puțin rotunde', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWideTight: 'late și încordate', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWide: 'late', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRelaxed: 'relaxate', // nieuw, nalezen // nagelezen AI 15 dec
+    cueHigh: 'sus', // nieuw, nalezen // nagelezen AI 15 dec
+    cueMid: 'la mijloc', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLow: 'jos', // nieuw, nalezen // nagelezen AI 15 dec
+    cueFront: 'în față', // nieuw, nalezen // nagelezen AI 15 dec
+    cueBack: 'în spate', // nieuw, nalezen // nagelezen AI 15 dec
+    cueShort: 'scurt', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLong: 'lung', // nieuw, nalezen // nagelezen AI 15 dec
     // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
-    readEasyTitle: "Citești ușor în limba ta?", // nieuw, nalezen
-    readEasyHint: "Dacă nu, vei auzi mai mult în limba ta.", // nieuw, nalezen
-    readEasyYes: "Da, citesc ușor", // nieuw, nalezen
-    readEasyNo: "Nu, citește-mi cu voce tare", // nieuw, nalezen
+    readEasyTitle: "Citești ușor în limba ta?", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyHint: "Dacă nu, vei auzi mai mult în limba ta.", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyYes: "Da, citesc ușor", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyNo: "Nu, citește-mi cu voce tare", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -749,11 +749,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': 'Încearcă, e ușor.',
     'c.notyet.a': 'Poți să-mi arăți întâi cum se face?',
     'c.things.q': 'Unde trebuie pusă cutia?',
-    'c.things.a': 'Cutia trebuie pusă pe palet.', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.q': 'E la stânga sau la dreapta?', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.a': 'E la dreapta, lângă raft.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.things.a': 'Cutia trebuie pusă pe palet.', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.q': 'E la stânga sau la dreapta?', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.a': 'E la dreapta, lângă raft.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.shift.q': 'Când începe tura ta?',
-    'c.shift.a': 'Tura mea începe mâine la ora șapte.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.shift.a': 'Tura mea începe mâine la ora șapte.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.sick.q': { m: 'Ești bolnav?', f: 'Ești bolnavă?', x: 'Nu te simți bine?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     'c.sick.a': 'Da, azi rămân acasă.',
     // Emergency phrases (phrasebook only)
@@ -771,7 +771,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "Articolul ăsta lipsește. Locul e gol.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "Autocolantul trebuie pus pe cutie.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "Care e locația?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "E culoarul trei, locul doisprezece.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.picking.a': "E culoarul trei, locul doisprezece.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.loading': "Încărcare și descărcare", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "camionul", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "șoferul", // nieuw, nalezen // nagelezen AI 28 nov
@@ -847,30 +847,30 @@ const lang: HelpLanguageSource = {
     'c.callhelp.q': "Răspunde când îi vorbești?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Nu. Nu reacționează.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'l.lift': "Cum ridici în siguranță", // nieuw, nalezen
-    'w.knieen': "genunchii", // nieuw, nalezen
-    'w.buigen': "a îndoi", // nieuw, nalezen
-    'w.rechtop': "drept (cu spatele drept)", // nieuw, nalezen
-    'w.dichtbij': "aproape (lângă tine)", // nieuw, nalezen
-    'w.hulpmiddel': "mijlocul ajutător (un cărucior sau un lift care face munca grea)", // nieuw, nalezen
-    'w.tegelijk': "în același timp", // nieuw, nalezen
-    's.lift.1': "Îndoaie genunchii. Ține spatele drept.", // nieuw, nalezen
-    's.lift.2': "Ține cutia aproape de corp.", // nieuw, nalezen
-    's.lift.3': "Cutia asta e prea grea. Mă ajuți puțin?", // nieuw, nalezen
-    'c.lift.q': "O ridicăm împreună?", // nieuw, nalezen
-    'c.lift.a': "Da. La trei ridicăm în același timp.", // nieuw, nalezen
-    'l.nearmiss': "Avertizează și raportează", // nieuw, nalezen
-    'w.onveilig': "nesigur", // nieuw, nalezen
-    'w.waarschuwen': "a avertiza", // nieuw, nalezen
-    'w.bijnaongeluk': "aproape-accidentul (era să se întâmple ceva, nimeni nu s-a rănit)", // nieuw, nalezen
-    'w.snoer': "cablul (firul de la un utilaj sau de la o lampă)", // nieuw, nalezen
-    'w.plas': "balta (apă sau ulei pe jos)", // nieuw, nalezen
-    'w.omvallen': "a se răsturna", // nieuw, nalezen
-    's.nearmiss.1': "Atenție, e un cablu pe jos.", // nieuw, nalezen
-    's.nearmiss.2': "Stiva aceea e gata să se răstoarne.", // nieuw, nalezen
-    's.nearmiss.3': "Vreau să raportez un aproape-accident.", // nieuw, nalezen
-    'c.nearmiss.q': "E cineva rănit?", // nieuw, nalezen
-    'c.nearmiss.a': "Nu, dar a fost cât pe ce.", // nieuw, nalezen
+    'l.lift': "Cum ridici în siguranță", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knieen': "genunchii", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.buigen': "a îndoi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtop': "drept (cu spatele drept)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dichtbij': "aproape (lângă tine)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hulpmiddel': "mijlocul ajutător (un cărucior sau un lift care face munca grea)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tegelijk': "în același timp", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.1': "Îndoaie genunchii. Ține spatele drept.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.2': "Ține cutia aproape de corp.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.3': "Cutia asta e prea grea. Mă ajuți puțin?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.q': "O ridicăm împreună?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.a': "Da. La trei ridicăm în același timp.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.nearmiss': "Avertizează și raportează", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.onveilig': "nesigur", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarschuwen': "a avertiza", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bijnaongeluk': "aproape-accidentul (era să se întâmple ceva, nimeni nu s-a rănit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.snoer': "cablul (firul de la un utilaj sau de la o lampă)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.plas': "balta (apă sau ulei pe jos)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omvallen': "a se răsturna", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.1': "Atenție, e un cablu pe jos.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.2': "Stiva aceea e gata să se răstoarne.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.3': "Vreau să raportez un aproape-accident.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.q': "E cineva rănit?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a': "Nu, dar a fost cât pe ce.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.roster': "Programul tău de lucru", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "programul săptămânal (cine lucrează și când, săptămâna asta)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "aplicația cu programul (turele tale pe telefon)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -894,7 +894,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "Pot pleca azi cu o oră mai devreme?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "Am lucrat șase zile la rând.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "Când ai pauza de prânz?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "Pauza mea de prânz e la ora douăsprezece. Am o jumătate de oră.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.breaks.a': "Pauza mea de prânz e la ora douăsprezece. Am o jumătate de oră.", // nieuw, nalezen // nagelezen AI 15 dec
     // eight new lessons (26 November 2026).
     'l.firstweeks': "Primele tale săptămâni", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "turul (cineva îți arată clădirea)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -921,87 +921,87 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Poți să conduci puțin stivuitorul retractabil?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Nu, n-am voie. N-am făcut instruirea pentru asta.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "(Repetă) bazele", // nieuw, nalezen
-    'l.pronouns': "eu, tu, noi, ei", // nieuw, nalezen
-    'w.ik': "eu", // nieuw, nalezen
-    'w.jij': "tu (și: je)", // nieuw, nalezen
-    'w.wij': "noi (și: we)", // nieuw, nalezen
-    'w.ze': "ei, ele (și: ze)", // nieuw, nalezen
-    's.pronouns.1': "Eu sunt Jada. Tu cine ești?", // nieuw, nalezen
-    's.pronouns.2': "Suntem colegi.", // nieuw, nalezen
-    's.pronouns.3': "Ei mă ajută.", // nieuw, nalezen
-    'c.pronouns.q': "Sunt noi?", // nieuw, nalezen
-    'c.pronouns.a': "Da. Noi îi ajutăm.", // nieuw, nalezen
-    'l.haveandbe': "Eu sunt, eu am", // nieuw, nalezen
-    'w.ikben': "eu sunt (de la zijn: a fi)", // nieuw, nalezen
-    'w.ikheb': "eu am (de la hebben: a avea)", // nieuw, nalezen
-    'w.niet': "nu", // nieuw, nalezen
-    'w.geen': "niciun, nicio, nu … (înaintea unui lucru: geen tijd = nu am timp)", // nieuw, nalezen
-    's.haveandbe.1': "Nu am timp.", // nieuw, nalezen
-    's.haveandbe.2': "Nu sunt eu șeful.", // nieuw, nalezen
-    's.haveandbe.3': "Abia am început. Încă nu am un buddy.", // nieuw, nalezen
-    'c.haveandbe.q': "Ai un moment?", // nieuw, nalezen
-    'c.haveandbe.a': "Nu, scuze. Nu am timp acum.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.onetofour': "De la unu la patru", // nieuw, nalezen
-    'w.een': "unu (1)", // nieuw, nalezen
-    'w.twee': "doi (2)", // nieuw, nalezen
-    'w.drie': "trei (3)", // nieuw, nalezen
-    'w.vier': "patru (4)", // nieuw, nalezen
-    's.onetofour.1': "Am doi colegi.", // nieuw, nalezen
-    's.onetofour.2': "Avem un singur șef.", // nieuw, nalezen
-    's.onetofour.3': "Unu, doi, trei, patru: e corect.", // nieuw, nalezen
-    'c.onetofour.q': "Sunteți trei?", // nieuw, nalezen
-    'c.onetofour.a': "Nu, suntem patru.", // nieuw, nalezen
-    'l.mustcan': "Trebuie, pot", // nieuw, nalezen
-    'w.ikmoet': "trebuie (de la moeten)", // nieuw, nalezen
-    'w.ikkan': "pot (de la kunnen)", // nieuw, nalezen
-    'w.ikwil': "vreau (de la willen)", // nieuw, nalezen
-    'w.ikmag': "am voie (de la mogen)", // nieuw, nalezen
-    's.mustcan.1': "Trebuie să merg la toaletă.", // nieuw, nalezen
-    's.mustcan.2': "Nu-l găsesc.", // nieuw, nalezen
-    's.mustcan.3': "Vreau să ajut. Am voie?", // nieuw, nalezen
-    'c.mustcan.q': "Mă poți ajuta?", // nieuw, nalezen
-    'c.mustcan.a': "Da, pot. Ce trebuie să fac?", // nieuw, nalezen
-    'l.fivetoeight': "De la cinci la opt", // nieuw, nalezen
-    'w.vijf': "cinci (5)", // nieuw, nalezen
-    'w.zes': "șase (6)", // nieuw, nalezen
-    'w.zeven': "șapte (7)", // nieuw, nalezen
-    'w.acht': "opt (8)", // nieuw, nalezen
-    's.fivetoeight.1': "Încep la ora șapte.", // nieuw, nalezen
-    's.fivetoeight.2': "Șase și cu doi fac opt.", // nieuw, nalezen
-    's.fivetoeight.3': "Încă de cinci ori.", // nieuw, nalezen
-    'c.fivetoeight.q': "Câți colegi sunt azi?", // nieuw, nalezen
-    'c.fivetoeight.a': "Suntem opt: șapte colegi și eu.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.ninetotwelve': "De la nouă la doisprezece", // nieuw, nalezen
-    'w.negen': "nouă (9)", // nieuw, nalezen
-    'w.tien': "zece (10)", // nieuw, nalezen
-    'w.elf': "unsprezece (11)", // nieuw, nalezen
-    'w.twaalf': "doisprezece (12)", // nieuw, nalezen
-    's.ninetotwelve.1': "La ora douăsprezece sunt aici.", // nieuw, nalezen
-    's.ninetotwelve.2': "Unsprezece sau doisprezece? Încă o dată, vă rog.", // nieuw, nalezen
-    's.ninetotwelve.3': "Suntem zece.", // nieuw, nalezen
-    'c.ninetotwelve.q': "Începi la ora zece?", // nieuw, nalezen
-    'c.ninetotwelve.a': "Nu, încep la ora nouă.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.fourteen': "De la paisprezece la optsprezece", // nieuw, nalezen
-    'w.veertien': "paisprezece (14)", // nieuw, nalezen
-    'w.vijftien': "cincisprezece (15)", // nieuw, nalezen
-    'w.zestien': "șaisprezece (16)", // nieuw, nalezen
-    'w.achttien': "optsprezece (18)", // nieuw, nalezen
-    's.fourteen.1': "Lucrez cincisprezece ore.", // nieuw, nalezen
-    's.fourteen.2': "Nu, nu șaisprezece: paisprezece.", // nieuw, nalezen
-    's.fourteen.3': "Suntem șaisprezece colegi.", // nieuw, nalezen
-    'c.fourteen.q': "Câți ani ai?", // nieuw, nalezen
-    'c.fourteen.a': "Am optsprezece ani.", // nieuw, nalezen
-    'l.twenty': "Douăzeci, mult, mai mult", // nieuw, nalezen
-    'w.negentien': "nouăsprezece (19)", // nieuw, nalezen
-    'w.twintig': "douăzeci (20)", // nieuw, nalezen
-    'w.veel': "mult, mulți", // nieuw, nalezen
-    'w.meerdan': "mai mult decât", // nieuw, nalezen
-    's.twenty.1': "Douăzeci e mai mult decât zece.", // nieuw, nalezen
-    's.twenty.2': "Am multe întrebări.", // nieuw, nalezen
-    's.twenty.3': "Am nouăsprezece ani, nu douăzeci.", // nieuw, nalezen
-    'c.twenty.q': "E multă muncă?", // nieuw, nalezen
-    'c.twenty.a': "Da, multă. Dar nu e greu.", // nieuw, nalezen
+    'u.basis': "(Repetă) bazele", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.pronouns': "eu, tu, noi, ei", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ik': "eu", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.jij': "tu (și: je)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wij': "noi (și: we)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ze': "ei, ele (și: ze)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.1': "Eu sunt Jada. Tu cine ești?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.2': "Suntem colegi.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.3': "Ei mă ajută.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.q': "Ei sunt noi?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.pronouns.a': "Da. Noi îi ajutăm.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.haveandbe': "Eu sunt, eu am", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikben': "eu sunt (de la zijn: a fi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikheb': "eu am (de la hebben: a avea)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.niet': "nu", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geen': "niciun, nicio, nu … (înaintea unui lucru: geen tijd = nu am timp)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.1': "Nu am timp.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.2': "Nu sunt eu șeful.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.3': "Abia am început. Încă nu am un coleg îndrumător (buddy).", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.haveandbe.q': "Ai un moment?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a': "Nu, scuze. Nu am timp acum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.onetofour': "De la unu la patru", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.een': "unu (1)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twee': "doi (2)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.drie': "trei (3)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vier': "patru (4)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.1': "Am doi colegi.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.2': "Avem un singur șef.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.3': "Unu, doi, trei, patru: e corect.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.q': "Sunteți trei?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a': "Nu, suntem patru.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.mustcan': "Trebuie, pot", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmoet': "trebuie (de la moeten)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikkan': "pot (de la kunnen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikwil': "vreau (de la willen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmag': "am voie (de la mogen)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.1': "Trebuie să merg la toaletă.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.2': "Nu-l găsesc.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.3': "Vreau să ajut. Am voie?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.q': "Mă poți ajuta?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a': "Da, pot. Ce trebuie să fac?", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fivetoeight': "De la cinci la opt", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijf': "cinci (5)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zes': "șase (6)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zeven': "șapte (7)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.acht': "opt (8)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.1': "Încep la ora șapte.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.2': "Șase și cu doi fac opt.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.3': "Încă de cinci ori.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.q': "Câți colegi sunt azi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a': "Suntem opt: șapte colegi și eu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.ninetotwelve': "De la nouă la doisprezece", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negen': "nouă (9)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tien': "zece (10)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.elf': "unsprezece (11)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twaalf': "doisprezece (12)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.1': "La ora douăsprezece sunt aici.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.2': "Unsprezece sau doisprezece? Încă o dată, vă rog.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.3': "Suntem zece.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.q': "Începi la ora zece?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a': "Nu, încep la ora nouă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fourteen': "De la paisprezece la optsprezece", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veertien': "paisprezece (14)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijftien': "cincisprezece (15)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zestien': "șaisprezece (16)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.achttien': "optsprezece (18)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.1': "Lucrez cincisprezece ore.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.2': "Nu, nu șaisprezece: paisprezece.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.3': "Suntem șaisprezece colegi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.q': "Câți ani ai?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a': "Am optsprezece ani.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.twenty': "Douăzeci, mult, mai mult", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negentien': "nouăsprezece (19)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twintig': "douăzeci (20)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veel': "mult, mulți", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meerdan': "mai mult decât", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.1': "Douăzeci e mai mult decât zece.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.2': "Am multe întrebări.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.3': "Am nouăsprezece ani, nu douăzeci.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.q': "E multă muncă?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a': "Da, multă. Dar nu e greu.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

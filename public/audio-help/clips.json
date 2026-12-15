@@ -107,17 +107,17 @@
   },
   {
    "id": "readEasyHint",
-   "text": "إذا لا، يُقرأ المزيد بصوت عالٍ بلغتك.",
+   "text": "إذا كان الجواب لا، يُقرأ المزيد بصوت عالٍ بلغتك.",
    "page": "lezen"
   },
   {
    "id": "readEasyHint.f",
-   "text": "إذا لا، ستسمعين المزيد بلغتك.",
+   "text": "إذا كان الجواب لا، ستسمعين المزيد بلغتك.",
    "page": "lezen"
   },
   {
    "id": "readEasyHint.m",
-   "text": "إذا لا، ستسمع المزيد بلغتك.",
+   "text": "إذا كان الجواب لا، ستسمع المزيد بلغتك.",
    "page": "lezen"
   },
   {
@@ -532,7 +532,7 @@
   },
   {
    "id": "w_geen",
-   "text": "لا … أيّ (قبل شيء: geen tijd = ليس عندي وقت)",
+   "text": "لا يوجد أيّ (قبل شيء: geen tijd = لا وقت)",
    "page": "woord"
   },
   {
@@ -8736,7 +8736,7 @@
   },
   {
    "id": "w_jij",
-   "text": "tu, toi (aussi : je)",
+   "text": "tu, toi (en néerlandais aussi : je)",
    "page": "woord"
   },
   {

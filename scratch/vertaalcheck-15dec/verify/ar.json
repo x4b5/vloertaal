@@ -1,0 +1,572 @@
+{
+ "lang": "ar",
+ "oordelen": [
+  {
+   "id": "be.c.bsn",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.newjob.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.geen",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.rights.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.permit.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.kids.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.letters.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.jobends.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.haveandbe.a",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.vowels.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.because.2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.thatswhy.2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.backtowork.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.insurance.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.insurance.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.insurance.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.klokrond",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.klokrond.lit",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.farmhygiene.2",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.farmhygiene.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.ontluchten",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.apk",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.terugsturen",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.rijzen",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.meat.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.restock.3",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.hertellen",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.overslaan",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.handscanner.q",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.handscanner.a",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.w.inhouden",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.w.betermelden",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.w.waarderen",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.w.aanmelden",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.w.terugbetalen",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.w.pinnen",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.join.q",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.police.s",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.police.s",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.police.s",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.w.apk",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.howwasit.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.safereason.s",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.safereason.s",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.safereason.s",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.mychoice.s",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.mychoice.s",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.mychoice.s",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.garage.s",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.garage.s",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.garage.s",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.chainsaw.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.repairs.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.closing.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.closing.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.closing.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.foreignbody.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.binlorry.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.binlorry.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.binlorry.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.homecare.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.homecare.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.homecare.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.handsigns.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.heatdust.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.farmhygiene.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.farmhygiene.o1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.farmhygiene.o3",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.animalsafe.o2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.petowner.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.petowner.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.petowner.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.roof",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.evcar.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.evcar.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.evcar.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.carready.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.carready.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.carready.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.dough.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.dough.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.dough.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.meat.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.meat.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.meat.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.restock.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.restock.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.restock.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.handscanner.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.handscanner.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.handscanner.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.handscanner.p",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.freezer.w",
+   "vorm": "",
+   "oordeel": "verbeterd",
+   "beter": "ليس معروفاً لك ما هو. ينظّفه أشخاص عندهم التدريب والمعدّات الصحيحة.",
+   "reden": "Terecht dat \"niemand weet het\" fout is, maar \"أنت لا تعرف\" is mannelijk in een vorm voor iedereen; nu neutraal."
+  },
+  {
+   "id": "be.c.je.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.je.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.speakup.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.respect.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.respect.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.boundaries.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.boundaries.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.feelwell.o1",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.feelwell.o1",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.feelwell.o1",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.checkout.b",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.checkout.b",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.checkout.b",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.plain.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.mychoice.s",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.login",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "ui.readEasyHint",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "ui.readEasyHint",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "ui.readEasyHint",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "ui.moreDutchLetters",
+   "vorm": "x",
+   "oordeel": "goed"
+  }
+ ]
+}
