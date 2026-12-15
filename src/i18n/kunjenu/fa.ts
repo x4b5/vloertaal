@@ -18,9 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "می‌توانم بپرسم پیش چه کسی باید خودم را معرفی کنم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "می‌توانم بگویم که متوجه نمی‌شوم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "می‌توانم از کسی بخواهم آهسته‌تر حرف بزند.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "می‌توانم عددها را تا بیست بفهمم و بگویم.", // nieuw, nalezen
-    'kjn.u.basis.2': "می‌توانم بگویم کی هستم و چه دارم.", // nieuw, nalezen
-    'kjn.u.basis.3': "می‌توانم بگویم چه باید بکنم، چه اجازه دارم و چه می‌خواهم.", // nieuw, nalezen
+    'kjn.u.basis.1': "می‌توانم عددها را تا بیست بفهمم و بگویم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.2': "می‌توانم بگویم کی هستم و چه دارم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.3': "می‌توانم بگویم چه باید بکنم، چه اجازه دارم و چه می‌خواهم.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.do.1': "می‌توانم دستور کوتاهی مثل «Zet het neer» را بفهمم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "می‌توانم بگویم که کارم تمام شده.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "می‌توانم از کسی بخواهم آن را بنویسد یا نشانم بدهد.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -34,7 +34,7 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "می‌توانم هشداری مثل «Pas op!» را بفهمم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "می‌توانم بگویم که چیزی را هنوز یاد نگرفته‌ام.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "می‌توانم وقتی چیزی خیلی سنگین است کمک بخواهم.", // nieuw, nalezen
+    'kjn.u.safety.3': "می‌توانم وقتی چیزی خیلی سنگین است کمک بخواهم.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.1': "می‌توانم بپرسم کپسول آتش‌نشانی کجاست.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "می‌توانم یک حادثه را گزارش بدهم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "می‌توانم بگویم چه تجربه‌ای دارم.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -185,7 +185,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "می‌توانم چند کلمه دربارهٔ تابلوهای ایمنی و آتش را بشناسم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "می‌توانم بپرسم که یک ماده سمی است یا نه.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "می‌توانم از یک همکار بخواهم که نردبان را نگه دارد.", // nieuw, nalezen
+    'kjn.u.safework.3': "می‌توانم از یک همکار بخواهم که نردبان را نگه دارد.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "می‌توانم بگویم که فشار خیلی بالاست.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "می‌توانم موقع تحویل شیفت تعریف کنم که چه اتفاقی افتاده.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -196,34 +196,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "می‌توانم بگویم که بدون آموزش با ریچ‌تراک کار نمی‌کنم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "می‌توانم بپرسم چقدر از یک مادهٔ اولیه باید داخلش برود.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': "می‌توانم بگویم چه کارهایی انجام داده‌ام.", // nieuw, nalezen
-    'kjn.u.past.2': "می‌توانم تعریف کنم چه اتفاقی افتاده.", // nieuw, nalezen
+    'kjn.u.past.1': "می‌توانم بگویم چه کارهایی انجام داده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "می‌توانم تعریف کنم چه اتفاقی افتاده.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': "می‌توانم بگویم چرا دیر کرده‌ام.", // nieuw, nalezen
-    'kjn.u.reason.2': "می‌توانم بپرسم چرا باید کاری انجام شود.", // nieuw, nalezen
+    'kjn.u.reason.1': "می‌توانم بگویم چرا دیر کرده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "می‌توانم بپرسم چرا باید کاری انجام شود.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "می‌توانم راه را به یک مهمان نشان بدهم.", // nieuw, nalezen
-    'kjn.u.customers.2': "می‌توانم وقتی مشتری شکایت می‌کند، آرام واکنش نشان بدهم.", // nieuw, nalezen
+    'kjn.u.customers.1': "می‌توانم راه را به یک مهمان نشان بدهم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "می‌توانم وقتی مشتری شکایت می‌کند، آرام واکنش نشان بدهم.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "می‌توانم بگویم که یک آبخوری خراب است.", // nieuw, nalezen
-    'kjn.u.livestock.2': "می‌توانم بپرسم کدام گاو دارو می‌گیرد.", // nieuw, nalezen
-    'kjn.u.animalcare.1': "می‌توانم بگویم در یک حیوان بیمار چه می‌بینم.", // nieuw, nalezen
-    'kjn.u.animalcare.2': "می‌توانم به صاحب حیوان بگویم چطور گذشت.", // nieuw, nalezen
+    'kjn.u.livestock.1': "می‌توانم بگویم که یک آبخوری خراب است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "می‌توانم بپرسم کدام گاو دارو می‌گیرد.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "می‌توانم بگویم در یک حیوان بیمار چه می‌بینم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "می‌توانم به صاحب حیوان بگویم چطور گذشت.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "می‌توانم از یک مهمان بپرسم کی اتاقش را تمیز کنم.", // nieuw, nalezen
-    'kjn.u.hotel.2': "می‌توانم بگویم چیزی را کجا پیدا کرده‌ام.", // nieuw, nalezen
-    'kjn.u.recreation.1': "می‌توانم مؤدبانه به یک بازدیدکننده توضیح دهم که چیزی اجازه نیست.", // nieuw, nalezen
-    'kjn.u.recreation.2': "می‌توانم بگویم یک بچه چه پوشیده است.", // nieuw, nalezen
+    'kjn.u.hotel.1': "می‌توانم از یک مهمان بپرسم کی اتاقش را تمیز کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': "می‌توانم بگویم چیزی را کجا پیدا کرده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "می‌توانم مؤدبانه به یک بازدیدکننده توضیح دهم که کاری مجاز نیست.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'kjn.u.recreation.2': "می‌توانم بگویم یک بچه چه پوشیده است.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "می‌توانم به مشتری توضیح بدهم چه کار می‌خواهم بکنم.", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "می‌توانم بگویم که فشار آب خیلی پایین است.", // nieuw, nalezen
-    'kjn.u.evbike.1': "می‌توانم بگویم که مجاز نیستم.", // nieuw, nalezen
-    'kjn.u.evbike.2': "می‌توانم بپرسم که یک خودرو از معاینهٔ فنی قبول شده یا نه.", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "می‌توانم به مشتری توضیح بدهم چه کار می‌خواهم بکنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.homeinstall.2': "می‌توانم بگویم که فشار آب خیلی پایین است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.1': "می‌توانم بگویم که مجاز نیستم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.2': "می‌توانم بپرسم که یک خودرو از معاینهٔ فنی قبول شده یا نه.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "می‌توانم بپرسم که یک محموله با برگهٔ تحویل می‌خواند یا نه.", // nieuw, nalezen
-    'kjn.u.foodintake.2': "می‌توانم بگویم که اول باید دستگاه را خاموش کرد.", // nieuw, nalezen
-    'kjn.u.stock.1': "می‌توانم بگویم که موجودی درست نیست.", // nieuw, nalezen
-    'kjn.u.stock.2': "می‌توانم بپرسم که یک پیام خطا چه معنایی دارد.", // nieuw, nalezen
+    'kjn.u.foodintake.1': "می‌توانم بپرسم که یک محموله با برگهٔ تحویل می‌خواند یا نه.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "می‌توانم بگویم که اول باید دستگاه را خاموش کرد.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.1': "می‌توانم بگویم که موجودی درست نیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "می‌توانم بپرسم که یک پیام خطا چه معنایی دارد.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

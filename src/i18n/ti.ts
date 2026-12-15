@@ -30,7 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'ሓድሽ ቃል',
     tapToHear: { m: 'ክትሰምዕ ጠውቕ', f: 'ክትሰምዒ ጠውቒ', x: 'ክትሰምዑ ጠውቑ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     sayItAloud: { m: 'ብዓው ኢልካ በሎ።', f: 'ብዓው ኢልኪ በልዮ።', x: 'ብዓው ኢልኩም በልዎ።' }, // nieuw, nalezen // nagelezen AI 28 nov
-    speakSayInDutch: { m: 'ብሆላንድኛ በሎ።', f: 'ብሆላንድኛ በልዮ።', x: 'ብሆላንድኛ በልዎ።' }, // nieuw, nalezen
+    speakSayInDutch: { m: 'ብሆላንድኛ በሎ።', f: 'ብሆላንድኛ በልዮ።', x: 'ብሆላንድኛ በልዎ።' }, // nieuw, nalezen // nagelezen AI 15 dec
     sayItQuietly: { m: 'ቀስ ኢልካ በሎ፡ ወይ ኣብ ሓሳብካ።', f: 'ቀስ ኢልኪ በልዮ፡ ወይ ኣብ ሓሳብኪ።', x: 'ቀስ ኢልኩም በልዎ፡ ወይ ኣብ ሓሳብኩም።' }, // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'እዚ እንታይ ማለት እዩ?',
     snapQuestion: { m: 'ተረዲኡካ ድዩ?', f: 'ተረዲኡኪ ድዩ?', x: 'ተረዲኡኩም ድዩ?' }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -113,7 +113,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'ስራሕ ህንጻ',
     sectorProduction: 'ምፍራይ',
     sectorCare: 'ክንክን',
-    sectorHospitality: 'ቤት ብልዕን ካፈን', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
+    sectorHospitality: 'ቤት ብልዕን ካፈን', // nieuw, nalezen // nagelezen AI 15 dec
     sectorRetail: 'ድኳንን ሱፐርማርኬትን', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'ጽሬት',
     sectorHorticulture: "ሕርሻ ኣትክልትን ገዛ ኣትክልትን", // nagelezen (2e lezing)
@@ -250,18 +250,18 @@ const lang: HelpLanguageSource = {
     soundsSame: 'ሓደ ዓይነት ይስማዕ',
     sayAgain: { m: 'ደጊምካ በሎ', f: 'ደጊምኪ በልዮ' },
     hearMine: { m: 'ንርእስኻ ስማዕ', f: 'ንርእስኺ ስምዒ' }, // nieuw, nalezen // nagelezen AI 28 nov
-    recordYourself: { m: 'ድምጽኻ ቅዳሕ', f: 'ድምጽኺ ቅድሒ' }, // nieuw, nalezen
+    recordYourself: { m: 'ድምጽኻ ቅዳሕ', f: 'ድምጽኺ ቅድሒ' }, // nieuw, nalezen // nagelezen AI 15 dec
     thenNow: 'ቅድምን ሕጅን', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: { m: 'ቀዳማይ ፈተነኻ: {date}', f: 'ቀዳማይ ፈተነኺ: {date}', x: 'ቀዳማይ ፈተነኹም: {date}' }, // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: { m: "ብሓባር በሎ", f: "ብሓባር በልዮ", x: "ብሓባር በልዎ" }, // nieuw, nalezen // nagelezen AI 28 nov
     chorusHint: { m: "ምስቲ ድምጺ ብሓንሳብ በሎ። ዋላ ሓንቲ ኣይቅዳሕን።", f: "ምስቲ ድምጺ ብሓንሳብ በልዮ። ዋላ ሓንቲ ኣይቅዳሕን።", x: "ምስቲ ድምጺ ብሓንሳብ በልዎ። ዋላ ሓንቲ ኣይቅዳሕን።" }, // nieuw, nalezen // nagelezen AI 28 nov
     chorusAlone: { m: "ሕጂ ንስኻ በይንኻ", f: "ሕጂ ንስኺ በይንኺ", x: "ሕጂ ንስኹም በይንኹም" }, // nieuw, nalezen // nagelezen AI 28 nov
-    speakBrave: "ጌጋታት ክፋል ናይ ምምሃር እዮም። ኣይተረድኡኹምን? ሓንሳብ ደጊምኩም በልዎ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    speakBrave2: "ትሻቐሉ ዶ? እዚ ንቡር እዩ። ግን በልዎ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    speakBrave3: "ብፍጹም ክትብልዎ የብልኩምን። ፈትኑ ጥራይ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonTitle: "ስለምንታይ ኢኹም ሆላንድኛ ትመሃሩ?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "ዝሰማማዓኩም ምረጹ።", // nieuw, nalezen
-    reasonOwnLabel: "ወይ ናይ ገዛእ ርእስኹም ምኽንያት ጽሓፉ፡", // nieuw, nalezen
+    speakBrave: "ጌጋታት ክፋል ናይ ምምሃር እዮም። ኣይተረድኡኹምን? ሓንሳብ ደጊምኩም በልዎ።", // nieuw, nalezen // nagelezen AI 15 dec
+    speakBrave2: "ትሻቐሉ ዶ? እዚ ንቡር እዩ። ግን በልዎ።", // nieuw, nalezen // nagelezen AI 15 dec
+    speakBrave3: "ብፍጹም ክትብልዎ የብልኩምን። ፈትኑ ጥራይ።", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonTitle: "ስለምንታይ ኢኹም ሆላንድኛ ትመሃሩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonHint: "ዝሰማማዓኩም ምረጹ።", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonOwnLabel: "ወይ ናይ ገዛእ ርእስኹም ምኽንያት ጽሓፉ፡", // nieuw, nalezen // nagelezen AI 15 dec
     reasonDone: "ተወዲኡ", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "ስራሐይ ብጽቡቕ ምስራሕ", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "ደቀይ", // nieuw, nalezen // nagelezen AI 28 nov
@@ -296,8 +296,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'ክፉት',
     settingOff: 'ዕጹው',
     sectorGroupMake: 'ምስራሕን ምጽዓንን',
-    sectorGroupCare: "ክንክን፣ ቈልዑን እንስሳን", // nieuw, nalezen
-    sectorGroupShop: 'ድኳን፡ ቤት ብልዕን ምዝንጋዕን', // nieuw, nalezen
+    sectorGroupCare: "ክንክን፣ ቈልዑን እንስሳን", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorGroupShop: 'ድኳን፡ ቤት ብልዕን ምዝንጋዕን', // nieuw, nalezen // nagelezen AI 15 dec
     sectorGroupBuild: 'ህንጻን ቴክኒክን', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'ድምጺ ሰበይቲ',
     voiceMan: 'ድምጺ ሰብኣይ',
@@ -380,7 +380,7 @@ const lang: HelpLanguageSource = {
     toetsPartWords: 'ቃላት', // nieuw, nalezen // nagelezen AI 28 nov
     toetsPartSentences: 'ሓረጋት', // nieuw, nalezen // nagelezen AI 28 nov
     toetsListenAsk: { m: 'ስማዕ። እንታይ ማለት እዩ?', f: 'ስምዒ። እንታይ ማለት እዩ?', x: 'ስምዑ። እንታይ ማለት እዩ?' }, // nieuw, nalezen // nagelezen AI 28 nov
-    toetsNotSure: { m: 'ኣይትፈልጥን ዲኻ? «ኣይፈልጥን» ጠውቕ። ጸገም የብሉን።', f: 'ኣይትፈልጢን ዲኺ? «ኣይፈልጥን» ጠውቒ። ጸገም የብሉን።', x: 'ኣይትፈልጡን ዲኹም? «ኣይፈልጥን» ጠውቑ። ጸገም የብሉን።' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    toetsNotSure: { m: 'ኣይትፈልጥን ዲኻ? «ኣይፈልጥን» ጠውቕ። ጸገም የብሉን።', f: 'ኣይትፈልጢን ዲኺ? «ኣይፈልጥን» ጠውቒ። ጸገም የብሉን።', x: 'ኣይትፈልጡን ዲኹም? «ኣይፈልጥን» ጠውቑ። ጸገም የብሉን።' }, // nieuw, nalezen // nagelezen AI 15 dec
     toetsMicKeep: { m: 'ቅዳሕ ድምጽኻ ኣብዚ ተሌፎን ጥራይ ይጸንሕ። ድሕሪኡ ድምጽኻ ደጊምካ ክትሰምዕ ትኽእል ኢኻ።', f: 'ቅዳሕ ድምጽኺ ኣብዚ ተሌፎን ጥራይ ይጸንሕ። ድሕሪኡ ድምጽኺ ደጊምኪ ክትሰምዒ ትኽእሊ ኢኺ።', x: 'ቅዳሕ ድምጽኹም ኣብዚ ተሌፎን ጥራይ ይጸንሕ። ድሕሪኡ ድምጽኹም ደጊምኩም ክትሰምዑ ትኽእሉ ኢኹም።' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     toetsStartDone: { m: 'ጽቡቕ ጅማሮ! ድሮ እዚ ትፈልጥ ኢኻ።', f: 'ጽቡቕ ጅማሮ! ድሮ እዚ ትፈልጢ ኢኺ።', x: 'ጽቡቕ ጅማሮ! ድሮ እዚ ትፈልጡ ኢኹም።' }, // nieuw, nalezen // nagelezen AI 28 nov
     toetsEndDone: { m: 'ጽቡቕ ገይርካ! ሕጂ እንታይ ከም እትፈልጥ ርአ።', f: 'ጽቡቕ ገይርኪ! ሕጂ እንታይ ከም እትፈልጢ ርኣዪ።', x: 'ጽቡቕ ገይርኩም! ሕጂ እንታይ ከም እትፈልጡ ርኣዩ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
@@ -467,16 +467,16 @@ const lang: HelpLanguageSource = {
     checkVia: 'ብፈተና', // nieuw, nalezen // nagelezen AI 28 nov
     checkUndo: { m: 'ብዘየገድስ ነቶም ትምህርትታት ግበሮም', f: 'ብዘየገድስ ነቶም ትምህርትታት ግበርዮም', x: 'ብዘየገድስ ነቶም ትምህርትታት ግበሩዎም' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     shareInvite: 'ንስራሐይ ሆላንድኛ ብVloertaal እመሃር ኣለኹ። ብነጻ እዩ: {link}', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    briefjeWhat: 'Vloertaal ንስራሕ ሆላንድኛ ንምምሃር ኣፕ እዩ። ብነጻ እዩ።', // nieuw, nalezen
-    briefjeHow: 'ሓጸርቲ ትምህርትታት ኣብ ተሌፎን፡ ብትግርኛ ሓገዝ። ኣካውንት የለን።', // nieuw, nalezen
-    briefjeOpen: { m: 'ኣብ ተሌፎንካ ክፈት:', f: 'ኣብ ተሌፎንኪ ክፈቲ:', x: 'ኣብ ተሌፎንኩም ክፈቱ:' }, // nieuw, nalezen
+    briefjeWhat: 'Vloertaal ንስራሕ ሆላንድኛ ንምምሃር ብናጻ ዝኸውን ኣፕ እዩ።', // nieuw, nalezen (AI-correctie 15 dec 2026)
+    briefjeHow: 'ሓጸርቲ ትምህርትታት ኣብ ተሌፎን፡ ብትግርኛ ሓገዝ። ኣካውንት የለን።', // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeOpen: { m: 'ኣብ ተሌፎንካ ክፈት:', f: 'ኣብ ተሌፎንኪ ክፈቲ:', x: 'ኣብ ተሌፎንኩም ክፈቱ:' }, // nieuw, nalezen // nagelezen AI 15 dec
     workTry: { m: 'ሎሚ ኣብ ስራሕካ ፈትኖ', f: 'ሎሚ ኣብ ስራሕኪ ፈትንዮ', x: 'ሎሚ ኣብ ስራሕ ፈትንዎ' }, // nieuw, nalezen // nagelezen AI 28 nov
     workTryWhen: 'ኩነታት:', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     workTryThen: { m: 'ሽዑ በል:', f: 'ሽዑ በሊ:', x: 'ሽዑ በሉ:' }, // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'ንብጻይ ስራሕ', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCardHint: { m: 'እዚ ንሆላንድኛ ዝዛረብ ብጻይ ስራሕ ኣርእዮ። ከመይ ጌሩ ክሕግዘካ ከም ዝኽእል ተጻሒፉ ኣሎ።', f: 'እዚ ንሆላንድኛ ዝዛረብ ብጻይ ስራሕ ኣርእይዮ። ከመይ ጌሩ ክሕግዘኪ ከም ዝኽእል ተጻሒፉ ኣሎ።', x: 'እዚ ንሆላንድኛ ዝዛረብ ብጻይ ስራሕ ኣርእዩዎ። ከመይ ጌሩ ክሕግዘኩም ከም ዝኽእል ተጻሒፉ ኣሎ።' }, // nieuw, nalezen // nagelezen AI 28 nov
     colleagueShare: { m: 'ናብ ብጻይካ ስደዶ', f: 'ናብ ብጻይኪ ስደድዮ', x: 'ናብ ብጻይኩም ስደዱዎ' }, // nieuw, nalezen // nagelezen AI 28 nov
-    forCoach: 'ንኣሰልጣኒኹም', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    forCoach: 'ንኣሰልጣኒኹም', // nieuw, nalezen // nagelezen AI 15 dec
     rulesInDutch: 'ስራሕ ኣብዚ ከመይ ከም ዝኸይድ፡ ብቐሊል ሆላንድኛ። ተሌፎን ብድምጺ የንብቦ።', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeTextOne: { m: 'ሕጂ ብዙሕ ሆላንድኛ ትፈልጥ ኢኻ። ኣብ ነፍሲ ወከፍ ኣርእስቲ ስራሕ ኣብዚ ከመይ ከም ዝኸይድ እውን ብቐሊል ሆላንድኛ ከተንብብ ትኽእል ኢኻ።', f: 'ሕጂ ብዙሕ ሆላንድኛ ትፈልጢ ኢኺ። ኣብ ነፍሲ ወከፍ ኣርእስቲ ስራሕ ኣብዚ ከመይ ከም ዝኸይድ እውን ብቐሊል ሆላንድኛ ከተንብቢ ትኽእሊ ኢኺ።', x: 'ሕጂ ብዙሕ ሆላንድኛ ትፈልጡ ኢኹም። ኣብ ነፍሲ ወከፍ ኣርእስቲ ስራሕ ኣብዚ ከመይ ከም ዝኸይድ እውን ብቐሊል ሆላንድኛ ከተንብቡ ትኽእሉ ኢኹም።' }, // nieuw, nalezen // nagelezen AI 28 nov
     noHelpLanguage: 'የለን፡ ሆላንድኛ እዛረብ እየ', // nieuw, nalezen // nagelezen AI 28 nov
@@ -487,8 +487,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'ሕጂ ብልቢ፡ ብሆላንድኛ እንታይ ነይሩ?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: { m: 'ቃላት ቅድሚ 2 ሰሙን ወይ ልዕሊኡ፡ ገና {n} ካብ {m} ትፈልጥ ኔርካ።', f: 'ቃላት ቅድሚ 2 ሰሙን ወይ ልዕሊኡ፡ ገና {n} ካብ {m} ትፈልጢ ኔርኪ።', x: 'ቃላት ቅድሚ 2 ሰሙን ወይ ልዕሊኡ፡ ገና {n} ካብ {m} ትፈልጡ ኔርኩም።' }, // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'ግሲ ኣብ ቦታ 2 እዩ።', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'ተወዲኡ: heb ወይ ben ኣብ ቦታ 2፣ ግሲ ኣብ መወዳእታ።', // nieuw, nalezen
-    pastRuleBen: 'ben ምስ ምኻድ፡ ምምጻእን ምጅማርን (gaan, komen, beginnen)፡ ከምኡ እውን ናብ ካልእ ቦታ ምንቅስቓስ።', // nieuw, nalezen
+    pastRule: 'ተወዲኡ: heb ወይ ben ኣብ ቦታ 2፣ ግሲ ኣብ መወዳእታ።', // nieuw, nalezen // nagelezen AI 15 dec
+    pastRuleBen: 'ben ምስ ምኻድ፡ ምምጻእን ምጅማርን (gaan, komen, beginnen)፡ ከምኡ እውን ናብ ካልእ ቦታ ምንቅስቓስ።', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'ነጥቢ', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: { m: 'ኩሉ ነጥብታትካ', f: 'ኩሉ ነጥብታትኪ', x: 'ኩሉ ነጥብታትኩም' }, // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'ሃዋህው', // nieuw, nalezen // nagelezen AI 28 nov
@@ -498,8 +498,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "ኣገልግሎትን ሓለዋን", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "ኣብ ደገ ምስራሕ", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "ክንክን ቈልዑ", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorAnimals: "እንስሳን ጥሪትን", // nieuw, nalezen
-    sectorRecreation: "ሆቴልን ምዝንጋዕን", // nieuw, nalezen
+    sectorAnimals: "እንስሳን ጥሪትን", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorRecreation: "ሆቴልን ምዝንጋዕን", // nieuw, nalezen // nagelezen AI 15 dec
     sectorWaste: "ጎሓፍን ሪሳይክሊንግን", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "ኢንዱስትሪ መግቢ", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "ሓለዋ", // nieuw, nalezen // nagelezen AI 28 nov
@@ -529,7 +529,7 @@ const lang: HelpLanguageSource = {
     geluktDoneOne: { m: 'ጽቡቕ ገይርካ! ቀዳማይ ሓረግካ ኣብ ስራሕ ሰሊጡ።', f: 'ጽቡቕ ገይርኪ! ቀዳማይ ሓረግኪ ኣብ ስራሕ ሰሊጡ።', x: 'ጽቡቕ ስራሕ! ቀዳማይ ሓረግ ኣብ ስራሕ ሰሊጡ።' }, // nieuw, nalezen // nagelezen AI 28 nov
     geluktWhere: { m: 'ኣብ ምድላዋት ክትረኽቦም ትኽእል።', f: 'ኣብ ምድላዋት ክትረኽብዮም ትኽእሊ።', x: 'ኣብ ምድላዋት ይርከቡ።' }, // nieuw, nalezen // nagelezen AI 28 nov
     geluktTitle: 'ኣብ ስራሕ ሰሊጡ', // nieuw, nalezen // nagelezen AI 28 nov
-    geluktListHint: { m: 'ነዞም ሓረጋት ኣብ ስራሕ ኢልካዮም።', f: 'ነዞም ሓረጋት ኣብ ስራሕ ኢልኪዮም።', x: 'ነዞም ሓረጋት ኣብ ስራሕ ኢልኩምዎም።' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    geluktListHint: { m: 'ነዞም ሓረጋት ኣብ ስራሕ ኢልካዮም።', f: 'ነዞም ሓረጋት ኣብ ስራሕ ኢልኪዮም።', x: 'ነዞም ሓረጋት ኣብ ስራሕ ኢልኩምዎም።' }, // nieuw, nalezen // nagelezen AI 15 dec
     nextMinutesN: 'ኣስታት {n} ደቒቕ', // nieuw, nalezen // nagelezen AI 28 nov
     saveFailed: 'ምዕባለኹም ኣይተዓቀበን። ተሌፎንኩም መሊኡ ድዩ? ቁሩብ ቦታ ግበሩ። ወይ ኣብ ምድላዋት: «ምዕባለኹም ዓቅቡ»።', // nieuw, nalezen // nagelezen AI 28 nov
     bewaarNudge: { m: 'ተሌፎንካ ገለ ግዜ ምዕባለኻ ክድምስሶ ይኽእል። ስለዚ ቅዳሕ ዓቅብ።', f: 'ተሌፎንኪ ገለ ግዜ ምዕባለኺ ክድምስሶ ይኽእል። ስለዚ ቅዳሕ ዓቅቢ።', x: 'ተሌፎንኩም ገለ ግዜ ምዕባለኹም ክድምስሶ ይኽእል። ስለዚ ቅዳሕ ዓቅቡ።' }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -543,40 +543,40 @@ const lang: HelpLanguageSource = {
     sceneTitle: { m: 'ኣብ ቦታ ስራሕ ስማዕ', f: 'ኣብ ቦታ ስራሕ ስምዒ', x: 'ኣብ ቦታ ስራሕ ስምዑ' }, // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: { m: 'ከም ኣብ ስራሕ ጫውጫው ኣሎ። ስማዕ። ድሕሪኡ ሕቶታት ይመጹ።', f: 'ከም ኣብ ስራሕ ጫውጫው ኣሎ። ስምዒ። ድሕሪኡ ሕቶታት ይመጹ።', x: 'ከም ኣብ ስራሕ ጫውጫው ኣሎ። ስምዑ። ድሕሪኡ ሕቶታት ይመጹ።' }, // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: { m: 'ነታ ምልክት ዘለዋ ቃል ኣብ መጀመርታ ኣቐምጣ', f: 'ነታ ምልክት ዘለዋ ቃል ኣብ መጀመርታ ኣቐምጥያ', x: 'ነታ ምልክት ዘለዋ ቃል ኣብ መጀመርታ ኣቐምጥዋ' }, // nieuw, nalezen // nagelezen AI 28 nov
-    buildPast: { m: 'ተወዲኡ! ከም ዝተወድአ ተዛረብ', f: 'ተወዲኡ! ከም ዝተወድአ ተዛረቢ', x: 'ተወዲኡ! ከም ዝተወድአ ተዛረቡ' }, // nieuw, nalezen
+    buildPast: { m: 'ተወዲኡ! ከም ዝተወድአ ተዛረብ', f: 'ተወዲኡ! ከም ዝተወድአ ተዛረቢ', x: 'ተወዲኡ! ከም ዝተወድአ ተዛረቡ' }, // nieuw, nalezen // nagelezen AI 15 dec
     bridgeTitle: 'ሕግታት ስራሕ', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: { m: 'ሕጂ ብዙሕ ሆላንድኛ ትፈልጥ ኢኻ። ሕግታት ስራሕ እውን ክትመሃር ትደሊዶ? ሽዑ ኩሉ ብሆላንድኛ እዩ።', f: 'ሕጂ ብዙሕ ሆላንድኛ ትፈልጢ ኢኺ። ሕግታት ስራሕ እውን ክትመሃሪ ትደልዪ ዶ? ሽዑ ኩሉ ብሆላንድኛ እዩ።', x: 'ሕጂ ብዙሕ ሆላንድኛ ትፈልጡ ኢኹም። ሕግታት ስራሕ እውን ክትመሃሩ ትደልዩዶ? ሽዑ ኩሉ ብሆላንድኛ እዩ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     bridgeGo: { m: 'እወ፡ ኣርእየኒ', f: 'እወ፡ ኣርእይኒ', x: 'እወ፡ ኣርእዩኒ' }, // nieuw, nalezen // nagelezen AI 28 nov
     klankTitle: 'ብኸመይ ይበሃል?', // nieuw, nalezen // nagelezen AI 28 nov
-    klankHint: 'ሓደ ድምጺ ጠውቑ። ኣፍኩም ብኸመይ ከም ዝገብሮ ርኣዩ።', // nieuw, nalezen (AI-correctie 28 nov 2026)
-    klankSpeed: 'ቅልጣፈ', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    klankHint: 'ሓደ ድምጺ ጠውቑ። ኣፍኩም ብኸመይ ከም ዝገብሮ ርኣዩ።', // nieuw, nalezen // nagelezen AI 15 dec
+    klankSpeed: 'ቅልጣፈ', // nieuw, nalezen // nagelezen AI 15 dec
     klankScrub: 'ቃል፡ ድምጺ ብድምጺ', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'ድምጺ', // nieuw, nalezen // nagelezen AI 28 nov
-    cueMouth: 'ኣፍ', // nieuw, nalezen
-    cueLips: 'ከናፍር', // nieuw, nalezen
-    cueTongue: 'መልሓስ', // nieuw, nalezen
-    cueLength: 'ንውሓት', // nieuw, nalezen
-    cueJawClosed: 'ዳርጋ ዕጹው', // nieuw, nalezen
-    cueJawHalf: 'ፍርቂ ክፉት', // nieuw, nalezen
-    cueJawOpen: 'ብዙሕ ክፉት', // nieuw, nalezen
-    cueLipsForward: 'ክቡብ፡ ናብ ቅድሚት', // nieuw, nalezen
-    cueLipsRound: 'ቁሩብ ክቡብ', // nieuw, nalezen
-    cueLipsWideTight: 'ሰፊሕን ዝተወጠረን', // nieuw, nalezen
-    cueLipsWide: 'ሰፊሕ', // nieuw, nalezen
-    cueLipsRelaxed: 'ልሕሉሕ', // nieuw, nalezen
-    cueHigh: 'ላዕሊ', // nieuw, nalezen
-    cueMid: 'ኣብ ማእከል', // nieuw, nalezen
-    cueLow: 'ታሕቲ', // nieuw, nalezen
-    cueFront: 'ኣብ ቅድሚት', // nieuw, nalezen
-    cueBack: 'ኣብ ድሕሪት', // nieuw, nalezen
-    cueShort: 'ሓጺር', // nieuw, nalezen
-    cueLong: 'ነዊሕ', // nieuw, nalezen
+    cueMouth: 'ኣፍ', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLips: 'ከናፍር', // nieuw, nalezen // nagelezen AI 15 dec
+    cueTongue: 'መልሓስ', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLength: 'ንውሓት', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawClosed: 'ዳርጋ ዕጹው', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawHalf: 'ፍርቂ ክፉት', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawOpen: 'ብዙሕ ክፉት', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsForward: 'ክቡብ፡ ናብ ቅድሚት', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRound: 'ቁሩብ ክቡብ', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWideTight: 'ሰፊሕን ዝተወጠረን', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWide: 'ሰፊሕ', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRelaxed: 'ልሕሉሕ', // nieuw, nalezen // nagelezen AI 15 dec
+    cueHigh: 'ላዕሊ', // nieuw, nalezen // nagelezen AI 15 dec
+    cueMid: 'ኣብ ማእከል', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLow: 'ታሕቲ', // nieuw, nalezen // nagelezen AI 15 dec
+    cueFront: 'ኣብ ቅድሚት', // nieuw, nalezen // nagelezen AI 15 dec
+    cueBack: 'ኣብ ድሕሪት', // nieuw, nalezen // nagelezen AI 15 dec
+    cueShort: 'ሓጺር', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLong: 'ነዊሕ', // nieuw, nalezen // nagelezen AI 15 dec
     commLabel: "ምዝርራብ", // nieuw, nalezen // nagelezen AI 28 nov
     // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
-    readEasyTitle: { m: "ብቋንቋኻ ብቐሊሉ ተንብብ ዶ?", f: "ብቋንቋኺ ብቐሊሉ ተንብቢ ዶ?", x: "ብቋንቋኹም ብቐሊሉ ተንብቡ ዶ?" }, // nieuw, nalezen
-    readEasyHint: { m: "እንተዘይኮይኑ፡ ብቋንቋኻ ዝያዳ ክትሰምዕ ኢኻ።", f: "እንተዘይኮይኑ፡ ብቋንቋኺ ዝያዳ ክትሰምዒ ኢኺ።", x: "እንተዘይኮይኑ፡ ብቋንቋኹም ዝያዳ ክትሰምዑ ኢኹም።" }, // nieuw, nalezen
-    readEasyYes: "እወ፡ ብቐሊሉ የንብብ", // nieuw, nalezen
-    readEasyNo: "ኣይፋል፡ ኣንብበለይ", // nieuw, nalezen
+    readEasyTitle: { m: "ብቋንቋኻ ብቐሊሉ ተንብብ ዶ?", f: "ብቋንቋኺ ብቐሊሉ ተንብቢ ዶ?", x: "ብቋንቋኹም ብቐሊሉ ተንብቡ ዶ?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyHint: { m: "እንተዘይኮይኑ፡ ብቋንቋኻ ዝያዳ ክትሰምዕ ኢኻ።", f: "እንተዘይኮይኑ፡ ብቋንቋኺ ዝያዳ ክትሰምዒ ኢኺ።", x: "እንተዘይኮይኑ፡ ብቋንቋኹም ዝያዳ ክትሰምዑ ኢኹም።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyYes: "እወ፡ ብቐሊሉ የንብብ", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyNo: "ኣይፋል፡ ኣንብበለይ", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -750,11 +750,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': { m: 'ፈትኖ ጥራይ፡ ቀሊል እዩ።', f: 'ፈትንዮ ጥራይ፡ ቀሊል እዩ።' },
     'c.notyet.a': 'ቅድም ገይርካ ከተርእየኒ ትኽእል ዲኻ?',
     'c.things.q': 'እዚ ሳጹን ናበይ ይኸይድ?',
-    'c.things.a': 'እዚ ሳጹን ኣብ ልዕሊ ፓለት ይኸይድ።', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.q': 'ጸጋም ድዩ ወይስ የማን?', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.a': 'የማን እዩ፣ ኣብ ጥቓ መደርደሪ።', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.things.a': 'እዚ ሳጹን ኣብ ልዕሊ ፓለት ይኸይድ።', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.q': 'ጸጋም ድዩ ወይስ የማን?', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.a': 'የማን እዩ፣ ኣብ ጥቓ መደርደሪ።', // nieuw, nalezen // nagelezen AI 15 dec
     'c.shift.q': { m: 'ፈረቓኻ መዓስ ይጅምር?', f: 'ፈረቓኺ መዓስ ይጅምር?', x: 'ፈረቓኹም መዓስ ይጅምር?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
-    'c.shift.a': 'ፈረቓይ ጽባሕ ሰዓት 7:00 ይጅምር።', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.shift.a': 'ፈረቓይ ጽባሕ ሰዓት 7:00 ይጅምር።', // nieuw, nalezen // nagelezen AI 15 dec
     'c.sick.q': { m: 'ሓሚምካ ዲኻ?', f: 'ሓሚምኪ ዲኺ?', x: 'ሓሚምኩም ዲኹም?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     'c.sick.a': 'እወ፣ ሎሚ ኣብ ገዛ እጸንሕ።',
     // Emergency phrases (phrasebook only)
@@ -772,7 +772,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "እዚ ኣቕሓ ጎዲሉ ኣሎ። እቲ ክፍሊ ጥርሑ እዩ።", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "እቲ ስቲከር ኣብ ልዕሊ እቲ ሳጹን ክኸውን ኣለዎ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "ኣየናይ ቦታ እዩ?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "ኮሪደር ሰለስተ፡ ክፍሊ ዓሰርተው ክልተ እዩ።", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.picking.a': "ኮሪደር ሰለስተ፡ ክፍሊ ዓሰርተው ክልተ እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
     'l.loading': "ምጽዓንን ምርጋፍን", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "ናይ ጽዕነት መኪና", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "ዘዋሪ መኪና", // nieuw, nalezen // nagelezen AI 28 nov
@@ -848,30 +848,30 @@ const lang: HelpLanguageSource = {
     'c.callhelp.q': { m: "ክትዛረቦ ከለኻ ይምልስ ድዩ?", f: "ክትዛረብዮ ከለኺ ይምልስ ድዩ?", x: "ክትዛረብዎ ከለኹም ይምልስ ድዩ?" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "ኣይፋል። ኣይምልስን እዩ።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'l.lift': "ብድሕንነት ምልዓል", // nieuw, nalezen
-    'w.knieen': "ኣብራኽ (ብርኪታት)", // nieuw, nalezen
-    'w.buigen': "ምዕጻፍ", // nieuw, nalezen
-    'w.rechtop': "ቀጥ ኢሉ (ሕቖ ቀጥ ዝበለ)", // nieuw, nalezen
-    'w.dichtbij': "ቀረባ (ኣብ ጥቓ ሰብነት)", // nieuw, nalezen
-    'w.hulpmiddel': "መሐገዚ (ከቢድ ስራሕ ዝሰርሕ ዓረብያ ወይ ሊፍት)", // nieuw, nalezen
-    'w.tegelijk': "ብሓንሳብ", // nieuw, nalezen
-    's.lift.1': { m: "ኣብራኽካ ዕጸፍ። ሕቖኻ ቀጥ ኣብሎ።", f: "ኣብራኽኪ ዕጸፊ። ሕቖኺ ቀጥ ኣብልዮ።", x: "ኣብራኽኩም ዕጸፉ። ሕቖኹም ቀጥ ኣብልዎ።" }, // nieuw, nalezen
-    's.lift.2': { m: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትካ ሓዞ።", f: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትኪ ሓዝዮ።", x: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትኩም ሓዝዎ።" }, // nieuw, nalezen
-    's.lift.3': "እዚ ሳጹን ኣዝዩ ከቢድ እዩ። ቁሩብ ክትሕግዙኒ ትኽእሉ ዶ?", // nieuw, nalezen
-    'c.lift.q': "ብሓባር ንልዓሎ ዶ?", // nieuw, nalezen
-    'c.lift.a': "እወ። ኣብ ሰለስተ ብሓንሳብ ንልዕሎ።", // nieuw, nalezen
-    'l.nearmiss': "ምጥንቃቕን ምሕባርን", // nieuw, nalezen
-    'w.onveilig': "ውሑስ ዘይኮነ", // nieuw, nalezen
-    'w.waarschuwen': "ምጥንቃቕ (ንሰብ)", // nieuw, nalezen
-    'w.bijnaongeluk': "ቁሩብ ተሪፉዎ ዝነበረ ሓደጋ (ዳርጋ ኣጋጢሙ፡ ዝተጎድአ ሰብ የለን)", // nieuw, nalezen
-    'w.snoer': "ገመድ ኤለክትሪክ (ናይ ማሽን ወይ መብራህቲ)", // nieuw, nalezen
-    'w.plas': "ዝፈሰሰ ማይ (ማይ ወይ ዘይቲ ኣብ መሬት)", // nieuw, nalezen
-    'w.omvallen': "ምውዳቕ", // nieuw, nalezen
-    's.nearmiss.1': { m: "ተጠንቀቕ፡ ኣብ መሬት ገመድ ኤለክትሪክ ኣሎ።", f: "ተጠንቀቒ፡ ኣብ መሬት ገመድ ኤለክትሪክ ኣሎ።", x: "ተጠንቀቑ፡ ኣብ መሬት ገመድ ኤለክትሪክ ኣሎ።" }, // nieuw, nalezen
-    's.nearmiss.2': "እቲ ተደሪቡ ዘሎ ኣቕሓ ክወድቕ ቀሪቡ ኣሎ።", // nieuw, nalezen
-    's.nearmiss.3': "ብዛዕባ ቁሩብ ተሪፉዎ ዝነበረ ሓደጋ ክሕብር እደሊ።", // nieuw, nalezen
-    'c.nearmiss.q': "ዝተጎድአ ሰብ ኣሎ ድዩ?", // nieuw, nalezen
-    'c.nearmiss.a': "የለን፡ ግን ቁሩብ ተሪፉዎ ነይሩ።", // nieuw, nalezen
+    'l.lift': "ብድሕንነት ምልዓል", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knieen': "ኣብራኽ (ብርኪታት)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.buigen': "ምዕጻፍ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtop': "ቀጥ ኢሉ (ሕቖ ቀጥ ዝበለ)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dichtbij': "ቀረባ (ኣብ ጥቓ ሰብነት)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hulpmiddel': "መሐገዚ (ከቢድ ስራሕ ዝሰርሕ ዓረብያ ወይ ሊፍት)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tegelijk': "ብሓንሳብ", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.1': { m: "ኣብራኽካ ዕጸፍ። ሕቖኻ ቀጥ ኣብሎ።", f: "ኣብራኽኪ ዕጸፊ። ሕቖኺ ቀጥ ኣብልዮ።", x: "ኣብራኽኩም ዕጸፉ። ሕቖኹም ቀጥ ኣብልዎ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.2': { m: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትካ ሓዞ።", f: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትኪ ሓዝዮ።", x: "ነቲ ሳጹን ኣብ ጥቓ ሰብነትኩም ሓዝዎ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.3': "እዚ ሳጹን ኣዝዩ ከቢድ እዩ። ቁሩብ ክትሕግዙኒ ትኽእሉ ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.q': "ብሓባር ንልዓሎ ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.a': "እወ። ኣብ ሰለስተ ብሓንሳብ ንልዕሎ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.nearmiss': "ምጥንቃቕን ምሕባርን", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.onveilig': "ውሑስ ዘይኮነ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarschuwen': "ምጥንቃቕ (ንሰብ)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bijnaongeluk': "ቁሩብ ተሪፉዎ ዝነበረ ሓደጋ (ዳርጋ ኣጋጢሙ፡ ዝተጎድአ ሰብ የለን)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.snoer': "ገመድ ኤለክትሪክ (ናይ ማሽን ወይ መብራህቲ)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.plas': "ዝፈሰሰ ማይ (ማይ ወይ ዘይቲ ኣብ መሬት)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omvallen': "ምውዳቕ", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.1': { m: "ተጠንቀቕ፡ ኣብ መሬት ገመድ ኤለክትሪክ ኣሎ።", f: "ተጠንቀቒ፡ ኣብ መሬት ገመድ ኤለክትሪክ ኣሎ።", x: "ተጠንቀቑ፡ ኣብ መሬት ገመድ ኤለክትሪክ ኣሎ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.2': "እቲ ተደሪቡ ዘሎ ኣቕሓ ክወድቕ ቀሪቡ ኣሎ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.3': "ብዛዕባ ቁሩብ ተሪፉዎ ዝነበረ ሓደጋ ክሕብር እደሊ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.q': "ዝተጎድአ ሰብ ኣሎ ድዩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a': "የለን፡ ግን ቁሩብ ተሪፉዎ ነይሩ።", // nieuw, nalezen // nagelezen AI 15 dec
     'l.roster': { m: "መደብ ስራሕካ", f: "መደብ ስራሕኪ", x: "መደብ ስራሕኩም" }, // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "ሰሙናዊ መደብ ስራሕ (ኣብዚ ሰሙን መን መዓስ ከም ዝሰርሕ)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "ኣፕ መደብ ስራሕ (ፈረቓታት ስራሕ ኣብ ተሌፎን)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -895,7 +895,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "ሎሚ ሓደ ሰዓት ኣቐዲመ ክኸይድ ይኽእል ዶ?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "ሽዱሽተ መዓልቲ ብተኸታታሊ ሰሪሐ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': { m: "ዕረፍቲ ምሳሕካ መዓስ እዩ?", f: "ዕረፍቲ ምሳሕኪ መዓስ እዩ?", x: "ዕረፍቲ ምሳሕኩም መዓስ እዩ?" }, // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "ዕረፍቲ ምሳሐይ ሰዓት ዓሰርተው ክልተ እዩ። ፍርቂ ሰዓት ኣለኒ።", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.breaks.a': "ዕረፍቲ ምሳሐይ ሰዓት ዓሰርተው ክልተ እዩ። ፍርቂ ሰዓት ኣለኒ።", // nieuw, nalezen // nagelezen AI 15 dec
     // eight new lessons (26 November 2026).
     'l.firstweeks': { m: "ቀዳሞት ሰሙናትካ", f: "ቀዳሞት ሰሙናትኪ", x: "ቀዳሞት ሰሙናትኩም" }, // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': { m: "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረካ)", f: "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረኪ)", x: "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረኩም)" }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -922,87 +922,87 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': { m: "ንቑሩብ ብሪች ትራክ ክትዝውር ትኽእል ዶ?", f: "ንቑሩብ ብሪች ትራክ ክትዝውሪ ትኽእሊ ዶ?", x: "ንቑሩብ ብሪች ትራክ ክትዝውሩ ትኽእሉ ዶ?" }, // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "ኣይፋል፡ ኣይፍቀደለይን እዩ። ስልጠና የብለይን።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "(ምድጋም) መሰረታት", // nieuw, nalezen
-    'l.pronouns': "ኣነ፡ ንስኻ፡ ንሕና፡ ንሳቶም", // nieuw, nalezen
-    'w.ik': "ኣነ", // nieuw, nalezen
-    'w.jij': "ንስኻ፡ ንስኺ (ከምኡ ውን: je)", // nieuw, nalezen
-    'w.wij': "ንሕና (ከምኡ ውን: we)", // nieuw, nalezen
-    'w.ze': "ንሳቶም (ከምኡ ውን: ze)", // nieuw, nalezen
-    's.pronouns.1': "ኣነ Jada እየ። ንስኹም መን ኢኹም?", // nieuw, nalezen
-    's.pronouns.2': "ንሕና ብጾት ስራሕ ኢና።", // nieuw, nalezen
-    's.pronouns.3': "ንሳቶም ይሕግዙኒ።", // nieuw, nalezen
-    'c.pronouns.q': "ንሳቶም ሓደስቲ ድዮም?", // nieuw, nalezen
-    'c.pronouns.a': "እወ። ንሕና ንሕግዞም ኣለና።", // nieuw, nalezen
-    'l.haveandbe': "ኣነ እየ፡ ኣነ ኣለኒ", // nieuw, nalezen
-    'w.ikben': "ኣነ እየ (ካብ zijn: ምዃን)", // nieuw, nalezen
-    'w.ikheb': "ኣለኒ (ካብ hebben: ምህላው)", // nieuw, nalezen
-    'w.niet': "ኣይ…ን (ኣሉታ)", // nieuw, nalezen
-    'w.geen': "ዋላ ሓደ … የብለይን (ቅድሚ ነገር: geen tijd = ግዜ የብለይን)", // nieuw, nalezen
-    's.haveandbe.1': "ግዜ የብለይን።", // nieuw, nalezen
-    's.haveandbe.2': "ኣነ ሓላፊ ኣይኮንኩን።", // nieuw, nalezen
-    's.haveandbe.3': "ሕጂ እየ ጀሚረ። ገና buddy የብለይን።", // nieuw, nalezen
-    'c.haveandbe.q': "ቁሩብ ግዜ ኣለኩም ድዩ?", // nieuw, nalezen
-    'c.haveandbe.a': "ኣይፋል፡ ይቕሬታ። ሕጂ ግዜ የብለይን።", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.onetofour': "ካብ ሓደ ክሳብ ኣርባዕተ", // nieuw, nalezen
-    'w.een': "ሓደ (1)", // nieuw, nalezen
-    'w.twee': "ክልተ (2)", // nieuw, nalezen
-    'w.drie': "ሰለስተ (3)", // nieuw, nalezen
-    'w.vier': "ኣርባዕተ (4)", // nieuw, nalezen
-    's.onetofour.1': "ክልተ ብጾት ስራሕ ኣለዉኒ።", // nieuw, nalezen
-    's.onetofour.2': "ሓደ ሓላፊ ኣለና።", // nieuw, nalezen
-    's.onetofour.3': "ሓደ፡ ክልተ፡ ሰለስተ፡ ኣርባዕተ፡ ልክዕ እዩ።", // nieuw, nalezen
-    'c.onetofour.q': "ሰለስተ ኢኹም ዶ?", // nieuw, nalezen
-    'c.onetofour.a': "ኣይፋል፡ ኣርባዕተ ኢና።", // nieuw, nalezen
-    'l.mustcan': "ግድን እዩ፡ ይኽእል እየ", // nieuw, nalezen
-    'w.ikmoet': "ግድን እዩ (ካብ moeten)", // nieuw, nalezen
-    'w.ikkan': "ይኽእል እየ (ካብ kunnen)", // nieuw, nalezen
-    'w.ikwil': "ደልየ (ካብ willen)", // nieuw, nalezen
-    'w.ikmag': "ይፍቀደለይ እዩ (ካብ mogen)", // nieuw, nalezen
-    's.mustcan.1': "ናብ ሽቓቕ ክኸይድ ኣለኒ።", // nieuw, nalezen
-    's.mustcan.2': "ክረኽቦ ኣይከኣልኩን።", // nieuw, nalezen
-    's.mustcan.3': "ክሕግዝ ደልየ። ይፍቀድ ድዩ?", // nieuw, nalezen
-    'c.mustcan.q': "ክትሕግዙኒ ትኽእሉ ዶ?", // nieuw, nalezen
-    'c.mustcan.a': "እወ፡ ይከኣል። እንታይ ክገብር ኣለኒ?", // nieuw, nalezen
-    'l.fivetoeight': "ካብ ሓሙሽተ ክሳብ ሸሞንተ", // nieuw, nalezen
-    'w.vijf': "ሓሙሽተ (5)", // nieuw, nalezen
-    'w.zes': "ሽዱሽተ (6)", // nieuw, nalezen
-    'w.zeven': "ሸውዓተ (7)", // nieuw, nalezen
-    'w.acht': "ሸሞንተ (8)", // nieuw, nalezen
-    's.fivetoeight.1': "ሰዓት ሸውዓተ እጅምር።", // nieuw, nalezen
-    's.fivetoeight.2': "ሽዱሽተን ክልተን ሸሞንተ እዩ።", // nieuw, nalezen
-    's.fivetoeight.3': "ካልእ ሓሙሽተ ግዜ።", // nieuw, nalezen
-    'c.fivetoeight.q': "ሎሚ ክንደይ ብጾት ስራሕ ኣለዉ?", // nieuw, nalezen
-    'c.fivetoeight.a': "ሸሞንተ ኢና: ሸውዓተ ብጾት ስራሕን ኣነን።", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.ninetotwelve': "ካብ ትሽዓተ ክሳብ ዓሰርተ ክልተ", // nieuw, nalezen
-    'w.negen': "ትሽዓተ (9)", // nieuw, nalezen
-    'w.tien': "ዓሰርተ (10)", // nieuw, nalezen
-    'w.elf': "ዓሰርተ ሓደ (11)", // nieuw, nalezen
-    'w.twaalf': "ዓሰርተ ክልተ (12)", // nieuw, nalezen
-    's.ninetotwelve.1': "ሰዓት ዓሰርተ ክልተ ኣብዚ እኸውን።", // nieuw, nalezen
-    's.ninetotwelve.2': "ዓሰርተ ሓደ ድዩ ዓሰርተ ክልተ? በጃኹም ሓንሳብ ደጊምኩም።", // nieuw, nalezen
-    's.ninetotwelve.3': "ዓሰርተ ኢና።", // nieuw, nalezen
-    'c.ninetotwelve.q': "ሰዓት ዓሰርተ ትጅምሩ ዶ?", // nieuw, nalezen
-    'c.ninetotwelve.a': "ኣይፋል፡ ሰዓት ትሽዓተ እየ ዝጅምር።", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.fourteen': "ካብ ዓሰርተ ኣርባዕተ ክሳብ ዓሰርተ ሸሞንተ", // nieuw, nalezen
-    'w.veertien': "ዓሰርተ ኣርባዕተ (14)", // nieuw, nalezen
-    'w.vijftien': "ዓሰርተ ሓሙሽተ (15)", // nieuw, nalezen
-    'w.zestien': "ዓሰርተ ሽዱሽተ (16)", // nieuw, nalezen
-    'w.achttien': "ዓሰርተ ሸሞንተ (18)", // nieuw, nalezen
-    's.fourteen.1': "ዓሰርተ ሓሙሽተ ሰዓት እሰርሕ።", // nieuw, nalezen
-    's.fourteen.2': "ኣይፋል፡ ዓሰርተ ሽዱሽተ ኣይኮነን: ዓሰርተ ኣርባዕተ።", // nieuw, nalezen
-    's.fourteen.3': "ዓሰርተ ሽዱሽተ ብጾት ስራሕ ኢና።", // nieuw, nalezen
-    'c.fourteen.q': "ዕድሜኹም ክንደይ እዩ?", // nieuw, nalezen
-    'c.fourteen.a': "ዓሰርተ ሸሞንተ ዓመተይ እየ።", // nieuw, nalezen
-    'l.twenty': "ዕስራ፡ ብዙሕ፡ ዝበለጸ", // nieuw, nalezen
-    'w.negentien': "ዓሰርተ ትሽዓተ (19)", // nieuw, nalezen
-    'w.twintig': "ዕስራ (20)", // nieuw, nalezen
-    'w.veel': "ብዙሕ", // nieuw, nalezen
-    'w.meerdan': "ካብ … ንላዕሊ", // nieuw, nalezen
-    's.twenty.1': "ዕስራ ካብ ዓሰርተ ይበዝሕ።", // nieuw, nalezen
-    's.twenty.2': "ብዙሕ ሕቶታት ኣለኒ።", // nieuw, nalezen
-    's.twenty.3': "ዓሰርተ ትሽዓተ ዓመተይ እየ፡ ዕስራ ኣይኮንኩን።", // nieuw, nalezen
-    'c.twenty.q': "ብዙሕ ስራሕ ድዩ?", // nieuw, nalezen
-    'c.twenty.a': "እወ፡ ብዙሕ። ግን ከቢድ ኣይኮነን።", // nieuw, nalezen
+    'u.basis': "(ምድጋም) መሰረታት", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.pronouns': "ኣነ፡ ንስኻ፡ ንሕና፡ ንሳቶም", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ik': "ኣነ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.jij': "ንስኻ፡ ንስኺ (ከምኡ’ውን: je)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'w.wij': "ንሕና (ከምኡ’ውን: we)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'w.ze': "ንሳቶም (ከምኡ’ውን: ze)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.pronouns.1': "ኣነ Jada እየ። ንስኹም መን ኢኹም?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.2': "ንሕና ብጾት ስራሕ ኢና።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.3': "ንሳቶም ይሕግዙኒ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.q': "ንሳቶም ሓደስቲ ድዮም?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.a': "እወ። ንሕና ንሕግዞም ኣለና።", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.haveandbe': "ኣነ እየ፡ ኣነ ኣለኒ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikben': "ኣነ እየ (ካብ zijn: ምዃን)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikheb': "ኣለኒ (ካብ hebben: ምህላው)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.niet': "ኣይ…ን (ኣሉታ)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geen': "ዋላ ሓደ … የብለይን (ቅድሚ ነገር: geen tijd = ግዜ የብለይን)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.1': "ግዜ የብለይን።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.2': "ኣነ ሓላፊ ኣይኮንኩን።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.3': "ሕጂ እየ ጀሚረ። ገና buddy የብለይን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.q': "ቁሩብ ግዜ ኣለኩም ድዩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a': "ኣይፋል፡ ይቕሬታ። ሕጂ ግዜ የብለይን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.onetofour': "ካብ ሓደ ክሳብ ኣርባዕተ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.een': "ሓደ (1)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twee': "ክልተ (2)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.drie': "ሰለስተ (3)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vier': "ኣርባዕተ (4)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.1': "ክልተ ብጾት ስራሕ ኣለዉኒ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.2': "ሓደ ሓላፊ ኣለና።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.3': "ሓደ፡ ክልተ፡ ሰለስተ፡ ኣርባዕተ፡ ልክዕ እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.q': "ሰለስተ ኢኹም ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a': "ኣይፋል፡ ኣርባዕተ ኢና።", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.mustcan': "ግድን እዩ፡ እኽእል እየ", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'w.ikmoet': "ግድን እዩ (ካብ moeten)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikkan': "እኽእል እየ (ካብ kunnen)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'w.ikwil': "ደልየ (ካብ willen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmag': "ይፍቀደለይ እዩ (ካብ mogen)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.1': "ናብ ሽቓቕ ክኸይድ ኣለኒ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.2': "ክረኽቦ ኣይከኣልኩን።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.3': "ክሕግዝ ደልየ። ይፍቀድ ድዩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.q': "ክትሕግዙኒ ትኽእሉ ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a': "እወ፡ ይከኣል። እንታይ ክገብር ኣለኒ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fivetoeight': "ካብ ሓሙሽተ ክሳብ ሸሞንተ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijf': "ሓሙሽተ (5)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zes': "ሽዱሽተ (6)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zeven': "ሸውዓተ (7)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.acht': "ሸሞንተ (8)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.1': "ሰዓት ሸውዓተ እጅምር።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.2': "ሽዱሽተን ክልተን ሸሞንተ እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.3': "ካልእ ሓሙሽተ ግዜ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.q': "ሎሚ ክንደይ ብጾት ስራሕ ኣለዉ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a': "ሸሞንተ ኢና: ሸውዓተ ብጾት ስራሕን ኣነን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.ninetotwelve': "ካብ ትሽዓተ ክሳብ ዓሰርተ ክልተ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negen': "ትሽዓተ (9)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tien': "ዓሰርተ (10)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.elf': "ዓሰርተ ሓደ (11)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twaalf': "ዓሰርተ ክልተ (12)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.1': "ሰዓት ዓሰርተ ክልተ ኣብዚ እኸውን።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.2': "ዓሰርተ ሓደ ድዩ ዓሰርተ ክልተ? በጃኹም ሓንሳብ ደጊምኩም።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.3': "ዓሰርተ ኢና።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.q': "ሰዓት ዓሰርተ ትጅምሩ ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a': "ኣይፋል፡ ሰዓት ትሽዓተ እየ ዝጅምር።", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fourteen': "ካብ ዓሰርተ ኣርባዕተ ክሳብ ዓሰርተ ሸሞንተ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veertien': "ዓሰርተ ኣርባዕተ (14)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijftien': "ዓሰርተ ሓሙሽተ (15)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zestien': "ዓሰርተ ሽዱሽተ (16)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.achttien': "ዓሰርተ ሸሞንተ (18)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.1': "ዓሰርተ ሓሙሽተ ሰዓት እሰርሕ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.2': "ኣይፋል፡ ዓሰርተ ሽዱሽተ ኣይኮነን: ዓሰርተ ኣርባዕተ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.3': "ዓሰርተ ሽዱሽተ ብጾት ስራሕ ኢና።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.q': "ዕድሜኹም ክንደይ እዩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a': "ዓሰርተ ሸሞንተ ዓመተይ እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.twenty': "ዕስራ፡ ብዙሕ፡ ዝያዳ", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'w.negentien': "ዓሰርተ ትሽዓተ (19)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twintig': "ዕስራ (20)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veel': "ብዙሕ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meerdan': "ካብ … ንላዕሊ", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.1': "ዕስራ ካብ ዓሰርተ ይበዝሕ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.2': "ብዙሕ ሕቶታት ኣለኒ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.3': "ዓሰርተ ትሽዓተ ዓመተይ እየ፡ ዕስራ ኣይኮንኩን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.q': "ብዙሕ ስራሕ ድዩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a': "እወ፡ ብዙሕ። ግን ከቢድ ኣይኮነን።", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

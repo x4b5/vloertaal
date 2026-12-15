@@ -43,117 +43,117 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    "be.w.huisartsenpost": "ናይ ምሸት፡ ለይትን ቀዳመ-ሰንበትን ቤት ሕክምና ሓኪም ስድራ (huisartsenwachtpost)", // nieuw, nalezen
-    "be.c.doctor.q": "Huisartsenwachtpost፡ እንታይ ክሕግዘኩም እኽእል?", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    "be.w.premie": "ክፍሊት ኣባልነት (ንziekenfonds ትኸፍልዎ)", // nieuw, nalezen
+    "be.w.huisartsenpost": "ናይ ምሸት፡ ለይትን ቀዳመ-ሰንበትን ቤት ሕክምና ሓኪም ስድራ (huisartsenwachtpost)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.q": "Huisartsenwachtpost፡ እንታይ ክሕግዘኩም እኽእል?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.premie": "ክፍሊት ኣባልነት (ንziekenfonds ትኸፍልዎ)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.w.eigenrisico": 'ናይ ባዕልኹም ክፋል (ካብቲ ወጻኢ ባዕልኹም እትኸፍልዎ)', // nieuw, nalezen // nagelezen AI ronde 3
-    "be.w.zorgtoeslag": "ተወሳኺ ሓገዝ ንወጻኢ ጥዕና (ንትሑት ኣታዊ)", // nieuw, nalezen
-    "be.w.verzekeraar": "ፈንድ ጥዕና (ziekenfonds, mutualiteit)", // nieuw, nalezen
-    "be.s.insurance.1": "ኣባል ziekenfonds እየ።", // nieuw, nalezen
-    "be.s.insurance.2": "እዚ ይምለስ ድዩ?", // nieuw, nalezen
-    "be.s.insurance.3": "ተወሳኺ ሓገዝ ንወጻኢ ጥዕና እሓትት ኣለኹ።", // nieuw, nalezen
-    "be.c.insurance.q": "ኣብ ኣየናይ ziekenfonds ኣለኹም?", // nieuw, nalezen
-    "be.c.insurance.a": "ኣይፈልጦን። ክርእዮ እየ።", // nieuw, nalezen
+    "be.w.zorgtoeslag": "ተወሳኺ ሓገዝ ንወጻኢ ጥዕና (ንትሑት ኣታዊ)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.verzekeraar": "ፈንድ ጥዕና (ziekenfonds, mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.1": "ኣባል ziekenfonds እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.2": "እዚ ይምለስ ድዩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.3": "ተወሳኺ ሓገዝ ንወጻኢ ጥዕና እሓትት ኣለኹ።", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.q": "ኣብ ኣየናይ ziekenfonds ኣለኹም?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.a": "ኣይፈልጦን። ክርእዮ እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor": "ሓኪም ድዩ 112?", // = c.doctor
-    "be.c.doctor.b": "ኣብ ጥቓ ገዛኹም ሓኪም ስድራ (huisarts) ምረጹ። ምሸት፡ ለይቲ ወይ ቀዳመ-ሰንበት ሓኪም የድልየኩም ድዩ? ናብ 1733 ደውሉ፡ ናብቲ ብተራ ዝሰርሕ ሓኪም (huisartsenwachtpost) ይሰዱኹም። ናብ 112 ኣብ ህጹጽ ኩነታት ጥራይ ደውሉ፡ ሓደጋ ህይወት፡ ሓዊ፡ ወይ ሕጂ ዝፍጸም ገበን። መድሃኒት ካብ ፋርማሲ (apotheek) ትረኽቡ።", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    "be.c.doctor.p": "ገና ሓደሽቲ ሕሙማት ትቕበሉ ዶ?", // nieuw, nalezen
+    "be.c.doctor.b": "ኣብ ጥቓ ገዛኹም ሓኪም ስድራ (huisarts) ምረጹ። ምሸት፡ ለይቲ ወይ ቀዳመ-ሰንበት ሓኪም የድልየኩም ድዩ? ናብ 1733 ደውሉ፡ ናብቲ ብተራ ዝሰርሕ ሓኪም (huisartsenwachtpost) ይሰዱኹም። ናብ 112 ኣብ ህጹጽ ኩነታት ጥራይ ደውሉ፡ ሓደጋ ህይወት፡ ሓዊ፡ ወይ ሕጂ ዝፍጸም ገበን። መድሃኒት ካብ ፋርማሲ (apotheek) ትረኽቡ።", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.p": "ገና ሓደሽቲ ሕሙማት ትቕበሉ ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor.s": { m: "ቀዳም ለይቲ እዩ። ውላድካ ብርቱዕ ረስኒ ኣለዎ፡ ግን ነቒሑ ኣሎ፡ ብልሙድ ድማ የስተንፍስ። እንታይ ትገብር?", f: "ቀዳም ለይቲ እዩ። ውላድኪ ብርቱዕ ረስኒ ኣለዎ፡ ግን ነቒሑ ኣሎ፡ ብልሙድ ድማ የስተንፍስ። እንታይ ትገብሪ?", x: "ቀዳም ለይቲ እዩ። ውላድኩም ብርቱዕ ረስኒ ኣለዎ፡ ግን ነቒሑ ኣሎ፡ ብልሙድ ድማ የስተንፍስ። እንታይ ትገብሩ?" }, // = c.doctor.s
     "be.c.doctor.o1": { m: 'ናብ 1733 ደውል።', f: 'ናብ 1733 ደውሊ።', x: 'ናብ 1733 ደውሉ።' }, // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.doctor.o2": { m: "ናብ 112 ደውል።", f: "ናብ 112 ደውሊ።", x: "ናብ 112 ደውሉ።" }, // = c.doctor.o2
     "be.c.doctor.o3": { m: "ክሳዕ ሰኑይ ተጸበ፡ ገለ ድማ ኣይትግበር።", f: "ክሳዕ ሰኑይ ተጸበዪ፡ ገለ ድማ ኣይትግበሪ።" }, // = c.doctor.o3
-    "be.c.doctor.w": "1733 ካብ ሰዓታት ስራሕ ወጻኢ ሓኪም ክትረኽቡ ይሕግዘኩም። 112 ንህጹጽ ኩነታት እዩ፡ ሓደጋ ህይወት፡ ሓዊ፡ ወይ ሕጂ ዝፍጸም ገበን።", // nieuw, nalezen
-    "be.c.insurance": "ziekenfonds ናትኩም", // nieuw, nalezen
+    "be.c.doctor.w": "1733 ካብ ሰዓታት ስራሕ ወጻኢ ሓኪም ክትረኽቡ ይሕግዘኩም። 112 ንህጹጽ ኩነታት እዩ፡ ሓደጋ ህይወት፡ ሓዊ፡ ወይ ሕጂ ዝፍጸም ገበን።", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance": "ziekenfonds ናትኩም", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.b": { m: 'ኣብ ቤልጅዩም ኣባል ፈንድ ጥዕና ክትከውን ኣለካ፡ ziekenfonds (mutualiteit)፡ ወይ Hulpkas (HZIV)። ስራሕ ምስ ጀመርካ ግበሮ። ziekenfonds ክፋል ወጻኢታት ሓኪም፡ ሆስፒታልን መድሃኒትን ይመልስ። ባዕልኻ እትኸፍሎ ክፋል remgeld ይበሃል። ብትሑት ኣታዊ verhoogde tegemoetkoming ክትረክብ ትኽእል፡ ሽዑ ውሑድ ትኸፍል። ንነዊሕ ግዜ ሕሙም ዲኻ? ሽዑ ziekenfonds ገንዘብ ሓገዝ እውን ይኸፍለካ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተት።', f: 'ኣብ ቤልጅዩም ኣባል ፈንድ ጥዕና ክትኮኒ ኣለኪ፡ ziekenfonds (mutualiteit)፡ ወይ Hulpkas (HZIV)። ስራሕ ምስ ጀመርኪ ግበርዮ። ziekenfonds ክፋል ወጻኢታት ሓኪም፡ ሆስፒታልን መድሃኒትን ይመልስ። ባዕልኺ እትኸፍልዮ ክፋል remgeld ይበሃል። ብትሑት ኣታዊ verhoogde tegemoetkoming ክትረኽቢ ትኽእሊ፡ ሽዑ ውሑድ ትኸፍሊ። ንነዊሕ ግዜ ሕምምቲ ዲኺ? ሽዑ ziekenfonds ገንዘብ ሓገዝ እውን ይኸፍለኪ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቲ።', x: 'ኣብ ቤልጅዩም ኣባል ፈንድ ጥዕና ክትኮኑ ኣለኩም፡ ziekenfonds (mutualiteit)፡ ወይ Hulpkas (HZIV)። ስራሕ ምስ ጀመርኩም ግበርዎ። ziekenfonds ክፋል ወጻኢታት ሓኪም፡ ሆስፒታልን መድሃኒትን ይመልስ። ባዕልኹም እትኸፍልዎ ክፋል remgeld ይበሃል። ብትሑት ኣታዊ verhoogde tegemoetkoming ክትረኽቡ ትኽእሉ፡ ሽዑ ውሑድ ትኸፍሉ። ንነዊሕ ግዜ ሕሙማት ዲኹም? ሽዑ ziekenfonds ገንዘብ ሓገዝ እውን ይኸፍለኩም። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።' }, // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.insurance.p": "ኣባል ziekenfonds ክኸውን እደሊ። ክትሕግዙኒ ትኽእሉ ዶ?", // nieuw, nalezen
-    "be.c.insurance.s": "ቅድሚ ክልተ ሰሙን ኣብዚ ስራሕ ጀሚርኩም፡ ገና ziekenfonds የብልኩምን። እንታይ ትገብሩ?", // nieuw, nalezen
+    "be.c.insurance.p": "ኣባል ziekenfonds ክኸውን እደሊ። ክትሕግዙኒ ትኽእሉ ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.s": "ቅድሚ ክልተ ሰሙን ኣብዚ ስራሕ ጀሚርኩም፡ ገና ziekenfonds የብልኩምን። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.o1": { m: 'ቀልጢፍካ ኣባል ziekenfonds ኩን።', f: 'ቀልጢፍኪ ኣባል ziekenfonds ኩኒ።', x: 'ቀልጢፍኩም ኣባል ziekenfonds ኩኑ።' }, // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.insurance.o2": { m: 'ተጸበ፡ መድሕን ናይ ዓድኻ ይኣክል እዩ።', f: 'ተጸበዪ፡ መድሕን ናይ ዓድኺ ይኣክል እዩ።', x: 'ተጸበዩ፡ መድሕን ናይ ዓድኹም ይኣክል እዩ።' }, // = c.insurance.o2 // nagelezen AI ronde 3
     "be.c.insurance.o3": { m: "ካርድ መድሕን ናይ ዓርክኻ ተጠቐም።", f: "ካርድ መድሕን ናይ ዓርክኺ ተጠቐሚ።", x: "ካርድ መድሕን ናይ ዓርክኹም ተጠቐሙ።" }, // = c.insurance.o3
-    "be.c.insurance.w": "ብዘይ ziekenfonds፡ ሓኪምን ሆስፒታልን ባዕልኹም ትኸፍሉ። ቀልጢፍኩም ኣባል ምዃን ይሕልወኩም። ኣስራሒኹም ወይ ቤት ጽሕፈት ግዝያዊ ስራሕ ክሕግዘኩም ይኽእል።", // nieuw, nalezen
+    "be.c.insurance.w": "ብዘይ ziekenfonds፡ ሓኪምን ሆስፒታልን ባዕልኹም ትኸፍሉ። ቀልጢፍኩም ኣባል ምዃን ይሕልወኩም። ኣስራሒኹም ወይ ቤት ጽሕፈት ግዝያዊ ስራሕ ክሕግዘኩም ይኽእል።", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.feelwell": { m: "ኣዝዩ በዚሑ? በይንኻ ክትጸሮ ኣየድልየካን", f: "ኣዝዩ በዚሑ? በይንኺ ክትጸርዮ ኣየድልየክን", x: "ኣዝዩ በዚሑ? በይንኹም ክትጸርዎ ኣየድልየኩምን" }, // = c.feelwell
-    "be.c.feelwell.b": { m: "ኩሉ ሰብ ሓደ ሓደ ግዜ ድኻም፡ ጸቕጢ ወይ ጓሂ ይስምዖ። ብዙሕ ስራሕ (werkdruk)፡ ብሰንኪ ፈረቓ ሕማቕ ድቃስ፡ ወይ ስድራኻ ምንፋቕ ነገራት ከኽብድ ይኽእል። በይንኻ ክትጸሮ ኣየድልየካን፡ «ኣዝዩ በዚሑ» ምባል ድማ ድኽመት ኣይኮነን። ምስ እትኣምኖ ሰብ ተዛረብ፡ ተቖጻጻሪኻ፡ ምስጢራዊ ኣማኻሪ (vertrouwenspersoon) ወይ ኣማኻሪ መከላኸሊ (preventieadviseur psychosociale aspecten)፡ ሓኪም ስራሕ (arbeidsarts) ወይ ሓኪም ስድራኻ (huisarts)። ባዕልኻ እውን ምስ ሓኪም ስራሕ ዘተ ክትሓትት ትኽእል ኢኻ። ሓካይም ዝበልካዮ ንሓላፊኻ ኣይነግርዎን። ብዛዕባ ርእሰ-ቕትለት ትሓስብ ዲኻ፡ ወይስ ብዛዕባ ሓደ ሰብ ትሻቐል ዲኻ? ናብ 1813 ደውል (ብናጻ፡ ለይትን መዓልትን)፡ ወይ ኣብ zelfmoord1813.be ብጽሑፍ ተዘራረብ።", f: "ኩሉ ሰብ ሓደ ሓደ ግዜ ድኻም፡ ጸቕጢ ወይ ጓሂ ይስምዖ። ብዙሕ ስራሕ (werkdruk)፡ ብሰንኪ ፈረቓ ሕማቕ ድቃስ፡ ወይ ስድራኺ ምንፋቕ ነገራት ከኽብድ ይኽእል። በይንኺ ክትጸርዮ ኣየድልየክን፡ «ኣዝዩ በዚሑ» ምባል ድማ ድኽመት ኣይኮነን። ምስ እትኣምንዮ ሰብ ተዛረቢ፡ ተቖጻጻሪኺ፡ ምስጢራዊ ኣማኻሪ (vertrouwenspersoon) ወይ ኣማኻሪ መከላኸሊ (preventieadviseur psychosociale aspecten)፡ ሓኪም ስራሕ (arbeidsarts) ወይ ሓኪም ስድራኺ (huisarts)። ባዕልኺ እውን ምስ ሓኪም ስራሕ ዘተ ክትሓትቲ ትኽእሊ ኢኺ። ሓካይም ዝበልክዮ ንሓላፊኺ ኣይነግርዎን። ብዛዕባ ርእሰ-ቕትለት ትሓስቢ ዲኺ፡ ወይስ ብዛዕባ ሓደ ሰብ ትሻቐሊ ዲኺ? ናብ 1813 ደውሊ (ብናጻ፡ ለይትን መዓልትን)፡ ወይ ኣብ zelfmoord1813.be ብጽሑፍ ተዘራረቢ።", x: "ኩሉ ሰብ ሓደ ሓደ ግዜ ድኻም፡ ጸቕጢ ወይ ጓሂ ይስምዖ። ብዙሕ ስራሕ (werkdruk)፡ ብሰንኪ ፈረቓ ሕማቕ ድቃስ፡ ወይ ስድራኹም ምንፋቕ ነገራት ከኽብድ ይኽእል። በይንኹም ክትጸርዎ ኣየድልየኩምን፡ «ኣዝዩ በዚሑ» ምባል ድማ ድኽመት ኣይኮነን። ምስ እትኣምንዎ ሰብ ተዛረቡ፡ ተቖጻጻሪኹም፡ ምስጢራዊ ኣማኻሪ (vertrouwenspersoon) ወይ ኣማኻሪ መከላኸሊ (preventieadviseur psychosociale aspecten)፡ ሓኪም ስራሕ (arbeidsarts) ወይ ሓኪም ስድራኹም (huisarts)። ባዕልኹም እውን ምስ ሓኪም ስራሕ ዘተ ክትሓትቱ ትኽእሉ ኢኹም። ሓካይም ዝበልኩምዎ ንሓላፊኹም ኣይነግርዎን። ብዛዕባ ርእሰ-ቕትለት ትሓስቡ ዲኹም፡ ወይስ ብዛዕባ ሓደ ሰብ ትሻቐሉ ዲኹም? ናብ 1813 ደውሉ (ብናጻ፡ ለይትን መዓልትን)፡ ወይ ኣብ zelfmoord1813.be ብጽሑፍ ተዘራረቡ።" }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.feelwell.b": { m: "ኩሉ ሰብ ሓደ ሓደ ግዜ ድኻም፡ ጸቕጢ ወይ ጓሂ ይስምዖ። ብዙሕ ስራሕ (werkdruk)፡ ብሰንኪ ፈረቓ ሕማቕ ድቃስ፡ ወይ ስድራኻ ምንፋቕ ነገራት ከኽብድ ይኽእል። በይንኻ ክትጸሮ ኣየድልየካን፡ «ኣዝዩ በዚሑ» ምባል ድማ ድኽመት ኣይኮነን። ምስ እትኣምኖ ሰብ ተዛረብ፡ ተቖጻጻሪኻ፡ ምስጢራዊ ኣማኻሪ (vertrouwenspersoon) ወይ ኣማኻሪ መከላኸሊ (preventieadviseur psychosociale aspecten)፡ ሓኪም ስራሕ (arbeidsarts) ወይ ሓኪም ስድራኻ (huisarts)። ባዕልኻ እውን ምስ ሓኪም ስራሕ ዘተ ክትሓትት ትኽእል ኢኻ። ሓካይም ዝበልካዮ ንሓላፊኻ ኣይነግርዎን። ብዛዕባ ርእሰ-ቕትለት ትሓስብ ዲኻ፡ ወይስ ብዛዕባ ሓደ ሰብ ትሻቐል ዲኻ? ናብ 1813 ደውል (ብናጻ፡ ለይትን መዓልትን)፡ ወይ ኣብ zelfmoord1813.be ብጽሑፍ ተዘራረብ።", f: "ኩሉ ሰብ ሓደ ሓደ ግዜ ድኻም፡ ጸቕጢ ወይ ጓሂ ይስምዖ። ብዙሕ ስራሕ (werkdruk)፡ ብሰንኪ ፈረቓ ሕማቕ ድቃስ፡ ወይ ስድራኺ ምንፋቕ ነገራት ከኽብድ ይኽእል። በይንኺ ክትጸርዮ ኣየድልየኪን፡ «ኣዝዩ በዚሑ» ምባል ድማ ድኽመት ኣይኮነን። ምስ እትኣምንዮ ሰብ ተዛረቢ፡ ተቖጻጻሪኺ፡ ምስጢራዊ ኣማኻሪ (vertrouwenspersoon) ወይ ኣማኻሪ መከላኸሊ (preventieadviseur psychosociale aspecten)፡ ሓኪም ስራሕ (arbeidsarts) ወይ ሓኪም ስድራኺ (huisarts)። ባዕልኺ እውን ምስ ሓኪም ስራሕ ዘተ ክትሓትቲ ትኽእሊ ኢኺ። ሓካይም ዝበልክዮ ንሓላፊኺ ኣይነግርዎን። ብዛዕባ ርእሰ-ቕትለት ትሓስቢ ዲኺ፡ ወይስ ብዛዕባ ሓደ ሰብ ትሻቐሊ ዲኺ? ናብ 1813 ደውሊ (ብናጻ፡ ለይትን መዓልትን)፡ ወይ ኣብ zelfmoord1813.be ብጽሑፍ ተዘራረቢ።", x: "ኩሉ ሰብ ሓደ ሓደ ግዜ ድኻም፡ ጸቕጢ ወይ ጓሂ ይስምዖ። ብዙሕ ስራሕ (werkdruk)፡ ብሰንኪ ፈረቓ ሕማቕ ድቃስ፡ ወይ ስድራኹም ምንፋቕ ነገራት ከኽብድ ይኽእል። በይንኹም ክትጸርዎ ኣየድልየኩምን፡ «ኣዝዩ በዚሑ» ምባል ድማ ድኽመት ኣይኮነን። ምስ እትኣምንዎ ሰብ ተዛረቡ፡ ተቖጻጻሪኹም፡ ምስጢራዊ ኣማኻሪ (vertrouwenspersoon) ወይ ኣማኻሪ መከላኸሊ (preventieadviseur psychosociale aspecten)፡ ሓኪም ስራሕ (arbeidsarts) ወይ ሓኪም ስድራኹም (huisarts)። ባዕልኹም እውን ምስ ሓኪም ስራሕ ዘተ ክትሓትቱ ትኽእሉ ኢኹም። ሓካይም ዝበልኩምዎ ንሓላፊኹም ኣይነግርዎን። ብዛዕባ ርእሰ-ቕትለት ትሓስቡ ዲኹም፡ ወይስ ብዛዕባ ሓደ ሰብ ትሻቐሉ ዲኹም? ናብ 1813 ደውሉ (ብናጻ፡ ለይትን መዓልትን)፡ ወይ ኣብ zelfmoord1813.be ብጽሑፍ ተዘራረቡ።" }, // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.feelwell.p": "ብዙሕ ጽቡቕ ኣይኮንኩን። ንሓጺር ግዜ ምሳኹም ክዛረብ ይኽእል ዶ?", // = c.feelwell.p
     "be.c.feelwell.s": { m: "ንሰሙናት ሕማቕ ትድቅስ፡ እቲ ስራሕ ድማ ኣዝዩ በዚሑ። ኣዝዩ ደኺምካ። እንታይ ትገብር?", f: "ንሰሙናት ሕማቕ ትድቅሲ፡ እቲ ስራሕ ድማ ኣዝዩ በዚሑ። ኣዝዩ ደኺምኪ። እንታይ ትገብሪ?", x: "ንሰሙናት ሕማቕ ትድቅሱ፡ እቲ ስራሕ ድማ ኣዝዩ በዚሑ። ኣዝዩ ደኺምኩም። እንታይ ትገብሩ?" }, // = c.feelwell.s
-    "be.c.feelwell.o1": { m: "ንተቖጻጻሪኻ ወይ ንሓኪም ስራሕ ንገር።", f: "ንተቖጻጻሪኺ ወይ ንሓኪም ስራሕ ንገሪ።", x: "ንተቖጻጻሪኹም ወይ ንሓኪም ስራሕ ንገሩ።" }, // nieuw, nalezen
+    "be.c.feelwell.o1": { m: "ንተቖጻጻሪኻ ወይ ንሓኪም ስራሕ ንገር።", f: "ንተቖጻጻሪኺ ወይ ንሓኪም ስራሕ ንገሪ።", x: "ንተቖጻጻሪኹም ወይ ንሓኪም ስራሕ ንገሩ።" }, // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.feelwell.o2": { m: "ገለ ኣይትበል፡ ዝያዳን ቀልጢፍካን ስራሕ።", f: "ገለ ኣይትበሊ፡ ዝያዳን ቀልጢፍክን ስርሒ።", x: "ገለ ኣይትበሉ፡ ዝያዳን ቀልጢፍኩምን ስርሑ።" }, // = c.feelwell.o2
     "be.c.feelwell.o3": { m: "ኣብ ገዛ ጽናሕ፡ ስለምንታይ ከም ዝኾነ ድማ ንሓደ እኳ ኣይትንገር።", f: "ኣብ ገዛ ጽንሒ፡ ስለምንታይ ከም ዝኾነ ድማ ንሓደ እኳ ኣይትንገሪ።", x: "ኣብ ገዛ ጽንሑ፡ ስለምንታይ ከም ዝኾነ ድማ ንሓደ እኳ ኣይትንገሩ።" }, // = c.feelwell.o3
     "be.c.feelwell.w": { m: "ኣቐዲምካ ምንጋር ድኽመት ኣይኮነን። ሽዑ ብሓባር መውጽኢ ክትደልዩ ትኽእሉ፡ ንኣብነት ካልእ ፈረቓታት። በይንኻ ክትጸሮ ኣየድልየካን።", f: "ኣቐዲምኪ ምንጋር ድኽመት ኣይኮነን። ሽዑ ብሓባር መውጽኢ ክትደልዩ ትኽእሉ፡ ንኣብነት ካልእ ፈረቓታት። በይንኺ ክትጸርዮ ኣየድልየክን።", x: "ኣቐዲምኩም ምንጋር ድኽመት ኣይኮነን። ሽዑ ብሓባር መውጽኢ ክትደልዩ ትኽእሉ፡ ንኣብነት ካልእ ፈረቓታት። በይንኹም ክትጸርዎ ኣየድልየኩምን።" }, // = c.feelwell.w
 };
 
 export const fa: Gloss = {
-    "be.w.huisartsenpost": "مرکز پزشک کشیک عصر، شب و آخر هفته (huisartsenwachtpost)", // nieuw, nalezen
-    "be.c.doctor.q": "مرکز پزشک کشیک، چه کمکی از من برمی‌آید؟", // nieuw, nalezen
-    "be.w.premie": "حق عضویت (آنچه به ziekenfonds می‌پردازی)", // nieuw, nalezen
-    "be.w.eigenrisico": "سهم خودت (بخشی از هزینه که خودت می‌پردازی)", // nieuw, nalezen
-    "be.w.zorgtoeslag": "کمک بیشتر برای هزینه‌های درمان (برای درآمد کم)", // nieuw, nalezen
-    "be.w.verzekeraar": "صندوق بیمهٔ درمان (ziekenfonds، mutualiteit)", // nieuw, nalezen
-    "be.s.insurance.1": "من عضو یک صندوق بیمهٔ درمان هستم.", // nieuw, nalezen
-    "be.s.insurance.2": "آیا این هزینه برگردانده می‌شود؟", // nieuw, nalezen
-    "be.s.insurance.3": "برای کمک بیشتر هزینه‌های درمان درخواست می‌دهم.", // nieuw, nalezen
-    "be.c.insurance.q": "عضو کدام صندوق بیمهٔ درمان هستی؟", // nieuw, nalezen
-    "be.c.insurance.a": "نمی‌دانم. بررسی‌اش می‌کنم.", // nieuw, nalezen
+    "be.w.huisartsenpost": "مرکز پزشک کشیک عصر، شب و آخر هفته (huisartsenwachtpost)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.q": "مرکز پزشک کشیک، چه کمکی از من برمی‌آید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.premie": "حق عضویت (آنچه به ziekenfonds می‌پردازی)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.eigenrisico": "سهم خودت (بخشی از هزینه که خودت می‌پردازی)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.zorgtoeslag": "کمک بیشتر برای هزینه‌های درمان (برای درآمد کم)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.verzekeraar": "صندوق بیمهٔ درمان (ziekenfonds، mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.1": "من عضو یک صندوق بیمهٔ درمان هستم.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.2": "آیا این هزینه برگردانده می‌شود؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.3": "برای کمک بیشتر هزینه‌های درمان درخواست می‌دهم.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.q": "عضو کدام صندوق بیمهٔ درمان هستی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.a": "نمی‌دانم. بررسی‌اش می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor": "پزشک یا ۱۱۲؟", // = c.doctor
-    "be.c.doctor.b": "یک پزشک خانواده (huisarts) نزدیک خانه‌ات انتخاب کن. عصر، شب یا آخر هفته پزشک لازم داری؟ به 1733 زنگ بزن: تو را به پزشک کشیک (huisartsenwachtpost) می‌فرستند. فقط در وضعیت اضطراری به 112 زنگ بزن: خطر جانی، آتش‌سوزی یا جرمی که همین حالا اتفاق می‌افتد. دارو را از داروخانه (apotheek) می‌گیری.", // nieuw, nalezen
-    "be.c.doctor.p": "آیا هنوز بیمار جدید قبول می‌کنید؟", // nieuw, nalezen
+    "be.c.doctor.b": "یک پزشک خانواده (huisarts) نزدیک خانه‌ات انتخاب کن. عصر، شب یا آخر هفته پزشک لازم داری؟ به 1733 زنگ بزن: تو را به پزشک کشیک (huisartsenwachtpost) می‌فرستند. فقط در وضعیت اضطراری به 112 زنگ بزن: خطر جانی، آتش‌سوزی یا جرمی که همین حالا اتفاق می‌افتد. دارو را از داروخانه (apotheek) می‌گیری.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.p": "آیا هنوز بیمار جدید قبول می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor.s": "شنبه شب است. بچه‌ات تب بالایی دارد، ولی بیدار است و عادی نفس می‌کشد. چه کار می‌کنی؟", // = c.doctor.s
     "be.c.doctor.o1": "به 1733 زنگ بزن.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.doctor.o2": "به ۱۱۲ زنگ بزن.", // = c.doctor.o2
     "be.c.doctor.o3": "تا دوشنبه صبر کن و هیچ کاری نکن.", // = c.doctor.o3
-    "be.c.doctor.w": "1733 کمکت می‌کند بیرون از ساعت اداری پزشک پیدا کنی. 112 برای وضعیت اضطراری است: خطر جانی، آتش‌سوزی یا جرمی که همین حالا اتفاق می‌افتد.", // nieuw, nalezen
-    "be.c.insurance": "صندوق بیمهٔ درمان تو (ziekenfonds)", // nieuw, nalezen
-    "be.c.insurance.b": "در بلژیک باید عضو یک صندوق بیمهٔ درمان شوی: یک ziekenfonds (mutualiteit)، یا Hulpkas (HZIV). وقتی شروع به کار می‌کنی این کار را بکن. این صندوق بخشی از هزینهٔ پزشک، بیمارستان و دارو را برمی‌گرداند. بخشی که خودت می‌پردازی remgeld است. با درآمد کم ممکن است verhoogde tegemoetkoming بگیری: آن وقت کمتر می‌پردازی. مدت طولانی بیمار هستی؟ آن وقت ziekenfonds به تو کمک‌هزینه هم می‌دهد. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    "be.c.insurance.p": "می‌خواهم عضو یک صندوق بیمهٔ درمان شوم. می‌توانید کمکم کنید؟", // nieuw, nalezen
-    "be.c.insurance.s": "دو هفته پیش اینجا شروع به کار کردی و هنوز ziekenfonds نداری. چه کار می‌کنی؟", // nieuw, nalezen
+    "be.c.doctor.w": "1733 کمکت می‌کند بیرون از ساعت اداری پزشک پیدا کنی. 112 برای وضعیت اضطراری است: خطر جانی، آتش‌سوزی یا جرمی که همین حالا اتفاق می‌افتد.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance": "صندوق بیمهٔ درمان تو (ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.b": "در بلژیک باید عضو یک صندوق بیمهٔ درمان شوی: یک ziekenfonds (mutualiteit)، یا Hulpkas (HZIV). وقتی شروع به کار می‌کنی این کار را بکن. این صندوق بخشی از هزینهٔ پزشک، بیمارستان و دارو را برمی‌گرداند. بخشی که خودت می‌پردازی remgeld است. با درآمد کم ممکن است verhoogde tegemoetkoming بگیری: آن وقت کمتر می‌پردازی. مدت طولانی بیمار هستی؟ آن وقت ziekenfonds به تو کمک‌هزینه هم می‌دهد. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.p": "می‌خواهم عضو یک صندوق بیمهٔ درمان شوم. می‌توانید کمکم کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.s": "دو هفته پیش اینجا شروع به کار کردی و هنوز ziekenfonds نداری. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.o1": "زود عضو یک ziekenfonds شو.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.insurance.o2": "صبر کن: بیمهٔ کشور خودت کافی است.", // = c.insurance.o2
     "be.c.insurance.o3": "از کارت بیمهٔ یک دوست استفاده کن.", // = c.insurance.o3
     "be.c.insurance.w": "بدون ziekenfonds، پول پزشک و بیمارستان را خودت می‌پردازی. زود عضو شدن از تو محافظت می‌کند. کارفرما یا دفتر کاریابی موقت می‌تواند کمکت کند.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.feelwell": "خیلی زیاد است؟ لازم نیست تنهایی از پسش بربیایی", // nieuw, nalezen (= c.feelwell)
-    "be.c.feelwell.b": "همه گاهی خسته، تحت فشار یا غمگین می‌شوند. کار خیلی زیاد (werkdruk)، خواب بد به خاطر کار شیفتی یا دلتنگی برای خانواده می‌تواند همه چیز را سنگین کند. لازم نیست این بار را تنهایی به دوش بکشی، و گفتن «خیلی زیاد است» ضعف نیست. با کسی که به او اعتماد داری حرف بزن: سرپرستت، مشاور معتمد (vertrouwenspersoon) یا مشاور پیشگیری (preventieadviseur psychosociale aspecten)، پزشک طب کار (arbeidsarts) یا پزشک خانواده‌ات (huisarts). خودت هم می‌توانی برای گفت‌وگو با پزشک طب کار وقت بخواهی. پزشک‌ها به رئیست نمی‌گویند تو چه گفته‌ای. به خودکشی فکر می‌کنی، یا نگران کسی هستی؟ به 1813 زنگ بزن (رایگان، شب و روز)، یا در zelfmoord1813.be چت کن.", // nieuw, nalezen
-    "be.c.feelwell.p": "حالم زیاد خوب نیست. می‌توانم یک لحظه با تو حرف بزنم؟", // nieuw, nalezen (= c.feelwell.p)
-    "be.c.feelwell.s": "چند هفته است که بد می‌خوابی و کار خیلی زیاد است. خیلی خسته‌ای. چه کار می‌کنی؟", // nieuw, nalezen (= c.feelwell.s)
-    "be.c.feelwell.o1": "به سرپرستت یا arbeidsarts می‌گویی.", // nieuw, nalezen
-    "be.c.feelwell.o2": "چیزی نمی‌گویی و بیشتر و تندتر کار می‌کنی.", // nieuw, nalezen (= c.feelwell.o2)
-    "be.c.feelwell.o3": "در خانه می‌مانی و به هیچ‌کس نمی‌گویی چرا.", // nieuw, nalezen (= c.feelwell.o3)
-    "be.c.feelwell.w": "زود گفتنش ضعف نیست. آن وقت می‌توانید با هم دنبال راه‌حلی بگردید، مثلاً شیفت‌های دیگر. لازم نیست تنهایی از پسش بربیایی.", // nieuw, nalezen (= c.feelwell.w)
+    "be.c.feelwell": "خیلی زیاد است؟ لازم نیست تنهایی از پسش بربیایی", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.b": "همه گاهی خسته، تحت فشار یا غمگین می‌شوند. کار خیلی زیاد (werkdruk)، خواب بد به خاطر کار شیفتی یا دلتنگی برای خانواده می‌تواند همه چیز را سنگین کند. لازم نیست این بار را تنهایی به دوش بکشی، و گفتن «خیلی زیاد است» ضعف نیست. با کسی که به او اعتماد داری حرف بزن: سرپرستت، مشاور معتمد (vertrouwenspersoon) یا مشاور پیشگیری (preventieadviseur psychosociale aspecten)، پزشک طب کار (arbeidsarts) یا پزشک خانواده‌ات (huisarts). خودت هم می‌توانی برای گفت‌وگو با پزشک طب کار وقت بخواهی. پزشک‌ها به رئیست نمی‌گویند تو چه گفته‌ای. به خودکشی فکر می‌کنی، یا نگران کسی هستی؟ به 1813 زنگ بزن (رایگان، شب و روز)، یا در zelfmoord1813.be چت کن.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.p": "حالم زیاد خوب نیست. می‌توانم یک لحظه با تو حرف بزنم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.s": "چند هفته است که بد می‌خوابی و کار خیلی زیاد است. خیلی خسته‌ای. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o1": "به سرپرستت یا arbeidsarts می‌گویی.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o2": "چیزی نمی‌گویی و بیشتر و تندتر کار می‌کنی.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o3": "در خانه می‌مانی و به هیچ‌کس نمی‌گویی چرا.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.w": "زود گفتنش ضعف نیست. آن وقت می‌توانید با هم دنبال راه‌حلی بگردید، مثلاً شیفت‌های دیگر. لازم نیست تنهایی از پسش بربیایی.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-    "be.w.huisartsenpost": "مرکز داکتر نوکریوال شام، شب و آخر هفته (huisartsenwachtpost)", // nieuw, nalezen
-    "be.c.doctor.q": "مرکز داکتر نوکریوال، چه کمکی کرده می‌توانم؟", // nieuw, nalezen
-    "be.w.premie": "حق عضویت (آنچه به ziekenfonds می‌پردازید)", // nieuw, nalezen
-    "be.w.eigenrisico": "سهم خود تان (بخشی از مصرف که خود تان می‌پردازید)", // nieuw, nalezen
-    "be.w.zorgtoeslag": "کمک بیشتر برای مصارف صحی (برای عاید کم)", // nieuw, nalezen
-    "be.w.verzekeraar": "صندوق بیمهٔ صحی (ziekenfonds، mutualiteit)", // nieuw, nalezen
-    "be.s.insurance.1": "من عضو یک صندوق بیمهٔ صحی هستم.", // nieuw, nalezen
-    "be.s.insurance.2": "آیا پول این مصرف برایم پس داده می‌شود؟", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    "be.s.insurance.3": "برای کمک بیشتر مصارف صحی درخواست می‌دهم.", // nieuw, nalezen
-    "be.c.insurance.q": "عضو کدام صندوق بیمهٔ صحی هستید؟", // nieuw, nalezen
-    "be.c.insurance.a": "نمی‌دانم. آن را می‌بینم.", // nieuw, nalezen
+    "be.w.huisartsenpost": "مرکز داکتر نوکریوال شام، شب و آخر هفته (huisartsenwachtpost)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.q": "مرکز داکتر نوکریوال، چه کمکی کرده می‌توانم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.premie": "حق عضویت (آنچه به ziekenfonds می‌پردازید)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.eigenrisico": "سهم خود تان (بخشی از مصرف که خود تان می‌پردازید)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.zorgtoeslag": "کمک بیشتر برای مصارف صحی (برای عاید کم)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.verzekeraar": "صندوق بیمهٔ صحی (ziekenfonds، mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.1": "من عضو یک صندوق بیمهٔ صحی هستم.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.2": "آیا پول این مصرف برایم پس داده می‌شود؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.3": "برای کمک بیشتر مصارف صحی درخواست می‌دهم.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.q": "عضو کدام صندوق بیمهٔ صحی هستید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.a": "نمی‌دانم. آن را می‌بینم.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor": "داکتر یا ۱۱۲؟", // = c.doctor
-    "be.c.doctor.b": "یک داکتر فامیلی (huisarts) نزدیک خانهٔ خود انتخاب کنید. شام، شب یا آخر هفته داکتر لازم دارید؟ به 1733 زنگ بزنید: شما را به داکتر نوکریوال (huisartsenwachtpost) می‌فرستند. تنها در حالت عاجل به 112 زنگ بزنید: خطر جانی، آتش‌سوزی یا جرمی که همین حالا رخ می‌دهد. دوا را از دواخانه (apotheek) می‌گیرید.", // nieuw, nalezen
-    "be.c.doctor.p": "آیا هنوز مریض نو قبول می‌کنید؟", // nieuw, nalezen
+    "be.c.doctor.b": "یک داکتر فامیلی (huisarts) نزدیک خانهٔ خود انتخاب کنید. شام، شب یا آخر هفته داکتر لازم دارید؟ به 1733 زنگ بزنید: شما را به داکتر نوکریوال (huisartsenwachtpost) می‌فرستند. تنها در حالت عاجل به 112 زنگ بزنید: خطر جانی، آتش‌سوزی یا جرمی که همین حالا رخ می‌دهد. دوا را از دواخانه (apotheek) می‌گیرید.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.p": "آیا هنوز مریض نو قبول می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor.s": "شنبه شب است. بچهٔ شما تب بلند دارد، اما بیدار است و عادی نفس می‌کشد. چه می‌کنید؟", // = c.doctor.s
-    "be.c.doctor.o1": "به 1733 زنگ بزنید.", // nieuw, nalezen
+    "be.c.doctor.o1": "به 1733 زنگ بزنید.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor.o2": "به ۱۱۲ زنگ بزنید.", // = c.doctor.o2
     "be.c.doctor.o3": "تا دوشنبه صبر کنید و هیچ کار نکنید.", // = c.doctor.o3
-    "be.c.doctor.w": "1733 کمک می‌کند که بیرون از ساعات رسمی داکتر پیدا کنید. 112 برای حالت عاجل است: خطر جانی، آتش‌سوزی یا جرمی که همین حالا رخ می‌دهد.", // nieuw, nalezen
-    "be.c.insurance": "صندوق بیمهٔ صحی شما (ziekenfonds)", // nieuw, nalezen
-    "be.c.insurance.b": "در بلجیم باید عضو یک صندوق بیمهٔ صحی شوید: یک ziekenfonds (mutualiteit)، یا Hulpkas (HZIV). وقتی کار را شروع می‌کنید این کار را بکنید. این صندوق بخشی از مصارف داکتر، شفاخانه و دوا را دوباره می‌پردازد. بخشی که خود تان می‌پردازید remgeld است. با عاید کم شاید verhoogde tegemoetkoming بگیرید: آن وقت کمتر می‌پردازید. برای مدت طولانی مریض هستید؟ آن وقت ziekenfonds به شما کمک‌پول هم می‌دهد. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    "be.c.insurance.p": "می‌خواهم عضو یک صندوق بیمهٔ صحی شوم. می‌توانید کمکم کنید؟", // nieuw, nalezen
-    "be.c.insurance.s": "دو هفته پیش اینجا کار را شروع کردید و هنوز ziekenfonds ندارید. چه می‌کنید؟", // nieuw, nalezen
-    "be.c.insurance.o1": "زود عضو یک ziekenfonds شوید.", // nieuw, nalezen
+    "be.c.doctor.w": "1733 کمک می‌کند که بیرون از ساعات رسمی داکتر پیدا کنید. 112 برای حالت عاجل است: خطر جانی، آتش‌سوزی یا جرمی که همین حالا رخ می‌دهد.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance": "صندوق بیمهٔ صحی شما (ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.b": "در بلجیم باید عضو یک صندوق بیمهٔ صحی شوید: یک ziekenfonds (mutualiteit)، یا Hulpkas (HZIV). وقتی کار را شروع می‌کنید این کار را بکنید. این صندوق بخشی از مصارف داکتر، شفاخانه و دوا را دوباره می‌پردازد. بخشی که خود تان می‌پردازید remgeld است. با عاید کم شاید verhoogde tegemoetkoming بگیرید: آن وقت کمتر می‌پردازید. برای مدت طولانی مریض هستید؟ آن وقت ziekenfonds به شما کمک‌پول هم می‌دهد. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.p": "می‌خواهم عضو یک صندوق بیمهٔ صحی شوم. می‌توانید کمکم کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.s": "دو هفته پیش اینجا کار را شروع کردید و هنوز ziekenfonds ندارید. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.o1": "زود عضو یک ziekenfonds شوید.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.o2": "صبر کنید: بیمهٔ کشور خود تان کافی است.", // = c.insurance.o2
     "be.c.insurance.o3": "از کارت بیمهٔ یک دوست استفاده کنید.", // = c.insurance.o3
     "be.c.insurance.w": "بدون ziekenfonds، پول داکتر و شفاخانه را خود تان می‌پردازید. زود عضو شدن از شما محافظت می‌کند. کارفرما یا دفتر کاریابی موقت می‌تواند کمک تان کند.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.feelwell": "خیلی زیاد است؟ لازم نیست به تنهایی از عهدهٔ آن برآیید", // nieuw, nalezen (= c.feelwell)
-    "be.c.feelwell.b": "همه گاهی مانده، تحت فشار یا غمگین می‌شوند. کار خیلی زیاد (werkdruk)، خواب بد به خاطر کار نوبتی یا دلتنگی برای فامیل می‌تواند همه چیز را سنگین کند. لازم نیست این بار را به تنهایی بردارید، و گفتن «خیلی زیاد است» ضعف نیست. با کسی که به او اعتماد دارید گپ بزنید: سرپرست خود، مشاور معتمد (vertrouwenspersoon) یا مشاور پیشگیری (preventieadviseur psychosociale aspecten)، داکتر طب کار (arbeidsarts) یا داکتر خانوادگی خود (huisarts). خود تان هم می‌توانید برای گپ زدن با داکتر طب کار وقت بخواهید. داکترها به آمر شما نمی‌گویند که شما چه گفته‌اید. به خودکشی فکر می‌کنید، یا نگران کسی هستید؟ به 1813 زنگ بزنید (رایگان، شب و روز)، یا در zelfmoord1813.be چت کنید.", // nieuw, nalezen
-    "be.c.feelwell.p": "حالم زیاد خوب نیست. می‌توانم یک لحظه با شما گپ بزنم؟", // nieuw, nalezen (= c.feelwell.p)
-    "be.c.feelwell.s": "چند هفته است که بد خواب می‌کنید و کار خیلی زیاد است. خیلی مانده هستید. چه می‌کنید؟", // nieuw, nalezen (= c.feelwell.s)
-    "be.c.feelwell.o1": "به سرپرست خود یا arbeidsarts بگویید.", // nieuw, nalezen
-    "be.c.feelwell.o2": "چیزی نگویید و سخت‌تر و تیزتر کار کنید.", // nieuw, nalezen (= c.feelwell.o2)
-    "be.c.feelwell.o3": "در خانه بمانید و به هیچ کس نگویید چرا.", // nieuw, nalezen (= c.feelwell.o3)
-    "be.c.feelwell.w": "زود گفتن آن ضعف نیست. آن وقت می‌توانید با هم راه حلی پیدا کنید، مثلاً نوبت‌های کاری دیگر. لازم نیست به تنهایی از عهدهٔ آن برآیید.", // nieuw, nalezen (= c.feelwell.w)
+    "be.c.feelwell": "خیلی زیاد است؟ لازم نیست به تنهایی از عهدهٔ آن برآیید", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.b": "همه گاهی مانده، تحت فشار یا غمگین می‌شوند. کار خیلی زیاد (werkdruk)، خواب بد به خاطر کار نوبتی یا دلتنگی برای فامیل می‌تواند همه چیز را سنگین کند. لازم نیست این بار را به تنهایی بردارید، و گفتن «خیلی زیاد است» ضعف نیست. با کسی که به او اعتماد دارید گپ بزنید: سرپرست خود، مشاور معتمد (vertrouwenspersoon) یا مشاور پیشگیری (preventieadviseur psychosociale aspecten)، داکتر طب کار (arbeidsarts) یا داکتر فامیلی خود (huisarts). خود تان هم می‌توانید برای گپ زدن با داکتر طب کار وقت بخواهید. داکترها به آمر شما نمی‌گویند که شما چه گفته‌اید. به خودکشی فکر می‌کنید، یا نگران کسی هستید؟ به 1813 زنگ بزنید (رایگان، شب و روز)، یا در zelfmoord1813.be چت کنید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    "be.c.feelwell.p": "حالم زیاد خوب نیست. می‌توانم یک لحظه با شما گپ بزنم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.s": "چند هفته است که بد خواب می‌کنید و کار خیلی زیاد است. خیلی مانده هستید. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o1": "به سرپرست خود یا arbeidsarts بگویید.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o2": "چیزی نگویید و سخت‌تر و تیزتر کار کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o3": "در خانه بمانید و به هیچ کس نگویید چرا.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.w": "زود گفتن آن ضعف نیست. آن وقت می‌توانید با هم راه حلی پیدا کنید، مثلاً نوبت‌های کاری دیگر. لازم نیست به تنهایی از عهدهٔ آن برآیید.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {
@@ -500,39 +500,39 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.w.huisartsenpost": "adeegga dhakhtarka qoyska ee fiidka, habeenka iyo dhammaadka toddobaadka (huisartsenwachtpost)", // nieuw, nalezen
-    "be.c.doctor.q": "Adeegga dhakhtarka qoyska, maxaan kuu qabtaa?", // nieuw, nalezen
-    "be.w.premie": "lacagta xubinnimada (waxa aad siiso ziekenfonds)", // nieuw, nalezen
-    "be.w.eigenrisico": "qaybtaada (qaybta kharashka aad adigu bixiso)", // nieuw, nalezen
-    "be.w.zorgtoeslag": "caawimaad dheeraad ah oo kharashka caafimaadka (dakhli yar)", // nieuw, nalezen
-    "be.w.verzekeraar": "sanduuqa caymiska caafimaadka (ziekenfonds, mutualiteit)", // nieuw, nalezen
-    "be.s.insurance.1": "Waxaan xubin ka ahay sanduuq caymis caafimaad.", // nieuw, nalezen
-    "be.s.insurance.2": "Tan dib ma loo bixiyaa (ma la daboolaa)?", // nieuw, nalezen
-    "be.s.insurance.3": "Waxaan codsanayaa caawimaadda dheeraadka ah ee kharashka caafimaadka.", // nieuw, nalezen
-    "be.c.insurance.q": "Sanduuqee caymis caafimaad ayaad ku jirtaa?", // nieuw, nalezen
-    "be.c.insurance.a": "Ma aqaan. Waan hubin doonaa.", // nieuw, nalezen
-    "be.c.doctor": "Dhakhtar mise 112?", // nieuw, nalezen
-    "be.c.doctor.b": "Dooro dhakhtar qoys (huisarts) oo gurigaaga u dhow. Ma u baahan tahay dhakhtar fiidka, habeenka ama dhammaadka toddobaadka? Wac 1733: waxay kuu dirayaan dhakhtarka shaqada ku jira (huisartsenwachtpost). Wac 112 kaliya xaalad degdeg ah: khatar nafeed, dab, ama dambi hadda dhacaya. Daawooyinka waxaad ka helaysaa farmashiyaha (apotheek).", // nieuw, nalezen
-    "be.c.doctor.p": "Weli ma qaadataa bukaanno cusub?", // nieuw, nalezen
-    "be.c.doctor.s": "Waa habeenka Sabtida. Ilmahaagu qandho sare ayuu qabaa, laakiin wuu soo jeedaa oo si caadi ah ayuu u neefsanayaa. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.doctor.o1": "Wac 1733.", // nieuw, nalezen
-    "be.c.doctor.o2": "Wac 112.", // nieuw, nalezen
-    "be.c.doctor.o3": "Sug ilaa Isniinta oo waxba ha samayn.", // nieuw, nalezen
-    "be.c.doctor.w": "1733 waxay kaa caawisaa inaad hesho dhakhtar marka saacadaha shaqadu dhammaadaan. 112 waa xaaladaha degdegga ah: khatar nafeed, dab, ama dambi hadda dhacaya.", // nieuw, nalezen
-    "be.c.insurance": "Ziekenfonds-kaaga", // nieuw, nalezen
-    "be.c.insurance.b": "Beljiyam waa inaad ku biirtaa sanduuq caymis caafimaad: ziekenfonds (mutualiteit), ama Hulpkas (HZIV). Samee marka aad bilowdo shaqada. Ziekenfonds-ku wuxuu dib u bixiyaa qayb ka mid ah kharashka dhakhtarka, isbitaalka iyo daawooyinka. Qaybta aad adigu bixiso waa remgeld. Dakhli yar, waxaa laga yaabaa inaad hesho verhoogde tegemoetkoming: markaas wax yar ayaad bixinaysaa. Muddo dheer ma xanuunsan tahay? Markaas ziekenfonds-ku sidoo kale wuxuu ku siiyaa gargaar lacageed. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-    "be.c.insurance.p": "Waxaan rabaa inaan ku biiro sanduuq caymis caafimaad. Ma i caawin kartaa?", // nieuw, nalezen
-    "be.c.insurance.s": "Laba toddobaad ka hor ayaad halkan ka bilowday shaqada, weli ziekenfonds ma lihid. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.insurance.o1": "Si dhakhso ah ugu biir ziekenfonds.", // nieuw, nalezen
-    "be.c.insurance.o2": "Sug: caymiskaaga dalkaagii ayaa ku filan.", // nieuw, nalezen
-    "be.c.insurance.o3": "Isticmaal kaarka caymiska saaxiib.", // nieuw, nalezen
-    "be.c.insurance.w": "Ziekenfonds la'aan, dhakhtarka iyo isbitaalka adigaa bixinaya. Si dhakhso ah ugu biiristu way ku ilaalinaysaa. Loo-shaqeeyahaaga ama xafiiska shaqo-qorista ayaa ku caawin kara.", // nieuw, nalezen
-    "be.c.feelwell": "Ma kugu badan tahay? Keligaa uma baahnid inaad qaaddo", // nieuw, nalezen
-    "be.c.feelwell.b": "Qof walba mararka qaarkood wuu daalaa, walbahaar ayuu qabaa ama wuu murugoodaa. Shaqo aad u badan (werkdruk), hurdo xun oo shaqada wareegga ka timaadda ama qoyskaaga oo aad u xiisato ayaa culays ku keeni kara. Keligaa uma baahnid inaad qaaddo, oo odhashada “waa igu badan tahay” ma aha daciifnimo. La hadal qof aad aaminsan tahay: madaxaaga, qofka sirta la aamini karo (vertrouwenspersoon) ama la-taliyaha ka-hortagga (preventieadviseur psychosociale aspecten), dhakhtarka shaqada (arbeidsarts) ama huisarts-kaaga. Sidoo kale adigu waad codsan kartaa wadahadal dhakhtarka shaqada. Dhakhaatiirtu uma sheegaan madaxaaga waxa aad tidhi. Ma ka fikiraysaa is-dil, mise qof ayaad ka welwelsan tahay? Wac 1813 (bilaash, maalin iyo habeen), ama kula sheekayso zelfmoord1813.be.", // nieuw, nalezen
-    "be.c.feelwell.p": "Si fiican uma joogo. Wax yar ma kula hadli karaa?", // nieuw, nalezen
-    "be.c.feelwell.s": "Toddobaadyo badan ayaad si xun u seexanaysay, shaqaduna way kugu badan tahay. Aad baad u daallan tahay. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.feelwell.o1": "U sheeg madaxaaga ama arbeidsarts.", // nieuw, nalezen
-    "be.c.feelwell.o2": "Waxba ha odhan, oo si adag oo dhakhso ah u shaqee.", // nieuw, nalezen
-    "be.c.feelwell.o3": "Guriga joog, oo qofna ha u sheegin sababta.", // nieuw, nalezen
-    "be.c.feelwell.w": "Hore u sheegiddu ma aha daciifnimo. Markaas waad wada raadin kartaan xal, tusaale ahaan wareegyo shaqo oo kale. Keligaa uma baahnid inaad qaaddo.", // nieuw, nalezen
+    "be.w.huisartsenpost": "adeegga dhakhtarka qoyska ee fiidka, habeenka iyo dhammaadka toddobaadka (huisartsenwachtpost)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.q": "Adeegga dhakhtarka qoyska, maxaan kuu qabtaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.premie": "lacagta xubinnimada (waxa aad siiso ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.eigenrisico": "qaybtaada (qaybta kharashka aad adigu bixiso)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.zorgtoeslag": "caawimaad dheeraad ah oo kharashka caafimaadka (dakhli yar)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.verzekeraar": "sanduuqa caymiska caafimaadka (ziekenfonds, mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.1": "Waxaan xubin ka ahay sanduuq caymis caafimaad.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.2": "Tan dib ma loo bixiyaa (ma la daboolaa)?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.3": "Waxaan codsanayaa caawimaadda dheeraadka ah ee kharashka caafimaadka.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.q": "Sanduuqee caymis caafimaad ayaad ku jirtaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.a": "Ma aqaan. Waan hubin doonaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor": "Dhakhtar mise 112?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.b": "Dooro dhakhtar qoys (huisarts) oo gurigaaga u dhow. Ma u baahan tahay dhakhtar fiidka, habeenka ama dhammaadka toddobaadka? Wac 1733: waxay kuu dirayaan dhakhtarka shaqada ku jira (huisartsenwachtpost). Wac 112 kaliya xaalad degdeg ah: khatar nafeed, dab, ama dambi hadda dhacaya. Daawooyinka waxaad ka helaysaa farmashiyaha (apotheek).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.p": "Weli ma qaadataa bukaanno cusub?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.s": "Waa habeenka Sabtida. Ilmahaagu qandho sare ayuu qabaa, laakiin wuu soo jeedaa oo si caadi ah ayuu u neefsanayaa. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.o1": "Wac 1733.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.o2": "Wac 112.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.o3": "Sug ilaa Isniinta oo waxba ha samayn.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.w": "1733 waxay kaa caawisaa inaad hesho dhakhtar marka saacadaha shaqadu dhammaadaan. 112 waa xaaladaha degdegga ah: khatar nafeed, dab, ama dambi hadda dhacaya.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance": "Ziekenfonds-kaaga", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.b": "Beljiyam waa inaad ku biirtaa sanduuq caymis caafimaad: ziekenfonds (mutualiteit), ama Hulpkas (HZIV). Samee marka aad bilowdo shaqada. Ziekenfonds-ku wuxuu dib u bixiyaa qayb ka mid ah kharashka dhakhtarka, isbitaalka iyo daawooyinka. Qaybta aad adigu bixiso waa remgeld. Dakhli yar, waxaa laga yaabaa inaad hesho verhoogde tegemoetkoming: markaas wax yar ayaad bixinaysaa. Muddo dheer ma xanuunsan tahay? Markaas ziekenfonds-ku sidoo kale wuxuu ku siiyaa gargaar lacageed. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.p": "Waxaan rabaa inaan ku biiro sanduuq caymis caafimaad. Ma i caawin kartaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.s": "Laba toddobaad ka hor ayaad halkan ka bilowday shaqada, weli ziekenfonds ma lihid. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.o1": "Si dhakhso ah ugu biir ziekenfonds.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.o2": "Sug: caymiskaaga dalkaagii ayaa ku filan.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.o3": "Isticmaal kaarka caymiska saaxiib.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.w": "Ziekenfonds la'aan, dhakhtarka iyo isbitaalka adigaa bixinaya. Si dhakhso ah ugu biiristu way ku ilaalinaysaa. Loo-shaqeeyahaaga ama xafiiska shaqo-qorista ayaa ku caawin kara.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell": "Ma kugu badan tahay? Keligaa uma baahnid inaad qaaddo", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.b": "Qof walba mararka qaarkood wuu daalaa, walbahaar ayuu qabaa ama wuu murugoodaa. Shaqo aad u badan (werkdruk), hurdo xun oo shaqada wareegga ka timaadda ama qoyskaaga oo aad u xiisato ayaa culays ku keeni kara. Keligaa uma baahnid inaad qaaddo, oo odhashada “waa igu badan tahay” ma aha daciifnimo. La hadal qof aad aaminsan tahay: madaxaaga, la-taliyaha kalsoonida (vertrouwenspersoon) ama la-taliyaha ka-hortagga (preventieadviseur psychosociale aspecten), dhakhtarka shaqada (arbeidsarts) ama huisarts-kaaga. Sidoo kale adigu waad codsan kartaa wadahadal dhakhtarka shaqada. Dhakhaatiirtu uma sheegaan madaxaaga waxa aad tidhi. Ma ka fikiraysaa is-dil, mise qof ayaad ka welwelsan tahay? Wac 1813 (bilaash, maalin iyo habeen), ama kula sheekayso zelfmoord1813.be.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    "be.c.feelwell.p": "Si fiican uma joogo. Wax yar ma kula hadli karaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.s": "Toddobaadyo badan ayaad si xun u seexanaysay, shaqaduna way kugu badan tahay. Aad baad u daallan tahay. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o1": "U sheeg madaxaaga ama arbeidsarts.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o2": "Waxba ha odhan, oo si adag oo dhakhso ah u shaqee.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o3": "Guriga joog, oo qofna ha u sheegin sababta.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.w": "Hore u sheegiddu ma aha daciifnimo. Markaas waad wada raadin kartaan xal, tusaale ahaan wareegyo shaqo oo kale. Keligaa uma baahnid inaad qaaddo.", // nieuw, nalezen // nagelezen AI 15 dec
 };

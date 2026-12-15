@@ -6,7 +6,7 @@ const t: CultureTranslation = {
     sayAloud: "Makarafoon looma baahna. Kor u dheh, kadib sii wad.", // nieuw, nalezen // nagelezen AI 28 nov
     micRetry: "Makarafoonka mar kale isku day", // nieuw, nalezen // nagelezen AI 28 nov
     micFailed: "Makarafoonku ma shaqayn. Kor u dheh, kadib sii wad.", // nieuw, nalezen // nagelezen AI 28 nov
-    micRefused: "App-ka looma oggola inuu isticmaalo makarafoonkaaga. Waad shidi kartaa.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    micRefused: "App-ka looma oggola inuu isticmaalo makarafoonkaaga. Waad shidi kartaa.", // nieuw, nalezen // nagelezen AI 15 dec
     micTurnOn: "Shid makarafoonka", // nieuw, nalezen // nagelezen AI 28 nov
     micStepsIos: "Riix “•••” ama “aA” ee ku yaal sadarka cinwaanka › Website Settings › Microphone › Allow. Ama: Settings › Apps › Safari › Microphone. Kadib riix badhanka hoose.", // nieuw, nalezen // nagelezen AI 28 nov
     micStepsIosOther: "Riix astaanta ku taal bidixda cinwaanka bogga › Permissions › Microphone › Allow. Ama: Settings › Apps › {app} › Microphone. Kadib riix badhanka hoose.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -18,14 +18,14 @@ const t: CultureTranslation = {
     wordsPractised: "Ereyada lagu tababaray", // nieuw, nalezen // nagelezen AI 28 nov
     reviewComplete: "Dib-u-eegistu way dhammaatay!", // nieuw, nalezen // nagelezen AI 28 nov
     // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
-    moreDutch: "Af-Holandiis dheeraad ah, barnaamijka dibaddiisa", // nieuw, nalezen (14 dec 2026)
-    moreDutchHint: "Maalin kasta wax yar ku tababar, barnaamijka dibaddiisana.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLibrary: "Maktabadda: weydii kafeega luqadda. Halkaas waxaad Af-Holandiis kula hadashaa dad kale. Ama weydii saaxiib luqadeed: qof kula tababarta.", // nieuw, nalezen (14 dec 2026)
-    moreDutchIkdoemee: "Boggan waxaad ka heleysaa hawlo ka dhaca Flanders. Wada socod, wada karin ama wada hadal ayaad samaysaan. Sidaas ayaad Af-Holandiis ugu tababarataa.", // nieuw, nalezen (14 dec 2026)
-    moreDutchMusic: "Muusig: dhegayso heeso Af-Holandiis ah. La qaad, xitaa haddii aadan wax walba fahmin.", // nieuw, nalezen (14 dec 2026)
-    moreDutchFilms: "Filimo iyo musalsallo: daar qoraalka Af-Holandiiska ah ee shaashadda hoose. Markaas ereyada waad maqashaa oo akhrisaa isku mar.", // nieuw, nalezen (14 dec 2026)
-    moreDutchBooks: "Buugaagta carruurta: akhri buug carruurta loogu talagalay. Weedhaha way gaaban yihiin, ereyaduna way fudud yihiin.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLetters: "Barnaamij bilaash ah oo loogu talagalay waraaqaha adag. Sawir ayaad ka qaadaysaa waraaqda. Barnaamijku wuxuu erayo fudud ku sheegaa waxa ku qoran. Marka hore qari magacaaga iyo cinwaankaaga.", // nieuw, nalezen (14 dec 2026)
+    moreDutch: "Af-Holandiis dheeraad ah, barnaamijka dibaddiisa", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchHint: "Maalin kasta wax yar ku tababar, barnaamijka dibaddiisana.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLibrary: "Maktabadda: weydii kafeega luqadda. Halkaas waxaad Af-Holandiis kula hadashaa dad kale. Ama weydii saaxiib luqadeed: qof kula tababarta.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchIkdoemee: "Boggan waxaad ka heleysaa hawlo ka dhaca Flanders. Wada socod, wada karin ama wada hadal ayaad samaysaan. Sidaas ayaad Af-Holandiis ugu tababarataa.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchMusic: "Muusig: dhegayso heeso Af-Holandiis ah. La qaad, xitaa haddii aadan wax walba fahmin.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchFilms: "Filimo iyo musalsallo: daar qoraalka Af-Holandiiska ah ee shaashadda hoose. Markaas ereyada waad maqashaa oo akhrisaa isku mar.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchBooks: "Buugaagta carruurta: akhri buug carruurta loogu talagalay. Weedhaha way gaaban yihiin, ereyaduna way fudud yihiin.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLetters: "Barnaamij bilaash ah oo loogu talagalay waraaqaha adag. Sawir ayaad ka qaadaysaa waraaqda. Barnaamijku wuxuu erayo fudud ku sheegaa waxa ku qoran. Marka hore qari magacaaga iyo cinwaankaaga.", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     'c.hello.a.why': "Nabadgelyo waxaa looga jawaabaa nabadgelyo.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -154,8 +154,8 @@ const t: CultureTranslation = {
     'c.feelwell.a.why': "Waxaa lagu weydiiyay sidaad tahay: “aan sidaas u fiicnayn” daacad ah waa caadi.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.explain.a.why': "Waxaa la weydiiyay waxa qaldan: jawaabtani waxay sheegaysaa waxa, iyo waxa loo baahan yahay.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Ma hubtid inay kaftan tahay: inaad weydiiso ayaa ka wanaagsan inaad qiyaasto.", // nieuw, nalezen // nagelezen AI 22 nov
-    'd.bodylang.a.why': "Lagu weydiiyay inaad xanaaqsan tahay: maya, iyo waxa wejiga dhabta ahi macnihiisu yahay.", // nieuw, nalezen
-    'd.handsigns.a.why': "Lagu weydiiyay calaamadaha: kan ugu muhiimsan hadda, inta kale goor dambe.", // nieuw, nalezen
+    'd.bodylang.a.why': "Lagu weydiiyay inaad xanaaqsan tahay: maya, iyo waxa wejiga dhabta ahi macnihiisu yahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a.why': "Lagu weydiiyay calaamadaha: kan ugu muhiimsan hadda, inta kale goor dambe.", // nieuw, nalezen // nagelezen AI 15 dec
     'd.calm.a.why': "Waxaa la weydiiyay sababta aan loo dhammayn: sabab deggan, iyo waxa ka horreeya.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Qof ayaa in yar waqti codsaday: haa, iyo su'aal si uu u sheego.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Dib u wacid kadib wac aad seegtay: salaan, iyo sababta aad u wacayso.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -291,8 +291,8 @@ const t: CultureTranslation = {
     'c.wound.a.why': "Wuu suuxi gaadhay: ha jiifo, oo caawimaad keen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Waxaa la weydiiyay inuu jawaabayo: maya, ma jawaabayo.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift.a.why': "Waxaa lagu weydiiyay inaad wada qaaddaan: haa, oo tiri si aad isku mar u qaaddaan.", // nieuw, nalezen
-    'c.nearmiss.a.why': "Waxaa la weydiiyay in qof dhaawacmay: maya, laakiin wuu ku sigtay.", // nieuw, nalezen
+    'c.lift.a.why': "Waxaa lagu weydiiyay inaad wada qaaddaan: haa, oo tiri si aad isku mar u qaaddaan.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a.why': "Waxaa la weydiiyay in qof dhaawacmay: maya, laakiin wuu ku sigtay.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vacancy.a.why': "Waxaa la weydiiyay sababta aad u wacdo: shaqada bannaan, oo weli ma furan tahay?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Maya ayaa la yiri: jawaab deggan, oo waxaad weydiinaysaa sababta.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Waxaa la sheegay in sharcigu dhici gaadhay: isla markiiba ayaad codsanaysaa.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -308,7 +308,7 @@ const t: CultureTranslation = {
     'c.carpool.a.why': "Waxaa la weydiiyay cidda wadaysa: adiga, iyo goorta aad soo qaadayso.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.train.a.why': "Waxaa la weydiiyay sababta aad u soo daahday: tareenka, oo fariin ayaad dirtay.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.checklist.a.why': "Waxaa la weydiiyay inaad wax illowday: mar kale ayaad liiska eegaysaa.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.leavesite.a.why': "Waxaa la weydiiyay inaad ugu dambeyn baxayso: haa, wax walba waa demsan yihiin oo albaabku waa qufulan yahay.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.leavesite.a.why': "Waxaa la weydiiyay inaad ugu dambeyn baxayso: haa, wax walba waa demsan yihiin oo albaabku waa qufulan yahay.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.stagedays.a.why': "Waxaa la weydiiyay sababta aad u maqnayd: xanuun, oo labadaba waad wacday.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.stageend.a.why': "Waxaa la weydiiyay qorshayaashaada: marka hore shahaadada, kadib shaqo.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.neighbours.a.why': "Deris cusub ayaa salaamay: ku faraxsanahay inaan ku barto, iyo magacaaga.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -321,7 +321,7 @@ const t: CultureTranslation = {
     'c.firefight.a.why': "Waxaa la sheegay in dab jiro: waa yar yahay, sidaas darteed qalabka dab-demiska ayaa la keenaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Waxaa la weydiiyay cidda bannaanka ku haraysa: qofka laftiisa, iyo hawshiisa.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'c.height.a.why': "Waxaa la weydiistay inuu jaranjarada qabto: haa, iyo ilaa goorma.", // nieuw, nalezen
+    'c.height.a.why': "Waxaa lagu weydiistay inaad jaranjarada qabato: haa, iyo ilaa goorma.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'c.vog.a.why': "Waxaa la weydiiyay VOG-ga: weli maya, iyo waxa la sugayo.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Waxaa la weydiiyay alaarmiga: waxa xad-dhaafay, iyo meesha.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -343,87 +343,87 @@ const t: CultureTranslation = {
     'c.voicemail.a.why': "Waxaa la weydiistay magaca iyo lambarka: magaca, iyo codsi dib loogu soo waco.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Waxaa la weydiiyay booqashadii ugu dambeysay: goorta, iyo codsi baaritaan.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
-    's.handover.1.past': "Meeshayda waan nadiifiyey.", // nieuw, nalezen
-    's.handover.3.past': "Madaxa waxaan u sheegay inaan dhammeeyey oo aan baxayo.", // nieuw, nalezen
-    's.checklist.1.past': "Wax walba waan ku calaamadiyey liiska hubinta.", // nieuw, nalezen
-    's.workorder.3.past': "Agabka waan diyaariyey.", // nieuw, nalezen
-    's.parcel.1.past': "Baakad kasta waan iskaan gareeyey.", // nieuw, nalezen
-    's.faults.1.past': "Cilladda waan sheegay.", // nieuw, nalezen
-    's.report.1.past': "Warbixin ayaan ka qoray dhacdada.", // nieuw, nalezen
-    's.observing.3.past': "Waxaan ku qoray faylka daryeelka.", // nieuw, nalezen
-    's.privacy.2.past': "Waxaan u gudbiyey kalkaaliyaha caafimaadka.", // nieuw, nalezen
-    's.sick.3.past': "Dhakhtarka waan wacay.", // nieuw, nalezen
-    's.illness.1.past': "Waxaan soo sheegay inaan xanuunsanahay.", // nieuw, nalezen
-    's.service.3.past': "Miiska waan nadiifiyey.", // nieuw, nalezen
-    's.rounds.3.past': "Saabuunta dib ayaan u buuxiyey.", // nieuw, nalezen
-    's.plantround.3.past': "Qiimaha waan qoray.", // nieuw, nalezen
-    's.hours.2.past': "Maanta siddeed saacadood ayaan shaqeeyey.", // nieuw, nalezen
-    's.bike.1.past': "Shaqada waxaan u tegey baaskiil.", // nieuw, nalezen
-    's.carpool.3.past': "Saldhigga ayaan ka degay.", // nieuw, nalezen
-    's.hours.1.past': "Waxaan bilaabay toddobada iyo badhka (7:30).", // nieuw, nalezen
+    's.handover.1.past': "Meeshayda waan nadiifiyey.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handover.3.past': "Madaxa waxaan u sheegay inaan dhammeeyey oo aan baxayo.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checklist.1.past': "Wax walba waan ku calaamadiyey liiska hubinta.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.workorder.3.past': "Agabka waan diyaariyey.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.parcel.1.past': "Baakad kasta waan iskaan gareeyey.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.faults.1.past': "Cilladda waan sheegay.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.report.1.past': "Warbixin ayaan ka qoray dhacdada.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.observing.3.past': "Waxaan ku qoray faylka daryeelka.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.privacy.2.past': "Waxaan u gudbiyey kalkaaliyaha caafimaadka.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sick.3.past': "Dhakhtarka waan wacay.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.illness.1.past': "Waxaan soo sheegay inaan xanuunsanahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.service.3.past': "Miiska waan nadiifiyey.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.rounds.3.past': "Saabuunta dib ayaan u buuxiyey.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.plantround.3.past': "Qiimaha waan qoray.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.2.past': "Maanta siddeed saacadood ayaan shaqeeyey.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bike.1.past': "Shaqada baaskiil ayaan ku tegey.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.carpool.3.past': "Saldhigga ayaan ka degay.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.1.past': "Waxaan bilaabay toddobada iyo badhka (7:30).", // nieuw, nalezen // nagelezen AI 15 dec
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'c.donetoday.a.why': "Waxaa la weydiiyay in dhulka la dhammeeyay: haa, iyo waxa kale ee aad samaysay.", // nieuw, nalezen
-    'c.happened.a.why': "Waxaa la weydiiyay cidda aragtay: adiga, oo horay ayaad u soo sheegtay.", // nieuw, nalezen
-    'c.yesterday.a.why': "Waxaa la weydiiyay halka aad joogtay: waad xanuunsanayd, oo toddobada ayaad wacday.", // nieuw, nalezen
-    'c.howwasit.a.why': "Waxaa la weydiiyay sida ay ahayd: si fiican, iyo waxa aad samayseen.", // nieuw, nalezen
+    'c.donetoday.a.why': "Waxaa la weydiiyay in dhulka la dhammeeyay: haa, iyo waxa kale ee aad samaysay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.a.why': "Waxaa la weydiiyay cidda aragtay: adiga, oo horay ayaad u soo sheegtay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.a.why': "Waxaa la weydiiyay halka aad joogtay: waad xanuunsanayd, oo toddobada ayaad wacday.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.a.why': "Waxaa la weydiiyay sida ay ahayd: si fiican, iyo waxa aad samayseen.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'c.because.a.why': "Waxaa la weydiiyay sababta aad u wacayso: waad daahaysaa, iyo sababta.", // nieuw, nalezen
-    'c.safereason.a.why': "Waxaa la weydiiyay sababta albaabku u xiran yahay: dhulka qoyan.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Waxaa la weydiiyay sababta marinka loo xiray: biyo, sidaas darteed wareeg.", // nieuw, nalezen
-    'c.askwhy.a.why': "Waxaa la weydiiyay sababta aad jaakadda u xiranaysaan: si uu darawalku idiin arko.", // nieuw, nalezen
+    'c.because.a.why': "Waxaa la weydiiyay sababta aad u wacayso: waad daahaysaa, iyo sababta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.a.why': "Waxaa la weydiiyay sababta albaabku u xiran yahay: dhulka qoyan.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.a.why': "Waxaa la weydiiyay sababta marinka loo xiray: biyo, sidaas darteed wareeg.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.a.why': "Waxaa la weydiiyay sababta aad jaakadda u xiranaysaan: si uu darawalku idiin arko.", // nieuw, nalezen // nagelezen AI 15 dec
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'c.lastday.a.why': "Nabadgelyo diirran maalintaada ugu dambaysa.", // nieuw, nalezen
-    'c.photo.a.why': "Waxa khaldan: waa la sheegay, sawirna waa lagu muujiyay.", // nieuw, nalezen
+    'c.lastday.a.why': "Nabadgelyo diirran maalintaada ugu dambaysa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.a.why': "Waxa khaldan: waa la sheegay, sawirna waa lagu muujiyay.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'c.greetvisitor.a.why': "Jidka ayaa lagu weydiiyay: dabaqa, iyo halka loo leexdo.", // nieuw, nalezen
-    'c.checkfirst.a.why': "Ma hubid: ballan ma jiro, laakiin madaxa ayaa la weydiinayaa.", // nieuw, nalezen
-    'c.complaint.a.why': "Macmiil cadhaysan: eray naxariis leh, iyo madaxa.", // nieuw, nalezen
-    'c.athome.a.why': "Waxaa la weydiiyay muddada: qiyaastii saacad, iyo dhammaad nadiif ah.", // nieuw, nalezen
+    'c.greetvisitor.a.why': "Jidka ayaa lagu weydiiyay: dabaqa, iyo halka loo leexdo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.a.why': "Ma hubid: ballan ma jiro, laakiin madaxa ayaa la weydiinayaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.a.why': "Macmiil cadhaysan: eray naxariis leh, iyo madaxa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.a.why': "Waxaa la weydiiyay muddada: qiyaastii saacad, iyo dhammaad nadiif ah.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'c.feeding.a.why': "Waxaa la weydiiyay in la quudiyay: haa, berkadahana waa la hubiyay.", // nieuw, nalezen
-    'c.mucking.a.why': "Waxaa la weydiiyay sababta albaabadu u furan yihiin: isku qasiddu gaas ayay keentaa, markaa banaanka joog.", // nieuw, nalezen
-    'c.milking.a.why': "Waxaa la weydiiyay sacdee: lambarka, oo caanaheedu haanta ma galaan.", // nieuw, nalezen
-    'c.farmhygiene.a.why': "Waxaa la weydiiyay in saaxiib eegi karo: maya, iyo sababta.", // nieuw, nalezen
-    'c.kennel.a.why': "Waxaa la weydiiyay eygee: magaca, iyo xadhigga la qaadanayo.", // nieuw, nalezen
-    'c.animalsafe.a.why': "Waxaa la weydiiyay inaad salaaxi karto: ka fiican maya, iyo sababta.", // nieuw, nalezen
-    'c.sickanimal.a.why': "Waxaa la weydiiyay waxa khaldan: waxa aad aragtay, oo la qoray.", // nieuw, nalezen
-    'c.petowner.a.why': "Waxaa la weydiiyay sida ay ahayd: way cuntay oo way ciyaartay.", // nieuw, nalezen
+    'c.feeding.a.why': "Waxaa la weydiiyay in la quudiyay: haa, berkadahana waa la hubiyay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.a.why': "Waxaa la weydiiyay sababta albaabadu u furan yihiin: isku qasiddu gaas ayay keentaa, markaa banaanka joog.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.a.why': "Waxaa la weydiiyay sacdee: lambarka, oo caanaheedu haanta ma galaan.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.a.why': "Waxaa la weydiiyay in saaxiib eegi karo: maya, iyo sababta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.a.why': "Waxaa la weydiiyay eygee: magaca, iyo xadhigga la qaadanayo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.a.why': "Waxaa la weydiiyay inaad salaaxi karto: ka fiican maya, iyo sababta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.a.why': "Waxaa la weydiiyay waxa khaldan: waxa aad aragtay, oo la qoray.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.a.why': "Waxaa la weydiiyay sida ay ahayd: way cuntay oo way ciyaartay.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'c.buffet.a.why': "Waxaa la weydiiyay kafee: haa, iyo jalxad cusub isla markiiba.", // nieuw, nalezen
-    'c.linen.a.why': "Waxaa la weydiiyay sababta: bar wasakh ah, taasna marti looma dhiibo.", // nieuw, nalezen
-    'c.knock.a.why': "Waxaa la codsaday goor dambe: dabcan, iyo saacaddee.", // nieuw, nalezen
-    'c.lostfound.a.why': "Waxaa la weydiiyay shaarjarka: qolka, oo waa la dhiibayaa.", // nieuw, nalezen
-    'c.campsite.a.why': "Waxaa la weydiiyay qashinka: meesha, iyo la socodka.", // nieuw, nalezen
-    'c.themepark.a.why': "Waxaa la codsaday in xeerka la leexiyo: maya edeb leh, iyo sababta.", // nieuw, nalezen
-    'c.festival.a.why': "Waxaa la codsaday in si kastaba loo galo: go'aankaagu ma aha, iyo meesha loo tago.", // nieuw, nalezen
-    'c.lostchild.a.why': "Waalid walwalsan: degganaan, su'aal, iyo warbixin.", // nieuw, nalezen
+    'c.buffet.a.why': "Waxaa la weydiiyay kafee: haa, iyo jalxad cusub isla markiiba.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.a.why': "Waxaa la weydiiyay sababta: bar wasakh ah, taasna marti looma dhiibo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.a.why': "Waxaa la codsaday goor dambe: dabcan, iyo saacaddee.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.a.why': "Waxaa la weydiiyay shaarjarka: qolka, oo waa la dhiibayaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.a.why': "Waxaa la weydiiyay qashinka: meesha, iyo la socodka.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.a.why': "Waxaa la codsaday in xeerka la leexiyo: maya edeb leh, iyo sababta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.a.why': "Waxaa la codsaday in si kastaba loo galo: go'aankaagu ma aha, iyo meesha loo tago.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.a.why': "Waalid walwalsan: degganaan, su'aal, iyo warbixin.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Basis" (u.basis, 5 December 2026).
-    'c.pronouns.a.why': "Waxaa la weydiiyay inay cusub yihiin: haa, annagaana caawinayna.", // nieuw, nalezen
-    'c.haveandbe.a.why': "Waqti yar ayaa lagaa codsaday: hadda maya, si edeb leh.", // nieuw, nalezen
-    'c.onetofour.a.why': "Waxaa la weydiiyay inaad saddex tihiin: maya, iyo tirada saxda ah.", // nieuw, nalezen
-    'c.mustcan.a.why': "Caawin ayaa lagaa codsaday: haa, iyo waxaad samaynayso.", // nieuw, nalezen
-    'c.fivetoeight.a.why': "Waxaa la weydiiyay immisa: tiro, iyo cidda ay yihiin.", // nieuw, nalezen
-    'c.ninetotwelve.a.why': "Waxaa la weydiiyay inaad tobanka bilaabayso: maya, iyo waqtiga saxda ah.", // nieuw, nalezen
-    'c.fourteen.a.why': "Da’daada ayaa la weydiiyay: jawaabtani waxay bixisaa tiro.", // nieuw, nalezen
-    'c.twenty.a.why': "Waxaa la weydiiyay inay shaqo badan tahay: haa, laakiin ma adka.", // nieuw, nalezen
+    'c.pronouns.a.why': "Waxaa la weydiiyay inay cusub yihiin: haa, annagaana caawinayna.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a.why': "Waqti yar ayaa lagaa codsaday: hadda maya, si edeb leh.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a.why': "Waxaa la weydiiyay inaad saddex tihiin: maya, iyo tirada saxda ah.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a.why': "Caawin ayaa lagaa codsaday: haa, iyo waxa ay tahay inaad samayso.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.fivetoeight.a.why': "Waxaa la weydiiyay immisa: tiro, iyo cidda ay yihiin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a.why': "Waxaa la weydiiyay inaad tobanka bilaabayso: maya, iyo waqtiga saxda ah.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a.why': "Da’daada ayaa la weydiiyay: jawaabtani waxay bixisaa tiro.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a.why': "Waxaa la weydiiyay inay shaqo badan tahay: haa, laakiin ma adka.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'c.housecall.a.why': "Waxa lagu weydiiyay waxa aad samaynayso: tallaabada koowaad, iyo inaad sharxi doonto.", // nieuw, nalezen
-    'c.boiler.a.why': "Waxa lagaa codsaday inaad boilerka furto: maya, farsamoyaqaanka ayaa sameeya.", // nieuw, nalezen
-    'c.solar.a.why': "Su’aal ku saabsan iftiin cas: cillad, iyo cidda aad wacayso.", // nieuw, nalezen
-    'c.roof.a.why': "Qof ayaa doonaya inuu kaligiis fuulo: maya, weligaa, oo marka hore suunka.", // nieuw, nalezen
-    'c.evcar.a.why': "Waxa lagaa codsaday inaad furto fiilo oranjo ah: maya, ogolaansho ma lihid.", // nieuw, nalezen
-    'c.apk.a.why': "Su’aal ah in uu gudbay: maya, iyo sababta.", // nieuw, nalezen
-    'c.carready.a.why': "Su’aal ah in baabuurku diyaar yahay: ku dhowaad, iyo waxa haray.", // nieuw, nalezen
-    'c.ebike.a.why': "Waxa lagaa codsaday inaad taayir dhejiso: haa, iyo tallaabooyinka koowaad.", // nieuw, nalezen
+    'c.housecall.a.why': "Waxa lagu weydiiyay waxa aad samaynayso: tallaabada koowaad, iyo inaad sharxi doonto.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.a.why': "Waxa lagaa codsaday inaad boilerka furto: maya, farsamoyaqaanka ayaa sameeya.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.a.why': "Su’aal ku saabsan iftiin cas: cillad, iyo cidda aad wacayso.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.a.why': "Qof ayaa doonaya inuu kaligiis fuulo: maya, weligaa, oo marka hore suunka.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.a.why': "Waxa lagaa codsaday inaad furto fiilo oranjo ah: maya, ogolaansho ma lihid.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.a.why': "Su’aal ah in uu gudbay: maya, iyo sababta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.a.why': "Su’aal ah in baabuurku diyaar yahay: ku dhowaad, iyo waxa haray.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.a.why': "Waxa lagaa codsaday inaad taayir dhejiso: haa, iyo tallaabooyinka koowaad.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'c.goodsin.a.why': "Waxa lagu weydiiyay alaab kulul oo la keenay: maya, dib ayay u noqonaysaa.", // nieuw, nalezen
-    'c.dough.a.why': "Waxa lagu weydiiyay in saxan la qaado: maya, wuu kulul yahay, iyo sababta.", // nieuw, nalezen
-    'c.meat.a.why': "Waxa laguu sheegay in mashiinka hilib-shiidku xayiran yahay: marka hore dami, weligaa gacanta ha gelin.", // nieuw, nalezen
-    'c.fifo.a.why': "Waxa lagu weydiiyay kartoonka marka hore: kan ugu da’da weyn, iyo meesha uu yaal.", // nieuw, nalezen
-    'c.restock.a.why': "Waxa lagu weydiiyay kabo la xidhay: kaydka dib uma galaan, iyo cidda go’aamisa.", // nieuw, nalezen
-    'c.stockcount.a.why': "Waxa lagu weydiiyay imisa: tirada, iyo farqiga liiska.", // nieuw, nalezen
-    'c.handscanner.a.why': "Waxa lagu weydiiyay sababta dalabku u furan yahay: waxa aad ka booday, iyo sababta.", // nieuw, nalezen
-    'c.freezer.a.why': "Waxa laguu sheegay daadasho: ha taaban, oo isla markiiba soo sheeg.", // nieuw, nalezen
+    'c.goodsin.a.why': "Waxa lagu weydiiyay alaab kulul oo la keenay: maya, dib ayay u noqonaysaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.a.why': "Waxa lagu weydiiyay in saxan la qaado: maya, wuu kulul yahay, iyo sababta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.a.why': "Waxa laguu sheegay in mashiinka hilib-shiidku xayiran yahay: marka hore dami, weligaa gacanta ha gelin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.a.why': "Waxa lagu weydiiyay kartoonka marka hore: kan ugu da’da weyn, iyo meesha uu yaal.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.a.why': "Waxa lagu weydiiyay kabo la xidhay: kaydka dib uma galaan, iyo cidda go’aamisa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.a.why': "Waxa lagu weydiiyay imisa: tirada, iyo farqiga liiska.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.a.why': "Waxa lagu weydiiyay sababta dalabku u furan yahay: waxa aad ka booday, iyo sababta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.a.why': "Waxa laguu sheegay daadasho: ha taaban, oo isla markiiba soo sheeg.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 export default t;

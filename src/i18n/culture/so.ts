@@ -87,22 +87,22 @@ const t: CultureTranslation = {
     'c.notyet.o3': "Dheh “ja” oo rajee inay si fiican u dhacdo.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.notyet.w': "Forklift aan tababar lahayn waa khatar, adiga iyo kuwa kaleba. Inaad codsato tababar ama shaqo kale waa caadi, xitaa marka ay mashquul tahay.", // nieuw, nalezen // nagelezen AI 22 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift': "Aad u culus? Caawimaad weydiiso", // nieuw, nalezen
-    'c.lift.b': "Si khaldan wax u qaadiddu waa sabab caadi ah oo dhabar-xanuun shaqada ka dhaca. Jilbaha laab, dhabarka toos u hay, culayskana agtaada ku hay. Jirka ha qalloocin: cagahaaga ku wareeg. Ma jiro miisaan had iyo jeer ammaan ah: xitaa kartoon fudud ayaa dhabarkaaga dhaawici kara haddii aad marar badan qaaddo. Aad u culus ama aad u weyn? Isticmaal gaari-gacan ama qalab kale oo caawimaad ah, ama qof kale la qaad. Shirkaddu waa inay ku siiso qalab caawimaad ah marka loo baahdo, oo ay kuu sharraxdo sida wax loo qaado.", // nieuw, nalezen
-    'c.lift.p': "Tani aad bay iigu culus tahay keligay. Yaa wax yar i caawin kara?", // nieuw, nalezen
-    'c.lift.s': "Kartoon culus waa in la saaraa khaanad sare. Waad degdegaysaa, qofna kuuma dhowa. Maxaad samaynaysaa?", // nieuw, nalezen
-    'c.lift.o1': "Sug saaxiib shaqo, ama isticmaal jaranjaro yar ama qalab wax kor u qaada.", // nieuw, nalezen
-    'c.lift.o2': "Keligaa si degdeg ah u qaad: waa hal kartoon oo keliya.", // nieuw, nalezen
-    'c.lift.o3': "Hoos ka riix ilaa madaxaaga korkiisa.", // nieuw, nalezen
-    'c.lift.w': "Hal qaadis oo khaldan ayaa dhabarkaaga dhaawici karta toddobaadyo. Daqiiqad aad caawimaad sugto ayaa ka dhaqso badan inaad jirro darteed shaqada ka maqnaato.", // nieuw, nalezen
-    'c.nearmiss': "Soo sheegiddu ma aha qof la eedeeyo", // nieuw, nalezen
-    'c.nearmiss.b': "Shirkado badan waxay rabaan inay ka war helaan shil kasta oo ku dhowaaday: marka wax xun ku sigteen, laakiin cidna dhaawacmin. Waxaad u sheegaysaa madaxaaga, ama waxaad buuxinaysaa foom ama app. Ma aha eed raadin. Shirkaddu waxay rabtaa inay ogaato waxa khaldami kara, si ay u hagaajiso ka hor inta aan qof dhaawacmin. Marka hore uga dig dadka kuu dhow. Kadib soo sheeg.", // nieuw, nalezen
-    'c.nearmiss.p': "Xaggee ka soo sheegi karaa shil ku dhowaaday?", // nieuw, nalezen
-    'c.nearmiss.s': "Saaxiib shaqo ayaa fiilo ku turunturooday oo ku sigtay inuu dhaco. Wuu qoslayaa: “Niks aan de hand.” Maxaad samaynaysaa?", // nieuw, nalezen
-    'c.nearmiss.o1': "Fiilada ka qaad, oo u sheeg madaxaaga.", // nieuw, nalezen
-    'c.nearmiss.o2': "La qosol: cidna ma dhaawacmin.", // nieuw, nalezen
-    'c.nearmiss.o3': "U sheeg madaxa inuu si taxaddar la'aan ah u socdo.", // nieuw, nalezen
-    'c.nearmiss.w': "Marka xigta qof ayaa run ahaantii dhici kara. Warbixintu waxay ku saabsan tahay fiilada, ma aha saaxiibkaaga shaqada: si shirkaddu meesha ammaan uga dhigto.", // nieuw, nalezen
+    'c.lift': "Aad u culus? Caawimaad weydiiso", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.b': "Si khaldan wax u qaadiddu waa sabab caadi ah oo dhabar-xanuun shaqada ka dhaca. Jilbaha laab, dhabarka toos u hay, culayskana agtaada ku hay. Jirkaaga ha maroojin: cagahaaga ku wareeg. Ma jiro miisaan had iyo jeer ammaan ah: xitaa kartoon fudud ayaa dhabarkaaga dhaawici kara haddii aad marar badan qaaddo. Aad u culus ama aad u weyn? Isticmaal gaari-gacan ama qalab kale oo caawimaad ah, ama qof kale la qaad. Shirkaddu waa inay ku siiso qalab caawimaad ah marka loo baahdo, oo ay kuu sharraxdo sida wax loo qaado.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.lift.p': "Tani aad bay iigu culus tahay keligay. Yaa wax yar i caawin kara?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.s': "Kartoon culus waa in la saaraa khaanad sare. Waad degdegaysaa, qofna kuuma dhowa. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o1': "Sug saaxiib shaqo, ama isticmaal jaranjaro yar ama qalab wax kor u qaada.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o2': "Keligaa si degdeg ah u qaad: waa hal kartoon oo keliya.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o3': "Hoos ka riix ilaa madaxaaga korkiisa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.w': "Hal qaadis oo khaldan ayaa dhabarkaaga dhaawici karta toddobaadyo. Daqiiqad aad caawimaad sugto ayaa ka dhaqso badan inaad jirro darteed shaqada ka maqnaato.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss': "Soo sheegiddu ma aha qof la eedeeyo", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.b': "Shirkado badan waxay rabaan inay ka war helaan shil kasta oo ku dhowaaday: marka wax xun ku sigteen, laakiin cidna dhaawacmin. Waxaad u sheegaysaa madaxaaga, ama waxaad buuxinaysaa foom ama app. Ma aha eed raadin. Shirkaddu waxay rabtaa inay ogaato waxa khaldami kara, si ay u hagaajiso ka hor inta aan qof dhaawacmin. Marka hore uga dig dadka kuu dhow. Kadib soo sheeg.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.p': "Xaggee ka soo sheegi karaa shil ku dhowaaday?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.s': "Saaxiib shaqo ayaa fiilo ku turunturooday oo ku sigtay inuu dhaco. Wuu qoslayaa: “Niks aan de hand.” Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o1': "Fiilada ka qaad, oo u sheeg madaxaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o2': "La qosol: cidna ma dhaawacmin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o3': "U sheeg madaxa inuu si taxaddar la'aan ah u socdo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.w': "Marka xigta qof ayaa run ahaantii dhici kara. Warbixintu waxay ku saabsan tahay fiilada, ma aha saaxiibkaaga shaqada: si shirkaddu meesha ammaan uga dhigto.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct': "Si toos ah ma aha edeb darro", // nieuw, nalezen // nagelezen AI 22 nov
     'c.direct.b': "Saaxiibada shaqada ee reer Holland inta badan wax si aad u toos ah ayay u sheegaan, sida “Dat is fout” ama “Doe het zo”. Inta badan uma jeedaan edeb darro. Adiguna waad noqon kartaa mid toos ah, inta aad saaxiibtinimo ku sii jirto.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.direct.p': "Hagaag, markaas sidee loo sameeyaa?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -203,7 +203,7 @@ const t: CultureTranslation = {
     's.task.2': "Hawshan waan dhammeeyay.", // nieuw, nalezen // nagelezen AI 28 nov
     's.task.3': "Mar kale ma i tusi kartaa?", // nieuw, nalezen // nagelezen AI 28 nov
     'd.task.q': "Ma dhammaysay?", // nieuw, nalezen // nagelezen AI 28 nov
-    'd.task.a': "Ku dhowaad. Waxaan u baahanahay shan daqiiqo oo kale.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'd.task.a': "Ku dhowaad. Waxaan u baahanahay shan daqiiqo oo kale.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.clear': "Gaaban oo cad", // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': "gaaban", // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': "cad", // nieuw, nalezen // nagelezen AI 28 nov
@@ -256,35 +256,35 @@ const t: CultureTranslation = {
     'w.bedoelen': "ula jeedid", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "markaa (si aad u hubiso waxaad maqashay)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "weydiin dheeraad ah (ilaa ay caddaato)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Markaa waa inaan marka hore sanduuqyada tiriyaa, kadibna xiraa?", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.listen.1': "Markaa waa inaan marka hore sanduuqyada tiriyaa, kadibna xiraa?", // nieuw, nalezen // nagelezen AI 15 dec
     's.listen.2': "Maxaad ka wadaa ereygaas?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Waan ka xumahay, fadlan dhammee waxaad sheegaysay.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Berri waxaad bilaabaysaa goor hore, saacadda afarta.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "Run? Mise kaftan buu ahaa?", // nieuw, nalezen // nagelezen AI 28 nov
-    'l.bodylang': "Luuqadda jirka", // nieuw, nalezen
-    'w.handgeven': "la gacan qaadid (salaan)", // nieuw, nalezen
-    'w.knikken': "madaxa ruxid (kor iyo hoos, haa)", // nieuw, nalezen
-    'w.glimlachen': "dhoola caddayn", // nieuw, nalezen
-    'w.armenoverelkaar': "gacmo isku laaban (laabta hortiisa)", // nieuw, nalezen
-    'w.serieus': "dhab ah (weji dhab ah)", // nieuw, nalezen
-    'w.lichaamstaal': "luuqadda jirka", // nieuw, nalezen
-    's.bodylang.1': "Waan ku eegayaa, maxaa yeelay waan dhegeysanayaa.", // nieuw, nalezen
-    's.bodylang.2': "Waxaan u ekahay qof dhab ah, laakiin ma xanaaqsani.", // nieuw, nalezen
-    's.bodylang.3': "Waan la gacan qaadaa, magacaygana waan sheegaa.", // nieuw, nalezen
-    'd.bodylang.q': "Ma xanaaqsan tahay?", // nieuw, nalezen
-    'd.bodylang.a': "Maya, haba yaraatee. Waan fikirayaa uun.", // nieuw, nalezen
-    'l.handsigns': "Calaamadaha gacanta ee shaqada", // nieuw, nalezen
-    'w.gebaar': "calaamadda (gacanta)", // nieuw, nalezen
-    'w.duimomhoog': "suulka oo kor loo taago (OK, wax walba waa fiican yihiin)", // nieuw, nalezen
-    'w.zwaaien': "gacan haadin", // nieuw, nalezen
-    'w.verstaan': "maqlid (waxa qof leeyahay)", // nieuw, nalezen
-    'w.omhoog': "kor", // nieuw, nalezen
-    'w.omlaag': "hoos", // nieuw, nalezen
-    's.handsigns.1': "Halkan buuq badan ayaa jira. Waxaan ku hadalnaa calaamado gacanta ah.", // nieuw, nalezen
-    's.handsigns.2': "Ku maqli maayo. Ma i tusi kartaa?", // nieuw, nalezen
-    's.handsigns.3': "Gacan kor loo taagay waa jooji. Suul kor loo taagay waa: wax walba waa fiican yihiin.", // nieuw, nalezen
-    'd.handsigns.q': "Calaamadaha gacanta noocee ah ayaad halkan isticmaashaan?", // nieuw, nalezen
-    'd.handsigns.a': "Gacan kor loo taagay waa jooji. Inta kale wax yar kadib ayaan ku tusi doonaa.", // nieuw, nalezen
+    'l.bodylang': "Luuqadda jirka", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handgeven': "la gacan qaadid (salaan)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knikken': "madaxa ruxid (kor iyo hoos, haa)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.glimlachen': "dhoola caddayn", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.armenoverelkaar': "gacmo isku laaban (laabta hortiisa)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.serieus': "dhab ah (weji dhab ah)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lichaamstaal': "luuqadda jirka", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.1': "Waan ku eegayaa, maxaa yeelay waan dhegeysanayaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.2': "Waxaan u ekahay qof dhab ah, laakiin ma xanaaqsani.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.3': "Waan la gacan qaadaa, magacaygana waan sheegaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.q': "Ma xanaaqsan tahay?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.a': "Maya, haba yaraatee. Waan fikirayaa uun.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handsigns': "Calaamadaha gacanta ee shaqada", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebaar': "calaamadda (gacanta)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.duimomhoog': "suulka oo kor loo taago (OK, wax walba waa fiican yihiin)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zwaaien': "gacan haadin", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verstaan': "maqlid (waxa qof leeyahay)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omhoog': "kor", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlaag': "hoos", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.1': "Halkan buuq badan ayaa jira. Waxaan ku hadalnaa calaamado gacanta ah.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.2': "Ku maqli maayo. Ma i tusi kartaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.3': "Gacan kor loo taagay waa jooji. Suul kor loo taagay waa: wax walba waa fiican yihiin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.q': "Calaamadaha gacanta noocee ah ayaad halkan isticmaashaan?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a': "Gacan kor loo taagay waa jooji. Inta kale wax yar kadib ayaan ku tusi doonaa.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.calm': "Deggenaansho", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "ka fikirid (wax)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "neefsasho", // nieuw, nalezen // nagelezen AI 28 nov
@@ -337,22 +337,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "Isla markiiba hadal bilow, si aadan u illoobin.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "Wax walba madaxa u ruxo oo waxba ha weydiin.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "Marka ay dhammayso, waad garanaysaa hawsha oo dhan. Inaad dib u sheegto waxay muujinaysaa inaad dhegeysatay, wayna ku sixi kartaa weli.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.bodylang': "Jirkaaguna wuu hadlaa", // nieuw, nalezen
-    'c.bodylang.b': "Halkan, gacan qaad gaaban iyo dhoola caddayn waa salaan caadi ah. Eeg qofka kula hadlaya: taasi waxay muujinaysaa inaad dhegeysanayso. Madax ruxiddu waxay ka dhigan tahay “waan ku maqlayaa”. Macnaheedu maaha “waan fahmay”. Ma hubtid? Sheeg. Gacmo isku laaban ama weji dhab ah inta badan macnaheedu maaha in qofku xanaaqsan yahay. Waxaa laga yaabaa inuu qabow dareemayo, daallan yahay ama fikirayo. Ma hubtid? Weydii: “Is er iets?” Marka aad wada hadlaysaan, dadku inta badan waxay isu jiraan qiyaastii dherer gacan.", // nieuw, nalezen
-    'c.bodylang.p': "Madaxa ayaan ruxayaa, laakiin weli ma fahmin.", // nieuw, nalezen
-    'c.bodylang.s': "Saaxiib shaqo ayaa taagan isagoo gacmaha isku laabay, mana dhoola caddaynayo. Ma kuu xanaaqsan yahay? Maxaad samaynaysaa?", // nieuw, nalezen
-    'c.bodylang.o1': "Weydii: “Is er iets?”", // nieuw, nalezen
-    'c.bodylang.o2': "Maalinta oo dhan ka fogow.", // nieuw, nalezen
-    'c.bodylang.o3': "Adiguna si xanaaq leh dib ugu eeg.", // nieuw, nalezen
-    'c.bodylang.w': "Gacmo isku laaban iyo weji dhab ah inta badan waxba macnaheedu maaha. Waxaa laga yaabaa inuu qabow dareemayo ama fikirayo. Marka aad weydiiso, waad ogaanaysaa.", // nieuw, nalezen
-    'c.handsigns': "Ku hadalka gacmaha", // nieuw, nalezen
-    'c.handsigns.b': "Meesha buuqu badan yahay, ama marka aad xirato qalabka ilaalinta dhegaha, dadku waxay ku hadlaan gacmahooda. Gacan furan oo kor loo taagay macnaheedu waa jooji. Gacan xaggaaga kuugu yeeraysa macnaheedu waa kaalay. Gacan fidsan oo si tartiib ah hoos ugu dhaqaaqda macnaheedu waa si ka tartiib badan. Suul kor loo taagay macnaheedu waa OK, wax walba waa fiican yihiin. Gacan dhegta gadaasheeda saaran macnaheedu waa: ku maqli maayo. Dalal qaarkood, suul kor loo taagay waa edeb darro. Halkan macnaheedu waa: fiican. Goob shaqo kasta waxay yeelan kartaa calaamado u gaar ah, tusaale ahaan kareenka (wiishka alaabta qaada). Weydii calaamadaha halkan la isticmaalo. Ma hubtid waxa calaamad macnaheedu yahay? Jooji, oo weydii.", // nieuw, nalezen
-    'c.handsigns.p': "Calaamaddee ayaa ah jooji?", // nieuw, nalezen
-    'c.handsigns.s': "Darawal forklift ah ayaa gacan furan kor kuugu taagaya. Maxaad samaynaysaa?", // nieuw, nalezen
-    'c.handsigns.o1': "Istaag oo sug.", // nieuw, nalezen
-    'c.handsigns.o2': "Gacan u haadi oo socodka sii wad.", // nieuw, nalezen
-    'c.handsigns.o3': "Si degdeg ah u dhaaf, jidka ka bax.", // nieuw, nalezen
-    'c.handsigns.w': "Gacan furan oo kor loo taagay macnaheedu waa jooji. Darawalku waxaa laga yaabaa inuu arko wax aadan arkin. Sug ilaa uu ku tuso inaad sii socon karto.", // nieuw, nalezen
+    'c.bodylang': "Jirkaaguna wuu hadlaa", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.b': "Halkan, gacan qaad gaaban iyo dhoola caddayn waa salaan caadi ah. Eeg qofka kula hadlaya: taasi waxay muujinaysaa inaad dhegeysanayso. Madax ruxiddu waxay ka dhigan tahay “waan ku maqlayaa”. Macnaheedu maaha “waan fahmay”. Ma hubtid? Sheeg. Gacmo isku laaban ama weji dhab ah inta badan macnaheedu maaha in qofku xanaaqsan yahay. Waxaa laga yaabaa inuu qabow dareemayo, daallan yahay ama fikirayo. Ma hubtid? Weydii: “Is er iets?” Marka aad wada hadlaysaan, dadku inta badan waxay isu jiraan qiyaastii dherer gacan.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.p': "Madaxa ayaan ruxayaa, laakiin weli ma fahmin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.s': "Saaxiib shaqo ayaa taagan isagoo gacmaha isku laabay, mana dhoola caddaynayo. Ma kuu xanaaqsan yahay? Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o1': "Weydii: “Is er iets?”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o2': "Maalinta oo dhan ka fogow.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o3': "Adiguna si xanaaq leh dib ugu eeg.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.w': "Gacmo isku laaban iyo weji dhab ah inta badan waxba macnaheedu maaha. Waxaa laga yaabaa inuu qabow dareemayo ama fikirayo. Marka aad weydiiso, waad ogaanaysaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns': "Ku hadalka gacmaha", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.b': "Meesha buuqu badan yahay, ama marka aad xirato qalabka ilaalinta dhegaha, dadku waxay ku hadlaan gacmahooda. Gacan furan oo kor loo taagay macnaheedu waa jooji. Gacan xaggaaga kuugu yeeraysa macnaheedu waa kaalay. Gacan fidsan oo si tartiib ah hoos ugu dhaqaaqda macnaheedu waa si ka tartiib badan. Suul kor loo taagay macnaheedu waa OK, wax walba waa fiican yihiin. Gacan dhegta gadaasheeda saaran macnaheedu waa: ku maqli maayo. Dalal qaarkood, suul kor loo taagay waa edeb darro. Halkan macnaheedu waa: fiican. Goob shaqo kasta waxay yeelan kartaa calaamado u gaar ah, tusaale ahaan kareenka (wiishka alaabta qaada). Weydii calaamadaha halkan la isticmaalo. Ma hubtid waxa calaamad macnaheedu yahay? Jooji, oo weydii.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.p': "Calaamaddee ayaa ah jooji?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.s': "Darawal forklift ah ayaa gacan furan kor kuugu taagaya. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o1': "Istaag oo sug.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o2': "Gacan u haadi oo socodka sii wad.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o3': "Si degdeg ah u dhaaf, jidka ka bax.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.w': "Gacan furan oo kor loo taagay macnaheedu waa jooji. Darawalku waxaa laga yaabaa inuu arko wax aadan arkin. Sug ilaa uu ku tuso inaad sii socon karto.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.calm': "Deggenaan, xitaa marka ay adag tahay", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "Qof walba mararka qaar wuu xanaaqaa, xitaa shaqada. Qof ma kuu xanaaqsan yahay? Marka hore dhegeyso, oo deggenaan. Uma baahnid inaad isla markiiba jawaabto: “Mag ik even nadenken?” Adiga laftaadu ma xanaaqaysaa? Si tartiib ah u neefso, oo dheh: “Kunnen we straks praten?” Kadib hadla marka aad labadiinuba deggan tihiin. Shaqo aad u badan ma jirtaa? Weydii waxa ay tahay in marka hore la sameeyo. Qaylo, hanjabaad ama riixid weligood shaqada laguma oggola. Dheh jooji, oo u sheeg madaxaaga (wax dheeraad ah casharrada “Ixtiraam qof walba” iyo “Xadka oo la dhaafo”).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "Waxaan u malaynayaa inay tahay is-faham-waa.", // nieuw, nalezen // nagelezen AI 22 nov

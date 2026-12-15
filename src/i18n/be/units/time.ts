@@ -34,7 +34,7 @@ export const fa: Gloss = {
     "be.c.sick.o1": "قبل از ساعت 7:00 به سرپرستت زنگ بزن.", // = c.sick.o1
     "be.c.sick.o2": "از یک همکار بخواه بعداً به رئیس بگوید.", // = c.sick.o2
     "be.c.sick.o3": "خانه بمان و فردا زنگ بزن.", // = c.sick.o3
-    "be.c.sick.w": "اینکه خودت و به موقع بیماری‌ات را خبر بدهی، در بیشتر محل‌های کار قانون است. کارفرما اجازه دارد بپرسد چقدر طول می‌کشد، ولی اجازه ندارد بپرسد چه بیماری‌ای است. بپرس که آیا گواهی پزشک لازم داری.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.sick.w": "اینکه خودت و به موقع بیماری‌ات را خبر بدهی، در بیشتر محل‌های کار قانون است. کارفرما اجازه دارد بپرسد چقدر طول می‌کشد، ولی اجازه ندارد بپرسد چه بیماری‌ای است. بپرس که آیا گواهی پزشک لازم داری.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
@@ -45,7 +45,7 @@ export const prs: Gloss = {
     "be.c.sick.o1": "پیش از ساعت 7:00 به سرپرست خود زنگ بزنید.", // = c.sick.o1
     "be.c.sick.o2": "از یک همکار بخواهید که بعداً به آمر بگوید.", // = c.sick.o2
     "be.c.sick.o3": "در خانه بمانید و فردا زنگ بزنید.", // = c.sick.o3
-    "be.c.sick.w": "اینکه خود تان و به وقتش مریضی را خبر بدهید، در بیشتر جاهای کار قاعده است. کارفرما اجازه دارد بپرسد که چقدر وقت می‌گیرد، ولی اجازه ندارد بپرسد که چه مریضی است. بپرسید که آیا تصدیق داکتر لازم دارید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.sick.w": "اینکه خود تان و به وقتش مریضی را خبر بدهید، در بیشتر جاهای کار قاعده است. کارفرما اجازه دارد بپرسد که چقدر وقت می‌گیرد، ولی اجازه ندارد بپرسد که چه مریضی است. بپرسید که آیا تصدیق داکتر لازم دارید.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {
@@ -149,12 +149,12 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.c.sick": "Sida aad u sheegto inaad xanuunsan tahay", // nieuw, nalezen
-    "be.c.sick.b": "Adiga qudhaadu wac madaxaaga, ka hor inta aanu wareeggaaga shaqadu bilaabmin, haddii aanay shirkaddaadu lahayn xeer kale. Ma waxaad ka shaqeysaa xafiis shaqo-qoris (interimkantoor)? Sidoo kale u sheeg xafiiska shaqo-qorista. Uma baahnid inaad sheegto cudurka aad qabto. Inta badan waxaad u baahan tahay warqad dhakhtar (ziektebriefje), mararka qaarkood laga bilaabo maalinta koowaad: xeerarka shaqada (arbeidsreglement) ayaa sheega goorta. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-    "be.c.sick.p": "Waan xanuunsanahay. Maanta shaqada iman maayo.", // nieuw, nalezen
-    "be.c.sick.s": "Waxaad soo toosaysaa adigoo qandho qaba. Wareeggaaga shaqadu wuxuu bilaabmayaa 7:00. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.sick.o1": "Wac madaxaaga ka hor 7:00.", // nieuw, nalezen
-    "be.c.sick.o2": "Weydii saaxiibka shaqada inuu goor dambe u sheego maamulaha.", // nieuw, nalezen
-    "be.c.sick.o3": "Guriga joog oo berri wac.", // nieuw, nalezen
-    "be.c.sick.w": "Inaad adigu qudhaadu iyo waqtigii loogu talagalay sheegto inaad xanuunsan tahay waa xeerka goobaha shaqada intooda badan. Loo-shaqeeyahaagu wuu ku weydiin karaa inta ay qaadanayso, laakiin ma weydiin karo cudurka uu yahay. Weydii haddii aad u baahan tahay warqad dhakhtar.", // nieuw, nalezen
+    "be.c.sick": "Sida aad u sheegto inaad xanuunsan tahay", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.sick.b": "Adiga qudhaadu wac madaxaaga, ka hor inta aanu wareeggaaga shaqadu bilaabmin, haddii aanay shirkaddaadu lahayn xeer kale. Ma waxaad ka shaqeysaa xafiis shaqo-qoris (interimkantoor)? Sidoo kale u sheeg xafiiska shaqo-qorista. Uma baahnid inaad sheegto cudurka aad qabto. Inta badan waxaad u baahan tahay warqad dhakhtar (ziektebriefje), mararka qaarkood laga bilaabo maalinta koowaad: xeerarka shaqada (arbeidsreglement) ayaa sheega goorta. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.sick.p": "Waan xanuunsanahay. Maanta shaqada iman maayo.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.sick.s": "Waxaad soo toosaysaa adigoo qandho qaba. Wareeggaaga shaqadu wuxuu bilaabmayaa 7:00. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.sick.o1": "Wac madaxaaga ka hor 7:00.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.sick.o2": "Weydii saaxiibka shaqada inuu goor dambe u sheego maamulaha.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.sick.o3": "Guriga joog oo berri wac.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.sick.w": "Inaad adigu qudhaadu sheegto inaad xanuunsan tahay, oo aad waqtigeeda sheegto, waa xeerka goobaha shaqada intooda badan. Loo-shaqeeyahaagu wuu ku weydiin karaa inta ay qaadanayso, laakiin ma weydiin karo cudurka uu yahay. Weydii haddii aad u baahan tahay warqad dhakhtar.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };

@@ -54,150 +54,150 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-  'be.w.uitzendbureau': "ቤት ጽሕፈት ግዝያዊ ስራሕ (interimkantoor)", // nieuw, nalezen
-  'be.s.findwork.2': "እቲ ውዕል ንውሱን ግዜ ድዩ ወይስ ንዘይውሱን ግዜ?", // nieuw, nalezen
+  'be.w.uitzendbureau': "ቤት ጽሕፈት ግዝያዊ ስራሕ (interimkantoor)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.findwork.2': "እቲ ውዕል ንውሱን ግዜ ድዩ ወይስ ንዘይውሱን ግዜ?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.oproepkracht': 'ብፍርቂ ግዜ', // nieuw, nalezen // nagelezen AI ronde 3
   'be.w.proeftijd': 'ካሕሳ ምሕባር (ደሞዝ ናይ ግዜ ምሕባር)', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.cao': "ሓባራዊ ኮሚተ (ሕግታት ናይ ዘርፍኹም ትሰርዕ)", // nieuw, nalezen
-  'be.s.contract.2': "ውዕለይ ይውዳእ ኣሎ። C4 መዓስ ይወሃበኒ?", // nieuw, nalezen
-  'be.s.contract.3': "ኣብ ትሕቲ ኣየናይ ሓባራዊ ኮሚተ እየ ዘለኹ?", // nieuw, nalezen
-  'be.w.uitzendkracht': "ግዝያዊ ሰራሕተኛ (interimkracht)", // nieuw, nalezen
-  'be.w.intercedent': "ኣማኻሪ (ኣብ ቤት ጽሕፈት ግዝያዊ ስራሕ ዝከታተለኩም ሰብ)", // nieuw, nalezen
-  'be.s.agency.1': "ብቤት ጽሕፈት ግዝያዊ ስራሕ እየ ዝሰርሕ።", // nieuw, nalezen
-  'be.s.agency.2': "ጽባሕ ደጊመ ናይ ሓደ መዓልቲ ውዕል ክወሃበኒ ድዩ?", // nieuw, nalezen
+  'be.w.cao': "ሓባራዊ ኮሚተ (ሕግታት ናይ ዘርፍኹም ትሰርዕ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.2': "ውዕለይ ይውዳእ ኣሎ። C4 መዓስ ይወሃበኒ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.3': "ኣብ ትሕቲ ኣየናይ ሓባራዊ ኮሚተ እየ ዘለኹ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uitzendkracht': "ግዝያዊ ሰራሕተኛ (interimkracht)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.intercedent': "ኣማኻሪ (ኣብ ቤት ጽሕፈት ግዝያዊ ስራሕ ዝከታተለኩም ሰብ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.1': "ብቤት ጽሕፈት ግዝያዊ ስራሕ እየ ዝሰርሕ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.2': "ጽባሕ ደጊመ ናይ ሓደ መዓልቲ ውዕል ክወሃበኒ ድዩ?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.zzper': 'ናይ ርእሱ ሰራሕተኛ (ንርእሱ ዝሰርሕ)', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.s.permit.2': "ሰራሕተኛ ድየ ወይስ ናይ ርእሰይ ሰራሕተኛ?", // nieuw, nalezen
+  'be.s.permit.2': "ሰራሕተኛ ድየ ወይስ ናይ ርእሰይ ሰራሕተኛ?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.s.permit.3': 'ብፍርቂ ግዜ እየ ዝሰርሕ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.findwork': "ውዕልኩም ብጽሑፍ ውሰዱ", // nieuw, nalezen
-  'be.c.findwork.b': 'ኩሉ ግዜ ጽሑፍ ውዕልን ንዓኹም ቅዳሕን ሕተቱ። ውዕል ንውሱን ግዜ (bepaalde tijd) ወይ ውዕል ፍርቂ ግዜ ክትጅምሩ ከለኹም ብጽሑፍ ክኸውን ኣለዎ። ቅድሚ ምፍራምኩም ኣንብብዎ፡ ወይ ንእትኣምንዎ ሰብ ሓገዝ ሕተቱ። ቅድሚ ቀዳማይ መዓልትኹም፡ ኣስራሒኹም ኣብ ማሕበራዊ ውሕስነት የመዝግበኩም፡ እዚ Dimona ይበሃል። ቤት ጽሕፈት ግዝያዊ ስራሕ (interimkantoor) ስራሕ ንምርካብ ገንዘብ ክሓተኩም ኣይፍቀዶን። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.findwork.p': "ቅድም ነቲ ውዕል ከንብቦ ይኽእል ዶ?", // nieuw, nalezen
+  'be.c.findwork': "ውዕልኩም ብጽሑፍ ውሰዱ", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.b': 'ኩሉ ግዜ ጽሑፍ ውዕልን ንዓኹም ቅዳሕን ሕተቱ። ውዕል ንውሱን ግዜ (bepaalde tijd) ወይ ውዕል ፍርቂ ግዜ ክትጅምሩ ከለኹም ብጽሑፍ ክኸውን ኣለዎ። ቅድሚ ምፍራምኩም ኣንብብዎ፡ ወይ ንእትኣምንዎ ሰብ ሓገዝ ሕተቱ። ቅድሚ ቀዳማይ መዓልትኹም፡ ኣስራሒኹም ኣብ ማሕበራዊ ውሕስነት የመዝግበኩም፡ እዚ Dimona ይበሃል። ቤት ጽሕፈት ግዝያዊ ስራሕ (interimkantoor) ስራሕ ንምርካብ ገንዘብ ክሓተኩም ኣይፍቀዶን። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.p': "ቅድም ነቲ ውዕል ከንብቦ እኽእል ዶ?", // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.findwork.s': { m: 'ሓድሽ ኣስራሒ «ሕጂ ኣብዚ ፈርም። ደሓር ከተንብቦ ትኽእል ኢኻ።» ይብለካ። እንታይ ትገብር?', f: 'ሓድሽ ኣስራሒ «ሕጂ ኣብዚ ፈርሚ። ደሓር ከተንብብዮ ትኽእሊ ኢኺ።» ይብለኪ። እንታይ ትገብሪ?', x: 'ሓድሽ ኣስራሒ «ሕጂ ኣብዚ ፈርሙ። ደሓር ከተንብብዎ ትኽእሉ ኢኹም።» ይብለኩም። እንታይ ትገብሩ?' }, // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.findwork.o1': { m: 'ከተንብቦ ግዜ ሕተት፡ ወይ ቅዳሕ ሕተት።', f: 'ከተንብብዮ ግዜ ሕተቲ፡ ወይ ቅዳሕ ሕተቲ።', x: 'ከተንብብዎ ግዜ ሕተቱ፡ ወይ ቅዳሕ ሕተቱ።' }, // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.findwork.o2': { m: 'ነቲ ስራሕ ከይተጥፍኦ፡ ቀልጢፍካ ፈርም።', f: 'ነቲ ስራሕ ከይተጥፍእዮ፡ ቀልጢፍኪ ፈርሚ።', x: 'ነቲ ስራሕ ከይተጥፍእዎ፡ ቀልጢፍኩም ፈርሙ።' }, // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.findwork.o3': { m: 'ፈርም፡ ድሕሪኡ ድማ ቅዳሕ ሕተት።', f: 'ፈርሚ፡ ድሕሪኡ ድማ ቅዳሕ ሕተቲ።', x: 'ፈርሙ፡ ድሕሪኡ ድማ ቅዳሕ ሕተቱ።' }, // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.findwork.w': { m: 'ውዕልካ ክንደይ ከም እትረኽብን እንታይ መሰላት ከም ዘለዉኻን ይነግር። ጽቡቕ ኣስራሒ ከተንብቦ ግዜ ይህበካ። ብዛዕባ ዘይተረደኣካ ኩሉ ክትሓትት ትኽእል ኢኻ።', f: 'ውዕልኪ ክንደይ ከም እትረኽቢን እንታይ መሰላት ከም ዘለዉኺን ይነግር። ጽቡቕ ኣስራሒ ከተንብብዮ ግዜ ይህበኪ። ብዛዕባ ዘይተረደኣኪ ኩሉ ክትሓትቲ ትኽእሊ ኢኺ።', x: 'ውዕልኩም ክንደይ ከም እትረኽቡን እንታይ መሰላት ከም ዘለዉኹምን ይነግር። ጽቡቕ ኣስራሒ ከተንብብዎ ግዜ ይህበኩም። ብዛዕባ ዘይተረደኣኩም ኩሉ ክትሓቱ ትኽእሉ ኢኹም።' }, // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.contract': "ግዜ ፈተነ የለን፡ ግዜ ምሕባር ግን ኣሎ", // nieuw, nalezen
-  'be.c.contract.b': 'እቲ ናይ ቀደም ግዜ ፈተነ (proeftijd) ሕጂ የለን። ካብ መጀመርታ ግዜ ምሕባር (opzegtermijn) ኣለኩም። ኣብ ቀዳሞት ኣዋርሕ ሓጺር እዩ። ኣስራሒኹም ስራሕ ከቋርጽ ይደሊ ድዩ? ሽዑ ብጽሑፍ የፍልጠኩም፡ ወይ ደሞዝ ናይቲ ግዜ ይኸፍለኩም (opzegvergoeding)። ብፍርቂ ግዜ ብዝቕያየር ሰዓታት ትሰርሑ ዶ? ሰሌዳ ስራሕኩም (uurrooster) ኣቐዲምኩም ትረኽብዎ፡ ብዙሕ ግዜ 7 መዓልታት ስራሕ ቀዲሙ። ዘርፍኹም ከሕጽሮ ይኽእል፡ ካብ 3 ግን ኣይውሕድን። ሕግታት ዘርፍኹም ካብ ሓባራዊ ኮሚተኡ (paritair comité) ይመጽእ። ስራሕኩም ይውዳእ ድዩ? C4 ሕተቱ፡ ንሓገዝ ስራሕ ኣልቦ የድልየኩም። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.contract.p': "ግዜ ምሕባረይ ክንደይ እዩ? C4ከ ይወሃበኒ ድዩ?", // nieuw, nalezen
-  'be.c.contract.s': 'ድሕሪ ሰለስተ ሰሙን ሓለቓኹም ይብል፦ «ኣይሰርሐን። ጽባሕ ኣቋርጹ። ገና ኣብ ግዜ ፈተነ ኢኹም»። እቲ ሓቂ ኣየናይ እዩ?', // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.contract.o1': "ግዜ ፈተነ የለን፡ ምሕባር ወይ ደሞዝ ትረኽቡ።", // nieuw, nalezen
-  'be.c.contract.o2': "ኣብ ቀዳሞት ሰሙናት ሓለቓ ብቕጽበት ከቋርጸኩም ይኽእል።", // nieuw, nalezen
-  'be.c.contract.o3': "ሰለስተ ሰሙን ጥራይ ስለ ዝሰራሕኩም ዋላ ሓንቲ ኣይትረኽቡን።", // nieuw, nalezen
-  'be.c.contract.w': "እቲ ናይ ቀደም ግዜ ፈተነ ሕጂ የለን። ኣብ ቀዳሞት ኣዋርሕ እውን ግዜ ምሕባር፡ ወይ ደሞዝ ናይቲ ግዜ ትረኽቡ። C4 እውን ሕተቱ። ርግጸኛታት ኣይኮንኩምን? ንማሕበር ሰራሕተኛታት ሕተቱ።", // nieuw, nalezen
-  'be.c.agency': "ቤት ጽሕፈት ግዝያዊ ስራሕ ኣስራሒኹም እዩ", // nieuw, nalezen
+  'be.c.contract': "ግዜ ፈተነ የለን፡ ግዜ ምሕባር ግን ኣሎ", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.b': 'እቲ ናይ ቀደም ግዜ ፈተነ (proeftijd) ሕጂ የለን። ካብ መጀመርታ ግዜ ምሕባር (opzegtermijn) ኣለኩም። ኣብ ቀዳሞት ኣዋርሕ ሓጺር እዩ። ኣስራሒኹም ስራሕ ከቋርጽ ይደሊ ድዩ? ሽዑ ብጽሑፍ የፍልጠኩም፡ ወይ ደሞዝ ናይቲ ግዜ ይኸፍለኩም (opzegvergoeding)። ብፍርቂ ግዜ ብዝቕያየር ሰዓታት ትሰርሑ ዶ? ሰሌዳ ስራሕኩም (uurrooster) ኣቐዲምኩም ትረኽብዎ፡ ብዙሕ ግዜ 7 መዓልታት ስራሕ ቀዲሙ። ዘርፍኹም ከሕጽሮ ይኽእል፡ ካብ 3 ግን ኣይውሕድን። ሕግታት ዘርፍኹም ካብ ሓባራዊ ኮሚተኡ (paritair comité) ይመጽእ። ስራሕኩም ይውዳእ ድዩ? C4 ሕተቱ፡ ንሓገዝ ስራሕ ኣልቦ የድልየኩም። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.p': "ግዜ ምሕባረይ ክንደይ እዩ? C4ከ ይወሃበኒ ድዩ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.s': 'ድሕሪ ሰለስተ ሰሙን ሓለቓኹም ይብል፦ «ኣይሰርሐን። ጽባሕ ኣቋርጹ። ገና ኣብ ግዜ ፈተነ ኢኹም»። እቲ ሓቂ ኣየናይ እዩ?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o1': "ግዜ ፈተነ የለን፡ ምሕባር ወይ ደሞዝ ትረኽቡ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o2': "ኣብ ቀዳሞት ሰሙናት ሓለቓ ብቕጽበት ከቋርጸኩም ይኽእል።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o3': "ሰለስተ ሰሙን ጥራይ ስለ ዝሰራሕኩም ዋላ ሓንቲ ኣይትረኽቡን።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.w': "እቲ ናይ ቀደም ግዜ ፈተነ ሕጂ የለን። ኣብ ቀዳሞት ኣዋርሕ እውን ግዜ ምሕባር፡ ወይ ደሞዝ ናይቲ ግዜ ትረኽቡ። C4 እውን ሕተቱ። ርግጸኛታት ኣይኮንኩምን? ንማሕበር ሰራሕተኛታት ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency': "ቤት ጽሕፈት ግዝያዊ ስራሕ ኣስራሒኹም እዩ", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.agency.b': 'ብቤት ጽሕፈት ግዝያዊ ስራሕ (interimkantoor) እንተ ሰሪሕኩም፡ እቲ ቤት ጽሕፈት እዩ ኣስራሒኹም፡ እቲ እትሰርሑሉ ትካል ኣይኮነን። ውዕልኩምን ደሞዝኩምን ካብቲ ቤት ጽሕፈት ይመጽእ። ውዕልኩም ብጽሑፍ ክኸውን ኣለዎ፡ እንተ ደንጎየ ድሕሪ ምጅማርኩም 2 መዓልታት ስራሕ። ከምቶም ተመሳሳሊ ስራሕ ዝሰርሑ ሰራሕተኛታት ናይቲ ትካል፡ እንተ ወሓደ ተመሳሳሊ ደሞዝ ናይ ምርካብ መሰል ኣለኩም። ምምዝጋብ ብናጻ እዩ፡ ቤት ጽሕፈት ግዝያዊ ስራሕ ፈጺሙ ገንዘብ ክሓተኩም ኣይፍቀዶን። ብዙሓት ናይ ሓደ መዓልቲ ውዕላት (dagcontracten) ተኸታቲሎም ብጽቡቕ ምኽንያት ጥራይ ይፍቀዱ። ዝሰራሕኩምዎ ሰዓታት ባዕልኹም ጽሓፉ፡ ኣብ ወረቐት ደሞዝ (loonbrief) ድማ ኣረጋግጽዎ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.agency.p': "ኣብ ወረቐት ደሞዘይ ዘሎ ሰዓታት ውሑድ እዩ።", // nieuw, nalezen
-  'be.c.agency.s': "ወረቐት ደሞዝኩም (loonbrief) 32 ሰዓት የርኢ፡ ንስኹም ግን 38 ሰሪሕኩም። እንታይ ትገብሩ?", // nieuw, nalezen
-  'be.c.agency.o1': "ዝርዝር ሰዓታትኩም ንቤት ጽሕፈት ኣርእዩ፡ ክእረም ሕተቱ።", // nieuw, nalezen
-  'be.c.agency.o2': "6 ሰዓት ጥራይ ስለ ዝኾነ፡ ገለ ኣይትበሉ።", // nieuw, nalezen
+  'be.c.agency.p': "ኣብ ወረቐት ደሞዘይ ዘሎ ሰዓታት ውሑድ እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.s': "ወረቐት ደሞዝኩም (loonbrief) 32 ሰዓት የርኢ፡ ንስኹም ግን 38 ሰሪሕኩም። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o1': "ዝርዝር ሰዓታትኩም ንቤት ጽሕፈት ኣርእዩ፡ ክእረም ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o2': "6 ሰዓት ጥራይ ስለ ዝኾነ፡ ገለ ኣይትበሉ።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.agency.o3': 'ነቲ ኣብቲ እትሰርሑሉ ትካል ዘሎ ሓላፊ ነተን 6 ሰዓታት ክኸፍለኩም ሕተትዎ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.agency.w': "ቤት ጽሕፈት ግዝያዊ ስራሕ እዩ ዝኸፍለኩም፡ ስለዚ እቲ ቤት ጽሕፈት እዩ ነቲ ጌጋ ከእርሞ ዘለዎ። ናይ ባዕልኹም ዝርዝር ዕለታትን ሰዓታትን ይሕግዝ። ብዛዕባኡ ምሕታት መሰልኩም እዩ።", // nieuw, nalezen
-  'be.c.permit': "ስራሕን ምውህሃድን", // nieuw, nalezen
+  'be.c.agency.w': "ቤት ጽሕፈት ግዝያዊ ስራሕ እዩ ዝኸፍለኩም፡ ስለዚ እቲ ቤት ጽሕፈት እዩ ነቲ ጌጋ ከእርሞ ዘለዎ። ናይ ባዕልኹም ዝርዝር ዕለታትን ሰዓታትን ይሕግዝ። ብዛዕባኡ ምሕታት መሰልኩም እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit': "ስራሕን ምውህሃድን", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.permit.b': 'ስርዓት ምውህሃድ (inburgering) ክትከታተሉ ኣለኩም ዶ? ኣብ ፍላንደርስ Agentschap Integratie en Inburgering ይመርሓኩም። ንኣስራሒኹም ንገርዎ፡ ትምህርቲ ሆላንድኛ ምስ ሰሌዳ ስራሕኩም (uurrooster) ክሰማማዕ ከም ዝኽእል ኣቐዲምኩም ሕተቱ። ኣብዚ ክትሰርሑ ከም እተፍቀደልኩም ርግጸኛታት ኣይኮንኩምን? ቅድሚ ምጅማርኩም ኣረጋግጹ፡ ንኣብነት ኣብ ማሕበር ሰራሕተኛታት። ኣስራሒኹም ቅድሚ ቀዳማይ መዓልትኹም ኣብ ማሕበራዊ ውሕስነት ከመዝግበኩም ኣለዎ (Dimona)። ነዚ ስራሕ ከም ናይ ርእሱ ሰራሕተኛ (zelfstandige) ክትሰርሑ ይሓተኩም ዶ? ናይ ርእሱ ሰራሕተኛ ምስ ሓመመ ደሞዝ ኣይረክብን፡ ሓገዝ ስራሕ ኣልቦ እውን ኣይረክብን። መጀመርታ ምኽሪ ሕተቱ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.p': 'ሰሉስ ትምህርቲ ሆላንድኛ ኣለኒ። ኣብ ሰሌዳ ስራሐይ ነዚ ክትግንዘቡ ትኽእሉ ዶ?', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.s': 'ሓድሽ ስራሕ ትጅምሩ። ትምህርቲ ሆላንድኛ ኩሉ ሰሉስ ንግሆ እዩ፡ ሰሌዳ ስራሕኩም ግን ሰሉስ ስራሕ የርኢ። እንታይ ትገብሩ?', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.o1': "ንሓላፊኹም ንገሩ፡ ሰሌዳ ክቕየር ሕተቱ።", // nieuw, nalezen
+  'be.c.permit.o1': "ንሓላፊኹም ንገሩ፡ ሰሌዳ ክቕየር ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.permit.o2': 'ስራሕ ይቕድም ስለ ዝኾነ ትምህርቲ ሆላንድኛ ግደፉ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.o3': "ገለ ከይበልኩም ኩሉ ሰሉስ ኣብ ገዛ ጽናሑ።", // nieuw, nalezen
-  'be.c.permit.w': "ምውህሃድ እውን ግዴታ እዩ። ብዙሓት ኣስራሕቲ ኣቐዲሞም ምስ ዝፈልጡ ይሕግዙ። መራሒኹም ኣብቲ Agentschap እውን ትምህርትኹም ምስ ስራሕኩም ንምስምማዕ ክሕግዘኩም ይኽእል።", // nieuw, nalezen
+  'be.c.permit.o3': "ገለ ከይበልኩም ኩሉ ሰሉስ ኣብ ገዛ ጽናሑ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.w': "ምውህሃድ እውን ግዴታ እዩ። ብዙሓት ኣስራሕቲ ኣቐዲሞም ምስ ዝፈልጡ ይሕግዙ። መራሒኹም ኣብቲ Agentschap እውን ትምህርትኹም ምስ ስራሕኩም ንምስምማዕ ክሕግዘኩም ይኽእል።", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fa: Gloss = {
-  'be.w.uitzendbureau': "دفتر کاریابی موقت (interimkantoor)", // nieuw, nalezen
-  'be.s.findwork.2': "قرارداد برای مدت معین است یا نامعین؟", // nieuw, nalezen
-  'be.w.oproepkracht': "پاره‌وقت", // nieuw, nalezen
-  'be.w.proeftijd': "غرامت پیش‌آگهی (دستمزدت برای مدت پیش‌آگهی)", // nieuw, nalezen
-  'be.w.cao': "کمیتهٔ مشترک (قانون‌های بخش کاری‌ات را می‌گذارد)", // nieuw, nalezen
-  'be.s.contract.2': "قراردادم تمام می‌شود. C4 را کی می‌گیرم؟", // nieuw, nalezen
-  'be.s.contract.3': "زیر کدام کمیتهٔ مشترک هستم؟", // nieuw, nalezen
-  'be.w.uitzendkracht': "کارگر موقت (interimkracht)", // nieuw, nalezen
-  'be.w.intercedent': "مشاور (فرد رابط تو در دفتر کاریابی موقت)", // nieuw, nalezen
-  'be.s.agency.1': "از طریق یک دفتر کاریابی موقت کار می‌کنم.", // nieuw, nalezen
-  'be.s.agency.2': "فردا دوباره قرارداد یک‌روزه می‌گیرم؟", // nieuw, nalezen
-  'be.w.zzper': "خویش‌فرما (برای خودت کار می‌کنی)", // nieuw, nalezen
-  'be.s.permit.2': "من کارمندم یا خویش‌فرما؟", // nieuw, nalezen
-  'be.s.permit.3': "پاره‌وقت کار می‌کنم.", // nieuw, nalezen
-  'be.c.findwork': "قراردادت را کتبی بگیر", // nieuw, nalezen
-  'be.c.findwork.b': "همیشه قرارداد کتبی و یک نسخه برای خودت بخواه. قرارداد مدت معین (bepaalde tijd) یا قرارداد پاره‌وقت باید وقتی شروع می‌کنی روی کاغذ باشد. پیش از امضا آن را بخوان، یا از کسی که به او اعتماد داری کمک بخواه. پیش از روز اول، کارفرما تو را به تأمین اجتماعی اعلام می‌کند: این Dimona است. دفتر کاریابی موقت (interimkantoor) حق ندارد برای پیدا کردن کار از تو پول بخواهد. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen
-  'be.c.findwork.p': "می‌شود اول قرارداد را بخوانم؟", // nieuw, nalezen
-  'be.c.findwork.s': "یک کارفرمای جدید می‌گوید: «همین الان اینجا را امضا کن. بعداً می‌توانی بخوانی‌اش». چه کار می‌کنی؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.findwork.o1': "وقت می‌خواهی تا بخوانی‌اش، یا یک نسخه می‌خواهی.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.findwork.o2': "زود امضا می‌کنی، تا کار را از دست ندهی.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.findwork.o3': "امضا می‌کنی، و بعد یک نسخه می‌خواهی.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.findwork.w': "قراردادت می‌گوید چقدر درآمد داری و چه حق‌هایی داری. یک کارفرمای خوب به تو وقت می‌دهد که آن را بخوانی. می‌توانی دربارهٔ هر چیزی که نمی‌فهمی سؤال کنی.", // nieuw, nalezen
-  'be.c.contract': "دورهٔ آزمایشی نیست، ولی مدت پیش‌آگهی هست", // nieuw, nalezen
-  'be.c.contract.b': "دورهٔ آزمایشی قدیمی (proeftijd) دیگر وجود ندارد. از همان اول مدت پیش‌آگهی (opzegtermijn) داری. در ماه‌های اول کوتاه است. کارفرما می‌خواهد کار را تمام کند؟ پس کتبی به تو پیش‌آگهی می‌دهد، یا دستمزد آن مدت را می‌پردازد (opzegvergoeding). پاره‌وقت با ساعت‌های متغیر کار می‌کنی؟ برنامهٔ کاری‌ات (uurrooster) را از قبل می‌گیری: معمولاً ۷ روز کاری پیش‌تر. بخش کاری‌ات می‌تواند آن را کوتاه‌تر کند، ولی نه کمتر از ۳. قانون‌های بخش کاری‌ات را کمیتهٔ مشترک آن (paritair comité) می‌گذارد. کارت تمام می‌شود؟ C4 را بخواه: برای کمک‌هزینهٔ بیکاری لازمش داری. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.contract.p': "مدت پیش‌آگهی من چقدر است؟ و C4 را می‌گیرم؟", // nieuw, nalezen
-  'be.c.contract.s': "بعد از سه هفته رئیست می‌گوید: «جواب نمی‌دهد. از فردا نیا. هنوز در دورهٔ آزمایشی هستی». کدام درست است؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.contract.o1': "دورهٔ آزمایشی نیست: پیش‌آگهی یا دستمزدت را می‌گیری.", // nieuw, nalezen
-  'be.c.contract.o2': "در هفته‌های اول رئیس می‌تواند فوراً تو را بیرون کند.", // nieuw, nalezen
-  'be.c.contract.o3': "چیزی نمی‌گیری، چون فقط سه هفته کار کرده‌ای.", // nieuw, nalezen
-  'be.c.contract.w': "دورهٔ آزمایشی قدیمی دیگر وجود ندارد. در ماه‌های اول هم مدت پیش‌آگهی، یا دستمزد آن مدت را می‌گیری. C4 را هم بخواه. مطمئن نیستی؟ از اتحادیهٔ کارگری بپرس.", // nieuw, nalezen
-  'be.c.agency': "دفتر کاریابی موقت کارفرمای توست", // nieuw, nalezen
-  'be.c.agency.b': "اگر از طریق دفتر کاریابی موقت (interimkantoor) کار می‌کنی، کارفرمای تو آن دفتر است، نه شرکتی که در آن کار می‌کنی. قرارداد و دستمزدت از دفتر می‌آید. قراردادت باید کتبی باشد، حداکثر ۲ روز کاری بعد از شروع کار. حق داری دست‌کم همان دستمزد کارگران شرکت را بگیری که همان کار را می‌کنند. ثبت‌نام رایگان است: دفتر کاریابی موقت هرگز حق ندارد از تو پول بخواهد. قراردادهای یک‌روزهٔ زیاد پشت سر هم (dagcontracten) فقط با دلیل درست مجاز است. فهرست ساعت‌های کارت را خودت نگه دار و آن‌ها را روی فیش حقوقی (loonbrief) چک کن. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen
-  'be.c.agency.p': "در فیش حقوقی‌ام ساعت‌ها کم است.", // nieuw, nalezen
-  'be.c.agency.s': "فیش حقوقی‌ات (loonbrief) ۳۲ ساعت نشان می‌دهد، ولی تو ۳۸ ساعت کار کرده‌ای. چه کار می‌کنی؟", // nieuw, nalezen
-  'be.c.agency.o1': "فهرست ساعت‌هایت را به دفتر نشان بده و بخواه درستش کنند.", // nieuw, nalezen
-  'be.c.agency.o2': "چیزی نگو، چون فقط ۶ ساعت است.", // nieuw, nalezen
-  'be.c.agency.o3': "از رئیس شرکتی که در آن کار می‌کنی بخواه آن ۶ ساعت را پرداخت کند.", // nieuw, nalezen
-  'be.c.agency.w': "دفتر کاریابی موقت به تو دستمزد می‌دهد، پس دفتر باید اشتباه را درست کند. فهرست خودت از تاریخ‌ها و ساعت‌ها کمک می‌کند. پرسیدن دربارهٔ آن حق توست.", // nieuw, nalezen
-  'be.c.permit': "کار و دورهٔ ادغام", // nieuw, nalezen
+  'be.w.uitzendbureau': "دفتر کاریابی موقت (interimkantoor)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.findwork.2': "قرارداد برای مدت معین است یا نامعین؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepkracht': "پاره‌وقت", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.proeftijd': "غرامت پیش‌آگهی (دستمزدت برای مدت پیش‌آگهی)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.cao': "کمیتهٔ مشترک (قانون‌های بخش کاری‌ات را می‌گذارد)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.2': "قراردادم تمام می‌شود. C4 را کی می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.3': "زیر کدام کمیتهٔ مشترک هستم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uitzendkracht': "کارگر موقت (interimkracht)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.intercedent': "مشاور (فرد رابط تو در دفتر کاریابی موقت)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.1': "از طریق یک دفتر کاریابی موقت کار می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.2': "فردا دوباره قرارداد یک‌روزه می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zzper': "خویش‌فرما (برای خودت کار می‌کنی)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.2': "من کارمندم یا خویش‌فرما؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.3': "پاره‌وقت کار می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork': "قراردادت را کتبی بگیر", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.b': "همیشه قرارداد کتبی و یک نسخه برای خودت بخواه. قرارداد مدت معین (bepaalde tijd) یا قرارداد پاره‌وقت باید وقتی شروع می‌کنی روی کاغذ باشد. پیش از امضا آن را بخوان، یا از کسی که به او اعتماد داری کمک بخواه. پیش از روز اول، کارفرما تو را به تأمین اجتماعی اعلام می‌کند: این Dimona است. دفتر کاریابی موقت (interimkantoor) حق ندارد برای پیدا کردن کار از تو پول بخواهد. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.p': "می‌شود اول قرارداد را بخوانم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.s': "یک کارفرمای جدید می‌گوید: «همین الان اینجا را امضا کن. بعداً می‌توانی بخوانی‌اش». چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o1': "وقت می‌خواهی تا بخوانی‌اش، یا یک نسخه می‌خواهی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o2': "زود امضا می‌کنی، تا کار را از دست ندهی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o3': "امضا می‌کنی، و بعد یک نسخه می‌خواهی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.w': "قراردادت می‌گوید چقدر درآمد داری و چه حق‌هایی داری. یک کارفرمای خوب به تو وقت می‌دهد که آن را بخوانی. می‌توانی دربارهٔ هر چیزی که نمی‌فهمی سؤال کنی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract': "دورهٔ آزمایشی نیست، ولی مدت پیش‌آگهی هست", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.b': "دورهٔ آزمایشی قدیمی (proeftijd) دیگر وجود ندارد. از همان اول مدت پیش‌آگهی (opzegtermijn) داری. در ماه‌های اول کوتاه است. کارفرما می‌خواهد کار را تمام کند؟ پس کتبی به تو پیش‌آگهی می‌دهد، یا دستمزد آن مدت را می‌پردازد (opzegvergoeding). پاره‌وقت با ساعت‌های متغیر کار می‌کنی؟ برنامهٔ کاری‌ات (uurrooster) را از قبل می‌گیری: معمولاً ۷ روز کاری پیش‌تر. رشتهٔ کاری‌ات می‌تواند آن را کوتاه‌تر کند، ولی نه کمتر از ۳. قانون‌های رشتهٔ کاری‌ات را کمیتهٔ مشترک آن (paritair comité) می‌گذارد. کارت تمام می‌شود؟ C4 را بخواه: برای کمک‌هزینهٔ بیکاری لازمش داری. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.contract.p': "مدت پیش‌آگهی من چقدر است؟ و C4 را می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.s': "بعد از سه هفته رئیست می‌گوید: «جواب نمی‌دهد. از فردا نیا. هنوز در دورهٔ آزمایشی هستی». کدام درست است؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o1': "دورهٔ آزمایشی نیست: پیش‌آگهی یا دستمزدت را می‌گیری.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o2': "در هفته‌های اول رئیس می‌تواند فوراً تو را بیرون کند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o3': "چیزی نمی‌گیری، چون فقط سه هفته کار کرده‌ای.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.w': "دورهٔ آزمایشی قدیمی دیگر وجود ندارد. در ماه‌های اول هم مدت پیش‌آگهی، یا دستمزد آن مدت را می‌گیری. C4 را هم بخواه. مطمئن نیستی؟ از اتحادیهٔ کارگری بپرس.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency': "دفتر کاریابی موقت کارفرمای توست", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.b': "اگر از طریق دفتر کاریابی موقت (interimkantoor) کار می‌کنی، کارفرمای تو آن دفتر است، نه شرکتی که در آن کار می‌کنی. قرارداد و دستمزدت از دفتر می‌آید. قراردادت باید کتبی باشد، حداکثر ۲ روز کاری بعد از شروع کار. حق داری دست‌کم همان دستمزد کارگران شرکت را بگیری که همان کار را می‌کنند. ثبت‌نام رایگان است: دفتر کاریابی موقت هرگز حق ندارد از تو پول بخواهد. قراردادهای یک‌روزهٔ زیاد پشت سر هم (dagcontracten) فقط با دلیل درست مجاز است. فهرست ساعت‌های کارت را خودت نگه دار و آن‌ها را روی فیش حقوقی (loonbrief) چک کن. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.p': "در فیش حقوقی‌ام ساعت‌ها کم است.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.s': "فیش حقوقی‌ات (loonbrief) ۳۲ ساعت نشان می‌دهد، ولی تو ۳۸ ساعت کار کرده‌ای. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o1': "فهرست ساعت‌هایت را به دفتر نشان بده و بخواه درستش کنند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o2': "چیزی نگو، چون فقط ۶ ساعت است.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o3': "از رئیس شرکتی که در آن کار می‌کنی بخواه آن ۶ ساعت را پرداخت کند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.w': "دفتر کاریابی موقت به تو دستمزد می‌دهد، پس دفتر باید اشتباه را درست کند. فهرست خودت از تاریخ‌ها و ساعت‌ها کمک می‌کند. پرسیدن دربارهٔ آن حق توست.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit': "کار و دورهٔ ادغام", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.permit.b': "باید دورهٔ ادغام (inburgering) را بگذرانی؟ در فلاندر، Agentschap Integratie en Inburgering همراهی‌ات می‌کند. به کارفرما بگو، و زود بپرس که آیا کلاس‌های هلندی با برنامهٔ کاری‌ات (uurrooster) جور می‌شود. مطمئن نیستی که اجازهٔ کار اینجا را داری؟ پیش از شروع بررسی کن، مثلاً در یک اتحادیهٔ کارگری. کارفرما باید پیش از روز اول تو را اعلام کند (Dimona). از تو می‌خواهند برای این کار به‌عنوان خویش‌فرما (zelfstandige) کار کنی؟ خویش‌فرما وقت بیماری دستمزد نمی‌گیرد، و کمک‌هزینهٔ بیکاری هم نمی‌گیرد. اول مشورت بگیر. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.p': "سه‌شنبه کلاس هلندی دارم. می‌توانید این را در برنامهٔ کاری‌ام در نظر بگیرید؟", // nieuw, nalezen
-  'be.c.permit.s': "کار تازه‌ای شروع می‌کنی. کلاس هلندی‌ات صبح‌های سه‌شنبه است، ولی در برنامهٔ کاری‌ات سه‌شنبه‌ها کار داری. چه کار می‌کنی؟", // nieuw, nalezen
-  'be.c.permit.o1': "به سرپرستت بگو و بخواه برنامه را عوض کنند.", // nieuw, nalezen
+  'be.c.permit.p': "سه‌شنبه کلاس هلندی دارم. می‌توانید این را در برنامهٔ کاری‌ام در نظر بگیرید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.s': "کار تازه‌ای شروع می‌کنی. کلاس هلندی‌ات صبح‌های سه‌شنبه است، ولی در برنامهٔ کاری‌ات سه‌شنبه‌ها کار داری. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o1': "به سرپرستت بگو و بخواه برنامه را عوض کنند.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.permit.o2': "سر کلاس هلندی نرو، چون کار مهم‌تر است.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.o3': "سه‌شنبه‌ها بدون اینکه چیزی بگویی خانه بمان.", // nieuw, nalezen
+  'be.c.permit.o3': "سه‌شنبه‌ها بدون اینکه چیزی بگویی خانه بمان.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.permit.w': "دورهٔ ادغام هم یک وظیفه است. بسیاری از کارفرماها وقتی زود بدانند کمک می‌کنند. راهنمای تو در Agentschap هم می‌تواند کمک کند کلاس‌هایت با کارت جور شود.", // nieuw, nalezen // nagelezen AI ronde 3
 };
 
 export const prs: Gloss = {
   'be.w.uitzendbureau': "دفتر کاریابی موقت (interimkantoor)", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.s.findwork.2': "قرارداد برای مدت معین است یا نامعین؟", // nieuw, nalezen
-  'be.w.oproepkracht': "نیمه‌وقت", // nieuw, nalezen
-  'be.w.proeftijd': "جبران اطلاع قبلی (معاش شما برای مدت اطلاع)", // nieuw, nalezen
-  'be.w.cao': "کمیتهٔ مشترک (مقررات سکتور کاری شما را می‌گذارد)", // nieuw, nalezen
-  'be.s.contract.2': "قراردادم ختم می‌شود. C4 را چه وقت می‌گیرم؟", // nieuw, nalezen
-  'be.s.contract.3': "زیر کدام کمیتهٔ مشترک هستم؟", // nieuw, nalezen
-  'be.w.uitzendkracht': "کارگر موقت (interimkracht)", // nieuw, nalezen
+  'be.s.findwork.2': "قرارداد برای مدت معین است یا نامعین؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepkracht': "نیمه‌وقت", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.proeftijd': "جبران اطلاع قبلی (معاش شما برای مدت اطلاع)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.cao': "کمیتهٔ مشترک (مقررات سکتور کاری شما را می‌گذارد)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.2': "قراردادم ختم می‌شود. C4 را چه وقت می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.3': "زیر کدام کمیتهٔ مشترک هستم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uitzendkracht': "کارگر موقت (interimkracht)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.intercedent': "مشاور (شخص رابط شما در دفتر کاریابی موقت)", // nieuw, nalezen // nagelezen AI ronde 3
   'be.s.agency.1': "از طریق یک دفتر کاریابی موقت کار می‌کنم.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.s.agency.2': "فردا دوباره قرارداد یک‌روزه می‌گیرم؟", // nieuw, nalezen
-  'be.w.zzper': "کارگر آزاد (برای خود تان کار می‌کنید)", // nieuw, nalezen
-  'be.s.permit.2': "من کارمند هستم یا کارگر آزاد؟", // nieuw, nalezen
-  'be.s.permit.3': "نیمه‌وقت کار می‌کنم.", // nieuw, nalezen
-  'be.c.findwork': "قرارداد خود را بالای کاغذ بگیرید", // nieuw, nalezen
+  'be.s.agency.2': "فردا دوباره قرارداد یک‌روزه می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zzper': "کارگر آزاد (برای خود تان کار می‌کنید)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.2': "من کارمند هستم یا کارگر آزاد؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.3': "نیمه‌وقت کار می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork': "قرارداد خود را بالای کاغذ بگیرید", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.findwork.b': "همیشه قرارداد نوشته‌شده و یک کاپی برای خود تان بخواهید. قرارداد مدت معین (bepaalde tijd) یا قرارداد نیمه‌وقت باید وقتی شروع می‌کنید روی کاغذ باشد. پیش از امضا آن را بخوانید، یا از کسی که به او اعتماد دارید کمک بخواهید. پیش از روز اول، کارفرما شما را به تأمین اجتماعی اطلاع می‌دهد: این Dimona است. دفتر کاریابی موقت (interimkantoor) حق ندارد برای پیدا کردن کار از شما پول بخواهد. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.findwork.p': "اول قرارداد را خوانده می‌توانم؟", // nieuw, nalezen
-  'be.c.findwork.s': "یک کارفرمای نو می‌گوید: «همین حالا اینجا امضا کنید. بعداً آن را بخوانید». چه می‌کنید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.findwork.o1': "برای خواندن آن وقت بخواهید، یا یک کاپی بخواهید.", // nieuw, nalezen
-  'be.c.findwork.o2': "زود امضا کنید، تا کار را از دست ندهید.", // nieuw, nalezen
-  'be.c.findwork.o3': "امضا کنید، و بعد یک کاپی بخواهید.", // nieuw, nalezen
-  'be.c.findwork.w': "قرارداد شما می‌گوید که چقدر پول می‌گیرید و چه حقوق دارید. یک کارفرمای خوب به شما وقت می‌دهد که آن را بخوانید. دربارهٔ هر چیزی که نمی‌فهمید، می‌توانید سوال کنید.", // nieuw, nalezen
-  'be.c.contract': "دورهٔ آزمایشی نیست، اما مدت اطلاع قبلی هست", // nieuw, nalezen
-  'be.c.contract.b': "دورهٔ آزمایشی قدیم (proeftijd) دیگر وجود ندارد. از همان شروع مدت اطلاع قبلی (opzegtermijn) دارید. در ماه‌های اول کوتاه است. کارفرما می‌خواهد کار را ختم کند؟ پس به شکل نوشته به شما اطلاع می‌دهد، یا معاش همان مدت را می‌پردازد (opzegvergoeding). نیمه‌وقت با ساعت‌های متغیر کار می‌کنید؟ تقسیم اوقات کاری تان (uurrooster) را از قبل می‌گیرید: معمولاً ۷ روز کاری پیش‌تر. سکتور شما می‌تواند آن را کوتاه‌تر کند، اما نه کمتر از ۳. مقررات سکتور شما را کمیتهٔ مشترک آن (paritair comité) می‌گذارد. کار تان ختم می‌شود؟ C4 را بخواهید: برای کمک‌پول بیکاری به آن ضرورت دارید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen
-  'be.c.contract.p': "مدت اطلاع قبلی من چقدر است؟ و C4 را می‌گیرم؟", // nieuw, nalezen
-  'be.c.contract.s': "بعد از سه هفته آمر تان می‌گوید: «نمی‌شود. از فردا نیایید. هنوز در دورهٔ آزمایشی هستید». کدام درست است؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.contract.o1': "دورهٔ آزمایشی نیست: اطلاع قبلی یا معاش تان را می‌گیرید.", // nieuw, nalezen
-  'be.c.contract.o2': "در هفته‌های اول آمر می‌تواند فوراً شما را بیرون کند.", // nieuw, nalezen
-  'be.c.contract.o3': "چیزی نمی‌گیرید، چون تنها سه هفته کار کرده‌اید.", // nieuw, nalezen
-  'be.c.contract.w': "دورهٔ آزمایشی قدیم دیگر وجود ندارد. در ماه‌های اول هم مدت اطلاع قبلی، یا معاش همان مدت را می‌گیرید. C4 را هم بخواهید. مطمئن نیستید؟ از اتحادیهٔ کارگری بپرسید.", // nieuw, nalezen
+  'be.c.findwork.p': "اول قرارداد را خوانده می‌توانم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.s': "یک کارفرمای نو می‌گوید: «همین حالا اینجا امضا کنید. بعداً می‌توانید آن را بخوانید». چه می‌کنید؟", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.findwork.o1': "برای خواندن آن وقت بخواهید، یا یک کاپی بخواهید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o2': "زود امضا کنید، تا کار را از دست ندهید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o3': "امضا کنید، و بعد یک کاپی بخواهید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.w': "قرارداد شما می‌گوید که چقدر پول می‌گیرید و چه حقوق دارید. یک کارفرمای خوب به شما وقت می‌دهد که آن را بخوانید. دربارهٔ هر چیزی که نمی‌فهمید، می‌توانید سوال کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract': "دورهٔ آزمایشی نیست، اما مدت اطلاع قبلی هست", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.b': "دورهٔ آزمایشی قدیم (proeftijd) دیگر وجود ندارد. از همان شروع مدت اطلاع قبلی (opzegtermijn) دارید. در ماه‌های اول کوتاه است. کارفرما می‌خواهد کار را ختم کند؟ پس به شکل نوشته به شما اطلاع می‌دهد، یا معاش همان مدت را می‌پردازد (opzegvergoeding). نیمه‌وقت با ساعت‌های متغیر کار می‌کنید؟ تقسیم اوقات کاری تان (uurrooster) را از قبل می‌گیرید: معمولاً ۷ روز کاری پیش‌تر. بخش کاری شما می‌تواند آن را کوتاه‌تر کند، اما نه کمتر از ۳. مقررات بخش کاری شما را کمیتهٔ مشترک آن (paritair comité) می‌گذارد. کار تان ختم می‌شود؟ C4 را بخواهید: برای کمک‌پول بیکاری به آن ضرورت دارید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.contract.p': "مدت اطلاع قبلی من چقدر است؟ و C4 را می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.s': "بعد از سه هفته آمر تان می‌گوید: «نمی‌شود. از فردا نیایید. هنوز در دورهٔ آزمایشی هستید». کدام درست است؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o1': "دورهٔ آزمایشی نیست: اطلاع قبلی یا معاش تان را می‌گیرید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o2': "در هفته‌های اول آمر می‌تواند فوراً شما را بیرون کند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o3': "چیزی نمی‌گیرید، چون تنها سه هفته کار کرده‌اید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.w': "دورهٔ آزمایشی قدیم دیگر وجود ندارد. در ماه‌های اول هم مدت اطلاع قبلی، یا معاش همان مدت را می‌گیرید. C4 را هم بخواهید. مطمئن نیستید؟ از اتحادیهٔ کارگری بپرسید.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.agency': "دفتر کاریابی موقت کارفرمای شماست", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.agency.b': "اگر از طریق دفتر کاریابی موقت (interimkantoor) کار می‌کنید، کارفرمای شما همان دفتر است، نه کمپنی‌ای که در آن کار می‌کنید. قرارداد و معاش تان از دفتر می‌آید. قرارداد تان باید نوشته‌شده باشد، حداکثر ۲ روز کاری بعد از شروع کار. حق دارید دست‌کم همان معاش کارگران کمپنی را بگیرید که همان کار را می‌کنند. ثبت‌نام رایگان است: دفتر کاریابی موقت هرگز حق ندارد از شما پول بخواهد. قراردادهای یک‌روزهٔ زیاد پشت سر هم (dagcontracten) تنها با دلیل درست اجازه است. فهرست ساعت‌های کار تان را خود تان نگه دارید و آن‌ها را روی ورق معاش (loonbrief) چک کنید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.agency.p': "در ورق معاشم ساعت‌ها کم است.", // nieuw, nalezen
-  'be.c.agency.s': "ورق معاش تان (loonbrief) ۳۲ ساعت نشان می‌دهد، اما شما ۳۸ ساعت کار کرده‌اید. چه می‌کنید؟", // nieuw, nalezen
-  'be.c.agency.o1': "فهرست ساعت‌های تان را به دفتر نشان بدهید و بخواهید درست کنند.", // nieuw, nalezen
-  'be.c.agency.o2': "چیزی نگویید، چون فقط ۶ ساعت است.", // nieuw, nalezen
-  'be.c.agency.o3': "از آمر کمپنی‌ای که در آن کار می‌کنید بخواهید که آن ۶ ساعت را بپردازد.", // nieuw, nalezen
+  'be.c.agency.p': "در ورق معاشم ساعت‌ها کم است.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.s': "ورق معاش تان (loonbrief) ۳۲ ساعت نشان می‌دهد، اما شما ۳۸ ساعت کار کرده‌اید. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o1': "فهرست ساعت‌های تان را به دفتر نشان بدهید و بخواهید درست کنند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o2': "چیزی نگویید، چون فقط ۶ ساعت است.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o3': "از آمر کمپنی‌ای که در آن کار می‌کنید بخواهید که آن ۶ ساعت را بپردازد.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.agency.w': "دفتر کاریابی موقت به شما معاش می‌دهد، پس دفتر باید اشتباه را درست کند. فهرست خود تان از تاریخ‌ها و ساعت‌ها کمک می‌کند. پرسیدن در این باره حق شماست.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit': "کار و دورهٔ ادغام", // nieuw, nalezen
-  'be.c.permit.b': "باید دورهٔ ادغام (inburgering) را بگذرانید؟ در فلاندر، Agentschap Integratie en Inburgering شما را همراهی می‌کند. به کارفرما بگویید، و زود بپرسید که آیا صنف‌های هالندی با تقسیم اوقات کاری تان (uurrooster) جور می‌آید. مطمئن نیستید که اجازهٔ کار اینجا را دارید؟ پیش از شروع بررسی کنید، مثلاً در یک اتحادیهٔ کارگری. کارفرما باید پیش از روز اول کار، شما را به تأمین اجتماعی اطلاع بدهد (Dimona). از شما می‌خواهند برای این کار به حیث کارگر آزاد (zelfstandige) کار کنید؟ کارگر آزاد وقت مریضی معاش نمی‌گیرد، و کمک‌پول بیکاری هم نمی‌گیرد. اول مشوره بگیرید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.permit.p': "سه‌شنبه صنف هالندی دارم. می‌توانید این را در تقسیم اوقات کاری‌ام در نظر بگیرید؟", // nieuw, nalezen
-  'be.c.permit.s': "کار نو شروع می‌کنید. صنف هالندی تان صبح‌های سه‌شنبه است، اما در تقسیم اوقات کاری تان سه‌شنبه‌ها کار دارید. چه می‌کنید؟", // nieuw, nalezen
-  'be.c.permit.o1': "به سرپرست تان بگویید و بخواهید تقسیم اوقات را تغییر بدهند.", // nieuw, nalezen
+  'be.c.permit': "کار و دورهٔ ادغام", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.b': "باید دورهٔ ادغام (inburgering) را بگذرانید؟ در فلاندر، Agentschap Integratie en Inburgering شما را همراهی می‌کند. به کارفرما بگویید، و زود بپرسید که آیا صنف‌های هالندی با تقسیم اوقات کاری تان (uurrooster) جور می‌آید. مطمئن نیستید که اجازهٔ کار اینجا را دارید؟ پیش از شروع بررسی کنید، مثلاً در یک اتحادیهٔ کارگری. کارفرما باید پیش از روز اول کار، شما را به تأمین اجتماعی اطلاع بدهد (Dimona). از شما می‌خواهند برای این کار به حیث کارگر آزاد (zelfstandige) کار کنید؟ کارگر آزاد وقت مریضی معاش نمی‌گیرد، و کمک‌پول بیکاری هم نمی‌گیرد. اول مشوره بگیرید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.p': "سه‌شنبه صنف هالندی دارم. می‌توانید این را در تقسیم اوقات کاری‌ام در نظر بگیرید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.s': "کار نو شروع می‌کنید. صنف هالندی تان صبح‌های سه‌شنبه است، اما در تقسیم اوقات کاری تان سه‌شنبه‌ها کار دارید. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o1': "به سرپرست تان بگویید و بخواهید تقسیم اوقات را تغییر بدهند.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.permit.o2': "به صنف هالندی نروید، چون کار مهم‌تر است.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.o3': "سه‌شنبه‌ها بدون اینکه چیزی بگویید در خانه بمانید.", // nieuw, nalezen
-  'be.c.permit.w': "ادغام هم یک وظیفه است. بسیاری از کارفرماها وقتی زود بدانند کمک می‌کنند. رهنمای شما در Agentschap هم می‌تواند کمک کند تا صنف‌های تان با کار تان جور شود.", // nieuw, nalezen
+  'be.c.permit.o3': "سه‌شنبه‌ها بدون اینکه چیزی بگویید در خانه بمانید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.w': "ادغام هم یک وظیفه است. بسیاری از کارفرماها وقتی زود بدانند کمک می‌کنند. رهنمای شما در Agentschap هم می‌تواند کمک کند تا صنف‌های تان با کار تان جور شود.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {
@@ -643,50 +643,50 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-  'be.w.uitzendbureau': "xafiiska shaqo-qorista (interimkantoor)", // nieuw, nalezen
-  'be.s.findwork.2': "Qandaraasku ma waqti go'an buu leeyahay mise waqti aan xaddidnayn?", // nieuw, nalezen
-  'be.w.oproepkracht': "waqti-dhiman", // nieuw, nalezen
-  'be.w.proeftijd': "lacagta ogeysiiska (mushaharkaaga muddada ogeysiiska)", // nieuw, nalezen
-  'be.w.cao': "guddiga wadajirka ah (wuxuu sameeyaa xeerarka qaybtaada shaqo)", // nieuw, nalezen
-  'be.s.contract.2': "Qandaraaskaygu wuu dhammaanayaa. Goorma ayaan helayaa C4-kayga?", // nieuw, nalezen
-  'be.s.contract.3': "Guddiga wadajirka ah kee ayaan ka hooseeyaa?", // nieuw, nalezen
-  'be.w.uitzendkracht': "shaqaalaha ku meelgaarka ah (interimkracht)", // nieuw, nalezen
-  'be.w.intercedent': "qofka xiriirka ee xafiiska (xafiiska shaqo-qorista)", // nieuw, nalezen
-  'be.s.agency.1': "Waxaan ka shaqeeyaa xafiis shaqo-qoris (interimkantoor).", // nieuw, nalezen
-  'be.s.agency.2': "Berri mar kale ma helayaa qandaraas maalinle ah (qandaraas hal maalin ah)?", // nieuw, nalezen
-  'be.w.zzper': "qofka iskiis u shaqeysta (adigaa naftaada u shaqeeya)", // nieuw, nalezen
-  'be.s.permit.2': "Ma waxaan ahay shaqaale mise qof iskiis u shaqeysta?", // nieuw, nalezen
-  'be.s.permit.3': "Waxaan shaqeeyaa waqti-dhiman.", // nieuw, nalezen
-  'be.c.findwork': "Qandaraaskaaga warqad ku hel", // nieuw, nalezen
-  'be.c.findwork.b': "Had iyo jeer codso qandaraas qoran iyo koobi adiga kuu gaar ah. Qandaraas waqti go'an (bepaalde tijd) ama qandaraas waqti-dhiman ah waa inuu warqad ku qornaadaa marka aad bilowdo. Akhri intaadan saxiixin, ama qof aad aaminsan tahay ka codso inuu ku caawiyo. Maalintaada ugu horreysa ka hor, loo-shaqeeyahaagu wuxuu kuu diiwaangeliyaa nidaamka bulshada: Dimona. Xafiis shaqo-qoris (interimkantoor) lacag kuuma weydiin karo si uu shaqo kuu helo. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.findwork.p': "Ma marka hore akhrin karaa qandaraaska?", // nieuw, nalezen
-  'be.c.findwork.s': "Loo-shaqeeye cusub ayaa leh: “Hadda halkan saxiix. Goor dambe ayaad akhrin kartaa.” Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.findwork.o1': "Codso waqti aad ku akhrido, ama koobi.", // nieuw, nalezen
-  'be.c.findwork.o2': "Si dhakhso ah u saxiix, si aadan shaqada u waayin.", // nieuw, nalezen
-  'be.c.findwork.o3': "Saxiix, oo kadib codso koobi.", // nieuw, nalezen
-  'be.c.findwork.w': "Qandaraaskaagu wuxuu sheegaa waxa aad heshid iyo xuquuqdaada. Loo-shaqeeye wanaagsan wuxuu ku siiyaa waqti aad ku akhrido. Waad weydiin kartaa wax kasta oo aadan fahmin.", // nieuw, nalezen
-  'be.c.contract': "Muddo tijaabo ah ma jirto, laakiin muddo ogeysiis ayaa jirta", // nieuw, nalezen
-  'be.c.contract.b': "Muddadii tijaabada ee hore (proeftijd) hadda ma jirto. Laga bilaabo maalinta koowaad, waxaad leedahay muddo ogeysiis (opzegtermijn). Bilaha ugu horreeya way gaaban tahay. Loo-shaqeeyahaagu ma rabaa inuu joojiyo? Markaas wuxuu kuu soo diraa ogeysiis qoran, ama wuxuu ku siiyaa mushaharkaaga muddadaas (opzegvergoeding). Waqti-dhiman oo saacado is-beddela leh? Jadwalkaaga shaqada (uurrooster) hore ayaad u helaysaa: badanaa 7 maalmood oo shaqo ka hor. Qaybtaada shaqadu way gaabin kartaa, laakiin kama gaabin karto 3. Xeerarka qaybtaada shaqo waxay ka yimaadaan guddigeeda wadajirka ah (paritair comité). Shaqadaadu ma dhammaanaysaa? Codso C4-kaaga: waxaad ugu baahan tahay gargaarka shaqo la'aanta. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.contract.p': "Muddadayda ogeysiisku intee ayay le'eg tahay? Oo ma helayaa C4-kayga?", // nieuw, nalezen
-  'be.c.contract.s': "Saddex toddobaad kadib madaxaagu wuxuu leeyahay: “Ma shaqaynayso. Berri jooji. Weli waxaad ku jirtaa muddada tijaabada.” Maxaa run ah?", // nieuw, nalezen
-  'be.c.contract.o1': "Muddo tijaabo ah ma jirto: waxaad helaysaa ogeysiis ama mushaharkaaga.", // nieuw, nalezen
-  'be.c.contract.o2': "Toddobaadyada ugu horreeya, madaxu isla markiiba wuu ku joojin karaa.", // nieuw, nalezen
-  'be.c.contract.o3': "Waxba ma helaysid, maxaa yeelay saddex toddobaad oo keliya ayaad shaqaysay.", // nieuw, nalezen
-  'be.c.contract.w': "Muddadii tijaabada ee hore hadda ma jirto. Xitaa bilaha ugu horreeya, waxaad helaysaa muddo ogeysiis, ama mushaharkaaga muddadaas. Sidoo kale codso C4-kaaga. Ma hubtid? Weydii ururka shaqaalaha.", // nieuw, nalezen
-  'be.c.agency': "Xafiiskaaga shaqo-qorista ayaa ah loo-shaqeeyahaaga", // nieuw, nalezen
-  'be.c.agency.b': "Haddii aad ka shaqeyso xafiis shaqo-qoris (interimkantoor), xafiiska ayaa ah loo-shaqeeyahaaga, ma aha shirkadda aad ka shaqeyso. Qandaraaskaaga iyo mushaharkaagu waxay ka yimaadaan xafiiska. Qandaraaskaagu waa inuu warqad ku qornaadaa, ugu dambayn 2 maalmood oo shaqo kadib marka aad bilowdo. Waxaad xaq u leedahay ugu yaraan mushahar la mid ah kan shaqaalaha shirkadda ee qabta shaqo isku mid ah. Is-diiwaangelintu waa bilaash: xafiis shaqo-qoris weligii lacag kuuma weydiin karo. Qandaraasyo maalinle ah (dagcontracten) oo badan oo isku xiga waxaa la oggol yahay oo keliya sabab wanaagsan. Hayso liiskaaga saacadaha aad shaqaysay, oo ka hubi warqaddaada mushaharka (loonbrief). Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.agency.p': "Warqaddayda mushaharka waxaa ku qoran saacado aad u yar.", // nieuw, nalezen
-  'be.c.agency.s': "Warqaddaada mushaharka (loonbrief) waxaa ku qoran 32 saacadood, laakiin waxaad shaqaysay 38. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.agency.o1': "Xafiiska tus liiskaaga saacadaha oo codso inay saxaan.", // nieuw, nalezen
-  'be.c.agency.o2': "Waxba ha odhan, maxaa yeelay waa 6 saacadood oo keliya.", // nieuw, nalezen
-  'be.c.agency.o3': "Madaxa shirkadda aad ka shaqeyso ka codso inuu bixiyo 6-da saacadood.", // nieuw, nalezen
-  'be.c.agency.w': "Xafiiska shaqo-qorista ayaa ku siiya mushaharka, sidaas darteed waa waajib xafiiska inuu saxo khaladka. Liiskaaga taariikhaha iyo saacaduhu wuu caawiyaa. Weydiintu waa xaqaaga.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.permit': "Shaqada iyo is-dhexgalka", // nieuw, nalezen
-  'be.c.permit.b': "Ma waajib baa inaad raacdo barnaamijka is-dhexgalka (inburgering)? Flanders, Agentschap Integratie en Inburgering ayaa ku hagaya. U sheeg loo-shaqeeyahaaga, oo hore u weydii in fasallada Af-Holandiiska lagu habayn karo jadwalkaaga shaqada (uurrooster). Ma hubtid inaad halkan ka shaqayn karto? Hubi intaadan bilaabin, tusaale ahaan urur shaqaale. Loo-shaqeeyahaagu waa inuu ku diiwaangeliyaa maalintaada ugu horreysa ka hor (Dimona). Ma waxay kaa codsanayaan inaad shaqadan u qabato sidii qof iskiis u shaqeysta (zelfstandige)? Qof iskiis u shaqeysta mushahar ma helo marka uu xanuunsan yahay, gargaar shaqo la'aanna ma helo. Marka hore talo weydii. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.permit.p': "Talaadada waxaan leeyahay fasal Af-Holandiis ah. Ma tixgelin kartaa taas jadwalkayga shaqada?", // nieuw, nalezen
-  'be.c.permit.s': "Shaqo cusub ayaad bilaabaysaa. Fasalkaaga Af-Holandiisku waa subaxda Talaadada, laakiin jadwalkaaga shaqadu wuxuu ku tusayaa inaad Talaadada shaqayso. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.permit.o1': "U sheeg madaxaaga oo codso in jadwalka la beddelo.", // nieuw, nalezen
-  'be.c.permit.o2': "Ka maqnaw fasalka Af-Holandiiska, maxaa yeelay shaqada ayaa ka horraysa.", // nieuw, nalezen
-  'be.c.permit.o3': "Talaadada guriga joog adoon waxba odhan.", // nieuw, nalezen
-  'be.c.permit.w': "Is-dhexgalkaagu sidoo kale waa waajib. Loo-shaqeeyayaal badan way caawiyaan marka ay hore u ogaadaan. Hagahaaga Agentschap-ka ayaa sidoo kale kaa caawin kara inaad fasalladaada la jaanqaaddo shaqadaada.", // nieuw, nalezen
+  'be.w.uitzendbureau': "xafiiska shaqo-qorista (interimkantoor)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.findwork.2': "Qandaraasku ma waqti go'an buu leeyahay mise waqti aan xaddidnayn?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepkracht': "waqti-dhiman", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.proeftijd': "lacagta ogeysiiska (mushaharkaaga muddada ogeysiiska)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.cao': "guddiga wadajirka ah (wuxuu sameeyaa xeerarka qaybtaada shaqo)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.2': "Qandaraaskaygu wuu dhammaanayaa. Goorma ayaan helayaa C4-kayga?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.3': "Guddiga wadajirka ah kee ayaan ka hooseeyaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uitzendkracht': "shaqaalaha ku meelgaarka ah (interimkracht)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.intercedent': "qofka xiriirka ee xafiiska (xafiiska shaqo-qorista)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.1': "Waxaan u shaqeeyaa anigoo maraya xafiis shaqo-qoris (interimkantoor).", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.s.agency.2': "Berri mar kale ma helayaa qandaraas maalinle ah (qandaraas hal maalin ah)?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zzper': "qofka iskiis u shaqeysta (adigaa naftaada u shaqeeya)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.2': "Ma waxaan ahay shaqaale mise qof iskiis u shaqeysta?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.3': "Waxaan shaqeeyaa waqti-dhiman.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork': "Qandaraaskaaga warqad ku hel", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.b': "Had iyo jeer codso qandaraas qoran iyo koobi adiga kuu gaar ah. Qandaraas waqti go'an (bepaalde tijd) ama qandaraas waqti-dhiman ah waa inuu warqad ku qornaadaa marka aad bilowdo. Akhri intaadan saxiixin, ama qof aad aaminsan tahay ka codso inuu ku caawiyo. Maalintaada ugu horreysa ka hor, loo-shaqeeyahaagu wuxuu kuu diiwaangeliyaa nidaamka bulshada: Dimona. Xafiis shaqo-qoris (interimkantoor) lacag kuuma weydiin karo si uu shaqo kuu helo. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.p': "Ma marka hore akhrin karaa qandaraaska?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.s': "Loo-shaqeeye cusub ayaa leh: “Hadda halkan saxiix. Goor dambe ayaad akhrin kartaa.” Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o1': "Codso waqti aad ku akhrido, ama koobi.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o2': "Si dhakhso ah u saxiix, si aadan shaqada u waayin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o3': "Saxiix, oo kadib codso koobi.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.w': "Qandaraaskaagu wuxuu sheegaa waxa aad heshid iyo xuquuqdaada. Loo-shaqeeye wanaagsan wuxuu ku siiyaa waqti aad ku akhrido. Waad weydiin kartaa wax kasta oo aadan fahmin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract': "Muddo tijaabo ah ma jirto, laakiin muddo ogeysiis ayaa jirta", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.b': "Muddadii tijaabada ee hore (proeftijd) hadda ma jirto. Laga bilaabo maalinta koowaad, waxaad leedahay muddo ogeysiis (opzegtermijn). Bilaha ugu horreeya way gaaban tahay. Loo-shaqeeyahaagu ma rabaa inuu joojiyo? Markaas wuxuu kuu soo diraa ogeysiis qoran, ama wuxuu ku siiyaa mushaharkaaga muddadaas (opzegvergoeding). Waqti-dhiman oo saacado is-beddela leh? Jadwalkaaga shaqada (uurrooster) hore ayaad u helaysaa: badanaa 7 maalmood oo shaqo ka hor. Qaybtaada shaqadu way gaabin kartaa, laakiin kama gaabin karto 3. Xeerarka qaybtaada shaqo waxay ka yimaadaan guddigeeda wadajirka ah (paritair comité). Shaqadaadu ma dhammaanaysaa? Codso C4-kaaga: waxaad ugu baahan tahay gargaarka shaqo la'aanta. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.p': "Muddadayda ogeysiisku intee ayay le'eg tahay? Oo ma helayaa C4-kayga?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.s': "Saddex toddobaad kadib madaxaagu wuxuu leeyahay: “Ma shaqaynayso. Berri jooji. Weli waxaad ku jirtaa muddada tijaabada.” Maxaa run ah?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o1': "Muddo tijaabo ah ma jirto: waxaad helaysaa ogeysiis ama mushaharkaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o2': "Toddobaadyada ugu horreeya, madaxu isla markiiba wuu ku joojin karaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o3': "Waxba ma helaysid, maxaa yeelay saddex toddobaad oo keliya ayaad shaqaysay.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.w': "Muddadii tijaabada ee hore hadda ma jirto. Xitaa bilaha ugu horreeya, waxaad helaysaa muddo ogeysiis, ama mushaharkaaga muddadaas. Sidoo kale codso C4-kaaga. Ma hubtid? Weydii ururka shaqaalaha.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency': "Xafiiskaaga shaqo-qorista ayaa ah loo-shaqeeyahaaga", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.b': "Haddii aad ka shaqeyso xafiis shaqo-qoris (interimkantoor), xafiiska ayaa ah loo-shaqeeyahaaga, ma aha shirkadda aad ka shaqeyso. Qandaraaskaaga iyo mushaharkaagu waxay ka yimaadaan xafiiska. Qandaraaskaagu waa inuu warqad ku qornaadaa, ugu dambayn 2 maalmood oo shaqo kadib marka aad bilowdo. Waxaad xaq u leedahay ugu yaraan mushahar la mid ah kan shaqaalaha shirkadda ee qabta shaqo isku mid ah. Is-diiwaangelintu waa bilaash: xafiis shaqo-qoris weligii lacag kuuma weydiin karo. Qandaraasyo maalinle ah (dagcontracten) oo badan oo isku xiga waxaa la oggol yahay oo keliya haddii ay jirto sabab wanaagsan. Hayso liiskaaga saacadaha aad shaqaysay, oo ka hubi warqaddaada mushaharka (loonbrief). Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.agency.p': "Warqaddayda mushaharka waxaa ku qoran saacado aad u yar.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.s': "Warqaddaada mushaharka (loonbrief) waxaa ku qoran 32 saacadood, laakiin waxaad shaqaysay 38. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o1': "Xafiiska tus liiskaaga saacadaha oo codso inay saxaan.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o2': "Waxba ha odhan, maxaa yeelay waa 6 saacadood oo keliya.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o3': "Madaxa shirkadda aad ka shaqeyso ka codso inuu bixiyo 6-da saacadood.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.w': "Xafiiska shaqo-qorista ayaa ku siiya mushaharka, sidaas darteed waa waajib xafiiska inuu saxo khaladka. Liiskaaga taariikhaha iyo saacaduhu wuu caawiyaa. Weydiintu waa xaqaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit': "Shaqada iyo is-dhexgalka", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.b': "Ma waajib baa inaad raacdo barnaamijka is-dhexgalka (inburgering)? Flanders, Agentschap Integratie en Inburgering ayaa ku hagaya. U sheeg loo-shaqeeyahaaga, oo hore u weydii in fasallada Af-Holandiiska lagu habayn karo jadwalkaaga shaqada (uurrooster). Ma hubtid inaad halkan ka shaqayn karto? Hubi intaadan bilaabin, tusaale ahaan urur shaqaale. Loo-shaqeeyahaagu waa inuu ku diiwaangeliyaa maalintaada ugu horreysa ka hor (Dimona). Ma waxay kaa codsanayaan inaad shaqadan u qabato sidii qof iskiis u shaqeysta (zelfstandige)? Qof iskiis u shaqeysta mushahar ma helo marka uu xanuunsan yahay, gargaar shaqo la'aanna ma helo. Marka hore talo weydii. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.p': "Talaadada waxaan leeyahay fasal Af-Holandiis ah. Ma tixgelin kartaa taas jadwalkayga shaqada?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.s': "Shaqo cusub ayaad bilaabaysaa. Fasalkaaga Af-Holandiisku waa subaxda Talaadada, laakiin jadwalkaaga shaqadu wuxuu ku tusayaa inaad Talaadada shaqayso. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o1': "U sheeg madaxaaga oo codso in jadwalka la beddelo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o2': "Ka maqnaw fasalka Af-Holandiiska, maxaa yeelay shaqada ayaa ka horraysa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o3': "Talaadada guriga joog adoon waxba odhan.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.w': "Is-dhexgalkaagu sidoo kale waa waajib. Loo-shaqeeyayaal badan way caawiyaan marka ay hore u ogaadaan. Hagahaaga Agentschap-ka ayaa sidoo kale kaa caawin kara inaad fasalladaada la jaanqaaddo shaqadaada.", // nieuw, nalezen // nagelezen AI 15 dec
 };

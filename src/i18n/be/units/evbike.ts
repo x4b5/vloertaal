@@ -78,19 +78,19 @@ export const es: Gloss = {
 
 export const fa: Gloss = {
     'be.l.apk': "معاینهٔ فنی خودرو", // = l.apk
-    'be.w.apk': "معاینهٔ فنی (de keuring: بازرسی رسمی که نشان می‌دهد خودرو در جاده ایمن است، در یک keuringscentrum)", // nieuw, nalezen
-    'be.w.keurmeester': "بازرس (de keurder: معاینهٔ فنی را انجام می‌دهد)", // nieuw, nalezen
+    'be.w.apk': "معاینهٔ فنی (de keuring: بازرسی رسمی که نشان می‌دهد خودرو در جاده ایمن است، در یک keuringscentrum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.keurmeester': "بازرس (de keurder: معاینهٔ فنی را انجام می‌دهد)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.knipperlicht': "راهنما (چراغی که موقع پیچیدن چشمک می‌زند)", // = w.knipperlicht
-    'be.s.apk.1': "این خودرو فردا به معاینهٔ فنی می‌رود.", // nieuw, nalezen
+    'be.s.apk.1': "این خودرو فردا به معاینهٔ فنی می‌رود.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.apk.2': "راهنمای سمت راست کار نمی‌کند.", // = s.apk.2
     'be.c.apk': "بازرس تصمیم می‌گیرد، نه مشتری", // = c.apk
-    'be.c.apk.b': "در بلژیک معاینهٔ فنی (de keuring) در تعمیرگاه انجام نمی‌شود، بلکه در یک keuringscentrum. قبل از keuring، خودرو را بررسی می‌کنی: همهٔ چراغ‌ها، لاستیک‌ها، ترمزها، برف‌پاک‌کن‌ها و بوق. هر چه خراب است یادداشت کن، و فقط وقتی مشتری موافق است تعمیر کن. در keuringscentrum، بازرس (de keurder) تصمیم می‌گیرد که خودرو قبول شود یا نه. هرگز یک ایراد را پنهان نکن، و هرگز تعمیری نکن که فقط برای keuring کار کند: keuring برای این است که خودروهای توی جاده ایمن باشند. خودرو رد شد؟ در keuringsbewijs (برگهٔ keuring) نوشته چه چیزی باید تعمیر شود، و بعد از تعمیر خودرو برای herkeuring برمی‌گردد. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
-    'be.c.apk.p': "در برگهٔ معاینه چه نوشته؟", // nieuw, nalezen
-    'be.c.apk.s': "قبل از keuring، یک مشتری می‌گوید: «شما فقط کاری کنید که قبول شود. کسی نمی‌بیند». چه کار می‌کنی؟", // nieuw, nalezen
+    'be.c.apk.b': "در بلژیک معاینهٔ فنی (de keuring) در تعمیرگاه انجام نمی‌شود، بلکه در یک keuringscentrum. قبل از keuring، خودرو را بررسی می‌کنی: همهٔ چراغ‌ها، لاستیک‌ها، ترمزها، برف‌پاک‌کن‌ها و بوق. هر چه خراب است یادداشت کن، و فقط وقتی مشتری موافق است تعمیر کن. در keuringscentrum، بازرس (de keurder) تصمیم می‌گیرد که خودرو قبول شود یا نه. هرگز یک ایراد را پنهان نکن، و هرگز تعمیری نکن که فقط برای keuring کار کند: keuring برای این است که خودروهای توی جاده ایمن باشند. خودرو رد شد؟ در keuringsbewijs (برگهٔ keuring) نوشته چه چیزی باید تعمیر شود، و بعد از تعمیر خودرو برای herkeuring برمی‌گردد. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.p': "در برگهٔ معاینه چه نوشته؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.s': "قبل از keuring، یک مشتری می‌گوید: «شما فقط کاری کنید که قبول شود. کسی نمی‌بیند». چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o1': "می‌گویی نه، و به سرپرستت خبر می‌دهی.", // = c.apk.o1
-    'be.c.apk.o2': "ایراد را پنهان می‌کنی، فقط برای keuring.", // nieuw, nalezen
+    'be.c.apk.o2': "ایراد را پنهان می‌کنی، فقط برای keuring.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o3': "انجامش می‌دهی: مشتری پول می‌دهد.", // = c.apk.o3
-    'be.c.apk.w': "keuring بررسی می‌کند که خودرو ایمن باشد. یک ایراد پنهان، راننده و دیگران را در خطر می‌اندازد.", // nieuw, nalezen
+    'be.c.apk.w': "keuring بررسی می‌کند که خودرو ایمن باشد. یک ایراد پنهان، راننده و دیگران را در خطر می‌اندازد.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -129,19 +129,19 @@ export const pl: Gloss = {
 
 export const prs: Gloss = {
     'be.l.apk': "معاینهٔ تخنیکی موتر", // = l.apk
-    'be.w.apk': "معاینهٔ تخنیکی (de keuring: بررسی رسمی که نشان می‌دهد موتر در سرک مصئون است، در یک keuringscentrum)", // nieuw, nalezen
-    'be.w.keurmeester': "مفتش (de keurder: معاینهٔ تخنیکی را انجام می‌دهد)", // nieuw, nalezen
+    'be.w.apk': "معاینهٔ تخنیکی (de keuring: بررسی رسمی که نشان می‌دهد موتر در سرک مصئون است، در یک keuringscentrum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.keurmeester': "مفتش (de keurder: معاینهٔ تخنیکی را انجام می‌دهد)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.knipperlicht': "اشارهٔ موتر (چراغی که وقت دور خوردن چشمک می‌زند)", // = w.knipperlicht
-    'be.s.apk.1': "این موتر فردا به معاینهٔ تخنیکی می‌رود.", // nieuw, nalezen
+    'be.s.apk.1': "این موتر فردا به معاینهٔ تخنیکی می‌رود.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.apk.2': "اشارهٔ طرف راست کار نمی‌کند.", // = s.apk.2
     'be.c.apk': "مفتش فیصله می‌کند، نه مشتری", // = c.apk
-    'be.c.apk.b': "در بلجیم معاینهٔ تخنیکی (de keuring) در ورکشاپ انجام نمی‌شود، بلکه در یک keuringscentrum. پیش از keuring، موتر را چک می‌کنید: همهٔ چراغ‌ها، تایرها، بریک‌ها، وایپرها و هارن. هر چه خراب است یادداشت کنید، و تنها وقتی مشتری موافق است ترمیم کنید. در keuringscentrum، مفتش (de keurder) فیصله می‌کند که موتر قبول می‌شود یا نه. هرگز یک عیب را پنهان نکنید، و هرگز ترمیمی نکنید که فقط برای keuring کار کند: keuring برای این است که موترهای سرک مصئون باشند. موتر رد شد؟ در keuringsbewijs (ورق keuring) نوشته است که چه چیز باید ترمیم شود، و بعد از ترمیم موتر برای herkeuring دوباره می‌رود. مقررات در هر کمپنی فرق می‌کند: از سرپرست خود بپرسید که مقررات جای کار شما چیست.", // nieuw, nalezen
-    'be.c.apk.p': "در ورق معاینه چه نوشته است؟", // nieuw, nalezen
-    'be.c.apk.s': "پیش از keuring، یک مشتری می‌گوید: «شما فقط کاری کنید که قبول شود. کسی نمی‌بیند». چه می‌کنید؟", // nieuw, nalezen
+    'be.c.apk.b': "در بلجیم معاینهٔ تخنیکی (de keuring) در ورکشاپ انجام نمی‌شود، بلکه در یک keuringscentrum. پیش از keuring، موتر را چک می‌کنید: همهٔ چراغ‌ها، تایرها، بریک‌ها، وایپرها و هارن. هر چه خراب است یادداشت کنید، و تنها وقتی مشتری موافق است ترمیم کنید. در keuringscentrum، مفتش (de keurder) فیصله می‌کند که موتر قبول می‌شود یا نه. هرگز یک عیب را پنهان نکنید، و هرگز ترمیمی نکنید که فقط برای keuring کار کند: keuring برای این است که موترهای سرک مصئون باشند. موتر رد شد؟ در keuringsbewijs (ورق keuring) نوشته است که چه چیز باید ترمیم شود، و بعد از ترمیم موتر برای herkeuring دوباره می‌رود. مقررات در هر کمپنی فرق می‌کند: از سرپرست خود بپرسید که مقررات جای کار شما چیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.p': "در ورق معاینه چه نوشته است؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.s': "پیش از keuring، یک مشتری می‌گوید: «شما فقط کاری کنید که قبول شود. کسی نمی‌بیند». چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o1': "نی بگویید، و به سرپرست خود خبر بدهید.", // = c.apk.o1
-    'be.c.apk.o2': "عیب را پنهان کنید، فقط برای keuring.", // nieuw, nalezen
+    'be.c.apk.o2': "عیب را پنهان کنید، فقط برای keuring.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o3': "انجامش بدهید: مشتری پول می‌دهد.", // = c.apk.o3
-    'be.c.apk.w': "keuring چک می‌کند که موتر مصئون باشد. یک عیب پنهان، دریور و مردم دیگر را به خطر می‌اندازد.", // nieuw, nalezen
+    'be.c.apk.w': "keuring چک می‌کند که موتر مصئون باشد. یک عیب پنهان، دریور و مردم دیگر را به خطر می‌اندازد.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pt: Gloss = {
@@ -180,36 +180,36 @@ export const ro: Gloss = {
 
 export const so: Gloss = {
     'be.l.apk': "Baaritaanka farsamada baabuurka", // = l.apk
-    'be.w.apk': "baaritaanka farsamada baabuurka (de keuring: baaritaanka rasmiga ah ee hubiya in baabuurku waddada ku ammaan yahay, oo lagu sameeyo keuringscentrum)", // nieuw, nalezen
-    'be.w.keurmeester': "baaraha (de keurder: wuxuu sameeyaa baaritaanka baabuurka)", // nieuw, nalezen
+    'be.w.apk': "baaritaanka farsamada baabuurka (de keuring: baaritaanka rasmiga ah ee hubiya in baabuurku waddada ku ammaan yahay, oo lagu sameeyo keuringscentrum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.keurmeester': "baaraha (de keurder: wuxuu sameeyaa baaritaanka baabuurka)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.knipperlicht': "nalka isbeddelka (nalka libiqsada marka aad leexanayso)", // = w.knipperlicht
-    'be.s.apk.1': "Baabuurkan berri ayaa baaritaanka la geynayaa.", // nieuw, nalezen
+    'be.s.apk.1': "Baabuurkan berri ayaa baaritaanka la geynayaa.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.apk.2': "Nalka isbeddelka midig ma shaqaynayo.", // = s.apk.2
     'be.c.apk': "Baaraha ayaa go’aamiya, ma aha macmiilka", // = c.apk
-    'be.c.apk.b': "Beljamka, baaritaanka baabuurka (de keuring) laguma sameeyo garaashka, laakiin waxaa lagu sameeyaa keuringscentrum. Keuring ka hor, baabuurka ayaad hubisaa: nalalka oo dhan, taayirada, bareegyada, masaxayaasha iyo hoonka. Qor waxa khaldan, oo hagaaji kaliya marka macmiilku ogolaado. Keuringscentrum-ka, baaraha (de keurder) ayaa go’aamiya in baabuurku gudbo. Weligaa cillad ha qarin, weligaana ha samayn dayactir kaliya keuring u shaqeeya: keuring wuxuu u jiraa in baabuurta waddada ku jirta ay ammaan ahaadaan. Baabuurka ma la diiday? Keuringsbewijs (warqadda keuring) ayaa sheegaysa waxa la hagaajinayo, dayactirka kadibna baabuurku wuxuu dib ugu noqdaa herkeuring. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
-    'be.c.apk.p': "Maxay warqadda baaritaanku sheegaysaa?", // nieuw, nalezen
-    'be.c.apk.s': "Keuring ka hor, macmiil ayaa yidhi: “Kaliya hubi inuu gudbo. Cidna ma arki doonto.” Maxaad samaynaysaa?", // nieuw, nalezen
+    'be.c.apk.b': "Beljiyam, baaritaanka baabuurka (de keuring) laguma sameeyo garaashka, laakiin waxaa lagu sameeyaa keuringscentrum. Keuring ka hor, baabuurka ayaad hubisaa: nalalka oo dhan, taayirada, bareegyada, masaxayaasha iyo hoonka. Qor waxa khaldan, oo hagaaji kaliya marka macmiilku ogolaado. Keuringscentrum-ka, baaraha (de keurder) ayaa go’aamiya in baabuurku gudbo. Weligaa cillad ha qarin, weligaana ha samayn dayactir kaliya keuring u shaqeeya: keuring wuxuu u jiraa in baabuurta waddada ku jirta ay ammaan ahaadaan. Baabuurka ma la diiday? Keuringsbewijs (warqadda keuring) ayaa sheegaysa waxa la hagaajinayo, dayactirka kadibna baabuurku wuxuu dib ugu noqdaa herkeuring. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.apk.p': "Maxay warqadda baaritaanku sheegaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.s': "Keuring ka hor, macmiil ayaa yidhi: “Kaliya hubi inuu gudbo. Cidna ma arki doonto.” Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o1': "Maya dheh, oo u sheeg madaxaaga.", // = c.apk.o1
-    'be.c.apk.o2': "Qari cilladda, kaliya keuring darteed.", // nieuw, nalezen
+    'be.c.apk.o2': "Qari cilladda, kaliya keuring darteed.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o3': "Samee: macmiilka ayaa lacagta bixinaya.", // = c.apk.o3
-    'be.c.apk.w': "Keuring wuxuu hubiyaa in baabuurku ammaan yahay. Cillad la qariyay waxay khatar gelisaa darawalka iyo dadka kale.", // nieuw, nalezen
+    'be.c.apk.w': "Keuring wuxuu hubiyaa in baabuurku ammaan yahay. Cillad la qariyay waxay khatar gelisaa darawalka iyo dadka kale.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ti: Gloss = {
     'be.l.apk': "ቴክኒካዊ ምርመራ መኪና", // = l.apk
-    'be.w.apk': "ቴክኒካዊ ምርመራ መኪና (de keuring: መኪና ኣብ ጽርግያ ውሕስቲ ምዃና ዘረጋግጽ ወግዓዊ ምርመራ፡ ኣብ keuringscentrum)", // nieuw, nalezen
-    'be.w.keurmeester': "መርማሪ (de keurder: ቴክኒካዊ ምርመራ መኪና ዝገብር)", // nieuw, nalezen
+    'be.w.apk': "ቴክኒካዊ ምርመራ መኪና (de keuring: መኪና ኣብ ጽርግያ ውሕስቲ ምዃና ዘረጋግጽ ወግዓዊ ምርመራ፡ ኣብ keuringscentrum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.keurmeester': "መርማሪ (de keurder: ቴክኒካዊ ምርመራ መኪና ዝገብር)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.knipperlicht': "ፍሬቻ (መኪና ክትጥውይ ከላ ዝበልጭ መብራህቲ)", // = w.knipperlicht
-    'be.s.apk.1': "እዛ መኪና ጽባሕ ናብ ምርመራ ትኸይድ።", // nieuw, nalezen
+    'be.s.apk.1': "እዛ መኪና ጽባሕ ናብ ምርመራ ትኸይድ።", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.apk.2': "የማናይ ፍሬቻ ኣይሰርሕን እዩ።", // = s.apk.2
     'be.c.apk': "መርማሪ እዩ ዝውስን፡ ዓሚል ኣይኮነን", // = c.apk
-    'be.c.apk.b': { m: "ኣብ ቤልጅዩም ቴክኒካዊ ምርመራ መኪና (de keuring) ኣብ ጋራጅ ኣይኮነን ዝግበር፡ ኣብ keuringscentrum እዩ። ቅድሚ keuring ነታ መኪና ትፍትሻ፡ ኩሎም መብራህቲ፡ ጎማታት፡ ፍሬናት፡ መጽረዪ መስትያትን ጥሩምባን። ዝተበላሸወ ጽሓፍ፡ ዓሚል እንተ ተሰማሚዑ ጥራይ ድማ ጽገን። ኣብ keuringscentrum፡ መኪና ትሓልፍ እንተ ኾይና መርማሪ (de keurder) እዩ ዝውስን። ጉድለት ፈጺምካ ኣይትሕባእ፡ ንkeuring ጥራይ ዝሰርሕ ጽገና ድማ ፈጺምካ ኣይትግበር፡ keuring ዘሎ መካይን ኣብ ጽርግያ ውሑሳት ምእንቲ ክኾና እዩ። መኪና ወዲቓ ዶ? ኣብ keuringsbewijs (ወረቐት keuring) እንታይ ክጽገን ከም ዘለዎ ተጻሒፉ ኣሎ፡ ድሕሪ ጽገና ድማ መኪና ንherkeuring ትምለስ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕካ እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኻ ሕተት።", f: "ኣብ ቤልጅዩም ቴክኒካዊ ምርመራ መኪና (de keuring) ኣብ ጋራጅ ኣይኮነን ዝግበር፡ ኣብ keuringscentrum እዩ። ቅድሚ keuring ነታ መኪና ትፍትሽያ፡ ኩሎም መብራህቲ፡ ጎማታት፡ ፍሬናት፡ መጽረዪ መስትያትን ጥሩምባን። ዝተበላሸወ ጽሓፊ፡ ዓሚል እንተ ተሰማሚዑ ጥራይ ድማ ጽገኒ። ኣብ keuringscentrum፡ መኪና ትሓልፍ እንተ ኾይና መርማሪ (de keurder) እዩ ዝውስን። ጉድለት ፈጺምኪ ኣይትሕብኢ፡ ንkeuring ጥራይ ዝሰርሕ ጽገና ድማ ፈጺምኪ ኣይትግበሪ፡ keuring ዘሎ መካይን ኣብ ጽርግያ ውሑሳት ምእንቲ ክኾና እዩ። መኪና ወዲቓ ዶ? ኣብ keuringsbewijs (ወረቐት keuring) እንታይ ክጽገን ከም ዘለዎ ተጻሒፉ ኣሎ፡ ድሕሪ ጽገና ድማ መኪና ንherkeuring ትምለስ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኪ እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኺ ሕተቲ።", x: "ኣብ ቤልጅዩም ቴክኒካዊ ምርመራ መኪና (de keuring) ኣብ ጋራጅ ኣይኮነን ዝግበር፡ ኣብ keuringscentrum እዩ። ቅድሚ keuring ነታ መኪና ትፍትሽዋ፡ ኩሎም መብራህቲ፡ ጎማታት፡ ፍሬናት፡ መጽረዪ መስትያትን ጥሩምባን። ዝተበላሸወ ጽሓፉ፡ ዓሚል እንተ ተሰማሚዑ ጥራይ ድማ ጽገኑ። ኣብ keuringscentrum፡ መኪና ትሓልፍ እንተ ኾይና መርማሪ (de keurder) እዩ ዝውስን። ጉድለት ፈጺምኩም ኣይትሕብኡ፡ ንkeuring ጥራይ ዝሰርሕ ጽገና ድማ ፈጺምኩም ኣይትግበሩ፡ keuring ዘሎ መካይን ኣብ ጽርግያ ውሑሳት ምእንቲ ክኾና እዩ። መኪና ወዲቓ ዶ? ኣብ keuringsbewijs (ወረቐት keuring) እንታይ ክጽገን ከም ዘለዎ ተጻሒፉ ኣሎ፡ ድሕሪ ጽገና ድማ መኪና ንherkeuring ትምለስ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኩም እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኹም ሕተቱ።" }, // nieuw, nalezen
-    'be.c.apk.p': "ኣብ ወረቐት ምርመራ እንታይ ተጻሒፉ ኣሎ?", // nieuw, nalezen
-    'be.c.apk.s': { m: "ቅድሚ keuring ሓደ ዓሚል «ክትሓልፍ ጥራይ ግበሩ። ዝርኢ የለን።» ይብለካ። እንታይ ትገብር?", f: "ቅድሚ keuring ሓደ ዓሚል «ክትሓልፍ ጥራይ ግበሩ። ዝርኢ የለን።» ይብለኪ። እንታይ ትገብሪ?", x: "ቅድሚ keuring ሓደ ዓሚል «ክትሓልፍ ጥራይ ግበሩ። ዝርኢ የለን።» ይብለኩም። እንታይ ትገብሩ?" }, // nieuw, nalezen
+    'be.c.apk.b': { m: "ኣብ ቤልጅዩም ቴክኒካዊ ምርመራ መኪና (de keuring) ኣብ ጋራጅ ኣይኮነን ዝግበር፡ ኣብ keuringscentrum እዩ። ቅድሚ keuring ነታ መኪና ትፍትሻ፡ ኩሎም መብራህቲ፡ ጎማታት፡ ፍሬናት፡ መጽረዪ መስትያትን ጥሩምባን። ዝተበላሸወ ጽሓፍ፡ ዓሚል እንተ ተሰማሚዑ ጥራይ ድማ ጽገን። ኣብ keuringscentrum፡ መኪና ትሓልፍ እንተ ኾይና መርማሪ (de keurder) እዩ ዝውስን። ጉድለት ፈጺምካ ኣይትሕባእ፡ ንkeuring ጥራይ ዝሰርሕ ጽገና ድማ ፈጺምካ ኣይትግበር፡ keuring ዘሎ መካይን ኣብ ጽርግያ ውሑሳት ምእንቲ ክኾና እዩ። መኪና ወዲቓ ዶ? ኣብ keuringsbewijs (ወረቐት keuring) እንታይ ክጽገን ከም ዘለዎ ተጻሒፉ ኣሎ፡ ድሕሪ ጽገና ድማ መኪና ንherkeuring ትምለስ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕካ እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኻ ሕተት።", f: "ኣብ ቤልጅዩም ቴክኒካዊ ምርመራ መኪና (de keuring) ኣብ ጋራጅ ኣይኮነን ዝግበር፡ ኣብ keuringscentrum እዩ። ቅድሚ keuring ነታ መኪና ትፍትሽያ፡ ኩሎም መብራህቲ፡ ጎማታት፡ ፍሬናት፡ መጽረዪ መስትያትን ጥሩምባን። ዝተበላሸወ ጽሓፊ፡ ዓሚል እንተ ተሰማሚዑ ጥራይ ድማ ጽገኒ። ኣብ keuringscentrum፡ መኪና ትሓልፍ እንተ ኾይና መርማሪ (de keurder) እዩ ዝውስን። ጉድለት ፈጺምኪ ኣይትሕብኢ፡ ንkeuring ጥራይ ዝሰርሕ ጽገና ድማ ፈጺምኪ ኣይትግበሪ፡ keuring ዘሎ መካይን ኣብ ጽርግያ ውሑሳት ምእንቲ ክኾና እዩ። መኪና ወዲቓ ዶ? ኣብ keuringsbewijs (ወረቐት keuring) እንታይ ክጽገን ከም ዘለዎ ተጻሒፉ ኣሎ፡ ድሕሪ ጽገና ድማ መኪና ንherkeuring ትምለስ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኪ እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኺ ሕተቲ።", x: "ኣብ ቤልጅዩም ቴክኒካዊ ምርመራ መኪና (de keuring) ኣብ ጋራጅ ኣይኮነን ዝግበር፡ ኣብ keuringscentrum እዩ። ቅድሚ keuring ነታ መኪና ትፍትሽዋ፡ ኩሎም መብራህቲ፡ ጎማታት፡ ፍሬናት፡ መጽረዪ መስትያትን ጥሩምባን። ዝተበላሸወ ጽሓፉ፡ ዓሚል እንተ ተሰማሚዑ ጥራይ ድማ ጽገኑ። ኣብ keuringscentrum፡ መኪና ትሓልፍ እንተ ኾይና መርማሪ (de keurder) እዩ ዝውስን። ጉድለት ፈጺምኩም ኣይትሕብኡ፡ ንkeuring ጥራይ ዝሰርሕ ጽገና ድማ ፈጺምኩም ኣይትግበሩ፡ keuring ዘሎ መካይን ኣብ ጽርግያ ውሑሳት ምእንቲ ክኾና እዩ። መኪና ወዲቓ ዶ? ኣብ keuringsbewijs (ወረቐት keuring) እንታይ ክጽገን ከም ዘለዎ ተጻሒፉ ኣሎ፡ ድሕሪ ጽገና ድማ መኪና ንherkeuring ትምለስ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኩም እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኹም ሕተቱ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.p': "ኣብ ወረቐት ምርመራ እንታይ ተጻሒፉ ኣሎ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.s': { m: "ቅድሚ keuring ሓደ ዓሚል «ክትሓልፍ ጥራይ ግበሩ። ዝርኢ የለን።» ይብለካ። እንታይ ትገብር?", f: "ቅድሚ keuring ሓደ ዓሚል «ክትሓልፍ ጥራይ ግበሩ። ዝርኢ የለን።» ይብለኪ። እንታይ ትገብሪ?", x: "ቅድሚ keuring ሓደ ዓሚል «ክትሓልፍ ጥራይ ግበሩ። ዝርኢ የለን።» ይብለኩም። እንታይ ትገብሩ?" }, // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o1': { m: "ኣይፋል በል፡ ንተቖጻጻሪኻ ድማ ንገር።", f: "ኣይፋል በሊ፡ ንተቖጻጻሪኺ ድማ ንገሪ።", x: "ኣይፋል በሉ፡ ንተቖጻጻሪኹም ድማ ንገሩ።" }, // = c.apk.o1
-    'be.c.apk.o2': { m: "ነቲ ጉድለት ሕባእ፡ ንkeuring ጥራይ።", f: "ነቲ ጉድለት ሕብኢ፡ ንkeuring ጥራይ።", x: "ነቲ ጉድለት ሕብኡ፡ ንkeuring ጥራይ።" }, // nieuw, nalezen
+    'be.c.apk.o2': { m: "ነቲ ጉድለት ሕባእ፡ ንkeuring ጥራይ።", f: "ነቲ ጉድለት ሕብኢ፡ ንkeuring ጥራይ።", x: "ነቲ ጉድለት ሕብኡ፡ ንkeuring ጥራይ።" }, // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o3': { m: "ግበሮ፡ ዓሚል እዩ ዝኸፍል።", f: "ግበርዮ፡ ዓሚል እዩ ዝኸፍል።", x: "ግበርዎ፡ ዓሚል እዩ ዝኸፍል።" }, // = c.apk.o3
-    'be.c.apk.w': "keuring መኪና ውሕስቲ ምዃና የረጋግጽ። ዝተሓብአ ጉድለት ንመራሒ መኪናን ንኻልኦት ሰባትን ኣብ ሓደጋ የእቱ።", // nieuw, nalezen
+    'be.c.apk.w': "keuring መኪና ውሕስቲ ምዃና የረጋግጽ። ዝተሓብአ ጉድለት ንመራሒ መኪናን ንኻልኦት ሰባትን ኣብ ሓደጋ የእቱ።", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {

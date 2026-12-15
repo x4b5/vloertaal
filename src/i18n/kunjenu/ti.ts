@@ -18,9 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "ናብ መን ክቐርብ ከም ዘለኒ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "ከም ዘይተረደኣኒ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "ሓደ ሰብ ቀስ ኢሉ ክዛረብ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "ቁጽርታት ክሳብ ዕስራ ክርድኦምን ክብሎምን ይኽእል እየ።", // nieuw, nalezen
-    'kjn.u.basis.2': "መን ምዃነይን እንታይ ከም ዘለኒን ክብል ይኽእል እየ።", // nieuw, nalezen
-    'kjn.u.basis.3': "እንታይ ክገብር ከም ዘለኒ፡ እንታይ ከም ዝፍቀደለይን እንታይ ከም ዝደሊን ክብል ይኽእል እየ።", // nieuw, nalezen
+    'kjn.u.basis.1': "ቁጽርታት ክሳብ ዕስራ ክርድኦምን ክብሎምን ይኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.2': "መን ምዃነይን እንታይ ከም ዘለኒን ክብል ይኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.3': "እንታይ ክገብር ከም ዘለኒ፡ እንታይ ከም ዝፍቀደለይን እንታይ ከም ዝደሊን ክብል ይኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.do.1': "ከም «Zet het neer» ዝኣመሰለ ሓጺር መምርሒ ክርድኦ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "ሓደ ዕማም ከም ዝወዳእኩ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "ሓደ ሰብ ክጽሕፎ ወይ ከርእየኒ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
@@ -34,7 +34,7 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "ከም «Pas op!» ዝኣመሰለ መጠንቀቕታ ክርድኦ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "ገና ዘይተማሃርክዎ ነገር ከም ዘሎ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "ገለ ነገር ኣዝዩ ከቢድ ምስ ዝኸውን ሓገዝ ክሓትት እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.safety.3': "ገለ ነገር ኣዝዩ ከቢድ ምስ ዝኸውን ሓገዝ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.1': "መጥፋእቲ ሓዊ ኣበይ ከም ዘሎ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "ሓደጋ ክሕብር እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "እንታይ ተመኩሮ ከም ዘለኒ ክነግር እኽእል እየ።", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
@@ -186,7 +186,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "ብዛዕባ ምልክታት ድሕንነትን ሓዊን ገለ ቃላት ክፈልጥ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "ሓደ ፍርያት መርዛም እንተ ኾይኑ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "ንሓደ ብጻይ ስራሕ ነቲ መሳልል ክሕዘለይ ክሓቶ እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.safework.3': "ንሓደ ብጻይ ስራሕ ነቲ መሳልል ክሕዘለይ ክሓቶ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "እቲ ጸቕጢ ካብ ዓቐኑ ንላዕሊ ምዃኑ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "ኣብ ምርኽኻብ እንታይ ከም ዘጋጠመ ክነግር እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
@@ -197,34 +197,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "ብዘይ ስልጠና ሪች ትራክ ከም ዘይዝውር ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "ካብ ሓደ ጥረ ነገር ክንደይ ክኣቱ ከም ዘለዎ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': "እንታይ ከም ዝገበርኩ ክብል እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.past.2': "እንታይ ከም ዘጋጠመ ክነግር እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.past.1': "እንታይ ከም ዝገበርኩ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "እንታይ ከም ዘጋጠመ ክነግር እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': "ስለምንታይ ከም ዝደንጎኹ ክብል እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.reason.2': "ሓደ ነገር ስለምንታይ ክግበር ከም ዘለዎ ክሓትት እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.reason.1': "ስለምንታይ ከም ዝደንጎኹ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "ሓደ ነገር ስለምንታይ ክግበር ከም ዘለዎ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "ንበጻሒ መገዲ ከርእዮ እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.customers.2': "ዓሚል ክጠርዕ ከሎ ብህድኣት መልሲ ክህብ እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.customers.1': "ንበጻሒ መገዲ ከርእዮ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "ዓሚል ክጠርዕ ከሎ ብህድኣት መልሲ ክህብ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "መስተዪ ገንዳ ከም ዝተሰብረ ክብል እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.livestock.2': "ኣየነይቲ ላም መድሃኒት ከም እትወስድ ክሓትት እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.animalcare.1': "ኣብ ሕሙም እንስሳ ዝርእዮ ክገልጽ እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.animalcare.2': "ንዋና ከመይ ከም ዝነበረ ክነግሮ እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.livestock.1': "መስተዪ ገንዳ ከም ዝተሰብረ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "ኣየነይቲ ላም መድሃኒት ከም እትወስድ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "ኣብ ሕሙም እንስሳ ዝርእዮ ክገልጽ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "ንዋና ከመይ ከም ዝነበረ ክነግሮ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "ንጋሻ ክፍሉ መዓስ ከጽርዮ ከም ዘለኒ ክሓትት እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.hotel.2': "ገለ ነገር ኣበይ ከም ዝረኸብኩ ክብል እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.recreation.1': "ንበጻሒ ገለ ነገር ከም ዘይፍቀድ ብሕያውነት ከረድእ እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.recreation.2': "ቈልዓ እንታይ ከም ዝተኸደነ ክብል እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.hotel.1': "ንጋሻ ክፍሉ መዓስ ከጽርዮ ከም ዘለኒ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': "ገለ ነገር ኣበይ ከም ዝረኸብኩ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "ንበጻሒ ገለ ነገር ከም ዘይፍቀድ ብሕያውነት ከረድእ እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.2': "ቈልዓ እንታይ ከም ዝተኸደነ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "ንዓሚል እንታይ ክገብር ምዃነይ ክገልጸሉ ይኽእል እየ።", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "ጸቕጢ ማይ ኣዝዩ ትሑት ምዃኑ ክብል ይኽእል እየ።", // nieuw, nalezen
-    'kjn.u.evbike.1': "ፍቓድ ከም ዘይብለይ ክብል ይኽእል እየ።", // nieuw, nalezen
-    'kjn.u.evbike.2': "ሓንቲ መኪና ካብ ቴክኒካዊ ምርመራ ሓሊፋ እንተ ኾይና ክሓትት ይኽእል እየ።", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "ንዓሚል እንታይ ክገብር ምዃነይ ክገልጸሉ ይኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.homeinstall.2': "ጸቕጢ ማይ ኣዝዩ ትሑት ምዃኑ ክብል ይኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.1': "ፍቓድ ከም ዘይብለይ ክብል ይኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.2': "ሓንቲ መኪና ካብ ቴክኒካዊ ምርመራ ሓሊፋ እንተ ኾይና ክሓትት ይኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "ጽዕነት ምስቲ ወረቐት ኣቕሓ ይሰማማዕ እንተ ኾይኑ ክሓትት እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.foodintake.2': "ማሽን ቅድም ክጠፍእ ከም ዘለዎ ክብል እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.stock.1': "እቲ ክዝና ቅኑዕ ከም ዘይኮነ ክብል እኽእል እየ።", // nieuw, nalezen
-    'kjn.u.stock.2': "መልእኽቲ ጌጋ እንታይ ማለት ምዃኑ ክሓትት እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.foodintake.1': "ጽዕነት ምስቲ ወረቐት ኣቕሓ ይሰማማዕ እንተ ኾይኑ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "ማሽን ቅድም ክጠፍእ ከም ዘለዎ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.1': "እቲ ክዝና ቅኑዕ ከም ዘይኮነ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "መልእኽቲ ጌጋ እንታይ ማለት ምዃኑ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

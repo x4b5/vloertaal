@@ -45,19 +45,19 @@ const t: CultureTranslation = {
     'c.pbgk.a': 'ደሓን እየ፡ ግን ቆሪሩኒ ኣሎ።',
     'c.pbgk.a.why': 'ከመይ ከም ዘሎ ተሓቲቱ፡ መልስን ከመይ ከም ዝስምዖን።',
     // The fourth lesson (5 December 2026): l.vowels.
-    'l.vowels': "i ወይ ie፡ o ወይ oo፡ e ወይ ee", // nieuw, nalezen
-    'w.kl.vis': "ዓሳ", // nieuw, nalezen
-    'w.kl.vies': "ረሳሕ", // nieuw, nalezen
-    'w.kl.rok': "ጉና (ክዳን ደቂ ኣንስትዮ)", // nieuw, nalezen
-    'w.kl.rook': "ትኪ", // nieuw, nalezen
-    'w.kl.pen': "ብርዒ", // nieuw, nalezen
-    'w.kl.peen': "ካሮት", // nieuw, nalezen
-    's.vowels.1': { m: "ኣእዳውካ ተሓጸብ። ረሲሐን ኣለዋ።", f: "ኣእዳውኪ ተሓጸቢ። ረሲሐን ኣለዋ።", x: "ኣእዳውኩም ተሓጸቡ። ረሲሐን ኣለዋ።" }, // nieuw, nalezen
-    's.vowels.2': "ኣብ ጥቓ እቲ ማሽን ትኪ ይርኢ ኣለኹ።", // nieuw, nalezen
-    's.vowels.3': { m: "ንዓይ ዝኸውን ብርዒ ኣለካ ዶ?", f: "ንዓይ ዝኸውን ብርዒ ኣለኪ ዶ?", x: "ንዓይ ዝኸውን ብርዒ ኣለኩም ዶ?" }, // nieuw, nalezen
-    'c.vowels.q': "ሎሚ እንታይ ኢና ንበልዕ?", // nieuw, nalezen
-    'c.vowels.a': "ዓሳ ምስ ካሮትን ድንሽን ኢና ንበልዕ።", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.vowels.a.why': "ምሳሕ እንታይ ከም ዘሎ ተሓቲቱ፡ እቲ መግቢ፡ ብውሑዳት ቃላት።", // nieuw, nalezen
+    'l.vowels': "i ወይ ie፡ o ወይ oo፡ e ወይ ee", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vis': "ዓሳ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vies': "ረሳሕ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rok': "ጉና (ክዳን ደቂ ኣንስትዮ)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rook': "ትኪ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.pen': "ብርዒ", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.peen': "ካሮት", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.1': { m: "ኣእዳውካ ተሓጸብ። ረሲሐን ኣለዋ።", f: "ኣእዳውኪ ተሓጸቢ። ረሲሐን ኣለዋ።", x: "ኣእዳውኩም ተሓጸቡ። ረሲሐን ኣለዋ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.2': "ኣብ ጥቓ እቲ ማሽን ትኪ እርኢ ኣለኹ።", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.vowels.3': { m: "ንዓይ ዝኸውን ብርዒ ኣለካ ዶ?", f: "ንዓይ ዝኸውን ብርዒ ኣለኪ ዶ?", x: "ንዓይ ዝኸውን ብርዒ ኣለኩም ዶ?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.q': "ሎሚ እንታይ ኢና ንበልዕ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a': "ዓሳ ምስ ካሮትን ድንሽን ኢና ንበልዕ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a.why': "ምሳሕ እንታይ ከም ዘሎ ተሓቲቱ፡ እቲ መግቢ፡ ብውሑዳት ቃላት።", // nieuw, nalezen // nagelezen AI 15 dec
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'ኣፍ ክፉት እዩ፣ ካብ «aa» ቁሩብ ውሑድ። ልሳን ናብ ድሕሪት ይኸይድ። ድምጹ ሓጺር እዩ።', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'ኣፍ ብዙሕ ክፉት እዩ። ከናፍር ፈኲሶም ኣለዉ። ልሳን ታሕቲ ጽፍሕ ኢሉ ኣሎ።', // nieuw, nalezen // nagelezen AI 28 nov

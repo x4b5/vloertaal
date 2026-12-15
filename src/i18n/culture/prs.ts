@@ -16,7 +16,7 @@ const t: CultureTranslation = {
     'c.je': '«jij» یا «u»؟',
     'c.je.b': 'در کار بیشتر مردم به یکدیگر «jij» (تو، غیررسمی) می‌گویند، اکثراً به آمر هم. اگر مطمئن نیستید، با «u» (شما، رسمی) شروع کنید و ببینید دیگران چه می‌کنند. «jij» گفتن اینجا بی‌ادبی نیست.',
     'c.je.p': 'می‌توانم به شما «jij» بگویم؟',
-    'c.je.s': 'سرپرست نو شما می‌گوید: «Zeg maar jij, hoor!». منظورش چیست؟', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.je.s': 'سرپرست نو شما می‌گوید: «Zeg maar jij, hoor!». منظورش چیست؟', // nieuw, nalezen // nagelezen AI 15 dec
     'c.je.o1': 'او می‌خواهد که به او «jij» بگویید.',
     'c.je.o2': 'او از شما می‌خواهد که چیزی بگویید.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.je.o3': 'او می‌خواهد که مؤدبانه‌تر گپ بزنید.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -24,7 +24,7 @@ const t: CultureTranslation = {
     'c.names': 'نام اول و دست دادن',
     'c.names.b': 'در روز اول، کوتاه دست بدهید، به طرف نگاه کنید و نام اول خود را بگویید. همکاران و آمرها معمولاً یکدیگر را به نام اول صدا می‌کنند.',
     'c.names.p': 'سلام، من هنک هستم. من اینجا نو هستم.',
-    'c.names.s': 'یک همکار پیش شما می‌آید: «Hoi, ik ben Mark». شما چه می‌کنید؟', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.names.s': 'یک همکار پیش شما می‌آید: «Hoi, ik ben Mark». شما چه می‌کنید؟', // nieuw, nalezen // nagelezen AI 15 dec
     'c.names.o1': 'دست بدهید و نام خود را بگویید.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.names.o2': 'سر خود را تکان بدهید، لبخند بزنید و منتظر سوال بمانید.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.names.o3': 'دست بدهید و او را «meneer» (آقا) صدا کنید.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -80,32 +80,32 @@ const t: CultureTranslation = {
     'c.notyet': 'هنوز یاد نگرفته‌اید؟ بگویید',
     'c.notyet.b': 'کمپنی‌ای که در آن کار می‌کنید باید برای شما توضیح بدهد که کار خود را چطور مصئون انجام بدهید. با ماشین یا فورک‌لیفتی که کسی کار با آن را به شما یاد نداده، کار نکنید. گفتن «Dit heb ik nog niet geleerd» اینجا عادی است: نشان می‌دهد که شما مصئون کار می‌کنید.',
     'c.notyet.p': 'این را هنوز یاد نگرفته‌ام. می‌توانید برایم نشان بدهید؟',
-    'c.notyet.s': 'یک صبح پرکار. سرپرست شما می‌گوید: «Pak jij even de heftruck? Het is makkelijk». شما هیچ وقت فورک‌لیفت نرانده‌اید. چه می‌کنید؟', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.notyet.s': 'یک صبح پرکار. سرپرست شما می‌گوید: «Pak jij even de heftruck? Het is makkelijk». شما هیچ وقت فورک‌لیفت نرانده‌اید. چه می‌کنید؟', // nieuw, nalezen // nagelezen AI 15 dec
     'c.notyet.o1': 'بگویید که آن را یاد نگرفته‌اید. آموزش بخواهید.',
     'c.notyet.o2': 'فقط همین یک بار، آهسته و با احتیاط برانید.',
     'c.notyet.o3': 'بگویید «ja» و امیدوار باشید که خوب بگذرد.',
     'c.notyet.w': 'فورک‌لیفت بدون آموزش خطرناک است، برای شما و برای دیگران. خواستن آموزش یا کار دیگر عادی است، حتی وقتی کار زیاد است.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift': "خیلی سنگین است؟ کمک بخواهید", // nieuw, nalezen
-    'c.lift.b': "بلند کردن بار به شکل غلط یکی از دلایل عام کمردردی در کار است. زانوهای خود را خم کنید، کمر خود را راست نگه دارید و بار را نزدیک خود نگه دارید. بدن خود را پیچ ندهید: با پاهای خود دور بخورید. هیچ وزنی همیشه مصئون نیست: یک قطی سبک هم اگر آن را زیاد بلند کنید می‌تواند به کمر شما آسیب برساند. خیلی سنگین یا خیلی کلان است؟ از کراچی دستی یا یک وسیلهٔ کمکی دیگر استفاده کنید، یا آن را با کس دیگری بلند کنید. کمپنی باید در صورت نیاز وسایل کمکی به شما بدهد و توضیح بدهد که بار را چطور بلند کنید.", // nieuw, nalezen
-    'c.lift.p': "این برای من تنها خیلی سنگین است. کی می‌تواند یک لحظه کمک کند؟", // nieuw, nalezen
-    'c.lift.s': "یک قطی سنگین باید روی یک قفسهٔ بلند گذاشته شود. شما عجله دارید و کسی نزدیک شما نیست. چه می‌کنید؟", // nieuw, nalezen
-    'c.lift.o1': "صبر کنید تا یک همکار بیاید، یا از چهارپایه یا دستگاه بالابر استفاده کنید.", // nieuw, nalezen
-    'c.lift.o2': "تنها و زود بلندش کنید: فقط یک قطی است.", // nieuw, nalezen
-    'c.lift.o3': "از پایین آن را بالای سر خود تیله کنید.", // nieuw, nalezen
-    'c.lift.w': "یک بار غلط بلند کردن می‌تواند تا چند هفته به کمر شما آسیب برساند. یک دقیقه انتظار برای کمک، از مریض در خانه ماندن زودتر است.", // nieuw, nalezen
-    'c.nearmiss': "گزارش دادن، چغلی کردن نیست", // nieuw, nalezen
-    'c.nearmiss.b': "بسیاری از کمپنی‌ها می‌خواهند از هر شبه‌حادثه خبر شوند: وقتی نزدیک بود حادثه شود، مگر کسی زخمی نشد. شما به سرپرست خود می‌گویید، یا یک فورم یا اپ را پر می‌کنید. موضوع ملامت کردن کسی نیست. کمپنی می‌خواهد بداند که چه چیزی ممکن است خراب شود، تا آن را پیش از اینکه کسی زخمی شود درست کند. اول مردم نزدیک را خبردار کنید. بعد آن را گزارش بدهید.", // nieuw, nalezen
-    'c.nearmiss.p': "شبه‌حادثه را کجا می‌توانم گزارش بدهم؟", // nieuw, nalezen
-    'c.nearmiss.s': "پای یک همکار به یک سیم گیر می‌کند و نزدیک است بیفتد. او می‌خندد و «Niks aan de hand.» می‌گوید. چه می‌کنید؟", // nieuw, nalezen
-    'c.nearmiss.o1': "سیم را جمع کنید و به سرپرست خود بگویید.", // nieuw, nalezen
-    'c.nearmiss.o2': "با او بخندید: کسی زخمی نشد.", // nieuw, nalezen
-    'c.nearmiss.o3': "به آمر بگویید که او بی‌احتیاط راه می‌رود.", // nieuw, nalezen
-    'c.nearmiss.w': "دفعهٔ بعد ممکن است کسی واقعاً بیفتد. گزارش در مورد سیم است، نه در مورد همکار شما: تا کمپنی آنجا را مصئون بسازد.", // nieuw, nalezen
+    'c.lift': "خیلی سنگین است؟ کمک بخواهید", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.b': "بلند کردن بار به شکل غلط یکی از دلایل عام کمردردی در کار است. زانوهای خود را خم کنید، کمر خود را راست نگه دارید و بار را نزدیک خود نگه دارید. بدن خود را پیچ ندهید: با پاهای خود دور بخورید. هیچ وزنی همیشه مصئون نیست: یک قطی سبک هم اگر آن را زیاد بلند کنید می‌تواند به کمر شما آسیب برساند. خیلی سنگین یا خیلی کلان است؟ از کراچی دستی یا یک وسیلهٔ کمکی دیگر استفاده کنید، یا آن را با کس دیگری بلند کنید. کمپنی باید در صورت نیاز وسایل کمکی به شما بدهد و توضیح بدهد که بار را چطور بلند کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.p': "این برای من تنها خیلی سنگین است. کی می‌تواند یک لحظه کمک کند؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.s': "یک قطی سنگین باید روی یک قفسهٔ بلند گذاشته شود. شما عجله دارید و کسی نزدیک شما نیست. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o1': "صبر کنید تا یک همکار بیاید، یا از چهارپایه یا دستگاه بالابر استفاده کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o2': "تنها و زود بلندش کنید: فقط یک قطی است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o3': "از پایین آن را بالای سر خود تیله کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.w': "یک بار غلط بلند کردن می‌تواند تا چند هفته به کمر شما آسیب برساند. یک دقیقه انتظار برای کمک، از مریض در خانه ماندن زودتر است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss': "گزارش دادن، چغلی کردن نیست", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.b': "بسیاری از کمپنی‌ها می‌خواهند از هر شبه‌حادثه خبر شوند: وقتی نزدیک بود حادثه شود، مگر کسی زخمی نشد. شما به سرپرست خود می‌گویید، یا یک فورم یا اپ را پر می‌کنید. موضوع ملامت کردن کسی نیست. کمپنی می‌خواهد بداند که چه چیزی ممکن است خراب شود، تا آن را پیش از اینکه کسی زخمی شود درست کند. اول مردم نزدیک را خبردار کنید. بعد آن را گزارش بدهید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.p': "شبه‌حادثه را کجا می‌توانم گزارش بدهم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.s': "پای یک همکار به یک سیم گیر می‌کند و نزدیک است بیفتد. او می‌خندد و «Niks aan de hand.» می‌گوید. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o1': "سیم را جمع کنید و به سرپرست خود بگویید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o2': "با او بخندید: کسی زخمی نشد.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o3': "به آمر بگویید که او بی‌احتیاط راه می‌رود.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.w': "دفعهٔ بعد ممکن است کسی واقعاً بیفتد. گزارش در مورد سیم است، نه در مورد همکار شما: تا کمپنی آنجا را مصئون بسازد.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct': 'گپ مستقیم بی‌ادبی نیست',
     'c.direct.b': 'همکاران هالندی اکثراً گپ را خیلی مستقیم می‌گویند، مثل «Dat is fout» یا «Doe het zo». معمولاً منظور بد ندارند. شما هم می‌توانید مستقیم باشید، به شرطی که مهربان بمانید.',
     'c.direct.p': 'خوب، پس چطور باید شود؟',
-    'c.direct.s': 'یک همکار می‌گوید: «Nee, dat is fout. Die doos moet daar». شما چه می‌کنید؟', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.direct.s': 'یک همکار می‌گوید: «Nee, dat is fout. Die doos moet daar». شما چه می‌کنید؟', // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct.o1': 'بپرسید که چطور باید شود و قطی را جابه‌جا کنید.',
     'c.direct.o2': 'چند بار معذرت بخواهید: همکار تان قهر است.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.direct.o3': 'چیزی نگویید و جعبه را همان جایی که هست بگذارید.',
@@ -161,7 +161,7 @@ const t: CultureTranslation = {
     'c.clear': 'اول مهم‌ترین چیز را بگویید', // nieuw, nalezen // nagelezen AI 22 nov
     'c.clear.b': 'در بسیاری از زبان‌ها مؤدبانه است که اول تمام قصه را بگویید و گپ اصلی را در آخر. در کار اینجا برعکس است. اول بگویید که چه مشکلی است یا به چه چیز ضرورت دارید. بعد دلیل آن را بگویید. آرام گپ بزنید و بعد از دو یا سه جمله بس کنید، تا طرف مقابل بتواند چیزی بپرسد. در مصاحبهٔ کاری هم: اول جواب، بعد یک مثال. آهسته گپ زدن اینجا بی‌ادبی نیست: به مردم کمک می‌کند که گپ شما را بفهمند.',
     'c.clear.p': 'ببخشید، یک بار دیگر آرام می‌گویم.', // nieuw, nalezen // nagelezen AI 22 nov
-    'c.clear.s': 'شما ۲۰ دقیقه ناوقت به کار می‌رسید. سرپرست شما می‌پرسد: «Wat is er?». چه می‌کنید؟', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.clear.s': 'شما ۲۰ دقیقه ناوقت به کار می‌رسید. سرپرست شما می‌پرسد: «Wat is er?». چه می‌کنید؟', // nieuw, nalezen // nagelezen AI 15 dec
     'c.clear.o1': 'اول بگویید که ناوقت شده‌اید و معذرت بخواهید. بعد بگویید چرا.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.clear.o2': 'هر چیزی را که امروز صبح پیش آمد، از اول قصه کنید.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.clear.o3': 'چیزی نگویید و زود کار را شروع کنید.', // nieuw, nalezen // nagelezen AI 22 nov
@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'این کار را خلاص کردم.',
     's.task.3': 'می‌توانید یک بار دیگر نشان بدهید؟',
     'd.task.q': 'کار شما خلاص شد؟',
-    'd.task.a': 'نزدیک است. پنج دقیقهٔ دیگر ضرورت دارم.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'd.task.a': 'نزدیک است. پنج دقیقهٔ دیگر ضرورت دارم.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.clear': 'کوتاه و واضح', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'کوتاه', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'واضح، روشن', // nieuw, nalezen // nagelezen AI 28 nov
@@ -230,7 +230,7 @@ const t: CultureTranslation = {
     'c.newcolleague': "نشان بدهید، قدم به قدم", // nieuw, nalezen // nagelezen AI 22 nov
     'c.newcolleague.b': "چیزی که در هفته‌های اول برای شما سخت بود، برای یک همکار نو هم سخت است. کار را در قدم‌های کوچک توضیح بدهید: اول این، بعد آن. تیزتر یا بلندتر گپ نزنید: نشان بدهید، و بگذارید که بعد از شما همان کار را بکند. نپرسید «Snap je het?»: بسیاری از مردم بلی می‌گویند، حتی وقتی نفهمیده‌اند. به جای آن بگویید «Laat eens zien» و ببینید. بگویید که چیزها کجاست، مثل تشناب، غذاخوری و دستکش‌ها. صبر داشته باشید (geduld): یاد گرفتن برای همه وقت می‌گیرد.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.newcolleague.p': "آفرین! حالا قدم بعدی.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.newcolleague.s': "شما یک کار را برای یک همکار نو توضیح می‌دهید. او می‌گوید: «Ja, ja, ik snap het». چه می‌کنید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.newcolleague.s': "شما یک کار را برای یک همکار نو توضیح می‌دهید. او می‌گوید: «Ja, ja, ik snap het». چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
     'c.newcolleague.o1': "بگویید «Laat eens zien,» و ببینید که او چطور آن را انجام می‌دهد.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.newcolleague.o2': "بگویید «Goed zo,» و به کار خود برگردید.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.newcolleague.o3': "همه را دوباره توضیح بدهید، تیزتر و بلندتر.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -257,35 +257,35 @@ const t: CultureTranslation = {
     'w.bedoelen': "منظور داشتن", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "پس (برای اطمینان از آنچه شنیدید)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "بیشتر پرسیدن (تا واضح شود)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "پس اول باید قطی‌ها را بشمارم، بعد بسته‌بندی کنم؟", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.listen.1': "پس اول باید قطی‌ها را بشمارم، بعد بسته‌بندی کنم؟", // nieuw, nalezen // nagelezen AI 15 dec
     's.listen.2': "از این کلمه منظور تان چیست؟", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "ببخشید، گپ تان را تمام کنید.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "فردا وقت شروع می‌کنید، ساعت چهار.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "راستی؟ یا شوخی بود؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'l.bodylang': "زبان بدن", // nieuw, nalezen
-    'w.handgeven': "دست دادن", // nieuw, nalezen
-    'w.knikken': "سر تکان دادن (به نشانهٔ تأیید)", // nieuw, nalezen
-    'w.glimlachen': "لبخند زدن، تبسم کردن", // nieuw, nalezen
-    'w.armenoverelkaar': "دست به سینه (دست‌ها روی هم)", // nieuw, nalezen
-    'w.serieus': "جدی (روی جدی)", // nieuw, nalezen
-    'w.lichaamstaal': "زبان بدن", // nieuw, nalezen
-    's.bodylang.1': "سوی شما می‌بینم، چون گوش می‌دهم.", // nieuw, nalezen
-    's.bodylang.2': "جدی معلوم می‌شوم، اما قهر نیستم.", // nieuw, nalezen
-    's.bodylang.3': "با او دست می‌دهم و نام خود را می‌گویم.", // nieuw, nalezen
-    'd.bodylang.q': "قهر هستید؟", // nieuw, nalezen
-    'd.bodylang.a': "نی، اصلاً نی. فقط کمی فکر می‌کنم.", // nieuw, nalezen
-    'l.handsigns': "اشاره‌های دست در جای کار", // nieuw, nalezen
-    'w.gebaar': "اشارهٔ دست، اشاره", // nieuw, nalezen
-    'w.duimomhoog': "شست بالا (یعنی: خوب است، همه چیز درست است)", // nieuw, nalezen
-    'w.zwaaien': "دست تکان دادن", // nieuw, nalezen
-    'w.verstaan': "شنیدن (گپ کسی را درست شنیدن)", // nieuw, nalezen
-    'w.omhoog': "بالا", // nieuw, nalezen
-    'w.omlaag': "پایین", // nieuw, nalezen
-    's.handsigns.1': "اینجا سر و صدا زیاد است. با اشاره‌های دست گپ می‌زنیم.", // nieuw, nalezen
-    's.handsigns.2': "صدای شما را نمی‌شنوم. می‌توانید نشان بدهید؟", // nieuw, nalezen
-    's.handsigns.3': "دست بالا یعنی ایست. شست بالا یعنی: همه چیز خوب است.", // nieuw, nalezen
-    'd.handsigns.q': "اینجا از کدام اشاره‌ها استفاده می‌کنید؟", // nieuw, nalezen
-    'd.handsigns.a': "دست بالا یعنی ایست. باقی را کمی بعد به شما نشان می‌دهم.", // nieuw, nalezen
+    'l.bodylang': "زبان بدن", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handgeven': "دست دادن", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knikken': "سر تکان دادن (به نشانهٔ تأیید)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.glimlachen': "لبخند زدن، تبسم کردن", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.armenoverelkaar': "دست به سینه (دست‌ها روی هم)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.serieus': "جدی (روی جدی)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lichaamstaal': "زبان بدن", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.1': "سوی شما می‌بینم، چون گوش می‌دهم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.2': "جدی معلوم می‌شوم، اما قهر نیستم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.3': "با او دست می‌دهم و نام خود را می‌گویم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.q': "قهر هستید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.a': "نی، اصلاً نی. فقط کمی فکر می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handsigns': "اشاره‌های دست در جای کار", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebaar': "اشارهٔ دست، اشاره", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.duimomhoog': "شست بالا (یعنی: خوب است، همه چیز درست است)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zwaaien': "دست تکان دادن", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verstaan': "شنیدن (گپ کسی را درست شنیدن)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omhoog': "بالا", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlaag': "پایین", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.1': "اینجا سر و صدا زیاد است. با اشاره‌های دست گپ می‌زنیم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.2': "صدای شما را نمی‌شنوم. می‌توانید نشان بدهید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.3': "دست بالا یعنی ایست. شست بالا یعنی: همه چیز خوب است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.q': "اینجا از کدام اشاره‌ها استفاده می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a': "دست بالا یعنی ایست. باقی را کمی بعد به شما نشان می‌دهم.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.calm': "آرام ماندن", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "فکر کردن (دربارهٔ چیزی)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "نفس کشیدن", // nieuw, nalezen // nagelezen AI 28 nov
@@ -374,22 +374,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "فوراً گپ زدن را شروع کنید، تا فراموش نکنید.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "به همه چیز سر تکان بدهید و هیچ نپرسید.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "وقتی گپ او تمام شد، شما تمام کار را می‌دانید. دوباره گفتن نشان می‌دهد که گوش داده‌اید، و او هنوز می‌تواند شما را اصلاح کند.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.bodylang': "بدن شما هم گپ می‌زند", // nieuw, nalezen
-    'c.bodylang.b': "اینجا یک دست دادن کوتاه و یک لبخند، سلام عادی است. سوی کسی که با شما گپ می‌زند ببینید: این نشان می‌دهد که گوش می‌دهید. سر تکان دادن یعنی «می‌شنوم». معنی آن «فهمیدم» نیست. مطمئن نیستید؟ بگویید. دست به سینه بودن یا روی جدی اکثراً به این معنی نیست که کسی قهر است. شاید سردش است، مانده است یا فکر می‌کند. مطمئن نیستید؟ بپرسید: «Is er iets?». وقتی گپ می‌زنید، مردم اکثراً تقریباً به اندازهٔ یک بازو از هم دور می‌ایستند.", // nieuw, nalezen
-    'c.bodylang.p': "سر تکان می‌دهم، اما هنوز نفهمیده‌ام.", // nieuw, nalezen
-    'c.bodylang.s': "یک همکار دست به سینه ایستاده و لبخند نمی‌زند. آیا بالای شما قهر است؟ چه می‌کنید؟", // nieuw, nalezen
-    'c.bodylang.o1': "بپرسید: «Is er iets?»", // nieuw, nalezen
-    'c.bodylang.o2': "تمام روز از او دور بمانید.", // nieuw, nalezen
-    'c.bodylang.o3': "شما هم با قهر سوی او ببینید.", // nieuw, nalezen
-    'c.bodylang.w': "دست به سینه بودن و روی جدی اکثراً معنی خاصی ندارد. شاید سردش است یا فکر می‌کند. وقتی بپرسید، می‌فهمید.", // nieuw, nalezen
-    'c.handsigns': "گپ زدن با دست‌ها", // nieuw, nalezen
-    'c.handsigns.b': "جایی که سر و صدا زیاد است، یا وقتی محافظ گوش می‌پوشید، مردم با دست‌های خود گپ می‌زنند. دست باز رو به بالا یعنی ایست. دستی که سوی شما تکان می‌خورد یعنی بیایید. دست هموار که آهسته پایین می‌رود یعنی آهسته‌تر. شست بالا یعنی خوب است، همه چیز درست است. دست پشت گوش یعنی: صدای شما را نمی‌شنوم. در بعضی کشورها شست بالا بی‌ادبی است. اینجا یعنی: خوب. هر جای کار می‌تواند اشاره‌های خود را داشته باشد، مثلاً برای کرین. بپرسید که اینجا کدام اشاره‌ها استفاده می‌شود. مطمئن نیستید که یک اشاره چه معنی دارد؟ ایستاد شوید و بپرسید.", // nieuw, nalezen
-    'c.handsigns.p': "کدام اشارهٔ دست یعنی ایست؟", // nieuw, nalezen
-    'c.handsigns.s': "یک دریور فورک‌لیفت دست باز خود را سوی شما بالا می‌گیرد. چه می‌کنید؟", // nieuw, nalezen
-    'c.handsigns.o1': "ایستاد شوید و صبر کنید.", // nieuw, nalezen
-    'c.handsigns.o2': "شما هم دست تکان بدهید و به راه خود ادامه بدهید.", // nieuw, nalezen
-    'c.handsigns.o3': "زود از پهلویش بگذرید، از سر راه دور شوید.", // nieuw, nalezen
-    'c.handsigns.w': "دست باز رو به بالا یعنی ایست. شاید دریور چیزی را می‌بیند که شما نمی‌بینید. صبر کنید تا نشان بدهد که می‌توانید بروید.", // nieuw, nalezen
+    'c.bodylang': "بدن شما هم گپ می‌زند", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.b': "اینجا یک دست دادن کوتاه و یک لبخند، سلام عادی است. سوی کسی که با شما گپ می‌زند ببینید: این نشان می‌دهد که گوش می‌دهید. سر تکان دادن یعنی «می‌شنوم». معنی آن «فهمیدم» نیست. مطمئن نیستید؟ بگویید. دست به سینه بودن یا روی جدی اکثراً به این معنی نیست که کسی قهر است. شاید سردش است، مانده است یا فکر می‌کند. مطمئن نیستید؟ بپرسید: «Is er iets?». وقتی گپ می‌زنید، مردم اکثراً تقریباً به اندازهٔ یک بازو از هم دور می‌ایستند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.p': "سر تکان می‌دهم، اما هنوز نفهمیده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.s': "یک همکار دست به سینه ایستاده و لبخند نمی‌زند. آیا بالای شما قهر است؟ چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o1': "بپرسید: «Is er iets?»", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o2': "تمام روز از او دور بمانید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o3': "شما هم با قهر سوی او ببینید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.w': "دست به سینه بودن و روی جدی اکثراً معنی خاصی ندارد. شاید سردش است یا فکر می‌کند. وقتی بپرسید، می‌فهمید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns': "گپ زدن با دست‌ها", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.b': "جایی که سر و صدا زیاد است، یا وقتی محافظ گوش می‌پوشید، مردم با دست‌های خود گپ می‌زنند. دست باز رو به بالا یعنی ایست. دستی که سوی شما تکان می‌خورد یعنی بیایید. دست هموار که آهسته پایین می‌رود یعنی آهسته‌تر. شست بالا یعنی خوب است، همه چیز درست است. دست پشت گوش یعنی: صدای شما را نمی‌شنوم. در بعضی کشورها شست بالا بی‌ادبی است. اینجا یعنی: خوب. هر جای کار می‌تواند اشاره‌های خود را داشته باشد، مثلاً برای کرین. بپرسید که اینجا کدام اشاره‌ها استفاده می‌شود. مطمئن نیستید که یک اشاره چه معنی دارد؟ ایستاد شوید و بپرسید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.p': "کدام اشارهٔ دست یعنی ایست؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.s': "یک دریور فورک‌لیفت دست باز خود را سوی شما بالا می‌گیرد. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o1': "ایستاد شوید و صبر کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o2': "شما هم دست تکان بدهید و به راه خود ادامه بدهید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o3': "زود از پهلویش بگذرید، از سر راه دور شوید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.w': "دست باز رو به بالا یعنی ایست. شاید دریور چیزی را می‌بیند که شما نمی‌بینید. صبر کنید تا نشان بدهد که می‌توانید بروید.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.calm': "آرام بمانید، حتی وقتی سخت است", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "همه گاهی قهر می‌شوند، در کار هم. کسی بالای شما قهر است؟ اول گوش بدهید، و آرام بمانید. لازم نیست فوراً جواب بدهید: «Mag ik even nadenken?». خود تان قهر می‌شوید؟ آهسته نفس بکشید، و بگویید: «Kunnen we straks praten?». بعد وقتی هر دو آرام شدید گپ بزنید. کار خیلی زیاد است؟ بپرسید که اول چه کاری باید انجام شود. چیغ زدن، تهدید یا تیله کردن در کار هیچ وقت قابل قبول نیست. بگویید بس است، و به سرپرست خود خبر بدهید (بیشتر در درس‌های «احترام به همه» و «از حد گذشتن»).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "فکر می‌کنم غلط‌فهمی شده.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -417,7 +417,7 @@ const t: CultureTranslation = {
     'c.getfeedback': "نظر دربارهٔ کار، به کار شما مربوط است", // nieuw, nalezen // nagelezen AI 22 nov
     'c.getfeedback.b': "نظر دربارهٔ کار (feedback) چیزی است که کسی دربارهٔ کار شما می‌گوید: چه خوب پیش می‌رود، و چه می‌تواند بهتر شود. دربارهٔ کار شما است، نه دربارهٔ خود شما. در کار اینجا، این نظر عادی است و برای کمک است. واضح نیست که چه چیز را باید طور دیگر انجام بدهید؟ یک مثال بخواهید. اول گوش بدهید، و فوراً از خود دفاع نکنید. بعد تشکر کنید، و آن را امتحان کنید. خود تان هم می‌توانید نظر بخواهید: «Wat kan ik beter doen?»", // nieuw, nalezen // nagelezen AI 22 nov
     'c.getfeedback.p': "تشکر. می‌توانید یک مثال بدهید؟", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.getfeedback.s': "سرپرست شما به کار شما می‌بیند و می‌گوید: «Dit kan beter». شما نمی‌دانید منظور او چیست. چه می‌کنید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.getfeedback.s': "سرپرست شما به کار شما می‌بیند و می‌گوید: «Dit kan beter». شما نمی‌دانید منظور او چیست. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
     'c.getfeedback.o1': "تشکر کنید، و یک مثال بخواهید.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.getfeedback.o2': "بگویید که واقعاً تمام کوشش خود را کردید.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.getfeedback.o3': "سر تکان بدهید، و دوباره به همان شکل انجام بدهید.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -465,7 +465,7 @@ const t: CultureTranslation = {
     'c.howto.o3': "کار را بس کنید و منتظر بمانید تا کسی بیاید.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.howto.w': "یک نگاه کوتاه همکار، بعدتر کار زیادی را کم می‌کند. و کار را زودتر یاد می‌گیرید.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.mayask': "وقت درست برای پرسیدن", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.mayask.b': "دربارهٔ مصئونیت است، یا همین حالا چیزی می‌تواند خراب شود؟ فوراً بپرسید، حتی وقتی همکار شما مصروف است. عاجل نیست؟ صبر کنید تا همکار شما کار خود را خلاص کند، و بعد بپرسید: «Heb je even tijd?». سوال‌های خرد زیاد دارید؟ آنها را نوشته کنید و یکجا بپرسید. هیچ کس از سوال ناراحت نمی‌شود. یک غلطی بیشتر وقت می‌گیرد.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.mayask.b': "دربارهٔ مصئونیت است، یا همین حالا چیزی می‌تواند خراب شود؟ فوراً بپرسید، حتی وقتی همکار شما مصروف است. عاجل نیست؟ صبر کنید تا همکار شما کار خود را خلاص کند، و بعد بپرسید: «Heb je even tijd?». سوال‌های خرد زیاد دارید؟ آنها را نوشته کنید و یکجا بپرسید. هیچ کس از سوال ناراحت نمی‌شود. یک غلطی بیشتر وقت می‌گیرد.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.mayask.p': "ببخشید که مزاحم می‌شوم. یک لحظه وقت دارید؟", // nieuw, nalezen // nagelezen AI 22 nov
     'c.mayask.s': "همکار شما در تیلفون گپ می‌زند. یک سوال دارید که عاجل نیست. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 22 nov
     'c.mayask.o1': "صبر کنید تا گپ تیلفون خلاص شود، بعد بپرسید.", // nieuw, nalezen // nagelezen AI 22 nov

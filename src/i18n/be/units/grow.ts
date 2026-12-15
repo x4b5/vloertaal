@@ -46,126 +46,126 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-  'be.l.nextstep': "ድሕሪ ቤት ትምህርቲ ምቕጻል ትምህርቲ", // nieuw, nalezen
+  'be.l.nextstep': "ድሕሪ ቤት ትምህርቲ ምቕጻል ትምህርቲ", // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.waarderen': '(ንዲፕሎማ) ኣፍልጦ ምርካብ', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.bijbaan': "ስራሕ ተማሃራይ (ብጎኒ ትምህርቲ ንእሽቶ ስራሕ)", // nieuw, nalezen
-  'be.w.meeloopdag': "ናይ ምፍላጥ ልምምድ (ነቲ ስራሕ ንምርኣይ ሓጺር ምብጻሕ)", // nieuw, nalezen
-  'be.w.niveau2': "ካልኣይ ደረጃ ትምህርቲ (ንመንእሰያት፡ ክሳብ 18 ዓመት ኣቢሉ)", // nieuw, nalezen
-  'be.w.startkwalificatie': "ትምህርቲ ዓበይቲ (ቤት ትምህርቲ ንዓበይቲ፡ ኣብ CVO)", // nieuw, nalezen
-  'be.w.bbl': "ክልተኣዊ ምምሃር (ኣብ ትካልን ኣብ ቤት ትምህርትን ትመሃሩ)", // nieuw, nalezen
-  'be.w.doorstromen': "ስልጠና VDAB (ስልጠና ንሓደ ስራሕ)", // nieuw, nalezen
-  'be.w.aanmelden': "ምምዝጋብ (ኣብ ቤት ትምህርቲ ወይ ኮርስ)", // nieuw, nalezen
+  'be.w.bijbaan': "ስራሕ ተማሃራይ (ብጎኒ ትምህርቲ ንእሽቶ ስራሕ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.meeloopdag': "ናይ ምፍላጥ ልምምድ (ነቲ ስራሕ ንምርኣይ ሓጺር ምብጻሕ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.niveau2': "ካልኣይ ደረጃ ትምህርቲ (ንመንእሰያት፡ ክሳብ 18 ዓመት ኣቢሉ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.startkwalificatie': "ትምህርቲ ዓበይቲ (ቤት ትምህርቲ ንዓበይቲ፡ ኣብ CVO)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bbl': "ክልተኣዊ ምምሃር (ኣብ ትካልን ኣብ ቤት ትምህርትን ትመሃሩ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorstromen': "ስልጠና VDAB (ስልጠና ንሓደ ስራሕ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.aanmelden': "ምምዝጋብ (ኣብ ቤት ትምህርቲ ወይ ኮርስ)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.opendag': 'መዓልቲ ክፉት ማዕጾ (ቤት ትምህርቲ ክትበጽሑ ትኽእሉ)', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.s.nextstep.1': "ዲፕሎማ ካልኣይ ደረጃ ትምህርቲ ክወስድ እደሊ።", // nieuw, nalezen
+  'be.s.nextstep.1': "ዲፕሎማ ካልኣይ ደረጃ ትምህርቲ ክወስድ እደሊ።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.s.nextstep.3': 'መዓልቲ ክፉት ማዕጾ መዓስ እዩ?', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.nextstep.q': "ድሕሪ እዚ እንታይ ክትገብሩ ትደልዩ?", // nieuw, nalezen
-  'be.c.nextstep.a': "ክልተኣዊ ምምሃር እመርጽ። ሽዑ እሰርሕን እመሃርን።", // nieuw, nalezen
-  'be.c.diploma': "ዲፕሎማኹም ይቑጸር", // nieuw, nalezen
+  'be.c.nextstep.q': "ድሕሪ እዚ እንታይ ክትገብሩ ትደልዩ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.a': "ክልተኣዊ ምምሃር እመርጽ። ሽዑ እሰርሕን እመሃርን።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma': "ዲፕሎማኹም ይቑጸር", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.diploma.b': 'ካብ ካልእ ሃገር ዲፕሎማ ኣለኩም ዶ? ንNARIC-Vlaanderen ኣፍልጦ ክህቦ ክትሓቱ ትኽእሉ። NARIC ምስ ዲፕሎማ ፍላንደርስ የወዳድሮ። ኣፍልጦ ዝረኸቡ ስደተኛታት ነዚ ኣይከፍሉን። ንገለ ስራሓት፡ ከም ነርስ፡ ተወሳኺ ኣፍልጦ የድልየኩም። ስልጠና ንስራሕኩም ግዴታ ድዩ? ሽዑ ኣስራሒኹም ክኸፍሎ ኣለዎ፡ ከም ግዜ ስራሕ ድማ ይቑጸር። ብዙሓት ሰራሕተኛታት ኣብ ዓመት ገለ መዓልታት ስልጠና ናይ ምርካብ መሰል እውን ኣለዎም። ብዛዕባ ኮርሳት ንሓላፊኹም ወይ ንVDAB ሕተቱ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.diploma.p': "ንዓይ ዝኸውን ኮርሳት ኣለዉ ድዮም?", // nieuw, nalezen
-  'be.c.diploma.s': "ኣስራሒኹም ቀዳም ብዘይ ደሞዝ ግዴታ ዝኾነ ስልጠና ድሕንነት ክትወስዱ ኣለኩም ይብለኩም። ሓቂ እንታይ እዩ?", // nieuw, nalezen
-  'be.c.diploma.o1': "ኣስራሒ ይኸፍሎ፡ ግዜ ስራሕ ድማ እዩ።", // nieuw, nalezen
+  'be.c.diploma.p': "ንዓይ ዝኸውን ኮርሳት ኣለዉ ድዮም?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.s': "ኣስራሒኹም ቀዳም ብዘይ ደሞዝ ግዴታ ዝኾነ ስልጠና ድሕንነት ክትወስዱ ኣለኩም ይብለኩም። ሓቂ እንታይ እዩ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o1': "ኣስራሒ ይኸፍሎ፡ ግዜ ስራሕ ድማ እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.diploma.o2': 'ስልጠና ኩሉ ግዜ ኣብ ናይ ባዕልኹም ናጻ ግዜ እዩ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.diploma.o3': "ንስልጠና ባዕልኹም ክትከፍሉ ኣለኩም።", // nieuw, nalezen
-  'be.c.diploma.w': "ስልጠና ንስራሕኩም ግዴታ እንተ ኾይኑ፡ ኣስራሒ ይኸፍል፡ ከም ግዜ ስራሕ ድማ ይቑጸር። ንጹር እንተ ዘይኮይኑ፡ ምኽሪ ሕተቱ።", // nieuw, nalezen
+  'be.c.diploma.o3': "ንስልጠና ባዕልኹም ክትከፍሉ ኣለኩም።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.w': "ስልጠና ንስራሕኩም ግዴታ እንተ ኾይኑ፡ ኣስራሒ ይኸፍል፡ ከም ግዜ ስራሕ ድማ ይቑጸር። ንጹር እንተ ዘይኮይኑ፡ ምኽሪ ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.mychoice': 'ጥንካረታትኩም ኣገደስቲ እዮም', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.mychoice.b': 'ኣብ እንታይ ጽቡቓት ኢኹም? ብዛዕባ ስራሕ፡ ቤት ትምህርትን ገዛን ሕሰቡ። ንስድራ ምክንኻን፡ ስራሕ ተማሃራይ (studentenjob) ወይ ወለንታዊ ስራሕ እውን ይቑጸሩ። እንታይ ትፈትዉ፡ እንታይከ ኣይትፈትዉን? ኣየናይ ስራሕ ከም ዝሰማማዓኩም ርግጸኛታት ኣይኮንኩምን? ሓጺር ናይ ምፍላጥ ልምምድ (snuffelstage) ሕተቱ፡ ወይ ናብ መዓልቲ ክፉት ማዕጾ (opendeurdag) ኺዱ። ኣብ ቤት ትምህርቲ CLB ብናጻ ክትመርጹ ይሕግዘኩም። ዓበይቲ ንVDAB ክሓቱ ይኽእሉ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.mychoice.p': "ምስ ሰባት ጽቡቕ ክዛመድ እኽእል እየ። ኣብ ገዛ ብዙሕ እሕግዝ።", // nieuw, nalezen
-  'be.c.mychoice.s': "ኣብ ቤት ትምህርቲ «ኣብ እንታይ ጽቡቓት ኢኹም?» ይሓቱኹም። ክፍሊት ዘለዎ ስራሕ ፈጺሙ ኣይነበረን። እንታይ ትብሉ?", // nieuw, nalezen
-  'be.c.mychoice.o1': "ኣብ ገዛ ጽቡቕ ዝግበር ነገር፡ ከም ንኻልኦት ምእላይ።", // nieuw, nalezen
-  'be.c.mychoice.o2': "ስራሕ ስለ ዘይነበረ፡ ገና ከም ዘይፍለጥ።", // nieuw, nalezen
-  'be.c.mychoice.o3': "ዝኾነ ዓይነት ስራሕ ክግበር ከም ዝከኣል፡ ብሓቂ ኩሉ።", // nieuw, nalezen
-  'be.c.mychoice.w': "ክእለት ካብ ገዛ እውን ይቑጸር። ምእላይ፡ ምውጣንን ምሕጋዝን ኣስራሕቲ ዘድልዮም ክእለታት እዮም። ዝተገብረ ብኣብነት ምንጋር ይሕግዝ።", // nieuw, nalezen
-  'be.c.nextstep': "ዲፕሎማ፡ ዓቢ ኮንኩም እውን", // nieuw, nalezen
+  'be.c.mychoice.p': "ምስ ሰባት ጽቡቕ ክዛመድ እኽእል እየ። ኣብ ገዛ ብዙሕ እሕግዝ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.s': "ኣብ ቤት ትምህርቲ «ኣብ እንታይ ጽቡቓት ኢኹም?» ይሓቱኹም። ክፍሊት ዘለዎ ስራሕ ፈጺሙ ኣይነበረኩምን። እንታይ ትብሉ?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.mychoice.o1': "ኣብ ገዛ ጽቡቕ ዝግበር ነገር፡ ከም ንኻልኦት ምእላይ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o2': "ስራሕ ስለ ዘይነበረ፡ ገና ከም ዘይፍለጥ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o3': "ዝኾነ ዓይነት ስራሕ ክግበር ከም ዝከኣል፡ ብሓቂ ኩሉ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.w': "ክእለት ካብ ገዛ እውን ይቑጸር። ምእላይ፡ ምውጣንን ምሕጋዝን ኣስራሕቲ ዘድልዮም ክእለታት እዮም። ዝተገብረ ብኣብነት ምንጋር ይሕግዝ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep': "ዲፕሎማ፡ ዓቢ ኮንኩም እውን", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.nextstep.b': 'ትሕቲ 18 ዓመት ናብ ቤት ትምህርቲ ክትከዱ ግዴታ እዩ (leerplicht)። ካብ 15 ወይ 16 ዓመት ኣብ ትካልን ኣብ ቤት ትምህርትን ክትመሃሩ ትኽእሉ፡ ክልተኣዊ ምምሃር (duaal leren)። ዓበይቲ ኢኹም፡ ገና ዲፕሎማ የብልኩምን? ኣብ ትምህርቲ ዓበይቲ (volwassenenonderwijs)፡ ኣብ CVO፡ ዲፕሎማ ካልኣይ ደረጃ ትምህርቲ ገና ክትወስዱ ትኽእሉ። ሰባት ቀደም tweedekansonderwijs ይብልዎ ነይሮም። ስራሕ ትደልዩ ዶ? VDAB ንብዙሓት ስራሓት ኮርሳት ኣለዎ። ንስራሕ ዝደልዩ ሰባት ብዙሓት ብናጻ እዮም። ናብ መዓልቲ ክፉት ማዕጾ (opendeurdag) ኺዱ፡ ንVDAB ድማ ሓገዝ ሕተቱ። ገና ኣብ ቤት ትምህርቲ ኢኹም? ንCLB ሕተቱ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.nextstep.p': "ከም ዓቢ ሰብ ገና ዲፕሎማይ ክወስድ ይኽእል ድየ?", // nieuw, nalezen
-  'be.c.nextstep.s': "ዕድሜኹም 24 ዓመት እዩ፡ ዲፕሎማ ካልኣይ ደረጃ ትምህርቲ የብልኩምን። ዝሓሸ ስራሕ ትደልዩ። እንታይ ትገብሩ?", // nieuw, nalezen
-  'be.c.nextstep.o1': "ንVDAB ወይ ንCVO ዲፕሎማ ብኸመይ ከም እትወስዱ ሕተቱ።", // nieuw, nalezen
+  'be.c.nextstep.p': "ከም ዓቢ ሰብ ገና ዲፕሎማይ ክወስድ ይኽእል ድየ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.s': "ዕድመኹም 24 ዓመት እዩ፡ ዲፕሎማ ካልኣይ ደረጃ ትምህርቲ የብልኩምን። ዝሓሸ ስራሕ ትደልዩ። እንታይ ትገብሩ?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.nextstep.o1': "ንVDAB ወይ ንCVO ዲፕሎማ ብኸመይ ከም እትወስዱ ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.nextstep.o2': 'ተጸበዩ፡ ኣብ 24 ዓመት ንምምሃር ዓቢ ኢኹም።', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.nextstep.o3': 'ዝኾነ ስራሕ ውሰዱ፡ ምምሃር ድማ ንሓዋሩ ኣቋርጹ።', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.nextstep.w': 'ዓበይቲ ገና ክመሃሩ ይኽእሉ። ኣብ CVO ዲፕሎማኹም ክትወስዱ ትኽእሉ። VDAB ንብዙሓት ስራሓት ኮርሳት ኣለዎ፡ ንስራሕ ዝደልዩ ድማ ብዙሓት ብናጻ እዮም።', // nieuw, nalezen // nagelezen AI ronde 3
 };
 
 export const fa: Gloss = {
-  'be.l.nextstep': "ادامهٔ یادگیری بعد از مدرسه", // nieuw, nalezen
-  'be.w.waarderen': "(مدرک را) به رسمیت شناساندن", // nieuw, nalezen
-  'be.w.bijbaan': "کار دانشجویی (کار کوچک کنار درس)", // nieuw, nalezen
-  'be.w.meeloopdag': "کارآموزی آشنایی (بازدید کوتاه برای دیدن کار)", // nieuw, nalezen
-  'be.w.niveau2': "آموزش متوسطه (برای جوانان، تا حدود ۱۸ سالگی)", // nieuw, nalezen
-  'be.w.startkwalificatie': "آموزش بزرگسالان (مدرسه برای بزرگسالان، در یک CVO)", // nieuw, nalezen
-  'be.w.bbl': "یادگیری دوگانه (در شرکت و در مدرسه یاد می‌گیری)", // nieuw, nalezen
-  'be.w.doorstromen': "دورهٔ VDAB (آموزشی برای یک شغل)", // nieuw, nalezen
-  'be.w.aanmelden': "ثبت‌نام کردن (در مدرسه یا دوره)", // nieuw, nalezen
-  'be.w.opendag': "روز درهای باز (می‌توانی از مدرسه دیدن کنی)", // nieuw, nalezen
-  'be.s.nextstep.1': "می‌خواهم مدرک دبیرستانم را بگیرم.", // nieuw, nalezen
-  'be.s.nextstep.3': "روز درهای باز کی است؟", // nieuw, nalezen
-  'be.c.nextstep.q': "بعد از این می‌خواهی چه کار کنی؟", // nieuw, nalezen
-  'be.c.nextstep.a': "یادگیری دوگانه را انتخاب می‌کنم. آن‌وقت هم کار می‌کنم هم یاد می‌گیرم.", // nieuw, nalezen
-  'be.c.diploma': "مدرک تحصیلی‌ات ارزش دارد", // nieuw, nalezen
+  'be.l.nextstep': "ادامهٔ یادگیری بعد از مدرسه", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.waarderen': "(مدرک را) به رسمیت شناساندن", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bijbaan': "کار دانشجویی (کار کوچک کنار درس)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.meeloopdag': "کارآموزی آشنایی (بازدید کوتاه برای دیدن کار)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.niveau2': "آموزش متوسطه (برای جوانان، تا حدود ۱۸ سالگی)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.startkwalificatie': "آموزش بزرگسالان (مدرسه برای بزرگسالان، در یک CVO)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bbl': "یادگیری دوگانه (در شرکت و در مدرسه یاد می‌گیری)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorstromen': "دورهٔ VDAB (آموزشی برای یک شغل)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.aanmelden': "ثبت‌نام کردن (در مدرسه یا دوره)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opendag': "روز درهای باز (می‌توانی از مدرسه دیدن کنی)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.nextstep.1': "می‌خواهم مدرک دبیرستانم را بگیرم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.nextstep.3': "روز درهای باز کی است؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.q': "بعد از این می‌خواهی چه کار کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.a': "یادگیری دوگانه را انتخاب می‌کنم. آن‌وقت هم کار می‌کنم هم یاد می‌گیرم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma': "مدرک تحصیلی‌ات ارزش دارد", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.diploma.b': "مدرکی از کشور دیگری داری؟ می‌توانی از NARIC-Vlaanderen بخواهی آن را به رسمیت بشناسد. NARIC آن را با یک مدرک فلاندری مقایسه می‌کند. پناهندگان شناخته‌شده برای این پول نمی‌دهند. برای بعضی شغل‌ها، مثل پرستار، یک شناسایی اضافه لازم است. آموزشی برای کارت اجباری است؟ پس کارفرما باید هزینه‌اش را بدهد، و جزو ساعت کار حساب می‌شود. خیلی از کارگرها هم هر سال حق چند روز آموزش دارند. از سرپرستت یا VDAB دربارهٔ دوره‌ها بپرس. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.diploma.p': "دوره‌ای برای من هست؟", // nieuw, nalezen
-  'be.c.diploma.s': "کارفرما می‌گوید باید شنبه یک آموزش ایمنی اجباری را بدون حقوق بگذرانی. چه چیزی درست است؟", // nieuw, nalezen
-  'be.c.diploma.o1': "پولش را کارفرما می‌دهد و وقت کار حساب می‌شود.", // nieuw, nalezen
-  'be.c.diploma.o2': "آموزش همیشه در وقت آزاد خودت است.", // nieuw, nalezen
-  'be.c.diploma.o3': "باید خودت پول آموزش را بدهی.", // nieuw, nalezen
-  'be.c.diploma.w': "اگر آموزشی برای کارت اجباری باشد، کارفرما پولش را می‌دهد و وقت کار حساب می‌شود. اگر روشن نیست، مشورت بگیر.", // nieuw, nalezen
-  'be.c.mychoice': "نقاط قوتت مهم‌اند", // nieuw, nalezen
-  'be.c.mychoice.b': "در چه چیزی خوبی؟ به کار، مدرسه و خانه فکر کن. مراقبت از خانواده، کار دانشجویی (studentenjob) یا کار داوطلبانه هم حساب می‌شود. چه چیزی را دوست داری و چه چیزی را نه؟ مطمئن نیستی چه کاری به تو می‌خورد؟ یک کارآموزی آشنایی کوتاه (snuffelstage) بخواه، یا به روز درهای باز (opendeurdag) برو. در مدرسه، CLB رایگان در انتخاب کمکت می‌کند. بزرگسالان می‌توانند از VDAB بپرسند.", // nieuw, nalezen
-  'be.c.mychoice.p': "می‌توانم با آدم‌ها خوب کنار بیایم. در خانه خیلی کمک می‌کنم.", // nieuw, nalezen
-  'be.c.mychoice.s': "در مدرسه از تو می‌پرسند: «در چه کاری خوبی؟». تا حالا کار با حقوق نداشته‌ای. چه می‌گویی؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.mychoice.o1': "کارهایی که در خانه خوب انجام می‌دهی، مثل مراقبت از دیگران.", // nieuw, nalezen
-  'be.c.mychoice.o2': "اینکه هنوز نمی‌دانی، چون هیچ‌وقت کار نداشته‌ای.", // nieuw, nalezen
-  'be.c.mychoice.o3': "اینکه هر کاری را می‌توانی انجام بدهی، واقعاً همه‌چیز.", // nieuw, nalezen
-  'be.c.mychoice.w': "مهارت‌های خانه هم حساب می‌شوند. مراقبت، برنامه‌ریزی و کمک کردن مهارت‌هایی‌اند که کارفرماها لازم دارند. بگو چه کاری کرده‌ای، با یک مثال.", // nieuw, nalezen
-  'be.c.nextstep': "مدرک، حتی در بزرگسالی", // nieuw, nalezen
-  'be.c.nextstep.b': "زیر ۱۸ سال باید به مدرسه بروی (leerplicht). از ۱۵ یا ۱۶ سالگی می‌توانی در شرکت و در مدرسه هم یاد بگیری: یادگیری دوگانه (duaal leren). بزرگ‌تری و هنوز مدرک نداری؟ در آموزش بزرگسالان (volwassenenonderwijs)، در یک CVO، هنوز می‌توانی مدرک متوسطه‌ات را بگیری. قبلاً به این tweedekansonderwijs می‌گفتند. دنبال کار می‌گردی؟ VDAB برای خیلی از شغل‌ها دوره دارد. برای کارجویان، خیلی از آن‌ها رایگان است. به روز درهای باز (opendeurdag) برو، و از VDAB کمک بخواه. هنوز در مدرسه‌ای؟ از CLB بپرس.", // nieuw, nalezen
-  'be.c.nextstep.p': "در بزرگسالی هنوز می‌توانم مدرکم را بگیرم؟", // nieuw, nalezen
-  'be.c.nextstep.s': "۲۴ سال داری و مدرک متوسطه نداری. کار بهتری می‌خواهی. چه کار می‌کنی؟", // nieuw, nalezen
-  'be.c.nextstep.o1': "از VDAB یا یک CVO بپرس چطور مدرکت را بگیری.", // nieuw, nalezen
-  'be.c.nextstep.o2': "صبر کن: در ۲۴ سالگی برای یاد گرفتن خیلی پیری.", // nieuw, nalezen
-  'be.c.nextstep.o3': "هر کاری را بگیر، و برای همیشه یاد گرفتن را کنار بگذار.", // nieuw, nalezen
-  'be.c.nextstep.w': "بزرگسالان هم می‌توانند یاد بگیرند. در یک CVO می‌توانی مدرکت را بگیری. VDAB برای خیلی از شغل‌ها دوره دارد، و برای کارجویان خیلی از آن‌ها رایگان است.", // nieuw, nalezen
+  'be.c.diploma.p': "دوره‌ای برای من هست؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.s': "کارفرما می‌گوید باید شنبه یک آموزش ایمنی اجباری را بدون حقوق بگذرانی. چه چیزی درست است؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o1': "پولش را کارفرما می‌دهد و وقت کار حساب می‌شود.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o2': "آموزش همیشه در وقت آزاد خودت است.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o3': "باید خودت پول آموزش را بدهی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.w': "اگر آموزشی برای کارت اجباری باشد، کارفرما پولش را می‌دهد و وقت کار حساب می‌شود. اگر روشن نیست، مشورت بگیر.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice': "نقاط قوتت مهم‌اند", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.b': "در چه چیزی خوبی؟ به کار، مدرسه و خانه فکر کن. مراقبت از خانواده، کار دانشجویی (studentenjob) یا کار داوطلبانه هم حساب می‌شود. چه چیزی را دوست داری و چه چیزی را نه؟ مطمئن نیستی چه کاری به تو می‌خورد؟ یک کارآموزی آشنایی کوتاه (snuffelstage) بخواه، یا به روز درهای باز (opendeurdag) برو. در مدرسه، CLB رایگان در انتخاب کمکت می‌کند. بزرگسالان می‌توانند از VDAB بپرسند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.p': "می‌توانم با آدم‌ها خوب کنار بیایم. در خانه خیلی کمک می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.s': "در مدرسه از تو می‌پرسند: «در چه کاری خوبی؟». تا حالا کار با حقوق نداشته‌ای. چه می‌گویی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o1': "کارهایی که در خانه خوب انجام می‌دهی، مثل مراقبت از دیگران.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o2': "اینکه هنوز نمی‌دانی، چون هیچ‌وقت کار نداشته‌ای.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o3': "اینکه هر کاری را می‌توانی انجام بدهی، واقعاً همه‌چیز.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.w': "مهارت‌های خانه هم حساب می‌شوند. مراقبت، برنامه‌ریزی و کمک کردن مهارت‌هایی‌اند که کارفرماها لازم دارند. بگو چه کاری کرده‌ای، با یک مثال.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep': "مدرک، حتی در بزرگسالی", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.b': "زیر ۱۸ سال باید به مدرسه بروی (leerplicht). از ۱۵ یا ۱۶ سالگی می‌توانی در شرکت و در مدرسه هم یاد بگیری: یادگیری دوگانه (duaal leren). بزرگ‌تری و هنوز مدرک نداری؟ در آموزش بزرگسالان (volwassenenonderwijs)، در یک CVO، هنوز می‌توانی مدرک متوسطه‌ات را بگیری. قبلاً به این tweedekansonderwijs می‌گفتند. دنبال کار می‌گردی؟ VDAB برای خیلی از شغل‌ها دوره دارد. برای کارجویان، خیلی از آن‌ها رایگان است. به روز درهای باز (opendeurdag) برو، و از VDAB کمک بخواه. هنوز در مدرسه‌ای؟ از CLB بپرس.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.p': "در بزرگسالی هنوز می‌توانم مدرکم را بگیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.s': "۲۴ سال داری و مدرک متوسطه نداری. کار بهتری می‌خواهی. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o1': "از VDAB یا یک CVO بپرس چطور مدرکت را بگیری.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o2': "صبر کن: در ۲۴ سالگی برای یاد گرفتن خیلی پیری.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o3': "هر کاری را بگیر، و برای همیشه یاد گرفتن را کنار بگذار.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.w': "بزرگسالان هم می‌توانند یاد بگیرند. در یک CVO می‌توانی مدرکت را بگیری. VDAB برای خیلی از شغل‌ها دوره دارد، و برای کارجویان خیلی از آن‌ها رایگان است.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-  'be.l.nextstep': "ادامهٔ آموزش بعد از مکتب", // nieuw, nalezen
+  'be.l.nextstep': "ادامهٔ آموزش بعد از مکتب", // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.waarderen': "(سند تحصیلی را) به رسمیت شناساندن", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.bijbaan': "کار محصلی (کار کوچک در کنار درس)", // nieuw, nalezen
-  'be.w.meeloopdag': "کارآموزی آشنایی (بازدید کوتاه برای دیدن کار)", // nieuw, nalezen
-  'be.w.niveau2': "تعلیمات متوسطه (برای جوانان، تا حدود ۱۸ سالگی)", // nieuw, nalezen
-  'be.w.startkwalificatie': "تعلیمات کاهلان (مکتب برای کاهلان، در یک CVO)", // nieuw, nalezen
+  'be.w.bijbaan': "کار محصلی (کار کوچک در کنار درس)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.meeloopdag': "کارآموزی آشنایی (بازدید کوتاه برای دیدن کار)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.niveau2': "تعلیمات متوسطه (برای جوانان، تا حدود ۱۸ سالگی)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.startkwalificatie': "تعلیمات کاهلان (مکتب برای کاهلان، در یک CVO)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.bbl': "آموزش دوگانه (در کمپنی و در مکتب یاد می‌گیرید)", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.doorstromen': "کورس VDAB (آموزش برای یک وظیفه)", // nieuw, nalezen
-  'be.w.aanmelden': "ثبت‌نام کردن (در مکتب یا کورس)", // nieuw, nalezen
-  'be.w.opendag': "روز دروازه‌های باز (می‌توانید از مکتب دیدن کنید)", // nieuw, nalezen
-  'be.s.nextstep.1': "می‌خواهم سند فراغت مکتب متوسطه را بگیرم.", // nieuw, nalezen
-  'be.s.nextstep.3': "روز دروازه‌های باز چه وقت است؟", // nieuw, nalezen
-  'be.c.nextstep.q': "بعد از این می‌خواهید چه کار کنید؟", // nieuw, nalezen
-  'be.c.nextstep.a': "آموزش دوگانه را انتخاب می‌کنم. آن وقت هم کار می‌کنم و هم یاد می‌گیرم.", // nieuw, nalezen
-  'be.c.diploma': "دیپلوم شما ارزش دارد", // nieuw, nalezen
+  'be.w.doorstromen': "کورس VDAB (آموزش برای یک وظیفه)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.aanmelden': "ثبت‌نام کردن (در مکتب یا کورس)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opendag': "روز دروازه‌های باز (می‌توانید از مکتب دیدن کنید)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.nextstep.1': "می‌خواهم سند فراغت مکتب متوسطه را بگیرم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.nextstep.3': "روز دروازه‌های باز چه وقت است؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.q': "بعد از این می‌خواهید چه کار کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.a': "آموزش دوگانه را انتخاب می‌کنم. آن وقت هم کار می‌کنم و هم یاد می‌گیرم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma': "دیپلوم شما ارزش دارد", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.diploma.b': "سند تحصیلی از کشور دیگری دارید؟ می‌توانید از NARIC-Vlaanderen بخواهید آن را به رسمیت بشناسد. NARIC آن را با یک سند فلاندری مقایسه می‌کند. پناهندگان شناخته‌شده برای این پول نمی‌دهند. برای بعضی وظیفه‌ها، مثل نرس، یک شناسایی اضافی لازم است. آموزشی برای کار تان اجباری است؟ پس کارفرما باید مصرف آن را بدهد، و جزو وقت کار حساب می‌شود. بسیاری از کارگران هم هر سال حق چند روز آموزش دارند. از سرپرست تان یا VDAB در بارهٔ کورس‌ها بپرسید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.diploma.p': "برای من کورس هست؟", // nieuw, nalezen
-  'be.c.diploma.s': "کارفرما می‌گوید که باید روز شنبه یک آموزش حتمی مصئونیت را بدون معاش بگیرید. کدام درست است؟", // nieuw, nalezen
-  'be.c.diploma.o1': "کارفرما می‌پردازد و وقت کاری حساب می‌شود.", // nieuw, nalezen
-  'be.c.diploma.o2': "آموزش همیشه در وقت آزاد خود شما است.", // nieuw, nalezen
-  'be.c.diploma.o3': "باید پول آموزش را خود تان بدهید.", // nieuw, nalezen
-  'be.c.diploma.w': "اگر آموزش برای کار شما حتمی باشد، کارفرما پول آن را می‌دهد و وقت کار حساب می‌شود. اگر روشن نیست، مشوره بگیرید.", // nieuw, nalezen
-  'be.c.mychoice': "نقاط قوت شما مهم است", // nieuw, nalezen
-  'be.c.mychoice.b': "در چه چیزی خوب هستید؟ به کار، مکتب و خانه فکر کنید. مراقبت از خانواده، کار محصلی (studentenjob) یا کار داوطلبانه هم حساب می‌شود. چه چیزی را دوست دارید و چه چیزی را نه؟ مطمئن نیستید چه کاری به شما می‌خورد؟ یک کارآموزی آشنایی کوتاه (snuffelstage) بخواهید، یا به روز دروازه‌های باز (opendeurdag) بروید. در مکتب، CLB رایگان در انتخاب کمک تان می‌کند. کاهلان می‌توانند از VDAB بپرسند.", // nieuw, nalezen
-  'be.c.mychoice.p': "می‌توانم با مردم خوب کنار بیایم. در خانه زیاد کمک می‌کنم.", // nieuw, nalezen
-  'be.c.mychoice.s': "در مکتب از شما می‌پرسند: «در چه کاری خوب هستید؟». تا حالا کار با معاش نداشته‌اید. چه می‌گویید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.mychoice.o1': "کارهایی که در خانه خوب انجام می‌دهید، مثل مراقبت از دیگران.", // nieuw, nalezen
-  'be.c.mychoice.o2': "اینکه هنوز نمی‌دانید، چون هیچ وقت کار نداشته‌اید.", // nieuw, nalezen
-  'be.c.mychoice.o3': "اینکه هر کاری را انجام داده می‌توانید، واقعاً همه چیز.", // nieuw, nalezen
-  'be.c.mychoice.w': "مهارت‌های خانه هم حساب می‌شود. مراقبت، پلان کردن و کمک کردن مهارت‌هایی است که کارفرماها لازم دارند. بگویید که چه کرده‌اید، با یک مثال.", // nieuw, nalezen
-  'be.c.nextstep': "سند تحصیلی، حتی در کاهلی", // nieuw, nalezen
+  'be.c.diploma.p': "برای من کورس هست؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.s': "کارفرما می‌گوید که باید روز شنبه یک آموزش حتمی مصئونیت را بدون معاش بگیرید. کدام درست است؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o1': "کارفرما می‌پردازد و وقت کاری حساب می‌شود.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o2': "آموزش همیشه در وقت آزاد خود شما است.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o3': "باید پول آموزش را خود تان بدهید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.w': "اگر آموزش برای کار شما حتمی باشد، کارفرما پول آن را می‌دهد و وقت کار حساب می‌شود. اگر روشن نیست، مشوره بگیرید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice': "نقاط قوت شما مهم است", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.b': "در چه چیزی خوب هستید؟ به کار، مکتب و خانه فکر کنید. مراقبت از خانواده، کار محصلی (studentenjob) یا کار داوطلبانه هم حساب می‌شود. چه چیزی را دوست دارید و چه چیزی را نه؟ مطمئن نیستید چه کاری به شما می‌خورد؟ یک کارآموزی آشنایی کوتاه (snuffelstage) بخواهید، یا به روز دروازه‌های باز (opendeurdag) بروید. در مکتب، CLB رایگان در انتخاب کمک تان می‌کند. کاهلان می‌توانند از VDAB بپرسند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.p': "می‌توانم با مردم خوب کنار بیایم. در خانه زیاد کمک می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.s': "در مکتب از شما می‌پرسند: «در چه کاری خوب هستید؟». تا حالا کار با معاش نداشته‌اید. چه می‌گویید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o1': "کارهایی که در خانه خوب انجام می‌دهید، مثل مراقبت از دیگران.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o2': "اینکه هنوز نمی‌دانید، چون هیچ وقت کار نداشته‌اید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o3': "اینکه هر کاری را انجام داده می‌توانید، واقعاً همه چیز.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.w': "مهارت‌های خانه هم حساب می‌شود. مراقبت، پلان کردن و کمک کردن مهارت‌هایی است که کارفرماها لازم دارند. بگویید که چه کرده‌اید، با یک مثال.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep': "سند تحصیلی، حتی در کاهلی", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.nextstep.b': "کمتر از ۱۸ سال باید به مکتب بروید (leerplicht). از ۱۵ یا ۱۶ سالگی می‌توانید در کمپنی و در مکتب هم یاد بگیرید: آموزش دوگانه (duaal leren). بزرگ‌تر هستید و هنوز سند ندارید؟ در تعلیمات کاهلان (volwassenenonderwijs)، در یک CVO، هنوز می‌توانید سند متوسطه تان را بگیرید. پیش‌تر به این tweedekansonderwijs می‌گفتند. دنبال کار هستید؟ VDAB برای بسیاری از وظیفه‌ها کورس دارد. برای کارجویان، بسیاری از آن‌ها رایگان است. به روز دروازه‌های باز (opendeurdag) بروید، و از VDAB کمک بخواهید. هنوز در مکتب هستید؟ از CLB بپرسید.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.nextstep.p': "در کاهلی هنوز می‌توانم سند تحصیلی‌ام را بگیرم؟", // nieuw, nalezen
-  'be.c.nextstep.s': "۲۴ سال دارید و سند متوسطه ندارید. کار بهتر می‌خواهید. چه می‌کنید؟", // nieuw, nalezen
-  'be.c.nextstep.o1': "از VDAB یا یک CVO بپرسید چطور سند تان را بگیرید.", // nieuw, nalezen
-  'be.c.nextstep.o2': "صبر کنید: در ۲۴ سالگی برای آموختن زیاد کلان هستید.", // nieuw, nalezen
-  'be.c.nextstep.o3': "هر کاری را بگیرید، و برای همیشه آموختن را بس کنید.", // nieuw, nalezen
-  'be.c.nextstep.w': "کاهلان هم می‌توانند یاد بگیرند. در یک CVO می‌توانید سند تان را بگیرید. VDAB برای بسیاری از وظیفه‌ها کورس دارد، و برای کارجویان بسیاری از آن‌ها رایگان است.", // nieuw, nalezen
+  'be.c.nextstep.p': "در کاهلی هنوز می‌توانم سند تحصیلی‌ام را بگیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.s': "۲۴ سال دارید و سند متوسطه ندارید. کار بهتر می‌خواهید. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o1': "از VDAB یا یک CVO بپرسید چطور سند تان را بگیرید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o2': "صبر کنید: در ۲۴ سالگی برای آموختن زیاد کلان هستید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o3': "هر کاری را بگیرید، و برای همیشه آموختن را بس کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.w': "کاهلان هم می‌توانند یاد بگیرند. در یک CVO می‌توانید سند تان را بگیرید. VDAB برای بسیاری از وظیفه‌ها کورس دارد، و برای کارجویان بسیاری از آن‌ها رایگان است.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {
@@ -539,42 +539,42 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-  'be.l.nextstep': "Waxbarasho sii wadid dugsiga kadib", // nieuw, nalezen
-  'be.w.waarderen': "in la aqoonsado (shahaado)", // nieuw, nalezen
-  'be.w.bijbaan': "shaqada ardayga (shaqo yar oo dugsiga la socota)", // nieuw, nalezen
-  'be.w.meeloopdag': "tababarka tijaabada ah (booqasho gaaban si aad shaqada u aragto)", // nieuw, nalezen
-  'be.w.niveau2': "dugsiga sare (dhallinyarada, ilaa qiyaastii 18)", // nieuw, nalezen
-  'be.w.startkwalificatie': "waxbarashada dadka waaweyn (dugsi dadka waaweyn, CVO)", // nieuw, nalezen
-  'be.w.bbl': "waxbarasho labo-geesood ah (waxaad wax ku barataa shirkad iyo dugsi)", // nieuw, nalezen
-  'be.w.doorstromen': "koorsada VDAB (tababar xirfadeed)", // nieuw, nalezen
-  'be.w.aanmelden': "is-qorid, is-diiwaangelin (dugsi ama koorso)", // nieuw, nalezen
-  'be.w.opendag': "maalinta albaabada furan (waxaad booqan kartaa dugsi)", // nieuw, nalezen
-  'be.s.nextstep.1': "Waxaan rabaa inaan qaato shahaadada dugsiga sare.", // nieuw, nalezen
-  'be.s.nextstep.3': "Goorma ayay tahay maalinta albaabada furan?", // nieuw, nalezen
-  'be.c.nextstep.q': "Maxaad rabtaa inaad samayso marka xigta?", // nieuw, nalezen
-  'be.c.nextstep.a': "Waxaan doortay waxbarashada labo-geesoodka ah. Markaas waan shaqaynayaa oo wax baranayaa.", // nieuw, nalezen
-  'be.c.diploma': "Shahaadadaadu way tiriisaa", // nieuw, nalezen
-  'be.c.diploma.b': "Ma haysataa shahaado dal kale ka timid? Waxaad ka codsan kartaa NARIC-Vlaanderen inay aqoonsadaan. NARIC waxay la barbar dhigtaa shahaado Flanders ah. Qaxootiga la aqoonsaday wax kuma bixiyaan tan. Shaqooyinka qaarkood, sida kalkaalisada caafimaadka, waxaad u baahan tahay aqoonsi dheeraad ah. Tababar ma looga baahan yahay shaqadaada? Markaas loo-shaqeeyahaagu waa inuu bixiyaa, waxaana lagu tiriyaa waqtiga shaqada. Shaqaale badan waxay sidoo kale xaq u leeyihiin dhowr maalmood oo tababar ah sannad kasta. Madaxaaga ama VDAB weydii koorsooyinka. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.diploma.p': "Ma jiraan koorsooyin aan qaadan karo?", // nieuw, nalezen
-  'be.c.diploma.s': "Loo-shaqeeyahaagu wuxuu leeyahay waa inaad Sabtida samaysaa tababar badbaado oo qasab ah, mushahar la'aan. Maxaa run ah?", // nieuw, nalezen
-  'be.c.diploma.o1': "Loo-shaqeeyaha ayaa bixiya, waana waqti shaqo.", // nieuw, nalezen
-  'be.c.diploma.o2': "Tababarku had iyo jeer waa waqtigaaga firaaqada.", // nieuw, nalezen
-  'be.c.diploma.o3': "Waa inaad adigu bixisaa tababarka.", // nieuw, nalezen
-  'be.c.diploma.w': "Haddii tababar looga baahan yahay shaqadaada, loo-shaqeeyaha ayaa bixiya, waxaana lagu tiriyaa waqtiga shaqada. Haddii aysan caddayn, talo weydii.", // nieuw, nalezen
-  'be.c.mychoice': "Awoodahaagu way tirsan yihiin", // nieuw, nalezen
-  'be.c.mychoice.b': "Maxaad ku fiican tahay? Ka fikir shaqada, dugsiga iyo guriga. Daryeelka qoyska, shaqada ardayga (studentenjob) ama shaqo tabarruc ah sidoo kale way tirsan yihiin. Maxaad jeceshahay, maxaadse necbahay? Ma hubtid shaqada kugu habboon? Codso tababar tijaabo ah oo gaaban (snuffelstage), ama tag maalinta albaabada furan (opendeurdag). Dugsiga, CLB ayaa bilaash kaaga caawisa doorashada. Dadka waaweyni waxay weydiin karaan VDAB.", // nieuw, nalezen
-  'be.c.mychoice.p': "Dadka si fiican ayaan ula dhaqmaa. Guriga wax badan ayaan ka caawiyaa.", // nieuw, nalezen
-  'be.c.mychoice.s': "Dugsiga waxay ku weydiinayaan: “Maxaad ku fiican tahay?” Weligaa ma lahayn shaqo lacag leh. Maxaad leedahay?", // nieuw, nalezen
-  'be.c.mychoice.o1': "Waxa aad guriga si fiican ugu qabato, sida daryeelka dadka kale.", // nieuw, nalezen
-  'be.c.mychoice.o2': "Inaadan weli garanayn, maxaa yeelay weligaa shaqo ma lahayn.", // nieuw, nalezen
-  'be.c.mychoice.o3': "Inaad qaban karto shaqo kasta, dhammaantood.", // nieuw, nalezen
-  'be.c.mychoice.w': "Xirfadaha guriga sidoo kale way tirsan yihiin. Daryeelka, qorsheynta iyo caawinta waa xirfado loo-shaqeeyayaashu u baahan yihiin. Sheeg waxa aad samaysay, tusaale la socota.", // nieuw, nalezen
-  'be.c.nextstep': "Shahaado, xitaa adoo qof weyn ah", // nieuw, nalezen
-  'be.c.nextstep.b': "Ka yar 18, waa inaad dugsi aadaa (leerplicht). Laga bilaabo 15 ama 16, waxaad sidoo kale wax ku baran kartaa shirkad iyo dugsi: waxbarasho labo-geesood ah (duaal leren). Ma ka weyn tahay, oo weli shahaado ma lihid? Waxbarashada dadka waaweyn (volwassenenonderwijs), CVO, weli waad ku qaadan kartaa shahaadadaada dugsiga sare. Waagii hore waxaa tan loogu yeeri jiray tweedekansonderwijs. Shaqo ma raadinaysaa? VDAB waxay leedahay koorsooyin shaqooyin badan. Dadka shaqo raadinaya, qaar badan waa bilaash. Tag maalinta albaabada furan (opendeurdag), oo VDAB ka codso caawimaad. Weli dugsi ma dhigataa? Weydii CLB.", // nieuw, nalezen
-  'be.c.nextstep.p': "Ma weli qaadan karaa shahaadadayda anigoo qof weyn ah?", // nieuw, nalezen
-  'be.c.nextstep.s': "Waxaad tahay 24 jir oo ma lihid shahaadada dugsiga sare. Waxaad rabtaa shaqo ka wanaagsan. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.nextstep.o1': "Weydii VDAB ama CVO sida aad shahaadadaada u qaadan karto.", // nieuw, nalezen
-  'be.c.nextstep.o2': "Sug: 24 jir waad u weyn tahay waxbarasho.", // nieuw, nalezen
-  'be.c.nextstep.o3': "Qaado shaqo kasta, oo gebi ahaanba jooji waxbarashada.", // nieuw, nalezen
-  'be.c.nextstep.w': "Dadka waaweyni weli wax way baran karaan. CVO waxaad ku qaadan kartaa shahaadadaada. VDAB waxay leedahay koorsooyin shaqooyin badan, dadka shaqo raadinayana qaar badan waa bilaash.", // nieuw, nalezen
+  'be.l.nextstep': "Waxbarasho sii wadid dugsiga kadib", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.waarderen': "in la aqoonsado (shahaado)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bijbaan': "shaqada ardayga (shaqo yar oo dugsiga la socota)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.meeloopdag': "tababarka tijaabada ah (booqasho gaaban si aad shaqada u aragto)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.niveau2': "dugsiga sare (dhallinyarada, ilaa qiyaastii 18)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.startkwalificatie': "waxbarashada dadka waaweyn (dugsi dadka waaweyn, CVO)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bbl': "waxbarasho labo-geesood ah (waxaad wax ku barataa shirkad iyo dugsi)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorstromen': "koorsada VDAB (tababar xirfadeed)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.aanmelden': "is-qorid, is-diiwaangelin (dugsi ama koorso)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opendag': "maalinta albaabada furan (waxaad booqan kartaa dugsi)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.nextstep.1': "Waxaan rabaa inaan qaato shahaadada dugsiga sare.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.nextstep.3': "Goorma ayay tahay maalinta albaabada furan?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.q': "Maxaad rabtaa inaad samayso marka xigta?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.a': "Waxaan doortay waxbarashada labo-geesoodka ah. Markaas waan shaqaynayaa oo wax baranayaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma': "Shahaadadaadu way tirsan tahay", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.diploma.b': "Ma haysataa shahaado dal kale ka timid? Waxaad ka codsan kartaa NARIC-Vlaanderen inay aqoonsadaan. NARIC waxay la barbar dhigtaa shahaado Flanders ah. Qaxootiga la aqoonsaday wax kuma bixiyaan tan. Shaqooyinka qaarkood, sida kalkaalisada caafimaadka, waxaad u baahan tahay aqoonsi dheeraad ah. Tababar ma looga baahan yahay shaqadaada? Markaas loo-shaqeeyahaagu waa inuu bixiyaa, waxaana lagu tiriyaa waqtiga shaqada. Shaqaale badan waxay sidoo kale xaq u leeyihiin dhowr maalmood oo tababar ah sannad kasta. Madaxaaga ama VDAB weydii koorsooyinka. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.p': "Ma jiraan koorsooyin aan qaadan karo?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.s': "Loo-shaqeeyahaagu wuxuu leeyahay waa inaad Sabtida samaysaa tababar badbaado oo qasab ah, mushahar la'aan. Maxaa run ah?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o1': "Loo-shaqeeyaha ayaa bixiya, waana waqti shaqo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o2': "Tababarku had iyo jeer waa waqtigaaga firaaqada.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o3': "Waa inaad adigu bixisaa tababarka.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.w': "Haddii tababar looga baahan yahay shaqadaada, loo-shaqeeyaha ayaa bixiya, waxaana lagu tiriyaa waqtiga shaqada. Haddii aysan caddayn, talo weydii.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice': "Awoodahaagu way tirsan yihiin", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.b': "Maxaad ku fiican tahay? Ka fikir shaqada, dugsiga iyo guriga. Daryeelka qoyska, shaqada ardayga (studentenjob) ama shaqo tabarruc ah sidoo kale way tirsan yihiin. Maxaad jeceshahay, oo maxaadan jeclayn? Ma hubtid shaqada kugu habboon? Codso tababar tijaabo ah oo gaaban (snuffelstage), ama tag maalinta albaabada furan (opendeurdag). Dugsiga, CLB ayaa bilaash kaaga caawisa doorashada. Dadka waaweyni waxay weydiin karaan VDAB.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.mychoice.p': "Dadka si fiican ayaan ula dhaqmaa. Guriga wax badan ayaan ka caawiyaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.s': "Dugsiga waxay ku weydiinayaan: “Maxaad ku fiican tahay?” Weligaa ma lahayn shaqo lacag leh. Maxaad leedahay?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o1': "Waxa aad guriga si fiican ugu qabato, sida daryeelka dadka kale.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o2': "Inaadan weli garanayn, maxaa yeelay weligaa shaqo ma lahayn.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o3': "Inaad qaban karto shaqo kasta, dhammaantood.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.w': "Xirfadaha guriga sidoo kale way tirsan yihiin. Daryeelka, qorsheynta iyo caawinta waa xirfado loo-shaqeeyayaashu u baahan yihiin. Sheeg waxa aad samaysay, adigoo tusaale bixinaya.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.nextstep': "Shahaado, xitaa adoo qof weyn ah", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.b': "Ka yar 18, waa inaad dugsi aadaa (leerplicht). Laga bilaabo 15 ama 16, waxaad sidoo kale wax ku baran kartaa shirkad iyo dugsi: waxbarasho labo-geesood ah (duaal leren). Ma ka weyn tahay, oo weli shahaado ma lihid? Waxbarashada dadka waaweyn (volwassenenonderwijs), CVO, weli waad ku qaadan kartaa shahaadadaada dugsiga sare. Waagii hore waxaa tan loogu yeeri jiray tweedekansonderwijs. Shaqo ma raadinaysaa? VDAB waxay leedahay koorsooyin shaqooyin badan. Dadka shaqo raadinaya, qaar badan waa bilaash. Tag maalinta albaabada furan (opendeurdag), oo VDAB ka codso caawimaad. Weli dugsi ma dhigataa? Weydii CLB.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.p': "Ma weli qaadan karaa shahaadadayda anigoo qof weyn ah?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.s': "Waxaad tahay 24 jir oo ma lihid shahaadada dugsiga sare. Waxaad rabtaa shaqo ka wanaagsan. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o1': "Weydii VDAB ama CVO sida aad shahaadadaada u qaadan karto.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o2': "Sug: 24 jir waad u weyn tahay waxbarasho.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o3': "Qaado shaqo kasta, oo gebi ahaanba jooji waxbarashada.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.w': "Dadka waaweyni weli wax way baran karaan. CVO waxaad ku qaadan kartaa shahaadadaada. VDAB waxay leedahay koorsooyin shaqooyin badan, dadka shaqo raadinayana qaar badan waa bilaash.", // nieuw, nalezen // nagelezen AI 15 dec
 };

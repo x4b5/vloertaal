@@ -17,22 +17,22 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    "be.w.bhver": "EHBO’er (ኣብ ትካል ቀዳማይ ረዲኤት ዝህብ ሰብ)", // nieuw, nalezen
+    "be.w.bhver": "EHBO’er (ኣብ ትካል ቀዳማይ ረዲኤት ዝህብ ሰብ)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": { m: "ኩሉ ሓደጋ ሕበር", f: "ኩሉ ሓደጋ ሕበሪ", x: "ኩሉ ሓደጋ ሕበሩ" }, // = c.accident
     "be.c.accident.b": { m: 'ንተቖጻጻሪኻ ወይ ንEHBO’er (ኣብ ትካል ቀዳማይ ረዲኤት ዝህብ ሰብ) ብዛዕባ ኩሉ ሓደጋ ንገር፡ ንእሽቶ እንተኾነ እውን። ብቤት ጽሕፈት ግዝያዊ ስራሕ (interimkantoor) ዲኻ ትሰርሕ? ነቲ ቤት ጽሕፈት እውን ንገር። ኣብ ህጹጽ ኩነታት፡ ቅድም ናብ 112 ደውል። ኣስራሒኻ ነቲ ሓደጋ ናብ መድሕን ሓደጋ ስራሕ (arbeidsongevallenverzekeraar) ይሕብሮ፡ ንሱ ወጻኢታት ሕክምና ይኸፍል። ከቢድ ሓደጋ ድማ ናብ Toezicht op het Welzijn op het Werk እውን ይሕበር። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተት።', f: 'ንተቖጻጻሪኺ ወይ ንEHBO’er (ኣብ ትካል ቀዳማይ ረዲኤት ዝህብ ሰብ) ብዛዕባ ኩሉ ሓደጋ ንገሪ፡ ንእሽቶ እንተኾነ እውን። ብቤት ጽሕፈት ግዝያዊ ስራሕ (interimkantoor) ዲኺ ትሰርሒ? ነቲ ቤት ጽሕፈት እውን ንገሪ። ኣብ ህጹጽ ኩነታት፡ ቅድም ናብ 112 ደውሊ። ኣስራሒኺ ነቲ ሓደጋ ናብ መድሕን ሓደጋ ስራሕ (arbeidsongevallenverzekeraar) ይሕብሮ፡ ንሱ ወጻኢታት ሕክምና ይኸፍል። ከቢድ ሓደጋ ድማ ናብ Toezicht op het Welzijn op het Werk እውን ይሕበር። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቲ።', x: 'ንተቖጻጻሪኹም ወይ ንEHBO’er (ኣብ ትካል ቀዳማይ ረዲኤት ዝህብ ሰብ) ብዛዕባ ኩሉ ሓደጋ ንገሩ፡ ንእሽቶ እንተኾነ እውን። ብቤት ጽሕፈት ግዝያዊ ስራሕ (interimkantoor) ዲኹም ትሰርሑ? ነቲ ቤት ጽሕፈት እውን ንገሩ። ኣብ ህጹጽ ኩነታት፡ ቅድም ናብ 112 ደውሉ። ኣስራሒኹም ነቲ ሓደጋ ናብ መድሕን ሓደጋ ስራሕ (arbeidsongevallenverzekeraar) ይሕብሮ፡ ንሱ ወጻኢታት ሕክምና ይኸፍል። ከቢድ ሓደጋ ድማ ናብ Toezicht op het Welzijn op het Werk እውን ይሕበር። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።' }, // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.accident.p": "መሳርሕተይ ተጎዲኡ። EHBO’er ኣበይ ኣሎ?", // nieuw, nalezen
+    "be.c.accident.p": "መሳርሕተይ ተጎዲኡ። EHBO’er ኣበይ ኣሎ?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": { m: "ክትልዕል ከለኻ ሕቖኻ ይጉዳእ። ስራሕካ ከይትስእን ትፈርህ። እንታይ ትገብር?", f: "ክትልዕሊ ከለኺ ሕቖኺ ይጉዳእ። ስራሕኪ ከይትስእኒ ትፈርሂ። እንታይ ትገብሪ?", x: "ክትልዕሉ ከለኹም ሕቖኹም ይጉዳእ። ስራሕኩም ከይትስእኑ ትፈርሁ። እንታይ ትገብሩ?" }, // = c.accident.s
     "be.c.accident.o1": { m: "በታ መዓልቲ እቲኣ ንተቖጻጻሪኻ ሕበሮ።", f: "በታ መዓልቲ እቲኣ ንተቖጻጻሪኺ ሕበርዮ።" }, // = c.accident.o1
     "be.c.accident.o2": { m: "ስራሕካ ከይትስእን፡ ገለ ኣይትበል።", f: "ስራሕኪ ከይትስእኒ፡ ገለ ኣይትበሊ።", x: "ስራሕኩም ከይትስእኑ፡ ገለ ኣይትበሉ።" }, // = c.accident.o2
     "be.c.accident.o3": { m: "ተጸበ፡ እቲ ቃንዛ ባዕሉ ዶ ይሓልፍ ርአ።", f: "ተጸበዪ፡ እቲ ቃንዛ ባዕሉ ዶ ይሓልፍ ርኣዪ።" }, // = c.accident.o3
-    "be.c.accident.w": "በታ ዝኣጋጠመላ መዓልቲ ሕበሩ፡ ንእሽቶ እንተመሰለ እውን፡ ቃንዛ ደሓር ክገድድ ይኽእል እዩ። ኣስራሒ ብሰንኪ ምሕባር ክቐጽዕ ኣይፍቀዶን። ብቤት ጽሕፈት ግዝያዊ ስራሕ ዲኹም ትሰርሑ? ነቲ ቤት ጽሕፈት እውን ንገሩ።", // nieuw, nalezen
+    "be.c.accident.w": "በታ ዝኣጋጠመላ መዓልቲ ሕበሩ፡ ንእሽቶ እንተመሰለ እውን፡ ቃንዛ ደሓር ክገድድ ይኽእል እዩ። ኣስራሒኹም ስለ ዝሓበርኩም ክቐጽዓኩም ኣይፍቀዶን። ብቤት ጽሕፈት ግዝያዊ ስራሕ ዲኹም ትሰርሑ? ነቲ ቤት ጽሕፈት እውን ንገሩ።", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const fa: Gloss = {
-    "be.w.bhver": "EHBO’er (امدادگر کمک‌های اولیهٔ شرکت)", // nieuw, nalezen
+    "be.w.bhver": "EHBO’er (امدادگر کمک‌های اولیهٔ شرکت)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "هر حادثه‌ای را گزارش بده", // = c.accident
     "be.c.accident.b": "هر حادثه‌ای را، حتی کوچک، به سرپرستت یا EHBO’er (امدادگر کمک‌های اولیهٔ شرکت) بگو. از طریق دفتر کاریابی موقت (interimkantoor) کار می‌کنی؟ به آن دفتر هم خبر بده. در وضعیت اضطراری، اول به ۱۱۲ زنگ بزن. کارفرما حادثه را به بیمهٔ حوادث کار (arbeidsongevallenverzekeraar) گزارش می‌دهد: این بیمه هزینهٔ درمان را می‌پردازد. حادثهٔ جدی به Toezicht op het Welzijn op het Werk هم گزارش داده می‌شود. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.accident.p": "همکارم زخمی شده. EHBO’er کجاست؟", // nieuw, nalezen
+    "be.c.accident.p": "همکارم زخمی شده. EHBO’er کجاست؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": "موقع بلند کردن بار، کمرت آسیب می‌بیند. می‌ترسی کارت را از دست بدهی. چه کار می‌کنی؟", // = c.accident.s
     "be.c.accident.o1": "همان روز به سرپرستت گزارش بده.", // = c.accident.o1
     "be.c.accident.o2": "چیزی نگو تا کارت را از دست ندهی.", // = c.accident.o2
@@ -41,10 +41,10 @@ export const fa: Gloss = {
 };
 
 export const prs: Gloss = {
-    "be.w.bhver": "EHBO’er (کمک‌رسان اولیه در کمپنی)", // nieuw, nalezen
+    "be.w.bhver": "EHBO’er (کمک‌رسان اولیه در کمپنی)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "هر حادثه را گزارش بدهید", // = c.accident
     "be.c.accident.b": "هر حادثه را، حتی خوردش را، به سرپرست خود یا EHBO’er (کمک‌رسان اولیه در کمپنی) بگویید. از طریق دفتر کاریابی موقت (interimkantoor) کار می‌کنید؟ به آن دفتر هم خبر بدهید. در حالت عاجل، اول به ۱۱۲ زنگ بزنید. کارفرما حادثه را به بیمهٔ حوادث کار (arbeidsongevallenverzekeraar) گزارش می‌دهد: این بیمه مصارف تداوی را می‌پردازد. حادثهٔ جدی به Toezicht op het Welzijn op het Werk هم گزارش داده می‌شود. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.accident.p": "همکارم زخمی شده. EHBO’er کجاست؟", // nieuw, nalezen
+    "be.c.accident.p": "همکارم زخمی شده. EHBO’er کجاست؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": "هنگام بلند کردن بار، کمر شما آسیب می‌بیند. می‌ترسید کار خود را از دست بدهید. چه می‌کنید؟", // = c.accident.s
     "be.c.accident.o1": "همان روز به سرپرست خود گزارش بدهید.", // = c.accident.o1
     "be.c.accident.o2": "چیزی نگویید تا کار خود را از دست ندهید.", // = c.accident.o2
@@ -162,13 +162,13 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.w.bhver": "gargaaraha degdegga ah ee shirkadda", // nieuw, nalezen
-    "be.c.accident": "Sheeg shil kasta", // nieuw, nalezen
-    "be.c.accident.b": "U sheeg madaxaaga ama EHBO’er (gargaaraha degdegga ah ee shirkadda) shil kasta, xitaa mid yar. Ma waxaad ka shaqeysaa xafiis shaqo-qoris (interimkantoor)? Sidoo kale u sheeg xafiiska shaqo-qorista. Haddii ay xaalad degdeg ah tahay, marka hore wac 112. Loo-shaqeeyahaagu shilka wuxuu u sheegaa caymiskiisa shilalka shaqada (arbeidsongevallenverzekeraar): isagaa bixiya kharashka daryeelka. Shil culus waxaa sidoo kale loo sheegaa Toezicht op het Welzijn op het Werk. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-    "be.c.accident.p": "Saaxiibkay shaqada wuu dhaawacmay. Xaggee buu joogaa gargaaraha degdegga ah?", // nieuw, nalezen
-    "be.c.accident.s": "Dhabarka ayaad ku dhaawacantay adigoo wax qaadaya. Waxaad ka baqaysaa inaad shaqada waydo. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.accident.o1": "Isla maalintaas u sheeg madaxaaga.", // nieuw, nalezen
-    "be.c.accident.o2": "Waxba ha odhan, si aadan shaqada u waayin.", // nieuw, nalezen
-    "be.c.accident.o3": "Sug oo eeg in xanuunku iskiis u tago.", // nieuw, nalezen
-    "be.c.accident.w": "Isla maalintaas sheeg, xitaa haddii uu u muuqdo mid yar: xanuunku goor dambe wuu sii xumaan karaa. Loo-shaqeeyahaaga looma oggola inuu kugu ciqaabo sheegiddaas. Ma waxaad ka shaqeysaa xafiis shaqo-qoris? Sidoo kale u sheeg xafiiska shaqo-qorista.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.w.bhver": "gargaaraha degdegga ah ee shirkadda", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident": "Sheeg shil kasta", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.b": "U sheeg madaxaaga ama EHBO’er (gargaaraha degdegga ah ee shirkadda) shil kasta, xitaa mid yar. Ma waxaad ka shaqeysaa xafiis shaqo-qoris (interimkantoor)? Sidoo kale u sheeg xafiiska shaqo-qorista. Haddii ay xaalad degdeg ah tahay, marka hore wac 112. Loo-shaqeeyahaagu shilka wuxuu u sheegaa caymiskiisa shilalka shaqada (arbeidsongevallenverzekeraar): isagaa bixiya kharashka daryeelka. Shil culus waxaa sidoo kale loo sheegaa Toezicht op het Welzijn op het Werk. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.p": "Saaxiibkay shaqada wuu dhaawacmay. Xaggee buu joogaa gargaaraha degdegga ah?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.s": "Dhabarka ayaad ku dhaawacantay adigoo wax qaadaya. Waxaad ka baqaysaa inaad shaqada waydo. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.o1": "Isla maalintaas u sheeg madaxaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.o2": "Waxba ha odhan, si aadan shaqada u waayin.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.o3": "Sug oo eeg in xanuunku iskiis u tago.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.w": "Isla maalintaas sheeg, xitaa haddii uu u muuqdo mid yar: xanuunku goor dambe wuu sii xumaan karaa. Loo-shaqeeyahaaga looma oggola inuu kugu ciqaabo sheegiddaas. Ma waxaad ka shaqeysaa xafiis shaqo-qoris? Sidoo kale u sheeg xafiiska shaqo-qorista.", // nieuw, nalezen // nagelezen AI 15 dec
 };

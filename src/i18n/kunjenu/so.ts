@@ -17,9 +17,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Waan weydiin karaa cidda aan u tagayo.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Waan sheegi karaa inaanan fahmin.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Waan ka codsan karaa qof inuu si tartiib ah u hadlo.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "Waan fahmi karaa oo dhihi karaa tirooyinka ilaa labaatan.", // nieuw, nalezen
-    'kjn.u.basis.2': "Waan sheegi karaa cidda aan ahay iyo waxa aan haysto.", // nieuw, nalezen
-    'kjn.u.basis.3': "Waan sheegi karaa waxa ay tahay inaan sameeyo, waxa la ii oggol yahay iyo waxa aan rabo.", // nieuw, nalezen
+    'kjn.u.basis.1': "Waan fahmi karaa oo dhihi karaa tirooyinka ilaa labaatan.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.2': "Waan sheegi karaa cidda aan ahay iyo waxa aan haysto.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.3': "Waan sheegi karaa waxa ay tahay inaan sameeyo, waxa la ii oggol yahay iyo waxa aan rabo.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.do.1': "Waan fahmi karaa tilmaan gaaban sida “Zet het neer”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "Waan sheegi karaa inaan hawl dhammeeyay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Waan ka codsan karaa qof inuu qoro ama i tuso.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -33,7 +33,7 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "Waan fahmi karaa digniin sida “Pas op!”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Waan sheegi karaa inaanan weli wax baran.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "Waan weydiisan karaa caawimaad marka wax aad u culus yihiin.", // nieuw, nalezen
+    'kjn.u.safety.3': "Waan weydiisan karaa caawimaad marka wax aad u culus yihiin.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.1': "Waan weydiin karaa meesha dab-demiyuhu yaal.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Waan sheegi karaa shil dhacay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Waan sheegi karaa waayo-aragnimada aan leeyahay.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -93,11 +93,11 @@ const t: CultureTranslation = {
     'kjn.u.health.1': "Waan sheegi karaa meesha i xanuunaysa.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.health.2': "Waan ballan ka codsan karaa dhakhtarka qoyska (huisarts).", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.1': "Waan sheegi karaa inaanan fahmin warqad.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.money.2': "Taleefanka waan ugu dhihi karaa maya qofka khiyaanada sameeya.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.money.2': "Taleefanka waan ugu dhihi karaa maya qofka khiyaanada sameeya.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.travel.1': "Waan sheegi karaa sida aan shaqada u imaado.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.travel.2': "Waan weydiin karaa meesha uu joogsiga baska yahay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.society.1': "Waan weydiin karaa in la ii oggol yahay inaan codeeyo.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.society.2': "Waan sheegi karaa inaan rabo inaan diido go'aan (bezwaar maken).", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.society.2': "Waan sheegi karaa inaan rabo inaan diido go'aan (bezwaar maken).", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.warehouse.1': "Waan fahmi karaa amarro gaagaaban oo bakhaarka ah.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.2': "Waan sheegi karaa meesha wax yaallaan: bidix ama midig.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.build.1': "Waan fahmi karaa digniin goobta dhismaha.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -105,17 +105,17 @@ const t: CultureTranslation = {
     'kjn.u.factory.1': "Waan sheegi karaa in cillad jirto.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.factory.2': "Waan sheegi karaa waxa ka qaldan badeecad.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.care.1': "Waan weydiin karaa macmiil (cliënt) inaan caawin karo.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.care.2': "Waan u gudbin karaa wax kalkaaliyaha caafimaadka.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.care.2': "Waan u gudbin karaa wax kalkaaliyaha caafimaadka.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.horeca.1': "Waan weydiin karaa martida waxay rabaan inay cabbaan.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.horeca.2': "Waan sheegi karaa inaan weydiinayo shefka.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.horeca.2': "Waan sheegi karaa inaan weydiinayo shefka.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.clean.1': "Waan weydiin karaa meesha ay yaallaan alaabta nadiifinta.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.clean.2': "Waan uga digi karaa qof in dhulku simbiriirix yahay.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.clean.2': "Waan uga digi karaa qof in dhulku simbiriirix yahay.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.kas.1': "Waan weydiin karaa safka aan ka bilaabayo.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.kas.2': "Waan weydiin karaa in aqalka dhirta (kas) la buufiyay.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.kas.2': "Waan weydiin karaa in aqalka dhirta (kas) la buufiyay.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.tech.1': "Waan weydiin karaa in korontadu weli shidan tahay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tech.2': "Waan sheegi karaa in fiilo jabtay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.garage.1': "Waan sheegi karaa in taayir dabaysha ka baxday.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.garage.2': "Waan sheegi karaa in macmiilku ay tahay inuu marka hore oggolaado.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.garage.2': "Waan sheegi karaa in macmiilku ay tahay inuu marka hore oggolaado.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.sick.1': "Waan sheegi karaa inaan xanuunsanahay, oo waan sheegi karaa marka aan fiicnaado.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.sick.2': "Waan sheegi karaa waxa aanan weli samayn karin.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.sick.3': "Waan sheegi karaa inaan bilowga shaqaynayo badh maalmeed.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -164,7 +164,7 @@ const t: CultureTranslation = {
     'kjn.u.collection.2': "Waan sheegi karaa in weel qashin aad u culus yahay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.recycling.1': "Waan u sheegi karaa booqde meesha qashinkiisu galayo.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.recycling.2': "Waan sheegi karaa in mashiinka cadaadisku xannibmay.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.toddlers.1': "Waan sheegi karaa inaan ilmo xafaayadda u beddelayo.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.toddlers.1': "Waan sheegi karaa inaan ilmo xafaayadda u beddelayo.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.toddlers.2': "Waan weydiin karaa in ilmo seexday.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.daycare.1': "Waan u sheegi karaa waalid sida maalintu u dhacday.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.daycare.2': "Waan weydiin karaa cidda imanaysa inay ilmo qaaddo.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -183,7 +183,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "Waan garan karaa erayo ka mid ah calaamadaha badbaadada iyo dabka.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Waan weydiin karaa in alaab sun tahay.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "Waan weydiisan karaa saaxiib shaqo inuu jaranjarada qabto.", // nieuw, nalezen
+    'kjn.u.safework.3': "Waan weydiisan karaa saaxiib shaqo inuu jaranjarada qabto.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Waan sheegi karaa in cadaadisku xad-dhaafay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Wareejinta waan ka sheegi karaa wixii dhacay.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -194,34 +194,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "Waan sheegi karaa inaanan reachtruck kaxayn tababar la'aan.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Waan weydiin karaa inta alaab ceeriin ah ee la gelinayo.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': "Waan sheegi karaa waxa aan sameeyay.", // nieuw, nalezen
-    'kjn.u.past.2': "Waan ka sheekayn karaa waxa dhacay.", // nieuw, nalezen
+    'kjn.u.past.1': "Waan sheegi karaa waxa aan sameeyay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "Waan ka sheekayn karaa waxa dhacay.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': "Waan sheegi karaa sababta aan u daahay.", // nieuw, nalezen
-    'kjn.u.reason.2': "Waan weydiin karaa sababta ay tahay in wax la sameeyo.", // nieuw, nalezen
+    'kjn.u.reason.1': "Waan sheegi karaa sababta aan u daahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "Waan weydiin karaa sababta ay tahay in wax la sameeyo.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "Waan tusi karaa booqde jidka.", // nieuw, nalezen
-    'kjn.u.customers.2': "Si deggan ayaan uga jawaabi karaa marka macmiil cabanayo.", // nieuw, nalezen
+    'kjn.u.customers.1': "Waan tusi karaa booqde jidka.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "Si deggan ayaan uga jawaabi karaa marka macmiil cabanayo.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "Waan sheegi karaa in berkedda biyuhu jaban tahay.", // nieuw, nalezen
-    'kjn.u.livestock.2': "Waan weydiin karaa sacdee daawo qaadanaysa.", // nieuw, nalezen
-    'kjn.u.animalcare.1': "Waan sheegi karaa waxa aan ku arko xayawaan buka.", // nieuw, nalezen
-    'kjn.u.animalcare.2': "Milkiile waan u sheegi karaa sida ay ahayd.", // nieuw, nalezen
+    'kjn.u.livestock.1': "Waan sheegi karaa in berkedda biyuhu jaban tahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "Waan weydiin karaa sacdee daawo qaadanaysa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "Waan sheegi karaa waxa aan ku arko xayawaan buka.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "Milkiile waan u sheegi karaa sida ay ahayd.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "Waan weydiin karaa marti goorta aan qolkiisa nadiifiyo.", // nieuw, nalezen
-    'kjn.u.hotel.2': "Waan sheegi karaa meesha aan wax ka helay.", // nieuw, nalezen
-    'kjn.u.recreation.1': "Booqde waan si edeb leh ugu sharxi karaa in wax aan la oggolayn.", // nieuw, nalezen
-    'kjn.u.recreation.2': "Waan sheegi karaa waxa ilmo xiran yahay.", // nieuw, nalezen
+    'kjn.u.hotel.1': "Waan weydiin karaa marti goorta aan qolkiisa nadiifiyo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': "Waan sheegi karaa meesha aan wax ka helay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "Booqde waan si edeb leh ugu sharxi karaa in wax aan la oggolayn.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.2': "Waan sheegi karaa waxa ilmo xiran yahay.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "Waxaan u sharxi karaa macmiil waxa aan samaynayo.", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "Waxaan odhan karaa cadaadiska biyuhu aad buu u hooseeyaa.", // nieuw, nalezen
-    'kjn.u.evbike.1': "Waxaan odhan karaa ogolaansho ma lihi.", // nieuw, nalezen
-    'kjn.u.evbike.2': "Waxaan weydiin karaa in baabuur uu ka gudbay baaritaanka farsamada.", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "Waxaan u sharxi karaa macmiil waxa aan samaynayo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.homeinstall.2': "Waxaan odhan karaa cadaadiska biyuhu aad buu u hooseeyaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.1': "Waxaan odhan karaa ogolaansho ma lihi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.2': "Waxaan weydiin karaa in baabuur uu ka gudbay baaritaanka farsamada.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "Waxaan weydiin karaa in alaabta la keenay ay la mid tahay warqadda alaabta.", // nieuw, nalezen
-    'kjn.u.foodintake.2': "Waxaan odhan karaa in mashiin marka hore la damiyo.", // nieuw, nalezen
-    'kjn.u.stock.1': "Waxaan odhan karaa in kaydku aanu sax ahayn.", // nieuw, nalezen
-    'kjn.u.stock.2': "Waxaan weydiin karaa waxa fariinta khaladku ka dhigan tahay.", // nieuw, nalezen
+    'kjn.u.foodintake.1': "Waxaan weydiin karaa in alaabta la keenay ay la mid tahay warqadda alaabta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "Waxaan odhan karaa in mashiin marka hore la damiyo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.1': "Waxaan odhan karaa in kaydku aanu sax ahayn.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "Waxaan weydiin karaa waxa fariinta khaladku ka dhigan tahay.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 export default t;

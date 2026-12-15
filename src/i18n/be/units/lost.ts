@@ -48,29 +48,29 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-  'be.w.ww': "C4 (ስራሕኩም ምስ ተወደአ ካብ ኣስራሒ እትረኽብዎ ወረቐት)", // nieuw, nalezen
-  'be.w.uwv': "RVA (ብዛዕባ ሓገዝ ስራሕ ኣልቦነት ዝውስን ሃገራዊ ቤት ጽሕፈት)", // nieuw, nalezen
-  'be.s.ww.1': "ኣብ VDAB እምዝገብ።", // nieuw, nalezen
+  'be.w.ww': "C4 (ስራሕኩም ምስ ተወደአ ካብ ኣስራሒ እትረኽብዎ ወረቐት)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uwv': "RVA (ብዛዕባ ሓገዝ ስራሕ ኣልቦነት ዝውስን ሃገራዊ ቤት ጽሕፈት)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.ww.1': "ኣብ VDAB እምዝገብ።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.a': 'C4 እሓትት፡ ናብ ማሕበር ሰራሕተኛታት ድማ እኸይድ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.s.jobends.2': "ኣብ justitiehuis ምኽሪ እሓትት።", // nieuw, nalezen
-  'be.s.jobends.3': "መድሕነይ ይቕጽል እንተ ኾይኑ ንziekenfonds እሓትት።", // nieuw, nalezen
+  'be.s.jobends.2': "ኣብ justitiehuis ምኽሪ እሓትት።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.3': "መድሕነይ ይቕጽል እንተ ኾይኑ ንziekenfonds እሓትት።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.s.newjob.2': 'ወረቓቕቲ ደሞዘይ እዕቅቦም።',
-  'be.c.ww': "ሓገዝ ስራሕ ኣልቦነት", // nieuw, nalezen
-  'be.c.ww.b': end("ስራሕኩም ኣጥፊእኩም? ኣስራሒ እንተ ደንጎየ ኣብ ናይ መወዳእታ መዓልቲ ስራሕ C4 ይህበኩም። ብቕጽበት ኣብ VDAB ከም ስራሕ ደላዪ ተመዝገቡ። ድሕሪኡ ብማሕበር ሰራሕተኛታት (ABVV፡ ACV ወይ ACLVB) ወይ ኣባል እንተ ዘይኮንኩም ብHVW ሓገዝ ሕተቱ። ንRVA ባዕሉ ኣይትሓቱን፡ RVA ይውስን። መጀመርታ እኹል ግዜ ክትሰርሑ ኣለኩም። እቲ ሓገዝ ብግዜ ዝተገደበ እዩ፡ ክንደይ ይጸንሕ ክንደይ ከም ዝሰራሕኩም ይምርኮስ። ብዘይ ጽቡቕ ምኽንያት ባዕልኹም ስራሕ ገዲፍኩም? ሽዑ መብዛሕትኡ ግዜ ንግዜ ሓገዝ ኣይትረኽቡን።", tiBase, 'advice'), // nieuw, nalezen
-  'be.c.ww.p': "ሓገዝ ክሓትት እደሊ። እንታይ ክገብር ኣለኒ?", // nieuw, nalezen
+  'be.c.ww': "ሓገዝ ስራሕ ኣልቦነት", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.b': end("ስራሕኩም ኣጥፊእኩም? ኣስራሒ እንተ ደንጎየ ኣብ ናይ መወዳእታ መዓልቲ ስራሕ C4 ይህበኩም። ብቕጽበት ኣብ VDAB ከም ስራሕ ደላዪ ተመዝገቡ። ድሕሪኡ ብማሕበር ሰራሕተኛታት (ABVV፡ ACV ወይ ACLVB) ወይ ኣባል እንተ ዘይኮንኩም ብHVW ሓገዝ ሕተቱ። ንRVA ባዕሉ ኣይትሓቱን፡ RVA ይውስን። መጀመርታ እኹል ግዜ ክትሰርሑ ኣለኩም። እቲ ሓገዝ ብግዜ ዝተገደበ እዩ፡ ክንደይ ይጸንሕ ክንደይ ከም ዝሰራሕኩም ይምርኮስ። ብዘይ ጽቡቕ ምኽንያት ባዕልኹም ስራሕ ገዲፍኩም? ሽዑ መብዛሕትኡ ግዜ ንግዜ ሓገዝ ኣይትረኽቡን።", tiBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.p': "ሓገዝ ክሓትት እደሊ። እንታይ ክገብር ኣለኒ?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.s': { m: 'ብስራሕካ ተቖጢዕካ ሎሚ ክትገድፎ ትደሊ። ብልሒ ዝኾነ እንታይ እዩ?', f: 'ብስራሕኪ ተቖጢዕኪ ሎሚ ክትገድፍዮ ትደልዪ። ብልሒ ዝኾነ እንታይ እዩ?' },
   'be.c.ww.o1': { m: 'ቅድሚ ምግዳፍካ፡ ቅድም ምኽሪ ውሰድ።', f: 'ቅድሚ ምግዳፍኪ፡ ቅድም ምኽሪ ውሰዲ።', x: 'ቅድሚ ምግዳፍኩም፡ ቅድም ምኽሪ ውሰዱ።' },
   'be.c.ww.o2': { m: 'ሎሚ ስራሕካ ግደፍ፡ ብዝኾነ ሓገዝ ክትረክብ ኢኻ።', f: 'ሎሚ ስራሕኪ ግደፊ፡ ብዝኾነ ሓገዝ ክትረኽቢ ኢኺ።', x: 'ሎሚ ስራሕኩም ግደፉ፡ ብዝኾነ ሓገዝ ክትረኽቡ ኢኹም።' }, // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.ww.o3': { m: 'ገለ ከይበልካ ናብ ስራሕ ምምጻእ ኣቋርጽ።', f: 'ገለ ከይበልኪ ናብ ስራሕ ምምጻእ ኣቋርጺ።', x: 'ገለ ከይበልኩም ናብ ስራሕ ምምጻእ ኣቋርጹ።' },
-  'be.c.ww.w': "ስራሕ ምግዳፍ ንግዜ ሓገዝኩም ከጥፍኣልኩም ይኽእል። መጀመርታ ምስ ተቖጻጻሪ፡ ማሕበር ሰራሕተኛታት ወይ justitiehuis ምዝራብ ዝሓሸ መንገዲ ክትረኽቡ ይሕግዘኩም።", // nieuw, nalezen
+  'be.c.ww.w': "ስራሕ ምግዳፍ ንግዜ ሓገዝኩም ከጥፍኣልኩም ይኽእል። መጀመርታ ምስ ተቖጻጻሪ፡ ማሕበር ሰራሕተኛታት ወይ justitiehuis ምዝራብ ዝሓሸ መንገዲ ክትረኽቡ ይሕግዘኩም።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends': { m: 'ስራሕካ ይውዳእ፡ ካልእ እንታይ ይቋረጽ?', f: 'ስራሕኪ ይውዳእ፡ ካልእ እንታይ ይቋረጽ?', x: 'ስራሕኩም ይውዳእ፡ ካልእ እንታይ ይቋረጽ?' },
   'be.c.jobends.b': end("ስራሕኩም ምስ ተወደአ፡ ናይ መወዳእታ ሕሳብ (eindafrekening) ተቖጻጸሩ፡ C4 ድማ ሕተቱ። ሰራሕተኛ ቤት ጽሕፈት (bediende) ዶ ኢኹም? ሽዑ ገንዘብ ዕረፍቲ ምስ ናይ መወዳእታ ደሞዝ ትረኽቡ። ሰራሕተኛ ኢድ (arbeider)? ሽዑ ኣብ ዝቕጽል ዓመት ካብ ፈንድ ዕረፍቲ (vakantiekas) ትረኽብዎ። ብኤጀንሲ ዝመጸ ገዛ ወይ ሚኒባስ ብሓደ ግዜ ክውዳእ ይኽእል። ውዕል ክራይኩም ናይ ገዛእ ርእሱ ሕግታት ኣለዎ፡ ቅድሚ ካብ ገዛ ምውጻእኩም ምኽሪ ሕተቱ። ንሕክምና ብziekenfonds መድሕን ኣለኩም። ምስ ሓገዝ ስራሕ ኣልቦነት መብዛሕትኡ ግዜ መድሕን ይቕጽል። ገዛ ትቕይሩ ዶ? ኣብ ውሽጢ 8 መዓልቲ ስራሕ ንgemeente (ምምሕዳር ከተማ) ሓብሩ። ናብ ሃገርኩም ትምለሱ ዶ? ንziekenfonds ሕተቱ።", tiBase, 'advice'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.jobends.p': 'ናይ መወዳእታ ሕሳበይ መዓስ ይበጽሓኒ?', // nagelezen AI ronde 3
-  'be.c.jobends.s': "ስራሕኩም ዓርቢ ይውዳእ። ኤጀንሲ ክፍልኹም እውን የዳሉ። እንታይ ትገብሩ?", // nieuw, nalezen
-  'be.c.jobends.o1': "ውዕል ክራይ እንታይ ከም ዝብል ምሕታት፡ ምኽሪ ድማ ምውሳድ።", // nieuw, nalezen
-  'be.c.jobends.o2': "ስራሕ ስለ ዝውዳእ ዓርቢ ካብ ክፍሊ ምውጻእ።", // nieuw, nalezen
-  'be.c.jobends.o3': "ምጽናሕ፡ ምስ ዝኾነ ሰብ ብዛዕባኡ ዘይምዝራብ።", // nieuw, nalezen
-  'be.c.jobends.w': "ውዕል ክራይኩም ካብ ውዕል ስራሕኩም ፍሉይ እዩ። ክንደይ ግዜ ክትጸንሑ ከም ትኽእሉ ኣብኡ ይጽሓፍ። justitiehuis ናይ መጀመርታ ናጻ ምኽሪ ክህበኩም ይኽእል።", // nieuw, nalezen
+  'be.c.jobends.s': "ስራሕኩም ዓርቢ ይውዳእ። ቤት ጽሕፈት ግዝያዊ ስራሕ ክፍልኹም እውን የዳሉ። እንታይ ትገብሩ?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.jobends.o1': "ውዕል ክራይ እንታይ ከም ዝብል ምሕታት፡ ምኽሪ ድማ ምውሳድ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o2': "ስራሕ ስለ ዝውዳእ ዓርቢ ካብ ክፍሊ ምውጻእ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o3': "ምጽናሕ፡ ምስ ዝኾነ ሰብ ብዛዕባኡ ዘይምዝራብ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.w': "ውዕል ክራይኩም ካብ ውዕል ስራሕኩም ፍሉይ እዩ። ክንደይ ግዜ ክትጸንሑ ከም ትኽእሉ ኣብኡ ይጽሓፍ። justitiehuis ናይ መጀመርታ ናጻ ምኽሪ ክህበኩም ይኽእል።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob': 'ሓድሽ ስራሕ ምድላይ',
   'be.c.newjob.b': end("ቅድሚ ምኻድኩም ናይ ምስክርነት ደብዳቤ (referentie) ሕተቱ። ወረቓቕቲ ደሞዝ (loonbrieven)፡ ውዕልኩምን C4ን ዓቅቡ። CV ኣሐድሱ። ኣብ VDAB (vdab.be)ን ኣብ ኣባይቲ ጽሕፈት ግዝያዊ ስራሕ (interimkantoren)ን ስራሕ ድለዩ። ስራሕ ንምርካብ ፈጺምኩም ገንዘብ ኣይትኽፈሉ።", tiBase, 'abuse'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.newjob.p': 'ስምኩም ከም መወከሲ ክህብ ይኽእል ዶ?',
@@ -82,29 +82,29 @@ export const ti: Gloss = {
 };
 
 export const fa: Gloss = {
-  'be.w.ww': "C4 (کاغذی از کارفرما وقتی کارت تمام می‌شود)", // nieuw, nalezen
-  'be.w.uwv': "RVA (ادارهٔ ملی که دربارهٔ کمک‌هزینهٔ بیکاری تصمیم می‌گیرد)", // nieuw, nalezen
-  'be.s.ww.1': "در VDAB ثبت‌نام می‌کنم.", // nieuw, nalezen
-  'be.c.ww.a': "C4 خودم را می‌خواهم و به اتحادیه می‌روم.", // nieuw, nalezen
-  'be.s.jobends.2': "از justitiehuis مشورت می‌گیرم.", // nieuw, nalezen
-  'be.s.jobends.3': "از ziekenfonds خودم می‌پرسم که بیمه‌ام ادامه دارد یا نه.", // nieuw, nalezen
+  'be.w.ww': "C4 (کاغذی از کارفرما وقتی کارت تمام می‌شود)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uwv': "RVA (ادارهٔ ملی که دربارهٔ کمک‌هزینهٔ بیکاری تصمیم می‌گیرد)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.ww.1': "در VDAB ثبت‌نام می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.a': "C4 خودم را می‌خواهم و به اتحادیه می‌روم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.2': "از justitiehuis مشورت می‌گیرم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.3': "از ziekenfonds خودم می‌پرسم که بیمه‌ام ادامه دارد یا نه.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.s.newjob.2': 'فیش‌های حقوقی‌ام را نگه می‌دارم.',
-  'be.c.ww': "کمک‌هزینهٔ بیکاری", // nieuw, nalezen
-  'be.c.ww.b': end("کارت را از دست داده‌ای؟ کارفرما حداکثر در آخرین روز کاری‌ات یک C4 به تو می‌دهد. فوراً در VDAB به‌عنوان کارجو ثبت‌نام کن. بعد کمک‌هزینه‌ات را از طریق اتحادیهٔ کارگری (ABVV، ACV یا ACLVB) درخواست کن، یا اگر عضو نیستی از طریق HVW. درخواست را به خود RVA نمی‌دهی: RVA تصمیم می‌گیرد. اول باید به اندازهٔ کافی کار کرده باشی. کمک‌هزینه از نظر زمانی محدود است: مدت آن به این بستگی دارد که چقدر کار کرده‌ای. خودت بدون دلیل خوب استعفا داده‌ای؟ پس معمولاً برای مدتی کمک‌هزینه نمی‌گیری.", faBase, 'advice'), // nieuw, nalezen
-  'be.c.ww.p': "می‌خواهم کمک‌هزینه درخواست کنم. چه باید بکنم؟", // nieuw, nalezen
+  'be.c.ww': "کمک‌هزینهٔ بیکاری", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.b': end("کارت را از دست داده‌ای؟ کارفرما حداکثر در آخرین روز کاری‌ات یک C4 به تو می‌دهد. فوراً در VDAB به‌عنوان کارجو ثبت‌نام کن. بعد کمک‌هزینه‌ات را از طریق اتحادیهٔ کارگری (ABVV، ACV یا ACLVB) درخواست کن، یا اگر عضو نیستی از طریق HVW. درخواست را به خود RVA نمی‌دهی: RVA تصمیم می‌گیرد. اول باید به اندازهٔ کافی کار کرده باشی. کمک‌هزینه از نظر زمانی محدود است: مدت آن به این بستگی دارد که چقدر کار کرده‌ای. خودت بدون دلیل خوب استعفا داده‌ای؟ پس معمولاً برای مدتی کمک‌هزینه نمی‌گیری.", faBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.p': "می‌خواهم کمک‌هزینه درخواست کنم. چه باید بکنم؟", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.s': 'از کارت عصبانی هستی و می‌خواهی امروز استعفا بدهی. کار عاقلانه چیست؟',
   'be.c.ww.o1': 'اول مشورت بگیر، قبل از اینکه استعفا بدهی.',
-  'be.c.ww.o2': "امروز استعفا بده: به هر حال کمک‌هزینه می‌گیری.", // nieuw, nalezen
+  'be.c.ww.o2': "امروز استعفا بده: به هر حال کمک‌هزینه می‌گیری.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.o3': 'بدون اینکه چیزی بگویی دیگر سر کار نرو.',
-  'be.c.ww.w': "استعفا می‌تواند برای مدتی کمک‌هزینه‌ات را از بین ببرد. حرف زدن اول با سرپرست، اتحادیه یا justitiehuis می‌تواند کمکت کند راه بهتری پیدا کنی.", // nieuw, nalezen
+  'be.c.ww.w': "استعفا می‌تواند برای مدتی کمک‌هزینه‌ات را از بین ببرد. حرف زدن اول با سرپرست، اتحادیه یا justitiehuis می‌تواند کمکت کند راه بهتری پیدا کنی.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends': "کارت تمام می‌شود: چه چیزهای دیگری تمام می‌شود؟",
-  'be.c.jobends.b': end("وقتی کارت تمام می‌شود، تسویه‌حساب نهایی (eindafrekening) را بررسی کن و C4 خودت را بخواه. کارمند اداری (bediende) هستی؟ پس پول تعطیلاتت را با آخرین حقوقت می‌گیری. کارگر (arbeider) هستی؟ پس آن را سال بعد از صندوق تعطیلات (vakantiekas) می‌گیری. خانه یا ونی که از طریق دفتر کاریابی موقت داری ممکن است هم‌زمان تمام شود. قرارداد اجاره‌ات قانون‌های خودش را دارد: پیش از ترک خانه مشورت بگیر. برای درمان از طریق ziekenfonds بیمه هستی. با کمک‌هزینهٔ بیکاری معمولاً بیمه می‌مانی. اسباب‌کشی می‌کنی؟ ظرف ۸ روز کاری به gemeente (شهرداری) خبر بده. به کشور خودت برمی‌گردی؟ از ziekenfonds خودت بپرس.", faBase, 'advice'), // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.jobends.b': end("وقتی کارت تمام می‌شود، تسویه‌حساب نهایی (eindafrekening) را بررسی کن و C4 خودت را بخواه. کارمند اداری (bediende) هستی؟ پس پول تعطیلاتت را با آخرین حقوقت می‌گیری. کارگر (arbeider) هستی؟ پس آن را سال بعد از صندوق تعطیلات (vakantiekas) می‌گیری. خانه یا ونی که از طریق دفتر کاریابی موقت داری ممکن است هم‌زمان تمام شود. قرارداد اجاره‌ات قانون‌های خودش را دارد: پیش از ترک خانه مشورت بگیر. برای درمان از طریق ziekenfonds بیمه هستی. با کمک‌هزینهٔ بیکاری معمولاً بیمه می‌مانی. اسباب‌کشی می‌کنی؟ ظرف ۸ روز کاری به gemeente (شهرداری) خبر بده. به کشور خودت برمی‌گردی؟ از ziekenfonds خودت بپرس.", faBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends.p': "کی تسویه‌حساب نهایی‌ام را می‌گیرم؟",
-  'be.c.jobends.s': "کارت جمعه تمام می‌شود. دفتر کاریابی موقت اتاقت را هم جور کرده است. چه کار می‌کنی؟", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.jobends.o1': "بپرس در قرارداد اجاره‌ات چه نوشته، و مشورت بگیر.", // nieuw, nalezen
-  'be.c.jobends.o2': "جمعه از اتاق برو، چون کار تمام می‌شود.", // nieuw, nalezen
-  'be.c.jobends.o3': "بمان، و با هیچ‌کس دربارهٔ آن حرف نزن.", // nieuw, nalezen
-  'be.c.jobends.w': "قرارداد اجاره‌ات از قرارداد کارت جداست. در آن نوشته چه مدت می‌توانی بمانی. در justitiehuis می‌توانی اولین مشاوره را رایگان بگیری.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.jobends.s': "کارت جمعه تمام می‌شود. دفتر کاریابی موقت اتاقت را هم جور کرده است. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o1': "بپرس در قرارداد اجاره‌ات چه نوشته، و مشورت بگیر.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o2': "جمعه از اتاق برو، چون کار تمام می‌شود.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o3': "بمان، و با هیچ‌کس دربارهٔ آن حرف نزن.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.w': "قرارداد اجاره‌ات از قرارداد کارت جداست. در آن نوشته چه مدت می‌توانی بمانی. در justitiehuis می‌توانی اولین مشاوره را رایگان بگیری.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob': 'دنبال کار جدید گشتن',
   'be.c.newjob.b': end("پیش از رفتن، یک معرفی‌نامه (referentie) بخواه. فیش‌های حقوقی (loonbrieven)، قرارداد و C4 خودت را نگه دار. رزومه‌ات را به‌روز کن. در VDAB (vdab.be) و در دفترهای کاریابی موقت (interimkantoren) دنبال کار بگرد. هرگز برای گرفتن کار پول نده.", faBase, 'abuse'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.newjob.p': 'می‌توانم اسم شما را به‌عنوان معرف بدهم؟',
@@ -116,29 +116,29 @@ export const fa: Gloss = {
 };
 
 export const prs: Gloss = {
-  'be.w.ww': "C4 (کاغذی از کارفرما وقتی کار شما ختم می‌شود)", // nieuw, nalezen
-  'be.w.uwv': "RVA (ادارهٔ ملی که دربارهٔ کمک‌پول بیکاری تصمیم می‌گیرد)", // nieuw, nalezen
-  'be.s.ww.1': "در VDAB ثبت‌نام می‌کنم.", // nieuw, nalezen
-  'be.c.ww.a': "C4 خود را می‌خواهم و به اتحادیه می‌روم.", // nieuw, nalezen
-  'be.s.jobends.2': "از justitiehuis مشوره می‌گیرم.", // nieuw, nalezen
+  'be.w.ww': "C4 (کاغذی از کارفرما وقتی کار شما ختم می‌شود)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uwv': "RVA (ادارهٔ ملی که دربارهٔ کمک‌پول بیکاری تصمیم می‌گیرد)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.ww.1': "در VDAB ثبت‌نام می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.a': "C4 خود را می‌خواهم و به اتحادیه می‌روم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.2': "از justitiehuis مشوره می‌گیرم.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.s.jobends.3': "از ziekenfonds خود می‌پرسم که بیمه‌ام ادامه دارد یا نی.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.s.newjob.2': 'ورق‌های معاش خود را نگه می‌دارم.',
-  'be.c.ww': "کمک‌پول بیکاری", // nieuw, nalezen
-  'be.c.ww.b': end("کار خود را از دست داده‌اید؟ کارفرما حداکثر در آخرین روز کاری شما یک C4 به شما می‌دهد. فوراً در VDAB به‌حیث کارجو ثبت‌نام کنید. بعد کمک‌پول خود را از طریق اتحادیهٔ کارگری (ABVV، ACV یا ACLVB) درخواست کنید، یا اگر عضو نیستید از طریق HVW. درخواست را به خود RVA نمی‌دهید: RVA تصمیم می‌گیرد. اول باید به اندازهٔ کافی کار کرده باشید. کمک‌پول از نظر زمان محدود است: مدت آن به این بستگی دارد که چقدر کار کرده‌اید. خود تان بدون دلیل خوب استعفا داده‌اید؟ پس معمولاً برای مدتی کمک‌پول نمی‌گیرید.", prsBase, 'advice'), // nieuw, nalezen
-  'be.c.ww.p': "می‌خواهم کمک‌پول درخواست کنم. چه باید بکنم؟", // nieuw, nalezen
+  'be.c.ww': "کمک‌پول بیکاری", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.b': end("کار خود را از دست داده‌اید؟ کارفرما حداکثر در آخرین روز کاری شما یک C4 به شما می‌دهد. فوراً در VDAB به‌حیث کارجو ثبت‌نام کنید. بعد کمک‌پول خود را از طریق اتحادیهٔ کارگری (ABVV، ACV یا ACLVB) درخواست کنید، یا اگر عضو نیستید از طریق HVW. درخواست را به خود RVA نمی‌دهید: RVA تصمیم می‌گیرد. اول باید به اندازهٔ کافی کار کرده باشید. کمک‌پول از نظر زمان محدود است: مدت آن به این بستگی دارد که چقدر کار کرده‌اید. خود تان بدون دلیل خوب استعفا داده‌اید؟ پس معمولاً برای مدتی کمک‌پول نمی‌گیرید.", prsBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.p': "می‌خواهم کمک‌پول درخواست کنم. چه باید بکنم؟", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.s': 'شما از کار خود قهر هستید و می‌خواهید امروز استعفا بدهید. کار هوشیارانه چیست؟',
   'be.c.ww.o1': 'اول مشوره بگیرید، پیش از اینکه استعفا بدهید.',
-  'be.c.ww.o2': "امروز استعفا بدهید: به هر حال کمک‌پول می‌گیرید.", // nieuw, nalezen
+  'be.c.ww.o2': "امروز استعفا بدهید: به هر حال کمک‌پول می‌گیرید.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.o3': 'بدون اینکه چیزی بگویید دیگر به کار نیایید.',
-  'be.c.ww.w': "استعفا می‌تواند برای مدتی کمک‌پول شما را از بین ببرد. گپ زدن اول با سرپرست، اتحادیه یا justitiehuis می‌تواند کمک کند که راه بهتری پیدا کنید.", // nieuw, nalezen
+  'be.c.ww.w': "استعفا می‌تواند برای مدتی کمک‌پول شما را از بین ببرد. گپ زدن اول با سرپرست، اتحادیه یا justitiehuis می‌تواند کمک کند که راه بهتری پیدا کنید.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends': "کار شما تمام می‌شود: دیگر چه چیزها تمام می‌شود؟",
-  'be.c.jobends.b': end("وقتی کار شما ختم می‌شود، تصفیه‌حساب نهایی (eindafrekening) را چک کنید و C4 خود را بخواهید. کارمند دفتری (bediende) هستید؟ پس پول رخصتی خود را با آخرین معاش می‌گیرید. کارگر (arbeider) هستید؟ پس آن را سال بعد از صندوق رخصتی (vakantiekas) می‌گیرید. خانه یا موتر وان از طریق دفتر کاریابی موقت شاید همزمان ختم شود. قرارداد کرایهٔ شما مقررات خود را دارد: پیش از ترک خانه مشوره بگیرید. برای تداوی از طریق ziekenfonds بیمه هستید. با کمک‌پول بیکاری معمولاً بیمه می‌مانید. کوچ می‌کنید؟ در ظرف ۸ روز کاری به gemeente (شاروالی) خبر بدهید. به کشور خود برمی‌گردید؟ از ziekenfonds خود بپرسید.", prsBase, 'advice'), // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.jobends.b': end("وقتی کار شما ختم می‌شود، تصفیه‌حساب نهایی (eindafrekening) را چک کنید و C4 خود را بخواهید. کارمند دفتری (bediende) هستید؟ پس پول رخصتی خود را با آخرین معاش می‌گیرید. کارگر (arbeider) هستید؟ پس آن را سال بعد از صندوق رخصتی (vakantiekas) می‌گیرید. خانه یا موتر وان از طریق دفتر کاریابی موقت شاید همزمان ختم شود. قرارداد کرایهٔ شما مقررات خود را دارد: پیش از ترک خانه مشوره بگیرید. برای تداوی از طریق ziekenfonds بیمه هستید. با کمک‌پول بیکاری معمولاً بیمه می‌مانید. کوچ می‌کنید؟ در ظرف ۸ روز کاری به gemeente (شاروالی) خبر بدهید. به کشور خود برمی‌گردید؟ از ziekenfonds خود بپرسید.", prsBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends.p': "تصفیه‌حساب آخر خود را چه وقت می‌گیرم؟",
-  'be.c.jobends.s': "کار شما روز جمعه ختم می‌شود. دفتر کاریابی موقت اتاق شما را هم جور کرده است. چه می‌کنید؟", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.jobends.o1': "بپرسید که در قرارداد کرایه چه نوشته، و مشوره بگیرید.", // nieuw, nalezen
-  'be.c.jobends.o2': "روز جمعه از اتاق بروید، چون کار ختم می‌شود.", // nieuw, nalezen
-  'be.c.jobends.o3': "بمانید، و با هیچ کس دربارهٔ آن گپ نزنید.", // nieuw, nalezen
-  'be.c.jobends.w': "قرارداد کرایهٔ شما از قرارداد کار جداست. در آن نوشته که چه مدت می‌توانید بمانید. در justitiehuis می‌توانید اولین مشوره را رایگان بگیرید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.jobends.s': "کار شما روز جمعه ختم می‌شود. دفتر کاریابی موقت اتاق شما را هم جور کرده است. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o1': "بپرسید که در قرارداد کرایه چه نوشته، و مشوره بگیرید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o2': "روز جمعه از اتاق بروید، چون کار ختم می‌شود.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o3': "بمانید، و با هیچ کس دربارهٔ آن گپ نزنید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.w': "قرارداد کرایهٔ شما از قرارداد کار جداست. در آن نوشته که چه مدت اجازه دارید بمانید. در justitiehuis می‌توانید اولین مشوره را مفت بگیرید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.newjob': 'کار نو پالیدن',
   'be.c.newjob.b': end("پیش از رفتن، یک معرفی‌نامه (referentie) بخواهید. ورق‌های معاش (loonbrieven)، قرارداد و C4 خود را نگه دارید. CV خود را تازه کنید. در VDAB (vdab.be) و در دفترهای کاریابی موقت (interimkantoren) کار بپالید. هرگز برای گرفتن کار پول ندهید.", prsBase, 'abuse'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.newjob.p': 'نام شما را به حیث معرف داده می‌توانم؟',
@@ -457,35 +457,35 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-  'be.w.ww': "C4 (warqadda loo-shaqeeyahaagu ku siiyo marka shaqadaadu dhammaato)", // nieuw, nalezen
-  'be.w.uwv': "RVA (xafiiska qaranka ee go'aamiya gargaarka shaqo la'aanta)", // nieuw, nalezen
-  'be.s.ww.1': "Waxaan iska diiwaangelinayaa VDAB.", // nieuw, nalezen
-  'be.c.ww.a': "Waxaan codsanayaa C4-kayga oo waxaan aadayaa ururka shaqaalaha.", // nieuw, nalezen
-  'be.s.jobends.2': "Waxaan talo weydiinayaa justitiehuis.", // nieuw, nalezen
-  'be.s.jobends.3': "Waxaan weydiinayaa ziekenfonds-kayga in caymiskaygu sii socdo.", // nieuw, nalezen
-  'be.s.newjob.2': "Warqadahayga mushaharka waan kaydiyaa.", // nieuw, nalezen
-  'be.c.ww': "Gargaarka shaqo la'aanta", // nieuw, nalezen
-  'be.c.ww.b': "Shaqadii ma kaa lumtay? Loo-shaqeeyahaagu wuxuu ku siinayaa C4, ugu dambayn maalintaada shaqo ee ugu dambaysa. Isla markiiba iska diiwaangeli VDAB sidii qof shaqo raadinaya. Kadib gargaarkaaga ka codso urur shaqaale (ABVV, ACV ama ACLVB), ama HVW haddii aadan xubin ahayn. Kama codsanaysid RVA laftiisa: RVA ayaa go'aamisa. Waa inaad marka hore shaqaysay muddo ku filan. Gargaarku waqti ayuu leeyahay: inta uu le'eg yahay waxay ku xiran tahay inta aad shaqaysay. Shaqada ma iska dhaaftay adigu, sabab wanaagsan la'aan? Markaas badanaa muddo gargaar ma helaysid. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.ww.p': "Waxaan rabaa inaan codsado gargaar. Maxaan sameeyaa?", // nieuw, nalezen
-  'be.c.ww.s': "Shaqadaada ayaad ka xanaaqsan tahay oo waxaad rabtaa inaad maanta iska dhaafto. Maxaa caqli ah?", // nieuw, nalezen
-  'be.c.ww.o1': "Marka hore talo weydii, intaadan iska dhaafin.", // nieuw, nalezen
-  'be.c.ww.o2': "Maanta iska dhaaf: si kastaba gargaar waad heli doontaa.", // nieuw, nalezen
-  'be.c.ww.o3': "Jooji imaanshaha shaqada adoon waxba odhan.", // nieuw, nalezen
-  'be.c.ww.w': "Iska dhaafidda shaqadu waxay muddo kaa lumin kartaa gargaarkaaga. Marka hore la hadalka madaxaaga, ururka shaqaalaha ama justitiehuis ayaa kaa caawin kara inaad hesho waddo ka wanaagsan.", // nieuw, nalezen
-  'be.c.jobends': "Shaqadaadu way dhammaanaysaa: maxaa kale oo istaagaya?", // nieuw, nalezen
-  'be.c.jobends.b': "Marka shaqadaadu dhammaato, hubi mushaharkaaga ugu dambeeya (eindafrekening), oo codso C4-kaaga. Ma tahay shaqaale xafiis (bediende)? Markaas lacagta fasaxa waxaad la helaysaa mushaharkaaga ugu dambeeya. Shaqaale gacmeed (arbeider)? Markaas waxaad helaysaa sannadka xiga, sanduuqa fasaxa (vakantiekas). Guriga ama baabuurka xafiiska shaqo-qorista ayaa isla waqtigaas istaagi kara. Qandaraaska kiradaadu xeerar u gaar ah ayuu leeyahay: talo weydii intaadan guriga ka bixin. Daryeelka caafimaadka waxaad ku caymisan tahay ziekenfonds-kaaga. Gargaarka shaqo la'aanta, badanaa caymiskaagu wuu sii jiraa. Ma guuraysaa? U sheeg gemeente-ga 8 maalmood oo shaqo gudahood. Ma ku noqonaysaa dalkaagii? Weydii ziekenfonds-kaaga. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.jobends.p': "Goorma ayaan helayaa mushaharkayga ugu dambeeya?", // nieuw, nalezen
-  'be.c.jobends.s': "Shaqadaadu waxay dhammaanaysaa Jimcaha. Xafiiska shaqo-qorista ayaa sidoo kale kuu diyaariya qolkaaga. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.jobends.o1': "Weydii waxa qandaraaska kiradaadu sheegayo, oo talo raadso.", // nieuw, nalezen
-  'be.c.jobends.o2': "Qolka ka bax Jimcaha, maxaa yeelay shaqadu way istaagaysaa.", // nieuw, nalezen
-  'be.c.jobends.o3': "Joog, oo qofna ha kala hadlin.", // nieuw, nalezen
-  'be.c.jobends.w': "Qandaraaska kiradaadu wuu ka gooni yahay qandaraaskaaga shaqada. Wuxuu sheegayaa inta aad joogi karto. Justitiehuis ayaa ku siin kara talo koowaad oo bilaash ah.", // nieuw, nalezen
-  'be.c.newjob': "Raadinta shaqo cusub", // nieuw, nalezen
-  'be.c.newjob.b': "Intaadan bixin, codso tixraac (referentie). Kaydi warqadahaaga mushaharka (loonbrieven), qandaraaskaaga iyo C4-kaaga. Cusboonaysii CV-gaaga. Shaqo ka raadi VDAB (vdab.be) iyo xafiisyada shaqo-qorista (interimkantoren). Weligaa lacag ha bixin si aad shaqo u hesho. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, justitiehuis (talo sharci oo bilaash ah) ama Payoke.", // nieuw, nalezen
-  'be.c.newjob.p': "Magacaaga ma u bixin karaa tixraac ahaan?", // nieuw, nalezen
-  'be.c.newjob.s': "Qof ayaa kuu soo bandhigay shaqo, laakiin marka hore waa inaad bixisaa 300 euro “shaqada dartiis”. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.newjob.o1': "Ha bixin. Raadso xafiis shaqo-qoris oo dhab ah.", // nieuw, nalezen
-  'be.c.newjob.o2': "Bixi, maxaa yeelay shaqo wanaagsan way u qalantaa.", // nieuw, nalezen
-  'be.c.newjob.o3': "Hadda bixi kala bar, inta kalena goor dambe.", // nieuw, nalezen
-  'be.c.newjob.w': "Lacag in shaqo laguu weydiiyo waa calaamad digniin ah. Xafiis shaqo-qoris lacag kaama qaadan karo shaqo raadinta. Shaqo waxaad sidoo kale ka raadin kartaa VDAB.", // nieuw, nalezen
+  'be.w.ww': "C4 (warqadda loo-shaqeeyahaagu ku siiyo marka shaqadaadu dhammaato)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uwv': "RVA (xafiiska qaranka ee go'aamiya gargaarka shaqo la'aanta)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.ww.1': "Waxaan iska diiwaangelinayaa VDAB.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.a': "Waxaan codsanayaa C4-kayga oo waxaan aadayaa ururka shaqaalaha.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.2': "Waxaan talo weydiinayaa justitiehuis.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.3': "Waxaan weydiinayaa ziekenfonds-kayga in caymiskaygu sii socdo iyo in kale.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.s.newjob.2': "Warqadahayga mushaharka waan kaydiyaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww': "Gargaarka shaqo la'aanta", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.b': "Shaqadii ma kaa lumtay? Loo-shaqeeyahaagu wuxuu ku siinayaa C4, ugu dambayn maalintaada shaqo ee ugu dambaysa. Isla markiiba iska diiwaangeli VDAB sidii qof shaqo raadinaya. Kadib gargaarkaaga ka codso urur shaqaale (ABVV, ACV ama ACLVB), ama HVW haddii aadan xubin ahayn. Kama codsanaysid RVA laftiisa: RVA ayaa go'aamisa. Waa inaad marka hore shaqaysay muddo ku filan. Gargaarku waqti xaddidan ayuu socdaa: inta uu le'eg yahay waxay ku xiran tahay inta aad shaqaysay. Shaqada ma iska dhaaftay adigu, sabab wanaagsan la'aan? Markaas badanaa muddo gargaar ma helaysid. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.ww.p': "Waxaan rabaa inaan codsado gargaar. Maxaan sameeyaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.s': "Shaqadaada ayaad ka xanaaqsan tahay oo waxaad rabtaa inaad maanta iska dhaafto. Maxaa caqli ah?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.o1': "Marka hore talo weydii, intaadan iska dhaafin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.o2': "Maanta iska dhaaf: si kastaba gargaar waad heli doontaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.o3': "Jooji imaanshaha shaqada adoon waxba odhan.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.w': "Iska dhaafidda shaqadu waxay muddo kaa lumin kartaa gargaarkaaga. Marka hore la hadalka madaxaaga, ururka shaqaalaha ama justitiehuis ayaa kaa caawin kara inaad hesho waddo ka wanaagsan.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends': "Shaqadaadu way dhammaanaysaa: maxaa kale oo istaagaya?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.b': "Marka shaqadaadu dhammaato, hubi mushaharkaaga ugu dambeeya (eindafrekening), oo codso C4-kaaga. Ma tahay shaqaale xafiis (bediende)? Markaas lacagta fasaxa waxaad la helaysaa mushaharkaaga ugu dambeeya. Shaqaale gacmeed (arbeider)? Markaas waxaad helaysaa sannadka xiga, sanduuqa fasaxa (vakantiekas). Guriga ama baabuurka xafiiska shaqo-qorista ayaa isla waqtigaas istaagi kara. Qandaraaska kiradaadu xeerar u gaar ah ayuu leeyahay: talo weydii intaadan guriga ka bixin. Daryeelka caafimaadka waxaad ku caymisan tahay ziekenfonds-kaaga. Gargaarka shaqo la'aanta, badanaa caymiskaagu wuu sii jiraa. Ma guuraysaa? U sheeg gemeente-ga 8 maalmood oo shaqo gudahood. Ma ku noqonaysaa dalkaagii? Weydii ziekenfonds-kaaga. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.p': "Goorma ayaan helayaa mushaharkayga ugu dambeeya?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.s': "Shaqadaadu waxay dhammaanaysaa Jimcaha. Xafiiska shaqo-qorista ayaa sidoo kale kuu diyaariya qolkaaga. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o1': "Weydii waxa qandaraaska kiradaadu sheegayo, oo talo raadso.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o2': "Qolka ka bax Jimcaha, maxaa yeelay shaqadu way istaagaysaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o3': "Joog, oo qofna ha kala hadlin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.w': "Qandaraaska kiradaadu wuu ka gooni yahay qandaraaskaaga shaqada. Wuxuu sheegayaa inta aad joogi karto. Justitiehuis ayaa ku siin kara talo koowaad oo bilaash ah.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.newjob': "Raadinta shaqo cusub", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.newjob.b': "Intaadan bixin, codso tixraac (referentie). Kaydi warqadahaaga mushaharka (loonbrieven), qandaraaskaaga iyo C4-kaaga. Cusboonaysii CV-gaaga. Shaqo ka raadi VDAB (vdab.be) iyo xafiisyada shaqo-qorista (interimkantoren). Weligaa lacag ha bixin si aad shaqo u hesho. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, justitiehuis (talo sharci oo bilaash ah) ama Payoke.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.newjob.p': "Magacaaga ma u bixin karaa tixraac ahaan?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.newjob.s': "Qof ayaa kuu soo bandhigay shaqo, laakiin marka hore waa inaad bixisaa 300 euro “shaqada dartiis”. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.newjob.o1': "Ha bixin. Raadso xafiis shaqo-qoris oo dhab ah.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.newjob.o2': "Bixi, maxaa yeelay shaqo wanaagsan way u qalantaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.newjob.o3': "Hadda bixi kala bar, inta kalena goor dambe.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.newjob.w': "Lacag in shaqo laguu weydiiyo waa calaamad digniin ah. Xafiis shaqo-qoris lacag kaama qaadan karo shaqo raadinta. Shaqo waxaad sidoo kale ka raadin kartaa VDAB.", // nieuw, nalezen // nagelezen AI 15 dec
 };

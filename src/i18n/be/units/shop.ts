@@ -20,46 +20,46 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    "be.w.pinnen": "ብካርድ ምኽፋል", // nieuw, nalezen
-    "be.w.bonnetje": "ቅብሊት", // nieuw, nalezen
-    "be.s.checkout.1": "ብካርድ ዲኹም ትኸፍሉ ወይስ ብጥረ ገንዘብ?", // nieuw, nalezen
-    "be.c.checkout.q": "ኣብዚ ብካርድ ክኸፍል እኽእል ዶ?", // nieuw, nalezen (AI-correctie 2 nov 2026)
+    "be.w.pinnen": "ብካርድ ምኽፋል", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "ቅብሊት", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "ብካርድ ዲኹም ትኸፍሉ ወይስ ብጥረ ገንዘብ?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "ኣብዚ ብካርድ ክኸፍል እኽእል ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "ንኣልኮልን ትምባኾን መንነት ወረቐት", // = c.checkout
     "be.c.checkout.b": { m: 'ንትሕቲ 16 ዓመት ዝዕድሚኡ ቢራ ወይ ወይኒ ክትሸጥ ኣይፍቀድን፡ ንትሕቲ 18 ድማ ሓያል መስተ ወይ ትምባኾ ኣይፍቀድን፡ እዚ ሕጊ እዩ። ዕድመ ዓሚል ርግጸኛ ኣይኮንካን? መንነት (identiteitskaart) ሕተት። ንትምባኾ፡ ካብ ኩሉ ትሕቲ 25 ዝመስል መንነት ሕተት። መንነት የብሉን ወይ ኣዝዩ ንእሽቶ እዩ? ሽዑ ኣይትሸጥ፡ ብትሕትና ድማ ጽናሕ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕካ እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኻ ሕተት።', f: 'ንትሕቲ 16 ዓመት ዝዕድሚኡ ቢራ ወይ ወይኒ ክትሸጢ ኣይፍቀድን፡ ንትሕቲ 18 ድማ ሓያል መስተ ወይ ትምባኾ ኣይፍቀድን፡ እዚ ሕጊ እዩ። ዕድመ ዓሚል ርግጸኛ ኣይኮንክን? መንነት (identiteitskaart) ሕተቲ። ንትምባኾ፡ ካብ ኩሉ ትሕቲ 25 ዝመስል መንነት ሕተቲ። መንነት የብሉን ወይ ኣዝዩ ንእሽቶ እዩ? ሽዑ ኣይትሸጢ፡ ብትሕትና ድማ ጽንሒ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኪ እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኺ ሕተቲ።', x: 'ንትሕቲ 16 ዓመት ዝዕድሚኡ ቢራ ወይ ወይኒ ክትሸጡ ኣይፍቀድን፡ ንትሕቲ 18 ድማ ሓያል መስተ ወይ ትምባኾ ኣይፍቀድን፡ እዚ ሕጊ እዩ። ዕድመ ዓሚል ርግጸኛታት ኣይኮንኩምን? መንነት (identiteitskaart) ሕተቱ። ንትምባኾ፡ ካብ ኩሉ ትሕቲ 25 ዝመስል መንነት ሕተቱ። መንነት የብሉን ወይ ኣዝዩ ንእሽቶ እዩ? ሽዑ ኣይትሸጡ፡ ብትሕትና ድማ ጽንሑ። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኩም እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኹም ሕተቱ።' }, // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.p": "ብዘይ መንነት ወረቐት እዚ ክሸጥ ኣይፍቀደለይን።", // = c.checkout.p
-    "be.c.checkout.s": "ሓደ መንእሰይ ቢራ ክገዝእ ይደሊ። ዕድሚኡ 14 ዝኣክል ይመስል። 16 እየ ይብል፡ ግን መንነት ምስኡ የብሉን። እንታይ ትገብሩ?", // nieuw, nalezen
+    "be.c.checkout.s": "ሓደ መንእሰይ ቢራ ክገዝእ ይደሊ። ዕድሚኡ 14 ዝኣክል ይመስል። 16 እየ ይብል፡ ግን መንነት ወረቐት ምስኡ የብሉን። እንታይ ትገብሩ?", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.checkout.o1": { m: "ብዘይ መንነት ወረቐት ከም ዘይትሸጠሉ ንገሮ።", f: "ብዘይ መንነት ወረቐት ከም ዘይትሸጥሉ ንገርዮ።" }, // = c.checkout.o1
     "be.c.checkout.o2": { m: 'ሽጠሉ፡ 16 እየ ስለ ዝበለ።', f: 'ሽጥሉ፡ 16 እየ ስለ ዝበለ።', x: 'ሽጡሉ፡ 16 እየ ስለ ዝበለ።' }, // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": { m: "ሽጠሉ፡ ግን ሓንቲ ጣሳ ጥራይ።", f: "ሽጥሉ፡ ግን ሓንቲ ጣሳ ጥራይ።" }, // = c.checkout.o3
-    "be.c.checkout.w": "ብዘይ መንነት ዕድሚኡ ክትፈልጡ ኣይትኽእሉን። ንትሕቲ 16 ቢራ ምሻጥ ኣንጻር ሕጊ እዩ፡ እቲ ድኳን ድማ ቅጽዓት ገንዘብ ክወሃቦ ይኽእል።", // nieuw, nalezen
+    "be.c.checkout.w": "ብዘይ መንነት ወረቐት ዕድሚኡ ክትፈልጡ ኣይትኽእሉን። ንትሕቲ 16 ቢራ ምሻጥ ኣንጻር ሕጊ እዩ፡ እቲ ድኳን ድማ ቅጽዓት ገንዘብ ክወሃቦ ይኽእል።", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const fa: Gloss = {
-    "be.w.pinnen": "با کارت پرداختن", // nieuw, nalezen
-    "be.w.bonnetje": "رسید خرید", // nieuw, nalezen
-    "be.s.checkout.1": "با کارت پرداخت می‌کنید یا نقدی؟", // nieuw, nalezen
-    "be.c.checkout.q": "می‌توانم اینجا با کارت پرداخت کنم؟", // nieuw, nalezen
+    "be.w.pinnen": "با کارت پرداختن", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "رسید خرید", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "با کارت پرداخت می‌کنید یا نقدی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "می‌توانم اینجا با کارت پرداخت کنم؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "کارت شناسایی برای الکل و دخانیات", // = c.checkout
-    "be.c.checkout.b": "نباید به کسی که زیر 16 سال است آبجو یا شراب بفروشی، و نه نوشیدنی قوی یا تنباکو به کسی که زیر 18 است: این قانون است. مطمئن نیستی مشتری چند سال دارد؟ کارت شناسایی‌اش (identiteitskaart) را بخواه. برای تنباکو، از هر کسی که جوان‌تر از 25 به نظر می‌رسد کارت شناسایی بخواه. کارت ندارد، یا خیلی جوان است؟ پس نفروش و مؤدب بمان. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    "be.c.checkout.b": "نباید به کسی که زیر 16 سال است آبجو یا شراب بفروشی، و نه نوشیدنی قوی یا تنباکو به کسی که زیر 18 است: این قانون است. مطمئن نیستی مشتری چند سال دارد؟ کارت شناسایی‌اش (identiteitskaart) را بخواه. برای تنباکو، از هر کسی که جوان‌تر از 25 به نظر می‌رسد کارت شناسایی بخواه. کارت ندارد، یا خیلی جوان است؟ پس نفروش و مؤدب بمان. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.p": "بدون کارت شناسایی اجازه ندارم این را بفروشم.", // = c.checkout.p
-    "be.c.checkout.s": "یک پسر جوان می‌خواهد آبجو بخرد. حدود 14 ساله به نظر می‌رسد. می‌گوید 16 سال دارد، ولی کارت شناسایی همراهش نیست. چه کار می‌کنی؟", // nieuw, nalezen
+    "be.c.checkout.s": "یک پسر جوان می‌خواهد آبجو بخرد. حدود 14 ساله به نظر می‌رسد. می‌گوید 16 سال دارد، ولی کارت شناسایی همراهش نیست. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o1": "بگو بدون کارت شناسایی نمی‌توانی بفروشی.", // = c.checkout.o1
     "be.c.checkout.o2": "بفروش، چون می‌گوید 16 سال دارد.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": "به او بفروش، اما فقط یک قوطی.", // = c.checkout.o3
-    "be.c.checkout.w": "بدون کارت شناسایی نمی‌توانی سنش را بدانی. فروختن آبجو به کسی زیر 16 سال خلاف قانون است و فروشگاه ممکن است جریمه شود.", // nieuw, nalezen
+    "be.c.checkout.w": "بدون کارت شناسایی نمی‌توانی سنش را بدانی. فروختن آبجو به کسی زیر 16 سال خلاف قانون است و فروشگاه ممکن است جریمه شود.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-    "be.w.pinnen": "با کارت پرداختن", // nieuw, nalezen
-    "be.w.bonnetje": "رسید خرید", // nieuw, nalezen
-    "be.s.checkout.1": "با کارت پرداخت می‌کنید یا نقد؟", // nieuw, nalezen
-    "be.c.checkout.q": "می‌توانم اینجا با کارت پرداخت کنم؟", // nieuw, nalezen
+    "be.w.pinnen": "با کارت پرداختن", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "رسید خرید", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "با کارت پرداخت می‌کنید یا نقد؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "می‌توانم اینجا با کارت پرداخت کنم؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "کارت هویت برای الکول و تنباکو", // = c.checkout
     "be.c.checkout.b": "نباید به کسی که زیر 16 سال است آبجو یا شراب بفروشید، و نه نوشیدنی قوی یا تنباکو به کسی که زیر 18 است: این قانون است. مطمئن نیستید مشتری چند سال دارد؟ کارت هویتش (identiteitskaart) را بخواهید. برای تنباکو، از هر کسی که جوان‌تر از 25 معلوم می‌شود کارت هویت بخواهید. کارت هویت ندارد، یا بسیار جوان است؟ پس نفروشید و مؤدب بمانید. مقررات در هر کمپنی فرق می‌کند: از سرپرست خود بپرسید که مقررات جای کار شما چیست.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.p": "بدون کارت هویت اجازه ندارم این را بفروشم.", // = c.checkout.p
     "be.c.checkout.s": "یک پسر جوان می‌خواهد آبجو بخرد. حدود 14 ساله معلوم می‌شود. می‌گوید 16 سال دارد، ولی کارت هویت همراهش نیست. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o1": "بگویید که بدون کارت هویت فروخته نمی‌توانید.", // = c.checkout.o1
-    "be.c.checkout.o2": "بفروشید، چون می‌گوید 16 سال دارد.", // nieuw, nalezen
+    "be.c.checkout.o2": "بفروشید، چون می‌گوید 16 سال دارد.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o3": "به او بفروشید، اما فقط یک قطی.", // = c.checkout.o3
     "be.c.checkout.w": "بدون کارت هویت نمی‌توانید سنش را بدانید. فروختن آبجو به کسی زیر 16 سال خلاف قانون است و دکان ممکن است جریمه شود.", // nieuw, nalezen // nagelezen AI ronde 3
 };
@@ -201,16 +201,16 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.w.pinnen": "kaar ku bixin", // nieuw, nalezen
-    "be.w.bonnetje": "rasiidka", // nieuw, nalezen
-    "be.s.checkout.1": "Kaar ma ku bixinaysaa mise lacag caddaan ah?", // nieuw, nalezen
-    "be.c.checkout.q": "Halkan ma ku bixin karaa kaar?", // nieuw, nalezen
-    "be.c.checkout": "Aqoonsiga khamriga iyo tubaakada", // nieuw, nalezen
-    "be.c.checkout.b": "Looma oggola inaad biir ama khamri (wine) ka iibiso qof ka yar 16 sano, ama cabbitaanno adag ama tubaako qof ka yar 18 sano: kani waa sharciga. Ma hubtid inta uu jir yahay macmiilku? Weydii kaarkiisa aqoonsiga (identiteitskaart). Tubaakada, aqoonsi ka weydii qof kasta oo u muuqda inuu ka yar yahay 25 sano. Aqoonsi ma haysto, mise aad buu u yar yahay? Markaas ha iibin, oo edeb ku sii jir. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
-    "be.c.checkout.p": "Aqoonsi la'aan tan ma iibin karo.", // nieuw, nalezen
-    "be.c.checkout.s": "Nin dhallinyaro ah ayaa doonaya inuu biir iibsado. Wuxuu u muuqdaa qiyaastii 14 sano. Wuxuu leeyahay waxaan ahay 16, laakiin aqoonsi ma sito. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.checkout.o1": "Sheeg inaadan iibin karin aqoonsi la'aan.", // nieuw, nalezen
-    "be.c.checkout.o2": "Iibi, maxaa yeelay wuxuu leeyahay waxaan ahay 16.", // nieuw, nalezen
-    "be.c.checkout.o3": "Iibi, laakiin hal gasacad oo keliya.", // nieuw, nalezen
-    "be.c.checkout.w": "Aqoonsi la'aan ma ogaan kartid da'diisa. In biir laga iibiyo qof ka yar 16 waa sharci-darro, dukaankuna wuxuu heli karaa ganaax.", // nieuw, nalezen
+    "be.w.pinnen": "kaar ku bixin", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "rasiidka", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "Kaar ma ku bixinaysaa mise lacag caddaan ah?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "Halkan ma ku bixin karaa kaar?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout": "Aqoonsiga khamriga iyo tubaakada", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.b": "Looma oggola inaad biir ama khamri (wine) ka iibiso qof ka yar 16 sano, ama cabbitaanno adag ama tubaako qof ka yar 18 sano: kani waa sharciga. Ma hubtid inta uu jir yahay macmiilku? Weydii kaarkiisa aqoonsiga (identiteitskaart). Tubaakada, aqoonsi ka weydii qof kasta oo u muuqda inuu ka yar yahay 25 sano. Aqoonsi ma haysto, mise aad buu u yar yahay? Markaas ha iibin, oo edeb ku sii jir. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.p": "Aqoonsi la'aan tan ma iibin karo.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.s": "Nin dhallinyaro ah ayaa doonaya inuu biir iibsado. Wuxuu u muuqdaa qiyaastii 14 sano. Wuxuu leeyahay waxaan ahay 16, laakiin aqoonsi ma sito. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.o1": "Sheeg inaadan iibin karin aqoonsi la'aan.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.o2": "Iibi, maxaa yeelay wuxuu leeyahay waxaan ahay 16.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.o3": "Iibi, laakiin hal gasacad oo keliya.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.w": "Aqoonsi la'aan ma ogaan kartid da'diisa. In biir laga iibiyo qof ka yar 16 waa sharci-darro, dukaankuna wuxuu heli karaa ganaax.", // nieuw, nalezen // nagelezen AI 15 dec
 };

@@ -28,7 +28,7 @@ export const ti: Gloss = {
 
 export const fa: Gloss = {
     "be.c.harvest": "سرعت کار و مزد کارمزدی", // = c.harvest
-    "be.c.harvest.b": "در گلخانه اغلب با یک سرعت ثابت (tempo) کار می‌کنی. بعضی کارفرماها برای هر جعبه، هر ردیف یا هر کیلو پول می‌دهند: مزد کارمزدی (stukloon). حتی با stukloon باید برای هر ساعت دست‌کم حداقل دستمزد بخش خودت را بگیری: برای گلخانه‌ها این paritair comité 145 است. خیلی‌ها آنجا کارگر فصلی (gelegenheidsarbeiders) هستند: روزانه، برای تعداد محدودی روز در سال. هر روز ساعت‌ها و جعبه‌هایت را یادداشت کن و با loonbrief مقایسه کن. تند کار کردن خوب است، ولی ایمن کار کردن اول است. اطلاعات کلی. برای وضعیت خودت: از اتحادیهٔ کارگری، justitiehuis (مشاورهٔ حقوقی رایگان) یا Payoke بپرس.", // nieuw, nalezen
+    "be.c.harvest.b": "در گلخانه اغلب با یک سرعت ثابت (tempo) کار می‌کنی. بعضی کارفرماها برای هر جعبه، هر ردیف یا هر کیلو پول می‌دهند: مزد کارمزدی (stukloon). حتی با stukloon باید برای هر ساعت دست‌کم حداقل دستمزد رشتهٔ کاری خودت را بگیری: برای گلخانه‌ها این paritair comité 145 است. خیلی‌ها آنجا کارگر فصلی (gelegenheidsarbeiders) هستند: روزانه، برای تعداد محدودی روز در سال. هر روز ساعت‌ها و جعبه‌هایت را یادداشت کن و با loonbrief مقایسه کن. تند کار کردن خوب است، ولی ایمن کار کردن اول است. اطلاعات کلی. برای وضعیت خودت: از اتحادیهٔ کارگری، justitiehuis (مشاورهٔ حقوقی رایگان) یا Payoke بپرس.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.harvest.p": "امروز چند جعبه انجام دادم؟", // = c.harvest.p
     "be.c.harvest.s": "برای هر جعبه به تو پول می‌دهند. آخر هفته حقوقت برای ساعت‌هایی که کار کرده‌ای خیلی کمتر از حداقل دستمزد است. چه کار می‌کنی؟", // = c.harvest.s
     "be.c.harvest.o1": "فهرست خودت از ساعت‌ها و جعبه‌ها را به کارفرما نشان بده.", // = c.harvest.o1
@@ -39,7 +39,7 @@ export const fa: Gloss = {
 
 export const prs: Gloss = {
     "be.c.harvest": "سرعت کار و مزد فی دانه", // = c.harvest
-    "be.c.harvest.b": "در گلخانه اکثراً با یک سرعت ثابت (tempo) کار می‌کنید. بعضی کارفرماها برای هر جعبه، هر قطار یا هر کیلو پول می‌دهند: مزد کارمزدی (stukloon). حتی با stukloon باید برای هر ساعت کم از کم حداقل معاش بخش خود را بگیرید: برای گلخانه‌ها این paritair comité 145 است. بسیاری آنجا کارگر موسمی (gelegenheidsarbeiders) هستند: روزانه، برای تعداد محدود روز در سال. هر روز ساعت‌ها و جعبه‌های خود را یادداشت کنید و با loonbrief مقایسه کنید. تیز کار کردن خوب است، ولی مصئون کار کردن اول است. معلومات عمومی. برای وضعیت خود تان: از اتحادیهٔ کارگری، justitiehuis (مشورهٔ حقوقی رایگان) یا Payoke بپرسید.", // nieuw, nalezen
+    "be.c.harvest.b": "در گلخانه اکثراً با یک سرعت ثابت (tempo) کار می‌کنید. بعضی کارفرماها برای هر جعبه، هر قطار یا هر کیلو پول می‌دهند: مزد کارمزدی (stukloon). حتی با stukloon باید برای هر ساعت کم از کم حداقل معاش بخش خود را بگیرید: برای گلخانه‌ها این paritair comité 145 است. بسیاری آنجا کارگر موسمی (gelegenheidsarbeiders) هستند: روزانه، برای تعداد محدود روز در سال. هر روز ساعت‌ها و جعبه‌های خود را یادداشت کنید و با loonbrief مقایسه کنید. تیز کار کردن خوب است، ولی مصئون کار کردن اول است. معلومات عمومی. برای وضعیت خود تان: از اتحادیهٔ کارگری، justitiehuis (مشورهٔ حقوقی رایگان) یا Payoke بپرسید.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.harvest.p": "امروز چند جعبه را تمام کردم؟", // = c.harvest.p
     "be.c.harvest.s": "برای هر جعبه به شما پول می‌دهند. آخر هفته معاش شما برای ساعت‌هایی که کار کرده‌اید خیلی کمتر از حد اقل معاش است. چه می‌کنید؟", // = c.harvest.s
     "be.c.harvest.o1": "فهرست ساعت‌ها و جعبه‌های خود را به کارفرما نشان بدهید.", // = c.harvest.o1
@@ -149,12 +149,12 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.c.harvest": "Xawaare iyo mushahar gabal-ku-xiran", // nieuw, nalezen
-    "be.c.harvest.b": "Aqalka dhirta lagu beero badanaa waxaad ku shaqaysaa xawaare go'an (tempo). Loo-shaqeeyayaasha qaarkood waxay bixiyaan sanduuq kasta, saf kasta ama kiilo kasta: mushahar gabal-ku-xiran (stukloon). Xitaa mushahar gabal-ku-xiran, saacad kasta waa inaad hesho ugu yaraan mushaharka ugu yar ee qaybtaada: aqalka dhirta waa paritair comité 145. Dad badan waxay halkaas uga shaqeeyaan shaqaale xilliyeed (gelegenheidsarbeiders): maalin maalin, tiro maalmo xaddidan sannadkii. Maalin kasta qor saacadahaaga iyo sanduuqyadaada, oo la barbar dhig loonbrief-kaaga. Si dhakhso ah u shaqayntu waa wanaagsan tahay, laakiin si badbaado leh u shaqayntu ayaa ka horraysa. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, justitiehuis (talo sharci oo bilaash ah) ama Payoke.", // nieuw, nalezen
-    "be.c.harvest.p": "Immisa sanduuq ayaan maanta sameeyay?", // nieuw, nalezen
-    "be.c.harvest.s": "Waxaa laguu bixiyaa sanduuq kasta. Dhammaadka toddobaadka, mushaharkaagu aad buu uga hooseeyaa mushaharka ugu yar ee saacadaha aad shaqaysay. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.harvest.o1": "Tus loo-shaqeeyahaaga liiskaaga saacadaha iyo sanduuqyada.", // nieuw, nalezen
-    "be.c.harvest.o2": "Waxba ha odhan oo toddobaadka dambe si dhakhso ah u shaqee, si aad wax badan u hesho.", // nieuw, nalezen
-    "be.c.harvest.o3": "Aqbal: mushahar gabal-ku-xiran, mushahar yar waa caadi.", // nieuw, nalezen
-    "be.c.harvest.w": "Mushahar gabal-ku-xiran xitaa, waa inaad hesho ugu yaraan mushaharka ugu yar saacad kasta oo aad shaqaysay. Liiskaaga saacadaha iyo sanduuqyadu wuxuu kaa caawiyaa inaad muujiso waxa aad qabatay. Haddii aan la saxin, caawimaad weydii.", // nieuw, nalezen
+    "be.c.harvest": "Xawaare iyo mushahar gabal-ku-xiran", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.harvest.b": "Aqalka dhirta lagu beero badanaa waxaad ku shaqaysaa xawaare go'an (tempo). Loo-shaqeeyayaasha qaarkood waxay bixiyaan sanduuq kasta, saf kasta ama kiilo kasta: mushahar gabal-ku-xiran (stukloon). Xitaa mushahar gabal-ku-xiran, saacad kasta waa inaad hesho ugu yaraan mushaharka ugu yar ee qaybtaada: aqalka dhirta waa paritair comité 145. Dad badan waxay halkaas uga shaqeeyaan shaqaale xilliyeed (gelegenheidsarbeiders): maalin maalin, tiro maalmo xaddidan sannadkii. Maalin kasta qor saacadahaaga iyo sanduuqyadaada, oo la barbar dhig loonbrief-kaaga. Si dhakhso ah u shaqayntu waa wanaagsan tahay, laakiin si badbaado leh u shaqayntu ayaa ka horraysa. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, justitiehuis (talo sharci oo bilaash ah) ama Payoke.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.harvest.p": "Immisa sanduuq ayaan maanta buuxiyay?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    "be.c.harvest.s": "Waxaa laguu bixiyaa sanduuq kasta. Dhammaadka toddobaadka, mushaharkaagu aad buu uga hooseeyaa mushaharka ugu yar ee saacadaha aad shaqaysay. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.harvest.o1": "Tus loo-shaqeeyahaaga liiskaaga saacadaha iyo sanduuqyada.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.harvest.o2": "Waxba ha odhan oo toddobaadka dambe si dhakhso ah u shaqee, si aad wax badan u hesho.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.harvest.o3": "Aqbal: mushahar gabal-ku-xiran, mushahar yar waa caadi.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.harvest.w": "Mushahar gabal-ku-xiran xitaa, waa inaad hesho ugu yaraan mushaharka ugu yar saacad kasta oo aad shaqaysay. Liiskaaga saacadaha iyo sanduuqyadu wuxuu kaa caawiyaa inaad muujiso waxa aad qabatay. Haddii aan la saxin, caawimaad weydii.", // nieuw, nalezen // nagelezen AI 15 dec
 };

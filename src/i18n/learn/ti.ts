@@ -18,27 +18,27 @@ const t: CultureTranslation = {
     wordsPractised: "ዝተደገሙ ቃላት",
     reviewComplete: "ድግግም ተወዲኡ!",
     // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
-    moreDutch: "ተወሳኺ ሆላንድኛ፡ ካብ ኣፕ ወጻኢ", // nieuw, nalezen (14 dec 2026)
-    moreDutchHint: { m: "መዓልታዊ ቁሩብ ተለማመድ፡ ካብ ኣፕ ወጻኢ እውን።", f: "መዓልታዊ ቁሩብ ተለማመዲ፡ ካብ ኣፕ ወጻኢ እውን።", x: "መዓልታዊ ቁሩብ ተለማመዱ፡ ካብ ኣፕ ወጻኢ እውን።" }, // nieuw, nalezen (14 dec 2026)
-    moreDutchLibrary: { m: "ቤተ-መጻሕፍቲ፡ ብዛዕባ ካፈ ቋንቋ ሕተት። ኣብኡ ምስ ካልኦት ሰባት ሆላንድኛ ትዛረብ። ወይ ናይ ቋንቋ መሓዛ ሕተት፡ ምሳኻ ዝለማመድ ሰብ።", f: "ቤተ-መጻሕፍቲ፡ ብዛዕባ ካፈ ቋንቋ ሕተቲ። ኣብኡ ምስ ካልኦት ሰባት ሆላንድኛ ትዛረቢ። ወይ ናይ ቋንቋ መሓዛ ሕተቲ፡ ምሳኺ ዝለማመድ ሰብ።", x: "ቤተ-መጻሕፍቲ፡ ብዛዕባ ካፈ ቋንቋ ሕተቱ። ኣብኡ ምስ ካልኦት ሰባት ሆላንድኛ ትዛረቡ። ወይ ናይ ቋንቋ መሓዛ ሕተቱ፡ ምሳኹም ዝለማመድ ሰብ።" }, // nieuw, nalezen (14 dec 2026)
-    moreDutchIkdoemee: { m: "ኣብዚ ወብሳይት ኣብ ፍላንደርስ ዝካየዱ ንጥፈታት ትረኽብ። ብሓባር ትዛወሩ፡ ትኸሽኑ ወይ ትዛረቡ። ከምኡ ጌርካ ሆላንድኛ ትለማመድ።", f: "ኣብዚ ወብሳይት ኣብ ፍላንደርስ ዝካየዱ ንጥፈታት ትረኽቢ። ብሓባር ትዛወሩ፡ ትኸሽኑ ወይ ትዛረቡ። ከምኡ ጌርኪ ሆላንድኛ ትለማመዲ።", x: "ኣብዚ ወብሳይት ኣብ ፍላንደርስ ዝካየዱ ንጥፈታት ትረኽቡ። ብሓባር ትዛወሩ፡ ትኸሽኑ ወይ ትዛረቡ። ከምኡ ጌርኩም ሆላንድኛ ትለማመዱ።" }, // nieuw, nalezen (14 dec 2026)
-    moreDutchMusic: { m: "ሙዚቃ፡ ብሆላንድኛ ዝተዘመሩ ደርፍታት ስማዕ። ኩሉ እንተዘይተረድኣካ እውን ምስኦም ደርፍ።", f: "ሙዚቃ፡ ብሆላንድኛ ዝተዘመሩ ደርፍታት ስምዒ። ኩሉ እንተዘይተረድኣኪ እውን ምስኦም ደርፊ።", x: "ሙዚቃ፡ ብሆላንድኛ ዝተዘመሩ ደርፍታት ስምዑ። ኩሉ እንተዘይተረድኣኩም እውን ምስኦም ደርፉ።" }, // nieuw, nalezen (14 dec 2026)
-    moreDutchFilms: { m: "ፊልምን ተኸታታሊ ፊልምን፡ ናይ ሆላንድኛ ጽሑፍ ኣብ ታሕቲ ስክሪን ወልዕ። ሽዑ ነቶም ቃላት ብሓንሳብ ትሰምዖምን ተንብቦምን።", f: "ፊልምን ተኸታታሊ ፊልምን፡ ናይ ሆላንድኛ ጽሑፍ ኣብ ታሕቲ ስክሪን ወልዒ። ሽዑ ነቶም ቃላት ብሓንሳብ ትሰምዕዮምን ተንብብዮምን።", x: "ፊልምን ተኸታታሊ ፊልምን፡ ናይ ሆላንድኛ ጽሑፍ ኣብ ታሕቲ ስክሪን ወልዑ። ሽዑ ነቶም ቃላት ብሓንሳብ ትሰምዕዎምን ተንብብዎምን።" }, // nieuw, nalezen (14 dec 2026)
-    moreDutchBooks: { m: "መጻሕፍቲ ቆልዑ፡ ንቖልዑ ዝተጻሕፈ መጽሓፍ ኣንብብ። እቶም ሓረጋት ሓጸርቲ፡ እቶም ቃላት ድማ ቀለልቲ እዮም።", f: "መጻሕፍቲ ቆልዑ፡ ንቖልዑ ዝተጻሕፈ መጽሓፍ ኣንብቢ። እቶም ሓረጋት ሓጸርቲ፡ እቶም ቃላት ድማ ቀለልቲ እዮም።", x: "መጻሕፍቲ ቆልዑ፡ ንቖልዑ ዝተጻሕፈ መጽሓፍ ኣንብቡ። እቶም ሓረጋት ሓጸርቲ፡ እቶም ቃላት ድማ ቀለልቲ እዮም።" }, // nieuw, nalezen (14 dec 2026)
-    moreDutchLetters: { m: "ንኸበድቲ ደብዳቤታት ብናጻ ዝኸውን ኣፕ። ናይቲ ደብዳቤ ስእሊ ተልዕል። እቲ ኣፕ ኣብቲ ደብዳቤ ዘሎ ብቐሊል ቃላት ይነግረካ። ቅድሚኡ ስምካን ኣድራሻኻን ሸፍን።", f: "ንኸበድቲ ደብዳቤታት ብናጻ ዝኸውን ኣፕ። ናይቲ ደብዳቤ ስእሊ ተልዕሊ። እቲ ኣፕ ኣብቲ ደብዳቤ ዘሎ ብቐሊል ቃላት ይነግረኪ። ቅድሚኡ ስምክን ኣድራሻኽን ሸፍኒ።", x: "ንኸበድቲ ደብዳቤታት ብናጻ ዝኸውን ኣፕ። ናይቲ ደብዳቤ ስእሊ ተልዕሉ። እቲ ኣፕ ኣብቲ ደብዳቤ ዘሎ ብቐሊል ቃላት ይነግረኩም። ቅድሚኡ ስምኩምን ኣድራሻኹምን ሸፍኑ።" }, // nieuw, nalezen (14 dec 2026)
+    moreDutch: "ተወሳኺ ሆላንድኛ፡ ካብ ኣፕ ወጻኢ", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchHint: { m: "መዓልታዊ ቁሩብ ተለማመድ፡ ካብ ኣፕ ወጻኢ እውን።", f: "መዓልታዊ ቁሩብ ተለማመዲ፡ ካብ ኣፕ ወጻኢ እውን።", x: "መዓልታዊ ቁሩብ ተለማመዱ፡ ካብ ኣፕ ወጻኢ እውን።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLibrary: { m: "ቤተ-መጻሕፍቲ፡ ብዛዕባ ካፈ ቋንቋ ሕተት። ኣብኡ ምስ ካልኦት ሰባት ሆላንድኛ ትዛረብ። ወይ ናይ ቋንቋ መሓዛ ሕተት፡ ምሳኻ ዝለማመድ ሰብ።", f: "ቤተ-መጻሕፍቲ፡ ብዛዕባ ካፈ ቋንቋ ሕተቲ። ኣብኡ ምስ ካልኦት ሰባት ሆላንድኛ ትዛረቢ። ወይ ናይ ቋንቋ መሓዛ ሕተቲ፡ ምሳኺ ዝለማመድ ሰብ።", x: "ቤተ-መጻሕፍቲ፡ ብዛዕባ ካፈ ቋንቋ ሕተቱ። ኣብኡ ምስ ካልኦት ሰባት ሆላንድኛ ትዛረቡ። ወይ ናይ ቋንቋ መሓዛ ሕተቱ፡ ምሳኹም ዝለማመድ ሰብ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchIkdoemee: { m: "ኣብዚ ወብሳይት ኣብ ፍላንደርስ ዝካየዱ ንጥፈታት ትረኽብ። ብሓባር ትዛወሩ፡ ትኸሽኑ ወይ ትዛረቡ። ከምኡ ጌርካ ሆላንድኛ ትለማመድ።", f: "ኣብዚ ወብሳይት ኣብ ፍላንደርስ ዝካየዱ ንጥፈታት ትረኽቢ። ብሓባር ትዛወሩ፡ ትኸሽኑ ወይ ትዛረቡ። ከምኡ ጌርኪ ሆላንድኛ ትለማመዲ።", x: "ኣብዚ ወብሳይት ኣብ ፍላንደርስ ዝካየዱ ንጥፈታት ትረኽቡ። ብሓባር ትዛወሩ፡ ትኸሽኑ ወይ ትዛረቡ። ከምኡ ጌርኩም ሆላንድኛ ትለማመዱ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchMusic: { m: "ሙዚቃ፡ ብሆላንድኛ ዝተዘመሩ ደርፍታት ስማዕ። ኩሉ እንተዘይተረድኣካ እውን ምስኦም ደርፍ።", f: "ሙዚቃ፡ ብሆላንድኛ ዝተዘመሩ ደርፍታት ስምዒ። ኩሉ እንተዘይተረድኣኪ እውን ምስኦም ደርፊ።", x: "ሙዚቃ፡ ብሆላንድኛ ዝተዘመሩ ደርፍታት ስምዑ። ኩሉ እንተዘይተረድኣኩም እውን ምስኦም ደርፉ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchFilms: { m: "ፊልምን ተኸታታሊ ፊልምን፡ ናይ ሆላንድኛ ጽሑፍ ኣብ ታሕቲ ስክሪን ወልዕ። ሽዑ ነቶም ቃላት ብሓንሳብ ትሰምዖምን ተንብቦምን።", f: "ፊልምን ተኸታታሊ ፊልምን፡ ናይ ሆላንድኛ ጽሑፍ ኣብ ታሕቲ ስክሪን ወልዒ። ሽዑ ነቶም ቃላት ብሓንሳብ ትሰምዕዮምን ተንብብዮምን።", x: "ፊልምን ተኸታታሊ ፊልምን፡ ናይ ሆላንድኛ ጽሑፍ ኣብ ታሕቲ ስክሪን ወልዑ። ሽዑ ነቶም ቃላት ብሓንሳብ ትሰምዕዎምን ተንብብዎምን።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchBooks: { m: "መጻሕፍቲ ቆልዑ፡ ንቖልዑ ዝተጻሕፈ መጽሓፍ ኣንብብ። እቶም ሓረጋት ሓጸርቲ፡ እቶም ቃላት ድማ ቀለልቲ እዮም።", f: "መጻሕፍቲ ቆልዑ፡ ንቖልዑ ዝተጻሕፈ መጽሓፍ ኣንብቢ። እቶም ሓረጋት ሓጸርቲ፡ እቶም ቃላት ድማ ቀለልቲ እዮም።", x: "መጻሕፍቲ ቆልዑ፡ ንቖልዑ ዝተጻሕፈ መጽሓፍ ኣንብቡ። እቶም ሓረጋት ሓጸርቲ፡ እቶም ቃላት ድማ ቀለልቲ እዮም።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLetters: { m: "ንኸበድቲ ደብዳቤታት ብናጻ ዝኸውን ኣፕ። ናይቲ ደብዳቤ ስእሊ ተልዕል። እቲ ኣፕ ኣብቲ ደብዳቤ ዘሎ ብቐሊል ቃላት ይነግረካ። ቅድሚኡ ስምካን ኣድራሻኻን ሸፍን።", f: "ንኸበድቲ ደብዳቤታት ብናጻ ዝኸውን ኣፕ። ናይቲ ደብዳቤ ስእሊ ተልዕሊ። እቲ ኣፕ ኣብቲ ደብዳቤ ዘሎ ብቐሊል ቃላት ይነግረኪ። ቅድሚኡ ስምኪን ኣድራሻኺን ሸፍኒ።", x: "ንኸበድቲ ደብዳቤታት ብናጻ ዝኸውን ኣፕ። ናይቲ ደብዳቤ ስእሊ ተልዕሉ። እቲ ኣፕ ኣብቲ ደብዳቤ ዘሎ ብቐሊል ቃላት ይነግረኩም። ቅድሚኡ ስምኩምን ኣድራሻኹምን ሸፍኑ።" }, // nieuw, nalezen (AI-correctie 15 dec 2026)
   },
   gloss: {
     'c.hello.a.why': "ሰላምታ ምፍልላይ ብሰላምታ ምፍልላይ ይምለስ።", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.people.a.why': "ሕቶ ብዛዕባ ስም እዩ። እዚ መልሲ ስም ይህብ።",
-    'c.arrive.a.why': "እቲ ሕቶ ንምንታይ ከም ዝመጸ እዩ፡ እዚ መልሲ ሓድሽ ምዃኑን ሎሚ ከም ዝጅምርን ይነግር።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.arrive.a.why': "እቲ ሕቶ ንምንታይ ከም ዝመጸ እዩ፡ እዚ መልሲ ሓድሽ ምዃኑን ሎሚ ከም ዝጅምርን ይነግር።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.understand.a.why': "ዘይተረድአ ነገር? ክድገም ምሕታት ንቡር እዩ።",
     'c.translate.a.why': "እታ ወረቐት ገና ንጹር ስለ ዘይኮነት፡ ቅድም ትትርጎም።",
     'c.understood.a.why': "ዕማም ምድጋም፡ እቲ ትእዛዝ ንጹር ምዃኑ የረጋግጽ።",
     'c.keeplearning.a.why': "ሆላንድኛ ምሕታት ጸገም የብሉን፡ ልምምድ ይሕግዝ።",
     'c.gear.a.why': "ሕቶ ብዛዕባ ሄልመት እዩ፡ እወ፡ ኣብ ርእሲ ኣሎ።",
     'c.danger.a.why': "ኣብ ሓደጋ፡ ቅድም ናብ 112 ይድወል።",
-    'c.alarm.a.why': "ሕቶ ኩሉ ሰብ ወጺኡ ድዩ ዝብል እዩ፡ እዚ መልሲ መን ገና ከም ዘይመጸ ይነግር።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.accident.a.why': "ሕቶ ብዛዕባ ዝኣጋጠመ እዩ፡ እዚ መልሲ እንታይ ከም ዘጋጠመን ከመይ ከም ዘሎን ይነግር።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.alarm.a.why': "ሕቶ ኩሉ ሰብ ወጺኡ ድዩ ዝብል እዩ፡ እዚ መልሲ መን ገና ከም ዘይመጸ ይነግር።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.accident.a.why': "ሕቶ ብዛዕባ ዝኣጋጠመ እዩ፡ እዚ መልሲ እንታይ ከም ዘጋጠመን ከመይ ከም ዘሎን ይነግር።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.notyet.a.why': "«ፈትን ጥራይ» ምስ ተባህለ፡ ቅድም ገይሩ ከርኢ ምሕታት እቲ ውሑስ መልሲ እዩ።", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.things.a.why': "ሕቶ «ናበይ» እዩ። እዚ መልሲ ቦታ ይጠቅስ።",
     'c.directions.a.why': "ጸጋም ወይስ የማን? እዚ መልሲ ሓደ መሪጹ ኣበይ ምዃኑ ይብል።",
@@ -95,11 +95,11 @@ const t: CultureTranslation = {
     'c.service.a.why': "ሕሳብ ተሓቲቱ፡ ሓጺር «እወ» ከምኡ ድማ ምኻድ።",
     'c.cleaning.a.why': "ተወዲኡ ድዩ? እዚ መልሲ ዳርጋ ይብል፡ ክንደይ ከም ዝተረፈ ድማ።",
     'c.cleansafe.a.why': "ዝጠለለ መሬት ዘንሸራትት እዩ፡ መጠንቀቕታ ይሕግዝ።",
-    'c.shelves.a.why': "እቲ ሕቶ «ኣበይ» እዩ፡ እዚ መልሲ ነቲ መተላለዪ ይጠቅስ፡ ሓገዝ ድማ የቕርብ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shelves.a.why': "እቲ ሕቶ «ኣበይ» እዩ፡ እዚ መልሲ ነቲ መተላለዪ ይጠቅስ፡ ሓገዝ ድማ የቕርብ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.checkout.a.why': "ብካርድ ምኽፋል ይከኣል ድዩ ተባሂሉ፡ ሓጺር ፍሽሕው «እወ»።",
-    'c.counting.a.why': "ሕቶ ብዛዕባ ብዝሒ እዩ፡ እዚ መልሲ ነቲ ቁጽሪ ይህብ፡ ኣሃዝ ብኣሃዝ ድማ የረጋግጾ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.hours.a.why': "እቲ ሕቶ ብዛዕባ ሰዓት እዩ፡ እዚ መልሲ ሰዓት ይህብ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.measures.a.why': "እቲ ሕቶ ብዛዕባ ንውሓት እዩ፡ እዚ መልሲ ንውሓት ይህብ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.counting.a.why': "ሕቶ ብዛዕባ ብዝሒ እዩ፡ እዚ መልሲ ነቲ ቁጽሪ ይህብ፡ ኣሃዝ ብኣሃዝ ድማ የረጋግጾ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.hours.a.why': "እቲ ሕቶ ብዛዕባ ሰዓት እዩ፡ እዚ መልሲ ሰዓት ይህብ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.measures.a.why': "እቲ ሕቶ ብዛዕባ ንውሓት እዩ፡ እዚ መልሲ ንውሓት ይህብ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.aihelp.a.why': "መን ከም ዝጸሓፎ ተሓቲቱ፡ ነቲ ሓገዝ ዝጠቅስ ቅኑዕ «እወ»።",
     'c.aiprivate.a.why': "ኣስማት ኣብ ቻትቦት ከተእቱ ተሓቲቱ፡ እዚ መልሲ «ኣይፋል» ይብል፡ ምኽንያቱ ድማ ይገልጽ።",
     'c.aifake.a.why': "ሓድሽ ቁጽሪ ገንዘብ ይሓትት፡ እዚ መልሲ ቅድም የረጋግጽ።",
@@ -159,8 +159,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 nov 2026)
     'd.explain.a.why': "እንታይ ጸገም ከም ዘሎ ተሓቲቱ: እዚ መልሲ እንታይ ምዃኑን እንታይ ከም ዘድሊን ይብል።", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "ቀልዲ ምዃኑ ርግጸኛ ዘይምዃን: ምሕታት ካብ ምግማት ይሓይሽ።", // nieuw, nalezen // nagelezen AI 22 nov
-    'd.bodylang.a.why': "ሕቶ ብዛዕባ ሕርቃን: ኣይፋል ምባልን፡ እቲ ጽኑዕ ገጽ እንታይ ማለት ምዃኑ ምግላጽን።", // nieuw, nalezen
-    'd.handsigns.a.why': "ሕቶ ብዛዕባ ምልክታት: ሕጂ እቲ ዝኣገደሰ፡ እቲ ዝተረፈ ደሓር።", // nieuw, nalezen
+    'd.bodylang.a.why': "ሕቶ ብዛዕባ ሕርቃን: ኣይፋል ምባልን፡ እቲ ጽኑዕ ገጽ እንታይ ማለት ምዃኑ ምግላጽን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a.why': "ሕቶ ብዛዕባ ምልክታት: ሕጂ እቲ ዝኣገደሰ፡ እቲ ዝተረፈ ደሓር።", // nieuw, nalezen // nagelezen AI 15 dec
     'd.calm.a.why': "ስለምንታይ ከም ዘይተወድአ ተሓቲቱ: ህዱእ ምኽንያት፡ እንታይ ቅድም ከም ዝመጽእ ድማ።", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "ሓደ ሰብ ቁሩብ ግዜ ይሓትት: «እወ»፡ ክነግር ምእንቲ ድማ ሕቶ።", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "ድሕሪ ዘይተመለሰ ጻውዒት ምምላስ ጻውዒት: ሰላምታ፡ ምኽንያት ናይቲ ጻውዒት ድማ።", // nieuw, nalezen // nagelezen AI 22 nov
@@ -275,49 +275,49 @@ const t: CultureTranslation = {
     'c.dosing.a.why': "ዝያዳ ክጥቀም ተባሂሉ: ኣይፋልን፡ ብዙሕ ዝሓሸ ኣይኮነን፡ እንታይ ከም ዝጥቀም ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.officenight.a.why': "በይኑ ድዩ ዝሰርሕ ተሓቲቱ: እወ፡ መልእኽቲ ከም ዝሰድድ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.knives.a.why': "ክቖርጽ ተሓቲቱ: እወ ሸፍ፡ ብኸመይ ዝብል ሕቶ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.rawcooked.a.why': "ብዘይ ግሉተን ድዩ ተሓቲቱ: ርግጸኛ ዘይምዃን፡ ስለዚ ነቲ ዝርዝር ምርኣይ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.pass.a.why': "መግቢ ኣበይ ኣሎ ተሓቲቱ: ኣብ ፓስ፡ ሕጂ ድማ ምምጻኡ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.bill.a.why': "በበይኖም ክኸፍሉ ተሓቲቱ: እወ፡ ማሽን ካርድ ድማ ምምጻእ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.washing.a.why': "ተገልጋሊ ኣይፋልን ይብል: ጽቡቕ፡ ካልእ ነገር ድማ ምቕራብ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.rawcooked.a.why': "ብዘይ ግሉተን ድዩ ተሓቲቱ: ርግጸኛ ዘይምዃን፡ ስለዚ ነቲ ዝርዝር ምርኣይ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pass.a.why': "መግቢ ኣበይ ኣሎ ተሓቲቱ: ኣብ ፓስ፡ ሕጂ ድማ ምምጻኡ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bill.a.why': "በበይኖም ክኸፍሉ ተሓቲቱ: እወ፡ ማሽን ካርድ ድማ ምምጻእ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.washing.a.why': "ተገልጋሊ ኣይፋልን ይብል: ጽቡቕ፡ ካልእ ነገር ድማ ምቕራብ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.observing.a.why': "ፍሉይ ነገር ኣሎ ድዩ ተሓቲቱ: እወ፡ እንታይ ምዃኑ ብልክዕ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.homecare.a.why': "መን ኢዩ ተሓቲቱ: ሰላምታ፡ መን ምዃኑ፡ ክኣቱ ይኽእል ዶ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.liftaids.a.why': "በይኑ ክገብሮ ተሓቲቱ: እወ፡ ብመሸርተቲ ኣንሶላ፡ ከምጽኦ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.returns.a.why': "ክመልሶ ተሓቲቱ: እወ፡ ብዛዕባ ቅብሊት ሕቶ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.facing.a.why': "ወዲኡ ድዩ ተሓቲቱ: ዳርጋ፡ እንታይ ከም ዝተረፈ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.shrink.a.why': "ቦርሳ ክርአ ተሓቲቱ: እወ፡ ቅብሊት ድማ ምርኣይ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shrink.a.why': "ቦርሳ ክርአ ተሓቲቱ: እወ፡ ቅብሊት ድማ ምርኣይ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.shopclose.a.why': "ክኣቱ ተሓቲቱ: ይቕሬታ፡ ተዓጽዩ፡ መዓስ ከም ዝኽፈት ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hirer.a.why': "ኣብ ሓድሽ ቦታ ክጅምር ተሓቲቱ: እወ፡ ብዛዕባ ሰዓት ሕቶ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.phases.a.why': "ስራሕ ከም ዝውዳእ ተነጊሩ: ሕራይ፡ ካልእ ስራሕ ድማ ምሕታት።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.deductions.a.why': "ብዛዕባ ቁርጸት ተነጊሩ: ይፍቀድ ድዩ ምሕታት፡ ምርግጋጽ ድማ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.agencyhome.a.why': "ቀልጢፉ ክወጽእ ተነጊሩ: እዚ ሓጺር እዩ፡ ቅድም ድማ ምኽሪ ምድላይ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.phases.a.why': "ስራሕ ከም ዝውዳእ ተነጊሩ: ሕራይ፡ ካልእ ስራሕ ድማ ምሕታት።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.deductions.a.why': "ብዛዕባ ቁርጸት ተነጊሩ: ይፍቀድ ድዩ ምሕታት፡ ምርግጋጽ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.agencyhome.a.why': "ቀልጢፉ ክወጽእ ተነጊሩ: እዚ ሓጺር እዩ፡ ቅድም ድማ ምኽሪ ምድላይ።", // nieuw, nalezen // nagelezen AI 15 dec
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "መደብ ስራሕ ከም ዝተቐየረ ተነጊሩ: ሕራይ፡ ኣየናይ መዓልቲ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.a.why': "ብዛዕባ ዕረፍቲ ምሳሕ ተሓቲቱ: ሰዓቱ፡ ክንደይ ከም ዝወስድ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wound.a.why': "ክወድቕ ቀሪቡ: ይደቅስ፡ ሓገዝ ድማ ምምጻእ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.wound.a.why': "ክወድቕ ቀሪቡ: ይደቅስ፡ ሓገዝ ድማ ምምጻእ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.callhelp.a.why': "ይምልስ ድዩ ተሓቲቱ: ኣይፋል፡ ኣይምልስን።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift.a.why': "ብሓባር ንልዓል ተባሂሉ: እወ፡ ብሓንሳብ ንምልዓል ድማ ምቑጻር።", // nieuw, nalezen
-    'c.nearmiss.a.why': "ዝተጎድአ ሰብ ኣሎ ዶ ተባሂሉ: የለን፡ ግን ቁሩብ ተሪፉዎ ነይሩ።", // nieuw, nalezen
+    'c.lift.a.why': "ብሓባር ንልዓል ተባሂሉ: እወ፡ ብሓንሳብ ንምልዓል ድማ ምቑጻር።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a.why': "ዝተጎድአ ሰብ ኣሎ ዶ ተባሂሉ: የለን፡ ግን ቁሩብ ተሪፉዎ ነይሩ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vacancy.a.why': "ስለምንታይ ከም ዝድውል ተሓቲቱ: እቲ ክፉት ቦታ ስራሕ፡ ገና ክፉት ድዩ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.result.a.why': "ኣይፋል ተባሂሉ: ህዱእ መልሲ፡ ምኽንያቱ ድማ ምሕታት።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.residence.a.why': "ፍቓድ ግዜኡ ክሓልፍ ከም ዝቐረበ ተነጊሩ: ብቕጽበት ሓድሽ ምሕታት።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.result.a.why': "ኣይፋል ተባሂሉ: ህዱእ መልሲ፡ ምኽንያቱ ድማ ምሕታት።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.residence.a.why': "ፍቓድ ግዜኡ ክሓልፍ ከም ዝቐረበ ተነጊሩ: ብቕጽበት ሓድሽ ምሕታት።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.newhome.a.why': "ኣበይ ከም ዝነብር ተሓቲቱ: ሓድሽ ገዛ፡ ሓድሽ ኣድራሻ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.payparts.a.why': "ቁጽሪ ሰራሕተኛ ተሓቲቱ: ኣብ ወረቐት ደሞዝ ኣበይ ከም ዘሎ።", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.latepay.a.why': "ገንዘብ ደሓር ከም ዝመጽእ ተነጊሩ: ብጽሑፍ ክወሃብ ምሕታት።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.latepay.a.why': "ገንዘብ ደሓር ከም ዝመጽእ ተነጊሩ: ብጽሑፍ ክወሃብ ምሕታት።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.holiday.a.why': "ኣብ ግንቦት ክኸይድ ተሓቲቱ: ሓምለ ይሓይሽ፡ ምኽንያቱ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.special.a.why': "ብዛዕባ ፍቓድ ሕርሲ ተሓቲቱ: እወ፡ መዓስ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.unwell.a.why': "ደሓን ድዩ ተሓቲቱ: ኣይፋል፡ ናብ ገዛ ክኸይድ ይኽእል ድዩ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.injury.a.why': "ቃል ተሓቲቱ: እወ፡ ቅዳሕ ድማ ምሕታት።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.debt.a.why': "ክሳብ ዕዳ ዝኽፈል ክጸንሕ ተነጊሩ: ኣይፍቀድን፡ ሓገዝ ምድላይ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.injury.a.why': "ቃል ተሓቲቱ: እወ፡ ቅዳሕ ድማ ምሕታት።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.debt.a.why': "ክሳብ ዕዳ ዝኽፈል ክጸንሕ ተነጊሩ: ኣይፍቀድን፡ ሓገዝ ምድላይ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.inspection.a.why': "ክዛረብ ተሓቲቱ: እወ፡ ግን ሓላፊ ኣብ ዘይሰምዓሉ።", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.carpool.a.why': "መን ከም ዝዝውር ተሓቲቱ: ኣነ፡ ሰዓት ምውሳድ ድማ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.train.a.why': "ስለምንታይ ከም ዝደንጎየ ተሓቲቱ: ባቡር፡ መልእኽቲ ድማ ተሰዲዱ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.checklist.a.why': "ዝረስዖ ነገር እንተ ሃልዩ ተሓቲቱ: ሓንሳእ ደጊሙ ነቲ ዝርዝር ምርኣይ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.carpool.a.why': "መን ከም ዝዝውር ተሓቲቱ: ኣነ፡ ሰዓት ምውሳድ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.train.a.why': "ስለምንታይ ከም ዝደንጎየ ተሓቲቱ: ባቡር፡ መልእኽቲ ድማ ተሰዲዱ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checklist.a.why': "ዝረስዖ ነገር እንተ ሃልዩ ተሓቲቱ: ሓንሳእ ደጊሙ ነቲ ዝርዝር ምርኣይ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.leavesite.a.why': "ናይ መወዳእታ ይወጽእ ድዩ ተሓቲቱ: እወ፡ ኩሉ ጠፊኡ ማዕጾ ድማ ተዓጽዩ።", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.stagedays.a.why': "ስለምንታይ ከም ዘይመጸ ተሓቲቱ: ሕማም፡ ንኽልቲኦም ድማ ምድዋል።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.stageend.a.why': "ብዛዕባ መደባት ተሓቲቱ: ቅድም ዲፕሎማ፡ ድሕሪኡ ስራሕ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.neighbours.a.why': "ሓዳስ ጎረቤት ሰላም ትብል: ብምፍላጣ ሕጉስ፡ ስም ድማ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.join.a.why': "ክመጽእ ተሓቲቱ: እወ፡ ምስ መምህር ምዝራብ ድማ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.stagedays.a.why': "ስለምንታይ ከም ዘይመጸ ተሓቲቱ: ሕማም፡ ንኽልቲኦም ድማ ምድዋል።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stageend.a.why': "ብዛዕባ መደባት ተሓቲቱ: ቅድም ዲፕሎማ፡ ድሕሪኡ ስራሕ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.neighbours.a.why': "ሓዳስ ጎረቤት ሰላም ትብል: ብምፍላጣ ሕጉስ፡ ስም ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.join.a.why': "ክመጽእ ተሓቲቱ: እወ፡ ምስ መምህር ምዝራብ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.workphotos.a.why': "ንኢንተርነት ስእሊ ተሓቲቱ: ብትሕትና ኣይፋል።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.device.a.why': "ብዛዕባ ሓድሽ ኣፕ ተሓቲቱ: ቅድም ንክፍሊ IT ምሕታት።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" and the VOG (23 November 2026).
@@ -326,7 +326,7 @@ const t: CultureTranslation = {
     'c.firefight.a.why': "ሓዊ ከም ዘሎ ተነጊሩ: ንእሽቶ እዩ፡ ስለዚ መጥፍኢ ሓዊ ምምጻእ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "መን ኣብ ደገ ከም ዝጸንሕ ተሓቲቱ: ኣነ፡ ዕማመይ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'c.height.a.why': "መሳልል ክሕዝ ተሓቲቱ: እወ፡ ክሳብ መዓስ ድማ።", // nieuw, nalezen
+    'c.height.a.why': "መሳልል ክሕዝ ተሓቲቱ: እወ፡ ክሳብ መዓስ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vog.a.why': "ብዛዕባ VOG ተሓቲቱ: ገና ኣይኮነን፡ እንታይ ይጽበ ከም ዘሎ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "ብዛዕባ እቲ ኣላርም ተሓቲቱ: እንታይ ካብ ዓቐኑ ንላዕሊ ምዃኑ፡ ኣበይ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
@@ -348,87 +348,87 @@ const t: CultureTranslation = {
     'c.voicemail.a.why': "ስምን ቁጽርን ተሓቲቱ: ስም፡ ተመሊሱ ክድወል ድማ ይሕተት።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "ብዛዕባ ናይ መወዳእታ ምብጻሕ ተሓቲቱ: መዓስ፡ ፍተሻ ድማ ይሕተት።", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
-    's.handover.1.past': "ቦታ ስራሐይ ኣጽሪየዮ።", // nieuw, nalezen
-    's.handover.3.past': "ስራሐይ ከም ዝወዳእኩ ንሓላፊ ሓቢረዮ።", // nieuw, nalezen (taalregels 12 dec 2026)
-    's.checklist.1.past': "ኣብ ዝርዝር ምርግጋጽ ንኹሉ ምልክት ገይረሉ።", // nieuw, nalezen
-    's.workorder.3.past': "ነቲ ኣቑሑ ኣዳልየዮ።", // nieuw, nalezen
-    's.parcel.1.past': "ነፍሲ ወከፍ ጥቕሊል ስካን ገይረ።", // nieuw, nalezen
-    's.faults.1.past': "ነቲ ብልሽት ሓቢረ።", // nieuw, nalezen
-    's.report.1.past': "ናይቲ ፍጻመ ጸብጻብ ጺሒፈ።", // nieuw, nalezen
-    's.observing.3.past': "ኣብ ፋይል ክንክን ጺሒፈዮ።", // nieuw, nalezen
-    's.privacy.2.past': "ናብ ነርስ ኣሕሊፈዮ።", // nieuw, nalezen
-    's.sick.3.past': "ናብ ሓኪም ደዊለ።", // nieuw, nalezen
-    's.illness.1.past': { m: "ሕሙም ምዃነይ ሓቢረ።", f: "ሕምምቲ ምዃነይ ሓቢረ።", x: "ሕማመይ ሓቢረ።" }, // nieuw, nalezen
-    's.service.3.past': "ነቲ ጣውላ ኣጽሪየዮ።", // nieuw, nalezen
-    's.rounds.3.past': "ሳሙና መሊአ።", // nieuw, nalezen
-    's.plantround.3.past': "ነቲ ቁጽሪ ጽሒፈዮ።", // nieuw, nalezen
-    's.hours.2.past': "ሎሚ ሸሞንተ ሰዓት ሰሪሐ።", // nieuw, nalezen
-    's.bike.1.past': "ብብሽክለታ ናብ ስራሐይ ከይደ።", // nieuw, nalezen
-    's.carpool.3.past': "ኣብ መደበር ወሪደ።", // nieuw, nalezen
-    's.hours.1.past': "ኣብ ሰዓት 7:30 ጀሚረ።", // nieuw, nalezen
+    's.handover.1.past': "ቦታ ስራሐይ ኣጽሪየዮ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handover.3.past': "ስራሐይ ከም ዝወዳእኩ ንሓላፊ ሓቢረዮ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checklist.1.past': "ኣብ ዝርዝር ምርግጋጽ ንኹሉ ምልክት ገይረሉ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.workorder.3.past': "ነቲ ኣቑሑ ኣዳልየዮ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.parcel.1.past': "ነፍሲ ወከፍ ጥቕሊል ስካን ገይረ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.faults.1.past': "ነቲ ብልሽት ሓቢረ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.report.1.past': "ናይቲ ፍጻመ ጸብጻብ ጽሒፈ።", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.observing.3.past': "ኣብ ፋይል ክንክን ጽሒፈዮ።", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.privacy.2.past': "ናብ ነርስ ኣሕሊፈዮ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sick.3.past': "ናብ ሓኪም ደዊለ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.illness.1.past': { m: "ሕሙም ምዃነይ ሓቢረ።", f: "ሕምምቲ ምዃነይ ሓቢረ።", x: "ሕማመይ ሓቢረ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.service.3.past': "ነቲ ጣውላ ኣጽሪየዮ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.rounds.3.past': "ሳሙና መሊአ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.plantround.3.past': "ነቲ ቁጽሪ ጽሒፈዮ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.2.past': "ሎሚ ሸሞንተ ሰዓት ሰሪሐ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bike.1.past': "ብብሽክለታ ናብ ስራሐይ ከይደ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carpool.3.past': "ኣብ መደበር ወሪደ።", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.1.past': "ኣብ ሰዓት 7:30 ጀሚረ።", // nieuw, nalezen // nagelezen AI 15 dec
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'c.donetoday.a.why': "መሬት ተወዲኡ ድዩ ተሓቲቱ: እወ፡ ካልእ እንታይ ከም ዝተገብረ ድማ።", // nieuw, nalezen
-    'c.happened.a.why': "መን ከም ዝረኣዮ ተሓቲቱ: ባዕሉ ርእዩ፡ ብቕጽበት ድማ ተሓቢሩ።", // nieuw, nalezen
-    'c.yesterday.a.why': "ኣበይ ከም ዝነበረ ተሓቲቱ: ሓሚሙ ነይሩ፡ ኣብ ሰዓት ሸውዓተ ድማ ተደዊሉ።", // nieuw, nalezen
-    'c.howwasit.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: ጽቡቕ፡ እንታይ ከም ዝተሰርሐ ድማ።", // nieuw, nalezen
+    'c.donetoday.a.why': "መሬት ተወዲኡ ድዩ ተሓቲቱ: እወ፡ ካልእ እንታይ ከም ዝተገብረ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.a.why': "መን ከም ዝረኣዮ ተሓቲቱ: ባዕሉ ርእዩ፡ ብቕጽበት ድማ ተሓቢሩ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.a.why': "ኣበይ ከም ዝነበረ ተሓቲቱ: ሓሚሙ ነይሩ፡ ኣብ ሰዓት ሸውዓተ ድማ ተደዊሉ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: ጽቡቕ፡ እንታይ ከም ዝተሰርሐ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'c.because.a.why': "ስለምንታይ ከም ዝደወለ ተሓቲቱ: ከም ዝድንጒ፡ ምኽንያቱ ድማ።", // nieuw, nalezen
-    'c.safereason.a.why': "ስለምንታይ እቲ ማዕጾ ዕጹው ከም ዝኾነ ተሓቲቱ: እቲ ጥሉል መሬት።", // nieuw, nalezen
-    'c.thatswhy.a.why': "ስለምንታይ ኮሪደር ከም ዝተዓጽወ ተሓቲቱ: ማይ፡ ስለዚ ብካልእ መንገዲ።", // nieuw, nalezen
-    'c.askwhy.a.why': "ስለምንታይ ጃኬት ከም ዝለብሱ ተሓቲቱ: እቲ መራሕ መኪና ምእንቲ ክርእዮም።", // nieuw, nalezen
+    'c.because.a.why': "ስለምንታይ ከም ዝደወለ ተሓቲቱ: ከም ዝድንጒ፡ ምኽንያቱ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.a.why': "ስለምንታይ እቲ ማዕጾ ዕጹው ከም ዝኾነ ተሓቲቱ: እቲ ጥሉል መሬት።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.a.why': "ስለምንታይ ኮሪደር ከም ዝተዓጽወ ተሓቲቱ: ማይ፡ ስለዚ ብካልእ መንገዲ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.a.why': "ስለምንታይ ጃኬት ከም ዝለብሱ ተሓቲቱ: እቲ መራሕ መኪና ምእንቲ ክርእዮም።", // nieuw, nalezen // nagelezen AI 15 dec
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'c.lastday.a.why': "ኣብ መወዳእታ መዓልቲ ስራሕ ሙቁር ምፍናው።", // nieuw, nalezen
-    'c.photo.a.why': "እንታይ ከም ዝተበላሸወ፡ ብቓል ተነጊሩ፡ ብስእሊ ድማ ተራእዩ።", // nieuw, nalezen
+    'c.lastday.a.why': "ኣብ መወዳእታ መዓልቲ ስራሕ ሙቁር ምፍናው።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.a.why': "እንታይ ከም ዝተበላሸወ፡ ብቓል ተነጊሩ፡ ብስእሊ ድማ ተራእዩ።", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'c.greetvisitor.a.why': "መገዲ ተሓቲቱ: እቲ ደርብን ኣበይ ከም ዝጥወ ድማ።", // nieuw, nalezen
-    'c.checkfirst.a.why': "ርግጸኛ ኣይኮነን: ቃል የለን፡ ግን ንተቖጻጻሪ ምሕታት።", // nieuw, nalezen
-    'c.complaint.a.why': "ዝሓረቐ ዓሚል: ሕያዋይ ቃልን ተቖጻጻሪን።", // nieuw, nalezen
-    'c.athome.a.why': "ክንደይ ከም ዝወስድ ተሓቲቱ: ኣስታት ሓደ ሰዓት፡ ጽፉፍ መወዳእታ ድማ።", // nieuw, nalezen
+    'c.greetvisitor.a.why': "መገዲ ተሓቲቱ: እቲ ደርብን ኣበይ ከም ዝጥወ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.a.why': "ርግጸኛ ኣይኮነን: ቃል የለን፡ ግን ንተቖጻጻሪ ምሕታት።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.a.why': "ዝሓረቐ ዓሚል: ሕያዋይ ቃልን ተቖጻጻሪን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.a.why': "ክንደይ ከም ዝወስድ ተሓቲቱ: ኣስታት ሓደ ሰዓት፡ ጽፉፍ መወዳእታ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'c.feeding.a.why': "ተመጊቦም እንተኾይኖም ተሓቲቱ: እወ፡ ገናዲ ድማ ተረጋጊጾም።", // nieuw, nalezen
-    'c.mucking.a.why': "ማዕጾታት ስለምንታይ ክፉታት ምዃኖም ተሓቲቱ: ምሕዋስ ጋዝ የውጽእ፡ ስለዚ ኣብ ደገ ምጽናሕ።", // nieuw, nalezen
-    'c.milking.a.why': "ኣየነይቲ ላም ተሓቲቱ: ቁጽራ፡ ጸባኣ ድማ ካብ ታንኪ ይርሕቕ።", // nieuw, nalezen
-    'c.farmhygiene.a.why': "ዓርኪ ክርኢ ይኽእል እንተኾይኑ ተሓቲቱ: ኣይፋል፡ ምኽንያቱ ድማ።", // nieuw, nalezen
-    'c.kennel.a.why': "ኣየናይ ከልቢ ተሓቲቱ: ስሙ፡ ኣየናይ ገመድ ከም ዝውሰድ ድማ።", // nieuw, nalezen
-    'c.animalsafe.a.why': "ክድረዝ ይኽእል እንተኾይኑ ተሓቲቱ: ዘይምግባሩ ይሓይሽ፡ ምኽንያቱ ድማ።", // nieuw, nalezen
-    'c.sickanimal.a.why': "እንታይ ከም ዝኾነ ተሓቲቱ: ዝተራእየ ነገር፡ ተጻሒፉ።", // nieuw, nalezen
-    'c.petowner.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: በሊዓ ተጻዊታ ድማ።", // nieuw, nalezen
+    'c.feeding.a.why': "ተመጊቦም እንተኾይኖም ተሓቲቱ: እወ፡ ገናዲ ድማ ተረጋጊጾም።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.a.why': "ማዕጾታት ስለምንታይ ክፉታት ምዃኖም ተሓቲቱ: ምሕዋስ ጋዝ የውጽእ፡ ስለዚ ኣብ ደገ ምጽናሕ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.a.why': "ኣየነይቲ ላም ተሓቲቱ: ቁጽራ፡ ጸባኣ ድማ ካብ ታንኪ ይርሕቕ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.a.why': "ዓርኪ ክርኢ ይኽእል እንተኾይኑ ተሓቲቱ: ኣይፋል፡ ምኽንያቱ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.a.why': "ኣየናይ ከልቢ ተሓቲቱ: ስሙ፡ ኣየናይ ገመድ ከም ዝውሰድ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.a.why': "ክድረዝ ይኽእል እንተኾይኑ ተሓቲቱ: ዘይምግባሩ ይሓይሽ፡ ምኽንያቱ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.a.why': "እንታይ ከም ዝኾነ ተሓቲቱ: ዝተራእየ ነገር፡ ተጻሒፉ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.a.why': "ከመይ ከም ዝነበረ ተሓቲቱ: በሊዓ ተጻዊታ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'c.buffet.a.why': "ቡን ተሓቲቱ: እወ፡ ብቕጽበት ሓድሽ ጀበና ድማ።", // nieuw, nalezen
-    'c.linen.a.why': "ስለምንታይ ተሓቲቱ: ርስሓት፡ እዚ ድማ ንጋሻ ኣይኮነን።", // nieuw, nalezen
-    'c.knock.a.why': "ደሓር ምምጻእ ተሓቲቱ: ብርግጽ፡ ኣብ ክንደይ ሰዓት ድማ።", // nieuw, nalezen
-    'c.lostfound.a.why': "ብዛዕባ ቻርጀር ተሓቲቱ: ኣየናይ ክፍሊ፡ ይረከብ ድማ።", // nieuw, nalezen
-    'c.campsite.a.why': "ብዛዕባ ጓሓፍ ተሓቲቱ: ኣበይ፡ ምስኡ ምኻድ ድማ።", // nieuw, nalezen
-    'c.themepark.a.why': "ሕጊ ክልወጥ ተሓቲቱ: ሕያዋይ ኣይፋል፡ ምኽንያቱ ድማ።", // nieuw, nalezen
-    'c.festival.a.why': "ብዘየገድስ ምእታው ተሓቲቱ: ውሳኔ ሰራሕተኛ ኣይኮነን፡ ናበይ ከም ዝኸይድ ድማ።", // nieuw, nalezen
-    'c.lostchild.a.why': "ዝተሻቐለ ወላዲ: ህድኣት፡ ሕቶ፡ ጸብጻብ ድማ።", // nieuw, nalezen
+    'c.buffet.a.why': "ቡን ተሓቲቱ: እወ፡ ብቕጽበት ሓድሽ ጀበና ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.a.why': "ስለምንታይ ተሓቲቱ: ርስሓት፡ እዚ ድማ ንጋሻ ኣይኮነን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.a.why': "ደሓር ምምጻእ ተሓቲቱ: ብርግጽ፡ ኣብ ክንደይ ሰዓት ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.a.why': "ብዛዕባ ቻርጀር ተሓቲቱ: ኣየናይ ክፍሊ፡ ይረከብ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.a.why': "ብዛዕባ ጓሓፍ ተሓቲቱ: ኣበይ፡ ምስኡ ምኻድ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.a.why': "ሕጊ ክልወጥ ተሓቲቱ: ሕያዋይ ኣይፋል፡ ምኽንያቱ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.a.why': "ብዘየገድስ ምእታው ተሓቲቱ: ውሳኔ ሰራሕተኛ ኣይኮነን፡ ናበይ ከም ዝኸይድ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.a.why': "ዝተሻቐለ ወላዲ: ህድኣት፡ ሕቶ፡ ጸብጻብ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     // "Basis" (u.basis, 5 December 2026).
-    'c.pronouns.a.why': "ሓደስቲ ድዮም ተባሂሉ: እወ፡ ንሕና ንሕግዞም።", // nieuw, nalezen
-    'c.haveandbe.a.why': "ቁሩብ ግዜ ተሓቲቱ: ሕጂ ኣይኮነን፡ ብትሕትና።", // nieuw, nalezen
-    'c.onetofour.a.why': "ሰለስተ ዲኹም ተባሂሉ: ኣይፋል፡ እቲ ቅኑዕ ቁጽሪ ድማ።", // nieuw, nalezen
-    'c.mustcan.a.why': "ሓገዝ ተሓቲቱ: እወ፡ እንታይ ክግበር ከም ዘለዎ ድማ።", // nieuw, nalezen
-    'c.fivetoeight.a.why': "ክንደይ ተባሂሉ: ቁጽሪ፡ መን ምዃኖም ድማ።", // nieuw, nalezen
-    'c.ninetotwelve.a.why': "ሰዓት ዓሰርተ ትጅምሩ ዶ ተባሂሉ: ኣይፋል፡ እቲ ቅኑዕ ሰዓት ድማ።", // nieuw, nalezen
-    'c.fourteen.a.why': "ዕድሜ ተሓቲቱ: እዚ መልሲ ቁጽሪ ይህብ።", // nieuw, nalezen
-    'c.twenty.a.why': "ብዙሕ ስራሕ ድዩ ተባሂሉ: እወ፡ ግን ከቢድ ኣይኮነን።", // nieuw, nalezen
+    'c.pronouns.a.why': "ሓደስቲ ድዮም ተባሂሉ: እወ፡ ንሕና ንሕግዞም።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a.why': "ቁሩብ ግዜ ተሓቲቱ: ሕጂ ኣይኮነን፡ ብትሕትና።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a.why': "ሰለስተ ዲኹም ተባሂሉ: ኣይፋል፡ እቲ ቅኑዕ ቁጽሪ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a.why': "ሓገዝ ተሓቲቱ: እወ፡ እንታይ ክግበር ከም ዘለዎ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a.why': "ክንደይ ተባሂሉ: ቁጽሪ፡ መን ምዃኖም ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a.why': "ሰዓት ዓሰርተ ትጅምሩ ዶ ተባሂሉ: ኣይፋል፡ እቲ ቅኑዕ ሰዓት ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a.why': "ዕድሜ ተሓቲቱ: እዚ መልሲ ቁጽሪ ይህብ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a.why': "ብዙሕ ስራሕ ድዩ ተባሂሉ: እወ፡ ግን ከቢድ ኣይኮነን።", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'c.housecall.a.why': "እንታይ ከም ዝግበር ሕቶ: ቀዳማይ ስጉምቲ፡ ገለጻ ከም ዝስዕብ ድማ።", // nieuw, nalezen
-    'c.boiler.a.why': "ቦይለር ክኽፈት ተሓቲቱ: ኣይፋል፡ እዚ ቴክኒሻን ይገብሮ።", // nieuw, nalezen
-    'c.solar.a.why': "ብዛዕባ ቀይሕ መብራህቲ ሕቶ: ብልሽት፡ ንመን ከም እትድውል ድማ።", // nieuw, nalezen
-    'c.roof.a.why': "ሓደ ሰብ በይኑ ክድይብ ይደሊ: ኣይፋል፡ ፈጺሙ፡ ቅድም ድማ ሃርነስ።", // nieuw, nalezen
-    'c.evcar.a.why': "ብርቱኳናዊ ገመድ ክፍታሕ ተሓቲቱ: ኣይፋል፡ ፍቓድ የለን።", // nieuw, nalezen
-    'c.apk.a.why': "ሓሊፋ ዶ ተባሂሉ: ኣይፋል፡ ስለምንታይ ከም ዝወደቐት ድማ።", // nieuw, nalezen
-    'c.carready.a.why': "መኪና ተዳልያ ዶ ተባሂሉ: ተቓሪባ፡ እንታይ ከም ዝተረፈ ድማ።", // nieuw, nalezen
-    'c.ebike.a.why': "ጎማ ክልጠፍ ተሓቲቱ: እወ፡ ቀዳሞት ስጉምትታት ድማ።", // nieuw, nalezen
+    'c.housecall.a.why': "እንታይ ከም ዝግበር ሕቶ: ቀዳማይ ስጉምቲ፡ ገለጻ ከም ዝስዕብ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.a.why': "ቦይለር ክኽፈት ተሓቲቱ: ኣይፋል፡ እዚ ቴክኒሻን ይገብሮ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.a.why': "ብዛዕባ ቀይሕ መብራህቲ ሕቶ: ብልሽት፡ ንመን ከም እትድውል ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.a.why': "ሓደ ሰብ በይኑ ክድይብ ይደሊ: ኣይፋል፡ ፈጺሙ፡ ቅድም ድማ ሃርነስ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.a.why': "ብርቱኳናዊ ገመድ ክፍታሕ ተሓቲቱ: ኣይፋል፡ ፍቓድ የለን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.a.why': "ሓሊፋ ዶ ተባሂሉ: ኣይፋል፡ ስለምንታይ ከም ዝወደቐት ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.a.why': "መኪና ተዳልያ ዶ ተባሂሉ: ተቓሪባ፡ እንታይ ከም ዝተረፈ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.a.why': "ጎማ ክልጠፍ ተሓቲቱ: እወ፡ ቀዳሞት ስጉምትታት ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'c.goodsin.a.why': "ብዛዕባ ውዑይ ጽዕነት ሕቶ: ኣይፋል፡ ይምለስ።", // nieuw, nalezen
-    'c.dough.a.why': "ጻሕሊ ክውሰድ ሕቶ: ኣይፋል፡ ውዑይ እዩ፡ ምኽንያቱ ድማ።", // nieuw, nalezen
-    'c.meat.a.why': "መጽሓኒ ስጋ ከም ዝተጸግዐ ዜና: ቅድም ምጥፋእ፡ ፈጺሙ ኢድ ኣይእቶን።", // nieuw, nalezen
-    'c.fifo.a.why': "ቅድም ኣየናይ ካርቶን ሕቶ: እቲ ዝኣረገ፡ ኣበይ ከም ዘሎ ድማ።", // nieuw, nalezen
-    'c.restock.a.why': "ብዛዕባ ዝተጠቐመሎም ሳእኒ ሕቶ: ናብ ክዝና ኣይምለሱን፡ መን ከም ዝውስን ድማ።", // nieuw, nalezen
-    'c.stockcount.a.why': "ክንደይ ሕቶ: እቲ ቁጽሪ፡ ምስቲ ዝርዝር ዘሎ ፍልልይ ድማ።", // nieuw, nalezen
-    'c.handscanner.a.why': "ስለምንታይ እቲ ትእዛዝ ክፉት ከም ዘሎ ሕቶ: እንታይ ከም ዝሓለፈ፡ ስለምንታይ ድማ።", // nieuw, nalezen
-    'c.freezer.a.why': "ብዛዕባ ምንጣብ ዜና: ኣይትንከፍን፡ ብቕጽበት ድማ ይሕበር።", // nieuw, nalezen
+    'c.goodsin.a.why': "ብዛዕባ ውዑይ ጽዕነት ሕቶ: ኣይፋል፡ ይምለስ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.a.why': "ጻሕሊ ክውሰድ ሕቶ: ኣይፋል፡ ውዑይ እዩ፡ ምኽንያቱ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.a.why': "መጽሓኒ ስጋ ከም ዝተጸግዐ ዜና: ቅድም ምጥፋእ፡ ፈጺሙ ኢድ ኣይእቶን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.a.why': "ቅድም ኣየናይ ካርቶን ሕቶ: እቲ ዝኣረገ፡ ኣበይ ከም ዘሎ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.a.why': "ብዛዕባ ዝተጠቐመሎም ሳእኒ ሕቶ: ናብ ክዝና ኣይምለሱን፡ መን ከም ዝውስን ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.a.why': "ክንደይ ሕቶ: እቲ ቁጽሪ፡ ምስቲ ዝርዝር ዘሎ ፍልልይ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.a.why': "ስለምንታይ እቲ ትእዛዝ ክፉት ከም ዘሎ ሕቶ: እንታይ ከም ዝሓለፈ፡ ስለምንታይ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.a.why': "ብዛዕባ ምንጣብ ዜና: ኣይትንከፍን፡ ብቕጽበት ድማ ይሕበር።", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

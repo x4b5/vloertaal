@@ -23,17 +23,17 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    "be.w.inchecken": "ትኬት", // nieuw, nalezen
-    "be.w.uitchecken": "ኣባልነት ጉዕዞ (ንነዊሕ ግዜ ዝኸውን ትኬት)", // nieuw, nalezen
-    "be.w.bankpas": "ካርድ ባንክ", // nieuw, nalezen
-    "be.w.reiskosten": "ገንዘብ ጉዕዞ ናብ ስራሕ (ካብ ኣስራሒ)", // nieuw, nalezen
-    "be.s.transit.1": "ኣብ ኣውቶቡስ ብካርድ ባንከይ እኸፍል።", // nieuw, nalezen
-    "be.s.transit.2": "ናይ ባቡር ኣባልነት ጉዕዞ ኣለኒ።", // nieuw, nalezen
-    "be.c.transit.a": "ኣይፋል፡ ብኣውቶቡስ De Lijn። ኣብ ማዕጾ ደው ትብል።", // nieuw, nalezen
+    "be.w.inchecken": "ትኬት", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.uitchecken": "ኣባልነት ጉዕዞ (ንነዊሕ ግዜ ዝኸውን ትኬት)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bankpas": "ካርድ ባንክ", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.reiskosten": "ገንዘብ ጉዕዞ ናብ ስራሕ (ካብ ኣስራሒ)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.1": "ኣብ ኣውቶቡስ ብካርድ ባንከይ እኸፍል።", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.2": "ናይ ባቡር ኣባልነት ጉዕዞ ኣለኒ።", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.a": "ኣይፋል፡ ብኣውቶቡስ De Lijn። ኣብ ማዕጾ ደው ትብል።", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit": "ኣውቶቡስ፡ ባቡርን ወጻኢ መጓዓዝያን", // = c.transit
     "be.c.transit.b": { m: 'ኣብ ፍላንደርስ ኣውቶቡስ ወይ ትራም ናይ De Lijn፡ ባቡር ድማ ናይ NMBS ትወስድ። ኣብ ኣውቶቡስ ብጥረ ገንዘብ ክትከፍል ኣይከኣልን፡ ኣብ ኣፕ ትኬት ግዛእ፡ ወይ ኣብ ኣውቶቡስ ብካርድ ባንክ ክፈል። መዓልቲ መዓልቲ ናብ ስራሕ ትጓዓዝ ዲኻ? ሽዑ ኣባልነት ጉዕዞ (abonnement) ብዙሕ ግዜ ሕሱር እዩ። ብባቡር ናብ ስራሕ ትኸይድ ዲኻ? ሽዑ ኣስራሒኻ ክፋል ናይ ኣባልነት ባቡር ይኸፍል። ንኣውቶቡስ፡ ትራም ወይ ብሽግለታ፡ ኣብ ዘርፍኻ ይምርኮስ፡ ሕተት። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተት።', f: 'ኣብ ፍላንደርስ ኣውቶቡስ ወይ ትራም ናይ De Lijn፡ ባቡር ድማ ናይ NMBS ትወስዲ። ኣብ ኣውቶቡስ ብጥረ ገንዘብ ክትከፍሊ ኣይከኣልን፡ ኣብ ኣፕ ትኬት ግዝኢ፡ ወይ ኣብ ኣውቶቡስ ብካርድ ባንክ ክፈሊ። መዓልቲ መዓልቲ ናብ ስራሕ ትጓዓዚ ዲኺ? ሽዑ ኣባልነት ጉዕዞ (abonnement) ብዙሕ ግዜ ሕሱር እዩ። ብባቡር ናብ ስራሕ ትኸዲ ዲኺ? ሽዑ ኣስራሒኺ ክፋል ናይ ኣባልነት ባቡር ይኸፍል። ንኣውቶቡስ፡ ትራም ወይ ብሽግለታ፡ ኣብ ዘርፍኺ ይምርኮስ፡ ሕተቲ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቲ።', x: 'ኣብ ፍላንደርስ ኣውቶቡስ ወይ ትራም ናይ De Lijn፡ ባቡር ድማ ናይ NMBS ትወስዱ። ኣብ ኣውቶቡስ ብጥረ ገንዘብ ክትከፍሉ ኣይከኣልን፡ ኣብ ኣፕ ትኬት ግዝኡ፡ ወይ ኣብ ኣውቶቡስ ብካርድ ባንክ ክፈሉ። መዓልቲ መዓልቲ ናብ ስራሕ ትጓዓዙ ዲኹም? ሽዑ ኣባልነት ጉዕዞ (abonnement) ብዙሕ ግዜ ሕሱር እዩ። ብባቡር ናብ ስራሕ ትኸዱ ዲኹም? ሽዑ ኣስራሒኹም ክፋል ናይ ኣባልነት ባቡር ይኸፍል። ንኣውቶቡስ፡ ትራም ወይ ብሽግለታ፡ ኣብ ዘርፍኹም ይምርኮስ፡ ሕተቱ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።' }, // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.transit.p": "ንወጻኢ መጓዓዝያይ ገንዘብ እረኽብ ድየ?", // = c.transit.p
-    "be.c.transit.s": "መዓልቲ መዓልቲ ብባቡር ናብ ስራሕ ትኸዱ። ሓደ መሳርሕቲ ንኣባልነት ባቡሩ ገንዘብ ይረክብ፡ ንስኹም ግን ኣይትረኽቡን። እንታይ ትገብሩ?", // nieuw, nalezen
+    "be.c.transit.s": "መዓልቲ መዓልቲ ብባቡር ናብ ስራሕ ትኸዱ። ሓደ መሳርሕቲ ንኣባልነት ባቡሩ ገንዘብ ይረክብ፡ ንስኹም ግን ኣይትረኽቡን። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.o1": { m: 'ንኣስራሒኻ ብዛዕባ ገንዘብ ባቡር ሕተቶ።', f: 'ንኣስራሒኺ ብዛዕባ ገንዘብ ባቡር ሕተትዮ።', x: 'ንኣስራሒኹም ብዛዕባ ገንዘብ ባቡር ሕተትዎ።' }, // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.transit.o2": { m: "ምናልባት ንዓኻ ስለ ዘይኮነ፡ ገለ ኣይትበል።", f: "ምናልባት ንዓኺ ስለ ዘይኮነ፡ ገለ ኣይትበሊ።", x: "ምናልባት ንዓኹም ስለ ዘይኮነ፡ ገለ ኣይትበሉ።" }, // = c.transit.o2
     "be.c.transit.o3": { m: 'ተጸበ፡ ነዊሕ ውዕል ዘለዎም ሰራሕተኛታት ጥራይ እዮም ዝረኽብዎ።', f: 'ተጸበዪ፡ ነዊሕ ውዕል ዘለዎም ሰራሕተኛታት ጥራይ እዮም ዝረኽብዎ።', x: 'ተጸበዩ፡ ነዊሕ ውዕል ዘለዎም ሰራሕተኛታት ጥራይ እዮም ዝረኽብዎ።' }, // nieuw, nalezen // nagelezen AI ronde 3
@@ -41,39 +41,39 @@ export const ti: Gloss = {
 };
 
 export const fa: Gloss = {
-    "be.w.inchecken": "بلیت", // nieuw, nalezen
-    "be.w.uitchecken": "آبونمان (بلیت برای مدت طولانی)", // nieuw, nalezen
-    "be.w.bankpas": "کارت بانکی", // nieuw, nalezen
-    "be.w.reiskosten": "پول رفت‌وآمد به کار (از طرف کارفرما)", // nieuw, nalezen
-    "be.s.transit.1": "در اتوبوس با کارت بانکی‌ام پرداخت می‌کنم.", // nieuw, nalezen
-    "be.s.transit.2": "آبونمان قطار دارم.", // nieuw, nalezen
-    "be.c.transit.a": "نه، با اتوبوس De Lijn. جلوی در نگه می‌دارد.", // nieuw, nalezen
+    "be.w.inchecken": "بلیت", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.uitchecken": "آبونمان (بلیت برای مدت طولانی)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bankpas": "کارت بانکی", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.reiskosten": "پول رفت‌وآمد به کار (از طرف کارفرما)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.1": "در اتوبوس با کارت بانکی‌ام پرداخت می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.2": "آبونمان قطار دارم.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.a": "نه، با اتوبوس De Lijn. جلوی در نگه می‌دارد.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit": "اتوبوس، قطار و هزینهٔ رفت‌وآمد", // = c.transit
-    "be.c.transit.b": "در فلاندر سوار اتوبوس یا ترام De Lijn و قطار NMBS می‌شوی. در اتوبوس نمی‌توانی نقدی پرداخت کنی: بلیت را در اپ بخر، یا در اتوبوس با کارت بانکی پرداخت کن. هر روز به سر کار می‌روی؟ آن وقت آبونمان (abonnement) اغلب ارزان‌تر است. با قطار به سر کار می‌روی؟ آن وقت کارفرما بخشی از آبونمان قطارت را می‌پردازد. برای اتوبوس، ترام یا دوچرخه، به بخش کاری‌ات بستگی دارد: درباره‌اش بپرس. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen
+    "be.c.transit.b": "در فلاندر سوار اتوبوس یا ترام De Lijn و قطار NMBS می‌شوی. در اتوبوس نمی‌توانی نقدی پرداخت کنی: بلیت را در اپ بخر، یا در اتوبوس با کارت بانکی پرداخت کن. هر روز به سر کار می‌روی؟ آن وقت آبونمان (abonnement) اغلب ارزان‌تر است. با قطار به سر کار می‌روی؟ آن وقت کارفرما بخشی از آبونمان قطارت را می‌پردازد. برای اتوبوس، ترام یا دوچرخه، به رشتهٔ کاری‌ات بستگی دارد: درباره‌اش بپرس. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.transit.p": "برای هزینهٔ رفت‌وآمدم پول می‌گیرم؟", // = c.transit.p
-    "be.c.transit.s": "هر روز با قطار سر کار می‌روی. یک همکار برای آبونمان قطارش پول می‌گیرد، تو نه. چه کار می‌کنی؟", // nieuw, nalezen
+    "be.c.transit.s": "هر روز با قطار سر کار می‌روی. یک همکار برای آبونمان قطارش پول می‌گیرد، تو نه. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.o1": "از کارفرما دربارهٔ پول قطار بپرس.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.transit.o2": "چیزی نگو، چون احتمالاً برای تو نیست.", // = c.transit.o2
     "be.c.transit.o3": "صبر کن: فقط کارگرانی با قرارداد طولانی آن را می‌گیرند.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.transit.w": "برای قطار، کارفرما باید بخشی از آبونمانت را بپردازد. برای راه‌های دیگر رفت‌وآمد، به بخش کاری‌ات بستگی دارد. پرسیدن درباره‌اش عادی است.", // nieuw, nalezen
+    "be.c.transit.w": "برای قطار، کارفرما باید بخشی از آبونمانت را بپردازد. برای راه‌های دیگر رفت‌وآمد، به رشتهٔ کاری‌ات بستگی دارد. پرسیدن درباره‌اش عادی است.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const prs: Gloss = {
-    "be.w.inchecken": "تکت", // nieuw, nalezen
-    "be.w.uitchecken": "اشتراک (تکت برای مدت طولانی)", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    "be.w.bankpas": "کارت بانکی", // nieuw, nalezen
-    "be.w.reiskosten": "پول رفت‌وآمد به کار (از طرف کارفرما)", // nieuw, nalezen
-    "be.s.transit.1": "در بس با کارت بانکی خود پرداخت می‌کنم.", // nieuw, nalezen
-    "be.s.transit.2": "برای ریل اشتراک دارم.", // nieuw, nalezen (AI-correctie 2 nov 2026)
+    "be.w.inchecken": "تکت", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.uitchecken": "اشتراک (تکت برای مدت طولانی)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bankpas": "کارت بانکی", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.reiskosten": "پول رفت‌وآمد به کار (از طرف کارفرما)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.1": "در بس با کارت بانکی خود پرداخت می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.2": "برای ریل اشتراک دارم.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.a": "نی، با بس De Lijn. پیش دروازه ایستاد می‌شود.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.transit": "بس، ریل و مصرف راه", // = c.transit
-    "be.c.transit.b": "در فلاندر سوار بس یا ترام De Lijn و ریل NMBS می‌شوید. در بس نمی‌توانید نقد پرداخت کنید: تکت را در اپ بخرید، یا در بس با کارت بانکی پرداخت کنید. هر روز به کار می‌روید؟ آن وقت آبونمان (abonnement) اکثراً ارزان‌تر است. با ریل به کار می‌روید؟ آن وقت کارفرما بخشی از آبونمان ریل شما را می‌پردازد. برای بس، ترام یا بایسکل، به بخش کاری شما بستگی دارد: در این باره بپرسید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen
+    "be.c.transit.b": "در فلاندر سوار بس یا ترام De Lijn و ریل NMBS می‌شوید. در بس نمی‌توانید نقد پرداخت کنید: تکت را در اپ بخرید، یا در بس با کارت بانکی پرداخت کنید. هر روز به کار می‌روید؟ آن وقت آبونمان (abonnement) اکثراً ارزان‌تر است. با ریل به کار می‌روید؟ آن وقت کارفرما بخشی از آبونمان ریل شما را می‌پردازد. برای بس، ترام یا بایسکل، به بخش کاری شما بستگی دارد: در این باره بپرسید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.p": "برای مصرف راه خود پول می‌گیرم؟", // = c.transit.p
-    "be.c.transit.s": "هر روز با ریل به کار می‌روید. یک همکار برای آبونمان ریلش پول می‌گیرد، شما نه. چه می‌کنید؟", // nieuw, nalezen
-    "be.c.transit.o1": "از کارفرما در بارهٔ پول ریل بپرسید.", // nieuw, nalezen
+    "be.c.transit.s": "هر روز با ریل به کار می‌روید. یک همکار برای آبونمان ریلش پول می‌گیرد، شما نه. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.o1": "از کارفرما در بارهٔ پول ریل بپرسید.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.o2": "چیزی نگویید، چون شاید برای شما نیست.", // = c.transit.o2
-    "be.c.transit.o3": "صبر کنید: تنها کارگرانی با قرارداد طولانی آن را می‌گیرند.", // nieuw, nalezen
-    "be.c.transit.w": "برای ریل، کارفرما باید بخشی از آبونمان شما را بپردازد. برای راه‌های دیگر رفت‌وآمد، به بخش کاری شما بستگی دارد. پرسیدن در این باره عادی است.", // nieuw, nalezen
+    "be.c.transit.o3": "صبر کنید: تنها کارگرانی با قرارداد طولانی آن را می‌گیرند.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.w": "برای ریل، کارفرما باید بخشی از آبونمان شما را بپردازد. برای راه‌های دیگر رفت‌وآمد، به بخش کاری شما بستگی دارد. پرسیدن در این باره عادی است.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {
@@ -240,19 +240,19 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.w.inchecken": "tigidhka", // nieuw, nalezen
-    "be.w.uitchecken": "tigidhka muddada ah (abonnement)", // nieuw, nalezen
-    "be.w.bankpas": "kaarka bangiga", // nieuw, nalezen
-    "be.w.reiskosten": "lacagta safarka shaqada (oo uu bixiyo loo-shaqeeyahaagu)", // nieuw, nalezen
-    "be.s.transit.1": "Baska waxaan ku bixiyaa kaarka bangigayga.", // nieuw, nalezen
-    "be.s.transit.2": "Waxaan haystaa tigidh tareen oo muddo ah.", // nieuw, nalezen
-    "be.c.transit.a": "Maya, baska De Lijn. Albaabka hortiisa ayuu ku istaagaa.", // nieuw, nalezen
-    "be.c.transit": "Bas, tareen iyo kharashka safarka", // nieuw, nalezen
-    "be.c.transit.b": "Flanders waxaad raacdaa baska ama taraamka De Lijn, iyo tareenka NMBS. Baska lacag caddaan ah kuma bixin kartid: tigidh ka iibso app-ka, ama baska gudihiisa ku bixi kaarka bangigaaga. Ma maalin kasta ayaad u safartaa shaqada? Markaas tigidh muddo ah (abonnement) inta badan wuu ka jaban yahay. Ma tareen ayaad ku tagtaa shaqada? Markaas loo-shaqeeyahaagu wuxuu bixiyaa qayb ka mid ah tigidhkaaga tareenka ee muddada ah. Baska, taraamka ama baaskiilka, waxay ku xiran tahay qaybta shaqadaada (sector): wax ka weydii. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-    "be.c.transit.p": "Ma helayaa lacag kharashka safarkayga ah?", // nieuw, nalezen
-    "be.c.transit.s": "Maalin kasta tareen ayaad ku tagtaa shaqada. Saaxiib shaqo ayaa lacag u hela tigidhkiisa tareenka ee muddada ah, adiguse ma helid. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.transit.o1": "Weydii loo-shaqeeyahaaga lacagta tareenka.", // nieuw, nalezen
-    "be.c.transit.o2": "Waxba ha odhan, maxaa yeelay malaha adiga laguuma talagelin.", // nieuw, nalezen
-    "be.c.transit.o3": "Sug: shaqaalaha qandaraas dheer haysta oo keliya ayaa hela.", // nieuw, nalezen
-    "be.c.transit.w": "Tareenka, loo-shaqeeyuhu waa inuu bixiyaa qayb ka mid ah tigidhkaaga muddada ah. Siyaabaha kale ee safarka, waxay ku xiran tahay qaybta shaqadaada. In wax laga weydiiyo waa caadi.", // nieuw, nalezen
+    "be.w.inchecken": "tigidhka", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.uitchecken": "tigidhka muddada ah (abonnement)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bankpas": "kaarka bangiga", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.reiskosten": "lacagta safarka shaqada (oo uu bixiyo loo-shaqeeyahaagu)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.1": "Baska waxaan ku bixiyaa kaarka bangigayga.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.2": "Waxaan haystaa tigidh tareen oo muddo ah.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.a": "Maya, baska De Lijn. Albaabka hortiisa ayuu ku istaagaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit": "Bas, tareen iyo kharashka safarka", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.b": "Flanders waxaad raacdaa baska ama taraamka De Lijn, iyo tareenka NMBS. Baska lacag caddaan ah kuma bixin kartid: tigidh ka iibso app-ka, ama baska gudihiisa ku bixi kaarka bangigaaga. Ma maalin kasta ayaad u safartaa shaqada? Markaas tigidh muddo ah (abonnement) inta badan wuu ka jaban yahay. Ma tareen ayaad ku tagtaa shaqada? Markaas loo-shaqeeyahaagu wuxuu bixiyaa qayb ka mid ah tigidhkaaga tareenka ee muddada ah. Baska, taraamka ama baaskiilka, waxay ku xiran tahay qaybta shaqadaada (sector): wax ka weydii. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.p": "Ma helayaa lacag kharashka safarkayga ah?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.s": "Maalin kasta tareen ayaad ku tagtaa shaqada. Saaxiib shaqo ayaa lacag u hela tigidhkiisa tareenka ee muddada ah, adiguse ma helid. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.o1": "Weydii loo-shaqeeyahaaga lacagta tareenka.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.o2": "Waxba ha odhan, maxaa yeelay malaha adiga laguuma talagelin.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.o3": "Sug: shaqaalaha qandaraas dheer haysta oo keliya ayaa hela.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.w": "Tareenka, loo-shaqeeyuhu waa inuu bixiyaa qayb ka mid ah tigidhkaaga muddada ah. Siyaabaha kale ee safarka, waxay ku xiran tahay qaybta shaqadaada. In wax laga weydiiyo waa caadi.", // nieuw, nalezen // nagelezen AI 15 dec
 };

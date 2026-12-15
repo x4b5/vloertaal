@@ -28,9 +28,9 @@ export const ti: Gloss = {
 
 export const fa: Gloss = {
     "be.c.smoking": "سیگار فقط بیرون", // = c.smoking
-    "be.c.smoking.b": "در بلژیک، سیگار کشیدن داخل محل کار طبق قانون ممنوع است. این برای سیگار الکترونیکی (ویپ) هم صدق می‌کند. بعضی شرکت‌ها یک اتاق مخصوص سیگار دارند: فقط آنجا می‌شود داخل ساختمان سیگار کشید. یا بیرون سیگار بکش، جایی که کارفرما اجازه می‌دهد، و معمولاً فقط در زمان استراحت. استراحت اضافه برای سیگار حق تو نیست: آن را با سرپرستت هماهنگ کن. هرگز نزدیک چیزهایی که زود آتش می‌گیرند سیگار نکش، مثل سوخت یا کارتن‌ها در انبار. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    "be.c.smoking.b": "در بلژیک، سیگار کشیدن داخل محل کار طبق قانون ممنوع است. این برای سیگار الکترونیکی (ویپ) هم صدق می‌کند. بعضی شرکت‌ها یک اتاق مخصوص سیگار دارند: فقط آنجا می‌شود داخل ساختمان سیگار کشید. یا بیرون سیگار بکش، جایی که کارفرما اجازه می‌دهد، و معمولاً فقط در زمان استراحت. استراحت اضافه برای سیگار حق تو نیست: آن را با سرپرستت هماهنگ کن. هرگز نزدیک چیزهایی که زود آتش می‌گیرند سیگار نکش، مثل سوخت یا کارتن‌ها در انبار. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.smoking.p": "می‌توانم در وقت استراحت بیرون سیگار بکشم؟", // = c.smoking.p
-    "be.c.smoking.s": "هوا سرد و بارانی است. یک همکار می‌گوید: «توی انباری سیگار بکش، کسی نمی‌بیند». چه کار می‌کنی؟", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.smoking.s
+    "be.c.smoking.s": "هوا سرد و بارانی است. یک همکار می‌گوید: «توی انباری سیگار بکش، کسی نمی‌بیند». چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.smoking.o1": "بگو نه، و در وقت استراحت بیرون در جای سیگار کشیدن سیگار بکش.", // = c.smoking.o1
     "be.c.smoking.o2": "فقط همین یک بار، زود توی انباری سیگار بکش.", // = c.smoking.o2
     "be.c.smoking.o3": "به جایش داخل ویپ بکش، چون آن مجاز است.", // = c.smoking.o3
@@ -39,9 +39,9 @@ export const fa: Gloss = {
 
 export const prs: Gloss = {
     "be.c.smoking": "سگرت فقط بیرون", // = c.smoking
-    "be.c.smoking.b": "در بلجیم، سگرت کشیدن داخل جای کار طبق قانون ممنوع است. این برای سگرت برقی (ویپ) هم صدق می‌کند. بعضی کمپنی‌ها یک اتاق مخصوص سگرت دارند: تنها آنجا می‌شود داخل تعمیر سگرت کشید. یا بیرون سگرت بکشید، جایی که کارفرما اجازه می‌دهد، و معمولاً تنها در وقت تفریح. تفریح اضافی برای سگرت حق شما نیست: آن را با سرپرست خود هماهنگ کنید. هرگز نزدیک چیزهایی که زود آتش می‌گیرند سگرت نکشید، مثل تیل یا کارتن‌ها در گدام. مقررات در هر کمپنی فرق می‌کند: از سرپرست خود بپرسید که مقررات جای کار شما چیست.", // nieuw, nalezen
+    "be.c.smoking.b": "در بلجیم، سگرت کشیدن داخل جای کار طبق قانون ممنوع است. این برای سگرت برقی (ویپ) هم صدق می‌کند. بعضی کمپنی‌ها یک اتاق مخصوص سگرت دارند: تنها آنجا می‌شود داخل تعمیر سگرت کشید. یا بیرون سگرت بکشید، جایی که کارفرما اجازه می‌دهد، و معمولاً تنها در وقت تفریح. تفریح اضافی برای سگرت حق شما نیست: آن را با سرپرست خود هماهنگ کنید. هرگز نزدیک چیزهایی که زود آتش می‌گیرند سگرت نکشید، مثل تیل یا کارتن‌ها در گدام. مقررات در هر کمپنی فرق می‌کند: از سرپرست خود بپرسید که مقررات جای کار شما چیست.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.smoking.p": "در وقت تفریح بیرون سگرت کشیده می‌توانم؟", // = c.smoking.p
-    "be.c.smoking.s": "هوا سرد است و باران می‌بارد. یک همکار می‌گوید: «در اتاق ذخیره سگرت بکشید، کسی نمی‌بیند». چه می‌کنید؟", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.smoking.s
+    "be.c.smoking.s": "هوا سرد است و باران می‌بارد. یک همکار می‌گوید: «در اتاق ذخیره سگرت بکشید، کسی نمی‌بیند». چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.smoking.o1": "نی بگویید، و در وقت تفریح بیرون در جای سگرت کشیدن سگرت بکشید.", // = c.smoking.o1
     "be.c.smoking.o2": "فقط همین یک بار، زود در اتاق ذخیره سگرت بکشید.", // = c.smoking.o2
     "be.c.smoking.o3": "به جای آن در داخل ویپ بکشید، چون آن اجازه است.", // = c.smoking.o3
@@ -149,12 +149,12 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.c.smoking": "Sigaar cabbid banaanka oo keliya", // nieuw, nalezen
-    "be.c.smoking.b": "Beljiyam, sigaar cabbidda gudaha goobta shaqada sharci ahaan waa mamnuuc. Tani sidoo kale waxay khusaysaa sigaarka elektaroonigga ah (vapes). Shirkadaha qaarkood waxay leeyihiin qol gaar ah oo sigaarka: halkaas oo keliya ayaad gudaha ku cabbi kartaa. Ama banaanka ku cab, meesha loo-shaqeeyahaagu oggol yahay, badanaana nasashadaada oo keliya. Nasasho dheeraad ah oo sigaar ma aha xaq: kala hadal madaxaaga. Weligaa ha ku cabbin meel u dhow waxyaabo si fudud u gubta, sida shidaal ama sanduuqyo bakhaarka ku jira. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
-    "be.c.smoking.p": "Ma banaanka ku cabbi karaa sigaar nasashadayda?", // nieuw, nalezen
-    "be.c.smoking.s": "Waa qabow oo roob ayaa da'aya. Saaxiibka shaqada ayaa leh: “Qolka kaydka ku cab, qofna ma arkayo.” Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.smoking.o1": "Dheh maya, oo nasashadaada banaanka ku cab meesha sigaarka.", // nieuw, nalezen
-    "be.c.smoking.o2": "Si dhakhso ah ugu cab qolka kaydka, hal mar oo keliya.", // nieuw, nalezen
-    "be.c.smoking.o3": "Halkii, gudaha ku isticmaal vape-kaaga, maxaa yeelay taas waa la oggol yahay.", // nieuw, nalezen
-    "be.c.smoking.w": "Sigaar cabbidda gudaha waa ka soo horjeedda sharciga oo dab ayay kicin kartaa. Vape gudaha sidoo kale lama oggola. Raacidda xeerku qof walba ayay badbaadisaa.", // nieuw, nalezen
+    "be.c.smoking": "Sigaar cabbid banaanka oo keliya", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.smoking.b": "Beljiyam, sigaar cabbidda gudaha goobta shaqada sharci ahaan waa mamnuuc. Tani sidoo kale waxay khusaysaa sigaarka elektaroonigga ah (vapes). Shirkadaha qaarkood waxay leeyihiin qol gaar ah oo sigaarka: halkaas oo keliya ayaad gudaha ku cabbi kartaa. Ama banaanka ku cab, meesha loo-shaqeeyahaagu oggol yahay, badanaana nasashadaada oo keliya. Nasasho dheeraad ah oo sigaar ma aha xaq: kala hadal madaxaaga. Weligaa ha ku cabbin meel u dhow waxyaabo si fudud u gubta, sida shidaal ama sanduuqyo bakhaarka ku jira. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.smoking.p": "Ma banaanka ku cabbi karaa sigaar nasashadayda?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.smoking.s": "Waa qabow oo roob ayaa da'aya. Saaxiibka shaqada ayaa leh: “Qolka kaydka ku cab, qofna ma arkayo.” Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.smoking.o1": "Dheh maya, oo nasashadaada banaanka ku cab meesha sigaarka.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.smoking.o2": "Si dhakhso ah ugu cab qolka kaydka, hal mar oo keliya.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.smoking.o3": "Taa beddelkeeda, gudaha ku isticmaal vape-kaaga, maxaa yeelay taas waa la oggol yahay.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    "be.c.smoking.w": "Sigaar cabbidda gudaha waa ka soo horjeedda sharciga oo dab ayay kicin kartaa. Vape gudaha sidoo kale lama oggola. Raacidda xeerku qof walba ayay badbaadisaa.", // nieuw, nalezen // nagelezen AI 15 dec
 };

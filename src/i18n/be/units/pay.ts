@@ -32,78 +32,78 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    'be.w.loonstrook': "ወረቐት ደሞዝ (loonbrief)", // nieuw, nalezen
-    'be.s.payslip.2': "ወረቐት ደሞዘይ ልክዕ ኣይኮነን።", // nieuw, nalezen
-    'be.c.payslip.q': "ወረቐት ደሞዝኩም ተቐቢልኩም ዶ?", // nieuw, nalezen
-    'be.w.toeslag': "ተወሳኺ ክፍሊት (ንኣብነት ንናይ ለይቲ ስራሕ)", // nieuw, nalezen
-    'be.w.minimumloon': "ዝተሓተ መጠን ደሞዝ (ናይ ዘርፍኹም)", // nieuw, nalezen
+    'be.w.loonstrook': "ወረቐት ደሞዝ (loonbrief)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.payslip.2': "ወረቐት ደሞዘይ ልክዕ ኣይኮነን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.q': "ወረቐት ደሞዝኩም ተቐቢልኩም ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.toeslag': "ተወሳኺ ክፍሊት (ንኣብነት ንናይ ለይቲ ስራሕ)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.minimumloon': "ዝተሓተ መጠን ደሞዝ (ናይ ዘርፍኹም)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.extra.1': 'ንናይ ለይቲ ስራሕ ተወሳኺ ክፍሊት እረክብ ዶ?', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.payslip': "ወረቐት ደሞዝኩም (loonbrief) ተቖጻጸሩ", // nieuw, nalezen
-    'be.c.payslip.b': "Brutoloon ቅድሚ ዝኾነ ቅናስ ዘሎ ደሞዝ እዩ። Nettoloon ናብ ሕሳብ ባንኪኹም ዝኣቱ እዩ። ኣብ መንጎኦም ክልተ ነገራት ይቕነሱ፡ RSZ (ማሕበራዊ ውሕስነት፡ 13.07% ካብ ጠቕላሊ ደሞዝ) ከምኡውን bedrijfsvoorheffing (ቅድመ ክፍሊት ግብሪ)። ኣስራሒኹም ወረቐት ደሞዝ (loonbrief) ክህበኩም ኣለዎ። ኣብኡ ብዙሕ ግዜ ቁጽሪ paritair comité ኣሎ፡ ስምምዓት ዘርፍኹም፡ ብዛዕባ ዝተሓተ ደሞዝ እውን። ናይ መግቢ ቼክ (maaltijdcheques) ትረኽቡ ዶ? ንእሽቶ ክፋሉ ባዕልኹም ትኸፍሉ። ኣብ ነፍሲ ወከፍ loonbrief ሰዓታትን ደሞዝን ተቖጻጸሩ፡ ዝሰራሕኩምዎ ሰዓታት ጽሓፉ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።", // nieuw, nalezen (AI-correctie 2 nov 2026)
+    'be.c.payslip': "ወረቐት ደሞዝኩም (loonbrief) ተቖጻጸሩ", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.b': "Brutoloon ቅድሚ ዝኾነ ቅናስ ዘሎ ደሞዝ እዩ። Nettoloon ናብ ሕሳብ ባንኪኹም ዝኣቱ እዩ። ኣብ መንጎኦም ክልተ ነገራት ይቕነሱ፡ RSZ (ማሕበራዊ ውሕስነት፡ 13.07% ካብ ጠቕላሊ ደሞዝ) ከምኡውን bedrijfsvoorheffing (ቅድመ ክፍሊት ግብሪ)። ኣስራሒኹም ወረቐት ደሞዝ (loonbrief) ክህበኩም ኣለዎ። ኣብኡ ብዙሕ ግዜ ቁጽሪ paritair comité ኣሎ፡ ስምምዓት ዘርፍኹም፡ ብዛዕባ ዝተሓተ ደሞዝ እውን። ናይ መግቢ ቼክ (maaltijdcheques) ትረኽቡ ዶ? ንእሽቶ ክፋሉ ባዕልኹም ትኸፍሉ። ኣብ ነፍሲ ወከፍ loonbrief ሰዓታትን ደሞዝን ተቖጻጸሩ፡ ዝሰራሕኩምዎ ሰዓታት ጽሓፉ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.payslip.p': 'ዝያዳ ሰዓታት ሰሪሐ። ክትቆጻጸርዎ ትኽእሉ ዶ?', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.payslip.s': "ወረቐት ደሞዝኩም (loonbrief) ካብ ዝሰራሕኩምዎ ዝወሓደ ሰዓታት የርኢ። እንታይ ትገብሩ?", // nieuw, nalezen
-    'be.c.payslip.o1': "መዘኻኸሪኹም ኣርእዩ፡ ኣስራሒ ክቆጻጸሮ ሕተቱ።", // nieuw, nalezen
+    'be.c.payslip.s': "ወረቐት ደሞዝኩም (loonbrief) ካብ ዝሰራሕኩምዎ ዝወሓደ ሰዓታት የርኢ። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o1': "መዘኻኸሪኹም ኣርእዩ፡ ኣስራሒ ክቆጻጸሮ ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.payslip.o2': 'ጸገም ስለ ዘይትደልዩ ስቕ በሉ።', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.payslip.o3': "ሓደ ወርሒ ተጸበዩ፡ ኣብ ዝመጽእ loonbrief ልክዕ ክኸውን እዩ።", // nieuw, nalezen
-    'be.c.payslip.w': "ኣብ ወረቐት ደሞዝ ጌጋ ይፍጠር እዩ። ምሕታት ንቡርን መሰልኩምን እዩ። ናይ ዕለታትን ሰዓታትን መዘኻኸሪ ብዙሕ ይሕግዝ። ገና ልክዕ ኣይኮነን? ማሕበር ሰራሕተኛታት ክሕግዝ ይኽእል።", // nieuw, nalezen
-    'be.c.extra': "ገንዘብ ዕረፍቲን ናይ መወዳእታ ዓመት ተወሳኺ ክፍሊትን", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.extra.b': "ገንዘብ ዕረፍቲ (vakantiegeld) ትረኽቡ። ኣብ ዝሓለፈ ዓመት ዝሰራሕኩምዎ ይምርኮስ። bediende (ብዙሕ ግዜ ስራሕ ቤት ጽሕፈት ወይ ድኳን) ዲኹም? ኣስራሒኹም ይኸፍሎ፡ ኣብ ግዜ ዕረፍቲ ንቡር ደሞዝ፡ ኣብ ዓመት ሓንሳእ ድማ ተወሳኺ ገንዘብ (dubbel vakantiegeld)። arbeider (ብዙሕ ግዜ ስራሕ ኢድ) ዲኹም? ፈንድ ዕረፍቲ (vakantiekas ወይ RJV) ይኸፍሎ፡ ካብ ግንቦት። ብዙሓት ዘርፍታት ናይ መወዳእታ ዓመት ተወሳኺ ክፍሊት (eindejaarspremie) እውን ይህቡ። ደሞዝኩም ካብ ዝተሓተ መጠን paritair comité (barema) ፈጺሙ ክትሕት የብሉን። ተወሳኺ ሰዓታት እንተ ወሓደ 50% ተወሳኺ ይህብ፡ ብዙሕ ግዜ ድማ ደሓር ዕረፍቲ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.extra.p': "ገንዘብ ዕረፍተይ መዓስ እረክብ?", // nieuw, nalezen
-    'be.c.extra.s': "ኣብ ፋብሪካ ከም arbeider ትሰርሑ። መሳርሕቲ ይብል፡ «ኣብ ግንቦት ተወሳኺ ገንዘብ ትረኽቡ፡ ካብ ሓለቓ ግን ኣይኮነን»። እዚ እንታይ እዩ?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.extra.o1': "ገንዘብ ዕረፍቲ፡ ካብ ፈንድ ዕረፍቲ (vakantiekas)።", // nieuw, nalezen
-    'be.c.extra.o2': "ካብ ማሕበር ሰራሕተኛታት ንኣባላቱ ዝወሃብ ህያብ።", // nieuw, nalezen
-    'be.c.extra.o3': "ካብ ሓለቓ 13ይ ወርሒ፡ ንኹሉ ሰብ።", // nieuw, nalezen
-    'be.c.extra.w': "ንarbeider ፈንድ ዕረፍቲ እዩ ገንዘብ ዕረፍቲ ዝኸፍል፡ ሓለቓ ኣይኮነን። መሰልኩም እዩ፡ ህያብ ኣይኮነን፡ ብስራሕኩም ትእክብዎ። ናይ መወዳእታ ዓመት ተወሳኺ ክፍሊት ኣብ ዘርፍኹም ይምርኮስ።", // nieuw, nalezen (AI-correctie 2 nov 2026)
+    'be.c.payslip.o3': "ሓደ ወርሒ ተጸበዩ፡ ኣብ ዝመጽእ loonbrief ልክዕ ክኸውን እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.w': "ኣብ ወረቐት ደሞዝ ጌጋ ይፍጠር እዩ። ምሕታት ንቡርን መሰልኩምን እዩ። ናይ ዕለታትን ሰዓታትን መዘኻኸሪ ብዙሕ ይሕግዝ። ገና ልክዕ ኣይኮነን? ማሕበር ሰራሕተኛታት ክሕግዝ ይኽእል።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra': "ገንዘብ ዕረፍቲን ናይ መወዳእታ ዓመት ተወሳኺ ክፍሊትን", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.b': "ገንዘብ ዕረፍቲ (vakantiegeld) ትረኽቡ። ኣብ ዝሓለፈ ዓመት ዝሰራሕኩምዎ ይምርኮስ። bediende (ብዙሕ ግዜ ስራሕ ቤት ጽሕፈት ወይ ድኳን) ዲኹም? ኣስራሒኹም ይኸፍሎ፡ ኣብ ግዜ ዕረፍቲ ንቡር ደሞዝ፡ ኣብ ዓመት ሓንሳእ ድማ ተወሳኺ ገንዘብ (dubbel vakantiegeld)። arbeider (ብዙሕ ግዜ ስራሕ ኢድ) ዲኹም? ፈንድ ዕረፍቲ (vakantiekas ወይ RJV) ይኸፍሎ፡ ካብ ግንቦት። ብዙሓት ዘርፍታት ናይ መወዳእታ ዓመት ተወሳኺ ክፍሊት (eindejaarspremie) እውን ይህቡ። ደሞዝኩም ካብ ዝተሓተ መጠን paritair comité (barema) ፈጺሙ ክትሕት የብሉን። ተወሳኺ ሰዓታት እንተ ወሓደ 50% ተወሳኺ ይህብ፡ ብዙሕ ግዜ ድማ ደሓር ዕረፍቲ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.p': "ገንዘብ ዕረፍተይ መዓስ እረክብ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.s': "ኣብ ፋብሪካ ከም arbeider ትሰርሑ። መሳርሕቲ ይብል፡ «ኣብ ግንቦት ተወሳኺ ገንዘብ ትረኽቡ፡ ካብ ሓለቓ ግን ኣይኮነን»። እዚ እንታይ እዩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o1': "ገንዘብ ዕረፍቲ፡ ካብ ፈንድ ዕረፍቲ (vakantiekas)።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o2': "ካብ ማሕበር ሰራሕተኛታት ንኣባላቱ ዝወሃብ ህያብ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o3': "ካብ ሓለቓ 13ይ ወርሒ፡ ንኹሉ ሰብ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.w': "ንarbeider ፈንድ ዕረፍቲ እዩ ገንዘብ ዕረፍቲ ዝኸፍል፡ ሓለቓ ኣይኮነን። መሰልኩም እዩ፡ ህያብ ኣይኮነን፡ ብስራሕኩም ትእክብዎ። ናይ መወዳእታ ዓመት ተወሳኺ ክፍሊት ኣብ ዘርፍኹም ይምርኮስ።", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fa: Gloss = {
-    'be.w.loonstrook': "فیش حقوقی (loonbrief)", // nieuw, nalezen
-    'be.s.payslip.2': "فیش حقوقی‌ام درست نیست.", // nieuw, nalezen
-    'be.c.payslip.q': "فیش حقوقی‌ات را گرفتی؟", // nieuw, nalezen
-    'be.w.toeslag': "پاداش، پول اضافه (مثلاً برای کار شبانه)", // nieuw, nalezen
-    'be.w.minimumloon': "جدول حداقل دستمزد (رشتهٔ کاری تو)", // nieuw, nalezen
-    'be.s.extra.1': "برای کار شبانه پاداش می‌گیرم؟", // nieuw, nalezen
-    'be.c.payslip': "فیش حقوقی‌ات (loonbrief) را چک کن", // nieuw, nalezen
-    'be.c.payslip.b': "Brutoloon حقوق تو قبل از هر کسری است. Nettoloon همان است که به حساب بانکی‌ات می‌آید. در این میان دو چیز کم می‌شود: RSZ (تأمین اجتماعی، 13.07% از حقوق ناخالص) و bedrijfsvoorheffing (پیش‌پرداخت مالیات). کارفرما باید به تو فیش حقوقی (loonbrief) بدهد. روی آن اغلب شمارهٔ paritair comité هست: توافق‌های رشتهٔ کاری تو، از جمله دربارهٔ حداقل حقوق. بُن غذا (maaltijdcheques) می‌گیری؟ بخش کوچکی از آن را خودت می‌پردازی. ساعت‌ها و حقوق را در هر loonbrief چک کن، و ساعت‌های کارت را یادداشت کن. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen
-    'be.c.payslip.p': "ساعت‌های بیشتری کار کرده‌ام. می‌شود آن را بررسی کنید؟", // nieuw, nalezen
-    'be.c.payslip.s': "فیش حقوقی‌ات (loonbrief) ساعت‌های کمتری از کارت نشان می‌دهد. چه کار می‌کنی؟", // nieuw, nalezen
-    'be.c.payslip.o1': "یادداشت‌هایت را نشان بده و از کارفرما بخواه بررسی کند.", // nieuw, nalezen
-    'be.c.payslip.o2': "چیزی نگو، چون نمی‌خواهی دردسر شود.", // nieuw, nalezen
-    'be.c.payslip.o3': "یک ماه صبر کن: در loonbrief بعدی درست می‌شود.", // nieuw, nalezen
-    'be.c.payslip.w': "اشتباه در فیش حقوقی پیش می‌آید. پرسیدن دربارهٔ آن عادی و حق توست. یادداشت تاریخ‌ها و ساعت‌ها خیلی کمک می‌کند. هنوز درست نیست؟ اتحادیهٔ کارگری می‌تواند کمک کند.", // nieuw, nalezen
-    'be.c.extra': "پول تعطیلات و پاداش آخر سال", // nieuw, nalezen
-    'be.c.extra.b': "تو پول تعطیلات (vakantiegeld) می‌گیری. مقدارش به کار سال قبل بستگی دارد. آیا bediende هستی (اغلب کار اداری یا در فروشگاه)؟ کارفرما آن را می‌پردازد: حقوق معمول در تعطیلات، و سالی یک بار پول اضافه (dubbel vakantiegeld). آیا arbeider هستی (اغلب کار با دست)؟ صندوق تعطیلات (vakantiekas یا RJV) آن را می‌پردازد، از ماه مه. خیلی از رشته‌ها پاداش آخر سال (eindejaarspremie) هم می‌دهند. حقوق تو هرگز نباید کمتر از حداقل paritair comité (barema) باشد. اضافه‌کاری دست‌کم 50% بیشتر می‌دهد، و اغلب بعداً مرخصی. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.extra.p': "پول تعطیلاتم را کی می‌گیرم؟", // nieuw, nalezen
-    'be.c.extra.s': "تو در یک کارخانه arbeider هستی. همکاری می‌گوید: «در ماه مه پول اضافه می‌گیری، ولی نه از رئیس». این چیست؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.extra.o1': "پول تعطیلات، از صندوق تعطیلات (vakantiekas).", // nieuw, nalezen
-    'be.c.extra.o2': "هدیه‌ای از اتحادیه، برای اعضایش.", // nieuw, nalezen
-    'be.c.extra.o3': "حقوق ماه سیزدهم از رئیس، برای همه.", // nieuw, nalezen
-    'be.c.extra.w': "برای arbeider، صندوق تعطیلات پول تعطیلات را می‌پردازد، نه رئیس. این حق توست، نه هدیه: با کارت جمعش می‌کنی. پاداش آخر سال به رشتهٔ کاری‌ات بستگی دارد.", // nieuw, nalezen
+    'be.w.loonstrook': "فیش حقوقی (loonbrief)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.payslip.2': "فیش حقوقی‌ام درست نیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.q': "فیش حقوقی‌ات را گرفتی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.toeslag': "پاداش، پول اضافه (مثلاً برای کار شبانه)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.minimumloon': "جدول حداقل دستمزد (رشتهٔ کاری تو)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.extra.1': "برای کار شبانه پاداش می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip': "فیش حقوقی‌ات (loonbrief) را چک کن", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.b': "Brutoloon حقوق تو قبل از هر کسری است. Nettoloon همان است که به حساب بانکی‌ات می‌آید. در این میان دو چیز کم می‌شود: RSZ (تأمین اجتماعی، 13.07% از حقوق ناخالص) و bedrijfsvoorheffing (پیش‌پرداخت مالیات). کارفرما باید به تو فیش حقوقی (loonbrief) بدهد. روی آن اغلب شمارهٔ paritair comité هست: توافق‌های رشتهٔ کاری تو، از جمله دربارهٔ حداقل حقوق. بُن غذا (maaltijdcheques) می‌گیری؟ بخش کوچکی از آن را خودت می‌پردازی. ساعت‌ها و حقوق را در هر loonbrief چک کن، و ساعت‌های کارت را یادداشت کن. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.p': "ساعت‌های بیشتری کار کرده‌ام. می‌شود آن را بررسی کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.s': "فیش حقوقی‌ات (loonbrief) ساعت‌های کمتری از کارت نشان می‌دهد. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o1': "یادداشت‌هایت را نشان بده و از کارفرما بخواه بررسی کند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o2': "چیزی نگو، چون نمی‌خواهی دردسر شود.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o3': "یک ماه صبر کن: در loonbrief بعدی درست می‌شود.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.w': "اشتباه در فیش حقوقی پیش می‌آید. پرسیدن دربارهٔ آن عادی و حق توست. یادداشت تاریخ‌ها و ساعت‌ها خیلی کمک می‌کند. هنوز درست نیست؟ اتحادیهٔ کارگری می‌تواند کمک کند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra': "پول تعطیلات و پاداش آخر سال", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.b': "تو پول تعطیلات (vakantiegeld) می‌گیری. مقدارش به کار سال قبل بستگی دارد. آیا bediende هستی (اغلب کار اداری یا در فروشگاه)؟ کارفرما آن را می‌پردازد: حقوق معمول در تعطیلات، و سالی یک بار پول اضافه (dubbel vakantiegeld). آیا arbeider هستی (اغلب کار با دست)؟ صندوق تعطیلات (vakantiekas یا RJV) آن را می‌پردازد، از ماه مه. خیلی از رشته‌ها پاداش آخر سال (eindejaarspremie) هم می‌دهند. حقوق تو هرگز نباید کمتر از حداقل paritair comité (barema) باشد. اضافه‌کاری دست‌کم 50% بیشتر می‌دهد، و اغلب بعداً مرخصی. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.p': "پول تعطیلاتم را کی می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.s': "تو در یک کارخانه arbeider هستی. همکاری می‌گوید: «در ماه مه پول اضافه می‌گیری، ولی نه از رئیس». این چیست؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o1': "پول تعطیلات، از صندوق تعطیلات (vakantiekas).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o2': "هدیه‌ای از اتحادیه، برای اعضایش.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o3': "حقوق ماه سیزدهم از رئیس، برای همه.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.w': "برای arbeider، صندوق تعطیلات پول تعطیلات را می‌پردازد، نه رئیس. این حق توست، نه هدیه: با کارت جمعش می‌کنی. پاداش آخر سال به رشتهٔ کاری‌ات بستگی دارد.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
     'be.w.loonstrook': "ورق معاش (loonbrief)", // nieuw, nalezen // nagelezen AI ronde 3
     'be.s.payslip.2': "ورق معاشم درست نیست.", // nieuw, nalezen // nagelezen AI ronde 3
     'be.c.payslip.q': "ورق معاش تان را گرفتید؟", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.w.toeslag': "پاداش، پول اضافی (مثلاً برای کار شب)", // nieuw, nalezen
-    'be.w.minimumloon': "جدول حداقل معاش (در رشتهٔ کاری شما)", // nieuw, nalezen
-    'be.s.extra.1': "برای کار شب پاداش می‌گیرم؟", // nieuw, nalezen
+    'be.w.toeslag': "پاداش، پول اضافی (مثلاً برای کار شب)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.minimumloon': "جدول حداقل معاش (در رشتهٔ کاری شما)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.extra.1': "برای کار شب پاداش می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.payslip': "ورق معاش (loonbrief) خود را چک کنید", // nieuw, nalezen // nagelezen AI ronde 3
     'be.c.payslip.b': "Brutoloon معاش شما پیش از هر کسر است. Nettoloon همان است که به حساب بانکی تان می‌آید. در این میان دو چیز کم می‌شود: RSZ (تأمین اجتماعی، 13.07% از معاش ناخالص) و bedrijfsvoorheffing (پیش‌پرداخت مالیه). کارفرما باید به شما ورق معاش (loonbrief) بدهد. روی آن اکثراً نمبر paritair comité است: توافق‌های رشتهٔ کاری شما، همچنان دربارهٔ حداقل معاش. کوپون غذا (maaltijdcheques) می‌گیرید؟ بخش کوچک آن را خود تان می‌پردازید. ساعت‌ها و معاش را در هر loonbrief چک کنید، و ساعت‌های کار تان را یادداشت کنید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.payslip.p': "من ساعت‌های بیشتر کار کرده‌ام. می‌شود آن را بررسی کنید؟", // nieuw, nalezen
+    'be.c.payslip.p': "من ساعت‌های بیشتر کار کرده‌ام. می‌شود آن را بررسی کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.payslip.s': "ورق معاش (loonbrief) شما ساعت‌های کمتر از کار تان نشان می‌دهد. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.payslip.o1': "یادداشت‌های خود را نشان دهید و از کارفرما بخواهید بررسی کند.", // nieuw, nalezen
-    'be.c.payslip.o2': "چیزی نگویید، چون نمی‌خواهید مشکل شود.", // nieuw, nalezen
-    'be.c.payslip.o3': "یک ماه صبر کنید: در loonbrief بعدی درست می‌شود.", // nieuw, nalezen
+    'be.c.payslip.o1': "یادداشت‌های خود را نشان دهید و از کارفرما بخواهید بررسی کند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o2': "چیزی نگویید، چون نمی‌خواهید مشکل شود.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o3': "یک ماه صبر کنید: در loonbrief بعدی درست می‌شود.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.payslip.w': "اشتباه در ورق معاش پیش می‌آید. پرسیدن دربارهٔ آن عادی و حق شماست. یادداشت تاریخ‌ها و ساعت‌ها بسیار کمک می‌کند. هنوز درست نیست؟ اتحادیهٔ کارگری کمک کرده می‌تواند.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.extra': "پول رخصتی و پاداش آخر سال", // nieuw, nalezen
-    'be.c.extra.b': "شما پول رخصتی (vakantiegeld) می‌گیرید. مقدار آن به کار سال گذشته بستگی دارد. آیا bediende هستید (اکثراً کار دفتری یا در دکان)؟ کارفرما آن را می‌پردازد: معاش معمول در رخصتی، و سالی یک بار پول اضافی (dubbel vakantiegeld). آیا arbeider هستید (اکثراً کار با دست)؟ صندوق رخصتی (vakantiekas یا RJV) آن را می‌پردازد، از ماه می. بسیاری از رشته‌ها پاداش آخر سال (eindejaarspremie) هم می‌دهند. معاش شما هرگز نباید کمتر از حداقل paritair comité (barema) باشد. اضافه‌کاری دست‌کم 50% بیشتر می‌دهد، و اکثراً بعداً رخصتی. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.extra.p': "پول رخصتی خود را چه وقت می‌گیرم؟", // nieuw, nalezen
-    'be.c.extra.s': "شما در یک فابریکه arbeider هستید. یک همکار می‌گوید: «در ماه می پول اضافی می‌گیرید، ولی نه از آمر». این چیست؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.extra.o1': "پول رخصتی، از صندوق رخصتی (vakantiekas).", // nieuw, nalezen
-    'be.c.extra.o2': "تحفه‌ای از اتحادیه، برای اعضای آن.", // nieuw, nalezen
-    'be.c.extra.o3': "معاش ماه ۱۳ام از آمر، برای همه.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.extra.w': "برای arbeider، صندوق رخصتی پول رخصتی را می‌پردازد، نه آمر. این حق شماست، نه تحفه: با کار تان جمع می‌شود. پاداش آخر سال به رشتهٔ کاری شما بستگی دارد.", // nieuw, nalezen
+    'be.c.extra': "پول رخصتی و پاداش آخر سال", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.b': "شما پول رخصتی (vakantiegeld) می‌گیرید. مقدار آن به کار سال گذشته بستگی دارد. آیا bediende هستید (اکثراً کار دفتری یا در دکان)؟ کارفرما آن را می‌پردازد: معاش معمول در رخصتی، و سالی یک بار پول اضافی (dubbel vakantiegeld). آیا arbeider هستید (اکثراً کار با دست)؟ صندوق رخصتی (vakantiekas یا RJV) آن را می‌پردازد، از ماه می. بسیاری از بخش‌های کاری پاداش آخر سال (eindejaarspremie) هم می‌دهند. معاش شما هرگز نباید کمتر از حداقل paritair comité (barema) باشد. اضافه‌کاری دست‌کم 50% بیشتر می‌دهد، و اکثراً بعداً رخصتی. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.extra.p': "پول رخصتی خود را چه وقت می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.s': "شما در یک فابریکه arbeider هستید. یک همکار می‌گوید: «در ماه می پول اضافی می‌گیرید، ولی نه از آمر». این چیست؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o1': "پول رخصتی، از صندوق رخصتی (vakantiekas).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o2': "تحفه‌ای از اتحادیه، برای اعضای آن.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o3': "معاش ماه ۱۳ام از آمر، برای همه.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.w': "برای arbeider، صندوق رخصتی پول رخصتی را می‌پردازد، نه آمر. این حق شماست، نه تحفه: با کار تان جمع می‌شود. پاداش آخر سال به بخش کاری شما بستگی دارد.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const uk: Gloss = {
@@ -333,26 +333,26 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    'be.w.loonstrook': "warqadda mushaharka (loonbrief)", // nieuw, nalezen
-    'be.s.payslip.2': "Warqadda mushaharkaygu sax ma aha.", // nieuw, nalezen
-    'be.c.payslip.q': "Ma heshay warqaddaada mushaharka?", // nieuw, nalezen
-    'be.w.toeslag': "gunnada, lacagta dheeraadka ah (tusaale ahaan shaqada habeenkii)", // nieuw, nalezen
-    'be.w.minimumloon': "jadwalka mushaharka ugu yar (ee qaybta shaqadaada)", // nieuw, nalezen
-    'be.s.extra.1': "Ma helayaa gunno shaqada habeenkii?", // nieuw, nalezen
-    'be.c.payslip': "Hubi loonbrief-kaaga", // nieuw, nalezen
-    'be.c.payslip.b': "Brutoloon waa mushaharkaaga ka hor inta aan waxba laga jarin. Nettoloon waa waxa ku soo gala akoonkaaga bangiga. Inta u dhexaysa laba shay ayaa laga jaraa: RSZ (sugidda bulshada, 13.07% mushaharkaaga guud) iyo bedrijfsvoorheffing (canshuurtaada oo horay looga bixiyo). Loo-shaqeeyahaagu waa inuu ku siiyaa warqadda mushaharka (loonbrief). Inta badan waxaad ku aragtaa lambarka paritair comité ee aad ka tirsan tahay: heshiisyada qaybta shaqadaada, oo ay ku jiraan mushaharka ugu yar. Ma heshaa foojarrada cuntada (maaltijdcheques)? Qayb yar adigaa iska bixiya. Loonbrief kasta ku hubi saacadaha iyo mushaharka, oo qor saacadaha aad shaqeyso. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-    'be.c.payslip.p': "Saacado badan ayaan shaqeeyay. Ma hubin kartaa?", // nieuw, nalezen
-    'be.c.payslip.s': "Loonbrief-kaagu wuxuu muujinayaa saacado ka yar intii aad shaqeysay. Maxaad samaynaysaa?", // nieuw, nalezen
-    'be.c.payslip.o1': "Tus qoraalladaada oo weydii loo-shaqeeyahaaga inuu hubiyo.", // nieuw, nalezen
-    'be.c.payslip.o2': "Waxba ha odhan, maxaa yeelay ma rabtid dhibaato.", // nieuw, nalezen
-    'be.c.payslip.o3': "Sug hal bil: loonbrief-ka xiga ayuu sax ku noqon doonaa.", // nieuw, nalezen
-    'be.c.payslip.w': "Khaladaad ayaa ku dhaca loonbrief. Wax laga weydiiyo waa caadi, waana xaqaaga. Qoraalladaada taariikhaha iyo saacadaha aad bay u caawiyaan. Weli sax ma aha? Ururka shaqaalaha ayaa ku caawin kara.", // nieuw, nalezen
-    'be.c.extra': "Lacagta fasaxa iyo gunnada dhammaadka sannadka", // nieuw, nalezen
-    'be.c.extra.b': "Waxaad heshaa lacagta fasaxa (vakantiegeld). Waxay ku xiran tahay shaqadii aad qabatay sannadkii hore. Ma waxaad tahay bediende (inta badan shaqo xafiis ama dukaan)? Markaas loo-shaqeeyahaaga ayaa bixiya: mushaharkaaga caadiga ah inta aad fasaxa ku jirto, iyo sannadkiiba mar lacag dheeraad ah (dubbel vakantiegeld). Ma waxaad tahay arbeider (inta badan shaqo gacmaha ah)? Markaas sanduuqa fasaxa (vakantiekas ama RJV) ayaa bixiya, laga bilaabo May. Qaybo shaqo oo badan ayaa sidoo kale bixiya gunno dhammaadka sannadka ah (eindejaarspremie). Mushaharkaagu waligiis kama yaraan karo kan ugu yar ee paritair comité ee aad ka tirsan tahay (barema). Saacadaha dheeraadka ahi waxay keenaan ugu yaraan 50% dheeraad ah, inta badanna waqti fasax ah goor dambe. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-    'be.c.extra.p': "Goorma ayaan helayaa lacagta fasaxayga?", // nieuw, nalezen
-    'be.c.extra.s': "Waxaad tahay arbeider warshad ka shaqeeya. Saaxiib shaqo ayaa yidhi: “May waxaad helaysaa lacag dheeraad ah, laakiin maamulaha kama timaaddo.” Waa maxay taasi?", // nieuw, nalezen
-    'be.c.extra.o1': "Lacagta fasaxa, oo ka timaadda sanduuqa fasaxa (vakantiekas).", // nieuw, nalezen
-    'be.c.extra.o2': "Hadiyad ka timid ururka shaqaalaha, oo xubnihiisa loogu talagalay.", // nieuw, nalezen
-    'be.c.extra.o3': "Mushaharka bisha 13aad oo maamuluhu qof walba siiyo.", // nieuw, nalezen
-    'be.c.extra.w': "Haddii aad tahay arbeider, sanduuqa fasaxa ayaa bixiya lacagta fasaxa, ma aha maamulaha. Waa xaqaaga, ma aha hadiyad: shaqadaada ayaad ku dhisataa. Gunnada dhammaadka sannadku waxay ku xiran tahay qaybta shaqadaada.", // nieuw, nalezen
+    'be.w.loonstrook': "warqadda mushaharka (loonbrief)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.payslip.2': "Warqadda mushaharkaygu sax ma aha.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.q': "Ma heshay warqaddaada mushaharka?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.toeslag': "gunnada, lacagta dheeraadka ah (tusaale ahaan shaqada habeenkii)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.minimumloon': "jadwalka mushaharka ugu yar (ee qaybta shaqadaada)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.extra.1': "Ma helayaa gunno shaqada habeenkii?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip': "Hubi loonbrief-kaaga", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.b': "Brutoloon waa mushaharkaaga ka hor inta aan waxba laga jarin. Nettoloon waa waxa ku soo gala akoonkaaga bangiga. Inta u dhexaysa laba shay ayaa laga jaraa: RSZ (sugidda bulshada, 13.07% mushaharkaaga guud) iyo bedrijfsvoorheffing (canshuurtaada oo horay looga bixiyo). Loo-shaqeeyahaagu waa inuu ku siiyaa warqadda mushaharka (loonbrief). Inta badan waxaad ku aragtaa lambarka paritair comité ee aad ka tirsan tahay: heshiisyada qaybta shaqadaada, oo ay ku jiraan mushaharka ugu yar. Ma heshaa foojarrada cuntada (maaltijdcheques)? Qayb yar adigaa iska bixiya. Loonbrief kasta ku hubi saacadaha iyo mushaharka, oo qor saacadaha aad shaqeyso. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.p': "Saacado intaas ka badan ayaan shaqeeyay. Ma hubin kartaa?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.payslip.s': "Loonbrief-kaagu wuxuu muujinayaa saacado ka yar intii aad shaqeysay. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o1': "Tus qoraalladaada oo weydii loo-shaqeeyahaaga inuu hubiyo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o2': "Waxba ha odhan, maxaa yeelay ma rabtid dhibaato.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o3': "Sug hal bil: loonbrief-ka xiga ayuu sax ku noqon doonaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.w': "Khaladaad ayaa ku dhaca loonbrief. Wax laga weydiiyo waa caadi, waana xaqaaga. Qoraalladaada taariikhaha iyo saacadaha aad bay u caawiyaan. Weli sax ma aha? Ururka shaqaalaha ayaa ku caawin kara.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra': "Lacagta fasaxa iyo gunnada dhammaadka sannadka", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.b': "Waxaad heshaa lacagta fasaxa (vakantiegeld). Waxay ku xiran tahay shaqadii aad qabatay sannadkii hore. Ma waxaad tahay bediende (inta badan shaqo xafiis ama dukaan)? Markaas loo-shaqeeyahaaga ayaa bixiya: mushaharkaaga caadiga ah inta aad fasaxa ku jirto, iyo sannadkiiba mar lacag dheeraad ah (dubbel vakantiegeld). Ma waxaad tahay arbeider (inta badan shaqo gacmaha ah)? Markaas sanduuqa fasaxa (vakantiekas ama RJV) ayaa bixiya, laga bilaabo May. Qaybo shaqo oo badan ayaa sidoo kale bixiya gunno dhammaadka sannadka ah (eindejaarspremie). Mushaharkaagu waligiis kama yaraan karo kan ugu yar ee paritair comité ee aad ka tirsan tahay (barema). Saacadaha dheeraadka ahi waxay keenaan ugu yaraan 50% dheeraad ah, inta badanna waqti fasax ah goor dambe. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.p': "Goorma ayaan helayaa lacagta fasaxayga?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.s': "Waxaad tahay arbeider warshad ka shaqeeya. Saaxiib shaqo ayaa yidhi: “May waxaad helaysaa lacag dheeraad ah, laakiin maamulaha kama timaaddo.” Waa maxay taasi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o1': "Lacagta fasaxa, oo ka timaadda sanduuqa fasaxa (vakantiekas).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o2': "Hadiyad ka timid ururka shaqaalaha, oo xubnihiisa loogu talagalay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o3': "Mushaharka bisha 13aad oo maamuluhu qof walba siiyo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.w': "Haddii aad tahay arbeider, sanduuqa fasaxa ayaa bixiya lacagta fasaxa, ma aha maamulaha. Waa xaqaaga, ma aha hadiyad: shaqadaada ayaad ku dhisataa. Gunnada dhammaadka sannadku waxay ku xiran tahay qaybta shaqadaada.", // nieuw, nalezen // nagelezen AI 15 dec
 };
