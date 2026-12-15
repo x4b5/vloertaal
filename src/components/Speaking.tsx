@@ -656,7 +656,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
 
   return (
     <div className={`exercise say-ex say-is-${phase} ${asks ? 'say-turn' : ''} ${work ? 'say-work' : ''}`} ref={box}>
-      <h2 className="prompt" tabIndex={-1}><Bi text={ui(asks ? 'speakTurnPrompt' : 'speakPrompt', lang)} /></h2>
+      <h2 className="prompt" tabIndex={-1}><Bi text={ui(asks ? 'speakSayInDutch' : 'speakPrompt', lang)} /></h2>
       {turn && them ? (
         <div className="chat say-turn-chat">
           <div className="chat-row chat-them">

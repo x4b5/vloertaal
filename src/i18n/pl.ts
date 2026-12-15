@@ -30,6 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'Nowe słowo',
     tapToHear: 'Dotknij, aby usłyszeć',
     sayItAloud: 'Powiedz to na głos.', // nieuw, nalezen // nagelezen AI 28 nov
+    speakSayInDutch: 'Powiedz to po niderlandzku.', // nieuw, nalezen
     sayItQuietly: 'Powiedz to cicho albo w myślach.', // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'Co to znaczy?',
     snapQuestion: 'Rozumiesz?', // nieuw, nalezen // nagelezen AI 28 nov

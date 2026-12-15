@@ -30,6 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'ሓድሽ ቃል',
     tapToHear: { m: 'ክትሰምዕ ጠውቕ', f: 'ክትሰምዒ ጠውቒ', x: 'ክትሰምዑ ጠውቑ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     sayItAloud: { m: 'ብዓው ኢልካ በሎ።', f: 'ብዓው ኢልኪ በልዮ።', x: 'ብዓው ኢልኩም በልዎ።' }, // nieuw, nalezen // nagelezen AI 28 nov
+    speakSayInDutch: { m: 'ብሆላንድኛ በሎ።', f: 'ብሆላንድኛ በልዮ።', x: 'ብሆላንድኛ በልዎ።' }, // nieuw, nalezen
     sayItQuietly: { m: 'ቀስ ኢልካ በሎ፡ ወይ ኣብ ሓሳብካ።', f: 'ቀስ ኢልኪ በልዮ፡ ወይ ኣብ ሓሳብኪ።', x: 'ቀስ ኢልኩም በልዎ፡ ወይ ኣብ ሓሳብኩም።' }, // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'እዚ እንታይ ማለት እዩ?',
     snapQuestion: { m: 'ተረዲኡካ ድዩ?', f: 'ተረዲኡኪ ድዩ?', x: 'ተረዲኡኩም ድዩ?' }, // nieuw, nalezen // nagelezen AI 28 nov

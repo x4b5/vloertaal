@@ -168,7 +168,7 @@ describe('on screen (Speaking.tsx)', () => {
 
   it('asks "Wat zeg je?" with the moment of the card, and keeps the sentence hidden until it is said', () => {
     const { ex, html } = render('l.gear', 'idle');
-    expect(html).toContain('Co mówisz?');
+    expect(html).toContain('Powiedz to po niderlandzku.');
     expect(html).toContain('say-work');
     expect(html).toContain(pl.ui.workTryWhen as string);
     const moment = gloss(ex.work!.when!.id, ex.work!.when!.en, pl).help!;

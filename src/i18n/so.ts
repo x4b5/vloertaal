@@ -31,6 +31,7 @@ const lang: HelpLanguageSource = {
     newWord: "Eray cusub", // nieuw, nalezen // nagelezen AI 28 nov
     tapToHear: "Riix si aad u maqasho", // nieuw, nalezen // nagelezen AI 28 nov
     sayItAloud: "Kor u dheh.", // nieuw, nalezen // nagelezen AI 28 nov
+    speakSayInDutch: 'Ku dheh Af-Holandiis.', // nieuw, nalezen
     sayItQuietly: "Si tartiib ah u dheh, ama maskaxdaada ku dheh.", // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: "Maxay tani ka dhigan tahay?", // nieuw, nalezen // nagelezen AI 28 nov
     snapQuestion: "Ma fahantay?", // nieuw, nalezen // nagelezen AI 28 nov
