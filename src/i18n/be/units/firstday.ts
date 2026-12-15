@@ -77,15 +77,15 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    "be.w.kantine": "stołówka (refter)", // nieuw, nalezen
+    "be.w.kantine": "stołówka (refter)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je": "„Je” czy „u”?", // = c.je
-    "be.c.je.b": "We Flandrii wiele osób mówi w pracy „u”, zwłaszcza na początku: do szefa, do klienta albo do starszej osoby. Koledzy często mówią do siebie „je”, a w mowie usłyszysz też „ge”. Jeśli masz wątpliwości, zacznij od „u” i słuchaj, jak robią inni.", // nieuw, nalezen
+    "be.c.je.b": "We Flandrii wiele osób mówi w pracy „u”, zwłaszcza na początku: do szefa, do klienta albo do starszej osoby. Koledzy często mówią do siebie „je”, a w mowie usłyszysz też „ge”. Jeśli masz wątpliwości, zacznij od „u” i słuchaj, jak robią inni.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.p": "Czy mogę mówić do ciebie „je”?", // = c.je.p
     "be.c.je.s": "Twoja nowa kierowniczka mówi: „Zeg maar je, hoor!” Co ma na myśli?", // = c.je.s
     "be.c.je.o1": { m: "Chce, żebyś mówił do niej „je”.", f: "Chce, żebyś mówiła do niej „je”.", x: "Chce, żeby mówiono do niej „je”." }, // = c.je.o1
     "be.c.je.o2": { m: "Prosi, żebyś coś powiedział.", f: "Prosi, żebyś coś powiedziała.", x: "Prosi cię o kilka słów." }, // = c.je.o2
     "be.c.je.o3": { m: "Chce, żebyś mówił grzeczniej.", f: "Chce, żebyś mówiła grzeczniej.", x: "Chce, żeby mówiono do niej grzeczniej." }, // = c.je.o3
-    "be.c.je.w": "„Zeg maar je” to coś przyjaznego: ona chce mniejszego dystansu. We Flandrii wiele osób zaczyna od „u”, więc poczekaj, aż ktoś ci to powie.", // nieuw, nalezen
+    "be.c.je.w": "„Zeg maar je” to coś przyjaznego: ona chce mniejszego dystansu. We Flandrii wiele osób zaczyna od „u”, więc poczekaj, aż ktoś ci to powie.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

@@ -77,9 +77,9 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    "be.w.taalhuis": "praattafel (grupa, w której ćwiczysz mówienie po niderlandzku)", // nieuw, nalezen
+    "be.w.taalhuis": "praattafel (grupa, w której ćwiczysz mówienie po niderlandzku)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning": "Ucz się dalej, trochę każdego dnia", // = c.keeplearning
-    "be.c.keeplearning.b": "Kilka minut codziennie pomaga bardziej niż jedna długa godzina w tygodniu. Zapisuj nowe słowa z pracy w aplikacji do notatek w telefonie. Słuchaj łatwego niderlandzkiego, na przykład Karrewiet (wiadomości dla dzieci, VRT) albo podcastu w wolnym niderlandzkim. Agentschap Integratie en Inburgering pomaga znaleźć kurs niderlandzkiego, a w wielu bibliotekach jest praattafel: grupa do ćwiczenia mówienia. Koledzy często przechodzą na angielski, żeby ci pomóc. Poproś ich uprzejmie, żeby mówili z tobą po niderlandzku: większość ludzi chętnie pomaga.", // nieuw, nalezen
+    "be.c.keeplearning.b": "Kilka minut codziennie pomaga bardziej niż jedna długa godzina w tygodniu. Zapisuj nowe słowa z pracy w aplikacji do notatek w telefonie. Słuchaj łatwego niderlandzkiego, na przykład Karrewiet (wiadomości dla dzieci, VRT) albo podcastu w wolnym niderlandzkim. Agentschap Integratie en Inburgering pomaga znaleźć kurs niderlandzkiego, a w wielu bibliotekach jest praattafel: grupa do ćwiczenia mówienia. Koledzy często przechodzą na angielski, żeby ci pomóc. Poproś ich uprzejmie, żeby mówili z tobą po niderlandzku: większość ludzi chętnie pomaga.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning.p": "Mów do mnie po prostu po niderlandzku, to szybciej się nauczę.", // = c.keeplearning.p
     "be.c.keeplearning.s": "Koledzy zawsze przechodzą na angielski, kiedy z tobą rozmawiają. Chcesz nauczyć się niderlandzkiego. Co robisz?", // = c.keeplearning.s
     "be.c.keeplearning.o1": "Dziękujesz im i prosisz, żeby mówili z tobą po niderlandzku.", // = c.keeplearning.o1

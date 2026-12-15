@@ -72,13 +72,13 @@ export const tr: Gloss = {
 
 export const pl: Gloss = {
     "be.c.plain": "Mówić prosto z mostu", // = c.plain
-    "be.c.plain.b": "Flamandzcy koledzy często ostrożnie mówią, co myślą. Czasem zaczynają od powiedzenia: „Ik neem geen blad voor de mond.” To znaczy: powiem szczerze, co myślę. Potem przychodzi bezpośrednia opinia, ale bez złych zamiarów. Ty też możesz szczerze i spokojnie mówić, co myślisz.", // nieuw, nalezen
+    "be.c.plain.b": "Flamandzcy koledzy często ostrożnie mówią, co myślą. Czasem zaczynają od powiedzenia: „Ik neem geen blad voor de mond.” To znaczy: powiem szczerze, co myślę. Potem przychodzi bezpośrednia opinia, ale bez złych zamiarów. Ty też możesz szczerze i spokojnie mówić, co myślisz.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.p": "Czy mogę szczerze powiedzieć, co myślę?", // = c.plain.p
     "be.c.plain.s": "Twoja przełożona mówi: „Ik neem geen blad voor de mond.” Co ma na myśli?", // = c.plain.s
     "be.c.plain.o1": "Powie szczerze, co myśli.", // = c.plain.o1
-    "be.c.plain.o2": "Ona nie chce o tym rozmawiać.", // nieuw, nalezen
+    "be.c.plain.o2": "Ona nie chce o tym rozmawiać.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o3": "Je liść.", // = c.plain.o3
-    "be.c.plain.w": "„Geen blad voor de mond nemen” znaczy: mówić szczerze i wprost, co się myśli. Kto tak mówi, ostrzega cię: teraz będzie bezpośrednia opinia.", // nieuw, nalezen
+    "be.c.plain.w": "„Geen blad voor de mond nemen” znaczy: mówić szczerze i wprost, co się myśli. Kto tak mówi, ostrzega cię: teraz będzie bezpośrednia opinia.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

@@ -79,14 +79,14 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    'be.s.details.3': "Ten formularz jest dla FOD Financiën (urzędu skarbowego).", // nieuw, nalezen
-    'be.c.details': "Twoje dane: podawaj je dobrze", // nieuw, nalezen
-    'be.c.details.b': "Na początku pracy podajesz swoje dane: imię i nazwisko, adres, numer telefonu, datę urodzenia i numer rejestru krajowego (rijksregisternummer albo bisnummer). Przeliteruj nazwisko powoli, litera po literze. Potem sprawdź swoje nazwisko w umowie i na pasku wypłaty (loonbrief). Błąd w nazwisku albo numerze może dać problemy z wypłatą lub podatkiem. Nowy adres albo numer telefonu? Powiedz pracodawcy.", // nieuw, nalezen
-    'be.c.details.p': "Przeliteruję: A, L, I.", // nieuw, nalezen
+    'be.s.details.3': "Ten formularz jest dla FOD Financiën (urzędu skarbowego).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details': "Twoje dane: podawaj je dobrze", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.b': "Na początku pracy podajesz swoje dane: imię i nazwisko, adres, numer telefonu, datę urodzenia i numer rejestru krajowego (rijksregisternummer albo bisnummer). Przeliteruj nazwisko powoli, litera po literze. Potem sprawdź swoje nazwisko w umowie i na pasku wypłaty (loonbrief). Błąd w nazwisku albo numerze może dać problemy z wypłatą lub podatkiem. Nowy adres albo numer telefonu? Powiedz pracodawcy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.p': "Przeliteruję: A, L, I.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.details.s': "Przez telefon agencja pracy tymczasowej (interimkantoor) zapisuje twoje nazwisko. Słyszysz, że piszą je źle. Co robisz?", // nieuw, nalezen // nagelezen AI ronde 3
     'be.c.details.o1': "Literujesz nazwisko powoli i prosisz, żeby ci je odczytali.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.details.o2': "Nic nie mówisz: mały błąd w nazwisku nie ma znaczenia.", // nieuw, nalezen
-    'be.c.details.o3': "Rozłączasz się i liczysz, że znajdą błąd później.", // nieuw, nalezen
+    'be.c.details.o2': "Nic nie mówisz: mały błąd w nazwisku nie ma znaczenia.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o3': "Rozłączasz się i liczysz, że znajdą błąd później.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.details.w': "Twoje nazwisko musi być takie samo w umowie, na pasku wypłaty (loonbrief) i na dowodzie osobistym albo karcie pobytu. Wtedy wypłata i podatek się zgadzają. Przeliterowanie i prośba o odczytanie to szybka kontrola.", // nieuw, nalezen // nagelezen AI ronde 3
 };
 

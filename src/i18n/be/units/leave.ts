@@ -230,39 +230,39 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-  'be.w.calamiteitenverlof': "urlop z pilnych powodów (często bez wynagrodzenia)", // nieuw, nalezen
-  'be.w.bedrijfsarts': "lekarz medycyny pracy (lekarz twojej pracy)", // nieuw, nalezen
-  'be.w.wachtdag': "gwarantowane wynagrodzenie (pracodawca płaci za pierwsze dni choroby)", // nieuw, nalezen
-  'be.w.doorbetalen': "zwolnienie lekarskie (zaświadczenie od lekarza)", // nieuw, nalezen
-  'be.w.betermelden': "wrócić (do pracy, po chorobie)", // nieuw, nalezen
-  'be.s.illness.2': "Mam wizytę u lekarza medycyny pracy.", // nieuw, nalezen
-  'be.c.illness.a': "Wolę tego nie mówić. Mam zwolnienie lekarskie.", // nieuw, nalezen
-  'be.s.kids.2': "Czy mogę wziąć urlop z pilnych powodów?", // nieuw, nalezen
-  'be.w.zorgverlof': "urlop z okazji narodzin (dla drugiego rodzica, gdy rodzi się dziecko)", // nieuw, nalezen
-  'be.c.leave': "Urlop i urlop z pilnych powodów", // nieuw, nalezen
-  'be.c.leave.b': end("Liczba płatnych dni wolnych zależy od czasu twojej pracy w poprzednim roku. Cały rok na pełny etat, 5 dni w tygodniu? Wtedy masz 20 dni wolnych. Twoja branża może dać więcej. Dopiero zaczynasz? Zapytaj, co możesz dostać w pierwszym roku. Terminy ustalasz z pracodawcą: proś na czas i na piśmie. Niektóre firmy zamykają się na kilka tygodni, na przykład w czasie urlopu w budownictwie (bouwverlof). Nagła sytuacja, na przykład wypadek albo choroba w rodzinie? Wtedy możesz wziąć urlop z pilnych powodów (verlof om dwingende redenen): najwyżej 10 dni w roku, zwykle bez wynagrodzenia. Ślub albo pogrzeb w rodzinie? Wtedy masz kilka płatnych dni wolnych (klein verlet). Od razu powiedz pracodawcy.", plBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.w.calamiteitenverlof': "urlop z pilnych powodów (często bez wynagrodzenia)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bedrijfsarts': "lekarz medycyny pracy (lekarz z twojej pracy)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.w.wachtdag': "gwarantowane wynagrodzenie (pracodawca płaci za pierwsze dni choroby)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorbetalen': "zwolnienie lekarskie (zaświadczenie od lekarza)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.betermelden': "wrócić (do pracy, po chorobie)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.illness.2': "Mam wizytę u lekarza medycyny pracy.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.a': "Wolę tego nie mówić. Mam zwolnienie lekarskie.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.kids.2': "Czy mogę wziąć urlop z pilnych powodów?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zorgverlof': "urlop z okazji narodzin (dla drugiego rodzica, gdy rodzi się dziecko)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave': "Urlop i urlop z pilnych powodów", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.b': end("Liczba płatnych dni wolnych zależy od czasu twojej pracy w poprzednim roku. Cały rok na pełny etat, 5 dni w tygodniu? Wtedy masz 20 dni wolnych. Twoja branża może dać więcej. Dopiero zaczynasz? Zapytaj, co możesz dostać w pierwszym roku. Terminy ustalasz z pracodawcą: proś na czas i na piśmie. Niektóre firmy zamykają się na kilka tygodni, na przykład w czasie urlopu w budownictwie (bouwverlof). Nagła sytuacja, na przykład wypadek albo choroba w rodzinie? Wtedy możesz wziąć urlop z pilnych powodów (verlof om dwingende redenen): najwyżej 10 dni w roku, zwykle bez wynagrodzenia. Ślub albo pogrzeb w rodzinie? Wtedy masz kilka płatnych dni wolnych (klein verlet). Od razu powiedz pracodawcy.", plBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.leave.p': { m: 'Chciałbym poprosić o urlop w lipcu.', f: 'Chciałabym poprosić o urlop w lipcu.', x: 'Czy mogę prosić o urlop w lipcu?' },
   'be.c.leave.s': 'Latem chcesz na trzy tygodnie odwiedzić rodzinę za granicą. Co robisz?',
   'be.c.leave.o1': 'Wcześnie prosisz pracodawcę o urlop, na piśmie.',
   'be.c.leave.o2': 'Po prostu jedziesz i mówisz szefowi, gdy wrócisz.',
   'be.c.leave.o3': 'Prosisz kolegę, żeby dzień wcześniej powiedział szefowi.',
-  'be.c.leave.w': "Terminy dni wolnych ustalasz z pracodawcą. Kto pyta wcześnie, ma największą szansę na „tak”. Wyjazd bez „tak” może narobić ci dużych kłopotów w pracy.", // nieuw, nalezen
+  'be.c.leave.w': "Terminy dni wolnych ustalasz z pracodawcą. Kto pyta wcześnie, ma największą szansę na „tak”. Wyjazd bez „tak” może narobić ci dużych kłopotów w pracy.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness': { m: 'Twoje prawa, gdy jesteś chory', f: 'Twoje prawa, gdy jesteś chora', x: 'Twoje prawa w czasie choroby' },
   'be.c.illness.b': end("Chorujesz? Od razu powiedz pracodawcy, tak jak mówi regulamin pracy (arbeidsreglement). Często potrzebujesz zwolnienia lekarskiego (ziektebriefje) od lekarza. Musi ono dotrzeć do pracodawcy w ciągu 2 dni roboczych, chyba że regulamin mówi inaczej. W zwolnieniu nie jest napisane, na co chorujesz, i szef nie może o to pytać. Pracujesz tam od co najmniej 1 miesiąca? Wtedy przez pierwsze 30 dni dostajesz swoją pensję albo jej większą część (gewaarborgd loon). Nie ma dni karencji bez wynagrodzenia. Potem twój ziekenfonds (kasa chorych) płaci ci zasiłek: wyślij na czas jego formularz do lekarza ziekenfonds. Pracodawca może wysłać lekarza kontrolnego (controlearts), żeby sprawdził, czy chorujesz. Lekarz medycyny pracy (arbeidsarts) pomaga ci wrócić do pracy i mówi szefowi tylko, jaką pracę możesz wykonywać.", plBase, 'advice'), // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.illness.p': { m: "Jestem chory. Dziś wysyłam moje zwolnienie lekarskie.", f: "Jestem chora. Dziś wysyłam moje zwolnienie lekarskie.", x: "Choruję. Dziś wysyłam moje zwolnienie lekarskie." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.illness.s': { m: "Jesteś chory w domu. Szef dzwoni i pyta: „Na co chorujesz?” Co robisz?", f: "Jesteś chora w domu. Szef dzwoni i pyta: „Na co chorujesz?” Co robisz?", x: "Chorujesz w domu. Szef dzwoni i pyta: „Na co chorujesz?” Co robisz?" }, // nieuw, nalezen
-  'be.c.illness.o1': { m: "Mówisz, że jesteś chory, i wysyłasz zwolnienie na czas.", f: "Mówisz, że jesteś chora, i wysyłasz zwolnienie na czas.", x: "Mówisz, że chorujesz, i wysyłasz zwolnienie na czas." }, // nieuw, nalezen
-  'be.c.illness.o2': "Mówisz wszystko, bo szef musi to wiedzieć.", // nieuw, nalezen
-  'be.c.illness.o3': "Rozłączasz się i nic nie wysyłasz, dopóki nie wyzdrowiejesz.", // nieuw, nalezen
+  'be.c.illness.p': { m: "Jestem chory. Dziś wysyłam moje zwolnienie lekarskie.", f: "Jestem chora. Dziś wysyłam moje zwolnienie lekarskie.", x: "Choruję. Dziś wysyłam moje zwolnienie lekarskie." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.s': { m: "Jesteś chory w domu. Szef dzwoni i pyta: „Na co chorujesz?” Co robisz?", f: "Jesteś chora w domu. Szef dzwoni i pyta: „Na co chorujesz?” Co robisz?", x: "Chorujesz w domu. Szef dzwoni i pyta: „Na co chorujesz?” Co robisz?" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o1': { m: "Mówisz, że jesteś chory, i wysyłasz zwolnienie na czas.", f: "Mówisz, że jesteś chora, i wysyłasz zwolnienie na czas.", x: "Mówisz, że chorujesz, i wysyłasz zwolnienie na czas." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o2': "Mówisz wszystko, bo szef musi to wiedzieć.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o3': "Rozłączasz się i nic nie wysyłasz, dopóki nie wyzdrowiejesz.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness.w': "Nie musisz mówić, na co chorujesz. W zwolnieniu jest napisane tylko, jak długo chorujesz. Musi ono dotrzeć do pracodawcy w ciągu 2 dni roboczych, chyba że regulamin pracy mówi inaczej.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.kids': "Twoje dziecko jest chore",
-  'be.c.kids.b': end("Twoje dziecko nagle zachorowało? Od razu powiedz pracodawcy. Możesz wziąć urlop z pilnych powodów (verlof om dwingende redenen): najwyżej 10 dni w roku, zwykle bez wynagrodzenia. Twoja branża może dać więcej. Dziecko potrzebuje dłuższej opieki? Wtedy możesz poprosić o urlop rodzicielski (ouderschapsverlof): pracujesz mniej albo wcale, z zasiłkiem z RVA. W ciąży? Pracodawca nie może cię z tego powodu zwolnić. Przed porodem i po nim masz urlop (moederschapsrust), z pieniędzmi z ziekenfonds. Twoja partnerka będzie mieć dziecko? Wtedy masz 20 dni urlopu z okazji narodzin (geboorteverlof).", plBase, 'advice'), // nieuw, nalezen
+  'be.c.kids.b': end("Twoje dziecko nagle zachorowało? Od razu powiedz pracodawcy. Możesz wziąć urlop z pilnych powodów (verlof om dwingende redenen): najwyżej 10 dni w roku, zwykle bez wynagrodzenia. Twoja branża może dać więcej. Dziecko potrzebuje dłuższej opieki? Wtedy możesz poprosić o urlop rodzicielski (ouderschapsverlof): pracujesz mniej albo wcale, z zasiłkiem z RVA. W ciąży? Pracodawca nie może cię z tego powodu zwolnić. Przed porodem i po nim masz urlop (moederschapsrust), z pieniędzmi z ziekenfonds. Twoja partnerka będzie mieć dziecko? Wtedy masz 20 dni urlopu z okazji narodzin (geboorteverlof).", plBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.p': "Moje dziecko jest chore. Czy mogę dziś wyjść wcześniej?",
   'be.c.kids.s': "Żłobek (kinderopvang) dzwoni do ciebie do pracy. Twoje dziecko ma gorączkę i musi wrócić do domu. Co robisz?",
-  'be.c.kids.o1': "Mówisz przełożonemu i prosisz o urlop z pilnych powodów.", // nieuw, nalezen
+  'be.c.kids.o1': "Mówisz przełożonemu i prosisz o urlop z pilnych powodów.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.o2': "Wychodzisz bez słowa i wyjaśniasz to jutro.",
   'be.c.kids.o3': "Zostajesz w pracy, a dziecko czeka do końca twojej zmiany.",
-  'be.c.kids.w': "Chore dziecko to nagła sytuacja w domu. Jeśli najpierw powiesz przełożonemu, może on zaplanować pracę. Ten urlop jest na takie chwile, ale często jest bez wynagrodzenia.", // nieuw, nalezen
+  'be.c.kids.w': "Chore dziecko to nagła sytuacja w domu. Jeśli najpierw powiesz przełożonemu, może on zaplanować pracę. Ten urlop jest na takie chwile, ale często jest bez wynagrodzenia.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

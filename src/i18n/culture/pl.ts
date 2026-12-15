@@ -79,29 +79,29 @@ const t: CultureTranslation = {
     'c.accident.w': 'Zgłoś to tego samego dnia, nawet jeśli wydaje się drobne: ból może się później nasilić. Pracodawcy nie wolno cię ukarać za to zgłoszenie. Pracujesz przez agencję? Powiedz też agencji.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.notyet': 'Nikt cię jeszcze tego nie nauczył? Powiedz to',
     'c.notyet.b': 'Firma, w której pracujesz, musi ci wyjaśnić, jak bezpiecznie wykonywać pracę. Nie używaj maszyny ani wózka widłowego, jeśli nikt cię tego nie nauczył. Powiedzenie „Dit heb ik nog niet geleerd” jest tu normalne: pokazuje, że pracujesz bezpiecznie.',
-    'c.notyet.p': { m: 'Jeszcze się tego nie nauczyłem. Możesz mi pokazać, jak to się robi?', f: 'Jeszcze się tego nie nauczyłam. Możesz mi pokazać, jak to się robi?', x: 'Jeszcze tego nie umiem. Możesz mi pokazać, jak to się robi?' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.notyet.p': { m: 'Jeszcze się tego nie nauczyłem. Możesz mi pokazać, jak to się robi?', f: 'Jeszcze się tego nie nauczyłam. Możesz mi pokazać, jak to się robi?', x: 'Jeszcze tego nie umiem. Możesz mi pokazać, jak to się robi?' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.notyet.s': { m: 'Pracowity poranek. Przełożony mówi: „Pak jij even de heftruck? Het is makkelijk.” Nigdy nie jeździłeś wózkiem widłowym. Co robisz?', f: 'Pracowity poranek. Przełożony mówi: „Pak jij even de heftruck? Het is makkelijk.” Nigdy nie jeździłaś wózkiem widłowym. Co robisz?', x: 'Pracowity poranek. Przełożony mówi: „Pak jij even de heftruck? Het is makkelijk.” Nie masz doświadczenia z wózkiem widłowym. Co robisz?' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     'c.notyet.o1': 'Mówisz, że tego nie umiesz. Prosisz o instruktaż.',
     'c.notyet.o2': 'Jedziesz powoli i ostrożnie, tylko ten jeden raz.',
     'c.notyet.o3': 'Mówisz „ja” i masz nadzieję, że się uda.',
     'c.notyet.w': 'Wózek widłowy bez instruktażu jest niebezpieczny, dla ciebie i dla innych. Prośba o instruktaż albo inną pracę jest normalna, także gdy jest dużo pracy.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift': "Za ciężkie? Poproś o pomoc", // nieuw, nalezen
-    'c.lift.b': "Złe podnoszenie to częsta przyczyna bólu pleców w pracy. Zginaj kolana, trzymaj plecy prosto, a ładunek blisko siebie. Nie skręcaj tułowia: obracaj się, przestawiając stopy. Nie ma ciężaru, który zawsze jest bezpieczny: nawet lekki karton może zaszkodzić plecom, jeśli często go podnosisz. Za ciężkie albo za duże? Użyj wózka albo innego sprzętu pomocniczego albo podnoście razem. Firma musi dać ci sprzęt pomocniczy, kiedy jest potrzebny, i wyjaśnić, jak podnosić.", // nieuw, nalezen
-    'c.lift.p': { m: "To jest za ciężkie dla mnie samego. Kto mi na chwilę pomoże?", f: "To jest za ciężkie dla mnie samej. Kto mi na chwilę pomoże?", x: "To jest za ciężkie na jedną osobę. Kto mi na chwilę pomoże?" }, // nieuw, nalezen
-    'c.lift.s': "Ciężki karton musi trafić na wysoką półkę. Spieszysz się, a w pobliżu nikogo nie ma. Co robisz?", // nieuw, nalezen
-    'c.lift.o1': "Czekasz na kolegę albo używasz podestu lub urządzenia do podnoszenia.", // nieuw, nalezen
-    'c.lift.o2': "Szybko podnosisz go bez pomocy: to tylko jeden karton.", // nieuw, nalezen
-    'c.lift.o3': "Wypychasz go od dołu nad głowę.", // nieuw, nalezen
-    'c.lift.w': "Jedno złe podniesienie może uszkodzić plecy na całe tygodnie. Minuta czekania na pomoc zajmie mniej czasu niż zwolnienie lekarskie.", // nieuw, nalezen
-    'c.nearmiss': "Zgłaszanie to nie donoszenie", // nieuw, nalezen
-    'c.nearmiss.b': "Wiele firm chce wiedzieć o każdym prawie wypadku: kiedy prawie coś się stało, ale nikt nie ucierpiał. Mówisz o tym przełożonemu albo wypełniasz formularz lub aplikację. Nie chodzi o szukanie winnych. Firma chce wiedzieć, co może pójść źle, żeby to naprawić, zanim ktoś ucierpi. Najpierw ostrzeż ludzi w pobliżu. Potem to zgłoś.", // nieuw, nalezen
-    'c.nearmiss.p': "Gdzie mogę zgłosić prawie wypadek?", // nieuw, nalezen
-    'c.nearmiss.s': "Kolega potyka się o przewód i prawie się przewraca. Śmieje się: „Niks aan de hand.” Co robisz?", // nieuw, nalezen
-    'c.nearmiss.o1': "Sprzątasz przewód i mówisz przełożonemu.", // nieuw, nalezen
-    'c.nearmiss.o2': "Śmiejesz się z nim: nikomu nic się nie stało.", // nieuw, nalezen
-    'c.nearmiss.o3': "Mówisz szefowi, że kolega chodzi nieuważnie.", // nieuw, nalezen
-    'c.nearmiss.w': "Następnym razem ktoś może naprawdę upaść. Zgłoszenie dotyczy przewodu, a nie kolegi: żeby firma mogła zadbać o bezpieczeństwo.", // nieuw, nalezen
+    'c.lift': "Za ciężkie? Poproś o pomoc", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.b': "Złe podnoszenie to częsta przyczyna bólu pleców w pracy. Zginaj kolana, trzymaj plecy prosto, a ładunek blisko siebie. Nie skręcaj tułowia: obracaj się, przestawiając stopy. Nie ma ciężaru, który zawsze jest bezpieczny: nawet lekki karton może zaszkodzić plecom, jeśli często go podnosisz. Za ciężkie albo za duże? Użyj wózka albo innego sprzętu pomocniczego albo podnoście razem. Firma musi dać ci sprzęt pomocniczy, kiedy jest potrzebny, i wyjaśnić, jak podnosić.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.p': { m: "To jest za ciężkie dla mnie samego. Kto mi na chwilę pomoże?", f: "To jest za ciężkie dla mnie samej. Kto mi na chwilę pomoże?", x: "To jest za ciężkie na jedną osobę. Kto mi na chwilę pomoże?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.s': "Ciężki karton musi trafić na wysoką półkę. Spieszysz się, a w pobliżu nikogo nie ma. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o1': "Czekasz na kolegę albo używasz podestu lub urządzenia do podnoszenia.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o2': "Szybko podnosisz go bez pomocy: to tylko jeden karton.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o3': "Wypychasz go od dołu nad głowę.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.w': "Jedno złe podniesienie może uszkodzić plecy na całe tygodnie. Minuta czekania na pomoc zajmie mniej czasu niż zwolnienie lekarskie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss': "Zgłaszanie to nie donoszenie", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.b': "Wiele firm chce wiedzieć o każdym prawie wypadku: kiedy prawie coś się stało, ale nikt nie ucierpiał. Mówisz o tym przełożonemu albo zgłaszasz to w formularzu lub w aplikacji. Nie chodzi o szukanie winnych. Firma chce wiedzieć, co może pójść źle, żeby to naprawić, zanim ktoś ucierpi. Najpierw ostrzeż ludzi w pobliżu. Potem to zgłoś.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.nearmiss.p': "Gdzie mogę zgłosić prawie wypadek?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.s': "Kolega potyka się o przewód i prawie się przewraca. Śmieje się: „Niks aan de hand.” Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o1': "Sprzątasz przewód i mówisz przełożonemu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o2': "Śmiejesz się z nim: nikomu nic się nie stało.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o3': "Mówisz szefowi, że kolega chodzi nieuważnie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.w': "Następnym razem ktoś może naprawdę upaść. Zgłoszenie dotyczy przewodu, a nie kolegi: żeby firma mogła zadbać o bezpieczeństwo.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct': 'Bezpośredniość to nie niegrzeczność',
     'c.direct.b': { m: 'Holenderscy koledzy często mówią bardzo bezpośrednio, np. „Dat is fout” albo „Doe het zo”. Zwykle nie chcą być niegrzeczni. Ty też możesz mówić bezpośrednio, dopóki jesteś uprzejmy.', f: 'Holenderscy koledzy często mówią bardzo bezpośrednio, np. „Dat is fout” albo „Doe het zo”. Zwykle nie chcą być niegrzeczni. Ty też możesz mówić bezpośrednio, dopóki jesteś uprzejma.', x: 'Holenderscy koledzy często mówią bardzo bezpośrednio, np. „Dat is fout” albo „Doe het zo”. Zwykle nie chcą być niegrzeczni. Ty też możesz mówić bezpośrednio, dopóki mówisz uprzejmie.' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     'c.direct.p': 'Dobrze, to jak trzeba to zrobić?',
@@ -128,7 +128,7 @@ const t: CultureTranslation = {
     'c.time.w': 'Wczesna wiadomość pozwala zespołowi wszystko zaplanować. Spóźnienie bez uprzedzenia jest odbierane dużo gorzej niż samo spóźnienie.',
     'c.sick': 'Jak zgłosić chorobę',
     'c.sick.b': { m: 'Zadzwoń sam do przełożonego przed początkiem zmiany, chyba że w twojej firmie jest inna zasada. Pracujesz przez agencję? Powiadom też agencję. Nie musisz mówić, na co chorujesz. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.', f: 'Zadzwoń sama do przełożonego przed początkiem zmiany, chyba że w twojej firmie jest inna zasada. Pracujesz przez agencję? Powiadom też agencję. Nie musisz mówić, na co chorujesz. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.', x: 'Zadzwoń osobiście do przełożonego przed początkiem zmiany, chyba że w twojej firmie jest inna zasada. Pracujesz przez agencję? Powiadom też agencję. Nie musisz mówić, na co chorujesz. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.' }, // x: nieuw, nalezen // nagelezen AI 22 nov
-    'c.sick.p': { m: 'Jestem chory. Nie mogę dziś przyjść do pracy.', f: 'Jestem chora. Nie mogę dziś przyjść do pracy.', x: 'Choruję. Nie mogę dziś przyjść do pracy.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.sick.p': { m: 'Jestem chory. Nie mogę dziś przyjść do pracy.', f: 'Jestem chora. Nie mogę dziś przyjść do pracy.', x: 'Choruję. Nie mogę dziś przyjść do pracy.' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.sick.s': 'Budzisz się z gorączką. Twoja zmiana zaczyna się o 7:00. Co robisz?',
     'c.sick.o1': 'Dzwonisz do przełożonego przed 7:00.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.sick.o2': 'Prosisz kolegę, żeby później powiedział szefowi.',
@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': { m: 'Skończyłem to zadanie.', f: 'Skończyłam to zadanie.', x: 'To zadanie jest już skończone.' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     's.task.3': 'Czy może mi pan/pani pokazać to jeszcze raz?',
     'd.task.q': { m: 'Skończyłeś?', f: 'Skończyłaś?', x: 'Gotowe?' }, // x: nieuw, nalezen // x: nagelezen AI 28 nov
-    'd.task.a': 'Prawie. Potrzebuję jeszcze pięciu minut.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'd.task.a': 'Prawie. Potrzebuję jeszcze pięciu minut.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.clear': 'Krótko i jasno', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'krótki, krótko', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'jasny, jasno', // nieuw, nalezen // nagelezen AI 28 nov
@@ -211,7 +211,7 @@ const t: CultureTranslation = {
     'w.teveel': 'za dużo', // nieuw, nalezen // nagelezen AI 28 nov
     'w.vraag': 'pytanie', // nieuw, nalezen // nagelezen AI 28 nov
     's.clear.1': 'Powiem krótko: maszyna jest zepsuta.', // nieuw, nalezen // nagelezen AI 28 nov
-    's.clear.2': { m: 'Najpierw najważniejsze: jestem chory.', f: 'Najpierw najważniejsze: jestem chora.', x: 'Najpierw najważniejsze: choruję.' }, // nieuw, nalezen // nagelezen AI 28 nov // x: nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.clear.2': { m: 'Najpierw najważniejsze: jestem chory.', f: 'Najpierw najważniejsze: jestem chora.', x: 'Najpierw najważniejsze: choruję.' }, // nieuw, nalezen // nagelezen AI 15 dec
     's.clear.3': 'Przepraszam, mówię za szybko i za dużo.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.clear.q': 'Czy to jasne?', // nieuw, nalezen // nagelezen AI 28 nov
     'd.clear.a': 'Tak. Mam jeszcze jedno pytanie.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -257,35 +257,35 @@ const t: CultureTranslation = {
     'w.bedoelen': "mieć na myśli", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "czyli, więc (żeby sprawdzić, czy dobrze słyszysz)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "dopytywać (aż będzie jasne)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Czyli najpierw muszę policzyć kartony, a potem pakować?", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.listen.1': "Czyli najpierw muszę policzyć kartony, a potem pakować?", // nieuw, nalezen // nagelezen AI 15 dec
     's.listen.2': "Co rozumiesz przez to słowo?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Przepraszam, dokończ, proszę.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Jutro zaczynasz już o czwartej.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "Naprawdę? Czy to był żart?", // nieuw, nalezen // nagelezen AI 28 nov
-    'l.bodylang': "Mowa ciała", // nieuw, nalezen
-    'w.handgeven': "podać rękę", // nieuw, nalezen
-    'w.knikken': "kiwać głową", // nieuw, nalezen
-    'w.glimlachen': "uśmiechać się", // nieuw, nalezen
-    'w.armenoverelkaar': "skrzyżowane ręce (na piersi)", // nieuw, nalezen
-    'w.serieus': "poważny (poważna mina)", // nieuw, nalezen
-    'w.lichaamstaal': "mowa ciała", // nieuw, nalezen
-    's.bodylang.1': "Patrzę na ciebie, bo słucham.", // nieuw, nalezen
-    's.bodylang.2': { m: "Mam poważną minę, ale nie jestem zły.", f: "Mam poważną minę, ale nie jestem zła.", x: "Mam poważną minę, ale się nie złoszczę." }, // nieuw, nalezen
-    's.bodylang.3': "Podaję jej rękę i mówię, jak się nazywam.", // nieuw, nalezen
-    'd.bodylang.q': { m: "Jesteś zły?", f: "Jesteś zła?", x: "Złościsz się?" }, // nieuw, nalezen
-    'd.bodylang.a': "Nie, skąd. Po prostu się zastanawiam.", // nieuw, nalezen
-    'l.handsigns': "Gesty w pracy", // nieuw, nalezen
-    'w.gebaar': "gest, znak ręką", // nieuw, nalezen
-    'w.duimomhoog': "kciuk w górę (OK, wszystko dobrze)", // nieuw, nalezen
-    'w.zwaaien': "machać (ręką)", // nieuw, nalezen
-    'w.verstaan': "dosłyszeć (co ktoś mówi)", // nieuw, nalezen
-    'w.omhoog': "w górę", // nieuw, nalezen
-    'w.omlaag': "w dół", // nieuw, nalezen
-    's.handsigns.1': "Tu jest bardzo głośno. Rozmawiamy gestami.", // nieuw, nalezen
-    's.handsigns.2': "Nie słyszę cię. Możesz pokazać?", // nieuw, nalezen
-    's.handsigns.3': "Podniesiona ręka to stop. Kciuk w górę to: wszystko dobrze.", // nieuw, nalezen
-    'd.handsigns.q': "Jakich gestów tu używacie?", // nieuw, nalezen
-    'd.handsigns.a': "Podniesiona ręka to stop. Resztę zaraz ci pokażę.", // nieuw, nalezen
+    'l.bodylang': "Mowa ciała", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handgeven': "podać rękę", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knikken': "kiwać głową", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.glimlachen': "uśmiechać się", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.armenoverelkaar': "skrzyżowane ręce (na piersi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.serieus': "poważny (poważna mina)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lichaamstaal': "mowa ciała", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.1': "Patrzę na ciebie, bo słucham.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.2': { m: "Mam poważną minę, ale nie jestem zły.", f: "Mam poważną minę, ale nie jestem zła.", x: "Mam poważną minę, ale się nie złoszczę." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.3': "Podaję jej rękę i mówię, jak się nazywam.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.q': { m: "Jesteś zły?", f: "Jesteś zła?", x: "Złościsz się?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.a': "Nie, skąd. Po prostu się zastanawiam.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handsigns': "Gesty w pracy", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebaar': "gest, znak ręką", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.duimomhoog': "kciuk w górę (OK, wszystko dobrze)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zwaaien': "machać (ręką)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verstaan': "dosłyszeć (co ktoś mówi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omhoog': "w górę", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlaag': "w dół", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.1': "Tu jest bardzo głośno. Rozmawiamy gestami.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.2': "Nie słyszę cię. Możesz pokazać?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.3': "Podniesiona ręka to stop. Kciuk w górę to: wszystko dobrze.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.q': "Jakich gestów tu używacie?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a': "Podniesiona ręka to stop. Resztę zaraz ci pokażę.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.calm': "Zachowanie spokoju", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "zastanowić się, pomyśleć (o czymś)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "oddychać", // nieuw, nalezen // nagelezen AI 28 nov
@@ -305,10 +305,10 @@ const t: CultureTranslation = {
     'w.oplossing': "rozwiązanie", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ineens': "nagle, od razu", // nieuw, nalezen // nagelezen AI 28 nov
     'w.wegblijven': "nie przychodzić (do pracy)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.talkintime.1': "Coś mnie martwi. Masz chwilę?", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.talkintime.1': "Coś mnie martwi. Masz chwilę?", // nieuw, nalezen // nagelezen AI 15 dec
     's.talkintime.2': "Chcę coś z tobą omówić.", // nieuw, nalezen // nagelezen AI 28 nov
     's.talkintime.3': "Myślę o odejściu z pracy. Możemy najpierw porozmawiać?", // nieuw, nalezen // nagelezen AI 28 nov
-    'd.talkintime.q': "Masz chwilę? Coś mnie martwi.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'd.talkintime.q': "Masz chwilę? Coś mnie martwi.", // nieuw, nalezen // nagelezen AI 15 dec
     'd.talkintime.a': "Jasne. Co się stało?", // nieuw, nalezen // nagelezen AI 28 nov
     'l.reachable': "Bycie pod telefonem", // nieuw, nalezen // nagelezen AI 28 nov
     'w.opnemen': "odebrać (telefon)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -338,22 +338,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "Od razu zaczynasz mówić, żeby nie zapomnieć.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "Kiwasz głową na wszystko i o nic nie pytasz.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "Kiedy ona skończy, znasz całe zadanie. Powtórzenie pokazuje, że słuchasz, a ona może cię jeszcze poprawić.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.bodylang': "Twoje ciało też mówi", // nieuw, nalezen
-    'c.bodylang.b': "Tutaj krótki uścisk dłoni i uśmiech to zwykłe powitanie. Patrz na osobę, która do ciebie mówi: to pokazuje, że słuchasz. Kiwnięcie głową znaczy „słyszę cię”. Nie znaczy „rozumiem”. Nie masz pewności? Powiedz to. Skrzyżowane ręce albo poważna mina zwykle nie znaczą, że ktoś jest zły. Może jest mu zimno, jest zmęczony albo się zastanawia. Nie masz pewności? Zapytaj: „Is er iets?” Kiedy ludzie rozmawiają, zwykle stoją mniej więcej na odległość ręki od siebie.", // nieuw, nalezen
-    'c.bodylang.p': "Kiwam głową, ale jeszcze tego nie rozumiem.", // nieuw, nalezen
-    'c.bodylang.s': "Kolega stoi ze skrzyżowanymi rękami i się nie uśmiecha. Jest na ciebie zły? Co robisz?", // nieuw, nalezen
-    'c.bodylang.o1': "Pytasz: „Is er iets?”", // nieuw, nalezen
-    'c.bodylang.o2': "Cały dzień trzymasz się od niego z daleka.", // nieuw, nalezen
-    'c.bodylang.o3': "Też patrzysz na niego ze złością.", // nieuw, nalezen
-    'c.bodylang.w': "Skrzyżowane ręce i poważna mina często nic nie znaczą. Może jest mu zimno albo się zastanawia. Kiedy zapytasz, będziesz wiedzieć.", // nieuw, nalezen
-    'c.handsigns': "Rozmowa rękami", // nieuw, nalezen
-    'c.handsigns.b': "Tam, gdzie jest głośno, albo kiedy nosisz ochronniki słuchu, ludzie rozmawiają rękami. Otwarta dłoń uniesiona w górę znaczy stop. Ręka, która macha w twoją stronę, znaczy: chodź. Płaska dłoń, która powoli opada, znaczy: wolniej. Kciuk w górę znaczy: OK, wszystko dobrze. Ręka za uchem znaczy: nie słyszę cię. W niektórych krajach kciuk w górę jest niegrzeczny. Tutaj znaczy: dobrze. Każdy zakład może mieć własne gesty, na przykład dla dźwigu. Zapytaj, jakie gesty obowiązują tutaj. Nie wiesz, co znaczy jakiś gest? Zatrzymaj się i zapytaj.", // nieuw, nalezen
-    'c.handsigns.p': "Który gest znaczy stop?", // nieuw, nalezen
-    'c.handsigns.s': "Operator wózka widłowego podnosi w twoją stronę otwartą dłoń. Co robisz?", // nieuw, nalezen
-    'c.handsigns.o1': "Zatrzymujesz się i czekasz.", // nieuw, nalezen
-    'c.handsigns.o2': "Machasz w odpowiedzi i idziesz dalej.", // nieuw, nalezen
-    'c.handsigns.o3': "Szybko przechodzisz obok, żeby nie przeszkadzać.", // nieuw, nalezen
-    'c.handsigns.w': "Otwarta dłoń w górę znaczy stop. Operator może widzieć coś, czego ty nie widzisz. Zaczekaj, aż pokaże, że możesz iść dalej.", // nieuw, nalezen
+    'c.bodylang': "Twoje ciało też mówi", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.b': "Tutaj krótki uścisk dłoni i uśmiech to zwykłe powitanie. Patrz na osobę, która do ciebie mówi: to pokazuje, że słuchasz. Kiwnięcie głową znaczy „słyszę cię”. Nie znaczy „rozumiem”. Nie masz pewności? Powiedz to. Skrzyżowane ręce albo poważna mina zwykle nie znaczą, że ktoś jest zły. Może jest mu zimno, jest zmęczony albo się zastanawia. Nie masz pewności? Zapytaj: „Is er iets?” Kiedy ludzie rozmawiają, zwykle stoją mniej więcej na odległość ręki od siebie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.p': "Kiwam głową, ale jeszcze tego nie rozumiem.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.s': "Kolega stoi ze skrzyżowanymi rękami i się nie uśmiecha. Jest na ciebie zły? Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o1': "Pytasz: „Is er iets?”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o2': "Cały dzień trzymasz się od niego z daleka.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o3': "Też patrzysz na niego ze złością.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.w': "Skrzyżowane ręce i poważna mina często nic nie znaczą. Może jest mu zimno albo się zastanawia. Kiedy zapytasz, będziesz wiedzieć.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns': "Rozmowa rękami", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.b': "Tam, gdzie jest głośno, albo kiedy nosisz ochronniki słuchu, ludzie rozmawiają rękami. Otwarta dłoń uniesiona w górę znaczy stop. Ręka, która macha w twoją stronę, znaczy: chodź. Płaska dłoń, która powoli opada, znaczy: wolniej. Kciuk w górę znaczy: OK, wszystko dobrze. Ręka za uchem znaczy: nie słyszę cię. W niektórych krajach kciuk w górę jest niegrzeczny. Tutaj znaczy: dobrze. Każdy zakład może mieć własne gesty, na przykład dla dźwigu. Zapytaj, jakie gesty obowiązują tutaj. Nie wiesz, co znaczy jakiś gest? Zatrzymaj się i zapytaj.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.p': "Który gest znaczy stop?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.s': "Operator wózka widłowego podnosi w twoją stronę otwartą dłoń. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o1': "Zatrzymujesz się i czekasz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o2': "Machasz w odpowiedzi i idziesz dalej.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o3': "Szybko przechodzisz obok, żeby nie przeszkadzać.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.w': "Otwarta dłoń w górę znaczy stop. Operator może widzieć coś, czego ty nie widzisz. Zaczekaj, aż pokaże, że możesz iść dalej.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.calm': "Zachowaj spokój, także kiedy jest trudno", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "Każdy czasem się złości, także w pracy. Ktoś jest na ciebie zły? Najpierw słuchaj i zachowaj spokój. Nie musisz od razu odpowiadać: „Mag ik even nadenken?” Ty też zaczynasz się złościć? Oddychaj powoli i powiedz: „Kunnen we straks praten?” Porozmawiajcie wtedy, kiedy obie strony się uspokoją. Bardzo dużo pracy? Zapytaj, co trzeba zrobić najpierw. Krzyk, groźby albo popychanie nigdy nie są w pracy w porządku. Powiedz stop i powiedz o tym przełożonemu (więcej w lekcjach „Szacunek dla wszystkich” i „Przekraczanie granic”).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "Myślę, że to nieporozumienie.", // nieuw, nalezen // nagelezen AI 22 nov

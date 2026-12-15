@@ -157,28 +157,28 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    'be.w.loonstrook': "pasek wypłaty (loonbrief)", // nieuw, nalezen
-    'be.s.payslip.2': "Mój pasek wypłaty się nie zgadza.", // nieuw, nalezen
-    'be.c.payslip.q': "Masz już pasek wypłaty?", // nieuw, nalezen
-    'be.w.toeslag': "premia, dodatek (na przykład za pracę w nocy)", // nieuw, nalezen
-    'be.w.minimumloon': "tabela płac minimalnych (twojej branży)", // nieuw, nalezen
-    'be.s.extra.1': "Czy dostaję premię za pracę w nocy?", // nieuw, nalezen
-    'be.c.payslip': "Sprawdzaj swój loonbrief", // nieuw, nalezen
-    'be.c.payslip.b': "Brutoloon to twoja płaca przed wszystkimi potrąceniami. Nettoloon to to, co trafia na twoje konto. Różnica to dwa potrącenia: RSZ (ubezpieczenie społeczne, 13,07% płacy brutto) i bedrijfsvoorheffing (zaliczka na podatek). Pracodawca musi dawać ci pasek wypłaty (loonbrief). Często jest na nim numer twojego paritair comité: umowy twojej branży, także o płacy minimalnej. Dostajesz bony na posiłki (maaltijdcheques)? Małą część płacisz za nie z własnej kieszeni. Sprawdzaj godziny i płacę na każdym loonbrief i zapisuj godziny pracy. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.payslip.p': "Mam więcej przepracowanych godzin. Może pan / pani to sprawdzić?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.payslip.s': "Na twoim loonbrief jest mniej godzin, niż przepracowano. Co robisz?", // nieuw, nalezen
-    'be.c.payslip.o1': "Pokazujesz swoje notatki i prosisz pracodawcę o sprawdzenie.", // nieuw, nalezen
-    'be.c.payslip.o2': "Nic nie mówisz, bo nie chcesz problemów.", // nieuw, nalezen
-    'be.c.payslip.o3': "Czekasz miesiąc: na następnym loonbrief będzie dobrze.", // nieuw, nalezen
-    'be.c.payslip.w': "Błędy na pasku wypłaty się zdarzają. Pytanie o nie jest normalne i to twoje prawo. Notatki z datami i godzinami bardzo pomagają. Nadal się nie zgadza? Związek zawodowy może pomóc.", // nieuw, nalezen
-    'be.c.extra': "Wynagrodzenie urlopowe i premia na koniec roku", // nieuw, nalezen
-    'be.c.extra.b': "Dostajesz wynagrodzenie urlopowe (vakantiegeld). Zależy ono od pracy w poprzednim roku. Jesteś bediende (często praca w biurze lub sklepie)? Wtedy płaci pracodawca: zwykłą płacę w czasie urlopu, a raz w roku dodatkowe pieniądze (dubbel vakantiegeld). Jesteś arbeider (często praca fizyczna)? Wtedy płaci kasa urlopowa (vakantiekas lub RJV), od maja. Wiele branż daje też premię na koniec roku (eindejaarspremie). Twoja płaca nigdy nie może być niższa niż minimum twojego paritair comité (barema). Nadgodziny dają co najmniej 50% dodatku, a często także czas wolny później. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen
-    'be.c.extra.p': "Kiedy dostanę wynagrodzenie urlopowe?", // nieuw, nalezen
-    'be.c.extra.s': "Pracujesz w fabryce jako arbeider. Kolega mówi: „W maju dostaniesz dodatkowe pieniądze, ale nie od szefa.” Co to jest?", // nieuw, nalezen
-    'be.c.extra.o1': "Wynagrodzenie urlopowe, z kasy urlopowej (vakantiekas).", // nieuw, nalezen
-    'be.c.extra.o2': "Prezent od związku, dla jego członków.", // nieuw, nalezen
-    'be.c.extra.o3': "Trzynastka od szefa, dla wszystkich.", // nieuw, nalezen
-    'be.c.extra.w': "Arbeider dostaje wynagrodzenie urlopowe z kasy urlopowej, nie od szefa. To twoje prawo, nie prezent: zbierasz je swoją pracą. Premia na koniec roku zależy od twojej branży.", // nieuw, nalezen
+    'be.w.loonstrook': "pasek wypłaty (loonbrief)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.payslip.2': "Mój pasek wypłaty się nie zgadza.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.q': "Masz już pasek wypłaty?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.toeslag': "premia, dodatek (na przykład za pracę w nocy)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.minimumloon': "tabela płac minimalnych (twojej branży)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.extra.1': "Czy dostaję premię za pracę w nocy?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip': "Sprawdzaj swój loonbrief", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.b': "Brutoloon to twoja płaca przed wszystkimi potrąceniami. Nettoloon to to, co trafia na twoje konto. Różnica to dwa potrącenia: RSZ (ubezpieczenie społeczne, 13,07% płacy brutto) i bedrijfsvoorheffing (zaliczka na podatek). Pracodawca musi dawać ci pasek wypłaty (loonbrief). Często jest na nim numer twojego paritair comité: umowy twojej branży, także o płacy minimalnej. Dostajesz bony na posiłki (maaltijdcheques)? Małą część płacisz za nie z własnej kieszeni. Sprawdzaj godziny i płacę na każdym loonbrief i zapisuj godziny pracy. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.p': "Mam więcej przepracowanych godzin. Może pan/pani to sprawdzić?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.payslip.s': "Na twoim loonbrief jest mniej godzin, niż masz przepracowanych. Co robisz?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.payslip.o1': "Pokazujesz swoje notatki i prosisz pracodawcę o sprawdzenie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o2': "Nic nie mówisz, bo nie chcesz problemów.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.o3': "Czekasz miesiąc: na następnym loonbrief będzie dobrze.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.payslip.w': "Błędy na loonbrief się zdarzają. Pytanie o nie jest normalne i to twoje prawo. Notatki z datami i godzinami bardzo pomagają. Nadal się nie zgadza? Związek zawodowy może pomóc.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.extra': "Wynagrodzenie urlopowe i premia na koniec roku", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.b': "Dostajesz wynagrodzenie urlopowe (vakantiegeld). Zależy ono od pracy w poprzednim roku. Jesteś bediende (często praca w biurze lub sklepie)? Wtedy płaci pracodawca: zwykłą płacę w czasie urlopu, a raz w roku dodatkowe pieniądze (dubbel vakantiegeld). Jesteś arbeider (często praca fizyczna)? Wtedy płaci kasa urlopowa (vakantiekas lub RJV), od maja. Wiele branż daje też premię na koniec roku (eindejaarspremie). Twoja płaca nigdy nie może być niższa niż minimum twojego paritair comité (barema). Nadgodziny dają co najmniej 50% dodatku, a często także czas wolny później. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.p': "Kiedy dostanę wynagrodzenie urlopowe?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.s': "Pracujesz w fabryce jako arbeider. Kolega mówi: „W maju dostaniesz dodatkowe pieniądze, ale nie od szefa.” Co to jest?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o1': "Wynagrodzenie urlopowe, z kasy urlopowej (vakantiekas).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o2': "Prezent od związku, dla jego członków.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.o3': "Trzynastka od szefa, dla wszystkich.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.extra.w': "Arbeider dostaje wynagrodzenie urlopowe z kasy urlopowej, nie od szefa. To twoje prawo, nie prezent: zbierasz je swoją pracą. Premia na koniec roku zależy od twojej branży.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

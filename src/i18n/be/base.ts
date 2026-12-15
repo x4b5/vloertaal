@@ -133,18 +133,18 @@ export const tr: CultureTranslation = {
 
 export const pl: CultureTranslation = {
   ui: {
-    beNlOnly: 'To dotyczy Holandii. W Belgii jest inaczej.', // nieuw, nalezen
-    beTaalBeta: 'Belgijskie lekcje są nowe i ekspert jeszcze ich nie sprawdził.', // nieuw, nalezen
-    whoLegalBe: 'Pierwsza bezpłatna porada adwokata w sprawie umowy, wynagrodzenia lub zwolnienia.', // nieuw, nalezen
-    whoInspectionBe: 'Zgłoś za niską pensję albo pracę bez umowy.', // nieuw, nalezen
-    whoExploitBe: 'Ktoś cię wyzyskuje w pracy albo tak myślisz.', // nieuw, nalezen
-    whoUnionBe: 'Pomoc w sprawie wynagrodzenia, umowy albo gdy praca się kończy. Członkowie dostają więcej pomocy.', // nieuw, nalezen
-    who1813Be: 'Myślisz o odebraniu sobie życia albo martwisz się o kogoś. Bezpłatnie i anonimowo.', // nieuw, nalezen
+    beNlOnly: 'To dotyczy Holandii. W Belgii jest inaczej.', // nieuw, nalezen // nagelezen AI 15 dec
+    beTaalBeta: 'Belgijskie lekcje są nowe i ekspert jeszcze ich nie sprawdził.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoLegalBe: 'Pierwsza bezpłatna porada adwokata w sprawie umowy, wynagrodzenia lub zwolnienia.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoInspectionBe: 'Zgłoś za niską pensję albo pracę bez umowy.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoExploitBe: 'Ktoś cię wyzyskuje w pracy albo tak myślisz.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoUnionBe: 'Pomoc w sprawie wynagrodzenia, umowy albo gdy praca się kończy. Członkowie dostają więcej pomocy.', // nieuw, nalezen // nagelezen AI 15 dec
+    who1813Be: 'Myślisz o odebraniu sobie życia albo martwisz się o kogoś. Bezpłatnie i anonimowo.', // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
-    'be.theme.life': 'Życie w Belgii', // nieuw, nalezen
-    'be.closing.advice': 'To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).', // nieuw, nalezen
-    'be.closing.abuse': 'To ogólne informacje. W twojej sytuacji zapytaj związek zawodowy, justitiehuis (bezpłatna porada prawna) albo Payoke.', // nieuw, nalezen
+    'be.theme.life': 'Życie w Belgii', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice': 'To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse': 'To ogólne informacje. W twojej sytuacji zapytaj związek zawodowy, justitiehuis (bezpłatna porada prawna) albo Payoke.', // nieuw, nalezen // nagelezen AI 15 dec
     'be.closing.advice.nl': 'To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.',
     'be.closing.advice.nl2': 'To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.',
     'be.closing.abuse.nl': 'To ogólne informacje. W twojej sytuacji zapytaj związek zawodowy, Juridisch Loket albo FairWork.',

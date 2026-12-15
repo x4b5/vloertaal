@@ -187,33 +187,33 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    'be.l.bsn': "Twój numer rejestru krajowego i dokumenty", // nieuw, nalezen
-    'be.w.bsn': "numer rejestru krajowego (twój numer w Belgii)", // nieuw, nalezen
-    'be.w.identiteitsbewijs': "karta pobytu (dla osób, które nie są Belgami)", // nieuw, nalezen
-    'be.w.zorgverzekering': "kasa chorych (mutualiteit)", // nieuw, nalezen
-    'be.s.bsn.3': "Loguję się przez itsme albo moim eID.", // nieuw, nalezen
-    'be.c.bsn.q': "Mogę zobaczyć twoją kartę pobytu?", // nieuw, nalezen
-    'be.c.bsn.a': "Tak, proszę. Jest na niej mój numer rejestru krajowego.", // nieuw, nalezen
-    'be.w.borg': "kaucja za wynajem (huurwaarborg)", // nieuw, nalezen
-    'be.w.inhouden': "potrącać (z wypłaty)", // nieuw, nalezen
-    'be.s.housing.2': "Czy dostanę kaucję z powrotem?", // nieuw, nalezen
-    'be.c.housing.q': "Czynsz potrącamy z twojej wypłaty.", // nieuw, nalezen
-    'be.c.bsn': "Twój numer rejestru krajowego: chroń go", // nieuw, nalezen
-    'be.c.bsn.b': "Przyjeżdżasz mieszkać w Belgii? Wtedy meldujesz się w gminie (gemeente), w której mieszkasz. Dostajesz kartę: dowód osobisty (eID) dla Belgów, kartę pobytu (verblijfskaart) dla innych. Jest na niej twój numer rejestru krajowego (rijksregisternummer). Nie ma cię jeszcze w rejestrze? Wtedy dostajesz bisnummer. Ten numer jest potrzebny do pracy: pracodawca o niego zapyta. Samej karty nigdy nie oddawaj pracodawcy. Przeprowadzasz się? Zgłoś to w gminie w ciągu 8 dni roboczych. Do stron urzędów logujesz się przez itsme albo eID: nigdy nikomu nie dawaj swoich kodów. Szybko zapisz się do kasy chorych (ziekenfonds). To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.bsn.p': "Dlaczego potrzebuje pan / pani mojego numeru rejestru krajowego?", // nieuw, nalezen
-    'be.c.bsn.s': "Ktoś obcy proponuje ci pracę na WhatsAppie. Prosi o zdjęcie twojej karty pobytu i twój kod itsme. Co robisz?", // nieuw, nalezen
-    'be.c.bsn.o1': "Nigdy nie dajesz kodu itsme. Najpierw sprawdzasz, kim on jest.", // nieuw, nalezen
-    'be.c.bsn.o2': "Szybko wysyłasz wszystko, żeby dostać pracę.", // nieuw, nalezen
-    'be.c.bsn.o3': "Wysyłasz tylko zdjęcie karty, bez kodu itsme.", // nieuw, nalezen
-    'be.c.bsn.w': "Z twoim itsme albo kopią twojej karty inni mogą używać twojego nazwiska, na przykład do kredytów albo zasiłków. Prawdziwy pracodawca potrzebuje twojego numeru rejestru krajowego, ale nigdy kodu itsme.", // nieuw, nalezen
-    'be.c.housing': "Mieszkanie od pracodawcy", // nieuw, nalezen
+    'be.l.bsn': "Twój numer rejestru krajowego i dokumenty", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.bsn': "numer rejestru krajowego (twój numer w Belgii)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.identiteitsbewijs': "karta pobytu (dla osób, które nie są Belgami)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.zorgverzekering': "kasa chorych (mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.bsn.3': "Loguję się przez itsme albo moim eID.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.q': "Mogę zobaczyć twoją kartę pobytu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.a': "Tak, proszę. Jest na niej mój numer rejestru krajowego.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.borg': "kaucja za wynajem (huurwaarborg)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.inhouden': "potrącać (z wypłaty)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.housing.2': "Czy dostanę kaucję z powrotem?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.q': "Czynsz potrącamy z twojej wypłaty.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn': "Twój rijksregisternummer: chroń go", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.bsn.b': "Przyjeżdżasz mieszkać w Belgii? Wtedy meldujesz się w gminie (gemeente), w której mieszkasz. Dostajesz kartę: dowód osobisty (eID) dla Belgów, kartę pobytu (verblijfskaart) dla innych. Jest na niej twój numer rejestru krajowego (rijksregisternummer). Nie ma cię jeszcze w rejestrze? Wtedy dostajesz bisnummer. Ten numer jest potrzebny do pracy: pracodawca o niego zapyta. Samej karty nigdy nie oddawaj pracodawcy. Przeprowadzasz się? Zgłoś to w gminie w ciągu 8 dni roboczych. Do stron urzędów logujesz się przez itsme albo eID: nigdy nikomu nie dawaj swoich kodów. Szybko zapisz się do kasy chorych (ziekenfonds). To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.p': "Dlaczego potrzebuje pan/pani mojego numeru rejestru krajowego?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.bsn.s': "Ktoś obcy proponuje ci pracę na WhatsAppie. Prosi o zdjęcie twojej karty pobytu i twój kod itsme. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o1': "Nigdy nie dajesz kodu itsme. Najpierw sprawdzasz, kim on jest.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o2': "Szybko wysyłasz wszystko, żeby dostać pracę.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o3': "Wysyłasz tylko zdjęcie karty, bez kodu itsme.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.w': "Z twoim itsme albo kopią twojej karty inni mogą używać twojego nazwiska, na przykład do kredytów albo zasiłków. Prawdziwy pracodawca potrzebuje twojego numeru rejestru krajowego (rijksregisternummer), ale nigdy kodu itsme.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.housing': "Mieszkanie od pracodawcy", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.housing.b': "Pracodawca albo agencja pracy tymczasowej (interimkantoor) załatwia ci mieszkanie? Wtedy umowa najmu musi być oddzielna od umowy o pracę. Poproś o pisemną umowę najmu i potwierdzenie tego, co płacisz. Pracodawca może potrącać pieniądze z wypłaty tylko wtedy, gdy pozwala na to prawo: sprawdź to na swoim loonbrief. We Flandrii kaucja (huurwaarborg) to najwyżej 3 miesiące czynszu, na zablokowanym koncie bankowym na twoje nazwisko. Dostajesz ją z powrotem, gdy się wyprowadzasz, minus prawdziwe szkody. Zamelduj swój adres w gminie (gemeente). Niebezpieczne mieszkanie, groźby albo niesprawiedliwe koszty? CAW pomaga za darmo. Twoja praca się kończy? Poproś o radę, zanim opuścisz mieszkanie. To ogólne informacje. W twojej sytuacji zapytaj związek zawodowy, justitiehuis (bezpłatna porada prawna) albo Payoke.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.housing.p': "Czy mogę dostać potwierdzenie zapłaty?", // nieuw, nalezen
+    'be.c.housing.p': "Czy mogę dostać potwierdzenie zapłaty?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.housing.s': "Twoja praca się kończy. Agencja mówi: „Jutro musisz wyprowadzić się z domu.” Co robisz?", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.housing.o1': "Najpierw prosisz o radę justitiehuis albo związek zawodowy.", // nieuw, nalezen
-    'be.c.housing.o2': "Od razu się wyprowadzasz i zapominasz o kaucji.", // nieuw, nalezen
+    'be.c.housing.o1': "Najpierw prosisz o radę justitiehuis albo związek zawodowy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o2': "Od razu się wyprowadzasz i zapominasz o kaucji.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.housing.o3': "Zostajesz i przestajesz odpowiadać agencji.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.housing.w': "Umowa najmu ma własne zasady, oddzielne od twojej pracy. Jest w niej napisane, jak długo możesz jeszcze zostać. Bezpłatna porada pomaga poznać twoje prawa, także co do kaucji.", // nieuw, nalezen
+    'be.c.housing.w': "Umowa najmu ma własne zasady, oddzielne od twojej pracy. Jest w niej napisane, jak długo możesz jeszcze zostać. Bezpłatna porada pomaga poznać twoje prawa, także co do kaucji.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

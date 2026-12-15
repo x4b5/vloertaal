@@ -77,10 +77,10 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    "be.w.bhver": "EHBO’er (osoba, która w firmie udziela pierwszej pomocy)", // nieuw, nalezen
+    "be.w.bhver": "EHBO’er (osoba, która w firmie udziela pierwszej pomocy)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "Zgłaszaj każdy wypadek", // = c.accident
     "be.c.accident.b": "O każdym wypadku, nawet drobnym, powiedz przełożonemu albo EHBO’er (osobie, która w firmie udziela pierwszej pomocy). Pracujesz przez agencję pracy tymczasowej (interimkantoor)? Powiadom też agencję. W nagłym przypadku najpierw dzwoń pod 112. Pracodawca zgłasza wypadek swojemu ubezpieczycielowi od wypadków przy pracy (arbeidsongevallenverzekeraar): on płaci za leczenie. Poważny wypadek zgłasza się też do Toezicht op het Welzijn op het Werk. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.accident.p": "Mój kolega jest ranny. Gdzie jest EHBO’er?", // nieuw, nalezen
+    "be.c.accident.p": "Mój kolega jest ranny. Gdzie jest osoba od pierwszej pomocy?", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.accident.s": "Przy podnoszeniu nadwyrężasz sobie plecy. Boisz się, że stracisz pracę. Co robisz?", // = c.accident.s
     "be.c.accident.o1": "Zgłaszasz to przełożonemu tego samego dnia.", // = c.accident.o1
     "be.c.accident.o2": "Nic nie mówisz, żeby nie stracić pracy.", // = c.accident.o2

@@ -126,9 +126,9 @@ export const pl: Gloss = {
     "be.c.speakup.o1": "Mówisz koledze, co ci przeszkadza.", // = c.speakup.o1
     "be.c.speakup.o2": { m: "Milczysz i jesteś coraz bardziej zły.", f: "Milczysz i jesteś coraz bardziej zła.", x: "Milczysz i złościsz się coraz bardziej." }, // = c.speakup.o2
     "be.c.speakup.o3": "Skarżysz się na niego wszystkim innym kolegom.", // = c.speakup.o3
-    "be.c.speakup.w": "We Flandrii ludzie często mówią to ostrożnie, w spokojnej chwili, ale jednak mówią. Powiedzenie tego wcześnie i spokojnie pozwala zachować dobre relacje.", // nieuw, nalezen
+    "be.c.speakup.w": "We Flandrii ludzie często mówią to ostrożnie, w spokojnej chwili, ale jednak mówią. Powiedzenie tego wcześnie i spokojnie pozwala zachować dobre relacje.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "Powiedz, gdy skończysz, i pytaj, gdy coś jest niejasne", // = c.task
-    "be.c.task.b": "Przełożony często daje zadanie w kilku słowach i oczekuje, że powiesz, kiedy będzie gotowe. Mówienie „ja”, gdy czegoś nie rozumiesz, często prowadzi do błędów. Dopytanie albo prośba, żeby ktoś pokazał, jest tu normalne i nie jest niegrzeczne.", // nieuw, nalezen
+    "be.c.task.b": "Przełożony często daje zadanie w kilku słowach i oczekuje, że powiesz, kiedy będzie gotowe. Mówienie „ja”, gdy czegoś nie rozumiesz, często prowadzi do błędów. Dopytanie albo prośba, żeby ktoś pokazał, jest tu normalne i nie jest niegrzeczne.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task.p": "Gotowe! Co mam teraz robić?", // = c.task.p
     "be.c.task.s": { m: "Przełożony bardzo szybko tłumaczy zadanie. Zrozumiałeś tylko połowę. Co robisz?", f: "Przełożony bardzo szybko tłumaczy zadanie. Zrozumiałaś tylko połowę. Co robisz?", x: "Przełożony bardzo szybko tłumaczy zadanie. Rozumiesz tylko połowę. Co robisz?" }, // = c.task.s
     "be.c.task.o1": "Prosisz, żeby ci to jeszcze raz pokazano.", // = c.task.o1

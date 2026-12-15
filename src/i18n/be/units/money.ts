@@ -91,17 +91,17 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    'be.w.belastingdienst': "FOD Financiën (federalny urząd skarbowy)", // nieuw, nalezen
-    'be.w.terugbetalen': "dostać zwrot (pieniędzy)", // nieuw, nalezen
-    'be.c.letters.a': "Tak, przez MyMinfin. Dostanę zwrot pieniędzy.", // nieuw, nalezen
-    'be.c.letters': "Nie ignoruj listów", // nieuw, nalezen
-    'be.c.letters.b': "Nie ignoruj listów od FOD Financiën (podatki), gminy (gemeente), RVA ani OCMW. Wiele listów przychodzi też przez internet, do twojej skrzynki eBox. Poproś kogoś, komu ufasz, o pomoc w czytaniu. Zeznanie podatkowe (aangifte) składasz w MyMinfin, przez itsme albo eID. Często dostajesz gotową, wypełnioną propozycję: sprawdź ją dokładnie. FOD Financiën pomaga za darmo. Masz dzieci? Groeipakket to pieniądze na dzieci od rządu Flandrii. Problemy z pieniędzmi? OCMW i CAW pomagają za darmo. Porady o pieniądzach: wikifin.be. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen
-    'be.c.letters.p': "Przyszedł do mnie list. Możesz mi pomóc?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.letters.s': "Dostajesz list od FOD Financiën. Nie rozumiesz go. Co robisz?", // nieuw, nalezen
-    'be.c.letters.o1': "Prosisz kogoś, komu ufasz, o pomoc w czytaniu.", // nieuw, nalezen
-    'be.c.letters.o2': "Wkładasz go do szuflady i czekasz.", // nieuw, nalezen
-    'be.c.letters.o3': "Wyrzucasz go, bo to pewnie reklama.", // nieuw, nalezen
-    'be.c.letters.w': "W urzędowych listach często jest data, do której trzeba odpowiedzieć. Gdy odpowiesz na czas, problemy zwykle łatwiej rozwiązać. Może nawet dostaniesz zwrot pieniędzy.", // nieuw, nalezen
+    'be.w.belastingdienst': "FOD Financiën (federalny urząd skarbowy)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.terugbetalen': "dostać zwrot (pieniędzy)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.a': "Tak, przez MyMinfin. Dostanę zwrot pieniędzy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters': "Nie ignoruj listów", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.b': "Nie ignoruj listów od FOD Financiën (podatki), gminy (gemeente), RVA ani OCMW. Wiele listów przychodzi też przez internet, do twojej skrzynki eBox. Poproś kogoś, komu ufasz, o pomoc w czytaniu. Zeznanie podatkowe (aangifte) składasz w MyMinfin, przez itsme albo eID. Często dostajesz gotową, wypełnioną propozycję: sprawdź ją dokładnie. FOD Financiën pomaga za darmo. Masz dzieci? Groeipakket to pieniądze na dzieci od rządu Flandrii. Problemy z pieniędzmi? OCMW i CAW pomagają za darmo. Porady o pieniądzach: wikifin.be. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.p': "Przyszedł do mnie list. Możesz mi pomóc?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.s': "Dostajesz list od FOD Financiën. Nie rozumiesz go. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o1': "Prosisz kogoś, komu ufasz, o pomoc w czytaniu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o2': "Wkładasz go do szuflady i czekasz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o3': "Wyrzucasz go, bo to pewnie reklama.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.w': "W urzędowych listach często jest data, do której trzeba odpowiedzieć. Gdy odpowiesz na czas, problemy zwykle łatwiej rozwiązać. Może nawet dostaniesz zwrot pieniędzy.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

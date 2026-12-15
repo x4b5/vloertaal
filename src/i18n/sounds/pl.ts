@@ -45,19 +45,19 @@ const t: CultureTranslation = {
     'c.pbgk.a': 'Dobrze, ale jest mi zimno.',
     'c.pbgk.a.why': 'Pytanie, jak się masz: odpowiedź i jak się czujesz.',
     // The fourth lesson (5 December 2026): l.vowels.
-    'l.vowels': "i czy ie, o czy oo, e czy ee", // nieuw, nalezen
-    'w.kl.vis': "ryba", // nieuw, nalezen
-    'w.kl.vies': "brudny", // nieuw, nalezen
-    'w.kl.rok': "spódnica", // nieuw, nalezen
-    'w.kl.rook': "dym", // nieuw, nalezen
-    'w.kl.pen': "długopis", // nieuw, nalezen
-    'w.kl.peen': "marchew", // nieuw, nalezen
-    's.vowels.1': "Umyj ręce. Są brudne.", // nieuw, nalezen
-    's.vowels.2': "Widzę dym przy maszynie.", // nieuw, nalezen
-    's.vowels.3': "Masz dla mnie długopis?", // nieuw, nalezen
-    'c.vowels.q': "Co dziś jemy?", // nieuw, nalezen
-    'c.vowels.a': "Jemy rybę z marchewką i ziemniakami.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.vowels.a.why': "Pytanie, co jest na obiad: danie w kilku słowach.", // nieuw, nalezen
+    'l.vowels': "i czy ie, o czy oo, e czy ee", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vis': "ryba", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vies': "brudny", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rok': "spódnica", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rook': "dym", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.pen': "długopis", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.peen': "marchew", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.1': "Umyj ręce. Są brudne.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.2': "Widzę dym przy maszynie.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.3': "Masz dla mnie długopis?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.q': "Co dziś jemy?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a': "Jemy rybę z marchewką i ziemniakami.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a.why': "Pytanie, co dziś jemy: danie w kilku słowach.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Otwórz usta, trochę mniej niż przy „aa”. Język cofnij do tyłu. Mów krótko.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'Otwórz szeroko usta. Wargi są rozluźnione. Język leży nisko i płasko.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -68,7 +68,7 @@ const t: CultureTranslation = {
     'k.uitleg.o': 'Usta są otwarte. Wargi lekko zaokrąglone. Język jest z tyłu. Mów krótko.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.oo': 'Wargi są okrągłe. Usta półotwarte. Na końcu wargi robią się mniejsze.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.u': 'Wargi lekko zaokrąglone, nie napięte. Język z przodu. Mów krótko.', // nieuw, nalezen // nagelezen AI 28 nov
-    'k.uitleg.uu': 'Wargi okrągłe i napięte, jak do pocałunku. Język z przodu, jak przy „ie”.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'k.uitleg.uu': 'Wargi okrągłe i napięte, jak do pocałunku. Język z przodu, jak przy „ie”.', // nieuw, nalezen // nagelezen AI 15 dec
     'k.uitleg.oe': 'Zaokrąglij wargi i mocno wysuń je do przodu. Zostaje tylko mały otwór. Język jest cofnięty.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.eu': 'Usta są półotwarte. Wargi okrągłe, ale nie napięte. Język z przodu, jak przy „ee”.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ui': 'Zacznij z półotwartymi ustami i okrągłymi wargami. Potem zmniejsz otwór warg aż do „uu”. Wargi cały czas są okrągłe.', // nieuw, nalezen // nagelezen AI 28 nov

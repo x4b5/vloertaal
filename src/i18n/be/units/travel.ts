@@ -113,21 +113,21 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    "be.w.inchecken": "bilet", // nieuw, nalezen
-    "be.w.uitchecken": "bilet okresowy (abonament)", // nieuw, nalezen
-    "be.w.bankpas": "karta bankowa", // nieuw, nalezen
-    "be.w.reiskosten": "zwrot kosztów dojazdu do pracy (od pracodawcy)", // nieuw, nalezen
-    "be.s.transit.1": "W autobusie płacę kartą bankową.", // nieuw, nalezen
-    "be.s.transit.2": "Mam bilet okresowy na pociąg.", // nieuw, nalezen
-    "be.c.transit.a": "Nie, autobusem De Lijn. Zatrzymuje się pod drzwiami.", // nieuw, nalezen
+    "be.w.inchecken": "bilet", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.uitchecken": "bilet okresowy (abonament)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bankpas": "karta bankowa", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.reiskosten": "zwrot kosztów dojazdu do pracy (od pracodawcy)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.1": "W autobusie płacę kartą bankową.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.2": "Mam bilet okresowy na pociąg.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.a": "Nie, autobusem De Lijn. Zatrzymuje się pod drzwiami.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit": "Autobus, pociąg i koszty dojazdu", // = c.transit
-    "be.c.transit.b": "We Flandrii jeździsz autobusem albo tramwajem De Lijn i pociągiem NMBS. W autobusie nie zapłacisz gotówką: kup bilet w aplikacji albo zapłać kartą bankową w autobusie. Jeździsz do pracy codziennie? Wtedy bilet okresowy (abonnement) jest często tańszy. Jeździsz do pracy pociągiem? Wtedy pracodawca płaci część twojego biletu okresowego na pociąg. Przy autobusie, tramwaju albo rowerze zależy to od twojego sektora: zapytaj o to. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen
+    "be.c.transit.b": "We Flandrii jeździsz autobusem albo tramwajem De Lijn i pociągiem NMBS. W autobusie nie zapłacisz gotówką: kup bilet w aplikacji albo zapłać kartą bankową w autobusie. Jeździsz do pracy codziennie? Wtedy bilet okresowy (abonnement) jest często tańszy. Jeździsz do pracy pociągiem? Wtedy pracodawca płaci część twojego biletu okresowego na pociąg. Przy autobusie, tramwaju albo rowerze zależy to od twojej branży: zapytaj o to. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.transit.p": "Czy dostanę pieniądze za dojazd?", // = c.transit.p
-    "be.c.transit.s": "Codziennie jeździsz do pracy pociągiem. Kolega dostaje pieniądze na bilet okresowy, a ty nie. Co robisz?", // nieuw, nalezen
+    "be.c.transit.s": "Codziennie jeździsz do pracy pociągiem. Kolega dostaje pieniądze na bilet okresowy, a ty nie. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.o1": "Pytasz pracodawcę o pieniądze na pociąg.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.transit.o2": "Nic nie mówisz, bo to pewnie nie dla ciebie.", // = c.transit.o2
     "be.c.transit.o3": "Czekasz: dostają to tylko pracownicy z długą umową.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.transit.w": "Za pociąg pracodawca musi zapłacić część twojego biletu okresowego. Przy innych sposobach dojazdu zależy to od sektora. Pytanie o to jest normalne.", // nieuw, nalezen
+    "be.c.transit.w": "Za pociąg pracodawca musi zapłacić część twojego biletu okresowego. Przy innych sposobach dojazdu zależy to od branży. Pytanie o to jest normalne.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const ro: Gloss = {

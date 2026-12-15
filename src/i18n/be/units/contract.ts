@@ -299,52 +299,52 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-  'be.w.uitzendbureau': "agencja pracy tymczasowej (interimkantoor)", // nieuw, nalezen
-  'be.s.findwork.2': "Czy umowa jest na czas określony, czy nieokreślony?", // nieuw, nalezen
-  'be.w.oproepkracht': "w niepełnym wymiarze", // nieuw, nalezen
-  'be.w.proeftijd': "odszkodowanie za okres wypowiedzenia (twoja pensja za ten czas)", // nieuw, nalezen
-  'be.w.cao': "komisja parytetowa (ustala zasady w twojej branży)", // nieuw, nalezen
-  'be.s.contract.2': "Moja umowa się kończy. Kiedy dostanę swój C4?", // nieuw, nalezen
-  'be.s.contract.3': "Której komisji parytetowej podlegam?", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.w.uitzendkracht': "pracownik tymczasowy (interimkracht)", // nieuw, nalezen
-  'be.w.intercedent': "konsultant (twoja osoba kontaktowa w agencji)", // nieuw, nalezen
-  'be.s.agency.1': "Pracuję przez agencję pracy tymczasowej.", // nieuw, nalezen
-  'be.s.agency.2': "Czy jutro znowu dostanę umowę na jeden dzień?", // nieuw, nalezen
-  'be.w.zzper': "samozatrudniony (pracujesz na własny rachunek)", // nieuw, nalezen
-  'be.s.permit.2': "Pracuję na etacie czy na własny rachunek?", // nieuw, nalezen
-  'be.s.permit.3': "Pracuję w niepełnym wymiarze.", // nieuw, nalezen
-  'be.c.findwork': "Poproś o umowę na piśmie", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.findwork.b': "Zawsze proś o umowę na piśmie i kopię dla siebie. Umowa na czas określony (bepaalde tijd) albo w niepełnym wymiarze musi być na papierze, gdy zaczynasz. Przeczytaj ją przed podpisaniem albo poproś o pomoc kogoś, komu ufasz. Przed twoim pierwszym dniem pracodawca zgłasza cię do ubezpieczeń społecznych: to Dimona. Agencja pracy tymczasowej (interimkantoor) nie może żądać od ciebie pieniędzy za znalezienie pracy. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen
-  'be.c.findwork.p': "Mogę najpierw przeczytać umowę?", // nieuw, nalezen
-  'be.c.findwork.s': "Nowy pracodawca mówi: „Podpisz tu teraz. Przeczytasz później.” Co robisz?", // nieuw, nalezen
-  'be.c.findwork.o1': "Prosisz o czas na przeczytanie albo o kopię.", // nieuw, nalezen
-  'be.c.findwork.o2': "Szybko podpisujesz, żeby nie stracić pracy.", // nieuw, nalezen
-  'be.c.findwork.o3': "Podpisujesz, a potem prosisz o kopię.", // nieuw, nalezen
-  'be.c.findwork.w': "W umowie jest napisane, ile zarabiasz i jakie masz prawa. Dobry pracodawca daje ci czas na przeczytanie. Możesz pytać o wszystko, czego nie rozumiesz.", // nieuw, nalezen
-  'be.c.contract': "Nie ma okresu próbnego, ale jest okres wypowiedzenia", // nieuw, nalezen
-  'be.c.contract.b': "Dawnego okresu próbnego (proeftijd) już nie ma. Od początku masz okres wypowiedzenia (opzegtermijn). W pierwszych miesiącach jest krótki. Pracodawca chce zakończyć współpracę? Wtedy daje ci wypowiedzenie na piśmie albo płaci ci pensję za ten czas (opzegvergoeding). Pracujesz w niepełnym wymiarze w zmiennych godzinach? Grafik (uurrooster) dostajesz z wyprzedzeniem: zwykle 7 dni roboczych wcześniej. Twoja branża może to skrócić, ale nie poniżej 3. Zasady twojej branży ustala jej komisja parytetowa (paritair comité). Twoja praca się kończy? Poproś o swój C4: potrzebujesz go do zasiłku dla bezrobotnych. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen
-  'be.c.contract.p': "Jak długi jest mój okres wypowiedzenia? I czy dostanę swój C4?", // nieuw, nalezen
-  'be.c.contract.s': "Po trzech tygodniach szef mówi: „To nie działa. Jutro już nie przychodź. Jesteś jeszcze na okresie próbnym”. Co jest prawdą?", // nieuw, nalezen
-  'be.c.contract.o1': "Nie ma okresu próbnego: dostajesz wypowiedzenie albo pensję.", // nieuw, nalezen
-  'be.c.contract.o2': "W pierwszych tygodniach szef może cię od razu zwolnić.", // nieuw, nalezen
-  'be.c.contract.o3': "Nic nie dostajesz, bo pracujesz dopiero trzy tygodnie.", // nieuw, nalezen
-  'be.c.contract.w': "Dawnego okresu próbnego już nie ma. Także w pierwszych miesiącach dostajesz okres wypowiedzenia albo pensję za ten czas. Poproś też o swój C4. Nie wiesz na pewno? Zapytaj związek zawodowy.", // nieuw, nalezen
-  'be.c.agency': "Agencja jest twoim pracodawcą", // nieuw, nalezen
+  'be.w.uitzendbureau': "agencja pracy tymczasowej (interimkantoor)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.findwork.2': "Czy umowa jest na czas określony, czy nieokreślony?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepkracht': "w niepełnym wymiarze", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.proeftijd': "odszkodowanie za okres wypowiedzenia (twoja pensja za ten czas)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.cao': "komisja parytetowa (ustala zasady w twojej branży)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.2': "Moja umowa się kończy. Kiedy dostanę swój C4?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.3': "Której komisji parytetowej podlegam?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uitzendkracht': "pracownik tymczasowy (interimkracht)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.intercedent': "konsultant (twoja osoba kontaktowa w agencji)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.1': "Pracuję przez agencję pracy tymczasowej.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.2': "Czy jutro znowu dostanę umowę na jeden dzień?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zzper': "samozatrudniony (pracujesz na własny rachunek)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.2': "Pracuję na etacie czy na własny rachunek?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.3': "Pracuję w niepełnym wymiarze.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork': "Poproś o umowę na piśmie", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.b': "Zawsze proś o umowę na piśmie i kopię dla siebie. Umowa na czas określony (bepaalde tijd) albo w niepełnym wymiarze musi być na papierze, gdy zaczynasz. Przeczytaj ją przed podpisaniem albo poproś o pomoc kogoś, komu ufasz. Przed twoim pierwszym dniem pracodawca zgłasza cię do ubezpieczeń społecznych: to Dimona. Agencja pracy tymczasowej (interimkantoor) nie może żądać od ciebie pieniędzy za znalezienie pracy. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.p': "Mogę najpierw przeczytać umowę?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.s': "Nowy pracodawca mówi: „Podpisz tu teraz. Przeczytasz później.” Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o1': "Prosisz o czas na przeczytanie albo o kopię.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o2': "Szybko podpisujesz, żeby nie stracić pracy.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o3': "Podpisujesz, a potem prosisz o kopię.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.w': "W umowie jest napisane, ile zarabiasz i jakie masz prawa. Dobry pracodawca daje ci czas na przeczytanie. Możesz pytać o wszystko, czego nie rozumiesz.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract': "Nie ma okresu próbnego, ale jest okres wypowiedzenia", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.b': "Dawnego okresu próbnego (proeftijd) już nie ma. Od początku masz okres wypowiedzenia (opzegtermijn). W pierwszych miesiącach jest krótki. Pracodawca chce zakończyć współpracę? Wtedy daje ci wypowiedzenie na piśmie albo płaci ci pensję za ten czas (opzegvergoeding). Pracujesz w niepełnym wymiarze w zmiennych godzinach? Grafik (uurrooster) dostajesz z wyprzedzeniem: zwykle 7 dni roboczych wcześniej. Twoja branża może to skrócić, ale nie poniżej 3. Zasady twojej branży ustala jej komisja parytetowa (paritair comité). Twoja praca się kończy? Poproś o swój C4: potrzebujesz go do zasiłku dla bezrobotnych. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.p': "Jak długi jest mój okres wypowiedzenia? I czy dostanę swój C4?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.s': "Po trzech tygodniach szef mówi: „To nie działa. Jutro już nie przychodź. Jesteś jeszcze na okresie próbnym”. Co jest prawdą?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o1': "Nie ma okresu próbnego: dostajesz wypowiedzenie albo pensję.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o2': "W pierwszych tygodniach szef może cię od razu zwolnić.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o3': "Nic nie dostajesz, bo pracujesz dopiero trzy tygodnie.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.w': "Dawnego okresu próbnego już nie ma. Także w pierwszych miesiącach dostajesz okres wypowiedzenia albo pensję za ten czas. Poproś też o swój C4. Nie wiesz na pewno? Zapytaj związek zawodowy.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency': "Agencja jest twoim pracodawcą", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.agency.b': "Jeśli pracujesz przez agencję pracy tymczasowej (interimkantoor), twoim pracodawcą jest agencja, a nie firma, w której pracujesz. Umowa i pensja są od agencji. Umowa musi być na piśmie najpóźniej 2 dni robocze po rozpoczęciu pracy. Masz prawo co najmniej do takiej samej pensji jak pracownicy firmy, którzy wykonują tę samą pracę. Rejestracja jest bezpłatna: agencja nigdy nie może żądać od ciebie pieniędzy. Wiele umów jednodniowych (dagcontracten) z rzędu wolno dawać tylko z ważnego powodu. Zapisuj swoje przepracowane godziny i sprawdzaj je na pasku wypłaty (loonbrief). To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.agency.p': "Na moim pasku wypłaty jest za mało godzin.", // nieuw, nalezen
-  'be.c.agency.s': "Na pasku wypłaty (loonbrief) są 32 godziny, a w rzeczywistości było ich 38. Co robisz?", // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.agency.p': "Na moim pasku wypłaty jest za mało godzin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.s': "Na pasku wypłaty (loonbrief) są 32 godziny, a w rzeczywistości było ich 38. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.agency.o1': "Pokazujesz agencji swoją listę godzin i prosisz o poprawkę.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.agency.o2': "Nic nie mówisz, bo to tylko 6 godzin.", // nieuw, nalezen
-  'be.c.agency.o3': "Prosisz szefa w firmie, w której pracujesz, żeby zapłacił za te 6 godzin.", // nieuw, nalezen
-  'be.c.agency.w': "Płaci ci agencja, więc to agencja musi poprawić błąd. Twoja własna lista dat i godzin pomaga. Pytanie o to jest twoim prawem.", // nieuw, nalezen
-  'be.c.permit': "Praca i integracja", // nieuw, nalezen
-  'be.c.permit.b': "Musisz przejść kurs integracyjny (inburgering)? We Flandrii prowadzi cię Agentschap Integratie en Inburgering. Powiedz pracodawcy i zapytaj wcześnie, czy lekcje niderlandzkiego da się pogodzić z twoim grafikiem (uurrooster). Nie wiesz na pewno, czy możesz tu pracować? Sprawdź to przed rozpoczęciem, na przykład w związku zawodowym. Pracodawca musi cię zgłosić przed pierwszym dniem (Dimona). Proszą cię o pracę na samozatrudnieniu (zelfstandige)? Samozatrudniony nie dostaje pensji, gdy choruje, ani zasiłku dla bezrobotnych. Najpierw poproś o radę. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen
-  'be.c.permit.p': "We wtorek mam lekcję niderlandzkiego. Czy mogą Państwo uwzględnić to w moim grafiku?", // nieuw, nalezen
-  'be.c.permit.s': "Zaczynasz nową pracę. Lekcja niderlandzkiego jest we wtorki rano, ale w grafiku pracujesz we wtorki. Co robisz?", // nieuw, nalezen
+  'be.c.agency.o2': "Nic nie mówisz, bo to tylko 6 godzin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o3': "Prosisz szefa w firmie, w której pracujesz, żeby zapłacił za te 6 godzin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.w': "Płaci ci agencja, więc to agencja musi poprawić błąd. Twoja własna lista dat i godzin pomaga. Pytanie o to jest twoim prawem.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit': "Praca i integracja", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.b': "Musisz przejść kurs integracyjny (inburgering)? We Flandrii prowadzi cię Agentschap Integratie en Inburgering. Powiedz pracodawcy i zapytaj wcześnie, czy lekcje niderlandzkiego da się pogodzić z twoim grafikiem (uurrooster). Nie wiesz na pewno, czy możesz tu pracować? Sprawdź to przed rozpoczęciem, na przykład w związku zawodowym. Pracodawca musi cię zgłosić przed pierwszym dniem (Dimona). Proszą cię o pracę na samozatrudnieniu (zelfstandige)? Samozatrudniony nie dostaje pensji, gdy choruje, ani zasiłku dla bezrobotnych. Najpierw poproś o radę. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.p': "We wtorek mam lekcję niderlandzkiego. Czy mogą Państwo uwzględnić to w moim grafiku?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.s': "Zaczynasz nową pracę. Lekcja niderlandzkiego jest we wtorki rano, ale w grafiku pracujesz we wtorki. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.permit.o1': "Mówisz przełożonemu i prosisz o zmianę grafiku.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o2': "Opuszczasz lekcję niderlandzkiego, bo praca jest najważniejsza.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.o3': "We wtorki zostajesz w domu i nic nie mówisz.", // nieuw, nalezen
-  'be.c.permit.w': "Integracja to też obowiązek. Wielu pracodawców pomaga, gdy wie o tym wcześnie. Twój opiekun w Agentschap też może pomóc pogodzić lekcje z pracą.", // nieuw, nalezen
+  'be.c.permit.o3': "We wtorki zostajesz w domu i nic nie mówisz.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.w': "Integracja to też obowiązek. Wielu pracodawców pomaga, gdy wie o tym wcześnie. Twój opiekun w Agentschap też może pomóc pogodzić lekcje z pracą.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

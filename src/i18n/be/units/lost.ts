@@ -218,37 +218,37 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-  'be.w.ww': "C4 (papier od pracodawcy, gdy kończy się twoja praca)", // nieuw, nalezen
-  'be.w.uwv': "RVA (krajowy urząd, który decyduje o zasiłku dla bezrobotnych)", // nieuw, nalezen
-  'be.s.ww.1': "Rejestruję się w VDAB.", // nieuw, nalezen
-  'be.c.ww.a': "Proszę o mój C4 i idę do związku zawodowego.", // nieuw, nalezen
-  'be.s.jobends.2': "Pytam o radę w justitiehuis.", // nieuw, nalezen
-  'be.s.jobends.3': "Pytam mój ziekenfonds, czy moje ubezpieczenie trwa dalej.", // nieuw, nalezen
+  'be.w.ww': "C4 (papier od pracodawcy, gdy kończy się twoja praca)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uwv': "RVA (krajowy urząd, który decyduje o zasiłku dla bezrobotnych)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.ww.1': "Rejestruję się w VDAB.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.a': "Proszę o mój C4 i idę do związku zawodowego.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.2': "Pytam o radę w justitiehuis.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.3': "Pytam mój ziekenfonds, czy moje ubezpieczenie trwa dalej.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.s.newjob.2': 'Zachowuję moje paski wypłaty.',
-  'be.c.ww': "Zasiłek dla bezrobotnych", // nieuw, nalezen
-  'be.c.ww.b': end("Nie masz już pracy? Pracodawca daje ci C4, najpóźniej w ostatnim dniu pracy. Od razu zarejestruj się w VDAB jako osoba szukająca pracy. Potem złóż wniosek o zasiłek przez związek zawodowy (ABVV, ACV albo ACLVB) albo przez HVW, jeśli nie jesteś członkiem związku. Nie składasz go w samym RVA: RVA decyduje. Najpierw musisz przepracować wystarczająco długo. Zasiłek jest ograniczony w czasie: jak długo, zależy od czasu twojej pracy. Odejście z pracy było twoją decyzją, bez ważnego powodu? Wtedy zwykle przez jakiś czas nie dostajesz zasiłku.", plBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.ww.p': "Chcę złożyć wniosek o zasiłek. Co mam zrobić?", // nieuw, nalezen
+  'be.c.ww': "Zasiłek dla bezrobotnych", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.b': end("Nie masz już pracy? Pracodawca daje ci C4, najpóźniej w ostatnim dniu pracy. Od razu zarejestruj się w VDAB jako osoba szukająca pracy. Potem złóż wniosek o zasiłek przez związek zawodowy (ABVV, ACV albo ACLVB) albo przez HVW, jeśli nie jesteś członkiem związku. Nie składasz go w samym RVA: RVA decyduje. Najpierw musisz przepracować wystarczająco długo. Zasiłek jest ograniczony w czasie: jak długo, zależy od czasu twojej pracy. Odejście z pracy było twoją decyzją, bez ważnego powodu? Wtedy zwykle przez jakiś czas nie dostajesz zasiłku.", plBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.p': "Chcę złożyć wniosek o zasiłek. Co mam zrobić?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.s': { m: 'Jesteś zły na swoją pracę i chcesz się dziś zwolnić. Co jest mądre?', f: 'Jesteś zła na swoją pracę i chcesz się dziś zwolnić. Co jest mądre?', x: 'Twoja praca cię złości i chcesz się dziś zwolnić. Co jest mądre?' },
   'be.c.ww.o1': 'Najpierw prosisz o radę, zanim odejdziesz z pracy.',
-  'be.c.ww.o2': "Zwalniasz się dzisiaj: zasiłek i tak dostaniesz.", // nieuw, nalezen
+  'be.c.ww.o2': "Zwalniasz się dzisiaj: zasiłek i tak dostaniesz.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.o3': 'Przestajesz przychodzić do pracy i nic nie mówisz.',
-  'be.c.ww.w': "Zwolnienie się może cię kosztować zasiłek na jakiś czas. Rozmowa najpierw z przełożonym, związkiem zawodowym albo justitiehuis może pomóc znaleźć lepsze wyjście.", // nieuw, nalezen
+  'be.c.ww.w': "Zwolnienie się może cię kosztować zasiłek na jakiś czas. Rozmowa najpierw z przełożonym, związkiem zawodowym albo justitiehuis może pomóc znaleźć lepsze wyjście.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends': "Kończy się praca: co jeszcze się kończy?",
-  'be.c.jobends.b': end("Kiedy twoja praca się kończy, sprawdź końcowe rozliczenie (eindafrekening) i poproś o C4. Jesteś pracownikiem umysłowym (bediende)? Wtedy dostajesz wynagrodzenie urlopowe z ostatnią pensją. Pracownikiem fizycznym (arbeider)? Wtedy dostajesz je w następnym roku z kasy urlopowej (vakantiekas). Mieszkanie albo bus przez agencję mogą skończyć się w tym samym czasie. Twoja umowa najmu ma własne zasady: poproś o radę, zanim wyprowadzisz się z mieszkania. Ubezpieczenie na leczenie masz przez swój ziekenfonds. Z zasiłkiem dla bezrobotnych zwykle zachowujesz ubezpieczenie. Przeprowadzasz się? Zgłoś to w gminie (gemeente) w ciągu 8 dni roboczych. Wracasz do swojego kraju? Zapytaj swój ziekenfonds.", plBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.jobends.b': end("Kiedy twoja praca się kończy, sprawdź końcowe rozliczenie (eindafrekening) i poproś o C4. Jesteś pracownikiem umysłowym (bediende)? Wtedy dostajesz wynagrodzenie urlopowe z ostatnią pensją. Pracownikiem fizycznym (arbeider)? Wtedy dostajesz je w następnym roku z kasy urlopowej (vakantiekas). Mieszkanie albo bus przez agencję mogą skończyć się w tym samym czasie. Twoja umowa najmu ma własne zasady: poproś o radę, zanim wyprowadzisz się z mieszkania. Ubezpieczenie na leczenie masz przez swój ziekenfonds. Z zasiłkiem dla bezrobotnych zwykle zachowujesz ubezpieczenie. Przeprowadzasz się? Zgłoś to w gminie (gemeente) w ciągu 8 dni roboczych. Wracasz do swojego kraju? Zapytaj swój ziekenfonds.", plBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends.p': "Kiedy dostanę rozliczenie końcowe?",
-  'be.c.jobends.s': "Twoja praca kończy się w piątek. Agencja załatwia ci też pokój. Co robisz?", // nieuw, nalezen
-  'be.c.jobends.o1': "Pytasz, co jest w umowie najmu, i prosisz o radę.", // nieuw, nalezen
-  'be.c.jobends.o2': "Wyprowadzasz się z pokoju w piątek, bo praca się kończy.", // nieuw, nalezen
-  'be.c.jobends.o3': "Zostajesz i z nikim o tym nie rozmawiasz.", // nieuw, nalezen
+  'be.c.jobends.s': "Twoja praca kończy się w piątek. Agencja załatwia ci też pokój. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o1': "Pytasz, co jest w umowie najmu, i prosisz o radę.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o2': "Wyprowadzasz się z pokoju w piątek, bo praca się kończy.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o3': "Zostajesz i z nikim o tym nie rozmawiasz.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends.w': "Twoja umowa najmu jest oddzielna od umowy o pracę. Jest w niej napisane, jak długo możesz zostać. Justitiehuis może dać ci pierwszą bezpłatną poradę.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.newjob': 'Szukanie nowej pracy',
   'be.c.newjob.b': end("Zanim odejdziesz, poproś o referencje (referentie). Zachowaj swoje paski wypłaty (loonbrieven), umowę i C4. Zaktualizuj CV. Szukaj pracy w VDAB (vdab.be) i w agencjach pracy tymczasowej (interimkantoren). Nigdy nie płać, żeby dostać pracę.", plBase, 'abuse'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.newjob.p': 'Czy mogę podać pana/panią jako osobę do referencji?',
   'be.c.newjob.s': 'Ktoś proponuje ci pracę, ale najpierw musisz zapłacić 300 euro „za pracę”. Co robisz?',
-  'be.c.newjob.o1': "Nie płacisz. Szukasz prawdziwej agencji.", // nieuw, nalezen
+  'be.c.newjob.o1': "Nie płacisz. Szukasz prawdziwej agencji.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.o2': 'Płacisz, bo dobra praca jest tego warta.',
   'be.c.newjob.o3': 'Płacisz połowę teraz, a resztę później.',
-  'be.c.newjob.w': "Żądanie pieniędzy za pracę to sygnał ostrzegawczy. Agencja pracy tymczasowej nie może brać od ciebie pieniędzy za znalezienie pracy. Pracy możesz też szukać w VDAB.", // nieuw, nalezen
+  'be.c.newjob.w': "Żądanie pieniędzy za pracę to sygnał ostrzegawczy. Agencja pracy tymczasowej nie może żądać od ciebie pieniędzy za znalezienie pracy. Pracy możesz też szukać w VDAB.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const ro: Gloss = {

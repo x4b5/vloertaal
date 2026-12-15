@@ -251,44 +251,44 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-  'be.l.nextstep': "Dalsza nauka po szkole", // nieuw, nalezen
+  'be.l.nextstep': "Dalsza nauka po szkole", // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.waarderen': "uzyskać uznanie (dyplomu)", // nieuw, nalezen // nagelezen AI ronde 3
   'be.w.bijbaan': "praca studencka (dorywcza praca w czasie nauki)", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.meeloopdag': "praktyka zapoznawcza (krótka wizyta, żeby zobaczyć pracę)", // nieuw, nalezen
-  'be.w.niveau2': "szkoła średnia (dla młodzieży, mniej więcej do 18 lat)", // nieuw, nalezen
-  'be.w.startkwalificatie': "edukacja dorosłych (szkoła dla dorosłych, w CVO)", // nieuw, nalezen
-  'be.w.bbl': "nauka dualna (uczysz się w firmie i w szkole)", // nieuw, nalezen
-  'be.w.doorstromen': "kurs VDAB (szkolenie do zawodu)", // nieuw, nalezen
-  'be.w.aanmelden': "zapisać się (do szkoły albo na kurs)", // nieuw, nalezen
-  'be.w.opendag': "dzień otwarty (możesz odwiedzić szkołę)", // nieuw, nalezen
-  'be.s.nextstep.1': "Chcę zdobyć świadectwo szkoły średniej.", // nieuw, nalezen
-  'be.s.nextstep.3': "Kiedy jest dzień otwarty?", // nieuw, nalezen
-  'be.c.nextstep.q': "Co chcesz robić dalej?", // nieuw, nalezen
-  'be.c.nextstep.a': "Wybieram naukę dualną. Wtedy pracuję i się uczę.", // nieuw, nalezen
-  'be.c.diploma': "Twój dyplom się liczy", // nieuw, nalezen
-  'be.c.diploma.b': "Masz dyplom z innego kraju? Możesz poprosić NARIC-Vlaanderen o jego uznanie. NARIC porównuje go z dyplomem flamandzkim. Uznani uchodźcy za to nie płacą. Do niektórych zawodów, na przykład pielęgniarki, potrzebne jest dodatkowe uznanie. Szkolenie jest obowiązkowe w twojej pracy? Wtedy pracodawca musi za nie zapłacić i liczy się ono jako czas pracy. Wielu pracowników ma też prawo do kilku dni szkoleń co roku. O kursy zapytaj przełożonego albo VDAB. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen
-  'be.c.diploma.p': "Czy są dla mnie jakieś kursy?", // nieuw, nalezen
-  'be.c.diploma.s': "Pracodawca mówi, że musisz zrobić obowiązkowe szkolenie BHP w sobotę, bez zapłaty. Co jest prawdą?", // nieuw, nalezen
-  'be.c.diploma.o1': "Płaci za nie pracodawca i jest to czas pracy.", // nieuw, nalezen
-  'be.c.diploma.o2': "Szkolenia są zawsze w twoim wolnym czasie.", // nieuw, nalezen
-  'be.c.diploma.o3': "Za szkolenie musisz zapłacić z własnej kieszeni.", // nieuw, nalezen
-  'be.c.diploma.w': "Jeśli szkolenie jest obowiązkowe w twojej pracy, płaci pracodawca i liczy się ono jako czas pracy. Jeśli to nie jest jasne, poproś o radę.", // nieuw, nalezen
-  'be.c.mychoice': "Twoje mocne strony się liczą", // nieuw, nalezen
-  'be.c.mychoice.b': "Co dobrze ci wychodzi? Pomyśl o pracy, szkole i domu. Opieka nad rodziną, praca studencka (studentenjob) czy wolontariat też się liczą. Co lubisz, a czego nie? Nie wiesz na pewno, jaka praca do ciebie pasuje? Poproś o krótką praktykę zapoznawczą (snuffelstage) albo idź na dzień otwarty (opendeurdag). W szkole CLB za darmo pomaga ci wybrać. Dorośli mogą zapytać w VDAB.", // nieuw, nalezen
-  'be.c.mychoice.p': "Umiem dobrze dogadywać się z ludźmi. W domu dużo pomagam.", // nieuw, nalezen
-  'be.c.mychoice.s': "W szkole pytają: „Co ci dobrze wychodzi?”. Nie masz doświadczenia w płatnej pracy. Co mówisz?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.mychoice.o1': "Co dobrze robisz w domu, na przykład opiekę nad innymi.", // nieuw, nalezen
-  'be.c.mychoice.o2': "Że jeszcze nie wiesz, bo nie masz doświadczenia w pracy.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.mychoice.o3': "Że umiesz robić każdą pracę, wszystko.", // nieuw, nalezen
-  'be.c.mychoice.w': "Umiejętności z domu też się liczą. Opieka, planowanie i pomaganie to umiejętności, których potrzebują pracodawcy. Powiedz, co robisz, z przykładem.", // nieuw, nalezen
-  'be.c.nextstep': "Dyplom, także dla dorosłych", // nieuw, nalezen
-  'be.c.nextstep.b': "Do 18 lat musisz chodzić do szkoły (leerplicht). Od 15 albo 16 lat możesz też uczyć się w firmie i w szkole: nauka dualna (duaal leren). Masz więcej lat i jeszcze nie masz dyplomu? W edukacji dorosłych (volwassenenonderwijs), w CVO, nadal możesz zdobyć świadectwo szkoły średniej. Kiedyś nazywano to tweedekansonderwijs. Szukasz pracy? VDAB ma kursy do wielu zawodów. Dla osób szukających pracy wiele z nich jest za darmo. Idź na dzień otwarty (opendeurdag) i poproś VDAB o pomoc. Jeszcze w szkole? Zapytaj CLB.", // nieuw, nalezen
-  'be.c.nextstep.p': "Czy jako dorosła osoba mogę jeszcze zdobyć dyplom?", // nieuw, nalezen
-  'be.c.nextstep.s': "Masz 24 lata i nie masz świadectwa szkoły średniej. Chcesz lepszej pracy. Co robisz?", // nieuw, nalezen
-  'be.c.nextstep.o1': "Zapytaj VDAB albo CVO, jak zdobyć dyplom.", // nieuw, nalezen
-  'be.c.nextstep.o2': "Poczekaj: w wieku 24 lat jest już za późno na naukę.", // nieuw, nalezen
-  'be.c.nextstep.o3': "Weź jakąkolwiek pracę i na zawsze przestań się uczyć.", // nieuw, nalezen
-  'be.c.nextstep.w': "Dorośli też mogą się uczyć. W CVO możesz zdobyć dyplom. VDAB ma kursy do wielu zawodów, a dla szukających pracy wiele jest za darmo.", // nieuw, nalezen
+  'be.w.meeloopdag': "praktyka zapoznawcza (krótka wizyta, żeby zobaczyć pracę)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.niveau2': "szkoła średnia (dla młodzieży, mniej więcej do 18 lat)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.startkwalificatie': "edukacja dorosłych (szkoła dla dorosłych, w CVO)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bbl': "nauka dualna (uczysz się w firmie i w szkole)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorstromen': "kurs VDAB (szkolenie do zawodu)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.aanmelden': "zapisać się (do szkoły albo na kurs)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opendag': "dzień otwarty (możesz odwiedzić szkołę)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.nextstep.1': "Chcę zdobyć świadectwo szkoły średniej.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.nextstep.3': "Kiedy jest dzień otwarty?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.q': "Co chcesz robić dalej?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.a': "Wybieram naukę dualną. Wtedy pracuję i się uczę.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma': "Twój dyplom się liczy", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.b': "Masz dyplom z innego kraju? Możesz poprosić NARIC-Vlaanderen o jego uznanie. NARIC porównuje go z dyplomem flamandzkim. Uznani uchodźcy za to nie płacą. Do niektórych zawodów, na przykład pielęgniarki, potrzebne jest dodatkowe uznanie. Szkolenie jest obowiązkowe w twojej pracy? Wtedy pracodawca musi za nie zapłacić i liczy się ono jako czas pracy. Wielu pracowników ma też prawo do kilku dni szkoleń co roku. O kursy zapytaj przełożonego albo VDAB. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.p': "Czy są dla mnie jakieś kursy?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.s': "Pracodawca mówi, że musisz zrobić obowiązkowe szkolenie BHP w sobotę, bez zapłaty. Co jest prawdą?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o1': "Płaci za nie pracodawca i jest to czas pracy.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o2': "Szkolenia są zawsze w twoim wolnym czasie.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.o3': "Za szkolenie musisz zapłacić z własnej kieszeni.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.diploma.w': "Jeśli szkolenie jest obowiązkowe w twojej pracy, płaci pracodawca i liczy się ono jako czas pracy. Jeśli to nie jest jasne, poproś o radę.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice': "Twoje mocne strony się liczą", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.b': "Co dobrze ci wychodzi? Pomyśl o pracy, szkole i domu. Opieka nad rodziną, praca studencka (studentenjob) czy wolontariat też się liczą. Co lubisz, a czego nie? Nie wiesz na pewno, jaka praca do ciebie pasuje? Poproś o krótką praktykę zapoznawczą (snuffelstage) albo idź na dzień otwarty (opendeurdag). W szkole CLB za darmo pomaga ci wybrać. Dorośli mogą zapytać w VDAB.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.p': "Umiem dobrze dogadywać się z ludźmi. W domu dużo pomagam.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.s': "W szkole pytają: „Co ci dobrze wychodzi?”. Nie masz doświadczenia w płatnej pracy. Co mówisz?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o1': "Co dobrze robisz w domu, na przykład opiekę nad innymi.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o2': "Że jeszcze nie wiesz, bo nie masz doświadczenia w pracy.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.o3': "Że umiesz robić każdą pracę, wszystko.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.mychoice.w': "Umiejętności z domu też się liczą. Opieka, planowanie i pomaganie to umiejętności, których potrzebują pracodawcy. Powiedz, co robisz, z przykładem.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep': "Dyplom, także dla dorosłych", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.b': "Do 18 lat musisz chodzić do szkoły (leerplicht). Od 15 albo 16 lat możesz też uczyć się w firmie i w szkole: nauka dualna (duaal leren). Masz więcej lat i jeszcze nie masz dyplomu? W edukacji dorosłych (volwassenenonderwijs), w CVO, nadal możesz zdobyć świadectwo szkoły średniej. Kiedyś nazywano to tweedekansonderwijs. Szukasz pracy? VDAB ma kursy do wielu zawodów. Dla osób szukających pracy wiele z nich jest za darmo. Idź na dzień otwarty (opendeurdag) i poproś VDAB o pomoc. Jeszcze w szkole? Zapytaj CLB.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.p': "Czy jako dorosła osoba mogę jeszcze zdobyć dyplom?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.s': "Masz 24 lata i nie masz świadectwa szkoły średniej. Chcesz lepszej pracy. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o1': "Zapytaj VDAB albo CVO, jak zdobyć dyplom.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o2': "Poczekaj: w wieku 24 lat jest już za późno na naukę.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.o3': "Weź jakąkolwiek pracę i na zawsze przestań się uczyć.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.nextstep.w': "Dorośli też mogą się uczyć. W CVO możesz zdobyć dyplom. VDAB ma kursy do wielu zawodów, a dla szukających pracy wiele jest za darmo.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

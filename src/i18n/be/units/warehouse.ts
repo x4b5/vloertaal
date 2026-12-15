@@ -71,7 +71,7 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    "be.c.direct": "Ostrożne słowa, jasna prośba", // nieuw, nalezen
+    "be.c.direct": "Ostrożne słowa, jasna prośba", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.b": "Flamandzcy koledzy często mówią ostrożnie, na przykład „Zou je die doos daar willen zetten?”. To często i tak jasna prośba: zrób to. Niektórzy koledzy są bardzo bezpośredni, na przykład „Dat is fout”. Zwykle nie chcą być niegrzeczni. Ty też możesz mówić, co myślisz, jeśli mówisz uprzejmie.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.direct.p": "Dobrze, to jak trzeba to zrobić?", // = c.direct.p
     "be.c.direct.s": "Kolega mówi: „Nee, dat is fout. Die doos moet daar.” Co robisz?", // = c.direct.s

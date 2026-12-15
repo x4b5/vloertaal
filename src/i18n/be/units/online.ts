@@ -77,14 +77,14 @@ export const tr: Gloss = {
 
 export const pl: Gloss = {
     'be.s.login.3': "Nikomu nie daję mojego kodu itsme.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.login': "Twoje logowanie jest tylko twoje", // nieuw, nalezen
-    'be.c.login.b': "Twoje hasło i twoje itsme są tylko dla ciebie. Nie dawaj ich nikomu, także pracodawcy ani koledze. Na wspólnym komputerze zawsze się wyloguj, kiedy skończysz. Odchodzisz na chwilę? Zablokuj ekran. Nie pamiętasz hasła? Poproś dział IT (ICT-afdeling) o nowe. Zasady korzystania z komputerów są różne w każdej firmie: zapytaj dział IT, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
-    'be.c.login.p': "Odchodzę na chwilę. Blokuję ekran.", // nieuw, nalezen
-    'be.c.login.s': "Przełożony prosi o twoje itsme i hasło, żeby szybko załatwić twoje papiery. Co robisz?", // nieuw, nalezen
-    'be.c.login.o1': { m: "Odmawiasz i logujesz się sam, a on pomaga.", f: "Odmawiasz i logujesz się sama, a on pomaga.", x: "Odmawiasz i logujesz się samodzielnie, a on pomaga." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.login.o2': "Dajesz je ten jeden raz, bo to twój szef.", // nieuw, nalezen
-    'be.c.login.o3': "Piszesz je na kartce, żeby mógł ich użyć później.", // nieuw, nalezen
-    'be.c.login.w': { m: "Z twoim itsme ktoś może zobaczyć i zmienić twoje sprawy podatkowe, zasiłki i papiery o zdrowiu. Jest tylko dla ciebie. Możesz zalogować się sam i pozwolić komuś pomóc.", f: "Z twoim itsme ktoś może zobaczyć i zmienić twoje sprawy podatkowe, zasiłki i papiery o zdrowiu. Jest tylko dla ciebie. Możesz zalogować się sama i pozwolić komuś pomóc.", x: "Z twoim itsme ktoś może zobaczyć i zmienić twoje sprawy podatkowe, zasiłki i papiery o zdrowiu. Jest tylko dla ciebie. Możesz zalogować się samodzielnie i pozwolić komuś pomóc." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'be.c.login': "Twoje logowanie jest tylko twoje", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.b': "Twoje hasło i twoje itsme są tylko dla ciebie. Nie dawaj ich nikomu, także pracodawcy ani koledze. Na wspólnym komputerze zawsze się wyloguj, kiedy skończysz. Odchodzisz na chwilę? Zablokuj ekran. Nie pamiętasz hasła? Poproś dział IT (ICT-afdeling) o nowe. Zasady korzystania z komputerów są różne w każdej firmie: zapytaj dział IT, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.p': "Odchodzę na chwilę. Blokuję ekran.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.s': "Przełożony prosi o twój kod itsme i hasło, żeby szybko załatwić twoje papiery. Co robisz?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.login.o1': { m: "Odmawiasz i logujesz się sam, a on pomaga.", f: "Odmawiasz i logujesz się sama, a on pomaga.", x: "Odmawiasz i logujesz się samodzielnie, a on pomaga." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o2': "Dajesz je ten jeden raz, bo to twój szef.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o3': "Piszesz je na kartce, żeby mógł ich użyć później.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.w': { m: "Z twoim itsme ktoś może zobaczyć i zmienić twoje sprawy podatkowe, zasiłki i papiery o zdrowiu. Jest tylko dla ciebie. Możesz zalogować się sam i pozwolić komuś pomóc.", f: "Z twoim itsme ktoś może zobaczyć i zmienić twoje sprawy podatkowe, zasiłki i papiery o zdrowiu. Jest tylko dla ciebie. Możesz zalogować się sama i pozwolić komuś pomóc.", x: "Z twoim itsme ktoś może zobaczyć i zmienić twoje sprawy podatkowe, zasiłki i papiery o zdrowiu. Jest tylko dla ciebie. Możesz zalogować się samodzielnie i pozwolić komuś pomóc." }, // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

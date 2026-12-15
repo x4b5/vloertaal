@@ -121,22 +121,22 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    'be.c.aihelp': "AI pomaga, człowiek sprawdza", // nieuw, nalezen
-    'be.c.aihelp.b': "Aplikacje AI i chatboty, takie jak ChatGPT, mogą tłumaczyć, wyjaśnić list albo pomóc napisać wiadomość. To przydatne. Ale AI czasem się myli, a mimo to brzmi bardzo pewnie. W ważnych sprawach, jak twoja umowa, wypłata, leki czy bezpieczeństwo, zawsze sprawdzaj odpowiedź u człowieka: u przełożonego, w dziale kadr, w związku zawodowym albo w justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen
-    'be.c.aihelp.p': "Czy to dobrze? Może pan / pani spojrzeć ze mną?", // nieuw, nalezen
-    'be.c.aihelp.s': "Pytasz chatbota o swoją umowę. Mówi, że nie dostajesz wynagrodzenia urlopowego (vakantiegeld). Co robisz?", // nieuw, nalezen
-    'be.c.aihelp.o1': "Prosisz dział kadr albo związek zawodowy o sprawdzenie.", // nieuw, nalezen
-    'be.c.aihelp.o2': "Wierzysz mu: chatbot brzmi bardzo pewnie.", // nieuw, nalezen
-    'be.c.aihelp.o3': "Nic nie mówisz i zapominasz o tym.", // nieuw, nalezen
-    'be.c.aihelp.w': "Chatbot może się mylić co do zasad i umów. W Belgii każdy pracownik zbiera wynagrodzenie urlopowe. Osoba, która zna zasady, może to sprawdzić.", // nieuw, nalezen
-    'be.c.aiprivate': "Pomyśl, zanim napiszesz", // nieuw, nalezen
-    'be.c.aiprivate.b': "To, co wpisujesz do chatbota, firma, która go zrobiła, może zapisać i wykorzystać. Dlatego nigdy nie wpisuj swojego numeru rejestru krajowego (rijksregisternummer), hasła ani danych bankowych. Nie wpisuj też imion ani zdjęć klientów, pacjentów czy kolegów, ani dokumentów z pracy: to dane osobowe, a chroni je prawo o prywatności (GDPR). Wielu pracodawców ma zasady dotyczące AI. Najpierw zapytaj, czy możesz używać go w pracy. Pytanie o twoją prywatność? Urząd ochrony danych (GBA) może pomóc. Niesprawiedliwe traktowanie, także przez aplikację? Unia może pomóc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
-    'be.c.aiprivate.p': "Czy mogę do tego użyć AI?", // nieuw, nalezen
-    'be.c.aiprivate.s': "Chcesz, żeby chatbot napisał raport o kliencie. W raporcie jest imię i adres klienta. Co robisz?", // nieuw, nalezen
-    'be.c.aiprivate.o1': "Najpierw pytasz i usuwasz imię oraz adres.", // nieuw, nalezen
-    'be.c.aiprivate.o2': "Wklejasz wszystko do chatbota: tak szybciej.", // nieuw, nalezen
-    'be.c.aiprivate.o3': "Wysyłasz raport znajomemu do sprawdzenia.", // nieuw, nalezen
-    'be.c.aiprivate.w': "Imiona i adresy to dane osobowe. Nie mogą tak po prostu trafić do innej firmy. Twój pracodawca wie, które aplikacje są dozwolone.", // nieuw, nalezen
+    'be.c.aihelp': "AI pomaga, człowiek sprawdza", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.b': "Aplikacje AI i chatboty, takie jak ChatGPT, mogą tłumaczyć, wyjaśnić list albo pomóc napisać wiadomość. To przydatne. Ale AI czasem się myli, a mimo to brzmi bardzo pewnie. W ważnych sprawach, jak twoja umowa, wypłata, leki czy bezpieczeństwo, zawsze sprawdzaj odpowiedź u człowieka: u przełożonego, w dziale kadr, w związku zawodowym albo w justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.p': "Czy to się zgadza? Może pan/pani ze mną na to zerknąć?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.aihelp.s': "Pytasz chatbota o swoją umowę. Mówi, że nie dostajesz wynagrodzenia urlopowego (vakantiegeld). Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o1': "Prosisz dział kadr albo związek zawodowy o sprawdzenie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o2': "Wierzysz mu: chatbot brzmi bardzo pewnie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o3': "Nic nie mówisz i zapominasz o tym.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.w': "Chatbot może się mylić co do zasad i umów. W Belgii każdy pracownik zbiera wynagrodzenie urlopowe. Osoba, która zna zasady, może to sprawdzić.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate': "Pomyśl, zanim napiszesz", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.b': "To, co wpisujesz do chatbota, firma, która go zrobiła, może zapisać i wykorzystać. Dlatego nigdy nie wpisuj swojego numeru rejestru krajowego (rijksregisternummer), hasła ani danych bankowych. Nie wpisuj też nazwisk ani zdjęć klientów, pacjentów czy kolegów, ani dokumentów z pracy: to dane osobowe, a chroni je prawo o prywatności (GDPR). Wielu pracodawców ma zasady dotyczące AI. Najpierw zapytaj, czy możesz używać go w pracy. Pytanie o twoją prywatność? Urząd ochrony danych (GBA) może pomóc. Niesprawiedliwe traktowanie, także przez aplikację? Unia może pomóc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.aiprivate.p': "Czy mogę do tego użyć AI?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.s': "Chcesz, żeby chatbot napisał raport o kliencie. W raporcie jest nazwisko i adres klienta. Co robisz?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.aiprivate.o1': "Najpierw pytasz i usuwasz nazwisko i adres.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.aiprivate.o2': "Wklejasz wszystko do chatbota: tak szybciej.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o3': "Wysyłasz raport znajomemu do sprawdzenia.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.w': "Nazwiska i adresy to dane osobowe. Nie mogą tak po prostu trafić do innej firmy. Twój pracodawca wie, które aplikacje są dozwolone.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const ro: Gloss = {

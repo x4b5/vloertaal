@@ -112,19 +112,19 @@ export const fr: Gloss = {
 
 export const pl: Gloss = {
     'be.l.apk': "Przegląd techniczny samochodu", // = l.apk
-    'be.w.apk': "przegląd techniczny (de keuring: oficjalne badanie, czy samochód jest bezpieczny na drodze, w keuringscentrum)", // nieuw, nalezen
-    'be.w.keurmeester': "diagnosta (de keurder: robi przegląd techniczny)", // nieuw, nalezen
+    'be.w.apk': "przegląd techniczny (de keuring: oficjalne badanie, czy samochód jest bezpieczny na drodze, w keuringscentrum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.keurmeester': "diagnosta (de keurder: robi przegląd techniczny)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.knipperlicht': "kierunkowskaz (światło, które miga, kiedy skręcasz)", // = w.knipperlicht
-    'be.s.apk.1': "Ten samochód jedzie jutro na przegląd.", // nieuw, nalezen
+    'be.s.apk.1': "Ten samochód jedzie jutro na przegląd.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.apk.2': "Prawy kierunkowskaz nie działa.", // = s.apk.2
     'be.c.apk': "Decyduje diagnosta, nie klient", // = c.apk
-    'be.c.apk.b': "W Belgii przegląd techniczny (de keuring) nie odbywa się w warsztacie, tylko w keuringscentrum. Przed keuring sprawdzasz samochód: wszystkie światła, opony, hamulce, wycieraczki i klakson. Zapisz, co jest nie tak, i naprawiaj tylko wtedy, gdy klient się zgadza. W keuringscentrum diagnosta (de keurder) decyduje, czy samochód przejdzie. Nigdy nie ukrywaj usterki i nigdy nie rób naprawy, która działa tylko na keuring: keuring jest po to, żeby samochody na drodze były bezpieczne. Samochód nie przeszedł? W keuringsbewijs (papierze z keuring) jest napisane, co trzeba naprawić, a po naprawie samochód wraca na herkeuring. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
-    'be.c.apk.p': "Co jest napisane na papierze z przeglądu?", // nieuw, nalezen
-    'be.c.apk.s': "Przed keuring klient mówi: „Proszę po prostu zrobić tak, żeby przeszedł. Nikt tego nie zobaczy”. Co robisz?", // nieuw, nalezen
+    'be.c.apk.b': "W Belgii przegląd techniczny (de keuring) nie odbywa się w warsztacie, tylko w keuringscentrum. Przed keuring sprawdzasz samochód: wszystkie światła, opony, hamulce, wycieraczki i klakson. Zapisz, co jest nie tak, i naprawiaj tylko wtedy, gdy klient się zgadza. W keuringscentrum diagnosta (de keurder) decyduje, czy samochód przejdzie. Nigdy nie ukrywaj usterki i nigdy nie rób naprawy, która działa tylko na keuring: keuring jest po to, żeby samochody na drodze były bezpieczne. Samochód nie przeszedł? W keuringsbewijs (papierze z keuring) jest napisane, co trzeba naprawić, a po naprawie samochód wraca na herkeuring. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.p': "Co jest napisane na papierze z przeglądu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.s': "Przed keuring klient mówi: „Proszę po prostu zrobić tak, żeby przeszedł. Nikt tego nie zobaczy”. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o1': "Odmów i powiedz przełożonemu.", // = c.apk.o1
-    'be.c.apk.o2': "Ukryj usterkę, tylko na keuring.", // nieuw, nalezen
+    'be.c.apk.o2': "Ukryj usterkę, tylko na keuring.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o3': "Zrób to: klient płaci.", // = c.apk.o3
-    'be.c.apk.w': "Keuring sprawdza, czy samochód jest bezpieczny. Ukryta usterka naraża kierowcę i innych ludzi.", // nieuw, nalezen
+    'be.c.apk.w': "Keuring sprawdza, czy samochód jest bezpieczny. Ukryta usterka naraża kierowcę i innych ludzi.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {

@@ -152,26 +152,26 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-  'be.w.arbowet': "ustawa o bezpieczeństwie i zdrowiu w pracy (Welzijnswet)", // nieuw, nalezen
-  'be.w.arbeidsinspectie': "inspekcja pracy (sprawdza zasady w pracy)", // nieuw, nalezen
-  'be.s.health.3': "Zgłaszam to do inspekcji.", // nieuw, nalezen
-  'be.w.juridischloket': "justitiehuis (pierwsza bezpłatna porada prawna)", // nieuw, nalezen
+  'be.w.arbowet': "ustawa o bezpieczeństwie i zdrowiu w pracy (Welzijnswet)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.arbeidsinspectie': "inspekcja pracy (sprawdza zasady w pracy)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.health.3': "Zgłaszam to do inspekcji.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.juridischloket': "justitiehuis (pierwsza bezpłatna porada prawna)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health': 'Przerwy i godziny pracy',
-  'be.c.health.b': end("Prawo chroni twoje bezpieczeństwo i zdrowie w pracy (Welzijnswet). Pracujesz dłużej niż 6 godzin? Wtedy masz przerwę. Jeśli twoja branża nie ma innej zasady, trwa ona co najmniej 15 minut. Zwykle pracujesz najwyżej 8 godzin dziennie i średnio 38 godzin w tygodniu. Twoja branża może mieć inne zasady. Pracodawca musi dać ci za darmo środki ochrony, na przykład buty ochronne albo rękawice. Niebezpieczna praca? Zgłoś to do Toezicht op het Welzijn op het Werk. Za długie godziny albo za niska pensja? Zgłoś to do Toezicht op de Sociale Wetten. Twoje nazwisko pozostaje tajne.", plBase, 'advice'), // nieuw, nalezen
+  'be.c.health.b': end("Prawo chroni twoje bezpieczeństwo i zdrowie w pracy (Welzijnswet). Pracujesz dłużej niż 6 godzin? Wtedy masz przerwę. Jeśli twoja branża nie ma innej zasady, trwa ona co najmniej 15 minut. Zwykle pracujesz najwyżej 8 godzin dziennie i średnio 38 godzin w tygodniu. Twoja branża może mieć inne zasady. Pracodawca musi dać ci za darmo środki ochrony, na przykład buty ochronne albo rękawice. Niebezpieczna praca? Zgłoś to do Toezicht op het Welzijn op het Werk. Za długie godziny albo za niska pensja? Zgłoś to do Toezicht op de Sociale Wetten. Twoje nazwisko pozostaje tajne.", plBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.p': { m: 'Nie miałem jeszcze przerwy.', f: 'Nie miałam jeszcze przerwy.', x: 'Wciąż czekam na przerwę.' },
-  'be.c.health.s': { m: "Pracujesz od 7 godzin bez przerwy. Przełożony prosi, żebyś pracował dalej. Co robisz?", f: "Pracujesz od 7 godzin bez przerwy. Przełożony prosi, żebyś pracowała dalej. Co robisz?", x: "Pracujesz od 7 godzin bez przerwy. Przełożony prosi cię o dalszą pracę. Co robisz?" }, // nieuw, nalezen
+  'be.c.health.s': { m: "Pracujesz od 7 godzin bez przerwy. Przełożony prosi, żebyś pracował dalej. Co robisz?", f: "Pracujesz od 7 godzin bez przerwy. Przełożony prosi, żebyś pracowała dalej. Co robisz?", x: "Pracujesz od 7 godzin bez przerwy. Przełożony prosi cię o dalszą pracę. Co robisz?" }, // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.o1': 'Mówisz, że teraz potrzebujesz przerwy.',
   'be.c.health.o2': 'Pracujesz dalej, a później robisz dłuższą przerwę.',
   'be.c.health.o3': 'Bez słowa wychodzisz z pracy do domu.',
-  'be.c.health.w': "Gdy pracujesz dłużej niż 6 godzin, przerwa wynika z prawa, to nie jest przysługa. Odpoczynek pomaga też pracować bezpiecznie.", // nieuw, nalezen
+  'be.c.health.w': "Gdy pracujesz dłużej niż 6 godzin, przerwa wynika z prawa, to nie jest przysługa. Odpoczynek pomaga też pracować bezpiecznie.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights': 'Dyskryminacja i zwolnienie',
-  'be.c.rights.b': end("Dyskryminacja w pracy jest zakazana, na przykład z powodu pochodzenia, religii, płci, wieku albo niepełnosprawności. Możesz ją bezpłatnie zgłosić do Unia. W sprawie flamandzkich służb, takich jak VDAB, zwracasz się do Vlaams Mensenrechteninstituut. Pracodawca może rozwiązać twoją umowę, ale musi dać ci okres wypowiedzenia (opzegtermijn) albo zapłacić ci pensję za ten czas (opzegvergoeding). Często możesz listem poleconym zapytać o powody. Kiedy twoja praca się kończy, dostajesz C4: potrzebujesz go do zasiłku dla bezrobotnych. Nie podpisuj papieru o zwolnieniu, którego nie rozumiesz. Najpierw poproś o pomoc związek zawodowy (ABVV, ACV albo ACLVB), przedstawiciela związku w firmie (syndicale afgevaardigde) albo justitiehuis.", plBase, 'abuse'), // nieuw, nalezen
+  'be.c.rights.b': end("Dyskryminacja w pracy jest zakazana, na przykład z powodu pochodzenia, religii, płci, wieku albo niepełnosprawności. Możesz ją bezpłatnie zgłosić do Unia. W sprawie flamandzkich służb, takich jak VDAB, zwracasz się do Vlaams Mensenrechteninstituut. Pracodawca może rozwiązać twoją umowę, ale musi dać ci okres wypowiedzenia (opzegtermijn) albo zapłacić ci pensję za ten czas (opzegvergoeding). Często możesz listem poleconym zapytać o powody. Kiedy twoja praca się kończy, dostajesz C4: potrzebujesz go do zasiłku dla bezrobotnych. Nie podpisuj papieru o zwolnieniu, którego nie rozumiesz. Najpierw poproś o pomoc związek zawodowy (ABVV, ACV albo ACLVB), przedstawiciela związku w firmie (syndicale afgevaardigde) albo justitiehuis.", plBase, 'abuse'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights.p': 'Najpierw chcę poprosić o radę.',
   'be.c.rights.s': 'Szef daje ci papier: „Podpisz dzisiaj, wtedy odejdziesz za porozumieniem.” Nie rozumiesz go dobrze. Co robisz?',
   'be.c.rights.o1': 'Jeszcze nie podpisujesz. Prosisz o czas i najpierw szukasz porady.',
   'be.c.rights.o2': 'Podpisujesz, bo szef mówi, że wszystko w porządku.',
   'be.c.rights.o3': 'Odkładasz papier i nigdy o nim nie rozmawiasz.',
-  'be.c.rights.w': "Jeśli podpiszesz, możesz stracić prawa: na przykład okres wypowiedzenia i na jakiś czas zasiłek dla bezrobotnych. Poproszenie o czas na poradę jest normalne i dozwolone.", // nieuw, nalezen
+  'be.c.rights.w': "Jeśli podpiszesz, możesz stracić prawa: na przykład okres wypowiedzenia i na jakiś czas zasiłek dla bezrobotnych. Poproszenie o czas na poradę jest normalne i dozwolone.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

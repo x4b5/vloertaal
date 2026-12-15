@@ -1,0 +1,272 @@
+{
+ "lang": "pl",
+ "oordelen": [
+  {
+   "id": "c.height.o1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.nearmiss.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.accident.p",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.bsn",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.bsn.w",
+   "vorm": "",
+   "oordeel": "verbeterd",
+   "beter": "Z twoim itsme albo kopią twojej karty inni mogą używać twojego nazwiska, na przykład do kredytów albo zasiłków. Prawdziwy pracodawca potrzebuje twojego numeru rejestru krajowego (rijksregisternummer), ale nigdy kodu itsme.",
+   "reden": "Het Nederlandse woord moet erin, maar 'twojego rijksregisternummer' is onnatuurlijk; de Poolse uitleg plus het woord tussen haakjes, zoals in be.c.aiprivate.b."
+  },
+  {
+   "id": "be.c.bsn.p",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.payslip.p",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.payslip.s",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.payslip.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.transit.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.transit.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.harvest.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.newjob.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.geen",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.vowels.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.because.3",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.safereason.3",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.thatswhy.a",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.complaint.a.why",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.oormerk",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.op",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "w.verdwaald",
+   "vorm": "",
+   "oordeel": "verbeterd",
+   "beter": "zagubiony (nie zna drogi)",
+   "reden": "Voor een persoon die de weg kwijt is zegt men 'zagubiony'; 'zgubiony' is vooral voor een ding."
+  },
+  {
+   "id": "s.dough.3",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.meat.a",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.handscanner.3",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.handscanner.a",
+   "vorm": "m",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.handscanner.a",
+   "vorm": "f",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.handscanner.a",
+   "vorm": "x",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.because.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.u.society",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.w.boete",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.w.bedrijfsarts",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.greetvisitor.p",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.checkfirst",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.athome.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.buffet",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "c.campsite.o2",
+   "vorm": "",
+   "oordeel": "terug",
+   "reden": "De oude tekst was goed: 'samodzielnie' vertaalt 'yourself', en de nieuwe laat dat juist weg."
+  },
+  {
+   "id": "c.restock.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.placement.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.council.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.council.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.police.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.login.s",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.aihelp.p",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.aiprivate.b",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.aiprivate.s",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.aiprivate.o1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "be.c.aiprivate.w",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "s.bike.1.past",
+   "vorm": "x",
+   "oordeel": "verbeterd",
+   "beter": "Droga do pracy przejechana rowerem.",
+   "reden": "Ook 'Dojazd do pracy był rowerem' is geen goed Pools; nu een neutrale voltooide vorm zoals de andere x-zinnen ('Koniec pracy zgłoszony szefowi')."
+  },
+  {
+   "id": "kjn.u.basis.1",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "kjn.u.basis.2",
+   "vorm": "",
+   "oordeel": "goed"
+  },
+  {
+   "id": "kjn.u.basis.3",
+   "vorm": "",
+   "oordeel": "goed"
+  }
+ ]
+}

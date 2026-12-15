@@ -95,18 +95,18 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    "be.w.pinnen": "płacić kartą", // nieuw, nalezen
-    "be.w.bonnetje": "paragon", // nieuw, nalezen
-    "be.s.checkout.1": "Płaci pan/pani kartą czy gotówką?", // nieuw, nalezen
-    "be.c.checkout.q": "Czy mogę tu zapłacić kartą?", // nieuw, nalezen
+    "be.w.pinnen": "płacić kartą", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "paragon", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "Płaci pan/pani kartą czy gotówką?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "Czy mogę tu zapłacić kartą?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "Dowód przy alkoholu i tytoniu", // = c.checkout
     "be.c.checkout.b": "Nie wolno sprzedawać piwa ani wina osobom poniżej 16 lat, a mocnych alkoholi ani tytoniu osobom poniżej 18: takie jest prawo. Nie wiesz, ile lat ma klient? Poproś o dowód (identiteitskaart). Przy tytoniu proś o dowód każdego, kto wygląda na mniej niż 25 lat. Nie ma dowodu albo jest za młody? Wtedy nie sprzedajesz i dalej mówisz uprzejmie. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.p": "Bez dowodu nie mogę tego sprzedać.", // = c.checkout.p
-    "be.c.checkout.s": "Młody chłopak chce kupić piwo. Wygląda na około 14 lat. Mówi, że ma 16, ale nie ma przy sobie dowodu. Co robisz?", // nieuw, nalezen
+    "be.c.checkout.s": "Młody chłopak chce kupić piwo. Wygląda na około 14 lat. Mówi, że ma 16, ale nie ma przy sobie dowodu. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o1": "Mówisz, że bez dowodu nie możesz sprzedać.", // = c.checkout.o1
     "be.c.checkout.o2": "Sprzedajesz, bo mówi, że ma 16 lat.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": "Sprzedajesz, ale tylko jedną puszkę.", // = c.checkout.o3
-    "be.c.checkout.w": "Bez dowodu nie możesz znać jego wieku. Sprzedaż piwa osobie poniżej 16 lat jest niezgodna z prawem, a sklep może dostać karę.", // nieuw, nalezen
+    "be.c.checkout.w": "Bez dowodu nie możesz znać jego wieku. Sprzedaż piwa osobie poniżej 16 lat jest niezgodna z prawem, a sklep może dostać karę.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {

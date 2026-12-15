@@ -3,6 +3,61 @@
 Alle bestanden in `src/i18n/` zijn met AI gemaakt. Zet `reviewed: true` pas als een moedertaalspreker
 het hele bestand heeft gecontroleerd. Hieronder de punten waar de vertaler zelf twijfelde.
 
+## Kritische controle 15 december 2026: de nieuwe teksten sinds 28 november
+
+Per taal leest een AI-lezer alle teksten met status `nieuw, nalezen` (±1.850 per taal, in 3 of 4 stukken).
+Elke voorgestelde wijziging wordt daarna door een tweede, onafhankelijke AI-lezer goedgekeurd, verbeterd
+of teruggestuurd. Gelezen teksten krijgen `// nieuw, nalezen // nagelezen AI 15 dec`; veranderde teksten
+`// nieuw, nalezen (AI-correctie 15 dec 2026)`. Een moedertaalspreker moet ze nog steeds nalezen.
+
+| Taal | gelezen | voorgesteld | fout (A) | twijfel/stijl (B) | tweede lezer: goed / verbeterd / terug | doorgevoerd |
+|---|---|---|---|---|---|---|
+| Pools | 1.844 | 52 | 4 | 48 | 48 / 3 / 1 | 51 |
+
+### Pools
+
+**Fout (A), verbeterd:**
+- `be.c.bsn`, `be.c.bsn.w`: het Nederlandse woord *rijksregisternummer* was wegvertaald; het staat er nu weer (in `.w` met de Poolse uitleg erbij).
+- `be.c.payslip.w`: *loonbrief* was wegvertaald als *pasek wypłaty*.
+- `c.thatswhy.a`: *trzeba* (men moet) werd *musisz* (je moet), zoals in het Nederlands.
+
+**Wat vaak terugkwam (B):**
+- **Gelijke woorden:** doos = *karton* (niet *pudło*), het vak = *przegródka* (niet *lokalizacja*, dat is de locatie), hoogwerker = *podnośnik koszowy*, sector = *branża*, *pan/pani* zonder spaties.
+- **Belgische rijen gelijkgetrokken met de Nederlandse:** `be.u.society`, `be.w.boete`, `be.c.aihelp.p`, `be.c.aiprivate.*` (*nazwisko*, niet *imię* = alleen voornaam), `be.c.accident.p` (*EHBO'er* stond onvertaald in de Poolse zin).
+- **Onnodig onpersoonlijk** (*trzeba*, *odpowiada się*) teruggezet naar "jij" in `be.c.council.*`, `be.c.police.w`, `be.c.payslip.s`.
+- **Betekenis scherper:** `w.op` (*skończyło się*, niet *skończony* = af), `w.verdwaald` (*zagubiony*), `w.oormerk` (bij een dier, geen oorbel), `c.complaint.a.why` (boze klant, geen slechte klant), `c.checkfirst` (*Nigdy* ontbrak), `s.dough.3` (dubbelzinnig).
+- `kjn.u.basis.1-3`: *Potrafię* werd *Umiem*/*Rozumiem*, zoals alle andere "Ik kan"-zinnen.
+- Teruggestuurd door de tweede lezer: `c.campsite.o2` (de oude tekst was goed).
+
+**Vragen voor een moedertaalspreker** (niet veranderd):
+- `s.haveandbe.3`: 'Ik ben nieuw' is 'Dopiero zaczynam' (ik begin pas): neutraal, maar de les gaat over 'ik ben'. Liever een man- en vrouwvorm 'Jestem nowy / Jestem nowa' met 'Dopiero zaczynam' als x-vorm?
+- `c.onetofour.a`: 'Jest nas czterech' (ook c.onetofour.q 'Jest was trzech?', c.onetofour.a.why en c.fivetoeight.a 'Jest nas ośmiu') is de mannelijke vorm; s.ninetotwelve.3 en s.fourteen.3 gebruiken 'dziesięcioro / szesnaścioro'. Voor een vrouw klopt 'czterech' niet. Overal de verzamelvorm (troje, czworo, ośmioro)?
+- `w.kantjes.lit`: De letterlijke uitleg 'zbiegać z tego małe brzegi' is in het Pools niet te volgen. Is 'obchodzić tylko brzeżki' duidelijker als letterlijke vertaling van 'de kantjes ervan aflopen'?
+- `be.c.contract.s`: 'To nie działa' zeg je in het Pools vooral over een apparaat. Is 'To się nie sprawdza' natuurlijker voor een baas die zegt dat het niet werkt met jou?
+- `c.yesterday.q` (x): De x-vorm 'Czemu cię wczoraj nie było?' vraagt 'waarom was je er niet', het Nederlands vraagt 'waar was je'. Goed genoeg als neutrale vorm, of is er een neutrale zin met 'gdzie'?
+- `be.c.kids.b`: 'Your partner' is 'Twoja partnerka' (vrouw). Klopt voor de meeste lezers, maar het Engels is neutraal. Laten, of 'Twoja partnerka albo żona rodzi dziecko?' / een andere neutrale zin?
+- `be.c.sick.w`: 'Zgłoszenie choroby osobiście' voor 'zelf ziek melden': leest 'osobiście' als 'zelf' of als 'ter plaatse, in persoon'? Eventueel 'samodzielnie'.
+- `l.injury`: 'Hurt by your work' is 'Obrażenia w pracy'. Is 'Uraz w pracy' eenvoudiger (p.hurt x gebruikt 'Mam uraz')?
+- `c.ebike.q`: Het Nederlands zegt 'Kun je deze band plakken?' (je), het Pools 'Może pan/pani załatać tę oponę?' (u), net als de andere talen. Bewust beleefd gelaten, of 'Możesz załatać tę oponę?' zoals bij c.evcar.q?
+- `c.handsigns.b`: 'Ręka, która macha w twoją stronę' voor 'een hand die naar je toe wenkt': leest dat als wenken (kom hier), of als zwaaien/groeten? Beter 'Ręka, która cię przywołuje'?
+- `be.w.oproepkracht`: 'deeltijds' is hier 'w niepełnym wymiarze' (ook in be.s.permit.3 en be.c.findwork.b); in het Nederlandse deel is 'parttime' 'na część etatu' (w.parttime, s.vacancy.2). Gelijktrekken naar het eenvoudigere 'na część etatu'?
+- `s.lostfound.1` (x): De neutrale vorm 'W pokoju 108 znalazł się portfel' kan ook lezen als 'de (verloren) portemonnee is weer terecht'. Goed genoeg voor 'Ik heb een portemonnee gevonden', of beter 'W pokoju 108 leżał portfel'?
+- `c.animalsafe.a`: 'szybko drapie' voor 'krabt snel' (= krabt al gauw): leest dat goed, of beter 'łatwo drapie'?
+- `l.boiler`: De lestitel 'Piec gazowy' voor 'De cv-ketel' voegt 'gas' toe (het woord w.cvketel geeft beide: 'piec gazowy, kocioł centralnego ogrzewania'). Laten, of 'Kocioł centralnego ogrzewania'?
+- `c.housecall.q`: De klant spreekt hier de leerling aan met 'pan/pani' in één vorm (ook c.boiler.q, c.ebike.q), terwijl c.knock.q daarvoor m/f/x-vormen heeft (pan / pani / 'Czy można…'). Ook hier m/f/x-vormen maken?
+- `s.campsite.3`: 'Domek musi być pusty o dziesiątej' volgt het Nederlandse 'om tien uur'; het Engels zegt 'by ten'. Is 'do dziesiątej' duidelijker als uiterste tijd?
+- `c.healthy.s` (m): 'Kolega daje ci tabletkę' (geeft) voor 'offers you a pill' (biedt aan), in alle drie de vormen: goed genoeg, of 'proponuje ci tabletkę'?
+- `s.sick.3.past` (x): De neutrale vorm 'Lekarz jest już powiadomiony telefonicznie' is correct maar deftig voor 'Ik heb de dokter gebeld'. Is 'Był już telefon do lekarza' natuurlijker en eenvoudiger?
+- `s.carpool.3.past` (x): 'Wysiadka była przy dworcu' voor 'Ik ben bij het station uitgestapt': 'wysiadka' is spreektaal. Goed genoeg als neutrale vorm, of beter bv. 'Wysiadam przy dworcu' (tegenwoordige tijd)?
+- `be.c.review.s`: De 'mentor' in het bedrijf heet in be.c.placement.b 'mentor' en in be.c.review.b/.s/.w 'opiekun praktyki (w firmie)'. Eén woord kiezen, en welk?
+- `be.c.placement.s`: 'Firma prosi cię, żeby zacząć jutro' is spreektaal (geen onderwerp bij 'zacząć'). Laten, of m/f/x-vormen maken zoals c.placement.s ('żebyś zaczął / zaczęła', x: 'Firma prosi o rozpoczęcie jutro')?
+- `be.c.aiprivate.b`: De privacywet staat er als 'prawo o prywatności (GDPR)'. Polen kennen die als RODO. 'RODO' toevoegen, bv. '(GDPR, po polsku RODO)'?
+- `be.c.police.b`: 'Wtedy możesz najpierw porozmawiać z adwokatem' voor 'you may talk to a lawyer first' (een recht): leest 'możesz' duidelijk als recht, of beter 'masz prawo najpierw porozmawiać z adwokatem'?
+- `be.c.aihelp.w`: 'każdy pracownik zbiera wynagrodzenie urlopowe' voor 'builds up holiday pay': leest 'zbiera' als opbouwen, of als ontvangen? Beter 'każdy pracownik wypracowuje wynagrodzenie urlopowe'?
+- `be.c.mychoice.o1`: 'Co dobrze robisz w domu, na przykład opiekę nad innymi' (ook in c.mychoice.o1): klinkt 'na przykład opiekę' natuurlijk, of beter 'na przykład opiekujesz się innymi'?
+- `c.complaint`: De titel 'Skarga to nie atak na ciebie' (een klacht is geen aanval op jou) voor 'A complaint is not about you': goed zo, of dichter bij de bron 'Skarga nie dotyczy ciebie'?
+- `c.complaint.b`: 'You do not have to solve it yourself' is 'Nie musisz rozwiązywać tego problemu' (zonder 'zelf', om sam/sama te vermijden). Goed genoeg, of 'Nie musisz rozwiązywać tego w pojedynkę'?
+
 ## Kritische controle 2 november 2026, ronde 2: woorden, zinnen en gesprekjes
 
 Per taal las een AI-lezer alle woorden, zinnen, gesprekjes (met de "waarom"), lestitels en

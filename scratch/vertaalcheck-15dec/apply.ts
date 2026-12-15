@@ -11,6 +11,7 @@ import { fileLang } from '/home/user/vloertaal/scripts/review/files';
 
 const [root, vc] = process.argv.slice(2);
 const write = process.argv.includes('--write');
+const only = process.argv.includes('--lang') ? process.argv[process.argv.indexOf('--lang') + 1] : null;
 const READ = 'nagelezen AI 15 dec';
 const FIX = 'nieuw, nalezen (AI-correctie 15 dec 2026)';
 
@@ -22,6 +23,7 @@ const push = (file: string, list: Edit[]) => edits.set(file, [...(edits.get(file
 const report: Record<string, unknown> = {};
 
 for (const lang of LANGS) {
+  if (only && lang !== only) continue;
   const outs = readdirSync(join(vc, 'out')).filter((f) => new RegExp(`^${lang}-\\d+\\.json$`).test(f)).sort();
   const verifyFile = join(vc, 'verify', `${lang}.json`);
   const verdicts = new Map<string, { oordeel: string; beter?: string; reden?: string }>();

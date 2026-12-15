@@ -73,12 +73,12 @@ export const tr: Gloss = {
 export const pl: Gloss = {
     "be.c.sick": "Jak zgłosić chorobę", // = c.sick
     "be.c.sick.b": "Zadzwoń do przełożonego osobiście, przed początkiem zmiany, chyba że firma ma inną zasadę. Pracujesz przez agencję pracy tymczasowej (interimkantoor)? Powiadom też agencję. Nie musisz mówić, na co chorujesz. Często potrzebne jest zwolnienie od lekarza (ziektebriefje), czasem od pierwszego dnia: kiedy, mówi regulamin pracy (arbeidsreglement). To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.sick.p": { m: "Jestem chory. Nie mogę dziś przyjść do pracy.", f: "Jestem chora. Nie mogę dziś przyjść do pracy.", x: "Choruję. Nie mogę dziś przyjść do pracy." }, // nieuw, nalezen (AI-correctie 28 nov 2026) = c.sick.p
+    "be.c.sick.p": { m: "Jestem chory. Nie mogę dziś przyjść do pracy.", f: "Jestem chora. Nie mogę dziś przyjść do pracy.", x: "Choruję. Nie mogę dziś przyjść do pracy." }, // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.sick.s": "Budzisz się z gorączką. Twoja zmiana zaczyna się o 7:00. Co robisz?", // = c.sick.s
     "be.c.sick.o1": "Dzwonisz do przełożonego przed 7:00.", // = c.sick.o1
     "be.c.sick.o2": "Prosisz kolegę, żeby później powiedział szefowi.", // = c.sick.o2
     "be.c.sick.o3": "Zostajesz w domu i dzwonisz jutro.", // = c.sick.o3
-    "be.c.sick.w": "Zgłoszenie choroby osobiście i na czas to zasada w większości miejsc pracy. Pracodawca może zapytać, jak długo to potrwa, ale nie, co to za choroba. Zapytaj, czy potrzebujesz zwolnienia od lekarza.", // nieuw, nalezen
+    "be.c.sick.w": "Zgłoszenie choroby osobiście i na czas to zasada w większości miejsc pracy. Pracodawca może zapytać, jak długo to potrwa, ale nie, co to za choroba. Zapytaj, czy potrzebujesz zwolnienia od lekarza.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {
