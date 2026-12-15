@@ -13,6 +13,8 @@ export const uiEn = {
   tapToHear: 'Tap to hear',
   // Under a new word's card, after it has sounded (src/lib/sayAloud.ts; the owner's request, 5 November 2026).
   sayItAloud: 'Say it out loud.',
+  // The speaking exercise "Wat zeg je?" (after a chat, "Probeer het vandaag"): what to do (the owner, 15 December 2026).
+  speakSayInDutch: 'Say it in Dutch.',
   /** The same without sound ("Zonder geluid") or when nothing can play it. */
   sayItQuietly: 'Say it softly, or in your head.',
   whatDoesThisMean: 'What does this mean?',

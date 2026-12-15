@@ -30,6 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'Cuvânt nou',
     tapToHear: 'Atinge ca să asculți',
     sayItAloud: 'Spune-l cu voce tare.', // nieuw, nalezen // nagelezen AI 28 nov
+    speakSayInDutch: 'Spune-l în olandeză.', // nieuw, nalezen
     sayItQuietly: 'Spune-l încet sau în gând.', // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'Ce înseamnă asta?',
     snapQuestion: 'Înțelegi?', // nieuw, nalezen // nagelezen AI 28 nov

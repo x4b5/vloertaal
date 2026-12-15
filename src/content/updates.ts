@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-15',
+    items: [
+      'Moet je iets zelf zeggen, na een gesprekje of bij "Probeer het vandaag"? Dan staat er nu "Zeg het in het Nederlands.", in je eigen taal. Eerst stond er "Wat zeg je?".',
+    ],
+  },
+  {
     date: '2026-12-14',
     items: [
       'Een nieuw woord leer je nu in deze volgorde: eerst zie je het plaatje en wat het betekent in je eigen taal. Een seconde later verschijnt het Nederlandse woord eronder, en hoor je hoe je het zegt.',

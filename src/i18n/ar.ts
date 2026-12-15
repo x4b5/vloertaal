@@ -30,6 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'كلمة جديدة',
     tapToHear: { m: 'اضغط للاستماع', f: 'اضغطي للاستماع' },
     sayItAloud: { m: 'قلها بصوت عالٍ.', f: 'قوليها بصوت عالٍ.', x: 'النطق بها بصوت عالٍ.' }, // nieuw, nalezen // nagelezen AI 28 nov
+    speakSayInDutch: { m: 'قلها بالهولندية.', f: 'قوليها بالهولندية.', x: 'النطق بها بالهولندية.' }, // nieuw, nalezen
     sayItQuietly: { m: 'قلها بصوت خافت، أو في ذهنك.', f: 'قوليها بصوت خافت، أو في ذهنكِ.', x: 'النطق بها بصوت خافت، أو في الذهن.' }, // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'ما معنى هذا؟',
     snapQuestion: { m: 'هل فهمت؟', f: 'هل فهمتِ؟', x: 'هل الأمر مفهوم؟' }, // nieuw, nalezen // nagelezen AI 28 nov

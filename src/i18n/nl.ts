@@ -27,6 +27,7 @@ export const uiNl: Record<UiKey, UiText> = {
   newWord: 'Nieuw',
   tapToHear: 'Tik om te luisteren',
   sayItAloud: 'Zeg het hardop.',
+  speakSayInDutch: 'Zeg het in het Nederlands.',
   sayItQuietly: 'Zeg het zachtjes, of in je hoofd.',
   whatDoesThisMean: 'Wat betekent dit?',
   snapQuestion: 'Snap je het?',

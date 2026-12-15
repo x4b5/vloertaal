@@ -30,6 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'Yeni kelime',
     tapToHear: 'Dinlemek için dokun',
     sayItAloud: 'Sesli söyle.', // nieuw, nalezen // nagelezen AI 28 nov
+    speakSayInDutch: 'Hollandaca söyle.', // nieuw, nalezen
     sayItQuietly: 'Sessizce ya da içinden söyle.', // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'Bu ne demek?',
     snapQuestion: 'Anladın mı?', // nieuw, nalezen // nagelezen AI 28 nov

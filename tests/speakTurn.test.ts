@@ -240,7 +240,9 @@ describe('"Wat zeg je?" on screen (Speaking.tsx)', () => {
 
   it('asks "Wat zeg je?" with the colleague\'s line, and keeps the reply hidden until it is said', () => {
     const idle = render('idle');
-    expect(idle).toContain('Co mówisz?');
+    // What to do, in the help language (the owner, 15 December 2026: "Zeg het in het Nederlands.").
+    expect(idle).toContain('Powiedz to po niderlandzku.');
+    expect(idle).not.toContain('Co mówisz?');
     expect(idle).toContain(dialogue.prompt.nl);
     expect(idle).not.toContain(dialogue.reply.nl);
     expect(idle).toContain('say-mic');

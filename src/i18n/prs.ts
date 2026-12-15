@@ -30,6 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'کلمهٔ نو',
     tapToHear: 'برای شنیدن لمس کنید',
     sayItAloud: 'آن را بلند بگویید.', // nieuw, nalezen // nagelezen AI 28 nov
+    speakSayInDutch: 'آن را به هالندی بگویید.', // nieuw, nalezen
     sayItQuietly: 'آن را آهسته بگویید، یا در دل‌تان.', // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'این چه معنی دارد؟',
     snapQuestion: 'فهمیدید؟', // nieuw, nalezen // nagelezen AI 28 nov
