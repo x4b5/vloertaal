@@ -1,0 +1,251 @@
+{
+ "lang": "ro",
+ "chunk": 1,
+ "read": 609,
+ "changes": [
+  {
+   "id": "be.c.bsn",
+   "vorm": "",
+   "soort": "A",
+   "was": "Numărul tău de registru național: păstrează-l în siguranță",
+   "beter": "Numărul tău de registru național (rijksregisternummer): păstrează-l în siguranță",
+   "reden": "Het Engels noemt het Nederlandse woord rijksregisternummer; dat was in de titel wegvertaald."
+  },
+  {
+   "id": "be.c.bsn.w",
+   "vorm": "",
+   "soort": "A",
+   "was": "Cu itsme-ul tău sau cu o copie a cardului, alții îți pot folosi numele, de exemplu pentru credite sau ajutoare. Un angajator adevărat are nevoie de numărul tău de registru național, dar niciodată de codul itsme.",
+   "beter": "Cu itsme-ul tău sau cu o copie a cardului, alții îți pot folosi numele, de exemplu pentru credite sau ajutoare. Un angajator adevărat are nevoie de numărul tău de registru național (rijksregisternummer), dar niciodată de codul itsme.",
+   "reden": "Het Nederlandse woord rijksregisternummer uit het Engels was wegvertaald."
+  },
+  {
+   "id": "be.c.payslip.w",
+   "vorm": "",
+   "soort": "A",
+   "was": "Greșelile pe fluturașul de salariu se întâmplă. Să întrebi e normal și e dreptul tău. Notițele cu date și ore ajută mult. Tot nu e corect? Sindicatul te poate ajuta.",
+   "beter": "Greșelile pe loonbrief se întâmplă. Să întrebi e normal și e dreptul tău. Notițele cu date și ore ajută mult. Tot nu e corect? Sindicatul te poate ajuta.",
+   "reden": "Het Nederlandse woord loonbrief was hier wegvertaald, terwijl de rest van de tip loonbrief houdt."
+  },
+  {
+   "id": "be.c.kids.b",
+   "vorm": "",
+   "soort": "A",
+   "was": "Copilul tău s-a îmbolnăvit brusc? Spune-i imediat angajatorului. Poți lua concediu din motive urgente (verlof om dwingende redenen): cel mult 10 zile pe an, de obicei neplătit. Sectorul tău poate da mai mult. Copilul are nevoie de îngrijire mai mult timp? Atunci poți cere concediu parental (ouderschapsverlof): lucrezi mai puțin sau deloc, cu o indemnizație de la RVA. Însărcinată? Angajatorul nu te poate concedia din acest motiv. Înainte și după naștere ai concediu (moederschapsrust), cu bani de la ziekenfonds. Partenera ta are un copil? Atunci ai 20 de zile de concediu de naștere (geboorteverlof).",
+   "beter": "Copilul tău s-a îmbolnăvit brusc? Spune-i imediat angajatorului. Poți lua concediu din motive urgente (verlof om dwingende redenen): cel mult 10 zile pe an, de obicei neplătit. Sectorul tău poate da mai mult. Copilul are nevoie de îngrijire mai mult timp? Atunci poți cere concediu parental (ouderschapsverlof): lucrezi mai puțin sau deloc, cu o indemnizație de la RVA. Însărcinată? Angajatorul nu te poate concedia din acest motiv. Înainte și după naștere ai concediu (moederschapsrust), cu bani de la ziekenfonds. Partenera ta naște un copil? Atunci ai 20 de zile de concediu de naștere (geboorteverlof).",
+   "reden": "'are un copil' betekent 'heeft een kind'; bedoeld is dat je partner een baby krijgt (geboorteverlof)."
+  },
+  {
+   "id": "be.c.illness.w",
+   "vorm": "",
+   "soort": "A",
+   "was": "Nu trebuie să spui ce boală ai. Pe adeverință scrie doar cât durează boala. Ea trebuie să ajungă la angajator în 2 zile lucrătoare, dacă regulamentul de muncă nu spune altceva.",
+   "beter": "Nu e nevoie să spui ce boală ai. Pe adeverință scrie doar cât durează boala. Ea trebuie să ajungă la angajator în 2 zile lucrătoare, dacă regulamentul de muncă nu spune altceva.",
+   "reden": "'Nu trebuie' leest ook als 'mag niet'; volgens de huisregel is 'hoeft niet' = 'nu e nevoie'."
+  },
+  {
+   "id": "be.c.backtowork.b",
+   "vorm": "",
+   "soort": "A",
+   "was": "Te simți mai bine? Spune-i angajatorului înainte să revii, chiar dacă e mai devreme decât scrie în adeverința medicală. După o boală mai lungă, de multe ori începi pas cu pas: întâi mai puține ore sau muncă mai ușoară. Medicul de medicina muncii (arbeidsarts) se uită ce muncă poți face. Boala durează mai mult? Atunci tu, angajatorul și arbeidsarts puteți face împreună un plan pentru întoarcerea ta (re-integratietraject). Primești o indemnizație de la ziekenfonds? Atunci întreabă întâi ziekenfonds, înainte să lucrezi cu jumătate de normă. Spune clar ce poți face și ce nu încă. Nu trebuie să le spui colegilor ce boală ai avut. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).",
+   "beter": "Te simți mai bine? Spune-i angajatorului înainte să revii, chiar dacă e mai devreme decât scrie în adeverința medicală. După o boală mai lungă, de multe ori începi pas cu pas: întâi mai puține ore sau muncă mai ușoară. Medicul de medicina muncii (arbeidsarts) se uită ce muncă poți face. Boala durează mai mult? Atunci tu, angajatorul și arbeidsarts puteți face împreună un plan pentru întoarcerea ta (re-integratietraject). Primești o indemnizație de la ziekenfonds? Atunci întreabă întâi ziekenfonds, înainte să lucrezi cu normă parțială. Spune clar ce poți face și ce nu încă. Nu e nevoie să le spui colegilor ce boală ai avut. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).",
+   "reden": "'Nu trebuie' leest ook als 'mag niet' (huisregel: 'nu e nevoie'); en deeltijd is niet altijd halftijds ('jumătate de normă')."
+  },
+  {
+   "id": "be.c.insurance",
+   "vorm": "",
+   "soort": "B",
+   "was": "Casa ta de sănătate (ziekenfonds)",
+   "beter": "Casa ta de asigurări de sănătate (ziekenfonds)",
+   "reden": "'Casă de sănătate' leest als een kliniek; elders is het ziekenfonds 'casă de asigurări de sănătate'."
+  },
+  {
+   "id": "be.c.insurance.b",
+   "vorm": "",
+   "soort": "B",
+   "was": "În Belgia trebuie să te înscrii la o casă de sănătate: un ziekenfonds (mutualiteit) sau Hulpkas (HZIV). Fă asta când începi să lucrezi. Ziekenfonds-ul îți dă înapoi o parte din costurile pentru medic, spital și medicamente. Partea pe care o plătești tu e remgeld. Cu un venit mic poți primi verhoogde tegemoetkoming: atunci plătești mai puțin. Boala durează mult timp? Atunci ziekenfonds-ul îți plătește și o indemnizație. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).",
+   "beter": "În Belgia trebuie să te înscrii la o casă de asigurări de sănătate: un ziekenfonds (mutualiteit) sau Hulpkas (HZIV). Fă asta când începi să lucrezi. Ziekenfonds-ul îți dă înapoi o parte din costurile pentru medic, spital și medicamente. Partea pe care o plătești tu e remgeld. Cu un venit mic poți primi verhoogde tegemoetkoming: atunci plătești mai puțin. Boala durează mult timp? Atunci ziekenfonds-ul îți plătește și o indemnizație. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).",
+   "reden": "'Casă de sănătate' leest als een kliniek; elders is het ziekenfonds 'casă de asigurări de sănătate'."
+  },
+  {
+   "id": "be.c.insurance.p",
+   "vorm": "",
+   "soort": "B",
+   "was": "Vreau să mă înscriu la o casă de sănătate. Mă puteți ajuta?",
+   "beter": "Vreau să mă înscriu la o casă de asigurări de sănătate. Mă puteți ajuta?",
+   "reden": "'Casă de sănătate' leest als een kliniek; elders is het ziekenfonds 'casă de asigurări de sănătate'."
+  },
+  {
+   "id": "be.c.ww.b",
+   "vorm": "",
+   "soort": "B",
+   "was": "Ți-ai pierdut locul de muncă? Angajatorul îți dă un C4, cel târziu în ultima ta zi de muncă. Înscrie-te imediat ca persoană care caută un loc de muncă la VDAB. Apoi cere ajutorul de șomaj printr-un sindicat (ABVV, ACV sau ACLVB) sau prin HVW, dacă nu ești membru. Nu îl ceri la RVA direct: RVA decide. Trebuie să fi lucrat mai întâi destul timp. Ajutorul este limitat în timp: cât durează depinde de cât ai lucrat. Ți-ai dat singur sau singură demisia, fără un motiv bun? Atunci de obicei nu primești ajutor o vreme.",
+   "beter": "Ți-ai pierdut locul de muncă? Angajatorul îți dă un C4, cel târziu în ultima ta zi de muncă. Înscrie-te imediat ca persoană care caută un loc de muncă la VDAB. Apoi cere ajutorul de șomaj printr-un sindicat (ABVV, ACV sau ACLVB) sau prin HVW, dacă nu ești membru. Nu îl ceri la RVA direct: RVA decide. Trebuie să fi lucrat mai întâi destul timp. Ajutorul este limitat în timp: cât durează depinde de cât ai lucrat. Ți-ai dat tu demisia, fără un motiv bun? Atunci de obicei nu primești ajutorul de șomaj o vreme.",
+   "reden": "'singur sau singură' is stroef en niet nodig; 'nu primești ajutor' leest als 'je krijgt geen hulp'."
+  },
+  {
+   "id": "be.c.ww.p",
+   "vorm": "",
+   "soort": "B",
+   "was": "Vreau să cer un ajutor. Ce trebuie să fac?",
+   "beter": "Vreau să cer ajutorul de șomaj. Ce trebuie să fac?",
+   "reden": "'un ajutor' leest als 'hulp vragen'; de tip gebruikt 'ajutorul de șomaj' voor de uitkering."
+  },
+  {
+   "id": "be.c.ww.o2",
+   "vorm": "",
+   "soort": "B",
+   "was": "Demisionezi azi: oricum primești ajutor.",
+   "beter": "Demisionezi azi: oricum primești ajutor de șomaj.",
+   "reden": "'primești ajutor' leest als 'je krijgt hulp', niet als 'een uitkering'."
+  },
+  {
+   "id": "s.haveandbe.3",
+   "vorm": "",
+   "soort": "B",
+   "was": "Abia am început. Încă nu am un buddy.",
+   "beter": "Abia am început. Încă nu am un coleg îndrumător (buddy).",
+   "reden": "'buddy' was niet vertaald; het woord is elders 'colegul îndrumător' met buddy tussen haakjes."
+  },
+  {
+   "id": "c.pronouns.q",
+   "vorm": "",
+   "soort": "B",
+   "was": "Sunt noi?",
+   "beter": "Ei sunt noi?",
+   "reden": "In de les over voornaamwoorden ontbrak 'ei' (zij); 'Sunt noi?' kan verward worden met 'noi' = wij."
+  },
+  {
+   "id": "c.pronouns.a.why",
+   "vorm": "",
+   "soort": "B",
+   "was": "Te întreabă dacă sunt noi: da, și noi îi ajutăm.",
+   "beter": "Te întreabă dacă ei sunt noi: da, și noi îi ajutăm.",
+   "reden": "Zelfde als c.pronouns.q: 'ei' erbij, zodat 'noi' (nieuw) niet als 'wij' gelezen wordt."
+  },
+  {
+   "id": "c.vowels.a.why",
+   "vorm": "",
+   "soort": "B",
+   "was": "Întrebarea e ce e la prânz: felul de mâncare, în câteva cuvinte.",
+   "beter": "Întrebarea e ce mâncăm azi: felul de mâncare, în câteva cuvinte.",
+   "reden": "Het Engels vraagt wat we vandaag eten, niet wat er bij de lunch is."
+  },
+  {
+   "id": "w.knikken",
+   "vorm": "",
+   "soort": "B",
+   "was": "a da din cap",
+   "beter": "a da din cap (în semn că da)",
+   "reden": "'a da din cap' kan knikken of nee schudden zijn; knikken is ja."
+  },
+  {
+   "id": "d.bodylang.a.why",
+   "vorm": "",
+   "soort": "B",
+   "was": "Întrebat dacă te-ai supărat: nu, și ce înseamnă fața serioasă.",
+   "beter": "Întrebarea e dacă te-ai supărat: nu, și ce înseamnă fața serioasă.",
+   "reden": "'Întrebat' is een mannelijke vorm en letterlijk uit het Engels; de andere regels zeggen 'Întrebarea e ...'."
+  },
+  {
+   "id": "d.handsigns.a.why",
+   "vorm": "",
+   "soort": "B",
+   "was": "Întrebat ce semne: acum cel mai important, restul mai târziu.",
+   "beter": "Întrebarea e ce semne: acum cel mai important, restul mai târziu.",
+   "reden": "'Întrebat' is een mannelijke vorm en letterlijk uit het Engels; de andere regels zeggen 'Întrebarea e ...'."
+  },
+  {
+   "id": "c.busyday.a.why",
+   "vorm": "",
+   "soort": "B",
+   "was": "Ești gata să schimbi și întrebi ce e mai întâi.",
+   "beter": "Ești gata să te adaptezi și întrebi ce e de făcut mai întâi.",
+   "reden": "'să schimbi' zonder lijdend voorwerp is geen natuurlijk Roemeens; de vraag gebruikt 'să te adaptezi'."
+  },
+  {
+   "id": "s.happened.2",
+   "vorm": "",
+   "soort": "B",
+   "was": "Mașina s-a oprit.",
+   "beter": "Utilajul s-a oprit.",
+   "reden": "'Mașina' leest eerst als 'de auto'; elders in de lijst is de machine 'utilajul' (huisregel)."
+  },
+  {
+   "id": "s.thatswhy.2",
+   "vorm": "",
+   "soort": "B",
+   "was": "Mașina e stricată. De aceea o opresc.",
+   "beter": "Utilajul e stricat. De aceea îl opresc.",
+   "reden": "'Mașina e stricată' leest als 'de auto is kapot'; s.clear.1 zegt 'utilajul e stricat'."
+  }
+ ],
+ "vragen": [
+  {
+   "id": "c.upkeep.a",
+   "vorm": "",
+   "vraag": "'Gresăm mașina' leest als 'we smeren de auto'. De hele upkeep-les (c.upkeep.q, c.upkeep.b, c.upkeep.p) zegt 'mașina'; overal 'utilajul' maken, zoals in s.clear.1?"
+  },
+  {
+   "id": "w.hoogwerker",
+   "vorm": "",
+   "vraag": "'o mașină cu un coș' kan als 'een auto met een bak' gelezen worden. Liever 'un utilaj cu un coș care te ridică'?"
+  },
+  {
+   "id": "c.lift.o1",
+   "vorm": "",
+   "vraag": "'Step' (opstapje) is 'un taburet' (kruk). Een kruk is geen veilig opstapje; is 'o scăriță' of 'o treaptă mobilă' beter?"
+  },
+  {
+   "id": "c.arrive.a.why",
+   "vorm": "",
+   "vraag": "De regel is onpersoonlijk ('de ce a venit cineva ... e nou'), het Engels zegt 'you'. Liever 'Te întreabă de ce ai venit: răspunsul spune că abia ai început și că începi azi'?"
+  },
+  {
+   "id": "be.c.gethelp.b",
+   "vorm": "",
+   "vraag": "De steden staan in het Roemeens (Anvers, Bruxelles, Liège); het Engels houdt Antwerpen, Brussel, Luik. Herkent de lezer in Vlaanderen 'Anvers', of liever 'Antwerpen (Anvers)'?"
+  },
+  {
+   "id": "be.c.kids.b",
+   "vorm": "",
+   "vraag": "'Angajatorul nu te poate concedia din acest motiv' voor 'may not fire you': duidelijk genoeg als verbod, of liever 'nu are voie să te concedieze'?"
+  },
+  {
+   "id": "be.c.illness.b",
+   "vorm": "",
+   "vraag": "Ziektebriefje = 'adeverință medicală'. Is 'certificat medical' het gewonere woord voor het briefje van de dokter bij ziekte?"
+  },
+  {
+   "id": "w.verslapen",
+   "vorm": "",
+   "vraag": "'a dormi prea mult' (te veel slapen) voor zich verslapen, ook in s.because.2. Is 'a nu se trezi la timp' duidelijker?"
+  },
+  {
+   "id": "s.pronouns.2",
+   "vorm": "",
+   "vraag": "'Suntem colegi.' heeft geen 'Noi', terwijl de les over wij/zij gaat. 'Noi suntem colegi.' zoals in s.pronouns.1 en c.pronouns.a?"
+  },
+  {
+   "id": "be.c.ww.w",
+   "vorm": "",
+   "vraag": "'Demisia te poate costa ajutorul pentru o vreme': is 'ajutorul' hier duidelijk de uitkering, of liever 'ajutorul de șomaj'?"
+  },
+  {
+   "id": "w.rand",
+   "vorm": "",
+   "vraag": "'planșeu' voor vloer is een vakwoord. Is 'podea' of 'etaj' beter voor een lezer met weinig scholing?"
+  }
+ ],
+ "opvallend": [
+  "Nederlands woord uit het Engels wegvertaald in titel of waarom-regel, terwijl de tiptekst het wel houdt: be.c.bsn, be.c.bsn.w (rijksregisternummer), be.c.payslip.w (loonbrief).",
+  "'Nu trebuie' voor 'hoeft niet' tegen de huisregel ('nu e nevoie'): be.c.illness.w, be.c.backtowork.b.",
+  "'casă de sănătate' (leest als kliniek) staat nog in be.c.insurance, be.c.insurance.b, be.c.insurance.p; be.c.bsn.b en be.c.illness.b zeggen al 'casă de asigurări de sănătate'.",
+  "'ajutor' zonder 'de șomaj' leest als 'hulp': be.c.ww.p, be.c.ww.o2, slot van be.c.ww.b (be.c.ww.w als vraag).",
+  "Machine wisselt tussen 'mașina' (s.happened.2, s.thatswhy.2, c.upkeep.a, w.hoogwerker) en 'utilajul' (c.photo.q, s.vowels.2, c.phone.q); de twee losse zinnen zijn aangepast, de upkeep-les en hoogwerker staan als vraag.",
+  "Waarom-regels beginnen op drie manieren: 'Te întreabă ...', 'Întrebarea e ...' en 'Întrebat ...' (d.bodylang.a.why, d.handsigns.a.why; alleen de laatste is aangepast).",
+  "Bij rijen met '(de app zet er de vaste slotzin achter)' laat het Roemeens de slotzin 'General information ...' weg (be.c.health.b, be.c.leave.b, be.c.kids.b, be.c.illness.b, be.c.gethelp.b, be.c.ww.b, be.c.newjob.b); dat hoort zo, het zinsaantal klopt zonder die slotzin.",
+  "Zinsaantal, placeholders, ș/ț met komma en x-vormen zonder schuine streep: bij alle 609 rijen in orde."
+ ],
+ "vertrouwen": "hoog"
+}

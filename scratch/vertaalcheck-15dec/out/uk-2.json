@@ -1,0 +1,197 @@
+{
+ "lang": "uk",
+ "chunk": 2,
+ "read": 614,
+ "changes": [
+  {
+   "id": "s.playtime.3",
+   "vorm": "",
+   "soort": "B",
+   "was": "На гірці може бути лише одна дитина.",
+   "beter": "На гірці одночасно може бути лише одна дитина.",
+   "reden": "'Tegelijk' (at a time) ontbrak; zonder dat woord mist de regel de kern."
+  },
+  {
+   "id": "c.lostfound.a.why",
+   "vorm": "",
+   "soort": "B",
+   "was": "Питають про зарядку: який номер, і її здають.",
+   "beter": "Питають про зарядку: який номер, і ти її здаєш.",
+   "reden": "'її здають' leest als 'zij leveren hem in'; de andere why-regels zeggen 'ти'."
+  },
+  {
+   "id": "w.standplaats",
+   "vorm": "",
+   "soort": "B",
+   "was": "місце для намету",
+   "beter": "місце для намету або причепа",
+   "reden": "Het Engels zegt 'tent of caravan'; de caravan ontbrak."
+  },
+  {
+   "id": "c.festival.a",
+   "vorm": "",
+   "soort": "A",
+   "was": "Я не можу цього вирішувати. Підійдіть, будь ласка, до каси біля входу.",
+   "beter": "Я не маю права це вирішувати. Підійдіть, будь ласка, до каси біля входу.",
+   "reden": "'Mag niet' (not allowed) stond als 'kan niet'; volgens de huisregel 'не маю права'."
+  },
+  {
+   "id": "l.boiler",
+   "vorm": "",
+   "soort": "B",
+   "was": "Газовий котел",
+   "beter": "Котел опалення",
+   "reden": "Titel zei 'gasketel'; het Engels en w.cvketel zeggen cv-ketel (котел опалення)."
+  },
+  {
+   "id": "s.roof.2",
+   "vorm": "",
+   "soort": "B",
+   "was": "Занадто сильний вітер. Сьогодні ми не лізем на дах.",
+   "beter": "Занадто сильний вітер. Сьогодні ми не ліземо на дах.",
+   "reden": "'лізем' is een spreektaalvorm; de standaardvorm is 'ліземо'."
+  },
+  {
+   "id": "c.evcar.a",
+   "vorm": "m",
+   "soort": "A",
+   "was": "Ні, я не уповноважений. Це може робити тільки Марк.",
+   "beter": "Ні, я не уповноважений. Це дозволено тільки Маркові.",
+   "reden": "'Mag' (may) stond als 'kan' (може); nu duidelijk 'is toegestaan'."
+  },
+  {
+   "id": "c.evcar.a",
+   "vorm": "f",
+   "soort": "A",
+   "was": "Ні, я не уповноважена. Це може робити тільки Марк.",
+   "beter": "Ні, я не уповноважена. Це дозволено тільки Маркові.",
+   "reden": "'Mag' (may) stond als 'kan' (може); nu duidelijk 'is toegestaan'."
+  },
+  {
+   "id": "c.evcar.a",
+   "vorm": "x",
+   "soort": "A",
+   "was": "Ні, у мене немає допуску. Це може робити тільки Марк.",
+   "beter": "Ні, у мене немає допуску. Це дозволено тільки Маркові.",
+   "reden": "'Mag' (may) stond als 'kan' (може); nu duidelijk 'is toegestaan'."
+  },
+  {
+   "id": "c.ebike.q",
+   "vorm": "",
+   "soort": "B",
+   "was": "Можете заклеїти це колесо?",
+   "beter": "Можеш заклеїти це колесо?",
+   "reden": "Het Nederlands zegt 'je' (Kun je); de vertaling gebruikte de u-vorm."
+  },
+  {
+   "id": "w.gehaktmolen",
+   "vorm": "",
+   "soort": "B",
+   "was": "м’ясорубка (машина, яка мелить м’ясо)",
+   "beter": "м’ясорубка (машина, яка меле м’ясо)",
+   "reden": "Grammaticafout: de derde persoon van 'молоти' is 'меле'."
+  },
+  {
+   "id": "w.tht",
+   "vorm": "",
+   "soort": "B",
+   "was": "найкраще до (до цієї дати якість добра)",
+   "beter": "краще спожити до (до цієї дати якість добра)",
+   "reden": "Op Oekraïense etiketten staat 'Краще спожити до'; 'найкраще до' is geen bestaande term (ook in c.fifo.b aanpassen)."
+  },
+  {
+   "id": "w.laag",
+   "vorm": "",
+   "soort": "B",
+   "was": "шар (на палеті: один ряд коробок)",
+   "beter": "шар (на піддоні: один ряд коробок)",
+   "reden": "Pallet is elders 'піддон' (w.pallet, c.brick.a); hier stond 'палета'."
+  },
+  {
+   "id": "s.stockcount.1",
+   "vorm": "",
+   "soort": "B",
+   "was": "На палеті п’ять шарів по десять коробок.",
+   "beter": "На піддоні п’ять шарів по десять коробок.",
+   "reden": "Pallet is elders 'піддон' (w.pallet, c.brick.a); hier stond 'палета'."
+  },
+  {
+   "id": "w.goedgekeurd",
+   "vorm": "",
+   "soort": "B",
+   "was": "пройшов (авто в порядку)",
+   "beter": "пройшло (авто в порядку)",
+   "reden": "'авто' is onzijdig: 'пройшло', zoals in c.apk.q en c.apk.a."
+  },
+  {
+   "id": "w.afgekeurd",
+   "vorm": "",
+   "soort": "B",
+   "was": "не пройшов (авто не в порядку)",
+   "beter": "не пройшло (авто не в порядку)",
+   "reden": "'авто' is onzijdig: 'не пройшло', zoals in c.apk.a."
+  }
+ ],
+ "vragen": [
+  {
+   "id": "s.body.3",
+   "vorm": "x",
+   "vraag": "'У мене було падіння на руку' klinkt als een vertaalmachine. Welke neutrale zin (zonder впав/впала) zegt een moedertaalspreker hier?"
+  },
+  {
+   "id": "c.cv.a",
+   "vorm": "",
+   "vraag": "'Я маю рекомендацію від попереднього начальника' leest als 'ik heb een aanbevelingsbrief'; het Nederlands zegt dat de baas zelf de referentie is. Is 'Так, рекомендацію може дати мій попередній начальник' beter?"
+  },
+  {
+   "id": "c.paint.a",
+   "vorm": "",
+   "vraag": "'кисть' voor kwast (ook w.kwast, c.paint.q): wordt dat als russisme gevoeld? Is 'широкий пензель' of 'щітка' beter?"
+  },
+  {
+   "id": "w.harnas",
+   "vorm": "",
+   "vraag": "'страхувальна обв’язка' (ook s.roof.1, c.roof.a, c.roof.a.why): gangbaar op de bouw, of liever 'страхувальна привʼязь' / 'страхувальний пояс'?"
+  },
+  {
+   "id": "c.kennel.a",
+   "vorm": "",
+   "vraag": "Diernamen Max, Bello en Luna staan in Latijns schrift (ook c.sickanimal.q, s.petowner.1, c.petowner.q), terwijl Сем en Марк in het Cyrillisch staan. Макс, Белло, Луна?"
+  },
+  {
+   "id": "w.gevaarlijkestoffen",
+   "vorm": "",
+   "vraag": "'gevaarlijke stoffen' is 'небезпечні вантажі' in l.freezer, w.gevaarlijkestoffen en c.freezer.q, maar 'небезпечних речовин' in w.veiligheidskast. Eén term kiezen: 'небезпечні речовини' overal?"
+  },
+  {
+   "id": "c.roof.a",
+   "vorm": "",
+   "vraag": "'ти ніколи не йдеш на дах наодинці': leest dit als een regel, of is de gebiedende wijs duidelijker ('ніколи не йди на дах наодинці')? En 'наодинці' of 'поодинці' voor 'zonder collega'?"
+  },
+  {
+   "id": "s.campsite.3",
+   "vorm": "",
+   "vraag": "'має бути звільнений о десятій': het Engels zegt 'by ten'. Is 'до десятої' duidelijker als uiterste tijd?"
+  },
+  {
+   "id": "c.apk.a",
+   "vorm": "",
+   "vraag": "'Протектор шин занизький': natuurlijk, of zegt een monteur 'Протектор шин надто стертий'?"
+  },
+  {
+   "id": "s.linen.3",
+   "vorm": "",
+   "vraag": "'Сушильна машина закінчила.' zonder lijdend voorwerp: natuurlijk, of 'закінчила роботу'?"
+  }
+ ],
+ "opvallend": [
+  "Twee soorten apostrof door elkaar: ʼ (U+02BC) in o.a. s.milking.1, s.clock.2, w.uier en ’ (U+2019) in o.a. c.angles.a, w.harnas, w.gehaktmolen; in het hele bestand staan beide. Eén teken kiezen.",
+  "Pallet: huisterm is 'піддон' (w.pallet, c.brick.a), maar 'палета' in w.laag en s.stockcount.1 (hier verbeterd) en ook in c.measures.s (buiten dit deel).",
+  "THT: 'найкраще до' in w.tht (hier verbeterd naar 'краще спожити до') staat ook in de tip c.fifo.b (buiten dit deel); die moet mee veranderen.",
+  "Why-regels in twee stijlen: oudere onderwerpen 'Питають… / Просять…' (c.greetvisitor.a.why, c.feeding.a.why, c.knock.a.why), nieuwere 'Питання, … / Прохання … / Повідомлення …' (c.housecall.a.why, c.boiler.a.why, c.apk.a.why, c.fifo.a.why, c.freezer.a.why). Correct, maar niet gelijk.",
+  "x-vormen lossen het geslacht op met een lijdende vorm die 'ik' verbergt (c.agency.a, c.feeding.a, s.lostfound.1, c.handscanner.a, s.petowner.3, s.athome.3). Aanvaardbaar en neutraal; s.body.3 is de enige die echt onnatuurlijk klinkt (zie vragen).",
+  "'Mag' als 'може / не можу' in gesprekjes (c.festival.a, c.evcar.a: hier verbeterd); in s.playtime.3 en c.handling.a is 'може бути / не можна' als regel wel duidelijk en gelaten.",
+  "Kleine variatie in termen die geen fout is: 'зал для нарад' (c.greetvisitor.q) naast 'зала для нарад' (w.vergaderzaal); 'Кімната для білизни' (l.linen) naast 'білизняна кімната' (w.linnenkamer); jas = 'пальто' (c.visitors.a) en 'куртка' (w.jas)."
+ ],
+ "vertrouwen": "middel"
+}

@@ -1,0 +1,231 @@
+{
+  "lang": "pl",
+  "chunk": 3,
+  "read": 537,
+  "changes": [
+    {
+      "id": "c.greetvisitor.p",
+      "vorm": "",
+      "soort": "B",
+      "was": "Tego nie wiem, ale w recepcji na pewno pomogą.",
+      "beter": "Tego nie wiem, ale w recepcji mogą pomóc.",
+      "reden": "'na pewno pomogą' (helpen zeker) is sterker dan 'kan u helpen'; nu 'kunnen helpen'."
+    },
+    {
+      "id": "c.checkfirst",
+      "vorm": "",
+      "soort": "B",
+      "was": "Nie obiecuj, jeśli nie wiesz na pewno",
+      "beter": "Nigdy nie obiecuj, jeśli nie wiesz na pewno",
+      "reden": "'Never' was weggevallen; de titel zei alleen 'beloof niet'."
+    },
+    {
+      "id": "c.athome.b",
+      "vorm": "",
+      "soort": "B",
+      "was": "Pracujesz w czyimś domu, na przykład przy naprawie, sprzątaniu, dostawie albo opiece? Zadzwoń do drzwi i powiedz, kim jesteś i z jakiej firmy. Pokaż swoją kartę firmową, także wtedy, gdy o nią nie proszą. Zapytaj, gdzie możesz położyć swoje rzeczy. Utrzymuj porządek i nie wchodź do innych pokojów bez pytania. Gdy skończysz, pokaż wykonaną pracę i pożegnaj się. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.",
+      "beter": "Pracujesz w czyimś domu, na przykład przy naprawie, sprzątaniu, dostawie albo opiece? Zadzwoń do drzwi i powiedz, kim jesteś i z jakiej firmy. Pokaż swój identyfikator firmowy, także wtedy, gdy o niego nie proszą. Zapytaj, gdzie możesz położyć swoje rzeczy. Utrzymuj porządek i nie wchodź do innych pokojów bez pytania. Gdy skończysz, pokaż wykonaną pracę i pożegnaj się. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.",
+      "reden": "De bedrijfspas is elders 'identyfikator firmowy' (w.bedrijfspas, s.housecall.1, c.housecall.b); hier stond 'karta firmowa'."
+    },
+    {
+      "id": "c.buffet",
+      "vorm": "",
+      "soort": "B",
+      "was": "Goście są pierwsi, także na korytarzu",
+      "beter": "Goście mają pierwszeństwo, także na korytarzu",
+      "reden": "'Goście są pierwsi' leest als 'de gasten zijn er het eerst'; bedoeld is dat gasten voorgaan."
+    },
+    {
+      "id": "c.campsite.o2",
+      "vorm": "",
+      "soort": "B",
+      "was": "Wyłącz im muzykę samodzielnie, bez pytania.",
+      "beter": "Wyłącz im muzykę bez pytania.",
+      "reden": "'samodzielnie' (zelfstandig) is hier geen natuurlijk Pools; 'bez pytania' zegt al dat je het zelf doet."
+    },
+    {
+      "id": "c.restock.w",
+      "vorm": "",
+      "soort": "B",
+      "was": "Następny klient musi dostać kompletny produkt. Twoja firma decyduje, co się stanie z tym.",
+      "beter": "Następny klient musi dostać kompletny produkt. Twoja firma decyduje, co się stanie z tym produktem.",
+      "reden": "De zin eindigde onnatuurlijk op 'z tym'; nu 'met dit product'."
+    },
+    {
+      "id": "be.c.placement.b",
+      "vorm": "",
+      "soort": "B",
+      "was": "W szkole często uczysz się w firmie: to twoja praktyka (stage). W nauce dualnej (duaal leren) uczysz się w szkole i w firmie. Zanim zaczniesz, ty, szkoła i firma podpisujecie umowę: stageovereenkomst. Masz mniej niż 18 lat? Wtedy podpisują też rodzice. W firmie pomaga ci mentor (mentor). Ze szkoły pomaga ci opiekun praktyk (stagebegeleider). Problemy w szkole albo na praktyce? CLB pomaga uczniom za darmo i poufnie. Choroba? Zadzwoń do firmy przed godziną rozpoczęcia i powiedz też szkole. Zasady są różne w każdej szkole: zapytaj opiekuna praktyk.",
+      "beter": "W szkole często uczysz się w firmie: to twoja praktyka (stage). W nauce dualnej (duaal leren) uczysz się w szkole i w firmie. Zanim zaczniesz, ty, szkoła i firma podpisujecie umowę: stageovereenkomst. Masz mniej niż 18 lat? Wtedy podpisują też rodzice. W firmie pomaga ci mentor. Ze szkoły pomaga ci opiekun praktyk (stagebegeleider). Problemy w szkole albo na praktyce? CLB pomaga uczniom za darmo i poufnie. Choroba? Zadzwoń do firmy przed godziną rozpoczęcia i powiedz też szkole. Zasady są różne w każdej szkole: zapytaj opiekuna praktyk.",
+      "reden": "'mentor (mentor)': het Poolse en het Nederlandse woord zijn gelijk, de herhaling tussen haakjes verwart."
+    },
+    {
+      "id": "be.c.council.b",
+      "vorm": "",
+      "soort": "B",
+      "was": "Gmina (gemeente) prowadzi twój adres i wydaje ci dowód osobisty. Przeprowadzka? Zgłoś to w gminie nowego mieszkania w ciągu 8 dni roboczych. Potem dzielnicowy (wijkagent) przychodzi sprawdzić, czy tam mieszkasz. Co 6 lat są wybory do rady gminy (gemeenteraad). Mogą w nich głosować osoby z innego kraju UE, a osoby spoza UE po 5 latach legalnego pobytu. Najpierw trzeba zapisać się w gminie jako wyborca. We Flandrii głosowanie do rady gminy nie jest obowiązkowe. W wyborach federalnych, flamandzkich i europejskich Belgowie muszą iść głosować (opkomstplicht). Dostaniesz list (oproepingsbrief): weź go razem z dowodem osobistym. Nie wiesz? Zapytaj w gminie.",
+      "beter": "Gmina (gemeente) ma zapisany twój adres i wydaje ci dowód osobisty. Przeprowadzka? Zgłoś to w gminie nowego mieszkania w ciągu 8 dni roboczych. Potem dzielnicowy (wijkagent) przychodzi sprawdzić, czy tam mieszkasz. Co 6 lat są wybory do rady gminy (gemeenteraad). Mogą w nich głosować osoby z innego kraju UE, a osoby spoza UE po 5 latach legalnego pobytu. Najpierw zapisujesz się w gminie jako wyborca. We Flandrii głosowanie do rady gminy nie jest obowiązkowe. W wyborach federalnych, flamandzkich i europejskich Belgowie muszą iść głosować (opkomstplicht). Dostaniesz list (oproepingsbrief): weź go razem z dowodem osobistym. Nie wiesz? Zapytaj w gminie.",
+      "reden": "'prowadzi twój adres' is geen Pools (letterlijk 'voert je adres'); en 'you register' was onpersoonlijk ('men moet') gemaakt."
+    },
+    {
+      "id": "be.c.council.w",
+      "vorm": "",
+      "soort": "B",
+      "was": "Po 5 latach legalnego pobytu możesz głosować do rady gminy. Najpierw trzeba zapisać się jako wyborca. Do parlamentu federalnego potrzebne jest obywatelstwo belgijskie.",
+      "beter": "Po 5 latach legalnego pobytu możesz głosować do rady gminy. Najpierw musisz zapisać się jako wyborca. Do parlamentu federalnego potrzebne jest obywatelstwo belgijskie.",
+      "reden": "'You must register' was onpersoonlijk ('men moet'); nu weer 'jij moet'."
+    },
+    {
+      "id": "be.c.police.w",
+      "vorm": "",
+      "soort": "B",
+      "was": "Odpowiada się na piśmie, przed datą w liście. Po tej dacie często jest za późno. W justitiehuis pierwsza porada jest bezpłatna.",
+      "beter": "Odpowiadasz na piśmie, przed datą w liście. Po tej dacie często jest za późno. W justitiehuis pierwsza porada jest bezpłatna.",
+      "reden": "'You react' was onpersoonlijk ('men reageert'); nu 'jij', zoals in be.c.police.o1."
+    },
+    {
+      "id": "be.c.login.s",
+      "vorm": "",
+      "soort": "B",
+      "was": "Przełożony prosi o twoje itsme i hasło, żeby szybko załatwić twoje papiery. Co robisz?",
+      "beter": "Przełożony prosi o twój kod itsme i hasło, żeby szybko załatwić twoje papiery. Co robisz?",
+      "reden": "'itsme code' was 'jouw itsme'; het woord 'code' ontbrak."
+    },
+    {
+      "id": "be.c.aihelp.p",
+      "vorm": "",
+      "soort": "B",
+      "was": "Czy to dobrze? Może pan / pani spojrzeć ze mną?",
+      "beter": "Czy to się zgadza? Może pan/pani ze mną na to zerknąć?",
+      "reden": "'spojrzeć ze mną' is onaf Pools en 'pan / pani' stond met spaties; nu gelijk aan dezelfde zin in c.aihelp.p."
+    },
+    {
+      "id": "be.c.aiprivate.b",
+      "vorm": "",
+      "soort": "B",
+      "was": "To, co wpisujesz do chatbota, firma, która go zrobiła, może zapisać i wykorzystać. Dlatego nigdy nie wpisuj swojego numeru rejestru krajowego (rijksregisternummer), hasła ani danych bankowych. Nie wpisuj też imion ani zdjęć klientów, pacjentów czy kolegów, ani dokumentów z pracy: to dane osobowe, a chroni je prawo o prywatności (GDPR). Wielu pracodawców ma zasady dotyczące AI. Najpierw zapytaj, czy możesz używać go w pracy. Pytanie o twoją prywatność? Urząd ochrony danych (GBA) może pomóc. Niesprawiedliwe traktowanie, także przez aplikację? Unia może pomóc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.",
+      "beter": "To, co wpisujesz do chatbota, firma, która go zrobiła, może zapisać i wykorzystać. Dlatego nigdy nie wpisuj swojego numeru rejestru krajowego (rijksregisternummer), hasła ani danych bankowych. Nie wpisuj też nazwisk ani zdjęć klientów, pacjentów czy kolegów, ani dokumentów z pracy: to dane osobowe, a chroni je prawo o prywatności (GDPR). Wielu pracodawców ma zasady dotyczące AI. Najpierw zapytaj, czy możesz używać go w pracy. Pytanie o twoją prywatność? Urząd ochrony danych (GBA) może pomóc. Niesprawiedliwe traktowanie, także przez aplikację? Unia może pomóc. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.",
+      "reden": "'imię' is alleen de voornaam; 'names' is elders 'nazwisko' (c.aiprivate.b, be.c.details.b)."
+    },
+    {
+      "id": "be.c.aiprivate.s",
+      "vorm": "",
+      "soort": "B",
+      "was": "Chcesz, żeby chatbot napisał raport o kliencie. W raporcie jest imię i adres klienta. Co robisz?",
+      "beter": "Chcesz, żeby chatbot napisał raport o kliencie. W raporcie jest nazwisko i adres klienta. Co robisz?",
+      "reden": "'imię' is alleen de voornaam; in c.aiprivate.s staat 'nazwisko i adres'."
+    },
+    {
+      "id": "be.c.aiprivate.o1",
+      "vorm": "",
+      "soort": "B",
+      "was": "Najpierw pytasz i usuwasz imię oraz adres.",
+      "beter": "Najpierw pytasz i usuwasz nazwisko i adres.",
+      "reden": "'imię' is alleen de voornaam; gelijk aan c.aiprivate.o1 ('nazwisko i adres')."
+    },
+    {
+      "id": "be.c.aiprivate.w",
+      "vorm": "",
+      "soort": "B",
+      "was": "Imiona i adresy to dane osobowe. Nie mogą tak po prostu trafić do innej firmy. Twój pracodawca wie, które aplikacje są dozwolone.",
+      "beter": "Nazwiska i adresy to dane osobowe. Nie mogą tak po prostu trafić do innej firmy. Twój pracodawca wie, które aplikacje są dozwolone.",
+      "reden": "'Imiona' zijn alleen voornamen; gelijk aan c.aiprivate.w ('Nazwisko i adres')."
+    },
+    {
+      "id": "s.bike.1.past",
+      "vorm": "x",
+      "soort": "B",
+      "was": "Droga do pracy była rowerem.",
+      "beter": "Dojazd do pracy był rowerem.",
+      "reden": "'Droga do pracy była rowerem' (de weg naar het werk was een fiets) is geen Pools; 'dojazd rowerem' is de gewone combinatie."
+    },
+    {
+      "id": "kjn.u.basis.1",
+      "vorm": "",
+      "soort": "B",
+      "was": "Potrafię zrozumieć i powiedzieć liczby do dwudziestu.",
+      "beter": "Rozumiem liczby do dwudziestu i umiem je powiedzieć.",
+      "reden": "De 'Ik kan'-zinnen beginnen overal met 'Umiem' of 'Rozumiem'; alleen deze drie hadden 'Potrafię'."
+    },
+    {
+      "id": "kjn.u.basis.2",
+      "vorm": "",
+      "soort": "B",
+      "was": "Potrafię powiedzieć, kim jestem i co mam.",
+      "beter": "Umiem powiedzieć, kim jestem i co mam.",
+      "reden": "De 'Ik kan'-zinnen beginnen overal met 'Umiem'; alleen deze drie hadden 'Potrafię'."
+    },
+    {
+      "id": "kjn.u.basis.3",
+      "vorm": "",
+      "soort": "B",
+      "was": "Potrafię powiedzieć, co muszę, co mi wolno i co chcę.",
+      "beter": "Umiem powiedzieć, co muszę, co mi wolno i co chcę.",
+      "reden": "De 'Ik kan'-zinnen beginnen overal met 'Umiem'; alleen deze drie hadden 'Potrafię'."
+    }
+  ],
+  "vragen": [
+    {
+      "id": "s.sick.3.past",
+      "vorm": "x",
+      "vraag": "De neutrale vorm 'Lekarz jest już powiadomiony telefonicznie' is correct maar deftig voor 'Ik heb de dokter gebeld'. Is 'Był już telefon do lekarza' natuurlijker en eenvoudiger?"
+    },
+    {
+      "id": "s.carpool.3.past",
+      "vorm": "x",
+      "vraag": "'Wysiadka była przy dworcu' voor 'Ik ben bij het station uitgestapt': 'wysiadka' is spreektaal. Goed genoeg als neutrale vorm, of beter bv. 'Wysiadam przy dworcu' (tegenwoordige tijd)?"
+    },
+    {
+      "id": "be.c.review.s",
+      "vorm": "",
+      "vraag": "De 'mentor' in het bedrijf heet in be.c.placement.b 'mentor' en in be.c.review.b/.s/.w 'opiekun praktyki (w firmie)'. Eén woord kiezen, en welk?"
+    },
+    {
+      "id": "be.c.placement.s",
+      "vorm": "",
+      "vraag": "'Firma prosi cię, żeby zacząć jutro' is spreektaal (geen onderwerp bij 'zacząć'). Laten, of m/f/x-vormen maken zoals c.placement.s ('żebyś zaczął / zaczęła', x: 'Firma prosi o rozpoczęcie jutro')?"
+    },
+    {
+      "id": "be.c.aiprivate.b",
+      "vorm": "",
+      "vraag": "De privacywet staat er als 'prawo o prywatności (GDPR)'. Polen kennen die als RODO. 'RODO' toevoegen, bv. '(GDPR, po polsku RODO)'?"
+    },
+    {
+      "id": "be.c.police.b",
+      "vorm": "",
+      "vraag": "'Wtedy możesz najpierw porozmawiać z adwokatem' voor 'you may talk to a lawyer first' (een recht): leest 'możesz' duidelijk als recht, of beter 'masz prawo najpierw porozmawiać z adwokatem'?"
+    },
+    {
+      "id": "be.c.aihelp.w",
+      "vorm": "",
+      "vraag": "'każdy pracownik zbiera wynagrodzenie urlopowe' voor 'builds up holiday pay': leest 'zbiera' als opbouwen, of als ontvangen? Beter 'każdy pracownik wypracowuje wynagrodzenie urlopowe'?"
+    },
+    {
+      "id": "be.c.mychoice.o1",
+      "vorm": "",
+      "vraag": "'Co dobrze robisz w domu, na przykład opiekę nad innymi' (ook in c.mychoice.o1): klinkt 'na przykład opiekę' natuurlijk, of beter 'na przykład opiekujesz się innymi'?"
+    },
+    {
+      "id": "c.complaint",
+      "vorm": "",
+      "vraag": "De titel 'Skarga to nie atak na ciebie' (een klacht is geen aanval op jou) voor 'A complaint is not about you': goed zo, of dichter bij de bron 'Skarga nie dotyczy ciebie'?"
+    },
+    {
+      "id": "c.complaint.b",
+      "vorm": "",
+      "vraag": "'You do not have to solve it yourself' is 'Nie musisz rozwiązywać tego problemu' (zonder 'zelf', om sam/sama te vermijden). Goed genoeg, of 'Nie musisz rozwiązywać tego w pojedynkę'?"
+    }
+  ],
+  "opvallend": [
+    "Het aantal zinnen is voor alle 537 rijen en alle vormen nageteld met de splitser van de app (sentences() in src/lib/dutch.ts): overal gelijk aan het Engels, ook na de verbeteringen. Plaatshouders komen in dit deel niet voor. Nederlandse citaten ('Rechtdoor, dan linksaf.', 'Een momentje, ik vraag het na.', 'Wat vervelend voor u.', 'Niet storen', 'Heet!', 'Te gebruiken tot', 'Ik neem geen blad voor de mond.') en Belgische termen (rijksregisternummer, loonbrief, preventieadviseur, stageovereenkomst, keuring, itsme) staan nog in het Nederlands; getallen, leeftijden, termijnen en telefoonnummers (112, 1733, 1813, 8 werkdagen, 5 en 6 jaar, 14 dagen) kloppen.",
+    "Geen verkeerde betekenis (A) gevonden. De veiligheidsteksten (mestgas, dak, hoogspanning, gas, vleesmachines, vriescel, attractie) zijn regel voor regel vergeleken: nooit/altijd/alleen/mag/moet zijn overal bewaard.",
+    "x-vormen: geen schuine streep meer en m en f verschillen overal. De neutrale vorm is meestal lijdend of onpersoonlijk ('Wszystko na liście kontrolnej jest odhaczone', 'To leżało w pokoju 12'). In de oefening 'Zeg dat het klaar is' wordt dat soms houterig: s.bike.1.past (verbeterd), s.carpool.3.past en s.sick.3.past (vragen).",
+    "Belgische rijen wijken soms af van dezelfde Nederlandse rij: be.c.aihelp.p (andere zin dan c.aihelp.p), be.c.aiprivate.b/.s/.o1/.w ('imię' tegenover 'nazwisko'), be.c.placement.b ('mentor (mentor)'). Gelijkgetrokken. 'pan / pani' met spaties staat alleen in Belgische rijen: be.c.aihelp.p (verbeterd) en buiten dit deel be.c.bsn.p en be.c.payslip.p; de Nederlandse rijen hebben 35 keer 'pan/pani'.",
+    "In de Belgische burgerschapstips was 'you' zonder noodzaak onpersoonlijk gemaakt: be.c.council.b en be.c.council.w ('trzeba zapisać się'), be.c.police.w ('Odpowiada się'). Teruggezet naar 'jij'. Waar het onpersoonlijke het geslacht vermijdt (c.lastday.w 'wszystko zostało oddane', c.housecall.b 'co zostało zrobione', c.lostfound.b 'kiedy to było') is het zo gelaten.",
+    "'gemeente' en 'gemeenteraad' staan in het Engels in het Nederlands; het Pools geeft 'gmina (gemeente)' en 'rada gminy (gemeenteraad)' bij de eerste keer in de tekst en daarna alleen het Poolse woord (titel be.c.council, be.c.council.s/.o1/.w, be.c.police.b/.s). De andere talen doen hetzelfde; niet veranderd.",
+    "De keuzes bij tips staan niet in één vorm: gebiedende wijs in de nieuwe sectortips (c.greetvisitor t/m c.freezer: 'Powiedz…', 'Odmów…'), tegenwoordige tijd in c.lastday.o1-o3 en in de Belgische tips ('Prosisz…', 'Odpowiadasz…'); be.c.nextstep, be.c.neighbours en be.c.join weer gebiedend. Beide zijn correct; niet veranderd.",
+    "Een klant of gast die 'u' zegt is 'pan/pani' (c.visitors.p, c.campsite.p, be.c.doctor.p); in c.boiler.s spreekt de klant de leerling zelf zo aan (zie de eerdere vraag bij c.boiler.q). be.c.join.p ontwijkt het met 'Czy można mówić trochę wolniej?'.",
+    "Vaste termen zijn in dit deel verder gelijk: pakbon = dowód dostawy, mestkelder = zbiornik na gnojowicę, omvormer = falownik, cv-ketel = piec, APK = przegląd techniczny, leidinggevende = przełożony, Nederland = Holandia, Nederlands = niderlandzki."
+  ],
+  "vertrouwen": "hoog"
+}

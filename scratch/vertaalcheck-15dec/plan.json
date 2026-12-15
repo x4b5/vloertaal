@@ -1,0 +1,270 @@
+{
+ "ar": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ar-1.jsonl",
+   "ids": 446,
+   "chars": 139220
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ar-2.jsonl",
+   "ids": 692,
+   "chars": 138893
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ar-3.jsonl",
+   "ids": 294,
+   "chars": 149163
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ar-4.jsonl",
+   "ids": 443,
+   "chars": 175850
+  }
+ ],
+ "ti": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ti-1.jsonl",
+   "ids": 465,
+   "chars": 123375
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ti-2.jsonl",
+   "ids": 633,
+   "chars": 123394
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ti-3.jsonl",
+   "ids": 289,
+   "chars": 123314
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ti-4.jsonl",
+   "ids": 435,
+   "chars": 165636
+  }
+ ],
+ "fa": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/fa-1.jsonl",
+   "ids": 447,
+   "chars": 116764
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/fa-2.jsonl",
+   "ids": 601,
+   "chars": 116120
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/fa-3.jsonl",
+   "ids": 419,
+   "chars": 116146
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/fa-4.jsonl",
+   "ids": 401,
+   "chars": 130646
+  }
+ ],
+ "prs": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/prs-1.jsonl",
+   "ids": 479,
+   "chars": 118725
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/prs-2.jsonl",
+   "ids": 617,
+   "chars": 122511
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/prs-3.jsonl",
+   "ids": 415,
+   "chars": 122774
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/prs-4.jsonl",
+   "ids": 405,
+   "chars": 131902
+  }
+ ],
+ "so": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/so-1.jsonl",
+   "ids": 615,
+   "chars": 169365
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/so-2.jsonl",
+   "ids": 773,
+   "chars": 171390
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/so-3.jsonl",
+   "ids": 624,
+   "chars": 211353
+  }
+ ],
+ "uk": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/uk-1.jsonl",
+   "ids": 450,
+   "chars": 127512
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/uk-2.jsonl",
+   "ids": 614,
+   "chars": 121776
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/uk-3.jsonl",
+   "ids": 384,
+   "chars": 121000
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/uk-4.jsonl",
+   "ids": 410,
+   "chars": 141345
+  }
+ ],
+ "tr": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/tr-1.jsonl",
+   "ids": 566,
+   "chars": 144325
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/tr-2.jsonl",
+   "ids": 714,
+   "chars": 150832
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/tr-3.jsonl",
+   "ids": 535,
+   "chars": 175165
+  }
+ ],
+ "pl": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/pl-1.jsonl",
+   "ids": 626,
+   "chars": 155734
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/pl-2.jsonl",
+   "ids": 681,
+   "chars": 155042
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/pl-3.jsonl",
+   "ids": 537,
+   "chars": 188457
+  }
+ ],
+ "ro": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ro-1.jsonl",
+   "ids": 609,
+   "chars": 150689
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ro-2.jsonl",
+   "ids": 677,
+   "chars": 147897
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/ro-3.jsonl",
+   "ids": 535,
+   "chars": 180534
+  }
+ ],
+ "bg": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/bg-1.jsonl",
+   "ids": 443,
+   "chars": 121087
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/bg-2.jsonl",
+   "ids": 609,
+   "chars": 119930
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/bg-3.jsonl",
+   "ids": 378,
+   "chars": 116459
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/bg-4.jsonl",
+   "ids": 423,
+   "chars": 144325
+  }
+ ],
+ "es": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/es-1.jsonl",
+   "ids": 642,
+   "chars": 165006
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/es-2.jsonl",
+   "ids": 700,
+   "chars": 159774
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/es-3.jsonl",
+   "ids": 563,
+   "chars": 192649
+  }
+ ],
+ "pt": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/pt-1.jsonl",
+   "ids": 570,
+   "chars": 150865
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/pt-2.jsonl",
+   "ids": 718,
+   "chars": 154009
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/pt-3.jsonl",
+   "ids": 556,
+   "chars": 187021
+  }
+ ],
+ "fr": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/fr-1.jsonl",
+   "ids": 617,
+   "chars": 161948
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/fr-2.jsonl",
+   "ids": 679,
+   "chars": 153539
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/fr-3.jsonl",
+   "ids": 526,
+   "chars": 183943
+  }
+ ],
+ "de": [
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/de-1.jsonl",
+   "ids": 618,
+   "chars": 156178
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/de-2.jsonl",
+   "ids": 676,
+   "chars": 150326
+  },
+  {
+   "file": "/tmp/claude-0/s/537289865422/scratchpad/vc/in/de-3.jsonl",
+   "ids": 530,
+   "chars": 181709
+  }
+ ]
+}
