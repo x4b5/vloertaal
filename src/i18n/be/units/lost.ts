@@ -184,37 +184,37 @@ export const uk: Gloss = {
 };
 
 export const tr: Gloss = {
-  'be.w.ww': "C4 (işin bittiğinde işverenden aldığın kâğıt)", // nieuw, nalezen
-  'be.w.uwv': "RVA (işsizlik ödeneğine karar veren ulusal kurum)", // nieuw, nalezen
-  'be.s.ww.1': "VDAB’ye kaydoluyorum.", // nieuw, nalezen
-  'be.c.ww.a': "C4’ümü isteyip sendikaya gidiyorum.", // nieuw, nalezen
-  'be.s.jobends.2': "Justitiehuis’ten tavsiye istiyorum.", // nieuw, nalezen
-  'be.s.jobends.3': "Ziekenfonds’uma sigortamın devam edip etmediğini soruyorum.", // nieuw, nalezen
+  'be.w.ww': "C4 (işin bittiğinde işverenden aldığın kâğıt)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uwv': "RVA (işsizlik ödeneğine karar veren ulusal kurum)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.ww.1': "VDAB’ye kaydoluyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.a': "C4’ümü isteyip sendikaya gidiyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.2': "Justitiehuis’ten tavsiye istiyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.3': "Ziekenfonds’uma sigortamın devam edip etmediğini soruyorum.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.s.newjob.2': 'Maaş bordrolarımı saklıyorum.',
-  'be.c.ww': "İşsizlik ödeneği", // nieuw, nalezen
-  'be.c.ww.b': end("İşini mi kaybettin? İşverenin sana en geç son iş gününde bir C4 verir. Hemen VDAB’ye iş arayan olarak kaydol. Sonra ödeneğe bir sendika (ABVV, ACV ya da ACLVB) üzerinden, üye değilsen HVW üzerinden başvur. Başvuruyu doğrudan RVA’ya yapmazsın: kararı RVA verir. Önce yeterince uzun çalışmış olman gerekir. Ödenek süreyle sınırlıdır: ne kadar süreceği ne kadar çalıştığına bağlıdır. İşten iyi bir neden olmadan kendin mi ayrıldın? O zaman genellikle bir süre ödenek alamazsın.", trBase, 'advice'), // nieuw, nalezen
-  'be.c.ww.p': "Ödenek için başvurmak istiyorum. Ne yapmalıyım?", // nieuw, nalezen
+  'be.c.ww': "İşsizlik ödeneği", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.b': end("İşini mi kaybettin? İşverenin sana en geç son iş gününde bir C4 verir. Hemen VDAB’ye iş arayan olarak kaydol. Sonra ödeneğe bir sendika (ABVV, ACV ya da ACLVB) üzerinden, üye değilsen HVW üzerinden başvur. Başvuruyu doğrudan RVA’ya yapmazsın: kararı RVA verir. Önce yeterince uzun çalışmış olman gerekir. Ödenek süreyle sınırlıdır: ne kadar süreceği ne kadar çalıştığına bağlıdır. İşten iyi bir neden olmadan kendin mi ayrıldın? O zaman genellikle bir süre ödenek alamazsın.", trBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.p': "Ödenek için başvurmak istiyorum. Ne yapmalıyım?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.s': 'İşine kızgınsın ve bugün istifa etmek istiyorsun. Akıllıca olan ne?',
   'be.c.ww.o1': 'Ayrılmadan önce tavsiye alırsın.',
-  'be.c.ww.o2': "Bugün istifa edersin: nasılsa ödenek alırsın.", // nieuw, nalezen
+  'be.c.ww.o2': "Bugün istifa edersin: nasılsa ödenek alırsın.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.o3': 'Hiçbir şey söylemeden işe gitmeyi bırakırsın.',
-  'be.c.ww.w': "İstifa edersen bir süre ödenek alamayabilirsin. Önce amirinle, sendikayla ya da justitiehuis’le konuşmak daha iyi bir yol bulmana yardım edebilir.", // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.ww.w': "İstifa edersen bir süre ödenek alamayabilirsin. Önce amirinle, sendikayla ya da justitiehuis’le konuşmak daha iyi bir yol bulmana yardım edebilir.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends': "İşin bitiyor: başka ne bitiyor?",
-  'be.c.jobends.b': end("İşin bittiğinde son hesaplamanı (eindafrekening) kontrol et ve C4’ünü iste. Büro çalışanı (bediende) mısın? O zaman tatil paranı son maaşınla alırsın. İşçi (arbeider) misin? O zaman onu ertesi yıl tatil kasasından (vakantiekas) alırsın. Ajans üzerinden konut ya da minibüs aynı anda bitebilir. Kira sözleşmenin kendi kuralları var: evden çıkmadan önce tavsiye al. Sağlık için ziekenfonds’un üzerinden sigortalısın. İşsizlik ödeneğiyle genellikle sigortalı kalırsın. Taşınıyor musun? 8 iş günü içinde gemeente’ye (belediye) bildir. Kendi ülkene mi dönüyorsun? Ziekenfonds’una sor.", trBase, 'advice'), // nieuw, nalezen
+  'be.c.jobends.b': end("İşin bittiğinde son hesaplamanı (eindafrekening) kontrol et ve C4’ünü iste. Büro çalışanı (bediende) mısın? O zaman tatil paranı son maaşınla alırsın. İşçi (arbeider) misin? O zaman onu ertesi yıl tatil kasasından (vakantiekas) alırsın. Ajans üzerinden konut ya da minibüs aynı anda bitebilir. Kira sözleşmenin kendi kuralları var: evden çıkmadan önce tavsiye al. Sağlık için ziekenfonds’un üzerinden sigortalısın. İşsizlik ödeneğiyle genellikle sigortalı kalırsın. Taşınıyor musun? 8 iş günü içinde gemeente’ye (belediye) bildir. Kendi ülkene mi dönüyorsun? Ziekenfonds’una sor.", trBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends.p': "Son hesabımı ne zaman alırım?",
-  'be.c.jobends.s': "İşin cuma günü bitiyor. Ajans odanı da ayarlıyor. Ne yaparsın?", // nieuw, nalezen
-  'be.c.jobends.o1': "Kira sözleşmende ne yazdığını sorar, tavsiye alırsın.", // nieuw, nalezen
-  'be.c.jobends.o2': "İş bittiği için cuma günü odadan çıkarsın.", // nieuw, nalezen
-  'be.c.jobends.o3': "Kalırsın ve bunu kimseyle konuşmazsın.", // nieuw, nalezen
-  'be.c.jobends.w': "Kira sözleşmen iş sözleşmenden ayrıdır. Ne kadar kalabileceğin onda yazar. Justitiehuis sana ücretsiz ilk tavsiyeyi verebilir.", // nieuw, nalezen
+  'be.c.jobends.s': "İşin cuma günü bitiyor. Ajans odanı da ayarlıyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o1': "Kira sözleşmende ne yazdığını sorar, tavsiye alırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o2': "İş bittiği için cuma günü odadan çıkarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o3': "Kalırsın ve bunu kimseyle konuşmazsın.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.w': "Kira sözleşmen iş sözleşmenden ayrıdır. Ne kadar kalabileceğin onda yazar. Justitiehuis sana ücretsiz ilk tavsiyeyi verebilir.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob': 'Yeni iş aramak',
-  'be.c.newjob.b': end("Ayrılmadan önce bir referans (referentie) iste. Maaş bordrolarını (loonbrieven), sözleşmeni ve C4’ünü sakla. CV’ni güncelle. VDAB’de (vdab.be) ve geçici iş ajanslarında (interimkantoren) iş ara. İş bulmak için asla para ödeme.", trBase, 'abuse'), // nieuw, nalezen
+  'be.c.newjob.b': end("Ayrılmadan önce bir referans (referentie) iste. Maaş bordrolarını (loonbrieven), sözleşmeni ve C4’ünü sakla. CV’ni güncelle. VDAB’de (vdab.be) ve geçici iş ajanslarında (interimkantoren) iş ara. İş bulmak için asla para ödeme.", trBase, 'abuse'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.p': 'Adınızı referans olarak verebilir miyim?',
   'be.c.newjob.s': 'Biri sana iş teklif ediyor, ama önce “iş için” 300 euro ödemen gerekiyor. Ne yaparsın?',
-  'be.c.newjob.o1': "Ödemezsin. Gerçek bir ajans ararsın.", // nieuw, nalezen
+  'be.c.newjob.o1': "Ödemezsin. Gerçek bir ajans ararsın.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.o2': 'İyi bir iş buna değer diye ödersin.',
   'be.c.newjob.o3': 'Yarısını şimdi, kalanını sonra ödersin.',
-  'be.c.newjob.w': "İş için para istemek bir uyarı işaretidir. Geçici iş ajansı sana iş bulduğu için para alamaz. VDAB’de de iş arayabilirsin.", // nieuw, nalezen
+  'be.c.newjob.w': "İş için para istemek bir uyarı işaretidir. Geçici iş ajansı sana iş bulduğu için para alamaz. VDAB’de de iş arayabilirsin.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pl: Gloss = {
@@ -286,105 +286,105 @@ export const ro: Gloss = {
 };
 
 export const bg: Gloss = {
-  'be.w.ww': "C4 (документът от работодателя, когато работата ти свърши)", // nieuw, nalezen
-  'be.w.uwv': "RVA (националната служба, която решава за обезщетението за безработица)", // nieuw, nalezen
-  'be.s.ww.1': "Записвам се във VDAB.", // nieuw, nalezen
+  'be.w.ww': "C4 (документът от работодателя, когато работата ти свърши)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uwv': "RVA (националната служба, която решава за обезщетението за безработица)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.ww.1': "Записвам се във VDAB.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.a': "Ще поискам своя C4 и ще отида в синдиката.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.s.jobends.2': "Питам за съвет в justitiehuis.", // nieuw, nalezen
+  'be.s.jobends.2': "Питам за съвет в justitiehuis.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.s.jobends.3': "Питам своя ziekenfonds дали осигуровката ми продължава.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.s.newjob.2': 'Пазя фишовете си за заплата.',
-  'be.c.ww': "Обезщетение за безработица", // nieuw, nalezen
-  'be.c.ww.b': end("Загуби работата си? Работодателят ти дава C4, най-късно в последния ти работен ден. Веднага се запиши като търсещ работа във VDAB. След това подай молба за обезщетение чрез синдикат (ABVV, ACV или ACLVB) или чрез HVW, ако не си член. Не подаваш молбата в самата RVA: RVA решава. Първо трябва да имаш достатъчно дълъг трудов стаж. Обезщетението е ограничено във времето: колко дълго зависи от трудовия ти стаж. Напусна по собствено желание, без основателна причина? Тогава обикновено известно време не получаваш обезщетение.", bgBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.ww.p': "Искам да подам молба за обезщетение. Какво трябва да направя?", // nieuw, nalezen
+  'be.c.ww': "Обезщетение за безработица", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.b': end("Загуби работата си? Работодателят ти дава C4, най-късно в последния ти работен ден. Веднага се запиши като търсещ работа във VDAB. След това подай молба за обезщетение чрез синдикат (ABVV, ACV или ACLVB) или чрез HVW, ако не си член. Не подаваш молбата в самата RVA: RVA решава. Първо трябва да имаш достатъчно дълъг трудов стаж. Обезщетението е ограничено във времето: колко дълго зависи от трудовия ти стаж. Напусна по собствено желание, без основателна причина? Тогава обикновено известно време не получаваш обезщетение.", bgBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.p': "Искам да подам молба за обезщетение. Какво трябва да направя?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.s': { m: 'Ядосан си на работата си и искаш да напуснеш днес. Кое е разумно?', f: 'Ядосана си на работата си и искаш да напуснеш днес. Кое е разумно?', x: 'Работата те ядосва и искаш да напуснеш днес. Кое е разумно?' },
   'be.c.ww.o1': 'Първо да потърсиш съвет, преди да напуснеш.',
-  'be.c.ww.o2': "Да напуснеш днес: и без това ще получиш обезщетение.", // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.ww.o2': "Да напуснеш днес: и без това ще получиш обезщетение.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.o3': 'Да спреш да ходиш на работа, без да кажеш нищо.',
-  'be.c.ww.w': "Напускането може да ти струва обезщетението за известно време. Ако първо говориш с началника, синдиката или justitiehuis, може да намериш по-добър път.", // nieuw, nalezen
+  'be.c.ww.w': "Напускането може да ти струва обезщетението за известно време. Ако първо говориш с началника, синдиката или justitiehuis, може да намериш по-добър път.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends': "Работата свършва: какво друго спира?",
-  'be.c.jobends.b': end("Когато работата ти свърши, провери окончателното плащане (eindafrekening) и поискай своя C4. Служител ли си (bediende)? Тогава получаваш парите за отпуск с последната си заплата. Работник (arbeider)? Тогава ги получаваш следващата година от касата за отпуски (vakantiekas). Жилището или бусът чрез агенцията може да спрат по същото време. Договорът ти за наем има свои правила: потърси съвет, преди да напуснеш жилището. За лечение имаш осигуровка чрез своя ziekenfonds. С обезщетение за безработица осигуровката ти обикновено остава. Местиш се? Кажи на gemeente до 8 работни дни. Връщаш се в своята страна? Попитай своя ziekenfonds.", bgBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.jobends.b': end("Когато работата ти свърши, провери окончателното плащане (eindafrekening) и поискай своя C4. Служител ли си (bediende)? Тогава получаваш отпускарските пари с последната си заплата. Работник (arbeider)? Тогава ги получаваш следващата година от касата за отпуски (vakantiekas). Жилището или бусът чрез агенцията може да спрат по същото време. Договорът ти за наем има свои правила: потърси съвет, преди да напуснеш жилището. За лечение имаш осигуровка чрез своя ziekenfonds. С обезщетение за безработица осигуровката ти обикновено остава. Местиш се? Кажи на общината (gemeente) до 8 работни дни. Връщаш се в своята страна? Попитай своя ziekenfonds. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", bgBase, 'advice'), // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.jobends.p': "Кога ще получа окончателното плащане?",
-  'be.c.jobends.s': "Работата ти свършва в петък. Агенцията ти урежда и стаята. Какво правиш?", // nieuw, nalezen
-  'be.c.jobends.o1': "Питаш какво пише в договора за наем и търсиш съвет.", // nieuw, nalezen
-  'be.c.jobends.o2': "Напускаш стаята в петък, защото работата свършва.", // nieuw, nalezen
-  'be.c.jobends.o3': "Оставаш и не говориш за това с никого.", // nieuw, nalezen
-  'be.c.jobends.w': "Договорът ти за наем е отделен от трудовия договор. В него пише колко дълго можеш да останеш. Justitiehuis може да ти даде първи безплатен съвет.", // nieuw, nalezen
+  'be.c.jobends.s': "Работата ти свършва в петък. Агенцията ти урежда и стаята. Какво правиш?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o1': "Питаш какво пише в договора за наем и търсиш съвет.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o2': "Напускаш стаята в петък, защото работата свършва.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o3': "Оставаш и не говориш за това с никого.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.w': "Договорът ти за наем е отделен от трудовия договор. В него пише колко дълго можеш да останеш. Justitiehuis може да ти даде първи безплатен съвет.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob': 'Търсене на нова работа',
-  'be.c.newjob.b': end("Преди да си тръгнеш, поискай препоръка (referentie). Пази фишовете си за заплата (loonbrieven), договора и C4. Обнови CV-то си. Търси работа във VDAB (vdab.be) и в агенции за временна работа (interimkantoren). Никога не плащай, за да получиш работа.", bgBase, 'abuse'), // nieuw, nalezen
+  'be.c.newjob.b': end("Преди да си тръгнеш, поискай препоръка (referentie). Пази фишовете си за заплата (loonbrieven), договора и C4. Обнови CV-то си. Търси работа във VDAB (vdab.be) и в агенции за временна работа (interimkantoren). Никога не плащай, за да получиш работа.", bgBase, 'abuse'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.p': 'Може ли да ви посоча като препоръка?',
   'be.c.newjob.s': 'Някой ти предлага работа, но първо трябва да платиш 300 евро „за работата“. Какво правиш?',
-  'be.c.newjob.o1': "Не плащаш. Търсиш истинска агенция.", // nieuw, nalezen
+  'be.c.newjob.o1': "Не плащаш. Търсиш истинска агенция.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.o2': 'Плащаш, защото добрата работа си струва.',
   'be.c.newjob.o3': 'Плащаш половината сега, а останалото после.',
-  'be.c.newjob.w': "Да искат пари за работа е предупредителен знак. Агенция за временна работа няма право да ти взима пари, за да ти намери работа. Можеш да търсиш работа и във VDAB.", // nieuw, nalezen
+  'be.c.newjob.w': "Да искат пари за работа е предупредителен знак. Агенция за временна работа няма право да ти взима пари, за да ти намери работа. Можеш да търсиш работа и във VDAB.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const es: Gloss = {
-  'be.w.ww': "el C4 (el papel de tu empresa cuando termina tu trabajo)", // nieuw, nalezen
-  'be.w.uwv': "la RVA (la oficina nacional que decide sobre la prestación por desempleo)", // nieuw, nalezen
-  'be.s.ww.1': "Me inscribo en el VDAB.", // nieuw, nalezen
-  'be.c.ww.a': "Pido mi C4 y voy al sindicato.", // nieuw, nalezen
-  'be.s.jobends.2': "Pido consejo en el justitiehuis.", // nieuw, nalezen
-  'be.s.jobends.3': "Pregunto a mi mutua si mi seguro sigue.", // nieuw, nalezen
+  'be.w.ww': "el C4 (el papel de tu empresa cuando termina tu trabajo)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uwv': "la RVA (la oficina nacional que decide sobre la prestación por desempleo)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.ww.1': "Me inscribo en el VDAB.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.a': "Pido mi C4 y voy al sindicato.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.2': "Pido consejo en el justitiehuis.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.3': "Pregunto a mi mutua (ziekenfonds) si mi seguro sigue.", // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.s.newjob.2': 'Guardo mis nóminas.',
-  'be.c.ww': "Prestación por desempleo", // nieuw, nalezen
-  'be.c.ww.b': end("¿Has perdido tu trabajo? Tu empresa te da un C4, como muy tarde tu último día de trabajo. Inscríbete enseguida como demandante de empleo en el VDAB. Después pide tu prestación a través de un sindicato (ABVV, ACV o ACLVB), o de la HVW si no eres afiliado o afiliada. No la pides en la RVA misma: la RVA decide. Primero tienes que haber trabajado bastante tiempo. La prestación está limitada en el tiempo: cuánto dura depende de cuánto tiempo trabajaste. ¿Te fuiste tú, sin una buena razón? Entonces normalmente no tienes prestación durante un tiempo.", esBase, 'advice'), // nieuw, nalezen
-  'be.c.ww.p': "Quiero pedir una prestación. ¿Qué tengo que hacer?", // nieuw, nalezen
+  'be.c.ww': "Prestación por desempleo", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.b': end("¿Has perdido tu trabajo? Tu empresa te da un C4, como muy tarde tu último día de trabajo. Inscríbete enseguida como demandante de empleo en el VDAB. Después pide tu prestación a través de un sindicato (ABVV, ACV o ACLVB), o de la HVW si no eres afiliado o afiliada. No la pides en la RVA misma: la RVA decide. Primero tienes que haber trabajado bastante tiempo. La prestación está limitada en el tiempo: cuánto dura depende de cuánto tiempo trabajaste. ¿Te fuiste tú, sin una buena razón? Entonces normalmente no tienes prestación durante un tiempo.", esBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.p': "Quiero pedir una prestación. ¿Qué tengo que hacer?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.s': 'Tu trabajo te enfada y quieres dejarlo hoy. ¿Qué es lo más sensato?',
   'be.c.ww.o1': 'Primero pides consejo, antes de dejar el trabajo.',
-  'be.c.ww.o2': "Te vas hoy: de todas formas vas a tener una prestación.", // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.ww.o2': "Dejas el trabajo hoy: de todas formas vas a tener una prestación.", // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.ww.o3': 'Dejas de ir al trabajo sin decir nada.',
-  'be.c.ww.w': "Irte puede costarte tu prestación durante un tiempo. Hablar primero con tu encargado, el sindicato o el justitiehuis puede ayudarte a encontrar una salida mejor.", // nieuw, nalezen
+  'be.c.ww.w': "Dejar el trabajo puede costarte tu prestación durante un tiempo. Hablar primero con tu encargado, el sindicato o el justitiehuis puede ayudarte a encontrar una salida mejor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.jobends': "Termina tu trabajo: ¿qué más se acaba?",
-  'be.c.jobends.b': end("Cuando termina tu trabajo, revisa tu finiquito (eindafrekening) y pide tu C4. ¿Eres empleado o empleada (bediende)? Entonces recibes tu paga de vacaciones con tu último sueldo. ¿Obrero u obrera (arbeider)? Entonces la recibes el año siguiente, de la caja de vacaciones (vakantiekas). La vivienda o una furgoneta de la agencia pueden terminar al mismo tiempo. Tu contrato de alquiler tiene sus propias normas: pide consejo antes de dejar la casa. Para tu salud estás asegurado o asegurada por tu mutua (ziekenfonds). Con la prestación por desempleo, normalmente sigues asegurado o asegurada. ¿Te mudas? Avisa a la gemeente (ayuntamiento) en un plazo de 8 días laborables. ¿Vuelves a tu país? Pregunta a tu mutua.", esBase, 'advice'), // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.jobends.b': end("Cuando termina tu trabajo, revisa tu finiquito (eindafrekening) y pide tu C4. ¿Eres empleado o empleada (bediende)? Entonces recibes tu paga de vacaciones con tu último sueldo. ¿Obrero u obrera (arbeider)? Entonces la recibes el año siguiente, de la caja de vacaciones (vakantiekas). La vivienda o una furgoneta de la agencia pueden terminar al mismo tiempo. Tu contrato de alquiler tiene sus propias normas: pide consejo antes de dejar la casa. Para tu salud estás asegurado o asegurada por tu mutua (ziekenfonds). Con la prestación por desempleo, normalmente sigues asegurado o asegurada. ¿Te mudas? Avisa a la gemeente (ayuntamiento) en un plazo de 8 días laborables. ¿Vuelves a tu país? Pregunta a tu mutua.", esBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends.p': "¿Cuándo recibo mi finiquito?",
-  'be.c.jobends.s': "Tu trabajo termina el viernes. La agencia también te consigue la habitación. ¿Qué haces?", // nieuw, nalezen
-  'be.c.jobends.o1': "Preguntas qué dice tu contrato de alquiler, y pides consejo.", // nieuw, nalezen
-  'be.c.jobends.o2': "Dejas la habitación el viernes, porque el trabajo termina.", // nieuw, nalezen
-  'be.c.jobends.o3': "Te quedas, y no hablas de ello con nadie.", // nieuw, nalezen
-  'be.c.jobends.w': "Tu contrato de alquiler es aparte de tu contrato de trabajo. Dice cuánto tiempo puedes quedarte. El justitiehuis puede darte un primer consejo gratis.", // nieuw, nalezen
+  'be.c.jobends.s': "Tu trabajo termina el viernes. La agencia también te consigue la habitación. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o1': "Preguntas qué dice tu contrato de alquiler, y pides consejo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o2': "Dejas la habitación el viernes, porque el trabajo termina.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o3': "Te quedas, y no hablas de ello con nadie.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.w': "Tu contrato de alquiler es aparte de tu contrato de trabajo. Dice cuánto tiempo puedes quedarte. El justitiehuis puede darte un primer consejo gratis.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob': 'Buscar un trabajo nuevo',
-  'be.c.newjob.b': end("Antes de irte, pide una referencia (referentie). Guarda tus nóminas (loonbrieven), tu contrato y tu C4. Actualiza tu CV. Busca trabajo en el VDAB (vdab.be) y en agencias de trabajo temporal (interimkantoren). Nunca pagues para conseguir un trabajo.", esBase, 'abuse'), // nieuw, nalezen
+  'be.c.newjob.b': end("Antes de irte, pide una referencia (referentie). Guarda tus nóminas (loonbrieven), tu contrato y tu C4. Actualiza tu CV. Busca trabajo en el VDAB (vdab.be) y en agencias de trabajo temporal (interimkantoren). Nunca pagues para conseguir un trabajo.", esBase, 'abuse'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.p': '¿Puedo darle su nombre como referencia?',
   'be.c.newjob.s': 'Alguien te ofrece un trabajo, pero primero tienes que pagar 300 euros “por el trabajo”. ¿Qué haces?',
-  'be.c.newjob.o1': "No pagas. Buscas una agencia de verdad.", // nieuw, nalezen
+  'be.c.newjob.o1': "No pagas. Buscas una agencia de verdad.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.o2': 'Pagas, porque un buen trabajo lo vale.',
   'be.c.newjob.o3': 'Pagas la mitad ahora y el resto después.',
-  'be.c.newjob.w': "Pedir dinero por un trabajo es una señal de alarma. Una agencia de trabajo temporal no puede cobrarte por encontrarte trabajo. También puedes buscar trabajo en el VDAB.", // nieuw, nalezen
+  'be.c.newjob.w': "Pedir dinero por un trabajo es una señal de alarma. Una agencia de trabajo temporal no puede cobrarte por encontrarte trabajo. También puedes buscar trabajo en el VDAB.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pt: Gloss = {
-  'be.w.ww': "o C4 (o papel do teu empregador quando o teu trabalho acaba)", // nieuw, nalezen
-  'be.w.uwv': "a RVA (o serviço nacional que decide sobre o subsídio de desemprego)", // nieuw, nalezen
-  'be.s.ww.1': "Inscrevo-me no VDAB.", // nieuw, nalezen
-  'be.c.ww.a': "Peço o meu C4 e vou ao sindicato.", // nieuw, nalezen
-  'be.s.jobends.2': "Peço conselho no justitiehuis.", // nieuw, nalezen
-  'be.s.jobends.3': "Pergunto ao meu ziekenfonds se o meu seguro continua.", // nieuw, nalezen
+  'be.w.ww': "o C4 (o papel do teu empregador quando o teu trabalho acaba)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uwv': "a RVA (o serviço nacional que decide sobre o subsídio de desemprego)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.ww.1': "Inscrevo-me no VDAB.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.a': "Peço o meu C4 e vou ao sindicato.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.2': "Peço conselho no justitiehuis.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.3': "Pergunto ao meu ziekenfonds se o meu seguro continua.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.s.newjob.2': 'Guardo os meus recibos de vencimento.',
-  'be.c.ww': "Subsídio de desemprego", // nieuw, nalezen
-  'be.c.ww.b': end("Perdeste o teu trabalho? O teu empregador dá-te um C4, o mais tardar no teu último dia de trabalho. Inscreve-te logo como candidato a emprego no VDAB. Depois pede o teu subsídio através de um sindicato (ABVV, ACV ou ACLVB), ou da HVW se não fores sócio. Não pedes na própria RVA: é a RVA que decide. Primeiro tens de ter trabalhado tempo suficiente. O subsídio é limitado no tempo: quanto tempo dura depende de quanto tempo trabalhaste. Despediste-te tu, sem uma boa razão? Então normalmente ficas algum tempo sem subsídio.", ptBase, 'advice'), // nieuw, nalezen
-  'be.c.ww.p': "Quero pedir um subsídio. O que tenho de fazer?", // nieuw, nalezen
+  'be.c.ww': "Subsídio de desemprego", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.b': end("Perdeste o teu trabalho? O teu empregador dá-te um C4, o mais tardar no teu último dia de trabalho. Inscreve-te logo como candidato a emprego no VDAB. Depois pede o teu subsídio através de um sindicato (ABVV, ACV ou ACLVB), ou da HVW se não fores membro. Não pedes na própria RVA: é a RVA que decide. Primeiro tens de ter trabalhado tempo suficiente. O subsídio é limitado no tempo: quanto tempo dura depende de quanto tempo trabalhaste. Despediste-te tu, sem uma boa razão? Então normalmente ficas algum tempo sem subsídio.", ptBase, 'advice'), // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.ww.p': "Quero pedir um subsídio. O que tenho de fazer?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.s': 'O teu trabalho irrita-te e queres despedir-te hoje. O que é sensato?',
   'be.c.ww.o1': 'Pedes conselho primeiro, antes de te despedires.',
-  'be.c.ww.o2': "Despedes-te hoje: vais receber um subsídio na mesma.", // nieuw, nalezen
+  'be.c.ww.o2': "Despedes-te hoje: vais receber um subsídio na mesma.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.o3': 'Deixas de ir trabalhar sem dizer nada.',
-  'be.c.ww.w': "Despedires-te pode custar-te o subsídio durante algum tempo. Falar primeiro com o teu chefe, o sindicato ou o justitiehuis pode ajudar-te a encontrar uma solução melhor.", // nieuw, nalezen
+  'be.c.ww.w': "Despedires-te pode custar-te o subsídio durante algum tempo. Falar primeiro com o teu chefe, o sindicato ou o justitiehuis pode ajudar-te a encontrar uma solução melhor.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends': "O teu trabalho acaba: o que mais acaba?",
-  'be.c.jobends.b': end("Quando o teu trabalho acaba, confere o teu acerto final (eindafrekening) e pede o teu C4. És empregado de escritório (bediende)? Então recebes o subsídio de férias com o teu último salário. Operário (arbeider)? Então recebes no ano seguinte, da caixa de férias (vakantiekas). A casa ou uma carrinha da agência podem acabar ao mesmo tempo. O teu contrato de arrendamento tem regras próprias: pede conselho antes de saíres da casa. Para a saúde, estás seguro pelo teu ziekenfonds. Com subsídio de desemprego, normalmente continuas seguro. Mudas de casa? Avisa a gemeente (câmara) em 8 dias úteis. Voltas para o teu país? Pergunta ao teu ziekenfonds.", ptBase, 'advice'), // nieuw, nalezen
+  'be.c.jobends.b': end("Quando o teu trabalho acaba, confere o teu acerto final (eindafrekening) e pede o teu C4. És empregado de escritório (bediende)? Então recebes o subsídio de férias com o teu último salário. Operário (arbeider)? Então recebes no ano seguinte, da caixa de férias (vakantiekas). A casa ou uma carrinha da agência podem acabar ao mesmo tempo. O teu contrato de arrendamento tem regras próprias: pede conselho antes de saíres da casa. Tens seguro de saúde pelo teu ziekenfonds. Com subsídio de desemprego, normalmente continuas a ter seguro. Mudas de casa? Avisa a gemeente (câmara) em 8 dias úteis. Voltas para o teu país? Pergunta ao teu ziekenfonds.", ptBase, 'advice'), // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.jobends.p': "Quando recebo o acerto final de contas?",
-  'be.c.jobends.s': "O teu trabalho acaba na sexta-feira. A agência também te arranja o quarto. O que fazes?", // nieuw, nalezen
-  'be.c.jobends.o1': "Perguntas o que diz o teu contrato de arrendamento, e pedes conselho.", // nieuw, nalezen
-  'be.c.jobends.o2': "Sais do quarto na sexta-feira, porque o trabalho acaba.", // nieuw, nalezen
-  'be.c.jobends.o3': "Ficas, e não falas disso com ninguém.", // nieuw, nalezen
-  'be.c.jobends.w': "O teu contrato de arrendamento é separado do teu contrato de trabalho. Diz quanto tempo podes ficar. O justitiehuis pode dar-te um primeiro conselho grátis.", // nieuw, nalezen
+  'be.c.jobends.s': "O teu trabalho acaba na sexta-feira. A agência também te arranja o quarto. O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o1': "Perguntas o que diz o teu contrato de arrendamento, e pedes conselho.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o2': "Sais do quarto na sexta-feira, porque o trabalho acaba.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o3': "Ficas, e não falas disso com ninguém.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.w': "O teu contrato de arrendamento é separado do teu contrato de trabalho. Diz quanto tempo podes ficar. O justitiehuis pode dar-te um primeiro conselho grátis.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob': 'Procurar um novo trabalho',
-  'be.c.newjob.b': end("Antes de saíres, pede uma referência (referentie). Guarda os teus recibos de vencimento (loonbrieven), o teu contrato e o teu C4. Atualiza o teu CV. Procura trabalho no VDAB (vdab.be) e em agências de trabalho temporário (interimkantoren). Nunca pagues para conseguir um trabalho.", ptBase, 'abuse'), // nieuw, nalezen
+  'be.c.newjob.b': end("Antes de saíres, pede uma referência (referentie). Guarda os teus recibos de vencimento (loonbrieven), o teu contrato e o teu C4. Atualiza o teu CV. Procura trabalho no VDAB (vdab.be) e em agências de trabalho temporário (interimkantoren). Nunca pagues para conseguir um trabalho.", ptBase, 'abuse'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.p': 'Posso dar o seu nome como referência?',
   'be.c.newjob.s': 'Alguém te oferece um emprego, mas primeiro tens de pagar 300 euros "pelo emprego". O que fazes?',
-  'be.c.newjob.o1': "Não pagas. Procuras uma agência a sério.", // nieuw, nalezen
+  'be.c.newjob.o1': "Não pagas. Procuras uma agência a sério.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.o2': 'Pagas, porque um bom emprego vale a pena.',
   'be.c.newjob.o3': 'Pagas metade agora e o resto mais tarde.',
-  'be.c.newjob.w': "Pedir dinheiro por um trabalho é um sinal de alerta. Uma agência de trabalho temporário não te pode cobrar por te arranjar trabalho. Também podes procurar trabalho no VDAB.", // nieuw, nalezen
+  'be.c.newjob.w': "Pedir dinheiro por um trabalho é um sinal de alerta. Uma agência de trabalho temporário não te pode cobrar por te arranjar trabalho. Também podes procurar trabalho no VDAB.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -422,37 +422,37 @@ export const fr: Gloss = {
 };
 
 export const de: Gloss = {
-  'be.w.ww': "das C4 (das Papier von deinem Arbeitgeber, wenn deine Arbeit endet)", // nieuw, nalezen
-  'be.w.uwv': "die RVA (das nationale Amt, das über das Arbeitslosengeld entscheidet)", // nieuw, nalezen
-  'be.s.ww.1': "Ich melde mich beim VDAB an.", // nieuw, nalezen
-  'be.c.ww.a': "Ich frage nach meinem C4 und gehe zur Gewerkschaft.", // nieuw, nalezen
-  'be.s.jobends.2': "Ich hole mir Rat im Justitiehuis.", // nieuw, nalezen
+  'be.w.ww': "das C4 (das Papier von deinem Arbeitgeber, wenn deine Arbeit endet)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uwv': "die RVA (das nationale Amt, das über das Arbeitslosengeld entscheidet)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.ww.1': "Ich melde mich beim VDAB an.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.a': "Ich frage nach meinem C4 und gehe zur Gewerkschaft.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.jobends.2': "Ich hole mir Rat im Justitiehuis.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.s.jobends.3': "Ich frage meinen ziekenfonds, ob meine Versicherung weiterläuft.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.s.newjob.2': 'Ich bewahre meine Lohnabrechnungen auf.',
-  'be.c.ww': "Arbeitslosengeld", // nieuw, nalezen
-  'be.c.ww.b': end("Arbeit verloren? Dein Arbeitgeber gibt dir ein C4, spätestens an deinem letzten Arbeitstag. Melde dich sofort beim VDAB als arbeitssuchend. Beantrage dann dein Arbeitslosengeld über eine Gewerkschaft (ABVV, ACV oder ACLVB) oder über die HVW, wenn du kein Mitglied bist. Du beantragst es nicht bei der RVA selbst: Die RVA entscheidet. Du musst vorher lange genug gearbeitet haben. Das Arbeitslosengeld ist zeitlich begrenzt: Wie lange, hängt davon ab, wie lange du gearbeitet hast. Hast du selbst gekündigt, ohne guten Grund? Dann bekommst du meistens eine Zeit lang kein Arbeitslosengeld.", deBase, 'advice'), // nieuw, nalezen
-  'be.c.ww.p': "Ich möchte Arbeitslosengeld beantragen. Was muss ich tun?", // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.ww': "Arbeitslosengeld", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.b': end("Arbeit verloren? Dein Arbeitgeber gibt dir ein C4, spätestens an deinem letzten Arbeitstag. Melde dich sofort beim VDAB als arbeitssuchend. Beantrage dann dein Arbeitslosengeld über eine Gewerkschaft (ABVV, ACV oder ACLVB) oder über die HVW, wenn du kein Mitglied bist. Du beantragst es nicht bei der RVA selbst: Die RVA entscheidet. Du musst vorher lange genug gearbeitet haben. Das Arbeitslosengeld ist zeitlich begrenzt: Wie lange, hängt davon ab, wie lange du gearbeitet hast. Hast du selbst gekündigt, ohne guten Grund? Dann bekommst du meistens eine Zeit lang kein Arbeitslosengeld.", deBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.ww.p': "Ich möchte Arbeitslosengeld beantragen. Was muss ich tun?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.s': 'Du bist wütend wegen deiner Arbeit und willst heute kündigen. Was ist klug?',
   'be.c.ww.o1': 'Lass dich zuerst beraten, bevor du kündigst.',
-  'be.c.ww.o2': "Kündige heute: Du bekommst sowieso Arbeitslosengeld.", // nieuw, nalezen
+  'be.c.ww.o2': "Kündige heute: Du bekommst sowieso Arbeitslosengeld.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.ww.o3': 'Komm einfach nicht mehr zur Arbeit, ohne etwas zu sagen.',
-  'be.c.ww.w': "Eine Kündigung kann dich eine Zeit lang dein Arbeitslosengeld kosten. Wenn du zuerst mit deinem Vorgesetzten, der Gewerkschaft oder dem Justitiehuis sprichst, findest du vielleicht einen besseren Weg.", // nieuw, nalezen
+  'be.c.ww.w': "Eine Kündigung kann dich eine Zeit lang dein Arbeitslosengeld kosten. Wenn du zuerst mit deinem Vorgesetzten, der Gewerkschaft oder dem Justitiehuis sprichst, findest du vielleicht einen besseren Weg.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.jobends': "Dein Job endet: Was hört noch auf?",
   'be.c.jobends.b': end("Wenn deine Arbeit endet, prüfe deine Schlussabrechnung (eindafrekening) und frag nach deinem C4. Bist du Angestellter (bediende)? Dann bekommst du dein Urlaubsgeld mit deinem letzten Lohn. Arbeiter (arbeider)? Dann bekommst du es im Jahr danach von der Urlaubskasse (vakantiekas). Wohnung oder ein Kleinbus über die Zeitarbeitsfirma können gleichzeitig enden. Dein Mietvertrag hat eigene Regeln: Hol dir Rat, bevor du aus der Wohnung ausziehst. Für deine Gesundheitskosten bist du über deinen ziekenfonds versichert. Mit Arbeitslosengeld bleibst du meistens versichert. Du ziehst um? Sag es der gemeente innerhalb von 8 Arbeitstagen. Du gehst zurück in dein Land? Frag deinen ziekenfonds.", deBase, 'advice'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.jobends.p': "Wann bekomme ich meine Schlussabrechnung?",
   'be.c.jobends.s': "Deine Arbeit endet am Freitag. Die Zeitarbeitsfirma besorgt dir auch dein Zimmer. Was machst du?", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.jobends.o1': "Frag, was in deinem Mietvertrag steht, und lass dich beraten.", // nieuw, nalezen
-  'be.c.jobends.o2': "Verlass das Zimmer am Freitag, weil die Arbeit aufhört.", // nieuw, nalezen
-  'be.c.jobends.o3': "Bleib und sprich mit niemandem darüber.", // nieuw, nalezen
-  'be.c.jobends.w': "Dein Mietvertrag ist getrennt von deinem Arbeitsvertrag. Darin steht, wie lange du bleiben darfst. Im Justitiehuis bekommst du eine erste Beratung kostenlos.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.jobends.o1': "Frag, was in deinem Mietvertrag steht, und lass dich beraten.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o2': "Verlass das Zimmer am Freitag, weil die Arbeit aufhört.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.o3': "Bleib und sprich mit niemandem darüber.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.jobends.w': "Dein Mietvertrag ist getrennt von deinem Arbeitsvertrag. Darin steht, wie lange du bleiben darfst. Im Justitiehuis bekommst du eine erste Beratung kostenlos.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob': 'Neue Arbeit suchen',
-  'be.c.newjob.b': end("Bevor du gehst, bitte um eine Referenz (referentie). Bewahre deine Lohnabrechnungen (loonbrieven), deinen Vertrag und dein C4 auf. Aktualisiere deinen Lebenslauf. Such Arbeit beim VDAB (vdab.be) und bei Zeitarbeitsfirmen (interimkantoren). Zahl nie Geld, um eine Arbeit zu bekommen.", deBase, 'abuse'), // nieuw, nalezen
+  'be.c.newjob.b': end("Bevor du gehst, bitte um eine Referenz (referentie). Bewahre deine Lohnabrechnungen (loonbrieven), deinen Vertrag und dein C4 auf. Aktualisiere deinen Lebenslauf. Such Arbeit beim VDAB (vdab.be) und bei Zeitarbeitsfirmen (interimkantoren). Zahl nie Geld, um eine Arbeit zu bekommen.", deBase, 'abuse'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.p': 'Darf ich Sie als Referenz angeben?',
   'be.c.newjob.s': 'Jemand bietet dir eine Arbeit an, aber zuerst musst du 300 Euro „für die Stelle“ zahlen. Was machst du?',
-  'be.c.newjob.o1': "Zahl nicht. Such eine echte Zeitarbeitsfirma.", // nieuw, nalezen
+  'be.c.newjob.o1': "Zahl nicht. Such eine echte Zeitarbeitsfirma.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.newjob.o2': 'Zahl, eine gute Stelle ist das wert.',
   'be.c.newjob.o3': 'Zahl jetzt die Hälfte und den Rest später.',
-  'be.c.newjob.w': "Geld für eine Stelle zu verlangen ist ein Warnzeichen. Eine Zeitarbeitsfirma darf dir kein Geld dafür berechnen, dass sie Arbeit für dich findet. Du kannst auch beim VDAB nach Arbeit suchen.", // nieuw, nalezen
+  'be.c.newjob.w': "Geld für eine Stelle zu verlangen ist ein Warnzeichen. Eine Zeitarbeitsfirma darf dir kein Geld dafür berechnen, dass sie Arbeit für dich findet. Du kannst auch beim VDAB nach Arbeit suchen.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 /** Somali (so): to be translated, like `de` above. */

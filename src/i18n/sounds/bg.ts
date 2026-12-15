@@ -45,19 +45,19 @@ const t: CultureTranslation = {
     'c.pbgk.a': 'Добре, но ми е студено.',
     'c.pbgk.a.why': 'Питат как си: отговор и как се чувстваш.',
     // The fourth lesson (5 December 2026): l.vowels.
-    'l.vowels': "i или ie, o или oo, e или ee", // nieuw, nalezen
-    'w.kl.vis': "рибата", // nieuw, nalezen
-    'w.kl.vies': "мръсен", // nieuw, nalezen
-    'w.kl.rok': "полата", // nieuw, nalezen
-    'w.kl.rook': "димът", // nieuw, nalezen
-    'w.kl.pen': "химикалката", // nieuw, nalezen
-    'w.kl.peen': "морковът", // nieuw, nalezen
-    's.vowels.1': "Измий си ръцете. Мръсни са.", // nieuw, nalezen
-    's.vowels.2': "Виждам дим до машината.", // nieuw, nalezen
-    's.vowels.3': "Имаш ли химикалка за мен?", // nieuw, nalezen
-    'c.vowels.q': "Какво ядем днес?", // nieuw, nalezen
-    'c.vowels.a': "Ядем риба с моркови и картофи.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.vowels.a.why': "Питат какво има за обяд: ястието, с няколко думи.", // nieuw, nalezen
+    'l.vowels': "i или ie, o или oo, e или ee", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vis': "рибата", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vies': "мръсен", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rok': "полата", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rook': "димът", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.pen': "химикалката", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.peen': "морковът", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.1': "Измий си ръцете. Мръсни са.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.2': "Виждам дим до машината.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.3': "Имаш ли химикалка за мен?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.q': "Какво ядем днес?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a': "Ядем риба с моркови и картофи.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a.why': "Питат какво има за обяд: ястието, с няколко думи.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Отвори уста, малко по-малко, отколкото за „aa“. Езикът отива назад. Кажи го кратко.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'Отвори широко уста. Устните са отпуснати. Езикът лежи ниско и плоско.', // nieuw, nalezen // nagelezen AI 28 nov

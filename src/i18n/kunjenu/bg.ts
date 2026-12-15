@@ -18,9 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Мога да попитам при кого да се явя.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Мога да кажа, че не разбирам.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Мога да помоля някого да говори по-бавно.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "Мога да разбирам и казвам числата до двайсет.", // nieuw, nalezen
-    'kjn.u.basis.2': "Мога да кажа кой съм и какво имам.", // nieuw, nalezen
-    'kjn.u.basis.3': "Мога да кажа какво трябва, какво мога и какво искам.", // nieuw, nalezen
+    'kjn.u.basis.1': "Мога да разбирам и казвам числата до двайсет.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.2': "Мога да кажа кой съм и какво имам.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.3': "Мога да кажа какво трябва, какво ми е разрешено и какво искам да правя.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'kjn.u.do.1': "Мога да разбера кратко указание като „Zet het neer“.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': { m: "Мога да кажа, че съм приключил със задача.", f: "Мога да кажа, че съм приключила със задача.", x: "Мога да кажа, че задачата е готова." }, // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Мога да помоля някого да го запише или да го покаже.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -34,7 +34,7 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "Мога да разбера предупреждение като „Pas op!“.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Мога да кажа, че още не са ме научили на нещо.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "Мога да помоля за помощ, когато нещо е твърде тежко.", // nieuw, nalezen
+    'kjn.u.safety.3': "Мога да помоля за помощ, когато нещо е твърде тежко.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.1': "Мога да попитам къде е пожарогасителят.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Мога да съобщя за злополука.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Мога да кажа какъв опит имам.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -57,7 +57,7 @@ const t: CultureTranslation = {
     'kjn.u.sick.1': "Мога да съобщя за болест и за връщане на работа.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.sick.2': "Мога да кажа какво още не мога.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.sick.3': "Мога да кажа, че отначало работя половин ден.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.contact.1': "Мога да се обадя и да се представя.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.contact.1': "Мога да се обадя и да се представя.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.contact.2': "Мога да помоля някого да ми се обади.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.contact.3': "Мога да напиша кратко съобщение до работата.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.house.1': "Мога да прочета правила като „Roken verboden“.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -95,7 +95,7 @@ const t: CultureTranslation = {
     'kjn.u.money.2': "Мога да откажа на измамник по телефона.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.travel.1': "Мога да кажа как стигам до работа.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.travel.2': "Мога да попитам къде е автобусната спирка.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.society.1': "Мога да попитам дали имам право да гласувам.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.society.1': "Мога да попитам дали имам право да гласувам.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.society.2': "Мога да кажа, че искам да подам възражение.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.1': "Мога да разбера кратки указания в склада.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.2': "Мога да кажа къде е нещо: отляво или отдясно.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -104,7 +104,7 @@ const t: CultureTranslation = {
     'kjn.u.factory.1': "Мога да кажа, че има повреда.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.factory.2': "Мога да кажа какво не е наред с един продукт.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.factory.3': "Мога да съобщя, че имам малко порязване.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.care.1': "Мога да попитам клиент дали може да му помогна.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.care.1': "Мога да попитам клиент дали може да му помогна.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.care.2': "Мога да предам нещо на медицинската сестра.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.horeca.1': "Мога да попитам гостите какво ще пият.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.horeca.2': "Мога да кажа, че ще попитам главния готвач.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -186,7 +186,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "Мога да разпозная някои думи за знаците за безопасност и пожара.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Мога да попитам дали препаратът е отровен.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "Мога да помоля колега да държи стълбата.", // nieuw, nalezen
+    'kjn.u.safework.3': "Мога да помоля колега да държи стълбата.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Мога да кажа, че налягането е твърде високо.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Мога да разкажа при предаването на смяната какво е станало.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -197,34 +197,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "Мога да кажа, че не карам ричтрак без обучение.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Мога да попитам колко от една суровина трябва да се сложи.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': "Мога да кажа какво направих.", // nieuw, nalezen
-    'kjn.u.past.2': "Мога да разкажа какво се е случило.", // nieuw, nalezen
+    'kjn.u.past.1': "Мога да кажа какво направих.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "Мога да разкажа какво се е случило.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': "Мога да кажа защо закъснявам.", // nieuw, nalezen
-    'kjn.u.reason.2': "Мога да попитам защо нещо трябва да се прави.", // nieuw, nalezen
+    'kjn.u.reason.1': "Мога да кажа защо закъснявам.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "Мога да попитам защо нещо трябва да се прави.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "Мога да покажа пътя на посетител.", // nieuw, nalezen
-    'kjn.u.customers.2': "Мога да реагирам спокойно, когато клиент се оплаква.", // nieuw, nalezen
+    'kjn.u.customers.1': "Мога да покажа пътя на посетител.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "Мога да реагирам спокойно, когато клиент се оплаква.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "Мога да кажа, че една поилка е счупена.", // nieuw, nalezen
-    'kjn.u.livestock.2': "Мога да попитам коя крава получава лекарства.", // nieuw, nalezen
-    'kjn.u.animalcare.1': "Мога да кажа какво виждам при болно животно.", // nieuw, nalezen
-    'kjn.u.animalcare.2': "Мога да разкажа на собственик как е минало.", // nieuw, nalezen
+    'kjn.u.livestock.1': "Мога да кажа, че една поилка е счупена.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "Мога да попитам коя крава получава лекарства.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "Мога да кажа какво виждам при болно животно.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "Мога да разкажа на собственик как е минало.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "Мога да попитам гост кога да почистя стаята му.", // nieuw, nalezen
-    'kjn.u.hotel.2': "Мога да кажа къде намерих нещо.", // nieuw, nalezen
-    'kjn.u.recreation.1': "Мога любезно да обясня на посетител, че нещо не е позволено.", // nieuw, nalezen
-    'kjn.u.recreation.2': "Мога да кажа с какво е облечено едно дете.", // nieuw, nalezen
+    'kjn.u.hotel.1': "Мога да попитам гост кога да почистя стаята му.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': "Мога да кажа къде намерих нещо.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "Мога любезно да обясня на посетител, че нещо не е позволено.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.2': "Мога да кажа с какво е облечено едно дете.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "Мога да обясня на клиент какво ще правя.", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "Мога да кажа, че налягането на водата е твърде ниско.", // nieuw, nalezen
-    'kjn.u.evbike.1': { m: "Мога да кажа, че не съм упълномощен.", f: "Мога да кажа, че не съм упълномощена.", x: "Мога да кажа, че нямам разрешение." }, // nieuw, nalezen
-    'kjn.u.evbike.2': "Мога да попитам дали една кола е минала техническия преглед.", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "Мога да обясня на клиент какво ще правя.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.homeinstall.2': "Мога да кажа, че налягането на водата е твърде ниско.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.1': { m: "Мога да кажа, че не съм упълномощен.", f: "Мога да кажа, че не съм упълномощена.", x: "Мога да кажа, че нямам разрешение." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.2': "Мога да попитам дали една кола е минала техническия преглед.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "Мога да попитам дали доставката съвпада със стоковата разписка.", // nieuw, nalezen
-    'kjn.u.foodintake.2': "Мога да кажа, че първо трябва да се изключи машината.", // nieuw, nalezen
-    'kjn.u.stock.1': "Мога да кажа, че наличността не съвпада.", // nieuw, nalezen
-    'kjn.u.stock.2': "Мога да попитам какво означава едно съобщение за грешка.", // nieuw, nalezen
+    'kjn.u.foodintake.1': "Мога да попитам дали доставката съвпада със стоковата разписка.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "Мога да кажа, че първо трябва да се изключи машината.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.1': "Мога да кажа, че наличността не съвпада.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "Мога да попитам какво означава едно съобщение за грешка.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

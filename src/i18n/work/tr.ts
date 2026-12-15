@@ -16,7 +16,7 @@ const t: CultureTranslation = {
     's.cv.2': 'İnşaatta deneyimim var.',
     's.cv.3': 'Üç dil konuşuyorum.',
     'c.cv.q': 'Referansın var mı?',
-    'c.cv.a': 'Evet, önceki patronum referansım.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.cv.a': 'Evet, önceki patronum referansım.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.interview': 'İş görüşmesi',
     'w.sollicitatiegesprek': 'iş görüşmesi',
     'w.begroeten': 'selamlamak',
@@ -65,7 +65,7 @@ const t: CultureTranslation = {
     's.agency.2': 'Görevlendirmem uzatılacak mı?',
     's.agency.3': 'Görevlendirmem ne zaman bitiyor?',
     'c.agency.q': 'Saatlerini bildirdin mi?',
-    'c.agency.a': 'Evet, dün uygulamadan bildirdim.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.agency.a': 'Evet, dün uygulamadan bildirdim.', // nieuw, nalezen // nagelezen AI 15 dec
     'u.papers': 'Konut ve belgeler',
     'l.bsn': 'BSN’in ve belgelerin',
     'w.bsn': 'vatandaş hizmet numarası',
@@ -127,7 +127,7 @@ const t: CultureTranslation = {
     's.phone.1': 'Telefonum dolabımda.',
     's.phone.2': 'Telefonumu kapatıyorum.',
     's.phone.3': 'Burada fotoğraf çekebilir miyim?',
-    'c.phone.q': 'Makinenin yanında telefon kullanma, tamam mı?', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.phone.q': 'Makinenin yanında telefon kullanma, tamam mı?', // nieuw, nalezen // nagelezen AI 15 dec
     'c.phone.a': 'Tamam, mesajları molada atarım.',
     'l.smoking': 'Sigara içmek',
     'w.roken': 'sigara içmek',
@@ -251,7 +251,7 @@ const t: CultureTranslation = {
     's.leave.2': 'Resmî tatilde izinli miyim?',
     's.leave.3': 'Evde acil bir durum var.',
     'c.leave.q': 'Ne zaman tatile gitmek istiyorsun?',
-    'c.leave.a': 'Temmuzda üç hafta tatile gitmek istiyorum.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.leave.a': 'Temmuzda üç hafta tatile gitmek istiyorum.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.illness': 'Evde hasta',
     'w.ziekmelden': 'hastalık bildirmek',
     'w.betermelden': 'iyileştiğini bildirmek',
@@ -401,7 +401,7 @@ const t: CultureTranslation = {
     's.bike.2': 'Lambanı yak!',
     's.bike.3': 'Bisikletini kilitle.',
     'c.bike.q': 'İşe nasıl gidiyorsun?',
-    'c.bike.a': 'Bisikletle geliyorum. Yirmi dakika sürüyorum.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.bike.a': 'Bisikletle geliyorum. Yirmi dakika sürüyorum.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.transit': 'Toplu taşıma ve yol masrafları',
     'w.bus': 'otobüs',
     'w.trein': 'tren',
@@ -451,7 +451,7 @@ const t: CultureTranslation = {
     's.tools.2': 'Merdiven iskeleye dayalı.',
     's.tools.3': 'Beton hâlâ ıslak.',
     'c.tools.q': 'Matkap nerede?',
-    'c.tools.a': 'Matkap kamyonette, arkada.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.tools.a': 'Matkap kamyonette, arkada.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.site': 'Şantiyede güvenlik',
     'w.valbeveiliging': 'düşme koruması (emniyet kemeri)',
     'w.last': 'yük',
@@ -463,7 +463,7 @@ const t: CultureTranslation = {
     's.site.2': 'Düşme korumanı tak.',
     's.site.3': 'İşe başlamadan önce risk kontrolü (LMRA) yapıyorum.',
     'c.site.q': 'Bir saniye çatıda yardım edebilir misin?',
-    'c.site.a': 'Evet, ama önce düşme korumamı takıyorum.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.site.a': 'Evet, ama önce düşme korumamı takıyorum.', // nieuw, nalezen // nagelezen AI 15 dec
     'u.factory': 'Fabrikada',
     'l.line': 'Bant ve makineler',
     'w.lopendeband': 'yürüyen bant, üretim hattı',
@@ -551,7 +551,7 @@ const t: CultureTranslation = {
     's.cleaning.2': 'Koridoru süpüreceğim.',
     's.cleaning.3': 'Çöp kutusunu boşalt.',
     'c.cleaning.q': 'Tuvaletleri bitirdin mi?',
-    'c.cleaning.a': 'Neredeyse. İki tane daha yapmam lazım.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.cleaning.a': 'Neredeyse. İki tane daha yapmam lazım.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.cleansafe': 'Güvenli temizlik',
     'w.glad': 'kaygan',
     'w.bordje': 'uyarı levhası',
@@ -831,7 +831,7 @@ const t: CultureTranslation = {
     'c.transit.o3': 'Amirine şunu söylersin: kanuna göre sana da verilmesi gerekir.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.transit.w': 'Yol parası işverene veya cao’ya bağlıdır. Bunu sormak normaldir ve haklarını bilmene yardım eder.',
     'c.ww': 'İşsizlik maaşı (WW)',
-    'c.ww.b': 'İşini mi kaybettin? WW için mümkün olan en kısa sürede, işsiz kaldığın ilk günden sonraki bir hafta içinde UWV’ye başvur. Genelde son 36 haftanın en az 26’sında çalışmış olman gerekir. İşinden kendin ayrılırsan genelde WW alamazsın. İş arayan olarak werk.nl sitesinde kaydol. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.ww.b': 'İşini mi kaybettin? WW için mümkün olan en kısa sürede, işsiz kaldığın ilk günden sonraki bir hafta içinde UWV’ye başvur. Genelde son 36 haftanın en az 26’sında çalışmış olman gerekir. İşinden kendin ayrılırsan genelde WW alamazsın. İş arayan olarak werk.nl sitesinde kaydol. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.ww.x': 'Başka bir AB ülkesinde iş mi arıyorsun? WW’yi bazen yanında götürebilirsin. Gitmeden önce UWV’den U2 formunu iste. U2 olmadan WW’n kesilir.', // nieuw, nalezen (uit een ander land, 10 nov 2026) // nagelezen AI 22 nov
     'c.ww.p': 'İşsizlik maaşına başvurmak istiyorum. Ne yapmalıyım?',
     'c.ww.s': 'İşine kızgınsın ve bugün istifa etmek istiyorsun. Akıllıca olan ne?',
@@ -846,7 +846,7 @@ const t: CultureTranslation = {
     'c.newjob.o1': 'Ödemezsin. Gerçek bir ajans ararsın.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.newjob.o2': 'İyi bir iş buna değer diye ödersin.',
     'c.newjob.o3': 'Yarısını şimdi, kalanını sonra ödersin.',
-    'c.newjob.w': 'Bir iş için para istemek bir uyarı işaretidir. Geçici iş ajansı sana iş bulduğu için senden para alamaz. İş aramak için werk.nl’ye de bakabilirsin.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.newjob.w': 'Bir iş için para istemek bir uyarı işaretidir. Geçici iş ajansı sana iş bulduğu için senden para alamaz. İş aramak için werk.nl’ye de bakabilirsin.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.tools': 'Toolbox toplantısı',
     'c.tools.b': 'Birçok inşaat alanında düzenli olarak kısa bir güvenlik toplantısı yapılır: toolbox toplantısı. Riskler ve yeni kurallar hakkında bilgi alırsın. Toplantıya git, dinle ve anlamadığın bir şey olursa soru sor. Aletlerini kullanmadan önce kontrol et. Bir alet bozuk mu? Amirine söyle.',
     'c.tools.p': 'Bu matkap bozuk. Başka bir tane var mı?',
@@ -950,7 +950,7 @@ const t: CultureTranslation = {
     's.understood.1': 'Bunu yazar mısınız?',
     's.understood.2': 'Gösterebilir misiniz?',
     's.understood.3': 'Resimli bir talimat var mı?',
-    'c.understood.q': 'Önce ortalığı toplaman, sonra paketlemen gerekiyor.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.understood.q': 'Önce ortalığı toplaman, sonra paketlemen gerekiyor.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.understood.a': 'Yani önce toparlamam mı gerekiyor?',
     'l.keeplearning': 'Öğrenmeye devam et',
     'w.bibliotheek': 'kütüphane (halk kütüphanesi)',
@@ -1077,7 +1077,7 @@ const t: CultureTranslation = {
     's.hours.2': 'Bugün sekiz saat çalışıyorum.',
     's.hours.3': 'Mola yarım saat sürüyor.',
     'c.hours.q': 'Saat kaçta bitiriyorsun?',
-    'c.hours.a': 'Dördü çeyrek geçe bitiriyorum.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.hours.a': 'Dördü çeyrek geçe bitiriyorum.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.measures': 'Para ve ölçüler',
     'w.euro': 'euro',
     'w.cent': 'sent',
@@ -1089,7 +1089,7 @@ const t: CultureTranslation = {
     's.measures.2': 'Bu kutu on kilo geliyor.',
     's.measures.3': 'Kırk kutu saydım.',
     'c.measures.q': 'O tahta ne kadar uzun?',
-    'c.measures.a': 'Tahta tam iki metre uzunluğunda.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.measures.a': 'Tahta tam iki metre uzunluğunda.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.shelves': 'Eskiler öne',
     'c.shelves.b': 'Rafları doldururken ürünlerin üzerindeki tarihe bak. Tarihi daha yakın olan ürünleri öne, yenileri arkaya koy. Müşteriler önden alır, böylece eski ürünler önce satılır. Bir ürünün tarihi geçmiş mi, ya da hasarlı mı? Onu raftan al ve ne yapacağını sor. Koridorları kutulardan ve arabalardan boş tut. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.',
     'c.shelves.p': 'Tarihi geçmiş ürünlerle ne yapayım?',
@@ -1142,7 +1142,7 @@ const t: CultureTranslation = {
     's.aihelp.2': 'Bu cevap doğru mu?',
     's.aihelp.3': 'Benimle birlikte bir bakabilir misiniz?',
     'c.aihelp.q': 'Bunu kendin mi yazdın?',
-    'c.aihelp.a': 'Evet, yapay zekânın yardımıyla yazdım.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.aihelp.a': 'Evet, yapay zekânın yardımıyla yazdım.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.aiprivate': 'Paylaşmadıkların',
     'w.persoonlijk': 'kişisel',
     'w.gegevens': 'bilgiler, veriler (ad, adres, numara)',
@@ -1224,7 +1224,7 @@ const t: CultureTranslation = {
     's.harvest.2': "Hangi sıradan başlıyorum?", // nagelezen (2e lezing)
     's.harvest.3': "Kasa dolu.", // nagelezen (2e lezing)
     'c.harvest.q': "Kaç sıra yaptın?", // nagelezen (2e lezing)
-    'c.harvest.a': "Dört sıra yaptım. İki tane daha yapmam lazım.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.harvest.a': "Dört sıra yaptım. İki tane daha yapmam lazım.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.greensafe': "Serada güvenlik", // nagelezen (2e lezing)
     'w.spuitmiddelen': "tarım ilaçları (bitkiler için kimyasallar)", // nagelezen (2e lezing)
     'w.bespoten': "ilaçlanmış (tarım ilacıyla)", // nagelezen (2e lezing)
@@ -1398,7 +1398,7 @@ const t: CultureTranslation = {
     'w.bijzonderheid': "kapı", // nieuw, nalezen // nagelezen AI 28 nov
     's.handover.1': "Yerimi topluyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     's.handover.2': "İşimi kontrol edebilir misiniz?", // nieuw, nalezen // nagelezen AI 28 nov
-    's.handover.3': "Patronuma işi bitirdiğimi bildiriyorum.", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.handover.3': "Patronuma işi bitirdiğimi bildiriyorum.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handover.q': "Her şey bitti mi?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.handover.a': "Neredeyse. Dört numaralı oda kilitliydi.", // nieuw, nalezen // nagelezen AI 28 nov
     'u.tech': "Atölyede", // nieuw, nalezen // nagelezen AI 28 nov
@@ -1691,7 +1691,7 @@ const t: CultureTranslation = {
     'c.mychoice.o3': "Her işi yapabileceğini, gerçekten her şeyi.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.mychoice.w': "Evde kazandığın beceriler de sayılır. Bakım, planlama ve yardım, işverenlerin ihtiyaç duyduğu becerilerdir. Ne yaptığını bir örnekle anlat.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.nextstep': "Entree’den sonra: seviye 2 ya da iş", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.nextstep.b': "Entree diplomasıyla mbo’nun seviye 2’sine geçebilirsin. Seviye 2 ya da daha yüksek bir diploma, temel yeterliliktir (startkwalificatie). İş bulmana ve işini korumana yardım eder. Bbl’de bir şirkette çalışır ve haftada yaklaşık bir gün okula gidersin. Bunun için bir işe ya da bir çalış-öğren yerine (leerwerkbaan) ihtiyacın var. Bir açık güne git ve okuldaki danışmanınla konuş.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.nextstep.b': "Entree diplomasıyla mbo’nun seviye 2’sine geçebilirsin. Seviye 2 ya da daha yüksek bir diploma, temel yeterliliktir (startkwalificatie). İş bulmana ve işini korumana yardım eder. Bbl’de bir şirkette çalışır ve haftada yaklaşık bir gün okula gidersin. Bunun için bir işe ya da bir çalış-öğren yerine (leerwerkbaan) ihtiyacın var. Bir açık güne git ve okuldaki danışmanınla konuş.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.nextstep.p': "Entree’den sonra seviye 2’ye geçebilir miyim?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.nextstep.s': "Entree diploman var. Bir şirket sana eğitimsiz bir iş teklif ediyor. Sen de öğrenmeye devam etmek istiyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.nextstep.o1': "Şirkete bbl yeri olup olmadığını sorarsın.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -1856,7 +1856,7 @@ const t: CultureTranslation = {
     's.siteday.2': "Şantiye şefi barakada.", // nieuw, nalezen // nagelezen AI 28 nov
     's.siteday.3': "Dikkat, burada ayağın takılabilir.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.siteday.q': "Bu tahtalar nereye gidecek?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.siteday.a': "Bu tahtalar girişteki konteynere gidecek.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.siteday.a': "Bu tahtalar girişteki konteynere gidecek.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.siteday': "Düzenli şantiye, güvenli şantiyedir", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.b': "Şantiyede ortalığı toplamak işin bir parçasıdır, herkes için. Ortada duran tahtalar, kablolar ve atıklar insanların takılıp düşmesine yol açar. Bu yüzden kendi yerini sadece gün sonunda değil, gün içinde de topla. Atıklar ayrılır: ahşap, taş ve metal çoğu zaman ayrı konteynerlere gider. Hangisi olduğundan emin değil misin? Sor. Dışarı çıkmış bir çivi ya da kapağı olmayan bir çukur mu görüyorsun? Güvenli bir şekilde yapabiliyorsan düzelt, ya da şantiye şefine (de uitvoerder) söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.siteday.p': "Burayı topluyorum. Böylece kimse takılıp düşmez.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2300,7 +2300,7 @@ const t: CultureTranslation = {
     's.tiletools.2': "Fayansı fayans kesiciyle kesiyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiletools.3': "Önce katlanır metreyle ölç.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiletools.q': "Mikser nerede?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiletools.a': "Mikser kovanın orada, kapının yanında.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.tiletools.a': "Mikser kovanın orada, kapının yanında.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.tiletools': "Yapıştırıcı sertleşmeden aletlerini temizle", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.b': "Fayans yapıştırıcısı ve sıva çabuk sertleşir, aletlerinin üstünde de. Bu yüzden dişli malayı, malayı ve mikseri hemen bir kova suda temizle, moladan önce de. Sertleşmiş yapıştırıcı çıkmaz ve üstünde sert yapıştırıcı olan dişli mala kötü çizgiler yapar. Kirli suyu lavaboya ya da gidere dökme: tıkanır. Suyun nereye dökülebileceğini sor. Mikser: iki elinle tut ve yavaş çalıştır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiletools.p': "Dişli malayı bir temizliyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2320,7 +2320,7 @@ const t: CultureTranslation = {
     's.tiling.2': "Fayansların arasına derz artısı koy.", // nieuw, nalezen // nagelezen AI 28 nov
     's.tiling.3': "Önce kurşun kalemle orta çizgiyi çiz.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.tiling.q': "Fayanslara nereden başlıyorum?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.tiling.a': "Ortadan, orta çizgiden başlıyorsun.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.tiling.a': "Ortadan, orta çizgiden başlıyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.tiling': "Orta çizgiden başla, az yapıştırıcıyla", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.b': "Fayansçı bir köşeden başlamaz. Önce kurşun kalem ve su terazisiyle orta çizgiyi çizersin ve oradan başlarsın. O zaman iki uçtaki kesik fayanslar aynı boyda olur. Sadece kısa sürede fayansla kapatabileceğin kadar yapıştırıcı sür. Çok uzun bekleyen yapıştırıcının üstünde kuru bir kabuk oluşur ve o zaman fayanslar iyi yapışmaz. Her kesişme noktasına bir derz artısı koy, böylece bütün derzler aynı olur. Sık sık su terazisiyle kontrol et: eğri bir fayansı şimdi düzeltmek kolay, yarın zor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.tiling.p': "Bir seferde çok fazla yapıştırıcı sürmüyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2383,7 +2383,7 @@ const t: CultureTranslation = {
     's.angles.2': "Açıyı iletkili gönyeyle ölç.", // nieuw, nalezen // nagelezen AI 28 nov
     's.angles.3': "Borunun şekli silindirdir.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.angles.q': "Bu açı kaç derece?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.angles.a': "Bu açı kırk beş derece. Bu, dik açının yarısı.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.angles.a': "Bu açı kırk beş derece. Bu, dik açının yarısı.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.angles': "Büyük bir köşeyi 3, 4 ve 5 ile kontrol et", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.b': "Şantiyede çoğu zaman dik açıyı kontrol edersin: zemindeki bir duvar, bir odanın köşesi. Küçük bir köşeyi gönyeyle ya da iletkili gönyeyle kontrol edersin. Büyük bir köşe için eski bir yöntem var. Bir tarafta 3 metre, öbür tarafta 4 metre ölç ve ikisine de bir işaret koy. İşaretten işarete tam 5 metre mi? O zaman açı 90 derecedir. Daha küçük de olur: 30, 40 ve 50 santimetre.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.angles.p': "Bu açı dik değil.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2403,7 +2403,7 @@ const t: CultureTranslation = {
     's.size.2': "Hacim, uzunluk çarpı genişlik çarpı yüksekliktir.", // nieuw, nalezen // nagelezen AI 28 nov
     's.size.3': "On milimetre bir santimetredir.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.size.q': "Zemin kaç metrekare?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.size.a': "Zemin dörde beş metre. Bu da yirmi metrekare eder.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.size.a': "Zemin dörde beş metre. Bu da yirmi metrekare eder.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.size': "Ne kadar gerektiğini hesapla, biraz da ekle", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.b': "Kaç fayans, ne kadar boya, ne kadar kum? Bunu alanla ya da hacimle hesaplarsın. Alan: uzunluk çarpı genişlik, metrekare olarak. Hacim: uzunluk çarpı genişlik çarpı yükseklik, metreküp olarak. Her şeyi aynı birimle ölç: hepsi metre ya da hepsi santimetre. Ölçüleri yaz, aklında tutma. Sonra kesilen parçalar ve hatalar için biraz fazlasını ekle. Emin değil misin? Bir iş arkadaşından hesabını kontrol etmesini iste.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.size.p': "Ölçüleri yazıyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2423,7 +2423,7 @@ const t: CultureTranslation = {
     's.paint.2': "Kenarı bantla kapat.", // nieuw, nalezen // nagelezen AI 28 nov
     's.paint.3': "Boya kabına biraz boya koy.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.paint.q': "Hangi fırçayı alayım?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.paint.a': "Duvar için geniş fırçayı, köşeler için ince fırçayı al.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.paint.a': "Duvar için geniş fırçayı, köşeler için ince fırçayı al.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.paint': "İyice karıştır ve yukarıdan aşağı boya", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.b': "Bir süre bekleyen boya, kutunun dibinde koyu olur. Bu yüzden önce karıştırma çubuğuyla, renk her yerde aynı olana kadar iyice karıştır. Büyük kutudan boyama: boya kabına biraz boya koy ve kutuyu yeniden kapat. O zaman boya bozulmaz. Yukarıdan aşağı boya, böylece damlalar ıslak boyanın üstüne düşer ve onları hâlâ fırçayla düzeltebilirsin. Duvar için geniş fırçayı, köşeler için ince fırçayı kullan. Sonunda fırçaları hemen temizle.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.paint.p': "Önce boyayı iyice karıştırıyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2443,7 +2443,7 @@ const t: CultureTranslation = {
     's.prep.2': "Ahşabı zımparalayıp pürüzsüz yap.", // nieuw, nalezen // nagelezen AI 28 nov
     's.prep.3': "Tozu küçük süpürge fırçasıyla süpür.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.prep.q': "Artık boyayabilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.prep.a': "Hayır, önce zımparalaman ve deliği kapatman gerekiyor.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.prep.a': "Hayır, önce zımparalaman ve deliği kapatman gerekiyor.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.prep': "İyi boya işi boyadan önce başlar", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.b': "Boya kirin, tozun ya da gevşek eski boyanın üstüne iyi yapışmaz. Bu yüzden önce gevşek boyayı boya kazıyıcıyla kazı. Delikleri macun ve macun spatulasıyla doldur ve macunun kurumasını bekle. Sonra zımparalayıp pürüzsüz yap. Zımparadan sonra tozu küçük süpürge fırçasıyla süpür, kenarlardan da. En son, temiz kalması gereken yerleri bantla kapat, mesela pencereleri ve prizleri. Zımpara ince toz yapar: toz maskesi tak ve hangisi olduğunu sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.prep.p': "Önce zımpara, sonra boya.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2463,7 +2463,7 @@ const t: CultureTranslation = {
     's.brick.2': "Derzi derz demiriyle düzle.", // nieuw, nalezen // nagelezen AI 28 nov
     's.brick.3': "Duvarı el fırçasıyla temizle.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.brick.q': "Kaç tuğlan kaldı?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.brick.a': "Bir paletim daha var. Bugün için yeter.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.brick.a': "Bir paletim daha var. Bugün için yeter.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.brick': "Çalışırken duvarı temiz tut", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.b': "Tuğlaları dizerken harç ıslaktır ve birkaç saatte sertleşir. Bu yüzden temiz çalış. Derzden taşan harcı hemen malayla kazı. Derzleri, harç biraz katılaşınca derz demiriyle düzle, harç hâlâ ıslakken değil. Sonra duvarı el fırçasıyla fırçala. Tuğlanın önündeki sert harcı çıkarmak çok zordur. Gün sonunda duvarın üstünü ört, böylece yağmur harcı yıkamaz.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.brick.p': "Derzleri düzlüyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2503,7 +2503,7 @@ const t: CultureTranslation = {
     's.wood.2': "Kenarı rendeleyip pürüzsüz yap.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wood.3': "Keskiye tokmakla vur.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wood.q': "Hangi testere lazım?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wood.a': "Bu küçük parça için sırtlı testere lazım.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.wood.a': "Bu küçük parça için sırtlı testere lazım.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.wood': "Kısa kalan düzeltilemez", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.b': "Çok kısa kesilen ahşap yeniden uzatılamaz. Bu yüzden iki kez ölç ve kesmeden önce çizgiyi çiz. Çizginin yanından, ihtiyacın olmayan parçanın tarafından kes. Ahşabı sabit tut: tezgâhta ya da bir işkenceyle, dizinin üstünde değil. Bırak işi testere yapsın, uzun ve sakin hareketlerle. Keskiyi vücudundan ve öbür elinden uzağa doğru it. Keskiyi ve rendeyi keskin tut: kör bir alet daha kolay kayar.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wood.p': "Bir kez daha ölçüyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2563,7 +2563,7 @@ const t: CultureTranslation = {
     's.fix.2': "Cıvatayı alyan anahtarıyla sık.", // nieuw, nalezen // nagelezen AI 28 nov
     's.fix.3': "Düz tornavidayı al, yıldızı değil.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.fix.q': "Bu rafı nasıl sabitlerim?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.fix.a': "İki dübel ve iki vidayla sabitlersin.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.fix.a': "İki dübel ve iki vidayla sabitlersin.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.fix': "Sıkı, ama fazla sıkı değil", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.b': "Bir vida ya da cıvata sıkı olmalı, ama fazla sıkı değil. Çok sert çevirirsen diş bozulur ya da ahşap yarılır. Artık dönmeyene kadar çevir, sonra dur. Akülü matkapta önce numaralı halkayı düşük bir sayıya getir. Duvardaki bir raf, duvara uygun dübel ister: taş duvar, ince bir levha duvardan başka dübel ister. Yapıştırıcı zaman ister: parçaları birbirine bastır, bir işkenceyle tut ve yapıştırıcı kuruyana kadar bekle.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.fix.p': "Raf iyi sabitlendi mi?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2643,7 +2643,7 @@ const t: CultureTranslation = {
     's.upkeep.2': "Yağı temizlik beziyle sil.", // nieuw, nalezen // nagelezen AI 28 nov
     's.upkeep.3': "Hava tabancasını asla birine doğru tutma.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.upkeep.q': "Makineyi ne zaman yağlıyoruz?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.upkeep.a': "Makineyi her pazartesi, ilk vardiyadan önce yağlıyoruz.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.upkeep.a': "Makineyi her pazartesi, ilk vardiyadan önce yağlıyoruz.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.upkeep': "Temiz bir makine sorunlarını gösterir", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.b': "Küçük bakım çoğu zaman işin bir parçasıdır: silmek, yağlamak ve gres yapmak. Bunu sadece makine kapalıyken ve nasıl yapıldığını öğrendiysen yap. Temiz bir makineyi kontrol etmek kolaydır: bir sızıntıyı ya da gevşek bir parçayı hemen görürsün. Yerdeki yağ kaygandır. Sızıntının altına bir damlama tavası koy, yeri sil ve ekip liderine söyle. Yağlı bezleri özel çöp kutusuna at. Hava tabancasını asla bir insana doğru tutma ve onunla asla giysilerini ya da cildini temizleme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.upkeep.p': "Makine yağ sızdırıyor.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2665,7 +2665,7 @@ const t: CultureTranslation = {
     's.wiring.2': "Telleri klemense sabitle.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wiring.3': "Kablolar kablo kanalına girer.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wiring.q': "Hangi tel nereye gidiyor?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wiring.a': "Kahverengi kahverengiye, mavi maviye gider.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.wiring.a': "Kahverengi kahverengiye, mavi maviye gider.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.wiring': "Renkler telin ne yaptığını söyler", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.b': "Bir binada tellerin sabit renkleri vardır. Kahverengi (bazen siyah ya da gri) elektriği getirir. Mavi geri döner. Yeşil-sarı topraktır: insanları korur ve asla başka bir şey için kullanılmaz. Aynı rengi aynı renge bağla. Teli sadece klemense sığacak kadar soy: dışarıda hiç çıplak bakır kalmamalı. Teli içeri it, sonra sabit olduğunu kontrol etmek için hafifçe çek. Hangi telin hangisi olduğundan emin değil misin? Dur ve sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.wiring.p': "Toprak hangi renk?", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2787,7 +2787,7 @@ const t: CultureTranslation = {
     's.handling.2': "Kaldırma kancası iyice kapandı mı?", // nieuw, nalezen // nagelezen AI 28 nov
     's.handling.3': "Parça arabasını it, çekme.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.handling.q': "Caraskalın altında durabilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.handling.a': "Hayır, asılı bir yükün altında asla durmamalısın.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.handling.a': "Hayır, asılı bir yükün altında asla durmamalısın.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handling': "Ağır işi caraskal yapsın", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.b': "Ağır parçalar sırtınla değil, bir caraskal ya da kaldırma yardımcısıyla kaldırılır. Kaldırmadan önce kancayı kontrol et: emniyet mandalı kapanmalı. Yavaş kaldır ve ellerini ve ayaklarını yükten uzak tut. Asılı bir yükün altında asla durma ya da yürüme. Bir parçayı döndürmek için döner tablayı kullan: o zaman sırtını bükmen gerekmez. Bir arabayı ya da tekerlekli kafesi it: nereye gittiğini görürsün ve sırtın daha az yorulur. Caraskalı sadece nasıl kullanılacağını öğrendiysen kullan. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.handling.p': "Caraskalı kullanıyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -2829,7 +2829,7 @@ const t: CultureTranslation = {
     's.sowing.2': "Çeliği saksı toprağına koy.", // nieuw, nalezen // nagelezen AI 28 nov
     's.sowing.3': "Genç bitkilere biraz su ver.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sowing.q': "Tohum ne kadar derine girmeli?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.sowing.a': "Tohum yarım santimetre derine girmeli, daha derine değil.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.sowing.a': "Tohum yarım santimetre derine girmeli, daha derine değil.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.sowing': "Küçük bitkiler nazik bir el ister", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.b': "Genç bitkiler zayıftır. Bir çeliği ya da fideyi saptan değil, yapraktan tut: yaprak yeniden büyür, kırık bir sap büyümez. Toprağı sert değil, hafifçe bastır. Tohumlar akıp gitmesin diye suyu yavaşça, ince bir püskürtmeyle ver. Temiz ellerle ve temiz viyollerle çalış: genç bitkiler kolayca hastalanır. Herkes içinde ne olduğunu bilsin diye her viyolün üstüne tarihi ve bitki çeşidini yaz.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.sowing.p': "Onu yapraktan tutuyorum.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -3012,7 +3012,7 @@ const t: CultureTranslation = {
     's.pruning.2': "Bu dal kuru. Onu testereyle kes.", // nieuw, nalezen // nagelezen AI 28 nov
     's.pruning.3': "Dalları bir yığına koy.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.q': "Hangi dallar kesilmeli?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.pruning.a': "Sadece kuru dallar kesilmeli.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.pruning.a': "Sadece kuru dallar kesilmeli.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.pruning': "Temiz bir kesik en iyi iyileşir", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.b': "Keskin ve temiz bir makasla buda. Temiz bir kesik hızla iyileşir; yırtılmış bir dal hastalanır. Bir tomurcuğun ya da yan dalın hemen üstünden kes ve uzun bir parça bırakma. Önce kuru ve kırık dalları kes. Öbür elini bıçaklardan uzak tut. Eldiven giy: bazı bitkilerin dikeni vardır ya da cildini kızartır. İşten sonra makası temizle.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pruning.p': "Nereden kesmem gerekiyor?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3032,11 +3032,11 @@ const t: CultureTranslation = {
     's.hedge.2': "Çiti güzel ve düz kes.", // nieuw, nalezen // nagelezen AI 28 nov
     's.hedge.3': "Bahçe atığını el arabasıyla götür.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.q': "Çit ne kadar yüksek kalmalı?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.hedge.a': "Çit ipe kadar kalmalı, daha alçak değil.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.hedge.a': "Çit ipe kadar kalmalı, daha alçak değil.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.hedge': "Önce yuva var mı bak", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.b': "İlkbaharda ve yazın kuşlar çitlere ve çalılara yuva yapar. Kuşların kullandığı yuvalar koruma altındadır. Bu yüzden kesmeden önce çitin içine bak. Yumurtalı ya da yavru kuşlu bir yuva mı görüyorsun? Orayı kesme ve amirine söyle. Çit budama makinesini iki elinle tut. Yerde ya da sağlam bir merdivende dur, asla bir sandalyede ya da bir kovanın üstünde durma. Kabloyu arkanda tut.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.p': "Burada bir yuva var.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.hedge.s': "Mayıs ayında bir çit buduyorsun. Yavru kuşlu bir yuva görüyorsun. Ne yaparsın?", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.hedge.s': "Mayıs ayında bir çit buduyorsun. Yavru kuşlu bir yuva görüyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
     'c.hedge.o1': "Orada durur ve amirine söylersin.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.o2': "Etrafını dikkatlice kesersin.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hedge.o3': "Yuvayı çıkarır ve devam edersin.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3093,7 +3093,7 @@ const t: CultureTranslation = {
     's.planting.2': "Ağacı kazığın yanına dik olarak koy.", // nieuw, nalezen // nagelezen AI 28 nov
     's.planting.3': "Yeni bitkilere bol su ver.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.q': "Bu bitki nereye gidiyor?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.planting.a': "Bu bitki çiçek tarhının arkasına, duvarın yanına gidiyor.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.planting.a': "Bu bitki çiçek tarhının arkasına, duvarın yanına gidiyor.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.planting': "Toprağın altında: kablolar ve borular", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.b': "Çimin ve kaldırımın altında çoğu zaman kablolar ve borular vardır: elektrik, gaz, su ve internet için. Bu yüzden dikkatlice kaz. Toprakta renkli bir şerit ya da plastik bir levha mı görüyorsun, ya da sert bir şeye mi çarpıyorsun? Kazmayı durdur ve amirine söyle. Asla zorla kazmaya devam etme. Ağır bir ağacı ya da büyük bir kök topunu birlikte ve dizlerini bükerek kaldırın. Yeni bir bitkiye aynı gün su ver. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.planting.p': "Sert bir şeye çarpıyorum.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3174,7 +3174,7 @@ const t: CultureTranslation = {
     's.visitors.2': "Buyurun, ziyaretçi kartınız.", // nieuw, nalezen // nagelezen AI 28 nov
     's.visitors.3': "Sizi asansöre götüreyim.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.q': "Montumu nereye bırakabilirim?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.visitors.a': "Montunuzu vestiyere, asansörün yanına bırakabilirsiniz.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.visitors.a': "Montunuzu vestiyere, asansörün yanına bırakabilirsiniz.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.visitors': "Her ziyaretçi kayıt yaptırır", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.b': "Her ziyaretçi adını listeye yazar ya da ekranda kayıt yaptırır ve bir ziyaretçi kartı alır. Böylece binada kimin olduğunu bilirsin. Yangın olduğunda bu önemlidir: herkes dışarı çıkmalıdır ve biri listeyi kontrol eder. Ziyaretin sonunda ziyaretçi kartı geri verir. Tanımadığın insanları arkandan içeri alma: kime geldiklerini kibarca sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.visitors.p': "Kime geldiniz?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3194,7 +3194,7 @@ const t: CultureTranslation = {
     's.mailroom.2': "Mektupları doğru posta gözüne koy.", // nieuw, nalezen // nagelezen AI 28 nov
     's.mailroom.3': "Bu paket hasarlı.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.q': "Bu paket kimin için?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.mailroom.a': "Bu paket mali işler için, ikinci katta.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.mailroom.a': "Bu paket mali işler için, ikinci katta.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.mailroom': "Posta özeldir", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.b': "Posta ve paketler özeldir. Başkası için gelen bir mektubu ya da paketi asla açma. Her parçanın üstündeki adı ve bölümü kontrol et ve onu doğru posta gözüne koy. Bir kurye paket getirdiğinde, imzalamadan önce ona bak: hasarlı mı? Bunu not et. Bir paket garip mi: kokuyor mu, sızdırıyor mu ya da göndereni yok mu? Onu açma ve amirine söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mailroom.p': "Kutu ıslak ve yırtık.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3254,7 +3254,7 @@ const t: CultureTranslation = {
     's.repairs.1': "Koridordaki lambayı değiştir.", // nieuw, nalezen // nagelezen AI 28 nov
     's.repairs.2': "Kapı kolu gevşek.", // nieuw, nalezen // nagelezen AI 28 nov
     's.repairs.3': "Sandalyeyi değil, merdiveni al.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.repairs.q': "Duman dedektörü ötüyor mu?", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.repairs.q': "Duman dedektörü ötüyor mu?", // nieuw, nalezen // nagelezen AI 15 dec
     'c.repairs.a': "Evet, pil neredeyse bitti.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.repairs': "Merdiven, asla sandalye değil", // nieuw, nalezen // nagelezen AI 28 nov
     'c.repairs.b': "Bir lamba ya da yüksek bir raf için merdiven kullan, asla bir sandalye, masa ya da kutu kullanma. Onu düz bir zemine koy, tamamen aç ve en üst basamakta durma. Bir lambayı değiştirmeden önce ışığı kapat ve eski lambayı soğumaya bırak. Sadece öğrendiğin onarımları yap. İşin bitince aletlerini alet kutusuna geri koy, böylece kimse onlara takılıp düşmez. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3417,7 +3417,7 @@ const t: CultureTranslation = {
     's.firstaid.2': "AED’yi resepsiyondan getir.", // nieuw, nalezen // nagelezen AI 28 nov
     's.firstaid.3': "Nefes almıyor. Kalp masajı yapacağım.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.q': "AED nerede?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.firstaid.a': "AED girişte, asansörün yanında.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.firstaid.a': "AED girişte, asansörün yanında.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.firstaid': "112’yi ara, kalp masajına başla, AED’yi getir", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.b': "Biri yere düşüyor ve tepki vermiyor mu? Hemen 112’yi ara ya da başka birine arat. Kişinin normal nefes alıp almadığını kontrol et. Almıyorsa: kalp masajına başla ve birine AED’yi getirt. AED konuşur ve sana ne yapacağını söyler; yanlış yapamazsın. Ambulans devralana kadar devam et. İlk yardım kursun var mı? İş arkadaşlarına söyle, böylece kimi çağıracaklarını bilirler.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstaid.p': "112’yi ara ve AED’yi getir.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3445,7 +3445,7 @@ const t: CultureTranslation = {
     'c.shoplifting.o1': "Onu sakince durdurur ve polisi ararsın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.o2': "Kapıda çantasını hızlıca ararsın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.shoplifting.o3': "Onu sertçe yere itersin.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.shoplifting.w': "Bir insanı aramak polisin işidir ve kaba kuvvet birini yaralayabilir ve senin başını belaya sokabilir.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shoplifting.w': "Bir insanı aramak polisin işidir ve kaba kuvvet birini yaralayabilir ve senin başını belaya sokabilir.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.aggression': "Zor insanlar", // nieuw, nalezen // nagelezen AI 28 nov
     'w.agressie': "saldırganlık (kızgın, şiddetli davranış)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.schelden': "küfretmek (birine)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3536,7 +3536,7 @@ const t: CultureTranslation = {
     'w.ploegleider': "vardiya şefi", // nieuw, nalezen // nagelezen AI 28 nov
     's.foreignbody.1': "Metal dedektörü ötüyor. Hattı durdur.", // nieuw, nalezen // nagelezen AI 28 nov
     's.foreignbody.2': "İkinci hatta cam kırıldı.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.foreignbody.3': "Ürünü hatalı ürün kutusuna koy.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.foreignbody.3': "Ürünü hatalı ürün kutusuna koy.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.foreignbody.q': "Bu plastik parçasıyla ne yapayım?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.foreignbody.a': "Onu vardiya şefine göster.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.foreignbody': "Yiyecekte bir şey mi var? Durdur ve bildir", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3721,7 +3721,7 @@ const t: CultureTranslation = {
     's.yard.2': "Atık kartınızı görebilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
     's.yard.3': "Önce kantarın üstünden geçin.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.q': "Bu yatak nereye gider?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.yard.a': "Bu yatak arkadaki büyük atık konteynerine gider.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.yard.a': "Bu yatak arkadaki büyük atık konteynerine gider.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.yard': "Yardım et, ama alanı güvenli tut", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.b': "Atık getirme merkezinde ziyaretçilere atıklarının nereye gittiğini söylersin ve iyi ayrılıp ayrılmadığını kontrol edersin. Güler yüzlü ol: birçok insan yılda sadece birkaç kez gelir ve kuralları bilmez. Çocukları ve ziyaretçileri makinelerden ve yüksek konteynerlerin kenarından uzak tut. Ağır şeyleri birlikte kaldırın ya da ziyaretçinin kendi eşyasını taşımasına izin ver. Biri tanımadığın bir şey mi getiriyor? İçeri girmeden önce sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.yard.p': "Bu dört numaralı konteynere gider.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3860,7 +3860,7 @@ const t: CultureTranslation = {
     'w.buitenspelen': "dışarıda oynamak", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.1': "Dışarıda oynayacağız. Montlar giyilsin!", // nieuw, nalezen // nagelezen AI 28 nov
     's.playtime.2': "Oyuncakları topla.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.playtime.3': "Kaydırağa aynı anda tek çocuk çıkabilir.", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.playtime.3': "Kaydırağa aynı anda tek çocuk çıkabilir.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.playtime.q': "Yapbozla oynayabilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime.a': "Evet, masada. Sonra onu toplarsın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.playtime': "Güvenli oyun: bak, say, kontrol et", // nieuw, nalezen // nagelezen AI 28 nov
@@ -3944,7 +3944,7 @@ const t: CultureTranslation = {
     's.grouprules.3': "Daan için endişeleniyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.grouprules.q': "Grupla tek başıma dışarı çıkabilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.grouprules.a': "Evet, ama önce bir iş arkadaşına söyle.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.grouprules': "Asla gözden uzakta yalnız kalma", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.grouprules': "Asla gözden uzakta yalnız kalma", // nieuw, nalezen // nagelezen AI 15 dec
     'c.grouprules.b': "Çocuk bakımında, çocuklarla birlikteyken başka bir yetişkin seni her zaman görebilmeli ya da duyabilmelidir. Bu, çocukları ve seni korur. Her çocuğun bir mentoru vardır: o çocuğu yakından takip eden ve anne babayla konuşan bir görevli. Bir çocuk için evdeki durum yüzünden, örneğin morluklar ya da korku yüzünden endişeleniyor musun? Çocuğa fazla soru sorma: adımları bilen amirine söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.grouprules.p': "Bu çocuk için endişeleniyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.grouprules.s': "Bir çocukta yine morluklar görüyorsun. Çocuk sessiz. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4224,7 +4224,7 @@ const t: CultureTranslation = {
     'w.diepvries': "dondurucu", // nieuw, nalezen // nagelezen AI 28 nov
     'w.uitpakken': "paketten çıkarmak", // nieuw, nalezen // nagelezen AI 28 nov
     'w.schapkaartje': "raf etiketi (raftaki fiyat kartı)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.facing.1': "Önce soğutma rafını, sonra geri kalanı yap.", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.facing.1': "Önce soğutma rafını, sonra geri kalanı yap.", // nieuw, nalezen // nagelezen AI 15 dec
     's.facing.2': "Her şeyi düzgünce öne çek.", // nieuw, nalezen // nagelezen AI 28 nov
     's.facing.3': "Bugünkü ürünlerin fiyatını düşür.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.facing.q': "Soğutma rafıyla işin bitti mi?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4351,7 +4351,7 @@ const t: CultureTranslation = {
     'c.agencyhome.q': "Cuma günü evden çıkmalısın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.agencyhome.a': "Bu çok kısa. Önce tavsiye alacağım.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.agencyhome': "Evin ve nereden yardım alacağın", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.agencyhome.b': "Konutunu ajans mı ayarlıyor? O zaman iş sözleşmenden ayrı, yazılı ve sana ait bir kira sözleşmesi alırsın. Bir kopyasını sakla. Sözleşmede ne ödediğin ve kiranın nasıl ve ne zaman bittiği yazar. İşin mi bitiyor? Kira sözleşmen her zaman aynı gün bitmez: ayrılmadan önce tavsiye al. Güvensiz ya da çok kalabalık konut, tehdit ya da çok düşük maaş mı? Yardım al: sendika, Juridisch Loket (ücretsiz hukuki tavsiye), FairWork ya da isimsiz olarak da bildirimde bulunabileceğin Nederlandse Arbeidsinspectie. Genel bilgi. Kendi durumun için sendikaya, Juridisch Loket’e veya FairWork’e sor.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.agencyhome.b': "Konutunu ajans mı ayarlıyor? O zaman iş sözleşmenden ayrı, yazılı ve sana ait bir kira sözleşmesi alırsın. Bir kopyasını sakla. Sözleşmede ne ödediğin ve kiranın nasıl ve ne zaman bittiği yazar. İşin mi bitiyor? Kira sözleşmen her zaman aynı gün bitmez: ayrılmadan önce tavsiye al. Güvensiz ya da çok kalabalık konut, tehdit ya da çok düşük maaş mı? Yardım al: sendika, Juridisch Loket (ücretsiz hukuki tavsiye), FairWork ya da isimsiz olarak da bildirimde bulunabileceğin Nederlandse Arbeidsinspectie. Genel bilgi. Kendi durumun için sendikaya, Juridisch Loket’e veya FairWork’e sor.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.agencyhome.p': "Kira sözleşmemin bir kopyasını alabilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.agencyhome.s': "İşin bitiyor. Ev sorumlusu bugün evden çıkman gerektiğini söylüyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.agencyhome.o1': "Önce sendikaya ya da Juridisch Loket’e sorarsın.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4378,7 +4378,7 @@ const t: CultureTranslation = {
     'w.proefdag': "deneme günü (denemek için bir günlük iş)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nabellen': "tekrar aramak (durumun nasıl olduğunu sormak için)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.teleurgesteld': "hayal kırıklığına uğramış", // nieuw, nalezen // nagelezen AI 28 nov
-    's.result.1': "İşe alındınız!", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.result.1': "İşe alındınız!", // nieuw, nalezen // nagelezen AI 15 dec
     's.result.2': "Ret cevabı aldım.", // nieuw, nalezen // nagelezen AI 28 nov
     's.result.3': "Deneme günü ücretli mi?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.q': "Maalesef başka birini seçiyoruz.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4393,7 +4393,7 @@ const t: CultureTranslation = {
     's.residence.1': "Oturma iznim bir yıl daha geçerli.", // nieuw, nalezen // nagelezen AI 28 nov
     's.residence.2': "Pasaportunun son geçerlilik tarihi ne?", // nieuw, nalezen // nagelezen AI 28 nov
     's.residence.3': "Belediyede randevum var.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.residence.q': "Oturma izninizin süresi neredeyse doldu.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.residence.q': "Oturma izninizin süresi neredeyse doldu.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.residence.a': "O zaman hemen yenisine başvuracağım.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.newhome': "Taşınmak", // nieuw, nalezen // nagelezen AI 28 nov
     'w.brievenbus': "posta kutusu", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4585,7 +4585,7 @@ const t: CultureTranslation = {
     's.neighbours.1': "Kısa süredir bu sokakta oturuyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     's.neighbours.2': "Kütüphanede Hollandaca pratik yapıyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     's.neighbours.3': "Rahatsızlık için özür dilerim.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.neighbours.q': "Merhaba, ben yeni komşunum.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.neighbours.q': "Merhaba, ben yeni komşunum.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.neighbours.a': "Tanıştığımıza memnun oldum! Ben Ali.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.join': "Okul, spor ve gönüllülük", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrijwilliger': "gönüllü (para almadan yardım eden kişi)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4814,17 +4814,17 @@ const t: CultureTranslation = {
     'c.vog.q': "Ajans bir VOG istiyor. Onu aldın mı?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.vog.a': "Hayır. Hâlâ Justis’ten gelecek e-postayı bekliyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.safetysigns': "Güvenlik işaretleri", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.verbodentoegang': "girmek yasak (bir kapı ya da çit üzerinde kırmızı yuvarlak bir işaret: içeri giremezsin)", // gewijzigd 29 nov (vloerwoorden), nalezen
-    'w.oordoppen': "kulak tıkaçları (kulaklı mavi yuvarlak bir işaret der ki: burada tak)", // gewijzigd 29 nov (vloerwoorden), nalezen
-    'w.hoogspanning': "yüksek gerilim (siyah şimşekli sarı bir işaret: tehlike, elektrik)", // gewijzigd 29 nov (vloerwoorden), nalezen
-    'w.pijl': "ok (yeşil bir işarette dışarı çıkış yolunu gösterir)", // gewijzigd 29 nov (vloerwoorden), nalezen
-    'w.alleenpersoneel': "sadece personel (kapıda bir yazı: yalnızca burada çalışanlar girebilir)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.verbodentoegang': "girmek yasak (bir kapı ya da çit üzerinde kırmızı yuvarlak bir işaret: içeri giremezsin)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.oordoppen': "kulak tıkaçları (kulaklı mavi yuvarlak bir işaret der ki: burada tak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hoogspanning': "yüksek gerilim (siyah şimşekli sarı bir işaret: tehlike, elektrik)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.pijl': "ok (yeşil bir işarette dışarı çıkış yolunu gösterir)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.alleenpersoneel': "sadece personel (kapıda bir yazı: yalnızca burada çalışanlar girebilir)", // nieuw, nalezen // nagelezen AI 15 dec
     'w.pictogram': "piktogram (kelimeler olmadan bir şey söyleyen basit bir resim)", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.1': "Kırmızı yuvarlak bir işaret şu demektir: buna izin yok.", // nieuw, nalezen // nagelezen AI 28 nov
     's.safetysigns.2': "Mavi bir işaret ne yapman gerektiğini söyler.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.safetysigns.3': "Acil çıkışa kadar yeşil okları takip et.", // gewijzigd 29 nov (vloerwoorden), nalezen
+    's.safetysigns.3': "Acil çıkışa kadar yeşil okları takip et.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.safetysigns.q': "Bu sarı işaret ne demek?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.safetysigns.a': "Dikkat, yüksek gerilim. Dokunma.", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'c.safetysigns.a': "Dikkat, yüksek gerilim. Dokunma.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.substances': "Tehlikeli maddeler", // nieuw, nalezen // nagelezen AI 28 nov
     'w.stofmasker': "toz maskesi (burnunu ve ağzını kapatır)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.giftig': "zehirli", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4838,7 +4838,7 @@ const t: CultureTranslation = {
     'c.substances.q': "Bu ürün zehirli mi?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.substances.a': "Bu, güvenlik bilgi formunda yazıyor. Ona bakacağım.", // nieuw, nalezen // nagelezen AI 28 nov
     'l.firefight': "Yangın", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.ruiken': "koklamak, kokusunu almak (örneğin duman)", // gewijzigd 29 nov (vloerwoorden), nalezen
+    'w.ruiken': "koklamak, kokusunu almak (örneğin duman)", // nieuw, nalezen // nagelezen AI 15 dec
     'w.zuurstof': "oksijen (havada bulunur; yangının ona ihtiyacı vardır)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blussen': "söndürmek (bir yangını)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.blusdeken': "yangın battaniyesi", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4857,7 +4857,7 @@ const t: CultureTranslation = {
     'w.signaalgever': "işaretçi (vinç operatörüne el işaretleri veren kişi)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.hijsen': "kaldırmak (bir yükü vinçle)", // nieuw, nalezen // nagelezen AI 28 nov
     's.permitwork.1': "İş güvenliği izni olmadan başlamayız.", // nieuw, nalezen // nagelezen AI 28 nov
-    's.permitwork.2': "Önce gaz ölçümü yapıyoruz. Ancak ondan sonra kapalı alana giriyoruz.", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.permitwork.2': "Önce gaz ölçümü yapıyoruz. Ancak ondan sonra kapalı alana giriyoruz.", // nieuw, nalezen // nagelezen AI 15 dec
     's.permitwork.3': "İşaretçiye bak: kaldır, indir, dur.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.q': "Tankın yanında dışarıda kim kalıyor?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a': "Ben. Giriş gözcüsü benim.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -4902,26 +4902,26 @@ const t: CultureTranslation = {
     'c.permitwork.o3': "Birkaç dakika beklersin, sonra bakarsın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.w': "İş arkadaşına zarar veren gaz sana da zarar verebilir. Tanklardaki kurbanların birçoğu yardıma koşan kişilerdi. Alarmdan sonra koruyucu donanımla yardım gelir.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'l.height': "Yüksekte çalışma", // nieuw, nalezen
-    'w.klimmen': "tırmanmak (merdivene ya da iskeleye)", // nieuw, nalezen
-    'w.trede': "basamak (merdivende üstüne bastığın yer)", // nieuw, nalezen
-    'w.leuning': "korkuluk (tutunursun, düşmeni de önler)", // nieuw, nalezen
-    'w.wiebelen': "sallanmak (hareket ediyor, sağlam durmuyor)", // nieuw, nalezen
-    'w.rand': "kenar (çatının, katın ya da deliğin: oradan düşebilirsin)", // nieuw, nalezen
-    'w.hoogwerker': "yükseltici platform (seni sepetle yukarı kaldıran makine)", // nieuw, nalezen
-    's.height.1': "En üst basamaklarda durma.", // nieuw, nalezen
-    's.height.2': "Burada korkuluk yok. Kenardan uzak dur.", // nieuw, nalezen
-    's.height.3': "Bu iş uzun sürüyor. Yükseltici platformu alıyoruz.", // nieuw, nalezen
-    'c.height.q': "Merdiven sallanıyor. Biraz tutar mısın?", // nieuw, nalezen
-    'c.height.a': "Evet. Sen aşağı inene kadar tutarım.", // nieuw, nalezen
-    'c.height': "Merdiven kısa işler içindir", // nieuw, nalezen
-    'c.height.b': "Yüksekten düşmek, işteki ağır kazaların en sık nedenlerinden biridir. Merdiven kısa ve hafif işler içindir. Daha uzun işler için şirket sana bir iskele ya da yükseltici platform (hoogwerker) verir. Merdiveni düz ve sağlam bir zemine koy. Sallanıyor mu? Aşağı in ve düzgün yerleştir. Hâlâ sağlam durmuyor mu? Bir iş arkadaşından tutmasını iste. Yüzün merdivene dönük tırman ve üç nokta temasını koru: iki ayak ve bir el ya da iki el ve bir ayak. En üst basamaklarda durma. Düşebileceğin bir kenarın yakınında korkuluk olmalı ya da düşme koruması takarsın. Güvensiz mi geliyor? Yukarı çıkmadan önce bunu söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.height.p': "Merdiveni kim tutacak?", // nieuw, nalezen
-    'c.height.s': "İki saat boyunca bir duvarda yüksekte çalışman gerekiyor. Sadece bir merdiven var. Ne yaparsın?", // nieuw, nalezen
-    'c.height.o1': "İskele ya da yükseltici platform istersin.", // nieuw, nalezen
-    'c.height.o2': "Merdiveni alırsın: daha hızlı.", // nieuw, nalezen
-    'c.height.o3': "Daha yükseğe ulaşmak için merdiveni bir masanın üstüne koyarsın.", // nieuw, nalezen
-    'c.height.w': "Merdiven kısa ve hafif bir iş içindir. Merdivende iki saat seni yorar ve yorgun insanlar düşer. İskele ya da yükseltici platform daha güvenlidir.", // nieuw, nalezen
+    'l.height': "Yüksekte çalışma", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.klimmen': "tırmanmak (merdivene ya da iskeleye)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.trede': "basamak (merdivende üstüne bastığın yer)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.leuning': "korkuluk (tutunursun, düşmeni de önler)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wiebelen': "sallanmak (hareket ediyor, sağlam durmuyor)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rand': "kenar (çatının, katın ya da deliğin: oradan düşebilirsin)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hoogwerker': "yükseltici platform (seni sepetle yukarı kaldıran makine)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.height.1': "En üst basamaklarda durma.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.height.2': "Burada korkuluk yok. Kenardan uzak dur.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.height.3': "Bu iş uzun sürüyor. Yükseltici platformu alıyoruz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.q': "Merdiven sallanıyor. Biraz tutar mısın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.a': "Evet. Sen aşağı inene kadar tutarım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height': "Merdiven kısa işler içindir", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.b': "Yüksekten düşmek, işteki ağır kazaların en sık nedenlerinden biridir. Merdiven kısa ve hafif işler içindir. Daha uzun işler için şirket sana bir iskele ya da yükseltici platform (hoogwerker) verir. Merdiveni düz ve sağlam bir zemine koy. Sallanıyor mu? Aşağı in ve düzgün yerleştir. Hâlâ sağlam durmuyor mu? Bir iş arkadaşından tutmasını iste. Yüzün merdivene dönük tırman ve üç nokta temasını koru: iki ayak ve bir el ya da iki el ve bir ayak. En üst basamaklarda durma. Düşebileceğin bir kenarın yakınında korkuluk olmalı ya da düşme koruması takarsın. Güvensiz mi geliyor? Yukarı çıkmadan önce bunu söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.p': "Merdiveni kim tutacak?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.s': "İki saat boyunca bir duvarda yüksekte çalışman gerekiyor. Sadece bir merdiven var. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.o1': "İskele ya da yükseltici platform istersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.o2': "Merdiveni alırsın: daha hızlı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.o3': "Daha yükseğe ulaşmak için merdiveni bir masanın üstüne koyarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.height.w': "Merdiven kısa ve hafif bir iş içindir. Merdivende iki saat seni yorar ve yorgun insanlar düşer. İskele ya da yükseltici platform daha güvenlidir.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie", the fourth own unit of Productie (23 November 2026).
     'u.process': "Proses endüstrisinde operatör", // nieuw, nalezen // nagelezen AI 28 nov
     'l.plantround': "Tur ve kontrol odası", // nieuw, nalezen // nagelezen AI 28 nov
@@ -5187,944 +5187,944 @@ const t: CultureTranslation = {
     'c.dentist.o3': "Pazartesiye kadar bekler ve daha çok ağrı kesici alırsın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.w': "Mesai saatleri dışında nöbetçi bir diş hekimi acil ağrıya yardım eder. 112 sadece acil durumlar içindir, örneğin hayati tehlike.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'u.past': "Ne oldu?", // nieuw, nalezen
-    'l.donetoday': "Bitti! Ne yaptın?", // nieuw, nalezen
-    'w.gedaan': "yaptı, yapılmış (doen fiilinden: yapmak)", // nieuw, nalezen
-    'w.opgeruimd': "topladı, toplanmış (opruimen fiilinden: toplamak)", // nieuw, nalezen
-    'w.schoongemaakt': "temizledi, temizlenmiş (schoonmaken fiilinden: temizlemek)", // nieuw, nalezen
-    'w.gecontroleerd': "kontrol etti, kontrol edilmiş (controleren fiilinden: kontrol etmek)", // nieuw, nalezen
-    'w.al': "zaten, çoktan", // nieuw, nalezen
-    'w.afgemaakt': "bitirdi, bitirilmiş (afmaken fiilinden: bir işi bitirmek)", // nieuw, nalezen
-    's.donetoday.1': "Koridoru temizledim.", // nieuw, nalezen
-    's.donetoday.2': "Her şeyi kontrol ettim.", // nieuw, nalezen
-    's.donetoday.3': "Tuvaletleri henüz yapmadım.", // nieuw, nalezen
-    'c.donetoday.q': "Zemini bitirdin mi?", // nieuw, nalezen
-    'c.donetoday.a': "Evet. Kantini de topladım.", // nieuw, nalezen
-    'l.happened': "Bir şey oldu", // nieuw, nalezen
-    'w.gebeurd': "oldu (gebeuren fiilinden: olmak)", // nieuw, nalezen
-    'w.gebroken': "kırdı, kırılmış (breken fiilinden: kırmak, kırılmak)", // nieuw, nalezen
-    'w.gestopt': "durdu (stoppen fiilinden: durmak)", // nieuw, nalezen
-    'w.gezien': "gördü, görülmüş (zien fiilinden: görmek)", // nieuw, nalezen
-    'w.gemeld': "bildirdi, bildirilmiş (melden fiilinden: bildirmek)", // nieuw, nalezen
-    'w.perongeluk': "yanlışlıkla (bilerek değil)", // nieuw, nalezen
-    's.happened.1': "Ne oldu?", // nieuw, nalezen
-    's.happened.2': "Makine durdu.", // nieuw, nalezen
-    's.happened.3': "Yanlışlıkla bir düğmeyi kırdım.", // nieuw, nalezen
-    'c.happened.q': "Kim gördü?", // nieuw, nalezen
-    'c.happened.a': "Ben. Hemen bildirdim.", // nieuw, nalezen
-    'l.yesterday': "Dün", // nieuw, nalezen
-    'w.gisteren': "dün", // nieuw, nalezen
-    'w.geleden': "önce (“twee dagen geleden” = iki gün önce)", // nieuw, nalezen
-    'w.was': "idi (zijn fiilinden: olmak)", // nieuw, nalezen
-    'w.geweest': "bulundu, gitti (zijn fiilinden: olmak)", // nieuw, nalezen
-    'w.gebeld': "aradı (telefonla) (bellen fiilinden: aramak)", // nieuw, nalezen
-    'w.gestuurd': "gönderdi, gönderilmiş (sturen fiilinden: göndermek)", // nieuw, nalezen
-    's.yesterday.1': "Dün hastaydım.", // nieuw, nalezen
-    's.yesterday.2': "Doktora gittim.", // nieuw, nalezen
-    's.yesterday.3': "İki gün önce bir fotoğraf gönderdim.", // nieuw, nalezen
-    'c.yesterday.q': "Dün neredeydin?", // nieuw, nalezen
-    'c.yesterday.a': "Hastaydım. Saat yedide aradım.", // nieuw, nalezen
-    'l.howwasit': "Nasıl geçti?", // nieuw, nalezen
-    'w.vanochtend': "bu sabah", // nieuw, nalezen
-    'w.ging': "gitti, geçti (gaan fiilinden: gitmek)", // nieuw, nalezen
-    'w.gewerkt': "çalıştı (werken fiilinden: çalışmak)", // nieuw, nalezen
-    'w.geholpen': "yardım etti (helpen fiilinden: yardım etmek)", // nieuw, nalezen
-    'w.gewacht': "bekledi (wachten fiilinden: beklemek)", // nieuw, nalezen
-    'w.elkaar': "birbiri (birbirimize, birbirlerine)", // nieuw, nalezen
-    's.howwasit.1': "Bugün yoğundu.", // nieuw, nalezen
-    's.howwasit.2': "Birbirimize yardım ettik.", // nieuw, nalezen
-    's.howwasit.3': "Kamyonu bir saat bekledim.", // nieuw, nalezen
-    'c.howwasit.q': "Bu sabah nasıl geçti?", // nieuw, nalezen
-    'c.howwasit.a': "İyi. Çok çalıştık.", // nieuw, nalezen
-    'c.donetoday': "Bitti mi, daha bitmedi mi? Dürüstçe söyle", // nieuw, nalezen
-    'c.donetoday.b': "Bir işin ya da vardiyanın sonunda amirine ya da sonraki iş arkadaşına ne yaptığını anlat. Henüz neyi yapmadığını ve nedenini de söyle. “Heb je de vloer al gedaan?” normal bir sorudur: planlama için buna ihtiyaçları var. Bu, sana güvenmedikleri anlamına gelmez. Dürüst cevap ver: “nog niet”, doğru olmayan bir “ja”dan daha iyidir.", // nieuw, nalezen
-    'c.donetoday.p': "Bunu yaptım. Bunu henüz yapmadım.", // nieuw, nalezen
-    'c.donetoday.s': "Amirin soruyor: “Heb je de kantine al gedaan?” Henüz buna vaktin olmadı. Ne yaparsın?", // nieuw, nalezen
-    'c.donetoday.o1': "“nog niet” der ve ne zaman yapacağını söylersin.", // nieuw, nalezen
-    'c.donetoday.o2': "“ja” der ve şimdi hızlıca yaparsın.", // nieuw, nalezen
-    'c.donetoday.o3': "Hiçbir şey söylemez ve unutmalarını umarsın.", // nieuw, nalezen
-    'c.donetoday.w': "Dürüst bir “nog niet” planlamaya yardım eder. Doğru olmayan bir “ja” sonra hem sana hem ekibine sorun çıkarır.", // nieuw, nalezen
-    'c.happened': "Ne olduğunu anlat, sen yapmış olsan bile", // nieuw, nalezen
-    'c.happened.b': "İş yerinde bir şey ters mi gitti? Bir şey kırıldı ya da düştü mü, ya da bir makine mi durdu? Hemen amirine söyle, kendi hatan olsa bile. Gerçeklere bağlı kal: ne oldu, nerede ve ne zaman. Kimseyi suçlamak zorunda değilsin. Birçok şirkette bunu bildirmek için bir form ya da bir uygulama vardır. Biri yaralandı mı? Önce yardım çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.happened.p': "Bir şey oldu. Bir dakika gelebilir misiniz?", // nieuw, nalezen
-    'c.happened.s': "Yanlışlıkla bir kutu düşürdün. İçindeki bir şişe kırıldı. Kimse görmedi. Ne yaparsın?", // nieuw, nalezen
-    'c.happened.o1': "Güvenli hale getirir, amirine söylersin.", // nieuw, nalezen
-    'c.happened.o2': "Temizler ve hiçbir şey söylemezsin.", // nieuw, nalezen
-    'c.happened.o3': "Öyle bırakırsın: başka biri bulur.", // nieuw, nalezen
-    'c.happened.w': "Herkes bazen hata yapar. Söylediğinde hata düzeltilebilir ve dürüst olduğunu gösterirsin. Saklanan bir hata büyür.", // nieuw, nalezen
-    'c.yesterday': "Bir gün yoktun ve döndün mü? Neyi kaçırdığını sor", // nieuw, nalezen
-    'c.yesterday.b': "Dün hasta mıydın ya da izinli miydin? Döndüğünde günaydın de ve neyi kaçırdığını sor: “Wat heb ik gemist?” Belki planlama değişti ya da yeni bir talimat var. Ekip uygulamasındaki mesajları da oku. Günün başında tek bir soru, sonradan olacak hataları önler.", // nieuw, nalezen
-    'c.yesterday.p': "Neyi kaçırdım?", // nieuw, nalezen
-    'c.yesterday.s': "İki gün yoktun. Sabah iş yerinde her şey farklı görünüyor. Ne yaparsın?", // nieuw, nalezen
-    'c.yesterday.o1': "Ekibine neyi kaçırdığını sorarsın.", // nieuw, nalezen
-    'c.yesterday.o2': "Eskisi gibi çalışırsın.", // nieuw, nalezen
-    'c.yesterday.o3': "Biri sana söyleyene kadar beklersin.", // nieuw, nalezen
-    'c.yesterday.w': "İş yerinde her şey hızla değişir. Sorarsan, hata yapmadan önce yeni yolu öğrenirsin.", // nieuw, nalezen
-    'c.howwasit': "Nasıl geçti? Zor olduğunda da anlat", // nieuw, nalezen
-    'c.howwasit.b': "Günün ya da haftanın sonunda amirin sorabilir: “Hoe ging het?” Bu gerçek bir sorudur. Neyin iyi gittiğini ve neyin zor olduğunu söyle: çok yoğundu, beklemek zorunda kaldın ya da bir şey eksikti. Bunu sakin bir şekilde, bir örnekle söyle. O zaman amirin bir dahaki sefere işleri daha iyi hale getirebilir.", // nieuw, nalezen
-    'c.howwasit.p': "İyi geçti ama uzun süre bekledik.", // nieuw, nalezen
-    'c.howwasit.s': "Amirin soruyor: “Hoe ging het vandaag?” Bir teslimatı bir saat bekledin ve çalışamadın. Ne yaparsın?", // nieuw, nalezen
-    'c.howwasit.o1': "İyi geçtiğini ama bir saat beklediğini söylersin.", // nieuw, nalezen
-    'c.howwasit.o2': "“goed” der, başka bir şey söylemezsin.", // nieuw, nalezen
-    'c.howwasit.o3': "On dakika boyunca teslimattan şikâyet edersin.", // nieuw, nalezen
-    'c.howwasit.w': "Bir örnekle kısa ve dürüst bir cevap, amirinin daha iyi plan yapmasına yardım eder. Bu şikâyet etmek değildir.", // nieuw, nalezen
+    'u.past': "Ne oldu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.donetoday': "Bitti! Ne yaptın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gedaan': "yaptı, yapılmış (doen fiilinden: yapmak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.opgeruimd': "topladı, toplanmış (opruimen fiilinden: toplamak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.schoongemaakt': "temizledi, temizlenmiş (schoonmaken fiilinden: temizlemek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gecontroleerd': "kontrol etti, kontrol edilmiş (controleren fiilinden: kontrol etmek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.al': "zaten, çoktan", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afgemaakt': "bitirdi, bitirilmiş (afmaken fiilinden: bir işi bitirmek)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.donetoday.1': "Koridoru temizledim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.donetoday.2': "Her şeyi kontrol ettim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.donetoday.3': "Tuvaletleri henüz yapmadım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.q': "Zemini bitirdin mi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.a': "Evet. Yemekhaneyi de topladım.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'l.happened': "Bir şey oldu", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebeurd': "oldu (gebeuren fiilinden: olmak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebroken': "kırdı, kırılmış (breken fiilinden: kırmak, kırılmak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gestopt': "durdu (stoppen fiilinden: durmak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gezien': "gördü, görülmüş (zien fiilinden: görmek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gemeld': "bildirdi, bildirilmiş (melden fiilinden: bildirmek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.perongeluk': "yanlışlıkla (bilerek değil)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.happened.1': "Ne oldu?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.happened.2': "Makine durdu.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.happened.3': "Yanlışlıkla bir düğmeyi kırdım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.q': "Kim gördü?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.a': "Ben. Hemen bildirdim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.yesterday': "Dün", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gisteren': "dün", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geleden': "önce (“twee dagen geleden” = iki gün önce)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.was': "idi (zijn fiilinden: olmak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geweest': "bulundu, gitti (zijn fiilinden: olmak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebeld': "aradı (telefonla) (bellen fiilinden: aramak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gestuurd': "gönderdi, gönderilmiş (sturen fiilinden: göndermek)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.yesterday.1': "Dün hastaydım.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.yesterday.2': "Doktora gittim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.yesterday.3': "İki gün önce bir fotoğraf gönderdim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.q': "Dün neredeydin?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.a': "Hastaydım. Saat yedide aradım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.howwasit': "Nasıl geçti?", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vanochtend': "bu sabah", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ging': "gitti, geçti (gaan fiilinden: gitmek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gewerkt': "çalıştı (werken fiilinden: çalışmak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geholpen': "yardım etti (helpen fiilinden: yardım etmek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gewacht': "bekledi (wachten fiilinden: beklemek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.elkaar': "birbiri (birbirimize, birbirlerine)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.howwasit.1': "Bugün yoğundu.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.howwasit.2': "Birbirimize yardım ettik.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.howwasit.3': "Kamyonu bir saat bekledim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.q': "Bu sabah nasıl geçti?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.a': "İyi. Çok çalıştık.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday': "Bitti mi, daha bitmedi mi? Dürüstçe söyle", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.b': "Bir işin ya da vardiyanın sonunda amirine ya da sonraki iş arkadaşına ne yaptığını anlat. Henüz neyi yapmadığını ve nedenini de söyle. “Heb je de vloer al gedaan?” normal bir sorudur: planlama için buna ihtiyaçları var. Bu, sana güvenmedikleri anlamına gelmez. Dürüst cevap ver: “nog niet”, doğru olmayan bir “ja”dan daha iyidir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.p': "Bunu yaptım. Bunu henüz yapmadım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.s': "Amirin soruyor: “Heb je de kantine al gedaan?” Henüz buna vaktin olmadı. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.o1': "“nog niet” der ve ne zaman yapacağını söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.o2': "“ja” der ve şimdi hızlıca yaparsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.o3': "Hiçbir şey söylemez ve unutmalarını umarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.donetoday.w': "Dürüst bir “nog niet” planlamaya yardım eder. Doğru olmayan bir “ja” sonra hem sana hem ekibine sorun çıkarır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened': "Ne olduğunu anlat, sen yapmış olsan bile", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.b': "İş yerinde bir şey ters mi gitti? Bir şey kırıldı ya da düştü mü, ya da bir makine mi durdu? Hemen amirine söyle, kendi hatan olsa bile. Gerçeklere bağlı kal: ne oldu, nerede ve ne zaman. Kimseyi suçlamak zorunda değilsin. Birçok şirkette bunu bildirmek için bir form ya da bir uygulama vardır. Biri yaralandı mı? Önce yardım çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.p': "Bir şey oldu. Bir dakika gelebilir misiniz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.s': "Yanlışlıkla bir kutu düşürdün. İçindeki bir şişe kırıldı. Kimse görmedi. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.o1': "Güvenli hale getirir, amirine söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.o2': "Temizler ve hiçbir şey söylemezsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.o3': "Öyle bırakırsın: başka biri bulur.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.w': "Herkes bazen hata yapar. Söylediğinde hata düzeltilebilir ve dürüst olduğunu gösterirsin. Saklanan bir hata büyür.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday': "Bir günlük aradan sonra mı döndün? Neyi kaçırdığını sor", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.yesterday.b': "Dün hasta mıydın ya da izinli miydin? Döndüğünde günaydın de ve neyi kaçırdığını sor: “Wat heb ik gemist?” Belki planlama değişti ya da yeni bir talimat var. Ekip uygulamasındaki mesajları da oku. Günün başında tek bir soru, sonradan olacak hataları önler.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.p': "Neyi kaçırdım?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.s': "İki gün yoktun. Sabah iş yerinde her şey farklı görünüyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.o1': "Ekibine neyi kaçırdığını sorarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.o2': "Eskisi gibi çalışırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.o3': "Biri sana söyleyene kadar beklersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.w': "İş yerinde her şey hızla değişir. Sorarsan, hata yapmadan önce yeni yolu öğrenirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit': "Nasıl geçti? Zor olduğunda da anlat", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.b': "Günün ya da haftanın sonunda amirin sorabilir: “Hoe ging het?” Bu gerçek bir sorudur. Neyin iyi gittiğini ve neyin zor olduğunu söyle: çok yoğundu, beklemek zorunda kaldın ya da bir şey eksikti. Bunu sakin bir şekilde, bir örnekle söyle. O zaman amirin bir dahaki sefere işleri daha iyi hale getirebilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.p': "İyi geçti ama uzun süre bekledik.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.s': "Amirin soruyor: “Hoe ging het vandaag?” Bir teslimatı bir saat bekledin ve çalışamadın. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.o1': "İyi geçtiğini ama bir saat beklediğini söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.o2': "“goed” der, başka bir şey söylemezsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.o3': "On dakika boyunca teslimattan şikâyet edersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.w': "Bir örnekle kısa ve dürüst bir cevap, amirinin daha iyi plan yapmasına yardım eder. Bu şikâyet etmek değildir.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'u.reason': "Neden? Sebep söylemek", // nieuw, nalezen
-    'l.because': "Geç mi kaldın? Nedenini söyle", // nieuw, nalezen
-    'w.want': "çünkü", // nieuw, nalezen
-    'w.waarom': "neden, niçin", // nieuw, nalezen
-    'w.staking': "grev (işçiler çalışmayı bırakır, örneğin otobüslerde)", // nieuw, nalezen
-    'w.lekkeband': "patlak lastik", // nieuw, nalezen
-    'w.verslapen': "uyuyakalmak", // nieuw, nalezen
-    'w.wekker': "çalar saat", // nieuw, nalezen
-    's.because.1': "Geç kaldım, çünkü lastiğim patlak.", // nieuw, nalezen
-    's.because.2': "Uyuyakaldım, çünkü çalar saatim çalmadı.", // nieuw, nalezen
-    's.because.3': "Gelmiyorum, çünkü hastayım.", // nieuw, nalezen
-    'c.because.q': "Neden arıyorsun?", // nieuw, nalezen
-    'c.because.a': "Geç kalacağım, çünkü grev var.", // nieuw, nalezen
-    'l.safereason': "Kuralın bir sebebi var", // nieuw, nalezen
-    'w.omdat': "çünkü (fiil sona gider)", // nieuw, nalezen
-    'w.beschermen': "korumak", // nieuw, nalezen
-    'w.voorkomen': "önlemek (olmamasını sağlamak)", // nieuw, nalezen
-    'w.uitglijden': "kaymak", // nieuw, nalezen
-    'w.veiligheid': "güvenlik", // nieuw, nalezen
-    'w.nat': "ıslak", // nieuw, nalezen
-    's.safereason.1': "Eldiven takıyorum, çünkü tehlikeli.", // nieuw, nalezen
-    's.safereason.2': "Yavaş yürüyorum, çünkü zemin ıslak.", // nieuw, nalezen
-    's.safereason.3': "Kutuyu birlikte kaldırıyoruz, çünkü ağır.", // nieuw, nalezen
-    'c.safereason.q': "Kapı neden kapalı?", // nieuw, nalezen
-    'c.safereason.a': "Çünkü zemin ıslak. Böylece kaymazsın.", // nieuw, nalezen
-    'l.thatswhy': "Bu yüzden", // nieuw, nalezen
-    'w.daarom': "bu yüzden, o yüzden", // nieuw, nalezen
-    'w.afzetten': "kapatmak (bir yerin etrafına şerit ya da çit koymak)", // nieuw, nalezen
-    'w.opvegen': "süpürüp toplamak", // nieuw, nalezen
-    'w.omlopen': "etrafından dolaşmak (başka yoldan gitmek)", // nieuw, nalezen
-    'w.voorlopig': "şimdilik (değişene kadar)", // nieuw, nalezen
-    'w.gevolg': "sonuç", // nieuw, nalezen
-    's.thatswhy.1': "Yerde çöp var. Bu yüzden onu hemen süpürüyorum.", // nieuw, nalezen
-    's.thatswhy.2': "Makine bozuk. Bu yüzden onu kapatıyorum.", // nieuw, nalezen
-    's.thatswhy.3': "Sırtım ağrıyor. Bu yüzden bir mola istiyorum.", // nieuw, nalezen
-    'c.thatswhy.q': "Koridor neden kapatıldı?", // nieuw, nalezen
-    'c.thatswhy.a': "Yerde su var. Bu yüzden etrafından dolaşman gerekiyor.", // nieuw, nalezen
-    'l.askwhy': "Nedenini sorabilir miyim?", // nieuw, nalezen
-    'w.zodat': "böylece, -sın diye (fiil sona gider)", // nieuw, nalezen
-    'w.bedoeling': "amaç, niyet (birinin olmasını istediği şey)", // nieuw, nalezen
-    'w.snappen': "anlamak, kavramak", // nieuw, nalezen
-    'w.logisch': "mantıklı", // nieuw, nalezen
-    'w.nut': "fayda, anlam (bir şeyin ne işe yaradığı)", // nieuw, nalezen
-    'w.voorstel': "öneri (verdiğin bir fikir)", // nieuw, nalezen
-    's.askwhy.1': "Nedenini sorabilir miyim?", // nieuw, nalezen
-    's.askwhy.2': "Bu formun amacı ne?", // nieuw, nalezen
-    's.askwhy.3': "Şimdi anladım. Bu mantıklı.", // nieuw, nalezen
-    'c.askwhy.q': "Burada neden yelek giyiyoruz?", // nieuw, nalezen
-    'c.askwhy.a': "Şoför bizi iyi görsün diye.", // nieuw, nalezen
-    'c.because': "Geç mi kalıyorsun? Sebebi ve saati söyle", // nieuw, nalezen
-    'c.because.b': "Geç mi kalıyorsun, ya da gelemiyor musun? Başlama saatinden önce ara ya da mesaj gönder. Sebebi kısa bir cümleyle, “want” ile söyle: “Ik ben later, want ik heb een lekke band.” Sonra ne zaman orada olacağını söyle. Açık bir sebep yeter: uzun bir hikâye anlatmana gerek yok. Bu daha sık olacak mı, örneğin bir otobüs grevi sırasında? Amirine erkenden haber ver ve ne yapabileceğini sor.", // nieuw, nalezen
-    'c.because.p': "Yarım saat geç geleceğim, çünkü otobüs çalışmıyor.", // nieuw, nalezen
-    'c.because.s': "Trenin iptal oldu. 40 dakika geç kalacaksın. Ne yaparsın?", // nieuw, nalezen
-    'c.because.o1': "Hemen ararsın: sebebi ve varış saatini.", // nieuw, nalezen
-    'c.because.o2': "Geç gelirsin ve o zaman açıklarsın.", // nieuw, nalezen
-    'c.because.o3': "Evde kalırsın: senin suçun değil.", // nieuw, nalezen
-    'c.because.w': "Sebebi ve saati bilince amirin işi planlayabilir. İşe başlamadan önce kısa bir telefon yeter.", // nieuw, nalezen
-    'c.safereason': "Güvenlik kuralının bir sebebi var", // nieuw, nalezen
-    'c.safereason.b': "Her güvenlik kuralının bir sebebi vardır: bıçak keskin olduğu için eldiven, zemin ıslak olduğu için yavaş yürümek. Sebebi bilirsen kuralı daha iyi hatırlarsın. Sebebi yeni bir iş arkadaşına da “omdat” ile açıkla. Bir kuralın neden olduğunu bilmiyor musun? Amirine sor. Daha hızlı diye bir kuralı asla atlama. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.safereason.p': "Burada sakin yürüyoruz, çünkü yer kaygan.", // nieuw, nalezen
-    'c.safereason.s': "Yeni bir iş arkadaşın soruyor: “Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Ne yaparsın?", // nieuw, nalezen
-    'c.safereason.o1': "Sebebini söylersin: gözüne parça kaçabilir.", // nieuw, nalezen
-    'c.safereason.o2': "“Kural bu” dersin, başka bir şey demezsin.", // nieuw, nalezen
-    'c.safereason.o3': "Hak verirsin ve gözlüğü çıkarmasına izin verirsin.", // nieuw, nalezen
-    'c.safereason.w': "Sebebi olan bir kurala uymak daha kolaydır. İş arkadaşın nedenini bilirse, sen orada olmadığında da kurala uyar.", // nieuw, nalezen
-    'c.thatswhy': "Sorunu ve ne yaptığını söyle", // nieuw, nalezen
-    'c.thatswhy.b': "Bir sorunu bildirirken iki şey söyle: ne yanlış ve bunun için ne yaptın. Örneğin: “De machine lekt olie. Daarom heb ik hem uitgezet.” O zaman amirin şimdilik güvenli olduğunu ve daha neler yapılması gerektiğini bilir. Henüz bir şey yapmadın mı? Bunu da söyle ve ne yapman gerektiğini sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.thatswhy.p': "Makine sızdırıyor. Bu yüzden onu kapattım.", // nieuw, nalezen
-    'c.thatswhy.s': "Koridorda kırık cam buluyorsun ve onu süpürüyorsun. Amirine ne söylersin?", // nieuw, nalezen
-    'c.thatswhy.o1': "Camı ve onu süpürdüğünü söylersin.", // nieuw, nalezen
-    'c.thatswhy.o2': "Hiçbir şey: artık temiz.", // nieuw, nalezen
-    'c.thatswhy.o3': "Sadece kırık cam olduğunu söylersin.", // nieuw, nalezen
-    'c.thatswhy.w': "Belki daha fazla cam düştü ya da biri yaralandı. Amirin ne olduğunu ve senin ne yaptığını bilirse, gerisini kontrol edebilir.", // nieuw, nalezen
-    'c.askwhy': "“Neden?” diye sormak serbest", // nieuw, nalezen
-    'c.askwhy.b': "Burada işte “waarom?” diye sorabilirsin. Sakin ve kibar bir şekilde sor: “Mag ik vragen waarom?” Amirin genellikle açıklar. Bu kabalık değil: birlikte düşündüğünü gösterir. Daha iyi bir fikrin mi var? Şöyle de: “Mag ik een voorstel doen?” Konu güvenlik olduğunda önce isteneni yap, sonra nedenini sor.", // nieuw, nalezen
-    'c.askwhy.p': "Bunun neden böyle yapılması gerektiğini sorabilir miyim?", // nieuw, nalezen
-    'c.askwhy.s': "Amirin diyor ki: “Vanaf morgen beginnen we om zeven uur.” Nedenini anlamıyorsun. Ne yaparsın?", // nieuw, nalezen
-    'c.askwhy.o1': "Sakince sorarsın: “Mag ik vragen waarom?”", // nieuw, nalezen
-    'c.askwhy.o2': "Hiçbir şey demez, iş arkadaşlarına şikâyet edersin.", // nieuw, nalezen
-    'c.askwhy.o3': "“Bu kötü bir fikir” dersin.", // nieuw, nalezen
-    'c.askwhy.w': "Sakin bir soruya cevap gelir. İş arkadaşlarına şikâyet etmek hiçbir şeyi değiştirmez ve amirin ne düşündüğünü bilmez.", // nieuw, nalezen
+    'u.reason': "Neden? Sebep söylemek", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.because': "Geç mi kaldın? Nedenini söyle", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.want': "çünkü", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarom': "neden, niçin", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.staking': "grev (işçiler çalışmayı bırakır, örneğin otobüslerde)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lekkeband': "patlak lastik", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verslapen': "uyuyakalmak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wekker': "çalar saat", // nieuw, nalezen // nagelezen AI 15 dec
+    's.because.1': "Geç kaldım, çünkü lastiğim patlak.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.because.2': "Uyuyakaldım, çünkü çalar saatim çalmadı.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.because.3': "Gelmiyorum, çünkü hastayım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.q': "Neden arıyorsun?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.a': "Geç kalacağım, çünkü grev var.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.safereason': "Kuralın bir sebebi var", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omdat': "çünkü (fiil sona gider)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beschermen': "korumak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voorkomen': "önlemek (olmamasını sağlamak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uitglijden': "kaymak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veiligheid': "güvenlik", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.nat': "ıslak", // nieuw, nalezen // nagelezen AI 15 dec
+    's.safereason.1': "Eldiven takıyorum, çünkü tehlikeli.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.safereason.2': "Yavaş yürüyorum, çünkü zemin ıslak.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.safereason.3': "Kutuyu birlikte kaldırıyoruz, çünkü ağır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.q': "Kapı neden kapalı?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.a': "Çünkü zemin ıslak. Böylece kaymazsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.thatswhy': "Bu yüzden", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.daarom': "bu yüzden, o yüzden", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afzetten': "kapatmak (bir yerin etrafına şerit ya da çit koymak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.opvegen': "süpürüp toplamak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlopen': "etrafından dolaşmak (başka yoldan gitmek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voorlopig': "şimdilik (değişene kadar)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gevolg': "sonuç", // nieuw, nalezen // nagelezen AI 15 dec
+    's.thatswhy.1': "Yerde çöp var. Bu yüzden onu hemen süpürüyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.thatswhy.2': "Makine bozuk. Bu yüzden onu kapatıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.thatswhy.3': "Sırtım ağrıyor. Bu yüzden bir mola istiyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.q': "Koridor neden kapatıldı?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.a': "Yerde su var. Bu yüzden etrafından dolaşman gerekiyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.askwhy': "Nedenini sorabilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zodat': "böylece, -sın diye (fiil sona gider)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bedoeling': "amaç, niyet (birinin olmasını istediği şey)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.snappen': "anlamak, kavramak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.logisch': "mantıklı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.nut': "fayda, anlam (bir şeyin ne işe yaradığı)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voorstel': "öneri (verdiğin bir fikir)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.askwhy.1': "Nedenini sorabilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.askwhy.2': "Bu formun amacı ne?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.askwhy.3': "Şimdi anladım. Bu mantıklı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.q': "Burada neden yelek giyiyoruz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.a': "Şoför bizi iyi görsün diye.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because': "Geç mi kalıyorsun? Sebebi ve saati söyle", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.b': "Geç mi kalıyorsun, ya da gelemiyor musun? Başlama saatinden önce ara ya da mesaj gönder. Sebebi kısa bir cümleyle, “want” ile söyle: “Ik ben later, want ik heb een lekke band.” Sonra ne zaman orada olacağını söyle. Açık bir sebep yeter: uzun bir hikâye anlatmana gerek yok. Bu daha sık olacak mı, örneğin bir otobüs grevi sırasında? Amirine erkenden haber ver ve ne yapabileceğini sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.p': "Yarım saat geç geleceğim, çünkü otobüs çalışmıyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.s': "Trenin iptal oldu. 40 dakika geç kalacaksın. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.o1': "Hemen ararsın: sebebi ve varış saatini.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.o2': "Geç gelirsin ve o zaman açıklarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.o3': "Evde kalırsın: senin suçun değil.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.because.w': "Sebebi ve saati bilince amirin işi planlayabilir. İşe başlamadan önce kısa bir telefon yeter.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason': "Güvenlik kuralının bir sebebi var", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.b': "Her güvenlik kuralının bir sebebi vardır: bıçak keskin olduğu için eldiven, zemin ıslak olduğu için yavaş yürümek. Sebebi bilirsen kuralı daha iyi hatırlarsın. Sebebi yeni bir iş arkadaşına da “omdat” ile açıkla. Bir kuralın neden var olduğunu bilmiyor musun? Amirine sor. Daha hızlı diye bir kuralı asla atlama. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.safereason.p': "Burada sakin yürüyoruz, çünkü yer kaygan.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.s': "Yeni bir iş arkadaşın soruyor: “Waarom moet ik deze bril op? Ik zie niks gevaarlijks.” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.o1': "Sebebini söylersin: gözüne parça kaçabilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.o2': "“Kural bu” dersin, başka bir şey demezsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.o3': "Hak verirsin ve gözlüğü çıkarmasına izin verirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.w': "Sebebi olan bir kurala uymak daha kolaydır. İş arkadaşın nedenini bilirse, sen orada olmadığında da kurala uyar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy': "Sorunu ve ne yaptığını söyle", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.b': "Bir sorunu bildirirken iki şey söyle: ne yanlış ve bunun için ne yaptın. Örneğin: “De machine lekt olie. Daarom heb ik hem uitgezet.” O zaman amirin şimdilik güvenli olduğunu ve daha neler yapılması gerektiğini bilir. Henüz bir şey yapmadın mı? Bunu da söyle ve ne yapman gerektiğini sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.p': "Makine sızdırıyor. Bu yüzden onu kapattım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.s': "Koridorda kırık cam buluyorsun ve onu süpürüyorsun. Amirine ne söylersin?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.o1': "Camı ve onu süpürdüğünü söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.o2': "Hiçbir şey: artık temiz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.o3': "Sadece kırık cam olduğunu söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.w': "Belki daha fazla cam düştü ya da biri yaralandı. Amirin ne olduğunu ve senin ne yaptığını bilirse, gerisini kontrol edebilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy': "“Neden?” diye sormak serbest", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.b': "Burada işte “waarom?” diye sorabilirsin. Sakin ve kibar bir şekilde sor: “Mag ik vragen waarom?” Amirin genellikle açıklar. Bu kabalık değil: birlikte düşündüğünü gösterir. Daha iyi bir fikrin mi var? Şöyle de: “Mag ik een voorstel doen?” Konu güvenlik olduğunda önce isteneni yap, sonra nedenini sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.p': "Bunun neden böyle yapılması gerektiğini sorabilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.s': "Amirin diyor ki: “Vanaf morgen beginnen we om zeven uur.” Nedenini anlamıyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.o1': "Sakince sorarsın: “Mag ik vragen waarom?”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.o2': "Hiçbir şey demez, iş arkadaşlarına şikâyet edersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.o3': "“Bu kötü bir fikir” dersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.w': "Sakin bir soruya cevap gelir. İş arkadaşlarına şikâyet etmek hiçbir şeyi değiştirmez ve amirin ne düşündüğünü bilmez.", // nieuw, nalezen // nagelezen AI 15 dec
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'l.lastday': "Son iş günün", // nieuw, nalezen
-    'w.inleveren': "teslim etmek (geri vermek)", // nieuw, nalezen
-    'w.laatstewerkdag': "son iş günü", // nieuw, nalezen
-    'w.ontvangstbewijs': "alındı belgesi, kanıt (onu senden aldıklarını gösteren kâğıt)", // nieuw, nalezen
-    'w.spullen': "eşyalar, eşyaların", // nieuw, nalezen
-    'w.samenwerking': "birlikte çalışma, iş birliği", // nieuw, nalezen
-    'w.missen': "(birini) özlemek", // nieuw, nalezen
-    's.lastday.1': "Kartımı ve iş kıyafetlerimi nereye teslim etmeliyim?", // nieuw, nalezen
-    's.lastday.2': "Birlikte çalıştığımız güzel zaman için teşekkürler.", // nieuw, nalezen
-    's.lastday.3': "Depozitomu geri alacak mıyım?", // nieuw, nalezen
-    'c.lastday.q': "Bugün son iş günün, değil mi?", // nieuw, nalezen
-    'c.lastday.a': "Evet. Hepinizi özleyeceğim!", // nieuw, nalezen
-    'c.lastday': "Son günün: eşyaları geri ver ve vedalaş", // nieuw, nalezen
-    'c.lastday.b': "Son gününde şirkete ait olanları teslim et: kartını, anahtarları, iş kıyafetlerini ve aletleri. Bir alındı belgesi (ontvangstbewijs) ya da her şeyin geri verildiğini yazan kısa bir e-posta iste. Depozito (borg) ödedin mi? Onu ne zaman geri alacağını sor. İş arkadaşlarınla ve amirinle vedalaş. Kısa bir teşekkür güzel bir anı bırakır ve ileride bir referansa ihtiyacın olabilir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.lastday.p': "Her şeyi teslim ettiğime dair bir belge alabilir miyim?", // nieuw, nalezen
-    'c.lastday.s': "Son günün. Anahtarlarını ve iş kıyafetlerini teslim ediyorsun. Kimse bir şey yazmıyor. Ne yaparsın?", // nieuw, nalezen
-    'c.lastday.o1': "Alındı belgesi ya da kısa bir e-posta istersin.", // nieuw, nalezen
-    'c.lastday.o2': "Hiçbir şey: nasılsa hatırlarlar.", // nieuw, nalezen
-    'c.lastday.o3': "Çıkıp gidersin: kontrol etmek onların işi.", // nieuw, nalezen
-    'c.lastday.w': "Bazen şirket sonradan bir şeyin eksik olduğunu söyler ve bunun için para ister. Alındı belgesi her şeyi teslim ettiğini gösterir.", // nieuw, nalezen
-    'l.photo': "Fotoğrafla göster", // nieuw, nalezen
-    'w.fotomaken': "fotoğraf çekmek", // nieuw, nalezen
-    'w.beschadiging': "hasarlı yer (örneğin bir göçük ya da çizik)", // nieuw, nalezen
-    'w.knipperen': "yanıp sönmek (bir ışık)", // nieuw, nalezen
-    'w.wazig': "bulanık (net değil)", // nieuw, nalezen
-    'w.scheur': "çatlak, yırtık", // nieuw, nalezen
-    'w.vastleggen': "belgelemek, kayda geçirmek (fotoğrafla ya da yazıyla, unutulmasın diye)", // nieuw, nalezen
-    's.photo.1': "Hasarın fotoğrafını çekiyorum.", // nieuw, nalezen
-    's.photo.2': "Fotoğraf bulanık. Bir tane daha çekeceğim.", // nieuw, nalezen
-    's.photo.3': "Burada fotoğraf çekebilir miyim?", // nieuw, nalezen
-    'c.photo.q': "Makinenin nesi var?", // nieuw, nalezen
-    'c.photo.a': "Kırmızı bir ışık yanıp sönüyor. Sana bir fotoğraf göndereceğim.", // nieuw, nalezen
-    'c.photo': "Sorunu bir fotoğrafla göster", // nieuw, nalezen
-    'c.photo.b': "Bir şey kırık ya da hasarlı mı ve bunu Hollandaca anlatmak zor mu? Bir fotoğraf çek ve kısa bir cümleyle amirine gönder: ne ve nerede. Önce fotoğraf çekmenin serbest olup olmadığını sor. Bazı yerlerde serbest değildir, örneğin hastaların, çocukların ya da gizli ürünlerin olduğu yerlerde. Bir kişinin fotoğrafını asla sormadan çekme ve iş fotoğraflarını asla internette paylaşma. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.photo.p': "Sana sorunun bir fotoğrafını göndereceğim.", // nieuw, nalezen
-    'c.photo.s': "Kırık bir kutuyla bir teslimat geliyor. Amirin orada değil. Ne yaparsın?", // nieuw, nalezen
-    'c.photo.o1': "Fotoğraf çeker ve amirine gönderirsin.", // nieuw, nalezen
-    'c.photo.o2': "Kutuyu diğerleriyle birlikte rafa koyarsın.", // nieuw, nalezen
-    'c.photo.o3': "Amirin bunu sorana kadar beklersin.", // nieuw, nalezen
-    'c.photo.w': "Fotoğraf neyin yanlış olduğunu hemen gösterir. Amirin hızlı karar verebilir ve fotoğraf hasarın geldiğinde zaten olduğunu gösterir. Şoför hâlâ orada mı? O zaman ondan hasarı irsaliyeye de yazmasını iste.", // nieuw, nalezen
+    'l.lastday': "Son iş günün", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.inleveren': "teslim etmek (geri vermek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.laatstewerkdag': "son iş günü", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontvangstbewijs': "alındı belgesi, kanıt (onu senden aldıklarını gösteren kâğıt)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.spullen': "eşyalar, eşyaların", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.samenwerking': "birlikte çalışma, iş birliği", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.missen': "(birini) özlemek", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lastday.1': "Kartımı ve iş kıyafetlerimi nereye teslim etmeliyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lastday.2': "Birlikte çalıştığımız güzel zaman için teşekkürler.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lastday.3': "Depozitomu geri alacak mıyım?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.q': "Bugün son iş günün, değil mi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.a': "Evet. Hepinizi özleyeceğim!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday': "Son günün: eşyaları geri ver ve vedalaş", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.b': "Son gününde şirkete ait olanları teslim et: kartını, anahtarları, iş kıyafetlerini ve aletleri. Bir alındı belgesi (ontvangstbewijs) ya da her şeyin geri verildiğini yazan kısa bir e-posta iste. Depozito (borg) ödedin mi? Onu ne zaman geri alacağını sor. İş arkadaşlarınla ve amirinle vedalaş. Kısa bir teşekkür güzel bir anı bırakır ve ileride bir referansa ihtiyacın olabilir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.p': "Her şeyi teslim ettiğime dair bir belge alabilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.s': "Son günün. Anahtarlarını ve iş kıyafetlerini teslim ediyorsun. Kimse bir şey yazmıyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.o1': "Alındı belgesi ya da kısa bir e-posta istersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.o2': "Hiçbir şey: nasılsa hatırlarlar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.o3': "Çıkıp gidersin: kontrol etmek onların işi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lastday.w': "Bazen şirket sonradan bir şeyin eksik olduğunu söyler ve bunun için para ister. Alındı belgesi her şeyi teslim ettiğini gösterir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.photo': "Fotoğrafla göster", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.fotomaken': "fotoğraf çekmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beschadiging': "hasarlı yer (örneğin bir göçük ya da çizik)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knipperen': "yanıp sönmek (bir ışık)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wazig': "bulanık (net değil)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.scheur': "çatlak, yırtık", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vastleggen': "belgelemek, kayda geçirmek (fotoğrafla ya da yazıyla, unutulmasın diye)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.photo.1': "Hasarın fotoğrafını çekiyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.photo.2': "Fotoğraf bulanık. Bir tane daha çekeceğim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.photo.3': "Burada fotoğraf çekebilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.q': "Makinenin nesi var?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.a': "Kırmızı bir ışık yanıp sönüyor. Sana bir fotoğraf göndereceğim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo': "Sorunu bir fotoğrafla göster", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.b': "Bir şey kırık ya da hasarlı mı ve bunu Hollandaca anlatmak zor mu? Bir fotoğraf çek ve kısa bir cümleyle amirine gönder: ne ve nerede. Önce fotoğraf çekmenin serbest olup olmadığını sor. Bazı yerlerde serbest değildir, örneğin hastaların, çocukların ya da gizli ürünlerin olduğu yerlerde. Bir kişinin fotoğrafını asla sormadan çekme ve iş fotoğraflarını asla internette paylaşma. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.p': "Sana sorunun bir fotoğrafını göndereceğim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.s': "Kırık bir kutuyla bir teslimat geliyor. Amirin orada değil. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.o1': "Fotoğraf çeker ve amirine gönderirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.o2': "Kutuyu diğerleriyle birlikte rafa koyarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.o3': "Amirin bunu sorana kadar beklersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.w': "Fotoğraf neyin yanlış olduğunu hemen gösterir. Amirin hızlı karar verebilir ve fotoğraf hasarın geldiğinde zaten olduğunu gösterir. Şoför hâlâ orada mı? O zaman ondan hasarı irsaliyeye de yazmasını iste.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'u.customers': "Müşterilere yardım etmek", // nieuw, nalezen
-    'l.greetvisitor': "Bir ziyaretçi sana bir şey soruyor", // nieuw, nalezen
-    'w.wegwijzen': "yol göstermek", // nieuw, nalezen
-    'w.aanspreken': "seslenmek (konuşmaya başlamak)", // nieuw, nalezen
-    'w.rechtdoor': "dümdüz", // nieuw, nalezen
-    'w.linksaf': "sola (sola dönmek)", // nieuw, nalezen
-    'w.rechtsaf': "sağa (sağa dönmek)", // nieuw, nalezen
-    'w.verdwalen': "kaybolmak (yolu bulamamak)", // nieuw, nalezen
-    's.greetvisitor.1': "Günaydın, size yardımcı olabilir miyim?", // nieuw, nalezen
-    's.greetvisitor.2': "Asansör orada, koridorun sonunda.", // nieuw, nalezen
-    's.greetvisitor.3': "Bunu bilmiyorum. Resepsiyona sorabilirsiniz.", // nieuw, nalezen
-    'c.greetvisitor.q': "Affedersiniz, toplantı odası nerede?", // nieuw, nalezen
-    'c.greetvisitor.a': "İkinci katta. Asansöre binin, sonra sola dönün.", // nieuw, nalezen
-    'c.greetvisitor': "Bir ziyaretçi sana yolu soruyor", // nieuw, nalezen
-    'c.greetvisitor.b': "Müşteriler ve ziyaretçiler çoğu zaman gördükleri ilk kişiye sorar, sen temizlik, inşaat ya da teslimat yaparken de. Bir an dur, onlara bak ve selam ver. Yolu biliyor musun? Kısa adımlarla söyle: “Rechtdoor, dan linksaf.” Bilmiyor musun? Bunu söyle ve onları bilen birine gönder: resepsiyona, danışmaya ya da bir iş arkadaşına. Müşterilere ve ziyaretçilere “u” de, sana “je” demeni istemedikleri sürece.", // nieuw, nalezen
-    'c.greetvisitor.p': "Bunu bilmiyorum, ama resepsiyon size yardımcı olabilir.", // nieuw, nalezen
-    'c.greetvisitor.s': "Bir ofisin girişini temizliyorsun. Bir ziyaretçi sana toplantı odasının nerede olduğunu soruyor. Bilmiyorsun. Ne yaparsın?", // nieuw, nalezen
-    'c.greetvisitor.o1': "Bunu söyler, onu resepsiyona gönderirsin.", // nieuw, nalezen
-    'c.greetvisitor.o2': "Çalışmaya devam eder, duymamış gibi yaparsın.", // nieuw, nalezen
-    'c.greetvisitor.o3': "Bir kapıyı gösterir, doğru olmasını umarsın.", // nieuw, nalezen
-    'c.greetvisitor.w': "Kısa, dürüst bir cevap ve bilen bir kişi ziyaretçiye en çok yardım eder. Tahmin etmek onu yanlış yere gönderebilir.", // nieuw, nalezen
-    'l.checkfirst': "Emin değil misin? Önce sor", // nieuw, nalezen
-    'w.momentje': "bir saniye (lütfen bekleyin)", // nieuw, nalezen
-    'w.terugkomen': "geri gelmek", // nieuw, nalezen
-    'w.beloven': "söz vermek", // nieuw, nalezen
-    'w.prijs': "fiyat", // nieuw, nalezen
-    'w.levertijd': "teslim süresi", // nieuw, nalezen
-    'w.vandaagnog': "bugün içinde", // nieuw, nalezen
-    's.checkfirst.1': "Bir saniye, sorup öğreneyim.", // nieuw, nalezen
-    's.checkfirst.2': "Emin değilim. Bunun sözünü veremem.", // nieuw, nalezen
-    's.checkfirst.3': "Biraz bekler misiniz? Hemen geri geliyorum.", // nieuw, nalezen
-    'c.checkfirst.q': "Bugün içinde hazır olabilir mi?", // nieuw, nalezen
-    'c.checkfirst.a': "Emin değilim. Patronuma bir sorayım.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.checkfirst': "Emin olmadığın şeyin sözünü verme", // nieuw, nalezen
-    'c.checkfirst.b': "Bir müşteri soruyor: “Bugün hazır olur mu?” ya da “İndirim alabilir miyim?” Emin değil misin? O zaman evet deme. Şunu söyle: “Een momentje, ik vraag het na.” Amirine sor ve cevapla geri gel. Daha uzun mu sürüyor? Yine de geri gel ve hâlâ sorduğunu söyle. Yanlış bir söz, kısa bir beklemeden daha çok sorun çıkarır.", // nieuw, nalezen
-    'c.checkfirst.p': "Sorup öğreneyim. Hemen geri geliyorum.", // nieuw, nalezen
-    'c.checkfirst.s': "Bir müşteri, siparişinin yarın teslim edilip edilemeyeceğini soruyor. Olur diye düşünüyorsun, ama emin değilsin. Ne yaparsın?", // nieuw, nalezen
-    'c.checkfirst.o1': "Önce sorup öğreneceğini söylersin.", // nieuw, nalezen
-    'c.checkfirst.o2': "Müşteri memnun olsun diye evet dersin.", // nieuw, nalezen
-    'c.checkfirst.o3': "Garanti olsun diye hayır dersin.", // nieuw, nalezen
-    'c.checkfirst.w': "Tutamayacağın bir söz, müşteriyi sonra kızdırır. Önce sormak bir dakika sürer ve doğru bir cevap verir.", // nieuw, nalezen
-    'l.complaint': "Bir müşteri şikâyet ediyor", // nieuw, nalezen
-    'w.klagen': "şikâyet etmek", // nieuw, nalezen
-    'w.excuses': "özür (“mijn excuses” = özür dilerim)", // nieuw, nalezen
-    'w.ontevreden': "memnun değil, hoşnutsuz", // nieuw, nalezen
-    'w.vervelend': "can sıkıcı, tatsız", // nieuw, nalezen
-    'w.agressief': "saldırgan", // nieuw, nalezen
-    'w.weglopen': "uzaklaşmak, çekip gitmek", // nieuw, nalezen
-    's.complaint.1': "Bunu duyduğuma üzüldüm.", // nieuw, nalezen
-    's.complaint.2': "Memnun olmadığınızı anlıyorum.", // nieuw, nalezen
-    's.complaint.3': "Şikâyetinizi patronuma ileteceğim.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.complaint.q': "Bu zaten ikinci kez ters gitti!", // nieuw, nalezen
-    'c.complaint.a': "Bunu duyduğuma üzüldüm. Patronumu çağırıyorum.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.complaint': "Şikâyet sana karşı değil", // nieuw, nalezen
-    'c.complaint.b': "Kızgın bir müşteri sana değil, soruna kızgındır. Sakin kal, dinle ve sözünü bitirmesine izin ver. Şunu söyle: “Wat vervelend voor u.” Sorunu kendin çözmek zorunda değilsin: amirine ilet. Bir müşteri sana küfür ediyor ya da seni tehdit ediyor mu? O zaman uzaklaşabilir ve yardım çağırabilirsin. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.complaint.p': "Amirimi çağırıyorum.", // nieuw, nalezen
-    'c.complaint.s': "Bir müşteri, teslimatı geciktiği için kızgın. Seninle yüksek sesle konuşuyor. Ne yaparsın?", // nieuw, nalezen
-    'c.complaint.o1': "Sakin kalır, dinler, amirini çağırırsın.", // nieuw, nalezen
-    'c.complaint.o2': "Sen de onun kadar yüksek sesle konuşursun.", // nieuw, nalezen
-    'c.complaint.o3': "Tek kelime etmeden çekip gidersin.", // nieuw, nalezen
-    'c.complaint.w': "Dinlemek çoğu müşteriyi sakinleştirir. Sorunla ilgili ne yapılacağına amirin karar verebilir.", // nieuw, nalezen
-    'l.athome': "Müşterinin evinde", // nieuw, nalezen
-    'w.binnenkomen': "içeri girmek", // nieuw, nalezen
-    'w.overschoen': "galoş (ayakkabı kılıfı)", // nieuw, nalezen
-    'w.woonkamer': "oturma odası", // nieuw, nalezen
-    'w.stofzuigen': "süpürge çekmek", // nieuw, nalezen
-    'w.stof': "toz", // nieuw, nalezen
-    'w.reparatie': "tamir, onarım", // nieuw, nalezen
-    's.athome.1': "İçeri girebilir miyim?", // nieuw, nalezen
-    's.athome.2': "Hemen galoş giyiyorum.", // nieuw, nalezen
-    's.athome.3': "İşim bitti. İş emrini imzalar mısınız?", // nieuw, nalezen
-    'c.athome.q': "Daha ne kadar sürecek?", // nieuw, nalezen
-    'c.athome.a': "Yaklaşık bir saat. Sonra her yeri düzgünce toplayacağım.", // nieuw, nalezen
-    'c.athome': "Müşterinin evinde misafirsin", // nieuw, nalezen
-    'c.athome.b': "Birinin evinde mi çalışıyorsun, örneğin tamir, temizlik, teslimat ya da bakım için? Zili çal ve kim olduğunu ve hangi şirketten geldiğini söyle. Şirket kartını göster, istemeseler bile. Eşyalarını nereye koyabileceğini sor. Ortalığı temiz tut ve sormadan başka odalara girme. İşin bitince ne yaptığını göster ve hoşça kal de. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.athome.p': "Günaydın, tamir için geldim.", // nieuw, nalezen
-    'c.athome.s': "Bir müşterinin mutfağında bir şey tamir ediyorsun. Tuvalete gitmen gerekiyor. Ne yaparsın?", // nieuw, nalezen
-    'c.athome.o1': "Kullanabilir miyim diye kibarca sorarsın.", // nieuw, nalezen
-    'c.athome.o2': "Tuvaleti kendin ararsın.", // nieuw, nalezen
-    'c.athome.o3': "Minibüse geri dönene kadar beklersin.", // nieuw, nalezen
-    'c.athome.w': "Orası onların evi. Önce sormak kibarlıktır ve çoğu müşteri evet der.", // nieuw, nalezen
+    'u.customers': "Müşterilere yardım etmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.greetvisitor': "Bir ziyaretçi sana bir şey soruyor", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wegwijzen': "yol göstermek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.aanspreken': "seslenmek (konuşmaya başlamak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtdoor': "dümdüz", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.linksaf': "sola (sola dönmek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtsaf': "sağa (sağa dönmek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verdwalen': "kaybolmak (yolu bulamamak)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.greetvisitor.1': "Günaydın, size yardımcı olabilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.greetvisitor.2': "Asansör orada, koridorun sonunda.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.greetvisitor.3': "Bunu bilmiyorum. Resepsiyona sorabilirsiniz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.q': "Affedersiniz, toplantı odası nerede?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.a': "İkinci katta. Asansöre binin, sonra sola dönün.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor': "Bir ziyaretçi sana yolu soruyor", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.b': "Müşteriler ve ziyaretçiler çoğu zaman gördükleri ilk kişiye sorar, sen temizlik, inşaat ya da teslimat yaparken de. Bir an dur, onlara bak ve selam ver. Yolu biliyor musun? Kısa adımlarla söyle: “Rechtdoor, dan linksaf.” Bilmiyor musun? Bunu söyle ve onları bilen birine gönder: resepsiyona, danışmaya ya da bir iş arkadaşına. Müşterilere ve ziyaretçilere “u” de, sana “je” demeni istemedikleri sürece.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.p': "Bunu bilmiyorum, ama resepsiyon size yardımcı olabilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.s': "Bir ofisin girişini temizliyorsun. Bir ziyaretçi sana toplantı odasının nerede olduğunu soruyor. Bilmiyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.o1': "Bunu söyler, onu resepsiyona gönderirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.o2': "Çalışmaya devam eder, duymamış gibi yaparsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.o3': "Bir kapıyı gösterir, doğru olmasını umarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.greetvisitor.w': "Kısa, dürüst bir cevap ve bilen bir kişi ziyaretçiye en çok yardım eder. Tahmin etmek onu yanlış yere gönderebilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.checkfirst': "Emin değil misin? Önce sor", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.momentje': "bir saniye (lütfen bekleyin)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.terugkomen': "geri gelmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beloven': "söz vermek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.prijs': "fiyat", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.levertijd': "teslim süresi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vandaagnog': "bugün içinde", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checkfirst.1': "Bir saniye, sorup öğreneyim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checkfirst.2': "Emin değilim. Bunun sözünü veremem.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checkfirst.3': "Biraz bekler misiniz? Hemen geri geliyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.q': "Bugün içinde hazır olabilir mi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.a': "Emin değilim. Patronuma bir sorayım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst': "Emin olmadığın bir şeyin asla sözünü verme", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.checkfirst.b': "Bir müşteri soruyor: “Bugün hazır olur mu?” ya da “İndirim alabilir miyim?” Emin değil misin? O zaman evet deme. Şunu söyle: “Een momentje, ik vraag het na.” Amirine sor ve cevapla geri gel. Daha uzun mu sürüyor? Yine de geri gel ve hâlâ sorduğunu söyle. Yanlış bir söz, kısa bir beklemeden daha çok sorun çıkarır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.p': "Sorup öğreneyim. Hemen geri geliyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.s': "Bir müşteri, siparişinin yarın teslim edilip edilemeyeceğini soruyor. Olur diye düşünüyorsun, ama emin değilsin. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.o1': "Önce sorup öğreneceğini söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.o2': "Müşteri memnun olsun diye evet dersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.o3': "Garanti olsun diye hayır dersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.w': "Tutamayacağın bir söz, müşteriyi sonra kızdırır. Önce sormak bir dakika sürer ve doğru bir cevap verir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.complaint': "Bir müşteri şikâyet ediyor", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.klagen': "şikâyet etmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.excuses': "özür (“mijn excuses” = özür dilerim)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontevreden': "memnun değil, hoşnutsuz", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vervelend': "can sıkıcı, tatsız", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.agressief': "saldırgan", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.weglopen': "uzaklaşmak, çekip gitmek", // nieuw, nalezen // nagelezen AI 15 dec
+    's.complaint.1': "Bunu duyduğuma üzüldüm.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.complaint.2': "Memnun olmadığınızı anlıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.complaint.3': "Şikâyetinizi patronuma ileteceğim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.q': "Bu zaten ikinci kez ters gitti!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.a': "Bunu duyduğuma üzüldüm. Patronumu çağırıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint': "Şikâyet sana karşı değil", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.b': "Kızgın bir müşteri sana değil, soruna kızgındır. Sakin kal, dinle ve sözünü bitirmesine izin ver. Şunu söyle: “Wat vervelend voor u.” Sorunu kendin çözmek zorunda değilsin: amirine ilet. Bir müşteri sana küfür ediyor ya da seni tehdit ediyor mu? O zaman uzaklaşabilir ve yardım çağırabilirsin. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.p': "Amirimi çağırıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.s': "Bir müşteri, teslimatı geciktiği için kızgın. Seninle yüksek sesle konuşuyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.o1': "Sakin kalır, dinler, amirini çağırırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.o2': "Sen de onun kadar yüksek sesle konuşursun.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.o3': "Tek kelime etmeden çekip gidersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.w': "Dinlemek çoğu müşteriyi sakinleştirir. Sorunla ilgili ne yapılacağına amirin karar verebilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.athome': "Müşterinin evinde", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.binnenkomen': "içeri girmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.overschoen': "galoş (ayakkabı kılıfı)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.woonkamer': "oturma odası", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stofzuigen': "süpürge çekmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stof': "toz", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.reparatie': "tamir, onarım", // nieuw, nalezen // nagelezen AI 15 dec
+    's.athome.1': "İçeri girebilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.athome.2': "Hemen galoş giyiyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.athome.3': "İşim bitti. İş emrini imzalar mısınız?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.q': "Daha ne kadar sürecek?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.a': "Yaklaşık bir saat. Sonra her yeri düzgünce toplayacağım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome': "Müşterinin evinde misafirsin", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.b': "Birinin evinde mi çalışıyorsun, örneğin tamir, temizlik, teslimat ya da bakım için? Zili çal ve kim olduğunu ve hangi şirketten geldiğini söyle. Şirket kartını göster, istemeseler bile. Eşyalarını nereye koyabileceğini sor. Ortalığı temiz tut ve sormadan başka odalara girme. İşin bitince ne yaptığını göster ve hoşça kal de. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.p': "Günaydın, tamir için geldim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.s': "Bir müşterinin mutfağında bir şey tamir ediyorsun. Tuvalete gitmen gerekiyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.o1': "Kullanabilir miyim diye kibarca sorarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.o2': "Tuvaleti kendin ararsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.o3': "Minibüse geri dönene kadar beklersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.w': "Orası onların evi. Önce sormak kibarlıktır ve çoğu müşteri evet der.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'u.livestock': "Çiftlik hayvanlarıyla çalışmak", // nieuw, nalezen
-    'l.feeding': "Hayvanları beslemek", // nieuw, nalezen
-    'w.voer': "yem", // nieuw, nalezen
-    'w.voeren': "yemlemek, beslemek", // nieuw, nalezen
-    'w.drinkbak': "suluk", // nieuw, nalezen
-    'w.hooi': "kuru ot", // nieuw, nalezen
-    'w.stro': "saman", // nieuw, nalezen
-    'w.kalf': "buzağı", // nieuw, nalezen
-    's.feeding.1': "Buzağılara günde iki kez süt ver.", // nieuw, nalezen
-    's.feeding.2': "Suluk boş mu? Hemen doldur.", // nieuw, nalezen
-    's.feeding.3': "Buzağıların altına taze saman ser.", // nieuw, nalezen
-    'c.feeding.q': "Buzağıları besledin mi?", // nieuw, nalezen
-    'c.feeding.a': "Evet, sulukları da kontrol ettim.", // nieuw, nalezen
-    'c.feeding': "Önce su, her turda", // nieuw, nalezen
-    'c.feeding.b': "Bir hayvan bir süre yemsiz kalabilir, ama susuz kalamaz. Her turda her suluğa bak, hava soğukken de. Bir suluk boş, kirli ya da bozuk mu? Hemen doldur ya da temizle ve bozuk olanı amirine söyle. Bir hayvan yemeye gelmiyor mu? Bunu not et ve söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.feeding.p': "Suluk bozuk. Kim tamir edebilir?", // nieuw, nalezen
-    'c.feeding.s': "Turun sırasında buzağı ahırındaki bir suluğun su vermediğini görüyorsun. Vardiyan on dakika sonra bitiyor. Ne yaparsın?", // nieuw, nalezen
-    'c.feeding.o1': "Onlara başka yoldan su verir, amirine söylersin.", // nieuw, nalezen
-    'c.feeding.o2': "Bir sonraki vardiya görsün diye bırakırsın.", // nieuw, nalezen
-    'c.feeding.o3': "Buzağılara yarın sabah su verirsin.", // nieuw, nalezen
-    'c.feeding.w': "Susuz kalan hayvanlar birkaç saat içinde acı çeker. Çıkmadan önce kısa bir mesaj, birinin bunu bugün tamir etmesini sağlar.", // nieuw, nalezen
-    'l.mucking': "Ahırın gübresini temizlemek", // nieuw, nalezen
-    'w.stal': "ahır", // nieuw, nalezen
-    'w.uitmesten': "gübreyi temizlemek", // nieuw, nalezen
-    'w.mest': "gübre", // nieuw, nalezen
-    'w.mestkelder': "gübre çukuru", // nieuw, nalezen
-    'w.trekker': "traktör", // nieuw, nalezen
-    'w.ventilatie': "havalandırma", // nieuw, nalezen
-    's.mucking.1': "Her sabah ahırın gübresini temizliyorum.", // nieuw, nalezen
-    's.mucking.2': "Asla gübre çukuruna girme.", // nieuw, nalezen
-    's.mucking.3': "Dikkat, traktör geri geri gidiyor.", // nieuw, nalezen
-    'c.mucking.q': "Neden bütün kapılar açık?", // nieuw, nalezen
-    'c.mucking.a': "Gübreyi karıştıracağız. O zaman tehlikeli gaz çıkıyor. Dışarıda kal.", // nieuw, nalezen
-    'c.mucking': "Gübre gazı: içeri girme", // nieuw, nalezen
-    'c.mucking.b': "Gübre gaz çıkarır. Bazılarının kokusunu alamazsın ve seni saniyeler içinde bayıltabilirler. Asla bir gübre çukuruna, gübre tankına ya da kapalı bir siloya girme, birine yardım etmek için bile. Gübre karıştırılmadan önce kapıları aç ve ahırdan çık. İş bitene kadar dışarıda kal. Biri gübrenin yanında yere mi düştü? Arkasından içeri girme: yardım çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.mucking.p': "Gübre çukurunun yanında biri yatıyor. 112'yi ara!", // nieuw, nalezen
-    'c.mucking.s': "Bir iş arkadaşının telefonu gübre çukuruna düşüyor. Kendisi içeri inerken merdiveni tutmanı istiyor. Ne yaparsın?", // nieuw, nalezen
-    'c.mucking.o1': "Hayır der ve amirine söylersin.", // nieuw, nalezen
-    'c.mucking.o2': "Merdiveni tutarsın, bir dakika sürer.", // nieuw, nalezen
-    'c.mucking.o3': "Kendin inersin, sen daha hızlısın.", // nieuw, nalezen
-    'c.mucking.w': "Gübre çukurundaki gaz saniyeler içinde öldürebilir ve yardım edenler de çoğu zaman ölür. Bir telefon buna asla değmez.", // nieuw, nalezen
-    'l.milking': "Sağım", // nieuw, nalezen
-    'w.koe': "inek", // nieuw, nalezen
-    'w.melken': "sağmak", // nieuw, nalezen
-    'w.melkrobot': "sağım robotu", // nieuw, nalezen
-    'w.uier': "meme (ineğin)", // nieuw, nalezen
-    'w.melktank': "süt tankı", // nieuw, nalezen
-    'w.oormerk': "kulak küpesi", // nieuw, nalezen
-    's.milking.1': "İnekleri saat beşte sağıyorum.", // nieuw, nalezen
-    's.milking.2': "Önce kulak küpesine bak.", // nieuw, nalezen
-    's.milking.3': "Bu ineğin sütü tanka konamaz.", // nieuw, nalezen
-    'c.milking.q': "Hangi inek ilaç alıyor?", // nieuw, nalezen
-    'c.milking.a': "312 numara. Onun sütü süt tankına gitmiyor.", // nieuw, nalezen
-    'c.milking': "İlaçlı süt tanka girmez", // nieuw, nalezen
-    'c.milking.b': "Antibiyotik gibi ilaç alan bir ineğin sütü birkaç gün süt tankına konamaz. Çoğu çiftlikte böyle bir ineğin bir işareti vardır: bacağında bir bant, bir levha ya da sağım robotunda bir not. Sağmadan önce her zaman kulak küpesine ve işarete bak. Emin değil misin? Önce sor. Tek bir hata, bütün bir tank sütü değersiz yapabilir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.milking.p': "Bu inek ilaç alıyor mu?", // nieuw, nalezen
-    'c.milking.s': "Sağım yapıyorsun. Bir ineğin bacağında kırmızı bir bant var. Kimse sana nedenini söylemedi. Ne yaparsın?", // nieuw, nalezen
-    'c.milking.o1': "Sağmadan önce sorarsın.", // nieuw, nalezen
-    'c.milking.o2': "Onu diğer inekler gibi sağarsın.", // nieuw, nalezen
-    'c.milking.o3': "Onu atlar ve bir şey söylemezsin.", // nieuw, nalezen
-    'c.milking.w': "Bant, sütünün tanka girmemesi gerektiği anlamına gelebilir. Sormak bir dakika sürer; bozulan bir tank çiftliğe çok pahalıya patlar.", // nieuw, nalezen
-    'l.farmhygiene': "Temiz gir, temiz çık", // nieuw, nalezen
-    'w.ontsmetten': "dezenfekte etmek", // nieuw, nalezen
-    'w.bedrijfskleding': "iş yeri kıyafeti", // nieuw, nalezen
-    'w.varken': "domuz", // nieuw, nalezen
-    'w.kip': "tavuk", // nieuw, nalezen
-    'w.dierziekte': "hayvan hastalığı", // nieuw, nalezen
-    'w.douchen': "duş almak", // nieuw, nalezen
-    's.farmhygiene.1': "Domuzların yanına gitmeden önce duş alıyorum.", // nieuw, nalezen
-    's.farmhygiene.2': "Önce iş yeri kıyafetini giy.", // nieuw, nalezen
-    's.farmhygiene.3': "Kapıda botlarını dezenfekte et.", // nieuw, nalezen
-    'c.farmhygiene.q': "Arkadaşım ahıra kısaca bakabilir mi?", // nieuw, nalezen
-    'c.farmhygiene.a': "Hayır, buna izin yok. Böylece içeri hayvan hastalığı girmez.", // nieuw, nalezen
-    'c.farmhygiene': "Temiz gir, temiz çık", // nieuw, nalezen
-    'c.farmhygiene.b': "Hayvan hastalıkları botlar, kıyafetler ve eller yoluyla hızla yayılır. Birçok çiftlikte temiz bir taraf ve kirli bir taraf vardır. İş yeri kıyafetini ve botlarını giy, bazı çiftliklerde önce duş da alırsın. Kapıda botlarını dezenfekte et. Arkadaşlarını ya da aileni ahırlara sokma. Evde domuzun ya da tavuğun var mı? İşverenine söyle: bazı çiftliklerin bununla ilgili kuralları var. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.farmhygiene.p': "İş yeri kıyafetini nerede giyeceğim?", // nieuw, nalezen
-    'c.farmhygiene.s': "Bir domuz çiftliğinde ilk günün. Acelen var ve evden temiz iş kıyafetlerini giyip geldin. Ne yaparsın?", // nieuw, nalezen
-    'c.farmhygiene.o1': "Yine de iş yeri kıyafetini giyersin.", // nieuw, nalezen
-    'c.farmhygiene.o2': "Kendi kıyafetinle içeri girersin.", // nieuw, nalezen
-    'c.farmhygiene.o3': "İş yeri kıyafetini kendi kıyafetinin üstüne giyersin.", // nieuw, nalezen
-    'c.farmhygiene.w': "Dışarıdan gelen kıyafetler bir hastalık getirebilir. İş yeri kıyafeti çiftlikte kalır, böylece hayvanlar sağlıklı kalır.", // nieuw, nalezen
-    'u.animalcare': "Hayvan bakımı", // nieuw, nalezen
-    'l.kennel': "Kafesler ve kulübeler", // nieuw, nalezen
-    'w.hond': "köpek", // nieuw, nalezen
-    'w.kat': "kedi", // nieuw, nalezen
-    'w.kooi': "kafes", // nieuw, nalezen
-    'w.voerbak': "mama kabı", // nieuw, nalezen
-    'w.uitlaten': "(köpeği) gezdirmek", // nieuw, nalezen
-    'w.riem': "tasma kayışı", // nieuw, nalezen
-    's.kennel.1': "Köpekleri saat sekizde gezdiriyorum.", // nieuw, nalezen
-    's.kennel.2': "Kafesi her gün temizle.", // nieuw, nalezen
-    's.kennel.3': "Kafesin kapısını iyice kapat.", // nieuw, nalezen
-    'c.kennel.q': "Hangi köpeğin daha dışarı çıkması gerekiyor?", // nieuw, nalezen
-    'c.kennel.a': "Max. Kısa bir tasma kayışı al, çok çekiyor.", // nieuw, nalezen
-    'c.kennel': "Her kapıyı kapat, iki kez kontrol et", // nieuw, nalezen
-    'c.kennel.b': "Kaçan bir hayvan kaybolabilir, yolda yaralanabilir ya da başka bir hayvanla kavga edebilir. Her kafesi, kulübeyi ve bahçe kapısını arkandan kapat, bir anlığına gitsen bile. İki kez kontrol et: mandal gerçekten kapalı mı? Bir hayvan kaçtı mı? Hemen bir iş arkadaşına söyle ve peşinden koşma: bu onu çoğu zaman daha da kaçırır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.kennel.p': "Bir köpek kaçtı!", // nieuw, nalezen
-    'c.kennel.s': "Bir köpeği kulübesine geri götürüyorsun. Ofiste telefon çalıyor. Ne yaparsın?", // nieuw, nalezen
-    'c.kennel.o1': "Önce kulübeyi kapatır, sonra telefonu açarsın.", // nieuw, nalezen
-    'c.kennel.o2': "Telefonu açarsın, köpek bekler.", // nieuw, nalezen
-    'c.kennel.o3': "Kapıyı açık bırakırsın, hemen dönersin.", // nieuw, nalezen
-    'c.kennel.w': "Bir köpek saniyeler içinde kaybolabilir. Telefon bir an bekleyebilir; kaybolan ya da yaralanan bir hayvanı geri getiremezsin.", // nieuw, nalezen
-    'l.animalsafe': "Hayvanlarla güvenli çalışma", // nieuw, nalezen
-    'w.bijten': "ısırmak", // nieuw, nalezen
-    'w.krabben': "tırmalamak", // nieuw, nalezen
-    'w.muilkorf': "ağızlık", // nieuw, nalezen
-    'w.grommen': "hırlamak", // nieuw, nalezen
-    'w.aaien': "okşamak, sevmek", // nieuw, nalezen
-    'w.trappen': "tekme atmak", // nieuw, nalezen
-    's.animalsafe.1': "Atın arkasında durma.", // nieuw, nalezen
-    's.animalsafe.2': "Bu köpek ısırır. Önce ağızlığı tak.", // nieuw, nalezen
-    's.animalsafe.3': "Isırıldım. Ne yapmalıyım?", // nieuw, nalezen
-    'c.animalsafe.q': "Kediyi sevebilir miyim?", // nieuw, nalezen
-    'c.animalsafe.a': "Sevmesen daha iyi. Korkuyor ve hemen tırmalıyor.", // nieuw, nalezen
-    'c.animalsafe': "Isırık ya da tırmık: her zaman söyle", // nieuw, nalezen
-    'c.animalsafe.b': "Dost canlısı bir hayvan bile korktuğunda ya da bir yeri ağrıdığında ısırabilir, tırmalayabilir ya da tekme atabilir. Sakin hareket et, alçak sesle konuş ve yandan yaklaş, asla arkadan değil. Isırıldın ya da tırmalandın mı? Yarayı su ve sabunla yıka ve amirine söyle. Isırık deriyi deldi mi? Aynı gün doktoru ara. Bir tırmık: şişerse, acırsa ya da kızarırsa doktora git. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.animalsafe.p': "Isırıldım. Yarayı yıkadım.", // nieuw, nalezen
-    'c.animalsafe.s': "Bir kedi elini tırmalıyor. Biraz kanıyor. Çok işin var. Ne yaparsın?", // nieuw, nalezen
-    'c.animalsafe.o1': "İyice yıkar ve amirine söylersin.", // nieuw, nalezen
-    'c.animalsafe.o2': "Boş verirsin, sadece bir tırmık.", // nieuw, nalezen
-    'c.animalsafe.o3': "Yara bandı yapıştırır, bir şey söylemezsin.", // nieuw, nalezen
-    'c.animalsafe.w': "Hayvan ısırıkları ve tırmıkları kolayca mikrop kapar. Yıkamak işe yarar ve amirin sonra ne yapılacağını bilir.", // nieuw, nalezen
-    'l.sickanimal': "Hasta bir hayvan", // nieuw, nalezen
-    'w.dierenarts': "veteriner", // nieuw, nalezen
-    'w.mank': "topal", // nieuw, nalezen
-    'w.eetlust': "iştah", // nieuw, nalezen
-    'w.lusteloos': "halsiz, durgun", // nieuw, nalezen
-    'w.apartzetten': "ayırmak (diğerlerinden)", // nieuw, nalezen
-    'w.gedrag': "davranış", // nieuw, nalezen
-    's.sickanimal.1': "Bu köpek topallıyor.", // nieuw, nalezen
-    's.sickanimal.2': "Kedi yemek yemiyor. Veteriner gelsin mi?", // nieuw, nalezen
-    's.sickanimal.3': "Hasta hayvanı ayrı bir yere koy.", // nieuw, nalezen
-    'c.sickanimal.q': "Bello'ya ne oldu?", // nieuw, nalezen
-    'c.sickanimal.a': "Yemek yemiyor ve bütün gün kıpırdamadan yatıyor. Bunu not ettim.", // nieuw, nalezen
-    'c.sickanimal': "Gördüğünü söyle", // nieuw, nalezen
-    'c.sickanimal.b': "Hayvanları her gün görüyorsun, bu yüzden bir şeylerin yolunda olmadığını çoğu zaman ilk sen fark edersin. Bir hayvan daha az mı yiyor, topallıyor mu, hareketsiz mi yatıyor ya da farklı mı davranıyor? Ne gördüğünü, hangi hayvan olduğunu ve ne zamandan beri olduğunu yaz. Amirine ya da veterinere söyle. Asla kendi başına ilaç verme, başka bir hayvana iyi gelen bir ilacı bile. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.sickanimal.p': "12 numara bu sabahtan beri yemiyor.", // nieuw, nalezen
-    'c.sickanimal.s': "Bir tavşan dünden beri yemini yemedi. Rafta başka bir tavşana iyi gelen bir ilaç var. Ne yaparsın?", // nieuw, nalezen
-    'c.sickanimal.o1': "Gördüğünü amirine söylersin.", // nieuw, nalezen
-    'c.sickanimal.o2': "O ilacı tavşana kendin verirsin.", // nieuw, nalezen
-    'c.sickanimal.o3': "Birkaç gün bekler, yiyecek mi diye bakarsın.", // nieuw, nalezen
-    'c.sickanimal.w': "İlaca sadece veteriner karar verir. Ne gördüğün ve ne zamandan beri olduğu, veterinere en çok yardım eder.", // nieuw, nalezen
-    'l.petowner': "Hayvan sahibi ve evcil hayvan", // nieuw, nalezen
-    'w.eigenaar': "sahip (hayvan sahibi)", // nieuw, nalezen
-    'w.huisdier': "evcil hayvan", // nieuw, nalezen
-    'w.vaccinatie': "aşı", // nieuw, nalezen
-    'w.chip': "mikroçip", // nieuw, nalezen
-    'w.borstelen': "fırçalamak, taramak", // nieuw, nalezen
-    'w.vacht': "tüyler, post", // nieuw, nalezen
-    's.petowner.1': "Bello'yu saat beşte alabilirsiniz.", // nieuw, nalezen
-    's.petowner.2': "Köpeğinizin bütün aşıları var mı?", // nieuw, nalezen
-    's.petowner.3': "Bugün onun tüylerini fırçaladım.", // nieuw, nalezen
-    'c.petowner.q': "Luna'yla nasıl geçti?", // nieuw, nalezen
-    'c.petowner.a': "İyi geçti. İyi yemek yedi ve çok oynadı.", // nieuw, nalezen
-    'c.petowner': "Sahibine nasıl geçtiğini anlat", // nieuw, nalezen
-    'c.petowner.b': "Birçok insan için evcil hayvan ailenin bir parçasıdır. Sahibi hayvanı getirdiğinde ya da almaya geldiğinde hem hayvanı hem de sahibini selamla. Sahibine “u” de. Nasıl geçtiğini kısaca anlat: yedi mi, oynadı mı, uyudu mu? Bir yara ya da iştahsızlık gibi bir şey fark ettin mi? Bunu sakince söyle ve kime sorabileceklerini de söyle.", // nieuw, nalezen
-    'c.petowner.p': "İyi yemek yedi ve çok oynadı.", // nieuw, nalezen
-    'c.petowner.s': "Bir hayvan sahibi köpeğini almaya geliyor. Köpeğin kulağını çok kaşıdığını fark ettin. Ne yaparsın?", // nieuw, nalezen
-    'c.petowner.o1': "Gördüğünü ona sakince anlatırsın.", // nieuw, nalezen
-    'c.petowner.o2': "Bir şey demezsin, kendisi görür.", // nieuw, nalezen
-    'c.petowner.o3': "Ona köpeğin hasta olduğunu söylersin.", // nieuw, nalezen
-    'c.petowner.w': "Sahibi, hayvanının nasıl olduğunu bilmek ister. Gördüğün şey, veterinere gidip gitmemeye karar vermesine yardım eder.", // nieuw, nalezen
+    'u.livestock': "Çiftlik hayvanlarıyla çalışmak", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.feeding': "Hayvanları beslemek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voer': "yem", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voeren': "yemlemek, beslemek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.drinkbak': "suluk", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hooi': "kuru ot", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stro': "saman", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kalf': "buzağı", // nieuw, nalezen // nagelezen AI 15 dec
+    's.feeding.1': "Buzağılara günde iki kez süt ver.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.feeding.2': "Suluk boş mu? Hemen doldur.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.feeding.3': "Buzağıların altına taze saman ser.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.q': "Buzağıları besledin mi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.a': "Evet, sulukları da kontrol ettim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding': "Önce su, her turda", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.b': "Bir hayvan bir süre yemsiz kalabilir, ama susuz kalamaz. Her turda her suluğa bak, hava soğukken de. Bir suluk boş, kirli ya da bozuk mu? Hemen doldur ya da temizle ve bozuk olanı amirine söyle. Bir hayvan yemeye gelmiyor mu? Bunu not et ve söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.p': "Suluk bozuk. Kim tamir edebilir?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.s': "Turun sırasında buzağı ahırındaki bir suluğun su vermediğini görüyorsun. Vardiyan on dakika sonra bitiyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.o1': "Onlara başka yoldan su verir, amirine söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.o2': "Bir sonraki vardiya görsün diye bırakırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.o3': "Buzağılara yarın sabah su verirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.feeding.w': "Susuz kalan hayvanlar birkaç saat içinde acı çeker. Çıkmadan önce kısa bir mesaj, birinin bunu bugün tamir etmesini sağlar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.mucking': "Ahırın gübresini temizlemek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stal': "ahır", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uitmesten': "gübreyi temizlemek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.mest': "gübre", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.mestkelder': "gübre çukuru", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.trekker': "traktör", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ventilatie': "havalandırma", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mucking.1': "Her sabah ahırın gübresini temizliyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mucking.2': "Asla gübre çukuruna girme.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mucking.3': "Dikkat, traktör geri geri gidiyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.q': "Neden bütün kapılar açık?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.a': "Gübreyi karıştıracağız. O zaman tehlikeli gaz çıkıyor. Dışarıda kal.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking': "Gübre gazı: içeri girme", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.b': "Gübre gazlar çıkarır. Bazılarının kokusunu alamazsın ve seni saniyeler içinde bayıltabilirler. Asla bir gübre çukuruna, gübre tankına ya da kapalı bir siloya girme, birine yardım etmek için bile. Gübre karıştırılmadan önce kapıları aç ve ahırdan çık. İş bitene kadar dışarıda kal. Biri gübrenin yanında yere mi düştü? Arkasından içeri girme: yardım çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.mucking.p': "Gübre çukurunun yanında biri yatıyor. 112'yi ara!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.s': "Bir iş arkadaşının telefonu gübre çukuruna düşüyor. Kendisi içeri inerken merdiveni tutmanı istiyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.o1': "Hayır der ve amirine söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.o2': "Merdiveni tutarsın, bir dakika sürer.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.o3': "Kendin inersin, sen daha hızlısın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.w': "Gübre çukurundaki gaz saniyeler içinde öldürebilir ve yardım edenler de çoğu zaman ölür. Bir telefon buna asla değmez.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.milking': "Sağım", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.koe': "inek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.melken': "sağmak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.melkrobot': "sağım robotu", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uier': "meme (ineğin)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.melktank': "süt tankı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.oormerk': "kulak küpesi", // nieuw, nalezen // nagelezen AI 15 dec
+    's.milking.1': "İnekleri saat beşte sağıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.milking.2': "Önce kulak küpesine bak.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.milking.3': "Bu ineğin sütü tanka konamaz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.q': "Hangi inek ilaç alıyor?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.a': "312 numara. Onun sütü süt tankına gitmiyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking': "İlaçlı süt tanka girmez", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.b': "Antibiyotik gibi ilaç alan bir ineğin sütü birkaç gün süt tankına konamaz. Çoğu çiftlikte böyle bir ineğin bir işareti vardır: bacağında bir bant, bir levha ya da sağım robotunda bir not. Sağmadan önce her zaman kulak küpesine ve işarete bak. Emin değil misin? Önce sor. Tek bir hata, bütün bir tank sütü değersiz yapabilir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.p': "Bu inek ilaç alıyor mu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.s': "Sağım yapıyorsun. Bir ineğin bacağında kırmızı bir bant var. Kimse sana nedenini söylemedi. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.o1': "Sağmadan önce sorarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.o2': "Onu diğer inekler gibi sağarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.o3': "Onu atlar ve bir şey söylemezsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.w': "Bant, sütünün tanka girmemesi gerektiği anlamına gelebilir. Sormak bir dakika sürer; bozulan bir tank çiftliğe çok pahalıya patlar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.farmhygiene': "Temiz gir, temiz çık", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontsmetten': "dezenfekte etmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bedrijfskleding': "iş yeri kıyafeti", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.varken': "domuz", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kip': "tavuk", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dierziekte': "hayvan hastalığı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.douchen': "duş almak", // nieuw, nalezen // nagelezen AI 15 dec
+    's.farmhygiene.1': "Domuzların yanına gitmeden önce duş alıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.farmhygiene.2': "Önce iş yeri kıyafetini giy.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.farmhygiene.3': "Kapıda botlarını dezenfekte et.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.q': "Arkadaşım ahıra kısaca bakabilir mi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.a': "Hayır, buna izin yok. Böylece içeri hayvan hastalığı girmez.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene': "Temiz gir, temiz çık", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.b': "Hayvan hastalıkları botlar, kıyafetler ve eller yoluyla hızla yayılır. Birçok çiftlikte temiz bir taraf ve kirli bir taraf vardır. İş yeri kıyafetini ve botlarını giy, bazı çiftliklerde önce duş da alırsın. Kapıda botlarını dezenfekte et. Arkadaşlarını ya da aileni ahırlara sokma. Evde domuzun ya da tavuğun var mı? İşverenine söyle: bazı çiftliklerin bununla ilgili kuralları var. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.p': "İş yeri kıyafetini nerede giyeceğim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.s': "Bir domuz çiftliğinde ilk günün. Acelen var ve evden temiz iş kıyafetlerini giyip geldin. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.o1': "Yine de iş yeri kıyafetini giyersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.o2': "Kendi kıyafetinle içeri girersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.o3': "İş yeri kıyafetini kendi kıyafetinin üstüne giyersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.w': "Dışarıdan gelen kıyafetler bir hastalık getirebilir. İş yeri kıyafeti çiftlikte kalır, böylece hayvanlar sağlıklı kalır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'u.animalcare': "Hayvan bakımı", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.kennel': "Kafesler ve kulübeler", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hond': "köpek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kat': "kedi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kooi': "kafes", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.voerbak': "mama kabı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.uitlaten': "(köpeği) gezdirmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.riem': "tasma kayışı", // nieuw, nalezen // nagelezen AI 15 dec
+    's.kennel.1': "Köpekleri saat sekizde gezdiriyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.kennel.2': "Kafesi her gün temizle.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.kennel.3': "Kafesin kapısını iyice kapat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.q': "Hangi köpeğin daha dışarı çıkması gerekiyor?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.a': "Max. Kısa bir tasma kayışı al, çok çekiyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel': "Her kapıyı kapat, iki kez kontrol et", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.b': "Kaçan bir hayvan kaybolabilir, yolda yaralanabilir ya da başka bir hayvanla kavga edebilir. Her kafesi, kulübeyi ve bahçe kapısını arkandan kapat, bir anlığına gitsen bile. İki kez kontrol et: mandal gerçekten kapalı mı? Bir hayvan kaçtı mı? Hemen bir iş arkadaşına söyle ve peşinden koşma: bu çoğu zaman onun daha da uzağa kaçmasına yol açar. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.kennel.p': "Bir köpek kaçtı!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.s': "Bir köpeği kulübesine geri götürüyorsun. Ofiste telefon çalıyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.o1': "Önce kulübeyi kapatır, sonra telefonu açarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.o2': "Telefonu açarsın, köpek bekler.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.o3': "Kapıyı açık bırakırsın, hemen dönersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.w': "Bir köpek saniyeler içinde kaybolabilir. Telefon bir an bekleyebilir; bir hayvanın kaybolması ya da yaralanması geri alınamaz.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'l.animalsafe': "Hayvanlarla güvenli çalışma", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bijten': "ısırmak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.krabben': "tırmalamak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.muilkorf': "ağızlık", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.grommen': "hırlamak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.aaien': "okşamak, sevmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.trappen': "tekme atmak", // nieuw, nalezen // nagelezen AI 15 dec
+    's.animalsafe.1': "Atın arkasında durma.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.animalsafe.2': "Bu köpek ısırır. Önce ağızlığı tak.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.animalsafe.3': "Isırıldım. Ne yapmalıyım?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.q': "Kediyi sevebilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.a': "Sevmesen daha iyi. Korkuyor ve hemen tırmalıyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe': "Isırık ya da tırmık: her zaman söyle", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.b': "Dost canlısı bir hayvan bile korktuğunda ya da bir yeri ağrıdığında ısırabilir, tırmalayabilir ya da tekme atabilir. Sakin hareket et, alçak sesle konuş ve yandan yaklaş, asla arkadan değil. Isırıldın ya da tırmalandın mı? Yarayı su ve sabunla yıka ve amirine söyle. Isırık deriyi deldi mi? Aynı gün doktoru ara. Bir tırmık: şişerse, acırsa ya da kızarırsa doktora git. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.p': "Isırıldım. Yarayı yıkadım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.s': "Bir kedi elini tırmalıyor. Biraz kanıyor. Çok işin var. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.o1': "İyice yıkar ve amirine söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.o2': "Boş verirsin, sadece bir tırmık.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.o3': "Yara bandı yapıştırır, bir şey söylemezsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.w': "Hayvan ısırıkları ve tırmıkları kolayca mikrop kapar. Yıkamak işe yarar ve amirin sonra ne yapılacağını bilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.sickanimal': "Hasta bir hayvan", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dierenarts': "veteriner", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.mank': "topal", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.eetlust': "iştah", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lusteloos': "halsiz, durgun", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.apartzetten': "ayırmak (diğerlerinden)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gedrag': "davranış", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sickanimal.1': "Bu köpek topallıyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sickanimal.2': "Kedi yemek yemiyor. Veteriner gelsin mi?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sickanimal.3': "Hasta hayvanı ayrı bir yere koy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.q': "Bello'ya ne oldu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.a': "Yemek yemiyor ve bütün gün kıpırdamadan yatıyor. Bunu not ettim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal': "Gördüğünü söyle", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.b': "Hayvanları her gün görüyorsun, bu yüzden bir şeylerin yolunda olmadığını çoğu zaman ilk sen fark edersin. Bir hayvan daha az mı yiyor, topallıyor mu, hareketsiz mi yatıyor ya da farklı mı davranıyor? Ne gördüğünü, hangi hayvan olduğunu ve ne zamandan beri olduğunu yaz. Amirine ya da veterinere söyle. Asla kendi başına ilaç verme, başka bir hayvana iyi gelen bir ilacı bile. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.p': "12 numara bu sabahtan beri yemiyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.s': "Bir tavşan dünden beri yemini yemedi. Rafta başka bir tavşana iyi gelen bir ilaç var. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.o1': "Gördüğünü amirine söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.o2': "O ilacı tavşana kendin verirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.o3': "Birkaç gün bekler, yiyecek mi diye bakarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.w': "İlaca sadece veteriner karar verir. Ne gördüğün ve ne zamandan beri olduğu, veterinere en çok yardım eder.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.petowner': "Hayvan sahibi ve evcil hayvan", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.eigenaar': "sahip (hayvan sahibi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.huisdier': "evcil hayvan", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vaccinatie': "aşı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.chip': "mikroçip", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.borstelen': "fırçalamak, taramak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vacht': "tüyler, post", // nieuw, nalezen // nagelezen AI 15 dec
+    's.petowner.1': "Bello'yu saat beşte alabilirsiniz.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.petowner.2': "Köpeğinizin bütün aşıları var mı?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.petowner.3': "Bugün onun tüylerini fırçaladım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.q': "Luna'yla nasıl geçti?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.a': "İyi geçti. İyi yemek yedi ve çok oynadı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner': "Sahibine nasıl geçtiğini anlat", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.b': "Birçok insan için evcil hayvan ailenin bir parçasıdır. Sahibi hayvanı getirdiğinde ya da almaya geldiğinde hem hayvanı hem de sahibini selamla. Sahibine “u” de. Nasıl geçtiğini kısaca anlat: yedi mi, oynadı mı, uyudu mu? Bir yara ya da iştahsızlık gibi bir şey fark ettin mi? Bunu sakince söyle ve kime sorabileceklerini de söyle.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.p': "İyi yemek yedi ve çok oynadı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.s': "Bir hayvan sahibi köpeğini almaya geliyor. Köpeğin kulağını çok kaşıdığını fark ettin. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.o1': "Gördüğünü ona sakince anlatırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.o2': "Bir şey demezsin, kendisi görür.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.o3': "Ona köpeğin hasta olduğunu söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.w': "Sahibi, hayvanının nasıl olduğunu bilmek ister. Gördüğün şey, veterinere gidip gitmemeye karar vermesine yardım eder.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'u.hotel': "Otelde çalışmak", // nieuw, nalezen
-    'l.buffet': "Kahvaltı büfesi", // nieuw, nalezen
-    'w.buffet': "açık büfe", // nieuw, nalezen
-    'w.roerei': "çırpılmış yumurta", // nieuw, nalezen
-    'w.servet': "peçete", // nieuw, nalezen
-    'w.dekken': "sofra kurmak", // nieuw, nalezen
-    'w.koffiekan': "kahve sürahisi", // nieuw, nalezen
-    'w.op': "bitti (hiç kalmadı)", // nieuw, nalezen
-    's.buffet.1': "Çırpılmış yumurta neredeyse bitti. Yenisini getiriyorum.", // nieuw, nalezen
-    's.buffet.2': "Kahvaltı için masaları kuruyorum.", // nieuw, nalezen
-    's.buffet.3': "Büfe on buçukta kapanıyor.", // nieuw, nalezen
-    'c.buffet.q': "Hiç kahve kaldı mı?", // nieuw, nalezen
-    'c.buffet.a': "Evet, hemen yeni bir kahve sürahisi getiriyorum.", // nieuw, nalezen
-    'c.buffet': "Önce misafirler, koridorda da", // nieuw, nalezen
-    'c.buffet.b': "Otelde misafirler önce gelir: koridorda, asansörde ve büfede. Dur, kenara çekil ve selam ver: “Goedemorgen”. Misafirlerin duyabileceği yerde iş arkadaşlarınla ya da telefonda yüksek sesle konuşma. Büfeyi dolu ve düzenli tut, boş tabakları hemen kaldır. Amirin izin vermedikçe büfeden kendin yeme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.buffet.p': "Günaydın. Buyurun, önce siz.", // nieuw, nalezen
-    'c.buffet.s': "Dar bir koridorda dolu bir tepsi taşıyorsun. Bir misafir sana doğru geliyor. Ne yaparsın?", // nieuw, nalezen
-    'c.buffet.o1': "Durur, kenara çekilir ve misafiri selamlarsın.", // nieuw, nalezen
-    'c.buffet.o2': "Hızlıca yürümeye devam edersin, tepsi ağır.", // nieuw, nalezen
-    'c.buffet.o3': "Misafirden senin için kenara çekilmesini istersin.", // nieuw, nalezen
-    'c.buffet.w': "Misafirler, çalışanların onlara nasıl davrandığını fark eder. Kısa bir duruş ve bir selam, iyi bir otelin beklediği şeydir.", // nieuw, nalezen
-    'l.linen': "Çarşaf ve havlu odası", // nieuw, nalezen
-    'w.wasgoed': "çamaşır (yıkanacak)", // nieuw, nalezen
-    'w.linnenkamer': "çarşaf ve havlu odası", // nieuw, nalezen
-    'w.vouwen': "katlamak", // nieuw, nalezen
-    'w.vlek': "leke", // nieuw, nalezen
-    'w.wasmachine': "çamaşır makinesi", // nieuw, nalezen
-    'w.droger': "kurutma makinesi", // nieuw, nalezen
-    's.linen.1': "Havluları böyle katla, kenarı öne gelecek şekilde.", // nieuw, nalezen
-    's.linen.2': "Bu çarşafta leke var. Onu ayırıyorum.", // nieuw, nalezen
-    's.linen.3': "Kurutma makinesi bitti. Çamaşırları çıkar.", // nieuw, nalezen
-    'c.linen.q': "O çarşafı neden ayırıyorsun?", // nieuw, nalezen
-    'c.linen.a': "Üzerinde leke var. Onu misafire vermeyiz.", // nieuw, nalezen
-    'c.linen': "Islak çamaşır ağırdır", // nieuw, nalezen
-    'c.linen.b': "Bir yük ıslak çarşaf ve havlu düşündüğünden daha ağır olabilir. Arabayı kullan ve çok yüksek doldurma: üstünden görebilmelisin. Makineden çamaşır çıkarırken dizlerini bük. Hâlâ dönen bir makineye asla elini sokma. Lekeli ya da delik bir çarşaf ayrı bir torbaya gider, bir odaya geri gitmez. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.linen.p': "Araba fazla dolu. İki kez gideceğim.", // nieuw, nalezen
-    'c.linen.s': "Çamaşır arabası çok dolu ve üstünden göremiyorsun. Asansör koridorun sonunda. Ne yaparsın?", // nieuw, nalezen
-    'c.linen.o1': "Bir kısmını indirir, iki kez gidersin.", // nieuw, nalezen
-    'c.linen.o2': "Yine de yavaşça ve dikkatlice itersin.", // nieuw, nalezen
-    'c.linen.o3': "Görebilmek için arkandan çekersin.", // nieuw, nalezen
-    'c.linen.w': "Üstünden göremediğin bir araba bir misafire ya da iş arkadaşına çarpabilir. Onu çekmek de daha iyi değil: sırtın için kötü ve arkanda ne olduğunu görmezsin. İki sefer birkaç dakika sürer; bir kaza çok daha uzun sürer.", // nieuw, nalezen
-    'l.knock': "Önce kapıyı çal", // nieuw, nalezen
-    'w.aankloppen': "kapıyı çalmak", // nieuw, nalezen
-    'w.nietstoren': "rahatsız etmeyin (kapı kartı)", // nieuw, nalezen
-    'w.schoonmaakkar': "temizlik arabası", // nieuw, nalezen
-    'w.minibar': "minibar (odadaki küçük buzdolabı)", // nieuw, nalezen
-    'w.sleutelkaart': "kart anahtar", // nieuw, nalezen
-    'w.later': "sonra", // nieuw, nalezen
-    's.knock.1': "İki kez kapıyı çal ve kim olduğunu söyle.", // nieuw, nalezen
-    's.knock.2': "Kapıda rahatsız etmeyin levhası mı asılı? O zaman içeri girme.", // nieuw, nalezen
-    's.knock.3': "Kart anahtarım bu kapıda çalışmıyor.", // nieuw, nalezen
-    'c.knock.q': "Odamı daha sonra yapabilir misiniz?", // nieuw, nalezen
-    'c.knock.a': "Tabii. Saat kaçta sizin için uygun?", // nieuw, nalezen
-    'c.knock': "Kapıyı çal, bekle, kim olduğunu söyle", // nieuw, nalezen
-    'c.knock.b': "Bir misafirin odasına girmeden önce: iki kez kapıyı çal, kim olduğunu söyle (“Schoonmaak” ya da “Housekeeping”) ve biraz bekle. Tekrar çal. Ancak ondan sonra kapıyı aç ve çalışırken kapıyı açık tut. Misafir hâlâ içeride mi? Ne zaman geri gelebileceğini sor. “Niet storen” kartı şu demektir: içeri girme. Kart bütün gün orada mı asılı? Amirine söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.knock.p': "Günaydın, kat hizmetleri. İçeri girebilir miyim?", // nieuw, nalezen
-    'c.knock.s': "Kapıyı çalıp kim olduğunu söylüyorsun. Kimse cevap vermiyor ama banyoda akan su sesi duyuyorsun. Ne yaparsın?", // nieuw, nalezen
-    'c.knock.o1': "Sonra gelir, önce başka bir oda yaparsın.", // nieuw, nalezen
-    'c.knock.o2': "Sessizce girer, yataktan başlarsın.", // nieuw, nalezen
-    'c.knock.o3': "Banyo kapısını çalıp sorarsın.", // nieuw, nalezen
-    'c.knock.w': "Misafir odada ve seni beklemiyor. Sonra gelmek misafirin mahremiyetini korur, seninkini de.", // nieuw, nalezen
-    'l.lostfound': "Bir şey mi buldun? Teslim et", // nieuw, nalezen
-    'w.gevonden': "kayıp eşya (bulunan şey)", // nieuw, nalezen
-    'w.portemonnee': "cüzdan", // nieuw, nalezen
-    'w.afgeven': "teslim etmek", // nieuw, nalezen
-    'w.oplader': "şarj aleti", // nieuw, nalezen
-    'w.sieraad': "takı, mücevher", // nieuw, nalezen
-    'w.zonnebril': "güneş gözlüğü", // nieuw, nalezen
-    's.lostfound.1': "108 numaralı odada bir cüzdan buldum.", // nieuw, nalezen
-    's.lostfound.2': "Onu resepsiyona teslim et.", // nieuw, nalezen
-    's.lostfound.3': "Onu nerede ve ne zaman bulduğunu yaz.", // nieuw, nalezen
-    'c.lostfound.q': "O şarj aletiyle ne yapıyorsun?", // nieuw, nalezen
-    'c.lostfound.a': "12 numaralı odadaydı. Resepsiyona teslim ediyorum.", // nieuw, nalezen
-    'c.lostfound': "Buldun mu? Her zaman teslim et", // nieuw, nalezen
-    'c.lostfound.b': "Misafirler bir şeyler unutur: şarj aleti, gözlük, yüzük, para. Ne bulursan bul, küçük ya da ucuz bir şey bile olsa, hemen resepsiyona ya da amirine teslim et. Hangi odada ve ne zaman bulduğunu söyle ya da yaz. Hiçbir şeyi kendine saklama ve onun kendisine ait olduğunu söyleyen birine asla verme: bunu resepsiyon kontrol eder. Bulunan bir şeyi saklamak işine mal olabilir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.lostfound.p': "Bunu 12 numaralı odada buldum.", // nieuw, nalezen
-    'c.lostfound.s': "Bir odada yatağın altında 20 euroluk bir banknot buluyorsun. Misafir çoktan gitti. Ne yaparsın?", // nieuw, nalezen
-    'c.lostfound.o1': "Teslim eder, hangi oda olduğunu söylersin.", // nieuw, nalezen
-    'c.lostfound.o2': "Saklarsın, misafir onu aramaz.", // nieuw, nalezen
-    'c.lostfound.o3': "Sonraki misafir için orada bırakırsın.", // nieuw, nalezen
-    'c.lostfound.w': "Para da kayıp eşyadır. Teslim etmek seni korur: kimse sonra senin aldığını söyleyemez.", // nieuw, nalezen
-    'u.recreation': "Kamp alanı, park ve etkinlikler", // nieuw, nalezen
-    'l.campsite': "Kamp alanında", // nieuw, nalezen
-    'w.camping': "kamp alanı", // nieuw, nalezen
-    'w.tent': "çadır", // nieuw, nalezen
-    'w.caravan': "karavan", // nieuw, nalezen
-    'w.sanitairgebouw': "tuvalet ve duş binası", // nieuw, nalezen
-    'w.standplaats': "kamp yeri (çadır, karavan)", // nieuw, nalezen
-    'w.bungalow': "tatil evi, bungalov", // nieuw, nalezen
-    's.campsite.1': "Tuvalet ve duş binasını günde üç kez temizliyorum.", // nieuw, nalezen
-    's.campsite.2': "Yeriniz 45 numara, çimenliğin yanında.", // nieuw, nalezen
-    's.campsite.3': "Bungalov saat onda boş olmalı.", // nieuw, nalezen
-    'c.campsite.q': "Çöpümü nereye atabilirim?", // nieuw, nalezen
-    'c.campsite.a': "Çöp konteynerleri girişte. Sizinle oraya kadar yürüyeyim.", // nieuw, nalezen
-    'c.campsite': "Onlar tatilde, sen işte", // nieuw, nalezen
-    'c.campsite.b': "Kamp alanında ya da tatil köyünde misafirler rahattır, bazen de gürültülü. Güler yüzlü ol, ama kurallar herkes için geçerli: gece sessizlik, çimenlerde araba yok, çöp konteynere. Tartışmaya girme. Kuralı sakince açıkla ve bir misafir dinlemezse bir iş arkadaşını ya da güvenliği çağır. Geceleri gürültülü bir gruba asla yalnız gitme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.campsite.p': "Müziği biraz kısar mısınız? Gece sessizliği saati.", // nieuw, nalezen
-    'c.campsite.s': "Gece on bir buçukta bir grup misafir yüksek sesle müzik çalıyor. Diğer misafirler sana şikâyet ediyor. Ne yaparsın?", // nieuw, nalezen
-    'c.campsite.o1': "Bir iş arkadaşınla gider, kibarca rica edersin.", // nieuw, nalezen
-    'c.campsite.o2': "Onların müziğini kendin kapatırsın.", // nieuw, nalezen
-    'c.campsite.o3': "Beklersin, nasılsa kendileri dururlar.", // nieuw, nalezen
-    'c.campsite.w': "Kibar bir rica çoğu zaman işe yarar ve bir iş arkadaşınla yalnız değilsin. Devam ederse güvenlik devralır: bu onların işi, senin kavgan değil.", // nieuw, nalezen
-    'l.themepark': "Eğlence aracının başında", // nieuw, nalezen
-    'w.attractie': "eğlence aracı (lunaparkta)", // nieuw, nalezen
-    'w.wachtrij': "sıra, kuyruk", // nieuw, nalezen
-    'w.beugel': "güvenlik barı", // nieuw, nalezen
-    'w.meetlat': "boy ölçme tahtası", // nieuw, nalezen
-    'w.draaimolen': "atlıkarınca", // nieuw, nalezen
-    'w.groot': "boyu yeterli", // nieuw, nalezen
-    's.themepark.1': "Klik sesi duyana kadar güvenlik barını aşağı çekin.", // nieuw, nalezen
-    's.themepark.2': "Bu eğlence aracı için daha çok küçüksün. Üzgünüm.", // nieuw, nalezen
-    's.themepark.3': "Araç tamamen durana kadar oturun.", // nieuw, nalezen
-    'c.themepark.q': "Oğlum yine de binebilir mi? Boyu neredeyse yetiyor.", // nieuw, nalezen
-    'c.themepark.a': "Hayır, üzgünüm. Bu onun güvenliği için.", // nieuw, nalezen
-    'c.themepark': "Güvenlik kuralı asla esnemez", // nieuw, nalezen
-    'c.themepark.b': "Bir eğlence aracında güvenlik, memnun bir misafirden önce gelir. Her güvenlik barını kendin kontrol et, misafir kapalı olduğunu söylese de. Boy ölçme tahtası kesin bir kuraldır: çizginin altı hayır demektir, bir anne ya da baba kızsa bile. Aracı ancak herkes oturduğunda ve alan boş olduğunda çalıştır. Araç çalışırken garip bir şey mi görüyorsun? Durdurma düğmesine bas ve amirini çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.themepark.p': "Üzgünüm, gerçekten olmaz. Bu onun güvenliği için.", // nieuw, nalezen
-    'c.themepark.s': "Bir çocuk boy ölçme tahtasındaki çizginin biraz altında. Babası diyor ki: “Hadi ama, sadece bir santim.” Ne yaparsın?", // nieuw, nalezen
-    'c.themepark.o1': "Kibarca hayır der, nedenini açıklarsın.", // nieuw, nalezen
-    'c.themepark.o2': "Binmesine izin verirsin, bir santim bir şey değil.", // nieuw, nalezen
-    'c.themepark.o3': "Babası yanına oturursa binmesine izin verirsin.", // nieuw, nalezen
-    'c.themepark.w': "Güvenlik barı belli bir boydaki bir vücut için yapılmıştır. Çizginin altındaki bir çocuk kayıp düşebilir.", // nieuw, nalezen
-    'l.festival': "Bir festivalde", // nieuw, nalezen
-    'w.festival': "festival", // nieuw, nalezen
-    'w.podium': "sahne", // nieuw, nalezen
-    'w.polsbandje': "bileklik (bilet)", // nieuw, nalezen
-    'w.afbouwen': "sökmek (sahne, çadır)", // nieuw, nalezen
-    'w.dranghek': "kalabalık bariyeri", // nieuw, nalezen
-    'w.menigte': "kalabalık", // nieuw, nalezen
-    's.festival.1': "Lütfen bilekliğinizi gösterin.", // nieuw, nalezen
-    's.festival.2': "Festivalden sonra sahneyi sökeriz.", // nieuw, nalezen
-    's.festival.3': "Acil çıkışı her zaman boş tut.", // nieuw, nalezen
-    'c.festival.q': "Bilekliğimi kaybettim. Yine de girebilir miyim?", // nieuw, nalezen
-    'c.festival.a': "Buna ben karar veremem. Lütfen girişteki gişeye gidin.", // nieuw, nalezen
-    'c.festival': "Su, kulak tıkacı ve kalabalığa bir göz", // nieuw, nalezen
-    'c.festival.b': "Festival günleri uzun, sıcak ve gürültülüdür. Sık sık su iç ve sana verilen kulak tıkaçlarını tak. Acil çıkışların ve ilk yardım noktasının nerede olduğunu bil. Çıkışları ve yolları boş tut. Kötü görünen birini ya da bariyerde bir sıkışma mı görüyorsun? Hemen telsizle bildir ve yardım gelene kadar o kişinin yanında kal. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.festival.p': "Sahnenin yanında biri iyi değil. İlk yardım gönderin.", // nieuw, nalezen
-    'c.festival.s': "Sahnenin önünde bir kız çok solgun görünüyor. Yere oturuyor. Ne yaparsın?", // nieuw, nalezen
-    'c.festival.o1': "Yanında kalır, telsizle ilk yardım çağırırsın.", // nieuw, nalezen
-    'c.festival.o2': "Ona biraz suyundan verir, yürümeye devam edersin.", // nieuw, nalezen
-    'c.festival.o3': "Arkadaşlarına onu dışarı çıkarmalarını söylersin.", // nieuw, nalezen
-    'c.festival.w': "Kalabalıkta yardımın gelmesi uzun sürebilir. Telsizle haber vermen ve yanında olman fark yaratır.", // nieuw, nalezen
-    'l.lostchild': "Bir çocuk kayboldu", // nieuw, nalezen
-    'w.verdwaald': "kaybolmuş (yolu bilmiyor)", // nieuw, nalezen
-    'w.ontmoetingspunt': "buluşma noktası", // nieuw, nalezen
-    'w.omroepen': "anons etmek", // nieuw, nalezen
-    'w.jas': "mont, ceket", // nieuw, nalezen
-    'w.pet': "kasket, şapka", // nieuw, nalezen
-    'w.beschrijving': "tarif (nasıl göründüğü)", // nieuw, nalezen
-    's.lostchild.1': "Adın ne? Annenle baban nerede?", // nieuw, nalezen
-    's.lostchild.2': "Üzerinde ne var? Kırmızı bir mont ve mavi bir şapka.", // nieuw, nalezen
-    's.lostchild.3': "Hadi, benimle buluşma noktasına gel.", // nieuw, nalezen
-    'c.lostchild.q': "Oğlumu artık göremiyorum!", // nieuw, nalezen
-    'c.lostchild.a': "Sakin olun. Üzerinde ne var? Hemen bildiriyorum.", // nieuw, nalezen
-    'c.lostchild': "Kayıp çocuk: kal, tarif et, haber ver", // nieuw, nalezen
-    'c.lostchild.b': "Kaybolan bir çocuk korkar. Çocuğun yanında kal, onun boyuna eğil ve sakince konuş. Önce haber ver: telsizle buluşma noktasını ya da amirini ara. Sonra onların dediğini yap: çoğu zaman çocuğu kalabalık yollardan buluşma noktasına götürürsün. Bir çocukla parktan ya da alandan asla çıkma. Çocuğun nasıl göründüğünü söyle: yaşı, kıyafetleri, saç rengi. Çocuğunu arayan bir anne ya da babaya da aynı şeyleri sor ve hemen bildir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.lostchild.p': "Bir çocuk buldum, yaklaşık beş yaşında bir oğlan, kırmızı montlu.", // nieuw, nalezen
-    'c.lostchild.s': "Atlıkarıncanın yanında küçük bir kız ağlıyor. Annesini bulamıyor. Ne yaparsın?", // nieuw, nalezen
-    'c.lostchild.o1': "Yanında kalır, buluşma noktasını ararsın.", // nieuw, nalezen
-    'c.lostchild.o2': "Elinden tutar, parkta etrafa bakarsın.", // nieuw, nalezen
-    'c.lostchild.o3': "Burada beklemesini söyler, gidip ararsın.", // nieuw, nalezen
-    'c.lostchild.w': "Anne ve baba da arıyor. Önce haber ver: o zaman park bilir ve anne babayı aynı yere gönderir.", // nieuw, nalezen
+    'u.hotel': "Otelde çalışmak", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.buffet': "Kahvaltı büfesi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.buffet': "açık büfe", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.roerei': "çırpılmış yumurta", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.servet': "peçete", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dekken': "sofra kurmak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.koffiekan': "kahve sürahisi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.op': "bitti (hiç kalmadı)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.buffet.1': "Çırpılmış yumurta neredeyse bitti. Yenisini getiriyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.buffet.2': "Kahvaltı için masaları kuruyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.buffet.3': "Büfe on buçukta kapanıyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.q': "Hiç kahve kaldı mı?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.a': "Evet, hemen yeni bir kahve sürahisi getiriyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet': "Önce misafirler, koridorda da", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.b': "Otelde misafirler önce gelir: koridorda, asansörde ve büfede. Dur, kenara çekil ve selam ver: “Goedemorgen”. Misafirlerin duyabileceği yerde iş arkadaşlarınla ya da telefonda yüksek sesle konuşma. Büfeyi dolu ve düzenli tut, boş tabakları hemen kaldır. Amirin izin vermedikçe büfeden kendin yeme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.p': "Günaydın. Buyurun, önce siz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.s': "Dar bir koridorda dolu bir tepsi taşıyorsun. Bir misafir sana doğru geliyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.o1': "Durur, kenara çekilir ve misafiri selamlarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.o2': "Hızlıca yürümeye devam edersin, tepsi ağır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.o3': "Misafirden senin için kenara çekilmesini istersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.buffet.w': "Misafirler, çalışanların onlara nasıl davrandığını fark eder. Kısa bir duruş ve bir selam, iyi bir otelin beklediği şeydir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.linen': "Çarşaf ve havlu odası", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wasgoed': "çamaşır (yıkanacak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.linnenkamer': "çarşaf ve havlu odası", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vouwen': "katlamak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vlek': "leke", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wasmachine': "çamaşır makinesi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.droger': "kurutma makinesi", // nieuw, nalezen // nagelezen AI 15 dec
+    's.linen.1': "Havluları böyle katla, kenarı öne gelecek şekilde.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.linen.2': "Bu çarşafta leke var. Onu ayırıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.linen.3': "Kurutma makinesi bitti. Çamaşırları çıkar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.q': "O çarşafı neden ayırıyorsun?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.a': "Üzerinde leke var. Onu misafire vermeyiz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen': "Islak çamaşır ağırdır", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.b': "Bir yük ıslak çarşaf ve havlu düşündüğünden daha ağır olabilir. Arabayı kullan ve çok yüksek doldurma: üstünden görebilmelisin. Makineden çamaşır çıkarırken dizlerini bük. Hâlâ dönen bir makineye asla elini sokma. Lekeli ya da delik bir çarşaf ayrı bir torbaya gider, bir odaya geri gitmez. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.p': "Araba fazla dolu. İki kez gideceğim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.s': "Çamaşır arabası çok dolu ve üstünden göremiyorsun. Asansör koridorun sonunda. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.o1': "Bir kısmını indirir, iki kez gidersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.o2': "Yine de yavaşça ve dikkatlice itersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.o3': "Görebilmek için arkandan çekersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.w': "Üstünden göremediğin bir araba bir misafire ya da iş arkadaşına çarpabilir. Onu çekmek de daha iyi değil: sırtın için kötü ve arkanda ne olduğunu görmezsin. İki sefer birkaç dakika sürer; bir kaza çok daha uzun sürer.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.knock': "Önce kapıyı çal", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.aankloppen': "kapıyı çalmak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.nietstoren': "rahatsız etmeyin (kapı kartı)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.schoonmaakkar': "temizlik arabası", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.minibar': "minibar (odadaki küçük buzdolabı)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.sleutelkaart': "kart anahtar", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.later': "sonra", // nieuw, nalezen // nagelezen AI 15 dec
+    's.knock.1': "İki kez kapıyı çal ve kim olduğunu söyle.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.knock.2': "Kapıda rahatsız etmeyin levhası mı asılı? O zaman içeri girme.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.knock.3': "Kart anahtarım bu kapıda çalışmıyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.q': "Odamı daha sonra yapabilir misiniz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.a': "Tabii. Saat kaçta sizin için uygun?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock': "Kapıyı çal, bekle, kim olduğunu söyle", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.b': "Bir misafirin odasına girmeden önce: iki kez kapıyı çal, kim olduğunu söyle (“Schoonmaak” ya da “Housekeeping”) ve biraz bekle. Tekrar çal. Ancak ondan sonra kapıyı aç ve çalışırken kapıyı açık tut. Misafir hâlâ içeride mi? Ne zaman geri gelebileceğini sor. “Niet storen” kartı şu demektir: içeri girme. Kart bütün gün orada mı asılı? Amirine söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.p': "Günaydın, kat hizmetleri. İçeri girebilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.s': "Kapıyı çalıp kim olduğunu söylüyorsun. Kimse cevap vermiyor ama banyoda akan su sesi duyuyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.o1': "Sonra gelir, önce başka bir oda yaparsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.o2': "Sessizce girer, yataktan başlarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.o3': "Banyo kapısını çalıp sorarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.w': "Misafir odada ve seni beklemiyor. Sonra gelmek misafirin mahremiyetini korur, seninkini de.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.lostfound': "Bir şey mi buldun? Teslim et", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gevonden': "kayıp eşya (bulunan şey)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.portemonnee': "cüzdan", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afgeven': "teslim etmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.oplader': "şarj aleti", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.sieraad': "takı, mücevher", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zonnebril': "güneş gözlüğü", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostfound.1': "108 numaralı odada bir cüzdan buldum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostfound.2': "Onu resepsiyona teslim et.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostfound.3': "Onu nerede ve ne zaman bulduğunu yaz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.q': "O şarj aletiyle ne yapıyorsun?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.a': "12 numaralı odadaydı. Resepsiyona teslim ediyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound': "Buldun mu? Her zaman teslim et", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.b': "Misafirler bir şeyler unutur: şarj aleti, gözlük, yüzük, para. Ne bulursan bul, küçük ya da ucuz bir şey bile olsa, hemen resepsiyona ya da amirine teslim et. Hangi odada ve ne zaman bulduğunu söyle ya da yaz. Hiçbir şeyi kendine saklama ve onun kendisine ait olduğunu söyleyen birine asla verme: bunu resepsiyon kontrol eder. Bulunan bir şeyi saklamak işine mal olabilir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.p': "Bunu 12 numaralı odada buldum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.s': "Bir odada yatağın altında 20 euroluk bir banknot buluyorsun. Misafir çoktan gitti. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.o1': "Teslim eder, hangi oda olduğunu söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.o2': "Saklarsın, misafir onu aramaz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.o3': "Sonraki misafir için orada bırakırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.w': "Para da kayıp eşyadır. Teslim etmek seni korur: kimse sonra senin aldığını söyleyemez.", // nieuw, nalezen // nagelezen AI 15 dec
+    'u.recreation': "Kamp alanı, park ve etkinlikler", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.campsite': "Kamp alanında", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.camping': "kamp alanı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tent': "çadır", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.caravan': "karavan", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.sanitairgebouw': "tuvalet ve duş binası", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.standplaats': "kamp yeri (çadır, karavan)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bungalow': "tatil evi, bungalov", // nieuw, nalezen // nagelezen AI 15 dec
+    's.campsite.1': "Tuvalet ve duş binasını günde üç kez temizliyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.campsite.2': "Yeriniz 45 numara, çimenliğin yanında.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.campsite.3': "Bungalov saat onda boş olmalı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.q': "Çöpümü nereye atabilirim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.a': "Çöp konteynerleri girişte. Sizinle oraya kadar yürüyeyim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite': "Onlar tatilde, sen işte", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.b': "Kamp alanında ya da tatil köyünde misafirler rahattır, bazen de gürültülü. Güler yüzlü ol, ama kurallar herkes için geçerli: gece sessizlik, çimenlerde araba yok, çöp konteynere. Tartışmaya girme. Kuralı sakince açıkla ve bir misafir dinlemezse bir iş arkadaşını ya da güvenliği çağır. Geceleri gürültülü bir gruba asla yalnız gitme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.p': "Müziği biraz kısar mısınız? Gece sessizliği saati.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.s': "Gece on bir buçukta bir grup misafir yüksek sesle müzik çalıyor. Diğer misafirler sana şikâyet ediyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.o1': "Bir iş arkadaşınla gider, kibarca rica edersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.o2': "Onların müziğini kendin kapatırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.o3': "Beklersin, nasılsa kendileri dururlar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.w': "Kibar bir rica çoğu zaman işe yarar ve bir iş arkadaşınla yalnız değilsin. Devam ederse güvenlik devralır: bu onların işi, senin kavgan değil.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.themepark': "Eğlence aracının başında", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.attractie': "eğlence aracı (lunaparkta)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wachtrij': "sıra, kuyruk", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beugel': "güvenlik barı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meetlat': "boy ölçme tahtası", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.draaimolen': "atlıkarınca", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.groot': "boyu yeterli", // nieuw, nalezen // nagelezen AI 15 dec
+    's.themepark.1': "Klik sesi duyana kadar güvenlik barını aşağı çekin.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.themepark.2': "Bu eğlence aracı için daha çok küçüksün. Üzgünüm.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.themepark.3': "Araç tamamen durana kadar oturun.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.q': "Oğlum yine de binebilir mi? Boyu neredeyse yetiyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.a': "Hayır, üzgünüm. Bu onun güvenliği için.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark': "Güvenlik kuralı asla esnemez", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.b': "Bir eğlence aracında güvenlik, memnun bir misafirden önce gelir. Her güvenlik barını kendin kontrol et, misafir kapalı olduğunu söylese de. Boy ölçme tahtası kesin bir kuraldır: çizginin altı hayır demektir, bir anne ya da baba kızsa bile. Aracı ancak herkes oturduğunda ve alan boş olduğunda çalıştır. Araç çalışırken garip bir şey mi görüyorsun? Durdurma düğmesine bas ve amirini çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.p': "Üzgünüm, gerçekten olmaz. Bu onun güvenliği için.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.s': "Bir çocuk boy ölçme tahtasındaki çizginin biraz altında. Babası diyor ki: “Hadi ama, sadece bir santim.” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.o1': "Kibarca hayır der, nedenini açıklarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.o2': "Binmesine izin verirsin, bir santim bir şey değil.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.o3': "Babası yanına oturursa binmesine izin verirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.w': "Güvenlik barı belli bir boydaki bir vücut için yapılmıştır. Çizginin altındaki bir çocuk kayıp düşebilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.festival': "Bir festivalde", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.festival': "festival", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.podium': "sahne", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.polsbandje': "bileklik (bilet)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afbouwen': "sökmek (sahne, çadır)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dranghek': "kalabalık bariyeri", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.menigte': "kalabalık", // nieuw, nalezen // nagelezen AI 15 dec
+    's.festival.1': "Lütfen bilekliğinizi gösterin.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.festival.2': "Festivalden sonra sahneyi sökeriz.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.festival.3': "Acil çıkışı her zaman boş tut.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.q': "Bilekliğimi kaybettim. Yine de girebilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.a': "Buna ben karar veremem. Lütfen girişteki gişeye gidin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival': "Su, kulak tıkacı ve kalabalığa bir göz", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.b': "Festival günleri uzun, sıcak ve gürültülüdür. Sık sık su iç ve sana verilen kulak tıkaçlarını tak. Acil çıkışların ve ilk yardım noktasının nerede olduğunu bil. Çıkışları ve yolları boş tut. Kötü görünen birini ya da bariyerde bir sıkışma mı görüyorsun? Hemen telsizle bildir ve yardım gelene kadar o kişinin yanında kal. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.p': "Sahnenin yanında biri iyi değil. İlk yardım gönderin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.s': "Sahnenin önünde bir kız çok solgun görünüyor. Yere oturuyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.o1': "Yanında kalır, telsizle ilk yardım çağırırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.o2': "Ona biraz suyundan verir, yürümeye devam edersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.o3': "Arkadaşlarına onu dışarı çıkarmalarını söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.w': "Kalabalıkta yardımın gelmesi uzun sürebilir. Telsizle haber vermen ve yanında olman fark yaratır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.lostchild': "Bir çocuk kayboldu", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verdwaald': "kaybolmuş (yolu bilmiyor)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontmoetingspunt': "buluşma noktası", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omroepen': "anons etmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.jas': "mont, ceket", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.pet': "kasket, şapka", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beschrijving': "tarif (nasıl göründüğü)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostchild.1': "Adın ne? Annenle baban nerede?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostchild.2': "Üzerinde ne var? Kırmızı bir mont ve mavi bir şapka.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lostchild.3': "Hadi, benimle buluşma noktasına gel.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.q': "Oğlumu artık göremiyorum!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.a': "Sakin olun. Üzerinde ne var? Hemen bildiriyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild': "Kayıp çocuk: kal, tarif et, haber ver", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.b': "Kaybolan bir çocuk korkar. Çocuğun yanında kal, onun boyuna eğil ve sakince konuş. Önce haber ver: telsizle buluşma noktasını ya da amirini ara. Sonra onların dediğini yap: çoğu zaman çocuğu kalabalık yollardan buluşma noktasına götürürsün. Bir çocukla parktan ya da alandan asla çıkma. Çocuğun nasıl göründüğünü söyle: yaşı, kıyafetleri, saç rengi. Çocuğunu arayan bir anne ya da babaya da aynı şeyleri sor ve hemen bildir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.p': "Bir çocuk buldum, yaklaşık beş yaşında bir oğlan, kırmızı montlu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.s': "Atlıkarıncanın yanında küçük bir kız ağlıyor. Annesini bulamıyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.o1': "Yanında kalır, buluşma noktasını ararsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.o2': "Elinden tutar, parkta etrafa bakarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.o3': "Burada beklemesini söyler, gidip ararsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.w': "Anne ve baba da arıyor. Önce haber ver: o zaman park bilir ve anne babayı aynı yere gönderir.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'u.homeinstall': "Müşterinin evinde: kalorifer ve güneş panelleri", // nieuw, nalezen
-    'l.housecall': "Müşterinin evinde", // nieuw, nalezen
-    'w.deurbel': "kapı zili", // nieuw, nalezen
-    'w.bedrijfspas': "şirket kartı (adın ve fotoğrafın olan kart)", // nieuw, nalezen
-    'w.afdekfolie': "koruyucu örtü (zemini ya da mobilyaları örtmek için naylon)", // nieuw, nalezen
-    'w.tapijt': "halı", // nieuw, nalezen
-    'w.meubels': "mobilyalar", // nieuw, nalezen
-    'w.kruipruimte': "döşeme altı boşluğu (bir evin zemininin altındaki alçak boşluk)", // nieuw, nalezen
-    's.housecall.1': "Zili çalıyorum ve şirket kartımı gösteriyorum.", // nieuw, nalezen
-    's.housecall.2': "Halının üstüne koruyucu örtü seriyorum.", // nieuw, nalezen
-    's.housecall.3': "Mobilyaları biraz kenara çekebilir miyim?", // nieuw, nalezen
-    'c.housecall.q': "Ne yapacaksınız?", // nieuw, nalezen
-    'c.housecall.a': "Önce döşeme altına bakacağım. Sonra size anlatacağım.", // nieuw, nalezen
-    'c.housecall': "Zemini ört, temiz bırak", // nieuw, nalezen
-    'c.housecall.b': "Müşterinin evinde, onun evinde çalışırsın. Zili çal, kim olduğunu söyle ve şirket kartını göster. Ayakkabılarına galoş giy ya da ayakkabılarını çıkarman gerekip gerekmediğini sor. Başlamadan önce, çalışacağın yerin yakınındaki zemini ve mobilyaları koruyucu örtüyle ört. Müşteriye ne yapacağını ve ne kadar süreceğini söyle. İşin bitince temizle, çöplerini ve eski parçaları yanında götür ve ne yaptığını göster. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.housecall.p': "Önce zemine bir örtü seriyorum.", // nieuw, nalezen
-    'c.housecall.s': "İşin bitti. Yerde toz ve eski bir boru parçası var. Ne yaparsın?", // nieuw, nalezen
-    'c.housecall.o1': "Temizler, eski boruyu da yanında götürürsün.", // nieuw, nalezen
-    'c.housecall.o2': "Öyle bırakırsın: müşteri temizleyebilir.", // nieuw, nalezen
-    'c.housecall.o3': "Müşterinin çöp kutusuna atarsın.", // nieuw, nalezen
-    'c.housecall.w': "Müşteri evini nasıl bıraktığını görür. Temiz bir ev, iyi işin bir parçasıdır.", // nieuw, nalezen
-    'l.boiler': "Kombi", // nieuw, nalezen
-    'w.cvketel': "kombi (kalorifer kazanı)", // nieuw, nalezen
-    'w.radiator': "radyatör, petek", // nieuw, nalezen
-    'w.waterdruk': "su basıncı (kaloriferin)", // nieuw, nalezen
-    'w.ontluchten': "havasını almak (bir radyatörden havayı çıkarmak)", // nieuw, nalezen
-    'w.thermostaat': "termostat (evin ne kadar sıcak olacağını ayarlar)", // nieuw, nalezen
-    'w.gasleiding': "gaz borusu", // nieuw, nalezen
-    's.boiler.1': "Su basıncı çok düşük. Kombiye su basıyorum.", // nieuw, nalezen
-    's.boiler.2': "Önce peteklerin havasını alıyorum.", // nieuw, nalezen
-    's.boiler.3': "Gaz borusunda çalışmıyorum.", // nieuw, nalezen
-    'c.boiler.q': "Kombim arıza gösteriyor. Açabilir misiniz?", // nieuw, nalezen
-    'c.boiler.a': "Hayır, onu servis teknisyeni yapar. Şimdi onu arıyorum.", // nieuw, nalezen
-    'c.boiler': "Gaz tarafı servis teknisyeninin işi", // nieuw, nalezen
-    'c.boiler.b': "Su basıncını tamamlamak ya da bir radyatörün havasını almak normal iştir. Kombiyi açmak ya da gaz borusunda çalışmak değildir: bunu sadece eğitimli ve yetkili bir teknisyen yapabilir. Kombi arıza mı gösteriyor? Kodu not et ve amirine söyle. Gaz kokusu mu alıyorsun? Kıvılcım çıkarma: ışık düğmesine, kapı ziline ya da çakmağa dokunma. Pencereleri ve kapıları aç, herkesi dışarı çıkar ve dışarıdan ara. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.boiler.p': "Gaz kokuyor. Herkes dışarı!", // nieuw, nalezen
-    'c.boiler.s': "Bir kombi arıza gösteriyor. Müşteri soruyor: “Şöyle bir açıp bakamaz mısınız?” Ne yaparsın?", // nieuw, nalezen
-    'c.boiler.o1': "Hayır der, servis teknisyenini ararsın.", // nieuw, nalezen
-    'c.boiler.o2': "Açarsın: sadece bakmak istiyorsun.", // nieuw, nalezen
-    'c.boiler.o3': "Kapağı çıkarırsın ama hiçbir şeye dokunmazsın.", // nieuw, nalezen
-    'c.boiler.w': "Kapağın arkasında gaz ve ateş var. Güvenli kalsın diye onu sadece eğitimli bir teknisyen açabilir.", // nieuw, nalezen
-    'l.solar': "Güneş panelleri ve havalandırma", // nieuw, nalezen
-    'w.zonnepaneel': "güneş paneli", // nieuw, nalezen
-    'w.omvormer': "invertör (güneş panellerinin elektriğini evin kullanacağı elektriğe çevirir)", // nieuw, nalezen
-    'w.zolder': "çatı katı (çatının altındaki oda)", // nieuw, nalezen
-    'w.ventilatiebox': "havalandırma ünitesi (evin içinde temiz hava dolaştıran kutu)", // nieuw, nalezen
-    'w.filter': "filtre (havadaki tozu tutar)", // nieuw, nalezen
-    'w.schaduw': "gölge", // nieuw, nalezen
-    's.solar.1': "İnvertör çatı katında asılı.", // nieuw, nalezen
-    's.solar.2': "Filtre kirli. Yenisini takıyorum.", // nieuw, nalezen
-    's.solar.3': "Bu güneş paneli gölgede.", // nieuw, nalezen
-    'c.solar.q': "İnvertörde neden kırmızı ışık yanıyor?", // nieuw, nalezen
-    'c.solar.a': "Bir arıza var. Patronumu arıyorum.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.solar': "Güneş panelleri hep elektrik üretir", // nieuw, nalezen
-    'c.solar.b': "Bir güneş paneli ışık olur olmaz elektrik üretir, kapalı bir günde de, invertör kapalıyken de. Yani paneller ile invertör arasındaki kablolarda elektrik olabilir. İnvertörü açma ve kablolarını çekme: bu, eğitimli bir tesisatçının işidir. Bir havalandırma ünitesinin filtresini temizlemek ya da değiştirmek daha basittir: önce üniteyi kapat ve çok toz varsa toz maskesi tak. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.solar.p': "Önce havalandırma ünitesini kapatıyorum.", // nieuw, nalezen
-    'c.solar.s': "Güneş panellerinin bir kablosu invertörün yanında gevşek sallanıyor. Hava kapalı. Ne yaparsın?", // nieuw, nalezen
-    'c.solar.o1': "Hiçbir şeye dokunmaz, eğitimli bir tesisatçı çağırırsın.", // nieuw, nalezen
-    'c.solar.o2': "Geri takarsın: güneş yok.", // nieuw, nalezen
-    'c.solar.o3': "İnvertörü kapatır, sonra geri takarsın.", // nieuw, nalezen
-    'c.solar.w': "Paneller en az ışıkta bile elektrik üretir. İnvertörü kapatmak o kabloları güvenli yapmaz.", // nieuw, nalezen
-    'l.roof': "Çatıda çalışmak", // nieuw, nalezen
-    'w.dak': "çatı", // nieuw, nalezen
-    'w.dakpan': "kiremit", // nieuw, nalezen
-    'w.dakgoot': "yağmur oluğu (çatının kenarında yağmuru toplar)", // nieuw, nalezen
-    'w.ankerpunt': "ankraj noktası (güvenlik halatını oraya takarsın)", // nieuw, nalezen
-    'w.harnas': "emniyet kemeri (paraşüt tipi)", // nieuw, nalezen
-    'w.wind': "rüzgâr", // nieuw, nalezen
-    's.roof.1': "Emniyet kemerini ankraj noktasına tak.", // nieuw, nalezen
-    's.roof.2': "Rüzgâr çok sert. Bugün çatıya çıkmıyoruz.", // nieuw, nalezen
-    's.roof.3': "Kiremitlerin üstünde yürüme. Kırılabilirler.", // nieuw, nalezen
-    'c.roof.q': "Çatıya tek başıma çıkabilir miyim? Sadece beş dakika sürer.", // nieuw, nalezen
-    'c.roof.a': "Hayır, çatıya asla tek başına çıkmazsın. Önce de emniyet kemerini tak.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.roof': "Çatıda: kemer takılı, asla tek başına", // nieuw, nalezen
-    'c.roof.b': "Çatıdan düşmek seni öldürebilir. Çıkmadan önce emniyet kemerini kontrol et ve onu bütün zaman boyunca bir ankraj noktasına ya da güvenlik halatına takılı tut. Merdiveni sağlam zemine koy, üstten bağla ve çatının kenarından yukarı taşmasını sağla. Çatıda asla tek başına çalışma. Rüzgâr, yağmur ve don çatıyı tehlikeli yapar: sert rüzgârda ya da kaygan bir çatıda aşağıda kalırsın. Ne zaman güvenli olduğuna amirin karar verir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.roof.p': "Rüzgâr çok sert. Yukarı çıkmıyorum.", // nieuw, nalezen
-    'c.roof.s': "Çatı ıslak ve rüzgâr var. Bir iş arkadaşın diyor ki: “Hadi, hızlıca çıkalım.” Ne yaparsın?", // nieuw, nalezen
-    'c.roof.o1': "Aşağıda kalır, amirine sorarsın.", // nieuw, nalezen
-    'c.roof.o2': "Çıkarsın ama çok dikkatli yürürsün.", // nieuw, nalezen
-    'c.roof.o3': "Tek başına çıkarsın, çabuk biter.", // nieuw, nalezen
-    'c.roof.w': "Islak ve rüzgârlı bir çatıda kayabilirsin ya da rüzgâr seni kenardan itebilir. Ne zaman yeniden güvenli olduğuna amirin karar verir.", // nieuw, nalezen
-    'u.evbike': "Elektrikli araçlar, araç muayenesi ve bisikletler", // nieuw, nalezen
-    'l.evcar': "Elektrikli araba", // nieuw, nalezen
-    'w.laadpaal': "şarj istasyonu (elektrikli araba için)", // nieuw, nalezen
-    'w.laadkabel': "şarj kablosu", // nieuw, nalezen
-    'w.hybride': "hibrit araba (motoru ve büyük bir aküsü var)", // nieuw, nalezen
-    'w.bevoegd': "yetkili (eğitimin var ve bunu yapmana izin var)", // nieuw, nalezen
-    'w.isolatiehandschoen': "yalıtkan eldivenler (elektrik çarpmasına karşı korur)", // nieuw, nalezen
-    'w.waarschuwingsbord': "uyarı levhası", // nieuw, nalezen
-    's.evcar.1': "Önce şarj kablosunu arabadan çıkar.", // nieuw, nalezen
-    's.evcar.2': "Yüksek gerilimde sadece yetkili bir tamirci çalışır.", // nieuw, nalezen
-    's.evcar.3': "Arabanın üstünde uyarı levhası var. Dokunma!", // nieuw, nalezen
-    'c.evcar.q': "Şu turuncu kabloyu sökebilir misin?", // nieuw, nalezen
-    'c.evcar.a': "Hayır, yetkili değilim. Bunu sadece Mark yapabilir.", // nieuw, nalezen
-    'c.evcar': "Yüksek gerilim: sadece doğru eğitimle", // nieuw, nalezen
-    'c.evcar.b': "Elektrikli ya da hibrit bir arabanın çok yüksek gerilimli bir aküsü vardır. Arabayı güvenli hâle getirmeyi ya da turuncu parçalarda çalışmayı sadece özel eğitimi olan ve şirketin yetki verdiği bir tamirci yapabilir. Eğitimin yok mu? O zaman turuncu kablolara dokunmazsın, eldivenle bile. Arabanın üstünde uyarı levhası mı var? O zaman hiçbir şeye dokunma. Aküsü hasarlı bir araba çok ısınabilir ya da yanmaya başlayabilir, günler sonra bile: uzak dur ve amirine söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.evcar.p': "Yetkili değilim. Bunu kim yapabilir?", // nieuw, nalezen
-    'c.evcar.s': "Bir iş arkadaşın turuncu bir kabloyu sökmek için yardım istiyor. Yüksek gerilim eğitimin yok. Ne yaparsın?", // nieuw, nalezen
-    'c.evcar.o1': "Hayır der, yetkili bir tamirci getirirsin.", // nieuw, nalezen
-    'c.evcar.o2': "Yardım edersin: arkadaşın nasıl yapılacağını biliyor.", // nieuw, nalezen
-    'c.evcar.o3': "Yardım edersin ama kalın eldiven takarsın.", // nieuw, nalezen
-    'c.evcar.w': "Yüksek gerilim öldürebilir, araba kapalıyken de. Bunu sadece eğitimi ve doğru ekipmanı olan biri yapabilir.", // nieuw, nalezen
-    'l.apk': "Araç muayenesi", // nieuw, nalezen
-    'w.apk': "araç muayenesi (bir arabanın yolda güvenli olduğunu gösteren resmî kontrol)", // nieuw, nalezen
-    'w.keurmeester': "muayene uzmanı (araç muayenesini yapar)", // nieuw, nalezen
-    'w.goedgekeurd': "geçti (araba sağlam)", // nieuw, nalezen
-    'w.afgekeurd': "kaldı (araba sağlam değil)", // nieuw, nalezen
-    'w.profielmeter': "diş derinliği ölçer (lastikteki oyukları ölçer)", // nieuw, nalezen
-    'w.knipperlicht': "sinyal lambası (dönerken yanıp sönen ışık)", // nieuw, nalezen
-    's.apk.1': "Bu araba yarın muayeneye girecek.", // nieuw, nalezen
-    's.apk.2': "Sağ sinyal lambası çalışmıyor.", // nieuw, nalezen
-    's.apk.3': "Lastik dişini diş derinliği ölçerle ölç.", // nieuw, nalezen
-    'c.apk.q': "Araba muayeneden geçti mi?", // nieuw, nalezen
-    'c.apk.a': "Hayır, kaldı. Lastiklerin dişi çok az.", // nieuw, nalezen
-    'c.apk': "Karar muayene uzmanının, müşterinin değil", // nieuw, nalezen
-    'c.apk.b': "Araç muayenesinden önce arabayı kontrol edersin: bütün ışıkları, lastikleri, frenleri, silecekleri ve kornayı. Neyin bozuk olduğunu not et ve sadece müşteri kabul ederse onar. Muayenede arabanın geçip geçmediğine muayene uzmanı karar verir. Bir arızayı asla saklama ve sadece muayene için işe yarayan bir tamir asla yapma: muayene, yoldaki arabalar güvenli olsun diye vardır. Araba kaldı mı? Raporda neyin onarılması gerektiği yazar. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.apk.p': "Raporda ne yazıyor?", // nieuw, nalezen
-    'c.apk.s': "Muayeneden önce bir müşteri diyor ki: “Siz geçmesini sağlayın yeter. Kimse görmez.” Ne yaparsın?", // nieuw, nalezen
-    'c.apk.o1': "Hayır der, amirine söylersin.", // nieuw, nalezen
-    'c.apk.o2': "Arızayı saklarsın, sadece muayene için.", // nieuw, nalezen
-    'c.apk.o3': "Yaparsın: parayı müşteri ödüyor.", // nieuw, nalezen
-    'c.apk.w': "Araç muayenesi bir arabanın güvenli olup olmadığını kontrol eder. Saklanan bir arıza sürücüyü ve başka insanları tehlikeye atar.", // nieuw, nalezen
-    'l.carready': "Bir arabayı hazırlamak", // nieuw, nalezen
-    'w.wasstraat': "oto yıkama", // nieuw, nalezen
-    'w.vloermat': "paspas (arabada)", // nieuw, nalezen
-    'w.beschermhoes': "koruyucu kılıf (koltuk ya da direksiyon için)", // nieuw, nalezen
-    'w.ruit': "cam (arabanın camı)", // nieuw, nalezen
-    'w.sleutelkast': "anahtar dolabı", // nieuw, nalezen
-    'w.kilometerstand': "kilometre (arabanın kaç kilometre yaptığı)", // nieuw, nalezen
-    's.carready.1': "Paspasları çıkar ve arabayı süpür.", // nieuw, nalezen
-    's.carready.2': "Camları içeriden temizle.", // nieuw, nalezen
-    's.carready.3': "Kilometreyi iş emrine yaz.", // nieuw, nalezen
-    'c.carready.q': "Araba hazır mı? Müşteri saat dörtte geliyor.", // nieuw, nalezen
-    'c.carready.a': "Neredeyse. Koruyucu kılıfları çıkarıyorum hâlâ.", // nieuw, nalezen
-    'c.carready': "Müşteri önce arabayı görür", // nieuw, nalezen
-    'c.carready.b': "Müşteriler arabalarını almaya gelince önce ne kadar temiz olduğunu görürler. Koltuk kılıflarını ve koruyucu kılıfları çıkar, paspasları geri koy. Koltuklarda, direksiyonda ve kapılarda kirli parmak izi ya da yağ var mı diye bak. Araba geldiğinde ve gittiğinde kilometreyi not et. Müşterinin eşyalarını oldukları yerde bırak. Anahtarı etiketiyle birlikte anahtar dolabına geri koy. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.carready.p': "Araba hazır. Buyurun anahtar.", // nieuw, nalezen
-    'c.carready.s': "Bir arabayı süpürüyorsun. Koltukların arasında bir yüzük ve biraz para buluyorsun. Ne yaparsın?", // nieuw, nalezen
-    'c.carready.o1': "Amirine verirsin.", // nieuw, nalezen
-    'c.carready.o2': "Torpido gözüne koyarsın.", // nieuw, nalezen
-    'c.carready.o3': "Parayı alırsın: bahşiş sayılır.", // nieuw, nalezen
-    'c.carready.w': "Müşteri onları arayabilir. Amirin müşteriye haber verir ve kimse senin aldığını söyleyemez.", // nieuw, nalezen
-    'l.ebike': "Bisikletler ve elektrikli bisikletler", // nieuw, nalezen
-    'w.ebike': "elektrikli bisiklet (motoru ve bataryası olan bisiklet)", // nieuw, nalezen
-    'w.ketting': "zincir (bisikletin)", // nieuw, nalezen
-    'w.binnenband': "iç lastik (dış lastiğin içindeki havalı lastik halka)", // nieuw, nalezen
-    'w.plakken': "yamamak (lastikteki deliği kapatmak)", // nieuw, nalezen
-    'w.fietspomp': "bisiklet pompası", // nieuw, nalezen
-    'w.bandenlichter': "lastik sökme levyesi (lastiği janttan çıkarmak için)", // nieuw, nalezen
-    's.ebike.1': "Elektrikli bisiklette çalışmadan önce bataryayı çıkar.", // nieuw, nalezen
-    's.ebike.2': "İç lastikte bir delik var. Onu yamayacağım.", // nieuw, nalezen
-    's.ebike.3': "Zincir kuru. Biraz yağ sür.", // nieuw, nalezen
-    'c.ebike.q': "Bu lastiği yamayabilir misiniz?", // nieuw, nalezen
-    'c.ebike.a': "Evet. Önce şişiriyorum, sonra deliği arıyorum.", // nieuw, nalezen
-    'c.ebike': "Hasarlı batarya: ayrı koy", // nieuw, nalezen
-    'c.ebike.b': "Elektrikli bir bisiklette çalışmadan önce onu kapat ve bataryayı çıkar. Düşmüş, ıslanmış ya da çatlamış bir batarya ısınabilir ve yanmaya başlayabilir, saatler sonra bile. Onu şarj etme. Atölyenin bunun için ayırdığı güvenli yere koy ve amirine söyle. Bir bataryayı sadece o bisikletin şarj aletiyle şarj et. Ve biri pedalları çevirirken parmaklarını zincirden uzak tut. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.ebike.p': "Bu batarya düştü. Nereye koymam gerekiyor?", // nieuw, nalezen
-    'c.ebike.s': "Bir müşteri elektrikli bisiklet getiriyor. Batarya düşmüş ve çatlamış. Ne yaparsın?", // nieuw, nalezen
-    'c.ebike.o1': "Şarj etmez, amirine söylersin.", // nieuw, nalezen
-    'c.ebike.o2': "Hâlâ çalışıyor mu diye şarj edersin.", // nieuw, nalezen
-    'c.ebike.o3': "Diğerleriyle birlikte rafa koyarsın.", // nieuw, nalezen
-    'c.ebike.w': "Hasarlı bir batarya saatler sonra bile yanmaya başlayabilir. Amirin onun güvenle nerede durabileceğini bilir.", // nieuw, nalezen
+    'u.homeinstall': "Müşterinin evinde: kalorifer ve güneş panelleri", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.housecall': "Müşterinin evinde", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.deurbel': "kapı zili", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bedrijfspas': "şirket kartı (adın ve fotoğrafın olan kart)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afdekfolie': "koruyucu örtü (zemini ya da mobilyaları örtmek için naylon)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tapijt': "halı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meubels': "mobilyalar", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kruipruimte': "döşeme altı boşluğu (bir evin zemininin altındaki alçak boşluk)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.housecall.1': "Zili çalıyorum ve şirket kartımı gösteriyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.housecall.2': "Halının üstüne koruyucu örtü seriyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.housecall.3': "Mobilyaları biraz kenara çekebilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.q': "Ne yapacaksınız?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.a': "Önce döşeme altına bakacağım. Sonra size anlatacağım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall': "Zemini ört, temiz bırak", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.b': "Müşterinin evinde, onun evinde çalışırsın. Zili çal, kim olduğunu söyle ve şirket kartını göster. Ayakkabılarına galoş giy ya da ayakkabılarını çıkarman gerekip gerekmediğini sor. Başlamadan önce, çalışacağın yerin yakınındaki zemini ve mobilyaları koruyucu örtüyle ört. Müşteriye ne yapacağını ve ne kadar süreceğini söyle. İşin bitince temizle, çöplerini ve eski parçaları yanında götür ve ne yaptığını göster. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.p': "Önce zemine bir örtü seriyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.s': "İşin bitti. Yerde toz ve eski bir boru parçası var. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.o1': "Temizler, eski boruyu da yanında götürürsün.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.o2': "Öyle bırakırsın: müşteri temizleyebilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.o3': "Müşterinin çöp kutusuna atarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.housecall.w': "Müşteri evini nasıl bıraktığını görür. Temiz bir ev, iyi işin bir parçasıdır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.boiler': "Kombi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.cvketel': "kombi (kalorifer kazanı)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.radiator': "radyatör, petek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waterdruk': "su basıncı (kaloriferin)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontluchten': "havasını almak (bir radyatörden havayı çıkarmak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.thermostaat': "termostat (evin ne kadar sıcak olacağını ayarlar)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gasleiding': "gaz borusu", // nieuw, nalezen // nagelezen AI 15 dec
+    's.boiler.1': "Su basıncı çok düşük. Kombiye su basıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.boiler.2': "Önce peteklerin havasını alıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.boiler.3': "Gaz borusunda çalışmıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.q': "Kombim arıza gösteriyor. Açabilir misiniz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.a': "Hayır, onu servis teknisyeni yapar. Şimdi onu arıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler': "Gaz tarafı servis teknisyeninin işi", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.b': "Su basıncını tamamlamak ya da bir radyatörün havasını almak normal iştir. Kombiyi açmak ya da gaz borusunda çalışmak değildir: bunu sadece eğitimli ve yetkili bir teknisyen yapabilir. Kombi arıza mı gösteriyor? Kodu not et ve amirine söyle. Gaz kokusu mu alıyorsun? Kıvılcım çıkarma: ışık düğmesine, kapı ziline ya da çakmağa dokunma. Pencereleri ve kapıları aç, herkesi dışarı çıkar ve dışarıdan ara. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.p': "Gaz kokuyor. Herkes dışarı!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.s': "Bir kombi arıza gösteriyor. Müşteri soruyor: “Şöyle bir açıp bakamaz mısınız?” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.o1': "Hayır der, servis teknisyenini ararsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.o2': "Açarsın: sadece bakmak istiyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.o3': "Kapağı çıkarırsın ama hiçbir şeye dokunmazsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.w': "Kapağın arkasında gaz ve ateş var. Güvenli kalsın diye onu sadece eğitimli bir teknisyen açabilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.solar': "Güneş panelleri ve havalandırma", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zonnepaneel': "güneş paneli", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omvormer': "invertör (güneş panellerinin elektriğini evin kullanacağı elektriğe çevirir)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zolder': "çatı katı (çatının altındaki oda)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ventilatiebox': "havalandırma ünitesi (evin içinde temiz hava dolaştıran kutu)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.filter': "filtre (havadaki tozu tutar)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.schaduw': "gölge", // nieuw, nalezen // nagelezen AI 15 dec
+    's.solar.1': "İnvertör çatı katında asılı.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.solar.2': "Filtre kirli. Yenisini takıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.solar.3': "Bu güneş paneli gölgede.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.q': "İnvertörde neden kırmızı ışık yanıyor?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.a': "Bir arıza var. Patronumu arıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar': "Güneş panelleri hep elektrik üretir", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.b': "Bir güneş paneli ışık olur olmaz elektrik üretir, kapalı bir günde de, invertör kapalıyken de. Yani paneller ile invertör arasındaki kablolarda elektrik olabilir. İnvertörü açma ve kablolarını çekme: bu, eğitimli bir tesisatçının işidir. Bir havalandırma ünitesinin filtresini temizlemek ya da değiştirmek daha basittir: önce üniteyi kapat ve çok toz varsa toz maskesi tak. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.p': "Önce havalandırma ünitesini kapatıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.s': "Güneş panellerinin bir kablosu invertörün yanında gevşek sallanıyor. Hava kapalı. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.o1': "Hiçbir şeye dokunmaz, eğitimli bir tesisatçı çağırırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.o2': "Geri takarsın: güneş yok.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.o3': "İnvertörü kapatır, sonra geri takarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.w': "Paneller en az ışıkta bile elektrik üretir. İnvertörü kapatmak o kabloları güvenli yapmaz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.roof': "Çatıda çalışmak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dak': "çatı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dakpan': "kiremit", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dakgoot': "yağmur oluğu (çatının kenarında yağmuru toplar)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ankerpunt': "ankraj noktası (güvenlik halatını oraya takarsın)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.harnas': "emniyet kemeri (paraşüt tipi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wind': "rüzgâr", // nieuw, nalezen // nagelezen AI 15 dec
+    's.roof.1': "Emniyet kemerini ankraj noktasına tak.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.roof.2': "Rüzgâr çok sert. Bugün çatıya çıkmıyoruz.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.roof.3': "Kiremitlerin üstünde yürüme. Kırılabilirler.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.q': "Çatıya tek başıma çıkabilir miyim? Sadece beş dakika sürer.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.a': "Hayır, çatıya asla tek başına çıkmazsın. Önce de emniyet kemerini tak.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof': "Çatıda: kemer takılı, asla tek başına", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.b': "Çatıdan düşmek seni öldürebilir. Çıkmadan önce emniyet kemerini kontrol et ve onu sürekli bir ankraj noktasına ya da güvenlik halatına takılı tut. Merdiveni sağlam zemine koy, üstten bağla ve çatının kenarından yukarı taşmasını sağla. Çatıda asla tek başına çalışma. Rüzgâr, yağmur ve don çatıyı tehlikeli yapar: sert rüzgârda ya da kaygan bir çatıda aşağıda kalırsın. Ne zaman güvenli olduğuna amirin karar verir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.roof.p': "Rüzgâr çok sert. Yukarı çıkmıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.s': "Çatı ıslak ve rüzgâr var. Bir iş arkadaşın diyor ki: “Hadi, hızlıca çıkalım.” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.o1': "Aşağıda kalır, amirine sorarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.o2': "Çıkarsın ama çok dikkatli yürürsün.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.o3': "Tek başına çıkarsın, çabuk biter.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.w': "Islak ve rüzgârlı bir çatıda kayabilirsin ya da rüzgâr seni kenardan itebilir. Ne zaman yeniden güvenli olduğuna amirin karar verir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'u.evbike': "Elektrikli araçlar, araç muayenesi ve bisikletler", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.evcar': "Elektrikli araba", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.laadpaal': "şarj istasyonu (elektrikli araba için)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.laadkabel': "şarj kablosu", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hybride': "hibrit araba (motoru ve büyük bir aküsü var)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bevoegd': "yetkili (eğitimin var ve bunu yapmana izin var)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.isolatiehandschoen': "yalıtkan eldivenler (elektrik çarpmasına karşı korur)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarschuwingsbord': "uyarı levhası", // nieuw, nalezen // nagelezen AI 15 dec
+    's.evcar.1': "Önce şarj kablosunu arabadan çıkar.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.evcar.2': "Yüksek gerilimde sadece yetkili bir tamirci çalışır.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.evcar.3': "Arabanın üstünde uyarı levhası var. Dokunma!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.q': "Şu turuncu kabloyu sökebilir misin?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.a': "Hayır, yetkili değilim. Bunu sadece Mark yapabilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar': "Yüksek gerilim: sadece doğru eğitimle", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.b': "Elektrikli ya da hibrit bir arabanın çok yüksek gerilimli bir aküsü vardır. Arabayı güvenli hâle getirmeyi ya da turuncu parçalarda çalışmayı sadece özel eğitimi olan ve şirketin yetki verdiği bir tamirci yapabilir. Eğitimin yok mu? O zaman turuncu kablolara dokunmazsın, eldivenle bile. Arabanın üstünde uyarı levhası mı var? O zaman hiçbir şeye dokunma. Aküsü hasarlı bir araba çok ısınabilir ya da yanmaya başlayabilir, günler sonra bile: uzak dur ve amirine söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.p': "Yetkili değilim. Bunu kim yapabilir?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.s': "Bir iş arkadaşın turuncu bir kabloyu sökmek için yardım istiyor. Yüksek gerilim eğitimin yok. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.o1': "Hayır der, yetkili bir tamirci getirirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.o2': "Yardım edersin: arkadaşın nasıl yapılacağını biliyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.o3': "Yardım edersin ama kalın eldiven takarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.w': "Yüksek gerilim öldürebilir, araba kapalıyken de. Bunu sadece eğitimi ve doğru ekipmanı olan biri yapabilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.apk': "Araç muayenesi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.apk': "araç muayenesi (bir arabanın yolda güvenli olduğunu gösteren resmî kontrol)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.keurmeester': "muayene uzmanı (araç muayenesini yapar)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.goedgekeurd': "geçti (araba sağlam)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.afgekeurd': "kaldı (araba sağlam değil)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.profielmeter': "diş derinliği ölçer (lastikteki oyukları ölçer)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knipperlicht': "sinyal lambası (dönerken yanıp sönen ışık)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.apk.1': "Bu araba yarın muayeneye girecek.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.apk.2': "Sağ sinyal lambası çalışmıyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.apk.3': "Lastik dişini diş derinliği ölçerle ölç.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.q': "Araba muayeneden geçti mi?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.a': "Hayır, kaldı. Lastiklerin dişi çok az.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk': "Karar muayene uzmanının, müşterinin değil", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.b': "Araç muayenesinden önce arabayı kontrol edersin: bütün ışıkları, lastikleri, frenleri, silecekleri ve kornayı. Neyin bozuk olduğunu not et ve sadece müşteri kabul ederse onar. Muayenede arabanın geçip geçmediğine muayene uzmanı karar verir. Bir arızayı asla saklama ve sadece muayene için işe yarayan bir tamir asla yapma: muayene, yoldaki arabalar güvenli olsun diye vardır. Araba kaldı mı? Raporda neyin onarılması gerektiği yazar. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.p': "Raporda ne yazıyor?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.s': "Muayeneden önce bir müşteri diyor ki: “Siz geçmesini sağlayın yeter. Kimse görmez.” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.o1': "Hayır der, amirine söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.o2': "Arızayı saklarsın, sadece muayene için.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.o3': "Yaparsın: parayı müşteri ödüyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.w': "Araç muayenesi bir arabanın güvenli olup olmadığını kontrol eder. Saklanan bir arıza sürücüyü ve başka insanları tehlikeye atar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.carready': "Bir arabayı hazırlamak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wasstraat': "oto yıkama", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vloermat': "paspas (arabada)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.beschermhoes': "koruyucu kılıf (koltuk ya da direksiyon için)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ruit': "cam (arabanın camı)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.sleutelkast': "anahtar dolabı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kilometerstand': "kilometre (arabanın kaç kilometre yaptığı)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carready.1': "Paspasları çıkar ve arabayı süpür.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carready.2': "Camları içeriden temizle.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carready.3': "Kilometreyi iş emrine yaz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.q': "Araba hazır mı? Müşteri saat dörtte geliyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.a': "Neredeyse. Koruyucu kılıfları çıkarıyorum hâlâ.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready': "Müşteri önce arabayı görür", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.b': "Müşteriler arabalarını almaya gelince önce ne kadar temiz olduğunu görürler. Koltuk kılıflarını ve koruyucu kılıfları çıkar, paspasları geri koy. Koltuklarda, direksiyonda ve kapılarda kirli parmak izi ya da yağ var mı diye bak. Araba geldiğinde ve gittiğinde kilometreyi not et. Müşterinin eşyalarını oldukları yerde bırak. Anahtarı etiketiyle birlikte anahtar dolabına geri koy. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.p': "Araba hazır. Buyurun anahtar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.s': "Bir arabayı süpürüyorsun. Koltukların arasında bir yüzük ve biraz para buluyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.o1': "Amirine verirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.o2': "Torpido gözüne koyarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.o3': "Parayı alırsın: bahşiş sayılır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.w': "Müşteri onları arayabilir. Amirin müşteriye haber verir ve kimse senin aldığını söyleyemez.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.ebike': "Bisikletler ve elektrikli bisikletler", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ebike': "elektrikli bisiklet (motoru ve bataryası olan bisiklet)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ketting': "zincir (bisikletin)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.binnenband': "iç lastik (dış lastiğin içindeki havalı lastik halka)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.plakken': "yamamak (lastikteki deliği kapatmak)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.fietspomp': "bisiklet pompası", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bandenlichter': "lastik sökme levyesi (lastiği janttan çıkarmak için)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ebike.1': "Elektrikli bisiklette çalışmadan önce bataryayı çıkar.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ebike.2': "İç lastikte bir delik var. Onu yamayacağım.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ebike.3': "Zincir kuru. Biraz yağ sür.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.q': "Bu lastiği yamayabilir misin?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.ebike.a': "Evet. Önce şişiriyorum, sonra deliği arıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike': "Hasarlı batarya: ayrı koy", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.b': "Elektrikli bir bisiklette çalışmadan önce onu kapat ve bataryayı çıkar. Düşmüş, ıslanmış ya da çatlamış bir batarya ısınabilir ve yanmaya başlayabilir, saatler sonra bile. Onu şarj etme. Atölyenin bunun için ayırdığı güvenli yere koy ve amirine söyle. Bir bataryayı sadece o bisikletin şarj aletiyle şarj et. Ve biri pedalları çevirirken parmaklarını zincirden uzak tut. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.p': "Bu batarya düştü. Nereye koymam gerekiyor?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.s': "Bir müşteri elektrikli bisiklet getiriyor. Batarya düşmüş ve çatlamış. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.o1': "Şarj etmez, amirine söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.o2': "Hâlâ çalışıyor mu diye şarj edersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.o3': "Diğerleriyle birlikte rafa koyarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.w': "Hasarlı bir batarya saatler sonra bile yanmaya başlayabilir. Amirin onun güvenle nerede durabileceğini bilir.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'u.foodintake': "Mal kabul, fırın ve et", // nieuw, nalezen
-    'l.goodsin': "Mal kabul etmek", // nieuw, nalezen
-    'w.ontvangst': "mal kabul (teslimatların geldiği ve kontrol edildiği yer)", // nieuw, nalezen
-    'w.leverancier': "tedarikçi (malı gönderen firma)", // nieuw, nalezen
-    'w.levering': "teslimat (gelen mal)", // nieuw, nalezen
-    'w.pakbon': "irsaliye (teslimatta ne olduğunu yazan kâğıt)", // nieuw, nalezen
-    'w.koelwagen': "frigorifik kamyon (yiyeceği soğuk tutan kamyon)", // nieuw, nalezen
-    'w.terugsturen': "geri göndermek", // nieuw, nalezen
-    's.goodsin.1': "Tedarikçinin frigorifik kamyonu mal kabulde.", // nieuw, nalezen
-    's.goodsin.2': "Teslimatın sıcaklığını ölçüyorum.", // nieuw, nalezen
-    's.goodsin.3': "Teslimat irsaliyeye uyuyor mu?", // nieuw, nalezen
-    'c.goodsin.q': "Teslimat fazla sıcak. Kabul ediyor muyuz?", // nieuw, nalezen
-    'c.goodsin.a': "Hayır, geri gönderiyoruz.", // nieuw, nalezen
-    'c.goodsin': "Önce kontrol et, sonra imzala", // nieuw, nalezen
-    'c.goodsin.b': "Mal kabulde yiyeceğin ilk kontrolü sensin. Şoför gitmeden önce teslimatı kontrol et: yeterince soğuk mu, ambalaj sağlam ve temiz mi, tarih iyi mi ve irsaliyeye uyuyor mu? Sıcaklığı şirketin nasıl yapıyorsa öyle ölç ve yaz. Bir şey yanlış mı? Kabul etme: vardiya şefine söyle ve irsaliyeye yaz. Ancak her şey doğruysa imzala. Soğuk ve donmuş yiyecek hemen soğuk odaya gider: kapıda beklemez. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.goodsin.p': "Ancak her şey doğruysa imzalarım.", // nieuw, nalezen
-    'c.goodsin.s': "Bir et teslimatı geliyor. Şoför acele ediyor: “İmzala gitsin, sorun yok.” Ne yaparsın?", // nieuw, nalezen
-    'c.goodsin.o1': "Önce kontrol eder, sonra imzalarsın.", // nieuw, nalezen
-    'c.goodsin.o2': "İmzalarsın: şoför biliyordur.", // nieuw, nalezen
-    'c.goodsin.o3': "Şimdi imzalar, sonra kontrol edersin.", // nieuw, nalezen
-    'c.goodsin.w': "İmzaladıktan sonra geri göndermek zordur. Sıcak ya da hasarlı bir teslimat şoförle geri gider.", // nieuw, nalezen
-    'l.dough': "Hamur ve fırın", // nieuw, nalezen
-    'w.deeg': "hamur", // nieuw, nalezen
-    'w.kneedmachine': "hamur yoğurma makinesi (hamuru yoğuran makine)", // nieuw, nalezen
-    'w.rijzen': "mayalanmak (hamur büyür)", // nieuw, nalezen
-    'w.oven': "fırın", // nieuw, nalezen
-    'w.bakplaat': "fırın tepsisi", // nieuw, nalezen
-    'w.ovenwanten': "fırın eldivenleri", // nieuw, nalezen
-    's.dough.1': "Hamurun bir saat mayalanması gerekiyor.", // nieuw, nalezen
-    's.dough.2': "Hamuru almadan önce yoğurma makinesini kapat.", // nieuw, nalezen
-    's.dough.3': "Fırın tepsisini fırın eldivenleriyle al.", // nieuw, nalezen
-    'c.dough.q': "Bu tepsiyi alabilir miyim?", // nieuw, nalezen
-    'c.dough.a': "Hayır, fırından yeni çıktı. Sıcak.", // nieuw, nalezen
-    'c.dough': "Sıcak tepsiler, eller makineden uzak", // nieuw, nalezen
-    'c.dough.b': "Bir fırında büyük tehlikeler fırın ve yoğurma makinesidir. Sıcak tepsileri sadece kuru fırın eldivenleriyle al: ıslak bir eldivenden sıcaklık geçer. Sıcak bir tepsiyi fırınının yaptığı gibi işaretle ve yere koyarken “Heet!” de. Fırın kapağını aç ve bir an geri çekil: sıcak buhar çıkar. Çalışan bir yoğurma makinesine asla elini sokma: kapat ve tamamen durana kadar bekle. Un tozu ciğerlerine zararlıdır: üfleme ve çuvalları sert silkeleme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.dough.p': "Dikkat, sıcak!", // nieuw, nalezen
-    'c.dough.s': "Yoğurma makinesi çalışıyor. Biraz hamur kazanın kenarına yapışmış. Ne yaparsın?", // nieuw, nalezen
-    'c.dough.o1': "Kapatır, bekler, sonra kazırsın.", // nieuw, nalezen
-    'c.dough.o2': "Dönerken hızlıca kazırsın.", // nieuw, nalezen
-    'c.dough.o3': "Bir kaşıkla aşağı itersin.", // nieuw, nalezen
-    'c.dough.w': "Yoğurma makinesi güçlüdür. Elini ya da kolunu bir saniyede içine çekebilir.", // nieuw, nalezen
-    'l.meat': "Et: çelik eldiven ve kıyma makinesi", // nieuw, nalezen
-    'w.malienhandschoen': "çelik örgü eldiven (elini bıçaktan koruyan, çelik halkalardan bir eldiven)", // nieuw, nalezen
-    'w.aanzetstaal': "masat (bıçağı keskin tutan çelik çubuk)", // nieuw, nalezen
-    'w.messenhouder': "bıçaklık (bıçakların sabit yeri)", // nieuw, nalezen
-    'w.vleeshaak': "et kancası", // nieuw, nalezen
-    'w.gehaktmolen': "kıyma makinesi (eti çeken makine)", // nieuw, nalezen
-    'w.vleeszaag': "et testeresi (eti ve kemiği kesen bıçaklı makine)", // nieuw, nalezen
-    's.meat.1': "Çelik eldiveni öbür eline tak.", // nieuw, nalezen
-    's.meat.2': "Bıçağı bıçaklığa geri as.", // nieuw, nalezen
-    's.meat.3': "Ellerini et testeresinden uzak tut.", // nieuw, nalezen
-    'c.meat.q': "Et kıyma makinesinde sıkıştı.", // nieuw, nalezen
-    'c.meat.a': "Önce kapat. Asla elini sokma!", // nieuw, nalezen
-    'c.meat': "Et makineleri: asla elle", // nieuw, nalezen
-    'c.meat.b': "Kıyma makinesi ve et testeresi eti ve kemiği bir saniyede keser, bir eli de. Onlarla ancak sana nasıl yapıldığı gösterildikten sonra çalış. Eti kıyma makinesine itici ile it, asla parmaklarınla değil. Testerede ellerini bıçaktan uzak tut ve korumayı kullan. Bir şey mi sıkıştı, ya da makineyi mi temizlemek istiyorsun? Kapat, kimsenin açamayacağından emin ol ve tamamen durana kadar bekle. Elle keserken çelik eldiveni tak ve her bıçağı bıçaklığa geri koy. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.meat.p': "Bekle, makine hâlâ çalışıyor!", // nieuw, nalezen
-    'c.meat.s': "Et testeresini temizlemek istiyorsun. Kapalı, ama bıçak hâlâ yavaşça dönüyor. Ne yaparsın?", // nieuw, nalezen
-    'c.meat.o1': "Bıçak tamamen durana kadar beklersin.", // nieuw, nalezen
-    'c.meat.o2': "Bıçağı bir bezle durdurursun.", // nieuw, nalezen
-    'c.meat.o3': "Bıçağın etrafını dikkatlice temizlersin.", // nieuw, nalezen
-    'c.meat.w': "Yavaş dönen bir bıçak da derin keser. Tamamen durana kadar bekle.", // nieuw, nalezen
-    'l.fifo': "İlk giren ilk çıkar", // nieuw, nalezen
-    'w.fifo': "FIFO: ilk giren ilk çıkar (önce gelen önce çıkar)", // nieuw, nalezen
-    'w.vooraan': "önde", // nieuw, nalezen
-    'w.opslag': "depo (stoğun durduğu yer)", // nieuw, nalezen
-    'w.geopend': "açılmış", // nieuw, nalezen
-    'w.tgt': "son tüketim tarihi (bu tarihten sonra artık kullanma)", // nieuw, nalezen
-    'w.tht': "tavsiye edilen tüketim tarihi (bu tarihe kadar kalite iyidir)", // nieuw, nalezen
-    's.fifo.1': "Yeni kolileri arkaya, eskileri öne koy.", // nieuw, nalezen
-    's.fifo.2': "Bu poşet açılmış. Üstüne tarihi yaz.", // nieuw, nalezen
-    's.fifo.3': "Depoda FIFO ile çalışıyoruz.", // nieuw, nalezen
-    'c.fifo.q': "Önce hangi koliyi alayım?", // nieuw, nalezen
-    'c.fifo.a': "En eskisini. Önde duruyor.", // nieuw, nalezen
-    'c.fifo': "İki tarih ve önce en eskisi", // nieuw, nalezen
-    'c.fifo.b': "FIFO şu demek: önce gelen önce çıkar. Yeni stoğu eskinin arkasına koy ve önce en eskisini kullan. Her kolinin, poşetin ya da kabın üstündeki tarihe bak. “Te gebruiken tot” (son tüketim tarihi) güvenlikle ilgilidir: bu tarihten sonra yiyecek artık güvenli değildir. “Ten minste houdbaar tot” (tavsiye edilen tüketim tarihi) kaliteyle ilgilidir. Bir şeyin tarihi geçmiş mi? Kullanma: ayrı koy ve vardiya şefine söyle. Bir poşeti ya da kabı açtığında üstüne tarihi yaz. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.fifo.p': "Bunun tarihi geçmiş. Kenara koyuyorum.", // nieuw, nalezen
-    'c.fifo.s': "Yeni peynir kolileri getiriyorsun. Rafta hâlâ aynı peynirin eski kolileri var. Ne yaparsın?", // nieuw, nalezen
-    'c.fifo.o1': "Yeni kolileri eskilerin arkasına koyarsın.", // nieuw, nalezen
-    'c.fifo.o2': "Yeni kolileri eskilerin önüne koyarsın.", // nieuw, nalezen
-    'c.fifo.o3': "Yer olan bir yere koyarsın.", // nieuw, nalezen
-    'c.fifo.w': "Böylece eski peynir, tarihi geçmeden önce kullanılır.", // nieuw, nalezen
-    'u.stock': "Stok, iadeler ve soğuk oda", // nieuw, nalezen
-    'l.restock': "İadeler", // nieuw, nalezen
-    'w.retourbon': "iade formu (geri gönderilen bir koliden çıkan, sebebi yazan kâğıt)", // nieuw, nalezen
-    'w.ongeopend': "açılmamış (hâlâ kapalı, yeni gibi)", // nieuw, nalezen
-    'w.gebruikt': "kullanılmış (biri kullanmış)", // nieuw, nalezen
-    'w.defect': "arızalı (çalışmıyor)", // nieuw, nalezen
-    'w.handleiding': "kullanım kılavuzu (nasıl çalıştığını anlatan kitapçık)", // nieuw, nalezen
-    'w.verzegeling': "mühür (kutunun hiç açılmadığını gösteren etiket ya da bant)", // nieuw, nalezen
-    's.restock.1': "Önce iade formunu oku. Sebep ne?", // nieuw, nalezen
-    's.restock.2': "Bu kutu açılmamış. Stoğa geri dönebilir.", // nieuw, nalezen
-    's.restock.3': "Kullanım kılavuzu eksik.", // nieuw, nalezen
-    'c.restock.q': "Bu ayakkabılar giyilmiş. Bunları ne yapayım?", // nieuw, nalezen
-    'c.restock.a': "Stoğa geri değil. Ekip liderine soracağım.", // nieuw, nalezen
-    'c.restock': "İade: geri gitmeden önce kontrol et", // nieuw, nalezen
-    'c.restock.b': "İade, bir müşterinin geri gönderdiği üründür. Stoğa geri gitmeden önce kontrol et: eksiksiz, kullanılmamış ve temiz mi, ambalajı sağlam mı? İade formundaki sebebi oku. Sadece yeni gibi olan bir ürün yerine geri gider. Kullanılmış, arızalı ya da eksik mi? İadeler için olan yere koy ve şirketinin onunla yaptığı şeyi uygula. Kolide garip bir şey mi var, mesela sızdıran bir şişe ya da sıcak veya şişmiş bir pil? Daha fazla açma ve ekip liderini çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.restock.p': "Bu kullanılmış. Geri gidemez.", // nieuw, nalezen
-    'c.restock.s': "Geri gelen bir telefon kutusu açık. Telefon yeni görünüyor ama şarj aleti eksik. Ne yaparsın?", // nieuw, nalezen
-    'c.restock.o1': "Ayrı koyar, neyin eksik olduğunu bildirirsin.", // nieuw, nalezen
-    'c.restock.o2': "Geri koyarsın: telefon yeni.", // nieuw, nalezen
-    'c.restock.o3': "Başka bir telefon kutusundan şarj aleti alırsın.", // nieuw, nalezen
-    'c.restock.w': "Sonraki müşteri eksiksiz bir ürün almalı. Bununla ne olacağına şirketin karar verir.", // nieuw, nalezen
-    'l.stockcount': "Stok saymak", // nieuw, nalezen
-    'w.inventarisatie': "envanter sayımı (herkes bütün stoğu sayar)", // nieuw, nalezen
-    'w.hertellen': "yeniden saymak", // nieuw, nalezen
-    'w.verschil': "fark", // nieuw, nalezen
-    'w.stuk': "adet (tek bir ürün: “twaalf stuks” on iki adet demek)", // nieuw, nalezen
-    'w.laag': "kat (palette: bir sıra koli)", // nieuw, nalezen
-    'w.stapel': "yığın (üst üste duran şeyler)", // nieuw, nalezen
-    's.stockcount.1': "Palette onar koliden beş kat var.", // nieuw, nalezen
-    's.stockcount.2': "Her kolide on iki adet var.", // nieuw, nalezen
-    's.stockcount.3': "Bir fark var. Yeniden sayacağım.", // nieuw, nalezen
-    'c.stockcount.q': "Bu yerde kaç koli var?", // nieuw, nalezen
-    'c.stockcount.a': "Kırk. Ama listede elli yazıyor.", // nieuw, nalezen
-    'c.stockcount': "Gördüğünü say", // nieuw, nalezen
-    'c.stockcount.b': "Envanter sayımında, dolu ya da boş görünse bile her yeri sayarsın. Listenin ya da okuyucunun söylediğini değil, gerçekten gördüğünü say. Bir paleti kat kat say: bir kattaki koliler çarpı kat sayısı. Sonra ortada boşluk var mı diye kontrol et. Bir fark mı var? Yeniden say, sonra bildir. Tutsun diye bir sayıyı asla değiştirme. Ekip liderin istemedikçe sayım sırasında stoğu yerinden oynatma. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.stockcount.p': "İki kez saydım.", // nieuw, nalezen
-    'c.stockcount.s': "38 koli sayıyorsun. Listede 40 yazıyor. Bir iş arkadaşın diyor ki: “40 yaz gitsin.” Ne yaparsın?", // nieuw, nalezen
-    'c.stockcount.o1': "Yeniden sayar, sonra gördüğünü yazarsın.", // nieuw, nalezen
-    'c.stockcount.o2': "Listedeki gibi 40 yazarsın.", // nieuw, nalezen
-    'c.stockcount.o3': "Ortasını bulup 39 yazarsın.", // nieuw, nalezen
-    'c.stockcount.w': "Sayım ancak doğruysa işe yarar. Bir fark saklanmamalı, bulunmalı.", // nieuw, nalezen
-    'l.handscanner': "El okuyucu ve sistem", // nieuw, nalezen
-    'w.ringscanner': "yüzük okuyucu (parmağına taktığın küçük bir barkod okuyucu)", // nieuw, nalezen
-    'w.foutmelding': "hata mesajı", // nieuw, nalezen
-    'w.systeem': "sistem (bütün stoğu bilen bilgisayar programı)", // nieuw, nalezen
-    'w.order': "sipariş (bir müşterinin sipariş ettiği)", // nieuw, nalezen
-    'w.handmatig': "elle (okuyucuyla değil)", // nieuw, nalezen
-    'w.overslaan': "atlamak (şimdilik bırakmak)", // nieuw, nalezen
-    's.handscanner.1': "Okuyucum bir hata mesajı gösteriyor.", // nieuw, nalezen
-    's.handscanner.2': "Barkod hasarlı. Elle girebilir miyim?", // nieuw, nalezen
-    's.handscanner.3': "Sistem gözün boş olduğunu söylüyor.", // nieuw, nalezen
-    'c.handscanner.q': "Siparişin neden hâlâ açık?", // nieuw, nalezen
-    'c.handscanner.a': "Bir ürünü atladım. Göz boştu.", // nieuw, nalezen
-    'c.handscanner': "Sistem sadece okuttuğunu bilir", // nieuw, nalezen
-    'c.handscanner.b': "Sistem sadece okuttuğunu bilir. Acelen olsa bile her ürünü ve her yeri okut: yanlış bir okutma, bir müşteri için yanlış sipariş ya da yanlış stok demektir. Okuyucu bir hata mı gösteriyor? Oku ve hemen OK’e basma. Anlamıyor musun? Sor ve ekranı göster. Bir kodu ancak şirketin izin veriyorsa elle gir. Kendi kodunla giriş yap, asla bir iş arkadaşınınkiyle değil: sistem kimin ne yaptığını kaydeder. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.handscanner.p': "Bu hata mesajını anlamıyorum. Bir bakabilir misin?", // nieuw, nalezen
-    'c.handscanner.s': "Okuyucun bir hata gösteriyor. Acelen var. Bir iş arkadaşın diyor ki: “OK’e bas gitsin.” Ne yaparsın?", // nieuw, nalezen
-    'c.handscanner.o1': "Okur, anlaşılır değilse sorarsın.", // nieuw, nalezen
-    'c.handscanner.o2': "OK’e basar, devam edersin.", // nieuw, nalezen
-    'c.handscanner.o3': "Okuyucuyu kapatıp yeniden açarsın.", // nieuw, nalezen
-    'c.handscanner.w': "Hata, bir şeyin yanlış olduğunu söyler: yanlış ürün ya da yanlış yer. OK’e basmak hatayı saklar.", // nieuw, nalezen
-    'l.freezer': "Dondurucu oda ve tehlikeli maddeler", // nieuw, nalezen
-    'w.noodknop': "acil durum düğmesi (soğuk odanın içinde: yardıma ihtiyacın olunca basarsın)", // nieuw, nalezen
-    'w.ijs': "buz", // nieuw, nalezen
-    'w.muts': "bere (sıcak tutan bir bere)", // nieuw, nalezen
-    'w.gevaarlijkestoffen': "tehlikeli maddeler (yanabilen, zehirleyebilen ya da cildine zarar verebilen şeyler)", // nieuw, nalezen
-    'w.veiligheidskast': "güvenlik dolabı (tehlikeli maddeler için sağlam bir dolap)", // nieuw, nalezen
-    'w.geur': "koku", // nieuw, nalezen
-    's.freezer.1': "Dondurucu odadaki acil durum düğmesinin nerede olduğunu biliyor musun?", // nieuw, nalezen
-    's.freezer.2': "Dikkat, yerde buz var.", // nieuw, nalezen
-    's.freezer.3': "Bu koliden garip bir koku geliyor.", // nieuw, nalezen
-    'c.freezer.q': "Tehlikeli maddelerin yanında bir şişe sızdırıyor.", // nieuw, nalezen
-    'c.freezer.a': "Dokunma. Hemen bildiriyorum.", // nieuw, nalezen
-    'c.freezer': "Sızıntı ya da dondurucu oda: ne yapacağını bil", // nieuw, nalezen
-    'c.freezer.b': "Tehlikeli maddelerin kolisinde bir piktogram vardır: tehlikeyi gösterir, mesela ateş, zehir ya da cildi yakan bir sıvı. Kendi yerleri vardır. Bir şey sızdırıyor mu, ya da garip bir koku mu var? Dokunma ve koklama. Uzak dur, başkalarını da uzak tut ve hemen bildir. Dondurucu odaya girmeden önce acil durum düğmesinin nerede olduğunu ve kapının içeriden nasıl açıldığını bil. Girerken bir iş arkadaşına söyle. Sana verilen sıcak giysileri, eldivenleri ve bereyi giy, zamanında ısınmaya çık ve yerdeki buza dikkat et. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'c.freezer.p': "Bir şey sızdırıyor. Uzak durun!", // nieuw, nalezen
-    'c.freezer.s': "Üstünde alev piktogramı olan bir koli alttan ıslak. Garip bir koku var. Ne yaparsın?", // nieuw, nalezen
-    'c.freezer.o1': "Uzak durur, hemen bildirirsin.", // nieuw, nalezen
-    'c.freezer.o2': "Bir bezle silersin.", // nieuw, nalezen
-    'c.freezer.o3': "Ne olduğunu anlamak için koklarsın.", // nieuw, nalezen
-    'c.freezer.w': "Ne olduğunu bilmiyorsun. Eğitimi ve doğru ekipmanı olan kişiler temizler.", // nieuw, nalezen
+    'u.foodintake': "Mal kabul, fırın ve et", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.goodsin': "Mal kabul etmek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ontvangst': "mal kabul (teslimatların geldiği ve kontrol edildiği yer)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.leverancier': "tedarikçi (malı gönderen firma)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.levering': "teslimat (gelen mal)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.pakbon': "irsaliye (teslimatta ne olduğunu yazan kâğıt)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.koelwagen': "frigorifik kamyon (yiyeceği soğuk tutan kamyon)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.terugsturen': "geri göndermek", // nieuw, nalezen // nagelezen AI 15 dec
+    's.goodsin.1': "Tedarikçinin frigorifik kamyonu mal kabulde.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.goodsin.2': "Teslimatın sıcaklığını ölçüyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.goodsin.3': "Teslimat irsaliyeye uyuyor mu?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.q': "Teslimat fazla sıcak. Kabul ediyor muyuz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.a': "Hayır, geri gönderiyoruz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin': "Önce kontrol et, sonra imzala", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.b': "Mal kabulde yiyecekleri ilk kontrol eden sensin. Şoför gitmeden önce teslimatı kontrol et: yeterince soğuk mu, ambalaj sağlam ve temiz mi, tarih iyi mi ve irsaliyeye uyuyor mu? Sıcaklığı şirketin nasıl yapıyorsa öyle ölç ve yaz. Bir şey yanlış mı? Kabul etme: vardiya şefine söyle ve irsaliyeye yaz. Ancak her şey doğruysa imzala. Soğuk ve donmuş yiyecek hemen soğuk odaya gider: kapıda beklemez. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.goodsin.p': "Ancak her şey doğruysa imzalarım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.s': "Bir et teslimatı geliyor. Şoför acele ediyor: “İmzala gitsin, sorun yok.” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.o1': "Önce kontrol eder, sonra imzalarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.o2': "İmzalarsın: şoför biliyordur.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.o3': "Şimdi imzalar, sonra kontrol edersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.goodsin.w': "İmzaladıktan sonra geri göndermek zordur. Sıcak ya da hasarlı bir teslimat şoförle geri gider.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.dough': "Hamur ve fırın", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.deeg': "hamur", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kneedmachine': "hamur yoğurma makinesi (hamuru yoğuran makine)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rijzen': "mayalanmak (hamur büyür)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.oven': "fırın", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bakplaat': "fırın tepsisi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ovenwanten': "fırın eldivenleri", // nieuw, nalezen // nagelezen AI 15 dec
+    's.dough.1': "Hamurun bir saat mayalanması gerekiyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.dough.2': "Hamuru almadan önce yoğurma makinesini kapat.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.dough.3': "Fırın tepsisini fırın eldivenleriyle al.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.q': "Bu tepsiyi alabilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.a': "Hayır, fırından yeni çıktı. Sıcak.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough': "Sıcak tepsiler, eller makineden uzak", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.b': "Bir fırında büyük tehlikeler fırın ve yoğurma makinesidir. Sıcak tepsileri sadece kuru fırın eldivenleriyle al: ıslak bir eldivenden sıcaklık geçer. Sıcak bir tepsiyi çalıştığın fırında nasıl yapılıyorsa öyle işaretle ve bir yere bırakırken “Heet!” de. Fırın kapağını aç ve bir an geri çekil: sıcak buhar çıkar. Çalışan bir yoğurma makinesine asla elini sokma: kapat ve tamamen durana kadar bekle. Un tozu ciğerlerine zararlıdır: üfleme ve çuvalları sert silkeleme. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.dough.p': "Dikkat, sıcak!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.s': "Yoğurma makinesi çalışıyor. Biraz hamur kazanın kenarına yapışmış. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.o1': "Kapatır, bekler, sonra kazırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.o2': "Dönerken hızlıca kazırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.o3': "Bir kaşıkla aşağı itersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.w': "Yoğurma makinesi güçlüdür. Elini ya da giysinin kolunu bir saniyede içine çekebilir.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'l.meat': "Et: çelik eldiven ve kıyma makinesi", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.malienhandschoen': "çelik örgü eldiven (elini bıçaktan koruyan, çelik halkalardan bir eldiven)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.aanzetstaal': "masat (bıçağı keskin tutan çelik çubuk)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.messenhouder': "bıçaklık (bıçakların sabit yeri)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vleeshaak': "et kancası", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gehaktmolen': "kıyma makinesi (eti çeken makine)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vleeszaag': "et testeresi (eti ve kemiği kesen bıçaklı makine)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.meat.1': "Çelik eldiveni öbür eline tak.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.meat.2': "Bıçağı bıçaklığa geri as.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.meat.3': "Ellerini et testeresinden uzak tut.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.q': "Et kıyma makinesinde sıkıştı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.a': "Önce kapat. Asla elini sokma!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat': "Et makineleri: asla elle", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.b': "Kıyma makinesi ve et testeresi eti ve kemiği bir saniyede keser, bir eli de. Onlarla ancak sana nasıl yapıldığı gösterildikten sonra çalış. Eti kıyma makinesine itici ile it, asla parmaklarınla değil. Testerede ellerini bıçaktan uzak tut ve korumayı kullan. Bir şey mi sıkıştı, ya da makineyi mi temizlemek istiyorsun? Kapat, kimsenin açamayacağından emin ol ve tamamen durana kadar bekle. Elle keserken çelik eldiveni tak ve her bıçağı bıçaklığa geri koy. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.p': "Bekle, makine hâlâ çalışıyor!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.s': "Et testeresini temizlemek istiyorsun. Kapalı, ama bıçak hâlâ yavaşça dönüyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.o1': "Bıçak tamamen durana kadar beklersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.o2': "Bıçağı bir bezle durdurursun.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.o3': "Bıçağın etrafını dikkatlice temizlersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.w': "Yavaş dönen bir bıçak da derin keser. Tamamen durana kadar bekle.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fifo': "İlk giren ilk çıkar", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.fifo': "FIFO: ilk giren ilk çıkar (önce gelen önce çıkar)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vooraan': "önde", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.opslag': "depo (stoğun durduğu yer)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geopend': "açılmış", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tgt': "son tüketim tarihi (bu tarihten sonra artık kullanma)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tht': "tavsiye edilen tüketim tarihi (bu tarihe kadar kalite iyidir)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fifo.1': "Yeni kolileri arkaya, eskileri öne koy.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fifo.2': "Bu poşet açılmış. Üstüne tarihi yaz.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fifo.3': "Depoda FIFO ile çalışıyoruz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.q': "Önce hangi koliyi alayım?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.a': "En eskisini. Önde duruyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo': "İki tarih ve önce en eskisi", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.b': "FIFO şu demek: önce gelen önce çıkar. Yeni stoğu eskinin arkasına koy ve önce en eskisini kullan. Her kolinin, poşetin ya da kabın üstündeki tarihe bak. “Te gebruiken tot” (son tüketim tarihi) güvenlikle ilgilidir: bu tarihten sonra yiyecek artık güvenli değildir. “Ten minste houdbaar tot” (tavsiye edilen tüketim tarihi) kaliteyle ilgilidir. Bir şeyin tarihi geçmiş mi? Kullanma: ayrı koy ve vardiya şefine söyle. Bir poşeti ya da kabı açtığında üstüne tarihi yaz. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.p': "Bunun tarihi geçmiş. Kenara koyuyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.s': "Yeni peynir kolileri getiriyorsun. Rafta hâlâ aynı peynirin eski kolileri var. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.o1': "Yeni kolileri eskilerin arkasına koyarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.o2': "Yeni kolileri eskilerin önüne koyarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.o3': "Yer olan bir yere koyarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.w': "Böylece eski peynir, tarihi geçmeden önce kullanılır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'u.stock': "Stok, iadeler ve soğuk oda", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.restock': "İadeler", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.retourbon': "iade formu (geri gönderilen bir koliden çıkan, sebebi yazan kâğıt)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ongeopend': "açılmamış (hâlâ kapalı, yeni gibi)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebruikt': "kullanılmış (biri kullanmış)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.defect': "arızalı (çalışmıyor)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handleiding': "kullanım kılavuzu (nasıl çalıştığını anlatan kitapçık)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verzegeling': "mühür (kutunun hiç açılmadığını gösteren etiket ya da bant)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.restock.1': "Önce iade formunu oku. Sebep ne?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.restock.2': "Bu kutu açılmamış. Stoğa geri dönebilir.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.restock.3': "Kullanım kılavuzu eksik.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.q': "Bu ayakkabılar giyilmiş. Bunları ne yapayım?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.a': "Stoğa geri konmaz. Ekip liderine soracağım.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.restock': "İade: geri gitmeden önce kontrol et", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.b': "İade, bir müşterinin geri gönderdiği üründür. Stoğa geri gitmeden önce kontrol et: eksiksiz, kullanılmamış ve temiz mi, ambalajı sağlam mı? İade formundaki sebebi oku. Sadece yeni gibi olan bir ürün yerine geri gider. Kullanılmış, arızalı ya da eksik mi? İadeler için olan yere koy ve şirketinde bununla ne yapılıyorsa onu uygula. Kolide garip bir şey mi var, mesela sızdıran bir şişe ya da sıcak veya şişmiş bir pil? Daha fazla açma ve ekip liderini çağır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.restock.p': "Bu kullanılmış. Geri gidemez.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.s': "Geri gelen bir telefon kutusu açık. Telefon yeni görünüyor ama şarj aleti eksik. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.o1': "Ayrı koyar, neyin eksik olduğunu bildirirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.o2': "Geri koyarsın: telefon yeni.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.o3': "Başka bir telefon kutusundan şarj aleti alırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.w': "Sonraki müşteri eksiksiz bir ürün almalı. Bununla ne olacağına şirketin karar verir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.stockcount': "Stok saymak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.inventarisatie': "envanter sayımı (herkes bütün stoğu sayar)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hertellen': "yeniden saymak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verschil': "fark", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stuk': "adet (tek bir ürün: “twaalf stuks” on iki adet demek)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.laag': "kat (palette: bir sıra koli)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.stapel': "yığın (üst üste duran şeyler)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.stockcount.1': "Palette onar koliden beş kat var.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.stockcount.2': "Her kolide on iki adet var.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.stockcount.3': "Bir fark var. Yeniden sayacağım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.q': "Bu yerde kaç koli var?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.a': "Kırk. Ama listede elli yazıyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount': "Gördüğünü say", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.b': "Envanter sayımında, dolu ya da boş görünse bile her yeri sayarsın. Listenin ya da okuyucunun söylediğini değil, gerçekten gördüğünü say. Bir paleti kat kat say: bir kattaki koliler çarpı kat sayısı. Sonra ortada boşluk var mı diye kontrol et. Bir fark mı var? Yeniden say, sonra bildir. Tutsun diye bir sayıyı asla değiştirme. Ekip liderin istemedikçe sayım sırasında stoğu yerinden oynatma. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.p': "İki kez saydım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.s': "38 koli sayıyorsun. Listede 40 yazıyor. Bir iş arkadaşın diyor ki: “40 yaz gitsin.” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.o1': "Yeniden sayar, sonra gördüğünü yazarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.o2': "Listedeki gibi 40 yazarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.o3': "Ortasını bulup 39 yazarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.w': "Sayım ancak doğruysa işe yarar. Bir fark saklanmamalı, bulunmalı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handscanner': "El okuyucu ve sistem", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ringscanner': "yüzük okuyucu (parmağına taktığın küçük bir barkod okuyucu)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.foutmelding': "hata mesajı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.systeem': "sistem (bütün stoğu bilen bilgisayar programı)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.order': "sipariş (bir müşterinin sipariş ettiği)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handmatig': "elle (okuyucuyla değil)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.overslaan': "atlamak (şimdilik bırakmak)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handscanner.1': "Okuyucum bir hata mesajı gösteriyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handscanner.2': "Barkod hasarlı. Elle girebilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handscanner.3': "Sistem gözün boş olduğunu söylüyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.q': "Siparişin neden hâlâ açık?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.a': "Bir ürünü atladım. Göz boştu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner': "Sistem sadece okuttuğunu bilir", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.b': "Sistem sadece okuttuğunu bilir. Acelen olsa bile her ürünü ve her yeri okut: yanlış bir okutma, bir müşteri için yanlış sipariş ya da yanlış stok demektir. Okuyucu bir hata mı gösteriyor? Oku ve hemen OK’e basma. Anlamıyor musun? Sor ve ekranı göster. Bir kodu ancak şirketin izin veriyorsa elle gir. Kendi kodunla giriş yap, asla bir iş arkadaşınınkiyle değil: sistem kimin ne yaptığını kaydeder. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.p': "Bu hata mesajını anlamıyorum. Bir bakabilir misin?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.s': "Okuyucun bir hata gösteriyor. Acelen var. Bir iş arkadaşın diyor ki: “OK’e bas gitsin.” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.o1': "Okur, anlaşılır değilse sorarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.o2': "OK’e basar, devam edersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.o3': "Okuyucuyu kapatıp yeniden açarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.w': "Hata, bir şeyin yanlış olduğunu söyler: yanlış ürün ya da yanlış yer. OK’e basmak hatayı saklar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.freezer': "Dondurucu oda ve tehlikeli maddeler", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.noodknop': "acil durum düğmesi (soğuk odanın içinde: yardıma ihtiyacın olunca basarsın)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ijs': "buz", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.muts': "bere (sıcak tutan bir bere)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gevaarlijkestoffen': "tehlikeli maddeler (yanabilen, zehirleyebilen ya da cildine zarar verebilen şeyler)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veiligheidskast': "güvenlik dolabı (tehlikeli maddeler için sağlam bir dolap)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geur': "koku", // nieuw, nalezen // nagelezen AI 15 dec
+    's.freezer.1': "Dondurucu odadaki acil durum düğmesinin nerede olduğunu biliyor musun?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.freezer.2': "Dikkat, yerde buz var.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.freezer.3': "Bu koliden garip bir koku geliyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.q': "Tehlikeli maddelerin yanında bir şişe sızdırıyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.a': "Dokunma. Hemen bildiriyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer': "Sızıntı ya da dondurucu oda: ne yapacağını bil", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.b': "Tehlikeli maddelerin kolisinde bir piktogram vardır: tehlikeyi gösterir, mesela ateş, zehir ya da cildi yakan bir sıvı. Kendi yerleri vardır. Bir şey sızdırıyor mu, ya da garip bir koku mu var? Dokunma ve koklama. Uzak dur, başkalarını da uzak tut ve hemen bildir. Dondurucu odaya girmeden önce acil durum düğmesinin nerede olduğunu ve kapının içeriden nasıl açıldığını bil. Girerken bir iş arkadaşına söyle. Sana verilen sıcak giysileri, eldivenleri ve bereyi giy, zamanında ısınmaya çık ve yerdeki buza dikkat et. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.p': "Bir şey sızdırıyor. Uzak durun!", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.s': "Üstünde alev piktogramı olan bir koli alttan ıslak. Garip bir koku var. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.o1': "Uzak durur, hemen bildirirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.o2': "Bir bezle silersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.o3': "Ne olduğunu anlamak için koklarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.w': "Ne olduğunu bilmiyorsun. Eğitimi ve doğru ekipmanı olan kişiler temizler.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

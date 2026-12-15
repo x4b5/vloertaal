@@ -18,9 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Geldiğimde kime haber vermem gerektiğini sorabilirim.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     'kjn.u.help.1': "Anlamadığımı söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Birinden daha yavaş konuşmasını isteyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "Yirmiye kadar sayıları anlayıp söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.basis.2': "Kim olduğumu ve neyim olduğunu söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.basis.3': "Ne yapmam gerektiğini, neye iznim olduğunu ve ne istediğimi söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.basis.1': "Yirmiye kadar sayıları anlayıp söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.2': "Kim olduğumu ve neyim olduğunu söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.3': "Ne yapmam gerektiğini, neye iznim olduğunu ve ne istediğimi söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.do.1': "“Zet het neer” gibi kısa bir talimatı anlayabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "Bir işi bitirdiğimi söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Birinden yazmasını ya da göstermesini isteyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -34,7 +34,7 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "“Pas op!” gibi bir uyarıyı anlayabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Bir şeyi henüz öğrenmediğimi söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "Bir şey çok ağır olduğunda yardım isteyebilirim.", // nieuw, nalezen
+    'kjn.u.safety.3': "Bir şey çok ağır olduğunda yardım isteyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.1': "Yangın söndürücünün nerede olduğunu sorabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Bir kazayı bildirebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Ne tür deneyimim olduğunu anlatabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -155,7 +155,7 @@ const t: CultureTranslation = {
     'kjn.u.maintenance.2': "Bir masanın nereye gitmesi gerektiğini sorabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.guarding.1': "Birinin kimliğini görmek isteyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.guarding.2': "Telsizde ne gördüğümü söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.incidents.1': "112’yi arayıp ne olduğunu söyleyebilirim.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.incidents.1': "112’yi arayıp ne olduğunu söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.incidents.2': "Kızgın bir müşteriyle sakince konuşabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.foodhygiene.1': "Soğuk odanın fazla sıcak olduğunu söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.foodhygiene.2': "İçinde kuruyemiş olup olmadığını sorabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -184,7 +184,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "Güvenlik işaretleri ve yangınla ilgili bazı kelimeleri tanıyabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Bir ürünün zehirli olup olmadığını sorabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "Bir iş arkadaşımdan merdiveni tutmasını isteyebilirim.", // nieuw, nalezen
+    'kjn.u.safework.3': "Bir iş arkadaşımdan merdiveni tutmasını isteyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Basıncın çok yüksek olduğunu söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Devir teslimde ne olduğunu anlatabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -195,34 +195,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "Eğitim almadan reach truck kullanmadığımı söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Bir hammaddeden ne kadar girmesi gerektiğini sorabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': "Ne yaptığımı söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.past.2': "Ne olduğunu anlatabilirim.", // nieuw, nalezen
+    'kjn.u.past.1': "Ne yaptığımı söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "Ne olduğunu anlatabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': "Neden geç kaldığımı söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.reason.2': "Bir şeyin neden yapılması gerektiğini sorabilirim.", // nieuw, nalezen
+    'kjn.u.reason.1': "Neden geç kaldığımı söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "Bir şeyin neden yapılması gerektiğini sorabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "Bir ziyaretçiye yol gösterebilirim.", // nieuw, nalezen
-    'kjn.u.customers.2': "Bir müşteri şikâyet ettiğinde sakin tepki verebilirim.", // nieuw, nalezen
+    'kjn.u.customers.1': "Bir ziyaretçiye yol gösterebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "Bir müşteri şikâyet ettiğinde sakin tepki verebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "Bir suluğun bozuk olduğunu söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.livestock.2': "Hangi ineğin ilaç aldığını sorabilirim.", // nieuw, nalezen
-    'kjn.u.animalcare.1': "Hasta bir hayvanda ne gördüğümü söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.animalcare.2': "Bir hayvan sahibine nasıl geçtiğini anlatabilirim.", // nieuw, nalezen
+    'kjn.u.livestock.1': "Bir suluğun bozuk olduğunu söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "Hangi ineğin ilaç aldığını sorabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "Hasta bir hayvanda ne gördüğümü söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "Bir hayvan sahibine nasıl geçtiğini anlatabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "Bir misafire odasını ne zaman yapacağımı sorabilirim.", // nieuw, nalezen
-    'kjn.u.hotel.2': "Bir şeyi nerede bulduğumu söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.recreation.1': "Bir ziyaretçiye bir şeyin yasak olduğunu kibarca açıklayabilirim.", // nieuw, nalezen
-    'kjn.u.recreation.2': "Bir çocuğun üzerinde ne olduğunu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.hotel.1': "Bir misafire odasını ne zaman yapacağımı sorabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': "Bir şeyi nerede bulduğumu söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "Bir ziyaretçiye bir şeyin yasak olduğunu kibarca açıklayabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.2': "Bir çocuğun üzerinde ne olduğunu söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "Bir müşteriye ne yapacağımı anlatabilirim.", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "Su basıncının çok düşük olduğunu söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.evbike.1': "Yetkili olmadığımı söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.evbike.2': "Bir arabanın muayeneden geçip geçmediğini sorabilirim.", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "Bir müşteriye ne yapacağımı anlatabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.homeinstall.2': "Su basıncının çok düşük olduğunu söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.1': "Yetkili olmadığımı söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.2': "Bir arabanın muayeneden geçip geçmediğini sorabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "Bir teslimatın irsaliyeye uyup uymadığını sorabilirim.", // nieuw, nalezen
-    'kjn.u.foodintake.2': "Bir makinenin önce kapanması gerektiğini söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.stock.1': "Stoğun tutmadığını söyleyebilirim.", // nieuw, nalezen
-    'kjn.u.stock.2': "Bir hata mesajının ne demek olduğunu sorabilirim.", // nieuw, nalezen
+    'kjn.u.foodintake.1': "Bir teslimatın irsaliyeye uyup uymadığını sorabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "Bir makinenin önce kapanması gerektiğini söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.1': "Stoğun tutmadığını söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "Bir hata mesajının ne demek olduğunu sorabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

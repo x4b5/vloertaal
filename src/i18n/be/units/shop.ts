@@ -80,18 +80,18 @@ export const uk: Gloss = {
 };
 
 export const tr: Gloss = {
-    "be.w.pinnen": "kartla ödemek", // nieuw, nalezen
-    "be.w.bonnetje": "fiş", // nieuw, nalezen
-    "be.s.checkout.1": "Kartla mı ödüyorsunuz, nakit mi?", // nieuw, nalezen
-    "be.c.checkout.q": "Burada kartla ödeyebilir miyim?", // nieuw, nalezen
+    "be.w.pinnen": "kartla ödemek", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "fiş", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "Kartla mı ödüyorsunuz, nakit mi?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "Burada kartla ödeyebilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "Alkol ve tütün için kimlik", // = c.checkout
-    "be.c.checkout.b": "16 yaşından küçüklere bira veya şarap, 18 yaşından küçüklere de sert içki veya tütün satamazsın: bu yasadır. Müşterinin yaşından emin değil misin? Kimliğini (identiteitskaart) iste. Tütün için 25 yaşından genç görünen herkesten kimlik iste. Kimlik yok mu, ya da çok mu genç? O zaman satmazsın ve kibar kalırsın. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    "be.c.checkout.b": "16 yaşından küçüklere bira veya şarap, 18 yaşından küçüklere de sert içki veya tütün satamazsın: bu yasa gereğidir. Müşterinin yaşından emin değil misin? Kimliğini (identiteitskaart) iste. Tütün için 25 yaşından genç görünen herkesten kimlik iste. Kimlik yok mu, ya da çok mu genç? O zaman satmazsın ve kibar kalırsın. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.checkout.p": "Kimlik olmadan bunu satamam.", // = c.checkout.p
-    "be.c.checkout.s": "Genç bir adam bira almak istiyor. Yaklaşık 14 yaşında görünüyor. 16 yaşında olduğunu söylüyor ama yanında kimliği yok. Ne yaparsın?", // nieuw, nalezen
+    "be.c.checkout.s": "Genç bir adam bira almak istiyor. Yaklaşık 14 yaşında görünüyor. 16 yaşında olduğunu söylüyor ama yanında kimliği yok. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o1": "Kimlik olmadan satamayacağını söylersin.", // = c.checkout.o1
     "be.c.checkout.o2": "Satarsın, çünkü 16 yaşında olduğunu söylüyor.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": "Satarsın, ama sadece bir kutu.", // = c.checkout.o3
-    "be.c.checkout.w": "Kimlik olmadan yaşını bilemezsin. 16 yaşından küçüğe bira satmak yasaya aykırıdır ve dükkân para cezası alabilir.", // nieuw, nalezen
+    "be.c.checkout.w": "Kimlik olmadan yaşını bilemezsin. 16 yaşından küçüğe bira satmak yasaya aykırıdır ve dükkân para cezası alabilir.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pl: Gloss = {
@@ -125,48 +125,48 @@ export const ro: Gloss = {
 };
 
 export const bg: Gloss = {
-    "be.w.pinnen": "плащам с карта", // nieuw, nalezen
-    "be.w.bonnetje": "касовата бележка", // nieuw, nalezen
-    "be.s.checkout.1": "Плащате с карта или в брой?", // nieuw, nalezen
-    "be.c.checkout.q": "Мога ли да платя тук с карта?", // nieuw, nalezen
+    "be.w.pinnen": "плащам с карта", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "касовата бележка", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "Плащате с карта или в брой?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "Мога ли да платя тук с карта?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "Документ за алкохол и тютюн", // = c.checkout
-    "be.c.checkout.b": "Не можеш да продаваш бира или вино на човек под 16 години, нито силен алкохол или тютюн на човек под 18: такъв е законът. Не знаеш на колко години е клиентът? Поискай лична карта (identiteitskaart). За тютюн искай лична карта от всеки, който изглежда по-млад от 25. Няма лична карта или е твърде млад? Тогава не продаваш и говориш учтиво. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.checkout.b": "Не можеш да продаваш бира или вино на човек под 16 години, нито силен алкохол или тютюн на човек под 18: такъв е законът. Не знаеш на колко години е клиентът? Поискай лична карта (identiteitskaart). За тютюн искай лична карта от всеки, който изглежда по-млад от 25. Няма лична карта или е твърде млад? Тогава не продаваш и говориш учтиво. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.p": "Без лична карта нямам право да продам това.", // = c.checkout.p
-    "be.c.checkout.s": "Млад мъж иска да купи бира. Изглежда на около 14. Казва, че е на 16, но няма лична карта у себе си. Какво правиш?", // nieuw, nalezen
+    "be.c.checkout.s": "Млад мъж иска да купи бира. Изглежда на около 14. Казва, че е на 16, но няма лична карта у себе си. Какво правиш?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o1": "Казваш, че без документ не можеш да продадеш.", // = c.checkout.o1
     "be.c.checkout.o2": "Продаваш, защото казва, че е на 16.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": "Продаваш, но само една кутийка.", // = c.checkout.o3
-    "be.c.checkout.w": "Без лична карта не можеш да знаеш на колко е. Да продадеш бира на човек под 16 е против закона, а магазинът може да получи глоба.", // nieuw, nalezen
+    "be.c.checkout.w": "Без лична карта не можеш да знаеш на колко е. Да продадеш бира на човек под 16 е против закона, а магазинът може да получи глоба.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const es: Gloss = {
-    "be.w.pinnen": "pagar con tarjeta", // nieuw, nalezen
-    "be.w.bonnetje": "el tique", // nieuw, nalezen
-    "be.s.checkout.1": "¿Paga con tarjeta o en efectivo?", // nieuw, nalezen
-    "be.c.checkout.q": "¿Puedo pagar aquí con tarjeta?", // nieuw, nalezen
+    "be.w.pinnen": "pagar con tarjeta", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "el tique", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "¿Paga con tarjeta o en efectivo?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "¿Puedo pagar aquí con tarjeta?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "Documento de identidad para el alcohol y el tabaco", // = c.checkout
-    "be.c.checkout.b": "No puedes vender cerveza ni vino a menores de 16, ni bebidas fuertes ni tabaco a menores de 18: es la ley. ¿No sabes qué edad tiene un cliente? Pídele su documento de identidad (identiteitskaart). Para el tabaco, pide el documento a todos los que parezcan menores de 25. ¿No tiene documento, o es demasiado joven? Entonces no se lo vendes, y sigues siendo amable. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    "be.c.checkout.b": "No puedes vender cerveza ni vino a menores de 16, ni bebidas fuertes ni tabaco a menores de 18: es la ley. ¿No sabes qué edad tiene un cliente? Pídele su documento de identidad (identiteitskaart). Para el tabaco, pide el documento a todos los que parezcan menores de 25. ¿No tiene documento, o es demasiado joven? Entonces no se lo vendes, y sigues siendo amable. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.p": "Sin documento de identidad no puedo vender esto.", // = c.checkout.p
-    "be.c.checkout.s": "Un chico joven quiere comprar cerveza. Parece tener unos 14 años. Dice que tiene 16, pero no lleva documento. ¿Qué haces?", // nieuw, nalezen
+    "be.c.checkout.s": "Un chico joven quiere comprar cerveza. Parece tener unos 14 años. Dice que tiene 16, pero no lleva documento. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o1": "Dices que sin documento no se la puedes vender.", // = c.checkout.o1
     "be.c.checkout.o2": "Se la vendes, porque dice que tiene 16.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": "Se la vendes, pero solo una lata.", // = c.checkout.o3
-    "be.c.checkout.w": "Sin documento no puedes saber su edad. Vender cerveza a un menor de 16 va contra la ley, y la tienda puede recibir una multa.", // nieuw, nalezen
+    "be.c.checkout.w": "Sin documento no puedes saber su edad. Vender cerveza a un menor de 16 va contra la ley, y la tienda puede recibir una multa.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pt: Gloss = {
-    "be.w.pinnen": "pagar com cartão", // nieuw, nalezen
-    "be.w.bonnetje": "o talão", // nieuw, nalezen
-    "be.s.checkout.1": "Paga com cartão ou em dinheiro?", // nieuw, nalezen
-    "be.c.checkout.q": "Posso pagar aqui com cartão?", // nieuw, nalezen
+    "be.w.pinnen": "pagar com cartão", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "o talão", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "Paga com cartão ou em dinheiro?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "Posso pagar aqui com cartão?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "Identificação para álcool e tabaco", // = c.checkout
-    "be.c.checkout.b": "Não podes vender cerveja ou vinho a menores de 16, nem bebidas fortes ou tabaco a menores de 18: é a lei. Não tens a certeza da idade de um cliente? Pede o documento de identidade (identiteitskaart). Para o tabaco, pede o documento a todos os que pareçam ter menos de 25. Não tem documento, ou é demasiado novo? Então não vendes, e continuas educado. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    "be.c.checkout.b": "Não podes vender cerveja ou vinho a menores de 16, nem bebidas fortes ou tabaco a menores de 18: é a lei. Não tens a certeza da idade de um cliente? Pede o documento de identidade (identiteitskaart). Para o tabaco, pede o documento a todos os que pareçam ter menos de 25. Não tem documento, ou é demasiado novo? Então não vendes, e continuas a falar com educação. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.checkout.p": "Sem identificação não posso vender isto.", // = c.checkout.p
-    "be.c.checkout.s": "Um rapaz quer comprar cerveja. Parece ter uns 14 anos. Diz que tem 16, mas não tem documento com ele. O que fazes?", // nieuw, nalezen
+    "be.c.checkout.s": "Um rapaz quer comprar cerveja. Parece ter uns 14 anos. Diz que tem 16, mas não tem documento com ele. O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.o1": "Dizes que não podes vender sem identificação.", // = c.checkout.o1
     "be.c.checkout.o2": "Vendes, porque ele diz que tem 16.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": "Vendes, mas só uma lata.", // = c.checkout.o3
-    "be.c.checkout.w": "Sem documento não podes saber a idade dele. Vender cerveja a menores de 16 é contra a lei, e a loja pode levar uma multa.", // nieuw, nalezen
+    "be.c.checkout.w": "Sem documento não podes saber a idade dele. Vender cerveja a menores de 16 é contra a lei, e a loja pode levar uma multa.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -185,18 +185,18 @@ export const fr: Gloss = {
 };
 
 export const de: Gloss = {
-    "be.w.pinnen": "mit Karte zahlen", // nieuw, nalezen
-    "be.w.bonnetje": "der Kassenbon", // nieuw, nalezen
-    "be.s.checkout.1": "Zahlen Sie mit Karte oder bar?", // nieuw, nalezen
-    "be.c.checkout.q": "Kann ich hier mit Karte zahlen?", // nieuw, nalezen
+    "be.w.pinnen": "mit Karte zahlen", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bonnetje": "der Kassenbon", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.checkout.1": "Zahlen Sie mit Karte oder bar?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.checkout.q": "Kann ich hier mit Karte zahlen?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout": "Ausweis für Alkohol und Tabak", // = c.checkout
-    "be.c.checkout.b": "Du darfst kein Bier und keinen Wein an Personen unter 16 verkaufen und keine starken Getränke oder Tabak an Personen unter 18: Das ist Gesetz. Du weißt nicht sicher, wie alt ein Kunde ist? Frag nach dem Ausweis (identiteitskaart). Bei Tabak fragst du alle nach dem Ausweis, die jünger als 25 aussehen. Kein Ausweis oder zu jung? Dann verkaufst du es nicht und bleibst höflich. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    "be.c.checkout.b": "Du darfst kein Bier und keinen Wein an Personen unter 16 verkaufen und keine starken Getränke oder Tabak an Personen unter 18: Das ist Gesetz. Du weißt nicht sicher, wie alt ein Kunde ist? Frag nach dem Ausweis (identiteitskaart). Bei Tabak fragst du alle nach dem Ausweis, die jünger als 25 aussehen. Kein Ausweis oder zu jung? Dann verkaufst du es nicht und bleibst höflich. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.checkout.p": "Ohne Ausweis darf ich das nicht verkaufen.", // = c.checkout.p
-    "be.c.checkout.s": "Ein junger Mann will Bier kaufen. Er sieht aus wie etwa 14. Er sagt, er ist 16, aber er hat keinen Ausweis dabei. Was machst du?", // nieuw, nalezen
+    "be.c.checkout.s": "Ein junger Mann will Bier kaufen. Er sieht aus, als wäre er ungefähr 14. Er sagt, er ist 16, aber er hat keinen Ausweis dabei. Was machst du?", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.checkout.o1": "Sag, ohne Ausweis geht es nicht.", // = c.checkout.o1
     "be.c.checkout.o2": "Verkauf es, weil er sagt, er ist 16.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.checkout.o3": "Verkauf es, aber nur eine Dose.", // = c.checkout.o3
-    "be.c.checkout.w": "Ohne Ausweis kannst du sein Alter nicht wissen. Bier an jemanden unter 16 zu verkaufen ist gegen das Gesetz, und der Laden kann eine Strafe bekommen.", // nieuw, nalezen
+    "be.c.checkout.w": "Ohne Ausweis kannst du sein Alter nicht wissen. Bier an jemanden unter 16 zu verkaufen ist gegen das Gesetz, und der Laden kann eine Strafe bekommen.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 /** Somali (so): to be translated, like `de` above. */

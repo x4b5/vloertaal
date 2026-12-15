@@ -65,7 +65,7 @@ export const uk: Gloss = {
 };
 
 export const tr: Gloss = {
-    "be.w.kantine": "yemekhane (refter)", // nieuw, nalezen
+    "be.w.kantine": "yemekhane (refter)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je": "“Je” mi, “u” mu?", // = c.je
     "be.c.je.b": "Flandra’da birçok kişi işte “u” der, özellikle başta: patrona, müşteriye ya da yaşça büyük birine. İş arkadaşları birbirine çoğu zaman “je” der, konuşmada “ge” de duyarsın. Emin değilsen “u” ile başla ve başkalarının ne yaptığını dinle.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.je.p": "Sana “je” diyebilir miyim?", // = c.je.p
@@ -101,39 +101,39 @@ export const ro: Gloss = {
 };
 
 export const bg: Gloss = {
-    "be.w.kantine": "столовата (refter)", // nieuw, nalezen
+    "be.w.kantine": "столовата (refter)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je": "„Je“ или „u“?", // = c.je
-    "be.c.je.b": "Във Фландрия много хора на работа казват „u“, особено в началото: на шефа, на клиент или на по-възрастен човек. Колегите често си казват „je“, а в говора чуваш и „ge“. Ако се колебаеш, започни с „u“ и слушай какво правят другите.", // nieuw, nalezen
+    "be.c.je.b": "Във Фландрия много хора на работа казват „u“, особено в началото: на шефа, на клиент или на по-възрастен човек. Колегите често си казват „je“, а в говора чуваш и „ge“. Ако се колебаеш, започни с „u“ и слушай какво правят другите.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.p": "Мога ли да ти говоря на „je“?", // = c.je.p
     "be.c.je.s": "Новата ти началничка казва: „Zeg maar je, hoor!“ Какво иска да каже?", // = c.je.s
     "be.c.je.o1": "Иска да ѝ говориш на „je“.", // = c.je.o1
     "be.c.je.o2": "Иска да кажеш нещо.", // = c.je.o2
     "be.c.je.o3": "Иска да говориш по-учтиво.", // = c.je.o3
-    "be.c.je.w": "„Zeg maar je“ е приятелско: тя иска по-малко дистанция. Във Фландрия много хора започват с „u“, затова изчакай някой да ти го каже.", // nieuw, nalezen
+    "be.c.je.w": "„Zeg maar je“ е приятелско: тя иска по-малко дистанция. Във Фландрия много хора започват с „u“, затова изчакай някой да ти го каже.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const es: Gloss = {
-    "be.w.kantine": "el comedor (refter)", // nieuw, nalezen
+    "be.w.kantine": "el comedor (refter)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je": "¿“Je” o “u”?", // = c.je
-    "be.c.je.b": "En Flandes mucha gente dice «u» en el trabajo, sobre todo al principio: al jefe, a un cliente o a una persona mayor. Entre compañeros se dice a menudo «je», y al hablar también oyes «ge». Si tienes dudas, empieza con «u» y escucha lo que hacen los demás.", // nieuw, nalezen
+    "be.c.je.b": "En Flandes mucha gente dice «u» en el trabajo, sobre todo al principio: al jefe, a un cliente o a una persona mayor. Entre compañeros se dice a menudo «je», y al hablar también oyes «ge». Si tienes dudas, empieza con «u» y escucha lo que hacen los demás.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.p": "¿Puedo decirte “je”?", // = c.je.p
-    "be.c.je.s": "Tu nueva encargada dice: “Zeg maar je, hoor!”. ¿Qué quiere decir?", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.je.s
+    "be.c.je.s": "Tu nueva encargada dice: “Zeg maar je, hoor!”. ¿Qué quiere decir?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.o1": "Quiere que le digas “je”.", // = c.je.o1
     "be.c.je.o2": "Te pide que digas algo.", // = c.je.o2
     "be.c.je.o3": "Quiere que hables con más educación.", // = c.je.o3
-    "be.c.je.w": "«Zeg maar je» es amable: quiere menos distancia. En Flandes mucha gente empieza con «u», así que espera a que alguien te lo diga.", // nieuw, nalezen
+    "be.c.je.w": "«Zeg maar je» es amable: quiere menos distancia. En Flandes mucha gente empieza con «u», así que espera a que alguien te lo diga.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pt: Gloss = {
-    "be.w.kantine": "a cantina (refter)", // nieuw, nalezen
+    "be.w.kantine": "a cantina (refter)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je": "\"Je\" ou \"u\"?", // = c.je
-    "be.c.je.b": "Na Flandres muitas pessoas dizem «u» no trabalho, sobretudo no início: ao chefe, a um cliente ou a uma pessoa mais velha. Entre colegas diz-se muitas vezes «je», e a falar também ouves «ge». Se tiveres dúvidas, começa com «u» e ouve o que os outros fazem.", // nieuw, nalezen
+    "be.c.je.b": "Na Flandres muitas pessoas dizem «u» no trabalho, sobretudo no início: ao chefe, a um cliente ou a uma pessoa mais velha. Entre colegas diz-se muitas vezes «je», e a falar também ouves «ge». Se tiveres dúvidas, começa com «u» e ouve o que os outros fazem.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.p": "Posso tratar-te por \"je\"?", // = c.je.p
     "be.c.je.s": "A tua nova chefe diz: \"Zeg maar je, hoor!\" O que quer ela dizer?", // = c.je.s
     "be.c.je.o1": "Ela quer que a trates por \"je\".", // = c.je.o1
     "be.c.je.o2": "Ela pede-te para dizeres alguma coisa.", // = c.je.o2
     "be.c.je.o3": "Ela quer que fales com mais educação.", // = c.je.o3
-    "be.c.je.w": "«Zeg maar je» é simpático: ela quer menos distância. Na Flandres muitas pessoas começam com «u», por isso espera até alguém te dizer isto.", // nieuw, nalezen
+    "be.c.je.w": "«Zeg maar je» é simpático: ela quer menos distância. Na Flandres muitas pessoas começam com «u», por isso espera até alguém te dizer isto.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -149,15 +149,15 @@ export const fr: Gloss = {
 };
 
 export const de: Gloss = {
-    "be.w.kantine": "die Kantine (refter)", // nieuw, nalezen
+    "be.w.kantine": "die Kantine (refter)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je": "„Je“ oder „u“?", // = c.je
-    "be.c.je.b": "In Flandern sagen viele Leute bei der Arbeit „u“, vor allem am Anfang: zum Chef, zu einem Kunden oder zu einer älteren Person. Kollegen sagen oft „je“ zueinander, und beim Sprechen hörst du auch „ge“. Wenn du nicht sicher bist, fang mit „u“ an und hör, was die anderen machen.", // nieuw, nalezen
+    "be.c.je.b": "In Flandern sagen viele Leute bei der Arbeit „u“, vor allem am Anfang: zum Chef, zu einem Kunden oder zu einer älteren Person. Kollegen sagen oft „je“ zueinander, und beim Sprechen hörst du auch „ge“. Wenn du nicht sicher bist, fang mit „u“ an und hör, was die anderen machen.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.p": "Darf ich „je“ zu dir sagen?", // = c.je.p
     "be.c.je.s": "Deine neue Vorgesetzte sagt: „Zeg maar je, hoor!“ Was meint sie?", // = c.je.s
     "be.c.je.o1": "Sie möchte, dass du „je“ zu ihr sagst.", // = c.je.o1
     "be.c.je.o2": "Sie bittet dich, etwas zu sagen.", // = c.je.o2
     "be.c.je.o3": "Sie möchte, dass du höflicher sprichst.", // = c.je.o3
-    "be.c.je.w": "„Zeg maar je“ ist freundlich: Sie möchte weniger Abstand. In Flandern fangen viele Leute mit „u“ an, also warte, bis jemand das sagt.", // nieuw, nalezen
+    "be.c.je.w": "„Zeg maar je“ ist freundlich: Sie möchte weniger Abstand. In Flandern fangen viele Leute mit „u“ an, also warte, bis jemand das sagt.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 /** Somali (so): to be translated, like `de` above. */

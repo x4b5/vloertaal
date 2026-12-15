@@ -27,53 +27,53 @@ export const ar: Gloss = {
 
 export const bg: Gloss = {
     'be.l.apk': "Техническият преглед на колата", // = l.apk
-    'be.w.apk': "техническият преглед (de keuring: официалната проверка, че колата е безопасна на пътя, в keuringscentrum)", // nieuw, nalezen
-    'be.w.keurmeester': "инспекторът (de keurder: той прави техническия преглед)", // nieuw, nalezen
+    'be.w.apk': "техническият преглед (de keuring: официалната проверка, че колата е безопасна на пътя, в keuringscentrum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.keurmeester': "инспекторът (de keurder: той прави техническия преглед)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.knipperlicht': "мигачът (светлината, която мига, когато завиваш)", // = w.knipperlicht
-    'be.s.apk.1': "Тази кола утре отива на технически преглед.", // nieuw, nalezen
+    'be.s.apk.1': "Тази кола утре отива на технически преглед.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.apk.2': "Десният мигач не работи.", // = s.apk.2
     'be.c.apk': "Решава инспекторът, не клиентът", // = c.apk
-    'be.c.apk.b': "В Белгия техническият преглед (de keuring) не се прави в сервиза, а в keuringscentrum. Преди keuring проверяваш колата: всички светлини, гумите, спирачките, чистачките и клаксона. Запиши какво не е наред и поправяй само ако клиентът е съгласен. В keuringscentrum инспекторът (de keurder) решава дали колата минава. Никога не крий повреда и никога не прави ремонт, който държи само за keuring: keuring съществува, за да са безопасни колите на пътя. Колата не мина? В keuringsbewijs (документа от keuring) пише какво трябва да се поправи, а след ремонта колата се връща за herkeuring. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen
-    'be.c.apk.p': "Какво пише в документа от прегледа?", // nieuw, nalezen
-    'be.c.apk.s': "Преди keuring клиент казва: „Просто направете така, че да мине. Никой няма да види“. Какво правиш?", // nieuw, nalezen
+    'be.c.apk.b': "В Белгия техническият преглед (de keuring) не се прави в сервиза, а в keuringscentrum. Преди keuring проверяваш колата: всички светлини, гумите, спирачките, чистачките и клаксона. Запиши какво не е наред и поправяй само ако клиентът е съгласен. В keuringscentrum инспекторът (de keurder) решава дали колата минава. Никога не крий повреда и никога не прави ремонт, който държи само за keuring: keuring съществува, за да са безопасни колите на пътя. Колата не мина? В keuringsbewijs (документа от keuring) пише какво трябва да се поправи, а след ремонта колата се връща за herkeuring. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.p': "Какво пише в документа от прегледа?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.s': "Преди keuring клиент казва: „Просто направете така, че да мине. Никой няма да види“. Какво правиш?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o1': "Откажи и кажи на началника си.", // = c.apk.o1
-    'be.c.apk.o2': "Скрий повредата, само за keuring.", // nieuw, nalezen
+    'be.c.apk.o2': "Скрий повредата, само за keuring.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o3': "Направи го: клиентът плаща.", // = c.apk.o3
-    'be.c.apk.w': "Keuring проверява дали колата е безопасна. Скритата повреда излага на опасност шофьора и други хора.", // nieuw, nalezen
+    'be.c.apk.w': "Keuring проверява дали колата е безопасна. Скритата повреда излага на опасност шофьора и други хора.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {
     'be.l.apk': "Die Fahrzeugprüfung", // = l.apk
-    'be.w.apk': "die Fahrzeugprüfung (de keuring: die offizielle Prüfung, ob ein Auto auf der Straße sicher ist, in einem keuringscentrum)", // nieuw, nalezen
-    'be.w.keurmeester': "der Prüfer (de keurder: er macht die Fahrzeugprüfung)", // nieuw, nalezen
+    'be.w.apk': "die Fahrzeugprüfung (de keuring: die offizielle Prüfung, ob ein Auto auf der Straße sicher ist, in einem keuringscentrum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.keurmeester': "der Prüfer (de keurder: er macht die Fahrzeugprüfung)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.knipperlicht': "der Blinker (das Licht, das blinkt, wenn du abbiegst)", // = w.knipperlicht
-    'be.s.apk.1': "Dieses Auto muss morgen zur Prüfung.", // nieuw, nalezen
+    'be.s.apk.1': "Dieses Auto muss morgen zur Prüfung.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.apk.2': "Der rechte Blinker geht nicht.", // = s.apk.2
     'be.c.apk': "Der Prüfer entscheidet, nicht der Kunde", // = c.apk
-    'be.c.apk.b': "In Belgien wird die Fahrzeugprüfung (de keuring) nicht in der Werkstatt gemacht, sondern in einem keuringscentrum. Vor der keuring kontrollierst du das Auto: alle Lichter, die Reifen, die Bremsen, die Scheibenwischer und die Hupe. Schreib auf, was nicht in Ordnung ist, und repariere es nur, wenn der Kunde einverstanden ist. Im keuringscentrum entscheidet der Prüfer (de keurder), ob das Auto besteht. Versteck nie einen Mangel, und mach nie eine Reparatur, die nur für die keuring hält: Die keuring gibt es, damit Autos auf der Straße sicher sind. Hat das Auto nicht bestanden? Auf dem keuringsbewijs (dem Papier der keuring) steht, was repariert werden muss, und nach der Reparatur muss das Auto zur herkeuring zurück. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
-    'be.c.apk.p': "Was steht auf dem Prüfbericht?", // nieuw, nalezen
-    'be.c.apk.s': "Vor der keuring sagt ein Kunde: „Sorgen Sie einfach dafür, dass er durchkommt. Das sieht doch keiner.“ Was machst du?", // nieuw, nalezen
+    'be.c.apk.b': "In Belgien wird die Fahrzeugprüfung (de keuring) nicht in der Werkstatt gemacht, sondern in einem keuringscentrum. Vor der keuring kontrollierst du das Auto: alle Lichter, die Reifen, die Bremsen, die Scheibenwischer und die Hupe. Schreib auf, was nicht in Ordnung ist, und repariere es nur, wenn der Kunde einverstanden ist. Im keuringscentrum entscheidet der Prüfer (de keurder), ob das Auto besteht. Versteck nie einen Mangel, und mach nie eine Reparatur, die nur für die keuring hält: Die keuring gibt es, damit Autos auf der Straße sicher sind. Hat das Auto nicht bestanden? Auf dem keuringsbewijs (dem Papier der keuring) steht, was repariert werden muss, und nach der Reparatur muss das Auto zur herkeuring zurück. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.p': "Was steht auf dem Prüfbericht?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.s': "Vor der keuring sagt ein Kunde: „Sorgen Sie einfach dafür, dass er durchkommt. Das sieht doch keiner.“ Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o1': "Sag nein, und sag es deinem Vorgesetzten.", // = c.apk.o1
-    'be.c.apk.o2': "Versteck den Mangel, nur für die keuring.", // nieuw, nalezen
+    'be.c.apk.o2': "Versteck den Mangel, nur für die keuring.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o3': "Mach es: Der Kunde bezahlt.", // = c.apk.o3
-    'be.c.apk.w': "Die keuring kontrolliert, ob ein Auto sicher ist. Ein versteckter Mangel bringt den Fahrer und andere Menschen in Gefahr.", // nieuw, nalezen
+    'be.c.apk.w': "Die keuring kontrolliert, ob ein Auto sicher ist. Ein versteckter Mangel bringt den Fahrer und andere Menschen in Gefahr.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const es: Gloss = {
     'be.l.apk': "La inspección técnica del coche", // = l.apk
-    'be.w.apk': "la inspección técnica (de keuring: la prueba oficial de que un coche es seguro en la carretera, en un keuringscentrum)", // nieuw, nalezen
-    'be.w.keurmeester': "el inspector (de keurder: hace la inspección técnica)", // nieuw, nalezen
+    'be.w.apk': "la inspección técnica (de keuring: la prueba oficial de que un coche es seguro en la carretera, en un keuringscentrum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.keurmeester': "el inspector (de keurder: hace la inspección técnica)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.knipperlicht': "el intermitente (la luz que parpadea cuando giras)", // = w.knipperlicht
-    'be.s.apk.1': "Este coche va mañana a la inspección.", // nieuw, nalezen
+    'be.s.apk.1': "Este coche va mañana a la inspección.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.apk.2': "El intermitente derecho no funciona.", // = s.apk.2
     'be.c.apk': "Decide el inspector, no el cliente", // = c.apk
-    'be.c.apk.b': "En Bélgica, la inspección técnica (de keuring) no se hace en el taller, sino en un keuringscentrum. Antes de la keuring, revisas el coche: todas las luces, los neumáticos, los frenos, los limpiaparabrisas y el claxon. Apunta lo que está mal, y arréglalo solo si el cliente está de acuerdo. En el keuringscentrum, el inspector (de keurder) decide si el coche pasa. Nunca escondas un fallo, y nunca hagas un arreglo que solo sirve para la keuring: la keuring existe para que los coches en la carretera sean seguros. ¿El coche no ha pasado? El keuringsbewijs (el papel de la keuring) dice qué hay que arreglar, y después del arreglo el coche vuelve para una herkeuring. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
-    'be.c.apk.p': "¿Qué pone en el papel de la inspección?", // nieuw, nalezen
-    'be.c.apk.s': "Antes de la keuring, un cliente dice: “Haga que pase y ya. Nadie lo va a ver.” ¿Qué haces?", // nieuw, nalezen
+    'be.c.apk.b': "En Bélgica, la inspección técnica (de keuring) no se hace en el taller, sino en un keuringscentrum. Antes de la keuring, revisas el coche: todas las luces, los neumáticos, los frenos, los limpiaparabrisas y el claxon. Apunta lo que está mal, y arréglalo solo si el cliente está de acuerdo. En el keuringscentrum, el inspector (de keurder) decide si el coche pasa. Nunca escondas un fallo, y nunca hagas un arreglo que solo sirve para la keuring: la keuring existe para que los coches en la carretera sean seguros. ¿El coche no ha pasado? El keuringsbewijs (el papel de la keuring) dice qué hay que arreglar, y después del arreglo el coche vuelve para una herkeuring. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.p': "¿Qué pone en el papel de la inspección?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.s': "Antes de la keuring, un cliente dice: “Haga que pase y ya. Nadie lo va a ver.” ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o1': "Dices que no, y avisas a tu encargado.", // = c.apk.o1
-    'be.c.apk.o2': "Escondes el fallo, solo para la keuring.", // nieuw, nalezen
+    'be.c.apk.o2': "Escondes el fallo, solo para la keuring.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o3': "Lo haces: el cliente paga.", // = c.apk.o3
-    'be.c.apk.w': "La keuring comprueba que un coche es seguro. Un fallo escondido pone en peligro al conductor y a otras personas.", // nieuw, nalezen
+    'be.c.apk.w': "La keuring comprueba que un coche es seguro. Un fallo escondido pone en peligro al conductor y a otras personas.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fa: Gloss = {
@@ -146,19 +146,19 @@ export const prs: Gloss = {
 
 export const pt: Gloss = {
     'be.l.apk': "A inspeção técnica do carro", // = l.apk
-    'be.w.apk': "a inspeção técnica (de keuring: o teste oficial de que um carro é seguro na estrada, num keuringscentrum)", // nieuw, nalezen
-    'be.w.keurmeester': "o inspetor (de keurder: faz a inspeção técnica)", // nieuw, nalezen
+    'be.w.apk': "a inspeção técnica (de keuring: o teste oficial de que um carro é seguro na estrada, num keuringscentrum)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.keurmeester': "o inspetor (de keurder: faz a inspeção técnica)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.knipperlicht': "o pisca (a luz que pisca quando viras)", // = w.knipperlicht
-    'be.s.apk.1': "Este carro vai à inspeção amanhã.", // nieuw, nalezen
+    'be.s.apk.1': "Este carro vai à inspeção amanhã.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.apk.2': "O pisca da direita não funciona.", // = s.apk.2
     'be.c.apk': "Quem decide é o inspetor, não o cliente", // = c.apk
-    'be.c.apk.b': "Na Bélgica, a inspeção técnica (de keuring) não se faz na oficina, mas num keuringscentrum. Antes da keuring, verificas o carro: todas as luzes, os pneus, os travões, as escovas e a buzina. Escreve o que está mal, e repara só se o cliente concordar. No keuringscentrum, é o inspetor (de keurder) que decide se o carro passa. Nunca escondas uma avaria, e nunca faças uma reparação que só funciona para a keuring: a keuring existe para que os carros na estrada sejam seguros. O carro foi reprovado? O keuringsbewijs (o papel da keuring) diz o que tem de ser reparado, e depois da reparação o carro volta para uma herkeuring. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
-    'be.c.apk.p': "O que diz o papel da inspeção?", // nieuw, nalezen
-    'be.c.apk.s': "Antes da keuring, um cliente diz: \"Faça só com que passe. Ninguém vai ver.\" O que fazes?", // nieuw, nalezen
+    'be.c.apk.b': "Na Bélgica, a inspeção técnica (de keuring) não se faz na oficina, mas num keuringscentrum. Antes da keuring, verificas o carro: todas as luzes, os pneus, os travões, as escovas e a buzina. Escreve o que está mal, e repara só se o cliente concordar. No keuringscentrum, é o inspetor (de keurder) que decide se o carro passa. Nunca escondas uma avaria, e nunca faças uma reparação que só funciona para a keuring: a keuring existe para que os carros na estrada sejam seguros. O carro foi reprovado? O keuringsbewijs (o papel da keuring) diz o que tem de ser reparado, e depois da reparação o carro volta para uma herkeuring. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.p': "O que diz o papel da inspeção?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.s': "Antes da keuring, um cliente diz: \"Faça só com que passe. Ninguém vai ver.\" O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o1': "Dizes que não, e avisas o teu chefe.", // = c.apk.o1
-    'be.c.apk.o2': "Escondes a avaria, só para a keuring.", // nieuw, nalezen
+    'be.c.apk.o2': "Escondes a avaria, só para a keuring.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o3': "Fazes: o cliente paga.", // = c.apk.o3
-    'be.c.apk.w': "A keuring verifica se um carro é seguro. Uma avaria escondida põe em perigo o condutor e outras pessoas.", // nieuw, nalezen
+    'be.c.apk.w': "A keuring verifica se um carro é seguro. Uma avaria escondida põe em perigo o condutor e outras pessoas.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {
@@ -214,19 +214,19 @@ export const ti: Gloss = {
 
 export const tr: Gloss = {
     'be.l.apk': "Araç muayenesi", // = l.apk
-    'be.w.apk': "araç muayenesi (de keuring: bir arabanın yolda güvenli olduğunu gösteren resmî kontrol, bir keuringscentrum’da)", // nieuw, nalezen
-    'be.w.keurmeester': "muayene uzmanı (de keurder: araç muayenesini yapar)", // nieuw, nalezen
+    'be.w.apk': "araç muayenesi (de keuring: bir arabanın yolda güvenli olduğunu gösteren resmî kontrol, bir keuringscentrum’da)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.keurmeester': "muayene uzmanı (de keurder: araç muayenesini yapar)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.knipperlicht': "sinyal lambası (dönerken yanıp sönen ışık)", // = w.knipperlicht
-    'be.s.apk.1': "Bu araba yarın muayeneye gidiyor.", // nieuw, nalezen
+    'be.s.apk.1': "Bu araba yarın muayeneye gidiyor.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.apk.2': "Sağ sinyal lambası çalışmıyor.", // = s.apk.2
     'be.c.apk': "Karar muayene uzmanının, müşterinin değil", // = c.apk
-    'be.c.apk.b': "Belçika’da araç muayenesi (de keuring) serviste değil, bir keuringscentrum’da yapılır. Keuring’den önce arabayı kontrol edersin: bütün ışıkları, lastikleri, frenleri, silecekleri ve kornayı. Neyin bozuk olduğunu not et ve sadece müşteri kabul ederse onar. Keuringscentrum’da arabanın geçip geçmediğine muayene uzmanı (de keurder) karar verir. Bir arızayı asla saklama ve sadece keuring için işe yarayan bir tamir asla yapma: keuring, yoldaki arabalar güvenli olsun diye vardır. Araba kaldı mı? Keuringsbewijs’de (keuring belgesinde) neyin onarılması gerektiği yazar ve onarımdan sonra araba herkeuring için geri gider. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
-    'be.c.apk.p': "Muayene belgesinde ne yazıyor?", // nieuw, nalezen
-    'be.c.apk.s': "Keuring’den önce bir müşteri diyor ki: “Siz geçmesini sağlayın yeter. Kimse görmez.” Ne yaparsın?", // nieuw, nalezen
+    'be.c.apk.b': "Belçika’da araç muayenesi (de keuring) serviste değil, bir keuringscentrum’da yapılır. Keuring’den önce arabayı kontrol edersin: bütün ışıkları, lastikleri, frenleri, silecekleri ve kornayı. Neyin bozuk olduğunu not et ve sadece müşteri kabul ederse onar. Keuringscentrum’da arabanın geçip geçmediğine muayene uzmanı (de keurder) karar verir. Bir arızayı asla saklama ve sadece keuring için işe yarayan bir tamir asla yapma: keuring, yoldaki arabalar güvenli olsun diye vardır. Araba kaldı mı? Keuringsbewijs’de (keuring belgesinde) neyin onarılması gerektiği yazar ve onarımdan sonra araba herkeuring için geri gider. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.p': "Muayene belgesinde ne yazıyor?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.apk.s': "Keuring’den önce bir müşteri diyor ki: “Siz geçmesini sağlayın yeter. Kimse görmez.” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o1': "Hayır der, amirine söylersin.", // = c.apk.o1
-    'be.c.apk.o2': "Arızayı saklarsın, sadece keuring için.", // nieuw, nalezen
+    'be.c.apk.o2': "Arızayı saklarsın, sadece keuring için.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.apk.o3': "Yaparsın: parayı müşteri ödüyor.", // = c.apk.o3
-    'be.c.apk.w': "Keuring bir arabanın güvenli olup olmadığını kontrol eder. Saklanan bir arıza sürücüyü ve başka insanları tehlikeye atar.", // nieuw, nalezen
+    'be.c.apk.w': "Keuring bir arabanın güvenli olup olmadığını kontrol eder. Saklanan bir arıza sürücüyü ve başka insanları tehlikeye atar.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {

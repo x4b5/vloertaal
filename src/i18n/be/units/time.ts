@@ -67,7 +67,7 @@ export const tr: Gloss = {
     "be.c.sick.o1": "Saat 7:00'den önce amirini ararsın.", // = c.sick.o1
     "be.c.sick.o2": "Bir iş arkadaşından patrona sonra söylemesini istersin.", // = c.sick.o2
     "be.c.sick.o3": "Evde kalır ve yarın ararsın.", // = c.sick.o3
-    "be.c.sick.w": "Hastalığı kendin ve zamanında bildirmek çoğu iş yerinde kuraldır. İşverenin ne kadar süreceğini sorabilir ama hangi hastalık olduğunu soramaz. Doktor raporu gerekip gerekmediğini sor.", // nieuw, nalezen
+    "be.c.sick.w": "Hastalığı kendin ve zamanında bildirmek çoğu iş yerinde kuraldır. İşverenin ne kadar süreceğini sorabilir ama hangi hastalık olduğunu soramaz. Doktor raporu gerekip gerekmediğini sor.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pl: Gloss = {
@@ -95,7 +95,7 @@ export const ro: Gloss = {
 export const bg: Gloss = {
     "be.c.sick": { m: "Как да съобщиш, че си болен", f: "Как да съобщиш, че си болна", x: "Как да съобщиш за болест" }, // = c.sick
     "be.c.sick.b": "Обади се лично на началника си, преди да започне смяната, освен ако фирмата няма друго правило. Работиш чрез агенция за временна работа (interimkantoor)? Кажи и на агенцията. Не е нужно да казваш каква болест имаш. Често трябва болнична бележка (ziektebriefje), понякога от първия ден: правилникът за работа (arbeidsreglement) казва кога. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.sick.p": { m: "Болен съм. Днес не мога да дойда на работа.", f: "Болна съм. Днес не мога да дойда на работа.", x: "Разболях се. Днес не мога да дойда на работа." }, // nieuw, nalezen (AI-correctie 28 nov 2026) = c.sick.p
+    "be.c.sick.p": { m: "Болен съм. Днес не мога да дойда на работа.", f: "Болна съм. Днес не мога да дойда на работа.", x: "Разболях се. Днес не мога да дойда на работа." }, // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.sick.s": "Събуждаш се с температура. Смяната ти започва в 7:00. Какво правиш?", // = c.sick.s
     "be.c.sick.o1": "Обаждаш се на началника преди 7:00.", // = c.sick.o1
     "be.c.sick.o2": "Молиш колега да каже на шефа по-късно.", // = c.sick.o2
@@ -106,23 +106,23 @@ export const bg: Gloss = {
 export const es: Gloss = {
     "be.c.sick": "Cómo avisar por enfermedad", // = c.sick
     "be.c.sick.b": "Llama tú a tu encargado, antes de que empiece tu turno, salvo que tu empresa tenga otra regla. ¿Trabajas a través de una agencia de trabajo temporal (interimkantoor)? Avisa también a la agencia. No tienes que decir qué enfermedad tienes. Muchas veces necesitas un justificante del médico (ziektebriefje), a veces desde el primer día: el reglamento de trabajo (arbeidsreglement) dice cuándo. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.sick.p": { m: "Estoy enfermo. Hoy no puedo ir a trabajar.", f: "Estoy enferma. Hoy no puedo ir a trabajar.", x: "Me encuentro mal. Hoy no puedo ir a trabajar." }, // nieuw, nalezen (AI-correctie 28 nov 2026) = c.sick.p
+    "be.c.sick.p": { m: "Estoy enfermo. Hoy no puedo ir a trabajar.", f: "Estoy enferma. Hoy no puedo ir a trabajar.", x: "Me encuentro mal. Hoy no puedo ir a trabajar." }, // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.sick.s": "Te despiertas con fiebre. Tu turno empieza a las 7:00. ¿Qué haces?", // = c.sick.s
     "be.c.sick.o1": "Llamas a tu encargado antes de las 7:00.", // = c.sick.o1
     "be.c.sick.o2": "Pides a un compañero que se lo diga al jefe más tarde.", // = c.sick.o2
     "be.c.sick.o3": "Te quedas en casa y llamas mañana.", // = c.sick.o3
-    "be.c.sick.w": "Avisar tú y a tiempo de que estás enfermo es la regla en la mayoría de los trabajos. Tu empresa puede preguntar cuánto durará, pero no qué enfermedad es. Pregunta si necesitas un justificante del médico.", // nieuw, nalezen
+    "be.c.sick.w": "Avisar tú y a tiempo de que estás enfermo es la regla en la mayoría de los trabajos. Tu empresa puede preguntar cuánto durará, pero no qué enfermedad es. Pregunta si necesitas un justificante del médico.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pt: Gloss = {
     "be.c.sick": "Como avisar que estás doente", // = c.sick
-    "be.c.sick.b": "Liga tu ao teu chefe, antes de o teu turno começar, a não ser que a empresa tenha outra regra. Trabalhas através de uma agência de trabalho temporário (interimkantoor)? Avisa também a agência. Não tens de dizer que doença tens. Muitas vezes precisas de um atestado médico (ziektebriefje), às vezes desde o primeiro dia: o regulamento de trabalho (arbeidsreglement) diz quando. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen
+    "be.c.sick.b": "Liga tu ao teu chefe, antes de o teu turno começar, a não ser que a empresa tenha outra regra. Trabalhas através de uma agência de trabalho temporário (interimkantoor)? Avisa também a agência. Não tens de dizer que doença tens. Muitas vezes precisas de um atestado médico (ziektebriefje), às vezes desde o primeiro dia: o regulamento de trabalho (arbeidsreglement) diz quando. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.sick.p": "Estou doente. Hoje não posso vir trabalhar.", // = c.sick.p
     "be.c.sick.s": "Acordas com febre. O teu turno começa às 7:00. O que fazes?", // = c.sick.s
     "be.c.sick.o1": "Ligas ao teu chefe antes das 7:00.", // = c.sick.o1
     "be.c.sick.o2": "Pedes a um colega que diga ao chefe mais tarde.", // = c.sick.o2
     "be.c.sick.o3": "Ficas em casa e ligas amanhã.", // = c.sick.o3
-    "be.c.sick.w": "Avisar tu e a tempo que estás doente é a regra na maioria dos trabalhos. O teu empregador pode perguntar quanto tempo vai durar, mas não que doença é. Pergunta se precisas de um atestado médico.", // nieuw, nalezen
+    "be.c.sick.w": "Avisar tu e a tempo que estás doente é a regra na maioria dos trabalhos. O teu empregador pode perguntar quanto tempo vai durar, mas não que doença é. Pergunta se precisas de um atestado médico.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -144,7 +144,7 @@ export const de: Gloss = {
     "be.c.sick.o1": "Ruf vor 7:00 Uhr deinen Vorgesetzten an.", // = c.sick.o1
     "be.c.sick.o2": "Bitte einen Kollegen, es später dem Chef zu sagen.", // = c.sick.o2
     "be.c.sick.o3": "Bleib zu Hause und ruf morgen an.", // = c.sick.o3
-    "be.c.sick.w": "Sich selbst und rechtzeitig krankzumelden ist an den meisten Arbeitsplätzen die Regel. Dein Arbeitgeber darf fragen, wie lange es dauert, aber nicht, welche Krankheit es ist. Frag, ob du ein ärztliches Attest brauchst.", // nieuw, nalezen
+    "be.c.sick.w": "Sich selbst und rechtzeitig krankzumelden ist an den meisten Arbeitsplätzen die Regel. Dein Arbeitgeber darf fragen, wie lange es dauert, aber nicht, welche Krankheit es ist. Frag, ob du ein ärztliches Attest brauchst.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 /** Somali (so): to be translated, like `de` above. */

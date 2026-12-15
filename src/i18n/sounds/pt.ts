@@ -16,7 +16,7 @@ const t: CultureTranslation = {
     's.shortlong.2': 'Põe as cebolas no saco.',
     's.shortlong.3': 'A loja abre às nove horas.',
     'c.shortlong.q': 'Queres um ovo?',
-    'c.shortlong.a': { m: 'Não, obrigado. Já comi.', f: 'Não, obrigada. Já comi.', x: 'Agradeço, mas não. Já comi.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shortlong.a': { m: 'Não, obrigado. Já comi.', f: 'Não, obrigada. Já comi.', x: 'Agradeço, mas não. Já comi.' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.shortlong.a.why': 'Oferecem um ovo: um não educado, com uma razão.',
     'l.roundsounds': 'uu, oe e eu',
     'w.kl.muur': 'a parede',
@@ -45,19 +45,19 @@ const t: CultureTranslation = {
     'c.pbgk.a': 'Bem, mas tenho frio.',
     'c.pbgk.a.why': 'Perguntam como estás: uma resposta, e como te sentes.',
     // The fourth lesson (5 December 2026): l.vowels.
-    'l.vowels': "i ou ie, o ou oo, e ou ee", // nieuw, nalezen
-    'w.kl.vis': "o peixe", // nieuw, nalezen
-    'w.kl.vies': "sujo", // nieuw, nalezen
-    'w.kl.rok': "a saia", // nieuw, nalezen
-    'w.kl.rook': "o fumo", // nieuw, nalezen
-    'w.kl.pen': "a caneta", // nieuw, nalezen
-    'w.kl.peen': "a cenoura", // nieuw, nalezen
-    's.vowels.1': "Lava as mãos. Estão sujas.", // nieuw, nalezen
-    's.vowels.2': "Vejo fumo perto da máquina.", // nieuw, nalezen
-    's.vowels.3': "Tens uma caneta para mim?", // nieuw, nalezen
-    'c.vowels.q': "O que comemos hoje?", // nieuw, nalezen
-    'c.vowels.a': "Comemos peixe com cenouras e batatas.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.vowels.a.why': "Perguntam o que há para o almoço: o prato, em poucas palavras.", // nieuw, nalezen
+    'l.vowels': "i ou ie, o ou oo, e ou ee", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vis': "o peixe", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vies': "sujo", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rok': "a saia", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rook': "o fumo", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.pen': "a caneta", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.peen': "a cenoura", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.1': "Lava as mãos. Estão sujas.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.2': "Vejo fumo perto da máquina.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.3': "Tens uma caneta para mim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.q': "O que comemos hoje?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a': "Comemos peixe com cenouras e batatas.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a.why': "Perguntam-te o que comemos hoje: o prato, em poucas palavras.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Abre a boca, um pouco menos do que para «aa». A língua vai para trás. Diz curto.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'Abre bem a boca. Os lábios estão relaxados. A língua fica baixa e plana.', // nieuw, nalezen // nagelezen AI 28 nov

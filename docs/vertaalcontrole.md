@@ -18,6 +18,11 @@ Fout en twijfel zijn per vorm geteld: een tekst met een man-, vrouw- en neutrale
 | Oekraïens | 1.858 | 46 | 17 | 29 | 44 / 2 / 0 | 46 |
 | Frans | 1.822 | 60 | 6 | 54 | 57 / 3 / 0 | 60 |
 | Arabisch | 1.875 | 113 | 36 | 77 | 112 / 1 / 0 | 113 |
+| Turks | 1.815 | 34 | 6 | 26 | 31 / 1 / 2 | 32 |
+| Bulgaars | 1.853 | 42 | 17 | 25 | 39 / 3 / 0 | 42 |
+| Spaans | 1.905 | 49 | 10 | 39 | 47 / 2 / 0 | 49 |
+| Portugees | 1.844 | 43 | 5 | 37 | 41 / 1 / 1 | 42 |
+| Duits | 1.824 | 49 | 8 | 41 | 47 / 2 / 0 | 49 |
 
 ### Pools
 
@@ -227,6 +232,178 @@ Fout en twijfel zijn per vorm geteld: een tekst met een man-, vrouw- en neutrale
 - `ui.moreDutchLibrary` (f): De f-vorm maakt van "a language buddy" een vrouwelijke partner ("شريكة لغة"). Bewust (cultureel passend) of liever neutraal "شريك لغة"?
 - `be.c.respect.o1` (m): In BE-tips staan de keuzes als gebiedende wijs per m/f (ook be.c.boundaries.o1, be.c.feelwell.o1), in NL-tips als masdar. Verraadt dat het goede antwoord als de andere keuzes masdar zijn?
 - `ui.moreDutchLetters` (m): "الرسائل الصعبة" kan ook sms-berichten betekenen; w.brief is "الرسالة (بالبريد)". Hier "الرسائل الورقية الصعبة" schrijven?
+
+### Turks
+
+**Fout (A), verbeterd in 6 teksten:**
+- `w.ikmag`: 'izinliyim' betekent in het Turks meestal 'ik heb vrij / ik ben met verlof', niet 'ik mag'.
+- `be.c.bsn`: Het Engels houdt 'rijksregisternummer' in het Nederlands; de titel vertaalde het weg.
+- `be.c.bsn.w`: Het Engels noemt 'rijksregisternummer' in het Nederlands; nu staat het Nederlandse woord erbij, zoals in be.c.bsn.b.
+- `be.c.payslip.w`: Het Engels houdt 'loonbrief' in het Nederlands (zoals de rest van de tip); de vertaling maakte er 'maaş bordrosu' van.
+- `c.arrive.a.why`: 'gelindiğini' is onpersoonlijk en verbergt dat het om 'jij' gaat.
+- `c.dough.w`: "kolunu" leest als 'je arm'; de mouw (sleeve) ging verloren, zoals eerder bij c.atmachine.b.
+
+**Teruggestuurd door de tweede lezer** (oude tekst blijft):
+- `c.animalsafe.a.why`: De vraagsteller vraagt of hij/zij zelf de kat mag aaien; de 3e persoon (sevemeyeceği) klopt, 'sevemeyeceğin' zou de leerder bedoelen.
+- `c.evcar.a`: 'Bunu sadece Mark yapabilir' is natuurlijk en drukt na 'yetkili değilim' al toestemming uit; de nieuwe zin herhaalt 'yetkili' zonder duidelijke winst.
+
+**Vragen voor een moedertaalspreker** (niet veranderd):
+- `w.oordoppen`: 'kulaklı mavi yuvarlak bir işaret der ki: burada tak': natuurlijk? 'kulaklı' kan ook 'met koptelefoon' lezen; beter 'kulak resmi olan mavi yuvarlak işaret: burada tak demek'?
+- `s.twenty.1`: 'Yirmi, ondan fazladır': kan 'ondan' als 'dan hem/het' gelezen worden door een beginnende lezer? Beter 'Yirmi, on sayısından fazladır' of '20, 10’dan fazladır'?
+- `be.c.permit.w`: 'Uyum programı da bir görevdir' voor 'Your integration is a duty too': is 'görev' duidelijk genoeg als verplichting, of beter 'zorunluluk / yükümlülük'?
+- `w.pijl`: 'ok' (pijl) kan door een leerder als het leenwoord 'OK' gelezen worden. Is 'ok (yön oku)' duidelijker?
+- `c.because.a.why`: '...: geç kalacağını ve sebebini söylemek.' eindigt met een infinitief en leest als opdracht. Beter 'geç kalacaksın, bir de sebebi.' zoals de andere waarom-regels?
+- `w.rechtdoor`: 'dümdüz' voor 'rechtdoor' bij de weg wijzen: natuurlijk, of liever 'düz, dosdoğru'?
+- `c.festival.a.why`: 'Yine de girmek isteniyor' (en c.dough.a.why 'Bir tepsiyi almak isteniyor'): natuurlijk, of beter 'girip giremeyeceği soruluyor'?
+- `s.milking.3`: 'tanka konamaz' voor 'mag niet in de tank': duidelijk als verbod, of beter 'tanka konmamalı'?
+- `s.themepark.3`: 'Araç tamamen durana kadar oturun' voor 'blijf zitten': duidelijk genoeg, of 'yerinizden kalkmayın'?
+- `s.themepark.2`: 'daha çok küçüksün' kan ook als 'veel kleiner' gelezen worden; beter 'henüz çok küçüksün'?
+- `l.kennel`: 'kulübeler' voor kennels (hondenpension): gangbaar, of 'köpek barınakları / bölmeler'?
+- `c.carready.a`: 'Koruyucu kılıfları çıkarıyorum hâlâ.': natuurlijk, of 'Sadece koruyucu kılıfları çıkarmam kaldı.'?
+- `kjn.u.basis.2`: "neyim olduğunu" kan ook 'wat er met mij is' betekenen. Duidelijker: "nelerim olduğunu" of "nelere sahip olduğumu"?
+- `c.evcar.b`: "akü" voor de hoogspanningsaccu van een elektrische auto: gangbaar in een Turkse garage, of liever "batarya" (zoals bij c.ebike)?
+- `c.handscanner.b`: "hemen OK’e basma" voor 'do not just press OK': klopt 'hemen' (meteen), of beter "öylece OK’e basma"?
+- `ui.sectorRecreation`: "Otel ve eğlence" voor 'Hotel en recreatie' (campings, vakantieparken): past 'eğlence', of beter "Otel ve tatil" / "Otel ve rekreasyon"?
+- `c.meat.b`: "çelik eldiven" (tip en lestitel) naast "çelik örgü eldiven" (w.malienhandschoen): mag de korte vorm blijven of overal "çelik örgü eldiven"?
+
+### Bulgaars
+
+**Fout (A), verbeterd in 15 teksten:**
+- `c.arrive.a.why`: Het Engels zegt "you"; de vertaling sprak over "iemand" / "hij" (derde persoon) en had een puntkomma.
+- `c.donetoday.a.why`: Lijdende vorm ("wat er nog gedaan is") verbergt "you": nu "wat je nog deed" (aorist, genderneutraal).
+- `c.happened.a.why`: Lijdende vorm ("is al gemeld") verbergt dat jij het meldde; nu 2e persoon, genderneutraal.
+- `c.yesterday.a.why`: Alleen zelfstandige naamwoorden ("ziekte, en telefoontje") zonder "you"; nu "je belde om zeven", neutraal zoals de x-vorm "Бях в болничен".
+- `be.c.bsn`: Het Engels gebruikt het Nederlandse woord rijksregisternummer; de titel had het weggelaten (in de tekst staat het wel).
+- `be.c.bsn.w`: Het Nederlandse woord rijksregisternummer uit het Engels was weggevallen; nu tussen haakjes zoals in be.c.bsn.b.
+- `be.c.payslip.w`: Het Engels zegt loonbrief (Nederlands); de vertaling liet het weg, terwijl titel en situatie "loonbrief" houden.
+- `c.festival.a`: Het Engels zegt "not allowed" (mag niet); "не мога" is "kan niet", zoals in eerdere rondes "нямам право".
+- `c.sickanimal.a.why`: Het Engels zegt "what you saw"; de vertaling verborg "je" achter een onpersoonlijke en lijdende vorm (aorist is genderneutraal).
+- `c.handscanner.a.why`: Het Engels zegt "what you skipped"; de lijdende vorm verborg wie het oversloeg (aorist is genderneutraal).
+- `c.thatswhy.b` (x): x-vorm gebruikt een lijdende vorm ('wat er gedaan is'), terwijl de tip juist zegt dat jij vertelt wat jij deed; de aoristus is genderneutraal.
+- `c.police.b` (m): 'You may ask for a lawyer' is een recht: volgens de eerdere bg-besluiten 'имаш право', niet 'можеш' (kan).
+- `c.police.b` (f): 'You may ask for a lawyer' is een recht: volgens de eerdere bg-besluiten 'имаш право', niet 'можеш' (kan).
+- `c.police.b` (x): 'You may ask for a lawyer' is een recht: volgens de eerdere bg-besluiten 'имаш право', niet 'можеш' (kan).
+- `be.c.police.w`: Het Engels zegt 'you react' en 'can give you'; de vertaling was onpersoonlijk ('er wordt geantwoord') en verborg wie het moet doen.
+- `be.c.login.s`: 'itsme code' werd alleen 'jouw itsme' (bekend patroon: het gaat om de code, zoals in be.c.bsn 'кода ти за itsme').
+- `kjn.u.basis.3`: 'may' (mag) stond als 'мога' (kan); toestemming moet anders klinken dan kunnen.
+
+**Vragen voor een moedertaalspreker** (niet veranderd):
+- `w.bijnaongeluk`: "почти злополука" (ook in s.nearmiss.3, c.nearmiss.b, c.nearmiss.p) is letterlijk uit het Engels; in c.unsafe.b is het eerder omschreven. Natuurlijk genoeg, of overal "инцидент без пострадали" / "на косъм от злополука"?
+- `c.lift.o1`: "a lift" staat hier als "повдигащо устройство", in w.hulpmiddel als "подемник". Gelijktrekken naar "подемник"?
+- `be.c.contract.o2`: "шефът може да те спре веднага" voor "the boss may stop you at once" (ontslaan): is "да те спре" duidelijk, of beter "да те освободи"?
+- `s.yesterday.1` (x): x-vorm "Вчера бях в болничен" (ook c.yesterday.a x) betekent eerder 'met ziekteverlof' dan 'ziek'. Goed genoeg als neutrale vorm?
+- `be.c.transit.b`: "В автобуса не може да платиш в брой": is dat gewone spreektaal, of beter "не можеш да платиш" / "не може да се плаща"?
+- `c.breaks.a`: "в дванадесет" naast "дванайсет" in de getallenles (w.twaalf, s.ninetotwelve.1): één vorm kiezen? (bekende open vraag)
+- `be.c.contract.p`: "Колко е моето предизвестие?" voor 'Hoe lang is mijn opzegtermijn?': natuurlijk, of "Колко дълго е предизвестието ми?"?
+- `s.complaint.1`: Hetzelfde Engels "I am sorry to hear that" staat hier als "Много съжалявам да го чуя" en in c.complaint.a als "Неприятно ми е да чуя това". Is "съжалявам да го чуя" natuurlijk Bulgaars of een letterlijke vertaling? Gelijktrekken?
+- `w.harnas`: "предпазният колан, сбруята": is "сбруя" (ook paardentuig) gangbaar voor een veiligheidsharnas op het werk, of alleen "предпазен колан"?
+- `c.evcar.a` (m): "Само Марк може да го прави" voor "Only Mark may do that": duidelijk genoeg als toestemming, of beter "Само Марк има право да го прави" (ook f en x)?
+- `c.siteday.a`: Hier en in c.planting.a en c.yard.a staat "Това/Този" (dit/deze) waar het Nederlands "het/de" heeft. Natuurlijk in het gesprekje, of liever "Дървото / Растението / Матракът"?
+- `c.sowing.a`: "Семето трябва да е на половин сантиметър": is "diep" duidelijk zonder "дълбочина" ("на половин сантиметър дълбочина")?
+- `c.email.p`: 'Скъпа Карин' voor 'Beste Karin' in een werkmail aan de leidinggevende: is 'Скъпа' niet te persoonlijk? Beter 'Здравейте, Карин'?
+- `c.police.b` (x): x-vorm 'Не се ли съгласяваш с решението в него?' (en c.police.s/.p 'Не се съгласявам'): natuurlijk, of beter 'Не приемаш ли решението?'
+- `be.s.placement.3`: 'Подписът ми още липсва в договора за стаж' voor 'Ik heb de stageovereenkomst nog niet getekend': natuurlijk genoeg als neutrale vorm?
+- `c.lastday.b` (x): x-vorm 'Има ли депозит (borg)?' voor 'Heb je borg betaald?': goed zo, of liever 'Плати ли депозит (borg)?' (aoristus, ook neutraal)?
+- `c.busyday`: 'поговорки' voor uitdrukkingen als 'een tandje bijzetten': past 'изрази' beter, of is 'поговорки' de gekozen term in dit onderdeel?
+- `be.c.boundaries.b` (m): 'you may not be punished' staat als 'не може да бъдеш наказан' (f idem, x 'никой не може да те накаже'). Sterk genoeg als recht, of liever 'нямат право да те накажат'?
+- `be.c.checkout.b`: 'You may not sell … this is the law' staat als 'Не можеш да продаваш'. Duidelijk als verbod, of liever 'Нямаш право да продаваш'?
+- `be.c.council`: 'who may vote' / 'You may vote' (ook .o1, .o2, .o3, .w) staat als 'може да гласува / можеш да гласуваш', terwijl be.c.council.p 'Имам ли право' heeft. Gelijktrekken naar 'има право'?
+- `c.stockcount.b`: 'Count a pallet by layers' staat als 'по редове' (rijen). Is 'ред' op de werkvloer gewoon voor een laag op een pallet, of liever 'пластове'?
+- `s.illness.1.past` (x): x-vorm 'Обадих се да съобщя за болест' voor 'Ik heb me ziek gemeld': natuurlijk, of beter 'Обадих се, че няма да дойда, защото се разболях'?
+- `be.c.placement.b`: 'Sick?' staat als 'Болест?' (ziekte?) om het geslacht te vermijden. Natuurlijk genoeg, of 'Разболя ли се?'
+
+### Spaans
+
+**Fout (A), verbeterd in 10 teksten:**
+- `w.geen`: Het weglatingsteken met spatie erna laat de app hier een tweede zin zien; het Engels is één zin.
+- `be.c.payslip.w`: Het Engels houdt het Nederlandse woord loonbrief, net als de titel en de andere regels van deze tip; hier was het vertaald.
+- `be.c.insurance.p`: 'hacerme socio' is mannelijk in een zin die ook vrouwen zeggen; 'apuntarme' is neutraal en past bij be.c.insurance.b.
+- `be.c.letters.w`: 'een datum waarvoor je moet reageren' werd 'een datum om te reageren': de termijn viel weg.
+- `w.tgt`: Het Engels zegt 'do not use it any more' (gebod); 'ya no se usa' is een beschrijving en kan ook 'is uit de mode' betekenen.
+- `c.busyday.b`: 'must never' werd 'nunca puede' (kan nooit); het is een regel: 'nunca debe'.
+- `be.s.jobends.3`: Het Engels houdt het Nederlandse woord 'ziekenfonds'; dat moet blijven staan.
+- `be.s.council.1`: Het Engels houdt het Nederlandse woord 'gemeente'; dat moet blijven staan, zoals in de titel be.l.council.
+- `be.w.gemeentehuis`: Het Nederlandse woord 'gemeente' uit het Engels viel weg, en 'town hall' zelf is gewoon 'el ayuntamiento'.
+- `be.c.council`: Het Engels houdt het Nederlandse woord "gemeente" in de titel; het moet erin blijven.
+
+**Vragen voor een moedertaalspreker** (niet veranderd):
+- `c.onetofour.q`: '¿Sois tres?' en ook c.onetofour.a.why, d.handsigns.q ('usáis') en c.lastday.a ('Os voy a echar de menos') gebruiken vosotros voor Nederlands 'jullie'. De afspraak is tú zonder vosotros: laten zo (Spanje als basis) of omzetten naar ustedes ('¿Son ustedes tres?')?
+- `c.lift.a.why`: Waarom-regel met vosotros: 'contáis hasta tres'. Beter 'cuentas hasta tres' (tú, zoals de andere waarom-regels)? Zelfde vraag voor c.howwasit.a.why 'lo que habéis hecho'.
+- `c.complaint.a`: 'Lamento oír eso.' klinkt als een vertaling van 'I am sorry to hear that'. Volgens de notities was de chat 'Lo siento mucho.'; s.complaint.1 heeft '¡Cuánto lo siento!'. Terug naar 'Lo siento mucho.'?
+- `be.c.contract.s`: Hier (en in be.c.illness.s) staan «» als aanhalingstekens, in alle andere situaties “”. Gelijktrekken naar “”?
+- `s.height.1`: 'los últimos peldaños' voor 'the top steps': is duidelijk dat de bovenste treden bedoeld zijn, of beter 'los peldaños de arriba del todo'? (Ook in c.height.b.)
+- `be.c.findwork.b`: 'tu empresa te declara a la seguridad social' (Dimona): natuurlijk, of beter 'te da de alta en la seguridad social' (Spanje)? Ook be.c.permit.b 'declararte'.
+- `be.c.jobends.b`: 'La vivienda o una furgoneta de la agencia pueden terminar al mismo tiempo': een busje 'eindigt' niet; beter 'Puedes perder al mismo tiempo la vivienda o la furgoneta de la agencia'?
+- `c.boundaries.s` (x): Is 'te dice que tienes “buena pinta”' een natuurlijke neutrale vorm voor 'says you look pretty'? Het kan ook als 'je ziet er gezond/smakelijk uit' klinken. Beter bv. 'te dice cosas sobre tu físico' of 'te dice que estás “muy bien”'?
+- `c.askwhy.b`: 'it shows that you think along' staat als 'muestra que piensas en el trabajo' (= je denkt aan het werk). Beter 'muestra que te implicas' of 'que aportas ideas'?
+- `c.lostchild.a.why`: 'Un padre preocupado' voor 'a worried parent': begrijpt de lezer dat het ook een moeder kan zijn, of liever 'Un padre o una madre con miedo'?
+- `c.lastday.b`: 'Un gracias corto deja un buen recuerdo': natuurlijk genoeg, of liever 'Dar las gracias deja un buen recuerdo'?
+- `w.linnenkamer`: 'la lencería' (linnenkamer, ook l.linen 'En la lencería') betekent voor veel lezers damesondergoed. Liever 'el cuarto de la ropa (lencería)' of 'la sala de ropa blanca'?
+- `be.c.boundaries.s` (x): x-vorm "te dice que tienes “buena pinta”": klinkt dat bij een persoon natuurlijk, of te grappig/vreemd? Beter iets als "te dice cosas sobre tu físico"?
+- `c.festival.p`: "Manden al equipo de primeros auxilios" (ustedes) via de radio: natuurlijk in Spanje, of liever "Que venga el equipo de primeros auxilios"?
+- `c.campsite.s`: "se quejan contigo" is eerder Latijns-Amerikaans; in Spanje "se te quejan" / "se quejan a ti". Laten zo (begrijpelijk voor beide)?
+- `be.c.review.b`: Mentor heet in be.c.placement.b "tu mentor (mentor)" en in be.c.review.b/.s/.w "tutor de empresa". Eén term kiezen? (En "(mentor)" achter "mentor" is dubbel.)
+- `c.lostfound.w`: "lost property" = "un objeto encontrado"; is "objetos perdidos" (het gewone woord in Spanje) duidelijker?
+
+### Portugees
+
+**Fout (A), verbeterd in 5 teksten:**
+- `be.c.bsn`: Het Engels houdt 'rijksregisternummer' in het Nederlands; de vertaling had het vertaald.
+- `be.c.bsn.w`: Het Nederlandse woord 'rijksregisternummer' uit het Engels was weggevallen.
+- `be.c.payslip.w`: Het Nederlandse woord 'loonbrief' uit het Engels was vertaald als 'recibo de vencimento'.
+- `be.s.council.1`: Het Engels noemt 'gemeente' in het Nederlands; dat woord moet blijven, zoals in be.l.council en be.c.council.b.
+- `be.w.gemeentehuis`: Het Engels zegt 'the gemeente’s building'; het Nederlandse woord gemeente was weggevallen.
+
+**Teruggestuurd door de tweede lezer** (oude tekst blijft):
+- `be.c.boundaries.o1`: De oude tekst was goed: 'o que acontece' past ook bij gedrag dat steeds terugkomt.
+
+**Vragen voor een moedertaalspreker** (niet veranderd):
+- `c.lift.o1`: 'Step' (opstapje) is nu 'um banquinho' (een krukje). Een krukje is geen veilig opstapje; is 'um escadote pequeno' of 'um estribo' beter?
+- `s.haveandbe.2`: 'Boss/baas' is volgens de afspraak 'o patrão', maar hier en in s.onetofour.2, be.c.contract.s/.o2 en be.c.illness.s/.o2 staat 'o chefe' (dat ook leidinggevende is). Gelijktrekken, of is 'chefe' hier natuurlijker?
+- `c.lift.a.why`: 'contam até três para levantarem' kan als 'zij tellen' gelezen worden; het Engels zegt 'you count'. Duidelijk genoeg als 'jullie', of liever 'e contas até três para levantarem ao mesmo tempo'?
+- `be.s.health.3`: 'Eu denuncio isso à inspeção' voor 'I report it': elders is melden 'comunicar'. Is 'denunciar' hier goed (een overtreding melden), of te zwaar voor de lezer?
+- `be.c.accident.b`: 'todos os acidentes, também os pequenos' en in be.c.gethelp.w 'também sem papéis válidos': natuurlijker als 'mesmo os pequenos' / 'mesmo sem papéis válidos'?
+- `c.bike.a`: 'Vou de bicicleta' voor 'I come by bike' (op het werk gezegd): liever 'Venho de bicicleta'?
+- `s.handscanner.2`: 'Posso escrevê-lo à mão?' voor 'handmatig intypen': leest dit als met een pen schrijven? Is 'Posso introduzir o código à mão?' of 'Posso teclar o código?' duidelijker?
+- `be.w.waarderen`: 'fazer reconhecer (um diploma)' klinkt wat stijf; is 'pedir o reconhecimento (de um diploma)' gewoner in Portugal?
+- `be.w.uitchecken`: 'o passe (assinatura)': is 'assinatura' voor een abonnement op de trein begrijpelijk, of verwart het (handtekening/tijdschrift)? Alleen 'o passe' volstaat misschien.
+- `c.askwhy.b`: 'mostra que pensas no trabalho' voor 'think along' (meedenken): komt de betekenis 'je denkt mee, je doet mee' over, of is 'mostra que estás interessado' / 'que participas' beter?
+- `be.s.details.3`: 'Este formulário é para FOD Financiën' zonder lidwoord: natuurlijk, of beter 'para a FOD Financiën' / 'para o FOD Financiën'?
+- `c.apk.s`: 'Faça só com que passe.' voor 'Just make sure it passes': natuurlijk Europees Portugees, of beter 'Trate lá de que passe' / 'Faça com que passe, e pronto'? (ook be.c.apk.s)
+- `be.c.respect.b`: Pesten staat er als 'bullying (pesten)', maar de preventieadviseur is 'especialista em assédio' (ook be.c.boundaries.b). Eén woord kiezen? 'bullying' is in Portugal vooral schooltaal, 'assédio' alleen kan als seksuele intimidatie lezen.
+- `c.stockcount.o3`: 'Escreves 39, a meio.' voor 'Write 39, in the middle': duidelijk, of beter 'Escreves 39, um meio-termo'?
+- `s.privacy.2.past`: 'Passei a informação à enfermeira': verpleegkundige is vrouwelijk gemaakt. Goed zo als gewone keuze, of liever neutraal (bv. 'à equipa de enfermagem')?
+- `c.themepark.o2`: 'Deixas ir' (ook c.themepark.o3) zonder voorwerp: natuurlijk genoeg, of beter 'Deixa-lo ir' / 'Deixas o rapaz ir'?
+- `ui.cueLipsRelaxed`: Lippen 'relaxados': in Portugal kan 'relaxado' ook 'slordig' betekenen. Is 'descontraídos' beter?
+
+### Duits
+
+**Fout (A), verbeterd in 8 teksten:**
+- `be.c.bsn`: Het Nederlandse woord rijksregisternummer (Engels houdt het Nederlands) was wegvertaald; na de dubbele punt volgt een hele zin, dus hoofdletter.
+- `be.c.bsn.w`: Het Nederlandse woord rijksregisternummer was wegvertaald (nu met Duitse uitleg erbij); "Leistungen" alleen is vaag voor uitkeringen.
+- `be.c.payslip.w`: Het Nederlandse woord loonbrief (staat zo in het Engels) was wegvertaald als Lohnabrechnung.
+- `be.c.extra.o3`: "13. Monatsgehalt" wordt door de zinssplitser in twee zinnen geknipt (Engels: één zin); getal uitgeschreven.
+- `be.c.kids.b`: "Deshalb darf dein Arbeitgeber dir nicht kündigen" leest als: hij mag je helemaal niet ontslaan; het Engels zegt: niet ontslaan omdat je zwanger bent.
+- `w.laag`: "Kartons übereinander" is een stapel, geen laag; het Engels zegt één niveau dozen.
+- `c.themepark.p`: "mag niet / not allowed" werd "gaat niet" (kan niet): het verbod verdween.
+- `be.c.feelwell.b`: Engels "may" (recht) werd "kannst"; bij een recht hoort "darfst".
+
+**Vragen voor een moedertaalspreker** (niet veranderd):
+- `be.c.extra.b`: 'deiner paritair comité' (ook be.c.harvest.b 'die paritair comité 145') is vrouwelijk; in het Duits is het Komitee onzijdig. Liever 'deines paritair comité' / 'das paritair comité'?
+- `be.c.kids.b`: 'Bekommt deine Partnerin ein Baby?' voor 'your partner': goed zo voor de meeste lezers, of neutraal 'Bekommt dein Partner oder deine Partnerin ein Baby?' (zoals de vraag bij c.special.b)?
+- `be.c.ww.b`: De RVA is in het Duits nu vrouwelijk (der/die RVA). Is onzijdig ('das RVA', zoals 'das Amt') natuurlijker? Dan ook be.c.kids.b en be.c.letters.b.
+- `w.onveilig`: 'unsicher' kan ook 'onzeker' betekenen. Duidelijk genoeg voor 'onveilig', of beter 'unsicher, gefährlich'?
+- `be.c.permit.w`: 'Deine Begleitung beim Agentschap' voor 'your guide': leest dat als een persoon (begeleider), of beter 'Deine Ansprechperson beim Agentschap'?
+- `w.op`: "alle (nichts mehr da)" voor "op" (en "fast alle" in s.buffet.1) is spreektaal uit Noord-Duitsland en kan als "allemaal" gelezen worden. Beter "aufgebraucht, leer (nichts mehr da)"?
+- `be.w.zorgtoeslag`: Is "die erhöhte Kostenerstattung" de gangbare Duitse naam in België voor de verhoogde tegemoetkoming, of is "die erhöhte Kostenbeteiligung" / "der Vorzugstarif" beter?
+- `c.evcar.a.why`: "ein oranges Kabel" is spreektaal; c.evcar.q heeft "dieses orange Kabel". Gelijktrekken naar "orangefarbenes" of laten zo?
+- `c.bodylang.b`: "Wenn ihr miteinander redet, stehen die Leute ..." mengt "ihr" en "die Leute". Natuurlijk genoeg, of beter "Beim Reden stehen die Leute meistens etwa eine Armlänge voneinander entfernt."?
+- `c.hours.b`: De vertaling voegt toe '– wie „halb acht“ im Deutschen' (staat niet in het Engels). Handig voor Duitstaligen, zoals bij c.mustmay.b: laten staan?
+- `be.c.feelwell.o1`: In de Belgische tips staan de antwoordopties vaak beschrijvend ('Du sagst es ...'), in de andere tips en in be.c.placement gebiedend ('Sag es ...'). Gelijktrekken naar de gebiedende wijs, zoals het Engels? (ook be.c.details, be.c.aihelp, be.c.aiprivate, be.c.review, be.c.login, be.c.police)
+- `c.freezer.p`: 'Bleibt weg!' (meervoud) voor NL 'Blijf weg!': goed omdat je het tegen anderen roept, of liever 'Bleib weg!'?
+- `c.mealtime.b`: 'Lass Kinder sitzen, während sie essen und trinken, nie gehen oder rennen.' Natuurlijk genoeg, of beter 'Lass Kinder beim Essen und Trinken sitzen, nie herumlaufen oder rennen.'?
+- `c.homecare.o3`: Gebiedende wijs van klingeln: hier 'Klingel', in c.housecall.b 'Klingle'. Allebei goed; gelijktrekken?
+- `be.c.doctor.b`: 'Bereitschaftsarzt (huisartsenwachtpost)': duidelijk genoeg, of beter de vaste term 'Hausarzt-Notdienst' zoals voor de Nederlandse huisartsenpost?
 
 ## Kritische controle 2 november 2026, ronde 2: woorden, zinnen en gesprekjes
 

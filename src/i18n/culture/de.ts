@@ -86,22 +86,22 @@ const t: CultureTranslation = {
     'c.notyet.o3': 'Sag „ja“ und hoffe, dass es gut geht.',
     'c.notyet.w': 'Ein Gabelstapler ohne Einweisung ist gefährlich, für dich und für andere. Nach einer Einweisung oder nach anderer Arbeit zu fragen ist normal, auch wenn viel los ist.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift': "Zu schwer? Bitte um Hilfe", // nieuw, nalezen
-    'c.lift.b': "Falsches Heben ist eine häufige Ursache für Rückenschmerzen bei der Arbeit. Beug die Knie, halte den Rücken gerade und die Last nah am Körper. Verdreh dich nicht: Dreh dich mit den Füßen. Es gibt kein Gewicht, das immer sicher ist: Auch ein leichter Karton kann deinem Rücken schaden, wenn du ihn oft hebst. Zu schwer oder zu groß? Nimm einen Wagen oder ein anderes Hilfsmittel, oder heb ihn mit jemandem zusammen. Die Firma muss dir bei Bedarf Hilfsmittel geben und dir erklären, wie du richtig hebst.", // nieuw, nalezen
-    'c.lift.p': "Das ist zu schwer für mich allein. Wer hilft mal kurz?", // nieuw, nalezen
-    'c.lift.s': "Ein schwerer Karton muss auf ein hohes Regal. Du hast es eilig, und niemand ist in der Nähe. Was machst du?", // nieuw, nalezen
-    'c.lift.o1': "Warte auf einen Kollegen, oder nimm einen Tritt oder ein Hebegerät.", // nieuw, nalezen
-    'c.lift.o2': "Heb ihn schnell allein: Es ist nur ein Karton.", // nieuw, nalezen
-    'c.lift.o3': "Drück ihn von unten über deinen Kopf nach oben.", // nieuw, nalezen
-    'c.lift.w': "Ein einziges falsches Heben kann deinem Rücken wochenlang schaden. Eine Minute auf Hilfe zu warten ist schneller, als krankgeschrieben zu sein.", // nieuw, nalezen
-    'c.nearmiss': "Melden ist kein Petzen", // nieuw, nalezen
-    'c.nearmiss.b': "Viele Firmen wollen von jedem Beinahe-Unfall erfahren: wenn es fast schiefging, aber niemand verletzt wurde. Du sagst es deinem Vorgesetzten, oder du füllst ein Formular oder eine App aus. Es geht nicht um Schuld. Die Firma will wissen, was schiefgehen kann, damit sie es beheben kann, bevor sich jemand verletzt. Warne zuerst die Leute in der Nähe. Melde es dann.", // nieuw, nalezen
-    'c.nearmiss.p': "Wo kann ich einen Beinahe-Unfall melden?", // nieuw, nalezen
-    'c.nearmiss.s': "Ein Kollege stolpert über ein Kabel und fällt fast hin. Er lacht: „Niks aan de hand.“ Was machst du?", // nieuw, nalezen
-    'c.nearmiss.o1': "Räum das Kabel weg und sag es deinem Vorgesetzten.", // nieuw, nalezen
-    'c.nearmiss.o2': "Lach mit ihm: Niemand wurde verletzt.", // nieuw, nalezen
-    'c.nearmiss.o3': "Sag dem Chef, dass dein Kollege nicht aufpasst.", // nieuw, nalezen
-    'c.nearmiss.w': "Beim nächsten Mal kann jemand wirklich hinfallen. In der Meldung geht es um das Kabel, nicht um deinen Kollegen: damit die Firma es sicher machen kann.", // nieuw, nalezen
+    'c.lift': "Zu schwer? Bitte um Hilfe", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.b': "Falsches Heben ist eine häufige Ursache für Rückenschmerzen bei der Arbeit. Beug die Knie, halte den Rücken gerade und die Last nah am Körper. Verdreh dich nicht: Dreh dich mit den Füßen. Es gibt kein Gewicht, das immer sicher ist: Auch ein leichter Karton kann deinem Rücken schaden, wenn du ihn oft hebst. Zu schwer oder zu groß? Nimm einen Wagen oder ein anderes Hilfsmittel, oder heb ihn mit jemandem zusammen. Die Firma muss dir bei Bedarf Hilfsmittel geben und dir erklären, wie du richtig hebst.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.p': "Das ist zu schwer für mich allein. Wer kann mir kurz helfen?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.lift.s': "Ein schwerer Karton muss auf ein hohes Regal. Du hast es eilig, und niemand ist in der Nähe. Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o1': "Warte auf einen Kollegen, oder nimm einen Tritt oder ein Hebegerät.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o2': "Heb ihn schnell allein: Es ist nur ein Karton.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o3': "Drück ihn von unten über deinen Kopf nach oben.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.w': "Ein einziges falsches Heben kann deinem Rücken wochenlang schaden. Eine Minute auf Hilfe zu warten ist schneller, als krankgeschrieben zu sein.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss': "Melden ist kein Petzen", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.b': "Viele Firmen wollen von jedem Beinahe-Unfall erfahren: wenn es fast schiefging, aber niemand verletzt wurde. Du sagst es deinem Vorgesetzten, oder du füllst ein Formular oder eine App aus. Es geht nicht um Schuld. Die Firma will wissen, was schiefgehen kann, damit sie es beheben kann, bevor sich jemand verletzt. Warne zuerst die Leute in der Nähe. Melde es dann.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.p': "Wo kann ich einen Beinahe-Unfall melden?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.s': "Ein Kollege stolpert über ein Kabel und fällt fast hin. Er lacht: „Niks aan de hand.“ Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o1': "Räum das Kabel weg und sag es deinem Vorgesetzten.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o2': "Lach mit ihm: Niemand wurde verletzt.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o3': "Sag dem Chef, dass dein Kollege nicht aufpasst.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.w': "Beim nächsten Mal kann jemand wirklich hinfallen. In der Meldung geht es um das Kabel, nicht um deinen Kollegen: damit die Firma es sicher machen kann.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct': 'Direkt ist nicht unhöflich',
     'c.direct.b': 'Niederländische Kollegen sagen Dinge oft sehr direkt, zum Beispiel „Dat is fout“ oder „Doe het zo“. Meistens meinen sie es nicht unhöflich. Du darfst auch direkt sein, solange du freundlich bleibst.',
     'c.direct.p': 'Okay, wie muss es dann gemacht werden?',
@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'Ich bin mit dieser Aufgabe fertig.',
     's.task.3': 'Können Sie es noch einmal zeigen?',
     'd.task.q': 'Bist du fertig?',
-    'd.task.a': 'Fast. Ich brauche noch fünf Minuten.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'd.task.a': 'Fast. Ich brauche noch fünf Minuten.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.clear': 'Kurz und klar', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'kurz', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'klar, deutlich', // nieuw, nalezen // nagelezen AI 28 nov
@@ -256,35 +256,35 @@ const t: CultureTranslation = {
     'w.bedoelen': "meinen", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "also (um zu prüfen, was du gehört hast)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "nachfragen (bis es klar ist)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Ich muss also zuerst die Kartons zählen und dann einpacken?", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.listen.1': "Ich muss also zuerst die Kartons zählen und dann einpacken?", // nieuw, nalezen // nagelezen AI 15 dec
     's.listen.2': "Was meinst du mit diesem Wort?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Entschuldigung, red ruhig zu Ende.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Morgen fängst du schon um vier an.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "Wirklich? Oder war das ein Witz?", // nieuw, nalezen // nagelezen AI 28 nov
-    'l.bodylang': "Körpersprache", // nieuw, nalezen
-    'w.handgeven': "die Hand geben", // nieuw, nalezen
-    'w.knikken': "nicken", // nieuw, nalezen
-    'w.glimlachen': "lächeln", // nieuw, nalezen
-    'w.armenoverelkaar': "die Arme verschränkt", // nieuw, nalezen
-    'w.serieus': "ernst (ein ernstes Gesicht)", // nieuw, nalezen
-    'w.lichaamstaal': "die Körpersprache", // nieuw, nalezen
-    's.bodylang.1': "Ich schaue dich an, weil ich zuhöre.", // nieuw, nalezen
-    's.bodylang.2': "Ich schaue ernst, aber ich bin nicht wütend.", // nieuw, nalezen
-    's.bodylang.3': "Ich gebe ihr die Hand und sage meinen Namen.", // nieuw, nalezen
-    'd.bodylang.q': "Bist du wütend?", // nieuw, nalezen
-    'd.bodylang.a': "Nein, gar nicht. Ich denke nur kurz nach.", // nieuw, nalezen
-    'l.handsigns': "Handzeichen bei der Arbeit", // nieuw, nalezen
-    'w.gebaar': "das Handzeichen, die Geste", // nieuw, nalezen
-    'w.duimomhoog': "Daumen hoch (okay, alles gut)", // nieuw, nalezen
-    'w.zwaaien': "winken", // nieuw, nalezen
-    'w.verstaan': "verstehen (hören, was jemand sagt)", // nieuw, nalezen
-    'w.omhoog': "nach oben, hoch", // nieuw, nalezen
-    'w.omlaag': "nach unten, runter", // nieuw, nalezen
-    's.handsigns.1': "Hier ist es sehr laut. Wir reden mit Handzeichen.", // nieuw, nalezen
-    's.handsigns.2': "Ich verstehe dich nicht. Kannst du es mir zeigen?", // nieuw, nalezen
-    's.handsigns.3': "Hand hoch heißt Stopp. Daumen hoch heißt: alles gut.", // nieuw, nalezen
-    'd.handsigns.q': "Welche Handzeichen benutzt ihr hier?", // nieuw, nalezen
-    'd.handsigns.a': "Hand hoch heißt Stopp. Den Rest zeige ich dir gleich.", // nieuw, nalezen
+    'l.bodylang': "Körpersprache", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handgeven': "die Hand geben", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knikken': "nicken", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.glimlachen': "lächeln", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.armenoverelkaar': "die Arme verschränkt", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.serieus': "ernst (ein ernstes Gesicht)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lichaamstaal': "die Körpersprache", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.1': "Ich schaue dich an, weil ich zuhöre.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.2': "Ich schaue ernst, aber ich bin nicht wütend.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.3': "Ich gebe ihr die Hand und sage meinen Namen.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.q': "Bist du wütend?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.a': "Nein, gar nicht. Ich denke nur kurz nach.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handsigns': "Handzeichen bei der Arbeit", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebaar': "das Handzeichen, die Geste", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.duimomhoog': "Daumen hoch (okay, alles gut)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zwaaien': "winken", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verstaan': "verstehen (hören, was jemand sagt)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omhoog': "nach oben, hoch", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlaag': "nach unten, runter", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.1': "Hier ist es sehr laut. Wir reden mit Handzeichen.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.2': "Ich verstehe dich nicht. Kannst du es mir zeigen?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.3': "Hand hoch heißt Stopp. Daumen hoch heißt: alles gut.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.q': "Welche Handzeichen benutzt ihr hier?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a': "Hand hoch heißt Stopp. Den Rest zeige ich dir gleich.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.calm': "Ruhig bleiben", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "nachdenken (über etwas)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "atmen", // nieuw, nalezen // nagelezen AI 28 nov
@@ -337,22 +337,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "Fang sofort an zu reden, damit du es nicht vergisst.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "Nick zu allem und frag nichts.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "Wenn sie fertig ist, kennst du die ganze Aufgabe. Wenn du es wiederholst, zeigst du, dass du zugehört hast, und sie kann dich noch korrigieren.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.bodylang': "Dein Körper redet mit", // nieuw, nalezen
-    'c.bodylang.b': "Hier sind ein kurzer Händedruck und ein Lächeln eine normale Begrüßung. Schau die Person an, die mit dir spricht: Das zeigt, dass du zuhörst. Ein Nicken bedeutet „Ich höre dich“. Es bedeutet nicht „Ich habe es verstanden“. Nicht sicher? Sag es. Verschränkte Arme oder ein ernstes Gesicht bedeuten meistens nicht, dass jemand wütend ist. Vielleicht ist der Person kalt, oder sie ist müde oder denkt nach. Nicht sicher? Frag: „Is er iets?“ Wenn ihr miteinander redet, stehen die Leute meistens etwa eine Armlänge voneinander entfernt.", // nieuw, nalezen
-    'c.bodylang.p': "Ich nicke, aber ich verstehe es noch nicht.", // nieuw, nalezen
-    'c.bodylang.s': "Ein Kollege steht mit verschränkten Armen da und lächelt nicht. Ist er wütend auf dich? Was machst du?", // nieuw, nalezen
-    'c.bodylang.o1': "Frag: „Is er iets?“", // nieuw, nalezen
-    'c.bodylang.o2': "Geh ihm den ganzen Tag aus dem Weg.", // nieuw, nalezen
-    'c.bodylang.o3': "Schau wütend zurück.", // nieuw, nalezen
-    'c.bodylang.w': "Verschränkte Arme und ein ernstes Gesicht bedeuten oft nichts. Vielleicht ist ihm kalt oder er denkt nach. Wenn du fragst, weißt du es.", // nieuw, nalezen
-    'c.handsigns': "Mit den Händen reden", // nieuw, nalezen
-    'c.handsigns.b': "Wo es laut ist oder wenn du Gehörschutz trägst, reden die Leute mit den Händen. Eine offene Hand nach oben bedeutet Stopp. Eine Hand, die zu dir hin winkt, bedeutet: Komm. Eine flache Hand, die sich langsam nach unten bewegt, bedeutet langsamer. Ein Daumen nach oben bedeutet okay, alles gut. Eine Hand hinter dem Ohr bedeutet: Ich verstehe dich nicht. In manchen Ländern ist ein Daumen nach oben unhöflich. Hier bedeutet er: gut. Jeder Betrieb kann eigene Zeichen haben, zum Beispiel für den Kran. Frag, welche Zeichen hier gelten. Du weißt nicht genau, was ein Zeichen bedeutet? Bleib stehen und frag nach.", // nieuw, nalezen
-    'c.handsigns.p': "Welches Handzeichen bedeutet Stopp?", // nieuw, nalezen
-    'c.handsigns.s': "Ein Gabelstaplerfahrer hebt dir eine offene Hand entgegen. Was machst du?", // nieuw, nalezen
-    'c.handsigns.o1': "Bleib stehen und warte.", // nieuw, nalezen
-    'c.handsigns.o2': "Wink zurück und geh weiter.", // nieuw, nalezen
-    'c.handsigns.o3': "Geh schnell vorbei, aus dem Weg.", // nieuw, nalezen
-    'c.handsigns.w': "Eine offene Hand nach oben bedeutet Stopp. Der Fahrer sieht vielleicht etwas, das du nicht siehst. Warte, bis er dir zeigt, dass du weitergehen kannst.", // nieuw, nalezen
+    'c.bodylang': "Dein Körper redet mit", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.b': "Hier sind ein kurzer Händedruck und ein Lächeln eine normale Begrüßung. Schau die Person an, die mit dir spricht: Das zeigt, dass du zuhörst. Ein Nicken bedeutet „Ich höre dich“. Es bedeutet nicht „Ich habe es verstanden“. Nicht sicher? Sag es. Verschränkte Arme oder ein ernstes Gesicht bedeuten meistens nicht, dass jemand wütend ist. Vielleicht ist der Person kalt, oder sie ist müde oder denkt nach. Nicht sicher? Frag: „Is er iets?“ Wenn ihr miteinander redet, stehen die Leute meistens etwa eine Armlänge voneinander entfernt.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.p': "Ich nicke, aber ich verstehe es noch nicht.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.s': "Ein Kollege steht mit verschränkten Armen da und lächelt nicht. Ist er wütend auf dich? Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o1': "Frag: „Is er iets?“", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o2': "Geh ihm den ganzen Tag aus dem Weg.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o3': "Schau wütend zurück.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.w': "Verschränkte Arme und ein ernstes Gesicht bedeuten oft nichts. Vielleicht ist ihm kalt oder er denkt nach. Wenn du fragst, weißt du es.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns': "Mit den Händen reden", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.b': "Wo es laut ist oder wenn du Gehörschutz trägst, reden die Leute mit den Händen. Eine offene Hand nach oben bedeutet Stopp. Eine Hand, die zu dir hin winkt, bedeutet: Komm. Eine flache Hand, die sich langsam nach unten bewegt, bedeutet langsamer. Ein Daumen nach oben bedeutet okay, alles gut. Eine Hand hinter dem Ohr bedeutet: Ich kann dich nicht hören. In manchen Ländern ist ein Daumen nach oben unhöflich. Hier bedeutet er: gut. Jeder Betrieb kann eigene Zeichen haben, zum Beispiel für den Kran. Frag, welche Zeichen hier gelten. Du weißt nicht genau, was ein Zeichen bedeutet? Bleib stehen und frag nach.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.handsigns.p': "Welches Handzeichen bedeutet Stopp?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.s': "Ein Gabelstaplerfahrer hebt dir eine offene Hand entgegen. Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o1': "Bleib stehen und warte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o2': "Wink zurück und geh weiter.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o3': "Geh schnell vorbei, aus dem Weg.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.w': "Eine offene Hand nach oben bedeutet Stopp. Der Fahrer sieht vielleicht etwas, das du nicht siehst. Warte, bis er dir zeigt, dass du weitergehen kannst.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.calm': "Bleib ruhig, auch wenn es schwer ist", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "Jeder wird mal wütend, auch bei der Arbeit. Ist jemand wütend auf dich? Hör zuerst zu und bleib ruhig. Du musst nicht sofort antworten: „Mag ik even nadenken?“ Wirst du selbst wütend? Atme langsam und sag: „Kunnen we straks praten?“ Redet dann, wenn ihr beide ruhig seid. Sehr viel los? Frag, was zuerst gemacht werden muss. Schreien, Drohungen oder Schubsen sind bei der Arbeit nie in Ordnung. Sag Stopp und sag es deinem Vorgesetzten (mehr in den Lektionen „Respekt für alle“ und „Grenzen überschreiten“).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "Ich glaube, das ist ein Missverständnis.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -545,7 +545,7 @@ const t: CultureTranslation = {
     'd.appraisal.a': "Ich möchte gern meinen Staplerschein machen.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.appraisal': "Dein Gespräch: vorbereiten, durchlesen", // nieuw, nalezen // nagelezen AI 28 nov
     'c.appraisal.b': "Viele Firmen führen ein- oder zweimal im Jahr ein Gespräch über deine Arbeit. In einem Mitarbeitergespräch (functioneringsgesprek) sprecht ihr miteinander: was gut läuft, was besser sein kann und was du lernen willst. In einem Beurteilungsgespräch (beoordelingsgesprek) beurteilt dein Vorgesetzter deine Arbeit. Das kann für deinen Lohn oder für einen neuen Vertrag zählen. Bereite das Gespräch vor: Schreib auf, was gut läuft, was schwer ist und was du lernen willst. Du darfst nach einem Kurs oder einer Schulung fragen. Am Ende macht ihr Vereinbarungen (afspraken), oft in einem kurzen Bericht. Lies ihn gut durch, bevor du unterschreibst, und bitte um eine Kopie. Bist du nicht einverstanden? Unterschreib „voor gezien“ (zur Kenntnis genommen), nicht „voor akkoord“ (einverstanden), und schreib deine eigene Sicht auf. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.appraisal.p': "Ich unterschreibe „zur Kenntnis genommen“, nicht „einverstanden“.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.appraisal.p': "Ich unterschreibe „zur Kenntnis genommen“, nicht „einverstanden“.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.appraisal.s': "Nach deinem Beurteilungsgespräch bekommst du den Bericht zum Unterschreiben. Ein Punkt darin stimmt deiner Meinung nach nicht. Was machst du?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.appraisal.o1': "Unterschreib „voor gezien“, und schreib deine Sicht auf.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.appraisal.o2': "Unterschreib schnell „voor akkoord“, damit es erledigt ist.", // nieuw, nalezen // nagelezen AI 28 nov

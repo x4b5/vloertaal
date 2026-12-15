@@ -18,9 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Consigo perguntar a quem me devo apresentar.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Consigo dizer que não percebo.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Consigo pedir a alguém que fale mais devagar.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "Consigo perceber e dizer os números até vinte.", // nieuw, nalezen
-    'kjn.u.basis.2': "Consigo dizer quem sou e o que tenho.", // nieuw, nalezen
-    'kjn.u.basis.3': "Consigo dizer o que tenho de fazer, o que posso e o que quero.", // nieuw, nalezen
+    'kjn.u.basis.1': "Consigo perceber e dizer os números até vinte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.2': "Consigo dizer quem sou e o que tenho.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.3': "Consigo dizer o que tenho de fazer, o que posso e o que quero.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.do.1': "Consigo perceber uma instrução curta, como «Zet het neer».", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "Consigo dizer que acabei uma tarefa.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Consigo pedir a alguém que escreva ou me mostre.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -34,13 +34,13 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "Consigo perceber um aviso como «Pas op!».", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Consigo dizer que ainda não aprendi uma coisa.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "Consigo pedir ajuda quando uma coisa é pesada demais.", // nieuw, nalezen
+    'kjn.u.safety.3': "Consigo pedir ajuda quando uma coisa é pesada demais.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.1': "Consigo perguntar onde está o extintor.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Consigo comunicar um acidente.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Consigo dizer que experiência tenho.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.2': "Consigo falar de mim numa entrevista de emprego.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.contract.1': "Consigo perguntar quantas horas trabalho por semana.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.contract.2': "Consigo perguntar se o meu contrato é a termo ou sem termo.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.contract.2': "Consigo perguntar se o meu contrato é a termo ou sem termo.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.contract.3': "Consigo dizer quando posso e quando não posso trabalhar.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.grow.1': "Consigo dizer que diplomas e certificados tenho.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.grow.2': "Consigo dizer o que faço bem.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -164,7 +164,7 @@ const t: CultureTranslation = {
     'kjn.u.collection.1': "Consigo ajudar o motorista a fazer marcha-atrás.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.collection.2': "Consigo dizer que um contentor de lixo está pesado demais.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.recycling.1': "Consigo dizer a um visitante para onde vai o lixo dele.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.recycling.2': "Consigo dizer que a prensa está encravada.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.recycling.2': "Consigo dizer que a prensa está encravada.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.toddlers.1': "Consigo dizer que vou mudar a fralda a uma criança.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.toddlers.2': "Consigo perguntar se uma criança já está a dormir.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.daycare.1': "Consigo contar a um pai ou a uma mãe como correu o dia.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -184,7 +184,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "Consigo reconhecer algumas palavras sobre sinais de segurança e fogo.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Consigo perguntar se um produto é tóxico.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "Consigo pedir a um colega que segure a escada.", // nieuw, nalezen
+    'kjn.u.safework.3': "Consigo pedir a um colega que segure a escada.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Consigo dizer que a pressão está alta demais.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Consigo contar na passagem de turno o que aconteceu.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -195,34 +195,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "Consigo dizer que não conduzo um empilhador retrátil sem formação.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Consigo perguntar quanto é preciso pôr de uma matéria-prima.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': "Consigo dizer o que fiz.", // nieuw, nalezen
-    'kjn.u.past.2': "Consigo contar o que aconteceu.", // nieuw, nalezen
+    'kjn.u.past.1': "Consigo dizer o que fiz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "Consigo contar o que aconteceu.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': { m: "Consigo dizer porque é que estou atrasado.", f: "Consigo dizer porque é que estou atrasada.", x: "Consigo dizer porque é que chego tarde." }, // nieuw, nalezen
-    'kjn.u.reason.2': "Consigo perguntar porque é que uma coisa tem de ser feita.", // nieuw, nalezen
+    'kjn.u.reason.1': { m: "Consigo dizer porque é que estou atrasado.", f: "Consigo dizer porque é que estou atrasada.", x: "Consigo dizer porque é que chego tarde." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "Consigo perguntar porque é que uma coisa tem de ser feita.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "Consigo indicar o caminho a um visitante.", // nieuw, nalezen
-    'kjn.u.customers.2': "Consigo reagir com calma quando um cliente se queixa.", // nieuw, nalezen
+    'kjn.u.customers.1': "Consigo indicar o caminho a um visitante.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "Consigo reagir com calma quando um cliente se queixa.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "Consigo dizer que um bebedouro está estragado.", // nieuw, nalezen
-    'kjn.u.livestock.2': "Consigo perguntar que vaca está a tomar medicamentos.", // nieuw, nalezen
-    'kjn.u.animalcare.1': "Consigo dizer o que vejo num animal doente.", // nieuw, nalezen
-    'kjn.u.animalcare.2': "Consigo contar a um dono como correu.", // nieuw, nalezen
+    'kjn.u.livestock.1': "Consigo dizer que um bebedouro está estragado.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "Consigo perguntar que vaca está a tomar medicamentos.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "Consigo dizer o que vejo num animal doente.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "Consigo contar a um dono como correu.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "Consigo perguntar a um hóspede quando posso fazer o quarto.", // nieuw, nalezen
-    'kjn.u.hotel.2': "Consigo dizer onde encontrei uma coisa.", // nieuw, nalezen
-    'kjn.u.recreation.1': "Consigo explicar com simpatia a um visitante que uma coisa não é permitida.", // nieuw, nalezen
-    'kjn.u.recreation.2': "Consigo dizer o que uma criança tem vestido.", // nieuw, nalezen
+    'kjn.u.hotel.1': "Consigo perguntar a um hóspede quando posso fazer o quarto.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': "Consigo dizer onde encontrei uma coisa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "Consigo explicar com simpatia a um visitante que uma coisa não é permitida.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.2': "Consigo dizer o que uma criança tem vestido.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "Sei explicar a um cliente o que vou fazer.", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "Sei dizer que a pressão da água está baixa demais.", // nieuw, nalezen
-    'kjn.u.evbike.1': { m: "Sei dizer que não estou habilitado.", f: "Sei dizer que não estou habilitada.", x: "Sei dizer que não tenho habilitação." }, // nieuw, nalezen
-    'kjn.u.evbike.2': "Sei perguntar se um carro passou na inspeção técnica.", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "Consigo explicar a um cliente o que vou fazer.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'kjn.u.homeinstall.2': "Consigo dizer que a pressão da água está baixa demais.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'kjn.u.evbike.1': { m: "Consigo dizer que não estou habilitado.", f: "Consigo dizer que não estou habilitada.", x: "Consigo dizer que não tenho habilitação." }, // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'kjn.u.evbike.2': "Consigo perguntar se um carro passou na inspeção técnica.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "Consigo perguntar se uma entrega está de acordo com a guia de remessa.", // nieuw, nalezen
-    'kjn.u.foodintake.2': "Consigo dizer que uma máquina tem de ser desligada primeiro.", // nieuw, nalezen
-    'kjn.u.stock.1': "Consigo dizer que o stock não está certo.", // nieuw, nalezen
-    'kjn.u.stock.2': "Consigo perguntar o que quer dizer uma mensagem de erro.", // nieuw, nalezen
+    'kjn.u.foodintake.1': "Consigo perguntar se uma entrega está de acordo com a guia de remessa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "Consigo dizer que uma máquina tem de ser desligada primeiro.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.1': "Consigo dizer que o stock não está certo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "Consigo perguntar o que quer dizer uma mensagem de erro.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

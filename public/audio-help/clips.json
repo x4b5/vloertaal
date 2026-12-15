@@ -4779,7 +4779,7 @@
   },
   {
    "id": "w_ikmag",
-   "text": "izinliyim, -ebilirim (mogen)",
+   "text": "yapmama izin var, -ebilirim (mogen)",
    "page": "woord"
   },
   {
@@ -6780,7 +6780,7 @@
   },
   {
    "id": "w_ikmag",
-   "text": "може ли, разрешено ми е (от mogen)",
+   "text": "имам право, разрешено ми е (от mogen)",
    "page": "woord"
   },
   {
@@ -7412,7 +7412,7 @@
   },
   {
    "id": "w_geen",
-   "text": "ningún, ninguna, no … (delante de una cosa: geen tijd = no tengo tiempo)",
+   "text": "ningún, ninguna, no (delante de una cosa: geen tijd = no tengo tiempo)",
    "page": "woord"
   },
   {
@@ -9073,7 +9073,7 @@
   },
   {
    "id": "readEasyTitle",
-   "text": "Liest du leicht in deiner Sprache?",
+   "text": "Fällt dir Lesen in deiner Sprache leicht?",
    "page": "lezen"
   },
   {
@@ -9083,7 +9083,7 @@
   },
   {
    "id": "readEasyYes",
-   "text": "Ja, ich lese leicht",
+   "text": "Ja, Lesen fällt mir leicht",
    "page": "lezen"
   },
   {

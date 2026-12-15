@@ -130,28 +130,28 @@ export const uk: Gloss = {
 };
 
 export const tr: Gloss = {
-  'be.c.review': "Geri bildirim iste, bir de örnek", // nieuw, nalezen
-  'be.c.review.b': "Stajda insanlar sana neyin iyi gittiğini ve neyin daha iyi olabileceğini söyler: geri bildirim (feedback). Bu normaldir ve öğrenmene yardım eder. Anlamadın mı? Bir örnek iste. Sen de geri bildirim iste, örneğin haftada bir. Stajında gerçekten bir sorun mu var? Önce işyerindeki mentorunla konuş. İşe yaramıyor mu? O zaman okuldaki staj danışmanına git.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.review.p': "Ne iyi gitti, ne daha iyi olabilir?", // nieuw, nalezen
-  'be.c.review.s': "Mentorun diyor ki: “Daha dikkatli çalışman lazım.” Ne demek istediğini bilmiyorsun. Ne yaparsın?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.review.o1': "Neyi farklı yapman gerektiğine dair bir örnek istersin.", // nieuw, nalezen
-  'be.c.review.o2': "Evet dersin ve kendin anlayacağını umarsın.", // nieuw, nalezen
-  'be.c.review.o3': "Hiçbir şey ters gitmesin diye bundan sonra çok daha yavaş çalışırsın.", // nieuw, nalezen
-  'be.c.review.w': "Bir örnekle neyi değiştireceğini bilirsin. Sormak, öğrenmek istediğini gösterir. Mentorlar bunu sever.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.w.praktijkopleider': "mentor (şirketteki rehberin)", // nieuw, nalezen
-  'be.w.pok': "staj sözleşmesi (sen, okul ve şirket imzalar)", // nieuw, nalezen
-  'be.w.leerbedrijf': "CLB (öğrencilere ücretsiz yardım eden merkez)", // nieuw, nalezen
-  'be.s.placement.2': "Mentorum kim?", // nieuw, nalezen
-  'be.s.placement.3': "Staj sözleşmesini daha imzalamadım.", // nieuw, nalezen
-  'be.c.placement.a': "Pazartesi. Önce staj sözleşmesini imzalıyoruz.", // nieuw, nalezen
-  'be.c.placement': "Önce imzala, sonra başla", // nieuw, nalezen
-  'be.c.placement.b': "Okulda çoğu zaman bir şirkette öğrenirsin: bu senin stajın (stage). İkili eğitimde (duaal leren) hem okulda hem bir şirkette öğrenirsin. Başlamadan önce sen, okul ve şirket bir anlaşma imzalarsınız: stageovereenkomst. 18 yaşından küçük müsün? O zaman ailen de imzalar. Şirkette mentorun (mentor) sana yardım eder. Okul tarafından staj danışmanın (stagebegeleider) yardım eder. Okulda ya da stajda sorun mu var? CLB öğrencilere ücretsiz ve gizli olarak yardım eder. Hasta mısın? Başlama saatinden önce şirketi ara, okula da haber ver. Kurallar okuldan okula değişir: staj danışmanına sor.", // nieuw, nalezen
+  'be.c.review': "Geri bildirim iste, bir de örnek", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.b': "Stajda insanlar sana neyin iyi gittiğini ve neyin daha iyi olabileceğini söyler: geri bildirim (feedback). Bu normaldir ve öğrenmene yardım eder. Anlamadın mı? Bir örnek iste. Sen de geri bildirim iste, örneğin haftada bir. Stajında gerçekten bir sorun mu var? Önce işyerindeki mentorunla konuş. İşe yaramıyor mu? O zaman okuldaki staj danışmanına git.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.p': "Ne iyi gitti, ne daha iyi olabilir?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.s': "Mentorun diyor ki: “Daha dikkatli çalışman lazım.” Ne demek istediğini bilmiyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o1': "Neyi farklı yapman gerektiğine dair bir örnek istersin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o2': "Evet dersin ve kendin anlayacağını umarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o3': "Hiçbir şey ters gitmesin diye bundan sonra çok daha yavaş çalışırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.w': "Bir örnekle neyi değiştireceğini bilirsin. Sormak, öğrenmek istediğini gösterir. Mentorlar bunu sever.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.praktijkopleider': "mentor (şirketteki rehberin)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.pok': "staj sözleşmesi (senin, okulun ve şirketin imzaladığı sözleşme)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.w.leerbedrijf': "CLB (öğrencilere ücretsiz yardım eden merkez)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.2': "Mentorum kim?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.3': "Staj sözleşmesini daha imzalamadım.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.a': "Pazartesi. Önce staj sözleşmesini imzalıyoruz.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement': "Önce imzala, sonra başla", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.b': "Okulda çoğu zaman bir şirkette öğrenirsin: bu senin stajın (stage). İkili eğitimde (duaal leren) hem okulda hem bir şirkette öğrenirsin. Başlamadan önce sen, okul ve şirket bir anlaşma imzalarsınız: stageovereenkomst. 18 yaşından küçük müsün? O zaman ailen de imzalar. Şirkette mentorun (mentor) sana yardım eder. Okul tarafından staj danışmanın (stagebegeleider) yardım eder. Okulda ya da stajda sorun mu var? CLB öğrencilere ücretsiz ve gizli olarak yardım eder. Hasta mısın? Başlama saatinden önce şirketi ara, okula da haber ver. Kurallar okuldan okula değişir: staj danışmanına sor.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.placement.p': "Ancak staj sözleşmesi imzalanınca başlarım.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.s': "Şirket yarın başlamanı istiyor. Staj sözleşmesi (stageovereenkomst) henüz imzalanmadı. Ne yaparsın?", // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.placement.s': "Şirket yarın başlamanı istiyor. Staj sözleşmesi (stageovereenkomst) henüz imzalanmadı. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.placement.o1': "Staj danışmanından önce anlaşmayı ayarlamasını istersin.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.placement.o2': "Yarın başlar, anlaşmayı da vaktin olunca imzalarsın.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.o3': "Başlarsın, ama şimdilik okula bir şey söylemezsin.", // nieuw, nalezen
-  'be.c.placement.w': "stageovereenkomst neyi öğrendiğini ve sana kimin yardım ettiğini söyler. İmzalı bir anlaşma olmadan stajın sayılmayabilir. Bu yüzden başlamadan önce imzalarsın.", // nieuw, nalezen
+  'be.c.placement.o3': "Başlarsın, ama şimdilik okula bir şey söylemezsin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.w': "Stageovereenkomst neyi öğrendiğini ve sana kimin yardım ettiğini söyler. İmzalı bir anlaşma olmadan stajın sayılmayabilir. Bu yüzden başlamadan önce imzalarsın.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const pl: Gloss = {
@@ -205,78 +205,78 @@ export const ro: Gloss = {
 };
 
 export const bg: Gloss = {
-  'be.c.review': "Искай обратна връзка и пример", // nieuw, nalezen
-  'be.c.review.b': { m: "На стажа хората ти казват какво върви добре и какво може да е по-добре: обратна връзка (feedback). Това е нормално и ти помага да учиш. Не разбираш? Поискай пример. Сам също искай обратна връзка, например веднъж седмично. Нещо наистина не е наред на стажа? Първо говори с наставника във фирмата. Не помага? Тогава иди при ръководителя на стажа в училището.", f: "На стажа хората ти казват какво върви добре и какво може да е по-добре: обратна връзка (feedback). Това е нормално и ти помага да учиш. Не разбираш? Поискай пример. Сама също искай обратна връзка, например веднъж седмично. Нещо наистина не е наред на стажа? Първо говори с наставника във фирмата. Не помага? Тогава иди при ръководителя на стажа в училището.", x: "На стажа хората ти казват какво върви добре и какво може да е по-добре: обратна връзка (feedback). Това е нормално и ти помага да учиш. Не разбираш? Поискай пример. По своя инициатива също искай обратна връзка, например веднъж седмично. Нещо наистина не е наред на стажа? Първо говори с наставника във фирмата. Не помага? Тогава иди при ръководителя на стажа в училището." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.review.p': "Какво мина добре и какво може да е по-добре?", // nieuw, nalezen
-  'be.c.review.s': "Наставникът ти казва: „Трябва да работиш по-внимателно.“ Не знаеш какво има предвид. Какво правиш?", // nieuw, nalezen
-  'be.c.review.o1': "Искаш пример какво трябва да правиш по различен начин.", // nieuw, nalezen
-  'be.c.review.o2': { m: "Казваш „да“ и се надяваш да разбереш сам.", f: "Казваш „да“ и се надяваш да разбереш сама.", x: "Казваш „да“ и се надяваш да разбереш без помощ." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.review.o3': "Отсега работиш много по-бавно, за да не сбъркаш нищо.", // nieuw, nalezen
-  'be.c.review.w': "С пример знаеш какво да промениш. Когато питаш, показваш, че искаш да учиш. Наставниците харесват това.", // nieuw, nalezen
-  'be.w.praktijkopleider': "менторът (твоят наставник във фирмата)", // nieuw, nalezen
-  'be.w.pok': "договорът за стаж (подписваш го ти, училището и фирмата)", // nieuw, nalezen
-  'be.w.leerbedrijf': "CLB (център, който безплатно помага на учениците)", // nieuw, nalezen
-  'be.s.placement.2': "Кой е моят ментор?", // nieuw, nalezen
-  'be.s.placement.3': "Подписът ми още липсва в договора за стаж.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.placement.a': "В понеделник. Първо подписваме договора за стаж.", // nieuw, nalezen
-  'be.c.placement': "Първо подпиши, после започни", // nieuw, nalezen
-  'be.c.placement.b': "В училище често учиш във фирма: това е твоят стаж (stage). При дуалното обучение (duaal leren) учиш и в училище, и във фирма. Преди да започнеш, ти, училището и фирмата подписвате споразумение: stageovereenkomst. Под 18 години ли си? Тогава подписват и родителите ти. Във фирмата ти помага менторът (mentor). От училището ти помага ръководителят на стажа (stagebegeleider). Проблеми в училище или на стажа? CLB помага на учениците безплатно и поверително. Болест? Обади се във фирмата преди началото на работа и кажи и на училището. Правилата са различни във всяко училище: питай ръководителя на стажа.", // nieuw, nalezen
-  'be.c.placement.p': "Започвам чак когато договорът за стаж е подписан.", // nieuw, nalezen
-  'be.c.placement.s': "Фирмата те моли да започнеш утре. Споразумението stageovereenkomst още не е подписано. Какво правиш?", // nieuw, nalezen
+  'be.c.review': "Искай обратна връзка и пример", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.b': { m: "На стажа хората ти казват какво върви добре и какво може да е по-добре: обратна връзка (feedback). Това е нормално и ти помага да учиш. Не разбираш? Поискай пример. Сам също искай обратна връзка, например веднъж седмично. Нещо наистина не е наред на стажа? Първо говори с наставника във фирмата. Не помага? Тогава иди при ръководителя на стажа в училището.", f: "На стажа хората ти казват какво върви добре и какво може да е по-добре: обратна връзка (feedback). Това е нормално и ти помага да учиш. Не разбираш? Поискай пример. Сама също искай обратна връзка, например веднъж седмично. Нещо наистина не е наред на стажа? Първо говори с наставника във фирмата. Не помага? Тогава иди при ръководителя на стажа в училището.", x: "На стажа хората ти казват какво върви добре и какво може да е по-добре: обратна връзка (feedback). Това е нормално и ти помага да учиш. Не разбираш? Поискай пример. По своя инициатива също искай обратна връзка, например веднъж седмично. Нещо наистина не е наред на стажа? Първо говори с наставника във фирмата. Не помага? Тогава иди при ръководителя на стажа в училището." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.p': "Какво мина добре и какво може да е по-добре?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.s': "Наставникът ти казва: „Трябва да работиш по-внимателно.“ Не знаеш какво има предвид. Какво правиш?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o1': "Искаш пример какво трябва да правиш по различен начин.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o2': { m: "Казваш „да“ и се надяваш да разбереш сам.", f: "Казваш „да“ и се надяваш да разбереш сама.", x: "Казваш „да“ и се надяваш да разбереш без помощ." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o3': "Отсега работиш много по-бавно, за да не сбъркаш нищо.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.w': "С пример знаеш какво да промениш. Когато питаш, показваш, че искаш да учиш. Наставниците харесват това.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.praktijkopleider': "менторът (твоят наставник във фирмата)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.pok': "договорът за стаж (подписваш го ти, училището и фирмата)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leerbedrijf': "CLB (център, който безплатно помага на учениците)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.2': "Кой е моят ментор?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.3': "Подписът ми още липсва в договора за стаж.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.a': "В понеделник. Първо подписваме договора за стаж.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement': "Първо подпиши, после започни", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.b': "В училище често учиш във фирма: това е твоят стаж (stage). При дуалното обучение (duaal leren) учиш и в училище, и във фирма. Преди да започнеш, ти, училището и фирмата подписвате споразумение: stageovereenkomst. Под 18 години ли си? Тогава подписват и родителите ти. Във фирмата ти помага наставникът (mentor). От училището ти помага ръководителят на стажа (stagebegeleider). Проблеми в училище или на стажа? CLB помага на учениците безплатно и поверително. Болест? Обади се във фирмата преди началото на работа и кажи и на училището. Правилата са различни във всяко училище: питай ръководителя на стажа.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.placement.p': "Започвам чак когато договорът за стаж е подписан.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.s': "Фирмата те моли да започнеш утре. Споразумението stageovereenkomst още не е подписано. Какво правиш?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.placement.o1': "Молиш ръководителя на стажа първо да уреди споразумението.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.placement.o2': "Започваш утре, а споразумението подписваш, когато имаш време.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.o3': "Започваш, но засега не казваш нищо на училището.", // nieuw, nalezen
-  'be.c.placement.w': "В stageovereenkomst пише какво учиш и кой ти помага. Без подписано споразумение стажът може да не се зачете. Затова го подписваш, преди да започнеш.", // nieuw, nalezen
+  'be.c.placement.o3': "Започваш, но засега не казваш нищо на училището.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.w': "В stageovereenkomst пише какво учиш и кой ти помага. Без подписано споразумение стажът може да не се зачете. Затова го подписваш, преди да започнеш.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const es: Gloss = {
-  'be.c.review': "Pide comentarios, y un ejemplo", // nieuw, nalezen
-  'be.c.review.b': "En tus prácticas te dicen qué va bien y qué puede mejorar: son comentarios (feedback). Es normal, y te ayuda a aprender. ¿No lo entiendes? Pide un ejemplo. Pide comentarios tú también, por ejemplo una vez a la semana. ¿Algo va realmente mal en tus prácticas? Primero habla con tu tutor de empresa. ¿No sirve? Entonces ve a tu tutor de prácticas de la escuela.", // nieuw, nalezen
-  'be.c.review.p': "¿Qué salió bien y qué puede mejorar?", // nieuw, nalezen
-  'be.c.review.s': "Tu tutor de empresa dice: “Tienes que trabajar con más cuidado”. No sabes qué quiere decir. ¿Qué haces?", // nieuw, nalezen
-  'be.c.review.o1': "Pides un ejemplo de lo que tienes que hacer distinto.", // nieuw, nalezen
-  'be.c.review.o2': { m: "Dices que sí y esperas entenderlo tú solo.", f: "Dices que sí y esperas entenderlo tú sola.", x: "Dices que sí y esperas entenderlo sin ayuda." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.review.o3': "A partir de ahora trabajas mucho más despacio, para que nada salga mal.", // nieuw, nalezen
-  'be.c.review.w': "Con un ejemplo sabes qué cambiar. Preguntar demuestra que quieres aprender. A los tutores les gusta.", // nieuw, nalezen
-  'be.w.praktijkopleider': "el mentor (tu guía en la empresa)", // nieuw, nalezen
-  'be.w.pok': "el convenio de prácticas (lo firman tú, la escuela y la empresa)", // nieuw, nalezen
-  'be.w.leerbedrijf': "el CLB (un centro que ayuda gratis a los alumnos)", // nieuw, nalezen
-  'be.s.placement.2': "¿Quién es mi mentor?", // nieuw, nalezen
-  'be.s.placement.3': "Todavía no he firmado el convenio de prácticas.", // nieuw, nalezen
-  'be.c.placement.a': "El lunes. Primero firmamos el convenio de prácticas.", // nieuw, nalezen
-  'be.c.placement': "Primero firma, luego empieza", // nieuw, nalezen
-  'be.c.placement.b': "En la escuela aprendes muchas veces en una empresa: son tus prácticas (stage). En la formación dual (duaal leren) aprendes en la escuela y en una empresa. Antes de empezar, tú, la escuela y la empresa firman un acuerdo: el stageovereenkomst. ¿Tienes menos de 18 años? Entonces firman también tus padres. En la empresa te ayuda tu mentor (mentor). Desde la escuela te ayuda tu tutor de prácticas (stagebegeleider). ¿Problemas en la escuela o en las prácticas? El CLB ayuda a los alumnos gratis y con confidencialidad. ¿Enfermedad? Llama a la empresa antes de tu hora de entrada, y avisa también a la escuela. Las normas cambian de una escuela a otra: pregunta a tu tutor de prácticas.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.placement.p': "Solo empiezo cuando el convenio de prácticas esté firmado.", // nieuw, nalezen
-  'be.c.placement.s': "La empresa te pide empezar mañana. El stageovereenkomst todavía no está firmado. ¿Qué haces?", // nieuw, nalezen
-  'be.c.placement.o1': "Pides a tu tutor de prácticas que arregle primero el acuerdo.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.placement.o2': "Empiezas mañana, y firmas el acuerdo cuando tengas tiempo.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.review': "Pide comentarios, y un ejemplo", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.b': "En tus prácticas te dicen qué va bien y qué puede mejorar: son comentarios (feedback). Es normal, y te ayuda a aprender. ¿No lo entiendes? Pide un ejemplo. Pide comentarios tú también, por ejemplo una vez a la semana. ¿Algo va realmente mal en tus prácticas? Primero habla con tu tutor de empresa. ¿No sirve? Entonces ve a tu tutor de prácticas de la escuela.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.p': "¿Qué salió bien y qué puede mejorar?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.s': "Tu tutor de empresa dice: “Tienes que trabajar con más cuidado”. No sabes qué quiere decir. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o1': "Pides un ejemplo de lo que tienes que hacer distinto.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o2': { m: "Dices que sí y esperas entenderlo tú solo.", f: "Dices que sí y esperas entenderlo tú sola.", x: "Dices que sí y esperas entenderlo sin ayuda." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o3': "A partir de ahora trabajas mucho más despacio, para que nada salga mal.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.w': "Con un ejemplo sabes qué cambiar. Preguntar demuestra que quieres aprender. A los tutores les gusta.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.praktijkopleider': "el mentor (tu guía en la empresa)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.pok': "el convenio de prácticas (lo firman tú, la escuela y la empresa)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leerbedrijf': "el CLB (un centro que ayuda gratis a los alumnos)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.2': "¿Quién es mi mentor?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.3': "Todavía no he firmado el convenio de prácticas.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.a': "El lunes. Primero firmamos el convenio de prácticas.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement': "Primero firma, luego empieza", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.b': "En la escuela aprendes muchas veces en una empresa: son tus prácticas (stage). En la formación dual (duaal leren) aprendes en la escuela y en una empresa. Antes de empezar, tú, la escuela y la empresa firman un acuerdo: el stageovereenkomst. ¿Tienes menos de 18 años? Entonces firman también tus padres. En la empresa te ayuda tu mentor (mentor). Desde la escuela te ayuda tu tutor de prácticas (stagebegeleider). ¿Problemas en la escuela o en las prácticas? El CLB ayuda a los alumnos gratis y con confidencialidad. ¿Te encuentras mal? Llama a la empresa antes de tu hora de entrada, y avisa también a la escuela. Las normas cambian de una escuela a otra: pregunta a tu tutor de prácticas.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.placement.p': "Solo empiezo cuando el acuerdo de prácticas esté firmado.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.placement.s': "La empresa te pide empezar mañana. El stageovereenkomst todavía no está firmado. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o1': "Pides a tu tutor de prácticas que arregle primero el acuerdo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o2': "Empiezas mañana, y firmas el acuerdo cuando tengas tiempo.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.placement.o3': "Empieza, pero de momento no se lo digas a la escuela.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.w': "El stageovereenkomst dice qué aprendes y quién te ayuda. Sin un acuerdo firmado, tus prácticas pueden no contar. Por eso lo firmas antes de empezar.", // nieuw, nalezen
+  'be.c.placement.w': "El stageovereenkomst dice qué aprendes y quién te ayuda. Sin un acuerdo firmado, tus prácticas pueden no contar. Por eso lo firmas antes de empezar.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pt: Gloss = {
-  'be.c.review': "Pede feedback, e um exemplo", // nieuw, nalezen
-  'be.c.review.b': "No estágio, as pessoas dizem-te o que corre bem e o que pode ser melhor: é o feedback. É normal, e ajuda-te a aprender. Não percebes? Pede um exemplo. Pede tu também feedback, por exemplo uma vez por semana. Alguma coisa corre mesmo mal no estágio? Primeiro fala com o orientador na empresa. Não ajuda? Então vai ter com o orientador de estágio da escola.", // nieuw, nalezen
-  'be.c.review.p': "O que correu bem, e o que pode ser melhor?", // nieuw, nalezen
-  'be.c.review.s': "O teu orientador diz: \"Tens de trabalhar com mais cuidado.\" Não sabes o que ele quer dizer. O que fazes?", // nieuw, nalezen
-  'be.c.review.o1': "Pedes um exemplo do que tens de fazer de outra forma.", // nieuw, nalezen
-  'be.c.review.o2': { m: "Dizes que sim e esperas perceber sozinho.", f: "Dizes que sim e esperas perceber sozinha.", x: "Dizes que sim e esperas perceber sem ajuda." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.review.o3': "A partir de agora trabalhas muito mais devagar, para nada correr mal.", // nieuw, nalezen
-  'be.c.review.w': "Com um exemplo, sabes o que mudar. Perguntar mostra que queres aprender. Os orientadores gostam disso.", // nieuw, nalezen
-  'be.w.praktijkopleider': "o mentor (o teu orientador na empresa)", // nieuw, nalezen
-  'be.w.pok': "o contrato de estágio (assinam-no tu, a escola e a empresa)", // nieuw, nalezen
-  'be.w.leerbedrijf': "o CLB (um centro que ajuda os alunos de graça)", // nieuw, nalezen
-  'be.s.placement.2': "Quem é o meu mentor?", // nieuw, nalezen
-  'be.s.placement.3': "Ainda não assinei o contrato de estágio.", // nieuw, nalezen
-  'be.c.placement.a': "Na segunda-feira. Primeiro assinamos o contrato de estágio.", // nieuw, nalezen
-  'be.c.placement': "Primeiro assina, depois começa", // nieuw, nalezen
-  'be.c.placement.b': "Na escola aprendes muitas vezes numa empresa: é o teu estágio (stage). Na formação dual (duaal leren) aprendes na escola e numa empresa. Antes de começares, tu, a escola e a empresa assinam um acordo: o stageovereenkomst. Tens menos de 18 anos? Então os teus pais também assinam. Na empresa, o teu mentor (mentor) ajuda-te. Da escola, o teu orientador de estágio (stagebegeleider) ajuda-te. Problemas na escola ou no estágio? O CLB ajuda os alunos de graça e com confidencialidade. Doença? Liga para a empresa antes da hora de início, e avisa também a escola. As regras mudam de escola para escola: pergunta ao teu orientador de estágio.", // nieuw, nalezen
-  'be.c.placement.p': "Só começo quando o contrato de estágio estiver assinado.", // nieuw, nalezen
-  'be.c.placement.s': "A empresa pede-te para começares amanhã. O stageovereenkomst ainda não está assinado. O que fazes?", // nieuw, nalezen
-  'be.c.placement.o1': "Pedes ao teu orientador de estágio para tratar primeiro do acordo.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.placement.o2': "Começas amanhã, e assinas o acordo quando tiveres tempo.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.review': "Pede feedback, e um exemplo", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.b': "No estágio, as pessoas dizem-te o que corre bem e o que pode ser melhor: é o feedback. É normal, e ajuda-te a aprender. Não percebes? Pede um exemplo. Pede tu também feedback, por exemplo uma vez por semana. Alguma coisa corre mesmo mal no estágio? Primeiro fala com o teu mentor na empresa. Não ajuda? Então vai ter com o orientador de estágio da escola.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.review.p': "O que correu bem, e o que pode ser melhor?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.s': "O teu mentor diz: \"Tens de trabalhar com mais cuidado.\" Não sabes o que ele quer dizer. O que fazes?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.review.o1': "Pedes um exemplo do que tens de fazer de outra forma.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o2': { m: "Dizes que sim e esperas perceber sozinho.", f: "Dizes que sim e esperas perceber sozinha.", x: "Dizes que sim e esperas perceber sem ajuda." }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o3': "A partir de agora trabalhas muito mais devagar, para nada correr mal.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.w': "Com um exemplo, sabes o que mudar. Perguntar mostra que queres aprender. Os mentores gostam disso.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.w.praktijkopleider': "o mentor (o teu orientador na empresa)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.pok': "o contrato de estágio (assinam-no tu, a escola e a empresa)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leerbedrijf': "o CLB (um centro que ajuda os alunos de graça)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.2': "Quem é o meu mentor?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.3': "Ainda não assinei o contrato de estágio.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.a': "Na segunda-feira. Primeiro assinamos o contrato de estágio.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement': "Primeiro assina, depois começa", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.b': "Na escola aprendes muitas vezes numa empresa: é o teu estágio (stage). Na formação dual (duaal leren) aprendes na escola e numa empresa. Antes de começares, tu, a escola e a empresa assinam um acordo: o stageovereenkomst. Tens menos de 18 anos? Então os teus pais também assinam. Na empresa, o teu mentor ajuda-te. Da escola, o teu orientador de estágio (stagebegeleider) ajuda-te. Problemas na escola ou no estágio? O CLB ajuda os alunos de graça e com confidencialidade. Estás doente? Liga para a empresa antes da hora de início, e avisa também a escola. As regras mudam de escola para escola: pergunta ao teu orientador de estágio.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.placement.p': "Só começo quando o contrato de estágio estiver assinado.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.s': "A empresa pede-te para começares amanhã. O stageovereenkomst ainda não está assinado. O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o1': "Pedes ao teu orientador de estágio para tratar primeiro do acordo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o2': "Começas amanhã, e assinas o acordo quando tiveres tempo.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.placement.o3': "Começa, mas por agora não digas nada à escola.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.w': "O stageovereenkomst diz o que aprendes e quem te ajuda. Sem um acordo assinado, o teu estágio pode não contar. Por isso assinas antes de começar.", // nieuw, nalezen
+  'be.c.placement.w': "O stageovereenkomst diz o que aprendes e quem te ajuda. Sem um acordo assinado, o teu estágio pode não contar. Por isso assinas antes de começar.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -305,28 +305,28 @@ export const fr: Gloss = {
 };
 
 export const de: Gloss = {
-  'be.c.review': "Frag nach Feedback und nach einem Beispiel", // nieuw, nalezen
-  'be.c.review.b': "Im Praktikum sagen dir Leute, was gut läuft und was besser werden kann: Feedback. Das ist normal, und es hilft dir beim Lernen. Du verstehst es nicht? Frag nach einem Beispiel. Frag auch selbst nach Feedback, zum Beispiel einmal pro Woche. Läuft im Praktikum wirklich etwas schief? Sprich zuerst mit deinem Ausbilder im Betrieb. Hilft das nicht? Dann geh zu deiner Praktikumsbetreuung in der Schule.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.review.p': "Was lief gut, und was kann besser werden?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.review.s': "Dein Ausbilder sagt: „Du musst sorgfältiger arbeiten.“ Du weißt nicht, was er meint. Was machst du?", // nieuw, nalezen
-  'be.c.review.o1': "Du fragst nach einem Beispiel, was du anders machen sollst.", // nieuw, nalezen
-  'be.c.review.o2': "Du sagst Ja und hoffst, dass du es selbst herausfindest.", // nieuw, nalezen
-  'be.c.review.o3': "Du arbeitest ab jetzt viel langsamer, damit nichts schiefgeht.", // nieuw, nalezen
-  'be.c.review.w': "Mit einem Beispiel weißt du, was du ändern sollst. Fragen zeigt, dass du lernen willst. Das finden Ausbilder gut.", // nieuw, nalezen
-  'be.w.praktijkopleider': "der Mentor (deine Begleitung im Betrieb)", // nieuw, nalezen
-  'be.w.pok': "der Praktikumsvertrag (du, die Schule und der Betrieb unterschreiben ihn)", // nieuw, nalezen
-  'be.w.leerbedrijf': "das CLB (ein Zentrum, das Schülern kostenlos hilft)", // nieuw, nalezen
-  'be.s.placement.2': "Wer ist mein Mentor?", // nieuw, nalezen
-  'be.s.placement.3': "Ich habe den Praktikumsvertrag noch nicht unterschrieben.", // nieuw, nalezen
-  'be.c.placement.a': "Am Montag. Zuerst unterschreiben wir den Praktikumsvertrag.", // nieuw, nalezen
-  'be.c.placement': "Erst unterschreiben, dann anfangen", // nieuw, nalezen
+  'be.c.review': "Frag nach Feedback und nach einem Beispiel", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.b': "Im Praktikum sagen dir Leute, was gut läuft und was besser werden kann: Feedback. Das ist normal, und es hilft dir beim Lernen. Du verstehst es nicht? Frag nach einem Beispiel. Frag auch selbst nach Feedback, zum Beispiel einmal pro Woche. Läuft im Praktikum wirklich etwas schief? Sprich zuerst mit deinem Ausbilder im Betrieb. Hilft das nicht? Dann geh zu deiner Praktikumsbetreuung in der Schule.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.p': "Was lief gut, und was kann besser werden?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.s': "Dein Ausbilder sagt: „Du musst sorgfältiger arbeiten.“ Du weißt nicht, was er meint. Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o1': "Du fragst nach einem Beispiel, was du anders machen sollst.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o2': "Du sagst Ja und hoffst, dass du es selbst herausfindest.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o3': "Du arbeitest ab jetzt viel langsamer, damit nichts schiefgeht.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.w': "Mit einem Beispiel weißt du, was du ändern sollst. Fragen zeigt, dass du lernen willst. Das finden Ausbilder gut.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.praktijkopleider': "der Mentor (deine Begleitung im Betrieb)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.pok': "der Praktikumsvertrag (du, die Schule und der Betrieb unterschreiben ihn)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leerbedrijf': "das CLB (ein Zentrum, das Schülern kostenlos hilft)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.2': "Wer ist mein Mentor?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.3': "Ich habe den Praktikumsvertrag noch nicht unterschrieben.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.a': "Am Montag. Zuerst unterschreiben wir den Praktikumsvertrag.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement': "Erst unterschreiben, dann anfangen", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.placement.b': "In der Schule lernst du oft in einem Betrieb: das ist dein Praktikum (stage). Im dualen Lernen (duaal leren) lernst du in der Schule und in einem Betrieb. Bevor du anfängst, unterschreiben du, die Schule und der Betrieb eine Vereinbarung: die stageovereenkomst. Unter 18? Dann unterschreiben auch deine Eltern. Im Betrieb hilft dir dein Mentor (mentor). Von der Schule hilft dir deine Praktikumsbetreuung (stagebegeleider). Probleme in der Schule oder im Praktikum? Das CLB hilft Schülerinnen und Schülern kostenlos und vertraulich. Krank? Ruf vor deinem Arbeitsbeginn im Betrieb an, und sag es auch der Schule. Die Regeln sind an jeder Schule anders: Frag deine Praktikumsbetreuung.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.p': "Ich fange erst an, wenn der Praktikumsvertrag unterschrieben ist.", // nieuw, nalezen
-  'be.c.placement.s': "Der Betrieb bittet dich, morgen anzufangen. Die stageovereenkomst ist noch nicht unterschrieben. Was machst du?", // nieuw, nalezen
-  'be.c.placement.o1': "Bitte deine Praktikumsbetreuung, zuerst die Vereinbarung zu regeln.", // nieuw, nalezen
-  'be.c.placement.o2': "Fang morgen an, und unterschreib die Vereinbarung, wenn du Zeit hast.", // nieuw, nalezen
+  'be.c.placement.p': "Ich fange erst an, wenn der Praktikumsvertrag unterschrieben ist.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.s': "Der Betrieb bittet dich, morgen anzufangen. Die stageovereenkomst ist noch nicht unterschrieben. Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o1': "Bitte deine Praktikumsbetreuung, zuerst die Vereinbarung zu regeln.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o2': "Fang morgen an, und unterschreib die Vereinbarung, wenn du Zeit hast.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.placement.o3': "Fang an, aber sag der Schule vorerst nichts.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.w': "In der stageovereenkomst steht, was du lernst und wer dir hilft. Ohne unterschriebene Vereinbarung zählt dein Praktikum vielleicht nicht. Darum unterschreibst du sie, bevor du anfängst.", // nieuw, nalezen
+  'be.c.placement.w': "In der stageovereenkomst steht, was du lernst und wer dir hilft. Ohne unterschriebene Vereinbarung zählt dein Praktikum vielleicht nicht. Darum unterschreibst du sie, bevor du anfängst.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 /** Somali (so): to be translated, like `de` above. */
