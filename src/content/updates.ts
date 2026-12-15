@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-15',
     items: [
+      'Bij een nieuw woord hoor je het woord nog een keer, nadat je het zelf hebt gezegd. Op een iPhone kwam die tweede keer vaak niet. Dat is opgelost.',
       'Moet je iets zelf zeggen, na een gesprekje of bij "Probeer het vandaag"? Dan staat er nu "Zeg het in het Nederlands.", in je eigen taal. Eerst stond er "Wat zeg je?".',
     ],
   },

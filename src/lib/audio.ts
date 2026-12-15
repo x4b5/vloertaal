@@ -64,6 +64,23 @@ export function autoSpeak(text: string, slow = false, lang: 'nl' | 'en' = 'nl', 
 }
 
 /**
+ * Says once more what was just said, by itself and without a tap (the echo of "Zeg het hardop"):
+ * on the player that said it, so an iPhone lets it sound (see lastClip). Silent in "Without sound".
+ */
+export function autoSpeakAgain(text: string): void {
+  if (quietAudio) return;
+  // In the voice (and at the slider's speed) that just said it: the colleague on a tip's "Zeg het
+  // zo" page, not the learner's own voice; that is also the same recording, so the same player.
+  const was = lastSaid?.text === text ? lastSaid : undefined;
+  again = true;
+  try {
+    speak(text, false, 'nl', was?.voice, was?.speed ?? 1);
+  } finally {
+    again = false;
+  }
+}
+
+/**
  * Dutch that starts by itself at a set pace, whatever the learner's tempo: "Snap je het?" in
  * today's review says its sentence at the real pace, as a colleague would (the owner's request,
  * 5 November 2026; src/components/Exercises.tsx SnapExercise). Silent in "Without sound".
@@ -579,6 +596,7 @@ function stopAll(): void {
  * het?" sets it, with its speed slider (src/components/KlankCard.tsx).
  */
 export function speak(text: string, slow = false, lang: 'nl' | 'en' = 'nl', voice?: VoiceRef, speed = 1, at?: Pace): void {
+  if (lang === 'nl') lastSaid = { text, voice, speed };
   const ref = voice === undefined ? ownVoice() : voice;
   const chosen = lang === 'nl' ? recordedFor(ref) : undefined;
   const found = chosen && clipFor(chosen, text);
@@ -693,6 +711,36 @@ const CLIP_LONGEST_MS = 30000;
 let clipGuard: ReturnType<typeof setTimeout> | undefined;
 
 /**
+ * The clip said last, and its player. A clip said AGAIN by the app itself (autoSpeakAgain: the echo
+ * of "Zeg het hardop", src/lib/sayAloud.ts) plays on the same player (the owner, 15 December 2026:
+ * on his iPhone the word on a word card was not said a second time). An iPhone lets a page start
+ * sound by itself only shortly after a tap; a player that has played after a tap may play again at
+ * any time, a new player may not. The echo comes seconds after the tap that opened the card, and
+ * since the Dutch word comes a second after its meaning, too late for a new player.
+ */
+let lastClip: { src: string; audio: HTMLAudioElement } | null = null;
+/** The Dutch said last, with the voice and speed asked for (autoSpeakAgain says it the same way). */
+let lastSaid: { text: string; voice: VoiceRef | undefined; speed: number } | null = null;
+/** The next clip is said again by the app itself (autoSpeakAgain): on its own player, when it has one. */
+let again = false;
+
+/** The player for a clip: for a clip said again, the one that just played it (rewound); else a new one. */
+function clipElement(src: string): HTMLAudioElement {
+  if (again && lastClip && lastClip.src === src && !lastClip.audio.error) {
+    const audio = lastClip.audio;
+    try {
+      audio.currentTime = 0;
+    } catch {
+      // Not seekable yet (still loading): it starts at the beginning anyway.
+    }
+    return audio;
+  }
+  const audio = new Audio(src);
+  lastClip = { src, audio };
+  return audio;
+}
+
+/**
  * Plays one recorded clip; a missing or broken file lets the phone say the text instead, and so
  * does a clip that does not start within CLIP_START_MS. One that stalls while it plays ends after
  * its length (plus a little), so the line never stays "speaking". `onFail` gets whether the
@@ -700,7 +748,7 @@ let clipGuard: ReturnType<typeof setTimeout> | undefined;
  */
 function playClip(url: string, text: string, slow: boolean, lang: 'nl' | 'en', voicePace = 1, onFail?: (noNet: boolean) => void, pace: Pace = slow ? 'slow' : 'calm'): void {
   stopAll();
-  const audio = new Audio(clipSrc(url));
+  const audio = clipElement(clipSrc(url));
   // The word light's measured times: fetched once per voice, mostly there before the clip is.
   wordTimes.prepare(url);
   const rate = recordedRateFor(pace) * voicePace;
