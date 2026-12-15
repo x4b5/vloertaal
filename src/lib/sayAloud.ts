@@ -1,4 +1,4 @@
-import { autoSpeak, onSoundNeedsInternet, onSpeech } from './audio';
+import { autoSpeakAgain, onSoundNeedsInternet, onSpeech } from './audio';
 
 /**
  * "Zeg het hardop" on a new word's card (the owner's request, 5 November 2026): saying a word
@@ -121,7 +121,7 @@ export interface SayEnv {
 const defaults: Omit<SayEnv, 'stillIn'> = {
   onSpeech,
   onSoundNeedsInternet,
-  speak: (text) => autoSpeak(text),
+  speak: (text) => autoSpeakAgain(text),
   onUserAct,
   setTimeout: (fn, ms) => setTimeout(fn, ms),
   clearTimeout: (id) => clearTimeout(id as ReturnType<typeof setTimeout>),
