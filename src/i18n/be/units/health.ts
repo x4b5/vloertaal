@@ -5,38 +5,38 @@ import type { Gloss } from '../types';
 // "// = <id>": the same text as the Dutch translation of that id (src/i18n), unchanged.
 
 export const ar: Gloss = {
-    "be.w.huisartsenpost": "مركز الطبيب المناوب (huisartsenwachtpost) في المساء والليل وعطلة نهاية الأسبوع", // nieuw, nalezen
-    "be.c.doctor.q": "مركز الطبيب المناوب، كيف يمكنني مساعدتك؟", // nieuw, nalezen
-    "be.w.premie": "الاشتراك (ما يُدفع لصندوق التأمين الصحي ziekenfonds)", // nieuw, nalezen
+    "be.w.huisartsenpost": "مركز الطبيب المناوب (huisartsenwachtpost) في المساء والليل وعطلة نهاية الأسبوع", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.q": "مركز الطبيب المناوب، كيف يمكنني مساعدتك؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.premie": "الاشتراك (ما يُدفع لصندوق التأمين الصحي ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.w.eigenrisico": 'الحصة الشخصية (الجزء من التكلفة الذي يُدفع شخصياً)', // nieuw, nalezen // nagelezen AI ronde 3
-    "be.w.zorgtoeslag": "التعويض المرتفع (مساعدة إضافية في تكاليف الصحة لذوي الدخل المنخفض)", // nieuw, nalezen
-    "be.w.verzekeraar": "صندوق التأمين الصحي (ziekenfonds، mutualiteit)", // nieuw, nalezen
-    "be.s.insurance.1": "أنا عضو في صندوق تأمين صحي.", // nieuw, nalezen
-    "be.s.insurance.2": "هل يُسترد هذا المبلغ؟", // nieuw, nalezen
-    "be.s.insurance.3": "أطلب التعويض المرتفع.", // nieuw, nalezen
-    "be.c.insurance.q": "في أي صندوق تأمين صحي أنت؟", // nieuw, nalezen
-    "be.c.insurance.a": "لا أعرف. سأتحقق من ذلك.", // nieuw, nalezen
+    "be.w.zorgtoeslag": "التعويض المرتفع (مساعدة إضافية في تكاليف الصحة لذوي الدخل المنخفض)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.verzekeraar": "صندوق التأمين الصحي (ziekenfonds، mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.1": "أنا عضو في صندوق تأمين صحي.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.2": "هل يُسترد هذا المبلغ؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.3": "أطلب التعويض المرتفع.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.q": "في أي صندوق تأمين صحي أنت؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.a": "لا أعرف. سأتحقق من ذلك.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor": "الطبيب أم 112؟", // = c.doctor
     "be.c.doctor.b": 'من الأفضل اختيار طبيب عائلة (huisarts) قرب البيت. هل يلزم طبيب في المساء أو الليل أو عطلة نهاية الأسبوع؟ الاتصال بـ1733: هم يرسلونك إلى الطبيب المناوب (huisartsenwachtpost). الاتصال بـ112 فقط في حالة طوارئ: خطر على الحياة، أو حريق، أو جريمة تحدث الآن. الأدوية تُؤخذ من الصيدلية (apotheek).', // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.doctor.p": "هل ما زلتم تقبلون مرضى جدداً؟", // nieuw, nalezen
+    "be.c.doctor.p": "هل ما زلتم تقبلون مرضى جدداً؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor.s": { m: "إنه السبت، في الليل. طفلك عنده حمّى شديدة، لكنه مستيقظ ويتنفس بشكل طبيعي. ماذا تفعل؟", f: "إنه السبت، في الليل. طفلك عنده حمّى شديدة، لكنه مستيقظ ويتنفس بشكل طبيعي. ماذا تفعلين؟" }, // = c.doctor.s
     "be.c.doctor.o1": { m: 'اتَّصِلْ بـ1733.', f: 'اتصلي بـ1733.', x: 'الاتصال بـ1733.' }, // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.doctor.o2": { m: 'اتَّصِلْ بـ112.', f: 'اتصلي بـ112.', x: 'الاتصال بـ112.' }, // = c.doctor.o2 // nagelezen AI ronde 3
     "be.c.doctor.o3": { m: "انتظر حتى يوم الاثنين ولا تفعل شيئاً.", f: "انتظري حتى يوم الاثنين ولا تفعلي شيئاً." }, // = c.doctor.o3
-    "be.c.doctor.w": "الرقم 1733 يساعد في إيجاد طبيب خارج ساعات العمل. 112 لحالات الطوارئ: خطر على الحياة، أو حريق، أو جريمة تحدث الآن.", // nieuw, nalezen
-    "be.c.insurance": "صندوق التأمين الصحي (ziekenfonds)", // nieuw, nalezen
-    "be.c.insurance.b": { m: 'في بلجيكا يجب الانضمام إلى صندوق تأمين صحي: ziekenfonds (mutualiteit)، أو Hulpkas (HZIV). الأفضل فعل ذلك عند بداية العمل. الـziekenfonds يرد جزءاً من تكاليف الطبيب والمستشفى والأدوية. الجزء الذي يُدفع شخصياً هو الـremgeld. مع دخل منخفض قد تحصل على verhoogde tegemoetkoming: عندها تدفع أقل. مرض لمدة طويلة؟ عندها يدفع الـziekenfonds أيضاً تعويضاً. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'في بلجيكا يجب الانضمام إلى صندوق تأمين صحي: ziekenfonds (mutualiteit)، أو Hulpkas (HZIV). الأفضل فعل ذلك عند بداية العمل. الـziekenfonds يرد جزءاً من تكاليف الطبيب والمستشفى والأدوية. الجزء الذي يُدفع شخصياً هو الـremgeld. مع دخل منخفض قد تحصلين على verhoogde tegemoetkoming: عندها تدفعين أقل. مرض لمدة طويلة؟ عندها يدفع الـziekenfonds أيضاً تعويضاً. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'في بلجيكا يجب الانضمام إلى صندوق تأمين صحي: ziekenfonds (mutualiteit)، أو Hulpkas (HZIV). الأفضل فعل ذلك عند بداية العمل. الـziekenfonds يرد جزءاً من تكاليف الطبيب والمستشفى والأدوية. الجزء الذي يُدفع شخصياً هو الـremgeld. مع دخل منخفض قد يوجد حق في verhoogde tegemoetkoming: عندها يكون الدفع أقل. مرض لمدة طويلة؟ عندها يدفع الـziekenfonds أيضاً تعويضاً. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-    "be.c.insurance.p": "أريد أن أصبح عضواً في صندوق تأمين صحي. هل يمكنك مساعدتي؟", // nieuw, nalezen
-    "be.c.insurance.s": "بدأت العمل هنا قبل أسبوعين وليس لديك ziekenfonds بعد. ما التصرف الصحيح؟", // nieuw, nalezen
+    "be.c.doctor.w": "الرقم 1733 يساعد في إيجاد طبيب خارج ساعات العمل. 112 لحالات الطوارئ: خطر على الحياة، أو حريق، أو جريمة تحدث الآن.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance": "صندوق التأمين الصحي (ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.b": { m: 'في بلجيكا يجب الانضمام إلى صندوق تأمين صحي: ziekenfonds (mutualiteit)، أو Hulpkas (HZIV). الأفضل فعل ذلك عند بداية العمل. الـziekenfonds يرد جزءاً من تكاليف الطبيب والمستشفى والأدوية. الجزء الذي يُدفع شخصياً هو الـremgeld. مع دخل منخفض قد تحصل على verhoogde tegemoetkoming: عندها تدفع أقل. مرض لمدة طويلة؟ عندها يدفع الـziekenfonds أيضاً إعانة. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'في بلجيكا يجب الانضمام إلى صندوق تأمين صحي: ziekenfonds (mutualiteit)، أو Hulpkas (HZIV). الأفضل فعل ذلك عند بداية العمل. الـziekenfonds يرد جزءاً من تكاليف الطبيب والمستشفى والأدوية. الجزء الذي يُدفع شخصياً هو الـremgeld. مع دخل منخفض قد تحصلين على verhoogde tegemoetkoming: عندها تدفعين أقل. مرض لمدة طويلة؟ عندها يدفع الـziekenfonds أيضاً إعانة. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'في بلجيكا يجب الانضمام إلى صندوق تأمين صحي: ziekenfonds (mutualiteit)، أو Hulpkas (HZIV). الأفضل فعل ذلك عند بداية العمل. الـziekenfonds يرد جزءاً من تكاليف الطبيب والمستشفى والأدوية. الجزء الذي يُدفع شخصياً هو الـremgeld. مع دخل منخفض قد يوجد حق في verhoogde tegemoetkoming: عندها يكون الدفع أقل. مرض لمدة طويلة؟ عندها يدفع الـziekenfonds أيضاً إعانة. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen (AI-correctie 15 dec 2026)
+    "be.c.insurance.p": "أريد أن أصبح عضواً في صندوق تأمين صحي. هل يمكنك مساعدتي؟", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.s": "بدأت العمل هنا قبل أسبوعين وليس لديك ziekenfonds بعد. ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.o1": { m: 'انضمّ بسرعة إلى ziekenfonds.', f: 'انضمّي بسرعة إلى ziekenfonds.', x: 'الانضمام بسرعة إلى ziekenfonds.' }, // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.insurance.o2": { m: 'انتظر: تأمينك من بلدك يكفي.', f: 'انتظري: تأمينك من بلدك يكفي.', x: 'الانتظار: التأمين من البلد الأصلي يكفي.' }, // = c.insurance.o2 // nagelezen AI ronde 3
     "be.c.insurance.o3": { m: 'استخدم بطاقة تأمين صديق.', f: 'استخدمي بطاقة تأمين صديق.', x: 'استخدام بطاقة تأمين صديق.' }, // = c.insurance.o3 // nagelezen AI ronde 3
     "be.c.insurance.w": 'من دون ziekenfonds، يُدفع للطبيب والمستشفى من المال الخاص. الانضمام بسرعة يحميك. يمكن لصاحب العمل أو مكتب العمل المؤقت المساعدة.', // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.feelwell": { m: "كثير جداً؟ لست مضطراً أن تتحمّل ذلك وحدك", f: "كثير جداً؟ لستِ مضطرة أن تتحمّلي ذلك وحدك", x: "كثير جداً؟ لا داعي لتحمّل ذلك بلا مساعدة" }, // = c.feelwell
-    "be.c.feelwell.b": { m: "كل شخص يشعر أحياناً بالتعب أو التوتر أو الحزن. العمل الكثير (werkdruk)، أو النوم السيئ بسبب النوبات، أو الشوق إلى عائلتك قد يجعل الأمر ثقيلاً. لست مضطراً أن تتحمّل ذلك وحدك، وأن تقول «هذا كثير جداً» ليس ضعفاً. تكلّم مع شخص تثق به: مشرفك، أو الشخص المؤتمن (vertrouwenspersoon)، أو مستشار الوقاية (preventieadviseur psychosociale aspecten)، أو طبيب العمل (arbeidsarts)، أو طبيب العائلة (huisarts). يمكنك أيضاً أن تطلب بنفسك موعداً للحديث مع طبيب العمل. الأطباء لا يخبرون مديرك بما قلته. هل تفكّر في الانتحار، أو أنت قلق على شخص ما؟ اتصل بـ1813 (مجاناً، ليلاً ونهاراً)، أو تحدّث كتابةً على zelfmoord1813.be.", f: "كل شخص يشعر أحياناً بالتعب أو التوتر أو الحزن. العمل الكثير (werkdruk)، أو النوم السيئ بسبب النوبات، أو الشوق إلى عائلتك قد يجعل الأمر ثقيلاً. لستِ مضطرة أن تتحمّلي ذلك وحدك، وأن تقولي «هذا كثير جداً» ليس ضعفاً. تكلّمي مع شخص تثقين به: مشرفك، أو الشخص المؤتمن (vertrouwenspersoon)، أو مستشار الوقاية (preventieadviseur psychosociale aspecten)، أو طبيب العمل (arbeidsarts)، أو طبيب العائلة (huisarts). يمكنكِ أيضاً أن تطلبي بنفسك موعداً للحديث مع طبيب العمل. الأطباء لا يخبرون مديرك بما قلتِه. هل تفكّرين في الانتحار، أو أنتِ قلقة على شخص ما؟ اتصلي بـ1813 (مجاناً، ليلاً ونهاراً)، أو تحدّثي كتابةً على zelfmoord1813.be.", x: "كل شخص يشعر أحياناً بالتعب أو التوتر أو الحزن. العمل الكثير (werkdruk)، أو النوم السيئ بسبب النوبات، أو الشوق إلى العائلة قد يجعل الأمر ثقيلاً. لا داعي لتحمّل ذلك بلا مساعدة، وقول «هذا كثير جداً» ليس ضعفاً. الكلام مع شخص موثوق يساعد: المشرف، أو الشخص المؤتمن (vertrouwenspersoon)، أو مستشار الوقاية (preventieadviseur psychosociale aspecten)، أو طبيب العمل (arbeidsarts)، أو طبيب العائلة (huisarts). يمكن أيضاً طلب موعد للحديث مع طبيب العمل مباشرةً. الأطباء لا يخبرون المدير بما قيل لهم. أفكار عن الانتحار، أو قلق على شخص ما؟ الاتصال بـ1813 (مجاناً، ليلاً ونهاراً)، أو المحادثة كتابةً على zelfmoord1813.be." }, // nieuw, nalezen
+    "be.c.feelwell.b": { m: "كل شخص يشعر أحياناً بالتعب أو التوتر أو الحزن. العمل الكثير (werkdruk)، أو النوم السيئ بسبب النوبات، أو الشوق إلى عائلتك قد يجعل الأمر ثقيلاً. لست مضطراً أن تتحمّل ذلك وحدك، وأن تقول «هذا كثير جداً» ليس ضعفاً. تكلّم مع شخص تثق به: مشرفك، أو الشخص المؤتمن (vertrouwenspersoon)، أو مستشار الوقاية (preventieadviseur psychosociale aspecten)، أو طبيب العمل (arbeidsarts)، أو طبيب العائلة (huisarts). يمكنك أيضاً أن تطلب بنفسك موعداً للحديث مع طبيب العمل. الأطباء لا يخبرون مديرك بما قلته. هل تفكّر في الانتحار، أو أنت قلق على شخص ما؟ اتصل بـ1813 (مجاناً، ليلاً ونهاراً)، أو تحدّث كتابةً على zelfmoord1813.be.", f: "كل شخص يشعر أحياناً بالتعب أو التوتر أو الحزن. العمل الكثير (werkdruk)، أو النوم السيئ بسبب النوبات، أو الشوق إلى عائلتك قد يجعل الأمر ثقيلاً. لستِ مضطرة أن تتحمّلي ذلك وحدك، وأن تقولي «هذا كثير جداً» ليس ضعفاً. تكلّمي مع شخص تثقين به: مشرفك، أو الشخص المؤتمن (vertrouwenspersoon)، أو مستشار الوقاية (preventieadviseur psychosociale aspecten)، أو طبيب العمل (arbeidsarts)، أو طبيب العائلة (huisarts). يمكنكِ أيضاً أن تطلبي بنفسك موعداً للحديث مع طبيب العمل. الأطباء لا يخبرون مديرك بما قلتِه. هل تفكّرين في الانتحار، أو أنتِ قلقة على شخص ما؟ اتصلي بـ1813 (مجاناً، ليلاً ونهاراً)، أو تحدّثي كتابةً على zelfmoord1813.be.", x: "كل شخص يشعر أحياناً بالتعب أو التوتر أو الحزن. العمل الكثير (werkdruk)، أو النوم السيئ بسبب النوبات، أو الشوق إلى العائلة قد يجعل الأمر ثقيلاً. لا داعي لتحمّل ذلك بلا مساعدة، وقول «هذا كثير جداً» ليس ضعفاً. الكلام مع شخص موثوق يساعد: المشرف، أو الشخص المؤتمن (vertrouwenspersoon)، أو مستشار الوقاية (preventieadviseur psychosociale aspecten)، أو طبيب العمل (arbeidsarts)، أو طبيب العائلة (huisarts). يمكن أيضاً طلب موعد للحديث مع طبيب العمل مباشرةً. الأطباء لا يخبرون المدير بما قيل لهم. أفكار عن الانتحار، أو قلق على شخص ما؟ الاتصال بـ1813 (مجاناً، ليلاً ونهاراً)، أو المحادثة كتابةً على zelfmoord1813.be." }, // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.feelwell.p": "لستُ على ما يرام. هل يمكنني أن أتكلم معك قليلاً؟", // = c.feelwell.p
     "be.c.feelwell.s": { m: "منذ أسابيع تنام بشكل سيئ، والعمل كثير جداً. تشعر بتعب شديد. ماذا تفعل؟", f: "منذ أسابيع تنامين بشكل سيئ، والعمل كثير جداً. تشعرين بتعب شديد. ماذا تفعلين؟", x: "منذ أسابيع النوم سيئ، والعمل كثير جداً. التعب شديد. ما التصرف الصحيح؟" }, // = c.feelwell.s
-    "be.c.feelwell.o1": { m: "أخبر مشرفك أو طبيب العمل.", f: "أخبري مشرفك أو طبيب العمل.", x: "إخبار المشرف أو طبيب العمل." }, // nieuw, nalezen
+    "be.c.feelwell.o1": { m: "أخبر مشرفك أو طبيب العمل (arbeidsarts).", f: "أخبري مشرفك أو طبيب العمل (arbeidsarts).", x: "إخبار المشرف أو طبيب العمل (arbeidsarts)." }, // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.feelwell.o2": { m: "لا تقل شيئاً، واعمل أكثر وأسرع.", f: "لا تقولي شيئاً، واعملي أكثر وأسرع.", x: "السكوت، والعمل أكثر وأسرع." }, // = c.feelwell.o2
     "be.c.feelwell.o3": { m: "ابقَ في البيت، ولا تخبر أحداً بالسبب.", f: "ابقي في البيت، ولا تخبري أحداً بالسبب.", x: "البقاء في البيت، وعدم إخبار أحد بالسبب." }, // = c.feelwell.o3
     "be.c.feelwell.w": "قول ذلك مبكراً ليس ضعفاً. عندها يمكن البحث معاً عن حل، مثلاً نوبات أخرى. لا داعي لتحمّل ذلك بلا مساعدة.", // = c.feelwell.w
@@ -157,41 +157,41 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-    "be.w.huisartsenpost": "чергова служба сімейних лікарів увечері, вночі й на вихідних (huisartsenwachtpost)", // nieuw, nalezen
-    "be.c.doctor.q": "Чергова служба лікарів, чим я можу допомогти?", // nieuw, nalezen
-    "be.w.premie": "членський внесок (те, що платиш у ziekenfonds)", // nieuw, nalezen
+    "be.w.huisartsenpost": "чергова служба сімейних лікарів увечері, вночі й на вихідних (huisartsenwachtpost)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.q": "Чергова служба лікарів, чим я можу допомогти?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.premie": "членський внесок (те, що платиш у ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.w.eigenrisico": "власна частка (частина вартості, яку платиш ти)", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.w.zorgtoeslag": "підвищена компенсація (додаткова допомога з витратами на здоров’я при низькому доході)", // nieuw, nalezen
-    "be.w.verzekeraar": "лікарняна каса (ziekenfonds, mutualiteit)", // nieuw, nalezen
-    "be.s.insurance.1": "Я член лікарняної каси.", // nieuw, nalezen
-    "be.s.insurance.2": "Це відшкодовують?", // nieuw, nalezen
-    "be.s.insurance.3": "Я подаю заяву на підвищену компенсацію.", // nieuw, nalezen
-    "be.c.insurance.q": "У якій ти лікарняній касі?", // nieuw, nalezen
-    "be.c.insurance.a": "Не знаю. Я перевірю.", // nieuw, nalezen
+    "be.w.zorgtoeslag": "підвищена компенсація (додаткова допомога з витратами на здоров’я при низькому доході)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.verzekeraar": "лікарняна каса (ziekenfonds, mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.1": "Я член лікарняної каси.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.2": "Це відшкодовують?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.3": "Я подаю заяву на підвищену компенсацію.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.q": "У якій ти лікарняній касі?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.a": "Не знаю. Я перевірю.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor": "Лікар чи 112?", // = c.doctor
-    "be.c.doctor.b": "Обери сімейного лікаря (huisarts) біля дому. Потрібен лікар увечері, вночі або на вихідних? Дзвони 1733: тебе направлять до чергового лікаря (huisartsenwachtpost). Дзвони 112 тільки в надзвичайній ситуації: загроза життю, пожежа або злочин, який відбувається зараз. Ліки ти отримуєш в аптеці (apotheek).", // nieuw, nalezen
-    "be.c.doctor.p": "Ви ще приймаєте нових пацієнтів?", // nieuw, nalezen
+    "be.c.doctor.b": "Обери сімейного лікаря (huisarts) біля дому. Потрібен лікар увечері, вночі або на вихідних? Дзвони 1733: тебе направлять до чергового лікаря (huisartsenwachtpost). Дзвони 112 тільки в надзвичайній ситуації: загроза життю, пожежа або злочин, який відбувається зараз. Ліки ти отримуєш в аптеці (apotheek).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.p": "Ви ще приймаєте нових пацієнтів?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor.s": "Суботній вечір. У твоєї дитини висока температура, але вона при тямі й дихає нормально. Що ти зробиш?", // = c.doctor.s
     "be.c.doctor.o1": "Подзвониш 1733.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.doctor.o2": "Подзвониш 112.", // = c.doctor.o2
     "be.c.doctor.o3": "Чекатимеш до понеділка й нічого не робитимеш.", // = c.doctor.o3
-    "be.c.doctor.w": "1733 допомагає знайти лікаря поза робочими годинами. 112 — для надзвичайних ситуацій: загроза життю, пожежа або злочин, який відбувається зараз.", // nieuw, nalezen
-    "be.c.insurance": "Твоя лікарняна каса (ziekenfonds)", // nieuw, nalezen
+    "be.c.doctor.w": "1733 допомагає знайти лікаря поза робочими годинами. 112 — для надзвичайних ситуацій: загроза життю, пожежа або злочин, який відбувається зараз.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance": "Твоя лікарняна каса (ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.b": "У Бельгії ти мусиш вступити до лікарняної каси: ziekenfonds (mutualiteit) або Hulpkas (HZIV). Зроби це, коли починаєш працювати. Ziekenfonds повертає частину витрат на лікаря, лікарню та ліки. Частина, яку платиш ти, називається remgeld. З низьким доходом ти можеш отримати verhoogde tegemoetkoming: тоді платиш менше. Довго хворієш? Тоді ziekenfonds також виплачує тобі допомогу. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.insurance.p": "Я хочу вступити до лікарняної каси. Ви можете мені допомогти?", // nieuw, nalezen
-    "be.c.insurance.s": "Ти працюєш тут лише два тижні, і в тебе ще немає ziekenfonds. Що ти зробиш?", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.insurance.p": "Я хочу вступити до лікарняної каси. Ви можете мені допомогти?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.s": "Ти працюєш тут лише два тижні, і в тебе ще немає ziekenfonds. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.o1": "Швидко вступиш до ziekenfonds.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.insurance.o2": "Почекаєш: страхування з твоєї країни вистачить.", // = c.insurance.o2
     "be.c.insurance.o3": "Користуватимешся страховою карткою друга.", // = c.insurance.o3
-    "be.c.insurance.w": "Без ziekenfonds ти платиш лікарю та лікарні з власної кишені. Швидко вступити — значить захистити себе. Роботодавець або агентство тимчасової роботи можуть допомогти.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    "be.c.feelwell": "Забагато? Не залишайся з цим наодинці", // nieuw, nalezen (= c.feelwell)
-    "be.c.feelwell.b": "Кожен часом почувається втомленим, напруженим або сумним. Забагато роботи (werkdruk), поганий сон через змінну роботу або туга за родиною можуть зробити все важким. Не треба нести це наодинці, і сказати «це забагато» — не слабкість. Поговори з кимось, кому довіряєш: з керівником, з довіреною особою (vertrouwenspersoon) або з радником з профілактики (preventieadviseur psychosociale aspecten), з лікарем з медицини праці (arbeidsarts) або зі своїм сімейним лікарем (huisarts). Ти також можеш з власної ініціативи попросити про розмову з лікарем з медицини праці. Лікарі не переказують керівникові того, що ти їм кажеш. Думаєш про самогубство або хвилюєшся за когось? Подзвони на 1813 (безкоштовно, вдень і вночі) або напиши в чат на zelfmoord1813.be.", // nieuw, nalezen
-    "be.c.feelwell.p": "Мені не дуже добре. Можна з тобою трохи поговорити?", // nieuw, nalezen (= c.feelwell.p)
-    "be.c.feelwell.s": { m: "Уже кілька тижнів ти погано спиш, а роботи забагато. Ти почуваєшся дуже втомленим. Що ти зробиш?", f: "Уже кілька тижнів ти погано спиш, а роботи забагато. Ти почуваєшся дуже втомленою. Що ти зробиш?", x: "Уже кілька тижнів ти погано спиш, а роботи забагато. Сил зовсім немає. Що ти зробиш?" }, // nieuw, nalezen (= c.feelwell.s)
-    "be.c.feelwell.o1": "Скажеш керівнику або лікарю з медицини праці (arbeidsarts).", // nieuw, nalezen
-    "be.c.feelwell.o2": "Нічого не скажеш і працюватимеш більше й швидше.", // nieuw, nalezen (= c.feelwell.o2)
-    "be.c.feelwell.o3": "Залишишся вдома й нікому не скажеш чому.", // nieuw, nalezen (= c.feelwell.o3)
-    "be.c.feelwell.w": "Сказати про це рано — не слабкість. Тоді ви разом можете шукати вихід, наприклад інші зміни. Не треба справлятися з цим наодинці.", // nieuw, nalezen (= c.feelwell.w)
+    "be.c.insurance.w": "Без ziekenfonds ти платиш лікарю та лікарні з власної кишені. Швидко вступити — значить захистити себе. Роботодавець або агентство тимчасової роботи можуть допомогти.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell": "Забагато? Не залишайся з цим наодинці", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.b": "Кожен часом почувається втомленим, напруженим або сумним. Забагато роботи (werkdruk), поганий сон через змінну роботу або туга за родиною можуть зробити все важким. Не треба нести це наодинці, і сказати «це забагато» — не слабкість. Поговори з кимось, кому довіряєш: з керівником, з довіреною особою (vertrouwenspersoon) або з радником з профілактики (preventieadviseur psychosociale aspecten), з лікарем з медицини праці (arbeidsarts) або зі своїм сімейним лікарем (huisarts). Ти також можеш з власної ініціативи попросити про розмову з лікарем з медицини праці. Лікарі не переказують керівникові того, що ти їм кажеш. Думаєш про самогубство або хвилюєшся за когось? Подзвони на 1813 (безкоштовно, вдень і вночі) або напиши в чат на zelfmoord1813.be.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.p": "Мені не дуже добре. Можна з тобою трохи поговорити?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.s": { m: "Уже кілька тижнів ти погано спиш, а роботи забагато. Ти почуваєшся дуже втомленим. Що ти зробиш?", f: "Уже кілька тижнів ти погано спиш, а роботи забагато. Ти почуваєшся дуже втомленою. Що ти зробиш?", x: "Уже кілька тижнів ти погано спиш, а роботи забагато. Сил зовсім немає. Що ти зробиш?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o1": "Скажеш керівнику або лікарю з медицини праці (arbeidsarts).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o2": "Нічого не скажеш і працюватимеш більше й швидше.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o3": "Залишишся вдома й нікому не скажеш чому.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.w": "Сказати про це рано — не слабкість. Тоді ви разом можете шукати вихід, наприклад інші зміни. Не треба справлятися з цим наодинці.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {
@@ -233,79 +233,79 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    "be.w.huisartsenpost": "dyżur lekarzy rodzinnych wieczorem, w nocy i w weekend (huisartsenwachtpost)", // nieuw, nalezen
-    "be.c.doctor.q": "Dyżur lekarzy rodzinnych, w czym mogę pomóc?", // nieuw, nalezen
-    "be.w.premie": "składka członkowska (to, co płacisz do ziekenfonds)", // nieuw, nalezen
+    "be.w.huisartsenpost": "dyżur lekarzy rodzinnych wieczorem, w nocy i w weekend (huisartsenwachtpost)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.q": "Dyżur lekarzy rodzinnych, w czym mogę pomóc?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.premie": "składka członkowska (to, co płacisz do ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.w.eigenrisico": "udział własny (część kosztów, którą płacisz z własnej kieszeni)", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.w.zorgtoeslag": "podwyższony zwrot (dodatkowa pomoc w kosztach leczenia przy niskich dochodach)", // nieuw, nalezen
-    "be.w.verzekeraar": "kasa chorych (ziekenfonds, mutualiteit)", // nieuw, nalezen
-    "be.s.insurance.1": "Należę do kasy chorych.", // nieuw, nalezen
-    "be.s.insurance.2": "Czy to jest refundowane?", // nieuw, nalezen
-    "be.s.insurance.3": "Składam wniosek o podwyższony zwrot.", // nieuw, nalezen
-    "be.c.insurance.q": "W której jesteś kasie chorych?", // nieuw, nalezen
-    "be.c.insurance.a": "Nie wiem. Sprawdzę to.", // nieuw, nalezen
+    "be.w.zorgtoeslag": "podwyższony zwrot (dodatkowa pomoc w kosztach leczenia przy niskich dochodach)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.verzekeraar": "kasa chorych (ziekenfonds, mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.1": "Należę do kasy chorych.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.2": "Czy to jest refundowane?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.3": "Składam wniosek o podwyższony zwrot.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.q": "W której jesteś kasie chorych?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.a": "Nie wiem. Sprawdzę to.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor": "Lekarz czy 112?", // = c.doctor
-    "be.c.doctor.b": "Wybierz lekarza rodzinnego (huisarts) blisko domu. Potrzebujesz lekarza wieczorem, w nocy albo w weekend? Dzwoń pod 1733: skierują cię do lekarza dyżurnego (huisartsenwachtpost). Pod 112 dzwoń tylko w nagłym wypadku: zagrożenie życia, pożar albo przestępstwo, które dzieje się teraz. Leki dostajesz w aptece (apotheek).", // nieuw, nalezen
-    "be.c.doctor.p": "Czy przyjmuje pan/pani jeszcze nowych pacjentów?", // nieuw, nalezen
+    "be.c.doctor.b": "Wybierz lekarza rodzinnego (huisarts) blisko domu. Potrzebujesz lekarza wieczorem, w nocy albo w weekend? Dzwoń pod 1733: skierują cię do lekarza dyżurnego (huisartsenwachtpost). Pod 112 dzwoń tylko w nagłym wypadku: zagrożenie życia, pożar albo przestępstwo, które dzieje się teraz. Leki dostajesz w aptece (apotheek).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.p": "Czy przyjmuje pan/pani jeszcze nowych pacjentów?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor.s": "Jest sobota w nocy. Twoje dziecko ma wysoką gorączkę, ale jest przytomne i normalnie oddycha. Co robisz?", // = c.doctor.s
     "be.c.doctor.o1": "Dzwonisz pod 1733.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.doctor.o2": "Dzwonisz pod 112.", // = c.doctor.o2
     "be.c.doctor.o3": "Czekasz do poniedziałku i nic nie robisz.", // = c.doctor.o3
-    "be.c.doctor.w": "1733 pomaga znaleźć lekarza poza godzinami pracy przychodni. 112 jest na nagłe wypadki: zagrożenie życia, pożar albo przestępstwo, które dzieje się teraz.", // nieuw, nalezen
-    "be.c.insurance": "Twoja kasa chorych (ziekenfonds)", // nieuw, nalezen
+    "be.c.doctor.w": "1733 pomaga znaleźć lekarza poza godzinami pracy przychodni. 112 jest na nagłe wypadki: zagrożenie życia, pożar albo przestępstwo, które dzieje się teraz.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance": "Twoja kasa chorych (ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.b": "W Belgii musisz należeć do kasy chorych: ziekenfonds (mutualiteit) albo Hulpkas (HZIV). Zrób to, kiedy zaczynasz pracę. Ziekenfonds zwraca część kosztów lekarza, szpitala i leków. Część, którą płacisz z własnej kieszeni, to remgeld. Przy niskich dochodach możesz dostać verhoogde tegemoetkoming: wtedy płacisz mniej. Chorujesz długo? Wtedy ziekenfonds wypłaca ci też zasiłek. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.insurance.p": "Chcę zapisać się do kasy chorych. Może mi pan/pani pomóc?", // nieuw, nalezen
-    "be.c.insurance.s": "Od dwóch tygodni tu pracujesz i nie masz jeszcze ziekenfonds. Co robisz?", // nieuw, nalezen
+    "be.c.insurance.p": "Chcę zapisać się do kasy chorych. Może mi pan/pani pomóc?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.s": "Od dwóch tygodni tu pracujesz i nie masz jeszcze ziekenfonds. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.o1": "Szybko zapisujesz się do ziekenfonds.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.insurance.o2": "Czekasz: ubezpieczenie z twojego kraju wystarczy.", // = c.insurance.o2
     "be.c.insurance.o3": "Używasz karty ubezpieczenia kolegi.", // = c.insurance.o3
     "be.c.insurance.w": "Bez ziekenfonds za lekarza i szpital płacisz z własnej kieszeni. Szybkie zapisanie się chroni cię. Pracodawca albo agencja pracy tymczasowej może ci pomóc.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.feelwell": "Za dużo? Nie musisz radzić sobie w pojedynkę", // nieuw, nalezen (= c.feelwell)
-    "be.c.feelwell.b": "Każdy czasem czuje się zmęczony, zestresowany albo smutny. Za dużo pracy (werkdruk), zły sen przez pracę zmianową albo tęsknota za rodziną mogą sprawić, że jest ciężko. Nie musisz dźwigać tego w pojedynkę, a powiedzieć „to za dużo” to nie słabość. Porozmawiaj z kimś, komu ufasz: z przełożonym, z osobą zaufania (vertrouwenspersoon) albo z doradcą ds. prewencji (preventieadviseur psychosociale aspecten), z lekarzem medycyny pracy (arbeidsarts) albo ze swoim lekarzem rodzinnym (huisarts). Możesz też z własnej inicjatywy poprosić o rozmowę z lekarzem medycyny pracy. Lekarze nie przekazują szefowi tego, co im mówisz. Myślisz o samobójstwie albo martwisz się o kogoś? Zadzwoń pod 1813 (bezpłatnie, w dzień i w nocy) albo napisz na czacie na zelfmoord1813.be.", // nieuw, nalezen
-    "be.c.feelwell.p": "Nie czuję się najlepiej. Czy mogę chwilę z tobą porozmawiać?", // nieuw, nalezen (= c.feelwell.p)
-    "be.c.feelwell.s": { m: "Od tygodni źle śpisz, a pracy jest za dużo. Czujesz się bardzo zmęczony. Co robisz?", f: "Od tygodni źle śpisz, a pracy jest za dużo. Czujesz się bardzo zmęczona. Co robisz?", x: "Od tygodni źle śpisz, a pracy jest za dużo. Bardzo brakuje ci sił. Co robisz?" }, // nieuw, nalezen (= c.feelwell.s)
-    "be.c.feelwell.o1": "Mówisz o tym przełożonemu albo lekarzowi medycyny pracy (arbeidsarts).", // nieuw, nalezen
-    "be.c.feelwell.o2": "Nic nie mówisz i pracujesz ciężej i szybciej.", // nieuw, nalezen (= c.feelwell.o2)
-    "be.c.feelwell.o3": "Zostajesz w domu i nikomu nie mówisz dlaczego.", // nieuw, nalezen (= c.feelwell.o3)
-    "be.c.feelwell.w": "Powiedzieć o tym wcześnie to nie słabość. Wtedy razem możecie szukać wyjścia, na przykład innych zmian. Nie musisz radzić sobie z tym w pojedynkę.", // nieuw, nalezen (= c.feelwell.w)
+    "be.c.feelwell": "Za dużo? Nie musisz radzić sobie w pojedynkę", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.b": "Każdy czasem czuje się zmęczony, zestresowany albo smutny. Za dużo pracy (werkdruk), zły sen przez pracę zmianową albo tęsknota za rodziną mogą sprawić, że jest ciężko. Nie musisz dźwigać tego w pojedynkę, a powiedzieć „to za dużo” to nie słabość. Porozmawiaj z kimś, komu ufasz: z przełożonym, z osobą zaufania (vertrouwenspersoon) albo z doradcą ds. prewencji (preventieadviseur psychosociale aspecten), z lekarzem medycyny pracy (arbeidsarts) albo ze swoim lekarzem rodzinnym (huisarts). Możesz też z własnej inicjatywy poprosić o rozmowę z lekarzem medycyny pracy. Lekarze nie przekazują szefowi tego, co im mówisz. Myślisz o samobójstwie albo martwisz się o kogoś? Zadzwoń pod 1813 (bezpłatnie, w dzień i w nocy) albo napisz na czacie na zelfmoord1813.be.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.p": "Nie czuję się najlepiej. Czy mogę chwilę z tobą porozmawiać?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.s": { m: "Od tygodni źle śpisz, a pracy jest za dużo. Czujesz się bardzo zmęczony. Co robisz?", f: "Od tygodni źle śpisz, a pracy jest za dużo. Czujesz się bardzo zmęczona. Co robisz?", x: "Od tygodni źle śpisz, a pracy jest za dużo. Bardzo brakuje ci sił. Co robisz?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o1": "Mówisz o tym przełożonemu albo lekarzowi medycyny pracy (arbeidsarts).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o2": "Nic nie mówisz i pracujesz ciężej i szybciej.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o3": "Zostajesz w domu i nikomu nie mówisz dlaczego.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.w": "Powiedzieć o tym wcześnie to nie słabość. Wtedy razem możecie szukać wyjścia, na przykład innych zmian. Nie musisz radzić sobie z tym w pojedynkę.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {
-    "be.w.huisartsenpost": "centrul de gardă al medicilor de familie seara, noaptea și în weekend (huisartsenwachtpost)", // nieuw, nalezen
-    "be.c.doctor.q": "Centrul de gardă, cu ce vă pot ajuta?", // nieuw, nalezen
-    "be.w.premie": "cotizația (ce plătești la ziekenfonds)", // nieuw, nalezen
-    "be.w.eigenrisico": "partea ta (partea din cost pe care o plătești tu)", // nieuw, nalezen
-    "be.w.zorgtoeslag": "rambursarea mărită (ajutor în plus la costurile de sănătate, pentru venit mic)", // nieuw, nalezen
-    "be.w.verzekeraar": "casa de asigurări de sănătate (ziekenfonds, mutualiteit)", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    "be.s.insurance.1": "Sunt membru al unei case de asigurări de sănătate.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    "be.s.insurance.2": "Se rambursează asta?", // nieuw, nalezen
-    "be.s.insurance.3": "Cer rambursarea mărită.", // nieuw, nalezen
-    "be.c.insurance.q": "La ce casă de asigurări de sănătate ești?", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    "be.c.insurance.a": "Nu știu. Verific.", // nieuw, nalezen
+    "be.w.huisartsenpost": "centrul de gardă al medicilor de familie seara, noaptea și în weekend (huisartsenwachtpost)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.q": "Centrul de gardă, cu ce vă pot ajuta?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.premie": "cotizația (ce plătești la ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.eigenrisico": "partea ta (partea din cost pe care o plătești tu)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.zorgtoeslag": "rambursarea mărită (ajutor în plus la costurile de sănătate, pentru venit mic)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.verzekeraar": "casa de asigurări de sănătate (ziekenfonds, mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.1": "Sunt membru al unei case de asigurări de sănătate.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.2": "Se rambursează asta?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.3": "Cer rambursarea mărită.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.q": "La ce casă de asigurări de sănătate ești?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.a": "Nu știu. Verific.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor": "Doctor sau 112?", // = c.doctor
-    "be.c.doctor.b": "Alege un medic de familie (huisarts) aproape de casă. Ai nevoie de un medic seara, noaptea sau în weekend? Sună la 1733: te trimit la medicul de gardă (huisartsenwachtpost). Sună la 112 doar în caz de urgență: pericol de moarte, incendiu sau o infracțiune care are loc acum. Medicamentele le iei de la farmacie (apotheek).", // nieuw, nalezen
-    "be.c.doctor.p": "Mai primiți pacienți noi?", // nieuw, nalezen
+    "be.c.doctor.b": "Alege un medic de familie (huisarts) aproape de casă. Ai nevoie de un medic seara, noaptea sau în weekend? Sună la 1733: te trimit la medicul de gardă (huisartsenwachtpost). Sună la 112 doar în caz de urgență: pericol de moarte, incendiu sau o infracțiune care are loc acum. Medicamentele le iei de la farmacie (apotheek).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.p": "Mai primiți pacienți noi?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor.s": "E sâmbătă noaptea. Copilul tău are febră mare, dar e treaz și respiră normal. Ce faci?", // = c.doctor.s
     "be.c.doctor.o1": "Suni la 1733.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.doctor.o2": "Suni la 112.", // = c.doctor.o2
     "be.c.doctor.o3": "Aștepți până luni și nu faci nimic.", // = c.doctor.o3
-    "be.c.doctor.w": "1733 te ajută să găsești un medic în afara orelor de program. 112 e pentru urgențe: pericol de moarte, incendiu sau o infracțiune care are loc acum.", // nieuw, nalezen
-    "be.c.insurance": "Casa ta de sănătate (ziekenfonds)", // nieuw, nalezen
-    "be.c.insurance.b": "În Belgia trebuie să te înscrii la o casă de sănătate: un ziekenfonds (mutualiteit) sau Hulpkas (HZIV). Fă asta când începi să lucrezi. Ziekenfonds-ul îți dă înapoi o parte din costurile pentru medic, spital și medicamente. Partea pe care o plătești tu e remgeld. Cu un venit mic poți primi verhoogde tegemoetkoming: atunci plătești mai puțin. Boala durează mult timp? Atunci ziekenfonds-ul îți plătește și o indemnizație. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    "be.c.insurance.p": "Vreau să mă înscriu la o casă de sănătate. Mă puteți ajuta?", // nieuw, nalezen
-    "be.c.insurance.s": "Lucrezi aici de două săptămâni și încă nu ai ziekenfonds. Ce faci?", // nieuw, nalezen
+    "be.c.doctor.w": "1733 te ajută să găsești un medic în afara orelor de program. 112 e pentru urgențe: pericol de moarte, incendiu sau o infracțiune care are loc acum.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance": "Casa ta de asigurări de sănătate (ziekenfonds)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    "be.c.insurance.b": "În Belgia trebuie să te înscrii la o casă de asigurări de sănătate: un ziekenfonds (mutualiteit) sau Hulpkas (HZIV). Fă asta când începi să lucrezi. Ziekenfonds-ul îți dă înapoi o parte din costurile pentru medic, spital și medicamente. Partea pe care o plătești tu e remgeld. Cu un venit mic poți primi verhoogde tegemoetkoming: atunci plătești mai puțin. Boala durează mult timp? Atunci ziekenfonds-ul îți plătește și o indemnizație. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    "be.c.insurance.p": "Vreau să mă înscriu la o casă de asigurări de sănătate. Mă puteți ajuta?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    "be.c.insurance.s": "Lucrezi aici de două săptămâni și încă nu ai ziekenfonds. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.o1": "Te înscrii repede la un ziekenfonds.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.insurance.o2": "Aștepți: asigurarea din țara ta e suficientă.", // = c.insurance.o2
     "be.c.insurance.o3": "Folosești cardul de asigurare al unui prieten.", // = c.insurance.o3
-    "be.c.insurance.w": "Fără ziekenfonds plătești din buzunarul tău medicul și spitalul. Dacă te înscrii repede, te protejezi. Angajatorul sau agenția de muncă temporară te poate ajuta.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    "be.c.feelwell": { m: "Prea mult? Nu trebuie să faci totul singur", f: "Prea mult? Nu trebuie să faci totul singură", x: "Prea mult? Nu trebuie să faci totul fără ajutor" }, // nieuw, nalezen (= c.feelwell)
-    "be.c.feelwell.b": "Toată lumea se simte uneori obosită, stresată sau tristă. Prea mult de lucru (werkdruk), somnul prost din cauza schimburilor sau dorul de familie pot face totul greu. Nu trebuie să duci povara fără ajutor, iar să spui „e prea mult” nu e o slăbiciune. Vorbește cu cineva în care ai încredere: cu șeful, cu persoana de încredere (vertrouwenspersoon) sau cu consilierul de prevenire (preventieadviseur psychosociale aspecten), cu medicul de medicina muncii (arbeidsarts) sau cu medicul tău de familie (huisarts). Poți cere și tu o discuție cu medicul de medicina muncii. Medicii nu-i spun șefului ce le-ai spus. Te gândești la sinucidere sau îți faci griji pentru cineva? Sună la 1813 (gratuit, zi și noapte) sau scrie pe chat la zelfmoord1813.be.", // nieuw, nalezen
-    "be.c.feelwell.p": "Nu mă simt prea bine. Pot să vorbesc puțin cu tine?", // nieuw, nalezen (= c.feelwell.p)
-    "be.c.feelwell.s": { m: "De câteva săptămâni dormi prost și munca e prea multă. Te simți foarte obosit. Ce faci?", f: "De câteva săptămâni dormi prost și munca e prea multă. Te simți foarte obosită. Ce faci?", x: "De câteva săptămâni dormi prost și munca e prea multă. Simți o oboseală foarte mare. Ce faci?" }, // nieuw, nalezen (= c.feelwell.s)
-    "be.c.feelwell.o1": "Îi spui șefului sau medicului de medicina muncii (arbeidsarts).", // nieuw, nalezen
-    "be.c.feelwell.o2": "Nu spui nimic și muncești mai mult și mai repede.", // nieuw, nalezen (= c.feelwell.o2)
-    "be.c.feelwell.o3": "Rămâi acasă și nu spui nimănui de ce.", // nieuw, nalezen (= c.feelwell.o3)
-    "be.c.feelwell.w": "Să spui asta din timp nu e o slăbiciune. Atunci puteți căuta împreună o soluție, de exemplu alte schimburi. Nu trebuie să treci prin asta fără ajutor.", // nieuw, nalezen (= c.feelwell.w)
+    "be.c.insurance.w": "Fără ziekenfonds plătești din buzunarul tău medicul și spitalul. Dacă te înscrii repede, te protejezi. Angajatorul sau agenția de muncă temporară te poate ajuta.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell": { m: "Prea mult? Nu trebuie să faci totul singur", f: "Prea mult? Nu trebuie să faci totul singură", x: "Prea mult? Nu trebuie să faci totul fără ajutor" }, // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.b": "Toată lumea se simte uneori obosită, stresată sau tristă. Prea mult de lucru (werkdruk), somnul prost din cauza schimburilor sau dorul de familie pot face totul greu. Nu trebuie să duci povara fără ajutor, iar să spui „e prea mult” nu e o slăbiciune. Vorbește cu cineva în care ai încredere: cu șeful, cu persoana de încredere (vertrouwenspersoon) sau cu consilierul de prevenire (preventieadviseur psychosociale aspecten), cu medicul de medicina muncii (arbeidsarts) sau cu medicul tău de familie (huisarts). Poți cere și tu o discuție cu medicul de medicina muncii. Medicii nu-i spun șefului ce le-ai spus. Te gândești la sinucidere sau îți faci griji pentru cineva? Sună la 1813 (gratuit, zi și noapte) sau scrie pe chat la zelfmoord1813.be.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.p": "Nu mă simt prea bine. Pot să vorbesc puțin cu tine?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.s": { m: "De câteva săptămâni dormi prost și munca e prea multă. Te simți foarte obosit. Ce faci?", f: "De câteva săptămâni dormi prost și munca e prea multă. Te simți foarte obosită. Ce faci?", x: "De câteva săptămâni dormi prost și munca e prea multă. Simți o oboseală foarte mare. Ce faci?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o1": "Îi spui șefului sau medicului de medicina muncii (arbeidsarts).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o2": "Nu spui nimic și muncești mai mult și mai repede.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o3": "Rămâi acasă și nu spui nimănui de ce.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.w": "Să spui asta din timp nu e o slăbiciune. Atunci puteți căuta împreună o soluție, de exemplu alte schimburi. Nu trebuie să treci prin asta fără ajutor.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const bg: Gloss = {
@@ -423,41 +423,41 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-    "be.w.huisartsenpost": "le poste de garde des médecins généralistes le soir, la nuit et le week-end (huisartsenwachtpost)", // nieuw, nalezen
-    "be.c.doctor.q": "Poste de garde, que puis-je faire pour vous ?", // nieuw, nalezen
-    "be.w.premie": "la cotisation (ce que tu paies au ziekenfonds, la mutuelle)", // nieuw, nalezen
-    "be.w.eigenrisico": "le ticket modérateur (la part des frais que tu paies toi-même)", // nieuw, nalezen
-    "be.w.zorgtoeslag": "l’intervention majorée (une aide en plus pour les frais de santé, pour un petit revenu)", // nieuw, nalezen
-    "be.w.verzekeraar": "la mutuelle (ziekenfonds, mutualiteit)", // nieuw, nalezen
-    "be.s.insurance.1": "Je suis membre d’une mutuelle.", // nieuw, nalezen
-    "be.s.insurance.2": "Est-ce que c’est remboursé ?", // nieuw, nalezen
-    "be.s.insurance.3": "Je demande l’intervention majorée.", // nieuw, nalezen
-    "be.c.insurance.q": "Tu es dans quelle mutuelle ?", // nieuw, nalezen
-    "be.c.insurance.a": "Je ne sais pas. Je vais vérifier.", // nieuw, nalezen
+    "be.w.huisartsenpost": "le poste de garde des médecins généralistes le soir, la nuit et le week-end (huisartsenwachtpost)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.q": "Poste de garde, que puis-je faire pour vous ?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.premie": "la cotisation (ce que tu paies au ziekenfonds, la mutuelle)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.eigenrisico": "le ticket modérateur (la part des frais que tu paies toi-même)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.zorgtoeslag": "l’intervention majorée (une aide en plus pour les frais de santé, pour un petit revenu)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.verzekeraar": "la mutuelle (ziekenfonds, mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.1": "Je suis membre d’une mutuelle.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.2": "Est-ce que c’est remboursé ?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.insurance.3": "Je demande l’intervention majorée.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.q": "Tu es dans quelle mutuelle ?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.a": "Je ne sais pas. Je vais vérifier.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor": "Médecin ou 112 ?", // = c.doctor
-    "be.c.doctor.b": "Choisis un médecin généraliste (huisarts) près de chez toi. Tu as besoin d’un médecin le soir, la nuit ou le week-end ? Appelle le 1733 : on t’envoie au médecin de garde (huisartsenwachtpost). Appelle le 112 seulement en cas d’urgence : danger de mort, incendie ou crime en train de se passer. Les médicaments, tu les reçois à la pharmacie (apotheek).", // nieuw, nalezen
-    "be.c.doctor.p": "Vous prenez encore de nouveaux patients ?", // nieuw, nalezen
+    "be.c.doctor.b": "Choisis un médecin généraliste (huisarts) près de chez toi. Tu as besoin d’un médecin le soir, la nuit ou le week-end ? Appelle le 1733 : on t’envoie au médecin de garde (huisartsenwachtpost). Appelle le 112 seulement en cas d’urgence : danger de mort, incendie ou crime en train de se passer. Les médicaments, tu les reçois à la pharmacie (apotheek).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.doctor.p": "Vous prenez encore de nouveaux patients ?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.doctor.s": "C’est samedi soir. Ton enfant a beaucoup de fièvre, mais il est réveillé et respire normalement. Que fais-tu ?", // = c.doctor.s
     "be.c.doctor.o1": "Appelle le 1733.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.doctor.o2": "Appelle le 112.", // = c.doctor.o2
     "be.c.doctor.o3": "Attends lundi et ne fais rien.", // = c.doctor.o3
-    "be.c.doctor.w": "Le 1733 t’aide à trouver un médecin en dehors des heures de bureau. Le 112, c’est pour les urgences : danger de mort, incendie ou crime en train de se passer.", // nieuw, nalezen
-    "be.c.insurance": "Ta mutuelle (ziekenfonds)", // nieuw, nalezen
-    "be.c.insurance.b": "En Belgique, tu dois t’inscrire à une mutuelle : un ziekenfonds (mutualiteit), ou la Hulpkas (HZIV, la CAAMI). Fais-le quand tu commences à travailler. Le ziekenfonds rembourse une partie des frais du médecin, de l’hôpital et des médicaments. La part que tu paies toi-même, c’est le remgeld. Avec un petit revenu, tu peux recevoir la verhoogde tegemoetkoming : alors tu paies moins. Tu es malade longtemps ? Alors le ziekenfonds te paie aussi une indemnité. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen
-    "be.c.insurance.p": "Je veux m’inscrire à une mutuelle. Vous pouvez m’aider ?", // nieuw, nalezen
-    "be.c.insurance.s": "Tu as commencé à travailler ici il y a deux semaines et tu n’as pas encore de ziekenfonds. Que fais-tu ?", // nieuw, nalezen
+    "be.c.doctor.w": "Le 1733 t’aide à trouver un médecin en dehors des heures de bureau. Le 112, c’est pour les urgences : danger de mort, incendie ou crime en train de se passer.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance": "Ta mutuelle (ziekenfonds)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.b": "En Belgique, tu dois t’inscrire à une mutuelle : un ziekenfonds (mutualiteit), ou la Hulpkas (HZIV, la CAAMI). Fais-le quand tu commences à travailler. Le ziekenfonds rembourse une partie des frais du médecin, de l’hôpital et des médicaments. La part que tu paies toi-même, c’est le remgeld. Avec un petit revenu, tu peux recevoir la verhoogde tegemoetkoming : alors tu paies moins. Tu es malade longtemps ? Alors le ziekenfonds te paie aussi une indemnité. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.p": "Je veux m’inscrire à une mutuelle. Vous pouvez m’aider ?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.insurance.s": "Tu as commencé à travailler ici il y a deux semaines et tu n’as pas encore de ziekenfonds. Que fais-tu ?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.insurance.o1": "Inscris-toi vite à un ziekenfonds.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.insurance.o2": "Attends : l’assurance de ton pays suffit.", // = c.insurance.o2
     "be.c.insurance.o3": "Utilise la carte d’assurance d’un ami.", // = c.insurance.o3
-    "be.c.insurance.w": "Sans ziekenfonds, tu paies toi-même le médecin et l’hôpital. T’inscrire vite te protège. Ton employeur ou ton agence d’intérim peut t’aider.", // nieuw, nalezen
-    "be.c.feelwell": "C’est trop ? Tu n’as pas à porter ça sans aide", // nieuw, nalezen
-    "be.c.feelwell.b": "Tout le monde se sent parfois fatigué, stressé ou triste. Trop de travail (werkdruk), un mauvais sommeil à cause du travail posté ou le manque de ta famille peuvent rendre les choses lourdes. Tu n’as pas à porter ça sans aide, et dire “c’est trop” n’est pas une faiblesse. Parle à quelqu’un de confiance : ton responsable, la personne de confiance (vertrouwenspersoon) ou le conseiller en prévention (preventieadviseur psychosociale aspecten), le médecin du travail (arbeidsarts) ou ton médecin généraliste (huisarts). Tu peux aussi demander toi-même un entretien avec le médecin du travail. Les médecins ne répètent pas à ton patron ce que tu as dit. Tu penses au suicide, ou tu t’inquiètes pour quelqu’un ? Appelle le 1813 (gratuit, jour et nuit), ou chatte sur zelfmoord1813.be.", // nieuw, nalezen
-    "be.c.feelwell.p": "Ça ne va pas très bien. Je peux te parler un moment ?", // nieuw, nalezen
-    "be.c.feelwell.s": { m: "Depuis des semaines, tu dors mal et le travail est trop lourd. Tu te sens très fatigué. Que fais-tu ?", f: "Depuis des semaines, tu dors mal et le travail est trop lourd. Tu te sens très fatiguée. Que fais-tu ?", x: "Depuis des semaines, tu dors mal et le travail est trop lourd. Tu ressens une grande fatigue. Que fais-tu ?" }, // nieuw, nalezen
-    "be.c.feelwell.o1": "Tu en parles à ton responsable ou au médecin du travail (arbeidsarts).", // nieuw, nalezen
-    "be.c.feelwell.o2": "Tu ne dis rien, et tu travailles plus dur et plus vite.", // nieuw, nalezen
-    "be.c.feelwell.o3": "Tu restes à la maison, et tu ne dis à personne pourquoi.", // nieuw, nalezen
-    "be.c.feelwell.w": "Le dire tôt n’est pas une faiblesse. Alors vous pouvez chercher ensemble une solution, par exemple d’autres horaires d’équipe. Tu n’as pas à faire ça sans aide.", // nieuw, nalezen
+    "be.c.insurance.w": "Sans ziekenfonds, tu paies toi-même le médecin et l’hôpital. T’inscrire vite te protège. Ton employeur ou ton agence d’intérim peut t’aider.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell": "C’est trop ? Tu n’as pas à porter ça sans aide", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.b": "Tout le monde se sent parfois fatigué, stressé ou triste. Trop de travail (werkdruk), un mauvais sommeil à cause du travail posté ou ta famille qui te manque peuvent rendre les choses lourdes. Tu n’as pas à porter ça sans aide, et dire “c’est trop” n’est pas une faiblesse. Parle à quelqu’un de confiance : ton responsable, la personne de confiance (vertrouwenspersoon) ou le conseiller en prévention (preventieadviseur psychosociale aspecten), le médecin du travail (arbeidsarts) ou ton médecin généraliste (huisarts). Tu peux aussi demander toi-même un entretien avec le médecin du travail. Les médecins ne répètent pas à ton patron ce que tu as dit. Tu penses au suicide, ou tu t’inquiètes pour quelqu’un ? Appelle le 1813 (gratuit, jour et nuit), ou chatte sur zelfmoord1813.be.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    "be.c.feelwell.p": "Ça ne va pas très bien. Je peux te parler un moment ?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.s": { m: "Depuis des semaines, tu dors mal et le travail est trop lourd. Tu te sens très fatigué. Que fais-tu ?", f: "Depuis des semaines, tu dors mal et le travail est trop lourd. Tu te sens très fatiguée. Que fais-tu ?", x: "Depuis des semaines, tu dors mal et le travail est trop lourd. Tu ressens une grande fatigue. Que fais-tu ?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o1": "Tu en parles à ton responsable ou au médecin du travail (arbeidsarts).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o2": "Tu ne dis rien, et tu travailles plus dur et plus vite.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.o3": "Tu restes à la maison, et tu ne dis à personne pourquoi.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.feelwell.w": "Le dire tôt n’est pas une faiblesse. Alors vous pouvez chercher ensemble une solution, par exemple d’autres horaires d’équipe. Tu n’as pas à faire ça sans aide.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {

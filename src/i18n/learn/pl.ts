@@ -18,14 +18,14 @@ const t: CultureTranslation = {
     wordsPractised: "Powtórzone słowa",
     reviewComplete: "Powtórka skończona!",
     // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
-    moreDutch: "Więcej niderlandzkiego, poza aplikacją", // nieuw, nalezen (14 dec 2026)
-    moreDutchHint: "Ćwicz codziennie trochę, także poza aplikacją.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLibrary: "Biblioteka: zapytaj o kawiarnię językową. Tam rozmawiasz po niderlandzku z innymi ludźmi. Albo zapytaj o partnera językowego: kogoś, kto ćwiczy z tobą.", // nieuw, nalezen (14 dec 2026)
-    moreDutchIkdoemee: "Na tej stronie znajdziesz zajęcia we Flandrii. Razem spacerujecie, gotujecie albo rozmawiacie. Tak ćwiczysz niderlandzki.", // nieuw, nalezen (14 dec 2026)
-    moreDutchMusic: "Muzyka: słuchaj piosenek po niderlandzku. Śpiewaj z nimi, nawet jeśli nie wszystko rozumiesz.", // nieuw, nalezen (14 dec 2026)
-    moreDutchFilms: "Filmy i seriale: włącz niderlandzkie napisy. Wtedy słyszysz i czytasz słowa jednocześnie.", // nieuw, nalezen (14 dec 2026)
-    moreDutchBooks: "Książki dla dzieci: przeczytaj książkę dla dzieci. Zdania są krótkie, a słowa łatwe.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLetters: "Darmowa aplikacja do trudnych listów. Robisz zdjęcie listu. Aplikacja mówi prostymi słowami, co w nim jest. Najpierw zakryj swoje imię, nazwisko i adres.", // nieuw, nalezen (14 dec 2026)
+    moreDutch: "Więcej niderlandzkiego, poza aplikacją", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchHint: "Ćwicz codziennie trochę, także poza aplikacją.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLibrary: "Biblioteka: zapytaj o kawiarnię językową. Tam rozmawiasz po niderlandzku z innymi ludźmi. Albo zapytaj o partnera językowego: kogoś, kto ćwiczy z tobą.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchIkdoemee: "Na tej stronie znajdziesz zajęcia we Flandrii. Razem spacerujecie, gotujecie albo rozmawiacie. Tak ćwiczysz niderlandzki.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchMusic: "Muzyka: słuchaj piosenek po niderlandzku. Śpiewaj z nimi, nawet jeśli nie wszystko rozumiesz.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchFilms: "Filmy i seriale: włącz niderlandzkie napisy. Wtedy słyszysz i czytasz słowa jednocześnie.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchBooks: "Książki dla dzieci: przeczytaj książkę dla dzieci. Zdania są krótkie, a słowa łatwe.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLetters: "Darmowa aplikacja do trudnych listów. Robisz zdjęcie listu. Aplikacja mówi prostymi słowami, co w nim jest. Najpierw zakryj swoje imię, nazwisko i adres.", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     'c.hello.a.why': "Na pożegnanie odpowiada się pożegnaniem.",
@@ -95,11 +95,11 @@ const t: CultureTranslation = {
     'c.service.a.why': "Prośba o rachunek: krótkie „tak” i już się idzie.",
     'c.cleaning.a.why': "Gotowe? Ta odpowiedź mówi „prawie” i ile zostało.",
     'c.cleansafe.a.why': "Mokra podłoga jest śliska: ostrzeżenie pomaga.",
-    'c.shelves.a.why': "Pytanie brzmi „gdzie”: ta odpowiedź podaje alejkę i oferuje pomoc.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shelves.a.why': "Pytanie brzmi „gdzie”: ta odpowiedź podaje alejkę i oferuje pomoc.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.checkout.a.why': "Pytanie o płatność kartą: krótkie, miłe „tak”.",
     'c.counting.a.why': "Pytanie, ile: ta odpowiedź podaje liczbę i sprawdza ją cyfra po cyfrze.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.hours.a.why': "Pytanie o godzinę: ta odpowiedź podaje godzinę.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.measures.a.why': "Pytanie o długość: ta odpowiedź podaje długość.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.hours.a.why': "Pytanie o godzinę: ta odpowiedź podaje godzinę.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.measures.a.why': "Pytanie o długość: ta odpowiedź podaje długość.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.aihelp.a.why': "Pytanie, kto to napisał: szczere „tak”, które mówi, kto pomógł.",
     'c.aiprivate.a.why': "Prośba o wpisanie nazwisk do chatbota: ta odpowiedź mówi „nie” i dlaczego.",
     'c.aifake.a.why': "Nowy numer prosi o pieniądze: ta odpowiedź najpierw to sprawdza.",
@@ -159,8 +159,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 november 2026).
     'd.explain.a.why': "Pytanie, co jest nie tak: ta odpowiedź mówi co i czego potrzeba.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Nie wiadomo, czy to żart: lepiej zapytać, niż zgadywać.", // nieuw, nalezen // nagelezen AI 22 nov
-    'd.bodylang.a.why': "Pytanie, czy się złościsz: nie, i co znaczy poważna mina.", // nieuw, nalezen
-    'd.handsigns.a.why': "Pytanie o gesty: teraz najważniejszy, reszta później.", // nieuw, nalezen
+    'd.bodylang.a.why': "Pytanie, czy się złościsz: nie, i co znaczy poważna mina.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a.why': "Pytanie o gesty: teraz najważniejszy, reszta później.", // nieuw, nalezen // nagelezen AI 15 dec
     'd.calm.a.why': "Pytanie, dlaczego to nie jest gotowe: spokojny powód i co zrobić najpierw.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Ktoś prosi o chwilę: „tak” i pytanie, żeby ta osoba mogła opowiedzieć.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Oddzwaniasz po nieodebranym połączeniu: powitanie i powód telefonu.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -260,10 +260,10 @@ const t: CultureTranslation = {
     'c.yard.a.why': "Pytanie, gdzie to idzie: kontener, i gdzie on jest.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hazardous.a.why': "Pytanie, co jest w środku: nie wiadomo, więc odstawić na bok.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.baler.a.why': "Pytanie, czy można zajrzeć: nie, i co jest najpierw.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.shovel.a.why': "Pytanie, czy można przejść: tylko kiedy kierowca cię widzi.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shovel.a.why': "Pytanie, czy można przejść: tylko kiedy kierowca cię widzi.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.nappies.a.why': "Pytanie, kiedy: godzina, i gdzie to jest zapisane.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mealtime.a.why': "Pytanie, czy może to dostać: nie, dlaczego, i gdzie patrzeć.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.naptime.a.why': "Pytanie, czy śpi: tak, od kiedy, i że zaraz sprawdzisz.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.naptime.a.why': "Pytanie, czy śpi: tak, od kiedy, i że zaraz sprawdzisz.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.playtime.a.why': "Dziecko pyta, czy może się bawić: tak, gdzie, i co potem.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pickup.a.why': "Pytanie, kto odbiera: osoba, i że jest na liście.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.childsafety.a.why': "Pytanie, czy się przewróciła: tak, co jej jest, i do kogo się dzwoni.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -296,8 +296,8 @@ const t: CultureTranslation = {
     'c.wound.a.why': "Ktoś zaraz zemdleje: niech się położy, a ty idziesz po pomoc.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Pytanie, czy reaguje: nie, nie reaguje.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift.a.why': "Pytanie, czy podnosić razem: tak, i liczysz, żeby podnieść jednocześnie.", // nieuw, nalezen
-    'c.nearmiss.a.why': "Pytanie, czy ktoś jest ranny: nie, ale mało brakowało.", // nieuw, nalezen
+    'c.lift.a.why': "Pytanie, czy podnosić razem: tak, i liczysz, żeby podnieść jednocześnie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a.why': "Pytanie, czy ktoś jest ranny: nie, ale mało brakowało.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vacancy.a.why': "Pytanie, w jakiej sprawie dzwonisz: oferta pracy i czy jest jeszcze aktualna.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Odmowa: spokojna odpowiedź i pytanie dlaczego.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Zezwolenie prawie wygasło: od razu składasz wniosek o nowe.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -326,7 +326,7 @@ const t: CultureTranslation = {
     'c.firefight.a.why': "Wiadomość o pożarze: jest mały, więc bierzesz gaśnicę.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Pytanie, kto zostaje na zewnątrz: ty i twoje zadanie.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'c.height.a.why': "Prośba o przytrzymanie drabiny: tak i do kiedy.", // nieuw, nalezen
+    'c.height.a.why': "Prośba o przytrzymanie drabiny: tak i do kiedy.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vog.a.why': "Pytanie o twój VOG: jeszcze nie, i na co czekasz.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Pytanie o alarm: co jest za wysokie i gdzie.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -336,7 +336,7 @@ const t: CultureTranslation = {
     // eight new lessons (26 November 2026).
     'c.debthelp.a.why': "Informacja, że rachunek nie jest zapłacony: tak, i prośba o plan spłaty.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.taxes.a.why': "Informacja o niebieskiej kopercie: podziękowanie i otwarcie jej od razu.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.discrimination.a.why': "Pytanie, czy wszystko w porządku: nie, i zgłaszasz to.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.discrimination.a.why': "Pytanie, czy wszystko w porządku: nie, i zgłaszasz to.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.union.a.why': "Pytanie, dlaczego należysz do związku: stają w twojej obronie.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.kiln.a.why': "Pytanie o zbieranie odłamków ręką: nie, zmiotką i szufelką.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mixlab.a.why': "Pytanie, czy partia jest zatwierdzona: jeszcze nie, laboratorium ją bada.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -348,87 +348,87 @@ const t: CultureTranslation = {
     'c.voicemail.a.why': "Prośba o imię i numer: imię i prośba o oddzwonienie.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Pytanie o ostatnią wizytę: kiedy, i prośba o przegląd.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
-    's.handover.1.past': { m: "Posprzątałem swoje miejsce.", f: "Posprzątałam swoje miejsce.", x: "Moje miejsce jest posprzątane." }, // nieuw, nalezen
-    's.handover.3.past': { m: "Zgłosiłem szefowi koniec pracy.", f: "Zgłosiłam szefowi koniec pracy.", x: "Koniec pracy zgłoszony szefowi." }, // nieuw, nalezen (taalregels 12 dec 2026)
-    's.checklist.1.past': { m: "Odhaczyłem wszystko na liście kontrolnej.", f: "Odhaczyłam wszystko na liście kontrolnej.", x: "Wszystko na liście kontrolnej jest odhaczone." }, // nieuw, nalezen
-    's.workorder.3.past': { m: "Przygotowałem materiały.", f: "Przygotowałam materiały.", x: "Materiały są przygotowane." }, // nieuw, nalezen
-    's.parcel.1.past': { m: "Zeskanowałem każdą paczkę.", f: "Zeskanowałam każdą paczkę.", x: "Każda paczka jest zeskanowana." }, // nieuw, nalezen
-    's.faults.1.past': { m: "Zgłosiłem usterkę.", f: "Zgłosiłam usterkę.", x: "Usterka jest zgłoszona." }, // nieuw, nalezen
-    's.report.1.past': { m: "Napisałem raport z incydentu.", f: "Napisałam raport z incydentu.", x: "Raport z incydentu jest napisany." }, // nieuw, nalezen
-    's.observing.3.past': { m: "Zapisałem to w dokumentacji opieki.", f: "Zapisałam to w dokumentacji opieki.", x: "To jest zapisane w dokumentacji opieki." }, // nieuw, nalezen
-    's.privacy.2.past': { m: "Przekazałem to pielęgniarce.", f: "Przekazałam to pielęgniarce.", x: "To jest przekazane pielęgniarce." }, // nieuw, nalezen
-    's.sick.3.past': { m: "Zadzwoniłem do lekarza.", f: "Zadzwoniłam do lekarza.", x: "Lekarz jest już powiadomiony telefonicznie." }, // nieuw, nalezen
-    's.illness.1.past': { m: "Zgłosiłem, że jestem chory.", f: "Zgłosiłam, że jestem chora.", x: "Choroba jest zgłoszona." }, // nieuw, nalezen
-    's.service.3.past': { m: "Sprzątnąłem ze stołu.", f: "Sprzątnęłam ze stołu.", x: "Stół jest sprzątnięty." }, // nieuw, nalezen
-    's.rounds.3.past': { m: "Uzupełniłem mydło.", f: "Uzupełniłam mydło.", x: "Mydło jest uzupełnione." }, // nieuw, nalezen
-    's.plantround.3.past': { m: "Zapisałem wartość.", f: "Zapisałam wartość.", x: "Wartość jest zapisana." }, // nieuw, nalezen
-    's.hours.2.past': { m: "Dzisiaj przepracowałem osiem godzin.", f: "Dzisiaj przepracowałam osiem godzin.", x: "Dzisiaj było osiem godzin pracy." }, // nieuw, nalezen
-    's.bike.1.past': { m: "Przyjechałem do pracy rowerem.", f: "Przyjechałam do pracy rowerem.", x: "Droga do pracy była rowerem." }, // nieuw, nalezen
-    's.carpool.3.past': { m: "Wysiadłem przy dworcu.", f: "Wysiadłam przy dworcu.", x: "Wysiadka była przy dworcu." }, // nieuw, nalezen
-    's.hours.1.past': { m: "Zacząłem o wpół do ósmej (7:30).", f: "Zaczęłam o wpół do ósmej (7:30).", x: "Początek pracy był o wpół do ósmej (7:30)." }, // nieuw, nalezen
+    's.handover.1.past': { m: "Posprzątałem swoje miejsce.", f: "Posprzątałam swoje miejsce.", x: "Moje miejsce jest posprzątane." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.handover.3.past': { m: "Zgłosiłem szefowi koniec pracy.", f: "Zgłosiłam szefowi koniec pracy.", x: "Koniec pracy zgłoszony szefowi." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.checklist.1.past': { m: "Odhaczyłem wszystko na liście kontrolnej.", f: "Odhaczyłam wszystko na liście kontrolnej.", x: "Wszystko na liście kontrolnej jest odhaczone." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.workorder.3.past': { m: "Przygotowałem materiały.", f: "Przygotowałam materiały.", x: "Materiały są przygotowane." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.parcel.1.past': { m: "Zeskanowałem każdą paczkę.", f: "Zeskanowałam każdą paczkę.", x: "Każda paczka jest zeskanowana." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.faults.1.past': { m: "Zgłosiłem usterkę.", f: "Zgłosiłam usterkę.", x: "Usterka jest zgłoszona." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.report.1.past': { m: "Napisałem raport z incydentu.", f: "Napisałam raport z incydentu.", x: "Raport z incydentu jest napisany." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.observing.3.past': { m: "Zapisałem to w dokumentacji opieki.", f: "Zapisałam to w dokumentacji opieki.", x: "To jest zapisane w dokumentacji opieki." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.privacy.2.past': { m: "Przekazałem to pielęgniarce.", f: "Przekazałam to pielęgniarce.", x: "To jest przekazane pielęgniarce." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.sick.3.past': { m: "Zadzwoniłem do lekarza.", f: "Zadzwoniłam do lekarza.", x: "Lekarz jest już powiadomiony telefonicznie." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.illness.1.past': { m: "Zgłosiłem, że jestem chory.", f: "Zgłosiłam, że jestem chora.", x: "Choroba jest zgłoszona." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.service.3.past': { m: "Sprzątnąłem ze stołu.", f: "Sprzątnęłam ze stołu.", x: "Stół jest sprzątnięty." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.rounds.3.past': { m: "Uzupełniłem mydło.", f: "Uzupełniłam mydło.", x: "Mydło jest uzupełnione." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.plantround.3.past': { m: "Zapisałem wartość.", f: "Zapisałam wartość.", x: "Wartość jest zapisana." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.2.past': { m: "Dzisiaj przepracowałem osiem godzin.", f: "Dzisiaj przepracowałam osiem godzin.", x: "Dzisiaj było osiem godzin pracy." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.bike.1.past': { m: "Przyjechałem do pracy rowerem.", f: "Przyjechałam do pracy rowerem.", x: "Droga do pracy przejechana rowerem." }, // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.carpool.3.past': { m: "Wysiadłem przy dworcu.", f: "Wysiadłam przy dworcu.", x: "Wysiadka była przy dworcu." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.1.past': { m: "Zacząłem o wpół do ósmej (7:30).", f: "Zaczęłam o wpół do ósmej (7:30).", x: "Początek pracy był o wpół do ósmej (7:30)." }, // nieuw, nalezen // nagelezen AI 15 dec
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'c.donetoday.a.why': "Pytanie, czy podłoga jest zrobiona: tak, i co jeszcze jest zrobione.", // nieuw, nalezen
-    'c.happened.a.why': "Pytanie, kto to widział: ty, i sprawa jest już zgłoszona.", // nieuw, nalezen
-    'c.yesterday.a.why': "Pytanie o wczorajszą nieobecność: choroba i telefon o siódmej.", // nieuw, nalezen
-    'c.howwasit.a.why': "Pytanie, jak poszło: dobrze, i co robiliście.", // nieuw, nalezen
+    'c.donetoday.a.why': "Pytanie, czy podłoga jest zrobiona: tak, i co jeszcze jest zrobione.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.a.why': "Pytanie, kto to widział: ty, i sprawa jest już zgłoszona.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.a.why': "Pytanie o wczorajszą nieobecność: choroba i telefon o siódmej.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.a.why': "Pytanie, jak poszło: dobrze, i co robiliście.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'c.because.a.why': "Pytanie, dlaczego dzwonisz: będziesz później i powód.", // nieuw, nalezen
-    'c.safereason.a.why': "Pytanie, dlaczego drzwi są zamknięte: mokra podłoga.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Pytanie, dlaczego korytarz jest odgrodzony: woda, więc trzeba obejść.", // nieuw, nalezen
-    'c.askwhy.a.why': "Pytanie, po co kamizelka: żeby kierowca cię widział.", // nieuw, nalezen
+    'c.because.a.why': "Pytanie, dlaczego dzwonisz: będziesz później i powód.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.a.why': "Pytanie, dlaczego drzwi są zamknięte: mokra podłoga.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.a.why': "Pytanie, dlaczego korytarz jest odgrodzony: woda, więc trzeba obejść.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.a.why': "Pytanie, po co kamizelka: żeby kierowca cię widział.", // nieuw, nalezen // nagelezen AI 15 dec
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'c.lastday.a.why': "Serdeczne pożegnanie w ostatni dzień.", // nieuw, nalezen
-    'c.photo.a.why': "Co jest nie tak: powiedziane i pokazane na zdjęciu.", // nieuw, nalezen
+    'c.lastday.a.why': "Serdeczne pożegnanie w ostatni dzień.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.a.why': "Co jest nie tak: powiedziane i pokazane na zdjęciu.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'c.greetvisitor.a.why': "Pytanie o drogę: piętro i gdzie skręcić.", // nieuw, nalezen
-    'c.checkfirst.a.why': "Brak pewności: bez obietnicy, ale z pytaniem do przełożonego.", // nieuw, nalezen
-    'c.complaint.a.why': "Zły klient: miłe słowo i przełożony.", // nieuw, nalezen
-    'c.athome.a.why': "Pytanie, jak długo: około godziny i porządek na koniec.", // nieuw, nalezen
+    'c.greetvisitor.a.why': "Pytanie o drogę: piętro i gdzie skręcić.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.a.why': "Brak pewności: bez obietnicy, ale z pytaniem do przełożonego.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.a.why': "Zdenerwowany klient: miłe słowo i przełożony.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.athome.a.why': "Pytanie, jak długo: około godziny i porządek na koniec.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'c.feeding.a.why': "Pytanie, czy są nakarmione: tak, i poidła sprawdzone.", // nieuw, nalezen
-    'c.mucking.a.why': "Pytanie, dlaczego drzwi są otwarte: mieszanie uwalnia gaz, więc zostań na zewnątrz.", // nieuw, nalezen
-    'c.milking.a.why': "Pytanie, która krowa: numer i jej mleko nie trafia do zbiornika.", // nieuw, nalezen
-    'c.farmhygiene.a.why': "Pytanie, czy przyjaciel może zajrzeć: nie i dlaczego.", // nieuw, nalezen
-    'c.kennel.a.why': "Pytanie, który pies: imię i jaką smycz wziąć.", // nieuw, nalezen
-    'c.animalsafe.a.why': "Pytanie, czy można ją pogłaskać: lepiej nie i dlaczego.", // nieuw, nalezen
-    'c.sickanimal.a.why': "Pytanie, co się dzieje: co widać, i to zapisane.", // nieuw, nalezen
-    'c.petowner.a.why': "Pytanie, jak było: jadła i się bawiła.", // nieuw, nalezen
+    'c.feeding.a.why': "Pytanie, czy są nakarmione: tak, i poidła sprawdzone.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.a.why': "Pytanie, dlaczego drzwi są otwarte: mieszanie uwalnia gaz, więc zostań na zewnątrz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.a.why': "Pytanie, która krowa: numer i jej mleko nie trafia do zbiornika.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.a.why': "Pytanie, czy przyjaciel może zajrzeć: nie i dlaczego.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.a.why': "Pytanie, który pies: imię i jaką smycz wziąć.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.a.why': "Pytanie, czy można ją pogłaskać: lepiej nie i dlaczego.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.a.why': "Pytanie, co się dzieje: co widać, i to zapisane.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.a.why': "Pytanie, jak było: jadła i się bawiła.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'c.buffet.a.why': "Pytanie o kawę: tak, i od razu nowy dzbanek.", // nieuw, nalezen
-    'c.linen.a.why': "Pytanie dlaczego: plama, a to nie dla gościa.", // nieuw, nalezen
-    'c.knock.a.why': "Prośba o przyjście później: oczywiście, i o której.", // nieuw, nalezen
-    'c.lostfound.a.why': "Pytanie o ładowarkę: z którego pokoju i oddana w recepcji.", // nieuw, nalezen
-    'c.campsite.a.why': "Pytanie o śmieci: gdzie, i odprowadzenie na miejsce.", // nieuw, nalezen
-    'c.themepark.a.why': "Prośba o złamanie zasady: miłe „nie” i dlaczego.", // nieuw, nalezen
-    'c.festival.a.why': "Prośba o wejście mimo to: to nie twoja decyzja, i dokąd iść.", // nieuw, nalezen
-    'c.lostchild.a.why': "Zaniepokojony rodzic: spokój, pytanie i zgłoszenie.", // nieuw, nalezen
+    'c.buffet.a.why': "Pytanie o kawę: tak, i od razu nowy dzbanek.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.a.why': "Pytanie dlaczego: plama, a to nie dla gościa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.a.why': "Prośba o przyjście później: oczywiście, i o której.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.a.why': "Pytanie o ładowarkę: z którego pokoju i oddana w recepcji.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.a.why': "Pytanie o śmieci: gdzie, i odprowadzenie na miejsce.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.a.why': "Prośba o złamanie zasady: miłe „nie” i dlaczego.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.a.why': "Prośba o wejście mimo to: to nie twoja decyzja, i dokąd iść.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.a.why': "Zaniepokojony rodzic: spokój, pytanie i zgłoszenie.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Basis" (u.basis, 5 December 2026).
-    'c.pronouns.a.why': "Pytanie, czy są nowi: tak, i my im pomagamy.", // nieuw, nalezen
-    'c.haveandbe.a.why': "Prośba o chwilę: nie teraz, powiedziane grzecznie.", // nieuw, nalezen
-    'c.onetofour.a.why': "Pytanie, czy jest was trzech: nie, i właściwa liczba.", // nieuw, nalezen
-    'c.mustcan.a.why': "Prośba o pomoc: tak, i co masz zrobić.", // nieuw, nalezen
-    'c.fivetoeight.a.why': "Pytanie, ilu: liczba, i kto to jest.", // nieuw, nalezen
-    'c.ninetotwelve.a.why': "Pytanie, czy zaczynasz o dziesiątej: nie, i właściwa godzina.", // nieuw, nalezen
-    'c.fourteen.a.why': "Pytanie o wiek: ta odpowiedź podaje liczbę.", // nieuw, nalezen
-    'c.twenty.a.why': "Pytanie, czy to dużo pracy: tak, ale nie jest trudne.", // nieuw, nalezen
+    'c.pronouns.a.why': "Pytanie, czy są nowi: tak, i my im pomagamy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a.why': "Prośba o chwilę: nie teraz, powiedziane grzecznie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a.why': "Pytanie, czy jest was trzech: nie, i właściwa liczba.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a.why': "Prośba o pomoc: tak, i co masz zrobić.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a.why': "Pytanie, ilu: liczba, i kto to jest.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a.why': "Pytanie, czy zaczynasz o dziesiątej: nie, i właściwa godzina.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a.why': "Pytanie o wiek: ta odpowiedź podaje liczbę.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a.why': "Pytanie, czy to dużo pracy: tak, ale nie jest trudne.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'c.housecall.a.why': "Pytanie, co będziesz robić: pierwszy krok i to, że wyjaśnisz.", // nieuw, nalezen
-    'c.boiler.a.why': "Prośba o otwarcie pieca: nie, to robi serwisant.", // nieuw, nalezen
-    'c.solar.a.why': "Pytanie o czerwoną lampkę: awaria i do kogo dzwonisz.", // nieuw, nalezen
-    'c.roof.a.why': "Ktoś chce wejść w pojedynkę: nie, nigdy, i najpierw szelki.", // nieuw, nalezen
-    'c.evcar.a.why': "Prośba o odłączenie pomarańczowego kabla: nie, nie masz uprawnień.", // nieuw, nalezen
-    'c.apk.a.why': "Pytanie, czy przeszedł: nie, i dlaczego.", // nieuw, nalezen
-    'c.carready.a.why': "Pytanie, czy samochód jest gotowy: prawie, i co jeszcze zostało.", // nieuw, nalezen
-    'c.ebike.a.why': "Prośba o załatanie opony: tak, i pierwsze kroki.", // nieuw, nalezen
+    'c.housecall.a.why': "Pytanie, co będziesz robić: pierwszy krok i to, że wyjaśnisz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.a.why': "Prośba o otwarcie pieca: nie, to robi serwisant.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.a.why': "Pytanie o czerwoną lampkę: awaria i do kogo dzwonisz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.a.why': "Ktoś chce wejść w pojedynkę: nie, nigdy, i najpierw szelki.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.a.why': "Prośba o odłączenie pomarańczowego kabla: nie, nie masz uprawnień.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.a.why': "Pytanie, czy przeszedł: nie, i dlaczego.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.a.why': "Pytanie, czy samochód jest gotowy: prawie, i co jeszcze zostało.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.a.why': "Prośba o załatanie opony: tak, i pierwsze kroki.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'c.goodsin.a.why': "Pytanie o ciepłą dostawę: nie, wraca.", // nieuw, nalezen
-    'c.dough.a.why': "Pytanie, czy wziąć blachę: nie, jest gorąca, i dlaczego.", // nieuw, nalezen
-    'c.meat.a.why': "Wiadomość, że maszynka się zablokowała: najpierw wyłączyć, nigdy ręka w środku.", // nieuw, nalezen
-    'c.fifo.a.why': "Pytanie, który karton najpierw: najstarszy, i gdzie stoi.", // nieuw, nalezen
-    'c.restock.a.why': "Pytanie o używane buty: nie z powrotem na stan, i kto decyduje.", // nieuw, nalezen
-    'c.stockcount.a.why': "Pytanie, ile jest: liczba i różnica z listą.", // nieuw, nalezen
-    'c.handscanner.a.why': "Pytanie, dlaczego zamówienie jest otwarte: co jest pominięte i dlaczego.", // nieuw, nalezen
-    'c.freezer.a.why': "Wiadomość o wycieku: nie dotykać i od razu zgłosić.", // nieuw, nalezen
+    'c.goodsin.a.why': "Pytanie o ciepłą dostawę: nie, wraca.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.a.why': "Pytanie, czy wziąć blachę: nie, jest gorąca, i dlaczego.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.a.why': "Wiadomość, że maszynka się zablokowała: najpierw wyłączyć, nigdy ręka w środku.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.a.why': "Pytanie, który karton najpierw: najstarszy, i gdzie stoi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.a.why': "Pytanie o używane buty: nie z powrotem na stan, i kto decyduje.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.a.why': "Pytanie, ile jest: liczba i różnica z listą.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.a.why': "Pytanie, dlaczego zamówienie jest otwarte: co jest pominięte i dlaczego.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.a.why': "Wiadomość o wycieku: nie dotykać i od razu zgłosić.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

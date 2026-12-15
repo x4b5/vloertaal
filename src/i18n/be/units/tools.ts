@@ -5,9 +5,9 @@ import type { Gloss } from '../types';
 // "// = <id>": the same text as the Dutch translation of that id (src/i18n), unchanged.
 
 export const ar: Gloss = {
-    "be.w.taalhuis": "praattafel (مجموعة للتدرّب على التحدث بالهولندية)", // nieuw, nalezen
+    "be.w.taalhuis": "praattafel (مجموعة للتدرّب على التحدث بالهولندية)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning": { m: "استمر في التعلّم، قليلاً كل يوم", f: "استمري في التعلّم، قليلاً كل يوم", x: "التعلّم المستمر، قليلاً كل يوم" }, // = c.keeplearning
-    "be.c.keeplearning.b": "بضع دقائق كل يوم تساعد أكثر من ساعة طويلة واحدة في الأسبوع. حفظ الكلمات الجديدة من العمل في تطبيق ملاحظات على الهاتف مفيد. الاستماع إلى هولندية سهلة يساعد، مثلاً Karrewiet (أخبار للأطفال، VRT) أو بودكاست بهولندية بطيئة. يساعد Agentschap Integratie en Inburgering في إيجاد دورة هولندية، ومكتبات كثيرة فيها praattafel: مجموعة للتدرّب على الكلام. الزملاء غالباً يتحوّلون إلى الإنجليزية للمساعدة. يمكن الطلب منهم بلطف التكلم بالهولندية: معظم الناس يحبّون المساعدة.", // nieuw, nalezen
+    "be.c.keeplearning.b": "بضع دقائق كل يوم تساعد أكثر من ساعة طويلة واحدة في الأسبوع. حفظ الكلمات الجديدة من العمل في تطبيق ملاحظات على الهاتف مفيد. الاستماع إلى هولندية سهلة يساعد، مثلاً Karrewiet (أخبار للأطفال، VRT) أو بودكاست بهولندية بطيئة. يساعد Agentschap Integratie en Inburgering في إيجاد دورة هولندية، ومكتبات كثيرة فيها praattafel: مجموعة للتدرّب على الكلام. الزملاء غالباً يتحوّلون إلى الإنجليزية للمساعدة. يمكن الطلب منهم بلطف التكلم بالهولندية: معظم الناس يحبّون المساعدة.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning.p": "تكلّم معي بالهولندية فقط، هكذا أتعلّمها أسرع.", // = c.keeplearning.p
     "be.c.keeplearning.s": { m: "زملاؤك يتحوّلون دائماً إلى الإنجليزية عندما يتكلمون معك. تريد أن تتعلّم الهولندية. ماذا تفعل؟", f: "زملاؤك يتحوّلون دائماً إلى الإنجليزية عندما يتكلمون معك. تريدين أن تتعلّمي الهولندية. ماذا تفعلين؟" }, // = c.keeplearning.s
     "be.c.keeplearning.o1": { m: "اشكرهم، واطلب منهم أن يتكلموا معك بالهولندية.", f: "اشكريهم، واطلبي منهم أن يتكلموا معكِ بالهولندية." }, // = c.keeplearning.o1
@@ -53,9 +53,9 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-    "be.w.taalhuis": "praattafel (група, де ти вправляєшся в розмові нідерландською)", // nieuw, nalezen
+    "be.w.taalhuis": "praattafel (група, де ти вправляєшся в розмові нідерландською)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning": "Учися далі, потроху щодня", // = c.keeplearning
-    "be.c.keeplearning.b": "Кілька хвилин щодня допомагають більше, ніж одна довга година на тиждень. Зберігай нові слова з роботи в нотатках на телефоні. Слухай легку нідерландську, наприклад Karrewiet (новини для дітей, VRT) або подкаст повільною нідерландською. Agentschap Integratie en Inburgering допоможе знайти курс нідерландської, а в багатьох бібліотеках є praattafel: група, де вправляються в розмові. Колеги часто переходять на англійську, щоб тобі допомогти. Привітно попроси їх говорити з тобою нідерландською: більшість людей охоче допомагає.", // nieuw, nalezen
+    "be.c.keeplearning.b": "Кілька хвилин щодня допомагають більше, ніж одна довга година на тиждень. Зберігай нові слова з роботи в нотатках на телефоні. Слухай легку нідерландську, наприклад Karrewiet (новини для дітей, VRT) або подкаст повільною нідерландською. Agentschap Integratie en Inburgering допоможе знайти курс нідерландської, а в багатьох бібліотеках є praattafel: група, де вправляються в розмові. Колеги часто переходять на англійську, щоб тобі допомогти. Привітно попроси їх говорити з тобою нідерландською: більшість людей охоче допомагає.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning.p": "Просто говори зі мною нідерландською, тоді я швидше її вивчу.", // = c.keeplearning.p
     "be.c.keeplearning.s": "Колеги завжди переходять на англійську, коли говорять з тобою. Ти хочеш вивчити нідерландську. Що ти зробиш?", // = c.keeplearning.s
     "be.c.keeplearning.o1": "Подякуєш і попросиш їх говорити з тобою нідерландською.", // = c.keeplearning.o1
@@ -77,9 +77,9 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    "be.w.taalhuis": "praattafel (grupa, w której ćwiczysz mówienie po niderlandzku)", // nieuw, nalezen
+    "be.w.taalhuis": "praattafel (grupa, w której ćwiczysz mówienie po niderlandzku)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning": "Ucz się dalej, trochę każdego dnia", // = c.keeplearning
-    "be.c.keeplearning.b": "Kilka minut codziennie pomaga bardziej niż jedna długa godzina w tygodniu. Zapisuj nowe słowa z pracy w aplikacji do notatek w telefonie. Słuchaj łatwego niderlandzkiego, na przykład Karrewiet (wiadomości dla dzieci, VRT) albo podcastu w wolnym niderlandzkim. Agentschap Integratie en Inburgering pomaga znaleźć kurs niderlandzkiego, a w wielu bibliotekach jest praattafel: grupa do ćwiczenia mówienia. Koledzy często przechodzą na angielski, żeby ci pomóc. Poproś ich uprzejmie, żeby mówili z tobą po niderlandzku: większość ludzi chętnie pomaga.", // nieuw, nalezen
+    "be.c.keeplearning.b": "Kilka minut codziennie pomaga bardziej niż jedna długa godzina w tygodniu. Zapisuj nowe słowa z pracy w aplikacji do notatek w telefonie. Słuchaj łatwego niderlandzkiego, na przykład Karrewiet (wiadomości dla dzieci, VRT) albo podcastu w wolnym niderlandzkim. Agentschap Integratie en Inburgering pomaga znaleźć kurs niderlandzkiego, a w wielu bibliotekach jest praattafel: grupa do ćwiczenia mówienia. Koledzy często przechodzą na angielski, żeby ci pomóc. Poproś ich uprzejmie, żeby mówili z tobą po niderlandzku: większość ludzi chętnie pomaga.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning.p": "Mów do mnie po prostu po niderlandzku, to szybciej się nauczę.", // = c.keeplearning.p
     "be.c.keeplearning.s": "Koledzy zawsze przechodzą na angielski, kiedy z tobą rozmawiają. Chcesz nauczyć się niderlandzkiego. Co robisz?", // = c.keeplearning.s
     "be.c.keeplearning.o1": "Dziękujesz im i prosisz, żeby mówili z tobą po niderlandzku.", // = c.keeplearning.o1
@@ -89,9 +89,9 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-    "be.w.taalhuis": "praattafel (un grup în care exersezi vorbirea în olandeză)", // nieuw, nalezen
+    "be.w.taalhuis": "praattafel (un grup în care exersezi vorbirea în olandeză)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning": "Învață mai departe, puțin în fiecare zi", // = c.keeplearning
-    "be.c.keeplearning.b": "Câteva minute în fiecare zi ajută mai mult decât o oră lungă pe săptămână. Salvează cuvintele noi de la muncă într-o aplicație de notițe pe telefon. Ascultă olandeză ușoară, de exemplu Karrewiet (știri pentru copii, VRT) sau un podcast în olandeză vorbită rar. Agentschap Integratie en Inburgering te ajută să găsești un curs de olandeză, iar multe biblioteci au o praattafel: un grup în care exersezi vorbirea. Colegii trec des la engleză ca să te ajute. Roagă-i frumos să vorbească olandeză cu tine: majoritatea oamenilor ajută cu plăcere.", // nieuw, nalezen
+    "be.c.keeplearning.b": "Câteva minute în fiecare zi ajută mai mult decât o oră lungă pe săptămână. Salvează cuvintele noi de la muncă într-o aplicație de notițe pe telefon. Ascultă olandeză ușoară, de exemplu Karrewiet (știri pentru copii, VRT) sau un podcast în olandeză vorbită rar. Agentschap Integratie en Inburgering te ajută să găsești un curs de olandeză, iar multe biblioteci au o praattafel: un grup în care exersezi vorbirea. Colegii trec des la engleză ca să te ajute. Roagă-i frumos să vorbească olandeză cu tine: majoritatea oamenilor ajută cu plăcere.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning.p": "Vorbește pur și simplu olandeză cu mine, așa învăț mai repede.", // = c.keeplearning.p
     "be.c.keeplearning.s": "Colegii tăi trec mereu la engleză când vorbesc cu tine. Vrei să înveți olandeză. Ce faci?", // = c.keeplearning.s
     "be.c.keeplearning.o1": "Le mulțumești și îi rogi să vorbească olandeză cu tine.", // = c.keeplearning.o1
@@ -137,9 +137,9 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-    "be.w.taalhuis": "la praattafel (un groupe pour pratiquer l’oral en néerlandais)", // nieuw, nalezen
+    "be.w.taalhuis": "la praattafel (un groupe pour pratiquer l’oral en néerlandais)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning": "Continue à apprendre, un peu chaque jour", // = c.keeplearning
-    "be.c.keeplearning.b": "Quelques minutes chaque jour aident plus qu’une longue heure par semaine. Note les nouveaux mots du travail dans une appli de notes sur ton téléphone. Écoute du néerlandais facile, par exemple Karrewiet (les infos pour enfants, VRT) ou un podcast en néerlandais lent. L’Agentschap Integratie en Inburgering t’aide à trouver un cours de néerlandais, et beaucoup de bibliothèques ont une praattafel : un groupe pour pratiquer l’oral. Les collègues passent souvent à l’anglais pour t’aider. Demande-leur gentiment de parler néerlandais avec toi : la plupart des gens aiment aider.", // nieuw, nalezen
+    "be.c.keeplearning.b": "Quelques minutes chaque jour aident plus qu’une longue heure par semaine. Note les nouveaux mots du travail dans une appli de notes sur ton téléphone. Écoute du néerlandais facile, par exemple Karrewiet (les infos pour enfants, VRT) ou un podcast en néerlandais lent. L’Agentschap Integratie en Inburgering t’aide à trouver un cours de néerlandais, et beaucoup de bibliothèques ont une praattafel : un groupe pour pratiquer l’oral. Les collègues passent souvent à l’anglais pour t’aider. Demande-leur gentiment de parler néerlandais avec toi : la plupart des gens aiment aider.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning.p": "Parle-moi en néerlandais, comme ça j’apprends plus vite.", // = c.keeplearning.p
     "be.c.keeplearning.s": "Tes collègues passent toujours à l’anglais quand ils te parlent. Tu veux apprendre le néerlandais. Que fais-tu ?", // = c.keeplearning.s
     "be.c.keeplearning.o1": "Remercie-les, et demande-leur de parler néerlandais avec toi.", // = c.keeplearning.o1

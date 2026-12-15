@@ -7,17 +7,17 @@ import type { Gloss } from '../types';
 // Every line: // nieuw, nalezen
 
 export const ar: Gloss = {
-    'be.w.belastingdienst': "FOD Financiën (مصلحة الضرائب الفدرالية)", // nieuw, nalezen
-    'be.w.terugbetalen': "استرجاع (المال)", // nieuw, nalezen
-    'be.c.letters.a': "نعم، عبر MyMinfin. سأسترجع مالاً.", // nieuw, nalezen
-    'be.c.letters': "عدم تجاهل الرسائل", // nieuw, nalezen
+    'be.w.belastingdienst': "FOD Financiën (مصلحة الضرائب الفدرالية)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.terugbetalen': "يسترجع (المال)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.letters.a': "نعم، عبر MyMinfin. سأسترجع مالاً.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters': "عدم تجاهل الرسائل", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.letters.b': { m: 'الرسائل من FOD Financiën (الضرائب) أو البلدية (gemeente) أو RVA أو OCMW لا تُهمل. رسائل كثيرة تصل أيضاً عبر الإنترنت، في eBox. من المفيد طلب المساعدة في القراءة من شخص موثوق. التصريح الضريبي (aangifte) يكون على MyMinfin، بـitsme أو بـeID. غالباً يصل اقتراح معبّأ مسبقاً: المطلوب فحصه جيداً. FOD Financiën يساعد مجاناً. أطفال؟ Groeipakket مال للأطفال من الحكومة الفلامنكية. مشاكل مالية؟ OCMW وCAW يساعدان مجاناً. نصائح عن المال: wikifin.be. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'الرسائل من FOD Financiën (الضرائب) أو البلدية (gemeente) أو RVA أو OCMW لا تُهمل. رسائل كثيرة تصل أيضاً عبر الإنترنت، في eBox. من المفيد طلب المساعدة في القراءة من شخص موثوق. التصريح الضريبي (aangifte) يكون على MyMinfin، بـitsme أو بـeID. غالباً يصل اقتراح معبّأ مسبقاً: المطلوب فحصه جيداً. FOD Financiën يساعد مجاناً. أطفال؟ Groeipakket مال للأطفال من الحكومة الفلامنكية. مشاكل مالية؟ OCMW وCAW يساعدان مجاناً. نصائح عن المال: wikifin.be. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'الرسائل من FOD Financiën (الضرائب) أو البلدية (gemeente) أو RVA أو OCMW لا تُهمل. رسائل كثيرة تصل أيضاً عبر الإنترنت، في eBox. من المفيد طلب المساعدة في القراءة من شخص موثوق. التصريح الضريبي (aangifte) يكون على MyMinfin، بـitsme أو بـeID. غالباً يصل اقتراح معبّأ مسبقاً: المطلوب فحصه جيداً. FOD Financiën يساعد مجاناً. أطفال؟ Groeipakket مال للأطفال من الحكومة الفلامنكية. مشاكل مالية؟ OCMW وCAW يساعدان مجاناً. نصائح عن المال: wikifin.be. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.letters.p': "وصلتني رسالة. هل تستطيع أن تساعدني؟", // nieuw, nalezen
-    'be.c.letters.s': "وصلت رسالة من FOD Financiën. الرسالة غير مفهومة. ما التصرف الصحيح؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.letters.o1': "طلب المساعدة في القراءة من شخص موثوق.", // nieuw, nalezen
-    'be.c.letters.o2': "وضعها في درج والانتظار.", // nieuw, nalezen
-    'be.c.letters.o3': "رميها، لأنها على الأغلب إعلان.", // nieuw, nalezen
-    'be.c.letters.w': "الرسائل الرسمية فيها غالباً موعد للرد. الرد في الوقت يجعل حل المشاكل أسهل عادةً. وربما يأتي مال مسترجع.", // nieuw, nalezen
+    'be.c.letters.p': "وصلتني رسالة. هل تستطيع أن تساعدني؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.s': "وصلت رسالة من FOD Financiën. الرسالة غير مفهومة. ما التصرف الصحيح؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o1': "طلب المساعدة في القراءة من شخص موثوق.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o2': "وضعها في درج والانتظار.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o3': "رميها، لأنها على الأغلب إعلان.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.w': "الرسائل الرسمية فيها غالباً موعد للرد. الرد في الوقت يجعل حل المشاكل أسهل عادةً. وربما يمكن حتى استرجاع مال.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const ti: Gloss = {
@@ -63,17 +63,17 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-    'be.w.belastingdienst': "FOD Financiën (федеральна податкова служба)", // nieuw, nalezen
-    'be.w.terugbetalen': "отримувати назад (гроші)", // nieuw, nalezen
-    'be.c.letters.a': "Так, через MyMinfin. Я отримаю гроші назад.", // nieuw, nalezen
-    'be.c.letters': "Не ігноруй листи", // nieuw, nalezen
-    'be.c.letters.b': "Не ігноруй листи від FOD Financiën (податки), громади (gemeente), RVA чи OCMW. Багато листів приходить і онлайн, у твій eBox. Попроси людину, якій довіряєш, допомогти їх прочитати. Податкову декларацію (aangifte) ти подаєш у MyMinfin, через itsme або eID. Часто ти отримуєш уже заповнену пропозицію: уважно її перевір. FOD Financiën допомагає безкоштовно. Маєш дітей? Groeipakket — це гроші на дітей від уряду Фландрії. Проблеми з грошима? OCMW і CAW допомагають безкоштовно. Поради про гроші: wikifin.be. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen
-    'be.c.letters.p': "Мені прийшов лист. Можеш мені допомогти?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.letters.s': "Ти отримуєш лист від FOD Financiën. Ти його не розумієш. Що ти зробиш?", // nieuw, nalezen
-    'be.c.letters.o1': "Попросиш людину, якій довіряєш, допомогти прочитати.", // nieuw, nalezen
-    'be.c.letters.o2': "Покладеш його в шухляду й чекатимеш.", // nieuw, nalezen
-    'be.c.letters.o3': "Викинеш, бо це, мабуть, реклама.", // nieuw, nalezen
-    'be.c.letters.w': "В офіційних листах часто є дата, до якої треба відповісти. Якщо відповісти вчасно, проблеми зазвичай легше розв’язати. Може, ти навіть отримаєш гроші назад.", // nieuw, nalezen
+    'be.w.belastingdienst': "FOD Financiën (федеральна податкова служба)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.terugbetalen': "отримувати назад (гроші)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.a': "Так, через MyMinfin. Я отримаю гроші назад.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters': "Не ігноруй листи", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.b': "Не ігноруй листи від FOD Financiën (податки), муніципалітету (gemeente), RVA чи OCMW. Багато листів приходить і онлайн, у твій eBox. Попроси людину, якій довіряєш, допомогти їх прочитати. Податкову декларацію (aangifte) ти подаєш у MyMinfin, через itsme або eID. Часто ти отримуєш уже заповнену пропозицію: уважно її перевір. FOD Financiën допомагає безкоштовно. Маєш дітей? Groeipakket — це гроші на дітей від уряду Фландрії. Проблеми з грошима? OCMW і CAW допомагають безкоштовно. Поради про гроші: wikifin.be. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.letters.p': "Мені прийшов лист. Можеш мені допомогти?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.s': "Ти отримуєш лист від FOD Financiën. Ти його не розумієш. Що ти зробиш?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o1': "Попросиш людину, якій довіряєш, допомогти прочитати.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o2': "Покладеш його в шухляду й чекатимеш.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o3': "Викинеш, бо це, мабуть, реклама.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.w': "В офіційних листах часто є дата, до якої треба відповісти. Якщо відповісти вчасно, проблеми зазвичай легше розв’язати. Може, ти навіть отримаєш гроші назад.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const tr: Gloss = {
@@ -91,31 +91,31 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    'be.w.belastingdienst': "FOD Financiën (federalny urząd skarbowy)", // nieuw, nalezen
-    'be.w.terugbetalen': "dostać zwrot (pieniędzy)", // nieuw, nalezen
-    'be.c.letters.a': "Tak, przez MyMinfin. Dostanę zwrot pieniędzy.", // nieuw, nalezen
-    'be.c.letters': "Nie ignoruj listów", // nieuw, nalezen
-    'be.c.letters.b': "Nie ignoruj listów od FOD Financiën (podatki), gminy (gemeente), RVA ani OCMW. Wiele listów przychodzi też przez internet, do twojej skrzynki eBox. Poproś kogoś, komu ufasz, o pomoc w czytaniu. Zeznanie podatkowe (aangifte) składasz w MyMinfin, przez itsme albo eID. Często dostajesz gotową, wypełnioną propozycję: sprawdź ją dokładnie. FOD Financiën pomaga za darmo. Masz dzieci? Groeipakket to pieniądze na dzieci od rządu Flandrii. Problemy z pieniędzmi? OCMW i CAW pomagają za darmo. Porady o pieniądzach: wikifin.be. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen
-    'be.c.letters.p': "Przyszedł do mnie list. Możesz mi pomóc?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.letters.s': "Dostajesz list od FOD Financiën. Nie rozumiesz go. Co robisz?", // nieuw, nalezen
-    'be.c.letters.o1': "Prosisz kogoś, komu ufasz, o pomoc w czytaniu.", // nieuw, nalezen
-    'be.c.letters.o2': "Wkładasz go do szuflady i czekasz.", // nieuw, nalezen
-    'be.c.letters.o3': "Wyrzucasz go, bo to pewnie reklama.", // nieuw, nalezen
-    'be.c.letters.w': "W urzędowych listach często jest data, do której trzeba odpowiedzieć. Gdy odpowiesz na czas, problemy zwykle łatwiej rozwiązać. Może nawet dostaniesz zwrot pieniędzy.", // nieuw, nalezen
+    'be.w.belastingdienst': "FOD Financiën (federalny urząd skarbowy)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.terugbetalen': "dostać zwrot (pieniędzy)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.a': "Tak, przez MyMinfin. Dostanę zwrot pieniędzy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters': "Nie ignoruj listów", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.b': "Nie ignoruj listów od FOD Financiën (podatki), gminy (gemeente), RVA ani OCMW. Wiele listów przychodzi też przez internet, do twojej skrzynki eBox. Poproś kogoś, komu ufasz, o pomoc w czytaniu. Zeznanie podatkowe (aangifte) składasz w MyMinfin, przez itsme albo eID. Często dostajesz gotową, wypełnioną propozycję: sprawdź ją dokładnie. FOD Financiën pomaga za darmo. Masz dzieci? Groeipakket to pieniądze na dzieci od rządu Flandrii. Problemy z pieniędzmi? OCMW i CAW pomagają za darmo. Porady o pieniądzach: wikifin.be. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.p': "Przyszedł do mnie list. Możesz mi pomóc?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.s': "Dostajesz list od FOD Financiën. Nie rozumiesz go. Co robisz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o1': "Prosisz kogoś, komu ufasz, o pomoc w czytaniu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o2': "Wkładasz go do szuflady i czekasz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o3': "Wyrzucasz go, bo to pewnie reklama.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.w': "W urzędowych listach często jest data, do której trzeba odpowiedzieć. Gdy odpowiesz na czas, problemy zwykle łatwiej rozwiązać. Może nawet dostaniesz zwrot pieniędzy.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const ro: Gloss = {
-    'be.w.belastingdienst': "FOD Financiën (fiscul federal)", // nieuw, nalezen
-    'be.w.terugbetalen': "a primi înapoi (bani)", // nieuw, nalezen
-    'be.c.letters.a': "Da, pe MyMinfin. Primesc bani înapoi.", // nieuw, nalezen
-    'be.c.letters': "Nu ignora scrisorile", // nieuw, nalezen
-    'be.c.letters.b': "Nu ignora scrisorile de la FOD Financiën (impozite), primărie (gemeente), RVA sau OCMW. Multe scrisori vin și online, în eBox-ul tău. Roagă pe cineva în care ai încredere să te ajute să le citești. Declarația de impozit (aangifte) o faci pe MyMinfin, cu itsme sau cu eID. Des primești o propunere deja completată: verific-o bine. FOD Financiën te ajută gratuit. Ai copii? Groeipakket înseamnă bani pentru copiii tăi de la guvernul Flandrei. Probleme cu banii? OCMW și CAW ajută gratuit. Sfaturi despre bani: wikifin.be. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen
-    'be.c.letters.p': "Am primit o scrisoare. Mă poți ajuta?", // nieuw, nalezen
-    'be.c.letters.s': "Primești o scrisoare de la FOD Financiën. Nu o înțelegi. Ce faci?", // nieuw, nalezen
-    'be.c.letters.o1': "Rogi pe cineva în care ai încredere să te ajute s-o citești.", // nieuw, nalezen
-    'be.c.letters.o2': "O pui într-un sertar și aștepți.", // nieuw, nalezen
-    'be.c.letters.o3': "O arunci, pentru că probabil e reclamă.", // nieuw, nalezen
-    'be.c.letters.w': "Scrisorile oficiale au des o dată până la care trebuie să răspunzi. Dacă răspunzi la timp, problemele se rezolvă de obicei mai ușor. Poate primești chiar bani înapoi.", // nieuw, nalezen
+    'be.w.belastingdienst': "FOD Financiën (fiscul federal)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.terugbetalen': "a primi înapoi (bani)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.a': "Da, pe MyMinfin. Primesc bani înapoi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters': "Nu ignora scrisorile", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.b': "Nu ignora scrisorile de la FOD Financiën (impozite), primărie (gemeente), RVA sau OCMW. Multe scrisori vin și online, în eBox-ul tău. Roagă pe cineva în care ai încredere să te ajute să le citești. Declarația de impozit (aangifte) o faci pe MyMinfin, cu itsme sau cu eID. Des primești o propunere deja completată: verific-o bine. FOD Financiën te ajută gratuit. Ai copii? Groeipakket înseamnă bani pentru copiii tăi de la guvernul Flandrei. Probleme cu banii? OCMW și CAW ajută gratuit. Sfaturi despre bani: wikifin.be. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.p': "Am primit o scrisoare. Mă poți ajuta?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.s': "Primești o scrisoare de la FOD Financiën. Nu o înțelegi. Ce faci?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o1': "Rogi pe cineva în care ai încredere să te ajute s-o citești.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o2': "O pui într-un sertar și aștepți.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o3': "O arunci, pentru că probabil e reclamă.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.w': "Scrisorile oficiale au des o dată până la care trebuie să răspunzi. Dacă răspunzi la timp, problemele se rezolvă de obicei mai ușor. Poate primești chiar bani înapoi.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const bg: Gloss = {
@@ -161,17 +161,17 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-    'be.w.belastingdienst': "le SPF Finances (FOD Financiën, les impôts fédéraux)", // nieuw, nalezen
-    'be.w.terugbetalen': "récupérer (de l’argent)", // nieuw, nalezen
-    'be.c.letters.a': "Oui, sur MyMinfin. Je vais récupérer de l’argent.", // nieuw, nalezen
-    'be.c.letters': "N’ignore pas les lettres", // nieuw, nalezen
-    'be.c.letters.b': "N’ignore pas les lettres du SPF Finances (FOD Financiën, les impôts), de la commune (gemeente), de l’ONEM (RVA) ou du CPAS (OCMW). Beaucoup de lettres arrivent aussi en ligne, dans ton eBox. Demande à une personne de confiance de t’aider à les lire. Ta déclaration d’impôts (aangifte), tu la fais sur MyMinfin, avec itsme ou ton eID. Souvent, tu reçois une proposition déjà remplie : vérifie-la bien. Le SPF Finances t’aide gratuitement. Tu as des enfants ? Le Groeipakket, c’est de l’argent pour tes enfants du gouvernement flamand. Des problèmes d’argent ? Le CPAS (OCMW) et le CAW aident gratuitement. Des conseils sur l’argent : wikifin.be. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen
-    'be.c.letters.p': "J’ai reçu une lettre. Tu peux m’aider ?", // nieuw, nalezen
-    'be.c.letters.s': "Tu reçois une lettre du SPF Finances (FOD Financiën). Tu ne la comprends pas. Qu’est-ce que tu fais ?", // nieuw, nalezen
-    'be.c.letters.o1': "Tu demandes à une personne de confiance de t’aider à la lire.", // nieuw, nalezen
-    'be.c.letters.o2': "Tu la mets dans un tiroir et tu attends.", // nieuw, nalezen
-    'be.c.letters.o3': "Tu la jettes, parce que c’est sûrement de la publicité.", // nieuw, nalezen
-    'be.c.letters.w': "Les lettres officielles ont souvent une date pour répondre. Si tu réponds à temps, les problèmes sont en général plus faciles à régler. Peut-être même que tu récupères de l’argent.", // nieuw, nalezen
+    'be.w.belastingdienst': "le SPF Finances (FOD Financiën, les impôts fédéraux)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.terugbetalen': "récupérer (de l’argent)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.a': "Oui, sur MyMinfin. Je vais récupérer de l’argent.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters': "N’ignore pas les lettres", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.b': "N’ignore pas les lettres du SPF Finances (FOD Financiën, les impôts), de la commune (gemeente), de l’ONEM (RVA) ou du CPAS (OCMW). Beaucoup de lettres arrivent aussi en ligne, dans ton eBox. Demande à une personne de confiance de t’aider à les lire. Ta déclaration d’impôts (aangifte), tu la fais sur MyMinfin, avec itsme ou ton eID. Souvent, tu reçois une proposition déjà remplie : vérifie-la bien. Le SPF Finances t’aide gratuitement. Tu as des enfants ? Le Groeipakket, c’est de l’argent pour tes enfants du gouvernement flamand. Des problèmes d’argent ? Le CPAS (OCMW) et le CAW aident gratuitement. Des conseils sur l’argent : wikifin.be. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.p': "J’ai reçu une lettre. Tu peux m’aider ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.s': "Tu reçois une lettre du SPF Finances (FOD Financiën). Tu ne la comprends pas. Qu’est-ce que tu fais ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o1': "Tu demandes à une personne de confiance de t’aider à la lire.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o2': "Tu la mets dans un tiroir et tu attends.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o3': "Tu la jettes, parce que c’est sûrement de la publicité.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.w': "Les lettres officielles ont souvent une date limite : tu dois répondre avant. Si tu réponds à temps, les problèmes sont en général plus faciles à régler. Peut-être même que tu récupères de l’argent.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const de: Gloss = {

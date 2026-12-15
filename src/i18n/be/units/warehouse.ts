@@ -5,10 +5,10 @@ import type { Gloss } from '../types';
 // "// = <id>": the same text as the Dutch translation of that id (src/i18n), unchanged.
 
 export const ar: Gloss = {
-    "be.c.direct": "كلمات حذرة ورسالة واضحة", // nieuw, nalezen
+    "be.c.direct": "كلمات حذرة ورسالة واضحة", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.b": 'الزملاء الفلامانيون يقولون الأشياء غالباً بحذر، مثل «Zou je die doos daar willen zetten?». هذا غالباً مع ذلك طلب واضح: يجب فعله. بعض الزملاء مباشرون جداً، مثل «Dat is fout». هم عادةً لا يقصدون الوقاحة. يمكن أيضاً قول الرأي، لكن بلطف.', // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.direct.p": "حسناً، كيف يجب أن أفعلها إذن؟", // = c.direct.p
-    "be.c.direct.s": { m: "زميل يقول: «Nee, dat is fout. Die doos moet daar». ماذا تفعل؟", f: "زميل يقول: «Nee, dat is fout. Die doos moet daar». ماذا تفعلين؟" }, // nieuw, nalezen (AI-correctie 28 nov 2026) = c.direct.s
+    "be.c.direct.s": { m: "زميل يقول: «Nee, dat is fout. Die doos moet daar». ماذا تفعل؟", f: "زميل يقول: «Nee, dat is fout. Die doos moet daar». ماذا تفعلين؟" }, // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.o1": { m: "اسأل كيف يجب أن تفعلها، وانقل الصندوق.", f: "اسألي كيف يجب أن تفعليها، وانقلي الصندوق." }, // = c.direct.o1
     "be.c.direct.o2": { m: "اعتذر مرات كثيرة: زميلك غاضب.", f: "اعتذري مرات كثيرة: زميلك غاضب." }, // = c.direct.o2
     "be.c.direct.o3": { m: "لا تقل شيئاً واترك الصندوق في مكانه.", f: "لا تقولي شيئاً واتركي الصندوق في مكانه." }, // = c.direct.o3
@@ -49,8 +49,8 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-    "be.c.direct": "Обережні слова, ясне прохання", // nieuw, nalezen
-    "be.c.direct.b": "Фламандські колеги часто говорять обережно, наприклад «Zou je die doos daar willen zetten?» Часто це все одно чітке прохання: зроби це. Деякі колеги дуже прямі, наприклад «Dat is fout». Зазвичай вони не хочуть образити. Ти теж можеш казати, що думаєш, якщо говориш привітно.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.direct": "Обережні слова, ясне прохання", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.b": "Фламандські колеги часто говорять обережно, наприклад «Zou je die doos daar willen zetten?» Часто це все одно чітке прохання: зроби це. Деякі колеги дуже прямі, наприклад «Dat is fout». Зазвичай вони не хочуть образити. Ти теж можеш казати, що думаєш, якщо говориш привітно.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.p": "Добре, а як тоді треба?", // = c.direct.p
     "be.c.direct.s": "Колега каже: «Nee, dat is fout. Die doos moet daar.» Що ти зробиш?", // = c.direct.s
     "be.c.direct.o1": "Запитаєш, як треба, і переставиш коробку.", // = c.direct.o1
@@ -71,7 +71,7 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    "be.c.direct": "Ostrożne słowa, jasna prośba", // nieuw, nalezen
+    "be.c.direct": "Ostrożne słowa, jasna prośba", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.b": "Flamandzcy koledzy często mówią ostrożnie, na przykład „Zou je die doos daar willen zetten?”. To często i tak jasna prośba: zrób to. Niektórzy koledzy są bardzo bezpośredni, na przykład „Dat is fout”. Zwykle nie chcą być niegrzeczni. Ty też możesz mówić, co myślisz, jeśli mówisz uprzejmie.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.direct.p": "Dobrze, to jak trzeba to zrobić?", // = c.direct.p
     "be.c.direct.s": "Kolega mówi: „Nee, dat is fout. Die doos moet daar.” Co robisz?", // = c.direct.s
@@ -82,8 +82,8 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-    "be.c.direct": "Cuvinte prudente, mesaj clar", // nieuw, nalezen
-    "be.c.direct.b": "Colegii flamanzi spun des lucrurile cu grijă, de exemplu „Zou je die doos daar willen zetten?” Asta e des totuși o cerere clară: fă-o. Unii colegi sunt foarte direcți, de exemplu „Dat is fout”. De obicei nu vor să fie nepoliticoși. Și tu poți spune ce crezi, cât timp vorbești prietenos.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.direct": "Cuvinte prudente, mesaj clar", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.b": "Colegii flamanzi spun des lucrurile cu grijă, de exemplu „Zou je die doos daar willen zetten?” De multe ori, asta e totuși o cerere clară: fă-o. Unii colegi sunt foarte direcți, de exemplu „Dat is fout”. De obicei nu vor să fie nepoliticoși. Și tu poți spune ce crezi, cât timp vorbești prietenos.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.direct.p": "Bine, atunci cum trebuie făcut?", // = c.direct.p
     "be.c.direct.s": "Un coleg spune: „Nee, dat is fout. Die doos moet daar.” Ce faci?", // = c.direct.s
     "be.c.direct.o1": "Întrebi cum trebuie făcut și muți cutia.", // = c.direct.o1
@@ -126,7 +126,7 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-    "be.c.direct": "Des mots prudents, un message clair", // nieuw, nalezen
+    "be.c.direct": "Des mots prudents, un message clair", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.b": "Les collègues flamands disent souvent les choses avec prudence, comme “Zou je die doos daar willen zetten?”. C’est souvent quand même une demande claire : fais-le. Certains collègues sont très directs, comme “Dat is fout”. En général, ils ne veulent pas être impolis. Toi aussi, tu peux dire ce que tu penses, en restant aimable.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.direct.p": "D’accord, alors comment il faut faire ?", // = c.direct.p
     "be.c.direct.s": "Un collègue dit : “Nee, dat is fout. Die doos moet daar.” Que fais-tu ?", // = c.direct.s

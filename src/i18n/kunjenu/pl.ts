@@ -18,9 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Umiem zapytać, u kogo mam się zgłosić.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Umiem powiedzieć, że nie rozumiem.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Umiem poprosić, żeby ktoś mówił wolniej.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "Potrafię zrozumieć i powiedzieć liczby do dwudziestu.", // nieuw, nalezen
-    'kjn.u.basis.2': "Potrafię powiedzieć, kim jestem i co mam.", // nieuw, nalezen
-    'kjn.u.basis.3': "Potrafię powiedzieć, co muszę, co mi wolno i co chcę.", // nieuw, nalezen
+    'kjn.u.basis.1': "Rozumiem liczby do dwudziestu i umiem je powiedzieć.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'kjn.u.basis.2': "Umiem powiedzieć, kim jestem i co mam.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'kjn.u.basis.3': "Umiem powiedzieć, co muszę, co mi wolno i co chcę.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'kjn.u.do.1': "Rozumiem krótkie polecenie takie jak „Zet het neer”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': { m: "Umiem powiedzieć, że skończyłem zadanie.", f: "Umiem powiedzieć, że skończyłam zadanie.", x: "Umiem powiedzieć, że zadanie jest gotowe." }, // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Umiem poprosić, żeby ktoś to zapisał albo pokazał.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -34,7 +34,7 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "Rozumiem ostrzeżenie takie jak „Pas op!”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "Umiem powiedzieć, że jeszcze mnie tego nie nauczono.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "Umiem poprosić o pomoc, gdy coś jest za ciężkie.", // nieuw, nalezen
+    'kjn.u.safety.3': "Umiem poprosić o pomoc, gdy coś jest za ciężkie.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.1': "Umiem zapytać, gdzie wisi gaśnica.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Umiem zgłosić wypadek.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Umiem powiedzieć, jakie mam doświadczenie.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -74,7 +74,7 @@ const t: CultureTranslation = {
     'kjn.u.finish.2': "Umiem powiedzieć, co jest gotowe, a co nie.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.online.1': "Umiem powiedzieć, że moje hasło nie działa.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.online.2': "Umiem rozpoznać podejrzany e-mail.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.teamwork.1': "Umiem powiedzieć, że coś mnie martwi.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'kjn.u.teamwork.1': "Umiem powiedzieć, że coś mnie martwi.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.teamwork.2': "Umiem spokojnie odmówić dodatkowej pracy.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.teamwork.3': "Umiem zapytać, co mam zrobić najpierw.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.social.1': "Umiem chwilę pogadać z kimś w przerwie.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -186,7 +186,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "Umiem rozpoznać kilka słów o znakach bezpieczeństwa i pożarze.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Umiem zapytać, czy środek jest toksyczny.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "Umiem poprosić kolegę, żeby przytrzymał drabinę.", // nieuw, nalezen
+    'kjn.u.safework.3': "Umiem poprosić kolegę, żeby przytrzymał drabinę.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Umiem powiedzieć, że ciśnienie jest za wysokie.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Umiem przy przekazaniu zmiany opowiedzieć, co się stało.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -197,34 +197,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "Umiem powiedzieć, że bez szkolenia nie jeżdżę wózkiem wysokiego składowania.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Umiem zapytać, ile surowca ma wejść.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': { m: "Umiem powiedzieć, co zrobiłem.", f: "Umiem powiedzieć, co zrobiłam.", x: "Umiem powiedzieć, co jest zrobione." }, // nieuw, nalezen
-    'kjn.u.past.2': "Umiem opowiedzieć, co się stało.", // nieuw, nalezen
+    'kjn.u.past.1': { m: "Umiem powiedzieć, co zrobiłem.", f: "Umiem powiedzieć, co zrobiłam.", x: "Umiem powiedzieć, co jest zrobione." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "Umiem opowiedzieć, co się stało.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': "Umiem powiedzieć, dlaczego się spóźniam.", // nieuw, nalezen
-    'kjn.u.reason.2': "Umiem zapytać, dlaczego coś trzeba zrobić.", // nieuw, nalezen
+    'kjn.u.reason.1': "Umiem powiedzieć, dlaczego się spóźniam.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "Umiem zapytać, dlaczego coś trzeba zrobić.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "Umiem wskazać gościowi drogę.", // nieuw, nalezen
-    'kjn.u.customers.2': "Umiem spokojnie zareagować, gdy klient się skarży.", // nieuw, nalezen
+    'kjn.u.customers.1': "Umiem wskazać gościowi drogę.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "Umiem spokojnie zareagować, gdy klient się skarży.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "Umiem powiedzieć, że poidło jest zepsute.", // nieuw, nalezen
-    'kjn.u.livestock.2': "Umiem zapytać, która krowa dostaje leki.", // nieuw, nalezen
-    'kjn.u.animalcare.1': "Umiem powiedzieć, co widzę u chorego zwierzęcia.", // nieuw, nalezen
-    'kjn.u.animalcare.2': "Umiem opowiedzieć właścicielowi, jak było.", // nieuw, nalezen
+    'kjn.u.livestock.1': "Umiem powiedzieć, że poidło jest zepsute.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "Umiem zapytać, która krowa dostaje leki.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "Umiem powiedzieć, co widzę u chorego zwierzęcia.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "Umiem opowiedzieć właścicielowi, jak było.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "Umiem zapytać gościa, kiedy posprzątać jego pokój.", // nieuw, nalezen
-    'kjn.u.hotel.2': { m: "Umiem powiedzieć, gdzie coś znalazłem.", f: "Umiem powiedzieć, gdzie coś znalazłam.", x: "Umiem powiedzieć, gdzie coś zostało znalezione." }, // nieuw, nalezen
-    'kjn.u.recreation.1': "Umiem uprzejmie wyjaśnić odwiedzającemu, że czegoś nie wolno.", // nieuw, nalezen
-    'kjn.u.recreation.2': "Umiem powiedzieć, w co jest ubrane dziecko.", // nieuw, nalezen
+    'kjn.u.hotel.1': "Umiem zapytać gościa, kiedy posprzątać jego pokój.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': { m: "Umiem powiedzieć, gdzie coś znalazłem.", f: "Umiem powiedzieć, gdzie coś znalazłam.", x: "Umiem powiedzieć, gdzie coś zostało znalezione." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "Umiem uprzejmie wyjaśnić odwiedzającemu, że czegoś nie wolno.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.2': "Umiem powiedzieć, w co jest ubrane dziecko.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "Umiem wyjaśnić klientowi, co będę robić.", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "Umiem powiedzieć, że ciśnienie wody jest za niskie.", // nieuw, nalezen
-    'kjn.u.evbike.1': { m: "Umiem powiedzieć, że nie jestem uprawniony.", f: "Umiem powiedzieć, że nie jestem uprawniona.", x: "Umiem powiedzieć, że nie mam uprawnień." }, // nieuw, nalezen
-    'kjn.u.evbike.2': "Umiem zapytać, czy samochód przeszedł przegląd techniczny.", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "Umiem wyjaśnić klientowi, co będę robić.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.homeinstall.2': "Umiem powiedzieć, że ciśnienie wody jest za niskie.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.1': { m: "Umiem powiedzieć, że nie jestem uprawniony.", f: "Umiem powiedzieć, że nie jestem uprawniona.", x: "Umiem powiedzieć, że nie mam uprawnień." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.2': "Umiem zapytać, czy samochód przeszedł przegląd techniczny.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "Umiem zapytać, czy dostawa zgadza się z dowodem dostawy.", // nieuw, nalezen
-    'kjn.u.foodintake.2': "Umiem powiedzieć, że maszyna musi być najpierw wyłączona.", // nieuw, nalezen
-    'kjn.u.stock.1': "Umiem powiedzieć, że stan się nie zgadza.", // nieuw, nalezen
-    'kjn.u.stock.2': "Umiem zapytać, co znaczy komunikat o błędzie.", // nieuw, nalezen
+    'kjn.u.foodintake.1': "Umiem zapytać, czy dostawa zgadza się z dowodem dostawy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "Umiem powiedzieć, że maszyna musi być najpierw wyłączona.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.1': "Umiem powiedzieć, że stan się nie zgadza.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "Umiem zapytać, co znaczy komunikat o błędzie.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

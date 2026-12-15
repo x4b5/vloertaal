@@ -5,10 +5,10 @@ import type { Gloss } from '../types';
 // "// = <id>": the same text as the Dutch translation of that id (src/i18n), unchanged.
 
 export const ar: Gloss = {
-    "be.w.bhver": "EHBO’er (المسؤول عن الإسعافات الأولية في الشركة)", // nieuw, nalezen
+    "be.w.bhver": "EHBO’er (المسؤول عن الإسعافات الأولية في الشركة)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": { m: "أبلغ عن كل حادث", f: "أبلغي عن كل حادث", x: "الإبلاغ عن كل حادث" }, // = c.accident
-    "be.c.accident.b": { m: 'يجب إخبار المشرف أو الـEHBO’er (المسؤول عن الإسعافات الأولية في الشركة) بكل حادث، حتى الصغير منه. العمل عن طريق مكتب عمل مؤقت (interimkantoor)؟ يجب إخبار المكتب أيضاً. في حالة طوارئ، الاتصال بـ112 أولاً. صاحب العمل يبلّغ عن الحادث شركةَ التأمين ضد حوادث العمل (arbeidsongevallenverzekeraar): هي تدفع تكاليف العلاج. والحادث الخطير يُبلَّغ عنه أيضاً إلى Toezicht op het Welzijn op het Werk. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'يجب إخبار المشرف أو الـEHBO’er (المسؤول عن الإسعافات الأولية في الشركة) بكل حادث، حتى الصغير منه. العمل عن طريق مكتب عمل مؤقت (interimkantoor)؟ يجب إخبار المكتب أيضاً. في حالة طوارئ، الاتصال بـ112 أولاً. صاحب العمل يبلّغ عن الحادث شركةَ التأمين ضد حوادث العمل (arbeidsongevallenverzekeraar): هي تدفع تكاليف العلاج. والحادث الخطير يُبلَّغ عنه أيضاً إلى Toezicht op het Welzijn op het Werk. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'يجب إخبار المشرف أو الـEHBO’er (المسؤول عن الإسعافات الأولية في الشركة) بكل حادث، حتى الصغير منه. العمل عن طريق مكتب عمل مؤقت (interimkantoor)؟ يجب إخبار المكتب أيضاً. في حالة طوارئ، يجب الاتصال بـ112 أولاً. صاحب العمل يبلّغ عن الحادث شركةَ التأمين ضد حوادث العمل (arbeidsongevallenverzekeraar): هي تدفع تكاليف العلاج. والحادث الخطير يُبلَّغ عنه أيضاً إلى Toezicht op het Welzijn op het Werk. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-    "be.c.accident.p": "زميلي مصاب. أين الـEHBO’er؟", // nieuw, nalezen
+    "be.c.accident.b": { m: 'يجب إخبار المشرف أو الـEHBO’er (المسؤول عن الإسعافات الأولية في الشركة) بكل حادث، حتى الصغير منه. العمل عن طريق مكتب عمل مؤقت (interimkantoor)؟ يجب إخبار المكتب أيضاً. في حالة طوارئ، الاتصال بـ112 أولاً. صاحب العمل يبلّغ عن الحادث شركةَ التأمين ضد حوادث العمل (arbeidsongevallenverzekeraar): هي تدفع تكاليف العلاج. والحادث الخطير يُبلَّغ عنه أيضاً إلى Toezicht op het Welzijn op het Werk. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', f: 'يجب إخبار المشرف أو الـEHBO’er (المسؤول عن الإسعافات الأولية في الشركة) بكل حادث، حتى الصغير منه. العمل عن طريق مكتب عمل مؤقت (interimkantoor)؟ يجب إخبار المكتب أيضاً. في حالة طوارئ، الاتصال بـ112 أولاً. صاحب العمل يبلّغ عن الحادث شركةَ التأمين ضد حوادث العمل (arbeidsongevallenverzekeraar): هي تدفع تكاليف العلاج. والحادث الخطير يُبلَّغ عنه أيضاً إلى Toezicht op het Welzijn op het Werk. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).', x: 'يجب إخبار المشرف أو الـEHBO’er (المسؤول عن الإسعافات الأولية في الشركة) بكل حادث، حتى الصغير منه. العمل عن طريق مكتب عمل مؤقت (interimkantoor)؟ يجب إخبار المكتب أيضاً. في حالة طوارئ، يجب الاتصال بـ112 أولاً. صاحب العمل يبلّغ عن الحادث شركةَ التأمين ضد حوادث العمل (arbeidsongevallenverzekeraar): هي تدفع تكاليف العلاج. والحادث الخطير يُبلَّغ عنه أيضاً إلى Toezicht op het Welzijn op het Werk. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو justitiehuis (استشارة قانونية مجانية).' }, // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.p": "زميلي مصاب. أين الـEHBO’er؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": { m: "تؤذي ظهرك وأنت ترفع شيئاً. تخاف أن تفقد عملك. ماذا تفعل؟", f: "تؤذين ظهرك وأنتِ ترفعين شيئاً. تخافين أن تفقدي عملك. ماذا تفعلين؟" }, // = c.accident.s
     "be.c.accident.o1": { m: "أبلغ مشرفك في اليوم نفسه.", f: "أبلغي مشرفكِ في اليوم نفسه." }, // = c.accident.o1
     "be.c.accident.o2": { m: "لا تقل شيئاً، حتى لا تفقد عملك.", f: "لا تقولي شيئاً، حتى لا تفقدي عملك." }, // = c.accident.o2
@@ -53,10 +53,10 @@ export const prs: Gloss = {
 };
 
 export const uk: Gloss = {
-    "be.w.bhver": "EHBO’er (працівник, який на роботі надає першу допомогу)", // nieuw, nalezen
+    "be.w.bhver": "EHBO’er (працівник, який на роботі надає першу допомогу)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "Повідомляй про кожен нещасний випадок", // = c.accident
     "be.c.accident.b": "Про кожен нещасний випадок, навіть дрібний, скажи керівнику або EHBO’er (працівнику, який на роботі надає першу допомогу). Працюєш через агентство тимчасової роботи (interimkantoor)? Повідом і агентство. У надзвичайній ситуації спершу дзвони 112. Роботодавець повідомляє про випадок своєму страховику від нещасних випадків на роботі (arbeidsongevallenverzekeraar): він оплачує лікування. Про серйозний нещасний випадок повідомляють також Toezicht op het Welzijn op het Werk. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або justitiehuis (безкоштовна юридична порада).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.accident.p": "Мій колега поранений. Де EHBO’er?", // nieuw, nalezen
+    "be.c.accident.p": "Мій колега поранений. Де EHBO’er?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": { m: "Ти пошкодив спину, коли щось піднімав. Ти боїшся втратити роботу. Що ти зробиш?", f: "Ти пошкодила спину, коли щось піднімала. Ти боїшся втратити роботу. Що ти зробиш?", x: "У тебе травма спини після підйому вантажу. Ти боїшся втратити роботу. Що ти зробиш?" }, // = c.accident.s
     "be.c.accident.o1": "Того ж дня повідомиш керівника.", // = c.accident.o1
     "be.c.accident.o2": "Нічого не скажеш, щоб не втратити роботу.", // = c.accident.o2
@@ -77,10 +77,10 @@ export const tr: Gloss = {
 };
 
 export const pl: Gloss = {
-    "be.w.bhver": "EHBO’er (osoba, która w firmie udziela pierwszej pomocy)", // nieuw, nalezen
+    "be.w.bhver": "EHBO’er (osoba, która w firmie udziela pierwszej pomocy)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "Zgłaszaj każdy wypadek", // = c.accident
     "be.c.accident.b": "O każdym wypadku, nawet drobnym, powiedz przełożonemu albo EHBO’er (osobie, która w firmie udziela pierwszej pomocy). Pracujesz przez agencję pracy tymczasowej (interimkantoor)? Powiadom też agencję. W nagłym przypadku najpierw dzwoń pod 112. Pracodawca zgłasza wypadek swojemu ubezpieczycielowi od wypadków przy pracy (arbeidsongevallenverzekeraar): on płaci za leczenie. Poważny wypadek zgłasza się też do Toezicht op het Welzijn op het Werk. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo justitiehuis (bezpłatna porada prawna).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.accident.p": "Mój kolega jest ranny. Gdzie jest EHBO’er?", // nieuw, nalezen
+    "be.c.accident.p": "Mój kolega jest ranny. Gdzie jest osoba od pierwszej pomocy?", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.accident.s": "Przy podnoszeniu nadwyrężasz sobie plecy. Boisz się, że stracisz pracę. Co robisz?", // = c.accident.s
     "be.c.accident.o1": "Zgłaszasz to przełożonemu tego samego dnia.", // = c.accident.o1
     "be.c.accident.o2": "Nic nie mówisz, żeby nie stracić pracy.", // = c.accident.o2
@@ -89,10 +89,10 @@ export const pl: Gloss = {
 };
 
 export const ro: Gloss = {
-    "be.w.bhver": "EHBO’er (persoana de prim ajutor din firmă)", // nieuw, nalezen
+    "be.w.bhver": "EHBO’er (persoana de prim ajutor din firmă)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "Raportează orice accident", // = c.accident
     "be.c.accident.b": "Spune-i șefului sau EHBO’er-ului (persoanei de prim ajutor din firmă) despre orice accident, chiar și unul mic. Lucrezi printr-o agenție de muncă temporară (interimkantoor)? Anunță și agenția. În caz de urgență, sună întâi la 112. Angajatorul raportează accidentul la asigurătorul lui pentru accidente de muncă (arbeidsongevallenverzekeraar): acesta plătește îngrijirile. Un accident grav se raportează și la Toezicht op het Welzijn op het Werk. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau justitiehuis (sfat juridic gratuit).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.accident.p": "Colegul meu e rănit. Unde e EHBO’er-ul?", // nieuw, nalezen
+    "be.c.accident.p": "Colegul meu e rănit. Unde e EHBO’er-ul?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": "Îți accidentezi spatele când ridici ceva. Ți-e frică să nu-ți pierzi locul de muncă. Ce faci?", // = c.accident.s
     "be.c.accident.o1": "Îi raportezi șefului în aceeași zi.", // = c.accident.o1
     "be.c.accident.o2": "Nu spui nimic, ca să nu-ți pierzi locul de muncă.", // = c.accident.o2
@@ -137,15 +137,15 @@ export const pt: Gloss = {
 };
 
 export const fr: Gloss = {
-    "be.w.bhver": "l’EHBO’er (le secouriste de l’entreprise)", // nieuw, nalezen
+    "be.w.bhver": "l’EHBO’er (le secouriste de l’entreprise)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "Signale chaque accident", // = c.accident
-    "be.c.accident.b": "Parle de chaque accident à ton responsable ou à l’EHBO’er (le secouriste de l’entreprise), même d’un petit. Tu travailles via une agence d’intérim (interimkantoor) ? Préviens aussi l’agence. En cas d’urgence, appelle d’abord le 112. Ton employeur déclare l’accident à son assureur accidents du travail (arbeidsongevallenverzekeraar) : il paie les soins. Un accident grave est aussi déclaré au Toezicht op het Welzijn op het Werk. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    "be.c.accident.p": "Mon collègue est blessé. Où est l’EHBO’er ?", // nieuw, nalezen
+    "be.c.accident.b": "Parle de chaque accident à ton responsable ou à l’EHBO’er (le secouriste de l’entreprise), même d’un petit. Tu travailles via une agence d’intérim (interimkantoor) ? Préviens aussi l’agence. En cas d’urgence, appelle d’abord le 112. Ton employeur déclare l’accident à son assureur accidents du travail (arbeidsongevallenverzekeraar) : il paie les soins. Un accident grave est aussi déclaré au Toezicht op het Welzijn op het Werk. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au justitiehuis (maison de justice : conseil juridique gratuit).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.p": "Mon collègue est blessé. Où est l’EHBO’er ?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": "Tu t’es fait mal au dos en soulevant quelque chose. Tu as peur de perdre ton travail. Que fais-tu ?", // = c.accident.s
     "be.c.accident.o1": "Signale-le à ton responsable le jour même.", // = c.accident.o1
     "be.c.accident.o2": "Ne dis rien, pour ne pas perdre ton travail.", // = c.accident.o2
     "be.c.accident.o3": "Attends de voir si la douleur part toute seule.", // = c.accident.o3
-    "be.c.accident.w": "Signale-le le jour même, même si ça semble petit : la douleur peut empirer plus tard. Ton employeur n’a pas le droit de te punir parce que tu l’as signalé. Tu travailles via une agence d’intérim ? Dis-le aussi à l’agence.", // nieuw, nalezen (AI-correctie 2 nov 2026)
+    "be.c.accident.w": "Signale-le le jour même, même si ça semble petit : la douleur peut empirer plus tard. Ton employeur n’a pas le droit de te punir parce que tu l’as signalé. Tu travailles via une agence d’intérim ? Dis-le aussi à l’agence.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const de: Gloss = {

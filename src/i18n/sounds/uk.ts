@@ -16,7 +16,7 @@ const t: CultureTranslation = {
     's.shortlong.2': 'Поклади цибулю в пакет.',
     's.shortlong.3': 'Магазин відкривається о девʼятій.',
     'c.shortlong.q': 'Хочеш яйце?',
-    'c.shortlong.a': { m: 'Ні, дякую. Я вже поїв.', f: 'Ні, дякую. Я вже поїла.', x: 'Ні, дякую. Я вже після обіду.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shortlong.a': { m: 'Ні, дякую. Я вже поїв.', f: 'Ні, дякую. Я вже поїла.', x: 'Ні, дякую. Я вже після обіду.' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.shortlong.a.why': 'Пропонують яйце: ввічливе «ні» з причиною.',
     'l.roundsounds': 'uu, oe та eu',
     'w.kl.muur': 'стіна',
@@ -45,19 +45,19 @@ const t: CultureTranslation = {
     'c.pbgk.a': 'Добре, але мені холодно.',
     'c.pbgk.a.why': 'Питають, як справи: відповідь і як ти почуваєшся.',
     // The fourth lesson (5 December 2026): l.vowels.
-    'l.vowels': "i чи ie, o чи oo, e чи ee", // nieuw, nalezen
-    'w.kl.vis': "риба", // nieuw, nalezen
-    'w.kl.vies': "брудний", // nieuw, nalezen
-    'w.kl.rok': "спідниця", // nieuw, nalezen
-    'w.kl.rook': "дим", // nieuw, nalezen
-    'w.kl.pen': "ручка", // nieuw, nalezen
-    'w.kl.peen': "морква", // nieuw, nalezen
-    's.vowels.1': "Помий руки. Вони брудні.", // nieuw, nalezen
-    's.vowels.2': "Я бачу дим біля машини.", // nieuw, nalezen
-    's.vowels.3': "У тебе є ручка для мене?", // nieuw, nalezen
-    'c.vowels.q': "Що ми сьогодні їмо?", // nieuw, nalezen
-    'c.vowels.a': "Ми їмо рибу з морквою та картоплею.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.vowels.a.why': "Питають, що на обід: страва, кількома словами.", // nieuw, nalezen
+    'l.vowels': "i чи ie, o чи oo, e чи ee", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vis': "риба", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vies': "брудний", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rok': "спідниця", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rook': "дим", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.pen': "ручка", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.peen': "морква", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.1': "Помий руки. Вони брудні.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.2': "Я бачу дим біля машини.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.3': "У тебе є ручка для мене?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.q': "Що ми сьогодні їмо?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a': "Ми їмо рибу з морквою та картоплею.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a.why': "Питають, що на обід: страва, кількома словами.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Відкрий рот, трохи менше, ніж для «aa». Язик іде назад. Кажи коротко.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'Широко відкрий рот. Губи розслаблені. Язик лежить низько і рівно.', // nieuw, nalezen // nagelezen AI 28 nov

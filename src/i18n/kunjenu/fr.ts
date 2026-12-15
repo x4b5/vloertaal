@@ -18,9 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "Je peux demander à qui je dois me présenter.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "Je peux dire que je ne comprends pas.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "Je peux demander à quelqu’un de parler plus lentement.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "Je peux comprendre et dire les nombres jusqu’à vingt.", // nieuw, nalezen
-    'kjn.u.basis.2': "Je peux dire qui je suis et ce que j’ai.", // nieuw, nalezen
-    'kjn.u.basis.3': "Je peux dire ce que je dois, ce que j’ai le droit et ce que je veux faire.", // nieuw, nalezen
+    'kjn.u.basis.1': "Je peux comprendre et dire les nombres jusqu’à vingt.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.2': "Je peux dire qui je suis et ce que j’ai.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.3': "Je peux dire ce que je dois, ce que j’ai le droit de faire et ce que je veux faire.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'kjn.u.do.1': "Je peux comprendre une consigne courte, comme “Zet het neer”.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "Je peux dire que j’ai fini une tâche.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "Je peux demander à quelqu’un de l’écrire ou de me le montrer.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -34,7 +34,7 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "Je peux comprendre un avertissement comme “Pas op!”.", // nieuw, nalezen // nagelezen AI 31 okt
     'kjn.u.safety.2': "Je peux dire que je n’ai pas encore appris quelque chose.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "Je peux demander de l’aide quand quelque chose est trop lourd.", // nieuw, nalezen
+    'kjn.u.safety.3': "Je peux demander de l’aide quand quelque chose est trop lourd.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.1': "Je peux demander où se trouve l’extincteur.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "Je peux signaler un accident.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "Je peux dire quelle expérience j’ai.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -184,7 +184,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "Je peux reconnaître quelques mots sur les panneaux de sécurité et le feu.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "Je peux demander si un produit est toxique.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "Je peux demander à un collègue de tenir l’échelle.", // nieuw, nalezen
+    'kjn.u.safework.3': "Je peux demander à un collègue de tenir l’échelle.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "Je peux dire que la pression est trop haute.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Je peux dire à la transmission ce qui s’est passé.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -195,34 +195,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "Je peux dire que je ne conduis pas de chariot à mât rétractable sans formation.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "Je peux demander quelle quantité d’une matière première il faut mettre.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': "Je peux dire ce que j’ai fait.", // nieuw, nalezen
-    'kjn.u.past.2': "Je peux raconter ce qui s’est passé.", // nieuw, nalezen
+    'kjn.u.past.1': "Je peux dire ce que j’ai fait.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "Je peux raconter ce qui s’est passé.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': "Je peux dire pourquoi je suis en retard.", // nieuw, nalezen
-    'kjn.u.reason.2': "Je peux demander pourquoi il faut faire quelque chose.", // nieuw, nalezen
+    'kjn.u.reason.1': "Je peux dire pourquoi je suis en retard.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "Je peux demander pourquoi il faut faire quelque chose.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "Je peux indiquer le chemin à un visiteur.", // nieuw, nalezen
-    'kjn.u.customers.2': "Je peux réagir calmement quand un client se plaint.", // nieuw, nalezen
+    'kjn.u.customers.1': "Je peux indiquer le chemin à un visiteur.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "Je peux réagir calmement quand un client se plaint.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "Je peux dire qu’un abreuvoir est cassé.", // nieuw, nalezen
-    'kjn.u.livestock.2': "Je peux demander quelle vache reçoit des médicaments.", // nieuw, nalezen
-    'kjn.u.animalcare.1': "Je peux dire ce que je vois chez un animal malade.", // nieuw, nalezen
-    'kjn.u.animalcare.2': "Je peux dire à un propriétaire comment ça s’est passé.", // nieuw, nalezen
+    'kjn.u.livestock.1': "Je peux dire qu’un abreuvoir est cassé.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "Je peux demander quelle vache reçoit des médicaments.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "Je peux dire ce que je vois chez un animal malade.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "Je peux dire à un propriétaire comment ça s’est passé.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "Je peux demander à un client quand faire sa chambre.", // nieuw, nalezen
-    'kjn.u.hotel.2': "Je peux dire où j’ai trouvé quelque chose.", // nieuw, nalezen
-    'kjn.u.recreation.1': "Je peux expliquer gentiment à un visiteur que quelque chose n’est pas permis.", // nieuw, nalezen
-    'kjn.u.recreation.2': "Je peux dire ce que porte un enfant.", // nieuw, nalezen
+    'kjn.u.hotel.1': "Je peux demander à un client quand faire sa chambre.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': "Je peux dire où j’ai trouvé quelque chose.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "Je peux expliquer gentiment à un visiteur que quelque chose n’est pas permis.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.2': "Je peux dire ce que porte un enfant.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "Je peux expliquer à un client ce que je vais faire.", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "Je peux dire que la pression d’eau est trop basse.", // nieuw, nalezen
-    'kjn.u.evbike.1': { m: "Je peux dire que je ne suis pas habilité.", f: "Je peux dire que je ne suis pas habilitée.", x: "Je peux dire que je n’ai pas l’habilitation." }, // nieuw, nalezen
-    'kjn.u.evbike.2': "Je peux demander si une voiture a passé le contrôle technique.", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "Je peux expliquer à un client ce que je vais faire.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.homeinstall.2': "Je peux dire que la pression d’eau est trop basse.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.1': { m: "Je peux dire que je ne suis pas habilité.", f: "Je peux dire que je ne suis pas habilitée.", x: "Je peux dire que je n’ai pas l’habilitation." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.2': "Je peux demander si une voiture a passé le contrôle technique.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "Je peux demander si une livraison correspond au bon de livraison.", // nieuw, nalezen
-    'kjn.u.foodintake.2': "Je peux dire qu’une machine doit d’abord être éteinte.", // nieuw, nalezen
-    'kjn.u.stock.1': "Je peux dire que le stock n’est pas juste.", // nieuw, nalezen
-    'kjn.u.stock.2': "Je peux demander ce que veut dire un message d’erreur.", // nieuw, nalezen
+    'kjn.u.foodintake.1': "Je peux demander si une livraison correspond au bon de livraison.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "Je peux dire qu’une machine doit d’abord être éteinte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.1': "Je peux dire que le stock n’est pas juste.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "Je peux demander ce que veut dire un message d’erreur.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

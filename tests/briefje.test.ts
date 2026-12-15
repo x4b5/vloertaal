@@ -126,7 +126,7 @@ describe('the note, one page per language', () => {
         for (const f of forms) expect(f.length, `${src.code} ${key}`).toBeLessThanOrEqual(110);
       }
       const file = readFileSync(`src/i18n/${src.code}.ts`, 'utf8');
-      for (const key of ['briefjeWhat', 'briefjeHow', 'briefjeOpen']) expect(file).toMatch(new RegExp(`^    ${key}: .*// nieuw, nalezen$`, 'm'));
+      for (const key of ['briefjeWhat', 'briefjeHow', 'briefjeOpen']) expect(file).toMatch(new RegExp(`^    ${key}: .*// nieuw, nalezen( // nagelezen AI .*| \\(AI-correctie .*\\))?$`, 'm'));
     }
     // A note is for anyone: Arabic and Tigrinya use their neutral form ("x") for "Open on your phone".
     expect(packText('ar').ui('briefjeOpen')).toBe('يُرجى فتح الرابط على الهاتف:');

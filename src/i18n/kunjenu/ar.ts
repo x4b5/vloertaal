@@ -18,9 +18,9 @@ const t: CultureTranslation = {
     'kjn.u.firstday.2': "أستطيع أن أسأل إلى من يجب أن أتوجه.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.1': "أستطيع أن أقول إنني لا أفهم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.help.2': "أستطيع أن أطلب من شخص أن يتكلم ببطء أكثر.", // nieuw, nalezen // nagelezen AI 28 nov
-    'kjn.u.basis.1': "أستطيع أن أفهم الأعداد حتى العشرين وأن أقولها.", // nieuw, nalezen
-    'kjn.u.basis.2': "أستطيع أن أقول من أنا وماذا عندي.", // nieuw, nalezen
-    'kjn.u.basis.3': "أستطيع أن أقول ما يجب عليّ وما يُسمح لي وما أريد.", // nieuw, nalezen
+    'kjn.u.basis.1': "أستطيع أن أفهم الأعداد حتى العشرين وأن أقولها.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.2': "أستطيع أن أقول من أنا وماذا عندي.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.basis.3': "أستطيع أن أقول ما يجب عليّ وما يُسمح لي وما أريد.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.do.1': "أستطيع أن أفهم تعليمات قصيرة مثل «Zet het neer».", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.do.2': "أستطيع أن أقول إنني انتهيت من مهمة.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.tools.1': "أستطيع أن أطلب من شخص أن يكتبه أو يريني إياه.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -34,7 +34,7 @@ const t: CultureTranslation = {
     'kjn.u.safety.1': "أستطيع أن أفهم تحذيرًا مثل «Pas op!».", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safety.2': "أستطيع أن أقول إنني لم أتعلم هذا الشيء بعد.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'kjn.u.safety.3': "أستطيع أن أطلب المساعدة عندما يكون شيء ما ثقيلاً جداً.", // nieuw, nalezen
+    'kjn.u.safety.3': "أستطيع أن أطلب المساعدة عندما يكون شيء ما ثقيلاً جداً.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.emergency.1': "أستطيع أن أسأل أين طفاية الحريق.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.emergency.2': "أستطيع أن أبلغ عن حادث.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.apply.1': "أستطيع أن أقول ما هي خبرتي.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -186,7 +186,7 @@ const t: CultureTranslation = {
     'kjn.u.safework.1': "أستطيع أن أتعرّف على بعض الكلمات عن لافتات السلامة والحريق.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.safework.2': "أستطيع أن أسأل هل المادة سامّة.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'kjn.u.safework.3': "أستطيع أن أطلب من زميل أن يمسك السلّم.", // nieuw, nalezen
+    'kjn.u.safework.3': "أستطيع أن أطلب من زميل أن يمسك السلّم.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Operator in de procesindustrie" (23 November 2026).
     'kjn.u.process.1': "أستطيع أن أقول إن الضغط مرتفع جداً.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "أستطيع أن أحكي عند التسليم ما الذي حدث.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -197,34 +197,34 @@ const t: CultureTranslation = {
     'kjn.u.warehouse.3': "أستطيع أن أقول إنني لا أقود رافعة reachtruck بدون تدريب.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.3': "أستطيع أن أسأل كم يجب أن نضع من مادة خام.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'kjn.u.past.1': "أستطيع أن أقول ما فعلتُه.", // nieuw, nalezen
-    'kjn.u.past.2': "أستطيع أن أحكي ما حدث.", // nieuw, nalezen
+    'kjn.u.past.1': "أستطيع أن أقول ما فعلتُه.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.past.2': "أستطيع أن أحكي ما حدث.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'kjn.u.reason.1': "أستطيع أن أقول لماذا تأخّرتُ.", // nieuw, nalezen
-    'kjn.u.reason.2': "أستطيع أن أسأل لماذا يجب فعل شيء ما.", // nieuw, nalezen
+    'kjn.u.reason.1': "أستطيع أن أقول لماذا تأخّرتُ.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.reason.2': "أستطيع أن أسأل لماذا يجب فعل شيء ما.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'kjn.u.customers.1': "أستطيع أن أدلّ زائراً على الطريق.", // nieuw, nalezen
-    'kjn.u.customers.2': "أستطيع أن أردّ بهدوء عندما يشتكي زبون.", // nieuw, nalezen
+    'kjn.u.customers.1': "أستطيع أن أدلّ زائراً على الطريق.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.customers.2': "أستطيع أن أردّ بهدوء عندما يشتكي زبون.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'kjn.u.livestock.1': "أستطيع أن أقول إن حوض الشرب مكسور.", // nieuw, nalezen
-    'kjn.u.livestock.2': "أستطيع أن أسأل أي بقرة تأخذ دواءً.", // nieuw, nalezen
-    'kjn.u.animalcare.1': "أستطيع أن أقول ما أراه على حيوان مريض.", // nieuw, nalezen
-    'kjn.u.animalcare.2': "أستطيع أن أخبر المالك كيف كان الحال.", // nieuw, nalezen
+    'kjn.u.livestock.1': "أستطيع أن أقول إن حوض الشرب مكسور.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.livestock.2': "أستطيع أن أسأل أي بقرة تأخذ دواءً.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.1': "أستطيع أن أقول ما أراه على حيوان مريض.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.animalcare.2': "أستطيع أن أخبر المالك كيف كان الحال.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'kjn.u.hotel.1': "أستطيع أن أسأل ضيفاً متى أنظّف غرفته.", // nieuw, nalezen
-    'kjn.u.hotel.2': "أستطيع أن أقول أين وجدتُ شيئاً.", // nieuw, nalezen
-    'kjn.u.recreation.1': "أستطيع أن أشرح لزائر بلطف أن شيئاً غير مسموح.", // nieuw, nalezen
-    'kjn.u.recreation.2': "أستطيع أن أقول ماذا يلبس طفل.", // nieuw, nalezen
+    'kjn.u.hotel.1': "أستطيع أن أسأل ضيفاً متى أنظّف غرفته.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.hotel.2': "أستطيع أن أقول أين وجدتُ شيئاً.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.1': "أستطيع أن أشرح لزائر بلطف أن شيئاً غير مسموح.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.recreation.2': "أستطيع أن أقول ماذا يلبس طفل.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'kjn.u.homeinstall.1': "أستطيع أن أشرح لزبون ماذا سأفعل.", // nieuw, nalezen
-    'kjn.u.homeinstall.2': "أستطيع أن أقول إن ضغط الماء منخفض جداً.", // nieuw, nalezen
-    'kjn.u.evbike.1': { m: "أستطيع أن أقول إنني لست مخوَّلاً.", f: "أستطيع أن أقول إنني لست مخوَّلة.", x: "أستطيع أن أقول إنه ليس عندي تصريح." }, // nieuw, nalezen
-    'kjn.u.evbike.2': "أستطيع أن أسأل هل نجحت سيارة في الفحص الفني.", // nieuw, nalezen
+    'kjn.u.homeinstall.1': "أستطيع أن أشرح لزبون ماذا سأفعل.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.homeinstall.2': "أستطيع أن أقول إن ضغط الماء منخفض جداً.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.1': { m: "أستطيع أن أقول إنني لست مخوَّلاً.", f: "أستطيع أن أقول إنني لست مخوَّلة.", x: "أستطيع أن أقول إنه ليس عندي تصريح." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.evbike.2': "أستطيع أن أسأل هل نجحت سيارة في الفحص الفني.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'kjn.u.foodintake.1': "أستطيع أن أسأل هل الشحنة مطابقة لورقة التسليم.", // nieuw, nalezen
-    'kjn.u.foodintake.2': "أستطيع أن أقول إن الآلة يجب أن تُطفأ أولاً.", // nieuw, nalezen
-    'kjn.u.stock.1': "أستطيع أن أقول إن المخزون غير صحيح.", // nieuw, nalezen
-    'kjn.u.stock.2': "أستطيع أن أسأل ماذا تعني رسالة خطأ.", // nieuw, nalezen
+    'kjn.u.foodintake.1': "أستطيع أن أسأل هل الشحنة مطابقة لورقة التسليم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.foodintake.2': "أستطيع أن أقول إن الآلة يجب أن تُطفأ أولاً.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.1': "أستطيع أن أقول إن المخزون غير صحيح.", // nieuw, nalezen // nagelezen AI 15 dec
+    'kjn.u.stock.2': "أستطيع أن أسأل ماذا تعني رسالة خطأ.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 
