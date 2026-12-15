@@ -72,15 +72,15 @@ export const uk: Gloss = {
   'be.c.backtowork.w': "Керівник чекає на твоє повернення і хоче, щоб із твоїм здоров’ям усе було добре. Коли ти чітко кажеш, що можеш робити, він може спланувати роботу. Якщо зробити забагато й надто рано, можна знову захворіти.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 export const tr: Gloss = {
-  'be.s.backtowork.3': "İş yeri hekimi diyor ki: yavaş yavaş artır.", // nieuw, nalezen
-  'be.c.backtowork': "Adım adım geri dönmek", // nieuw, nalezen
-  'be.c.backtowork.b': end("İyileştin mi? Geri dönmeden önce işverenine haber ver, doktor raporunda yazandan daha erken olsa da. Daha uzun bir hastalıktan sonra çoğu zaman adım adım başlarsın: önce daha az saat ya da daha hafif iş. İş yeri hekimi (arbeidsarts) hangi işleri yapabileceğine bakar. Daha uzun süre mi hastaydın? O zaman sen, işverenin ve arbeidsarts dönüşün için birlikte bir plan yapabilirsiniz (re-integratietraject). Ziekenfonds’tan ödenek mi alıyorsun? O zaman yarı zamanlı çalışmadan önce ziekenfonds’una sor. Neler yapabildiğini ve neleri henüz yapamadığını açıkça söyle. Hangi hastalığı geçirdiğini iş arkadaşlarına söylemek zorunda değilsin.", trBase, 'advice'), // nieuw, nalezen
-  'be.c.backtowork.p': "Bunu artık yapabiliyorum. Şunu henüz yapamıyorum.", // nieuw, nalezen (= c.backtowork.p)
-  'be.c.backtowork.s': "Üç hafta hastaydın. Döndüğün ilk gün amirin senden ağır kutuları kaldırmanı istiyor. İş yeri hekimi dedi ki: şimdilik sadece hafif iş. Ne yaparsın?", // nieuw, nalezen
-  'be.c.backtowork.o1': "Şimdi hafif iş yapabildiğini ve neyi henüz yapamadığını sakince söylersin.", // nieuw, nalezen (= c.backtowork.o1)
-  'be.c.backtowork.o2': "Yine de kutuları kaldırırsın: zorluk çıkarmak istemiyorsun.", // nieuw, nalezen (= c.backtowork.o2)
-  'be.c.backtowork.o3': "Tek kelime etmeden eve gidersin.", // nieuw, nalezen (= c.backtowork.o3)
-  'be.c.backtowork.w': "Amirin geri dönmeni istiyor, hem de sağlıklı olarak. Neler yapabildiğini açıkça söylersen, işi planlayabilir. Çok erken çok fazla iş yapmak seni yeniden hasta edebilir.", // nieuw, nalezen (= c.backtowork.w)
+  'be.s.backtowork.3': "İş yeri hekimi diyor ki: yavaş yavaş artır.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork': "Adım adım geri dönmek", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.b': end("İyileştin mi? Geri dönmeden önce işverenine haber ver, doktor raporunda yazandan daha erken olsa da. Daha uzun bir hastalıktan sonra çoğu zaman adım adım başlarsın: önce daha az saat ya da daha hafif iş. İş yeri hekimi (arbeidsarts) hangi işleri yapabileceğine bakar. Daha uzun süre mi hastaydın? O zaman sen, işverenin ve arbeidsarts dönüşün için birlikte bir plan yapabilirsiniz (re-integratietraject). Ziekenfonds’tan ödenek mi alıyorsun? O zaman yarı zamanlı çalışmadan önce ziekenfonds’una sor. Neler yapabildiğini ve neleri henüz yapamadığını açıkça söyle. Hangi hastalığı geçirdiğini iş arkadaşlarına söylemek zorunda değilsin.", trBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.p': "Bunu artık yapabiliyorum. Şunu henüz yapamıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.s': "Üç hafta hastaydın. Döndüğün ilk gün amirin senden ağır kutuları kaldırmanı istiyor. İş yeri hekimi dedi ki: şimdilik sadece hafif iş. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o1': "Şimdi hafif iş yapabildiğini ve neyi henüz yapamadığını sakince söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o2': "Yine de kutuları kaldırırsın: zorluk çıkarmak istemiyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o3': "Tek kelime etmeden eve gidersin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.w': "Amirin geri dönmeni istiyor, hem de sağlıklı olarak. Neler yapabildiğini açıkça söylersen, işi planlayabilir. Çok erken çok fazla iş yapmak seni yeniden hasta edebilir.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 export const pl: Gloss = {
   'be.s.backtowork.3': "Lekarz medycyny pracy mówi: zwiększaj obciążenie powoli.", // nieuw, nalezen // nagelezen AI 15 dec
@@ -105,37 +105,37 @@ export const ro: Gloss = {
   'be.c.backtowork.w': "Șeful vrea să revii la muncă și să fii bine. Când spui clar ce poți face, poate planifica munca. Prea mult, prea devreme te poate îmbolnăvi din nou.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 export const bg: Gloss = {
-  'be.s.backtowork.3': "Лекарят по трудова медицина казва: увеличавай постепенно.", // nieuw, nalezen
-  'be.c.backtowork': "Връщане стъпка по стъпка", // nieuw, nalezen (= c.backtowork)
-  'be.c.backtowork.b': "По-добре ли си? Кажи на работодателя, преди да се върнеш, и когато е по-рано, отколкото пише в болничната бележка. След по-дълга болест често започваш стъпка по стъпка: първо по-малко часове или по-лека работа. Лекарят по трудова медицина (arbeidsarts) преценява каква работа можеш да вършиш. Боледуваш по-дълго? Тогава ти, работодателят и arbeidsarts можете заедно да направите план за връщането ти (re-integratietraject). Получаваш обезщетение от ziekenfonds? Тогава първо питай ziekenfonds, преди да работиш на непълен работен ден. Казвай ясно какво можеш и какво още не. Не е нужно да казваш на колегите каква е била болестта ти. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen (slotregel = be.closing.advice)
-  'be.c.backtowork.p': "Това вече мога. Онова още не мога.", // nieuw, nalezen (= c.backtowork.p)
-  'be.c.backtowork.s': { m: "Бил си болен три седмици. В първия ден след връщането началникът те моли да вдигаш тежки кашони. Лекарят по трудова медицина е казал: засега само лека работа. Какво правиш?", f: "Била си болна три седмици. В първия ден след връщането началникът те моли да вдигаш тежки кашони. Лекарят по трудова медицина е казал: засега само лека работа. Какво правиш?", x: "Болестта ти е продължила три седмици. В първия ден след връщането началникът те моли да вдигаш тежки кашони. Лекарят по трудова медицина е казал: засега само лека работа. Какво правиш?" }, // nieuw, nalezen
-  'be.c.backtowork.o1': "Спокойно казваш, че сега можеш да вършиш лека работа, и какво още не можеш.", // nieuw, nalezen (= c.backtowork.o1)
-  'be.c.backtowork.o2': "Все пак вдигаш кашоните: не искаш да създаваш проблеми.", // nieuw, nalezen (= c.backtowork.o2)
-  'be.c.backtowork.o3': "Тръгваш си вкъщи без дума.", // nieuw, nalezen (= c.backtowork.o3)
-  'be.c.backtowork.w': "Началникът иска да се върнеш и да си добре. Когато казваш ясно какво можеш, той може да планира работата. Твърде много твърде рано може пак да те разболее.", // nieuw, nalezen (= c.backtowork.w)
+  'be.s.backtowork.3': "Лекарят по трудова медицина казва: увеличавай работата постепенно.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.backtowork': "Връщане стъпка по стъпка", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.b': "По-добре ли си? Кажи на работодателя, преди да се върнеш, и когато е по-рано, отколкото пише в болничната бележка. След по-дълга болест често започваш стъпка по стъпка: първо по-малко часове или по-лека работа. Лекарят по трудова медицина (arbeidsarts) преценява каква работа можеш да вършиш. Боледуваш по-дълго? Тогава ти, работодателят и arbeidsarts можете заедно да направите план за връщането ти (re-integratietraject). Получаваш обезщетение от ziekenfonds? Тогава първо питай ziekenfonds, преди да работиш на непълен работен ден. Казвай ясно какво можеш и какво още не. Не е нужно да казваш на колегите каква е била болестта ти. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.p': "Това вече мога. Онова още не мога.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.s': { m: "Бил си болен три седмици. В първия ден след връщането началникът те моли да вдигаш тежки кашони. Лекарят по трудова медицина е казал: засега само лека работа. Какво правиш?", f: "Била си болна три седмици. В първия ден след връщането началникът те моли да вдигаш тежки кашони. Лекарят по трудова медицина е казал: засега само лека работа. Какво правиш?", x: "Болестта ти е продължила три седмици. В първия ден след връщането началникът те моли да вдигаш тежки кашони. Лекарят по трудова медицина е казал: засега само лека работа. Какво правиш?" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o1': "Спокойно казваш, че сега можеш да вършиш лека работа, и какво още не можеш.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o2': "Все пак вдигаш кашоните: не искаш да създаваш проблеми.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o3': "Тръгваш си вкъщи без дума.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.w': "Началникът иска да се върнеш и да си добре. Когато казваш ясно какво можеш, той може да планира работата. Ако правиш твърде много твърде рано, може пак да се разболееш.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 export const es: Gloss = {
-  "be.s.backtowork.3": "El médico del trabajo dice: ir aumentando despacio.", // nieuw, nalezen
-  "be.c.backtowork": "Volver paso a paso", // nieuw, nalezen
-  "be.c.backtowork.b": "¿Ya estás bien? Avisa a tu empresa antes de volver, también cuando es antes de lo que dice tu certificado médico. Después de una enfermedad larga, muchas veces empiezas paso a paso: primero menos horas, o un trabajo más ligero. El médico del trabajo (arbeidsarts) mira qué trabajo puedes hacer. ¿Llevas mucho tiempo de baja? Entonces puedes hacer un plan para tu vuelta junto con tu empresa y el arbeidsarts (re-integratietraject). ¿Recibes una prestación de tu mutua (ziekenfonds)? Entonces pregunta primero a tu mutua, antes de trabajar a tiempo parcial. Di claramente lo que puedes hacer, y lo que todavía no. No tienes que contar a tus compañeros qué enfermedad has tenido. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen
-  "be.c.backtowork.p": "Esto ya lo puedo hacer. Eso todavía no.", // nieuw, nalezen
-  "be.c.backtowork.s": { m: "Has estado enfermo tres semanas. En tu primer día de vuelta, tu encargado te pide que levantes cajas pesadas. El médico del trabajo dijo: por ahora, solo trabajo ligero. ¿Qué haces?", f: "Has estado enferma tres semanas. En tu primer día de vuelta, tu encargado te pide que levantes cajas pesadas. El médico del trabajo dijo: por ahora, solo trabajo ligero. ¿Qué haces?", x: "Has estado de baja tres semanas. En tu primer día de vuelta, tu encargado te pide que levantes cajas pesadas. El médico del trabajo dijo: por ahora, solo trabajo ligero. ¿Qué haces?" }, // nieuw, nalezen
-  "be.c.backtowork.o1": "Dices con calma que ahora puedes hacer trabajo ligero, y lo que todavía no puedes hacer.", // nieuw, nalezen
-  "be.c.backtowork.o2": "Levantas las cajas de todos modos: no quieres poner problemas.", // nieuw, nalezen
-  "be.c.backtowork.o3": "Te vas a casa sin decir nada.", // nieuw, nalezen
-  "be.c.backtowork.w": "Tu encargado quiere que vuelvas, y con buena salud. Si dices claramente lo que puedes hacer, puede organizar el trabajo. Hacer demasiado demasiado pronto puede hacer que vuelvas a enfermar.", // nieuw, nalezen
+  "be.s.backtowork.3": "El médico del trabajo dice: ir aumentando despacio.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork": "Volver paso a paso", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.b": "¿Ya estás bien? Avisa a tu empresa antes de volver, también cuando es antes de lo que dice tu certificado médico. Después de una enfermedad larga, muchas veces empiezas paso a paso: primero menos horas, o un trabajo más ligero. El médico del trabajo (arbeidsarts) mira qué trabajo puedes hacer. ¿Llevas mucho tiempo de baja? Entonces puedes hacer un plan para tu vuelta junto con tu empresa y el arbeidsarts (re-integratietraject). ¿Recibes una prestación de tu mutua (ziekenfonds)? Entonces pregunta primero a tu mutua, antes de trabajar a tiempo parcial. Di claramente lo que puedes hacer, y lo que todavía no. No tienes que contar a tus compañeros qué enfermedad has tenido. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.p": "Esto ya lo puedo hacer. Eso todavía no.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.s": { m: "Has estado enfermo tres semanas. En tu primer día de vuelta, tu encargado te pide que levantes cajas pesadas. El médico del trabajo dijo: por ahora, solo trabajo ligero. ¿Qué haces?", f: "Has estado enferma tres semanas. En tu primer día de vuelta, tu encargado te pide que levantes cajas pesadas. El médico del trabajo dijo: por ahora, solo trabajo ligero. ¿Qué haces?", x: "Has estado de baja tres semanas. En tu primer día de vuelta, tu encargado te pide que levantes cajas pesadas. El médico del trabajo dijo: por ahora, solo trabajo ligero. ¿Qué haces?" }, // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o1": "Dices con calma que ahora puedes hacer trabajo ligero, y lo que todavía no puedes hacer.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o2": "Levantas las cajas de todos modos: no quieres poner problemas.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o3": "Te vas a casa sin decir nada.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.w": "Tu encargado quiere que vuelvas, y con buena salud. Si dices claramente lo que puedes hacer, puede organizar el trabajo. Hacer demasiado demasiado pronto puede hacer que vuelvas a enfermar.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 export const pt: Gloss = {
-  "be.s.backtowork.3": "O médico do trabalho diz: aumentar aos poucos.", // nieuw, nalezen
-  "be.c.backtowork": "Voltar passo a passo", // nieuw, nalezen
-  "be.c.backtowork.b": "Estás melhor? Avisa o teu empregador antes de voltares, também quando é mais cedo do que diz o teu atestado médico. Depois de uma doença longa, muitas vezes começas passo a passo: primeiro menos horas, ou trabalho mais leve. O médico do trabalho (arbeidsarts) vê que trabalho consegues fazer. Estás doente há muito tempo? Então tu, o teu empregador e o arbeidsarts podem fazer juntos um plano para o teu regresso (re-integratietraject). Recebes um subsídio do teu ziekenfonds (a mutualidade de saúde)? Então pergunta primeiro ao teu ziekenfonds, antes de trabalhares a tempo parcial. Diz claramente o que consegues fazer, e o que ainda não. Não tens de contar aos colegas que doença tiveste. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  "be.c.backtowork.p": "Isto já consigo fazer. Aquilo ainda não.", // nieuw, nalezen
-  "be.c.backtowork.s": "Estiveste doente três semanas. No teu primeiro dia de volta, o teu chefe pede-te para levantares caixas pesadas. O médico do trabalho disse: por agora, só trabalho leve. O que fazes?", // nieuw, nalezen
-  "be.c.backtowork.o1": "Dizes com calma que agora consegues fazer trabalho leve, e o que ainda não consegues.", // nieuw, nalezen
-  "be.c.backtowork.o2": "Levantas as caixas na mesma: não queres criar problemas.", // nieuw, nalezen
-  "be.c.backtowork.o3": "Vais para casa sem dizer nada.", // nieuw, nalezen
-  "be.c.backtowork.w": "O teu chefe quer-te de volta, e com saúde. Quando dizes claramente o que consegues fazer, ele pode planear o trabalho. Fazer demasiado, cedo demais, pode fazer-te adoecer outra vez.", // nieuw, nalezen
+  "be.s.backtowork.3": "O médico do trabalho diz: aumentar aos poucos.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork": "Voltar passo a passo", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.b": "Estás melhor? Avisa o teu empregador antes de voltares, mesmo quando é mais cedo do que diz o teu atestado médico. Depois de uma doença longa, muitas vezes começas passo a passo: primeiro menos horas, ou trabalho mais leve. O médico do trabalho (arbeidsarts) vê que trabalho consegues fazer. Estás doente há muito tempo? Então tu, o teu empregador e o arbeidsarts podem fazer juntos um plano para o teu regresso (re-integratietraject). Recebes um subsídio do teu ziekenfonds (a mutualidade de saúde)? Então pergunta primeiro ao teu ziekenfonds, antes de trabalhares a tempo parcial. Diz claramente o que consegues fazer, e o que ainda não. Não tens de contar aos colegas que doença tiveste. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  "be.c.backtowork.p": "Isto já consigo fazer. Aquilo ainda não.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.s": "Estiveste doente três semanas. No teu primeiro dia de volta, o teu chefe pede-te para levantares caixas pesadas. O médico do trabalho disse: por agora, só trabalho leve. O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o1": "Dizes com calma que agora consegues fazer trabalho leve, e o que ainda não consegues.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o2": "Levantas as caixas na mesma: não queres criar problemas.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o3": "Vais para casa sem dizer nada.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.w": "O teu chefe quer-te de volta, e com saúde. Quando dizes claramente o que consegues fazer, ele pode planear o trabalho. Fazer demasiado, cedo demais, pode fazer-te adoecer outra vez.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 export const fr: Gloss = {
   "be.s.backtowork.3": "Le médecin du travail dit : reprendre petit à petit.", // nieuw, nalezen // nagelezen AI 15 dec
@@ -149,15 +149,15 @@ export const fr: Gloss = {
   "be.c.backtowork.w": "Ton responsable veut te voir revenir, et en bonne santé. Quand tu dis clairement ce que tu peux faire, il peut organiser le travail. En faire trop, trop tôt, peut te rendre malade à nouveau.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 export const de: Gloss = {
-  "be.s.backtowork.3": "Der Arbeitsarzt sagt: langsam steigern.", // nieuw, nalezen
-  "be.c.backtowork": "Schritt für Schritt zurück", // nieuw, nalezen
-  "be.c.backtowork.b": "Bist du wieder gesund? Sag es deinem Arbeitgeber, bevor du zurückkommst, auch wenn es früher ist, als auf deinem Attest steht. Nach einer längeren Krankheit fängst du oft Schritt für Schritt an: zuerst weniger Stunden oder leichtere Arbeit. Der Arbeitsarzt (arbeidsarts) schaut, welche Arbeit du machen kannst. Länger krank? Dann können du, dein Arbeitgeber und der Arbeitsarzt zusammen einen Plan für deine Rückkehr machen (re-integratietraject). Bekommst du Geld von deinem ziekenfonds (Krankenkasse)? Dann frag zuerst deinen ziekenfonds, bevor du Teilzeit arbeitest. Sag deutlich, was du kannst und was noch nicht. Du musst Kollegen nicht sagen, welche Krankheit du hattest. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen
-  "be.c.backtowork.p": "Das kann ich schon. Das kann ich noch nicht.", // nieuw, nalezen
-  "be.c.backtowork.s": "Du warst drei Wochen krank. An deinem ersten Tag zurück bittet dich dein Vorgesetzter, schwere Kisten zu heben. Der Arbeitsarzt hat gesagt: vorerst nur leichte Arbeit. Was machst du?", // nieuw, nalezen
-  "be.c.backtowork.o1": "Du sagst ruhig, dass du jetzt leichte Arbeit machen kannst und was du noch nicht kannst.", // nieuw, nalezen
-  "be.c.backtowork.o2": "Du hebst die Kisten trotzdem: Du willst keine Umstände machen.", // nieuw, nalezen
-  "be.c.backtowork.o3": "Du gehst ohne ein Wort nach Hause.", // nieuw, nalezen
-  "be.c.backtowork.w": "Dein Vorgesetzter will dich zurück, und zwar gesund. Wenn du deutlich sagst, was du kannst, kann er die Arbeit planen. Zu viel zu früh kann dich wieder krank machen.", // nieuw, nalezen
+  "be.s.backtowork.3": "Der Arbeitsarzt sagt: langsam steigern.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork": "Schritt für Schritt zurück", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.b": "Bist du wieder gesund? Sag es deinem Arbeitgeber, bevor du zurückkommst, auch wenn es früher ist, als auf deinem Attest steht. Nach einer längeren Krankheit fängst du oft Schritt für Schritt an: zuerst weniger Stunden oder leichtere Arbeit. Der Arbeitsarzt (arbeidsarts) schaut, welche Arbeit du machen kannst. Länger krank? Dann können du, dein Arbeitgeber und der Arbeitsarzt zusammen einen Plan für deine Rückkehr machen (re-integratietraject). Bekommst du Geld von deinem ziekenfonds (Krankenkasse)? Dann frag zuerst deinen ziekenfonds, bevor du Teilzeit arbeitest. Sag deutlich, was du kannst und was noch nicht. Du musst Kollegen nicht sagen, welche Krankheit du hattest. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.p": "Das kann ich schon. Das kann ich noch nicht.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.s": "Du warst drei Wochen krank. An deinem ersten Tag zurück bittet dich dein Vorgesetzter, schwere Kisten zu heben. Der Arbeitsarzt hat gesagt: vorerst nur leichte Arbeit. Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o1": "Du sagst ruhig, dass du jetzt leichte Arbeit machen kannst und was du noch nicht kannst.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o2": "Du hebst die Kisten trotzdem: Du willst keine Umstände machen.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o3": "Du gehst ohne ein Wort nach Hause.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.w": "Dein Vorgesetzter will dich zurück, und zwar gesund. Wenn du deutlich sagst, was du kannst, kann er die Arbeit planen. Zu viel zu früh kann dich wieder krank machen.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 /** Somali (so): to be translated, like `de` above. */

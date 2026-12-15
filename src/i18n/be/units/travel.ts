@@ -95,21 +95,21 @@ export const uk: Gloss = {
 };
 
 export const tr: Gloss = {
-    "be.w.inchecken": "bilet", // nieuw, nalezen
-    "be.w.uitchecken": "abonman (uzun süreli bilet)", // nieuw, nalezen
-    "be.w.bankpas": "banka kartı", // nieuw, nalezen
-    "be.w.reiskosten": "işe gidiş geliş ödeneği (işverenden)", // nieuw, nalezen
-    "be.s.transit.1": "Otobüste banka kartımla ödüyorum.", // nieuw, nalezen
-    "be.s.transit.2": "Tren abonmanım var.", // nieuw, nalezen
-    "be.c.transit.a": "Hayır, De Lijn otobüsüyle. Kapının önünde duruyor.", // nieuw, nalezen
+    "be.w.inchecken": "bilet", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.uitchecken": "abonman (uzun süreli bilet)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bankpas": "banka kartı", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.reiskosten": "işe gidiş geliş ödeneği (işverenden)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.1": "Otobüste banka kartımla ödüyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.2": "Tren abonmanım var.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.a": "Hayır, De Lijn otobüsüyle. Kapının önünde duruyor.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit": "Otobüs, tren ve yol masrafları", // = c.transit
-    "be.c.transit.b": "Flandra’da De Lijn’in otobüsüne veya tramvayına ve NMBS’nin trenine binersin. Otobüste nakit ödeyemezsin: bileti uygulamadan al ya da otobüste banka kartınla öde. Her gün işe mi gidiyorsun? O zaman abonman (abonnement) çoğu zaman daha ucuzdur. İşe trenle mi gidiyorsun? O zaman işveren tren abonmanının bir kısmını öder. Otobüs, tramvay veya bisiklet için bu sektörüne bağlıdır: bunu sor. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen
+    "be.c.transit.b": "Flandra’da De Lijn’in otobüsüne veya tramvayına ve NMBS’nin trenine binersin. Otobüste nakit ödeyemezsin: bileti uygulamadan al ya da otobüste banka kartınla öde. Her gün işe mi gidiyorsun? O zaman abonman (abonnement) çoğu zaman daha ucuzdur. İşe trenle mi gidiyorsun? O zaman işveren tren abonmanının bir kısmını öder. Otobüs, tramvay veya bisiklet için bu sektörüne bağlıdır: bunu sor. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.p": "Yol masraflarım için para alıyor muyum?", // = c.transit.p
-    "be.c.transit.s": "Her gün işe trenle gidiyorsun. Bir iş arkadaşın tren abonmanı için para alıyor, sen almıyorsun. Ne yaparsın?", // nieuw, nalezen
+    "be.c.transit.s": "Her gün işe trenle gidiyorsun. Bir iş arkadaşın tren abonmanı için para alıyor, sen almıyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.o1": "İşverene tren parasını sorarsın.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.transit.o2": "Muhtemelen senin için olmadığından hiçbir şey söylemezsin.", // = c.transit.o2
     "be.c.transit.o3": "Beklersin: bunu sadece uzun sözleşmesi olanlar alır.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.transit.w": "Tren için işveren abonmanının bir kısmını ödemek zorundadır. Diğer yolculuk şekilleri için bu sektörüne bağlıdır. Bunu sormak normaldir.", // nieuw, nalezen
+    "be.c.transit.w": "Tren için işveren abonmanının bir kısmını ödemek zorundadır. Diğer yolculuk şekilleri için bu sektörüne bağlıdır. Bunu sormak normaldir.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pl: Gloss = {
@@ -149,57 +149,57 @@ export const ro: Gloss = {
 };
 
 export const bg: Gloss = {
-    "be.w.inchecken": "билетът", // nieuw, nalezen
-    "be.w.uitchecken": "абонаментът (карта за дълъг период)", // nieuw, nalezen
-    "be.w.bankpas": "банковата карта", // nieuw, nalezen
-    "be.w.reiskosten": "парите за пътя до работата (от работодателя)", // nieuw, nalezen
-    "be.s.transit.1": "В автобуса плащам с банковата си карта.", // nieuw, nalezen
-    "be.s.transit.2": "Имам абонамент за влака.", // nieuw, nalezen
-    "be.c.transit.a": "Не, с автобуса на De Lijn. Спира пред вратата.", // nieuw, nalezen
+    "be.w.inchecken": "билетът", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.uitchecken": "абонаментът (карта за дълъг период)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bankpas": "банковата карта", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.reiskosten": "парите за пътя до работата (от работодателя)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.1": "В автобуса плащам с банковата си карта.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.2": "Имам абонамент за влака.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.a": "Не, с автобуса на De Lijn. Спира пред вратата.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit": "Автобус, влак и пътни разходи", // = c.transit
-    "be.c.transit.b": "Във Фландрия се возиш на автобус или трамвай на De Lijn и на влак на NMBS. В автобуса не може да платиш в брой: купи билет в приложението или плати с банкова карта в автобуса. Пътуваш до работа всеки ден? Тогава абонаментът (abonnement) често е по-евтин. Пътуваш до работа с влак? Тогава работодателят плаща част от абонамента ти за влака. За автобус, трамвай или колело зависи от сектора ти: попитай. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen
+    "be.c.transit.b": "Във Фландрия се возиш на автобус или трамвай на De Lijn и на влак на NMBS. В автобуса не може да платиш в брой: купи билет в приложението или плати с банкова карта в автобуса. Пътуваш до работа всеки ден? Тогава абонаментът (abonnement) често е по-евтин. Пътуваш до работа с влак? Тогава работодателят плаща част от абонамента ти за влака. За автобус, трамвай или колело зависи от сектора ти: попитай. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.p": "Получавам ли пари за пътните разходи?", // = c.transit.p
-    "be.c.transit.s": "Всеки ден пътуваш до работа с влак. Колега получава пари за абонамента си за влака, а ти не. Какво правиш?", // nieuw, nalezen
+    "be.c.transit.s": "Всеки ден пътуваш до работа с влак. Колега получава пари за абонамента си за влака, а ти не. Какво правиш?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.o1": "Питаш работодателя за парите за влака.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.transit.o2": "Не казваш нищо, защото сигурно не е за теб.", // = c.transit.o2
     "be.c.transit.o3": "Чакаш: получават го само работниците с дълъг договор.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.transit.w": "За влака работодателят трябва да плати част от абонамента ти. За другите начини на пътуване зависи от сектора. Нормално е да попиташ.", // nieuw, nalezen
+    "be.c.transit.w": "За влака работодателят трябва да плати част от абонамента ти. За другите начини на пътуване зависи от сектора. Нормално е да попиташ.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const es: Gloss = {
-    "be.w.inchecken": "el billete", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    "be.w.uitchecken": "el abono (un billete para un periodo)", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    "be.w.bankpas": "la tarjeta bancaria", // nieuw, nalezen
-    "be.w.reiskosten": "el dinero para el viaje al trabajo (de tu empresa)", // nieuw, nalezen
-    "be.s.transit.1": "En el autobús pago con mi tarjeta bancaria.", // nieuw, nalezen
-    "be.s.transit.2": "Tengo un abono de tren.", // nieuw, nalezen
-    "be.c.transit.a": "No, en el autobús de De Lijn. Para en la puerta.", // nieuw, nalezen
+    "be.w.inchecken": "el billete", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.uitchecken": "el abono (un billete para un periodo)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bankpas": "la tarjeta bancaria", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.reiskosten": "el dinero para el viaje al trabajo (de tu empresa)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.1": "En el autobús pago con mi tarjeta bancaria.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.2": "Tengo un abono de tren.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.a": "No, en el autobús de De Lijn. Para en la puerta.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit": "Autobús, tren y gastos de viaje", // = c.transit
-    "be.c.transit.b": "En Flandes coges el autobús o el tranvía de De Lijn, y el tren de la NMBS. En el autobús no puedes pagar en efectivo: compra el billete en la app, o paga con tu tarjeta bancaria en el autobús. ¿Vas al trabajo cada día? Entonces un abono (abonnement) muchas veces sale más barato. ¿Vas al trabajo en tren? Entonces tu empresa paga una parte de tu abono de tren. Para el autobús, el tranvía o la bici, depende de tu sector: pregunta. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen
+    "be.c.transit.b": "En Flandes coges el autobús o el tranvía de De Lijn, y el tren de la NMBS. En el autobús no puedes pagar en efectivo: compra el billete en la app, o paga con tu tarjeta bancaria en el autobús. ¿Vas al trabajo cada día? Entonces un abono (abonnement) muchas veces sale más barato. ¿Vas al trabajo en tren? Entonces tu empresa paga una parte de tu abono de tren. Para el autobús, el tranvía o la bici, depende de tu sector: pregunta. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.p": "¿Recibo una compensación por mis gastos de viaje?", // = c.transit.p
-    "be.c.transit.s": "Vas al trabajo en tren cada día. Un compañero recibe dinero para su abono de tren, tú no. ¿Qué haces?", // nieuw, nalezen
+    "be.c.transit.s": "Vas al trabajo en tren cada día. Un compañero recibe dinero para su abono de tren, tú no. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.o1": "Preguntas a tu empresa por el dinero del tren.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.transit.o2": "No dices nada, porque seguramente no es para ti.", // = c.transit.o2
     "be.c.transit.o3": "Esperas: solo lo reciben los que tienen un contrato largo.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.transit.w": "Para el tren, la empresa tiene que pagar una parte de tu abono. Para otras formas de viajar, depende de tu sector. Preguntar por ello es normal.", // nieuw, nalezen
+    "be.c.transit.w": "Para el tren, la empresa tiene que pagar una parte de tu abono. Para otras formas de viajar, depende de tu sector. Preguntar por ello es normal.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pt: Gloss = {
-    "be.w.inchecken": "o bilhete", // nieuw, nalezen
-    "be.w.uitchecken": "o passe (assinatura)", // nieuw, nalezen
-    "be.w.bankpas": "o cartão bancário", // nieuw, nalezen
-    "be.w.reiskosten": "o dinheiro para a viagem para o trabalho (do empregador)", // nieuw, nalezen
-    "be.s.transit.1": "No autocarro pago com o meu cartão bancário.", // nieuw, nalezen
-    "be.s.transit.2": "Tenho um passe de comboio.", // nieuw, nalezen
-    "be.c.transit.a": "Não, no autocarro da De Lijn. Para à porta.", // nieuw, nalezen
+    "be.w.inchecken": "o bilhete", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.uitchecken": "o passe (assinatura)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bankpas": "o cartão bancário", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.reiskosten": "o dinheiro para a viagem para o trabalho (do empregador)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.1": "No autocarro pago com o meu cartão bancário.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.2": "Tenho um passe de comboio.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.a": "Não, no autocarro da De Lijn. Para à porta.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit": "Autocarro, comboio e custos de viagem", // = c.transit
-    "be.c.transit.b": "Na Flandres apanhas o autocarro ou o elétrico da De Lijn, e o comboio da NMBS. No autocarro não podes pagar em dinheiro: compra o bilhete na app, ou paga com o cartão bancário no autocarro. Vais trabalhar todos os dias? Então um passe (abonnement) é muitas vezes mais barato. Vais trabalhar de comboio? Então o teu empregador paga uma parte do teu passe de comboio. Para o autocarro, o elétrico ou a bicicleta, depende do teu setor: pergunta. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen
+    "be.c.transit.b": "Na Flandres apanhas o autocarro ou o elétrico da De Lijn, e o comboio da NMBS. No autocarro não podes pagar em dinheiro: compra o bilhete na app, ou paga com o cartão bancário no autocarro. Vais trabalhar todos os dias? Então um passe (abonnement) é muitas vezes mais barato. Vais trabalhar de comboio? Então o teu empregador paga uma parte do teu passe de comboio. Para o autocarro, o elétrico ou a bicicleta, depende do teu setor: pergunta. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.p": "Recebo dinheiro pelos meus custos de viagem?", // = c.transit.p
-    "be.c.transit.s": "Vais trabalhar de comboio todos os dias. Um colega recebe dinheiro para o passe de comboio, tu não. O que fazes?", // nieuw, nalezen
+    "be.c.transit.s": "Vais trabalhar de comboio todos os dias. Um colega recebe dinheiro para o passe de comboio, tu não. O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.o1": "Perguntas ao empregador pelo dinheiro do comboio.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.transit.o2": "Não dizes nada, porque provavelmente não é para ti.", // = c.transit.o2
     "be.c.transit.o3": "Esperas: só o recebem os trabalhadores com contrato longo.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.transit.w": "Para o comboio, o empregador tem de pagar uma parte do teu passe. Para outras formas de viajar, depende do teu setor. Perguntar é normal.", // nieuw, nalezen
+    "be.c.transit.w": "Para o comboio, o empregador tem de pagar uma parte do teu passe. Para outras formas de viajar, depende do teu setor. Perguntar é normal.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -221,21 +221,21 @@ export const fr: Gloss = {
 };
 
 export const de: Gloss = {
-    "be.w.inchecken": "das Ticket", // nieuw, nalezen
-    "be.w.uitchecken": "das Abo (die Zeitkarte)", // nieuw, nalezen
-    "be.w.bankpas": "die Bankkarte", // nieuw, nalezen
-    "be.w.reiskosten": "das Fahrgeld für den Weg zur Arbeit (vom Arbeitgeber)", // nieuw, nalezen
-    "be.s.transit.1": "Im Bus zahle ich mit meiner Bankkarte.", // nieuw, nalezen
-    "be.s.transit.2": "Ich habe ein Zug-Abo.", // nieuw, nalezen
-    "be.c.transit.a": "Nein, mit dem Bus von De Lijn. Der hält vor der Tür.", // nieuw, nalezen
+    "be.w.inchecken": "das Ticket", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.uitchecken": "das Abo (die Zeitkarte)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.bankpas": "die Bankkarte", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.w.reiskosten": "das Fahrgeld für den Weg zur Arbeit (vom Arbeitgeber)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.1": "Im Bus zahle ich mit meiner Bankkarte.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.s.transit.2": "Ich habe ein Zug-Abo.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.transit.a": "Nein, mit dem Bus von De Lijn. Der hält vor der Tür.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit": "Bus, Bahn und Fahrtkosten", // = c.transit
-    "be.c.transit.b": "In Flandern fährst du mit Bus oder Straßenbahn von De Lijn und mit dem Zug der NMBS. Im Bus kannst du nicht bar zahlen: Kauf ein Ticket in der App oder zahl im Bus mit deiner Bankkarte. Fährst du jeden Tag zur Arbeit? Dann ist ein Abo (abonnement) oft billiger. Fährst du mit dem Zug zur Arbeit? Dann zahlt dein Arbeitgeber einen Teil deines Zug-Abos. Bei Bus, Straßenbahn oder Fahrrad hängt es von deinem Sektor ab: Frag danach. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen
+    "be.c.transit.b": "In Flandern fährst du mit Bus oder Straßenbahn von De Lijn und mit dem Zug der NMBS. Im Bus kannst du nicht bar zahlen: Kauf ein Ticket in der App oder zahl im Bus mit deiner Bankkarte. Fährst du jeden Tag zur Arbeit? Dann ist ein Abo (abonnement) oft billiger. Fährst du mit dem Zug zur Arbeit? Dann zahlt dein Arbeitgeber einen Teil deines Zug-Abos. Bei Bus, Straßenbahn oder Fahrrad hängt es von deiner Branche ab: Frag danach. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.transit.p": "Bekomme ich Geld für meine Fahrtkosten?", // = c.transit.p
-    "be.c.transit.s": "Du fährst jeden Tag mit dem Zug zur Arbeit. Ein Kollege bekommt Geld für sein Zug-Abo, du nicht. Was machst du?", // nieuw, nalezen
+    "be.c.transit.s": "Du fährst jeden Tag mit dem Zug zur Arbeit. Ein Kollege bekommt Geld für sein Zug-Abo, du nicht. Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.transit.o1": "Frag den Arbeitgeber nach dem Geld für den Zug.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.transit.o2": "Sag nichts, das ist wahrscheinlich nicht für dich.", // = c.transit.o2
     "be.c.transit.o3": "Warte: Nur wer einen langen Vertrag hat, bekommt es.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.transit.w": "Beim Zug muss der Arbeitgeber einen Teil deines Abos bezahlen. Bei anderen Wegen zur Arbeit hängt es von deinem Sektor ab. Danach zu fragen ist normal.", // nieuw, nalezen
+    "be.c.transit.w": "Beim Zug muss der Arbeitgeber einen Teil deines Abos bezahlen. Bei anderen Wegen zur Arbeit hängt es von deiner Branche ab. Danach zu fragen ist normal.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 /** Somali (so): to be translated, like `de` above. */

@@ -61,7 +61,7 @@ export const uk: Gloss = {
 
 export const tr: Gloss = {
     "be.c.smoking": "Sigara sadece dışarıda", // = c.smoking
-    "be.c.smoking.b": "Belçika’da iş yerinin içinde sigara içmek yasayla yasaktır. Bu, elektronik sigaralar (vape) için de geçerlidir. Bazı şirketlerde özel bir sigara odası var: içeride sadece orada sigara içilebilir. Ya da dışarıda, işverenin izin verdiği yerde ve genelde sadece molanda iç. Ek sigara molaları bir hak değildir: bunları amirinle konuş. Kolay yanan şeylerin yanında asla sigara içme, örneğin yakıt ya da depodaki kolilerin yanında. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    "be.c.smoking.b": "Belçika’da iş yerinin içinde sigara içmek yasayla yasaktır. Bu, elektronik sigaralar (vape) için de geçerlidir. Bazı şirketlerde özel bir sigara odası var: içeride sadece orada sigara içebilirsin. Ya da dışarıda, işverenin izin verdiği yerde ve genelde sadece molanda iç. Ek sigara molaları bir hak değildir: bunları amirinle konuş. Kolay yanan şeylerin yanında asla sigara içme, örneğin yakıt ya da depodaki kolilerin yanında. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.smoking.p": "Molamda dışarıda sigara içebilir miyim?", // = c.smoking.p
     "be.c.smoking.s": "Hava soğuk ve yağmurlu. Bir iş arkadaşın diyor ki: “Depo odasında iç gitsin, kimse görmez.” Ne yaparsın?", // = c.smoking.s
     "be.c.smoking.o1": "Hayır der ve molanda dışarıda, sigara içme yerinde içersin.", // = c.smoking.o1
@@ -94,7 +94,7 @@ export const ro: Gloss = {
 
 export const bg: Gloss = {
     "be.c.smoking": "Пушене само навън", // = c.smoking
-    "be.c.smoking.b": "В Белгия пушенето вътре на работното място е забранено със закон. Това важи и за електронните цигари (вейпове). Някои фирми имат специална стая за пушене: само там може да се пуши вътре. Или пуши навън, на мястото, което работодателят позволява, и обикновено само в почивката. Допълнителните почивки за пушене не са право: уговори ги с началника. Никога не пуши близо до неща, които лесно горят, като гориво или кашони в склада. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen
+    "be.c.smoking.b": "В Белгия пушенето вътре на работното място е забранено със закон. Това важи и за електронните цигари (вейпове). Някои фирми имат специална стая за пушене: само там можеш да пушиш вътре. Или пуши навън, на мястото, което работодателят позволява, и обикновено само в почивката. Допълнителните почивки за пушене не са право: уговори ги с началника. Никога не пуши близо до неща, които лесно горят, като гориво или кашони в склада. Правилата са различни във всяка фирма: питай началника си какви са правилата там, където работиш.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.smoking.p": "Може ли да пуша навън в почивката?", // = c.smoking.p
     "be.c.smoking.s": "Студено е и вали. Колега казва: „Просто пуши в склада, никой няма да види.“ Какво правиш?", // = c.smoking.s
     "be.c.smoking.o1": "Казваш „не“ и пушиш навън, на мястото за пушене, в почивката.", // = c.smoking.o1
@@ -105,9 +105,9 @@ export const bg: Gloss = {
 
 export const es: Gloss = {
     "be.c.smoking": "Fumar solo fuera", // = c.smoking
-    "be.c.smoking.b": "En Bélgica, fumar dentro de un lugar de trabajo está prohibido por ley. Esto vale también para los cigarrillos electrónicos (vapers). Algunas empresas tienen una sala especial para fumar: solo allí se puede fumar dentro. O fuma fuera, en el sitio que permite tu empresa, y normalmente solo en tu descanso. Las pausas extra para fumar no son un derecho: acuérdalas con tu encargado. Nunca fumes cerca de cosas que arden fácilmente, como combustible o cajas en un almacén. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    "be.c.smoking.b": "En Bélgica, fumar dentro de un lugar de trabajo está prohibido por ley. Esto vale también para los cigarrillos electrónicos (vapers). Algunas empresas tienen una sala especial para fumar: solo allí se puede fumar dentro. O fuma fuera, en el sitio que permite tu empresa, y normalmente solo en tu descanso. Las pausas extra para fumar no son un derecho: acuérdalas con tu encargado. Nunca fumes cerca de cosas que arden fácilmente, como combustible o cajas en un almacén. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.smoking.p": "¿Puedo fumar fuera en mi pausa?", // = c.smoking.p
-    "be.c.smoking.s": "Hace frío y llueve. Un compañero dice: “Fuma en el almacén, nadie lo ve”. ¿Qué haces?", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.smoking.s
+    "be.c.smoking.s": "Hace frío y llueve. Un compañero dice: “Fuma en el almacén, nadie lo ve”. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.smoking.o1": "Dices que no, y fumas fuera en la zona de fumadores en tu pausa.", // = c.smoking.o1
     "be.c.smoking.o2": "Fumas rápido en el almacén, solo esta vez.", // = c.smoking.o2
     "be.c.smoking.o3": "Mejor usas tu vapeador dentro, porque eso sí está permitido.", // = c.smoking.o3
@@ -116,7 +116,7 @@ export const es: Gloss = {
 
 export const pt: Gloss = {
     "be.c.smoking": "Fumar só lá fora", // = c.smoking
-    "be.c.smoking.b": "Na Bélgica, fumar dentro de um local de trabalho é proibido por lei. Isto vale também para os cigarros eletrónicos (vapes). Algumas empresas têm uma sala especial para fumar: só lá se pode fumar dentro. Ou fuma lá fora, no sítio que o teu empregador permite, e normalmente só na pausa. Pausas extra para fumar não são um direito: combina-as com o teu chefe. Nunca fumes perto de coisas que ardem facilmente, como combustível ou caixas num armazém. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    "be.c.smoking.b": "Na Bélgica, fumar dentro de um local de trabalho é proibido por lei. Isto vale também para os cigarros eletrónicos (vapes). Algumas empresas têm uma sala especial para fumar: só aí podes fumar dentro do edifício. Ou fuma lá fora, no sítio que o teu empregador permite, e normalmente só na pausa. Pausas extra para fumar não são um direito: combina-as com o teu chefe. Nunca fumes perto de coisas que ardem facilmente, como combustível ou caixas num armazém. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.smoking.p": "Posso fumar lá fora na minha pausa?", // = c.smoking.p
     "be.c.smoking.s": "Está frio e a chover. Um colega diz: \"Fuma no armazém, ninguém vê.\" O que fazes?", // = c.smoking.s
     "be.c.smoking.o1": "Dizes que não, e fumas lá fora na zona de fumadores, na tua pausa.", // = c.smoking.o1

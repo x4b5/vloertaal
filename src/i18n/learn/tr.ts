@@ -18,19 +18,19 @@ const t: CultureTranslation = {
     wordsPractised: "Tekrar edilen kelimeler",
     reviewComplete: "Tekrar bitti!",
     // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
-    moreDutch: "Daha fazla Hollandaca, uygulamanın dışında", // nieuw, nalezen (14 dec 2026)
-    moreDutchHint: "Her gün biraz çalış, uygulamanın dışında da.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLibrary: "Kütüphane: bir dil kafesi olup olmadığını sor. Orada başka insanlarla Hollandaca konuşursun. Ya da bir dil arkadaşı iste: seninle pratik yapan biri.", // nieuw, nalezen (14 dec 2026)
-    moreDutchIkdoemee: "Bu sitede Flandre bölgesinde etkinlikler bulursun. Birlikte yürür, yemek yapar ya da sohbet edersiniz. Böylece Hollandaca pratik yaparsın.", // nieuw, nalezen (14 dec 2026)
-    moreDutchMusic: "Müzik: Hollandaca şarkılar dinle. Her şeyi anlamasan da şarkıya eşlik et.", // nieuw, nalezen (14 dec 2026)
-    moreDutchFilms: "Filmler ve diziler: Hollandaca altyazıyı aç. Böylece kelimeleri aynı anda hem duyar hem okursun.", // nieuw, nalezen (14 dec 2026)
-    moreDutchBooks: "Çocuk kitapları: çocuklar için bir kitap oku. Cümleler kısa, kelimeler kolaydır.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLetters: "Zor mektuplar için ücretsiz bir uygulama. Mektubun fotoğrafını çekersin. Uygulama, mektupta ne yazdığını basit kelimelerle söyler. Önce adını ve adresini kapat.", // nieuw, nalezen (14 dec 2026)
+    moreDutch: "Daha fazla Hollandaca, uygulamanın dışında", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchHint: "Her gün biraz çalış, uygulamanın dışında da.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLibrary: "Kütüphane: bir dil kafesi olup olmadığını sor. Orada başka insanlarla Hollandaca konuşursun. Ya da bir dil arkadaşı iste: seninle pratik yapan biri.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchIkdoemee: "Bu sitede Flandra’da etkinlikler bulursun. Birlikte yürür, yemek yapar ya da sohbet edersiniz. Böylece Hollandaca pratik yaparsın.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    moreDutchMusic: "Müzik: Hollandaca şarkılar dinle. Her şeyi anlamasan da şarkıya eşlik et.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchFilms: "Filmler ve diziler: Hollandaca altyazıyı aç. Böylece kelimeleri aynı anda hem duyar hem okursun.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchBooks: "Çocuk kitapları: çocuklar için bir kitap oku. Cümleler kısa, kelimeler kolaydır.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLetters: "Zor mektuplar için ücretsiz bir uygulama. Mektubun fotoğrafını çekersin. Uygulama, mektupta ne yazdığını basit kelimelerle söyler. Önce adını ve adresini kapat.", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     'c.hello.a.why': "Vedalaşmaya vedayla karşılık verilir.",
     'c.people.a.why': "Soru bir isim soruyor. Bu cevap bir isim veriyor.",
-    'c.arrive.a.why': "Soru neden gelindiğini soruyor: bu cevap yeni olduğunu ve bugün başladığını söylüyor.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.arrive.a.why': "Soru neden geldiğini soruyor: bu cevap yeni olduğunu ve bugün başladığını söylüyor.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'c.understand.a.why': "Anlaşılmadı mı? Tekrar söylenmesini istemek normaldir.",
     'c.translate.a.why': "Not henüz anlaşılmadı, bu yüzden önce çevrilir.",
     'c.understood.a.why': "Görevi tekrar söylemek, sıranın doğru anlaşıldığını kontrol eder.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -73,7 +73,7 @@ const t: CultureTranslation = {
     'c.illness.a.why': "Tıbbi ayrıntılar patron için değil, işyeri hekimi içindir.",
     'c.warning.a.why': "İşveren pasaportun kopyasını alabilir, pasaportu tutamaz.",
     'c.gethelp.a.why': "Neyin yanlış olduğunu açıkça söylemek yardım etmelerini sağlar.",
-    'c.callin.a.why': "Ne zaman döneceğin soruluyor. Bu cevap bir gün veriyor.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.callin.a.why': "Ne zaman döneceğin soruluyor. Bu cevap bir gün veriyor.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.texting.a.why': "Uygulamada hızlı cevap planlamaya yardımcı olur.",
     'c.certs.a.why': "Dürüst bir \"hayır\" ve öğrenme isteği: iyi bir cevap.",
     'c.diploma.a.why': "Eğitime \"evet\" demek ve kimin ödediğini sormak normaldir.",
@@ -95,11 +95,11 @@ const t: CultureTranslation = {
     'c.service.a.why': "Hesap istendi: kısa bir \"evet\" ve hemen gidilir.",
     'c.cleaning.a.why': "Bitti mi? Bu cevap \"neredeyse\" diyor ve kaç tane kaldığını söylüyor.",
     'c.cleansafe.a.why': "Islak zemin kaygandır: uyarı yardımcı olur.",
-    'c.shelves.a.why': "Soru \"nerede\" diye soruyor: bu cevap koridoru söylüyor ve yardım ediyor.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shelves.a.why': "Soru \"nerede\" diye soruyor: bu cevap koridoru söylüyor ve yardım ediyor.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.checkout.a.why': "Kartla ödeme soruluyor: kısa ve nazik bir \"evet\".",
     'c.counting.a.why': "Kaç tane olduğu soruluyor: bu cevap sayıyı veriyor ve rakam rakam kontrol ediyor.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.hours.a.why': "Soru saati soruyor: bu cevap bir saat söylüyor.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.measures.a.why': "Soru uzunluğu soruyor: bu cevap bir uzunluk söylüyor.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.hours.a.why': "Soru saati soruyor: bu cevap bir saat söylüyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.measures.a.why': "Soru uzunluğu soruyor: bu cevap bir uzunluk söylüyor.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.aihelp.a.why': "Kimin yazdığı soruluyor: yardımı da söyleyen dürüst bir “evet”.",
     'c.aiprivate.a.why': "Sohbet robotuna isim yazman isteniyor: bu cevap “hayır” diyor ve nedenini söylüyor.",
     'c.aifake.a.why': "Yeni bir numara para istiyor: bu cevap önce kontrol ediyor.",
@@ -158,8 +158,8 @@ const t: CultureTranslation = {
     // u.communicate en u.feedback (5 november 2026).
     'd.explain.a.why': "Sorunun ne olduğu soruluyor: bu cevap ne olduğunu ve neye ihtiyaç olduğunu söylüyor.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Şaka olup olmadığından emin değilsin: sormak, tahmin etmekten iyidir.", // nieuw, nalezen // nagelezen AI 22 nov
-    'd.bodylang.a.why': "Kızgın olup olmadığın soruluyor: hayır, bir de ciddi yüzün ne anlama geldiği.", // nieuw, nalezen
-    'd.handsigns.a.why': "Hangi işaretlerin kullanıldığı soruluyor: şimdi en önemlisi, gerisi sonra.", // nieuw, nalezen
+    'd.bodylang.a.why': "Kızgın olup olmadığın soruluyor: hayır, bir de ciddi yüzün ne anlama geldiği.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a.why': "Hangi işaretlerin kullanıldığı soruluyor: şimdi en önemlisi, gerisi sonra.", // nieuw, nalezen // nagelezen AI 15 dec
     'd.calm.a.why': "Neden bitmediği soruluyor: sakin bir sebep, bir de önce ne yapılacağı.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Biri biraz zaman istiyor: bir evet, bir de anlatabilmesi için bir soru.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Cevapsız bir aramadan sonra geri arıyorsun: bir selam, bir de neden aradığın.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -272,31 +272,31 @@ const t: CultureTranslation = {
     'c.sanitary.a.why': "Bitip bitmediği soruluyor: henüz değil, bir de nedeni.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hotelroom.a.why': "Kaç tane kaldığı soruluyor: sayı, bir de ne zaman bittiği.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dosing.a.why': "Daha fazla kullanman söyleniyor: hayır, fazlası daha iyi değil, bir de ne kullandığın.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.officenight.a.why': "Tek başına çalışıp çalışmadığın soruluyor: evet, bir de mesaj atacaksın.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.officenight.a.why': "Tek başına çalışıp çalışmadığın soruluyor: evet, bir de mesaj atacaksın.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.knives.a.why': "Kesmen isteniyor: evet şef, bir de nasıl kesileceğine dair bir soru.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.rawcooked.a.why': "Glutensiz olup olmadığı soruluyor: emin değilsin, bu yüzden listeye bakıyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.pass.a.why': "Yemeğin nerede olduğu soruluyor: pass’te, bir de şimdi getiriyorsun.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.bill.a.why': "Ayrı ödemek isteniyor: evet, bir de kart makinesini getiriyorsun.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.washing.a.why': "Danışan hayır diyor: sorun değil, bir de başka bir şey öneriyorsun.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.pass.a.why': "Yemeğin nerede olduğu soruluyor: pass’te, bir de şimdi getiriyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bill.a.why': "Ayrı ödemek isteniyor: evet, bir de kart makinesini getiriyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.washing.a.why': "Danışan hayır diyor: sorun değil, bir de başka bir şey öneriyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.observing.a.why': "Özel bir şey olup olmadığı soruluyor: evet, bir de tam olarak ne olduğu.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.homecare.a.why': "Kimin geldiği soruluyor: bir selam, kim olduğun, bir de içeri girip giremeyeceğini soruyorsun.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.liftaids.a.why': "Tek başına yapman isteniyor: evet, kaydırma çarşafıyla, bir de onu getiriyorsun.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.homecare.a.why': "Kimin geldiği soruluyor: bir selam, kim olduğun, bir de içeri girip giremeyeceğini soruyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.liftaids.a.why': "Tek başına yapman isteniyor: evet, kaydırma çarşafıyla, bir de onu getiriyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.returns.a.why': "İade etmek isteniyor: evet, bir de fişle ilgili bir soru.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.facing.a.why': "İşin bitip bitmediği soruluyor: neredeyse, bir de geriye ne kaldığı.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.shrink.a.why': "Çantana bakmak isteniyor: evet, bir de fişi gösteriyorsun.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shrink.a.why': "Çantana bakmak isteniyor: evet, bir de fişi gösteriyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.shopclose.a.why': "İçeri girmek isteniyor: üzgünüm, kapalı, bir de ne zaman tekrar açıldığı.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hirer.a.why': "Yeni bir yerde başlaman isteniyor: evet, bir de saatle ilgili bir soru.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.phases.a.why': "İşin bittiği söyleniyor: tamam, bir de başka iş istiyorsun.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.phases.a.why': "İşin bittiği söyleniyor: tamam, bir de başka iş istiyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.deductions.a.why': "Bir kesinti söyleniyor: buna izin olup olmadığını soruyorsun, bir de kontrol ediyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.agencyhome.a.why': "Yakında çıkman söyleniyor: bu kısa bir süre, bir de önce tavsiye alıyorsun.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.agencyhome.a.why': "Yakında çıkman söyleniyor: bu kısa bir süre, bir de önce tavsiye alıyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Çalışma planının değiştiği söyleniyor: tamam, bir de hangi gün.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.a.why': "Öğle molası soruluyor: saati, bir de ne kadar sürdüğü.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Bayılmak üzere: onu yatırırsın ve yardım getirirsin.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Tepki verip vermediği soruluyor: hayır, tepki vermiyor.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift.a.why': "Birlikte kaldırıp kaldırmayacağınız soruluyor: evet, ve aynı anda kaldırmak için sayıyorsunuz.", // nieuw, nalezen
-    'c.nearmiss.a.why': "Yaralanan biri olup olmadığı soruluyor: hayır, ama kıl payı kurtuldu.", // nieuw, nalezen
+    'c.lift.a.why': "Birlikte kaldırıp kaldırmayacağınız soruluyor: evet, ve aynı anda kaldırmak için sayıyorsunuz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a.why': "Yaralanan biri olup olmadığı soruluyor: hayır, ama kıl payı kurtuldu.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vacancy.a.why': "Neden aradığın soruluyor: iş ilanı, bir de hâlâ açık mı?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Hayır deniyor: sakin bir cevap, bir de nedenini soruyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "İznin süresinin neredeyse dolduğu söyleniyor: hemen başvuruyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -305,7 +305,7 @@ const t: CultureTranslation = {
     'c.latepay.a.why': "Paranın sonra geleceği söyleniyor: bunu yazılı olarak istiyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.holiday.a.why': "Mayısta gitmen isteniyor: temmuzu tercih ediyorsun, bir de nedenini söylüyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.special.a.why': "Doğum izni soruluyor: evet, bir de ne zaman.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.unwell.a.why': "İyi olup olmadığın soruluyor: hayır, bir de eve gidip gidemeyeceğini soruyorsun.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.unwell.a.why': "İyi olup olmadığın soruluyor: hayır, bir de eve gidip gidemeyeceğini soruyorsun.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.injury.a.why': "İfade isteniyor: evet, bir de senin için bir kopya.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.debt.a.why': "Borç ödenene kadar kalman söyleniyor: buna izin yok, yardım al.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.inspection.a.why': "Konuşmak isteyip istemediğin soruluyor: evet, ama patronun duyamayacağı bir yerde.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -325,7 +325,7 @@ const t: CultureTranslation = {
     'c.firefight.a.why': "Yangın olduğu söyleniyor: küçük, bu yüzden söndürücüyü getiriyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Dışarıda kimin kalacağı soruluyor: sen, bir de görevin.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'c.height.a.why': "Merdiveni tutman isteniyor: evet, bir de ne zamana kadar.", // nieuw, nalezen
+    'c.height.a.why': "Merdiveni tutman isteniyor: evet, bir de ne zamana kadar.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vog.a.why': "VOG’un soruluyor: henüz yok, bir de ne beklediğin.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Alarm soruluyor: ne çok yüksek, bir de nerede.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -347,87 +347,87 @@ const t: CultureTranslation = {
     'c.voicemail.a.why': "Adın ve numaran isteniyor: adın, bir de geri arama ricası.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Son ziyaretin soruluyor: ne zaman, bir de bir kontrol istiyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
-    's.handover.1.past': "Yerimi topladım.", // nieuw, nalezen
-    's.handover.3.past': "Patronuma işi bitirdiğimi bildirdim.", // nieuw, nalezen (taalregels 12 dec 2026)
-    's.checklist.1.past': "Kontrol listesindeki her şeyi işaretledim.", // nieuw, nalezen
-    's.workorder.3.past': "Malzemeyi hazırladım.", // nieuw, nalezen
-    's.parcel.1.past': "Her paketi okuttum.", // nieuw, nalezen
-    's.faults.1.past': "Arızayı bildirdim.", // nieuw, nalezen
-    's.report.1.past': "Olayın raporunu yazdım.", // nieuw, nalezen
-    's.observing.3.past': "Bunu bakım dosyasına yazdım.", // nieuw, nalezen
-    's.privacy.2.past': "Bunu hemşireye ilettim.", // nieuw, nalezen
-    's.sick.3.past': "Doktoru aradım.", // nieuw, nalezen
-    's.illness.1.past': "Hasta olduğumu bildirdim.", // nieuw, nalezen
-    's.service.3.past': "Masayı topladım.", // nieuw, nalezen
-    's.rounds.3.past': "Sabunu doldurdum.", // nieuw, nalezen
-    's.plantround.3.past': "Değeri yazdım.", // nieuw, nalezen
-    's.hours.2.past': "Bugün sekiz saat çalıştım.", // nieuw, nalezen
-    's.bike.1.past': "İşe bisikletle gittim.", // nieuw, nalezen
-    's.carpool.3.past': "İstasyonda indim.", // nieuw, nalezen
-    's.hours.1.past': "Yedi buçukta (7.30) başladım.", // nieuw, nalezen
+    's.handover.1.past': "Yerimi topladım.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handover.3.past': "Patronuma işi bitirdiğimi bildirdim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checklist.1.past': "Kontrol listesindeki her şeyi işaretledim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.workorder.3.past': "Malzemeyi hazırladım.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.parcel.1.past': "Her paketi okuttum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.faults.1.past': "Arızayı bildirdim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.report.1.past': "Olayın raporunu yazdım.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.observing.3.past': "Bunu bakım dosyasına yazdım.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.privacy.2.past': "Bunu hemşireye ilettim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sick.3.past': "Doktoru aradım.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.illness.1.past': "Hasta olduğumu bildirdim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.service.3.past': "Masayı topladım.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.rounds.3.past': "Sabunu doldurdum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.plantround.3.past': "Değeri yazdım.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.2.past': "Bugün sekiz saat çalıştım.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bike.1.past': "İşe bisikletle gittim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carpool.3.past': "İstasyonda indim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.1.past': "Yedi buçukta (7.30) başladım.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'c.donetoday.a.why': "Zeminin bitip bitmediği soruluyor: evet, ve başka ne yaptığın.", // nieuw, nalezen
-    'c.happened.a.why': "Kimin gördüğü soruluyor: sen, ve bunu zaten bildirdin.", // nieuw, nalezen
-    'c.yesterday.a.why': "Nerede olduğun soruluyor: hastaydın ve saat yedide aradın.", // nieuw, nalezen
-    'c.howwasit.a.why': "Nasıl geçtiği soruluyor: iyi, ve ne yaptığınız.", // nieuw, nalezen
+    'c.donetoday.a.why': "Zeminin bitip bitmediği soruluyor: evet, ve başka ne yaptığın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.a.why': "Kimin gördüğü soruluyor: sen, ve bunu zaten bildirdin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.a.why': "Nerede olduğun soruluyor: hastaydın ve saat yedide aradın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.a.why': "Nasıl geçtiği soruluyor: iyi, ve ne yaptığınız.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'c.because.a.why': "Neden aradığın soruluyor: geç kalacağını ve sebebini söylemek.", // nieuw, nalezen
-    'c.safereason.a.why': "Kapının neden kapalı olduğu soruluyor: zemin ıslak.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Koridorun neden kapalı olduğu soruluyor: su var, etrafından dolaşmak gerek.", // nieuw, nalezen
-    'c.askwhy.a.why': "Neden yelek giydiğin soruluyor: şoför seni görsün diye.", // nieuw, nalezen
+    'c.because.a.why': "Neden aradığın soruluyor: geç kalacağını ve sebebini söylemek.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.a.why': "Kapının neden kapalı olduğu soruluyor: zemin ıslak.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.a.why': "Koridorun neden kapalı olduğu soruluyor: su var, etrafından dolaşmak gerek.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.a.why': "Neden yelek giydiğin soruluyor: şoför seni görsün diye.", // nieuw, nalezen // nagelezen AI 15 dec
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'c.lastday.a.why': "Son günde sıcak bir veda.", // nieuw, nalezen
-    'c.photo.a.why': "Sorun ne: söylenmiş ve fotoğrafla gösterilmiş.", // nieuw, nalezen
+    'c.lastday.a.why': "Son günde sıcak bir veda.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.a.why': "Sorun ne: söylenmiş ve fotoğrafla gösterilmiş.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'c.greetvisitor.a.why': "Yol soruluyor: kat ve nereye dönüleceği.", // nieuw, nalezen
-    'c.checkfirst.a.why': "Emin değilsin: söz vermek yok, amire sormak var.", // nieuw, nalezen
-    'c.complaint.a.why': "Kızgın bir müşteri: nazik bir söz ve amir.", // nieuw, nalezen
-    'c.athome.a.why': "Ne kadar süreceği soruluyor: yaklaşık bir saat ve düzenli bir bitiş.", // nieuw, nalezen
+    'c.greetvisitor.a.why': "Yol soruluyor: kat ve nereye dönüleceği.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.a.why': "Emin değilsin: söz vermek yok, amire sormak var.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.a.why': "Kızgın bir müşteri: nazik bir söz ve amir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.a.why': "Ne kadar süreceği soruluyor: yaklaşık bir saat ve sonunda ortalığı toplamak.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'c.feeding.a.why': "Beslenip beslenmedikleri soruluyor: evet, suluklar da kontrol edildi.", // nieuw, nalezen
-    'c.mucking.a.why': "Kapıların neden açık olduğu soruluyor: karıştırınca gaz çıkar, o yüzden dışarıda kal.", // nieuw, nalezen
-    'c.milking.a.why': "Hangi inek olduğu soruluyor: numarası ve sütünün tanka girmediği.", // nieuw, nalezen
-    'c.farmhygiene.a.why': "Bir arkadaşın bakıp bakamayacağı soruluyor: hayır ve nedeni.", // nieuw, nalezen
-    'c.kennel.a.why': "Hangi köpek olduğu soruluyor: adı ve hangi kayışın alınacağı.", // nieuw, nalezen
-    'c.animalsafe.a.why': "Kediyi sevip sevemeyeceği soruluyor: daha iyisi hayır ve nedeni.", // nieuw, nalezen
-    'c.sickanimal.a.why': "Neyi olduğu soruluyor: gördüğün şey, not edilmiş.", // nieuw, nalezen
-    'c.petowner.a.why': "Nasıl geçtiği soruluyor: yedi ve oynadı.", // nieuw, nalezen
+    'c.feeding.a.why': "Beslenip beslenmedikleri soruluyor: evet, suluklar da kontrol edildi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.a.why': "Kapıların neden açık olduğu soruluyor: karıştırınca gaz çıkar, o yüzden dışarıda kal.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.a.why': "Hangi inek olduğu soruluyor: numarası ve sütünün tanka girmediği.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.a.why': "Bir arkadaşın bakıp bakamayacağı soruluyor: hayır ve nedeni.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.a.why': "Hangi köpek olduğu soruluyor: adı ve hangi kayışın alınacağı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.a.why': "Kediyi sevip sevemeyeceği soruluyor: daha iyisi hayır ve nedeni.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.a.why': "Nesi olduğu soruluyor: gördüğün şey, not edilmiş.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.petowner.a.why': "Nasıl geçtiği soruluyor: yedi ve oynadı.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'c.buffet.a.why': "Kahve kalıp kalmadığı soruluyor: evet ve hemen yeni bir sürahi.", // nieuw, nalezen
-    'c.linen.a.why': "Nedeni soruluyor: leke var ve bu misafire verilmez.", // nieuw, nalezen
-    'c.knock.a.why': "Sonra gelmen isteniyor: tabii ve saat kaçta.", // nieuw, nalezen
-    'c.lostfound.a.why': "Şarj aleti soruluyor: hangi oda ve teslim ediliyor.", // nieuw, nalezen
-    'c.campsite.a.why': "Çöp soruluyor: nereye ve birlikte yürümek.", // nieuw, nalezen
-    'c.themepark.a.why': "Kuralın esnetilmesi isteniyor: kibar bir hayır ve nedeni.", // nieuw, nalezen
-    'c.festival.a.why': "Yine de girmek isteniyor: karar senin değil ve nereye gidileceği.", // nieuw, nalezen
-    'c.lostchild.a.why': "Endişeli bir anne ya da baba: sakinlik, bir soru ve bir bildirim.", // nieuw, nalezen
+    'c.buffet.a.why': "Kahve kalıp kalmadığı soruluyor: evet ve hemen yeni bir sürahi.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.a.why': "Nedeni soruluyor: leke var ve bu misafire verilmez.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.a.why': "Sonra gelmen isteniyor: tabii ve saat kaçta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.a.why': "Şarj aleti soruluyor: hangi oda ve teslim ediliyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.a.why': "Çöp soruluyor: nereye ve birlikte yürümek.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.a.why': "Kuralın esnetilmesi isteniyor: kibar bir hayır ve nedeni.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.a.why': "Yine de girmek isteniyor: karar senin değil ve nereye gidileceği.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.a.why': "Endişeli bir anne ya da baba: sakinlik, bir soru ve bir bildirim.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Basis" (u.basis, 5 December 2026).
-    'c.pronouns.a.why': "Yeni olup olmadıkları soruluyor: evet, ve biz onlara yardım ediyoruz.", // nieuw, nalezen
-    'c.haveandbe.a.why': "Biraz vakit isteniyor: şimdi olmaz, kibarca söyleniyor.", // nieuw, nalezen
-    'c.onetofour.a.why': "Üç kişi olup olmadığınız soruluyor: hayır, ve doğru sayı.", // nieuw, nalezen
-    'c.mustcan.a.why': "Yardım isteniyor: evet, ve ne yapman gerektiği.", // nieuw, nalezen
-    'c.fivetoeight.a.why': "Kaç kişi olduğu soruluyor: bir sayı, ve kimler olduğu.", // nieuw, nalezen
-    'c.ninetotwelve.a.why': "Saat onda başlayıp başlamadığın soruluyor: hayır, ve doğru saat.", // nieuw, nalezen
-    'c.fourteen.a.why': "Yaşın soruluyor: bu cevap bir sayı veriyor.", // nieuw, nalezen
-    'c.twenty.a.why': "Çok iş olup olmadığı soruluyor: evet, ama zor değil.", // nieuw, nalezen
+    'c.pronouns.a.why': "Yeni olup olmadıkları soruluyor: evet, ve biz onlara yardım ediyoruz.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a.why': "Biraz vakit isteniyor: şimdi olmaz, kibarca söyleniyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a.why': "Üç kişi olup olmadığınız soruluyor: hayır, ve doğru sayı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a.why': "Yardım isteniyor: evet, ve ne yapman gerektiği.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a.why': "Kaç kişi olduğu soruluyor: bir sayı, ve kimler olduğu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a.why': "Saat onda başlayıp başlamadığın soruluyor: hayır, ve doğru saat.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a.why': "Yaşın soruluyor: bu cevap bir sayı veriyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a.why': "Çok iş olup olmadığı soruluyor: evet, ama zor değil.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'c.housecall.a.why': "Ne yapacağın soruluyor: ilk adım ve anlatacağın.", // nieuw, nalezen
-    'c.boiler.a.why': "Kombiyi açman isteniyor: hayır, onu teknisyen yapar.", // nieuw, nalezen
-    'c.solar.a.why': "Kırmızı ışık soruluyor: bir arıza ve kimi aradığın.", // nieuw, nalezen
-    'c.roof.a.why': "Biri tek başına çıkmak istiyor: hayır, asla, önce de emniyet kemeri.", // nieuw, nalezen
-    'c.evcar.a.why': "Turuncu bir kabloyu sökmen isteniyor: hayır, yetkili değilsin.", // nieuw, nalezen
-    'c.apk.a.why': "Geçip geçmediği soruluyor: hayır ve neden kaldığı.", // nieuw, nalezen
-    'c.carready.a.why': "Arabanın hazır olup olmadığı soruluyor: neredeyse ve geriye ne kaldığı.", // nieuw, nalezen
-    'c.ebike.a.why': "Lastiği yamaman isteniyor: evet ve ilk adımlar.", // nieuw, nalezen
+    'c.housecall.a.why': "Ne yapacağın soruluyor: ilk adım ve anlatacağın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.a.why': "Kombiyi açman isteniyor: hayır, onu teknisyen yapar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.a.why': "Kırmızı ışık soruluyor: bir arıza ve kimi aradığın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.a.why': "Biri tek başına çıkmak istiyor: hayır, asla, önce de emniyet kemeri.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.a.why': "Turuncu bir kabloyu sökmen isteniyor: hayır, yetkili değilsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.a.why': "Geçip geçmediği soruluyor: hayır ve neden kaldığı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.a.why': "Arabanın hazır olup olmadığı soruluyor: neredeyse ve geriye ne kaldığı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.a.why': "Lastiği yamaman isteniyor: evet ve ilk adımlar.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'c.goodsin.a.why': "Sıcak bir teslimat soruluyor: hayır, geri gidiyor.", // nieuw, nalezen
-    'c.dough.a.why': "Bir tepsiyi almak isteniyor: hayır, sıcak, ve nedeni.", // nieuw, nalezen
-    'c.meat.a.why': "Kıyma makinesinin sıkıştığı söyleniyor: önce kapat, asla el sokma.", // nieuw, nalezen
-    'c.fifo.a.why': "Önce hangi koli soruluyor: en eskisi ve nerede olduğu.", // nieuw, nalezen
-    'c.restock.a.why': "Giyilmiş ayakkabılar soruluyor: stoğa geri değil, ve kimin karar vereceği.", // nieuw, nalezen
-    'c.stockcount.a.why': "Kaç tane olduğu soruluyor: sayı ve listeyle fark.", // nieuw, nalezen
-    'c.handscanner.a.why': "Siparişin neden açık olduğu soruluyor: neyi atladığın ve neden.", // nieuw, nalezen
-    'c.freezer.a.why': "Bir sızıntı söyleniyor: dokunma ve hemen bildir.", // nieuw, nalezen
+    'c.goodsin.a.why': "Sıcak bir teslimat soruluyor: hayır, geri gidiyor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.a.why': "Bir tepsiyi almak isteniyor: hayır, sıcak, ve nedeni.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.a.why': "Kıyma makinesinin sıkıştığı söyleniyor: önce kapat, asla el sokma.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.a.why': "Önce hangi koli soruluyor: en eskisi ve nerede olduğu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.a.why': "Giyilmiş ayakkabılar soruluyor: stoğa geri değil, ve kimin karar vereceği.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.a.why': "Kaç tane olduğu soruluyor: sayı ve listeyle fark.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.a.why': "Siparişin neden açık olduğu soruluyor: neyi atladığın ve neden.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.a.why': "Bir sızıntı söyleniyor: dokunma ve hemen bildir.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

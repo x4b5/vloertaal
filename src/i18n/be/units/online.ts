@@ -64,15 +64,15 @@ export const uk: Gloss = {
 };
 
 export const tr: Gloss = {
-    'be.s.login.3': "itsme kodumu kimseye vermem.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.login': "Girişin sadece senin", // nieuw, nalezen
-    'be.c.login.b': "Şifren ve itsme’n sadece senin için. Onları kimseye verme, işverenine ya da bir iş arkadaşına bile. Ortak bir bilgisayarda işin bitince her zaman çıkış yap. Kısa bir süre mi uzaklaşıyorsun? Ekranını kilitle. Şifreni mi unuttun? Bilgi işlem bölümünden (ICT-afdeling) yenisini iste. Bilgisayar kuralları şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu bilgi işlem bölümüne sor.", // nieuw, nalezen
-    'be.c.login.p': "Biraz uzaklaşıyorum. Ekranımı kilitliyorum.", // nieuw, nalezen
-    'be.c.login.s': "Amirin, evraklarını hızlıca halletmek için itsme’ni ve şifreni istiyor. Ne yaparsın?", // nieuw, nalezen
-    'be.c.login.o1': "Hayır dersin, o yardım ederken girişi kendin yaparsın.", // nieuw, nalezen
-    'be.c.login.o2': "Bu seferlik verirsin, çünkü o senin şefin.", // nieuw, nalezen
-    'be.c.login.o3': "Sonra kullanabilsin diye bir kâğıda yazarsın.", // nieuw, nalezen
-    'be.c.login.w': "itsme’nle biri vergilerini, yardımlarını ve sağlık belgelerini görüp değiştirebilir. O sadece senin için. Girişi kendin yapıp birinin sana yardım etmesine izin verebilirsin.", // nieuw, nalezen
+    'be.s.login.3': "itsme kodumu kimseye vermem.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login': "Girişin sadece senin", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.b': "Şifren ve itsme’n sadece senin için. Onları kimseye verme, işverenine ya da bir iş arkadaşına bile. Ortak bir bilgisayarda işin bitince her zaman çıkış yap. Kısa bir süre mi uzaklaşıyorsun? Ekranını kilitle. Şifreni mi unuttun? Bilgi işlem bölümünden (ICT-afdeling) yenisini iste. Bilgisayar kuralları şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu bilgi işlem bölümüne sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.p': "Biraz uzaklaşıyorum. Ekranımı kilitliyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.s': "Amirin, evraklarını hızlıca halletmek için itsme’ni ve şifreni istiyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o1': "Hayır dersin, o yardım ederken girişi kendin yaparsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o2': "Bu seferlik verirsin, çünkü o senin şefin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o3': "Sonra kullanabilsin diye bir kâğıda yazarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.w': "itsme’nle biri vergilerini, yardımlarını ve sağlık belgelerini görüp değiştirebilir. O sadece senin için. Girişi kendin yapıp birinin sana yardım etmesine izin verebilirsin.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pl: Gloss = {
@@ -100,39 +100,39 @@ export const ro: Gloss = {
 };
 
 export const bg: Gloss = {
-    'be.s.login.3': "Не давам на никого кода си за itsme.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.login': "Входът ти е само твой", // nieuw, nalezen
-    'be.c.login.b': "Паролата ти и itsme-то ти са само за теб. Не ги давай на никого, дори на работодателя или на колега. На общ компютър винаги излизай от профила, когато свършиш. Отиваш някъде за малко? Заключи екрана. Забрави ли паролата си? Поискай нова от IT отдела (ICT-afdeling). Правилата за компютрите са различни във всяка фирма: питай IT отдела какви са правилата там, където работиш.", // nieuw, nalezen
-    'be.c.login.p': "Отивам за малко. Заключвам екрана си.", // nieuw, nalezen
-    'be.c.login.s': "Началникът ти иска твоето itsme и паролата ти, за да уреди бързо документите ти. Какво правиш?", // nieuw, nalezen
-    'be.c.login.o1': { m: "Отказваш и влизаш сам, а той ти помага.", f: "Отказваш и влизаш сама, а той ти помага.", x: "Отказваш и влизаш самостоятелно, а той ти помага." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.login.o2': "Даваш ги само този път, защото ти е шеф.", // nieuw, nalezen
-    'be.c.login.o3': "Записваш ги на лист, за да ги ползва по-късно.", // nieuw, nalezen
-    'be.c.login.w': { m: "С твоето itsme някой може да вижда и да променя данъците, помощите и здравните ти документи. То е само за теб. Можеш да влезеш сам и да оставиш някого да ти помогне.", f: "С твоето itsme някой може да вижда и да променя данъците, помощите и здравните ти документи. То е само за теб. Можеш да влезеш сама и да оставиш някого да ти помогне.", x: "С твоето itsme някой може да вижда и да променя данъците, помощите и здравните ти документи. То е само за теб. Можеш да влезеш самостоятелно и да оставиш някого да ти помогне." }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'be.s.login.3': "Не давам на никого кода си за itsme.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login': "Данните ти за вход са само твои", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.login.b': "Паролата ти и itsme-то ти са само за теб. Не ги давай на никого, дори на работодателя или на колега. На общ компютър винаги излизай от профила, когато свършиш. Отиваш някъде за малко? Заключи екрана. Забрави ли паролата си? Поискай нова от IT отдела (ICT-afdeling). Правилата за компютрите са различни във всяка фирма: питай IT отдела какви са правилата там, където работиш.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.p': "Отивам за малко. Заключвам екрана си.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.s': "Началникът ти иска кода ти за itsme и паролата ти, за да уреди бързо документите ти. Какво правиш?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.login.o1': { m: "Отказваш и влизаш сам, а той ти помага.", f: "Отказваш и влизаш сама, а той ти помага.", x: "Отказваш и влизаш самостоятелно, а той ти помага." }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o2': "Даваш ги само този път, защото ти е шеф.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o3': "Записваш ги на лист, за да ги ползва по-късно.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.w': { m: "С твоето itsme някой може да вижда и да променя данъците, помощите и здравните ти документи. То е само за теб. Можеш да влезеш сам и да оставиш някого да ти помогне.", f: "С твоето itsme някой може да вижда и да променя данъците, помощите и здравните ти документи. То е само за теб. Можеш да влезеш сама и да оставиш някого да ти помогне.", x: "С твоето itsme някой може да вижда и да променя данъците, помощите и здравните ти документи. То е само за теб. Можеш да влезеш самостоятелно и да оставиш някого да ти помогне." }, // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const es: Gloss = {
     'be.s.login.3': "No le doy mi código de itsme a nadie.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.login': "Tu acceso es solo tuyo", // nieuw, nalezen
-    'be.c.login.b': "Tu contraseña y tu itsme son solo para ti. No se los des a nadie, tampoco a tu empresa ni a un compañero. En un ordenador compartido, cierra siempre la sesión cuando termines. ¿Te vas un momento? Bloquea la pantalla. ¿Has olvidado tu contraseña? Pide una nueva al departamento de informática (ICT-afdeling). Las normas de los ordenadores cambian de una empresa a otra: pregunta al departamento de informática cuáles son en tu trabajo.", // nieuw, nalezen
-    'be.c.login.p': "Me voy un momento. Bloqueo la pantalla.", // nieuw, nalezen
-    'be.c.login.s': "Tu encargado te pide tu itsme y tu contraseña para arreglar rápido tus papeles. ¿Qué haces?", // nieuw, nalezen
-    'be.c.login.o1': "Dices que no, y entras tú mientras te ayuda.", // nieuw, nalezen
-    'be.c.login.o2': "Se los das esta vez, porque es tu jefe.", // nieuw, nalezen
-    'be.c.login.o3': "Los escribes en un papel, para que los use luego.", // nieuw, nalezen
-    'be.c.login.w': "Con tu itsme, alguien puede ver y cambiar tus impuestos, tus prestaciones y tus papeles de salud. Es solo para ti. Puedes entrar tú y dejar que alguien te ayude.", // nieuw, nalezen
+    'be.c.login': "Tu acceso es solo tuyo", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.b': "Tu contraseña y tu itsme son solo para ti. No se los des a nadie, tampoco a tu empresa ni a un compañero. En un ordenador compartido, cierra siempre la sesión cuando termines. ¿Te vas un momento? Bloquea la pantalla. ¿Has olvidado tu contraseña? Pide una nueva al departamento de informática (ICT-afdeling). Las normas de los ordenadores cambian de una empresa a otra: pregunta al departamento de informática cuáles son en tu trabajo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.p': "Me voy un momento. Bloqueo la pantalla.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.s': "Tu encargado te pide tu itsme y tu contraseña para arreglar rápido tus papeles. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o1': "Dices que no, y entras tú mientras te ayuda.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o2': "Se los das esta vez, porque es tu jefe.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o3': "Los escribes en un papel, para que los use luego.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.w': "Con tu itsme, alguien puede ver y cambiar tus impuestos, tus prestaciones y tus papeles de salud. Es solo para ti. Puedes entrar tú y dejar que alguien te ayude.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pt: Gloss = {
     'be.s.login.3': "Não dou o meu código itsme a ninguém.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.login': "O teu acesso é só teu", // nieuw, nalezen
-    'be.c.login.b': "A tua palavra-passe e o teu itsme são só para ti. Não os dês a ninguém, nem ao teu empregador nem a um colega. Num computador partilhado, termina sempre a sessão quando acabares. Vais sair um momento? Bloqueia o ecrã. Esqueceste-te da palavra-passe? Pede uma nova ao departamento de informática (ICT-afdeling). As regras dos computadores são diferentes em cada empresa: pergunta ao departamento de informática quais são as regras onde trabalhas.", // nieuw, nalezen
-    'be.c.login.p': "Vou sair um momento. Vou bloquear o ecrã.", // nieuw, nalezen
-    'be.c.login.s': "O teu chefe pede o teu itsme e a tua palavra-passe para tratar depressa dos teus papéis. O que fazes?", // nieuw, nalezen
-    'be.c.login.o1': "Dizes que não, e entras tu enquanto ele ajuda.", // nieuw, nalezen
-    'be.c.login.o2': "Dás desta vez, porque é o teu chefe.", // nieuw, nalezen
-    'be.c.login.o3': "Escreves num papel, para ele usar mais tarde.", // nieuw, nalezen
-    'be.c.login.w': "Com o teu itsme, alguém pode ver e mudar os teus impostos, subsídios e papéis de saúde. É só para ti. Podes entrar tu e deixar alguém ajudar-te.", // nieuw, nalezen
+    'be.c.login': "O teu acesso é só teu", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.b': "A tua palavra-passe e o teu itsme são só para ti. Não os dês a ninguém, nem ao teu empregador nem a um colega. Num computador partilhado, termina sempre a sessão quando acabares. Vais sair um momento? Bloqueia o ecrã. Esqueceste-te da palavra-passe? Pede uma nova ao departamento de informática (ICT-afdeling). As regras dos computadores são diferentes em cada empresa: pergunta ao departamento de informática quais são as regras onde trabalhas.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.p': "Vou sair um momento. Vou bloquear o ecrã.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.s': "O teu chefe pede o teu itsme e a tua palavra-passe para tratar depressa dos teus papéis. O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o1': "Dizes que não, e entras tu enquanto ele ajuda.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o2': "Dás desta vez, porque é o teu chefe.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o3': "Escreves num papel, para ele usar mais tarde.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.w': "Com o teu itsme, alguém pode ver e mudar os teus impostos, subsídios e papéis de saúde. É só para ti. Podes entrar tu e deixar alguém ajudar-te.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -149,14 +149,14 @@ export const fr: Gloss = {
 
 export const de: Gloss = {
     'be.s.login.3': "Meinen itsme-Code gebe ich niemandem.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.login': "Dein Login gehört nur dir", // nieuw, nalezen
-    'be.c.login.b': "Dein Passwort und deine itsme sind nur für dich. Gib sie niemandem, auch nicht deinem Arbeitgeber oder einem Kollegen. An einem gemeinsamen Computer logg dich immer aus, wenn du fertig bist. Gehst du kurz weg? Sperr deinen Bildschirm. Passwort vergessen? Frag die IT-Abteilung (ICT-afdeling) nach einem neuen. Die Regeln für Computer sind in jeder Firma anders: Frag die IT-Abteilung, welche Regeln bei dir gelten.", // nieuw, nalezen
-    'be.c.login.p': "Ich gehe kurz weg. Ich sperre meinen Bildschirm.", // nieuw, nalezen
-    'be.c.login.s': "Dein Vorgesetzter fragt nach deiner itsme und deinem Passwort, um deine Papiere schnell zu erledigen. Was machst du?", // nieuw, nalezen
-    'be.c.login.o1': "Du sagst Nein und loggst dich selbst ein, während er hilft.", // nieuw, nalezen
-    'be.c.login.o2': "Du gibst sie ihm dieses eine Mal, weil er dein Chef ist.", // nieuw, nalezen
-    'be.c.login.o3': "Du schreibst sie auf einen Zettel, damit er sie später nutzt.", // nieuw, nalezen
-    'be.c.login.w': "Mit deiner itsme kann jemand deine Steuern, Leistungen und Gesundheitsdaten sehen und ändern. Sie ist nur für dich. Du kannst dich selbst einloggen und dir dabei helfen lassen.", // nieuw, nalezen
+    'be.c.login': "Dein Login gehört nur dir", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.b': "Dein Passwort und deine itsme sind nur für dich. Gib sie niemandem, auch nicht deinem Arbeitgeber oder einem Kollegen. Logg dich an einem gemeinsamen Computer immer aus, wenn du fertig bist. Gehst du kurz weg? Sperr deinen Bildschirm. Passwort vergessen? Frag die IT-Abteilung (ICT-afdeling) nach einem neuen. Die Regeln für Computer sind in jeder Firma anders: Frag die IT-Abteilung, welche Regeln bei dir gelten.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.login.p': "Ich gehe kurz weg. Ich sperre meinen Bildschirm.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.s': "Dein Vorgesetzter fragt nach deiner itsme und deinem Passwort, um deine Papiere schnell zu erledigen. Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o1': "Du sagst Nein und loggst dich selbst ein, während er hilft.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o2': "Du gibst sie ihm dieses eine Mal, weil er dein Chef ist.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o3': "Du schreibst sie auf einen Zettel, damit er sie später nutzen kann.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.login.w': "Mit deiner itsme kann jemand deine Steuern, Leistungen und Gesundheitsdaten sehen und ändern. Sie ist nur für dich. Du kannst dich selbst einloggen und dir dabei helfen lassen.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 /** Somali (so): to be translated, like `de` above. */

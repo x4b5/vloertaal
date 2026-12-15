@@ -23,7 +23,7 @@ const t: CultureTranslation = {
     'c.je.w': '"Zeg maar jij" é simpático: ela quer menos distância. Em muitos locais de trabalho nos Países Baixos é normal dizer "jij" ao chefe.',
     'c.names': 'Nomes próprios e um aperto de mão',
     'c.names.b': 'No primeiro dia, dá um aperto de mão curto, olha para a pessoa e diz o teu primeiro nome. Os colegas e os chefes costumam tratar-se pelo primeiro nome.',
-    'c.names.p': 'Olá, sou Henk. Sou novo aqui.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.names.p': 'Olá, sou Henk. Sou novo aqui.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.names.s': 'Um colega vem ter contigo: "Hoi, ik ben Mark." O que fazes?',
     'c.names.o1': 'Dás-lhe a mão e dizes o teu nome.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.names.o2': 'Acenas com a cabeça, sorris e esperas que te façam perguntas.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -86,22 +86,22 @@ const t: CultureTranslation = {
     'c.notyet.o3': 'Dizes "ja" e esperas que corra bem.',
     'c.notyet.w': 'Um empilhador sem formação é perigoso, para ti e para os outros. Pedir formação ou outro trabalho é normal, também quando há muito trabalho.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift': "Pesado demais? Pede ajuda", // nieuw, nalezen
-    'c.lift.b': "Levantar mal é uma causa frequente de dores de costas no trabalho. Dobra os joelhos, mantém as costas direitas e a carga perto de ti. Não rodes o tronco: vira-te com os pés. Não há nenhum peso que seja sempre seguro: também uma caixa leve pode magoar-te as costas se a levantares muitas vezes. Pesado ou grande demais? Usa um carrinho ou outra ajuda mecânica, ou levanta com outra pessoa. A empresa tem de te dar ajudas mecânicas quando for preciso e explicar-te como levantar.", // nieuw, nalezen
-    'c.lift.p': { m: "Isto é pesado demais para mim sozinho. Quem me ajuda um momento?", f: "Isto é pesado demais para mim sozinha. Quem me ajuda um momento?", x: "Isto é pesado demais para uma pessoa só. Quem me ajuda um momento?" }, // nieuw, nalezen
-    'c.lift.s': "Uma caixa pesada tem de ir para uma prateleira alta. Estás com pressa e não está ninguém por perto. O que fazes?", // nieuw, nalezen
-    'c.lift.o1': "Esperas por um colega, ou usas um banquinho ou um aparelho de elevação.", // nieuw, nalezen
-    'c.lift.o2': "Levantas sem ajuda, depressa: é só uma caixa.", // nieuw, nalezen
-    'c.lift.o3': "Empurras a caixa para cima, por cima da cabeça.", // nieuw, nalezen
-    'c.lift.w': "Levantar mal uma só vez pode magoar-te as costas durante semanas. Esperar um minuto por ajuda é mais rápido do que ficar de baixa.", // nieuw, nalezen
-    'c.nearmiss': "Comunicar não é chibar-se", // nieuw, nalezen
-    'c.nearmiss.b': "Muitas empresas querem saber de todos os quase-acidentes: quando quase correu mal, mas ninguém se magoou. Dizes ao teu chefe, ou preenches um formulário ou uma app. Não se trata de culpar ninguém. A empresa quer saber o que pode correr mal, para o resolver antes de alguém se magoar. Primeiro avisa as pessoas que estão perto. Depois comunica.", // nieuw, nalezen
-    'c.nearmiss.p': "Onde posso comunicar um quase-acidente?", // nieuw, nalezen
-    'c.nearmiss.s': "Um colega tropeça num fio e quase cai. Ele ri-se: \"Niks aan de hand.\" O que fazes?", // nieuw, nalezen
-    'c.nearmiss.o1': "Arrumas o fio e dizes ao teu chefe.", // nieuw, nalezen
-    'c.nearmiss.o2': "Ris-te com ele: ninguém se magoou.", // nieuw, nalezen
-    'c.nearmiss.o3': "Dizes ao patrão que o teu colega anda distraído.", // nieuw, nalezen
-    'c.nearmiss.w': "Da próxima vez, alguém pode mesmo cair. A comunicação é sobre o fio, não sobre o teu colega: assim a empresa pode tornar o sítio seguro.", // nieuw, nalezen
+    'c.lift': "Pesado demais? Pede ajuda", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.b': "Levantar mal é uma causa frequente de dores de costas no trabalho. Dobra os joelhos, mantém as costas direitas e a carga perto de ti. Não rodes o tronco: vira-te com os pés. Não há nenhum peso que seja sempre seguro: mesmo uma caixa leve pode magoar-te as costas se a levantares muitas vezes. Pesado ou grande demais? Usa um carrinho ou outra ajuda mecânica, ou levanta com outra pessoa. A empresa tem de te dar ajudas mecânicas quando for preciso e explicar-te como levantar.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.lift.p': { m: "Isto é pesado demais para mim sozinho. Quem me ajuda um momento?", f: "Isto é pesado demais para mim sozinha. Quem me ajuda um momento?", x: "Isto é pesado demais para uma pessoa só. Quem me ajuda um momento?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.s': "Uma caixa pesada tem de ir para uma prateleira alta. Estás com pressa e não está ninguém por perto. O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o1': "Esperas por um colega, ou usas um banquinho ou um aparelho de elevação.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o2': "Levantas sem ajuda, depressa: é só uma caixa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o3': "Empurras a caixa para cima, por cima da cabeça.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.w': "Levantar mal uma só vez pode magoar-te as costas durante semanas. Esperar um minuto por ajuda é mais rápido do que ficar de baixa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss': "Comunicar não é chibar-se", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.b': "Muitas empresas querem saber de todos os quase-acidentes: quando quase correu mal, mas ninguém se magoou. Dizes ao teu chefe, ou preenches um formulário ou uma app. Não se trata de culpar ninguém. A empresa quer saber o que pode correr mal, para o resolver antes de alguém se magoar. Primeiro avisa as pessoas que estão perto. Depois comunica.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.p': "Onde posso comunicar um quase-acidente?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.s': "Um colega tropeça num fio e quase cai. Ele ri-se: \"Niks aan de hand.\" O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o1': "Arrumas o fio e dizes ao teu chefe.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o2': "Ris-te com ele: ninguém se magoou.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o3': "Dizes ao patrão que o teu colega anda distraído.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.w': "Da próxima vez, alguém pode mesmo cair. A comunicação é sobre o fio, não sobre o teu colega: assim a empresa pode tornar o sítio seguro.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct': 'Direto não é mal-educado',
     'c.direct.b': 'Os colegas nos Países Baixos dizem muitas vezes as coisas de forma muito direta, como "Dat is fout" ou "Doe het zo". Normalmente não o fazem por mal. Tu também podes falar de forma direta, desde que fales com simpatia.',
     'c.direct.p': 'Está bem, então como se faz?',
@@ -115,7 +115,7 @@ const t: CultureTranslation = {
     'c.limits.p': 'Esta caixa é pesada demais. Podes ajudar um momento?',
     'c.limits.s': 'Tens de levantar uma caixa que é pesada demais para ti. O que fazes?',
     'c.limits.o1': 'Pedes ajuda a um colega ou usas um carrinho.',
-    'c.limits.o2': { m: 'Levantas na mesma, para ninguém pensar que és fraco.', f: 'Levantas na mesma, para ninguém pensar que és fraca.', x: 'Levantas na mesma, para ninguém pensar que te falta força.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.limits.o2': { m: 'Levantas na mesma, para ninguém pensar que és fraco.', f: 'Levantas na mesma, para ninguém pensar que és fraca.', x: 'Levantas na mesma, para ninguém pensar que te falta força.' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.limits.o3': 'Deixas a caixa ali e não dizes nada.',
     'c.limits.w': 'Pedir ajuda é trabalho de equipa normal. Umas costas magoadas custam muito mais do que um minuto de ajuda.',
     'c.time': 'A horas quer dizer um pouco antes',
@@ -139,7 +139,7 @@ const t: CultureTranslation = {
     'c.speakup.p': 'Há uma coisa que me incomoda. Podemos falar um momento?',
     'c.speakup.s': 'Um colega deixa sempre o trabalho pesado para ti. Isso incomoda-te. O que fazes?',
     'c.speakup.o1': 'Dizes ao colega o que te incomoda.', // nagelezen (2e lezing) // nagelezen AI 22 nov
-    'c.speakup.o2': { m: 'Ficas calado e cada vez mais zangado.', f: 'Ficas calada e cada vez mais zangada.', x: 'Não dizes nada e a tua raiva vai crescendo.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.speakup.o2': { m: 'Ficas calado e cada vez mais zangado.', f: 'Ficas calada e cada vez mais zangada.', x: 'Não dizes nada e a tua raiva vai crescendo.' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.speakup.o3': 'Queixas-te dele a todos os outros colegas.',
     'c.speakup.w': 'Os colegas nos Países Baixos costumam preferir ouvir as coisas diretamente. Dizer cedo e com calma mantém a boa relação.',
     'c.no': '"Afspraak is afspraak"',
@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'Acabei esta tarefa.',
     's.task.3': 'Pode mostrar outra vez?',
     'd.task.q': 'Já acabaste?',
-    'd.task.a': 'Quase. Preciso de mais cinco minutos.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'd.task.a': 'Quase. Preciso de mais cinco minutos.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.clear': 'Curto e claro', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'curto, breve', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'claro', // nieuw, nalezen // nagelezen AI 28 nov
@@ -255,35 +255,35 @@ const t: CultureTranslation = {
     'w.bedoelen': 'querer dizer', // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': 'então (para confirmar o que ouviste)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': 'continuar a perguntar (até ficar claro)', // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': 'Então primeiro tenho de contar as caixas e depois embalar?', // nieuw, nalezen (taalregels 12 dec 2026)
+    's.listen.1': 'Então primeiro tenho de contar as caixas e depois embalar?', // nieuw, nalezen // nagelezen AI 15 dec
     's.listen.2': 'O que queres dizer com essa palavra?', // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': 'Desculpa, acaba de falar.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': 'Amanhã já começas às quatro.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': 'A sério? Ou era uma piada?', // nieuw, nalezen // nagelezen AI 28 nov
-    'l.bodylang': "Linguagem corporal", // nieuw, nalezen
-    'w.handgeven': "apertar a mão, dar um aperto de mão", // nieuw, nalezen
-    'w.knikken': "acenar com a cabeça", // nieuw, nalezen
-    'w.glimlachen': "sorrir", // nieuw, nalezen
-    'w.armenoverelkaar': "os braços cruzados", // nieuw, nalezen
-    'w.serieus': "sério (uma cara séria)", // nieuw, nalezen
-    'w.lichaamstaal': "a linguagem corporal", // nieuw, nalezen
-    's.bodylang.1': "Olho para ti, porque estou a ouvir.", // nieuw, nalezen
-    's.bodylang.2': { m: "Tenho um ar sério, mas não estou zangado.", f: "Tenho um ar sério, mas não estou zangada.", x: "Tenho um ar sério, mas não me zanguei." }, // nieuw, nalezen
-    's.bodylang.3': "Aperto-lhe a mão e digo o meu nome.", // nieuw, nalezen
-    'd.bodylang.q': { m: "Estás zangado?", f: "Estás zangada?", x: "Zangaste-te?" }, // nieuw, nalezen
-    'd.bodylang.a': "Não, nada disso. Só estou a pensar.", // nieuw, nalezen
-    'l.handsigns': "Gestos no trabalho", // nieuw, nalezen
-    'w.gebaar': "o gesto, o sinal", // nieuw, nalezen
-    'w.duimomhoog': "o polegar para cima (ok, tudo bem)", // nieuw, nalezen
-    'w.zwaaien': "acenar (com a mão)", // nieuw, nalezen
-    'w.verstaan': "ouvir (o que alguém diz)", // nieuw, nalezen
-    'w.omhoog': "para cima", // nieuw, nalezen
-    'w.omlaag': "para baixo", // nieuw, nalezen
-    's.handsigns.1': "Aqui há muito barulho. Falamos por gestos.", // nieuw, nalezen
-    's.handsigns.2': "Não te ouço. Podes mostrar?", // nieuw, nalezen
-    's.handsigns.3': "Mão levantada é stop. Polegar para cima é: tudo bem.", // nieuw, nalezen
-    'd.handsigns.q': "Que gestos usam aqui?", // nieuw, nalezen
-    'd.handsigns.a': "Mão levantada é stop. O resto mostro-te já a seguir.", // nieuw, nalezen
+    'l.bodylang': "Linguagem corporal", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handgeven': "apertar a mão, dar um aperto de mão", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knikken': "acenar com a cabeça", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.glimlachen': "sorrir", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.armenoverelkaar': "os braços cruzados", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.serieus': "sério (uma cara séria)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lichaamstaal': "a linguagem corporal", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.1': "Olho para ti, porque estou a ouvir.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.2': { m: "Tenho um ar sério, mas não estou zangado.", f: "Tenho um ar sério, mas não estou zangada.", x: "Tenho um ar sério, mas não me zanguei." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.3': "Aperto-lhe a mão e digo o meu nome.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.q': { m: "Estás zangado?", f: "Estás zangada?", x: "Zangaste-te?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.a': "Não, nada disso. Só estou a pensar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handsigns': "Gestos no trabalho", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebaar': "o gesto, o sinal", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.duimomhoog': "o polegar para cima (ok, tudo bem)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zwaaien': "acenar (com a mão)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verstaan': "ouvir (o que alguém diz)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omhoog': "para cima", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlaag': "para baixo", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.1': "Aqui há muito barulho. Falamos por gestos.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.2': "Não te ouço. Podes mostrar?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.3': "Mão levantada é stop. Polegar para cima é: tudo bem.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.q': "Que gestos usam aqui?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a': "Mão levantada é stop. O resto mostro-te já a seguir.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.calm': 'Manter a calma', // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': 'pensar (em alguma coisa)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': 'respirar', // nieuw, nalezen // nagelezen AI 28 nov
@@ -336,22 +336,22 @@ const t: CultureTranslation = {
     'c.listen.o2': 'Começas logo a falar, para não te esqueceres.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': 'Dizes que sim a tudo e não perguntas nada.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': 'Quando ela acaba, conheces a tarefa toda. Repetir mostra que ouviste, e ela ainda te pode corrigir.', // nieuw, nalezen // nagelezen AI 22 nov
-    'c.bodylang': "O teu corpo também fala", // nieuw, nalezen
-    'c.bodylang.b': "Aqui, um aperto de mão curto e um sorriso são um cumprimento normal. Olha para a pessoa que fala contigo: isso mostra que estás a ouvir. Acenar com a cabeça quer dizer \"estou a ouvir-te\". Não quer dizer \"percebo\". Tens dúvidas? Diz isso. Braços cruzados ou uma cara séria normalmente não querem dizer que alguém está zangado. Talvez a pessoa tenha frio, esteja cansada ou esteja a pensar. Tens dúvidas? Pergunta: \"Is er iets?\" Quando falam, as pessoas costumam ficar mais ou menos à distância de um braço.", // nieuw, nalezen
-    'c.bodylang.p': "Estou a acenar com a cabeça, mas ainda não percebo.", // nieuw, nalezen
-    'c.bodylang.s': "Um colega está de braços cruzados e não sorri. Está zangado contigo? O que fazes?", // nieuw, nalezen
-    'c.bodylang.o1': "Perguntas: \"Is er iets?\"", // nieuw, nalezen
-    'c.bodylang.o2': "Ficas longe dele o dia todo.", // nieuw, nalezen
-    'c.bodylang.o3': "Devolves-lhe um olhar zangado.", // nieuw, nalezen
-    'c.bodylang.w': "Braços cruzados e uma cara séria muitas vezes não querem dizer nada. Talvez ele tenha frio ou esteja a pensar. Se perguntares, ficas a saber.", // nieuw, nalezen
-    'c.handsigns': "Falar com as mãos", // nieuw, nalezen
-    'c.handsigns.b': "Onde há muito barulho, ou quando usas proteção auditiva, as pessoas falam com as mãos. Uma mão aberta levantada quer dizer stop. Uma mão que acena na tua direção quer dizer vem. Uma mão espalmada que desce devagar quer dizer mais devagar. Um polegar para cima quer dizer ok, tudo bem. Uma mão atrás da orelha quer dizer: não te ouço. Em alguns países, o polegar para cima é falta de educação. Aqui quer dizer: bem. Cada local de trabalho pode ter os seus próprios gestos, por exemplo para a grua. Pergunta que gestos se usam aqui. Não sabes o que quer dizer um gesto? Para, e pergunta.", // nieuw, nalezen
-    'c.handsigns.p': "Que gesto quer dizer stop?", // nieuw, nalezen
-    'c.handsigns.s': "Um condutor de empilhador levanta uma mão aberta na tua direção. O que fazes?", // nieuw, nalezen
-    'c.handsigns.o1': "Paras e esperas.", // nieuw, nalezen
-    'c.handsigns.o2': "Acenas de volta e continuas a andar.", // nieuw, nalezen
-    'c.handsigns.o3': "Passas depressa, para sair do caminho.", // nieuw, nalezen
-    'c.handsigns.w': "Uma mão aberta levantada quer dizer stop. O condutor pode ver uma coisa que tu não vês. Espera até te fazer sinal de que podes avançar.", // nieuw, nalezen
+    'c.bodylang': "O teu corpo também fala", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.b': "Aqui, um aperto de mão curto e um sorriso são um cumprimento normal. Olha para a pessoa que fala contigo: isso mostra que estás a ouvir. Acenar com a cabeça quer dizer \"estou a ouvir-te\". Não quer dizer \"percebo\". Tens dúvidas? Diz isso. Braços cruzados ou uma cara séria normalmente não querem dizer que alguém está zangado. Talvez a pessoa tenha frio, esteja cansada ou esteja a pensar. Tens dúvidas? Pergunta: \"Is er iets?\" Quando falam, as pessoas costumam ficar mais ou menos à distância de um braço.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.p': "Estou a acenar com a cabeça, mas ainda não percebo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.s': "Um colega está de braços cruzados e não sorri. Está zangado contigo? O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o1': "Perguntas: \"Is er iets?\"", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o2': "Ficas longe dele o dia todo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o3': "Devolves-lhe um olhar zangado.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.w': "Braços cruzados e uma cara séria muitas vezes não querem dizer nada. Talvez ele tenha frio ou esteja a pensar. Se perguntares, ficas a saber.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns': "Falar com as mãos", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.b': "Onde há muito barulho, ou quando usas proteção auditiva, as pessoas falam com as mãos. Uma mão aberta levantada quer dizer stop. Uma mão que acena na tua direção quer dizer vem. Uma mão espalmada que desce devagar quer dizer mais devagar. Um polegar para cima quer dizer ok, tudo bem. Uma mão atrás da orelha quer dizer: não te ouço. Em alguns países, o polegar para cima é falta de educação. Aqui quer dizer: bem. Cada local de trabalho pode ter os seus próprios gestos, por exemplo para a grua. Pergunta que gestos se usam aqui. Não sabes o que quer dizer um gesto? Para, e pergunta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.p': "Que gesto quer dizer stop?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.s': "Um condutor de empilhador levanta uma mão aberta na tua direção. O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o1': "Paras e esperas.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o2': "Acenas de volta e continuas a andar.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o3': "Passas depressa, para sair do caminho.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.w': "Uma mão aberta levantada quer dizer stop. O condutor pode ver uma coisa que tu não vês. Espera até te fazer sinal de que podes avançar.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.calm': 'Mantém a calma, também quando é difícil', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': 'Toda a gente se zanga às vezes, também no trabalho. Alguém está zangado contigo? Primeiro ouve, e mantém a calma. Não tens de responder logo: "Mag ik even nadenken?" Sentes que te estás a irritar? Respira devagar, e diz: "Kunnen we straks praten?" Depois conversem, quando a calma voltar. Muito trabalho? Pergunta o que tem de ser feito primeiro. Gritar, ameaçar ou empurrar nunca está bem no trabalho. Diz para parar, e avisa o teu chefe (mais nas lições "Respeito por todos" e "Passar dos limites").', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': 'Acho que é um mal-entendido.', // nieuw, nalezen // nagelezen AI 22 nov
@@ -384,7 +384,7 @@ const t: CultureTranslation = {
     'w.kritiek': 'a crítica (o que alguém acha que não está bom)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.normaal': 'normal', // nieuw, nalezen // nagelezen AI 28 nov
     'w.positief': 'positivo (sobre o que corre bem)', // nieuw, nalezen // nagelezen AI 28 nov
-    's.getfeedback.1': { m: 'Obrigado, é bom saber.', f: 'Obrigada, é bom saber.', x: 'Agradeço, é bom saber.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.getfeedback.1': { m: 'Obrigado, é bom saber.', f: 'Obrigada, é bom saber.', x: 'Agradeço, é bom saber.' }, // nieuw, nalezen // nagelezen AI 15 dec
     's.getfeedback.2': 'Podes dar um exemplo?', // nieuw, nalezen // nagelezen AI 28 nov
     's.getfeedback.3': 'O que posso fazer melhor?', // nieuw, nalezen // nagelezen AI 28 nov
     'd.getfeedback.q': 'Posso dar-te algum feedback?', // nieuw, nalezen // nagelezen AI 28 nov

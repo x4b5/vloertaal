@@ -86,22 +86,22 @@ const t: CultureTranslation = {
     'c.notyet.o3': '“Ja” der ve iyi gitmesini umarsın.',
     'c.notyet.w': 'Eğitim almadan forklift kullanmak senin için de başkaları için de tehlikelidir. Eğitim ya da başka iş istemek normaldir, iş yoğun olsa bile.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift': "Çok mu ağır? Yardım iste", // nieuw, nalezen
-    'c.lift.b': "Yanlış kaldırmak, işte bel ağrısının sık görülen bir nedenidir. Dizlerini bük, sırtını düz ve yükü kendine yakın tut. Gövdeni çevirme: ayaklarınla dön. Her zaman güvenli olan bir ağırlık yoktur: hafif bir kutu da sık kaldırırsan beline zarar verebilir. Çok mu ağır ya da çok mu büyük? Taşıma arabası ya da başka bir yardımcı araç kullan veya biriyle birlikte kaldır. Şirket gerektiğinde sana yardımcı araçlar vermek ve nasıl kaldıracağını anlatmak zorundadır.", // nieuw, nalezen
-    'c.lift.p': "Bu, tek başıma kaldıramayacağım kadar ağır. Kim bir saniye yardım edebilir?", // nieuw, nalezen
-    'c.lift.s': "Ağır bir kutunun yüksek bir rafa konması gerekiyor. Acelen var ve yakında kimse yok. Ne yaparsın?", // nieuw, nalezen
-    'c.lift.o1': "Bir iş arkadaşını beklersin ya da küçük bir merdiven ya da kaldırma aracı kullanırsın.", // nieuw, nalezen
-    'c.lift.o2': "Tek başına, hızlıca kaldırırsın: sadece bir kutu.", // nieuw, nalezen
-    'c.lift.o3': "Aşağıdan başının üstüne doğru itersin.", // nieuw, nalezen
-    'c.lift.w': "Tek bir yanlış kaldırma belini haftalarca ağrıtabilir. Yardım için bir dakika beklemek, hastalık iznine çıkmaktan daha hızlıdır.", // nieuw, nalezen
-    'c.nearmiss': "Bildirmek ispiyonlamak değildir", // nieuw, nalezen
-    'c.nearmiss.b': "Birçok şirket her ucuz atlatılan kazayı duymak ister: bir şey neredeyse kötü gittiğinde, ama kimse yaralanmadığında. Amirine söylersin ya da bir form veya uygulama doldurursun. Mesele suçlu bulmak değildir. Şirket neyin ters gidebileceğini bilmek ister, böylece biri yaralanmadan önce bunu düzeltebilir. Önce yakındaki insanları uyar. Sonra bildir.", // nieuw, nalezen
-    'c.nearmiss.p': "Ucuz atlatılan bir kazayı nereye bildirebilirim?", // nieuw, nalezen
-    'c.nearmiss.s': "Bir iş arkadaşın bir kabloya takılıp neredeyse düşüyor. Gülüyor: “Niks aan de hand.” Ne yaparsın?", // nieuw, nalezen
-    'c.nearmiss.o1': "Kabloyu kaldırır ve amirine söylersin.", // nieuw, nalezen
-    'c.nearmiss.o2': "Onunla birlikte gülersin: kimse yaralanmadı.", // nieuw, nalezen
-    'c.nearmiss.o3': "Patrona onun dikkatsiz yürüdüğünü söylersin.", // nieuw, nalezen
-    'c.nearmiss.w': "Bir dahaki sefere biri gerçekten düşebilir. Bildirim kabloyla ilgili, iş arkadaşınla değil: şirket orayı güvenli hale getirebilsin diye.", // nieuw, nalezen
+    'c.lift': "Çok mu ağır? Yardım iste", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.b': "Yanlış kaldırmak, işte bel ağrısının sık görülen bir nedenidir. Dizlerini bük, sırtını düz ve yükü kendine yakın tut. Gövdeni çevirme: ayaklarınla dön. Her zaman güvenli olan bir ağırlık yoktur: hafif bir kutu da sık kaldırırsan beline zarar verebilir. Çok mu ağır ya da çok mu büyük? Taşıma arabası ya da başka bir yardımcı araç kullan veya biriyle birlikte kaldır. Şirket gerektiğinde sana yardımcı araçlar vermek ve nasıl kaldıracağını anlatmak zorundadır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.p': "Bu, tek başıma kaldıramayacağım kadar ağır. Kim bir saniye yardım edebilir?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.s': "Ağır bir kutunun yüksek bir rafa konması gerekiyor. Acelen var ve yakında kimse yok. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o1': "Bir iş arkadaşını beklersin ya da küçük bir merdiven ya da kaldırma aracı kullanırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o2': "Tek başına, hızlıca kaldırırsın: sadece bir kutu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o3': "Aşağıdan başının üstüne doğru itersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.w': "Tek bir yanlış kaldırma belini haftalarca ağrıtabilir. Yardım için bir dakika beklemek, hastalık iznine çıkmaktan daha hızlıdır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss': "Bildirmek ispiyonlamak değildir", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.b': "Birçok şirket her ucuz atlatılan kazayı duymak ister: bir şey neredeyse kötü gittiğinde, ama kimse yaralanmadığında. Amirine söylersin ya da bir form veya uygulama doldurursun. Mesele suçlu bulmak değildir. Şirket neyin ters gidebileceğini bilmek ister, böylece biri yaralanmadan önce bunu düzeltebilir. Önce yakındaki insanları uyar. Sonra bildir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.p': "Ucuz atlatılan bir kazayı nereye bildirebilirim?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.s': "Bir iş arkadaşın bir kabloya takılıp neredeyse düşüyor. Gülüyor: “Niks aan de hand.” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o1': "Kabloyu kaldırır ve amirine söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o2': "Onunla birlikte gülersin: kimse yaralanmadı.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o3': "Patrona onun dikkatsiz yürüdüğünü söylersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.w': "Bir dahaki sefere biri gerçekten düşebilir. Bildirim kabloyla ilgili, iş arkadaşınla değil: şirket orayı güvenli hale getirebilsin diye.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct': 'Açık sözlü olmak kabalık değil',
     'c.direct.b': 'Hollandalı iş arkadaşları çoğu zaman çok açık konuşur, örneğin “Dat is fout” veya “Doe het zo”. Genelde kaba olmak istemezler. Sen de nazik kaldığın sürece açık konuşabilirsin.',
     'c.direct.p': 'Tamam, o zaman nasıl yapmalı?',
@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'Bu işi bitirdim.',
     's.task.3': 'Bir kez daha gösterebilir misiniz?',
     'd.task.q': 'Bitirdin mi?',
-    'd.task.a': 'Neredeyse. Beş dakikaya daha ihtiyacım var.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'd.task.a': 'Neredeyse. Beş dakikaya daha ihtiyacım var.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.clear': 'Kısa ve net', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'kısa', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'net, açık', // nieuw, nalezen // nagelezen AI 28 nov
@@ -256,35 +256,35 @@ const t: CultureTranslation = {
     'w.bedoelen': "kastetmek, demek istemek", // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': "yani (duyduğunu kontrol etmek için)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': "sormaya devam etmek (anlaşılana kadar)", // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': "Yani önce kutuları saymam, sonra paketlemem gerekiyor, öyle mi?", // nieuw, nalezen (taalregels 12 dec 2026)
+    's.listen.1': "Yani önce kutuları saymam, sonra paketlemem gerekiyor, öyle mi?", // nieuw, nalezen // nagelezen AI 15 dec
     's.listen.2': "O kelimeyle ne demek istiyorsun?", // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': "Pardon, sen sözünü bitir.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': "Yarın daha saat dörtte başlıyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': "Gerçekten mi? Yoksa şaka mıydı?", // nieuw, nalezen // nagelezen AI 28 nov
-    'l.bodylang': "Beden dili", // nieuw, nalezen
-    'w.handgeven': "el sıkışmak", // nieuw, nalezen
-    'w.knikken': "başını sallamak (onaylamak için)", // nieuw, nalezen
-    'w.glimlachen': "gülümsemek", // nieuw, nalezen
-    'w.armenoverelkaar': "kollar kavuşturulmuş", // nieuw, nalezen
-    'w.serieus': "ciddi (ciddi bir yüz)", // nieuw, nalezen
-    'w.lichaamstaal': "beden dili", // nieuw, nalezen
-    's.bodylang.1': "Sana bakıyorum, çünkü dinliyorum.", // nieuw, nalezen
-    's.bodylang.2': "Ciddi görünüyorum ama kızgın değilim.", // nieuw, nalezen
-    's.bodylang.3': "Onunla el sıkışıyorum ve adımı söylüyorum.", // nieuw, nalezen
-    'd.bodylang.q': "Kızgın mısın?", // nieuw, nalezen
-    'd.bodylang.a': "Yok, hiç değil. Sadece biraz düşünüyorum.", // nieuw, nalezen
-    'l.handsigns': "İş yerinde el işaretleri", // nieuw, nalezen
-    'w.gebaar': "el işareti, jest", // nieuw, nalezen
-    'w.duimomhoog': "başparmak yukarı (tamam, her şey yolunda)", // nieuw, nalezen
-    'w.zwaaien': "el sallamak", // nieuw, nalezen
-    'w.verstaan': "duymak (birinin ne dediğini)", // nieuw, nalezen
-    'w.omhoog': "yukarı", // nieuw, nalezen
-    'w.omlaag': "aşağı", // nieuw, nalezen
-    's.handsigns.1': "Burası çok gürültülü. El işaretleriyle konuşuyoruz.", // nieuw, nalezen
-    's.handsigns.2': "Seni duyamıyorum. Gösterebilir misin?", // nieuw, nalezen
-    's.handsigns.3': "Kaldırılmış el: dur. Başparmak yukarı: her şey yolunda.", // nieuw, nalezen
-    'd.handsigns.q': "Burada hangi el işaretlerini kullanıyorsunuz?", // nieuw, nalezen
-    'd.handsigns.a': "Kaldırılmış el: dur. Gerisini birazdan göstereceğim.", // nieuw, nalezen
+    'l.bodylang': "Beden dili", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handgeven': "el sıkışmak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knikken': "başını sallamak (onaylamak için)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.glimlachen': "gülümsemek", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.armenoverelkaar': "kollar kavuşturulmuş", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.serieus': "ciddi (ciddi bir yüz)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lichaamstaal': "beden dili", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.1': "Sana bakıyorum, çünkü dinliyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.2': "Ciddi görünüyorum ama kızgın değilim.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.3': "Onunla el sıkışıyorum ve adımı söylüyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.q': "Kızgın mısın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.a': "Yok, hiç değil. Sadece biraz düşünüyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handsigns': "İş yerinde el işaretleri", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebaar': "el işareti, jest", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.duimomhoog': "başparmak yukarı (tamam, her şey yolunda)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zwaaien': "el sallamak", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verstaan': "duymak (birinin ne dediğini)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omhoog': "yukarı", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlaag': "aşağı", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.1': "Burası çok gürültülü. El işaretleriyle konuşuyoruz.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.2': "Seni duyamıyorum. Gösterebilir misin?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.3': "Kaldırılmış el: dur. Başparmak yukarı: her şey yolunda.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.q': "Burada hangi el işaretlerini kullanıyorsunuz?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a': "Kaldırılmış el: dur. Gerisini birazdan göstereceğim.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.calm': "Sakin kalmak", // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': "düşünmek (bir şey hakkında)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': "nefes almak", // nieuw, nalezen // nagelezen AI 28 nov
@@ -337,22 +337,22 @@ const t: CultureTranslation = {
     'c.listen.o2': "Unutmamak için hemen konuşmaya başlarsın.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': "Her şeye başını sallarsın ve hiçbir şey sormazsın.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': "Sözünü bitirdiğinde işin tamamını bilirsin. Tekrar söylemek dinlediğini gösterir, o da seni hâlâ düzeltebilir.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.bodylang': "Bedenin de konuşur", // nieuw, nalezen
-    'c.bodylang.b': "Burada kısa bir el sıkışma ve bir gülümseme normal bir selamlaşmadır. Seninle konuşan kişiye bak: bu, dinlediğini gösterir. Başını sallamak “seni duyuyorum” demektir. Bu, “anladım” demek değildir. Emin değil misin? Söyle. Kavuşturulmuş kollar veya ciddi bir yüz genelde birinin kızgın olduğu anlamına gelmez. Belki üşüyordur, yorgundur ya da düşünüyordur. Emin değil misin? Sor: “Is er iets?” Konuşurken insanlar genelde aralarında yaklaşık bir kol boyu mesafe bırakır.", // nieuw, nalezen
-    'c.bodylang.p': "Başımı sallıyorum ama henüz anlamadım.", // nieuw, nalezen
-    'c.bodylang.s': "Bir iş arkadaşın kollarını kavuşturmuş duruyor ve gülümsemiyor. Sana mı kızgın? Ne yaparsın?", // nieuw, nalezen
-    'c.bodylang.o1': "Sorarsın: “Is er iets?”", // nieuw, nalezen
-    'c.bodylang.o2': "Bütün gün ondan uzak durursun.", // nieuw, nalezen
-    'c.bodylang.o3': "Sen de ona kızgın kızgın bakarsın.", // nieuw, nalezen
-    'c.bodylang.w': "Kavuşturulmuş kollar ve ciddi bir yüz çoğu zaman hiçbir şey ifade etmez. Belki üşüyordur ya da düşünüyordur. Sorarsan öğrenirsin.", // nieuw, nalezen
-    'c.handsigns': "Ellerinle konuşmak", // nieuw, nalezen
-    'c.handsigns.b': "Gürültülü yerlerde ya da kulak koruyucu taktığında insanlar elleriyle konuşur. Yukarı kaldırılmış açık bir el dur demektir. Sana doğru sallanan bir el gel demektir. Yavaşça aşağı inen düz bir el daha yavaş demektir. Yukarı kalkmış başparmak tamam, her şey yolunda demektir. Kulağın arkasında tutulan bir el şu demektir: seni duyamıyorum. Bazı ülkelerde yukarı kalkmış başparmak kaba bir harekettir. Burada anlamı: iyi. Her iş yerinin kendi işaretleri olabilir, örneğin vinç için. Burada hangi işaretlerin kullanıldığını sor. Bir işaretin ne anlama geldiğinden emin değil misin? Dur ve sor.", // nieuw, nalezen
-    'c.handsigns.p': "Hangi el işareti dur demek?", // nieuw, nalezen
-    'c.handsigns.s': "Bir forklift şoförü açık elini sana doğru kaldırıyor. Ne yaparsın?", // nieuw, nalezen
-    'c.handsigns.o1': "Durur ve beklersin.", // nieuw, nalezen
-    'c.handsigns.o2': "Sen de el sallar ve yürümeye devam edersin.", // nieuw, nalezen
-    'c.handsigns.o3': "Hızlıca yanından geçip yoldan çekilirsin.", // nieuw, nalezen
-    'c.handsigns.w': "Yukarı kaldırılmış açık el dur demektir. Şoför senin görmediğin bir şeyi görüyor olabilir. Gidebileceğini gösterene kadar bekle.", // nieuw, nalezen
+    'c.bodylang': "Bedenin de konuşur", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.b': "Burada kısa bir el sıkışma ve bir gülümseme normal bir selamlaşmadır. Seninle konuşan kişiye bak: bu, dinlediğini gösterir. Başını sallamak “seni duyuyorum” demektir. Bu, “anladım” demek değildir. Emin değil misin? Söyle. Kavuşturulmuş kollar veya ciddi bir yüz genelde birinin kızgın olduğu anlamına gelmez. Belki üşüyordur, yorgundur ya da düşünüyordur. Emin değil misin? Sor: “Is er iets?” Konuşurken insanlar genelde aralarında yaklaşık bir kol boyu mesafe bırakır.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.p': "Başımı sallıyorum ama henüz anlamadım.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.s': "Bir iş arkadaşın kollarını kavuşturmuş duruyor ve gülümsemiyor. Sana mı kızgın? Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o1': "Sorarsın: “Is er iets?”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o2': "Bütün gün ondan uzak durursun.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o3': "Sen de ona kızgın kızgın bakarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.w': "Kavuşturulmuş kollar ve ciddi bir yüz çoğu zaman hiçbir şey ifade etmez. Belki üşüyordur ya da düşünüyordur. Sorarsan öğrenirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns': "Ellerinle konuşmak", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.b': "Gürültülü yerlerde ya da kulak koruyucu taktığında insanlar elleriyle konuşur. Yukarı kaldırılmış açık bir el dur demektir. Sana doğru sallanan bir el gel demektir. Yavaşça aşağı inen düz bir el daha yavaş demektir. Yukarı kalkmış başparmak tamam, her şey yolunda demektir. Kulağın arkasında tutulan bir el şu demektir: seni duyamıyorum. Bazı ülkelerde yukarı kalkmış başparmak kaba bir harekettir. Burada anlamı: iyi. Her iş yerinin kendi işaretleri olabilir, örneğin vinç için. Burada hangi işaretlerin kullanıldığını sor. Bir işaretin ne anlama geldiğinden emin değil misin? Dur ve sor.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.p': "Hangi el işareti dur demek?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.s': "Bir forklift şoförü açık elini sana doğru kaldırıyor. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o1': "Durur ve beklersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o2': "Sen de el sallar ve yürümeye devam edersin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o3': "Hızlıca yanından geçip yoldan çekilirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.w': "Yukarı kaldırılmış açık el dur demektir. Şoför senin görmediğin bir şeyi görüyor olabilir. Gidebileceğini gösterene kadar bekle.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.calm': "Zor olsa da sakin kal", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': "Herkes bazen sinirlenir, işte de. Biri sana mı kızgın? Önce dinle ve sakin kal. Hemen cevap vermek zorunda değilsin: “Mag ik even nadenken?” Sen de mi sinirleniyorsun? Yavaşça nefes al ve şöyle de: “Kunnen we straks praten?” Sonra ikiniz de sakin olduğunuzda konuşun. Çok mu yoğun? Önce neyin yapılması gerektiğini sor. Bağırmak, tehdit etmek veya itmek işte asla kabul edilmez. Dur de ve amirine söyle (daha fazlası “Herkese saygı” ve “Sınırı aşmak” derslerinde).", // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': "Bence bu bir yanlış anlaşılma.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -500,7 +500,7 @@ const t: CultureTranslation = {
     'c.roster': "Çalışma planına her gün bak", // nieuw, nalezen // nagelezen AI 28 nov
     'c.roster.b': "Çalışma planı değişebilir, son anda bile. Ona her gün bak, uygulamada ya da panoda. Bir değişiklik mi görüyorsun? Gelebileceğini kontrol et. Bir gün çalışamıyor musun? Bunu erken söyle, o gün değil. Bir vardiyayı değiştirmek mi istiyorsun? Önce amirine sor: birçok şirketin bunun için bir kuralı vardır. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.roster.p': "Cumartesi çalışamam. Değiştirebilir miyim?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.roster.s': "Çalışma planın değişti. Şimdi cumartesi çalışman gerekiyor, ama o gün çalışamıyorsun. Ne yaparsın?", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.roster.s': "Çalışma planın değişti. Şimdi cumartesi çalışman gerekiyor, ama o gün çalışamıyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
     'c.roster.o1': "Bugün amirine söyler ve vardiyayı değiştirmeyi istersin.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.roster.o2': "Hiçbir şey söylemez ve cumartesi evde kalırsın.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.roster.o3': "Bir iş arkadaşından gitmesini ister ve kimseye söylemezsin.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -533,7 +533,7 @@ const t: CultureTranslation = {
     // four new lessons (27 November 2026).
     'l.appraisal': "Performans görüşmesi", // nieuw, nalezen // nagelezen AI 28 nov
     'w.functioneringsgesprek': "performans görüşmesi (amirinle işinin nasıl gittiği ve ne öğrenmek istediğin hakkında bir konuşma)", // nieuw, nalezen // nagelezen AI 28 nov
-    'w.beoordelingsgesprek': "değerlendirme görüşmesi (amirinin işini değerlendirdiği bir konuşma)", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'w.beoordelingsgesprek': "değerlendirme görüşmesi (amirinin işini değerlendirdiği bir konuşma)", // nieuw, nalezen // nagelezen AI 15 dec
     'w.voorbereiden': "hazırlamak (bir şeye hazırlanmak)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.goedgaan': "iyi gitmek", // nieuw, nalezen // nagelezen AI 28 nov
     'w.doel': "hedef (ulaşmak istediğin şey)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -544,7 +544,7 @@ const t: CultureTranslation = {
     'd.appraisal.q': "Gelecek yıl için hedefin ne?", // nieuw, nalezen // nagelezen AI 28 nov
     'd.appraisal.a': "Forklift sertifikamı almak istiyorum.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.appraisal': "Görüşmen: hazırlan, oku", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.appraisal.b': "Birçok şirkette yılda bir ya da iki kez işin hakkında bir görüşme yapılır. Performans görüşmesinde (functioneringsgesprek) birlikte konuşursunuz: neyin iyi gittiği, neyin daha iyi olabileceği ve ne öğrenmek istediğin. Değerlendirme görüşmesinde (beoordelingsgesprek) amirin işini değerlendirir. Bu, maaşın ya da yeni bir sözleşme için önemli olabilir. Görüşmeye hazırlan: neyin iyi gittiğini, neyin zor olduğunu ve ne öğrenmek istediğini yaz. Bir kurs ya da eğitim isteyebilirsin. Sonunda anlaşmalar (afspraken) yaparsınız, çoğu zaman kısa bir raporda. İmzalamadan önce iyice oku ve bir kopya iste. Kabul etmiyor musun? “Voor akkoord” (kabul edildi) diye değil, “voor gezien” (görüldü) diye imzala ve kendi görüşünü yaz. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.appraisal.b': "Birçok şirkette yılda bir ya da iki kez işin hakkında bir görüşme yapılır. Performans görüşmesinde (functioneringsgesprek) birlikte konuşursunuz: neyin iyi gittiği, neyin daha iyi olabileceği ve ne öğrenmek istediğin. Değerlendirme görüşmesinde (beoordelingsgesprek) amirin işini değerlendirir. Bu, maaşın ya da yeni bir sözleşme için önemli olabilir. Görüşmeye hazırlan: neyin iyi gittiğini, neyin zor olduğunu ve ne öğrenmek istediğini yaz. Bir kurs ya da eğitim isteyebilirsin. Sonunda anlaşmalar (afspraken) yaparsınız, çoğu zaman kısa bir raporda. İmzalamadan önce iyice oku ve bir kopya iste. Kabul etmiyor musun? “Voor akkoord” (kabul edildi) diye değil, “voor gezien” (görüldü) diye imzala ve kendi görüşünü yaz. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.appraisal.p': "Görüldü diye imzalıyorum, kabul edildi diye değil.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.appraisal.s': "Değerlendirme görüşmenden sonra imzalaman için raporu alıyorsun. Sence içindeki bir nokta doğru değil. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.appraisal.o1': "“Voor gezien” diye imzalar ve görüşünü yazarsın.", // nieuw, nalezen // nagelezen AI 28 nov

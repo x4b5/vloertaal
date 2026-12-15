@@ -30,7 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'Palavra nova',
     tapToHear: 'Toca para ouvir',
     sayItAloud: 'Diz em voz alta.', // nieuw, nalezen // nagelezen AI 28 nov
-    speakSayInDutch: 'Diz em neerlandês.', // nieuw, nalezen
+    speakSayInDutch: 'Diz em neerlandês.', // nieuw, nalezen // nagelezen AI 15 dec
     sayItQuietly: 'Diz baixinho, ou na tua cabeça.', // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'O que quer dizer isto?',
     snapQuestion: 'Percebes?', // nieuw, nalezen // nagelezen AI 28 nov
@@ -112,7 +112,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Construção',
     sectorProduction: 'Produção',
     sectorCare: 'Cuidados',
-    sectorHospitality: 'Restaurantes e cafés', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
+    sectorHospitality: 'Restaurantes e cafés', // nieuw, nalezen // nagelezen AI 15 dec
     sectorRetail: 'Loja e supermercado', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Limpeza',
     sectorHorticulture: 'Horticultura', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -249,25 +249,25 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Soa igual',
     sayAgain: 'Diz outra vez',
     hearMine: 'Ouve-te', // nieuw, nalezen // nagelezen AI 28 nov
-    recordYourself: 'Grava-te', // nieuw, nalezen
+    recordYourself: 'Grava-te', // nieuw, nalezen // nagelezen AI 15 dec
     thenNow: 'Antes e agora', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'A tua primeira tentativa: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Diz ao mesmo tempo", // nieuw, nalezen // nagelezen AI 28 nov
     chorusHint: "Diz ao mesmo tempo que a voz. Nada é gravado.", // nieuw, nalezen // nagelezen AI 28 nov
     chorusAlone: "Agora só tu", // nieuw, nalezen // nagelezen AI 28 nov
-    speakBrave: "Errar faz parte de aprender. Não te perceberam? Diz mais uma vez.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    speakBrave2: "Estás com nervos? É normal. Diz mesmo assim.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    speakBrave3: "Não precisas de dizer na perfeição. Basta tentar.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonTitle: "Porque aprendes neerlandês?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "Escolhe o que combina contigo.", // nieuw, nalezen
-    reasonOwnLabel: "Ou escreve a tua própria razão:", // nieuw, nalezen
+    speakBrave: "Errar faz parte de aprender. Não te perceberam? Diz mais uma vez.", // nieuw, nalezen // nagelezen AI 15 dec
+    speakBrave2: "Estás com nervos? É normal. Diz mesmo assim.", // nieuw, nalezen // nagelezen AI 15 dec
+    speakBrave3: "Não precisas de dizer na perfeição. Basta tentar.", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonTitle: "Porque aprendes neerlandês?", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonHint: "Escolhe o que combina contigo.", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonOwnLabel: "Ou escreve a tua própria razão:", // nieuw, nalezen // nagelezen AI 15 dec
     reasonDone: "Pronto", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Fazer bem o meu trabalho", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonKids: "Os meus filhos", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonKids: "Os meus filhos", // nieuw, nalezen // nagelezen AI 15 dec
     reasonColleagues: "Conversar com os colegas", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonArrange: "Tratar das coisas sem ajuda", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonArrange: "Tratar das coisas sem ajuda", // nieuw, nalezen // nagelezen AI 15 dec
     reasonJob: "Um trabalho melhor", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHome: "Sentir-me em casa nos Países Baixos", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonHome: "Sentir-me em casa nos Países Baixos", // nieuw, nalezen // nagelezen AI 15 dec
     speakMe: 'Eu',
     speakingPractice: 'Prática de fala',
     speakingHint: "Diz as palavras em voz alta e compara. Mais ninguém te ouve: nada é enviado. A tua primeira gravação de uma frase fica no teu telemóvel, para comparares mais tarde.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -295,8 +295,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'Ligado',
     settingOff: 'Desligado',
     sectorGroupMake: 'Produção e transporte',
-    sectorGroupCare: "Cuidados, crianças e animais", // nieuw, nalezen
-    sectorGroupShop: 'Comércio, restauração e lazer', // nieuw, nalezen
+    sectorGroupCare: "Cuidados, crianças e animais", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorGroupShop: 'Comércio, restauração e lazer', // nieuw, nalezen // nagelezen AI 15 dec
     sectorGroupBuild: 'Construção e técnica', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Voz de mulher',
     voiceMan: 'Voz de homem',
@@ -467,9 +467,9 @@ const lang: HelpLanguageSource = {
     checkUndo: 'Fazer as lições mesmo assim', // nieuw, nalezen // nagelezen AI 28 nov
     commLabel: 'Comunicação', // nieuw, nalezen // nagelezen AI 28 nov
     shareInvite: 'Estou a aprender neerlandês para o meu trabalho com o Vloertaal. Grátis: {link}', // nieuw, nalezen // nagelezen AI 28 nov
-    briefjeWhat: 'O Vloertaal é uma app grátis para aprender o neerlandês do trabalho.', // nieuw, nalezen
-    briefjeHow: 'Lições curtas no teu telemóvel, com ajuda na tua língua. Sem conta.', // nieuw, nalezen
-    briefjeOpen: 'Abre no teu telemóvel:', // nieuw, nalezen
+    briefjeWhat: 'O Vloertaal é uma app grátis para aprender o neerlandês do trabalho.', // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeHow: 'Lições curtas no teu telemóvel, com ajuda na tua língua. Sem conta.', // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeOpen: 'Abre no teu telemóvel:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Experimenta hoje no trabalho', // nieuw, nalezen // nagelezen AI 28 nov
     workTryWhen: 'Quando:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Então diz:', // nieuw, nalezen // nagelezen AI 28 nov
@@ -487,8 +487,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Agora de memória: como era em neerlandês?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Palavras de há 2 semanas ou mais: ainda sabias {n} de {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'O verbo fica no lugar 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Feito: heb ou ben no lugar 2, o verbo no fim.', // nieuw, nalezen
-    pastRuleBen: 'Ben com ir, vir e começar (gaan, komen, beginnen), e quando vais para outro lugar.', // nieuw, nalezen
+    pastRule: 'Feito: heb ou ben no lugar 2, o verbo no fim.', // nieuw, nalezen // nagelezen AI 15 dec
+    pastRuleBen: 'Ben com ir, vir e começar (gaan, komen, beginnen), e quando vais para outro lugar.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'Pontos', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Todos os teus pontos', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Ambiente', // nieuw, nalezen // nagelezen AI 28 nov
@@ -498,8 +498,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Serviços e segurança", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Trabalhar ao ar livre", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Creche e infantário", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorAnimals: "Animais e gado", // nieuw, nalezen
-    sectorRecreation: "Hotel e lazer", // nieuw, nalezen
+    sectorAnimals: "Animais e gado", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorRecreation: "Hotel e lazer", // nieuw, nalezen // nagelezen AI 15 dec
     sectorWaste: "Resíduos e reciclagem", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Indústria alimentar", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Segurança", // nieuw, nalezen // nagelezen AI 28 nov
@@ -543,7 +543,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'Ouve no trabalho', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'Há barulho, como no trabalho. Ouve. Depois vêm as perguntas.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'Põe a palavra marcada no início', // nieuw, nalezen // nagelezen AI 28 nov
-    buildPast: 'Pronto! Diz que já está feito', // nieuw, nalezen
+    buildPast: 'Pronto! Diz que já está feito', // nieuw, nalezen // nagelezen AI 15 dec
     bridgeTitle: 'As regras do trabalho', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'Já sabes muito neerlandês. Queres aprender também as regras do trabalho? Então tudo fica em neerlandês.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'Sim, mostra-me', // nieuw, nalezen // nagelezen AI 28 nov
@@ -552,30 +552,30 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'Velocidade', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'A palavra, som a som', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'Som', // nieuw, nalezen // nagelezen AI 28 nov
-    cueMouth: 'Boca', // nieuw, nalezen
-    cueLips: 'Lábios', // nieuw, nalezen
-    cueTongue: 'Língua', // nieuw, nalezen
-    cueLength: 'Duração', // nieuw, nalezen
-    cueJawClosed: 'quase fechada', // nieuw, nalezen
-    cueJawHalf: 'meio aberta', // nieuw, nalezen
-    cueJawOpen: 'bem aberta', // nieuw, nalezen
-    cueLipsForward: 'redondos, para a frente', // nieuw, nalezen
-    cueLipsRound: 'um pouco redondos', // nieuw, nalezen
-    cueLipsWideTight: 'largos e tensos', // nieuw, nalezen
-    cueLipsWide: 'largos', // nieuw, nalezen
-    cueLipsRelaxed: 'relaxados', // nieuw, nalezen
-    cueHigh: 'em cima', // nieuw, nalezen
-    cueMid: 'no meio', // nieuw, nalezen
-    cueLow: 'em baixo', // nieuw, nalezen
-    cueFront: 'à frente', // nieuw, nalezen
-    cueBack: 'atrás', // nieuw, nalezen
-    cueShort: 'curto', // nieuw, nalezen
-    cueLong: 'longo', // nieuw, nalezen
+    cueMouth: 'Boca', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLips: 'Lábios', // nieuw, nalezen // nagelezen AI 15 dec
+    cueTongue: 'Língua', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLength: 'Duração', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawClosed: 'quase fechada', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawHalf: 'meio aberta', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawOpen: 'bem aberta', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsForward: 'redondos, para a frente', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRound: 'um pouco redondos', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWideTight: 'largos e tensos', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWide: 'largos', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRelaxed: 'relaxados', // nieuw, nalezen // nagelezen AI 15 dec
+    cueHigh: 'em cima', // nieuw, nalezen // nagelezen AI 15 dec
+    cueMid: 'no meio', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLow: 'em baixo', // nieuw, nalezen // nagelezen AI 15 dec
+    cueFront: 'à frente', // nieuw, nalezen // nagelezen AI 15 dec
+    cueBack: 'atrás', // nieuw, nalezen // nagelezen AI 15 dec
+    cueShort: 'curto', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLong: 'longo', // nieuw, nalezen // nagelezen AI 15 dec
     // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
-    readEasyTitle: "Lês com facilidade na tua língua?", // nieuw, nalezen
-    readEasyHint: "Se não, vais ouvir mais coisas na tua língua.", // nieuw, nalezen
-    readEasyYes: "Sim, leio com facilidade", // nieuw, nalezen
-    readEasyNo: "Não, lê para mim", // nieuw, nalezen
+    readEasyTitle: "Lês com facilidade na tua língua?", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyHint: "Se não, vais ouvir mais coisas na tua língua.", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyYes: "Sim, leio com facilidade", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyNo: "Não, lê para mim", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -592,13 +592,13 @@ const lang: HelpLanguageSource = {
     'l.hello': 'Cumprimentar',
     'w.hallo': 'olá',
     'w.goedemorgen': 'bom dia',
-    'w.dankjewel': { m: 'obrigado', f: 'obrigada', x: 'agradeço' }, // nieuw, nalezen (was 'obrigado / obrigada' for everyone, tests/genderSlash.test.ts, 28 nov 2026)
+    'w.dankjewel': { m: 'obrigado', f: 'obrigada', x: 'agradeço' }, // nieuw, nalezen // nagelezen AI 15 dec
     'w.ja': 'sim',
     'w.nee': 'não',
     'w.totmorgen': 'até amanhã',
-    's.hello.1': { m: 'Olá, sou novo.', f: 'Olá, sou nova.', x: 'Olá, comecei há pouco tempo.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.hello.1': { m: 'Olá, sou novo.', f: 'Olá, sou nova.', x: 'Olá, comecei há pouco tempo.' }, // nieuw, nalezen // nagelezen AI 15 dec
     's.hello.2': 'Bom dia, sou a Amina.',
-    's.hello.3': { m: 'Obrigado, até amanhã!', f: 'Obrigada, até amanhã!', x: 'Agradeço, até amanhã!' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.hello.3': { m: 'Obrigado, até amanhã!', f: 'Obrigada, até amanhã!', x: 'Agradeço, até amanhã!' }, // nieuw, nalezen // nagelezen AI 15 dec
     'l.people': 'Pessoas no trabalho',
     'w.collega': 'o colega / a colega',
     'w.baas': 'o patrão / a patroa',
@@ -608,7 +608,7 @@ const lang: HelpLanguageSource = {
     'w.nieuw': 'novo',
     's.people.1': 'O meu nome é Henk.',
     's.people.2': 'Quem é o patrão?',
-    's.people.3': { m: 'Sou um colega novo.', f: 'Sou uma colega nova.', x: 'Acabo de entrar na equipa.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.people.3': { m: 'Sou um colega novo.', f: 'Sou uma colega nova.', x: 'Acabo de entrar na equipa.' }, // nieuw, nalezen // nagelezen AI 15 dec
 
     // Unit: Asking for help
     'u.help': 'Pedir ajuda',
@@ -728,7 +728,7 @@ const lang: HelpLanguageSource = {
     's.arrive.2': 'Não consigo encontrar o vestiário.',
     's.arrive.3': 'Quem é o meu buddy hoje?',
     'c.arrive.q': 'Bom dia, o que deseja?',
-    'c.arrive.a': { m: 'Sou novo. Começo hoje.', f: 'Sou nova. Começo hoje.', x: 'Acabo de chegar. Começo hoje.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.arrive.a': { m: 'Sou novo. Começo hoje.', f: 'Sou nova. Começo hoje.', x: 'Acabo de chegar. Começo hoje.' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.understand.q': 'Percebes?',
     'c.understand.a': 'Não, mais uma vez, por favor.',
     'c.gear.q': 'Tens o teu capacete?',
@@ -752,11 +752,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': 'Experimenta, é fácil.',
     'c.notyet.a': 'Podes mostrar-me primeiro como se faz?',
     'c.things.q': 'Para onde vai a caixa?',
-    'c.things.a': 'A caixa vai para a palete.', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.q': 'É à esquerda ou à direita?', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.a': 'É à direita, junto à estante.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.things.a': 'A caixa vai para a palete.', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.q': 'É à esquerda ou à direita?', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.a': 'É à direita, junto à estante.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.shift.q': 'Quando começa o teu turno?',
-    'c.shift.a': 'O meu turno começa amanhã às sete horas.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.shift.a': 'O meu turno começa amanhã às sete horas.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.sick.q': 'Estás doente?',
     'c.sick.a': 'Sim, hoje fico em casa.',
     // Emergency phrases (phrasebook only)
@@ -774,7 +774,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "Este artigo falta. O lugar está vazio.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "O autocolante tem de ir na caixa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "Qual é a localização?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "É o corredor três, lugar doze.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.picking.a': "É o corredor três, lugar doze.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.loading': "Carregar e descarregar", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "o camião", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "o motorista", // nieuw, nalezen // nagelezen AI 28 nov
@@ -850,30 +850,30 @@ const lang: HelpLanguageSource = {
     'c.callhelp.q': "Ele reage quando falas com ele?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Não. Ele não reage.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'l.lift': "Levantar com segurança", // nieuw, nalezen
-    'w.knieen': "os joelhos", // nieuw, nalezen
-    'w.buigen': "dobrar", // nieuw, nalezen
-    'w.rechtop': "direito (com as costas direitas)", // nieuw, nalezen
-    'w.dichtbij': "perto (junto de ti)", // nieuw, nalezen
-    'w.hulpmiddel': "a ajuda mecânica (um carrinho ou um elevador que faz o trabalho pesado)", // nieuw, nalezen
-    'w.tegelijk': "ao mesmo tempo", // nieuw, nalezen
-    's.lift.1': "Dobra os joelhos. Mantém as costas direitas.", // nieuw, nalezen
-    's.lift.2': "Mantém a caixa perto do corpo.", // nieuw, nalezen
-    's.lift.3': "Esta caixa é pesada demais. Podes ajudar um momento?", // nieuw, nalezen
-    'c.lift.q': "Levantamos juntos?", // nieuw, nalezen
-    'c.lift.a': "Sim. Ao três, levantamos ao mesmo tempo.", // nieuw, nalezen
-    'l.nearmiss': "Avisar e comunicar", // nieuw, nalezen
-    'w.onveilig': "inseguro, perigoso", // nieuw, nalezen
-    'w.waarschuwen': "avisar", // nieuw, nalezen
-    'w.bijnaongeluk': "o quase-acidente (quase correu mal, ninguém se magoou)", // nieuw, nalezen
-    'w.snoer': "o fio (o cabo de uma máquina ou de um candeeiro)", // nieuw, nalezen
-    'w.plas': "a poça (água ou óleo no chão)", // nieuw, nalezen
-    'w.omvallen': "cair, tombar", // nieuw, nalezen
-    's.nearmiss.1': "Cuidado, há um fio no chão.", // nieuw, nalezen
-    's.nearmiss.2': "Aquela pilha está quase a cair.", // nieuw, nalezen
-    's.nearmiss.3': "Quero comunicar um quase-acidente.", // nieuw, nalezen
-    'c.nearmiss.q': "Há alguém ferido?", // nieuw, nalezen
-    'c.nearmiss.a': "Não, mas quase correu mal.", // nieuw, nalezen
+    'l.lift': "Levantar com segurança", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knieen': "os joelhos", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.buigen': "dobrar", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtop': "direito (com as costas direitas)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dichtbij': "perto (junto de ti)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hulpmiddel': "a ajuda mecânica (um carrinho ou um elevador que faz o trabalho pesado)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tegelijk': "ao mesmo tempo", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.1': "Dobra os joelhos. Mantém as costas direitas.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.2': "Mantém a caixa perto do corpo.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.3': "Esta caixa é pesada demais. Podes ajudar um momento?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.q': "Levantamos juntos?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.a': "Sim. Ao três, levantamos ao mesmo tempo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.nearmiss': "Avisar e comunicar", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.onveilig': "inseguro, perigoso", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarschuwen': "avisar", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bijnaongeluk': "o quase-acidente (quase correu mal, ninguém se magoou)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.snoer': "o fio (o cabo de uma máquina ou de um candeeiro)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.plas': "a poça (água ou óleo no chão)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omvallen': "cair, tombar", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.1': "Cuidado, há um fio no chão.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.2': "Aquela pilha está quase a cair.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.3': "Quero comunicar um quase-acidente.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.q': "Há alguém ferido?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a': "Não, mas quase correu mal.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.roster': "O teu horário", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "o horário semanal (quem trabalha quando esta semana)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "a app do horário (os teus turnos no telemóvel)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -897,7 +897,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "Posso sair hoje uma hora mais cedo?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "Trabalhei seis dias seguidos.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "Quando é a tua pausa para almoço?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "A minha pausa para almoço é ao meio-dia. Tenho meia hora.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.breaks.a': "A minha pausa para almoço é ao meio-dia. Tenho meia hora.", // nieuw, nalezen // nagelezen AI 15 dec
     // eight new lessons (26 November 2026).
     'l.firstweeks': "As tuas primeiras semanas", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "a visita guiada (alguém mostra-te o edifício)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -924,87 +924,87 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Podes conduzir o empilhador retrátil um bocadinho?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Não, não posso. Não tenho formação para isso.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "(Revê) o básico", // nieuw, nalezen
-    'l.pronouns': "eu, tu, nós, eles", // nieuw, nalezen
-    'w.ik': "eu", // nieuw, nalezen
-    'w.jij': "tu, você (também: je)", // nieuw, nalezen
-    'w.wij': "nós (também: we)", // nieuw, nalezen
-    'w.ze': "eles, elas (também: ze)", // nieuw, nalezen
-    's.pronouns.1': "Sou a Jada. Quem és tu?", // nieuw, nalezen
-    's.pronouns.2': "Somos colegas.", // nieuw, nalezen
-    's.pronouns.3': "Eles ajudam-me.", // nieuw, nalezen
-    'c.pronouns.q': "Eles são novos?", // nieuw, nalezen
-    'c.pronouns.a': "Sim. Nós ajudamo-los.", // nieuw, nalezen
-    'l.haveandbe': "Eu sou, eu tenho", // nieuw, nalezen
-    'w.ikben': "eu sou, eu estou (de zijn: ser, estar)", // nieuw, nalezen
-    'w.ikheb': "eu tenho (de hebben: ter)", // nieuw, nalezen
-    'w.niet': "não (antes de um verbo ou de uma palavra)", // nieuw, nalezen
-    'w.geen': "nenhum, nenhuma, não … (antes de uma coisa: geen tijd = não tenho tempo)", // nieuw, nalezen
-    's.haveandbe.1': "Não tenho tempo.", // nieuw, nalezen
-    's.haveandbe.2': "Não sou o chefe.", // nieuw, nalezen
-    's.haveandbe.3': "Comecei há pouco tempo. Ainda não tenho buddy.", // nieuw, nalezen
-    'c.haveandbe.q': "Tens um momento?", // nieuw, nalezen
-    'c.haveandbe.a': "Não, desculpa. Agora não tenho tempo.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.onetofour': "Do um ao quatro", // nieuw, nalezen
-    'w.een': "um (1)", // nieuw, nalezen
-    'w.twee': "dois (2)", // nieuw, nalezen
-    'w.drie': "três (3)", // nieuw, nalezen
-    'w.vier': "quatro (4)", // nieuw, nalezen
-    's.onetofour.1': "Tenho dois colegas.", // nieuw, nalezen
-    's.onetofour.2': "Temos um chefe.", // nieuw, nalezen
-    's.onetofour.3': "Um, dois, três, quatro: está certo.", // nieuw, nalezen
-    'c.onetofour.q': "Vocês são três?", // nieuw, nalezen
-    'c.onetofour.a': "Não, somos quatro.", // nieuw, nalezen
-    'l.mustcan': "Tenho de, posso", // nieuw, nalezen
-    'w.ikmoet': "tenho de, devo (de moeten)", // nieuw, nalezen
-    'w.ikkan': "posso, consigo (de kunnen)", // nieuw, nalezen
-    'w.ikwil': "quero (de willen)", // nieuw, nalezen
-    'w.ikmag': "posso, tenho autorização (de mogen)", // nieuw, nalezen
-    's.mustcan.1': "Tenho de ir à casa de banho.", // nieuw, nalezen
-    's.mustcan.2': "Não o consigo encontrar.", // nieuw, nalezen
-    's.mustcan.3': "Quero ajudar. Posso?", // nieuw, nalezen
-    'c.mustcan.q': "Podes ajudar-me?", // nieuw, nalezen
-    'c.mustcan.a': "Sim, posso. O que tenho de fazer?", // nieuw, nalezen
-    'l.fivetoeight': "Do cinco ao oito", // nieuw, nalezen
-    'w.vijf': "cinco (5)", // nieuw, nalezen
-    'w.zes': "seis (6)", // nieuw, nalezen
-    'w.zeven': "sete (7)", // nieuw, nalezen
-    'w.acht': "oito (8)", // nieuw, nalezen
-    's.fivetoeight.1': "Começo às sete horas.", // nieuw, nalezen
-    's.fivetoeight.2': "Seis e dois são oito.", // nieuw, nalezen
-    's.fivetoeight.3': "Mais cinco vezes.", // nieuw, nalezen
-    'c.fivetoeight.q': "Quantos colegas há hoje?", // nieuw, nalezen
-    'c.fivetoeight.a': "Somos oito: sete colegas e eu.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.ninetotwelve': "Do nove ao doze", // nieuw, nalezen
-    'w.negen': "nove (9)", // nieuw, nalezen
-    'w.tien': "dez (10)", // nieuw, nalezen
-    'w.elf': "onze (11)", // nieuw, nalezen
-    'w.twaalf': "doze (12)", // nieuw, nalezen
-    's.ninetotwelve.1': "Ao meio-dia estou aqui.", // nieuw, nalezen
-    's.ninetotwelve.2': "Onze ou doze? Outra vez, por favor.", // nieuw, nalezen
-    's.ninetotwelve.3': "Somos dez.", // nieuw, nalezen
-    'c.ninetotwelve.q': "Começas às dez horas?", // nieuw, nalezen
-    'c.ninetotwelve.a': "Não, começo às nove horas.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.fourteen': "Do catorze ao dezoito", // nieuw, nalezen
-    'w.veertien': "catorze (14)", // nieuw, nalezen
-    'w.vijftien': "quinze (15)", // nieuw, nalezen
-    'w.zestien': "dezasseis (16)", // nieuw, nalezen
-    'w.achttien': "dezoito (18)", // nieuw, nalezen
-    's.fourteen.1': "Trabalho quinze horas.", // nieuw, nalezen
-    's.fourteen.2': "Não, dezasseis não: catorze.", // nieuw, nalezen
-    's.fourteen.3': "Somos dezasseis colegas.", // nieuw, nalezen
-    'c.fourteen.q': "Quantos anos tens?", // nieuw, nalezen
-    'c.fourteen.a': "Tenho dezoito anos.", // nieuw, nalezen
-    'l.twenty': "Vinte, muito, mais", // nieuw, nalezen
-    'w.negentien': "dezanove (19)", // nieuw, nalezen
-    'w.twintig': "vinte (20)", // nieuw, nalezen
-    'w.veel': "muito, muitos", // nieuw, nalezen
-    'w.meerdan': "mais do que, mais de", // nieuw, nalezen
-    's.twenty.1': "Vinte é mais do que dez.", // nieuw, nalezen
-    's.twenty.2': "Tenho muitas perguntas.", // nieuw, nalezen
-    's.twenty.3': "Tenho dezanove anos, não vinte.", // nieuw, nalezen
-    'c.twenty.q': "É muito trabalho?", // nieuw, nalezen
-    'c.twenty.a': "Sim, muito. Mas não é difícil.", // nieuw, nalezen
+    'u.basis': "(Revê) o básico", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.pronouns': "eu, tu, nós, eles", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ik': "eu", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.jij': "tu, você (também: je)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wij': "nós (também: we)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ze': "eles, elas (também: ze)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.1': "Sou a Jada. Quem és tu?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.2': "Somos colegas.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.3': "Eles ajudam-me.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.q': "Eles são novos?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.a': "Sim. Nós ajudamo-los.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.haveandbe': "Eu sou, eu tenho", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikben': "eu sou, eu estou (de zijn: ser, estar)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikheb': "eu tenho (de hebben: ter)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.niet': "não (antes de um verbo ou de uma palavra)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geen': "nenhum, nenhuma, não … (antes de uma coisa: geen tijd = não tenho tempo)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.1': "Não tenho tempo.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.2': "Não sou o chefe.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.3': "Comecei há pouco tempo. Ainda não tenho buddy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.q': "Tens um momento?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a': "Não, desculpa. Agora não tenho tempo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.onetofour': "Do um ao quatro", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.een': "um (1)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twee': "dois (2)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.drie': "três (3)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vier': "quatro (4)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.1': "Tenho dois colegas.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.2': "Temos um chefe.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.3': "Um, dois, três, quatro: está certo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.q': "Vocês são três?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a': "Não, somos quatro.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.mustcan': "Tenho de, posso", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmoet': "tenho de, devo (de moeten)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikkan': "posso, consigo (de kunnen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikwil': "quero (de willen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmag': "posso, tenho autorização (de mogen)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.1': "Tenho de ir à casa de banho.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.2': "Não o consigo encontrar.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.3': "Quero ajudar. Posso?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.q': "Podes ajudar-me?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a': "Sim, posso. O que tenho de fazer?", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fivetoeight': "Do cinco ao oito", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijf': "cinco (5)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zes': "seis (6)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zeven': "sete (7)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.acht': "oito (8)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.1': "Começo às sete horas.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.2': "Seis e dois são oito.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.3': "Mais cinco vezes.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.q': "Quantos colegas há hoje?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a': "Somos oito: sete colegas e eu.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.ninetotwelve': "Do nove ao doze", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negen': "nove (9)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tien': "dez (10)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.elf': "onze (11)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twaalf': "doze (12)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.1': "Ao meio-dia estou aqui.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.2': "Onze ou doze? Outra vez, por favor.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.3': "Somos dez.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.q': "Começas às dez horas?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a': "Não, começo às nove horas.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fourteen': "Do catorze ao dezoito", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veertien': "catorze (14)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijftien': "quinze (15)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zestien': "dezasseis (16)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.achttien': "dezoito (18)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.1': "Trabalho quinze horas.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.2': "Não, dezasseis não: catorze.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.3': "Somos dezasseis colegas.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.q': "Quantos anos tens?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a': "Tenho dezoito anos.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.twenty': "Vinte, muito, mais", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negentien': "dezanove (19)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twintig': "vinte (20)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veel': "muito, muitos", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meerdan': "mais do que, mais de", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.1': "Vinte é mais do que dez.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.2': "Tenho muitas perguntas.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.3': "Tenho dezanove anos, não vinte.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.q': "É muito trabalho?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a': "Sim, muito. Mas não é difícil.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

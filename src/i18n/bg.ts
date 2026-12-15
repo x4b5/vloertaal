@@ -30,7 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'Нова дума',
     tapToHear: 'Докосни, за да чуеш',
     sayItAloud: 'Кажи го на глас.', // nieuw, nalezen // nagelezen AI 28 nov
-    speakSayInDutch: 'Кажи го на нидерландски.', // nieuw, nalezen
+    speakSayInDutch: 'Кажи го на нидерландски.', // nieuw, nalezen // nagelezen AI 15 dec
     sayItQuietly: 'Кажи го тихо или наум.', // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'Какво означава това?',
     snapQuestion: 'Разбираш ли?', // nieuw, nalezen // nagelezen AI 28 nov
@@ -97,7 +97,7 @@ const lang: HelpLanguageSource = {
     chooseSector: 'Къде работиш?',
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'В коя държава работиш?',
-    countryHint: 'Ще получиш думите и съветите за тази страна.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    countryHint: 'Ще получиш думите и съветите за тази страна.', // nieuw, nalezen // nagelezen AI 15 dec
     onePhoneTitle: 'Това, което учиш, е само на този телефон.', // nieuw, nalezen (één telefoon, 20 nov 2026) // nagelezen AI 28 nov
     onePhoneText: 'Използвай винаги този телефон.', // nieuw, nalezen (één telefoon, 20 nov 2026) // nagelezen AI 28 nov
     countryNl: 'Нидерландия',
@@ -112,7 +112,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'Строителство',
     sectorProduction: 'Производство',
     sectorCare: 'Грижа за хора',
-    sectorHospitality: 'Ресторанти и кафенета', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
+    sectorHospitality: 'Ресторанти и кафенета', // nieuw, nalezen // nagelezen AI 15 dec
     sectorRetail: 'Магазин и супермаркет', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'Почистване',
     sectorHorticulture: 'Градинарство', // nieuw (30 okt 2026), nagelezen (2e lezing)
@@ -249,23 +249,23 @@ const lang: HelpLanguageSource = {
     soundsSame: 'Звучи еднакво',
     sayAgain: 'Кажи отново',
     hearMine: 'Чуй себе си', // nieuw, nalezen // nagelezen AI 28 nov
-    recordYourself: 'Запиши се', // nieuw, nalezen
+    recordYourself: 'Запиши гласа си', // nieuw, nalezen (AI-correctie 15 dec 2026)
     thenNow: 'Тогава и сега', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'Първият ти опит: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Кажи го заедно", // nieuw, nalezen // nagelezen AI 28 nov
     chorusHint: "Казвай го едновременно с гласа. Нищо не се записва.", // nieuw, nalezen // nagelezen AI 28 nov
     chorusAlone: "Сега само ти", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave: "Грешките са част от ученето. Не те разбраха? Кажи го още веднъж.", // nieuw, nalezen // nagelezen AI 28 nov
-    speakBrave2: "Притесняваш ли се? Това е нормално. Кажи го въпреки това.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    speakBrave2: "Притесняваш ли се? Това е нормално. Кажи го въпреки това.", // nieuw, nalezen // nagelezen AI 15 dec
     speakBrave3: "Не е нужно да го казваш перфектно. Просто опитай.", // nieuw, nalezen // nagelezen AI 28 nov
     reasonTitle: "Защо учиш нидерландски?", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHint: "Избери каквото ти подхожда.", // nieuw, nalezen
-    reasonOwnLabel: "Или напиши своя причина:", // nieuw, nalezen
+    reasonHint: "Избери каквото ти подхожда.", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonOwnLabel: "Или напиши своя причина:", // nieuw, nalezen // nagelezen AI 15 dec
     reasonDone: "Готово", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Да върша добре работата си", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Децата ми", // nieuw, nalezen // nagelezen AI 28 nov
     reasonColleagues: "Да говоря с колегите", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonArrange: "Да уреждам нещата самостоятелно", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonArrange: "Да уреждам нещата самостоятелно", // nieuw, nalezen // nagelezen AI 15 dec
     reasonJob: "По-добра работа", // nieuw, nalezen // nagelezen AI 28 nov
     reasonHome: "Да се чувствам у дома в Нидерландия", // nieuw, nalezen // nagelezen AI 28 nov
     speakMe: 'Аз',
@@ -295,8 +295,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'Включено',
     settingOff: 'Изключено',
     sectorGroupMake: 'Производство и превоз',
-    sectorGroupCare: "Грижа за хора, деца и животни", // nieuw, nalezen
-    sectorGroupShop: 'Магазини, заведения и отдих', // nieuw, nalezen
+    sectorGroupCare: "Грижа за хора, деца и животни", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorGroupShop: 'Магазини, заведения и отдих', // nieuw, nalezen // nagelezen AI 15 dec
     sectorGroupBuild: 'Строителство и техника', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'Женски глас',
     voiceMan: 'Мъжки глас',
@@ -467,9 +467,9 @@ const lang: HelpLanguageSource = {
     checkUndo: 'Все пак направи уроците', // nieuw, nalezen // nagelezen AI 28 nov
     commLabel: 'Комуникация', // nieuw, nalezen // nagelezen AI 28 nov
     shareInvite: 'Уча нидерландски за работата си с Vloertaal. Безплатно е: {link}', // nieuw, nalezen // nagelezen AI 28 nov
-    briefjeWhat: 'Vloertaal е безплатно приложение за учене на нидерландски за работа.', // nieuw, nalezen
-    briefjeHow: 'Кратки уроци на твоя телефон, с помощ на твоя език. Без акаунт.', // nieuw, nalezen
-    briefjeOpen: 'Отвори на телефона си:', // nieuw, nalezen
+    briefjeWhat: 'Vloertaal е безплатно приложение за учене на нидерландски за работа.', // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeHow: 'Кратки уроци на твоя телефон, с помощ на твоя език. Без акаунт.', // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeOpen: 'Отвори на телефона си:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Опитай днес на работа', // nieuw, nalezen // nagelezen AI 28 nov
     workTryWhen: 'Кога:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Тогава кажи:', // nieuw, nalezen // nagelezen AI 28 nov
@@ -487,8 +487,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Сега наизуст: как беше на нидерландски?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Думи отпреди 2 седмици или повече: още помниш {n} от {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Глаголът е на място 2.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Готово: heb или ben на място 2, глаголът накрая.', // nieuw, nalezen
-    pastRuleBen: 'Ben с „отивам“, „идвам“ и „започвам“ (gaan, komen, beginnen) и когато отиваш на друго място.', // nieuw, nalezen
+    pastRule: 'Готово: heb или ben на място 2, глаголът накрая.', // nieuw, nalezen // nagelezen AI 15 dec
+    pastRuleBen: 'Ben с „отивам“, „идвам“ и „започвам“ (gaan, komen, beginnen) и когато отиваш на друго място.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'Точки', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'Всички твои точки', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'Атмосфера', // nieuw, nalezen // nagelezen AI 28 nov
@@ -498,8 +498,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Обслужване и охрана", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Работа на открито", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Грижа за деца", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorAnimals: "Животни и добитък", // nieuw, nalezen
-    sectorRecreation: "Хотел и отдих", // nieuw, nalezen
+    sectorAnimals: "Животни и добитък", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorRecreation: "Хотел и отдих", // nieuw, nalezen // nagelezen AI 15 dec
     sectorWaste: "Отпадъци и рециклиране", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Хранителна промишленост", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Охрана", // nieuw, nalezen // nagelezen AI 28 nov
@@ -543,7 +543,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: 'Слушай на работа', // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: 'Има шум, като на работа. Слушай. После идват въпросите.', // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: 'Сложи отбелязаната дума в началото', // nieuw, nalezen // nagelezen AI 28 nov
-    buildPast: 'Готово! Кажи, че е готово', // nieuw, nalezen
+    buildPast: 'Готово! Кажи, че е готово', // nieuw, nalezen // nagelezen AI 15 dec
     bridgeTitle: 'Правилата в работата', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'Вече знаеш много нидерландски. Искаш ли да научиш и правилата в работата? Тогава всичко е на нидерландски.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'Да, покажи', // nieuw, nalezen // nagelezen AI 28 nov
@@ -552,30 +552,30 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'Скорост', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'Думата, звук по звук', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'Звук', // nieuw, nalezen // nagelezen AI 28 nov
-    cueMouth: 'Уста', // nieuw, nalezen
-    cueLips: 'Устни', // nieuw, nalezen
-    cueTongue: 'Език', // nieuw, nalezen
-    cueLength: 'Дължина', // nieuw, nalezen
-    cueJawClosed: 'почти затворена', // nieuw, nalezen
-    cueJawHalf: 'полуотворена', // nieuw, nalezen
-    cueJawOpen: 'широко отворена', // nieuw, nalezen
-    cueLipsForward: 'кръгли, напред', // nieuw, nalezen
-    cueLipsRound: 'малко кръгли', // nieuw, nalezen
-    cueLipsWideTight: 'широки и опънати', // nieuw, nalezen
-    cueLipsWide: 'широки', // nieuw, nalezen
-    cueLipsRelaxed: 'отпуснати', // nieuw, nalezen
-    cueHigh: 'високо', // nieuw, nalezen
-    cueMid: 'в средата', // nieuw, nalezen
-    cueLow: 'ниско', // nieuw, nalezen
-    cueFront: 'отпред', // nieuw, nalezen
-    cueBack: 'отзад', // nieuw, nalezen
-    cueShort: 'кратко', // nieuw, nalezen
-    cueLong: 'дълго', // nieuw, nalezen
+    cueMouth: 'Уста', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLips: 'Устни', // nieuw, nalezen // nagelezen AI 15 dec
+    cueTongue: 'Език', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLength: 'Дължина', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawClosed: 'почти затворена', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawHalf: 'полуотворена', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawOpen: 'широко отворена', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsForward: 'кръгли, напред', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRound: 'малко кръгли', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWideTight: 'широки и опънати', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWide: 'широки', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRelaxed: 'отпуснати', // nieuw, nalezen // nagelezen AI 15 dec
+    cueHigh: 'високо', // nieuw, nalezen // nagelezen AI 15 dec
+    cueMid: 'в средата', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLow: 'ниско', // nieuw, nalezen // nagelezen AI 15 dec
+    cueFront: 'отпред', // nieuw, nalezen // nagelezen AI 15 dec
+    cueBack: 'отзад', // nieuw, nalezen // nagelezen AI 15 dec
+    cueShort: 'кратко', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLong: 'дълго', // nieuw, nalezen // nagelezen AI 15 dec
     // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
-    readEasyTitle: "Четеш ли лесно на своя език?", // nieuw, nalezen
-    readEasyHint: "Ако не, ще чуваш повече на своя език.", // nieuw, nalezen
-    readEasyYes: "Да, чета лесно", // nieuw, nalezen
-    readEasyNo: "Не, чети ми на глас", // nieuw, nalezen
+    readEasyTitle: "Четеш ли лесно на своя език?", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyHint: "Ако не, ще чуваш повече на своя език.", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyYes: "Да, чета лесно", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyNo: "Не, чети ми на глас", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -707,7 +707,7 @@ const lang: HelpLanguageSource = {
     's.shift.1': 'Смяната ми започва в седем часа.',
     's.shift.2': 'Кога е почивката?',
     's.shift.3': 'Извинете, закъснях.',
-    's.sick.1': { m: 'Днес съм болен.', f: 'Днес съм болна.', x: 'Днес се разболях.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.sick.1': { m: 'Днес съм болен.', f: 'Днес съм болна.', x: 'Днес се разболях.' }, // nieuw, nalezen // nagelezen AI 15 dec
     's.sick.2': 'Боли ме гърбът.',
     's.sick.3': 'Обаждам се на лекаря.',
     'c.hello.q': 'Приятна вечер!',
@@ -749,11 +749,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': 'Просто опитай, лесно е.',
     'c.notyet.a': 'Можеш ли първо да ми покажеш как?',
     'c.things.q': 'Къде да отиде кашонът?',
-    'c.things.a': 'Кашонът отива на палета.', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.q': 'Наляво ли е, или надясно?', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.a': 'Надясно е, до стелажа.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.things.a': 'Кашонът отива на палета.', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.q': 'Наляво ли е, или надясно?', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.a': 'Надясно е, до стелажа.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.shift.q': 'Кога започва твоята смяна?',
-    'c.shift.a': 'Моята смяна започва утре в седем часа.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.shift.a': 'Моята смяна започва утре в седем часа.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.sick.q': { m: 'Болен ли си?', f: 'Болна ли си?', x: 'Зле ли се чувстваш?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     'c.sick.a': 'Да, днес оставам вкъщи.',
     // Emergency phrases (phrasebook only)
@@ -771,7 +771,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "Този артикул липсва. Клетката е празна.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "Стикерът трябва да е на кашона.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "Коя е локацията?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "Това е пътека три, клетка дванайсет.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.picking.a': "Това е пътека три, клетка дванайсет.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.loading': "Товарене и разтоварване", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "камионът", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "шофьорът", // nieuw, nalezen // nagelezen AI 28 nov
@@ -847,30 +847,30 @@ const lang: HelpLanguageSource = {
     'c.callhelp.q': "Реагира ли, когато му говориш?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Не. Не реагира.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'l.lift': "Безопасно вдигане", // nieuw, nalezen
-    'w.knieen': "коленете", // nieuw, nalezen
-    'w.buigen': "свивам", // nieuw, nalezen
-    'w.rechtop': "изправено (с прав гръб)", // nieuw, nalezen
-    'w.dichtbij': "близо (до теб)", // nieuw, nalezen
-    'w.hulpmiddel': "помощното средство (количка или подемник, който върши тежката работа)", // nieuw, nalezen
-    'w.tegelijk': "едновременно", // nieuw, nalezen
-    's.lift.1': "Свивай коленете. Дръж гърба си изправен.", // nieuw, nalezen
-    's.lift.2': "Дръж кашона близо до тялото си.", // nieuw, nalezen
-    's.lift.3': "Този кашон е твърде тежък. Ще помогнеш ли за малко?", // nieuw, nalezen
-    'c.lift.q': "Да го вдигнем ли заедно?", // nieuw, nalezen
-    'c.lift.a': "Да. На три вдигаме едновременно.", // nieuw, nalezen
-    'l.nearmiss': "Предупреди и съобщи", // nieuw, nalezen
-    'w.onveilig': "небезопасен", // nieuw, nalezen
-    'w.waarschuwen': "предупреждавам", // nieuw, nalezen
-    'w.bijnaongeluk': "почти злополука (едва не стана нещо, никой не пострада)", // nieuw, nalezen
-    'w.snoer': "шнурът (кабелът на машина или лампа)", // nieuw, nalezen
-    'w.plas': "локвата (вода или масло на пода)", // nieuw, nalezen
-    'w.omvallen': "падам, прекатурвам се", // nieuw, nalezen
-    's.nearmiss.1': "Внимавай, на пода има шнур.", // nieuw, nalezen
-    's.nearmiss.2': "Онзи куп всеки момент ще падне.", // nieuw, nalezen
-    's.nearmiss.3': "Искам да съобщя за почти злополука.", // nieuw, nalezen
-    'c.nearmiss.q': "Има ли ранен?", // nieuw, nalezen
-    'c.nearmiss.a': "Не, но беше на косъм.", // nieuw, nalezen
+    'l.lift': "Безопасно вдигане", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knieen': "коленете", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.buigen': "свивам", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtop': "изправено (с прав гръб)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dichtbij': "близо (до теб)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hulpmiddel': "помощното средство (количка или подемник, който върши тежката работа)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tegelijk': "едновременно", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.1': "Свивай коленете. Дръж гърба си изправен.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.2': "Дръж кашона близо до тялото си.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.3': "Този кашон е твърде тежък. Ще помогнеш ли за малко?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.q': "Да го вдигнем ли заедно?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.a': "Да. На три вдигаме едновременно.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.nearmiss': "Предупреди и съобщи", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.onveilig': "небезопасен", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarschuwen': "предупреждавам", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bijnaongeluk': "почти злополука (едва не стана нещо, никой не пострада)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.snoer': "шнурът (кабелът на машина или лампа)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.plas': "локвата (вода или масло на пода)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omvallen': "падам, прекатурвам се", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.1': "Внимавай, на пода има шнур.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.2': "Онзи куп всеки момент ще падне.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.3': "Искам да съобщя за почти злополука.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.q': "Има ли ранен?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a': "Не, но беше на косъм.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.roster': "Твоят график", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "седмичният график (кой кога работи тази седмица)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "приложението за графика (смените ти в телефона)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -894,7 +894,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "Може ли днес да си тръгна един час по-рано?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "Работих шест дни подред.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "Кога ти е обедната почивка?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "Обедната ми почивка е в дванадесет. Имам половин час.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.breaks.a': "Обедната ми почивка е в дванадесет. Имам половин час.", // nieuw, nalezen // nagelezen AI 15 dec
     // eight new lessons (26 November 2026).
     'l.firstweeks': "Първите ти седмици", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "обиколката (някой те развежда из сградата)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -921,87 +921,87 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Можеш ли да покараш малко ричтрака?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Не, нямам право. Нямам обучение за това.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "(Повтори) основите", // nieuw, nalezen
-    'l.pronouns': "аз, ти, ние, те", // nieuw, nalezen
-    'w.ik': "аз", // nieuw, nalezen
-    'w.jij': "ти (също: je)", // nieuw, nalezen
-    'w.wij': "ние (също: we)", // nieuw, nalezen
-    'w.ze': "те (също: ze)", // nieuw, nalezen
-    's.pronouns.1': "Аз съм Jada. Ти кой си?", // nieuw, nalezen
-    's.pronouns.2': "Ние сме колеги.", // nieuw, nalezen
-    's.pronouns.3': "Те ми помагат.", // nieuw, nalezen
-    'c.pronouns.q': "Нови ли са?", // nieuw, nalezen
-    'c.pronouns.a': "Да. Ние им помагаме.", // nieuw, nalezen
-    'l.haveandbe': "Аз съм, аз имам", // nieuw, nalezen
-    'w.ikben': "аз съм (от zijn: съм)", // nieuw, nalezen
-    'w.ikheb': "аз имам (от hebben: имам)", // nieuw, nalezen
-    'w.niet': "не", // nieuw, nalezen
-    'w.geen': "никакъв, нямам (пред нещо: geen tijd = нямам време)", // nieuw, nalezen
-    's.haveandbe.1': "Нямам време.", // nieuw, nalezen
-    's.haveandbe.2': "Аз не съм шефът.", // nieuw, nalezen
-    's.haveandbe.3': "Току-що започвам. Още нямам buddy.", // nieuw, nalezen
-    'c.haveandbe.q': "Имаш ли малко време?", // nieuw, nalezen
-    'c.haveandbe.a': "Не, съжалявам. Сега нямам време.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.onetofour': "От едно до четири", // nieuw, nalezen
-    'w.een': "едно (1)", // nieuw, nalezen
-    'w.twee': "две (2)", // nieuw, nalezen
-    'w.drie': "три (3)", // nieuw, nalezen
-    'w.vier': "четири (4)", // nieuw, nalezen
-    's.onetofour.1': "Имам двама колеги.", // nieuw, nalezen
-    's.onetofour.2': "Имаме един шеф.", // nieuw, nalezen
-    's.onetofour.3': "Едно, две, три, четири: точно така.", // nieuw, nalezen
-    'c.onetofour.q': "Трима ли сте?", // nieuw, nalezen
-    'c.onetofour.a': "Не, четирима сме.", // nieuw, nalezen
-    'l.mustcan': "Трябва, мога", // nieuw, nalezen
-    'w.ikmoet': "трябва (от moeten)", // nieuw, nalezen
-    'w.ikkan': "мога (от kunnen)", // nieuw, nalezen
-    'w.ikwil': "искам (от willen)", // nieuw, nalezen
-    'w.ikmag': "може ли, разрешено ми е (от mogen)", // nieuw, nalezen
-    's.mustcan.1': "Трябва да отида до тоалетната.", // nieuw, nalezen
-    's.mustcan.2': "Не мога да го намеря.", // nieuw, nalezen
-    's.mustcan.3': "Искам да помогна. Може ли?", // nieuw, nalezen
-    'c.mustcan.q': "Можеш ли да ми помогнеш?", // nieuw, nalezen
-    'c.mustcan.a': "Да, мога. Какво трябва да направя?", // nieuw, nalezen
-    'l.fivetoeight': "От пет до осем", // nieuw, nalezen
-    'w.vijf': "пет (5)", // nieuw, nalezen
-    'w.zes': "шест (6)", // nieuw, nalezen
-    'w.zeven': "седем (7)", // nieuw, nalezen
-    'w.acht': "осем (8)", // nieuw, nalezen
-    's.fivetoeight.1': "Започвам в седем часа.", // nieuw, nalezen
-    's.fivetoeight.2': "Шест и две прави осем.", // nieuw, nalezen
-    's.fivetoeight.3': "Още пет пъти.", // nieuw, nalezen
-    'c.fivetoeight.q': "Колко колеги има днес?", // nieuw, nalezen
-    'c.fivetoeight.a': "Осем сме: седем колеги и аз.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.ninetotwelve': "От девет до дванайсет", // nieuw, nalezen
-    'w.negen': "девет (9)", // nieuw, nalezen
-    'w.tien': "десет (10)", // nieuw, nalezen
-    'w.elf': "единайсет (11)", // nieuw, nalezen
-    'w.twaalf': "дванайсет (12)", // nieuw, nalezen
-    's.ninetotwelve.1': "В дванайсет часа съм тук.", // nieuw, nalezen
-    's.ninetotwelve.2': "Единайсет или дванайсет? Още веднъж, моля.", // nieuw, nalezen
-    's.ninetotwelve.3': "Ние сме десет души.", // nieuw, nalezen
-    'c.ninetotwelve.q': "Започваш ли в десет часа?", // nieuw, nalezen
-    'c.ninetotwelve.a': "Не, започвам в девет часа.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.fourteen': "От четиринайсет до осемнайсет", // nieuw, nalezen
-    'w.veertien': "четиринайсет (14)", // nieuw, nalezen
-    'w.vijftien': "петнайсет (15)", // nieuw, nalezen
-    'w.zestien': "шестнайсет (16)", // nieuw, nalezen
-    'w.achttien': "осемнайсет (18)", // nieuw, nalezen
-    's.fourteen.1': "Работя петнайсет часа.", // nieuw, nalezen
-    's.fourteen.2': "Не, не шестнайсет: четиринайсет.", // nieuw, nalezen
-    's.fourteen.3': "Ние сме шестнайсет колеги.", // nieuw, nalezen
-    'c.fourteen.q': "На колко години си?", // nieuw, nalezen
-    'c.fourteen.a': "На осемнайсет съм.", // nieuw, nalezen
-    'l.twenty': "Двайсет, много, повече", // nieuw, nalezen
-    'w.negentien': "деветнайсет (19)", // nieuw, nalezen
-    'w.twintig': "двайсет (20)", // nieuw, nalezen
-    'w.veel': "много", // nieuw, nalezen
-    'w.meerdan': "повече от", // nieuw, nalezen
-    's.twenty.1': "Двайсет е повече от десет.", // nieuw, nalezen
-    's.twenty.2': "Имам много въпроси.", // nieuw, nalezen
-    's.twenty.3': "На деветнайсет съм, не на двайсет.", // nieuw, nalezen
-    'c.twenty.q': "Много работа ли е?", // nieuw, nalezen
-    'c.twenty.a': "Да, много. Но не е трудно.", // nieuw, nalezen
+    'u.basis': "(Повтори) основите", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.pronouns': "аз, ти, ние, те", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ik': "аз", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.jij': "ти (също: je)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wij': "ние (също: we)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ze': "те (също: ze)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.1': "Аз съм Jada. Ти кой си?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.2': "Ние сме колеги.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.3': "Те ми помагат.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.q': "Нови ли са?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.a': "Да. Ние им помагаме.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.haveandbe': "Аз съм, аз имам", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikben': "аз съм (от zijn: съм)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikheb': "аз имам (от hebben: имам)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.niet': "не", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geen': "никакъв, нямам (пред нещо: geen tijd = нямам време)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.1': "Нямам време.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.2': "Аз не съм шефът.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.3': "Току-що започвам. Още нямам buddy.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.q': "Имаш ли малко време?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a': "Не, съжалявам. Сега нямам време.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.onetofour': "От едно до четири", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.een': "едно (1)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twee': "две (2)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.drie': "три (3)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vier': "четири (4)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.1': "Имам двама колеги.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.2': "Имаме един шеф.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.3': "Едно, две, три, четири: точно така.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.q': "Трима ли сте?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a': "Не, четирима сме.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.mustcan': "Трябва, мога", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmoet': "трябва (от moeten)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikkan': "мога (от kunnen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikwil': "искам (от willen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmag': "имам право, разрешено ми е (от mogen)", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    's.mustcan.1': "Трябва да отида до тоалетната.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.2': "Не мога да го намеря.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.3': "Искам да помогна. Може ли?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.q': "Можеш ли да ми помогнеш?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a': "Да, мога. Какво трябва да направя?", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fivetoeight': "От пет до осем", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijf': "пет (5)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zes': "шест (6)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zeven': "седем (7)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.acht': "осем (8)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.1': "Започвам в седем часа.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.2': "Шест и две прави осем.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.3': "Още пет пъти.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.q': "Колко колеги има днес?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a': "Осем сме: седем колеги и аз.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.ninetotwelve': "От девет до дванайсет", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negen': "девет (9)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tien': "десет (10)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.elf': "единайсет (11)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twaalf': "дванайсет (12)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.1': "В дванайсет часа съм тук.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.2': "Единайсет или дванайсет? Още веднъж, моля.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.3': "Ние сме десет души.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.q': "Започваш ли в десет часа?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a': "Не, започвам в девет часа.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fourteen': "От четиринайсет до осемнайсет", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veertien': "четиринайсет (14)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijftien': "петнайсет (15)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zestien': "шестнайсет (16)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.achttien': "осемнайсет (18)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.1': "Работя петнайсет часа.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.2': "Не, не шестнайсет: четиринайсет.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.3': "Ние сме шестнайсет колеги.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.q': "На колко години си?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a': "На осемнайсет съм.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.twenty': "Двайсет, много, повече", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negentien': "деветнайсет (19)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twintig': "двайсет (20)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veel': "много", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meerdan': "повече от", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.1': "Двайсет е повече от десет.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.2': "Имам много въпроси.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.3': "На деветнайсет съм, не на двайсет.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.q': "Много работа ли е?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a': "Да, много. Но не е трудно.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

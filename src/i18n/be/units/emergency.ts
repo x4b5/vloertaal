@@ -65,10 +65,10 @@ export const uk: Gloss = {
 };
 
 export const tr: Gloss = {
-    "be.w.bhver": "EHBO’er (iş yerindeki ilk yardım görevlisi)", // nieuw, nalezen
+    "be.w.bhver": "EHBO’er (iş yerindeki ilk yardım görevlisi)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "Her kazayı bildir", // = c.accident
     "be.c.accident.b": "Her kazayı, küçük olsa bile, amirine veya EHBO’er’e (iş yerindeki ilk yardım görevlisine) söyle. Bir geçici iş ajansı (interimkantoor) üzerinden mi çalışıyorsun? Ajansa da haber ver. Acil durumda önce 112’yi ara. İşveren kazayı iş kazası sigortacısına (arbeidsongevallenverzekeraar) bildirir: tedavi masraflarını o öder. Ciddi bir kaza ayrıca Toezicht op het Welzijn op het Werk’e bildirilir. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.accident.p": "İş arkadaşım yaralandı. EHBO’er nerede?", // nieuw, nalezen
+    "be.c.accident.p": "İş arkadaşım yaralandı. EHBO’er nerede?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": "Bir şey kaldırırken sırtını incitiyorsun. İşini kaybetmekten korkuyorsun. Ne yaparsın?", // = c.accident.s
     "be.c.accident.o1": "Aynı gün amirine bildirirsin.", // = c.accident.o1
     "be.c.accident.o2": "İşini kaybetmemek için hiçbir şey söylemezsin.", // = c.accident.o2
@@ -101,22 +101,22 @@ export const ro: Gloss = {
 };
 
 export const bg: Gloss = {
-    "be.w.bhver": "EHBO’er (служителят за първа помощ във фирмата)", // nieuw, nalezen
+    "be.w.bhver": "EHBO’er (служителят за първа помощ във фирмата)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "Съобщавай за всяка злополука", // = c.accident
-    "be.c.accident.b": "Казвай на началника или на EHBO’er (служителя за първа помощ във фирмата) за всяка злополука, дори малка. Работиш чрез агенция за временна работа (interimkantoor)? Кажи и на агенцията. При спешен случай първо се обади на 112. Работодателят съобщава за злополуката на своя застраховател за трудови злополуки (arbeidsongevallenverzekeraar): той плаща лечението. За тежка злополука се съобщава и на Toezicht op het Welzijn op het Werk. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen
-    "be.c.accident.p": "Колегата ми е ранен. Къде е EHBO’er?", // nieuw, nalezen
+    "be.c.accident.b": "Казвай на началника или на EHBO’er (служителя за първа помощ във фирмата) за всяка злополука, дори малка. Работиш чрез агенция за временна работа (interimkantoor)? Кажи и на агенцията. При спешен случай първо се обади на 112. Работодателят съобщава за злополуката на своя застраховател за трудови злополуки (arbeidsongevallenverzekeraar): той плаща лечението. За тежка злополука се съобщава и на Toezicht op het Welzijn op het Werk. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.p": "Колегата ми е ранен. Къде е EHBO’er?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": "Докато вдигаш нещо, си нараняваш гърба. Страх те е да не загубиш работата си. Какво правиш?", // = c.accident.s
     "be.c.accident.o1": "Съобщаваш на началника още същия ден.", // = c.accident.o1
     "be.c.accident.o2": "Не казваш нищо, за да не загубиш работата си.", // = c.accident.o2
     "be.c.accident.o3": "Чакаш да видиш дали болката ще мине от само себе си.", // = c.accident.o3
-    "be.c.accident.w": "Съобщи още същия ден, дори ако изглежда дребно: болката може да се влоши по-късно. Работодателят няма право да те наказва за това съобщение. Работиш чрез агенция за временна работа? Кажи и на агенцията.", // nieuw, nalezen
+    "be.c.accident.w": "Съобщи още същия ден, дори ако изглежда дребно: болката може да се влоши по-късно. Работодателят няма право да те наказва за това съобщение. Работиш чрез агенция за временна работа? Кажи и на агенцията.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const es: Gloss = {
-    "be.w.bhver": "el EHBO’er (la persona de primeros auxilios de la empresa)", // nieuw, nalezen
+    "be.w.bhver": "el EHBO’er (la persona de primeros auxilios de la empresa)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "Avisa de cada accidente", // = c.accident
     "be.c.accident.b": "Cuéntale cada accidente, también uno pequeño, a tu encargado o al EHBO’er (la persona de primeros auxilios de la empresa). ¿Trabajas a través de una agencia de trabajo temporal (interimkantoor)? Avisa también a la agencia. En una emergencia, llama primero al 112. Tu empresa avisa del accidente a su seguro de accidentes de trabajo (arbeidsongevallenverzekeraar): ese seguro paga los gastos médicos. Un accidente grave se avisa también a Toezicht op het Welzijn op het Werk. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.accident.p": "Mi compañero está herido. ¿Dónde está el EHBO’er?", // nieuw, nalezen
+    "be.c.accident.p": "Mi compañero está herido. ¿Dónde está el EHBO’er?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": "Te haces daño en la espalda al levantar algo. Tienes miedo de perder tu trabajo. ¿Qué haces?", // = c.accident.s
     "be.c.accident.o1": "Se lo dices a tu encargado el mismo día.", // = c.accident.o1
     "be.c.accident.o2": "No dices nada, para no perder tu trabajo.", // = c.accident.o2
@@ -125,15 +125,15 @@ export const es: Gloss = {
 };
 
 export const pt: Gloss = {
-    "be.w.bhver": "o EHBO’er (o socorrista da empresa)", // nieuw, nalezen
+    "be.w.bhver": "o EHBO’er (o socorrista da empresa)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "Comunica todos os acidentes", // = c.accident
-    "be.c.accident.b": "Conta ao teu chefe ou ao EHBO’er (o socorrista da empresa) todos os acidentes, também os pequenos. Trabalhas através de uma agência de trabalho temporário (interimkantoor)? Avisa também a agência. Numa emergência, liga primeiro para o 112. O teu empregador comunica o acidente ao seu seguro de acidentes de trabalho (arbeidsongevallenverzekeraar): o seguro paga os tratamentos. Um acidente grave é comunicado também ao Toezicht op het Welzijn op het Werk. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen
-    "be.c.accident.p": "O meu colega está ferido. Onde está o EHBO’er?", // nieuw, nalezen
+    "be.c.accident.b": "Conta ao teu chefe ou ao EHBO’er (o socorrista da empresa) todos os acidentes, também os pequenos. Trabalhas através de uma agência de trabalho temporário (interimkantoor)? Avisa também a agência. Numa emergência, liga primeiro para o 112. O teu empregador comunica o acidente ao seu seguro de acidentes de trabalho (arbeidsongevallenverzekeraar): o seguro paga os tratamentos. Um acidente grave é comunicado também ao Toezicht op het Welzijn op het Werk. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.accident.p": "O meu colega está ferido. Onde está o EHBO’er?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": "Magoaste as costas a levantar um peso. Tens medo de perder o emprego. O que fazes?", // = c.accident.s
     "be.c.accident.o1": "Comunicas ao teu chefe no mesmo dia.", // = c.accident.o1
     "be.c.accident.o2": "Não dizes nada, para não perderes o emprego.", // = c.accident.o2
     "be.c.accident.o3": "Esperas para ver se a dor passa sozinha.", // = c.accident.o3
-    "be.c.accident.w": "Comunica no mesmo dia, mesmo que pareça pouca coisa: a dor pode piorar mais tarde. O teu empregador não te pode castigar por o comunicares. Trabalhas através de uma agência de trabalho temporário? Diz também à agência.", // nieuw, nalezen
+    "be.c.accident.w": "Comunica no mesmo dia, mesmo que pareça pouca coisa: a dor pode piorar mais tarde. O teu empregador não te pode castigar por o comunicares. Trabalhas através de uma agência de trabalho temporário? Diz também à agência.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -149,10 +149,10 @@ export const fr: Gloss = {
 };
 
 export const de: Gloss = {
-    "be.w.bhver": "der EHBO’er (der betriebliche Ersthelfer)", // nieuw, nalezen
+    "be.w.bhver": "der EHBO’er (der betriebliche Ersthelfer)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident": "Melde jeden Unfall", // = c.accident
     "be.c.accident.b": "Sag deinem Vorgesetzten oder dem EHBO’er (dem betrieblichen Ersthelfer) Bescheid, bei jedem Unfall, auch bei einem kleinen. Arbeitest du über eine Zeitarbeitsfirma (interimkantoor)? Sag es auch dort. Im Notfall ruf zuerst 112 an. Dein Arbeitgeber meldet den Unfall seiner Arbeitsunfallversicherung (arbeidsongevallenverzekeraar): Sie bezahlt die Behandlung. Ein schwerer Unfall wird auch dem Toezicht op het Welzijn op het Werk gemeldet. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen // nagelezen AI ronde 3
-    "be.c.accident.p": "Mein Kollege ist verletzt. Wo ist der EHBO’er?", // nieuw, nalezen
+    "be.c.accident.p": "Mein Kollege ist verletzt. Wo ist der EHBO’er?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.accident.s": "Du hast dir beim Heben den Rücken verletzt. Du hast Angst, deine Arbeit zu verlieren. Was machst du?", // = c.accident.s
     "be.c.accident.o1": "Melde es deinem Vorgesetzten am selben Tag.", // = c.accident.o1
     "be.c.accident.o2": "Sag nichts, damit du deine Arbeit nicht verlierst.", // = c.accident.o2

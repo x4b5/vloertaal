@@ -60,7 +60,7 @@ export const uk: Gloss = {
 };
 
 export const tr: Gloss = {
-    "be.c.direct": "Dikkatli sözler, açık bir mesaj", // nieuw, nalezen
+    "be.c.direct": "Dikkatli sözler, açık bir mesaj", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.b": "Flaman iş arkadaşları çoğu zaman bir şeyi dikkatli söyler, örneğin “Zou je die doos daar willen zetten?” Bu çoğu zaman yine de açık bir istektir: yap. Bazı iş arkadaşları çok dolaysızdır, örneğin “Dat is fout”. Genelde kaba olmak istemezler. Sen de düşündüğünü söyleyebilirsin, yeter ki kibar kal.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.direct.p": "Tamam, o zaman nasıl yapmalı?", // = c.direct.p
     "be.c.direct.s": "Bir iş arkadaşın diyor ki: “Nee, dat is fout. Die doos moet daar.” Ne yaparsın?", // = c.direct.s
@@ -93,8 +93,8 @@ export const ro: Gloss = {
 };
 
 export const bg: Gloss = {
-    "be.c.direct": "Внимателни думи, ясно послание", // nieuw, nalezen
-    "be.c.direct.b": "Фламандските колеги често казват нещата внимателно, например „Zou je die doos daar willen zetten?“ Това често все пак е ясна молба: направи го. Някои колеги са много директни, например „Dat is fout“. Обикновено не искат да са груби. И ти можеш да казваш какво мислиш, стига да говориш любезно.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.direct": "Внимателни думи, ясно послание", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.b": "Фламандските колеги често казват нещата внимателно, например „Zou je die doos daar willen zetten?“ Това често все пак е ясна молба: направи го. Някои колеги са много директни, например „Dat is fout“. Обикновено не искат да са груби. И ти можеш да казваш какво мислиш, стига да говориш любезно.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.p": "Добре, а как трябва да се направи?", // = c.direct.p
     "be.c.direct.s": "Колега казва: „Nee, dat is fout. Die doos moet daar.“ Какво правиш?", // = c.direct.s
     "be.c.direct.o1": "Питаш как трябва да се направи и преместваш кашона.", // = c.direct.o1
@@ -104,10 +104,10 @@ export const bg: Gloss = {
 };
 
 export const es: Gloss = {
-    "be.c.direct": "Palabras suaves, mensaje claro", // nieuw, nalezen
-    "be.c.direct.b": "Los compañeros flamencos muchas veces dicen las cosas con cuidado, como «Zou je die doos daar willen zetten?». Muchas veces es igualmente una petición clara: hazlo. Algunos compañeros son muy directos, como «Dat is fout». Normalmente no lo dicen con mala intención. Tú también puedes decir lo que piensas, siempre con amabilidad.", // nieuw, nalezen
+    "be.c.direct": "Palabras suaves, mensaje claro", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.b": "Los compañeros flamencos muchas veces dicen las cosas con cuidado, como «Zou je die doos daar willen zetten?». Muchas veces es igualmente una petición clara: hazlo. Algunos compañeros son muy directos, como «Dat is fout». Normalmente no lo dicen con mala intención. Tú también puedes decir lo que piensas, siempre con amabilidad.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.p": "De acuerdo, ¿entonces cómo se hace?", // = c.direct.p
-    "be.c.direct.s": "Un compañero dice: “Nee, dat is fout. Die doos moet daar”. ¿Qué haces?", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.direct.s
+    "be.c.direct.s": "Un compañero dice: “Nee, dat is fout. Die doos moet daar”. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.o1": "Preguntas cómo se hace y mueves la caja.", // = c.direct.o1
     "be.c.direct.o2": "Pides perdón muchas veces: tu compañero está enfadado.", // = c.direct.o2
     "be.c.direct.o3": "No dices nada y dejas la caja donde está.", // = c.direct.o3
@@ -115,8 +115,8 @@ export const es: Gloss = {
 };
 
 export const pt: Gloss = {
-    "be.c.direct": "Palavras cuidadosas, mensagem clara", // nieuw, nalezen
-    "be.c.direct.b": "Os colegas flamengos dizem muitas vezes as coisas com cuidado, como «Zou je die doos daar willen zetten?». Muitas vezes é mesmo assim um pedido claro: faz isso. Alguns colegas são muito diretos, como «Dat is fout». Normalmente não querem ser mal-educados. Tu também podes dizer o que pensas, desde que continues simpático.", // nieuw, nalezen
+    "be.c.direct": "Palavras cuidadosas, mensagem clara", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.b": "Os colegas flamengos dizem muitas vezes as coisas com cuidado, como «Zou je die doos daar willen zetten?». Muitas vezes é mesmo assim um pedido claro: faz isso. Alguns colegas são muito diretos, como «Dat is fout». Normalmente não querem ser mal-educados. Tu também podes dizer o que pensas, desde que o faças com simpatia.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.direct.p": "Está bem, então como se faz?", // = c.direct.p
     "be.c.direct.s": "Um colega diz: \"Nee, dat is fout. Die doos moet daar.\" O que fazes?", // = c.direct.s
     "be.c.direct.o1": "Perguntas como se faz e mudas a caixa de sítio.", // = c.direct.o1
@@ -137,8 +137,8 @@ export const fr: Gloss = {
 };
 
 export const de: Gloss = {
-    "be.c.direct": "Vorsichtige Worte, klare Botschaft", // nieuw, nalezen
-    "be.c.direct.b": "Flämische Kollegen sagen Dinge oft vorsichtig, zum Beispiel „Zou je die doos daar willen zetten?“. Das ist oft trotzdem eine klare Bitte: Mach es. Manche Kollegen sind sehr direkt, zum Beispiel „Dat is fout“. Meistens meinen sie es nicht unhöflich. Du darfst auch sagen, was du denkst, solange du freundlich bleibst.", // nieuw, nalezen
+    "be.c.direct": "Vorsichtige Worte, klare Botschaft", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.b": "Flämische Kollegen sagen Dinge oft vorsichtig, zum Beispiel „Zou je die doos daar willen zetten?“. Das ist oft trotzdem eine klare Bitte: Mach es. Manche Kollegen sind sehr direkt, zum Beispiel „Dat is fout“. Meistens meinen sie es nicht unhöflich. Du darfst auch sagen, was du denkst, solange du freundlich bleibst.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.p": "Okay, wie muss es dann gemacht werden?", // = c.direct.p
     "be.c.direct.s": "Ein Kollege sagt: „Nee, dat is fout. Die doos moet daar.“ Was machst du?", // = c.direct.s
     "be.c.direct.o1": "Frag, wie es gemacht werden muss, und stell den Karton um.", // = c.direct.o1

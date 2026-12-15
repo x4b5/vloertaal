@@ -113,18 +113,18 @@ export const uk: CultureTranslation = {
 
 export const tr: CultureTranslation = {
   ui: {
-    beNlOnly: 'Bu Hollanda ile ilgili. Belçika’da durum farklı.', // nieuw, nalezen
-    beTaalBeta: 'Belçika dersleri yeni ve henüz bir uzman tarafından kontrol edilmedi.', // nieuw, nalezen
-    whoLegalBe: 'Sözleşmen, maaşın veya işten çıkarılman hakkında bir avukattan ücretsiz ilk danışmanlık.', // nieuw, nalezen
-    whoInspectionBe: 'Çok düşük maaşı veya sözleşmesiz çalışmayı bildir.', // nieuw, nalezen
-    whoExploitBe: 'İşte sömürülüyorsun ya da öyle düşünüyorsun.', // nieuw, nalezen
-    whoUnionBe: 'Maaşın, sözleşmen konusunda veya işin bittiğinde yardım. Üyeler daha çok yardım alır.', // nieuw, nalezen
-    who1813Be: 'Hayatına son vermeyi düşünüyorsun ya da biri için endişeleniyorsun. Ücretsiz ve anonim.', // nieuw, nalezen
+    beNlOnly: 'Bu Hollanda ile ilgili. Belçika’da durum farklı.', // nieuw, nalezen // nagelezen AI 15 dec
+    beTaalBeta: 'Belçika dersleri yeni ve henüz bir uzman tarafından kontrol edilmedi.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoLegalBe: 'Sözleşmen, maaşın veya işten çıkarılman hakkında bir avukattan ücretsiz ilk danışmanlık.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoInspectionBe: 'Çok düşük maaşı veya sözleşmesiz çalışmayı bildir.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoExploitBe: 'İşte sömürülüyorsun ya da öyle düşünüyorsun.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoUnionBe: 'Maaşın, sözleşmen konusunda veya işin bittiğinde yardım. Üyeler daha çok yardım alır.', // nieuw, nalezen // nagelezen AI 15 dec
+    who1813Be: 'Hayatına son vermeyi düşünüyorsun ya da biri için endişeleniyorsun. Ücretsiz ve anonim.', // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
-    'be.theme.life': 'Belçika’da yaşam', // nieuw, nalezen
-    'be.closing.advice': 'Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.', // nieuw, nalezen
-    'be.closing.abuse': 'Genel bilgi. Kendi durumun için sendikaya, justitiehuis’e (ücretsiz hukuki danışmanlık) veya Payoke’ye sor.', // nieuw, nalezen
+    'be.theme.life': 'Belçika’da yaşam', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice': 'Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse': 'Genel bilgi. Kendi durumun için sendikaya, justitiehuis’e (ücretsiz hukuki danışmanlık) veya Payoke’ye sor.', // nieuw, nalezen // nagelezen AI 15 dec
     'be.closing.advice.nl': 'Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.',
     'be.closing.advice.nl2': 'Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.',
     'be.closing.abuse.nl': 'Genel bilgi. Kendi durumun için sendikaya, Juridisch Loket’e veya FairWork’e sor.',
@@ -173,18 +173,18 @@ export const ro: CultureTranslation = {
 
 export const bg: CultureTranslation = {
   ui: {
-    beNlOnly: 'Това е за Нидерландия. В Белгия е различно.', // nieuw, nalezen
-    beTaalBeta: 'Белгийските уроци са нови и още не са проверени от експерт.', // nieuw, nalezen
-    whoLegalBe: 'Първи безплатен съвет от адвокат за договора, заплатата или уволнението.', // nieuw, nalezen
-    whoInspectionBe: 'Съобщи за твърде ниска заплата или работа без договор.', // nieuw, nalezen
-    whoExploitBe: 'Някой те експлоатира на работа, или мислиш, че е така.', // nieuw, nalezen
-    whoUnionBe: 'Помощ за заплатата, договора или когато работата свършва. Членовете получават повече помощ.', // nieuw, nalezen
-    who1813Be: 'Мислиш да сложиш край на живота си или се тревожиш за някого. Безплатно и анонимно.', // nieuw, nalezen
+    beNlOnly: 'Това е за Нидерландия. В Белгия е различно.', // nieuw, nalezen // nagelezen AI 15 dec
+    beTaalBeta: 'Белгийските уроци са нови и още не са проверени от експерт.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoLegalBe: 'Първи безплатен съвет от адвокат за договора, заплатата или уволнението.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoInspectionBe: 'Съобщи за твърде ниска заплата или работа без договор.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoExploitBe: 'Някой те експлоатира на работа, или мислиш, че е така.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoUnionBe: 'Помощ за заплатата, договора или когато работата свършва. Членовете получават повече помощ.', // nieuw, nalezen // nagelezen AI 15 dec
+    who1813Be: 'Мислиш да сложиш край на живота си или се тревожиш за някого. Безплатно и анонимно.', // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
-    'be.theme.life': 'Живот в Белгия', // nieuw, nalezen
-    'be.closing.advice': 'Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).', // nieuw, nalezen
-    'be.closing.abuse': 'Това е обща информация. За твоя случай питай синдиката, justitiehuis (безплатен правен съвет) или Payoke.', // nieuw, nalezen
+    'be.theme.life': 'Живот в Белгия', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice': 'Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse': 'Това е обща информация. За твоя случай питай синдиката, justitiehuis (безплатен правен съвет) или Payoke.', // nieuw, nalezen // nagelezen AI 15 dec
     'be.closing.advice.nl': 'Това е обща информация. За твоя случай питай работодателя, синдиката или Juridisch Loket.',
     'be.closing.advice.nl2': 'Това е обща информация. За твоя случай питай работодателя, синдиката или Juridisch Loket.',
     'be.closing.abuse.nl': 'Това е обща информация. За твоя случай питай синдиката, Juridisch Loket или FairWork.',
@@ -193,18 +193,18 @@ export const bg: CultureTranslation = {
 
 export const es: CultureTranslation = {
   ui: {
-    beNlOnly: 'Esto trata de los Países Bajos. En Bélgica es diferente.', // nieuw, nalezen
-    beTaalBeta: 'Las lecciones belgas son nuevas y un experto todavía no las ha revisado.', // nieuw, nalezen
-    whoLegalBe: 'Un primer consejo gratis de un abogado sobre tu contrato, tu sueldo o un despido.', // nieuw, nalezen
-    whoInspectionBe: 'Denuncia un sueldo demasiado bajo o un trabajo sin contrato.', // nieuw, nalezen
-    whoExploitBe: 'Te explotan en el trabajo, o crees que te explotan.', // nieuw, nalezen
-    whoUnionBe: 'Ayuda con tu sueldo, tu contrato o cuando termina tu trabajo. Los miembros reciben más ayuda.', // nieuw, nalezen
-    who1813Be: 'Piensas en quitarte la vida o te preocupa alguien. Gratis y anónimo.', // nieuw, nalezen
+    beNlOnly: 'Esto trata de los Países Bajos. En Bélgica es diferente.', // nieuw, nalezen // nagelezen AI 15 dec
+    beTaalBeta: 'Las lecciones belgas son nuevas y un experto todavía no las ha revisado.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoLegalBe: 'Un primer consejo gratis de un abogado sobre tu contrato, tu sueldo o un despido.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoInspectionBe: 'Denuncia un sueldo demasiado bajo o un trabajo sin contrato.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoExploitBe: 'Te explotan en el trabajo, o crees que te explotan.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoUnionBe: 'Ayuda con tu sueldo, tu contrato o cuando termina tu trabajo. Los miembros reciben más ayuda.', // nieuw, nalezen // nagelezen AI 15 dec
+    who1813Be: 'Piensas en quitarte la vida o te preocupa alguien. Gratis y anónimo.', // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
-    'be.theme.life': 'Vivir en Bélgica', // nieuw, nalezen
-    'be.closing.advice': 'Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).', // nieuw, nalezen
-    'be.closing.abuse': 'Es información general. Para tu situación: pregunta al sindicato, al justitiehuis (consejo legal gratis) o a Payoke.', // nieuw, nalezen
+    'be.theme.life': 'Vivir en Bélgica', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice': 'Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse': 'Es información general. Para tu situación: pregunta al sindicato, al justitiehuis (consejo legal gratis) o a Payoke.', // nieuw, nalezen // nagelezen AI 15 dec
     'be.closing.advice.nl': 'Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al Juridisch Loket.',
     'be.closing.advice.nl2': 'Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al Juridisch Loket.',
     'be.closing.abuse.nl': 'Es información general. Para tu situación: pregunta al sindicato, al Juridisch Loket o a FairWork.',
@@ -213,18 +213,18 @@ export const es: CultureTranslation = {
 
 export const pt: CultureTranslation = {
   ui: {
-    beNlOnly: 'Isto é sobre os Países Baixos. Na Bélgica é diferente.', // nieuw, nalezen
-    beTaalBeta: 'As lições belgas são novas e ainda não foram verificadas por um especialista.', // nieuw, nalezen
-    whoLegalBe: 'Um primeiro conselho grátis de um advogado sobre o teu contrato, o teu salário ou um despedimento.', // nieuw, nalezen
-    whoInspectionBe: 'Denuncia salário baixo demais ou trabalho sem contrato.', // nieuw, nalezen
-    whoExploitBe: { m: 'Estás a ser explorado no trabalho, ou achas que sim.', f: 'Estás a ser explorada no trabalho, ou achas que sim.', x: 'Alguém está a explorar-te no trabalho, ou achas que sim.' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-    whoUnionBe: 'Ajuda com o teu salário, o teu contrato ou quando o trabalho acaba. Os sócios recebem mais ajuda.', // nieuw, nalezen
-    who1813Be: 'Pensas em pôr fim à vida, ou alguém te preocupa. Gratuito e anónimo.', // nieuw, nalezen
+    beNlOnly: 'Isto é sobre os Países Baixos. Na Bélgica é diferente.', // nieuw, nalezen // nagelezen AI 15 dec
+    beTaalBeta: 'As lições belgas são novas e ainda não foram verificadas por um especialista.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoLegalBe: 'Um primeiro conselho grátis de um advogado sobre o teu contrato, o teu salário ou um despedimento.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoInspectionBe: 'Denuncia salário baixo demais ou trabalho sem contrato.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoExploitBe: { m: 'Estás a ser explorado no trabalho, ou achas que sim.', f: 'Estás a ser explorada no trabalho, ou achas que sim.', x: 'Alguém está a explorar-te no trabalho, ou achas que sim.' }, // nieuw, nalezen // nagelezen AI 15 dec
+    whoUnionBe: 'Ajuda com o teu salário, o teu contrato ou quando o trabalho acaba. Os sócios recebem mais ajuda.', // nieuw, nalezen // nagelezen AI 15 dec
+    who1813Be: 'Pensas em pôr fim à vida, ou alguém te preocupa. Gratuito e anónimo.', // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
-    'be.theme.life': 'Viver na Bélgica', // nieuw, nalezen
-    'be.closing.advice': 'Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).', // nieuw, nalezen
-    'be.closing.abuse': 'Informação geral. Para a tua situação: pergunta ao sindicato, ao justitiehuis (conselho jurídico grátis) ou à Payoke.', // nieuw, nalezen
+    'be.theme.life': 'Viver na Bélgica', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice': 'Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse': 'Informação geral. Para a tua situação: pergunta ao sindicato, ao justitiehuis (conselho jurídico grátis) ou à Payoke.', // nieuw, nalezen // nagelezen AI 15 dec
     'be.closing.advice.nl': 'Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.',
     'be.closing.advice.nl2': 'Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.',
     'be.closing.abuse.nl': 'Informação geral. Para a tua situação: pergunta ao sindicato, ao Juridisch Loket ou à FairWork.',
@@ -253,18 +253,18 @@ export const fr: CultureTranslation = {
 
 export const de: CultureTranslation = {
   ui: {
-    beNlOnly: 'Hier geht es um die Niederlande. In Belgien ist es anders.', // nieuw, nalezen
-    beTaalBeta: 'Die belgischen Lektionen sind neu und noch nicht von einer Fachperson geprüft.', // nieuw, nalezen
-    whoLegalBe: 'Kostenlose erste Beratung durch einen Anwalt zu deinem Vertrag, deinem Lohn oder einer Kündigung.', // nieuw, nalezen
-    whoInspectionBe: 'Melde zu wenig Lohn oder Arbeit ohne Vertrag.', // nieuw, nalezen
-    whoExploitBe: 'Du wirst bei der Arbeit ausgebeutet, oder du glaubst das.', // nieuw, nalezen
-    whoUnionBe: 'Hilfe bei deinem Lohn, deinem Vertrag oder wenn deine Arbeit endet. Mitglieder bekommen mehr Hilfe.', // nieuw, nalezen
-    who1813Be: 'Du denkst daran, dir das Leben zu nehmen, oder du machst dir Sorgen um jemanden. Kostenlos und anonym.', // nieuw, nalezen
+    beNlOnly: 'Hier geht es um die Niederlande. In Belgien ist es anders.', // nieuw, nalezen // nagelezen AI 15 dec
+    beTaalBeta: 'Die belgischen Lektionen sind neu und noch nicht von einer Fachperson geprüft.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoLegalBe: 'Kostenlose erste Beratung durch einen Anwalt zu deinem Vertrag, deinem Lohn oder einer Kündigung.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoInspectionBe: 'Melde zu wenig Lohn oder Arbeit ohne Vertrag.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoExploitBe: 'Du wirst bei der Arbeit ausgebeutet, oder du glaubst das.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoUnionBe: 'Hilfe bei deinem Lohn, deinem Vertrag oder wenn deine Arbeit endet. Mitglieder bekommen mehr Hilfe.', // nieuw, nalezen // nagelezen AI 15 dec
+    who1813Be: 'Du denkst daran, dir das Leben zu nehmen, oder du machst dir Sorgen um jemanden. Kostenlos und anonym.', // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
-    'be.theme.life': 'Leben in Belgien', // nieuw, nalezen
-    'be.closing.advice': 'Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).', // nieuw, nalezen
-    'be.closing.abuse': 'Allgemeine Informationen. Für deine Situation: Frag die Gewerkschaft, das Justitiehuis (kostenlose Rechtsberatung) oder Payoke.', // nieuw, nalezen
+    'be.theme.life': 'Leben in Belgien', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice': 'Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse': 'Allgemeine Informationen. Für deine Situation: Frag die Gewerkschaft, das Justitiehuis (kostenlose Rechtsberatung) oder Payoke.', // nieuw, nalezen // nagelezen AI 15 dec
     'be.closing.advice.nl': 'Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.',
     'be.closing.advice.nl2': 'Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.',
     'be.closing.abuse.nl': 'Allgemeine Informationen. Für deine Situation: Frag die Gewerkschaft, das Juridisch Loket oder FairWork.',

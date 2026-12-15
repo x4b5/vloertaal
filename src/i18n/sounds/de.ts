@@ -45,19 +45,19 @@ const t: CultureTranslation = {
     'c.pbgk.a': 'Gut, aber mir ist kalt.',
     'c.pbgk.a.why': 'Gefragt, wie es dir geht: eine Antwort, und wie du dich fühlst.',
     // The fourth lesson (5 December 2026): l.vowels.
-    'l.vowels': "i oder ie, o oder oo, e oder ee", // nieuw, nalezen
-    'w.kl.vis': "der Fisch", // nieuw, nalezen
-    'w.kl.vies': "schmutzig", // nieuw, nalezen
-    'w.kl.rok': "der Rock", // nieuw, nalezen
-    'w.kl.rook': "der Rauch", // nieuw, nalezen
-    'w.kl.pen': "der Stift", // nieuw, nalezen
-    'w.kl.peen': "die Möhre, die Karotte", // nieuw, nalezen
-    's.vowels.1': "Wasch dir die Hände. Sie sind schmutzig.", // nieuw, nalezen
-    's.vowels.2': "Ich sehe Rauch bei der Maschine.", // nieuw, nalezen
-    's.vowels.3': "Hast du einen Stift für mich?", // nieuw, nalezen
-    'c.vowels.q': "Was essen wir heute?", // nieuw, nalezen
-    'c.vowels.a': "Wir essen Fisch mit Möhren und Kartoffeln.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.vowels.a.why': "Gefragt, was es zum Mittagessen gibt: das Gericht, in wenigen Worten.", // nieuw, nalezen
+    'l.vowels': "i oder ie, o oder oo, e oder ee", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vis': "der Fisch", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.vies': "schmutzig", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rok': "der Rock", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.rook': "der Rauch", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.pen': "der Stift", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.kl.peen': "die Möhre, die Karotte", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.1': "Wasch dir die Hände. Sie sind schmutzig.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.2': "Ich sehe Rauch bei der Maschine.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.vowels.3': "Hast du einen Stift für mich?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.q': "Was essen wir heute?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a': "Wir essen Fisch mit Möhren und Kartoffeln.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.vowels.a.why': "Gefragt, was wir heute essen: das Gericht, in wenigen Worten.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     // "Hoe zeg je het?" (src/content/klankMond.ts): how the mouth makes each sound.
     'k.uitleg.a': 'Öffne den Mund, etwas weniger als bei „aa“. Die Zunge geht nach hinten. Sprich es kurz.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.aa': 'Öffne den Mund weit. Die Lippen sind locker. Die Zunge liegt tief und flach.', // nieuw, nalezen // nagelezen AI 28 nov

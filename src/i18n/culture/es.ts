@@ -16,7 +16,7 @@ const t: CultureTranslation = {
     'c.je': '¿“Jij” o “u”?',
     'c.je.b': 'En el trabajo, la mayoría de la gente se dice “jij”, muchas veces también al jefe. Si tienes dudas, empieza con “u” y escucha lo que hacen los demás. Aquí decir “jij” no es de mala educación.',
     'c.je.p': '¿Puedo decirte “jij”?',
-    'c.je.s': 'Tu nueva encargada dice: “Zeg maar jij, hoor!”. ¿Qué quiere decir?', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.je.s': 'Tu nueva encargada dice: “Zeg maar jij, hoor!”. ¿Qué quiere decir?', // nieuw, nalezen // nagelezen AI 15 dec
     'c.je.o1': 'Quiere que le digas “jij”.',
     'c.je.o2': 'Te pide que digas algo.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.je.o3': 'Quiere que hables con más educación.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -24,7 +24,7 @@ const t: CultureTranslation = {
     'c.names': 'El nombre de pila y un apretón de manos',
     'c.names.b': 'El primer día, da un apretón de manos corto, mira a la persona y di tu nombre. Los compañeros y los jefes normalmente se llaman por el nombre de pila.',
     'c.names.p': 'Hola, soy Henk. Soy nuevo aquí.',
-    'c.names.s': 'Un compañero se acerca a ti: “Hoi, ik ben Mark”. ¿Qué haces?', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.names.s': 'Un compañero se acerca a ti: “Hoi, ik ben Mark”. ¿Qué haces?', // nieuw, nalezen // nagelezen AI 15 dec
     'c.names.o1': 'Le das la mano y dices tu nombre.',
     'c.names.o2': 'Asientes, sonríes y esperas a que te pregunten.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.names.o3': 'Le das la mano y lo llamas “meneer” (señor).', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -63,7 +63,7 @@ const t: CultureTranslation = {
     'c.unsafe.w': 'Un casi accidente es un aviso. Contarlo ayuda a evitar un accidente de verdad. Tu empresa no te puede castigar por avisar.',
     'c.alarm': 'Suena la alarma: para y sal fuera', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.b': 'El primer día, pregunta dónde están las salidas de emergencia y el punto de encuentro. Cuando suene la alarma, deja de trabajar enseguida. Deja tus cosas y sal fuera por la ruta de evacuación. Usa la escalera, nunca el ascensor. En el punto de encuentro cuentan quién está fuera, así que quédate allí. Sal también cuando creas que es solo un simulacro.', // nieuw, nalezen // nagelezen AI 22 nov
-    'c.alarm.p': { m: 'Soy nuevo. ¿Dónde está el punto de encuentro?', f: 'Soy nueva. ¿Dónde está el punto de encuentro?', x: 'Acabo de llegar. ¿Dónde está el punto de encuentro?' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.alarm.p': { m: 'Soy nuevo. ¿Dónde está el punto de encuentro?', f: 'Soy nueva. ¿Dónde está el punto de encuentro?', x: 'Acabo de llegar. ¿Dónde está el punto de encuentro?' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.alarm.s': 'Suena la alarma de incendio. Casi has terminado un pedido. ¿Qué haces?', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.o1': 'Paras enseguida y vas al punto de encuentro.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.o2': 'Primero terminas el pedido, luego sales.', // nieuw, nalezen // nagelezen AI 22 nov
@@ -86,26 +86,26 @@ const t: CultureTranslation = {
     'c.notyet.o3': 'Dices “ja” y esperas que salga bien.',
     'c.notyet.w': 'Conducir una carretilla elevadora sin formación es peligroso, para ti y para los demás. Pedir formación u otro trabajo es normal, también cuando hay mucho trabajo.',
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift': "¿Pesa demasiado? Pide ayuda", // nieuw, nalezen
-    'c.lift.b': "Levantar mal es una causa frecuente de dolor de espalda en el trabajo. Dobla las rodillas, mantén la espalda recta y la carga cerca de ti. No gires la espalda: gira con los pies. No hay ningún peso que sea siempre seguro: también una caja ligera puede dañarte la espalda si la levantas a menudo. ¿Pesa demasiado o es demasiado grande? Usa un carro u otra ayuda mecánica, o levántala con alguien. La empresa te tiene que dar ayudas mecánicas cuando hagan falta y explicarte cómo levantar.", // nieuw, nalezen
-    'c.lift.p': { m: "Esto pesa demasiado para mí solo. ¿Quién me ayuda un momento?", f: "Esto pesa demasiado para mí sola. ¿Quién me ayuda un momento?", x: "Esto pesa demasiado para una sola persona. ¿Quién me ayuda un momento?" }, // nieuw, nalezen
-    'c.lift.s': "Una caja pesada tiene que ir a una estantería alta. Tienes prisa y no hay nadie cerca. ¿Qué haces?", // nieuw, nalezen
-    'c.lift.o1': "Esperas a un compañero, o usas una banqueta o un aparato elevador.", // nieuw, nalezen
-    'c.lift.o2': "La levantas sin ayuda, rápido: es solo una caja.", // nieuw, nalezen
-    'c.lift.o3': "La empujas hacia arriba por encima de tu cabeza.", // nieuw, nalezen
-    'c.lift.w': "Levantar mal una sola vez puede dañarte la espalda durante semanas. Esperar un minuto a que te ayuden es más rápido que estar de baja.", // nieuw, nalezen
-    'c.nearmiss': "Avisar no es chivarse", // nieuw, nalezen
-    'c.nearmiss.b': "Muchas empresas quieren saber de cada casi accidente: cuando casi pasa algo, pero nadie se hizo daño. Se lo dices a tu encargado, o rellenas un formulario o una app. No se trata de buscar culpables. La empresa quiere saber qué puede salir mal, para arreglarlo antes de que alguien se haga daño. Primero avisa a las personas que están cerca. Después, comunícalo.", // nieuw, nalezen
-    'c.nearmiss.p': "¿Dónde puedo avisar de un casi accidente?", // nieuw, nalezen
-    'c.nearmiss.s': "Un compañero tropieza con un cable y casi se cae. Se ríe: “Niks aan de hand.” ¿Qué haces?", // nieuw, nalezen
-    'c.nearmiss.o1': "Quitas el cable y se lo dices a tu encargado.", // nieuw, nalezen
-    'c.nearmiss.o2': "Te ríes con él: nadie se ha hecho daño.", // nieuw, nalezen
-    'c.nearmiss.o3': "Le dices al jefe que tu compañero camina sin cuidado.", // nieuw, nalezen
-    'c.nearmiss.w': "La próxima vez alguien se puede caer de verdad. El aviso es sobre el cable, no sobre tu compañero: así la empresa puede eliminar el peligro.", // nieuw, nalezen
+    'c.lift': "¿Pesa demasiado? Pide ayuda", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.b': "Levantar mal es una causa frecuente de dolor de espalda en el trabajo. Dobla las rodillas, mantén la espalda recta y la carga cerca de ti. No gires la espalda: gira con los pies. No hay ningún peso que sea siempre seguro: incluso una caja ligera puede dañarte la espalda si la levantas a menudo. ¿Pesa demasiado o es demasiado grande? Usa un carro u otra ayuda mecánica, o levántala con alguien. La empresa te tiene que dar ayudas mecánicas cuando hagan falta y explicarte cómo levantar.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.lift.p': { m: "Esto pesa demasiado para mí solo. ¿Quién me ayuda un momento?", f: "Esto pesa demasiado para mí sola. ¿Quién me ayuda un momento?", x: "Esto pesa demasiado para una sola persona. ¿Quién me ayuda un momento?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.s': "Una caja pesada tiene que ir a una estantería alta. Tienes prisa y no hay nadie cerca. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o1': "Esperas a un compañero, o usas una banqueta o un aparato elevador.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o2': "La levantas sin ayuda, rápido: es solo una caja.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.o3': "La empujas hacia arriba por encima de tu cabeza.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.w': "Levantar mal una sola vez puede dañarte la espalda durante semanas. Esperar un minuto a que te ayuden es más rápido que estar de baja.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss': "Avisar no es chivarse", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.b': "Muchas empresas quieren saber de cada casi accidente: cuando casi pasa algo, pero nadie se hizo daño. Se lo dices a tu encargado, o rellenas un formulario o una app. No se trata de buscar culpables. La empresa quiere saber qué puede salir mal, para arreglarlo antes de que alguien se haga daño. Primero avisa a las personas que están cerca. Después, comunícalo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.p': "¿Dónde puedo avisar de un casi accidente?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.s': "Un compañero tropieza con un cable y casi se cae. Se ríe: “Niks aan de hand.” ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o1': "Quitas el cable y se lo dices a tu encargado.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o2': "Te ríes con él: nadie se ha hecho daño.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.o3': "Le dices al jefe que tu compañero camina sin cuidado.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.w': "La próxima vez alguien se puede caer de verdad. El aviso es sobre el cable, no sobre tu compañero: así la empresa puede eliminar el peligro.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct': 'Ser directo no es de mala educación',
     'c.direct.b': 'Los compañeros en los Países Bajos muchas veces dicen las cosas de forma muy directa, como “Dat is fout” o “Doe het zo”. Normalmente no lo dicen con mala intención. Tú también puedes hablar de forma directa, siempre que sigas siendo amable.',
     'c.direct.p': 'De acuerdo, ¿entonces cómo se hace?',
-    'c.direct.s': 'Un compañero dice: “Nee, dat is fout. Die doos moet daar”. ¿Qué haces?', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.direct.s': 'Un compañero dice: “Nee, dat is fout. Die doos moet daar”. ¿Qué haces?', // nieuw, nalezen // nagelezen AI 15 dec
     'c.direct.o1': 'Preguntas cómo se hace y mueves la caja.',
     'c.direct.o2': 'Pides perdón muchas veces: tu compañero está enfadado.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.direct.o3': 'No dices nada y dejas la caja donde está.',
@@ -128,7 +128,7 @@ const t: CultureTranslation = {
     'c.time.w': 'Avisar pronto deja que el equipo se organice. Llegar tarde sin avisar se ve mucho peor que el retraso mismo.',
     'c.sick': 'Cómo avisar por enfermedad',
     'c.sick.b': 'Llama tú a tu encargado antes de que empiece tu turno, a no ser que tu empresa tenga otra norma. ¿Trabajas a través de una agencia? Avisa también a la agencia. No tienes que decir qué enfermedad tienes. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al Juridisch Loket.',
-    'c.sick.p': { m: 'Estoy enfermo. Hoy no puedo ir a trabajar.', f: 'Estoy enferma. Hoy no puedo ir a trabajar.', x: 'Me encuentro mal. Hoy no puedo ir a trabajar.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.sick.p': { m: 'Estoy enfermo. Hoy no puedo ir a trabajar.', f: 'Estoy enferma. Hoy no puedo ir a trabajar.', x: 'Me encuentro mal. Hoy no puedo ir a trabajar.' }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.sick.s': 'Te despiertas con fiebre. Tu turno empieza a las 7:00. ¿Qué haces?',
     'c.sick.o1': 'Llamas a tu encargado antes de las 7:00.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.sick.o2': 'Pides a un compañero que se lo diga al jefe más tarde.',
@@ -161,7 +161,7 @@ const t: CultureTranslation = {
     'c.clear': 'Di primero lo más importante', // nieuw, nalezen // nagelezen AI 22 nov
     'c.clear.b': 'En muchos idiomas es educado contar primero toda la historia, y lo importante al final. En el trabajo aquí es al revés. Primero di qué pasa o qué necesitas. Luego da el motivo. Habla con calma y para después de dos o tres frases, para que la otra persona pueda preguntar algo. También en una entrevista de trabajo: primero la respuesta, luego un ejemplo. Hablar despacio aquí no es de mala educación: ayuda a que te entiendan.',
     'c.clear.p': 'Perdón, lo digo otra vez con calma.', // nieuw, nalezen // nagelezen AI 22 nov
-    'c.clear.s': 'Llegas 20 minutos tarde. Tu encargado pregunta: “Wat is er?”. ¿Qué haces?', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.clear.s': 'Llegas 20 minutos tarde. Tu encargado pregunta: “Wat is er?”. ¿Qué haces?', // nieuw, nalezen // nagelezen AI 15 dec
     'c.clear.o1': 'Primero dices que llegas tarde y que lo sientes. Luego dices por qué.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.clear.o2': 'Cuentas todo lo que pasó esta mañana, desde el principio.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.clear.o3': 'No dices nada y empiezas a trabajar rápido.', // nieuw, nalezen // nagelezen AI 22 nov
@@ -202,7 +202,7 @@ const t: CultureTranslation = {
     's.task.2': 'He terminado esta tarea.',
     's.task.3': '¿Me lo puede enseñar otra vez?',
     'd.task.q': '¿Has terminado?',
-    'd.task.a': 'Casi. Necesito cinco minutos más.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'd.task.a': 'Casi. Necesito cinco minutos más.', // nieuw, nalezen // nagelezen AI 15 dec
     'l.clear': 'Corto y claro', // nieuw, nalezen // nagelezen AI 28 nov
     'w.kort': 'corto, breve', // nieuw, nalezen // nagelezen AI 28 nov
     'w.duidelijk': 'claro', // nieuw, nalezen // nagelezen AI 28 nov
@@ -211,7 +211,7 @@ const t: CultureTranslation = {
     'w.teveel': 'demasiado', // nieuw, nalezen // nagelezen AI 28 nov
     'w.vraag': 'la pregunta', // nieuw, nalezen // nagelezen AI 28 nov
     's.clear.1': 'Seré breve: la máquina está rota.', // nieuw, nalezen // nagelezen AI 28 nov
-    's.clear.2': { m: 'Primero lo más importante: estoy enfermo.', f: 'Primero lo más importante: estoy enferma.', x: 'Primero lo más importante: me encuentro mal.' }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.clear.2': { m: 'Primero lo más importante: estoy enfermo.', f: 'Primero lo más importante: estoy enferma.', x: 'Primero lo más importante: me encuentro mal.' }, // nieuw, nalezen // nagelezen AI 15 dec
     's.clear.3': 'Perdón, hablo demasiado rápido y demasiado.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.clear.q': '¿Está claro?', // nieuw, nalezen // nagelezen AI 28 nov
     'd.clear.a': 'Sí. Tengo una pregunta más.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -230,7 +230,7 @@ const t: CultureTranslation = {
     'c.newcolleague': "Enséñalo, paso a paso", // nieuw, nalezen // nagelezen AI 22 nov
     'c.newcolleague.b': "Lo que te costó a ti en tus primeras semanas también le cuesta a un compañero nuevo. Explica el trabajo en pasos pequeños: primero esto, luego aquello. No hables más rápido ni más alto: enséñalo, y deja que lo haga después de ti. No preguntes “Snap je het?”: mucha gente dice que sí, también cuando no lo entiende. Di mejor “Laat eens zien”, y mira. Dile dónde están las cosas, como el baño, el comedor y los guantes. Ten paciencia (geduld): aprender lleva tiempo, para todos.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.newcolleague.p': "¡Muy bien! Ahora el siguiente paso.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.newcolleague.s': "Le explicas una tarea a un compañero nuevo. Él dice: “Ja, ja, ik snap het”. ¿Qué haces?", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.newcolleague.s': "Le explicas una tarea a un compañero nuevo. Él dice: “Ja, ja, ik snap het”. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
     'c.newcolleague.o1': "Dices “Laat eens zien,” y miras cómo lo hace.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.newcolleague.o2': "Dices “Goed zo,” y vuelves a tu propio trabajo.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.newcolleague.o3': "Lo vuelves a explicar todo, más rápido y más alto.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -255,35 +255,35 @@ const t: CultureTranslation = {
     'w.bedoelen': 'querer decir', // nieuw, nalezen // nagelezen AI 28 nov
     'w.dus': 'entonces (para comprobar lo que has oído)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.doorvragen': 'seguir preguntando (hasta que esté claro)', // nieuw, nalezen // nagelezen AI 28 nov
-    's.listen.1': 'Entonces, ¿primero tengo que contar las cajas y luego empaquetar?', // nieuw, nalezen (taalregels 12 dec 2026)
+    's.listen.1': 'Entonces, ¿primero tengo que contar las cajas y luego empaquetar?', // nieuw, nalezen // nagelezen AI 15 dec
     's.listen.2': '¿Qué quieres decir con esa palabra?', // nieuw, nalezen // nagelezen AI 28 nov
     's.listen.3': 'Perdón, termina de hablar.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.q': 'Mañana ya empiezas a las cuatro.', // nieuw, nalezen // nagelezen AI 28 nov
     'd.listen.a': '¿En serio? ¿O era una broma?', // nieuw, nalezen // nagelezen AI 28 nov
-    'l.bodylang': "Lenguaje corporal", // nieuw, nalezen
-    'w.handgeven': "dar la mano", // nieuw, nalezen
-    'w.knikken': "asentir (con la cabeza)", // nieuw, nalezen
-    'w.glimlachen': "sonreír", // nieuw, nalezen
-    'w.armenoverelkaar': "los brazos cruzados", // nieuw, nalezen
-    'w.serieus': "serio (una cara seria)", // nieuw, nalezen
-    'w.lichaamstaal': "el lenguaje corporal", // nieuw, nalezen
-    's.bodylang.1': "Te miro, porque te estoy escuchando.", // nieuw, nalezen
-    's.bodylang.2': { m: "Tengo la cara seria, pero no estoy enfadado.", f: "Tengo la cara seria, pero no estoy enfadada.", x: "Tengo la cara seria, pero no me he enfadado." }, // nieuw, nalezen
-    's.bodylang.3': "Le doy la mano y digo mi nombre.", // nieuw, nalezen
-    'd.bodylang.q': { m: "¿Estás enfadado?", f: "¿Estás enfadada?", x: "¿Te has enfadado?" }, // nieuw, nalezen
-    'd.bodylang.a': "No, qué va. Solo estoy pensando.", // nieuw, nalezen
-    'l.handsigns': "Gestos en el trabajo", // nieuw, nalezen
-    'w.gebaar': "el gesto, la seña", // nieuw, nalezen
-    'w.duimomhoog': "el pulgar hacia arriba (vale, todo bien)", // nieuw, nalezen
-    'w.zwaaien': "saludar con la mano, hacer señas", // nieuw, nalezen
-    'w.verstaan': "oír (lo que alguien dice)", // nieuw, nalezen
-    'w.omhoog': "arriba, hacia arriba", // nieuw, nalezen
-    'w.omlaag': "abajo, hacia abajo", // nieuw, nalezen
-    's.handsigns.1': "Aquí hay mucho ruido. Hablamos con gestos.", // nieuw, nalezen
-    's.handsigns.2': "No te oigo. ¿Me lo puedes enseñar?", // nieuw, nalezen
-    's.handsigns.3': "La mano levantada es stop. El pulgar hacia arriba es: todo bien.", // nieuw, nalezen
-    'd.handsigns.q': "¿Qué gestos usáis aquí?", // nieuw, nalezen
-    'd.handsigns.a': "La mano levantada es stop. El resto te lo enseño enseguida.", // nieuw, nalezen
+    'l.bodylang': "Lenguaje corporal", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.handgeven': "dar la mano", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knikken': "asentir (con la cabeza)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.glimlachen': "sonreír", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.armenoverelkaar': "los brazos cruzados", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.serieus': "serio (una cara seria)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.lichaamstaal': "el lenguaje corporal", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.1': "Te miro, porque te estoy escuchando.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.2': { m: "Tengo la cara seria, pero no estoy enfadado.", f: "Tengo la cara seria, pero no estoy enfadada.", x: "Tengo la cara seria, pero no me he enfadado." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.bodylang.3': "Le doy la mano y digo mi nombre.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.q': { m: "¿Estás enfadado?", f: "¿Estás enfadada?", x: "¿Te has enfadado?" }, // nieuw, nalezen // nagelezen AI 15 dec
+    'd.bodylang.a': "No, qué va. Solo estoy pensando.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.handsigns': "Gestos en el trabajo", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.gebaar': "el gesto, la seña", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.duimomhoog': "el pulgar hacia arriba (vale, todo bien)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zwaaien': "saludar con la mano, hacer señas", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.verstaan': "oír (lo que alguien dice)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omhoog': "arriba, hacia arriba", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omlaag': "abajo, hacia abajo", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.1': "Aquí hay mucho ruido. Hablamos con gestos.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.2': "No te oigo. ¿Me lo puedes enseñar?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handsigns.3': "La mano levantada es stop. El pulgar hacia arriba es: todo bien.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.q': "¿Qué gestos usáis aquí?", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a': "La mano levantada es stop. El resto te lo enseño enseguida.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.calm': 'Mantener la calma', // nieuw, nalezen // nagelezen AI 28 nov
     'w.nadenken': 'pensar (en algo)', // nieuw, nalezen // nagelezen AI 28 nov
     'w.ademhalen': 'respirar', // nieuw, nalezen // nagelezen AI 28 nov
@@ -336,22 +336,22 @@ const t: CultureTranslation = {
     'c.listen.o2': 'Empiezas a hablar enseguida, para no olvidarlo.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.o3': 'Dices que sí a todo y no preguntas nada.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.listen.w': 'Cuando ella ha terminado, conoces toda la tarea. Repetirlo muestra que has escuchado, y ella todavía te puede corregir.', // nieuw, nalezen // nagelezen AI 22 nov
-    'c.bodylang': "Tu cuerpo también habla", // nieuw, nalezen
-    'c.bodylang.b': "Aquí, un apretón de manos corto y una sonrisa son un saludo normal. Mira a la persona que te habla: eso muestra que estás escuchando. Asentir con la cabeza significa “te oigo”. No significa “lo entiendo”. ¿Tienes dudas? Dilo. Los brazos cruzados o una cara seria normalmente no significan que alguien esté enfadado. Quizás la persona tiene frío, está cansada o está pensando. ¿Tienes dudas? Pregunta: “Is er iets?” Al hablar, la gente suele estar a más o menos un brazo de distancia.", // nieuw, nalezen
-    'c.bodylang.p': "Asiento con la cabeza, pero todavía no lo entiendo.", // nieuw, nalezen
-    'c.bodylang.s': "Un compañero está de brazos cruzados y no sonríe. ¿Está enfadado contigo? ¿Qué haces?", // nieuw, nalezen
-    'c.bodylang.o1': "Preguntas: “Is er iets?”", // nieuw, nalezen
-    'c.bodylang.o2': "Te mantienes lejos de él todo el día.", // nieuw, nalezen
-    'c.bodylang.o3': "Le devuelves una mirada de enfado.", // nieuw, nalezen
-    'c.bodylang.w': "Los brazos cruzados y una cara seria muchas veces no significan nada. Quizás tiene frío o está pensando. Si preguntas, lo sabes.", // nieuw, nalezen
-    'c.handsigns': "Hablar con las manos", // nieuw, nalezen
-    'c.handsigns.b': "Donde hay mucho ruido, o cuando llevas protección auditiva, la gente habla con las manos. Una mano abierta levantada significa stop. Una mano que te hace señas hacia sí significa ven. Una mano plana que baja despacio significa más despacio. Un pulgar hacia arriba significa vale, todo bien. Una mano detrás de la oreja significa: no te oigo. En algunos países, el pulgar hacia arriba es de mala educación. Aquí significa: bien. Cada lugar de trabajo puede tener sus propios gestos, por ejemplo para la grúa. Pregunta qué gestos se usan aquí. ¿No sabes qué significa un gesto? Para, y pregunta.", // nieuw, nalezen
-    'c.handsigns.p': "¿Qué gesto significa stop?", // nieuw, nalezen
-    'c.handsigns.s': "Un conductor de carretilla elevadora levanta una mano abierta hacia ti. ¿Qué haces?", // nieuw, nalezen
-    'c.handsigns.o1': "Te paras y esperas.", // nieuw, nalezen
-    'c.handsigns.o2': "Le saludas con la mano y sigues andando.", // nieuw, nalezen
-    'c.handsigns.o3': "Pasas deprisa, para quitarte de en medio.", // nieuw, nalezen
-    'c.handsigns.w': "Una mano abierta levantada significa stop. Puede que el conductor vea algo que tú no ves. Espera hasta que te indique que puedes seguir.", // nieuw, nalezen
+    'c.bodylang': "Tu cuerpo también habla", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.b': "Aquí, un apretón de manos corto y una sonrisa son un saludo normal. Mira a la persona que te habla: eso muestra que estás escuchando. Asentir con la cabeza significa “te oigo”. No significa “lo entiendo”. ¿Tienes dudas? Dilo. Los brazos cruzados o una cara seria normalmente no significan que alguien esté enfadado. Quizás la persona tiene frío, está cansada o está pensando. ¿Tienes dudas? Pregunta: “Is er iets?” Al hablar, la gente suele estar a más o menos un brazo de distancia.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.p': "Asiento con la cabeza, pero todavía no lo entiendo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.s': "Un compañero está de brazos cruzados y no sonríe. ¿Está enfadado contigo? ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o1': "Preguntas: “Is er iets?”", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o2': "Te mantienes lejos de él todo el día.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.o3': "Le devuelves una mirada de enfado.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.bodylang.w': "Los brazos cruzados y una cara seria muchas veces no significan nada. Quizás tiene frío o está pensando. Si preguntas, lo sabes.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns': "Hablar con las manos", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.b': "Donde hay mucho ruido, o cuando llevas protección auditiva, la gente habla con las manos. Una mano abierta levantada significa stop. Una mano que te hace señas hacia sí significa ven. Una mano plana que baja despacio significa más despacio. Un pulgar hacia arriba significa vale, todo bien. Una mano detrás de la oreja significa: no te oigo. En algunos países, el pulgar hacia arriba es de mala educación. Aquí significa: bien. Cada lugar de trabajo puede tener sus propios gestos, por ejemplo para la grúa. Pregunta qué gestos se usan aquí. ¿No sabes qué significa un gesto? Para, y pregunta.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.p': "¿Qué gesto significa stop?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.s': "Un conductor de carretilla elevadora levanta una mano abierta hacia ti. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o1': "Te paras y esperas.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o2': "Le saludas con la mano y sigues andando.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.o3': "Pasas deprisa, para quitarte de en medio.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handsigns.w': "Una mano abierta levantada significa stop. Puede que el conductor vea algo que tú no ves. Espera hasta que te indique que puedes seguir.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.calm': 'Mantén la calma, también cuando es difícil', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.b': 'Todo el mundo se enfada a veces, también en el trabajo. ¿Alguien se enfada contigo? Primero escucha, y mantén la calma. No tienes que contestar enseguida: “Mag ik even nadenken?”. ¿Te estás enfadando tú? Respira despacio, y di: “Kunnen we straks praten?” Luego, cuando haya calma, habla con la otra persona. ¿Hay mucho trabajo? Pregunta qué hay que hacer primero. Gritar, amenazar o empujar nunca está bien en el trabajo. Di que pare, y avisa a tu encargado (más en las lecciones “Respeto para todos” y “Pasarse de la raya”).', // nieuw, nalezen // nagelezen AI 22 nov
     'c.calm.p': 'Creo que es un malentendido.', // nieuw, nalezen // nagelezen AI 22 nov
@@ -458,13 +458,13 @@ const t: CultureTranslation = {
     'c.howto': "Comprueba si lo haces bien", // nieuw, nalezen // nagelezen AI 22 nov
     'c.howto.b': "¿No sabes bien cómo hay que hacer una tarea? Pregunta cómo, o pide a un compañero que mire tu trabajo un momento. Comprobar es normal aquí, también después de una semana o un mes. Adivinar cuesta más tiempo que preguntar: si hay un error, hay que hacerlo otra vez. “Doe ik het zo goed?” es una pregunta que a los compañeros les gusta oír.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.howto.p': "¿Miras un momento si está bien?", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.howto.s': { m: "Haces una tarea nueva. No estás seguro de hacerla bien. ¿Qué haces?", f: "Haces una tarea nueva. No estás segura de hacerla bien. ¿Qué haces?", x: "Haces una tarea nueva. No sabes si la haces bien. ¿Qué haces?" }, // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.howto.s': { m: "Haces una tarea nueva. No estás seguro de hacerla bien. ¿Qué haces?", f: "Haces una tarea nueva. No estás segura de hacerla bien. ¿Qué haces?", x: "Haces una tarea nueva. No sabes si la haces bien. ¿Qué haces?" }, // nieuw, nalezen // nagelezen AI 15 dec
     'c.howto.o1': "Pides a un compañero que la mire.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.howto.o2': "Sigues: a lo mejor está bien.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.howto.o3': "Paras y esperas hasta que venga alguien.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.howto.w': "Una mirada corta de un compañero ahorra mucho trabajo después. Y aprendes la tarea más rápido.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.mayask': "El buen momento para preguntar", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.mayask.b': "¿Es sobre seguridad, o algo puede salir mal ahora mismo? Pregunta enseguida, también cuando tu compañero está ocupado. ¿No es urgente? Espera hasta que tu compañero haya terminado, y entonces pregunta: “Heb je even tijd?”. ¿Tienes muchas preguntas pequeñas? Apúntalas y hazlas todas juntas. A nadie le molesta una pregunta. Un error cuesta más tiempo.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.mayask.b': "¿Es sobre seguridad, o algo puede salir mal ahora mismo? Pregunta enseguida, también cuando tu compañero está ocupado. ¿No es urgente? Espera hasta que tu compañero haya terminado, y entonces pregunta: “Heb je even tijd?”. ¿Tienes muchas preguntas pequeñas? Apúntalas y hazlas todas juntas. A nadie le molesta una pregunta. Un error cuesta más tiempo.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.mayask.p': "Perdón por molestar. ¿Tienes un momento?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.mayask.s': "Tu compañero está hablando por teléfono. Tienes una pregunta que no es urgente. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.mayask.o1': "Esperas hasta que termine la llamada y luego preguntas.", // nieuw, nalezen // nagelezen AI 22 nov

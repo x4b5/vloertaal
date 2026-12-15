@@ -20,6 +20,7 @@ export const UPDATES: Update[] = [
     date: '2026-12-15',
     items: [
       'Bij een nieuw woord hoor je het woord nog een keer, nadat je het zelf hebt gezegd. Op een iPhone kwam die tweede keer vaak niet. Dat is opgelost.',
+      'Ook de uitleg in het Turks, Bulgaars, Spaans, Portugees en Duits is opnieuw nagelezen, en ruim 200 teksten zijn verbeterd.',
       'De uitleg in het Pools, Roemeens, Oekraïens, Frans en Arabisch is opnieuw nagelezen. Ruim 250 teksten zijn verbeterd, vooral in de veiligheidstips: daar stond soms "kan" waar "mag" bedoeld is.',
       '"Zeg het hardop" verschijnt nu meteen als de stem stil is, een halve seconde eerder dan voorheen.',
       'Moet je iets zelf zeggen, na een gesprekje of bij "Probeer het vandaag"? Dan staat er nu "Zeg het in het Nederlands.", in je eigen taal. Eerst stond er "Wat zeg je?".',

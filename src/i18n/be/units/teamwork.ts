@@ -107,7 +107,7 @@ export const tr: Gloss = {
     "be.c.speakup.o1": "İş arkadaşına seni neyin rahatsız ettiğini söylersin.", // = c.speakup.o1
     "be.c.speakup.o2": "Susar ve gittikçe daha çok sinirlenirsin.", // = c.speakup.o2
     "be.c.speakup.o3": "Onu diğer bütün iş arkadaşlarına şikâyet edersin.", // = c.speakup.o3
-    "be.c.speakup.w": "Flandra’da insanlar bunu çoğu zaman dikkatli ve sakin bir anda söyler, ama söyler. Erken ve sakin söylemek ilişkiyi iyi tutar.", // nieuw, nalezen
+    "be.c.speakup.w": "Flandra’da insanlar bunu çoğu zaman dikkatli ve sakin bir anda söyler, ama söyler. Erken ve sakin söylemek ilişkiyi iyi tutar.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "Bitince söyle, anlamadığında sor", // = c.task
     "be.c.task.b": "Amir çoğu zaman bir işi birkaç kelimeyle verir ve bitince söylemeni bekler. Anlamadığında “ja” demek çoğu zaman hatalara yol açar. Tekrar sormak ya da göstermesini istemek burada normaldir ve kabalık değildir.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.task.p": "Bitti! Şimdi ne yapayım?", // = c.task.p
@@ -164,7 +164,7 @@ export const bg: Gloss = {
     "be.c.speakup.o1": "Казваш на колегата какво те притеснява.", // = c.speakup.o1
     "be.c.speakup.o2": { m: "Мълчиш и ставаш все по-ядосан.", f: "Мълчиш и ставаш все по-ядосана.", x: "Мълчиш и се ядосваш все повече." }, // = c.speakup.o2
     "be.c.speakup.o3": "Оплакваш се от него на всички други колеги.", // = c.speakup.o3
-    "be.c.speakup.w": "Във Фландрия хората често го казват внимателно, в спокоен момент, но го казват. Да го кажеш рано и спокойно пази добрите отношения.", // nieuw, nalezen
+    "be.c.speakup.w": "Във Фландрия хората често го казват внимателно, в спокоен момент, но го казват. Да го кажеш рано и спокойно пази добрите отношения.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "Кажи, когато приключиш, и питай, когато не е ясно", // = c.task
     "be.c.task.b": "Началникът често дава задача с няколко думи и очаква да кажеш, когато е готово. Да кажеш „ja“, когато не ти е ясно, често води до грешки. Да попиташ пак или да помолиш да ти покажат е нормално тук и не е грубо.", // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.task.p": "Готово! Какво да правя сега?", // = c.task.p
@@ -183,9 +183,9 @@ export const es: Gloss = {
     "be.c.speakup.o1": "Le dices al compañero lo que te molesta.", // = c.speakup.o1
     "be.c.speakup.o2": "Te callas y te enfadas cada vez más.", // = c.speakup.o2
     "be.c.speakup.o3": "Te quejas de él a todos los demás compañeros.", // = c.speakup.o3
-    "be.c.speakup.w": "En Flandes la gente muchas veces lo dice con cuidado, en un momento tranquilo, pero lo dice. Decirlo pronto y con calma mantiene buena la relación.", // nieuw, nalezen
+    "be.c.speakup.w": "En Flandes la gente muchas veces lo dice con cuidado, en un momento tranquilo, pero lo dice. Decirlo pronto y con calma mantiene buena la relación.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "Di cuándo has terminado, pregunta cuando no está claro", // = c.task
-    "be.c.task.b": "Un encargado muchas veces da una tarea en pocas palabras y espera que digas cuándo está hecha. Decir «ja» sin haber entendido lleva muchas veces a errores. Preguntar otra vez, o pedir que te lo enseñen, aquí es normal y no es de mala educación.", // nieuw, nalezen
+    "be.c.task.b": "Un encargado muchas veces da una tarea en pocas palabras y espera que digas cuándo está hecha. Decir «ja» sin haber entendido lleva muchas veces a errores. Preguntar otra vez, o pedir que te lo enseñen, aquí es normal y no es de mala educación.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task.p": "¡Listo! ¿Qué tengo que hacer ahora?", // = c.task.p
     "be.c.task.s": "Tu encargado te explica una tarea muy rápido. Solo has entendido la mitad. ¿Qué haces?", // = c.task.s
     "be.c.task.o1": "Pides que te lo enseñen una vez más.", // = c.task.o1
@@ -200,11 +200,11 @@ export const pt: Gloss = {
     "be.c.speakup.p": "Há uma coisa que me incomoda. Podemos falar um momento?", // = c.speakup.p
     "be.c.speakup.s": "Um colega deixa sempre o trabalho pesado para ti. Isso incomoda-te. O que fazes?", // = c.speakup.s
     "be.c.speakup.o1": "Dizes ao colega o que te incomoda.", // = c.speakup.o1
-    "be.c.speakup.o2": { m: "Ficas calado e cada vez mais zangado.", f: "Ficas calada e cada vez mais zangada.", x: "Não dizes nada e a tua raiva vai crescendo." }, // nieuw, nalezen (AI-correctie 28 nov 2026) = c.speakup.o2
+    "be.c.speakup.o2": { m: "Ficas calado e cada vez mais zangado.", f: "Ficas calada e cada vez mais zangada.", x: "Não dizes nada e a tua raiva vai crescendo." }, // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.speakup.o3": "Queixas-te dele a todos os outros colegas.", // = c.speakup.o3
-    "be.c.speakup.w": "Na Flandres as pessoas dizem-no muitas vezes com cuidado, num momento calmo, mas dizem. Dizê-lo cedo e com calma mantém a boa relação.", // nieuw, nalezen
+    "be.c.speakup.w": "Na Flandres as pessoas dizem-no muitas vezes com cuidado, num momento calmo, mas dizem. Dizê-lo cedo e com calma mantém a boa relação.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "Diz quando está feito, pergunta quando não está claro", // = c.task
-    "be.c.task.b": "Um chefe dá muitas vezes uma tarefa em poucas palavras e espera que digas quando está feita. Dizer «ja» sem perceber leva muitas vezes a erros. Perguntar outra vez, ou pedir que te mostrem, aqui é normal e não é falta de educação.", // nieuw, nalezen
+    "be.c.task.b": "Um chefe dá muitas vezes uma tarefa em poucas palavras e espera que digas quando está feita. Dizer «ja» sem perceber leva muitas vezes a erros. Perguntar outra vez, ou pedir que te mostrem, aqui é normal e não é falta de educação.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task.p": "Pronto! O que tenho de fazer agora?", // = c.task.p
     "be.c.task.s": "O teu chefe explica uma tarefa muito depressa. Só percebeste metade. O que fazes?", // = c.task.s
     "be.c.task.o1": "Pedes para ver outra vez.", // = c.task.o1
@@ -240,9 +240,9 @@ export const de: Gloss = {
     "be.c.speakup.o1": "Sag dem Kollegen, was dich stört.", // = c.speakup.o1
     "be.c.speakup.o2": "Schweig und werde immer wütender.", // = c.speakup.o2
     "be.c.speakup.o3": "Beschwer dich bei allen anderen Kollegen über ihn.", // = c.speakup.o3
-    "be.c.speakup.w": "In Flandern sagen die Leute es oft vorsichtig, in einem ruhigen Moment, aber sie sagen es. Früh und ruhig darüber zu sprechen hält die Beziehung gut.", // nieuw, nalezen
+    "be.c.speakup.w": "In Flandern sagen die Leute es oft vorsichtig, in einem ruhigen Moment, aber sie sagen es. Früh und ruhig darüber zu sprechen hält die Beziehung gut.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "Sag, wenn es fertig ist, frag, wenn es nicht klar ist", // = c.task
-    "be.c.task.b": "Ein Vorgesetzter gibt eine Aufgabe oft in wenigen Worten und erwartet, dass du sagst, wann sie fertig ist. „Ja“ zu sagen, wenn du es nicht verstanden hast, führt oft zu Fehlern. Nochmal fragen oder bitten, es dir zu zeigen, ist hier normal und nicht unhöflich.", // nieuw, nalezen
+    "be.c.task.b": "Ein Vorgesetzter gibt eine Aufgabe oft in wenigen Worten und erwartet, dass du sagst, wann sie fertig ist. „Ja“ zu sagen, wenn du es nicht verstanden hast, führt oft zu Fehlern. Nochmal fragen oder bitten, es dir zu zeigen, ist hier normal und nicht unhöflich.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task.p": "Fertig! Was soll ich jetzt machen?", // = c.task.p
     "be.c.task.s": "Dein Vorgesetzter erklärt eine Aufgabe sehr schnell. Du hast nur die Hälfte verstanden. Was machst du?", // = c.task.s
     "be.c.task.o1": "Bitte darum, es noch einmal zu sehen.", // = c.task.o1

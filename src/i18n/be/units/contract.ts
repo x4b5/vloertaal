@@ -250,52 +250,52 @@ export const uk: Gloss = {
 };
 
 export const tr: Gloss = {
-  'be.w.uitzendbureau': "geçici iş ajansı (interimkantoor)", // nieuw, nalezen
-  'be.s.findwork.2': "Sözleşme belirli süreli mi, belirsiz süreli mi?", // nieuw, nalezen
-  'be.w.oproepkracht': "yarı zamanlı", // nieuw, nalezen
-  'be.w.proeftijd': "ihbar tazminatı (ihbar süresi için ücretin)", // nieuw, nalezen
-  'be.w.cao': "ortak komite (sektörünün kurallarını belirler)", // nieuw, nalezen
-  'be.s.contract.2': "Sözleşmem bitiyor. C4 belgemi ne zaman alırım?", // nieuw, nalezen
-  'be.s.contract.3': "Hangi ortak komiteye bağlıyım?", // nieuw, nalezen
-  'be.w.uitzendkracht': "geçici işçi (interimkracht)", // nieuw, nalezen
-  'be.w.intercedent': "danışman (ajanstaki irtibat kişin)", // nieuw, nalezen
-  'be.s.agency.1': "Bir geçici iş ajansı üzerinden çalışıyorum.", // nieuw, nalezen
-  'be.s.agency.2': "Yarın yine günlük sözleşme (bir günlük sözleşme) alacak mıyım?", // nieuw, nalezen
-  'be.w.zzper': "serbest çalışan (kendi hesabına çalışırsın)", // nieuw, nalezen
-  'be.s.permit.2': "Ben işçi miyim, serbest çalışan mı?", // nieuw, nalezen
-  'be.s.permit.3': "Yarı zamanlı çalışıyorum.", // nieuw, nalezen
-  'be.c.findwork': "Sözleşmeni yazılı al", // nieuw, nalezen
-  'be.c.findwork.b': "Her zaman yazılı bir sözleşme ve kendin için bir kopya iste. Belirli süreli (bepaalde tijd) ya da yarı zamanlı bir sözleşme, işe başladığında kâğıt üzerinde olmalı. İmzalamadan önce oku ya da güvendiğin birinden yardım iste. İlk gününden önce işverenin seni sosyal güvenliğe bildirir: buna Dimona denir. Geçici iş ajansı (interimkantoor) sana iş bulmak için senden para isteyemez. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen
-  'be.c.findwork.p': "Sözleşmeyi önce okuyabilir miyim?", // nieuw, nalezen
-  'be.c.findwork.s': "Yeni bir işveren diyor ki: “Hemen buraya imza at. Sonra okursun.” Ne yaparsın?", // nieuw, nalezen
-  'be.c.findwork.o1': "Okumak için zaman veya bir kopya istersin.", // nieuw, nalezen
-  'be.c.findwork.o2': "İşi kaybetmemek için hemen imzalarsın.", // nieuw, nalezen
-  'be.c.findwork.o3': "İmzalar, sonra bir kopya istersin.", // nieuw, nalezen
-  'be.c.findwork.w': "Sözleşmen ne kazandığını ve hakların neler olduğunu söyler. İyi bir işveren sana okuman için zaman verir. Anlamadığın her şeyi sorabilirsin.", // nieuw, nalezen
-  'be.c.contract': "Deneme süresi yok, ama ihbar süresi var", // nieuw, nalezen
-  'be.c.contract.b': "Eski deneme süresi (proeftijd) artık yok. En baştan itibaren bir ihbar süren (opzegtermijn) var. İlk aylarda bu süre kısadır. İşveren sözleşmeni bitirmek mi istiyor? O zaman sana yazılı ihbar verir ya da o süre için ücretini öder (opzegvergoeding). Değişen saatlerle yarı zamanlı mı çalışıyorsun? Çalışma planını (uurrooster) önceden alırsın: genellikle 7 iş günü önce. Sektörün bunu kısaltabilir, ama 3 günden az olamaz. Sektörünün kurallarını ortak komitesi (paritair comité) belirler. İşin bitiyor mu? C4 belgeni iste: işsizlik ödeneği için ona ihtiyacın var. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.contract.p': "İhbar sürem ne kadar? C4 belgemi de alacak mıyım?", // nieuw, nalezen
+  'be.w.uitzendbureau': "geçici iş ajansı (interimkantoor)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.findwork.2': "Sözleşme belirli süreli mi, belirsiz süreli mi?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepkracht': "yarı zamanlı", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.proeftijd': "ihbar tazminatı (ihbar süresi için ücretin)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.cao': "ortak komite (sektörünün kurallarını belirler)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.2': "Sözleşmem bitiyor. C4 belgemi ne zaman alırım?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.3': "Hangi ortak komiteye bağlıyım?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uitzendkracht': "geçici işçi (interimkracht)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.intercedent': "danışman (ajanstaki irtibat kişin)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.1': "Bir geçici iş ajansı üzerinden çalışıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.2': "Yarın yine günlük sözleşme (bir günlük sözleşme) alacak mıyım?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zzper': "serbest çalışan (kendi hesabına çalışırsın)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.2': "Ben işçi miyim, serbest çalışan mı?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.3': "Yarı zamanlı çalışıyorum.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork': "Sözleşmeni yazılı al", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.b': "Her zaman yazılı bir sözleşme ve kendin için bir kopya iste. Belirli süreli (bepaalde tijd) ya da yarı zamanlı bir sözleşme, işe başladığında kâğıt üzerinde olmalı. İmzalamadan önce oku ya da güvendiğin birinden yardım iste. İlk gününden önce işverenin seni sosyal güvenliğe bildirir: buna Dimona denir. Geçici iş ajansı (interimkantoor) sana iş bulmak için senden para isteyemez. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.p': "Sözleşmeyi önce okuyabilir miyim?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.s': "Yeni bir işveren diyor ki: “Hemen buraya imza at. Sonra okursun.” Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o1': "Okumak için zaman veya bir kopya istersin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o2': "İşi kaybetmemek için hemen imzalarsın.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o3': "İmzalar, sonra bir kopya istersin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.w': "Sözleşmen ne kazandığını ve hakların neler olduğunu söyler. İyi bir işveren sana okuman için zaman verir. Anlamadığın her şeyi sorabilirsin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract': "Deneme süresi yok, ama ihbar süresi var", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.b': "Eski deneme süresi (proeftijd) artık yok. En baştan itibaren bir ihbar süren (opzegtermijn) var. İlk aylarda bu süre kısadır. İşveren sözleşmeni bitirmek mi istiyor? O zaman sana yazılı ihbar verir ya da o süre için ücretini öder (opzegvergoeding). Değişen saatlerle yarı zamanlı mı çalışıyorsun? Çalışma planını (uurrooster) önceden alırsın: genellikle 7 iş günü önce. Sektörün bunu kısaltabilir, ama 3 günden az olamaz. Sektörünün kurallarını ortak komitesi (paritair comité) belirler. İşin bitiyor mu? C4 belgeni iste: işsizlik ödeneği için ona ihtiyacın var. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.p': "İhbar sürem ne kadar? C4 belgemi de alacak mıyım?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.contract.s': "Üç hafta sonra patronun diyor ki: “Olmuyor. Yarın bırak. Hâlâ deneme süresindesin.” Hangisi doğru?", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.contract.o1': "Deneme süresi yok: ihbar süresi ya da ücretini alırsın.", // nieuw, nalezen
-  'be.c.contract.o2': "İlk haftalarda patron seni hemen çıkarabilir.", // nieuw, nalezen
-  'be.c.contract.o3': "Hiçbir şey alamazsın, çünkü sadece üç hafta çalıştın.", // nieuw, nalezen
-  'be.c.contract.w': "Eski deneme süresi artık yok. İlk aylarda da ihbar süresi ya da o süre için ücretini alırsın. C4 belgeni de iste. Emin değil misin? Sendikaya sor.", // nieuw, nalezen
-  'be.c.agency': "Geçici iş ajansı senin işverenindir", // nieuw, nalezen
-  'be.c.agency.b': "Bir geçici iş ajansı (interimkantoor) üzerinden çalışıyorsan, işverenin çalıştığın şirket değil, ajanstır. Sözleşmen ve ücretin ajanstan gelir. Sözleşmen en geç işe başladıktan 2 iş günü sonra yazılı olmalı. Aynı işi yapan şirket çalışanlarıyla en az aynı ücreti alma hakkın var. Kayıt ücretsizdir: geçici iş ajansı senden asla para isteyemez. Art arda çok sayıda günlük sözleşme (dagcontracten) ancak geçerli bir nedenle yapılabilir. Çalıştığın saatleri kendin not et ve maaş bordronda (loonbrief) kontrol et. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen
-  'be.c.agency.p': "Maaş bordromda saatler eksik.", // nieuw, nalezen
-  'be.c.agency.s': "Maaş bordronda (loonbrief) 32 saat yazıyor, ama sen 38 saat çalıştın. Ne yaparsın?", // nieuw, nalezen
+  'be.c.contract.o1': "Deneme süresi yok: ihbar süresi ya da ücretini alırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o2': "İlk haftalarda patron seni hemen çıkarabilir.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o3': "Hiçbir şey alamazsın, çünkü sadece üç hafta çalıştın.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.w': "Eski deneme süresi artık yok. İlk aylarda da ihbar süresi ya da o süre için ücretini alırsın. C4 belgeni de iste. Emin değil misin? Sendikaya sor.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency': "Geçici iş ajansı senin işverenindir", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.b': "Bir geçici iş ajansı (interimkantoor) üzerinden çalışıyorsan, işverenin çalıştığın şirket değil, ajanstır. Sözleşmen ve ücretin ajanstan gelir. Sözleşmen en geç işe başladıktan 2 iş günü sonra yazılı olmalı. Aynı işi yapan şirket çalışanlarıyla en az aynı ücreti alma hakkın var. Kayıt ücretsizdir: geçici iş ajansı senden asla para isteyemez. Art arda çok sayıda günlük sözleşme (dagcontracten) ancak geçerli bir nedenle yapılabilir. Çalıştığın saatleri kendin not et ve maaş bordronda (loonbrief) kontrol et. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.p': "Maaş bordromda saatler eksik.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.s': "Maaş bordronda (loonbrief) 32 saat yazıyor, ama sen 38 saat çalıştın. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.agency.o1': "Kendi saat listeni ajansa gösterir ve düzeltmelerini istersin.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.agency.o2': "Sadece 6 saat olduğu için hiçbir şey söylemezsin.", // nieuw, nalezen
-  'be.c.agency.o3': "Çalıştığın şirketteki patrondan bu 6 saati ödemesini istersin.", // nieuw, nalezen
-  'be.c.agency.w': "Sana ücretini ajans öder, bu yüzden hatayı ajans düzeltmeli. Kendi tarih ve saat listen yardımcı olur. Bunu sormak senin hakkın.", // nieuw, nalezen
-  'be.c.permit': "İş ve uyum", // nieuw, nalezen
+  'be.c.agency.o2': "Sadece 6 saat olduğu için hiçbir şey söylemezsin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o3': "Çalıştığın şirketteki patrondan bu 6 saati ödemesini istersin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.w': "Sana ücretini ajans öder, bu yüzden hatayı ajans düzeltmeli. Kendi tarih ve saat listen yardımcı olur. Bunu sormak senin hakkın.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit': "İş ve uyum", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.permit.b': "Uyum programına (inburgering) katılman mı gerekiyor? Flandra’da sana Agentschap Integratie en Inburgering eşlik eder. İşverenine söyle ve Hollandaca derslerinin çalışma planına (uurrooster) uyup uymayacağını erkenden sor. Burada çalışabileceğinden emin değil misin? Başlamadan önce kontrol et, örneğin bir sendikada. İşverenin seni ilk gününden önce bildirmeli (Dimona). Bu iş için serbest çalışan (zelfstandige) olarak çalışmanı mı istiyorlar? Serbest çalışan hastalanınca ücret almaz, işsizlik ödeneği de almaz. Önce danış. Genel bilgi. Kendi durumun için işverenine, sendikaya veya justitiehuis’e (ücretsiz hukuki danışmanlık) sor.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.p': "Salı günü Hollandaca dersim var. Bunu çalışma planımda dikkate alabilir misiniz?", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.s': "Yeni bir işe başlıyorsun. Hollandaca dersin salı sabahları, ama çalışma planında salı günleri çalışıyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o1': "Amirine söyler ve planın değişmesini istersin.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o2': "Hollandaca dersini atlarsın, çünkü iş önce gelir.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.o3': "Hiçbir şey söylemeden salı günleri evde kalırsın.", // nieuw, nalezen
-  'be.c.permit.w': "Uyum programı da bir görevdir. Birçok işveren erkenden bilirse yardım eder. Agentschap’taki rehberin de derslerini işine uydurmana yardım edebilir.", // nieuw, nalezen
+  'be.c.permit.o3': "Hiçbir şey söylemeden salı günleri evde kalırsın.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.w': "Uyum programı da bir görevdir. Birçok işveren erkenden bilirse yardım eder. Agentschap’taki rehberin de derslerini işine uydurmana yardım edebilir.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pl: Gloss = {
@@ -397,150 +397,150 @@ export const ro: Gloss = {
 };
 
 export const bg: Gloss = {
-  'be.w.uitzendbureau': "агенцията за временна работа (interimkantoor)", // nieuw, nalezen
-  'be.s.findwork.2': "Договорът срочен ли е или безсрочен?", // nieuw, nalezen
-  'be.w.oproepkracht': "на непълен работен ден", // nieuw, nalezen
-  'be.w.proeftijd': "обезщетението за предизвестие (заплатата ти за срока на предизвестието)", // nieuw, nalezen
-  'be.w.cao': "паритетната комисия (тя определя правилата в твоя сектор)", // nieuw, nalezen
-  'be.s.contract.2': "Договорът ми свършва. Кога ще получа своя C4?", // nieuw, nalezen
-  'be.s.contract.3': "Към коя паритетна комисия съм?", // nieuw, nalezen
-  'be.w.uitzendkracht': "временният работник (interimkracht)", // nieuw, nalezen
-  'be.w.intercedent': "консултантът (човекът за връзка в агенцията)", // nieuw, nalezen
-  'be.s.agency.1': "Работя чрез агенция за временна работа.", // nieuw, nalezen
-  'be.s.agency.2': "Утре пак ли ще получа договор за един ден?", // nieuw, nalezen
-  'be.w.zzper': "самостоятелно заетото лице (работиш за себе си)", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.s.permit.2': "Работя на трудов договор или съм самостоятелно заето лице?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.s.permit.3': "Работя на непълен работен ден.", // nieuw, nalezen
-  'be.c.findwork': "Договорът – на хартия", // nieuw, nalezen
-  'be.c.findwork.b': "Винаги искай писмен договор и копие за себе си. Срочният договор (bepaalde tijd) или договорът за непълен работен ден трябва да е на хартия, когато започваш. Прочети го, преди да подпишеш, или помоли за помощ човек, на когото вярваш. Преди първия ти ден работодателят те обявява в социалното осигуряване: това е Dimona. Агенцията за временна работа (interimkantoor) няма право да ти иска пари, за да ти намери работа. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen
-  'be.c.findwork.p': "Може ли първо да прочета договора?", // nieuw, nalezen
-  'be.c.findwork.s': "Нов работодател казва: „Подпиши тук сега. Ще го прочетеш после.“ Какво правиш?", // nieuw, nalezen
-  'be.c.findwork.o1': "Искаш време да го прочетеш или копие.", // nieuw, nalezen
-  'be.c.findwork.o2': "Подписваш бързо, за да не загубиш работата.", // nieuw, nalezen
-  'be.c.findwork.o3': "Подписваш и после искаш копие.", // nieuw, nalezen
-  'be.c.findwork.w': "В договора пише колко печелиш и какви са правата ти. Добрият работодател ти дава време да го прочетеш. Можеш да питаш за всичко, което не разбираш.", // nieuw, nalezen
-  'be.c.contract': "Няма изпитателен срок, но има предизвестие", // nieuw, nalezen
+  'be.w.uitzendbureau': "агенцията за временна работа (interimkantoor)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.findwork.2': "Договорът срочен ли е или безсрочен?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepkracht': "на непълен работен ден", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.proeftijd': "обезщетението за предизвестие (заплатата ти за срока на предизвестието)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.cao': "паритетната комисия (тя определя правилата в твоя сектор)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.2': "Договорът ми свършва. Кога ще получа своя C4?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.3': "Към коя паритетна комисия съм?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uitzendkracht': "временният работник (interimkracht)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.intercedent': "консултантът (човекът за връзка в агенцията)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.1': "Работя чрез агенция за временна работа.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.2': "Утре пак ли ще получа договор за един ден?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zzper': "самостоятелно заетото лице (работиш за себе си)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.2': "Работя на трудов договор или съм самостоятелно заето лице?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.3': "Работя на непълен работен ден.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork': "Договорът – на хартия", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.b': "Винаги искай писмен договор и копие за себе си. Срочният договор (bepaalde tijd) или договорът за непълен работен ден трябва да е на хартия, когато започваш. Прочети го, преди да подпишеш, или помоли за помощ човек, на когото вярваш. Преди първия ти ден работодателят те обявява в социалното осигуряване: това е Dimona. Агенцията за временна работа (interimkantoor) няма право да ти иска пари, за да ти намери работа. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.p': "Може ли първо да прочета договора?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.s': "Нов работодател казва: „Подпиши тук сега. Ще го прочетеш после.“ Какво правиш?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o1': "Искаш време да го прочетеш или копие.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o2': "Подписваш бързо, за да не загубиш работата.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o3': "Подписваш и после искаш копие.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.w': "В договора пише колко печелиш и какви са правата ти. Добрият работодател ти дава време да го прочетеш. Можеш да питаш за всичко, което не разбираш.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract': "Няма изпитателен срок, но има предизвестие", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.contract.b': "Старият изпитателен срок (proeftijd) вече не съществува. От самото начало имаш срок на предизвестие (opzegtermijn). През първите месеци той е кратък. Работодателят иска да прекрати работата? Тогава ти дава писмено предизвестие или ти плаща заплатата за този период (opzegvergoeding). Работиш на непълен ден с променливи часове? Графика си (uurrooster) получаваш предварително: обикновено 7 работни дни по-рано. Секторът ти може да го скъси, но не под 3 дни. Правилата на сектора ти идват от неговата паритетна комисия (paritair comité). Работата ти свършва? Поискай своя C4: трябва ти за обезщетение за безработица. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.contract.p': "Колко е моето предизвестие? И ще получа ли своя C4?", // nieuw, nalezen
-  'be.c.contract.s': "След три седмици шефът казва: „Не се получава. От утре спри. Още си на изпитателен срок.“ Кое е вярно?", // nieuw, nalezen
-  'be.c.contract.o1': "Няма изпитателен срок: получаваш предизвестие или заплата.", // nieuw, nalezen
-  'be.c.contract.o2': "През първите седмици шефът може да те спре веднага.", // nieuw, nalezen
-  'be.c.contract.o3': "Не получаваш нищо, защото работиш само от три седмици.", // nieuw, nalezen
-  'be.c.contract.w': "Старият изпитателен срок вече не съществува. И през първите месеци получаваш предизвестие или заплатата за този период. Поискай и своя C4. Не знаеш със сигурност? Питай синдиката.", // nieuw, nalezen
-  'be.c.agency': "Агенцията е твоят работодател", // nieuw, nalezen
-  'be.c.agency.b': "Ако работиш чрез агенция за временна работа (interimkantoor), твоят работодател е агенцията, а не фирмата, където работиш. Договорът и заплатата идват от агенцията. Договорът трябва да е писмен най-късно 2 работни дни след като започнеш. Имаш право поне на същата заплата като служителите на фирмата, които вършат същата работа. Записването е безплатно: агенцията никога няма право да ти иска пари. Много еднодневни договори (dagcontracten) подред са позволени само с основателна причина. Води си свой списък с изработените часове и ги проверявай във фиша за заплата (loonbrief). Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen
-  'be.c.agency.p': "Във фиша ми за заплата има твърде малко часове.", // nieuw, nalezen
+  'be.c.contract.p': "Колко е моето предизвестие? И ще получа ли своя C4?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.s': "След три седмици шефът казва: „Не се получава. От утре спри. Още си на изпитателен срок.“ Кое е вярно?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o1': "Няма изпитателен срок: получаваш предизвестие или заплата.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o2': "През първите седмици шефът може да те спре веднага.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o3': "Не получаваш нищо, защото работиш само от три седмици.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.w': "Старият изпитателен срок вече не съществува. И през първите месеци получаваш предизвестие или заплатата за този период. Поискай и своя C4. Не знаеш със сигурност? Питай синдиката.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency': "Агенцията е твоят работодател", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.b': "Ако работиш чрез агенция за временна работа (interimkantoor), твоят работодател е агенцията, а не фирмата, където работиш. Договорът и заплатата идват от агенцията. Договорът трябва да е писмен най-късно 2 работни дни след като започнеш. Имаш право поне на същата заплата като служителите на фирмата, които вършат същата работа. Записването е безплатно: агенцията никога няма право да ти иска пари. Много еднодневни договори (dagcontracten) подред са позволени само с основателна причина. Води си свой списък с изработените часове и ги проверявай във фиша за заплата (loonbrief). Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.p': "Във фиша ми за заплата има твърде малко часове.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.agency.s': "Във фиша за заплата (loonbrief) пише 32 часа, а реално са 38. Какво правиш?", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.agency.o1': "Показваш на агенцията своя списък с часове и искаш поправка.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.agency.o2': "Не казваш нищо, защото са само 6 часа.", // nieuw, nalezen
-  'be.c.agency.o3': "Молиш шефа във фирмата, където работиш, да ти плати тези 6 часа.", // nieuw, nalezen
-  'be.c.agency.w': "Агенцията ти плаща, затова агенцията трябва да поправи грешката. Твоят списък с дати и часове помага. Имаш право да питаш.", // nieuw, nalezen
-  'be.c.permit': "Работа и интеграция", // nieuw, nalezen
-  'be.c.permit.b': "Трябва ли да минеш курс за интеграция (inburgering)? Във Фландрия те води Agentschap Integratie en Inburgering. Кажи на работодателя си и питай навреме дали уроците по нидерландски могат да се съчетаят с графика ти (uurrooster). Не знаеш със сигурност дали имаш право да работиш тук? Провери, преди да започнеш, например в синдикат. Работодателят трябва да те обяви преди първия ти ден (Dimona). Искат ли да работиш като самостоятелно заето лице (zelfstandige) за тази работа? Самостоятелно заетият не получава заплата, когато е болен, нито обезщетение за безработица. Първо поискай съвет. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.permit.p': "Във вторник имам урок по нидерландски. Можете ли да се съобразите с това в графика ми?", // nieuw, nalezen
-  'be.c.permit.s': "Започваш нова работа. Урокът по нидерландски е във вторник сутрин, но по графика работиш във вторниците. Какво правиш?", // nieuw, nalezen
+  'be.c.agency.o2': "Не казваш нищо, защото са само 6 часа.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o3': "Молиш шефа във фирмата, където работиш, да ти плати тези 6 часа.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.w': "Агенцията ти плаща, затова агенцията трябва да поправи грешката. Твоят списък с дати и часове помага. Имаш право да питаш.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit': "Работа и интеграция", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.b': "Трябва ли да минеш курс за интеграция (inburgering)? Във Фландрия те води Agentschap Integratie en Inburgering. Кажи на работодателя си и питай навреме дали уроците по нидерландски могат да се съчетаят с графика ти (uurrooster). Не знаеш със сигурност дали имаш право да работиш тук? Провери, преди да започнеш, например в синдикат. Работодателят трябва да те обяви преди първия ти ден (Dimona). Искат ли да работиш като самостоятелно заето лице (zelfstandige) за тази работа? Самостоятелно заетият не получава заплата, когато е болен, нито обезщетение за безработица. Първо поискай съвет. Това е обща информация. За твоя случай питай работодателя, синдиката или justitiehuis (безплатен правен съвет).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.p': "Във вторник имам урок по нидерландски. Можете ли да се съобразите с това в графика ми?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.s': "Започваш нова работа. Урокът по нидерландски е във вторник сутрин, но по графика работиш във вторниците. Какво правиш?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.permit.o1': "Казваш на прекия си началник и искаш промяна в графика.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.permit.o2': "Пропускаш урока по нидерландски, защото работата е на първо място.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.permit.o3': "Оставаш вкъщи във вторник, без да кажеш нищо.", // nieuw, nalezen
-  'be.c.permit.w': "Интеграцията също е задължение. Много работодатели помагат, когато научат навреме. Твоят консултант в Agentschap също може да ти помогне да съчетаеш уроците с работата.", // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.permit.o3': "Оставаш вкъщи във вторник, без да кажеш нищо.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.w': "Интеграцията също е задължение. Много работодатели помагат, когато научат навреме. Твоят консултант в Agentschap също може да ти помогне да съчетаеш уроците с работата.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const es: Gloss = {
-  'be.w.uitzendbureau': "la agencia de trabajo temporal (interimkantoor)", // nieuw, nalezen
-  'be.s.findwork.2': "¿El contrato es por tiempo determinado o indefinido?", // nieuw, nalezen
-  'be.w.oproepkracht': "a tiempo parcial", // nieuw, nalezen
-  'be.w.proeftijd': "la indemnización por preaviso (tu sueldo por el tiempo de preaviso)", // nieuw, nalezen
-  'be.w.cao': "la comisión paritaria (pone las reglas de tu sector)", // nieuw, nalezen
-  'be.s.contract.2': "Mi contrato termina. ¿Cuándo recibo mi C4?", // nieuw, nalezen
-  'be.s.contract.3': "¿A qué comisión paritaria pertenezco?", // nieuw, nalezen
-  'be.w.uitzendkracht': "el trabajador temporal (interimkracht)", // nieuw, nalezen
-  'be.w.intercedent': "el consultor (tu persona de contacto en la agencia)", // nieuw, nalezen
-  'be.s.agency.1': "Trabajo a través de una agencia de trabajo temporal.", // nieuw, nalezen
-  'be.s.agency.2': "¿Mañana me dan otra vez un contrato de un día?", // nieuw, nalezen
-  'be.w.zzper': "el autónomo (trabajas por tu cuenta)", // nieuw, nalezen
-  'be.s.permit.2': "¿Trabajo por cuenta ajena o por cuenta propia?", // nieuw, nalezen
-  'be.s.permit.3': "Trabajo a tiempo parcial.", // nieuw, nalezen
-  'be.c.findwork': "Pide tu contrato por escrito", // nieuw, nalezen
-  'be.c.findwork.b': "Pide siempre un contrato por escrito y una copia para ti. Un contrato por tiempo determinado (bepaalde tijd) o a tiempo parcial tiene que estar en papel cuando empiezas. Léelo antes de firmar, o pide ayuda a alguien de confianza. Antes de tu primer día, tu empresa te declara a la seguridad social: es la Dimona. Una agencia de trabajo temporal (interimkantoor) no puede pedirte dinero por buscarte trabajo. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen
-  'be.c.findwork.p': "¿Puedo leer primero el contrato?", // nieuw, nalezen
-  'be.c.findwork.s': "Una empresa nueva te dice: “Firma aquí ahora. Puedes leerlo después”. ¿Qué haces?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.findwork.o1': "Pides tiempo para leerlo, o una copia.", // nieuw, nalezen
-  'be.c.findwork.o2': "Firmas rápido, para no perder el trabajo.", // nieuw, nalezen
-  'be.c.findwork.o3': "Firmas, y después pides una copia.", // nieuw, nalezen
-  'be.c.findwork.w': "Tu contrato dice cuánto ganas y cuáles son tus derechos. Una buena empresa te da tiempo para leerlo. Puedes preguntar todo lo que no entiendas.", // nieuw, nalezen
-  'be.c.contract': "No hay período de prueba, pero sí preaviso", // nieuw, nalezen
-  'be.c.contract.b': "El antiguo período de prueba (proeftijd) ya no existe. Desde el principio tienes un plazo de preaviso (opzegtermijn). En los primeros meses es corto. ¿Tu empresa quiere terminar tu contrato? Entonces te da el preaviso por escrito, o te paga tu sueldo por ese tiempo (opzegvergoeding). ¿Trabajas a tiempo parcial con horas que cambian? Recibes tu horario (uurrooster) con antelación: normalmente 7 días laborables antes. Tu sector puede acortarlo, pero no a menos de 3 días. Las reglas de tu sector vienen de su comisión paritaria (paritair comité). ¿Se termina tu trabajo? Pide tu C4: lo necesitas para la prestación por desempleo. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.contract.p': "¿Cuánto dura mi preaviso? ¿Y me dan mi C4?", // nieuw, nalezen
-  'be.c.contract.s': "Después de tres semanas, tu jefe dice: «No funciona. Mañana ya no vengas. Todavía estás en período de prueba». ¿Qué es verdad?", // nieuw, nalezen
-  'be.c.contract.o1': "No hay período de prueba: te dan preaviso o tu sueldo.", // nieuw, nalezen
-  'be.c.contract.o2': "En las primeras semanas, el jefe puede echarte enseguida.", // nieuw, nalezen
-  'be.c.contract.o3': "No te dan nada, porque solo llevas tres semanas trabajando.", // nieuw, nalezen
-  'be.c.contract.w': "El antiguo período de prueba ya no existe. También en los primeros meses tienes un preaviso, o tu sueldo por ese tiempo. Pide también tu C4. ¿No lo sabes seguro? Pregunta al sindicato.", // nieuw, nalezen
+  'be.w.uitzendbureau': "la agencia de trabajo temporal (interimkantoor)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.findwork.2': "¿El contrato es por tiempo determinado o indefinido?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepkracht': "a tiempo parcial", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.proeftijd': "la indemnización por preaviso (tu sueldo por el tiempo de preaviso)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.cao': "la comisión paritaria (pone las reglas de tu sector)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.2': "Mi contrato termina. ¿Cuándo recibo mi C4?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.3': "¿A qué comisión paritaria pertenezco?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uitzendkracht': "el trabajador temporal (interimkracht)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.intercedent': "el consultor (tu persona de contacto en la agencia)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.1': "Trabajo a través de una agencia de trabajo temporal.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.2': "¿Mañana me dan otra vez un contrato de un día?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zzper': "el autónomo (trabajas por tu cuenta)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.2': "¿Trabajo por cuenta ajena o por cuenta propia?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.3': "Trabajo a tiempo parcial.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork': "Pide tu contrato por escrito", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.b': "Pide siempre un contrato por escrito y una copia para ti. Un contrato por tiempo determinado (bepaalde tijd) o a tiempo parcial tiene que estar en papel cuando empiezas. Léelo antes de firmar, o pide ayuda a alguien de confianza. Antes de tu primer día, tu empresa te declara a la seguridad social: es la Dimona. Una agencia de trabajo temporal (interimkantoor) no puede pedirte dinero por buscarte trabajo. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.p': "¿Puedo leer primero el contrato?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.s': "Una empresa nueva te dice: “Firma aquí ahora. Puedes leerlo después”. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o1': "Pides tiempo para leerlo, o una copia.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o2': "Firmas rápido, para no perder el trabajo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o3': "Firmas, y después pides una copia.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.w': "Tu contrato dice cuánto ganas y cuáles son tus derechos. Una buena empresa te da tiempo para leerlo. Puedes preguntar todo lo que no entiendas.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract': "No hay período de prueba, pero sí preaviso", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.b': "El antiguo período de prueba (proeftijd) ya no existe. Desde el principio tienes un plazo de preaviso (opzegtermijn). En los primeros meses es corto. ¿Tu empresa quiere terminar tu contrato? Entonces te da el preaviso por escrito, o te paga tu sueldo por ese tiempo (opzegvergoeding). ¿Trabajas a tiempo parcial con horas que cambian? Recibes tu horario (uurrooster) con antelación: normalmente 7 días laborables antes. Tu sector puede acortarlo, pero no a menos de 3 días. Las reglas de tu sector vienen de su comisión paritaria (paritair comité). ¿Se termina tu trabajo? Pide tu C4: lo necesitas para la prestación por desempleo. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.p': "¿Cuánto dura mi preaviso? ¿Y me dan mi C4?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.s': "Después de tres semanas, tu jefe dice: «No funciona. Mañana ya no vengas. Todavía estás en período de prueba». ¿Qué es verdad?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o1': "No hay período de prueba: te dan preaviso o tu sueldo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o2': "En las primeras semanas, el jefe puede echarte enseguida.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o3': "No te dan nada, porque solo llevas tres semanas trabajando.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.w': "El antiguo período de prueba ya no existe. También en los primeros meses tienes un preaviso, o tu sueldo por ese tiempo. Pide también tu C4. ¿Tienes dudas? Pregunta al sindicato.", // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.agency': "La agencia es tu empleador", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.agency.b': "Si trabajas a través de una agencia de trabajo temporal (interimkantoor), tu empleador es la agencia, no la empresa donde trabajas. Tu contrato y tu sueldo vienen de la agencia. Tu contrato tiene que estar por escrito, como muy tarde 2 días laborables después de empezar. Tienes derecho al menos al mismo sueldo que los trabajadores de la empresa que hacen el mismo trabajo. Inscribirse es gratis: una agencia nunca puede pedirte dinero. Muchos contratos de un día (dagcontracten) seguidos solo se permiten con un buen motivo. Apunta tus horas trabajadas y compruébalas en tu nómina (loonbrief). Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.agency.p': "En mi nómina hay muy pocas horas.", // nieuw, nalezen
-  'be.c.agency.s': "Tu nómina (loonbrief) pone 32 horas, pero trabajaste 38. ¿Qué haces?", // nieuw, nalezen
-  'be.c.agency.o1': "Enseñas tu lista de horas a la agencia y pides que lo corrijan.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.agency.o2': "No dices nada, porque son solo 6 horas.", // nieuw, nalezen
-  'be.c.agency.o3': "Pides al jefe de la empresa donde trabajas que te pague las 6 horas.", // nieuw, nalezen
-  'be.c.agency.w': "La agencia te paga, así que la agencia tiene que corregir el error. Tu propia lista de fechas y horas ayuda. Preguntar es tu derecho.", // nieuw, nalezen
-  'be.c.permit': "Trabajo e integración", // nieuw, nalezen
-  'be.c.permit.b': "¿Tienes que hacer el programa de integración (inburgering)? En Flandes te acompaña el Agentschap Integratie en Inburgering. Díselo a tu empresa, y pregunta pronto si tus clases de neerlandés pueden encajar con tu horario (uurrooster). ¿No sabes seguro si puedes trabajar aquí? Compruébalo antes de empezar, por ejemplo en un sindicato. Tu empresa tiene que declararte antes de tu primer día (Dimona). ¿Te piden trabajar como autónomo (zelfstandige) en este trabajo? Un autónomo no cobra sueldo cuando está enfermo, ni prestación por desempleo. Pide consejo primero. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen
-  'be.c.permit.p': "El martes tengo clase de neerlandés. ¿Puede tenerlo en cuenta en mi horario?", // nieuw, nalezen
-  'be.c.permit.s': "Empiezas un trabajo nuevo. Tu clase de neerlandés es los martes por la mañana, pero tu horario te pone a trabajar los martes. ¿Qué haces?", // nieuw, nalezen
-  'be.c.permit.o1': "Se lo dices a tu encargado y pides cambiar el horario.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.permit.o2': "Te saltas la clase de neerlandés, porque el trabajo va primero.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.permit.o3': "Te quedas en casa los martes sin decir nada.", // nieuw, nalezen
-  'be.c.permit.w': "La integración también es una obligación. Muchas empresas ayudan si lo saben pronto. Tu acompañante del Agentschap también puede ayudarte a encajar las clases con tu trabajo.", // nieuw, nalezen
+  'be.c.agency.p': "En mi nómina faltan horas.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.agency.s': "Tu nómina (loonbrief) pone 32 horas, pero trabajaste 38. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o1': "Enseñas tu lista de horas a la agencia y pides que lo corrijan.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o2': "No dices nada, porque son solo 6 horas.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o3': "Pides al jefe de la empresa donde trabajas que te pague las 6 horas.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.w': "La agencia te paga, así que la agencia tiene que corregir el error. Tu propia lista de fechas y horas ayuda. Preguntar es tu derecho.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit': "Trabajo e integración", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.b': "¿Tienes que hacer el programa de integración (inburgering)? En Flandes te acompaña el Agentschap Integratie en Inburgering. Díselo a tu empresa, y pregunta pronto si tus clases de neerlandés pueden encajar con tu horario (uurrooster). ¿No sabes seguro si puedes trabajar aquí? Compruébalo antes de empezar, por ejemplo en un sindicato. Tu empresa tiene que declararte antes de tu primer día (Dimona). ¿Te piden trabajar como autónomo (zelfstandige) en este trabajo? Un autónomo no cobra sueldo cuando está enfermo, ni prestación por desempleo. Pide consejo primero. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al justitiehuis (consejo legal gratis).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.p': "El martes tengo clase de neerlandés. ¿Puede tenerlo en cuenta en mi horario?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.s': "Empiezas un trabajo nuevo. Tu clase de neerlandés es los martes por la mañana, pero tu horario te pone a trabajar los martes. ¿Qué haces?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o1': "Se lo dices a tu encargado y pides cambiar el horario.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o2': "Te saltas la clase de neerlandés, porque el trabajo va primero.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o3': "Te quedas en casa los martes sin decir nada.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.w': "La integración también es una obligación. Muchas empresas ayudan si lo saben pronto. Tu acompañante del Agentschap también puede ayudarte a encajar las clases con tu trabajo.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pt: Gloss = {
-  'be.w.uitzendbureau': "a agência de trabalho temporário (interimkantoor)", // nieuw, nalezen
-  'be.s.findwork.2': "O contrato é a termo certo ou sem termo?", // nieuw, nalezen
-  'be.w.oproepkracht': "a tempo parcial", // nieuw, nalezen
-  'be.w.proeftijd': "a indemnização de pré-aviso (o teu salário pelo tempo de pré-aviso)", // nieuw, nalezen
-  'be.w.cao': "a comissão paritária (faz as regras do teu setor)", // nieuw, nalezen
-  'be.s.contract.2': "O meu contrato vai acabar. Quando recebo o meu C4?", // nieuw, nalezen
-  'be.s.contract.3': "A que comissão paritária pertenço?", // nieuw, nalezen
-  'be.w.uitzendkracht': "o trabalhador temporário (interimkracht)", // nieuw, nalezen
-  'be.w.intercedent': "o consultor (a tua pessoa de contacto na agência)", // nieuw, nalezen
-  'be.s.agency.1': "Trabalho através de uma agência de trabalho temporário.", // nieuw, nalezen
-  'be.s.agency.2': "Amanhã volto a ter um contrato de um dia?", // nieuw, nalezen
-  'be.w.zzper': "o trabalhador independente (trabalhas por conta própria)", // nieuw, nalezen
-  'be.s.permit.2': "Trabalho por conta de outrem ou por conta própria?", // nieuw, nalezen
-  'be.s.permit.3': "Trabalho a tempo parcial.", // nieuw, nalezen
-  'be.c.findwork': "Pede o teu contrato em papel", // nieuw, nalezen
-  'be.c.findwork.b': "Pede sempre um contrato escrito e uma cópia para ti. Um contrato a termo (bepaalde tijd) ou a tempo parcial tem de estar em papel quando começas. Lê-o antes de assinar, ou pede ajuda a alguém de confiança. Antes do teu primeiro dia, o teu empregador declara-te à segurança social: é a Dimona. Uma agência de trabalho temporário (interimkantoor) não te pode pedir dinheiro para te arranjar trabalho. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen
-  'be.c.findwork.p': "Posso ler primeiro o contrato?", // nieuw, nalezen
-  'be.c.findwork.s': "Um empregador novo diz: \"Assina já aqui. Podes ler mais tarde.\" O que fazes?", // nieuw, nalezen
-  'be.c.findwork.o1': "Pedes tempo para o ler, ou uma cópia.", // nieuw, nalezen
-  'be.c.findwork.o2': "Assinas depressa, para não perderes o emprego.", // nieuw, nalezen
-  'be.c.findwork.o3': "Assinas, e depois pedes uma cópia.", // nieuw, nalezen
-  'be.c.findwork.w': "O teu contrato diz quanto ganhas e quais são os teus direitos. Um bom empregador dá-te tempo para o ler. Podes perguntar tudo o que não percebes.", // nieuw, nalezen
-  'be.c.contract': "Não há período experimental, mas há pré-aviso", // nieuw, nalezen
-  'be.c.contract.b': "O antigo período experimental (proeftijd) já não existe. Desde o início tens um prazo de pré-aviso (opzegtermijn). Nos primeiros meses é curto. O teu empregador quer terminar? Então avisa-te por escrito, ou paga-te o salário desse tempo (opzegvergoeding). Trabalhas a tempo parcial com horas que mudam? Recebes o teu horário (uurrooster) com antecedência: normalmente 7 dias úteis antes. O teu setor pode encurtar isso, mas não para menos de 3. As regras do teu setor vêm da sua comissão paritária (paritair comité). O teu trabalho vai acabar? Pede o teu C4: precisas dele para o subsídio de desemprego. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen
-  'be.c.contract.p': "Quanto tempo é o meu pré-aviso? E recebo o meu C4?", // nieuw, nalezen
-  'be.c.contract.s': "Ao fim de três semanas, o teu chefe diz: «Não está a resultar. Amanhã já não venhas. Ainda estás no período experimental.» O que é verdade?", // nieuw, nalezen
-  'be.c.contract.o1': "Não há período experimental: recebes pré-aviso ou o salário.", // nieuw, nalezen
-  'be.c.contract.o2': "Nas primeiras semanas, o chefe pode mandar-te embora logo.", // nieuw, nalezen
-  'be.c.contract.o3': "Não recebes nada, porque só trabalhas há três semanas.", // nieuw, nalezen
-  'be.c.contract.w': "O antigo período experimental já não existe. Também nos primeiros meses tens pré-aviso, ou o salário desse tempo. Pede também o teu C4. Não sabes ao certo? Pergunta ao sindicato.", // nieuw, nalezen
-  'be.c.agency': "A agência é o teu empregador", // nieuw, nalezen
-  'be.c.agency.b': "Se trabalhas através de uma agência de trabalho temporário (interimkantoor), o teu empregador é a agência, não a empresa onde trabalhas. O contrato e o salário vêm da agência. O contrato tem de estar por escrito, o mais tardar 2 dias úteis depois de começares. Tens direito a pelo menos o mesmo salário que os trabalhadores da empresa que fazem o mesmo trabalho. A inscrição é grátis: uma agência nunca te pode pedir dinheiro. Muitos contratos de um dia (dagcontracten) seguidos só são permitidos com uma boa razão. Aponta tu as horas que trabalhaste e confirma-as no recibo de vencimento (loonbrief). Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen
-  'be.c.agency.p': "O meu recibo de vencimento tem horas a menos.", // nieuw, nalezen
-  'be.c.agency.s': "O teu recibo de vencimento (loonbrief) diz 32 horas, mas trabalhaste 38. O que fazes?", // nieuw, nalezen
-  'be.c.agency.o1': "Mostras a tua lista de horas à agência e pedes que corrijam.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.agency.o2': "Não dizes nada, porque são só 6 horas.", // nieuw, nalezen
-  'be.c.agency.o3': "Pedes ao chefe da empresa onde trabalhas que te pague as 6 horas.", // nieuw, nalezen
-  'be.c.agency.w': "É a agência que te paga, por isso é a agência que tem de corrigir o erro. A tua lista de datas e horas ajuda. Perguntar é um direito teu.", // nieuw, nalezen
-  'be.c.permit': "Trabalho e integração", // nieuw, nalezen
-  'be.c.permit.b': "Tens de fazer o programa de integração (inburgering)? Na Flandres, o Agentschap Integratie en Inburgering acompanha-te. Diz ao teu empregador, e pergunta cedo se as aulas de neerlandês podem encaixar no teu horário (uurrooster). Não sabes ao certo se podes trabalhar aqui? Confirma antes de começar, por exemplo num sindicato. O teu empregador tem de te declarar antes do teu primeiro dia (Dimona). Pedem-te para trabalhar como independente (zelfstandige) neste emprego? Um independente não recebe salário quando está doente, nem subsídio de desemprego. Pede conselho primeiro. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen
-  'be.c.permit.p': "Na terça tenho aula de neerlandês. Pode ter isso em conta no meu horário?", // nieuw, nalezen
-  'be.c.permit.s': "Começas um trabalho novo. A tua aula de neerlandês é às terças de manhã, mas o teu horário põe-te a trabalhar às terças. O que fazes?", // nieuw, nalezen
-  'be.c.permit.o1': "Dizes ao teu chefe e pedes para mudar o horário.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.permit.o2': "Faltas à aula de neerlandês, porque o trabalho vem primeiro.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.permit.o3': "Ficas em casa às terças sem dizer nada.", // nieuw, nalezen
-  'be.c.permit.w': "A integração também é um dever. Muitos empregadores ajudam quando sabem cedo. O teu acompanhante no Agentschap também te pode ajudar a encaixar as aulas no teu trabalho.", // nieuw, nalezen
+  'be.w.uitzendbureau': "a agência de trabalho temporário (interimkantoor)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.findwork.2': "O contrato é a termo certo ou sem termo?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepkracht': "a tempo parcial", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.proeftijd': "a indemnização de pré-aviso (o teu salário pelo tempo de pré-aviso)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.cao': "a comissão paritária (faz as regras do teu setor)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.2': "O meu contrato vai acabar. Quando recebo o meu C4?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.3': "A que comissão paritária pertenço?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uitzendkracht': "o trabalhador temporário (interimkracht)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.intercedent': "o consultor (a tua pessoa de contacto na agência)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.1': "Trabalho através de uma agência de trabalho temporário.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.2': "Amanhã volto a ter um contrato de um dia?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zzper': "o trabalhador independente (trabalhas por conta própria)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.2': "Trabalho por conta de outrem ou por conta própria?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.3': "Trabalho a tempo parcial.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork': "Pede o teu contrato em papel", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.b': "Pede sempre um contrato escrito e uma cópia para ti. Um contrato a termo (bepaalde tijd) ou a tempo parcial tem de estar em papel quando começas. Lê-o antes de assinar, ou pede ajuda a alguém de confiança. Antes do teu primeiro dia, o teu empregador declara-te à segurança social: é a Dimona. Uma agência de trabalho temporário (interimkantoor) não te pode pedir dinheiro para te arranjar trabalho. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.p': "Posso ler primeiro o contrato?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.s': "Um empregador novo diz: \"Assina já aqui. Podes ler mais tarde.\" O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o1': "Pedes tempo para o ler, ou uma cópia.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o2': "Assinas depressa, para não perderes o emprego.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o3': "Assinas, e depois pedes uma cópia.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.w': "O teu contrato diz quanto ganhas e quais são os teus direitos. Um bom empregador dá-te tempo para o ler. Podes perguntar tudo o que não percebes.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract': "Não há período experimental, mas há pré-aviso", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.b': "O antigo período experimental (proeftijd) já não existe. Desde o início tens um prazo de pré-aviso (opzegtermijn). Nos primeiros meses é curto. O teu empregador quer terminar? Então dá-te o pré-aviso por escrito, ou paga-te o salário desse tempo (opzegvergoeding). Trabalhas a tempo parcial com horas que mudam? Recebes o teu horário (uurrooster) com antecedência: normalmente 7 dias úteis antes. O teu setor pode encurtar isso, mas não para menos de 3. As regras do teu setor vêm da sua comissão paritária (paritair comité). O teu trabalho vai acabar? Pede o teu C4: precisas dele para o subsídio de desemprego. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.contract.p': "Quanto tempo é o meu pré-aviso? E recebo o meu C4?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.s': "Ao fim de três semanas, o teu chefe diz: «Não está a resultar. Amanhã já não venhas. Ainda estás no período experimental.» O que é verdade?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o1': "Não há período experimental: recebes pré-aviso ou o salário.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o2': "Nas primeiras semanas, o chefe pode mandar-te embora logo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o3': "Não recebes nada, porque só trabalhas há três semanas.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.w': "O antigo período experimental já não existe. Também nos primeiros meses tens pré-aviso, ou o salário desse tempo. Pede também o teu C4. Não sabes ao certo? Pergunta ao sindicato.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency': "A agência é o teu empregador", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.b': "Se trabalhas através de uma agência de trabalho temporário (interimkantoor), o teu empregador é a agência, não a empresa onde trabalhas. O contrato e o salário vêm da agência. O contrato tem de estar por escrito, o mais tardar 2 dias úteis depois de começares. Tens direito a pelo menos o mesmo salário que os trabalhadores da empresa que fazem o mesmo trabalho. A inscrição é grátis: uma agência nunca te pode pedir dinheiro. Muitos contratos de um dia (dagcontracten) seguidos só são permitidos com uma boa razão. Aponta tu as horas que trabalhaste e confirma-as no recibo de vencimento (loonbrief). Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.p': "O meu recibo de vencimento tem horas a menos.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.s': "O teu recibo de vencimento (loonbrief) diz 32 horas, mas trabalhaste 38. O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o1': "Mostras a tua lista de horas à agência e pedes que corrijam.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o2': "Não dizes nada, porque são só 6 horas.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o3': "Pedes ao chefe da empresa onde trabalhas que te pague as 6 horas.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.w': "É a agência que te paga, por isso é a agência que tem de corrigir o erro. A tua lista de datas e horas ajuda. Perguntar é um direito teu.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit': "Trabalho e integração", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.b': "Tens de fazer o programa de integração (inburgering)? Na Flandres, o Agentschap Integratie en Inburgering acompanha-te. Diz ao teu empregador, e pergunta cedo se as aulas de neerlandês podem encaixar no teu horário (uurrooster). Não sabes ao certo se podes trabalhar aqui? Confirma antes de começar, por exemplo num sindicato. O teu empregador tem de te declarar antes do teu primeiro dia (Dimona). Pedem-te para trabalhar como independente (zelfstandige) neste emprego? Um independente não recebe salário quando está doente, nem subsídio de desemprego. Pede conselho primeiro. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao justitiehuis (conselho jurídico grátis).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.p': "Na terça tenho aula de neerlandês. Pode ter isso em conta no meu horário?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.s': "Começas um trabalho novo. A tua aula de neerlandês é às terças de manhã, mas o teu horário põe-te a trabalhar às terças. O que fazes?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o1': "Dizes ao teu chefe e pedes para mudar o horário.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o2': "Faltas à aula de neerlandês, porque o trabalho vem primeiro.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o3': "Ficas em casa às terças sem dizer nada.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.w': "A integração também é um dever. Muitos empregadores ajudam quando sabem cedo. O teu acompanhante no Agentschap também te pode ajudar a encaixar as aulas no teu trabalho.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -593,52 +593,52 @@ export const fr: Gloss = {
 };
 
 export const de: Gloss = {
-  'be.w.uitzendbureau': "die Zeitarbeitsfirma (interimkantoor)", // nieuw, nalezen
-  'be.s.findwork.2': "Ist der Vertrag befristet oder unbefristet?", // nieuw, nalezen
-  'be.w.oproepkracht': "in Teilzeit", // nieuw, nalezen
-  'be.w.proeftijd': "die Kündigungsentschädigung (dein Lohn für die Kündigungsfrist)", // nieuw, nalezen
-  'be.w.cao': "die paritätische Kommission (sie macht die Regeln deiner Branche)", // nieuw, nalezen
-  'be.s.contract.2': "Mein Vertrag endet. Wann bekomme ich mein C4?", // nieuw, nalezen
-  'be.s.contract.3': "Unter welche paritätische Kommission falle ich?", // nieuw, nalezen
-  'be.w.uitzendkracht': "die Zeitarbeitskraft (interimkracht)", // nieuw, nalezen
-  'be.w.intercedent': "der Berater (deine Ansprechperson bei der Zeitarbeitsfirma)", // nieuw, nalezen
-  'be.s.agency.1': "Ich arbeite über eine Zeitarbeitsfirma.", // nieuw, nalezen
-  'be.s.agency.2': "Bekomme ich morgen wieder einen Tagesvertrag?", // nieuw, nalezen
-  'be.w.zzper': "der Selbstständige (du arbeitest für dich selbst)", // nieuw, nalezen
-  'be.s.permit.2': "Bin ich Arbeitnehmer oder selbstständig?", // nieuw, nalezen
-  'be.s.permit.3': "Ich arbeite in Teilzeit.", // nieuw, nalezen
-  'be.c.findwork': "Hol dir deinen Vertrag auf Papier", // nieuw, nalezen
-  'be.c.findwork.b': "Bitte immer um einen schriftlichen Vertrag und eine Kopie für dich. Ein befristeter Vertrag (bepaalde tijd) oder ein Teilzeitvertrag muss auf Papier sein, wenn du anfängst. Lies ihn, bevor du unterschreibst, oder bitte jemanden, dem du vertraust, um Hilfe. Vor deinem ersten Tag meldet dich dein Arbeitgeber bei der Sozialversicherung an: das ist die Dimona. Eine Zeitarbeitsfirma (interimkantoor) darf kein Geld von dir verlangen, um dir Arbeit zu finden. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen
-  'be.c.findwork.p': "Darf ich den Vertrag zuerst lesen?", // nieuw, nalezen
-  'be.c.findwork.s': "Ein neuer Arbeitgeber sagt: „Unterschreib jetzt hier. Lesen kannst du später.“ Was machst du?", // nieuw, nalezen
-  'be.c.findwork.o1': "Bitte um Zeit zum Lesen oder um eine Kopie.", // nieuw, nalezen
-  'be.c.findwork.o2': "Unterschreib schnell, damit du die Stelle nicht verlierst.", // nieuw, nalezen
-  'be.c.findwork.o3': "Unterschreib und bitte danach um eine Kopie.", // nieuw, nalezen
-  'be.c.findwork.w': "In deinem Vertrag steht, was du verdienst und welche Rechte du hast. Ein guter Arbeitgeber gibt dir Zeit, ihn zu lesen. Du darfst nach allem fragen, was du nicht verstehst.", // nieuw, nalezen
-  'be.c.contract': "Keine Probezeit, aber eine Kündigungsfrist", // nieuw, nalezen
+  'be.w.uitzendbureau': "die Zeitarbeitsfirma (interimkantoor)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.findwork.2': "Ist der Vertrag befristet oder unbefristet?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepkracht': "in Teilzeit", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.proeftijd': "die Kündigungsentschädigung (dein Lohn für die Kündigungsfrist)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.cao': "die paritätische Kommission (sie macht die Regeln deiner Branche)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.2': "Mein Vertrag endet. Wann bekomme ich mein C4?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.contract.3': "Unter welche paritätische Kommission falle ich?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.uitzendkracht': "die Zeitarbeitskraft (interimkracht)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.intercedent': "der Berater (deine Ansprechperson bei der Zeitarbeitsfirma)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.1': "Ich arbeite über eine Zeitarbeitsfirma.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.agency.2': "Bekomme ich morgen wieder einen Tagesvertrag?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zzper': "der Selbstständige (du arbeitest für dich selbst)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.2': "Bin ich Arbeitnehmer oder selbstständig?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.permit.3': "Ich arbeite in Teilzeit.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork': "Hol dir deinen Vertrag auf Papier", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.b': "Bitte immer um einen schriftlichen Vertrag und eine Kopie für dich. Ein befristeter Vertrag (bepaalde tijd) oder ein Teilzeitvertrag muss auf Papier sein, wenn du anfängst. Lies ihn, bevor du unterschreibst, oder bitte jemanden, dem du vertraust, um Hilfe. Vor deinem ersten Tag meldet dich dein Arbeitgeber bei der Sozialversicherung an: das ist die Dimona. Eine Zeitarbeitsfirma (interimkantoor) darf kein Geld von dir verlangen, um dir Arbeit zu finden. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.p': "Darf ich den Vertrag zuerst lesen?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.s': "Ein neuer Arbeitgeber sagt: „Unterschreib jetzt hier. Lesen kannst du später.“ Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o1': "Bitte um Zeit zum Lesen oder um eine Kopie.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o2': "Unterschreib schnell, damit du die Stelle nicht verlierst.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.o3': "Unterschreib und bitte danach um eine Kopie.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.findwork.w': "In deinem Vertrag steht, was du verdienst und welche Rechte du hast. Ein guter Arbeitgeber gibt dir Zeit, ihn zu lesen. Du darfst nach allem fragen, was du nicht verstehst.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract': "Keine Probezeit, aber eine Kündigungsfrist", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.contract.b': "Die alte Probezeit (proeftijd) gibt es nicht mehr. Von Anfang an hast du eine Kündigungsfrist (opzegtermijn). In den ersten Monaten ist sie kurz. Will dein Arbeitgeber dir kündigen? Dann kündigt er schriftlich, oder er zahlt dir den Lohn für diese Zeit (opzegvergoeding). Teilzeit mit wechselnden Stunden? Deinen Arbeitsplan (uurrooster) bekommst du vorher: meist 7 Arbeitstage vorher. Deine Branche kann das kürzer machen, aber nicht kürzer als 3. Die Regeln deiner Branche kommen von ihrer paritätischen Kommission (paritair comité). Endet deine Arbeit? Frag nach deinem C4: du brauchst es für das Arbeitslosengeld. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.contract.p': "Wie lang ist meine Kündigungsfrist? Und bekomme ich mein C4?", // nieuw, nalezen
-  'be.c.contract.s': "Nach drei Wochen sagt dein Chef: „Es klappt nicht. Hör morgen auf. Du bist noch in der Probezeit.“ Was stimmt?", // nieuw, nalezen
+  'be.c.contract.p': "Wie lang ist meine Kündigungsfrist? Und bekomme ich mein C4?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.s': "Nach drei Wochen sagt dein Chef: „Es klappt nicht. Hör morgen auf. Du bist noch in der Probezeit.“ Was stimmt?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.contract.o1': "Es gibt keine Probezeit: du bekommst eine Kündigungsfrist oder deinen Lohn.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.contract.o2': "In den ersten Wochen darf der Chef dich sofort entlassen.", // nieuw, nalezen
-  'be.c.contract.o3': "Du bekommst nichts, weil du erst drei Wochen gearbeitet hast.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.contract.w': "Die alte Probezeit gibt es nicht mehr. Auch in den ersten Monaten hast du eine Kündigungsfrist, oder du bekommst den Lohn für diese Zeit. Frag auch nach deinem C4. Nicht sicher? Frag die Gewerkschaft.", // nieuw, nalezen
-  'be.c.agency': "Die Zeitarbeitsfirma ist dein Arbeitgeber", // nieuw, nalezen
-  'be.c.agency.b': "Wenn du über eine Zeitarbeitsfirma (interimkantoor) arbeitest, ist die Zeitarbeitsfirma dein Arbeitgeber, nicht die Firma, in der du arbeitest. Vertrag und Lohn kommen von der Zeitarbeitsfirma. Dein Vertrag muss schriftlich sein, spätestens 2 Arbeitstage nach deinem Beginn. Du hast ein Recht auf mindestens den gleichen Lohn wie die Beschäftigten der Firma, die die gleiche Arbeit machen. Die Anmeldung ist kostenlos: eine Zeitarbeitsfirma darf nie Geld von dir verlangen. Viele Tagesverträge (dagcontracten) hintereinander sind nur mit gutem Grund erlaubt. Schreib deine Arbeitsstunden selbst auf, und prüfe sie auf deiner Lohnabrechnung (loonbrief). Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen
-  'be.c.agency.p': "Auf meiner Lohnabrechnung stehen zu wenige Stunden.", // nieuw, nalezen
-  'be.c.agency.s': "Auf deiner Lohnabrechnung (loonbrief) stehen 32 Stunden, aber du hast 38 gearbeitet. Was machst du?", // nieuw, nalezen
-  'be.c.agency.o1': "Zeig der Zeitarbeitsfirma deine Stundenliste und bitte um Korrektur.", // nieuw, nalezen
-  'be.c.agency.o2': "Sag nichts, es sind ja nur 6 Stunden.", // nieuw, nalezen
-  'be.c.agency.o3': "Bitte den Chef in der Firma, in der du arbeitest, die 6 Stunden zu bezahlen.", // nieuw, nalezen
-  'be.c.agency.w': "Die Zeitarbeitsfirma bezahlt dich, also muss sie den Fehler korrigieren. Deine eigene Liste mit Daten und Stunden hilft. Danach zu fragen ist dein Recht.", // nieuw, nalezen
-  'be.c.permit': "Arbeit und Integration", // nieuw, nalezen
-  'be.c.permit.b': "Musst du den Integrationskurs (inburgering) machen? In Flandern begleitet dich das Agentschap Integratie en Inburgering. Sag es deinem Arbeitgeber, und frag früh, ob deine Niederländischkurse zu deinem Arbeitsplan (uurrooster) passen. Nicht sicher, ob du hier arbeiten darfst? Prüf es, bevor du anfängst, zum Beispiel bei einer Gewerkschaft. Dein Arbeitgeber muss dich vor deinem ersten Tag anmelden (Dimona). Sollst du für diesen Job als Selbstständiger (zelfstandige) arbeiten? Ein Selbstständiger bekommt keinen Lohn, wenn er krank ist, und kein Arbeitslosengeld. Lass dich zuerst beraten. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen
-  'be.c.permit.p': "Am Dienstag habe ich Niederländischkurs. Können Sie das in meinem Arbeitsplan berücksichtigen?", // nieuw, nalezen
-  'be.c.permit.s': "Du fängst einen neuen Job an. Dein Niederländischkurs ist dienstagmorgens, aber laut Arbeitsplan arbeitest du dienstags. Was machst du?", // nieuw, nalezen
-  'be.c.permit.o1': "Sag es deinem Vorgesetzten und bitte, den Plan zu ändern.", // nieuw, nalezen
-  'be.c.permit.o2': "Lass den Niederländischkurs ausfallen, weil die Arbeit vorgeht.", // nieuw, nalezen
-  'be.c.permit.o3': "Bleib dienstags zu Hause, ohne etwas zu sagen.", // nieuw, nalezen
-  'be.c.permit.w': "Die Integration ist auch eine Pflicht. Viele Arbeitgeber helfen, wenn sie es früh wissen. Deine Begleitung beim Agentschap kann dir auch helfen, deine Kurse mit der Arbeit zu verbinden.", // nieuw, nalezen
+  'be.c.contract.o2': "In den ersten Wochen darf der Chef dich sofort entlassen.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.o3': "Du bekommst nichts, weil du erst drei Wochen gearbeitet hast.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.contract.w': "Die alte Probezeit gibt es nicht mehr. Auch in den ersten Monaten hast du eine Kündigungsfrist, oder du bekommst den Lohn für diese Zeit. Frag auch nach deinem C4. Nicht sicher? Frag die Gewerkschaft.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency': "Die Zeitarbeitsfirma ist dein Arbeitgeber", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.b': "Wenn du über eine Zeitarbeitsfirma (interimkantoor) arbeitest, ist die Zeitarbeitsfirma dein Arbeitgeber, nicht die Firma, in der du arbeitest. Vertrag und Lohn kommen von der Zeitarbeitsfirma. Dein Vertrag muss schriftlich sein, spätestens 2 Arbeitstage nach deinem Beginn. Du hast ein Recht auf mindestens den gleichen Lohn wie die Beschäftigten der Firma, die die gleiche Arbeit machen. Die Anmeldung ist kostenlos: Eine Zeitarbeitsfirma darf nie Geld von dir verlangen. Viele Tagesverträge (dagcontracten) hintereinander sind nur mit gutem Grund erlaubt. Schreib deine Arbeitsstunden selbst auf, und prüfe sie auf deiner Lohnabrechnung (loonbrief). Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.agency.p': "Auf meiner Lohnabrechnung stehen zu wenige Stunden.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.s': "Auf deiner Lohnabrechnung (loonbrief) stehen 32 Stunden, aber du hast 38 gearbeitet. Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o1': "Zeig der Zeitarbeitsfirma deine Stundenliste und bitte um Korrektur.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o2': "Sag nichts, es sind ja nur 6 Stunden.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.o3': "Bitte den Chef in der Firma, in der du arbeitest, die 6 Stunden zu bezahlen.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.agency.w': "Die Zeitarbeitsfirma bezahlt dich, also muss sie den Fehler korrigieren. Deine eigene Liste mit Daten und Stunden hilft. Danach zu fragen ist dein Recht.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit': "Arbeit und Integration", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.b': "Musst du den Integrationskurs (inburgering) machen? In Flandern begleitet dich das Agentschap Integratie en Inburgering. Sag es deinem Arbeitgeber, und frag früh, ob deine Niederländischkurse zu deinem Arbeitsplan (uurrooster) passen. Nicht sicher, ob du hier arbeiten darfst? Prüf es, bevor du anfängst, zum Beispiel bei einer Gewerkschaft. Dein Arbeitgeber muss dich vor deinem ersten Tag anmelden (Dimona). Sollst du für diesen Job als Selbstständiger (zelfstandige) arbeiten? Ein Selbstständiger bekommt keinen Lohn, wenn er krank ist, und kein Arbeitslosengeld. Lass dich zuerst beraten. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Justitiehuis (kostenlose Rechtsberatung).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.p': "Am Dienstag habe ich Niederländischkurs. Können Sie das in meinem Arbeitsplan berücksichtigen?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.s': "Du fängst einen neuen Job an. Dein Niederländischkurs ist dienstagmorgens, aber laut Arbeitsplan arbeitest du dienstags. Was machst du?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o1': "Sag es deinem Vorgesetzten und bitte, den Plan zu ändern.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o2': "Lass den Niederländischkurs ausfallen, weil die Arbeit vorgeht.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.o3': "Bleib dienstags zu Hause, ohne etwas zu sagen.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.permit.w': "Deine Integration ist auch eine Pflicht. Viele Arbeitgeber helfen, wenn sie es früh wissen. Deine Begleitung beim Agentschap kann dir auch helfen, deine Kurse mit der Arbeit zu verbinden.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 /** Somali (so): to be translated, like `de` above. */

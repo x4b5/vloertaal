@@ -65,7 +65,7 @@ export const tr: Gloss = {
     "be.c.plain.p": "Ne düşündüğümü dürüstçe söyleyebilir miyim?", // = c.plain.p
     "be.c.plain.s": "Amirin diyor ki: “Ik neem geen blad voor de mond.” Ne demek istiyor?", // = c.plain.s
     "be.c.plain.o1": "Ne düşündüğünü dürüstçe söyleyecek.", // = c.plain.o1
-    "be.c.plain.o2": "Bu konuda konuşmak istemiyor.", // nieuw, nalezen
+    "be.c.plain.o2": "Bu konuda konuşmak istemiyor.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o3": "Bir yaprak yiyor.", // = c.plain.o3
     "be.c.plain.w": "“Geen blad voor de mond nemen” şu demektir: düşündüğünü dürüstçe ve dolaysız söylemek. Bunu söyleyen kişi seni uyarıyor: şimdi dolaysız bir görüş geliyor.", // nieuw, nalezen // nagelezen AI ronde 3
 };
@@ -94,35 +94,35 @@ export const ro: Gloss = {
 
 export const bg: Gloss = {
     "be.c.plain": "Да го кажеш направо", // = c.plain
-    "be.c.plain.b": "Фламандските колеги често внимателно казват какво мислят. Понякога започват с поговорка: „Ik neem geen blad voor de mond.“ Това значи: ще кажа честно какво мисля. След това идва пряко мнение, но не е с цел да е грубо. И ти можеш да кажеш честно какво мислиш, спокойно.", // nieuw, nalezen
+    "be.c.plain.b": "Фламандските колеги често внимателно казват какво мислят. Понякога започват с поговорка: „Ik neem geen blad voor de mond.“ Това значи: ще кажа честно какво мисля. След това идва пряко мнение, но не е с цел да е грубо. И ти можеш да кажеш честно какво мислиш, спокойно.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.p": "Мога ли да кажа честно какво мисля?", // = c.plain.p
     "be.c.plain.s": "Началничката ти казва: „Ik neem geen blad voor de mond.“ Какво иска да каже?", // = c.plain.s
     "be.c.plain.o1": "Ще каже честно какво мисли.", // = c.plain.o1
-    "be.c.plain.o2": "Тя не иска да говори за това.", // nieuw, nalezen
+    "be.c.plain.o2": "Тя не иска да говори за това.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o3": "Яде лист.", // = c.plain.o3
-    "be.c.plain.w": "„Geen blad voor de mond nemen“ означава: да кажеш честно и директно какво мислиш. Който го казва, те предупреждава: сега идва пряко мнение.", // nieuw, nalezen
+    "be.c.plain.w": "„Geen blad voor de mond nemen“ означава: да кажеш честно и директно какво мислиш. Който го казва, те предупреждава: сега идва пряко мнение.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const es: Gloss = {
     "be.c.plain": "Decirlo claro", // = c.plain
-    "be.c.plain.b": "Los compañeros flamencos muchas veces dicen con cuidado lo que piensan. A veces empiezan con un dicho: «Ik neem geen blad voor de mond.» Quiere decir: voy a decir con sinceridad lo que pienso. Luego viene una opinión directa, pero no es para ser maleducado. Tú también puedes decir con sinceridad lo que piensas, con calma.", // nieuw, nalezen
+    "be.c.plain.b": "Los compañeros flamencos muchas veces dicen con cuidado lo que piensan. A veces empiezan con un dicho: «Ik neem geen blad voor de mond.» Quiere decir: voy a decir con sinceridad lo que pienso. Luego viene una opinión directa, pero no es para ser maleducado. Tú también puedes decir con sinceridad lo que piensas, con calma.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.p": "¿Puedo decir sinceramente lo que pienso?", // = c.plain.p
-    "be.c.plain.s": "Tu encargada dice: “Ik neem geen blad voor de mond”. ¿Qué quiere decir?", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.plain.s
+    "be.c.plain.s": "Tu encargada dice: “Ik neem geen blad voor de mond”. ¿Qué quiere decir?", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o1": "Va a decir sinceramente lo que piensa.", // = c.plain.o1
-    "be.c.plain.o2": "No quiere hablar de eso.", // nieuw, nalezen
+    "be.c.plain.o2": "No quiere hablar de eso.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o3": "Se está comiendo una hoja.", // = c.plain.o3
-    "be.c.plain.w": "«Geen blad voor de mond nemen» significa: decir con sinceridad y de forma directa lo que piensas. Quien lo dice te avisa: ahora viene una opinión directa.", // nieuw, nalezen
+    "be.c.plain.w": "«Geen blad voor de mond nemen» significa: decir con sinceridad y de forma directa lo que piensas. Quien lo dice te avisa: ahora viene una opinión directa.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const pt: Gloss = {
     "be.c.plain": "Dizer as coisas às claras", // = c.plain
-    "be.c.plain.b": "Os colegas flamengos dizem muitas vezes com cuidado o que pensam. Às vezes começam com um ditado: «Ik neem geen blad voor de mond.» Quer dizer: vou dizer com sinceridade o que penso. Depois vem uma opinião direta, mas não é por má educação. Tu também podes dizer com sinceridade o que pensas, com calma.", // nieuw, nalezen
+    "be.c.plain.b": "Os colegas flamengos dizem muitas vezes com cuidado o que pensam. Às vezes começam com um ditado: «Ik neem geen blad voor de mond.» Quer dizer: vou dizer com sinceridade o que penso. Depois vem uma opinião direta, mas não é por má educação. Tu também podes dizer com sinceridade o que pensas, com calma.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.p": "Posso dizer com franqueza o que penso?", // = c.plain.p
     "be.c.plain.s": "A tua chefe diz: \"Ik neem geen blad voor de mond.\" O que quer ela dizer?", // = c.plain.s
     "be.c.plain.o1": "Ela vai dizer com franqueza o que pensa.", // = c.plain.o1
-    "be.c.plain.o2": "Ela não quer falar sobre isso.", // nieuw, nalezen
+    "be.c.plain.o2": "Ela não quer falar sobre isso.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o3": "Ela está a comer uma folha.", // = c.plain.o3
-    "be.c.plain.w": "«Geen blad voor de mond nemen» quer dizer: dizer com sinceridade e de forma direta o que pensas. Quem o diz está a avisar-te: agora vem uma opinião direta.", // nieuw, nalezen
+    "be.c.plain.w": "«Geen blad voor de mond nemen» quer dizer: dizer com sinceridade e de forma direta o que pensas. Quem o diz está a avisar-te: agora vem uma opinião direta.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fr: Gloss = {
@@ -138,13 +138,13 @@ export const fr: Gloss = {
 
 export const de: Gloss = {
     "be.c.plain": "Es direkt sagen", // = c.plain
-    "be.c.plain.b": "Flämische Kollegen sagen oft vorsichtig, was sie denken. Manchmal fangen sie mit einer Redewendung an: „Ik neem geen blad voor de mond.“ Das heißt: Ich sage ehrlich, was ich denke. Dann kommt eine direkte Meinung, aber sie ist nicht unhöflich gemeint. Du darfst auch ehrlich und ruhig sagen, was du denkst.", // nieuw, nalezen
+    "be.c.plain.b": "Flämische Kollegen sagen oft vorsichtig, was sie denken. Manchmal fangen sie mit einer Redewendung an: „Ik neem geen blad voor de mond.“ Das heißt: Ich sage ehrlich, was ich denke. Dann kommt eine direkte Meinung, aber sie ist nicht unhöflich gemeint. Du darfst auch ehrlich und ruhig sagen, was du denkst.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.p": "Darf ich ehrlich sagen, was ich denke?", // = c.plain.p
     "be.c.plain.s": "Deine Vorgesetzte sagt: „Ik neem geen blad voor de mond.“ Was meint sie?", // = c.plain.s
     "be.c.plain.o1": "Sie sagt ehrlich, was sie denkt.", // = c.plain.o1
-    "be.c.plain.o2": "Sie will nicht darüber reden.", // nieuw, nalezen
+    "be.c.plain.o2": "Sie will nicht darüber reden.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o3": "Sie isst ein Blatt.", // = c.plain.o3
-    "be.c.plain.w": "„Geen blad voor de mond nemen“ heißt: ehrlich und direkt sagen, was man denkt. Wer das sagt, warnt dich vor: Jetzt kommt eine direkte Meinung.", // nieuw, nalezen
+    "be.c.plain.w": "„Geen blad voor de mond nemen“ heißt: ehrlich und direkt sagen, was man denkt. Wer das sagt, warnt dich vor: Jetzt kommt eine direkte Meinung.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 /** Somali (so): to be translated, like `de` above. */

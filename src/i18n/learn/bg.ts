@@ -6,7 +6,7 @@ const t: CultureTranslation = {
     sayAloud: "Не е нужен микрофон. Кажи го на глас, после продължи.",
     micRetry: "Опитай микрофона отново",
     micFailed: "Микрофонът не проработи. Кажи го на глас, после продължи.",
-    micRefused: "Приложението няма разрешение да използва микрофона ти. Можеш да го включиш.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    micRefused: "Приложението няма разрешение да използва микрофона ти. Можеш да го включиш.", // nieuw, nalezen // nagelezen AI 15 dec
     micTurnOn: "Включи микрофона", // nieuw, nalezen // nagelezen AI 28 nov
     micStepsIos: "Докосни „•••“ или „aA“ в адресната лента › Настройки на уебсайт › Микрофон › Разрешаване. Или: Настройки › Приложения › Safari › Микрофон. После докосни бутона отдолу.", // nieuw, nalezen // nagelezen AI 28 nov
     micStepsIosOther: "Докосни иконата вляво от уеб адреса › Разрешения › Микрофон › Разрешаване. Или: Настройки › Приложения › {app} › Микрофон. После докосни бутона отдолу.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -18,19 +18,19 @@ const t: CultureTranslation = {
     wordsPractised: "Упражнени думи",
     reviewComplete: "Преговорът приключи!",
     // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
-    moreDutch: "Още нидерландски, извън приложението", // nieuw, nalezen (14 dec 2026)
-    moreDutchHint: "Упражнявай се малко всеки ден, и извън приложението.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLibrary: "Библиотеката: попитай за езиково кафе. Там говориш нидерландски с други хора. Или попитай за езиков партньор: човек, който се упражнява с теб.", // nieuw, nalezen (14 dec 2026)
-    moreDutchIkdoemee: "На този сайт намираш занимания във Фландрия. Разхождате се, готвите или говорите заедно. Така упражняваш нидерландски.", // nieuw, nalezen (14 dec 2026)
-    moreDutchMusic: "Музика: слушай песни на нидерландски. Пей с тях, дори ако не разбираш всичко.", // nieuw, nalezen (14 dec 2026)
-    moreDutchFilms: "Филми и сериали: включи нидерландските субтитри. Така чуваш и четеш думите едновременно.", // nieuw, nalezen (14 dec 2026)
-    moreDutchBooks: "Детски книги: чети книга за деца. Изреченията са кратки, а думите са лесни.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLetters: "Безплатно приложение за трудни писма. Снимаш писмото. Приложението казва с прости думи какво пише в него. Първо покрий името и адреса си.", // nieuw, nalezen (14 dec 2026)
+    moreDutch: "Още нидерландски, извън приложението", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchHint: "Упражнявай се малко всеки ден, и извън приложението.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLibrary: "Библиотеката: попитай за езиково кафе. Там говориш нидерландски с други хора. Или попитай за езиков партньор: човек, който се упражнява с теб.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchIkdoemee: "На този сайт намираш занимания във Фландрия. Разхождате се, готвите или говорите заедно. Така упражняваш нидерландски.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchMusic: "Музика: слушай песни на нидерландски. Пей с тях, дори ако не разбираш всичко.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchFilms: "Филми и сериали: включи нидерландските субтитри. Така чуваш и четеш думите едновременно.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchBooks: "Детски книги: чети книга за деца. Изреченията са кратки, а думите са лесни.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLetters: "Безплатно приложение за трудни писма. Снимаш писмото. Приложението казва с прости думи какво пише в него. Първо покрий името и адреса си.", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     'c.hello.a.why': "На сбогуване се отговаря със сбогуване.",
     'c.people.a.why': "Въпросът е за име. Този отговор го казва.",
-    'c.arrive.a.why': "Въпросът е защо някой е дошъл; този отговор казва: нов е и започва днес.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.arrive.a.why': "Питат защо си тук: този отговор казва, че днес е първият ти работен ден.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'c.understand.a.why': "Нещо не е ясно? Нормално е да се помоли за повторение.",
     'c.translate.a.why': "Бележката още не е ясна, затова първо се превежда.",
     'c.understood.a.why': "Като повториш задачата, проверяваш дали редът на действията е ясен.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -95,11 +95,11 @@ const t: CultureTranslation = {
     'c.service.a.why': "Поискаха сметката: кратко „да“ и идваш веднага.",
     'c.cleaning.a.why': "Готово ли е? Този отговор казва „почти“ и колко остават.",
     'c.cleansafe.a.why': "Мокрият под е хлъзгав: предупреждението помага.",
-    'c.shelves.a.why': "Въпросът е „къде“: отговорът казва пътеката и предлага помощ.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shelves.a.why': "Въпросът е „къде“: отговорът казва пътеката и предлага помощ.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.checkout.a.why': "Питат дали може с карта: кратко и любезно „да“.",
     'c.counting.a.why': "Питат колко: отговорът дава числото и го проверява цифра по цифра.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.hours.a.why': "Въпросът е за часа: отговорът казва час.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.measures.a.why': "Въпросът е за дължината: отговорът казва дължина.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.hours.a.why': "Въпросът е за часа: отговорът казва час.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.measures.a.why': "Въпросът е за дължината: отговорът казва дължина.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.aihelp.a.why': "Питат кой го е написал: честно „да“, което казва кой е помогнал.",
     'c.aiprivate.a.why': "Молят те да сложиш имена в чатбот: този отговор казва „не“ и защо.",
     'c.aifake.a.why': "Нов номер иска пари: този отговор първо проверява.",
@@ -159,8 +159,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 november 2026).
     'd.explain.a.why': "На въпроса какво не е наред: този отговор казва какво и от какво има нужда.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "Не е ясно дали е шега: по-добре питаш, отколкото да гадаеш.", // nieuw, nalezen // nagelezen AI 22 nov
-    'd.bodylang.a.why': "На въпроса дали се ядосваш: не, и какво значи сериозното лице.", // nieuw, nalezen
-    'd.handsigns.a.why': "На въпроса кои жестове: сега най-важният, останалите после.", // nieuw, nalezen
+    'd.bodylang.a.why': "На въпроса дали се ядосваш: не, и какво значи сериозното лице.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a.why': "На въпроса кои жестове: сега най-важният, останалите после.", // nieuw, nalezen // nagelezen AI 15 dec
     'd.calm.a.why': "На въпроса защо не е готово: спокойна причина и кое е първо.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "Някой моли за минутка: едно „да“ и въпрос, за да може да разкаже.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "Връщаш пропуснато обаждане: поздрав и защо се обаждаш.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -273,7 +273,7 @@ const t: CultureTranslation = {
     'c.sanitary.a.why': "Питат дали е готово: още не, и защо.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.hotelroom.a.why': "Питат колко остават: броят, и кога свършваш.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dosing.a.why': "Казват да се сложи повече: не, повече не е по-добре, и с какво се мери.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.officenight.a.why': "Питат дали в сградата няма никой друг освен теб: да, и ще пратиш съобщение.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.officenight.a.why': "Питат дали в сградата няма никой друг освен теб: да, и ще пратиш съобщение.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.knives.a.why': "Молят да се нареже: да, шефе, и въпрос как.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.rawcooked.a.why': "Питат дали е без глутен: не е сигурно, затова се проверява списъкът.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.pass.a.why': "Питат къде е храната: на паса, и вече се носи.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -289,15 +289,15 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "Питат за начало на ново място: да, и въпрос за часа.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "Казват, че работата спира: добре, и молба за друга работа.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "Казват за удръжка: въпрос дали е разрешено, и проверка.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.agencyhome.a.why': "Казват ти да напуснеш скоро: срокът е кратък и първо търсиш съвет.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.agencyhome.a.why': "Казват ти да напуснеш скоро: срокът е кратък и първо търсиш съвет.", // nieuw, nalezen // nagelezen AI 15 dec
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Графикът се промени: добре, и въпрос кой ден.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.a.why': "Питат за обедната почивка: часът и колко трае.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.a.why': "Някой ще припадне: нека полежи, а ти отиваш за помощ.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "Питат дали реагира: не, не реагира.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift.a.why': "Питат дали да вдигнете заедно: да, и броиш, за да вдигнете едновременно.", // nieuw, nalezen
-    'c.nearmiss.a.why': "Питат дали някой е ранен: не, но е било на косъм.", // nieuw, nalezen
+    'c.lift.a.why': "Питат дали да вдигнете заедно: да, и броиш, за да вдигнете едновременно.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a.why': "Питат дали някой е ранен: не, но е било на косъм.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vacancy.a.why': "Питат защо се обаждаш: обявата и дали мястото е още свободно.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "Отказ: спокоен отговор и въпрос защо.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.residence.a.why': "Разрешението почти изтече: веднага подаваш за ново.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -326,7 +326,7 @@ const t: CultureTranslation = {
     'c.firefight.a.why': "Казват, че има пожар: малък е, затова вземаш пожарогасителя.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "Питат кой остава отвън: ти, и задачата ти.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'c.height.a.why': "Молят те да държиш стълбата: да, и докога.", // nieuw, nalezen
+    'c.height.a.why': "Молят те да държиш стълбата: да, и докога.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vog.a.why': "Питат за VOG: още не, и какво чакаш.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "Питат за алармата: какво е твърде високо и къде.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -336,99 +336,99 @@ const t: CultureTranslation = {
     // eight new lessons (26 November 2026).
     'c.debthelp.a.why': "Казват, че сметката не е платена: да, и молба за разсрочено плащане.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.taxes.a.why': "Казват, че има син плик: благодарност и веднага отваряне.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.discrimination.a.why': "Питат дали си добре: не, и ще съобщиш за това.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.discrimination.a.why': "Питат дали си добре: не, и ще съобщиш за това.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.union.a.why': "Питат защо членуваш: застъпват се за теб.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.kiln.a.why': "Питат за събиране на парчета с ръка: не, с метличка и лопатка.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.mixlab.a.why': "Питат дали партидата е одобрена: още не, лабораторията я изпитва.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.firstweeks.a.why': "Питат за обиколката: почти всичко и един въпрос.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.orderpick.a.why': "Молят те да караш ричтрака: не, нямаш обучение.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.orderpick.a.why': "Молят те да караш ричтрака: не, нямаш обучение.", // nieuw, nalezen // nagelezen AI 15 dec
     // four new lessons (27 November 2026).
     'd.appraisal.a.why': "Питат за целта: едно ясно нещо, което искаш да научиш.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.forms.a.why': "Питат за формуляра: почти, и къде е мястото за подпис.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.voicemail.a.why': "Молят за име и номер: името и молба за обаждане обратно.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "Питат за последното посещение: кога, и молба за преглед.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
-    's.handover.1.past': "Подредих мястото си.", // nieuw, nalezen
-    's.handover.3.past': "Казах на шефа, че приключих.", // nieuw, nalezen (taalregels 12 dec 2026)
-    's.checklist.1.past': "Отметнах всичко в списъка за проверка.", // nieuw, nalezen
-    's.workorder.3.past': "Подготвих материалите.", // nieuw, nalezen
-    's.parcel.1.past': "Сканирах всяка пратка.", // nieuw, nalezen
-    's.faults.1.past': "Подадох сигнал за повредата.", // nieuw, nalezen
-    's.report.1.past': "Написах доклад за инцидента.", // nieuw, nalezen
-    's.observing.3.past': "Записах го в картона за грижи.", // nieuw, nalezen
-    's.privacy.2.past': "Предадох това на медицинската сестра.", // nieuw, nalezen
-    's.sick.3.past': "Обадих се на лекаря.", // nieuw, nalezen
-    's.illness.1.past': { m: "Обадих се, че съм болен.", f: "Обадих се, че съм болна.", x: "Обадих се да съобщя за болест." }, // nieuw, nalezen
-    's.service.3.past': "Раздигнах масата.", // nieuw, nalezen
-    's.rounds.3.past': "Долях сапуна.", // nieuw, nalezen
-    's.plantround.3.past': "Записах стойността.", // nieuw, nalezen
-    's.hours.2.past': "Днес работих осем часа.", // nieuw, nalezen
-    's.bike.1.past': "Дойдох на работа с колело.", // nieuw, nalezen
-    's.carpool.3.past': "Слязох на гарата.", // nieuw, nalezen
-    's.hours.1.past': "Започнах в седем и половина (7:30).", // nieuw, nalezen
+    's.handover.1.past': "Подредих мястото си.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handover.3.past': "Казах на шефа, че приключих.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checklist.1.past': "Отметнах всичко в списъка за проверка.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.workorder.3.past': "Подготвих материалите.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.parcel.1.past': "Сканирах всяка пратка.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.faults.1.past': "Подадох сигнал за повредата.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.report.1.past': "Написах доклад за инцидента.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.observing.3.past': "Записах го в картона за грижи.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.privacy.2.past': "Предадох това на медицинската сестра.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sick.3.past': "Обадих се на лекаря.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.illness.1.past': { m: "Обадих се, че съм болен.", f: "Обадих се, че съм болна.", x: "Обадих се да съобщя за болест." }, // nieuw, nalezen // nagelezen AI 15 dec
+    's.service.3.past': "Раздигнах масата.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.rounds.3.past': "Долях сапуна.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.plantround.3.past': "Записах стойността.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.2.past': "Днес работих осем часа.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bike.1.past': "Дойдох на работа с колело.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carpool.3.past': "Слязох на гарата.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.1.past': "Започнах в седем и половина (7:30).", // nieuw, nalezen // nagelezen AI 15 dec
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'c.donetoday.a.why': "Питат дали подът е готов: да, и какво още е направено.", // nieuw, nalezen
-    'c.happened.a.why': "Питат кой го е видял: ти, и вече е съобщено.", // nieuw, nalezen
-    'c.yesterday.a.why': "Питат защо те нямаше: болест, и обаждане в седем.", // nieuw, nalezen
-    'c.howwasit.a.why': "Питат как е минало: добре, и какво сте правили.", // nieuw, nalezen
+    'c.donetoday.a.why': "Питат дали подът е готов: да, и какво още направи.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.happened.a.why': "Питат кой го е видял: ти, и вече съобщи за това.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.yesterday.a.why': "Питат къде беше: в болничен, и се обади в седем.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.howwasit.a.why': "Питат как е минало: добре, и какво сте правили.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'c.because.a.why': "Питат защо се обаждаш: ще закъснееш, и причината.", // nieuw, nalezen
-    'c.safereason.a.why': "Питат защо вратата е затворена: мокрият под.", // nieuw, nalezen
-    'c.thatswhy.a.why': "Питат защо коридорът е ограден: вода, затова заобиколи.", // nieuw, nalezen
-    'c.askwhy.a.why': "Питат защо носиш жилетка: за да те вижда шофьорът.", // nieuw, nalezen
+    'c.because.a.why': "Питат защо се обаждаш: ще закъснееш, и причината.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.a.why': "Питат защо вратата е затворена: мокрият под.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.a.why': "Питат защо коридорът е ограден: вода, затова заобиколи.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.a.why': "Питат защо носиш жилетка: за да те вижда шофьорът.", // nieuw, nalezen // nagelezen AI 15 dec
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'c.lastday.a.why': "Топло сбогуване в последния ден.", // nieuw, nalezen
-    'c.photo.a.why': "Какво не е наред: казано и показано със снимка.", // nieuw, nalezen
+    'c.lastday.a.why': "Топло сбогуване в последния ти ден.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.photo.a.why': "Какво не е наред: казано и показано със снимка.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'c.greetvisitor.a.why': "Питат за пътя: етажът и накъде да завият.", // nieuw, nalezen
-    'c.checkfirst.a.why': "Не знаеш със сигурност: без обещание, но питаш началника.", // nieuw, nalezen
-    'c.complaint.a.why': "Ядосан клиент: мила дума и началникът.", // nieuw, nalezen
-    'c.athome.a.why': "Питат колко още: около час, и накрая всичко е подредено.", // nieuw, nalezen
+    'c.greetvisitor.a.why': "Питат за пътя: етажът и накъде да завият.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.a.why': "Не знаеш със сигурност: без обещание, но питаш началника.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.a.why': "Ядосан клиент: мила дума и началникът.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.a.why': "Питат колко още: около час, и накрая всичко е подредено.", // nieuw, nalezen // nagelezen AI 15 dec
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'c.feeding.a.why': "Питат дали са нахранени: да, и поилките са проверени.", // nieuw, nalezen
-    'c.mucking.a.why': "Питат защо вратите са отворени: разбъркването отделя газ, затова стой навън.", // nieuw, nalezen
-    'c.milking.a.why': "Питат коя крава: номерът, и млякото ѝ не отива в танка.", // nieuw, nalezen
-    'c.farmhygiene.a.why': "Питат дали приятел може да погледне: не, и защо.", // nieuw, nalezen
-    'c.kennel.a.why': "Питат кое куче: името и коя каишка да се вземе.", // nieuw, nalezen
-    'c.animalsafe.a.why': "Питат дали може да я погалят: по-добре не, и защо.", // nieuw, nalezen
-    'c.sickanimal.a.why': "Питат какво му е: какво се вижда, и е записано.", // nieuw, nalezen
-    'c.petowner.a.why': "Питат как е минало: яде и игра.", // nieuw, nalezen
+    'c.feeding.a.why': "Питат дали са нахранени: да, и поилките са проверени.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.a.why': "Питат защо вратите са отворени: разбъркването отделя газ, затова стой навън.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.a.why': "Питат коя крава: номерът, и млякото ѝ не отива в танка.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.a.why': "Питат дали приятел може да погледне: не, и защо.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.a.why': "Питат кое куче: името и коя каишка да се вземе.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.a.why': "Питат дали може да я погалят: по-добре не, и защо.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.a.why': "Питат какво му е: какво видя, и го записа.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.petowner.a.why': "Питат как е минало: яде и игра.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'c.buffet.a.why': "Питат за кафе: да, и веднага нова кана.", // nieuw, nalezen
-    'c.linen.a.why': "Питат защо: петно, а това не е за гост.", // nieuw, nalezen
-    'c.knock.a.why': "Молят да дойдеш по-късно: разбира се, и в колко часа.", // nieuw, nalezen
-    'c.lostfound.a.why': "Питат за зарядното: от коя стая, и го предаваш.", // nieuw, nalezen
-    'c.campsite.a.why': "Питат за боклука: къде, и ги завеждаш дотам.", // nieuw, nalezen
-    'c.themepark.a.why': "Молят да нарушиш правилото: любезно „не“, и защо.", // nieuw, nalezen
-    'c.festival.a.why': "Молят да влязат все пак: не решаваш ти, и къде да отидат.", // nieuw, nalezen
-    'c.lostchild.a.why': "Разтревожен родител: спокойствие, въпрос и съобщение.", // nieuw, nalezen
+    'c.buffet.a.why': "Питат за кафе: да, и веднага нова кана.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.a.why': "Питат защо: петно, а това не е за гост.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.a.why': "Молят да дойдеш по-късно: разбира се, и в колко часа.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.a.why': "Питат за зарядното: от коя стая, и го предаваш.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.a.why': "Питат за боклука: къде, и ги завеждаш дотам.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.a.why': "Молят да нарушиш правилото: любезно „не“, и защо.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.a.why': "Молят да влязат все пак: не решаваш ти, и къде да отидат.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.a.why': "Разтревожен родител: спокойствие, въпрос и съобщение.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Basis" (u.basis, 5 December 2026).
-    'c.pronouns.a.why': "Питат дали са нови: да, и ние им помагаме.", // nieuw, nalezen
-    'c.haveandbe.a.why': "Молят за малко време: не сега, казано учтиво.", // nieuw, nalezen
-    'c.onetofour.a.why': "Питат дали сте трима: не, и правилното число.", // nieuw, nalezen
-    'c.mustcan.a.why': "Молят за помощ: да, и какво трябва да направиш.", // nieuw, nalezen
-    'c.fivetoeight.a.why': "Питат колко: едно число, и кои са.", // nieuw, nalezen
-    'c.ninetotwelve.a.why': "Питат дали започваш в десет: не, и правилният час.", // nieuw, nalezen
-    'c.fourteen.a.why': "Питат на колко си години: този отговор казва число.", // nieuw, nalezen
-    'c.twenty.a.why': "Питат дали е много работа: да, но не е трудно.", // nieuw, nalezen
+    'c.pronouns.a.why': "Питат дали са нови: да, и ние им помагаме.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a.why': "Молят за малко време: не сега, казано учтиво.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a.why': "Питат дали сте трима: не, и правилното число.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a.why': "Молят за помощ: да, и какво трябва да направиш.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a.why': "Питат колко: едно число, и кои са.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a.why': "Питат дали започваш в десет: не, и правилният час.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a.why': "Питат на колко си години: този отговор казва число.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a.why': "Питат дали е много работа: да, но не е трудно.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'c.housecall.a.why': "Питат те какво ще правиш: първата стъпка и че ще обясниш.", // nieuw, nalezen
-    'c.boiler.a.why': "Молят те да отвориш котела: не, това го прави техникът.", // nieuw, nalezen
-    'c.solar.a.why': "Питат те за червена лампичка: повреда и на кого се обаждаш.", // nieuw, nalezen
-    'c.roof.a.why': "Някой иска да се качи без никого: не, никога, и първо коланът.", // nieuw, nalezen
-    'c.evcar.a.why': "Молят те да откачиш оранжев кабел: не, нямаш разрешение.", // nieuw, nalezen
-    'c.apk.a.why': "Питат те дали е минала: не, и защо.", // nieuw, nalezen
-    'c.carready.a.why': "Питат те дали колата е готова: почти, и какво остава.", // nieuw, nalezen
-    'c.ebike.a.why': "Молят те да залепиш гума: да, и първите стъпки.", // nieuw, nalezen
+    'c.housecall.a.why': "Питат те какво ще правиш: първата стъпка и че ще обясниш.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.a.why': "Молят те да отвориш котела: не, това го прави техникът.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.a.why': "Питат те за червена лампичка: повреда и на кого се обаждаш.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.a.why': "Някой иска да се качи без никого: не, никога, и първо коланът.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.a.why': "Молят те да откачиш оранжев кабел: не, нямаш разрешение.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.a.why': "Питат те дали е минала: не, и защо.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.a.why': "Питат те дали колата е готова: почти, и какво остава.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.a.why': "Молят те да залепиш гума: да, и първите стъпки.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'c.goodsin.a.why': "Питат те за топла доставка: не, тя се връща.", // nieuw, nalezen
-    'c.dough.a.why': "Питат те дали може да се вземе тава: не, гореща е, и защо.", // nieuw, nalezen
-    'c.meat.a.why': "Казват ти, че месомелачката е заседнала: първо изключване, никога ръка вътре.", // nieuw, nalezen
-    'c.fifo.a.why': "Питат те кой кашон първо: най-стария, и къде е.", // nieuw, nalezen
-    'c.restock.a.why': "Питат те за носени обувки: не обратно в наличността, и кой решава.", // nieuw, nalezen
-    'c.stockcount.a.why': "Питат те колко: числото и разликата със списъка.", // nieuw, nalezen
-    'c.handscanner.a.why': "Питат те защо поръчката е отворена: какво е пропуснато и защо.", // nieuw, nalezen
-    'c.freezer.a.why': "Казват ти за теч: не пипай и веднага съобщи.", // nieuw, nalezen
+    'c.goodsin.a.why': "Питат те за топла доставка: не, тя се връща.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.a.why': "Питат те дали може да се вземе тава: не, гореща е, и защо.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.a.why': "Казват ти, че месомелачката е заседнала: първо изключване, никога ръка вътре.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.a.why': "Питат те кой кашон първо: най-стария, и къде е.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.a.why': "Питат те за носени обувки: не обратно в наличността, и кой решава.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.a.why': "Питат те колко: числото и разликата със списъка.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.a.why': "Питат те защо поръчката е отворена: какво пропусна и защо.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.freezer.a.why': "Казват ти за теч: не пипай и веднага съобщи.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 
