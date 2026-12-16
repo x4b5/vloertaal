@@ -708,3 +708,17 @@ against this guide, at 160, 120 and 48 px, light and dark.
   hat ready; missen is the cloud of "het heimwee" with a colleague in it; bijwerken is the cv with
   the round arrows of "de update"; rustig and afmelden use the Gesprek family (a long even wave; the
   blue done tick). Opzeggen is the contract cut in two (the gloss says it is done with a letter).
+- **Portie 6, the rest: talking, feedback, applying, safety and animals** (19 words): all memory
+  pictures. De lichaamstaal and het gebaar share one code, a talking bubble whose tail sits on the
+  body or on the hand instead of the mouth, and look like none of the drawn signs in their lessons.
+  Oplossen is "het misverstand" talked out (the same box in both bubbles, the blue done tick);
+  bespreken is one bubble with two tails. Aanspreekbaar is the scene of "bewusteloos" with open eyes
+  and an answer. Beschermen / voorkomen / de veiligheid share one Bram (a hammer bouncing off the
+  helmet; a box pushed back on the shelf; the green tick of "veilig"). De zuurstof is air streams
+  into a log fire, with no O2 letters. Het beoordelingsgesprek is the table of "het
+  functioneringsgesprek" with stars on the sheet; voor gezien tekenen signs that sheet with an eye
+  badge and no tick or thumb, because signing does not mean agreeing. De bijrijder is the car of
+  "meerijden" with the Wie glow on the passenger; de eetlust / lusteloos are the lesson's dog at a
+  full bowl or flat under the empty battery of "moe"; de dierziekte is the pig with green germs,
+  not gory. With this portion every drawable word has a picture. Still without, in Belgium: de
+  gemeenteraad and de burgemeester (see portie 4).
