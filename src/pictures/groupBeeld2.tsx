@@ -51,6 +51,32 @@ import verslag from './beeld2/verslag';
 import begeleiding from './beeld2/begeleiding';
 import gezakt from './beeld2/gezakt';
 import be_taalhuis from './beeld2/be-taalhuis';
+// Portie 3: online, contact en gegevens.
+import geboortedatum from './beeld2/geboortedatum';
+import verplichtveld from './beeld2/verplichtveld';
+import postcode from './beeld2/postcode';
+import hoofdletters from './beeld2/hoofdletters';
+import geldig from './beeld2/geldig';
+import verloopdatum from './beeld2/verloopdatum';
+import doorsturen from './beeld2/doorsturen';
+import personeelsnummer from './beeld2/personeelsnummer';
+import bereikbaar from './beeld2/bereikbaar';
+import reageren from './beeld2/reageren';
+import groet from './beeld2/groet';
+import onderwerp from './beeld2/onderwerp';
+import beste from './beeld2/beste';
+import nalezen from './beeld2/nalezen';
+import boodschap from './beeld2/boodschap';
+import noemen from './beeld2/noemen';
+import account from './beeld2/account';
+import gebruikersnaam from './beeld2/gebruikersnaam';
+import inlogcode from './beeld2/inlogcode';
+import wijzigen from './beeld2/wijzigen';
+import onlinezetten from './beeld2/onlinezetten';
+import wissen from './beeld2/wissen';
+import bestand from './beeld2/bestand';
+import update from './beeld2/update';
+import installeren from './beeld2/installeren';
 
 export default {
   ...calamiteitenverlof,
@@ -98,4 +124,29 @@ export default {
   ...begeleiding,
   ...gezakt,
   ...be_taalhuis,
+  ...geboortedatum,
+  ...verplichtveld,
+  ...postcode,
+  ...hoofdletters,
+  ...geldig,
+  ...verloopdatum,
+  ...doorsturen,
+  ...personeelsnummer,
+  ...bereikbaar,
+  ...reageren,
+  ...groet,
+  ...onderwerp,
+  ...beste,
+  ...nalezen,
+  ...boodschap,
+  ...noemen,
+  ...account,
+  ...gebruikersnaam,
+  ...inlogcode,
+  ...wijzigen,
+  ...onlinezetten,
+  ...wissen,
+  ...bestand,
+  ...update,
+  ...installeren,
 } as Record<string, () => JSX.Element>;
