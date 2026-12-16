@@ -26,59 +26,59 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    'be.c.aihelp': "AI ይሕግዝ፡ ሰብ የረጋግጽ", // nieuw, nalezen
+    'be.c.aihelp': "AI ይሕግዝ፡ ሰብ የረጋግጽ", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.aihelp.b': 'ናይ AI ኣፕታትን ቻትቦትን፡ ከም ChatGPT፡ ክተርጉሙ፡ ደብዳቤ ክገልጹ ወይ መልእኽቲ ንምጽሓፍ ክሕግዙ ይኽእሉ። እዚ ጠቓሚ እዩ። AI ግን ሓድሓደ ግዜ ይጋገ፡ ግን ከኣ ኣዝዩ ርግጸኛ ይመስል። ንኣገደስቲ ነገራት፡ ከም ውዕልኩም፡ ደሞዝኩም፡ መድሃኒት ወይ ድሕነት፡ ኩሉ ግዜ ነቲ መልሲ ምስ ሰብ ኣረጋግጽዎ፡ ተቖጻጻሪኹም፡ ክፍሊ ሰራሕተኛታት፡ ማሕበር ሰራሕተኛታት ወይ justitiehuis (ናጻ ሕጋዊ ምኽሪ)።', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.aihelp.p': "እዚ ቅኑዕ ድዩ? ምሳይ ሓንሳብ ክትርእይዎ ትኽእሉ ዶ?", // nieuw, nalezen
-    'be.c.aihelp.s': "ንሓደ ቻትቦት ብዛዕባ ውዕልኩም ትሓትዎ። ገንዘብ ዕረፍቲ (vakantiegeld) ከም ዘይትረኽቡ ይብለኩም። እንታይ ትገብሩ?", // nieuw, nalezen
-    'be.c.aihelp.o1': "ክፍሊ ሰራሕተኛታት ወይ ማሕበር ሰራሕተኛታት ክረጋግጾ ሕተቱ።", // nieuw, nalezen
-    'be.c.aihelp.o2': "እመንዎ፡ እቲ ቻትቦት ኣዝዩ ርግጸኛ ይመስል።", // nieuw, nalezen
-    'be.c.aihelp.o3': "ገለ ኣይትበሉ፡ ረስዕዎ።", // nieuw, nalezen
-    'be.c.aihelp.w': "ቻትቦት ብዛዕባ ሕግታትን ውዕላትን ክጋገ ይኽእል። ኣብ ቤልጅዩም ነፍሲ ወከፍ ሰራሕተኛ ገንዘብ ዕረፍቲ የእክብ። ሕግታት ዝፈልጥ ሰብ ከረጋግጾ ይኽእል።", // nieuw, nalezen
-    'be.c.aiprivate': "ቅድሚ ምጽሓፍ ምሕሳብ", // nieuw, nalezen
+    'be.c.aihelp.p': "እዚ ቅኑዕ ድዩ? ምሳይ ሓንሳብ ክትርእይዎ ትኽእሉ ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.s': "ንሓደ ቻትቦት ብዛዕባ ውዕልኩም ትሓትዎ። ገንዘብ ዕረፍቲ (vakantiegeld) ከም ዘይትረኽቡ ይብለኩም። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o1': "ክፍሊ ሰራሕተኛታት ወይ ማሕበር ሰራሕተኛታት ክረጋግጾ ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o2': "እመንዎ፡ እቲ ቻትቦት ኣዝዩ ርግጸኛ ይመስል።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o3': "ገለ ኣይትበሉ፡ ረስዕዎ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.w': "ቻትቦት ብዛዕባ ሕግታትን ውዕላትን ክጋገ ይኽእል። ኣብ ቤልጅዩም ነፍሲ ወከፍ ሰራሕተኛ ገንዘብ ዕረፍቲ የእክብ። ሕግታት ዝፈልጥ ሰብ ከረጋግጾ ይኽእል።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate': "ቅድሚ ምጽሓፍ ምሕሳብ", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.aiprivate.b': 'ኣብ ቻትቦት እትጽሕፍዎ እቲ ዝሰርሖ ትካል ክዕቅቦን ክጥቀመሉን ይኽእል። ስለዚ ቁጽሪ ሃገራዊ መዝገብኩም (rijksregisternummer)፡ መሕለፊ ቃል ወይ ሓበሬታ ባንኪ ፈጺምኩም ኣይትጽሓፉ። ስምን ስእልን ዓማዊል፡ ሕሙማት ወይ መሳርሕቲ፡ ወይ ወረቓቕቲ ስራሕ ኣየእትዉ፡ እዚ ውልቃዊ ሓበሬታ እዩ፡ ሕጊ ብሕትውና (GDPR) ድማ ይሕልዎ። ብዙሓት ኣስራሕቲ ብዛዕባ AI ሕግታት ኣለዎም። ንስራሕኩም ክትጥቀሙሉ ይፍቀድ እንተ ኾይኑ ቅድም ሕተቱ። ብዛዕባ ብሕትውናኹም ሕቶ? ሰልጣን ሓለዋ ሓበሬታ (GBA) ክሕግዝ ይኽእል። ብዘይፍትሒ ተተሓሒዝኩም፡ ብኣፕ እውን? Unia ክሕግዝ ይኽእል። ሕግታት ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኩም እንታይ ሕግታት ከም ዘለዉ ንተቖጻጻሪኹም ሕተቱ።', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.aiprivate.p': "ነዚ AI ክጥቀም ይፍቀደለይ ዶ?", // nieuw, nalezen
-    'be.c.aiprivate.s': "ቻትቦት ብዛዕባ ሓደ ዓሚል ጸብጻብ ክጽሕፈልኩም ትደልዩ። ኣብቲ ጸብጻብ ስምን ኣድራሻን ናይቲ ዓሚል ኣሎ። እንታይ ትገብሩ?", // nieuw, nalezen
-    'be.c.aiprivate.o1': "ቅድም ሕተቱ፡ ነቲ ስምን ኣድራሻን ድማ ኣውጽእዎ።", // nieuw, nalezen
-    'be.c.aiprivate.o2': "ኩሉ ኣብቲ ቻትቦት ኣእትውዎ፡ ዝቐልጠፈ እዩ።", // nieuw, nalezen
-    'be.c.aiprivate.o3': "ነቲ ጸብጻብ ክርእዮ ናብ ዓርክኹም ስደድዎ።", // nieuw, nalezen
-    'be.c.aiprivate.w': "ስምን ኣድራሻን ውልቃዊ ሓበሬታ እዮም። ብቐሊሉ ናብ ካልእ ትካል ክኸዱ ኣይግባእን። ኣስራሒኹም ኣየኖት ኣፕታት ከም ዝፍቀዱ ይፈልጥ።", // nieuw, nalezen
+    'be.c.aiprivate.p': "ነዚ AI ክጥቀም ይፍቀደለይ ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.s': "ቻትቦት ብዛዕባ ሓደ ዓሚል ጸብጻብ ክጽሕፈልኩም ትደልዩ። ኣብቲ ጸብጻብ ስምን ኣድራሻን ናይቲ ዓሚል ኣሎ። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o1': "ቅድም ሕተቱ፡ ነቲ ስምን ኣድራሻን ድማ ኣውጽእዎ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o2': "ኩሉ ኣብቲ ቻትቦት ኣእትውዎ፡ ዝቐልጠፈ እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o3': "ነቲ ጸብጻብ ክርእዮ ናብ ዓርክኹም ስደድዎ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.w': "ስምን ኣድራሻን ውልቃዊ ሓበሬታ እዮም። ብቐሊሉ ናብ ካልእ ትካል ክኸዱ ኣይፍቀድን። ኣስራሒኹም ኣየኖት ኣፕታት ከም ዝፍቀዱ ይፈልጥ።", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const fa: Gloss = {
-    'be.c.aihelp': "هوش مصنوعی کمک می‌کند، یک آدم بررسی می‌کند", // nieuw, nalezen
-    'be.c.aihelp.b': "اپ‌های هوش مصنوعی و چت‌بات‌ها، مثل ChatGPT، می‌توانند ترجمه کنند، نامه‌ای را توضیح دهند یا در نوشتن پیام کمک کنند. این مفید است. اما هوش مصنوعی گاهی اشتباه می‌کند، و باز هم خیلی مطمئن به نظر می‌رسد. برای چیزهای مهم، مثل قرارداد، حقوق، دارو یا ایمنی، همیشه جواب را با یک آدم چک کن: سرپرستت، بخش پرسنلی، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان).", // nieuw, nalezen
-    'be.c.aihelp.p': "این درست است؟ می‌شود با من نگاهی بیندازید؟", // nieuw, nalezen
-    'be.c.aihelp.s': "از یک چت‌بات دربارهٔ قراردادت می‌پرسی. می‌گوید پول تعطیلات (vakantiegeld) نمی‌گیری. چه کار می‌کنی؟", // nieuw, nalezen
-    'be.c.aihelp.o1': "از بخش پرسنلی یا اتحادیه بخواه بررسی کنند.", // nieuw, nalezen
-    'be.c.aihelp.o2': "باورش کن: چت‌بات خیلی مطمئن به نظر می‌رسد.", // nieuw, nalezen
-    'be.c.aihelp.o3': "چیزی نگو و فراموشش کن.", // nieuw, nalezen
-    'be.c.aihelp.w': "چت‌بات ممکن است دربارهٔ قانون‌ها و قراردادها اشتباه کند. در بلژیک هر کارگری پول تعطیلات جمع می‌کند. کسی که قانون‌ها را می‌داند می‌تواند آن را بررسی کند.", // nieuw, nalezen
-    'be.c.aiprivate': "پیش از تایپ کردن فکر کن", // nieuw, nalezen
-    'be.c.aiprivate.b': "چیزی که در چت‌بات تایپ می‌کنی ممکن است شرکت سازنده‌اش ذخیره و استفاده کند. پس هرگز شمارهٔ ثبت ملی (rijksregisternummer)، رمز عبور یا اطلاعات بانکی‌ات را تایپ نکن. نام یا عکس مشتری‌ها، بیماران یا همکاران، یا کاغذهای کار را هم وارد نکن: این‌ها اطلاعات شخصی‌اند، و قانون حریم خصوصی (GDPR) از آن‌ها محافظت می‌کند. خیلی از کارفرماها قانون‌هایی دربارهٔ هوش مصنوعی دارند. اول بپرس که آیا می‌توانی آن را برای کارت استفاده کنی. سؤالی دربارهٔ حریم خصوصی‌ات داری؟ ادارهٔ حفاظت از داده‌ها (GBA) می‌تواند کمک کند. با تو ناعادلانه رفتار شده، حتی از طرف یک اپ؟ Unia می‌تواند کمک کند. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
-    'be.c.aiprivate.p': "می‌توانم برای این از هوش مصنوعی استفاده کنم؟", // nieuw, nalezen
-    'be.c.aiprivate.s': "می‌خواهی یک چت‌بات گزارشی دربارهٔ یک مشتری بنویسد. در گزارش نام و نشانی مشتری هست. چه کار می‌کنی؟", // nieuw, nalezen
-    'be.c.aiprivate.o1': "اول بپرس، و نام و نشانی را حذف کن.", // nieuw, nalezen
-    'be.c.aiprivate.o2': "همه‌چیز را در چت‌بات بگذار: سریع‌تر است.", // nieuw, nalezen
-    'be.c.aiprivate.o3': "گزارش را برای یک دوست بفرست تا چکش کند.", // nieuw, nalezen
-    'be.c.aiprivate.w': "نام‌ها و نشانی‌ها اطلاعات شخصی‌اند. نباید همین‌طوری به شرکت دیگری بروند. کارفرمایت می‌داند کدام اپ‌ها مجازند.", // nieuw, nalezen
+    'be.c.aihelp': "هوش مصنوعی کمک می‌کند، یک آدم بررسی می‌کند", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.b': "اپ‌های هوش مصنوعی و چت‌بات‌ها، مثل ChatGPT، می‌توانند ترجمه کنند، نامه‌ای را توضیح دهند یا در نوشتن پیام کمک کنند. این مفید است. اما هوش مصنوعی گاهی اشتباه می‌کند، و باز هم خیلی مطمئن به نظر می‌رسد. برای چیزهای مهم، مثل قرارداد، حقوق، دارو یا ایمنی، همیشه جواب را با یک آدم چک کن: سرپرستت، بخش پرسنلی، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.p': "این درست است؟ می‌شود با من نگاهی بیندازید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.s': "از یک چت‌بات دربارهٔ قراردادت می‌پرسی. می‌گوید پول تعطیلات (vakantiegeld) نمی‌گیری. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o1': "از بخش پرسنلی یا اتحادیه بخواه بررسی کنند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o2': "باورش کن: چت‌بات خیلی مطمئن به نظر می‌رسد.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o3': "چیزی نگو و فراموشش کن.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.w': "چت‌بات ممکن است دربارهٔ قانون‌ها و قراردادها اشتباه کند. در بلژیک هر کارگری پول تعطیلات جمع می‌کند. کسی که قانون‌ها را می‌داند می‌تواند آن را بررسی کند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate': "پیش از تایپ کردن فکر کن", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.b': "چیزی که در چت‌بات تایپ می‌کنی ممکن است شرکت سازنده‌اش ذخیره و استفاده کند. پس هرگز شمارهٔ ثبت ملی (rijksregisternummer)، رمز عبور یا اطلاعات بانکی‌ات را تایپ نکن. نام یا عکس مشتری‌ها، بیماران یا همکاران، یا کاغذهای کار را هم وارد نکن: این‌ها اطلاعات شخصی‌اند، و قانون حریم خصوصی (GDPR) از آن‌ها محافظت می‌کند. خیلی از کارفرماها قانون‌هایی دربارهٔ هوش مصنوعی دارند. اول بپرس که آیا می‌توانی آن را برای کارت استفاده کنی. سؤالی دربارهٔ حریم خصوصی‌ات داری؟ ادارهٔ حفاظت از داده‌ها (GBA) می‌تواند کمک کند. با تو ناعادلانه رفتار شده، حتی از طرف یک اپ؟ Unia می‌تواند کمک کند. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.p': "می‌توانم برای این از هوش مصنوعی استفاده کنم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.s': "می‌خواهی یک چت‌بات گزارشی دربارهٔ یک مشتری بنویسد. در گزارش نام و نشانی مشتری هست. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o1': "اول بپرس، و نام و نشانی را حذف کن.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o2': "همه‌چیز را در چت‌بات بگذار: سریع‌تر است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o3': "گزارش را برای یک دوست بفرست تا چکش کند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.w': "نام‌ها و نشانی‌ها اطلاعات شخصی‌اند. نباید همین‌طوری به شرکت دیگری بروند. کارفرمایت می‌داند کدام اپ‌ها مجازند.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-    'be.c.aihelp': "هوش مصنوعی کمک می‌کند، یک انسان بررسی می‌کند", // nieuw, nalezen
-    'be.c.aihelp.b': "اپ‌های هوش مصنوعی و چت‌بات‌ها، مانند ChatGPT، می‌توانند ترجمه کنند، یک نامه را توضیح بدهند یا در نوشتن پیام کمک کنند. این مفید است. اما هوش مصنوعی گاهی اشتباه می‌کند، و باز هم بسیار مطمئن معلوم می‌شود. برای چیزهای مهم، مانند قرارداد، معاش، دوا یا مصئونیت، همیشه جواب را با یک انسان چک کنید: سرپرست تان، بخش پرسونل، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان).", // nieuw, nalezen
-    'be.c.aihelp.p': "این درست است؟ می‌شود با من یک نظر بیندازید؟", // nieuw, nalezen
-    'be.c.aihelp.s': "از یک چت‌بات دربارهٔ قرارداد خود می‌پرسید. می‌گوید پول رخصتی (vakantiegeld) نمی‌گیرید. چه می‌کنید؟", // nieuw, nalezen
-    'be.c.aihelp.o1': "از بخش پرسونل یا اتحادیه بخواهید بررسی کنند.", // nieuw, nalezen
-    'be.c.aihelp.o2': "باورش کنید: چت‌بات بسیار مطمئن معلوم می‌شود.", // nieuw, nalezen
-    'be.c.aihelp.o3': "چیزی نگویید و فراموشش کنید.", // nieuw, nalezen
-    'be.c.aihelp.w': "چت‌بات دربارهٔ مقررات و قراردادها اشتباه کرده می‌تواند. در بلجیم هر کارگر پول رخصتی جمع می‌کند. کسی که مقررات را می‌داند می‌تواند آن را بررسی کند.", // nieuw, nalezen
-    'be.c.aiprivate': "پیش از تایپ کردن فکر کنید", // nieuw, nalezen
-    'be.c.aiprivate.b': "چیزی که در چت‌بات تایپ می‌کنید ممکن است کمپنی سازندهٔ آن ذخیره و استفاده کند. پس هرگز نمبر ثبت ملی (rijksregisternummer)، رمز یا معلومات بانکی خود را تایپ نکنید. نام یا عکس مشتری‌ها، مریضان یا همکاران، یا کاغذهای کار را هم داخل نکنید: این‌ها معلومات شخصی است، و قانون حریم خصوصی (GDPR) از آن محافظت می‌کند. بسیاری از کارفرمایان دربارهٔ هوش مصنوعی مقررات دارند. اول بپرسید که آیا می‌توانید آن را برای کار تان استفاده کنید. سوالی دربارهٔ حریم خصوصی تان دارید؟ ادارهٔ حفاظت معلومات (GBA) کمک کرده می‌تواند. با شما ناعادلانه رفتار شده، حتی از طرف یک اپ؟ Unia کمک کرده می‌تواند. مقررات در هر کمپنی فرق می‌کند: از سرپرست تان بپرسید که مقررات جای کار شما چیست.", // nieuw, nalezen
-    'be.c.aiprivate.p': "می‌توانم برای این از هوش مصنوعی استفاده کنم؟", // nieuw, nalezen
-    'be.c.aiprivate.s': "می‌خواهید یک چت‌بات گزارشی دربارهٔ یک مشتری بنویسد. در گزارش نام و آدرس مشتری است. چه می‌کنید؟", // nieuw, nalezen
-    'be.c.aiprivate.o1': "اول بپرسید، و نام و آدرس را حذف کنید.", // nieuw, nalezen
-    'be.c.aiprivate.o2': "همه چیز را در چت‌بات بگذارید: سریع‌تر است.", // nieuw, nalezen
-    'be.c.aiprivate.o3': "گزارش را برای یک دوست بفرستید تا چک کند.", // nieuw, nalezen
+    'be.c.aihelp': "هوش مصنوعی کمک می‌کند، یک انسان بررسی می‌کند", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.b': "اپ‌های هوش مصنوعی و چت‌بات‌ها، مانند ChatGPT، می‌توانند ترجمه کنند، یک نامه را توضیح بدهند یا در نوشتن پیام کمک کنند. این مفید است. اما هوش مصنوعی گاهی اشتباه می‌کند، و باز هم بسیار مطمئن معلوم می‌شود. برای چیزهای مهم، مانند قرارداد، معاش، دوا یا مصئونیت، همیشه جواب را با یک انسان چک کنید: سرپرست تان، بخش پرسونل، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.p': "این درست است؟ می‌شود با من یک نظر بیندازید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.s': "از یک چت‌بات دربارهٔ قرارداد خود می‌پرسید. می‌گوید پول رخصتی (vakantiegeld) نمی‌گیرید. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o1': "از بخش پرسونل یا اتحادیه بخواهید بررسی کنند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o2': "باورش کنید: چت‌بات بسیار مطمئن معلوم می‌شود.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.o3': "چیزی نگویید و فراموشش کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aihelp.w': "چت‌بات دربارهٔ مقررات و قراردادها اشتباه کرده می‌تواند. در بلجیم هر کارگر پول رخصتی جمع می‌کند. کسی که مقررات را می‌داند می‌تواند آن را بررسی کند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate': "پیش از تایپ کردن فکر کنید", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.b': "چیزی که در چت‌بات تایپ می‌کنید ممکن است کمپنی سازندهٔ آن ذخیره و استفاده کند. پس هرگز نمبر ثبت ملی (rijksregisternummer)، رمز یا معلومات بانکی خود را تایپ نکنید. نام یا عکس مشتری‌ها، مریضان یا همکاران، یا کاغذهای کار را هم داخل نکنید: این‌ها معلومات شخصی است، و قانون حریم خصوصی (GDPR) از آن محافظت می‌کند. بسیاری از کارفرمایان دربارهٔ هوش مصنوعی مقررات دارند. اول بپرسید که آیا می‌توانید آن را برای کار تان استفاده کنید. سوالی دربارهٔ حریم خصوصی تان دارید؟ ادارهٔ حفاظت معلومات (GBA) کمک کرده می‌تواند. با شما ناعادلانه رفتار شده، حتی از طرف یک اپ؟ Unia کمک کرده می‌تواند. مقررات در هر کمپنی فرق می‌کند: از سرپرست تان بپرسید که مقررات جای کار شما چیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.p': "می‌توانم برای این از هوش مصنوعی استفاده کنم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.s': "می‌خواهید یک چت‌بات گزارشی دربارهٔ یک مشتری بنویسد. در گزارش نام و آدرس مشتری است. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o1': "اول بپرسید، و نام و آدرس را حذف کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o2': "همه چیز را در چت‌بات بگذارید: سریع‌تر است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.aiprivate.o3': "گزارش را برای یک دوست بفرستید تا چک کند.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.aiprivate.w': "نام‌ها و آدرس‌ها معلومات شخصی است. نباید همین طور به کمپنی دیگر بروند. کارفرمای شما می‌داند استفاده از کدام اپ‌ها اجازه است.", // nieuw, nalezen // nagelezen AI ronde 3
 };
 
@@ -255,20 +255,20 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-  'be.c.aihelp': "AI waa ku caawisaa, qof ayaa hubiya", // nieuw, nalezen
-  'be.c.aihelp.b': "Barnaamijyada AI iyo chatbot-yada, sida ChatGPT, waxay kuu turjumi karaan, kuu sharxi karaan warqad ama kaa caawin karaan qorista fariin. Taasi waa faa'iido. Laakiin AI mararka qaarkood way khaldantaa, haddana aad bay u kalsoon tahay. Waxyaabaha muhiimka ah, sida qandaraaskaaga, mushaharkaaga, daawada ama badbaadada, had iyo jeer jawaabta la hubi qof: madaxaaga, waaxda shaqaalaha, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.aihelp.p': "Tani ma sax baa? Ma ila eegi kartaa?", // nieuw, nalezen
-  'be.c.aihelp.s': "Chatbot ayaad wax ka weydiisay qandaraaskaaga. Wuxuu leeyahay lacag fasax (vakantiegeld) ma helaysid. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.aihelp.o1': "Waaxda shaqaalaha ama ururka shaqaalaha ka codso inay hubiyaan.", // nieuw, nalezen
-  'be.c.aihelp.o2': "Rumayso: chatbot-ku aad buu u kalsoon yahay.", // nieuw, nalezen
-  'be.c.aihelp.o3': "Waxba ha odhan oo iska ilow.", // nieuw, nalezen
-  'be.c.aihelp.w': "Chatbot wuu ku khaldami karaa xeerarka iyo qandaraasyada. Beljiyam shaqaale kastaa wuxuu urursadaa lacag fasax. Qof yaqaan xeerarka ayaa hubin kara.", // nieuw, nalezen
-  'be.c.aiprivate': "Fakar intaadan qorin", // nieuw, nalezen
-  'be.c.aiprivate.b': "Waxa aad ku qorto chatbot waxaa kaydin kara oo isticmaali kara shirkadda samaysay. Sidaas darteed ha ku qorin rijksregisternummer-kaaga, furaha sirta ah ama macluumaadka bangigaaga. Ha gelin magacyada ama sawirrada macaamiisha, bukaannada ama saaxiibada shaqada, ama warqadaha shaqada: taasi waa macluumaad shakhsi ah, sharciga sirta (GDPR) ayaana ilaaliya. Loo-shaqeeyayaal badan waxay leeyihiin xeerar ku saabsan AI. Marka hore weydii inaad u isticmaali karto shaqadaada. Su'aal ma ka qabtaa siraha macluumaadkaaga? Hay'adda sirta (GBA) ayaa ku caawin karta. Si caddaalad darro ah ma laguula dhaqmay, xitaa barnaamij? Unia ayaa ku caawin karta. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
-  'be.c.aiprivate.p': "Ma u isticmaali karaa AI tan?", // nieuw, nalezen
-  'be.c.aiprivate.s': "Waxaad rabtaa in chatbot uu qoro warbixin ku saabsan macmiil. Warbixinta waxaa ku jira magaca iyo cinwaanka macmiilka. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.aiprivate.o1': "Marka hore weydii, oo ka saar magaca iyo cinwaanka.", // nieuw, nalezen
-  'be.c.aiprivate.o2': "Wax walba chatbot-ka geli: way ka dhakhso badan tahay.", // nieuw, nalezen
-  'be.c.aiprivate.o3': "Warbixinta u dir saaxiib si uu u hubiyo.", // nieuw, nalezen
-  'be.c.aiprivate.w': "Magacyada iyo cinwaannada waa macluumaad shakhsi ah. Si fudud uma tegi karaan shirkad kale. Loo-shaqeeyahaagu wuu og yahay barnaamijyada la oggol yahay.", // nieuw, nalezen
+  'be.c.aihelp': "AI way ku caawisaa, qof ayaa hubiya", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.aihelp.b': "Barnaamijyada AI iyo chatbot-yada, sida ChatGPT, waxay kuu turjumi karaan, kuu sharxi karaan warqad ama kaa caawin karaan qorista fariin. Taasi waa faa'iido. Laakiin AI mararka qaarkood way khaldantaa, haddana aad bay u kalsoon tahay. Waxyaabaha muhiimka ah, sida qandaraaskaaga, mushaharkaaga, daawada ama badbaadada, had iyo jeer jawaabta la hubi qof: madaxaaga, waaxda shaqaalaha, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aihelp.p': "Tani ma sax baa? Ma ila eegi kartaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aihelp.s': "Chatbot ayaad wax ka weydiisay qandaraaskaaga. Wuxuu leeyahay lacag fasax (vakantiegeld) ma helaysid. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aihelp.o1': "Waaxda shaqaalaha ama ururka shaqaalaha ka codso inay hubiyaan.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aihelp.o2': "Rumayso: chatbot-ku aad buu u kalsoon yahay.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aihelp.o3': "Waxba ha odhan oo iska ilow.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aihelp.w': "Chatbot wuu ku khaldami karaa xeerarka iyo qandaraasyada. Beljiyam shaqaale kastaa wuxuu urursadaa lacag fasax. Qof yaqaan xeerarka ayaa hubin kara.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aiprivate': "Fakar intaadan qorin", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aiprivate.b': "Waxa aad ku qorto chatbot waxaa kaydin kara oo isticmaali kara shirkadda samaysay. Sidaas darteed weligaa ha ku qorin rijksregisternummer-kaaga, furaha sirta ah ama macluumaadka bangigaaga. Ha gelin magacyada ama sawirrada macaamiisha, bukaannada ama saaxiibada shaqada, ama warqadaha shaqada: taasi waa macluumaad shakhsi ah, sharciga sirta (GDPR) ayaana ilaaliya. Loo-shaqeeyayaal badan waxay leeyihiin xeerar ku saabsan AI. Marka hore weydii inaad u isticmaali karto shaqadaada. Su'aal ma ka qabtaa siraha macluumaadkaaga? Hay'adda sirta (GBA) ayaa ku caawin karta. Si caddaalad darro ah ma laguula dhaqmay, xitaa barnaamij? Unia ayaa ku caawin karta. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.aiprivate.p': "Ma u isticmaali karaa AI tan?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aiprivate.s': "Waxaad rabtaa in chatbot uu qoro warbixin ku saabsan macmiil. Warbixinta waxaa ku jira magaca iyo cinwaanka macmiilka. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aiprivate.o1': "Marka hore weydii, oo ka saar magaca iyo cinwaanka.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aiprivate.o2': "Wax walba chatbot-ka geli: way ka dhakhso badan tahay.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aiprivate.o3': "Warbixinta u dir saaxiib si uu u hubiyo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.aiprivate.w': "Magacyada iyo cinwaannada waa macluumaad shakhsi ah. Si fudud uma tegi karaan shirkad kale. Loo-shaqeeyahaagu wuu og yahay barnaamijyada la oggol yahay.", // nieuw, nalezen // nagelezen AI 15 dec
 };

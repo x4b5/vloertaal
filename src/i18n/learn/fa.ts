@@ -18,19 +18,19 @@ const t: CultureTranslation = {
     wordsPractised: "کلمه‌های تمرین‌شده",
     reviewComplete: "مرور تمام شد!",
     // "Meer Nederlands, buiten de app" (src/content/moreDutch.ts), 14 December 2026.
-    moreDutch: "هلندی بیشتر، بیرون از اپ", // nieuw, nalezen (14 dec 2026)
-    moreDutchHint: "هر روز کمی تمرین کنید، بیرون از اپ هم.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLibrary: "کتابخانه: سراغ کافه زبان را بگیرید. آنجا با آدم‌های دیگر هلندی حرف می‌زنید. یا سراغ هم‌زبان تمرینی را بگیرید: کسی که با شما تمرین می‌کند.", // nieuw, nalezen (14 dec 2026)
-    moreDutchIkdoemee: "در این سایت فعالیت‌هایی در فلاندر پیدا می‌کنید. با هم قدم می‌زنید، آشپزی می‌کنید یا حرف می‌زنید. این‌طور هلندی تمرین می‌کنید.", // nieuw, nalezen (14 dec 2026)
-    moreDutchMusic: "موسیقی: به آهنگ‌های هلندی گوش بدهید. با آن‌ها بخوانید، حتی اگر همه‌چیز را نمی‌فهمید.", // nieuw, nalezen (14 dec 2026)
-    moreDutchFilms: "فیلم و سریال: زیرنویس هلندی را روشن کنید. این‌طور کلمه‌ها را هم‌زمان می‌شنوید و می‌خوانید.", // nieuw, nalezen (14 dec 2026)
-    moreDutchBooks: "کتاب کودک: یک کتاب برای بچه‌ها بخوانید. جمله‌ها کوتاه‌اند و کلمه‌ها آسان.", // nieuw, nalezen (14 dec 2026)
-    moreDutchLetters: "یک اپ رایگان برای نامه‌های سخت. از نامه عکس می‌گیرید. اپ با کلمه‌های ساده می‌گوید در نامه چه نوشته شده. اول اسم و آدرس خودتان را بپوشانید.", // nieuw, nalezen (14 dec 2026)
+    moreDutch: "هلندی بیشتر، بیرون از اپ", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchHint: "هر روز کمی تمرین کنید، بیرون از اپ هم.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLibrary: "کتابخانه: سراغ کافه زبان را بگیرید. آنجا با آدم‌های دیگر هلندی حرف می‌زنید. یا سراغ یک هم‌صحبت برای تمرین زبان را بگیرید: کسی که با شما تمرین می‌کند.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    moreDutchIkdoemee: "در این سایت فعالیت‌هایی در فلاندر پیدا می‌کنید. با هم قدم می‌زنید، آشپزی می‌کنید یا حرف می‌زنید. این‌طور هلندی تمرین می‌کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchMusic: "موسیقی: به آهنگ‌های هلندی گوش بدهید. با آن‌ها بخوانید، حتی اگر همه‌چیز را نمی‌فهمید.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchFilms: "فیلم و سریال: زیرنویس هلندی را روشن کنید. این‌طور کلمه‌ها را هم‌زمان می‌شنوید و می‌خوانید.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchBooks: "کتاب کودک: یک کتاب برای بچه‌ها بخوانید. جمله‌ها کوتاه‌اند و کلمه‌ها آسان.", // nieuw, nalezen // nagelezen AI 15 dec
+    moreDutchLetters: "یک اپ رایگان برای نامه‌های سخت. از نامه عکس می‌گیرید. اپ با کلمه‌های ساده می‌گوید در نامه چه نوشته شده. اول اسم و آدرس خودتان را بپوشانید.", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     'c.hello.a.why': "به خداحافظی با خداحافظی جواب می‌دهند.",
     'c.people.a.why': "سؤال اسم را می‌پرسد. این جواب یک اسم می‌گوید.",
-    'c.arrive.a.why': "سؤال این است که برای چه آمده؛ این جواب می‌گوید: تازه‌وارد است و امروز شروع می‌کند.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.arrive.a.why': "پرسیده‌اند برای چه آمده‌ای: این جواب می‌گوید که تازه‌واردی و امروز شروع می‌کنی.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'c.understand.a.why': "متوجه نشدی؟ خواستن تکرار عادی است.",
     'c.translate.a.why': "یادداشت هنوز روشن نیست، پس اول ترجمه می‌شود.",
     'c.understood.a.why': "با دوباره گفتنِ کار، معلوم می‌شود که ترتیب کارها درست فهمیده شده یا نه.", // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
@@ -95,11 +95,11 @@ const t: CultureTranslation = {
     'c.service.a.why': "صورت‌حساب خواستند: یک «بله»ی کوتاه و «الان می‌آیم».",
     'c.cleaning.a.why': "تمام شد؟ این جواب می‌گوید تقریباً، و چند تا مانده.",
     'c.cleansafe.a.why': "زمین خیس لیز است: هشدار کمک می‌کند.",
-    'c.shelves.a.why': "سؤال «کجا» است: این جواب راهرو را می‌گوید و کمک هم می‌کند.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.shelves.a.why': "سؤال «کجا» است: این جواب راهرو را می‌گوید و کمک هم می‌کند.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.checkout.a.why': "سؤال دربارهٔ پرداخت با کارت است: یک «بله» کوتاه و دوستانه.",
     'c.counting.a.why': "پرسیده‌اند چند تا: این جواب عدد را می‌گوید و آن را رقم به رقم چک می‌کند.", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.hours.a.why': "سؤال دربارهٔ ساعت است: این جواب یک ساعت را می‌گوید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'c.measures.a.why': "سؤال دربارهٔ طول است: این جواب یک طول را می‌گوید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.hours.a.why': "سؤال دربارهٔ ساعت است: این جواب یک ساعت را می‌گوید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.measures.a.why': "سؤال دربارهٔ طول است: این جواب یک طول را می‌گوید.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.aihelp.a.why': "می‌پرسند چه کسی نوشته: یک «بله» صادقانه که کمک را هم می‌گوید.",
     'c.aiprivate.a.why': "می‌خواهند اسم‌ها را در چت‌بات بگذاری: این جواب «نه» می‌گوید و دلیلش را.",
     'c.aifake.a.why': "یک شمارهٔ جدید پول می‌خواهد: این جواب اول بررسی می‌کند.",
@@ -158,8 +158,8 @@ const t: CultureTranslation = {
     // Goed communiceren en Feedback en overleg (5 nov 2026)
     'd.explain.a.why': "پرسیده‌اند چه مشکلی هست: این جواب می‌گوید چه شده، و چه لازم است.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.listen.a.why': "مطمئن نیستی شوخی است یا نه: پرسیدن بهتر از حدس زدن است.", // nieuw, nalezen // nagelezen AI 22 nov
-    'd.bodylang.a.why': "پرسیده‌اند عصبانی هستی یا نه: نه، و اینکه قیافهٔ جدی یعنی چه.", // nieuw, nalezen
-    'd.handsigns.a.why': "پرسیده‌اند کدام علامت‌ها: مهم‌ترینش حالا، بقیه بعداً.", // nieuw, nalezen
+    'd.bodylang.a.why': "پرسیده‌اند عصبانی هستی یا نه: نه، و اینکه قیافهٔ جدی یعنی چه.", // nieuw, nalezen // nagelezen AI 15 dec
+    'd.handsigns.a.why': "پرسیده‌اند کدام علامت‌ها: مهم‌ترینش حالا، بقیه بعداً.", // nieuw, nalezen // nagelezen AI 15 dec
     'd.calm.a.why': "پرسیده‌اند چرا تمام نشده: یک دلیل آرام، و اینکه اول چه کاری است.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.talkintime.a.why': "کسی کمی وقت می‌خواهد: یک بله، و یک سؤال تا بتواند تعریف کند.", // nieuw, nalezen // nagelezen AI 22 nov
     'd.reachable.a.why': "زنگ زدن بعد از یک تماس بی‌پاسخ: یک سلام، و اینکه چرا زنگ می‌زنی.", // nieuw, nalezen // nagelezen AI 22 nov
@@ -295,11 +295,11 @@ const t: CultureTranslation = {
     'c.wound.a.why': "نزدیک است غش کند: بگذار دراز بکشد، و کمک بیاور.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a.why': "پرسیده‌اند واکنش نشان می‌دهد یا نه: نه، واکنشی ندارد.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'c.lift.a.why': "می‌پرسد با هم بلند کنید یا نه: آره، و تا سه می‌شمری که هم‌زمان بلند کنید.", // nieuw, nalezen
-    'c.nearmiss.a.why': "می‌پرسد کسی آسیب دیده یا نه: نه، ولی نزدیک بود.", // nieuw, nalezen
+    'c.lift.a.why': "می‌پرسد با هم بلند کنید یا نه: آره، و تا سه می‌شمری که هم‌زمان بلند کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a.why': "می‌پرسد کسی آسیب دیده یا نه: نه، ولی نزدیک بود.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vacancy.a.why': "پرسیده‌اند چرا زنگ می‌زنی: آگهی استخدام، و آیا هنوز جای خالی هست؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.result.a.why': "جواب رد داده‌اند: یک جواب آرام، و می‌پرسی چرا.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.residence.a.why': "گفته‌اند اجازه به‌زودی منقضی می‌شود: فوراً درخواست می‌دهی.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.residence.a.why': "گفته‌اند اجازهٔ اقامت به‌زودی منقضی می‌شود: فوراً درخواست می‌دهی.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'c.newhome.a.why': "پرسیده‌اند کجا زندگی می‌کنی: یک خانهٔ جدید، و آدرس جدید.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.payparts.a.why': "شمارهٔ پرسنلی‌ات را پرسیده‌اند: جای آن در فیش حقوقی.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.latepay.a.why': "گفته‌اند پول بعداً می‌آید: می‌خواهی آن را کتبی داشته باشی.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -325,7 +325,7 @@ const t: CultureTranslation = {
     'c.firefight.a.why': "گفته‌اند آتش گرفته: کوچک است، پس کپسول را می‌آوری.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.permitwork.a.why': "پرسیده‌اند چه کسی بیرون می‌ماند: تو، و وظیفه‌ات.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid op het werk" at five lessons (5 December 2026): l.height.
-    'c.height.a.why': "خواسته‌اند نردبان را نگه داری: بله، و تا کی.", // nieuw, nalezen
+    'c.height.a.why': "خواسته‌اند نردبان را نگه داری: بله، و تا کی.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.vog.a.why': "دربارهٔ VOG تو پرسیده‌اند: هنوز نه، و منتظر چه هستی.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Operator in de procesindustrie" (23 November 2026).
     'c.plantround.a.why': "دربارهٔ هشدار پرسیده‌اند: چه چیزی خیلی بالاست، و کجا.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -347,87 +347,87 @@ const t: CultureTranslation = {
     'c.voicemail.a.why': "اسم و شماره‌ات را خواسته‌اند: اسمت، و اینکه دوباره زنگ بزنند.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.dentist.a.why': "دربارهٔ آخرین مراجعه‌ات پرسیده‌اند: کی، و یک معاینه می‌خواهی.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES): the course lines said as done.
-    's.handover.1.past': "جای کارم را جمع‌وجور کرده‌ام.", // nieuw, nalezen
-    's.handover.3.past': "به رئیس گفته‌ام که کارم تمام است.", // nieuw, nalezen (taalregels 12 dec 2026)
-    's.checklist.1.past': "همه‌چیز را در چک‌لیست تیک زده‌ام.", // nieuw, nalezen
-    's.workorder.3.past': "وسایل را آماده گذاشته‌ام.", // nieuw, nalezen
-    's.parcel.1.past': "هر بسته را اسکن کرده‌ام.", // nieuw, nalezen
-    's.faults.1.past': "خرابی را گزارش داده‌ام.", // nieuw, nalezen
-    's.report.1.past': "گزارش حادثه را نوشته‌ام.", // nieuw, nalezen
-    's.observing.3.past': "آن را در پروندهٔ مراقبت نوشته‌ام.", // nieuw, nalezen
-    's.privacy.2.past': "به پرستار خبر داده‌ام.", // nieuw, nalezen
-    's.sick.3.past': "به دکتر زنگ زده‌ام.", // nieuw, nalezen
-    's.illness.1.past': "خبر داده‌ام که مریضم.", // nieuw, nalezen
-    's.service.3.past': "میز را جمع کرده‌ام.", // nieuw, nalezen
-    's.rounds.3.past': "صابون را پر کرده‌ام.", // nieuw, nalezen
-    's.plantround.3.past': "مقدار را یادداشت کرده‌ام.", // nieuw, nalezen
-    's.hours.2.past': "امروز هشت ساعت کار کرده‌ام.", // nieuw, nalezen
-    's.bike.1.past': "با دوچرخه سر کار رفته‌ام.", // nieuw, nalezen
-    's.carpool.3.past': "در ایستگاه پیاده شده‌ام.", // nieuw, nalezen
-    's.hours.1.past': "ساعت هفت و نیم (۷:۳۰) شروع کردم.", // nieuw, nalezen
+    's.handover.1.past': "جای کارم را جمع‌وجور کرده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.handover.3.past': "به رئیس گفته‌ام که کارم تمام است.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.checklist.1.past': "همه‌چیز را در چک‌لیست تیک زده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.workorder.3.past': "وسایل را آماده گذاشته‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.parcel.1.past': "هر بسته را اسکن کرده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.faults.1.past': "خرابی را گزارش داده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.report.1.past': "گزارش حادثه را نوشته‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.observing.3.past': "آن را در پروندهٔ مراقبت نوشته‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.privacy.2.past': "به پرستار خبر داده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.sick.3.past': "به دکتر زنگ زده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.illness.1.past': "خبر داده‌ام که مریضم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.service.3.past': "میز را جمع کرده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.rounds.3.past': "صابون را پر کرده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.plantround.3.past': "مقدار را یادداشت کرده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.2.past': "امروز هشت ساعت کار کرده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.bike.1.past': "با دوچرخه سر کار رفته‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.carpool.3.past': "در ایستگاه پیاده شده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.hours.1.past': "ساعت هفت و نیم (۷:۳۰) شروع کردم.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Wat is er gebeurd?" (u.past, 4 December 2026).
-    'c.donetoday.a.why': "پرسیده‌اند کف زمین تمام شده یا نه: بله، و کار دیگری که کردی.", // nieuw, nalezen
-    'c.happened.a.why': "پرسیده‌اند چه کسی دیده: تو، و قبلاً گزارشش داده‌ای.", // nieuw, nalezen
-    'c.yesterday.a.why': "پرسیده‌اند کجا بودی: مریض بودی، و ساعت هفت زنگ زدی.", // nieuw, nalezen
-    'c.howwasit.a.why': "پرسیده‌اند چطور پیش رفت: خوب، و کاری که کردید.", // nieuw, nalezen
+    'c.donetoday.a.why': "پرسیده‌اند کف زمین تمام شده یا نه: بله، و کار دیگری که کردی.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.happened.a.why': "پرسیده‌اند چه کسی دیده: تو، و قبلاً گزارشش داده‌ای.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.yesterday.a.why': "پرسیده‌اند کجا بودی: مریض بودی، و ساعت هفت زنگ زدی.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.howwasit.a.why': "پرسیده‌اند چطور پیش رفت: خوب، و کاری که کردید.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Waarom? Een reden geven" (u.reason, 4 December 2026).
-    'c.because.a.why': "پرسیده‌اند چرا زنگ می‌زنی: دیرتر می‌رسی، و دلیلش.", // nieuw, nalezen
-    'c.safereason.a.why': "پرسیده‌اند چرا در بسته است: زمین خیس است.", // nieuw, nalezen
-    'c.thatswhy.a.why': "پرسیده‌اند چرا راهرو بسته است: آب، پس دور بزن.", // nieuw, nalezen
-    'c.askwhy.a.why': "پرسیده‌اند چرا جلیقه می‌پوشی: تا راننده تو را ببیند.", // nieuw, nalezen
+    'c.because.a.why': "پرسیده‌اند چرا زنگ می‌زنی: دیرتر می‌رسی، و دلیلش.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.safereason.a.why': "پرسیده‌اند چرا در بسته است: زمین خیس است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.thatswhy.a.why': "پرسیده‌اند چرا راهرو بسته است: آب، پس دور بزن.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.askwhy.a.why': "پرسیده‌اند چرا جلیقه می‌پوشی: تا راننده تو را ببیند.", // nieuw, nalezen // nagelezen AI 15 dec
     // The four new lessons of 4 December 2026 (laatste werkdag, foto, two lessons of sayings).
-    'c.lastday.a.why': "یک خداحافظی گرم در روز آخر.", // nieuw, nalezen
-    'c.photo.a.why': "مشکل چیست: گفته شده، و با عکس نشان داده شده.", // nieuw, nalezen
+    'c.lastday.a.why': "یک خداحافظی گرم در روز آخر.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.photo.a.why': "مشکل چیست: گفته شده، و با عکس نشان داده شده.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Klanten helpen" (u.customers, 4 December 2026).
-    'c.greetvisitor.a.why': "راه را پرسیده‌اند: طبقه، و جایی که باید پیچید.", // nieuw, nalezen
-    'c.checkfirst.a.why': "مطمئن نیستی: قول نمی‌دهی، اما از سرپرست می‌پرسی.", // nieuw, nalezen
-    'c.complaint.a.why': "مشتری عصبانی: یک حرف مهربان، و سرپرست.", // nieuw, nalezen
-    'c.athome.a.why': "پرسیده‌اند چقدر طول می‌کشد: حدود یک ساعت، و پایانی مرتب.", // nieuw, nalezen
+    'c.greetvisitor.a.why': "راه را پرسیده‌اند: طبقه، و جایی که باید پیچید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.checkfirst.a.why': "مطمئن نیستی: قول نمی‌دهی، اما از سرپرست می‌پرسی.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.complaint.a.why': "مشتری عصبانی: یک حرف مهربان، و سرپرست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.athome.a.why': "پرسیده‌اند چقدر طول می‌کشد: حدود یک ساعت، و بعد مرتب کردن همه‌چیز.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     // Dieren: "Werken met vee" (u.livestock) and "Dierverzorging" (u.animalcare), 4 December 2026.
-    'c.feeding.a.why': "پرسیده‌اند غذا داده‌ای: بله، و آبخوری‌ها هم بررسی شده.", // nieuw, nalezen
-    'c.mucking.a.why': "پرسیده‌اند چرا درها باز است: هم زدن کود گاز می‌دهد، پس بیرون بمان.", // nieuw, nalezen
-    'c.milking.a.why': "پرسیده‌اند کدام گاو: شماره‌اش، و اینکه شیرش بیرون می‌ماند.", // nieuw, nalezen
-    'c.farmhygiene.a.why': "پرسیده‌اند دوستی می‌تواند نگاه کند: نه، و دلیلش.", // nieuw, nalezen
-    'c.kennel.a.why': "پرسیده‌اند کدام سگ: اسمش، و اینکه کدام قلاده را برداری.", // nieuw, nalezen
-    'c.animalsafe.a.why': "پرسیده‌اند می‌شود نوازشش کرد: بهتر است نه، و دلیلش.", // nieuw, nalezen
-    'c.sickanimal.a.why': "پرسیده‌اند چه شده: آنچه دیدی، و یادداشتش کرده‌ای.", // nieuw, nalezen
-    'c.petowner.a.why': "پرسیده‌اند چطور گذشت: غذا خورد و بازی کرد.", // nieuw, nalezen
+    'c.feeding.a.why': "پرسیده‌اند غذا داده‌ای: بله، و آبخوری‌ها هم بررسی شده.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mucking.a.why': "پرسیده‌اند چرا درها باز است: هم زدن کود گاز می‌دهد، پس بیرون بمان.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.milking.a.why': "پرسیده‌اند کدام گاو: شماره‌اش، و اینکه شیرش بیرون می‌ماند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.farmhygiene.a.why': "پرسیده‌اند دوستی می‌تواند نگاه کند: نه، و دلیلش.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.kennel.a.why': "پرسیده‌اند کدام سگ: اسمش، و اینکه کدام قلاده را برداری.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.animalsafe.a.why': "پرسیده‌اند می‌شود نوازشش کرد: بهتر است نه، و دلیلش.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.sickanimal.a.why': "پرسیده‌اند چه شده: آنچه دیدی، و یادداشتش کرده‌ای.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.petowner.a.why': "پرسیده‌اند چطور گذشت: غذا خورد و بازی کرد.", // nieuw, nalezen // nagelezen AI 15 dec
     // Hotel en recreatie: "Werken in een hotel" (u.hotel) and "Recreatie en evenementen" (u.recreation), 4 December 2026.
-    'c.buffet.a.why': "پرسیده‌اند قهوه هست: بله، و فوراً یک قوری تازه.", // nieuw, nalezen
-    'c.linen.a.why': "پرسیده‌اند چرا: لکه دارد، و این برای مهمان نیست.", // nieuw, nalezen
-    'c.knock.a.why': "خواسته‌اند بعداً بیایی: البته، و چه ساعتی.", // nieuw, nalezen
-    'c.lostfound.a.why': "دربارهٔ شارژر پرسیده‌اند: کدام اتاق، و تحویلش می‌دهی.", // nieuw, nalezen
-    'c.campsite.a.why': "دربارهٔ زباله پرسیده‌اند: کجا، و همراهش می‌روی.", // nieuw, nalezen
-    'c.themepark.a.why': "خواسته‌اند قانون را کنار بگذاری: یک «نه» مؤدبانه، و دلیلش.", // nieuw, nalezen
-    'c.festival.a.why': "خواسته‌اند به هر حال وارد شوند: تصمیمش با تو نیست، و کجا بروند.", // nieuw, nalezen
-    'c.lostchild.a.why': "پدر یا مادری نگران: آرامش، یک سؤال، و خبر دادن.", // nieuw, nalezen
+    'c.buffet.a.why': "پرسیده‌اند قهوه هست: بله، و فوراً یک قوری تازه.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.linen.a.why': "پرسیده‌اند چرا: لکه دارد، و این برای مهمان نیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.knock.a.why': "خواسته‌اند بعداً بیایی: البته، و چه ساعتی.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostfound.a.why': "دربارهٔ شارژر پرسیده‌اند: کدام اتاق، و تحویلش می‌دهی.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.campsite.a.why': "دربارهٔ زباله پرسیده‌اند: کجا، و همراهش می‌روی.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.themepark.a.why': "خواسته‌اند قانون را کنار بگذاری: یک «نه» مؤدبانه، و دلیلش.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.festival.a.why': "خواسته‌اند به هر حال وارد شوند: تصمیمش با تو نیست، و کجا بروند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lostchild.a.why': "پدر یا مادری نگران: آرامش، یک سؤال، و خبر دادن.", // nieuw, nalezen // nagelezen AI 15 dec
     // "Basis" (u.basis, 5 December 2026).
-    'c.pronouns.a.why': "پرسیده‌اند تازه‌واردند یا نه: بله، و ما کمکشان می‌کنیم.", // nieuw, nalezen
-    'c.haveandbe.a.why': "یک لحظه وقت خواسته‌اند: الان نه، مؤدبانه.", // nieuw, nalezen
-    'c.onetofour.a.why': "پرسیده‌اند سه نفرید یا نه: نه، و عدد درست.", // nieuw, nalezen
-    'c.mustcan.a.why': "کمک خواسته‌اند: بله، و اینکه چه باید کرد.", // nieuw, nalezen
-    'c.fivetoeight.a.why': "پرسیده‌اند چند نفر: یک عدد، و اینکه چه کسانی‌اند.", // nieuw, nalezen
-    'c.ninetotwelve.a.why': "پرسیده‌اند ساعت ده شروع می‌کنی یا نه: نه، و ساعت درست.", // nieuw, nalezen
-    'c.fourteen.a.why': "سنت را پرسیده‌اند: این جواب یک عدد می‌گوید.", // nieuw, nalezen
-    'c.twenty.a.why': "پرسیده‌اند کار زیاد است یا نه: بله، ولی سخت نیست.", // nieuw, nalezen
+    'c.pronouns.a.why': "پرسیده‌اند تازه‌واردند یا نه: بله، و ما کمکشان می‌کنیم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a.why': "یک لحظه وقت خواسته‌اند: الان نه، مؤدبانه.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a.why': "پرسیده‌اند سه نفرید یا نه: نه، و عدد درست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a.why': "کمک خواسته‌اند: بله، و اینکه چه باید کرد.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a.why': "پرسیده‌اند چند نفر: یک عدد، و اینکه چه کسانی‌اند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a.why': "پرسیده‌اند ساعت ده شروع می‌کنی یا نه: نه، و ساعت درست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a.why': "سنت را پرسیده‌اند: این جواب یک عدد می‌گوید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a.why': "پرسیده‌اند کار زیاد است یا نه: بله، ولی سخت نیست.", // nieuw, nalezen // nagelezen AI 15 dec
     // Bouw en techniek: "Bij de klant: verwarming en zonnepanelen" (u.homeinstall) and "Elektrisch, APK en de fiets" (u.evbike), 6 December 2026.
-    'c.housecall.a.why': "می‌پرسند چه کار می‌کنی: قدم اول، و اینکه توضیح می‌دهی.", // nieuw, nalezen
-    'c.boiler.a.why': "می‌خواهند پکیج را باز کنی: نه، این کار تعمیرکار است.", // nieuw, nalezen
-    'c.solar.a.why': "دربارهٔ چراغ قرمز می‌پرسند: خرابی است، و به چه کسی زنگ می‌زنی.", // nieuw, nalezen
-    'c.roof.a.why': "کسی می‌خواهد تنهایی بالا برود: نه، هرگز، و اول هارنس.", // nieuw, nalezen
-    'c.evcar.a.why': "می‌خواهند یک کابل نارنجی را باز کنی: نه، تو مجاز نیستی.", // nieuw, nalezen
-    'c.apk.a.why': "می‌پرسند قبول شد یا نه: نه، و چرا رد شد.", // nieuw, nalezen
-    'c.carready.a.why': "می‌پرسند خودرو آماده است: تقریباً، و چه کاری مانده.", // nieuw, nalezen
-    'c.ebike.a.why': "می‌خواهند لاستیک را پنچرگیری کنی: بله، و قدم‌های اول.", // nieuw, nalezen
+    'c.housecall.a.why': "می‌پرسند چه کار می‌کنی: قدم اول، و اینکه توضیح می‌دهی.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.boiler.a.why': "می‌خواهند پکیج را باز کنی: نه، این کار تعمیرکار است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.solar.a.why': "دربارهٔ چراغ قرمز می‌پرسند: خرابی است، و به چه کسی زنگ می‌زنی.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.roof.a.why': "کسی می‌خواهد تنهایی بالا برود: نه، هرگز، و اول هارنس.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.evcar.a.why': "می‌خواهند یک کابل نارنجی را باز کنی: نه، تو مجاز نیستی.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.apk.a.why': "می‌پرسند قبول شد یا نه: نه، و چرا رد شد.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.carready.a.why': "می‌پرسند خودرو آماده است: تقریباً، و چه کاری مانده.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ebike.a.why': "می‌خواهند لاستیک را پنچرگیری کنی: بله، و قدم‌های اول.", // nieuw, nalezen // nagelezen AI 15 dec
     // Voedingsindustrie and Logistiek: "Ontvangst, bakken en vlees" (u.foodintake) and "Voorraad, retouren en de koelcel" (u.stock), 6 December 2026.
-    'c.goodsin.a.why': "دربارهٔ محمولهٔ گرم می‌پرسند: نه، پس فرستاده می‌شود.", // nieuw, nalezen
-    'c.dough.a.why': "می‌خواهند سینی را بردارند: نه، داغ است، و چرا.", // nieuw, nalezen
-    'c.meat.a.why': "می‌گویند چرخ گوشت گیر کرده: اول خاموش کردن، هرگز دست داخلش.", // nieuw, nalezen
-    'c.fifo.a.why': "می‌پرسند اول کدام کارتن: قدیمی‌ترین، و کجاست.", // nieuw, nalezen
-    'c.restock.a.why': "دربارهٔ کفش‌های پوشیده‌شده می‌پرسند: به موجودی برنمی‌گردند، و چه کسی تصمیم می‌گیرد.", // nieuw, nalezen
-    'c.stockcount.a.why': "می‌پرسند چند تا: عدد، و اختلاف با لیست.", // nieuw, nalezen
-    'c.handscanner.a.why': "می‌پرسند چرا سفارش باز است: از چه چیزی رد شدی، و چرا.", // nieuw, nalezen
-    'c.freezer.a.why': "از یک نشتی خبر می‌دهند: دست نزن، و فوراً گزارش بده.", // nieuw, nalezen
+    'c.goodsin.a.why': "دربارهٔ محمولهٔ گرم می‌پرسند: نه، پس فرستاده می‌شود.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.dough.a.why': "می‌خواهند سینی را بردارند: نه، داغ است، و چرا.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.meat.a.why': "می‌گویند چرخ گوشت گیر کرده: اول خاموش کردن، هرگز دست داخلش.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fifo.a.why': "می‌پرسند اول کدام کارتن: قدیمی‌ترین، و کجاست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.restock.a.why': "دربارهٔ کفش‌های پوشیده‌شده می‌پرسند: به موجودی برنمی‌گردند، و چه کسی تصمیم می‌گیرد.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.stockcount.a.why': "می‌پرسند چند تا: عدد، و اختلاف با لیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.handscanner.a.why': "می‌پرسند چرا سفارش باز است: از چه چیزی رد شدی، و چرا.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.freezer.a.why': "از یک نشتی خبر می‌دهند: دست نزن، و فوراً گزارش بده.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

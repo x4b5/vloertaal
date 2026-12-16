@@ -30,78 +30,78 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-  'be.c.review': { m: 'ርእይቶ ሕተት፡ ኣብነት እውን', f: 'ርእይቶ ሕተቲ፡ ኣብነት እውን', x: 'ርእይቶ ሕተቱ፡ ኣብነት እውን' }, // nieuw, nalezen
-  'be.c.review.b': { m: "ኣብ ልምምድ፡ ሰባት እንታይ ጽቡቕ ይኸይድ ከም ዘሎን እንታይ ክመሓየሽ ከም ዝኽእልን ይነግሩኻ: ርእይቶ (feedback)። እዚ ንቡር እዩ፡ ንምምሃር ድማ ይሕግዝ። ኣይተረድኣካን ድዩ? ኣብነት ሕተት። ባዕልኻ እውን ርእይቶ ሕተት፡ ንኣብነት ኣብ ሰሙን ሓንሳእ። ኣብ ልምምድ ብሓቂ ጸገም ኣሎ ድዩ? ቅድም ምስ መሰልጠኒ ኣብ ትካል ተዛረብ። ኣይሓገዘን ድዩ? ሽዑ ናብ ተኸታታሊ ልምምድ ኣብ ቤት ትምህርቲ ኪድ።", f: "ኣብ ልምምድ፡ ሰባት እንታይ ጽቡቕ ይኸይድ ከም ዘሎን እንታይ ክመሓየሽ ከም ዝኽእልን ይነግሩኺ: ርእይቶ (feedback)። እዚ ንቡር እዩ፡ ንምምሃር ድማ ይሕግዝ። ኣይተረድኣክን ድዩ? ኣብነት ሕተቲ። ባዕልኺ እውን ርእይቶ ሕተቲ፡ ንኣብነት ኣብ ሰሙን ሓንሳእ። ኣብ ልምምድ ብሓቂ ጸገም ኣሎ ድዩ? ቅድም ምስ መሰልጠኒ ኣብ ትካል ተዛረቢ። ኣይሓገዘን ድዩ? ሽዑ ናብ ተኸታታሊ ልምምድ ኣብ ቤት ትምህርቲ ኪዲ።", x: "ኣብ ልምምድ፡ ሰባት እንታይ ጽቡቕ ይኸይድ ከም ዘሎን እንታይ ክመሓየሽ ከም ዝኽእልን ይነግሩኹም: ርእይቶ (feedback)። እዚ ንቡር እዩ፡ ንምምሃር ድማ ይሕግዝ። ኣይተረድኣኩምን ድዩ? ኣብነት ሕተቱ። ባዕልኹም እውን ርእይቶ ሕተቱ፡ ንኣብነት ኣብ ሰሙን ሓንሳእ። ኣብ ልምምድ ብሓቂ ጸገም ኣሎ ድዩ? ቅድም ምስ መሰልጠኒ ኣብ ትካል ተዛረቡ። ኣይሓገዘን ድዩ? ሽዑ ናብ ተኸታታሊ ልምምድ ኣብ ቤት ትምህርቲ ኪዱ።" }, // nieuw, nalezen
-  'be.c.review.p': "እንታይ ጽቡቕ ከደ፡ እንታይከ ክመሓየሽ ይኽእል?", // nieuw, nalezen
-  'be.c.review.s': { m: "መሰልጠኒኻ «ብዝያዳ ጥንቃቐ ክትሰርሕ ኣለካ» ይብል። እንታይ ማለቱ ምዃኑ ኣይትፈልጥን። እንታይ ትገብር?", f: "መሰልጠኒኺ «ብዝያዳ ጥንቃቐ ክትሰርሒ ኣለኪ» ይብል። እንታይ ማለቱ ምዃኑ ኣይትፈልጢን። እንታይ ትገብሪ?", x: "መሰልጠኒኹም «ብዝያዳ ጥንቃቐ ክትሰርሑ ኣለኩም» ይብል። እንታይ ማለቱ ምዃኑ ኣይትፈልጡን። እንታይ ትገብሩ?" }, // nieuw, nalezen
-  'be.c.review.o1': "ብኻልእ መንገዲ እንታይ ክግበር ከም ዘለዎ ኣብነት ምሕታት።", // nieuw, nalezen
-  'be.c.review.o2': "እወ ምባል፡ ብዘይ ሕቶ ክርዳእ ተስፋ ምግባር።", // nieuw, nalezen
-  'be.c.review.o3': "ካብ ሕጂ ዋላ ሓንቲ ከይተበላሸወ ብዙሕ ብቐስታ ምስራሕ።", // nieuw, nalezen
-  'be.c.review.w': "ብኣብነት እንታይ ክቕየር ከም ዘለዎ ይንጸር። ምሕታት ክትመሃር ከም እትደሊ የርኢ። መሰልጠንቲ ነዚ ይፈትውዎ።", // nieuw, nalezen
-  'be.w.praktijkopleider': "መራሒ (mentor፡ ኣብቲ ትካል ዝመርሓኩም)", // nieuw, nalezen
+  'be.c.review': { m: 'ርእይቶ ሕተት፡ ኣብነት እውን', f: 'ርእይቶ ሕተቲ፡ ኣብነት እውን', x: 'ርእይቶ ሕተቱ፡ ኣብነት እውን' }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.b': { m: "ኣብ ልምምድ፡ ሰባት እንታይ ጽቡቕ ይኸይድ ከም ዘሎን እንታይ ክመሓየሽ ከም ዝኽእልን ይነግሩኻ: ርእይቶ (feedback)። እዚ ንቡር እዩ፡ ንምምሃር ድማ ይሕግዝ። ኣይተረድኣካን ድዩ? ኣብነት ሕተት። ባዕልኻ እውን ርእይቶ ሕተት፡ ንኣብነት ኣብ ሰሙን ሓንሳእ። ኣብ ልምምድ ብሓቂ ጸገም ኣሎ ድዩ? ቅድም ምስ መሰልጠኒ ኣብ ትካል ተዛረብ። ኣይሓገዘን ድዩ? ሽዑ ናብ ተኸታታሊ ልምምድ ኣብ ቤት ትምህርቲ ኪድ።", f: "ኣብ ልምምድ፡ ሰባት እንታይ ጽቡቕ ይኸይድ ከም ዘሎን እንታይ ክመሓየሽ ከም ዝኽእልን ይነግሩኺ: ርእይቶ (feedback)። እዚ ንቡር እዩ፡ ንምምሃር ድማ ይሕግዝ። ኣይተረድኣኪን ድዩ? ኣብነት ሕተቲ። ባዕልኺ እውን ርእይቶ ሕተቲ፡ ንኣብነት ኣብ ሰሙን ሓንሳእ። ኣብ ልምምድ ብሓቂ ጸገም ኣሎ ድዩ? ቅድም ምስ መሰልጠኒ ኣብ ትካል ተዛረቢ። ኣይሓገዘን ድዩ? ሽዑ ናብ ተኸታታሊ ልምምድ ኣብ ቤት ትምህርቲ ኪዲ።", x: "ኣብ ልምምድ፡ ሰባት እንታይ ጽቡቕ ይኸይድ ከም ዘሎን እንታይ ክመሓየሽ ከም ዝኽእልን ይነግሩኹም: ርእይቶ (feedback)። እዚ ንቡር እዩ፡ ንምምሃር ድማ ይሕግዝ። ኣይተረድኣኩምን ድዩ? ኣብነት ሕተቱ። ባዕልኹም እውን ርእይቶ ሕተቱ፡ ንኣብነት ኣብ ሰሙን ሓንሳእ። ኣብ ልምምድ ብሓቂ ጸገም ኣሎ ድዩ? ቅድም ምስ መሰልጠኒ ኣብ ትካል ተዛረቡ። ኣይሓገዘን ድዩ? ሽዑ ናብ ተኸታታሊ ልምምድ ኣብ ቤት ትምህርቲ ኪዱ።" }, // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.review.p': "እንታይ ጽቡቕ ከደ፡ እንታይከ ክመሓየሽ ይኽእል?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.s': { m: "መሰልጠኒኻ «ብዝያዳ ጥንቃቐ ክትሰርሕ ኣለካ» ይብል። እንታይ ማለቱ ምዃኑ ኣይትፈልጥን። እንታይ ትገብር?", f: "መሰልጠኒኺ «ብዝያዳ ጥንቃቐ ክትሰርሒ ኣለኪ» ይብል። እንታይ ማለቱ ምዃኑ ኣይትፈልጢን። እንታይ ትገብሪ?", x: "መሰልጠኒኹም «ብዝያዳ ጥንቃቐ ክትሰርሑ ኣለኩም» ይብል። እንታይ ማለቱ ምዃኑ ኣይትፈልጡን። እንታይ ትገብሩ?" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o1': "ብኻልእ መንገዲ እንታይ ክግበር ከም ዘለዎ ኣብነት ምሕታት።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o2': "እወ ምባል፡ ብዘይ ሕቶ ክርዳእ ተስፋ ምግባር።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o3': "ካብ ሕጂ ዋላ ሓንቲ ከይተበላሸወ ብዙሕ ብቐስታ ምስራሕ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.w': "ብኣብነት እንታይ ክቕየር ከም ዘለዎ ይንጸር። ምሕታት ክትመሃር ከም እትደሊ የርኢ። መሰልጠንቲ ነዚ ይፈትውዎ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.praktijkopleider': "መራሒ (mentor፡ ኣብቲ ትካል ዝመርሓኩም)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.pok': 'ውዕል ልምምድ (ንስኹም፡ ቤት ትምህርትን ትካልን እትፍርምዎ)', // nieuw, nalezen // nagelezen AI ronde 3
   'be.w.leerbedrijf': 'CLB (ንተማሃሮ ብናጻ ዝሕግዝ ማእከል)', // nieuw, nalezen // nagelezen AI ronde 3
   'be.s.placement.2': 'መራሒይ መን እዩ?', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.s.placement.3': "ገና ውዕል ልምምድ ኣይፈረምኩን።", // nieuw, nalezen
-  'be.c.placement.a': "ሰኑይ። ቅድም ውዕል ልምምድ ንፍርም።", // nieuw, nalezen
+  'be.s.placement.3': "ገና ውዕል ልምምድ ኣይፈረምኩን።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.a': "ሰኑይ። ቅድም ውዕል ልምምድ ንፍርም።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.placement': 'ቅድም ፈርሙ፡ ደሓር ጀምሩ', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.placement.b': 'ኣብ ቤት ትምህርቲ ብዙሕ ግዜ ኣብ ትካል ትመሃሩ፡ እዚ ልምምድ ስራሕኩም (stage) እዩ። ኣብ ክልተኣዊ ምምሃር (duaal leren) ኣብ ቤት ትምህርትን ኣብ ትካልን ትመሃሩ። ቅድሚ ምጅማርኩም፡ ንስኹም፡ ቤት ትምህርትን ትካልን ስምምዕ ትፍርሙ፡ stageovereenkomst። ዕድሜኹም ትሕቲ 18 ድዩ? ሽዑ ወለድኹም እውን ይፍርሙ። ኣብቲ ትካል መራሒኹም (mentor) ይሕግዘኩም። ካብ ቤት ትምህርቲ ድማ ተቖጻጻሪ ልምምድ (stagebegeleider) ይሕግዘኩም። ኣብ ቤት ትምህርቲ ወይ ኣብ ቦታ ልምምድ ጸገም ኣሎ ዶ? CLB ንተማሃሮ ብናጻን ብምስጢርን ይሕግዝ። ሓሚምኩም ዶ? ቅድሚ ግዜ ምጅማር ስራሕኩም ናብቲ ትካል ደውሉ፡ ንቤት ትምህርቲ እውን ንገሩ። ሕግታት ካብ ቤት ትምህርቲ ናብ ቤት ትምህርቲ ይፈላለ፡ ንተቖጻጻሪ ልምምድኩም ሕተቱ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.p': "ውዕል ልምምድ ምስ ተፈርመ ጥራይ እጅምር።", // nieuw, nalezen
-  'be.c.placement.s': "እቲ ትካል ጽባሕ ክትጅምሩ ይሓተኩም። stageovereenkomst ገና ኣይተፈረመን። እንታይ ትገብሩ?", // nieuw, nalezen
-  'be.c.placement.o1': "ንተቖጻጻሪ ልምምድኩም (stagebegeleider) ቅድም እቲ ስምምዕ ከዳልዎ ሕተቱ።", // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.placement.p': "ውዕል ልምምድ ምስ ተፈርመ ጥራይ እጅምር።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.s': "እቲ ትካል ጽባሕ ክትጅምሩ ይሓተኩም። stageovereenkomst ገና ኣይተፈረመን። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o1': "ንተኸታታሊ ልምምድኩም (stagebegeleider) ቅድም እቲ ስምምዕ ከዳልዎ ሕተቱ።", // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.placement.o2': 'ጽባሕ ጀምሩ፡ ግዜ ምስ ረኸብኩም ድማ ነቲ ስምምዕ ፈርምዎ።', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.placement.o3': 'ጀምሩ፡ ግን ንቤት ትምህርቲ ገና ገለ ኣይትበሉ።', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.w': "stageovereenkomst እንታይ ከም እትመሃሩን መን ከም ዝሕግዘኩምን ይገልጽ። ብዘይ ዝተፈረመ ስምምዕ፡ ልምምድኩም ዘይጸድቕ ይኽእል። ስለዚ ቅድሚ ምጅማርኩም ትፍርምዎ።", // nieuw, nalezen
+  'be.c.placement.w': "stageovereenkomst እንታይ ከም እትመሃሩን መን ከም ዝሕግዘኩምን ይገልጽ። ብዘይ ዝተፈረመ ስምምዕ፡ ልምምድኩም ዘይጸድቕ ይኽእል። ስለዚ ቅድሚ ምጅማርኩም ትፍርምዎ።", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fa: Gloss = {
-  'be.c.review': "بازخورد بخواه، و یک مثال", // nieuw, nalezen
-  'be.c.review.b': "در کارآموزی، دیگران به تو می‌گویند چه چیزی خوب پیش می‌رود و چه چیزی می‌تواند بهتر شود: بازخورد (feedback). این عادی است و به یادگیری‌ات کمک می‌کند. متوجه نمی‌شوی؟ یک مثال بخواه. خودت هم بازخورد بخواه، مثلاً هفته‌ای یک بار. در کارآموزی واقعاً مشکلی هست؟ اول با مربی کارآموزی در شرکت حرف بزن. فایده ندارد؟ آن وقت پیش مسئول کارآموزی در مدرسه برو.", // nieuw, nalezen
-  'be.c.review.p': "چه چیزی خوب پیش رفت، و چه چیزی می‌تواند بهتر شود؟", // nieuw, nalezen
-  'be.c.review.s': "مربی کارآموزی‌ات می‌گوید: «باید با دقت بیشتری کار کنی». نمی‌دانی منظورش چیست. چه کار می‌کنی؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.review.o1': "یک مثال می‌خواهی از اینکه چه چیزی را باید جور دیگری انجام بدهی.", // nieuw, nalezen
-  'be.c.review.o2': "می‌گویی باشد و امیدواری خودت سر دربیاوری.", // nieuw, nalezen
-  'be.c.review.o3': "از حالا خیلی آهسته‌تر کار می‌کنی تا هیچ چیزی خراب نشود.", // nieuw, nalezen
-  'be.c.review.w': "با یک مثال می‌دانی چه چیزی را عوض کنی. پرسیدن نشان می‌دهد که می‌خواهی یاد بگیری. مربی‌ها این را دوست دارند.", // nieuw, nalezen
-  'be.w.praktijkopleider': "مربی (mentor، راهنمای تو در شرکت)", // nieuw, nalezen
-  'be.w.pok': "قرارداد کارآموزی (تو، مدرسه و شرکت امضایش می‌کنید)", // nieuw, nalezen
-  'be.w.leerbedrijf': "CLB (مرکزی که رایگان به دانش‌آموزان کمک می‌کند)", // nieuw, nalezen
-  'be.s.placement.2': "مربی من کیست؟", // nieuw, nalezen
-  'be.s.placement.3': "هنوز قرارداد کارآموزی را امضا نکرده‌ام.", // nieuw, nalezen
-  'be.c.placement.a': "دوشنبه. اول قرارداد کارآموزی را امضا می‌کنیم.", // nieuw, nalezen
-  'be.c.placement': "اول امضا، بعد شروع", // nieuw, nalezen
-  'be.c.placement.b': "در مدرسه اغلب در یک شرکت یاد می‌گیری: این کارآموزی توست (stage). در یادگیری دوگانه (duaal leren) هم در مدرسه یاد می‌گیری هم در شرکت. پیش از شروع، تو، مدرسه و شرکت یک توافق امضا می‌کنید: stageovereenkomst. زیر ۱۸ سال داری؟ پس پدر و مادرت هم امضا می‌کنند. در شرکت، مربی‌ات (mentor) کمکت می‌کند. از طرف مدرسه، راهنمای کارآموزی (stagebegeleider) کمکت می‌کند. در مدرسه یا محل کارآموزی مشکل داری؟ CLB رایگان و محرمانه به دانش‌آموزان کمک می‌کند. بیماری؟ پیش از ساعت شروع کار به شرکت زنگ بزن، و به مدرسه هم خبر بده. قانون‌ها در هر مدرسه فرق دارد: از راهنمای کارآموزی‌ات بپرس.", // nieuw, nalezen
-  'be.c.placement.p': "فقط وقتی شروع می‌کنم که قرارداد کارآموزی امضا شده باشد.", // nieuw, nalezen
-  'be.c.placement.s': "شرکت از تو می‌خواهد فردا شروع کنی. قرارداد کارآموزی (stageovereenkomst) هنوز امضا نشده. چه کار می‌کنی؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.placement.o1': "از راهنمای کارآموزی بخواه اول توافق را درست کند.", // nieuw, nalezen
-  'be.c.placement.o2': "فردا شروع کن، و هر وقت وقت داشتی توافق را امضا کن.", // nieuw, nalezen
+  'be.c.review': "بازخورد بخواه، و یک مثال", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.b': "در کارآموزی، دیگران به تو می‌گویند چه چیزی خوب پیش می‌رود و چه چیزی می‌تواند بهتر شود: بازخورد (feedback). این عادی است و به یادگیری‌ات کمک می‌کند. متوجه نمی‌شوی؟ یک مثال بخواه. خودت هم بازخورد بخواه، مثلاً هفته‌ای یک بار. در کارآموزی واقعاً مشکلی هست؟ اول با مربی کارآموزی در شرکت حرف بزن. فایده ندارد؟ آن وقت پیش راهنمای کارآموزی‌ات در مدرسه برو.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.review.p': "چه چیزی خوب پیش رفت، و چه چیزی می‌تواند بهتر شود؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.s': "مربی کارآموزی‌ات می‌گوید: «باید با دقت بیشتری کار کنی». نمی‌دانی منظورش چیست. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o1': "یک مثال می‌خواهی از اینکه چه چیزی را باید جور دیگری انجام بدهی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o2': "می‌گویی باشد و امیدواری خودت سر دربیاوری.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o3': "از حالا خیلی آهسته‌تر کار می‌کنی تا هیچ چیزی خراب نشود.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.w': "با یک مثال می‌دانی چه چیزی را عوض کنی. پرسیدن نشان می‌دهد که می‌خواهی یاد بگیری. مربی‌ها این را دوست دارند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.praktijkopleider': "مربی (mentor، راهنمای تو در شرکت)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.pok': "قرارداد کارآموزی (تو، مدرسه و شرکت امضایش می‌کنید)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leerbedrijf': "CLB (مرکزی که رایگان به دانش‌آموزان کمک می‌کند)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.2': "مربی من کیست؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.3': "هنوز قرارداد کارآموزی را امضا نکرده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.a': "دوشنبه. اول قرارداد کارآموزی را امضا می‌کنیم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement': "اول امضا، بعد شروع", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.b': "در مدرسه اغلب در یک شرکت یاد می‌گیری: این کارآموزی توست (stage). در یادگیری دوگانه (duaal leren) هم در مدرسه یاد می‌گیری هم در شرکت. پیش از شروع، تو، مدرسه و شرکت یک قرارداد امضا می‌کنید: stageovereenkomst. کمتر از ۱۸ سال داری؟ پس پدر و مادرت هم امضا می‌کنند. در شرکت، مربی‌ات (mentor) کمکت می‌کند. از طرف مدرسه، راهنمای کارآموزی (stagebegeleider) کمکت می‌کند. در مدرسه یا محل کارآموزی مشکل داری؟ CLB رایگان و محرمانه به دانش‌آموزان کمک می‌کند. بیماری؟ پیش از ساعت شروع کار به شرکت زنگ بزن، و به مدرسه هم خبر بده. قانون‌ها در هر مدرسه فرق دارد: از راهنمای کارآموزی‌ات بپرس.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.placement.p': "فقط وقتی شروع می‌کنم که قرارداد کارآموزی امضا شده باشد.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.s': "شرکت از تو می‌خواهد فردا شروع کنی. قرارداد کارآموزی (stageovereenkomst) هنوز امضا نشده. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o1': "از راهنمای کارآموزی بخواه اول قرارداد را درست کند.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.placement.o2': "فردا شروع کن، و هر وقت وقت داشتی قرارداد را امضا کن.", // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.placement.o3': "شروع کن، ولی فعلاً به مدرسه چیزی نگو.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.w': "stageovereenkomst می‌گوید چه یاد می‌گیری و چه کسی کمکت می‌کند. بدون توافق امضاشده، شاید کارآموزی‌ات حساب نشود. پس پیش از شروع امضایش کن.", // nieuw, nalezen
+  'be.c.placement.w': "stageovereenkomst می‌گوید چه یاد می‌گیری و چه کسی کمکت می‌کند. بدون قرارداد امضاشده، شاید کارآموزی‌ات حساب نشود. پس پیش از شروع امضایش کن.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const prs: Gloss = {
-  'be.c.review': "نظر بخواهید، و یک مثال", // nieuw, nalezen
-  'be.c.review.b': "در کارآموزی، دیگران به شما می‌گویند که چه خوب پیش می‌رود و چه بهتر شده می‌تواند: نظر (feedback). این عادی است و به یادگیری تان کمک می‌کند. نمی‌فهمید؟ یک مثال بخواهید. خود تان هم نظر بخواهید، مثلاً هفته‌ای یک بار. در کارآموزی واقعاً مشکلی است؟ اول با مربی کارآموزی در کمپنی گپ بزنید. فایده ندارد؟ بعد پیش مسئول کارآموزی در مکتب بروید.", // nieuw, nalezen
-  'be.c.review.p': "چه خوب پیش رفت، و چه بهتر شده می‌تواند؟", // nieuw, nalezen
-  'be.c.review.s': "مربی کارآموزی تان می‌گوید: «باید با دقت بیشتر کار کنید». نمی‌دانید منظورش چیست. چه می‌کنید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.review.o1': "یک مثال بخواهید که چه چیز را باید طور دیگر انجام بدهید.", // nieuw, nalezen
-  'be.c.review.o2': "بگویید خوب است و امیدوار باشید که خود تان بفهمید.", // nieuw, nalezen
-  'be.c.review.o3': "از حالا خیلی آهسته‌تر کار کنید تا هیچ چیز خراب نشود.", // nieuw, nalezen
-  'be.c.review.w': "با یک مثال می‌دانید که چه چیز را تغییر بدهید. پرسیدن نشان می‌دهد که می‌خواهید یاد بگیرید. مربی‌ها این را خوش دارند.", // nieuw, nalezen
+  'be.c.review': "نظر بخواهید، و یک مثال", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.b': "در کارآموزی، دیگران به شما می‌گویند که چه خوب پیش می‌رود و چه بهتر شده می‌تواند: نظر (feedback). این عادی است و به یادگیری تان کمک می‌کند. نمی‌فهمید؟ یک مثال بخواهید. خود تان هم نظر بخواهید، مثلاً هفته‌ای یک بار. در کارآموزی واقعاً مشکلی است؟ اول با مربی کارآموزی در کمپنی گپ بزنید. فایده ندارد؟ بعد پیش رهنمای کارآموزی در مکتب بروید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.review.p': "چه خوب پیش رفت، و چه بهتر شده می‌تواند؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.s': "مربی کارآموزی تان می‌گوید: «باید با دقت بیشتر کار کنید». نمی‌دانید منظورش چیست. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o1': "یک مثال بخواهید که چه چیز را باید طور دیگر انجام بدهید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o2': "بگویید خوب است و امیدوار باشید که خود تان بفهمید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o3': "از حالا خیلی آهسته‌تر کار کنید تا هیچ چیز خراب نشود.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.w': "با یک مثال می‌دانید که چه چیز را تغییر بدهید. پرسیدن نشان می‌دهد که می‌خواهید یاد بگیرید. مربی‌ها این را خوش دارند.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.praktijkopleider': "رهنما (mentor، رهنمای شما در کمپنی)", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.pok': "قرارداد کارآموزی (شما، مکتب و کمپنی امضایش می‌کنید)", // nieuw, nalezen
-  'be.w.leerbedrijf': "CLB (مرکزی که مفت به شاگردان کمک می‌کند)", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.s.placement.2': "رهنمای من کیست؟", // nieuw, nalezen
-  'be.s.placement.3': "هنوز قرارداد کارآموزی را امضا نکرده‌ام.", // nieuw, nalezen
-  'be.c.placement.a': "دوشنبه. اول قرارداد کارآموزی را امضا می‌کنیم.", // nieuw, nalezen
-  'be.c.placement': "اول امضا، بعد شروع", // nieuw, nalezen
+  'be.w.pok': "قرارداد کارآموزی (شما، مکتب و کمپنی امضایش می‌کنید)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leerbedrijf': "CLB (مرکزی که مفت به شاگردان کمک می‌کند)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.2': "رهنمای من کیست؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.3': "هنوز قرارداد کارآموزی را امضا نکرده‌ام.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.a': "دوشنبه. اول قرارداد کارآموزی را امضا می‌کنیم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement': "اول امضا، بعد شروع", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.placement.b': "در مکتب اکثراً در یک کمپنی یاد می‌گیرید: این کارآموزی شماست (stage). در آموزش دوگانه (duaal leren) هم در مکتب و هم در کمپنی یاد می‌گیرید. پیش از شروع، شما، مکتب و کمپنی یک موافقت‌نامه امضا می‌کنید: stageovereenkomst. کمتر از ۱۸ سال دارید؟ پس والدین تان هم امضا می‌کنند. در کمپنی، رهنمای تان (mentor) کمک تان می‌کند. از طرف مکتب، رهنمای کارآموزی (stagebegeleider) کمک تان می‌کند. در مکتب یا جای کارآموزی مشکل دارید؟ CLB رایگان و محرمانه به شاگردان کمک می‌کند. مریض هستید؟ پیش از وقت شروع کار به کمپنی زنگ بزنید، و به مکتب هم خبر بدهید. مقررات در هر مکتب فرق می‌کند: از رهنمای کارآموزی تان بپرسید.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.placement.p': "تنها وقتی شروع می‌کنم که قرارداد کارآموزی امضا شده باشد.", // nieuw, nalezen
-  'be.c.placement.s': "کمپنی از شما می‌خواهد فردا شروع کنید. قرارداد کارآموزی (stageovereenkomst) هنوز امضا نشده. چه می‌کنید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.placement.o1': "از رهنمای کارآموزی بخواهید اول موافقت‌نامه را جور کند.", // nieuw, nalezen
-  'be.c.placement.o2': "فردا شروع کنید، و هر وقت وقت داشتید موافقت‌نامه را امضا کنید.", // nieuw, nalezen
-  'be.c.placement.o3': "شروع کنید، ولی فعلاً به مکتب چیزی نگویید.", // nieuw, nalezen
-  'be.c.placement.w': "stageovereenkomst می‌گوید چه یاد می‌گیرید و چه کسی کمک تان می‌کند. بدون موافقت‌نامهٔ امضاشده، شاید کارآموزی تان حساب نشود. پس پیش از شروع امضایش کنید.", // nieuw, nalezen
+  'be.c.placement.p': "تنها وقتی شروع می‌کنم که قرارداد کارآموزی امضا شده باشد.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.s': "کمپنی از شما می‌خواهد فردا شروع کنید. قرارداد کارآموزی (stageovereenkomst) هنوز امضا نشده. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o1': "از رهنمای کارآموزی بخواهید اول قرارداد را جور کند.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.placement.o2': "فردا شروع کنید، و هر وقت وقت داشتید قرارداد را امضا کنید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.placement.o3': "شروع کنید، ولی فعلاً به مکتب چیزی نگویید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.w': "stageovereenkomst می‌گوید چه یاد می‌گیرید و چه کسی کمک تان می‌کند. بدون قرارداد امضاشده، شاید کارآموزی تان حساب نشود. پس پیش از شروع امضایش کنید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const uk: Gloss = {
@@ -331,26 +331,26 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-  'be.c.review': "Weydii faallo (feedback), iyo tusaale", // nieuw, nalezen
-  'be.c.review.b': "Meesha aad tababarka shaqada (stage) ku qaadanayso, dadku waxay kuu sheegaan waxa si fiican u socda iyo waxa ka fiicnaan kara: faallo (feedback). Taasi waa caadi, waxayna kaa caawisaa inaad wax barato. Ma fahmin? Weydii tusaale. Adiguna weydii faallo, tusaale ahaan toddobaadkiiba mar. Ma jiraa wax si dhab ah u khaldan meesha tababarkaaga? Marka hore la hadal hagahaaga (mentor) ee shirkadda. Taasi ma caawinayso? Markaas u tag la-taliyaha tababarkaaga ee dugsiga.", // nieuw, nalezen
-  'be.c.review.p': "Maxaa si fiican u socday, maxaase ka fiicnaan kara?", // nieuw, nalezen
-  'be.c.review.s': "Hagahaagu wuxuu yidhi: “Waa inaad si taxaddar badan u shaqeysaa.” Ma garanaysid waxa uu ula jeedo. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.review.o1': "Weydii tusaale waxa aad si kale u samaynayso.", // nieuw, nalezen
-  'be.c.review.o2': "Haa dheh, oo rajee inaad adigu ogaato.", // nieuw, nalezen
-  'be.c.review.o3': "Hadda laga bilaabo aad u gaabi, si aanay waxba u khaldamin.", // nieuw, nalezen
-  'be.c.review.w': "Tusaale ayaad ku ogaanaysaa waxa aad beddelayso. Weydiintu waxay muujinaysaa inaad rabto inaad wax barato. Hagayaashu taas way jecel yihiin.", // nieuw, nalezen
-  'be.w.praktijkopleider': "hagaha (mentor: qofka kugu hagaya shirkadda)", // nieuw, nalezen
-  'be.w.pok': "heshiiska tababarka (adiga, dugsiga iyo shirkaddu ayaa saxeexa)", // nieuw, nalezen
-  'be.w.leerbedrijf': "CLB (xarun ardayda si bilaash ah u caawisa)", // nieuw, nalezen
-  'be.s.placement.2': "Waa kuma hagahaygu?", // nieuw, nalezen
-  'be.s.placement.3': "Weli ma saxeexin heshiiska tababarka.", // nieuw, nalezen
-  'be.c.placement.a': "Isniinta. Marka hore waxaynu saxeexaynaa heshiiska tababarka.", // nieuw, nalezen
-  'be.c.placement': "Marka hore saxeex, kadib bilow", // nieuw, nalezen
-  'be.c.placement.b': "Dugsiga inta badan waxaad wax ku bartaa shirkad: tababarkaaga shaqada (stage). Waxbarashada labada meelood (duaal leren), waxaad wax ku bartaa dugsiga iyo shirkad. Ka hor inta aadan bilaabin, adiga, dugsiga iyo shirkaddu waxaad saxeexaysaan heshiis: stageovereenkomst. Ma ka yar tahay 18? Markaas waalidkaa ayaa sidoo kale saxeexa. Shirkadda, hagahaaga (mentor) ayaa ku caawiya. Dugsiga, la-taliyaha tababarkaaga (stagebegeleider) ayaa ku caawiya. Dhibaato ma ka haysaa dugsiga ama tababarka? CLB ayaa ardayda u caawisa si bilaash ah oo sir ah. Ma xanuunsan tahay? Wac shirkadda ka hor waqtiga aad bilaabayso, sidoo kale u sheeg dugsiga. Xeerarku way ku kala duwan yihiin dugsi kasta: weydii la-taliyaha tababarkaaga.", // nieuw, nalezen
-  'be.c.placement.p': "Waxaan bilaabayaa oo keliya marka heshiiska tababarka la saxeexo.", // nieuw, nalezen
-  'be.c.placement.s': "Shirkaddu waxay kaa codsanaysaa inaad berri bilowdo. Weli lama saxeexin stageovereenkomst. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.placement.o1': "Weydii la-taliyaha tababarkaaga inuu marka hore heshiiska diyaariyo.", // nieuw, nalezen
-  'be.c.placement.o2': "Berri bilow, oo heshiiska saxeex markaad waqti hesho.", // nieuw, nalezen
-  'be.c.placement.o3': "Bilow, laakiin hadda ha u sheegin dugsiga.", // nieuw, nalezen
-  'be.c.placement.w': "Heshiiska stageovereenkomst wuxuu sheegaa waxa aad baranayso iyo cidda ku caawinaysa. Heshiis la saxeexay la'aantiis, tababarkaagu waxaa laga yaabaa inaanu tirsanayn. Sidaas darteed waad saxeexaysaa ka hor inta aadan bilaabin.", // nieuw, nalezen
+  'be.c.review': "Weydii faallo (feedback), iyo tusaale", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.b': "Meesha aad tababarka shaqada (stage) ku qaadanayso, dadku waxay kuu sheegaan waxa si fiican u socda iyo waxa ka fiicnaan kara: faallo (feedback). Taasi waa caadi, waxayna kaa caawisaa inaad wax barato. Adigu ma fahmin? Weydii tusaale. Adiguna weydii faallo, tusaale ahaan toddobaadkiiba mar. Ma jiraa wax si dhab ah u khaldan meesha tababarkaaga? Marka hore la hadal hagahaaga (mentor) ee shirkadda. Taasi ma caawinayso? Markaas u tag la-taliyaha tababarkaaga ee dugsiga.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.review.p': "Maxaa si fiican u socday, maxaase ka fiicnaan kara?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.s': "Hagahaagu wuxuu yidhi: “Waa inaad si taxaddar badan u shaqeysaa.” Ma garanaysid waxa uu ula jeedo. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o1': "Weydii tusaale waxa ay tahay inaad si kale u samayso.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.review.o2': "Haa dheh, oo rajee inaad adigu ogaato.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.o3': "Hadda laga bilaabo aad u gaabi, si aanay waxba u khaldamin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.review.w': "Tusaale ayaad ku ogaanaysaa waxa aad beddelayso. Weydiintu waxay muujinaysaa inaad rabto inaad wax barato. Hagayaashu taas way jecel yihiin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.praktijkopleider': "hagaha (mentor: qofka kugu hagaya shirkadda)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.pok': "heshiiska tababarka (adiga, dugsiga iyo shirkaddu ayaa saxeexa)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leerbedrijf': "CLB (xarun ardayda si bilaash ah u caawisa)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.2': "Waa kuma hagahaygu?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.placement.3': "Weli ma saxeexin heshiiska tababarka.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.a': "Isniinta. Marka hore waxaynu saxeexaynaa heshiiska tababarka.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement': "Marka hore saxeex, kadib bilow", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.b': "Dugsiga inta badan waxaad wax ku bartaa shirkad: tababarkaaga shaqada (stage). Waxbarashada labada meelood (duaal leren), waxaad wax ku bartaa dugsiga iyo shirkad. Ka hor inta aadan bilaabin, adiga, dugsiga iyo shirkaddu waxaad saxeexaysaan heshiis: stageovereenkomst. Ma ka yar tahay 18? Markaas waalidkaa ayaa sidoo kale saxeexa. Shirkadda, hagahaaga (mentor) ayaa ku caawiya. Dugsiga, la-taliyaha tababarkaaga (stagebegeleider) ayaa ku caawiya. Dhibaato ma ka haysaa dugsiga ama tababarka? CLB ayaa ardayda u caawisa si bilaash ah oo sir ah. Ma xanuunsan tahay? Wac shirkadda ka hor waqtiga aad bilaabayso, sidoo kale u sheeg dugsiga. Xeerarku way ku kala duwan yihiin dugsi kasta: weydii la-taliyaha tababarkaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.p': "Waxaan bilaabayaa oo keliya marka heshiiska tababarka la saxeexo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.s': "Shirkaddu waxay kaa codsanaysaa inaad berri bilowdo. Weli lama saxeexin stageovereenkomst. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o1': "Weydii la-taliyaha tababarkaaga inuu marka hore heshiiska diyaariyo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o2': "Berri bilow, oo heshiiska saxeex markaad waqti hesho.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.o3': "Bilow, laakiin hadda ha u sheegin dugsiga.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.placement.w': "Heshiiska stageovereenkomst wuxuu sheegaa waxa aad baranayso iyo cidda ku caawinaysa. Heshiis la saxeexay la'aantiis, tababarkaagu waxaa laga yaabaa inaanu tirsanayn. Sidaas darteed waad saxeexaysaa ka hor inta aadan bilaabin.", // nieuw, nalezen // nagelezen AI 15 dec
 };

@@ -33,38 +33,38 @@ export const ar: CultureTranslation = {
 
 export const ti: CultureTranslation = {
   ui: {
-    beNlOnly: 'እዚ ብዛዕባ ሆላንድ እዩ። ኣብ ቤልጅዩም ካልእ እዩ።', // nieuw, nalezen
-    beTaalBeta: 'እቶም ናይ ቤልጅዩም ትምህርትታት ሓደሽቲ እዮም፡ ገና ብክኢላ ኣይተፈተሹን።', // nieuw, nalezen
-    whoLegalBe: 'ብዛዕባ ውዕል፡ ደሞዝ ወይ ካብ ስራሕ ምስጓግ ካብ ጠበቓ ናይ መጀመርታ ምኽሪ ብናጻ።', // nieuw, nalezen
-    whoInspectionBe: 'ዝወሓደ ደሞዝ ወይ ብዘይ ውዕል ምስራሕ ንምሕባር።', // nieuw, nalezen
-    whoExploitBe: 'ኣብ ስራሕ ምዝመዛ ምስ ዘሎ፡ ወይ ጥርጣረ ምስ ዘሎ።', // nieuw, nalezen
-    whoUnionBe: 'ሓገዝ ብዛዕባ ደሞዝ፡ ውዕል ወይ ስራሕ ምስ ዝውዳእ። ኣባላት ዝያዳ ሓገዝ ይረኽቡ።', // nieuw, nalezen
-    who1813Be: 'ሓሳብ ምቁራጽ ህይወት ምስ ዘሎ፡ ወይ ስክፍታ ብዛዕባ ካልእ ሰብ ምስ ዘሎ። ብነጻን ስም ከይተሃበን።', // nieuw, nalezen
+    beNlOnly: 'እዚ ብዛዕባ ሆላንድ እዩ። ኣብ ቤልጅዩም ካልእ እዩ።', // nieuw, nalezen // nagelezen AI 15 dec
+    beTaalBeta: 'እቶም ናይ ቤልጅዩም ትምህርትታት ሓደሽቲ እዮም፡ ገና ብክኢላ ኣይተፈተሹን።', // nieuw, nalezen // nagelezen AI 15 dec
+    whoLegalBe: 'ብዛዕባ ውዕል፡ ደሞዝ ወይ ካብ ስራሕ ምስጓግ ካብ ጠበቓ ናይ መጀመርታ ምኽሪ ብናጻ።', // nieuw, nalezen // nagelezen AI 15 dec
+    whoInspectionBe: 'ዝወሓደ ደሞዝ ወይ ብዘይ ውዕል ምስራሕ ንምሕባር።', // nieuw, nalezen // nagelezen AI 15 dec
+    whoExploitBe: 'ኣብ ስራሕ ትምዝመዙ ኣለኹም፡ ወይ ከምኡ ኢልኩም ትጠራጠሩ።', // nieuw, nalezen (AI-correctie 15 dec 2026)
+    whoUnionBe: 'ሓገዝ ብዛዕባ ደሞዝ፡ ውዕል ወይ ስራሕ ምስ ዝውዳእ። ኣባላት ዝያዳ ሓገዝ ይረኽቡ።', // nieuw, nalezen // nagelezen AI 15 dec
+    who1813Be: 'ብዛዕባ ርእሰ-ቕትለት ትሓስቡ፡ ወይ ብዛዕባ ሓደ ሰብ ትሻቐሉ። ብናጻን ስም ከይተሃበን።', // nieuw, nalezen (AI-correctie 15 dec 2026)
   },
   gloss: {
-    'be.theme.life': 'ህይወት ኣብ ቤልጅዩም', // nieuw, nalezen
-    'be.closing.advice': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቲ።', x: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.closing.abuse': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተቲ።', x: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተቱ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.closing.advice.nl': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቲ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.closing.advice.nl2': 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቱ።', // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.closing.abuse.nl': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተቲ።', x: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተቱ።' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // x: nieuw, nalezen
+    'be.theme.life': 'ህይወት ኣብ ቤልጅዩም', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቲ።', x: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።' }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተቲ።', x: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተቱ።' }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice.nl': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቲ።' }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice.nl2': 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቱ።', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse.nl': { m: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተት።', f: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተቲ።', x: 'ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንማሕበር ሰራሕተኛታት፡ ንJuridisch Loket ወይ ንFairWork ሕተቱ።' }, // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 
 export const fa: CultureTranslation = {
   ui: {
-    beNlOnly: 'این دربارهٔ هلند است. در بلژیک فرق دارد.', // nieuw, nalezen
-    beTaalBeta: 'درس‌های بلژیکی تازه هستند و هنوز یک متخصص آن‌ها را بررسی نکرده است.', // nieuw, nalezen
-    whoLegalBe: 'اولین مشاورهٔ رایگان با وکیل دربارهٔ قرارداد، حقوق یا اخراج.', // nieuw, nalezen
-    whoInspectionBe: 'گزارش حقوق خیلی کم یا کار بدون قرارداد.', // nieuw, nalezen
-    whoExploitBe: 'در کار از شما سوءاستفاده می‌شود، یا فکر می‌کنید این‌طور است.', // nieuw, nalezen
-    whoUnionBe: 'کمک دربارهٔ حقوق، قرارداد یا وقتی کارتان تمام می‌شود. اعضا کمک بیشتری می‌گیرند.', // nieuw, nalezen
-    who1813Be: 'به پایان دادن به زندگی‌تان فکر می‌کنید، یا نگران کسی هستید. رایگان و بی‌نام.', // nieuw, nalezen
+    beNlOnly: 'این دربارهٔ هلند است. در بلژیک فرق دارد.', // nieuw, nalezen // nagelezen AI 15 dec
+    beTaalBeta: 'درس‌های بلژیکی تازه هستند و هنوز یک متخصص آن‌ها را بررسی نکرده است.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoLegalBe: 'اولین مشاورهٔ رایگان با وکیل دربارهٔ قرارداد، حقوق یا اخراج.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoInspectionBe: 'گزارش حقوق خیلی کم یا کار بدون قرارداد.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoExploitBe: 'در کار از شما سوءاستفاده می‌شود، یا فکر می‌کنید این‌طور است.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoUnionBe: 'کمک دربارهٔ حقوق، قرارداد یا وقتی کارتان تمام می‌شود. اعضا کمک بیشتری می‌گیرند.', // nieuw, nalezen // nagelezen AI 15 dec
+    who1813Be: 'به پایان دادن به زندگی‌تان فکر می‌کنید، یا نگران کسی هستید. رایگان و ناشناس.', // nieuw, nalezen (AI-correctie 15 dec 2026)
   },
   gloss: {
-    'be.theme.life': 'زندگی در بلژیک', // nieuw, nalezen
-    'be.closing.advice': 'اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.', // nieuw, nalezen
-    'be.closing.abuse': 'اطلاعات کلی. برای وضعیت خودت: از اتحادیهٔ کارگری، justitiehuis (مشاورهٔ حقوقی رایگان) یا Payoke بپرس.', // nieuw, nalezen
+    'be.theme.life': 'زندگی در بلژیک', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice': 'اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse': 'اطلاعات کلی. برای وضعیت خودت: از اتحادیهٔ کارگری، justitiehuis (مشاورهٔ حقوقی رایگان) یا Payoke بپرس.', // nieuw, nalezen // nagelezen AI 15 dec
     'be.closing.advice.nl': 'اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا Juridisch Loket بپرس.',
     'be.closing.advice.nl2': 'اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا Juridisch Loket بپرس.',
     'be.closing.abuse.nl': 'اطلاعات کلی. برای وضعیت خودت: از اتحادیهٔ کارگری، Juridisch Loket یا FairWork بپرس.',
@@ -73,18 +73,18 @@ export const fa: CultureTranslation = {
 
 export const prs: CultureTranslation = {
   ui: {
-    beNlOnly: 'این دربارهٔ هالند است. در بلجیم فرق دارد.', // nieuw, nalezen
-    beTaalBeta: 'درس‌های بلجیمی تازه هستند و هنوز یک متخصص آن‌ها را بررسی نکرده است.', // nieuw, nalezen
-    whoLegalBe: 'اولین مشورهٔ رایگان با وکیل دربارهٔ قرارداد، معاش یا برطرفی.', // nieuw, nalezen
-    whoInspectionBe: 'گزارش معاش خیلی کم یا کار بدون قرارداد.', // nieuw, nalezen
-    whoExploitBe: 'در کار از شما سوءاستفاده می‌شود، یا فکر می‌کنید که این‌طور است.', // nieuw, nalezen
-    whoUnionBe: 'کمک دربارهٔ معاش، قرارداد یا وقتی کار تان ختم می‌شود. اعضا کمک بیشتر می‌گیرند.', // nieuw, nalezen
-    who1813Be: 'به ختم زندگی خود فکر می‌کنید، یا نگران کسی هستید. رایگان و بدون نام.', // nieuw, nalezen
+    beNlOnly: 'این دربارهٔ هالند است. در بلجیم فرق دارد.', // nieuw, nalezen // nagelezen AI 15 dec
+    beTaalBeta: 'درس‌های بلجیمی تازه هستند و هنوز یک متخصص آن‌ها را بررسی نکرده است.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoLegalBe: 'اولین مشورهٔ رایگان با وکیل دربارهٔ قرارداد، معاش یا برطرفی.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoInspectionBe: 'گزارش معاش خیلی کم یا کار بدون قرارداد.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoExploitBe: 'در کار از شما سوءاستفاده می‌شود، یا فکر می‌کنید که این‌طور است.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoUnionBe: 'کمک دربارهٔ معاش، قرارداد یا وقتی کار تان ختم می‌شود. اعضا کمک بیشتر می‌گیرند.', // nieuw, nalezen // nagelezen AI 15 dec
+    who1813Be: 'به ختم زندگی خود فکر می‌کنید، یا نگران کسی هستید. رایگان و بدون نام.', // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
-    'be.theme.life': 'زندگی در بلجیم', // nieuw, nalezen
-    'be.closing.advice': 'معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.', // nieuw, nalezen
-    'be.closing.abuse': 'معلومات عمومی. برای وضعیت خود تان: از اتحادیهٔ کارگری، justitiehuis (مشورهٔ حقوقی رایگان) یا Payoke بپرسید.', // nieuw, nalezen
+    'be.theme.life': 'زندگی در بلجیم', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice': 'معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse': 'معلومات عمومی. برای وضعیت خود تان: از اتحادیهٔ کارگری، justitiehuis (مشورهٔ حقوقی رایگان) یا Payoke بپرسید.', // nieuw, nalezen // nagelezen AI 15 dec
     'be.closing.advice.nl': 'معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا Juridisch Loket بپرسید.',
     'be.closing.advice.nl2': 'معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا Juridisch Loket بپرسید.',
     'be.closing.abuse.nl': 'معلومات عمومی. برای وضعیت خود تان: از اتحادیهٔ کارگری، Juridisch Loket یا FairWork بپرسید.',
@@ -274,20 +274,20 @@ export const de: CultureTranslation = {
 /** Somali (so): to be translated, like `de` above. */
 export const so: CultureTranslation = {
   ui: {
-    beNlOnly: 'Tani waxay ku saabsan tahay Holland. Beljiyam way ka duwan tahay.', // nieuw, nalezen
-    beTaalBeta: 'Casharrada Beljiyam waa cusub yihiin, khabiir weli ma hubin.', // nieuw, nalezen
-    whoLegalBe: 'Talo koowaad oo bilaash ah oo qareen ka timid, oo ku saabsan qandaraaskaaga, mushaharkaaga ama shaqo-ka-eryid.', // nieuw, nalezen
-    whoInspectionBe: 'Soo sheeg mushahar aad u yar, ama shaqo aan qandaraas lahayn.', // nieuw, nalezen
-    whoExploitBe: 'Shaqada lagaa dhiigmiiraa, ama waxaad u malaynaysaa in lagaa dhiigmiiro.', // nieuw, nalezen
-    whoUnionBe: 'Caawimaad mushaharkaaga, qandaraaskaaga ama marka shaqadaadu dhammaato. Xubnuhu caawimaad badan ayay helaan.', // nieuw, nalezen
-    who1813Be: 'Waxaad ka fikiraysaa inaad naftaada dhammayso, ama qof kale ayaad ka welwelsan tahay. Bilaash iyo magac la\'aan.', // nieuw, nalezen
+    beNlOnly: 'Tani waxay ku saabsan tahay Holland. Beljiyam way ka duwan tahay.', // nieuw, nalezen // nagelezen AI 15 dec
+    beTaalBeta: 'Casharrada Beljiyam waa cusub yihiin, khabiir weli ma hubin.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoLegalBe: 'Talo koowaad oo bilaash ah oo qareen ka timid, oo ku saabsan qandaraaskaaga, mushaharkaaga ama shaqo-ka-eryid.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoInspectionBe: 'Soo sheeg mushahar aad u yar, ama shaqo aan qandaraas lahayn.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoExploitBe: 'Shaqada lagaa dhiigmiiraa, ama waxaad u malaynaysaa in lagaa dhiigmiiro.', // nieuw, nalezen // nagelezen AI 15 dec
+    whoUnionBe: 'Caawimaad mushaharkaaga, qandaraaskaaga ama marka shaqadaadu dhammaato. Xubnuhu caawimaad badan ayay helaan.', // nieuw, nalezen // nagelezen AI 15 dec
+    who1813Be: 'Waxaad ka fikiraysaa inaad naftaada dhammayso, ama qof kale ayaad ka welwelsan tahay. Bilaash iyo magac la\'aan.', // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
-    'be.theme.life': 'Nolosha Beljiyam', // nieuw, nalezen
-    'be.closing.advice': 'Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).', // nieuw, nalezen
-    'be.closing.abuse': 'Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, justitiehuis (talo sharci oo bilaash ah) ama Payoke.', // nieuw, nalezen
-    'be.closing.advice.nl': 'Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.', // nieuw, nalezen
-    'be.closing.advice.nl2': 'Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.', // nieuw, nalezen
-    'be.closing.abuse.nl': 'Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, Juridisch Loket ama FairWork.', // nieuw, nalezen
+    'be.theme.life': 'Nolosha Beljiyam', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice': 'Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse': 'Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, justitiehuis (talo sharci oo bilaash ah) ama Payoke.', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice.nl': 'Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.advice.nl2': 'Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.closing.abuse.nl': 'Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, Juridisch Loket ama FairWork.', // nieuw, nalezen // nagelezen AI 15 dec
   },
 };

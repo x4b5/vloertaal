@@ -31,7 +31,7 @@ const lang: HelpLanguageSource = {
     newWord: "Eray cusub", // nieuw, nalezen // nagelezen AI 28 nov
     tapToHear: "Riix si aad u maqasho", // nieuw, nalezen // nagelezen AI 28 nov
     sayItAloud: "Kor u dheh.", // nieuw, nalezen // nagelezen AI 28 nov
-    speakSayInDutch: 'Ku dheh Af-Holandiis.', // nieuw, nalezen
+    speakSayInDutch: 'Ku dheh Af-Holandiis.', // nieuw, nalezen // nagelezen AI 15 dec
     sayItQuietly: "Si tartiib ah u dheh, ama maskaxdaada ku dheh.", // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: "Maxay tani ka dhigan tahay?", // nieuw, nalezen // nagelezen AI 28 nov
     snapQuestion: "Ma fahantay?", // nieuw, nalezen // nagelezen AI 28 nov
@@ -56,7 +56,7 @@ const lang: HelpLanguageSource = {
     inARow: "{n} isku xiga", // nieuw, nalezen // nagelezen AI 28 nov
     cantListen: "Hadda ma dhegeysan karo", // nieuw, nalezen // nagelezen AI 28 nov
     learnWriting: "Waxaan sidoo kale rabaa inaan barto qoraalka", // nieuw, nalezen // nagelezen AI 28 nov
-    learnWritingHint: "Shidan: erayada aad maqasho ku qor xarfo. Demsan: dooro erayga qoran ee aad maqasho.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    learnWritingHint: "Shidan: erayada aad maqasho ku qor xarfo. Demsan: dooro erayga qoran ee aad maqasho.", // nieuw, nalezen // nagelezen AI 15 dec
     tagRepeat: "Mar kale", // nieuw, nalezen // nagelezen AI 28 nov
     readAloud: "Kor u akhri", // nieuw, nalezen // nagelezen AI 28 nov
     lessonComplete: "Casharka waad dhammaysay!", // nieuw, nalezen // nagelezen AI 28 nov
@@ -112,7 +112,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: "Dhismaha", // nieuw, nalezen // nagelezen AI 28 nov
     sectorProduction: "Wax soo saarka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorCare: "Daryeelka", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorHospitality: 'Makhaayadaha iyo kafeyaasha', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
+    sectorHospitality: 'Makhaayadaha iyo kafeyaasha', // nieuw, nalezen // nagelezen AI 15 dec
     sectorRetail: "Dukaanka iyo suuqa weyn", // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: "Nadaafadda", // nieuw, nalezen // nagelezen AI 28 nov
     sectorHorticulture: "Beerashada", // nieuw, nalezen // nagelezen AI 28 nov
@@ -244,12 +244,12 @@ const lang: HelpLanguageSource = {
     tapToSpeak: "Riix oo hadal", // nieuw, nalezen // nagelezen AI 28 nov
     stopRecording: "Jooji", // nieuw, nalezen // nagelezen AI 28 nov
     micPrivacy: "Qof kale kuma maqlo. Waxba lama diro.", // nieuw, nalezen // nagelezen AI 28 nov
-    micUnavailable: "Makarafoonku waa demsan yahay. Hadda kor u dheh, kadibna sii wad.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    micUnavailable: "Makarafoonku waa demsan yahay. Hadda kor u dheh, kadibna sii wad.", // nieuw, nalezen // nagelezen AI 15 dec
     cantSpeak: "Hadda ma hadli karo", // nieuw, nalezen // nagelezen AI 28 nov
     soundsSame: "Waa isku cod", // nieuw, nalezen // nagelezen AI 28 nov
     sayAgain: "Mar kale dheh", // nieuw, nalezen // nagelezen AI 28 nov
     hearMine: "Is maqal", // nieuw, nalezen // nagelezen AI 28 nov
-    recordYourself: "Is duub", // nieuw, nalezen
+    recordYourself: "Is duub", // nieuw, nalezen // nagelezen AI 15 dec
     thenNow: "Markaas iyo hadda", // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: "Isku daygaagii ugu horreeyay: {date}", // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "Wada jir u dheh", // nieuw, nalezen // nagelezen AI 28 nov
@@ -258,16 +258,16 @@ const lang: HelpLanguageSource = {
     speakBrave: "Khaladaadku waa qayb ka mid ah barashada. Lagama fahmin? Mar kale dheh.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave2: "Ma walwalsan tahay? Taasi waa caadi. Haddana dheh.", // nieuw, nalezen // nagelezen AI 28 nov
     speakBrave3: "Uma baahnid inaad si qumman u dhahdo. Isku day oo keliya.", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonTitle: "Maxaad u baranaysaa Af-Holandiiska?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "Dooro waxa adiga kugu habboon.", // nieuw, nalezen
-    reasonOwnLabel: "Ama qor sababtaada:", // nieuw, nalezen
+    reasonTitle: "Maxaad u baranaysaa Af-Holandiiska?", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonHint: "Dooro waxa adiga kugu habboon.", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonOwnLabel: "Ama qor sababtaada:", // nieuw, nalezen // nagelezen AI 15 dec
     reasonDone: "Dhammaad", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "Inaan shaqadayda si fiican u qabto", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "Carruurtayda", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonColleagues: "Inaan la hadlo saaxiibada shaqada", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonColleagues: "Inaan la hadlo saaxiibada shaqada", // nieuw, nalezen // nagelezen AI 15 dec
     reasonArrange: "Inaan arrimahayga keligay qabsado", // nieuw, nalezen // nagelezen AI 28 nov
     reasonJob: "Shaqo ka wanaagsan", // nieuw, nalezen // nagelezen AI 28 nov
-    reasonHome: "Inaan Holland gurigayga ku dareemo", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    reasonHome: "Inaan Holland gurigayga ku dareemo", // nieuw, nalezen // nagelezen AI 15 dec
     speakMe: "Aniga", // nieuw, nalezen // nagelezen AI 28 nov
     speakingPractice: "Tababarka hadalka", // nieuw, nalezen // nagelezen AI 28 nov
     speakingHint: "Erayo kor u dheh oo isbarbar dhig. Qof kale kuma maqlo: waxba lama diro. Duubistaada ugu horreysa ee weedh kasta waxay ku jiraysaa taleefankaaga, si aad hadhow isbarbar dhigto.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -293,10 +293,10 @@ const lang: HelpLanguageSource = {
     settingsLessons: "Casharrada", // nieuw, nalezen // nagelezen AI 28 nov
     settingsPhone: "Taleefankan", // nieuw, nalezen // nagelezen AI 28 nov
     settingOn: "Shidan", // nieuw, nalezen // nagelezen AI 28 nov
-    settingOff: "Demsan", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    settingOff: "Demsan", // nieuw, nalezen // nagelezen AI 15 dec
     sectorGroupMake: "Samaynta iyo gaadiidka", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupCare: "Daryeelka, carruurta iyo xoolaha", // nieuw, nalezen
-    sectorGroupShop: 'Dukaanka, martigelinta iyo madadaalada', // nieuw, nalezen
+    sectorGroupCare: "Daryeelka, carruurta iyo xoolaha", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorGroupShop: 'Dukaanka, martigelinta iyo madadaalada', // nieuw, nalezen // nagelezen AI 15 dec
     sectorGroupBuild: "Dhismaha iyo farsamada", // nieuw, nalezen // nagelezen AI 28 nov
     voiceWoman: "Cod naageed", // nieuw, nalezen // nagelezen AI 28 nov
     voiceMan: "Cod nineed", // nieuw, nalezen // nagelezen AI 28 nov
@@ -438,7 +438,7 @@ const lang: HelpLanguageSource = {
     fasterNo: "Maya", // nieuw, nalezen // nagelezen AI 28 nov
     easierNext: "Casharka xiga wax yar ayuu ka gaaban yahay.", // nieuw, nalezen // nagelezen AI 28 nov
     fasterSetting: "Si dhakhso ah u baro", // nieuw, nalezen // nagelezen AI 28 nov
-    fasterSettingHint: "Shidan: sharax ka yar casharrada cusub, iyo Af-Holandiiska oo xawaare caadi ah. Demsan: sidii hore.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    fasterSettingHint: "Shidan: sharax ka yar casharrada cusub, iyo Af-Holandiiska oo xawaare caadi ah. Demsan: sidii hore.", // nieuw, nalezen // nagelezen AI 15 dec
     feelAsk: 'Maxaad ka qabtaa Vloertaal?', // nieuw, nalezen // nagelezen AI 28 nov
     feelGood: 'Wanaagsan', // nieuw, nalezen // nagelezen AI 28 nov
     feelOk: 'Caadi', // nieuw, nalezen // nagelezen AI 28 nov
@@ -467,16 +467,16 @@ const lang: HelpLanguageSource = {
     checkUndo: "Si kastaba samee casharrada", // nieuw, nalezen // nagelezen AI 28 nov
     commLabel: "Isgaarsiin", // nieuw, nalezen // nagelezen AI 28 nov
     shareInvite: "Waxaan Af-Holandiis u baranayaa shaqadayda anigoo isticmaalaya Vloertaal. Waa bilaash: {link}", // nieuw, nalezen // nagelezen AI 28 nov
-    briefjeWhat: "Vloertaal waa app bilaash ah oo lagu barto Af-Holandiiska shaqada.", // nieuw, nalezen
-    briefjeHow: "Casharro gaagaaban oo taleefankaaga ku jira, iyo caawimaad luqaddaada ah. Akoon looma baahna.", // nieuw, nalezen
-    briefjeOpen: "Ku fur taleefankaaga:", // nieuw, nalezen
+    briefjeWhat: "Vloertaal waa app bilaash ah oo lagu barto Af-Holandiiska shaqada.", // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeHow: "Casharro gaagaaban oo taleefankaaga ku jira, iyo caawimaad luqaddaada ah. Akoon looma baahna.", // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeOpen: "Ku fur taleefankaaga:", // nieuw, nalezen // nagelezen AI 15 dec
     workTry: "Maanta shaqada ku tijaabi", // nieuw, nalezen // nagelezen AI 28 nov
     workTryWhen: "Goorma:", // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: "Markaas dheh:", // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: "Saaxiibkaaga shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCardHint: "Tan tus saaxiibka shaqada ee ku hadla Af-Holandiis. Waxay sheegaysaa sida uu kaaga caawin karo tababarka.", // nieuw, nalezen // nagelezen AI 28 nov
     colleagueShare: "U dir saaxiibkaaga shaqada", // nieuw, nalezen // nagelezen AI 28 nov
-    forCoach: 'Loogu talagalay la-taliyahaaga', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    forCoach: 'Loogu talagalay la-taliyahaaga', // nieuw, nalezen // nagelezen AI 15 dec
     rulesInDutch: 'Sida shaqadu halkan u socoto, Af-Holandiis fudud. Taleefanku kor ayuu u akhriyaa.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeTextOne: 'Hadda Af-Holandiis badan ayaad taqaan. Mawduuc kasta waxaad sidoo kale ka akhrin kartaa sida shaqadu halkan u socoto, Af-Holandiis fudud.', // nieuw, nalezen // nagelezen AI 28 nov
     noHelpLanguage: 'Midna: Af-Holandiis ayaan ku hadlaa', // nieuw, nalezen // nagelezen AI 28 nov
@@ -487,8 +487,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: "Hadda xusuustaada ka dheh: maxay ahayd Af-Holandiis?", // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: "Erayada 2 toddobaad ama ka badan ka hor: weli waxaad taqaanay {n} ka mid ah {m}.", // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: "Ficilku wuxuu ku jiraa booska 2aad.", // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'Dhammaad: heb ama ben meesha 2aad, falka dhammaadka.', // nieuw, nalezen
-    pastRuleBen: 'Ben waxaa la isticmaalaa marka la tago, la yimaado ama la bilaabo (gaan, komen, beginnen), iyo marka aad meel kale u guurto.', // nieuw, nalezen
+    pastRule: 'Waa dhammaaday: heb ama ben meesha 2aad, falka dhammaadka.', // nieuw, nalezen (AI-correctie 15 dec 2026)
+    pastRuleBen: 'Ben waxaa la isticmaalaa marka la tago, la yimaado ama la bilaabo (gaan, komen, beginnen), iyo marka aad meel kale u guurto.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: "Dhibco", // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: "Dhammaan dhibcahaaga", // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: "Jawiga", // nieuw, nalezen // nagelezen AI 28 nov
@@ -498,8 +498,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "Adeegga iyo ammaanka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Ka shaqaynta bannaanka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Xannaanada carruurta", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorAnimals: "Xayawaanka iyo xoolaha", // nieuw, nalezen
-    sectorRecreation: "Hoteelka iyo madadaalada", // nieuw, nalezen
+    sectorAnimals: "Xayawaanka iyo xoolaha", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorRecreation: "Hoteelka iyo madadaalada", // nieuw, nalezen // nagelezen AI 15 dec
     sectorWaste: "Qashinka iyo dib-u-warshadaynta", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "Warshadaha cuntada", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "Ammaanka iyo ilaalinta", // nieuw, nalezen // nagelezen AI 28 nov
@@ -543,7 +543,7 @@ const lang: HelpLanguageSource = {
     sceneTitle: "Ka dhegeyso shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     sceneIntro: "Waxaa jira buuq, sida shaqada. Dhegeyso. Kadib su'aalaha ayaa imanaya.", // nieuw, nalezen // nagelezen AI 28 nov
     buildFront: "Erayga calaamadsan hore u dhig", // nieuw, nalezen // nagelezen AI 28 nov
-    buildPast: 'Waa dhammaaday! Dheh in uu dhammaaday', // nieuw, nalezen
+    buildPast: 'Waa dhammaaday! Dheh in uu dhammaaday', // nieuw, nalezen // nagelezen AI 15 dec
     bridgeTitle: "Xeerarka shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: "Hadda Af-Holandiis badan ayaad taqaan. Ma rabtaa inaad sidoo kale barato xeerarka shaqada? Markaas wax walba waa Af-Holandiis.", // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: "Haa, i tus", // nieuw, nalezen // nagelezen AI 28 nov
@@ -552,30 +552,30 @@ const lang: HelpLanguageSource = {
     klankSpeed: "Xawaaraha", // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: "Erayga, cod cod", // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: "Cod", // nieuw, nalezen // nagelezen AI 28 nov
-    cueMouth: 'Afka', // nieuw, nalezen
-    cueLips: 'Bushimaha', // nieuw, nalezen
-    cueTongue: 'Carrabka', // nieuw, nalezen
-    cueLength: 'Dhererka', // nieuw, nalezen
-    cueJawClosed: 'ku dhowaad xiran', // nieuw, nalezen
-    cueJawHalf: 'badh furan', // nieuw, nalezen
-    cueJawOpen: 'aad u furan', // nieuw, nalezen
-    cueLipsForward: 'wareegsan, hore u riixan', // nieuw, nalezen
-    cueLipsRound: 'xoogaa wareegsan', // nieuw, nalezen
-    cueLipsWideTight: 'ballaaran oo giigsan', // nieuw, nalezen
-    cueLipsWide: 'ballaaran', // nieuw, nalezen
-    cueLipsRelaxed: 'debecsan', // nieuw, nalezen
-    cueHigh: 'sare', // nieuw, nalezen
-    cueMid: 'dhexda', // nieuw, nalezen
-    cueLow: 'hoose', // nieuw, nalezen
-    cueFront: 'hore', // nieuw, nalezen
-    cueBack: 'gadaal', // nieuw, nalezen
-    cueShort: 'gaaban', // nieuw, nalezen
-    cueLong: 'dheer', // nieuw, nalezen
+    cueMouth: 'Afka', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLips: 'Bushimaha', // nieuw, nalezen // nagelezen AI 15 dec
+    cueTongue: 'Carrabka', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLength: 'Dhererka', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawClosed: 'ku dhowaad xiran', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawHalf: 'badh furan', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawOpen: 'aad u furan', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsForward: 'wareegsan, hore u riixan', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRound: 'xoogaa wareegsan', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWideTight: 'ballaaran oo giigsan', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWide: 'ballaaran', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRelaxed: 'debecsan', // nieuw, nalezen // nagelezen AI 15 dec
+    cueHigh: 'sare', // nieuw, nalezen // nagelezen AI 15 dec
+    cueMid: 'dhexda', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLow: 'hoose', // nieuw, nalezen // nagelezen AI 15 dec
+    cueFront: 'hore', // nieuw, nalezen // nagelezen AI 15 dec
+    cueBack: 'gadaal', // nieuw, nalezen // nagelezen AI 15 dec
+    cueShort: 'gaaban', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLong: 'dheer', // nieuw, nalezen // nagelezen AI 15 dec
     // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
-    readEasyTitle: "Si fudud ma ugu akhridaa luqaddaada?", // nieuw, nalezen
-    readEasyHint: "Haddii kale, wax badan ayaad ku maqli doontaa luqaddaada.", // nieuw, nalezen
-    readEasyYes: "Haa, si fudud ayaan wax u akhriyaa", // nieuw, nalezen
-    readEasyNo: "Maya, ii akhri", // nieuw, nalezen
+    readEasyTitle: "Si fudud ma ugu akhridaa luqaddaada?", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyHint: "Haddii kale, wax badan ayaad ku maqli doontaa luqaddaada.", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyYes: "Haa, si fudud ayaan wax u akhriyaa", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyNo: "Maya, ii akhri", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -678,7 +678,7 @@ const lang: HelpLanguageSource = {
     'w.scanner': "iskaanarka", // nieuw, nalezen // nagelezen AI 28 nov
     's.things.1': "Kartoonka saar baaleetka.", // nieuw, nalezen // nagelezen AI 28 nov
     's.things.2': "Xaggee ayuu iskaanarku yaal?", // nieuw, nalezen // nagelezen AI 28 nov
-    's.things.3': "Forklift-ku wuu imanayaa.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    's.things.3': "Forklift-ku wuu imanayaa.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.directions': "Jihooyinka iyo falalka", // nieuw, nalezen // nagelezen AI 28 nov
     'w.links': "bidix", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rechts': "midig", // nieuw, nalezen // nagelezen AI 28 nov
@@ -752,11 +752,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': "Isku day uun, waa fudud tahay.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.notyet.a': "Marka hore ma i tusi kartaa sida loo sameeyo?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.things.q': "Xaggee kartoonku aadayaa?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.things.a': "Kartoonku wuxuu aadayaa baaleetka dushiisa.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.q': "Ma bidix baa mise waa midig?", // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.a': "Waa midig, khaanadaha agtooda.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.things.a': "Kartoonku wuxuu aadayaa baaleetka dushiisa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.q': "Ma bidix baa mise waa midig?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.a': "Waa midig, khaanadaha agtooda.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.shift.q': "Goorma ayuu wareeggaaga shaqadu bilaabmayaa?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.shift.a': "Wareeggayga shaqadu wuxuu bilaabmayaa berri saacadda toddobada.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.shift.a': "Wareeggayga shaqadu wuxuu bilaabmayaa berri saacadda toddobada.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.sick.q': "Ma xanuunsan tahay?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.sick.a': "Haa, maanta guriga ayaan joogayaa.", // nieuw, nalezen // nagelezen AI 28 nov
     // Emergency phrases (phrasebook only)
@@ -774,7 +774,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "Shaygani waa maqan yahay. Boosku waa madhan yahay.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "Istiikarka waa in kartoonka lagu dhejiyaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "Waa goobtee?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "Waa marinka saddex, booska laba iyo toban.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.picking.a': "Waa marinka saddex, booska laba iyo toban.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.loading': "Raridda iyo dejinta", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "gaariga xamuulka", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "darawalka", // nieuw, nalezen // nagelezen AI 28 nov
@@ -836,7 +836,7 @@ const lang: HelpLanguageSource = {
     's.wound.2': "Waa goos yar. Nabarka cadaadi.", // nieuw, nalezen // nagelezen AI 28 nov
     's.wound.3': "Xaggee ayuu ku yaal qubeyska indhaha?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.wound.q': "Saaxiibkayga shaqada wuu suuxi gaadhay.", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.wound.a': "Wax yar ha jiifo. Caawimaad ayaan keenayaa.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    'c.wound.a': "Wax yar ha jiifo. Caawimaad ayaan keenayaa.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.callhelp': "Wicidda 112", // nieuw, nalezen // nagelezen AI 28 nov
     'w.hulpdiensten': "adeegyada degdegga (ambalaaska, dab-demiska, booliska)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.straatnaam': "magaca waddada", // nieuw, nalezen // nagelezen AI 28 nov
@@ -850,30 +850,30 @@ const lang: HelpLanguageSource = {
     'c.callhelp.q': "Ma ka jawaabayaa marka aad la hadasho?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "Maya. Ma jawaabayo.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'l.lift': "Kor u qaadid ammaan ah", // nieuw, nalezen
-    'w.knieen': "jilbaha", // nieuw, nalezen
-    'w.buigen': "laablaabid (qalloocin)", // nieuw, nalezen
-    'w.rechtop': "toosan (dhabarka oo toosan)", // nieuw, nalezen
-    'w.dichtbij': "dhow (agtaada)", // nieuw, nalezen
-    'w.hulpmiddel': "qalabka caawimada (gaari-gacan ama wiish qabta shaqada culus)", // nieuw, nalezen
-    'w.tegelijk': "isku mar", // nieuw, nalezen
-    's.lift.1': "Jilbaha laab. Dhabarka toos u hay.", // nieuw, nalezen
-    's.lift.2': "Kartoonka u hay meel u dhow jirkaaga.", // nieuw, nalezen
-    's.lift.3': "Kartoonkan aad buu u culus yahay. Wax yar ma i caawin kartaa?", // nieuw, nalezen
-    'c.lift.q': "Ma wada qaadnaa?", // nieuw, nalezen
-    'c.lift.a': "Haa. Saddex marka la yiraahdo isku mar ayaan qaadaynaa.", // nieuw, nalezen
-    'l.nearmiss': "U digid iyo soo sheegid", // nieuw, nalezen
-    'w.onveilig': "aan ammaan ahayn", // nieuw, nalezen
-    'w.waarschuwen': "u digid", // nieuw, nalezen
-    'w.bijnaongeluk': "shilka ku dhowaaday (wax xun baa ku sigtay, cidna ma dhaawacmin)", // nieuw, nalezen
-    'w.snoer': "fiilada (xadhigga korontada ee mashiin ama nal)", // nieuw, nalezen
-    'w.plas': "balliga (biyo ama saliid dhulka yaal)", // nieuw, nalezen
-    'w.omvallen': "dhicid (rogmasho)", // nieuw, nalezen
-    's.nearmiss.1': "Iska jir, fiilo ayaa dhulka taal.", // nieuw, nalezen
-    's.nearmiss.2': "Tuuladaasi waxay ku dhowdahay inay dhacdo.", // nieuw, nalezen
-    's.nearmiss.3': "Waxaan rabaa inaan soo sheego shil ku dhowaaday.", // nieuw, nalezen
-    'c.nearmiss.q': "Qof ma dhaawacmay?", // nieuw, nalezen
-    'c.nearmiss.a': "Maya, laakiin wax xun baa ku sigtay.", // nieuw, nalezen
+    'l.lift': "Kor u qaadid ammaan ah", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knieen': "jilbaha", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.buigen': "laablaabid (qalloocin)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtop': "toosan (dhabarka oo toosan)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dichtbij': "dhow (agtaada)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hulpmiddel': "qalabka caawimada (gaari-gacan ama wiish qabta shaqada culus)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tegelijk': "isku mar", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.1': "Jilbaha laab. Dhabarka toos u hay.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.2': "Kartoonka u hay meel u dhow jirkaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.3': "Kartoonkan aad buu u culus yahay. Wax yar ma i caawin kartaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.q': "Ma wada qaadnaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.a': "Haa. Saddex marka la yiraahdo isku mar ayaan qaadaynaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.nearmiss': "U digid iyo soo sheegid", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.onveilig': "aan ammaan ahayn", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarschuwen': "u digid", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bijnaongeluk': "shilka ku dhowaaday (wax xun baa ku sigtay, cidna ma dhaawacmin)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.snoer': "fiilada (xadhigga korontada ee mashiin ama nal)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.plas': "balliga (biyo ama saliid dhulka yaal)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omvallen': "dhicid (rogmasho)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.1': "Iska jir, fiilo ayaa dhulka taal.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.2': "Tuuladaasi waxay ku dhowdahay inay dhacdo.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.3': "Waxaan rabaa inaan soo sheego shil ku dhowaaday.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.q': "Qof ma dhaawacmay?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a': "Maya, laakiin wax xun baa ku sigtay.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.roster': "Jadwalkaaga shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "jadwalka toddobaadka (cidda shaqaynaysa iyo goorta toddobaadkan)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "app-ka jadwalka (wareegyadaada shaqada taleefankaaga)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -897,7 +897,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "Maanta ma bixi karaa saacad ka hor?", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "Lix maalmood oo isku xigta ayaan shaqeeyay.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "Goorma ayay tahay nasashadaada qadada?", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "Nasashadayda qadadu waa saacadda laba iyo tobanka. Nus saac ayaan haystaa.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.breaks.a': "Nasashadayda qadadu waa saacadda laba iyo tobanka. Nus saac ayaan haystaa.", // nieuw, nalezen // nagelezen AI 15 dec
     // eight new lessons (26 November 2026).
     'l.firstweeks': "Toddobaadyadaada ugu horreeya", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "wareegga tusidda (qof ayaa ku tusa dhismaha oo dhan)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -924,87 +924,87 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "Wax yar ma kaxayn kartaa reachtruck-ga?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "Maya, layguma oggola. Tababar uma lihi.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "(Ku celi) aasaaska", // nieuw, nalezen
-    'l.pronouns': "aniga, adiga, annaga, iyaga", // nieuw, nalezen
-    'w.ik': "aniga", // nieuw, nalezen
-    'w.jij': "adiga (sidoo kale: je)", // nieuw, nalezen
-    'w.wij': "annaga (sidoo kale: we)", // nieuw, nalezen
-    'w.ze': "iyaga (sidoo kale: ze)", // nieuw, nalezen
-    's.pronouns.1': "Waxaan ahay Jada. Adigu yaad tahay?", // nieuw, nalezen
-    's.pronouns.2': "Waxaan nahay saaxiibbo shaqo.", // nieuw, nalezen
-    's.pronouns.3': "Iyagu way i caawiyaan.", // nieuw, nalezen
-    'c.pronouns.q': "Ma cusub yihiin?", // nieuw, nalezen
-    'c.pronouns.a': "Haa. Annagaa caawinayna.", // nieuw, nalezen
-    'l.haveandbe': "Waxaan ahay, waxaan haystaa", // nieuw, nalezen
-    'w.ikben': "waxaan ahay (ka yimid zijn: ahaan)", // nieuw, nalezen
-    'w.ikheb': "waxaan haystaa (ka yimid hebben: haysasho)", // nieuw, nalezen
-    'w.niet': "ma, maya (diidmo)", // nieuw, nalezen
-    'w.geen': "ma jiro, ma haysto (shay hortiis: geen tijd = waqti ma haysto)", // nieuw, nalezen
-    's.haveandbe.1': "Waqti ma haysto.", // nieuw, nalezen
-    's.haveandbe.2': "Aniga ma ihi madaxa.", // nieuw, nalezen
-    's.haveandbe.3': "Hadda ayaan bilaabay. Weli buddy ma haysto.", // nieuw, nalezen
-    'c.haveandbe.q': "Wax yar oo waqti ah ma haysaa?", // nieuw, nalezen
-    'c.haveandbe.a': "Maya, raali ahow. Hadda waqti ma hayo.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.onetofour': "Kow ilaa afar", // nieuw, nalezen
-    'w.een': "kow (1)", // nieuw, nalezen
-    'w.twee': "laba (2)", // nieuw, nalezen
-    'w.drie': "saddex (3)", // nieuw, nalezen
-    'w.vier': "afar (4)", // nieuw, nalezen
-    's.onetofour.1': "Laba saaxiib shaqo ayaan leeyahay.", // nieuw, nalezen
-    's.onetofour.2': "Hal madax ayaan leenahay.", // nieuw, nalezen
-    's.onetofour.3': "Kow, laba, saddex, afar: waa sax.", // nieuw, nalezen
-    'c.onetofour.q': "Ma saddex baad tihiin?", // nieuw, nalezen
-    'c.onetofour.a': "Maya, afar baan nahay.", // nieuw, nalezen
-    'l.mustcan': "Waa inaan, waan awoodaa", // nieuw, nalezen
-    'w.ikmoet': "waa inaan (ka yimid moeten)", // nieuw, nalezen
-    'w.ikkan': "waan awoodaa (ka yimid kunnen)", // nieuw, nalezen
-    'w.ikwil': "waan rabaa (ka yimid willen)", // nieuw, nalezen
-    'w.ikmag': "waa la ii oggol yahay (ka yimid mogen)", // nieuw, nalezen
-    's.mustcan.1': "Waa inaan musqusha aadaa.", // nieuw, nalezen
-    's.mustcan.2': "Ma heli karo.", // nieuw, nalezen
-    's.mustcan.3': "Waan rabaa inaan caawiyo. Ma la ii oggol yahay?", // nieuw, nalezen
-    'c.mustcan.q': "Ma i caawin kartaa?", // nieuw, nalezen
-    'c.mustcan.a': "Haa, waan awoodaa. Maxaan sameeyaa?", // nieuw, nalezen
-    'l.fivetoeight': "Shan ilaa siddeed", // nieuw, nalezen
-    'w.vijf': "shan (5)", // nieuw, nalezen
-    'w.zes': "lix (6)", // nieuw, nalezen
-    'w.zeven': "toddoba (7)", // nieuw, nalezen
-    'w.acht': "siddeed (8)", // nieuw, nalezen
-    's.fivetoeight.1': "Waxaan bilaabaa saacadda toddobada.", // nieuw, nalezen
-    's.fivetoeight.2': "Lix iyo laba waa siddeed.", // nieuw, nalezen
-    's.fivetoeight.3': "Shan jeer oo kale.", // nieuw, nalezen
-    'c.fivetoeight.q': "Immisa saaxiib shaqo ayaa maanta jooga?", // nieuw, nalezen
-    'c.fivetoeight.a': "Waxaan nahay siddeed: toddoba saaxiib shaqo iyo aniga.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.ninetotwelve': "Sagaal ilaa laba iyo toban", // nieuw, nalezen
-    'w.negen': "sagaal (9)", // nieuw, nalezen
-    'w.tien': "toban (10)", // nieuw, nalezen
-    'w.elf': "kow iyo toban (11)", // nieuw, nalezen
-    'w.twaalf': "laba iyo toban (12)", // nieuw, nalezen
-    's.ninetotwelve.1': "Saacadda laba iyo tobanka halkan ayaan joogaa.", // nieuw, nalezen
-    's.ninetotwelve.2': "Kow iyo toban mise laba iyo toban? Mar kale fadlan.", // nieuw, nalezen
-    's.ninetotwelve.3': "Toban baan nahay.", // nieuw, nalezen
-    'c.ninetotwelve.q': "Ma saacadda tobanka ayaad bilaabaysaa?", // nieuw, nalezen
-    'c.ninetotwelve.a': "Maya, waxaan bilaabayaa saacadda sagaalka.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.fourteen': "Afar iyo toban ilaa siddeed iyo toban", // nieuw, nalezen
-    'w.veertien': "afar iyo toban (14)", // nieuw, nalezen
-    'w.vijftien': "shan iyo toban (15)", // nieuw, nalezen
-    'w.zestien': "lix iyo toban (16)", // nieuw, nalezen
-    'w.achttien': "siddeed iyo toban (18)", // nieuw, nalezen
-    's.fourteen.1': "Shan iyo toban saacadood ayaan shaqeeyaa.", // nieuw, nalezen
-    's.fourteen.2': "Maya, lix iyo toban maaha: afar iyo toban.", // nieuw, nalezen
-    's.fourteen.3': "Waxaan nahay lix iyo toban saaxiib shaqo.", // nieuw, nalezen
-    'c.fourteen.q': "Immisa jir baad tahay?", // nieuw, nalezen
-    'c.fourteen.a': "Waxaan ahay siddeed iyo toban jir.", // nieuw, nalezen
-    'l.twenty': "Labaatan, badan, ka badan", // nieuw, nalezen
-    'w.negentien': "sagaal iyo toban (19)", // nieuw, nalezen
-    'w.twintig': "labaatan (20)", // nieuw, nalezen
-    'w.veel': "badan", // nieuw, nalezen
-    'w.meerdan': "ka badan", // nieuw, nalezen
-    's.twenty.1': "Labaatan waa ka badan toban.", // nieuw, nalezen
-    's.twenty.2': "Su’aalo badan ayaan qabaa.", // nieuw, nalezen
-    's.twenty.3': "Waxaan ahay sagaal iyo toban jir, ma ihi labaatan.", // nieuw, nalezen
-    'c.twenty.q': "Ma shaqo badan baa?", // nieuw, nalezen
-    'c.twenty.a': "Haa, badan. Laakiin ma adka.", // nieuw, nalezen
+    'u.basis': "(Ku celi) aasaaska", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.pronouns': "aniga, adiga, annaga, iyaga", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ik': "aniga", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.jij': "adiga (sidoo kale: je)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wij': "annaga (sidoo kale: we)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ze': "iyaga (sidoo kale: ze)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.1': "Waxaan ahay Jada. Adigu yaad tahay?", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.2': "Waxaan nahay saaxiibbo shaqo.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.3': "Iyagu way i caawiyaan.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.q': "Ma cusub yihiin?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.a': "Haa. Annagaa caawinayna.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.haveandbe': "Waxaan ahay, waxaan haystaa", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikben': "waxaan ahay (ka yimid zijn: ahaan)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikheb': "waxaan haystaa (ka yimid hebben: haysasho)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.niet': "ma, maya (diidmo)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geen': "ma jiro, ma haysto (shay hortiis: geen tijd = waqti ma haysto)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.1': "Waqti ma haysto.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.2': "Aniga ma ihi madaxa.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.3': "Hadda ayaan bilaabay. Weli buddy ma haysto.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.q': "Wax yar oo waqti ah ma haysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a': "Maya, raali ahow. Hadda waqti ma hayo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.onetofour': "Kow ilaa afar", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.een': "kow (1)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twee': "laba (2)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.drie': "saddex (3)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vier': "afar (4)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.1': "Laba saaxiib shaqo ayaan leeyahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.2': "Hal madax ayaan leenahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.3': "Kow, laba, saddex, afar: waa sax.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.q': "Ma saddex baad tihiin?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a': "Maya, afar baan nahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.mustcan': "Waa inaan, waan awoodaa", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmoet': "waa inaan (ka yimid moeten)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikkan': "waan awoodaa (ka yimid kunnen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikwil': "waan rabaa (ka yimid willen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmag': "waa la ii oggol yahay (ka yimid mogen)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.1': "Waa inaan musqusha aadaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.2': "Ma heli karo.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.3': "Waan rabaa inaan caawiyo. Ma la ii oggol yahay?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.q': "Ma i caawin kartaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a': "Haa, waan awoodaa. Maxaan sameeyaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fivetoeight': "Shan ilaa siddeed", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijf': "shan (5)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zes': "lix (6)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zeven': "toddoba (7)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.acht': "siddeed (8)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.1': "Waxaan bilaabaa saacadda toddobada.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.2': "Lix iyo laba waa siddeed.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.3': "Shan jeer oo kale.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.q': "Immisa saaxiib shaqo ayaa maanta jooga?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a': "Waxaan nahay siddeed: toddoba saaxiib shaqo iyo aniga.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.ninetotwelve': "Sagaal ilaa laba iyo toban", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negen': "sagaal (9)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tien': "toban (10)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.elf': "kow iyo toban (11)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twaalf': "laba iyo toban (12)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.1': "Saacadda laba iyo tobanka halkan ayaan joogaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.2': "Kow iyo toban mise laba iyo toban? Mar kale fadlan.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.3': "Toban baan nahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.q': "Ma saacadda tobanka ayaad bilaabaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a': "Maya, waxaan bilaabayaa saacadda sagaalka.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fourteen': "Afar iyo toban ilaa siddeed iyo toban", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veertien': "afar iyo toban (14)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijftien': "shan iyo toban (15)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zestien': "lix iyo toban (16)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.achttien': "siddeed iyo toban (18)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.1': "Shan iyo toban saacadood ayaan shaqeeyaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.2': "Maya, lix iyo toban maaha: afar iyo toban.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.3': "Waxaan nahay lix iyo toban saaxiib shaqo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.q': "Immisa jir baad tahay?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a': "Waxaan ahay siddeed iyo toban jir.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.twenty': "Labaatan, badan, ka badan", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negentien': "sagaal iyo toban (19)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twintig': "labaatan (20)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veel': "badan", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meerdan': "ka badan", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.1': "Labaatan waa ka badan toban.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.2': "Su’aalo badan ayaan qabaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.3': "Waxaan ahay sagaal iyo toban jir, ma ihi labaatan.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.q': "Ma shaqo badan baa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a': "Haa, badan. Laakiin ma adka.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

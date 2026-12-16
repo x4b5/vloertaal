@@ -31,9 +31,9 @@ export const ti: Gloss = {
     "be.c.speakup.o1": { m: "ንብጻይካ እንታይ ከም ዘሸግረካ ንገሮ።", f: "ንብጻይኪ እንታይ ከም ዘሸግረኪ ንገርዮ።" }, // = c.speakup.o1
     "be.c.speakup.o2": { m: "ስቕ በል እሞ ቀስ ብቐስ ዝያዳ ተቖጥዕ።", f: "ስቕ በሊ እሞ ቀስ ብቐስ ዝያዳ ተቖጥዒ።", x: "ስቕ በሉ እሞ ቀስ ብቐስ ዝያዳ ተቖጥዑ።" }, // = c.speakup.o2
     "be.c.speakup.o3": { m: "ብዛዕባኡ ንኹሎም ካልኦት ብጾት ስራሕ ኣማርር።", f: "ብዛዕባኡ ንኹሎም ካልኦት ብጾት ስራሕ ኣማርሪ።", x: "ብዛዕባኡ ንኹሎም ካልኦት ብጾት ስራሕ ኣማርሩ።" }, // = c.speakup.o3
-    "be.c.speakup.w": "ኣብ ፍላንደርስ ሰባት ብዙሕ ግዜ ብጥንቃቐ፡ ኣብ ህድእ ዝበለ እዋን ይብልዎ፡ ግን ይብልዎ እዮም። ኣቐዲምካን ብህድኣትን ምባሉ ዝምድና ጽቡቕ ይገብሮ።", // nieuw, nalezen
+    "be.c.speakup.w": "ኣብ ፍላንደርስ ሰባት ብዙሕ ግዜ ብጥንቃቐ፡ ኣብ ህድእ ዝበለ እዋን ይብልዎ፡ ግን ይብልዎ እዮም። ኣቐዲሙን ብህድኣትን ምባሉ ዝምድና ጽቡቕ ይገብሮ።", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.task": { m: "ምስ ወዳእካ ንገር፡ ንጹር እንተ ዘይኮይኑ ሕተት", f: "ምስ ወዳእኪ ንገሪ፡ ንጹር እንተ ዘይኮይኑ ሕተቲ", x: "ምስ ወዳእኩም ንገሩ፡ ንጹር እንተ ዘይኮይኑ ሕተቱ" }, // = c.task
-    "be.c.task.b": "ተቖጻጻሪ ብዙሕ ግዜ ብውሑዳት ቃላት ዕማም ይህብ፡ ምስ ወዳእኩም ክትነግርዎ ድማ ይጽበ። ከይተረዳእኩም «ja» ምባል ብዙሕ ግዜ ናብ ጌጋ የብጽሕ። እንደገና ምሕታት፡ ወይ ክርእየኩም ምሕታት፡ ኣብዚ ልሙድ እዩ፡ ጸገም ስነ-ምግባር ኣይኮነን።", // nieuw, nalezen
+    "be.c.task.b": "ተቖጻጻሪ ብዙሕ ግዜ ብውሑዳት ቃላት ዕማም ይህብ፡ ምስ ወዳእኩም ክትነግርዎ ድማ ይጽበ። ከይተረዳእኩም «ja» ምባል ብዙሕ ግዜ ናብ ጌጋ የብጽሕ። እንደገና ምሕታት፡ ወይ ክርእየኩም ምሕታት፡ ኣብዚ ልሙድ እዩ፡ ጸገም ስነ-ምግባር ኣይኮነን።", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task.p": "ወዲአ! ሕጂ እንታይ ክገብር?", // = c.task.p
     "be.c.task.s": { m: "ተቖጻጻሪኻ ሓደ ዕማም ኣዝዩ ቀልጢፉ ይገልጸልካ። ፍርቁ ጥራይ ተረዲኡካ። እንታይ ትገብር?", f: "ተቖጻጻሪኺ ሓደ ዕማም ኣዝዩ ቀልጢፉ ይገልጸልኪ። ፍርቁ ጥራይ ተረዲኡኪ። እንታይ ትገብሪ?", x: "ተቖጻጻሪኹም ሓደ ዕማም ኣዝዩ ቀልጢፉ ይገልጸልኩም። ፍርቁ ጥራይ ተረዲኡኩም። እንታይ ትገብሩ?" }, // = c.task.s
     "be.c.task.o1": { m: "ደጊሙ ከርእየካ ሕተት።", f: "ደጊሙ ከርእየኪ ሕተቲ።", x: "ደጊሙ ከርእየኩም ሕተቱ።" }, // = c.task.o1
@@ -50,9 +50,9 @@ export const fa: Gloss = {
     "be.c.speakup.o1": "به همکار بگو چه چیزی اذیتت می‌کند.", // = c.speakup.o1
     "be.c.speakup.o2": "ساکت بمان و هر روز عصبانی‌تر شو.", // = c.speakup.o2
     "be.c.speakup.o3": "پیش همهٔ همکاران دیگر از او شکایت کن.", // = c.speakup.o3
-    "be.c.speakup.w": "در فلاندر مردم اغلب آن را با احتیاط و در یک لحظهٔ آرام می‌گویند، ولی می‌گویند. زود و آرام گفتنش رابطه را خوب نگه می‌دارد.", // nieuw, nalezen
+    "be.c.speakup.w": "در فلاندر مردم اغلب آن را با احتیاط و در یک لحظهٔ آرام می‌گویند، ولی می‌گویند. زود و آرام گفتنش رابطه را خوب نگه می‌دارد.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "وقتی تمام شد بگو، وقتی روشن نیست بپرس", // = c.task
-    "be.c.task.b": "سرپرست اغلب یک کار را با چند کلمه می‌گوید و انتظار دارد وقتی تمام شد به او بگویی. «ja» گفتن وقتی نفهمیده‌ای اغلب به اشتباه می‌رسد. دوباره پرسیدن، یا خواستن اینکه نشانت بدهند، اینجا عادی است و بی‌ادبی نیست.", // nieuw, nalezen
+    "be.c.task.b": "سرپرست اغلب یک کار را با چند کلمه می‌گوید و انتظار دارد وقتی تمام شد به او بگویی. «ja» گفتن وقتی نفهمیده‌ای اغلب باعث اشتباه می‌شود. دوباره پرسیدن، یا خواستن اینکه نشانت بدهند، اینجا عادی است و بی‌ادبی نیست.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     "be.c.task.p": "تمام شد! حالا چه کار کنم؟", // = c.task.p
     "be.c.task.s": "سرپرستت یک کار را خیلی تند توضیح می‌دهد. فقط نصفش را فهمیدی. چه کار می‌کنی؟", // = c.task.s
     "be.c.task.o1": "بخواه یک بار دیگر نشانت بدهد.", // = c.task.o1
@@ -69,9 +69,9 @@ export const prs: Gloss = {
     "be.c.speakup.o1": "به همکار بگویید که چه چیز شما را ناراحت می‌کند.", // = c.speakup.o1
     "be.c.speakup.o2": "خاموش بمانید و روز به روز قهرتر شوید.", // = c.speakup.o2
     "be.c.speakup.o3": "پیش همهٔ همکاران دیگر از او شکایت کنید.", // = c.speakup.o3
-    "be.c.speakup.w": "در فلاندر مردم اکثراً آن را با احتیاط و در یک لحظهٔ آرام می‌گویند، ولی می‌گویند. زود و آرام گفتن آن رابطه را خوب نگه می‌دارد.", // nieuw, nalezen
+    "be.c.speakup.w": "در فلاندر مردم اکثراً آن را با احتیاط و در یک لحظهٔ آرام می‌گویند، ولی می‌گویند. زود و آرام گفتن آن رابطه را خوب نگه می‌دارد.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task": "وقتی کار خلاص شد بگویید، وقتی واضح نیست بپرسید", // = c.task
-    "be.c.task.b": "سرپرست اکثراً یک کار را با چند کلمه می‌گوید و انتظار دارد وقتی تمام شد به او بگویید. «ja» گفتن وقتی نفهمیده‌اید اکثراً به اشتباه می‌کشد. دوباره پرسیدن، یا خواستن اینکه به شما نشان بدهند، اینجا عادی است و بی‌ادبی نیست.", // nieuw, nalezen
+    "be.c.task.b": "سرپرست اکثراً یک کار را با چند کلمه می‌گوید و انتظار دارد وقتی تمام شد به او بگویید. «ja» گفتن وقتی نفهمیده‌اید اکثراً به اشتباه می‌کشد. دوباره پرسیدن، یا خواستن اینکه به شما نشان بدهند، اینجا عادی است و بی‌ادبی نیست.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.task.p": "خلاص شد! حالا چه کار کنم؟", // = c.task.p
     "be.c.task.s": "سرپرست شما یک کار را خیلی تیز توضیح می‌دهد. شما فقط نیمه‌اش را فهمیدید. چه می‌کنید؟", // = c.task.s
     "be.c.task.o1": "بخواهید که یک بار دیگر نشان تان بدهد.", // = c.task.o1
@@ -253,20 +253,20 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.c.speakup": "Sheeg waxa ku dhibaya", // nieuw, nalezen
-    "be.c.speakup.b": "Halkan waa caadi oo waa la ixtiraamaa in si deggan loo sheego marka ay wax ku dhibayaan. Marka hore la hadal qofka laftiisa, waqti deggan. Isticmaal jumlado “ik” ah: “Ik vind het niet fijn dat ...”. Haddii aanay waxba tarin, la hadal madaxaaga.", // nieuw, nalezen
-    "be.c.speakup.p": "Wax baa i dhibaya. Wax yar ma wada hadli karnaa?", // nieuw, nalezen
-    "be.c.speakup.s": "Saaxiib shaqo ayaa had iyo jeer shaqada culus kuu dhaafa. Taasi way ku dhibaysaa. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.speakup.o1": "U sheeg saaxiibka shaqada waxa ku dhibaya.", // nieuw, nalezen
-    "be.c.speakup.o2": "Aamus, oo xanaaqaagu ha sii kordho.", // nieuw, nalezen
-    "be.c.speakup.o3": "Uga cabo isaga dhammaan saaxiibada shaqada kale.", // nieuw, nalezen
-    "be.c.speakup.w": "Flanders dadku inta badan si taxaddar leh ayay u sheegaan, waqti deggan, laakiin way sheegaan. In goor hore oo si deggan loo sheego ayaa xiriirka wanaagsan ku haysa.", // nieuw, nalezen
-    "be.c.task": "Sheeg marka ay dhammaato, weydii marka aanay cadayn", // nieuw, nalezen
-    "be.c.task.b": "Madaxu inta badan wuxuu hawl ku bixiyaa erayo kooban, wuxuuna filayaa inaad sheegto marka ay dhammaato. Inaad tidhaahdo “ja” adigoo aan fahmin inta badan waxay keentaa khaladaad. Mar kale weydiinta, ama codsashada in lagu tuso, halkan waa caadi, mana aha edeb darro.", // nieuw, nalezen
-    "be.c.task.p": "Waan dhammeeyay! Maxaan hadda sameeyaa?", // nieuw, nalezen
-    "be.c.task.s": "Madaxaagu hawl ayuu si aad u dhakhso ah u sharxayaa. Kala badh oo keliya ayaad fahantay. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.task.o1": "Codso in mar kale lagu tuso.", // nieuw, nalezen
-    "be.c.task.o2": "Ku bilow kala badhka aad fahantay.", // nieuw, nalezen
-    "be.c.task.o3": "Sug ilaa saaxiib shaqo uu sameeyo.", // nieuw, nalezen
-    "be.c.task.w": "Mar kale weydiintu waa caadi, waxayna qaadataa hal daqiiqo. Khalad saxiddiisu waxay qaadataa waqti aad u badan. Madaxda badankoodu waxay doorbidaan inay laba jeer ku tusaan.", // nieuw, nalezen
+    "be.c.speakup": "Sheeg waxa ku dhibaya", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.speakup.b": "Halkan waa caadi oo waa la ixtiraamaa in si deggan loo sheego marka ay wax ku dhibayaan. Marka hore la hadal qofka laftiisa, waqti deggan. Isticmaal jumlado “ik” ah: “Ik vind het niet fijn dat ...”. Haddii aanay waxba tarin, la hadal madaxaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.speakup.p": "Wax baa i dhibaya. Wax yar ma wada hadli karnaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.speakup.s": "Saaxiib shaqo ayaa had iyo jeer shaqada culus kuu dhaafa. Taasi way ku dhibaysaa. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.speakup.o1": "U sheeg saaxiibka shaqada waxa ku dhibaya.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.speakup.o2": "Aamus, oo xanaaqaagu ha sii kordho.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.speakup.o3": "Uga cabo isaga dhammaan saaxiibada shaqada kale.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.speakup.w": "Flanders dadku inta badan si taxaddar leh ayay u sheegaan, waqti deggan, laakiin way sheegaan. In goor hore oo si deggan loo sheego ayaa xiriirka wanaagsan ku haysa.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.task": "Sheeg marka ay dhammaato, weydii marka aanay cadayn", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.task.b": "Madaxu inta badan wuxuu hawl ku bixiyaa erayo kooban, wuxuuna filayaa inaad sheegto marka ay dhammaato. Inaad tidhaahdo “ja” adigoo aan fahmin inta badan waxay keentaa khaladaad. Mar kale weydiinta, ama codsashada in lagu tuso, halkan waa caadi, mana aha edeb darro.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.task.p": "Waan dhammeeyay! Maxaan hadda sameeyaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.task.s": "Madaxaagu hawl ayuu si aad u dhakhso ah u sharxayaa. Kala badh oo keliya ayaad fahantay. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.task.o1": "Codso in mar kale lagu tuso.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.task.o2": "Ku bilow kala badhka aad fahantay.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.task.o3": "Sug ilaa saaxiib shaqo uu sameeyo.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.task.w": "Mar kale weydiintu waa caadi, waxayna qaadataa hal daqiiqo. Khalad saxiddiisu waxay qaadataa waqti aad u badan. Madaxda badankoodu waxay doorbidaan inay laba jeer ku tusaan.", // nieuw, nalezen // nagelezen AI 15 dec
 };

@@ -37,93 +37,93 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    'be.l.bsn': { m: 'ቁጽሪ ሃገራዊ መዝገብካን ወረቓቕትካን', f: 'ቁጽሪ ሃገራዊ መዝገብኪን ወረቓቕትኪን' }, // nieuw, nalezen
-    'be.w.bsn': "ቁጽሪ ሃገራዊ መዝገብ (ቁጽርኹም ኣብ ቤልጅዩም)", // nieuw, nalezen
+    'be.l.bsn': { m: 'ቁጽሪ ሃገራዊ መዝገብካን ወረቓቕትካን', f: 'ቁጽሪ ሃገራዊ መዝገብኪን ወረቓቕትኪን' }, // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.bsn': "ቁጽሪ ሃገራዊ መዝገብ (ቁጽርኹም ኣብ ቤልጅዩም)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.identiteitsbewijs': 'ወረቐት መንበሪ (ንዘይቤልጅዩማውያን)', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.w.zorgverzekering': "ፈንድ መድሕን ጥዕና (mutualiteit)", // nieuw, nalezen
+    'be.w.zorgverzekering': "ፈንድ መድሕን ጥዕና (mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.s.bsn.3': 'ብitsme ወይ ብeID እኣቱ።', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.bsn.q': 'ወረቐት መንበሪኹም ክርኢ እኽእል ዶ?', // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.bsn.a': "እወ፡ እንሆ። ቁጽሪ ሃገራዊ መዝገበይ ኣብኡ ኣሎ።", // nieuw, nalezen
-    'be.w.borg': "ውሕስነት ክራይ (huurwaarborg)", // nieuw, nalezen
-    'be.w.inhouden': "ምቕናስ (ካብ ደሞዝ)", // nieuw, nalezen
-    'be.s.housing.2': "ውሕስነት ክራይ ይምለሰለይ ዶ?", // nieuw, nalezen
-    'be.c.housing.q': "ክራይ ካብ ደሞዝኩም ክንቕንሶ ኢና።", // nieuw, nalezen
-    'be.c.bsn': "ቁጽሪ ሃገራዊ መዝገብኩም ሓልዉ", // nieuw, nalezen
+    'be.c.bsn.q': 'ወረቐት መንበሪኹም ክርኢ እኽእል ዶ?', // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.a': "እወ፡ እንሆ። ቁጽሪ ሃገራዊ መዝገበይ ኣብኡ ኣሎ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.borg': "ውሕስነት ክራይ (huurwaarborg)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.inhouden': "ምቕናስ (ካብ ደሞዝ)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.housing.2': "ውሕስነት ክራይ ይምለሰለይ ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.q': "ክራይ ካብ ደሞዝኩም ክንቕንሶ ኢና።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn': "ቁጽሪ ሃገራዊ መዝገብኩም (rijksregisternummer) ሓልዉ", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'be.c.bsn.b': 'ኣብ ቤልጅዩም ክትነብሩ መጺእኩም ዶ? ሽዑ ኣብ gemeente ናይ ኣድራሻኹም ትምዝገቡ። ወረቐት ትረኽቡ፡ ንቤልጅዩማውያን መንነት ወረቐት (eID)፡ ንኻልኦት ወረቐት መንበሪ (verblijfskaart)። ኣብኡ ቁጽሪ ሃገራዊ መዝገብኩም (rijksregisternummer) ኣሎ። ገና ኣብ መዝገብ የለኹምን? ሽዑ bisnummer ትረኽቡ። ንምስራሕ እቲ ቁጽሪ የድልየኩም፡ ኣስራሒኹም ይሓትቶ። ነቲ ወረቐት ባዕሉ ንኣስራሒኹም ፈጺምኩም ኣይትሃቡ። ገዛ ትቕይሩ ዶ? ኣብ ውሽጢ 8 መዓልታት ስራሕ ንgemeente ሓብሩ። ናብ ናይ መንግስቲ መርበብ ብitsme ወይ ብeID ትኣትዉ፡ ኮድኩም ንዝኾነ ሰብ ፈጺምኩም ኣይትሃቡ። ቀልጢፍኩም ኣብ ziekenfonds (ፈንድ መድሕን ጥዕና) ተጸንበሩ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.bsn.p': "ስለምንታይ ቁጽሪ ሃገራዊ መዝገበይ የድልየኩም?", // nieuw, nalezen
+    'be.c.bsn.p': "ስለምንታይ ቁጽሪ ሃገራዊ መዝገበይ የድልየኩም?", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.bsn.s': 'ዘይትፈልጥዎ ሰብ ብWhatsApp ስራሕ ይህበኩም። ስእሊ ወረቐት መንበሪኹምን ኮድ itsmeኹምን ይሓተኩም። እንታይ ትገብሩ?', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.bsn.o1': "ኮድ itsme ፈጺምኩም ኣይትሃቡ። ቅድም መን ምዃኑ ኣረጋግጹ።", // nieuw, nalezen
-    'be.c.bsn.o2': "ነቲ ስራሕ ንምርካብ ኩሉ ቀልጢፍኩም ስደዱ።", // nieuw, nalezen
+    'be.c.bsn.o1': "ኮድ itsme ፈጺምኩም ኣይትሃቡ። ቅድም መን ምዃኑ ኣረጋግጹ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o2': "ነቲ ስራሕ ንምርካብ ኩሉ ቀልጢፍኩም ስደዱ።", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.bsn.o3': 'ስእሊ ወረቐት መንበሪ ጥራይ ስደዱ፡ ኮድ itsme ኣይኮነን።', // nieuw, nalezen // nagelezen AI ronde 3
     'be.c.bsn.w': 'ብitsmeኹም ወይ ብቕዳሕ ወረቐትኩም፡ ካልኦት ሰባት ስምኩም ክጥቀሙ ይኽእሉ፡ ንኣብነት ንልቓሕ ወይ ሓገዝ። ሓቀኛ ኣስራሒ ቁጽሪ ሃገራዊ መዝገብኩም የድልዮ፡ ኮድ itsme ግን ፈጺሙ ኣየድልዮን።', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.housing': "ካብ ኣስራሒ ዝወሃብ መንበሪ", // nieuw, nalezen
-    'be.c.housing.b': "ኣስራሒኹም ወይ interimkantoor መንበሪ የዳልወልኩም ዶ? ሽዑ ውዕል ክራይ ካብ ውዕል ስራሕ ተፈልዩ ክኸውን ኣለዎ። ብጽሑፍ ውዕል ክራይን ናይ ዝኸፈልኩምዎ መረጋገጺን ሕተቱ። ኣስራሒኹም ሕጊ እንተ ፈቒዱ ጥራይ ካብ ደሞዝኩም ገንዘብ ክቕንስ ይኽእል፡ ኣብ loonbrief ተቖጻጸሩ። ኣብ ፍላንደርስ ውሕስነት ክራይ (huurwaarborg) ዝበዝሐ 3 ኣዋርሕ ክራይ እዩ፡ ኣብ ብስምኩም ዝተዓጸወ ሕሳብ ባንኪ። ክትወጹ ከለኹም ትረኽብዎ፡ ሓቀኛ ጉድኣት ተቐኒሱ። ኣድራሻኹም ኣብ gemeente ኣመዝግቡ። ዘይውሑስ መንበሪ፡ ምፍርራሕ ወይ ዘይፍትሓዊ ወጻኢታት? CAW ብናጻ ይሕግዝ። ስራሕኩም ይውዳእ ዶ? ቅድሚ ካብ ገዛኹም ምውጻእ ምኽሪ ሕተቱ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተቱ።", // nieuw, nalezen
-    'be.c.housing.p': "ከም ዝኸፈልኩ መረጋገጺ ክረክብ ይኽእል ዶ?", // nieuw, nalezen
-    'be.c.housing.s': "ስራሕኩም ይውዳእ። interimkantoor ይብል፡ «ጽባሕ ካብቲ ገዛ ክትወጹ ኣለኩም»። እንታይ ትገብሩ?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.housing.o1': "ቅድም ካብ justitiehuis ወይ ማሕበር ሰራሕተኛታት ምኽሪ ሕተቱ።", // nieuw, nalezen
-    'be.c.housing.o2': "ብኡንብኡ ውጹ፡ ውሕስነትኩም ድማ ረስዑ።", // nieuw, nalezen
-    'be.c.housing.o3': "ጽንሑ፡ ንinterimkantoor ድማ ምምላስ ኣቋርጹ።", // nieuw, nalezen
-    'be.c.housing.w': "ውዕል ክራይ ካብ ስራሕኩም ዝተፈልየ ናቱ ሕግታት ኣለዎ። ክንደይ ግዜ ክትጸንሑ ከም ትኽእሉ ይነግር። ናጻ ምኽሪ መሰልኩም ንምፍላጥ ይሕግዝ፡ ብዛዕባ ውሕስነት እውን።", // nieuw, nalezen
+    'be.c.housing': "ካብ ኣስራሒ ዝወሃብ መንበሪ", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.b': "ኣስራሒኹም ወይ interimkantoor መንበሪ የዳልወልኩም ዶ? ሽዑ ውዕል ክራይ ካብ ውዕል ስራሕ ተፈልዩ ክኸውን ኣለዎ። ብጽሑፍ ውዕል ክራይን ናይ ዝኸፈልኩምዎ መረጋገጺን ሕተቱ። ኣስራሒኹም ሕጊ እንተ ፈቒዱ ጥራይ ካብ ደሞዝኩም ገንዘብ ክቕንስ ይኽእል፡ ኣብ loonbrief ተቖጻጸሩ። ኣብ ፍላንደርስ ውሕስነት ክራይ (huurwaarborg) ዝበዝሐ 3 ኣዋርሕ ክራይ እዩ፡ ኣብ ብስምኩም ዝተዓጸወ ሕሳብ ባንኪ። ክትወጹ ከለኹም ትረኽብዎ፡ ሓቀኛ ጉድኣት ተቐኒሱ። ኣድራሻኹም ኣብ gemeente ኣመዝግቡ። ዘይውሑስ መንበሪ፡ ምፍርራሕ ወይ ዘይፍትሓዊ ወጻኢታት? CAW ብናጻ ይሕግዝ። ስራሕኩም ይውዳእ ዶ? ቅድሚ ካብ ገዛኹም ምውጻእ ምኽሪ ሕተቱ። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንማሕበር ሰራሕተኛታት፡ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ወይ ንPayoke ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.p': "ከም ዝኸፈልኩ መረጋገጺ ክረክብ እኽእል ዶ?", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.housing.s': "ስራሕኩም ይውዳእ። interimkantoor ይብል፡ «ጽባሕ ካብቲ ገዛ ክትወጹ ኣለኩም»። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o1': "ቅድም ካብ justitiehuis ወይ ማሕበር ሰራሕተኛታት ምኽሪ ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o2': "ብኡንብኡ ውጹ፡ ውሕስነትኩም ድማ ረስዑ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o3': "ጽንሑ፡ ንinterimkantoor ድማ ምምላስ ኣቋርጹ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.w': "ውዕል ክራይ ካብ ስራሕኩም ዝተፈልየ ናቱ ሕግታት ኣለዎ። ክንደይ ግዜ ክትጸንሑ ከም ትኽእሉ ይነግር። ናጻ ምኽሪ መሰልኩም ንምፍላጥ ይሕግዝ፡ ብዛዕባ ውሕስነት እውን።", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fa: Gloss = {
-    'be.l.bsn': "شمارهٔ ثبت ملی و مدارک تو", // nieuw, nalezen
-    'be.w.bsn': "شمارهٔ ثبت ملی (شمارهٔ تو در بلژیک)", // nieuw, nalezen
-    'be.w.identiteitsbewijs': "کارت اقامت (برای کسانی که بلژیکی نیستند)", // nieuw, nalezen
-    'be.w.zorgverzekering': "صندوق بیمهٔ درمانی (mutualiteit)", // nieuw, nalezen
-    'be.s.bsn.3': "با itsme یا با eID خودم وارد می‌شوم.", // nieuw, nalezen
-    'be.c.bsn.q': "می‌توانم کارت اقامتت را ببینم؟", // nieuw, nalezen
-    'be.c.bsn.a': "بله، بفرمایید. شمارهٔ ثبت ملی‌ام رویش است.", // nieuw, nalezen
-    'be.w.borg': "ودیعهٔ اجاره (huurwaarborg)", // nieuw, nalezen
-    'be.w.inhouden': "کم کردن (از حقوق)", // nieuw, nalezen
-    'be.s.housing.2': "ودیعهٔ اجاره را پس می‌گیرم؟", // nieuw, nalezen
-    'be.c.housing.q': "اجاره را از حقوقت کم می‌کنیم.", // nieuw, nalezen
-    'be.c.bsn': "شمارهٔ ثبت ملی‌ات: مراقبش باش", // nieuw, nalezen
-    'be.c.bsn.b': "برای زندگی به بلژیک آمده‌ای؟ پس در شهرداری (gemeente) محل نشانی‌ات ثبت‌نام می‌کنی. یک کارت می‌گیری: کارت شناسایی (eID) برای بلژیکی‌ها، کارت اقامت (verblijfskaart) برای دیگران. روی آن شمارهٔ ثبت ملی‌ات (rijksregisternummer) است. هنوز در ثبت نیستی؟ پس یک bisnummer می‌گیری. این شماره را برای کار لازم داری: کارفرما آن را می‌خواهد. خود کارت را هرگز به کارفرما نده. اسباب‌کشی می‌کنی؟ ظرف 8 روز کاری به شهرداری خبر بده. با itsme یا eID وارد سایت‌های دولتی می‌شوی: کدهایت را هرگز به کسی نده. زود عضو یک ziekenfonds (صندوق بیمهٔ درمانی) شو. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen
-    'be.c.bsn.p': "چرا شمارهٔ ثبت ملی مرا لازم دارید؟", // nieuw, nalezen
-    'be.c.bsn.s': "کسی که نمی‌شناسی در واتس‌اپ به تو کار پیشنهاد می‌کند. عکس کارت اقامت و کد itsme‌ات را می‌خواهد. چه کار می‌کنی؟", // nieuw, nalezen
-    'be.c.bsn.o1': "کد itsme را هرگز نده. اول ببین او کیست.", // nieuw, nalezen
-    'be.c.bsn.o2': "همه‌چیز را زود بفرست تا کار را بگیری.", // nieuw, nalezen
-    'be.c.bsn.o3': "فقط عکس کارت را بفرست، نه کد itsme را.", // nieuw, nalezen
-    'be.c.bsn.w': "با itsme تو یا کپی کارتت، دیگران می‌توانند از نام تو استفاده کنند، مثلاً برای وام یا کمک‌هزینه. کارفرمای واقعی شمارهٔ ثبت ملی‌ات را لازم دارد، ولی هرگز کد itsme را نه.", // nieuw, nalezen
-    'be.c.housing': "مسکن از طرف کارفرما", // nieuw, nalezen
-    'be.c.housing.b': "کارفرما یا دفتر کاریابی موقت (interimkantoor) خانه‌ات را جور می‌کند؟ پس قرارداد اجاره باید از قرارداد کار جدا باشد. قرارداد اجارهٔ کتبی و رسید پرداخت‌هایت را بخواه. کارفرما فقط وقتی می‌تواند از حقوقت پول کم کند که قانون اجازه بدهد: آن را در loonbrief چک کن. در فلاندر ودیعهٔ اجاره (huurwaarborg) حداکثر 3 ماه اجاره است، در یک حساب بانکی مسدود به نام خودت. وقتی می‌روی آن را پس می‌گیری، منهای خسارت واقعی. نشانی‌ات را در شهرداری (gemeente) ثبت کن. خانهٔ ناامن، تهدید یا هزینه‌های ناعادلانه؟ CAW رایگان کمک می‌کند. کارت تمام می‌شود؟ پیش از ترک خانه مشورت بگیر. اطلاعات کلی. برای وضعیت خودت: از اتحادیهٔ کارگری، justitiehuis (مشاورهٔ حقوقی رایگان) یا Payoke بپرس.", // nieuw, nalezen
-    'be.c.housing.p': "می‌شود رسیدی بگیرم که پرداخت کرده‌ام؟", // nieuw, nalezen
-    'be.c.housing.s': "کارت تمام می‌شود. دفتر کاریابی موقت می‌گوید: «باید فردا از خانه بروی». چه کار می‌کنی؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.housing.o1': "اول از justitiehuis یا اتحادیه مشورت بخواه.", // nieuw, nalezen
-    'be.c.housing.o2': "فوراً برو و ودیعه را فراموش کن.", // nieuw, nalezen
-    'be.c.housing.o3': "بمان، و دیگر به دفتر جواب نده.", // nieuw, nalezen
-    'be.c.housing.w': "قرارداد اجاره قانون‌های خودش را دارد، جدا از کارت. در آن آمده تا کی می‌توانی بمانی. مشاورهٔ رایگان کمک می‌کند حق‌هایت را بدانی، دربارهٔ ودیعه هم.", // nieuw, nalezen (AI-correctie 2 nov 2026)
+    'be.l.bsn': "شمارهٔ ثبت ملی و مدارک تو", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.bsn': "شمارهٔ ثبت ملی (شمارهٔ تو در بلژیک)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.identiteitsbewijs': "کارت اقامت (برای کسانی که بلژیکی نیستند)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.zorgverzekering': "صندوق بیمهٔ درمانی (mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.bsn.3': "با itsme یا با eID خودم وارد می‌شوم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.q': "می‌توانم کارت اقامتت را ببینم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.a': "بله، بفرمایید. شمارهٔ ثبت ملی‌ام رویش است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.borg': "ودیعهٔ اجاره (huurwaarborg)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.inhouden': "کم کردن (از حقوق)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.housing.2': "ودیعهٔ اجاره را پس می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.q': "اجاره را از حقوقت کم می‌کنیم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn': "شمارهٔ ثبت ملی‌ات: مراقبش باش", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.b': "برای زندگی به بلژیک آمده‌ای؟ پس در شهرداری (gemeente) محل نشانی‌ات ثبت‌نام می‌کنی. یک کارت می‌گیری: کارت شناسایی (eID) برای بلژیکی‌ها، کارت اقامت (verblijfskaart) برای دیگران. روی آن شمارهٔ ثبت ملی‌ات (rijksregisternummer) است. هنوز در ثبت نیستی؟ پس یک bisnummer می‌گیری. این شماره را برای کار لازم داری: کارفرما آن را می‌خواهد. خود کارت را هرگز به کارفرما نده. اسباب‌کشی می‌کنی؟ ظرف 8 روز کاری به شهرداری خبر بده. با itsme یا eID وارد سایت‌های دولتی می‌شوی: کدهایت را هرگز به کسی نده. زود عضو یک ziekenfonds (صندوق بیمهٔ درمانی) شو. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.p': "چرا شمارهٔ ثبت ملی مرا لازم دارید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.s': "کسی که نمی‌شناسی در واتس‌اپ به تو کار پیشنهاد می‌کند. عکس کارت اقامت و کد itsme‌ات را می‌خواهد. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o1': "کد itsme را هرگز نده. اول ببین او کیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o2': "همه‌چیز را زود بفرست تا کار را بگیری.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o3': "فقط عکس کارت را بفرست، نه کد itsme را.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.w': "با itsme تو یا کپی کارتت، دیگران می‌توانند از نام تو استفاده کنند، مثلاً برای وام یا کمک‌هزینه. کارفرمای واقعی شمارهٔ ثبت ملی‌ات را لازم دارد، ولی کد itsme تو را هرگز لازم ندارد.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.housing': "مسکن از طرف کارفرما", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.b': "کارفرما یا دفتر کاریابی موقت (interimkantoor) خانه‌ات را جور می‌کند؟ پس قرارداد اجاره باید از قرارداد کار جدا باشد. قرارداد اجارهٔ کتبی و رسید پرداخت‌هایت را بخواه. کارفرما فقط وقتی می‌تواند از حقوقت پول کم کند که قانون اجازه بدهد: آن را در loonbrief چک کن. در فلاندر ودیعهٔ اجاره (huurwaarborg) حداکثر 3 ماه اجاره است، در یک حساب بانکی مسدود به نام خودت. وقتی می‌روی آن را پس می‌گیری، منهای خسارت واقعی. نشانی‌ات را در شهرداری (gemeente) ثبت کن. خانهٔ ناامن، تهدید یا هزینه‌های ناعادلانه؟ CAW رایگان کمک می‌کند. کارت تمام می‌شود؟ پیش از ترک خانه مشورت بگیر. اطلاعات کلی. برای وضعیت خودت: از اتحادیهٔ کارگری، justitiehuis (مشاورهٔ حقوقی رایگان) یا Payoke بپرس.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.p': "می‌شود رسیدی بگیرم که پرداخت کرده‌ام؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.s': "کارت تمام می‌شود. دفتر کاریابی موقت می‌گوید: «باید فردا از خانه بروی». چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o1': "اول از justitiehuis یا اتحادیه مشورت بخواه.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o2': "فوراً برو و ودیعه را فراموش کن.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o3': "بمان، و دیگر به دفتر جواب نده.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.w': "قرارداد اجاره قانون‌های خودش را دارد، جدا از کارت. در آن آمده تا کی می‌توانی بمانی. مشاورهٔ رایگان کمک می‌کند حق‌هایت را بدانی، دربارهٔ ودیعه هم.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-    'be.l.bsn': "نمبر ثبت ملی و اسناد شما", // nieuw, nalezen
-    'be.w.bsn': "نمبر ثبت ملی (نمبر شما در بلجیم)", // nieuw, nalezen
-    'be.w.identiteitsbewijs': "کارت اقامت (برای کسانی که بلجیمی نیستند)", // nieuw, nalezen
-    'be.w.zorgverzekering': "صندوق بیمهٔ صحی (mutualiteit)", // nieuw, nalezen
-    'be.s.bsn.3': "با itsme یا با eID خود داخل می‌شوم.", // nieuw, nalezen
-    'be.c.bsn.q': "می‌توانم کارت اقامت تان را ببینم؟", // nieuw, nalezen
-    'be.c.bsn.a': "بلی، بفرمایید. نمبر ثبت ملی من روی آن است.", // nieuw, nalezen
-    'be.w.borg': "ضمانت کرایه (huurwaarborg)", // nieuw, nalezen
-    'be.w.inhouden': "کم کردن (از معاش)", // nieuw, nalezen
-    'be.s.housing.2': "ضمانت کرایه را پس می‌گیرم؟", // nieuw, nalezen
-    'be.c.housing.q': "کرایه را از معاش تان کم می‌کنیم.", // nieuw, nalezen
-    'be.c.bsn': "نمبر ثبت ملی تان: از آن مواظبت کنید", // nieuw, nalezen
+    'be.l.bsn': "نمبر ثبت ملی و اسناد شما", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.bsn': "نمبر ثبت ملی (نمبر شما در بلجیم)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.identiteitsbewijs': "کارت اقامت (برای کسانی که بلجیمی نیستند)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.zorgverzekering': "صندوق بیمهٔ صحی (mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.bsn.3': "با itsme یا با eID خود داخل می‌شوم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.q': "می‌توانم کارت اقامت تان را ببینم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.a': "بلی، بفرمایید. نمبر ثبت ملی من روی آن است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.borg': "ضمانت کرایه (huurwaarborg)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.inhouden': "کم کردن (از معاش)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.s.housing.2': "ضمانت کرایه را پس می‌گیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.q': "کرایه را از معاش تان کم می‌کنیم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn': "نمبر ثبت ملی تان (rijksregisternummer): از آن مواظبت کنید", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'be.c.bsn.b': "برای زندگی به بلجیم آمده‌اید؟ پس در شاروالی (gemeente) آدرس خود ثبت نام می‌کنید. یک کارت می‌گیرید: کارت هویت (eID) برای بلجیمی‌ها، کارت اقامت (verblijfskaart) برای دیگران. روی آن نمبر ثبت ملی شما (rijksregisternummer) است. هنوز در ثبت نیستید؟ پس یک bisnummer می‌گیرید. این نمبر را برای کار لازم دارید: کارفرما آن را می‌خواهد. خود کارت را هرگز به کارفرما ندهید. کوچ می‌کنید؟ در ظرف 8 روز کاری به شاروالی خبر بدهید. با itsme یا eID به ویب‌سایت‌های دولت داخل می‌شوید: کودهای خود را هرگز به کسی ندهید. زود عضو یک ziekenfonds (صندوق بیمهٔ صحی) شوید. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.bsn.p': "چرا نمبر ثبت ملی مرا کار دارید؟", // nieuw, nalezen
-    'be.c.bsn.s': "کسی که نمی‌شناسید در واتس‌اپ به شما کار پیشنهاد می‌کند. عکس کارت اقامت و کود itsme شما را می‌خواهد. چه می‌کنید؟", // nieuw, nalezen
-    'be.c.bsn.o1': "کود itsme را هرگز ندهید. اول ببینید او کیست.", // nieuw, nalezen
-    'be.c.bsn.o2': "همه چیز را زود بفرستید تا کار را بگیرید.", // nieuw, nalezen
-    'be.c.bsn.o3': "تنها عکس کارت را بفرستید، نه کود itsme را.", // nieuw, nalezen
-    'be.c.bsn.w': "با itsme شما یا کاپی کارت تان، دیگران می‌توانند از نام شما استفاده کنند، مثلاً برای قرضه یا کمک‌پول. کارفرمای واقعی نمبر ثبت ملی شما را لازم دارد، ولی هرگز کود itsme را نه.", // nieuw, nalezen
-    'be.c.housing': "خانه از طرف کارفرما", // nieuw, nalezen
+    'be.c.bsn.p': "چرا نمبر ثبت ملی مرا کار دارید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.s': "کسی که نمی‌شناسید در واتس‌اپ به شما کار پیشنهاد می‌کند. عکس کارت اقامت و کد itsme شما را می‌خواهد. چه می‌کنید؟", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.bsn.o1': "کد itsme را هرگز ندهید. اول ببینید او کیست.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.bsn.o2': "همه چیز را زود بفرستید تا کار را بگیرید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.bsn.o3': "تنها عکس کارت را بفرستید، نه کد itsme را.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.bsn.w': "با itsme شما یا کاپی کارت تان، دیگران می‌توانند از نام شما استفاده کنند، مثلاً برای قرضه یا کمک‌پول. کارفرمای واقعی نمبر ثبت ملی (rijksregisternummer) شما را لازم دارد، ولی هرگز کد itsme را نه.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.housing': "خانه از طرف کارفرما", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.housing.b': "کارفرما یا دفتر کاریابی موقت (interimkantoor) خانهٔ شما را جور می‌کند؟ پس قرارداد کرایه باید از قرارداد کار جدا باشد. قرارداد کرایهٔ کتبی و رسید پرداخت‌های خود را بخواهید. کارفرما تنها وقتی از معاش تان پول کم کرده می‌تواند که قانون اجازه بدهد: آن را در loonbrief چک کنید. در فلاندر ضمانت کرایه (huurwaarborg) حداکثر 3 ماه کرایه است، در یک حساب بانکی مسدود به نام خود تان. وقتی می‌روید آن را پس می‌گیرید، منهای خسارهٔ واقعی. آدرس خود را در شاروالی (gemeente) ثبت کنید. خانهٔ ناامن، تهدید یا مصارف ناعادلانه؟ CAW رایگان کمک می‌کند. کار تان تمام می‌شود؟ پیش از ترک خانه مشوره بگیرید. معلومات عمومی. برای وضعیت خود تان: از اتحادیهٔ کارگری، justitiehuis (مشورهٔ حقوقی رایگان) یا Payoke بپرسید.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.housing.p': "می‌شود رسیدی بگیرم که پرداخته‌ام؟", // nieuw, nalezen
-    'be.c.housing.s': "کار تان تمام می‌شود. دفتر کاریابی موقت می‌گوید: «باید فردا از خانه بروید». چه می‌کنید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.housing.o1': "اول از justitiehuis یا اتحادیه مشوره بخواهید.", // nieuw, nalezen
-    'be.c.housing.o2': "فوراً بروید و ضمانت را فراموش کنید.", // nieuw, nalezen
-    'be.c.housing.o3': "بمانید، و دیگر به دفتر جواب ندهید.", // nieuw, nalezen
-    'be.c.housing.w': "قرارداد کرایه مقررات خود را دارد، جدا از کار تان. در آن نوشته است تا چه وقت می‌توانید بمانید. مشورهٔ رایگان کمک می‌کند حقوق تان را بدانید، دربارهٔ ضمانت هم.", // nieuw, nalezen
+    'be.c.housing.p': "می‌شود رسیدی بگیرم که پرداخته‌ام؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.s': "کار تان تمام می‌شود. دفتر کاریابی موقت می‌گوید: «باید فردا از خانه بروید». چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o1': "اول از justitiehuis یا اتحادیه مشوره بخواهید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o2': "فوراً بروید و ضمانت را فراموش کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.o3': "بمانید، و دیگر به دفتر جواب ندهید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.housing.w': "قرارداد کرایه مقررات خود را دارد، جدا از کار تان. در آن نوشته است تا چه وقت اجازه دارید بمانید. مشورهٔ مفت کمک می‌کند حقوق تان را بدانید، دربارهٔ ضمانت هم.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const uk: Gloss = {
@@ -398,31 +398,31 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-  'be.l.bsn': "Lambarkaaga diiwaanka qaranka iyo warqadahaaga", // nieuw, nalezen
-  'be.w.bsn': "lambarka diiwaanka qaranka (lambarkaaga Beljiyam)", // nieuw, nalezen
-  'be.w.identiteitsbewijs': "kaarka deganaanshaha (dadka aan Beljiyam ahayn)", // nieuw, nalezen
-  'be.w.zorgverzekering': "sanduuqa caymiska caafimaadka (mutualiteit)", // nieuw, nalezen
-  'be.s.bsn.3': "Waxaan ku galaa itsme ama eID-gayga.", // nieuw, nalezen
-  'be.c.bsn.q': "Ma arki karaa kaarkaaga deganaanshaha?", // nieuw, nalezen
-  'be.c.bsn.a': "Haa, waa kan. Lambarkayga diiwaanka qaranka ayaa ku qoran.", // nieuw, nalezen
-  'be.w.borg': "dammaanadda kirada (huurwaarborg)", // nieuw, nalezen
-  'be.w.inhouden': "ka jarid (mushaharkaaga)", // nieuw, nalezen
-  'be.s.housing.2': "Dammaanadda kirada dib ma u helayaa?", // nieuw, nalezen
-  'be.c.housing.q': "Kirada waxaan ka jaraynaa mushaharkaaga.", // nieuw, nalezen
-  'be.c.bsn': "Rijksregisternummer-kaaga: si fiican u ilaali", // nieuw, nalezen
-  'be.c.bsn.b': "Ma u timid inaad Beljiyam ku noolaato? Markaas waxaad iska diiwaangelisaa gemeente-ga cinwaankaaga. Waxaad helaysaa kaar: kaarka aqoonsiga (eID) dadka Beljiyam ah, kaarka deganaanshaha (verblijfskaart) dadka kale. Waxaa ku qoran rijksregisternummer-kaaga (lambarka diiwaanka qaranka). Weli diiwaanka kuma jirtid? Markaas waxaad helaysaa bisnummer. Lambarkaas ayaad u baahan tahay si aad u shaqeyso: loo-shaqeeyahaagu wuu ku weydiinayaa. Weligaa ha siin loo-shaqeeyahaaga kaarka laftiisa. Ma guuraysaa? U sheeg gemeente-ga 8 maalmood oo shaqo gudahood. Dowladda waxaad ku gashaa itsme ama eID-gaaga: weligaa koodhadhkaaga ha siin qof kale. Si dhakhso ah ugu biir ziekenfonds (sanduuqa caymiska caafimaadka). Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.bsn.p': "Maxaad ugu baahan tahay lambarkayga diiwaanka qaranka?", // nieuw, nalezen
-  'be.c.bsn.s': "Qof aadan aqoon ayaa WhatsApp kuugu soo bandhigay shaqo. Wuxuu kaa codsanayaa sawirka kaarkaaga deganaanshaha iyo koodhkaaga itsme. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.bsn.o1': "Weligaa ha siin koodhkaaga itsme. Marka hore hubi cidda uu yahay.", // nieuw, nalezen
-  'be.c.bsn.o2': "Wax walba si dhakhso ah u dir, si aad shaqada u hesho.", // nieuw, nalezen
-  'be.c.bsn.o3': "U dir sawirka kaarka oo keliya, ha u dirin koodhkaaga itsme.", // nieuw, nalezen
-  'be.c.bsn.w': "Haddii ay haystaan itsme-kaaga ama koobi kaarkaaga ah, dad kale ayaa magacaaga isticmaali kara, tusaale ahaan deyn ama gargaar. Loo-shaqeeye dhab ah wuxuu u baahan yahay rijksregisternummer-kaaga, laakiin weligii uma baahna koodhkaaga itsme.", // nieuw, nalezen
-  'be.c.housing': "Guri uu kuu helay loo-shaqeeyahaagu", // nieuw, nalezen
-  'be.c.housing.b': "Loo-shaqeeyahaaga ama xafiiska shaqo-qorista (interimkantoor) ma kuu diyaariyaa gurigaaga? Markaas qandaraaska kiradu waa inuu ka gooni noqdaa qandaraaska shaqada. Codso qandaraas kiro oo qoran iyo caddayn waxa aad bixiso. Loo-shaqeeyahaagu wuxuu lacag ka jari karaa mushaharkaaga oo keliya marka sharcigu oggol yahay: ka hubi loonbrief-kaaga. Flanders dammaanadda (huurwaarborg) ugu badnaan waa 3 bilood oo kiro ah, oo ku jirta koonto bangi oo xiran oo magacaaga ku qoran. Dib ayaad u helaysaa marka aad baxdo, marka laga jaro waxyeelo dhab ah. Cinwaankaaga ka diiwaangeli gemeente-ga. Guri aan badbaado lahayn, hanjabaad ama kharash aan caddaalad ahayn? CAW bilaash ayay wax u caawisaa. Shaqadaadu ma dhammaanaysaa? Talo weydii intaadan gurigaaga ka bixin. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, justitiehuis (talo sharci oo bilaash ah) ama Payoke.", // nieuw, nalezen
-  'be.c.housing.p': "Ma heli karaa caddayn inaan bixiyay?", // nieuw, nalezen
-  'be.c.housing.s': "Shaqadaadu way dhammaanaysaa. Xafiiska shaqo-qorista ayaa leh: “Berri waa inaad guriga ka baxdaa.” Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.housing.o1': "Marka hore talo weydii justitiehuis ama ururka shaqaalaha.", // nieuw, nalezen
-  'be.c.housing.o2': "Isla markiiba bax oo iska ilow dammaanaddaada.", // nieuw, nalezen
-  'be.c.housing.o3': "Joog, oo jooji ka jawaabidda xafiiska shaqo-qorista.", // nieuw, nalezen
-  'be.c.housing.w': "Qandaraaska kiradaadu wuxuu leeyahay xeerar u gaar ah, oo ka gooni ah shaqadaada. Wuxuu sheegayaa inta aad weli joogi karto. Talo bilaash ah ayaa kaa caawinaysa inaad ogaato xuquuqdaada, xitaa dammaanaddaada.", // nieuw, nalezen
+  'be.l.bsn': "Lambarkaaga diiwaanka qaranka iyo warqadahaaga", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bsn': "lambarka diiwaanka qaranka (lambarkaaga Beljiyam)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.identiteitsbewijs': "kaarka deganaanshaha (dadka aan Beljiyam ahayn)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zorgverzekering': "sanduuqa caymiska caafimaadka (mutualiteit)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.bsn.3': "Waxaan ku galaa itsme ama eID-gayga.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.bsn.q': "Ma arki karaa kaarkaaga deganaanshaha?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.bsn.a': "Haa, waa kan. Lambarkayga diiwaanka qaranka ayaa ku qoran.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.borg': "dammaanadda kirada (huurwaarborg)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.inhouden': "ka jarid (mushaharkaaga)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.housing.2': "Dammaanadda kirada dib ma u helayaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.housing.q': "Kirada waxaan ka jaraynaa mushaharkaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.bsn': "Rijksregisternummer-kaaga: si fiican u ilaali", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.bsn.b': "Ma u timid inaad Beljiyam ku noolaato? Markaas waxaad iska diiwaangelisaa gemeente-ga cinwaankaaga. Waxaad helaysaa kaar: kaarka aqoonsiga (eID) dadka Beljiyam ah, kaarka deganaanshaha (verblijfskaart) dadka kale. Waxaa ku qoran rijksregisternummer-kaaga (lambarka diiwaanka qaranka). Weli diiwaanka kuma jirtid? Markaas waxaad helaysaa bisnummer. Lambarkaas ayaad u baahan tahay si aad u shaqeyso: loo-shaqeeyahaagu wuu ku weydiinayaa. Weligaa ha siin loo-shaqeeyahaaga kaarka laftiisa. Ma guuraysaa? U sheeg gemeente-ga 8 maalmood oo shaqo gudahood. Dowladda waxaad ku gashaa itsme ama eID-gaaga: weligaa koodhadhkaaga ha siin qof kale. Si dhakhso ah ugu biir ziekenfonds (sanduuqa caymiska caafimaadka). Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.bsn.p': "Maxaad ugu baahan tahay lambarkayga diiwaanka qaranka?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.bsn.s': "Qof aadan aqoon ayaa WhatsApp kuugu soo bandhigay shaqo. Wuxuu kaa codsanayaa sawirka kaarkaaga deganaanshaha iyo koodhkaaga itsme. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.bsn.o1': "Weligaa ha siin koodhkaaga itsme. Marka hore hubi cidda uu yahay.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.bsn.o2': "Wax walba si dhakhso ah u dir, si aad shaqada u hesho.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.bsn.o3': "U dir sawirka kaarka oo keliya, ha u dirin koodhkaaga itsme.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.bsn.w': "Haddii ay haystaan itsme-kaaga ama koobi kaarkaaga ah, dad kale ayaa magacaaga isticmaali kara, tusaale ahaan deyn ama gargaar. Loo-shaqeeye dhab ah wuxuu u baahan yahay rijksregisternummer-kaaga, laakiin weligii uma baahna koodhkaaga itsme.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.housing': "Guri uu kuu helay loo-shaqeeyahaagu", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.housing.b': "Loo-shaqeeyahaaga ama xafiiska shaqo-qorista (interimkantoor) ma kuu diyaariyaa gurigaaga? Markaas qandaraaska kiradu waa inuu ka gooni noqdaa qandaraaska shaqada. Codso qandaraas kiro oo qoran iyo caddayn waxa aad bixiso. Loo-shaqeeyahaagu wuxuu lacag ka jari karaa mushaharkaaga oo keliya marka sharcigu oggol yahay: ka hubi loonbrief-kaaga. Flanders dammaanadda (huurwaarborg) ugu badnaan waa 3 bilood oo kiro ah, oo ku jirta koonto bangi oo xiran oo magacaaga ku qoran. Dib ayaad u helaysaa marka aad baxdo, marka laga jaro waxyeelo dhab ah. Cinwaankaaga ka diiwaangeli gemeente-ga. Guri aan badbaado lahayn, hanjabaad ama kharash aan caddaalad ahayn? CAW bilaash ayay wax u caawisaa. Shaqadaadu ma dhammaanaysaa? Talo weydii intaadan gurigaaga ka bixin. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, justitiehuis (talo sharci oo bilaash ah) ama Payoke.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.housing.p': "Ma heli karaa caddayn inaan bixiyay?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.housing.s': "Shaqadaadu way dhammaanaysaa. Xafiiska shaqo-qorista ayaa leh: “Berri waa inaad guriga ka baxdaa.” Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.housing.o1': "Marka hore talo weydii justitiehuis ama ururka shaqaalaha.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.housing.o2': "Isla markiiba bax oo iska ilow dammaanaddaada.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.housing.o3': "Joog, oo jooji ka jawaabidda xafiiska shaqo-qorista.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.housing.w': "Qandaraaska kiradaadu wuxuu leeyahay xeerar u gaar ah, oo ka gooni ah shaqadaada. Wuxuu sheegayaa inta aad weli joogi karto. Talo bilaash ah ayaa kaa caawinaysa inaad ogaato xuquuqdaada, xitaa dammaanaddaada.", // nieuw, nalezen // nagelezen AI 15 dec
 };

@@ -16,7 +16,7 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    "be.c.direct": "ጥንቁቓት ቃላት፡ ንጹር መልእኽቲ", // nieuw, nalezen
+    "be.c.direct": "ጥንቁቓት ቃላት፡ ንጹር መልእኽቲ", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.b": 'ፍላንደርሳውያን መሳርሕቲ ብዙሕ ግዜ ብጥንቃቐ ይዛረቡ፡ ከም «Zou je die doos daar willen zetten?»። እዚ ብዙሕ ግዜ ግን ንጹር ሕቶ እዩ፡ ግበርዎ። ገለ መሳርሕቲ ኣዝዮም ቀጥታ እዮም፡ ከም «Dat is fout»። መብዛሕትኡ ግዜ ንምጉዳእ ኢሎም ኣይኮኑን ዝብልዎ። ንስኹም እውን ዝሓሰብኩምዎ ክትብሉ ትኽእሉ ኢኹም፡ ብሕያውነት ክሳብ እትዛረቡ።', // nieuw, nalezen // nagelezen AI ronde 3
     "be.c.direct.p": "ሕራይ፡ እሞ ከመይ ክግበር ኣለዎ?", // = c.direct.p
     "be.c.direct.s": { m: "ሓደ ብጻይ ስራሕ «Nee, dat is fout. Die doos moet daar.» ይብል። እንታይ ትገብር?", f: "ሓደ ብጻይ ስራሕ «Nee, dat is fout. Die doos moet daar.» ይብል። እንታይ ትገብሪ?", x: "ሓደ ብጻይ ስራሕ «Nee, dat is fout. Die doos moet daar.» ይብል። እንታይ ትገብሩ?" }, // = c.direct.s
@@ -27,10 +27,10 @@ export const ti: Gloss = {
 };
 
 export const fa: Gloss = {
-    "be.c.direct": "کلمه‌های محتاط، پیام روشن", // nieuw, nalezen
-    "be.c.direct.b": "همکاران فلاندری اغلب حرفشان را با احتیاط می‌گویند، مثل «Zou je die doos daar willen zetten?». این اغلب باز هم یک درخواست روشن است: انجامش بده. بعضی همکاران خیلی رک هستند، مثل «Dat is fout». معمولاً قصد بی‌ادبی ندارند. تو هم می‌توانی نظرت را بگویی، به شرطی که مهربان بمانی.", // nieuw, nalezen
+    "be.c.direct": "کلمه‌های محتاط، پیام روشن", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.b": "همکاران فلاندری اغلب حرفشان را با احتیاط می‌گویند، مثل «Zou je die doos daar willen zetten?». این اغلب باز هم یک درخواست روشن است: انجامش بده. بعضی همکاران خیلی رک هستند، مثل «Dat is fout». معمولاً قصد بی‌ادبی ندارند. تو هم می‌توانی نظرت را بگویی، به شرطی که مهربان بمانی.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.p": "باشه، پس چطور باید انجامش داد؟", // = c.direct.p
-    "be.c.direct.s": "یک همکار می‌گوید: «Nee, dat is fout. Die doos moet daar». چه کار می‌کنی؟", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.direct.s
+    "be.c.direct.s": "یک همکار می‌گوید: «Nee, dat is fout. Die doos moet daar». چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.o1": "بپرس چطور باید باشد و جعبه را جابه‌جا کن.", // = c.direct.o1
     "be.c.direct.o2": "چند بار عذرخواهی کن: همکارت عصبانی است.", // = c.direct.o2
     "be.c.direct.o3": "چیزی نگو و جعبه را همان‌جا که هست بگذار.", // = c.direct.o3
@@ -38,10 +38,10 @@ export const fa: Gloss = {
 };
 
 export const prs: Gloss = {
-    "be.c.direct": "کلمه‌های محتاط، پیام روشن", // nieuw, nalezen
-    "be.c.direct.b": "همکاران فلاندری اکثراً گپ خود را با احتیاط می‌گویند، مثل «Zou je die doos daar willen zetten?». این اکثراً باز هم یک خواهش روشن است: آن را انجام بدهید. بعضی همکاران بسیار رک هستند، مثل «Dat is fout». معمولاً قصد بی‌ادبی ندارند. شما هم می‌توانید نظر خود را بگویید، به شرطی که مهربان بمانید.", // nieuw, nalezen
+    "be.c.direct": "کلمه‌های محتاط، پیام روشن", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.b": "همکاران فلاندری اکثراً گپ خود را با احتیاط می‌گویند، مثل «Zou je die doos daar willen zetten?». این اکثراً باز هم یک خواهش روشن است: آن را انجام بدهید. بعضی همکاران بسیار رک هستند، مثل «Dat is fout». معمولاً قصد بی‌ادبی ندارند. شما هم می‌توانید نظر خود را بگویید، به شرطی که مهربان بمانید.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.p": "خوب، پس چطور باید شود؟", // = c.direct.p
-    "be.c.direct.s": "یک همکار می‌گوید: «Nee, dat is fout. Die doos moet daar». شما چه می‌کنید؟", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.direct.s
+    "be.c.direct.s": "یک همکار می‌گوید: «Nee, dat is fout. Die doos moet daar». شما چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.direct.o1": "بپرسید که چطور باید شود و قطی را جابه‌جا کنید.", // = c.direct.o1
     "be.c.direct.o2": "چند بار معذرت بخواهید: همکار تان قهر است.", // = c.direct.o2
     "be.c.direct.o3": "چیزی نگویید و قطی را همان جایی که هست بگذارید.", // = c.direct.o3 // nagelezen AI ronde 3
@@ -149,12 +149,12 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.c.direct": "Erayo taxaddar leh, fariin cad", // nieuw, nalezen
-    "be.c.direct.b": "Saaxiibada shaqada ee reer Flanders inta badan wax bay u sheegaan si taxaddar leh, sida “Zou je die doos daar willen zetten?”. Taasi inta badan weli waa codsi cad: samee. Saaxiibada shaqada qaarkood aad bay toos u yihiin, sida “Dat is fout”. Badanaa uma jeedaan edeb darro. Adiguna waad sheegi kartaa waxa aad u malaynayso, inta aad saaxiibtinimo ku sii jirto.", // nieuw, nalezen
-    "be.c.direct.p": "Hagaag, sidee markaa loo sameeyaa?", // nieuw, nalezen
-    "be.c.direct.s": "Saaxiib shaqo ayaa yidhi: “Nee, dat is fout. Die doos moet daar.” Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.direct.o1": "Sanduuqa meel kale dhig oo weydii sida loo sameeyo.", // nieuw, nalezen
-    "be.c.direct.o2": "Marar badan raalli-gelin bixi: saaxiibkaaga shaqadu wuu xanaaqsan yahay.", // nieuw, nalezen
-    "be.c.direct.o3": "Waxba ha odhan oo sanduuqa uga tag meesha uu yaal.", // nieuw, nalezen
-    "be.c.direct.w": "Faallada tooska ahi waxay ku saabsan tahay shaqada, ma aha adiga. Weydiinta “hoe moet het dan?” waxay muujinaysaa inaad rabto inaad wax barato.", // nieuw, nalezen
+    "be.c.direct": "Erayo taxaddar leh, fariin cad", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.b": "Saaxiibada shaqada ee reer Flanders inta badan wax bay u sheegaan si taxaddar leh, sida “Zou je die doos daar willen zetten?”. Taasi inta badan weli waa codsi cad: samee. Saaxiibada shaqada qaarkood aad bay toos u yihiin, sida “Dat is fout”. Badanaa uma jeedaan edeb darro. Adiguna waad sheegi kartaa waxa aad u malaynayso, inta aad saaxiibtinimo ku sii jirto.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.p": "Hagaag, sidee markaa loo sameeyaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.s": "Saaxiib shaqo ayaa yidhi: “Nee, dat is fout. Die doos moet daar.” Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.o1": "Sanduuqa meel kale dhig oo weydii sida loo sameeyo.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.o2": "Marar badan raalli-gelin bixi: saaxiibkaaga shaqadu wuu xanaaqsan yahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.o3": "Waxba ha odhan oo sanduuqa uga tag meesha uu yaal.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.direct.w": "Faallada tooska ahi waxay ku saabsan tahay shaqada, ma aha adiga. Weydiinta “hoe moet het dan?” waxay muujinaysaa inaad rabto inaad wax barato.", // nieuw, nalezen // nagelezen AI 15 dec
 };

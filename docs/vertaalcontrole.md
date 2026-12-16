@@ -23,6 +23,10 @@ Fout en twijfel zijn per vorm geteld: een tekst met een man-, vrouw- en neutrale
 | Spaans | 1.905 | 49 | 10 | 39 | 47 / 2 / 0 | 49 |
 | Portugees | 1.844 | 43 | 5 | 37 | 41 / 1 / 1 | 42 |
 | Duits | 1.824 | 49 | 8 | 41 | 47 / 2 / 0 | 49 |
+| Tigrinya | 1.822 | 138 | 50 | 87 | 135 / 3 / 0 | 137 |
+| Perzisch | 1.868 | 60 | 8 | 52 | 60 / 0 / 0 | 60 |
+| Dari | 1.916 | 84 | 22 | 58 | 79 / 1 / 4 | 80 |
+| Somalisch | 2.012 | 57 | 9 | 47 | 51 / 5 / 1 | 56 |
 
 ### Pools
 
@@ -404,6 +408,230 @@ Fout en twijfel zijn per vorm geteld: een tekst met een man-, vrouw- en neutrale
 - `c.mealtime.b`: 'Lass Kinder sitzen, während sie essen und trinken, nie gehen oder rennen.' Natuurlijk genoeg, of beter 'Lass Kinder beim Essen und Trinken sitzen, nie herumlaufen oder rennen.'?
 - `c.homecare.o3`: Gebiedende wijs van klingeln: hier 'Klingel', in c.housecall.b 'Klingle'. Allebei goed; gelijktrekken?
 - `be.c.doctor.b`: 'Bereitschaftsarzt (huisartsenwachtpost)': duidelijk genoeg, of beter de vaste term 'Hausarzt-Notdienst' zoals voor de Nederlandse huisartsenpost?
+
+### Tigrinya
+
+**Fout (A), verbeterd in 43 teksten:**
+- `be.c.findwork.p`: 'Ik kan / mag ik' stond in de 3e persoon (ይኽእል = hij kan); 1e persoon is እኽእል.
+- `be.c.housing.p`: 'Ik kan / mag ik' stond in de 3e persoon (ይኽእል = hij kan); 1e persoon is እኽእል.
+- `l.mustcan`: 'Ik kan' stond als 'hij kan' (ይኽእል) naast 1e-persoons እየ; moet እኽእል zijn.
+- `w.ikkan`: 'Ik kan' stond als 'hij kan' (ይኽእል); moet እኽእል zijn.
+- `l.askwhy`: 'Ik kan / mag ik' stond in de 3e persoon (ይኽእል = hij kan); 1e persoon is እኽእል.
+- `s.askwhy.1`: 'Ik kan / mag ik' stond in de 3e persoon (ይኽእል = hij kan); 1e persoon is እኽእል.
+- `s.photo.1`: Werkwoord in de 3e persoon (የልዕል = hij neemt) naast 1e-persoons ኣለኹ; 'ik maak' is እልዕል.
+- `s.vowels.2`: Werkwoord in de 3e persoon (ይርኢ = hij ziet) naast ኣለኹ; 'ik zie' is እርኢ.
+- `be.c.bsn`: EN noemt het Nederlandse woord 'rijksregisternummer'; dat moet erin blijven staan, zoals in de andere talen.
+- `c.thatswhy.a`: EN zegt 'you have to walk around'; de vertaling had een onpersoonlijke vorm ('er moet omgelopen worden').
+- `s.mucking.1`: Ik-zin stond in de 3e persoon (የውጽእ = hij haalt uit); nu ኣውጽእ (ik).
+- `s.kennel.1`: Ik-zin stond in de 3e persoon (የውጽኦም = hij laat uit); ook de kloktijd in cijfers zoals afgesproken.
+- `s.buffet.2`: Ik-zin stond in de 3e persoon (የዳሉ = hij dekt); nu ኣዳሉ met ኣነ.
+- `s.linen.2`: Tweede zin (ik leg het apart) stond in de 3e persoon (የቐምጦ).
+- `s.campsite.1`: Ik-zin stond in de 3e persoon (የጽርዮ = hij maakt schoon).
+- `s.boiler.2`: Ik-zin stond in de 3e persoon (የውጽእ = hij ontlucht).
+- `s.athome.1`: "Mag/Kan ik" stond in de 3e persoon (ይኽእል = kan hij); moet እኽእል zijn.
+- `c.animalsafe.q`: "Mag/Kan ik" stond in de 3e persoon (ይኽእል = kan hij); moet እኽእል zijn.
+- `c.festival.q`: "Mag/Kan ik" stond in de 3e persoon (ይኽእል = kan hij); moet እኽእል zijn.
+- `s.housecall.3`: "Mag/Kan ik" stond in de 3e persoon (ይኽእል = kan hij); moet እኽእል zijn.
+- `c.roof.q`: "Mag/Kan ik" stond in de 3e persoon (ይኽእል = kan hij); moet እኽእል zijn.
+- `c.dough.q`: "Mag/Kan ik" stond in de 3e persoon (ይኽእል = kan hij); moet እኽእል zijn.
+- `s.handscanner.2`: "Mag/Kan ik" stond in de 3e persoon (ይኽእል = kan hij); moet እኽእል zijn.
+- `w.inventarisatie`: ቆጸራ betekent "afspraak", niet "telling"; nu ምቑጻር (tellen).
+- `c.askwhy.p`: "Mag ik vragen" stond in de 3e persoon (ይኽእል, hij kan); moet እኽእል (ik kan) zijn.
+- `c.lastday.p`: "Kan ik krijgen" stond in de 3e persoon (ይኽእል, hij kan); moet እኽእል (ik kan) zijn.
+- `c.checkfirst` (m): "Never" ging verloren (alleen "niet"); zoals de andere titels met ፈጺም.
+- `c.checkfirst` (f): "Never" ging verloren (alleen "niet"); zoals de andere titels met ፈጺም.
+- `c.checkfirst` (x): "Never" ging verloren (alleen "niet"); zoals de andere titels met ፈጺም.
+- `c.mucking.b` (f): Vrouwelijke vorm had een mannelijk werkwoord (ኣይትኽእልን); moet ኣይትኽእሊን zijn.
+- `c.mucking.w`: "Often" werd "meestal" (መብዛሕትኡ ግዜ): sterker dan de bron; ብዙሕ ግዜ = vaak.
+- `c.checklist.o2` (f): Vrouwelijke vorm had het mannelijke ትኸውን; bij "je (v) hebt het waarschijnlijk gedaan" hoort ትኾኒ.
+- `c.checklist.o2` (x): Neutrale vorm had het mannelijke ትኸውን; bij ገይርኩሞ hoort ትኾኑ.
+- `c.dough.w`: "ጭሕሚ ክዳን" betekent baard; bedoeld is mouw (ኢድ ክዳን, zoals elders).
+- `c.stockcount.b` (m): "unless your team leader asks you" stond als "als jij het niet vraagt"; ook gebiedende wijs (niet verplaatsen) verkeerd vervoegd.
+- `c.stockcount.b` (f): "unless your team leader asks you" stond als "als jij het niet vraagt"; ook gebiedende wijs (niet verplaatsen) verkeerd vervoegd.
+- `c.stockcount.b` (x): "unless your team leader asks you" stond als "als jij het niet vraagt"; ook gebiedende wijs (niet verplaatsen) verkeerd vervoegd.
+- `c.evcar.b` (m): "may" (mag, bevoegd) stond als "kan" (ዝኽእል); nu ዝፍቀዶ zoals c.boiler.b.
+- `c.evcar.b` (f): "may" (mag, bevoegd) stond als "kan" (ዝኽእል); nu ዝፍቀዶ zoals c.boiler.b ; f: -ክን → -ኪን.
+- `c.evcar.b` (x): "may" (mag, bevoegd) stond als "kan" (ዝኽእል); nu ዝፍቀዶ zoals c.boiler.b.
+- `be.c.boundaries.b` (f): ክትቕጽዒ betekent "dat jij straft"; bedoeld is "dat jij gestraft wordt" (ክትቕጻዒ).
+- `be.c.mychoice.s`: "You never had a paid job" werd onpersoonlijk ("er was nooit werk"); de persoon ontbrak.
+- `be.c.police.s`: Engels spreekt "you" aan; ti was onpersoonlijk ("er kwam een brief", "wat wordt gedaan?"); ook "gemeente" moet in het Nederlands blijven.
+- `be.c.council`: "gemeente" staat in het Engels in het Nederlands en ontbrak; "may" stond als "kan" en "Your" ontbrak.
+- `be.c.council.o1`: "gemeente" staat in het Engels in het Nederlands en moet blijven, zoals elders "(gemeente)".
+- `be.c.council.w`: "gemeenteraad" staat in het Engels in het Nederlands en ontbrak.
+- `be.c.aiprivate.w`: "may not" (mag niet) werd "hoort niet" (ኣይግባእን); privacyregel verzwakt.
+- `ui.whoExploitBe`: Engels spreekt "you" aan; ti was onpersoonlijk ("als er uitbuiting is").
+- `ui.who1813Be`: Engels spreekt "you" aan ("You think about ending your life"); ti was onpersoonlijk, bij een zelfmoordlijn moet de lezer zich aangesproken voelen.
+- `ui.briefjeWhat`: Engels is één zin, ti had er twee ("... ኣፕ እዩ። ብነጻ እዩ።").
+
+**Niet doorgevoerd:**
+- `c.understood.b` (x): deze vorm bestaat niet in de tekst; niet doorgevoerd.
+
+**Vragen voor een moedertaalspreker** (niet veranderd):
+- `c.wound.a.why`: EN: 'bijna flauwvallen: laat hem liggen'. ti zegt 'ክወድቕ ቀሪቡ' (bijna vallen) en 'ይደቅስ' (laat hem slapen?). Beter 'ክዝሕል/ክስሕት ቀሪቡ' en 'ይገምሰስ'? Dan ook c.wound.q in ti.ts aanpassen.
+- `be.c.transit.s`: 'ኣባልነት ባቡሩ' voor 'zijn treinabonnement' leest als 'lidmaatschap van de trein'. Begrijpelijk, of beter bv. 'ወርሓዊ ትኬት ባቡሩ' / 'ኣቦናመንቶ'?
+- `w.kl.rok`: Rok = 'ጉና'. Is in Eritrea niet 'ጎና' (uit het Italiaans gonna) de gangbare spelling?
+- `be.c.letters.b`: 'ዝተመልአ ሓሳብ' voor 'een voorstel (van aangifte) dat al is ingevuld': is ሓሳብ hier duidelijk, of beter 'ዝተመልአ መግለጺ ግብሪ'?
+- `c.agencyhome.b` (m): NL-tips schrijven 'ነጻ / ብነጻ' (c.agencyhome.b, c.vog.b, c.discrimination.b, c.inspection.b), de Belgische tips 'ናጻ / ብናጻ'. Eén spelling kiezen (alles ናጻ, zoals het besluit over Amhaarse vormen)?
+- `s.photo.1`: Beschadiging is in w.beschadiging 'ብልሽቲ', maar in deze zin 'ጉድኣት'. Bewust (synoniemen) of één woord kiezen zodat de leerder het woord terugziet?
+- `w.geen`: Gloss 'ዋላ ሓደ … የብለይን' betekent 'ik heb er geen'; geen = 'geen/niet een'. Liever neutraal bv. 'ዋላ ሓደ … የለን / ዘይብሉ'? (Het … telt in de zinsplitser ook als zinseinde.)
+- `c.angles.a`: Is 'ቀጥታዊ መኣዝን' duidelijk een rechte hoek (90 graden) en niet een gestrekte hoek (180 graden)? Ook in c.angles.b.
+- `w.pet`: 'ቆቢዕ' hier en in s.lostchild.2, maar 'ቆብዕ' in w.muts: welke spelling is gangbaar in Eritrea?
+- `be.l.bsn` (x): Deze titel heeft alleen m en f (net als l.bsn). Moet er een neutrale x-vorm bij, bv. 'ቁጽሪ ሃገራዊ መዝገብኩምን ወረቓቕትኩምን'?
+- `be.w.zorgverlof`: 'ፍቓድ ሕርሲ' voor geboorteverlof van de andere ouder: leest dat als zwangerschapsverlof van de moeder? Beter 'ፍቓድ ወሊድ'?
+- `s.ebike.3` (f): Vrouwelijke gebiedende wijs 'ግበሪሉ' hier, maar 'ግበርሉ' in s.animalsafe.2: welke spelling is juist?
+- `s.lostfound.2`: Receptie heet hier 'ረሰፕሽን' (ook c.lostfound.a), maar 'ቅበላ' in s.greetvisitor.3: één woord kiezen?
+- `c.kennel.a`: 'Neem een korte riem' is 'ሓጺር ገመድ ይሓይሽ' (een korte riem is beter): duidelijk genoeg als aanwijzing, of liever 'ሓጺር ገመድ ውሰዱ'?
+- `be.s.insurance.2`: "እዚ ይምለስ ድዩ?" kan lezen als "wordt dit teruggebracht/teruggegeven". Duidelijker als "ገንዘብ እዚ ይምለሰለይ ድዩ?" (krijg ik het geld hiervoor terug)?
+- `be.w.identiteitskaart`: Identiteitskaart staat als "መንነት ወረቐት" (ook be.s.police.1, be.c.police.q, be.c.council.a). Is in Eritrea niet "ወረቐት መንነት" (of kort "መንነት") de gangbare volgorde?
+- `c.observing.b` (m): "ኣብታ ሓንቲ መዓልቲ" voor "dezelfde dag": leest dat als "op dezelfde dag" of als "op één dag"? Beter "በታ መዓልቲ እቲኣ" (zoals c.roster.b)?
+- `c.knives.b` (m): "ከም መጓፍሕቲ" voor "als een klauw" (vingers naar binnen buigen): begrijpt een lezer dit woord, of beter "ከም ጽፍሪ ዑፍ"?
+- `c.dosing.s` (m): "ፍርያት" (product/opbrengst) voor schoonmaakmiddel, in alle c.dosing-teksten: duidelijk, of beter "መጽረዪ"?
+- `c.leavesite.s` (m): "ደወል ሓደጋ ብኸመይ ከም ዝኽፈት" voor "het alarm aanzetten": leest ዝኽፈት als aanzetten, of als openen/uitzetten? Elders staat ኣላርም (c.closing.b).
+- `c.photo.s` (m): Doos is hier ሳንዱቕ, in c.happened.s ካርቶን en elders in de app meestal ሳጹን. Eén woord kiezen?
+- `c.handsigns.b` (m): "ኣየኖት ምልክታት ከም ዝሰርሑ" voor "welke tekens hier gebruikt worden": natuurlijk, of beter "ኣየኖት ምልክታት ከም ዝጥቀሙሉ"?
+- `be.w.recht`: Woordglossen zonder m/f gebruiken soms mannelijk "je" (be.w.recht ዝፈቕደልካ, be.w.bezwaar ዘይትሰማማዕ, be.w.gemeenteraad ከተማኻ, be.w.oproepingsbrief እትድምጽ) en soms meervoud (be.w.premie ትኸፍልዎ, be.w.ww ስራሕኩም). Eén lijn kiezen (neutraal meervoud)?
+- `c.understood.b` (x): De x-vorm ontbrak en is nu toegevoegd (meervoud/beleefd, zoals de andere tips). Graag nalezen.
+- `be.c.boundaries.b` (m): "staring" staat als "ኣጸቢቕካ ምጥማት" (goed/aandachtig kijken). Is dat duidelijk als ongewenst staren, of beter "ኣዒንቲ ተኺልካ ምጥማት"? (ook f)
+- `be.c.review.b` (m): "your mentor at the company" staat als "መሰልጠኒ" (trainer), ook in be.c.review.s/.w. Past dat voor een stagementor, of is er een beter woord?
+- `c.dough.b` (m): "do not shake the bags hard" staat als "ብሓይሊ ኣይተንቀሳቕሶም" (niet hard bewegen). Duidelijk genoeg, of beter "ኣይተነቕንቖም" (schudden)?
+- `c.housecall.b` (m): "the old parts" staat als "ኣረጊት ኣቑሑ" (oude spullen). Beter "ኣረጊት ክፋላት"?
+- `kjn.u.basis.1`: "Ik kan ..." staat afwisselend als "... ይኽእል እየ" (basis.1-3, homeinstall, evbike) en "... እኽእል እየ" (de rest). Eén vorm kiezen?
+- `be.c.mychoice.o2`: De keuzes o1-o3 zijn onpersoonlijk ("dat het nog niet bekend is"), het Engels zegt "you". Bewust (zelfstandig naamwoord-stijl), of beter met "ኢኹም"?
+- `be.c.join.o2` (f): f "ኣይትኸዲ" / x "ኣይትኸዱ", maar m "ኣይትኺድ" en elders f "ኣይትኺዲ". Welke spelling?
+
+### Perzisch
+
+**Fout (A), verbeterd in 8 teksten:**
+- `c.arrive.a.why`: Het Engels spreekt de lezer aan ("you"); de vertaling sprak in de derde persoon (آمده، است، می‌کند).
+- `w.alleenpersoneel`: "may go in" (mogen) was weggevallen: er stond alleen "gaan naar binnen".
+- `be.c.letters.w`: De termijn ("a date by which you must react") was verzwakt tot "een datum om te antwoorden"; "moet" ontbrak.
+- `be.c.kids.b`: "may not fire you" is een verbod (recht); نمی‌تواند leest als "kan niet"; nu حق ندارد zoals in be.c.findwork.b.
+- `c.checkfirst`: 'Never' ontbrak in de titel: de regel werd zwakker.
+- `c.evcar.b`: "may" (toestemming) stond als "kan" (می‌تواند); nu اجازه دارد.
+- `be.c.login.s`: "itsme code" zonder "code" (zelfde fout als eerder in be.s.login.3); nu کد itsme.
+- `ui.moreDutchLibrary`: هم‌زبان betekent 'iemand met dezelfde taal', niet taalmaatje; nu 'gesprekspartner om te oefenen'.
+
+**Vragen voor een moedertaalspreker** (niet veranderd):
+- `w.plas`: Plas = چالهٔ آب (eigenlijk een kuil met water), terwijl de uitleg ook olie noemt. Duidelijk, of beter 'آب یا روغنِ ریخته روی زمین'?
+- `w.geen`: Geen = 'هیچ، ندارم': is ندارم ('ik heb niet') als betekenis van geen niet misleidend (bv. 'Ik ben geen baas')? Alleen 'هیچ، نه' houden?
+- `c.site.s`: 'یک نرده نیست' voor 'a railing is missing': leest dat als 'er ontbreekt een stuk leuning' of als 'er is helemaal geen leuning'? Beter 'یکی از نرده‌ها نیست'?
+- `c.donetoday.q`: 'Heb je de vloer al gedaan?': 'al' (dat de les leert) staat er niet in. Natuurlijk Perzisch zo, of 'تا حالا / دیگر' toevoegen?
+- `be.c.housing.b`: 'Your employer may only take money off your pay when the law allows it' staat als 'فقط وقتی می‌تواند' (kan). Door 'که قانون اجازه بدهد' is het duidelijk; toch 'فقط وقتی حق دارد' zoals in c.deductions.b?
+- `c.power.s`: 'یک لامپ آویزان کنی' (een peertje ophangen) voor 'hang a lamp'; ook c.power.q gebruikt لامپ. Natuurlijk, of 'یک چراغ نصب کنی'?
+- `w.riem`: 'قلاده' is eigenlijk de halsband; voor de riem (lijn) zou 'بند قلاده' kunnen. Leest 'قلادهٔ کوتاه' (c.kennel.a) goed als korte lijn, of liever 'بند قلادهٔ کوتاه'?
+- `s.animalsafe.3`: 'مرا گاز گرفته‌اند' (meervoud: 'ze hebben me gebeten') klinkt alsof mensen beten. Is 'گازم گرفته‌اند' of 'گاز خورده‌ام' natuurlijker voor een dierenbeet?
+- `w.sieraad`: Eerder is 'جواهر' (alleen kostbare sieraden) vervangen door 'زیورآلات'. Hier staat 'جواهر، زیورآلات'. Alleen 'زیورآلات' laten staan?
+- `w.kilometerstand`: 'کیلومترشمار' is de teller (het apparaat); de stand heet in Iran vaak 'کارکرد'. Is 'کیلومتر کارکرد (خودرو چند کیلومتر رفته)' duidelijker? Ook s.carready.3 'کیلومتر را ... بنویس'.
+- `c.animalsafe.a`: 'بهتر است نه.' voor 'Liever niet.' (ook in .a.why): natuurlijk genoeg, of liever 'ترجیحاً نه.'?
+- `s.playtime.3`: 'هر بار فقط یک بچه می‌تواند روی سرسره برود' (kan) voor 'mag': leest dit duidelijk als regel, of beter 'اجازه دارد'?
+- `be.w.waarderen`: '(مدرک را) به رسمیت شناساندن' voor 'laten erkennen': begrijpelijk voor een laaggeletterde lezer, of eenvoudiger 'مدرک را رسمی تأیید کنند'?
+- `c.greetvisitor`: Bezoeker in een kantoor is 'مهمان' (gast). Goed, of liever 'مراجعه‌کننده' (ook in c.greetvisitor.b/.s/.w)?
+- `c.knock.p`: 'صبح بخیر، نظافت.' als 'Goedemorgen, schoonmaak/housekeeping': natuurlijk, of beter 'صبح بخیر، از بخش نظافت هستم.'?
+- `c.mucking.b`: manure pit = 'مخزن کود' en manure tank = 'تانک کود' zijn bijna hetzelfde woord. Is 'چاله/چاه کود' voor de mestput duidelijker (dan ook in .p, .s, .w)?
+- `be.c.feelwell.b`: 'You may also ask for a talk with the occupational doctor' staat als خودت هم می‌توانی (kunnen). Duidelijk genoeg als recht, of beter حق داری؟
+- `c.roof`: 'hooked on' als قلاب‌شده: begrijpt een lezer dit (vastgehaakt aan een lijn), of beter همیشه وصل به طناب ایمنی?
+- `be.c.details.o1`: BE-keuzes (be.c.details, be.c.aihelp, be.c.aiprivate, be.c.nextstep, be.c.placement) staan in de gebiedende wijs, NL-keuzes beschrijvend (می‌کنی). Een foute keuze als bevel ('صبر کن: ... خیلی پیری') kan als advies gelezen worden. Allemaal beschrijvend maken?
+- `c.restock.p`: 'Hij kan niet terug' als نمی‌تواند برگردد: natuurlijk, of beter نمی‌شود برش گرداند?
+- `ui.briefjeWhat`: 'app' is hier برنامه, maar in ui.moreDutch, ui.moreDutchLetters en de tips اپ. Eén woord kiezen?
+- `c.freezer`: freezer = اتاق انجماد, cold room in c.goodsin.b = سردخانه. Is اتاق انجماد gewoon, of beter سردخانهٔ زیر صفر / فریزر؟
+
+### Dari
+
+**Fout (A), verbeterd in 22 teksten:**
+- `c.arrive.a.why`: Derde persoon (آمده، نو است، شروع می‌کند) terwijl het Engels "you" zegt; nu شما zoals de andere why-regels.
+- `c.mustcan.a.why`: "what you must do" werd onpersoonlijk (چه باید کرد); nu met شما.
+- `w.alleenpersoneel`: "may go in" was weggevallen: er stond "alleen wie hier werkt gaat naar binnen".
+- `w.verbodentoegang`: "you may not go in" stond als "u kunt niet naar binnen"; een verbod is duidelijker met اجازه ندارید.
+- `w.oordoppen`: "آن‌ها را بگذارید" kan gelezen worden als "leg ze hier neer"; bedoeld is: draag ze (in je oren).
+- `be.c.bsn`: Het Engels houdt "rijksregisternummer" in het Nederlands; dat woord was weggevallen.
+- `be.c.bsn.w`: "rijksregisternummer" staat in het Engels in het Nederlands en was weggevallen; ook کود (mest) → کد (code), zoals besloten.
+- `be.c.bsn.s`: کود betekent mest/kunstmest, niet code; besloten is کد (zoals ui.unlockHint en c.reachable.b).
+- `be.c.bsn.o1`: کود betekent mest/kunstmest, niet code; besloten is کد (zoals ui.unlockHint en c.reachable.b).
+- `be.c.bsn.o3`: کود betekent mest/kunstmest, niet code; besloten is کد (zoals ui.unlockHint en c.reachable.b).
+- `be.c.housing.w`: "how long you may still stay" (recht) stond als "kunt"; nu اجازه دارید. Ook رایگان → مفت zoals besloten.
+- `be.c.jobends.w`: "how long you may stay" (recht) stond als "kunt"; nu اجازه دارید. Ook رایگان → مفت zoals besloten.
+- `w.niet`: "…" na نَ gevolgd door een spatie telt als zinseinde (2 zinnen tegen 1 in het Engels).
+- `c.litter.a.why`: کی leest in het Dari als 'wie'; het Engels zegt 'wanneer' (zoals de eerdere fix in c.leave.a.why).
+- `c.naptime.a.why`: 'از کی' kan als 'van wie' gelezen worden; bedoeld is 'sinds wanneer'.
+- `c.hazardous.a.why`: Lijdende vorm verborg wie het wegzet; het Engels spreekt de lerende aan.
+- `w.laag`: قطار is in de app 'rij' (w.rij); een laag op een pallet is طبقه.
+- `s.stockcount.1`: قطار betekent rij, niet laag; vijf rijen is iets anders dan vijf lagen.
+- `c.sickanimal.b`: 'از کی' leest in het Dari als 'van wie'; bedoeld is 'sinds wanneer' (zoals de eerdere fix in c.leave.a.why).
+- `c.sickanimal.w`: 'از کی' leest als 'van wie'; bedoeld is 'sinds wanneer'.
+- `c.boiler.b`: کود betekent mest; 'code' is کد (zoals eerder in c.reachable.b besloten).
+- `c.evcar.b`: 'may' (toestemming) stond als 'kan' (می‌تواند); in een veiligheidstekst moet het 'mag' zijn.
+
+**Teruggestuurd door de tweede lezer** (oude tekst blijft):
+- `s.restock.2`: Doos is in de woordenlijst (w.doos) en in de hele les c.restock قطی; کارتن is niet consequenter en de oude tekst was goed.
+- `w.verzegeling`: Doos is in de woordenlijst (w.doos) en in de les c.restock قطی; de oude tekst was goed.
+- `c.carready.a`: تقریباً is gewoon Dari voor 'bijna' en staat ook in w.bijna; de nieuwe tekst is niet duidelijk beter.
+- `c.carready.a.why`: تقریباً is gewoon Dari voor 'bijna' en staat ook in w.bijna; de nieuwe tekst is niet duidelijk beter.
+
+**Vragen voor een moedertaalspreker** (niet veranderd):
+- `be.c.contract.b`: In de Belgische tips staat "gratis" als رایگان (ook in de vaste slotzin be.closing.*), maar be.w.juridischloket en de NL-teksten gebruiken مفت. Overal مفت maken (dan ook de slotzin en alle tips die hem letterlijk bevatten tegelijk)?
+- `be.c.letters.p`: Zin om te zeggen tegen een collega staat in تو (می‌توانی کمکم کنی؟), de andere .p-zinnen in شما. Zo laten (Nederlands "je") of شما?
+- `s.nearmiss.1`: "Pas op" is hier هوش کن (تو), in c.safetysigns.a en c.site.s هوش کنید. Eén vorm kiezen?
+- `c.permitwork.a.why`: "you, and your task" is letterlijk "خود تان، و وظیفهٔ تان". Begrijpelijk, of beter "شما، و می‌گویید که وظیفهٔ تان چیست"?
+- `be.c.harvest.b`: Krat is hier جعبه en stukloon "مزد کارمزدی (stukloon)"; elders krat = صندوق حاصل. Is "مزد کارمزدی" niet dubbelop, en welk woord voor krat?
+- `be.c.illness.b`: "to check that you are sick" is vertaald als "om te zien dat u echt niet kunt werken". Goed genoeg, of letterlijker "تا ببیند که واقعاً مریض هستید"?
+- `be.c.illness.s`: "«چه مریضی دارید؟». چه می‌کنید؟": punt na het vraagteken en het sluitende aanhalingsteken. Nodig voor de zinnentelling, maar leest het vreemd voor een Dari-lezer?
+- `c.angles.a`: Rechte hoek is 'زاویهٔ راست' (ook c.angles.b, w.winkelhaak). Is 'زاویهٔ قایمه' niet het gewone woord in Afghanistan, of is 'زاویهٔ راست' duidelijk genoeg?
+- `c.animalsafe.a`: 'Liever niet' = 'بهتر است نه' (ook c.animalsafe.a.why). Natuurlijk, of beter 'بهتر است که نی'?
+- `s.boiler.1`: 'too low' is 'بسیار پایین' (= heel laag); ook c.apk.a 'بسیار کم'. Duidelijk genoeg dat het onder de grens is, of beter 'از حد کم'?
+- `w.agressief`: 'پرخاشگر' voor agressief: begrijpt een lezer met weinig school dit, of is een gewoner woord beter (bv. 'جنگره، قهری که می‌خواهد آزار بدهد')?
+- `w.uitmesten`: 'پارو کشیدن از طویله': natuurlijk voor uitmesten, of beter 'طویله را از پارو پاک کردن' (zoals s.mucking.1)?
+- `w.geur`: Los woord 'بوی' voor 'de geur': gewoon in Dari, of beter 'بو'?
+- `be.w.startkwalificatie`: 'تعلیمات کاهلان' voor volwassenenonderwijs: کاهل kan ook als 'lui' gelezen worden. Gangbaar Afghaans, of is 'تعلیمات بزرگسالان' duidelijker voor iemand met weinig scholing?
+- `be.s.council.2`: 'May I vote' (gaat over stemrecht) staat als 'آیا می‌توانم ... رأی بدهم؟' (kan ik). Duidelijk genoeg als vraag naar het recht, of beter 'آیا حق دارم ... رأی بدهم؟'? (Zelfde bij be.s.kids.2.)
+- `c.photo.b`: 'محصولات محرم' voor geheime producten: gangbaar in Afghanistan, of is 'محصولات محرمانه' / 'محصولات سری' duidelijker?
+- `be.w.proeftijd`: 'جبران اطلاع قبلی' voor opzegvergoeding: begrijpelijk, of is 'پول مدت اطلاع' / 'معاش مدت اخطار' gewoner?
+- `c.animalsafe.p`: 'مرا گزیده‌اند' (meervoud, 'ze hebben mij gebeten') voor 'ik ben gebeten' door een dier: natuurlijk, of beter 'مرا گزید' / 'گزیده شده‌ام'?
+- `c.carready.b`: Automatten zijn hier پایدان‌ها, maar in c.ebike.b is پایدان het pedaal van de fiets. Duidelijk, of beter 'فرش موتر / پاپوش موتر'?
+- `c.campsite.s`: 'موسیقی بلند می‌نوازند' klinkt als zelf een instrument bespelen. Beter 'موسیقی بلند پخش می‌کنند' (muziek aanzetten)?
+- `c.themepark`: Titel 'قانون مصئونیت هرگز نرم نمی‌شود' is letterlijk 'never bends'. Begrijpelijk, of beter 'قانون مصئونیت استثنا ندارد'?
+- `c.lostchild.b`: 'تا قد او پایین شوید' voor 'get down to their height': natuurlijk, of beter 'خم شوید یا بنشینید تا هم‌قد طفل شوید'?
+- `c.fifo.s`: Schap is hier الماری (kast), in c.ebike.o3 رف. Is الماری goed voor een open schap in de winkel/koelcel?
+- `c.handscanner.b`: 'تنها OK را فشار ندهید' kan gelezen worden als 'druk niet alleen op OK'. Duidelijker: 'بدون خواندن OK را فشار ندهید'?
+
+### Somalisch
+
+**Fout (A), verbeterd in 9 teksten:**
+- `c.lift.b`: 'Do not twist' stond als 'buig je lichaam niet' (qalloocin = buigen, zoals w.buigen); bedoeld is niet draaien/verdraaien.
+- `be.c.payslip.p`: 'Veel uren' i.p.v. 'meer uren (dan op de loonbrief)': de klacht verliest zijn betekenis.
+- `be.s.agency.1`: Las als 'ik werk op een uitzendkantoor'; bedoeld is 'via een uitzendkantoor', zoals in s.agency.1.
+- `be.s.neighbours.1`: Verleden tijd 'woonde' terwijl je er nog woont; nu tegenwoordige tijd, zoals s.neighbours.1.
+- `c.repairs.b`: 'ha istaagin jaranjarada ugu sarreysa' leest als 'stop/zet de hoogste ladder niet'; bedoeld is: niet op de bovenste trede staan.
+- `c.complaint.b`: 'ma aha inaad' kan gelezen worden als 'je mag niet'; EN zegt: je hoeft het niet zelf op te lossen.
+- `c.dough.w`: 'gacan-gashi' is een handschoen (zo ook in c.dough.b), niet een mouw; 'naar binnen' ontbrak.
+- `c.boiler.b`: 'laydhka' betekent stroom/licht, niet aansteker; de aansteker als vonkbron viel weg.
+- `be.c.aiprivate.b`: EN zegt 'never'; 'weligaa' ontbrak, zoals elders in de app.
+
+**Teruggestuurd door de tweede lezer** (oude tekst blijft):
+- `c.greetvisitor.w`: 'Qiyaas' is vrouwelijk (qiyaasta), dus onderwerpsvorm 'qiyaasi' was juist; 'qiyaasu' is fout.
+
+**Vragen voor een moedertaalspreker** (niet veranderd):
+- `be.c.kids.b`: 'Lammaanahaaga ma ilmo ayuu dhalayaa?': klinkt 'ayuu' (hij) natuurlijk voor een partner die bevalt, of beter 'ayay dhalaysaa' of 'Ilmo ma la filaysaan?'
+- `be.c.rights.b`: Werkloosheidsuitkering heet hier en in be.c.rights.w 'kaalmada shaqo la'aanta', in be.c.contract.b, be.c.ww en be.c.jobends.b 'gargaarka shaqo la'aanta'. Eén term kiezen?
+- `c.angles.a`: 'Xagashani' naast 'xagal qumman' in dezelfde zin (elders ook 'xagalka'): is 'xagal' vrouwelijk (xagasha) of mannelijk (xagalka)? Overal gelijk maken.
+- `c.safereason.q`: 'Maxay albaabku u xiran yahay?' (en w.waarom 'maxay'): 'maxay' bij een mannelijk onderwerp; is dit gangbare spreektaal of beter 'Muxuu albaabku u xiran yahay?'
+- `c.lift.a.why`: 'oo tiri' is een gebiedende wijs (tel!); EN beschrijft 'en je telt'. Beter 'oo waad tirisaan', of is dit goed zo in een korte uitleg?
+- `c.fifo.a`: 'Kan ugu da’da weyn' (de oudste) voor een doos: 'da'' is leeftijd van mensen of dieren. Natuurlijk, of beter 'kan ugu horreeyay' / 'kan ugu duugsan'? (ook c.fifo.a.why en c.fifo.b)
+- `c.harvest.a`: 'Ik moet er nog twee doen' staat als 'Laba kale ayaa haray' (er zijn er nog twee over). Goed genoeg, of moet 'moeten' erin ('Laba kale ayaa ii harsan oo waa inaan sameeyo')?
+- `s.solar.1`: 'De omvormer hangt op zolder' = 'wuxuu ku dheggan yahay' (zit vastgeplakt). Natuurlijk, of beter 'wuxuu ku xiran yahay' / 'wuxuu ku sudhan yahay'?
+- `s.knock.3`: 'Kaarkayga furuhu kuma shaqeeyo albaabkan' (mijn sleutelkaart): klinkt 'kaarkayga furuhu' natuurlijk, of beter 'Kaarka furaha ee aan haysto'?
+- `s.complaint.1`: 'Waan ka xumahay inaan taas maqlo' (ook c.complaint.a) is letterlijk 'I am sorry to hear that'. Natuurlijk Somalisch, of korter 'Waan ka xumahay taas'?
+- `be.s.insurance.2`: 'Wordt dit terugbetaald?' = 'Tan dib ma loo bixiyaa (ma la daboolaa)?'. Is dit duidelijk, of beter 'Lacagta tan dib ma la iigu celinayaa?'
+- `w.uitlaten`: Hond staat hier als 'eey', elders als 'ey/eyga' (w.hond, s.animalsafe.2). Eén spelling kiezen?
+- `c.newhome.o3`: 'Weydiiso deriskaagii hore' tegenover 'Weydii' in de andere tips: allebei goed als gebiedende wijs, of overal 'Weydii'?
+- `c.boiler.b`: Is 'shidaha sigaarka' een gewoon woord voor aansteker, of beter 'laydhar' / 'kabriid'?
+- `c.milking.b`: 'boodh' voor bordje kan ook 'stof' betekenen: duidelijk genoeg, of beter 'calaamad qoran'?
+- `a.what.b`: 'Kuma beddelo koorso luqadeed …': leest dit als 'vervangt geen taalcursus', of kan het omgekeerd gelezen worden? Beter 'Ma beddelo …'?
+- `be.c.join.b`: 'shaqo tabarucaad ah' en 'Shaqada tabarucaaddu': juiste spelling, of 'tabarruc' zoals in be.c.mychoice.b?
+- `c.evacuation.b`: 'Aad meesha isu imaatinka' (ga naar): duidelijk, of beter 'Tag …' omdat 'aad' ook 'zeer' betekent? Idem be.c.join.b en be.c.join.o1.
+- `c.kennel.o2`: 'eygu wuu joogi' en in c.kennel.o3 'waad soo noqon' (toekomst zonder 'doonaa'): natuurlijk, of 'wuu joogi doonaa' / 'waad soo noqon doontaa'?
+- `c.sickanimal.s`: 'Bakayle ayaan cunin' (en c.festival.p 'Qof ayaan fiicnayn'): kan 'ayaan' als 'ik' gelezen worden? Beter 'Bakayle ma cunin …'?
+- `ui.sectorRecreation`: 'Hoteelka' hier, 'hudheel' in alle hoteltips: één woord kiezen?
+- `be.c.nextstep.b`: duaal leren heet hier 'waxbarasho labo-geesood ah', in be.c.placement.b 'waxbarashada labada meelood': één term kiezen?
 
 ## Kritische controle 2 november 2026, ronde 2: woorden, zinnen en gesprekjes
 

@@ -19,36 +19,36 @@ export const ti: Gloss = {
     'be.s.login.3': 'ኮድ itsme ንዝኾነ ሰብ ኣይህቦን።', // nieuw, nalezen // nagelezen AI ronde 3
     'be.c.login': { m: 'ምእታውካ ናትካ ጥራይ እዩ', f: 'ምእታውኪ ናትኪ ጥራይ እዩ', x: 'ምእታውኩም ናትኩም ጥራይ እዩ' }, // nieuw, nalezen // nagelezen AI ronde 3
     'be.c.login.b': { m: 'መሕለፊ ቃልካን itsmeን ንዓኻ ጥራይ እዮም። ንዝኾነ ሰብ ኣይትሃቦም፡ ንኣስራሒ ወይ ንመሳርሕቲ እውን ከይተረፈ። ኣብ ናይ ሓባር ኮምፒተር፡ ምስ ወዳእካ ኩሉ ግዜ ካብ ሕሳብ ውጻእ። ንቑሩብ ትኸይድ ዲኻ? ስክሪን ዕጸዎ። መሕለፊ ቃል ረሲዕካ ዲኻ? ካብ ክፍሊ IT (ICT-afdeling) ሓድሽ ሕተት። ሕግታት ኮምፒተር ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕካ እንታይ ሕግታት ከም ዘለዉ ንክፍሊ IT ሕተት።', f: 'መሕለፊ ቃልኪን itsmeን ንዓኺ ጥራይ እዮም። ንዝኾነ ሰብ ኣይትሃብዮም፡ ንኣስራሒ ወይ ንመሳርሕቲ እውን ከይተረፈ። ኣብ ናይ ሓባር ኮምፒተር፡ ምስ ወዳእኪ ኩሉ ግዜ ካብ ሕሳብ ውጽኢ። ንቑሩብ ትኸዲ ዲኺ? ስክሪን ዕጸውዮ። መሕለፊ ቃል ረሲዕኪ ዲኺ? ካብ ክፍሊ IT (ICT-afdeling) ሓድሽ ሕተቲ። ሕግታት ኮምፒተር ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኪ እንታይ ሕግታት ከም ዘለዉ ንክፍሊ IT ሕተቲ።', x: 'መሕለፊ ቃልኩምን itsmeን ንዓኹም ጥራይ እዮም። ንዝኾነ ሰብ ኣይትሃብዎም፡ ንኣስራሒ ወይ ንመሳርሕቲ እውን ከይተረፈ። ኣብ ናይ ሓባር ኮምፒተር፡ ምስ ወዳእኩም ኩሉ ግዜ ካብ ሕሳብ ውጽኡ። ንቑሩብ ትኸዱ ዶ? ስክሪን ዕጸውዎ። መሕለፊ ቃል ረሲዕኩም ዶ? ካብ ክፍሊ IT (ICT-afdeling) ሓድሽ ሕተቱ። ሕግታት ኮምፒተር ካብ ትካል ናብ ትካል ይፈላለ፡ ኣብ ቦታ ስራሕኩም እንታይ ሕግታት ከም ዘለዉ ንክፍሊ IT ሕተቱ።' }, // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.login.p': "ንቑሩብ እኸይድ ኣለኹ። ስክሪነይ እዓጹ።", // nieuw, nalezen
+    'be.c.login.p': "ንቑሩብ እኸይድ ኣለኹ። ስክሪነይ እዓጹ።", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.login.s': { m: 'ተቖጻጻሪኻ ወረቓቕቲ ቀልጢፉ ንምድላው ኮድ itsmeን መሕለፊ ቃልን ይሓተካ። እንታይ ትገብር?', f: 'ተቖጻጻሪኺ ወረቓቕቲ ቀልጢፉ ንምድላው ኮድ itsmeን መሕለፊ ቃልን ይሓተኪ። እንታይ ትገብሪ?', x: 'ተቖጻጻሪኹም ወረቓቕቲ ቀልጢፉ ንምድላው ኮድ itsmeን መሕለፊ ቃልን ይሓተኩም። እንታይ ትገብሩ?' }, // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.login.o1': "ኣይፋል ምባል፡ ንሱ እናሓገዘ ብውልቂ ምእታው።", // nieuw, nalezen
-    'be.c.login.o2': "ሓለቓ ስለ ዝኾነ፡ ሓንሳእ ጥራይ ምሃብ።", // nieuw, nalezen
-    'be.c.login.o3': "ደሓር ክጥቀመሉ ኣብ ወረቐት ምጽሓፍ።", // nieuw, nalezen
-    'be.c.login.w': "ብitsme ሓደ ሰብ ግብሪ፡ ሓገዝ ገንዘብን ወረቓቕቲ ጥዕናን ክርኢን ክቕይርን ይኽእል። ናይ ውልቂ ጥራይ እዩ። ብውልቂ ምእታውን ሓደ ሰብ ክሕግዝ ምፍቃድን ይከኣል።", // nieuw, nalezen
+    'be.c.login.o1': "ኣይፋል ምባል፡ ንሱ እናሓገዘ ብውልቂ ምእታው።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o2': "ሓለቓ ስለ ዝኾነ፡ ሓንሳእ ጥራይ ምሃብ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o3': "ደሓር ክጥቀመሉ ኣብ ወረቐት ምጽሓፍ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.w': "ብitsme ሓደ ሰብ ግብሪ፡ ሓገዝ ገንዘብን ወረቓቕቲ ጥዕናን ክርኢን ክቕይርን ይኽእል። ናይ ውልቂ ጥራይ እዩ። ብውልቂ ምእታውን ሓደ ሰብ ክሕግዝ ምፍቃድን ይከኣል።", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fa: Gloss = {
-    'be.s.login.3': "کد itsme خودم را به هیچ‌کس نمی‌دهم.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.login': "ورودت فقط مال خودت است", // nieuw, nalezen
-    'be.c.login.b': "رمز عبور و itsme تو فقط برای خودت است. آن‌ها را به هیچ‌کس نده، حتی به کارفرما یا همکارت. روی کامپیوتر مشترک، وقتی کارت تمام شد همیشه از حساب خارج شو. چند لحظه می‌روی؟ صفحه را قفل کن. رمزت را فراموش کردی؟ از بخش IT (ICT-afdeling) رمز تازه بخواه. قانون‌های کامپیوتر در هر شرکت فرق دارد: از بخش IT بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
-    'be.c.login.p': "چند لحظه می‌روم. صفحه‌ام را قفل می‌کنم.", // nieuw, nalezen
-    'be.c.login.s': "سرپرستت itsme و رمز عبورت را می‌خواهد تا کارهای اداری‌ات را زود درست کند. چه کار می‌کنی؟", // nieuw, nalezen
+    'be.s.login.3': "کد itsme خودم را به هیچ‌کس نمی‌دهم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login': "ورودت فقط مال خودت است", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.b': "رمز عبور و itsme تو فقط برای خودت است. آن‌ها را به هیچ‌کس نده، حتی به کارفرما یا همکارت. روی کامپیوتر مشترک، وقتی کارت تمام شد همیشه از حساب خارج شو. چند لحظه می‌روی؟ صفحه را قفل کن. رمزت را فراموش کردی؟ از بخش IT (ICT-afdeling) رمز تازه بخواه. قانون‌های کامپیوتر در هر شرکت فرق دارد: از بخش IT بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.p': "چند لحظه می‌روم. صفحه‌ام را قفل می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.s': "سرپرستت کد itsme و رمز عبورت را می‌خواهد تا کارهای اداری‌ات را زود درست کند. چه کار می‌کنی؟", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'be.c.login.o1': "نه بگو، و خودت وارد شو تا او کمک کند.", // nieuw, nalezen // nagelezen AI ronde 3
     'be.c.login.o2': "همین یک بار بده، چون رئیست است.", // nieuw, nalezen // nagelezen AI ronde 3
     'be.c.login.o3': "روی کاغذ بنویسش تا بعداً استفاده کند.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.login.w': "با itsme تو، کسی می‌تواند مالیات، کمک‌هزینه‌ها و مدارک پزشکی‌ات را ببیند و عوض کند. این فقط برای خودت است. می‌توانی خودت وارد شوی و بگذاری کسی کمکت کند.", // nieuw, nalezen
+    'be.c.login.w': "با itsme تو، کسی می‌تواند مالیات، کمک‌هزینه‌ها و مدارک پزشکی‌ات را ببیند و عوض کند. این فقط برای خودت است. می‌توانی خودت وارد شوی و بگذاری کسی کمکت کند.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-    'be.s.login.3': "کود itsme خود را به هیچ کس نمی‌دهم.", // nieuw, nalezen (AI-correctie 2 nov 2026)
-    'be.c.login': "ورود تان تنها مال خود تان است", // nieuw, nalezen
-    'be.c.login.b': "رمز و itsme شما تنها برای خود شماست. آن‌ها را به هیچ کس ندهید، حتی به کارفرما یا همکار تان. روی کمپیوتر مشترک، وقتی کار تان تمام شد همیشه از حساب خارج شوید. چند لحظه می‌روید؟ صفحه را قفل کنید. رمز خود را فراموش کردید؟ از بخش IT (ICT-afdeling) رمز نو بخواهید. مقررات کمپیوتر در هر کمپنی فرق می‌کند: از بخش IT بپرسید که مقررات جای کار شما چیست.", // nieuw, nalezen
-    'be.c.login.p': "چند لحظه می‌روم. صفحهٔ خود را قفل می‌کنم.", // nieuw, nalezen
-    'be.c.login.s': "سرپرست تان itsme و رمز شما را می‌خواهد تا کارهای اداری تان را زود جور کند. چه می‌کنید؟", // nieuw, nalezen
+    'be.s.login.3': "کد itsme خود را به هیچ کس نمی‌دهم.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'be.c.login': "ورود تان تنها مال خود تان است", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.b': "رمز و itsme شما تنها برای خود شماست. آن‌ها را به هیچ کس ندهید، حتی به کارفرما یا همکار تان. روی کمپیوتر مشترک، وقتی کار تان تمام شد همیشه از حساب خارج شوید. چند لحظه می‌روید؟ صفحه را قفل کنید. رمز خود را فراموش کردید؟ از بخش IT (ICT-afdeling) رمز نو بخواهید. مقررات کمپیوتر در هر کمپنی فرق می‌کند: از بخش IT بپرسید که مقررات جای کار شما چیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.p': "چند لحظه می‌روم. صفحهٔ خود را قفل می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.s': "سرپرست تان کد itsme و رمز شما را می‌خواهد تا کارهای اداری تان را زود جور کند. چه می‌کنید؟", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'be.c.login.o1': "نی بگویید، و خود تان داخل شوید تا او کمک کند.", // nieuw, nalezen // nagelezen AI ronde 3
     'be.c.login.o2': "همین یک بار بدهید، چون آمر شماست.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.login.o3': "روی کاغذ بنویسید تا بعداً استفاده کند.", // nieuw, nalezen
-    'be.c.login.w': "با itsme شما، کسی می‌تواند مالیه، کمک‌پول‌ها و اسناد صحی تان را ببیند و تغییر بدهد. این تنها برای خود شماست. می‌توانید خود تان داخل شوید و بگذارید کسی کمک تان کند.", // nieuw, nalezen
+    'be.c.login.o3': "روی کاغذ بنویسید تا بعداً استفاده کند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.w': "با itsme شما، کسی می‌تواند مالیه، کمک‌پول‌ها و اسناد صحی تان را ببیند و تغییر بدهد. این تنها برای خود شماست. می‌توانید خود تان داخل شوید و بگذارید کسی کمک تان کند.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {
@@ -161,13 +161,13 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    'be.s.login.3': "Koodhkayga itsme qofna ma siiyo.", // nieuw, nalezen
-    'be.c.login': "Gelitaankaagu adiga ayuu kuu gaar yahay", // nieuw, nalezen
-    'be.c.login.b': "Furahaaga sirta ah iyo itsme-kaagu adiga oo keliya ayay kuu yihiin. Qofna ha siin, xitaa loo-shaqeeyahaaga ama saaxiibka shaqada. Kombiyuutar la wadaago, had iyo jeer ka bax marka aad dhammayso. Wax yar ma tegaysaa? Xir shaashaddaada. Furaha sirta ah ma ilowday? Waaxda IT-ga (ICT-afdeling) ka codso mid cusub. Xeerarka kombiyuutarku way ku kala duwan yihiin shirkad kasta: weydii waaxda IT-ga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
-    'be.c.login.p': "Wax yar ayaan tegayaa. Shaashaddayda ayaan xirayaa.", // nieuw, nalezen
-    'be.c.login.s': "Madaxaagu wuxuu ku weydiinayaa koodhkaaga itsme iyo furahaaga sirta ah, si uu warqadahaaga si dhakhso ah u diyaariyo. Maxaad samaynaysaa?", // nieuw, nalezen
-    'be.c.login.o1': "Dheh maya, oo adigu gal inta uu ku caawinayo.", // nieuw, nalezen
-    'be.c.login.o2': "Sii hal mar oo keliya, maxaa yeelay waa madaxaaga.", // nieuw, nalezen
-    'be.c.login.o3': "Warqad ku qor, si uu goor dambe u isticmaalo.", // nieuw, nalezen
-    'be.c.login.w': "Isagoo isticmaalaya itsme-kaaga, qof ayaa ku arki kara oo beddeli kara canshuurtaada, gargaarkaaga iyo warqadahaaga caafimaadka. Adiga oo keliya ayuu kuu yahay. Adigu waad geli kartaa, oo qof ayaad u oggolaan kartaa inuu ku caawiyo.", // nieuw, nalezen
+    'be.s.login.3': "Koodhkayga itsme qofna ma siiyo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login': "Gelitaankaagu adiga ayuu kuu gaar yahay", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.b': "Furahaaga sirta ah iyo itsme-kaagu adiga oo keliya ayay kuu yihiin. Qofna ha siin, xitaa loo-shaqeeyahaaga ama saaxiibka shaqada. Kombiyuutar la wadaago, had iyo jeer ka bax marka aad dhammayso. Wax yar ma tegaysaa? Xir shaashaddaada. Furaha sirta ah ma ilowday? Waaxda IT-ga (ICT-afdeling) ka codso mid cusub. Xeerarka kombiyuutarku way ku kala duwan yihiin shirkad kasta: weydii waaxda IT-ga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.p': "Wax yar ayaan tegayaa. Shaashaddayda ayaan xirayaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.s': "Madaxaagu wuxuu ku weydiinayaa koodhkaaga itsme iyo furahaaga sirta ah, si uu warqadahaaga si dhakhso ah u diyaariyo. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o1': "Dheh maya, oo adigu gal inta uu ku caawinayo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o2': "Sii hal mar oo keliya, maxaa yeelay waa madaxaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.o3': "Warqad ku qor, si uu goor dambe u isticmaalo.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.login.w': "Isagoo isticmaalaya itsme-kaaga, qof ayaa ku arki kara oo beddeli kara canshuurtaada, gargaarkaaga iyo warqadahaaga caafimaadka. Adiga oo keliya ayuu kuu yahay. Adigu waad geli kartaa, oo qof ayaad u oggolaan kartaa inuu ku caawiyo.", // nieuw, nalezen // nagelezen AI 15 dec
 };

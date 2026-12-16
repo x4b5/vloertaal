@@ -21,45 +21,45 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    'be.w.belastingdienst': "FOD Financiën (ቤት ጽሕፈት ግብሪ ፌደራል)", // nieuw, nalezen
+    'be.w.belastingdienst': "FOD Financiën (ቤት ጽሕፈት ግብሪ ፌደራል)", // nieuw, nalezen // nagelezen AI 15 dec
     'be.w.terugbetalen': 'ተመላሲ ገንዘብ ምርካብ', // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.letters.a': "እወ፡ ብMyMinfin። ገንዘብ ይምለሰለይ እዩ።", // nieuw, nalezen
-    'be.c.letters': "ደብዳቤታት ሸለል ኣይትበሉ", // nieuw, nalezen
-    'be.c.letters.b': "ካብ FOD Financiën (ግብሪ)፡ gemeente፡ RVA ወይ OCMW ዝመጹ ደብዳቤታት ሸለል ኣይትበልዎም። ብዙሓት ደብዳቤታት ብኢንተርነት እውን ይመጹ፡ ኣብ eBoxኹም። ከተንብብዎም ክሕግዘኩም ዝእመን ሰብ ሕተቱ። መግለጺ ግብሪ (aangifte) ኣብ MyMinfin ብitsme ወይ ብeID ትገብሩ። ብዙሕ ግዜ ዝተመልአ ሓሳብ ይመጸኩም፡ ጽቡቕ ገይርኩም ተቖጻጸርዎ። FOD Financiën ብናጻ ይሕግዘኩም። ቆልዑ ኣለዉኹም ዶ? Groeipakket ካብ መንግስቲ ፍላንደርስ ንቆልዑ ዝወሃብ ገንዘብ እዩ። ናይ ገንዘብ ጸገም? OCMWን CAWን ብናጻ ይሕግዙ። ብዛዕባ ገንዘብ ምኽሪ፡ wikifin.be። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።", // nieuw, nalezen
-    'be.c.letters.p': "ደብዳቤ በጺሑኒ። ክትሕግዘኒ ትኽእል ዶ?", // nieuw, nalezen
-    'be.c.letters.s': "ካብ FOD Financiën ደብዳቤ ይመጸኩም። ኣይተረድኣኩምን። እንታይ ትገብሩ?", // nieuw, nalezen
-    'be.c.letters.o1': "ከተንብብዎ ክሕግዘኩም ዝእመን ሰብ ሕተቱ።", // nieuw, nalezen
-    'be.c.letters.o2': "ኣብ መሳቢ ኣእትውዎ እሞ ተጸበዩ።", // nieuw, nalezen
-    'be.c.letters.o3': "ምናልባት ረኽላም ስለ ዝኾነ፡ ደርብይዎ።", // nieuw, nalezen
-    'be.c.letters.w': "ወግዓዊ ደብዳቤታት ብዙሕ ግዜ ክትምልሱሉ ዘለኩም ዕለት ኣለዎም። ብግዜኡ እንተ መለስኩም፡ ጸገማት ብዙሕ ግዜ ብቐሊሉ ይፍትሑ። ምናልባት ገንዘብ እውን ይምለሰልኩም።", // nieuw, nalezen
+    'be.c.letters.a': "እወ፡ ብMyMinfin። ገንዘብ ይምለሰለይ እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters': "ደብዳቤታት ሸለል ኣይትበሉ", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.b': "ካብ FOD Financiën (ግብሪ)፡ gemeente፡ RVA ወይ OCMW ዝመጹ ደብዳቤታት ሸለል ኣይትበልዎም። ብዙሓት ደብዳቤታት ብኢንተርነት እውን ይመጹ፡ ኣብ eBoxኹም። ከተንብብዎም ክሕግዘኩም ዝእመን ሰብ ሕተቱ። መግለጺ ግብሪ (aangifte) ኣብ MyMinfin ብitsme ወይ ብeID ትገብሩ። ብዙሕ ግዜ ዝተመልአ ሓሳብ ይመጸኩም፡ ጽቡቕ ገይርኩም ተቖጻጸርዎ። FOD Financiën ብናጻ ይሕግዘኩም። ቆልዑ ኣለዉኹም ዶ? Groeipakket ካብ መንግስቲ ፍላንደርስ ንቆልዑ ዝወሃብ ገንዘብ እዩ። ናይ ገንዘብ ጸገም? OCMWን CAWን ብናጻ ይሕግዙ። ብዛዕባ ገንዘብ ምኽሪ፡ wikifin.be። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንjustitiehuis (ናጻ ሕጋዊ ምኽሪ) ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.p': "ደብዳቤ በጺሑኒ። ክትሕግዘኒ ትኽእል ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.s': "ካብ FOD Financiën ደብዳቤ ይመጸኩም። ኣይተረድኣኩምን። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o1': "ከተንብብዎ ክሕግዘኩም ዝእመን ሰብ ሕተቱ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o2': "ኣብ መሳቢ ኣእትውዎ እሞ ተጸበዩ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o3': "ምናልባት ረኽላም ስለ ዝኾነ፡ ደርብይዎ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.w': "ወግዓዊ ደብዳቤታት ብዙሕ ግዜ ክትምልሱሉ ዘለኩም ዕለት ኣለዎም። ብግዜኡ እንተ መለስኩም፡ ጸገማት ብዙሕ ግዜ ብቐሊሉ ይፍትሑ። ምናልባት ገንዘብ እውን ይምለሰልኩም።", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fa: Gloss = {
-    'be.w.belastingdienst': "FOD Financiën (ادارهٔ مالیات فدرال)", // nieuw, nalezen
-    'be.w.terugbetalen': "پس گرفتن (پول)", // nieuw, nalezen
-    'be.c.letters.a': "بله، از طریق MyMinfin. پول پس می‌گیرم.", // nieuw, nalezen
-    'be.c.letters': "نامه‌ها را نادیده نگیر", // nieuw, nalezen
-    'be.c.letters.b': "نامه‌های FOD Financiën (مالیات)، شهرداری (gemeente)، RVA یا OCMW را نادیده نگیر. خیلی از نامه‌ها آنلاین هم می‌آیند، در eBox تو. از کسی که به او اعتماد داری بخواه در خواندن کمکت کند. اظهارنامهٔ مالیاتی (aangifte) را در MyMinfin انجام می‌دهی، با itsme یا eID. اغلب یک پیشنهاد ازپیش‌پرشده می‌گیری: آن را خوب چک کن. FOD Financiën رایگان کمکت می‌کند. بچه داری؟ Groeipakket پولی برای بچه‌هایت از دولت فلاندر است. مشکل مالی؟ OCMW و CAW رایگان کمک می‌کنند. نکته‌هایی دربارهٔ پول: wikifin.be. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen
-    'be.c.letters.p': "نامه‌ای گرفته‌ام. می‌توانی کمکم کنی؟", // nieuw, nalezen
-    'be.c.letters.s': "نامه‌ای از FOD Financiën می‌گیری. آن را نمی‌فهمی. چه کار می‌کنی؟", // nieuw, nalezen
-    'be.c.letters.o1': "از کسی که به او اعتماد داری بخواه در خواندنش کمکت کند.", // nieuw, nalezen
-    'be.c.letters.o2': "آن را در کشو بگذار و صبر کن.", // nieuw, nalezen
-    'be.c.letters.o3': "دورش بینداز، چون احتمالاً تبلیغ است.", // nieuw, nalezen
-    'be.c.letters.w': "نامه‌های رسمی اغلب تاریخی برای جواب دادن دارند. اگر به‌موقع جواب بدهی، مشکل معمولاً آسان‌تر حل می‌شود. شاید حتی پول پس بگیری.", // nieuw, nalezen
+    'be.w.belastingdienst': "FOD Financiën (ادارهٔ مالیات فدرال)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.terugbetalen': "پس گرفتن (پول)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.a': "بله، از طریق MyMinfin. پول پس می‌گیرم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters': "نامه‌ها را نادیده نگیر", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.b': "نامه‌های FOD Financiën (مالیات)، شهرداری (gemeente)، RVA یا OCMW را نادیده نگیر. خیلی از نامه‌ها آنلاین هم می‌آیند، در eBox تو. از کسی که به او اعتماد داری بخواه در خواندن کمکت کند. اظهارنامهٔ مالیاتی (aangifte) را در MyMinfin انجام می‌دهی، با itsme یا eID. اغلب یک پیشنهاد ازپیش‌پرشده می‌گیری: آن را خوب چک کن. FOD Financiën رایگان کمکت می‌کند. بچه داری؟ Groeipakket پولی برای بچه‌هایت از دولت فلاندر است. مشکل مالی؟ OCMW و CAW رایگان کمک می‌کنند. نکته‌هایی دربارهٔ پول: wikifin.be. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشاورهٔ حقوقی رایگان) بپرس.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.p': "نامه‌ای گرفته‌ام. می‌توانی کمکم کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.s': "نامه‌ای از FOD Financiën می‌گیری. آن را نمی‌فهمی. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o1': "از کسی که به او اعتماد داری بخواه در خواندنش کمکت کند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o2': "آن را در کشو بگذار و صبر کن.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o3': "دورش بینداز، چون احتمالاً تبلیغ است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.w': "نامه‌های رسمی اغلب تاریخی دارند که تا آن روز باید جواب بدهی. اگر به‌موقع جواب بدهی، مشکل معمولاً آسان‌تر حل می‌شود. شاید حتی پول پس بگیری.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const prs: Gloss = {
-    'be.w.belastingdienst': "FOD Financiën (ادارهٔ مالیه فدرال)", // nieuw, nalezen
-    'be.w.terugbetalen': "پس گرفتن (پول)", // nieuw, nalezen
-    'be.c.letters.a': "بلی، از طریق MyMinfin. پول پس می‌گیرم.", // nieuw, nalezen
-    'be.c.letters': "نامه‌ها را نادیده نگیرید", // nieuw, nalezen
-    'be.c.letters.b': "نامه‌های FOD Financiën (مالیه)، شاروالی (gemeente)، RVA یا OCMW را نادیده نگیرید. بسیاری از نامه‌ها آنلاین هم می‌آیند، در eBox شما. از کسی که به او اعتماد دارید بخواهید در خواندن کمک تان کند. اظهارنامهٔ مالیاتی (aangifte) را در MyMinfin انجام می‌دهید، با itsme یا eID. اکثراً یک پیشنهاد از قبل پرشده می‌گیرید: آن را خوب چک کنید. FOD Financiën رایگان کمک تان می‌کند. اولاد دارید؟ Groeipakket پولی برای اولاد شما از دولت فلاندر است. مشکل پولی؟ OCMW و CAW رایگان کمک می‌کنند. رهنمایی دربارهٔ پول: wikifin.be. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen
-    'be.c.letters.p': "یک نامه گرفته‌ام. می‌توانی کمکم کنی؟", // nieuw, nalezen
-    'be.c.letters.s': "از FOD Financiën نامه‌ای می‌گیرید. آن را نمی‌فهمید. چه می‌کنید؟", // nieuw, nalezen
-    'be.c.letters.o1': "از کسی که به او اعتماد دارید بخواهید در خواندنش کمک کند.", // nieuw, nalezen
-    'be.c.letters.o2': "آن را در جعبهٔ میز بگذارید و صبر کنید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    'be.c.letters.o3': "دورش بیندازید، چون احتمالاً اعلان است.", // nieuw, nalezen
-    'be.c.letters.w': "نامه‌های رسمی اکثراً تاریخی برای جواب دادن دارند. اگر به وقتش جواب بدهید، مشکل معمولاً آسان‌تر حل می‌شود. شاید حتی پول پس بگیرید.", // nieuw, nalezen
+    'be.w.belastingdienst': "FOD Financiën (ادارهٔ مالیه فدرال)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.terugbetalen': "پس گرفتن (پول)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.a': "بلی، از طریق MyMinfin. پول پس می‌گیرم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters': "نامه‌ها را نادیده نگیرید", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.b': "نامه‌های FOD Financiën (مالیه)، شاروالی (gemeente)، RVA یا OCMW را نادیده نگیرید. بسیاری از نامه‌ها آنلاین هم می‌آیند، در eBox شما. از کسی که به او اعتماد دارید بخواهید در خواندن کمک تان کند. اظهارنامهٔ مالیاتی (aangifte) را در MyMinfin انجام می‌دهید، با itsme یا eID. اکثراً یک پیشنهاد از قبل پرشده می‌گیرید: آن را خوب چک کنید. FOD Financiën رایگان کمک تان می‌کند. اولاد دارید؟ Groeipakket پولی برای اولاد شما از دولت فلاندر است. مشکل پولی؟ OCMW و CAW رایگان کمک می‌کنند. رهنمایی دربارهٔ پول: wikifin.be. معلومات عمومی. برای وضعیت خود تان: از کارفرما، اتحادیهٔ کارگری یا justitiehuis (مشورهٔ حقوقی رایگان) بپرسید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.p': "یک نامه گرفته‌ام. می‌توانی کمکم کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.s': "از FOD Financiën نامه‌ای می‌گیرید. آن را نمی‌فهمید. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o1': "از کسی که به او اعتماد دارید بخواهید در خواندنش کمک کند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o2': "آن را در جعبهٔ میز بگذارید و صبر کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o3': "دورش بیندازید، چون احتمالاً اعلان است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.w': "نامه‌های رسمی اکثراً تاریخی برای جواب دادن دارند. اگر به وقتش جواب بدهید، مشکل معمولاً آسان‌تر حل می‌شود. شاید حتی پول پس بگیرید.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {
@@ -190,15 +190,15 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    'be.w.belastingdienst': "FOD Financiën (xafiiska canshuurta ee dowladda federaalka)", // nieuw, nalezen
-    'be.w.terugbetalen': "dib u helid (lacag)", // nieuw, nalezen
-    'be.c.letters.a': "Haa, MyMinfin. Lacag ayaa la ii soo celinayaa.", // nieuw, nalezen
-    'be.c.letters': "Warqadaha ha iska indha tirin", // nieuw, nalezen
-    'be.c.letters.b': "Ha iska indha tirin warqadaha FOD Financiën (canshuurta), gemeente, RVA ama OCMW. Warqado badan sidoo kale waxay ku yimaadaan internetka, eBox-kaaga. Qof aad aaminsan tahay ka codso inuu kaa caawiyo akhrintooda. Warbixinta canshuurtaada (aangifte) waxaad ku samaysaa MyMinfin, adoo isticmaalaya itsme ama eID-gaaga. Badanaa waxaad helaysaa soo-jeedin hore loo buuxiyay: si fiican u hubi. FOD Financiën bilaash ayay kuu caawisaa. Carruur ma leedahay? Groeipakket waa lacag carruurtaada uga timaadda dowladda Flanders. Dhibaato lacageed? OCMW iyo CAW bilaash ayay wax u caawiyaan. Talooyin ku saabsan lacagta: wikifin.be. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-    'be.c.letters.p': "Warqad ayaa ii timid. Ma i caawin kartaa?", // nieuw, nalezen
-    'be.c.letters.s': "Warqad ayaa kaaga timid FOD Financiën. Ma fahmaysid. Maxaad samaynaysaa?", // nieuw, nalezen
-    'be.c.letters.o1': "Qof aad aaminsan tahay ka codso inuu kaa caawiyo akhriskeeda.", // nieuw, nalezen
-    'be.c.letters.o2': "Khaanad geli oo sug.", // nieuw, nalezen
-    'be.c.letters.o3': "Iska tuur, maxaa yeelay malaha waa xayaysiis.", // nieuw, nalezen
-    'be.c.letters.w': "Warqadaha rasmiga ah badanaa waxay leeyihiin taariikh aad ka hor jawaab bixiso. Haddii aad waqtiga ku jawaabto, dhibaatooyinka badanaa way fududahay in la xalliyo. Malaha xitaa lacag ayaa laguu soo celin doonaa.", // nieuw, nalezen
+    'be.w.belastingdienst': "FOD Financiën (xafiiska canshuurta ee dowladda federaalka)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.w.terugbetalen': "dib u helid (lacag)", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.a': "Haa, MyMinfin. Lacag ayaa la ii soo celinayaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters': "Warqadaha ha iska indha tirin", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.b': "Ha iska indha tirin warqadaha FOD Financiën (canshuurta), gemeente, RVA ama OCMW. Warqado badan sidoo kale waxay ku yimaadaan internetka, eBox-kaaga. Qof aad aaminsan tahay ka codso inuu kaa caawiyo akhrintooda. Warbixinta canshuurtaada (aangifte) waxaad ku samaysaa MyMinfin, adoo isticmaalaya itsme ama eID-gaaga. Badanaa waxaad helaysaa soo-jeedin hore loo buuxiyay: si fiican u hubi. FOD Financiën bilaash ayay kuu caawisaa. Carruur ma leedahay? Groeipakket waa lacag carruurtaada uga timaadda dowladda Flanders. Dhibaato lacageed? OCMW iyo CAW bilaash ayay wax u caawiyaan. Talooyin ku saabsan lacagta: wikifin.be. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.p': "Warqad ayaa ii timid. Ma i caawin kartaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.s': "Warqad ayaa kaaga timid FOD Financiën. Ma fahmaysid. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o1': "Qof aad aaminsan tahay ka codso inuu kaa caawiyo akhriskeeda.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o2': "Khaanad geli oo sug.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.o3': "Iska tuur, maxaa yeelay malaha waa xayaysiis.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.letters.w': "Warqadaha rasmiga ah badanaa waxay leeyihiin taariikh aad ka hor jawaab bixiso. Haddii aad waqtiga ku jawaabto, dhibaatooyinka badanaa way fududahay in la xalliyo. Malaha xitaa lacag ayaa laguu soo celin doonaa.", // nieuw, nalezen // nagelezen AI 15 dec
 };

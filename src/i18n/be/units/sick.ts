@@ -28,37 +28,37 @@ export const ar: Gloss = {
   'be.c.backtowork.w': "المشرف يريد عودتك، وبصحة جيدة. عند القول بوضوح ما هو ممكن، يستطيع أن يخطّط العمل. العمل الكثير بسرعة كبيرة قد يسبّب المرض من جديد.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 export const ti: Gloss = {
-  'be.s.backtowork.3': "ሓኪም ስራሕ ይብል: ቀስ ብቐስ ክውስኽ ኣለኒ።", // nieuw, nalezen
-  'be.c.backtowork': "ስጉምቲ ብስጉምቲ ምምላስ", // nieuw, nalezen (= c.backtowork)
-  'be.c.backtowork.b': end("ሓይሽኩም ዶ? ቅድሚ ምምላስኩም ንኣስራሒ ንገሩ፡ ወረቐት ሕማምኩም ካብ ዝብሎ ቀልጢፉ እንተ ኾነ እውን። ድሕሪ ነዊሕ ሕማም፡ መብዛሕትኡ ግዜ ስጉምቲ ብስጉምቲ ትጅምሩ፡ ቅድም ውሑድ ሰዓታት፡ ወይ ፈኲስ ስራሕ። ሓኪም ስራሕ (arbeidsarts) እንታይ ስራሕ ክትሰርሑ ከም እትኽእሉ ይርኢ። ንነዊሕ ግዜ ሕሙማት ዲኹም? ሽዑ ንስኹም፡ ኣስራሒኹምን ሓኪም ስራሕን ንምምላስኩም ብሓባር መደብ ክትገብሩ ትኽእሉ (re-integratietraject)። ካብ ziekenfonds ገንዘብ ሓገዝ ትረኽቡ ዶ? ሽዑ ቅድሚ ኣብ ክፋል ግዜ ምስራሕኩም፡ ቅድም ንziekenfonds ሕተቱ። እንታይ ክትገብሩ ከም እትኽእሉን እንታይ ገና ከም ዘይትኽእሉን ብንጹር ንገሩ። ዝነበረኩም ሕማም እንታይ ምዃኑ ንመሳርሕትኹም ክትነግርዎም ኣየድልየኩምን።", tiBase, 'advice'), // nieuw, nalezen
-  'be.c.backtowork.p': "እዚ ክገብሮ እኽእል እየ። እቲ ግን ገና ኣይክእልን።", // nieuw, nalezen (= c.backtowork.p)
-  'be.c.backtowork.s': { m: "ንሰለስተ ሰሙን ሓሚምካ ነይርካ። ኣብ ናይ መጀመርታ መዓልቲ ምምላስካ፡ ተቖጻጻሪኻ ከበድቲ ሳጹናት ከተልዕል ይሓተካ። ሓኪም ስራሕ ኢሉ ነይሩ: ንሕጂ ፈኲስ ስራሕ ጥራይ። እንታይ ትገብር?", f: "ንሰለስተ ሰሙን ሓሚምኪ ነይርኪ። ኣብ ናይ መጀመርታ መዓልቲ ምምላስኪ፡ ተቖጻጻሪኺ ከበድቲ ሳጹናት ከተልዕሊ ይሓተኪ። ሓኪም ስራሕ ኢሉ ነይሩ: ንሕጂ ፈኲስ ስራሕ ጥራይ። እንታይ ትገብሪ?", x: "ንሰለስተ ሰሙን ሓሚምኩም ነይርኩም። ኣብ ናይ መጀመርታ መዓልቲ ምምላስኩም፡ ተቖጻጻሪኹም ከበድቲ ሳጹናት ከተልዕሉ ይሓተኩም። ሓኪም ስራሕ ኢሉ ነይሩ: ንሕጂ ፈኲስ ስራሕ ጥራይ። እንታይ ትገብሩ?" }, // nieuw, nalezen
-  'be.c.backtowork.o1': { m: "ሕጂ ፈኲስ ስራሕ ክትሰርሕ ከም እትኽእልን እንታይ ገና ከም ዘይትኽእልን ብህድኣት ንገር።", f: "ሕጂ ፈኲስ ስራሕ ክትሰርሒ ከም እትኽእሊን እንታይ ገና ከም ዘይትኽእሊን ብህድኣት ንገሪ።", x: "ሕጂ ፈኲስ ስራሕ ክትሰርሑ ከም እትኽእሉን እንታይ ገና ከም ዘይትኽእሉን ብህድኣት ንገሩ።" }, // nieuw, nalezen (= c.backtowork.o1)
-  'be.c.backtowork.o2': { m: "ዋላ ከምኡ ነቲ ሳጹናት ኣልዕሎም፡ ኣሸጋሪ ክትከውን ኣይትደልን።", f: "ዋላ ከምኡ ነቲ ሳጹናት ኣልዕልዮም፡ ኣሸጋሪት ክትኮኒ ኣይትደልዪን።", x: "ዋላ ከምኡ ነቲ ሳጹናት ኣልዕልዎም፡ ኣሸገርቲ ክትኮኑ ኣይትደልዩን።" }, // nieuw, nalezen (= c.backtowork.o2)
-  'be.c.backtowork.o3': { m: "ቃል ከይበልካ ናብ ገዛ ኪድ።", f: "ቃል ከይበልኪ ናብ ገዛ ኪዲ።", x: "ቃል ከይበልኩም ናብ ገዛ ኪዱ።" }, // nieuw, nalezen (= c.backtowork.o3)
-  'be.c.backtowork.w': { m: "ተቖጻጻሪኻ ክትምለስ ይደሊ፡ ብጥዕና ድማ። እንታይ ክትገብር ከም እትኽእል ብንጹር ምስ እትነግር፡ ነቲ ስራሕ ክውድቦ ይኽእል። ብቕልጡፍ ብዙሕ ምስራሕ ከም ብሓድሽ ከሕመካ ይኽእል።", f: "ተቖጻጻሪኺ ክትምለሲ ይደሊ፡ ብጥዕና ድማ። እንታይ ክትገብሪ ከም እትኽእሊ ብንጹር ምስ እትነግሪ፡ ነቲ ስራሕ ክውድቦ ይኽእል። ብቕልጡፍ ብዙሕ ምስራሕ ከም ብሓድሽ ከሕመኪ ይኽእል።", x: "ተቖጻጻሪኹም ክትምለሱ ይደሊ፡ ብጥዕና ድማ። እንታይ ክትገብሩ ከም እትኽእሉ ብንጹር ምስ እትነግሩ፡ ነቲ ስራሕ ክውድቦ ይኽእል። ብቕልጡፍ ብዙሕ ምስራሕ ከም ብሓድሽ ከሕመኩም ይኽእል።" }, // nieuw, nalezen (= c.backtowork.w)
+  'be.s.backtowork.3': "ሓኪም ስራሕ ይብል: ቀስ ብቐስ ክውስኽ ኣለኒ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork': "ስጉምቲ ብስጉምቲ ምምላስ", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.b': end("ሓይሽኩም ዶ? ቅድሚ ምምላስኩም ንኣስራሒ ንገሩ፡ ወረቐት ሕማምኩም ካብ ዝብሎ ቀልጢፉ እንተ ኾነ እውን። ድሕሪ ነዊሕ ሕማም፡ መብዛሕትኡ ግዜ ስጉምቲ ብስጉምቲ ትጅምሩ፡ ቅድም ውሑድ ሰዓታት፡ ወይ ፈኲስ ስራሕ። ሓኪም ስራሕ (arbeidsarts) እንታይ ስራሕ ክትሰርሑ ከም እትኽእሉ ይርኢ። ንነዊሕ ግዜ ሕሙማት ዲኹም? ሽዑ ንስኹም፡ ኣስራሒኹምን ሓኪም ስራሕን ንምምላስኩም ብሓባር መደብ ክትገብሩ ትኽእሉ (re-integratietraject)። ካብ ziekenfonds ገንዘብ ሓገዝ ትረኽቡ ዶ? ሽዑ ቅድሚ ኣብ ክፋል ግዜ ምስራሕኩም፡ ቅድም ንziekenfonds ሕተቱ። እንታይ ክትገብሩ ከም እትኽእሉን እንታይ ገና ከም ዘይትኽእሉን ብንጹር ንገሩ። ዝነበረኩም ሕማም እንታይ ምዃኑ ንመሳርሕትኹም ክትነግርዎም ኣየድልየኩምን።", tiBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.p': "እዚ ድሮ ክገብሮ እኽእል እየ። እቲ ግን ገና ኣይክእልን።", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.backtowork.s': { m: "ንሰለስተ ሰሙን ሓሚምካ ነይርካ። ኣብ ናይ መጀመርታ መዓልቲ ምምላስካ፡ ተቖጻጻሪኻ ከበድቲ ሳጹናት ከተልዕል ይሓተካ። ሓኪም ስራሕ ኢሉ ነይሩ: ንሕጂ ፈኲስ ስራሕ ጥራይ። እንታይ ትገብር?", f: "ንሰለስተ ሰሙን ሓሚምኪ ነይርኪ። ኣብ ናይ መጀመርታ መዓልቲ ምምላስኪ፡ ተቖጻጻሪኺ ከበድቲ ሳጹናት ከተልዕሊ ይሓተኪ። ሓኪም ስራሕ ኢሉ ነይሩ: ንሕጂ ፈኲስ ስራሕ ጥራይ። እንታይ ትገብሪ?", x: "ንሰለስተ ሰሙን ሓሚምኩም ነይርኩም። ኣብ ናይ መጀመርታ መዓልቲ ምምላስኩም፡ ተቖጻጻሪኹም ከበድቲ ሳጹናት ከተልዕሉ ይሓተኩም። ሓኪም ስራሕ ኢሉ ነይሩ: ንሕጂ ፈኲስ ስራሕ ጥራይ። እንታይ ትገብሩ?" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o1': { m: "ሕጂ ፈኲስ ስራሕ ክትሰርሕ ከም እትኽእልን እንታይ ገና ከም ዘይትኽእልን ብህድኣት ንገር።", f: "ሕጂ ፈኲስ ስራሕ ክትሰርሒ ከም እትኽእሊን እንታይ ገና ከም ዘይትኽእሊን ብህድኣት ንገሪ።", x: "ሕጂ ፈኲስ ስራሕ ክትሰርሑ ከም እትኽእሉን እንታይ ገና ከም ዘይትኽእሉን ብህድኣት ንገሩ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o2': { m: "ዋላ ከምኡ ነቲ ሳጹናት ኣልዕሎም፡ ኣሸጋሪ ክትከውን ኣይትደልን።", f: "ዋላ ከምኡ ነቲ ሳጹናት ኣልዕልዮም፡ ኣሸጋሪት ክትኮኒ ኣይትደልዪን።", x: "ዋላ ከምኡ ነቲ ሳጹናት ኣልዕልዎም፡ ኣሸገርቲ ክትኮኑ ኣይትደልዩን።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o3': { m: "ቃል ከይበልካ ናብ ገዛ ኪድ።", f: "ቃል ከይበልኪ ናብ ገዛ ኪዲ።", x: "ቃል ከይበልኩም ናብ ገዛ ኪዱ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.w': { m: "ተቖጻጻሪኻ ክትምለስ ይደሊ፡ ብጥዕና ድማ። እንታይ ክትገብር ከም እትኽእል ብንጹር ምስ እትነግር፡ ነቲ ስራሕ ክውድቦ ይኽእል። ብቕልጡፍ ብዙሕ ምስራሕ ከም ብሓድሽ ከሕመካ ይኽእል።", f: "ተቖጻጻሪኺ ክትምለሲ ይደሊ፡ ብጥዕና ድማ። እንታይ ክትገብሪ ከም እትኽእሊ ብንጹር ምስ እትነግሪ፡ ነቲ ስራሕ ክውድቦ ይኽእል። ብቕልጡፍ ብዙሕ ምስራሕ ከም ብሓድሽ ከሕመኪ ይኽእል።", x: "ተቖጻጻሪኹም ክትምለሱ ይደሊ፡ ብጥዕና ድማ። እንታይ ክትገብሩ ከም እትኽእሉ ብንጹር ምስ እትነግሩ፡ ነቲ ስራሕ ክውድቦ ይኽእል። ብቕልጡፍ ብዙሕ ምስራሕ ከም ብሓድሽ ከሕመኩም ይኽእል።" }, // nieuw, nalezen // nagelezen AI 15 dec
 };
 export const fa: Gloss = {
-  'be.s.backtowork.3': "پزشک طب کار می‌گوید: آرام‌آرام بیشترش کن.", // nieuw, nalezen
-  'be.c.backtowork': "برگشتن قدم به قدم", // nieuw, nalezen
-  'be.c.backtowork.b': end("خوب شده‌ای؟ قبل از اینکه برگردی به کارفرما خبر بده، حتی وقتی زودتر از تاریخی است که در گواهی پزشکی‌ات نوشته شده. بعد از یک بیماری طولانی‌تر، اغلب قدم به قدم شروع می‌کنی: اول ساعت‌های کمتر، یا کار سبک‌تر. پزشک طب کار (arbeidsarts) بررسی می‌کند چه کاری از تو برمی‌آید. مدت طولانی‌تری مریض بوده‌ای؟ آن وقت تو، کارفرما و arbeidsarts می‌توانید با هم برای برگشتنت برنامه‌ای بریزید (re-integratietraject). از ziekenfonds کمک‌هزینه می‌گیری؟ پس اول از ziekenfonds بپرس، قبل از اینکه پاره‌وقت کار کنی. روشن بگو چه کاری از تو برمی‌آید، و چه کاری هنوز نه. لازم نیست به همکاران بگویی چه بیماری‌ای داشتی.", faBase, 'advice'), // nieuw, nalezen
-  'be.c.backtowork.p': "این را دیگر می‌توانم. آن را هنوز نمی‌توانم.", // nieuw, nalezen (= c.backtowork.p)
-  'be.c.backtowork.s': "سه هفته مریض بودی. در اولین روز برگشتنت، سرپرستت از تو می‌خواهد جعبه‌های سنگین بلند کنی. پزشک طب کار گفته: فعلاً فقط کار سبک. چه کار می‌کنی؟", // nieuw, nalezen
-  'be.c.backtowork.o1': "آرام می‌گویی که حالا کار سبک می‌توانی بکنی، و چه کاری را هنوز نمی‌توانی.", // nieuw, nalezen (= c.backtowork.o1)
-  'be.c.backtowork.o2': "با این حال جعبه‌ها را بلند می‌کنی: نمی‌خواهی دردسر درست کنی.", // nieuw, nalezen (= c.backtowork.o2)
-  'be.c.backtowork.o3': "بدون یک کلمه به خانه می‌روی.", // nieuw, nalezen (= c.backtowork.o3)
-  'be.c.backtowork.w': "سرپرستت می‌خواهد برگردی، آن هم سالم. وقتی روشن بگویی چه کاری از تو برمی‌آید، او می‌تواند کار را برنامه‌ریزی کند. زود زیاد کار کردن می‌تواند دوباره مریضت کند.", // nieuw, nalezen (= c.backtowork.w)
+  'be.s.backtowork.3': "پزشک طب کار می‌گوید: آرام‌آرام بیشترش کن.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork': "برگشتن قدم به قدم", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.b': end("خوب شده‌ای؟ قبل از اینکه برگردی به کارفرما خبر بده، حتی وقتی زودتر از تاریخی است که در گواهی پزشکی‌ات نوشته شده. بعد از یک بیماری طولانی‌تر، اغلب قدم به قدم شروع می‌کنی: اول ساعت‌های کمتر، یا کار سبک‌تر. پزشک طب کار (arbeidsarts) بررسی می‌کند چه کاری از تو برمی‌آید. مدت طولانی‌تری مریض بوده‌ای؟ آن وقت تو، کارفرما و arbeidsarts می‌توانید با هم برای برگشتنت برنامه‌ای بریزید (re-integratietraject). از ziekenfonds کمک‌هزینه می‌گیری؟ پس اول از ziekenfonds بپرس، قبل از اینکه پاره‌وقت کار کنی. روشن بگو چه کاری از تو برمی‌آید، و چه کاری هنوز نه. لازم نیست به همکاران بگویی چه بیماری‌ای داشتی.", faBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.p': "این را دیگر می‌توانم. آن را هنوز نمی‌توانم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.s': "سه هفته مریض بودی. در اولین روز برگشتنت، سرپرستت از تو می‌خواهد جعبه‌های سنگین بلند کنی. پزشک طب کار گفته: فعلاً فقط کار سبک. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o1': "آرام می‌گویی که حالا کار سبک می‌توانی بکنی، و چه کاری را هنوز نمی‌توانی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o2': "با این حال جعبه‌ها را بلند می‌کنی: نمی‌خواهی دردسر درست کنی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o3': "بدون یک کلمه به خانه می‌روی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.w': "سرپرستت می‌خواهد برگردی، آن هم سالم. وقتی روشن بگویی چه کاری از تو برمی‌آید، او می‌تواند کار را برنامه‌ریزی کند. زود زیاد کار کردن می‌تواند دوباره مریضت کند.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 export const prs: Gloss = {
-  'be.s.backtowork.3': "داکتر طب کار می‌گوید: آهسته آهسته زیاد کنید.", // nieuw, nalezen
-  'be.c.backtowork': "برگشتن قدم به قدم", // nieuw, nalezen
-  'be.c.backtowork.b': end("جور شده‌اید؟ پیش از اینکه برگردید به کارفرما خبر بدهید، حتی وقتی زودتر از تاریخی است که در تصدیق داکتر شما نوشته شده. بعد از یک مریضی درازتر، اکثراً قدم به قدم شروع می‌کنید: اول ساعت‌های کمتر، یا کار سبک‌تر. داکتر طب کار (arbeidsarts) می‌بیند که چه کاری کرده می‌توانید. مدت درازتری مریض بوده‌اید؟ آن وقت شما، کارفرما و arbeidsarts می‌توانید با هم برای برگشت شما یک پلان بسازید (re-integratietraject). از ziekenfonds کمک‌پول می‌گیرید؟ پس اول از ziekenfonds بپرسید، پیش از اینکه نیمه‌وقت کار کنید. واضح بگویید که چه کاری کرده می‌توانید، و چه کاری هنوز نی. لازم نیست به همکاران بگویید که چه مریضی داشتید.", prsBase, 'advice'), // nieuw, nalezen
-  'be.c.backtowork.p': "این را حالا کرده می‌توانم. آن را هنوز کرده نمی‌توانم.", // nieuw, nalezen (= c.backtowork.p)
-  'be.c.backtowork.s': "شما سه هفته مریض بودید. در روز اول برگشت، سرپرست شما از شما می‌خواهد که قطی‌های سنگین را بلند کنید. داکتر طب کار گفته: فعلاً فقط کار سبک. چه می‌کنید؟", // nieuw, nalezen
-  'be.c.backtowork.o1': "آرام بگویید که حالا کار سبک کرده می‌توانید، و چه کاری را هنوز کرده نمی‌توانید.", // nieuw, nalezen (= c.backtowork.o1)
-  'be.c.backtowork.o2': "با این هم قطی‌ها را بلند کنید: نمی‌خواهید مشکل پیدا کنید.", // nieuw, nalezen (= c.backtowork.o2)
-  'be.c.backtowork.o3': "بدون یک کلمه به خانه بروید.", // nieuw, nalezen (= c.backtowork.o3)
-  'be.c.backtowork.w': "سرپرست شما می‌خواهد که برگردید، آن هم صحتمند. وقتی واضح بگویید که چه کرده می‌توانید، او می‌تواند کار را پلان کند. خیلی زود کار زیاد کردن می‌تواند شما را دوباره مریض کند.", // nieuw, nalezen (= c.backtowork.w)
+  'be.s.backtowork.3': "داکتر طب کار می‌گوید: آهسته آهسته زیاد کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork': "برگشتن قدم به قدم", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.b': end("جور شده‌اید؟ پیش از اینکه برگردید به کارفرما خبر بدهید، حتی وقتی زودتر از تاریخی است که در تصدیق داکتر شما نوشته شده. بعد از یک مریضی درازتر، اکثراً قدم به قدم شروع می‌کنید: اول ساعت‌های کمتر، یا کار سبک‌تر. داکتر طب کار (arbeidsarts) می‌بیند که چه کاری کرده می‌توانید. مدت درازتری مریض بوده‌اید؟ آن وقت شما، کارفرما و arbeidsarts می‌توانید با هم برای برگشت شما یک پلان بسازید (re-integratietraject). از ziekenfonds کمک‌پول می‌گیرید؟ پس اول از ziekenfonds بپرسید، پیش از اینکه نیمه‌وقت کار کنید. واضح بگویید که چه کاری کرده می‌توانید، و چه کاری هنوز نی. لازم نیست به همکاران بگویید که چه مریضی داشتید.", prsBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.p': "این را حالا کرده می‌توانم. آن را هنوز کرده نمی‌توانم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.s': "شما سه هفته مریض بودید. در روز اول برگشت، سرپرست شما از شما می‌خواهد که قطی‌های سنگین را بلند کنید. داکتر طب کار گفته: فعلاً فقط کار سبک. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o1': "آرام بگویید که حالا کار سبک کرده می‌توانید، و چه کاری را هنوز کرده نمی‌توانید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.o2': "با این هم قطی‌ها را بلند کنید: نمی‌خواهید مشکل‌ساز باشید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.backtowork.o3': "بدون یک کلمه به خانه بروید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.backtowork.w': "سرپرست شما می‌خواهد که برگردید، آن هم صحتمند. وقتی واضح بگویید که چه کرده می‌توانید، او می‌تواند کار را پلان کند. خیلی زود کار زیاد کردن می‌تواند شما را دوباره مریض کند.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 export const uk: Gloss = {
   'be.s.backtowork.3': "Лікар з медицини праці каже: збільшувати навантаження поступово.", // nieuw, nalezen // nagelezen AI 15 dec
@@ -162,13 +162,13 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-  "be.s.backtowork.3": "Dhakhtarka shaqadu wuxuu leeyahay: si tartiib ah u kordhi.", // nieuw, nalezen
-  "be.c.backtowork": "Ku soo noqoshada tallaabo tallaabo", // nieuw, nalezen
-  "be.c.backtowork.b": "Ma ka bogsatay? U sheeg loo-shaqeeyahaaga ka hor inta aadan soo noqon, xitaa haddii ay ka horreyso taariikhda warqadda dhakhtarku sheegayso. Xanuun dheer kadib, inta badan waxaad bilaabaysaa tallaabo tallaabo: marka hore saacado yar, ama shaqo fudud. Dhakhtarka shaqada (arbeidsarts) ayaa eega shaqada aad qaban karto. Muddo dheer ma xanuunsanayd? Markaas adiga, loo-shaqeeyahaaga iyo arbeidsarts ayaa wada samayn kara qorshe aad ku soo noqonayso (re-integratietraject). Ma lacag kaalmo ah ayaad ka helaysaa ziekenfonds (sanduuqa caafimaadka)? Markaas marka hore weydii ziekenfonds, ka hor inta aadan qayb-waqti shaqeyn. Si cad u sheeg waxa aad qaban karto, iyo waxa aadan weli qaban karin. Uma baahnid inaad saaxiibada shaqada u sheegto cudurka aad qabtay. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  "be.c.backtowork.p": "Tan hadda waan qaban karaa. Taas weli ma qaban karo.", // nieuw, nalezen
-  "be.c.backtowork.s": "Saddex toddobaad ayaad xanuunsanayd. Maalintaada ugu horreysa ee aad soo noqoto, madaxaagu wuxuu kaa codsanayaa inaad qaaddo sanduuqyo culus. Dhakhtarka shaqadu wuxuu yidhi: hadda shaqo fudud oo keliya. Maxaad samaynaysaa?", // nieuw, nalezen
-  "be.c.backtowork.o1": "Si deggan u sheeg inaad hadda qaban karto shaqo fudud, iyo waxa aadan weli qaban karin.", // nieuw, nalezen
-  "be.c.backtowork.o2": "Sanduuqyada si kastaba u qaad: ma rabtid inaad dhib abuurto.", // nieuw, nalezen
-  "be.c.backtowork.o3": "Guriga aad adigoon hal eray odhan.", // nieuw, nalezen
-  "be.c.backtowork.w": "Madaxaagu wuxuu rabaa inaad soo noqoto, adigoo caafimaad qaba. Markaad si cad u sheegto waxa aad qaban karto, wuu qorsheyn karaa shaqada. Shaqo badan oo goor hore ah ayaa mar kale ku xanuunin karta.", // nieuw, nalezen
+  "be.s.backtowork.3": "Dhakhtarka shaqadu wuxuu leeyahay: si tartiib ah u kordhi.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork": "Ku soo noqoshada tallaabo tallaabo", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.b": "Ma ka bogsatay? U sheeg loo-shaqeeyahaaga ka hor inta aadan soo noqon, xitaa haddii ay ka horreyso taariikhda warqadda dhakhtarku sheegayso. Xanuun dheer kadib, inta badan waxaad bilaabaysaa tallaabo tallaabo: marka hore saacado yar, ama shaqo fudud. Dhakhtarka shaqada (arbeidsarts) ayaa eega shaqada aad qaban karto. Muddo dheer ma xanuunsanayd? Markaas adiga, loo-shaqeeyahaaga iyo arbeidsarts ayaa wada samayn kara qorshe aad ku soo noqonayso (re-integratietraject). Ma lacag kaalmo ah ayaad ka helaysaa ziekenfonds (sanduuqa caafimaadka)? Markaas marka hore weydii ziekenfonds, ka hor inta aadan qayb-waqti shaqeyn. Si cad u sheeg waxa aad qaban karto, iyo waxa aadan weli qaban karin. Uma baahnid inaad saaxiibada shaqada u sheegto cudurka aad qabtay. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.p": "Tan hadda waan qaban karaa. Taas weli ma qaban karo.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.s": "Saddex toddobaad ayaad xanuunsanayd. Maalintaada ugu horreysa ee aad soo noqoto, madaxaagu wuxuu kaa codsanayaa inaad qaaddo sanduuqyo culus. Dhakhtarka shaqadu wuxuu yidhi: hadda shaqo fudud oo keliya. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o1": "Si deggan u sheeg inaad hadda qaban karto shaqo fudud, iyo waxa aadan weli qaban karin.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o2": "Sanduuqyada si kastaba u qaad: ma rabtid inaad dhib abuurto.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.o3": "Guriga aad adigoon hal eray odhan.", // nieuw, nalezen // nagelezen AI 15 dec
+  "be.c.backtowork.w": "Madaxaagu wuxuu rabaa inaad soo noqoto, adigoo caafimaad qaba. Markaad si cad u sheegto waxa aad qaban karto, wuu qorsheyn karaa shaqada. Shaqo badan oo goor hore ah ayaa mar kale ku xanuunin karta.", // nieuw, nalezen // nagelezen AI 15 dec
 };

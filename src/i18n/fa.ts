@@ -30,7 +30,7 @@ const lang: HelpLanguageSource = {
     newWord: 'کلمهٔ جدید',
     tapToHear: 'برای شنیدن ضربه بزنید',
     sayItAloud: 'آن را بلند بگویید.', // nieuw, nalezen // nagelezen AI 28 nov
-    speakSayInDutch: 'آن را به هلندی بگویید.', // nieuw, nalezen
+    speakSayInDutch: 'آن را به هلندی بگویید.', // nieuw, nalezen // nagelezen AI 15 dec
     sayItQuietly: 'آن را آرام بگویید، یا در ذهن‌تان.', // nieuw, nalezen // nagelezen AI 28 nov
     whatDoesThisMean: 'این یعنی چه؟',
     snapQuestion: 'متوجه شدید؟', // nieuw, nalezen // nagelezen AI 28 nov
@@ -112,7 +112,7 @@ const lang: HelpLanguageSource = {
     sectorConstruction: 'ساختمان‌سازی',
     sectorProduction: 'تولید',
     sectorCare: 'مراقبت و پرستاری',
-    sectorHospitality: 'رستوران و کافه', // nieuw, nalezen (4 dec 2026: zonder hotel, dat is nu Hotel en recreatie)
+    sectorHospitality: 'رستوران و کافه', // nieuw, nalezen // nagelezen AI 15 dec
     sectorRetail: 'فروشگاه و سوپرمارکت', // nieuw, nalezen // nagelezen AI 28 nov
     sectorCleaning: 'نظافت',
     sectorHorticulture: 'باغبانی و گلخانه', // nagelezen (2e lezing)
@@ -249,18 +249,18 @@ const lang: HelpLanguageSource = {
     soundsSame: 'مثل هم شنیده می‌شود',
     sayAgain: 'دوباره بگویید',
     hearMine: 'صدای خودتان را بشنوید', // nieuw, nalezen // nagelezen AI 28 nov
-    recordYourself: 'صدای خودتان را ضبط کنید', // nieuw, nalezen
+    recordYourself: 'صدای خودتان را ضبط کنید', // nieuw, nalezen // nagelezen AI 15 dec
     thenNow: 'قبلاً و حالا', // nieuw, nalezen // nagelezen AI 28 nov
     thenNowFirst: 'بار اول شما: {date}', // nieuw, nalezen // nagelezen AI 28 nov
     sayTogether: "با هم بگویید", // nieuw, nalezen // nagelezen AI 28 nov
     chorusHint: "همزمان با صدا بگویید. چیزی ضبط نمی‌شود.", // nieuw, nalezen // nagelezen AI 28 nov
     chorusAlone: "حالا فقط خودتان", // nieuw, nalezen // nagelezen AI 28 nov
-    speakBrave: "اشتباه بخشی از یادگیری است. متوجه نشدند؟ یک بار دیگر بگویید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    speakBrave2: "استرس دارید؟ عادی است. باز هم بگویید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    speakBrave3: "لازم نیست کامل بگویید. فقط امتحان کنید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonTitle: "چرا هلندی یاد می‌گیرید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    reasonHint: "هر کدام که به شما می‌خورد انتخاب کنید.", // nieuw, nalezen
-    reasonOwnLabel: "یا دلیل خودتان را بنویسید:", // nieuw, nalezen
+    speakBrave: "اشتباه بخشی از یادگیری است. متوجه نشدند؟ یک بار دیگر بگویید.", // nieuw, nalezen // nagelezen AI 15 dec
+    speakBrave2: "استرس دارید؟ عادی است. باز هم بگویید.", // nieuw, nalezen // nagelezen AI 15 dec
+    speakBrave3: "لازم نیست کامل بگویید. فقط امتحان کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonTitle: "چرا هلندی یاد می‌گیرید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonHint: "هر کدام که به شما می‌خورد انتخاب کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+    reasonOwnLabel: "یا دلیل خودتان را بنویسید:", // nieuw, nalezen // nagelezen AI 15 dec
     reasonDone: "تمام", // nieuw, nalezen // nagelezen AI 28 nov
     reasonWork: "کارم را خوب انجام دهم", // nieuw, nalezen // nagelezen AI 28 nov
     reasonKids: "بچه‌هایم", // nieuw, nalezen // nagelezen AI 28 nov
@@ -295,8 +295,8 @@ const lang: HelpLanguageSource = {
     settingOn: 'روشن',
     settingOff: 'خاموش',
     sectorGroupMake: 'ساخت و جابه‌جایی',
-    sectorGroupCare: "مراقبت، کودکان و حیوانات", // nieuw, nalezen
-    sectorGroupShop: 'فروشگاه، رستوران و تفریح', // nieuw, nalezen
+    sectorGroupCare: "مراقبت، کودکان و حیوانات", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorGroupShop: 'فروشگاه، رستوران و تفریح', // nieuw, nalezen // nagelezen AI 15 dec
     sectorGroupBuild: 'ساختمان و فنی', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     voiceWoman: 'صدای زن',
     voiceMan: 'صدای مرد',
@@ -466,9 +466,9 @@ const lang: HelpLanguageSource = {
     checkVia: 'با آزمون', // nieuw, nalezen // nagelezen AI 28 nov
     checkUndo: 'با این حال درس‌ها را انجام دهید', // nieuw, nalezen // nagelezen AI 28 nov
     shareInvite: 'من با Vloertaal هلندی را برای کارم یاد می‌گیرم. رایگان است: {link}', // nieuw, nalezen // nagelezen AI 28 nov
-    briefjeWhat: 'Vloertaal یک برنامهٔ رایگان برای یادگیری هلندیِ کار است.', // nieuw, nalezen
-    briefjeHow: 'درس‌های کوتاه روی گوشی خود، با توضیح به زبان خود. بدون حساب.', // nieuw, nalezen
-    briefjeOpen: 'روی گوشی خود باز کنید:', // nieuw, nalezen
+    briefjeWhat: 'Vloertaal یک برنامهٔ رایگان برای یادگیری هلندیِ کار است.', // nieuw, nalezen // nagelezen AI 15 dec
+    briefjeHow: 'درس‌های کوتاه روی گوشی خود، با توضیح به زبان خود. بدون حساب کاربری.', // nieuw, nalezen (AI-correctie 15 dec 2026)
+    briefjeOpen: 'روی گوشی خود باز کنید:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'امروز سر کار امتحانش کنید', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     workTryWhen: 'وقتی:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'آن‌وقت بگویید:', // nieuw, nalezen // nagelezen AI 28 nov
@@ -486,8 +486,8 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'حالا از حفظ: به هلندی چه بود؟', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'واژه‌های دو هفته پیش یا قدیمی‌تر: هنوز {n} از {m} را بلد بودید.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'فعل در جای دوم است.', // nieuw, nalezen // nagelezen AI 28 nov
-    pastRule: 'تمام شده: heb یا ben در جای دوم، فعل در آخر.', // nieuw, nalezen
-    pastRuleBen: 'ben با رفتن، آمدن و شروع کردن (gaan, komen, beginnen)، و وقتی به جای دیگری می‌روید.', // nieuw, nalezen
+    pastRule: 'تمام شده: heb یا ben در جای دوم، فعل در آخر.', // nieuw, nalezen // nagelezen AI 15 dec
+    pastRuleBen: 'ben با رفتن، آمدن و شروع کردن (gaan, komen, beginnen)، و وقتی به جای دیگری می‌روید.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'امتیاز', // nieuw, nalezen // nagelezen AI 28 nov
     playTotal: 'همهٔ امتیازهای شما', // nieuw, nalezen // nagelezen AI 28 nov
     sfeer: 'حال‌وهوا', // nieuw, nalezen // nagelezen AI 28 nov
@@ -497,8 +497,8 @@ const lang: HelpLanguageSource = {
     sectorGroupService: "خدمات و نگهبانی", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "کار در فضای باز", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "مهدکودک", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorAnimals: "حیوانات و دام", // nieuw, nalezen
-    sectorRecreation: "هتل و تفریح", // nieuw, nalezen
+    sectorAnimals: "حیوانات و دام", // nieuw, nalezen // nagelezen AI 15 dec
+    sectorRecreation: "هتل و تفریح", // nieuw, nalezen // nagelezen AI 15 dec
     sectorWaste: "زباله و بازیافت", // nieuw, nalezen // nagelezen AI 28 nov
     sectorFood: "صنایع غذایی", // nieuw, nalezen // nagelezen AI 28 nov
     sectorSecurity: "نگهبانی و حراست", // nieuw, nalezen // nagelezen AI 28 nov
@@ -521,14 +521,14 @@ const lang: HelpLanguageSource = {
     lawStale: 'تاریخ این توضیح: {month}. برای قوانین تازه، به Juridisch Loket یا Work in NL مراجعه کنید.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'تاریخ این توضیح: {month}. برای قوانین تازه، به justitiehuis یا werk.belgie.be مراجعه کنید.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'بیشتر دربارهٔ Vloertaal', // nieuw, nalezen // nagelezen AI 28 nov
-    geluktAsk: 'این را سر کار گفتید؟', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    geluktAsk: 'این را سر کار گفتید؟', // nieuw, nalezen // nagelezen AI 15 dec
     geluktYes: 'بله، شد', // nieuw, nalezen // nagelezen AI 28 nov
     geluktNotYet: 'هنوز نه', // nieuw, nalezen // nagelezen AI 28 nov
     geluktDoneN: 'آفرین! تا حالا {n} جمله سر کار موفق بوده.', // nieuw, nalezen // nagelezen AI 28 nov
-    geluktDoneOne: 'آفرین! اولین جملهٔ شما سر کار موفق بود.', // nieuw, nalezen (AI-correctie 28 nov 2026)
-    geluktWhere: 'آن‌ها را در تنظیمات پیدا می‌کنید.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    geluktDoneOne: 'آفرین! اولین جملهٔ شما سر کار موفق بود.', // nieuw, nalezen // nagelezen AI 15 dec
+    geluktWhere: 'آن‌ها را در تنظیمات پیدا می‌کنید.', // nieuw, nalezen // nagelezen AI 15 dec
     geluktTitle: 'موفق سر کار', // nieuw, nalezen // nagelezen AI 28 nov
-    geluktListHint: 'این جمله‌ها را سر کار گفتید.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    geluktListHint: 'این جمله‌ها را سر کار گفتید.', // nieuw, nalezen // nagelezen AI 15 dec
     nextMinutesN: 'حدود {n} دقیقه', // nieuw, nalezen // nagelezen AI 28 nov
     saveFailed: 'پیشرفت شما ذخیره نشد. آیا گوشی پر است؟ کمی جا باز کنید. یا در تنظیمات: «پیشرفت خود را نگه دارید».', // nieuw, nalezen // nagelezen AI 28 nov
     bewaarNudge: 'گوشی شما ممکن است گاهی پیشرفت شما را پاک کند. پس یک نسخه نگه دارید.', // nieuw, nalezen // nagelezen AI 28 nov
@@ -536,13 +536,13 @@ const lang: HelpLanguageSource = {
     backupShare: 'برای خودتان بفرستید', // nieuw, nalezen // nagelezen AI 28 nov
     backupShareHint: 'فایل را برای خودتان بفرستید، مثلاً در واتس‌اپ یا با ایمیل.', // nieuw, nalezen // nagelezen AI 28 nov
     backupMade: 'تمام شد. این فایل را خوب نگه دارید. بعداً با آن پیشرفت خود را برمی‌گردانید.', // nieuw, nalezen // nagelezen AI 28 nov
-    speakTurnPrompt: 'چه می‌گویید؟', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    speakTurnPrompt: 'چه می‌گویید؟', // nieuw, nalezen // nagelezen AI 15 dec
     speakTurnExample: 'نمونه', // nieuw, nalezen // nagelezen AI 28 nov
-    speakTurnReveal: 'جواب را بشنوید', // nieuw, nalezen (AI-correctie 28 nov 2026)
-    sceneTitle: 'در محل کار گوش کنید', // nieuw, nalezen (AI-correctie 28 nov 2026)
-    sceneIntro: 'مثل سر کار، سر و صدا هست. گوش کنید. بعد سؤال‌ها می‌آیند.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+    speakTurnReveal: 'جواب را بشنوید', // nieuw, nalezen // nagelezen AI 15 dec
+    sceneTitle: 'در محل کار گوش کنید', // nieuw, nalezen // nagelezen AI 15 dec
+    sceneIntro: 'مثل سر کار، سر و صدا هست. گوش کنید. بعد سؤال‌ها می‌آیند.', // nieuw, nalezen // nagelezen AI 15 dec
     buildFront: 'کلمهٔ علامت‌دار را اول بگذارید', // nieuw, nalezen // nagelezen AI 28 nov
-    buildPast: 'تمام شد! بگویید که کار تمام شده است', // nieuw, nalezen
+    buildPast: 'تمام شد! بگویید که کار تمام شده است', // nieuw, nalezen // nagelezen AI 15 dec
     bridgeTitle: 'قوانین کار', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeText: 'حالا هلندی زیادی بلدید. می‌خواهید قوانین کار را هم یاد بگیرید؟ آن وقت همه‌چیز به هلندی است.', // nieuw, nalezen // nagelezen AI 28 nov
     bridgeGo: 'بله، نشان بدهید', // nieuw, nalezen // nagelezen AI 28 nov
@@ -551,31 +551,31 @@ const lang: HelpLanguageSource = {
     klankSpeed: 'سرعت', // nieuw, nalezen // nagelezen AI 28 nov
     klankScrub: 'کلمه، صدا به صدا', // nieuw, nalezen // nagelezen AI 28 nov
     tagSound: 'صدا', // nieuw, nalezen // nagelezen AI 28 nov
-    cueMouth: 'دهان', // nieuw, nalezen
-    cueLips: 'لب\u200cها', // nieuw, nalezen
-    cueTongue: 'زبان', // nieuw, nalezen
-    cueLength: 'مدت', // nieuw, nalezen
-    cueJawClosed: 'تقریباً بسته', // nieuw, nalezen
-    cueJawHalf: 'نیمه\u200cباز', // nieuw, nalezen
-    cueJawOpen: 'کاملاً باز', // nieuw, nalezen
-    cueLipsForward: 'گرد، رو به جلو', // nieuw, nalezen
-    cueLipsRound: 'کمی گرد', // nieuw, nalezen
-    cueLipsWideTight: 'کشیده و سفت', // nieuw, nalezen
-    cueLipsWide: 'کشیده', // nieuw, nalezen
-    cueLipsRelaxed: 'شل', // nieuw, nalezen
-    cueHigh: 'بالا', // nieuw, nalezen
-    cueMid: 'وسط', // nieuw, nalezen
-    cueLow: 'پایین', // nieuw, nalezen
-    cueFront: 'جلو', // nieuw, nalezen
-    cueBack: 'عقب', // nieuw, nalezen
-    cueShort: 'کوتاه', // nieuw, nalezen
-    cueLong: 'بلند', // nieuw, nalezen
+    cueMouth: 'دهان', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLips: 'لب\u200cها', // nieuw, nalezen // nagelezen AI 15 dec
+    cueTongue: 'زبان', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLength: 'مدت', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawClosed: 'تقریباً بسته', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawHalf: 'نیمه\u200cباز', // nieuw, nalezen // nagelezen AI 15 dec
+    cueJawOpen: 'کاملاً باز', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsForward: 'گرد، رو به جلو', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRound: 'کمی گرد', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWideTight: 'کشیده و سفت', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsWide: 'کشیده', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLipsRelaxed: 'شل', // nieuw, nalezen // nagelezen AI 15 dec
+    cueHigh: 'بالا', // nieuw, nalezen // nagelezen AI 15 dec
+    cueMid: 'وسط', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLow: 'پایین', // nieuw, nalezen // nagelezen AI 15 dec
+    cueFront: 'جلو', // nieuw, nalezen // nagelezen AI 15 dec
+    cueBack: 'عقب', // nieuw, nalezen // nagelezen AI 15 dec
+    cueShort: 'کوتاه', // nieuw, nalezen // nagelezen AI 15 dec
+    cueLong: 'بلند', // nieuw, nalezen // nagelezen AI 15 dec
     commLabel: "ارتباط", // nieuw, nalezen // nagelezen AI 28 nov
     // "Lees je makkelijk in je eigen taal?" (first run and Settings; src/lib/readAloud.ts).
-    readEasyTitle: "آیا به زبان خودتان راحت می‌خوانید؟", // nieuw, nalezen
-    readEasyHint: "اگر نه، بیشتر به زبان خودتان می‌شنوید.", // nieuw, nalezen
-    readEasyYes: "بله، راحت می‌خوانم", // nieuw, nalezen
-    readEasyNo: "نه، برایم بخوان", // nieuw, nalezen
+    readEasyTitle: "آیا به زبان خودتان راحت می‌خوانید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyHint: "اگر نه، بیشتر به زبان خودتان می‌شنوید.", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyYes: "بله، راحت می‌خوانم", // nieuw, nalezen // nagelezen AI 15 dec
+    readEasyNo: "نه، برایم بخوان", // nieuw, nalezen // nagelezen AI 15 dec
   },
   gloss: {
     // Themes ("hoofdstukken"): groups of topics (src/content/themes.ts)
@@ -749,11 +749,11 @@ const lang: HelpLanguageSource = {
     'c.notyet.q': 'امتحانش کن، آسان است.',
     'c.notyet.a': 'می‌توانی اول نشانم بدهی چطور انجامش بدهم؟', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 22 nov
     'c.things.q': 'این جعبه کجا برود؟',
-    'c.things.a': 'این جعبه باید روی پالت برود.', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.q': 'چپ است یا راست؟', // nieuw, nalezen (taalregels 12 dec 2026)
-    'c.directions.a': 'راست است، کنار قفسه.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.things.a': 'این جعبه باید روی پالت برود.', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.q': 'چپ است یا راست؟', // nieuw, nalezen // nagelezen AI 15 dec
+    'c.directions.a': 'راست است، کنار قفسه.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.shift.q': 'شیفتت کی شروع می‌شود؟',
-    'c.shift.a': 'شیفتم فردا ساعت هفت شروع می‌شود.', // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.shift.a': 'شیفتم فردا ساعت هفت شروع می‌شود.', // nieuw, nalezen // nagelezen AI 15 dec
     'c.sick.q': 'مریضی؟',
     'c.sick.a': 'بله، امروز خانه می‌مانم.',
     // Emergency phrases (phrasebook only)
@@ -771,7 +771,7 @@ const lang: HelpLanguageSource = {
     's.picking.2': "این کالا نیست. خانهٔ قفسه خالی است.", // nieuw, nalezen // nagelezen AI 28 nov
     's.picking.3': "برچسب باید روی جعبه باشد.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.picking.q': "کدام محل است؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.picking.a': "راهروی سه، خانهٔ دوازده است.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.picking.a': "راهروی سه، خانهٔ دوازده است.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.loading': "بار زدن و خالی کردن بار", // nieuw, nalezen // nagelezen AI 28 nov
     'w.vrachtwagen': "کامیون", // nieuw, nalezen // nagelezen AI 28 nov
     'w.chauffeur': "راننده", // nieuw, nalezen // nagelezen AI 28 nov
@@ -847,30 +847,30 @@ const lang: HelpLanguageSource = {
     'c.callhelp.q': "وقتی با او حرف می‌زنی واکنش نشان می‌دهد؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.callhelp.a': "نه. واکنش نشان نمی‌دهد.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Veiligheid" at five lessons (5 December 2026): l.lift and l.nearmiss.
-    'l.lift': "بلند کردن ایمن", // nieuw, nalezen
-    'w.knieen': "زانوها", // nieuw, nalezen
-    'w.buigen': "خم کردن", // nieuw, nalezen
-    'w.rechtop': "صاف (با کمر صاف)", // nieuw, nalezen
-    'w.dichtbij': "نزدیک (کنار خودت)", // nieuw, nalezen
-    'w.hulpmiddel': "وسیلهٔ کمکی (چرخ‌دستی یا بالابر که کار سنگین را انجام می‌دهد)", // nieuw, nalezen
-    'w.tegelijk': "هم‌زمان", // nieuw, nalezen
-    's.lift.1': "زانوهایت را خم کن. کمرت را صاف نگه دار.", // nieuw, nalezen
-    's.lift.2': "جعبه را نزدیک بدنت نگه دار.", // nieuw, nalezen
-    's.lift.3': "این جعبه خیلی سنگین است. می‌شود یک لحظه کمک کنی؟", // nieuw, nalezen
-    'c.lift.q': "با هم بلندش کنیم؟", // nieuw, nalezen
-    'c.lift.a': "آره. با شمارهٔ سه هم‌زمان بلند می‌کنیم.", // nieuw, nalezen
-    'l.nearmiss': "هشدار دادن و گزارش دادن", // nieuw, nalezen
-    'w.onveilig': "ناایمن", // nieuw, nalezen
-    'w.waarschuwen': "هشدار دادن", // nieuw, nalezen
-    'w.bijnaongeluk': "شبه‌حادثه (نزدیک بود اتفاقی بیفتد، کسی آسیب ندید)", // nieuw, nalezen
-    'w.snoer': "سیم (سیم برق دستگاه یا چراغ)", // nieuw, nalezen
-    'w.plas': "چالهٔ آب (آب یا روغن روی زمین)", // nieuw, nalezen
-    'w.omvallen': "افتادن، واژگون شدن", // nieuw, nalezen
-    's.nearmiss.1': "مواظب باش، یک سیم روی زمین است.", // nieuw, nalezen
-    's.nearmiss.2': "آن ستون بار نزدیک است بیفتد.", // nieuw, nalezen
-    's.nearmiss.3': "می‌خواهم یک شبه‌حادثه را گزارش بدهم.", // nieuw, nalezen
-    'c.nearmiss.q': "کسی آسیب دیده؟", // nieuw, nalezen
-    'c.nearmiss.a': "نه، ولی نزدیک بود اتفاقی بیفتد.", // nieuw, nalezen
+    'l.lift': "بلند کردن ایمن", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.knieen': "زانوها", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.buigen': "خم کردن", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.rechtop': "صاف (با کمر صاف)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.dichtbij': "نزدیک (کنار خودت)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.hulpmiddel': "وسیلهٔ کمکی (چرخ‌دستی یا بالابر که کار سنگین را انجام می‌دهد)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tegelijk': "هم‌زمان", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.1': "زانوهایت را خم کن. کمرت را صاف نگه دار.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.2': "جعبه را نزدیک بدنت نگه دار.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.lift.3': "این جعبه خیلی سنگین است. می‌شود یک لحظه کمک کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.q': "با هم بلندش کنیم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.lift.a': "آره. با شمارهٔ سه هم‌زمان بلند می‌کنیم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.nearmiss': "هشدار دادن و گزارش دادن", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.onveilig': "ناایمن", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.waarschuwen': "هشدار دادن", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.bijnaongeluk': "شبه‌حادثه (نزدیک بود اتفاقی بیفتد، کسی آسیب ندید)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.snoer': "سیم (سیم برق دستگاه یا چراغ)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.plas': "چالهٔ آب (آب یا روغن روی زمین)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.omvallen': "افتادن، واژگون شدن", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.1': "مواظب باش، یک سیم روی زمین است.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.2': "آن ستون بار نزدیک است بیفتد.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.nearmiss.3': "می‌خواهم یک شبه‌حادثه را گزارش بدهم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.q': "کسی آسیب دیده؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.nearmiss.a': "نه، ولی نزدیک بود اتفاقی بیفتد.", // nieuw, nalezen // nagelezen AI 15 dec
     'l.roster': "برنامهٔ کاری‌ات", // nieuw, nalezen // nagelezen AI 28 nov
     'w.weekrooster': "برنامهٔ کاری هفتگی (چه کسی این هفته کی کار می‌کند)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.roosterapp': "اپ برنامهٔ کاری (شیفت‌هایت روی گوشی‌ات)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -894,7 +894,7 @@ const lang: HelpLanguageSource = {
     's.breaks.2': "می‌توانم امروز یک ساعت زودتر بروم؟", // nieuw, nalezen // nagelezen AI 28 nov
     's.breaks.3': "شش روز پشت سر هم کار کرده‌ام.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.breaks.q': "استراحت ناهارت کی است؟", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.breaks.a': "استراحت ناهارم ساعت دوازده است. نیم ساعت وقت دارم.", // nieuw, nalezen (taalregels 12 dec 2026)
+    'c.breaks.a': "استراحت ناهارم ساعت دوازده است. نیم ساعت وقت دارم.", // nieuw, nalezen // nagelezen AI 15 dec
     // eight new lessons (26 November 2026).
     'l.firstweeks': "هفته‌های اولت", // nieuw, nalezen // nagelezen AI 28 nov
     'w.rondleiding': "بازدید آشنایی (کسی ساختمان را به تو نشان می‌دهد)", // nieuw, nalezen // nagelezen AI 28 nov
@@ -921,87 +921,87 @@ const lang: HelpLanguageSource = {
     'c.orderpick.q': "می‌توانی یک لحظه با ریچ‌تراک کار کنی؟", // nieuw, nalezen // nagelezen AI 28 nov
     'c.orderpick.a': "نه، اجازه ندارم. برایش آموزش ندیده‌ام.", // nieuw, nalezen // nagelezen AI 28 nov
     // "Basis" (u.basis, 5 December 2026).
-    'u.basis': "(مرور) پایه‌ها", // nieuw, nalezen
-    'l.pronouns': "من، تو، ما، آن‌ها", // nieuw, nalezen
-    'w.ik': "من", // nieuw, nalezen
-    'w.jij': "تو (همچنین: je)", // nieuw, nalezen
-    'w.wij': "ما (همچنین: we)", // nieuw, nalezen
-    'w.ze': "آن‌ها (همچنین: ze)", // nieuw, nalezen
-    's.pronouns.1': "من Jada هستم. تو کی هستی؟", // nieuw, nalezen
-    's.pronouns.2': "ما همکاریم.", // nieuw, nalezen
-    's.pronouns.3': "آن‌ها به من کمک می‌کنند.", // nieuw, nalezen
-    'c.pronouns.q': "آن‌ها تازه‌واردند؟", // nieuw, nalezen
-    'c.pronouns.a': "بله. ما به آن‌ها کمک می‌کنیم.", // nieuw, nalezen
-    'l.haveandbe': "من هستم، من دارم", // nieuw, nalezen
-    'w.ikben': "من هستم (از zijn: بودن)", // nieuw, nalezen
-    'w.ikheb': "من دارم (از hebben: داشتن)", // nieuw, nalezen
-    'w.niet': "نه، نَ… (منفی)", // nieuw, nalezen
-    'w.geen': "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)", // nieuw, nalezen
-    's.haveandbe.1': "وقت ندارم.", // nieuw, nalezen
-    's.haveandbe.2': "من رئیس نیستم.", // nieuw, nalezen
-    's.haveandbe.3': "من تازه شروع کرده‌ام. هنوز buddy ندارم.", // nieuw, nalezen
-    'c.haveandbe.q': "یک لحظه وقت داری؟", // nieuw, nalezen
-    'c.haveandbe.a': "نه، ببخشید. الان وقت ندارم.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.onetofour': "یک تا چهار", // nieuw, nalezen
-    'w.een': "یک (1)", // nieuw, nalezen
-    'w.twee': "دو (2)", // nieuw, nalezen
-    'w.drie': "سه (3)", // nieuw, nalezen
-    'w.vier': "چهار (4)", // nieuw, nalezen
-    's.onetofour.1': "دو همکار دارم.", // nieuw, nalezen
-    's.onetofour.2': "ما یک رئیس داریم.", // nieuw, nalezen
-    's.onetofour.3': "یک، دو، سه، چهار: درست است.", // nieuw, nalezen
-    'c.onetofour.q': "شما سه نفرید؟", // nieuw, nalezen
-    'c.onetofour.a': "نه، ما چهار نفریم.", // nieuw, nalezen
-    'l.mustcan': "باید، می‌توانم", // nieuw, nalezen
-    'w.ikmoet': "باید (از moeten)", // nieuw, nalezen
-    'w.ikkan': "می‌توانم (از kunnen)", // nieuw, nalezen
-    'w.ikwil': "می‌خواهم (از willen)", // nieuw, nalezen
-    'w.ikmag': "اجازه دارم (از mogen)", // nieuw, nalezen
-    's.mustcan.1': "باید به دستشویی بروم.", // nieuw, nalezen
-    's.mustcan.2': "نمی‌توانم پیدایش کنم.", // nieuw, nalezen
-    's.mustcan.3': "می‌خواهم کمک کنم. اجازه هست؟", // nieuw, nalezen
-    'c.mustcan.q': "می‌توانی به من کمک کنی؟", // nieuw, nalezen
-    'c.mustcan.a': "بله، می‌توانم. چه کار باید بکنم؟", // nieuw, nalezen
-    'l.fivetoeight': "پنج تا هشت", // nieuw, nalezen
-    'w.vijf': "پنج (5)", // nieuw, nalezen
-    'w.zes': "شش (6)", // nieuw, nalezen
-    'w.zeven': "هفت (7)", // nieuw, nalezen
-    'w.acht': "هشت (8)", // nieuw, nalezen
-    's.fivetoeight.1': "ساعت هفت شروع می‌کنم.", // nieuw, nalezen
-    's.fivetoeight.2': "شش و دو می‌شود هشت.", // nieuw, nalezen
-    's.fivetoeight.3': "پنج بار دیگر.", // nieuw, nalezen
-    'c.fivetoeight.q': "امروز چند همکار هستند؟", // nieuw, nalezen
-    'c.fivetoeight.a': "ما هشت نفریم: هفت همکار و من.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.ninetotwelve': "نه تا دوازده", // nieuw, nalezen
-    'w.negen': "نه (9)", // nieuw, nalezen
-    'w.tien': "ده (10)", // nieuw, nalezen
-    'w.elf': "یازده (11)", // nieuw, nalezen
-    'w.twaalf': "دوازده (12)", // nieuw, nalezen
-    's.ninetotwelve.1': "ساعت دوازده اینجا هستم.", // nieuw, nalezen
-    's.ninetotwelve.2': "یازده یا دوازده؟ لطفاً یک بار دیگر.", // nieuw, nalezen
-    's.ninetotwelve.3': "ما ده نفریم.", // nieuw, nalezen
-    'c.ninetotwelve.q': "ساعت ده شروع می‌کنی؟", // nieuw, nalezen
-    'c.ninetotwelve.a': "نه، ساعت نه شروع می‌کنم.", // nieuw, nalezen (taalregels 12 dec 2026)
-    'l.fourteen': "چهارده تا هجده", // nieuw, nalezen
-    'w.veertien': "چهارده (14)", // nieuw, nalezen
-    'w.vijftien': "پانزده (15)", // nieuw, nalezen
-    'w.zestien': "شانزده (16)", // nieuw, nalezen
-    'w.achttien': "هجده (18)", // nieuw, nalezen
-    's.fourteen.1': "پانزده ساعت کار می‌کنم.", // nieuw, nalezen
-    's.fourteen.2': "نه، شانزده نه: چهارده.", // nieuw, nalezen
-    's.fourteen.3': "ما شانزده همکاریم.", // nieuw, nalezen
-    'c.fourteen.q': "چند سالت است؟", // nieuw, nalezen
-    'c.fourteen.a': "هجده سالم است.", // nieuw, nalezen
-    'l.twenty': "بیست، زیاد، بیشتر", // nieuw, nalezen
-    'w.negentien': "نوزده (19)", // nieuw, nalezen
-    'w.twintig': "بیست (20)", // nieuw, nalezen
-    'w.veel': "زیاد، خیلی", // nieuw, nalezen
-    'w.meerdan': "بیشتر از", // nieuw, nalezen
-    's.twenty.1': "بیست بیشتر از ده است.", // nieuw, nalezen
-    's.twenty.2': "خیلی سؤال دارم.", // nieuw, nalezen
-    's.twenty.3': "نوزده سالم است، نه بیست.", // nieuw, nalezen
-    'c.twenty.q': "کار زیادی است؟", // nieuw, nalezen
-    'c.twenty.a': "بله، زیاد. ولی سخت نیست.", // nieuw, nalezen
+    'u.basis': "(مرور) پایه‌ها", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.pronouns': "من، تو، ما، آن‌ها", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ik': "من", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.jij': "تو (همچنین: je)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.wij': "ما (همچنین: we)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ze': "آن‌ها (همچنین: ze)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.1': "من Jada هستم. تو کی هستی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.2': "ما همکاریم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.pronouns.3': "آن‌ها به من کمک می‌کنند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.q': "آن‌ها تازه‌واردند؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.pronouns.a': "بله. ما به آن‌ها کمک می‌کنیم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.haveandbe': "من هستم، من دارم", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikben': "من هستم (از zijn: بودن)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikheb': "من دارم (از hebben: داشتن)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.niet': "نه، نَ… (منفی)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.geen': "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.1': "وقت ندارم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.2': "من رئیس نیستم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.haveandbe.3': "من تازه شروع کرده‌ام. هنوز buddy ندارم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.q': "یک لحظه وقت داری؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.haveandbe.a': "نه، ببخشید. الان وقت ندارم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.onetofour': "یک تا چهار", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.een': "یک (1)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twee': "دو (2)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.drie': "سه (3)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vier': "چهار (4)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.1': "دو همکار دارم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.2': "ما یک رئیس داریم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.onetofour.3': "یک، دو، سه، چهار: درست است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.q': "شما سه نفرید؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.onetofour.a': "نه، ما چهار نفریم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.mustcan': "باید، می‌توانم", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmoet': "باید (از moeten)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikkan': "می‌توانم (از kunnen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikwil': "می‌خواهم (از willen)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.ikmag': "اجازه دارم (از mogen)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.1': "باید به دستشویی بروم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.2': "نمی‌توانم پیدایش کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.mustcan.3': "می‌خواهم کمک کنم. اجازه هست؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.q': "می‌توانی به من کمک کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.mustcan.a': "بله، می‌توانم. چه کار باید بکنم؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fivetoeight': "پنج تا هشت", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijf': "پنج (5)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zes': "شش (6)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zeven': "هفت (7)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.acht': "هشت (8)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.1': "ساعت هفت شروع می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.2': "شش و دو می‌شود هشت.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fivetoeight.3': "پنج بار دیگر.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.q': "امروز چند همکار هستند؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fivetoeight.a': "ما هشت نفریم: هفت همکار و من.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.ninetotwelve': "نه تا دوازده", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negen': "نه (9)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.tien': "ده (10)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.elf': "یازده (11)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twaalf': "دوازده (12)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.1': "ساعت دوازده اینجا هستم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.2': "یازده یا دوازده؟ لطفاً یک بار دیگر.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.ninetotwelve.3': "ما ده نفریم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.q': "ساعت ده شروع می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.ninetotwelve.a': "نه، ساعت نه شروع می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.fourteen': "چهارده تا هجده", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veertien': "چهارده (14)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.vijftien': "پانزده (15)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.zestien': "شانزده (16)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.achttien': "هجده (18)", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.1': "پانزده ساعت کار می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.2': "نه، شانزده نه: چهارده.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.fourteen.3': "ما شانزده همکاریم.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.q': "چند سالت است؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.fourteen.a': "هجده سالم است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'l.twenty': "بیست، زیاد، بیشتر", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.negentien': "نوزده (19)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.twintig': "بیست (20)", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.veel': "زیاد، خیلی", // nieuw, nalezen // nagelezen AI 15 dec
+    'w.meerdan': "بیشتر از", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.1': "بیست بیشتر از ده است.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.2': "خیلی سؤال دارم.", // nieuw, nalezen // nagelezen AI 15 dec
+    's.twenty.3': "نوزده سالم است، نه بیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.q': "کار زیادی است؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.twenty.a': "بله، زیاد. ولی سخت نیست.", // nieuw, nalezen // nagelezen AI 15 dec
   },
 };
 

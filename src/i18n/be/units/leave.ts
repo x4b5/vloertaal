@@ -50,17 +50,17 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-  'be.w.calamiteitenverlof': "ፍቓድ ብህጹጽ ምኽንያት (መብዛሕትኡ ግዜ ብዘይ ደሞዝ)", // nieuw, nalezen
-  'be.w.bedrijfsarts': "ሓኪም ስራሕ (ሓኪም ናይ ቦታ ስራሕኩም)", // nieuw, nalezen
-  'be.w.wachtdag': "ውሑስ ደሞዝ (ኣስራሒ ናይ መጀመርታ መዓልትታት ሕማም ይኸፍል)", // nieuw, nalezen
-  'be.w.doorbetalen': "ናይ ሕማም ወረቐት (ካብ ሓኪም)", // nieuw, nalezen
-  'be.w.betermelden': "ምምላስ (ናብ ስራሕ፡ ድሕሪ ሕማም)", // nieuw, nalezen
-  'be.s.illness.2': "ምስ ሓኪም ስራሕ ቆጸራ ኣለኒ።", // nieuw, nalezen
-  'be.c.illness.a': "ዘይምዝራብ ይሓይሽ። ናይ ሕማም ወረቐት ኣለኒ።", // nieuw, nalezen
-  'be.s.kids.2': "ብህጹጽ ምኽንያት ፍቓድ ክወስድ እኽእል ዶ?", // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.w.zorgverlof': "ፍቓድ ሕርሲ (ንካልኣይ ወላዲ፡ ህጻን ምስ ዝውለድ)", // nieuw, nalezen
-  'be.c.leave': "ዕረፍቲን ፍቓድ ብህጹጽ ምኽንያትን", // nieuw, nalezen
-  'be.c.leave.b': end("ዝኽፈሎም መዓልትታት ዕረፍትኹም ኣብ ዝሓለፈ ዓመት ክንደይ ከም ዝሰራሕኩም ይምርኮስ። ምሉእ ዓመት ምሉእ ግዜ፡ ኣብ ሰሙን 5 መዓልቲ? ሽዑ 20 መዓልቲ ዕረፍቲ ኣለኩም። ዘርፍኹም ዝያዳ ክህብ ይኽእል። ሓደሽቲ ኣብ ስራሕ ዶ ኢኹም? ኣብ ቀዳማይ ዓመት እንታይ ክትረኽቡ ከም ትኽእሉ ሕተቱ። ዕለታት ምስ ኣስራሒ ትሰማምዑ፡ ኣቐዲምኩም ብጽሑፍ ሕተቱ። ገለ ትካላት ንሓያሎ ሰሙናት ይዕጸዋ፡ ከም ዕረፍቲ ህንጻ (bouwverlof)። ሃንደበታዊ ህጹጽ ኩነታት፡ ከም ሓደጋ ወይ ሕማም ኣብ ስድራ? ሽዑ ፍቓድ ብህጹጽ ምኽንያት (verlof om dwingende redenen) ክትወስዱ ትኽእሉ፡ ኣብ ዓመት እንተ በዝሐ 10 መዓልቲ፡ መብዛሕትኡ ግዜ ብዘይ ደሞዝ። መርዓ ወይ ቀብሪ ኣብ ስድራ? ሽዑ ገለ ዝኽፈሎም መዓልትታት ዕረፍቲ ኣለኩም (klein verlet)። ብቕጽበት ንኣስራሒ ንገሩ።", tiBase, 'advice'), // nieuw, nalezen
+  'be.w.calamiteitenverlof': "ፍቓድ ብህጹጽ ምኽንያት (መብዛሕትኡ ግዜ ብዘይ ደሞዝ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bedrijfsarts': "ሓኪም ስራሕ (ሓኪም ናይ ቦታ ስራሕኩም)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wachtdag': "ውሑስ ደሞዝ (ኣስራሒ ናይ መጀመርታ መዓልትታት ሕማም ይኸፍል)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorbetalen': "ናይ ሕማም ወረቐት (ካብ ሓኪም)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.betermelden': "ምምላስ (ናብ ስራሕ፡ ድሕሪ ሕማም)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.illness.2': "ምስ ሓኪም ስራሕ ቆጸራ ኣለኒ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.a': "ዘይምዝራብ ይሓይሽ። ናይ ሕማም ወረቐት ኣለኒ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.kids.2': "ብህጹጽ ምኽንያት ፍቓድ ክወስድ እኽእል ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zorgverlof': "ፍቓድ ሕርሲ (ንካልኣይ ወላዲ፡ ህጻን ምስ ዝውለድ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave': "ዕረፍቲን ፍቓድ ብህጹጽ ምኽንያትን", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.b': end("ዝኽፈሎም መዓልትታት ዕረፍትኹም ኣብ ዝሓለፈ ዓመት ክንደይ ከም ዝሰራሕኩም ይምርኮስ። ምሉእ ዓመት ምሉእ ግዜ፡ ኣብ ሰሙን 5 መዓልቲ? ሽዑ 20 መዓልቲ ዕረፍቲ ኣለኩም። ዘርፍኹም ዝያዳ ክህብ ይኽእል። ሓደሽቲ ኣብ ስራሕ ዶ ኢኹም? ኣብ ቀዳማይ ዓመት እንታይ ክትረኽቡ ከም ትኽእሉ ሕተቱ። ዕለታት ምስ ኣስራሒ ትሰማምዑ፡ ኣቐዲምኩም ብጽሑፍ ሕተቱ። ገለ ትካላት ንሓያሎ ሰሙናት ይዕጸዋ፡ ከም ዕረፍቲ ህንጻ (bouwverlof)። ሃንደበታዊ ህጹጽ ኩነታት፡ ከም ሓደጋ ወይ ሕማም ኣብ ስድራ? ሽዑ ፍቓድ ብህጹጽ ምኽንያት (verlof om dwingende redenen) ክትወስዱ ትኽእሉ፡ ኣብ ዓመት እንተ በዝሐ 10 መዓልቲ፡ መብዛሕትኡ ግዜ ብዘይ ደሞዝ። መርዓ ወይ ቀብሪ ኣብ ስድራ? ሽዑ ገለ ዝኽፈሎም መዓልትታት ዕረፍቲ ኣለኩም (klein verlet)። ብቕጽበት ንኣስራሒ ንገሩ።", tiBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.leave.p': 'ንሓምለ ፍቓድ ክሓትት ደስ ይብለኒ።',
   'be.c.leave.s': { m: 'ኣብ ክረምቲ ንሰለስተ ሰሙን ኣብ ወጻኢ ዘሎ ስድራኻ ክትበጽሕ ትደሊ። እንታይ ትገብር?', f: 'ኣብ ክረምቲ ንሰለስተ ሰሙን ኣብ ወጻኢ ዘሎ ስድራኺ ክትበጽሒ ትደልዪ። እንታይ ትገብሪ?' },
   'be.c.leave.o1': { m: 'ኣቐዲምካ ብጽሑፍ ንኣስራሒኻ ፍቓድ ሕተት።', f: 'ኣቐዲምኪ ብጽሑፍ ንኣስራሒኺ ፍቓድ ሕተቲ።', x: 'ኣቐዲምኩም ብጽሑፍ ንኣስራሒኹም ፍቓድ ሕተቱ።' },
@@ -68,93 +68,93 @@ export const ti: Gloss = {
   'be.c.leave.o3': { m: 'ሓደ ብጻይ ስራሕ ሓደ መዓልቲ ኣቐዲሙ ንሓላፊ ክነግሮ ሕተቶ።', f: 'ሓደ ብጻይ ስራሕ ሓደ መዓልቲ ኣቐዲሙ ንሓላፊ ክነግሮ ሕተትዮ።' },
   'be.c.leave.w': 'ዕለታት ዕረፍትኹም ምስ ኣስራሒ ትሰማምዑ። ኣቐዲምኩም ምሕታት ዝበለጸ ዕድል «እወ» ይህብ። ብዘይ «እወ» ምኻድ ኣብ ስራሕ ዓቢ ጸገም ከምጽእ ይኽእል።', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.illness': { m: 'ክትሓምም ከለኻ መሰላትካ', f: 'ክትሓምሚ ከለኺ መሰላትኪ', x: 'ክትሓምሙ ከለኹም መሰላትኩም' },
-  'be.c.illness.b': end("ሓሚምኩም? ከምቲ ውሽጣዊ ሕጊ ስራሕ (arbeidsreglement) ዝብሎ ብቕጽበት ንኣስራሒ ንገሩ። መብዛሕትኡ ግዜ ካብ ሓኪምኩም ናይ ሕማም ወረቐት (ziektebriefje) የድልየኩም። ውሽጣዊ ሕጊ ካልእ እንተ ዘይበለ፡ ኣብ ውሽጢ 2 መዓልቲ ስራሕ ናብ ኣስራሒ ክበጽሕ ኣለዎ። ኣብቲ ወረቐት እንታይ ሕማም ከም ዘለኩም ኣይጽሓፍን፡ ሓላፊኹም ክሓትት ኣይፍቀዶን። እንተ ወሓደ 1 ወርሒ ኣብኡ ሰሪሕኩም? ሽዑ ኣብ ቀዳሞት 30 መዓልቲ ደሞዝኩም ወይ መብዛሕትኡ ትረኽቡ (gewaarborgd loon)። ብዘይ ደሞዝ መጸበዪ መዓልቲ የለን። ድሕሪኡ ziekenfonds (ትካል መድሕን ሕክምና) ሓገዝ ይኸፍለኩም፡ ቅጥዒ ናይቲ ziekenfonds ኣብ ግዜኡ ናብ ሓኪም ziekenfonds ስደዱ። ኣስራሒ ክትሰርሑ ከም ዘይትኽእሉ ንምርግጋጽ ሓኪም ቁጽጽር (controlearts) ክሰድድ ይኽእል። ሓኪም ስራሕ (arbeidsarts) ናብ ስራሕ ክትምለሱ ይሕግዘኩም፡ ንሓላፊኹም ድማ እንታይ ስራሕ ክትሰርሑ ከም ትኽእሉ ጥራይ ይነግሮ።", tiBase, 'advice'), // nieuw, nalezen
-  'be.c.illness.p': "ሓሚመ ኣለኹ። ናይ ሕማም ወረቐተይ ሎሚ እሰድድ።", // nieuw, nalezen
+  'be.c.illness.b': end("ሓሚምኩም? ከምቲ ውሽጣዊ ሕጊ ስራሕ (arbeidsreglement) ዝብሎ ብቕጽበት ንኣስራሒ ንገሩ። መብዛሕትኡ ግዜ ካብ ሓኪምኩም ናይ ሕማም ወረቐት (ziektebriefje) የድልየኩም። ውሽጣዊ ሕጊ ካልእ እንተ ዘይበለ፡ ኣብ ውሽጢ 2 መዓልቲ ስራሕ ናብ ኣስራሒ ክበጽሕ ኣለዎ። ኣብቲ ወረቐት እንታይ ሕማም ከም ዘለኩም ኣይጽሓፍን፡ ሓላፊኹም ክሓትት ኣይፍቀዶን። እንተ ወሓደ 1 ወርሒ ኣብኡ ሰሪሕኩም? ሽዑ ኣብ ቀዳሞት 30 መዓልቲ ደሞዝኩም ወይ መብዛሕትኡ ትረኽቡ (gewaarborgd loon)። ብዘይ ደሞዝ መጸበዪ መዓልቲ የለን። ድሕሪኡ ziekenfonds (ትካል መድሕን ሕክምና) ሓገዝ ይኸፍለኩም፡ ቅጥዒ ናይቲ ziekenfonds ኣብ ግዜኡ ናብ ሓኪም ziekenfonds ስደዱ። ኣስራሒ ክትሰርሑ ከም ዘይትኽእሉ ንምርግጋጽ ሓኪም ቁጽጽር (controlearts) ክሰድድ ይኽእል። ሓኪም ስራሕ (arbeidsarts) ናብ ስራሕ ክትምለሱ ይሕግዘኩም፡ ንሓላፊኹም ድማ እንታይ ስራሕ ክትሰርሑ ከም ትኽእሉ ጥራይ ይነግሮ።", tiBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.p': "ሓሚመ ኣለኹ። ናይ ሕማም ወረቐተይ ሎሚ እሰድድ።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness.s': 'ኣብ ገዛ ሓሚምኩም ኣለኹም። ሓላፊኹም ደዊሉ «እንታይ ሕማም ኣለኩም?» ይሓተኩም። እንታይ ትገብሩ?', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.illness.o1': "ከም ዝሓመምኩም ምንጋር፡ ወረቐት ኣብ ግዜኡ ምስዳድ።", // nieuw, nalezen
-  'be.c.illness.o2': "ኩሉ ምንጋር፡ ሓላፊ ክፈልጥ ስለ ዘለዎ።", // nieuw, nalezen
-  'be.c.illness.o3': "ስልኪ ምዕጻው፡ ክሳብ ትሓውዩ ዋላ ሓንቲ ዘይምስዳድ።", // nieuw, nalezen
-  'be.c.illness.w': "እንታይ ሕማም ከም ዘለኩም ክትነግሩ ኣየድልየኩምን። ወረቐት ሕማም ክንደይ ግዜ ከም ዝሓመምኩም ጥራይ ይብል። ውሽጣዊ ሕጊ ስራሕ ካልእ እንተ ዘይበለ፡ ኣብ ውሽጢ 2 መዓልቲ ስራሕ ናብ ኣስራሒ ክበጽሕ ኣለዎ።", // nieuw, nalezen
+  'be.c.illness.o1': "ከም ዝሓመምኩም ምንጋር፡ ወረቐት ኣብ ግዜኡ ምስዳድ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o2': "ኩሉ ምንጋር፡ ሓላፊ ክፈልጥ ስለ ዘለዎ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o3': "ስልኪ ምዕጻው፡ ክሳብ ትሓውዩ ዋላ ሓንቲ ዘይምስዳድ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.w': "እንታይ ሕማም ከም ዘለኩም ክትነግሩ ኣየድልየኩምን። ወረቐት ሕማም ክንደይ ግዜ ከም ዝሓመምኩም ጥራይ ይብል። ውሽጣዊ ሕጊ ስራሕ ካልእ እንተ ዘይበለ፡ ኣብ ውሽጢ 2 መዓልቲ ስራሕ ናብ ኣስራሒ ክበጽሕ ኣለዎ።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids': { m: 'ቆልዓኻ ሓሚሙ', f: 'ቆልዓኺ ሓሚሙ', x: 'ቆልዓኹም ሓሚሙ' },
-  'be.c.kids.b': end("ውላድኩም ሃንደበት ሓሚሙ ዶ? ብቕጽበት ንኣስራሒ ንገሩ። ፍቓድ ብህጹጽ ምኽንያት (verlof om dwingende redenen) ክትወስዱ ትኽእሉ፡ ኣብ ዓመት እንተ በዝሐ 10 መዓልቲ፡ መብዛሕትኡ ግዜ ብዘይ ደሞዝ። ዘርፍኹም ዝያዳ ክህብ ይኽእል። ውላድኩም ንነዊሕ ግዜ ክንክን የድልዮ ዶ? ሽዑ ፍቓድ ወለዲ (ouderschapsverlof) ክትሓቱ ትኽእሉ፡ ውሑድ ምስራሕ ወይ ብፍጹም ዘይምስራሕ፡ ምስ ሓገዝ ካብ RVA። ነፍሰ ጾር? ኣስራሒ ብሰንኪ እዚ ካብ ስራሕ ክሰጉገኩም ኣይፍቀዶን። ቅድሚን ድሕሪን ሕርሲ ፍቓድ ኣለኩም (moederschapsrust)፡ ምስ ገንዘብ ካብ ziekenfonds። መጻምድትኹም ህጻን ክትወልድ ድያ? ሽዑ 20 መዓልቲ ፍቓድ ሕርሲ (geboorteverlof) ኣለኩም።", tiBase, 'advice'), // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.c.kids.b': end("ውላድኩም ሃንደበት ሓሚሙ ዶ? ብቕጽበት ንኣስራሒ ንገሩ። ፍቓድ ብህጹጽ ምኽንያት (verlof om dwingende redenen) ክትወስዱ ትኽእሉ፡ ኣብ ዓመት እንተ በዝሐ 10 መዓልቲ፡ መብዛሕትኡ ግዜ ብዘይ ደሞዝ። ዘርፍኹም ዝያዳ ክህብ ይኽእል። ውላድኩም ንነዊሕ ግዜ ክንክን የድልዮ ዶ? ሽዑ ፍቓድ ወለዲ (ouderschapsverlof) ክትሓቱ ትኽእሉ፡ ውሑድ ምስራሕ ወይ ብፍጹም ዘይምስራሕ፡ ምስ ሓገዝ ካብ RVA። ነፍሰ ጾር? ኣስራሒ ብሰንኪ እዚ ካብ ስራሕ ክሰጉገኩም ኣይፍቀዶን። ቅድሚን ድሕሪን ሕርሲ ፍቓድ ኣለኩም (moederschapsrust)፡ ምስ ገንዘብ ካብ ziekenfonds። መጻምድትኹም ህጻን ክትወልድ ድያ? ሽዑ 20 መዓልቲ ፍቓድ ሕርሲ (geboorteverlof) ኣለኩም።", tiBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.p': 'ቆልዓይ ሓሚሙ። ሎሚ ኣቐዲመ ክኸይድ ይኽእል ዶ?',
   'be.c.kids.s': { m: 'መውዓሊ ህጻናት (kinderopvang) ኣብ ስራሕ ይድውለልካ። ቆልዓኻ ረስኒ ኣለዎ፡ ናብ ገዛ ድማ ክኸይድ ኣለዎ። እንታይ ትገብር?', f: 'መውዓሊ ህጻናት (kinderopvang) ኣብ ስራሕ ይድውለልኪ። ቆልዓኺ ረስኒ ኣለዎ፡ ናብ ገዛ ድማ ክኸይድ ኣለዎ። እንታይ ትገብሪ?', x: 'መውዓሊ ህጻናት (kinderopvang) ኣብ ስራሕ ይድውለልኩም። ቆልዓኹም ረስኒ ኣለዎ፡ ናብ ገዛ ድማ ክኸይድ ኣለዎ። እንታይ ትገብሩ?' },
   'be.c.kids.o1': { m: 'ንተቖጻጻሪኻ ንገሮ፡ ፍቓድ ብህጹጽ ምኽንያት ድማ ሕተት።', f: 'ንተቖጻጻሪኺ ንገርዮ፡ ፍቓድ ብህጹጽ ምኽንያት ድማ ሕተቲ።', x: 'ንተቖጻጻሪኹም ንገርዎ፡ ፍቓድ ብህጹጽ ምኽንያት ድማ ሕተቱ።' }, // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.kids.o2': { m: 'ቃል ከይበልካ ኪድ፡ ጽባሕ ድማ ግለጾ።', f: 'ቃል ከይበልኪ ኪዲ፡ ጽባሕ ድማ ግለጽዮ።' },
   'be.c.kids.o3': { m: 'ኣብ ስራሕ ጽናሕ፡ ቆልዓኻ ድማ ክሳብ ፈረቓኻ ዝውዳእ ይጽበ።', f: 'ኣብ ስራሕ ጽናሒ፡ ቆልዓኺ ድማ ክሳብ ፈረቓኺ ዝውዳእ ይጽበ።', x: 'ኣብ ስራሕ ጽናሑ፡ ቆልዓኹም ድማ ክሳብ ፈረቓኹም ዝውዳእ ይጽበ።' },
-  'be.c.kids.w': "ዝሓመመ ቆልዓ ኣብ ገዛ ህጹጽ ኩነታት እዩ። መጀመርታ ንተቖጻጻሪኹም እንተ ነጊርኩም ነቲ ስራሕ ክውጥን ይኽእል። እዚ ፍቓድ ንከምዚ ዝኣመሰለ ግዜ እዩ፡ ግን መብዛሕትኡ ግዜ ብዘይ ደሞዝ እዩ።", // nieuw, nalezen
+  'be.c.kids.w': "ዝሓመመ ቆልዓ ኣብ ገዛ ህጹጽ ኩነታት እዩ። መጀመርታ ንተቖጻጻሪኹም እንተ ነጊርኩም ነቲ ስራሕ ክውጥን ይኽእል። እዚ ፍቓድ ንከምዚ ዝኣመሰለ ግዜ እዩ፡ ግን መብዛሕትኡ ግዜ ብዘይ ደሞዝ እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fa: Gloss = {
-  'be.w.calamiteitenverlof': "مرخصی به دلیل‌های فوری (اغلب بدون حقوق)", // nieuw, nalezen
-  'be.w.bedrijfsarts': "پزشک طب کار (پزشک محل کارت)", // nieuw, nalezen
-  'be.w.wachtdag': "دستمزد تضمین‌شده (کارفرما روزهای اول بیماری را می‌پردازد)", // nieuw, nalezen
-  'be.w.doorbetalen': "گواهی پزشکی (از دکتر)", // nieuw, nalezen
-  'be.w.betermelden': "برگشتن (سر کار، بعد از بیماری)", // nieuw, nalezen
-  'be.s.illness.2': "با پزشک طب کار وقت ملاقات دارم.", // nieuw, nalezen
-  'be.c.illness.a': "ترجیح می‌دهم نگویم. گواهی پزشکی دارم.", // nieuw, nalezen
-  'be.s.kids.2': "می‌توانم مرخصی به دلیل‌های فوری بگیرم؟", // nieuw, nalezen
-  'be.w.zorgverlof': "مرخصی تولد (برای والد دیگر، وقتی بچه به دنیا می‌آید)", // nieuw, nalezen
-  'be.c.leave': "تعطیلات و مرخصی به دلیل‌های فوری", // nieuw, nalezen
+  'be.w.calamiteitenverlof': "مرخصی به دلیل‌های فوری (اغلب بدون حقوق)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bedrijfsarts': "پزشک طب کار (پزشک محل کارت)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wachtdag': "دستمزد تضمین‌شده (کارفرما روزهای اول بیماری را می‌پردازد)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorbetalen': "گواهی پزشکی (از دکتر)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.betermelden': "برگشتن (سر کار، بعد از بیماری)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.illness.2': "با پزشک طب کار وقت ملاقات دارم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.a': "ترجیح می‌دهم نگویم. گواهی پزشکی دارم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.kids.2': "می‌توانم مرخصی به دلیل‌های فوری بگیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zorgverlof': "مرخصی تولد (برای والد دیگر، وقتی بچه به دنیا می‌آید)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave': "تعطیلات و مرخصی به دلیل‌های فوری", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.leave.b': end("روزهای مرخصی با حقوق تو به این بستگی دارد که سال قبل چقدر کار کرده‌ای. یک سال کامل تمام‌وقت، ۵ روز در هفته؟ پس ۲۰ روز مرخصی داری. رشتهٔ کاری‌ات می‌تواند بیشتر بدهد. تازه شروع کرده‌ای؟ بپرس در سال اول چه چیزی می‌توانی بگیری. تاریخ‌ها را با کارفرما هماهنگ می‌کنی: به‌موقع و کتبی درخواست کن. بعضی شرکت‌ها چند هفته تعطیل می‌شوند، مثل تعطیلات ساختمانی (bouwverlof). یک وضعیت اضطراری ناگهانی، مثل حادثه یا بیماری در خانواده؟ پس می‌توانی مرخصی به دلیل‌های فوری (verlof om dwingende redenen) بگیری: حداکثر ۱۰ روز در سال، معمولاً بدون حقوق. عروسی یا مراسم خاکسپاری در خانواده؟ پس چند روز مرخصی با حقوق داری (klein verlet). فوراً به کارفرما بگو.", faBase, 'advice'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.leave.p': 'می‌خواهم برای ژوئیه مرخصی بگیرم.',
   'be.c.leave.s': 'می‌خواهی تابستان سه هفته به دیدن خانواده‌ات در خارج بروی. چه کار می‌کنی؟',
   'be.c.leave.o1': 'زود و کتبی از کارفرمایت مرخصی بخواه.',
   'be.c.leave.o2': 'همین‌طوری برو، و وقتی برگشتی به رئیست بگو.',
   'be.c.leave.o3': 'از یک همکار بخواه روز قبل به رئیس بگوید.',
-  'be.c.leave.w': "تاریخ مرخصی‌ات را با کارفرما هماهنگ می‌کنی. زود پرسیدن بیشترین شانس «بله» را می‌دهد. رفتن بدون «بله» می‌تواند در کار برایت دردسر بزرگ درست کند.", // nieuw, nalezen
+  'be.c.leave.w': "تاریخ مرخصی‌ات را با کارفرما هماهنگ می‌کنی. زود پرسیدن بیشترین شانس «بله» را می‌دهد. رفتن بدون «بله» می‌تواند در کار برایت دردسر بزرگ درست کند.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness': 'حق‌های تو وقتی مریضی',
   'be.c.illness.b': end("مریض هستی؟ همان‌طور که آیین‌نامهٔ کار (arbeidsreglement) می‌گوید، فوراً به کارفرما خبر بده. اغلب به گواهی پزشکی (ziektebriefje) از دکترت نیاز داری. گواهی باید ظرف ۲ روز کاری به کارفرما برسد، مگر اینکه آیین‌نامه چیز دیگری بگوید. در گواهی نوشته نمی‌شود چه بیماری‌ای داری، و رئیست حق ندارد بپرسد. دست‌کم ۱ ماه است آنجا کار می‌کنی؟ پس در ۳۰ روز اول دستمزدت، یا بیشتر آن را، می‌گیری (gewaarborgd loon). روز انتظار بدون حقوق وجود ندارد. بعد از آن، ziekenfonds (صندوق بیمهٔ درمانی) به تو کمک‌هزینه می‌دهد: فرم آن را به‌موقع برای پزشک ziekenfonds بفرست. کارفرما می‌تواند یک پزشک کنترل (controlearts) بفرستد تا ببیند واقعاً نمی‌توانی کار کنی. پزشک طب کار (arbeidsarts) کمکت می‌کند به کار برگردی، و فقط به رئیست می‌گوید چه کاری می‌توانی بکنی.", faBase, 'advice'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.illness.p': "مریضم. گواهی پزشکی‌ام را امروز می‌فرستم.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.illness.s': "در خانه مریض هستی. رئیست زنگ می‌زند و می‌پرسد: «چه بیماری‌ای داری؟». چه کار می‌کنی؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.illness.s': "در خانه مریض هستی. رئیست زنگ می‌زند و می‌پرسد: «چه بیماری‌ای داری؟». چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness.o1': "بگو مریض هستی، و گواهی‌ات را به‌موقع بفرست.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.illness.o2': "همه چیز را بگو، چون رئیست باید بداند.", // nieuw, nalezen
-  'be.c.illness.o3': "گوشی را بگذار، و تا خوب نشده‌ای چیزی نفرست.", // nieuw, nalezen
+  'be.c.illness.o2': "همه چیز را بگو، چون رئیست باید بداند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o3': "گوشی را بگذار، و تا خوب نشده‌ای چیزی نفرست.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness.w': "لازم نیست بگویی چه بیماری‌ای داری. در گواهی‌ات فقط نوشته شده چه مدت مریض هستی. گواهی باید ظرف ۲ روز کاری به کارفرما برسد، مگر اینکه آیین‌نامهٔ کار چیز دیگری بگوید.", // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.kids': "بچه‌ات مریض است",
-  'be.c.kids.b': end("بچه‌ات ناگهان بیمار شده؟ فوراً به کارفرما بگو. می‌توانی مرخصی به دلیل‌های فوری (verlof om dwingende redenen) بگیری: حداکثر ۱۰ روز در سال، معمولاً بدون حقوق. رشتهٔ کاری‌ات می‌تواند بیشتر بدهد. بچه‌ات مدت بیشتری مراقبت لازم دارد؟ پس می‌توانی مرخصی والدین (ouderschapsverlof) بخواهی: کمتر کار می‌کنی یا اصلاً کار نمی‌کنی، با کمک‌هزینه از RVA. باردار هستی؟ کارفرما نمی‌تواند به این دلیل اخراجت کند. پیش و پس از زایمان مرخصی داری (moederschapsrust)، با پول از ziekenfonds. همسرت بچه‌دار می‌شود؟ پس ۲۰ روز مرخصی تولد (geboorteverlof) داری.", faBase, 'advice'), // nieuw, nalezen
+  'be.c.kids.b': end("بچه‌ات ناگهان بیمار شده؟ فوراً به کارفرما بگو. می‌توانی مرخصی به دلیل‌های فوری (verlof om dwingende redenen) بگیری: حداکثر ۱۰ روز در سال، معمولاً بدون حقوق. رشتهٔ کاری‌ات می‌تواند بیشتر بدهد. بچه‌ات مدت بیشتری مراقبت لازم دارد؟ پس می‌توانی مرخصی والدین (ouderschapsverlof) بخواهی: کمتر کار می‌کنی یا اصلاً کار نمی‌کنی، با کمک‌هزینه از RVA. باردار هستی؟ کارفرما حق ندارد به این دلیل اخراجت کند. پیش و پس از زایمان مرخصی داری (moederschapsrust)، با پول از ziekenfonds. همسرت بچه‌دار می‌شود؟ پس ۲۰ روز مرخصی تولد (geboorteverlof) داری.", faBase, 'advice'), // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.kids.p': "بچه‌ام مریض است. می‌توانم امروز زودتر بروم؟",
   'be.c.kids.s': "مهدکودک (kinderopvang) سر کار به تو زنگ می‌زند. بچه‌ات تب دارد و باید برود خانه. چه کار می‌کنی؟",
-  'be.c.kids.o1': "به سرپرستت بگو، و مرخصی به دلیل‌های فوری بخواه.", // nieuw, nalezen
+  'be.c.kids.o1': "به سرپرستت بگو، و مرخصی به دلیل‌های فوری بخواه.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.o2': "بدون یک کلمه برو، و فردا توضیح بده.",
   'be.c.kids.o3': "سر کار بمان، و بگذار بچه‌ات تا آخر شیفتت منتظر بماند.",
-  'be.c.kids.w': "بچهٔ بیمار یک وضعیت اضطراری در خانه است. وقتی اول به سرپرستت بگویی، او می‌تواند کار را برنامه‌ریزی کند. این مرخصی برای چنین لحظه‌هایی است، اما اغلب بدون حقوق است.", // nieuw, nalezen
+  'be.c.kids.w': "بچهٔ بیمار یک وضعیت اضطراری در خانه است. وقتی اول به سرپرستت بگویی، او می‌تواند کار را برنامه‌ریزی کند. این مرخصی برای چنین لحظه‌هایی است، اما اغلب بدون حقوق است.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-  'be.w.calamiteitenverlof': "رخصتی به دلایل عاجل (اکثراً بدون معاش)", // nieuw, nalezen
-  'be.w.bedrijfsarts': "داکتر طب کار (داکتر جای کار شما)", // nieuw, nalezen
-  'be.w.wachtdag': "معاش تضمین‌شده (کارفرما روزهای اول مریضی را می‌پردازد)", // nieuw, nalezen
-  'be.w.doorbetalen': "تصدیق داکتر (ورقهٔ مریضی)", // nieuw, nalezen
-  'be.w.betermelden': "برگشتن (به کار، بعد از مریضی)", // nieuw, nalezen
-  'be.s.illness.2': "با داکتر طب کار وقت ملاقات دارم.", // nieuw, nalezen
-  'be.c.illness.a': "ترجیح می‌دهم نگویم. تصدیق داکتر دارم.", // nieuw, nalezen
-  'be.s.kids.2': "آیا می‌توانم رخصتی به دلایل عاجل بگیرم؟", // nieuw, nalezen
-  'be.w.zorgverlof': "رخصتی تولد (برای والد دیگر، وقتی طفل به دنیا می‌آید)", // nieuw, nalezen
-  'be.c.leave': "رخصتی و رخصتی به دلایل عاجل", // nieuw, nalezen
+  'be.w.calamiteitenverlof': "رخصتی به دلایل عاجل (اکثراً بدون معاش)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bedrijfsarts': "داکتر طب کار (داکتر جای کار شما)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wachtdag': "معاش تضمین‌شده (کارفرما روزهای اول مریضی را می‌پردازد)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorbetalen': "تصدیق داکتر (ورقهٔ مریضی)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.betermelden': "برگشتن (به کار، بعد از مریضی)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.illness.2': "با داکتر طب کار وقت ملاقات دارم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.a': "ترجیح می‌دهم نگویم. تصدیق داکتر دارم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.kids.2': "آیا می‌توانم رخصتی به دلایل عاجل بگیرم؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zorgverlof': "رخصتی تولد (برای والد دیگر، وقتی طفل به دنیا می‌آید)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave': "رخصتی و رخصتی به دلایل عاجل", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.leave.b': end("روزهای رخصتی با معاش شما به این بستگی دارد که سال گذشته چقدر کار کرده‌اید. یک سال کامل تمام‌وقت، ۵ روز در هفته؟ پس ۲۰ روز رخصتی دارید. بخش کاری شما می‌تواند بیشتر بدهد. تازه شروع کرده‌اید؟ بپرسید که در سال اول چه می‌توانید بگیرید. تاریخ‌ها را با کارفرما هماهنگ می‌کنید: به‌وقت و کتبی درخواست کنید. بعضی کمپنی‌ها چند هفته بسته می‌شوند، مانند رخصتی ساختمانی (bouwverlof). یک حالت عاجل ناگهانی، مانند حادثه یا مریضی در فامیل؟ پس می‌توانید رخصتی به دلایل عاجل (verlof om dwingende redenen) بگیرید: حداکثر ۱۰ روز در سال، معمولاً بدون معاش. عروسی یا جنازه در فامیل؟ پس چند روز رخصتی با معاش دارید (klein verlet). فوراً به کارفرما بگویید.", prsBase, 'advice'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.leave.p': 'می‌خواهم برای ماه جولای رخصتی درخواست کنم.',
   'be.c.leave.s': 'می‌خواهید در تابستان سه هفته به دیدن فامیل خود در خارج بروید. چه می‌کنید؟',
   'be.c.leave.o1': 'زود و نوشته‌شده از کارفرما رخصتی بخواهید.',
   'be.c.leave.o2': 'همین طور بروید، و وقتی برگشتید به آمر بگویید.',
   'be.c.leave.o3': 'از یک همکار بخواهید که یک روز پیش به آمر بگوید.',
-  'be.c.leave.w': "تاریخ رخصتی خود را با کارفرما هماهنگ می‌کنید. زود پرسیدن بیشترین چانس «بلی» را می‌دهد. رفتن بدون «بلی» می‌تواند در کار برای شما مشکل بزرگ پیدا کند.", // nieuw, nalezen
+  'be.c.leave.w': "تاریخ رخصتی خود را با کارفرما هماهنگ می‌کنید. زود پرسیدن بیشترین چانس «بلی» را می‌دهد. رفتن بدون «بلی» می‌تواند در کار برای شما مشکل بزرگ پیدا کند.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness': 'حقوق شما وقتی مریض هستید',
-  'be.c.illness.b': end("مریض هستید؟ همان‌طور که مقررات داخلی کار (arbeidsreglement) می‌گوید، فوراً به کارفرما خبر بدهید. اکثراً به تصدیق داکتر (ziektebriefje) ضرورت دارید. تصدیق باید در ظرف ۲ روز کاری به کارفرما برسد، مگر اینکه مقررات چیز دیگری بگوید. در تصدیق نوشته نمی‌شود که چه مریضی دارید، و آمر شما حق ندارد بپرسد. دست‌کم ۱ ماه است که آنجا کار می‌کنید؟ پس در ۳۰ روز اول معاش خود، یا بیشتر آن را، می‌گیرید (gewaarborgd loon). روز انتظار بدون معاش وجود ندارد. بعد از آن، ziekenfonds (صندوق بیمهٔ صحی) به شما کمک‌پول می‌دهد: فورم آن را به‌وقت به داکتر ziekenfonds بفرستید. کارفرما می‌تواند یک داکتر کنترول (controlearts) بفرستد تا ببیند که واقعاً نمی‌توانید کار کنید. داکتر طب کار (arbeidsarts) کمک می‌کند که به کار برگردید، و به آمر شما فقط می‌گوید که چه کاری می‌توانید بکنید.", prsBase, 'advice'), // nieuw, nalezen
-  'be.c.illness.p': "مریض هستم. تصدیق داکتر خود را امروز می‌فرستم.", // nieuw, nalezen
-  'be.c.illness.s': "شما در خانه مریض هستید. آمر شما زنگ می‌زند و می‌پرسد: «چه مریضی دارید؟». چه می‌کنید؟", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.illness.o1': "بگویید که مریض هستید، و تصدیق را به‌وقت بفرستید.", // nieuw, nalezen
-  'be.c.illness.o2': "همه چیز را بگویید، چون آمر شما باید بداند.", // nieuw, nalezen
+  'be.c.illness.b': end("مریض هستید؟ همان‌طور که مقررات داخلی کار (arbeidsreglement) می‌گوید، فوراً به کارفرما خبر بدهید. اکثراً به تصدیق داکتر (ziektebriefje) ضرورت دارید. تصدیق باید در ظرف ۲ روز کاری به کارفرما برسد، مگر اینکه مقررات چیز دیگری بگوید. در تصدیق نوشته نمی‌شود که چه مریضی دارید، و آمر شما حق ندارد بپرسد. دست‌کم ۱ ماه است که آنجا کار می‌کنید؟ پس در ۳۰ روز اول معاش خود، یا بیشتر آن را، می‌گیرید (gewaarborgd loon). روز انتظار بدون معاش وجود ندارد. بعد از آن، ziekenfonds (صندوق بیمهٔ صحی) به شما کمک‌پول می‌دهد: فورم آن را به‌وقت به داکتر ziekenfonds بفرستید. کارفرما می‌تواند یک داکتر کنترول (controlearts) بفرستد تا ببیند که واقعاً نمی‌توانید کار کنید. داکتر طب کار (arbeidsarts) کمک می‌کند که به کار برگردید، و به آمر شما فقط می‌گوید که چه کاری می‌توانید بکنید.", prsBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.p': "مریض هستم. تصدیق داکتر خود را امروز می‌فرستم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.s': "شما در خانه مریض هستید. آمر شما زنگ می‌زند و می‌پرسد: «چه مریضی دارید؟». چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o1': "بگویید که مریض هستید، و تصدیق را به‌وقت بفرستید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o2': "همه چیز را بگویید، چون آمر شما باید بداند.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.illness.o3': "تیلفون را قطع کنید، و تا جور نشده‌اید چیزی نفرستید.", // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.illness.w': "لازم نیست بگویید که چه مریضی دارید. در تصدیق شما فقط نوشته شده که چه مدت مریض هستید. تصدیق باید در ظرف ۲ روز کاری به کارفرما برسد، مگر اینکه مقررات داخلی کار چیز دیگری بگوید.", // nieuw, nalezen
+  'be.c.illness.w': "لازم نیست بگویید که چه مریضی دارید. در تصدیق شما فقط نوشته شده که چه مدت مریض هستید. تصدیق باید در ظرف ۲ روز کاری به کارفرما برسد، مگر اینکه مقررات داخلی کار چیز دیگری بگوید.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids': "طفل شما مریض است",
-  'be.c.kids.b': end("طفل شما ناگهان مریض شده؟ فوراً به کارفرما بگویید. می‌توانید رخصتی به دلایل عاجل (verlof om dwingende redenen) بگیرید: حداکثر ۱۰ روز در سال، معمولاً بدون معاش. بخش کاری شما می‌تواند بیشتر بدهد. طفل شما مدت بیشتری مراقبت لازم دارد؟ پس می‌توانید رخصتی والدین (ouderschapsverlof) بخواهید: کمتر کار می‌کنید یا هیچ کار نمی‌کنید، با کمک‌پول از RVA. حامله هستید؟ کارفرما اجازه ندارد به این دلیل شما را برطرف کند. پیش و پس از ولادت رخصتی دارید (moederschapsrust)، با پول از ziekenfonds. همسر شما طفل دار می‌شود؟ پس ۲۰ روز رخصتی تولد (geboorteverlof) دارید.", prsBase, 'advice'), // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.kids.b': end("طفل شما ناگهان مریض شده؟ فوراً به کارفرما بگویید. می‌توانید رخصتی به دلایل عاجل (verlof om dwingende redenen) بگیرید: حداکثر ۱۰ روز در سال، معمولاً بدون معاش. بخش کاری شما می‌تواند بیشتر بدهد. طفل شما مدت بیشتری مراقبت لازم دارد؟ پس می‌توانید رخصتی والدین (ouderschapsverlof) بخواهید: کمتر کار می‌کنید یا هیچ کار نمی‌کنید، با کمک‌پول از RVA. حامله هستید؟ کارفرما اجازه ندارد به این دلیل شما را برطرف کند. پیش و پس از ولادت رخصتی دارید (moederschapsrust)، با پول از ziekenfonds. همسر شما طفل دار می‌شود؟ پس ۲۰ روز رخصتی تولد (geboorteverlof) دارید.", prsBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.p': "طفلم مریض است. آیا امروز زودتر رفته می‌توانم؟",
   'be.c.kids.s': "کودکستان (kinderopvang) سر کار به شما زنگ می‌زند. طفل شما تب دارد و باید به خانه برود. چه می‌کنید؟",
-  'be.c.kids.o1': "به سرپرست خود بگویید، و رخصتی به دلایل عاجل بخواهید.", // nieuw, nalezen
+  'be.c.kids.o1': "به سرپرست خود بگویید، و رخصتی به دلایل عاجل بخواهید.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.kids.o2': "بدون یک کلمه بروید، و فردا توضیح بدهید.",
   'be.c.kids.o3': "سر کار بمانید، و بگذارید طفل تان تا آخر نوبت کاری شما منتظر بماند.",
-  'be.c.kids.w': "طفل مریض یک حالت عاجل در خانه است. وقتی اول به سرپرست خود بگویید، او می‌تواند کار را پلان کند. این رخصتی برای چنین لحظه‌هاست، اما اکثراً بدون معاش است.", // nieuw, nalezen
+  'be.c.kids.w': "طفل مریض یک حالت عاجل در خانه است. وقتی اول به سرپرست خود بگویید، او می‌تواند کار را پلان کند. این رخصتی برای چنین لحظه‌هاست، اما اکثراً بدون معاش است.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {
@@ -483,37 +483,37 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-  'be.w.calamiteitenverlof': "fasaxa sababo degdeg ah (badanaa mushahar la'aan)", // nieuw, nalezen
-  'be.w.bedrijfsarts': "dhakhtarka shaqada (dhakhtarka goobta shaqadaada)", // nieuw, nalezen
-  'be.w.wachtdag': "mushaharka la dammaanad qaaday (loo-shaqeeyahaagu wuxuu bixiyaa maalmaha ugu horreeya ee aad xanuunsan tahay)", // nieuw, nalezen
-  'be.w.doorbetalen': "warqadda xanuunka (dhakhtarkaaga ayaa ku siiya)", // nieuw, nalezen
-  'be.w.betermelden': "soo noqosho (shaqada, xanuun kadib)", // nieuw, nalezen
-  'be.s.illness.2': "Ballan ayaan la leeyahay dhakhtarka shaqada.", // nieuw, nalezen
-  'be.c.illness.a': "Taas ma rabo inaan sheego. Warqadda xanuunka ayaan haystaa.", // nieuw, nalezen
-  'be.s.kids.2': "Ma qaadan karaa fasax sababo degdeg ah?", // nieuw, nalezen
-  'be.w.zorgverlof': "fasaxa dhalashada (waalidka kale, marka ilmo dhasho)", // nieuw, nalezen
-  'be.c.leave': "Fasaxa iyo fasaxa sababo degdeg ah", // nieuw, nalezen
-  'be.c.leave.b': "Maalmahaaga fasaxa ee lacagta leh waxay ku xiran yihiin inta aad shaqaysay sannadkii hore. Sannad dhan oo waqti buuxa ah, 5 maalmood toddobaadkii? Markaas waxaad helaysaa 20 maalmood oo fasax ah. Qaybtaada shaqadu way ka badin kartaa. Shaqada ma ku cusub tahay? Weydii waxa aad heli karto sannadkaaga ugu horreeya. Taariikhaha waxaad ku heshiisaa loo-shaqeeyahaaga: weydii waqti hore, oo qoraal ahaan. Shirkadaha qaarkood waxay xirmaan dhowr toddobaad, sida fasaxa dhismaha (bouwverlof). Xaalad degdeg ah oo kedis ah, sida shil ama xanuun qoyskaaga ah? Markaas waxaad qaadan kartaa fasax sababo degdeg ah (verlof om dwingende redenen): ugu badnaan 10 maalmood sannadkii, badanaa mushahar la'aan. Aroos ama aas qoyskaaga ah? Markaas waxaad helaysaa dhowr maalmood oo fasax ah oo mushahar leh (klein verlet). Isla markiiba u sheeg loo-shaqeeyahaaga. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.leave.p': "Waxaan jeclaan lahaa inaan codsado fasax bisha Luulyo.", // nieuw, nalezen
-  'be.c.leave.s': "Waxaad rabtaa inaad xagaaga saddex toddobaad booqato qoyskaaga dibadda ku nool. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.leave.o1': "Loo-shaqeeyahaaga hore uga codso fasax, qoraal ahaan.", // nieuw, nalezen
-  'be.c.leave.o2': "Iska tag, oo madaxaaga u sheeg marka aad soo noqoto.", // nieuw, nalezen
-  'be.c.leave.o3': "Saaxiibka shaqada ka codso inuu madaxa u sheego maalinta ka horraysa.", // nieuw, nalezen
-  'be.c.leave.w': "Taariikhaha maalmahaaga fasaxa waxaad ku heshiisaa loo-shaqeeyahaaga. Hore u weydiintu waxay ku siinaysaa fursadda ugu wanaagsan ee haa. Tegitaanka haa la'aan dhibaato weyn ayay shaqada kaaga keeni kartaa.", // nieuw, nalezen
-  'be.c.illness': "Xuquuqdaada marka aad xanuunsan tahay", // nieuw, nalezen
-  'be.c.illness.b': "Ma xanuunsan tahay? Isla markiiba u sheeg loo-shaqeeyahaaga, sida ay xeerarka shaqadaadu (arbeidsreglement) sheegayaan. Badanaa waxaad u baahan tahay warqadda xanuunka (ziektebriefje) oo dhakhtarkaaga ka timaadda. Waa inay loo-shaqeeyahaaga gaartaa 2 maalmood oo shaqo gudahood, haddii aysan xeerarka shaqadaadu si kale odhan. Warqaddu ma sheegayso xanuunka aad qabto, madaxaaguna ma weydiin karo. Ma ka shaqaysay halkaas ugu yaraan 1 bil? Markaas 30-ka maalmood ee ugu horreeya waxaad helaysaa mushaharkaaga, ama inta badan (gewaarborgd loon). Ma jiraan maalmo sugitaan ah oo mushahar la'aan ah. Kadib, ziekenfonds-kaaga ayaa ku siinaya gargaar lacageed: foomkiisa waqtiga ugu dir dhakhtarka ziekenfonds-ka. Loo-shaqeeyahaagu wuxuu soo diri karaa dhakhtar kormeer (controlearts) si uu u hubiyo inaad xanuunsan tahay. Dhakhtarka shaqada (arbeidsarts) ayaa kaa caawiya inaad shaqada ku soo noqoto, oo madaxaaga wuxuu u sheegaa oo keliya shaqada aad qaban karto. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.illness.p': "Waan xanuunsanahay. Warqadda xanuunka maanta ayaan soo dirayaa.", // nieuw, nalezen
-  'be.c.illness.s': "Guriga ayaad ku xanuunsan tahay. Madaxaaga ayaa ku soo wacay oo ku weydiiyay: “Xanuunkee ayaad qabtaa?” Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.illness.o1': "Dheh waan xanuunsanahay, oo warqadda xanuunka waqtiga ku dir.", // nieuw, nalezen
-  'be.c.illness.o2': "Wax walba u sheeg, maxaa yeelay madaxaagu waa inuu ogaadaa.", // nieuw, nalezen
-  'be.c.illness.o3': "Taleefanka dhig, oo waxba ha dirin ilaa aad ka bogsato.", // nieuw, nalezen
-  'be.c.illness.w': "Uma baahnid inaad sheegto xanuunka aad qabto. Warqadda xanuunka waxay sheegtaa oo keliya inta aad xanuunsan tahay. Waa inay loo-shaqeeyahaaga gaartaa 2 maalmood oo shaqo gudahood, haddii aysan xeerarka shaqadaadu si kale odhan.", // nieuw, nalezen
-  'be.c.kids': "Ilmahaaga ayaa xanuunsan", // nieuw, nalezen
-  'be.c.kids.b': "Ilmahaaga si kedis ah ma u xanuunsaday? Isla markiiba u sheeg loo-shaqeeyahaaga. Waxaad qaadan kartaa fasax sababo degdeg ah (verlof om dwingende redenen): ugu badnaan 10 maalmood sannadkii, badanaa mushahar la'aan. Qaybtaada shaqadu way ka badin kartaa. Ilmahaagu muddo dheer ma u baahan yahay daryeel? Markaas waxaad codsan kartaa fasaxa waalidnimada (ouderschapsverlof): waad yaraysaa shaqada ama gebi ahaanba ma shaqaysid, adoo helaya gargaar ka yimaada RVA. Ma uur leedahay? Loo-shaqeeyahaagu shaqada kaama eryi karo sababtaas. Dhalashada ka hor iyo kadib waxaad helaysaa fasax (moederschapsrust), lacag ka timaadda ziekenfonds-kaaga. Lammaanahaaga ma ilmo ayuu dhalayaa? Markaas waxaad helaysaa 20 maalmood oo fasaxa dhalashada ah (geboorteverlof). Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.kids.p': "Ilmahayga ayaa xanuunsan. Maanta goor hore ma bixi karaa?", // nieuw, nalezen
-  'be.c.kids.s': "Xannaanada carruurta (kinderopvang) ayaa shaqada kaaga soo wacday. Ilmahaagu qandho ayuu qabaa oo waa inuu guriga aadaa. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.kids.o1': "U sheeg madaxaaga, oo codso fasax sababo degdeg ah.", // nieuw, nalezen
-  'be.c.kids.o2': "Bax adoon hal eray odhan, oo berri sharax.", // nieuw, nalezen
-  'be.c.kids.o3': "Shaqada joog, oo ilmahaaga u daa inuu sugo ilaa wareeggaaga shaqo dhammaado.", // nieuw, nalezen
-  'be.c.kids.w': "Ilmo xanuunsan waa xaalad degdeg ah oo guriga ah. Marka aad marka hore u sheegto madaxaaga, wuu qorshayn karaa shaqada. Fasaxan waxaa loogu talagalay xilliyada sidan oo kale ah, laakiin badanaa mushahar ma laha.", // nieuw, nalezen
+  'be.w.calamiteitenverlof': "fasaxa sababo degdeg ah (badanaa mushahar la'aan)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bedrijfsarts': "dhakhtarka shaqada (dhakhtarka goobta shaqadaada)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wachtdag': "mushaharka la dammaanad qaaday (loo-shaqeeyahaagu wuxuu bixiyaa maalmaha ugu horreeya ee aad xanuunsan tahay)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.doorbetalen': "warqadda xanuunka (dhakhtarkaaga ayaa ku siiya)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.betermelden': "soo noqosho (shaqada, xanuun kadib)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.illness.2': "Ballan ayaan la leeyahay dhakhtarka shaqada.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.a': "Taas ma rabo inaan sheego. Warqadda xanuunka ayaan haystaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.kids.2': "Ma qaadan karaa fasax sababo degdeg ah?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.zorgverlof': "fasaxa dhalashada (waalidka kale, marka ilmo dhasho)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave': "Fasaxa iyo fasaxa sababo degdeg ah", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.b': "Maalmahaaga fasaxa ee lacagta leh waxay ku xiran yihiin inta aad shaqaysay sannadkii hore. Sannad dhan oo waqti buuxa ah, 5 maalmood toddobaadkii? Markaas waxaad helaysaa 20 maalmood oo fasax ah. Qaybtaada shaqadu way ka badin kartaa. Shaqada ma ku cusub tahay? Weydii waxa aad heli karto sannadkaaga ugu horreeya. Taariikhaha waxaad ku heshiisaa loo-shaqeeyahaaga: weydii waqti hore, oo qoraal ahaan. Shirkadaha qaarkood waxay xirmaan dhowr toddobaad, sida fasaxa dhismaha (bouwverlof). Xaalad degdeg ah oo kedis ah, sida shil ama xanuun qoyskaaga ah? Markaas waxaad qaadan kartaa fasax sababo degdeg ah (verlof om dwingende redenen): ugu badnaan 10 maalmood sannadkii, badanaa mushahar la'aan. Aroos ama aas qoyskaaga ah? Markaas waxaad helaysaa dhowr maalmood oo fasax ah oo mushahar leh (klein verlet). Isla markiiba u sheeg loo-shaqeeyahaaga. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.p': "Waxaan jeclaan lahaa inaan codsado fasax bisha Luulyo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.s': "Waxaad rabtaa inaad xagaaga saddex toddobaad booqato qoyskaaga dibadda ku nool. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.o1': "Loo-shaqeeyahaaga hore uga codso fasax, qoraal ahaan.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.o2': "Iska tag, oo madaxaaga u sheeg marka aad soo noqoto.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.o3': "Saaxiibka shaqada ka codso inuu madaxa u sheego maalinta ka horraysa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.leave.w': "Taariikhaha maalmahaaga fasaxa waxaad ku heshiisaa loo-shaqeeyahaaga. Hore u weydiintu waxay ku siinaysaa fursadda ugu wanaagsan ee haa. Tegitaanka haa la'aan dhibaato weyn ayay shaqada kaaga keeni kartaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness': "Xuquuqdaada marka aad xanuunsan tahay", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.b': "Ma xanuunsan tahay? Isla markiiba u sheeg loo-shaqeeyahaaga, sida ay xeerarka shaqadaadu (arbeidsreglement) sheegayaan. Badanaa waxaad u baahan tahay warqadda xanuunka (ziektebriefje) oo dhakhtarkaaga ka timaadda. Waa inay loo-shaqeeyahaaga gaartaa 2 maalmood oo shaqo gudahood, haddii aysan xeerarka shaqadaadu si kale odhan. Warqaddu ma sheegayso xanuunka aad qabto, madaxaaguna ma weydiin karo. Ma ka shaqaysay halkaas ugu yaraan 1 bil? Markaas 30-ka maalmood ee ugu horreeya waxaad helaysaa mushaharkaaga, ama inta badan (gewaarborgd loon). Ma jiraan maalmo sugitaan ah oo mushahar la'aan ah. Kadib, ziekenfonds-kaaga ayaa ku siinaya gargaar lacageed: foomkiisa waqtiga ugu dir dhakhtarka ziekenfonds-ka. Loo-shaqeeyahaagu wuxuu soo diri karaa dhakhtar kormeer (controlearts) si uu u hubiyo inaad xanuunsan tahay. Dhakhtarka shaqada (arbeidsarts) ayaa kaa caawiya inaad shaqada ku soo noqoto, oo madaxaaga wuxuu u sheegaa oo keliya shaqada aad qaban karto. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.p': "Waan xanuunsanahay. Warqadda xanuunka maanta ayaan soo dirayaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.s': "Guriga ayaad ku xanuunsan tahay. Madaxaaga ayaa ku soo wacay oo ku weydiiyay: “Xanuunkee ayaad qabtaa?” Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o1': "Dheh waan xanuunsanahay, oo warqadda xanuunka waqtiga ku dir.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o2': "Wax walba u sheeg, maxaa yeelay madaxaagu waa inuu ogaadaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.o3': "Taleefanka dhig, oo waxba ha dirin ilaa aad ka bogsato.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.illness.w': "Uma baahnid inaad sheegto xanuunka aad qabto. Warqadda xanuunka waxay sheegtaa oo keliya inta aad xanuunsan tahay. Waa inay loo-shaqeeyahaaga gaartaa 2 maalmood oo shaqo gudahood, haddii aysan xeerarka shaqadaadu si kale odhan.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.kids': "Ilmahaaga ayaa xanuunsan", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.kids.b': "Ilmahaaga si kedis ah ma u xanuunsaday? Isla markiiba u sheeg loo-shaqeeyahaaga. Waxaad qaadan kartaa fasax sababo degdeg ah (verlof om dwingende redenen): ugu badnaan 10 maalmood sannadkii, badanaa mushahar la'aan. Qaybtaada shaqadu way ka badin kartaa. Ilmahaagu muddo dheer ma u baahan yahay daryeel? Markaas waxaad codsan kartaa fasaxa waalidnimada (ouderschapsverlof): waad yaraysaa shaqada ama gebi ahaanba ma shaqaysid, adoo helaya gargaar ka yimaada RVA. Ma uur leedahay? Loo-shaqeeyahaagu shaqada kaama eryi karo sababtaas. Dhalashada ka hor iyo kadib waxaad helaysaa fasax (moederschapsrust), lacag ka timaadda ziekenfonds-kaaga. Lammaanahaaga ma ilmo ayuu dhalayaa? Markaas waxaad helaysaa 20 maalmood oo fasaxa dhalashada ah (geboorteverlof). Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.kids.p': "Ilmahayga ayaa xanuunsan. Maanta goor hore ma bixi karaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.kids.s': "Xannaanada carruurta (kinderopvang) ayaa shaqada kaaga soo wacday. Ilmahaagu qandho ayuu qabaa oo waa inuu guriga aadaa. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.kids.o1': "U sheeg madaxaaga, oo codso fasax sababo degdeg ah.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.kids.o2': "Bax adoon hal eray odhan, oo berri sharax.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.kids.o3': "Shaqada joog, oo ilmahaaga u daa inuu sugo ilaa wareeggaaga shaqo dhammaado.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.kids.w': "Ilmo xanuunsan waa xaalad degdeg ah oo guriga ah. Marka aad marka hore u sheegto madaxaaga, wuu qorshayn karaa shaqada. Fasaxan waxaa loogu talagalay xilliyada sidan oo kale ah, laakiin badanaa mushahar ma laha.", // nieuw, nalezen // nagelezen AI 15 dec
 };

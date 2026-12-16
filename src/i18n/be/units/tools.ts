@@ -17,9 +17,9 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    "be.w.taalhuis": "praattafel (ብሆላንድኛ ምዝራብ እትለማመዱሉ ጉጅለ)", // nieuw, nalezen
+    "be.w.taalhuis": "praattafel (ብሆላንድኛ ምዝራብ እትለማመዱሉ ጉጅለ)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning": { m: "ምምሃር ቀጽል፡ መዓልቲ መዓልቲ ቁሩብ", f: "ምምሃር ቀጽሊ፡ መዓልቲ መዓልቲ ቁሩብ", x: "ምምሃር ቀጽሉ፡ መዓልቲ መዓልቲ ቁሩብ" }, // = c.keeplearning
-    "be.c.keeplearning.b": "መዓልቲ መዓልቲ ቁሩብ ደቓይቕ፡ ካብ ኣብ ሰሙን ሓንቲ ነዊሕ ሰዓት ዝያዳ ይሕግዝ። ካብ ስራሕ ዝረኸብኩምዎም ሓደሽቲ ቃላት ኣብ ኣፕ ጽሑፍ (notes) ናይ ተሌፎንኩም ዓቅብዎም። ቀሊል ሆላንድኛ ስምዑ፡ ንኣብነት Karrewiet (ዜና ንቖልዑ፡ VRT) ወይ ብቐስታ ሆላንድኛ ዝቐርብ ፖድካስት። Agentschap Integratie en Inburgering ኮርስ ሆላንድኛ ክትረኽቡ ይሕግዘኩም፡ ብዙሓት ኣባይቲ መጻሕፍቲ ድማ praattafel ኣለዎም፡ ምዝራብ እትለማመዱሉ ጉጅለ። ብጾት ስራሕ ክሕግዙኹም ኢሎም መብዛሕትኡ ግዜ ናብ እንግሊዝኛ ይቕይሩ። ምሳኹም ሆላንድኛ ክዛረቡ ብትሕትና ሕተትዎም፡ መብዛሕትኦም ሰባት ክሕግዙ ይፈትዉ እዮም።", // nieuw, nalezen
+    "be.c.keeplearning.b": "መዓልቲ መዓልቲ ቁሩብ ደቓይቕ፡ ካብ ኣብ ሰሙን ሓንቲ ነዊሕ ሰዓት ዝያዳ ይሕግዝ። ካብ ስራሕ ዝረኸብኩምዎም ሓደሽቲ ቃላት ኣብ ኣፕ ጽሑፍ (notes) ናይ ተሌፎንኩም ዓቅብዎም። ቀሊል ሆላንድኛ ስምዑ፡ ንኣብነት Karrewiet (ዜና ንቖልዑ፡ VRT) ወይ ብቐስታ ሆላንድኛ ዝቐርብ ፖድካስት። Agentschap Integratie en Inburgering ኮርስ ሆላንድኛ ክትረኽቡ ይሕግዘኩም፡ ብዙሓት ኣባይቲ መጻሕፍቲ ድማ praattafel ኣለዎም፡ ምዝራብ እትለማመዱሉ ጉጅለ። ብጾት ስራሕ ክሕግዙኹም ኢሎም መብዛሕትኡ ግዜ ናብ እንግሊዝኛ ይቕይሩ። ምሳኹም ሆላንድኛ ክዛረቡ ብትሕትና ሕተትዎም፡ መብዛሕትኦም ሰባት ክሕግዙ ይፈትዉ እዮም።", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning.p": "ምሳይ ሆላንድኛ ጥራይ ተዛረብ፡ ሽዑ ቀልጢፈ እመሃሮ።", // = c.keeplearning.p
     "be.c.keeplearning.s": { m: "ብጾት ስራሕካ ምሳኻ ክዛረቡ ከለዉ ኩሉ ግዜ ናብ እንግሊዝኛ ይቕይሩ። ሆላንድኛ ክትመሃር ትደሊ። እንታይ ትገብር?", f: "ብጾት ስራሕኪ ምሳኺ ክዛረቡ ከለዉ ኩሉ ግዜ ናብ እንግሊዝኛ ይቕይሩ። ሆላንድኛ ክትመሃሪ ትደልዪ። እንታይ ትገብሪ?" }, // = c.keeplearning.s
     "be.c.keeplearning.o1": { m: "ኣመስግኖም፡ ምሳኻ ሆላንድኛ ክዛረቡ ድማ ሕተቶም።", f: "ኣመስግንዮም፡ ምሳኺ ሆላንድኛ ክዛረቡ ድማ ሕተትዮም።" }, // = c.keeplearning.o1
@@ -29,9 +29,9 @@ export const ti: Gloss = {
 };
 
 export const fa: Gloss = {
-    "be.w.taalhuis": "praattafel (گروهی برای تمرین حرف زدن به هلندی)", // nieuw, nalezen
+    "be.w.taalhuis": "praattafel (گروهی برای تمرین حرف زدن به هلندی)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning": "به یادگیری ادامه بده، هر روز کمی", // = c.keeplearning
-    "be.c.keeplearning.b": "هر روز چند دقیقه بیشتر از یک ساعت طولانی در هفته کمک می‌کند. کلمه‌های جدید سر کار را در یک اپ یادداشت روی گوشی‌ات ذخیره کن. به هلندی ساده گوش بده، مثلاً Karrewiet (اخبار برای بچه‌ها، VRT) یا یک پادکست به هلندی آرام. Agentschap Integratie en Inburgering کمکت می‌کند یک کلاس هلندی پیدا کنی، و خیلی از کتابخانه‌ها یک praattafel دارند: گروهی برای تمرین حرف زدن. همکاران اغلب زبان را به انگلیسی عوض می‌کنند تا به تو کمک کنند. با مهربانی از آن‌ها بخواه با تو هلندی حرف بزنند: بیشتر آدم‌ها دوست دارند کمک کنند.", // nieuw, nalezen
+    "be.c.keeplearning.b": "هر روز چند دقیقه بیشتر از یک ساعت طولانی در هفته کمک می‌کند. کلمه‌های جدید سر کار را در یک اپ یادداشت روی گوشی‌ات ذخیره کن. به هلندی ساده گوش بده، مثلاً Karrewiet (اخبار برای بچه‌ها، VRT) یا یک پادکست به هلندی آرام. Agentschap Integratie en Inburgering کمکت می‌کند یک کلاس هلندی پیدا کنی، و خیلی از کتابخانه‌ها یک praattafel دارند: گروهی برای تمرین حرف زدن. همکاران اغلب زبان را به انگلیسی عوض می‌کنند تا به تو کمک کنند. با مهربانی از آن‌ها بخواه با تو هلندی حرف بزنند: بیشتر آدم‌ها دوست دارند کمک کنند.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning.p": "فقط با من هلندی حرف بزن، این‌طوری زودتر یادش می‌گیرم.", // = c.keeplearning.p
     "be.c.keeplearning.s": "همکارانت وقتی با تو حرف می‌زنند، همیشه زبان را به انگلیسی عوض می‌کنند. می‌خواهی هلندی یاد بگیری. چه کار می‌کنی؟", // = c.keeplearning.s
     "be.c.keeplearning.o1": "از آن‌ها تشکر کن، و بخواه با تو هلندی حرف بزنند.", // = c.keeplearning.o1
@@ -41,9 +41,9 @@ export const fa: Gloss = {
 };
 
 export const prs: Gloss = {
-    "be.w.taalhuis": "praattafel (گروهی برای تمرین گپ زدن به هالندی)", // nieuw, nalezen
+    "be.w.taalhuis": "praattafel (گروهی برای تمرین گپ زدن به هالندی)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning": "به آموختن ادامه بدهید، هر روز کمی", // = c.keeplearning
-    "be.c.keeplearning.b": "هر روز چند دقیقه بیشتر از یک ساعت طولانی در هفته کمک می‌کند. کلمه‌های نو از کار را در یک اپ یادداشت در تیلفون خود ذخیره کنید. به هالندی ساده گوش بدهید، مثلاً Karrewiet (اخبار برای اطفال، VRT) یا یک پادکاست به هالندی آهسته. Agentschap Integratie en Inburgering کمک می‌کند که یک کورس هالندی پیدا کنید، و بسیاری از کتابخانه‌ها یک praattafel دارند: گروهی برای تمرین گپ زدن. همکاران اکثراً زبان را به انگلیسی تبدیل می‌کنند تا به شما کمک کنند. با مهربانی از آن‌ها بخواهید که با شما هالندی گپ بزنند: بیشتر مردم کمک کردن را خوش دارند.", // nieuw, nalezen
+    "be.c.keeplearning.b": "هر روز چند دقیقه بیشتر از یک ساعت طولانی در هفته کمک می‌کند. کلمه‌های نو از کار را در یک اپ یادداشت در تیلفون خود ذخیره کنید. به هالندی ساده گوش بدهید، مثلاً Karrewiet (اخبار برای اطفال، VRT) یا یک پادکاست به هالندی آهسته. Agentschap Integratie en Inburgering کمک می‌کند که یک کورس هالندی پیدا کنید، و بسیاری از کتابخانه‌ها یک praattafel دارند: گروهی برای تمرین گپ زدن. همکاران اکثراً زبان را به انگلیسی تبدیل می‌کنند تا به شما کمک کنند. با مهربانی از آن‌ها بخواهید که با شما هالندی گپ بزنند: بیشتر مردم کمک کردن را خوش دارند.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.keeplearning.p": "فقط با من هالندی گپ بزنید، این طور آن را زودتر یاد می‌گیرم.", // = c.keeplearning.p
     "be.c.keeplearning.s": "همکاران شما وقتی با شما گپ می‌زنند، همیشه زبان را به انگلیسی تبدیل می‌کنند. شما می‌خواهید هالندی یاد بگیرید. چه می‌کنید؟", // = c.keeplearning.s
     "be.c.keeplearning.o1": "از آن‌ها تشکر کنید، و بخواهید که با شما هالندی گپ بزنند.", // = c.keeplearning.o1
@@ -162,13 +162,13 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.w.taalhuis": "praattafel (koox aad ku tababarato ku hadalka Af-Holandiiska)", // nieuw, nalezen
-    "be.c.keeplearning": "Sii wad barashada, wax yar maalin kasta", // nieuw, nalezen
-    "be.c.keeplearning.b": "Dhowr daqiiqo maalin kasta ayaa ka faa'iido badan hal saac oo dheer toddobaadkii. Erayada cusub ee shaqada ku kaydi app-ka qoraallada ee taleefankaaga. Dhageyso Af-Holandiis fudud, tusaale ahaan Karrewiet (warar carruurta loogu talagalay, VRT) ama podcast ku hadla Af-Holandiis tartiib ah. Agentschap Integratie en Inburgering ayaa kaa caawiya inaad hesho koorso Af-Holandiis, maktabado badanna waxay leeyihiin praattafel: koox aad ku tababarato ku hadalka. Saaxiibada shaqadu inta badan waxay u wareegaan Ingiriisi si ay kuu caawiyaan. Si naxariis leh u weydii inay kula hadlaan Af-Holandiis: dadka badankoodu way jecel yihiin inay wax caawiyaan.", // nieuw, nalezen
-    "be.c.keeplearning.p": "Af-Holandiis igula hadal, markaas si dhakhso ah ayaan u baranayaa.", // nieuw, nalezen
-    "be.c.keeplearning.s": "Saaxiibada shaqadaadu had iyo jeer waxay u wareegaan Ingiriisi markay kula hadlayaan. Waxaad rabtaa inaad barato Af-Holandiis. Maxaad samaynaysaa?", // nieuw, nalezen
-    "be.c.keeplearning.o1": "U mahadnaq, oo weydii inay kula hadlaan Af-Holandiis.", // nieuw, nalezen
-    "be.c.keeplearning.o2": "Waxba ha odhan. Af-Holandiisku iskiis ayuu u imanayaa.", // nieuw, nalezen
-    "be.c.keeplearning.o3": "Adiguna Ingiriisi ku jawaab, maxaa yeelay taasi way ka edeb badan tahay.", // nieuw, nalezen
-    "be.c.keeplearning.w": "Saaxiibada shaqadu inta badan waxay u wareegaan Ingiriisi si ay kuu fududeeyaan. Markaad codsato Af-Holandiis, badankoodu way ku faraxsan yihiin inay ku caawiyaan. Ku hadalka wax yar maalin kasta shaqada waa mid ka mid ah siyaabaha ugu dhakhsaha badan ee wax loo barto.", // nieuw, nalezen
+    "be.w.taalhuis": "praattafel (koox aad ku tababarato ku hadalka Af-Holandiiska)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.keeplearning": "Sii wad barashada, wax yar maalin kasta", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.keeplearning.b": "Dhowr daqiiqo maalin kasta ayaa ka faa'iido badan hal saac oo dheer toddobaadkii. Erayada cusub ee shaqada ku kaydi app-ka qoraallada ee taleefankaaga. Dhageyso Af-Holandiis fudud, tusaale ahaan Karrewiet (warar carruurta loogu talagalay, VRT) ama podcast ku hadla Af-Holandiis tartiib ah. Agentschap Integratie en Inburgering ayaa kaa caawiya inaad hesho koorso Af-Holandiis, maktabado badanna waxay leeyihiin praattafel: koox aad ku tababarato ku hadalka. Saaxiibada shaqadu inta badan waxay u wareegaan Ingiriisi si ay kuu caawiyaan. Si naxariis leh u weydii inay kula hadlaan Af-Holandiis: dadka badankoodu way jecel yihiin inay wax caawiyaan.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.keeplearning.p": "Af-Holandiis igula hadal, markaas si dhakhso ah ayaan u baranayaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.keeplearning.s": "Saaxiibada shaqadaadu had iyo jeer waxay u wareegaan Ingiriisi markay kula hadlayaan. Waxaad rabtaa inaad barato Af-Holandiis. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.keeplearning.o1": "U mahadnaq, oo weydii inay kula hadlaan Af-Holandiis.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.keeplearning.o2": "Waxba ha odhan. Af-Holandiisku iskiis ayuu u imanayaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.keeplearning.o3": "Adiguna Ingiriisi ku jawaab, maxaa yeelay taasi way ka edeb badan tahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.keeplearning.w": "Saaxiibada shaqadu inta badan waxay u wareegaan Ingiriisi si ay kuu fududeeyaan. Markaad codsato Af-Holandiis, badankoodu way ku faraxsan yihiin inay ku caawiyaan. Ku hadalka wax yar maalin kasta shaqada waa mid ka mid ah siyaabaha ugu dhakhsaha badan ee wax loo barto.", // nieuw, nalezen // nagelezen AI 15 dec
 };

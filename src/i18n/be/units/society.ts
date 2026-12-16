@@ -91,119 +91,119 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-  'be.u.society': 'ኣብ ቤልጅዩም ምስታፍ', // nieuw, nalezen
-  'be.l.council': 'ምምሕዳር ከተማ (gemeente) ከምኡውን ምድማጽ', // nieuw, nalezen
-  'be.w.stemmen': 'ምድማጽ', // nieuw, nalezen
-  'be.w.gemeentehuis': 'ህንጻ ምምሕዳር ከተማ', // nieuw, nalezen
-  'be.w.gemeenteraad': 'ቤት ምኽሪ ከተማ (ብዛዕባ ከተማኻ ይውስን)', // nieuw, nalezen
-  'be.w.burgemeester': 'ከንቲባ', // nieuw, nalezen
-  'be.w.oproepingsbrief': 'ደብዳቤ ምድማጽ (ኣበይን መዓስን ከም እትድምጽ ይነግር)', // nieuw, nalezen
-  'be.w.opkomstplicht': 'ግዴታ ናብ ምድማጽ ምኻድ', // nieuw, nalezen
-  'be.s.council.1': 'ገዛ እቕይር ኣለኹ። ሓድሽ ኣድራሻይ ንምምሕዳር ከተማ እህብ ኣለኹ።', // nieuw, nalezen
-  'be.s.council.2': 'ንቤት ምኽሪ ከተማ ክድምጽ ይፍቀደለይ ድዩ?', // nieuw, nalezen
-  'be.s.council.3': 'ደብዳቤ ምድማጽ ብፖስታ መጺኡኒ።', // nieuw, nalezen
+  'be.u.society': 'ኣብ ቤልጅዩም ምስታፍ', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.council': 'ምምሕዳር ከተማ (gemeente) ከምኡውን ምድማጽ', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.stemmen': 'ምድማጽ', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeentehuis': 'ህንጻ ምምሕዳር ከተማ', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeenteraad': 'ቤት ምኽሪ ከተማ (ብዛዕባ ከተማኻ ይውስን)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.burgemeester': 'ከንቲባ', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepingsbrief': 'ደብዳቤ ምድማጽ (ኣበይን መዓስን ከም እትድምጽ ይነግር)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opkomstplicht': 'ግዴታ ናብ ምድማጽ ምኻድ', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.1': 'ገዛ እቕይር ኣለኹ። ሓድሽ ኣድራሻይ ንምምሕዳር ከተማ እህብ ኣለኹ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.2': 'ንቤት ምኽሪ ከተማ ክድምጽ ይፍቀደለይ ድዩ?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.3': 'ደብዳቤ ምድማጽ ብፖስታ መጺኡኒ።', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.council.q': { m: 'ሰንበት ክትድምጽ ክትከይድ ዲኻ?', f: 'ሰንበት ክትድምጺ ክትከዲ ዲኺ?', x: 'ሰንበት ክትድምጹ ክትከዱ ዲኹም?' }, // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.council.a': 'እወ። ደብዳቤ ምድማጽን መንነት ወረቐተይን ኣለዉኒ።', // nieuw, nalezen
-  'be.l.police': 'ፖሊስ፡ ተቓውሞ ከምኡውን መሰላት', // nieuw, nalezen
-  'be.w.wijkagent': 'ፖሊስ ናይ ከባቢ', // nieuw, nalezen
-  'be.w.identiteitskaart': 'መንነት ወረቐት (eID)', // nieuw, nalezen
-  'be.w.boete': 'መቕጻዕቲ ገንዘብ', // nieuw, nalezen
-  'be.w.bezwaar': 'ተቓውሞ (ብጽሑፍ ከም ዘይትሰማማዕ ምግላጽ)', // nieuw, nalezen
-  'be.w.advocaat': 'ጠበቓ', // nieuw, nalezen
-  'be.w.recht': 'መሰል (ሕጊ ክትገብሮ ወይ ክትረኽቦ ዝፈቕደልካ)', // nieuw, nalezen
-  'be.s.police.1': 'መንነት ወረቐተይ ኩሉ ግዜ ምሳይ ኣሎ።', // nieuw, nalezen
-  'be.s.police.2': 'ተቓውሞ ከቕርብ እደሊ።', // nieuw, nalezen
-  'be.s.police.3': 'መጀመርታ ምስ ጠበቓ ክዛረብ እደሊ።', // nieuw, nalezen
-  'be.c.police.q': 'መንነት ወረቐትኩም ክርኢ እኽእል ዶ?', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.c.police.a': 'እወ፡ እንሆ። እንታይ ኣሎ?', // nieuw, nalezen
-  'be.c.council': 'ምምሕዳር ከተማ፡ መን ክድምጽ ይኽእል', // nieuw, nalezen
+  'be.c.council.a': 'እወ። ደብዳቤ ምድማጽን መንነት ወረቐተይን ኣለዉኒ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.police': 'ፖሊስ፡ ተቓውሞ ከምኡውን መሰላት', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wijkagent': 'ፖሊስ ናይ ከባቢ', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.identiteitskaart': 'መንነት ወረቐት (eID)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.boete': 'መቕጻዕቲ ገንዘብ', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bezwaar': 'ተቓውሞ (ብጽሑፍ ከም ዘይትሰማማዕ ምግላጽ)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.advocaat': 'ጠበቓ', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.recht': 'መሰል (ሕጊ ክትገብሮ ወይ ክትረኽቦ ዝፈቕደልካ)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.1': 'መንነት ወረቐተይ ኩሉ ግዜ ምሳይ ኣሎ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.2': 'ተቓውሞ ከቕርብ እደሊ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.3': 'መጀመርታ ምስ ጠበቓ ክዛረብ እደሊ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.q': 'መንነት ወረቐትኩም ክርኢ እኽእል ዶ?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.a': 'እወ፡ እንሆ። እንታይ ኣሎ?', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council': 'ምምሕዳር ከተማኹም (gemeente)፡ መን ክድምጽ ይፍቀዶ', // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.council.b': { m: 'ምምሕዳር ከተማ (gemeente) ኣድራሻ ይሕዝ፡ መንነት ወረቐት ድማ ይህብ። ገዛ ምቕያር? ኣብ ውሽጢ 8 መዓልታት ስራሕ ንምምሕዳር ከተማ ናይቲ ሓድሽ ገዛ ምሕባር የድሊ። ድሕሪኡ ፖሊስ ናይ ከባቢ (wijkagent) ኣብኡ ከም እትነብር ክርኢ ይመጽእ። ኣብ ነፍሲ ወከፍ 6 ዓመት ምርጫ ቤት ምኽሪ ከተማ (gemeenteraad) ኣሎ። ካብ ካልእ ሃገር ናይ ኤውሮጳዊ ሕብረት ዝመጹ፡ ከምኡውን ካብ ደገ ኤውሮጳዊ ሕብረት ድሕሪ 5 ዓመት ሕጋዊ መንበሪ፡ ክድምጹ ይኽእሉ። መጀመርታ ኣብ ምምሕዳር ከተማ ከም መራጺ ምምዝጋብ የድሊ። ኣብ ፍላንደርስ ንቤት ምኽሪ ከተማ ምድማጽ ግዴታ ኣይኮነን። ኣብ ፌደራላዊ፡ ናይ ፍላንደርስን ኤውሮጳዊን ምርጫታት ቤልጅዩማውያን ክድምጹ ግዴታ ኣለዎም (opkomstplicht)። ደብዳቤ (oproepingsbrief) ይመጽእ፡ ምስ መንነት ወረቐት ሒዝካ ኺድ። ርግጸኛ ዘይኮንካ? ንምምሕዳር ከተማ ሕተት።', f: 'ምምሕዳር ከተማ (gemeente) ኣድራሻ ይሕዝ፡ መንነት ወረቐት ድማ ይህብ። ገዛ ምቕያር? ኣብ ውሽጢ 8 መዓልታት ስራሕ ንምምሕዳር ከተማ ናይቲ ሓድሽ ገዛ ምሕባር የድሊ። ድሕሪኡ ፖሊስ ናይ ከባቢ (wijkagent) ኣብኡ ከም እትነብር ክርኢ ይመጽእ። ኣብ ነፍሲ ወከፍ 6 ዓመት ምርጫ ቤት ምኽሪ ከተማ (gemeenteraad) ኣሎ። ካብ ካልእ ሃገር ናይ ኤውሮጳዊ ሕብረት ዝመጹ፡ ከምኡውን ካብ ደገ ኤውሮጳዊ ሕብረት ድሕሪ 5 ዓመት ሕጋዊ መንበሪ፡ ክድምጹ ይኽእሉ። መጀመርታ ኣብ ምምሕዳር ከተማ ከም መራጺ ምምዝጋብ የድሊ። ኣብ ፍላንደርስ ንቤት ምኽሪ ከተማ ምድማጽ ግዴታ ኣይኮነን። ኣብ ፌደራላዊ፡ ናይ ፍላንደርስን ኤውሮጳዊን ምርጫታት ቤልጅዩማውያን ክድምጹ ግዴታ ኣለዎም (opkomstplicht)። ደብዳቤ (oproepingsbrief) ይመጽእ፡ ምስ መንነት ወረቐት ሒዝኪ ኪዲ። ርግጸኛ ዘይኮንኪ? ንምምሕዳር ከተማ ሕተቲ።', x: 'ምምሕዳር ከተማ (gemeente) ኣድራሻ ይሕዝ፡ መንነት ወረቐት ድማ ይህብ። ገዛ ምቕያር? ኣብ ውሽጢ 8 መዓልታት ስራሕ ንምምሕዳር ከተማ ናይቲ ሓድሽ ገዛ ምሕባር የድሊ። ድሕሪኡ ፖሊስ ናይ ከባቢ (wijkagent) ኣብኡ ከም እትነብር ክርኢ ይመጽእ። ኣብ ነፍሲ ወከፍ 6 ዓመት ምርጫ ቤት ምኽሪ ከተማ (gemeenteraad) ኣሎ። ካብ ካልእ ሃገር ናይ ኤውሮጳዊ ሕብረት ዝመጹ፡ ከምኡውን ካብ ደገ ኤውሮጳዊ ሕብረት ድሕሪ 5 ዓመት ሕጋዊ መንበሪ፡ ክድምጹ ይኽእሉ። መጀመርታ ኣብ ምምሕዳር ከተማ ከም መራጺ ምምዝጋብ የድሊ። ኣብ ፍላንደርስ ንቤት ምኽሪ ከተማ ምድማጽ ግዴታ ኣይኮነን። ኣብ ፌደራላዊ፡ ናይ ፍላንደርስን ኤውሮጳዊን ምርጫታት ቤልጅዩማውያን ክድምጹ ግዴታ ኣለዎም (opkomstplicht)። ደብዳቤ (oproepingsbrief) ይመጽእ፡ ምስ መንነት ወረቐት ሒዝኩም ኪዱ። ርግጸኛታት ዘይኮንኩም? ንምምሕዳር ከተማ ሕተቱ።' }, // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.council.p': 'ንቤት ምኽሪ ከተማ ክድምጽ ይፍቀደለይ ድዩ? መጀመርታ ክምዝገብ ኣለኒ ድዩ?', // nieuw, nalezen
+  'be.c.council.p': 'ንቤት ምኽሪ ከተማ ክድምጽ ይፍቀደለይ ድዩ? መጀመርታ ክምዝገብ ኣለኒ ድዩ?', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.council.s': 'መበቆል ካብ ሞሮኮ፡ ኣብ ኽሕንት (Gent) ንሽዱሽተ ዓመት ሕጋዊ መንበሪ። ቤልጅዩማዊ ዜግነት የለን። ቀልጢፉ ምርጫ ቤት ምኽሪ ከተማ ኣሎ። እንታይ እዩ ሓቂ?', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.council.o1': 'ምድማጽ ይፍቀድ፡ ድሕሪ ኣብ ምምሕዳር ከተማ ምምዝጋብ።', // nieuw, nalezen
-  'be.c.council.o2': 'ንፈደራላዊ ባይቶ እውን ምድማጽ ይፍቀድ።', // nieuw, nalezen
-  'be.c.council.o3': 'ብዘይ ቤልጅዩማዊ ፓስፖርት ፈጺሙ ምድማጽ ኣይፍቀድን።', // nieuw, nalezen
-  'be.c.council.w': 'ድሕሪ 5 ዓመት ሕጋዊ መንበሪ ንቤት ምኽሪ ከተማ ምድማጽ ይፍቀድ። መጀመርታ ከም መራጺ ምምዝጋብ የድሊ። ንፈደራላዊ ባይቶ ቤልጅዩማዊ ዜግነት የድሊ።', // nieuw, nalezen
-  'be.c.police': 'መንነት ወረቐትን መሰላትን', // nieuw, nalezen
+  'be.c.council.o1': 'ምድማጽ ይፍቀድ፡ ድሕሪ ኣብ ምምሕዳር ከተማ (gemeente) ምምዝጋብ።', // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.council.o2': 'ንፈደራላዊ ባይቶ እውን ምድማጽ ይፍቀድ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o3': 'ብዘይ ቤልጅዩማዊ ፓስፖርት ፈጺሙ ምድማጽ ኣይፍቀድን።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.w': 'ድሕሪ 5 ዓመት ሕጋዊ መንበሪ ንቤት ምኽሪ ከተማ (gemeenteraad) ምድማጽ ይፍቀድ። መጀመርታ ከም መራጺ ምምዝጋብ የድሊ። ንፈደራላዊ ባይቶ ቤልጅዩማዊ ዜግነት የድሊ።', // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.police': 'መንነት ወረቐትን መሰላትን', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.police.b': { m: 'ካብ 15 ዓመት ጀሚሩ መንነት ወረቐት (ወይ ወረቐት መንበሪ) ኩሉ ግዜ ምሳኻ ክህሉ ኣለዎ፡ ፖሊስ ምስ ዝሓቶ ድማ ምርኣይ የድሊ። ዘይትሰማምዓሉ ውሳነ ዘለዎ ደብዳቤ መጺኡ፡ ንኣብነት መቕጻዕቲ ካብ ምምሕዳር ከተማ? ሽዑ ብጽሑፍ መልሲ ምሃብ ይከኣል (bezwaar maken)። እቲ ደብዳቤ ብኸመይን ክሳብ መዓስን ይነግር። ቅድሚ እቲ ዕለት ግበሮ። ኩሉ ሰብ ኣብ ቅድሚ ሕጊ ማዕረ እዩ። ፖሊስ ክሓትት ይደሊ? ሽዑ መጀመርታ ምስ ጠበቓ ምዝራብ ይፍቀድ። ቀዳማይ ምኽሪ ካብ ጠበቓ ብናጻ እዩ፡ ኣብ justitiehuis። ኣድልዎ? Unia ክሕግዝ ይኽእል።', f: 'ካብ 15 ዓመት ጀሚሩ መንነት ወረቐት (ወይ ወረቐት መንበሪ) ኩሉ ግዜ ምሳኺ ክህሉ ኣለዎ፡ ፖሊስ ምስ ዝሓቶ ድማ ምርኣይ የድሊ። ዘይትሰማምዒሉ ውሳነ ዘለዎ ደብዳቤ መጺኡ፡ ንኣብነት መቕጻዕቲ ካብ ምምሕዳር ከተማ? ሽዑ ብጽሑፍ መልሲ ምሃብ ይከኣል (bezwaar maken)። እቲ ደብዳቤ ብኸመይን ክሳብ መዓስን ይነግር። ቅድሚ እቲ ዕለት ግበርዮ። ኩሉ ሰብ ኣብ ቅድሚ ሕጊ ማዕረ እዩ። ፖሊስ ክሓትት ይደሊ? ሽዑ መጀመርታ ምስ ጠበቓ ምዝራብ ይፍቀድ። ቀዳማይ ምኽሪ ካብ ጠበቓ ብናጻ እዩ፡ ኣብ justitiehuis። ኣድልዎ? Unia ክሕግዝ ይኽእል።', x: 'ካብ 15 ዓመት ጀሚሩ መንነት ወረቐት (ወይ ወረቐት መንበሪ) ኩሉ ግዜ ምሳኹም ክህሉ ኣለዎ፡ ፖሊስ ምስ ዝሓቶ ድማ ምርኣይ የድሊ። ዘይትሰማምዑሉ ውሳነ ዘለዎ ደብዳቤ መጺኡ፡ ንኣብነት መቕጻዕቲ ካብ ምምሕዳር ከተማ? ሽዑ ብጽሑፍ መልሲ ምሃብ ይከኣል (bezwaar maken)። እቲ ደብዳቤ ብኸመይን ክሳብ መዓስን ይነግር። ቅድሚ እቲ ዕለት ግበርዎ። ኩሉ ሰብ ኣብ ቅድሚ ሕጊ ማዕረ እዩ። ፖሊስ ክሓትት ይደሊ? ሽዑ መጀመርታ ምስ ጠበቓ ምዝራብ ይፍቀድ። ቀዳማይ ምኽሪ ካብ ጠበቓ ብናጻ እዩ፡ ኣብ justitiehuis። ኣድልዎ? Unia ክሕግዝ ይኽእል።' }, // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.police.p': 'በዚ ውሳነ ኣይሰማማዕን እየ። ተቓውሞ የቕርብ ኣለኹ።', // nieuw, nalezen
-  'be.c.police.s': 'ካብ ምምሕዳር ከተማ መቕጻዕቲ ዘለዎ ደብዳቤ መጺኡ። እቲ መቕጻዕቲ ቅኑዕ ኣይመስልን። ኣብቲ ደብዳቤ ናይ መልሲ ዕለት ኣሎ። እንታይ ይግበር?', // nieuw, nalezen
-  'be.c.police.o1': 'ብጽሑፍ መልሲ ምሃብ፡ ቅድሚ እቲ ኣብ ደብዳቤ ዘሎ ዕለት።', // nieuw, nalezen
-  'be.c.police.o2': 'ሓንሳብ ምድዋል፡ ክሳብ ዝድውሉ ድማ ምጽባይ።', // nieuw, nalezen
-  'be.c.police.o3': 'ምጽባይ፡ ድሕሪ እቲ ዕለት ባዕሉ ይውዳእ።', // nieuw, nalezen
-  'be.c.police.w': 'መልሲ ብጽሑፍ ይወሃብ፡ ቅድሚ እቲ ኣብ ደብዳቤ ዘሎ ዕለት። ድሕሪ እቲ ዕለት መብዛሕትኡ ግዜ ደንጒዩ እዩ። justitiehuis ቀዳማይ ምኽሪ ብናጻ ይህብ።', // nieuw, nalezen
+  'be.c.police.p': 'በዚ ውሳነ ኣይሰማማዕን እየ። ተቓውሞ የቕርብ ኣለኹ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.s': 'ካብ ምምሕዳር ከተማ (gemeente) ብደብዳቤ መቕጻዕቲ መጺኡኩም። ቅኑዕ ከም ዘይኮነ ትሓስቡ። ኣብቲ ደብዳቤ ናይ መልሲ ዕለት ኣሎ። እንታይ ትገብሩ?', // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.police.o1': 'ብጽሑፍ መልሲ ምሃብ፡ ቅድሚ እቲ ኣብ ደብዳቤ ዘሎ ዕለት።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o2': 'ሓንሳብ ምድዋል፡ ክሳብ ዝድውሉ ድማ ምጽባይ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o3': 'ምጽባይ፡ ድሕሪ እቲ ዕለት ባዕሉ ይውዳእ።', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.w': 'መልሲ ብጽሑፍ ይወሃብ፡ ቅድሚ እቲ ኣብ ደብዳቤ ዘሎ ዕለት። ድሕሪ እቲ ዕለት መብዛሕትኡ ግዜ ደንጒዩ እዩ። justitiehuis ቀዳማይ ምኽሪ ብናጻ ይህብ።', // nieuw, nalezen // nagelezen AI 15 dec
   // be.l.neighbours and be.l.join, the twins of l.neighbours and l.join (23 November 2026).
-  'be.l.neighbours': { m: "ከባቢኻ", f: "ከባቢኺ", x: "ከባቢኹም" }, // nieuw, nalezen
-  'be.w.buurt': "ከባቢ፡ ሰፈር", // nieuw, nalezen
-  'be.w.buurthuis': "ማእከል ሰፈር (ንንጥፈታት ሰፈር ዝኸውን ገዛ)", // nieuw, nalezen
-  'be.w.straat': "ጎደና", // nieuw, nalezen
-  'be.w.kennismaken': "ምልላይ (ንመጀመርታ ግዜ ምርኻብ)", // nieuw, nalezen
-  'be.w.overlast': "ረብሻ (ንኻልኦት ዝኸውን ድምጺ ወይ ጸገም)", // nieuw, nalezen
-  'be.w.buurvrouw': "ጎረቤት (ሰበይቲ)", // nieuw, nalezen
-  'be.s.neighbours.1': "ኣብዚ ጎደና ካብ ዝነብር ቁሩብ ግዜ እዩ።", // nieuw, nalezen
-  'be.s.neighbours.2': "ኣብ ቤተ-መጻሕፍቲ ሆላንድኛ እለማመድ።", // nieuw, nalezen
-  'be.s.neighbours.3': "ይቕሬታ ብዛዕባ እቲ ረብሻ።", // nieuw, nalezen
-  'be.c.neighbours.q': { m: "ሰላም፡ ኣነ ሓዳስ ጎረቤትካ እየ።", f: "ሰላም፡ ኣነ ሓዳስ ጎረቤትኪ እየ።", x: "ሰላም፡ ኣነ ሓዳስ ጎረቤትኩም እየ።" }, // nieuw, nalezen
-  'be.c.neighbours.a': "ብምፍላጥኪ ሕጉስ እየ! ኣነ ዓሊ እየ።", // nieuw, nalezen
-  'be.l.join': "ቤት ትምህርቲ፡ ስፖርትን ወለንታዊ ስራሕን", // nieuw, nalezen
-  'be.w.vrijwilliger': "ወለንተኛ (ብዘይ ክፍሊት ዝሕግዝ ሰብ)", // nieuw, nalezen
-  'be.w.vrijwilligerswerk': "ወለንታዊ ስራሕ", // nieuw, nalezen
-  'be.w.sportclub': "ክለብ ስፖርት", // nieuw, nalezen
-  'be.w.ouderavond': "ምሸት ወለዲ (ኣብ ቤት ትምህርቲ)", // nieuw, nalezen
-  'be.w.leraar': "መምህር", // nieuw, nalezen
-  'be.w.basisschool': "ቀዳማይ ደረጃ ቤት ትምህርቲ", // nieuw, nalezen
-  'be.s.join.1': "ወደይ ቀዳማይ ደረጃ ቤት ትምህርቲ ይኸይድ።", // nieuw, nalezen
-  'be.s.join.2': "ኣብ ክለብ ስፖርት ኩዕሶ እግሪ እጻወት።", // nieuw, nalezen
-  'be.s.join.3': "ቀዳም ወለንታዊ ስራሕ እሰርሕ።", // nieuw, nalezen
-  'be.c.join.q': { m: "ናብ ምሸት ወለዲ ክትመጽእ ዲኻ?", f: "ናብ ምሸት ወለዲ ክትመጽኢ ዲኺ?", x: "ናብ ምሸት ወለዲ ክትመጽኡ ዲኹም?" }, // nieuw, nalezen
-  'be.c.join.a': "እወ። ምስ መምህር ክዛረብ ደስ ምበለኒ።", // nieuw, nalezen
-  'be.c.neighbours': { m: "ንጎረባብቲኻ ሰላም በሎም", f: "ንጎረባብቲኺ ሰላም በልዮም", x: "ንጎረባብቲኹም ሰላም በልዎም" }, // nieuw, nalezen
-  'be.c.neighbours.b': { m: "ኣብ ሓደ ጎደና ሓድሽ ዲኻ? ንጎረባብቲኻ ሰላም በሎም፡ ስምካ ድማ ንገሮም። እዚ ደሓር ጸገማት ምፍታሕ የቕልል። ብለይቲ ትሰርሕ ዲኻ፡ ወይስ ምስ ብዙሓት ሰባት ትነብር? ምሸት ዳሕራይን ለይትን ህድእ በል። ጐሓፍካ ኣብታ ቅንዕቲ መዓልቲ ናብ ደገ ኣውጽእ። ኣብ ቤተ-መጻሕፍትን ማእከል ሰፈርን መብዛሕትኡ ግዜ ሆላንድኛ ክትለማመድ ትኽእል፡ ሓደ ሓደ ግዜ ብነጻ።", f: "ኣብ ሓደ ጎደና ሓድሽ ዲኺ? ንጎረባብቲኺ ሰላም በልዮም፡ ስምኪ ድማ ንገርዮም። እዚ ደሓር ጸገማት ምፍታሕ የቕልል። ብለይቲ ትሰርሒ ዲኺ፡ ወይስ ምስ ብዙሓት ሰባት ትነብሪ? ምሸት ዳሕራይን ለይትን ህድእ በሊ። ጐሓፍኪ ኣብታ ቅንዕቲ መዓልቲ ናብ ደገ ኣውጽኢ። ኣብ ቤተ-መጻሕፍትን ማእከል ሰፈርን መብዛሕትኡ ግዜ ሆላንድኛ ክትለማመዲ ትኽእሊ፡ ሓደ ሓደ ግዜ ብነጻ።", x: "ኣብ ሓደ ጎደና ሓድሽ ዲኹም? ንጎረባብቲኹም ሰላም በልዎም፡ ስምኩም ድማ ንገርዎም። እዚ ደሓር ጸገማት ምፍታሕ የቕልል። ብለይቲ ትሰርሑ ዲኹም፡ ወይስ ምስ ብዙሓት ሰባት ትነብሩ? ምሸት ዳሕራይን ለይትን ህድእ በሉ። ጐሓፍኩም ኣብታ ቅንዕቲ መዓልቲ ናብ ደገ ኣውጽኡ። ኣብ ቤተ-መጻሕፍትን ማእከል ሰፈርን መብዛሕትኡ ግዜ ሆላንድኛ ክትለማመዱ ትኽእሉ፡ ሓደ ሓደ ግዜ ብነጻ።" }, // nieuw, nalezen
-  'be.c.neighbours.p': "ሰላም፡ ኣነ ዓሊ እየ። ኣብ ጥቓኹም እነብር።", // nieuw, nalezen
-  'be.c.neighbours.s': { m: "ምስ ሓሙሽተ ብጾት ስራሕ ትነብር። ሓንቲ ጎረቤት ብለይቲ መብዛሕትኡ ግዜ ዕግርግር ከም ዘሎ ትብል። እንታይ ትገብር?", f: "ምስ ሓሙሽተ ብጾት ስራሕ ትነብሪ። ሓንቲ ጎረቤት ብለይቲ መብዛሕትኡ ግዜ ዕግርግር ከም ዘሎ ትብል። እንታይ ትገብሪ?", x: "ምስ ሓሙሽተ ብጾት ስራሕ ትነብሩ። ሓንቲ ጎረቤት ብለይቲ መብዛሕትኡ ግዜ ዕግርግር ከም ዘሎ ትብል። እንታይ ትገብሩ?" }, // nieuw, nalezen
-  'be.c.neighbours.o1': { m: "ይቕሬታ ሕተት፡ ህድእ ክትብሉ ድማ ተሰማማዕ።", f: "ይቕሬታ ሕተቲ፡ ህድእ ክትብሉ ድማ ተሰማምዒ።", x: "ይቕሬታ ሕተቱ፡ ህድእ ክትብሉ ድማ ተሰማምዑ።" }, // nieuw, nalezen
-  'be.c.neighbours.o2': { m: "ኩልኹም ከም እትሰርሑን ምዕራፍ ከም ዘድልየኩምን ንገራ።", f: "ኩልኹም ከም እትሰርሑን ምዕራፍ ከም ዘድልየኩምን ንገርያ።", x: "ኩልኹም ከም እትሰርሑን ምዕራፍ ከም ዘድልየኩምን ንገርዋ።" }, // nieuw, nalezen
-  'be.c.neighbours.o3': { m: "ገለ ኣይትበል፡ ማዕጾ ድማ ዕጸው።", f: "ገለ ኣይትበሊ፡ ማዕጾ ድማ ዕጸዊ።", x: "ገለ ኣይትበሉ፡ ማዕጾ ድማ ዕጸዉ።" }, // nieuw, nalezen
-  'be.c.neighbours.w': { m: "ኣቐዲሙ ዝግበር ጽቡቕ ዝርርብ ዝዓበዩ ጸገማት ይከላኸል። ዝፈልጡኻ ጎረባብቲ መብዛሕትኡ ግዜ ዝያዳ ፍቑራትን ሓገዝትን እዮም።", f: "ኣቐዲሙ ዝግበር ጽቡቕ ዝርርብ ዝዓበዩ ጸገማት ይከላኸል። ዝፈልጡኺ ጎረባብቲ መብዛሕትኡ ግዜ ዝያዳ ፍቑራትን ሓገዝትን እዮም።", x: "ኣቐዲሙ ዝግበር ጽቡቕ ዝርርብ ዝዓበዩ ጸገማት ይከላኸል። ዝፈልጡኹም ጎረባብቲ መብዛሕትኡ ግዜ ዝያዳ ፍቑራትን ሓገዝትን እዮም።" }, // nieuw, nalezen
-  'be.c.join': { m: "ተሳተፍ፡ ሆላንድኛ ቀልጢፍካ ትመሃር", f: "ተሳተፊ፡ ሆላንድኛ ቀልጢፍኪ ትመሃሪ", x: "ተሳተፉ፡ ሆላንድኛ ቀልጢፍኩም ትመሃሩ" }, // nieuw, nalezen
-  'be.c.join.b': { m: "ብደገ ስራሕ፡ ምስ ሰባት ነገራት ብምግባር ሆላንድኛ ኣዝዩ ቀልጢፍካ ትመሃር፡ ስፖርት፡ ክለብ፡ ወይ ወለንታዊ ስራሕ። ቆልዓኻ ኣብ ቤት ትምህርቲ ድዩ? ሆላንድኛኻ ምሉእ እንተ ዘይኮነ እውን ናብ ምሸት ወለዲ ኪድ፡ መምህር ክፈልጠካ ይደሊ እዩ። ቀስ ዝበለ ሆላንድኛ ክትሓትት፡ ወይ ኣፕ ትርጉም ክትጥቀም ይፍቀደልካ። ወለንታዊ ስራሕ ኣብ CVኻ እውን ጽቡቕ ይመስል።", f: "ብደገ ስራሕ፡ ምስ ሰባት ነገራት ብምግባር ሆላንድኛ ኣዝዩ ቀልጢፍኪ ትመሃሪ፡ ስፖርት፡ ክለብ፡ ወይ ወለንታዊ ስራሕ። ቆልዓኺ ኣብ ቤት ትምህርቲ ድዩ? ሆላንድኛኺ ምሉእ እንተ ዘይኮነ እውን ናብ ምሸት ወለዲ ኪዲ፡ መምህር ክፈልጠኪ ይደሊ እዩ። ቀስ ዝበለ ሆላንድኛ ክትሓትቲ፡ ወይ ኣፕ ትርጉም ክትጥቀሚ ይፍቀደልኪ። ወለንታዊ ስራሕ ኣብ CVኺ እውን ጽቡቕ ይመስል።", x: "ብደገ ስራሕ፡ ምስ ሰባት ነገራት ብምግባር ሆላንድኛ ኣዝዩ ቀልጢፍኩም ትመሃሩ፡ ስፖርት፡ ክለብ፡ ወይ ወለንታዊ ስራሕ። ቆልዓኹም ኣብ ቤት ትምህርቲ ድዩ? ሆላንድኛኹም ምሉእ እንተ ዘይኮነ እውን ናብ ምሸት ወለዲ ኪዱ፡ መምህር ክፈልጠኩም ይደሊ እዩ። ቀስ ዝበለ ሆላንድኛ ክትሓትቱ፡ ወይ ኣፕ ትርጉም ክትጥቀሙ ይፍቀደልኩም። ወለንታዊ ስራሕ ኣብ CVኹም እውን ጽቡቕ ይመስል።" }, // nieuw, nalezen
-  'be.c.join.p': "ቁሩብ ቀስ ኢልኩም ክትዛረቡ ትኽእሉ ዶ?", // nieuw, nalezen
-  'be.c.join.s': { m: "ናብ ምሸት ወለዲ ተዓዲምካ። ሆላንድኛኻ ገና ጽቡቕ ኣይኮነን። እንታይ ትገብር?", f: "ናብ ምሸት ወለዲ ተዓዲምኪ። ሆላንድኛኺ ገና ጽቡቕ ኣይኮነን። እንታይ ትገብሪ?", x: "ናብ ምሸት ወለዲ ተዓዲምኩም። ሆላንድኛኹም ገና ጽቡቕ ኣይኮነን። እንታይ ትገብሩ?" }, // nieuw, nalezen
-  'be.c.join.o1': { m: "ኪድ፡ ቀሊል ሆላንድኛ ወይ ኣፕ ድማ ተጠቐም።", f: "ኪዲ፡ ቀሊል ሆላንድኛ ወይ ኣፕ ድማ ተጠቐሚ።", x: "ኪዱ፡ ቀሊል ሆላንድኛ ወይ ኣፕ ድማ ተጠቐሙ።" }, // nieuw, nalezen
-  'be.c.join.o2': { m: "ኣይትኺድ፡ መምህር ኣይርድኦካን እዩ።", f: "ኣይትኸዲ፡ መምህር ኣይርድኦኪን እዩ።", x: "ኣይትኸዱ፡ መምህር ኣይርድኦኩምን እዩ።" }, // nieuw, nalezen
-  'be.c.join.o3': { m: "ከም ዝተጸመድካ ሓጺር መልእኽቲ ስደድ።", f: "ከም ዝተጸመድኪ ሓጺር መልእኽቲ ስደዲ።", x: "ከም ዝተጸመድኩም ሓጺር መልእኽቲ ስደዱ።" }, // nieuw, nalezen
-  'be.c.join.w': { m: "መምህር ብዛዕባ ቆልዓኻ እዩ ክዛረብ ዝደሊ፡ ብዛዕባ ሆላንድኛኻ ኣይኮነን። ምምጻእካ ከም ዘገድሰካ የርኢ።", f: "መምህር ብዛዕባ ቆልዓኺ እዩ ክዛረብ ዝደሊ፡ ብዛዕባ ሆላንድኛኺ ኣይኮነን። ምምጻእኪ ከም ዘገድሰኪ የርኢ።", x: "መምህር ብዛዕባ ቆልዓኹም እዩ ክዛረብ ዝደሊ፡ ብዛዕባ ሆላንድኛኹም ኣይኮነን። ምምጻእኩም ከም ዘገድሰኩም የርኢ።" }, // nieuw, nalezen
+  'be.l.neighbours': { m: "ከባቢኻ", f: "ከባቢኺ", x: "ከባቢኹም" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurt': "ከባቢ፡ ሰፈር", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurthuis': "ማእከል ሰፈር (ንንጥፈታት ሰፈር ዝኸውን ገዛ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.straat': "ጎደና", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.kennismaken': "ምልላይ (ንመጀመርታ ግዜ ምርኻብ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.overlast': "ረብሻ (ንኻልኦት ዝኸውን ድምጺ ወይ ጸገም)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurvrouw': "ጎረቤት (ሰበይቲ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.1': "ኣብዚ ጎደና ካብ ዝነብር ቁሩብ ግዜ እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.2': "ኣብ ቤተ-መጻሕፍቲ ሆላንድኛ እለማመድ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.3': "ይቕሬታ ብዛዕባ እቲ ረብሻ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.q': { m: "ሰላም፡ ኣነ ሓዳስ ጎረቤትካ እየ።", f: "ሰላም፡ ኣነ ሓዳስ ጎረቤትኪ እየ።", x: "ሰላም፡ ኣነ ሓዳስ ጎረቤትኩም እየ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.a': "ብምፍላጥኪ ሕጉስ እየ! ኣነ ዓሊ እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.join': "ቤት ትምህርቲ፡ ስፖርትን ወለንታዊ ስራሕን", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilliger': "ወለንተኛ (ብዘይ ክፍሊት ዝሕግዝ ሰብ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilligerswerk': "ወለንታዊ ስራሕ", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.sportclub': "ክለብ ስፖርት", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.ouderavond': "ምሸት ወለዲ (ኣብ ቤት ትምህርቲ)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leraar': "መምህር", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.basisschool': "ቀዳማይ ደረጃ ቤት ትምህርቲ", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.1': "ወደይ ቀዳማይ ደረጃ ቤት ትምህርቲ ይኸይድ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.2': "ኣብ ክለብ ስፖርት ኩዕሶ እግሪ እጻወት።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.3': "ቀዳም ወለንታዊ ስራሕ እሰርሕ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.q': { m: "ናብ ምሸት ወለዲ ክትመጽእ ዲኻ?", f: "ናብ ምሸት ወለዲ ክትመጽኢ ዲኺ?", x: "ናብ ምሸት ወለዲ ክትመጽኡ ዲኹም?" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.a': "እወ። ምስ መምህር ክዛረብ ደስ ምበለኒ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours': { m: "ንጎረባብቲኻ ሰላም በሎም", f: "ንጎረባብቲኺ ሰላም በልዮም", x: "ንጎረባብቲኹም ሰላም በልዎም" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.b': { m: "ኣብ ሓደ ጎደና ሓድሽ ዲኻ? ንጎረባብቲኻ ሰላም በሎም፡ ስምካ ድማ ንገሮም። እዚ ደሓር ጸገማት ምፍታሕ የቕልል። ብለይቲ ትሰርሕ ዲኻ፡ ወይስ ምስ ብዙሓት ሰባት ትነብር? ምሸት ዳሕራይን ለይትን ህድእ በል። ጐሓፍካ ኣብታ ቅንዕቲ መዓልቲ ናብ ደገ ኣውጽእ። ኣብ ቤተ-መጻሕፍትን ማእከል ሰፈርን መብዛሕትኡ ግዜ ሆላንድኛ ክትለማመድ ትኽእል፡ ሓደ ሓደ ግዜ ብነጻ።", f: "ኣብ ሓደ ጎደና ሓድሽ ዲኺ? ንጎረባብቲኺ ሰላም በልዮም፡ ስምኪ ድማ ንገርዮም። እዚ ደሓር ጸገማት ምፍታሕ የቕልል። ብለይቲ ትሰርሒ ዲኺ፡ ወይስ ምስ ብዙሓት ሰባት ትነብሪ? ምሸት ዳሕራይን ለይትን ህድእ በሊ። ጐሓፍኪ ኣብታ ቅንዕቲ መዓልቲ ናብ ደገ ኣውጽኢ። ኣብ ቤተ-መጻሕፍትን ማእከል ሰፈርን መብዛሕትኡ ግዜ ሆላንድኛ ክትለማመዲ ትኽእሊ፡ ሓደ ሓደ ግዜ ብነጻ።", x: "ኣብ ሓደ ጎደና ሓድሽ ዲኹም? ንጎረባብቲኹም ሰላም በልዎም፡ ስምኩም ድማ ንገርዎም። እዚ ደሓር ጸገማት ምፍታሕ የቕልል። ብለይቲ ትሰርሑ ዲኹም፡ ወይስ ምስ ብዙሓት ሰባት ትነብሩ? ምሸት ዳሕራይን ለይትን ህድእ በሉ። ጐሓፍኩም ኣብታ ቅንዕቲ መዓልቲ ናብ ደገ ኣውጽኡ። ኣብ ቤተ-መጻሕፍትን ማእከል ሰፈርን መብዛሕትኡ ግዜ ሆላንድኛ ክትለማመዱ ትኽእሉ፡ ሓደ ሓደ ግዜ ብነጻ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.p': "ሰላም፡ ኣነ ዓሊ እየ። ኣብ ጥቓኹም እነብር።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.s': { m: "ምስ ሓሙሽተ ብጾት ስራሕ ትነብር። ሓንቲ ጎረቤት ብለይቲ መብዛሕትኡ ግዜ ዕግርግር ከም ዘሎ ትብል። እንታይ ትገብር?", f: "ምስ ሓሙሽተ ብጾት ስራሕ ትነብሪ። ሓንቲ ጎረቤት ብለይቲ መብዛሕትኡ ግዜ ዕግርግር ከም ዘሎ ትብል። እንታይ ትገብሪ?", x: "ምስ ሓሙሽተ ብጾት ስራሕ ትነብሩ። ሓንቲ ጎረቤት ብለይቲ መብዛሕትኡ ግዜ ዕግርግር ከም ዘሎ ትብል። እንታይ ትገብሩ?" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o1': { m: "ይቕሬታ ሕተት፡ ህድእ ክትብሉ ድማ ተሰማማዕ።", f: "ይቕሬታ ሕተቲ፡ ህድእ ክትብሉ ድማ ተሰማምዒ።", x: "ይቕሬታ ሕተቱ፡ ህድእ ክትብሉ ድማ ተሰማምዑ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o2': { m: "ኩልኹም ከም እትሰርሑን ምዕራፍ ከም ዘድልየኩምን ንገራ።", f: "ኩልኹም ከም እትሰርሑን ምዕራፍ ከም ዘድልየኩምን ንገርያ።", x: "ኩልኹም ከም እትሰርሑን ምዕራፍ ከም ዘድልየኩምን ንገርዋ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o3': { m: "ገለ ኣይትበል፡ ማዕጾ ድማ ዕጸው።", f: "ገለ ኣይትበሊ፡ ማዕጾ ድማ ዕጸዊ።", x: "ገለ ኣይትበሉ፡ ማዕጾ ድማ ዕጸዉ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.w': { m: "ኣቐዲሙ ዝግበር ጽቡቕ ዝርርብ ዝዓበዩ ጸገማት ይከላኸል። ዝፈልጡኻ ጎረባብቲ መብዛሕትኡ ግዜ ዝያዳ ፍቑራትን ሓገዝትን እዮም።", f: "ኣቐዲሙ ዝግበር ጽቡቕ ዝርርብ ዝዓበዩ ጸገማት ይከላኸል። ዝፈልጡኺ ጎረባብቲ መብዛሕትኡ ግዜ ዝያዳ ፍቑራትን ሓገዝትን እዮም።", x: "ኣቐዲሙ ዝግበር ጽቡቕ ዝርርብ ዝዓበዩ ጸገማት ይከላኸል። ዝፈልጡኹም ጎረባብቲ መብዛሕትኡ ግዜ ዝያዳ ፍቑራትን ሓገዝትን እዮም።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join': { m: "ተሳተፍ፡ ሆላንድኛ ቀልጢፍካ ትመሃር", f: "ተሳተፊ፡ ሆላንድኛ ቀልጢፍኪ ትመሃሪ", x: "ተሳተፉ፡ ሆላንድኛ ቀልጢፍኩም ትመሃሩ" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.b': { m: "ብደገ ስራሕ፡ ምስ ሰባት ነገራት ብምግባር ሆላንድኛ ኣዝዩ ቀልጢፍካ ትመሃር፡ ስፖርት፡ ክለብ፡ ወይ ወለንታዊ ስራሕ። ቆልዓኻ ኣብ ቤት ትምህርቲ ድዩ? ሆላንድኛኻ ምሉእ እንተ ዘይኮነ እውን ናብ ምሸት ወለዲ ኪድ፡ መምህር ክፈልጠካ ይደሊ እዩ። ቀስ ዝበለ ሆላንድኛ ክትሓትት፡ ወይ ኣፕ ትርጉም ክትጥቀም ይፍቀደልካ። ወለንታዊ ስራሕ ኣብ CVኻ እውን ጽቡቕ ይመስል።", f: "ብደገ ስራሕ፡ ምስ ሰባት ነገራት ብምግባር ሆላንድኛ ኣዝዩ ቀልጢፍኪ ትመሃሪ፡ ስፖርት፡ ክለብ፡ ወይ ወለንታዊ ስራሕ። ቆልዓኺ ኣብ ቤት ትምህርቲ ድዩ? ሆላንድኛኺ ምሉእ እንተ ዘይኮነ እውን ናብ ምሸት ወለዲ ኪዲ፡ መምህር ክፈልጠኪ ይደሊ እዩ። ቀስ ዝበለ ሆላንድኛ ክትሓትቲ፡ ወይ ኣፕ ትርጉም ክትጥቀሚ ይፍቀደልኪ። ወለንታዊ ስራሕ ኣብ CVኺ እውን ጽቡቕ ይመስል።", x: "ብደገ ስራሕ፡ ምስ ሰባት ነገራት ብምግባር ሆላንድኛ ኣዝዩ ቀልጢፍኩም ትመሃሩ፡ ስፖርት፡ ክለብ፡ ወይ ወለንታዊ ስራሕ። ቆልዓኹም ኣብ ቤት ትምህርቲ ድዩ? ሆላንድኛኹም ምሉእ እንተ ዘይኮነ እውን ናብ ምሸት ወለዲ ኪዱ፡ መምህር ክፈልጠኩም ይደሊ እዩ። ቀስ ዝበለ ሆላንድኛ ክትሓትቱ፡ ወይ ኣፕ ትርጉም ክትጥቀሙ ይፍቀደልኩም። ወለንታዊ ስራሕ ኣብ CVኹም እውን ጽቡቕ ይመስል።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.p': "ቁሩብ ቀስ ኢልኩም ክትዛረቡ ትኽእሉ ዶ?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.s': { m: "ናብ ምሸት ወለዲ ተዓዲምካ። ሆላንድኛኻ ገና ጽቡቕ ኣይኮነን። እንታይ ትገብር?", f: "ናብ ምሸት ወለዲ ተዓዲምኪ። ሆላንድኛኺ ገና ጽቡቕ ኣይኮነን። እንታይ ትገብሪ?", x: "ናብ ምሸት ወለዲ ተዓዲምኩም። ሆላንድኛኹም ገና ጽቡቕ ኣይኮነን። እንታይ ትገብሩ?" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o1': { m: "ኪድ፡ ቀሊል ሆላንድኛ ወይ ኣፕ ድማ ተጠቐም።", f: "ኪዲ፡ ቀሊል ሆላንድኛ ወይ ኣፕ ድማ ተጠቐሚ።", x: "ኪዱ፡ ቀሊል ሆላንድኛ ወይ ኣፕ ድማ ተጠቐሙ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o2': { m: "ኣይትኺድ፡ መምህር ኣይርድኦካን እዩ።", f: "ኣይትኸዲ፡ መምህር ኣይርድኦኪን እዩ።", x: "ኣይትኸዱ፡ መምህር ኣይርድኦኩምን እዩ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o3': { m: "ከም ዝተጸመድካ ሓጺር መልእኽቲ ስደድ።", f: "ከም ዝተጸመድኪ ሓጺር መልእኽቲ ስደዲ።", x: "ከም ዝተጸመድኩም ሓጺር መልእኽቲ ስደዱ።" }, // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.w': { m: "መምህር ብዛዕባ ቆልዓኻ እዩ ክዛረብ ዝደሊ፡ ብዛዕባ ሆላንድኛኻ ኣይኮነን። ምምጻእካ ከም ዘገድሰካ የርኢ።", f: "መምህር ብዛዕባ ቆልዓኺ እዩ ክዛረብ ዝደሊ፡ ብዛዕባ ሆላንድኛኺ ኣይኮነን። ምምጻእኪ ከም ዘገድሰኪ የርኢ።", x: "መምህር ብዛዕባ ቆልዓኹም እዩ ክዛረብ ዝደሊ፡ ብዛዕባ ሆላንድኛኹም ኣይኮነን። ምምጻእኩም ከም ዘገድሰኩም የርኢ።" }, // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const fa: Gloss = {
-  'be.u.society': 'مشارکت در بلژیک', // nieuw, nalezen
-  'be.l.council': 'شهرداری (gemeente) و رأی دادن', // nieuw, nalezen
-  'be.w.stemmen': 'رأی دادن', // nieuw, nalezen
-  'be.w.gemeentehuis': 'ساختمان شهرداری', // nieuw, nalezen
+  'be.u.society': 'مشارکت در بلژیک', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.council': 'شهرداری (gemeente) و رأی دادن', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.stemmen': 'رأی دادن', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeentehuis': 'ساختمان شهرداری', // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.gemeenteraad': 'شورای شهر (دربارهٔ شهر تو تصمیم می‌گیرد)', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.burgemeester': 'شهردار', // nieuw, nalezen
+  'be.w.burgemeester': 'شهردار', // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.oproepingsbrief': 'نامهٔ دعوت به رأی‌گیری (می‌گوید کجا و کی رأی می‌دهی)', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.opkomstplicht': 'وظیفهٔ رفتن برای رأی دادن', // nieuw, nalezen
-  'be.s.council.1': 'خانه‌ام را عوض می‌کنم. آدرس جدیدم را به شهرداری می‌دهم.', // nieuw, nalezen
-  'be.s.council.2': 'آیا می‌توانم برای شورای شهر رأی بدهم؟', // nieuw, nalezen
-  'be.s.council.3': 'نامهٔ رأی‌گیری‌ام با پست آمد.', // nieuw, nalezen
-  'be.c.council.q': 'یکشنبه برای رأی دادن می‌روی؟', // nieuw, nalezen
-  'be.c.council.a': 'بله. نامهٔ رأی‌گیری و کارت شناسایی‌ام را دارم.', // nieuw, nalezen
+  'be.w.opkomstplicht': 'وظیفهٔ رفتن برای رأی دادن', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.1': 'خانه‌ام را عوض می‌کنم. آدرس جدیدم را به شهرداری می‌دهم.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.2': 'آیا می‌توانم برای شورای شهر رأی بدهم؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.3': 'نامهٔ رأی‌گیری‌ام با پست آمد.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.q': 'یکشنبه برای رأی دادن می‌روی؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.a': 'بله. نامهٔ رأی‌گیری و کارت شناسایی‌ام را دارم.', // nieuw, nalezen // nagelezen AI 15 dec
   'be.l.police': 'پلیس، اعتراض و حق‌های تو', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.wijkagent': 'مأمور پلیس محله', // nieuw, nalezen
-  'be.w.identiteitskaart': 'کارت شناسایی (eID)', // nieuw, nalezen
+  'be.w.wijkagent': 'مأمور پلیس محله', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.identiteitskaart': 'کارت شناسایی (eID)', // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.boete': 'جریمه (پولی که به‌عنوان مجازات باید بپردازی)', // nieuw, nalezen // nagelezen AI ronde 3
   'be.w.bezwaar': 'اعتراض (کتبی می‌گویی که موافق نیستی)', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.w.advocaat': 'وکیل', // nieuw, nalezen
+  'be.w.advocaat': 'وکیل', // nieuw, nalezen // nagelezen AI 15 dec
   'be.w.recht': 'حق (آنچه قانون می‌گوید می‌توانی بکنی یا بگیری)', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.s.police.1': 'کارت شناسایی‌ام همیشه همراهم است.', // nieuw, nalezen
-  'be.s.police.2': 'می‌خواهم اعتراض کنم.', // nieuw, nalezen
-  'be.s.police.3': 'می‌خواهم اول با یک وکیل حرف بزنم.', // nieuw, nalezen
-  'be.c.police.q': 'می‌توانم کارت شناسایی‌تان را ببینم؟', // nieuw, nalezen
-  'be.c.police.a': 'بله، بفرمایید. چه شده است؟', // nieuw, nalezen
+  'be.s.police.1': 'کارت شناسایی‌ام همیشه همراهم است.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.2': 'می‌خواهم اعتراض کنم.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.3': 'می‌خواهم اول با یک وکیل حرف بزنم.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.q': 'می‌توانم کارت شناسایی‌تان را ببینم؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.a': 'بله، بفرمایید. چه شده است؟', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.council': 'شهرداری تو، و چه کسی می‌تواند رأی بدهد', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.council.b': 'شهرداری (gemeente) آدرست را نگه می‌دارد و کارت شناسایی‌ات را می‌دهد. اسباب‌کشی می‌کنی؟ ظرف 8 روز کاری به شهرداری خانهٔ جدیدت خبر بده. بعد مأمور پلیس محله (wijkagent) می‌آید تا ببیند آنجا زندگی می‌کنی. هر 6 سال انتخابات شورای شهر (gemeenteraad) برگزار می‌شود. کسانی که از کشور دیگری از اتحادیهٔ اروپا هستند، و کسانی که از بیرون اتحادیهٔ اروپا هستند پس از 5 سال اقامت قانونی، می‌توانند در آن رأی بدهند. اول در شهرداری به‌عنوان رأی‌دهنده ثبت‌نام می‌کنی. در فلاندر رأی دادن برای شورای شهر اجباری نیست. در انتخابات فدرال، فلاندر و اروپا، بلژیکی‌ها باید برای رأی دادن بروند (opkomstplicht). نامه‌ای (oproepingsbrief) می‌گیری: آن را با کارت شناسایی‌ات ببر. مطمئن نیستی؟ از شهرداری بپرس.', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.council.p': 'آیا می‌توانم برای شورای شهر رأی بدهم؟ باید اول ثبت‌نام کنم؟', // nieuw, nalezen
+  'be.c.council.p': 'آیا می‌توانم برای شورای شهر رأی بدهم؟ باید اول ثبت‌نام کنم؟', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.council.s': 'اهل مراکشی و شش سال است که به‌طور قانونی در خنت (Gent) زندگی می‌کنی. بلژیکی نیستی. به‌زودی انتخابات شورای شهر است. چه چیزی درست است؟', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.council.o1': 'می‌توانی رأی بدهی، پس از ثبت‌نام در شهرداری.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.council.o2': 'برای پارلمان فدرال هم می‌توانی رأی بدهی.', // nieuw, nalezen // nagelezen AI ronde 3
@@ -211,138 +211,138 @@ export const fa: Gloss = {
   'be.c.council.w': 'پس از 5 سال اقامت قانونی می‌توانی برای شورای شهر رأی بدهی. اول باید به‌عنوان رأی‌دهنده ثبت‌نام کنی. برای پارلمان فدرال تابعیت بلژیکی لازم است.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police': 'کارت شناسایی و حق‌های تو', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.b': 'از 15 سالگی باید همیشه کارت شناسایی (یا کارت اقامت) همراهت باشد و وقتی پلیس خواست، آن را نشان بدهی. نامه‌ای با تصمیمی گرفته‌ای که با آن موافق نیستی، مثلاً جریمه‌ای از شهرداری؟ آن وقت می‌توانی کتبی پاسخ بدهی (bezwaar maken). نامه می‌گوید چطور و تا کی. قبل از آن تاریخ این کار را بکن. همه در برابر قانون برابرند. پلیس می‌خواهد از تو بازجویی کند؟ آن وقت حق داری اول با یک وکیل حرف بزنی. اولین مشاوره با وکیل رایگان است، در justitiehuis. تبعیض؟ Unia می‌تواند کمک کند.', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.police.p': 'با این تصمیم موافق نیستم. اعتراض می‌کنم.', // nieuw, nalezen
+  'be.c.police.p': 'با این تصمیم موافق نیستم. اعتراض می‌کنم.', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.police.s': 'با نامه‌ای از شهرداری جریمه گرفته‌ای. فکر می‌کنی درست نیست. نامه یک تاریخ برای پاسخ دادن می‌دهد. چه کار می‌کنی؟', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.o1': 'قبل از تاریخی که در نامه آمده، کتبی پاسخ بده.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.o2': 'یک بار زنگ بزن و منتظر بمان تا به تو زنگ بزنند.', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.police.o3': 'صبر کن: بعد از آن تاریخ خودش تمام می‌شود.', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.police.w': 'کتبی پاسخ می‌دهی، قبل از تاریخی که در نامه آمده. بعد از آن تاریخ اغلب دیر است. در justitiehuis اولین مشاوره رایگان است.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.police.w': 'کتبی پاسخ می‌دهی، قبل از تاریخی که در نامه آمده. بعد از آن تاریخ اغلب دیر است. در justitiehuis اولین مشاوره رایگان است.', // nieuw, nalezen // nagelezen AI 15 dec
   // be.l.neighbours and be.l.join, the twins of l.neighbours and l.join (23 November 2026).
-  'be.l.neighbours': "محله‌ات", // nieuw, nalezen
-  'be.w.buurt': "محله", // nieuw, nalezen
-  'be.w.buurthuis': "خانهٔ محله (جایی برای فعالیت‌ها در محله‌ات)", // nieuw, nalezen
-  'be.w.straat': "خیابان", // nieuw, nalezen
-  'be.w.kennismaken': "آشنا شدن (اولین بار کسی را دیدن)", // nieuw, nalezen
-  'be.w.overlast': "مزاحمت (سروصدا یا دردسر برای دیگران)", // nieuw, nalezen
-  'be.w.buurvrouw': "همسایه (یک زن)", // nieuw, nalezen
-  'be.s.neighbours.1': "مدت کوتاهی است که در این خیابان زندگی می‌کنم.", // nieuw, nalezen
-  'be.s.neighbours.2': "در کتابخانه هلندی تمرین می‌کنم.", // nieuw, nalezen
-  'be.s.neighbours.3': "ببخشید بابت مزاحمت.", // nieuw, nalezen
-  'be.c.neighbours.q': "سلام، من همسایهٔ جدیدت هستم.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.neighbours.a': "از آشنایی‌تان خوشوقتم! من علی هستم.", // nieuw, nalezen
-  'be.l.join': "مدرسه، ورزش و کار داوطلبانه", // nieuw, nalezen
-  'be.w.vrijwilliger': "داوطلب (کسی که بدون دستمزد کمک می‌کند)", // nieuw, nalezen
-  'be.w.vrijwilligerswerk': "کار داوطلبانه", // nieuw, nalezen
-  'be.w.sportclub': "باشگاه ورزشی", // nieuw, nalezen
-  'be.w.ouderavond': "جلسهٔ اولیا (در مدرسه)", // nieuw, nalezen
-  'be.w.leraar': "معلم", // nieuw, nalezen
-  'be.w.basisschool': "دبستان", // nieuw, nalezen
-  'be.s.join.1': "پسرم به دبستان می‌رود.", // nieuw, nalezen
-  'be.s.join.2': "در یک باشگاه ورزشی فوتبال بازی می‌کنم.", // nieuw, nalezen
-  'be.s.join.3': "شنبه‌ها کار داوطلبانه می‌کنم.", // nieuw, nalezen
-  'be.c.join.q': "به جلسهٔ اولیا می‌آیی؟", // nieuw, nalezen
-  'be.c.join.a': "بله. می‌خواهم با معلم حرف بزنم.", // nieuw, nalezen
-  'be.c.neighbours': "به همسایه‌هایت سلام کن", // nieuw, nalezen
-  'be.c.neighbours.b': "در یک خیابان تازه‌واردی؟ به همسایه‌هایت سلام کن و اسمت را بگو. این کار حل کردن مشکلات را بعداً آسان‌تر می‌کند. شب کار می‌کنی، یا با آدم‌های زیادی زندگی می‌کنی؟ آخر شب و در شب سروصدا نکن. زباله‌ات را در روز درستش بیرون بگذار. در کتابخانه و خانهٔ محله اغلب می‌توانی هلندی تمرین کنی، گاهی رایگان.", // nieuw, nalezen
-  'be.c.neighbours.p': "سلام، من علی هستم. خانهٔ بغلی زندگی می‌کنم.", // nieuw, nalezen
-  'be.c.neighbours.s': "با پنج همکار زندگی می‌کنی. یک همسایه می‌گوید شب‌ها اغلب سروصدا است. چه کار می‌کنی؟", // nieuw, nalezen
-  'be.c.neighbours.o1': "عذرخواهی می‌کنی، و قرار می‌گذارید که ساکت باشید.", // nieuw, nalezen
-  'be.c.neighbours.o2': "می‌گویی همه‌تان کار می‌کنید و باید استراحت کنید.", // nieuw, nalezen
-  'be.c.neighbours.o3': "چیزی نمی‌گویی، و در را می‌بندی.", // nieuw, nalezen
-  'be.c.neighbours.w': "یک گفت‌وگوی خوب در همان اول جلوی مشکلات بزرگ‌تر را می‌گیرد. همسایه‌هایی که تو را می‌شناسند اغلب مهربان‌تر و کمک‌کننده‌ترند.", // nieuw, nalezen
-  'be.c.join': "شرکت کن: هلندی را سریع‌تر یاد می‌گیری", // nieuw, nalezen
-  'be.c.join.b': "بیرون از کار، هلندی را از همه سریع‌تر با کار کردن با آدم‌ها یاد می‌گیری: ورزش، یک باشگاه، یا کار داوطلبانه. بچه‌ات مدرسه می‌رود؟ به جلسهٔ اولیا برو، حتی اگر هلندی‌ات کامل نیست: معلم می‌خواهد تو را ببیند. می‌توانی بخواهی آهسته هلندی صحبت کنند، یا از اپ ترجمه استفاده کنی. کار داوطلبانه در رزومه‌ات هم خوب به نظر می‌رسد.", // nieuw, nalezen
-  'be.c.join.p': "می‌شود کمی آهسته‌تر صحبت کنید؟", // nieuw, nalezen
-  'be.c.join.s': "به جلسهٔ اولیا دعوت شده‌ای. هلندی‌ات هنوز خوب نیست. چه کار می‌کنی؟", // nieuw, nalezen
-  'be.c.join.o1': "می‌روی، و از هلندی ساده یا یک اپ استفاده می‌کنی.", // nieuw, nalezen
-  'be.c.join.o2': "نمی‌روی: معلم حرفت را نمی‌فهمد.", // nieuw, nalezen
-  'be.c.join.o3': "یک پیام کوتاه می‌فرستی که سرت شلوغ است.", // nieuw, nalezen
-  'be.c.join.w': "معلم می‌خواهد دربارهٔ بچه‌ات حرف بزند، نه دربارهٔ هلندی‌ات. آمدنت نشان می‌دهد که برایت مهم است.", // nieuw, nalezen
+  'be.l.neighbours': "محله‌ات", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurt': "محله", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurthuis': "خانهٔ محله (جایی برای فعالیت‌ها در محله‌ات)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.straat': "خیابان", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.kennismaken': "آشنا شدن (اولین بار کسی را دیدن)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.overlast': "مزاحمت (سروصدا یا دردسر برای دیگران)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurvrouw': "همسایه (یک زن)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.1': "مدت کوتاهی است که در این خیابان زندگی می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.2': "در کتابخانه هلندی تمرین می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.3': "ببخشید بابت مزاحمت.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.q': "سلام، من همسایهٔ جدیدت هستم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.a': "از آشنایی‌ات خوشحالم! من علی هستم.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.l.join': "مدرسه، ورزش و کار داوطلبانه", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilliger': "داوطلب (کسی که بدون دستمزد کمک می‌کند)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilligerswerk': "کار داوطلبانه", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.sportclub': "باشگاه ورزشی", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.ouderavond': "جلسهٔ اولیا (در مدرسه)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leraar': "معلم", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.basisschool': "دبستان", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.1': "پسرم به دبستان می‌رود.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.2': "در یک باشگاه ورزشی فوتبال بازی می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.3': "شنبه‌ها کار داوطلبانه می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.q': "به جلسهٔ اولیا می‌آیی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.a': "بله. می‌خواهم با معلم حرف بزنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours': "به همسایه‌هایت سلام کن", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.b': "در یک خیابان تازه‌واردی؟ به همسایه‌هایت سلام کن و اسمت را بگو. این کار حل کردن مشکلات را بعداً آسان‌تر می‌کند. شب کار می‌کنی، یا با آدم‌های زیادی زندگی می‌کنی؟ آخر شب و در شب سروصدا نکن. زباله‌ات را در روز درستش بیرون بگذار. در کتابخانه و خانهٔ محله اغلب می‌توانی هلندی تمرین کنی، گاهی رایگان.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.p': "سلام، من علی هستم. خانهٔ بغلی زندگی می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.s': "با پنج همکار زندگی می‌کنی. یک همسایه می‌گوید شب‌ها اغلب سروصدا است. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o1': "عذرخواهی می‌کنی، و قرار می‌گذارید که ساکت باشید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o2': "می‌گویی همه‌تان کار می‌کنید و باید استراحت کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o3': "چیزی نمی‌گویی، و در را می‌بندی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.w': "یک گفت‌وگوی خوب در همان اول جلوی مشکلات بزرگ‌تر را می‌گیرد. همسایه‌هایی که تو را می‌شناسند اغلب مهربان‌تر و کمک‌کننده‌ترند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join': "شرکت کن: هلندی را سریع‌تر یاد می‌گیری", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.b': "بیرون از کار، هلندی را از همه سریع‌تر با انجام دادن کارهایی همراه با آدم‌ها یاد می‌گیری: ورزش، یک باشگاه، یا کار داوطلبانه. بچه‌ات مدرسه می‌رود؟ به جلسهٔ اولیا برو، حتی اگر هلندی‌ات کامل نیست: معلم می‌خواهد تو را ببیند. می‌توانی بخواهی آهسته هلندی صحبت کنند، یا از اپ ترجمه استفاده کنی. کار داوطلبانه در رزومه‌ات هم خوب به نظر می‌رسد.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.join.p': "می‌شود کمی آهسته‌تر صحبت کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.s': "به جلسهٔ اولیا دعوت شده‌ای. هلندی‌ات هنوز خوب نیست. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o1': "می‌روی، و از هلندی ساده یا یک اپ استفاده می‌کنی.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o2': "نمی‌روی: معلم حرفت را نمی‌فهمد.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o3': "یک پیام کوتاه می‌فرستی که سرت شلوغ است.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.w': "معلم می‌خواهد دربارهٔ بچه‌ات حرف بزند، نه دربارهٔ هلندی‌ات. آمدنت نشان می‌دهد که برایت مهم است.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-  'be.u.society': 'سهم‌گیری در بلجیم', // nieuw, nalezen
-  'be.l.council': 'شاروالی (gemeente) و رأی دادن', // nieuw, nalezen
-  'be.w.stemmen': 'رأی دادن', // nieuw, nalezen
-  'be.w.gemeentehuis': 'تعمیر شاروالی', // nieuw, nalezen
-  'be.w.gemeenteraad': 'شورای شهر (دربارهٔ شهر شما تصمیم می‌گیرد)', // nieuw, nalezen
-  'be.w.burgemeester': 'شاروال', // nieuw, nalezen
-  'be.w.oproepingsbrief': 'نامهٔ دعوت به رأی‌دهی (می‌گوید کجا و چه وقت رأی می‌دهید)', // nieuw, nalezen
-  'be.w.opkomstplicht': 'وجیبهٔ رفتن برای رأی دادن', // nieuw, nalezen
-  'be.s.council.1': 'کوچ می‌کنم. آدرس نو خود را به شاروالی می‌دهم.', // nieuw, nalezen (AI-correctie 2 nov 2026)
-  'be.s.council.2': 'آیا می‌توانم برای شورای شهر رأی بدهم؟', // nieuw, nalezen
-  'be.s.council.3': 'نامهٔ رأی‌دهی من با پست آمد.', // nieuw, nalezen
+  'be.u.society': 'سهم‌گیری در بلجیم', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.council': 'شاروالی (gemeente) و رأی دادن', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.stemmen': 'رأی دادن', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeentehuis': 'تعمیر شاروالی', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeenteraad': 'شورای شهر (دربارهٔ شهر شما تصمیم می‌گیرد)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.burgemeester': 'شاروال', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepingsbrief': 'نامهٔ دعوت به رأی‌دهی (می‌گوید کجا و چه وقت رأی می‌دهید)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opkomstplicht': 'وجیبهٔ رفتن برای رأی دادن', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.1': 'کوچ می‌کنم. آدرس نو خود را به شاروالی می‌دهم.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.2': 'آیا می‌توانم برای شورای شهر رأی بدهم؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.3': 'نامهٔ رأی‌دهی من با پست آمد.', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.council.q': 'یکشنبه برای رأی دادن می‌روید؟', // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.council.a': 'بلی. نامهٔ رأی‌دهی و کارت هویت خود را دارم.', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.l.police': 'پولیس، اعتراض و حقوق شما', // nieuw, nalezen
-  'be.w.wijkagent': 'پولیس ساحه', // nieuw, nalezen
-  'be.w.identiteitskaart': 'کارت هویت (eID)', // nieuw, nalezen
-  'be.w.boete': 'جریمه (پولی که به حیث جزا باید بپردازید)', // nieuw, nalezen
-  'be.w.bezwaar': 'اعتراض (به‌طور کتبی می‌گویید که موافق نیستید)', // nieuw, nalezen
-  'be.w.advocaat': 'وکیل', // nieuw, nalezen
-  'be.w.recht': 'حق (آنچه قانون می‌گوید می‌توانید بکنید یا بگیرید)', // nieuw, nalezen
-  'be.s.police.1': 'کارت هویتم همیشه با من است.', // nieuw, nalezen
-  'be.s.police.2': 'می‌خواهم اعتراض کنم.', // nieuw, nalezen
-  'be.s.police.3': 'می‌خواهم اول با یک وکیل گپ بزنم.', // nieuw, nalezen
-  'be.c.police.q': 'می‌توانم کارت هویت تان را ببینم؟', // nieuw, nalezen
-  'be.c.police.a': 'بلی، بفرمایید. چه گپ است؟', // nieuw, nalezen
-  'be.c.council': 'شاروالی شما، و کی می‌تواند رأی بدهد', // nieuw, nalezen
-  'be.c.council.b': 'شاروالی (gemeente) آدرس شما را نگه می‌دارد و کارت هویت تان را می‌دهد. کوچ می‌کنید؟ در ظرف 8 روز کاری به شاروالی خانهٔ نو تان خبر بدهید. بعد پولیس ساحه (wijkagent) می‌آید تا ببیند که آنجا زندگی می‌کنید. هر 6 سال انتخابات شورای شهر (gemeenteraad) برگزار می‌شود. کسانی که از کشور دیگر اتحادیهٔ اروپا هستند، و کسانی که از بیرون اتحادیهٔ اروپا هستند بعد از 5 سال اقامت قانونی، می‌توانند در آن رأی بدهند. اول در شاروالی به حیث رأی‌دهنده ثبت‌نام می‌کنید. در فلاندر رأی دادن برای شورای شهر اجباری نیست. در انتخابات فدرال، فلاندر و اروپا، بلجیمی‌ها باید برای رأی دادن بروند (opkomstplicht). یک نامه (oproepingsbrief) می‌گیرید: آن را با کارت هویت تان ببرید. مطمئن نیستید؟ از شاروالی بپرسید.', // nieuw, nalezen
-  'be.c.council.p': 'آیا می‌توانم برای شورای شهر رأی بدهم؟ باید اول ثبت‌نام کنم؟', // nieuw, nalezen
-  'be.c.council.s': 'شما از مراکش هستید و شش سال است که به‌طور قانونی در خنت (Gent) زندگی می‌کنید. بلجیمی نیستید. به‌زودی انتخابات شورای شهر است. چه چیز درست است؟', // nieuw, nalezen
-  'be.c.council.o1': 'می‌توانید رأی بدهید، بعد از ثبت‌نام در شاروالی.', // nieuw, nalezen
-  'be.c.council.o2': 'برای پارلمان فدرال هم می‌توانید رأی بدهید.', // nieuw, nalezen
-  'be.c.council.o3': 'بدون پاسپورت بلجیمی هیچ رأی داده نمی‌توانید.', // nieuw, nalezen
-  'be.c.council.w': 'بعد از 5 سال اقامت قانونی می‌توانید برای شورای شهر رأی بدهید. اول باید به حیث رأی‌دهنده ثبت‌نام کنید. برای پارلمان فدرال تابعیت بلجیمی لازم است.', // nieuw, nalezen
-  'be.c.police': 'کارت هویت و حقوق شما', // nieuw, nalezen
-  'be.c.police.b': 'از 15 سالگی باید همیشه کارت هویت (یا کارت اقامت) با شما باشد و وقتی پولیس خواست، آن را نشان بدهید. نامه‌ای با تصمیمی گرفته‌اید که با آن موافق نیستید، مثلاً جریمه‌ای از شاروالی؟ آن وقت می‌توانید به‌طور کتبی جواب بدهید (bezwaar maken). نامه می‌گوید چطور و تا چه وقت. پیش از آن تاریخ این کار را بکنید. همه در برابر قانون برابر هستند. پولیس می‌خواهد از شما سوال و جواب کند؟ آن وقت حق دارید اول با یک وکیل گپ بزنید. اولین مشوره با وکیل رایگان است، در justitiehuis. تبعیض؟ Unia می‌تواند کمک کند.', // nieuw, nalezen
-  'be.c.police.p': 'با این تصمیم موافق نیستم. اعتراض می‌کنم.', // nieuw, nalezen
-  'be.c.police.s': 'با نامه‌ای از شاروالی جریمه گرفته‌اید. فکر می‌کنید درست نیست. نامه یک تاریخ برای جواب دادن می‌دهد. چه کار می‌کنید؟', // nieuw, nalezen
+  'be.l.police': 'پولیس، اعتراض و حقوق شما', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wijkagent': 'پولیس ساحه', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.identiteitskaart': 'کارت هویت (eID)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.boete': 'جریمه (پولی که به حیث جزا باید بپردازید)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bezwaar': 'اعتراض (به‌طور کتبی می‌گویید که موافق نیستید)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.advocaat': 'وکیل', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.recht': 'حق (آنچه قانون می‌گوید می‌توانید بکنید یا بگیرید)', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.1': 'کارت هویتم همیشه با من است.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.2': 'می‌خواهم اعتراض کنم.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.3': 'می‌خواهم اول با یک وکیل گپ بزنم.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.q': 'می‌توانم کارت هویت تان را ببینم؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.a': 'بلی، بفرمایید. چه گپ است؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council': 'شاروالی شما، و کی می‌تواند رأی بدهد', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.b': 'شاروالی (gemeente) آدرس شما را نگه می‌دارد و کارت هویت تان را می‌دهد. کوچ می‌کنید؟ در ظرف 8 روز کاری به شاروالی خانهٔ نو تان خبر بدهید. بعد پولیس ساحه (wijkagent) می‌آید تا ببیند که آنجا زندگی می‌کنید. هر 6 سال انتخابات شورای شهر (gemeenteraad) برگزار می‌شود. کسانی که از کشور دیگر اتحادیهٔ اروپا هستند، و کسانی که از بیرون اتحادیهٔ اروپا هستند بعد از 5 سال اقامت قانونی، می‌توانند در آن رأی بدهند. اول در شاروالی به حیث رأی‌دهنده ثبت‌نام می‌کنید. در فلاندر رأی دادن برای شورای شهر اجباری نیست. در انتخابات فدرال، فلاندر و اروپا، بلجیمی‌ها باید برای رأی دادن بروند (opkomstplicht). یک نامه (oproepingsbrief) می‌گیرید: آن را با کارت هویت تان ببرید. مطمئن نیستید؟ از شاروالی بپرسید.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.p': 'آیا می‌توانم برای شورای شهر رأی بدهم؟ باید اول ثبت‌نام کنم؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.s': 'شما از مراکش هستید و شش سال است که به‌طور قانونی در خنت (Gent) زندگی می‌کنید. بلجیمی نیستید. به‌زودی انتخابات شورای شهر است. چه چیز درست است؟', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o1': 'می‌توانید رأی بدهید، بعد از ثبت‌نام در شاروالی.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o2': 'برای پارلمان فدرال هم می‌توانید رأی بدهید.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o3': 'بدون پاسپورت بلجیمی هیچ رأی داده نمی‌توانید.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.w': 'بعد از 5 سال اقامت قانونی می‌توانید برای شورای شهر رأی بدهید. اول باید به حیث رأی‌دهنده ثبت‌نام کنید. برای پارلمان فدرال تابعیت بلجیمی لازم است.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police': 'کارت هویت و حقوق شما', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.b': 'از 15 سالگی باید همیشه کارت هویت (یا کارت اقامت) با شما باشد و وقتی پولیس خواست، آن را نشان بدهید. نامه‌ای با تصمیمی گرفته‌اید که با آن موافق نیستید، مثلاً جریمه‌ای از شاروالی؟ آن وقت می‌توانید به‌طور کتبی جواب بدهید (bezwaar maken). نامه می‌گوید چطور و تا چه وقت. پیش از آن تاریخ این کار را بکنید. همه در برابر قانون برابر هستند. پولیس می‌خواهد از شما سوال و جواب کند؟ آن وقت حق دارید اول با یک وکیل گپ بزنید. اولین مشوره با وکیل رایگان است، در justitiehuis. تبعیض؟ Unia می‌تواند کمک کند.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.p': 'با این تصمیم موافق نیستم. اعتراض می‌کنم.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.s': 'با نامه‌ای از شاروالی جریمه گرفته‌اید. فکر می‌کنید درست نیست. نامه یک تاریخ برای جواب دادن می‌دهد. چه کار می‌کنید؟', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.police.o1': 'پیش از تاریخی که در نامه آمده، کتبی جواب بدهید.', // nieuw, nalezen // nagelezen AI ronde 3
-  'be.c.police.o2': 'یک بار زنگ بزنید و منتظر بمانید تا به شما زنگ بزنند.', // nieuw, nalezen
-  'be.c.police.o3': 'صبر کنید: بعد از آن تاریخ خودش ختم می‌شود.', // nieuw, nalezen
-  'be.c.police.w': 'به‌طور کتبی جواب می‌دهید، پیش از تاریخی که در نامه آمده. بعد از آن تاریخ اکثراً دیر است. در justitiehuis اولین مشوره رایگان است.', // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.police.o2': 'یک بار زنگ بزنید و منتظر بمانید تا به شما زنگ بزنند.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o3': 'صبر کنید: بعد از آن تاریخ خودش ختم می‌شود.', // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.w': 'به‌طور کتبی جواب می‌دهید، پیش از تاریخی که در نامه آمده. بعد از آن تاریخ اکثراً دیر است. در justitiehuis اولین مشوره رایگان است.', // nieuw, nalezen // nagelezen AI 15 dec
   // be.l.neighbours and be.l.join, the twins of l.neighbours and l.join (23 November 2026).
-  'be.l.neighbours': "محلهٔ شما", // nieuw, nalezen
-  'be.w.buurt': "محله", // nieuw, nalezen
-  'be.w.buurthuis': "خانهٔ محله (خانه‌ای برای فعالیت‌ها در محلهٔ شما)", // nieuw, nalezen
-  'be.w.straat': "سرک", // nieuw, nalezen
-  'be.w.kennismaken': "آشنا شدن (اولین بار کسی را دیدن)", // nieuw, nalezen
-  'be.w.overlast': "مزاحمت (سر و صدا یا دردسر برای دیگران)", // nieuw, nalezen
-  'be.w.buurvrouw': "همسایه (یک زن)", // nieuw, nalezen
-  'be.s.neighbours.1': "مدت کمی است که در این سرک زندگی می‌کنم.", // nieuw, nalezen
-  'be.s.neighbours.2': "در کتابخانه هالندی تمرین می‌کنم.", // nieuw, nalezen
-  'be.s.neighbours.3': "ببخشید برای مزاحمت.", // nieuw, nalezen
-  'be.c.neighbours.q': "سلام، من همسایهٔ نو شما هستم.", // nieuw, nalezen
-  'be.c.neighbours.a': "از آشنایی با شما خوشحالم! من علی هستم.", // nieuw, nalezen
-  'be.l.join': "مکتب، ورزش و کار داوطلبانه", // nieuw, nalezen
-  'be.w.vrijwilliger': "داوطلب (کسی که بدون معاش کمک می‌کند)", // nieuw, nalezen
-  'be.w.vrijwilligerswerk': "کار داوطلبانه", // nieuw, nalezen
-  'be.w.sportclub': "باشگاه ورزشی", // nieuw, nalezen
-  'be.w.ouderavond': "جلسهٔ والدین (در مکتب)", // nieuw, nalezen
-  'be.w.leraar': "معلم", // nieuw, nalezen
-  'be.w.basisschool': "مکتب ابتدائیه", // nieuw, nalezen
-  'be.s.join.1': "پسرم به مکتب ابتدائیه می‌رود.", // nieuw, nalezen
-  'be.s.join.2': "در یک باشگاه ورزشی فوتبال بازی می‌کنم.", // nieuw, nalezen
-  'be.s.join.3': "روز شنبه کار داوطلبانه می‌کنم.", // nieuw, nalezen
-  'be.c.join.q': "به جلسهٔ والدین می‌آیید؟", // nieuw, nalezen
-  'be.c.join.a': "بلی. می‌خواهم با معلم گپ بزنم.", // nieuw, nalezen
-  'be.c.neighbours': "به همسایه‌های خود سلام بدهید", // nieuw, nalezen
-  'be.c.neighbours.b': "در یک سرک نو آمده‌اید؟ به همسایه‌های خود سلام بدهید و نام خود را بگویید. این کار حل مشکلات را بعداً آسان‌تر می‌کند. شب کار می‌کنید، یا با مردم زیاد زندگی می‌کنید؟ ناوقت شب و در شب آرام باشید. کثافات خود را در روز درست بیرون بگذارید. در کتابخانه و خانهٔ محله اکثراً می‌توانید هالندی تمرین کنید، گاهی مفت.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.neighbours.p': "سلام، من علی هستم. در خانهٔ پهلو زندگی می‌کنم.", // nieuw, nalezen
-  'be.c.neighbours.s': "شما با پنج همکار زندگی می‌کنید. یک همسایه می‌گوید که شب‌ها اکثراً سر و صدا است. چه می‌کنید؟", // nieuw, nalezen
-  'be.c.neighbours.o1': "معذرت بخواهید، و موافقه کنید که آرام باشید.", // nieuw, nalezen
-  'be.c.neighbours.o2': "بگویید که همهٔ شما کار می‌کنید و به استراحت ضرورت دارید.", // nieuw, nalezen
-  'be.c.neighbours.o3': "چیزی نگویید، و دروازه را ببندید.", // nieuw, nalezen
-  'be.c.neighbours.w': "یک گفتگوی خوب در اول، جلوی مشکلات بزرگ‌تر را می‌گیرد. همسایه‌هایی که شما را می‌شناسند اکثراً مهربان‌تر و کمک‌کننده‌تر هستند.", // nieuw, nalezen
-  'be.c.join': "اشتراک کنید: هالندی را زودتر یاد می‌گیرید", // nieuw, nalezen
-  'be.c.join.b': "بیرون از کار، هالندی را از همه زودتر با کار کردن همراه مردم یاد می‌گیرید: ورزش، یک باشگاه، یا کار داوطلبانه. طفل شما به مکتب می‌رود؟ به جلسهٔ والدین بروید، حتی اگر هالندی شما کامل نیست: معلم می‌خواهد شما را ببیند. می‌توانید بخواهید که آهسته هالندی گپ بزنند، یا از یک اپ ترجمه استفاده کنید. کار داوطلبانه در سی‌وی شما هم خوب معلوم می‌شود.", // nieuw, nalezen
-  'be.c.join.p': "کمی آهسته‌تر گپ زده می‌توانید؟", // nieuw, nalezen
-  'be.c.join.s': "شما به جلسهٔ والدین دعوت شده‌اید. هالندی شما هنوز خوب نیست. چه می‌کنید؟", // nieuw, nalezen
-  'be.c.join.o1': "بروید، و از هالندی ساده یا یک اپ استفاده کنید.", // nieuw, nalezen
-  'be.c.join.o2': "نروید: معلم گپ شما را نمی‌فهمد.", // nieuw, nalezen
-  'be.c.join.o3': "یک پیام کوتاه بفرستید که مصروف هستید.", // nieuw, nalezen
-  'be.c.join.w': "معلم می‌خواهد دربارهٔ طفل شما گپ بزند، نه دربارهٔ هالندی شما. آمدن نشان می‌دهد که برای شما مهم است.", // nieuw, nalezen
+  'be.l.neighbours': "محلهٔ شما", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurt': "محله", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurthuis': "خانهٔ محله (خانه‌ای برای فعالیت‌ها در محلهٔ شما)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.straat': "سرک", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.kennismaken': "آشنا شدن (اولین بار کسی را دیدن)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.overlast': "مزاحمت (سر و صدا یا دردسر برای دیگران)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurvrouw': "همسایه (یک زن)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.1': "مدت کمی است که در این سرک زندگی می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.2': "در کتابخانه هالندی تمرین می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.3': "ببخشید برای مزاحمت.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.q': "سلام، من همسایهٔ نو شما هستم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.a': "از آشنایی با شما خوشحالم! من علی هستم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.join': "مکتب، ورزش و کار داوطلبانه", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilliger': "داوطلب (کسی که بدون معاش کمک می‌کند)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilligerswerk': "کار داوطلبانه", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.sportclub': "باشگاه ورزشی", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.ouderavond': "جلسهٔ والدین (در مکتب)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leraar': "معلم", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.basisschool': "مکتب ابتدائیه", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.1': "پسرم به مکتب ابتدائیه می‌رود.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.2': "در یک باشگاه ورزشی فوتبال بازی می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.3': "روز شنبه کار داوطلبانه می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.q': "به جلسهٔ والدین می‌آیید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.a': "بلی. می‌خواهم با معلم گپ بزنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours': "به همسایه‌های خود سلام بدهید", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.b': "در یک سرک نو آمده‌اید؟ به همسایه‌های خود سلام بدهید و نام خود را بگویید. این کار حل مشکلات را بعداً آسان‌تر می‌کند. شب کار می‌کنید، یا با مردم زیاد زندگی می‌کنید؟ ناوقت شام و در شب آرام باشید. کثافات خود را در روز درست بیرون بگذارید. در کتابخانه و خانهٔ محله اکثراً می‌توانید هالندی تمرین کنید، گاهی مفت.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.neighbours.p': "سلام، من علی هستم. در خانهٔ پهلو زندگی می‌کنم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.s': "شما با پنج همکار زندگی می‌کنید. یک همسایه می‌گوید که شب‌ها اکثراً سر و صدا است. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o1': "معذرت بخواهید، و موافقه کنید که آرام باشید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o2': "بگویید که همهٔ شما کار می‌کنید و به استراحت ضرورت دارید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o3': "چیزی نگویید، و دروازه را ببندید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.w': "یک گفتگوی خوب در اول، جلوی مشکلات بزرگ‌تر را می‌گیرد. همسایه‌هایی که شما را می‌شناسند اکثراً مهربان‌تر و کمک‌کننده‌تر هستند.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join': "اشتراک کنید: هالندی را زودتر یاد می‌گیرید", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.b': "بیرون از کار، هالندی را از همه زودتر با کار کردن همراه مردم یاد می‌گیرید: ورزش، یک باشگاه، یا کار داوطلبانه. طفل شما به مکتب می‌رود؟ به جلسهٔ والدین بروید، حتی اگر هالندی شما کامل نیست: معلم می‌خواهد شما را ببیند. می‌توانید بخواهید که آهسته هالندی گپ بزنند، یا از یک اپ ترجمه استفاده کنید. کار داوطلبانه در سی‌وی شما هم خوب معلوم می‌شود.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.p': "کمی آهسته‌تر گپ زده می‌توانید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.s': "شما به جلسهٔ والدین دعوت شده‌اید. هالندی شما هنوز خوب نیست. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o1': "بروید، و از هالندی ساده یا یک اپ استفاده کنید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o2': "نروید: معلم گپ شما را نمی‌فهمد.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o3': "یک پیام کوتاه بفرستید که مصروف هستید.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.w': "معلم می‌خواهد دربارهٔ طفل شما گپ بزند، نه دربارهٔ هالندی شما. آمدن نشان می‌دهد که برای شما مهم است.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {
@@ -1112,86 +1112,86 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-  'be.u.society': "Ka qaybgalka Beljiyam", // nieuw, nalezen
-  'be.l.council': "Gemeente iyo codbixinta", // nieuw, nalezen
-  'be.w.stemmen': "codbixin (codkaaga bixin)", // nieuw, nalezen
-  'be.w.gemeentehuis': "xarunta gemeente (dhismaha dowladda hoose)", // nieuw, nalezen
-  'be.w.gemeenteraad': "golaha gemeente (wuxuu go'aamiyaa arrimaha magaaladaada)", // nieuw, nalezen
-  'be.w.burgemeester': "duqa magaalada", // nieuw, nalezen
-  'be.w.oproepingsbrief': "warqadda codbixinta (waxay sheegaysaa halka iyo goorta aad codaynayso)", // nieuw, nalezen
-  'be.w.opkomstplicht': "waajibka inaad u tagto codbixinta", // nieuw, nalezen
-  'be.s.council.1': "Waan guurayaa. Cinwaankayga cusub ayaan siinayaa gemeente.", // nieuw, nalezen
-  'be.s.council.2': "Ma u codayn karaa golaha gemeente?", // nieuw, nalezen
-  'be.s.council.3': "Warqaddaydii codbixinta ayaa boostada ku timid.", // nieuw, nalezen
-  'be.c.council.q': "Axadda ma u tegaysaa codbixinta?", // nieuw, nalezen
-  'be.c.council.a': "Haa. Waxaan haystaa warqaddayda codbixinta iyo kaarkayga aqoonsiga.", // nieuw, nalezen
-  'be.l.police': "Booliiska, diidmada iyo xuquuqdaada", // nieuw, nalezen
-  'be.w.wijkagent': "askariga booliiska ee xaafaddaada", // nieuw, nalezen
-  'be.w.identiteitskaart': "kaarka aqoonsiga (eID)", // nieuw, nalezen
-  'be.w.boete': "ganaaxa (lacag aad ciqaab ahaan u bixinayso)", // nieuw, nalezen
-  'be.w.bezwaar': "diidmada (waxaad qoraal ku sheegaysaa inaadan oggolayn)", // nieuw, nalezen
-  'be.w.advocaat': "qareenka", // nieuw, nalezen
-  'be.w.recht': "xaqa (waxa sharcigu sheegayo inaad samayn karto ama heli karto)", // nieuw, nalezen
-  'be.s.police.1': "Had iyo jeer kaarkayga aqoonsiga ayaan sitaa.", // nieuw, nalezen
-  'be.s.police.2': "Waxaan rabaa inaan diidmo gudbiyo.", // nieuw, nalezen
-  'be.s.police.3': "Marka hore waxaan rabaa inaan la hadlo qareen.", // nieuw, nalezen
-  'be.c.police.q': "Ma arki karaa kaarkaaga aqoonsiga?", // nieuw, nalezen
-  'be.c.police.a': "Haa, waa kan. Maxaa socda?", // nieuw, nalezen
-  'be.c.council': "Gemeente, iyo cidda codayn karta", // nieuw, nalezen
-  'be.c.council.b': "Gemeente ayaa haysa cinwaankaaga, waxayna ku siisaa kaarkaaga aqoonsiga. Ma guuraysaa? U sheeg gemeente ee gurigaaga cusub 8 maalmood oo shaqo gudahood. Markaas wijkagent (askariga booliiska ee xaafadda) ayaa imanaya si uu u hubiyo inaad halkaas deggan tahay. Mar kasta oo 6 sannadood ah waxaa jira doorasho golaha gemeente (gemeenteraad). Dadka ka yimid waddan kale oo EU ah way u codayn karaan, dadka ka yimid meel ka baxsan EU-na waxay codayn karaan 5 sannadood oo joogitaan sharci ah kadib. Marka hore waxaad gemeente iskaga diiwaangelisaa codbixiye ahaan. Flanders kuma khasbana inaad u codayso gemeenteraad. Doorashooyinka federaalka, Flanders iyo Yurub, reer Beljiyamku waa inay u tagaan codbixinta (opkomstplicht). Waxaad helaysaa warqad (oproepingsbrief): la imow iyo kaarkaaga aqoonsiga. Ma hubtid? Weydii gemeente.", // nieuw, nalezen
-  'be.c.council.p': "Ma u codayn karaa gemeenteraad? Ma waajib baa inaan marka hore is diiwaangeliyo?", // nieuw, nalezen
-  'be.c.council.s': "Waxaad ka timid Marooko, lix sano ayaadna si sharci ah ugu nooshahay Gent. Ma tihid muwaadin Beljiyam ah. Dhawaan waxaa jira doorasho gemeenteraad. Waa maxay runta?", // nieuw, nalezen
-  'be.c.council.o1': "Waad codayn kartaa, kadib markaad gemeente iska diiwaangeliso.", // nieuw, nalezen
-  'be.c.council.o2': "Sidoo kale waad u codayn kartaa baarlamaanka federaalka.", // nieuw, nalezen
-  'be.c.council.o3': "Baasaboor Beljiyam la'aantii gabi ahaanba ma codayn kartid.", // nieuw, nalezen
-  'be.c.council.w': "5 sannadood oo joogitaan sharci ah kadib, waad u codayn kartaa gemeenteraad. Marka hore waa inaad iska diiwaangelisaa codbixiye ahaan. Baarlamaanka federaalka waxaad u baahan tahay dhalashada Beljiyam.", // nieuw, nalezen
-  'be.c.police': "Kaarkaaga aqoonsiga iyo xuquuqdaada", // nieuw, nalezen
-  'be.c.police.b': "Marka aad 15 jirsato, waa inaad had iyo jeer sitaa kaarkaaga aqoonsiga (ama kaarka deganaanshaha), oo aad tustaa marka booliisku weydiiyo. Ma heshay warqad uu ku jiro go'aan aadan oggolayn, tusaale ahaan ganaax ka yimid gemeente? Markaas waxaad ku jawaabi kartaa qoraal (bezwaar maken). Warqaddu waxay sheegaysaa sida, iyo ilaa goorma. Samee ka hor taariikhdaas. Qof walba waa u siman yahay sharciga hortiisa. Booliisku ma rabaa inuu ku su'aalo? Markaas marka hore waxaad la hadli kartaa qareen. Talada ugu horreysa ee qareen waa bilaash, gudaha justitiehuis. Takoor? Unia ayaa ku caawin karta.", // nieuw, nalezen
-  'be.c.police.p': "Go'aankan ma oggoli. Diidmo ayaan gudbinayaa.", // nieuw, nalezen
-  'be.c.police.s': "Gemeente ayaa warqad kuugu soo dirtay ganaax. Waxaad u malaynaysaa inaanu sax ahayn. Warqaddu waxay bixisaa taariikh aad ku jawaabto. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.police.o1': "Qoraal ku jawaab, ka hor taariikhda warqadda ku qoran.", // nieuw, nalezen
-  'be.c.police.o2': "Hal mar wac, oo sug ilaa ay dib kuu soo wacaan.", // nieuw, nalezen
-  'be.c.police.o3': "Sug: taariikhdaas kadib, iskeed ayay u joogsanaysaa.", // nieuw, nalezen
-  'be.c.police.w': "Qoraal ayaad ku jawaabtaa, ka hor taariikhda warqadda ku qoran. Taariikhdaas kadib, inta badan waa goor dambe. Justitiehuis ayaa ku siin kara talo hore oo bilaash ah.", // nieuw, nalezen
+  'be.u.society': "Ka qaybgalka Beljiyam", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.council': "Gemeente iyo codbixinta", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.stemmen': "codbixin (codkaaga bixin)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeentehuis': "xarunta gemeente (dhismaha dowladda hoose)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.gemeenteraad': "golaha gemeente (wuxuu go'aamiyaa arrimaha magaaladaada)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.burgemeester': "duqa magaalada", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.oproepingsbrief': "warqadda codbixinta (waxay sheegaysaa halka iyo goorta aad codaynayso)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.opkomstplicht': "waajibka inaad u tagto codbixinta", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.1': "Waan guurayaa. Cinwaankayga cusub ayaan siinayaa gemeente.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.2': "Ma u codayn karaa golaha gemeente?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.council.3': "Warqaddaydii codbixinta ayaa boostada ku timid.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.q': "Axadda ma u tegaysaa codbixinta?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.a': "Haa. Waxaan haystaa warqaddayda codbixinta iyo kaarkayga aqoonsiga.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.police': "Booliiska, diidmada iyo xuquuqdaada", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.wijkagent': "askariga booliiska ee xaafaddaada", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.identiteitskaart': "kaarka aqoonsiga (eID)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.boete': "ganaaxa (lacag aad ciqaab ahaan u bixinayso)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.bezwaar': "diidmada (waxaad qoraal ku sheegaysaa inaadan oggolayn)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.advocaat': "qareenka", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.recht': "xaqa (waxa sharcigu sheegayo inaad samayn karto ama heli karto)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.1': "Had iyo jeer kaarkayga aqoonsiga ayaan sitaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.2': "Waxaan rabaa inaan diidmo gudbiyo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.police.3': "Marka hore waxaan rabaa inaan la hadlo qareen.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.q': "Ma arki karaa kaarkaaga aqoonsiga?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.a': "Haa, waa kan. Maxaa socda?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council': "Gemeente, iyo cidda codayn karta", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.b': "Gemeente ayaa haysa cinwaankaaga, waxayna ku siisaa kaarkaaga aqoonsiga. Ma guuraysaa? U sheeg gemeente ee gurigaaga cusub 8 maalmood oo shaqo gudahood. Markaas wijkagent (askariga booliiska ee xaafadda) ayaa imanaya si uu u hubiyo inaad halkaas deggan tahay. Mar kasta oo 6 sannadood ah waxaa jira doorasho golaha gemeente (gemeenteraad). Dadka ka yimid waddan kale oo EU ah way u codayn karaan, dadka ka yimid meel ka baxsan EU-na waxay codayn karaan 5 sannadood oo joogitaan sharci ah kadib. Marka hore waxaad gemeente iskaga diiwaangelisaa codbixiye ahaan. Flanders kuma khasbana inaad u codayso gemeenteraad. Doorashooyinka federaalka, Flanders iyo Yurub, reer Beljiyamku waa inay u tagaan codbixinta (opkomstplicht). Waxaad helaysaa warqad (oproepingsbrief): la imow iyo kaarkaaga aqoonsiga. Ma hubtid? Weydii gemeente.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.p': "Ma u codayn karaa gemeenteraad? Ma waajib baa inaan marka hore is diiwaangeliyo?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.s': "Waxaad ka timid Marooko, lix sano ayaadna si sharci ah ugu nooshahay Gent. Ma tihid muwaadin Beljiyam ah. Dhawaan waxaa jira doorasho gemeenteraad. Waa maxay runta?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o1': "Waad codayn kartaa, kadib markaad gemeente iska diiwaangeliso.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o2': "Sidoo kale waad u codayn kartaa baarlamaanka federaalka.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.o3': "Baasaboor Beljiyam la'aantii gabi ahaanba ma codayn kartid.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.council.w': "5 sannadood oo joogitaan sharci ah kadib, waad u codayn kartaa gemeenteraad. Marka hore waa inaad iska diiwaangelisaa codbixiye ahaan. Baarlamaanka federaalka waxaad u baahan tahay dhalashada Beljiyam.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police': "Kaarkaaga aqoonsiga iyo xuquuqdaada", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.b': "Marka aad 15 jirsato, waa inaad had iyo jeer sitaa kaarkaaga aqoonsiga (ama kaarka deganaanshaha), oo aad tustaa marka booliisku weydiiyo. Ma heshay warqad uu ku jiro go'aan aadan oggolayn, tusaale ahaan ganaax ka yimid gemeente? Markaas waxaad ku jawaabi kartaa qoraal (bezwaar maken). Warqaddu waxay sheegaysaa sida, iyo ilaa goorma. Samee ka hor taariikhdaas. Qof walba waa u siman yahay sharciga hortiisa. Booliisku ma rabaa inuu ku su'aalo? Markaas marka hore waxaad la hadli kartaa qareen. Talada ugu horreysa ee qareen waa bilaash, gudaha justitiehuis. Takoor? Unia ayaa ku caawin karta.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.p': "Go'aankan ma oggoli. Diidmo ayaan gudbinayaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.s': "Gemeente ayaa warqad kuugu soo dirtay ganaax. Waxaad u malaynaysaa inaanu sax ahayn. Warqaddu waxay bixisaa taariikh aad ku jawaabto. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o1': "Qoraal ku jawaab, ka hor taariikhda warqadda ku qoran.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o2': "Hal mar wac, oo sug ilaa ay dib kuu soo wacaan.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.o3': "Sug: taariikhdaas kadib, iskeed ayay u joogsanaysaa.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.police.w': "Qoraal ayaad ku jawaabtaa, ka hor taariikhda warqadda ku qoran. Taariikhdaas kadib, inta badan waa goor dambe. Justitiehuis ayaa ku siin kara talo koowaad oo bilaash ah.", // nieuw, nalezen (AI-correctie 15 dec 2026)
   // be.l.neighbours and be.l.join, the twins of l.neighbours and l.join (23 November 2026).
-  'be.l.neighbours': "Xaafaddaada", // nieuw, nalezen
-  'be.w.buurt': "xaafadda", // nieuw, nalezen
-  'be.w.buurthuis': "xarunta xaafadda (guri hawlaha xaafaddaada loogu talagalay)", // nieuw, nalezen
-  'be.w.straat': "waddada", // nieuw, nalezen
-  'be.w.kennismaken': "is-barasho (qof markii ugu horreysay la kulmid)", // nieuw, nalezen
-  'be.w.overlast': "dhibaatada (buuq ama qas dadka kale u keena)", // nieuw, nalezen
-  'be.w.buurvrouw': "deriska (haweeney)", // nieuw, nalezen
-  'be.s.neighbours.1': "Waqti yar ayaan ku noolaa waddadan.", // nieuw, nalezen
-  'be.s.neighbours.2': "Maktabadda ayaan ku tababartaa Af-Holandiiska.", // nieuw, nalezen
-  'be.s.neighbours.3': "Waan ka xumahay dhibaatada.", // nieuw, nalezen
-  'be.c.neighbours.q': "Salaan, waxaan ahay deriskaaga cusub.", // nieuw, nalezen
-  'be.c.neighbours.a': "Ku faraxsanahay inaan ku barto! Waxaan ahay Ali.", // nieuw, nalezen
-  'be.l.join': "Dugsiga, ciyaaraha iyo tabarucaadda", // nieuw, nalezen
-  'be.w.vrijwilliger': "tabaruceha (qof caawiya isagoo aan lacag qaadan)", // nieuw, nalezen
-  'be.w.vrijwilligerswerk': "shaqada tabarucaadda", // nieuw, nalezen
-  'be.w.sportclub': "naadiga ciyaaraha", // nieuw, nalezen
-  'be.w.ouderavond': "habeenka waalidiinta (dugsiga)", // nieuw, nalezen
-  'be.w.leraar': "macallinka", // nieuw, nalezen
-  'be.w.basisschool': "dugsiga hoose", // nieuw, nalezen
-  'be.s.join.1': "Wiilkaygu wuxuu dhigtaa dugsiga hoose.", // nieuw, nalezen
-  'be.s.join.2': "Kubadda cagta ayaan ka ciyaaraa naadi ciyaareed.", // nieuw, nalezen
-  'be.s.join.3': "Sabtida waxaan qabtaa shaqo tabarucaad ah.", // nieuw, nalezen
-  'be.c.join.q': "Ma imanaysaa habeenka waalidiinta?", // nieuw, nalezen
-  'be.c.join.a': "Haa. Waxaan jeclaan lahaa inaan la hadlo macallinka.", // nieuw, nalezen
-  'be.c.neighbours': "Salaan deriskaaga", // nieuw, nalezen
-  'be.c.neighbours.b': "Ma ku cusub tahay waddo? Salaan deriskaaga oo u sheeg magacaaga. Taasi waxay goor dambe fududaysaa xallinta dhibaatooyinka. Ma habeenkii ayaad shaqaysaa, mise dad badan ayaad la nooshahay? Aamus fiidka dambe iyo habeenkii. Qashinkaaga bannaanka dhig maalinta saxda ah. Maktabadda iyo xarunta xaafadda badanaa waxaad ku tababaran kartaa Af-Holandiiska, mararka qaarkood bilaash.", // nieuw, nalezen
-  'be.c.neighbours.p': "Salaan, waxaan ahay Ali. Waxaan ku noolahay guriga ku xiga.", // nieuw, nalezen (AI-correctie 28 nov 2026)
-  'be.c.neighbours.s': "Waxaad la nooshahay shan saaxiib shaqo. Deris ayaa yiri habeenkii badanaa waa buuq. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.neighbours.o1': "Raali gelin bixi, oo ku heshiiya inaad aamusaysaan.", // nieuw, nalezen
-  'be.c.neighbours.o2': "Dheh dhammaantiin waad shaqaysaan oo waxaad u baahan tihiin nasasho.", // nieuw, nalezen
-  'be.c.neighbours.o3': "Waxba ha odhan, oo albaabka xir.", // nieuw, nalezen
-  'be.c.neighbours.w': "Wada-hadal wanaagsan oo goor hore ah ayaa joojiya dhibaatooyin waaweyn. Deriska ku yaqaan badanaa way ka saaxiibtinimo iyo caawimaad badan yihiin.", // nieuw, nalezen
-  'be.c.join': "Ka qayb qaado: Af-Holandiiska si dhakhso ah ayaad u baranaysaa", // nieuw, nalezen
-  'be.c.join.b': "Shaqada dibaddeeda, Af-Holandiiska waxaad sida ugu dhakhsaha badan u barataa adigoo dad wax la qabanaya: ciyaaraha, naadi, ama shaqo tabarucaad ah. Ilmahaagu ma dugsi buu dhigtaa? Aad habeenka waalidiinta, xitaa haddii Af-Holandiiskaagu aanu dhammaystirnayn: macallinku wuxuu rabaa inuu ku barto. Waxaad codsan kartaa Af-Holandiis tartiib ah, ama isticmaal app turjumaad. Shaqada tabarucaaddu sidoo kale si fiican ayay ugu muuqataa CV-gaaga.", // nieuw, nalezen
-  'be.c.join.p': "Ma ii hadli kartaa wax yar oo tartiib ah?", // nieuw, nalezen
-  'be.c.join.s': "Waxaa lagugu casuumay habeenka waalidiinta. Af-Holandiiskaagu weli ma fiicna. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.join.o1': "Aad, oo isticmaal Af-Holandiis fudud ama app.", // nieuw, nalezen
-  'be.c.join.o2': "Ha aadin: macallinku ku fahmi maayo.", // nieuw, nalezen
-  'be.c.join.o3': "Dir fariin gaaban oo ah inaad mashquul tahay.", // nieuw, nalezen
-  'be.c.join.w': "Macallinku wuxuu rabaa inuu kaala hadlo ilmahaaga, ma aha Af-Holandiiskaaga. Imaatinkaagu wuxuu muujinayaa inaad dan ka leedahay.", // nieuw, nalezen
+  'be.l.neighbours': "Xaafaddaada", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurt': "xaafadda", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurthuis': "xarunta xaafadda (guri hawlaha xaafaddaada loogu talagalay)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.straat': "waddada", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.kennismaken': "is-barasho (qof markii ugu horreysay la kulmid)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.overlast': "dhibaatada (buuq ama qas dadka kale u keena)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.buurvrouw': "deriska (haweeney)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.1': "Waqti yar ayaan ku noolahay waddadan.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.s.neighbours.2': "Maktabadda ayaan ku tababartaa Af-Holandiiska.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.neighbours.3': "Waan ka xumahay dhibaatada.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.q': "Salaan, waxaan ahay deriskaaga cusub.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.a': "Ku faraxsanahay inaan ku barto! Waxaan ahay Ali.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.l.join': "Dugsiga, ciyaaraha iyo tabarucaadda", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilliger': "tabaruceha (qof caawiya isagoo aan lacag qaadan)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.vrijwilligerswerk': "shaqada tabarucaadda", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.sportclub': "naadiga ciyaaraha", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.ouderavond': "habeenka waalidiinta (dugsiga)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.leraar': "macallinka", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.basisschool': "dugsiga hoose", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.1': "Wiilkaygu wuxuu dhigtaa dugsiga hoose.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.2': "Kubadda cagta ayaan ka ciyaaraa naadi ciyaareed.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.join.3': "Sabtida waxaan qabtaa shaqo tabarucaad ah.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.q': "Ma imanaysaa habeenka waalidiinta?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.a': "Haa. Waxaan jeclaan lahaa inaan la hadlo macallinka.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours': "Salaan deriskaaga", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.b': "Ma ku cusub tahay waddo? Salaan deriskaaga oo u sheeg magacaaga. Taasi waxay goor dambe fududaysaa xallinta dhibaatooyinka. Ma habeenkii ayaad shaqaysaa, mise dad badan ayaad la nooshahay? Aamus fiidka dambe iyo habeenkii. Qashinkaaga bannaanka dhig maalinta saxda ah. Maktabadda iyo xarunta xaafadda badanaa waxaad ku tababaran kartaa Af-Holandiiska, mararka qaarkood bilaash.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.p': "Salaan, waxaan ahay Ali. Waxaan ku noolahay guriga ku xiga.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.s': "Waxaad la nooshahay shan saaxiib shaqo. Deris ayaa yiri habeenkii badanaa waa buuq. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o1': "Raalli-gelin bixi, oo ku heshii inaad aamusnaato.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+  'be.c.neighbours.o2': "Dheh dhammaantiin waad shaqaysaan oo waxaad u baahan tihiin nasasho.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.o3': "Waxba ha odhan, oo albaabka xir.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.neighbours.w': "Wada-hadal wanaagsan oo goor hore ah ayaa joojiya dhibaatooyin waaweyn. Deriska ku yaqaan badanaa way ka saaxiibtinimo iyo caawimaad badan yihiin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join': "Ka qayb qaado: Af-Holandiiska si dhakhso ah ayaad u baranaysaa", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.b': "Shaqada dibaddeeda, Af-Holandiiska waxaad sida ugu dhakhsaha badan u barataa adigoo dad wax la qabanaya: ciyaaraha, naadi, ama shaqo tabarucaad ah. Ilmahaagu ma dugsi buu dhigtaa? Aad habeenka waalidiinta, xitaa haddii Af-Holandiiskaagu aanu dhammaystirnayn: macallinku wuxuu rabaa inuu ku barto. Waxaad codsan kartaa Af-Holandiis tartiib ah, ama isticmaal app turjumaad. Shaqada tabarucaaddu sidoo kale si fiican ayay ugu muuqataa CV-gaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.p': "Ma ii hadli kartaa wax yar oo tartiib ah?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.s': "Waxaa lagugu casuumay habeenka waalidiinta. Af-Holandiiskaagu weli ma fiicna. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o1': "Aad, oo isticmaal Af-Holandiis fudud ama app.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o2': "Ha aadin: macallinku ku fahmi maayo.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.o3': "Dir fariin gaaban oo ah inaad mashquul tahay.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.join.w': "Macallinku wuxuu rabaa inuu kaala hadlo ilmahaaga, ma aha Af-Holandiiskaaga. Imaatinkaagu wuxuu muujinayaa inaad dan ka leedahay.", // nieuw, nalezen // nagelezen AI 15 dec
 };

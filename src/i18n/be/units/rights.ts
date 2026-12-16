@@ -37,18 +37,18 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-  'be.w.arbowet': "ሕጊ ድሕንነትን ጥዕናን ኣብ ስራሕ (Welzijnswet)", // nieuw, nalezen
-  'be.w.arbeidsinspectie': "ምርመራ ስራሕ (ሕግታት ስራሕ ይቆጻጸር)", // nieuw, nalezen
-  'be.s.health.3': "ናብ ምርመራ ስራሕ እሕብሮ።", // nieuw, nalezen
-  'be.w.juridischloket': "justitiehuis (ናይ መጀመርታ ናጻ ሕጋዊ ምኽሪ)", // nieuw, nalezen
+  'be.w.arbowet': "ሕጊ ድሕንነትን ጥዕናን ኣብ ስራሕ (Welzijnswet)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.arbeidsinspectie': "ምርመራ ስራሕ (ሕግታት ስራሕ ይቆጻጸር)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.health.3': "ናብ ምርመራ ስራሕ እሕብሮ።", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.juridischloket': "justitiehuis (ናይ መጀመርታ ናጻ ሕጋዊ ምኽሪ)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health': 'ዕረፍትን ሰዓታት ስራሕን',
-  'be.c.health.b': end("ሕጊ ድሕንነትኩምን ጥዕናኹምን ኣብ ስራሕ ይሕሉ (Welzijnswet)። ካብ 6 ሰዓት ንላዕሊ ትሰርሑ ዶ? ሽዑ ዕረፍቲ ኣለኩም። ዘርፍኹም ካልእ ሕጊ እንተ ዘይብሉ፡ እቲ ዕረፍቲ እንተ ወሓደ 15 ደቒቕ እዩ። ልሙድ ኣብ መዓልቲ እንተ በዝሐ 8 ሰዓት፡ ኣብ ሰሙን ድማ ብማእከላይ 38 ሰዓት ትሰርሑ። ዘርፍኹም ካልእ ሕግታት ክህልዎ ይኽእል። ኣስራሒ ናይ መከላኸሊ ናውቲ፡ ከም ሳእኒ ድሕንነት ወይ ጓንቲ፡ ብናጻ ክህበኩም ኣለዎ። ዘይውሑስ ስራሕ? ናብ Toezicht op het Welzijn op het Werk ሓብሩ። ኣዝዩ ነዊሕ ሰዓታት ወይ ኣዝዩ ውሑድ ደሞዝ? ናብ Toezicht op de Sociale Wetten ሓብሩ። ስምኩም ምስጢር ኮይኑ ይጸንሕ።", tiBase, 'advice'), // nieuw, nalezen
+  'be.c.health.b': end("ሕጊ ድሕንነትኩምን ጥዕናኹምን ኣብ ስራሕ ይሕሉ (Welzijnswet)። ካብ 6 ሰዓት ንላዕሊ ትሰርሑ ዶ? ሽዑ ዕረፍቲ ኣለኩም። ዘርፍኹም ካልእ ሕጊ እንተ ዘይብሉ፡ እቲ ዕረፍቲ እንተ ወሓደ 15 ደቒቕ እዩ። ልሙድ ኣብ መዓልቲ እንተ በዝሐ 8 ሰዓት፡ ኣብ ሰሙን ድማ ብማእከላይ 38 ሰዓት ትሰርሑ። ዘርፍኹም ካልእ ሕግታት ክህልዎ ይኽእል። ኣስራሒ ናይ መከላኸሊ ናውቲ፡ ከም ሳእኒ ድሕንነት ወይ ጓንቲ፡ ብናጻ ክህበኩም ኣለዎ። ዘይውሑስ ስራሕ? ናብ Toezicht op het Welzijn op het Werk ሓብሩ። ኣዝዩ ነዊሕ ሰዓታት ወይ ኣዝዩ ውሑድ ደሞዝ? ናብ Toezicht op de Sociale Wetten ሓብሩ። ስምኩም ምስጢር ኮይኑ ይጸንሕ።", tiBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.p': 'ገና ዕረፍቲ ኣይወሰድኩን።',
-  'be.c.health.s': "ብዘይ ዕረፍቲ 7 ሰዓት ሰሪሕኩም። ተቖጻጻሪኹም ክትቕጽሉ ይሓተኩም። እንታይ ትገብሩ?", // nieuw, nalezen
+  'be.c.health.s': "ብዘይ ዕረፍቲ 7 ሰዓት ሰሪሕኩም። ተቖጻጻሪኹም ክትቕጽሉ ይሓተኩም። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.o1': { m: 'ሕጂ ዕረፍትኻ ከም ዘድልየካ ንገር።', f: 'ሕጂ ዕረፍትኺ ከም ዘድልየኪ ንገሪ።', x: 'ሕጂ ዕረፍትኹም ከም ዘድልየኩም ንገሩ።' },
   'be.c.health.o2': { m: 'ቀጽል፡ ደሓር ድማ ዝነውሐ ዕረፍቲ ውሰድ።', f: 'ቀጽሊ፡ ደሓር ድማ ዝነውሐ ዕረፍቲ ውሰዲ።', x: 'ቀጽሉ፡ ደሓር ድማ ዝነውሐ ዕረፍቲ ውሰዱ።' },
   'be.c.health.o3': { m: 'ቃል ከይበልካ ስራሕ ገዲፍካ ናብ ገዛ ኪድ።', f: 'ቃል ከይበልኪ ስራሕ ገዲፍኪ ናብ ገዛ ኪዲ።', x: 'ቃል ከይበልኩም ስራሕ ገዲፍኩም ናብ ገዛ ኪዱ።' },
-  'be.c.health.w': "ካብ 6 ሰዓት ንላዕሊ ክትሰርሑ ከለኹም፡ ዕረፍቲ ሕጊ እዩ፡ ውዕለት ኣይኮነን። ዕረፍቲ ብውሑስ መንገዲ ክትሰርሑ እውን ይሕግዘኩም።", // nieuw, nalezen
+  'be.c.health.w': "ካብ 6 ሰዓት ንላዕሊ ክትሰርሑ ከለኹም፡ ዕረፍቲ ሕጊ እዩ፡ ውዕለት ኣይኮነን። ዕረፍቲ ብውሑስ መንገዲ ክትሰርሑ እውን ይሕግዘኩም።", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights': 'ኣድልዎን ካብ ስራሕ ምስጓግን',
   'be.c.rights.b': end("ኣብ ስራሕ ኣድልዎ ክልኩል እዩ፡ ንኣብነት ብሰንኪ መበቆል፡ ሃይማኖት፡ ጾታ፡ ዕድመ ወይ ስንክልና። ናብ Unia ብናጻ ክትሕብሩ ትኽእሉ። ንፍላማዊ ኣገልግሎታት፡ ከም VDAB፡ ናብ Vlaams Mensenrechteninstituut ትኸዱ። ኣስራሒ ውዕልኩም ከቋርጽ ይኽእል፡ ግን ግዜ ምሕባር (opzegtermijn) ክህበኩም ወይ ደሞዝ ናይቲ ግዜ ክኸፍለኩም (opzegvergoeding) ኣለዎ። መብዛሕትኡ ግዜ ምኽንያታት ብዝተመዝገበ ደብዳቤ ክትሓቱ ትኽእሉ። ስራሕኩም ምስ ተወደአ C4 ትረኽቡ፡ ንሓገዝ ስራሕ ኣልቦነት የድልየኩም። ብዛዕባ ካብ ስራሕ ምስጓግኩም ዘይተረደኣኩም ወረቐት ኣይትፈርሙ። መጀመርታ ካብ ማሕበር ሰራሕተኛታት (ABVV፡ ACV ወይ ACLVB)፡ ካብ ወኪል ማሕበር ኣብ ስራሕ (syndicale afgevaardigde) ወይ ካብ justitiehuis ሓገዝ ሕተቱ።", tiBase, 'abuse'), // nieuw, nalezen // nagelezen AI ronde 3
   'be.c.rights.p': 'ቅድም ምኽሪ ክሓትት እደሊ።',
@@ -60,49 +60,49 @@ export const ti: Gloss = {
 };
 
 export const fa: Gloss = {
-  'be.w.arbowet': "قانون ایمنی و سلامت در کار (Welzijnswet)", // nieuw, nalezen
-  'be.w.arbeidsinspectie': "بازرسی کار (قانون‌های محل کار را کنترل می‌کند)", // nieuw, nalezen
-  'be.s.health.3': "آن را به بازرسی کار گزارش می‌دهم.", // nieuw, nalezen
-  'be.w.juridischloket': "justitiehuis (اولین مشاورهٔ حقوقی رایگان)", // nieuw, nalezen
+  'be.w.arbowet': "قانون ایمنی و سلامت در کار (Welzijnswet)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.arbeidsinspectie': "بازرسی کار (قانون‌های محل کار را کنترل می‌کند)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.health.3': "آن را به بازرسی کار گزارش می‌دهم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.juridischloket': "justitiehuis (اولین مشاورهٔ حقوقی رایگان)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health': 'استراحت و ساعت‌های کار',
-  'be.c.health.b': end("قانون از ایمنی و سلامت تو در کار محافظت می‌کند (Welzijnswet). بیشتر از ۶ ساعت کار می‌کنی؟ پس حق استراحت داری. اگر رشتهٔ کاری‌ات قانون دیگری ندارد، استراحت دست‌کم ۱۵ دقیقه است. معمولاً حداکثر ۸ ساعت در روز و به‌طور میانگین ۳۸ ساعت در هفته کار می‌کنی. رشتهٔ کاری‌ات می‌تواند قانون‌های دیگری داشته باشد. کارفرما باید وسایل ایمنی، مثل کفش ایمنی یا دستکش، را رایگان به تو بدهد. کار ناامن؟ به Toezicht op het Welzijn op het Werk گزارش بده. ساعت‌های خیلی طولانی یا دستمزد خیلی کم؟ به Toezicht op de Sociale Wetten گزارش بده. نامت مخفی می‌ماند.", faBase, 'advice'), // nieuw, nalezen
+  'be.c.health.b': end("قانون از ایمنی و سلامت تو در کار محافظت می‌کند (Welzijnswet). بیشتر از ۶ ساعت کار می‌کنی؟ پس حق استراحت داری. اگر رشتهٔ کاری‌ات قانون دیگری ندارد، استراحت دست‌کم ۱۵ دقیقه است. معمولاً حداکثر ۸ ساعت در روز و به‌طور میانگین ۳۸ ساعت در هفته کار می‌کنی. رشتهٔ کاری‌ات می‌تواند قانون‌های دیگری داشته باشد. کارفرما باید وسایل ایمنی، مثل کفش ایمنی یا دستکش، را رایگان به تو بدهد. کار ناامن؟ به Toezicht op het Welzijn op het Werk گزارش بده. ساعت‌های خیلی طولانی یا دستمزد خیلی کم؟ به Toezicht op de Sociale Wetten گزارش بده. نامت مخفی می‌ماند.", faBase, 'advice'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.p': 'من هنوز استراحت نکرده‌ام.',
-  'be.c.health.s': "۷ ساعت بدون استراحت کار کرده‌ای. سرپرستت از تو می‌خواهد ادامه بدهی. چه کار می‌کنی؟", // nieuw, nalezen
+  'be.c.health.s': "۷ ساعت بدون استراحت کار کرده‌ای. سرپرستت از تو می‌خواهد ادامه بدهی. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.o1': 'بگو که الان به استراحتت نیاز داری.',
   'be.c.health.o2': 'ادامه بده، و بعداً استراحت طولانی‌تری بکن.',
   'be.c.health.o3': 'بدون یک کلمه کار را ول کن و برو خانه.',
-  'be.c.health.w': "وقتی بیشتر از ۶ ساعت کار می‌کنی، استراحت قانون است، نه لطف. استراحت به تو کمک می‌کند ایمن کار کنی.", // nieuw, nalezen
+  'be.c.health.w': "وقتی بیشتر از ۶ ساعت کار می‌کنی، استراحت قانون است، نه لطف. استراحت به تو کمک می‌کند ایمن کار کنی.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights': 'تبعیض و اخراج',
-  'be.c.rights.b': end("تبعیض در کار ممنوع است، مثلاً به خاطر اصل و نسب، دین، جنسیت، سن یا معلولیت. می‌توانی آن را رایگان به Unia گزارش بدهی. برای اداره‌های فلاندری، مثل VDAB، به Vlaams Mensenrechteninstituut مراجعه می‌کنی. کارفرما می‌تواند قراردادت را تمام کند، اما باید به تو مهلت پیش‌آگهی (opzegtermijn) بدهد یا دستمزد آن مدت را بپردازد (opzegvergoeding). اغلب می‌توانی با نامهٔ سفارشی دلیل‌ها را بپرسی. وقتی کارت تمام می‌شود، یک C4 می‌گیری: برای کمک‌هزینهٔ بیکاری به آن نیاز داری. کاغذی دربارهٔ اخراجت را که نمی‌فهمی امضا نکن. اول از اتحادیهٔ کارگری (ABVV، ACV یا ACLVB)، نمایندهٔ اتحادیه در محل کار (syndicale afgevaardigde) یا justitiehuis کمک بخواه.", faBase, 'abuse'), // nieuw, nalezen
+  'be.c.rights.b': end("تبعیض در کار ممنوع است، مثلاً به خاطر اصل و نسب، دین، جنسیت، سن یا معلولیت. می‌توانی آن را رایگان به Unia گزارش بدهی. برای اداره‌های فلاندری، مثل VDAB، به Vlaams Mensenrechteninstituut مراجعه می‌کنی. کارفرما می‌تواند قراردادت را تمام کند، اما باید به تو مهلت پیش‌آگهی (opzegtermijn) بدهد یا دستمزد آن مدت را بپردازد (opzegvergoeding). اغلب می‌توانی با نامهٔ سفارشی دلیل‌ها را بپرسی. وقتی کارت تمام می‌شود، یک C4 می‌گیری: برای کمک‌هزینهٔ بیکاری به آن نیاز داری. کاغذی دربارهٔ اخراجت را که نمی‌فهمی امضا نکن. اول از اتحادیهٔ کارگری (ABVV، ACV یا ACLVB)، نمایندهٔ اتحادیه در محل کار (syndicale afgevaardigde) یا justitiehuis کمک بخواه.", faBase, 'abuse'), // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights.p': 'می‌خواهم اول مشورت بگیرم.',
-  'be.c.rights.s': 'رئیست کاغذی به تو می‌دهد: «امروز امضا کن، بعد با توافق می‌روی». خوب متوجهش نمی‌شوی. چه کار می‌کنی؟', // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.rights.s': 'رئیست کاغذی به تو می‌دهد: «امروز امضا کن، بعد با توافق می‌روی». خوب متوجهش نمی‌شوی. چه کار می‌کنی؟', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights.o1': 'هنوز امضا نکن. وقت بخواه و اول مشورت بگیر.',
   'be.c.rights.o2': 'امضایش کن، چون رئیس می‌گوید مشکلی نیست.',
   'be.c.rights.o3': 'کاغذ را کنار بگذار و هیچ‌وقت درباره‌اش حرف نزن.',
-  'be.c.rights.w': "اگر امضا کنی، ممکن است حق‌هایی را از دست بدهی: مثلاً مهلت پیش‌آگهی‌ات، و برای مدتی کمک‌هزینهٔ بیکاری. وقت خواستن برای مشورت گرفتن عادی و مجاز است.", // nieuw, nalezen
+  'be.c.rights.w': "اگر امضا کنی، ممکن است حق‌هایی را از دست بدهی: مثلاً مهلت پیش‌آگهی‌ات، و برای مدتی کمک‌هزینهٔ بیکاری. وقت خواستن برای مشورت گرفتن عادی و مجاز است.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-  'be.w.arbowet': "قانون مصئونیت و صحت در کار (Welzijnswet)", // nieuw, nalezen
-  'be.w.arbeidsinspectie': "تفتیش کار (مقررات جای کار را کنترول می‌کند)", // nieuw, nalezen
-  'be.s.health.3': "آن را به تفتیش کار گزارش می‌دهم.", // nieuw, nalezen
-  'be.w.juridischloket': "justitiehuis (اولین مشورهٔ حقوقی مفت)", // nieuw, nalezen (AI-correctie 2 nov 2026)
+  'be.w.arbowet': "قانون مصئونیت و صحت در کار (Welzijnswet)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.arbeidsinspectie': "تفتیش کار (مقررات جای کار را کنترول می‌کند)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.health.3': "آن را به تفتیش کار گزارش می‌دهم.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.juridischloket': "justitiehuis (اولین مشورهٔ حقوقی مفت)", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health': 'تفریح و ساعت‌های کار',
-  'be.c.health.b': end("قانون از مصئونیت و صحت شما در کار محافظت می‌کند (Welzijnswet). بیشتر از ۶ ساعت کار می‌کنید؟ پس حق تفریح دارید. اگر بخش کاری شما قاعدهٔ دیگری ندارد، تفریح دست‌کم ۱۵ دقیقه است. معمولاً حداکثر ۸ ساعت در روز و به‌طور اوسط ۳۸ ساعت در هفته کار می‌کنید. بخش کاری شما می‌تواند مقررات دیگری داشته باشد. کارفرما باید وسایل محافظتی، مانند بوت مصئونیت یا دستکش، را رایگان به شما بدهد. کار خطرناک؟ به Toezicht op het Welzijn op het Werk گزارش بدهید. ساعات بسیار طولانی یا معاش بسیار کم؟ به Toezicht op de Sociale Wetten گزارش بدهید. نام شما مخفی می‌ماند.", prsBase, 'advice'), // nieuw, nalezen
+  'be.c.health.b': end("قانون از مصئونیت و صحت شما در کار محافظت می‌کند (Welzijnswet). بیشتر از ۶ ساعت کار می‌کنید؟ پس حق تفریح دارید. اگر بخش کاری شما قاعدهٔ دیگری ندارد، تفریح دست‌کم ۱۵ دقیقه است. معمولاً حداکثر ۸ ساعت در روز و به‌طور اوسط ۳۸ ساعت در هفته کار می‌کنید. بخش کاری شما می‌تواند مقررات دیگری داشته باشد. کارفرما باید وسایل محافظتی، مانند بوت ایمنی یا دستکش، را رایگان به شما بدهد. کار غیر مصئون؟ به Toezicht op het Welzijn op het Werk گزارش بدهید. ساعات بسیار طولانی یا معاش بسیار کم؟ به Toezicht op de Sociale Wetten گزارش بدهید. نام شما مخفی می‌ماند.", prsBase, 'advice'), // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.health.p': 'من هنوز تفریح نکرده‌ام.',
-  'be.c.health.s': "شما ۷ ساعت بدون تفریح کار کرده‌اید. سرپرست شما می‌خواهد که ادامه بدهید. چه می‌کنید؟", // nieuw, nalezen
+  'be.c.health.s': "شما ۷ ساعت بدون تفریح کار کرده‌اید. سرپرست شما می‌خواهد که ادامه بدهید. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.health.o1': 'بگویید که حالا تفریح خود را لازم دارید.',
   'be.c.health.o2': 'ادامه بدهید، و بعداً تفریح درازتر بگیرید.',
   'be.c.health.o3': 'بدون یک کلمه کار را بگذارید و به خانه بروید.',
-  'be.c.health.w': "وقتی بیشتر از ۶ ساعت کار می‌کنید، تفریح قانون است، نه لطف. استراحت به شما کمک می‌کند که مصئون کار کنید.", // nieuw, nalezen
+  'be.c.health.w': "وقتی بیشتر از ۶ ساعت کار می‌کنید، تفریح قانون است، نه لطف. استراحت به شما کمک می‌کند که مصئون کار کنید.", // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights': 'تبعیض و برطرفی از کار',
-  'be.c.rights.b': end("تبعیض در کار ممنوع است، مثلاً به خاطر اصلیت، دین، جنسیت، سن یا معلولیت. می‌توانید آن را رایگان به Unia گزارش بدهید. برای اداره‌های فلاندری، مانند VDAB، به Vlaams Mensenrechteninstituut مراجعه می‌کنید. کارفرما می‌تواند قرارداد شما را ختم کند، اما باید به شما مهلت اطلاع قبلی (opzegtermijn) بدهد یا معاش آن مدت را بپردازد (opzegvergoeding). اکثراً می‌توانید با نامهٔ ثبت‌شده دلایل را بپرسید. وقتی کار شما ختم می‌شود، یک C4 می‌گیرید: برای کمک‌پول بیکاری به آن ضرورت دارید. کاغذی را دربارهٔ برطرفی خود که نمی‌فهمید امضا نکنید. اول از اتحادیهٔ کارگری (ABVV، ACV یا ACLVB)، نمایندهٔ اتحادیه در جای کار (syndicale afgevaardigde) یا justitiehuis کمک بخواهید.", prsBase, 'abuse'), // nieuw, nalezen
+  'be.c.rights.b': end("تبعیض در کار ممنوع است، مثلاً به خاطر اصلیت، دین، جنسیت، سن یا معلولیت. می‌توانید آن را رایگان به Unia گزارش بدهید. برای اداره‌های فلاندری، مانند VDAB، به Vlaams Mensenrechteninstituut مراجعه می‌کنید. کارفرما می‌تواند قرارداد شما را ختم کند، اما باید به شما مدت اطلاع قبلی (opzegtermijn) بدهد یا معاش آن مدت را بپردازد (opzegvergoeding). اکثراً می‌توانید با نامهٔ ثبت‌شده دلایل را بپرسید. وقتی کار شما ختم می‌شود، یک C4 می‌گیرید: برای کمک‌پول بیکاری به آن ضرورت دارید. کاغذی را دربارهٔ برطرفی خود که نمی‌فهمید امضا نکنید. اول از اتحادیهٔ کارگری (ABVV، ACV یا ACLVB)، نمایندهٔ اتحادیه در جای کار (syndicale afgevaardigde) یا justitiehuis کمک بخواهید.", prsBase, 'abuse'), // nieuw, nalezen (AI-correctie 15 dec 2026)
   'be.c.rights.p': 'می‌خواهم اول مشوره بگیرم.',
-  'be.c.rights.s': 'آمر شما یک کاغذ به شما می‌دهد: «امروز امضا کنید، بعد با موافقه می‌روید». آن را خوب نمی‌فهمید. چه می‌کنید؟', // nieuw, nalezen (AI-correctie 28 nov 2026)
+  'be.c.rights.s': 'آمر شما یک کاغذ به شما می‌دهد: «امروز امضا کنید، بعد با موافقه می‌روید». آن را خوب نمی‌فهمید. چه می‌کنید؟', // nieuw, nalezen // nagelezen AI 15 dec
   'be.c.rights.o1': 'هنوز امضا نکنید. وقت بخواهید و اول مشوره بگیرید.',
   'be.c.rights.o2': 'امضا کنید، چون آمر می‌گوید مشکلی نیست.',
   'be.c.rights.o3': 'کاغذ را یک طرف بگذارید و هیچ وقت دربارهٔ آن گپ نزنید.',
-  'be.c.rights.w': "اگر امضا کنید، شاید حقوقی را از دست بدهید: مثلاً مهلت اطلاع قبلی، و برای مدتی کمک‌پول بیکاری. وقت خواستن برای مشوره گرفتن عادی و اجازه است.", // nieuw, nalezen
+  'be.c.rights.w': "اگر امضا کنید، شاید حقوقی را از دست بدهید: مثلاً مدت اطلاع قبلی، و برای مدتی کمک‌پول بیکاری. وقت خواستن برای مشوره گرفتن عادی و اجازه است.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const uk: Gloss = {
@@ -314,24 +314,24 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-  'be.w.arbowet': "sharciga badbaadada iyo caafimaadka shaqada", // nieuw, nalezen
-  'be.w.arbeidsinspectie': "kormeerka shaqada (wuxuu hubiyaa xeerarka shaqada)", // nieuw, nalezen
-  'be.s.health.3': "Waxaan u sheegayaa kormeerka shaqada.", // nieuw, nalezen
-  'be.w.juridischloket': "justitiehuis (talada sharciga ee ugu horreysa oo bilaash ah)", // nieuw, nalezen
-  'be.c.health': "Nasashada iyo saacadaha shaqada", // nieuw, nalezen
-  'be.c.health.b': "Sharcigu wuxuu ilaaliyaa badbaadadaada iyo caafimaadkaaga shaqada (Welzijnswet). Ma ka badan 6 saacadood ayaad shaqeysaa? Markaas waxaad helaysaa nasasho. Haddii aanay qaybta shaqadaadu lahayn xeer kale, waa ugu yaraan 15 daqiiqo. Caadi ahaan waxaad shaqeysaa ugu badnaan 8 saacadood maalintii, iyo celcelis ahaan 38 saacadood toddobaadkii. Qaybta shaqadaadu waxay yeelan kartaa xeerar kale. Loo-shaqeeyahaagu waa inuu bilaash kuu siiyaa qalabka ilaalinta, sida kabaha badbaadada ama gacmo-gashiyada. Shaqo aan badbaado lahayn? U sheeg Toezicht op het Welzijn op het Werk. Saacado aad u dheer ama mushahar aad u yar? U sheeg Toezicht op de Sociale Wetten. Magacaagu sir ayuu ahaanayaa. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen
-  'be.c.health.p': "Weli nasasho ma helin.", // nieuw, nalezen
-  'be.c.health.s': "7 saacadood ayaad shaqeysay adigoon nasan. Madaxaagu wuxuu kaa codsanayaa inaad sii waddo. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.health.o1': "Sheeg inaad hadda u baahan tahay nasashadaada.", // nieuw, nalezen
-  'be.c.health.o2': "Sii wad, oo goor dambe qaado nasasho dheer.", // nieuw, nalezen
-  'be.c.health.o3': "Shaqada ka tag oo guriga aad adigoon hal eray odhan.", // nieuw, nalezen
-  'be.c.health.w': "Markaad shaqeyso in ka badan 6 saacadood, nasashadu waa sharci, ma aha deeq. Nasashadu waxay sidoo kale kaa caawisaa inaad si badbaado leh u shaqeyso.", // nieuw, nalezen
-  'be.c.rights': "Takoorka iyo shaqo ka eryidda", // nieuw, nalezen
-  'be.c.rights.b': "Takoorka shaqada waa mamnuuc, tusaale ahaan asalkaaga, diintaada, jinsigaaga, da'daada ama naafonimo darteed. Waxaad si bilaash ah ugu sheegi kartaa Unia. Adeegyada Flanders, sida VDAB, waxaad u tagtaa Vlaams Mensenrechteninstituut. Loo-shaqeeyahaagu wuu joojin karaa qandaraaskaaga, laakiin waa inuu ku siiyaa muddo ogeysiis (opzegtermijn), ama uu ku siiyo mushaharkaaga muddadaas (opzegvergoeding). Inta badan waxaad ku weydiin kartaa sababaha warqad diiwaangashan. Markay shaqadaadu dhammaato, waxaad helaysaa C4: waxaad ugu baahan tahay kaalmada shaqo la'aanta. Ha saxeexin warqad ku saabsan eryiddaada oo aadan fahmin. Marka hore caawimaad ka hel ururka shaqaalaha (ABVV, ACV ama ACLVB), wakiilka ururka ee shaqada (syndicale afgevaardigde) ama justitiehuis. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, justitiehuis (talo sharci oo bilaash ah) ama Payoke.", // nieuw, nalezen
-  'be.c.rights.p': "Marka hore waxaan rabaa inaan talo weydiisto.", // nieuw, nalezen
-  'be.c.rights.s': "Maamulahaagu wuxuu ku siinayaa warqad: “Maanta saxeex, markaas waxaad ku tagaysaa heshiis.” Si fiican uma fahmin. Maxaad samaynaysaa?", // nieuw, nalezen
-  'be.c.rights.o1': "Weli ha saxeexin. Waqti weydiiso oo marka hore talo raadso.", // nieuw, nalezen
-  'be.c.rights.o2': "Saxeex, maxaa yeelay maamulahu wuxuu leeyahay waa hagaag.", // nieuw, nalezen
-  'be.c.rights.o3': "Warqadda meel iska dhig oo waligaa ha ka hadlin.", // nieuw, nalezen
-  'be.c.rights.w': "Haddii aad saxeexdo, waxaad lumin kartaa xuquuq: tusaale ahaan muddadaada ogeysiiska, iyo muddo kaalmadaada shaqo la'aanta. Waqti weydiisashada si aad talo u hesho waa caadi, waana la oggol yahay.", // nieuw, nalezen
+  'be.w.arbowet': "sharciga badbaadada iyo caafimaadka shaqada", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.arbeidsinspectie': "kormeerka shaqada (wuxuu hubiyaa xeerarka shaqada)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.s.health.3': "Waxaan u sheegayaa kormeerka shaqada.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.w.juridischloket': "justitiehuis (talada sharciga ee ugu horreysa oo bilaash ah)", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.health': "Nasashada iyo saacadaha shaqada", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.health.b': "Sharcigu wuxuu ilaaliyaa badbaadadaada iyo caafimaadkaaga shaqada (Welzijnswet). Ma ka badan 6 saacadood ayaad shaqeysaa? Markaas waxaad helaysaa nasasho. Haddii aanay qaybta shaqadaadu lahayn xeer kale, waa ugu yaraan 15 daqiiqo. Caadi ahaan waxaad shaqeysaa ugu badnaan 8 saacadood maalintii, iyo celcelis ahaan 38 saacadood toddobaadkii. Qaybta shaqadaadu waxay yeelan kartaa xeerar kale. Loo-shaqeeyahaagu waa inuu bilaash kuu siiyaa qalabka ilaalinta, sida kabaha badbaadada ama gacmo-gashiyada. Shaqo aan badbaado lahayn? U sheeg Toezicht op het Welzijn op het Werk. Saacado aad u dheer ama mushahar aad u yar? U sheeg Toezicht op de Sociale Wetten. Magacaagu sir ayuu ahaanayaa. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama justitiehuis (talo sharci oo bilaash ah).", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.health.p': "Weli nasasho ma helin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.health.s': "7 saacadood ayaad shaqeysay adigoon nasan. Madaxaagu wuxuu kaa codsanayaa inaad sii waddo. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.health.o1': "Sheeg inaad hadda u baahan tahay nasashadaada.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.health.o2': "Sii wad, oo goor dambe qaado nasasho dheer.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.health.o3': "Shaqada ka tag oo guriga aad adigoon hal eray odhan.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.health.w': "Markaad shaqeyso in ka badan 6 saacadood, nasashadu waa sharci, ma aha deeq. Nasashadu waxay sidoo kale kaa caawisaa inaad si badbaado leh u shaqeyso.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.rights': "Takoorka iyo shaqo ka eryidda", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.rights.b': "Takoorka shaqada waa mamnuuc, tusaale ahaan asalkaaga, diintaada, jinsigaaga, da'daada ama naafonimo darteed. Waxaad si bilaash ah ugu sheegi kartaa Unia. Adeegyada Flanders, sida VDAB, waxaad u tagtaa Vlaams Mensenrechteninstituut. Loo-shaqeeyahaagu wuu joojin karaa qandaraaskaaga, laakiin waa inuu ku siiyaa muddo ogeysiis (opzegtermijn), ama uu ku siiyo mushaharkaaga muddadaas (opzegvergoeding). Inta badan waxaad ku weydiin kartaa sababaha warqad diiwaangashan. Markay shaqadaadu dhammaato, waxaad helaysaa C4: waxaad ugu baahan tahay kaalmada shaqo la'aanta. Ha saxeexin warqad ku saabsan eryiddaada oo aadan fahmin. Marka hore caawimaad ka hel ururka shaqaalaha (ABVV, ACV ama ACLVB), wakiilka ururka ee shaqada (syndicale afgevaardigde) ama justitiehuis. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, justitiehuis (talo sharci oo bilaash ah) ama Payoke.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.rights.p': "Marka hore waxaan rabaa inaan talo weydiisto.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.rights.s': "Maamulahaagu wuxuu ku siinayaa warqad: “Maanta saxeex, markaas waxaad ku tagaysaa heshiis.” Si fiican uma fahmin. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.rights.o1': "Weli ha saxeexin. Waqti weydiiso oo marka hore talo raadso.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.rights.o2': "Saxeex, maxaa yeelay maamulahu wuxuu leeyahay waa hagaag.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.rights.o3': "Warqadda meel iska dhig oo waligaa ha ka hadlin.", // nieuw, nalezen // nagelezen AI 15 dec
+  'be.c.rights.w': "Haddii aad saxeexdo, waxaad lumin kartaa xuquuq: tusaale ahaan muddadaada ogeysiiska, iyo muddo kaalmadaada shaqo la'aanta. Waqti weydiisashada si aad talo u hesho waa caadi, waana la oggol yahay.", // nieuw, nalezen // nagelezen AI 15 dec
 };

@@ -21,31 +21,31 @@ export const ti: Gloss = {
     "be.c.plain.p": "ዝሓስቦ ብቕንዕና ክዛረብ ይፍቀደለይ ዶ?", // = c.plain.p
     "be.c.plain.s": { m: "ተቖጻጻሪትካ «Ik neem geen blad voor de mond.» ትብል። እንታይ ማለታ እያ?", f: "ተቖጻጻሪትኪ «Ik neem geen blad voor de mond.» ትብል። እንታይ ማለታ እያ?", x: "ተቖጻጻሪትኩም «Ik neem geen blad voor de mond.» ትብል። እንታይ ማለታ እያ?" }, // = c.plain.s
     "be.c.plain.o1": "እትሓስቦ ብቕንዕና ክትነግር እያ።", // = c.plain.o1
-    "be.c.plain.o2": "ንሳ ብዛዕባኡ ክትዛረብ ኣይትደልን።", // nieuw, nalezen
+    "be.c.plain.o2": "ንሳ ብዛዕባኡ ክትዛረብ ኣይትደልን።", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o3": "ቆጽሊ ትበልዕ ኣላ።", // = c.plain.o3
     "be.c.plain.w": '«Geen blad voor de mond nemen» ማለት፡ ዝሓሰብዎ ብቕንዕናን ብቐጥታን ምባል። ዝብሎ ሰብ የጠንቅቐኩም ኣሎ፡ ሕጂ ቀጥታ ርእይቶ ይመጽእ።', // nieuw, nalezen // nagelezen AI ronde 3
 };
 
 export const fa: Gloss = {
     "be.c.plain": "رک و راست گفتن", // = c.plain
-    "be.c.plain.b": "همکاران فلاندری اغلب با احتیاط می‌گویند چه فکر می‌کنند. گاهی با یک ضرب‌المثل شروع می‌کنند: «Ik neem geen blad voor de mond». یعنی: صادقانه می‌گویم چه فکر می‌کنم. بعد یک نظر رک می‌آید، ولی قصد بی‌ادبی ندارند. تو هم می‌توانی صادقانه و آرام بگویی چه فکر می‌کنی.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.plain.b": "همکاران فلاندری اغلب با احتیاط می‌گویند چه فکر می‌کنند. گاهی با یک ضرب‌المثل شروع می‌کنند: «Ik neem geen blad voor de mond». یعنی: صادقانه می‌گویم چه فکر می‌کنم. بعد یک نظر رک می‌آید، ولی قصد بی‌ادبی ندارند. تو هم می‌توانی صادقانه و آرام بگویی چه فکر می‌کنی.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.p": "می‌توانم صادقانه بگویم چه فکر می‌کنم؟", // = c.plain.p
-    "be.c.plain.s": "سرپرستت می‌گوید: «Ik neem geen blad voor de mond». منظورش چیست؟", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.plain.s
+    "be.c.plain.s": "سرپرستت می‌گوید: «Ik neem geen blad voor de mond». منظورش چیست؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o1": "صادقانه می‌گوید چه فکر می‌کند.", // = c.plain.o1
-    "be.c.plain.o2": "او نمی‌خواهد دربارهٔ آن حرف بزند.", // nieuw, nalezen
+    "be.c.plain.o2": "او نمی‌خواهد دربارهٔ آن حرف بزند.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o3": "دارد یک برگ می‌خورد.", // = c.plain.o3
-    "be.c.plain.w": "«Geen blad voor de mond nemen» یعنی: صادقانه و رک گفتن آنچه فکر می‌کنی. کسی که این را می‌گوید هشدار می‌دهد: حالا یک نظر رک می‌آید.", // nieuw, nalezen
+    "be.c.plain.w": "«Geen blad voor de mond nemen» یعنی: صادقانه و رک گفتن آنچه فکر می‌کنی. کسی که این را می‌گوید هشدار می‌دهد: حالا یک نظر رک می‌آید.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
     "be.c.plain": "گپ را مستقیم گفتن", // = c.plain
-    "be.c.plain.b": "همکاران فلاندری اکثراً با احتیاط می‌گویند چه فکر می‌کنند. گاهی با یک ضرب‌المثل شروع می‌کنند: «Ik neem geen blad voor de mond». یعنی: صادقانه می‌گویم چه فکر می‌کنم. بعد یک نظر رک می‌آید، ولی قصد بی‌ادبی ندارند. شما هم می‌توانید صادقانه و آرام بگویید چه فکر می‌کنید.", // nieuw, nalezen (AI-correctie 28 nov 2026)
+    "be.c.plain.b": "همکاران فلاندری اکثراً با احتیاط می‌گویند چه فکر می‌کنند. گاهی با یک ضرب‌المثل شروع می‌کنند: «Ik neem geen blad voor de mond». یعنی: صادقانه می‌گویم چه فکر می‌کنم. بعد یک نظر رک می‌آید، ولی قصد بی‌ادبی ندارند. شما هم می‌توانید صادقانه و آرام بگویید چه فکر می‌کنید.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.p": "می‌توانم با صداقت بگویم که چه فکر می‌کنم؟", // = c.plain.p
-    "be.c.plain.s": "سرپرست شما می‌گوید: «Ik neem geen blad voor de mond». منظورش چیست؟", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.plain.s
+    "be.c.plain.s": "سرپرست شما می‌گوید: «Ik neem geen blad voor de mond». منظورش چیست؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o1": "او با صداقت می‌گوید که چه فکر می‌کند.", // = c.plain.o1
-    "be.c.plain.o2": "او نمی‌خواهد در این باره گپ بزند.", // nieuw, nalezen
+    "be.c.plain.o2": "او نمی‌خواهد در این باره گپ بزند.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.plain.o3": "او یک برگ می‌خورد.", // = c.plain.o3
-    "be.c.plain.w": "«Geen blad voor de mond nemen» یعنی: صادقانه و رک گفتن آنچه فکر می‌کنید. کسی که این را می‌گوید آگاه می‌سازد: حالا یک نظر رک می‌آید.", // nieuw, nalezen
+    "be.c.plain.w": "«Geen blad voor de mond nemen» یعنی: صادقانه و رک گفتن آنچه فکر می‌کنید. کسی که این را می‌گوید به شما هشدار می‌دهد: حالا یک نظر رک می‌آید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
 };
 
 export const uk: Gloss = {
@@ -149,12 +149,12 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.c.plain": "Si toos ah u sheegid", // nieuw, nalezen
-    "be.c.plain.b": "Saaxiibada shaqada ee reer Flanders inta badan si taxaddar leh ayay u sheegaan waxa ay u malaynayaan. Mararka qaarkood waxay ku bilaabaan maahmaah: “Ik neem geen blad voor de mond.” Taas macnaheedu waa: si daacad ah ayaan u sheegayaa waxa aan u malaynayo. Markaas waxaa imanaysa fikrad toos ah, laakiin looma jeedo edeb darro. Adiguna si daacad ah ayaad u sheegi kartaa waxa aad u malaynayso, si deggan.", // nieuw, nalezen
-    "be.c.plain.p": "Ma sheegi karaa si daacad ah waxa aan u malaynayo?", // nieuw, nalezen
-    "be.c.plain.s": "Madaxaagu waxay tidhi: “Ik neem geen blad voor de mond.” Maxay ula jeeddaa?", // nieuw, nalezen
-    "be.c.plain.o1": "Si daacad ah ayay u sheegaysaa waxa ay u malaynayso.", // nieuw, nalezen
-    "be.c.plain.o2": "Ma rabto inay ka hadasho arrintaas.", // nieuw, nalezen
-    "be.c.plain.o3": "Caleen ayay cunaysaa.", // nieuw, nalezen
-    "be.c.plain.w": "“Geen blad voor de mond nemen” macnaheedu waa: si daacad ah oo toos ah u sheegid waxa aad u malaynayso. Qofka sidaas yidhaahdaa wuu kuu digayaa: hadda waxaa imanaysa fikrad toos ah.", // nieuw, nalezen
+    "be.c.plain": "Si toos ah u sheegid", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.plain.b": "Saaxiibada shaqada ee reer Flanders inta badan si taxaddar leh ayay u sheegaan waxa ay u malaynayaan. Mararka qaarkood waxay ku bilaabaan maahmaah: “Ik neem geen blad voor de mond.” Taas macnaheedu waa: si daacad ah ayaan u sheegayaa waxa aan u malaynayo. Markaas waxaa imanaysa fikrad toos ah, laakiin looma jeedo edeb darro. Adiguna si daacad ah ayaad u sheegi kartaa waxa aad u malaynayso, si deggan.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.plain.p": "Ma sheegi karaa si daacad ah waxa aan u malaynayo?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.plain.s": "Madaxaagu waxay tidhi: “Ik neem geen blad voor de mond.” Maxay ula jeeddaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.plain.o1": "Si daacad ah ayay u sheegaysaa waxa ay u malaynayso.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.plain.o2": "Ma rabto inay ka hadasho arrintaas.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.plain.o3": "Caleen ayay cunaysaa.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.plain.w": "“Geen blad voor de mond nemen” macnaheedu waa: si daacad ah oo toos ah u sheegid waxa aad u malaynayso. Qofka sidaas yidhaahdaa wuu kuu digayaa: hadda waxaa imanaysa fikrad toos ah.", // nieuw, nalezen // nagelezen AI 15 dec
 };

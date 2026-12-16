@@ -17,9 +17,9 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    "be.w.kantine": "መመገቢ ክፍሊ (refter)", // nieuw, nalezen
+    "be.w.kantine": "መመገቢ ክፍሊ (refter)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je": "«je» ድዩ «u»?", // = c.je
-    "be.c.je.b": "ኣብ ፍላንደርስ ብዙሓት ሰባት ኣብ ስራሕ «u» ይብሉ፡ ብፍላይ ኣብ መጀመርታ፡ ንሓለቓ፡ ንዓሚል ወይ ንዝዓበየ ሰብ። መሳርሕቲ ንሓድሕዶም ብዙሕ ግዜ «je» ይብሉ፡ ኣብ ዘረባ ድማ «ge» እውን ትሰምዑ። ርግጸኛታት እንተ ዘይኮንኩም፡ ብ«u» ጀምሩ እሞ ካልኦት እንታይ ከም ዝገብሩ ስምዑ።", // nieuw, nalezen
+    "be.c.je.b": "ኣብ ፍላንደርስ ብዙሓት ሰባት ኣብ ስራሕ «u» ይብሉ፡ ብፍላይ ኣብ መጀመርታ፡ ንሓለቓ፡ ንዓሚል ወይ ንዝዓበየ ሰብ። መሳርሕቲ ንሓድሕዶም ብዙሕ ግዜ «je» ይብሉ፡ ኣብ ዘረባ ድማ «ge» እውን ትሰምዑ። ርግጸኛታት እንተ ዘይኮንኩም፡ ብ«u» ጀምሩ እሞ ካልኦት እንታይ ከም ዝገብሩ ስምዑ።", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.p": "«je» ክብለካ ይፍቀደለይ ዶ?", // = c.je.p
     "be.c.je.s": { m: "ሓዳስ ተቖጻጻሪትካ «Zeg maar je, hoor!» ትብል። እንታይ ማለታ እያ?", f: "ሓዳስ ተቖጻጻሪትኪ «Zeg maar je, hoor!» ትብል። እንታይ ማለታ እያ?", x: "ሓዳስ ተቖጻጻሪትኩም «Zeg maar je, hoor!» ትብል። እንታይ ማለታ እያ?" }, // = c.je.s
     "be.c.je.o1": { m: "«je» ክትብላ ትደሊ።", f: "«je» ክትብልያ ትደሊ።" }, // = c.je.o1
@@ -29,27 +29,27 @@ export const ti: Gloss = {
 };
 
 export const fa: Gloss = {
-    "be.w.kantine": "سالن غذاخوری (refter)", // nieuw, nalezen
+    "be.w.kantine": "سالن غذاخوری (refter)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je": "«je» یا «u»؟", // = c.je
-    "be.c.je.b": "در فلاندر خیلی‌ها سر کار «u» می‌گویند، مخصوصاً اول کار: به رئیس، به مشتری یا به آدم مسن‌تر. همکاران به هم اغلب «je» می‌گویند و در حرف زدن «ge» هم می‌شنوی. اگر مطمئن نیستی، با «u» شروع کن و گوش کن دیگران چه می‌کنند.", // nieuw, nalezen
+    "be.c.je.b": "در فلاندر خیلی‌ها سر کار «u» می‌گویند، مخصوصاً اول کار: به رئیس، به مشتری یا به آدم مسن‌تر. همکاران به هم اغلب «je» می‌گویند و در حرف زدن «ge» هم می‌شنوی. اگر مطمئن نیستی، با «u» شروع کن و گوش کن دیگران چه می‌کنند.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.p": "می‌توانم به تو «je» بگویم؟", // = c.je.p
-    "be.c.je.s": "سرپرست جدیدت می‌گوید: «Zeg maar je, hoor!». منظورش چیست؟", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.je.s
+    "be.c.je.s": "سرپرست جدیدت می‌گوید: «Zeg maar je, hoor!». منظورش چیست؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.o1": "می‌خواهد به او «je» بگویی.", // = c.je.o1
     "be.c.je.o2": "از تو می‌خواهد چیزی بگویی.", // = c.je.o2
     "be.c.je.o3": "می‌خواهد مؤدبانه‌تر حرف بزنی.", // = c.je.o3
-    "be.c.je.w": "«Zeg maar je» دوستانه است: او فاصلهٔ کمتری می‌خواهد. در فلاندر خیلی‌ها با «u» شروع می‌کنند، پس صبر کن تا کسی این را به تو بگوید.", // nieuw, nalezen
+    "be.c.je.w": "«Zeg maar je» دوستانه است: او فاصلهٔ کمتری می‌خواهد. در فلاندر خیلی‌ها با «u» شروع می‌کنند، پس صبر کن تا کسی این را به تو بگوید.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-    "be.w.kantine": "طعام‌خانه (refter)", // nieuw, nalezen
+    "be.w.kantine": "طعام‌خانه (refter)", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je": "«je» یا «u»؟", // = c.je
-    "be.c.je.b": "در فلاندر بسیاری از مردم سر کار «u» می‌گویند، خصوصاً در اول: به آمر، به مشتری یا به یک شخص مسن‌تر. همکاران به یکدیگر اکثراً «je» می‌گویند و در گپ زدن «ge» را هم می‌شنوید. اگر مطمئن نیستید، با «u» شروع کنید و گوش کنید که دیگران چه می‌کنند.", // nieuw, nalezen
+    "be.c.je.b": "در فلاندر بسیاری از مردم سر کار «u» می‌گویند، خصوصاً در اول: به آمر، به مشتری یا به یک شخص مسن‌تر. همکاران به یکدیگر اکثراً «je» می‌گویند و در گپ زدن «ge» را هم می‌شنوید. اگر مطمئن نیستید، با «u» شروع کنید و گوش کنید که دیگران چه می‌کنند.", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.p": "می‌توانم به شما «je» بگویم؟", // = c.je.p
-    "be.c.je.s": "سرپرست نو شما می‌گوید: «Zeg maar je, hoor!». منظورش چیست؟", // nieuw, nalezen (AI-correctie 28 nov 2026) = c.je.s
+    "be.c.je.s": "سرپرست نو شما می‌گوید: «Zeg maar je, hoor!». منظورش چیست؟", // nieuw, nalezen // nagelezen AI 15 dec
     "be.c.je.o1": "او می‌خواهد که به او «je» بگویید.", // = c.je.o1
     "be.c.je.o2": "او از شما می‌خواهد که چیزی بگویید.", // = c.je.o2
     "be.c.je.o3": "او می‌خواهد که مؤدبانه‌تر گپ بزنید.", // = c.je.o3
-    "be.c.je.w": "«Zeg maar je» دوستانه است: او فاصلهٔ کمتر می‌خواهد. در فلاندر بسیاری با «u» شروع می‌کنند، پس صبر کنید تا کسی این را به شما بگوید.", // nieuw, nalezen
+    "be.c.je.w": "«Zeg maar je» دوستانه است: او فاصلهٔ کمتر می‌خواهد. در فلاندر بسیاری با «u» شروع می‌کنند، پس صبر کنید تا کسی این را به شما بگوید.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const uk: Gloss = {
@@ -162,13 +162,13 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    "be.w.kantine": "qolka cuntada ee shaqada (refter)", // nieuw, nalezen
-    "be.c.je": "“Je” mise “u”?", // nieuw, nalezen
-    "be.c.je.b": "Flanders dad badan ayaa shaqada ku yidhaahda “u”, gaar ahaan bilowga: madaxa, macmiilka ama qof ka weyn. Saaxiibada shaqadu badanaa midba midka kale wuxuu ku yidhaahdaa “je”, hadalka dhexdiisana waxaad sidoo kale maqlaysaa “ge”. Haddii aadan hubin, ku bilow “u” oo dhegayso waxa kuwa kale sameeyaan.", // nieuw, nalezen
-    "be.c.je.p": "Ma kugu odhan karaa “je”?", // nieuw, nalezen
-    "be.c.je.s": "Madaxaaga cusub (haweeney) ayaa leh: “Zeg maar je, hoor!” Maxay ula jeeddaa?", // nieuw, nalezen (AI-correctie 28 nov 2026)
-    "be.c.je.o1": "Waxay rabtaa inaad ku tidhaahdo “je”.", // nieuw, nalezen
-    "be.c.je.o2": "Waxay kaa codsanaysaa inaad wax tidhaahdo.", // nieuw, nalezen
-    "be.c.je.o3": "Waxay rabtaa inaad si edeb badan u hadasho.", // nieuw, nalezen
-    "be.c.je.w": "“Zeg maar je” waa saaxiibtinimo: waxay rabtaa fogaan yar. Flanders dad badan waxay ku bilaabaan “u”, sidaas darteed sug ilaa qof uu sidan yidhaahdo.", // nieuw, nalezen
+    "be.w.kantine": "qolka cuntada ee shaqada (refter)", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.je": "“Je” mise “u”?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.je.b": "Flanders dad badan ayaa shaqada ku yidhaahda “u”, gaar ahaan bilowga: madaxa, macmiilka ama qof ka weyn. Saaxiibada shaqadu badanaa midba midka kale wuxuu ku yidhaahdaa “je”, hadalka dhexdiisana waxaad sidoo kale maqlaysaa “ge”. Haddii aadan hubin, ku bilow “u” oo dhegayso waxa kuwa kale sameeyaan.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.je.p": "Ma kugu odhan karaa “je”?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.je.s": "Madaxaaga cusub (haweeney) ayaa leh: “Zeg maar je, hoor!” Maxay ula jeeddaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.je.o1": "Waxay rabtaa inaad ku tidhaahdo “je”.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.je.o2": "Waxay kaa codsanaysaa inaad wax tidhaahdo.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.je.o3": "Waxay rabtaa inaad si edeb badan u hadasho.", // nieuw, nalezen // nagelezen AI 15 dec
+    "be.c.je.w": "“Zeg maar je” waa saaxiibtinimo: waxay rabtaa fogaan yar. Flanders dad badan waxay ku bilaabaan “u”, sidaas darteed sug ilaa qof uu sidan yidhaahdo.", // nieuw, nalezen // nagelezen AI 15 dec
 };

@@ -19,38 +19,38 @@ export const ar: Gloss = {
 };
 
 export const ti: Gloss = {
-    'be.s.details.3': "እዚ ቅጥዒ ንFOD Financiën (ቤት ጽሕፈት ግብሪ) እዩ።", // nieuw, nalezen
-    'be.c.details': "ሓበሬታኹም ብቕኑዕ ሃቡ", // nieuw, nalezen
-    'be.c.details.b': "ኣብ መጀመርታ ስራሕ ሓበሬታኹም ትህቡ፡ ስም፡ ኣድራሻ፡ ቁጽሪ ተሌፎን፡ ዕለት ልደትን ቁጽሪ ሃገራዊ መዝገብን (rijksregisternummer ወይ bisnummer)። ስምኩም ቀስ ኢልኩም ፊደል ብፊደል በሉ። ድሕሪኡ ስምኩም ኣብ ውዕልኩምን ኣብ loonbriefኹምን ተቖጻጸሩ። ኣብ ስም ወይ ቁጽሪ ዘሎ ጌጋ ኣብ ደሞዝ ወይ ግብሪ ጸገም ክፈጥር ይኽእል። ሓድሽ ኣድራሻ ወይ ቁጽሪ ተሌፎን? ንኣስራሒኹም ንገሩ።", // nieuw, nalezen
-    'be.c.details.p': "ብፊደል ክብሎ፡ A, L, I።", // nieuw, nalezen
-    'be.c.details.s': "ብተሌፎን interimkantoor ስም ስድራኹም ይጽሕፎ። ብጌጋ ከም ዝጽሕፍዎ ትሰምዑ። እንታይ ትገብሩ?", // nieuw, nalezen
-    'be.c.details.o1': "ስምኩም ቀስ ኢልኩም ፊደል ብፊደል በልዎ፡ ደጊሞም ከንብብዎ ሕተትዎም።", // nieuw, nalezen
-    'be.c.details.o2': "ገለ ኣይትበሉ፡ ኣብ ስምኩም ዘሎ ንእሽቶ ጌጋ ጸገም የብሉን።", // nieuw, nalezen
-    'be.c.details.o3': "ስልኪ ዕጸዉ፡ ነቲ ጌጋ ደሓር ክረኽብዎ ድማ ተስፋ ግበሩ።", // nieuw, nalezen
+    'be.s.details.3': "እዚ ቅጥዒ ንFOD Financiën (ቤት ጽሕፈት ግብሪ) እዩ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details': "ሓበሬታኹም ብቕኑዕ ሃቡ", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.b': "ኣብ መጀመርታ ስራሕ ሓበሬታኹም ትህቡ፡ ስም፡ ኣድራሻ፡ ቁጽሪ ተሌፎን፡ ዕለት ልደትን ቁጽሪ ሃገራዊ መዝገብን (rijksregisternummer ወይ bisnummer)። ስምኩም ቀስ ኢልኩም ፊደል ብፊደል በሉ። ድሕሪኡ ስምኩም ኣብ ውዕልኩምን ኣብ loonbriefኹምን ተቖጻጸሩ። ኣብ ስም ወይ ቁጽሪ ዘሎ ጌጋ ኣብ ደሞዝ ወይ ግብሪ ጸገም ክፈጥር ይኽእል። ሓድሽ ኣድራሻ ወይ ቁጽሪ ተሌፎን? ንኣስራሒኹም ንገሩ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.p': "ብፊደል ክብሎ፡ A, L, I።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.s': "ብተሌፎን interimkantoor ስም ስድራኹም ይጽሕፎ። ብጌጋ ከም ዝጽሕፍዎ ትሰምዑ። እንታይ ትገብሩ?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o1': "ስምኩም ቀስ ኢልኩም ፊደል ብፊደል በልዎ፡ ደጊሞም ከንብብዎ ሕተትዎም።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o2': "ገለ ኣይትበሉ፡ ኣብ ስምኩም ዘሎ ንእሽቶ ጌጋ ጸገም የብሉን።", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o3': "ተሌፎን ዕጸዉ፡ ነቲ ጌጋ ደሓር ክረኽብዎ ድማ ተስፋ ግበሩ።", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'be.c.details.w': 'ስምኩም ኣብ ውዕልኩም፡ ኣብ loonbriefኹምን ኣብ መንነት ወረቐትኩም ወይ ወረቐት መንበሪኹምን ሓደ ዓይነት ክኸውን ኣለዎ። ሽዑ ደሞዝኩምን ግብርኹምን ብቕኑዕ ይኸዱ። ብፊደል ምባልን ደጊምካ ምስማዕን ቅልጡፍ መረጋገጺ እዩ።', // nieuw, nalezen // nagelezen AI ronde 3
 };
 
 export const fa: Gloss = {
-    'be.s.details.3': "این فرم برای FOD Financiën (ادارهٔ مالیات) است.", // nieuw, nalezen
-    'be.c.details': "اطلاعاتت را درست بده", // nieuw, nalezen
-    'be.c.details.b': "در شروع کار، اطلاعاتت را می‌دهی: نام، نشانی، شمارهٔ تلفن، تاریخ تولد و شمارهٔ ثبت ملی (rijksregisternummer، یا bisnummer). نامت را آهسته، حرف به حرف، هجی کن. بعد نامت را در قرارداد و در فیش حقوقی (loonbrief) چک کن. اشتباه در نام یا شماره می‌تواند برای حقوق یا مالیاتت دردسر درست کند. نشانی یا شمارهٔ تلفن تازه؟ به کارفرما بگو.", // nieuw, nalezen
-    'be.c.details.p': "هجی‌اش می‌کنم: A، L، I.", // nieuw, nalezen
-    'be.c.details.s': "پشت تلفن، دفتر کاریابی موقت (interimkantoor) نام خانوادگی‌ات را می‌نویسد. می‌شنوی که آن را اشتباه می‌نویسند. چه کار می‌کنی؟", // nieuw, nalezen
-    'be.c.details.o1': "نامت را آهسته هجی کن و بخواه آن را دوباره بخوانند.", // nieuw, nalezen
-    'be.c.details.o2': "چیزی نگو: یک اشتباه کوچک در نامت مهم نیست.", // nieuw, nalezen
-    'be.c.details.o3': "تلفن را قطع کن و امیدوار باش بعداً اشتباه را پیدا کنند.", // nieuw, nalezen
-    'be.c.details.w': "نامت باید در قرارداد، فیش حقوقی (loonbrief) و کارت شناسایی یا کارت اقامتت یکی باشد. آن‌وقت حقوق و مالیاتت درست می‌شود. هجی کردن و دوباره شنیدن یک بررسی سریع است.", // nieuw, nalezen
+    'be.s.details.3': "این فرم برای FOD Financiën (ادارهٔ مالیات) است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details': "اطلاعاتت را درست بده", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.b': "در شروع کار، اطلاعاتت را می‌دهی: نام، نشانی، شمارهٔ تلفن، تاریخ تولد و شمارهٔ ثبت ملی (rijksregisternummer، یا bisnummer). نامت را آهسته، حرف به حرف، هجی کن. بعد نامت را در قرارداد و در فیش حقوقی (loonbrief) چک کن. اشتباه در نام یا شماره می‌تواند برای حقوق یا مالیاتت دردسر درست کند. نشانی یا شمارهٔ تلفن تازه؟ به کارفرما بگو.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.p': "هجی‌اش می‌کنم: A، L، I.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.s': "پشت تلفن، دفتر کاریابی موقت (interimkantoor) نام خانوادگی‌ات را می‌نویسد. می‌شنوی که آن را اشتباه می‌نویسند. چه کار می‌کنی؟", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o1': "نامت را آهسته هجی کن و بخواه آن را دوباره بخوانند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o2': "چیزی نگو: یک اشتباه کوچک در نامت مهم نیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o3': "تلفن را قطع کن و امیدوار باش بعداً اشتباه را پیدا کنند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.w': "نامت باید در قرارداد، فیش حقوقی (loonbrief) و کارت شناسایی یا کارت اقامتت یکی باشد. آن‌وقت حقوق و مالیاتت درست می‌شود. هجی کردن و دوباره شنیدن یک بررسی سریع است.", // nieuw, nalezen // nagelezen AI 15 dec
 };
 
 export const prs: Gloss = {
-    'be.s.details.3': "این فورم برای FOD Financiën (ادارهٔ مالیه) است.", // nieuw, nalezen
-    'be.c.details': "معلومات خود را درست بدهید", // nieuw, nalezen
+    'be.s.details.3': "این فورم برای FOD Financiën (ادارهٔ مالیه) است.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details': "معلومات خود را درست بدهید", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.details.b': "در شروع کار، معلومات خود را می‌دهید: نام، آدرس، نمبر تیلفون، تاریخ تولد و نمبر ثبت ملی (rijksregisternummer، یا bisnummer). نام خود را آهسته، حرف به حرف، هجی کنید. بعد نام خود را در قرارداد و در ورق معاش (loonbrief) چک کنید. اشتباه در نام یا نمبر می‌تواند برای معاش یا مالیهٔ شما مشکل بسازد. آدرس یا نمبر تیلفون نو؟ به کارفرما بگویید.", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.details.p': "هجی‌اش می‌کنم: A، L، I.", // nieuw, nalezen
+    'be.c.details.p': "هجی‌اش می‌کنم: A، L، I.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.details.s': "پشت تیلفون، دفتر کاریابی موقت (interimkantoor) تخلص شما را می‌نویسد. می‌شنوید که آن را غلط می‌نویسند. چه می‌کنید؟", // nieuw, nalezen // nagelezen AI ronde 3
-    'be.c.details.o1': "نام خود را آهسته هجی کنید و بخواهید آن را دوباره بخوانند.", // nieuw, nalezen
-    'be.c.details.o2': "چیزی نگویید: یک اشتباه کوچک در نام تان مهم نیست.", // nieuw, nalezen
-    'be.c.details.o3': "تیلفون را قطع کنید و امیدوار باشید بعداً اشتباه را پیدا کنند.", // nieuw, nalezen
+    'be.c.details.o1': "نام خود را آهسته هجی کنید و بخواهید آن را دوباره بخوانند.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o2': "چیزی نگویید: یک اشتباه کوچک در نام تان مهم نیست.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o3': "تیلفون را قطع کنید و امیدوار باشید بعداً اشتباه را پیدا کنند.", // nieuw, nalezen // nagelezen AI 15 dec
     'be.c.details.w': "نام شما باید در قرارداد، ورق معاش (loonbrief) و کارت هویت یا کارت اقامت تان یکی باشد. آن وقت معاش و مالیهٔ شما درست می‌شود. هجی کردن و دوباره شنیدن یک بررسی سریع است.", // nieuw, nalezen // nagelezen AI ronde 3
 };
 
@@ -164,13 +164,13 @@ export const de: Gloss = {
 
 /** Somali (so): to be translated, like `de` above. */
 export const so: Gloss = {
-    'be.s.details.3': "Foomkan waxaa iska leh xafiiska canshuurta (FOD Financiën).", // nieuw, nalezen
-    'be.c.details': "Macluumaadkaaga: si sax ah u bixi", // nieuw, nalezen
-    'be.c.details.b': "Bilowga shaqo, waxaad bixisaa macluumaadkaaga: magacaaga, cinwaankaaga, lambarka taleefankaaga, taariikhda dhalashadaada iyo rijksregisternummer-kaaga (ama bisnummer). Magacaaga si tartiib ah u xarfee, xaraf xaraf. Kadib ka hubi magacaaga qandaraaskaaga iyo loonbrief-kaaga. Khalad ku jira magacaaga ama lambarkaaga wuxuu dhibaato ku keeni karaa mushaharkaaga ama canshuurtaada. Cinwaan cusub ama lambar taleefan oo cusub? U sheeg loo-shaqeeyahaaga.", // nieuw, nalezen
-    'be.c.details.p': "Aan xarfeeyo: A, L, I.", // nieuw, nalezen
-    'be.c.details.s': "Taleefanka, xafiiska shaqo-qorista (interimkantoor) ayaa qoraya magacaaga dambe. Waxaad maqlaysaa inay si khalad ah u qorayaan. Maxaad samaynaysaa?", // nieuw, nalezen
-    'be.c.details.o1': "Magacaaga si tartiib ah u xarfee oo ka codso inay dib kuugu akhriyaan.", // nieuw, nalezen
-    'be.c.details.o2': "Waxba ha odhan: khalad yar oo magacaaga ku jira dhib ma leh.", // nieuw, nalezen
-    'be.c.details.o3': "Taleefanka dhig, oo rajee inay khaladka goor dambe helaan.", // nieuw, nalezen
-    'be.c.details.w': "Magacaagu waa inuu isku mid noqdaa qandaraaskaaga, loonbrief-kaaga iyo kaarka aqoonsiga ama kaarka deganaanshaha. Markaas mushaharkaaga iyo canshuurtaadu way sax noqdaan. Xarfaynta iyo dib-u-akhrintu waa hubin degdeg ah.", // nieuw, nalezen
+    'be.s.details.3': "Foomkan waxaa iska leh xafiiska canshuurta (FOD Financiën).", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details': "Macluumaadkaaga: si sax ah u bixi", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.b': "Bilowga shaqo, waxaad bixisaa macluumaadkaaga: magacaaga, cinwaankaaga, lambarka taleefankaaga, taariikhda dhalashadaada iyo rijksregisternummer-kaaga (ama bisnummer). Magacaaga si tartiib ah u xarfee, xaraf xaraf. Kadib ka hubi magacaaga qandaraaskaaga iyo loonbrief-kaaga. Khalad ku jira magacaaga ama lambarkaaga wuxuu dhibaato ku keeni karaa mushaharkaaga ama canshuurtaada. Cinwaan cusub ama lambar taleefan oo cusub? U sheeg loo-shaqeeyahaaga.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.p': "Aan xarfeeyo: A, L, I.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.s': "Taleefanka, xafiiska shaqo-qorista (interimkantoor) ayaa qoraya magacaaga dambe. Waxaad maqlaysaa inay si khalad ah u qorayaan. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o1': "Magacaaga si tartiib ah u xarfee oo ka codso inay dib kuugu akhriyaan.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o2': "Waxba ha odhan: khalad yar oo magacaaga ku jira dhib ma leh.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.o3': "Taleefanka dhig, oo rajee inay khaladka goor dambe helaan.", // nieuw, nalezen // nagelezen AI 15 dec
+    'be.c.details.w': "Magacaagu waa inuu isku mid noqdaa qandaraaskaaga, loonbrief-kaaga iyo kaarka aqoonsiga ama kaarka deganaanshaha. Markaas mushaharkaaga iyo canshuurtaadu way sax noqdaan. Xarfaynta iyo dib-u-akhrintu waa hubin degdeg ah.", // nieuw, nalezen // nagelezen AI 15 dec
 };
