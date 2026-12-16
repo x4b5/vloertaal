@@ -491,11 +491,36 @@ export function onSpeechLength(fn: SpeechLengthListener): () => void {
 
 let speechTurn = 0;
 
+/**
+ * A line being said now, for a listener that comes after it started (sayingNow): the reply of "Zeg
+ * het in het Nederlands" appears in the same tap that plays it, so its word light subscribes a
+ * moment after the start (the owner, 16 December 2026: "de reactie wordt niet belicht").
+ * `at`: when it started to sound (performance.now); `clip`: once a recording plays, its length report.
+ */
+export interface SayingNow {
+  slow: boolean;
+  speed: number;
+  loading: boolean;
+  at: number;
+  clip?: { at: number; seconds: number; rate: number; measured?: MeasuredPairs };
+}
+const saying = new Map<string, SayingNow>();
+
+/** The line `text` as it sounds now (started, not ended), or undefined. */
+export function sayingNow(text: string): SayingNow | undefined {
+  return saying.get(text);
+}
+
 /** The lines that started and did not end yet: a stop ends them (a talking mouth, a speaker button). */
 const sounding = new Map<string, boolean>();
 function emitSpeech(text: string, speaking: boolean, slow: boolean, speed = 1, loading = false): void {
-  if (speaking) sounding.set(text, slow);
-  else sounding.delete(text);
+  if (speaking) {
+    sounding.set(text, slow);
+    saying.set(text, { slow, speed, loading, at: performance.now() });
+  } else {
+    sounding.delete(text);
+    saying.delete(text);
+  }
   speechListeners.forEach((fn) => fn(text, speaking, slow, speed, loading));
 }
 
@@ -789,6 +814,8 @@ function playClip(url: string, text: string, slow: boolean, lang: 'nl' | 'en', v
     clipGuard = setTimeout(end, length);
     if (Number.isFinite(audio.duration) && audio.duration > 0) {
       const measured = wordTimes.pairsFor(url);
+      const now = saying.get(text);
+      if (now) saying.set(text, { ...now, loading: false, clip: { at: performance.now(), seconds: audio.duration, rate: rate || 1, measured } });
       lengthListeners.forEach((fn) => fn(text, audio.duration, rate || 1, measured));
     }
   }, () => {
