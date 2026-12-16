@@ -34,7 +34,8 @@ const lines: BeTaal['lines'] = {
   's.bsn.3': { nl: 'Ik log in met itsme of met mijn eID.', en: 'I log in with itsme or with my eID.' },
   'c.bsn.q': { nl: 'Mag ik je verblijfskaart zien?', en: 'May I see your residence card?' },
   'c.bsn.a': { nl: 'Ja, hier. Mijn rijksregisternummer staat erop.', en: 'Yes, here. My national register number is on it.' },
-  'w.borg': { nl: 'de huurwaarborg', en: 'the rental deposit', picture: false },
+  // The same deposit: the Dutch borg's memory picture (a coin to the house and back; 16 December 2026).
+  'w.borg': { nl: 'de huurwaarborg', en: 'the rental deposit', picture: 'same' },
   'w.inhouden': { nl: 'afhouden', en: 'to take off (from your pay)', picture: false },
   's.housing.2': { nl: 'Krijg ik de huurwaarborg terug?', en: 'Do I get the rental deposit back?' },
   'c.housing.q': { nl: 'De huur houden we af van je loon.', en: 'We take the rent off your pay.' },
