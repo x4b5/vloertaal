@@ -140,7 +140,10 @@ const patchWord = (lines: Record<string, BeLine>) => <T extends { id: string; nl
   const line = lines[x.id];
   if (!line) return x;
   const { picture, emoji, alt, nl, en } = line;
-  return { ...x, id: taalBeId(x.id), nl, en, ...(emoji ? { emoji } : {}), ...(alt ? { alt } : {}), ...(picture === false ? { picture: false } : {}) };
+  const word = { ...x, id: taalBeId(x.id), nl, en, ...(emoji ? { emoji } : {}), ...(alt ? { alt } : {}), ...(picture === false ? { picture: false } : {}) };
+  // 'own': a drawing of its own, so not the Dutch word's "no picture" or "memory picture".
+  if (picture === 'own') delete (word as { picture?: unknown }).picture;
+  return word;
 };
 
 /** A Dutch lesson with the B lines of its unit (the same object when none of its lines changes). */

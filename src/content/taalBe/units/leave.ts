@@ -25,7 +25,8 @@ import type { BeTaal } from '../types';
 // ⚖️ check: Geboorteverlof: leave for the other parent after a birth ⚖️ (Arbeidsovereenkomstenwet
 // art. 30 §2; riziv.fgov.be "geboorteverlof voor werknemers"; tijd.ts).
 const lines: BeTaal['lines'] = {
-  'w.calamiteitenverlof': { nl: 'het verlof om dwingende redenen', en: 'the leave for urgent reasons (often unpaid)' },
+  // The same leave for an emergency at home: the Dutch calamiteitenverlof's memory picture (16 December 2026).
+  'w.calamiteitenverlof': { nl: 'het verlof om dwingende redenen', en: 'the leave for urgent reasons (often unpaid)', picture: 'same' },
   's.kids.2': { nl: 'Mag ik verlof om dwingende redenen opnemen?', en: 'May I take leave for urgent reasons?' },
   'w.zorgverlof': { nl: 'het geboorteverlof', en: 'the birth leave (for the other parent, when a baby is born)', emoji: '👶' },
 };

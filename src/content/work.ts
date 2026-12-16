@@ -374,7 +374,7 @@ const coreUnits: Unit[] = [
           { id: 'w.aanvragen', nl: 'aanvragen', en: 'to ask for, to apply for', emoji: '📝', picture: 'hook' },
           { id: 'w.feestdag', nl: 'de feestdag', en: 'the public holiday', emoji: '🎉', picture: 'hook' },
           { id: 'w.vrij', nl: 'vrij', en: 'free, not working', emoji: '🆓', picture: 'hook' },
-          { id: 'w.calamiteitenverlof', nl: 'het calamiteitenverlof', en: 'the emergency leave', emoji: '🚨', picture: false },
+          { id: 'w.calamiteitenverlof', nl: 'het calamiteitenverlof', en: 'the emergency leave', emoji: '🚨', picture: 'hook' },
         ],
         sentences: [
           { id: 's.leave.1', nl: 'Ik wil verlof aanvragen.', en: 'I want to ask for leave.' },
@@ -769,7 +769,7 @@ const laterUnits: Unit[] = [
         ['huisartsenpost', 'de huisartsenpost', 'the GP service for evening, night and weekend', '🌙'],
         ['apotheek', 'de apotheek', 'the pharmacy', '⚕️'],
         ['recept', 'het recept', 'the prescription', '📋'],
-        ['spoed', 'spoed', 'urgent', '⚡', false],
+        ['spoed', 'spoed', 'urgent', '⚡', 'hook'],
         ['ambulance', 'de ambulance', 'the ambulance', '🚑'],
       ],
       [
@@ -790,7 +790,7 @@ const laterUnits: Unit[] = [
         ['eigenrisico', 'het eigen risico', 'the own risk (costs you pay first)', '🧮', false],
         ['zorgtoeslag', 'de zorgtoeslag', 'the healthcare allowance', '🤲', false],
         ['verzekeraar', 'de verzekeraar', 'the insurer', '☂️', false],
-        ['permaand', 'per maand', 'per month', '📅', false],
+        ['permaand', 'per maand', 'per month', '📅', 'hook'],
         ['vergoeden', 'vergoeden', 'to pay for (cover) costs', '💱', false],
       ],
       [
@@ -1200,7 +1200,7 @@ const sectorUnits: Unit[] = [
         ['misselijk', 'misselijk', 'sick (you feel you must throw up)', '🤢'],
         ['benauwd', 'benauwd', 'short of breath', '😮‍💨'],
         ['koorts', 'de koorts', 'the fever', '🤒'],
-        ['verward', 'verward', 'confused (the person does not know where they are)', '😕', false],
+        ['verward', 'verward', 'confused (the person does not know where they are)', '😕', 'hook'],
         ['anders', 'anders', 'different (not as normal)', '🔀', false],
       ],
       [
@@ -1219,7 +1219,7 @@ const sectorUnits: Unit[] = [
         ['bed', 'het bed', 'the bed', '🛏️'],
         ['opstaan', 'opstaan', 'to get up, to stand up', '🧍'],
         ['gaanzitten', 'gaan zitten', 'to sit down', '🪑'],
-        ['voorzichtig', 'voorzichtig', 'careful, gentle', '🫶', false],
+        ['voorzichtig', 'voorzichtig', 'careful, gentle', '🫶', 'hook'],
       ],
       [
         ['Ik help u met opstaan.', 'I will help you get up.'],
@@ -1294,7 +1294,7 @@ const sectorUnits: Unit[] = [
         ['terras', 'het terras', 'the terrace (tables outside)', '⛱️'],
         ['tafel', 'de tafel', 'the table', '🪑'],
         ['dienblad', 'het dienblad', 'the tray', '🍱'],
-        ['wachten', 'wachten', 'to wait', '⏳', false],
+        ['wachten', 'wachten', 'to wait', '⏳', 'hook'],
       ],
       [
         ['Heet! Ik kom achter je langs.', 'Hot! I am passing behind you.'],
@@ -3933,7 +3933,7 @@ const aiUnit = unit('ai', 'AI and smart apps', 'Slimme apps en AI', '🤖', '#5a
       ['filmpje', 'het filmpje', 'the (short) video', '🎬'],
       ['ophangen', 'ophangen', 'to hang up (the phone)', '📵'],
       ['nummer', 'het nummer', 'the (phone) number', '📇'],
-      ['haast', 'de haast', 'the hurry, the rush', '⏰', false],
+      ['haast', 'de haast', 'the hurry, the rush', '⏰', 'hook'],
     ],
     [
       ['Is dit echt of nep?', 'Is this real or fake?'],
@@ -4330,8 +4330,8 @@ const leaveMore: Lesson[] = [
       ['kinderopvang', 'de kinderopvang', 'the childcare, the daycare', '🧸'],
       ['ophalen', 'ophalen', 'to pick up (go and get someone)', '🚸'],
       ['ziekkind', 'een ziek kind', 'a sick child', '🧒'],
-      ['ouderschapsverlof', 'het ouderschapsverlof', 'the parental leave', '👨‍👧', false],
-      ['zorgverlof', 'het zorgverlof', 'the care leave (time off to care for a sick family member)', '🫶', false],
+      ['ouderschapsverlof', 'het ouderschapsverlof', 'the parental leave', '👨‍👧', 'hook'],
+      ['zorgverlof', 'het zorgverlof', 'the care leave (time off to care for a sick family member)', '🫶', 'hook'],
     ],
     [
       ['Mijn kind is ziek. Ik moet het ophalen.', 'My child is sick. I have to pick my child up.'],
@@ -4360,7 +4360,7 @@ const sickMore: Lesson[] = [
       ['halvedagen', 'halve dagen', 'half days (you work part of the day)', '🌗', 'hook'],
       ['lichtwerk', 'licht werk', 'light work (not heavy)', '🪶'],
       ['zwaarwerk', 'zwaar werk', 'heavy work', '🏋️'],
-      ['herstellen', 'herstellen', 'to recover, to get well again', '🌱', false],
+      ['herstellen', 'herstellen', 'to recover, to get well again', '🌱', 'hook'],
       ['welkomterug', 'welkom terug', 'welcome back', '🤗'],
     ],
     [
@@ -4789,7 +4789,7 @@ const entreeMore: Record<string, Lesson[]> = {
         ['bewegen', 'bewegen', 'to move, to be active', '🚶'],
         ['moe', 'moe', 'tired', '🥱'],
         ['drugs', 'de drugs', 'the drugs', '🚷', false],
-        ['somber', 'somber', 'low, down (sad for a long time)', '🌫️', false],
+        ['somber', 'somber', 'low, down (sad for a long time)', '🌫️', 'hook'],
       ],
       [
         ['Ik ben erg moe vandaag.', 'I am very tired today.'],
@@ -4812,12 +4812,12 @@ const entreeMore: Record<string, Lesson[]> = {
       'feelwell',
       'Feeling good at work',
       [
-        ['werkdruk', 'de werkdruk', 'the pressure of work (too much work in too little time)', '😮‍💨', false],
+        ['werkdruk', 'de werkdruk', 'the pressure of work (too much work in too little time)', '😮‍💨', 'hook'],
         ['wakkerliggen', 'wakker liggen', 'to lie awake (you cannot sleep)', '🛏️'],
-        ['ploegendienst', 'de ploegendienst', 'shift work (early, late and night shifts in turn)', '🔄', false],
-        ['heimwee', 'het heimwee', 'homesickness (you miss home)', '🧳', false],
+        ['ploegendienst', 'de ploegendienst', 'shift work (early, late and night shifts in turn)', '🔄', 'hook'],
+        ['heimwee', 'het heimwee', 'homesickness (you miss home)', '🧳', 'hook'],
         ['familie', 'de familie', 'the family', '👨‍👩‍👧'],
-        ['alleen', 'alleen', 'alone', '🧍', false],
+        ['alleen', 'alleen', 'alone', '🧍', 'hook'],
       ],
       [
         ['Ik slaap slecht door de ploegendienst.', 'I sleep badly because of the shift work.'],
@@ -5060,11 +5060,11 @@ const basisFour: Record<string, Lesson[]> = {
       'Planning your holiday',
       [
         ['saldo', 'het saldo', 'the balance (how many days you still have)', '⚖️', false],
-        ['goedkeuren', 'goedkeuren', 'to approve (to say yes to it)', '✅', false],
-        ['verlopen', 'verlopen', 'to expire (it is no longer valid)', '⌛', false],
+        ['goedkeuren', 'goedkeuren', 'to approve (to say yes to it)', '✅', 'hook'],
+        ['verlopen', 'verlopen', 'to expire (it is no longer valid)', '⌛', 'hook'],
         ['zomervakantie', 'de zomervakantie', 'the summer holiday', '☀️'],
-        ['drukte', 'de drukte', 'the busy time (a lot of work)', '🐝', false],
-        ['aanvraag', 'de aanvraag', 'the request (you ask for something, often on a form)', '🗒️', false],
+        ['drukte', 'de drukte', 'the busy time (a lot of work)', '🐝', 'hook'],
+        ['aanvraag', 'de aanvraag', 'the request (you ask for something, often on a form)', '🗒️', 'hook'],
       ],
       [
         ['Hoeveel vakantiedagen heb ik nog?', 'How many days off do I still have?'],
@@ -5079,10 +5079,10 @@ const basisFour: Record<string, Lesson[]> = {
       [
         ['bruiloft', 'de bruiloft', 'the wedding', '💒'],
         ['begrafenis', 'de begrafenis', 'the funeral', '🕯️'],
-        ['geboorteverlof', 'het geboorteverlof', 'the birth leave (for the partner, when a baby is born)', '👶', false],
+        ['geboorteverlof', 'het geboorteverlof', 'the birth leave (for the partner, when a baby is born)', '👶', 'hook'],
         ['bijzonderverlof', 'het bijzonder verlof', 'the special leave (for example for a wedding or a funeral)', '📅', false],
         ['kerstdagen', 'de kerstdagen', 'Christmas (the two Christmas days)', '🎄'],
-        ['vrijvragen', 'vrij vragen', 'to ask for a day off', '🙋', false],
+        ['vrijvragen', 'vrij vragen', 'to ask for a day off', '🙋', 'hook'],
       ],
       [
         ['Mijn broer gaat trouwen. Kan ik vrij vragen?', 'My brother is getting married. Can I ask for a day off?'],
@@ -5103,9 +5103,9 @@ const basisFour: Record<string, Lesson[]> = {
         ['hoofdpijn', 'de hoofdpijn', 'the headache', '😣'],
         ['griep', 'de griep', 'the flu', '🤧'],
         ['verkouden', 'verkouden', 'having a cold', '😷'],
-        ['nietlekker', 'niet lekker', 'not well (you feel a bit sick)', '😕', false],
+        ['nietlekker', 'niet lekker', 'not well (you feel a bit sick)', '😕', 'hook'],
         ['naarhuis', 'naar huis gaan', 'to go home', '🚶‍♀️'],
-        ['uitzieken', 'uitzieken', 'to stay home until you are well', '🛏️', false],
+        ['uitzieken', 'uitzieken', 'to stay home until you are well', '🛏️', 'hook'],
       ],
       [
         ['Ik voel me niet lekker.', 'I do not feel well.'],
@@ -5122,7 +5122,7 @@ const basisFour: Record<string, Lesson[]> = {
         ['verzekering', 'de verzekering', 'the insurance', '☂️', false],
         ['schadevergoeding', 'de schadevergoeding', 'the compensation (money for the damage)', '💷', false],
         ['oorzaak', 'de oorzaak', 'the cause (why it happened)', '❓', false],
-        ['letsel', 'het letsel', 'the injury (harm to your body)', '🦴', false],
+        ['letsel', 'het letsel', 'the injury (harm to your body)', '🦴', 'hook'],
         ['verklaring', 'de verklaring', 'the statement (what you write or say about what happened)', '🖊️', false],
       ],
       [
