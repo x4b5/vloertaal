@@ -1,37 +1,26 @@
 import type { JSX } from 'react';
-import { Clock, Ground, PAL, Shade } from '../kit';
+import { Clock, Ground, PAL } from '../kit';
 import { HardHat } from '../gear';
 import { Bust } from '../bust';
 
 export default {
-  // "de rusttijd": the rest time between two shifts — Henk asleep in the bed of "slapen"; on the
-  // night table his hard hat lies ready, in front of the alarm clock set for the next shift.
-  // A memory picture ('hook').
+  // "de rusttijd": the rest time between two shifts. Henk asleep in the bed of "slapen" (the same
+  // width, so the blanket lies flat); where "slapen" has the moon, the alarm clock set for the next
+  // shift, and his hard hat lies ready on the foot of the bed. A memory picture ('hook').
   'w.rusttijd': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={58} cy={106} rx={52} ry={3.5} />
-      {/* The scene, a little larger than drawn: its floor stays at y 106 */}
-      <g transform="translate(58 106) scale(1.08) translate(-58 -106)">
-        {/* The night table */}
-        <rect x="80" y="76" width="24" height="30" rx="1.6" fill={PAL.woodShade} />
-        <rect x="80" y="76" width="20" height="30" rx="1.6" fill={PAL.wood} />
-        <path d="M83 90H97" stroke={PAL.woodShade} strokeWidth="1.6" />
-        {/* The alarm clock, and the hard hat in front of it */}
-        <Clock cx={96} cy={63} r={10} hour={6} minute={0} rim={PAL.red} rimShade={PAL.redShade} bells />
-        <HardHat x={87} y={76} s={0.24} worn />
-        {/* The bed, as in "slapen" */}
-        <rect x="12" y="92" width="66" height="12" rx="2" fill={PAL.wood} />
-        <rect x="12" y="62" width="6" height="42" rx="1.6" fill={PAL.woodShade} />
-        <rect x="16" y="74" width="38" height="22" rx="8" fill={PAL.paperShade} />
-        <rect x="16" y="72" width="38" height="20" rx="8" fill={PAL.white} />
-        <g transform="translate(22 66) rotate(-90)">
-          <Bust who="henk" x={0} y={44} scale={0.54} emotion="rest" />
-        </g>
-        <Shade color={PAL.blue} opacity={0.35} at={[78, 70, 10, 30]}>
-          <path d="M46 56Q46 46 54 46H72Q76 46 76 50V94H46Z" fill={PAL.blueLight} />
-        </Shade>
-        <path d="M46 56Q46 46 54 46H60V94H46Z" fill={PAL.ice} />
+      <Ground cy={106} rx={50} ry={3.5} />
+      <rect x="10" y="92" width="100" height="12" rx="4" fill={PAL.wood} />
+      <rect x="14" y="74" width="44" height="22" rx="11" fill={PAL.paperShade} />
+      <rect x="14" y="72" width="44" height="20" rx="10" fill={PAL.white} />
+      <g transform="translate(20 66) rotate(-90)">
+        <Bust who="henk" x={0} y={44} scale={0.56} emotion="rest" />
       </g>
+      <path d="M48 54Q48 45 56 45H104Q110 45 110 51V94H48Z" fill={PAL.blueLight} />
+      <path d="M48 54Q48 45 56 45H62V94H48Z" fill={PAL.ice} />
+      <path d="M88 45H104Q110 45 110 51V94H88Z" fill={PAL.blue} opacity=".35" />
+      <HardHat x={84} y={45} s={0.3} worn />
+      <Clock cx={96} cy={21} r={11} hour={6} minute={0} rim={PAL.red} rimShade={PAL.redShade} bells />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

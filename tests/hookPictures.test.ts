@@ -53,7 +53,10 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   'w.wijzigen', 'w.onlinezetten', 'w.wissen', 'w.bestand', 'w.update', 'w.installeren',
   // Portie 4, maatschappij, buurt en klanten:
   'w.gezellig', 'w.socialemedia', 'w.grapje', 'w.lidworden', 'w.onderhandelen', 'w.verkiezing', 'w.gemeenteraad', 'w.stempas', 'w.burgemeester', 'w.advocaat',
-  'w.kennismaken', 'w.overlast', 'w.vrijwilligerswerk', 'w.aanspreken', 'w.verdwalen', 'w.vandaagnog', 'w.excuses', 'w.ontevreden', 'w.agressief'];
+  'w.kennismaken', 'w.overlast', 'w.vrijwilligerswerk', 'w.aanspreken', 'w.verdwalen', 'w.vandaagnog', 'w.excuses', 'w.ontevreden', 'w.agressief',
+  // Portie 5, afronden, baanverlies, ploegen, samenwerken en tijd:
+  'w.rusttijd', 'w.werkdag', 'w.achterelkaar', 'w.overdracht', 'w.aflossen', 'w.werkloos', 'w.ontslagnemen', 'w.opzeggen', 'w.uitschrijven', 'w.baan', 'w.bijwerken',
+  'w.missen', 'w.rustig', 'w.inwerken', 'w.stap', 'w.materiaal', 'w.nakijken', 'w.afmelden', 'w.overdoen', 'w.vergeten', 'w.achterlaten'];
 
 describe('memory pictures', () => {
   it('the hard words have one, and each has its drawing', async () => {

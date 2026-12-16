@@ -907,9 +907,9 @@ const laterUnits: Unit[] = [
       [
         ['uitkering', 'de uitkering', 'the benefit (money from the government)', '💶', false],
         ['ww', 'de WW', 'the unemployment benefit', '🛟', false],
-        ['werkloos', 'werkloos', 'unemployed', '😔', false],
+        ['werkloos', 'werkloos', 'unemployed', '😔', 'hook'],
         ['uwv', 'het UWV', 'UWV (the office for work and benefits)', '🏢', false],
-        ['ontslagnemen', 'ontslag nemen', 'to quit your job', '🚶', false],
+        ['ontslagnemen', 'ontslag nemen', 'to quit your job', '🚶', 'hook'],
         ['werkzoekende', 'de werkzoekende', 'the job seeker', '🔭'],
       ],
       [
@@ -933,8 +933,8 @@ const laterUnits: Unit[] = [
       'When your job ends',
       [
         ['eindafrekening', 'de eindafrekening', 'the final pay (your last pay when a job ends)', '🧾', false],
-        ['opzeggen', 'opzeggen', 'to end (a contract), to cancel', '✂️', false],
-        ['uitschrijven', 'uitschrijven', 'to deregister (take your name off a list)', '🗂️', false],
+        ['opzeggen', 'opzeggen', 'to end (a contract), to cancel', '✂️', 'hook'],
+        ['uitschrijven', 'uitschrijven', 'to deregister (take your name off a list)', '🗂️', 'hook'],
         ['sleutel', 'de sleutel', 'the key', '🗝️'],
         ['verhuizen', 'verhuizen', 'to move (to another home)', '🚚'],
         ['busje', 'het busje', 'the van (a small bus)', '🚐'],
@@ -953,10 +953,10 @@ const laterUnits: Unit[] = [
       'newjob',
       'Looking for new work',
       [
-        ['baan', 'de baan', 'the job', '👷', false],
+        ['baan', 'de baan', 'the job', '👷', 'hook'],
         ['zoeken', 'zoeken', 'to look for', '🔍'],
         ['bewaren', 'bewaren', 'to keep', '🗄️'],
-        ['bijwerken', 'bijwerken', 'to update', '🔃', false],
+        ['bijwerken', 'bijwerken', 'to update', '🔃', 'hook'],
         ['gratis', 'gratis', 'free (no cost)', '🎁'],
         ['nooit', 'nooit', 'never', '⛔', 'hook'],
       ],
@@ -980,7 +980,7 @@ const laterUnits: Unit[] = [
         ['ontvangstbewijs', 'het ontvangstbewijs', 'the receipt, the proof (a paper that says they got it from you)', '🧾'],
         ['spullen', 'de spullen', 'the things, your stuff', '🎒'],
         ['samenwerking', 'de samenwerking', 'working together, the cooperation', '🤝', false],
-        ['missen', 'missen', 'to miss (someone)', '🥲', false],
+        ['missen', 'missen', 'to miss (someone)', '🥲', 'hook'],
       ],
       [
         ['Waar moet ik mijn pasje en mijn werkkleding inleveren?', 'Where must I hand in my card and my work clothes?'],
@@ -1139,8 +1139,8 @@ const sectorUnits: Unit[] = [
         ['vroegedienst', 'de vroege dienst', 'the early shift', '🌅'],
         ['latedienst', 'de late dienst', 'the late shift', '🌇'],
         ['nachtdienst', 'de nachtdienst', 'the night shift', '🌙'],
-        ['overdracht', 'de overdracht', 'the handover (you tell the next shift what happened)', '🤝', false],
-        ['aflossen', 'aflossen', 'to take over from (the next person comes, and you can go)', '🔄', false],
+        ['overdracht', 'de overdracht', 'the handover (you tell the next shift what happened)', '🤝', 'hook'],
+        ['aflossen', 'aflossen', 'to take over from (the next person comes, and you can go)', '🔄', 'hook'],
         ['teamleider', 'de teamleider', 'the team leader', '🧑‍💼'],
       ],
       [
@@ -4395,7 +4395,7 @@ const finishUnit = unit('finish', 'Finishing your work', 'Je werk afronden', '�
       ['werkbon', 'de werkbon', 'the work order (a paper or app with your task)', '📝'],
       ['lezen', 'lezen', 'to read', '👓'],
       ['aantal', 'het aantal', 'the number (how many)', '#️⃣', false],
-      ['materiaal', 'het materiaal', 'the materials (what you need for the work)', '🧱', false],
+      ['materiaal', 'het materiaal', 'the materials (what you need for the work)', '🧱', 'hook'],
       ['klaarleggen', 'klaarleggen', 'to put ready (put out what you need)', '🗂️', 'hook'],
       ['handtekening', 'de handtekening', 'the signature', '🖋️'],
     ],
@@ -4411,8 +4411,8 @@ const finishUnit = unit('finish', 'Finishing your work', 'Je werk afronden', '�
     'Done, or not yet?',
     [
       ['opruimen', 'opruimen', 'to tidy up, to put things away', '🧽'],
-      ['nakijken', 'nakijken', 'to check (look at the work again)', '🔎', false],
-      ['afmelden', 'afmelden', 'to sign off (say that you are done and leave)', '📣', false],
+      ['nakijken', 'nakijken', 'to check (look at the work again)', '🔎', 'hook'],
+      ['afmelden', 'afmelden', 'to sign off (say that you are done and leave)', '📣', 'hook'],
       ['kapot', 'kapot', 'broken', '🪫'],
       ['opslot', 'op slot', 'locked', '🔐'],
       // "de bijzonderheid" (B1) became "de deur", the door of the tip's "De deur zat op slot."; the id stays.
@@ -5224,9 +5224,9 @@ const basisFour: Record<string, Lesson[]> = {
       [
         ['checklist', 'de checklist', 'the checklist (a list of things to check)', '📋'],
         ['afvinken', 'afvinken', 'to tick off (put a tick behind a task)', '✔️'],
-        ['overdoen', 'overdoen', 'to do again', '🔂', false],
+        ['overdoen', 'overdoen', 'to do again', '🔂', 'hook'],
         ['compleet', 'compleet', 'complete (nothing is missing)', '🧩', false],
-        ['vergeten', 'vergeten', 'to forget', '🤦', false],
+        ['vergeten', 'vergeten', 'to forget', '🤦', 'hook'],
         ['resultaat', 'het resultaat', 'the result', '🏆', false],
       ],
       [
@@ -5245,7 +5245,7 @@ const basisFour: Record<string, Lesson[]> = {
         ['vloer', 'de vloer', 'the floor', '🟫'],
         ['uitdoen', 'uitdoen', 'to switch off (the light, a machine)', '💡'],
         ['alslaatste', 'als laatste', 'as the last one', '🔚', false],
-        ['achterlaten', 'achterlaten', 'to leave behind (how you leave your place)', '🧳', false],
+        ['achterlaten', 'achterlaten', 'to leave behind (how you leave your place)', '🧳', 'hook'],
       ],
       [
         ['Ik laat mijn plek netjes achter.', 'I leave my place tidy.'],

@@ -12,16 +12,16 @@ export default {
       <Bust who="henk" x={86} y={124} scale={0.56} flip bold expr="pleased" />
       <Bust
         who="bram"
-        x={34}
+        x={38}
         y={124}
         scale={0.56}
         bold
         talk
         expr="pleased"
-        reach={[{ side: 'l', x: 13, y: 76, rotate: -8, scale: 0.5, fore: 18 }]}
+        reach={[{ side: 'l', x: 19, y: 76, rotate: -8, scale: 0.5, fore: 18 }]}
       />
-      <Bubble x={34} y={8} w={50} h={38} tail="left">
-        <Tick x={59} y={26} r={13} />
+      <Bubble x={38} y={8} w={50} h={38} tail="left">
+        <Tick x={63} y={26} r={13} />
       </Bubble>
     </g>
   ),

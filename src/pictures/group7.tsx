@@ -41,7 +41,7 @@ function Hook({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 }
 
 /** An industrial machine: blue cabinet, a window with a gear, a control panel and a beacon. */
-function Machine({ fault = false, run = false }: { fault?: boolean; run?: boolean }) {
+export function Machine({ fault = false, run = false }: { fault?: boolean; run?: boolean }) {
   return (
     <g>
       <Ground cx={60} cy={105} rx={48} ry={4.5} />
