@@ -30,6 +30,27 @@ import verward from './beeld2/verward';
 import voorzichtig from './beeld2/voorzichtig';
 import wachten from './beeld2/wachten';
 import haast from './beeld2/haast';
+// Portie 2: opleiding en stage.
+import onthouden from './beeld2/onthouden';
+import zelfstandig from './beeld2/zelfstandig';
+import oefenen from './beeld2/oefenen';
+import vastleggen from './beeld2/vastleggen';
+import slagen from './beeld2/slagen';
+import halen from './beeld2/halen';
+import waarderen from './beeld2/waarderen';
+import bijbaan from './beeld2/bijbaan';
+import nauwkeurig from './beeld2/nauwkeurig';
+import meeloopdag from './beeld2/meeloopdag';
+import aanmelden from './beeld2/aanmelden';
+import opendag from './beeld2/opendag';
+import praktijkopleider from './beeld2/praktijkopleider';
+import stagebegeleider from './beeld2/stagebegeleider';
+import leerbedrijf from './beeld2/leerbedrijf';
+import voorbeeld from './beeld2/voorbeeld';
+import verslag from './beeld2/verslag';
+import begeleiding from './beeld2/begeleiding';
+import gezakt from './beeld2/gezakt';
+import be_taalhuis from './beeld2/be-taalhuis';
 
 export default {
   ...calamiteitenverlof,
@@ -57,4 +78,24 @@ export default {
   ...voorzichtig,
   ...wachten,
   ...haast,
+  ...onthouden,
+  ...zelfstandig,
+  ...oefenen,
+  ...vastleggen,
+  ...slagen,
+  ...halen,
+  ...waarderen,
+  ...bijbaan,
+  ...nauwkeurig,
+  ...meeloopdag,
+  ...aanmelden,
+  ...opendag,
+  ...praktijkopleider,
+  ...stagebegeleider,
+  ...leerbedrijf,
+  ...voorbeeld,
+  ...verslag,
+  ...begeleiding,
+  ...gezakt,
+  ...be_taalhuis,
 } as Record<string, () => JSX.Element>;
