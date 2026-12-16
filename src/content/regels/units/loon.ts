@@ -65,7 +65,7 @@ export const loonUnit: RuleUnit = {
             { id: 'b', text: 'Ze vraagt meteen hetzelfde loon als haar collega.', best: false, feedback: 'Vragen mag. Maar er is een regel voor leeftijd.' },
             { id: 'c', text: 'Ze denkt: nieuwe mensen verdienen altijd minder.', best: false, feedback: 'Niet altijd. Check eerst wat de regel is.' },
           ],
-          why: 'Ben je jonger dan 21? Dan is je minimumloon lager. Dat heet jeugdloon.', whyMore: 'Vanaf 21 krijg je het volle minimumloon. Je loon mag nooit lager zijn. Het bedrag per uur staat op rijksoverheid.nl. Je cao kan meer geven.',
+          why: 'Ben je jonger dan 21? Dan is je minimumloon lager. Dat heet jeugdloon.', whyMore: 'Vanaf 21 krijg je het volle minimumloon. Je loon mag nooit lager zijn. Het bedrag per uur staat op rijksoverheid.nl. Je cao kan meer geven. Een cao is een afspraak over loon en regels voor jouw soort werk.',
         },
         {
           kind: 'whatdo',
@@ -99,7 +99,7 @@ export const loonUnit: RuleUnit = {
             { id: 'b', who: 'vertrouwenspersoon', best: false, feedback: 'De vertrouwenspersoon helpt bij gedoe met mensen, niet bij je loon.' },
             { id: 'c', who: 'hr', best: true, feedback: 'Goed. HR of de loonadministratie maakt je loonstrook.' },
           ],
-          why: 'De loonadministratie of HR kan je loonstrook uitleggen.',
+          why: 'De loonadministratie of HR kan je loonstrook uitleggen. Daarop staat wat je verdient, en wat eraf gaat.',
         },
         { kind: 'model', id: 'r.l.loon.1.mo1', context: 'Je snapt je netto loon niet.', nl: 'Kunt u mij uitleggen waarom mijn netto loon zo laag is?' },
       ],
@@ -185,7 +185,7 @@ export const loonUnit: RuleUnit = {
           situation: 'Het is de 5e van de maand. Piotr heeft zijn loon nog niet. Vorige maand was het ook te laat. Wat kan Piotr het beste doen?',
           options: [
             { id: 'a', text: 'Hij wacht nog een maand. Het komt vast vanzelf.', best: false, feedback: 'Dat snap ik. Maar het is zijn geld, en hij heeft het nodig.' },
-            { id: 'b', text: 'Hij stopt meteen met werken tot het geld er is.', best: false, feedback: 'Riskant. Vraag eerst advies voordat je stopt.' },
+            { id: 'b', text: 'Hij stopt meteen met werken tot het geld er is.', best: false, feedback: 'Pas op. Vraag eerst advies voordat je stopt.' },
             { id: 'c', text: 'Hij vraagt het na, eerst zelf en dan per mail.', best: true, feedback: 'Goed. Helpt dat niet? Dan vraagt hij advies.' },
           ],
           why: 'Je loon moet op tijd op je rekening staan. Is het te laat? Vraag het eerst zelf.', whyMore: 'Op welke dag, staat in je contract of cao. Vraag het daarna per mail, met de datum. Helpt dat niet? Ga naar een vakbond of het Juridisch Loket. Betaalt je werkgever te laat? Dan moet die soms extra betalen.',

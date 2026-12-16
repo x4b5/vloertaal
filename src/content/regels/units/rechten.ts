@@ -74,9 +74,9 @@ export const rechtenUnit: RuleUnit = {
           options: [
             { id: 'a', text: 'Ze vraagt waarom, en ze vraagt advies.', best: true, feedback: 'Goed. Dan weet ze wat haar rechten zijn.' },
             { id: 'b', text: 'Ze doet hem af, en ze zegt er niets van.', best: false, feedback: 'Ik snap het. Maar het kan discriminatie zijn.' },
-            { id: 'c', text: 'Ze neemt meteen ontslag.', best: false, feedback: 'Dan verliest ze misschien rechten. Ze kan beter eerst advies vragen.' },
+            { id: 'c', text: 'Ze neemt meteen zelf ontslag.', best: false, feedback: 'Dan verliest ze misschien rechten. Ze kan beter eerst advies vragen.' },
           ],
-          why: 'Een regel over kleding moet een goede reden hebben. Anders kan het discriminatie zijn.', whyMore: 'Een goede reden is bijvoorbeeld veiligheid of hygiëne. Het College voor de Rechten van de Mens kan daar gratis een oordeel over geven.',
+          why: 'Een regel over kleding moet een goede reden hebben. Anders kan het discriminatie zijn.', whyMore: 'Een goede reden is bijvoorbeeld veiligheid of hygiëne. Het College voor de Rechten van de Mens kan gratis zeggen of het discriminatie is.',
         },
         {
           kind: 'whoask',
@@ -225,7 +225,7 @@ export const rechtenUnit: RuleUnit = {
           situation: 'Piotr is bang dat hij zijn werk en zijn kamer kwijtraakt. Wat kan Piotr het beste doen?',
           options: [
             { id: 'a', text: 'Hij zoekt hulp, ook al is hij bang.', best: true, feedback: 'Goed. Er zijn mensen die hem kunnen helpen.' },
-            { id: 'b', text: 'Hij wacht af. Het wordt vast beter als hij hard werkt.', best: false, feedback: 'Dat snap ik. Maar dit gaat meestal niet vanzelf over.' },
+            { id: 'b', text: 'Hij wacht af en werkt extra hard.', best: false, feedback: 'Dat snap ik. Maar dit gaat meestal niet vanzelf over.' },
             { id: 'c', text: 'Hij vraagt de baas beleefd om iets meer loon.', best: false, feedback: 'Mag. Maar het paspoort en de uren blijven een probleem.' },
           ],
           why: 'Uitbuiting is niet normaal, en het mag niet. Ben je in gevaar? Bel 112.', whyMore: 'Iedereen die in Nederland werkt, kan hulp krijgen. Je kunt het melden bij de Arbeidsinspectie, ook zonder je naam.',
@@ -336,7 +336,7 @@ export const rechtenUnit: RuleUnit = {
           id: 'r.l.rechten.4.tf2',
           statement: 'Je baas mag je zomaar ontslaan, als hij dat wil.',
           answer: false,
-          why: 'Je baas heeft meestal toestemming nodig van UWV of de rechter. Of jouw instemming.', whyMore: 'Bij ontslag krijg je vaak geld mee: de transitievergoeding. In de proeftijd en bij een tijdelijk contract gelden andere regels. Op staande voet ontslagen? Vraag meteen advies.',
+          why: 'Je baas heeft meestal toestemming nodig van UWV of de rechter. Of jij gaat er zelf mee akkoord.', whyMore: 'Bij ontslag krijg je vaak geld mee: de transitievergoeding. In de proeftijd en bij een tijdelijk contract gelden andere regels. Moet je van je baas meteen weg, zonder opzegtermijn? Vraag dan meteen advies.',
         },
         // De vakbond (rapport hiaten, hoofdstuk 3): word lid vóór je een probleem hebt.
         // ⚖️ check: Ben je net lid? Dan is er soms een wachttijd ⚖️. Dan helpt de vakbond nog niet bij

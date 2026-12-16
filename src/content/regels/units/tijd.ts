@@ -84,7 +84,7 @@ export const tijdUnit: RuleUnit = {
             { id: 'b', text: 'Hij vraagt wanneer het rooster vast hoort te staan.', best: true, feedback: 'Goed. Rustig vragen is de eerste stap.' },
             { id: 'c', text: 'Hij komt alleen nog op de dagen die hij zelf wil.', best: false, feedback: 'Dan breekt hij zelf afspraken. Praten werkt beter.' },
           ],
-          why: 'Je werkgever moet je werktijden op tijd laten weten. Meestal 4 weken van tevoren.', whyMore: 'Dat geldt tenzij de cao iets anders zegt. Een verandering moet een goede reden hebben.',
+          why: 'Je werkgever moet je werktijden op tijd laten weten. Meestal 4 weken van tevoren.', whyMore: 'Dat geldt tenzij de cao iets anders zegt. Een cao is een afspraak over loon en regels voor jouw soort werk. Een verandering moet een goede reden hebben.',
         },
         {
           kind: 'whoask',
@@ -216,7 +216,7 @@ export const tijdUnit: RuleUnit = {
           body: [
             'Je hoeft niet altijd over te werken. Het hangt af van je contract en je cao.',
             'Schrijf je extra uren op, met datum en tijd.',
-            'Check daarna je loonstrook.',
+            'Check daarna je loonstrook: daarop staat wat je verdient.',
             'Krijg je extra uren contant, buiten je loonstrook om? Dat is zwart werk.',
           ],
           rule: 'geschreven',
@@ -230,7 +230,7 @@ export const tijdUnit: RuleUnit = {
             { id: 'b', text: 'Hij zegt: "Vandaag niet. Morgen kan ik wel."', best: true, feedback: 'Goed. Duidelijk, en hij biedt iets anders aan.' },
             { id: 'c', text: 'Hij zegt "misschien", en hij belt zijn moeder.', best: false, feedback: 'Dan weet Henk niet of Kevin blijft.' },
           ],
-          why: 'Mensen hier vinden een duidelijk nee beter dan een vaag ja.', whyMore: 'Ja zeggen en het niet doen, kost veel vertrouwen. Bied een andere keer aan als dat kan.',
+          why: 'Mensen hier vinden een duidelijk nee beter dan een vaag ja.', whyMore: 'Zeg je ja en doe je het niet? Dan vertrouwen mensen je minder. Bied een andere keer aan als dat kan.',
         },
         // ⚖️ check: Het hangt af van je contract en je cao ⚖️.
         // ⚖️ check: Bij een noodgeval moet je soms wel ⚖️.
@@ -328,7 +328,7 @@ export const tijdUnit: RuleUnit = {
           situation: 'Wanneer vraagt Esra haar vakantie aan?',
           options: [
             { id: 'a', text: 'Ze wacht tot juni, zoals haar collega zegt.', best: false, feedback: 'Dan hebben anderen de weken misschien al.' },
-            { id: 'b', text: 'Ze boekt de reis alvast, en ze meldt het later.', best: false, feedback: 'Riskant. De baas moet het eerst goedvinden.' },
+            { id: 'b', text: 'Ze boekt de reis alvast, en ze meldt het later.', best: false, feedback: 'Pas op. De baas moet het eerst goedvinden.' },
             { id: 'c', text: 'Ze vraagt het nu al, per mail of in de app.', best: true, feedback: 'Goed. Vroeg en op papier geeft de beste kans.' },
           ],
           why: 'Vraag vrij op tijd en op papier. Je werkgever moet in principe ja zeggen.', whyMore: 'Alleen bij een heel goede reden van het bedrijf mag hij nee zeggen. Dat moet hij binnen 2 weken op papier laten weten. Vroeg je het op papier, en zegt je werkgever binnen 2 weken niets? Dan is je vakantie goedgekeurd.',

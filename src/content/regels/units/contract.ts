@@ -92,7 +92,7 @@ export const contractUnit: RuleUnit = {
           id: 'r.l.contract.1.wd3',
           situation: 'Ewa woont net in Nederland. Ze krijgt een baan aangeboden. Ze weet niet of ze hier al mag werken. Wat kan Ewa het beste doen?',
           options: [
-            { id: 'a', text: 'Ze begint gewoon. De baas regelt het vast wel.', best: false, feedback: 'Riskant. Zonder de goede papieren kan ze problemen krijgen.' },
+            { id: 'a', text: 'Ze begint gewoon. De baas regelt het vast wel.', best: false, feedback: 'Pas op. Zonder de goede papieren kan ze problemen krijgen.' },
             { id: 'b', text: 'Ze vraagt het na vóór ze begint, bijvoorbeeld bij UWV.', best: true, feedback: 'Goed. Dan weet ze het zeker.' },
             { id: 'c', text: 'Ze vraagt het aan een vriendin die hier ook werkt.', best: false, feedback: 'Aardig. Maar het hangt af van haar eigen papieren.' },
           ],
@@ -265,7 +265,7 @@ export const contractUnit: RuleUnit = {
         {
           kind: 'whatdo',
           id: 'r.l.contract.3.wd1',
-          situation: 'Esra werkt maar 1 uur. Dan stuurt de baas haar naar huis.',
+          situation: 'Esra werkt maar 1 uur. Dan stuurt de baas haar naar huis. Wat klopt?',
           options: [
             { id: 'a', text: 'Ze krijgt loon voor 1 uur. Zo werkt oproepwerk.', best: false, feedback: 'Vaak niet. Er is een regel voor korte oproepen.' },
             { id: 'b', text: 'Ze checkt of ze loon krijgt voor 3 uur.', best: true, feedback: 'Goed. Daar heeft ze meestal recht op.' },

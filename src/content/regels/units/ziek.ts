@@ -53,7 +53,7 @@ export const ziekUnit: RuleUnit = {
           situation: 'Hoe meldt Jayden zich ziek?',
           options: [
             { id: 'a', text: 'Hij belt zelf de chef, ruim vóór 10 uur.', best: true, feedback: 'Goed. Zo weet de chef het op tijd.' },
-            { id: 'b', text: 'Hij appt een collega: "Zeg jij het even tegen de chef?"', best: false, feedback: 'Ik snap het. Maar je meldt je meestal zelf ziek.' },
+            { id: 'b', text: 'Hij vraagt een collega: "Zeg jij het even tegen de chef?"', best: false, feedback: 'Ik snap het. Maar je meldt je meestal zelf ziek.' },
             { id: 'c', text: 'Hij stuurt om 10 uur een bericht: "Ziek."', best: false, feedback: 'Dat is laat, en vaak is een bericht niet genoeg.' },
           ],
           why: 'Zo weet de chef het op tijd. In de meeste bedrijven is dat de regel.', whyMore: 'Kijk in je contract of het verzuimprotocol. Daar staan de regels voor ziekmelden bij jouw bedrijf.',
@@ -63,7 +63,7 @@ export const ziekUnit: RuleUnit = {
           id: 'r.l.ziek.1.tf1',
           statement: 'Je hoeft je baas niet te vertellen welke ziekte je hebt.',
           answer: true,
-          why: 'Je hoeft niet te zeggen wat je hebt. Over je ziekte praat je met de bedrijfsarts.', whyMore: 'Je baas mag wel vragen hoe lang het ongeveer duurt, en waar je te bereiken bent.',
+          why: 'Je hoeft niet te zeggen wat je hebt. Over je ziekte praat je met de bedrijfsarts.', whyMore: 'Je baas mag wel vragen hoe lang het ongeveer duurt, en hoe hij je kan bereiken.',
         },
         {
           kind: 'whatdo',
@@ -130,7 +130,7 @@ export const ziekUnit: RuleUnit = {
           body: [
             'Je werkgever betaalt minstens 70 procent van je loon door.',
             'Dat kan tot 2 jaar duren.',
-            'In het eerste jaar krijg je minstens het minimumloon. Een cao geeft vaak meer.',
+            'In het eerste jaar krijg je minstens het minimumloon. Een cao geeft vaak meer. In een cao staan afspraken over loon voor jouw soort werk.',
             'Heb je een tijdelijk contract? Dan stopt je loon op de einddatum.',
             'Werk je via een uitzendbureau? Soms stopt je contract dan al als je ziek wordt. Kijk in je contract.',
             'Vraag dan UWV naar de Ziektewet.',
@@ -248,7 +248,7 @@ export const ziekUnit: RuleUnit = {
             { id: 'b', text: 'Hij zegt nee. Hij is nog niet helemaal beter.', best: false, feedback: 'Dat snap ik. Maar meewerken aan herstel hoort erbij.' },
             { id: 'c', text: 'Hij werkt meteen weer hele dagen, om te laten zien dat hij wil.', best: false, feedback: 'Te snel. Dan kan hij weer ziek worden.' },
           ],
-          why: 'Ben je lang ziek? Dan werk je mee aan je herstel, met je baas en de bedrijfsarts.', whyMore: 'Werk je niet mee? Dan kan je loon stoppen. Ben je het oneens? Vraag dan een deskundigenoordeel bij UWV.',
+          why: 'Ben je lang ziek? Dan werk je mee aan je herstel, met je baas en de bedrijfsarts.', whyMore: 'Werk je niet mee? Dan kan je loon stoppen. Ben je het oneens? Vraag dan een deskundigenoordeel bij UWV. Een arts van UWV kijkt dan wie gelijk heeft.',
         },
         {
           kind: 'whatdo',

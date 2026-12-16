@@ -227,7 +227,7 @@ export const be: BeUnit = {
               { id: 'b', text: 'Hij zegt: "Vandaag niet. Morgen kan ik wel."', best: true, feedback: 'Goed. Duidelijk, en hij biedt iets anders aan.' },
               { id: 'c', text: 'Hij zegt "misschien", en hij belt zijn moeder.', best: false, feedback: 'Dan weet Henk niet of Malik blijft.' },
             ],
-            why: 'Een duidelijk nee is beter dan een vaag ja. Ja zeggen en het niet doen, kost veel vertrouwen. Bied een andere keer aan als dat kan.',
+            why: 'Een duidelijk nee is beter dan een vaag ja. Zeg je ja en doe je het niet? Dan vertrouwen mensen je minder. Bied een andere keer aan als dat kan.',
           },
           // ⚖️ check: bij een ongeval of dringend werk (Arbeidswet art. 26) kan de werkgever overuren vragen; vrijwillige overuren doe je alleen als je zelf akkoord gaat (securex.be "wat zijn vrijwillige overuren"; werk.belgie.be "nieuwe regeling van vrijwillige overuren vanaf 1 april 2026")
           {
@@ -323,7 +323,7 @@ export const be: BeUnit = {
             situation: 'Wanneer vraagt Esra haar vakantie aan?',
             options: [
               { id: 'a', text: 'Ze wacht tot juni, zoals haar collega zegt.', best: false, feedback: 'Dan hebben anderen de weken misschien al.' },
-              { id: 'b', text: 'Ze boekt de reis alvast, en ze meldt het later.', best: false, feedback: 'Riskant. De baas moet het eerst goedvinden.' },
+              { id: 'b', text: 'Ze boekt de reis alvast, en ze meldt het later.', best: false, feedback: 'Pas op. De baas moet het eerst goedvinden.' },
               { id: 'c', text: 'Ze vraagt het nu al, per mail of in de app.', best: true, feedback: 'Goed. Vroeg en op papier geeft de beste kans.' },
             ],
             why: 'Vraag vrij op tijd en op papier. Je spreekt de data samen af met je baas. Veel bedrijven sluiten ook een paar weken, bijvoorbeeld in de bouw. Wie vroeg vraagt, heeft vaak meer kans.',

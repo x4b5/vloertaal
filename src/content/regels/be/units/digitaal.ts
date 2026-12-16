@@ -262,9 +262,9 @@ export const be: BeUnit = {
             id: 'r.be.l.digitaal.3.wd3',
             situation: 'Op je werk komt een nieuwe camera met AI. Die "leest" aan je gezicht of je moe of boos bent.',
             options: [
-              { id: 'a', text: 'Ik zeg niets. Op het werk mag de baas alles filmen.', best: false, feedback: 'Nee. De baas mag niet alles. En een computer mag op het werk niet je gevoel lezen.' },
-              { id: 'b', text: 'Prima. De baas heeft het vooraf in een mail gezegd.', best: false, feedback: 'Vooraf zeggen is niet genoeg. Dit mag op het werk niet.' },
-              { id: 'c', text: 'Ik vraag het de vakbond of de ondernemingsraad.', best: true, feedback: 'Goed. Dit mag niet zomaar. Zij kunnen er iets aan doen.' },
+              { id: 'a', text: 'Je zegt niets. Op het werk mag de baas alles filmen.', best: false, feedback: 'Nee. De baas mag niet alles. En een computer mag op het werk niet je gevoel lezen.' },
+              { id: 'b', text: 'Je vindt het goed. De baas zei het vooraf in een mail.', best: false, feedback: 'Vooraf zeggen is niet genoeg. Dit mag op het werk niet.' },
+              { id: 'c', text: 'Je vraagt het aan de vakbond of de ondernemingsraad.', best: true, feedback: 'Goed. Dit mag niet zomaar. Zij kunnen er iets aan doen.' },
             ],
             why: 'Een computer mag op het werk niet je gevoelens lezen. Dat staat in de Europese AI-wet. Alleen voor je gezondheid of je veiligheid mag het wel. Bij nieuwe camera\'s moet je baas de werknemers ook informeren.',
           },

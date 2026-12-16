@@ -45,7 +45,7 @@ export const rekenenUnit: RuleUnit = {
           title: 'Je werktijd is: eindtijd min begintijd, min je pauze.',
           body: [
             'Werktijd is: eindtijd min begintijd, min de pauze.',
-            'Een pauze is vaak niet betaald. Soms wel. Kijk in je contract of cao.',
+            'Een pauze is vaak niet betaald. Soms wel. Kijk in je contract of cao. In een cao staan afspraken over loon voor jouw soort werk.',
             'Tel de uren van alle dagen op. Klopt het niet met je contract? Vraag het na.',
           ],
           rule: 'geschreven',
@@ -134,7 +134,7 @@ export const rekenenUnit: RuleUnit = {
           id: 'r.l.rekenen.1.tf1',
           statement: '7,5 uur is hetzelfde als 7 uur en 30 minuten.',
           answer: true,
-          why: 'Een half uur is 30 minuten. Dus 0,5 uur is 30 minuten.', whyMore: 'Een kwartier is 15 minuten: dat is 0,25 uur. Op een loonstrook staan uren vaak zo, met een komma.',
+          why: 'Een half uur is 30 minuten. Dus 0,5 uur is 30 minuten.', whyMore: 'Een kwartier is 15 minuten: dat is 0,25 uur. Op een loonstrook, het overzicht van je loon, staan uren vaak zo, met een komma.',
         },
         {
           kind: 'whoask',

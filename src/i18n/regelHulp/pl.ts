@@ -87,7 +87,7 @@ const lines: Record<string, string> = {
   'Teken nooit iets over ontslag zonder advies.': 'Nigdy nie podpisuj niczego o zwolnieniu bez porady.',
   'Tel slim: één laag, keer het aantal lagen. Meet af, en gok niet.': 'Licz sprytnie: jedna warstwa razy liczba warstw. Odmierzaj, nie zgaduj.',
   'Tijdelijk contract? Vraag op tijd of je mag blijven.': 'Umowa na czas określony? Zapytaj odpowiednio wcześnie, czy możesz zostać.',
-  'Twijfel je over de leeftijd bij alcohol of tabak? Vraag altijd een ID.': 'Masz wątpliwości co do wieku przy alkoholu lub tytoniu? Zawsze poproś o dowód tożsamości.',
+  'Weet je de leeftijd niet zeker bij alcohol of tabak? Vraag altijd een ID.': 'Nie wiesz na pewno, ile ktoś ma lat, przy alkoholu lub tytoniu? Zawsze poproś o dowód tożsamości.',
   'Uit als het mag, dicht als het kan. Meld een lek meteen.': 'Wyłącz, gdy wolno, zamknij, gdy się da. Od razu zgłoś wyciek.',
   'Uren keer uurloon is je bruto loon. Reken het na.': 'Godziny razy stawka godzinowa to twoja płaca brutto. Przelicz to.',
   'Vakantiegeld is jouw recht: minstens 8 procent van je loon.': 'Dodatek urlopowy (vakantiegeld) to twoje prawo: co najmniej 8 procent twojej płacy.',

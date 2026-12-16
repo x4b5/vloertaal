@@ -1,5 +1,9 @@
 # Werkregels: aanvulling voor de Entree-opleiding
 
+> **Historisch concept.** Dit is het plan van oktober 2026. De zinnen zijn daarna herschreven
+> (onder meer de taalronde van `docs/taal-a2.md`). De app zelf is de bron: `src/content/regels/units/`.
+> Dit document wordt niet meer bijgewerkt (besluit van de eigenaar, 16 december 2026, issue #124).
+
 *Concept, 15 oktober 2026. Nieuwe lessen voor de gaten uit [`entree-dekking.md`](entree-dekking.md).
 Zelfde vorm en schrijfregels als [`werkregels-curriculum.md`](werkregels-curriculum.md). Nog niet
 gebouwd in `src/`. Elk getal, elke termijn en elke regel uit wet of afspraak heeft een ⚖️: die moet
