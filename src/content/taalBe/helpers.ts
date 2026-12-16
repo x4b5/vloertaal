@@ -7,8 +7,11 @@ import type { Lesson, Unit } from '../types';
  * the best one; shuffled when shown). Word ids are be.w.<id>.
  */
 
-/** A word: id, Dutch, English, emoji, and `false` for an abstract word (no picture). */
-export type BeWordRow = [id: string, nl: string, en: string, emoji: string, picture?: false];
+/**
+ * A word: id, Dutch, English, emoji, and `false` for an abstract word (no picture) or `'hook'` for a
+ * memory picture (often the Dutch twin's drawing: samePicture in ./ids.ts).
+ */
+export type BeWordRow = [id: string, nl: string, en: string, emoji: string, picture?: false | 'hook'];
 type Pair = [nl: string, en: string];
 /** A sentence; `alt`: other word orders that are also right when building it. */
 type SentenceRow = [nl: string, en: string, alt?: string[]];
@@ -16,7 +19,7 @@ type SentenceRow = [nl: string, en: string, alt?: string[]];
 export const beLesson = (slug: string, title: string, words: BeWordRow[], sentences: SentenceRow[], [q, a]: [Pair, Pair]): Lesson => ({
   id: `be.l.${slug}`,
   title,
-  words: words.map(([id, nl, en, emoji, picture]) => ({ id: `be.w.${id}`, nl, en, emoji, ...(picture === false ? { picture } : {}) })),
+  words: words.map(([id, nl, en, emoji, picture]) => ({ id: `be.w.${id}`, nl, en, emoji, ...(picture !== undefined ? { picture } : {}) })),
   sentences: sentences.map(([nl, en, alt], i) => ({ id: `be.s.${slug}.${i + 1}`, nl, en, ...(alt ? { alt } : {}) })),
   dialogues: [{ prompt: { id: `be.c.${slug}.q`, nl: q[0], en: q[1] }, reply: { id: `be.c.${slug}.a`, nl: a[0], en: a[1] } }],
 });

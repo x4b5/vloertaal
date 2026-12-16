@@ -22,6 +22,7 @@ export const UPDATES: Update[] = [
       'Nog meer woorden krijgen een plaatje. Eerst 25 woorden over ziek zijn en verlof, zoals het ouderschapsverlof, niet lekker, de werkdruk en de haast. Je ziet het plaatje als je het woord leert.',
       'En 20 woorden over opleiding en stage, zoals onthouden, zelfstandig, slagen, gezakt, de stagebegeleider en het verslag.',
       'En 25 woorden over formulieren, mail, inloggen en je telefoon, zoals de postcode, geldig, het onderwerp, nalezen, de inlogcode en wissen.',
+      'En 19 woorden over de buurt, stemmen, de vakbond en klanten, zoals gezellig, de verkiezing, de burgemeester, de overlast, de excuses en agressief.',
     ],
   },
   {

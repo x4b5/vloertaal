@@ -77,6 +77,26 @@ import wissen from './beeld2/wissen';
 import bestand from './beeld2/bestand';
 import update from './beeld2/update';
 import installeren from './beeld2/installeren';
+// Portie 4: maatschappij, buurt en klanten.
+import gezellig from './beeld2/gezellig';
+import socialemedia from './beeld2/socialemedia';
+import grapje from './beeld2/grapje';
+import lidworden from './beeld2/lidworden';
+import onderhandelen from './beeld2/onderhandelen';
+import verkiezing from './beeld2/verkiezing';
+import gemeenteraad from './beeld2/gemeenteraad';
+import stempas from './beeld2/stempas';
+import burgemeester from './beeld2/burgemeester';
+import advocaat from './beeld2/advocaat';
+import kennismaken from './beeld2/kennismaken';
+import overlast from './beeld2/overlast';
+import vrijwilligerswerk from './beeld2/vrijwilligerswerk';
+import aanspreken from './beeld2/aanspreken';
+import verdwalen from './beeld2/verdwalen';
+import vandaagnog from './beeld2/vandaagnog';
+import excuses from './beeld2/excuses';
+import ontevreden from './beeld2/ontevreden';
+import agressief from './beeld2/agressief';
 
 export default {
   ...calamiteitenverlof,
@@ -149,4 +169,23 @@ export default {
   ...bestand,
   ...update,
   ...installeren,
+  ...gezellig,
+  ...socialemedia,
+  ...grapje,
+  ...lidworden,
+  ...onderhandelen,
+  ...verkiezing,
+  ...gemeenteraad,
+  ...stempas,
+  ...burgemeester,
+  ...advocaat,
+  ...kennismaken,
+  ...overlast,
+  ...vrijwilligerswerk,
+  ...aanspreken,
+  ...verdwalen,
+  ...vandaagnog,
+  ...excuses,
+  ...ontevreden,
+  ...agressief,
 } as Record<string, () => JSX.Element>;

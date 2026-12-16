@@ -35,7 +35,7 @@ const unit = beUnit('society', 'Taking part in Belgium', 'Meedoen in België', '
       ['gemeentehuis', 'het gemeentehuis', 'the town hall (the gemeente’s building)', '🏢'],
       ['gemeenteraad', 'de gemeenteraad', 'the municipal council (it decides about your town)', '🏘️', false],
       ['burgemeester', 'de burgemeester', 'the mayor', '🎖️', false],
-      ['oproepingsbrief', 'de oproepingsbrief', 'the voting letter (it says where and when you vote)', '✉️', false],
+      ['oproepingsbrief', 'de oproepingsbrief', 'the voting letter (it says where and when you vote)', '✉️', 'hook'],
       ['opkomstplicht', 'de opkomstplicht', 'the duty to go and vote', '📋', false],
     ],
     [
@@ -56,7 +56,7 @@ const unit = beUnit('society', 'Taking part in Belgium', 'Meedoen in België', '
       ['identiteitskaart', 'de identiteitskaart', 'the identity card (eID)', '🪪'],
       ['boete', 'de boete', 'the fine (money you must pay as a punishment)', '💸', false],
       ['bezwaar', 'het bezwaar', 'the objection (you say in writing that you do not agree)', '✋', false],
-      ['advocaat', 'de advocaat', 'the lawyer', '💼', false],
+      ['advocaat', 'de advocaat', 'the lawyer', '💼', 'hook'],
       ['recht', 'het recht', 'the right (what the law says you may do or get)', '⚖️', false],
     ],
     [
@@ -78,8 +78,8 @@ const unit = beUnit('society', 'Taking part in Belgium', 'Meedoen in België', '
       ['buurt', 'de buurt', 'the neighbourhood', '🏙️'],
       ['buurthuis', 'het buurthuis', 'the community centre (a house for activities in your neighbourhood)', '🏬'],
       ['straat', 'de straat', 'the street', '🏘️'],
-      ['kennismaken', 'kennismaken', 'to get to know (meet someone for the first time)', '🤗', false],
-      ['overlast', 'de overlast', 'the nuisance (noise or trouble for others)', '🔊', false],
+      ['kennismaken', 'kennismaken', 'to get to know (meet someone for the first time)', '🤗', 'hook'],
+      ['overlast', 'de overlast', 'the nuisance (noise or trouble for others)', '🔊', 'hook'],
       ['buurvrouw', 'de buurvrouw', 'the neighbour (a woman)', '👩'],
     ],
     [
@@ -97,7 +97,7 @@ const unit = beUnit('society', 'Taking part in Belgium', 'Meedoen in België', '
     'School, sports and volunteering',
     [
       ['vrijwilliger', 'de vrijwilliger', 'the volunteer (someone who helps without pay)', '🙋‍♂️'],
-      ['vrijwilligerswerk', 'het vrijwilligerswerk', 'the volunteer work', '🫶', false],
+      ['vrijwilligerswerk', 'het vrijwilligerswerk', 'the volunteer work', '🫶', 'hook'],
       ['sportclub', 'de sportclub', 'the sports club', '⚽'],
       ['ouderavond', 'de ouderavond', 'the parents’ evening (at school)', '👪'],
       ['leraar', 'de leraar', 'the teacher', '👨‍🏫'],
