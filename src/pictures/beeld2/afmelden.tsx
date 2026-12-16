@@ -1,5 +1,28 @@
 import type { JSX } from 'react';
+import { Bubble, Tick } from '../kit';
+import { Bust } from '../bust';
 
 export default {
-  'w.afmelden': () => <g />,
+  // "afmelden": to sign off (say that you are done and leave) — at the end of the day Bram tells
+  // Henk, his boss, that he is done (a blue tick in his bubble: done) and waves goodbye; Henk nods,
+  // pleased. The two of the Gesprek family (Bram left, Henk right). A memory picture ('hook'):
+  // the gloss says the meaning.
+  'w.afmelden': () => (
+    <g>
+      <Bust who="henk" x={86} y={124} scale={0.56} flip bold expr="pleased" />
+      <Bust
+        who="bram"
+        x={34}
+        y={124}
+        scale={0.56}
+        bold
+        talk
+        expr="pleased"
+        reach={[{ side: 'l', x: 13, y: 76, rotate: -8, scale: 0.5, fore: 18 }]}
+      />
+      <Bubble x={34} y={8} w={50} h={38} tail="left">
+        <Tick x={59} y={26} r={13} />
+      </Bubble>
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;
