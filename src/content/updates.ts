@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-16',
+    items: [
+      'Nog meer woorden krijgen een plaatje. Eerst 25 woorden over ziek zijn en verlof, zoals het ouderschapsverlof, niet lekker, de werkdruk en de haast. Je ziet het plaatje als je het woord leert.',
+    ],
+  },
+  {
     date: '2026-12-15',
     items: [
       'Bij een nieuw woord hoor je het woord nog een keer, nadat je het zelf hebt gezegd. Op een iPhone kwam die tweede keer vaak niet. Dat is opgelost.',

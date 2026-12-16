@@ -32,6 +32,9 @@ const samePicture = new Map<string, string>([
   // src/pictures/group32.tsx gives it the ballot box of w.stemmen.)
   ['be.w.wijkagent', 'w.agent'],
   ['be.w.identiteitskaart', 'w.identiteitsbewijs'],
+  // "het zorgverlof" is "het geboorteverlof" in Belgium (src/content/taalBe/units/leave.ts): the
+  // Dutch geboorteverlof's memory picture (16 December 2026).
+  ['be.w.zorgverlof', 'w.geboorteverlof'],
 ]);
 
 export function setSamePicture(beWordId: string, nlWordId: string): void {

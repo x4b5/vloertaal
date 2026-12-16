@@ -609,7 +609,7 @@ er is iets mis, onbekend (the caller), wegblijven, de keuze. The roster: de wijz
 aanvragen, tijdelijk (a pair with het vaste contract), vrij. Eerlijk stays without: it means both
 "fair" and "honest", and a picture shows only one.
 
-Still without a picture, on purpose (step 4): the small words (niet, geen, dus, hoe), the verb forms (ik ben, gedaan, ging), feelings with no plain scene (somber, heimwee), and rights,
+Still without a picture, on purpose (step 4): the small words (niet, geen, dus, hoe), the verb forms (ik ben, gedaan, ging), feelings with no plain scene (somber and heimwee: since 16 December a memory picture), and rights,
 laws and bodies (het recht, de cao, de Arbowet, de vakbond, het UWV), where a picture would point to
 a wrong meaning.
 
@@ -649,3 +649,20 @@ The families:
 
 Ik, jij, wij and ze had no picture by the owner's choice of 5 December 2026; the owner's request of
 9 December 2026 to work out all families overrides that for these four.
+
+### Alle tekenbare woorden, in porties (16 December 2026)
+
+The owner: "Ik wil voor alle woorden een afbeelding tenzij het alleen maar verwarrend is", in
+portions. Of the 388 words still without a picture, about 145 can get one; about 240 stay without
+(the small words, verb forms, laws and bodies, money terms: a picture would point to a wrong
+meaning). The new drawings live in `src/pictures/beeld2/`, one file per word, gathered by
+`src/pictures/groupBeeld2.tsx`. Each portion is drawn by five drawers and checked by one critic
+against this guide, at 160, 120 and 48 px, light and dark.
+
+- **Portie 1, gezondheid, ziek zijn en verlof** (25 words): all memory pictures (`'hook'`), as a
+  word of the same lesson would look too much like them in a choice (the leave kinds all share the
+  calendar; drukte and werkdruk share the boxes). Somber and heimwee, kept without on 12 December,
+  now have a plain scene (a grey calendar of rain clouds; a thought of home), shown on the intro
+  card only. One explains itself: the Belgian "het ziektebriefje" (BeLine `picture: 'own'`, its
+  own drawing whatever the Dutch "doorbetalen" has). The Belgian "het zorgverlof" means the
+  birth leave there, so it keeps the drawing of the Dutch geboorteverlof (`samePicture`).

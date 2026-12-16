@@ -35,7 +35,8 @@ const lines: BeTaal['lines'] = {
   // No picture: the Dutch "wachtdag" has a memory picture (a struck-out coin, no pay), which would
   // say the opposite of the guaranteed wage.
   'w.wachtdag': { nl: 'het gewaarborgd loon', en: 'the guaranteed wage (your employer pays the first days you are sick)', emoji: '💶', picture: false },
-  'w.doorbetalen': { nl: 'het ziektebriefje', en: 'the sick note (from your doctor)', emoji: '📝' },
+  // Its own drawing (a doctor's note, src/pictures/beeld2/be-doorbetalen.tsx, 16 December 2026).
+  'w.doorbetalen': { nl: 'het ziektebriefje', en: 'the sick note (from your doctor)', emoji: '📝', picture: 'own' },
   'w.betermelden': { nl: 'terugkomen', en: 'to come back (to work, after an illness)', picture: 'same' },
   's.illness.2': { nl: 'Ik heb een afspraak met de arbeidsarts.', en: 'I have an appointment with the occupational doctor.' },
   'c.illness.a': { nl: 'Dat zeg ik liever niet. Ik heb een ziektebriefje.', en: 'I would rather not say. I have a sick note.' },

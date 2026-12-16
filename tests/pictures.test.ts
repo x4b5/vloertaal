@@ -203,9 +203,10 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // Memory pictures for abstract words with one plain scene (the owner, 12 December 2026, "maak zelf
     // de afweging"): 24 more (src/pictures/groupHookA-D.tsx), so 336 without and 89 with.
     // "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026): de lichaamstaal and het gebaar (338).
+    // Every drawable word, in portions (the owner, 16 December 2026): portie 1, 24 memory pictures (314, 113).
     for (const id of ['w.zorgenmaken', 'w.ineens', 'w.twijfelen', 'w.vriendelijk', 'w.geduld', 'w.druk', 'w.proberen', 'w.oplossing', 'w.kritiek', 'w.verbeterpunt', 'w.agenda', 'w.beurt', 'w.nadoen', 'w.onveilig', 'w.veilig', 'w.ietsmis', 'w.onbekend', 'w.wegblijven', 'w.keuze', 'w.wijziging', 'w.beschikbaar', 'w.aanvragen', 'w.tijdelijk', 'w.vrij']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe('hook');
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(338);
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(89);
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(314);
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(113);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
       'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen',

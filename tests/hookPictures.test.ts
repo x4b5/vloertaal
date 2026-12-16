@@ -38,10 +38,15 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   // Tijd:
   'w.gisteren', 'w.vanochtend', 'w.nu', 'w.meteen', 'w.straks', 'w.later', 'w.al', 'w.nogniet', 'w.altijd', 'w.nooit',
   // Hoeveelheid:
-  'w.genoeg', 'w.teveel', 'w.meer', 'w.meerdan', 'w.alles'];
+  'w.genoeg', 'w.teveel', 'w.meer', 'w.meerdan', 'w.alles',
+  // Every drawable word, in portions (the owner, 16 December 2026, src/pictures/groupBeeld2.tsx).
+  // Portie 1, gezondheid, ziek zijn en verlof:
+  'w.calamiteitenverlof', 'w.ouderschapsverlof', 'w.zorgverlof', 'w.geboorteverlof', 'w.vrijvragen', 'w.goedkeuren', 'w.verlopen', 'w.drukte',
+  'w.aanvraag', 'w.permaand', 'w.herstellen', 'w.nietlekker', 'w.uitzieken', 'w.letsel', 'w.spoed', 'w.somber', 'w.werkdruk',
+  'w.ploegendienst', 'w.heimwee', 'w.alleen', 'w.verward', 'w.voorzichtig', 'w.wachten', 'w.haast'];
 
 describe('memory pictures', () => {
-  it('eighty-nine hard words have one, and each has its drawing', async () => {
+  it('the hard words have one, and each has its drawing', async () => {
     const hooks = allWords.filter((w) => w.picture === 'hook').map((w) => w.id);
     expect(new Set(hooks)).toEqual(new Set(HOOKS));
     const words = (await import('../src/pictures/words')).default as Record<string, unknown>;

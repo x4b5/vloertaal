@@ -17,9 +17,11 @@ export interface BeLine {
   alt?: string[];
   /**
    * A word's picture: 'same' keeps the Dutch word's drawing (the same thing, another name:
-   * "de refter" for "de kantine"); false: an abstract word, no picture. Default: the emoji only.
+   * "de refter" for "de kantine"); 'own': the Belgian word has its own drawing in src/pictures
+   * under its be. id ("het ziektebriefje" for "doorbetalen"), whatever the Dutch word has; false:
+   * an abstract word, no picture. Default: the Dutch word's setting, and the emoji only.
    */
-  picture?: 'same' | false;
+  picture?: 'same' | 'own' | false;
 }
 
 /**
