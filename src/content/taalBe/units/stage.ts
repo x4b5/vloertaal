@@ -22,9 +22,10 @@ import type { BeTaal } from '../types';
 // ⚖️ check: The CLB (centrum voor leerlingenbegeleiding) helps students for free ⚖️ (vlaanderen.be
 // "centrum voor leerlingenbegeleiding").
 const lines: BeTaal['lines'] = {
-  'w.praktijkopleider': { nl: 'de mentor', en: 'the mentor (your guide at the company)' },
+  'w.praktijkopleider': { nl: 'de mentor', en: 'the mentor (your guide at the company)', picture: 'same' },
   'w.pok': { nl: 'de stageovereenkomst', en: 'the placement agreement (you, the school and the company sign it)' },
-  'w.leerbedrijf': { nl: 'het CLB', en: 'the CLB (a centre that helps students, for free)', emoji: '🤝' },
+  // Not the Dutch leerbedrijf's memory picture (a company hall): the CLB is another thing.
+  'w.leerbedrijf': { nl: 'het CLB', en: 'the CLB (a centre that helps students, for free)', emoji: '🤝', picture: false },
   's.placement.2': { nl: 'Wie is mijn mentor?', en: 'Who is my mentor?' },
   's.placement.3': { nl: 'Ik heb de stageovereenkomst nog niet getekend.', en: 'I have not signed the placement agreement yet.' },
   'c.placement.a': { nl: 'Maandag. Eerst tekenen we de stageovereenkomst.', en: 'On Monday. First we sign the placement agreement.' },

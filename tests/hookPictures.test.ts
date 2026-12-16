@@ -43,7 +43,10 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   // Portie 1, gezondheid, ziek zijn en verlof:
   'w.calamiteitenverlof', 'w.ouderschapsverlof', 'w.zorgverlof', 'w.geboorteverlof', 'w.vrijvragen', 'w.goedkeuren', 'w.verlopen', 'w.drukte',
   'w.aanvraag', 'w.permaand', 'w.herstellen', 'w.nietlekker', 'w.uitzieken', 'w.letsel', 'w.spoed', 'w.somber', 'w.werkdruk',
-  'w.ploegendienst', 'w.heimwee', 'w.alleen', 'w.verward', 'w.voorzichtig', 'w.wachten', 'w.haast'];
+  'w.ploegendienst', 'w.heimwee', 'w.alleen', 'w.verward', 'w.voorzichtig', 'w.wachten', 'w.haast',
+  // Portie 2, opleiding en stage:
+  'w.onthouden', 'w.zelfstandig', 'w.oefenen', 'w.vastleggen', 'w.slagen', 'w.halen', 'w.waarderen', 'w.bijbaan', 'w.nauwkeurig', 'w.meeloopdag',
+  'w.aanmelden', 'w.opendag', 'w.praktijkopleider', 'w.stagebegeleider', 'w.leerbedrijf', 'w.voorbeeld', 'w.verslag', 'w.begeleiding', 'w.gezakt'];
 
 describe('memory pictures', () => {
   it('the hard words have one, and each has its drawing', async () => {

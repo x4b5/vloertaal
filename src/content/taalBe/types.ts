@@ -19,9 +19,10 @@ export interface BeLine {
    * A word's picture: 'same' keeps the Dutch word's drawing (the same thing, another name:
    * "de refter" for "de kantine"); 'own': the Belgian word has its own drawing in src/pictures
    * under its be. id ("het ziektebriefje" for "doorbetalen"), whatever the Dutch word has; false:
-   * an abstract word, no picture. Default: the Dutch word's setting, and the emoji only.
+   * an abstract word, no picture; 'hook': a memory picture of its own under its be. id ("de
+   * praattafel", whose Dutch twin "het Taalhuis" has none). Default: the Dutch word's setting.
    */
-  picture?: 'same' | 'own' | false;
+  picture?: 'same' | 'own' | 'hook' | false;
 }
 
 /**
