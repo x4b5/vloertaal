@@ -679,7 +679,7 @@ export const units: Unit[] = [
           { id: 'w.hulpdiensten', nl: 'de hulpdiensten', en: 'the emergency services (ambulance, fire brigade, police)', emoji: '🚑' },
           { id: 'w.straatnaam', nl: 'de straatnaam', en: 'the street name', emoji: '🪧' },
           { id: 'w.huisnummer', nl: 'het huisnummer', en: 'the house number', emoji: '🏡' },
-          { id: 'w.aanspreekbaar', nl: 'aanspreekbaar', en: 'responsive (the person reacts when you talk to them)', emoji: '👂', picture: false },
+          { id: 'w.aanspreekbaar', nl: 'aanspreekbaar', en: 'responsive (the person reacts when you talk to them)', emoji: '👂', picture: 'hook' },
           { id: 'w.opwachten', nl: 'opwachten', en: 'to wait for and meet (someone at the door)', emoji: '🧍' },
           { id: 'w.aandelijn', nl: 'aan de lijn blijven', en: 'to stay on the line (you do not hang up)', emoji: '☎️' },
         ],

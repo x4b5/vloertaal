@@ -56,7 +56,10 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   'w.kennismaken', 'w.overlast', 'w.vrijwilligerswerk', 'w.aanspreken', 'w.verdwalen', 'w.vandaagnog', 'w.excuses', 'w.ontevreden', 'w.agressief',
   // Portie 5, afronden, baanverlies, ploegen, samenwerken en tijd:
   'w.rusttijd', 'w.werkdag', 'w.achterelkaar', 'w.overdracht', 'w.aflossen', 'w.werkloos', 'w.ontslagnemen', 'w.opzeggen', 'w.uitschrijven', 'w.baan', 'w.bijwerken',
-  'w.missen', 'w.rustig', 'w.inwerken', 'w.stap', 'w.materiaal', 'w.nakijken', 'w.afmelden', 'w.overdoen', 'w.vergeten', 'w.achterlaten'];
+  'w.missen', 'w.rustig', 'w.inwerken', 'w.stap', 'w.materiaal', 'w.nakijken', 'w.afmelden', 'w.overdoen', 'w.vergeten', 'w.achterlaten',
+  // Portie 6, de rest: praten, feedback, solliciteren, veiligheid en dieren:
+  'w.lichaamstaal', 'w.gebaar', 'w.oplossen', 'w.bespreken', 'w.aanspreekbaar', 'w.perongeluk', 'w.beschermen', 'w.voorkomen', 'w.veiligheid', 'w.alleenpersoneel',
+  'w.zuurstof', 'w.beoordelingsgesprek', 'w.voorgezien', 'w.referentie', 'w.contactpersoon', 'w.bijrijder', 'w.dierziekte', 'w.eetlust', 'w.lusteloos'];
 
 describe('memory pictures', () => {
   it('the hard words have one, and each has its drawing', async () => {

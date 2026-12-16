@@ -232,7 +232,7 @@ export const communicateUnit: Unit = {
         { id: 'w.glimlachen', nl: 'glimlachen', en: 'to smile', emoji: '😊' },
         { id: 'w.armenoverelkaar', nl: 'de armen over elkaar', en: 'arms crossed', emoji: '🧍' },
         { id: 'w.serieus', nl: 'serieus', en: 'serious (a serious face)', emoji: '😐' },
-        { id: 'w.lichaamstaal', nl: 'de lichaamstaal', en: 'body language', emoji: '🧍', picture: false },
+        { id: 'w.lichaamstaal', nl: 'de lichaamstaal', en: 'body language', emoji: '🧍', picture: 'hook' },
       ],
       sentences: [
         { id: 's.bodylang.1', nl: 'Ik kijk je aan, want ik luister.', en: 'I look at you, because I am listening.' },
@@ -253,7 +253,7 @@ export const communicateUnit: Unit = {
       id: 'l.handsigns',
       title: 'Hand signs at work',
       words: [
-        { id: 'w.gebaar', nl: 'het gebaar', en: 'the hand sign, the gesture', emoji: '🤟', picture: false },
+        { id: 'w.gebaar', nl: 'het gebaar', en: 'the hand sign, the gesture', emoji: '🤟', picture: 'hook' },
         { id: 'w.duimomhoog', nl: 'de duim omhoog', en: 'thumbs up (OK, all good)', emoji: '👍' },
         { id: 'w.zwaaien', nl: 'zwaaien', en: 'to wave', emoji: '👋' },
         { id: 'w.verstaan', nl: 'verstaan', en: 'to hear (what someone says)', emoji: '👂' },
@@ -283,7 +283,7 @@ export const communicateUnit: Unit = {
       words: [
         { id: 'w.nadenken', nl: 'nadenken', en: 'to think (about something)', emoji: '🤔' },
         { id: 'w.ademhalen', nl: 'ademhalen', en: 'to breathe', emoji: '🌬️' },
-        { id: 'w.oplossen', nl: 'oplossen', en: 'to solve, to sort out', emoji: '🧩', picture: false },
+        { id: 'w.oplossen', nl: 'oplossen', en: 'to solve, to sort out', emoji: '🧩', picture: 'hook' },
         { id: 'w.druk', nl: 'druk', en: 'busy (a lot to do)', emoji: '🐝', picture: 'hook' },
         { id: 'w.straks', nl: 'straks', en: 'later (today), in a moment', emoji: '⏳', picture: 'hook' },
         { id: 'w.misverstand', nl: 'het misverstand', en: 'the misunderstanding', emoji: '🔀', picture: 'hook' },
@@ -312,7 +312,7 @@ export const communicateUnit: Unit = {
       title: 'Talk about it in time',
       words: [
         { id: 'w.gesprek', nl: 'het gesprek', en: 'the talk, the conversation', emoji: '☕' },
-        { id: 'w.bespreken', nl: 'bespreken', en: 'to talk about, to discuss', emoji: '🗨️', picture: false },
+        { id: 'w.bespreken', nl: 'bespreken', en: 'to talk about, to discuss', emoji: '🗨️', picture: 'hook' },
         { id: 'w.zorgenmaken', nl: 'je zorgen maken', en: 'to worry', emoji: '😟', picture: 'hook' },
         { id: 'w.oplossing', nl: 'de oplossing', en: 'the solution', emoji: '💡', picture: 'hook' },
         { id: 'w.ineens', nl: 'ineens', en: 'suddenly, all at once', emoji: '💥', picture: 'hook' },
@@ -469,11 +469,11 @@ export const feedbackUnit: Unit = {
       title: 'The performance review',
       words: [
         { id: 'w.functioneringsgesprek', nl: 'het functioneringsgesprek', en: 'the performance review (a talk with your supervisor about how your work goes and what you want to learn)', emoji: '🗂️' },
-        { id: 'w.beoordelingsgesprek', nl: 'het beoordelingsgesprek', en: 'the appraisal (a talk where your supervisor gives a judgement about your work)', emoji: '📊', picture: false },
+        { id: 'w.beoordelingsgesprek', nl: 'het beoordelingsgesprek', en: 'the appraisal (a talk where your supervisor gives a judgement about your work)', emoji: '📊', picture: 'hook' },
         { id: 'w.voorbereiden', nl: 'voorbereiden', en: 'to prepare (to get ready for something)', emoji: '📝' },
         { id: 'w.goedgaan', nl: 'goed gaan', en: 'to go well', emoji: '👍', picture: false },
         { id: 'w.doel', nl: 'het doel', en: 'the goal (what you want to reach)', emoji: '🎯', picture: false },
-        { id: 'w.voorgezien', nl: 'voor gezien tekenen', en: 'to sign "as seen" (you have read it; it does not mean that you agree)', emoji: '👁️', picture: false },
+        { id: 'w.voorgezien', nl: 'voor gezien tekenen', en: 'to sign "as seen" (you have read it; it does not mean that you agree)', emoji: '👁️', picture: 'hook' },
       ],
       sentences: [
         { id: 's.appraisal.1', nl: 'Ik bereid het gesprek goed voor.', en: 'I prepare the talk well.' },

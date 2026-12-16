@@ -119,6 +119,26 @@ import afmelden from './beeld2/afmelden';
 import overdoen from './beeld2/overdoen';
 import vergeten from './beeld2/vergeten';
 import achterlaten from './beeld2/achterlaten';
+// Portie 6: de rest (praten, feedback, solliciteren, veiligheid, dieren).
+import aanspreekbaar from './beeld2/aanspreekbaar';
+import perongeluk from './beeld2/perongeluk';
+import beschermen from './beeld2/beschermen';
+import voorkomen from './beeld2/voorkomen';
+import veiligheid from './beeld2/veiligheid';
+import lichaamstaal from './beeld2/lichaamstaal';
+import gebaar from './beeld2/gebaar';
+import oplossen from './beeld2/oplossen';
+import bespreken from './beeld2/bespreken';
+import beoordelingsgesprek from './beeld2/beoordelingsgesprek';
+import voorgezien from './beeld2/voorgezien';
+import referentie from './beeld2/referentie';
+import contactpersoon from './beeld2/contactpersoon';
+import bijrijder from './beeld2/bijrijder';
+import alleenpersoneel from './beeld2/alleenpersoneel';
+import zuurstof from './beeld2/zuurstof';
+import dierziekte from './beeld2/dierziekte';
+import eetlust from './beeld2/eetlust';
+import lusteloos from './beeld2/lusteloos';
 
 export default {
   ...calamiteitenverlof,
@@ -231,4 +251,23 @@ export default {
   ...overdoen,
   ...vergeten,
   ...achterlaten,
+  ...aanspreekbaar,
+  ...perongeluk,
+  ...beschermen,
+  ...voorkomen,
+  ...veiligheid,
+  ...lichaamstaal,
+  ...gebaar,
+  ...oplossen,
+  ...bespreken,
+  ...beoordelingsgesprek,
+  ...voorgezien,
+  ...referentie,
+  ...contactpersoon,
+  ...bijrijder,
+  ...alleenpersoneel,
+  ...zuurstof,
+  ...dierziekte,
+  ...eetlust,
+  ...lusteloos,
 } as Record<string, () => JSX.Element>;

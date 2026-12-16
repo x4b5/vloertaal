@@ -468,7 +468,7 @@ const applyUnit = unit('apply', 'Applying for a job', 'Solliciteren', '📨', '#
       ['ervaring', 'de ervaring', 'the experience', '🧰', false],
       ['opleiding', 'de opleiding', 'the education, the training', '🎓'],
       ['vaardigheden', 'de vaardigheden', 'the skills', '🤹', false],
-      ['referentie', 'de referentie', 'the reference (someone who can tell about your work)', '👍', false],
+      ['referentie', 'de referentie', 'the reference (someone who can tell about your work)', '👍', 'hook'],
     ],
     [
       ['Hier is mijn cv.', 'Here is my CV.'],
@@ -3486,7 +3486,7 @@ const safeworkUnit = unit('safework', 'Safety at work', 'Veiligheid op het werk'
       ['oordoppen', 'de oordoppen', 'the earplugs (a blue round sign with ears says: wear them here)', '🔇'],
       ['hoogspanning', 'hoogspanning', 'high voltage (a yellow sign with a black lightning bolt: danger, electricity)', '⚡'],
       ['pijl', 'de pijl', 'the arrow (on a green sign it shows the way out)', '➡️'],
-      ['alleenpersoneel', 'alleen voor personeel', 'staff only (a sign on a door: only people who work here may go in)', '🚪', false],
+      ['alleenpersoneel', 'alleen voor personeel', 'staff only (a sign on a door: only people who work here may go in)', '🚪', 'hook'],
       ['pictogram', 'het pictogram', 'the pictogram (a simple picture that says something without words)', '🖼️', false],
     ],
     [
@@ -3519,7 +3519,7 @@ const safeworkUnit = unit('safework', 'Safety at work', 'Veiligheid op het werk'
     'Fire',
     [
       ['ruiken', 'ruiken', 'to smell (for example smoke)', '👃'],
-      ['zuurstof', 'de zuurstof', 'the oxygen (in the air; fire needs it)', '🫧', false],
+      ['zuurstof', 'de zuurstof', 'the oxygen (in the air; fire needs it)', '🫧', 'hook'],
       ['blussen', 'blussen', 'to put out (a fire)', '💦'],
       ['blusdeken', 'de blusdeken', 'the fire blanket', '🧣'],
       ['openvuur', 'open vuur', 'open fire (a flame, for example from a lighter or a gas burner)', '🔥'],
@@ -4942,7 +4942,7 @@ const basisFour: Record<string, Lesson[]> = {
         ['parttime', 'parttime', 'part-time (fewer hours a week)', '🌗', false],
         ['fulltime', 'fulltime', 'full-time (a whole working week)', '🌕', false],
         ['sollicitatiebrief', 'de sollicitatiebrief', 'the application letter', '💌'],
-        ['contactpersoon', 'de contactpersoon', 'the contact person (the person you can call or write to)', '📇', false],
+        ['contactpersoon', 'de contactpersoon', 'the contact person (the person you can call or write to)', '📇', 'hook'],
       ],
       [
         ['Ik zag uw advertentie op internet.', 'I saw your ad on the internet.'],
@@ -5186,7 +5186,7 @@ const basisFour: Record<string, Lesson[]> = {
         ['gordel', 'de gordel', 'the seat belt', '🪢'],
         ['instappen', 'instappen', 'to get in (a car, a bus or a train)', '⤴️'],
         ['uitstappen', 'uitstappen', 'to get out (of a car, a bus or a train)', '⤵️'],
-        ['bijrijder', 'de bijrijder', 'the passenger (next to the driver)', '🧑‍✈️', false],
+        ['bijrijder', 'de bijrijder', 'the passenger (next to the driver)', '🧑‍✈️', 'hook'],
       ],
       [
         ['Mag ik met jou meerijden?', 'May I ride along with you?'],
@@ -5638,7 +5638,7 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
       ['gestopt', 'gestopt', 'stopped (from stoppen: to stop)', '🛑'],
       ['gezien', 'gezien', 'seen (from zien: to see)', '👀', false],
       ['gemeld', 'gemeld', 'reported (from melden: to report)', '📣', false],
-      ['perongeluk', 'per ongeluk', 'by accident (not on purpose)', '🫢', false],
+      ['perongeluk', 'per ongeluk', 'by accident (not on purpose)', '🫢', 'hook'],
     ],
     [
       ['Wat is er gebeurd?', 'What has happened?'],
@@ -5721,10 +5721,10 @@ const reasonUnit = unit('reason', 'Why? Giving a reason', 'Waarom? Een reden gev
     'A rule has a reason',
     [
       ['omdat', 'omdat', 'because (the verb goes to the end)', '🔚', false],
-      ['beschermen', 'beschermen', 'to protect', '🛡️', false],
-      ['voorkomen', 'voorkomen', 'to prevent (make sure it does not happen)', '🚫', false],
+      ['beschermen', 'beschermen', 'to protect', '🛡️', 'hook'],
+      ['voorkomen', 'voorkomen', 'to prevent (make sure it does not happen)', '🚫', 'hook'],
       ['uitglijden', 'uitglijden', 'to slip', '🫨'],
-      ['veiligheid', 'de veiligheid', 'safety', '🦺', false],
+      ['veiligheid', 'de veiligheid', 'safety', '🦺', 'hook'],
       ['nat', 'nat', 'wet', '💧'],
     ],
     [
@@ -5926,7 +5926,7 @@ const livestockUnit = unit('livestock', 'Working with livestock', 'Werken met ve
       ['bedrijfskleding', 'de bedrijfskleding', 'the farm clothes (clothes that stay at work)', '👕'],
       ['varken', 'het varken', 'the pig', '🐖'],
       ['kip', 'de kip', 'the chicken', '🐔'],
-      ['dierziekte', 'de dierziekte', 'the animal disease', '🦠', false],
+      ['dierziekte', 'de dierziekte', 'the animal disease', '🦠', 'hook'],
       ['douchen', 'douchen', 'to shower', '🚿'],
     ],
     [
@@ -5981,8 +5981,8 @@ const animalcareUnit = unit('animalcare', 'Animal care', 'Dierverzorging', '🐕
     [
       ['dierenarts', 'de dierenarts', 'the vet', '🩺'],
       ['mank', 'mank', 'lame (walks badly)', '🦿'],
-      ['eetlust', 'de eetlust', 'the appetite', '🍽️', false],
-      ['lusteloos', 'lusteloos', 'listless (tired, no energy)', '😔', false],
+      ['eetlust', 'de eetlust', 'the appetite', '🍽️', 'hook'],
+      ['lusteloos', 'lusteloos', 'listless (tired, no energy)', '😔', 'hook'],
       ['apartzetten', 'apart zetten', 'to put apart (away from the others)', '↔️'],
       ['gedrag', 'het gedrag', 'the behaviour', '👀', false],
     ],

@@ -25,6 +25,7 @@ export const UPDATES: Update[] = [
       'En 25 woorden over formulieren, mail, inloggen en je telefoon, zoals de postcode, geldig, het onderwerp, nalezen, de inlogcode en wissen.',
       'En 19 woorden over de buurt, stemmen, de vakbond en klanten, zoals gezellig, de verkiezing, de burgemeester, de overlast, de excuses en agressief.',
       'En 21 woorden over je werkdag, ploegen en het einde van een baan, zoals de rusttijd, de overdracht, aflossen, werkloos, opzeggen en vergeten.',
+      'En de laatste 19, zoals de lichaamstaal, het gebaar, bespreken, per ongeluk, de zuurstof, de referentie en de eetlust. Nu heeft elk woord dat je kunt tekenen een plaatje.',
     ],
   },
   {
