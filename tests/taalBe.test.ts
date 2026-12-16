@@ -385,6 +385,13 @@ describe('the language course per country', () => {
 
   it('keeps a Belgian word\'s drawing only when it says so', () => {
     expect(pictureIdOf('be.w.stemmen')).toBe('be.w.stemmen');
+    // The council and the mayor: their own drawing with the Belgian town hall, not the Dutch one
+    // with the Dutch flag (16 December 2026).
+    const council = findLesson('be.l.council')!.lesson.words;
+    for (const id of ['be.w.gemeenteraad', 'be.w.burgemeester']) {
+      expect(pictureIdOf(id), id).toBe(id);
+      expect(council.find((w) => w.id === id)?.picture, id).toBe('hook');
+    }
     const fake: BeTaal = { nl: 'u.firstday', lines: { 'w.kantine': { nl: 'de refter', en: 'the canteen', picture: 'same' } } };
     const course = beTaalCourse(units, { 'u.firstday': fake });
     const arrive = course.find((u) => u.id === 'u.firstday')!.lessons.find((l) => l.id === 'l.arrive')!;

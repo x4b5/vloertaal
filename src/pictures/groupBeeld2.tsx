@@ -51,6 +51,8 @@ import verslag from './beeld2/verslag';
 import begeleiding from './beeld2/begeleiding';
 import gezakt from './beeld2/gezakt';
 import be_taalhuis from './beeld2/be-taalhuis';
+import be_gemeenteraad from './beeld2/be-gemeenteraad';
+import be_burgemeester from './beeld2/be-burgemeester';
 // Portie 3: online, contact en gegevens.
 import geboortedatum from './beeld2/geboortedatum';
 import verplichtveld from './beeld2/verplichtveld';
@@ -186,6 +188,8 @@ export default {
   ...begeleiding,
   ...gezakt,
   ...be_taalhuis,
+  ...be_gemeenteraad,
+  ...be_burgemeester,
   ...geboortedatum,
   ...verplichtveld,
   ...postcode,
