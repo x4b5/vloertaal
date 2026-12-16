@@ -46,7 +46,11 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   'w.ploegendienst', 'w.heimwee', 'w.alleen', 'w.verward', 'w.voorzichtig', 'w.wachten', 'w.haast',
   // Portie 2, opleiding en stage:
   'w.onthouden', 'w.zelfstandig', 'w.oefenen', 'w.vastleggen', 'w.slagen', 'w.halen', 'w.waarderen', 'w.bijbaan', 'w.nauwkeurig', 'w.meeloopdag',
-  'w.aanmelden', 'w.opendag', 'w.praktijkopleider', 'w.stagebegeleider', 'w.leerbedrijf', 'w.voorbeeld', 'w.verslag', 'w.begeleiding', 'w.gezakt'];
+  'w.aanmelden', 'w.opendag', 'w.praktijkopleider', 'w.stagebegeleider', 'w.leerbedrijf', 'w.voorbeeld', 'w.verslag', 'w.begeleiding', 'w.gezakt',
+  // Portie 3, online, contact en gegevens:
+  'w.verplichtveld', 'w.postcode', 'w.hoofdletters', 'w.geldig', 'w.verloopdatum', 'w.doorsturen', 'w.personeelsnummer', 'w.bereikbaar',
+  'w.reageren', 'w.groet', 'w.onderwerp', 'w.beste', 'w.nalezen', 'w.boodschap', 'w.noemen', 'w.account', 'w.gebruikersnaam', 'w.inlogcode',
+  'w.wijzigen', 'w.onlinezetten', 'w.wissen', 'w.bestand', 'w.update', 'w.installeren'];
 
 describe('memory pictures', () => {
   it('the hard words have one, and each has its drawing', async () => {

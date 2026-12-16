@@ -675,3 +675,15 @@ against this guide, at 160, 120 and 48 px, light and dark.
   erkennen, de studentenjob, de snuffelstage, inschrijven, de opendeurdag, de mentor); "de
   praattafel" has a memory picture of its own (BeLine `picture: 'hook'`, new), and "het CLB" (in
   the place of het leerbedrijf) stays without, as the company hall would point to a wrong meaning.
+- **Portie 3, online, contact en gegevens** (25 words): one explains itself, de geboortedatum (a
+  calendar with one day marked and a sleeping baby; no other word of its lesson has either). The
+  rest are memory pictures in families of one template where only the meaningful part changes:
+  the form of "invullen" (het verplichte veld: an empty field with a red frame and an asterisk, a
+  drawn symbol the gloss names; de postcode: 4 + 2 blocks and a house; de hoofdletters: tall blocks
+  in separate boxes and the shift key, as letters may not be drawn); the pass of "verlopen" (geldig:
+  a green badge with sand still running; de verloopdatum: a calendar with the last day marked); one
+  mail window (het onderwerp, beste, nalezen); one login window (het account, de gebruikersnaam, de
+  inlogcode); pairs (de groet / beste: a glow and a waving hand at the end or the start; online
+  zetten / wissen; de update / installeren; de boodschap / noemen). Doorsturen is the template of
+  "verhuizen" with a letter in place of the box. The Belgian "de huurwaarborg" keeps the drawing of
+  de borg (`'same'`).
