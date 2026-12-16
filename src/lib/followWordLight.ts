@@ -1,4 +1,4 @@
-import { onSpeech, onSpeechLength } from './audio';
+import { onSpeech, onSpeechLength, sayingNow } from './audio';
 import { spokenMs } from './clipTime';
 import { SPEED_MIN } from './speakSpeed';
 import { guessMs, measuredWordTimes, wordAt, wordsOf, wordTimes, type WordTime } from './wordLight';
@@ -25,6 +25,8 @@ import { guessMs, measuredWordTimes, wordAt, wordsOf, wordTimes, type WordTime }
 export interface WordLightEnv {
   onSpeech: typeof onSpeech;
   onSpeechLength: typeof onSpeechLength;
+  /** The line as it sounds now, when it started before this light listened (the reply that appears with its sound). */
+  sayingNow: typeof sayingNow;
   now: () => number;
   /** Run `fn` at the next screen frame. */
   frame: (fn: () => void) => unknown;
@@ -34,6 +36,7 @@ export interface WordLightEnv {
 const defaults: WordLightEnv = {
   onSpeech,
   onSpeechLength,
+  sayingNow,
   now: () => performance.now(),
   frame: (fn) => requestAnimationFrame(fn),
   cancelFrame: (id) => cancelAnimationFrame(id as number),
@@ -67,14 +70,16 @@ export function followWordLight(text: string, on: (index: number) => void, env: 
     show(wordAt(times, ms));
     waiting = e.frame(tick);
   };
-  /** The words at `words` (or shared out over `totalMs`), counted from now. */
-  const begin = (totalMs: number, words?: readonly WordTime[]) => {
+  /** The words at `words` (or shared out over `totalMs`), counted from now (or from `from`, a start already past). */
+  const begin = (totalMs: number, words?: readonly WordTime[], from = e.now()) => {
     cancel();
     running = true;
     times = words ?? wordTimes(text, totalMs);
     total = words?.length ? words[words.length - 1].end : totalMs;
-    startedAt = e.now();
-    show(wordAt(times, 0));
+    startedAt = from;
+    const ms = e.now() - startedAt;
+    if (ms >= total) { running = false; show(-1); return; }
+    show(wordAt(times, ms));
     waiting = e.frame(tick);
   };
   const stopLight = () => {
@@ -106,6 +111,14 @@ export function followWordLight(text: string, on: (index: number) => void, env: 
     // The sound really starts now: count from here, at the measured times, else over the length of the recording.
     begin(spokenMs(seconds, rate), measured && measuredWordTimes(text, measured, rate || 1));
   });
+  // Already sounding when this light starts to listen (the reply of "Zeg het in het Nederlands" shows
+  // in the same tap that plays it): join it where it is now, so its words light too.
+  const now = e.sayingNow(text);
+  if (now) {
+    sounding = true;
+    if (now.clip) begin(spokenMs(now.clip.seconds, now.clip.rate), now.clip.measured && measuredWordTimes(text, now.clip.measured, now.clip.rate || 1), now.clip.at);
+    else if (!now.loading) begin(guessMs(text, now.slow) / Math.max(SPEED_MIN, now.speed), undefined, now.at);
+  }
   return () => {
     offSpeech();
     offLength();
