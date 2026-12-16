@@ -80,6 +80,7 @@ import groupDieren from './groupDieren';
 import groupHotel from './groupHotel';
 import groupBeeld from './groupBeeld';
 import groupBodylang from './groupBodylang';
+import groupBeeld2 from './groupBeeld2';
 import groupAbstract from './groupAbstract';
 import groupHookA from './groupHookA';
 import groupHookB from './groupHookB';
@@ -250,6 +251,8 @@ const words: Record<string, () => JSX.Element> = {
   ...groupHookD,
   // "Lichaamstaal" and "Gebaren op de werkvloer" (u.communicate, 12 December 2026): their 10 drawn words.
   ...groupBodylang,
+  // Words that had none (the owner, 16 December 2026), in portions by theme.
+  ...groupBeeld2,
 };
 export default words;
 export const url: string = import.meta.url;
