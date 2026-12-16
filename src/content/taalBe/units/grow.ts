@@ -34,17 +34,17 @@ const BE_ADVICE = 'General information. For your situation: ask your employer, t
 // vdab.be "behaal je diploma"; eurydice; Werkregels loopbaan.ts r.be.l.loopbaan.2).
 const lines: BeTaal['lines'] = {
   // l.diploma
-  'w.waarderen': { nl: 'laten erkennen', en: 'to have (a diploma) recognised' },
+  'w.waarderen': { nl: 'laten erkennen', en: 'to have (a diploma) recognised', picture: 'same' },
   // l.mychoice
-  'w.bijbaan': { nl: 'de studentenjob', en: 'the student job (a small job next to school)' },
-  'w.meeloopdag': { nl: 'de snuffelstage', en: 'the taster placement (a short visit to see the work)' },
+  'w.bijbaan': { nl: 'de studentenjob', en: 'the student job (a small job next to school)', picture: 'same' },
+  'w.meeloopdag': { nl: 'de snuffelstage', en: 'the taster placement (a short visit to see the work)', picture: 'same' },
   // l.nextstep
   'w.niveau2': { nl: 'het secundair onderwijs', en: 'secondary school (for young people, until about 18)', emoji: '🏫' },
   'w.startkwalificatie': { nl: 'het volwassenenonderwijs', en: 'adult education (school for adults, at a CVO)', emoji: '🧑‍🏫' },
   'w.bbl': { nl: 'duaal leren', en: 'dual learning (you learn at a company and at school)' },
   'w.doorstromen': { nl: 'de VDAB-opleiding', en: 'the VDAB course (a training for a job)', emoji: '🛠️' },
-  'w.aanmelden': { nl: 'inschrijven', en: 'to sign up, to register (for a school or a course)' },
-  'w.opendag': { nl: 'de opendeurdag', en: 'the open day (you can visit a school)' },
+  'w.aanmelden': { nl: 'inschrijven', en: 'to sign up, to register (for a school or a course)', picture: 'same' },
+  'w.opendag': { nl: 'de opendeurdag', en: 'the open day (you can visit a school)', picture: 'same' },
   's.nextstep.1': { nl: 'Ik wil mijn diploma secundair onderwijs halen.', en: 'I want to get my secondary school diploma.' },
   's.nextstep.3': { nl: 'Wanneer is de opendeurdag?', en: 'When is the open day?' },
   'c.nextstep.q': { nl: 'Wat wil je hierna doen?', en: 'What do you want to do next?' },

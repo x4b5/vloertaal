@@ -20,6 +20,7 @@ export const UPDATES: Update[] = [
     date: '2026-12-16',
     items: [
       'Nog meer woorden krijgen een plaatje. Eerst 25 woorden over ziek zijn en verlof, zoals het ouderschapsverlof, niet lekker, de werkdruk en de haast. Je ziet het plaatje als je het woord leert.',
+      'En 20 woorden over opleiding en stage, zoals onthouden, zelfstandig, slagen, gezakt, de stagebegeleider en het verslag.',
     ],
   },
   {

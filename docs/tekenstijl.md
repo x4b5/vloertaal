@@ -666,3 +666,12 @@ against this guide, at 160, 120 and 48 px, light and dark.
   card only. One explains itself: the Belgian "het ziektebriefje" (BeLine `picture: 'own'`, its
   own drawing whatever the Dutch "doorbetalen" has). The Belgian "het zorgverlof" means the
   birth leave there, so it keeps the drawing of the Dutch geboorteverlof (`samePicture`).
+- **Portie 2, opleiding en stage** (20 words): all memory pictures, in small families that
+  continue drawings the learner already knows: slagen and gezakt are the exam of "het examen" with a
+  green tick or a red cross; zelfstandig is the scene of "de begeleider" with Henk as a dashed
+  outline (not there); de praktijkopleider and de stagebegeleider share one template (Jada and her
+  guide in the yellow glow, a badge with the company hall or the school); aanmelden and de open dag
+  share the school. The Belgian twins that mean the same keep the Dutch drawing (`'same'`: laten
+  erkennen, de studentenjob, de snuffelstage, inschrijven, de opendeurdag, de mentor); "de
+  praattafel" has a memory picture of its own (BeLine `picture: 'hook'`, new), and "het CLB" (in
+  the place of het leerbedrijf) stays without, as the company hall would point to a wrong meaning.

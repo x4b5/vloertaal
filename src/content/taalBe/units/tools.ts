@@ -17,7 +17,7 @@ import type { BeTaal } from '../types';
 // practise Dutch ⚖️ (integratie-inburgering.be "oefenkansen Nederlands"; bibliotheek websites;
 // not opened, search result of 31 October 2026; nakijken of "praattafel" het gangbare woord is).
 const lines: BeTaal['lines'] = {
-  'w.taalhuis': { nl: 'de praattafel', en: 'the praattafel (a group where you practise speaking Dutch)', emoji: '🗨️', picture: false },
+  'w.taalhuis': { nl: 'de praattafel', en: 'the praattafel (a group where you practise speaking Dutch)', emoji: '🗨️', picture: 'hook' },
 };
 
 const tips = [

@@ -730,9 +730,9 @@ const laterUnits: Unit[] = [
         ['certificaat', 'het certificaat', 'the certificate', '🏅'],
         ['cursus', 'de cursus', 'the course', '📖'],
         ['examen', 'het examen', 'the exam', '✏️'],
-        ['slagen', 'slagen', 'to pass (an exam)', '✅', false],
+        ['slagen', 'slagen', 'to pass (an exam)', '✅', 'hook'],
         ['heftruckcertificaat', 'het heftruckcertificaat', 'the forklift certificate', '🚜'],
-        ['halen', 'halen', 'to get (a certificate)', '🏆', false],
+        ['halen', 'halen', 'to get (a certificate)', '🏆', 'hook'],
       ],
       [
         ['Ik heb een VCA-certificaat.', 'I have a VCA safety certificate.'],
@@ -746,7 +746,7 @@ const laterUnits: Unit[] = [
       'Your diploma and training',
       [
         ['diploma', 'het diploma', 'the diploma', '📜'],
-        ['waarderen', 'laten waarderen', 'to have (a diploma) assessed', '🔎', false],
+        ['waarderen', 'laten waarderen', 'to have (a diploma) assessed', '🔎', 'hook'],
         ['training', 'de training', 'the training', '🏋️'],
         ['verplicht', 'verplicht', 'required, compulsory', '❗', 'hook'],
         ['werktijd', 'de werktijd', 'the working time', '🕰️'],
@@ -4179,7 +4179,7 @@ export const toolsUnit = unit('tools', 'Smart tools', 'Slimme hulpmiddelen', '�
     [
       ['bibliotheek', 'de bibliotheek', 'the (public) library', '📚'],
       ['taalhuis', 'het Taalhuis', 'the Taalhuis (free help with Dutch)', '🗨️', false],
-      ['oefenen', 'oefenen', 'to practise', '🎯', false],
+      ['oefenen', 'oefenen', 'to practise', '🎯', 'hook'],
       ['luisteren', 'luisteren', 'to listen', '👂'],
       ['elkedag', 'elke dag', 'every day', '📆', { look: 'kalender/elkedag' }],
       ['woord', 'het woord', 'the word', '🔡', false],
@@ -4203,7 +4203,7 @@ export const toolsUnit = unit('tools', 'Smart tools', 'Slimme hulpmiddelen', '�
       ['knipperen', 'knipperen', 'to flash, to blink (a light)', '💡'],
       ['wazig', 'wazig', 'blurry (not sharp)', '🌫️'],
       ['scheur', 'de scheur', 'the crack, the tear', '⚡'],
-      ['vastleggen', 'vastleggen', 'to record (in a photo or in writing, so it is not forgotten)', '📌', false],
+      ['vastleggen', 'vastleggen', 'to record (in a photo or in writing, so it is not forgotten)', '📌', 'hook'],
     ],
     [
       ['Ik maak een foto van de beschadiging.', 'I take a photo of the damage.'],
@@ -4585,11 +4585,11 @@ const stageUnit = unit('stage', 'Your work placement', 'Stage lopen', '🎒', '#
     'Your placement',
     [
       ['stage', 'de stage', 'the work placement (you learn at a company)', '🎒'],
-      ['praktijkopleider', 'de praktijkopleider', 'the workplace trainer (your guide at the company)', '🧭', false],
-      ['stagebegeleider', 'de stagebegeleider', 'the placement coach (your guide from school)', '🧑‍🎓', false],
+      ['praktijkopleider', 'de praktijkopleider', 'the workplace trainer (your guide at the company)', '🧭', 'hook'],
+      ['stagebegeleider', 'de stagebegeleider', 'the placement coach (your guide from school)', '🧑‍🎓', 'hook'],
       ['pok', 'de POK', 'the placement agreement (you, the school and the company sign it)', '📑', false],
       ['school', 'de school', 'the school', '🏫'],
-      ['leerbedrijf', 'het leerbedrijf', 'the training company (a company where students may learn)', '🏭', false],
+      ['leerbedrijf', 'het leerbedrijf', 'the training company (a company where students may learn)', '🏭', 'hook'],
     ],
     [
       ['Ik loop stage in een magazijn.', 'I do my placement in a warehouse.'],
@@ -4604,10 +4604,10 @@ const stageUnit = unit('stage', 'Your work placement', 'Stage lopen', '🎒', '#
     [
       ['beoordeling', 'de beoordeling', 'the assessment (how well you do it)', '📊', false],
       ['leerdoel', 'het leerdoel', 'the learning goal (what you want to learn)', '🎯'],
-      ['voorbeeld', 'het voorbeeld', 'the example', '🔍', false],
+      ['voorbeeld', 'het voorbeeld', 'the example', '🔍', 'hook'],
       ['portfolio', 'het portfolio', 'the portfolio (a folder with your work and proof)', '📁'],
       ['cijfer', 'het cijfer', 'the mark, the grade', '🔟'],
-      ['verslag', 'het verslag', 'the report (a text about your work)', '🗞️', false],
+      ['verslag', 'het verslag', 'the report (a text about your work)', '🗞️', 'hook'],
     ],
     [
       ['Wat kan ik beter doen?', 'What can I do better?'],
@@ -4709,9 +4709,9 @@ const entreeMore: Record<string, Lesson[]> = {
         ['goedin', 'goed in', 'good at', '🌟', false],
         ['kiezen', 'kiezen', 'to choose', '🤔', 'motion'],
         ['beroep', 'het beroep', 'the profession, the kind of work', '🧑‍🍳', false],
-        ['bijbaan', 'de bijbaan', 'the side job (a small job next to school)', '🛵', false],
-        ['nauwkeurig', 'nauwkeurig', 'careful and exact', '🎯', false],
-        ['meeloopdag', 'de meeloopdag', 'the job shadow day (a day you join someone at work)', '👣', false],
+        ['bijbaan', 'de bijbaan', 'the side job (a small job next to school)', '🛵', 'hook'],
+        ['nauwkeurig', 'nauwkeurig', 'careful and exact', '🎯', 'hook'],
+        ['meeloopdag', 'de meeloopdag', 'the job shadow day (a day you join someone at work)', '👣', 'hook'],
       ],
       [
         ['Ik kan goed met mijn handen werken.', 'I can work well with my hands.'],
@@ -4728,8 +4728,8 @@ const entreeMore: Record<string, Lesson[]> = {
         ['startkwalificatie', 'de startkwalificatie', 'the basic qualification (a diploma at mbo level 2 or higher)', '🎓', false],
         ['bbl', 'de bbl', 'the bbl (you work at a company and go to school about one day a week)', '🔁', false],
         ['doorstromen', 'doorstromen', 'to go on (to a higher level)', '⏩', false],
-        ['aanmelden', 'aanmelden', 'to sign up (for a school or a course)', '🖊️', false],
-        ['opendag', 'de open dag', 'the open day (you can visit a school)', '🎈', false],
+        ['aanmelden', 'aanmelden', 'to sign up (for a school or a course)', '🖊️', 'hook'],
+        ['opendag', 'de open dag', 'the open day (you can visit a school)', '🎈', 'hook'],
       ],
       [
         ['Na Entree wil ik naar niveau 2.', 'After Entree I want to go to level 2.'],
@@ -5267,7 +5267,7 @@ const basisFour: Record<string, Lesson[]> = {
         ['afwezig', 'afwezig', 'absent (not there)', '🚷', 'hook'],
         ['aanwezig', 'aanwezig', 'present (there)', '🙌', 'hook'],
         ['stagevergoeding', 'de stagevergoeding', 'the placement allowance (money you may get at your placement)', '💴', false],
-        ['begeleiding', 'de begeleiding', 'the guidance (help from your guide)', '🧑‍🏫', false],
+        ['begeleiding', 'de begeleiding', 'the guidance (help from your guide)', '🧑‍🏫', 'hook'],
         ['leerling', 'de leerling', 'the student (at school)', '✏️'],
       ],
       [
@@ -5283,7 +5283,7 @@ const basisFour: Record<string, Lesson[]> = {
       [
         ['eindgesprek', 'het eindgesprek', 'the final talk (at the end of your placement)', '🗨️'],
         ['geslaagd', 'geslaagd', 'passed (you did it well enough)', '🏅'],
-        ['gezakt', 'gezakt', 'failed (not good enough this time)', '📉', false],
+        ['gezakt', 'gezakt', 'failed (not good enough this time)', '📉', 'hook'],
         ['herkansing', 'de herkansing', 'the resit (a new chance)', '🎲', false],
         ['bedanken', 'bedanken', 'to thank', '💐'],
         ['trakteren', 'trakteren', 'to treat (bring something nice to eat for everyone)', '🍰'],

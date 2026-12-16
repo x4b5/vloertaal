@@ -115,8 +115,8 @@ export const units: Unit[] = [
           { id: 'w.begeleider', nl: 'de begeleider', en: 'the guide (the colleague who helps you in your first weeks)', emoji: '🧑‍🏫' },
           { id: 'w.notitieboekje', nl: 'het notitieboekje', en: 'the notebook', emoji: '📒' },
           { id: 'w.meelopen', nl: 'meelopen', en: 'to go along with a colleague (and watch how they work)', emoji: '👣' },
-          { id: 'w.onthouden', nl: 'onthouden', en: 'to remember', emoji: '🧠', picture: false },
-          { id: 'w.zelfstandig', nl: 'zelfstandig', en: 'on your own (without help)', emoji: '🧍', picture: false },
+          { id: 'w.onthouden', nl: 'onthouden', en: 'to remember', emoji: '🧠', picture: 'hook' },
+          { id: 'w.zelfstandig', nl: 'zelfstandig', en: 'on your own (without help)', emoji: '🧍', picture: 'hook' },
         ],
         sentences: [
           { id: 's.firstweeks.1', nl: 'Wil je het nog een keer laten zien?', en: 'Will you show it once more?' },
