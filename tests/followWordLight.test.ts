@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import type { SayingNow } from '../src/lib/audio';
 import { followWordLight, type WordLightEnv } from '../src/lib/followWordLight';
 import { CLIP_TAIL_S } from '../src/lib/clipTime';
 import { wordAt, wordTimes, type MeasuredPairs } from '../src/lib/wordLight';
@@ -16,7 +17,7 @@ type SpeechFn = (text: string, speaking: boolean, slow: boolean, speed?: number,
 type LengthFn = (text: string, seconds: number, rate: number, measured?: MeasuredPairs) => void;
 
 /** `speed`: the speed the sound was really given (the speech event carries it). */
-function world(speed = 1) {
+function world(speed = 1, already?: SayingNow) {
   const speech = new Set<SpeechFn>();
   const length = new Set<LengthFn>();
   let now = 1000;
@@ -24,6 +25,7 @@ function world(speed = 1) {
   const env: WordLightEnv = {
     onSpeech: (fn) => { speech.add(fn); return () => speech.delete(fn); },
     onSpeechLength: (fn) => { length.add(fn); return () => length.delete(fn); },
+    sayingNow: (text) => (text === TEXT ? already : undefined),
     now: () => now,
     frame: (fn) => { frames.push(fn); return frames.length; },
     cancelFrame: () => { frames = []; },
@@ -48,6 +50,37 @@ function world(speed = 1) {
 }
 
 describe('followWordLight', () => {
+  // The reply of "Zeg het in het Nederlands" appears in the same tap that plays it: its light starts
+  // to listen just after the sound started (the owner, 16 December 2026).
+  it('joins a recording that already loads: it lights when the sound starts', () => {
+    const w = world(1, { slow: false, speed: 1, loading: true, at: 990 });
+    followWordLight(TEXT, w.on, w.env);
+    expect(w.lit.filter((i) => i >= 0)).toEqual([]);
+    w.length(2000);
+    expect(w.lit[w.lit.length - 1]).toBe(0);
+    w.advance(1990);
+    expect(w.lit[w.lit.length - 1]).toBeGreaterThan(0);
+  });
+
+  it('joins a recording that already plays, at the word it is at now', () => {
+    // The clip started 1000 ms before the light listens (now is 1000), 2000 ms long.
+    const w = world(1, { slow: false, speed: 1, loading: false, at: -100, clip: { at: 0, seconds: 2 + CLIP_TAIL_S, rate: 1 } });
+    followWordLight(TEXT, w.on, w.env);
+    const mid = wordAt(wordTimes(TEXT, 2000), 1000);
+    expect(mid).toBeGreaterThan(0);
+    expect(w.lit[w.lit.length - 1]).toBe(mid);
+    w.advance(1100);
+    expect(w.lit[w.lit.length - 1]).toBe(-1);
+  });
+
+  it("joins the phone's voice that already speaks, at a guess", () => {
+    const w = world(1, { slow: false, speed: 1, loading: false, at: 1000 });
+    followWordLight(TEXT, w.on, w.env);
+    expect(w.lit[w.lit.length - 1]).toBe(0);
+    w.end();
+    expect(w.lit[w.lit.length - 1]).toBe(-1);
+  });
+
   it('lights nothing while a recording still loads, and starts with its sound (the owner, 14 December 2026)', () => {
     const w = world();
     followWordLight(TEXT, w.on, w.env);
