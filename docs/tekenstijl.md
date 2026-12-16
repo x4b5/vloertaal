@@ -687,3 +687,15 @@ against this guide, at 160, 120 and 48 px, light and dark.
   zetten / wissen; de update / installeren; de boodschap / noemen). Doorsturen is the template of
   "verhuizen" with a letter in place of the box. The Belgian "de huurwaarborg" keeps the drawing of
   de borg (`'same'`).
+- **Portie 4, maatschappij, buurt en klanten** (19 words): all memory pictures, mostly continuing a
+  drawing of the same lesson: de verkiezing and de stempas use the ballot box of "stemmen" (the
+  stempas is an envelope with a card, so it serves the Belgian "de oproepingsbrief" too); de
+  gemeenteraad and de burgemeester stand before the town hall of "de gemeente" (no mayor's chain:
+  a symbol to learn first); onderhandelen sits at the table of "de ondernemingsraad"; het grapje has
+  the layout of "de opmerking", with the listener laughing (equal colleagues, no touching: it does
+  not make harassment look funny); kennismaken is the handshake of "begroeten" with two name cards;
+  de overlast is the speaker of "het lawaai" through a wall; het vrijwilligerswerk is the tabard of
+  "de vrijwilliger"; vandaag nog is the Tijd family's time line. Lid worden has no union symbol (de
+  vakbond stays without). The Belgian twins of be.u.society keep the Dutch drawing (samePicture),
+  except de gemeenteraad and de burgemeester: their town hall flies the Dutch flag, so they stay
+  without until they get a Belgian town hall (be.w.gemeentehuis).

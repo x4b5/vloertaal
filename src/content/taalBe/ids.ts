@@ -35,6 +35,13 @@ const samePicture = new Map<string, string>([
   // "het zorgverlof" is "het geboorteverlof" in Belgium (src/content/taalBe/units/leave.ts): the
   // Dutch geboorteverlof's memory picture (16 December 2026).
   ['be.w.zorgverlof', 'w.geboorteverlof'],
+  // be.u.society: the same thing as the Dutch word's memory picture (16 December 2026). Not de
+  // gemeenteraad and de burgemeester: their town hall flies the Dutch flag.
+  ['be.w.oproepingsbrief', 'w.stempas'],
+  ['be.w.advocaat', 'w.advocaat'],
+  ['be.w.kennismaken', 'w.kennismaken'],
+  ['be.w.overlast', 'w.overlast'],
+  ['be.w.vrijwilligerswerk', 'w.vrijwilligerswerk'],
 ]);
 
 export function setSamePicture(beWordId: string, nlWordId: string): void {

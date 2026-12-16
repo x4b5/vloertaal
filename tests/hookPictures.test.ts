@@ -50,7 +50,10 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   // Portie 3, online, contact en gegevens:
   'w.verplichtveld', 'w.postcode', 'w.hoofdletters', 'w.geldig', 'w.verloopdatum', 'w.doorsturen', 'w.personeelsnummer', 'w.bereikbaar',
   'w.reageren', 'w.groet', 'w.onderwerp', 'w.beste', 'w.nalezen', 'w.boodschap', 'w.noemen', 'w.account', 'w.gebruikersnaam', 'w.inlogcode',
-  'w.wijzigen', 'w.onlinezetten', 'w.wissen', 'w.bestand', 'w.update', 'w.installeren'];
+  'w.wijzigen', 'w.onlinezetten', 'w.wissen', 'w.bestand', 'w.update', 'w.installeren',
+  // Portie 4, maatschappij, buurt en klanten:
+  'w.gezellig', 'w.socialemedia', 'w.grapje', 'w.lidworden', 'w.onderhandelen', 'w.verkiezing', 'w.gemeenteraad', 'w.stempas', 'w.burgemeester', 'w.advocaat',
+  'w.kennismaken', 'w.overlast', 'w.vrijwilligerswerk', 'w.aanspreken', 'w.verdwalen', 'w.vandaagnog', 'w.excuses', 'w.ontevreden', 'w.agressief'];
 
 describe('memory pictures', () => {
   it('the hard words have one, and each has its drawing', async () => {

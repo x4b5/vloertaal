@@ -550,7 +550,7 @@ const socialUnit = unit('social', 'Getting along', 'Omgang met collega’s', '�
     [
       ['weekend', 'het weekend', 'the weekend', '🛋️', { look: 'kalender/weekend' }],
       ['koffie', 'de koffie', 'the coffee', '☕'],
-      ['gezellig', 'gezellig', 'cosy, nice together', '🥰', false],
+      ['gezellig', 'gezellig', 'cosy, nice together', '🥰', 'hook'],
       ['weer', 'het weer', 'the weather', '🌦️'],
       ['verjaardag', 'de verjaardag', 'the birthday', '🎂'],
       ['gefeliciteerd', 'gefeliciteerd', 'congratulations', '🥳'],
@@ -607,7 +607,7 @@ const socialUnit = unit('social', 'Getting along', 'Omgang met collega’s', '�
       ['roddelen', 'roddelen', 'to gossip', '🤫'],
       ['posten', 'posten', 'to post (online)', '📤'],
       ['groepsapp', 'de groepsapp', 'the group chat', '💭'],
-      ['socialemedia', 'de sociale media', 'social media', '🌐', false],
+      ['socialemedia', 'de sociale media', 'social media', '🌐', 'hook'],
       ['delen', 'delen', 'to share', '↗️'],
       ['screenshot', 'de screenshot', 'the screenshot', '🖼️'],
     ],
@@ -627,7 +627,7 @@ const socialUnit = unit('social', 'Getting along', 'Omgang met collega’s', '�
       ['opmerking', 'de opmerking', 'the remark, the comment', '🗯'],
       ['intimidatie', 'de intimidatie', 'the harassment, the intimidation', '😰', false],
       ['getuige', 'de getuige', 'the witness', '👀'],
-      ['grapje', 'het grapje', 'the joke', '😜', false],
+      ['grapje', 'het grapje', 'the joke', '😜', 'hook'],
     ],
     [
       // A boundary is said firmly, not as a polite request ("Raak me niet aan, alstublieft."), the
@@ -4624,11 +4624,11 @@ const societyUnit = unit('society', 'Taking part in the Netherlands', 'Meedoen i
     'The municipality and voting',
     [
       ['stemmen', 'stemmen', 'to vote', '🗳️'],
-      ['verkiezing', 'de verkiezing', 'the election', '📆', false],
-      ['gemeenteraad', 'de gemeenteraad', 'the municipal council (it decides about your town)', '🏘️', false],
+      ['verkiezing', 'de verkiezing', 'the election', '📆', 'hook'],
+      ['gemeenteraad', 'de gemeenteraad', 'the municipal council (it decides about your town)', '🏘️', 'hook'],
       ['parlement', 'het parlement', 'the parliament (it makes the laws)', '🏛️', false],
-      ['stempas', 'de stempas', 'the voting pass (the card you need to vote)', '🎫', false],
-      ['burgemeester', 'de burgemeester', 'the mayor', '🎖️', false],
+      ['stempas', 'de stempas', 'the voting pass (the card you need to vote)', '🎫', 'hook'],
+      ['burgemeester', 'de burgemeester', 'the mayor', '🎖️', 'hook'],
     ],
     [
       ['Mag ik stemmen?', 'Am I allowed to vote?'],
@@ -4645,7 +4645,7 @@ const societyUnit = unit('society', 'Taking part in the Netherlands', 'Meedoen i
       ['boete', 'de boete', 'the fine (money you must pay as a punishment)', '💸', 'hook'],
       ['bezwaar', 'het bezwaar', 'the objection (you say in writing that you do not agree)', '✋', false],
       ['rechter', 'de rechter', 'the judge', '👩‍⚖️'],
-      ['advocaat', 'de advocaat', 'the lawyer', '💼', false],
+      ['advocaat', 'de advocaat', 'the lawyer', '💼', 'hook'],
       ['wet', 'de wet', 'the law', '📜', false],
     ],
     [
@@ -5307,8 +5307,8 @@ const basisFour: Record<string, Lesson[]> = {
         ['buurt', 'de buurt', 'the neighbourhood', '🏙️'],
         ['buurthuis', 'het buurthuis', 'the community centre (a house for activities in your neighbourhood)', '🏬'],
         ['straat', 'de straat', 'the street', '🏘️'],
-        ['kennismaken', 'kennismaken', 'to get to know (meet someone for the first time)', '🤗', false],
-        ['overlast', 'de overlast', 'the nuisance (noise or trouble for others)', '🔊', false],
+        ['kennismaken', 'kennismaken', 'to get to know (meet someone for the first time)', '🤗', 'hook'],
+        ['overlast', 'de overlast', 'the nuisance (noise or trouble for others)', '🔊', 'hook'],
         ['buurvrouw', 'de buurvrouw', 'the neighbour (a woman)', '👩'],
       ],
       [
@@ -5323,7 +5323,7 @@ const basisFour: Record<string, Lesson[]> = {
       'School, sports and volunteering',
       [
         ['vrijwilliger', 'de vrijwilliger', 'the volunteer (someone who helps without pay)', '🙋‍♂️'],
-        ['vrijwilligerswerk', 'het vrijwilligerswerk', 'the volunteer work', '🫶', false],
+        ['vrijwilligerswerk', 'het vrijwilligerswerk', 'the volunteer work', '🫶', 'hook'],
         ['sportclub', 'de sportclub', 'the sports club', '⚽'],
         ['ouderavond', 'de ouderavond', 'the parents’ evening (at school)', '👪'],
         ['leraar', 'de leraar', 'the teacher', '👨‍🏫'],
@@ -5464,10 +5464,10 @@ const topEight: Record<string, Lesson[]> = {
       'union',
       'The union and the works council',
       [
-        ['lidworden', 'lid worden', 'to join, to become a member', '🙋', false],
+        ['lidworden', 'lid worden', 'to join, to become a member', '🙋', 'hook'],
         ['contributie', 'de contributie', 'the membership fee (you pay it every month)', '💶', false],
         ['opkomenvoor', 'opkomen voor', 'to stand up for (to defend someone’s interests)', '🛡️', false],
-        ['onderhandelen', 'onderhandelen', 'to negotiate (to talk until both sides agree)', '🤝', false],
+        ['onderhandelen', 'onderhandelen', 'to negotiate (to talk until both sides agree)', '🤝', 'hook'],
         ['loonsverhoging', 'de loonsverhoging', 'the pay rise', '📈', false],
         ['ondernemingsraad', 'de ondernemingsraad', 'the works council (the OR: colleagues chosen to talk with the director)', '🗣️'],
       ],
@@ -5786,11 +5786,11 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
     'A visitor asks you something',
     [
       ['wegwijzen', 'de weg wijzen', 'to show the way', '🧭'],
-      ['aanspreken', 'aanspreken', 'to speak to someone (start talking to them)', '🗨️', false],
+      ['aanspreken', 'aanspreken', 'to speak to someone (start talking to them)', '🗨️', 'hook'],
       ['rechtdoor', 'rechtdoor', 'straight on', '⬆️'],
       ['linksaf', 'linksaf', 'to the left (turn left)', '⬅️'],
       ['rechtsaf', 'rechtsaf', 'to the right (turn right)', '➡️'],
-      ['verdwalen', 'verdwalen', 'to get lost (not find the way)', '🌀', false],
+      ['verdwalen', 'verdwalen', 'to get lost (not find the way)', '🌀', 'hook'],
     ],
     [
       ['Goedemorgen, kan ik u helpen?', 'Good morning, can I help you?'],
@@ -5808,7 +5808,7 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
       ['beloven', 'beloven', 'to promise', '🤞', false],
       ['prijs', 'de prijs', 'the price', '🏷️'],
       ['levertijd', 'de levertijd', 'the delivery time (how long until it arrives)', '🚚'],
-      ['vandaagnog', 'vandaag nog', 'still today, before the end of today', '📆', false],
+      ['vandaagnog', 'vandaag nog', 'still today, before the end of today', '📆', 'hook'],
     ],
     [
       ['Een momentje, ik vraag het na.', 'One moment, I will check.'],
@@ -5822,10 +5822,10 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
     'A customer complains',
     [
       ['klagen', 'klagen', 'to complain', '😤'],
-      ['excuses', 'de excuses', 'the apologies ("mijn excuses": I am sorry)', '🙏', false],
-      ['ontevreden', 'ontevreden', 'not happy, dissatisfied', '🙁', false],
+      ['excuses', 'de excuses', 'the apologies ("mijn excuses": I am sorry)', '🙏', 'hook'],
+      ['ontevreden', 'ontevreden', 'not happy, dissatisfied', '🙁', 'hook'],
       ['vervelend', 'vervelend', 'annoying, unpleasant', '😣', false],
-      ['agressief', 'agressief', 'aggressive (angry and wanting to hurt)', '😡', false],
+      ['agressief', 'agressief', 'aggressive (angry and wanting to hurt)', '😡', 'hook'],
       ['weglopen', 'weglopen', 'to walk away', '🚶'],
     ],
     [
