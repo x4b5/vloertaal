@@ -699,3 +699,12 @@ against this guide, at 160, 120 and 48 px, light and dark.
   vakbond stays without). The Belgian twins of be.u.society keep the Dutch drawing (samePicture),
   except de gemeenteraad and de burgemeester: their town hall flies the Dutch flag, so they stay
   without until they get a Belgian town hall (be.w.gemeentehuis).
+- **Portie 5, afronden, baanverlies, ploegen, samenwerken en tijd** (21 words): all memory
+  pictures, again in pairs on one template: de overdracht / aflossen (Bram and Jada at the machine:
+  talking, then Bram leaving); werkloos / de baan (Jada with the job card of "de werkzoekende", a
+  red cross or a proud face); overdoen / vergeten (Jada with her checklist); de werkdag / achter
+  elkaar share the orange of "eerder weg" (working time on the clock, six days in a row on the
+  calendar). De rusttijd is the bed of "slapen" with the alarm clock where the moon was and the hard
+  hat ready; missen is the cloud of "het heimwee" with a colleague in it; bijwerken is the cv with
+  the round arrows of "de update"; rustig and afmelden use the Gesprek family (a long even wave; the
+  blue done tick). Opzeggen is the contract cut in two (the gloss says it is done with a letter).

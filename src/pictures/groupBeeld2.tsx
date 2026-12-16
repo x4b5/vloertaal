@@ -97,6 +97,28 @@ import vandaagnog from './beeld2/vandaagnog';
 import excuses from './beeld2/excuses';
 import ontevreden from './beeld2/ontevreden';
 import agressief from './beeld2/agressief';
+// Portie 5: afronden, baanverlies, ploegen, samenwerken en tijd.
+import rusttijd from './beeld2/rusttijd';
+import werkdag from './beeld2/werkdag';
+import achterelkaar from './beeld2/achterelkaar';
+import rustig from './beeld2/rustig';
+import inwerken from './beeld2/inwerken';
+import stap from './beeld2/stap';
+import werkloos from './beeld2/werkloos';
+import ontslagnemen from './beeld2/ontslagnemen';
+import opzeggen from './beeld2/opzeggen';
+import uitschrijven from './beeld2/uitschrijven';
+import baan from './beeld2/baan';
+import bijwerken from './beeld2/bijwerken';
+import missen from './beeld2/missen';
+import overdracht from './beeld2/overdracht';
+import aflossen from './beeld2/aflossen';
+import materiaal from './beeld2/materiaal';
+import nakijken from './beeld2/nakijken';
+import afmelden from './beeld2/afmelden';
+import overdoen from './beeld2/overdoen';
+import vergeten from './beeld2/vergeten';
+import achterlaten from './beeld2/achterlaten';
 
 export default {
   ...calamiteitenverlof,
@@ -188,4 +210,25 @@ export default {
   ...excuses,
   ...ontevreden,
   ...agressief,
+  ...rusttijd,
+  ...werkdag,
+  ...achterelkaar,
+  ...rustig,
+  ...inwerken,
+  ...stap,
+  ...werkloos,
+  ...ontslagnemen,
+  ...opzeggen,
+  ...uitschrijven,
+  ...baan,
+  ...bijwerken,
+  ...missen,
+  ...overdracht,
+  ...aflossen,
+  ...materiaal,
+  ...nakijken,
+  ...afmelden,
+  ...overdoen,
+  ...vergeten,
+  ...achterlaten,
 } as Record<string, () => JSX.Element>;

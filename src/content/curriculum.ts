@@ -922,11 +922,11 @@ export const units: Unit[] = [
         title: 'Hours and breaks',
         words: [
           { id: 'w.lunchpauze', nl: 'de lunchpauze', en: 'the lunch break', emoji: '🥪' },
-          { id: 'w.rusttijd', nl: 'de rusttijd', en: 'the rest time (time off between two shifts)', emoji: '🛌', picture: false },
-          { id: 'w.werkdag', nl: 'de werkdag', en: 'the working day', emoji: '🌇', picture: false },
+          { id: 'w.rusttijd', nl: 'de rusttijd', en: 'the rest time (time off between two shifts)', emoji: '🛌', picture: 'hook' },
+          { id: 'w.werkdag', nl: 'de werkdag', en: 'the working day', emoji: '🌇', picture: 'hook' },
           { id: 'w.urenlijst', nl: 'de urenlijst', en: 'the list of hours (where you write the hours you worked)', emoji: '📝' },
           { id: 'w.eerderweg', nl: 'eerder weg', en: 'to leave early', emoji: '🏃' },
-          { id: 'w.achterelkaar', nl: 'achter elkaar', en: 'in a row (one after the other)', emoji: '⛓️', picture: false },
+          { id: 'w.achterelkaar', nl: 'achter elkaar', en: 'in a row (one after the other)', emoji: '⛓️', picture: 'hook' },
         ],
         sentences: [
           { id: 's.breaks.1', nl: 'Ik schrijf mijn uren op de urenlijst.', en: 'I write my hours on the list of hours.' },
