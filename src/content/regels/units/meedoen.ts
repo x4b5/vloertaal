@@ -18,9 +18,9 @@ export const meedoenUnit: RuleUnit = {
   color: '#8a5a44',
   lessons: [
     {
-      // Les 16.1 · Hoe Nederland bestuurd wordt, en stemmen
+      // Les 16.1 · Wie bestuurt Nederland? En hoe stem je?
       id: 'r.l.meedoen.1',
-      title: 'Hoe Nederland bestuurd wordt, en stemmen',
+      title: 'Wie bestuurt Nederland? En hoe stem je?',
       goal: 'Je weet wat de gemeenteraad en de Tweede Kamer doen. Je weet wie voor welke verkiezing mag stemmen.',
       remember: 'Of je mag stemmen, hangt af van de verkiezing en je nationaliteit. Vraag het de gemeente.',
       // Wie kan je helpen: de gemeente · rijksoverheid.nl (verkiezingen) · ProDemos, voor neutrale
@@ -75,7 +75,7 @@ export const meedoenUnit: RuleUnit = {
           options: [
             { id: 'a', text: 'De gemeenteraad maakt de wetten voor heel Nederland.', best: false, feedback: 'Nee. Dat doen de Tweede Kamer en de regering samen.' },
             { id: 'b', text: 'De gemeenteraad beslist over je eigen stad of dorp.', best: true, feedback: 'Goed. Bijvoorbeeld over wegen, afval en sport.' },
-            { id: 'c', text: 'De gemeenteraad kiest de koning.', best: false, feedback: 'Nee. Niemand kiest de koning.' },
+            { id: 'c', text: 'De gemeenteraad kiest de koning van Nederland.', best: false, feedback: 'Nee. Niemand kiest de koning.' },
           ],
           why: 'De gemeenteraad beslist over je stad of dorp. De Tweede Kamer maakt wetten voor heel Nederland.', whyMore: 'De burgemeester en de wethouders voeren het uit. De Tweede Kamer maakt wetten samen met de regering. De Tweede Kamer heeft 150 leden.',
         },
@@ -231,7 +231,7 @@ export const meedoenUnit: RuleUnit = {
           id: 'r.l.meedoen.3.wd1',
           situation: 'Wat doet Jayden?',
           options: [
-            { id: 'a', text: 'Hij laat rustig zijn ID zien.', best: true, feedback: 'Goed. Dat moet als de politie erom vraagt.' },
+            { id: 'a', text: 'Hij blijft rustig en laat zijn ID zien.', best: true, feedback: 'Goed. Dat moet als de politie erom vraagt.' },
             { id: 'b', text: 'Hij zegt: "Ik heb niets gedaan," en loopt weg.', best: false, feedback: 'Dat snap ik. Maar dan kan hij een boete krijgen.' },
             { id: 'c', text: 'Hij zegt dat zijn ID thuis ligt. Dat is niet waar.', best: false, feedback: 'Niet doen. Dan maakt hij het moeilijker voor zichzelf.' },
           ],

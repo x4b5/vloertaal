@@ -50,7 +50,7 @@ export const startUnit: RuleUnit = {
           id: 'r.l.start.1.wd1',
           situation: 'De bus is te laat. Dewi is 15 minuten te laat. Wat kan Dewi het beste doen?',
           options: [
-            { id: 'a', text: 'Ze legt het uit als ze binnen is.', best: false, feedback: 'Dan weet het team te laat dat ze later komt.' },
+            { id: 'a', text: 'Ze legt het later uit, als ze binnen is.', best: false, feedback: 'Dan weet het team te laat dat ze later komt.' },
             { id: 'b', text: 'Ze rent extra hard en zegt er niets over.', best: false, feedback: 'Rennen is niet nodig. Even bellen of appen wel.' },
             { id: 'c', text: 'Ze belt haar baas meteen, of ze stuurt een berichtje.', best: true, feedback: 'Goed. Dan kan het team plannen.' },
           ],

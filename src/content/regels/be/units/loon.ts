@@ -192,7 +192,7 @@ export const be: BeUnit = {
             situation: 'Het is de 10e van de maand. Nadia heeft haar loon nog niet. Vorige maand was het ook te laat. Wat kan Nadia het beste doen?',
             options: [
               { id: 'a', text: 'Ze wacht nog een maand. Het komt vast vanzelf.', best: false, feedback: 'Dat snap ik. Maar het is haar geld, en ze heeft het nodig.' },
-              { id: 'b', text: 'Ze stopt meteen met werken tot het geld er is.', best: false, feedback: 'Riskant. Vraag eerst advies voordat je stopt.' },
+              { id: 'b', text: 'Ze stopt meteen met werken tot het geld er is.', best: false, feedback: 'Pas op. Vraag eerst advies voordat je stopt.' },
               { id: 'c', text: 'Ze vraagt het na, eerst zelf en dan per mail.', best: true, feedback: 'Goed. Helpt dat niet? Dan vraagt ze advies.' },
             ],
             why: 'Je loon moet op vaste dagen op je rekening staan. Bedienden krijgen het minstens één keer per maand. Arbeiders minstens twee keer per maand. Is het te laat? Vraag het eerst zelf. Dan per mail, met de datum. Helpt dat niet? Ga naar een vakbond.',

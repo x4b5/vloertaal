@@ -78,7 +78,7 @@ export const digitaalUnit: RuleUnit = {
             { id: 'b', text: 'Ze zet de computer uit met de knop.', best: false, feedback: 'Dan is ze misschien niet goed uitgelogd.' },
             { id: 'c', text: 'Ze logt uit, en dan gaat ze weg.', best: true, feedback: 'Goed. Zo blijft haar account van haar.' },
           ],
-          why: 'Op een gedeelde computer log je altijd uit. Anders kan een ander in jouw account.', whyMore: 'Bijvoorbeeld in je rooster of je loonstrook. Zet ook je telefoon op slot.',
+          why: 'Op een gedeelde computer log je altijd uit. Anders kan een ander in jouw account.', whyMore: 'Bijvoorbeeld in je rooster of je loonstrook, het overzicht van je loon. Zet ook je telefoon op slot.',
         },
         {
           kind: 'whoask',
@@ -252,9 +252,9 @@ export const digitaalUnit: RuleUnit = {
           id: 'r.l.digitaal.3.wd3',
           situation: 'Op je werk komt een nieuwe camera met AI. Die "leest" aan je gezicht of je moe of boos bent.',
           options: [
-            { id: 'a', text: 'Ik zeg niets. Op het werk mag de baas alles filmen.', best: false, feedback: 'Nee. De baas mag niet alles. En een computer mag op het werk niet je gevoel lezen.' },
-            { id: 'b', text: 'Prima. De baas heeft het vooraf in een mail gezegd.', best: false, feedback: 'Vooraf zeggen is niet genoeg. Dit mag op het werk niet.' },
-            { id: 'c', text: 'Ik vraag het de ondernemingsraad of de vakbond.', best: true, feedback: 'Goed. Dit mag niet zomaar. Zij kunnen er iets aan doen.' },
+            { id: 'a', text: 'Je zegt niets. Op het werk mag de baas alles filmen.', best: false, feedback: 'Nee. De baas mag niet alles. En een computer mag op het werk niet je gevoel lezen.' },
+            { id: 'b', text: 'Je vindt het goed. De baas zei het vooraf in een mail.', best: false, feedback: 'Vooraf zeggen is niet genoeg. Dit mag op het werk niet.' },
+            { id: 'c', text: 'Je vraagt het aan de ondernemingsraad of de vakbond.', best: true, feedback: 'Goed. Dit mag niet zomaar. Zij kunnen er iets aan doen.' },
           ],
           why: 'Een computer mag op het werk niet je gevoelens lezen. Dat staat in de Europese AI-wet.', whyMore: 'Alleen voor je gezondheid of je veiligheid mag het wel. Heeft je bedrijf een ondernemingsraad? Dan moet die instemmen met systemen die personeel volgen.',
         },

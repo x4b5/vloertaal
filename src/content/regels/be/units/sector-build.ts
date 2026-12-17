@@ -159,7 +159,7 @@ export const be: BeUnit = {
               { id: 'b', text: 'Je vult aan het eind van de dag je uren in.', best: false, feedback: 'Nee. Het gaat over veiligheid, niet over uren.' },
               { id: 'c', text: 'Je wacht tot de werfleider het werk eerst voordoet.', best: false, feedback: 'Nee. Je kijkt zelf, vlak voor je begint.' },
             ],
-            why: 'LMRA betekent: laatste minuut risicoanalyse. Vlak voor je begint, kijk je even rond. Wat kan er misgaan? Wat heb je nodig? Zie je gevaar? Begin dan niet, en meld het.',
+            why: 'Dat heet LMRA: vlak voor je begint, kijk je even rond. Wat kan er misgaan? Wat heb je nodig? Zie je gevaar? Begin dan niet, en meld het.',
           },
           { kind: 'model', id: 'r.be.l.build.2.mo1', context: 'Je ziet gevaar vlak voor je begint.', nl: 'Ik begin nog niet. Er hangt een last boven het pad.' },
         ],

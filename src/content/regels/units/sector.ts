@@ -156,7 +156,7 @@ export const buildUnit: RuleUnit = {
             { id: 'b', text: 'Je vult aan het eind van de dag een lijst met uren in.', best: false, feedback: 'Nee. Het gaat over veiligheid, niet over uren.' },
             { id: 'c', text: 'Je wacht tot de uitvoerder het werk eerst voordoet.', best: false, feedback: 'Nee. Je kijkt zelf, vlak voor je begint.' },
           ],
-          why: 'Vlak voor je begint, kijk je even rond. Zie je gevaar? Begin dan niet.', whyMore: 'Dat heet LMRA: laatste minuut risicoanalyse. Wat kan er misgaan? Wat heb je nodig? Zie je gevaar? Meld het.',
+          why: 'Vlak voor je begint, kijk je even rond. Zie je gevaar? Begin dan niet.', whyMore: 'Dat heet LMRA: vlak voor je begint, kijk je wat er mis kan gaan. Wat heb je nodig? Zie je gevaar? Meld het.',
         },
         { kind: 'model', id: 'r.l.build.2.mo1', context: 'Je ziet gevaar vlak voor je begint.', nl: 'Ik begin nog niet. Er hangt een last boven het pad.' },
       ],
@@ -221,7 +221,7 @@ export const careUnit: RuleUnit = {
           id: 'r.l.care.1.wd1',
           situation: 'Dewi heeft net een cliënt geholpen. Ze moet meteen naar de volgende. Wat kan Dewi het beste doen?',
           options: [
-            { id: 'a', text: 'Ze loopt meteen door. Haar handen zien er schoon uit.', best: false, feedback: 'Dat snap ik. Maar bacteriën zie je niet.' },
+            { id: 'a', text: 'Ze loopt door. Haar handen lijken schoon.', best: false, feedback: 'Dat snap ik. Maar bacteriën zie je niet.' },
             { id: 'b', text: 'Ze trekt alleen een paar nieuwe handschoenen aan.', best: false, feedback: 'Handschoenen helpen. Maar ook haar handen moeten schoon zijn.' },
             { id: 'c', text: 'Ze maakt eerst haar handen schoon.', best: true, feedback: 'Goed. Zo neemt ze geen bacteriën mee.' },
           ],
@@ -411,7 +411,7 @@ export const horecaUnit: RuleUnit = {
           options: [
             { id: 'a', text: 'Hij zet de bak snel terug in de koelkast.', best: false, feedback: 'Dat snap ik. Maar misschien is de saus al niet meer goed.' },
             { id: 'b', text: 'Hij vraagt de chef wat ermee moet.', best: true, feedback: 'Goed. De chef weet wat de regels zijn.' },
-            { id: 'c', text: 'Hij ruikt eraan. Ruikt het goed, dan gebruikt hij het.', best: false, feedback: 'Bacteriën ruik je niet altijd.' },
+            { id: 'c', text: 'Ruikt het goed? Dan gebruikt hij het.', best: false, feedback: 'Bacteriën ruik je niet altijd.' },
           ],
           why: 'Stond koud eten te lang warm? Dan kunnen er bacteriën in groeien.', whyMore: 'Koud eten bewaar je in de koelkast, op 7 graden of kouder. Weet je het niet zeker? Vraag het, of gooi het weg.',
         },
@@ -815,7 +815,7 @@ export const factoryUnit: RuleUnit = {
           body: [
             "Stopt je nachtdienst na 2 uur 's nachts? Dan heb je minstens 14 uur rust.",
             'Tussen 2 diensten zit meestal minstens 11 uur.',
-            'Ploegentoeslag staat in je cao, niet in de wet.',
+            'Ploegentoeslag staat in je cao, niet in de wet. Een cao is een afspraak over loon voor jouw soort werk.',
             'Moe werken bij machines is gevaarlijk.',
           ],
           rule: 'geschreven',
@@ -846,9 +846,9 @@ export const factoryUnit: RuleUnit = {
         {
           kind: 'whatdo',
           id: 'r.l.factory.2.wd2',
-          situation: 'Op Mohammeds loonstrook staat "ploegentoeslag". Hij weet niet hoeveel het moet zijn. Wat kan Mohammed het beste doen?',
+          situation: 'Op Mohammeds loonstrook, het overzicht van zijn loon, staat "ploegentoeslag". Hij weet niet hoeveel het moet zijn. Wat kan Mohammed het beste doen?',
           options: [
-            { id: 'a', text: 'Hij zoekt het op in zijn cao.', best: true, feedback: 'Goed. Daar staat hoeveel toeslag hij krijgt.' },
+            { id: 'a', text: 'Hij zoekt het op in de cao die voor hem geldt.', best: true, feedback: 'Goed. Daar staat hoeveel toeslag hij krijgt.' },
             { id: 'b', text: 'Hij vraagt het aan een vriend uit een andere fabriek.', best: false, feedback: 'Kan. Maar die heeft misschien een andere cao.' },
             { id: 'c', text: 'Hij denkt: de wet zegt vast hoeveel het is.', best: false, feedback: 'Nee. De toeslag staat niet in de wet.' },
           ],
@@ -1023,7 +1023,7 @@ export const warehouseUnit: RuleUnit = {
           options: [
             { id: 'a', text: 'Ze buigt voorover, en tilt de doos met haar rug.', best: false, feedback: 'Dan komt alle kracht op haar rug. Dat geeft klachten.' },
             { id: 'b', text: 'Ze zakt door haar knieën, met de doos dicht bij zich.', best: true, feedback: 'Goed. Zo tilt ze met haar benen, niet met haar rug.' },
-            { id: 'c', text: 'Ze trekt de doos snel met één hand van de plank.', best: false, feedback: 'Zo kan ze haar pols of haar rug verrekken.' },
+            { id: 'c', text: 'Ze trekt de doos snel met één hand van de plank.', best: false, feedback: 'Zo doet ze haar pols of haar rug pijn.' },
           ],
           why: 'Zak door je knieën. Houd je rug recht en de doos dicht bij je.', whyMore: 'Draai niet tijdens het tillen. Te zwaar? Gebruik een hulpmiddel, of vraag een collega.',
         },

@@ -1,5 +1,9 @@
 # Leven en werken in de regio: Zuid-Limburg
 
+> **Historisch concept.** Dit is het plan van oktober 2026. De zinnen zijn daarna herschreven
+> (onder meer de taalronde van `docs/taal-a2.md`). De app zelf is de bron: `src/content/regio/`.
+> Dit document wordt niet meer bijgewerkt (besluit van de eigenaar, 16 december 2026, issue #124).
+
 *Concept, 15 oktober 2026. Inhoud voor een regiomodule in Vloertaal, voor pilotgebruikers die in
 Zuid-Limburg wonen of werken. Nog niet gebouwd in `src/`. Elke plaatselijke naam, elk
 telefoonnummer, elk adres, elke website en elk feit dat kan veranderen heeft een ⚖️: dat moet

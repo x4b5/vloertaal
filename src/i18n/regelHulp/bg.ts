@@ -87,7 +87,7 @@ const lines: Record<string, string> = {
   'Teken nooit iets over ontslag zonder advies.': 'Никога не подписвай нищо за уволнение без съвет.',
   'Tel slim: één laag, keer het aantal lagen. Meet af, en gok niet.': 'Смятай умно: един слой, умножен по броя на слоевете. Мери точно и не гадай.',
   'Tijdelijk contract? Vraag op tijd of je mag blijven.': 'Временен договор? Попитай навреме дали можеш да останеш.',
-  'Twijfel je over de leeftijd bij alcohol of tabak? Vraag altijd een ID.': 'Съмняваш се за възрастта при алкохол или тютюн? Винаги искай документ за самоличност.',
+  'Weet je de leeftijd niet zeker bij alcohol of tabak? Vraag altijd een ID.': 'Не си сигурен за възрастта при алкохол или тютюн? Винаги искай документ за самоличност.',
   'Uit als het mag, dicht als het kan. Meld een lek meteen.': 'Изключвай, когато е разрешено, затваряй, когато е възможно. Съобщи за теч веднага.',
   'Uren keer uurloon is je bruto loon. Reken het na.': 'Часовете по заплатата на час са твоята бруто заплата. Провери сметката.',
   'Vakantiegeld is jouw recht: minstens 8 procent van je loon.': 'Ваканционните пари (vakantiegeld) са твое право: поне 8 процента от заплатата ти.',

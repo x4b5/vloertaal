@@ -121,7 +121,7 @@ export const be: BeUnit = {
             id: 'r.be.l.contract.1.wd3',
             situation: 'Ewa woont net in België. Ze krijgt een job aangeboden. Ze weet niet of ze hier al mag werken. Wat kan Ewa het beste doen?',
             options: [
-              { id: 'a', text: 'Ze begint gewoon. De baas regelt het vast wel.', best: false, feedback: 'Riskant. Zonder de goede papieren kan ze problemen krijgen.' },
+              { id: 'a', text: 'Ze begint gewoon. De baas regelt het vast wel.', best: false, feedback: 'Pas op. Zonder de goede papieren kan ze problemen krijgen.' },
               { id: 'b', text: 'Ze vraagt het eerst na bij een vakbond.', best: true, feedback: 'Goed. Dan weet ze het zeker.' },
               { id: 'c', text: 'Ze vraagt het aan een vriendin die hier ook werkt.', best: false, feedback: 'Vriendelijk. Maar het hangt af van haar eigen papieren.' },
             ],
@@ -311,7 +311,7 @@ export const be: BeUnit = {
           {
             kind: 'whatdo',
             id: 'r.be.l.contract.3.wd1',
-            situation: 'Esra werkt maar 1 uur. Dan stuurt de baas haar naar huis.',
+            situation: 'Esra werkt maar 1 uur. Dan stuurt de baas haar naar huis. Wat klopt?',
             options: [
               { id: 'a', text: 'Ze krijgt loon voor 1 uur. Zo werkt deeltijds werk.', best: false, feedback: 'Niet zeker. Er is een regel voor korte werkperiodes.' },
               { id: 'b', text: 'Ze vraagt na of ze loon voor 3 uur krijgt.', best: true, feedback: 'Goed. Een vakbond weet wat er in haar sector geldt.' },

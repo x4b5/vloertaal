@@ -336,7 +336,7 @@ export const veiligUnit: RuleUnit = {
           id: 'r.l.veilig.4.tf1',
           statement: 'Tussen 2 diensten zit meestal minstens 11 uur.',
           answer: true,
-          why: 'Dat staat in de wet. Soms mag het korter, maar niet vaak.', whyMore: 'Kijk ook in je cao. Gebruik die tijd ook echt om te slapen. Volwassenen hebben meestal 7 tot 9 uur slaap nodig.',
+          why: 'Dat staat in de wet. Soms mag het korter, maar niet vaak.', whyMore: 'Kijk ook in je cao: de afspraken over loon en regels voor jouw soort werk. Gebruik die tijd ook echt om te slapen. Volwassenen hebben meestal 7 tot 9 uur slaap nodig.',
         },
         // ⚖️ check: Je mag ook zelf naar de bedrijfsarts ⚖️ (Arbowet art. 14 lid 1 onder c: het open
         //   spreekuur).

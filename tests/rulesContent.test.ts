@@ -75,7 +75,7 @@ const KEY_RULES = [
   'Je paspoort en je bankpas geef je nooit af.',
   'Teken nooit iets over ontslag zonder advies.',
   // The Entree additions (units 11–17): one key rule per unit.
-  'Twijfel je over de leeftijd bij alcohol of tabak? Vraag altijd een ID.',
+  'Weet je de leeftijd niet zeker bij alcohol of tabak? Vraag altijd een ID.',
   'Je werktijd is: eindtijd min begintijd, min je pauze.',
   'Klaar? Ruim op en laat het nakijken. Zeg wat klaar is en wat niet.',
   'Eerst de POK tekenen. Dan pas beginnen met je stage.',

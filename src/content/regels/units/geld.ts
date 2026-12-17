@@ -58,7 +58,7 @@ export const geldUnit: RuleUnit = {
           situation: 'Kevins laatste werkdag is vrijdag. Wat kan Kevin het beste doen?',
           options: [
             { id: 'a', text: 'Hij vraagt meteen WW aan bij UWV.', best: true, feedback: 'Goed. Dan krijgt hij op tijd geld.' },
-            { id: 'b', text: 'Hij wacht een maand. Misschien vindt hij snel werk.', best: false, feedback: 'Dan is hij te laat, en krijgt hij misschien minder.' },
+            { id: 'b', text: 'Hij wacht een maand. Misschien vindt hij werk.', best: false, feedback: 'Dan is hij te laat, en krijgt hij misschien minder.' },
             { id: 'c', text: 'Hij gaat eerst naar de gemeente voor bijstand.', best: false, feedback: 'Ben je je werk kwijt? Dan is UWV meestal de eerste stap.' },
           ],
           why: 'Vraag WW aan binnen 1 week na je eerste dag zonder werk.', whyMore: 'Ben je later? Dan krijg je misschien minder, of niets. Je doet het via Mijn UWV, met je DigiD.',
@@ -401,7 +401,7 @@ export const geldUnit: RuleUnit = {
         {
           kind: 'whatdo',
           id: 'r.l.geld.5.wd1',
-          situation: 'Piotr krijgt zijn laatste loonstrook. Er staat geen vakantiegeld op. Hij had nog 5 vrije dagen. Wat kan Piotr het beste doen?',
+          situation: 'Piotr krijgt zijn laatste loonstrook, het overzicht van zijn loon. Er staat geen vakantiegeld op. Hij had nog 5 vrije dagen. Wat kan Piotr het beste doen?',
           options: [
             { id: 'a', text: 'Hij vraagt het bureau waar het vakantiegeld en de 5 dagen zijn.', best: true, feedback: 'Goed. Dat geld hoort bij zijn laatste loon.' },
             { id: 'b', text: 'Hij laat het zo. Vrije dagen vervallen als je stopt.', best: false, feedback: 'Nee. Vrije dagen die hij niet opnam, krijgt hij uitbetaald.' },

@@ -100,3 +100,31 @@ eigen besluit.
    slagen, behalve als die test letterlijk een tekst controleert die je hebt veranderd.
 6. In de pull request: een tabel **oud → nieuw → welke regel**, en apart de twijfelgevallen.
    Nooit zelf samenvoegen.
+
+## Besluiten over de twijfelgevallen (16 december 2026, issue #124)
+
+De eigenaar besliste over de twijfels van de eerste taalronde. Dit geldt ook voor latere rondes.
+
+- **⚖️-zinnen:** alleen de woorden mogen anders, nooit het feit. Een ander voornaamwoord ("ik" → "je")
+  of een gewoner woord ("instemming" → "akkoord gaan") mag. Een zin korter maken die daardoor iets
+  anders kan betekenen, mag niet: lange ⚖️-zinnen wachten op een jurist.
+- **"app" en "groepsapp"** blijven: zo zeggen mensen het. Het werkwoord **"appt"** niet, want de stem
+  van de telefoon zegt het raar: schrijf "stuurt een bericht".
+- **Een vakwoord: één uitleg per unit**, bij de eerste keer in die unit, niet in elke les.
+  Voor cao: "In een cao staan afspraken over loon voor jouw soort werk." Voor loonstrook: "het
+  overzicht van je loon".
+- **Lijdende vorm mag** in een modelzin die je zo echt zegt ("Ik word anders behandeld") en in een
+  kort label ("wordt nagekeken").
+- **"niet"-zinnen mogen** als een positieve zin iets anders zegt ("Ze bedoelen het meestal niet
+  onaardig") of als de wet het zo zegt ("De reden mag geen discriminatie zijn").
+- **"in principe"** blijft in ⚖️-zinnen: "bijna altijd" is juridisch iets anders.
+- **Een eenwoordzin als "Riskant." of "Begrijpelijk."** wordt een hele, gewone zin ("Pas op.",
+  "Dat snap ik.").
+- **Elke vraag eindigt met een vraagzin** ("Wat klopt?", "Wat kan Esra het beste doen?"), behalve
+  als er een citaat na de situatie komt.
+- **Een fout antwoord is ongeveer even lang als het goede** (`npm run taal`, "vorm · lengte
+  antwoord"): niet korter dan twee derde, niet langer dan anderhalf keer.
+- **Het taalspoor** (`work.ts`, `curriculum.ts`) blijft buiten deze regels: daar hangen vertalingen
+  en opnames aan.
+- **De oude concepten** (`werkregels-curriculum.md`, `entree-aanvulling.md`, `regio-zuid-limburg.md`)
+  zijn historisch: de app zelf is de bron.

@@ -91,7 +91,7 @@ export const zlRegelsUnit: RuleUnit = {
           situation: 'Wout komt uit België en gaat in Maastricht wonen. Hij moet zich voor het eerst inschrijven. Wat doet hij?',
           options: [
             { id: 'a', text: 'Hij loopt op maandagochtend naar het gemeentehuis.', best: false, feedback: 'Dan moet hij misschien terugkomen. De gemeente werkt vaak op afspraak.' },
-            { id: 'b', text: 'Hij laat zijn werkgever het regelen.', best: false, feedback: 'Je werkgever mag helpen, maar jij moet zelf naar de gemeente.' },
+            { id: 'b', text: 'Hij laat zijn werkgever het voor hem regelen.', best: false, feedback: 'Je werkgever mag helpen, maar jij moet zelf naar de gemeente.' },
             { id: 'c', text: 'Hij kijkt op de site van de gemeente en maakt een afspraak.', best: true, feedback: 'Goed. Op de site staat ook wat je mee moet nemen.' },
           ],
           why: 'De gemeenten in Zuid-Limburg werken voor bijna alles op afspraak. Je maakt een afspraak online of via het nummer 14 met het netnummer van je gemeente. Neem je paspoort of id-kaart mee, en je huurcontract. Woon je bij iemand in? Dan heb je een brief van de hoofdbewoner nodig.',
@@ -170,9 +170,9 @@ export const zlRegelsUnit: RuleUnit = {
           options: [
             { id: 'a', text: 'Hij komt elke dag een uur te laat. De bus is niet zijn schuld.', best: false, feedback: 'Ik snap het, maar dat geeft snel problemen. Op tijd komen is belangrijk.' },
             { id: 'b', text: 'Hij zegt de baan af. Zonder auto lukt het niet.', best: false, feedback: 'Jammer. Vaak is er een andere oplossing.' },
-            { id: 'c', text: 'Hij vraagt op zijn werk of hij met iemand kan meerijden, of hij gaat fietsen.', best: true, feedback: 'Goed. Bij grote bedrijven rijden collega’s vaak samen.' },
+            { id: 'c', text: 'Hij vraagt een collega of hij kan meerijden, of hij gaat fietsen.', best: true, feedback: 'Goed. Bij grote bedrijven rijden collega’s vaak samen.' },
           ],
-          why: 'In Zuid-Limburg wonen en werken veel mensen in verschillende plaatsen. Bij vroege of late diensten rijdt de bus soms niet. Vraag op je werk naar samenrijden of een busje van de baas. Vraag ook of je reiskosten terugkrijgt. Dat staat in je contract of cao. Kijk op 9292.nl hoe je reist. Let op: in Zuid-Limburg zijn veel heuvels. Een elektrische fiets helpt.',
+          why: 'In Zuid-Limburg wonen en werken veel mensen in verschillende plaatsen. Bij vroege of late diensten rijdt de bus soms niet. Vraag op je werk naar samenrijden of een busje van de baas. Vraag ook of je reiskosten terugkrijgt. Dat staat in je contract of in je cao. Een cao is een afspraak over loon voor jouw soort werk. Kijk op 9292.nl hoe je reist. Let op: in Zuid-Limburg zijn veel heuvels. Een elektrische fiets helpt.',
         },
         {
           kind: 'model',
@@ -305,7 +305,7 @@ export const zlRegelsUnit: RuleUnit = {
           options: [
             { id: 'a', text: 'Ze meldt zich die maandag ziek. Dat doen anderen ook.', best: false, feedback: 'Niet doen. Meldt ze zich ziek terwijl ze niet ziek is? Dan kan ze haar baan kwijtraken.' },
             { id: 'b', text: 'Ze vraagt het een week van tevoren. Dan is het nog vroeg genoeg.', best: false, feedback: 'Dat is vaak te laat. Dan zijn de vrije dagen al weg.' },
-            { id: 'c', text: 'Ze vraagt het nu al aan haar leidinggevende, en ze krijgt het antwoord op papier.', best: true, feedback: 'Goed. Vroeg vragen is slim met carnaval.' },
+            { id: 'c', text: 'Ze vraagt het nu al aan haar baas. Ze vraagt het antwoord op papier.', best: true, feedback: 'Goed. Vroeg vragen is slim met carnaval.' },
           ],
           why: 'Carnaval valt elk jaar op een andere datum, in februari of maart. Het is van zondag tot en met dinsdag. In Limburg begint het vaak al op zaterdag. Sommige bedrijven gaan dicht. Bij andere is het juist heel druk: in de horeca, winkels, het vervoer en de zorg. Veel collega’s willen dan vrij. Vraag het daarom vroeg. Kijk op de kalender wanneer het is.',
         },
@@ -324,8 +324,8 @@ export const zlRegelsUnit: RuleUnit = {
           situation: 'Joep legt iets uit in het Limburgs. Dewi verstaat het niet. Wat doet ze?',
           options: [
             { id: 'a', text: 'Ze vraagt vriendelijk: "Wil je het in het Nederlands zeggen?"', best: true, feedback: 'Goed. De meeste collega’s doen dat graag.' },
-            { id: 'b', text: 'Ze knikt, en doet maar wat.', best: false, feedback: 'Dat snap ik, maar dan kan ze fouten maken.' },
-            { id: 'c', text: 'Ze zegt boos dat dialect onbeleefd is.', best: false, feedback: 'Dat kan pijn doen. Voor veel mensen is dialect hun eigen taal.' },
+            { id: 'b', text: 'Ze knikt maar, en ze doet gewoon wat ze denkt.', best: false, feedback: 'Dat snap ik, maar dan kan ze fouten maken.' },
+            { id: 'c', text: 'Ze zegt boos dat dialect op het werk onbeleefd is.', best: false, feedback: 'Dat kan pijn doen. Voor veel mensen is dialect hun eigen taal.' },
           ],
           why: 'In Zuid-Limburg praten veel mensen dialect, ook op het werk. Het is normaal dat je het niet verstaat, ook als je goed Nederlands spreekt. Vraag het vriendelijk. Dialect is voor veel collega’s hun moedertaal. Het is niet onbeleefd. Bij de grens werken ook veel mensen uit Duitsland en België. Soms praten collega’s Duits of Frans. Ook dan mag je vragen om Nederlands. En bij veiligheid moet je de uitleg altijd goed begrijpen.',
         },
@@ -412,7 +412,7 @@ export const zlRegelsUnit: RuleUnit = {
           situation: 'De huisarts is dicht. Wat doet Hatice?',
           options: [
             { id: 'a', text: 'Ze rijdt meteen naar de spoedeisende hulp van het ziekenhuis.', best: false, feedback: 'Daar heeft ze meestal eerst een verwijzing nodig. Ze kan beter eerst bellen.' },
-            { id: 'b', text: 'Ze belt de huisartsenpost.', best: true, feedback: 'Goed. Die helpt ’s avonds, ’s nachts en in het weekend.' },
+            { id: 'b', text: 'Ze belt de huisartsenpost en vertelt wat er is.', best: true, feedback: 'Goed. Die helpt ’s avonds, ’s nachts en in het weekend.' },
             { id: 'c', text: 'Ze wacht tot maandag en kijkt op internet.', best: false, feedback: 'Bij hoge koorts bij een kind kan ze beter nu bellen.' },
           ],
           why: 'Is je huisarts dicht en kan het niet wachten? Bel dan de huisartsenpost. Bel eerst, ga er niet zomaar heen. In Zuid-Limburg zijn er drie posten: in Maastricht, in Heerlen en in Geleen. Je belt de post die bij je eigen huisarts hoort. Het nummer staat op de site van je huisarts. Bij levensgevaar bel je 112.',

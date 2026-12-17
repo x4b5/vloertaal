@@ -166,7 +166,7 @@ export const winkelUnit: RuleUnit = {
       id: 'r.l.winkel.3',
       title: 'Kassa, wisselgeld en een klacht',
       goal: 'Je vraagt een ID bij alcohol en tabak. Je telt wisselgeld goed en je blijft rustig bij een klacht.',
-      remember: 'Twijfel je over de leeftijd bij alcohol of tabak? Vraag altijd een ID.',
+      remember: 'Weet je de leeftijd niet zeker bij alcohol of tabak? Vraag altijd een ID.',
       // Wie kan je helpen: je leidinggevende · bij agressie of diefstal: je leidinggevende of de
       //   beveiliging, en bij gevaar 112. Ren nooit zelf achter een dief aan.
       help: ['leidinggevende', 'politie'],
@@ -188,7 +188,7 @@ export const winkelUnit: RuleUnit = {
           kind: 'rule',
           id: 'r.l.winkel.3.ru1',
           emoji: '🪪',
-          title: 'Twijfel je over de leeftijd bij alcohol of tabak? Vraag altijd een ID.',
+          title: 'Weet je de leeftijd niet zeker bij alcohol of tabak? Vraag altijd een ID.',
           body: [
             'Alcohol en tabak verkoop je alleen aan mensen vanaf 18 jaar.',
             'Twijfel je? Dan moet je een ID zien.',
