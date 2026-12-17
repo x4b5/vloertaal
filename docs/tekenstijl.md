@@ -697,8 +697,9 @@ against this guide, at 160, 120 and 48 px, light and dark.
   de overlast is the speaker of "het lawaai" through a wall; het vrijwilligerswerk is the tabard of
   "de vrijwilliger"; vandaag nog is the Tijd family's time line. Lid worden has no union symbol (de
   vakbond stays without). The Belgian twins of be.u.society keep the Dutch drawing (samePicture),
-  except de gemeenteraad and de burgemeester: their town hall flies the Dutch flag, so they stay
-  without until they get a Belgian town hall (be.w.gemeentehuis).
+  except de gemeenteraad and de burgemeester: their town hall flies the Dutch flag, so they have
+  their own drawing on the same template with the Belgian town hall of be.w.gemeentehuis
+  (beeld2/be-burgemeester.tsx, be-gemeenteraad.tsx; the owner, 16 December 2026).
 - **Portie 5, afronden, baanverlies, ploegen, samenwerken en tijd** (21 words): all memory
   pictures, again in pairs on one template: de overdracht / aflossen (Bram and Jada at the machine:
   talking, then Bram leaving); werkloos / de baan (Jada with the job card of "de werkzoekende", a
@@ -720,5 +721,4 @@ against this guide, at 160, 120 and 48 px, light and dark.
   badge and no tick or thumb, because signing does not mean agreeing. De bijrijder is the car of
   "meerijden" with the Wie glow on the passenger; de eetlust / lusteloos are the lesson's dog at a
   full bowl or flat under the empty battery of "moe"; de dierziekte is the pig with green germs,
-  not gory. With this portion every drawable word has a picture. Still without, in Belgium: de
-  gemeenteraad and de burgemeester (see portie 4).
+  not gory. With this portion every drawable word has a picture, in Belgium too (see portie 4).

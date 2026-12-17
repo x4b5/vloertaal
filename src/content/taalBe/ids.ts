@@ -36,7 +36,8 @@ const samePicture = new Map<string, string>([
   // Dutch geboorteverlof's memory picture (16 December 2026).
   ['be.w.zorgverlof', 'w.geboorteverlof'],
   // be.u.society: the same thing as the Dutch word's memory picture (16 December 2026). Not de
-  // gemeenteraad and de burgemeester: their town hall flies the Dutch flag.
+  // gemeenteraad and de burgemeester: their Dutch town hall flies the Dutch flag, so they have their
+  // own drawing with the Belgian town hall (src/pictures/beeld2/be-burgemeester.tsx).
   ['be.w.oproepingsbrief', 'w.stempas'],
   ['be.w.advocaat', 'w.advocaat'],
   ['be.w.kennismaken', 'w.kennismaken'],

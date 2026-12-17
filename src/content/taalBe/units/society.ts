@@ -33,8 +33,8 @@ const unit = beUnit('society', 'Taking part in Belgium', 'Meedoen in België', '
     [
       ['stemmen', 'stemmen', 'to vote', '🗳️'],
       ['gemeentehuis', 'het gemeentehuis', 'the town hall (the gemeente’s building)', '🏢'],
-      ['gemeenteraad', 'de gemeenteraad', 'the municipal council (it decides about your town)', '🏘️', false],
-      ['burgemeester', 'de burgemeester', 'the mayor', '🎖️', false],
+      ['gemeenteraad', 'de gemeenteraad', 'the municipal council (it decides about your town)', '🏘️', 'hook'],
+      ['burgemeester', 'de burgemeester', 'the mayor', '🎖️', 'hook'],
       ['oproepingsbrief', 'de oproepingsbrief', 'the voting letter (it says where and when you vote)', '✉️', 'hook'],
       ['opkomstplicht', 'de opkomstplicht', 'the duty to go and vote', '📋', false],
     ],
