@@ -24,7 +24,7 @@ export const UPDATES: Update[] = [
       'Kom je terug na een pauze? Dan zegt Bram "Welkom terug!" en zie je hoeveel woorden je al geleerd hebt. Eerder stond er "Je reeks is gestopt".',
       'Een les die je halverwege stopt, kun je nu een week lang afmaken (was twee dagen).',
       'Werk je via een uitzendbureau? Vanaf 2027 moet elk uitzendbureau een toelating aanvragen. Vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft. Dat staat nu in de tip over uitzendwerk en in Werkregels.',
-      'Bij de start staat "Nederlands" nu bovenaan de lijst met talen. Daarna vraagt de app hoe goed je Nederlands spreekt. "Een beetje" of "Goed" opent Werkregels. "Nog niet" brengt je terug naar de talen: voor de taalcursus kies je een taal voor de uitleg.',
+      'Spreek je al wat Nederlands? Kies bij de start "Ik spreek al wat Nederlands" (onder de lijst met talen). Daarna vraagt de app hoe goed je Nederlands spreekt. "Een beetje" of "Goed" opent Werkregels. "Nog niet" brengt je terug naar de talen: voor de taalcursus kies je een taal voor de uitleg.',
       'Na twee lessen van het eerste onderwerp zie je ook je eigen werk, zoals Zorg of Bouw. Je kunt daar meteen mee beginnen.',
       'In België hoef je lessen die nog over Nederland gaan niet eerst te doen. De les erna gaat open, en het onderwerp is klaar zonder die lessen.',
       'De vraag "Lees je makkelijk in je eigen taal?" komt alleen nog als je telefoon je taal kan voorlezen.',

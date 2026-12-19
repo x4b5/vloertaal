@@ -50,7 +50,7 @@ nummer, geen naam.
    „Wat je leert, staat alleen op deze telefoon” → les 1** („Say hello”, unit „Eerste werkdag”).
    Wie al Nederlands spreekt, kiest „Ik spreek al wat Nederlands”. Die keuze staat op het eerste
    scherm als de telefoon in de eigen taal staat („Polski? Tak / Ik spreek al wat Nederlands /
-   Inny język”). Staat de telefoon op een andere taal, dan staat „Nederlands” bovenaan de lijst. Dan
+   Inny język”). Staat de telefoon op een andere taal, dan staat die kaart onder de lijst met talen. Dan
    vraagt de app „Hoe goed spreek je Nederlands?”: „Een beetje” of „Goed” opent het spoor
    Werkregels (daar komt ook „Goed om te weten”), „Nog niet” gaat terug. Bijgewerkt 19 december
    2026: de vraag naar de kleur bestaat niet meer.

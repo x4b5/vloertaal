@@ -1572,9 +1572,11 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .onb-lang-list > .scroll-box { flex: 1 1 auto; }
 /* Room under the box for the arrow on its bottom edge. */
 .onb-lang-list > .scroll-box { margin-bottom: 24px; }
-/* "Nederlands" on top of the list (C2, 19 December 2026): it leads to a question, so a chevron
-   where a picked language has its check; a line under it sets it apart from the help languages. */
-.lang-box .lang-grid .lang-btn.lang-btn-dutch { border-bottom: 2px solid var(--line); }
+/* "Ik spreek al wat Nederlands" under the language box, not in it (the owner, 19 December 2026:
+   "Nederlands" on top of the help languages was confusing). One row on the whole width; it leads
+   to a question, so a chevron where a picked language has its check. */
+.onb-nl-dock .lang-btn-dutch { flex-direction: row; align-items: center; gap: 12px; width: 100%; min-height: 64px; padding: 10px 44px 10px 14px; padding-inline: 14px 44px; }
+.onb-nl-dock .lang-btn-dutch .level-bars { color: var(--ink); }
 /* A plain chevron (it leads on), not the yellow round check of a picked language. */
 .lang-btn-dutch .lang-go { background: none; padding: 0; color: var(--muted); top: 50%; translate: 0 -50%; }
 [dir='rtl'] .lang-btn-dutch .lang-go { transform: scaleX(-1); }
