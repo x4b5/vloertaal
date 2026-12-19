@@ -9,6 +9,8 @@ import {
 import { WordPicture } from '../pictures';
 import { ChoiceCards, QuestionHead, type ChoiceOption } from './Choice';
 import { ChromeHead } from './ChromeBack';
+import { ModeSay } from './HelpSay';
+import { readAloudNow } from '../lib/readAloud';
 import { NlPair } from './NlPair';
 import { useFreshCards } from './useFreshScreen';
 import { pushSubStep } from '../lib/onbHistory';
@@ -122,6 +124,8 @@ export function SectorGroupList({ current, lang, onGroup, onNotSure }: {
             ? picked && <CheckIcon size={22} className="set-row-chev" />
             : <ChevronIcon size={22} className="set-row-chev" />}
         </button>
+        {/* "Voorlezen": the kind of work can be heard in the help language (beside the row). */}
+        <ModeSay text={text.help} lang={lang} />
       </li>
     );
   };
@@ -166,7 +170,8 @@ export function SectorCards({ group, current, lang, onPick }: {
   const g = sectorGroups.find((x) => x.id === group)!;
   const options: ChoiceOption<SectorChoice>[] = g.sectors.map((id) => {
     const s = sectors.find((x) => x.id === id)!;
-    return { id, nl: s.nl, text: ui(s.key, lang), picture: sectorPicture(id, 52) };
+    const text = ui(s.key, lang);
+    return { id, nl: s.nl, text, picture: sectorPicture(id, 52), extra: readAloudNow() ? <ModeSay text={text.help} lang={lang} /> : undefined };
   });
   const pick = (s: SectorChoice) => {
     // The choice is made: no way back to step 1 to put the focus on.
@@ -222,7 +227,7 @@ export function SectorScreen({ lang, onDone, onBack, initialGroup }: {
       ) : (
         <>
           {onBack && <ChromeHead lang={lang} onBack={onBack} />}
-          <QuestionHead nl="Waar werk je?" text={ui('chooseSector', lang)} hint={ui('sectorHint', lang)} say lang={lang} />
+          <QuestionHead nl="Waar werk je?" text={ui('chooseSector', lang)} hint={ui('sectorHint', lang)} say auto lang={lang} />
           <SectorGroupList lang={lang} onGroup={open} onNotSure={() => onDone('none')} />
         </>
       )}

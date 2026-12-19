@@ -552,7 +552,7 @@ export function settleStreak(p: Progress, today: Date): { progress: Progress; br
   return { progress: { ...p, streak: 0, bestStreak: bestStreak(p) }, broken: p.streak };
 }
 
-/** "Je reeks is gestopt bij N" (StreakStopped, components/Milestone.tsx) only for a lost streak of at least this many days. */
+/** "Welkom terug" (StreakStopped, components/Milestone.tsx; until 19 December 2026 "Je reeks is gestopt bij N") only for a lost streak of at least this many days. */
 export const STOPPED_FROM = 3;
 /** … and not while the learner still practised on this many of the 7 days before today. */
 export const STOPPED_UNLESS_DAYS = 3;

@@ -18,6 +18,16 @@ import type { Progress } from './progress';
 export const readAloudOn = (p: Pick<Progress, 'readAloud'>): boolean => p.readAloud === true;
 
 /**
+ * The mode as it is now, for the screens outside a lesson (the UX round, 19 December 2026: "Lees
+ * het me voor" stopped at the lesson's door). App sets it on every render, before its screens
+ * render (like the quiet mode, src/lib/audio.ts setQuietAudio), so no screen needs the progress
+ * passed down for it. Off until App says otherwise.
+ */
+let modeNow = false;
+export const setReadAloudNow = (on: boolean): void => { modeNow = on; };
+export const readAloudNow = (): boolean => modeNow;
+
+/**
  * The first run asks the question for a help language only: not for English only (null), and not
  * in the work-rules track ('nl', all Dutch, every text with its own Dutch speaker). And only when
  * the help language can be heard on this phone (`heard`: its recordings, or the phone's own voice

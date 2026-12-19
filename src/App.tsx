@@ -38,7 +38,7 @@ import { onboardingStep, previousStep, shouldAskCountry, stepIndex, trialLessonA
 import { CountryScreen } from './components/Country';
 import { OnePhoneScreen } from './components/OnePhone';
 import { ReadEasyScreen } from './components/ReadEasy';
-import { readAloudOn } from './lib/readAloud';
+import { readAloudOn, setReadAloudNow } from './lib/readAloud';
 import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
@@ -151,10 +151,13 @@ export type View =
   | { name: 'toets-page' }
   /** The test offered (Doe de toets, Later), from its line under the next lesson on the home. */
   | { name: 'toets-offer'; moment: ToetsMoment }
-  /** "Gelukt?" (src/components/GeluktCard.tsx), from its line under the next lesson on the home. */
-  | { name: 'gelukt' }
+  /**
+   * "Gelukt?" (src/components/GeluktCard.tsx), from its line under the next lesson on the home, or
+   * as the first card of "Herhaal vandaag" (`daily`: after the answer, the review starts).
+   */
+  | { name: 'gelukt'; daily?: boolean }
   /** Right after "Ja, gelukt": Bram with how many sentences were said at work (n), and the sentence (nl). */
-  | { name: 'gelukt-done'; n: number; nl: string }
+  | { name: 'gelukt-done'; n: number; nl: string; daily?: boolean }
   /** "Laat zien hoe het gaat": the coach card (src/components/Certificate.tsx CoachCardScreen), from Settings › Taal en ik. */
   /** fromHelp: opened from "Voor je begeleider" on the Hulp tab (that tab stays lit). */
   | { name: 'kaart'; fromHelp?: boolean }
@@ -528,6 +531,11 @@ export default function App() {
   // screens stay in the help language. Without it, or offline, the topic pages are as before.
   /** What this learner gets (src/lib/learner.ts): the screens ask it, they do not conclude it from the track. */
   const me = learnerOf(progress, oneAppOn());
+  /** "Herhaal vandaag": the day's review, as a lesson. */
+  const dailyView = (): View => {
+    const day = dayKey(new Date());
+    return { name: 'lesson', lessonId: DAILY_ID, review: true, ids: me.review === 'rules' ? dailyRuleIds(progress.cards ?? {}, day) : (me.review === 'both' ? oneDailyIds : dailyIds)(progress.cards ?? {}, day) };
+  };
   const [rulesHere, setRulesHere] = useState(() => isLanguageLoaded('nl'));
   useEffect(() => {
     if (!me.rulesBeside || rulesHere || !langReady) return;
@@ -704,6 +712,7 @@ export default function App() {
   // Set during render, not in an effect: a child's effect (an exercise that would say its word)
   // runs before the parent's, and must already know that sound is off.
   setQuietAudio(Boolean(progress.quiet));
+  setReadAloudNow(readAloudOn(progress));
   // The phone's voice reads at an easier, normal pace in the work-rules track (lib/audio.ts).
   setDeviceRate(me.track);
   // "Tempo" (Settings): also set during render, for the same reason as the sound.
@@ -1413,7 +1422,7 @@ export default function App() {
     case 'gelukt-done':
       return (
         <>
-          <GeluktDonePage n={view.n} nl={view.nl} lang={lang} onDone={back} />
+          <GeluktDonePage n={view.n} nl={view.nl} lang={lang} onDone={view.daily ? () => replace(dailyView()) : back} />
           <BottomNav current="route" onTab={tab} lang={lang} />
         </>
       );
@@ -1450,11 +1459,11 @@ export default function App() {
                   const today = dayKey(new Date());
                   answerGelukt(worked ? 'ja' : 'nog-niet', today);
                   setNudgeTick((n) => n + 1);
-                  if (!worked) { back(); return; }
+                  if (!worked) { if (view.daily) replace(dailyView()); else back(); return; }
                   // "Ja, gelukt": the sentence goes into "Gelukt op het werk" (the progress), and a
                   // short moment says how many there are now (the owner's request, 5 November 2026).
                   setProgress((p) => addGelukt(p, line, today));
-                  replace({ name: 'gelukt-done', n: geluktCount(addGelukt(progress, line, today)), nl: line.nl });
+                  replace({ name: 'gelukt-done', n: geluktCount(addGelukt(progress, line, today)), nl: line.nl, daily: view.daily });
                 }}
               />
               <BottomNav current="route" onTab={tab} lang={lang} />
@@ -1463,14 +1472,17 @@ export default function App() {
         }
       }
       if (stopped !== null) {
-        return <StreakStopped streak={stopped} best={bestStreak(progress)} lang={lang} onDone={() => setStopped(null)} />;
+        return <StreakStopped streak={stopped} best={bestStreak(progress)} words={learnedItems(track, progress.completed)} lang={lang} onDone={() => setStopped(null)} />;
       }
       // "Wat ken je al?" (src/lib/toets.ts) and "Gelukt?" (src/lib/workTry.ts: a day after "Probeer
       // het vandaag op je werk", again the next day after "Nog niet") are small lines under the next
       // lesson since 4 November 2026 (verbeterplan fase 2), each leading to its own page; before,
       // each was a card in the lesson's place, so after the first lesson the home showed the test
       // and not lesson 1.2. Route shows a line only while there is room (at most 3 things to tap),
-      // "Gelukt?" first; in the work-rules track "Over deze regels" comes last.
+      // "Gelukt?" first; in the work-rules track "Over deze regels" comes last. With "Herhaal
+      // vandaag" on the home there is often no room left (the UX round, 19 December 2026: on day 2
+      // "Gelukt?" never came), so "Gelukt?" is also the first card of the review: a tap on
+      // "Herhaal vandaag" asks it first, the review starts after the answer.
       const offered = stopped === null ? toetsOffer(progress, new Date()) : null;
       const gelukt = geluktDue(dayKey(new Date()));
       const lines = [
@@ -1517,7 +1529,7 @@ export default function App() {
             daily={daily}
             arrived={arrived}
             onArrived={() => setArrived(null)}
-            onDaily={() => go({ name: 'lesson', lessonId: DAILY_ID, review: true, ids: me.review === 'rules' ? dailyRuleIds(progress.cards ?? {}, dayKey(new Date())) : (me.review === 'both' ? oneDailyIds : dailyIds)(progress.cards ?? {}, dayKey(new Date())) })}
+            onDaily={() => go(gelukt ? { name: 'gelukt', daily: true } : dailyView())}
             access={acc}
             onUpgrade={() => go({ name: 'settings', upgrade: true })}
             focusUnit={focusUnit}

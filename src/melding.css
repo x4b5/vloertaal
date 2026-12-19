@@ -84,3 +84,6 @@
   background: var(--card); color: var(--ink); font: inherit; font-size: 1.05rem;
 }
 .reason-own-input:focus-visible { outline: 3px solid var(--focus, var(--ink)); outline-offset: 2px; }
+/* "Voorlezen": each answer with its listen button beside it, one under the other. */
+.notice-actions:has(> .say-row) { grid-template-columns: 1fr; }
+.gelukt-ask-say { display: flex; margin: -4px 0 10px; }
