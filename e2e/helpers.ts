@@ -145,3 +145,13 @@ export async function playSteps(page: Page, n: number): Promise<void> {
   for (let guard = 0; guard < 40 && (await lessonPlace(page)) < n; guard++) await lessonStep(page);
   expect(await lessonPlace(page)).toBeGreaterThanOrEqual(n);
 }
+
+/**
+ * "Lees je makkelijk in je eigen taal?" comes only when the phone can read the help language aloud
+ * (src/lib/readAloud.ts asksReading): answer "Ja" when it is there, else go on to the sector.
+ */
+export async function answerReadEasy(page: Page): Promise<void> {
+  const read = page.locator('.read-easy-screen');
+  await page.locator('.read-easy-screen, .sector-group-row').first().waitFor();
+  if (await read.count()) await tapUntilChanged(page, read.locator('.max3-card').first());
+}

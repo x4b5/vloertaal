@@ -51,6 +51,7 @@ export const be: BeUnit = {
               'Je brutoloon is je loon vóór de afhoudingen.',
               'Een afhouding is geld dat van je loon af gaat.',
               'Eerst gaat de RSZ eraf: 13,07 procent van je brutoloon.',
+              'Ben je arbeider? Dan rekent de RSZ met 108 procent van je brutoloon.',
               'RSZ is geld voor de sociale zekerheid, zoals je pensioen.',
               'Daarna gaat de belasting eraf: de bedrijfsvoorheffing.',
               'Wat overblijft, is je nettoloon.',

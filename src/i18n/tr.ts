@@ -201,6 +201,8 @@ const lang: HelpLanguageSource = {
     restartLesson: 'Baştan başla',
     restartAsk: 'Emin misin? Bu derste yaptıkların silinecek.', // nieuw, nalezen
     reportLabel: 'Bir şey bildir', // nieuw, nalezen
+    reportAsk: 'Bir hata mı gördün? Bize e-posta gönder. Kendi dilinde yazabilirsin. Dersteki yerin zaten içinde yazılı.', // nieuw, nalezen
+    reportWrite: 'E-posta yaz', // nieuw, nalezen
     quitKept: 'İlerlemen kaydedilir. Sonra devam edebilirsin.',
     bestAnswer: 'En iyi cevap',
     inReview: 'kontrol ediliyor',
@@ -220,6 +222,7 @@ const lang: HelpLanguageSource = {
     stampDone: 'Bitti',
     chooseNext: 'Sonraki konunu seç',
     recommended: 'Önerilen',
+    ownWorkLine: 'Senin işin:', // nieuw, nalezen
     allTopics: 'Tüm konular',
     topicsOrder: 'Konuları göster',
     privacyLink: 'Gizlilik açıklamasını oku (Hollandaca)', // nieuw, nalezen // nagelezen AI 28 nov

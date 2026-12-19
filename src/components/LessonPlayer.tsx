@@ -31,7 +31,7 @@ import { buildLesson, comesBack, forRetry, isGraded, isRuleExercise, needsAudio,
 import { ChromeBack } from './ChromeBack';
 import { feedbackMeaningKey, feedbackTitle } from '../lib/feedbackTitle';
 import { offerSkipSound } from '../lib/skipSound';
-import { deviceLabel, firstReportHint, reportMail } from '../lib/report';
+import { deviceLabel, firstReportHint, reportAsks, reportMail } from '../lib/report';
 import { dutchUi } from '../lib/track';
 import { CoachNl } from './CoachNl';
 import { sayingQuestion } from '../content/sayings';
@@ -662,6 +662,16 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   }, [reportHint]);
   // The ✕ and the system Back button open the pause sheet (a resumable lesson keeps its place).
   const [askQuit, setAskQuit] = useState(false);
+  /** "Melden" tapped: first what it does, in the help language (src/lib/report.ts reportAsks). */
+  const [askReport, setAskReport] = useState(false);
+  const reportRef = useRef<HTMLAnchorElement>(null);
+  const askReportRef = useRef(false);
+  askReportRef.current = askReport;
+  const hadReport = useRef(false);
+  useEffect(() => {
+    if (hadReport.current && !askReport) reportRef.current?.focus({ preventScroll: true });
+    hadReport.current = askReport;
+  }, [askReport]);
   /** The ✕: focus goes back to it when the pause sheet closes (its buttons are gone then). */
   const closeRef = useRef<HTMLButtonElement>(null);
   const hadSheet = useRef(false);
@@ -672,7 +682,9 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const firstBack = useRef(backSignal);
   useEffect(() => {
     if (backSignal === firstBack.current) return;
-    // Back opens the pause sheet; Back while it is open means "never mind": close it.
+    // Back opens the pause sheet; Back while it is open means "never mind": close it. Back with
+    // "Melden" open closes that sheet only.
+    if (askReportRef.current) { setAskReport(false); return; }
     setAskQuit((open) => !open);
   }, [backSignal]);
   const footRef = useRef<HTMLElement>(null);
@@ -1253,11 +1265,22 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   // no Check; it is answered when the last pair is made.
   const answered = checked || (ex.kind === 'match' && answer !== null);
 
+  /** "Melden": a mail to hoi@vloertaal.nl with this place in the lesson filled in (src/lib/report.ts). */
+  const reportHref = report ? reportMail({
+    lessonId: lesson.id,
+    title: lesson.title,
+    step: index,
+    steps: queue.length,
+    exercise: ex,
+    lang: lang?.code,
+    device: deviceLabel(navigator.userAgent),
+    build: (import.meta.env.VITE_BUILD as string | undefined) ?? 'dev',
+  }) : undefined;
   return (
     // A right-to-left help language mirrors the whole player (header, cards, feedback); the Dutch
     // and English in it keep their own direction (lang="nl" / lang="en" isolates, styles.css).
     <div ref={playerRef} className={`player ${rtl ? 'player-rtl' : ''} ${answered ? 'is-answered' : ''} ${play && checked && answer ? (answer.correct ? 'play-hit' : 'play-miss') : ''}`} dir={rtl ? 'rtl' : 'ltr'}>
-      <header className="player-top" inert={askQuit}>
+      <header className="player-top" inert={askQuit || askReport}>
         {/* The only control up here: ✕ opens the pause sheet (keep going, without sound, stop). */}
         <button ref={closeRef} type="button" className="icon-btn lesson-close" onClick={() => setAskQuit(true)} aria-label={said(ui('quitLesson', lang))} lang={saidLang(ui('quitLesson', lang))} aria-haspopup="dialog"><CloseIcon size={28} /></button>
         <div className="bar-wrap">
@@ -1312,19 +1335,13 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         {report && (
           <a
             className="icon-btn lesson-report"
-            href={reportMail({
-              lessonId: lesson.id,
-              title: lesson.title,
-              step: index,
-              steps: queue.length,
-              exercise: ex,
-              lang: lang?.code,
-              device: deviceLabel(navigator.userAgent),
-              build: (import.meta.env.VITE_BUILD as string | undefined) ?? 'dev',
-            })}
+            href={reportHref}
+            onClick={(e) => { if (reportAsks()) { e.preventDefault(); setAskReport(true); } }}
+            aria-haspopup={reportAsks() ? 'dialog' : undefined}
             aria-label={`Iets melden · ${said(ui('reportLabel', lang))}`}
             title={`Iets melden · ${said(ui('reportLabel', lang))}`}
             lang="nl"
+            ref={reportRef}
           >
             <FlagIcon size={22} />
             <span className="lesson-report-label">Melden</span>
@@ -1354,7 +1371,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       {/* A wrong answer in the first round comes back at the end; in the retry round it does not (the stamp says which). */}
       <ReadAloudMode.Provider value={readAloud ? { on: true, heard: readMode.heard } : READ_ALOUD_OFF}>
       <ComesBack.Provider value={index < initial.length && comesBack(ex)}>
-      <div className="player-body" ref={bodyRef} inert={askQuit}>
+      <div className="player-body" ref={bodyRef} inert={askQuit || askReport}>
         <div className="ex-ghost" ref={ghostRef} aria-hidden />
         {/* The first time a kind of exercise comes: a hand shows where to tap, once (ShowHow). */}
         <ShowHow key={`how-${key}`} kind={!isCheck && (ex.kind === 'build' || ex.kind === 'match' || ex.kind === 'type') ? ex.kind : null} root={bodyRef} />
@@ -1395,7 +1412,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       </ReadAloudMode.Provider>
       {/* With nothing in it yet (an answer is a tap on an option), the footer takes no room, so it
           never covers the last option; a still chevron (not a button) then says there is more. */}
-      <footer className={`player-foot ${footStatic ? 'foot-static' : ''} ${moreBelow ? 'foot-more' : ''} ${!showGo && !feedback ? 'foot-empty' : ''}`} ref={footRef} inert={askQuit}>
+      <footer className={`player-foot ${footStatic ? 'foot-static' : ''} ${moreBelow ? 'foot-more' : ''} ${!showGo && !feedback ? 'foot-empty' : ''}`} ref={footRef} inert={askQuit || askReport}>
         {moreBelow && !checked && !showGo && (
           <span className="foot-more-hint" aria-hidden><ChevronDownIcon size={22} /></span>
         )}
@@ -1479,6 +1496,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
           </div>
         </div>
       </footer>
+      {askReport && <ReportSheet lang={lang} href={reportHref} onBack={() => setAskReport(false)} />}
       {askQuit && (
         <PauseSheet
           lang={lang}
@@ -1489,6 +1507,40 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
           onStop={() => onQuit({ step: index, steps: queue.length })}
         />
       )}
+    </div>
+  );
+}
+
+/**
+ * "Melden" tapped (the owner, 19 December 2026): first a short sheet in the help language, so a
+ * wrong tap does not open a mail in Dutch at once. Two buttons: write the mail (with the place in
+ * the lesson filled in), or back to the lesson. Escape and a tap beside it go back too.
+ */
+export function ReportSheet({ lang, href, onBack }: { lang?: HelpLanguage; href?: string; onBack: () => void }) {
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onBack(); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onBack]);
+  return (
+    <div className="sheet-backdrop" onClick={onBack}>
+      <div className="sheet report-sheet" role="alertdialog" aria-modal="true" aria-labelledby="report-title" aria-describedby="report-hint" onClick={(e) => e.stopPropagation()}>
+        <h2 id="report-title" className="sheet-title max3-title">
+          <NlPair nl="Iets melden" nlClass="max3-title-nl" text={ui('reportLabel', lang)} />
+        </h2>
+        <p id="report-hint" className="sheet-hint"><Bi text={ui('reportAsk', lang)} /></p>
+        <div className="onb-say report-say"><HelpSay text={ui('reportAsk', lang).help} lang={lang} /></div>
+        <div className="sheet-actions">
+          <a className="btn btn-go btn-primary" href={href} onClick={onBack} autoFocus>
+            <Bi text={ui('reportWrite', lang)} />
+            <ButtonBlock icon="next" />
+          </a>
+          <button type="button" className="btn sheet-second" onClick={onBack}>
+            <span className="sheet-second-icon" aria-hidden><ChevronIcon size={24} /></span>
+            <Bi text={ui('keepGoing', lang)} />
+          </button>
+        </div>
+      </div>
     </div>
   );
 }

@@ -10,6 +10,7 @@ import { type Access, lessonAllowed, loadAccess, unitAllowed } from './access';
 import { unitDone } from './certificate';
 import { dayKey } from './progress';
 import { regionUnits } from '../content/regio';
+import { beSkippable } from '../content/taalBe';
 
 /**
  * The home screen ("Route"), one block at a time: the learner works in ONE unit (the current
@@ -166,7 +167,8 @@ export function doneBlocks(sector: SectorChoice | undefined, completed: Complete
 
 /** The next lesson to play in a block: its first lesson not done yet (lessons open in order). */
 export function blockNext(unit: Unit, completed: Completed): Lesson | undefined {
-  return unit.lessons.find((l) => !completed[l.id]);
+  // In Belgium the home goes past a lesson still about the Netherlands (beSkippable).
+  return unit.lessons.find((l) => !completed[l.id] && !beSkippable(l.id));
 }
 
 /** Lessons done in a block, for "2 / 4". */
@@ -213,6 +215,29 @@ export function blockAfterLesson(currentUnit: string | undefined, lessonId: stri
  */
 export function homeSuggestions(sector: SectorChoice | undefined, completed: Completed, track: Track = 'taal', region?: string): Unit[] {
   return nextChoices(sector, completed, undefined, HOME_SUGGESTIONS, track, region);
+}
+
+/** After this many lessons of the very first topic, the learner's own work is offered too (C1). */
+export const OWN_WORK_AFTER = 2;
+
+/**
+ * The learner's own work, early (the owner, 19 December 2026, C1 of the fresh-eyes round: a carer
+ * met helmets and building sites first, and her care lessons only after the first topic was
+ * finished). While the very first topic of the language course is the block and at least
+ * OWN_WORK_AFTER of its lessons are done, the home offers the sector's own topic (Zorg, Bouw,
+ * Horeca ...) as a line under the next lesson: one tap starts it, the first topic stays where it is
+ * and comes back among the choices. Gone once that topic is started or the first one is finished.
+ */
+export function ownWorkEarly(input: RouteInput, block: Unit | null): Unit | undefined {
+  const track = trackIn(input);
+  if (track !== 'taal' || !block) return undefined;
+  const order = routeOrder(input.sector, track, input.region);
+  if (block.id !== order[0]?.id) return undefined;
+  if (blockDoneCount(block, input.completed) < OWN_WORK_AFTER || unitDone(block, input.completed)) return undefined;
+  const id = sectorOwnUnit(input.sector, track);
+  const own = id ? order.find((u) => nlId(u.id) === id) : undefined;
+  if (!own || own.id === block.id || started(own, input.completed)) return undefined;
+  return own;
 }
 
 /**

@@ -20,6 +20,14 @@ export const UPDATES: Update[] = [
     date: '2026-12-19',
     items: [
       'Werk je via een uitzendbureau? Vanaf 2027 moet elk uitzendbureau een toelating aanvragen. Vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft. Dat staat nu in de tip over uitzendwerk en in Werkregels.',
+      'Bij de start staat "Nederlands" nu bovenaan de lijst met talen. Daarna vraagt de app hoe goed je Nederlands spreekt. "Een beetje" of "Goed" opent Werkregels. "Nog niet" brengt je terug naar de talen: voor de taalcursus kies je een taal voor de uitleg.',
+      'Na twee lessen van het eerste onderwerp zie je ook je eigen werk, zoals Zorg of Bouw. Je kunt daar meteen mee beginnen.',
+      'In België hoef je lessen die nog over Nederland gaan niet eerst te doen. De les erna gaat open, en het onderwerp is klaar zonder die lessen.',
+      'De vraag "Lees je makkelijk in je eigen taal?" komt alleen nog als je telefoon je taal kan voorlezen.',
+      'Tik je in een les op "Melden"? Dan zie je eerst in je eigen taal wat er gebeurt. Daarna kies je of je een e-mail schrijft.',
+      '"Ik kan nu niet luisteren" geldt nu alleen voor die les. "Opnieuw beginnen" vraagt eerst of je het zeker weet.',
+      'De Belgische les over je loon zegt nu ook: ben je arbeider, dan rekent de RSZ met 108 procent van je brutoloon.',
+      'Op het briefje voor je leerling staat nu een lijn voor jouw naam en nummer: "Vragen? Vraag je begeleider".',
     ],
   },
   {

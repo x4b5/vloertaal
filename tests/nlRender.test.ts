@@ -97,23 +97,19 @@ describe('the work-rules track renders in Dutch only', () => {
 describe('the language list', () => {
   const count = (m: string) => (m.match(/class="lang-btn/g) ?? []).length;
 
-  it('offers "Ik spreek al (een beetje) Nederlands" only while RULES_TRACK is on, under the list, not in it', () => {
+  it('offers "Nederlands" only while RULES_TRACK is on, as the first row of the list (C2, 19 December 2026)', () => {
     setRulesTrack(false);
     const off = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
     // 15 languages (Somali since 5 November 2026) and "Is your language missing?".
     expect(count(off)).toBe(16);
-    expect(off).not.toContain('Ik spreek al (een beetje) Nederlands');
-    expect(off).not.toContain('onb-nl-dock');
+    expect(off).not.toContain('lang-btn-dutch');
     setRulesTrack(true);
     // Settings' list never has it ("Wat wil je leren?" is there for it).
     expect(count(html(createElement(LanguagePicker, { onPick: () => {} })))).toBe(15);
     const on = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
     expect(count(on)).toBe(17);
-    // After the list, in its own band (fixed at the bottom of the screen, under a line), with the
-    // word "Werkregels": another part of the app, not one more help language.
-    expect(on.indexOf('>English<')).toBeLessThan(on.indexOf('onb-nl-dock'));
-    expect(on.indexOf('</div><div class="onb-nl-dock">')).toBeGreaterThan(0);
-    expect(on).toMatch(/onb-nl-dock[\s\S]*lang="nl"[\s\S]*Werkregels[\s\S]*Ik spreek al \(een beetje\) Nederlands/);
+    // On top, before Arabic: a tap asks "Hoe goed spreek je Nederlands?".
+    expect(on.indexOf('lang-btn-dutch')).toBeLessThan(on.indexOf('>Arabic<'));
   });
 
   it('shows flags as decoration (hidden from screen readers), never as an extra button', () => {
@@ -122,14 +118,12 @@ describe('the language list', () => {
     expect(m.match(/<button/g)).toHaveLength(17);
     // Drawn flags, no flag emoji: the emoji font for flags alone was 709 KB on the first screen.
     expect(m).not.toMatch(/[\u{1F1E6}-\u{1F1FF}]/u);
-    // Five flags: the work-rules card has a contract instead of the Dutch flag (it is no language;
-    // review, 9 November 2026).
+    // Five flags; "Nederlands" has letters, not the Dutch flag (the work-rules track is for Belgium too).
     expect(m.match(/<svg class="lang-flag"[^>]*aria-hidden="true"/g)).toHaveLength(5);
-    expect(m.match(/class="lang-mark" aria-hidden="true"/g)).toHaveLength(16);
-    expect(m.match(/class="lang-mark lang-mark-rules" aria-hidden="true"/g)).toHaveLength(1);
+    expect(m.match(/class="lang-mark" aria-hidden="true"/g)).toHaveLength(17);
     expect(m.match(/class="lang-flag"/g)).toHaveLength(5);
-    // A tile of letters for ar, ti, fa, prs, so, and for es, pt, fr and de (spoken in many countries).
-    expect(m.match(/class="lang-sample"/g)).toHaveLength(10);
+    // A tile of letters for ar, ti, fa, prs, so, for es, pt, fr and de (spoken in many countries), and NL.
+    expect(m.match(/class="lang-sample"/g)).toHaveLength(11);
   });
 
   it('in Settings of the Dutch track: no English names under the languages', () => {

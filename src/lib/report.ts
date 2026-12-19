@@ -73,6 +73,20 @@ export function explainReport(_access: Access | null | undefined, dutch: boolean
   }
 }
 
+/**
+ * Does a tap on the flag first say what it does (the owner, 19 December 2026, after the fresh-eyes
+ * round: a wrong tap opened a mail in Dutch at once)? A short sheet in the help language, "Write an
+ * email" or back to the lesson. Not for who switched the flag on themselves (?test, or the switch
+ * under Over): they came to report, the mail opens at once.
+ */
+export function reportAsks(): boolean {
+  try {
+    return localStorage.getItem(KEY) !== '1';
+  } catch {
+    return true;
+  }
+}
+
 /** What a step is about, by id (and the Dutch, so a mail is readable without the source). */
 export function exerciseRef(ex: Exercise): string {
   if (isRuleExercise(ex)) return `${ex.kind} ${ex.step.id}`;

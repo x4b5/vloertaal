@@ -45,10 +45,12 @@ nummer, geen naam.
    code is niet nodig: de app staat open voor iedereen.
 2. Zeg alleen: *„Open deze link en begin. Ik kijk mee. Ik help als je echt niet verder kunt.”*
 3. De leerling doorloopt zelf de start: **taal kiezen → vrouw of man (alleen in talen die dat
-   nodig hebben) → „Lees je makkelijk in je eigen taal?” → waar werk je → Nederland of België →
+   nodig hebben) → „Lees je makkelijk in je eigen taal?” (alleen als de telefoon die taal kan
+   voorlezen) → waar werk je → Nederland of België →
    „Wat je leert, staat alleen op deze telefoon” → les 1** („Say hello”, unit „Eerste werkdag”).
-   Wie al Nederlands spreekt, kiest onder de talen „Ik spreek al (een beetje) Nederlands” (het
-   spoor Werkregels; daar komt ook „Goed om te weten”). Bijgewerkt 19 december 2026: de vraag naar
+   Wie al Nederlands spreekt, kiest bovenaan de lijst „Nederlands”. Dan vraagt de app „Hoe goed
+   spreek je Nederlands?”: „Een beetje” of „Goed” opent het spoor Werkregels (daar komt ook „Goed
+   om te weten”), „Nog niet” gaat terug naar de talen. Bijgewerkt 19 december 2026: de vraag naar
    de kleur bestaat niet meer.
 4. De coach vult het waarneemformulier in.
 5. **Helpen pas als iemand vastzit:** ongeveer een minuut niets doen, of zelf om hulp vragen. Help

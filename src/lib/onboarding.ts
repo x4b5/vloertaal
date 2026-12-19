@@ -4,6 +4,7 @@ import { hasGender } from '../i18n';
 import { type Access, OPEN_TO_ALL } from './access';
 import { shouldAskGender } from './askGender';
 import { asksReading } from './readAloud';
+import { helpHeard } from './helpHeard';
 import type { Progress } from './progress';
 import type { Track } from './track';
 
@@ -63,7 +64,7 @@ export function onboardingStep(p: OnbProgress, access: Access | null, gateAgain 
   if (p.sector === undefined && shouldAskGender(p)) return 'gender';
   // Then, in the first run only (no sector yet: a learner from before the question is not asked),
   // "Lees je makkelijk in je eigen taal?" for a help language.
-  if (p.sector === undefined && asksReading(p.helpLang) && !p.readAsked) return 'read';
+  if (p.sector === undefined && asksReading(p.helpLang, helpHeard) && !p.readAsked) return 'read';
   // Open to all (src/lib/access.ts): no password page, also not on the way back from the sector.
   if (!access || (gateAgain && !OPEN_TO_ALL)) return 'gate';
   if (p.sector === undefined) return 'sector';
@@ -83,7 +84,7 @@ export function previousStep(step: OnbStep, p: OnbProgress): OnbStep | null {
     case 'read':
       return hasGender(p.helpLang) ? 'gender' : 'language';
     case 'gate':
-      if (p.sector === undefined && asksReading(p.helpLang)) return 'read';
+      if (p.sector === undefined && asksReading(p.helpLang, helpHeard)) return 'read';
       return p.sector === undefined && hasGender(p.helpLang) ? 'gender' : 'language';
     case 'sector':
       // Open to all: no password page, so back goes to the page before it.

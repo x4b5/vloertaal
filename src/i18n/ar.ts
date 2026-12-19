@@ -201,6 +201,8 @@ const lang: HelpLanguageSource = {
     restartLesson: { m: 'ابدأ من جديد', f: 'ابدئي من جديد', x: 'البدء من جديد' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     restartAsk: { m: 'هل أنت متأكد؟ سيُحذف ما فعلته في هذا الدرس.', f: 'هل أنتِ متأكدة؟ سيُحذف ما فعلتِه في هذا الدرس.', x: 'هل تريد المتابعة؟ سيُحذف التقدم في هذا الدرس.' }, // nieuw, nalezen
     reportLabel: 'الإبلاغ عن شيء', // nieuw, nalezen
+    reportAsk: { m: 'هل رأيت خطأً؟ أرسل لنا بريدًا إلكترونيًا. يمكنك الكتابة بلغتك. مكانك في الدرس مكتوب فيه مسبقًا.', f: 'هل رأيتِ خطأً؟ أرسلي لنا بريدًا إلكترونيًا. يمكنكِ الكتابة بلغتكِ. مكانكِ في الدرس مكتوب فيه مسبقًا.', x: 'هل يوجد خطأ؟ يمكن إرسال بريد إلكتروني إلينا، بأي لغة. مكان الدرس مكتوب فيه مسبقًا.' }, // nieuw, nalezen
+    reportWrite: 'كتابة بريد إلكتروني', // nieuw, nalezen
     quitKept: 'تقدّمك محفوظ. يمكنك المتابعة لاحقًا.',
     bestAnswer: 'أفضل إجابة',
     inReview: 'قيد المراجعة',
@@ -220,6 +222,7 @@ const lang: HelpLanguageSource = {
     stampDone: 'انتهى',
     chooseNext: { m: 'اختر موضوعك التالي', f: 'اختاري موضوعك التالي' },
     recommended: 'مُوصى به',
+    ownWorkLine: 'عملك:', // nieuw, nalezen
     allTopics: 'كل المواضيع',
     topicsOrder: 'عرض المواضيع',
     privacyLink: 'قراءة بيان الخصوصية (بالهولندية)', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov

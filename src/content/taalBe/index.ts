@@ -221,6 +221,17 @@ export function unitNlOnly(unitId: string): boolean {
 }
 
 /**
+ * May a learner in Belgium leave this lesson out (the owner, 19 December 2026, C4 of the fresh-eyes
+ * round)? A lesson of BE_LESSON_TODO that still plays in its Dutch version ("Dit gaat over
+ * Nederland"): it does not hold up the lesson after it, the home goes past it, and its topic counts
+ * as finished without it. It stays on the topic page, open, for who wants it. Once its Belgian
+ * version is written (out of BE_LESSON_TODO) it counts again like any lesson.
+ */
+export function beSkippable(lessonId: string): boolean {
+  return BE_LESSON_TODO.includes(lessonId) && lessonNlOnly(lessonId);
+}
+
+/**
  * The theme "Leven in Nederland" (theme.life) in Belgium: "Leven in België" once the Belgian course
  * plays; with the switch off its name stays, with the line that it is about the Netherlands.
  */

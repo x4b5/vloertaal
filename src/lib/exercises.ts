@@ -4,6 +4,7 @@ import { linkOpened } from './unitLink';
 import { isMixLesson } from '../content/review';
 import { coursePlan, mainLessons, type SectorChoice } from '../content/sectors';
 import { courseUnits, unitOfLesson } from '../content/courses';
+import { beSkippable } from '../content/taalBe';
 import { trackOfId, type Track } from './track';
 import type { CultureTip } from '../content/tipTypes';
 import { tipForLesson } from './tips';
@@ -1687,7 +1688,11 @@ export function isUnlocked(lessonId: string, completed: Record<string, unknown>,
   const unit = unitOfLesson(lessonId);
   if (!unit) return false;
   const i = unit.lessons.findIndex((l) => l.id === lessonId);
-  return i === 0 || Boolean(completed[unit.lessons[i - 1].id]) || linkOpened(lessonId);
+  // In Belgium a lesson still about the Netherlands may be left out (beSkippable): the one after
+  // it opens once the lesson before that one is done.
+  let j = i - 1;
+  while (j >= 0 && !completed[unit.lessons[j].id] && beSkippable(unit.lessons[j].id)) j--;
+  return j < 0 || Boolean(completed[unit.lessons[j].id]) || linkOpened(lessonId);
 }
 
 /** The next lesson along the learner's own course (basis units plus their sector), the one the path highlights. */
@@ -1695,8 +1700,10 @@ export function isNextInCourse(lessonId: string, completed: Record<string, unkno
   if (!lessonAllowed(lessonId, access) || completed[lessonId]) return false;
   const order = mainLessons(sector, track);
   const index = order.findIndex((l) => l.id === lessonId);
-  if (index < 0) return false;
-  return index === 0 || Boolean(completed[order[index - 1].id]);
+  if (index < 0 || beSkippable(lessonId)) return false;
+  let j = index - 1;
+  while (j >= 0 && !completed[order[j].id] && beSkippable(order[j].id)) j--;
+  return j < 0 || Boolean(completed[order[j].id]);
 }
 
 const ARTICLES = new Set(['de', 'het', 'een']);
