@@ -221,6 +221,11 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '🥵': 'w.hitte',
   // "Cold and ice" (c.coldwork, 19 December 2026): the cold, someone shivering in a winter coat.
   '🥶': 'w.kou',
+  // Op het land (u.field, 19 December 2026): each tip shows a word of its own lesson; the knife (🔪,
+  // c.vegetables) keeps the drawing that emoji already has.
+  '🍓': 'w.aardbei',
+  '🧎': 'w.knielen',
+  '🧮': 'w.stukloon',
   // The eight new lessons of 26 November 2026: each new tip shows a word of its own lesson
   // (placeholders for now, src/pictures/top8); discrimination keeps the megaphone of "Discriminatie
   // melden" (📣) and the union the ballot box of voting (🗳: the works council is elected).

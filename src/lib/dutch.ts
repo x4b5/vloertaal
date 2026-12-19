@@ -228,6 +228,8 @@ const SEAMS: [whole: string, at: number | number[]][] = [
   ['vergaderzaal', 8],
   ['winterbanden', 6],
   ['weekenddiensten', 7],
+  ['seizoenswerker', 8],
+  ['kniebeschermers', 4],
   ['nachtdiensten', 5],
   ['nachtdienst', 5],
   ['goedemiddag', 5],

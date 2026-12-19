@@ -6290,6 +6290,88 @@ const t: CultureTranslation = {
     'c.prefer.o2': "Powiedz „Alles is goed”, a potem narzekaj.", // nieuw, nalezen
     'c.prefer.o3': "Nic nie mów i miej nadzieję na wczesne zmiany.", // nieuw, nalezen
     'c.prefer.w': "Planista pyta, bo chce wiedzieć. Kiedy to powiesz, może to uwzględnić, a ty możesz zaplanować swoje życie.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'u.field': "W polu", // nieuw, nalezen
+    'l.fruitpick': "Zbieranie owoców", // nieuw, nalezen
+    'w.aardbei': "truskawka", // nieuw, nalezen
+    'w.appel': "jabłko", // nieuw, nalezen
+    'w.boomgaard': "sad (pole z drzewami owocowymi)", // nieuw, nalezen
+    'w.plukken': "zrywać, zbierać (owoce, ręcznie)", // nieuw, nalezen
+    'w.kist': "skrzynka (drewniana albo plastikowa skrzynka na owoce)", // nieuw, nalezen
+    'w.rot': "zgniły (zepsuty, nie można go jeść)", // nieuw, nalezen
+    's.fruitpick.1': "Zrywaj tylko czerwone truskawki.", // nieuw, nalezen
+    's.fruitpick.2': "To jabłko jest zgniłe. Nie idzie do skrzynki.", // nieuw, nalezen
+    's.fruitpick.3': "Moja skrzynka jest pełna. Gdzie mam ją postawić?", // nieuw, nalezen
+    'l.vegetables': "Warzywa z pola", // nieuw, nalezen
+    'w.asperge': "szparag (białe albo zielone warzywo, które rośnie w ziemi)", // nieuw, nalezen
+    'w.steken': "wycinać (szparagi, długim nożem)", // nieuw, nalezen
+    'w.prei': "por", // nieuw, nalezen
+    'w.kool': "kapusta", // nieuw, nalezen
+    'w.aardappel': "ziemniak", // nieuw, nalezen
+    'w.modder': "błoto", // nieuw, nalezen
+    's.vegetables.1': "Wycinam szparagi długim nożem.", // nieuw, nalezen
+    's.vegetables.2': "Odetnij kapustę i włóż ją do skrzynki.", // nieuw, nalezen
+    's.vegetables.3': "Na moich butach jest dużo błota.", // nieuw, nalezen
+    'l.fieldbody': "Klęczenie, kucanie, rozciąganie", // nieuw, nalezen
+    'w.knielen': "klęczeć", // nieuw, nalezen
+    'w.kniebeschermer': "nakolanniki", // nieuw, nalezen
+    'w.hurken': "kucać (siedzieć nisko na stopach)", // nieuw, nalezen
+    'w.blaar': "pęcherz (bąbel na skórze od tarcia)", // nieuw, nalezen
+    'w.uitrekken': "rozciągać (plecy, ręce)", // nieuw, nalezen
+    'w.afwisselen': "zmieniać się, robić na zmianę (z jednego zadania na drugie)", // nieuw, nalezen
+    's.fieldbody.1': "Klęczę na nakolannikach.", // nieuw, nalezen
+    's.fieldbody.2': "Mam pęcherz na ręce.", // nieuw, nalezen
+    's.fieldbody.3': "Tylko rozciągam plecy. Są sztywne.", // nieuw, nalezen
+    'l.season': "Sezon", // nieuw, nalezen
+    'w.seizoen': "sezon (tygodnie, w których jest dużo pracy w polu)", // nieuw, nalezen
+    'w.seizoenswerker': "pracownik sezonowy (pracuje tylko w tygodnie, gdy jest dużo pracy)", // nieuw, nalezen
+    'w.stukloon': "płaca akordowa (zapłata za skrzynkę, za kilogram albo za rząd)", // nieuw, nalezen
+    'w.bijhouden': "zapisywać na bieżąco (notować każdego dnia)", // nieuw, nalezen
+    'w.ploegbaas': "brygadzista (kieruje grupą zbieraczy w polu)", // nieuw, nalezen
+    'w.rustdag': "dzień wolny (dzień w tygodniu bez pracy)", // nieuw, nalezen
+    's.season.1': "Sezon trwa osiem tygodni.", // nieuw, nalezen
+    's.season.2': "Dostaję płacę akordową czy stawkę godzinową?", // nieuw, nalezen
+    's.season.3': "Codziennie zapisuję, ile skrzynek zbieram.", // nieuw, nalezen
+    'c.fruitpick.q': "Jak mam zrywać jabłka?", // nieuw, nalezen
+    'c.fruitpick.a': "Delikatnie przekręć jabłko i zdejmij je z gałęzi. Nie ciągnij.", // nieuw, nalezen
+    'c.vegetables.q': { m: "Ile szparagów wyciąłeś?", f: "Ile szparagów wycięłaś?", x: "Ile szparagów już masz?" }, // nieuw, nalezen
+    'c.vegetables.a': "Dwie skrzynki. Idzie powoli, ziemia jest twarda.", // nieuw, nalezen
+    'c.fieldbody.q': "Zmieniamy się? Ty nosisz skrzynki, a ja zrywam.", // nieuw, nalezen
+    'c.fieldbody.a': "Chętnie. Kolana bolą mnie od klęczenia.", // nieuw, nalezen
+    'c.season.q': "Jak jutro dostanę się na pole?", // nieuw, nalezen
+    'c.season.a': "Bus odbiera cię o szóstej spod kwatery.", // nieuw, nalezen
+    'c.fruitpick': "Zrywaj tak, jak ci pokazują", // nieuw, nalezen
+    'c.fruitpick.b': "Każde gospodarstwo ma swój sposób zbierania: tylko dojrzałe owoce, z ogonkiem albo bez, delikatnie do skrzynki. Zobacz, jak robi to doświadczony kolega, i pytaj, gdy masz wątpliwości. Zgniłe albo uszkodzone owoce często idą do osobnej skrzynki. Owoców zgniecionych albo upuszczonych nie można sprzedać. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.fruitpick.p': "Czy ogonek ma zostać?", // nieuw, nalezen
+    'c.fruitpick.s': "To twój pierwszy dzień przy zbiorze truskawek. Nie wiesz, czy masz zrywać także te blade. Co robisz?", // nieuw, nalezen
+    'c.fruitpick.o1': "Zapytaj przełożonego, które zrywać.", // nieuw, nalezen
+    'c.fruitpick.o2': "Zrywaj wszystkie, żeby było szybciej.", // nieuw, nalezen
+    'c.fruitpick.o3': "Pomiń ten rząd i nic nie mów.", // nieuw, nalezen
+    'c.fruitpick.w': "Każde gospodarstwo chce czegoś innego. Pytanie zajmuje chwilę; zerwanie złych owoców kosztuje gospodarstwo pieniądze, a ciebie czas.", // nieuw, nalezen
+    'c.vegetables': "Ostry nóż ma swoje miejsce", // nieuw, nalezen
+    'c.vegetables.b': "W polu często pracujesz ostrym nożem: przy kapuście, sałacie albo szparagach. Zawsze tnij od siebie i od swojej drugiej ręki. Noś nóż czubkiem w dół albo w osłonie. Gdy przerywasz pracę, włóż go do osłony albo na miejsce, które pokazał ci przełożony, nigdy na ziemię ani do kieszeni. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.vegetables.p': "Gdzie mam zostawić nóż na przerwie?", // nieuw, nalezen
+    'c.vegetables.s': "Wycinasz kapustę. Potrzebujesz obu rąk, żeby podnieść pełną skrzynkę. Gdzie odkładasz nóż?", // nieuw, nalezen
+    'c.vegetables.o1': "Do osłony albo na jego miejsce.", // nieuw, nalezen
+    'c.vegetables.o2': "Do kieszeni, żeby był blisko.", // nieuw, nalezen
+    'c.vegetables.o3': "Na ziemię obok skrzynki.", // nieuw, nalezen
+    'c.vegetables.w': "Nóż w kieszeni albo na ziemi może skaleczyć ciebie albo kolegę. Na swoim miejscu jest bezpieczny i znowu go znajdziesz.", // nieuw, nalezen
+    'c.fieldbody': "Często zmieniaj pozycję", // nieuw, nalezen
+    'c.fieldbody.b': "Praca w polu obciąża plecy i kolana: godzinami się schylasz, klęczysz i kucasz. Często zmieniaj pozycję: klęknij na nakolannikach, potem kucnij, potem na chwilę wstań. W krótkich przerwach rozciągaj plecy. Ból nie mija? Powiedz przełożonemu: może przez jakiś czas możesz robić inne zadanie. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.fieldbody.p': "Bolą mnie plecy. Czy mogę przez chwilę robić coś innego?", // nieuw, nalezen
+    'c.fieldbody.s': "Cały ranek klęczysz przy truskawkach. Bardzo bolą cię plecy i kolana. Co robisz?", // nieuw, nalezen
+    'c.fieldbody.o1': "Powiedz przełożonemu, poproś o inną pracę.", // nieuw, nalezen
+    'c.fieldbody.o2': "Pracuj dalej i nic nie mów.", // nieuw, nalezen
+    'c.fieldbody.o3': "Idź do domu i nikomu nic nie mów.", // nieuw, nalezen
+    'c.fieldbody.w': "Ból, który ignorujesz, może się pogorszyć, a wtedy w ogóle nie możesz pracować. Krótka zmiana zadania często pomaga, a przełożony może to załatwić tylko wtedy, gdy mu to powiesz.", // nieuw, nalezen
+    'c.season': "Akord: prowadź własną listę", // nieuw, nalezen
+    'c.season.b': "W sezonie wiele gospodarstw płaci od skrzynki, od kilograma albo od rzędu: to praca na akord (stukloon). Nawet przy akordzie musisz zarobić co najmniej płacę minimalną za każdą przepracowaną godzinę. Codziennie zapisuj, kiedy zaczynasz, kiedy kończysz i ile jest napełnionych skrzynek. Porównuj swoją listę z paskiem wypłaty. Pracodawca załatwia ci też zakwaterowanie albo transport? Zapytaj, ile cię to kosztuje. To ogólne informacje. W twojej sytuacji zapytaj związek zawodowy, Juridisch Loket albo FairWork.", // nieuw, nalezen
+    'c.season.p': "Ile skrzynek jest na moim numerze?", // nieuw, nalezen
+    'c.season.s': { m: "Płacą ci za skrzynkę. Twój pasek wypłaty pokazuje mniej skrzynek, niż zapisałeś. Co robisz?", f: "Płacą ci za skrzynkę. Twój pasek wypłaty pokazuje mniej skrzynek, niż zapisałaś. Co robisz?", x: "Płacą ci za skrzynkę. Twój pasek wypłaty pokazuje mniej skrzynek, niż jest na twojej liście. Co robisz?" }, // nieuw, nalezen
+    'c.season.o1': "Pokaż swoją listę i poproś, żeby to sprawdzili.", // nieuw, nalezen
+    'c.season.o2': "Nic nie mów: gospodarstwo dobrze liczy.", // nieuw, nalezen
+    'c.season.o3': "Przestań zapisywać: to nic nie daje.", // nieuw, nalezen
+    'c.season.w': { m: "Twoja własna lista pokazuje, co zrobiłeś. Błędy się zdarzają, a z listą możesz poprosić, żeby je poprawili. Jeśli tego nie poprawią, poproś o pomoc.", f: "Twoja własna lista pokazuje, co zrobiłaś. Błędy się zdarzają, a z listą możesz poprosić, żeby je poprawili. Jeśli tego nie poprawią, poproś o pomoc.", x: "Twoja własna lista pokazuje twoją pracę. Błędy się zdarzają, a z listą możesz poprosić, żeby je poprawili. Jeśli tego nie poprawią, poproś o pomoc." }, // nieuw, nalezen
   },
 };
 

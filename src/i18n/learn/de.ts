@@ -438,6 +438,11 @@ const t: CultureTranslation = {
     'c.nextweek.a.why': "Gefragt, ob du nächste Woche arbeitest: ja, und an welchen Tagen.", // nieuw, nalezen
     'c.compare.a.why': "Gefragt, welche Leiter: die große, und warum.", // nieuw, nalezen
     'c.prefer.a.why': "Gefragt, welche Schicht: was du lieber willst, und warum.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'c.fruitpick.a.why': "Gefragt, wie man pflückt: vorsichtig drehen, nicht ziehen.", // nieuw, nalezen
+    'c.vegetables.a.why': "Gefragt, wie viel: die Zahl, und warum es langsam geht.", // nieuw, nalezen
+    'c.fieldbody.a.why': "Gefragt, ob ihr euch abwechselt: ja, und warum.", // nieuw, nalezen
+    'c.season.a.why': "Gefragt, wie du zum Feld kommst: wer dich abholt, wann und wo.", // nieuw, nalezen
   },
 };
 

@@ -366,6 +366,11 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan zeggen dat de onderdelenbak bijna leeg is.', 'A1', 'spreken', 'I can say that the parts bin is almost empty.'],
     ['Ik kan vragen hoe vast een bout moet.', 'A1', 'gesprekken', 'I can ask how tight a bolt must be.'],
   ]),
+  // Op het land (19 December 2026, the third own unit of Tuinbouw): two lines.
+  onderwerp('u.field', 'Op het land', [
+    ['Ik kan vragen hoe ik het fruit moet plukken.', 'A1', 'gesprekken', 'I can ask how I must pick the fruit.'],
+    ['Ik kan vragen of ik stukloon of uurloon krijg.', 'A1', 'gesprekken', 'I can ask if I get piece rate or an hourly wage.'],
+  ]),
   // Kweken, sorteren en de kas (22 November 2026): two lines.
   onderwerp('u.kweek', 'Kweken, sorteren en de kas', [
     ['Ik kan zeggen dat er schimmel op een plant zit.', 'A1', 'spreken', 'I can say that there is mould on a plant.'],

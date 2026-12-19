@@ -3227,6 +3227,46 @@ ______________________________________________________________
 
 ---
 
+### c.season — Piece rate: keep your own count (nieuw, 19 december 2026)
+
+*Unit „Op het land”, les „The season” (`l.season`)*
+
+**Samenvatting (NL):** In het seizoen betalen veel bedrijven per kist, per kilo of per rij: stukloon. Ook met stukloon moet je voor elk uur dat je werkt minstens het minimumloon verdienen. Schrijf elke dag op wanneer je begint, wanneer je stopt en hoeveel kisten je gevuld hebt. Vergelijk je lijst met je loonstrook. Regelt de werkgever ook je huisvesting of vervoer? Vraag wat het je kost. Situatie: op je loonstrook staan minder kisten dan je hebt opgeschreven: laat je lijst zien en vraag om het na te kijken.
+
+**Tekst (Engels, wordt vertaald):**
+
+> In the season many farms pay per box, per kilo or per row: piece rate (stukloon). Even with piece rate, you must earn at least the minimum wage for every hour you work. Write down every day when you start, when you stop and how many boxes you filled. Compare your list with your payslip. Does the employer also arrange your housing or transport? Ask what it costs you.
+>
+> *General information. For your situation: ask the union, the Juridisch Loket or FairWork.*
+
+**Grondslag (onze lezing):** Dezelfde zin als in de tip `c.harvest` („In de kas”, hierboven): de Wet minimumloon en minimumvakantiebijslag (een wettelijk minimumuurloon sinds 1 januari 2024; ook bij stukloon geldt het minimum over de gewerkte uren). „Ask what it costs you” over huisvesting en vervoer is een advies, geen bewering over wat de werkgever mag inhouden (de tip noemt bewust geen percentage). België: een eigen versie (`src/content/taalBe/units/field.ts`) met het barema van paritair comité 145 (tuinbouw, met fruit- en groenteteelt) en gelegenheidsarbeid per dag, zoals de Belgische `c.harvest`.
+
+**Zeg het zo (Nederlands):** „Hoeveel kisten staan er op mijn nummer?” — *How many boxes are on my number?*
+
+**Situatie in de les:** You are paid per box. Your payslip shows fewer boxes than you wrote down. What do you do?  
+**Goede antwoord:** Show your list and ask to check it.  
+**Uitleg na het antwoord (`c.season.w`):** Your own list shows what you did. Mistakes happen, and with your list you can ask for them to be fixed. If it is not fixed, ask for help.
+
+**⚠ Getallen en termijnen:**
+- Even with piece rate, you must earn at least the minimum wage for every hour you work. (Geen bedrag.)
+
+**Onze eigen vraag hierbij:**
+- Dezelfde vraag als bij `c.harvest`: klopt „for every hour” zo, of geldt het minimum over de hele loonperiode?
+- Mag een werkgever bij seizoenswerk kosten voor huisvesting of vervoer inhouden op het minimumloon, en onder welke voorwaarden? De tip zegt alleen „vraag wat het je kost”; is dat genoeg, of hoort er een verwijzing bij?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
 ## Werkregels: gewijzigde beweringen (17 oktober 2026)
 
 De track **Werkregels** is voor mensen die al Nederlands spreken. De teksten staan alleen in het

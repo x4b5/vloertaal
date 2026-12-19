@@ -228,6 +228,9 @@ const t: CultureTranslation = {
     // "Straks en morgen" (u.future, 19 December 2026).
     'kjn.u.future.1': "Waan sheegi karaa waxa aan hadhow samayn doono.", // nieuw, nalezen
     'kjn.u.future.2': "Waan sheegi karaa waxa aan doorbido.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'kjn.u.field.1': "Waan weydiin karaa sida aan miraha u guro.", // nieuw, nalezen
+    'kjn.u.field.2': "Waan weydiin karaa inaan helayo mushahar xabbadkiiba mise mushahar saacaddii.", // nieuw, nalezen
   },
 };
 export default t;

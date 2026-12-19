@@ -475,4 +475,10 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.compare", title: "Heavier, longer, just as big" },
       { id: "l.prefer", title: "Rather, and most of all" },
   ] },
+  { id: "u.field", title: "In the field", titleNl: "Op het land", emoji: "🍓", color: "#6f8a1e", lessons: [
+      { id: "l.fruitpick", title: "Picking fruit" },
+      { id: "l.vegetables", title: "Vegetables from the field" },
+      { id: "l.fieldbody", title: "Kneeling, squatting, stretching" },
+      { id: "l.season", title: "The season" },
+  ] },
 ];

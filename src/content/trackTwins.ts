@@ -74,6 +74,7 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   ['u.housekeeping', 'r.clean'],
   ['u.kas', 'r.kas'],
   ['u.kweek', 'r.kas'],
+  ['u.field', 'r.kas'],
   ['u.tech', 'r.techniek'],
   ['u.install', 'r.techniek'],
   ['u.homeinstall', 'r.techniek'],

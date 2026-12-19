@@ -439,6 +439,11 @@ const t: CultureTranslation = {
     'c.nextweek.a.why': "Питат дали работиш следващата седмица: да, и в кои дни.", // nieuw, nalezen
     'c.compare.a.why': "Питат коя стълба: голямата, и защо.", // nieuw, nalezen
     'c.prefer.a.why': "Питат коя смяна: какво предпочиташ, и защо.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'c.fruitpick.a.why': "Питат как се бере: внимателно, със завъртане, без дърпане.", // nieuw, nalezen
+    'c.vegetables.a.why': "Питат колко: числото и защо върви бавно.", // nieuw, nalezen
+    'c.fieldbody.a.why': "Предлагат ти да се редувате: да, и защо помага.", // nieuw, nalezen
+    'c.season.a.why': "Питат как се стига дотам: бусът, часът и мястото.", // nieuw, nalezen
   },
 };
 

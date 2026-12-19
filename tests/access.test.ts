@@ -108,8 +108,9 @@ describe('access', () => {
       // Zorg and Winkel (the same day); 42 with the fourth own unit of Productie, "Operator in de
       // procesindustrie" (the same day); 44 with the two units of Dieren (4 December 2026); 48 with
       // the third own units of Techniek and Garage (6 December 2026); 50 with those of
-      // Voedingsindustrie and Logistiek (the same day).
-      expect(sampleLessons('taal').length).toBeLessThan(51);
+      // Voedingsindustrie and Logistiek (the same day); 51 with the third own unit of Tuinbouw, "Op het
+      // land" (19 December 2026).
+      expect(sampleLessons('taal').length).toBeLessThan(52);
     });
 
     it('locks the rest, whatever the progress says; the daily review stays open', () => {
@@ -144,7 +145,7 @@ describe('access', () => {
           const input = { sector, track, completed: {} as Record<string, unknown> };
           let next = routeNextLesson(input, 'sample');
           const played: string[] = [];
-          while (next && played.length < 50) {
+          while (next && played.length < 60) {
             expect(lessonAllowed(next.id, 'sample'), next.id).toBe(true);
             played.push(next.id);
             input.completed[next.id] = {};

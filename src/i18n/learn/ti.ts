@@ -439,6 +439,11 @@ const t: CultureTranslation = {
     'c.nextweek.a.why': "ዝመጽእ ሰሙን ስራሕ ድዩ ሕቶ: እወ፡ ኣየኖት መዓልታት ድማ።", // nieuw, nalezen
     'c.compare.a.why': "ኣየናይ መሳልል ሕቶ: እቲ ዓቢ፡ ስለምንታይ ድማ።", // nieuw, nalezen
     'c.prefer.a.why': "ኣየናይ ፈረቓ ሕቶ: እቲ ዝምረጽ፡ ስለምንታይ ድማ።", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'c.fruitpick.a.why': "ከመይ ከም ዝቕጠፍ ሕቶ: ቀስ ብቐስ፡ ምጥዋይ፡ ዘይምስሓብ።", // nieuw, nalezen
+    'c.vegetables.a.why': "ክንደይ ሕቶ: እቲ ቁጽሪ፡ ስለምንታይ ብቐስታ ከም ዝኸይድ ድማ።", // nieuw, nalezen
+    'c.fieldbody.a.why': "ብተራ ምስራሕ ሕቶ: እወ፡ ስለምንታይ ከም ዝሕግዝ ድማ።", // nieuw, nalezen
+    'c.season.a.why': "ከመይ ከም ዝብጻሕ ሕቶ: እቲ ሚኒባስ፡ እቲ ሰዓትን እቲ ቦታን።", // nieuw, nalezen
   },
 };
 

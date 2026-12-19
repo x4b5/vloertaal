@@ -90,6 +90,7 @@ import groupHomeinstall from './groupHomeinstall';
 import groupEvbike from './groupEvbike';
 import groupFoodintake from './groupFoodintake';
 import groupFuture from './groupFuture';
+import groupField from './groupField';
 import groupStock from './groupStock';
 import groupWeather from './groupWeather';
 import group53 from './group53';
@@ -225,6 +226,7 @@ const words: Record<string, () => JSX.Element> = {
   ...groupFoodintake,
   // "Straks en morgen" (u.future, 19 December 2026).
   ...groupFuture,
+  ...groupField,
   ...groupStock,
   // "Weer en werk" (u.weather, 19 December 2026).
   ...groupWeather,

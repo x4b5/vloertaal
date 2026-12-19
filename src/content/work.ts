@@ -5768,6 +5768,91 @@ const futureUnit = unit('future', 'Later and tomorrow', 'Straks en morgen', '⏩
   ),
 ]);
 
+// "Op het land" (u.field, 19 December 2026, the owner's choice): the third own unit of Tuinbouw,
+// seasonal work in the open field. "In de kas" (u.kas) already has the greenhouse, the row, the
+// crate, the picking trolley, harvesting and the sprays; here: picking fruit in the field and the
+// orchard, vegetables from the ground (asparagus, leek, cabbage), the body (kneeling, knee pads,
+// blisters, stretching) and the season (piece rate or an hourly wage, your own count, the crew
+// leader and the rest day). Already words of other lessons, used here in a sentence or the
+// chat only: for example "de tak", "de laarzen", "het mes", "de rug", "het uurloon", "het busje" and
+// "de huisvesting". In the path of a learner who chose Tuinbouw it comes in the sector slot; in every
+// other course it is appended at the very end (workUnits below). The drawings: src/pictures/field.
+// Belgium: the same Dutch; the tip of l.season has a Belgian version (src/content/taalBe/units/field.ts).
+const fieldUnit = unit('field', 'In the field', 'Op het land', '🍓', '#6f8a1e', [
+  lesson(
+    'fruitpick',
+    'Picking fruit',
+    [
+      ['aardbei', 'de aardbei', 'the strawberry', '🍓'],
+      ['appel', 'de appel', 'the apple', '🍎'],
+      ['boomgaard', 'de boomgaard', 'the orchard (a field with fruit trees)', '🌳'],
+      ['plukken', 'plukken', 'to pick (fruit, by hand)', '🤏'],
+      ['kist', 'de kist', 'the box (a wooden or plastic box for fruit)', '📦'],
+      ['rot', 'rot', 'rotten (bad, you cannot eat it)', '🤢'],
+    ],
+    [
+      ['Pluk alleen de rode aardbeien.', 'Only pick the red strawberries.'],
+      ['Deze appel is rot. Hij gaat niet in de kist.', 'This apple is rotten. It does not go in the box.'],
+      ['Mijn kist is vol. Waar zet ik hem neer?', 'My box is full. Where do I put it down?'],
+    ],
+    [['Hoe pluk ik de appels?', 'How do I pick the apples?'], ['Draai de appel zachtjes van de tak. Niet trekken.', 'Turn the apple gently off the branch. Do not pull.']],
+  ),
+  lesson(
+    'vegetables',
+    'Vegetables from the field',
+    [
+      ['asperge', 'de asperge', 'the asparagus (a white or green vegetable that grows in the ground)', '🌱'],
+      ['steken', 'steken', 'to cut out (asparagus, with a long knife)', '🔪'],
+      ['prei', 'de prei', 'the leek', '🥬'],
+      ['kool', 'de kool', 'the cabbage', '🥬'],
+      ['aardappel', 'de aardappel', 'the potato', '🥔'],
+      ['modder', 'de modder', 'the mud', '🟫'],
+    ],
+    [
+      ['Ik steek de asperges met een lang mes.', 'I cut out the asparagus with a long knife.'],
+      ['Snijd de kool los en leg hem in de kist.', 'Cut the cabbage loose and put it in the box.'],
+      ['Er zit veel modder aan mijn laarzen.', 'There is a lot of mud on my boots.'],
+    ],
+    [['Hoeveel asperges heb je gestoken?', 'How much asparagus have you cut?'], ['Twee kisten. Het gaat langzaam, de grond is hard.', 'Two boxes. It is going slowly, the ground is hard.']],
+  ),
+  lesson(
+    'fieldbody',
+    'Kneeling, squatting, stretching',
+    [
+      ['knielen', 'knielen', 'to kneel', '🧎'],
+      ['kniebeschermer', 'de kniebeschermers', 'the knee pads', '🦵'],
+      ['hurken', 'hurken', 'to squat (sit low on your feet)', '🧍'],
+      ['blaar', 'de blaar', 'the blister (a bubble of skin from rubbing)', '🫧'],
+      ['uitrekken', 'uitrekken', 'to stretch (your back, your arms)', '🙆'],
+      ['afwisselen', 'afwisselen', 'to take turns, to change (from one task to another)', '🔁'],
+    ],
+    [
+      ['Ik kniel op mijn kniebeschermers.', 'I am kneeling on my knee pads.'],
+      ['Ik heb een blaar op mijn hand.', 'I have a blister on my hand.'],
+      ['Ik rek even mijn rug uit. Hij is stijf.', 'I am just stretching my back. It is stiff.'],
+    ],
+    [['Zullen we afwisselen? Jij draagt de kisten, ik pluk.', 'Shall we take turns? You carry the boxes, I pick.'], ['Graag. Mijn knieën doen pijn van het knielen.', 'Yes, please. My knees hurt from kneeling.']],
+  ),
+  lesson(
+    'season',
+    'The season',
+    [
+      ['seizoen', 'het seizoen', 'the season (the weeks with a lot of work in the field)', '📆', false],
+      ['seizoenswerker', 'de seizoenswerker', 'the seasonal worker (works only in the busy weeks)', '👷'],
+      ['stukloon', 'het stukloon', 'the piece rate (pay per box, per kilo or per row)', '🧮'],
+      ['bijhouden', 'bijhouden', 'to keep track (write it down every day)', '📝'],
+      ['ploegbaas', 'de ploegbaas', 'the crew leader (leads a group of pickers in the field)', '🧑‍🌾'],
+      ['rustdag', 'de rustdag', 'the rest day (the day in the week without work)', '🛌', false],
+    ],
+    [
+      ['Het seizoen duurt acht weken.', 'The season lasts eight weeks.'],
+      ['Krijg ik stukloon of uurloon?', 'Do I get piece rate or an hourly wage?'],
+      ['Ik houd elke dag bij hoeveel kisten ik pluk.', 'Every day I keep track of how many boxes I pick.'],
+    ],
+    [['Hoe kom ik morgen bij het land?', 'How do I get to the field tomorrow?'], ['Het busje haalt je om zes uur op bij de huisvesting.', 'The minibus picks you up at six at the housing.']],
+  ),
+]);
+
 // "Waarom? Een reden geven" (u.reason, 4 December 2026): the course asks "waarom?" 36 times, but
 // until now no line had "want", "omdat" or "daarom", so a learner could not give a reason. Four
 // lessons, from easy to harder word order: "want" keeps the order of a normal sentence; "omdat" and
@@ -6800,6 +6885,8 @@ export const workUnits: Unit[] = [
   weatherUnit,
   // "Straks en morgen" (19 December 2026), a basis unit at the very end (see "Later and tomorrow" above).
   futureUnit,
+  // "Op het land" (19 December 2026), the third own unit of Tuinbouw, at the very end (see "In the field" above).
+  fieldUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

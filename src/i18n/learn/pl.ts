@@ -439,6 +439,11 @@ const t: CultureTranslation = {
     'c.nextweek.a.why': "Pytanie, czy pracujesz w przyszłym tygodniu: tak, i w które dni.", // nieuw, nalezen
     'c.compare.a.why': "Pytanie, którą drabinę: tę dużą, i dlaczego.", // nieuw, nalezen
     'c.prefer.a.why': "Pytanie, którą zmianę: co wolisz, i dlaczego.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'c.fruitpick.a.why': "Pytanie, jak zrywać: delikatnie, przekręcić, nie ciągnąć.", // nieuw, nalezen
+    'c.vegetables.a.why': "Pytanie, ile: liczba i dlaczego idzie powoli.", // nieuw, nalezen
+    'c.fieldbody.a.why': "Pytanie, czy się zmieniać: tak, i dlaczego to pomaga.", // nieuw, nalezen
+    'c.season.a.why': "Pytanie, jak tam dojechać: bus, godzina i miejsce.", // nieuw, nalezen
   },
 };
 

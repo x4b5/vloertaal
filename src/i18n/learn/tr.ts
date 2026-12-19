@@ -438,6 +438,11 @@ const t: CultureTranslation = {
     'c.nextweek.a.why': "Gelecek hafta çalışıp çalışmadığın soruluyor: evet, ve hangi günler.", // nieuw, nalezen
     'c.compare.a.why': "Hangi merdiven soruluyor: büyüğü ve nedeni.", // nieuw, nalezen
     'c.prefer.a.why': "Hangi vardiya soruluyor: neyi tercih ettiğin ve nedeni.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'c.fruitpick.a.why': "Nasıl toplanacağı soruluyor: yavaşça, çevirerek, çekmeden.", // nieuw, nalezen
+    'c.vegetables.a.why': "Ne kadar olduğu soruluyor: sayı, ve neden yavaş gittiği.", // nieuw, nalezen
+    'c.fieldbody.a.why': "Sırayla yapmak öneriliyor: evet, ve bunun neden iyi geldiği.", // nieuw, nalezen
+    'c.season.a.why': "Oraya nasıl gidileceği soruluyor: minibüs, saat ve yer.", // nieuw, nalezen
   },
 };
 

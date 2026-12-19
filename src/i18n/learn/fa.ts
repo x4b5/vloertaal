@@ -438,6 +438,11 @@ const t: CultureTranslation = {
     'c.nextweek.a.why': "می‌پرسند هفتهٔ بعد کار می‌کنی یا نه: بله، و کدام روزها.", // nieuw, nalezen
     'c.compare.a.why': "می‌پرسند کدام نردبان: نردبان بزرگ، و چرا.", // nieuw, nalezen
     'c.prefer.a.why': "می‌پرسند کدام شیفت: چه چیزی را ترجیح می‌دهی، و چرا.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'c.fruitpick.a.why': "می‌پرسند سیب را چطور بچینند: روش درست، و کاری که نباید کرد.", // nieuw, nalezen
+    'c.vegetables.a.why': "می‌پرسند چقدر: عدد، و اینکه چرا کار آهسته است.", // nieuw, nalezen
+    'c.fieldbody.a.why': "پیشنهاد نوبتی کار کردن: قبول، و دلیلش.", // nieuw, nalezen
+    'c.season.a.why': "می‌پرسند چطور به مزرعه بروند: مینی‌بوس، ساعت، و جا.", // nieuw, nalezen
   },
 };
 

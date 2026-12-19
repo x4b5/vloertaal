@@ -392,6 +392,11 @@ const reasons: Record<string, string> = {
   'c.stockcount.a': 'Asked how many: the number, and the difference with the list.',
   'c.handscanner.a': 'Asked why the order is open: what you skipped, and why.',
   'c.freezer.a': 'Told about a leak: do not touch it, and report it at once.',
+  // "Op het land" (u.field, 19 December 2026, the third own unit of Tuinbouw).
+  'c.fruitpick.a': 'Asked how to pick: gently, turn it, do not pull.',
+  'c.vegetables.a': 'Asked how much: the number, and why it is slow.',
+  'c.fieldbody.a': 'Asked to take turns: yes, and why it helps.',
+  'c.season.a': 'Asked how to get there: the minibus, the time and the place.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

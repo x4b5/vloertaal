@@ -6289,6 +6289,88 @@ const t: CultureTranslation = {
     'c.prefer.o2': "Spui „Alles is goed” și te plângi mai târziu.", // nieuw, nalezen
     'c.prefer.o3': "Nu spui nimic și speri la ture de dimineață.", // nieuw, nalezen
     'c.prefer.w': "Planificatorul întreabă pentru că vrea să știe. Când spui, poate ține cont de asta, iar tu îți poți planifica viața.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'u.field': "Pe câmp", // nieuw, nalezen
+    'l.fruitpick': "Culesul fructelor", // nieuw, nalezen
+    'w.aardbei': "căpșuna", // nieuw, nalezen
+    'w.appel': "mărul", // nieuw, nalezen
+    'w.boomgaard': "livada (un teren cu pomi fructiferi)", // nieuw, nalezen
+    'w.plukken': "a culege (fructe, cu mâna)", // nieuw, nalezen
+    'w.kist': "lada (o cutie de lemn sau de plastic pentru fructe)", // nieuw, nalezen
+    'w.rot': "stricat, putred (nu se mai poate mânca)", // nieuw, nalezen
+    's.fruitpick.1': "Culege doar căpșunile roșii.", // nieuw, nalezen
+    's.fruitpick.2': "Mărul ăsta e stricat. Nu intră în ladă.", // nieuw, nalezen
+    's.fruitpick.3': "Lada mea e plină. Unde o pun?", // nieuw, nalezen
+    'l.vegetables': "Legume de pe câmp", // nieuw, nalezen
+    'w.asperge': "sparanghelul (o legumă albă sau verde care crește în pământ)", // nieuw, nalezen
+    'w.steken': "a scoate (sparanghel, cu un cuțit lung)", // nieuw, nalezen
+    'w.prei': "prazul", // nieuw, nalezen
+    'w.kool': "varza", // nieuw, nalezen
+    'w.aardappel': "cartoful", // nieuw, nalezen
+    'w.modder': "noroiul", // nieuw, nalezen
+    's.vegetables.1': "Scot sparanghelul cu un cuțit lung.", // nieuw, nalezen
+    's.vegetables.2': "Taie varza de la rădăcină și pune-o în ladă.", // nieuw, nalezen
+    's.vegetables.3': "Am mult noroi pe cizme.", // nieuw, nalezen
+    'l.fieldbody': "În genunchi, pe vine și întinderi", // nieuw, nalezen
+    'w.knielen': "a sta în genunchi", // nieuw, nalezen
+    'w.kniebeschermer': "genunchierele", // nieuw, nalezen
+    'w.hurken': "a sta pe vine (a sta jos, pe tălpi)", // nieuw, nalezen
+    'w.blaar': "bășica (o bulă pe piele, de la frecare)", // nieuw, nalezen
+    'w.uitrekken': "a-și întinde (spatele, brațele)", // nieuw, nalezen
+    'w.afwisselen': "a face cu schimbul, a schimba (de la o sarcină la alta)", // nieuw, nalezen
+    's.fieldbody.1': "Stau în genunchi pe genunchiere.", // nieuw, nalezen
+    's.fieldbody.2': "Am o bășică pe mână.", // nieuw, nalezen
+    's.fieldbody.3': "Îmi întind puțin spatele. E înțepenit.", // nieuw, nalezen
+    'l.season': "Sezonul", // nieuw, nalezen
+    'w.seizoen': "sezonul (săptămânile cu multă muncă pe câmp)", // nieuw, nalezen
+    'w.seizoenswerker': "lucrătorul sezonier (lucrează doar în săptămânile aglomerate)", // nieuw, nalezen
+    'w.stukloon': "plata la bucată (plata pe ladă, pe kilogram sau pe rând)", // nieuw, nalezen
+    'w.bijhouden': "a ține evidența (a nota în fiecare zi)", // nieuw, nalezen
+    'w.ploegbaas': "șeful de echipă (conduce un grup de culegători pe câmp)", // nieuw, nalezen
+    'w.rustdag': "ziua liberă (ziua din săptămână fără muncă)", // nieuw, nalezen
+    's.season.1': "Sezonul durează opt săptămâni.", // nieuw, nalezen
+    's.season.2': "Primesc plată la bucată sau salariu pe oră?", // nieuw, nalezen
+    's.season.3': "În fiecare zi notez câte lăzi culeg.", // nieuw, nalezen
+    'c.fruitpick.q': "Cum culeg merele?", // nieuw, nalezen
+    'c.fruitpick.a': "Răsucește mărul ușor de pe ramură. Nu trage.", // nieuw, nalezen
+    'c.vegetables.q': "Cât sparanghel ai scos?", // nieuw, nalezen
+    'c.vegetables.a': "Două lăzi. Merge încet, pământul e tare.", // nieuw, nalezen
+    'c.fieldbody.q': "Facem cu schimbul? Tu cari lăzile, eu culeg.", // nieuw, nalezen
+    'c.fieldbody.a': "Da, te rog. Mă dor genunchii de la stat în genunchi.", // nieuw, nalezen
+    'c.season.q': "Cum ajung mâine la câmp?", // nieuw, nalezen
+    'c.season.a': "Microbuzul te ia la ora șase de la locuință.", // nieuw, nalezen
+    'c.fruitpick': "Culege cum ți se arată", // nieuw, nalezen
+    'c.fruitpick.b': "Fiecare fermă are felul ei de a culege: doar fructe coapte, cu sau fără codiță, puse ușor în ladă. Uită-te cum face un coleg cu experiență și întreabă când nu știi exact. Fructele stricate sau lovite merg des într-o ladă separată. Fructele strivite sau scăpate pe jos nu se mai pot vinde. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.fruitpick.p': "Codița trebuie să rămână?", // nieuw, nalezen
+    'c.fruitpick.s': "E prima ta zi la cules căpșuni. Nu știi dacă trebuie să le culegi și pe cele palide. Ce faci?", // nieuw, nalezen
+    'c.fruitpick.o1': "Îl întrebi pe șef pe care să le culegi.", // nieuw, nalezen
+    'c.fruitpick.o2': "Le culegi pe toate, ca să mergi mai repede.", // nieuw, nalezen
+    'c.fruitpick.o3': "Sari peste rândul acela și nu spui nimic.", // nieuw, nalezen
+    'c.fruitpick.w': "Fiecare fermă vrea altceva. Să întrebi durează o clipă; dacă culegi fructele greșite, ferma pierde bani, iar tu pierzi timp.", // nieuw, nalezen
+    'c.vegetables': "Un cuțit ascuțit are locul lui", // nieuw, nalezen
+    'c.vegetables.b': "Pe câmp lucrezi des cu un cuțit ascuțit: pentru varză, salată sau sparanghel. Taie mereu departe de corp și de cealaltă mână. Poartă cuțitul cu vârful în jos sau în teaca lui. Când te oprești, pune-l în teacă sau în locul pe care ți l-a arătat șeful, niciodată pe jos sau în buzunar. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.vegetables.p': "Unde las cuțitul în pauză?", // nieuw, nalezen
+    'c.vegetables.s': "Tai varză. Ai nevoie de ambele mâini ca să ridici o ladă plină. Unde pui cuțitul?", // nieuw, nalezen
+    'c.vegetables.o1': "În teaca lui sau la locul lui.", // nieuw, nalezen
+    'c.vegetables.o2': "În buzunar, ca să-l ai aproape.", // nieuw, nalezen
+    'c.vegetables.o3': "Pe jos, lângă ladă.", // nieuw, nalezen
+    'c.vegetables.w': "Un cuțit în buzunar sau pe jos te poate tăia pe tine sau pe un coleg. La locul lui e în siguranță și îl găsești din nou.", // nieuw, nalezen
+    'c.fieldbody': "Schimbă des poziția", // nieuw, nalezen
+    'c.fieldbody.b': "Munca pe câmp e grea pentru spate și genunchi: ore întregi te apleci, stai în genunchi și pe vine. Schimbă des poziția: stai în genunchi pe genunchiere, apoi pe vine, apoi ridică-te puțin în picioare. În pauzele scurte, întinde-ți spatele. Durerea nu trece? Spune-i șefului: poate faci altă sarcină o vreme. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.fieldbody.p': "Mă doare spatele. Pot să fac altceva o vreme?", // nieuw, nalezen
+    'c.fieldbody.s': "Stai în genunchi la căpșuni toată dimineața. Te dor tare spatele și genunchii. Ce faci?", // nieuw, nalezen
+    'c.fieldbody.o1': "Îi spui șefului și ceri altă muncă.", // nieuw, nalezen
+    'c.fieldbody.o2': "Continui și nu spui nimic.", // nieuw, nalezen
+    'c.fieldbody.o3': "Pleci acasă fără să spui cuiva.", // nieuw, nalezen
+    'c.fieldbody.w': "Durerea pe care o ignori se poate agrava, iar atunci nu mai poți lucra deloc. O schimbare scurtă de sarcină ajută des, iar șeful o poate aranja doar dacă îi spui.", // nieuw, nalezen
+    'c.season': "Plata la bucată: ține-ți propria socoteală", // nieuw, nalezen
+    'c.season.b': "În sezon, multe ferme plătesc pe ladă, pe kilogram sau pe rând: plata la bucată (stukloon). Și cu plata la bucată trebuie să câștigi cel puțin salariul minim pentru fiecare oră lucrată. Notează-ți în fiecare zi când începi, când te oprești și câte lăzi ai umplut. Compară lista ta cu fluturașul de salariu. Angajatorul îți aranjează și locuința sau transportul? Întreabă cât te costă. Informații generale. Pentru situația ta: întreabă sindicatul, Juridisch Loket sau FairWork.", // nieuw, nalezen
+    'c.season.p': "Câte lăzi sunt pe numărul meu?", // nieuw, nalezen
+    'c.season.s': "Te plătesc pe ladă. Pe fluturașul de salariu apar mai puține lăzi decât ai notat tu. Ce faci?", // nieuw, nalezen
+    'c.season.o1': "Îți arăți lista și ceri să fie verificată.", // nieuw, nalezen
+    'c.season.o2': "Nu spui nimic: ferma numără corect.", // nieuw, nalezen
+    'c.season.o3': "Nu mai notezi nimic: nu folosește la nimic.", // nieuw, nalezen
+    'c.season.w': "Lista ta arată ce ai făcut. Se mai întâmplă greșeli, iar cu lista ta poți cere să fie corectate. Dacă nu se corectează, cere ajutor.", // nieuw, nalezen
   },
 };
 

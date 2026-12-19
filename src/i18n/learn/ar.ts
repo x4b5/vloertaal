@@ -439,6 +439,11 @@ const t: CultureTranslation = {
     'c.nextweek.a.why': "السؤال عن العمل الأسبوع القادم: نعم، وأيّ أيام.", // nieuw, nalezen
     'c.compare.a.why': "السؤال أيّ سلّم: الكبير، ولماذا.", // nieuw, nalezen
     'c.prefer.a.why': "السؤال أيّ نوبة: المفضّلة، ولماذا.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'c.fruitpick.a.why': "السؤال كيف يُقطف التفاح: الطريقة، وما يجب تجنّبه.", // nieuw, nalezen
+    'c.vegetables.a.why': "السؤال كم: العدد، ولماذا العمل بطيء.", // nieuw, nalezen
+    'c.fieldbody.a.why': "اقتراح التناوب: الموافقة، والسبب.", // nieuw, nalezen
+    'c.season.a.why': "السؤال كيف الوصول: الحافلة، والوقت، والمكان.", // nieuw, nalezen
   },
 };
 

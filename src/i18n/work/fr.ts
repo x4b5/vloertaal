@@ -6288,6 +6288,88 @@ const t: CultureTranslation = {
     'c.prefer.o2': "Tu dis “Alles is goed”, et tu te plains plus tard.", // nieuw, nalezen
     'c.prefer.o3': "Tu ne dis rien, et tu espères avoir des services du matin.", // nieuw, nalezen
     'c.prefer.w': "Le planificateur demande parce qu’il veut savoir. Quand tu le dis, il peut en tenir compte, et tu peux organiser ta vie.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'u.field': "Dans les champs", // nieuw, nalezen
+    'l.fruitpick': "Cueillir des fruits", // nieuw, nalezen
+    'w.aardbei': "la fraise", // nieuw, nalezen
+    'w.appel': "la pomme", // nieuw, nalezen
+    'w.boomgaard': "le verger (un champ avec des arbres fruitiers)", // nieuw, nalezen
+    'w.plukken': "cueillir (des fruits, à la main)", // nieuw, nalezen
+    'w.kist': "la caisse (une caisse en bois ou en plastique pour les fruits)", // nieuw, nalezen
+    'w.rot': "pourri (mauvais, on ne peut pas le manger)", // nieuw, nalezen
+    's.fruitpick.1': "Cueille seulement les fraises rouges.", // nieuw, nalezen
+    's.fruitpick.2': "Cette pomme est pourrie. Elle ne va pas dans la caisse.", // nieuw, nalezen
+    's.fruitpick.3': "Ma caisse est pleine. Où est-ce que je la pose ?", // nieuw, nalezen
+    'l.vegetables': "Les légumes des champs", // nieuw, nalezen
+    'w.asperge': "l’asperge (un légume blanc ou vert qui pousse dans la terre)", // nieuw, nalezen
+    'w.steken': "couper (les asperges, avec un long couteau)", // nieuw, nalezen
+    'w.prei': "le poireau", // nieuw, nalezen
+    'w.kool': "le chou", // nieuw, nalezen
+    'w.aardappel': "la pomme de terre", // nieuw, nalezen
+    'w.modder': "la boue", // nieuw, nalezen
+    's.vegetables.1': "Je coupe les asperges avec un long couteau.", // nieuw, nalezen
+    's.vegetables.2': "Coupe le chou et mets-le dans la caisse.", // nieuw, nalezen
+    's.vegetables.3': "Il y a beaucoup de boue sur mes bottes.", // nieuw, nalezen
+    'l.fieldbody': "S’agenouiller, s’accroupir, s’étirer", // nieuw, nalezen
+    'w.knielen': "s’agenouiller, être à genoux", // nieuw, nalezen
+    'w.kniebeschermer': "les genouillères", // nieuw, nalezen
+    'w.hurken': "s’accroupir (s’asseoir bas sur ses pieds)", // nieuw, nalezen
+    'w.blaar': "l’ampoule (une bulle sur la peau, à cause du frottement)", // nieuw, nalezen
+    'w.uitrekken': "s’étirer (le dos, les bras)", // nieuw, nalezen
+    'w.afwisselen': "se relayer, changer (d’une tâche à une autre)", // nieuw, nalezen
+    's.fieldbody.1': "Je suis à genoux sur mes genouillères.", // nieuw, nalezen
+    's.fieldbody.2': "J’ai une ampoule à la main.", // nieuw, nalezen
+    's.fieldbody.3': "Je m’étire juste un peu le dos. Il est raide.", // nieuw, nalezen
+    'l.season': "La saison", // nieuw, nalezen
+    'w.seizoen': "la saison (les semaines avec beaucoup de travail dans les champs)", // nieuw, nalezen
+    'w.seizoenswerker': "le travailleur saisonnier (travaille seulement pendant les semaines chargées)", // nieuw, nalezen
+    'w.stukloon': "le salaire à la pièce (payé par caisse, par kilo ou par rangée)", // nieuw, nalezen
+    'w.bijhouden': "noter, tenir le compte (l’écrire chaque jour)", // nieuw, nalezen
+    'w.ploegbaas': "le chef d’équipe (dirige un groupe de cueilleurs dans les champs)", // nieuw, nalezen
+    'w.rustdag': "le jour de repos (le jour de la semaine sans travail)", // nieuw, nalezen
+    's.season.1': "La saison dure huit semaines.", // nieuw, nalezen
+    's.season.2': "J’ai un salaire à la pièce ou un salaire horaire ?", // nieuw, nalezen
+    's.season.3': "Chaque jour, je note combien de caisses je cueille.", // nieuw, nalezen
+    'c.fruitpick.q': "Comment je cueille les pommes ?", // nieuw, nalezen
+    'c.fruitpick.a': "Tourne doucement la pomme pour la détacher de la branche. Ne tire pas.", // nieuw, nalezen
+    'c.vegetables.q': "Tu as coupé combien d’asperges ?", // nieuw, nalezen
+    'c.vegetables.a': "Deux caisses. Ça va lentement, la terre est dure.", // nieuw, nalezen
+    'c.fieldbody.q': "On se relaie ? Tu portes les caisses, je cueille.", // nieuw, nalezen
+    'c.fieldbody.a': "Oui, volontiers. J’ai mal aux genoux à force d’être à genoux.", // nieuw, nalezen
+    'c.season.q': "Comment je vais au champ demain ?", // nieuw, nalezen
+    'c.season.a': "Le minibus vient te chercher à six heures au logement.", // nieuw, nalezen
+    'c.fruitpick': "Cueille comme on te le montre", // nieuw, nalezen
+    'c.fruitpick.b': "Chaque ferme a sa propre façon de cueillir : seulement les fruits mûrs, avec ou sans la queue, doucement dans la caisse. Regarde comment fait un collègue qui a de l’expérience, et demande quand tu as un doute. Les fruits pourris ou abîmés vont souvent dans une caisse à part. Un fruit écrasé ou tombé par terre ne peut pas être vendu. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.fruitpick.p': "Il faut garder la queue ?", // nieuw, nalezen
+    'c.fruitpick.s': "C’est ton premier jour à la cueillette des fraises. Tu ne sais pas si tu dois aussi cueillir les fraises pâles. Que fais-tu ?", // nieuw, nalezen
+    'c.fruitpick.o1': "Tu demandes au responsable lesquelles cueillir.", // nieuw, nalezen
+    'c.fruitpick.o2': "Tu les cueilles toutes, pour aller plus vite.", // nieuw, nalezen
+    'c.fruitpick.o3': "Tu sautes cette rangée et tu ne dis rien.", // nieuw, nalezen
+    'c.fruitpick.w': "Chaque ferme veut quelque chose de différent. Demander prend un instant ; cueillir les mauvais fruits coûte de l’argent à la ferme et du temps à toi.", // nieuw, nalezen
+    'c.vegetables': "Un couteau tranchant a sa place", // nieuw, nalezen
+    'c.vegetables.b': "Dans les champs, tu travailles souvent avec un couteau tranchant : pour le chou, la salade ou les asperges. Coupe toujours loin de ton corps et de ton autre main. Porte le couteau la pointe vers le bas, ou dans son étui. Quand tu t’arrêtes, mets-le dans son étui ou à l’endroit que le responsable t’a montré, jamais par terre ou dans ta poche. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.vegetables.p': "Où est-ce que je laisse le couteau pendant la pause ?", // nieuw, nalezen
+    'c.vegetables.s': "Tu coupes des choux. Tu as besoin de tes deux mains pour soulever une caisse pleine. Où va ton couteau ?", // nieuw, nalezen
+    'c.vegetables.o1': "Dans son étui ou à sa place.", // nieuw, nalezen
+    'c.vegetables.o2': "Dans ta poche, pour l’avoir près de toi.", // nieuw, nalezen
+    'c.vegetables.o3': "Par terre, à côté de la caisse.", // nieuw, nalezen
+    'c.vegetables.w': "Un couteau dans ta poche ou par terre peut te couper, toi ou un collègue. À sa place, il est sans danger, et tu le retrouves.", // nieuw, nalezen
+    'c.fieldbody': "Change souvent de position", // nieuw, nalezen
+    'c.fieldbody.b': "Le travail dans les champs est dur pour ton dos et tes genoux : tu te penches, tu t’agenouilles et tu t’accroupis pendant des heures. Change souvent de position : mets-toi à genoux sur des genouillères, puis accroupis-toi, puis lève-toi un moment. Étire ton dos pendant les petites pauses. La douleur ne part pas ? Dis-le à ton responsable : tu peux peut-être faire une autre tâche pendant un moment. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.fieldbody.p': "J’ai mal au dos. Je peux faire autre chose pendant un moment ?", // nieuw, nalezen
+    'c.fieldbody.s': "Depuis ce matin, tu travailles à genoux dans les fraises. Tu as très mal au dos et aux genoux. Que fais-tu ?", // nieuw, nalezen
+    'c.fieldbody.o1': "Tu le dis au responsable, tu demandes un autre travail.", // nieuw, nalezen
+    'c.fieldbody.o2': "Tu continues et tu ne dis rien.", // nieuw, nalezen
+    'c.fieldbody.o3': "Tu rentres chez toi sans le dire à personne.", // nieuw, nalezen
+    'c.fieldbody.w': "Une douleur que tu ignores peut s’aggraver, et alors tu ne peux plus travailler du tout. Un petit changement de tâche aide souvent, et ton responsable peut l’organiser seulement si tu le dis.", // nieuw, nalezen
+    'c.season': "Salaire à la pièce : compte toi-même", // nieuw, nalezen
+    'c.season.b': "Pendant la saison, beaucoup de fermes paient par caisse, par kilo ou par rangée : c’est le salaire à la pièce (stukloon). Même avec un salaire à la pièce, tu dois gagner au moins le salaire minimum pour chaque heure de travail. Note chaque jour quand tu commences, quand tu t’arrêtes et combien de caisses tu as remplies. Compare ta liste avec ta fiche de paie. L’employeur s’occupe aussi de ton logement ou de ton transport ? Demande combien ça te coûte. Informations générales. Pour ta situation : demande au syndicat, au Juridisch Loket ou à FairWork.", // nieuw, nalezen
+    'c.season.p': "Il y a combien de caisses sur mon numéro ?", // nieuw, nalezen
+    'c.season.s': "On te paie par caisse. Ta fiche de paie montre moins de caisses que ce que tu as noté. Que fais-tu ?", // nieuw, nalezen
+    'c.season.o1': "Tu montres ta liste et tu demandes une vérification.", // nieuw, nalezen
+    'c.season.o2': "Tu ne dis rien : la ferme compte bien.", // nieuw, nalezen
+    'c.season.o3': "Tu arrêtes de noter : ça ne sert à rien.", // nieuw, nalezen
+    'c.season.w': "Ta propre liste montre ce que tu as fait. Les erreurs arrivent, et avec ta liste, tu peux demander qu’on les corrige. Si ce n’est pas corrigé, demande de l’aide.", // nieuw, nalezen
   },
 };
 
