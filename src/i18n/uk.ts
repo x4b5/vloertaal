@@ -539,6 +539,7 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Без помилок:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Мета на сьогодні', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Мету на сьогодні досягнуто!', // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'Один урок або повторення на сьогодні', // nieuw, nalezen
     infoMore: 'Більше пояснень', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Про ці поради', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Експерт ще не перевірив це пояснення.', // nieuw, nalezen // nagelezen AI 28 nov

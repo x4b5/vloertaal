@@ -63,8 +63,18 @@ export function addPoints<P extends Pick<Progress, 'playPoints'>>(p: P, points: 
 /** A lesson without a mistake in the game mode: a bonus on top of its points. */
 export const PERFECT_BONUS = 50;
 
-/** The day's goal: this many points in one day (the bar on the home fills to it). */
-export const DAY_GOAL = 100;
+/**
+ * The day's goal: one lesson or today's review finished, in either track (the UX round, 19
+ * December 2026). It was 100 points: lesson 1 of the language course gave 250 to 320 at once, a
+ * 5-minute rules lesson 40, so the learner who did what the reminder asked saw "not yet". A day's
+ * steps, not its points: a lesson with mistakes counts the same (a mistake stays safe).
+ */
+export const DAY_GOAL_STEPS = 1;
+
+/** Today's goal is reached: a lesson or the review was finished today (in the game mode). */
+export function dayGoalDone(p: Pick<Progress, 'playDay'>, today: string): boolean {
+  return p.playDay?.day === today;
+}
 
 /**
  * The levels, by all points earned: a working life from starter to expert. Past the last one,
@@ -109,7 +119,7 @@ export const levelShare = (points: number): number => {
   return Math.min(1, (points - l.from) / (l.to - l.from));
 };
 
-/** Today's points (a day of another date counts as 0). */
+/** Today's points (a day of another date counts as 0); kept with the day, no longer its goal. */
 export function dayPoints(p: Pick<Progress, 'playDay'>, today: string): number {
   return p.playDay?.day === today ? p.playDay.points : 0;
 }
@@ -124,7 +134,7 @@ export interface PlayOutcome {
   perfect: boolean;
   /** A new level was reached (its level), or none. */
   levelUp?: Level;
-  /** The day's goal was reached with this lesson. */
+  /** The day's goal was reached with this lesson (its first finished lesson or review today). */
   dayGoal: boolean;
   /** All points now. */
   all: number;
@@ -143,7 +153,7 @@ export function finishPlayLesson<P extends Pick<Progress, 'playPoints' | 'playDa
   const la = levelOf(all);
   return {
     next: { ...p, playPoints: all, playDay: { day: today, points: dayBefore + points }, playLessons: lessons },
-    outcome: { points, perfect, all, dayGoal: dayBefore < DAY_GOAL && dayBefore + points >= DAY_GOAL, ...(la.n > lb.n ? { levelUp: la } : {}) },
+    outcome: { points, perfect, all, dayGoal: !dayGoalDone(p, today), ...(la.n > lb.n ? { levelUp: la } : {}) },
   };
 }
 

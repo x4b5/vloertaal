@@ -1,21 +1,22 @@
 import { said, saidLang, ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
-import { DAY_GOAL, dayPoints, levelOf, levelShare } from '../lib/play';
+import { dayGoalDone, levelOf, levelShare } from '../lib/play';
 import type { Progress } from '../lib/progress';
 
 /**
  * "Spelmodus" on the home (src/lib/play.ts): the level with its bar to the next one, and today's
- * goal (DAY_GOAL points) filling. Nothing to tap, so it never takes one of the three.
+ * goal: one lesson or the review (DAY_GOAL_STEPS, the same in both tracks). Nothing to tap, so it
+ * never takes one of the three.
  */
 export function PlayStrip({ progress, today, lang }: { progress: Progress; today: string; lang?: HelpLanguage }) {
-  const day = Math.min(DAY_GOAL, dayPoints(progress, today));
-  const done = day >= DAY_GOAL;
+  const done = dayGoalDone(progress, today);
   return (
     <section className="play-strip" dir={lang?.dir === 'rtl' ? 'rtl' : undefined}>
       <LevelBar points={progress.playPoints ?? 0} lang={lang} />
       <span className={`level-bar-wrap day-goal ${done ? 'day-goal-done' : ''}`}>
-        <span className="level-name" lang={saidLang(ui('playDayGoal', lang))}><span aria-hidden>{done ? '☀ ' : ''}</span>{said(ui(done ? 'playDayGoalDone' : 'playDayGoal', lang))} <span dir="ltr" className="nowrap">{day} / {DAY_GOAL}</span></span>
-        <span className="level-bar" role="img" aria-label={`${day} / ${DAY_GOAL}`}><span className="level-bar-fill" style={{ transform: `scaleX(${day / DAY_GOAL})` }} /></span>
+        {/* "Doel van vandaag: één les of de herhaling", then "☀ Doel van vandaag gehaald!". */}
+        <span className="level-name" lang={saidLang(ui('playDayGoal', lang))}><span aria-hidden>{done ? '☀ ' : ''}</span>{said(ui(done ? 'playDayGoalDone' : 'playDayGoal', lang))}{!done && <>: <span className="day-goal-what" lang={saidLang(ui('playDayGoalWhat', lang))}>{said(ui('playDayGoalWhat', lang))}</span></>}</span>
+        <span className="level-bar" role="img" aria-label={said(ui(done ? 'playDayGoalDone' : 'playDayGoalWhat', lang))}><span className="level-bar-fill" style={{ transform: `scaleX(${done ? 1 : 0})` }} /></span>
       </span>
     </section>
   );

@@ -112,7 +112,7 @@ De eigenaar vroeg om "nog iets meer gamification" in de spelmodus:
 - **Niveaus** op al je punten: Starter (0), Leerling (150), Collega (400), Vakkracht (800), Ervaren
   (1400), Expert (2200); daarna elke 1000 punten een Expert-ster erbij. Het beginscherm toont je
   niveau en een balk naar het volgende.
-- **Doel van vandaag**: 100 punten op een dag, met een groene balk op het beginscherm.
+- **Doel van vandaag**: één les of de herhaling, in beide sporen hetzelfde, met een groene balk op het beginscherm. Tot 19 december 2026 was het 100 punten; les 1 van de taalcursus gaf er meteen 250 tot 320, een les werkregels van 5 minuten 40 (UX-ronde, R7).
 - **Geen fouten**: een les zonder fout geeft 50 punten extra.
 - **Mijn gereedschapskist** (Instellingen › Taal en ik): elke les die je met spel afmaakt, legt een
   gereedschap in je kist, 30 in totaal, in een vaste volgorde. Het zijn woorden die al een tekening
