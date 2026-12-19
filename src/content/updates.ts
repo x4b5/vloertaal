@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-19',
     items: [
+      'Nieuw onderwerp: "Straks en morgen". Vier lessen: zeggen wat je gaat doen, het rooster van volgende week, twee dingen vergelijken (zwaarder, langer) en zeggen wat je liever wilt. Je vindt het bij Je baan.',
       '"Gelukt?" komt nu ook als eerste vraag als je op "Herhaal vandaag" tikt. Zo mis je de vraag niet op de dag na je les.',
       'Staat "Voorlezen" aan? Dan leest de app ook buiten de les voor: bij "Waar werk je?", "In welk land?", de herinnering, "Gelukt?" en "Probeer het vandaag op je werk". Elk antwoord heeft een eigen voorleesknop.',
       'Kom je terug na een pauze? Dan zegt Bram "Welkom terug!" en zie je hoeveel woorden je al geleerd hebt. Eerder stond er "Je reeks is gestopt".',

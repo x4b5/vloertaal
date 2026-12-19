@@ -175,7 +175,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     for (const id of ['w.niet', 'w.geen', 'w.want', 'w.recht']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe(false);
     // 441 with "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026): de lichaamstaal and het gebaar.
     // 440 (16 December 2026): "de geboortedatum" drawn (portie 3); the memory pictures stay here.
-    expect(abstract.length).toBe(440);
+    // 457 (19 December 2026): "Straks en morgen" (u.future), 17 time and grammar words without a picture.
+    expect(abstract.length).toBe(457);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -209,7 +210,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // portie 3, 24 more and one drawn, de geboortedatum (270, 156); portie 4, 19 more (251, 175);
     // portie 5, 21 more (230, 196); portie 6, the last 19 (211, 215).
     for (const id of ['w.zorgenmaken', 'w.ineens', 'w.twijfelen', 'w.vriendelijk', 'w.geduld', 'w.druk', 'w.proberen', 'w.oplossing', 'w.kritiek', 'w.verbeterpunt', 'w.agenda', 'w.beurt', 'w.nadoen', 'w.onveilig', 'w.veilig', 'w.ietsmis', 'w.onbekend', 'w.wegblijven', 'w.keuze', 'w.wijziging', 'w.beschikbaar', 'w.aanvragen', 'w.tijdelijk', 'w.vrij']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe('hook');
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(211);
+    // "Straks en morgen" (u.future, 19 December 2026): 17 more (228).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(228);
     expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(215);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',

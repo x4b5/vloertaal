@@ -428,6 +428,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "می‌پرسند چند تا: عدد، و فرق با لست.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "می‌پرسند چرا فرمایش باز است: از چه تیر شدید، و چرا.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "از یک چکه خبر می‌دهند: دست نزنید، و فوراً گزارش می‌دهید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "می‌پرسند حالا چه می‌کنید: اول تفریح، بعد کار بعدی.", // nieuw, nalezen
+    'c.nextweek.a.why': "می‌پرسند هفتهٔ آینده کار می‌کنید: بلی، و کدام روزها.", // nieuw, nalezen
+    'c.compare.a.why': "می‌پرسند کدام زینه: زینهٔ کلان، و چرا.", // nieuw, nalezen
+    'c.prefer.a.why': "می‌پرسند کدام نوبت: چیزی که ترجیح می‌دهید، و چرا.", // nieuw, nalezen
   },
 };
 

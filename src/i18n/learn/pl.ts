@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Pytanie, ile jest: liczba i różnica z listą.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Pytanie, dlaczego zamówienie jest otwarte: co jest pominięte i dlaczego.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Wiadomość o wycieku: nie dotykać i od razu zgłosić.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Pytanie, co teraz robisz: najpierw przerwa, potem następne zadanie.", // nieuw, nalezen
+    'c.nextweek.a.why': "Pytanie, czy pracujesz w przyszłym tygodniu: tak, i w które dni.", // nieuw, nalezen
+    'c.compare.a.why': "Pytanie, którą drabinę: tę dużą, i dlaczego.", // nieuw, nalezen
+    'c.prefer.a.why': "Pytanie, którą zmianę: co wolisz, i dlaczego.", // nieuw, nalezen
   },
 };
 

@@ -223,6 +223,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "Ich kann sagen, dass eine Maschine zuerst aus sein muss.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "Ich kann sagen, dass der Bestand nicht stimmt.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "Ich kann fragen, was eine Fehlermeldung bedeutet.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'kjn.u.future.1': "Ich kann sagen, was ich später machen werde.", // nieuw, nalezen
+    'kjn.u.future.2': "Ich kann sagen, was ich lieber mache.", // nieuw, nalezen
   },
 };
 

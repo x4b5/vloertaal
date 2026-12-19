@@ -6124,6 +6124,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "با یک پارچه پاکش می‌کنی.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "بویش می‌کنی تا بفهمی چیست.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "نمی‌دانی چیست. کسانی که آموزش و وسایل درست دارند آن را تمیز می‌کنند.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'u.future': "بعداً و فردا", // nieuw, nalezen
+    'l.goingto': "می‌خواهی چه کار کنی؟", // nieuw, nalezen
+    'w.gaan': "رفتن؛ با یک فعل دیگر برای کاری در آینده («ik ga werken»: می‌خواهم کار کنم)", // nieuw, nalezen
+    'w.zometeen': "چند لحظهٔ دیگر، به‌زودی", // nieuw, nalezen
+    'w.vanmiddag': "امروز بعدازظهر", // nieuw, nalezen
+    'w.vanavond': "امروز عصر، امشب", // nieuw, nalezen
+    'w.aanvullen': "پر کردن، تکمیل کردن (دوباره پر کردن چیزی که مصرف شده)", // nieuw, nalezen
+    'w.klaarzetten': "آماده گذاشتن، چیدن (برای کار بعدی)", // nieuw, nalezen
+    's.goingto.1': "چند لحظهٔ دیگر می‌روم قفسه‌ها را پر کنم.", // nieuw, nalezen
+    's.goingto.2': "امروز بعدازظهر پالت‌ها را آماده می‌کنیم.", // nieuw, nalezen
+    's.goingto.3': "امشب می‌خواهی چه کار کنی؟", // nieuw, nalezen
+    'l.nextweek': "فردا و هفتهٔ بعد", // nieuw, nalezen
+    'w.morgenvroeg': "فردا صبح (زود)", // nieuw, nalezen
+    'w.binnenkort': "به‌زودی", // nieuw, nalezen
+    'w.volgendemaand': "ماه بعد", // nieuw, nalezen
+    'w.vanplan': "قصد داشتن، برنامه داشتن («ik ben van plan om ...»: قصد دارم ...)", // nieuw, nalezen
+    'w.inplannen': "در برنامه گذاشتن (کسی را در برنامهٔ کاری گذاشتن)", // nieuw, nalezen
+    'w.verzetten': "جابه‌جا کردن (یک قرار را به وقت دیگری بردن)", // nieuw, nalezen
+    's.nextweek.1': "فردا صبح ساعت شش شروع می‌کنم.", // nieuw, nalezen
+    's.nextweek.2': "قصد دارم یک دوره بگذرانم.", // nieuw, nalezen
+    's.nextweek.3': "می‌توانم وقت قرارم را عوض کنم؟", // nieuw, nalezen
+    'l.compare': "سنگین‌تر، بلندتر، به همان اندازه", // nieuw, nalezen
+    'w.groter': "بزرگ‌تر (از groot: بزرگ)", // nieuw, nalezen
+    'w.kleiner': "کوچک‌تر (از klein: کوچک)", // nieuw, nalezen
+    'w.zwaarder': "سنگین‌تر (از zwaar: سنگین)", // nieuw, nalezen
+    'w.langer': "بلندتر (از lang: بلند)", // nieuw, nalezen
+    'w.sneller': "سریع‌تر (از snel: سریع)", // nieuw, nalezen
+    'w.netzo': "همان‌قدر ... که («net zo groot als»: همان‌قدر بزرگ که)", // nieuw, nalezen
+    's.compare.1': "این کارتن از آن یکی سنگین‌تر است.", // nieuw, nalezen
+    's.compare.2': "یک نردبان بلندتر لازم دارم.", // nieuw, nalezen
+    's.compare.3': "این چرخ دستی همان‌قدر بزرگ است که آن یکی.", // nieuw, nalezen
+    'l.prefer': "ترجیحاً، و بیشتر از همه", // nieuw, nalezen
+    'w.liever': "ترجیحاً («ik werk liever ...»: ترجیح می‌دهم ... کار کنم)", // nieuw, nalezen
+    'w.hetliefst': "بیشتر از همه («ik werk het liefst ...»: بیشتر از همه دوست دارم ... کار کنم)", // nieuw, nalezen
+    'w.voorkeur': "ترجیح (چیزی که بیشتر دوست داری)", // nieuw, nalezen
+    'w.hetzelfde': "همان، یکسان («het is mij hetzelfde»: برایم فرقی نمی‌کند)", // nieuw, nalezen
+    'w.minder': "کمتر", // nieuw, nalezen
+    'w.weekenddienst': "شیفت آخر هفته", // nieuw, nalezen
+    's.prefer.1': "ترجیح می‌دهم صبح کار کنم.", // nieuw, nalezen
+    's.prefer.2': "ترجیحی ندارم. برایم فرقی نمی‌کند.", // nieuw, nalezen
+    's.prefer.3': "ترجیح می‌دهم کمتر شیفت آخر هفته داشته باشم.", // nieuw, nalezen
+    'c.goingto.q': "حالا می‌خواهی چه کار کنی؟", // nieuw, nalezen
+    'c.goingto.a': "اول می‌خواهم استراحت کنم. بعد می‌روم قفسه‌ها را پر کنم.", // nieuw, nalezen
+    'c.nextweek.q': "هفتهٔ بعد هم کار می‌کنی؟", // nieuw, nalezen
+    'c.nextweek.a': "بله. دوشنبه و سه‌شنبه در برنامه هستم.", // nieuw, nalezen
+    'c.compare.q': "کدام نردبان را بردارم؟", // nieuw, nalezen
+    'c.compare.a': "نردبان بزرگ را. از نردبان کوچک بلندتر است.", // nieuw, nalezen
+    'c.prefer.q': "شیفت صبح را می‌خواهی یا شیفت عصر را؟", // nieuw, nalezen
+    'c.prefer.a': "اگر بشود، شیفت صبح را. آن‌وقت به موقع خانه هستم.", // nieuw, nalezen
+    'c.goingto': "بگو کجا می‌روی", // nieuw, nalezen
+    'c.goingto.b': "جایت را ترک می‌کنی، مثلاً برای آوردن وسایل، برای استراحت یا برای رفتن به دستشویی؟ در یک جملهٔ کوتاه به یک همکار یا سرپرستت بگو: «Ik ga even naar het magazijn.». آن‌وقت می‌دانند کجا هستی، و لازم نیست کسی دنبالت بگردد. بیشتر طول می‌کشد؟ بگو کی برمی‌گردی. در شرایط اضطراری، تیم باید بداند چه کسی هنوز داخل است. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.goingto.p': "یک لحظه می‌روم انبار.", // nieuw, nalezen
+    'c.goingto.s': "از انبار کارتن‌های تازه لازم داری. همکارت مشغول تلفن است. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.goingto.o1': "با اشاره خبر می‌دهی، و بعداً به او می‌گویی.", // nieuw, nalezen
+    'c.goingto.o2': "همین‌طور می‌روی: زود برمی‌گردی.", // nieuw, nalezen
+    'c.goingto.o3': "صبر می‌کنی تا تلفنش تمام شود.", // nieuw, nalezen
+    'c.goingto.w': "وقتی تیمت می‌داند کجا هستی، لازم نیست کسی دنبالت بگردد، و در شرایط اضطراری می‌دانند چه کسی کجاست.", // nieuw, nalezen
+    'c.nextweek': "برنامهٔ کاری: نگاهش کن، و به موقع بگو", // nieuw, nalezen
+    'c.nextweek.b': "خیلی از شرکت‌ها برنامهٔ کاری را یک هفته یا بیشتر از قبل می‌چینند. به محض اینکه منتشر شد نگاهش کن، مثلاً در اپ یا روی تابلو، و شیفت‌هایت را در گوشی‌ات بنویس. از الان از یک قرار خبر داری، مثلاً در شهرداری یا پیش دکتر؟ به محض اینکه خبردار شدی به سرپرستت یا برنامه‌ریز بگو، نه یک روز قبل. هرچه زودتر بگویی، پیدا کردن یک نفر دیگر آسان‌تر است. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.nextweek.p': "جمعهٔ هفتهٔ بعد یک قرار دارم.", // nieuw, nalezen
+    'c.nextweek.s': "سه هفتهٔ دیگر در شهرداری قرار داری، وسط شیفتت. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.nextweek.o1': "همین حالا به برنامه‌ریز می‌گویی.", // nieuw, nalezen
+    'c.nextweek.o2': "صبر می‌کنی تا برنامهٔ کاری منتشر شود.", // nieuw, nalezen
+    'c.nextweek.o3': "آن روز زنگ می‌زنی و می‌گویی مریضی.", // nieuw, nalezen
+    'c.nextweek.w': "هرچه برنامه‌ریز زودتر بداند، عوض کردن برنامه یا پیدا کردن یک نفر دیگر آسان‌تر است.", // nieuw, nalezen
+    'c.compare': "خیلی کوتاه یا خیلی سنگین؟ به همان قانع نشو", // nieuw, nalezen
+    'c.compare.b': "وسیلهٔ درست کار را امن‌تر می‌کند: نردبانی که به اندازهٔ کافی بلند است، چرخ دستی‌ای که به اندازهٔ کافی بزرگ است، کارتنی که یک نفر بتواند بلندش کند. چیزی خیلی کوتاه، خیلی کوچک یا خیلی سنگین است؟ به همان قانع نشو. آن را بگو، و یک وسیلهٔ بلندتر، بزرگ‌تر یا سبک‌تر بخواه، یا کمک بخواه. «Het gaat zo ook wel» همان جمله‌ای است که حادثه‌ها با آن اتفاق می‌افتند. وسیلهٔ بهتری نیست؟ به سرپرستت بگو. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.compare.p': "این نردبان خیلی کوتاه است. نردبان بلندتری هست؟", // nieuw, nalezen
+    'c.compare.s': "باید به قفسهٔ بالایی برسی. نردبان اینجا خیلی کوتاه است، و یک نردبان بلندتر در سالن دیگر است. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.compare.o1': "نردبان بلندتر را می‌آوری.", // nieuw, nalezen
+    'c.compare.o2': "روی پلهٔ آخر بالا می‌ایستی.", // nieuw, nalezen
+    'c.compare.o3': "از قفسه‌ها بالا می‌روی.", // nieuw, nalezen
+    'c.compare.w': "روی نردبانی که خیلی کوتاه است خودت را کش می‌دهی، و تعادلت را از دست می‌دهی. رفتن به سالن دیگر چند دقیقه طول می‌کشد؛ خوب شدن بعد از افتادن ممکن است ماه‌ها طول بکشد.", // nieuw, nalezen
+    'c.prefer': "می‌توانی بگویی چه چیزی را ترجیح می‌دهی", // nieuw, nalezen
+    'c.prefer.b': "برنامه‌ریز یا سرپرستت می‌پرسد چه چیزی را ترجیح می‌دهی: صبح یا عصر، کدام کار، کدام روزها؟ آن را بگو، مؤدبانه و با یک دلیل کوتاه: «Ik werk liever vroeg, want ik haal mijn kinderen op.». اینجا مردم انتظار دارند که بگویی: هیچ‌کس نمی‌تواند حدس بزند. همیشه ممکن نیست، اما پرسیدن عادی است و بی‌ادبی نیست. واقعاً برایت فرقی نمی‌کند؟ این را هم بگو: «Het is mij hetzelfde.».", // nieuw, nalezen
+    'c.prefer.p': "اگر بشود، ترجیح می‌دهم صبح زود کار کنم.", // nieuw, nalezen
+    'c.prefer.s': "برنامه‌ریز می‌پرسد: «Wil je vroege of late diensten?». ترجیح می‌دهی صبح کار کنی، اما نمی‌خواهی دردسر درست کنی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.prefer.o1': "مؤدبانه می‌گویی چه چیزی را ترجیح می‌دهی، و چرا.", // nieuw, nalezen
+    'c.prefer.o2': "می‌گویی «Alles is goed»، و بعداً شکایت می‌کنی.", // nieuw, nalezen
+    'c.prefer.o3': "چیزی نمی‌گویی، و امیدواری شیفت صبح بگیری.", // nieuw, nalezen
+    'c.prefer.w': "برنامه‌ریز می‌پرسد چون می‌خواهد بداند. وقتی بگویی، می‌تواند آن را در نظر بگیرد، و تو می‌توانی زندگی‌ات را برنامه‌ریزی کنی.", // nieuw, nalezen
   },
 };
 

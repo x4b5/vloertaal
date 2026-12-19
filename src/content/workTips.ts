@@ -4939,6 +4939,75 @@ const reasonTips: CultureTip[] = [
 const lessonOrder = [doUnit, toolsUnit, dataUnit, ...workUnits].flatMap((u) => u.lessons.map((l) => l.id));
 
 /**
+ * The tips of "Straks en morgen" (u.future, 19 December 2026, src/content/work.ts): say where you are
+ * going, check the rota and tell the planner in time, ask for a longer ladder rather than make do, and
+ * say what you prefer. The company's own way of working (HOUSE_LINE) and a social norm (NONE); no right,
+ * rule of law or amount, so no ⚖️ note. "Here", not "in the Netherlands": the same in Belgium.
+ */
+const futureTips: CultureTip[] = [
+  tipFor(
+    'goingto',
+    '🚶',
+    'Say where you are going',
+    'Do you leave your place, for example to get material, to take a break or to go to the toilet? Tell a colleague or your supervisor in one short sentence: "Ik ga even naar het magazijn." Then they know where you are, and nobody has to look for you. Will it take longer? Say when you will be back. In an emergency, the team must know who is still inside.',
+    ['Ik ga even naar het magazijn.', 'I am just going to the warehouse.'],
+    'You need new boxes from the warehouse. Your colleague is busy on the phone. What do you do?',
+    [
+      'Make a sign, and tell them after.',
+      'Just go: you will be back soon.',
+      'Wait until the call is over.',
+    ],
+    'When your team knows where you are, nobody has to look for you, and in an emergency they know who is where.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'nextweek',
+    '📅',
+    'The rota: check it, and say it in time',
+    'Many companies make the rota (the planning) a week or more ahead. Look at it as soon as it comes out, for example in the app or on the board, and put your shifts in your phone. Do you already know about an appointment, for example at the town hall or the doctor? Tell your supervisor or the planner as soon as you know, not the day before. The earlier you say it, the easier it is to find someone else.',
+    ['Ik heb volgende week vrijdag een afspraak.', 'I have an appointment next Friday.'],
+    'In three weeks you have an appointment at the town hall, during your shift. What do you do?',
+    [
+      'Tell the planner now.',
+      'Wait until the rota comes out.',
+      'Call in sick on that day.',
+    ],
+    'The earlier the planner knows, the easier it is to change the rota or to find someone else.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'compare',
+    '🪜',
+    'Too short or too heavy? Do not make do',
+    'The right tool makes the work safer: a ladder that is long enough, a trolley that is big enough, a box that one person can lift. Is something too short, too small or too heavy? Do not make do. Say it, and ask for a longer, bigger or lighter one, or for help. "Het gaat zo ook wel" is how accidents happen. Is there no better tool? Tell your supervisor.',
+    ['Deze ladder is te kort. Is er een langere?', 'This ladder is too short. Is there a longer one?'],
+    'You must reach the top shelf. The ladder here is too short, and a longer one is in the other hall. What do you do?',
+    [
+      'Fetch the longer ladder.',
+      'Stand on the top step.',
+      'Climb up the shelves.',
+    ],
+    'On a ladder that is too short you stretch, and you lose your balance. Walking to the other hall takes a few minutes; a fall can take months.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'prefer',
+    '⭐',
+    'You may say what you prefer',
+    'Does the planner or your supervisor ask what you prefer: early or late, which task, which days? Say it, politely and with a short reason: "Ik werk liever vroeg, want ik haal mijn kinderen op." Here people expect you to say it: nobody can guess. It is not always possible, but asking is normal and not rude. Do you really not mind? Say that too: "Het is mij hetzelfde."',
+    ['Ik werk liever vroeg, als dat kan.', 'I would rather work early, if possible.'],
+    'The planner asks: "Wil je vroege of late diensten?" You would rather work early, but you do not want to be difficult. What do you do?',
+    [
+      'Say politely what you prefer, and why.',
+      'Say "Alles is goed", and complain later.',
+      'Say nothing, and hope for early shifts.',
+    ],
+    'The planner asks because they want to know. When you say it, they can take it into account, and you can plan your life.',
+    NONE,
+  ),
+];
+
+/**
  * The tips of "Klanten helpen" (u.customers, 4 December 2026, src/content/work.ts): a visitor asks
  * you the way, no promises you are not sure of, a customer who complains, and working in a
  * customer's home. Social norms (NONE) and the company's own way of working (HOUSE_LINE); no right,
@@ -5538,7 +5607,7 @@ const foodintakeStockTips: CultureTip[] = [
 ];
 
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips].sort(
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

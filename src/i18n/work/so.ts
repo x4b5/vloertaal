@@ -6124,6 +6124,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "Maro ku tirtir.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "Uri si aad u ogaato waxa uu yahay.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "Ma taqaannid waxa uu yahay. Dad tababar iyo qalab ku habboon leh ayaa nadiifiya.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'u.future': "Hadhow iyo berri", // nieuw, nalezen
+    'l.goingto': "Maxaad samayn doontaa?", // nieuw, nalezen
+    'w.gaan': "tegid; marka fal kale la socdo: samayn doonid (“ik ga werken”: waan shaqayn doonaa)", // nieuw, nalezen
+    'w.zometeen': "wax yar kadib, dhawaan", // nieuw, nalezen
+    'w.vanmiddag': "galabta maanta", // nieuw, nalezen
+    'w.vanavond': "caawa, fiidka maanta", // nieuw, nalezen
+    'w.aanvullen': "dib u buuxin (buuxin waxa la isticmaalay)", // nieuw, nalezen
+    'w.klaarzetten': "diyaarin, meel dhigid (shaqada xigta loogu talagalay)", // nieuw, nalezen
+    's.goingto.1': "Wax yar kadib waxaan dib u buuxin doonaa khaanadaha.", // nieuw, nalezen
+    's.goingto.2': "Galabta waxaynu diyaarin doonnaa baaletooyinka.", // nieuw, nalezen
+    's.goingto.3': "Maxaad samayn doontaa caawa?", // nieuw, nalezen
+    'l.nextweek': "Berri iyo toddobaadka soo socda", // nieuw, nalezen
+    'w.morgenvroeg': "berri subax (goor hore)", // nieuw, nalezen
+    'w.binnenkort': "dhawaan", // nieuw, nalezen
+    'w.volgendemaand': "bisha soo socota", // nieuw, nalezen
+    'w.vanplan': "qorshaysi, ku talo jirid (“ik ben van plan om ...”: waxaan qorsheynayaa inaan ...)", // nieuw, nalezen
+    'w.inplannen': "jadwalka gelin (qof ku qorid jadwalka shaqada)", // nieuw, nalezen
+    'w.verzetten': "beddelid (ballan u wareejin waqti kale)", // nieuw, nalezen
+    's.nextweek.1': "Berri subax waxaan bilaabayaa saacadda 6:00.", // nieuw, nalezen
+    's.nextweek.2': "Waxaan qorsheynayaa inaan koorso qaato.", // nieuw, nalezen
+    's.nextweek.3': "Ballantayda ma u wareejin karaa waqti kale?", // nieuw, nalezen
+    'l.compare': "Ka culus, ka dheer, isku weyn", // nieuw, nalezen
+    'w.groter': "ka weyn (ka yimid groot: weyn)", // nieuw, nalezen
+    'w.kleiner': "ka yar (ka yimid klein: yar)", // nieuw, nalezen
+    'w.zwaarder': "ka culus (ka yimid zwaar: culus)", // nieuw, nalezen
+    'w.langer': "ka dheer (ka yimid lang: dheer)", // nieuw, nalezen
+    'w.sneller': "ka dhaqso badan (ka yimid snel: dhaqso)", // nieuw, nalezen
+    'w.netzo': "la ..., isku ... (“net zo groot als”: la weyn, isku weyn)", // nieuw, nalezen
+    's.compare.1': "Sanduuqan wuu ka culus yahay kaas.", // nieuw, nalezen
+    's.compare.2': "Waxaan u baahanahay jaranjaro ka dheer.", // nieuw, nalezen
+    's.compare.3': "Gaarigan wuxuu la weyn yahay kaas.", // nieuw, nalezen
+    'l.prefer': "Ka jecel, iyo ugu jecel", // nieuw, nalezen
+    'w.liever': "ka jecel, doorbid (“ik werk liever ...”: waxaan doorbidaa inaan shaqeeyo ...)", // nieuw, nalezen
+    'w.hetliefst': "ugu jecel (“ik werk het liefst ...”: waxaan ugu jeclahay inaan shaqeeyo ...)", // nieuw, nalezen
+    'w.voorkeur': "doorbidka (waxa aad ka jeceshahay)", // nieuw, nalezen
+    'w.hetzelfde': "isku mid (“het is mij hetzelfde”: isku mid ayay ila tahay)", // nieuw, nalezen
+    'w.minder': "ka yar, ka tiro yar", // nieuw, nalezen
+    'w.weekenddienst': "shiftiga dhammaadka toddobaadka", // nieuw, nalezen
+    's.prefer.1': "Waxaan doorbidaa inaan subaxda shaqeeyo.", // nieuw, nalezen
+    's.prefer.2': "Wax aan doorbido ma jiro. Isku mid ayay ila tahay.", // nieuw, nalezen
+    's.prefer.3': "Waxaan doorbidaa in shiftiyada dhammaadka toddobaadku iga yaraadaan.", // nieuw, nalezen
+    'c.goingto.q': "Maxaad hadda samayn doontaa?", // nieuw, nalezen
+    'c.goingto.a': "Marka hore waxaan qaadan doonaa nasasho. Kadib waxaan dib u buuxin doonaa.", // nieuw, nalezen
+    'c.nextweek.q': "Toddobaadka soo socdana ma shaqaynaysaa?", // nieuw, nalezen
+    'c.nextweek.a': "Haa. Jadwalka waxaa la igu qoray Isniinta iyo Talaadada.", // nieuw, nalezen
+    'c.compare.q': "Jaranjarada keebaan qaataa?", // nieuw, nalezen
+    'c.compare.a': "Tan weyn. Way ka dheer tahay tan yar.", // nieuw, nalezen
+    'c.prefer.q': "Ma rabtaa shiftiga hore mise shiftiga dambe?", // nieuw, nalezen
+    'c.prefer.a': "Kan hore, haddii ay suurtagal tahay. Markaas waqtigii ayaan guriga gaadhaa.", // nieuw, nalezen
+    'c.goingto': "Sheeg meesha aad u socoto", // nieuw, nalezen
+    'c.goingto.b': "Ma ka tagaysaa meeshaada, tusaale ahaan si aad alaab u soo qaadato, nasasho u qaadato ama musqusha u aado? U sheeg saaxiib shaqo ama madaxaaga hal jumlad oo gaaban: “Ik ga even naar het magazijn.” Markaas way ogaanayaan meesha aad joogto, qofna kuma raadin doono. Ma waqti dheer bay qaadanaysaa? Sheeg goorta aad soo noqon doonto. Marka ay xaalad degdeg ah jirto, kooxdu waa inay ogaato cidda weli gudaha joogta. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.goingto.p': "Wax yar ayaan bakhaarka u tagayaa.", // nieuw, nalezen
+    'c.goingto.s': "Waxaad u baahan tahay kartoonno cusub oo bakhaarka ku jira. Saaxiibkaa shaqada ayaa taleefanka ku mashquulsan. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.goingto.o1': "Calaamad u samee, oo kadib u sheeg.", // nieuw, nalezen
+    'c.goingto.o2': "Iska tag uun: dhawaan ayaad soo noqonaysaa.", // nieuw, nalezen
+    'c.goingto.o3': "Sug ilaa wicitaanku dhammaado.", // nieuw, nalezen
+    'c.goingto.w': "Marka kooxdaadu ogtahay meesha aad joogto, qofna kuma raadin doono, xaalad degdeg ahna waxay ogaanayaan cidda meel walba joogta.", // nieuw, nalezen
+    'c.nextweek': "Jadwalka: eeg, oo waqtigeeda sheeg", // nieuw, nalezen
+    'c.nextweek.b': "Shirkado badan waxay sameeyaan jadwalka shaqada (qorshaynta) toddobaad ama ka badan ka hor. Eeg isla marka uu soo baxo, tusaale ahaan app-ka ama looxa, oo shiftiyadaada ku qor taleefankaaga. Ma horey u ogtahay ballan, tusaale ahaan xafiiska dowladda hoose ama dhakhtarka? U sheeg madaxaaga ama qorsheeyaha isla marka aad ogaato, ee ha sugin maalinta ka horraysa. Inta aad goor hore sheegto, ayay sii fududaanaysaa in qof kale la helo. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.nextweek.p': "Toddobaadka soo socda Jimcaha ballan ayaan leeyahay.", // nieuw, nalezen
+    'c.nextweek.s': "Saddex toddobaad kadib ballan ayaad ku leedahay xafiiska dowladda hoose, inta uu shiftigaagu socdo. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.nextweek.o1': "Hadda u sheeg qorsheeyaha.", // nieuw, nalezen
+    'c.nextweek.o2': "Sug ilaa jadwalku soo baxo.", // nieuw, nalezen
+    'c.nextweek.o3': "Maalintaas sheeg inaad xanuunsan tahay.", // nieuw, nalezen
+    'c.nextweek.w': "Inta qorsheeyuhu goor hore ogaado, ayay sii fududaanaysaa in jadwalka la beddelo ama qof kale la helo.", // nieuw, nalezen
+    'c.compare': "Aad u gaaban ama aad u culus? Ha ku qancin", // nieuw, nalezen
+    'c.compare.b': "Qalabka saxda ahi shaqada ayuu ka dhigaa mid ammaan badan: jaranjaro dherer ku filan leh, gaari weynaan ku filan leh, sanduuq uu hal qof qaadi karo. Wax ma aad u gaaban yihiin, aad u yar yihiin ama aad u culus yihiin? Ha ku qancin. Sheeg, oo weydiiso mid ka dheer, ka weyn ama ka fudud, ama caawimo. “Het gaat zo ook wel” waa sida shilalku u dhacaan. Qalab ka wanaagsan ma jiro? U sheeg madaxaaga. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.compare.p': "Jaranjaradan way gaaban tahay. Mid ka dheer ma jiraa?", // nieuw, nalezen
+    'c.compare.s': "Waa inaad gaadhaa khaanadda ugu sarreysa. Jaranjarada halkan taal way gaaban tahay, mid ka dheerna waxay ku taal hoolka kale. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.compare.o1': "Soo qaado jaranjarada ka dheer.", // nieuw, nalezen
+    'c.compare.o2': "Ku istaag tallaabada ugu sarreysa.", // nieuw, nalezen
+    'c.compare.o3': "Khaanadaha kor u fuul.", // nieuw, nalezen
+    'c.compare.w': "Jaranjaro aad u gaaban korkeeda waad isku fidisaa, oo dheelitirkaaga ayaad lumisaa. U socodka hoolka kale wuxuu qaataa dhowr daqiiqo; dhicitaanna wuxuu qaadan karaa bilo.", // nieuw, nalezen
+    'c.prefer': "Waad sheegi kartaa waxa aad doorbidayso", // nieuw, nalezen
+    'c.prefer.b': "Qorsheeyaha ama madaxaagu ma ku weydiiyaan waxa aad doorbidayso: hore ama dambe, hawshee, maalmahee? Sheeg, si edeb leh oo sabab gaaban leh: “Ik werk liever vroeg, want ik haal mijn kinderen op.” Halkan dadku waxay filayaan inaad sheegto: qofna ma qiyaasi karo. Mar walba suurtagal ma aha, laakiin weydiintu waa caadi, mana aha edeb darro. Runtii isku mid ma kuula tahay? Taasna sheeg: “Het is mij hetzelfde.”", // nieuw, nalezen
+    'c.prefer.p': "Waxaan doorbidaa inaan goor hore shaqeeyo, haddii ay suurtagal tahay.", // nieuw, nalezen
+    'c.prefer.s': "Qorsheeyaha ayaa weydiiya: “Wil je vroege of late diensten?” Waxaad doorbidaysaa inaad goor hore shaqeyso, laakiin ma rabtid inaad dhib keento. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.prefer.o1': "Si edeb leh u sheeg waxa aad doorbidayso, iyo sababta.", // nieuw, nalezen
+    'c.prefer.o2': "Dheh “Alles is goed”, oo goor dambe ka caban.", // nieuw, nalezen
+    'c.prefer.o3': "Waxba ha odhan, oo rajee shiftiyo hore.", // nieuw, nalezen
+    'c.prefer.w': "Qorsheeyuhu wuxuu weydiiyaa sababtoo ah wuxuu doonayaa inuu ogaado. Markaad sheegto, wuu tixgelin karaa, adiguna waad qorsheyn kartaa noloshaada.", // nieuw, nalezen
   },
 };
 

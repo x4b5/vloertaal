@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "ክንደይ ሕቶ: እቲ ቁጽሪ፡ ምስቲ ዝርዝር ዘሎ ፍልልይ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "ስለምንታይ እቲ ትእዛዝ ክፉት ከም ዘሎ ሕቶ: እንታይ ከም ዝሓለፈ፡ ስለምንታይ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "ብዛዕባ ምንጣብ ዜና: ኣይትንከፍን፡ ብቕጽበት ድማ ይሕበር።", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "ሕጂ እንታይ ይግበር ሕቶ: ቅድም ዕረፍቲ፡ ድሕሪኡ እቲ ዝቕጽል ዕማም።", // nieuw, nalezen
+    'c.nextweek.a.why': "ዝመጽእ ሰሙን ስራሕ ድዩ ሕቶ: እወ፡ ኣየኖት መዓልታት ድማ።", // nieuw, nalezen
+    'c.compare.a.why': "ኣየናይ መሳልል ሕቶ: እቲ ዓቢ፡ ስለምንታይ ድማ።", // nieuw, nalezen
+    'c.prefer.a.why': "ኣየናይ ፈረቓ ሕቶ: እቲ ዝምረጽ፡ ስለምንታይ ድማ።", // nieuw, nalezen
   },
 };
 

@@ -62,6 +62,8 @@ export const relatedUnits: Record<string, [string, string]> = {
   'u.finish': ['u.teamwork', 'u.clean'],
   // Wat is er gebeurd? (4 December 2026): finishing your work, and calling in sick.
   'u.past': ['u.finish', 'u.sick'],
+  // Straks en morgen (19 December 2026): working hours and the rota, and finishing your work.
+  'u.future': ['u.time', 'u.finish'],
   // Waarom? Een reden geven (4 December 2026): talking at work, and safety.
   'u.reason': ['u.communicate', 'u.safety'],
   // Klanten helpen (4 December 2026): talking at work, and the shop.
@@ -210,6 +212,8 @@ const relatedWords: Record<string, string[]> = {
   'u.process': ['w.storing', 'w.ploegleider'],
   // Wat is er gebeurd?: not yet and the doctor (in its sentences and chat).
   'u.past': ['w.nogniet', 'w.dokter'],
+  // Straks en morgen: the ladder and the appointment (in its sentences, chat and tips).
+  'u.future': ['w.ladder', 'w.afspraak'],
   // Waarom? Een reden geven: the reason and slippery (in its tip and sentences).
   'u.reason': ['w.reden', 'w.glad'],
   // Klanten helpen: the customer and the complaint (in its sentences and tips).

@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Cineva te întreabă câte sunt: numărul, și diferența față de listă.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Cineva te întreabă de ce comanda e deschisă: ce ai sărit, și de ce.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Ți se spune de o scurgere: nu atingi, și anunți imediat.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Te întreabă ce faci acum: întâi pauza, apoi sarcina următoare.", // nieuw, nalezen
+    'c.nextweek.a.why': "Te întreabă dacă lucrezi săptămâna viitoare: da, și în ce zile.", // nieuw, nalezen
+    'c.compare.a.why': "Te întreabă ce scară: cea mare, și de ce.", // nieuw, nalezen
+    'c.prefer.a.why': "Te întreabă ce tură: ce preferi, și de ce.", // nieuw, nalezen
   },
 };
 

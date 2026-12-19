@@ -428,6 +428,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Kaç tane olduğu soruluyor: sayı ve listeyle fark.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Siparişin neden açık olduğu soruluyor: neyi atladığın ve neden.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Bir sızıntı söyleniyor: dokunma ve hemen bildir.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Şimdi ne yapacağın soruluyor: önce mola, sonra sıradaki iş.", // nieuw, nalezen
+    'c.nextweek.a.why': "Gelecek hafta çalışıp çalışmadığın soruluyor: evet, ve hangi günler.", // nieuw, nalezen
+    'c.compare.a.why': "Hangi merdiven soruluyor: büyüğü ve nedeni.", // nieuw, nalezen
+    'c.prefer.a.why': "Hangi vardiya soruluyor: neyi tercih ettiğin ve nedeni.", // nieuw, nalezen
   },
 };
 

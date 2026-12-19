@@ -435,4 +435,9 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.stockcount.a.why': 'De vraag is hoeveel: het aantal, en het verschil met de lijst.',
   'c.handscanner.a.why': 'De vraag is waarom de order openstaat: wat je oversloeg, en waarom.',
   'c.freezer.a.why': 'Er lekt iets: niet aanraken, en meteen melden.',
+  // "Straks en morgen" (u.future, 19 December 2026). New, to be read through.
+  'c.goingto.a.why': 'Gevraagd wat je nu doet: eerst pauze, dan de volgende taak.',
+  'c.nextweek.a.why': 'Gevraagd of je volgende week werkt: ja, en op welke dagen.',
+  'c.compare.a.why': 'Gevraagd welke ladder: de grote, en waarom.',
+  'c.prefer.a.why': 'Gevraagd welke dienst: wat je liever wilt, en waarom.',
 };

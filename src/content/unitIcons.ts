@@ -100,6 +100,7 @@ export const unitIcons: Record<string, string> = {
   'u.process': 'w.controlekamer',
   // Wat is er gebeurd? (4 December 2026): the broken glass.
   'u.past': 'w.gebroken',
+  'u.future': 'w.inplannen',
   // Waarom? Een reden geven (4 December 2026): the light bulb of "snappen".
   'u.reason': 'w.snappen',
   'u.customers': 'w.wegwijzen',

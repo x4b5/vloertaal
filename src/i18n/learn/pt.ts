@@ -427,6 +427,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Perguntam quantas: o número, e a diferença com a lista.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Perguntam porque é que a encomenda está aberta: o que saltaste, e porquê.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Falam de uma fuga: não tocar, e avisar logo.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Perguntam o que fazes agora: primeiro uma pausa, depois a tarefa seguinte.", // nieuw, nalezen
+    'c.nextweek.a.why': "Perguntam se trabalhas na próxima semana: sim, e em que dias.", // nieuw, nalezen
+    'c.compare.a.why': "Perguntam que escadote: o grande, e porquê.", // nieuw, nalezen
+    'c.prefer.a.why': "Perguntam que turno: o que preferes, e porquê.", // nieuw, nalezen
   },
 };
 

@@ -6124,6 +6124,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "Wisch es mit einem Tuch auf.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "Riech daran, um herauszufinden, was es ist.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "Du weißt nicht, was es ist. Leute mit der Ausbildung und der richtigen Ausrüstung machen es sauber.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'u.future': "Später und morgen", // nieuw, nalezen
+    'l.goingto': "Was wirst du machen?", // nieuw, nalezen
+    'w.gaan': "gehen; mit einem anderen Verb: etwas tun werden („ik ga werken“: ich werde arbeiten)", // nieuw, nalezen
+    'w.zometeen': "gleich, sehr bald", // nieuw, nalezen
+    'w.vanmiddag': "heute Nachmittag", // nieuw, nalezen
+    'w.vanavond': "heute Abend", // nieuw, nalezen
+    'w.aanvullen': "auffüllen (nachfüllen, was verbraucht wurde)", // nieuw, nalezen
+    'w.klaarzetten': "bereitstellen, hinstellen (für die nächste Arbeit)", // nieuw, nalezen
+    's.goingto.1': "Ich werde gleich die Regale auffüllen.", // nieuw, nalezen
+    's.goingto.2': "Heute Nachmittag werden wir die Paletten bereitstellen.", // nieuw, nalezen
+    's.goingto.3': "Was wirst du heute Abend machen?", // nieuw, nalezen
+    'l.nextweek': "Morgen und nächste Woche", // nieuw, nalezen
+    'w.morgenvroeg': "morgen früh", // nieuw, nalezen
+    'w.binnenkort': "bald", // nieuw, nalezen
+    'w.volgendemaand': "nächsten Monat", // nieuw, nalezen
+    'w.vanplan': "vorhaben, planen („ik ben van plan om ...“: ich habe vor, ... zu ...)", // nieuw, nalezen
+    'w.inplannen': "einplanen (jemanden in den Dienstplan eintragen)", // nieuw, nalezen
+    'w.verzetten': "verschieben (einen Termin auf eine andere Zeit)", // nieuw, nalezen
+    's.nextweek.1': "Morgen früh fange ich um sechs Uhr an.", // nieuw, nalezen
+    's.nextweek.2': "Ich habe vor, einen Kurs zu machen.", // nieuw, nalezen
+    's.nextweek.3': "Kann ich meinen Termin verschieben?", // nieuw, nalezen
+    'l.compare': "Schwerer, länger, genauso groß", // nieuw, nalezen
+    'w.groter': "größer (von groot: groß)", // nieuw, nalezen
+    'w.kleiner': "kleiner (von klein: klein)", // nieuw, nalezen
+    'w.zwaarder': "schwerer (von zwaar: schwer)", // nieuw, nalezen
+    'w.langer': "länger (von lang: lang)", // nieuw, nalezen
+    'w.sneller': "schneller (von snel: schnell)", // nieuw, nalezen
+    'w.netzo': "genauso ... wie („net zo groot als“: genauso groß wie)", // nieuw, nalezen
+    's.compare.1': "Dieser Karton ist schwerer als der da.", // nieuw, nalezen
+    's.compare.2': "Ich brauche eine längere Leiter.", // nieuw, nalezen
+    's.compare.3': "Dieser Wagen ist genauso groß wie der da.", // nieuw, nalezen
+    'l.prefer': "Lieber, und am liebsten", // nieuw, nalezen
+    'w.liever': "lieber („ik werk liever ...“: ich arbeite lieber ...)", // nieuw, nalezen
+    'w.hetliefst': "am liebsten („ik werk het liefst ...“: ich arbeite am liebsten ...)", // nieuw, nalezen
+    'w.voorkeur': "der Wunsch, die Vorliebe (was dir lieber ist)", // nieuw, nalezen
+    'w.hetzelfde': "dasselbe, das Gleiche („het is mij hetzelfde“: das ist mir egal)", // nieuw, nalezen
+    'w.minder': "weniger", // nieuw, nalezen
+    'w.weekenddienst': "die Wochenendschicht", // nieuw, nalezen
+    's.prefer.1': "Ich arbeite lieber morgens.", // nieuw, nalezen
+    's.prefer.2': "Ich habe keinen besonderen Wunsch. Es ist mir egal.", // nieuw, nalezen
+    's.prefer.3': "Ich hätte lieber weniger Wochenendschichten.", // nieuw, nalezen
+    'c.goingto.q': "Was wirst du jetzt machen?", // nieuw, nalezen
+    'c.goingto.a': "Zuerst werde ich Pause machen. Danach werde ich die Regale auffüllen.", // nieuw, nalezen
+    'c.nextweek.q': "Arbeitest du nächste Woche auch?", // nieuw, nalezen
+    'c.nextweek.a': "Ja. Ich bin am Montag und Dienstag eingeplant.", // nieuw, nalezen
+    'c.compare.q': "Welche Leiter soll ich nehmen?", // nieuw, nalezen
+    'c.compare.a': "Die große. Sie ist länger als die kleine.", // nieuw, nalezen
+    'c.prefer.q': "Willst du die Frühschicht oder die Spätschicht?", // nieuw, nalezen
+    'c.prefer.a': "Am liebsten die Frühschicht, wenn es geht. Dann bin ich rechtzeitig zu Hause.", // nieuw, nalezen
+    'c.goingto': "Sag, wohin du gehst", // nieuw, nalezen
+    'c.goingto.b': "Verlässt du deinen Platz, zum Beispiel um Material zu holen, Pause zu machen oder auf die Toilette zu gehen? Sag es einem Kollegen oder deinem Vorgesetzten in einem kurzen Satz: „Ik ga even naar het magazijn.“ Dann wissen sie, wo du bist, und niemand muss dich suchen. Dauert es länger? Sag, wann du zurück bist. Im Notfall muss das Team wissen, wer noch drinnen ist. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.goingto.p': "Ich gehe kurz ins Lager.", // nieuw, nalezen
+    'c.goingto.s': "Du brauchst neue Kartons aus dem Lager. Dein Kollege telefoniert gerade. Was machst du?", // nieuw, nalezen
+    'c.goingto.o1': "Gib ein Zeichen, und sag es ihm danach.", // nieuw, nalezen
+    'c.goingto.o2': "Geh einfach: Du bist ja gleich zurück.", // nieuw, nalezen
+    'c.goingto.o3': "Warte, bis das Gespräch vorbei ist.", // nieuw, nalezen
+    'c.goingto.w': "Wenn dein Team weiß, wo du bist, muss niemand dich suchen, und im Notfall weiß es, wer wo ist.", // nieuw, nalezen
+    'c.nextweek': "Der Dienstplan: schau nach, und sag es rechtzeitig", // nieuw, nalezen
+    'c.nextweek.b': "Viele Firmen machen den Dienstplan (die Planung) eine Woche oder länger im Voraus. Schau ihn an, sobald er da ist, zum Beispiel in der App oder am Brett, und trag deine Schichten in dein Handy ein. Weißt du schon von einem Termin, zum Beispiel im Rathaus oder beim Arzt? Sag es deinem Vorgesetzten oder dem Planer, sobald du es weißt, nicht erst am Tag davor. Je früher du es sagst, desto leichter findet man jemand anderen. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.nextweek.p': "Ich habe nächsten Freitag einen Termin.", // nieuw, nalezen
+    'c.nextweek.s': "In drei Wochen hast du einen Termin im Rathaus, während deiner Schicht. Was machst du?", // nieuw, nalezen
+    'c.nextweek.o1': "Sag es dem Planer jetzt.", // nieuw, nalezen
+    'c.nextweek.o2': "Warte, bis der Dienstplan da ist.", // nieuw, nalezen
+    'c.nextweek.o3': "Melde dich an dem Tag krank.", // nieuw, nalezen
+    'c.nextweek.w': "Je früher der Planer es weiß, desto leichter kann er den Dienstplan ändern oder jemand anderen finden.", // nieuw, nalezen
+    'c.compare': "Zu kurz oder zu schwer? Nicht improvisieren", // nieuw, nalezen
+    'c.compare.b': "Das richtige Werkzeug macht die Arbeit sicherer: eine Leiter, die lang genug ist, ein Wagen, der groß genug ist, ein Karton, den eine Person heben kann. Ist etwas zu kurz, zu klein oder zu schwer? Mach nicht einfach trotzdem weiter. Sag es, und frag nach etwas Längerem, Größerem oder Leichterem, oder nach Hilfe. Mit „Het gaat zo ook wel“ passieren Unfälle. Gibt es kein besseres Werkzeug? Sag es deinem Vorgesetzten. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.compare.p': "Diese Leiter ist zu kurz. Gibt es eine längere?", // nieuw, nalezen
+    'c.compare.s': "Du musst an das oberste Regal kommen. Die Leiter hier ist zu kurz, und eine längere steht in der anderen Halle. Was machst du?", // nieuw, nalezen
+    'c.compare.o1': "Hol die längere Leiter.", // nieuw, nalezen
+    'c.compare.o2': "Stell dich auf die oberste Stufe.", // nieuw, nalezen
+    'c.compare.o3': "Klettere an den Regalen hoch.", // nieuw, nalezen
+    'c.compare.w': "Auf einer zu kurzen Leiter streckst du dich, und du verlierst das Gleichgewicht. Der Weg zur anderen Halle dauert ein paar Minuten; ein Sturz kann Monate kosten.", // nieuw, nalezen
+    'c.prefer': "Du darfst sagen, was du lieber willst", // nieuw, nalezen
+    'c.prefer.b': "Fragt der Planer oder dein Vorgesetzter, was du lieber willst: früh oder spät, welche Aufgabe, welche Tage? Sag es, höflich und mit einem kurzen Grund: „Ik werk liever vroeg, want ik haal mijn kinderen op.“ Hier erwartet man, dass du es sagst: Niemand kann es erraten. Es geht nicht immer, aber fragen ist normal und nicht unhöflich. Ist es dir wirklich egal? Sag auch das: „Het is mij hetzelfde.“", // nieuw, nalezen
+    'c.prefer.p': "Ich arbeite lieber früh, wenn es geht.", // nieuw, nalezen
+    'c.prefer.s': "Der Planer fragt: „Wil je vroege of late diensten?“ Du arbeitest lieber früh, aber du willst nicht schwierig sein. Was machst du?", // nieuw, nalezen
+    'c.prefer.o1': "Sag höflich, was du lieber willst, und warum.", // nieuw, nalezen
+    'c.prefer.o2': "Sag „Alles is goed“, und beschwer dich später.", // nieuw, nalezen
+    'c.prefer.o3': "Sag nichts, und hoffe auf Frühschichten.", // nieuw, nalezen
+    'c.prefer.w': "Der Planer fragt, weil er es wissen will. Wenn du es sagst, kann er es berücksichtigen, und du kannst dein Leben planen.", // nieuw, nalezen
   },
 };
 

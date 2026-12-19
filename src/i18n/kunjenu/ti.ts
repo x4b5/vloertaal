@@ -225,6 +225,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "ማሽን ቅድም ክጠፍእ ከም ዘለዎ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "እቲ ክዝና ቅኑዕ ከም ዘይኮነ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "መልእኽቲ ጌጋ እንታይ ማለት ምዃኑ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'kjn.u.future.1': "ደሓር እንታይ ከም ዝገብር ክነግር እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.future.2': "እንታይ ክገብር ከም ዝመርጽ ክነግር እኽእል እየ።", // nieuw, nalezen
   },
 };
 

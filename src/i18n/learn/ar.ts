@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "السؤال كم: العدد، والفرق مع القائمة.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "السؤال لماذا الطلبية مفتوحة: ما الذي تمّ تخطّيه، ولماذا.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "خبر عن تسرّب: لا لمس، والتبليغ فوراً.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "السؤال ماذا الآن: استراحة أولاً، ثم المهمّة التالية.", // nieuw, nalezen
+    'c.nextweek.a.why': "السؤال عن العمل الأسبوع القادم: نعم، وأيّ أيام.", // nieuw, nalezen
+    'c.compare.a.why': "السؤال أيّ سلّم: الكبير، ولماذا.", // nieuw, nalezen
+    'c.prefer.a.why': "السؤال أيّ نوبة: المفضّلة، ولماذا.", // nieuw, nalezen
   },
 };
 

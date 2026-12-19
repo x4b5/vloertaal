@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Питат те колко: числото и разликата със списъка.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Питат те защо поръчката е отворена: какво пропусна и защо.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'c.freezer.a.why': "Казват ти за теч: не пипай и веднага съобщи.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Питат какво правиш сега: първо почивка, после следващата задача.", // nieuw, nalezen
+    'c.nextweek.a.why': "Питат дали работиш следващата седмица: да, и в кои дни.", // nieuw, nalezen
+    'c.compare.a.why': "Питат коя стълба: голямата, и защо.", // nieuw, nalezen
+    'c.prefer.a.why': "Питат коя смяна: какво предпочиташ, и защо.", // nieuw, nalezen
   },
 };
 

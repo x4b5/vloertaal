@@ -222,6 +222,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "Waxaan odhan karaa in mashiin marka hore la damiyo.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "Waxaan odhan karaa in kaydku aanu sax ahayn.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "Waxaan weydiin karaa waxa fariinta khaladku ka dhigan tahay.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'kjn.u.future.1': "Waan sheegi karaa waxa aan hadhow samayn doono.", // nieuw, nalezen
+    'kjn.u.future.2': "Waan sheegi karaa waxa aan doorbido.", // nieuw, nalezen
   },
 };
 export default t;

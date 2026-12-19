@@ -6125,6 +6125,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "Bir bezle silersin.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "Ne olduğunu anlamak için koklarsın.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "Ne olduğunu bilmiyorsun. Eğitimi ve doğru ekipmanı olan kişiler temizler.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'u.future': "Birazdan ve yarın", // nieuw, nalezen
+    'l.goingto': "Ne yapacaksın?", // nieuw, nalezen
+    'w.gaan': "gitmek; başka bir fiille: -ecek, -acak (“ik ga werken”: çalışacağım)", // nieuw, nalezen
+    'w.zometeen': "birazdan, az sonra", // nieuw, nalezen
+    'w.vanmiddag': "bugün öğleden sonra", // nieuw, nalezen
+    'w.vanavond': "bu akşam", // nieuw, nalezen
+    'w.aanvullen': "doldurmak, tamamlamak (kullanılanı yeniden doldurmak)", // nieuw, nalezen
+    'w.klaarzetten': "hazır koymak, hazırlamak (sonraki iş için)", // nieuw, nalezen
+    's.goingto.1': "Birazdan rafları dolduracağım.", // nieuw, nalezen
+    's.goingto.2': "Bugün öğleden sonra paletleri hazırlayacağız.", // nieuw, nalezen
+    's.goingto.3': "Bu akşam ne yapacaksın?", // nieuw, nalezen
+    'l.nextweek': "Yarın ve gelecek hafta", // nieuw, nalezen
+    'w.morgenvroeg': "yarın sabah (erkenden)", // nieuw, nalezen
+    'w.binnenkort': "yakında", // nieuw, nalezen
+    'w.volgendemaand': "gelecek ay", // nieuw, nalezen
+    'w.vanplan': "niyetinde olmak, planlamak (“ik ben van plan om ...”: ... planlıyorum)", // nieuw, nalezen
+    'w.inplannen': "plana koymak (birini çalışma planına yazmak)", // nieuw, nalezen
+    'w.verzetten': "değiştirmek (bir randevuyu başka bir zamana almak)", // nieuw, nalezen
+    's.nextweek.1': "Yarın sabah saat altıda başlıyorum.", // nieuw, nalezen
+    's.nextweek.2': "Bir kursa gitmeyi planlıyorum.", // nieuw, nalezen
+    's.nextweek.3': "Randevumu başka bir zamana alabilir miyim?", // nieuw, nalezen
+    'l.compare': "Daha ağır, daha uzun, aynı büyüklükte", // nieuw, nalezen
+    'w.groter': "daha büyük (groot kelimesinden: büyük)", // nieuw, nalezen
+    'w.kleiner': "daha küçük (klein kelimesinden: küçük)", // nieuw, nalezen
+    'w.zwaarder': "daha ağır (zwaar kelimesinden: ağır)", // nieuw, nalezen
+    'w.langer': "daha uzun (lang kelimesinden: uzun)", // nieuw, nalezen
+    'w.sneller': "daha hızlı (snel kelimesinden: hızlı)", // nieuw, nalezen
+    'w.netzo': "tam ... kadar (“net zo groot als”: tam ... kadar büyük)", // nieuw, nalezen
+    's.compare.1': "Bu koli şundan daha ağır.", // nieuw, nalezen
+    's.compare.2': "Daha uzun bir merdivene ihtiyacım var.", // nieuw, nalezen
+    's.compare.3': "Bu araba tam şunun kadar büyük.", // nieuw, nalezen
+    'l.prefer': "Tercihen ve en çok", // nieuw, nalezen
+    'w.liever': "tercihen, daha çok (“ik werk liever ...”: ... çalışmayı tercih ederim)", // nieuw, nalezen
+    'w.hetliefst': "en çok (“ik werk het liefst ...”: en çok ... çalışmayı severim)", // nieuw, nalezen
+    'w.voorkeur': "tercih (daha çok sevdiğin)", // nieuw, nalezen
+    'w.hetzelfde': "aynı (“het is mij hetzelfde”: benim için fark etmez)", // nieuw, nalezen
+    'w.minder': "daha az", // nieuw, nalezen
+    'w.weekenddienst': "hafta sonu vardiyası", // nieuw, nalezen
+    's.prefer.1': "Sabahları çalışmayı tercih ederim.", // nieuw, nalezen
+    's.prefer.2': "Bir tercihim yok. Benim için fark etmez.", // nieuw, nalezen
+    's.prefer.3': "Tercihen daha az hafta sonu vardiyası istiyorum.", // nieuw, nalezen
+    'c.goingto.q': "Şimdi ne yapacaksın?", // nieuw, nalezen
+    'c.goingto.a': "Önce mola vereceğim. Sonra rafları dolduracağım.", // nieuw, nalezen
+    'c.nextweek.q': "Gelecek hafta da çalışıyor musun?", // nieuw, nalezen
+    'c.nextweek.a': "Evet. Pazartesi ve salı için plana yazıldım.", // nieuw, nalezen
+    'c.compare.q': "Hangi merdiveni alayım?", // nieuw, nalezen
+    'c.compare.a': "Büyüğünü. O, küçüğünden daha uzun.", // nieuw, nalezen
+    'c.prefer.q': "Sabah vardiyasını mı istiyorsun, akşam vardiyasını mı?", // nieuw, nalezen
+    'c.prefer.a': "Mümkünse sabah vardiyasını. O zaman eve zamanında varırım.", // nieuw, nalezen
+    'c.goingto': "Nereye gittiğini söyle", // nieuw, nalezen
+    'c.goingto.b': "Yerinden ayrılıyor musun, mesela malzeme almak, mola vermek ya da tuvalete gitmek için? Bir iş arkadaşına ya da amirine kısa bir cümleyle söyle: “Ik ga even naar het magazijn.” O zaman nerede olduğunu bilirler ve kimse seni aramak zorunda kalmaz. Daha uzun mu sürecek? Ne zaman döneceğini söyle. Acil bir durumda ekip, içeride hâlâ kimin olduğunu bilmelidir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.goingto.p': "Depoya bir uğruyorum.", // nieuw, nalezen
+    'c.goingto.s': "Depodan yeni kolilere ihtiyacın var. İş arkadaşın telefonla meşgul. Ne yaparsın?", // nieuw, nalezen
+    'c.goingto.o1': "İşaret eder, sonra söylersin.", // nieuw, nalezen
+    'c.goingto.o2': "Gidiverirsin: nasılsa çabuk dönersin.", // nieuw, nalezen
+    'c.goingto.o3': "Telefon görüşmesi bitene kadar beklersin.", // nieuw, nalezen
+    'c.goingto.w': "Ekibin nerede olduğunu bildiğinde kimse seni aramak zorunda kalmaz ve acil bir durumda kimin nerede olduğunu bilirler.", // nieuw, nalezen
+    'c.nextweek': "Çalışma planı: kontrol et ve zamanında söyle", // nieuw, nalezen
+    'c.nextweek.b': "Birçok şirket çalışma planını (planlamayı) bir hafta ya da daha önceden yapar. Çıkar çıkmaz ona bak, mesela uygulamada ya da panoda, ve vardiyalarını telefonuna yaz. Bir randevun olduğunu şimdiden biliyor musun, mesela belediyede ya da doktorda? Öğrenir öğrenmez amirine ya da planlamacıya söyle, bir gün önce değil. Ne kadar erken söylersen, yerine başka birini bulmak o kadar kolay olur. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.nextweek.p': "Gelecek hafta cuma günü bir randevum var.", // nieuw, nalezen
+    'c.nextweek.s': "Üç hafta sonra, vardiyan sırasında belediyede bir randevun var. Ne yaparsın?", // nieuw, nalezen
+    'c.nextweek.o1': "Planlamacıya şimdi söylersin.", // nieuw, nalezen
+    'c.nextweek.o2': "Çalışma planı çıkana kadar beklersin.", // nieuw, nalezen
+    'c.nextweek.o3': "O gün hastalık bildirirsin.", // nieuw, nalezen
+    'c.nextweek.w': "Planlamacı ne kadar erken bilirse, planı değiştirmek ya da başka birini bulmak o kadar kolay olur.", // nieuw, nalezen
+    'c.compare': "Çok kısa ya da çok ağır mı? Eldekiyle idare etme", // nieuw, nalezen
+    'c.compare.b': "Doğru alet işi daha güvenli yapar: yeterince uzun bir merdiven, yeterince büyük bir araba, bir kişinin kaldırabileceği bir koli. Bir şey çok mu kısa, çok mu küçük ya da çok mu ağır? Eldekiyle idare etme. Bunu söyle ve daha uzun, daha büyük ya da daha hafif bir tane iste, ya da yardım iste. “Het gaat zo ook wel” diye diye kazalar olur. Daha iyi bir alet yok mu? Amirine söyle. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.compare.p': "Bu merdiven çok kısa. Daha uzunu var mı?", // nieuw, nalezen
+    'c.compare.s': "En üst rafa ulaşman gerekiyor. Buradaki merdiven çok kısa ve daha uzunu diğer salonda. Ne yaparsın?", // nieuw, nalezen
+    'c.compare.o1': "Daha uzun merdiveni getirirsin.", // nieuw, nalezen
+    'c.compare.o2': "En üst basamağa çıkarsın.", // nieuw, nalezen
+    'c.compare.o3': "Raflara tırmanırsın.", // nieuw, nalezen
+    'c.compare.w': "Çok kısa bir merdivende uzanırsın ve dengeni kaybedersin. Diğer salona yürümek birkaç dakika sürer; bir düşüş ise aylarını alabilir.", // nieuw, nalezen
+    'c.prefer': "Neyi tercih ettiğini söyleyebilirsin", // nieuw, nalezen
+    'c.prefer.b': "Planlamacı ya da amirin neyi tercih ettiğini soruyor mu: sabah mı akşam mı, hangi iş, hangi günler? Söyle, kibarca ve kısa bir sebeple: “Ik werk liever vroeg, want ik haal mijn kinderen op.” Burada insanlar senin söylemeni bekler: kimse tahmin edemez. Her zaman mümkün olmaz, ama sormak normaldir ve kabalık değildir. Gerçekten fark etmiyor mu? Bunu da söyle: “Het is mij hetzelfde.”", // nieuw, nalezen
+    'c.prefer.p': "Mümkünse erken çalışmayı tercih ederim.", // nieuw, nalezen
+    'c.prefer.s': "Planlamacı soruyor: “Wil je vroege of late diensten?” Erken çalışmayı tercih ediyorsun, ama zorluk çıkarmak istemiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.prefer.o1': "Neyi tercih ettiğini ve nedenini kibarca söylersin.", // nieuw, nalezen
+    'c.prefer.o2': "“Alles is goed” der, sonra şikâyet edersin.", // nieuw, nalezen
+    'c.prefer.o3': "Hiçbir şey söylemez, sabah vardiyalarını umarsın.", // nieuw, nalezen
+    'c.prefer.w': "Planlamacı bilmek istediği için sorar. Söylediğinde bunu dikkate alabilir, sen de hayatını planlayabilirsin.", // nieuw, nalezen
   },
 };
 

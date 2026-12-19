@@ -368,6 +368,14 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.yesterday': L('A', 'A', 'nakijken: een mail ("een mail" of "een e-mail")'),
     'l.howwasit': L('A', 'A', 'nakijken: vanochtend ("vanmorgen" is in Vlaanderen gewoner), de vrachtwagen ("de camion")'),
   } },
+  // Straks en morgen (19 December 2026): the future and comparing, the same Dutch in Flanders; the tips
+  // name no place, law or body. Flemish words to check.
+  'u.future': { kind: 'A', lessons: {
+    'l.goingto': L('A', 'A', 'nakijken: de schappen ("de rekken"), de pallets'),
+    'l.nextweek': L('A', 'A', 'nakijken: morgenvroeg ("morgenvroeg" of "morgen in de vroegte"), ingepland'),
+    'l.compare': L('A', 'A', 'nakijken: de kar ("de kar" of "het karretje")'),
+    'l.prefer': L('A', 'A', 'nakijken: het liefst, de weekenddienst ("het weekendwerk")'),
+  } },
   'u.tech': { kind: 'A', lessons: {
     'l.workshop': L('A', 'A', 'alleen de slotregel'),
     'l.power': L('A', 'A', 'alleen de slotregel'),

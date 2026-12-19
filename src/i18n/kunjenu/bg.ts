@@ -225,6 +225,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "Мога да кажа, че първо трябва да се изключи машината.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "Мога да кажа, че наличността не съвпада.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "Мога да попитам какво означава едно съобщение за грешка.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'kjn.u.future.1': "Мога да кажа какво ще правя по-късно.", // nieuw, nalezen
+    'kjn.u.future.2': "Мога да кажа какво предпочитам да правя.", // nieuw, nalezen
   },
 };
 

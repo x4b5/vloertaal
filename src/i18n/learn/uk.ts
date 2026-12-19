@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Питання, скільки: число і різниця зі списком.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Питання, чому замовлення відкрите: що пропущено і чому.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Повідомлення про витік: не чіпати й зараз же повідомити.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Питання, що ти зараз робиш: спершу перерва, потім наступне завдання.", // nieuw, nalezen
+    'c.nextweek.a.why': "Питання, чи працюєш наступного тижня: так, і в які дні.", // nieuw, nalezen
+    'c.compare.a.why': "Питання, яку драбину: велику, і чому.", // nieuw, nalezen
+    'c.prefer.a.why': "Питання, яку зміну: що тобі більше підходить, і чому.", // nieuw, nalezen
   },
 };
 
