@@ -225,6 +225,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "Pot să spun că un utilaj trebuie întâi oprit.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'kjn.u.stock.1': "Pot să spun că stocul nu e corect.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "Pot să întreb ce înseamnă un mesaj de eroare.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'kjn.u.weather.1': "Pot să spun că mă deranjează căldura.", // nieuw, nalezen
+    'kjn.u.weather.2': "Pot să întreb dacă se lucrează pe vreme rea.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'kjn.u.future.1': "Pot să spun ce o să fac mai târziu.", // nieuw, nalezen
     'kjn.u.future.2': "Pot să spun ce prefer să fac.", // nieuw, nalezen

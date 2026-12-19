@@ -424,6 +424,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Waxa lagu weydiiyay imisa: tirada, iyo farqiga liiska.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Waxa lagu weydiiyay sababta dalabku u furan yahay: waxa aad ka booday, iyo sababta.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Waxa laguu sheegay daadasho: ha taaban, oo isla markiiba soo sheeg.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'c.heatwork.a.why': "Waxa lagu weydiiyay inaad fiican tahay: waad dawakhsan tahay, sidaas darteed hooska ayaad ku qaboobaysaa.", // nieuw, nalezen
+    'c.coldwork.a.why': "Waxa lagu weydiiyay sababta aad tartiib u socoto: waa simbiriirix, iyo sababta ay muhiim u tahay.", // nieuw, nalezen
+    'c.windrain.a.why': "Waxa lagu weydiiyay in shaqadu sii socoto: maya, gabbo ilaa ay dhammaato.", // nieuw, nalezen
+    'c.weatheralert.a.why': "Waxa lagu weydiiyay in shaqadu dhacayso: maya, waa la baajiyay, iyo sababta.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'c.goingto.a.why': "Waxa lagu weydiiyay waxa aad hadda samaynayso: marka hore nasasho, kadib hawsha xigta.", // nieuw, nalezen
     'c.nextweek.a.why': "Waxa lagu weydiiyay inaad toddobaadka soo socda shaqaynayso: haa, iyo maalmaha.", // nieuw, nalezen

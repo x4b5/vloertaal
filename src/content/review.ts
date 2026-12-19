@@ -128,6 +128,8 @@ export const relatedUnits: Record<string, [string, string]> = {
   'u.uitzend': ['u.contract', 'u.pay'],
   // Veiligheid op het werk (23 November 2026): safety and what to do when it goes wrong.
   'u.safework': ['u.safety', 'u.emergency'],
+  // Weer en werk (19 December 2026): safe work, and health (dizzy, cooling down).
+  'u.weather': ['u.safework', 'u.health'],
   // Operator in de procesindustrie (23 November 2026): the machines (a fault, the lock) and safety.
   'u.process': ['u.machines', 'u.safety'],
 };
@@ -218,6 +220,8 @@ const relatedWords: Record<string, string[]> = {
   'u.reason': ['w.reden', 'w.glad'],
   // Klanten helpen: the customer and the complaint (in its sentences and tips).
   'u.customers': ['w.klant', 'w.klacht'],
+  // Weer en werk: slippery and the thunderstorm (in its sentences and chats).
+  'u.weather': ['w.glad', 'w.onweer'],
   // Dieren: boots and clean (livestock), the medicine and the wound (animal care).
   'u.livestock': ['w.laarzen', 'w.schoon'],
   'u.animalcare': ['w.medicijn', 'w.wond'],

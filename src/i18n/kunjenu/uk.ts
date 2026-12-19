@@ -224,6 +224,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "Я можу сказати, що машину треба спершу вимкнути.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "Я можу сказати, що запас не збігається.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "Я можу запитати, що означає повідомлення про помилку.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'kjn.u.weather.1': "Я можу сказати, що мені важко в спеку.", // nieuw, nalezen
+    'kjn.u.weather.2': "Я можу запитати, чи буде робота в погану погоду.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'kjn.u.future.1': "Я можу сказати, що я буду робити пізніше.", // nieuw, nalezen
     'kjn.u.future.2': "Я можу сказати, що я волію робити.", // nieuw, nalezen

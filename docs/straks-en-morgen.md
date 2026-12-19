@@ -39,7 +39,7 @@ in het rooster en zeg een afspraak op tijd; behelp je niet met een te korte ladd
 en je mag zeggen wat je liever wilt (beleefd, met een reden). De tips noemen geen wet of bedrag, en
 zeggen "hier", zodat ze ook in België kloppen.
 
-Het onderwerp staat in het thema "Je baan", achteraan. In de cursus komt het na "Klanten helpen" (met
+Het onderwerp staat in het thema "Je baan", achteraan. In de cursus komt het na "Weer en werk" (met
 een eigen sector) of achteraan (zonder sector), zodat de volgorde van bestaande cursussen niet verandert.
 
 ## Plaatjes

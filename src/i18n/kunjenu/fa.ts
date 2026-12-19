@@ -224,6 +224,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "می‌توانم بگویم که اول باید دستگاه را خاموش کرد.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "می‌توانم بگویم که موجودی درست نیست.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "می‌توانم بپرسم که یک پیام خطا چه معنایی دارد.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'kjn.u.weather.1': "می‌توانم بگویم که گرما اذیتم می‌کند.", // nieuw, nalezen
+    'kjn.u.weather.2': "می‌توانم بپرسم که آیا کار در هوای بد انجام می‌شود.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'kjn.u.future.1': "می‌توانم بگویم که بعداً می‌خواهم چه کار کنم.", // nieuw, nalezen
     'kjn.u.future.2': "می‌توانم بگویم که چه کاری را ترجیح می‌دهم.", // nieuw, nalezen

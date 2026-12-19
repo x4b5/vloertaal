@@ -332,6 +332,12 @@ const PENDING_RECORDING = new Set<string>([
   'Niet aanraken. Ik meld het meteen.',
   // "Lichaamstaal" and "Gebaren op de werkvloer" (u.communicate, 12 December 2026):
   'Nee hoor. Ik denk even na.',
+  'Hand omhoog is stop. De rest laat ik zo zien.',
+  // "Weer en werk" (u.weather, 19 December 2026):
+  'Ik ben duizelig. Ik ga even afkoelen in de schaduw.',
+  'Het is glad. Ik wil niet uitglijden.',
+  'Nee. We schuilen in de bus tot het over is.',
+  'Nee, het is afgelast. Er komt een zware storm.',
   'Hand omhoog is stop. De rest laat ik zo zien.',  // "Straks en morgen" (u.future, 19 December 2026):
   'Eerst ga ik pauze nemen. Daarna ga ik aanvullen.',
   'Ja. Ik ben op maandag en dinsdag ingepland.',

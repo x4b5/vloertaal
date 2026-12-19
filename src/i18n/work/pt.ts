@@ -6124,6 +6124,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "Limpas com um pano.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "Cheiras para saber o que é.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "Não sabes o que é. Quem limpa são pessoas com formação e o equipamento certo.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'u.weather': "O tempo e o trabalho", // nieuw, nalezen
+    'l.heatwork': "Trabalhar com calor", // nieuw, nalezen
+    'w.hittegolf': "a onda de calor (muitos dias de muito calor)", // nieuw, nalezen
+    'w.dorst': "a sede (\"ik heb dorst\" = tenho sede)", // nieuw, nalezen
+    'w.zweten': "suar", // nieuw, nalezen
+    'w.waterfles': "a garrafa de água", // nieuw, nalezen
+    'w.zonnebrand': "o protetor solar (um creme contra o sol)", // nieuw, nalezen
+    'w.zonnesteek': "a insolação (ficar doente com demasiado sol e calor)", // nieuw, nalezen
+    's.heatwork.1': "Hoje está calor. Bebe um pouco de água muitas vezes.", // nieuw, nalezen
+    's.heatwork.2': "Estou a suar muito. Estou a encher a minha garrafa de água.", // nieuw, nalezen
+    's.heatwork.3': "Põe protetor solar no pescoço e nos braços.", // nieuw, nalezen
+    'l.coldwork': "Frio, gelo e neve", // nieuw, nalezen
+    'w.kou': "o frio", // nieuw, nalezen
+    'w.vriezen': "gelar (\"het vriest\" = está abaixo de zero)", // nieuw, nalezen
+    'w.sneeuw': "a neve", // nieuw, nalezen
+    'w.gladheid': "as estradas escorregadias (gelo ou neve no chão)", // nieuw, nalezen
+    'w.strooien': "espalhar sal (pôr sal no gelo)", // nieuw, nalezen
+    'w.winterjas': "o casaco de inverno", // nieuw, nalezen
+    's.coldwork.1': "Esta noite vai gelar. Amanhã vai estar escorregadio.", // nieuw, nalezen
+    's.coldwork.2': "Estou a espalhar sal à entrada.", // nieuw, nalezen
+    's.coldwork.3': "Veste um casaco de inverno, um gorro e luvas.", // nieuw, nalezen
+    'l.windrain': "Vento, chuva e trovoada", // nieuw, nalezen
+    'w.waaien': "soprar (\"het waait\" = está vento)", // nieuw, nalezen
+    'w.storm': "a tempestade (vento muito forte)", // nieuw, nalezen
+    'w.bui': "o aguaceiro (uma chuva curta e forte)", // nieuw, nalezen
+    'w.bliksem': "o relâmpago", // nieuw, nalezen
+    'w.schuilen': "abrigar-se (esperar num lugar seguro até passar)", // nieuw, nalezen
+    'w.wegwaaien': "ser levado pelo vento", // nieuw, nalezen
+    's.windrain.1': "Está muito vento. Prende bem as placas.", // nieuw, nalezen
+    's.windrain.2': "Vem aí um aguaceiro. Esperamos um bocado lá dentro.", // nieuw, nalezen
+    's.windrain.3': "Vejo relâmpagos. Vamos parar de trabalhar.", // nieuw, nalezen
+    'l.weatheralert': "Avisos de mau tempo", // nieuw, nalezen
+    'w.weerbericht': "a previsão do tempo", // nieuw, nalezen
+    'w.weerapp': "a aplicação do tempo", // nieuw, nalezen
+    'w.waarschuwing': "o aviso", // nieuw, nalezen
+    'w.codeoranje': "o código laranja (um aviso de tempo perigoso)", // nieuw, nalezen
+    'w.doorgaan': "manter-se (acontece na mesma)", // nieuw, nalezen
+    'w.afgelast': "cancelado (não acontece)", // nieuw, nalezen
+    's.weatheralert.1': "Viste a previsão do tempo?", // nieuw, nalezen
+    's.weatheralert.2': "Amanhã há código laranja por causa de tempestade.", // nieuw, nalezen
+    's.weatheralert.3': "Vejo a aplicação do tempo todas as manhãs.", // nieuw, nalezen
+    'c.heatwork.q': "Estás bem? Tens a cara toda vermelha.", // nieuw, nalezen
+    'c.heatwork.a': "Estou com tonturas. Vou arrefecer um bocado à sombra.", // nieuw, nalezen
+    'c.coldwork.q': "Porque é que andas tão devagar?", // nieuw, nalezen
+    'c.coldwork.a': "Está escorregadio. Não quero escorregar.", // nieuw, nalezen
+    'c.windrain.q': "Continuamos a trabalhar com esta trovoada?", // nieuw, nalezen
+    'c.windrain.a': "Não. Abrigamo-nos na carrinha até passar.", // nieuw, nalezen
+    'c.weatheralert.q': "O trabalho de amanhã mantém-se?", // nieuw, nalezen
+    'c.weatheralert.a': "Não, foi cancelado. Vem aí uma tempestade forte.", // nieuw, nalezen
+    'c.heatwork': "Calor: bebe, descansa à sombra, e diz", // nieuw, nalezen
+    'c.heatwork.b': "Nos dias de calor o teu corpo perde muita água. Bebe um pouco de água muitas vezes, também antes de teres sede. Faz as tuas pausas à sombra, usa um boné, e põe protetor solar. Tens dores de cabeça, tonturas ou sentes-te mal? Para, diz ao teu chefe, e vai arrefecer à sombra. Um colega está confuso, ou alguém desmaia? Liga para o 112. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.heatwork.p': "Não me sinto bem. Tenho de arrefecer um bocado.", // nieuw, nalezen
+    'c.heatwork.s': "Está muito calor. Trabalhas lá fora e começas a ter tonturas. Os teus colegas continuam a trabalhar. O que fazes?", // nieuw, nalezen
+    'c.heatwork.o1': "Paras, dizes ao teu chefe, e descansas à sombra.", // nieuw, nalezen
+    'c.heatwork.o2': "Continuas a trabalhar, para não mostrares fraqueza.", // nieuw, nalezen
+    'c.heatwork.o3': "Bebes uma bebida energética e continuas.", // nieuw, nalezen
+    'c.heatwork.w': "Ter tonturas é sinal de que o teu corpo está quente demais. Descanso, sombra e água ajudam. Se continuares, pode tornar-se perigoso.", // nieuw, nalezen
+    'c.coldwork': "Frio e gelo: passos pequenos, roupa quente em camadas", // nieuw, nalezen
+    'c.coldwork.b': "No inverno pode gelar, e então o chão, os degraus e as estradas ficam escorregadios. Anda com passos pequenos e segura-te ao corrimão. Veste roupa quente em camadas, um gorro e luvas, e mantém a roupa seca. Vai aquecer lá dentro nas pausas. Vês gelo na entrada ou num caminho? Avisa, para alguém pôr sal. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.coldwork.p': "A entrada está escorregadia. Alguém pode pôr sal?", // nieuw, nalezen
+    'c.coldwork.s': "Chegas cedo ao trabalho. Os degraus da entrada estão cobertos de gelo. O que fazes?", // nieuw, nalezen
+    'c.coldwork.o1': "Andas com cuidado e avisas logo do gelo.", // nieuw, nalezen
+    'c.coldwork.o2': "Não dizes nada: o gelo derrete mais tarde.", // nieuw, nalezen
+    'c.coldwork.o3': "Sobes os degraus a correr.", // nieuw, nalezen
+    'c.coldwork.w': "Um colega ou um visitante pode escorregar no gelo. Se avisares, alguém pode pôr sal antes de alguém cair.", // nieuw, nalezen
+    'c.windrain': "Trovoada e tempestade: para e abriga-te", // nieuw, nalezen
+    'c.windrain.b': "Vês relâmpagos ou ouves trovões? Para de trabalhar lá fora, sobretudo em altura: num telhado, num andaime, numa grua, ou perto de metal. Vai para dentro de um edifício, de um carro ou de uma carrinha, e espera até a trovoada passar. Com tempestade, as coisas soltas podem ser levadas pelo vento: arruma as placas, as ferramentas e os materiais, ou prende-os bem. Quando o vento está forte demais, as gruas e os elevadores param. O teu chefe decide quando se volta a trabalhar. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.windrain.p': "Vem aí trovoada. Onde nos podemos abrigar?", // nieuw, nalezen
+    'c.windrain.s': "Estás a trabalhar num andaime. Ouves trovões ao longe. Um colega diz: \"Ainda está longe.\" O que fazes?", // nieuw, nalezen
+    'c.windrain.o1': "Desces e abrigas-te lá dentro.", // nieuw, nalezen
+    'c.windrain.o2': "Continuas a trabalhar até começar a chover.", // nieuw, nalezen
+    'c.windrain.o3': "Seguras-te ao andaime de metal.", // nieuw, nalezen
+    'c.windrain.w': "O raio pode cair antes de a chuva chegar, e um lugar alto e de metal é o sítio mais perigoso. Num edifício ou num veículo estás em segurança.", // nieuw, nalezen
+    'c.weatheralert': "Um aviso de mau tempo: verifica antes de saíres", // nieuw, nalezen
+    'c.weatheralert.b': "Quando vem aí tempo perigoso, o serviço de meteorologia dá um aviso por cores: amarelo, laranja ou vermelho. Com código laranja ou vermelho, as estradas podem ser perigosas, e o trabalho pode começar mais tarde ou parar. Vê a aplicação do tempo ou as notícias à noite e de manhã. Não consegues chegar ao trabalho em segurança? Liga ao teu chefe antes de o teu turno começar. Pergunta a tempo o que a tua empresa faz com mau tempo. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.weatheralert.p': "Há código laranja. O que fazemos amanhã?", // nieuw, nalezen
+    'c.weatheralert.s': "À noite, as notícias dizem: \"Amanhã de manhã, código laranja por causa de estradas escorregadias.\" Vais de bicicleta para o trabalho. O que fazes?", // nieuw, nalezen
+    'c.weatheralert.o1': "Perguntas ao teu chefe esta noite o que fazer amanhã.", // nieuw, nalezen
+    'c.weatheralert.o2': "Amanhã sais à hora de sempre e logo vês.", // nieuw, nalezen
+    'c.weatheralert.o3': "Ficas em casa sem dizer nada a ninguém.", // nieuw, nalezen
+    'c.weatheralert.w': "O teu chefe sabe o que a empresa faz com mau tempo. Se perguntares a tempo, podes planear a tua viagem, ou começar mais tarde.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'u.future': "Mais logo e amanhã", // nieuw, nalezen
     'l.goingto': "O que vais fazer?", // nieuw, nalezen

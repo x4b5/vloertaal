@@ -4936,6 +4936,75 @@ const reasonTips: CultureTip[] = [
   ),
 ];
 
+/**
+ * The tips of "Weer en werk" (u.weather, 19 December 2026, src/content/work.ts): heat, cold and ice,
+ * thunder and storm, and the weather warnings. Health and safety habits and the company's own way of
+ * working (HOUSE_LINE); no right, rule of law or amount, so no ⚖️ note. "The weather service", not
+ * the KNMI: the same colours (yellow, orange, red) are used in Belgium (the KMI).
+ */
+const weatherTips: CultureTip[] = [
+  tipFor(
+    'heatwork',
+    '🥵',
+    'Heat: drink, rest in the shade, and say it',
+    'On hot days your body loses a lot of water. Drink a little water often, also before you feel thirsty. Take your breaks in the shade, wear a cap, and put on sunscreen. Do you get a headache, or do you feel dizzy or sick? Stop, tell your supervisor, and cool down in the shade. Is a colleague confused, or does someone faint? Call 112.',
+    ['Ik voel me niet goed. Ik moet even afkoelen.', 'I do not feel well. I need to cool down for a moment.'],
+    'It is very hot. You work outside and you start to feel dizzy. Your colleagues keep working. What do you do?',
+    [
+      'Stop, tell your supervisor, rest in the shade.',
+      'Keep working, so you do not look weak.',
+      'Drink an energy drink and go on.',
+    ],
+    'Feeling dizzy is a sign that your body is too hot. Rest, shade and water help. If you go on, it can become dangerous.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'coldwork',
+    '🥶',
+    'Cold and ice: small steps, warm layers',
+    'In winter it can freeze, and then floors, steps and roads get slippery. Walk in small steps and hold the railing. Wear warm clothes in layers, a hat and gloves, and keep your clothes dry. Warm up inside during your breaks. Do you see ice at the entrance or on a path? Report it, so that someone can put salt on it.',
+    ['Het is glad bij de ingang. Kan iemand strooien?', 'It is slippery at the entrance. Can someone put salt on it?'],
+    'You arrive at work early. The steps at the entrance are covered in ice. What do you do?',
+    [
+      'Walk carefully and report the ice at once.',
+      'Say nothing: the ice will melt later.',
+      'Run up the steps quickly.',
+    ],
+    'A colleague or a visitor can slip on the ice. When you report it, someone can put salt on it before anyone falls.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'windrain',
+    '⛈️',
+    'Thunder and storm: stop and take shelter',
+    'Do you see lightning or hear thunder? Stop working outside, above all high up: on a roof, on a scaffold, in a crane, or near metal. Go into a building, a car or a van, and wait until the thunderstorm is over. In a storm, loose things can blow away: put boards, tools and materials away, or fix them well. When the wind is too strong, cranes and lifts stop. Your supervisor decides when work starts again.',
+    ['Er komt onweer. Waar kunnen we schuilen?', 'A thunderstorm is coming. Where can we take shelter?'],
+    'You are working on a scaffold. You hear thunder in the distance. A colleague says: "It is still far away." What do you do?',
+    [
+      'Climb down and take shelter inside.',
+      'Keep working until it starts to rain.',
+      'Hold on to the metal scaffold.',
+    ],
+    'Lightning can strike before the rain comes, and a high, metal place is the most dangerous spot. In a building or a vehicle you are safe.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'weatheralert',
+    '🟧',
+    'A weather warning: check before you go',
+    'When dangerous weather is coming, the weather service gives a warning in colours: yellow, orange or red. With code orange or red the roads can be dangerous, and work can start later or stop. Look at the weather app or the news in the evening and in the morning. Can you not get to work safely? Call your supervisor before your shift starts. Ask in good time what your company does in bad weather.',
+    ['Er is code oranje. Wat doen we morgen?', 'There is code orange. What are we doing tomorrow?'],
+    'In the evening the news says: "Tomorrow morning code orange for slippery roads." You cycle to work. What do you do?',
+    [
+      'Ask your supervisor tonight what to do tomorrow.',
+      'Leave at the usual time tomorrow and see.',
+      'Stay at home without telling anyone.',
+    ],
+    'Your supervisor knows what the company does in bad weather. When you ask in time, you can plan your trip, or start later.',
+    HOUSE_LINE,
+  ),
+];
+
 const lessonOrder = [doUnit, toolsUnit, dataUnit, ...workUnits].flatMap((u) => u.lessons.map((l) => l.id));
 
 /**
@@ -5607,7 +5676,7 @@ const foodintakeStockTips: CultureTip[] = [
 ];
 
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips].sort(
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

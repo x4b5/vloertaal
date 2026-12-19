@@ -427,6 +427,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Perguntam quantas: o número, e a diferença com a lista.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Perguntam porque é que a encomenda está aberta: o que saltaste, e porquê.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Falam de uma fuga: não tocar, e avisar logo.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'c.heatwork.a.why': "Perguntam se estás bem: tonturas, por isso arrefecer à sombra.", // nieuw, nalezen
+    'c.coldwork.a.why': "Perguntam porque tão devagar: está escorregadio, e porque é que isso importa.", // nieuw, nalezen
+    'c.windrain.a.why': "Perguntam se o trabalho continua: não, abrigar-se até passar.", // nieuw, nalezen
+    'c.weatheralert.a.why': "Perguntam se o trabalho se mantém: não, cancelado, e porquê.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'c.goingto.a.why': "Perguntam o que fazes agora: primeiro uma pausa, depois a tarefa seguinte.", // nieuw, nalezen
     'c.nextweek.a.why': "Perguntam se trabalhas na próxima semana: sim, e em que dias.", // nieuw, nalezen

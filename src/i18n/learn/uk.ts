@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Питання, скільки: число і різниця зі списком.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Питання, чому замовлення відкрите: що пропущено і чому.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Повідомлення про витік: не чіпати й зараз же повідомити.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'c.heatwork.a.why': "Питають, чи все гаразд: паморочиться голова, тому треба охолонути в тіні.", // nieuw, nalezen
+    'c.coldwork.a.why': "Питають, чому так повільно: слизько, і чому це важливо.", // nieuw, nalezen
+    'c.windrain.a.why': "Питають, чи працюють далі: ні, треба сховатися, поки все не мине.", // nieuw, nalezen
+    'c.weatheralert.a.why': "Питають, чи буде робота: ні, скасовано, і чому.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'c.goingto.a.why': "Питання, що ти зараз робиш: спершу перерва, потім наступне завдання.", // nieuw, nalezen
     'c.nextweek.a.why': "Питання, чи працюєш наступного тижня: так, і в які дні.", // nieuw, nalezen

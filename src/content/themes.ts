@@ -57,7 +57,7 @@ export const THEME_UNITS: Record<ThemeId, Record<Track, string[]>> = {
   },
   'theme.safe': {
     // "Veiligheid op het werk" (u.safework, 23 November 2026): after "Als het misgaat".
-    taal: ['u.safety', 'u.emergency', 'u.safework'],
+    taal: ['u.safety', 'u.emergency', 'u.safework', 'u.weather'],
     regels: ['r.veilig'],
   },
   'theme.find': {

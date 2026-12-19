@@ -223,6 +223,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "Bir makinenin önce kapanması gerektiğini söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "Stoğun tutmadığını söyleyebilirim.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "Bir hata mesajının ne demek olduğunu sorabilirim.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'kjn.u.weather.1': "Sıcaktan rahatsız olduğumu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.weather.2': "Kötü havada işin yapılıp yapılmayacağını sorabilirim.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'kjn.u.future.1': "Birazdan ne yapacağımı söyleyebilirim.", // nieuw, nalezen
     'kjn.u.future.2': "Neyi tercih ettiğimi söyleyebilirim.", // nieuw, nalezen

@@ -6125,6 +6125,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "Ștergi cu o cârpă.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "Miroși ca să afli ce e.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "Nu știi ce e. Curățenia o fac oameni care au pregătirea și echipamentul potrivit.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'u.weather': "Vremea și munca", // nieuw, nalezen
+    'l.heatwork': "Munca pe căldură", // nieuw, nalezen
+    'w.hittegolf': "valul de căldură (multe zile foarte calde)", // nieuw, nalezen
+    'w.dorst': "setea („ik heb dorst”: mi-e sete)", // nieuw, nalezen
+    'w.zweten': "a transpira", // nieuw, nalezen
+    'w.waterfles': "sticla de apă", // nieuw, nalezen
+    'w.zonnebrand': "crema de protecție solară (o cremă împotriva soarelui)", // nieuw, nalezen
+    'w.zonnesteek': "insolația (boală de la prea mult soare și căldură)", // nieuw, nalezen
+    's.heatwork.1': "E cald azi. Bea des câte puțină apă.", // nieuw, nalezen
+    's.heatwork.2': "Transpir mult. Îmi umplu sticla de apă.", // nieuw, nalezen
+    's.heatwork.3': "Pune-ți cremă de protecție solară pe gât și pe brațe.", // nieuw, nalezen
+    'l.coldwork': "Frig, gheață și zăpadă", // nieuw, nalezen
+    'w.kou': "frigul", // nieuw, nalezen
+    'w.vriezen': "a îngheța („het vriest”: e sub zero grade)", // nieuw, nalezen
+    'w.sneeuw': "zăpada", // nieuw, nalezen
+    'w.gladheid': "drumurile alunecoase (gheață sau zăpadă pe jos)", // nieuw, nalezen
+    'w.strooien': "a presăra (pui sare pe gheață)", // nieuw, nalezen
+    'w.winterjas': "haina de iarnă", // nieuw, nalezen
+    's.coldwork.1': "La noapte îngheață. Mâine o să fie alunecos.", // nieuw, nalezen
+    's.coldwork.2': "Pun sare la intrare.", // nieuw, nalezen
+    's.coldwork.3': "Poartă o haină de iarnă, o căciulă și mănuși.", // nieuw, nalezen
+    'l.windrain': "Vânt, ploaie și tunete", // nieuw, nalezen
+    'w.waaien': "a bate vântul („het waait”: bate vântul)", // nieuw, nalezen
+    'w.storm': "furtuna (vânt foarte puternic)", // nieuw, nalezen
+    'w.bui': "aversa (o ploaie scurtă și puternică)", // nieuw, nalezen
+    'w.bliksem': "fulgerul", // nieuw, nalezen
+    'w.schuilen': "a se adăposti (aștepți într-un loc sigur până trece)", // nieuw, nalezen
+    'w.wegwaaien': "a fi luat de vânt", // nieuw, nalezen
+    's.windrain.1': "Bate vântul tare. Fixează bine panourile.", // nieuw, nalezen
+    's.windrain.2': "Vine o aversă. Așteptăm puțin înăuntru.", // nieuw, nalezen
+    's.windrain.3': "Văd fulgere. Ne oprim din lucru.", // nieuw, nalezen
+    'l.weatheralert': "Avertizări meteo", // nieuw, nalezen
+    'w.weerbericht': "prognoza meteo", // nieuw, nalezen
+    'w.weerapp': "aplicația meteo", // nieuw, nalezen
+    'w.waarschuwing': "avertizarea", // nieuw, nalezen
+    'w.codeoranje': "codul portocaliu (o avertizare pentru vreme periculoasă)", // nieuw, nalezen
+    'w.doorgaan': "a avea loc (se întâmplă totuși)", // nieuw, nalezen
+    'w.afgelast': "anulat (nu mai are loc)", // nieuw, nalezen
+    's.weatheralert.1': "Ai văzut prognoza meteo?", // nieuw, nalezen
+    's.weatheralert.2': "Mâine e cod portocaliu pentru furtună.", // nieuw, nalezen
+    's.weatheralert.3': "În fiecare dimineață mă uit în aplicația meteo.", // nieuw, nalezen
+    'c.heatwork.q': "Ești bine? Ai fața toată roșie.", // nieuw, nalezen
+    'c.heatwork.a': "Am amețeli. Mă duc să mă răcoresc puțin la umbră.", // nieuw, nalezen
+    'c.coldwork.q': "De ce mergi așa de încet?", // nieuw, nalezen
+    'c.coldwork.a': "E alunecos. Nu vreau să alunec.", // nieuw, nalezen
+    'c.windrain.q': "Lucrăm mai departe pe furtuna asta cu fulgere?", // nieuw, nalezen
+    'c.windrain.a': "Nu. Ne adăpostim în dubă până trece.", // nieuw, nalezen
+    'c.weatheralert.q': "Mâine se lucrează?", // nieuw, nalezen
+    'c.weatheralert.a': "Nu, s-a anulat. Vine o furtună puternică.", // nieuw, nalezen
+    'c.heatwork': "Căldura: bea, odihnește-te la umbră și spune", // nieuw, nalezen
+    'c.heatwork.b': "În zilele calde corpul tău pierde multă apă. Bea des câte puțină apă, și înainte să-ți fie sete. Ia-ți pauzele la umbră, poartă o șapcă și pune-ți cremă de protecție solară. Te doare capul, ai amețeli sau ți-e rău? Oprește-te, spune-i șefului și răcorește-te la umbră. Un coleg e confuz sau leșină cineva? Sună la 112. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.heatwork.p': "Nu mă simt bine. Trebuie să mă răcoresc puțin.", // nieuw, nalezen
+    'c.heatwork.s': "E foarte cald. Lucrezi afară și începi să ai amețeli. Colegii tăi lucrează mai departe. Ce faci?", // nieuw, nalezen
+    'c.heatwork.o1': "Te oprești, îi spui șefului și te odihnești la umbră.", // nieuw, nalezen
+    'c.heatwork.o2': { m: "Lucrezi mai departe, ca să nu pari slab.", f: "Lucrezi mai departe, ca să nu pari slabă.", x: "Lucrezi mai departe, ca să nu pară că nu faci față." }, // nieuw, nalezen
+    'c.heatwork.o3': "Bei o băutură energizantă și continui.", // nieuw, nalezen
+    'c.heatwork.w': "Amețeala e un semn că corpul tău e prea fierbinte. Odihna, umbra și apa ajută. Dacă continui, poate deveni periculos.", // nieuw, nalezen
+    'c.coldwork': "Frig și gheață: pași mici, straturi calde", // nieuw, nalezen
+    'c.coldwork.b': "Iarna poate îngheța, și atunci podelele, treptele și drumurile devin alunecoase. Mergi cu pași mici și ține-te de balustradă. Poartă haine călduroase în straturi, o căciulă și mănuși, și ține-ți hainele uscate. În pauze, încălzește-te înăuntru. Vezi gheață la intrare sau pe o alee? Anunță, ca să poată cineva să pună sare. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.coldwork.p': "E alunecos la intrare. Poate cineva să pună sare?", // nieuw, nalezen
+    'c.coldwork.s': "Ajungi devreme la muncă. Treptele de la intrare sunt acoperite de gheață. Ce faci?", // nieuw, nalezen
+    'c.coldwork.o1': "Mergi cu grijă și anunți imediat gheața.", // nieuw, nalezen
+    'c.coldwork.o2': "Nu spui nimic: gheața se topește mai târziu.", // nieuw, nalezen
+    'c.coldwork.o3': "Urci treptele repede, în fugă.", // nieuw, nalezen
+    'c.coldwork.w': "Un coleg sau un vizitator poate aluneca pe gheață. Când anunți, cineva poate pune sare înainte să cadă cineva.", // nieuw, nalezen
+    'c.windrain': "Tunete și furtună: oprește-te și adăpostește-te", // nieuw, nalezen
+    'c.windrain.b': "Vezi fulgere sau auzi tunete? Oprește lucrul afară, mai ales la înălțime: pe un acoperiș, pe o schelă, într-o macara sau lângă metal. Intră într-o clădire, într-o mașină sau într-o dubă și așteaptă până trece furtuna cu fulgere. Pe furtună, lucrurile care nu sunt prinse pot fi luate de vânt: strânge panourile, uneltele și materialele, sau fixează-le bine. Când vântul e prea puternic, macaralele și platformele de ridicare se opresc. Șeful decide când se reia lucrul. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.windrain.p': "Vine o furtună cu fulgere. Unde ne putem adăposti?", // nieuw, nalezen
+    'c.windrain.s': "Lucrezi pe o schelă. Auzi tunete în depărtare. Un coleg spune: „E încă departe.” Ce faci?", // nieuw, nalezen
+    'c.windrain.o1': "Cobori și te adăpostești înăuntru.", // nieuw, nalezen
+    'c.windrain.o2': "Lucrezi mai departe până începe să plouă.", // nieuw, nalezen
+    'c.windrain.o3': "Te ții de schela de metal.", // nieuw, nalezen
+    'c.windrain.w': "Fulgerul poate lovi înainte să vină ploaia, iar un loc înalt, din metal, e cel mai periculos. Într-o clădire sau într-un vehicul ești în siguranță.", // nieuw, nalezen
+    'c.weatheralert': "Avertizare meteo: verifică înainte să pleci", // nieuw, nalezen
+    'c.weatheralert.b': "Când vine vreme periculoasă, serviciul meteo dă o avertizare în culori: galben, portocaliu sau roșu. La cod portocaliu sau roșu, drumurile pot fi periculoase, iar lucrul poate începe mai târziu sau se poate opri. Uită-te seara și dimineața în aplicația meteo sau la știri. Nu poți ajunge la muncă în siguranță? Sună-l pe șef înainte să înceapă tura ta. Întreabă din timp ce face firma ta pe vreme rea. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.weatheralert.p': "E cod portocaliu. Ce facem mâine?", // nieuw, nalezen
+    'c.weatheralert.s': "Seara, la știri se spune: „Mâine dimineață, cod portocaliu pentru drumuri alunecoase.” Mergi la muncă cu bicicleta. Ce faci?", // nieuw, nalezen
+    'c.weatheralert.o1': "Îl întrebi pe șef încă din seara asta ce să faci mâine.", // nieuw, nalezen
+    'c.weatheralert.o2': "Mâine pleci la ora obișnuită și vezi ce e.", // nieuw, nalezen
+    'c.weatheralert.o3': "Rămâi acasă fără să spui nimănui.", // nieuw, nalezen
+    'c.weatheralert.w': "Șeful știe ce face firma pe vreme rea. Când întrebi la timp, îți poți plănui drumul sau poți începe mai târziu.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'u.future': "Mai târziu și mâine", // nieuw, nalezen
     'l.goingto': "Ce o să faci?", // nieuw, nalezen

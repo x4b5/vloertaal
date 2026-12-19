@@ -6124,6 +6124,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "Wisch es mit einem Tuch auf.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "Riech daran, um herauszufinden, was es ist.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "Du weißt nicht, was es ist. Leute mit der Ausbildung und der richtigen Ausrüstung machen es sauber.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'u.weather': "Wetter und Arbeit", // nieuw, nalezen
+    'l.heatwork': "Arbeiten bei Hitze", // nieuw, nalezen
+    'w.hittegolf': "die Hitzewelle (viele sehr heiße Tage)", // nieuw, nalezen
+    'w.dorst': "der Durst („ik heb dorst“: ich habe Durst)", // nieuw, nalezen
+    'w.zweten': "schwitzen", // nieuw, nalezen
+    'w.waterfles': "die Wasserflasche", // nieuw, nalezen
+    'w.zonnebrand': "die Sonnencreme (eine Creme gegen die Sonne)", // nieuw, nalezen
+    'w.zonnesteek': "der Sonnenstich (krank von zu viel Sonne und Hitze)", // nieuw, nalezen
+    's.heatwork.1': "Heute ist es heiß. Trink oft ein bisschen Wasser.", // nieuw, nalezen
+    's.heatwork.2': "Ich schwitze viel. Ich fülle meine Wasserflasche.", // nieuw, nalezen
+    's.heatwork.3': "Creme deinen Nacken und deine Arme mit Sonnencreme ein.", // nieuw, nalezen
+    'l.coldwork': "Kälte, Eis und Schnee", // nieuw, nalezen
+    'w.kou': "die Kälte", // nieuw, nalezen
+    'w.vriezen': "frieren („het vriest“: es ist unter null Grad)", // nieuw, nalezen
+    'w.sneeuw': "der Schnee", // nieuw, nalezen
+    'w.gladheid': "die Glätte (glatte Straßen: Eis oder Schnee auf dem Boden)", // nieuw, nalezen
+    'w.strooien': "streuen (Salz auf das Eis geben)", // nieuw, nalezen
+    'w.winterjas': "die Winterjacke", // nieuw, nalezen
+    's.coldwork.1': "Heute Nacht friert es. Morgen ist es glatt.", // nieuw, nalezen
+    's.coldwork.2': "Ich streue Salz am Eingang.", // nieuw, nalezen
+    's.coldwork.3': "Trag eine Winterjacke, eine Mütze und Handschuhe.", // nieuw, nalezen
+    'l.windrain': "Wind, Regen und Gewitter", // nieuw, nalezen
+    'w.waaien': "wehen („het waait“: es ist windig)", // nieuw, nalezen
+    'w.storm': "der Sturm (sehr starker Wind)", // nieuw, nalezen
+    'w.bui': "der Schauer (ein kurzer, starker Regen)", // nieuw, nalezen
+    'w.bliksem': "der Blitz", // nieuw, nalezen
+    'w.schuilen': "Schutz suchen (an einem sicheren Ort warten, bis es vorbei ist)", // nieuw, nalezen
+    'w.wegwaaien': "wegwehen (vom Wind weggetragen werden)", // nieuw, nalezen
+    's.windrain.1': "Es ist sehr windig. Mach die Schilder gut fest.", // nieuw, nalezen
+    's.windrain.2': "Es kommt ein Schauer. Wir warten kurz drinnen.", // nieuw, nalezen
+    's.windrain.3': "Ich sehe Blitze. Wir hören auf zu arbeiten.", // nieuw, nalezen
+    'l.weatheralert': "Wetterwarnungen", // nieuw, nalezen
+    'w.weerbericht': "der Wetterbericht", // nieuw, nalezen
+    'w.weerapp': "die Wetter-App", // nieuw, nalezen
+    'w.waarschuwing': "die Warnung", // nieuw, nalezen
+    'w.codeoranje': "Code Orange (eine Warnung vor gefährlichem Wetter)", // nieuw, nalezen
+    'w.doorgaan': "stattfinden (es passiert trotzdem)", // nieuw, nalezen
+    'w.afgelast': "abgesagt (es findet nicht statt)", // nieuw, nalezen
+    's.weatheralert.1': "Hast du den Wetterbericht gesehen?", // nieuw, nalezen
+    's.weatheralert.2': "Morgen gibt es Code Orange wegen Sturm.", // nieuw, nalezen
+    's.weatheralert.3': "Ich schaue jeden Morgen in die Wetter-App.", // nieuw, nalezen
+    'c.heatwork.q': "Geht es dir gut? Dein Gesicht ist ganz rot.", // nieuw, nalezen
+    'c.heatwork.a': "Mir ist schwindelig. Ich kühle mich im Schatten ab.", // nieuw, nalezen
+    'c.coldwork.q': "Warum gehst du so langsam?", // nieuw, nalezen
+    'c.coldwork.a': "Es ist glatt. Ich will nicht ausrutschen.", // nieuw, nalezen
+    'c.windrain.q': "Arbeiten wir bei diesem Gewitter weiter?", // nieuw, nalezen
+    'c.windrain.a': "Nein. Wir suchen im Transporter Schutz, bis es vorbei ist.", // nieuw, nalezen
+    'c.weatheralert.q': "Findet die Arbeit morgen statt?", // nieuw, nalezen
+    'c.weatheralert.a': "Nein, sie ist abgesagt. Es kommt ein schwerer Sturm.", // nieuw, nalezen
+    'c.heatwork': "Hitze: trinken, im Schatten ausruhen, und es sagen", // nieuw, nalezen
+    'c.heatwork.b': "An heißen Tagen verliert dein Körper viel Wasser. Trink oft ein bisschen Wasser, auch bevor du Durst hast. Mach deine Pausen im Schatten, trag eine Kappe, und nimm Sonnencreme. Hast du Kopfschmerzen, oder ist dir schwindelig oder übel? Hör auf, sag es deinem Vorgesetzten, und kühl dich im Schatten ab. Ist ein Kollege verwirrt, oder wird jemand ohnmächtig? Ruf 112 an. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.heatwork.p': "Mir geht es nicht gut. Ich muss mich kurz abkühlen.", // nieuw, nalezen
+    'c.heatwork.s': "Es ist sehr heiß. Du arbeitest draußen, und dir wird schwindelig. Deine Kollegen arbeiten weiter. Was machst du?", // nieuw, nalezen
+    'c.heatwork.o1': "Hör auf, sag es deinem Vorgesetzten, ruh dich im Schatten aus.", // nieuw, nalezen
+    'c.heatwork.o2': "Arbeite weiter, damit du nicht schwach wirkst.", // nieuw, nalezen
+    'c.heatwork.o3': "Trink einen Energydrink und mach weiter.", // nieuw, nalezen
+    'c.heatwork.w': "Schwindel ist ein Zeichen, dass dein Körper zu heiß ist. Ruhe, Schatten und Wasser helfen. Wenn du weitermachst, kann es gefährlich werden.", // nieuw, nalezen
+    'c.coldwork': "Kälte und Eis: kleine Schritte, warme Schichten", // nieuw, nalezen
+    'c.coldwork.b': "Im Winter kann es frieren, und dann werden Böden, Stufen und Straßen glatt. Geh mit kleinen Schritten, und halt dich am Geländer fest. Trag warme Kleidung in Schichten, eine Mütze und Handschuhe, und halte deine Kleidung trocken. Wärm dich in deinen Pausen drinnen auf. Siehst du Eis am Eingang oder auf einem Weg? Melde es, damit jemand Salz streuen kann. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.coldwork.p': "Am Eingang ist es glatt. Kann jemand Salz streuen?", // nieuw, nalezen
+    'c.coldwork.s': "Du kommst früh zur Arbeit. Die Stufen am Eingang sind voller Eis. Was machst du?", // nieuw, nalezen
+    'c.coldwork.o1': "Geh vorsichtig, und melde das Eis sofort.", // nieuw, nalezen
+    'c.coldwork.o2': "Sag nichts: Das Eis schmilzt später.", // nieuw, nalezen
+    'c.coldwork.o3': "Lauf schnell die Stufen hoch.", // nieuw, nalezen
+    'c.coldwork.w': "Ein Kollege oder ein Besucher kann auf dem Eis ausrutschen. Wenn du es meldest, kann Salz gestreut werden, bevor jemand hinfällt.", // nieuw, nalezen
+    'c.windrain': "Gewitter und Sturm: aufhören und Schutz suchen", // nieuw, nalezen
+    'c.windrain.b': "Siehst du Blitze, oder hörst du Donner? Hör auf, draußen zu arbeiten, vor allem in der Höhe: auf einem Dach, auf einem Gerüst, in einem Kran oder in der Nähe von Metall. Geh in ein Gebäude, ein Auto oder einen Transporter, und warte, bis das Gewitter vorbei ist. Bei Sturm können lose Dinge wegfliegen: Räum Schilder, Werkzeug und Material weg, oder mach sie gut fest. Wenn der Wind zu stark ist, stehen Kräne und Hubarbeitsbühnen still. Dein Vorgesetzter entscheidet, wann die Arbeit weitergeht. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.windrain.p': "Es kommt ein Gewitter. Wo können wir Schutz suchen?", // nieuw, nalezen
+    'c.windrain.s': "Du arbeitest auf einem Gerüst. Du hörst in der Ferne Donner. Ein Kollege sagt: „Das ist noch weit weg.“ Was machst du?", // nieuw, nalezen
+    'c.windrain.o1': "Steig runter, und such drinnen Schutz.", // nieuw, nalezen
+    'c.windrain.o2': "Arbeite weiter, bis es anfängt zu regnen.", // nieuw, nalezen
+    'c.windrain.o3': "Halt dich am Metallgerüst fest.", // nieuw, nalezen
+    'c.windrain.w': "Der Blitz kann einschlagen, bevor der Regen kommt, und ein hoher Ort aus Metall ist der gefährlichste Platz. In einem Gebäude oder einem Fahrzeug bist du sicher.", // nieuw, nalezen
+    'c.weatheralert': "Eine Wetterwarnung: nachschauen, bevor du losgehst", // nieuw, nalezen
+    'c.weatheralert.b': "Wenn gefährliches Wetter kommt, gibt der Wetterdienst eine Warnung in Farben: Gelb, Orange oder Rot. Bei Code Orange oder Rot können die Straßen gefährlich sein, und die Arbeit kann später anfangen oder aufhören. Schau abends und morgens in die Wetter-App oder in die Nachrichten. Kannst du nicht sicher zur Arbeit kommen? Ruf deinen Vorgesetzten an, bevor deine Schicht anfängt. Frag rechtzeitig, was deine Firma bei schlechtem Wetter macht. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.weatheralert.p': "Es gibt Code Orange. Was machen wir morgen?", // nieuw, nalezen
+    'c.weatheralert.s': "Am Abend sagen die Nachrichten: „Morgen früh Code Orange wegen Glätte.“ Du fährst mit dem Fahrrad zur Arbeit. Was machst du?", // nieuw, nalezen
+    'c.weatheralert.o1': "Frag deinen Vorgesetzten heute Abend, was du morgen machen sollst.", // nieuw, nalezen
+    'c.weatheralert.o2': "Fahr morgen zur normalen Zeit los, und schau mal.", // nieuw, nalezen
+    'c.weatheralert.o3': "Bleib zu Hause, ohne jemandem Bescheid zu sagen.", // nieuw, nalezen
+    'c.weatheralert.w': "Dein Vorgesetzter weiß, was die Firma bei schlechtem Wetter macht. Wenn du rechtzeitig fragst, kannst du deinen Weg planen oder später anfangen.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'u.future': "Später und morgen", // nieuw, nalezen
     'l.goingto': "Was wirst du machen?", // nieuw, nalezen

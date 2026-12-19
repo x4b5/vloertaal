@@ -6126,6 +6126,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "Wytrzyj to ścierką.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "Powąchaj, żeby sprawdzić, co to jest.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "Nie wiesz, co to jest. Sprzątają to ludzie, którzy mają przeszkolenie i odpowiedni sprzęt.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'u.weather': "Pogoda a praca", // nieuw, nalezen
+    'l.heatwork': "Praca w upale", // nieuw, nalezen
+    'w.hittegolf': "fala upałów (dużo bardzo gorących dni)", // nieuw, nalezen
+    'w.dorst': "pragnienie („ik heb dorst”: chce mi się pić)", // nieuw, nalezen
+    'w.zweten': "pocić się", // nieuw, nalezen
+    'w.waterfles': "butelka na wodę", // nieuw, nalezen
+    'w.zonnebrand': "krem z filtrem (krem przeciw słońcu)", // nieuw, nalezen
+    'w.zonnesteek': "udar słoneczny (choroba od za dużej ilości słońca i upału)", // nieuw, nalezen
+    's.heatwork.1': "Dziś jest gorąco. Pij często trochę wody.", // nieuw, nalezen
+    's.heatwork.2': "Bardzo się pocę. Napełniam butelkę na wodę.", // nieuw, nalezen
+    's.heatwork.3': "Posmaruj szyję i ręce kremem z filtrem.", // nieuw, nalezen
+    'l.coldwork': "Zimno, lód i śnieg", // nieuw, nalezen
+    'w.kou': "zimno", // nieuw, nalezen
+    'w.vriezen': "zamarzać („het vriest”: jest poniżej zera)", // nieuw, nalezen
+    'w.sneeuw': "śnieg", // nieuw, nalezen
+    'w.gladheid': "śliskie drogi (lód albo śnieg na ziemi)", // nieuw, nalezen
+    'w.strooien': "posypywać solą (sypać sól na lód)", // nieuw, nalezen
+    'w.winterjas': "kurtka zimowa", // nieuw, nalezen
+    's.coldwork.1': "Dziś w nocy będzie mróz. Jutro będzie ślisko.", // nieuw, nalezen
+    's.coldwork.2': "Sypię sól przy wejściu.", // nieuw, nalezen
+    's.coldwork.3': "Załóż kurtkę zimową, czapkę i rękawice.", // nieuw, nalezen
+    'l.windrain': "Wiatr, deszcz i grzmoty", // nieuw, nalezen
+    'w.waaien': "wiać („het waait”: jest wietrznie)", // nieuw, nalezen
+    'w.storm': "wichura (bardzo silny wiatr)", // nieuw, nalezen
+    'w.bui': "ulewa (krótki, mocny deszcz)", // nieuw, nalezen
+    'w.bliksem': "błyskawica", // nieuw, nalezen
+    'w.schuilen': "schronić się (czekać w bezpiecznym miejscu, aż to minie)", // nieuw, nalezen
+    'w.wegwaaien': "odlecieć z wiatrem", // nieuw, nalezen
+    's.windrain.1': "Mocno wieje. Dobrze przymocuj tablice.", // nieuw, nalezen
+    's.windrain.2': "Idzie ulewa. Poczekamy chwilę w środku.", // nieuw, nalezen
+    's.windrain.3': "Widzę błyskawicę. Przerywamy pracę.", // nieuw, nalezen
+    'l.weatheralert': "Ostrzeżenia pogodowe", // nieuw, nalezen
+    'w.weerbericht': "prognoza pogody", // nieuw, nalezen
+    'w.weerapp': "aplikacja pogodowa", // nieuw, nalezen
+    'w.waarschuwing': "ostrzeżenie", // nieuw, nalezen
+    'w.codeoranje': "kod pomarańczowy (ostrzeżenie przed niebezpieczną pogodą)", // nieuw, nalezen
+    'w.doorgaan': "odbyć się (to nadal się odbędzie)", // nieuw, nalezen
+    'w.afgelast': "odwołany (to się nie odbędzie)", // nieuw, nalezen
+    's.weatheralert.1': { m: "Widziałeś prognozę pogody?", f: "Widziałaś prognozę pogody?", x: "Znasz już prognozę pogody?" }, // nieuw, nalezen
+    's.weatheralert.2': "Jutro jest kod pomarańczowy z powodu wichury.", // nieuw, nalezen
+    's.weatheralert.3': "Każdego ranka sprawdzam aplikację pogodową.", // nieuw, nalezen
+    'c.heatwork.q': "Wszystko w porządku? Masz całą czerwoną twarz.", // nieuw, nalezen
+    'c.heatwork.a': "Kręci mi się w głowie. Idę się ochłodzić w cieniu.", // nieuw, nalezen
+    'c.coldwork.q': "Dlaczego idziesz tak wolno?", // nieuw, nalezen
+    'c.coldwork.a': "Jest ślisko. Nie chcę się poślizgnąć.", // nieuw, nalezen
+    'c.windrain.q': "Pracujemy dalej w czasie tej burzy?", // nieuw, nalezen
+    'c.windrain.a': "Nie. Schronimy się w busie, aż to minie.", // nieuw, nalezen
+    'c.weatheralert.q': "Czy praca jutro się odbędzie?", // nieuw, nalezen
+    'c.weatheralert.a': "Nie, została odwołana. Idzie silna wichura.", // nieuw, nalezen
+    'c.heatwork': "Upał: pij, odpoczywaj w cieniu i mów o tym", // nieuw, nalezen
+    'c.heatwork.b': "W gorące dni twoje ciało traci dużo wody. Pij często trochę wody, także zanim poczujesz pragnienie. Przerwy rób w cieniu, noś czapkę z daszkiem i posmaruj się kremem z filtrem. Boli cię głowa, kręci ci się w głowie albo jest ci niedobrze? Przerwij pracę, powiedz przełożonemu i ochłódź się w cieniu. Kolega jest zdezorientowany albo ktoś mdleje? Dzwoń pod 112. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.heatwork.p': "Źle się czuję. Muszę się na chwilę ochłodzić.", // nieuw, nalezen
+    'c.heatwork.s': "Jest bardzo gorąco. Pracujesz na zewnątrz i zaczyna ci się kręcić w głowie. Twoi koledzy pracują dalej. Co robisz?", // nieuw, nalezen
+    'c.heatwork.o1': "Przerwij pracę, powiedz przełożonemu, odpocznij w cieniu.", // nieuw, nalezen
+    'c.heatwork.o2': "Pracuj dalej, żeby nie pokazać słabości.", // nieuw, nalezen
+    'c.heatwork.o3': "Wypij napój energetyczny i pracuj dalej.", // nieuw, nalezen
+    'c.heatwork.w': "Zawroty głowy to znak, że twoje ciało jest za gorące. Pomagają odpoczynek, cień i woda. Jeśli będziesz pracować dalej, może się to stać niebezpieczne.", // nieuw, nalezen
+    'c.coldwork': "Zimno i lód: małe kroki, ciepłe warstwy", // nieuw, nalezen
+    'c.coldwork.b': "Zimą może być mróz i wtedy podłogi, schody i drogi robią się śliskie. Chodź małymi krokami i trzymaj się poręczy. Noś ciepłe ubranie na warstwy, czapkę i rękawice, i dbaj, żeby ubranie było suche. W przerwach ogrzej się w środku. Widzisz lód przy wejściu albo na ścieżce? Zgłoś to, żeby ktoś mógł posypać go solą. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.coldwork.p': "Przy wejściu jest ślisko. Czy ktoś może posypać solą?", // nieuw, nalezen
+    'c.coldwork.s': "Przychodzisz wcześnie do pracy. Schody przy wejściu są pokryte lodem. Co robisz?", // nieuw, nalezen
+    'c.coldwork.o1': "Idź ostrożnie i od razu zgłoś lód.", // nieuw, nalezen
+    'c.coldwork.o2': "Nic nie mów: lód później się stopi.", // nieuw, nalezen
+    'c.coldwork.o3': "Szybko wbiegnij po schodach.", // nieuw, nalezen
+    'c.coldwork.w': "Kolega albo gość może się poślizgnąć na lodzie. Gdy to zgłosisz, ktoś może posypać go solą, zanim ktokolwiek upadnie.", // nieuw, nalezen
+    'c.windrain': "Burza i wichura: przerwij pracę i schroń się", // nieuw, nalezen
+    'c.windrain.b': "Widzisz błyskawice albo słyszysz grzmoty? Przerwij pracę na zewnątrz, przede wszystkim wysoko: na dachu, na rusztowaniu, w dźwigu albo przy metalu. Wejdź do budynku, samochodu albo busa i poczekaj, aż burza minie. W czasie wichury luźne rzeczy mogą odlecieć z wiatrem: schowaj tablice, narzędzia i materiały albo dobrze je przymocuj. Kiedy wiatr jest za silny, dźwigi i podnośniki przestają pracować. Twój przełożony decyduje, kiedy praca zaczyna się znowu. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.windrain.p': "Idzie burza. Gdzie możemy się schronić?", // nieuw, nalezen
+    'c.windrain.s': "Pracujesz na rusztowaniu. Słyszysz grzmoty w oddali. Kolega mówi: „Jest jeszcze daleko.” Co robisz?", // nieuw, nalezen
+    'c.windrain.o1': "Zejdź na dół i schroń się w środku.", // nieuw, nalezen
+    'c.windrain.o2': "Pracuj dalej, aż zacznie padać.", // nieuw, nalezen
+    'c.windrain.o3': "Trzymaj się metalowego rusztowania.", // nieuw, nalezen
+    'c.windrain.w': "Piorun może uderzyć, zanim przyjdzie deszcz, a wysokie, metalowe miejsce jest najbardziej niebezpieczne. W budynku albo w pojeździe nic ci nie grozi.", // nieuw, nalezen
+    'c.weatheralert': "Ostrzeżenie pogodowe: sprawdź, zanim wyjdziesz", // nieuw, nalezen
+    'c.weatheralert.b': "Kiedy nadchodzi niebezpieczna pogoda, służba pogodowa wydaje ostrzeżenie w kolorach: żółtym, pomarańczowym albo czerwonym. Przy kodzie pomarańczowym albo czerwonym drogi mogą być niebezpieczne, a praca może zacząć się później albo zostać przerwana. Sprawdzaj aplikację pogodową albo wiadomości wieczorem i rano. Nie możesz bezpiecznie dojechać do pracy? Zadzwoń do przełożonego, zanim zacznie się twoja zmiana. Zapytaj odpowiednio wcześnie, co robi twoja firma przy złej pogodzie. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.weatheralert.p': "Jest kod pomarańczowy. Co robimy jutro?", // nieuw, nalezen
+    'c.weatheralert.s': "Wieczorem w wiadomościach mówią: „Jutro rano kod pomarańczowy z powodu śliskich dróg.” Jeździsz do pracy rowerem. Co robisz?", // nieuw, nalezen
+    'c.weatheralert.o1': "Jeszcze dziś wieczorem zapytaj przełożonego, co robić jutro.", // nieuw, nalezen
+    'c.weatheralert.o2': "Jutro wyjdź o zwykłej porze i zobacz, jak będzie.", // nieuw, nalezen
+    'c.weatheralert.o3': "Zostań w domu i nikomu nic nie mów.", // nieuw, nalezen
+    'c.weatheralert.w': "Twój przełożony wie, co firma robi przy złej pogodzie. Gdy zapytasz w porę, możesz zaplanować drogę albo zacząć później.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'u.future': "Później i jutro", // nieuw, nalezen
     'l.goingto': "Co będziesz robić?", // nieuw, nalezen

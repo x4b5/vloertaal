@@ -225,6 +225,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "Umiem powiedzieć, że maszyna musi być najpierw wyłączona.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "Umiem powiedzieć, że stan się nie zgadza.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "Umiem zapytać, co znaczy komunikat o błędzie.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'kjn.u.weather.1': "Umiem powiedzieć, że upał mi dokucza.", // nieuw, nalezen
+    'kjn.u.weather.2': "Umiem zapytać, czy praca się odbędzie przy złej pogodzie.", // nieuw, nalezen
     // "Straks en morgen" (u.future, 19 December 2026).
     'kjn.u.future.1': "Umiem powiedzieć, co będę później robić.", // nieuw, nalezen
     'kjn.u.future.2': "Umiem powiedzieć, co wolę robić.", // nieuw, nalezen

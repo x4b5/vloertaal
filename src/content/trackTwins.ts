@@ -25,6 +25,8 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   ['u.uitzend', 'r.contract'],
   // Veiligheid op het werk (23 November 2026): the rules of safe work.
   ['u.safework', 'r.veilig'],
+  // Weer en werk (19 December 2026): safe work in heat, cold and storm.
+  ['u.weather', 'r.veilig'],
   ['u.stage', 'r.stage'],
   ['u.grow', 'r.loopbaan'],
   ['u.pay', 'r.loon'],
