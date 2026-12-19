@@ -447,7 +447,8 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
     build: (() => { const sentence = q.get('nl') ? { ...lesson.sentences[0], nl: q.get('nl')! } : lesson.sentences[0]; return { kind: 'build' as const, sentence, tiles: buildTiles(sentence, lesson, createRng(3)), ...(q.get('all') === '1' ? { all: true as const } : {}) }; })(),
   };
   // "Zet het vooraan" (PROGRESSION.front): /?shot=front, the e-mail line "Ik verstuur de mail morgen.".
-  const mail = findLesson('l.email')!.lesson;
+  // &front=l.… another lesson's line (e.g. one with two words put first: "Elke dag kijk ik in de app.").
+  const mail = findLesson(q.get('front') ?? 'l.email')!.lesson;
   exercises.front = frontExercise(frontSource(mail)!, mail, createRng(3));
   // "Zeg dat het klaar is" (PROGRESSION.past): /?shot=past, "Ik ruim mijn plek op." → "Ik heb mijn plek opgeruimd.".
   const handover = findLesson('l.handover')!.lesson;

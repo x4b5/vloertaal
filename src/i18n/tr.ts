@@ -494,6 +494,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Şimdi ezberden: Hollandacası neydi?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: '2 hafta veya daha önceki kelimeler: {m} kelimeden {n} tanesini hâlâ biliyordun.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Fiil 2. sıradadır.', // nieuw, nalezen // nagelezen AI 28 nov
+    verbPlaceGroup: 'Birlikte giden kelimeler tek bir sıra sayılır.', // nieuw, nalezen
     pastRule: 'Bitti: heb ya da ben 2. yerde, fiil sonda.', // nieuw, nalezen // nagelezen AI 15 dec
     pastRuleBen: '“ben” şunlarla kullanılır: gitmek, gelmek ve başlamak (gaan, komen, beginnen), bir de başka bir yere gidince.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'Puan', // nieuw, nalezen // nagelezen AI 28 nov

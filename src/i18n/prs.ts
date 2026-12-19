@@ -493,6 +493,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'حالا از یاد: به هالندی چه بود؟', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'کلمه‌های ۲ هفته پیش یا قدیمی‌تر: هنوز {n} از {m} را می‌دانستید.', // nieuw, nalezen // nagelezen AI 15 dec
     verbSecond: 'فعل در جای دوم است.', // nieuw, nalezen // nagelezen AI 28 nov
+    verbPlaceGroup: 'کلمه‌هایی که با هم می‌آیند، یک جای حساب می‌شوند.', // nieuw, nalezen
     pastRule: 'تمام شده: heb یا ben در جای دوم، فعل در آخر.', // nieuw, nalezen // nagelezen AI 15 dec
     pastRuleBen: 'ben با رفتن، آمدن و شروع کردن (gaan, komen, beginnen)، و وقتی به جای دیگری می‌روید.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'امتیاز', // nieuw, nalezen // nagelezen AI 28 nov

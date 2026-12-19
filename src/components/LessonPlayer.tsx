@@ -1158,21 +1158,47 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   // A done line with "ben" (3 of the 18) also says when it is "ben"; the others keep the short rule.
   const withBen = clampAt.length > 0 && pastSaid[1]?.toLowerCase() === 'ben';
   const marked = (i: number) => i === verbAt || clampAt.includes(i);
+  // The places counted, so "plek 2" is not read as the second word (the owner, 19 December 2026:
+  // "Elke dag kijk ik": "kijk" is the third word): the words put first are one group with a small
+  // 1 over it, the verb has a 2. With more than one word put first, one line more says that words
+  // that belong together are one place.
+  const placeNum = (n: number) => <span className="place-num" aria-hidden>{n}</span>;
+  const frontGroup = verbAt > 1;
   const pairLine = pair && sayable ? (
     <div className="feedback-pair feedback-say">
       <div className="pair-say" dir="ltr">
         {diff ? (
-          <span className="pair-tiles" lang="nl">
-            {diff.map((t, i) => (
-              <span key={i} className={`ftile ${t.ok ? '' : 'ftile-miss'} ${marked(i) ? 'ftile-verb' : ''}`}>
-                {breakable(t.word)}
-                {!t.ok && <span className="sr-only" lang={saidLang(ui('incorrect', lang))}> ({said(ui('incorrect', lang))})</span>}
-              </span>
-            ))}
+          <span className={`pair-tiles ${verbAt > 0 ? 'pair-places' : ''}`} lang="nl">
+            {(() => {
+              const tile = (t: { word: string; ok: boolean }, i: number) => (
+                <span key={i} className={`ftile ${t.ok ? '' : 'ftile-miss'} ${marked(i) ? 'ftile-verb' : ''} ${i < verbAt ? 'ftile-front' : ''}`}>
+                  {i === verbAt && placeNum(2)}
+                  {breakable(t.word)}
+                  {!t.ok && <span className="sr-only" lang={saidLang(ui('incorrect', lang))}> ({said(ui('incorrect', lang))})</span>}
+                </span>
+              );
+              if (verbAt <= 0) return diff.map(tile);
+              // The words put first: one place, one group with its 1.
+              return [
+                <span key="front" className="ftile-group">{placeNum(1)}{diff.slice(0, verbAt).map(tile)}</span>,
+                ...diff.slice(verbAt).map((t, j) => tile(t, verbAt + j)),
+              ];
+            })()}
           </span>
         ) : (
-          <strong className="pair-nl" lang="nl">
-            {verbAt >= 0 || clampAt.length
+          <strong className={`pair-nl ${verbAt > 0 ? 'pair-places' : ''}`} lang="nl">
+            {verbAt > 0
+              ? (() => {
+                const words = (pair.nl ?? '').split(' ');
+                return (
+                  <>
+                    <span className="place-group">{placeNum(1)}{words.slice(0, verbAt).join(' ')}</span>{' '}
+                    <span className="verb-mark place-verb">{placeNum(2)}{words[verbAt]}</span>
+                    {words.length > verbAt + 1 ? ' ' : ''}{breakable(words.slice(verbAt + 1).join(' '))}
+                  </>
+                );
+              })()
+              : verbAt >= 0 || clampAt.length
               ? (pair.nl ?? '').split(' ').map((w, i, all) => <span key={i}>{marked(i) ? <span className="verb-mark">{w}</span> : breakable(w)}{i < all.length - 1 ? ' ' : ''}</span>)
               : breakable(pair.nl ?? '')}
           </strong>
@@ -1183,6 +1209,12 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       {/* A built sentence's meaning is in the bubble right above (the task): not again here. */}
       {ex.kind !== 'build' && pairHelp && lang && <HelpText className="pair-gloss" text={pairHelp} lang={lang} />}
       {ex.kind !== 'build' && <span className={`pair-en ${pairHelp && lang ? 'en-support' : ''}`} lang="en" dir={rtl ? 'ltr' : undefined}>{pair.meaning.en}</span>}
+      {verbAt >= 0 && frontGroup && (
+        <p className="feedback-verb">
+          <NlPair nlFirst nl="Woorden die bij elkaar horen, tellen samen als één plek." nlClass="feedback-verb-nl" text={ui('verbPlaceGroup', lang)} />
+          <HelpSay text={lang?.ui.verbPlaceGroup} lang={lang} />
+        </p>
+      )}
       {verbAt >= 0 && (
         <p className="feedback-verb">
           <NlPair nlFirst nl="Het werkwoord staat op plek 2." nlClass="feedback-verb-nl" text={ui('verbSecond', lang)} />

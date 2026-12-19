@@ -494,6 +494,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: "Hadda xusuustaada ka dheh: maxay ahayd Af-Holandiis?", // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: "Erayada 2 toddobaad ama ka badan ka hor: weli waxaad taqaanay {n} ka mid ah {m}.", // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: "Ficilku wuxuu ku jiraa booska 2aad.", // nieuw, nalezen // nagelezen AI 28 nov
+    verbPlaceGroup: 'Erayada wada socda waxay u tirsan yihiin hal boos.', // nieuw, nalezen
     pastRule: 'Waa dhammaaday: heb ama ben meesha 2aad, falka dhammaadka.', // nieuw, nalezen (AI-correctie 15 dec 2026)
     pastRuleBen: 'Ben waxaa la isticmaalaa marka la tago, la yimaado ama la bilaabo (gaan, komen, beginnen), iyo marka aad meel kale u guurto.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: "Dhibco", // nieuw, nalezen // nagelezen AI 28 nov
