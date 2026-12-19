@@ -6371,6 +6371,88 @@ const t: CultureTranslation = {
     'c.season.o2': "Bir şey söylemezsin: çiftlik doğru sayar.", // nieuw, nalezen
     'c.season.o3': "Yazmayı bırakırsın: hiçbir işe yaramaz.", // nieuw, nalezen
     'c.season.w': "Kendi listen ne yaptığını gösterir. Hatalar olur ve listenle bunların düzeltilmesini isteyebilirsin. Düzeltilmezse yardım iste.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'u.truck': "Kamyonda", // nieuw, nalezen
+    'l.truckload': "Yükü sabitlemek", // nieuw, nalezen
+    'w.oplegger': "dorse (büyük bir tırın arkadaki uzun kısmı)", // nieuw, nalezen
+    'w.lading': "yük (kamyonun içindeki her şey)", // nieuw, nalezen
+    'w.laadklep': "yük asansörü (arkada inip çıkan platform)", // nieuw, nalezen
+    'w.spanband': "spanzet (yükü tutmak için sağlam bir kayış)", // nieuw, nalezen
+    'w.verschuiven': "kaymak (yerinden oynamak)", // nieuw, nalezen
+    'w.antislipmat': "kaydırmaz mat (yük kaymasın diye lastik bir mat)", // nieuw, nalezen
+    's.truckload.1': "Yükü spanzetlerle sabitliyorum.", // nieuw, nalezen
+    's.truckload.2': "Yük kaydı. Kısa bir süre duruyorum.", // nieuw, nalezen
+    's.truckload.3': "Yük asansörü yukarı çıkmıyor.", // nieuw, nalezen
+    'c.truckload.q': "Yola çıkabilir misin?", // nieuw, nalezen
+    'c.truckload.a': "Henüz değil. Önce spanzetleri kontrol ediyorum.", // nieuw, nalezen
+    'l.drivetimes': "Sürüş ve dinlenme süreleri", // nieuw, nalezen
+    'w.rijtijd': "sürüş süresi (araç sürebileceğin saatler)", // nieuw, nalezen
+    'w.tachograaf': "takograf (sürüşünü ve dinlenmeni kaydeden cihaz)", // nieuw, nalezen
+    'w.chauffeurskaart': "sürücü kartı (takograf için kendi kartın)", // nieuw, nalezen
+    'w.rustplaats': "dinlenme tesisi (otoyol kenarında durup dinlenecek bir yer)", // nieuw, nalezen
+    'w.overnachten': "geceyi geçirmek (evde değil, başka bir yerde uyumak)", // nieuw, nalezen
+    'w.rit': "sefer (A’dan B’ye bir sürüş)", // nieuw, nalezen
+    's.drivetimes.1': "Bir saat daha sürüş sürem var.", // nieuw, nalezen
+    's.drivetimes.2': "Dört buçuk saat sürdükten sonra mola veriyorum.", // nieuw, nalezen
+    's.drivetimes.3': "Sürücü kartımı takografa takıyorum.", // nieuw, nalezen
+    'c.drivetimes.q': "Bu seferi de yapabilir misin?", // nieuw, nalezen
+    'c.drivetimes.a': "Hayır, sürüş sürem neredeyse doldu. Şimdi dinlenmem lazım.", // nieuw, nalezen
+    'l.timeslot': "Dağıtım merkezinde", // nieuw, nalezen
+    'w.tijdslot': "randevu saati (varman beklenen saat)", // nieuw, nalezen
+    'w.wachttijd': "bekleme süresi", // nieuw, nalezen
+    'w.afleveradres': "teslimat adresi", // nieuw, nalezen
+    'w.portier': "kapı görevlisi (kapıda seni içeri alan kişi)", // nieuw, nalezen
+    'w.dockdeur': "rampa kapısı (bir kamyonun yüklendiği ya da boşaltıldığı büyük kapı)", // nieuw, nalezen
+    'w.palletruil': "palet değişimi (dolu paletler yerine boş paletleri geri verirsin)", // nieuw, nalezen
+    's.timeslot.1': "Randevu saatim saat onda.", // nieuw, nalezen
+    's.timeslot.2': "Hangi rampa kapısında boşaltmam gerekiyor?", // nieuw, nalezen
+    's.timeslot.3': "İki palet eksik. Bunu taşıma senedine yazıyorum.", // nieuw, nalezen
+    'c.timeslot.q': "Geç kaldınız. Randevu saatiniz saat sekizdi.", // nieuw, nalezen
+    'c.timeslot.a': "Özür dilerim, trafiğe takıldım. Hâlâ boşaltabilir miyim?", // nieuw, nalezen
+    'l.breakdown': "Yolda arıza", // nieuw, nalezen
+    'w.pech': "arıza (“ik heb pech”: aracım bozuldu, çalışmıyor)", // nieuw, nalezen
+    'w.alarmlichten': "dörtlüler (bütün sinyaller aynı anda yanıp söner)", // nieuw, nalezen
+    'w.vluchtstrook': "emniyet şeridi (otoyolun kenarındaki şerit)", // nieuw, nalezen
+    'w.vangrail': "bariyer (yol boyunca uzanan metal korkuluk)", // nieuw, nalezen
+    'w.gevarendriehoek': "üçgen reflektör (aracın arkasına koyduğun kırmızı bir üçgen)", // nieuw, nalezen
+    'w.takelwagen': "çekici (bozulan bir aracı götürür)", // nieuw, nalezen
+    's.breakdown.1': "Otoyolda aracım arızalandı.", // nieuw, nalezen
+    's.breakdown.2': "Dörtlüleri yakıyorum ve yeleğimi giyiyorum.", // nieuw, nalezen
+    's.breakdown.3': "Bariyerin arkasında çekiciyi bekliyorum.", // nieuw, nalezen
+    'c.breakdown.q': "Tam olarak neredesin?", // nieuw, nalezen
+    'c.breakdown.a': "Emniyet şeridinde, çıkıştan hemen sonra. Dörtlüler yanıyor.", // nieuw, nalezen
+    'c.truckload': "Yola çıkmadan önce yükü kontrol et", // nieuw, nalezen
+    'c.truckload.b': "Kayan bir yük kamyonu devirebilir ya da kapılar açılınca dışarı düşebilir. Yola çıkmadan önce yükün sabitlendiğini kontrol et: spanzetlerle, kaydırmaz matlarla ya da dorsenin duvarlarına dayayarak. İlk kilometrelerden sonra ve bir şey yüklenen ya da boşaltılan her duraktan sonra tekrar kontrol et. Sağlam olduğundan emin değil misin? Yolda değil, yola çıkmadan önce sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.truckload.p': "Yük iyi sabitlendi mi?", // nieuw, nalezen
+    'c.truckload.s': "Depo dorseni yükledi. Arkadaki paletlerin spanzetle bağlanmadığını görüyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.truckload.o1': "Önce onları bağlar, sonra yola çıkarsın.", // nieuw, nalezen
+    'c.truckload.o2': "Yola çıkarsın: yükü depo yükledi.", // nieuw, nalezen
+    'c.truckload.o3': "Yavaş sürersin, bir şey olmaz.", // nieuw, nalezen
+    'c.truckload.w': "Yoldan önce yükü son gören sensin. Birkaç dakika spanzet bağlamak, yola dökülen bir yükten daha az iştir.", // nieuw, nalezen
+    'c.drivetimes': "Sürüş süren bir kuraldır, bir istek değil", // nieuw, nalezen
+    'c.drivetimes.b': "3,5 tonun üstündeki kamyonlar için Avrupa kuralları ne kadar sürebileceğini belirler. Dört buçuk saat sürdükten sonra en az 45 dakika mola verirsin. Takograf, sürücü kartınla birlikte sürüşünü ve dinlenmeni kaydeder. Şirket, seferlerini bu kurallara uyabileceğin şekilde planlamalıdır. Takografı asla kimsenin değiştirmesine izin verme ve asla başkasının kartıyla sürme. Genel bilgi. Kendi durumun için sendikaya, Juridisch Loket’e veya FairWork’e sor.", // nieuw, nalezen
+    'c.drivetimes.p': "Şimdi önce mola vermem lazım.", // nieuw, nalezen
+    'c.drivetimes.s': "Planlamacı arıyor: “Bir saat daha sür, sonra varmış olursun.” Dört buçuk saattir sürüyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.drivetimes.o1': "Önce molanı verir, sonra devam edersin.", // nieuw, nalezen
+    'c.drivetimes.o2': "Devam edersin: sadece bir saat.", // nieuw, nalezen
+    'c.drivetimes.o3': "Kartını çıkarır ve devam edersin.", // nieuw, nalezen
+    'c.drivetimes.w': "Yorgun sürücüler kazaya yol açar. Mola kuraldır ve şirket seferini mola verebileceğin şekilde planlamalıdır.", // nieuw, nalezen
+    'c.timeslot': "İmzalamadan önce taşıma senedine yaz", // nieuw, nalezen
+    'c.timeslot.b': "Dağıtım merkezinde getirdiklerini kontrol ederler. Bir şey eksik ya da hasarlı mı? Kimse imzalamadan önce bunu taşıma senedine (vrachtbrief) yaz ve teslim alan kişiden de imzalamasını iste. Şirketin izin veriyorsa bir fotoğraf çek. Not olmadan, bir şeyin yanlış olduğunu sonradan göstermek zordur. Randevu saatine geç mi kalıyorsun? Öğrenir öğrenmez planlamacını ara. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.timeslot.p': "Hasarı taşıma senedine yazıyorum.", // nieuw, nalezen
+    'c.timeslot.s': "Boşaltmada bir palet kırık. Teslim alan kişi diyor ki: “Sen imzala, sonra hallederiz.” Ne yaparsın?", // nieuw, nalezen
+    'c.timeslot.o1': "Taşıma senedine yazar, sonra imzalarsın.", // nieuw, nalezen
+    'c.timeslot.o2': "İmzalarsın: onlar halleder.", // nieuw, nalezen
+    'c.timeslot.o3': "Hiçbir şey söylemeden paleti geri alırsın.", // nieuw, nalezen
+    'c.timeslot.w': "Taşıma senedindeki bir not, teslimatta neyin yanlış olduğunu gösterir. Not olmadan bunu sonradan göstermek zordur.", // nieuw, nalezen
+    'c.breakdown': "Arıza: bariyerin arkasına geç", // nieuw, nalezen
+    'c.breakdown.b': "Aracın arızalanırsa emniyet şeridine ya da bir dinlenme tesisine gitmeye çalış. Dörtlüleri yak ve araçtan inmeden önce reflektörlü yeleğini giy. Trafikten uzak taraftan in ve kamyonun içinde ya da yanında değil, bariyerin arkasında bekle. Üçgen reflektörü sadece güvenle koyabiliyorsan koy. Sonra planlamacını ya da yol yardım servisini ara. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.breakdown.p': "Aracım arızalandı. Emniyet şeridindeyim.", // nieuw, nalezen
+    'c.breakdown.s': "Kamyonun otoyolda duruyor. Emniyet şeridindesin. Ne yaparsın?", // nieuw, nalezen
+    'c.breakdown.o1': "Dörtlüleri yakar, yeleği giyer, bariyerin arkasında beklersin.", // nieuw, nalezen
+    'c.breakdown.o2': "Kabinde kalır ve beklersin.", // nieuw, nalezen
+    'c.breakdown.o3': "Kamyonun yanında durur ve telefon edersin.", // nieuw, nalezen
+    'c.breakdown.w': "Bir otomobil emniyet şeridindeki bir araca çarpabilir. Bariyerin arkasında onun yolundan uzaktasın.", // nieuw, nalezen
   },
 };
 

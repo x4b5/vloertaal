@@ -3267,6 +3267,47 @@ ______________________________________________________________
 
 ---
 
+### c.drivetimes — Your driving time is a rule, not a wish (nieuw, 19 december 2026)
+
+*Unit „Op de vrachtwagen”, les „Driving and rest times” (`l.drivetimes`)*
+
+**Samenvatting (NL):** Voor vrachtwagens boven 3,5 ton zeggen Europese regels hoe lang je mag rijden. Na vierenhalf uur rijden neem je minstens 45 minuten pauze. De tachograaf registreert je rijden en je rust, met je chauffeurskaart. Het bedrijf moet je ritten zo plannen dat je je aan die regels kunt houden. Laat nooit iemand de tachograaf veranderen, en rijd nooit met de kaart van een ander. Situatie: de planner vraagt na vierenhalf uur rijden om nog een uur door te rijden: eerst pauze nemen.
+
+**Tekst (Engels, wordt vertaald):**
+
+> For lorries over 3.5 tonnes, European rules say how long you may drive. After four and a half hours of driving, you take a break of at least 45 minutes. The tachograph records your driving and your rest, with your driver card. The company must plan your trips so that you can follow these rules. Never let anyone change the tachograph, and never drive with another person’s card.
+>
+> *General information. For your situation: ask the union, the Juridisch Loket or FairWork.*
+
+**Grondslag (onze lezing):** Verordening (EG) 561/2006: art. 2 lid 1 (goederenvervoer met een toegestane maximummassa, met aanhanger of oplegger, van meer dan 3,5 ton), art. 7 (na een rijperiode van 4,5 uur een onderbreking van minstens 45 minuten; die mag worden gesplitst in 15 en 30 minuten, wat de tip niet noemt) en art. 10 lid 2 (de onderneming organiseert het werk zo dat de bestuurder de regels kan naleven). Verordening (EU) 165/2014: art. 27 (de bestuurderskaart is persoonlijk; een bestuurder gebruikt alleen zijn eigen kaart) en art. 32 lid 3 (manipulatie van de tachograaf is verboden). België: dezelfde Europese verordeningen, dus geen eigen Belgische versie; alleen de slotregel wordt Belgisch (vakbond, justitiehuis, Payoke).
+
+**Zeg het zo (Nederlands):** „Ik moet nu eerst pauze nemen.” — *I must take my break first now.*
+
+**Situatie in de les:** The planner calls: "Just drive on for one more hour, then you are there." You have driven four and a half hours. What do you do?  
+**Goede antwoord:** Take your break first, then drive on.  
+**Uitleg na het antwoord (`c.drivetimes.w`):** Tired drivers cause accidents. The break is the rule, and the company must plan your trip so that you can take it.
+
+**⚠ Getallen en termijnen:**
+- 3,5 ton (de grens van de verordening).
+- Na vierenhalf uur rijden minstens 45 minuten pauze.
+
+**Onze eigen vraag hierbij:**
+- Sinds 1 juli 2026 vallen ook lichte bedrijfswagens boven 2,5 ton in het internationale vervoer onder de rij- en rusttijden (Mobiliteitspakket, Verordening 2020/1054). De tip noemt alleen „over 3.5 tonnes”: is dat voor deze doelgroep (vrachtwagenchauffeurs) genoeg, of hoort de bestelbus in internationaal vervoer erbij?
+- „After four and a half hours of driving, you take a break of at least 45 minutes”: is het goed dat de tip de splitsing (15 + 30 minuten) weglaat, zodat de regel eenvoudig blijft?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
 ## Werkregels: gewijzigde beweringen (17 oktober 2026)
 
 De track **Werkregels** is voor mensen die al Nederlands spreken. De teksten staan alleen in het

@@ -443,6 +443,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "می‌پرسند چقدر: عدد، و اینکه چرا کار آهسته است.", // nieuw, nalezen
     'c.fieldbody.a.why': "پیشنهاد نوبتی کار کردن: قبول، و دلیلش.", // nieuw, nalezen
     'c.season.a.why': "می‌پرسند چطور به مزرعه بروند: مینی‌بوس، ساعت، و جا.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "می‌پرسند می‌توانی راه بیفتی یا نه: هنوز نه، اول تسمه‌ها.", // nieuw, nalezen
+    'c.drivetimes.a.why': "می‌خواهند یک سرویس دیگر هم بروی: نه، زمان رانندگی‌ات تمام شده.", // nieuw, nalezen
+    'c.timeslot.a.why': "می‌گویند دیر کرده‌ای: عذرخواهی، دلیل، و یک سؤال.", // nieuw, nalezen
+    'c.breakdown.a.why': "می‌پرسند کجایی: جای دقیق، و فلاشر.", // nieuw, nalezen
   },
 };
 

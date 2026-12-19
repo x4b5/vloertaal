@@ -347,6 +347,10 @@ const PENDING_RECORDING = new Set<string>([
   'Twee kisten. Het gaat langzaam, de grond is hard.',
   'Graag. Mijn knieën doen pijn van het knielen.',
   'Het busje haalt je om zes uur op bij de huisvesting.',
+  'Nog niet. Ik controleer eerst de spanbanden.',  // "Op de vrachtwagen" (u.truck, 19 December 2026):
+  'Nee, mijn rijtijd is bijna op. Ik moet nu rusten.',
+  'Sorry, ik stond in de file. Kan ik nog lossen?',
+  'Op de vluchtstrook, vlak na de afrit. De alarmlichten staan aan.',
 ]);
 
 

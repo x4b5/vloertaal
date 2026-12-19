@@ -6370,6 +6370,88 @@ const t: CultureTranslation = {
     'c.season.o2': "Sag nichts: Der Betrieb zählt richtig.", // nieuw, nalezen
     'c.season.o3': "Hör auf mit dem Aufschreiben: Es bringt nichts.", // nieuw, nalezen
     'c.season.w': "Deine eigene Liste zeigt, was du gemacht hast. Fehler passieren, und mit deiner Liste kannst du darum bitten, sie zu korrigieren. Wird es nicht korrigiert, hol dir Hilfe.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'u.truck': "Auf dem Lkw", // nieuw, nalezen
+    'l.truckload': "Die Ladung sichern", // nieuw, nalezen
+    'w.oplegger': "der Auflieger (der lange hintere Teil eines großen Lkw)", // nieuw, nalezen
+    'w.lading': "die Ladung (alles, was im Lkw ist)", // nieuw, nalezen
+    'w.laadklep': "die Ladebordwand (die Plattform hinten, die hoch- und runterfährt)", // nieuw, nalezen
+    'w.spanband': "der Spanngurt (ein starkes Band, das die Ladung festhält)", // nieuw, nalezen
+    'w.verschuiven': "verrutschen (von seinem Platz rutschen)", // nieuw, nalezen
+    'w.antislipmat': "die Antirutschmatte (eine Gummimatte, damit die Ladung nicht rutscht)", // nieuw, nalezen
+    's.truckload.1': "Ich sichere die Ladung mit Spanngurten.", // nieuw, nalezen
+    's.truckload.2': "Die Ladung ist verrutscht. Ich halte kurz an.", // nieuw, nalezen
+    's.truckload.3': "Die Ladebordwand geht nicht hoch.", // nieuw, nalezen
+    'c.truckload.q': "Kannst du losfahren?", // nieuw, nalezen
+    'c.truckload.a': "Noch nicht. Ich prüfe zuerst die Spanngurte.", // nieuw, nalezen
+    'l.drivetimes': "Lenk- und Ruhezeiten", // nieuw, nalezen
+    'w.rijtijd': "die Lenkzeit (die Stunden, die du fahren darfst)", // nieuw, nalezen
+    'w.tachograaf': "der Fahrtenschreiber (das Gerät, das aufzeichnet, wann du fährst und wann du ruhst)", // nieuw, nalezen
+    'w.chauffeurskaart': "die Fahrerkarte (deine eigene Karte für den Fahrtenschreiber)", // nieuw, nalezen
+    'w.rustplaats': "der Rastplatz (ein Platz an der Autobahn, um anzuhalten und auszuruhen)", // nieuw, nalezen
+    'w.overnachten': "übernachten (woanders schlafen, nicht zu Hause)", // nieuw, nalezen
+    'w.rit': "die Fahrt, die Tour (einmal von A nach B fahren)", // nieuw, nalezen
+    's.drivetimes.1': "Ich habe noch eine Stunde Lenkzeit.", // nieuw, nalezen
+    's.drivetimes.2': "Nach viereinhalb Stunden Fahrt mache ich Pause.", // nieuw, nalezen
+    's.drivetimes.3': "Ich stecke meine Fahrerkarte in den Fahrtenschreiber.", // nieuw, nalezen
+    'c.drivetimes.q': "Kannst du diese Tour auch noch fahren?", // nieuw, nalezen
+    'c.drivetimes.a': "Nein, meine Lenkzeit ist fast um. Ich muss mich jetzt ausruhen.", // nieuw, nalezen
+    'l.timeslot': "Im Verteilzentrum", // nieuw, nalezen
+    'w.tijdslot': "das Zeitfenster (die Zeit, zu der du ankommen sollst)", // nieuw, nalezen
+    'w.wachttijd': "die Wartezeit", // nieuw, nalezen
+    'w.afleveradres': "die Lieferadresse", // nieuw, nalezen
+    'w.portier': "der Pförtner (die Person am Tor, die dich hereinlässt)", // nieuw, nalezen
+    'w.dockdeur': "das Ladetor (das große Tor, an dem ein Lkw be- oder entladen wird)", // nieuw, nalezen
+    'w.palletruil': "der Palettentausch (du gibst leere Paletten für volle zurück)", // nieuw, nalezen
+    's.timeslot.1': "Mein Zeitfenster ist um zehn Uhr.", // nieuw, nalezen
+    's.timeslot.2': "An welchem Ladetor muss ich entladen?", // nieuw, nalezen
+    's.timeslot.3': "Zwei Paletten fehlen. Ich schreibe es auf den Frachtbrief.", // nieuw, nalezen
+    'c.timeslot.q': "Sie sind zu spät. Ihr Zeitfenster war um acht Uhr.", // nieuw, nalezen
+    'c.timeslot.a': "Entschuldigung, ich stand im Stau. Kann ich noch entladen?", // nieuw, nalezen
+    'l.breakdown': "Eine Panne unterwegs", // nieuw, nalezen
+    'w.pech': "die Panne („ik heb pech“: mein Fahrzeug fährt nicht mehr)", // nieuw, nalezen
+    'w.alarmlichten': "die Warnblinkanlage (alle Blinker blinken gleichzeitig)", // nieuw, nalezen
+    'w.vluchtstrook': "der Standstreifen (der Streifen am Rand der Autobahn)", // nieuw, nalezen
+    'w.vangrail': "die Leitplanke (der Zaun aus Metall an der Straße)", // nieuw, nalezen
+    'w.gevarendriehoek': "das Warndreieck (ein rotes Dreieck, das du hinter das Fahrzeug stellst)", // nieuw, nalezen
+    'w.takelwagen': "der Abschleppwagen (er bringt ein kaputtes Fahrzeug weg)", // nieuw, nalezen
+    's.breakdown.1': "Ich habe eine Panne auf der Autobahn.", // nieuw, nalezen
+    's.breakdown.2': "Ich schalte die Warnblinkanlage ein und ziehe meine Warnweste an.", // nieuw, nalezen
+    's.breakdown.3': "Ich warte hinter der Leitplanke auf den Abschleppwagen.", // nieuw, nalezen
+    'c.breakdown.q': "Wo genau stehst du?", // nieuw, nalezen
+    'c.breakdown.a': "Auf dem Standstreifen, kurz nach der Ausfahrt. Die Warnblinkanlage ist an.", // nieuw, nalezen
+    'c.truckload': "Prüf die Ladung, bevor du losfährst", // nieuw, nalezen
+    'c.truckload.b': "Eine Ladung, die verrutscht, kann den Lkw umkippen lassen, oder sie fällt heraus, wenn die Türen aufgehen. Prüf vor der Abfahrt, ob die Ladung gesichert ist: mit Spanngurten, Antirutschmatten oder an den Wänden des Aufliegers. Prüf noch einmal nach den ersten Kilometern und nach jedem Halt, an dem etwas geladen oder entladen wurde. Nicht sicher, ob sie fest ist? Frag vor der Abfahrt, nicht unterwegs. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.truckload.p': "Ist die Ladung gut gesichert?", // nieuw, nalezen
+    'c.truckload.s': "Das Lager hat deinen Auflieger beladen. Du siehst, dass die Paletten hinten nicht festgezurrt sind. Was machst du?", // nieuw, nalezen
+    'c.truckload.o1': "Zurr sie zuerst fest, dann fahr los.", // nieuw, nalezen
+    'c.truckload.o2': "Fahr los: Das Lager hat geladen.", // nieuw, nalezen
+    'c.truckload.o3': "Fahr langsam, das geht schon gut.", // nieuw, nalezen
+    'c.truckload.w': "Nach dir sieht niemand mehr die Ladung, bevor sie auf die Straße geht. Ein paar Minuten Festzurren sind weniger Arbeit als eine Ladung auf der Straße.", // nieuw, nalezen
+    'c.drivetimes': "Deine Lenkzeit ist eine Regel, kein Wunsch", // nieuw, nalezen
+    'c.drivetimes.b': "Für Lkw über 3,5 Tonnen sagen europäische Regeln, wie lange du fahren darfst. Nach viereinhalb Stunden Fahrt machst du mindestens 45 Minuten Pause. Der Fahrtenschreiber zeichnet mit deiner Fahrerkarte auf, wann du fährst und wann du ruhst. Die Firma muss deine Touren so planen, dass du diese Regeln einhalten kannst. Lass nie jemanden den Fahrtenschreiber verändern, und fahr nie mit der Karte einer anderen Person. Allgemeine Informationen. Für deine Situation: Frag die Gewerkschaft, das Juridisch Loket oder FairWork.", // nieuw, nalezen
+    'c.drivetimes.p': "Ich muss jetzt zuerst meine Pause machen.", // nieuw, nalezen
+    'c.drivetimes.s': "Der Planer ruft an: „Fahr einfach noch eine Stunde weiter, dann bist du da.“ Du bist viereinhalb Stunden gefahren. Was machst du?", // nieuw, nalezen
+    'c.drivetimes.o1': "Mach zuerst deine Pause, dann fahr weiter.", // nieuw, nalezen
+    'c.drivetimes.o2': "Fahr weiter: Es ist nur eine Stunde.", // nieuw, nalezen
+    'c.drivetimes.o3': "Nimm deine Karte heraus und fahr weiter.", // nieuw, nalezen
+    'c.drivetimes.w': "Müde Fahrer verursachen Unfälle. Die Pause ist die Regel, und die Firma muss deine Tour so planen, dass du sie machen kannst.", // nieuw, nalezen
+    'c.timeslot': "Schreib es auf den Frachtbrief, bevor du unterschreibst", // nieuw, nalezen
+    'c.timeslot.b': "Im Verteilzentrum prüfen sie, was du bringst. Fehlt etwas oder ist etwas beschädigt? Schreib es auf den Frachtbrief (vrachtbrief), bevor jemand unterschreibt, und bitte den Empfänger, auch zu unterschreiben. Mach ein Foto, wenn deine Firma das erlaubt. Ohne Notiz ist es später schwer zu zeigen, dass etwas nicht stimmte. Kommst du zu spät für dein Zeitfenster? Ruf deinen Planer an, sobald du es weißt. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.timeslot.p': "Ich schreibe den Schaden auf den Frachtbrief.", // nieuw, nalezen
+    'c.timeslot.s': "Beim Entladen ist eine Palette kaputt. Der Empfänger sagt: „Unterschreiben Sie einfach, wir klären das später.“ Was machst du?", // nieuw, nalezen
+    'c.timeslot.o1': "Schreib es auf den Frachtbrief, dann unterschreib.", // nieuw, nalezen
+    'c.timeslot.o2': "Unterschreib: Die klären das schon.", // nieuw, nalezen
+    'c.timeslot.o3': "Nimm die Palette wieder mit und sag nichts.", // nieuw, nalezen
+    'c.timeslot.w': "Eine Notiz auf dem Frachtbrief zeigt, was bei der Lieferung nicht stimmte. Ohne Notiz ist das später schwer zu zeigen.", // nieuw, nalezen
+    'c.breakdown': "Eine Panne: Geh hinter die Leitplanke", // nieuw, nalezen
+    'c.breakdown.b': "Wenn du eine Panne hast, versuch, auf den Standstreifen oder einen Rastplatz zu kommen. Schalte die Warnblinkanlage ein, und zieh deine Warnweste an, bevor du aussteigst. Steig auf der Seite aus, die vom Verkehr weg ist, und warte hinter der Leitplanke, nicht im oder neben dem Lkw. Stell das Warndreieck nur auf, wenn du das sicher tun kannst. Ruf dann deinen Planer oder den Pannendienst an. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.breakdown.p': "Ich habe eine Panne. Ich stehe auf dem Standstreifen.", // nieuw, nalezen
+    'c.breakdown.s': "Dein Lkw bleibt auf der Autobahn stehen. Du stehst auf dem Standstreifen. Was machst du?", // nieuw, nalezen
+    'c.breakdown.o1': "Warnblinker an, Weste an, hinter der Leitplanke warten.", // nieuw, nalezen
+    'c.breakdown.o2': "Bleib in der Kabine und warte.", // nieuw, nalezen
+    'c.breakdown.o3': "Stell dich neben den Lkw und telefonier.", // nieuw, nalezen
+    'c.breakdown.w': "Ein Auto kann ein Fahrzeug auf dem Standstreifen rammen. Hinter der Leitplanke bist du aus dem Weg.", // nieuw, nalezen
   },
 };
 

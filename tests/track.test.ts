@@ -110,6 +110,8 @@ const RECREATIE = ['u.hotel', 'u.recreation'];
 const DERDE = ['u.homeinstall', 'u.evbike', 'u.foodintake', 'u.stock'];
 /** "Op het land" (u.field, 19 December 2026): the third own unit of Tuinbouw, appended after "Straks en morgen" in the same way. */
 const FIELD = ['u.field'];
+/** "Op de vrachtwagen" (u.truck, 19 December 2026): the fourth own unit of Logistiek, appended after "Op het land" in the same way. */
+const TRUCK = ['u.truck'];
 /**
  * "Weer en werk" (u.weather, 19 December 2026): a basis unit appended after everything else. With a
  * sector it comes with the other late basis units, right after "Klanten helpen"; with none it is
@@ -121,19 +123,19 @@ const FUTURE = ['u.future'];
 const expectedOrder = (own: string | string[] | null) => {
   const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id));
   const rest = SECTOR_UNITS.filter((id) => !main.includes(id));
-  const late = [...LATE_SECTOR_UNITS, ...LATE_OWN, ...NEWEST_SECTOR_UNITS, ...NEWEST_AFTER_BASIS, ...DIEREN, ...RECREATIE, ...DERDE, ...FIELD].filter((id) => !main.includes(id));
+  const late = [...LATE_SECTOR_UNITS, ...LATE_OWN, ...NEWEST_SECTOR_UNITS, ...NEWEST_AFTER_BASIS, ...DIEREN, ...RECREATIE, ...DERDE, ...FIELD, ...TRUCK].filter((id) => !main.includes(id));
   // "In de winkel" became the own unit of Winkel (31 October 2026): with a sector it now waits with
   // the other sectors' units (in its course place, after Schoonmaak), unless it is the own one.
   return own
     ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...PAST, ...WEATHER, ...FUTURE, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
-    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE, ...DERDE, ...WEATHER, ...FUTURE, ...FIELD];
+    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE, ...DERDE, ...WEATHER, ...FUTURE, ...FIELD, ...TRUCK];
 };
 
 /** routeOrder for every sector, written out from the course as it was before the work-rules track. */
 const TAAL_ORDER: Record<string, string[]> = {
   undefined: expectedOrder(null),
   none: expectedOrder(null),
-  logistics: expectedOrder(['u.warehouse', 'u.delivery', 'u.stock']),
+  logistics: expectedOrder(['u.warehouse', 'u.delivery', 'u.stock', 'u.truck']),
   construction: expectedOrder(['u.build', 'u.afbouw', 'u.ruwbouw']),
   production: expectedOrder(['u.factory', 'u.machines', 'u.montage', 'u.process']),
   care: expectedOrder(['u.care', 'u.carework']),

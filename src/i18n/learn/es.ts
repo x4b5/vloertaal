@@ -442,6 +442,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "Te preguntan cuánto: el número, y por qué va despacio.", // nieuw, nalezen
     'c.fieldbody.a.why': "Te proponen turnaros: sí, y por qué ayuda.", // nieuw, nalezen
     'c.season.a.why': "Te preguntan cómo llegar: la furgoneta, la hora y el sitio.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "Te preguntan si puedes salir: todavía no, primero las cinchas.", // nieuw, nalezen
+    'c.drivetimes.a.why': "Te piden hacer un viaje más: no, tu tiempo de conducción se ha acabado.", // nieuw, nalezen
+    'c.timeslot.a.why': "Te dicen que llegas tarde: perdón, el motivo, y una pregunta.", // nieuw, nalezen
+    'c.breakdown.a.why': "Te preguntan dónde estás: el sitio exacto, y las luces.", // nieuw, nalezen
   },
 };
 

@@ -6370,6 +6370,88 @@ const t: CultureTranslation = {
     'c.season.o2': "Waxba ha odhan: beertu si sax ah ayay u tirisaa.", // nieuw, nalezen
     'c.season.o3': "Jooji qoritaanka: faa'iido ma leh.", // nieuw, nalezen
     'c.season.w': "Liiskaagu wuxuu muujinayaa waxa aad qabatay. Khaladaad way dhacaan, liiskaagana waxaad ku codsan kartaa in la saxo. Haddii aan la saxin, caawimaad weydii.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'u.truck': "Baabuurka xamuulka", // nieuw, nalezen
+    'l.truckload': "Adkaynta xamuulka", // nieuw, nalezen
+    'w.oplegger': "tarelada (qaybta dheer ee gadaal ee baabuur xamuul weyn)", // nieuw, nalezen
+    'w.lading': "xamuulka (wax kasta oo baabuurka ku jira)", // nieuw, nalezen
+    'w.laadklep': "wiishka gadaal (sagxadda gadaasha ee kor iyo hoos u socota)", // nieuw, nalezen
+    'w.spanband': "suunka xajinta (suun adag oo xamuulka haya)", // nieuw, nalezen
+    'w.verschuiven': "ka dhaqaaqid (meeshiisa ka guurid)", // nieuw, nalezen
+    'w.antislipmat': "rooga aan siibanin (roog rabar ah si xamuulku uusan u siibanin)", // nieuw, nalezen
+    's.truckload.1': "Xamuulka waxaan ku adkaynayaa suumanka xajinta.", // nieuw, nalezen
+    's.truckload.2': "Xamuulku meeshiisa wuu ka dhaqaaqay. Wax yar ayaan istaagayaa.", // nieuw, nalezen
+    's.truckload.3': "Wiishka gadaal kor uma kaco.", // nieuw, nalezen
+    'c.truckload.q': "Ma dhaqaaqi kartaa?", // nieuw, nalezen
+    'c.truckload.a': "Weli maya. Marka hore suumanka xajinta ayaan hubinayaa.", // nieuw, nalezen
+    'l.drivetimes': "Waqtiyada wadidda iyo nasashada", // nieuw, nalezen
+    'w.rijtijd': "waqtiga wadidda (saacadaha aad wadi karto)", // nieuw, nalezen
+    'w.tachograaf': "takograafka (qalabka diiwaangeliya wadiddaada iyo nasashadaada)", // nieuw, nalezen
+    'w.chauffeurskaart': "kaarka darawalka (kaarkaaga gaarka ah ee takograafka)", // nieuw, nalezen
+    'w.rustplaats': "meesha nasashada (meel waddada weyn agteeda ah oo lagu istaago lagana nasto)", // nieuw, nalezen
+    'w.overnachten': "habeen ku hoyasho (meel kale ku seexasho, ma aha guriga)", // nieuw, nalezen
+    'w.rit': "safarka (hal wadid oo A ilaa B ah)", // nieuw, nalezen
+    's.drivetimes.1': "Waxaa ii haray hal saac oo waqti wadid ah.", // nieuw, nalezen
+    's.drivetimes.2': "Afar saacadood iyo bar oo wadid ah kadib, nasasho ayaan qaataa.", // nieuw, nalezen
+    's.drivetimes.3': "Kaarka darawalka ayaan gelinayaa takograafka.", // nieuw, nalezen
+    'c.drivetimes.q': "Safarkan sidoo kale ma samayn kartaa?", // nieuw, nalezen
+    'c.drivetimes.a': "Maya, waqtiga wadiddaydu ku dhowaad wuu dhammaaday. Hadda waa inaan nasto.", // nieuw, nalezen
+    'l.timeslot': "Xarunta qaybinta", // nieuw, nalezen
+    'w.tijdslot': "waqtiga laguu qabtay (waqtiga lagaa sugayo inaad timaaddo)", // nieuw, nalezen
+    'w.wachttijd': "waqtiga sugitaanka", // nieuw, nalezen
+    'w.afleveradres': "cinwaanka gaarsiinta", // nieuw, nalezen
+    'w.portier': "ilaalada albaabka (qofka albaabka jooga ee ku soo gelinaya)", // nieuw, nalezen
+    'w.dockdeur': "albaabka rarka (albaabka weyn ee baabuurka xamuulka lagu raro ama laga dejiyo)", // nieuw, nalezen
+    'w.palletruil': "isweydaarsiga baaleetyada (baaleetyo madhan ayaad u celisaa kuwa buuxa beddelkooda)", // nieuw, nalezen
+    's.timeslot.1': "Waqtigayga laygu qabtay waa saacadda tobanka.", // nieuw, nalezen
+    's.timeslot.2': "Albaabka rarka kee baan xamuulka ka dejiyaa?", // nieuw, nalezen
+    's.timeslot.3': "Laba baaleet ayaa maqan. Waxaan ku qorayaa warqadda xamuulka.", // nieuw, nalezen
+    'c.timeslot.q': "Waad daahday. Waqtigaaga laguu qabtay wuxuu ahaa saacadda siddeedda.", // nieuw, nalezen
+    'c.timeslot.a': "Waan ka xumahay, saxmad baabuur ayaan ku jiray. Weli ma dejin karaa?", // nieuw, nalezen
+    'l.breakdown': "Cillad baabuur oo waddada ah", // nieuw, nalezen
+    'w.pech': "cillad (“ik heb pech”: baabuurkaygu wuu istaagay, ma shaqaynayo)", // nieuw, nalezen
+    'w.alarmlichten': "nalalka digniinta (dhammaan siganaalladu hal mar ayay biligleeyaan)", // nieuw, nalezen
+    'w.vluchtstrook': "jidka cidhifka (xariijinta dhinaca waddada weyn)", // nieuw, nalezen
+    'w.vangrail': "xayndaabka waddada (ood bir ah oo waddada dhinaceeda socota)", // nieuw, nalezen
+    'w.gevarendriehoek': "saddex-geeslaha digniinta (saddex-gees cas oo aad dhigto baabuurka gadaashiisa)", // nieuw, nalezen
+    'w.takelwagen': "baabuurka jiidista (wuxuu qaadaa baabuur xumaaday)", // nieuw, nalezen
+    's.breakdown.1': "Baabuurku waa iga xumaaday waddada weyn dushiisa.", // nieuw, nalezen
+    's.breakdown.2': "Nalalka digniinta ayaan shidayaa, jaakaddaydana waan xiranayaa.", // nieuw, nalezen
+    's.breakdown.3': "Xayndaabka waddada gadaashiisa ayaan ku sugayaa baabuurka jiidista.", // nieuw, nalezen
+    'c.breakdown.q': "Xaggee si sax ah u joogtaa?", // nieuw, nalezen
+    'c.breakdown.a': "Jidka cidhifka, isla marka la dhaafo bixitaanka. Nalalka digniintu way shidan yihiin.", // nieuw, nalezen
+    'c.truckload': "Hubi xamuulka ka hor inta aadan dhaqaaqin", // nieuw, nalezen
+    'c.truckload.b': "Xamuul dhaqaaqa wuxuu keeni karaa in baabuurku rogmado, ama inuu soo dhaco marka albaabada la furo. Ka hor inta aadan dhaqaaqin, hubi in xamuulka la adkeeyey: suumanka xajinta, roogagga aan siibanin ama adigoo ku tiirinaya derbiyada tarelada. Mar kale hubi kiiloomitirada ugu horreeya kadib, iyo joogsi kasta oo wax lagu raray ama laga dejiyey kadib. Ma hubtid inuu adag yahay? Weydii ka hor inta aadan dhaqaaqin, ma aha markaad waddada joogto. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.truckload.p': "Xamuulka si fiican ma loo adkeeyey?", // nieuw, nalezen
+    'c.truckload.s': "Bakhaarku wuxuu xamuulka ku raray tareladaada. Waxaad aragtaa in baaleetyada gadaal aan suun lagu xirin. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.truckload.o1': "Marka hore suun ku xir, kadib dhaqaaq.", // nieuw, nalezen
+    'c.truckload.o2': "Dhaqaaq: bakhaarka ayaa raray.", // nieuw, nalezen
+    'c.truckload.o3': "Si tartiib ah u wad, wax walba way hagaagi doonaan.", // nieuw, nalezen
+    'c.truckload.w': "Adiga ayaa ah qofka ugu dambeeya ee xamuulka arka ka hor waddada. Dhawr daqiiqo oo suun xirid ah waa shaqo ka yar xamuul waddada ku daatay.", // nieuw, nalezen
+    'c.drivetimes': "Waqtiga wadiddaadu waa xeer, ma aha rabitaan", // nieuw, nalezen
+    'c.drivetimes.b': "Baabuurta xamuulka ee ka culus 3.5 tan, xeerarka Yurub ayaa sheegaya inta aad wadi karto. Afar saacadood iyo bar oo wadid ah kadib, waxaad qaadataa nasasho ugu yaraan 45 daqiiqo ah. Takograafku wuxuu diiwaangeliyaa wadiddaada iyo nasashadaada, kaarka darawalkaaga ayuuna la shaqeeyaa. Shirkaddu waa inay safarradaada u qorshayso si aad xeerarkan u raaci karto. Weligaa qofna ha u oggolaan inuu takograafka beddelo, weligaana ha ku wadin kaarka qof kale. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, Juridisch Loket ama FairWork.", // nieuw, nalezen
+    'c.drivetimes.p': "Hadda waa inaan marka hore nasasho qaato.", // nieuw, nalezen
+    'c.drivetimes.s': "Qorsheeyaha ayaa ku soo wacaya: “Hal saac oo kale sii wad, markaas waad gaartay.” Waxaad wadday afar saacadood iyo bar. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.drivetimes.o1': "Marka hore nasashadaada qaado, kadib sii wad.", // nieuw, nalezen
+    'c.drivetimes.o2': "Sii wad: waa hal saac oo keliya.", // nieuw, nalezen
+    'c.drivetimes.o3': "Kaarkaaga ka saar oo sii wad.", // nieuw, nalezen
+    'c.drivetimes.w': "Darawallada daallan ayaa shilal keena. Nasashadu waa xeerka, shirkadduna waa inay safarkaaga u qorshayso si aad u qaadan karto.", // nieuw, nalezen
+    'c.timeslot': "Ku qor warqadda xamuulka ka hor intaadan saxiixin", // nieuw, nalezen
+    'c.timeslot.b': "Xarunta qaybinta waxay hubiyaan waxa aad keentay. Wax ma maqan yihiin ama ma waxyeelloobeen? Ku qor warqadda xamuulka (vrachtbrief) ka hor inta aan qofna saxiixin, oo qaataha weydii inuu isna saxiixo. Sawir qaad haddii shirkaddaadu ogolaato. Qoraal la'aan, way adag tahay in hadhow la muujiyo in wax khaldanaayeen. Ma ka daahday waqtigaaga laguu qabtay? U wac qorsheeyahaaga isla marka aad ogaato. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.timeslot.p': "Waxyeellada waxaan ku qorayaa warqadda xamuulka.", // nieuw, nalezen
+    'c.timeslot.s': "Marka la dejinayo, hal baaleet ayaa jaban. Qaatahu wuxuu yiri: “Saxiix uun, hadhow ayaan xallin doonnaa.” Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.timeslot.o1': "Ku qor warqadda xamuulka, kadib saxiix.", // nieuw, nalezen
+    'c.timeslot.o2': "Saxiix: iyaga ayaa xallin doona.", // nieuw, nalezen
+    'c.timeslot.o3': "Baaleetka dib u qaado adigoon waxba odhan.", // nieuw, nalezen
+    'c.timeslot.w': "Qoraal ku yaal warqadda xamuulka ayaa muujinaya waxa khaldanaa markii la gaarsiiyey. La'aantiis, way adag tahay in hadhow la muujiyo.", // nieuw, nalezen
+    'c.breakdown': "Cillad: gal xayndaabka gadaashiisa", // nieuw, nalezen
+    'c.breakdown.b': "Haddii baabuurku kaa xumaado, isku day inaad gaarto jidka cidhifka ama meel nasasho. Shid nalalka digniinta, oo xiro jaakadda iftiinka leh ka hor inta aadan baabuurka ka degin. Ka deg dhinaca ka fog taraafikada, oo ku sug xayndaabka gadaashiisa, ma aha baabuurka gudihiisa ama agtiisa. Saddex-geeslaha digniinta dhig oo keliya haddii aad si ammaan ah u samayn karto. Kadib u wac qorsheeyahaaga ama adeegga cilladaha baabuurta. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.breakdown.p': "Baabuurku waa iga xumaaday. Jidka cidhifka ayaan joogaa.", // nieuw, nalezen
+    'c.breakdown.s': "Baabuurkaaga xamuulka ayaa ku istaagay waddada weyn. Jidka cidhifka ayaad joogtaa. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.breakdown.o1': "Nalalka shid, jaakadda xiro, xayndaabka gadaashiisa ku sug.", // nieuw, nalezen
+    'c.breakdown.o2': "Qolka darawalka ku jir oo sug.", // nieuw, nalezen
+    'c.breakdown.o3': "Baabuurka agtiisa istaag oo wac.", // nieuw, nalezen
+    'c.breakdown.w': "Gaari ayaa ku dhici kara baabuur jidka cidhifka taagan. Xayndaabka gadaashiisa, jidkiisa waad ka fogtahay.", // nieuw, nalezen
   },
 };
 

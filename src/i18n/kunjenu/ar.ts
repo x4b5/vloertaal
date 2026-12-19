@@ -234,6 +234,9 @@ const t: CultureTranslation = {
     // "Op het land" (u.field, 19 December 2026).
     'kjn.u.field.1': "أستطيع أن أسأل كيف يجب أن أقطف الفاكهة.", // nieuw, nalezen
     'kjn.u.field.2': "أستطيع أن أسأل هل آخذ أجراً بالقطعة أم أجراً بالساعة.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'kjn.u.truck.1': "أستطيع أن أقول إن وقت قيادتي انتهى.", // nieuw, nalezen
+    'kjn.u.truck.2': "أستطيع أن أقول أين توقّفت بسبب عطل.", // nieuw, nalezen
   },
 };
 

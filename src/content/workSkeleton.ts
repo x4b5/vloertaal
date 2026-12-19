@@ -481,4 +481,10 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.fieldbody", title: "Kneeling, squatting, stretching" },
       { id: "l.season", title: "The season" },
   ] },
+  { id: "u.truck", title: "On the lorry", titleNl: "Op de vrachtwagen", emoji: "🚛", color: "#7c3f1d", lessons: [
+      { id: "l.truckload", title: "Securing the load" },
+      { id: "l.drivetimes", title: "Driving and rest times" },
+      { id: "l.timeslot", title: "At the distribution centre" },
+      { id: "l.breakdown", title: "A breakdown on the road" },
+  ] },
 ];

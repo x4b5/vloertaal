@@ -444,6 +444,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "السؤال كم: العدد، ولماذا العمل بطيء.", // nieuw, nalezen
     'c.fieldbody.a.why': "اقتراح التناوب: الموافقة، والسبب.", // nieuw, nalezen
     'c.season.a.why': "السؤال كيف الوصول: الحافلة، والوقت، والمكان.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "السؤال هل يمكن الانطلاق: ليس بعد، الأحزمة أولاً.", // nieuw, nalezen
+    'c.drivetimes.a.why': "طلب رحلة أخرى: لا، وقت القيادة انتهى.", // nieuw, nalezen
+    'c.timeslot.a.why': "الإخبار بالتأخير: اعتذار، والسبب، وسؤال.", // nieuw, nalezen
+    'c.breakdown.a.why': "السؤال أين المكان: المكان بالضبط، والأضواء.", // nieuw, nalezen
   },
 };
 

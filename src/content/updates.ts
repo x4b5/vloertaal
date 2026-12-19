@@ -20,6 +20,7 @@ export const UPDATES: Update[] = [
     date: '2026-12-19',
     items: [
       'Nieuw onderwerp: "Weer en werk". Vier lessen over hitte, kou en ijs, onweer en storm, en code oranje. Je leert zeggen dat je je niet goed voelt door de hitte, en vragen of het werk doorgaat bij slecht weer. Je vindt het bij Veilig werken.',
+      'Nieuw onderwerp: "Op de vrachtwagen", het vierde onderwerp van Logistiek. Vier lessen voor vrachtwagenchauffeurs: de lading vastzetten, rij- en rusttijden, aankomen bij een distributiecentrum met een tijdslot, en pech op de snelweg. Je leert zeggen dat je rijtijd op is en waar je met pech staat.',
       'Nieuw onderwerp: "Op het land", het derde onderwerp van Tuinbouw. Vier lessen over seizoenswerk buiten: fruit plukken, groente van het land (asperges, prei, kool), knielen en je rug, en het seizoen met stukloon of uurloon. Je leert vragen hoe je moet plukken en hoe je stukloon werkt.',
       'Nieuw onderwerp: "Straks en morgen". Vier lessen: zeggen wat je gaat doen, het rooster van volgende week, twee dingen vergelijken (zwaarder, langer) en zeggen wat je liever wilt. Je vindt het bij Je baan.',
       '"Gelukt?" komt nu ook als eerste vraag als je op "Herhaal vandaag" tikt. Zo mis je de vraag niet op de dag na je les.',

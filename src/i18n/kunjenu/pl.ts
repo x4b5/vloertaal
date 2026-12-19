@@ -234,6 +234,9 @@ const t: CultureTranslation = {
     // "Op het land" (u.field, 19 December 2026).
     'kjn.u.field.1': "Umiem zapytać, jak mam zbierać owoce.", // nieuw, nalezen
     'kjn.u.field.2': "Umiem zapytać, czy dostaję płacę akordową czy stawkę godzinową.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'kjn.u.truck.1': "Umiem powiedzieć, że skończył mi się czas jazdy.", // nieuw, nalezen
+    'kjn.u.truck.2': "Umiem powiedzieć, gdzie mam awarię.", // nieuw, nalezen
   },
 };
 

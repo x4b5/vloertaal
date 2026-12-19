@@ -443,6 +443,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "Gefragt, wie viel: die Zahl, und warum es langsam geht.", // nieuw, nalezen
     'c.fieldbody.a.why': "Gefragt, ob ihr euch abwechselt: ja, und warum.", // nieuw, nalezen
     'c.season.a.why': "Gefragt, wie du zum Feld kommst: wer dich abholt, wann und wo.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "Gefragt, ob du losfahren kannst: noch nicht, zuerst die Spanngurte.", // nieuw, nalezen
+    'c.drivetimes.a.why': "Gebeten, noch eine Tour zu fahren: nein, deine Lenkzeit ist um.", // nieuw, nalezen
+    'c.timeslot.a.why': "Gesagt, dass du zu spät bist: Entschuldigung, der Grund und eine Frage.", // nieuw, nalezen
+    'c.breakdown.a.why': "Gefragt, wo du bist: die genaue Stelle, und die Warnblinkanlage.", // nieuw, nalezen
   },
 };
 

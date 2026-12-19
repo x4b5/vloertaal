@@ -450,4 +450,9 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.vegetables.a.why': 'Gevraagd hoeveel: het aantal, en waarom het langzaam gaat.',
   'c.fieldbody.a.why': 'Gevraagd om af te wisselen: ja, en waarom het helpt.',
   'c.season.a.why': 'Gevraagd hoe je er komt: het busje, de tijd en de plek.',
+  // "Op de vrachtwagen" (u.truck, 19 December 2026).
+  'c.truckload.a.why': 'Gevraagd of je kunt vertrekken: nog niet, eerst de spanbanden.',
+  'c.drivetimes.a.why': 'Gevraagd om nog een rit te doen: nee, je rijtijd is op.',
+  'c.timeslot.a.why': 'Te horen gekregen dat je te laat bent: sorry, de reden, en een vraag.',
+  'c.breakdown.a.why': 'Gevraagd waar je staat: de precieze plek, en de lichten.',
 };

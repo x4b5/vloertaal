@@ -6370,6 +6370,88 @@ const t: CultureTranslation = {
     'c.season.o2': "Tu ne dis rien : la ferme compte bien.", // nieuw, nalezen
     'c.season.o3': "Tu arrêtes de noter : ça ne sert à rien.", // nieuw, nalezen
     'c.season.w': "Ta propre liste montre ce que tu as fait. Les erreurs arrivent, et avec ta liste, tu peux demander qu’on les corrige. Si ce n’est pas corrigé, demande de l’aide.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'u.truck': "Dans le camion", // nieuw, nalezen
+    'l.truckload': "Bien fixer le chargement", // nieuw, nalezen
+    'w.oplegger': "la semi-remorque (la longue partie arrière d’un gros camion)", // nieuw, nalezen
+    'w.lading': "le chargement (tout ce qui est dans le camion)", // nieuw, nalezen
+    'w.laadklep': "le hayon élévateur (la plateforme à l’arrière qui monte et descend)", // nieuw, nalezen
+    'w.spanband': "la sangle à cliquet (une bande solide pour tenir le chargement)", // nieuw, nalezen
+    'w.verschuiven': "bouger, glisser (quitter sa place)", // nieuw, nalezen
+    'w.antislipmat': "le tapis antidérapant (un tapis en caoutchouc pour que le chargement ne glisse pas)", // nieuw, nalezen
+    's.truckload.1': "Je fixe le chargement avec des sangles.", // nieuw, nalezen
+    's.truckload.2': "Le chargement a bougé. Je m’arrête un moment.", // nieuw, nalezen
+    's.truckload.3': "Le hayon ne monte pas.", // nieuw, nalezen
+    'c.truckload.q': "Tu peux partir ?", // nieuw, nalezen
+    'c.truckload.a': "Pas encore. Je vérifie d’abord les sangles.", // nieuw, nalezen
+    'l.drivetimes': "Temps de conduite et de repos", // nieuw, nalezen
+    'w.rijtijd': "le temps de conduite (les heures où tu as le droit de conduire)", // nieuw, nalezen
+    'w.tachograaf': "le tachygraphe (l’appareil qui enregistre ta conduite et ton repos)", // nieuw, nalezen
+    'w.chauffeurskaart': "la carte conducteur (ta propre carte pour le tachygraphe)", // nieuw, nalezen
+    'w.rustplaats': "l’aire de repos (un endroit le long de l’autoroute pour s’arrêter et se reposer)", // nieuw, nalezen
+    'w.overnachten': "passer la nuit (dormir quelque part, pas chez toi)", // nieuw, nalezen
+    'w.rit': "le trajet (aller une fois de A à B)", // nieuw, nalezen
+    's.drivetimes.1': "Il me reste encore une heure de temps de conduite.", // nieuw, nalezen
+    's.drivetimes.2': "Après quatre heures et demie de conduite, je fais une pause.", // nieuw, nalezen
+    's.drivetimes.3': "Je mets ma carte conducteur dans le tachygraphe.", // nieuw, nalezen
+    'c.drivetimes.q': "Tu peux faire ce trajet en plus ?", // nieuw, nalezen
+    'c.drivetimes.a': "Non, mon temps de conduite est presque fini. Je dois me reposer maintenant.", // nieuw, nalezen
+    'l.timeslot': "Au centre de distribution", // nieuw, nalezen
+    'w.tijdslot': "le créneau (l’heure à laquelle on t’attend)", // nieuw, nalezen
+    'w.wachttijd': "le temps d’attente", // nieuw, nalezen
+    'w.afleveradres': "l’adresse de livraison", // nieuw, nalezen
+    'w.portier': "le gardien (la personne à l’entrée qui te fait entrer)", // nieuw, nalezen
+    'w.dockdeur': "la porte de quai (la grande porte où on charge ou décharge un camion)", // nieuw, nalezen
+    'w.palletruil': "l’échange de palettes (tu rends des palettes vides contre des palettes pleines)", // nieuw, nalezen
+    's.timeslot.1': "Mon créneau est à dix heures.", // nieuw, nalezen
+    's.timeslot.2': "À quelle porte de quai je dois décharger ?", // nieuw, nalezen
+    's.timeslot.3': "Il manque deux palettes. Je l’écris sur la lettre de voiture.", // nieuw, nalezen
+    'c.timeslot.q': "Vous êtes en retard. Votre créneau était à huit heures.", // nieuw, nalezen
+    'c.timeslot.a': { m: "Désolé, j’étais dans un bouchon. Je peux encore décharger ?", f: "Désolée, j’étais dans un bouchon. Je peux encore décharger ?", x: "Pardon, j’étais dans un bouchon. Je peux encore décharger ?" }, // nieuw, nalezen
+    'l.breakdown': "Une panne sur la route", // nieuw, nalezen
+    'w.pech': "la panne (“ik heb pech” : mon véhicule ne roule plus)", // nieuw, nalezen
+    'w.alarmlichten': "les feux de détresse (tous les clignotants clignotent en même temps)", // nieuw, nalezen
+    'w.vluchtstrook': "la bande d’arrêt d’urgence (la bande sur le côté de l’autoroute)", // nieuw, nalezen
+    'w.vangrail': "la glissière de sécurité (la barrière en métal le long de la route)", // nieuw, nalezen
+    'w.gevarendriehoek': "le triangle de signalisation (un triangle rouge que tu poses derrière le véhicule)", // nieuw, nalezen
+    'w.takelwagen': "la dépanneuse (elle emporte un véhicule en panne)", // nieuw, nalezen
+    's.breakdown.1': "Je suis en panne sur l’autoroute.", // nieuw, nalezen
+    's.breakdown.2': "J’allume les feux de détresse et je mets mon gilet fluo.", // nieuw, nalezen
+    's.breakdown.3': "J’attends la dépanneuse derrière la glissière de sécurité.", // nieuw, nalezen
+    'c.breakdown.q': "Tu es où exactement ?", // nieuw, nalezen
+    'c.breakdown.a': "Sur la bande d’arrêt d’urgence, juste après la sortie. Les feux de détresse sont allumés.", // nieuw, nalezen
+    'c.truckload': "Vérifie le chargement avant de partir", // nieuw, nalezen
+    'c.truckload.b': "Un chargement qui bouge peut faire basculer le camion, ou tomber quand on ouvre les portes. Avant de partir, vérifie que le chargement est bien fixé : avec des sangles, des tapis antidérapants ou contre les parois de la semi-remorque. Vérifie encore après les premiers kilomètres, et après chaque arrêt où on a chargé ou déchargé quelque chose. Tu as un doute ? Demande avant de partir, pas sur la route. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.truckload.p': "Le chargement est bien fixé ?", // nieuw, nalezen
+    'c.truckload.s': "L’entrepôt a chargé ta semi-remorque. Tu vois que les palettes à l’arrière ne sont pas sanglées. Que fais-tu ?", // nieuw, nalezen
+    'c.truckload.o1': "Tu les sangles d’abord, puis tu pars.", // nieuw, nalezen
+    'c.truckload.o2': "Tu pars : c’est l’entrepôt qui a chargé.", // nieuw, nalezen
+    'c.truckload.o3': "Tu roules doucement, ça ira.", // nieuw, nalezen
+    'c.truckload.w': "Tu es la dernière personne à voir le chargement avant la route. Quelques minutes pour sangler, c’est moins de travail qu’un chargement sur la route.", // nieuw, nalezen
+    'c.drivetimes': "Ton temps de conduite est une règle, pas un souhait", // nieuw, nalezen
+    'c.drivetimes.b': "Pour les camions de plus de 3,5 tonnes, des règles européennes disent combien de temps tu peux conduire. Après quatre heures et demie de conduite, tu fais une pause d’au moins 45 minutes. Le tachygraphe enregistre ta conduite et ton repos, avec ta carte conducteur. L’entreprise doit planifier tes trajets pour que tu puisses suivre ces règles. Ne laisse jamais personne modifier le tachygraphe, et ne conduis jamais avec la carte d’une autre personne. Informations générales. Pour ta situation : demande au syndicat, au Juridisch Loket ou à FairWork.", // nieuw, nalezen
+    'c.drivetimes.p': "Je dois d’abord prendre ma pause maintenant.", // nieuw, nalezen
+    'c.drivetimes.s': "Le planificateur appelle : “Roule encore une heure, et tu y es.” Tu as conduit quatre heures et demie. Que fais-tu ?", // nieuw, nalezen
+    'c.drivetimes.o1': "Tu prends d’abord ta pause, puis tu repars.", // nieuw, nalezen
+    'c.drivetimes.o2': "Tu continues : c’est seulement une heure.", // nieuw, nalezen
+    'c.drivetimes.o3': "Tu retires ta carte et tu continues.", // nieuw, nalezen
+    'c.drivetimes.w': "Les chauffeurs fatigués causent des accidents. La pause, c’est la règle, et l’entreprise doit planifier ton trajet pour que tu puisses la prendre.", // nieuw, nalezen
+    'c.timeslot': "Écris-le sur la lettre de voiture avant de signer", // nieuw, nalezen
+    'c.timeslot.b': "Au centre de distribution, on vérifie ce que tu apportes. Il manque quelque chose, ou quelque chose est abîmé ? Écris-le sur la lettre de voiture (vrachtbrief) avant que quelqu’un signe, et demande au destinataire de signer aussi. Prends une photo si ton entreprise le permet. Sans note, c’est difficile de montrer plus tard qu’il y avait un problème. Tu es en retard pour ton créneau ? Appelle ton planificateur dès que tu le sais. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.timeslot.p': "J’écris les dégâts sur la lettre de voiture.", // nieuw, nalezen
+    'c.timeslot.s': "Au déchargement, une palette est cassée. Le destinataire dit : “Signez, on va régler ça plus tard.” Que fais-tu ?", // nieuw, nalezen
+    'c.timeslot.o1': "Tu l’écris sur la lettre de voiture, puis tu signes.", // nieuw, nalezen
+    'c.timeslot.o2': "Tu signes : ils vont régler ça.", // nieuw, nalezen
+    'c.timeslot.o3': "Tu reprends la palette sans rien dire.", // nieuw, nalezen
+    'c.timeslot.w': "Une note sur la lettre de voiture montre ce qui n’allait pas à la livraison. Sans elle, c’est difficile à montrer plus tard.", // nieuw, nalezen
+    'c.breakdown': "En panne : va derrière la glissière", // nieuw, nalezen
+    'c.breakdown.b': "Si tu tombes en panne, essaie d’aller sur la bande d’arrêt d’urgence ou sur une aire de repos. Allume les feux de détresse, et mets ton gilet fluo avant de descendre. Descends du côté opposé à la circulation, et attends derrière la glissière de sécurité, pas dans le camion ni à côté. Pose le triangle de signalisation seulement si tu peux le faire sans danger. Ensuite, appelle ton planificateur ou le service de dépannage. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.breakdown.p': "Je suis en panne. Je suis sur la bande d’arrêt d’urgence.", // nieuw, nalezen
+    'c.breakdown.s': "Ton camion s’arrête sur l’autoroute. Tu es sur la bande d’arrêt d’urgence. Que fais-tu ?", // nieuw, nalezen
+    'c.breakdown.o1': "Tu allumes les feux, tu mets ton gilet, tu attends derrière la glissière.", // nieuw, nalezen
+    'c.breakdown.o2': "Tu restes dans la cabine et tu attends.", // nieuw, nalezen
+    'c.breakdown.o3': "Tu te mets à côté du camion et tu téléphones.", // nieuw, nalezen
+    'c.breakdown.w': "Une voiture peut percuter un véhicule sur la bande d’arrêt d’urgence. Derrière la glissière, tu n’es pas sur son chemin.", // nieuw, nalezen
   },
 };
 
