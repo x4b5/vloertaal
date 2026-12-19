@@ -6125,6 +6125,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "Bir bezle silersin.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "Ne olduğunu anlamak için koklarsın.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "Ne olduğunu bilmiyorsun. Eğitimi ve doğru ekipmanı olan kişiler temizler.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'u.weather': "Hava ve iş", // nieuw, nalezen
+    'l.heatwork': "Sıcakta çalışmak", // nieuw, nalezen
+    'w.hittegolf': "sıcak hava dalgası (çok sıcak geçen birçok gün)", // nieuw, nalezen
+    'w.dorst': "susuzluk (“ik heb dorst” = susadım)", // nieuw, nalezen
+    'w.zweten': "terlemek", // nieuw, nalezen
+    'w.waterfles': "su şişesi", // nieuw, nalezen
+    'w.zonnebrand': "güneş kremi (güneşe karşı bir krem)", // nieuw, nalezen
+    'w.zonnesteek': "güneş çarpması (çok fazla güneş ve sıcaktan hastalanmak)", // nieuw, nalezen
+    's.heatwork.1': "Bugün hava sıcak. Sık sık biraz su iç.", // nieuw, nalezen
+    's.heatwork.2': "Çok terliyorum. Su şişemi dolduruyorum.", // nieuw, nalezen
+    's.heatwork.3': "Boynuna ve kollarına güneş kremi sür.", // nieuw, nalezen
+    'l.coldwork': "Soğuk, buz ve kar", // nieuw, nalezen
+    'w.kou': "soğuk", // nieuw, nalezen
+    'w.vriezen': "donmak (“het vriest” = hava sıfırın altında)", // nieuw, nalezen
+    'w.sneeuw': "kar", // nieuw, nalezen
+    'w.gladheid': "kaygan yollar (yerde buz ya da kar var)", // nieuw, nalezen
+    'w.strooien': "tuz serpmek (buzun üstüne tuz atmak)", // nieuw, nalezen
+    'w.winterjas': "kışlık mont", // nieuw, nalezen
+    's.coldwork.1': "Bu gece hava donacak. Yarın yerler kaygan olacak.", // nieuw, nalezen
+    's.coldwork.2': "Girişe tuz serpiyorum.", // nieuw, nalezen
+    's.coldwork.3': "Kışlık mont, bere ve eldiven giy.", // nieuw, nalezen
+    'l.windrain': "Rüzgâr, yağmur ve gök gürültüsü", // nieuw, nalezen
+    'w.waaien': "esmek (“het waait” = rüzgâr var)", // nieuw, nalezen
+    'w.storm': "fırtına (çok kuvvetli rüzgâr)", // nieuw, nalezen
+    'w.bui': "sağanak (kısa ve kuvvetli yağmur)", // nieuw, nalezen
+    'w.bliksem': "şimşek, yıldırım", // nieuw, nalezen
+    'w.schuilen': "sığınmak (bitene kadar güvenli bir yerde beklemek)", // nieuw, nalezen
+    'w.wegwaaien': "rüzgârla uçup gitmek", // nieuw, nalezen
+    's.windrain.1': "Rüzgâr çok sert esiyor. Levhaları iyice sabitle.", // nieuw, nalezen
+    's.windrain.2': "Sağanak geliyor. Biraz içeride bekliyoruz.", // nieuw, nalezen
+    's.windrain.3': "Şimşek görüyorum. Çalışmayı bırakıyoruz.", // nieuw, nalezen
+    'l.weatheralert': "Hava uyarıları", // nieuw, nalezen
+    'w.weerbericht': "hava durumu", // nieuw, nalezen
+    'w.weerapp': "hava durumu uygulaması", // nieuw, nalezen
+    'w.waarschuwing': "uyarı", // nieuw, nalezen
+    'w.codeoranje': "turuncu kod (tehlikeli hava için bir uyarı)", // nieuw, nalezen
+    'w.doorgaan': "yapılmak (yine de olur)", // nieuw, nalezen
+    'w.afgelast': "iptal edildi (olmuyor)", // nieuw, nalezen
+    's.weatheralert.1': "Hava durumunu gördün mü?", // nieuw, nalezen
+    's.weatheralert.2': "Yarın fırtına için turuncu kod var.", // nieuw, nalezen
+    's.weatheralert.3': "Her sabah hava durumu uygulamasına bakarım.", // nieuw, nalezen
+    'c.heatwork.q': "İyi misin? Yüzün kıpkırmızı.", // nieuw, nalezen
+    'c.heatwork.a': "Başım dönüyor. Gölgede biraz serinleyeceğim.", // nieuw, nalezen
+    'c.coldwork.q': "Neden bu kadar yavaş yürüyorsun?", // nieuw, nalezen
+    'c.coldwork.a': "Yer kaygan. Kaymak istemiyorum.", // nieuw, nalezen
+    'c.windrain.q': "Bu gök gürültülü fırtınada çalışmaya devam ediyor muyuz?", // nieuw, nalezen
+    'c.windrain.a': "Hayır. Bitene kadar minibüse sığınıyoruz.", // nieuw, nalezen
+    'c.weatheralert.q': "Yarın iş yapılacak mı?", // nieuw, nalezen
+    'c.weatheralert.a': "Hayır, iptal edildi. Şiddetli bir fırtına geliyor.", // nieuw, nalezen
+    'c.heatwork': "Sıcak: su iç, gölgede dinlen ve söyle", // nieuw, nalezen
+    'c.heatwork.b': "Sıcak günlerde vücudun çok su kaybeder. Susamadan önce de sık sık biraz su iç. Molalarını gölgede ver, kasket tak ve güneş kremi sür. Başın mı ağrıyor, başın mı dönüyor ya da kendini hasta mı hissediyorsun? Dur, amirine söyle ve gölgede serinle. Bir iş arkadaşının kafası mı karışık, ya da biri mi bayılıyor? 112’yi ara. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.heatwork.p': "Kendimi iyi hissetmiyorum. Biraz serinlemem lazım.", // nieuw, nalezen
+    'c.heatwork.s': "Hava çok sıcak. Dışarıda çalışıyorsun ve başın dönmeye başlıyor. İş arkadaşların çalışmaya devam ediyor. Ne yaparsın?", // nieuw, nalezen
+    'c.heatwork.o1': "Durur, amirine söyler, gölgede dinlenirsin.", // nieuw, nalezen
+    'c.heatwork.o2': "Zayıf görünmemek için çalışmaya devam edersin.", // nieuw, nalezen
+    'c.heatwork.o3': "Bir enerji içeceği içer, devam edersin.", // nieuw, nalezen
+    'c.heatwork.w': "Baş dönmesi, vücudunun fazla ısındığının bir işaretidir. Dinlenmek, gölge ve su yardımcı olur. Devam edersen tehlikeli olabilir.", // nieuw, nalezen
+    'c.coldwork': "Soğuk ve buz: küçük adımlar, kat kat sıcak giysiler", // nieuw, nalezen
+    'c.coldwork.b': "Kışın hava donabilir, o zaman zeminler, basamaklar ve yollar kayganlaşır. Küçük adımlarla yürü ve korkuluğa tutun. Kat kat sıcak giysiler, bere ve eldiven giy, giysilerini de kuru tut. Molalarında içeride ısın. Girişte ya da bir yolda buz mu görüyorsun? Bildir ki biri üstüne tuz serpebilsin. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.coldwork.p': "Giriş kaygan. Biri tuz serpebilir mi?", // nieuw, nalezen
+    'c.coldwork.s': "İşe erken geliyorsun. Girişteki basamaklar buzla kaplı. Ne yaparsın?", // nieuw, nalezen
+    'c.coldwork.o1': "Dikkatli yürür ve buzu hemen bildirirsin.", // nieuw, nalezen
+    'c.coldwork.o2': "Hiçbir şey söylemezsin: buz sonra erir.", // nieuw, nalezen
+    'c.coldwork.o3': "Basamaklardan hızla koşarak çıkarsın.", // nieuw, nalezen
+    'c.coldwork.w': "Bir iş arkadaşı ya da bir ziyaretçi buzda kayabilir. Bildirirsen, biri düşmeden önce üstüne tuz serpilebilir.", // nieuw, nalezen
+    'c.windrain': "Gök gürültüsü ve fırtına: dur ve sığın", // nieuw, nalezen
+    'c.windrain.b': "Şimşek mi görüyorsun ya da gök gürültüsü mü duyuyorsun? Dışarıda çalışmayı bırak, özellikle yüksekte: çatıda, iskelede, vinçte ya da metalin yakınında. Bir binaya, bir arabaya ya da bir minibüse gir ve gök gürültülü fırtına bitene kadar bekle. Fırtınada gevşek şeyler uçup gidebilir: levhaları, aletleri ve malzemeleri kaldır ya da iyice sabitle. Rüzgâr çok kuvvetli olunca vinçler ve yükseltici platformlar durur. İşin ne zaman yeniden başlayacağına amirin karar verir. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.windrain.p': "Gök gürültülü fırtına geliyor. Nereye sığınabiliriz?", // nieuw, nalezen
+    'c.windrain.s': "Bir iskelede çalışıyorsun. Uzaktan gök gürültüsü duyuyorsun. Bir iş arkadaşın diyor ki: “Daha çok uzakta.” Ne yaparsın?", // nieuw, nalezen
+    'c.windrain.o1': "Aşağı iner, içeride sığınırsın.", // nieuw, nalezen
+    'c.windrain.o2': "Yağmur başlayana kadar çalışmaya devam edersin.", // nieuw, nalezen
+    'c.windrain.o3': "Metal iskeleye tutunursun.", // nieuw, nalezen
+    'c.windrain.w': "Yıldırım yağmurdan önce düşebilir ve yüksek, metal bir yer en tehlikeli yerdir. Bir binanın ya da bir aracın içinde güvendesin.", // nieuw, nalezen
+    'c.weatheralert': "Hava uyarısı: yola çıkmadan önce kontrol et", // nieuw, nalezen
+    'c.weatheralert.b': "Tehlikeli hava geldiğinde meteoroloji servisi renklerle uyarı verir: sarı, turuncu ya da kırmızı. Turuncu ya da kırmızı kodda yollar tehlikeli olabilir, iş daha geç başlayabilir ya da durabilir. Akşam ve sabah hava durumu uygulamasına ya da haberlere bak. İşe güvenli bir şekilde gidemiyor musun? Vardiyan başlamadan önce amirini ara. Şirketinin kötü havada ne yaptığını zamanında sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.weatheralert.p': "Turuncu kod var. Yarın ne yapıyoruz?", // nieuw, nalezen
+    'c.weatheralert.s': "Akşam haberlerde şöyle deniyor: “Yarın sabah kaygan yollar için turuncu kod.” İşe bisikletle gidiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.weatheralert.o1': "Yarın ne yapacağını bu akşam amirine sorarsın.", // nieuw, nalezen
+    'c.weatheralert.o2': "Yarın her zamanki saatte çıkar, bakarsın.", // nieuw, nalezen
+    'c.weatheralert.o3': "Kimseye söylemeden evde kalırsın.", // nieuw, nalezen
+    'c.weatheralert.w': "Amirin, şirketin kötü havada ne yaptığını bilir. Zamanında sorarsan yolculuğunu planlayabilir ya da daha geç başlayabilirsin.", // nieuw, nalezen
   },
 };
 

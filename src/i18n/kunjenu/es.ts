@@ -223,6 +223,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "Puedo decir que primero hay que apagar una máquina.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "Puedo decir que las existencias no cuadran.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "Puedo preguntar qué significa un mensaje de error.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'kjn.u.weather.1': "Puedo decir que me molesta el calor.", // nieuw, nalezen
+    'kjn.u.weather.2': "Puedo preguntar si el trabajo sigue adelante con mal tiempo.", // nieuw, nalezen
   },
 };
 

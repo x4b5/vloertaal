@@ -6124,6 +6124,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "Maro ku tirtir.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "Uri si aad u ogaato waxa uu yahay.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "Ma taqaannid waxa uu yahay. Dad tababar iyo qalab ku habboon leh ayaa nadiifiya.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'u.weather': "Cimilada iyo shaqada", // nieuw, nalezen
+    'l.heatwork': "Ka shaqaynta kulaylka", // nieuw, nalezen
+    'w.hittegolf': "mawjadda kulaylka (maalmo badan oo aad u kulul)", // nieuw, nalezen
+    'w.dorst': "harraadka (“ik heb dorst”: waan harraadsanahay)", // nieuw, nalezen
+    'w.zweten': "dhididid", // nieuw, nalezen
+    'w.waterfles': "dhalada biyaha", // nieuw, nalezen
+    'w.zonnebrand': "kareemka qorraxda (kareem qorraxda kaa ilaaliya)", // nieuw, nalezen
+    'w.zonnesteek': "qorrax-ku-dhaca (xanuun ka yimaada qorrax iyo kulayl badan)", // nieuw, nalezen
+    's.heatwork.1': "Maanta waa kulayl. Marar badan biyo yar cab.", // nieuw, nalezen
+    's.heatwork.2': "Aad baan u dhididayaa. Dhaladayda biyaha ayaan buuxinayaa.", // nieuw, nalezen
+    's.heatwork.3': "Kareemka qorraxda mari qoortaada iyo gacmahaaga.", // nieuw, nalezen
+    'l.coldwork': "Qabow, baraf iyo baraf da'aya", // nieuw, nalezen
+    'w.kou': "qabowga", // nieuw, nalezen
+    'w.vriezen': "barafoobid (“het vriest”: heerkulku wuu ka hooseeyaa eber)", // nieuw, nalezen
+    'w.sneeuw': "barafka da'aya", // nieuw, nalezen
+    'w.gladheid': "jidadka simbiriirixda leh (baraf ama baraf da'aya oo dhulka saaran)", // nieuw, nalezen
+    'w.strooien': "cusbo firdhin (cusbo barafka dul dhigid)", // nieuw, nalezen
+    'w.winterjas': "jaakadda jiilaalka", // nieuw, nalezen
+    's.coldwork.1': "Caawa wuu barafoobayaa. Berri waa simbiriirix.", // nieuw, nalezen
+    's.coldwork.2': "Irridda agteeda cusbo ayaan ku firdhinayaa.", // nieuw, nalezen
+    's.coldwork.3': "Xidho jaakad jiilaal, koofiyad iyo gacmo-gashiyo.", // nieuw, nalezen
+    'l.windrain': "Dabayl, roob iyo onkod", // nieuw, nalezen
+    'w.waaien': "dabayl dhicid (“het waait”: dabayl ayaa jirta)", // nieuw, nalezen
+    'w.storm': "duufaanta (dabayl aad u xooggan)", // nieuw, nalezen
+    'w.bui': "roobka kedis ah (roob gaaban oo xooggan)", // nieuw, nalezen
+    'w.bliksem': "hillaaca", // nieuw, nalezen
+    'w.schuilen': "gabbasho (meel ammaan ah ku sug ilaa ay dhammaato)", // nieuw, nalezen
+    'w.wegwaaien': "dabaysha la duulid", // nieuw, nalezen
+    's.windrain.1': "Dabayl xooggan ayaa jirta. Looxyada si fiican u xidh.", // nieuw, nalezen
+    's.windrain.2': "Roob kedis ah ayaa imanaya. Gudaha ayaan wax yar ku sugaynaa.", // nieuw, nalezen
+    's.windrain.3': "Hillaac ayaan arkaa. Shaqada waan joojinaynaa.", // nieuw, nalezen
+    'l.weatheralert': "Digniinaha cimilada", // nieuw, nalezen
+    'w.weerbericht': "saadaasha cimilada", // nieuw, nalezen
+    'w.weerapp': "app-ka cimilada", // nieuw, nalezen
+    'w.waarschuwing': "digniinta", // nieuw, nalezen
+    'w.codeoranje': "code oranji (digniin cimilo khatar ah)", // nieuw, nalezen
+    'w.doorgaan': "sii socosho (weli waa dhacaysaa)", // nieuw, nalezen
+    'w.afgelast': "la baajiyay (ma dhacayo)", // nieuw, nalezen
+    's.weatheralert.1': "Ma aragtay saadaasha cimilada?", // nieuw, nalezen
+    's.weatheralert.2': "Berri code oranji ayaa jira, duufaan awgeed.", // nieuw, nalezen
+    's.weatheralert.3': "Subax kasta app-ka cimilada ayaan eegaa.", // nieuw, nalezen
+    'c.heatwork.q': "Ma fiican tahay? Wejigaagu gebi ahaanba waa casaan.", // nieuw, nalezen
+    'c.heatwork.a': "Waan dawakhsanahay. Hooska ayaan u aadayaa si aan wax yar u qaboobo.", // nieuw, nalezen
+    'c.coldwork.q': "Maxaad sidaas u tartiib ugu socotaa?", // nieuw, nalezen
+    'c.coldwork.a': "Waa simbiriirix. Ma rabo inaan siibmo.", // nieuw, nalezen
+    'c.windrain.q': "Ma sii shaqaynaynaa onkodkan iyo hillaacan?", // nieuw, nalezen
+    'c.windrain.a': "Maya. Baabuurka yar ayaan ku gabbanaynaa ilaa ay dhammaato.", // nieuw, nalezen
+    'c.weatheralert.q': "Berri shaqadu ma sii socon doontaa?", // nieuw, nalezen
+    'c.weatheralert.a': "Maya, waa la baajiyay. Duufaan xooggan ayaa imanaysa.", // nieuw, nalezen
+    'c.heatwork': "Kulayl: cab, hooska ku naso, oo sheeg", // nieuw, nalezen
+    'c.heatwork.b': "Maalmaha kulul jidhkaagu biyo badan ayuu lumiyaa. Marar badan biyo yar cab, xitaa ka hor intaadan harraadin. Nasashadaada ku qaado hooska, xidho koofiyad, oo mari kareemka qorraxda. Madax-xanuun ma kugu dhacay, mise waxaad dareemaysaa dawakhaad ama xanuun? Jooji, u sheeg madaxaaga, oo hooska ku qaboow. Saaxiib shaqo ma wareersan yahay, mise qof ayaa suuxay? Wac 112. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.heatwork.p': "Ma fiicni. Waxaan u baahanahay inaan wax yar qaboobo.", // nieuw, nalezen
+    'c.heatwork.s': "Aad bay u kulushahay. Dibadda ayaad ka shaqaynaysaa, waxaadna bilowday inaad dawakhdo. Saaxiibbadaa shaqadu way sii shaqaynayaan. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.heatwork.o1': "Jooji, u sheeg madaxaaga, hooska ku naso.", // nieuw, nalezen
+    'c.heatwork.o2': "Sii shaqee, si aadan u muuqan qof tabar daran.", // nieuw, nalezen
+    'c.heatwork.o3': "Cab cabitaan tamar leh oo sii wad.", // nieuw, nalezen
+    'c.heatwork.w': "Dawakhaaddu waa calaamad muujinaysa in jidhkaagu aad u kulul yahay. Nasasho, hoos iyo biyo ayaa caawiya. Haddii aad sii wadato, way khatar noqon kartaa.", // nieuw, nalezen
+    'c.coldwork': "Qabow iyo baraf: tallaabooyin yaryar, lakabyo diiran", // nieuw, nalezen
+    'c.coldwork.b': "Jiilaalka way barafoobi kartaa, markaasna sagxadaha, jaranjarooyinka iyo jidadku way simbiriirixdaan. Ku soco tallaabooyin yaryar oo qabso gacan-qabsiga. Xidho dhar diiran oo lakab-lakab ah, koofiyad iyo gacmo-gashiyo, oo dharkaaga ku hay qallalan. Nasashooyinkaaga gudaha ku diirso. Ma aragtaa baraf irridda ama waddo dusheeda? Soo sheeg, si qof cusbo ugu firdhiyo. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.coldwork.p': "Irridda waa simbiriirix. Qof ma cusbo ku firdhin karaa?", // nieuw, nalezen
+    'c.coldwork.s': "Goor hore ayaad shaqada timid. Jaranjarada irridda baraf ayaa dul saaran. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.coldwork.o1': "Si taxaddar leh u soco, oo isla markiiba soo sheeg barafka.", // nieuw, nalezen
+    'c.coldwork.o2': "Waxba ha odhan: barafku goor dambe wuu dhalaali doonaa.", // nieuw, nalezen
+    'c.coldwork.o3': "Si degdeg ah jaranjarada ugu orod.", // nieuw, nalezen
+    'c.coldwork.w': "Saaxiib shaqo ama booqde ayaa barafka ku siibmi kara. Markaad soo sheegto, qof ayaa cusbo ku firdhin kara ka hor intaan qofna dhicin.", // nieuw, nalezen
+    'c.windrain': "Onkod iyo duufaan: jooji oo gabbo", // nieuw, nalezen
+    'c.windrain.b': "Ma aragtaa hillaac, mise ma maqashaa onkod? Jooji shaqada dibadda, gaar ahaan meelaha sare: saqafka, sakaffoldiga, wiishka ama meel bir u dhow. Gal dhisme, baabuur ama baabuur yar, oo sug ilaa onkodku dhammaado. Duufaanta, waxyaabaha dabacsan dabayshu way la duuli kartaa: meel dhig looxyada, qalabka iyo agabka, ama si fiican u xidh. Marka dabayshu aad u xooggan tahay, wiishashka iyo mashiinnada kor-u-qaadistu way istaagaan. Madaxaaga ayaa go'aamiya goorta shaqadu dib u bilaabanayso. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.windrain.p': "Onkod ayaa imanaya. Xaggee ku gabban karnaa?", // nieuw, nalezen
+    'c.windrain.s': "Sakaffoldi ayaad ka shaqaynaysaa. Onkod ayaad meel fog ka maqlaysaa. Saaxiib shaqo ayaa yidhi: “Weli way fog tahay.” Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.windrain.o1': "Ka soo deg, oo gudaha ku gabbo.", // nieuw, nalezen
+    'c.windrain.o2': "Sii shaqee ilaa roobku bilaabmo.", // nieuw, nalezen
+    'c.windrain.o3': "Qabso sakaffoldiga birta ah.", // nieuw, nalezen
+    'c.windrain.w': "Hillaacu wuu ku dhici karaa ka hor intaanu roobku iman, meel sare oo bir ah ayaana ah meesha ugu khatarta badan. Dhisme ama baabuur gudihiisa waad ku ammaan tahay.", // nieuw, nalezen
+    'c.weatheralert': "Digniin cimilo: hubi intaadan bixin", // nieuw, nalezen
+    'c.weatheralert.b': "Marka cimilo khatar ah ay imanayso, hay'adda cimiladu waxay bixisaa digniin midabbo leh: jaalle, oranji ama casaan. Code oranji ama casaan, jidadku way khatar noqon karaan, shaqaduna waxay bilaabmi kartaa goor dambe ama way joogsan kartaa. Fiidka iyo subaxa eeg app-ka cimilada ama wararka. Si ammaan ah uma iman kartid shaqada? U wac madaxaaga ka hor inta aanu shiftigaagu bilaabmin. Waqti hore weydii waxa shirkaddaadu samayso marka cimiladu xun tahay. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.weatheralert.p': "Code oranji ayaa jira. Maxaan berri samaynaynaa?", // nieuw, nalezen
+    'c.weatheralert.s': "Fiidkii wararku waxay leeyihiin: “Berri subax code oranji, jidad simbiriirix leh awgeed.” Baaskiil ayaad shaqada ku tagtaa. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.weatheralert.o1': "Caawa weydii madaxaaga waxa aad berri samaynayso.", // nieuw, nalezen
+    'c.weatheralert.o2': "Berri waqtiga caadiga ah ka bax oo eeg.", // nieuw, nalezen
+    'c.weatheralert.o3': "Guriga joog adigoon cidna u sheegin.", // nieuw, nalezen
+    'c.weatheralert.w': "Madaxaagu wuu yaqaan waxa shirkaddu samayso marka cimiladu xun tahay. Markaad waqtigeeda weydiiso, waad qorshayn kartaa safarkaaga, ama goor dambe ayaad bilaabi kartaa.", // nieuw, nalezen
   },
 };
 

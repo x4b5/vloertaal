@@ -225,6 +225,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "ማሽን ቅድም ክጠፍእ ከም ዘለዎ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "እቲ ክዝና ቅኑዕ ከም ዘይኮነ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "መልእኽቲ ጌጋ እንታይ ማለት ምዃኑ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'kjn.u.weather.1': "ሃሩር ይጸግመኒ ከም ዘሎ ክብል እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.weather.2': "ኣብ ሕማቕ ኩነታት ኣየር ስራሕ ይካየድ እንተኾይኑ ክሓትት እኽእል እየ።", // nieuw, nalezen
   },
 };
 

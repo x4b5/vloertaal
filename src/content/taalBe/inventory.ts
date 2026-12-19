@@ -649,6 +649,14 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   // signals for lifting are EU-wide; VCA exists in Belgium too (BeSaCC-VCA: B-VCA and VOL-VCA, valid
   // 10 years); the tips name no Dutch place or law, and the closing line is swapped by itself.
   // Flemish words to check.
+  // Weer en werk (19 December 2026): heat, ice, storm and the colour codes are the same in Belgium (the
+  // tip says "the weather service": the KMI there, the KNMI here). Flemish words to check.
+  'u.weather': { kind: 'A', lessons: {
+    'l.heatwork': L('A', 'A', 'nakijken: de zonnebrand ("de zonnecrème"), de waterfles ("de drinkbus")'),
+    'l.coldwork': L('A', 'A', 'nakijken: strooien, de gladheid ("de ijzel" of "gladde wegen"), de winterjas'),
+    'l.windrain': L('A', 'A', 'nakijken: de bui ("de regenbui"), schuilen; "de bus" voor de bestelwagen ("de camionette")'),
+    'l.weatheralert': L('A', 'A', 'nakijken: het weerbericht, code oranje (het KMI gebruikt dezelfde kleuren), afgelast'),
+  } },
   'u.safework': { kind: 'A', lessons: {
     'l.safetysigns': L('A', 'A', 'nakijken: verboden toegang, alleen voor personeel, de oordoppen, hoogspanning, de pijl (29 nov 2026: de namen van de soorten borden eruit); de tip over VCA geldt ook in België (BeSaCC-VCA)'),
     'l.substances': L('A', 'A', 'nakijken: het veiligheidsblad ("de veiligheidsinformatiefiche", VIB), de drinkfles ("de drinkbus"), de dop'),

@@ -116,6 +116,7 @@ export const unitIcons: Record<string, string> = {
   'u.animalcare': 'w.hond',
   // Veiligheid op het werk (23 November 2026; a placeholder drawing for now).
   'u.safework': 'w.hoogspanning',
+  'u.weather': 'w.onweer',
 };
 
 /**

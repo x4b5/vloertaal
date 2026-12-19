@@ -5855,6 +5855,88 @@ const customersUnit = unit('customers', 'Helping customers', 'Klanten helpen', '
   ),
 ]);
 
+// "Weer en werk" (u.weather, 19 December 2026, the owner's choice): heat, cold and ice, wind, rain
+// and thunder, and the weather warnings (code oranje). The weather was only a few words in sector
+// lessons ("Working outside" in the greenhouse, "Working on the roof"); here it is a basis unit for
+// everyone who works outside, drives or cycles to work. Already words of other lessons, used here in
+// a sentence or the chat: for example "heet", "de schaduw", "duizelig", "afkoelen", "glad", "de muts",
+// "de handschoenen", "uitglijden", "het onweer" and "vastzetten". A basis unit in the theme
+// "Veilig werken", after "Veiligheid op het werk" (src/content/themes.ts).
+const weatherUnit = unit('weather', 'Weather and work', 'Weer en werk', '🌦️', '#3f7f9e', [
+  lesson(
+    'heatwork',
+    'Working in the heat',
+    [
+      ['hittegolf', 'de hittegolf', 'the heatwave (many very hot days)', '🌡️'],
+      ['dorst', 'de dorst', 'the thirst ("ik heb dorst": I am thirsty)', '🥤', 'hook'],
+      ['zweten', 'zweten', 'to sweat', '💦'],
+      ['waterfles', 'de waterfles', 'the water bottle', '🍶'],
+      ['zonnebrand', 'de zonnebrand', 'the sunscreen (a cream against the sun)', '🧴'],
+      ['zonnesteek', 'de zonnesteek', 'the sunstroke (ill from too much sun and heat)', '🤕', 'hook'],
+    ],
+    [
+      ['Het is heet vandaag. Drink vaak een beetje water.', 'It is hot today. Drink a little water often.'],
+      ['Ik zweet veel. Ik vul mijn waterfles.', 'I am sweating a lot. I am filling my water bottle.'],
+      ['Smeer zonnebrand op je nek en je armen.', 'Put sunscreen on your neck and your arms.'],
+    ],
+    [['Gaat het? Je hoofd is helemaal rood.', 'Are you all right? Your face is all red.'], ['Ik ben duizelig. Ik ga even afkoelen in de schaduw.', 'I am dizzy. I am going to cool down in the shade.']],
+  ),
+  lesson(
+    'coldwork',
+    'Cold, ice and snow',
+    [
+      ['kou', 'de kou', 'the cold', '🥶'],
+      ['vriezen', 'vriezen', 'to freeze ("het vriest": it is below zero)', '🌡️', 'hook'],
+      ['sneeuw', 'de sneeuw', 'the snow', '❄️'],
+      ['gladheid', 'de gladheid', 'the slippery roads (ice or snow on the ground)', '🧊', 'hook'],
+      ['strooien', 'strooien', 'to grit (put salt on ice)', '🧂'],
+      ['winterjas', 'de winterjas', 'the winter coat', '🧥'],
+    ],
+    [
+      ['Het vriest vannacht. Morgen is het glad.', 'It will freeze tonight. Tomorrow it will be slippery.'],
+      ['Ik strooi zout bij de ingang.', 'I am putting salt by the entrance.'],
+      ['Draag een winterjas, een muts en handschoenen.', 'Wear a winter coat, a hat and gloves.'],
+    ],
+    [['Waarom loop je zo langzaam?', 'Why are you walking so slowly?'], ['Het is glad. Ik wil niet uitglijden.', 'It is slippery. I do not want to slip.']],
+  ),
+  lesson(
+    'windrain',
+    'Wind, rain and thunder',
+    [
+      ['waaien', 'waaien', 'to blow ("het waait": it is windy)', '💨', 'motion'],
+      ['storm', 'de storm', 'the storm (very strong wind)', '🌪️'],
+      ['bui', 'de bui', 'the shower (a short, heavy rain)', '☔'],
+      ['bliksem', 'de bliksem', 'the lightning', '⚡'],
+      ['schuilen', 'schuilen', 'to take shelter (wait in a safe place until it is over)', '🏠', 'hook'],
+      ['wegwaaien', 'wegwaaien', 'to blow away', '🍃', 'motion'],
+    ],
+    [
+      ['Het waait hard. Zet de borden goed vast.', 'It is very windy. Fix the boards well.'],
+      ['Er komt een bui. We wachten even binnen.', 'A shower is coming. We will wait inside for a moment.'],
+      ['Ik zie bliksem. We stoppen met werken.', 'I see lightning. We are stopping work.'],
+    ],
+    [['Werken we door met dit onweer?', 'Do we keep working in this thunderstorm?'], ['Nee. We schuilen in de bus tot het over is.', 'No. We will take shelter in the van until it is over.']],
+  ),
+  lesson(
+    'weatheralert',
+    'Weather warnings',
+    [
+      ['weerbericht', 'het weerbericht', 'the weather forecast', '📺'],
+      ['weerapp', 'de weerapp', 'the weather app', '📱'],
+      ['waarschuwing', 'de waarschuwing', 'the warning', '⚠️'],
+      ['codeoranje', 'code oranje', 'code orange (a warning for dangerous weather)', '🟧', 'hook'],
+      ['doorgaan', 'doorgaan', 'to go ahead (it still happens)', '✅', 'hook'],
+      ['afgelast', 'afgelast', 'cancelled (it does not happen)', '❌', 'hook'],
+    ],
+    [
+      ['Heb je het weerbericht gezien?', 'Have you seen the weather forecast?'],
+      ['Morgen is er code oranje voor storm.', 'Tomorrow there is code orange for a storm.'],
+      ['Ik kijk elke ochtend in de weerapp.', 'I check the weather app every morning.'],
+    ],
+    [['Gaat het werk morgen door?', 'Is work going ahead tomorrow?'], ['Nee, het is afgelast. Er komt een zware storm.', 'No, it has been cancelled. A heavy storm is coming.']],
+  ),
+]);
+
 // ---- Animals: the farm and animal care (the owner's choice, 4 December 2026) ----
 // The two own units of the new sector Dieren (src/content/sectors.ts `animals`, in the group "Zorg,
 // kinderen en dieren"): livestock farming (feeding, mucking out, milking, hygiene between farm and
@@ -6631,6 +6713,8 @@ export const workUnits: Unit[] = [
   // "Goods in, baking and meat" and "Stock, returns and the cold store" above).
   foodintakeUnit,
   stockUnit,
+  // "Weer en werk" (19 December 2026), a basis unit at the very end (see "Weather and work" above).
+  weatherUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

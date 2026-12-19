@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Питат те колко: числото и разликата със списъка.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Питат те защо поръчката е отворена: какво пропусна и защо.", // nieuw, nalezen (AI-correctie 15 dec 2026)
     'c.freezer.a.why': "Казват ти за теч: не пипай и веднага съобщи.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'c.heatwork.a.why': "Питат те дали си добре: вие ти се свят, затова се разхлаждаш на сянка.", // nieuw, nalezen
+    'c.coldwork.a.why': "Питат те защо толкова бавно: хлъзгаво е, и защо това е важно.", // nieuw, nalezen
+    'c.windrain.a.why': "Питат те дали работата продължава: не, подслон, докато мине.", // nieuw, nalezen
+    'c.weatheralert.a.why': "Питат те дали работата ще се проведе: не, отменена е, и защо.", // nieuw, nalezen
   },
 };
 

@@ -52,6 +52,9 @@ export const pocketPicks: Record<string, string[]> = {
   // Recreatie en evenementen (4 December 2026): its tips' lines are long; one line of each lesson,
   // the lost child twice (what you say to the child, and where you take it).
   'u.recreation': ['s.lostchild.1', 's.themepark.2', 's.festival.3', 's.campsite.3', 's.lostchild.3'],
+  // Weer en werk (19 December 2026): the heat and ice tips' lines are too long for the card; one line
+  // of each lesson, and the lightning that stops the work.
+  'u.weather': ['c.windrain.p', 'c.weatheralert.p', 's.heatwork.2', 's.coldwork.2', 's.windrain.3'],
 };
 
 /** A tip's phrase longer than this does not fit the card (two lines at most). */

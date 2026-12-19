@@ -116,6 +116,11 @@ export const KUN_TAAL: KunOnderwerp[] = [
     // l.height (5 December 2026): at most three lines a topic.
     ['Ik kan een collega vragen de ladder vast te houden.', 'A1', 'spreken', 'I can ask a colleague to hold the ladder.'],
   ]),
+  // Weer en werk (19 December 2026): two lines.
+  onderwerp('u.weather', 'Weer en werk', [
+    ['Ik kan zeggen dat ik last heb van de hitte.', 'A2', 'spreken', 'I can say that the heat is bothering me.'],
+    ['Ik kan vragen of het werk doorgaat bij slecht weer.', 'A2', 'gesprekken', 'I can ask if work goes ahead in bad weather.'],
+  ]),
   // Werk vinden
   onderwerp('u.apply', 'Solliciteren', [
     ['Ik kan vertellen welke ervaring ik heb.', 'A2', 'spreken', 'I can say what experience I have.'],

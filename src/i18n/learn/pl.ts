@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Pytanie, ile jest: liczba i różnica z listą.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Pytanie, dlaczego zamówienie jest otwarte: co jest pominięte i dlaczego.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Wiadomość o wycieku: nie dotykać i od razu zgłosić.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'c.heatwork.a.why': "Pytanie, czy wszystko w porządku: kręci się w głowie, więc ochłodzenie się w cieniu.", // nieuw, nalezen
+    'c.coldwork.a.why': "Pytanie, dlaczego tak wolno: jest ślisko, i dlaczego to ważne.", // nieuw, nalezen
+    'c.windrain.a.why': "Pytanie, czy praca trwa dalej: nie, schronienie się, aż to minie.", // nieuw, nalezen
+    'c.weatheralert.a.why': "Pytanie, czy praca się odbędzie: nie, odwołana, i dlaczego.", // nieuw, nalezen
   },
 };
 

@@ -90,6 +90,7 @@ import groupHomeinstall from './groupHomeinstall';
 import groupEvbike from './groupEvbike';
 import groupFoodintake from './groupFoodintake';
 import groupStock from './groupStock';
+import groupWeather from './groupWeather';
 import group53 from './group53';
 import group54 from './group54';
 import group55 from './group55';
@@ -222,6 +223,8 @@ const words: Record<string, () => JSX.Element> = {
   // The third own units of Voedingsindustrie and Logistiek (6 December 2026, placeholders for now).
   ...groupFoodintake,
   ...groupStock,
+  // "Weer en werk" (u.weather, 19 December 2026).
+  ...groupWeather,
   // "Tegels, stuc en verf" (u.afbouw, 20 November 2026): l.tiletools, l.tiling and l.plaster.
   ...group53,
   ...group54,

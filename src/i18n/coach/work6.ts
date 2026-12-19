@@ -1,7 +1,8 @@
 /**
  * The tips of the work topics and sectors, part 6, in Dutch for the coach who reads along (the
  * "NL" button in a lesson, src/lib/coachDutch.ts): the third own units of Voedingsindustrie and
- * Logistiek (u.foodintake and u.stock, 6 December 2026). Same rules as basis.ts. New, to be read
+ * Logistiek (u.foodintake and u.stock, 6 December 2026), and "Weer en werk" (u.weather, 19 December
+ * 2026). Same rules as basis.ts. New, to be read
  * through (6 December 2026).
  */
 export const work6Nl: Readonly<Record<string, string>> = {
@@ -61,4 +62,33 @@ export const work6Nl: Readonly<Record<string, string>> = {
   'c.freezer.o2': 'Het opvegen met een doek.',
   'c.freezer.o3': 'Eraan ruiken om te weten wat het is.',
   'c.freezer.w': 'Je weet niet wat het is. Mensen met de opleiding en de juiste spullen ruimen het op.',
+  // "Weer en werk" (u.weather, 19 December 2026). New, to be read through.
+  'c.heatwork': 'Hitte: drinken, rusten in de schaduw, en het zeggen',
+  'c.heatwork.b': 'Op hete dagen verliest je lichaam veel water. Drink vaak een beetje water, ook voordat je dorst hebt. Neem je pauzes in de schaduw, draag een pet, en smeer zonnebrand op. Krijg je hoofdpijn, of voel je je duizelig of misselijk? Stop, zeg het tegen je leidinggevende, en koel af in de schaduw. Is een collega in de war, of valt iemand flauw? Bel 112. Regels verschillen per bedrijf: vraag je leidinggevende welke regels er op jouw werk gelden.',
+  'c.heatwork.s': 'Het is erg heet. Je werkt buiten en je wordt duizelig. Je collega\'s werken door. Wat doe je?',
+  'c.heatwork.o1': 'Stoppen, het zeggen, rusten in de schaduw.',
+  'c.heatwork.o2': 'Doorwerken, zodat je niet zwak lijkt.',
+  'c.heatwork.o3': 'Een energiedrankje drinken en doorgaan.',
+  'c.heatwork.w': 'Duizelig worden is een teken dat je lichaam te warm is. Rust, schaduw en water helpen. Ga je door, dan kan het gevaarlijk worden.',
+  'c.coldwork': 'Kou en ijs: kleine stappen, warme lagen',
+  'c.coldwork.b': 'In de winter kan het vriezen, en dan worden vloeren, trappen en wegen glad. Loop met kleine stappen en houd de leuning vast. Draag warme kleren in lagen, een muts en handschoenen, en houd je kleren droog. Warm op binnen in je pauzes. Zie je ijs bij de ingang of op een pad? Meld het, zodat iemand kan strooien. Regels verschillen per bedrijf: vraag je leidinggevende welke regels er op jouw werk gelden.',
+  'c.coldwork.s': 'Je komt vroeg op je werk. De trap bij de ingang ligt vol ijs. Wat doe je?',
+  'c.coldwork.o1': 'Voorzichtig lopen en het ijs meteen melden.',
+  'c.coldwork.o2': 'Niets zeggen: het ijs smelt later wel.',
+  'c.coldwork.o3': 'Snel de trap op rennen.',
+  'c.coldwork.w': 'Een collega of een bezoeker kan uitglijden op het ijs. Als je het meldt, kan iemand strooien voordat er iemand valt.',
+  'c.windrain': 'Onweer en storm: stoppen en schuilen',
+  'c.windrain.b': 'Zie je bliksem of hoor je donder? Stop met buiten werken, vooral op hoogte: op een dak, op een steiger, in een kraan, of bij metaal. Ga in een gebouw, een auto of een bus, en wacht tot het onweer over is. Bij storm kunnen losse dingen wegwaaien: ruim borden, gereedschap en materiaal op, of zet ze goed vast. Als het te hard waait, stoppen kranen en hoogwerkers. Je leidinggevende beslist wanneer het werk weer begint. Regels verschillen per bedrijf: vraag je leidinggevende welke regels er op jouw werk gelden.',
+  'c.windrain.s': 'Je werkt op een steiger. Je hoort in de verte donder. Een collega zegt: "Het is nog ver weg." Wat doe je?',
+  'c.windrain.o1': 'Naar beneden gaan en binnen schuilen.',
+  'c.windrain.o2': 'Doorwerken tot het gaat regenen.',
+  'c.windrain.o3': 'De metalen steiger vasthouden.',
+  'c.windrain.w': 'De bliksem kan inslaan voordat de regen komt, en een hoge plek van metaal is de gevaarlijkste plek. In een gebouw of een auto ben je veilig.',
+  'c.weatheralert': 'Een weerwaarschuwing: kijk voordat je gaat',
+  'c.weatheralert.b': 'Als er gevaarlijk weer komt, geeft de weerdienst een waarschuwing in kleuren: geel, oranje of rood. Bij code oranje of rood kunnen de wegen gevaarlijk zijn, en kan het werk later beginnen of stoppen. Kijk \'s avonds en \'s ochtends in de weerapp of het nieuws. Kun je niet veilig op je werk komen? Bel je leidinggevende voordat je dienst begint. Vraag op tijd wat je bedrijf doet bij slecht weer. Regels verschillen per bedrijf: vraag je leidinggevende welke regels er op jouw werk gelden.',
+  'c.weatheralert.s': 'Op het nieuws zeggen ze \'s avonds: "Morgenochtend code oranje voor gladheid." Je fietst naar je werk. Wat doe je?',
+  'c.weatheralert.o1': 'Vanavond je leidinggevende vragen wat je morgen doet.',
+  'c.weatheralert.o2': 'Morgen op de gewone tijd vertrekken en zien.',
+  'c.weatheralert.o3': 'Thuisblijven zonder het iemand te zeggen.',
+  'c.weatheralert.w': 'Je leidinggevende weet wat het bedrijf doet bij slecht weer. Als je op tijd vraagt, kun je je reis plannen, of later beginnen.',
 };
