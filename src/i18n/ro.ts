@@ -201,6 +201,8 @@ const lang: HelpLanguageSource = {
     restartLesson: 'Începe din nou',
     restartAsk: 'Sigur vrei asta? Ce ai făcut în această lecție se va șterge.', // nieuw, nalezen
     reportLabel: 'Raportează ceva', // nieuw, nalezen
+    reportAsk: 'Ai văzut o greșeală? Trimite-ne un e-mail. Poți scrie în limba ta. Locul din lecție este deja inclus.', // nieuw, nalezen
+    reportWrite: 'Scrie un e-mail', // nieuw, nalezen
     quitKept: 'Progresul tău rămâne salvat. Poți continua mai târziu.',
     bestAnswer: 'Cel mai bun răspuns',
     inReview: 'în verificare',
@@ -220,6 +222,7 @@ const lang: HelpLanguageSource = {
     stampDone: 'Gata',
     chooseNext: 'Alege următorul subiect',
     recommended: 'Recomandat',
+    ownWorkLine: 'Munca ta:', // nieuw, nalezen
     allTopics: 'Toate subiectele',
     topicsOrder: 'Arată subiectele',
     privacyLink: 'Citește declarația de confidențialitate (în olandeză)', // nieuw, nalezen // nagelezen AI 28 nov

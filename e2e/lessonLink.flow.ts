@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { finishLesson, openAsLearner, progress, tapUntilChanged } from './helpers';
+import { answerReadEasy, finishLesson, openAsLearner, progress, tapUntilChanged } from './helpers';
 
 /**
  * A word poster on a work-learning spot (26 November 2026): its QR code is a lesson link
@@ -13,8 +13,8 @@ test('a new learner scans the poster "Schilderen": the first run, then the paint
   // The link is read once and taken out of the address.
   await expect(page).not.toHaveURL(/les=/);
   await tapUntilChanged(page, page.locator('.onb-lang-list .lang-btn', { hasText: 'Türkçe' }));
-  // "Lees je makkelijk in je eigen taal?" (a help language only): "Ja", so nothing is read aloud.
-  await tapUntilChanged(page, page.locator('.read-easy-screen .max3-card').first());
+  // "Lees je makkelijk in je eigen taal?" (a help language the phone can read aloud): "Ja", so nothing is read aloud.
+  await answerReadEasy(page);
   await tapUntilChanged(page, page.locator('.sector-group-row[data-group="none"]'));
   await tapUntilChanged(page, page.locator('.country-screen .max3-card').first());
   await tapUntilChanged(page, page.locator('.one-phone .one-phone-ok'));

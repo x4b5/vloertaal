@@ -201,6 +201,8 @@ const lang: HelpLanguageSource = {
     restartLesson: 'Neu anfangen',
     restartAsk: 'Bist du sicher? Was du in dieser Lektion gemacht hast, ist dann weg.', // nieuw, nalezen
     reportLabel: 'Etwas melden', // nieuw, nalezen
+    reportAsk: 'Hast du einen Fehler gesehen? Dann schick uns eine E-Mail. Du kannst in deiner Sprache schreiben. Die Stelle in der Lektion steht schon drin.', // nieuw, nalezen
+    reportWrite: 'E-Mail schreiben', // nieuw, nalezen
     quitKept: 'Dein Fortschritt ist gespeichert. Du kannst später weitermachen.',
     bestAnswer: 'Beste Antwort',
     inReview: 'wird geprüft',
@@ -220,6 +222,7 @@ const lang: HelpLanguageSource = {
     stampDone: 'Fertig',
     chooseNext: 'Wähle dein nächstes Thema',
     recommended: 'Empfohlen',
+    ownWorkLine: 'Deine Arbeit:', // nieuw, nalezen
     allTopics: 'Alle Themen',
     topicsOrder: 'Themen zeigen',
     privacyLink: 'Datenschutzerklärung lesen (auf Niederländisch)', // nieuw, nalezen // nagelezen AI 28 nov

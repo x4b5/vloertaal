@@ -1,7 +1,7 @@
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, describe, expect, it } from 'vitest';
-import { LanguagePicker, NL_KNOWN, Onboarding } from '../src/components/Screens';
+import { LanguagePicker, Onboarding } from '../src/components/Screens';
 import { setRulesTrack } from '../src/lib/track';
 
 const html = (el: ReturnType<typeof createElement>) => renderToStaticMarkup(el);
@@ -22,14 +22,13 @@ describe('the first-run language list in its own scroll box', () => {
     expect(m.indexOf('lang-btn-missing')).toBeGreaterThan(m.indexOf('>English<'));
   });
 
-  it('"Ik spreek al (een beetje) Nederlands" stays outside the box, under it', () => {
+  it('"Nederlands" is the first row inside the box (C2, 19 December 2026)', () => {
     setRulesTrack(true);
     const m = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
-    const dock = m.indexOf('onb-nl-dock');
-    expect(dock).toBeGreaterThan(m.indexOf('lang-btn-missing'));
-    // The box is closed before the band starts: the band is not a row of the list.
-    expect(m.slice(m.indexOf('lang-btn-missing'), dock)).toMatch(/<\/button><\/div><\/div><\/div><div class="$/);
-    expect(m.indexOf(NL_KNOWN)).toBeGreaterThan(dock);
+    const dutch = m.indexOf('lang-btn-dutch');
+    expect(dutch).toBeGreaterThan(m.indexOf('lang-box'));
+    expect(dutch).toBeLessThan(m.indexOf('>Arabic<'));
+    expect(m).not.toContain('onb-nl-dock');
   });
 
   it('Settings keeps its own compact cards, without the box', () => {

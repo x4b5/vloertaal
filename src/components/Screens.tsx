@@ -16,7 +16,7 @@ import { regionTips } from '../content/regio';
 import { findLesson } from '../content/curriculum';
 import { DAILY_MAX, showKept, type DailyCard } from '../lib/spaced';
 import { Flag } from './Flag';
-import { fillCount, fillN, getHelpLanguage, gloss, langMeta, languageMark, languageMeta, mapText, metaLanguage, NL_MORE, ui, uiCount, withoutN, type Bilingual, said, saidLang, langTag } from '../i18n';
+import { fillCount, fillN, getHelpLanguage, gloss, langMeta, languageMark, languageMeta, mapText, metaLanguage, NL_META, ui, uiCount, withoutN, type Bilingual, said, saidLang, langTag } from '../i18n';
 import type { HelpLanguage, LangCode, UiCode, UiKey } from '../i18n/types';
 import { levelOf, PERFECT_BONUS, type PlayOutcome } from '../lib/play';
 import { helpRowsFor, helpShow, type HelpRow } from '../content/regels/help';
@@ -84,7 +84,10 @@ import type { Face } from '../lib/feel';
  *  native name, and what the page is in before a language is chosen): Arabic, Bulgarian, Dari … */
 const PICKER_ORDER = [...languageMeta].sort((a, b) => a.name.localeCompare(b.name, 'en'));
 
-export function LanguagePicker({ current, onPick, showBeta = false, compact = false, lang, onMissing, none = false }: {
+export function LanguagePicker({ current, onPick, showBeta = false, compact = false, lang, onMissing, none = false, onDutch }: {
+  /** First run: "Nederlands" on top of the list (the owner, 19 December 2026, C2 of the fresh-eyes
+   *  round): a tap asks "Hoe goed spreek je Nederlands?" (DutchLevel) before the work-rules track. */
+  onDutch?: () => void;
   /** "Eén app" (src/lib/oneApp.ts, Settings): a last row "Geen: ik spreek Nederlands" ('nl'), the
    *  help language off, as one more choice of the same list instead of a question of its own. */
   none?: boolean;
@@ -133,6 +136,17 @@ export function LanguagePicker({ current, onPick, showBeta = false, compact = fa
   const ask = ui('chooseLanguage', lang);
   return (
     <div className={`lang-grid ${compact ? 'lang-grid-compact' : ''}`} role="group" aria-label={said(ask)}>
+      {onDutch && (
+        <button key="nl" type="button" className="lang-btn lang-btn-dutch" onClick={onDutch}>
+          {/* Letters, not a flag: the work-rules track is for Belgium too. */}
+          <span className="lang-mark" aria-hidden><span className="lang-sample" lang="nl">NL</span></span>
+          <span className="lang-names">
+            <span className="lang-native" lang="nl">Nederlands</span>
+            <span className="lang-en" lang="en">Dutch</span>
+          </span>
+          <ChevronIcon size={20} className="lang-check lang-go" />
+        </button>
+      )}
       {PICKER_ORDER.map((l) => option(l.code, l.nativeName, dutch ? null : l.name, l.dir, showBeta && !l.reviewed && !dutch))}
       {option(null, 'English', ui('englishOnly').en, 'ltr', false, lang?.ui.englishOnly)}
       {none && (
@@ -159,27 +173,56 @@ export function LanguagePicker({ current, onPick, showBeta = false, compact = fa
   );
 }
 
-/** The work-rules card under the language list (the same words as on "Wat wil je leren?" in Settings). */
-export const NL_KNOWN = 'Ik spreek al (een beetje) Nederlands';
+/** The answers of "Hoe goed spreek je Nederlands?" (DutchLevel). */
+export type DutchLevelId = 'not' | 'some' | 'good';
+export const DUTCH_LEVEL_Q = 'Hoe goed spreek je Nederlands?';
+export const DUTCH_LEVELS: readonly { id: DutchLevelId; nl: string; bars: number }[] = [
+  { id: 'not', nl: 'Nog niet', bars: 0 },
+  { id: 'some', nl: 'Een beetje', bars: 1 },
+  { id: 'good', nl: 'Goed', bars: 3 },
+];
+
+/** Three bars, `n` of them full: how much Dutch (a picture for who reads little). */
+function LevelBars({ n }: { n: number }) {
+  return (
+    <svg className="icon level-bars" viewBox="0 0 24 24" width={30} height={30} aria-hidden focusable="false">
+      {[[5, 14], [12, 9], [19, 4]].map(([x, top], i) => (
+        <path key={x} d={`M${x} 20V${top}`} stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" opacity={i < n ? 1 : 0.22} />
+      ))}
+    </svg>
+  );
+}
 
 /**
- * "Ik spreek al (een beetje) Nederlands": the work-rules track, always said in Dutch, in its own colour and
- * with the word "Werkregels": another part of the app, not one more help language. On the first
- * run it stays at the bottom of the screen, under a line, while the languages scroll above it
- * (the owner's choice, 2 November 2026).
+ * "Hoe goed spreek je Nederlands?" after "Nederlands" in the language list (the owner, 19 December
+ * 2026, C2 of the fresh-eyes round). In Dutch, every line with a Dutch speaker, and the question in
+ * English small under it. "Nog niet" goes back to the list to choose a language for the
+ * explanation (the language course needs one): who tapped "Nederlands" because they want to learn
+ * it lands there. "Een beetje" and "Goed" start the work-rules track (all Dutch, read aloud).
  */
-export function NlCard({ onPick }: { onPick: () => void }) {
+export function DutchLevel({ onBack, onPick }: { onBack: () => void; onPick: (level: DutchLevelId) => void }) {
+  const nl = getHelpLanguage('nl') ?? metaLanguage(NL_META);
   return (
-    <button type="button" className="lang-btn lang-btn-nl" onClick={onPick} lang="nl">
-      {/* The contract of the work rules, not the Dutch flag: this is no language (review, 9 November 2026). */}
-      <span className="lang-mark lang-mark-rules" aria-hidden><WordPicture id="w.contract" emoji="📘" size={30} /></span>
-      <span className="lang-names">
-        <span className="lang-nl-tag">Werkregels</span>
-        <span className="lang-native">{NL_KNOWN}</span>
-        {/* Its own direction: on a right-to-left page the full stop stays at its end. */}
-        <span className="lang-nl-more"><bdi dir="ltr">{NL_MORE}</bdi></span>
-      </span>
-    </button>
+    <div className="screen onboarding sector-screen dutch-level max3-page">
+      <ChromeHead onBack={onBack} />
+      <div className="hero">
+        <h1 className="hero-logo sector-logo"><LogoMark size={40} /><Wordmark /></h1>
+      </div>
+      <h2 className="onboarding-title sector-title" lang="nl">{DUTCH_LEVEL_Q}</h2>
+      <p className="sector-hint" lang="en">How well do you speak Dutch?</p>
+      <div className="onb-say"><SpeakButton text={DUTCH_LEVEL_Q} /></div>
+      <ChoiceCards
+        label={DUTCH_LEVEL_Q}
+        onPick={onPick}
+        options={DUTCH_LEVELS.map((l) => ({
+          id: l.id,
+          text: { en: l.nl, help: l.nl, lang: nl },
+          picture: <LevelBars n={l.bars} />,
+          next: true,
+          extra: <SpeakButton text={l.nl} />,
+        }))}
+      />
+    </div>
   );
 }
 
@@ -217,7 +260,7 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
   guess?: LangCode | null;
   /** The phone puts Dutch first (src/lib/langGuess.ts dutchFirst): the list at once, no guess page. */
   dutch?: boolean;
-  /** The page asked for Werkregels (vloertaal.nl/?taal=nl): "Ik spreek al (een beetje) Nederlands" on top. */
+  /** The page asked for Werkregels (vloertaal.nl/?taal=nl): straight to "Hoe goed spreek je Nederlands?". */
   rulesTop?: boolean;
   /** Back from the next page: open on the list (the guess was already seen). */
   startWithList?: boolean;
@@ -226,9 +269,20 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
    *  question in Dutch: who does not read Dutch could not read it either (the owner, 9 November
    *  2026). Every name in the list is in its own script, so everyone finds their own. */
   const listNow = (dutch || rulesTop) && rulesTrackOn();
-  /** "Ik spreek al (een beetje) Nederlands" on top: only for who asked for Werkregels. */
-  const nlTop = rulesTop && rulesTrackOn();
   const [list, setList] = useState(startWithList || !guess || listNow);
+  /** "Hoe goed spreek je Nederlands?" open (its own page, with its own history entry). The link
+   *  for Werkregels opens on it. */
+  const [level, setLevel] = useState(() => Boolean(rulesTop && rulesTrackOn() && !startWithList));
+  /** "Nog niet": back in the list without "Nederlands", to choose a language for the explanation. */
+  const [notYet, setNotYet] = useState(false);
+  useEffect(() => {
+    if (!level) return;
+    if (!(history.state as { level?: number } | null)?.level) pushSubStep({ level: 1 });
+    const onPop = () => { if (!(history.state as { level?: number } | null)?.level) setLevel(false); };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, [level]);
+  const closeLevel = () => ((history.state as { level?: number } | null)?.level ? history.back() : setLevel(false));
   /** "Is your language missing?" open (its own page, with its own history entry). */
   const [missing, setMissing] = useState(false);
   useEffect(() => {
@@ -265,6 +319,19 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
   const gMeta = langMeta(guess);
   const g = gMeta ? getHelpLanguage(gMeta.code) ?? metaLanguage(gMeta) : undefined;
   if (missing) return <MissingLanguage onBack={closeMissing} />;
+  if (level) {
+    return (
+      <DutchLevel
+        onBack={closeLevel}
+        onPick={(l) => {
+          if (l !== 'not') { onDone('nl'); return; }
+          setNotYet(true);
+          setList(true);
+          closeLevel();
+        }}
+      />
+    );
+  }
   if (list || !g) {
     return (
       <div className="screen onboarding max3-page onb-lang-list">
@@ -273,24 +340,13 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
           <h1 className="hero-logo"><LogoMark size={52} /><Wordmark /></h1>
           <p className="tagline" lang="en">{ui('appTagline').en}</p>
         </div>
-        {/* The page asked for Werkregels: "Ik spreek al (een beetje) Nederlands" on top, above the question. */}
-        {nlTop && (
-          <div className="onb-nl-dock onb-nl-top">
-            <NlCard onPick={() => onDone('nl')} />
-          </div>
-        )}
         <h2 className="onboarding-title" lang="en">{ui('chooseLanguage').en}</h2>
         {/* The languages in a framed box that scrolls inside, with a scroll bar that is always
-            there (the owner's request, 2 November 2026: a clear menu); under it, outside the box,
-            "Ik spreek al (een beetje) Nederlands". */}
+            there (the owner's request, 2 November 2026: a clear menu). "Nederlands" on top (19
+            December 2026), left out after "Nog niet". */}
         <ScrollBox className="lang-box" moreLabel="More languages">
-          <LanguagePicker onPick={onDone} onMissing={() => setMissing(true)} />
+          <LanguagePicker onPick={onDone} onMissing={() => setMissing(true)} onDutch={rulesTrackOn() && !notYet ? () => setLevel(true) : undefined} />
         </ScrollBox>
-        {rulesTrackOn() && !nlTop && (
-          <div className="onb-nl-dock">
-            <NlCard onPick={() => onDone('nl')} />
-          </div>
-        )}
         {/* For the coach or employer who opens vloertaal.nl first: where their page is, small and
             quiet under the choices (the fresh-eyes round, 19 December 2026: the start page had no
             link at all, and a coach could not tell whether it was for her). */}

@@ -1,7 +1,7 @@
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, describe, expect, it } from 'vitest';
-import { LanguagePicker, NL_KNOWN, Onboarding } from '../src/components/Screens';
+import { LanguagePicker, Onboarding } from '../src/components/Screens';
 import { settingsRows } from '../src/lib/settingsMenu';
 import { setRulesTrack } from '../src/lib/track';
 
@@ -18,15 +18,14 @@ describe('the first page: the language, with "Ik spreek al (een beetje) Nederlan
     expect(first).not.toContain('route-page');
     expect(first).not.toContain('Wat wil je leren?');
     setRulesTrack(false);
-    expect(html(createElement(Onboarding, { onDone: () => {}, guess: null }))).not.toContain('Ik spreek al (een beetje) Nederlands');
+    expect(html(createElement(Onboarding, { onDone: () => {}, guess: null }))).not.toContain('lang-btn-dutch');
   });
 
-  it('under the list, in a band fixed at the bottom: "Ik spreek al (een beetje) Nederlands", while the track is on', () => {
+  it('"Nederlands" on top of the list while the track is on (C2, 19 December 2026)', () => {
     setRulesTrack(true);
     const m = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
-    expect(m.indexOf('>English<')).toBeLessThan(m.indexOf('onb-nl-dock'));
-    expect(m.indexOf('onb-nl-dock')).toBeLessThan(m.indexOf(NL_KNOWN));
-    expect(m).toMatch(/lang-btn-nl[\s\S]*Werkregels[\s\S]*Ik spreek al \(een beetje\) Nederlands/);
+    expect(m.indexOf('lang-btn-dutch')).toBeGreaterThan(0);
+    expect(m.indexOf('lang-btn-dutch')).toBeLessThan(m.indexOf('>English<'));
   });
 
   it('the guess page keeps two answers (yes, other language)', () => {

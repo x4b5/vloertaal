@@ -15,7 +15,7 @@ import { checkOffered } from '../lib/instapCheck';
 import { isUnlocked } from '../lib/exercises';
 import type { DailyCard } from '../lib/spaced';
 import type { Progress } from '../lib/progress';
-import { blockDoneCount, blockNext, blockPlayable, currentBlock, homeLessonState, homeSuggestions, routeOrder } from '../lib/route';
+import { blockDoneCount, blockNext, blockPlayable, currentBlock, homeLessonState, homeSuggestions, ownWorkEarly, routeOrder } from '../lib/route';
 import { loadSaves } from '../lib/resume';
 import { lessonIcon } from '../lib/lessonIcon';
 import { WordPicture } from '../pictures';
@@ -178,6 +178,9 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
   const restartShown = Boolean(resumeId && onRestart && !dailyShown);
   const taps = (dailyShown ? 1 : 0) + (block ? 1 + (restartShown ? 1 : 0) + (blockPlayable(block, completed, access) ? 0 : 1) : choices.length) + 1;
   // What is left of the three: the coach's locked topic first (this visit only), then the lines.
+  // The learner's own work, early (after two lessons of the first topic): before the other lines.
+  const ownWork = ownWorkEarly(progress, block);
+  const ownShown = ownWork && blockPlayable(ownWork, completed, access) ? ownWork : undefined;
   const extras = [
     ...(linked ? [{ id: 'linked', node: <LinkedLocked unit={linked} lang={lang} onUpgrade={onUpgrade} /> }] : []),
     ...(lines ?? []),
@@ -352,8 +355,11 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
 
       {note}
 
-      {/* One link for every other topic: All topics (it replaces "choose another topic"). */}
-      {otherTopic}
+      {/* One link for every other topic: All topics (it replaces "choose another topic"). While the
+          learner's own work is offered early, that topic takes its place: it is the other topic
+          that matters most then, and the three things to tap stay three. The link to All topics
+          comes back once that topic is started or the first topic is finished. */}
+      {ownShown ? <OwnWorkLine unit={ownShown} lang={lang} onOpen={() => pick(ownShown)} /> : otherTopic}
     </div>
   );
 }
@@ -427,6 +433,32 @@ function FullOnly({ lang, onUpgrade, big = false }: { lang?: HelpLanguage; onUpg
 }
 
 /** A unit's title as a bilingual pair: the help language with the English small (or the English only). */
+/**
+ * "Jouw werk: Zorg" under the next lesson (src/lib/route.ts ownWorkEarly): the sector's own topic,
+ * offered after two lessons of the first topic. A line like "Wat ken je al?": one tap starts it.
+ */
+function OwnWorkLine({ unit, lang, onOpen }: { unit: Unit; lang?: HelpLanguage; onOpen: () => void }) {
+  const rtl = lang?.dir === 'rtl';
+  const label = ui('ownWorkLine', lang);
+  const t = unitTitle(unit, lang);
+  const text: Bilingual = { en: `${label.en} ${t.en}`, help: label.help && t.help ? `${label.help} ${t.help}` : undefined, lang: label.lang };
+  return (
+    <button
+      type="button"
+      className="home-line own-work-line"
+      onClick={onOpen}
+      dir={rtl ? 'rtl' : undefined}
+      aria-label={`${dutchUi(lang) ? '' : `Jouw werk: ${unit.titleNl} · `}${said(text)}`}
+    >
+      <span className="home-line-icon own-work-pic" aria-hidden><WordPicture id={unitIcon(unit.id)} emoji={unit.emoji} size={30} /></span>
+      <span className="home-line-text" aria-hidden>
+        <NlPair nlFirst nl={`Jouw werk: ${unit.titleNl}`} nlClass="home-line-nl" className="home-line-help" text={text} />
+      </span>
+      <ChevronIcon size={20} className="home-line-go" />
+    </button>
+  );
+}
+
 function unitTitle(unit: Unit, lang?: HelpLanguage): Bilingual {
   return gloss(unit.id, unit.title, lang);
 }

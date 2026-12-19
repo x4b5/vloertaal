@@ -1560,11 +1560,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 /* Logo */
 .wordmark { font-family: 'Lexend Variable', 'Lexend', system-ui, sans-serif; font-weight: 700; /* the logo: keeps its own weight */ color: var(--ink-strong); letter-spacing: -0.02em; }
 .wordmark-dot { color: var(--yellow); }
-/* "Nederlands" in the language list: what the work-rules track teaches (src/i18n/meta.ts NL_MORE). */
-/* "Ik spreek al (een beetje) Nederlands" is the work-rules track, not a help language: in the kraft colour of
-   the labels, with the word "Werkregels" as a small tag. */
-.lang-btn.lang-btn-nl { width: 100%; flex-direction: row; align-items: center; gap: 12px; background: color-mix(in srgb, var(--kraft-light) 55%, var(--card)); border-color: var(--kraft); text-align: start; }
-.lang-btn-nl .lang-names { flex: 1; min-width: 0; }
 /* First run: the list page itself does not scroll. The head, then the languages in a box that
    scrolls inside (src/components/ScrollBox.tsx), then "Ik spreek al (een beetje) Nederlands" at the bottom of
    the screen, outside the box. On a very low screen (a phone on its side) the page scrolls too. */
@@ -1575,12 +1570,16 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 }
 .onb-lang-list > * { flex: none; }
 .onb-lang-list > .scroll-box { flex: 1 1 auto; }
-/* Without the Werkregels card under it: room for the arrow on the box's bottom edge. */
-.onb-lang-list > .scroll-box:last-child { margin-bottom: 24px; }
-/* Room under the box for the arrow on its edge. */
-.onb-nl-dock { margin-top: 30px; }
-/* A phone that puts Dutch first: the card on top, under the logo (Screens.tsx Onboarding). */
-.onb-lang-list .onb-nl-dock.onb-nl-top { margin-top: 14px; }
+/* Room under the box for the arrow on its bottom edge. */
+.onb-lang-list > .scroll-box { margin-bottom: 24px; }
+/* "Nederlands" on top of the list (C2, 19 December 2026): it leads to a question, so a chevron
+   where a picked language has its check; a line under it sets it apart from the help languages. */
+.lang-box .lang-grid .lang-btn.lang-btn-dutch { border-bottom: 2px solid var(--line); }
+/* A plain chevron (it leads on), not the yellow round check of a picked language. */
+.lang-btn-dutch .lang-go { background: none; padding: 0; color: var(--muted); top: 50%; translate: 0 -50%; }
+[dir='rtl'] .lang-btn-dutch .lang-go { transform: scaleX(-1); }
+/* "Hoe goed spreek je Nederlands?": the bars of each answer in the ink colour. */
+.dutch-level .level-bars { color: var(--ink); }
 /* "Is your language missing?": not a language, so a dashed card on the whole width, after English. */
 .lang-btn.lang-btn-missing { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 12px; border-style: dashed; background: transparent; text-align: start; }
 .lang-btn-missing .lang-mark { color: var(--muted); }
@@ -1647,16 +1646,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .lang-box .lang-grid .lang-btn:focus-visible { outline-offset: -3px; }
 /* "Is your language missing?": not a language, so the last row, under a dashed line. */
 .lang-box .lang-grid .lang-btn.lang-btn-missing { min-height: 56px; border-bottom: 0; border-top: 2px dashed var(--line); margin-top: -1px; }
-/* In the band: one line for the name, so the languages keep most of the screen. */
-.onb-nl-dock .lang-btn-nl { min-height: 0; padding: 10px 14px; }
-.onb-nl-dock .lang-native { font-size: 1.15rem; overflow-wrap: normal; }
-.onb-nl-dock .lang-nl-tag { margin-bottom: 2px; }
-.onb-nl-dock .lang-nl-more { margin-top: 2px; }
-.lang-nl-tag {
-  display: inline-block; align-self: flex-start; margin-bottom: 4px; padding: 2px 8px; border-radius: 4px;
-  background: var(--tag-bg); color: var(--tag-ink); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.01em;
-}
-.lang-nl-more { display: block; margin-top: 4px; font-size: 0.85rem; line-height: 1.3; color: var(--muted); }
 /* The whole app is a test version (Logo.tsx APP_BETA): a small tag after the name, in the body font. */
 .wordmark-beta {
   display: inline-block; margin-inline-start: 0.3em; vertical-align: 0.4em;
@@ -4626,9 +4615,6 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 /* A low screen (360 x 640): a smaller head and lower rows, so the box keeps room for 5 languages. */
 @media (max-height: 700px) {
   .onb-lang-list { padding-top: calc(16px + env(safe-area-inset-top)); padding-bottom: calc(8px + env(safe-area-inset-bottom)); }
-  .onb-lang-list .onb-nl-dock { margin-top: 28px; }
-  .onb-lang-list .lang-btn-nl { padding: 8px 10px; }
-  .onb-lang-list .lang-nl-more { display: none; }
   .onb-lang-list .hero-logo .wordmark { font-size: 1.9rem; }
   .onb-lang-list .tagline { margin-top: 2px; font-size: 0.95rem; }
   .onb-lang-list .onboarding-title { margin: 12px 0 2px; font-size: 1.2rem; }
@@ -6173,3 +6159,8 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* The language list's quiet line for coaches and employers (src/components/Screens.tsx Onboarding). */
 .onb-pro-links { margin: 18px 0 8px; text-align: center; font-size: 0.85rem; color: var(--muted); }
 .onb-pro-links a { color: var(--ink-2); text-underline-offset: 3px; }
+
+/* "Melden" first (C6b, 19 December 2026): the mail is a link that looks like the other buttons. */
+.report-sheet a.btn { text-decoration: none; }
+.report-sheet .report-say:empty { display: none; }
+.report-sheet:dir(rtl) .sheet-second-icon svg { transform: scaleX(-1); }

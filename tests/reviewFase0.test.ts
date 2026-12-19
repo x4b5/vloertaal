@@ -2,7 +2,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { RulesHelp } from '../src/components/RulesHelp';
-import { NlCard, WordsHub } from '../src/components/Screens';
+import { DutchLevel, WordsHub } from '../src/components/Screens';
 import { Settings } from '../src/components/Settings';
 import { getHelpLanguage, registerPack } from '../src/i18n/all';
 import nlPack from '../src/i18n/packs/nl';
@@ -68,11 +68,13 @@ describe('"Voor je begeleider" on the Hulp tab', () => {
   });
 });
 
-describe('the work-rules card under the languages', () => {
-  it('has the picture of a contract, not the Dutch flag: it is no language', () => {
-    const m = html(createElement(NlCard, { onPick: () => {} }));
-    expect(m).toContain('lang-mark-rules');
+describe('"Hoe goed spreek je Nederlands?" after "Nederlands" in the list (C2, 19 December 2026)', () => {
+  it('three answers in Dutch, each with bars and a Dutch speaker; no flag', () => {
+    const m = html(createElement(DutchLevel, { onBack: () => {}, onPick: () => {} }));
+    expect(m.match(/class="max3-card /g)).toHaveLength(3);
+    for (const l of ['Nog niet', 'Een beetje', 'Goed']) expect(m).toContain(`>${l}<`);
+    expect(m.match(/level-bars/g)).toHaveLength(3);
     expect(m).not.toContain('lang-flag');
-    expect(m).toContain('Ik spreek al (een beetje) Nederlands');
+    expect(m).toContain('How well do you speak Dutch?');
   });
 });

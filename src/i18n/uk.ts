@@ -201,6 +201,8 @@ const lang: HelpLanguageSource = {
     restartLesson: 'Почати знову',
     restartAsk: 'Точно? Те, що зроблено в цьому уроці, зникне.', // nieuw, nalezen
     reportLabel: 'Повідомити про щось', // nieuw, nalezen
+    reportAsk: 'Бачиш помилку? Надішли нам e-mail. Можеш писати своєю мовою. Місце в уроці вже вказане.', // nieuw, nalezen
+    reportWrite: 'Написати e-mail', // nieuw, nalezen
     quitKept: 'Твій прогрес збережено. Можеш продовжити пізніше.',
     bestAnswer: 'Найкраща відповідь',
     inReview: 'на перевірці',
@@ -220,6 +222,7 @@ const lang: HelpLanguageSource = {
     stampDone: 'Готово',
     chooseNext: 'Обери наступну тему',
     recommended: 'Рекомендовано',
+    ownWorkLine: 'Твоя робота:', // nieuw, nalezen
     allTopics: 'Усі теми',
     topicsOrder: 'Показати теми',
     privacyLink: 'Прочитати заяву про конфіденційність (нідерландською)', // nieuw, nalezen // nagelezen AI 28 nov

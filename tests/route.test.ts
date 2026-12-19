@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { units } from '../src/content/curriculum';
 import { coursePlan } from '../src/content/sectors';
-import { HOME_SUGGESTIONS, blockAfterLesson, blockDoneCount, blockNext, currentBlock, doneBlocks, homeLessonState, homeSuggestions, nextChoices, onlyMixLeft, pickBlock, routeNextLesson } from '../src/lib/route';
+import { HOME_SUGGESTIONS, OWN_WORK_AFTER, ownWorkEarly, routeOrder, blockAfterLesson, blockDoneCount, blockNext, currentBlock, doneBlocks, homeLessonState, homeSuggestions, nextChoices, onlyMixLeft, pickBlock, routeNextLesson } from '../src/lib/route';
 import { emptyProgress, replaceWithBackup } from '../src/lib/progress';
 
 const unit = (id: string) => units.find((u) => u.id === id)!;
@@ -195,5 +195,27 @@ describe('route: no day is only review', () => {
     // to the first lesson of the next theme, never to a lesson the preview does not open.
     expect(routeNextLesson({ sector: 'none', completed: newDone, currentUnit: 'u.firstday', reviewDay: '2026-10-15' }, 'preview', today)?.id).toBe('l.gear');
     expect(routeNextLesson({ sector: 'none', completed: newDone, currentUnit: 'u.firstday', reviewDay: '2026-10-15' }, 'sample', today)?.id).toBe('l.gear');
+  });
+});
+
+describe('the own work early (C1, 19 December 2026)', () => {
+  const done = (ids: string[]) => Object.fromEntries(ids.map((id) => [id, { day: '2026-12-19' }]));
+  const first = routeOrder('care')[0];
+  const two = done(first.lessons.slice(0, OWN_WORK_AFTER).map((l) => l.id));
+
+  it('offers the sector\'s own topic after two lessons of the first topic', () => {
+    expect(ownWorkEarly({ sector: 'care', completed: done([first.lessons[0].id]) }, first)).toBeUndefined();
+    expect(ownWorkEarly({ sector: 'care', completed: two }, first)?.id).toBe('u.care');
+    expect(ownWorkEarly({ sector: 'construction', completed: two }, first)?.id).toBe('u.build');
+  });
+
+  it('not without a sector, not in Werkregels, not once the own topic is started or the first one finished', () => {
+    expect(ownWorkEarly({ sector: 'none', completed: two }, first)).toBeUndefined();
+    expect(ownWorkEarly({ sector: 'care', completed: two, helpLang: 'nl' }, first)).toBeUndefined();
+    const care = units.find((u) => u.id === 'u.care')!;
+    expect(ownWorkEarly({ sector: 'care', completed: { ...two, ...done([care.lessons[0].id]) } }, first)).toBeUndefined();
+    expect(ownWorkEarly({ sector: 'care', completed: done(first.lessons.map((l) => l.id)) }, first)).toBeUndefined();
+    // Not under another topic.
+    expect(ownWorkEarly({ sector: 'care', completed: two }, care)).toBeUndefined();
   });
 });

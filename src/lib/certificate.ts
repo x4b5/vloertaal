@@ -10,6 +10,7 @@ import type { HelpLanguage } from '../i18n/types';
 import { coursePlan, type SectorChoice } from '../content/sectors';
 import { dayKey, type Progress } from './progress';
 import { isRegionUnitId } from '../content/regio';
+import { beSkippable } from '../content/taalBe';
 
 /**
  * A certificate per finished unit ("Oefencertificaat"): earned when every lesson of the unit,
@@ -19,7 +20,9 @@ import { isRegionUnitId } from '../content/regio';
 
 /** True when every lesson of the unit (with its Mixed review) is done. */
 export function unitDone(unit: Unit, completed: Record<string, unknown>): boolean {
-  return unit.lessons.length > 0 && unit.lessons.every((l) => completed[l.id]);
+  // In Belgium a lesson still about the Netherlands may be left out (beSkippable): the topic is
+  // finished without it, once at least one of its lessons is done.
+  return unit.lessons.some((l) => completed[l.id]) && unit.lessons.every((l) => completed[l.id] || beSkippable(l.id));
 }
 
 /** A lesson record of a check ("Ik ken dit al", src/lib/instapCheck.ts): ticked off, not done. */

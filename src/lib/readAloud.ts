@@ -19,9 +19,15 @@ export const readAloudOn = (p: Pick<Progress, 'readAloud'>): boolean => p.readAl
 
 /**
  * The first run asks the question for a help language only: not for English only (null), and not
- * in the work-rules track ('nl', all Dutch, every text with its own Dutch speaker).
+ * in the work-rules track ('nl', all Dutch, every text with its own Dutch speaker). And only when
+ * the help language can be heard on this phone (`heard`: its recordings, or the phone's own voice
+ * for it, src/lib/helpHeard.ts): "Nee, lees het me voor" must not promise what the phone cannot do
+ * (the owner, 19 December 2026, C8b of the fresh-eyes round: few phones have a voice for Tigrinya,
+ * Somali or Dari, and there are no recordings yet). Without a voice, Settings › Lessen still has
+ * "Voorlezen" (its pictures first and less to read work without a voice too).
  */
-export const asksReading = (helpLang: UiCode | null | undefined): boolean => helpLang != null && helpLang !== 'nl';
+export const asksReading = (helpLang: UiCode | null | undefined, heard: (code: UiCode) => boolean = () => true): boolean =>
+  helpLang != null && helpLang !== 'nl' && heard(helpLang);
 
 /**
  * In the mode, typing what you hear ("Schrijf wat je hoort", dictation with letters) starts at this

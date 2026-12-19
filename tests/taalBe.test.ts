@@ -2,12 +2,12 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
 import { cultureTips, taalTips, tipForLesson, type CultureTip } from '../src/content/culture';
 import { allLessons, beOnlyTaalLessons, beTaalUnits, findLesson, playLesson, units } from '../src/content/curriculum';
-import { buildLesson } from '../src/lib/exercises';
+import { buildLesson, isUnlocked } from '../src/lib/exercises';
 import { courseUnits, rulesTwinHere } from '../src/content/courses';
 import { learnerCountry } from '../src/content/country';
 import { setRulesCountry } from '../src/content/rulesCourse';
 import { groupByTheme, THEMES, themeOf } from '../src/content/themes';
-import { BE_LESSON_TODO, BE_TAAL_TODO, beTaalCourse, beTaalFiles, beTaalIds, beTaalOf, beTaalTips, lessonNlOnly, lifeThemeHere, taalBeActive, tipNlOnly, unitNlOnly } from '../src/content/taalBe';
+import { BE_LESSON_TODO, BE_TAAL_TODO, beSkippable, beTaalCourse, beTaalFiles, beTaalIds, beTaalOf, beTaalTips, lessonNlOnly, lifeThemeHere, taalBeActive, tipNlOnly, unitNlOnly } from '../src/content/taalBe';
 import { isTaalBeId, pictureIdOf, taalBeId, taalNlId } from '../src/content/taalBe/ids';
 import { BE_TAAL_UNITS, TAAL_BE_INVENTORY } from '../src/content/taalBe/inventory';
 import { setBeTaal } from '../src/content/taalBe/live';
@@ -19,9 +19,9 @@ import { workContacts } from '../src/components/Screens';
 import { themeText } from '../src/components/Themes';
 import { getHelpLanguage, helpLanguages } from '../src/i18n/all';
 import { uiEn } from '../src/i18n/types';
-import { certData, certSub, earnedCertificates } from '../src/lib/certificate';
+import { certData, certSub, earnedCertificates, unitDone } from '../src/lib/certificate';
 import { emptyProgress } from '../src/lib/progress';
-import { routeOrder } from '../src/lib/route';
+import { blockNext, routeOrder } from '../src/lib/route';
 import { dailyLesson, dailyWordIds, dueIds } from '../src/lib/spaced';
 import { beClosing, BE_ABUSE_LINE, BE_ADVICE_LINE, tipBody } from '../src/lib/tipText';
 import { inCountry, toetsQuestions } from '../src/lib/toets';
@@ -246,6 +246,28 @@ describe('"Dit gaat over Nederland. In België is het anders."', () => {
     expect(tipNlOnly(tipForLesson('l.holiday')!)).toBe(true);
     expect(lessonNlOnly('l.latepay')).toBe(false); // A: only its closing line
     expect(lifeThemeHere()).toBe('be');
+  });
+
+  it('lets a learner in Belgium leave out a lesson still about the Netherlands (C4, 19 December 2026)', () => {
+    inCountryBe(true);
+    const unit = courseUnits('taal').find((u) => u.lessons.some((l) => l.id === 'l.holiday'))!;
+    const ids = unit.lessons.map((l) => l.id);
+    const at = ids.indexOf('l.holiday');
+    expect(beSkippable('l.holiday')).toBe(true);
+    expect(beSkippable(ids[0])).toBe(false);
+    // Everything before it done: the lesson after it is open, the home goes past it.
+    const before = Object.fromEntries(ids.slice(0, at).map((id) => [id, { day: '2026-12-19' }]));
+    const after = ids.slice(at + 1).find((id) => !beSkippable(id))!;
+    expect(isUnlocked(after, before)).toBe(true);
+    expect(blockNext(unit, before)?.id).toBe(after);
+    // Every other lesson done: the topic is finished without it.
+    const rest = Object.fromEntries(ids.filter((id) => !beSkippable(id)).map((id) => [id, { day: '2026-12-19' }]));
+    expect(unitDone(unit, rest)).toBe(true);
+    expect(unitDone(unit, {})).toBe(false);
+    // In the Netherlands it counts like any lesson.
+    setRulesCountry('nl');
+    expect(beSkippable('l.holiday')).toBe(false);
+    expect(unitDone(unit, rest)).toBe(false);
   });
 
   it('calls the theme "Leven in België" in Belgium, in English and in the help language', () => {

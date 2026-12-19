@@ -200,8 +200,10 @@ const lang: HelpLanguageSource = {
     certPractice: 'ናይ ልምምድ ምስክር ወረቐት እዩ፡ ወግዓዊ ዲፕሎማ ኣይኮነን',
     resumeLesson: { m: 'ትምህርቲ ቀጽል', f: 'ትምህርቲ ቀጽሊ', x: 'ትምህርቲ ቀጽሉ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     restartLesson: { m: 'ካብ መጀመርታ ጀምር', f: 'ካብ መጀመርታ ጀምሪ', x: 'ካብ መጀመርታ ጀምሩ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
-    restartAsk: { m: 'ርግጸኛ ዲኻ? ኣብዚ ትምህርቲ ዝገበርካዮ ክጠፍእ እዩ።', f: 'ርግጸኛ ዲኺ? ኣብዚ ትምህርቲ ዝገበርክዮ ክጠፍእ እዩ።' }, // nieuw, nalezen
+    restartAsk: { m: 'ርግጸኛ ዲኻ? ኣብዚ ትምህርቲ ዝገበርካዮ ክጠፍእ እዩ።', f: 'ርግጸኛ ዲኺ? ኣብዚ ትምህርቲ ዝገበርክዮ ክጠፍእ እዩ።', x: 'ርግጸኛታት ዲኹም? ኣብዚ ትምህርቲ ዝገበርኩምዎ ክጠፍእ እዩ።' }, // nieuw, nalezen
     reportLabel: 'ገለ ሓብር', // nieuw, nalezen
+    reportAsk: { m: 'ጌጋ ርኢኻ ዶ? ኢመይል ስደደልና። ብቋንቋኻ ክትጽሕፍ ትኽእል ኢኻ። ኣብ ትምህርቲ ዘለኻዮ ቦታ ድሮ ኣብኡ ተጻሒፉ ኣሎ።', f: 'ጌጋ ርኢኺ ዶ? ኢመይል ስደድልና። ብቋንቋኺ ክትጽሕፊ ትኽእሊ ኢኺ። ኣብ ትምህርቲ ዘለኽዮ ቦታ ድሮ ኣብኡ ተጻሒፉ ኣሎ።', x: 'ጌጋ ርኢኹም ዶ? ኢመይል ስደዱልና። ብቋንቋኹም ክትጽሕፉ ትኽእሉ ኢኹም። ኣብ ትምህርቲ ዘለኹምዎ ቦታ ድሮ ኣብኡ ተጻሒፉ ኣሎ።' }, // nieuw, nalezen
+    reportWrite: 'ኢመይል ምጽሓፍ', // nieuw, nalezen
     quitKept: { m: 'ዝገበርካዮ ይዕቀብ እዩ። ደሓር ክትቅጽል ትኽእል ኢኻ።', f: 'ዝገበርክዮ ይዕቀብ እዩ። ደሓር ክትቅጽሊ ትኽእሊ ኢኺ።' },
     bestAnswer: 'ዝበለጸ መልሲ',
     inReview: 'ይምርመር ኣሎ',
@@ -221,6 +223,7 @@ const lang: HelpLanguageSource = {
     stampDone: 'ተወዲኡ',
     chooseNext: { m: 'ዝቕጽል ኣርእስቲ ምረጽ', f: 'ዝቕጽል ኣርእስቲ ምረጺ', x: 'ዝቕጽል ኣርእስቲ ምረጹ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     recommended: 'ዝምከር',
+    ownWorkLine: { m: 'ስራሕካ:', f: 'ስራሕኪ:', x: 'ስራሕኩም:' }, // nieuw, nalezen
     allTopics: 'ኩሎም ኣርእስትታት',
     topicsOrder: 'ኣርእስትታት ምርኣይ',
     privacyLink: 'መግለጺ ብሕትውና ምንባብ (ብሆላንድኛ)', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov

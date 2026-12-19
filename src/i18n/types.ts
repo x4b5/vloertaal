@@ -261,6 +261,8 @@ export const uiEn = {
   restartLesson: 'Start again',
   restartAsk: 'Are you sure? What you did in this lesson will be gone.',
   reportLabel: 'Report something',
+  reportAsk: 'Did you see a mistake? Then send us an email. You can write in your own language. Where you are in the lesson is already in it.',
+  reportWrite: 'Write an email',
   quitKept: 'Your progress is kept. You can go on later.',
   /* Gauntlet loop 3: the usual choice in a situation, the short beta tag, "today", replay. */
   bestAnswer: 'Best answer',
@@ -283,6 +285,7 @@ export const uiEn = {
   /* Route, one block at a time: the choice of the next block, the shelf, all topics. */
   chooseNext: 'Choose your next topic',
   recommended: 'Recommended',
+  ownWorkLine: 'Your work:',
   allTopics: 'All topics',
   lessonsUnit: 'lessons',
   lessonsUnitOne: 'lesson',

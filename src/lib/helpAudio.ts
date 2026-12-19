@@ -64,6 +64,11 @@ export function helpClipUrl(code: string | undefined, text: string | undefined):
   return id ? `${HELP_AUDIO_BASE}/${code}/${id}.mp3?v=${textCode(t)}` : undefined;
 }
 
+/** Has help language `code` any recorded lines at all (the list may still be loading)? */
+export function hasHelpClips(code: string | undefined): boolean {
+  return Boolean(code && byText.get(code)?.size);
+}
+
 let loading: Promise<void> | undefined;
 
 /** Loads public/audio-help/manifest.json once (on the first "read aloud" in a help language). */

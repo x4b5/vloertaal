@@ -201,6 +201,8 @@ const lang: HelpLanguageSource = {
     restartLesson: 'از سر شروع کنید',
     restartAsk: 'مطمئن هستید؟ کاری که در این درس کردید پاک می‌شود.', // nieuw, nalezen
     reportLabel: 'گزارش یک مشکل', // nieuw, nalezen
+    reportAsk: 'اشتباهی دیدید؟ برای ما ایمیل بفرستید. می‌توانید به زبان خود تان بنویسید. جای شما در درس از قبل در آن نوشته شده است.', // nieuw, nalezen
+    reportWrite: 'نوشتن ایمیل', // nieuw, nalezen
     quitKept: 'پیشرفت شما ذخیره می‌ماند. بعداً می‌توانید ادامه بدهید.',
     bestAnswer: 'بهترین جواب',
     inReview: 'زیر بررسی',
@@ -220,6 +222,7 @@ const lang: HelpLanguageSource = {
     stampDone: 'ختم شد',
     chooseNext: 'موضوع بعدی را انتخاب کنید',
     recommended: 'پیشنهادی',
+    ownWorkLine: 'کار شما:', // nieuw, nalezen
     allTopics: 'همهٔ موضوع‌ها',
     topicsOrder: 'نمایش موضوع‌ها',
     privacyLink: 'بیانیهٔ حریم خصوصی را بخوانید (به هالندی)', // nieuw, nalezen // nagelezen AI 28 nov

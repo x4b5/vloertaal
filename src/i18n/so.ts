@@ -201,6 +201,8 @@ const lang: HelpLanguageSource = {
     restartLesson: "Dib u bilow", // nieuw, nalezen // nagelezen AI 28 nov
     restartAsk: 'Ma hubtaa? Wixii aad casharkan ku samaysay waa tirtirmayaan.', // nieuw, nalezen
     reportLabel: 'Wax soo sheeg', // nieuw, nalezen
+    reportAsk: 'Khalad ma aragtay? Noo soo dir iimayl. Waxaad ku qori kartaa luqaddaada. Meesha aad casharka ka joogto horey ayay ugu qoran tahay.', // nieuw, nalezen
+    reportWrite: 'Qor iimayl', // nieuw, nalezen
     quitKept: "Horumarkaaga waa la kaydiyay. Hadhow waad sii wadi kartaa.", // nieuw, nalezen // nagelezen AI 28 nov
     bestAnswer: "Jawaabta ugu fiican", // nieuw, nalezen // nagelezen AI 28 nov
     inReview: "waa la eegayaa", // nieuw, nalezen // nagelezen AI 28 nov
@@ -220,6 +222,7 @@ const lang: HelpLanguageSource = {
     stampDone: "Dhammaaday", // nieuw, nalezen // nagelezen AI 28 nov
     chooseNext: "Dooro mawduucaaga xiga", // nieuw, nalezen // nagelezen AI 28 nov
     recommended: "Lagu taliyay", // nieuw, nalezen // nagelezen AI 28 nov
+    ownWorkLine: 'Shaqadaada:', // nieuw, nalezen
     allTopics: "Dhammaan mawduucyada", // nieuw, nalezen // nagelezen AI 28 nov
     topicsOrder: "Tus mawduucyada", // nieuw, nalezen // nagelezen AI 28 nov
     privacyLink: "Akhri bayaanka asturnaanta (Af-Holandiis)", // nieuw, nalezen // nagelezen AI 28 nov

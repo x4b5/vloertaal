@@ -64,6 +64,13 @@ describe('"Lees je makkelijk in je eigen taal?" in the first run', () => {
     expect(onboardingStep({ ...fresh, onboarded: true }, 'full')).toBe('sector');
   });
 
+  it('only where the phone can read the help language aloud: no promise it cannot keep (C8b, 19 December 2026)', () => {
+    const heard = (code: string) => code === 'ar';
+    expect(asksReading('ar', heard)).toBe(true);
+    expect(asksReading('ti', heard)).toBe(false);
+    expect(asksReading('so', () => false)).toBe(false);
+  });
+
   it('comes after the language (and "Vrouw of man?"), before the sector, and once', () => {
     const tr = { ...fresh, onboarded: true, helpLang: 'tr' as const };
     expect(onboardingStep(tr, 'full')).toBe('read');
