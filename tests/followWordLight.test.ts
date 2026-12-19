@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { SayingNow } from '../src/lib/audio';
-import { followWordLight, type WordLightEnv } from '../src/lib/followWordLight';
+import { followWordLight, LIGHT_LAG_MS, type WordLightEnv } from '../src/lib/followWordLight';
 import { CLIP_TAIL_S } from '../src/lib/clipTime';
 import { wordAt, wordTimes, type MeasuredPairs } from '../src/lib/wordLight';
 import { setSpeakSpeed } from '../src/lib/speakSpeed';
@@ -14,10 +14,10 @@ import { setSpeakSpeed } from '../src/lib/speakSpeed';
 const TEXT = 'Staat de proeftijd in mijn contract?';
 
 type SpeechFn = (text: string, speaking: boolean, slow: boolean, speed?: number, loading?: boolean) => void;
-type LengthFn = (text: string, seconds: number, rate: number, measured?: MeasuredPairs) => void;
+type LengthFn = (text: string, seconds: number, rate: number, measured?: MeasuredPairs, position?: () => number) => void;
 
 /** `speed`: the speed the sound was really given (the speech event carries it). */
-function world(speed = 1, already?: SayingNow) {
+function world(speed = 1, already?: SayingNow, lagMs = 0) {
   const speech = new Set<SpeechFn>();
   const length = new Set<LengthFn>();
   let now = 1000;
@@ -29,6 +29,7 @@ function world(speed = 1, already?: SayingNow) {
     now: () => now,
     frame: (fn) => { frames.push(fn); return frames.length; },
     cancelFrame: () => { frames = []; },
+    lagMs,
   };
   const lit: number[] = [];
   return {
@@ -41,6 +42,8 @@ function world(speed = 1, already?: SayingNow) {
     end: (text = TEXT) => speech.forEach((fn) => fn(text, false, false)),
     /** The clip reports it plays, `ms` long once its silent end is taken off (rate 1). */
     length: (ms: number, text = TEXT) => length.forEach((fn) => fn(text, ms / 1000 + CLIP_TAIL_S, 1)),
+    /** The same, with the recording's own clock (`position`: where it is, in ms as played). */
+    lengthAt: (ms: number, position: () => number, text = TEXT) => length.forEach((fn) => fn(text, ms / 1000 + CLIP_TAIL_S, 1, undefined, position)),
     /** The clip reports it plays, with the times measured in it (src/lib/clipWordTimes.ts), at `rate`. */
     measured: (pairs: MeasuredPairs, text: string, rate = 1) => length.forEach((fn) => fn(text, 2 + CLIP_TAIL_S, rate, pairs)),
     /** Time passes: the clock moves on and every waiting frame runs once. */
@@ -114,6 +117,49 @@ describe('followWordLight', () => {
     followWordLight(TEXT, w.on, w.env);
     w.start();
     expect(w.lit).toEqual([0]);
+  });
+
+  // The owner, 19 December 2026: "het oplichten van de woorden gaat iets sneller dan de uitspraak".
+  it('waits a moment behind the sound: a phone reports it plays before the speaker sounds', () => {
+    expect(LIGHT_LAG_MS).toBeGreaterThan(0);
+    const w = world(1, undefined, 120);
+    followWordLight(TEXT, w.on, w.env);
+    w.load();
+    w.length(3000);
+    expect(w.lit.filter((i) => i >= 0)).toEqual([]);
+    w.advance(100);
+    expect(w.lit.filter((i) => i >= 0)).toEqual([]);
+    w.advance(30);
+    expect(w.lit[w.lit.length - 1]).toBe(0);
+    const times = wordTimes(TEXT, 3000);
+    w.advance(times[1].start - 30 + 1);
+    expect(w.lit[w.lit.length - 1]).toBe(0);
+    w.advance(30);
+    expect(w.lit[w.lit.length - 1]).toBe(1);
+  });
+
+  it("follows the recording's own clock: a sound that starts late takes the light along", () => {
+    const w = world();
+    let pos = 0;
+    followWordLight(TEXT, w.on, w.env);
+    w.load();
+    w.lengthAt(3000, () => pos);
+    // Reported as playing, but the recording has not moved yet: nothing lit, however long.
+    w.advance(300);
+    w.advance(300);
+    expect(w.lit.filter((i) => i >= 0)).toEqual([]);
+    // It moves: the light follows where it is, not the 600 ms the page counted.
+    pos = 10;
+    w.advance(16);
+    expect(w.lit[w.lit.length - 1]).toBe(0);
+    const times = wordTimes(TEXT, 3000);
+    // Between its steps the page's clock carries on.
+    w.advance(times[1].start);
+    expect(w.lit[w.lit.length - 1]).toBe(1);
+    // It stuttered: the recording says it is only at the first word again, and the light goes back with it.
+    pos = 20;
+    w.advance(16);
+    expect(w.lit[w.lit.length - 1]).toBe(0);
   });
 
   it('ignores another line that is said', () => {

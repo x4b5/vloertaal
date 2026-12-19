@@ -28,6 +28,7 @@ export const UPDATES: Update[] = [
       '"Ik kan nu niet luisteren" geldt nu alleen voor die les. "Opnieuw beginnen" vraagt eerst of je het zeker weet.',
       'De Belgische les over je loon zegt nu ook: ben je arbeider, dan rekent de RSZ met 108 procent van je brutoloon.',
       'Op het briefje voor je leerling staat nu een lijn voor jouw naam en nummer: "Vragen? Vraag je begeleider".',
+      'Het woord dat oplicht als een zin wordt uitgesproken, loopt niet meer voor op de stem.',
     ],
   },
   {
