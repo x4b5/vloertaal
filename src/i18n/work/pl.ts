@@ -6208,6 +6208,88 @@ const t: CultureTranslation = {
     'c.weatheralert.o2': "Jutro wyjdź o zwykłej porze i zobacz, jak będzie.", // nieuw, nalezen
     'c.weatheralert.o3': "Zostań w domu i nikomu nic nie mów.", // nieuw, nalezen
     'c.weatheralert.w': "Twój przełożony wie, co firma robi przy złej pogodzie. Gdy zapytasz w porę, możesz zaplanować drogę albo zacząć później.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'u.future': "Później i jutro", // nieuw, nalezen
+    'l.goingto': "Co będziesz robić?", // nieuw, nalezen
+    'w.gaan': "iść, jechać; z innym czasownikiem: zamierzać coś zrobić („ik ga werken”: będę pracować)", // nieuw, nalezen
+    'w.zometeen': "zaraz, za chwilę", // nieuw, nalezen
+    'w.vanmiddag': "dziś po południu", // nieuw, nalezen
+    'w.vanavond': "dziś wieczorem", // nieuw, nalezen
+    'w.aanvullen': "uzupełniać (dokładać to, co zostało zużyte)", // nieuw, nalezen
+    'w.klaarzetten': "przygotować, ustawić (na następne zadanie)", // nieuw, nalezen
+    's.goingto.1': "Zaraz uzupełnię półki.", // nieuw, nalezen
+    's.goingto.2': "Dziś po południu przygotujemy palety.", // nieuw, nalezen
+    's.goingto.3': "Co będziesz robić dziś wieczorem?", // nieuw, nalezen
+    'l.nextweek': "Jutro i w przyszłym tygodniu", // nieuw, nalezen
+    'w.morgenvroeg': "jutro rano (wcześnie)", // nieuw, nalezen
+    'w.binnenkort': "wkrótce, niedługo", // nieuw, nalezen
+    'w.volgendemaand': "w przyszłym miesiącu", // nieuw, nalezen
+    'w.vanplan': "planować, zamierzać („ik ben van plan om ...”: planuję ...)", // nieuw, nalezen
+    'w.inplannen': "zaplanować (wpisać kogoś do grafiku)", // nieuw, nalezen
+    'w.verzetten': "przełożyć (wizytę, spotkanie) na inny termin", // nieuw, nalezen
+    's.nextweek.1': "Jutro rano zaczynam o szóstej.", // nieuw, nalezen
+    's.nextweek.2': "Planuję zrobić kurs.", // nieuw, nalezen
+    's.nextweek.3': "Czy mogę przełożyć moją wizytę?", // nieuw, nalezen
+    'l.compare': "Cięższy, dłuższy, tak samo duży", // nieuw, nalezen
+    'w.groter': "większy (od groot: duży)", // nieuw, nalezen
+    'w.kleiner': "mniejszy (od klein: mały)", // nieuw, nalezen
+    'w.zwaarder': "cięższy (od zwaar: ciężki)", // nieuw, nalezen
+    'w.langer': "dłuższy (od lang: długi)", // nieuw, nalezen
+    'w.sneller': "szybszy (od snel: szybki)", // nieuw, nalezen
+    'w.netzo': "tak samo ... jak („net zo groot als”: tak samo duży jak)", // nieuw, nalezen
+    's.compare.1': "Ten karton jest cięższy niż tamten.", // nieuw, nalezen
+    's.compare.2': "Potrzebuję dłuższej drabiny.", // nieuw, nalezen
+    's.compare.3': "Ten wózek jest tak samo duży jak tamten.", // nieuw, nalezen
+    'l.prefer': "Chętniej i najchętniej", // nieuw, nalezen
+    'w.liever': "chętniej, raczej („ik werk liever ...”: wolę pracować ...)", // nieuw, nalezen
+    'w.hetliefst': "najchętniej („ik werk het liefst ...”: najbardziej lubię pracować ...)", // nieuw, nalezen
+    'w.voorkeur': "preferencja (to, co wolisz)", // nieuw, nalezen
+    'w.hetzelfde': "to samo („het is mij hetzelfde”: jest mi wszystko jedno)", // nieuw, nalezen
+    'w.minder': "mniej", // nieuw, nalezen
+    'w.weekenddienst': "zmiana weekendowa", // nieuw, nalezen
+    's.prefer.1': "Wolę pracować rano.", // nieuw, nalezen
+    's.prefer.2': "Nie mam preferencji. Jest mi wszystko jedno.", // nieuw, nalezen
+    's.prefer.3': "Wolę mieć mniej zmian weekendowych.", // nieuw, nalezen
+    'c.goingto.q': "Co teraz będziesz robić?", // nieuw, nalezen
+    'c.goingto.a': "Najpierw zrobię przerwę. Potem będę uzupełniać towar.", // nieuw, nalezen
+    'c.nextweek.q': "Pracujesz też w przyszłym tygodniu?", // nieuw, nalezen
+    'c.nextweek.a': "Tak. Jestem w grafiku w poniedziałek i wtorek.", // nieuw, nalezen
+    'c.compare.q': "Którą drabinę mam wziąć?", // nieuw, nalezen
+    'c.compare.a': "Tę dużą. Jest dłuższa niż ta mała.", // nieuw, nalezen
+    'c.prefer.q': "Chcesz wczesną czy późną zmianę?", // nieuw, nalezen
+    'c.prefer.a': "Wczesną, jeśli mogę. Wtedy jestem w domu na czas.", // nieuw, nalezen
+    'c.goingto': "Powiedz, dokąd idziesz", // nieuw, nalezen
+    'c.goingto.b': "Odchodzisz ze swojego miejsca, na przykład po materiał, na przerwę albo do toalety? Powiedz koledze albo przełożonemu jednym krótkim zdaniem: „Ik ga even naar het magazijn.” Wtedy wiedzą, gdzie jesteś, i nikt nie musi cię szukać. Potrwa to dłużej? Powiedz, kiedy wrócisz. W sytuacji awaryjnej zespół musi wiedzieć, kto jest jeszcze w środku. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.goingto.p': "Idę na chwilę do magazynu.", // nieuw, nalezen
+    'c.goingto.s': "Potrzebujesz nowych kartonów z magazynu. Twój kolega jest zajęty rozmową przez telefon. Co robisz?", // nieuw, nalezen
+    'c.goingto.o1': "Daj znak, a potem mu powiedz.", // nieuw, nalezen
+    'c.goingto.o2': "Po prostu idź: zaraz wrócisz.", // nieuw, nalezen
+    'c.goingto.o3': "Poczekaj, aż skończy rozmowę.", // nieuw, nalezen
+    'c.goingto.w': "Gdy zespół wie, gdzie jesteś, nikt nie musi cię szukać, a w sytuacji awaryjnej wiadomo, kto gdzie jest.", // nieuw, nalezen
+    'c.nextweek': "Grafik: sprawdzaj go i mów na czas", // nieuw, nalezen
+    'c.nextweek.b': "Wiele firm robi grafik (plan pracy) tydzień albo więcej wcześniej. Sprawdź go, jak tylko się pojawi, na przykład w aplikacji albo na tablicy, i wpisz swoje zmiany do telefonu. Wiesz już o jakiejś wizycie, na przykład w urzędzie gminy albo u lekarza? Powiedz przełożonemu albo planiście, jak tylko się dowiesz, a nie dzień wcześniej. Im wcześniej to powiesz, tym łatwiej znaleźć kogoś na zastępstwo. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.nextweek.p': "W przyszły piątek mam umówioną wizytę.", // nieuw, nalezen
+    'c.nextweek.s': "Za trzy tygodnie masz wizytę w urzędzie gminy, w czasie swojej zmiany. Co robisz?", // nieuw, nalezen
+    'c.nextweek.o1': "Powiedz planiście już teraz.", // nieuw, nalezen
+    'c.nextweek.o2': "Poczekaj, aż pojawi się grafik.", // nieuw, nalezen
+    'c.nextweek.o3': "W tym dniu zgłoś chorobę.", // nieuw, nalezen
+    'c.nextweek.w': "Im wcześniej planista wie, tym łatwiej zmienić grafik albo znaleźć kogoś na zastępstwo.", // nieuw, nalezen
+    'c.compare': "Za krótkie albo za ciężkie? Nie rób na siłę", // nieuw, nalezen
+    'c.compare.b': "Właściwy sprzęt sprawia, że praca jest bezpieczniejsza: drabina, która jest wystarczająco długa, wózek, który jest wystarczająco duży, karton, który jedna osoba może podnieść. Coś jest za krótkie, za małe albo za ciężkie? Nie rób na siłę. Powiedz to i poproś o dłuższy, większy albo lżejszy sprzęt albo o pomoc. Przez „Het gaat zo ook wel” dochodzi do wypadków. Nie ma lepszego sprzętu? Powiedz przełożonemu. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.compare.p': "Ta drabina jest za krótka. Czy jest dłuższa?", // nieuw, nalezen
+    'c.compare.s': "Musisz sięgnąć do najwyższej półki. Drabina tutaj jest za krótka, a dłuższa jest w drugiej hali. Co robisz?", // nieuw, nalezen
+    'c.compare.o1': "Przynieś dłuższą drabinę.", // nieuw, nalezen
+    'c.compare.o2': "Stań na najwyższym stopniu.", // nieuw, nalezen
+    'c.compare.o3': "Wejdź po regałach.", // nieuw, nalezen
+    'c.compare.w': "Na za krótkiej drabinie musisz się wyciągać i tracisz równowagę. Droga do drugiej hali to kilka minut, a upadek może kosztować miesiące.", // nieuw, nalezen
+    'c.prefer': "Możesz powiedzieć, co wolisz", // nieuw, nalezen
+    'c.prefer.b': "Planista albo przełożony pyta, co wolisz: wcześnie czy późno, które zadanie, które dni? Powiedz to grzecznie i z krótkim powodem: „Ik werk liever vroeg, want ik haal mijn kinderen op.” Tutaj ludzie oczekują, że to powiesz: nikt tego nie zgadnie. Nie zawsze się da, ale pytanie jest normalne i nie jest niegrzeczne. Naprawdę jest ci wszystko jedno? To też powiedz: „Het is mij hetzelfde.”", // nieuw, nalezen
+    'c.prefer.p': "Wolę pracować wcześnie, jeśli to możliwe.", // nieuw, nalezen
+    'c.prefer.s': "Planista pyta: „Wil je vroege of late diensten?” Wolisz pracować wcześnie, ale nie chcesz robić problemów. Co robisz?", // nieuw, nalezen
+    'c.prefer.o1': "Grzecznie powiedz, co wolisz i dlaczego.", // nieuw, nalezen
+    'c.prefer.o2': "Powiedz „Alles is goed”, a potem narzekaj.", // nieuw, nalezen
+    'c.prefer.o3': "Nic nie mów i miej nadzieję na wczesne zmiany.", // nieuw, nalezen
+    'c.prefer.w': "Planista pyta, bo chce wiedzieć. Kiedy to powiesz, może to uwzględnić, a ty możesz zaplanować swoje życie.", // nieuw, nalezen
   },
 };
 

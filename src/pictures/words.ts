@@ -89,6 +89,7 @@ import groupHookD from './groupHookD';
 import groupHomeinstall from './groupHomeinstall';
 import groupEvbike from './groupEvbike';
 import groupFoodintake from './groupFoodintake';
+import groupFuture from './groupFuture';
 import groupStock from './groupStock';
 import groupWeather from './groupWeather';
 import group53 from './group53';
@@ -222,6 +223,8 @@ const words: Record<string, () => JSX.Element> = {
   ...groupEvbike,
   // The third own units of Voedingsindustrie and Logistiek (6 December 2026, placeholders for now).
   ...groupFoodintake,
+  // "Straks en morgen" (u.future, 19 December 2026).
+  ...groupFuture,
   ...groupStock,
   // "Weer en werk" (u.weather, 19 December 2026).
   ...groupWeather,

@@ -37,6 +37,8 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   ['u.finish', 'r.afronden'],
   // Wat is er gebeurd? (4 December 2026): reporting what you did and what happened.
   ['u.past', 'r.afronden'],
+  // Straks en morgen (19 December 2026): the rota and planning ahead.
+  ['u.future', 'r.tijd'],
   ['u.online', 'r.digitaal'],
   ['u.ai', 'r.digitaal'],
   ['u.contact', 'r.schrijven'],

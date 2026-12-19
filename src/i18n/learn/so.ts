@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.coldwork.a.why': "Waxa lagu weydiiyay sababta aad tartiib u socoto: waa simbiriirix, iyo sababta ay muhiim u tahay.", // nieuw, nalezen
     'c.windrain.a.why': "Waxa lagu weydiiyay in shaqadu sii socoto: maya, gabbo ilaa ay dhammaato.", // nieuw, nalezen
     'c.weatheralert.a.why': "Waxa lagu weydiiyay in shaqadu dhacayso: maya, waa la baajiyay, iyo sababta.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Waxa lagu weydiiyay waxa aad hadda samaynayso: marka hore nasasho, kadib hawsha xigta.", // nieuw, nalezen
+    'c.nextweek.a.why': "Waxa lagu weydiiyay inaad toddobaadka soo socda shaqaynayso: haa, iyo maalmaha.", // nieuw, nalezen
+    'c.compare.a.why': "Waxa lagu weydiiyay jaranjarada: tan weyn, iyo sababta.", // nieuw, nalezen
+    'c.prefer.a.why': "Waxa lagu weydiiyay shiftiga: waxa aad doorbidayso, iyo sababta.", // nieuw, nalezen
   },
 };
 export default t;

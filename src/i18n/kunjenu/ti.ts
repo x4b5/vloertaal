@@ -228,6 +228,9 @@ const t: CultureTranslation = {
     // "Weer en werk" (u.weather, 19 December 2026).
     'kjn.u.weather.1': "ሃሩር ይጸግመኒ ከም ዘሎ ክብል እኽእል እየ።", // nieuw, nalezen
     'kjn.u.weather.2': "ኣብ ሕማቕ ኩነታት ኣየር ስራሕ ይካየድ እንተኾይኑ ክሓትት እኽእል እየ።", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'kjn.u.future.1': "ደሓር እንታይ ከም ዝገብር ክነግር እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.future.2': "እንታይ ክገብር ከም ዝመርጽ ክነግር እኽእል እየ።", // nieuw, nalezen
   },
 };
 

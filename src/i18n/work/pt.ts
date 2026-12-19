@@ -6206,6 +6206,88 @@ const t: CultureTranslation = {
     'c.weatheralert.o2': "Amanhã sais à hora de sempre e logo vês.", // nieuw, nalezen
     'c.weatheralert.o3': "Ficas em casa sem dizer nada a ninguém.", // nieuw, nalezen
     'c.weatheralert.w': "O teu chefe sabe o que a empresa faz com mau tempo. Se perguntares a tempo, podes planear a tua viagem, ou começar mais tarde.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'u.future': "Mais logo e amanhã", // nieuw, nalezen
+    'l.goingto': "O que vais fazer?", // nieuw, nalezen
+    'w.gaan': "ir; com outro verbo, ir + verbo (\"ik ga werken\": vou trabalhar)", // nieuw, nalezen
+    'w.zometeen': "daqui a pouco, já a seguir", // nieuw, nalezen
+    'w.vanmiddag': "hoje à tarde", // nieuw, nalezen
+    'w.vanavond': "hoje à noite", // nieuw, nalezen
+    'w.aanvullen': "repor (voltar a encher o que se gastou)", // nieuw, nalezen
+    'w.klaarzetten': "preparar, deixar pronto (para o trabalho seguinte)", // nieuw, nalezen
+    's.goingto.1': "Daqui a pouco vou repor as prateleiras.", // nieuw, nalezen
+    's.goingto.2': "Hoje à tarde vamos preparar as paletes.", // nieuw, nalezen
+    's.goingto.3': "O que vais fazer hoje à noite?", // nieuw, nalezen
+    'l.nextweek': "Amanhã e na próxima semana", // nieuw, nalezen
+    'w.morgenvroeg': "amanhã de manhã (cedo)", // nieuw, nalezen
+    'w.binnenkort': "em breve", // nieuw, nalezen
+    'w.volgendemaand': "no próximo mês", // nieuw, nalezen
+    'w.vanplan': "planear, ter a intenção de (\"ik ben van plan om ...\": estou a pensar ...)", // nieuw, nalezen
+    'w.inplannen': "pôr no horário (pôr alguém no horário de trabalho)", // nieuw, nalezen
+    'w.verzetten': "mudar (uma marcação) para outra hora", // nieuw, nalezen
+    's.nextweek.1': "Amanhã de manhã começo às seis.", // nieuw, nalezen
+    's.nextweek.2': "Estou a pensar fazer um curso.", // nieuw, nalezen
+    's.nextweek.3': "Posso mudar a minha marcação?", // nieuw, nalezen
+    'l.compare': "Mais pesado, mais comprido, do mesmo tamanho", // nieuw, nalezen
+    'w.groter': "maior (de groot: grande)", // nieuw, nalezen
+    'w.kleiner': "mais pequeno (de klein: pequeno)", // nieuw, nalezen
+    'w.zwaarder': "mais pesado (de zwaar: pesado)", // nieuw, nalezen
+    'w.langer': "mais comprido (de lang: comprido)", // nieuw, nalezen
+    'w.sneller': "mais rápido (de snel: rápido)", // nieuw, nalezen
+    'w.netzo': "tão ... como (\"net zo groot als\": tão grande como)", // nieuw, nalezen
+    's.compare.1': "Esta caixa é mais pesada do que aquela.", // nieuw, nalezen
+    's.compare.2': "Preciso de um escadote mais comprido.", // nieuw, nalezen
+    's.compare.3': "Este carrinho é tão grande como aquele.", // nieuw, nalezen
+    'l.prefer': "O que preferes, e o que gostas mais", // nieuw, nalezen
+    'w.liever': "de preferência, antes (\"ik werk liever ...\": prefiro trabalhar ...)", // nieuw, nalezen
+    'w.hetliefst': "sobretudo, o que mais gosto (\"ik werk het liefst ...\": o que mais gosto é de trabalhar ...)", // nieuw, nalezen
+    'w.voorkeur': "a preferência (o que gostas mais)", // nieuw, nalezen
+    'w.hetzelfde': "o mesmo (\"het is mij hetzelfde\": para mim tanto faz)", // nieuw, nalezen
+    'w.minder': "menos", // nieuw, nalezen
+    'w.weekenddienst': "o turno de fim de semana", // nieuw, nalezen
+    's.prefer.1': "Prefiro trabalhar de manhã.", // nieuw, nalezen
+    's.prefer.2': "Não tenho preferência. Para mim tanto faz.", // nieuw, nalezen
+    's.prefer.3': "Prefiro ter menos turnos de fim de semana.", // nieuw, nalezen
+    'c.goingto.q': "O que vais fazer agora?", // nieuw, nalezen
+    'c.goingto.a': "Primeiro vou fazer uma pausa. Depois vou repor.", // nieuw, nalezen
+    'c.nextweek.q': "Também trabalhas na próxima semana?", // nieuw, nalezen
+    'c.nextweek.a': "Sim. Estou no horário na segunda e na terça.", // nieuw, nalezen
+    'c.compare.q': "Que escadote levo?", // nieuw, nalezen
+    'c.compare.a': "O grande. É mais comprido do que o pequeno.", // nieuw, nalezen
+    'c.prefer.q': "Queres o turno da manhã ou o da tarde?", // nieuw, nalezen
+    'c.prefer.a': "O da manhã, se puder. Assim chego a casa a tempo.", // nieuw, nalezen
+    'c.goingto': "Diz para onde vais", // nieuw, nalezen
+    'c.goingto.b': "Sais do teu lugar, por exemplo para ir buscar material, para fazer uma pausa ou para ir à casa de banho? Diz a um colega ou ao teu chefe numa frase curta: \"Ik ga even naar het magazijn.\" Assim sabem onde estás, e ninguém tem de te procurar. Vais demorar mais? Diz quando voltas. Numa emergência, a equipa tem de saber quem ainda está lá dentro. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.goingto.p': "Vou só ao armazém.", // nieuw, nalezen
+    'c.goingto.s': "Precisas de caixas novas do armazém. O teu colega está ocupado ao telefone. O que fazes?", // nieuw, nalezen
+    'c.goingto.o1': "Fazes-lhe um sinal, e dizes-lhe depois.", // nieuw, nalezen
+    'c.goingto.o2': "Vais sem dizer nada: voltas já.", // nieuw, nalezen
+    'c.goingto.o3': "Esperas até a chamada acabar.", // nieuw, nalezen
+    'c.goingto.w': "Quando a tua equipa sabe onde estás, ninguém tem de te procurar, e numa emergência sabem quem está onde.", // nieuw, nalezen
+    'c.nextweek': "O horário: vê-o, e avisa a tempo", // nieuw, nalezen
+    'c.nextweek.b': "Muitas empresas fazem o horário (o planeamento) com uma semana ou mais de antecedência. Vê-o assim que sair, por exemplo na aplicação ou no quadro, e põe os teus turnos no telemóvel. Já sabes que tens uma marcação, por exemplo na câmara municipal ou no médico? Diz ao teu chefe ou ao planeador assim que souberes, não na véspera. Quanto mais cedo disseres, mais fácil é encontrar outra pessoa. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.nextweek.p': "Tenho uma marcação na sexta-feira da próxima semana.", // nieuw, nalezen
+    'c.nextweek.s': "Daqui a três semanas tens uma marcação na câmara municipal, durante o teu turno. O que fazes?", // nieuw, nalezen
+    'c.nextweek.o1': "Dizes já ao planeador.", // nieuw, nalezen
+    'c.nextweek.o2': "Esperas até sair o horário.", // nieuw, nalezen
+    'c.nextweek.o3': "Nesse dia ligas a dizer que estás doente.", // nieuw, nalezen
+    'c.nextweek.w': "Quanto mais cedo o planeador souber, mais fácil é mudar o horário ou encontrar outra pessoa.", // nieuw, nalezen
+    'c.compare': "Demasiado curto ou demasiado pesado? Não improvises", // nieuw, nalezen
+    'c.compare.b': "A ferramenta certa torna o trabalho mais seguro: um escadote comprido o suficiente, um carrinho grande o suficiente, uma caixa que uma pessoa consegue levantar. Alguma coisa é demasiado curta, demasiado pequena ou demasiado pesada? Não improvises. Diz isso, e pede uma mais comprida, maior ou mais leve, ou pede ajuda. \"Het gaat zo ook wel\" é como acontecem os acidentes. Não há uma ferramenta melhor? Diz ao teu chefe. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.compare.p': "Este escadote é demasiado curto. Há um mais comprido?", // nieuw, nalezen
+    'c.compare.s': "Tens de chegar à prateleira de cima. O escadote que está aqui é demasiado curto, e há um mais comprido no outro pavilhão. O que fazes?", // nieuw, nalezen
+    'c.compare.o1': "Vais buscar o escadote mais comprido.", // nieuw, nalezen
+    'c.compare.o2': "Sobes para o último degrau.", // nieuw, nalezen
+    'c.compare.o3': "Trepas pelas prateleiras.", // nieuw, nalezen
+    'c.compare.w': "Num escadote demasiado curto esticas-te, e perdes o equilíbrio. Ir ao outro pavilhão leva uns minutos; uma queda pode custar meses.", // nieuw, nalezen
+    'c.prefer': "Podes dizer o que preferes", // nieuw, nalezen
+    'c.prefer.b': "O planeador ou o teu chefe pergunta o que preferes: cedo ou tarde, que tarefa, que dias? Diz, com educação e com uma razão curta: \"Ik werk liever vroeg, want ik haal mijn kinderen op.\" Aqui as pessoas esperam que digas: ninguém consegue adivinhar. Nem sempre é possível, mas perguntar é normal e não é falta de educação. Não te importas mesmo? Diz isso também: \"Het is mij hetzelfde.\"", // nieuw, nalezen
+    'c.prefer.p': "Prefiro trabalhar cedo, se for possível.", // nieuw, nalezen
+    'c.prefer.s': "O planeador pergunta: \"Wil je vroege of late diensten?\" Preferes trabalhar cedo, mas não queres criar problemas. O que fazes?", // nieuw, nalezen
+    'c.prefer.o1': "Dizes com educação o que preferes, e porquê.", // nieuw, nalezen
+    'c.prefer.o2': "Dizes \"Alles is goed\", e depois queixas-te.", // nieuw, nalezen
+    'c.prefer.o3': "Não dizes nada, e esperas ter turnos da manhã.", // nieuw, nalezen
+    'c.prefer.w': "O planeador pergunta porque quer saber. Se disseres, pode ter isso em conta, e tu podes organizar a tua vida.", // nieuw, nalezen
   },
 };
 

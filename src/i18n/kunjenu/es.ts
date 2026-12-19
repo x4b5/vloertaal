@@ -226,6 +226,9 @@ const t: CultureTranslation = {
     // "Weer en werk" (u.weather, 19 December 2026).
     'kjn.u.weather.1': "Puedo decir que me molesta el calor.", // nieuw, nalezen
     'kjn.u.weather.2': "Puedo preguntar si el trabajo sigue adelante con mal tiempo.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'kjn.u.future.1': "Puedo decir lo que voy a hacer más tarde.", // nieuw, nalezen
+    'kjn.u.future.2': "Puedo decir lo que prefiero hacer.", // nieuw, nalezen
   },
 };
 

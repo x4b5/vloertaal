@@ -469,4 +469,10 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.windrain", title: "Wind, rain and thunder" },
       { id: "l.weatheralert", title: "Weather warnings" },
   ] },
+  { id: "u.future", title: "Later and tomorrow", titleNl: "Straks en morgen", emoji: "⏩", color: "#4a6fa5", lessons: [
+      { id: "l.goingto", title: "What are you going to do?" },
+      { id: "l.nextweek", title: "Tomorrow and next week" },
+      { id: "l.compare", title: "Heavier, longer, just as big" },
+      { id: "l.prefer", title: "Rather, and most of all" },
+  ] },
 ];

@@ -434,6 +434,11 @@ const t: CultureTranslation = {
     'c.coldwork.a.why': "Питат те защо толкова бавно: хлъзгаво е, и защо това е важно.", // nieuw, nalezen
     'c.windrain.a.why': "Питат те дали работата продължава: не, подслон, докато мине.", // nieuw, nalezen
     'c.weatheralert.a.why': "Питат те дали работата ще се проведе: не, отменена е, и защо.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Питат какво правиш сега: първо почивка, после следващата задача.", // nieuw, nalezen
+    'c.nextweek.a.why': "Питат дали работиш следващата седмица: да, и в кои дни.", // nieuw, nalezen
+    'c.compare.a.why': "Питат коя стълба: голямата, и защо.", // nieuw, nalezen
+    'c.prefer.a.why': "Питат коя смяна: какво предпочиташ, и защо.", // nieuw, nalezen
   },
 };
 

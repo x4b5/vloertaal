@@ -202,6 +202,11 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan zeggen wat ik gedaan heb.', 'A2', 'spreken', 'I can say what I have done.'],
     ['Ik kan vertellen wat er gebeurd is.', 'A2', 'gesprekken', 'I can tell someone what has happened.'],
   ]),
+  // Straks en morgen (19 December 2026): plans and preferences, two lines.
+  onderwerp('u.future', 'Straks en morgen', [
+    ['Ik kan zeggen wat ik straks ga doen.', 'A2', 'spreken', 'I can say what I am going to do later.'],
+    ['Ik kan zeggen wat ik liever doe.', 'A2', 'gesprekken', 'I can say what I would rather do.'],
+  ]),
   onderwerp('u.online', 'Online op je werk', [
     ['Ik kan zeggen dat mijn wachtwoord niet werkt.', 'A2', 'gesprekken', 'I can say that my password does not work.'],
     ['Ik kan een verdachte mail herkennen.', 'A2', 'lezen', 'I can recognise a suspicious e-mail.'],

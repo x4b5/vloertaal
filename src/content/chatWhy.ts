@@ -336,6 +336,11 @@ const reasons: Record<string, string> = {
   'c.happened.a': 'Asked who saw it: you, and you have already reported it.',
   'c.yesterday.a': 'Asked where you were: ill, and you called at seven.',
   'c.howwasit.a': 'Asked how it went: well, and what you did.',
+  // "Straks en morgen" (u.future, 19 December 2026).
+  'c.goingto.a': 'Asked what you do now: first a break, then the next task.',
+  'c.nextweek.a': 'Asked if you work next week: yes, and which days.',
+  'c.compare.a': 'Asked which ladder: the big one, and why.',
+  'c.prefer.a': 'Asked which shift: what you prefer, and why.',
   // "Waarom? Een reden geven" (u.reason, 4 December 2026).
   'c.because.a': 'Asked why you call: you are later, and the reason.',
   'c.safereason.a': 'Asked why the door is closed: the wet floor.',

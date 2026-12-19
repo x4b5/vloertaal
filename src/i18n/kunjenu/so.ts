@@ -225,6 +225,9 @@ const t: CultureTranslation = {
     // "Weer en werk" (u.weather, 19 December 2026).
     'kjn.u.weather.1': "Waxaan odhan karaa in kulaylku i dhibayo.", // nieuw, nalezen
     'kjn.u.weather.2': "Waxaan weydiin karaa in shaqadu sii socoto marka cimiladu xun tahay.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'kjn.u.future.1': "Waan sheegi karaa waxa aan hadhow samayn doono.", // nieuw, nalezen
+    'kjn.u.future.2': "Waan sheegi karaa waxa aan doorbido.", // nieuw, nalezen
   },
 };
 export default t;

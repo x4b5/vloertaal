@@ -432,6 +432,11 @@ const t: CultureTranslation = {
     'c.coldwork.a.why': "Perguntam porque tão devagar: está escorregadio, e porque é que isso importa.", // nieuw, nalezen
     'c.windrain.a.why': "Perguntam se o trabalho continua: não, abrigar-se até passar.", // nieuw, nalezen
     'c.weatheralert.a.why': "Perguntam se o trabalho se mantém: não, cancelado, e porquê.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Perguntam o que fazes agora: primeiro uma pausa, depois a tarefa seguinte.", // nieuw, nalezen
+    'c.nextweek.a.why': "Perguntam se trabalhas na próxima semana: sim, e em que dias.", // nieuw, nalezen
+    'c.compare.a.why': "Perguntam que escadote: o grande, e porquê.", // nieuw, nalezen
+    'c.prefer.a.why': "Perguntam que turno: o que preferes, e porquê.", // nieuw, nalezen
   },
 };
 

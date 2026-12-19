@@ -440,4 +440,9 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.coldwork.a.why': 'Gevraagd waarom zo langzaam: het is glad, en waarom dat telt.',
   'c.windrain.a.why': 'Gevraagd of we doorwerken: nee, schuilen tot het over is.',
   'c.weatheralert.a.why': 'Gevraagd of het werk doorgaat: nee, afgelast, en waarom.',
+  // "Straks en morgen" (u.future, 19 December 2026). New, to be read through.
+  'c.goingto.a.why': 'Gevraagd wat je nu doet: eerst pauze, dan de volgende taak.',
+  'c.nextweek.a.why': 'Gevraagd of je volgende week werkt: ja, en op welke dagen.',
+  'c.compare.a.why': 'Gevraagd welke ladder: de grote, en waarom.',
+  'c.prefer.a.why': 'Gevraagd welke dienst: wat je liever wilt, en waarom.',
 };

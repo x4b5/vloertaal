@@ -434,6 +434,11 @@ const t: CultureTranslation = {
     'c.coldwork.a.why': "Питають, чому так повільно: слизько, і чому це важливо.", // nieuw, nalezen
     'c.windrain.a.why': "Питають, чи працюють далі: ні, треба сховатися, поки все не мине.", // nieuw, nalezen
     'c.weatheralert.a.why': "Питають, чи буде робота: ні, скасовано, і чому.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Питання, що ти зараз робиш: спершу перерва, потім наступне завдання.", // nieuw, nalezen
+    'c.nextweek.a.why': "Питання, чи працюєш наступного тижня: так, і в які дні.", // nieuw, nalezen
+    'c.compare.a.why': "Питання, яку драбину: велику, і чому.", // nieuw, nalezen
+    'c.prefer.a.why': "Питання, яку зміну: що тобі більше підходить, і чому.", // nieuw, nalezen
   },
 };
 

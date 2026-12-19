@@ -433,6 +433,11 @@ const t: CultureTranslation = {
     'c.coldwork.a.why': "Neden bu kadar yavaş yürüdüğün soruluyor: yer kaygan, ve bunun neden önemli olduğu.", // nieuw, nalezen
     'c.windrain.a.why': "İşe devam edilip edilmediği soruluyor: hayır, bitene kadar sığınmak.", // nieuw, nalezen
     'c.weatheralert.a.why': "İşin yapılıp yapılmayacağı soruluyor: hayır, iptal edildi, ve neden.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Şimdi ne yapacağın soruluyor: önce mola, sonra sıradaki iş.", // nieuw, nalezen
+    'c.nextweek.a.why': "Gelecek hafta çalışıp çalışmadığın soruluyor: evet, ve hangi günler.", // nieuw, nalezen
+    'c.compare.a.why': "Hangi merdiven soruluyor: büyüğü ve nedeni.", // nieuw, nalezen
+    'c.prefer.a.why': "Hangi vardiya soruluyor: neyi tercih ettiğin ve nedeni.", // nieuw, nalezen
   },
 };
 

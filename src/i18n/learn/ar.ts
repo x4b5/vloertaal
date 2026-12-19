@@ -434,6 +434,11 @@ const t: CultureTranslation = {
     'c.coldwork.a.why': "السؤال لماذا ببطء: الأرض زلقة، ولماذا هذا مهمّ.", // nieuw, nalezen
     'c.windrain.a.why': "السؤال هل يستمرّ العمل: لا، الاحتماء حتى ينتهي.", // nieuw, nalezen
     'c.weatheralert.a.why': "السؤال هل يتمّ العمل: لا، أُلغي، والسبب.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "السؤال ماذا الآن: استراحة أولاً، ثم المهمّة التالية.", // nieuw, nalezen
+    'c.nextweek.a.why': "السؤال عن العمل الأسبوع القادم: نعم، وأيّ أيام.", // nieuw, nalezen
+    'c.compare.a.why': "السؤال أيّ سلّم: الكبير، ولماذا.", // nieuw, nalezen
+    'c.prefer.a.why': "السؤال أيّ نوبة: المفضّلة، ولماذا.", // nieuw, nalezen
   },
 };
 

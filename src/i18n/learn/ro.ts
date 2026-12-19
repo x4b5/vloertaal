@@ -434,6 +434,11 @@ const t: CultureTranslation = {
     'c.coldwork.a.why': "Cineva te întreabă de ce mergi așa de încet: e alunecos, și de ce contează.", // nieuw, nalezen
     'c.windrain.a.why': "Cineva te întreabă dacă se lucrează mai departe: nu, adăpost până trece.", // nieuw, nalezen
     'c.weatheralert.a.why': "Cineva te întreabă dacă se lucrează: nu, s-a anulat, și de ce.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "Te întreabă ce faci acum: întâi pauza, apoi sarcina următoare.", // nieuw, nalezen
+    'c.nextweek.a.why': "Te întreabă dacă lucrezi săptămâna viitoare: da, și în ce zile.", // nieuw, nalezen
+    'c.compare.a.why': "Te întreabă ce scară: cea mare, și de ce.", // nieuw, nalezen
+    'c.prefer.a.why': "Te întreabă ce tură: ce preferi, și de ce.", // nieuw, nalezen
   },
 };
 

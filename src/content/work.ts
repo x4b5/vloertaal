@@ -5685,6 +5685,89 @@ const pastUnit = unit('past', 'What happened?', 'Wat is er gebeurd?', '⏪', '#6
   ),
 ]);
 
+// "Straks en morgen" (u.future, 19 December 2026, the owner's choice): the course has the past tense
+// (u.past) and reasons (u.reason), but no way yet to say what you are going to do, to talk about the
+// rota for next week, to compare two things or to say what you prefer. Four lessons: "gaan" + a verb
+// for a plan, the days ahead ("morgenvroeg", "volgende maand", "van plan zijn"), comparing ("zwaarder
+// dan", "net zo groot als") and "liever" / "het liefst". Time and grammar words have no picture; the
+// drawings are in src/pictures/future. A basis unit at the very end of the theme "Je baan"
+// (src/content/themes.ts), so the order of existing courses does not change. Belgium: the same Dutch
+// (src/content/taalBe/inventory.ts).
+const futureUnit = unit('future', 'Later and tomorrow', 'Straks en morgen', '⏩', '#4a6fa5', [
+  lesson(
+    'goingto',
+    'What are you going to do?',
+    [
+      ['gaan', 'gaan', 'to go; with another verb, to be going to ("ik ga werken": I am going to work)', '➡️', false],
+      ['zometeen', 'zo meteen', 'in a moment, very soon', '⏱️', false],
+      ['vanmiddag', 'vanmiddag', 'this afternoon', '🌇', false],
+      ['vanavond', 'vanavond', 'this evening, tonight', '🌙', false],
+      ['aanvullen', 'aanvullen', 'to top up, to restock (fill up what has been used)', '📦'],
+      ['klaarzetten', 'klaarzetten', 'to set out, to put ready (for the next job)', '🧰'],
+    ],
+    [
+      ['Ik ga zo meteen de schappen aanvullen.', 'I am going to restock the shelves in a moment.'],
+      ['Vanmiddag gaan we de pallets klaarzetten.', 'This afternoon we are going to set out the pallets.'],
+      ['Wat ga je vanavond doen?', 'What are you going to do this evening?'],
+    ],
+    [['Wat ga je nu doen?', 'What are you going to do now?'], ['Eerst ga ik pauze nemen. Daarna ga ik aanvullen.', 'First I am going to take a break. Then I am going to restock.']],
+  ),
+  lesson(
+    'nextweek',
+    'Tomorrow and next week',
+    [
+      ['morgenvroeg', 'morgenvroeg', 'tomorrow morning (early)', '🌅', false],
+      ['binnenkort', 'binnenkort', 'soon', '🔜', false],
+      ['volgendemaand', 'volgende maand', 'next month', '🗓️', false],
+      ['vanplan', 'van plan zijn', 'to plan, to intend ("ik ben van plan om ...": I plan to ...)', '🗒️', false],
+      ['inplannen', 'inplannen', 'to schedule (put someone on the rota)', '📅'],
+      ['verzetten', 'verzetten', 'to move (an appointment) to another time', '🔁'],
+    ],
+    [
+      ['Morgenvroeg begin ik om zes uur.', 'Tomorrow morning I start at six o’clock.'],
+      ['Ik ben van plan om een cursus te doen.', 'I plan to do a course.'],
+      ['Kan ik mijn afspraak verzetten?', 'Can I move my appointment?'],
+    ],
+    [['Werk je volgende week ook?', 'Are you working next week too?'], ['Ja. Ik ben op maandag en dinsdag ingepland.', 'Yes. I am on the rota on Monday and Tuesday.']],
+  ),
+  lesson(
+    'compare',
+    'Heavier, longer, just as big',
+    [
+      ['groter', 'groter', 'bigger (from groot: big)', '🔼', false],
+      ['kleiner', 'kleiner', 'smaller (from klein: small)', '🔽', false],
+      ['zwaarder', 'zwaarder', 'heavier (from zwaar: heavy)', '🏋️'],
+      ['langer', 'langer', 'longer (from lang: long)', '📏'],
+      ['sneller', 'sneller', 'faster (from snel: fast)', '⏩', false],
+      ['netzo', 'net zo ... als', 'just as ... as ("net zo groot als": just as big as)', '🟰', false],
+    ],
+    [
+      ['Deze doos is zwaarder dan die.', 'This box is heavier than that one.'],
+      ['Ik heb een langere ladder nodig.', 'I need a longer ladder.'],
+      ['Deze kar is net zo groot als die.', 'This trolley is just as big as that one.'],
+    ],
+    [['Welke ladder neem ik?', 'Which ladder shall I take?'], ['De grote. Die is langer dan de kleine.', 'The big one. It is longer than the small one.']],
+  ),
+  lesson(
+    'prefer',
+    'Rather, and most of all',
+    [
+      ['liever', 'liever', 'rather ("ik werk liever ...": I would rather work ...)', '👍', false],
+      ['hetliefst', 'het liefst', 'most of all ("ik werk het liefst ...": I like working ... best)', '❤️', false],
+      ['voorkeur', 'de voorkeur', 'the preference (what you like better)', '⭐', false],
+      ['hetzelfde', 'hetzelfde', 'the same ("het is mij hetzelfde": I do not mind)', '🔁', false],
+      ['minder', 'minder', 'less, fewer', '➖', false],
+      ['weekenddienst', 'de weekenddienst', 'the weekend shift', '📆'],
+    ],
+    [
+      ['Ik werk liever in de ochtend.', 'I would rather work in the morning.'],
+      ['Ik heb geen voorkeur. Het is mij hetzelfde.', 'I have no preference. I do not mind.'],
+      ['Ik wil liever minder weekenddiensten.', 'I would rather have fewer weekend shifts.'],
+    ],
+    [['Wil je de vroege of de late dienst?', 'Do you want the early or the late shift?'], ['Het liefst de vroege. Dan ben ik op tijd thuis.', 'The early one, if I can. Then I am home in time.']],
+  ),
+]);
+
 // "Waarom? Een reden geven" (u.reason, 4 December 2026): the course asks "waarom?" 36 times, but
 // until now no line had "want", "omdat" or "daarom", so a learner could not give a reason. Four
 // lessons, from easy to harder word order: "want" keeps the order of a normal sentence; "omdat" and
@@ -6715,6 +6798,8 @@ export const workUnits: Unit[] = [
   stockUnit,
   // "Weer en werk" (19 December 2026), a basis unit at the very end (see "Weather and work" above).
   weatherUnit,
+  // "Straks en morgen" (19 December 2026), a basis unit at the very end (see "Later and tomorrow" above).
+  futureUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

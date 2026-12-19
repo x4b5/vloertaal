@@ -226,6 +226,9 @@ const t: CultureTranslation = {
     // "Weer en werk" (u.weather, 19 December 2026).
     'kjn.u.weather.1': "Sıcaktan rahatsız olduğumu söyleyebilirim.", // nieuw, nalezen
     'kjn.u.weather.2': "Kötü havada işin yapılıp yapılmayacağını sorabilirim.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'kjn.u.future.1': "Birazdan ne yapacağımı söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.future.2': "Neyi tercih ettiğimi söyleyebilirim.", // nieuw, nalezen
   },
 };
 

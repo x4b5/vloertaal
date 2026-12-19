@@ -338,6 +338,11 @@ const PENDING_RECORDING = new Set<string>([
   'Het is glad. Ik wil niet uitglijden.',
   'Nee. We schuilen in de bus tot het over is.',
   'Nee, het is afgelast. Er komt een zware storm.',
+  'Hand omhoog is stop. De rest laat ik zo zien.',  // "Straks en morgen" (u.future, 19 December 2026):
+  'Eerst ga ik pauze nemen. Daarna ga ik aanvullen.',
+  'Ja. Ik ben op maandag en dinsdag ingepland.',
+  'De grote. Die is langer dan de kleine.',
+  'Het liefst de vroege. Dan ben ik op tijd thuis.',
 ]);
 
 

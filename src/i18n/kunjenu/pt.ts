@@ -226,6 +226,9 @@ const t: CultureTranslation = {
     // "Weer en werk" (u.weather, 19 December 2026).
     'kjn.u.weather.1': "Consigo dizer que o calor me está a incomodar.", // nieuw, nalezen
     'kjn.u.weather.2': "Consigo perguntar se o trabalho se mantém com mau tempo.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'kjn.u.future.1': "Consigo dizer o que vou fazer daqui a pouco.", // nieuw, nalezen
+    'kjn.u.future.2': "Consigo dizer o que prefiro fazer.", // nieuw, nalezen
   },
 };
 

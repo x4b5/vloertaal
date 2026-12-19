@@ -6207,6 +6207,88 @@ const t: CultureTranslation = {
     'c.weatheralert.o2': "Mâine pleci la ora obișnuită și vezi ce e.", // nieuw, nalezen
     'c.weatheralert.o3': "Rămâi acasă fără să spui nimănui.", // nieuw, nalezen
     'c.weatheralert.w': "Șeful știe ce face firma pe vreme rea. Când întrebi la timp, îți poți plănui drumul sau poți începe mai târziu.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'u.future': "Mai târziu și mâine", // nieuw, nalezen
+    'l.goingto': "Ce o să faci?", // nieuw, nalezen
+    'w.gaan': "a merge; cu alt verb: o să faci ceva („ik ga werken”: o să lucrez)", // nieuw, nalezen
+    'w.zometeen': "imediat, foarte curând", // nieuw, nalezen
+    'w.vanmiddag': "azi după-amiază", // nieuw, nalezen
+    'w.vanavond': "diseară, în seara asta", // nieuw, nalezen
+    'w.aanvullen': "a completa, a reface stocul (a umple ce s-a folosit)", // nieuw, nalezen
+    'w.klaarzetten': "a pregăti, a pune la îndemână (pentru lucrul următor)", // nieuw, nalezen
+    's.goingto.1': "O să completez imediat rafturile.", // nieuw, nalezen
+    's.goingto.2': "Azi după-amiază o să pregătim paleții.", // nieuw, nalezen
+    's.goingto.3': "Ce o să faci diseară?", // nieuw, nalezen
+    'l.nextweek': "Mâine și săptămâna viitoare", // nieuw, nalezen
+    'w.morgenvroeg': "mâine dimineață (devreme)", // nieuw, nalezen
+    'w.binnenkort': "în curând", // nieuw, nalezen
+    'w.volgendemaand': "luna viitoare", // nieuw, nalezen
+    'w.vanplan': "a avea de gând, a plănui („ik ben van plan om ...”: am de gând să ...)", // nieuw, nalezen
+    'w.inplannen': "a programa (a trece pe cineva în programul de lucru)", // nieuw, nalezen
+    'w.verzetten': "a muta (o programare) la altă oră", // nieuw, nalezen
+    's.nextweek.1': "Mâine dimineață încep la ora șase.", // nieuw, nalezen
+    's.nextweek.2': "Am de gând să fac un curs.", // nieuw, nalezen
+    's.nextweek.3': "Pot să-mi mut programarea?", // nieuw, nalezen
+    'l.compare': "Mai greu, mai lung, la fel de mare", // nieuw, nalezen
+    'w.groter': "mai mare (de la groot: mare)", // nieuw, nalezen
+    'w.kleiner': "mai mic (de la klein: mic)", // nieuw, nalezen
+    'w.zwaarder': "mai greu (de la zwaar: greu)", // nieuw, nalezen
+    'w.langer': "mai lung (de la lang: lung)", // nieuw, nalezen
+    'w.sneller': "mai repede (de la snel: repede)", // nieuw, nalezen
+    'w.netzo': "la fel de ... ca („net zo groot als”: la fel de mare ca)", // nieuw, nalezen
+    's.compare.1': "Cutia asta e mai grea decât aceea.", // nieuw, nalezen
+    's.compare.2': "Am nevoie de o scară mai lungă.", // nieuw, nalezen
+    's.compare.3': "Căruciorul ăsta e la fel de mare ca acela.", // nieuw, nalezen
+    'l.prefer': "Mai degrabă, și cel mai mult", // nieuw, nalezen
+    'w.liever': "mai degrabă („ik werk liever ...”: aș lucra mai degrabă ...)", // nieuw, nalezen
+    'w.hetliefst': "cel mai mult („ik werk het liefst ...”: cel mai mult îmi place să lucrez ...)", // nieuw, nalezen
+    'w.voorkeur': "preferința (ce îți place mai mult)", // nieuw, nalezen
+    'w.hetzelfde': "la fel („het is mij hetzelfde”: mi-e indiferent)", // nieuw, nalezen
+    'w.minder': "mai puțin, mai puține", // nieuw, nalezen
+    'w.weekenddienst': "tura de weekend", // nieuw, nalezen
+    's.prefer.1': "Aș lucra mai degrabă dimineața.", // nieuw, nalezen
+    's.prefer.2': "Nu am nicio preferință. Mi-e indiferent.", // nieuw, nalezen
+    's.prefer.3': "Aș vrea mai puține ture de weekend.", // nieuw, nalezen
+    'c.goingto.q': "Ce o să faci acum?", // nieuw, nalezen
+    'c.goingto.a': "Întâi o să iau pauză. Apoi o să completez rafturile.", // nieuw, nalezen
+    'c.nextweek.q': "Lucrezi și săptămâna viitoare?", // nieuw, nalezen
+    'c.nextweek.a': "Da. Sunt în program luni și marți.", // nieuw, nalezen
+    'c.compare.q': "Ce scară să iau?", // nieuw, nalezen
+    'c.compare.a': "Pe cea mare. E mai lungă decât cea mică.", // nieuw, nalezen
+    'c.prefer.q': "Vrei tura de dimineață sau pe cea de după-amiază?", // nieuw, nalezen
+    'c.prefer.a': "Pe cea de dimineață, dacă se poate. Așa ajung acasă la timp.", // nieuw, nalezen
+    'c.goingto': "Spune unde te duci", // nieuw, nalezen
+    'c.goingto.b': "Îți părăsești locul, de exemplu ca să iei material, să iei pauză sau să mergi la toaletă? Spune-i unui coleg sau șefului într-o propoziție scurtă: „Ik ga even naar het magazijn.” Așa știu unde ești și nimeni nu trebuie să te caute. Durează mai mult? Spune când te întorci. Într-o urgență, echipa trebuie să știe cine mai e înăuntru. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.goingto.p': "Mă duc puțin la depozit.", // nieuw, nalezen
+    'c.goingto.s': "Ai nevoie de cutii noi din depozit. Colegul tău vorbește la telefon. Ce faci?", // nieuw, nalezen
+    'c.goingto.o1': "Îi faci un semn și îi spui după aceea.", // nieuw, nalezen
+    'c.goingto.o2': "Pur și simplu pleci: te întorci repede.", // nieuw, nalezen
+    'c.goingto.o3': "Aștepți până se termină convorbirea.", // nieuw, nalezen
+    'c.goingto.w': "Când echipa ta știe unde ești, nimeni nu trebuie să te caute, iar într-o urgență se știe cine unde e.", // nieuw, nalezen
+    'c.nextweek': "Programul de lucru: verifică-l și spune din timp", // nieuw, nalezen
+    'c.nextweek.b': "Multe firme fac programul de lucru (planificarea) cu o săptămână sau mai mult înainte. Uită-te la el imediat ce apare, de exemplu în aplicație sau pe avizier, și trece-ți turele în telefon. Știi deja de o programare, de exemplu la primărie sau la doctor? Spune-i șefului sau planificatorului imediat ce afli, nu cu o zi înainte. Cu cât spui mai devreme, cu atât e mai ușor să se găsească altcineva. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.nextweek.p': "Vinerea viitoare am o programare.", // nieuw, nalezen
+    'c.nextweek.s': "Peste trei săptămâni ai o programare la primărie, în timpul turei tale. Ce faci?", // nieuw, nalezen
+    'c.nextweek.o1': "Îi spui acum planificatorului.", // nieuw, nalezen
+    'c.nextweek.o2': "Aștepți până apare programul.", // nieuw, nalezen
+    'c.nextweek.o3': "În ziua aceea anunți că te-ai îmbolnăvit.", // nieuw, nalezen
+    'c.nextweek.w': "Cu cât planificatorul află mai devreme, cu atât e mai ușor să schimbe programul sau să găsească pe altcineva.", // nieuw, nalezen
+    'c.compare': "Prea scurt sau prea greu? Nu improviza", // nieuw, nalezen
+    'c.compare.b': "Unealta potrivită face munca mai sigură: o scară destul de lungă, un cărucior destul de mare, o cutie pe care o poate ridica o singură persoană. Ceva e prea scurt, prea mic sau prea greu? Nu improviza. Spune asta și cere unul mai lung, mai mare sau mai ușor, sau cere ajutor. Cu „Het gaat zo ook wel” se întâmplă accidentele. Nu există o unealtă mai bună? Spune-i șefului. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.compare.p': "Scara asta e prea scurtă. Există una mai lungă?", // nieuw, nalezen
+    'c.compare.s': "Trebuie să ajungi la raftul de sus. Scara de aici e prea scurtă, iar una mai lungă e în cealaltă hală. Ce faci?", // nieuw, nalezen
+    'c.compare.o1': "Aduci scara mai lungă.", // nieuw, nalezen
+    'c.compare.o2': "Te urci pe treapta de sus.", // nieuw, nalezen
+    'c.compare.o3': "Te cațeri pe rafturi.", // nieuw, nalezen
+    'c.compare.w': "Pe o scară prea scurtă te întinzi și îți pierzi echilibrul. Drumul până în cealaltă hală durează câteva minute; o căzătură te poate costa luni întregi.", // nieuw, nalezen
+    'c.prefer': "Ai voie să spui ce preferi", // nieuw, nalezen
+    'c.prefer.b': "Planificatorul sau șeful te întreabă ce preferi: devreme sau târziu, ce sarcină, ce zile? Spune, politicos și cu un motiv scurt: „Ik werk liever vroeg, want ik haal mijn kinderen op.” Aici oamenii se așteaptă să spui: nimeni nu poate ghici. Nu se poate întotdeauna, dar e normal să întrebi și nu e nepoliticos. Chiar nu contează pentru tine? Spune și asta: „Het is mij hetzelfde.”", // nieuw, nalezen
+    'c.prefer.p': "Aș lucra mai degrabă devreme, dacă se poate.", // nieuw, nalezen
+    'c.prefer.s': "Planificatorul întreabă: „Wil je vroege of late diensten?” Ai lucra mai degrabă devreme, dar nu vrei să faci probleme. Ce faci?", // nieuw, nalezen
+    'c.prefer.o1': "Spui politicos ce preferi și de ce.", // nieuw, nalezen
+    'c.prefer.o2': "Spui „Alles is goed” și te plângi mai târziu.", // nieuw, nalezen
+    'c.prefer.o3': "Nu spui nimic și speri la ture de dimineață.", // nieuw, nalezen
+    'c.prefer.w': "Planificatorul întreabă pentru că vrea să știe. Când spui, poate ține cont de asta, iar tu îți poți planifica viața.", // nieuw, nalezen
   },
 };
 

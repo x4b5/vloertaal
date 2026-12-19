@@ -433,6 +433,11 @@ const t: CultureTranslation = {
     'c.coldwork.a.why': "می‌پرسند چرا این‌قدر آهسته: زمین لیز است، و چرا مهم است.", // nieuw, nalezen
     'c.windrain.a.why': "می‌پرسند کار ادامه دارد: نه، پناه گرفتن تا تمام شود.", // nieuw, nalezen
     'c.weatheralert.a.why': "می‌پرسند کار انجام می‌شود: نه، لغو شده، و چرا.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'c.goingto.a.why': "می‌پرسند حالا چه کار می‌کنی: اول استراحت، بعد کار بعدی.", // nieuw, nalezen
+    'c.nextweek.a.why': "می‌پرسند هفتهٔ بعد کار می‌کنی یا نه: بله، و کدام روزها.", // nieuw, nalezen
+    'c.compare.a.why': "می‌پرسند کدام نردبان: نردبان بزرگ، و چرا.", // nieuw, nalezen
+    'c.prefer.a.why': "می‌پرسند کدام شیفت: چه چیزی را ترجیح می‌دهی، و چرا.", // nieuw, nalezen
   },
 };
 

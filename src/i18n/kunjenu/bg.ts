@@ -228,6 +228,9 @@ const t: CultureTranslation = {
     // "Weer en werk" (u.weather, 19 December 2026).
     'kjn.u.weather.1': "Мога да кажа, че жегата ми пречи.", // nieuw, nalezen
     'kjn.u.weather.2': "Мога да попитам дали работата ще се проведе при лошо време.", // nieuw, nalezen
+    // "Straks en morgen" (u.future, 19 December 2026).
+    'kjn.u.future.1': "Мога да кажа какво ще правя по-късно.", // nieuw, nalezen
+    'kjn.u.future.2': "Мога да кажа какво предпочитам да правя.", // nieuw, nalezen
   },
 };
 
