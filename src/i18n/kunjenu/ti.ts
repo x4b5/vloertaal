@@ -234,6 +234,9 @@ const t: CultureTranslation = {
     // "Op het land" (u.field, 19 December 2026).
     'kjn.u.field.1': "ነቲ ፍሩታ ከመይ ገይረ ክቕጥፎ ከም ዘለኒ ክሓትት እኽእል እየ።", // nieuw, nalezen
     'kjn.u.field.2': "ብብዝሒ ዝኽፈል ደሞዝ ወይ ናይ ሰዓት ደሞዝ ከም ዝረክብ ክሓትት እኽእል እየ።", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'kjn.u.truck.1': "ግዜ ምዝዋረይ ከም ዝተወድአ ክብል እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.truck.2': "መኪናይ ኣበይ ከም ዝተበላሸወት ክብል እኽእል እየ።", // nieuw, nalezen
   },
 };
 

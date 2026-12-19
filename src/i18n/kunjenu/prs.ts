@@ -233,6 +233,9 @@ const t: CultureTranslation = {
     // "Op het land" (u.field, 19 December 2026).
     'kjn.u.field.1': "می‌توانم بپرسم که میوه را چطور باید بچینم.", // nieuw, nalezen
     'kjn.u.field.2': "می‌توانم بپرسم که مزد فی دانه می‌گیرم یا مزد فی ساعت.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'kjn.u.truck.1': "می‌توانم بگویم که وقت دریوری من تمام است.", // nieuw, nalezen
+    'kjn.u.truck.2': "می‌توانم بگویم که موترم کجا خراب شده است.", // nieuw, nalezen
   },
 };
 

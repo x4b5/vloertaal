@@ -116,6 +116,8 @@ export const unitIcons: Record<string, string> = {
   'u.stock': 'w.inventarisatie',
   // Op het land (19 December 2026).
   'u.field': 'w.aardbei',
+  // Op de vrachtwagen (19 December 2026).
+  'u.truck': 'w.oplegger',
   'u.animalcare': 'w.hond',
   // Veiligheid op het werk (23 November 2026; a placeholder drawing for now).
   'u.safework': 'w.hoogspanning',

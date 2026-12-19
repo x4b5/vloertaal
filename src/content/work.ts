@@ -5853,6 +5853,91 @@ const fieldUnit = unit('field', 'In the field', 'Op het land', '🍓', '#6f8a1e'
   ),
 ]);
 
+// "Op de vrachtwagen" (u.truck, 19 December 2026, the owner's choice): the fourth own unit of
+// Logistiek, for the lorry driver. The warehouse lesson "Loading and unloading" (l.loading) already
+// has the lorry, the driver, unloading and the waybill; "Collecting waste" has reversing and the
+// blind spot; "Vervoer en bezorging" has the van, traffic jams and the planner. Here: securing the
+// load, driving and rest times (the EU rules, ⚖️ in the tip), arriving at a distribution centre with
+// a time slot, and a breakdown on the motorway. Already words of other lessons, used here in a
+// sentence or the chat only: for example "de vrachtwagen", "lossen", "de vrachtbrief", "de pauze",
+// "de file", "de pallet" and "het hesje". In the path of a learner who chose Logistiek it comes in the
+// sector slot; in every other course it is appended at the very end (workUnits below). The drawings:
+// src/pictures/truck. Belgium: the same Dutch and the same EU rules (src/content/taalBe/inventory.ts).
+const truckUnit = unit('truck', 'On the lorry', 'Op de vrachtwagen', '🚛', '#7c3f1d', [
+  lesson(
+    'truckload',
+    'Securing the load',
+    [
+      ['oplegger', 'de oplegger', 'the trailer (the long back part of a big lorry)', '🚛'],
+      ['lading', 'de lading', 'the load (everything that is in the lorry)', '📦'],
+      ['laadklep', 'de laadklep', 'the tail lift (the platform at the back that goes up and down)', '⬆️'],
+      ['spanband', 'de spanband', 'the ratchet strap (a strong band to hold the load)', '🎗️'],
+      ['verschuiven', 'verschuiven', 'to shift (move out of its place)', '↔️'],
+      ['antislipmat', 'de antislipmat', 'the anti-slip mat (a rubber mat so the load does not slide)', '🟫'],
+    ],
+    [
+      ['Ik zet de lading vast met spanbanden.', 'I am securing the load with ratchet straps.'],
+      ['De lading is verschoven. Ik stop even.', 'The load has shifted. I am stopping for a moment.'],
+      ['De laadklep gaat niet omhoog.', 'The tail lift does not go up.'],
+    ],
+    [['Kun je vertrekken?', 'Can you leave?'], ['Nog niet. Ik controleer eerst de spanbanden.', 'Not yet. I am checking the ratchet straps first.']],
+  ),
+  lesson(
+    'drivetimes',
+    'Driving and rest times',
+    [
+      ['rijtijd', 'de rijtijd', 'the driving time (the hours you may drive)', '⏱️', false],
+      ['tachograaf', 'de tachograaf', 'the tachograph (the device that records your driving and rest)', '📟'],
+      ['chauffeurskaart', 'de chauffeurskaart', 'the driver card (your own card for the tachograph)', '💳'],
+      ['rustplaats', 'de rustplaats', 'the rest area (a place along the motorway to stop and rest)', '🅿️'],
+      ['overnachten', 'overnachten', 'to stay the night (sleep somewhere, not at home)', '🌙'],
+      ['rit', 'de rit', 'the trip (one drive from A to B)', '🛣️'],
+    ],
+    [
+      ['Ik heb nog een uur rijtijd.', 'I have one more hour of driving time.'],
+      ['Na vierenhalf uur rijden neem ik pauze.', 'After four and a half hours of driving I take a break.'],
+      ['Ik steek mijn chauffeurskaart in de tachograaf.', 'I am putting my driver card into the tachograph.'],
+    ],
+    [['Kun je deze rit er nog bij doen?', 'Can you do this trip as well?'], ['Nee, mijn rijtijd is bijna op. Ik moet nu rusten.', 'No, my driving time is almost up. I must rest now.']],
+  ),
+  lesson(
+    'timeslot',
+    'At the distribution centre',
+    [
+      ['tijdslot', 'het tijdslot', 'the time slot (the time you are expected to arrive)', '🕙'],
+      ['wachttijd', 'de wachttijd', 'the waiting time', '⏳'],
+      ['afleveradres', 'het afleveradres', 'the delivery address', '📍'],
+      ['portier', 'de portier', 'the gatekeeper (the person at the gate who lets you in)', '💂'],
+      ['dockdeur', 'de dockdeur', 'the dock door (the big door where a lorry is loaded or unloaded)', '🚪'],
+      ['palletruil', 'de palletruil', 'the pallet exchange (you give empty pallets back for full ones)', '🔄'],
+    ],
+    [
+      ['Mijn tijdslot is om tien uur.', 'My time slot is at ten o’clock.'],
+      ['Bij welke dockdeur moet ik lossen?', 'At which dock door must I unload?'],
+      ['Er ontbreken twee pallets. Ik schrijf het op de vrachtbrief.', 'Two pallets are missing. I am writing it on the waybill.'],
+    ],
+    [['U bent te laat. Uw tijdslot was om acht uur.', 'You are late. Your time slot was at eight o’clock.'], ['Sorry, ik stond in de file. Kan ik nog lossen?', 'Sorry, I was in a traffic jam. Can I still unload?']],
+  ),
+  lesson(
+    'breakdown',
+    'A breakdown on the road',
+    [
+      ['pech', 'de pech', 'the breakdown ("ik heb pech": my vehicle has stopped working)', '🛠️'],
+      ['alarmlichten', 'de alarmlichten', 'the hazard lights (all the indicators blink at once)', '🚨'],
+      ['vluchtstrook', 'de vluchtstrook', 'the hard shoulder (the strip at the side of the motorway)', '🛣️'],
+      ['vangrail', 'de vangrail', 'the guardrail (the metal fence along the road)', '🚧'],
+      ['gevarendriehoek', 'de gevarendriehoek', 'the warning triangle (a red triangle you put behind the vehicle)', '🔺'],
+      ['takelwagen', 'de takelwagen', 'the tow truck (it takes a broken vehicle away)', '🚚'],
+    ],
+    [
+      ['Ik heb pech op de snelweg.', 'I have broken down on the motorway.'],
+      ['Ik zet de alarmlichten aan en trek mijn hesje aan.', 'I am turning on the hazard lights and putting on my vest.'],
+      ['Ik wacht achter de vangrail op de takelwagen.', 'I am waiting behind the guardrail for the tow truck.'],
+    ],
+    [['Waar sta je precies?', 'Where exactly are you?'], ['Op de vluchtstrook, vlak na de afrit. De alarmlichten staan aan.', 'On the hard shoulder, just after the exit. The hazard lights are on.']],
+  ),
+]);
+
 // "Waarom? Een reden geven" (u.reason, 4 December 2026): the course asks "waarom?" 36 times, but
 // until now no line had "want", "omdat" or "daarom", so a learner could not give a reason. Four
 // lessons, from easy to harder word order: "want" keeps the order of a normal sentence; "omdat" and
@@ -6887,6 +6972,8 @@ export const workUnits: Unit[] = [
   futureUnit,
   // "Op het land" (19 December 2026), the third own unit of Tuinbouw, at the very end (see "In the field" above).
   fieldUnit,
+  // "Op de vrachtwagen" (19 December 2026), the fourth own unit of Logistiek, at the very end (see "On the lorry" above).
+  truckUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

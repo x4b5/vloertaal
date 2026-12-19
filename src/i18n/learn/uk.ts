@@ -444,6 +444,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "Питання, скільки: число і чому йде повільно.", // nieuw, nalezen
     'c.fieldbody.a.why': "Питання, чи мінятися: так, і чому це допомагає.", // nieuw, nalezen
     'c.season.a.why': "Питання, як туди доїхати: мікроавтобус, час і місце.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "Питають, чи можна їхати: ще ні, спершу ремені.", // nieuw, nalezen
+    'c.drivetimes.a.why': "Просять ще один рейс: ні, час керування закінчується.", // nieuw, nalezen
+    'c.timeslot.a.why': "Кажуть про запізнення: вибачення, причина і питання.", // nieuw, nalezen
+    'c.breakdown.a.why': "Питають, де ти: точне місце й аварійка.", // nieuw, nalezen
   },
 };
 

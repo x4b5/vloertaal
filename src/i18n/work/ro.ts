@@ -6371,6 +6371,88 @@ const t: CultureTranslation = {
     'c.season.o2': "Nu spui nimic: ferma numără corect.", // nieuw, nalezen
     'c.season.o3': "Nu mai notezi nimic: nu folosește la nimic.", // nieuw, nalezen
     'c.season.w': "Lista ta arată ce ai făcut. Se mai întâmplă greșeli, iar cu lista ta poți cere să fie corectate. Dacă nu se corectează, cere ajutor.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'u.truck': "Pe camion", // nieuw, nalezen
+    'l.truckload': "Fixarea încărcăturii", // nieuw, nalezen
+    'w.oplegger': "semiremorca (partea lungă din spate a unui camion mare)", // nieuw, nalezen
+    'w.lading': "încărcătura (tot ce e în camion)", // nieuw, nalezen
+    'w.laadklep': "oblonul hidraulic (platforma din spate care urcă și coboară)", // nieuw, nalezen
+    'w.spanband': "chinga cu clichet (o bandă rezistentă care ține încărcătura)", // nieuw, nalezen
+    'w.verschuiven': "a se deplasa (a ieși din locul lui)", // nieuw, nalezen
+    'w.antislipmat': "covorașul antiderapant (un covoraș de cauciuc, ca încărcătura să nu alunece)", // nieuw, nalezen
+    's.truckload.1': "Fixez încărcătura cu chingi.", // nieuw, nalezen
+    's.truckload.2': "Încărcătura s-a deplasat. Opresc puțin.", // nieuw, nalezen
+    's.truckload.3': "Oblonul hidraulic nu urcă.", // nieuw, nalezen
+    'c.truckload.q': "Poți să pleci?", // nieuw, nalezen
+    'c.truckload.a': "Încă nu. Mai întâi verific chingile.", // nieuw, nalezen
+    'l.drivetimes': "Timpi de conducere și de odihnă", // nieuw, nalezen
+    'w.rijtijd': "timpul de conducere (orele în care ai voie să conduci)", // nieuw, nalezen
+    'w.tachograaf': "tahograful (aparatul care înregistrează când conduci și când te odihnești)", // nieuw, nalezen
+    'w.chauffeurskaart': "cardul de conducător auto (cardul tău pentru tahograf)", // nieuw, nalezen
+    'w.rustplaats': "parcarea de odihnă (un loc lângă autostradă unde oprești și te odihnești)", // nieuw, nalezen
+    'w.overnachten': "a înnopta (a dormi undeva, nu acasă)", // nieuw, nalezen
+    'w.rit': "cursa (un drum de la A la B)", // nieuw, nalezen
+    's.drivetimes.1': "Mai am o oră de condus.", // nieuw, nalezen
+    's.drivetimes.2': "După patru ore și jumătate de condus, iau o pauză.", // nieuw, nalezen
+    's.drivetimes.3': "Îmi introduc cardul de conducător auto în tahograf.", // nieuw, nalezen
+    'c.drivetimes.q': "Poți să mai faci și cursa asta?", // nieuw, nalezen
+    'c.drivetimes.a': "Nu, timpul meu de conducere aproape s-a terminat. Acum trebuie să mă odihnesc.", // nieuw, nalezen
+    'l.timeslot': "La centrul de distribuție", // nieuw, nalezen
+    'w.tijdslot': "slotul orar (ora la care trebuie să ajungi)", // nieuw, nalezen
+    'w.wachttijd': "timpul de așteptare", // nieuw, nalezen
+    'w.afleveradres': "adresa de livrare", // nieuw, nalezen
+    'w.portier': "portarul (omul de la poartă care te lasă să intri)", // nieuw, nalezen
+    'w.dockdeur': "ușa de rampă (ușa mare unde se încarcă sau se descarcă un camion)", // nieuw, nalezen
+    'w.palletruil': "schimbul de paleți (dai înapoi paleți goi în locul celor plini)", // nieuw, nalezen
+    's.timeslot.1': "Slotul meu e la ora zece.", // nieuw, nalezen
+    's.timeslot.2': "La ce ușă de rampă trebuie să descarc?", // nieuw, nalezen
+    's.timeslot.3': "Lipsesc doi paleți. Scriu asta pe CMR.", // nieuw, nalezen
+    'c.timeslot.q': "Ați întârziat. Slotul dumneavoastră era la ora opt.", // nieuw, nalezen
+    'c.timeslot.a': "Îmi pare rău, am stat în ambuteiaj. Mai pot descărca?", // nieuw, nalezen
+    'l.breakdown': "O pană pe drum", // nieuw, nalezen
+    'w.pech': "pana, defecțiunea („ik heb pech”: vehiculul meu nu mai merge)", // nieuw, nalezen
+    'w.alarmlichten': "luminile de avarie (toate semnalizatoarele clipesc deodată)", // nieuw, nalezen
+    'w.vluchtstrook': "banda de urgență (banda de pe marginea autostrăzii)", // nieuw, nalezen
+    'w.vangrail': "parapetul (gardul de metal de-a lungul drumului)", // nieuw, nalezen
+    'w.gevarendriehoek': "triunghiul reflectorizant (un triunghi roșu pe care îl pui în spatele vehiculului)", // nieuw, nalezen
+    'w.takelwagen': "mașina de tractare (duce de acolo un vehicul stricat)", // nieuw, nalezen
+    's.breakdown.1': "Am rămas în pană pe autostradă.", // nieuw, nalezen
+    's.breakdown.2': "Pornesc luminile de avarie și îmi pun vesta.", // nieuw, nalezen
+    's.breakdown.3': "Aștept mașina de tractare în spatele parapetului.", // nieuw, nalezen
+    'c.breakdown.q': "Unde ești exact?", // nieuw, nalezen
+    'c.breakdown.a': "Pe banda de urgență, imediat după ieșire. Luminile de avarie sunt aprinse.", // nieuw, nalezen
+    'c.truckload': "Verifică încărcătura înainte să pleci", // nieuw, nalezen
+    'c.truckload.b': "O încărcătură care se deplasează poate răsturna camionul sau poate cădea când se deschid ușile. Înainte să pleci, verifică dacă încărcătura e fixată: cu chingi, cu covorașe antiderapante sau sprijinită de pereții semiremorcii. Verifică din nou după primii kilometri și după fiecare oprire în care s-a încărcat sau s-a descărcat ceva. Nu știi sigur dacă e bine fixată? Întreabă înainte să pleci, nu pe drum. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.truckload.p': "Încărcătura e bine fixată?", // nieuw, nalezen
+    'c.truckload.s': "Depozitul ți-a încărcat semiremorca. Vezi că paleții din spate nu sunt prinși cu chingi. Ce faci?", // nieuw, nalezen
+    'c.truckload.o1': "Îi prinzi întâi cu chingi, apoi pleci.", // nieuw, nalezen
+    'c.truckload.o2': "Pleci: depozitul a încărcat-o.", // nieuw, nalezen
+    'c.truckload.o3': "Conduci încet, o să fie bine.", // nieuw, nalezen
+    'c.truckload.w': "După tine, nimeni nu mai vede încărcătura până pe drum. Câteva minute cu chingile sunt mai puțină muncă decât o încărcătură căzută pe drum.", // nieuw, nalezen
+    'c.drivetimes': "Timpul de conducere e o regulă, nu o dorință", // nieuw, nalezen
+    'c.drivetimes.b': "Pentru camioanele de peste 3,5 tone, regulile europene spun cât timp ai voie să conduci. După patru ore și jumătate de condus, iei o pauză de cel puțin 45 de minute. Tahograful înregistrează cât conduci și cât te odihnești, cu cardul tău de conducător auto. Firma trebuie să-ți planifice cursele așa încât să poți respecta aceste reguli. Nu lăsa niciodată pe nimeni să modifice tahograful și nu conduce niciodată cu cardul altcuiva. Informații generale. Pentru situația ta: întreabă sindicatul, Juridisch Loket sau FairWork.", // nieuw, nalezen
+    'c.drivetimes.p': "Acum trebuie să iau mai întâi pauza.", // nieuw, nalezen
+    'c.drivetimes.s': "Te sună planificatorul: „Mai condu doar o oră, și ai ajuns.” Ai condus deja patru ore și jumătate. Ce faci?", // nieuw, nalezen
+    'c.drivetimes.o1': "Iei întâi pauza, apoi conduci mai departe.", // nieuw, nalezen
+    'c.drivetimes.o2': "Conduci mai departe: e doar o oră.", // nieuw, nalezen
+    'c.drivetimes.o3': "Scoți cardul și conduci mai departe.", // nieuw, nalezen
+    'c.drivetimes.w': "Șoferii obosiți provoacă accidente. Pauza e regula, iar firma trebuie să-ți planifice cursa așa încât s-o poți lua.", // nieuw, nalezen
+    'c.timeslot': "Scrie pe CMR înainte să semnezi", // nieuw, nalezen
+    'c.timeslot.b': "La centrul de distribuție se verifică ce aduci. Lipsește ceva sau e deteriorat? Scrie asta pe CMR (vrachtbrief) înainte să semneze cineva și roagă-l pe destinatar să semneze și el. Fă o poză, dacă firma ta permite. Fără o notă, e greu să arăți mai târziu că ceva nu era în regulă. Întârzii la slotul tău? Sună-l pe planificator imediat ce știi. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.timeslot.p': "Scriu paguba pe CMR.", // nieuw, nalezen
+    'c.timeslot.s': "La descărcare, un palet e rupt. Destinatarul spune: „Semnează și gata, rezolvăm mai târziu.” Ce faci?", // nieuw, nalezen
+    'c.timeslot.o1': "Scrii pe CMR, apoi semnezi.", // nieuw, nalezen
+    'c.timeslot.o2': "Semnezi: o să rezolve ei.", // nieuw, nalezen
+    'c.timeslot.o3': "Iei paletul înapoi fără să spui nimic.", // nieuw, nalezen
+    'c.timeslot.w': "O notă pe CMR arată ce nu era în regulă la livrare. Fără ea, e greu să arăți asta mai târziu.", // nieuw, nalezen
+    'c.breakdown': "Pană: treci în spatele parapetului", // nieuw, nalezen
+    'c.breakdown.b': "Dacă rămâi în pană, încearcă să ajungi pe banda de urgență sau într-o parcare de odihnă. Pornește luminile de avarie și pune-ți vesta reflectorizantă înainte să cobori. Coboară pe partea opusă traficului și așteaptă în spatele parapetului, nu în camion sau lângă el. Pune triunghiul reflectorizant doar dacă poți face asta în siguranță. Apoi sună-l pe planificator sau serviciul de asistență rutieră. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.breakdown.p': "Am rămas în pană. Sunt pe banda de urgență.", // nieuw, nalezen
+    'c.breakdown.s': "Camionul tău se oprește pe autostradă. Ești pe banda de urgență. Ce faci?", // nieuw, nalezen
+    'c.breakdown.o1': "Aprinzi luminile, îți pui vesta, aștepți după parapet.", // nieuw, nalezen
+    'c.breakdown.o2': "Rămâi în cabină și aștepți.", // nieuw, nalezen
+    'c.breakdown.o3': "Stai lângă camion și dai telefon.", // nieuw, nalezen
+    'c.breakdown.w': "O mașină poate lovi un vehicul de pe banda de urgență. În spatele parapetului nu mai ești în calea ei.", // nieuw, nalezen
   },
 };
 

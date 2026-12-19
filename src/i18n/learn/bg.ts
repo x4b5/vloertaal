@@ -444,6 +444,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "Питат колко: числото и защо върви бавно.", // nieuw, nalezen
     'c.fieldbody.a.why': "Предлагат ти да се редувате: да, и защо помага.", // nieuw, nalezen
     'c.season.a.why': "Питат как се стига дотам: бусът, часът и мястото.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "Питат дали можеш да тръгнеш: още не, първо коланите.", // nieuw, nalezen
+    'c.drivetimes.a.why': "Искат още един курс: не, времето ти за каране свърши.", // nieuw, nalezen
+    'c.timeslot.a.why': "Казват ти, че закъсняваш: извинение, причината и въпрос.", // nieuw, nalezen
+    'c.breakdown.a.why': "Питат къде си: точното място и светлините.", // nieuw, nalezen
   },
 };
 

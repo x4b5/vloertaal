@@ -27,7 +27,7 @@ niveau**, geen toets en geen bewijs van een niveau.
 De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Starten, Veilig werken, Werk vinden, Je baan, Samenwerken, Je rechten, Leven in Nederland, Jouw sector
 (`src/i18n/kunjenu/`, gemarkeerd met "nieuw, nalezen"). Werkregels is alleen Nederlands.
 
-## Taal (87 onderwerpen, 197 zinnen)
+## Taal (88 onderwerpen, 199 zinnen)
 
 | Onderwerp | Zinnen | Past bij |
 |---|---|---|
@@ -173,6 +173,8 @@ De zinnen van Taal hebben een vertaling in de 13 hulptalen voor de thema's Start
 |  | Ik kan zeggen dat een koppeling lekt. | A1 · spreken |
 | Assemblage en montage | Ik kan zeggen dat de onderdelenbak bijna leeg is. | A1 · spreken |
 |  | Ik kan vragen hoe vast een bout moet. | A1 · gesprekken |
+| Op de vrachtwagen | Ik kan zeggen dat mijn rijtijd op is. | A1 · spreken |
+|  | Ik kan zeggen waar ik met pech sta. | A1 · spreken |
 | Op het land | Ik kan vragen hoe ik het fruit moet plukken. | A1 · gesprekken |
 |  | Ik kan vragen of ik stukloon of uurloon krijg. | A1 · gesprekken |
 | Kweken, sorteren en de kas | Ik kan zeggen dat er schimmel op een plant zit. | A1 · spreken |

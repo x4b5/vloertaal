@@ -230,6 +230,9 @@ const SEAMS: [whole: string, at: number | number[]][] = [
   ['weekenddiensten', 7],
   ['seizoenswerker', 8],
   ['kniebeschermers', 4],
+  // Op de vrachtwagen (19 December 2026).
+  ['chauffeurskaart', 10],
+  ['gevarendriehoek', 7],
   ['nachtdiensten', 5],
   ['nachtdienst', 5],
   ['goedemiddag', 5],

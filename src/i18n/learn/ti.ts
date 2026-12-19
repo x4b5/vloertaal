@@ -444,6 +444,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "ክንደይ ሕቶ: እቲ ቁጽሪ፡ ስለምንታይ ብቐስታ ከም ዝኸይድ ድማ።", // nieuw, nalezen
     'c.fieldbody.a.why': "ብተራ ምስራሕ ሕቶ: እወ፡ ስለምንታይ ከም ዝሕግዝ ድማ።", // nieuw, nalezen
     'c.season.a.why': "ከመይ ከም ዝብጻሕ ሕቶ: እቲ ሚኒባስ፡ እቲ ሰዓትን እቲ ቦታን።", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "ምብጋስ ሕቶ: ገና፡ ቅድም እቶም ቀበቶታት።", // nieuw, nalezen
+    'c.drivetimes.a.why': "ተወሳኺ ጉዕዞ ሕቶ: ኣይፋል፡ ግዜ ምዝዋር ተወዲኡ።", // nieuw, nalezen
+    'c.timeslot.a.why': "ምድንጓይ: ይቕሬታ፡ እቲ ምኽንያት፡ ሕቶ ድማ።", // nieuw, nalezen
+    'c.breakdown.a.why': "ቦታ ሕቶ: እቲ ልክዕ ቦታ፡ እቲ መብራህቲ ሓደጋ ድማ።", // nieuw, nalezen
   },
 };
 

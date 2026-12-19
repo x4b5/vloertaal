@@ -44,7 +44,8 @@ export const sectors: Sector[] = [
   // "Vervoer en bezorging" (u.delivery, 5 November 2026): the second own unit of Logistiek (parcels,
   // the van, the road), right after the warehouse in the sector slot.
   // "Voorraad, retouren en de koelcel" (u.stock, 6 December 2026): the third.
-  { id: 'logistics', nl: 'Logistiek', key: 'sectorLogistics', units: ['u.warehouse', 'u.delivery', 'u.stock'], focus: ['u.safety', 'u.time'],
+  // "Op de vrachtwagen" (u.truck, 19 December 2026): the fourth (the lorry driver).
+  { id: 'logistics', nl: 'Logistiek', key: 'sectorLogistics', units: ['u.warehouse', 'u.delivery', 'u.stock', 'u.truck'], focus: ['u.safety', 'u.time'],
     rules: { units: ['r.warehouse'], focus: ['r.veilig', 'r.tijd'] } },
   // "Tegels, stuc en verf" (u.afbouw, 20 November 2026): the second own unit of Bouw (the finishing
   // work: tiles, plaster, paint), right after "Op de bouw" in the sector slot; "Metselen, hout en

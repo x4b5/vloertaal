@@ -5078,6 +5078,82 @@ const fieldTips: CultureTip[] = [
   ),
 ];
 
+/**
+ * The tips of "Op de vrachtwagen" (u.truck, 19 December 2026, src/content/work.ts): check the load
+ * before you leave, the driving and rest times (⚖️, the EU rules), write a shortage on the waybill
+ * before you sign, and a breakdown on the motorway. Three are the company's own way of working
+ * (HOUSE_LINE); the driving times are a rule of law where the company may be the problem
+ * (ABUSE_LINE). "Here", not "in the Netherlands": the EU rules are the same in Belgium.
+ */
+const truckTips: CultureTip[] = [
+  tipFor(
+    'truckload',
+    '🎗️',
+    'Check the load before you leave',
+    'A load that shifts can make the lorry tip over, or fall out when the doors open. Before you leave, check that the load is secured: with ratchet straps, anti-slip mats or against the walls of the trailer. Check again after the first kilometres, and after every stop where something was loaded or unloaded. Not sure if it is secure? Ask before you leave, not on the road.',
+    ['Is de lading goed vastgezet?', 'Is the load secured properly?'],
+    'The warehouse has loaded your trailer. You see that the pallets at the back are not strapped. What do you do?',
+    [
+      'Strap them first, then leave.',
+      'Leave: the warehouse loaded it.',
+      'Drive slowly, it will be fine.',
+    ],
+    'You are the last one to see the load before the road. A few minutes of strapping is less work than a load on the road.',
+    HOUSE_LINE,
+  ),
+  // ⚖️ check: For lorries over 3.5 tonnes, after four and a half hours of driving the driver takes a
+  // break of at least 45 minutes ⚖️ (Regulation (EC) 561/2006, art. 7; the break may be split into 15
+  // and 30 minutes, not in the text). The tachograph records driving and rest with the driver card
+  // (Regulation (EU) 165/2014); the card is personal (art. 29 and 32: never another person's card,
+  // never tamper with the tachograph). The transport company must organise the work so that drivers
+  // can follow the rules (561/2006, art. 10(2)). The same EU rules in Belgium.
+  tipFor(
+    'drivetimes',
+    '😴',
+    'Your driving time is a rule, not a wish',
+    'For lorries over 3.5 tonnes, European rules say how long you may drive. After four and a half hours of driving, you take a break of at least 45 minutes. The tachograph records your driving and your rest, with your driver card. The company must plan your trips so that you can follow these rules. Never let anyone change the tachograph, and never drive with another person’s card.',
+    ['Ik moet nu eerst pauze nemen.', 'I must take my break first now.'],
+    'The planner calls: "Just drive on for one more hour, then you are there." You have driven four and a half hours. What do you do?',
+    [
+      'Take your break first, then drive on.',
+      'Drive on: it is only one hour.',
+      'Take out your card and drive on.',
+    ],
+    'Tired drivers cause accidents. The break is the rule, and the company must plan your trip so that you can take it.',
+    ABUSE_LINE,
+  ),
+  tipFor(
+    'timeslot',
+    '🕙',
+    'Write it on the waybill before you sign',
+    'At the distribution centre they check what you bring. Is something missing or damaged? Write it on the waybill (vrachtbrief) before anyone signs, and ask the receiver to sign it too. Take a photo if your company allows it. Without a note, it is hard to show later that something was wrong. Are you late for your time slot? Call your planner as soon as you know.',
+    ['Ik schrijf de schade op de vrachtbrief.', 'I am writing the damage on the waybill.'],
+    'At unloading, one pallet is broken. The receiver says: "Just sign, we will sort it out later." What do you do?',
+    [
+      'Write it on the waybill, then sign.',
+      'Sign: they will sort it out.',
+      'Take the pallet back without a word.',
+    ],
+    'A note on the waybill shows what was wrong at the delivery. Without it, it is hard to show later.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'breakdown',
+    '🦺',
+    'A breakdown: get behind the guardrail',
+    'If you break down, try to get to the hard shoulder or a rest area. Turn on the hazard lights, and put on your high-visibility vest before you get out. Get out on the side away from the traffic, and wait behind the guardrail, not in or next to the lorry. Put out the warning triangle only if you can do it safely. Then call your planner or the breakdown service.',
+    ['Ik heb pech. Ik sta op de vluchtstrook.', 'I have broken down. I am on the hard shoulder.'],
+    'Your lorry stops on the motorway. You are on the hard shoulder. What do you do?',
+    [
+      'Lights on, vest on, wait behind the rail.',
+      'Stay in the cab and wait.',
+      'Stand next to the lorry and phone.',
+    ],
+    'A car can hit a vehicle on the hard shoulder. Behind the guardrail you are out of its way.',
+    HOUSE_LINE,
+  ),
+];
+
 const lessonOrder = [doUnit, toolsUnit, dataUnit, ...workUnits].flatMap((u) => u.lessons.map((l) => l.id));
 
 /**
@@ -5749,7 +5825,7 @@ const foodintakeStockTips: CultureTip[] = [
 ];
 
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips].sort(
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips, ...truckTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

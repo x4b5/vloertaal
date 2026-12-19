@@ -444,6 +444,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "Te întreabă cât: numărul, și de ce merge încet.", // nieuw, nalezen
     'c.fieldbody.a.why': "Ți se propune să faceți cu schimbul: da, și de ce ajută.", // nieuw, nalezen
     'c.season.a.why': "Te întreabă cum ajungi acolo: microbuzul, ora și locul.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "Te întreabă dacă poți pleca: încă nu, întâi chingile.", // nieuw, nalezen
+    'c.drivetimes.a.why': "Ți se cere încă o cursă: nu, timpul tău de conducere s-a terminat.", // nieuw, nalezen
+    'c.timeslot.a.why': "Ți se spune că ai întârziat: scuze, motivul și o întrebare.", // nieuw, nalezen
+    'c.breakdown.a.why': "Te întreabă unde ești: locul exact și luminile.", // nieuw, nalezen
   },
 };
 

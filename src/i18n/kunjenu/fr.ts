@@ -232,6 +232,9 @@ const t: CultureTranslation = {
     // "Op het land" (u.field, 19 December 2026).
     'kjn.u.field.1': "Je peux demander comment je dois cueillir les fruits.", // nieuw, nalezen
     'kjn.u.field.2': "Je peux demander si j’ai un salaire à la pièce ou un salaire horaire.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'kjn.u.truck.1': "Je peux dire que mon temps de conduite est fini.", // nieuw, nalezen
+    'kjn.u.truck.2': "Je peux dire où je suis en panne.", // nieuw, nalezen
   },
 };
 

@@ -444,6 +444,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "Pytanie, ile: liczba i dlaczego idzie powoli.", // nieuw, nalezen
     'c.fieldbody.a.why': "Pytanie, czy się zmieniać: tak, i dlaczego to pomaga.", // nieuw, nalezen
     'c.season.a.why': "Pytanie, jak tam dojechać: bus, godzina i miejsce.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "Pytanie, czy możesz jechać: jeszcze nie, najpierw pasy.", // nieuw, nalezen
+    'c.drivetimes.a.why': "Prośba o jeszcze jeden kurs: nie, twój czas jazdy się kończy.", // nieuw, nalezen
+    'c.timeslot.a.why': "Informacja, że się spóźniasz: przeprosiny, powód i pytanie.", // nieuw, nalezen
+    'c.breakdown.a.why': "Pytanie, gdzie jesteś: dokładne miejsce i światła.", // nieuw, nalezen
   },
 };
 

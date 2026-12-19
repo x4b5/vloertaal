@@ -226,6 +226,10 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '🍓': 'w.aardbei',
   '🧎': 'w.knielen',
   '🧮': 'w.stukloon',
+  // Op de vrachtwagen (u.truck, 19 December 2026): the strap and the time slot; the driving times (😴,
+  // c.drivetimes) and the breakdown (🦺, c.breakdown) keep the drawings those emoji already have.
+  '🎗': 'w.spanband',
+  '🕙': 'w.tijdslot',
   // The eight new lessons of 26 November 2026: each new tip shows a word of its own lesson
   // (placeholders for now, src/pictures/top8); discrimination keeps the megaphone of "Discriminatie
   // melden" (📣) and the union the ballot box of voting (🗳: the works council is elected).

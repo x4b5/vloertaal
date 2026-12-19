@@ -443,6 +443,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "Ne kadar olduğu soruluyor: sayı, ve neden yavaş gittiği.", // nieuw, nalezen
     'c.fieldbody.a.why': "Sırayla yapmak öneriliyor: evet, ve bunun neden iyi geldiği.", // nieuw, nalezen
     'c.season.a.why': "Oraya nasıl gidileceği soruluyor: minibüs, saat ve yer.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "Yola çıkıp çıkamayacağın soruluyor: henüz değil, önce spanzetler.", // nieuw, nalezen
+    'c.drivetimes.a.why': "Bir sefer daha yapman isteniyor: hayır, sürüş süren doldu.", // nieuw, nalezen
+    'c.timeslot.a.why': "Geç kaldığın söyleniyor: özür, sebep ve bir soru.", // nieuw, nalezen
+    'c.breakdown.a.why': "Nerede olduğun soruluyor: tam yer ve dörtlüler.", // nieuw, nalezen
   },
 };
 

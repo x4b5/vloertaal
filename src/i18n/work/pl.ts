@@ -6372,6 +6372,88 @@ const t: CultureTranslation = {
     'c.season.o2': "Nic nie mów: gospodarstwo dobrze liczy.", // nieuw, nalezen
     'c.season.o3': "Przestań zapisywać: to nic nie daje.", // nieuw, nalezen
     'c.season.w': { m: "Twoja własna lista pokazuje, co zrobiłeś. Błędy się zdarzają, a z listą możesz poprosić, żeby je poprawili. Jeśli tego nie poprawią, poproś o pomoc.", f: "Twoja własna lista pokazuje, co zrobiłaś. Błędy się zdarzają, a z listą możesz poprosić, żeby je poprawili. Jeśli tego nie poprawią, poproś o pomoc.", x: "Twoja własna lista pokazuje twoją pracę. Błędy się zdarzają, a z listą możesz poprosić, żeby je poprawili. Jeśli tego nie poprawią, poproś o pomoc." }, // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'u.truck': "Na ciężarówce", // nieuw, nalezen
+    'l.truckload': "Zabezpieczanie ładunku", // nieuw, nalezen
+    'w.oplegger': "naczepa (długa tylna część dużej ciężarówki)", // nieuw, nalezen
+    'w.lading': "ładunek (wszystko, co jest w ciężarówce)", // nieuw, nalezen
+    'w.laadklep': "winda załadowcza (platforma z tyłu, która jedzie w górę i w dół)", // nieuw, nalezen
+    'w.spanband': "pas mocujący (mocny pas, który trzyma ładunek)", // nieuw, nalezen
+    'w.verschuiven': "przesunąć się (wyjść ze swojego miejsca)", // nieuw, nalezen
+    'w.antislipmat': "mata antypoślizgowa (gumowa mata, żeby ładunek się nie ślizgał)", // nieuw, nalezen
+    's.truckload.1': "Mocuję ładunek pasami.", // nieuw, nalezen
+    's.truckload.2': "Ładunek się przesunął. Na chwilę się zatrzymuję.", // nieuw, nalezen
+    's.truckload.3': "Winda załadowcza nie jedzie do góry.", // nieuw, nalezen
+    'c.truckload.q': "Możesz już jechać?", // nieuw, nalezen
+    'c.truckload.a': "Jeszcze nie. Najpierw sprawdzam pasy.", // nieuw, nalezen
+    'l.drivetimes': "Czas jazdy i odpoczynku", // nieuw, nalezen
+    'w.rijtijd': "czas jazdy (godziny, przez które możesz jechać)", // nieuw, nalezen
+    'w.tachograaf': "tachograf (urządzenie, które zapisuje twoją jazdę i odpoczynek)", // nieuw, nalezen
+    'w.chauffeurskaart': "karta kierowcy (twoja własna karta do tachografu)", // nieuw, nalezen
+    'w.rustplaats': "MOP, parking (miejsce przy autostradzie, gdzie można się zatrzymać i odpocząć)", // nieuw, nalezen
+    'w.overnachten': "nocować (spać gdzieś, nie w domu)", // nieuw, nalezen
+    'w.rit': "kurs (jedna jazda z A do B)", // nieuw, nalezen
+    's.drivetimes.1': "Mam jeszcze godzinę czasu jazdy.", // nieuw, nalezen
+    's.drivetimes.2': "Po czterech i pół godzinach jazdy robię przerwę.", // nieuw, nalezen
+    's.drivetimes.3': "Wkładam kartę kierowcy do tachografu.", // nieuw, nalezen
+    'c.drivetimes.q': "Możesz zrobić jeszcze ten kurs?", // nieuw, nalezen
+    'c.drivetimes.a': "Nie, mój czas jazdy prawie się kończy. Teraz muszę odpocząć.", // nieuw, nalezen
+    'l.timeslot': "W centrum dystrybucyjnym", // nieuw, nalezen
+    'w.tijdslot': "slot, okno czasowe (godzina, o której masz przyjechać)", // nieuw, nalezen
+    'w.wachttijd': "czas oczekiwania", // nieuw, nalezen
+    'w.afleveradres': "adres dostawy", // nieuw, nalezen
+    'w.portier': "portier (osoba przy bramie, która cię wpuszcza)", // nieuw, nalezen
+    'w.dockdeur': "rampa (duża brama, przy której ładuje się albo rozładowuje ciężarówkę)", // nieuw, nalezen
+    'w.palletruil': "wymiana palet (oddajesz puste palety za pełne)", // nieuw, nalezen
+    's.timeslot.1': "Mój slot jest o dziesiątej.", // nieuw, nalezen
+    's.timeslot.2': "Przy której rampie mam rozładować?", // nieuw, nalezen
+    's.timeslot.3': "Brakuje dwóch palet. Wpisuję to do listu przewozowego.", // nieuw, nalezen
+    'c.timeslot.q': { m: "Spóźnił się pan. Pana slot był o ósmej.", f: "Spóźniła się pani. Pani slot był o ósmej.", x: "To spóźnienie. Slot był o ósmej." }, // nieuw, nalezen
+    'c.timeslot.a': { m: "Przepraszam, stałem w korku. Czy mogę jeszcze rozładować?", f: "Przepraszam, stałam w korku. Czy mogę jeszcze rozładować?", x: "Przepraszam, był korek. Czy mogę jeszcze rozładować?" }, // nieuw, nalezen
+    'l.breakdown': "Awaria na drodze", // nieuw, nalezen
+    'w.pech': "awaria („ik heb pech”: mój pojazd przestał działać)", // nieuw, nalezen
+    'w.alarmlichten': "światła awaryjne (wszystkie kierunkowskazy migają naraz)", // nieuw, nalezen
+    'w.vluchtstrook': "pas awaryjny (pas z boku autostrady)", // nieuw, nalezen
+    'w.vangrail': "bariera ochronna (metalowy płot wzdłuż drogi)", // nieuw, nalezen
+    'w.gevarendriehoek': "trójkąt ostrzegawczy (czerwony trójkąt, który stawiasz za pojazdem)", // nieuw, nalezen
+    'w.takelwagen': "holownik, laweta (zabiera zepsuty pojazd)", // nieuw, nalezen
+    's.breakdown.1': "Mam awarię na autostradzie.", // nieuw, nalezen
+    's.breakdown.2': "Włączam światła awaryjne i zakładam kamizelkę.", // nieuw, nalezen
+    's.breakdown.3': "Czekam za barierą na holownik.", // nieuw, nalezen
+    'c.breakdown.q': "Gdzie dokładnie stoisz?", // nieuw, nalezen
+    'c.breakdown.a': "Na pasie awaryjnym, zaraz za zjazdem. Światła awaryjne są włączone.", // nieuw, nalezen
+    'c.truckload': "Sprawdź ładunek, zanim ruszysz", // nieuw, nalezen
+    'c.truckload.b': "Ładunek, który się przesuwa, może przewrócić ciężarówkę albo wypaść, gdy otworzysz drzwi. Zanim ruszysz, sprawdź, czy ładunek jest zabezpieczony: pasami, matami antypoślizgowymi albo oparty o ściany naczepy. Sprawdź jeszcze raz po pierwszych kilometrach i po każdym postoju, na którym coś ładowano albo rozładowywano. Nie masz pewności, czy dobrze trzyma? Zapytaj, zanim ruszysz, a nie w trasie. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.truckload.p': "Czy ładunek jest dobrze zabezpieczony?", // nieuw, nalezen
+    'c.truckload.s': "Magazyn załadował twoją naczepę. Widzisz, że palety z tyłu nie są przypięte pasami. Co robisz?", // nieuw, nalezen
+    'c.truckload.o1': "Najpierw je przypnij, potem jedź.", // nieuw, nalezen
+    'c.truckload.o2': "Jedź: to magazyn ładował.", // nieuw, nalezen
+    'c.truckload.o3': "Jedź powoli, będzie dobrze.", // nieuw, nalezen
+    'c.truckload.w': "Jesteś ostatnią osobą, która widzi ładunek przed drogą. Kilka minut mocowania to mniej pracy niż ładunek na drodze.", // nieuw, nalezen
+    'c.drivetimes': "Czas jazdy to przepis, nie życzenie", // nieuw, nalezen
+    'c.drivetimes.b': "Dla ciężarówek powyżej 3,5 tony europejskie przepisy mówią, jak długo możesz jechać. Po czterech i pół godzinach jazdy robisz przerwę co najmniej 45 minut. Tachograf zapisuje twoją jazdę i twój odpoczynek, razem z twoją kartą kierowcy. Firma musi planować twoje kursy tak, żeby dało się przestrzegać tych przepisów. Nigdy nie pozwól nikomu zmieniać tachografu i nigdy nie jedź na cudzej karcie. To ogólne informacje. W twojej sytuacji zapytaj związek zawodowy, Juridisch Loket albo FairWork.", // nieuw, nalezen
+    'c.drivetimes.p': "Teraz muszę najpierw zrobić przerwę.", // nieuw, nalezen
+    'c.drivetimes.s': "Planista dzwoni: „Jedź jeszcze tylko godzinę, wtedy będziesz na miejscu”. Masz za sobą cztery i pół godziny jazdy. Co robisz?", // nieuw, nalezen
+    'c.drivetimes.o1': "Najpierw zrób przerwę, potem jedź dalej.", // nieuw, nalezen
+    'c.drivetimes.o2': "Jedź dalej: to tylko godzina.", // nieuw, nalezen
+    'c.drivetimes.o3': "Wyjmij kartę i jedź dalej.", // nieuw, nalezen
+    'c.drivetimes.w': "Zmęczeni kierowcy powodują wypadki. Przerwa to przepis, a firma musi tak zaplanować twój kurs, żeby był na nią czas.", // nieuw, nalezen
+    'c.timeslot': "Wpisz to do listu przewozowego, zanim podpiszesz", // nieuw, nalezen
+    'c.timeslot.b': "W centrum dystrybucyjnym sprawdzają, co przywozisz. Czegoś brakuje albo coś jest uszkodzone? Wpisz to do listu przewozowego (vrachtbrief), zanim ktokolwiek podpisze, i poproś odbiorcę, żeby też to podpisał. Zrób zdjęcie, jeśli twoja firma na to pozwala. Bez wpisu trudno potem pokazać, że coś było nie tak. Spóźniasz się na swój slot? Zadzwoń do planisty, gdy tylko się o tym dowiesz. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.timeslot.p': "Wpisuję szkodę do listu przewozowego.", // nieuw, nalezen
+    'c.timeslot.s': "Przy rozładunku jedna paleta jest uszkodzona. Odbiorca mówi: „Po prostu podpisz, załatwimy to później”. Co robisz?", // nieuw, nalezen
+    'c.timeslot.o1': "Wpisz to do listu przewozowego, potem podpisz.", // nieuw, nalezen
+    'c.timeslot.o2': "Podpisz: oni to załatwią.", // nieuw, nalezen
+    'c.timeslot.o3': "Zabierz paletę z powrotem bez słowa.", // nieuw, nalezen
+    'c.timeslot.w': "Wpis w liście przewozowym pokazuje, co było nie tak przy dostawie. Bez niego trudno to potem pokazać.", // nieuw, nalezen
+    'c.breakdown': "Awaria: stań za barierą", // nieuw, nalezen
+    'c.breakdown.b': "Jeśli masz awarię, spróbuj dojechać na pas awaryjny albo na MOP. Włącz światła awaryjne i załóż kamizelkę odblaskową, zanim wysiądziesz. Wysiądź po stronie, gdzie nie ma ruchu, i czekaj za barierą ochronną, nie w ciężarówce ani obok niej. Wystaw trójkąt ostrzegawczy tylko wtedy, gdy możesz to zrobić bezpiecznie. Potem zadzwoń do planisty albo do pomocy drogowej. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.breakdown.p': "Mam awarię. Stoję na pasie awaryjnym.", // nieuw, nalezen
+    'c.breakdown.s': "Twoja ciężarówka staje na autostradzie. Jesteś na pasie awaryjnym. Co robisz?", // nieuw, nalezen
+    'c.breakdown.o1': "Włącz światła, załóż kamizelkę, czekaj za barierą.", // nieuw, nalezen
+    'c.breakdown.o2': "Zostań w kabinie i czekaj.", // nieuw, nalezen
+    'c.breakdown.o3': "Stań obok ciężarówki i dzwoń.", // nieuw, nalezen
+    'c.breakdown.w': "Samochód może uderzyć w pojazd na pasie awaryjnym. Za barierą jesteś z dala od niego.", // nieuw, nalezen
   },
 };
 

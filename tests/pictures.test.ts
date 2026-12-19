@@ -178,7 +178,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // 450 (19 December 2026): "Weer en werk" (u.weather), eight memory pictures and two moving-only words.
     // 467 (19 December 2026): "Straks en morgen" (u.future), 17 time and grammar words without a picture.
     // 469 (19 December 2026): "Op het land" (u.field): "het seizoen" and "de rustdag".
-    expect(abstract.length).toBe(469);
+    // 470 (19 December 2026): "Op de vrachtwagen" (u.truck): "de rijtijd".
+    expect(abstract.length).toBe(470);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -216,7 +217,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(223);
     // "Straks en morgen" (u.future, 19 December 2026): 17 more (228).
     // "Op het land" (u.field, 19 December 2026): 2 more (230).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(230);
+    // "Op de vrachtwagen" (u.truck, 19 December 2026): 1 more (231).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(231);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
       'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen', 'w.waaien', 'w.wegwaaien',

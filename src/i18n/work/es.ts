@@ -6370,6 +6370,88 @@ const t: CultureTranslation = {
     'c.season.o2': "No dices nada: la finca cuenta bien.", // nieuw, nalezen
     'c.season.o3': "Dejas de apuntarlo: no sirve de nada.", // nieuw, nalezen
     'c.season.w': "Tu propia lista muestra lo que hiciste. Los errores pasan, y con tu lista puedes pedir que los corrijan. Si no lo corrigen, pide ayuda.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'u.truck': "En el camión", // nieuw, nalezen
+    'l.truckload': "Sujetar la carga", // nieuw, nalezen
+    'w.oplegger': "el semirremolque (la parte larga de atrás de un camión grande)", // nieuw, nalezen
+    'w.lading': "la carga (todo lo que va en el camión)", // nieuw, nalezen
+    'w.laadklep': "la trampilla elevadora (la plataforma de atrás que sube y baja)", // nieuw, nalezen
+    'w.spanband': "la cincha de amarre (una cinta fuerte para sujetar la carga)", // nieuw, nalezen
+    'w.verschuiven': "desplazarse, moverse (salirse de su sitio)", // nieuw, nalezen
+    'w.antislipmat': "la alfombrilla antideslizante (una alfombrilla de goma para que la carga no resbale)", // nieuw, nalezen
+    's.truckload.1': "Sujeto la carga con cinchas de amarre.", // nieuw, nalezen
+    's.truckload.2': "La carga se ha movido. Paro un momento.", // nieuw, nalezen
+    's.truckload.3': "La trampilla elevadora no sube.", // nieuw, nalezen
+    'c.truckload.q': "¿Puedes salir ya?", // nieuw, nalezen
+    'c.truckload.a': "Todavía no. Primero reviso las cinchas.", // nieuw, nalezen
+    'l.drivetimes': "Tiempos de conducción y descanso", // nieuw, nalezen
+    'w.rijtijd': "el tiempo de conducción (las horas que puedes conducir)", // nieuw, nalezen
+    'w.tachograaf': "el tacógrafo (el aparato que registra tu conducción y tus descansos)", // nieuw, nalezen
+    'w.chauffeurskaart': "la tarjeta de conductor (tu propia tarjeta para el tacógrafo)", // nieuw, nalezen
+    'w.rustplaats': "el área de descanso (un sitio junto a la autopista para parar y descansar)", // nieuw, nalezen
+    'w.overnachten': "pasar la noche (dormir en otro sitio, no en casa)", // nieuw, nalezen
+    'w.rit': "el viaje (un trayecto de A a B)", // nieuw, nalezen
+    's.drivetimes.1': "Todavía tengo una hora de conducción.", // nieuw, nalezen
+    's.drivetimes.2': "Después de cuatro horas y media conduciendo, hago una pausa.", // nieuw, nalezen
+    's.drivetimes.3': "Meto mi tarjeta de conductor en el tacógrafo.", // nieuw, nalezen
+    'c.drivetimes.q': "¿Puedes hacer también este viaje?", // nieuw, nalezen
+    'c.drivetimes.a': "No, mi tiempo de conducción casi se ha acabado. Ahora tengo que descansar.", // nieuw, nalezen
+    'l.timeslot': "En el centro de distribución", // nieuw, nalezen
+    'w.tijdslot': "la franja horaria (la hora a la que te esperan)", // nieuw, nalezen
+    'w.wachttijd': "el tiempo de espera", // nieuw, nalezen
+    'w.afleveradres': "la dirección de entrega", // nieuw, nalezen
+    'w.portier': "el portero (la persona de la entrada que te deja pasar)", // nieuw, nalezen
+    'w.dockdeur': "la puerta del muelle (la puerta grande donde se carga o se descarga un camión)", // nieuw, nalezen
+    'w.palletruil': "el intercambio de palés (das palés vacíos a cambio de los llenos)", // nieuw, nalezen
+    's.timeslot.1': "Mi franja horaria es a las diez.", // nieuw, nalezen
+    's.timeslot.2': "¿En qué puerta del muelle tengo que descargar?", // nieuw, nalezen
+    's.timeslot.3': "Faltan dos palés. Lo apunto en la carta de porte.", // nieuw, nalezen
+    'c.timeslot.q': "Llega tarde. Su franja horaria era a las ocho.", // nieuw, nalezen
+    'c.timeslot.a': "Perdone, estaba en un atasco. ¿Todavía puedo descargar?", // nieuw, nalezen
+    'l.breakdown': "Una avería en la carretera", // nieuw, nalezen
+    'w.pech': "la avería (“ik heb pech”: mi vehículo ha dejado de funcionar)", // nieuw, nalezen
+    'w.alarmlichten': "las luces de emergencia (todos los intermitentes parpadean a la vez)", // nieuw, nalezen
+    'w.vluchtstrook': "el arcén (la franja al lado de la autopista)", // nieuw, nalezen
+    'w.vangrail': "el guardarraíl (la valla de metal a lo largo de la carretera)", // nieuw, nalezen
+    'w.gevarendriehoek': "el triángulo de emergencia (un triángulo rojo que pones detrás del vehículo)", // nieuw, nalezen
+    'w.takelwagen': "la grúa (se lleva un vehículo averiado)", // nieuw, nalezen
+    's.breakdown.1': "Tengo una avería en la autopista.", // nieuw, nalezen
+    's.breakdown.2': "Enciendo las luces de emergencia y me pongo el chaleco.", // nieuw, nalezen
+    's.breakdown.3': "Espero la grúa detrás del guardarraíl.", // nieuw, nalezen
+    'c.breakdown.q': "¿Dónde estás exactamente?", // nieuw, nalezen
+    'c.breakdown.a': "En el arcén, justo después de la salida. Las luces de emergencia están encendidas.", // nieuw, nalezen
+    'c.truckload': "Revisa la carga antes de salir", // nieuw, nalezen
+    'c.truckload.b': "Una carga que se mueve puede hacer volcar el camión, o caerse al abrir las puertas. Antes de salir, comprueba que la carga está bien sujeta: con cinchas de amarre, alfombrillas antideslizantes o contra las paredes del semirremolque. Vuelve a comprobarlo después de los primeros kilómetros, y después de cada parada donde se cargó o se descargó algo. ¿Tienes dudas de si está bien sujeta? Pregunta antes de salir, no en la carretera. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.truckload.p': "¿La carga está bien sujeta?", // nieuw, nalezen
+    'c.truckload.s': "El almacén ha cargado tu semirremolque. Ves que los palés de atrás no están sujetos con cinchas. ¿Qué haces?", // nieuw, nalezen
+    'c.truckload.o1': "Primero los sujetas con cinchas, y luego sales.", // nieuw, nalezen
+    'c.truckload.o2': "Sales: lo cargó el almacén.", // nieuw, nalezen
+    'c.truckload.o3': "Conduces despacio, no pasará nada.", // nieuw, nalezen
+    'c.truckload.w': "Eres la última persona que ve la carga antes de la carretera. Unos minutos con las cinchas son menos trabajo que una carga tirada en la carretera.", // nieuw, nalezen
+    'c.drivetimes': "Tu tiempo de conducción es una norma, no un deseo", // nieuw, nalezen
+    'c.drivetimes.b': "Para camiones de más de 3,5 toneladas, las normas europeas dicen cuánto tiempo puedes conducir. Después de cuatro horas y media conduciendo, haces una pausa de al menos 45 minutos. El tacógrafo registra tu conducción y tus descansos, con tu tarjeta de conductor. La empresa tiene que planificar tus viajes para que puedas cumplir estas normas. Nunca dejes que nadie cambie el tacógrafo, y nunca conduzcas con la tarjeta de otra persona. Es información general. Para tu situación: pregunta al sindicato, al Juridisch Loket o a FairWork.", // nieuw, nalezen
+    'c.drivetimes.p': "Ahora primero tengo que hacer mi pausa.", // nieuw, nalezen
+    'c.drivetimes.s': "El planificador llama: “Sigue una hora más, y ya has llegado.” Has conducido cuatro horas y media. ¿Qué haces?", // nieuw, nalezen
+    'c.drivetimes.o1': "Primero haces tu pausa, y luego sigues conduciendo.", // nieuw, nalezen
+    'c.drivetimes.o2': "Sigues conduciendo: solo es una hora.", // nieuw, nalezen
+    'c.drivetimes.o3': "Sacas tu tarjeta y sigues conduciendo.", // nieuw, nalezen
+    'c.drivetimes.w': "Los conductores cansados causan accidentes. La pausa es la norma, y la empresa tiene que planificar tu viaje para que puedas hacerla.", // nieuw, nalezen
+    'c.timeslot': "Apúntalo en la carta de porte antes de firmar", // nieuw, nalezen
+    'c.timeslot.b': "En el centro de distribución controlan lo que traes. ¿Falta algo o está dañado? Apúntalo en la carta de porte (vrachtbrief) antes de que alguien firme, y pide al receptor que también la firme. Haz una foto si tu empresa lo permite. Sin una nota, después es difícil demostrar que algo estaba mal. ¿Llegas tarde a tu franja horaria? Llama a tu planificador en cuanto lo sepas. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.timeslot.p': "Apunto el daño en la carta de porte.", // nieuw, nalezen
+    'c.timeslot.s': "Al descargar, un palé está roto. El receptor dice: “Firma ya, lo arreglamos después.” ¿Qué haces?", // nieuw, nalezen
+    'c.timeslot.o1': "Lo apuntas en la carta de porte, y luego firmas.", // nieuw, nalezen
+    'c.timeslot.o2': "Firmas: ya lo arreglarán.", // nieuw, nalezen
+    'c.timeslot.o3': "Te llevas el palé de vuelta sin decir nada.", // nieuw, nalezen
+    'c.timeslot.w': "Una nota en la carta de porte muestra qué estaba mal en la entrega. Sin ella, después es difícil demostrarlo.", // nieuw, nalezen
+    'c.breakdown': "Una avería: ponte detrás del guardarraíl", // nieuw, nalezen
+    'c.breakdown.b': "Si tienes una avería, intenta llegar al arcén o a un área de descanso. Enciende las luces de emergencia, y ponte el chaleco de alta visibilidad antes de bajar. Baja por el lado contrario al tráfico, y espera detrás del guardarraíl, no dentro del camión ni a su lado. Pon el triángulo de emergencia solo si puedes hacerlo sin peligro. Después llama a tu planificador o a la asistencia en carretera. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.breakdown.p': "Tengo una avería. Estoy en el arcén.", // nieuw, nalezen
+    'c.breakdown.s': "Tu camión se para en la autopista. Estás en el arcén. ¿Qué haces?", // nieuw, nalezen
+    'c.breakdown.o1': "Luces encendidas, chaleco puesto, esperas detrás del guardarraíl.", // nieuw, nalezen
+    'c.breakdown.o2': "Te quedas en la cabina y esperas.", // nieuw, nalezen
+    'c.breakdown.o3': "Te pones al lado del camión y llamas por teléfono.", // nieuw, nalezen
+    'c.breakdown.w': "Un coche puede chocar contra un vehículo en el arcén. Detrás del guardarraíl no te puede alcanzar.", // nieuw, nalezen
   },
 };
 

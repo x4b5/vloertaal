@@ -439,6 +439,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "Waxa lagu weydiiyay inta: tirada, iyo sababta ay u gaabis tahay.", // nieuw, nalezen
     'c.fieldbody.a.why': "Waxa lagu weydiiyay inaad is beddeshaan: haa, iyo sababta ay u caawinayso.", // nieuw, nalezen
     'c.season.a.why': "Waxa lagu weydiiyay sida loo tago: baabuurka yar, waqtiga iyo meesha.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "Waxa lagu weydiiyay inaad dhaqaaqi karto: weli maya, marka hore suumanka.", // nieuw, nalezen
+    'c.drivetimes.a.why': "Waxa lagu weydiiyay inaad wado safar kale: maya, waqtiga wadiddaadu wuu dhammaaday.", // nieuw, nalezen
+    'c.timeslot.a.why': "Waxa laguu sheegay inaad daahday: raalli-gelin, sababta, iyo su'aal.", // nieuw, nalezen
+    'c.breakdown.a.why': "Waxa lagu weydiiyay meesha aad joogto: meesha saxda ah, iyo nalalka.", // nieuw, nalezen
   },
 };
 export default t;

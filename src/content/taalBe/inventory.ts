@@ -434,6 +434,15 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.fieldbody': L('A', 'A', 'nakijken: de kniebeschermers, de blaar, afwisselen'),
     'l.season': L('A', 'B', 'stukloon en minimumloon → het barema van PC 145, en seizoenswerk als gelegenheidsarbeid; nakijken: het busje, de huisvesting'),
   } },
+  // Op de vrachtwagen (19 December 2026, the fourth own unit of Logistiek): the driving and rest
+  // times, the tachograph and the driver card are EU rules (Regulations 561/2006 and 165/2014), the
+  // same in Belgium; the other tips name no rule, right or amount. Flemish words to check.
+  'u.truck': { kind: 'A', lessons: {
+    'l.truckload': L('A', 'A', 'nakijken: de oplegger, de spanband ("de sjorband"), de antislipmat'),
+    'l.drivetimes': L('A', 'A', 'dezelfde Europese regels (Verordening 561/2006); alleen de slotregel; nakijken: de chauffeurskaart ("de bestuurderskaart"), de rustplaats ("de parking")'),
+    'l.timeslot': L('A', 'A', 'nakijken: het tijdslot, de dockdeur ("de laadkade"), de palletruil, de portier'),
+    'l.breakdown': L('A', 'A', 'nakijken: het hesje ("het fluohesje"), de vluchtstrook ("de pechstrook"), de takelwagen ("de takeldienst")'),
+  } },
   // Tegels, stuc en verf (20 November 2026): how the work is done, the same in Belgium. The tips
   // name no rule, right or amount. Flemish words to check, by a Flemish NT2 teacher.
   'u.afbouw': { kind: 'A', lessons: {

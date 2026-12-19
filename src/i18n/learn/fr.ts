@@ -442,6 +442,11 @@ const t: CultureTranslation = {
     'c.vegetables.a.why': "On te demande combien : le nombre, et pourquoi ça va lentement.", // nieuw, nalezen
     'c.fieldbody.a.why': "On te propose de vous relayer : oui, et pourquoi.", // nieuw, nalezen
     'c.season.a.why': "On te demande comment aller au champ : qui vient te chercher, quand et où.", // nieuw, nalezen
+    // "Op de vrachtwagen" (u.truck, 19 December 2026).
+    'c.truckload.a.why': "On te demande si tu peux partir : pas encore, d’abord les sangles.", // nieuw, nalezen
+    'c.drivetimes.a.why': "On te demande de faire encore un trajet : non, ton temps de conduite est fini.", // nieuw, nalezen
+    'c.timeslot.a.why': "On te dit que tu es en retard : pardon, la raison, et une question.", // nieuw, nalezen
+    'c.breakdown.a.why': "On te demande où tu es : l’endroit exact, et les feux de détresse.", // nieuw, nalezen
   },
 };
 
