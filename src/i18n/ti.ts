@@ -168,6 +168,11 @@ const lang: HelpLanguageSource = {
     remindTitle: 'መዓልታዊ ኣዘኻኽረኒ',
     remindEvent: 'ግዜ ንሆላንድኛ (10 ደቓይቕ)',
     remindHint: { m: 'ካሌንደር ተሌፎንካ የዘኻኽረካ። ናባና ዝለኣኽ ነገር የለን።', f: 'ካሌንደር ተሌፎንኪ የዘኻኽረኪ። ናባና ዝለኣኽ ነገር የለን።', x: 'ካሌንደር ተሌፎንኩም የዘኻኽረኩም። ናባና ዝለኣኽ ነገር የለን።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    calTitle: { m: 'ኣብ ካሌንደርካ ኣእትዎ', f: 'ኣብ ካሌንደርኪ ኣእትውዮ', x: 'ኣብ ካሌንደርኩም ኣእትውዎ' }, // nieuw, nalezen
+    calStep1: 'ካሌንደር ይኽፈት', // nieuw, nalezen
+    calStep2: { m: 'Save ጠውቕ', f: 'Save ጠውቒ', x: 'Save ጠውቑ' }, // nieuw, nalezen
+    calStep3: { m: 'ናብ Vloertaal ተመለስ', f: 'ናብ Vloertaal ተመለሲ', x: 'ናብ Vloertaal ተመለሱ' }, // nieuw, nalezen
+    calOpen: { m: 'ካሌንደረይ ክፈት', f: 'ካሌንደረይ ክፈቲ', x: 'ካሌንደረይ ክፈቱ' }, // nieuw, nalezen
     remindBefore: 'ቅድሚ ስራሕ',
     remindAfter: 'ድሕሪ ስራሕ',
     remindOwn: 'ካልእ ሰዓት',

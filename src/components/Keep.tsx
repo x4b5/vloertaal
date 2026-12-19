@@ -465,6 +465,37 @@ export const remindAddedKey = (): 'remindAdded' | 'remindHint' => (isAndroid() ?
 /** After Stop: open the cancel file, or on Android delete it in Google Calendar (the app cannot). */
 export const remindStoppedKey = (): 'remindStopped' | 'remindStoppedAndroid' => (isAndroid() ? 'remindStoppedAndroid' : 'remindStopped');
 
+/** Google Calendar's Save button, drawn: a tick (its word is in the phone's own language). */
+function SaveGlyph() {
+  return <span className="cal-save" aria-hidden><CheckIcon size={22} /></span>;
+}
+
+/**
+ * Android, before the jump to Google Calendar's page (UX report R5, C-a): what happens there,
+ * as three pictured steps like the iPhone's home-screen steps: "Je agenda gaat open", "Tik op
+ * Opslaan", "Kom terug naar Vloertaal". Then the one button that opens the calendar (`onOpen`:
+ * called inside the tap, so the phone lets the new page open). The time it will remind at, on top.
+ */
+export function CalendarSteps({ time, lang, onOpen }: { time: string; lang?: HelpLanguage; onOpen: () => void }) {
+  return (
+    <>
+      <ol className="ios-steps keep3-ios cal-steps" dir={lang?.dir === 'rtl' ? 'rtl' : undefined}>
+        <li><span className="ios-num" aria-hidden>1</span><span className="ios-pic"><CalendarGlyph /></span><NlPair nlFirst nl="Agenda" nlClass="ios-nl" className="ios-gloss" text={ui('calStep1', lang)} /></li>
+        <li><span className="ios-num" aria-hidden>2</span><span className="ios-pic"><SaveGlyph /></span><NlPair nlFirst nl="Opslaan" nlClass="ios-nl" className="ios-gloss" text={ui('calStep2', lang)} /></li>
+        <li><span className="ios-num" aria-hidden>3</span><span className="ios-pic"><LogoMark size={30} /></span><NlPair nlFirst nl="Terug" nlClass="ios-nl" className="ios-gloss" text={ui('calStep3', lang)} /></li>
+      </ol>
+      <div className="keep3-actions">
+        <button type="button" className="btn btn-primary keep3-btn keep-open-cal" onClick={onOpen} dir={lang?.dir === 'rtl' ? 'rtl' : undefined}>
+          <span className="keep3-time" dir="ltr">{time}</span>
+          <span className="keep3-btn-text">
+            <NlPair nl="Open mijn agenda" nlClass="keep3-btn-nl" dir="ltr" className="keep3-btn-gloss" text={ui('calOpen', lang)} />
+          </span>
+        </button>
+      </div>
+    </>
+  );
+}
+
 /** "Stop de herinnering": a file that cancels that one event (`time`: its last time). */
 export function stopReminder(time: string, lang?: HelpLanguage) {
   // Android: the event came from Google Calendar's own page (no UID), so a cancel file cannot
@@ -500,6 +531,7 @@ function KeepTitle({ nl, text, lang }: { nl: string; text: ReturnType<typeof ui>
  * small page at a time, at most 3 choices each:
  *  ask: [Yes, after work · 18:00] [Other time] [No thanks];
  *  times: 07:00 / 12:00 / "Kies zelf" with the phone's time field (a time adds it);
+ *  calendar (Android): what happens in Google Calendar, then "Open mijn agenda" adds it;
  *  install (only when the phone can): [Add to home screen] [Later];
  *  added: "Open the file to add it" and Continue (when there is no install page).
  * `head`: on the question page in Bram's place (after the first lesson: the first day's streak,
@@ -514,15 +546,23 @@ export function KeepFlow({ lang, onDone, start, head }: {
 }) {
   const way = useInstallWay();
   const [step, setStep] = useState<KeepStep>(start?.step ?? 'ask');
-  const [added, setAdded] = useState<string | null>(start?.added ?? null);
+  const [added, setAdded] = useState<string | null>(start?.step === 'calendar' ? null : start?.added ?? null);
   const guard = useGuard(step);
   const rtl = lang?.dir === 'rtl';
+  // Android: a time first shows what happens in Google Calendar (the 'calendar' page); the
+  // calendar opens from that page's button. Elsewhere the time adds it at once (a .ics file).
+  const [viaCalendar] = useState(isAndroid);
+  const [pending, setPending] = useState<string | null>(start?.step === 'calendar' ? start.added ?? REMIND_DEFAULT.time : null);
+  const [from, setFrom] = useState<KeepStep>('ask');
   const go = (action: KeepAction) => {
-    const next = keepNext(step, action, Boolean(way));
+    const next = keepNext(step, action, Boolean(way), viaCalendar);
     if (next === 'done') onDone();
     else { setStep(next); window.scrollTo(0, 0); }
   };
-  const remind = (time: string, action: KeepAction) => { addReminder(time, lang); setAdded(time); go(action); };
+  const remind = (time: string, action: KeepAction) => {
+    if (viaCalendar) { setPending(time); setFrom(step); go(action); return; }
+    addReminder(time, lang); setAdded(time); go(action);
+  };
   const [short] = useState(() => typeof window !== 'undefined' && window.innerHeight < 720);
   // Each page comes in the place of the button that was tapped: the focus goes to its title.
   const root = useRef<HTMLDivElement>(null);
@@ -592,6 +632,16 @@ export function KeepFlow({ lang, onDone, start, head }: {
             <OwnTime lang={lang} onTime={(time) => remind(time, 'time')} />
           </li>
         </ul>
+      </>
+    );
+  } else if (step === 'calendar' && pending) {
+    body = (
+      <>
+        {/* Back to the page the time was chosen on (fixed chrome). */}
+        <ChromeHead lang={lang} onBack={guard(() => { setStep(from); window.scrollTo(0, 0); })} />
+        <KeepTitle nl="Zet het in je agenda" text={ui('calTitle', lang)} lang={lang} />
+        <ModeSay text={ui('calTitle', lang).help} lang={lang} auto wrap="say-title" />
+        <CalendarSteps time={pending} lang={lang} onOpen={guard(() => { addReminder(pending, lang); setAdded(pending); go('next'); })} />
       </>
     );
   } else if (step === 'install') {

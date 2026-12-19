@@ -167,6 +167,11 @@ const lang: HelpLanguageSource = {
     remindTitle: 'ذكّرني كل يوم',
     remindEvent: 'وقت الهولندية (10 دقائق)',
     remindHint: 'تقويم هاتفك يذكّرك. لا يُرسل إلينا أي شيء.',
+    calTitle: { m: 'ضعه في تقويمك', f: 'ضعيه في تقويمك', x: 'إضافته إلى تقويمك' }, // nieuw, nalezen
+    calStep1: 'يُفتح التقويم', // nieuw, nalezen
+    calStep2: { m: 'اضغط على حفظ', f: 'اضغطي على حفظ', x: 'الضغط على حفظ' }, // nieuw, nalezen
+    calStep3: { m: 'ارجع إلى Vloertaal', f: 'ارجعي إلى Vloertaal', x: 'الرجوع إلى Vloertaal' }, // nieuw, nalezen
+    calOpen: { m: 'افتح تقويمي', f: 'افتحي تقويمي', x: 'فتح تقويمي' }, // nieuw, nalezen
     remindBefore: 'قبل العمل',
     remindAfter: 'بعد العمل',
     remindOwn: 'وقت آخر',

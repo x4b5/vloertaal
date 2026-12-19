@@ -52,7 +52,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   pocket: { groep: 'na de les', naam: 'Spiekkaartje', wat: 'De vijf handigste zinnen van een onderwerp.', via: 'Certificaat behaald.' },
   colleague: { groep: 'na de les', naam: 'Voor je collega', wat: 'Een kaart om aan een collega te laten zien.', via: 'Het eerste certificaat, of Hulp.' },
   streak: { groep: 'na de les', naam: 'Dagen op rij', wat: 'De reeks ging omhoog. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?".', via: 'Na de eerste les van de dag.' },
-  keep: { groep: 'na de les', naam: 'Zo blijf je oefenen', wat: 'Het aanbod van een herinnering en de app op het beginscherm.', via: 'Eén keer, na een les.' },
+  keep: { groep: 'na de les', naam: 'Zo blijf je oefenen', wat: 'Het aanbod van een herinnering en de app op het beginscherm. Op Android eerst drie plaatjes voor de agenda: hij gaat open, tik op Opslaan, kom terug.', via: 'Eén keer, na een les.' },
 
   words: { groep: 'hulp', naam: 'Hulp', wat: 'Het begin van het tabblad Hulp. In Werkregels: "Wie bel je?".', via: 'Het tabblad Hulp.' },
   phrasebook: { groep: 'hulp', naam: 'Noodzinnen', wat: 'Zinnen voor als het misgaat.', via: 'Hulp, of de uitslag van de eerste les.' },

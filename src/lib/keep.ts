@@ -7,9 +7,12 @@
  *  2. Only when the phone can add the app: [Add to home screen] [Later].
  * When there is no install page, a "Yes" ends on a short "added" page with Continue, so the
  * learner sees it worked after the calendar opened.
+ * On Android a time first leads to the 'calendar' page: three pictured steps ("Je agenda gaat open",
+ * "Tik op Opslaan", "Kom terug naar Vloertaal") and the button that opens Google Calendar's page;
+ * the jump to another app is no surprise then (UX report R5, C-a).
  */
 
-export type KeepStep = 'ask' | 'times' | 'install' | 'added' | 'done';
+export type KeepStep = 'ask' | 'times' | 'calendar' | 'install' | 'added' | 'done';
 export type KeepAction = 'yes' | 'other' | 'no' | 'time' | 'next';
 
 /** "Yes": after work. */
@@ -33,16 +36,20 @@ export function ownTime(value: string): string | null {
   return h < 24 && min < 60 ? `${m[1]}:${m[2]}` : null;
 }
 
-/** The next page of the flow; `canInstall`: the phone can add the app to its home screen. */
-export function keepNext(step: KeepStep, action: KeepAction, canInstall: boolean): KeepStep {
+/** The next page of the flow; `canInstall`: the phone can add the app to its home screen;
+ *  `viaCalendar`: a chosen time first shows the calendar steps (Android, Google Calendar's page). */
+export function keepNext(step: KeepStep, action: KeepAction, canInstall: boolean, viaCalendar = false): KeepStep {
+  const afterTime: KeepStep = viaCalendar ? 'calendar' : canInstall ? 'install' : 'added';
   switch (step) {
     case 'ask':
       if (action === 'other') return 'times';
-      if (action === 'yes') return canInstall ? 'install' : 'added';
+      if (action === 'yes') return afterTime;
       return canInstall ? 'install' : 'done';
     case 'times':
-      if (action === 'time') return canInstall ? 'install' : 'added';
+      if (action === 'time') return afterTime;
       return canInstall ? 'install' : 'done';
+    case 'calendar':
+      return canInstall ? 'install' : 'added';
     default:
       return 'done';
   }

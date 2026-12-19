@@ -166,7 +166,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | **Spiekkaartje** | De vijf handigste zinnen van een onderwerp. | Certificaat behaald. |
 | **Voor je collega** | Een kaart om aan een collega te laten zien. | Het eerste certificaat, of Hulp. |
 | **Dagen op rij** | De reeks ging omhoog. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?". | Na de eerste les van de dag. |
-| **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm. | Eén keer, na een les. |
+| **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm. Op Android eerst drie plaatjes voor de agenda: hij gaat open, tik op Opslaan, kom terug. | Eén keer, na een les. |
 
 ### Hulp
 

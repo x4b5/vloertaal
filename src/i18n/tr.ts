@@ -167,6 +167,11 @@ const lang: HelpLanguageSource = {
     remindTitle: 'Bana her gün hatırlat',
     remindEvent: 'Hollandaca zamanı (10 dakika)',
     remindHint: 'Telefonunun takvimi sana hatırlatır. Bize hiçbir şey gönderilmez.',
+    calTitle: 'Takvimine ekle', // nieuw, nalezen
+    calStep1: 'Takvim açılır', // nieuw, nalezen
+    calStep2: 'Kaydet’e dokun', // nieuw, nalezen
+    calStep3: 'Vloertaal’a geri dön', // nieuw, nalezen
+    calOpen: 'Takvimimi aç', // nieuw, nalezen
     remindBefore: 'İşten önce',
     remindAfter: 'İşten sonra',
     remindOwn: 'Başka saat',
