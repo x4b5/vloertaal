@@ -167,6 +167,11 @@ const lang: HelpLanguageSource = {
     remindTitle: 'هر روز به من یادآوری کنید',
     remindEvent: 'وقت تمرین هلندی (10 دقیقه)', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     remindHint: 'تقویم گوشی به شما یادآوری می‌کند. چیزی برای ما فرستاده نمی‌شود.',
+    calTitle: 'آن را در تقویم خود بگذارید', // nieuw, nalezen
+    calStep1: 'تقویم باز می‌شود', // nieuw, nalezen
+    calStep2: 'روی «ذخیره» بزنید', // nieuw, nalezen
+    calStep3: 'به Vloertaal برگردید', // nieuw, nalezen
+    calOpen: 'باز کردن تقویم من', // nieuw, nalezen
     remindBefore: 'قبل از کار',
     remindAfter: 'بعد از کار',
     remindOwn: 'زمان دیگر',

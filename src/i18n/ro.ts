@@ -167,6 +167,11 @@ const lang: HelpLanguageSource = {
     remindTitle: 'Amintește-mi în fiecare zi',
     remindEvent: 'E timpul pentru olandeză (10 minute)',
     remindHint: 'Calendarul telefonului îți amintește. Nu ni se trimite nimic.',
+    calTitle: 'Pune-l în calendar', // nieuw, nalezen
+    calStep1: 'Se deschide calendarul', // nieuw, nalezen
+    calStep2: 'Atinge Salvează', // nieuw, nalezen
+    calStep3: 'Revino în Vloertaal', // nieuw, nalezen
+    calOpen: 'Deschide calendarul meu', // nieuw, nalezen
     remindBefore: 'Înainte de lucru',
     remindAfter: 'După lucru',
     remindOwn: 'Altă oră',

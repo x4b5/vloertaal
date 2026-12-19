@@ -167,6 +167,11 @@ const lang: HelpLanguageSource = {
     remindTitle: 'هر روز به من یادآوری کن',
     remindEvent: 'وقت هالندی (10 دقیقه)',
     remindHint: 'تقویم تیلفون به شما یادآوری می‌کند. هیچ چیز برای ما فرستاده نمی‌شود.',
+    calTitle: 'آن را در تقویم خود بگذارید', // nieuw, nalezen
+    calStep1: 'تقویم باز می‌شود', // nieuw, nalezen
+    calStep2: 'روی «ذخیره» (Save) بزنید', // nieuw, nalezen
+    calStep3: 'دوباره به Vloertaal بیایید', // nieuw, nalezen
+    calOpen: 'تقویم مرا باز کن', // nieuw, nalezen
     remindBefore: 'پیش از کار',
     remindAfter: 'بعد از کار',
     remindOwn: 'وقت دیگر',

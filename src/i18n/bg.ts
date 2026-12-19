@@ -167,6 +167,11 @@ const lang: HelpLanguageSource = {
     remindTitle: 'Напомняй ми всеки ден',
     remindEvent: 'Време за нидерландски (10 минути)',
     remindHint: 'Календарът на телефона ти напомня. Нищо не се изпраща до нас.',
+    calTitle: 'Запиши го в календара си', // nieuw, nalezen
+    calStep1: 'Календарът се отваря', // nieuw, nalezen
+    calStep2: 'Докосни „Запази“', // nieuw, nalezen
+    calStep3: 'Върни се във Vloertaal', // nieuw, nalezen
+    calOpen: 'Отвори календара ми', // nieuw, nalezen
     remindBefore: 'Преди работа',
     remindAfter: 'След работа',
     remindOwn: 'Друг час',

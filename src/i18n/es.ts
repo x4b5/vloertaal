@@ -167,6 +167,11 @@ const lang: HelpLanguageSource = {
     remindTitle: 'Recuérdamelo cada día',
     remindEvent: 'Hora de tu neerlandés (10 minutos)',
     remindHint: 'El calendario de tu teléfono te lo recuerda. No nos llega nada.',
+    calTitle: 'Ponlo en tu calendario', // nieuw, nalezen
+    calStep1: 'Se abre tu calendario', // nieuw, nalezen
+    calStep2: 'Toca Guardar', // nieuw, nalezen
+    calStep3: 'Vuelve a Vloertaal', // nieuw, nalezen
+    calOpen: 'Abrir mi calendario', // nieuw, nalezen
     remindBefore: 'Antes del trabajo',
     remindAfter: 'Después del trabajo',
     remindOwn: 'Otra hora',

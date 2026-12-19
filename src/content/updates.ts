@@ -23,6 +23,7 @@ export const UPDATES: Update[] = [
       'Staat "Voorlezen" aan? Dan leest de app ook buiten de les voor: bij "Waar werk je?", "In welk land?", de herinnering, "Gelukt?" en "Probeer het vandaag op je werk". Elk antwoord heeft een eigen voorleesknop.',
       'Kom je terug na een pauze? Dan zegt Bram "Welkom terug!" en zie je hoeveel woorden je al geleerd hebt. Eerder stond er "Je reeks is gestopt".',
       'Een les die je halverwege stopt, kun je nu een week lang afmaken (was twee dagen).',
+      'Zet je de herinnering in je agenda op een Android-telefoon? Dan zie je eerst wat er gebeurt: je agenda gaat open, je tikt op Opslaan en je komt terug naar Vloertaal. Daarna tik je op "Open mijn agenda".',
       'Werk je via een uitzendbureau? Vanaf 2027 moet elk uitzendbureau een toelating aanvragen. Vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft. Dat staat nu in de tip over uitzendwerk en in Werkregels.',
       'Spreek je al wat Nederlands? Kies bij de start "Ik spreek al wat Nederlands" (onder de lijst met talen). Daarna vraagt de app hoe goed je Nederlands spreekt. "Een beetje" of "Goed" opent Werkregels. "Nog niet" brengt je terug naar de talen: voor de taalcursus kies je een taal voor de uitleg.',
       'Na twee lessen van het eerste onderwerp zie je ook je eigen werk, zoals Zorg of Bouw. Je kunt daar meteen mee beginnen.',

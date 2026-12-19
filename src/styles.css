@@ -4323,6 +4323,9 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* The time asked for, not confirmed: no green "done" (the app cannot know it is in the calendar). */
 .keep3-asked { color: var(--ink); }
 .keep3-ios { width: 100%; max-width: 420px; margin-top: 10px; }
+/* Android's calendar steps (CalendarSteps): Google Calendar's Save button as a dark pill with a tick. */
+.cal-save { display: grid; place-items: center; width: 40px; height: 26px; border-radius: 999px; background: var(--ink); color: var(--card); }
+.cal-steps + .keep3-actions .keep3-btn-text .bi { align-items: flex-start; }
 .keep3-logo { margin-top: 6px; }
 @media (max-height: 700px) {
   .keep3-page { padding-top: 12px; gap: 6px; }

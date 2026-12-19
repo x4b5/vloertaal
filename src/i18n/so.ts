@@ -167,6 +167,11 @@ const lang: HelpLanguageSource = {
     remindTitle: "I xusuusi maalin kasta", // nieuw, nalezen // nagelezen AI 28 nov
     remindEvent: "Waa waqtigii Af-Holandiiskaaga (10 daqiiqo)", // nieuw, nalezen // nagelezen AI 28 nov
     remindHint: "Kalandarka taleefankaaga ayaa ku xusuusinaya. Waxba nalooma soo diro.", // nieuw, nalezen // nagelezen AI 28 nov
+    calTitle: 'Ku dar kalandarkaaga', // nieuw, nalezen
+    calStep1: 'Kalandarku wuu furmayaa', // nieuw, nalezen
+    calStep2: 'Riix “Save” (Kaydi)', // nieuw, nalezen
+    calStep3: 'Ku soo laabo Vloertaal', // nieuw, nalezen
+    calOpen: 'Fur kalandarkayga', // nieuw, nalezen
     remindBefore: "Shaqada ka hor", // nieuw, nalezen // nagelezen AI 28 nov
     remindAfter: "Shaqada ka dib", // nieuw, nalezen // nagelezen AI 28 nov
     remindOwn: "Waqti kale", // nieuw, nalezen // nagelezen AI 28 nov

@@ -16,7 +16,7 @@ import { applyEnglish, setWantsEnglish, wantsEnglish } from '../lib/english';
 import { installWay } from '../lib/install';
 import { offlineAuto, offlineSupported } from '../lib/offline';
 import type { Country, Progress, ThemeChoice } from '../lib/progress';
-import { REMINDER_TIMES, reminderTapAdds, reminderTime } from '../lib/reminder';
+import { REMINDER_TIMES, isAndroid, reminderTapAdds, reminderTime } from '../lib/reminder';
 import {
   settingsDepth, settingsRows, SETTINGS_LIST_PAGES, voiceChoiceOf, voiceRefs,
   type SettingsList, type SettingsPage, type VoiceChoice,
@@ -51,7 +51,7 @@ import {
 import { HelpSay } from './HelpSay';
 import { readEasyOptions } from './ReadEasy';
 import { readAloudOn } from '../lib/readAloud';
-import { BackupCard, ClockGlyph, InstallCard, OwnTime, addReminder, remindAddedKey, remindStoppedKey, stopReminder } from './Keep';
+import { BackupCard, CalendarSteps, ClockGlyph, InstallCard, OwnTime, addReminder, remindAddedKey, remindStoppedKey, stopReminder } from './Keep';
 import { DownloadIcon, OfflineSettingCard } from './Offline';
 import { LogoMark } from './Logo';
 import { LanguagePicker } from './Screens';
@@ -779,20 +779,32 @@ export function Settings({
 /**
  * "Remind me every day": before work, after work and "Kies zelf" (the phone's own time field, for
  * night and shift work; G4 r5: 3 tappables). A tap or a chosen time puts that daily reminder in the
- * phone's calendar, shows "added" a moment and leads back. The time already in the calendar carries
+ * phone's calendar, shows "added" a moment and leads back (on Android first the calendar steps,
+ * CalendarSteps, whose button opens Google Calendar's page). The time already in the calendar carries
  * the check, and choosing it again only leads back (no second, identical reminder).
  */
 const SETTINGS_TIMES = REMINDER_TIMES;
 function ReminderTimes({ lang, onDone }: { lang?: HelpLanguage; onDone: (added: boolean) => void }) {
   const [current] = useState<string | null>(reminderTime);
   const [saved, setSaved] = useState<string | null>(null);
+  // Android: first what happens in Google Calendar (CalendarSteps); its button adds it.
+  const [pending, setPending] = useState<string | null>(null);
   const add = (time: string) => {
     if (saved) return; // already on its way back
     const adds = reminderTapAdds(time, current);
+    if (adds && isAndroid()) { setPending(time); return; }
     if (adds) addReminder(time, lang);
     setSaved(time);
     onDone(adds);
   };
+  if (pending) {
+    return (
+      <>
+        <p className="max3-hint max3-hint-top"><Bi text={ui('calTitle', lang)} /></p>
+        <CalendarSteps time={pending} lang={lang} onOpen={() => { if (saved) return; addReminder(pending, lang); setSaved(pending); onDone(true); }} />
+      </>
+    );
+  }
   const shown = saved ?? current;
   const own = shown && !SETTINGS_TIMES.some((t) => t.time === shown) ? shown : null;
   return (
