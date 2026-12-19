@@ -54,6 +54,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   streak: { groep: 'na de les', naam: 'Dagen op rij', wat: 'De reeks ging omhoog. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?".', via: 'Na de eerste les van de dag.' },
   keep: { groep: 'na de les', naam: 'Zo blijf je oefenen', wat: 'Het aanbod van een herinnering en de app op het beginscherm.', via: 'Eén keer, na een les.' },
 
+  mywords: { groep: 'leren', naam: 'Mijn woorden', wat: 'De woorden van je lessen per onderwerp: plaatje, betekenis, het woord met luidspreker, en een rondje voor nieuw, bijna of zeker (het vakje in Herhaal vandaag). Alleen lezen.', via: 'Een tik op "N woorden" bovenaan de startpagina (taalcursus).' },
   words: { groep: 'hulp', naam: 'Hulp', wat: 'Het begin van het tabblad Hulp. In Werkregels: "Wie bel je?".', via: 'Het tabblad Hulp.' },
   phrasebook: { groep: 'hulp', naam: 'Noodzinnen', wat: 'Zinnen voor als het misgaat.', via: 'Hulp, of de uitslag van de eerste les.' },
   tips: { groep: 'hulp', naam: 'Werkvloer-tips', wat: 'Hoe het hier gaat op het werk, en je rechten.', via: 'Hulp.' },

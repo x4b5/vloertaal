@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'Dein Fortschritt ist wieder da.',
     backupNothingNew: 'Nichts Neues: Das war schon auf deinem Handy.',
     cancel: 'Abbrechen',
+    myWordsTitle: 'Meine Wörter', // nieuw, nalezen
+    myWordsEmpty: 'Nach deiner ersten Lektion stehen hier deine Wörter.', // nieuw, nalezen
+    wordNew: 'Neu', // nieuw, nalezen
+    wordAlmost: 'Fast', // nieuw, nalezen
+    wordSure: 'Sicher', // nieuw, nalezen
     remindTitle: 'Erinnere mich jeden Tag',
     remindEvent: 'Zeit für dein Niederländisch (10 Minuten)',
     remindHint: 'Der Kalender auf deinem Handy erinnert dich. Nichts wird an uns geschickt.',

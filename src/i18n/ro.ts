@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'Progresul tău a fost recuperat.',
     backupNothingNew: 'Nimic nou: asta era deja pe telefonul tău.',
     cancel: 'Anulează',
+    myWordsTitle: 'Cuvintele mele', // nieuw, nalezen
+    myWordsEmpty: 'După prima lecție, cuvintele tale sunt aici.', // nieuw, nalezen
+    wordNew: 'Noi', // nieuw, nalezen
+    wordAlmost: 'Aproape', // nieuw, nalezen
+    wordSure: 'Sigure', // nieuw, nalezen
     remindTitle: 'Amintește-mi în fiecare zi',
     remindEvent: 'E timpul pentru olandeză (10 minute)',
     remindHint: 'Calendarul telefonului îți amintește. Nu ni se trimite nimic.',
