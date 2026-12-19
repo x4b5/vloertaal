@@ -201,7 +201,7 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
     // A tap while held never goes on: it returns before next() and check().
     expect(src).toMatch(/if \(held\) \{[^}]*tip-speak-hand[^}]*return;\s*\}/);
     // While held: all grey until this card's "Zeg het hardop" is done, then filling in GO_DELAY_MS.
-    expect(src).toContain('{held && <GoFill ms={GO_HOLD_MAX_MS} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}');
+    expect(src).toContain('{held && <GoFill ms={goHoldMaxMs(holdId)} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}');
     // Each card that shows "Zeg het hardop" tells the player when it is done (its bar is full).
     expect(src).toMatch(/<IntroCard [^>]*onSayDone=\{onSayDone\}/);
     expect(src).toMatch(/<TipCard [^>]*onSayDone=\{onSayDone\}/);

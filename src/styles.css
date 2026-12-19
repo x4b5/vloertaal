@@ -6231,3 +6231,38 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .welcome-back .welcome-title { font-size: 1.6rem; margin-top: 10px; }
 .welcome-line { display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 6px auto 14px; max-width: 30rem; text-align: center; font-size: 1.1rem; line-height: 1.4; }
 .welcome-line-nl { font-size: 0.95rem; color: var(--muted); }
+
+/* "Tijd per woord" (src/components/WordTimeSetting.tsx, the owner, 19 December 2026): a slider of
+   five steps, the four parts of a word's card as a bar (each as wide as it takes), and "Probeer het". */
+.wt { display: flex; flex-direction: column; gap: 10px; }
+.wt-slider { display: flex; align-items: center; gap: 12px; width: min(100%, 24rem); margin: 6px auto 0; color: var(--ink-2); }
+.wt-slider input[type='range'] {
+  flex: 1; min-width: 0; height: 44px; margin: 0; background: none; cursor: pointer;
+  -webkit-appearance: none; appearance: none; touch-action: none;
+}
+.wt-slider input[type='range']::-webkit-slider-runnable-track { height: 10px; border-radius: 5px; background: repeating-linear-gradient(to right, var(--line) 0 calc(25% - 3px), transparent calc(25% - 3px) 25%); }
+.wt-slider input[type='range']::-moz-range-track { height: 10px; border-radius: 5px; background: var(--line); }
+.wt-slider input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none; width: 34px; height: 34px; margin-top: -12px;
+  border-radius: 50%; background: var(--blue); border: 3px solid var(--card); box-shadow: 0 1px 3px rgb(0 0 0 / 0.3);
+}
+.wt-slider input[type='range']::-moz-range-thumb { width: 30px; height: 30px; border-radius: 50%; background: var(--blue); border: 3px solid var(--card); box-shadow: 0 1px 3px rgb(0 0 0 / 0.3); }
+.wt-slider input[type='range']:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 8px; }
+.wt-now { margin: 0; text-align: center; font-size: 1.15rem; }
+.wt-now .wt-now-nl { display: block; font-weight: 700; font-size: 1.3rem; }
+.wt-bar { display: flex; gap: 3px; height: 34px; margin: 6px 0 0; }
+.wt-seg { display: flex; align-items: center; justify-content: center; min-width: 26px; border-radius: 8px; transition: flex-grow 0.25s ease; }
+.wt-seg-see, .wt-part-see .wt-dot { background: var(--concrete); color: var(--ink); border: 2px solid var(--line); }
+.wt-seg-hear, .wt-seg-again, .wt-part-hear .wt-dot, .wt-part-again .wt-dot { background: var(--blue); color: var(--on-blue); }
+.wt-seg-say, .wt-part-say .wt-dot { background: var(--yellow); color: var(--on-yellow); }
+.wt-parts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.wt-part { display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 10px; }
+.wt-dot { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; box-sizing: border-box; }
+.wt-part-name { display: flex; flex-direction: column; min-width: 0; }
+.wt-part-nl { display: block; font-size: 0.9rem; color: var(--muted); }
+.wt-part-s { font-weight: 600; font-variant-numeric: tabular-nums; }
+.wt-total { margin: 0; text-align: end; font-weight: 700; color: var(--ink-2); }
+.wt-try { align-self: center; margin-top: 4px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.wt-try .wt-try-help { font-size: 0.9rem; font-weight: 500; }
+.wt-demo { margin-top: 6px; }
+@media (prefers-reduced-motion: reduce) { .wt-seg { transition: none; } }

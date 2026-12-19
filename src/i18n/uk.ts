@@ -471,6 +471,18 @@ const lang: HelpLanguageSource = {
     feelBad: 'Погано', // nieuw, nalezen // nagelezen AI 28 nov
     feelThanks: 'Дякуємо! Це допомагає нам зробити Vloertaal кращим.', // nieuw, nalezen // nagelezen AI 28 nov
     tempoFasterHint: 'Вчитися швидше: менше пояснень у нових уроках і нідерландська у звичайному темпі.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordTime: 'Час на слово', // nieuw, nalezen
+    wordTimeHint: 'Для нового слова: скільки часу, щоб подивитися, послухати й сказати його самостійно?', // nieuw, nalezen
+    wordTimeLots: 'Багато часу', // nieuw, nalezen
+    wordTimeMore: 'Більше часу', // nieuw, nalezen
+    wordTimeLess: 'Менше часу', // nieuw, nalezen
+    wordTimeLittle: 'Мало часу', // nieuw, nalezen
+    wordTimeSee: 'Слово з’являється', // nieuw, nalezen
+    wordTimeHear: 'Голос його каже', // nieuw, nalezen
+    wordTimeSay: 'Ти його кажеш', // nieuw, nalezen
+    wordTimeHearAgain: 'Голос каже його ще раз', // nieuw, nalezen
+    wordTimeTry: 'Спробуй', // nieuw, nalezen
+    wordTimeVoice: 'Як швидко говорить голос, вибираєш у «Темп».', // nieuw, nalezen
     samenTitle: 'Вправляйтеся разом', // nieuw, nalezen // nagelezen AI 28 nov
     samenRowHint: 'Двоє людей, один телефон', // nieuw, nalezen // nagelezen AI 28 nov
     samenIntro: 'Вправляйся з колегою, другом або вчителем. Читайте по черзі.', // nieuw, nalezen // nagelezen AI 28 nov

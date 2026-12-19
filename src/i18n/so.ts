@@ -471,6 +471,18 @@ const lang: HelpLanguageSource = {
     feelBad: 'Ma wanaagsana', // nieuw, nalezen // nagelezen AI 28 nov
     feelThanks: 'Mahadsanid! Tani waxay naga caawinaysaa inaan Vloertaal hagaajinno.', // nieuw, nalezen // nagelezen AI 28 nov
     tempoFasterHint: "Si dhakhso ah u baro: sharax ka yar casharrada cusub, iyo Af-Holandiiska oo xawaare caadi ah.", // nieuw, nalezen // nagelezen AI 28 nov
+    wordTime: "Waqtiga eray kasta", // nieuw, nalezen
+    wordTimeHint: "Eray cusub: intee waqti ah ayaad u haysaa inaad eegto, dhegeysato oo adigu dhahdo?", // nieuw, nalezen
+    wordTimeLots: "Waqti badan", // nieuw, nalezen
+    wordTimeMore: "Waqti dheeraad ah", // nieuw, nalezen
+    wordTimeLess: "Waqti ka yar", // nieuw, nalezen
+    wordTimeLittle: "Waqti yar", // nieuw, nalezen
+    wordTimeSee: "Erayga ayaa soo baxa", // nieuw, nalezen
+    wordTimeHear: "Codku wuu dhahaa", // nieuw, nalezen
+    wordTimeSay: "Adiga ayaa dhahaya", // nieuw, nalezen
+    wordTimeHearAgain: "Codku mar kale ayuu dhahaa", // nieuw, nalezen
+    wordTimeTry: "Isku day", // nieuw, nalezen
+    wordTimeVoice: "Sida dhaqsaha codku u hadlo waxaad ka dooranaysaa «Xawaaraha».", // nieuw, nalezen
     samenTitle: "Wada barta", // nieuw, nalezen // nagelezen AI 28 nov
     samenRowHint: "Laba qof, hal taleefan", // nieuw, nalezen // nagelezen AI 28 nov
     samenIntro: "La tababar saaxiibka shaqada, saaxiib ama macallin. Akhriska isku beddela.", // nieuw, nalezen // nagelezen AI 28 nov

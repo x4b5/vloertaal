@@ -24,6 +24,8 @@ import {
 import { setSpeakingOn, speakingOn } from '../lib/speaking';
 import { installLocal, listenOn, localStatus, setListenOn, type LocalStatus } from '../lib/listen';
 import { tempoOf, TEMPOS, type Tempo } from '../lib/tempo';
+import { wordTimeStep } from '../lib/wordTime';
+import { WORD_TIME_KEYS, WordTimeSetting } from './WordTimeSetting';
 import { fasterOn } from '../lib/pace';
 import { TEXT_SIZES, type TextSize } from '../lib/textSize';
 import { SFEER, sfeerOf, type Sfeer } from '../lib/play';
@@ -99,6 +101,13 @@ const TempoIcon = ({ size = 24, fast = false }: { size?: number; fast?: boolean 
     <circle cx="12" cy="17" r="1.8" fill="currentColor" />
   </svg>
 );
+/** An hourglass, for "Tijd per woord". */
+const HourglassIcon = ({ size = 24 }: { size?: number }) => (
+  <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden focusable="false">
+    <path d="M6 3h12M6 21h12M7.5 3c0 4.5 4.5 6 4.5 9s-4.5 4.5-4.5 9M16.5 3c0 4.5-4.5 6-4.5 9s4.5 4.5 4.5 9" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M9.6 18.6c.8-1.6 1.6-2.2 2.4-2.2s1.6.6 2.4 2.2z" fill="currentColor" />
+  </svg>
+);
 /** A card with lines, for "Laat zien hoe het gaat" (the coach card). */
 const CardIcon = ({ size = 24 }: { size?: number }) => (
   <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden focusable="false">
@@ -172,6 +181,7 @@ const ROWS: Record<SettingsPage, { nl: string; key: Parameters<typeof ui>[0]; ic
   reading: { nl: 'Voorlezen', key: 'readAloud', icon: <HelpVoiceIcon size={24} /> },
   voice: { nl: 'Stem', key: 'voice', icon: <MicIcon size={24} /> },
   tempo: { nl: 'Tempo', key: 'tempo', icon: <TempoIcon size={24} /> },
+  wordtime: { nl: 'Tijd per woord', key: 'wordTime', icon: <HourglassIcon size={24} /> },
   speaking: { nl: 'Spreken oefenen', key: 'speakingPractice', icon: <MicIcon size={24} /> },
   writing: { nl: 'Schrijven', key: 'settingWriting', icon: <PencilIcon size={24} /> },
   text: { nl: 'Tekstgrootte', key: 'textSize', icon: <TextA size="normal" /> },
@@ -378,6 +388,7 @@ export function Settings({
       case 'sound': return <Value text={say(progress.quiet ? 'withoutSound' : 'soundOn')} />;
       case 'reading': return <Value text={say(readAloudOn(progress) ? 'settingOn' : 'settingOff')} />;
       case 'tempo': return <Value text={say(TEMPO_KEYS[tempoChoiceOf(progress)])} />;
+      case 'wordtime': return <Value text={say(WORD_TIME_KEYS[wordTimeStep()])} />;
       case 'voice': return voice ? <Value text={say(voice === 'f' ? 'voiceWoman' : voice === 'm' ? 'voiceMan' : 'voiceAuto')} /> : null;
       case 'speaking': return <Value text={say(speakingOn() ? 'settingOn' : 'settingOff')} />;
       case 'listen': return <Value text={say(listenOn() && listenStatus === 'available' ? 'settingOn' : 'settingOff')} />;
@@ -655,6 +666,8 @@ export function Settings({
             <p className="max3-hint"><Bi text={say('tempoFasterHint')} /></p>
           </>
         );
+      case 'wordtime':
+        return <WordTimeSetting lang={lang} soundOff={progress.quiet === true} />;
       case 'speaking':
         return (
           <>

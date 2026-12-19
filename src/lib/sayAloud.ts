@@ -64,9 +64,10 @@ export function voiceStillMs(clipSeconds: number, rate: number, measured?: Measu
  * slower than the voice. Continue stays where it is all the time: the bar only invites.
  * Counted in syllables (groups of vowels), about 0.3 s each, plus a moment to start; 1.6 to 6 s.
  */
-export function turnMs(text: string): number {
+export function turnMs(text: string, factor = 1): number {
   const syllables = (text.toLowerCase().match(/[aeiouyáéíóúëïöü]+/g) ?? []).length;
-  return Math.round(Math.min(6000, Math.max(1600, 800 + syllables * 300)));
+  // `factor`: "Tijd per woord" on a word card (src/lib/wordTime.ts); 1 elsewhere.
+  return Math.round(Math.min(6000, Math.max(1600, 800 + syllables * 300)) * factor);
 }
 
 /**
@@ -87,8 +88,8 @@ export const ECHO_GAP_MS = 200;
 export const TURN_BAR_DELAY_MS = 0;
 
 /** When the echo comes, counted from the "your turn" sign. */
-export function echoAfterMs(text: string): number {
-  return TURN_BAR_DELAY_MS + turnMs(text) + ECHO_GAP_MS;
+export function echoAfterMs(text: string, factor = 1): number {
+  return TURN_BAR_DELAY_MS + turnMs(text, factor) + Math.round(ECHO_GAP_MS * factor);
 }
 
 /** What a learner taps to act: a button, a link, a field. A touch anywhere else is not an act. */
@@ -137,6 +138,8 @@ export interface SayEnv {
   speak: (text: string) => void;
   /** A tap or a key anywhere. Returns a stop. */
   onUserAct: (fn: () => void) => () => void;
+  /** "Tijd per woord" (src/lib/wordTime.ts): the turn and the pause before the echo, 1 = as set out above. */
+  factor: number;
 }
 
 const defaults: Omit<SayEnv, 'stillIn'> = {
@@ -145,6 +148,7 @@ const defaults: Omit<SayEnv, 'stillIn'> = {
   onSoundNeedsInternet,
   speak: (text) => autoSpeakAgain(text),
   onUserAct,
+  factor: 1,
   setTimeout: (fn, ms) => setTimeout(fn, ms),
   clearTimeout: (id) => clearTimeout(id as ReturnType<typeof setTimeout>),
 };
@@ -191,7 +195,7 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
       // A voice that never reports its end: the next play counts as the learner's again.
       later(SAY_FALLBACK_MS, () => { echoing = false; });
       e.speak(text);
-    }, echoAfterMs(text));
+    }, echoAfterMs(text, e.factor));
     echoTimer = id;
     timers.add(id);
   };

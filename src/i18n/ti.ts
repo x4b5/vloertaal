@@ -472,6 +472,18 @@ const lang: HelpLanguageSource = {
     feelBad: 'ጽቡቕ ኣይኮነን', // nieuw, nalezen // nagelezen AI 28 nov
     feelThanks: 'የቐንየልና! እዚ Vloertaal ንምምሕያሽ ይሕግዘና።', // nieuw, nalezen // nagelezen AI 28 nov
     tempoFasterHint: 'ብቕልጡፍ ምምሃር: ኣብ ሓደሽቲ ትምህርትታት ዝወሓደ መብርሂ፣ ሆላንድኛ ድማ ብንቡር ቅልጣፈ።', // nieuw, nalezen // nagelezen AI 28 nov
+    wordTime: 'ግዜ ንነፍሲ ወከፍ ቃል', // nieuw, nalezen
+    wordTimeHint: 'ንሓድሽ ቃል: ክንደይ ግዜ ንምርኣይ፣ ንምስማዕን ንምድጋሙን?', // nieuw, nalezen
+    wordTimeLots: 'ብዙሕ ግዜ', // nieuw, nalezen
+    wordTimeMore: 'ዝያዳ ግዜ', // nieuw, nalezen
+    wordTimeLess: 'ዝወሓደ ግዜ', // nieuw, nalezen
+    wordTimeLittle: 'ቁሩብ ግዜ', // nieuw, nalezen
+    wordTimeSee: 'እቲ ቃል ይቕልቀል', // nieuw, nalezen
+    wordTimeHear: 'እቲ ድምጺ ይብሎ', // nieuw, nalezen
+    wordTimeSay: { m: 'ንስኻ ትብሎ', f: 'ንስኺ ትብልዮ', x: 'ተራ ምድጋም' }, // nieuw, nalezen
+    wordTimeHearAgain: 'እቲ ድምጺ ደጊሙ ይብሎ', // nieuw, nalezen
+    wordTimeTry: { m: 'ፈትን', f: 'ፈትኒ', x: 'ፈተነ' }, // nieuw, nalezen
+    wordTimeVoice: 'ድምጺ ክንደይ ቅልጡፍ ከም ዝዛረብ ኣብ «ቅልጣፈ» ይምረጽ።', // nieuw, nalezen
     samenTitle: 'ብሓባር ምልምማድ', // nieuw, nalezen // nagelezen AI 28 nov
     samenRowHint: 'ክልተ ሰባት፡ ሓደ ተሌፎን', // nieuw, nalezen // nagelezen AI 28 nov
     samenIntro: { m: 'ምስ መሳርሕቲ፡ ዓርኪ ወይ መምህር ተለማመድ። ብተራ ኣንብቡ።', f: 'ምስ መሳርሕቲ፡ ዓርኪ ወይ መምህር ተለማመዲ። ብተራ ኣንብቡ።', x: 'ምስ መሳርሕቲ፡ ዓርኪ ወይ መምህር ተለማመዱ። ብተራ ኣንብቡ።' }, // nieuw, nalezen // nagelezen AI 28 nov

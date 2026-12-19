@@ -38,6 +38,7 @@ export const UPDATES: Update[] = [
       'De Belgische les over je loon zegt nu ook: ben je arbeider, dan rekent de RSZ met 108 procent van je brutoloon.',
       'Op het briefje voor je leerling staat nu een lijn voor jouw naam en nummer: "Vragen? Vraag je begeleider".',
       'Het woord dat oplicht als een zin wordt uitgesproken, loopt niet meer voor op de stem.',
+      'Nieuw bij Instellingen, Lessen: "Tijd per woord". Met een schuifknop kies je hoeveel tijd je krijgt bij een nieuw woord: voordat het Nederlandse woord verschijnt, om het zelf te zeggen, en voordat je het nog een keer hoort. Met "Probeer het" zie je meteen hoe het gaat.',
       'Tik je tijdens de toets "Wat ken je al?" op ✕ of terug? Dan vraagt de app eerst of je wilt stoppen. Na de eerste toets komt de tweede vanzelf op je startpagina, als het tijd is.',
       'Staat je telefoon in je eigen taal? Dan staat bij de start ook "Ik spreek al wat Nederlands".',
       'Tik je op de grijze knop "Verder" bij "Zeg het zo"? Dan hoor je de zin. Na een certificaat staat er een gele knop "Verder".',

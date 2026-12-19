@@ -471,6 +471,18 @@ const lang: HelpLanguageSource = {
     feelBad: 'İyi değil', // nieuw, nalezen // nagelezen AI 28 nov
     feelThanks: 'Teşekkürler! Bu, Vloertaal’ı daha iyi yapmamıza yardım ediyor.', // nieuw, nalezen // nagelezen AI 28 nov
     tempoFasterHint: 'Daha hızlı öğren: yeni derslerde daha az açıklama ve Hollandaca normal hızda.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordTime: 'Kelime başına süre', // nieuw, nalezen
+    wordTimeHint: 'Yeni bir kelimede: bakmak, dinlemek ve kendin söylemek için ne kadar süre?', // nieuw, nalezen
+    wordTimeLots: 'Çok zaman', // nieuw, nalezen
+    wordTimeMore: 'Daha fazla zaman', // nieuw, nalezen
+    wordTimeLess: 'Daha az zaman', // nieuw, nalezen
+    wordTimeLittle: 'Az zaman', // nieuw, nalezen
+    wordTimeSee: 'Kelime görünür', // nieuw, nalezen
+    wordTimeHear: 'Ses onu söyler', // nieuw, nalezen
+    wordTimeSay: 'Sen söylersin', // nieuw, nalezen
+    wordTimeHearAgain: 'Ses onu tekrar söyler', // nieuw, nalezen
+    wordTimeTry: 'Dene', // nieuw, nalezen
+    wordTimeVoice: 'Sesin ne kadar hızlı konuştuğunu «Hız» bölümünde seçersin.', // nieuw, nalezen
     samenTitle: 'Birlikte pratik yapın', // nieuw, nalezen // nagelezen AI 28 nov
     samenRowHint: 'İki kişi, tek telefon', // nieuw, nalezen // nagelezen AI 28 nov
     samenIntro: 'Bir iş arkadaşı, arkadaş ya da öğretmenle pratik yap. Sırayla okuyun.', // nieuw, nalezen // nagelezen AI 28 nov

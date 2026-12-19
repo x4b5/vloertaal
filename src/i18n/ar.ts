@@ -471,6 +471,18 @@ const lang: HelpLanguageSource = {
     feelBad: 'ليس جيدًا', // nieuw, nalezen // nagelezen AI 28 nov
     feelThanks: 'شكرًا! هذا يساعدنا على تحسين Vloertaal.', // nieuw, nalezen // nagelezen AI 28 nov
     tempoFasterHint: 'التعلّم بسرعة أكبر: شرح أقل في الدروس الجديدة، والهولندية بسرعة عادية.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordTime: 'الوقت لكل كلمة', // nieuw, nalezen
+    wordTimeHint: 'لكل كلمة جديدة: كم من الوقت للنظر والاستماع ونطقها بنفسك؟', // nieuw, nalezen
+    wordTimeLots: 'وقت كثير', // nieuw, nalezen
+    wordTimeMore: 'وقت أكثر', // nieuw, nalezen
+    wordTimeLess: 'وقت أقل', // nieuw, nalezen
+    wordTimeLittle: 'وقت قليل', // nieuw, nalezen
+    wordTimeSee: 'تظهر الكلمة', // nieuw, nalezen
+    wordTimeHear: 'الصوت يقولها', // nieuw, nalezen
+    wordTimeSay: 'دورك لتقولها', // nieuw, nalezen
+    wordTimeHearAgain: 'الصوت يقولها مرة أخرى', // nieuw, nalezen
+    wordTimeTry: { m: 'جرّب', f: 'جرّبي', x: 'تجربة' }, // nieuw, nalezen
+    wordTimeVoice: 'سرعة الصوت: في إعداد «السرعة».', // nieuw, nalezen
     samenTitle: 'التمرين معاً', // nieuw, nalezen // nagelezen AI 28 nov
     samenRowHint: 'شخصان، هاتف واحد', // nieuw, nalezen // nagelezen AI 28 nov
     samenIntro: { m: 'تدرّب مع زميل أو صديق أو معلّم. اقرآ بالتناوب.', f: 'تدرّبي مع زميل أو صديق أو معلّم. اقرآ بالتناوب.', x: 'التمرين مع زميل أو صديق أو معلّم. القراءة بالتناوب.' }, // nieuw, nalezen // nagelezen AI 28 nov

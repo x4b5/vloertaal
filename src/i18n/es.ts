@@ -471,6 +471,18 @@ const lang: HelpLanguageSource = {
     feelBad: 'Mal', // nieuw, nalezen // nagelezen AI 28 nov
     feelThanks: '¡Gracias! Esto nos ayuda a mejorar Vloertaal.', // nieuw, nalezen // nagelezen AI 28 nov
     tempoFasterHint: 'Aprender más rápido: menos explicación en las lecciones nuevas y el neerlandés a velocidad normal.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordTime: 'Tiempo por palabra', // nieuw, nalezen
+    wordTimeHint: 'Con una palabra nueva: ¿cuánto tiempo para mirar, escuchar y decirla tú?', // nieuw, nalezen
+    wordTimeLots: 'Mucho tiempo', // nieuw, nalezen
+    wordTimeMore: 'Más tiempo', // nieuw, nalezen
+    wordTimeLess: 'Menos tiempo', // nieuw, nalezen
+    wordTimeLittle: 'Poco tiempo', // nieuw, nalezen
+    wordTimeSee: 'Aparece la palabra', // nieuw, nalezen
+    wordTimeHear: 'La voz la dice', // nieuw, nalezen
+    wordTimeSay: 'Tú la dices', // nieuw, nalezen
+    wordTimeHearAgain: 'La voz la dice otra vez', // nieuw, nalezen
+    wordTimeTry: 'Pruébalo', // nieuw, nalezen
+    wordTimeVoice: 'La rapidez de la voz se elige en «Velocidad».', // nieuw, nalezen
     samenTitle: 'Practicar en pareja', // nieuw, nalezen // nagelezen AI 28 nov
     samenRowHint: 'Dos personas, un teléfono', // nieuw, nalezen // nagelezen AI 28 nov
     samenIntro: 'Practica con un compañero, un amigo o un profesor. Cada uno lee una parte, por turnos.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov

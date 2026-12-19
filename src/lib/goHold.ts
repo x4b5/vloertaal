@@ -1,6 +1,7 @@
 import { dutchUi } from './track';
 import type { HelpLanguage } from '../i18n/types';
 import type { Exercise } from './exercises';
+import { wordTimeFactor } from './wordTime';
 
 /**
  * Continue comes a little later on a card that asks to say something out loud (the owner,
@@ -24,6 +25,14 @@ export const GO_DELAY_MS = 500;
  * and its bar takes at most 6 s (turnMs): Continue is there by then in any case.
  */
 export const GO_HOLD_MAX_MS = 15_000;
+
+/**
+ * The longest wait of one card: on a word card longer with "Veel tijd" or "Meer tijd" (src/lib/wordTime.ts
+ * stretches its waits, the bar up to twice 6 s), never shorter than GO_HOLD_MAX_MS.
+ */
+export function goHoldMaxMs(id: string | undefined, factor = wordTimeFactor()): number {
+  return id?.startsWith('intro:') ? Math.round(GO_HOLD_MAX_MS * Math.max(1, factor)) : GO_HOLD_MAX_MS;
+}
 
 /** The cards whose Continue came once: they are not held again (a repeat, or going back). */
 const opened = new Set<string>();
@@ -62,7 +71,7 @@ export function startGoHold(id: string, onOpen: () => void): GoHold {
     opened.add(id);
     onOpen();
   };
-  const longest = setTimeout(open, GO_HOLD_MAX_MS);
+  const longest = setTimeout(open, goHoldMaxMs(id));
   return {
     done: () => {
       if (over || afterLine !== undefined) return;
