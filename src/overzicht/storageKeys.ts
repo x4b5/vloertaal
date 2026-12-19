@@ -81,7 +81,7 @@ const KEY_LINES: Record<KeyName, Line> = {
   noVoiceNoted: { store: 'telefoon', kind: 'gezien', file: 'src/components/RulesHelp.tsx', wat: 'De regel "deze telefoon heeft geen Nederlandse stem" is getoond.' },
   reportHint: { store: 'telefoon', kind: 'gezien', file: 'src/lib/report.ts', wat: 'De uitleg bij de knop Melden is getoond.' },
   persistAsked: { store: 'telefoon', kind: 'gezien', file: 'src/lib/install.ts', wat: 'Wanneer de browser voor het laatst is gevraagd de voortgang te bewaren.' },
-  resume: { store: 'telefoon', kind: 'techniek', file: 'src/lib/resume.ts', wat: 'Een les die halverwege is gestopt, om verder te gaan (hooguit twee dagen).' },
+  resume: { store: 'telefoon', kind: 'techniek', file: 'src/lib/resume.ts', wat: 'Een les die halverwege is gestopt, om verder te gaan (hooguit een week).' },
   linkedUnit: { store: 'telefoon', kind: 'techniek', file: 'src/lib/unitLink.ts', wat: 'Het onderwerp uit een link van de begeleider, tot het lespad het heeft getoond.' },
   linkedLesson: { store: 'telefoon', kind: 'techniek', file: 'src/lib/unitLink.ts', wat: 'De les uit een link (de woordposters, ?les=), tot de app die heeft geopend.' },
   linkOpened: { store: 'telefoon', kind: 'techniek', file: 'src/lib/unitLink.ts', wat: 'Lessen die via een link zijn geopend: die blijven open, ook als de lessen ervoor nog niet gedaan zijn.' },

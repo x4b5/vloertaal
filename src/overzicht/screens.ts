@@ -28,7 +28,7 @@ export const TABS: Record<Tab, string> = {
 export const START_STEPS: Record<OnbStep, string> = {
   language: 'Kies je taal. Een telefoon in een hulptaal vraagt eerst "Polski?": Ja, "Ik spreek al wat Nederlands" of Andere taal. In de lijst staat "Nederlands" bovenaan. Beide gaan naar "Hoe goed spreek je Nederlands?". "Een beetje" of "Goed" opent Werkregels, "Nog niet" gaat terug.',
   gender: 'Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.',
-  read: 'Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen).',
+  read: 'Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen). Voorlezen werkt ook buiten de les: bij sector, land, herinnering, Gelukt?, Probeer het vandaag en Welkom terug zegt de app de vraag één keer vanzelf, en elk antwoord heeft een voorleesknop.',
   gate: 'De code. Staat uit zolang alles open is voor iedereen.',
   sector: 'In welke sector werk je (of wil je werken)?',
   country: 'In welk land werk je: Nederland of België?',
@@ -61,10 +61,10 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   klank: { groep: 'hulp', naam: 'Eén klank', wat: 'Eén klankkaart, met de mond.', via: 'Hoe zeg je het?' },
   socialmap: { groep: 'hulp', naam: 'Sociale kaart', wat: 'Instanties in de regio. Alleen met een regio gekozen.', via: 'Hulp.' },
   moredutch: { groep: 'hulp', naam: 'Meer Nederlands, buiten de app', wat: 'Tips om ook buiten de app Nederlands te oefenen, met links naar sites. In België ook IK DOE MEE.', via: 'Hulp.' },
-  gelukt: { groep: 'leren', naam: 'Gelukt?', wat: 'Heb je de zin van gisteren op je werk gezegd?', via: 'De regel onder de volgende les op Route.' },
+  gelukt: { groep: 'leren', naam: 'Gelukt?', wat: 'Heb je de zin van gisteren op je werk gezegd?', via: 'De regel onder de volgende les op Route, of een tik op "Herhaal vandaag" (eerst Gelukt?, dan de herhaling).' },
   'gelukt-done': { groep: 'leren', naam: 'Gelukt!', wat: 'Bram zegt hoeveel zinnen je al op je werk hebt gezegd.', via: 'Na "Ja, gelukt".' },
 
-  'toets-offer': { groep: 'toets', naam: 'Wat ken je al? (het aanbod)', wat: 'Doe de toets, of later.', via: 'De regel onder de volgende les op Route.' },
+  'toets-offer': { groep: 'toets', naam: 'Wat ken je al? (het aanbod)', wat: 'Doe de toets, of later.', via: 'De regel onder de volgende les op Route, of een tik op "Herhaal vandaag" (eerst Gelukt?, dan de herhaling).' },
   toets: { groep: 'toets', naam: 'Wat ken je al? (de toets)', wat: 'Ongeveer tien minuten. ✕ of terug opent eerst Pauze.', via: 'Het aanbod, of Instellingen.' },
   'toets-result': { groep: 'toets', naam: 'Uitslag van de toets', wat: 'Drie balken, voor en na.', via: 'Na de toets.' },
   'toets-page': { groep: 'toets', naam: 'De toets in Instellingen', wat: 'De uitslagen terugzien, of de toets doen. Tussen de eerste en de tweede toets: geen knop, de tweede komt later op de startpagina.', via: 'Instellingen.' },

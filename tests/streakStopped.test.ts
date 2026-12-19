@@ -90,3 +90,21 @@ describe('the screen itself', () => {
     expect(html).not.toContain('y="-10.4"');
   });
 });
+
+describe('back after a break: a welcome, not a loss (the UX round, 19 December 2026)', () => {
+  it('says "Welkom terug!", the learned words and the record; no grey flame, no lost number', () => {
+    const html = renderToStaticMarkup(createElement(StreakStopped, { streak: 12, best: 21, words: 37, onDone: () => {} }));
+    expect(html).toContain('Welkom terug!');
+    expect(html).toContain('Welcome back!');
+    expect(html).toContain('37 words learned');
+    expect(html).toContain('Your best: 21 days');
+    expect(html).not.toContain('stopped-flame');
+    expect(html).not.toContain('streak stopped');
+    expect(html).not.toContain('>12<');
+  });
+  it('without words learned: only the record', () => {
+    const html = renderToStaticMarkup(createElement(StreakStopped, { streak: 4, best: 4, words: 0, onDone: () => {} }));
+    expect(html).not.toContain('words learned');
+    expect(html).toContain('Your best: 4 days');
+  });
+});

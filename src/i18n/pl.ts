@@ -130,6 +130,8 @@ const lang: HelpLanguageSource = {
     stillToDo: 'Dziś jeszcze do zrobienia',
     streakStopped: { one: 'Twoja seria skończyła się na {n} dniu. Zacznij dziś od nowa.', few: 'Twoja seria skończyła się na {n} dniach. Zacznij dziś od nowa.', many: 'Twoja seria skończyła się na {n} dniach. Zacznij dziś od nowa.', other: 'Twoja seria skończyła się na {n} dniach. Zacznij dziś od nowa.' },
     recordN: { one: 'Twój rekord: {n} dzień', few: 'Twój rekord: {n} dni', many: 'Twój rekord: {n} dni', other: 'Twój rekord: {n} dni' },
+    welcomeBack: 'Witaj z powrotem!', // nieuw, nalezen
+    welcomeBackLine: 'Dobrze, że znowu tu jesteś. Twoja nauka nie przepadła.', // nieuw, nalezen
     workWeek: 'Twój tydzień pracy',
     freeDaysN: { one: 'Masz {n} wolny dzień. Jeśli opuścisz jeden dzień, seria trwa dalej.', few: 'Masz {n} wolne dni. Jeśli opuścisz jeden dzień, seria trwa dalej.', many: 'Masz {n} wolnych dni. Jeśli opuścisz jeden dzień, seria trwa dalej.', other: 'Masz {n} wolnych dni. Jeśli opuścisz jeden dzień, seria trwa dalej.' },
     restDay: 'Wolny dzień',

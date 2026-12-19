@@ -6175,3 +6175,16 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .kaart-screen .screen-head h1 .kaart-kicker { order: 0; display: flex; flex-direction: column; gap: 1px; font-size: 0.5em; color: var(--muted); }
 .kaart-screen .screen-head h1 .kaart-kicker .bi { font-weight: 600; }
 .kaart-screen .screen-head h1 .kaart-kicker .kaart-kicker-nl { order: 2; font-size: 0.85em; font-weight: 500; }
+
+/* "Voorlezen" outside a lesson (src/components/HelpSay.tsx ModeSay, SayRow; the UX round, 19
+   December 2026): a listen button beside an answer, never inside it. */
+.sector-groups > li:has(> .help-say) { display: flex; align-items: center; gap: 8px; }
+.sector-groups > li:has(> .help-say) > .set-row { flex: 1 1 auto; min-width: 0; }
+.say-row { display: flex; align-items: center; gap: 8px; }
+.say-row > .btn, .say-row > button:first-child { flex: 1 1 auto; min-width: 0; }
+.say-title { display: flex; justify-content: center; margin: 6px 0 2px; }
+/* "Welkom terug!" after a real break (src/components/Milestone.tsx StreakStopped, the UX round of
+   19 December 2026): a welcome, the learned words and the record; no grey flame, no lost number. */
+.welcome-back .welcome-title { font-size: 1.6rem; margin-top: 10px; }
+.welcome-line { display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 6px auto 14px; max-width: 30rem; text-align: center; font-size: 1.1rem; line-height: 1.4; }
+.welcome-line-nl { font-size: 0.95rem; color: var(--muted); }

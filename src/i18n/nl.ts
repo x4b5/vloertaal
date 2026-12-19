@@ -182,6 +182,8 @@ export const uiNl: Record<UiKey, UiText> = {
   stillToDo: 'Vandaag nog doen',
   streakStopped: 'Je reeks stopte bij {n} dagen. Begin vandaag opnieuw.',
   recordN: 'Je record: {n} dagen',
+  welcomeBack: 'Welkom terug!',
+  welcomeBackLine: 'Fijn dat je er weer bent. Wat je geleerd hebt, ben je niet kwijt.',
   workWeek: 'Je werkweek',
   freeDaysN: 'Vrije dagen: {n}. Mis je één dag? Dan gaat je reeks gewoon door.',
   restDay: 'Vrije dag',

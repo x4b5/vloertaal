@@ -13,6 +13,7 @@ import { REMIND_DEFAULT, REMIND_OTHER_TIMES, REMIND_OWN, keepNext, ownTime, type
 import { canShareBackup, sendBackup } from '../lib/backupShare';
 import { nudgeClosed } from '../lib/backupNudge';
 import { Bi, HelpText } from './Bi';
+import { ModeSay, SayRow } from './HelpSay';
 import { NlPair } from './NlPair';
 import { Character } from './Characters';
 import { AlertIcon, CheckIcon, ChevronIcon, CloseIcon } from './Icons';
@@ -534,14 +535,19 @@ export function KeepFlow({ lang, onDone, start, head }: {
       <>
         {head ?? hero('wave')}
         <KeepTitle nl="Herinner mij elke dag" text={ui('remindAsk', lang)} lang={lang} />
+        {/* "Voorlezen" (src/lib/readAloud.ts): the question by itself once, each answer its own listen button. */}
+        <ModeSay text={ui('remindAsk', lang).help} lang={lang} auto wrap="say-title" />
         <p className="keep3-hint"><Bi text={ui('remindHint', lang)} /></p>
         <div className="keep3-actions">
+          <SayRow text={ui('remindYes', lang).help} lang={lang}>
           <button type="button" className="btn btn-primary keep3-btn keep-yes" onClick={guard(() => remind(REMIND_DEFAULT.time, 'yes'))} dir={rtl ? 'rtl' : undefined}>
             <span className="keep3-time" dir="ltr">{REMIND_DEFAULT.time}</span>
             <span className="keep3-btn-text">
               <NlPair nl="Ja, na het werk" nlClass="keep3-btn-nl" dir="ltr" className="keep3-btn-gloss" text={ui('remindYes', lang)} />
             </span>
           </button>
+          </SayRow>
+          <SayRow text={ui('remindOwn', lang).help} lang={lang}>
           <button type="button" className="btn btn-ghost keep3-btn keep-other" onClick={guard(() => go('other'))} dir={rtl ? 'rtl' : undefined}>
             <ClockGlyph />
             <span className="keep3-btn-text">
@@ -549,13 +555,16 @@ export function KeepFlow({ lang, onDone, start, head }: {
             </span>
             <ChevronIcon size={20} />
           </button>
+          </SayRow>
           {/* A card like the other two, with its own icon (not a small text link). */}
+          <SayRow text={ui('remindNo', lang).help} lang={lang}>
           <button type="button" className="btn btn-ghost keep3-btn keep-no" onClick={guard(() => go('no'))} dir={rtl ? 'rtl' : undefined}>
             <CloseIcon size={26} />
             <span className="keep3-btn-text">
               <NlPair nl="Nee, dank je" nlClass="keep3-btn-nl" dir="ltr" className="keep3-btn-gloss" text={ui('remindNo', lang)} />
             </span>
           </button>
+          </SayRow>
         </div>
       </>
     );
@@ -565,6 +574,7 @@ export function KeepFlow({ lang, onDone, start, head }: {
         {/* Back to the question (fixed chrome: not one of the three times). */}
         <ChromeHead lang={lang} onBack={guard(() => { setStep('ask'); window.scrollTo(0, 0); })} />
         <KeepTitle nl="Hoe laat?" text={ui('remindPickTime', lang)} lang={lang} />
+        <ModeSay text={ui('remindPickTime', lang).help} lang={lang} auto wrap="say-title" />
         <p className="keep3-hint"><Bi text={ui('remindHint', lang)} /></p>
         <ul className="keep3-times">
           {REMIND_OTHER_TIMES.map((t) => (
@@ -630,6 +640,7 @@ export function KeepFlow({ lang, onDone, start, head }: {
         {/* The time with a calendar, not "✓ 18:00": the app cannot know the learner saved it. */}
         <p className="keep-ok keep3-added keep3-added-big keep3-asked" role="status"><CalendarGlyph /><span dir="ltr">{added}</span></p>
         <KeepTitle nl="Zet in je agenda" text={ui(remindAddedKey(), lang)} lang={lang} />
+        <ModeSay text={ui(remindAddedKey(), lang).help} lang={lang} auto wrap="say-title" />
         <p className="keep3-hint keep3-added-ask"><NlPair nlFirst nl="Toegevoegd? Dan zie je hem in je agenda." nlClass="keep3-btn-nl" dir="ltr" className="keep3-btn-gloss" text={ui('remindAddedAsk', lang)} /></p>
         <div className="keep3-actions">
           <button type="button" className="btn btn-primary keep3-btn keep-continue" onClick={guard(() => go('next'))}>

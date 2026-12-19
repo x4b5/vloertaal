@@ -63,7 +63,7 @@ In plaats van Route, één keer.
 
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
-| 1 | **Je reeks is gestopt** | Na een echte pauze: de reeks was 3 dagen of langer, en de leerling oefende op minder dan 3 van de laatste 7 dagen. | Eén keer per gestopte reeks. | `stoppedToTell, src/lib/progress.ts` |
+| 1 | **Welkom terug** | Na een echte pauze (Bram zwaait: "Welkom terug!", de geleerde woorden en het record; sinds 19 december 2026 niet meer "Je reeks is gestopt"): de reeks was 3 dagen of langer, en de leerling oefende op minder dan 3 van de laatste 7 dagen. | Eén keer per gestopte reeks. | `stoppedToTell, src/lib/progress.ts` |
 
 ### Op Route: een kaart in plaats van de volgende les
 
@@ -82,7 +82,7 @@ Alleen zolang er plek is: hooguit drie dingen om op te tikken.
 
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
-| 1 | **Gelukt?** | De dag na "Probeer het vandaag op je werk". Na "Nog niet" de dag erna nog één keer. | Losse sleutel vloertaal:work-try-ask. | `geluktDue, src/lib/workTry.ts` |
+| 1 | **Gelukt?** | De dag na "Probeer het vandaag op je werk". Na "Nog niet" de dag erna nog één keer. Ook als eerste kaart van "Herhaal vandaag" (dan is er op de startpagina vaak geen plek voor de regel). | Losse sleutel vloertaal:work-try-ask. | `geluktDue, src/lib/workTry.ts` |
 | 2 | **Wat ken je al?** | De eerste toets: vanaf 1 les tot en met 3 lessen. De tweede: na 28 dagen of 3 onderwerpen. | In de voortgang. | `toetsOffer, src/lib/toets.ts` |
 
 ### Op de uitslag na een les
@@ -134,7 +134,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 1. Kies je taal. Een telefoon in een hulptaal vraagt eerst "Polski?": Ja, "Ik spreek al wat Nederlands" of Andere taal. In de lijst staat "Nederlands" bovenaan. Beide gaan naar "Hoe goed spreek je Nederlands?". "Een beetje" of "Goed" opent Werkregels, "Nog niet" gaat terug.
 2. Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.
-3. Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen).
+3. Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen). Voorlezen werkt ook buiten de les: bij sector, land, herinnering, Gelukt?, Probeer het vandaag en Welkom terug zegt de app de vraag één keer vanzelf, en elk antwoord heeft een voorleesknop.
 4. De code. Staat uit zolang alles open is voor iedereen.
 5. In welke sector werk je (of wil je werken)?
 6. In welk land werk je: Nederland of België?
@@ -152,7 +152,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | **Ik ken dit al: korte check** | Vijf vragen over een onderwerp. | De pagina van een onderwerp. |
 | **Uitslag van de korte check** | Genoeg goed: de lessen van het onderwerp zijn afgevinkt. | Na de korte check. |
 | **Luister op de werkvloer** | Een geluidsscène om naar te luisteren. | De pagina van een onderwerp. |
-| **Gelukt?** | Heb je de zin van gisteren op je werk gezegd? | De regel onder de volgende les op Route. |
+| **Gelukt?** | Heb je de zin van gisteren op je werk gezegd? | De regel onder de volgende les op Route, of een tik op "Herhaal vandaag" (eerst Gelukt?, dan de herhaling). |
 | **Gelukt!** | Bram zegt hoeveel zinnen je al op je werk hebt gezegd. | Na "Ja, gelukt". |
 
 ### Na de les
@@ -184,7 +184,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 | Scherm | Wat er staat | Hoe je er komt |
 | --- | --- | --- |
-| **Wat ken je al? (het aanbod)** | Doe de toets, of later. | De regel onder de volgende les op Route. |
+| **Wat ken je al? (het aanbod)** | Doe de toets, of later. | De regel onder de volgende les op Route, of een tik op "Herhaal vandaag" (eerst Gelukt?, dan de herhaling). |
 | **Wat ken je al? (de toets)** | Ongeveer tien minuten. ✕ of terug opent eerst Pauze. | Het aanbod, of Instellingen. |
 | **Uitslag van de toets** | Drie balken, voor en na. | Na de toets. |
 | **De toets in Instellingen** | De uitslagen terugzien, of de toets doen. Tussen de eerste en de tweede toets: geen knop, de tweede komt later op de startpagina. | Instellingen. |
@@ -257,7 +257,7 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 
 | Wat de telefoon onthoudt | Hoe lang | Sleutel | Waar |
 | --- | --- | --- | --- |
-| Een les die halverwege is gestopt, om verder te gaan (hooguit twee dagen). | blijft staan | `vloertaal:resume` | `src/lib/resume.ts` |
+| Een les die halverwege is gestopt, om verder te gaan (hooguit een week). | blijft staan | `vloertaal:resume` | `src/lib/resume.ts` |
 | Het onderwerp uit een link van de begeleider, tot het lespad het heeft getoond. | blijft staan | `vloertaal.linkedUnit` | `src/lib/unitLink.ts` |
 | De les uit een link (de woordposters, ?les=), tot de app die heeft geopend. | blijft staan | `vloertaal:linked-lesson` | `src/lib/unitLink.ts` |
 | Lessen die via een link zijn geopend: die blijven open, ook als de lessen ervoor nog niet gedaan zijn. | blijft staan | `vloertaal:link-opened` | `src/lib/unitLink.ts` |

@@ -5,6 +5,7 @@ import { breakable } from '../lib/dutch';
 import { learnerVoice } from '../lib/voices';
 import type { WorkTryLine } from '../lib/workTry';
 import { Bi } from './Bi';
+import { ModeSay } from './HelpSay';
 import { NlPair } from './NlPair';
 import { SpeakButton } from './SpeakButton';
 
@@ -26,6 +27,8 @@ export function WorkTry({ line, lang }: { line: WorkTryLine; lang?: HelpLanguage
       <span className="result-remember-label">
         <NlPair nlFirst nl="Probeer het vandaag op je werk" nlClass="worktry-label-nl" text={ui('workTry', lang)} />
       </span>
+      {/* "Voorlezen" (src/lib/readAloud.ts): the label and the moment can be heard in the help language. */}
+      <ModeSay text={[ui('workTry', lang).help, when?.help && dropAsk(when.help)].filter(Boolean).join('. ')} lang={lang} />
       {moment && (
         <p className="worktry-when">
           <Kicker text={ui('workTryWhen', lang)} />
@@ -36,6 +39,7 @@ export function WorkTry({ line, lang }: { line: WorkTryLine; lang?: HelpLanguage
       <p className="result-remember-text" lang="nl" dir="ltr">{breakable(line.nl)}</p>
       {line.en && <Bi className="worktry-gloss" text={gloss(line.id, line.en, lang)} />}
       <SpeakButton text={line.nl} glyph help={lang} voice={learnerVoice(lang?.gender)} />
+      {line.en && <ModeSay text={gloss(line.id, line.en, lang).help} lang={lang} />}
     </div>
   );
 }
