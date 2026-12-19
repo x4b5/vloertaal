@@ -79,6 +79,7 @@ import { applyTextSize } from './lib/textSize';
 import { applyCalm, calmOn } from './lib/calm';
 import { applyPlay, finishPlayLesson, playOn, withSfeer, type PlayOutcome } from './lib/play';
 import { PlayStrip } from './components/PlayStrip';
+import { MyWords } from './components/MyWords';
 import { applyEnglish, englishLangFor } from './lib/english';
 import { SocialMap, SocialMapLink } from './components/SocialMap';
 import { MoreDutch, MoreDutchLink } from './components/MoreDutch';
@@ -117,6 +118,8 @@ export type View =
   /** The reminder and home-screen offer, once, at the end of the first lesson with the code (G4 r5). */
   | { name: 'keep' }
   | { name: 'words' }
+  /** "Mijn woorden" (src/components/MyWords.tsx): from the word count at the top of the home. */
+  | { name: 'mywords' }
   /** The emergency phrases. after: opened from the first lesson's result, so the
    *  certificate or the streak milestone still follows. */
   | { name: 'phrasebook'; after?: AfterStep[] }
@@ -1256,6 +1259,13 @@ export default function App() {
       return <SceneScreen id={view.id} url={view.url} lang={lang} onBack={back} onDone={back} />;
     case 'news':
       return <News onBack={back} lang={lang} />;
+    case 'mywords':
+      return (
+        <>
+          <MyWords completed={progress.completed} cards={progress.cards} lang={lang} onBack={back} />
+          <BottomNav current="route" onTab={tab} lang={lang} />
+        </>
+      );
     case 'samen': {
       // From a lesson's result: back and "Klaar" go on to the certificate or the streak milestone.
       const on = () => onward(view.after);
@@ -1526,6 +1536,7 @@ export default function App() {
             words={learnedItems(track, progress.completed)}
             lang={lang}
             quiet={Boolean(progress.quiet)}
+            onWords={track === 'taal' ? () => go({ name: 'mywords' }) : undefined}
           />
           {playOn(progress) && <PlayStrip progress={progress} today={dayKey(new Date())} lang={lang} />}
           <Route

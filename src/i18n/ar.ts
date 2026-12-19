@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'عاد تقدمك.',
     backupNothingNew: 'لا شيء جديد: هذا كان موجوداً على هاتفك من قبل.',
     cancel: 'إلغاء',
+    myWordsTitle: 'كلماتي', // nieuw, nalezen
+    myWordsEmpty: 'بعد الدرس الأول تظهر الكلمات هنا.', // nieuw, nalezen
+    wordNew: 'جديدة', // nieuw, nalezen
+    wordAlmost: 'تقريبًا', // nieuw, nalezen
+    wordSure: 'أكيدة', // nieuw, nalezen
     remindTitle: 'ذكّرني كل يوم',
     remindEvent: 'وقت الهولندية (10 دقائق)',
     remindHint: 'تقويم هاتفك يذكّرك. لا يُرسل إلينا أي شيء.',

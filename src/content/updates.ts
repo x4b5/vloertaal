@@ -30,6 +30,7 @@ export const UPDATES: Update[] = [
       'Na twee lessen van het eerste onderwerp zie je ook je eigen werk, zoals Zorg of Bouw. Je kunt daar meteen mee beginnen.',
       'Het doel van vandaag is nu één les of de herhaling, in de taalcursus en in Werkregels hetzelfde. Eerder waren het 100 punten: na een korte les werkregels stond er dan nog "niet gehaald".',
       'In België hoef je lessen die nog over Nederland gaan niet eerst te doen. De les erna gaat open, en het onderwerp is klaar zonder die lessen.',
+      'Tik bovenaan de startpagina op "woorden": dan zie je al je woorden per onderwerp, met plaatje, betekenis en luidspreker. Een rondje zegt of een woord nieuw is, bijna zeker, of zeker. Handig om samen met je begeleider te oefenen.',
       'De vraag "Lees je makkelijk in je eigen taal?" komt alleen nog als je telefoon je taal kan voorlezen.',
       'Tik je in een les op "Melden"? Dan zie je eerst in je eigen taal wat er gebeurt. Daarna kies je of je een e-mail schrijft.',
       'Bij "Zet het vooraan" zie je nu boven de zin een 1 en een 2. Woorden die bij elkaar horen, zoals "Elke dag", zijn samen plek 1. Het werkwoord staat op plek 2, ook als het het derde woord is.',

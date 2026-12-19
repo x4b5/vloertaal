@@ -9,7 +9,7 @@ Vijf lijsten, in gewone taal:
 1. [Wat staat aan en uit](#1-wat-staat-aan-en-uit): 6 schakelaars
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
 3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 18 momenten
-4. [Alle schermen](#4-alle-schermen): 34 schermen
+4. [Alle schermen](#4-alle-schermen): 35 schermen
 5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 50 plekken
 
 ## 1. Wat staat aan en uit
@@ -152,6 +152,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | **Ik ken dit al: korte check** | Vijf vragen over een onderwerp. | De pagina van een onderwerp. |
 | **Uitslag van de korte check** | Genoeg goed: de lessen van het onderwerp zijn afgevinkt. | Na de korte check. |
 | **Luister op de werkvloer** | Een geluidsscène om naar te luisteren. | De pagina van een onderwerp. |
+| **Mijn woorden** | De woorden van je lessen per onderwerp: plaatje, betekenis, het woord met luidspreker, en een rondje voor nieuw, bijna of zeker (het vakje in Herhaal vandaag). Alleen lezen. | Een tik op "N woorden" bovenaan de startpagina (taalcursus). |
 | **Gelukt?** | Heb je de zin van gisteren op je werk gezegd? | De regel onder de volgende les op Route, of een tik op "Herhaal vandaag" (eerst Gelukt?, dan de herhaling). |
 | **Gelukt!** | Bram zegt hoeveel zinnen je al op je werk hebt gezegd. | Na "Ja, gelukt". |
 

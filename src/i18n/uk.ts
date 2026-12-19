@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'Твій прогрес повернувся.',
     backupNothingNew: 'Нічого нового: це вже було на твоєму телефоні.',
     cancel: 'Скасувати',
+    myWordsTitle: 'Мої слова', // nieuw, nalezen
+    myWordsEmpty: 'Після першого уроку тут будуть твої слова.', // nieuw, nalezen
+    wordNew: 'Нові', // nieuw, nalezen
+    wordAlmost: 'Майже', // nieuw, nalezen
+    wordSure: 'Упевнено', // nieuw, nalezen
     remindTitle: 'Нагадуй мені щодня',
     remindEvent: 'Час для нідерландської (10 хвилин)',
     remindHint: 'Календар телефону нагадає тобі. Нам нічого не надсилається.',

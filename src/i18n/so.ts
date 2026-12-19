@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: "Horumarkaagii waa soo noqday.", // nieuw, nalezen // nagelezen AI 28 nov
     backupNothingNew: "Wax cusub ma jiraan: kani horey ayuu taleefankaaga ugu jiray.", // nieuw, nalezen // nagelezen AI 28 nov
     cancel: "Ka noqo", // nieuw, nalezen // nagelezen AI 28 nov
+    myWordsTitle: 'Ereyadayda', // nieuw, nalezen
+    myWordsEmpty: 'Casharka koowaad kadib, ereyadaadu halkan ayay joogaan.', // nieuw, nalezen
+    wordNew: 'Cusub', // nieuw, nalezen
+    wordAlmost: 'Ku dhowaad', // nieuw, nalezen
+    wordSure: 'Hubaal', // nieuw, nalezen
     remindTitle: "I xusuusi maalin kasta", // nieuw, nalezen // nagelezen AI 28 nov
     remindEvent: "Waa waqtigii Af-Holandiiskaaga (10 daqiiqo)", // nieuw, nalezen // nagelezen AI 28 nov
     remindHint: "Kalandarka taleefankaaga ayaa ku xusuusinaya. Waxba nalooma soo diro.", // nieuw, nalezen // nagelezen AI 28 nov

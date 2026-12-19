@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'پیشرفت شما دوباره آمد.',
     backupNothingNew: 'چیز نو نبود: این از پیش در تیلفون شما بود.',
     cancel: 'لغو',
+    myWordsTitle: 'کلمه‌های من', // nieuw, nalezen
+    myWordsEmpty: 'بعد از اولین درس، کلمه‌های شما اینجا هستند.', // nieuw, nalezen
+    wordNew: 'تازه', // nieuw, nalezen
+    wordAlmost: 'تقریباً', // nieuw, nalezen
+    wordSure: 'مطمئن', // nieuw, nalezen
     remindTitle: 'هر روز به من یادآوری کن',
     remindEvent: 'وقت هالندی (10 دقیقه)',
     remindHint: 'تقویم تیلفون به شما یادآوری می‌کند. هیچ چیز برای ما فرستاده نمی‌شود.',
