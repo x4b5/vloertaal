@@ -534,6 +534,7 @@ const lang: HelpLanguageSource = {
     playPerfect: "Khalad la'aan:", // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: "Hadafka maanta", // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: "Hadafka maanta waad gaartay!", // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'Hal cashar ama ku celinta maanta', // nieuw, nalezen
     infoMore: "Sharax dheeraad ah", // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: "Ku saabsan talooyinkan", // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: "Khabiir weli ma hubin sharraxaaddan.", // nieuw, nalezen // nagelezen AI 28 nov

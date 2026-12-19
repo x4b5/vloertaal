@@ -534,6 +534,7 @@ const lang: HelpLanguageSource = {
     playPerfect: 'ብዘይ ጌጋ:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'ናይ ሎሚ ዕላማ', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'ናይ ሎሚ ዕላማ ተበጺሑ!', // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'ሓደ ትምህርቲ ወይ ናይ ሎሚ ድግግም', // nieuw, nalezen
     infoMore: 'ተወሳኺ መብርሂ', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'ብዛዕባ እዞም ምኽርታት', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'እዚ መብርሂ ገና ብክኢላ ኣይተፈተሸን።', // nieuw, nalezen // nagelezen AI 28 nov

@@ -698,6 +698,7 @@ export const uiEn = {
   playPerfect: 'No mistakes:',
   playDayGoal: "Today's goal",
   playDayGoalDone: "Today's goal reached!",
+  playDayGoalWhat: "One lesson or today's review",
   /* An ⓘ that opens a side matter in place (src/components/InfoMore.tsx): its label says what is behind it. */
   infoMore: 'More explanation',
   tipsAbout: 'About these tips',

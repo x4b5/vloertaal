@@ -609,6 +609,7 @@ export const uiNl: Record<UiKey, UiText> = {
   playPerfect: 'Geen fouten:',
   playDayGoal: 'Doel van vandaag',
   playDayGoalDone: 'Doel van vandaag gehaald!',
+  playDayGoalWhat: 'Eén les of de herhaling',
   infoMore: 'Meer uitleg',
   tipsAbout: 'Over deze tips',
   tipsNotChecked: 'Deze uitleg is nog niet nagekeken door een expert.',

@@ -534,6 +534,7 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Aucune erreur :', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Objectif du jour', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Objectif du jour atteint !', // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'Une leçon ou la révision du jour', // nieuw, nalezen
     infoMore: 'Plus d’explications', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'À propos de ces conseils', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Un expert n’a pas encore vérifié cette explication.', // nieuw, nalezen // nagelezen AI 28 nov

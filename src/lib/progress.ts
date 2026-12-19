@@ -69,7 +69,7 @@ export interface Progress {
   playAsked?: true;
   /** All points earned in the game mode (src/lib/play.ts), shown on a lesson's result. */
   playPoints?: number;
-  /** Today's points in the game mode, for the day's goal (src/lib/play.ts DAY_GOAL). */
+  /** Today's points in the game mode; its day is the day's goal (src/lib/play.ts dayGoalDone). */
   playDay?: { day: string; points: number };
   /** Lessons finished in the game mode (until 12 December 2026 each put a tool in the toolbox). */
   playLessons?: number;
