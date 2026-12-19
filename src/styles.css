@@ -6181,4 +6181,3 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .report-sheet a.btn { text-decoration: none; }
 .report-sheet .report-say:empty { display: none; }
 .report-sheet:dir(rtl) .sheet-second-icon svg { transform: scaleX(-1); }
-
