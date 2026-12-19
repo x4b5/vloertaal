@@ -28,11 +28,19 @@ describe('the first page: the language, with "Ik spreek al (een beetje) Nederlan
     expect(m.indexOf('lang-btn-dutch')).toBeLessThan(m.indexOf('>English<'));
   });
 
-  it('the guess page keeps two answers (yes, other language)', () => {
+  // The UX round, 19 December 2026: on a phone in Polish this page comes, not the list with
+  // "Nederlands" on top, so it has its own way to "Hoe goed spreek je Nederlands?".
+  it('the guess page: yes, "I already speak some Dutch", other language (three, never more)', () => {
     setRulesTrack(true);
     const m = html(createElement(Onboarding, { onDone: () => {}, guess: 'pl' }));
     expect(m).toContain('lang-guess');
-    expect(m.match(/class="max3-card /g)).toHaveLength(2);
+    expect(m.match(/class="max3-card /g)).toHaveLength(3);
+    expect(m).toContain('Mówię już trochę po niderlandzku');
+    expect(m.indexOf('Mówię już')).toBeLessThan(m.indexOf('Inny język'));
+    setRulesTrack(false);
+    const off = html(createElement(Onboarding, { onDone: () => {}, guess: 'pl' }));
+    expect(off.match(/class="max3-card /g)).toHaveLength(2);
+    setRulesTrack(true);
   });
 
   it('Settings keeps the help languages only (no Werkregels card)', () => {

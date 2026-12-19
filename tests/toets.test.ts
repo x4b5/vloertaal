@@ -13,7 +13,7 @@ import { letterSteps } from '../src/lib/letters';
 import { emptyProgress, mergeBackup, parseBackup, type Progress, backupFile, replaceWithBackup } from '../src/lib/progress';
 import { createRng } from '../src/lib/random';
 import {
-  answerMode, END_DAYS, growthOf, INSTAP_FROM_LESSONS, INSTAP_UNTIL_LESSONS, knownExact, knownOf, recordToets, resultOf, rightId, scoreOf, settingsMoment,
+  answerMode, END_DAYS, growthOf, INSTAP_FROM_LESSONS, INSTAP_UNTIL_LESSONS, knownExact, knownOf, recordToets, resultOf, rightId, scoreOf, settingsMoment, endNotYet,
   speakSentence, toetsLater, toetsLine, toetsOffer, toetsQuestions, type ToetsAnswer, type ToetsQuestion, type ToetsTally,
 } from '../src/lib/toets';
 import { durfThenNow, readDurf, readToets, runTally, type ToetsDurf, type ToetsRun, type ToetsScore } from '../src/lib/toetsState';
@@ -365,6 +365,19 @@ describe('"Wat ken je al?": when it is offered', () => {
     expect(toetsOffer(end, day(2026, 12, 1), 9)).toBeNull();
     expect(settingsMoment(end, day(2026, 12, 1), 9)).toBe('eind');
     expect(settingsMoment(taal, day(2026, 12, 1), 0)).toBe('instap');
+  });
+
+  // The UX round, 19 December 2026: Settings started the end the day after the start.
+  it('Settings has no test between the start and a due end (endNotYet)', () => {
+    expect(endNotYet(taal, day(2026, 10, 2), 0)).toBe(false);
+    const done = recordToets(taal, 'instap', tally, day(2026, 10, 1), 1);
+    expect(endNotYet(done, day(2026, 10, 2), 1)).toBe(true);
+    expect(endNotYet(done, day(2026, 10, 1 + END_DAYS), 1)).toBe(false);
+    expect(endNotYet(done, day(2026, 10, 10), 4)).toBe(false);
+    const end = recordToets(done, 'eind', tally, day(2026, 10, 29), 4);
+    expect(endNotYet(end, day(2026, 11, 1), 4)).toBe(false);
+    // Passed over: the start stays in Settings.
+    expect(endNotYet(toetsLater(taal, 'instap', day(2026, 10, 1), 0), day(2026, 10, 2), 0)).toBe(false);
   });
 
   it('the check of Starten (instapCheck): a start of form 2 needs the same share with the guessing out, 6 of 7', () => {

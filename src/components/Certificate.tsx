@@ -167,7 +167,7 @@ function ShareGlyph() {
  * also be printed; the picture saved as a PNG where files cannot be shared) and
  * [Change name]. The name is asked first, on its own page.
  */
-export function CertificateScreen({ unit, day, lang, onBack, sector, region, completed }: {
+export function CertificateScreen({ unit, day, lang, onBack, onNext, sector, region, completed }: {
   unit: Unit;
   /** The lessons done: the certificate counts only those (certData). */
   completed?: Record<string, unknown>;
@@ -178,6 +178,12 @@ export function CertificateScreen({ unit, day, lang, onBack, sector, region, com
   day: string;
   lang?: HelpLanguage;
   onBack: () => void;
+  /**
+   * Opened from "Certificaat behaald" with more to come (the streak, "Zo blijf je oefenen"): a
+   * yellow Continue, as on the other screens after a lesson (the UX round, 19 December 2026: the
+   * back arrow was the only way on, and it went forward). Bewaar of deel is then the second button.
+   */
+  onNext?: () => void;
 }) {
   const [stored] = useState(loadCertName);
   const [name, setName] = useState(stored ?? '');
@@ -297,12 +303,18 @@ export function CertificateScreen({ unit, day, lang, onBack, sector, region, com
         <NlPair nlFirst nl={CERT_NOTE} text={ui('certPractice', lang)} />
       </p>
       <div className="cert-actions cert-actions-one">
-        <button type="button" className="btn btn-primary cert-btn cert-share" onClick={share} aria-disabled={busy || undefined} dir={rtl ? 'rtl' : undefined}>
+        <button type="button" className={`btn ${onNext ? '' : 'btn-primary'} cert-btn cert-share`} onClick={share} aria-disabled={busy || undefined} dir={rtl ? 'rtl' : undefined}>
           <ShareGlyph />
           <span className="cert-btn-text">
             <NlPair nlFirst nl="Bewaar of deel" className="cert-btn-gloss" text={ui('certSaveShare', lang)} />
           </span>
         </button>
+        {onNext && (
+          <button type="button" className="btn btn-go btn-primary cert-next" onClick={onNext} dir={rtl ? 'rtl' : undefined}>
+            <Bi className="btn-label" text={ui('continue', lang)} />
+            <span className="btn-block" aria-hidden><ChevronIcon size={26} /></span>
+          </button>
+        )}
       </div>
       {saved && (
         <p className="keep-ok cert-saved" role="status"><CheckIcon size={20} /><Bi text={ui('certSaved', lang)} /></p>
@@ -575,7 +587,10 @@ export function CoachCardScreen({ progress, lang, onBack, today: fixedToday }: {
     <div className="screen cert-screen kaart-screen" ref={view}>
       <div className="screen-head" dir={rtl ? 'rtl' : undefined}>
         <ChromeBack lang={lang} onBack={onBack} />
+        {/* "Voor je begeleider" above it: the name of the button on Hulp that opens it (the UX
+            round, 19 December 2026: another name on the screen than on the button). */}
         <h1>
+          <span className="kaart-kicker"><NlPair nlFirst nl="Voor je begeleider" nlClass="kaart-kicker-nl" text={ui('forCoach', lang)} /></span>
           <NlPair nlFirst nl="Laat zien hoe het gaat" nlClass="cert-screen-nl" text={ui('coachCard', lang)} />
         </h1>
       </div>

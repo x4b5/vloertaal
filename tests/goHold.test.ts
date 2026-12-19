@@ -176,10 +176,11 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
     expect(goClass('intro:w.hesje', '7', '')).toBe('');
   });
 
-  it('shows a held Continue grey and not tappable, filling up from the start side (the owner, 14 December 2026)', () => {
+  it('shows a held Continue grey, filling up from the start side (the owner, 14 December 2026)', () => {
     const css = readFileSync('src/styles.css', 'utf8');
     const rule = css.match(/\.btn\.btn-filling\s*\{([^}]*)\}/)?.[1] ?? '';
-    expect(rule).toContain('pointer-events: none');
+    // A tap reaches it (the UX round, 19 December 2026): it plays what Continue waits for, never goes on.
+    expect(rule).not.toContain('pointer-events: none');
     // Whole from the first frame (no fade-in), and its own yellow under the grey cover all along.
     expect(rule).toContain('animation: none');
     expect(rule).toContain('transition: none');
@@ -191,14 +192,16 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
     expect(css).toContain('.btn.btn-filled { animation: none; }');
   });
 
-  it('is what the lesson player uses for its footer button (held: invisible and not tappable)', () => {
+  it('is what the lesson player uses for its footer button (held: grey, and a tap only listens first)', () => {
     const src = readFileSync('src/components/LessonPlayer.tsx', 'utf8');
     expect(src).toContain('goHeld(holdId, key, goOpened)');
     expect(src).toContain('goClass(holdId, key, goOpened)');
-    expect(src).toContain('disabled={!answer || held}');
+    expect(src).toContain('disabled={!answer}');
+    expect(src).toContain('aria-disabled={held || undefined}');
+    // A tap while held never goes on: it returns before next() and check().
+    expect(src).toMatch(/if \(held\) \{[^}]*tip-speak-hand[^}]*return;\s*\}/);
     // While held: all grey until this card's "Zeg het hardop" is done, then filling in GO_DELAY_MS.
     expect(src).toContain('{held && <GoFill ms={GO_HOLD_MAX_MS} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}');
-    expect(src).toContain('if (held) return;');
     // Each card that shows "Zeg het hardop" tells the player when it is done (its bar is full).
     expect(src).toMatch(/<IntroCard [^>]*onSayDone=\{onSayDone\}/);
     expect(src).toMatch(/<TipCard [^>]*onSayDone=\{onSayDone\}/);

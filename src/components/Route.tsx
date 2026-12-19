@@ -61,6 +61,9 @@ import { SEARCH_MIN, searchKey, searchTopics } from '../lib/topicSearch';
  * not fit waits for a home with room. They never take the lesson's place: the yellow card is the
  * next step on the path (verbeterplan fase 2, 4 November 2026).
  */
+
+/** How much of the current lesson's card (one button) must be above the bottom bar on opening, in px. */
+const CARD_IN_SIGHT = 88;
 export function Route({ progress, lang, access = 'full', daily, onDaily, onStart, onRestart, onPick, onAll, onUpgrade, arrived, onArrived, focusUnit, onFocused, lockedLink, note, lines, unlocked = false, offer }: {
   progress: Progress;
   /** A card in the place of the block and today's review, with two buttons ("Er is iets veranderd",
@@ -159,7 +162,9 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
       const target = ref.current?.querySelector<HTMLElement>(block ? '.bay-now .bay-card' : '.rb-choose') ?? null;
       if (!target) return;
       const r = target.getBoundingClientRect();
-      if (r.bottom <= foot - 8) return;
+      // The whole card is the button: enough of it in sight is enough (the UX round, 19 December
+      // 2026: on a 320 px phone the scroll took the level and the day's goal half out of view).
+      if (r.bottom <= foot - 8 || r.top + CARD_IN_SIGHT <= foot - 8) return;
       // Its bottom just above the bar, but never its top under the top bar.
       const by = Math.min(r.bottom - foot + 12, r.top - top - 12);
       if (by > 0) window.scrollBy({ top: by, behavior: 'auto' });

@@ -26,7 +26,7 @@ export const TABS: Record<Tab, string> = {
 
 /** The first run, one question a page, in this order (src/lib/onboarding.ts). */
 export const START_STEPS: Record<OnbStep, string> = {
-  language: 'Kies je taal. "Nederlands" staat bovenaan: daarna "Hoe goed spreek je Nederlands?". "Een beetje" of "Goed" opent Werkregels, "Nog niet" gaat terug naar de talen.',
+  language: 'Kies je taal. Een telefoon in een hulptaal vraagt eerst "Polski?": Ja, "Ik spreek al wat Nederlands" of Andere taal. In de lijst staat "Nederlands" bovenaan. Beide gaan naar "Hoe goed spreek je Nederlands?". "Een beetje" of "Goed" opent Werkregels, "Nog niet" gaat terug.',
   gender: 'Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.',
   read: 'Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen).',
   gate: 'De code. Staat uit zolang alles open is voor iedereen.',
@@ -48,7 +48,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   result: { groep: 'na de les', naam: 'Uitslag', wat: 'Hoeveel goed, nieuwe woorden, de volgende les, en hooguit één vraag of aanbod.', via: 'Na elke les.' },
   samen: { groep: 'na de les', naam: 'Oefen samen', wat: 'De gesprekjes van de les, met z\'n tweeën op één telefoon.', via: 'De uitslag.' },
   'cert-earned': { groep: 'na de les', naam: 'Certificaat behaald', wat: 'Het onderwerp is af.', via: 'Na de uitslag van de laatste les van een onderwerp.' },
-  certificate: { groep: 'na de les', naam: 'Certificaat', wat: 'Het certificaat van één onderwerp, om te laten zien of te delen.', via: 'Certificaat behaald, of Instellingen.' },
+  certificate: { groep: 'na de les', naam: 'Certificaat', wat: 'Het certificaat van één onderwerp, om te laten zien of te delen. Vanuit Certificaat behaald met een gele Verder.', via: 'Certificaat behaald, of Instellingen.' },
   pocket: { groep: 'na de les', naam: 'Spiekkaartje', wat: 'De vijf handigste zinnen van een onderwerp.', via: 'Certificaat behaald.' },
   colleague: { groep: 'na de les', naam: 'Voor je collega', wat: 'Een kaart om aan een collega te laten zien.', via: 'Het eerste certificaat, of Hulp.' },
   streak: { groep: 'na de les', naam: 'Dagen op rij', wat: 'De reeks ging omhoog. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?".', via: 'Na de eerste les van de dag.' },
@@ -65,9 +65,9 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   'gelukt-done': { groep: 'leren', naam: 'Gelukt!', wat: 'Bram zegt hoeveel zinnen je al op je werk hebt gezegd.', via: 'Na "Ja, gelukt".' },
 
   'toets-offer': { groep: 'toets', naam: 'Wat ken je al? (het aanbod)', wat: 'Doe de toets, of later.', via: 'De regel onder de volgende les op Route.' },
-  toets: { groep: 'toets', naam: 'Wat ken je al? (de toets)', wat: 'Ongeveer tien minuten.', via: 'Het aanbod, of Instellingen.' },
+  toets: { groep: 'toets', naam: 'Wat ken je al? (de toets)', wat: 'Ongeveer tien minuten. ✕ of terug opent eerst Pauze.', via: 'Het aanbod, of Instellingen.' },
   'toets-result': { groep: 'toets', naam: 'Uitslag van de toets', wat: 'Drie balken, voor en na.', via: 'Na de toets.' },
-  'toets-page': { groep: 'toets', naam: 'De toets in Instellingen', wat: 'De uitslagen terugzien, of de toets doen.', via: 'Instellingen.' },
+  'toets-page': { groep: 'toets', naam: 'De toets in Instellingen', wat: 'De uitslagen terugzien, of de toets doen. Tussen de eerste en de tweede toets: geen knop, de tweede komt later op de startpagina.', via: 'Instellingen.' },
 
   settings: { groep: 'instellingen en over', naam: 'Instellingen', wat: 'Het menu en alle pagina\'s eronder: taal, sector, geluid, tekst, voortgang bewaren.', via: 'Het tabblad Instellingen.' },
   about: { groep: 'instellingen en over', naam: 'Over', wat: 'Wie erachter zit, privacy, contact, de versie.', via: 'Het tabblad Over.' },

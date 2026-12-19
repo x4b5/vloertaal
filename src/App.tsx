@@ -110,7 +110,7 @@ export type View =
   /** "Certificaat behaald": once, after the result of a unit's last lesson (then the streak, if it went up). */
   | { name: 'cert-earned'; unit: string; after?: AfterStep[] }
   /** A unit's certificate; after: opened from "Certificaat behaald", the streak milestone still follows. */
-  | { name: 'certificate'; unit: string; after?: AfterStep[] }
+  | { name: 'certificate'; unit: string; after?: AfterStep[]; earned?: boolean }
   /** A unit's pocket card ("Spiekkaartje"): its five most useful phrases. */
   | { name: 'pocket'; unit: string; after?: AfterStep[] }
   | { name: 'streak'; streak: number }
@@ -444,8 +444,8 @@ export default function App() {
     const onPop = () => {
       goingBack.current = false;
       if (adminRequested()) return; // #beheer: the hashchange handler opens the admin page
-      if ((viewRef.current.name === 'lesson' || viewRef.current.name === 'check') && !leaving.current) {
-        // Stay in the lesson (put its entry back) and open its pause sheet.
+      if ((viewRef.current.name === 'lesson' || viewRef.current.name === 'check' || viewRef.current.name === 'toets') && !leaving.current) {
+        // Stay in the lesson or the test (put its entry back) and open its pause sheet.
         const lesson = viewRef.current;
         history.pushState({ view: lesson, depth: (current()?.depth ?? 0) + 1 } satisfies Entry, '');
         setLessonBack((n) => n + 1);
@@ -1166,11 +1166,11 @@ export default function App() {
       // After "Certificaat behaald", the day-streak milestone still follows (once per day).
       const on = () => onward(view.after);
       return view.name === 'cert-earned' ? (
-        <CertEarned unit={unit} day={day} lang={lang} sector={progress.sector} completed={progress.completed} region={progress.region} onView={() => replace({ name: 'certificate', unit: unit.id, after: view.after })} onLater={on}
+        <CertEarned unit={unit} day={day} lang={lang} sector={progress.sector} completed={progress.completed} region={progress.region} onView={() => replace({ name: 'certificate', unit: unit.id, after: view.after, earned: true })} onLater={on}
           onPocket={() => replace({ name: 'pocket', unit: unit.id, after: view.after })}
           onColleague={colleagueAtCertificate(progress) ? () => replace({ name: 'colleague', after: view.after ?? [] }) : undefined} />
       ) : (
-        <CertificateScreen unit={unit} day={day} lang={lang} sector={progress.sector} completed={progress.completed} region={progress.region} onBack={on} />
+        <CertificateScreen unit={unit} day={day} lang={lang} sector={progress.sector} completed={progress.completed} region={progress.region} onBack={on} onNext={view.earned ? on : undefined} />
       );
     }
     case 'pocket': {
@@ -1357,7 +1357,8 @@ export default function App() {
           key={view.moment}
           moment={view.moment}
           lang={lang}
-          onQuit={back}
+          backSignal={lessonBack}
+          onQuit={() => { leaving.current = true; back(); }}
           onDone={({ tally, voice, durf }) => {
             const moment = view.moment;
             // "Durf je dit?" goes with the run, on this phone only; the count below never has it.

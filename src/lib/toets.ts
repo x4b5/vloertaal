@@ -72,6 +72,16 @@ export function toetsOffer(p: Progress, today: Date, unitsDone = taalUnitsDone(p
   return days >= END_DAYS || unitsDone - (t.unitsAt ?? 0) >= END_UNITS ? 'eind' : null;
 }
 
+/**
+ * Settings has no "Doe de toets" between the start and the end (the owner, 19 December 2026, from
+ * the UX round): right after the start it began the end at once, the end was then done and its
+ * offer never came; a before-and-after a day apart tells nothing. Until the end is due, Settings
+ * shows the last result and says the next one comes on the home.
+ */
+export function endNotYet(p: Progress, today: Date, unitsDone = taalUnitsDone(p, today)): boolean {
+  return Boolean(p.toets?.instap) && !p.toets?.eind && toetsOffer(p, today, unitsDone) !== 'eind';
+}
+
 /** The moment Settings starts: the end once the start was done (or the end is due), else the start. */
 export function settingsMoment(p: Progress, today: Date, unitsDone = taalUnitsDone(p, today)): ToetsMoment {
   if (p.toets?.instap || p.toets?.eind) return 'eind';

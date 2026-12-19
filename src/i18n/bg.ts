@@ -85,6 +85,8 @@ const lang: HelpLanguageSource = {
     quitHint: 'Отговорите ти в този урок няма да се запазят.',
     keepGoing: 'Продължи',
     stopLesson: 'Спри урока',
+    stopToets: 'Спри теста', // nieuw, nalezen
+    toetsQuitHint: 'Отговорите ти в този тест няма да се запазят.', // nieuw, nalezen
     fullVersion: 'Пълна версия',
     unlockFull: 'Отключи пълната версия',
     unlockHint: 'С кода се отварят всички уроци. Кодът е безплатен. Още нямаш код? Попитай учителя или наставника си или ни пиши:',
@@ -203,6 +205,8 @@ const lang: HelpLanguageSource = {
     reportLabel: 'Съобщи за нещо', // nieuw, nalezen
     reportAsk: 'Видя ли грешка? Изпрати ни имейл. Можеш да пишеш на своя език. Мястото в урока вече е вътре.', // nieuw, nalezen
     reportWrite: 'Напиши имейл', // nieuw, nalezen
+    reportSwitchOn: 'Бутонът „Съобщи“ е включен в уроците. Докосни, за да го изключиш', // nieuw, nalezen
+    reportSwitchOff: 'Бутонът „Съобщи“ е изключен. Докосни, за да го включиш', // nieuw, nalezen
     quitKept: 'Напредъкът ти се запазва. Можеш да продължиш по-късно.',
     bestAnswer: 'Най-добър отговор',
     inReview: 'в проверка',
@@ -295,8 +299,11 @@ const lang: HelpLanguageSource = {
     genderNone: 'Предпочитам да не казвам',
     langGuessYes: 'Да',
     langGuessOther: 'Друг език',
+    langGuessDutch: 'Вече говоря малко нидерландски', // nieuw, nalezen
     settingsLangMe: 'Език и аз',
     settingsLessons: 'Уроци',
+    waybillRules: 'Правила', // nieuw, nalezen
+    waybillStreak: 'Най-дълга поредица', // nieuw, nalezen
     settingsPhone: 'Този телефон',
     settingOn: 'Включено',
     settingOff: 'Изключено',
@@ -393,6 +400,7 @@ const lang: HelpLanguageSource = {
     toetsYouNow: 'Ти сега', // nieuw, nalezen // nagelezen AI 28 nov
     toetsKeepGoing: 'Упражнявай се малко всеки ден. Така ще научаваш все повече.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsStart: 'Направи теста', // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNextLater: 'Следващият тест идва по-късно. Тогава ще го видиш на началната си страница.', // nieuw, nalezen
     toetsIdk: 'Не знам', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMore: 'Повече от тогава', // nieuw, nalezen // nagelezen AI 28 nov
     toetsSame: 'Горе-долу същото', // nieuw, nalezen // nagelezen AI 28 nov

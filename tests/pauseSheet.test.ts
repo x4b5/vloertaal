@@ -49,6 +49,20 @@ describe('the pause sheet', () => {
     });
   }
 
+  // The owner, 19 December 2026 (UX round): ✕ and Back stopped "Wat ken je al?" at once.
+  it('the test has its own sheet: Keep going and Stop the test, no "Without sound"', () => {
+    for (const code of ['pl', 'ar', undefined] as const) {
+      const lang = code ? getHelpLanguage(code) : undefined;
+      const html = renderToStaticMarkup(createElement(PauseSheet, { lang, kept: false, toets: true, onKeep: () => {}, onStop: () => {} }));
+      expect(html.match(/<button\b/g)).toHaveLength(2);
+      expect(html).not.toContain('sheet-sound');
+      expect(html).toContain(ui('stopToets', lang).en);
+      expect(html).toContain(ui('toetsQuitHint', lang).en);
+      expect(html).not.toContain(ui('stopLesson', lang).en);
+      if (lang) expect(html).toContain(ui('stopToets', lang).help ?? '');
+    }
+  });
+
   it('styles the pressed toggle like a picked card', () => {
     const css = readFileSync(new URL('../src/styles.css', import.meta.url), 'utf8');
     expect(css).toMatch(/\.sheet-sound\.picked[^{]*\{[^}]*border-color: var\(--edge-strong\)/);

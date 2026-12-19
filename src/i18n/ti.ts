@@ -85,6 +85,8 @@ const lang: HelpLanguageSource = {
     quitHint: { m: 'መልስታትካ ኣብዚ ትምህርቲ ኣይዕቀብን እዩ።', f: 'መልስታትኪ ኣብዚ ትምህርቲ ኣይዕቀብን እዩ።', x: 'መልስታትኩም ኣብዚ ትምህርቲ ኣይዕቀብን እዩ።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     keepGoing: { m: 'ቀጽል', f: 'ቀጽሊ', x: 'ቀጽሉ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     stopLesson: { m: 'ትምህርቲ ደው ኣብል', f: 'ትምህርቲ ደው ኣብሊ', x: 'ትምህርቲ ደው ኣብሉ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    stopToets: { m: 'ፈተና ደው ኣብል', f: 'ፈተና ደው ኣብሊ', x: 'ፈተና ደው ኣብሉ' }, // nieuw, nalezen
+    toetsQuitHint: { m: 'መልስታትካ ኣብዚ ፈተና ኣይዕቀብን እዩ።', f: 'መልስታትኪ ኣብዚ ፈተና ኣይዕቀብን እዩ።', x: 'መልስታትኩም ኣብዚ ፈተና ኣይዕቀብን እዩ።' }, // nieuw, nalezen
     fullVersion: 'ምሉእ ቨርዥን',
     unlockFull: { m: 'ምሉእ ቨርዥን ክፈት', f: 'ምሉእ ቨርዥን ክፈቲ', x: 'ምሉእ ቨርዥን ክፈቱ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     unlockHint: { m: 'ብኮድ ኩሉ ትምህርትታት ይኽፈት። እቲ ኮድ ብነጻ እዩ። ገና ኮድ የብልካን? መምህርካ ወይ ኣማኻሪኻ ሕተት፡ ወይ ኢመይል ስደደልና፡', f: 'ብኮድ ኩሉ ትምህርትታት ይኽፈት። እቲ ኮድ ብነጻ እዩ። ገና ኮድ የብልክን? መምህርኪ ወይ ኣማኻሪኺ ሕተቲ፡ ወይ ኢመይል ስደድልና፡' },
@@ -204,6 +206,8 @@ const lang: HelpLanguageSource = {
     reportLabel: 'ገለ ሓብር', // nieuw, nalezen
     reportAsk: { m: 'ጌጋ ርኢኻ ዶ? ኢመይል ስደደልና። ብቋንቋኻ ክትጽሕፍ ትኽእል ኢኻ። ኣብ ትምህርቲ ዘለኻዮ ቦታ ድሮ ኣብኡ ተጻሒፉ ኣሎ።', f: 'ጌጋ ርኢኺ ዶ? ኢመይል ስደድልና። ብቋንቋኺ ክትጽሕፊ ትኽእሊ ኢኺ። ኣብ ትምህርቲ ዘለኽዮ ቦታ ድሮ ኣብኡ ተጻሒፉ ኣሎ።', x: 'ጌጋ ርኢኹም ዶ? ኢመይል ስደዱልና። ብቋንቋኹም ክትጽሕፉ ትኽእሉ ኢኹም። ኣብ ትምህርቲ ዘለኹምዎ ቦታ ድሮ ኣብኡ ተጻሒፉ ኣሎ።' }, // nieuw, nalezen
     reportWrite: 'ኢመይል ምጽሓፍ', // nieuw, nalezen
+    reportSwitchOn: 'መልጎም ሓብር ኣብ ትምህርትታት ተወሊዑ ኣሎ። ንምጥፋእ ጠውቑ', // nieuw, nalezen
+    reportSwitchOff: 'መልጎም ሓብር ጠፊኡ ኣሎ። ንምውላዕ ጠውቑ', // nieuw, nalezen
     quitKept: { m: 'ዝገበርካዮ ይዕቀብ እዩ። ደሓር ክትቅጽል ትኽእል ኢኻ።', f: 'ዝገበርክዮ ይዕቀብ እዩ። ደሓር ክትቅጽሊ ትኽእሊ ኢኺ።' },
     bestAnswer: 'ዝበለጸ መልሲ',
     inReview: 'ይምርመር ኣሎ',
@@ -296,8 +300,11 @@ const lang: HelpLanguageSource = {
     genderNone: 'ክገልጾ ኣይደልን',
     langGuessYes: 'እወ',
     langGuessOther: 'ካልእ ቋንቋ',
+    langGuessDutch: 'ሒደት ሆላንድኛ እዛረብ እየ', // nieuw, nalezen
     settingsLangMe: 'ቋንቋን ኣነን',
     settingsLessons: 'ትምህርትታት',
+    waybillRules: 'ሕግታት', // nieuw, nalezen
+    waybillStreak: 'ዝነውሐ ተኸታታሊ', // nieuw, nalezen
     settingsPhone: 'እዚ ተሌፎን',
     settingOn: 'ክፉት',
     settingOff: 'ዕጹው',
@@ -394,6 +401,7 @@ const lang: HelpLanguageSource = {
     toetsYouNow: { m: 'ንስኻ ሕጂ', f: 'ንስኺ ሕጂ', x: 'ንስኹም ሕጂ' }, // nieuw, nalezen // nagelezen AI 28 nov
     toetsKeepGoing: { m: 'መዓልታዊ ቁሩብ ተለማመድ። ከምኡ ብዝያዳ ትማሃር።', f: 'መዓልታዊ ቁሩብ ተለማመዲ። ከምኡ ብዝያዳ ትማሃሪ።', x: 'መዓልታዊ ቁሩብ ተለማመዱ። ከምኡ ብዝያዳ ትማሃሩ።' }, // nieuw, nalezen // nagelezen AI 28 nov
     toetsStart: { m: 'ፈተና ጀምር', f: 'ፈተና ጀምሪ', x: 'ፈተና ጀምሩ' }, // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNextLater: 'ዝቕጽል ፈተና ደሓር ይመጽእ። ሽዑ ኣብ ቀዳማይ ገጽ ክርአ እዩ።', // nieuw, nalezen
     toetsIdk: 'ኣይፈልጥን', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMore: 'ካብ ቅድሚ ይበዝሕ', // nieuw, nalezen // nagelezen AI 28 nov
     toetsSame: 'ዳርጋ ሓደ ዓይነት', // nieuw, nalezen // nagelezen AI 28 nov

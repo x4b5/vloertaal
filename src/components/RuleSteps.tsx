@@ -7,7 +7,7 @@ import { askWhoCard } from '../content/regels/askWho';
 import { ruleIconId } from '../content/regels/ruleIcons';
 import { ruleAdviceLine, ruleStaleLine } from '../content/regels/disclaimer';
 import { langTag, said, ui } from '../i18n';
-import { autoSpeakLong, surelySilent } from '../lib/audio';
+import { autoSpeakLong, canSay, surelySilent } from '../lib/audio';
 import { getSpeakSpeed } from '../lib/speakSpeed';
 import { sayMode } from '../lib/sayAloud';
 import { sentences } from '../lib/dutch';
@@ -20,6 +20,7 @@ import { SpeakButton } from './SpeakButton';
 import { SpokenWords } from './SpokenWords';
 import { SpeedSlider } from './SpeedSlider';
 import { useSpeakSpeed } from './useSpeakSpeed';
+import { useVoices } from './useVoices';
 import { DialectLine } from './Dialect';
 import { WordPicture } from '../pictures';
 
@@ -319,6 +320,8 @@ export function ModelLine({ ex, lang, onAnswer, soundOff = false, onSayDone }: R
   // itself, so the line shows when it has sounded (src/lib/sayAloud.ts), softly without sound.
   // The speed chosen on the slider (src/lib/speakSpeed.ts), shared with the other cards that have one.
   const [speed] = useSpeakSpeed();
+  // Re-checked when the phone's voices or the recorded voices arrive (the slider shows with a voice).
+  useVoices();
   const sayLine = useSayAloud(step.nl, sayMode(soundOff, surelySilent(step.nl)), () => 0);
   useEffect(() => { if (sayLine.done) onSayDone?.(); }, [sayLine.done]); // eslint-disable-line react-hooks/exhaustive-deps
   // "You" say it: a neutral person icon, with the voice of the learner's character. A recording
@@ -348,8 +351,9 @@ export function ModelLine({ ex, lang, onAnswer, soundOff = false, onSayDone }: R
             <Say text={step.nl} lang={lang} voice={voice} speed={speed} />
           </div>
         </div>
-        {/* Slow the voice down to say it along with the lit words. */}
-        <SpeedSlider lang={lang} />
+        {/* Slow the voice down to say it along with the lit words; only when something can say it
+            (the UX round, 19 December 2026: a slider beside a speaker that is not there). */}
+        {canSay(step.nl, voice) && <SpeedSlider lang={lang} />}
         <SayAloudLine {...sayLine} lang={lang} dutchOnly />
       </div>
     </div>

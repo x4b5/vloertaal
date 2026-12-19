@@ -51,11 +51,12 @@ const PAGE_STYLE = `
   .fout { color: #b3261e; font-size: 0.9rem; margin: 2px 0 0; min-height: 0; }
   @media (prefers-color-scheme: dark) { input[aria-invalid="true"] { border-color: #f2b8b5; } .fout { color: #f2b8b5; } }
   .knoppen { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 0; }
-  button, .knop { font: inherit; font-weight: 700; padding: 10px 14px; border-radius: 10px; border: 2px solid var(--ink); background: var(--card); color: var(--ink); cursor: pointer; }
+  button, .knop { font: inherit; font-weight: 700; min-height: 44px; padding: 10px 14px; border-radius: 10px; border: 2px solid var(--ink); background: var(--card); color: var(--ink); cursor: pointer; }
   button.hoofd { background: var(--yellow); color: #1e2226; border-color: #1e2226; }
-  button.weg { font-weight: 600; padding: 6px 10px; margin: 10px 0 0; border-color: var(--line); }
+  button.weg { font-weight: 600; padding: 6px 12px; margin: 10px 0 0; border-color: var(--line); }
   .knop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
-  .knop { position: relative; display: inline-block; }
+  .knop { position: relative; display: inline-flex; padding: 0; }
+  .knop label { display: flex; align-items: center; min-height: 40px; padding: 10px 14px; margin: 0; color: inherit; font-size: inherit; cursor: pointer; }
   dl.totaal { margin: 0; }
   dl.totaal div { padding: 6px 0; border-bottom: 1px solid var(--line); }
   dl.totaal div:last-child { border-bottom: 0; }
@@ -107,7 +108,7 @@ export function groepPage(): string {
 <button type="button" id="kopieer" class="hoofd">Kopieer de totalen</button>
 <button type="button" id="als-tekst">Bewaar als tekst</button>
 <button type="button" id="als-csv">Bewaar als CSV</button>
-<span class="knop"><label for="open-csv" style="display:inline;color:inherit;font-size:inherit;margin:0">Open een CSV</label><input type="file" id="open-csv" accept=".csv,text/csv,text/plain" /></span>
+<span class="knop"><label for="open-csv">Open een CSV</label><input type="file" id="open-csv" accept=".csv,text/csv,text/plain" /></span>
 </div>
 <p class="melding" id="bewaar-msg" role="status"></p>
 </section>

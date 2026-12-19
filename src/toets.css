@@ -31,7 +31,7 @@
 .toets-btn-label { display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
 .btn-primary .toets-btn-nl { color: var(--on-yellow-soft); }
 .toets-later { min-height: 52px; background: var(--card); color: var(--ink); flex-direction: column; gap: 0; line-height: 1.2; }
-.toets-later:hover { background: var(--concrete-2); }
+@media (hover: hover) { .toets-later:hover { background: var(--concrete-2); } }
 .toets-later .bi-help { --help-size: 0.8em; font-weight: 400; }
 .toets-do, .toets-later { width: 100%; }
 .home-offer .rb-other { margin-top: 18px; }
@@ -138,7 +138,7 @@
   border: 2px solid var(--choice-edge); border-radius: var(--radius);
   transition: background-color 0.12s, border-color 0.12s, transform 0.12s var(--ease-out);
 }
-.toets-durf-face:hover { border-color: var(--edge-strong); }
+@media (hover: hover) { .toets-durf-face:hover { border-color: var(--edge-strong); } }
 .toets-durf-face:active { transform: translateY(1px); }
 .toets-durf-face.is-picked { border-color: var(--edge-strong); background: color-mix(in srgb, var(--yellow) 14%, var(--card)); }
 .toets-durf-face.is-picked .durf-face-bg { fill: var(--yellow); stroke: var(--on-yellow); }

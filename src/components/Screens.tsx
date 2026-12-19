@@ -275,6 +275,8 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
   const [level, setLevel] = useState(() => Boolean(rulesTop && rulesTrackOn() && !startWithList));
   /** "Nog niet": back in the list without "Nederlands", to choose a language for the explanation. */
   const [notYet, setNotYet] = useState(false);
+  /** "Hoe goed?" was opened from the guess page (its third card): "Nog niet" goes back there. */
+  const levelFromGuess = useRef(false);
   useEffect(() => {
     if (!level) return;
     if (!(history.state as { level?: number } | null)?.level) pushSubStep({ level: 1 });
@@ -326,7 +328,7 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
         onPick={(l) => {
           if (l !== 'not') { onDone('nl'); return; }
           setNotYet(true);
-          setList(true);
+          if (!levelFromGuess.current) setList(true);
           closeLevel();
         }}
       />
@@ -345,7 +347,7 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
             there (the owner's request, 2 November 2026: a clear menu). "Nederlands" on top (19
             December 2026), left out after "Nog niet". */}
         <ScrollBox className="lang-box" moreLabel="More languages">
-          <LanguagePicker onPick={onDone} onMissing={() => setMissing(true)} onDutch={rulesTrackOn() && !notYet ? () => setLevel(true) : undefined} />
+          <LanguagePicker onPick={onDone} onMissing={() => setMissing(true)} onDutch={rulesTrackOn() && !notYet ? () => { levelFromGuess.current = false; setLevel(true); } : undefined} />
         </ScrollBox>
         {/* For the coach or employer who opens vloertaal.nl first: where their page is, small and
             quiet under the choices (the fresh-eyes round, 19 December 2026: the start page had no
@@ -374,9 +376,16 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
       <ChoiceCards
         label={said(ui('chooseLanguage', g))}
         dir={g.dir}
-        onPick={(id) => (id === 'yes' ? onDone(g.code) : setList(true))}
+        onPick={(id) => {
+          if (id === 'yes') onDone(g.code);
+          else if (id === 'dutch') { levelFromGuess.current = true; setLevel(true); }
+          else setList(true);
+        }}
         options={[
           { id: 'yes', text: ui('langGuessYes', g), picture: <CheckIcon size={30} />, extra: <HelpSay text={g.ui.langGuessYes} lang={g} /> },
+          // A phone in the learner's own language shows this page, not the list with "Nederlands" on top
+          // (the UX round, 19 December 2026: Marta tapped "Tak" and never saw the work rules).
+          ...(rulesTrackOn() && !notYet ? [{ id: 'dutch' as const, text: ui('langGuessDutch', g), picture: <LevelBars n={2} />, next: true, extra: <HelpSay text={g.ui.langGuessDutch} lang={g} /> }] : []),
           { id: 'other', text: ui('langGuessOther', g), picture: <GlobeIcon size={30} />, next: true, extra: <HelpSay text={g.ui.langGuessOther} lang={g} /> },
         ]}
       />
@@ -756,16 +765,19 @@ function AboutBody({ text }: { text: Bilingual }) {
 
 /**
  * The "Melden" flag in every lesson (off by default, src/lib/report.ts) on or off again, in the app
- * itself: a link opened in Safari does not reach an app on an iPhone's home screen, this does. In
- * Dutch, like the flag and its mail. Small, at the bottom of Over.
+ * itself: a link opened in Safari does not reach an app on an iPhone's home screen, this does.
+ * Small, at the bottom of Over; in the help language too (the UX round, 19 December 2026: a
+ * learner saw a Dutch-only switch and could turn the flag off without knowing it).
  */
-function TesterSwitch() {
+function TesterSwitch({ lang }: { lang?: HelpLanguage }) {
   const [on, setOn] = useState(testerSwitch);
   const flip = () => { if (setTesterSwitch(!on)) setOn(!on); };
   return (
-    <button type="button" className="about-tester" aria-pressed={on} onClick={flip} lang="nl" dir="ltr">
+    <button type="button" className="about-tester" aria-pressed={on} onClick={flip} dir={lang?.dir === 'rtl' ? 'rtl' : undefined}>
       <FlagIcon size={18} />
-      <span>{on ? 'Knop Melden staat aan in de lessen. Tik om uit te zetten' : 'Knop Melden staat uit. Tik om aan te zetten'}</span>
+      <span className="about-tester-text">
+        <NlPair nlFirst nl={on ? 'Knop Melden staat aan in de lessen. Tik om uit te zetten' : 'Knop Melden staat uit. Tik om aan te zetten'} nlClass="about-tester-nl" text={ui(on ? 'reportSwitchOn' : 'reportSwitchOff', lang)} />
+      </span>
     </button>
   );
 }
@@ -900,7 +912,7 @@ export function About({ lang, onCoaches, onNews, dutch: dutchStart }: {
           ))}
         </ul>
       )}
-      <TesterSwitch />
+      <TesterSwitch lang={lang} />
       {/* Without "Wat is er nieuw?" (a test, a screenshot): the newest update's date as plain text. */}
       {!onNews && lastUpdate && <p className="about-updated muted small"><Bi text={lastUpdatedText(lastUpdate, lang)} /></p>}
       {/* Which deploy runs on this phone (the commit; src/lib/appUpdate.ts loads a newer one). */}

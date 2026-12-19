@@ -85,6 +85,8 @@ const lang: HelpLanguageSource = {
     quitHint: 'Твої відповіді в цьому уроці не збережуться.',
     keepGoing: 'Продовжити',
     stopLesson: 'Зупинити урок',
+    stopToets: 'Зупинити тест', // nieuw, nalezen
+    toetsQuitHint: 'Твої відповіді в цьому тесті не збережуться.', // nieuw, nalezen
     fullVersion: 'Повна версія',
     unlockFull: 'Відкрити повну версію',
     unlockHint: 'З кодом відкриваються всі уроки. Код безкоштовний. Ще немає коду? Запитай свого вчителя чи наставника або напиши нам:',
@@ -203,6 +205,8 @@ const lang: HelpLanguageSource = {
     reportLabel: 'Повідомити про щось', // nieuw, nalezen
     reportAsk: 'Бачиш помилку? Надішли нам e-mail. Можеш писати своєю мовою. Місце в уроці вже вказане.', // nieuw, nalezen
     reportWrite: 'Написати e-mail', // nieuw, nalezen
+    reportSwitchOn: 'Кнопка «Повідомити» увімкнена в уроках. Торкнися, щоб вимкнути', // nieuw, nalezen
+    reportSwitchOff: 'Кнопка «Повідомити» вимкнена. Торкнися, щоб увімкнути', // nieuw, nalezen
     quitKept: 'Твій прогрес збережено. Можеш продовжити пізніше.',
     bestAnswer: 'Найкраща відповідь',
     inReview: 'на перевірці',
@@ -295,8 +299,11 @@ const lang: HelpLanguageSource = {
     genderNone: 'Не хочу казати',
     langGuessYes: 'Так',
     langGuessOther: 'Інша мова',
+    langGuessDutch: 'Я вже трохи говорю нідерландською', // nieuw, nalezen
     settingsLangMe: 'Мова і я',
     settingsLessons: 'Уроки',
+    waybillRules: 'Правила', // nieuw, nalezen
+    waybillStreak: 'Найдовша серія', // nieuw, nalezen
     settingsPhone: 'Цей телефон',
     settingOn: 'Увімкнено',
     settingOff: 'Вимкнено',
@@ -393,6 +400,7 @@ const lang: HelpLanguageSource = {
     toetsYouNow: 'Ти зараз', // nieuw, nalezen // nagelezen AI 28 nov
     toetsKeepGoing: 'Займайся трохи щодня. Тоді ти знатимеш усе більше.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsStart: 'Пройти тест', // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNextLater: 'Наступний тест буде пізніше. Тоді ти побачиш його на своїй головній сторінці.', // nieuw, nalezen
     toetsIdk: 'Я не знаю', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMore: 'Більше, ніж тоді', // nieuw, nalezen // nagelezen AI 28 nov
     toetsSame: 'Приблизно так само', // nieuw, nalezen // nagelezen AI 28 nov

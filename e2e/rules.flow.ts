@@ -25,7 +25,7 @@ test('the work-rules track (Werkregels), from the first start to its first quest
   // A story, a rule card: Verder, until the first question (options to pick from).
   const question = page.locator('.player-body > .ex-slide .choice').first();
   for (let guard = 0; guard < 12 && !(await question.isVisible()); guard++) {
-    await tapUntilChanged(page, page.locator('.player-foot .btn-go:not([disabled])'));
+    await tapUntilChanged(page, page.locator('.player-foot .btn-go:not([disabled]):not([aria-disabled="true"])'));
   }
   await expect(question).toBeVisible();
   // Its kind's label is Dutch (the track reads in Dutch only).

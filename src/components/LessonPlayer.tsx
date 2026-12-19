@@ -660,6 +660,10 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     const t = window.setTimeout(() => setReportHint(false), 8000);
     return () => window.clearTimeout(t);
   }, [reportHint]);
+  // Gone at the next card too (the UX round, 19 December 2026: on the work rules' first cards,
+  // which have no answer, it lay over the back arrow and the question for two cards).
+  const hintAt = useRef(index);
+  useEffect(() => { if (index !== hintAt.current) setReportHint(false); }, [index]);
   // The ✕ and the system Back button open the pause sheet (a resumable lesson keeps its place).
   const [askQuit, setAskQuit] = useState(false);
   /** "Melden" tapped: first what it does, in the help language (src/lib/report.ts reportAsks). */
@@ -1073,7 +1077,13 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   /** "Verder" only until the button has been used once (src/lib/goKnown.ts); then the arrow alone. */
   const [knowsGo, setKnowsGo] = useState(goKnown);
   const footTap = () => {
-    if (held) return;
+    // Held: a tap does what Continue waits for (the UX round, 19 December 2026: a learner who taps
+    // fast saw a grey button that did nothing and thought the app was broken). On "Zeg het zo"
+    // that is listening first: the sentence plays, as the pointing hand asks. Else nothing yet.
+    if (held) {
+      if (bodyRef.current?.querySelector('.tip-speak-hand')) bodyRef.current.querySelector<HTMLButtonElement>('.tip-speak .speak-glyph')?.click();
+      return;
+    }
     if (performance.now() - footChanged.current < 300) return;
     if (checked || autoContinue) { if (!knowsGo) { markGoKnown(); setKnowsGo(true); } }
     if (checked) next();
@@ -1480,7 +1490,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
               type="button"
               className={`btn btn-go ${checked && swapped && outcome ? `btn-${outcome} btn-swap` : 'btn-primary'} ${goIsContinue && knowsGo ? 'btn-icon-only' : ''} ${goClass(holdId, key, goOpened)}`}
               dir={rtl ? 'rtl' : undefined}
-              disabled={!answer || held}
+              disabled={!answer}
+              aria-disabled={held || undefined}
               onClick={footTap}
               ref={goRef}
               aria-label={goIsContinue && knowsGo ? said(ui('continue', lang)) : undefined}
@@ -1556,14 +1567,17 @@ export function ReportSheet({ lang, href, onBack }: { lang?: HelpLanguage; href?
  * into "Sound on" with a speaker while pressed, so a screen reader said "Sound on, pressed" with
  * the sound off, and in Settings "Sound on" is the current state (4 November 2026).
  * kept: the lesson's place is saved (resume), so the hint says the progress stays.
+ * toets: the sheet of "Wat ken je al?" (the owner, 19 December 2026: ✕ and Back stopped the test at
+ * once, ten minutes of answers gone): two buttons, Keep going and Stop the test; no "Without sound".
  */
-export function PauseSheet({ lang, kept, soundOff, onKeep, onSound, onStop }: {
+export function PauseSheet({ lang, kept, soundOff = false, onKeep, onSound, onStop, toets = false }: {
   lang?: HelpLanguage;
   kept: boolean;
-  soundOff: boolean;
+  soundOff?: boolean;
   onKeep: () => void;
-  onSound: () => void;
+  onSound?: () => void;
   onStop: () => void;
+  toets?: boolean;
 }) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onKeep(); };
@@ -1580,21 +1594,23 @@ export function PauseSheet({ lang, kept, soundOff, onKeep, onSound, onStop }: {
         </h2>
         <p id="quit-hint" className="sheet-hint">
           {kept && <span className="sheet-hint-nl" lang="nl">Je voortgang blijft bewaard.</span>}
-          <Bi text={ui(kept ? 'quitKept' : 'quitHint', lang)} />
+          <Bi text={ui(toets ? 'toetsQuitHint' : kept ? 'quitKept' : 'quitHint', lang)} />
         </p>
         <div className="sheet-actions">
           <button type="button" className="btn btn-go btn-primary" onClick={onKeep} autoFocus>
             <Bi text={ui('keepGoing', lang)} />
             <ButtonBlock icon="next" />
           </button>
-          <button type="button" className={`btn sheet-second sheet-sound ${soundOff ? 'picked' : ''}`} onClick={onSound} aria-pressed={soundOff}>
-            <span className="sheet-second-icon" aria-hidden><SpeakerOffIcon size={24} /></span>
-            <Bi text={ui('withoutSound', lang)} />
-            {soundOff && <span className="sheet-sound-check" aria-hidden><CheckIcon size={22} /></span>}
-          </button>
+          {onSound && (
+            <button type="button" className={`btn sheet-second sheet-sound ${soundOff ? 'picked' : ''}`} onClick={onSound} aria-pressed={soundOff}>
+              <span className="sheet-second-icon" aria-hidden><SpeakerOffIcon size={24} /></span>
+              <Bi text={ui('withoutSound', lang)} />
+              {soundOff && <span className="sheet-sound-check" aria-hidden><CheckIcon size={22} /></span>}
+            </button>
+          )}
           <button type="button" className="btn sheet-stop" onClick={onStop}>
             <span className="sheet-second-icon sheet-stop-icon" aria-hidden><StopIcon size={24} /></span>
-            <Bi text={ui('stopLesson', lang)} />
+            <Bi text={ui(toets ? 'stopToets' : 'stopLesson', lang)} />
           </button>
         </div>
       </div>

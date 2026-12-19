@@ -77,7 +77,7 @@ export async function lessonPlace(page: Page): Promise<number> {
  */
 export async function lessonStep(page: Page): Promise<void> {
   const body = page.locator('.player-body > .ex-slide');
-  const go = page.locator('.player-foot .btn-go:not([disabled])');
+  const go = page.locator('.player-foot .btn-go:not([disabled]):not([aria-disabled="true"])');
   if (await go.isVisible()) return tapUntilChanged(page, go);
   // "Schrijf wat je hoort": a word typed (right or wrong, as above); then Check is Continue's button.
   const typing = body.locator('input.type-input:not([readonly])');
@@ -130,7 +130,7 @@ export async function lessonStep(page: Page): Promise<void> {
   if (await choice.isVisible()) return tapUntilChanged(page, choice);
   // Nothing to tap yet (a screen still coming in, or Continue waiting for "Zeg het hardop" to be
   // done: GO_HOLD_MAX_MS, 15 s, at the longest): wait until something is.
-  await expect(page.locator('.player-foot .btn-go:not([disabled]), .player-body > .ex-slide .choice, .player-body > .ex-slide .tile-with-say, .player-body > .ex-slide .say-aloud-instead, .player-body > .ex-slide .situation-show, .player-body > .ex-slide .klank-step .klank-word .speak, .result-screen').first()).toBeVisible({ timeout: 16_000 });
+  await expect(page.locator('.player-foot .btn-go:not([disabled]):not([aria-disabled="true"]), .player-body > .ex-slide .choice, .player-body > .ex-slide .tile-with-say, .player-body > .ex-slide .say-aloud-instead, .player-body > .ex-slide .situation-show, .player-body > .ex-slide .klank-step .klank-word .speak, .result-screen').first()).toBeVisible({ timeout: 16_000 });
 }
 
 /** Plays the open lesson to its end (the result screen). */
