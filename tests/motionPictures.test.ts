@@ -126,6 +126,8 @@ const MOTION_ROUND4 = [
   'w.aankruisen', 'w.beluisteren', 'w.invullen', 'w.piep', 'w.voorbereiden', 'w.vulling',
   // "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026): the hand waves, the arrow goes up or down.
   'w.zwaaien', 'w.omhoog', 'w.omlaag',
+  // "Weer en werk" (u.weather, 19 December 2026): the wind blows, a loose thing blows away (motion only).
+  'w.waaien', 'w.wegwaaien',
 ];
 const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */
@@ -135,6 +137,7 @@ const MOTION_ONLY: [string, string][] = [
   ['w.automatisch', 'l.aiplan'], ['w.verbeteren', 'l.mistakes'], ['w.eerst', 'l.task'], ['w.daarna', 'l.task'],
   ['w.voordoen', 'l.notyet'], ['w.verlengen', 'l.agency'], ['w.tellen', 'l.measures'],
   ['w.kiezen', 'l.mychoice'],
+  ['w.waaien', 'l.windrain'], ['w.wegwaaien', 'l.windrain'],
 ];
 
 const css = readFileSync(new URL('../src/styles.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');

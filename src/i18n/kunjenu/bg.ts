@@ -225,6 +225,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "Мога да кажа, че първо трябва да се изключи машината.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "Мога да кажа, че наличността не съвпада.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "Мога да попитам какво означава едно съобщение за грешка.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'kjn.u.weather.1': "Мога да кажа, че жегата ми пречи.", // nieuw, nalezen
+    'kjn.u.weather.2': "Мога да попитам дали работата ще се проведе при лошо време.", // nieuw, nalezen
   },
 };
 

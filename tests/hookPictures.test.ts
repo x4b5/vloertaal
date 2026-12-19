@@ -59,7 +59,10 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   'w.missen', 'w.rustig', 'w.inwerken', 'w.stap', 'w.materiaal', 'w.nakijken', 'w.afmelden', 'w.overdoen', 'w.vergeten', 'w.achterlaten',
   // Portie 6, de rest: praten, feedback, solliciteren, veiligheid en dieren:
   'w.lichaamstaal', 'w.gebaar', 'w.oplossen', 'w.bespreken', 'w.aanspreekbaar', 'w.perongeluk', 'w.beschermen', 'w.voorkomen', 'w.veiligheid', 'w.alleenpersoneel',
-  'w.zuurstof', 'w.beoordelingsgesprek', 'w.voorgezien', 'w.referentie', 'w.contactpersoon', 'w.bijrijder', 'w.dierziekte', 'w.eetlust', 'w.lusteloos'];
+  'w.zuurstof', 'w.beoordelingsgesprek', 'w.voorgezien', 'w.referentie', 'w.contactpersoon', 'w.bijrijder', 'w.dierziekte', 'w.eetlust', 'w.lusteloos',
+  // "Weer en werk" (u.weather, 19 December 2026, src/pictures/weather): feelings, states and outcomes of the
+  // weather, one plain scene each next to the gloss.
+  'w.dorst', 'w.zonnesteek', 'w.vriezen', 'w.gladheid', 'w.schuilen', 'w.codeoranje', 'w.doorgaan', 'w.afgelast'];
 
 describe('memory pictures', () => {
   it('the hard words have one, and each has its drawing', async () => {

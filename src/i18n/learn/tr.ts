@@ -428,6 +428,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Kaç tane olduğu soruluyor: sayı ve listeyle fark.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Siparişin neden açık olduğu soruluyor: neyi atladığın ve neden.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Bir sızıntı söyleniyor: dokunma ve hemen bildir.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'c.heatwork.a.why': "İyi olup olmadığın soruluyor: başın dönüyor, bu yüzden gölgede serinliyorsun.", // nieuw, nalezen
+    'c.coldwork.a.why': "Neden bu kadar yavaş yürüdüğün soruluyor: yer kaygan, ve bunun neden önemli olduğu.", // nieuw, nalezen
+    'c.windrain.a.why': "İşe devam edilip edilmediği soruluyor: hayır, bitene kadar sığınmak.", // nieuw, nalezen
+    'c.weatheralert.a.why': "İşin yapılıp yapılmayacağı soruluyor: hayır, iptal edildi, ve neden.", // nieuw, nalezen
   },
 };
 

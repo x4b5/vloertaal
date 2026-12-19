@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "السؤال كم: العدد، والفرق مع القائمة.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "السؤال لماذا الطلبية مفتوحة: ما الذي تمّ تخطّيه، ولماذا.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "خبر عن تسرّب: لا لمس، والتبليغ فوراً.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'c.heatwork.a.why': "السؤال هل كل شيء بخير: دوار، لذلك التبريد في الظلّ.", // nieuw, nalezen
+    'c.coldwork.a.why': "السؤال لماذا ببطء: الأرض زلقة، ولماذا هذا مهمّ.", // nieuw, nalezen
+    'c.windrain.a.why': "السؤال هل يستمرّ العمل: لا، الاحتماء حتى ينتهي.", // nieuw, nalezen
+    'c.weatheralert.a.why': "السؤال هل يتمّ العمل: لا، أُلغي، والسبب.", // nieuw, nalezen
   },
 };
 

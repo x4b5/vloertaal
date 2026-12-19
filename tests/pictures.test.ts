@@ -175,7 +175,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     for (const id of ['w.niet', 'w.geen', 'w.want', 'w.recht']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe(false);
     // 441 with "Lichaamstaal" and "Gebaren op de werkvloer" (12 December 2026): de lichaamstaal and het gebaar.
     // 440 (16 December 2026): "de geboortedatum" drawn (portie 3); the memory pictures stay here.
-    expect(abstract.length).toBe(440);
+    // 450 (19 December 2026): "Weer en werk" (u.weather), eight memory pictures and two moving-only words.
+    expect(abstract.length).toBe(450);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -210,10 +211,11 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // portie 5, 21 more (230, 196); portie 6, the last 19 (211, 215).
     for (const id of ['w.zorgenmaken', 'w.ineens', 'w.twijfelen', 'w.vriendelijk', 'w.geduld', 'w.druk', 'w.proberen', 'w.oplossing', 'w.kritiek', 'w.verbeterpunt', 'w.agenda', 'w.beurt', 'w.nadoen', 'w.onveilig', 'w.veilig', 'w.ietsmis', 'w.onbekend', 'w.wegblijven', 'w.keuze', 'w.wijziging', 'w.beschikbaar', 'w.aanvragen', 'w.tijdelijk', 'w.vrij']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe('hook');
     expect(allWords.filter((w) => w.picture === false)).toHaveLength(211);
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(215);
+    // "Weer en werk" (u.weather, 19 December 2026): 8 more (223).
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(223);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
-      'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen',
+      'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen', 'w.waaien', 'w.wegwaaien',
     ]);
     const { lesson: hours } = findLesson('l.hours')!;
     expect(hours.words.every(hasPicture)).toBe(true);

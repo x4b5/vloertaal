@@ -428,6 +428,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "می‌پرسند چند تا: عدد، و فرق با لست.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "می‌پرسند چرا فرمایش باز است: از چه تیر شدید، و چرا.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "از یک چکه خبر می‌دهند: دست نزنید، و فوراً گزارش می‌دهید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'c.heatwork.a.why': "می‌پرسند خوب هستید یا نه: سرچرخ، پس در سایه خنک شدن.", // nieuw, nalezen
+    'c.coldwork.a.why': "می‌پرسند چرا این‌قدر آهسته: لشم است، و چرا مهم است.", // nieuw, nalezen
+    'c.windrain.a.why': "می‌پرسند کار ادامه دارد یا نه: نه، پناه بردن تا تمام شود.", // nieuw, nalezen
+    'c.weatheralert.a.why': "می‌پرسند کار انجام می‌شود یا نه: نه، لغو شده، و چرا.", // nieuw, nalezen
   },
 };
 

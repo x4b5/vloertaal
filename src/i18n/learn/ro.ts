@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "Cineva te întreabă câte sunt: numărul, și diferența față de listă.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "Cineva te întreabă de ce comanda e deschisă: ce ai sărit, și de ce.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "Ți se spune de o scurgere: nu atingi, și anunți imediat.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'c.heatwork.a.why': "Cineva te întreabă dacă ești bine: ai amețeli, deci te răcorești la umbră.", // nieuw, nalezen
+    'c.coldwork.a.why': "Cineva te întreabă de ce mergi așa de încet: e alunecos, și de ce contează.", // nieuw, nalezen
+    'c.windrain.a.why': "Cineva te întreabă dacă se lucrează mai departe: nu, adăpost până trece.", // nieuw, nalezen
+    'c.weatheralert.a.why': "Cineva te întreabă dacă se lucrează: nu, s-a anulat, și de ce.", // nieuw, nalezen
   },
 };
 

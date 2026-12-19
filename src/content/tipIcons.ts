@@ -219,6 +219,8 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '🎛': 'w.controlekamer',
   '⏯': 'w.opstarten',
   '🥵': 'w.hitte',
+  // "Cold and ice" (c.coldwork, 19 December 2026): the cold, someone shivering in a winter coat.
+  '🥶': 'w.kou',
   // The eight new lessons of 26 November 2026: each new tip shows a word of its own lesson
   // (placeholders for now, src/pictures/top8); discrimination keeps the megaphone of "Discriminatie
   // melden" (📣) and the union the ballot box of voting (🗳: the works council is elected).

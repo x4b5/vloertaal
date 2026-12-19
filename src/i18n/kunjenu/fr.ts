@@ -223,6 +223,9 @@ const t: CultureTranslation = {
     'kjn.u.foodintake.2': "Je peux dire qu’une machine doit d’abord être éteinte.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.1': "Je peux dire que le stock n’est pas juste.", // nieuw, nalezen // nagelezen AI 15 dec
     'kjn.u.stock.2': "Je peux demander ce que veut dire un message d’erreur.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'kjn.u.weather.1': "Je peux dire que la chaleur me gêne.", // nieuw, nalezen
+    'kjn.u.weather.2': "Je peux demander si le travail a lieu quand il fait mauvais temps.", // nieuw, nalezen
   },
 };
 

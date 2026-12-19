@@ -463,4 +463,10 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.handscanner", title: "The scanner and the system" },
       { id: "l.freezer", title: "The freezer and dangerous goods" },
   ] },
+  { id: "u.weather", title: "Weather and work", titleNl: "Weer en werk", emoji: "🌦️", color: "#3f7f9e", lessons: [
+      { id: "l.heatwork", title: "Working in the heat" },
+      { id: "l.coldwork", title: "Cold, ice and snow" },
+      { id: "l.windrain", title: "Wind, rain and thunder" },
+      { id: "l.weatheralert", title: "Weather warnings" },
+  ] },
 ];

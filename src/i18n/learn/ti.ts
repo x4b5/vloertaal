@@ -429,6 +429,11 @@ const t: CultureTranslation = {
     'c.stockcount.a.why': "ክንደይ ሕቶ: እቲ ቁጽሪ፡ ምስቲ ዝርዝር ዘሎ ፍልልይ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.handscanner.a.why': "ስለምንታይ እቲ ትእዛዝ ክፉት ከም ዘሎ ሕቶ: እንታይ ከም ዝሓለፈ፡ ስለምንታይ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.a.why': "ብዛዕባ ምንጣብ ዜና: ኣይትንከፍን፡ ብቕጽበት ድማ ይሕበር።", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'c.heatwork.a.why': "ደሓን ምዃን ሕቶ: ርእሲ ምዝዋር፡ ስለዚ ኣብ ጽላል ምዝሓል።", // nieuw, nalezen
+    'c.coldwork.a.why': "ስለምንታይ ብቕስታ ሕቶ: ዘንሸራትት እዩ፡ ስለምንታይ ኣገዳሲ ምዃኑ ድማ።", // nieuw, nalezen
+    'c.windrain.a.why': "ስራሕ ይቕጽል ድዩ ሕቶ: ኣይፋል፡ ክሳብ ዝሓልፍ መዕቆቢ።", // nieuw, nalezen
+    'c.weatheralert.a.why': "ስራሕ ይካየድ ድዩ ሕቶ: ኣይፋል፡ ተሰሪዙ፡ ስለምንታይ ድማ።", // nieuw, nalezen
   },
 };
 

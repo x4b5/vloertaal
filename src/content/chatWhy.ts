@@ -346,6 +346,11 @@ const reasons: Record<string, string> = {
   'c.checkfirst.a': 'Not sure: no promise, but asking the supervisor.',
   'c.complaint.a': 'An angry customer: a kind word, and the supervisor.',
   'c.athome.a': 'Asked how long: about an hour, and a tidy finish.',
+  // "Weer en werk" (u.weather, 19 December 2026).
+  'c.heatwork.a': 'Asked if you are all right: dizzy, so cooling down in the shade.',
+  'c.coldwork.a': 'Asked why so slowly: it is slippery, and why that matters.',
+  'c.windrain.a': 'Asked if work goes on: no, shelter until it is over.',
+  'c.weatheralert.a': 'Asked if work goes ahead: no, cancelled, and why.',
   // Dieren (u.livestock and u.animalcare, 4 December 2026).
   'c.feeding.a': 'Asked if they are fed: yes, and the troughs checked.',
   'c.mucking.a': 'Asked why the doors are open: mixing gives gas, so stay outside.',

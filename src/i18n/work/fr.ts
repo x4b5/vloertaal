@@ -6124,6 +6124,88 @@ const t: CultureTranslation = {
     'c.freezer.o2': "Tu essuies avec un chiffon.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.o3': "Tu le sens pour savoir ce que c’est.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.freezer.w': "Tu ne sais pas ce que c’est. Ce sont des personnes formées, avec le bon équipement, qui nettoient.", // nieuw, nalezen // nagelezen AI 15 dec
+    // "Weer en werk" (u.weather, 19 December 2026).
+    'u.weather': "La météo et le travail", // nieuw, nalezen
+    'l.heatwork': "Travailler dans la chaleur", // nieuw, nalezen
+    'w.hittegolf': "la canicule (beaucoup de jours très chauds)", // nieuw, nalezen
+    'w.dorst': "la soif (« ik heb dorst » : j’ai soif)", // nieuw, nalezen
+    'w.zweten': "transpirer", // nieuw, nalezen
+    'w.waterfles': "la bouteille d’eau", // nieuw, nalezen
+    'w.zonnebrand': "la crème solaire (une crème contre le soleil)", // nieuw, nalezen
+    'w.zonnesteek': "l’insolation (on est malade à cause de trop de soleil et de chaleur)", // nieuw, nalezen
+    's.heatwork.1': "Il fait chaud aujourd’hui. Bois souvent un peu d’eau.", // nieuw, nalezen
+    's.heatwork.2': "Je transpire beaucoup. Je remplis ma bouteille d’eau.", // nieuw, nalezen
+    's.heatwork.3': "Mets de la crème solaire sur ta nuque et sur tes bras.", // nieuw, nalezen
+    'l.coldwork': "Froid, glace et neige", // nieuw, nalezen
+    'w.kou': "le froid", // nieuw, nalezen
+    'w.vriezen': "geler (« het vriest » : la température est sous zéro)", // nieuw, nalezen
+    'w.sneeuw': "la neige", // nieuw, nalezen
+    'w.gladheid': "les routes glissantes (de la glace ou de la neige par terre)", // nieuw, nalezen
+    'w.strooien': "saler (mettre du sel sur la glace)", // nieuw, nalezen
+    'w.winterjas': "le manteau d’hiver", // nieuw, nalezen
+    's.coldwork.1': "Il va geler cette nuit. Demain, ce sera glissant.", // nieuw, nalezen
+    's.coldwork.2': "Je mets du sel à l’entrée.", // nieuw, nalezen
+    's.coldwork.3': "Porte un manteau d’hiver, un bonnet et des gants.", // nieuw, nalezen
+    'l.windrain': "Vent, pluie et orage", // nieuw, nalezen
+    'w.waaien': "souffler (« het waait » : il y a du vent)", // nieuw, nalezen
+    'w.storm': "la tempête (un vent très fort)", // nieuw, nalezen
+    'w.bui': "l’averse (une pluie courte et forte)", // nieuw, nalezen
+    'w.bliksem': "l’éclair, la foudre", // nieuw, nalezen
+    'w.schuilen': "s’abriter (attendre dans un endroit sûr jusqu’à ce que ce soit fini)", // nieuw, nalezen
+    'w.wegwaaien': "être emporté par le vent", // nieuw, nalezen
+    's.windrain.1': "Il y a beaucoup de vent. Fixe bien les panneaux.", // nieuw, nalezen
+    's.windrain.2': "Une averse arrive. On attend un moment à l’intérieur.", // nieuw, nalezen
+    's.windrain.3': "Je vois des éclairs. On arrête de travailler.", // nieuw, nalezen
+    'l.weatheralert': "Les alertes météo", // nieuw, nalezen
+    'w.weerbericht': "la météo (les prévisions du temps)", // nieuw, nalezen
+    'w.weerapp': "l’appli météo", // nieuw, nalezen
+    'w.waarschuwing': "l’alerte, l’avertissement", // nieuw, nalezen
+    'w.codeoranje': "code orange (une alerte pour un temps dangereux)", // nieuw, nalezen
+    'w.doorgaan': "avoir lieu (ça se passe quand même)", // nieuw, nalezen
+    'w.afgelast': "annulé (ça n’a pas lieu)", // nieuw, nalezen
+    's.weatheralert.1': "Tu as vu la météo ?", // nieuw, nalezen
+    's.weatheralert.2': "Demain, il y a un code orange pour une tempête.", // nieuw, nalezen
+    's.weatheralert.3': "Je regarde l’appli météo tous les matins.", // nieuw, nalezen
+    'c.heatwork.q': "Ça va ? Ton visage est tout rouge.", // nieuw, nalezen
+    'c.heatwork.a': "J’ai la tête qui tourne. Je vais me rafraîchir à l’ombre.", // nieuw, nalezen
+    'c.coldwork.q': "Pourquoi tu marches si lentement ?", // nieuw, nalezen
+    'c.coldwork.a': "C’est glissant. Je ne veux pas glisser.", // nieuw, nalezen
+    'c.windrain.q': "On continue à travailler avec cet orage ?", // nieuw, nalezen
+    'c.windrain.a': "Non. On s’abrite dans la camionnette jusqu’à ce que ce soit fini.", // nieuw, nalezen
+    'c.weatheralert.q': "Le travail a lieu demain ?", // nieuw, nalezen
+    'c.weatheralert.a': "Non, c’est annulé. Une grosse tempête arrive.", // nieuw, nalezen
+    'c.heatwork': "Chaleur : boire, se reposer à l’ombre, et le dire", // nieuw, nalezen
+    'c.heatwork.b': "Quand il fait chaud, ton corps perd beaucoup d’eau. Bois souvent un peu d’eau, même avant d’avoir soif. Prends tes pauses à l’ombre, porte une casquette, et mets de la crème solaire. Tu as mal à la tête, la tête qui tourne, ou tu te sens mal ? Arrête-toi, dis-le à ton responsable, et va te rafraîchir à l’ombre. Un collègue est confus, ou quelqu’un s’évanouit ? Appelle le 112. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.heatwork.p': "Je ne me sens pas bien. Je dois me rafraîchir un moment.", // nieuw, nalezen
+    'c.heatwork.s': "Il fait très chaud. Tu travailles dehors et tu commences à avoir la tête qui tourne. Tes collègues continuent à travailler. Que fais-tu ?", // nieuw, nalezen
+    'c.heatwork.o1': "Tu t’arrêtes, tu le dis à ton responsable, et tu te reposes à l’ombre.", // nieuw, nalezen
+    'c.heatwork.o2': "Tu continues à travailler, pour ne pas avoir l’air faible.", // nieuw, nalezen
+    'c.heatwork.o3': "Tu bois une boisson énergisante et tu continues.", // nieuw, nalezen
+    'c.heatwork.w': "Avoir la tête qui tourne, c’est un signe que ton corps a trop chaud. Le repos, l’ombre et l’eau aident. Si tu continues, ça peut devenir dangereux.", // nieuw, nalezen
+    'c.coldwork': "Froid et glace : des petits pas, des couches chaudes", // nieuw, nalezen
+    'c.coldwork.b': "En hiver, il peut geler, et alors les sols, les marches et les routes deviennent glissants. Marche à petits pas et tiens la rampe. Porte des vêtements chauds en plusieurs couches, un bonnet et des gants, et garde tes vêtements secs. Pendant tes pauses, va te réchauffer à l’intérieur. Tu vois de la glace à l’entrée ou sur un chemin ? Signale-le, pour que quelqu’un puisse mettre du sel dessus. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.coldwork.p': "C’est glissant à l’entrée. Quelqu’un peut mettre du sel ?", // nieuw, nalezen
+    'c.coldwork.s': "Tu arrives tôt au travail. Les marches de l’entrée sont couvertes de glace. Que fais-tu ?", // nieuw, nalezen
+    'c.coldwork.o1': "Tu marches prudemment, et tu signales la glace tout de suite.", // nieuw, nalezen
+    'c.coldwork.o2': "Tu ne dis rien : la glace va fondre plus tard.", // nieuw, nalezen
+    'c.coldwork.o3': "Tu montes les marches en courant.", // nieuw, nalezen
+    'c.coldwork.w': "Un collègue ou un visiteur peut glisser sur la glace. Quand tu le signales, on peut mettre du sel avant que quelqu’un tombe.", // nieuw, nalezen
+    'c.windrain': "Orage et tempête : s’arrêter et s’abriter", // nieuw, nalezen
+    'c.windrain.b': "Tu vois des éclairs ou tu entends le tonnerre ? Arrête de travailler dehors, surtout en hauteur : sur un toit, sur un échafaudage, dans une grue, ou près du métal. Va dans un bâtiment, une voiture ou une camionnette, et attends que l’orage soit fini. Pendant une tempête, les objets qui ne sont pas fixés peuvent s’envoler : range les panneaux, les outils et le matériel, ou fixe-les bien. Quand le vent est trop fort, les grues et les nacelles élévatrices s’arrêtent. C’est ton responsable qui décide quand le travail reprend. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.windrain.p': "Un orage arrive. Où est-ce qu’on peut s’abriter ?", // nieuw, nalezen
+    'c.windrain.s': "Tu travailles sur un échafaudage. Tu entends le tonnerre au loin. Un collègue dit : “Il est encore loin.” Que fais-tu ?", // nieuw, nalezen
+    'c.windrain.o1': "Tu descends et tu t’abrites à l’intérieur.", // nieuw, nalezen
+    'c.windrain.o2': "Tu continues à travailler jusqu’à ce qu’il commence à pleuvoir.", // nieuw, nalezen
+    'c.windrain.o3': "Tu te tiens à l’échafaudage en métal.", // nieuw, nalezen
+    'c.windrain.w': "La foudre peut tomber avant que la pluie arrive, et un endroit haut et en métal est l’endroit le plus dangereux. Dans un bâtiment ou un véhicule, tu es en sécurité.", // nieuw, nalezen
+    'c.weatheralert': "Une alerte météo : vérifier avant de partir", // nieuw, nalezen
+    'c.weatheralert.b': "Quand un temps dangereux arrive, le service météo donne une alerte en couleurs : jaune, orange ou rouge. Avec le code orange ou rouge, les routes peuvent être dangereuses, et le travail peut commencer plus tard ou s’arrêter. Regarde l’appli météo ou les informations le soir et le matin. Tu ne peux pas aller au travail en sécurité ? Appelle ton responsable avant le début de ton service. Demande à l’avance ce que ton entreprise fait par mauvais temps. Les règles changent d’une entreprise à l’autre : demande à ton responsable quelles sont les règles là où tu travailles.", // nieuw, nalezen
+    'c.weatheralert.p': "Il y a un code orange. Qu’est-ce qu’on fait demain ?", // nieuw, nalezen
+    'c.weatheralert.s': "Le soir, les informations disent : “Demain matin, code orange pour les routes glissantes.” Tu vas au travail à vélo. Que fais-tu ?", // nieuw, nalezen
+    'c.weatheralert.o1': "Tu demandes ce soir à ton responsable ce qu’il faut faire demain.", // nieuw, nalezen
+    'c.weatheralert.o2': "Tu pars demain à l’heure habituelle, et tu verras bien.", // nieuw, nalezen
+    'c.weatheralert.o3': "Tu restes à la maison sans prévenir personne.", // nieuw, nalezen
+    'c.weatheralert.w': "Ton responsable sait ce que l’entreprise fait par mauvais temps. Quand tu demandes à temps, tu peux organiser ton trajet, ou commencer plus tard.", // nieuw, nalezen
   },
 };
 
