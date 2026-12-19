@@ -425,6 +425,15 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.handscanner': L('A', 'A', 'nakijken: de order (in Vlaanderen "het order"), de ringscanner, de foutmelding'),
     'l.freezer': L('A', 'A', 'nakijken: de noodknop, de muts, de veiligheidskast; de vriescel ("de diepvriescel")'),
   } },
+  // Op het land (19 December 2026, the third own unit of Tuinbouw): how the work is done, the same in
+  // Belgium, except the piece-rate tip of l.season: the barema of paritair comité 145 (tuinbouw:
+  // fruit and vegetables), src/content/taalBe/units/field.ts. Flemish words to check.
+  'u.field': { kind: 'B', lessons: {
+    'l.fruitpick': L('A', 'A', 'nakijken: de kist ("de bak", "het plukbakje" bij aardbeien), de boomgaard'),
+    'l.vegetables': L('A', 'A', 'nakijken: asperges steken, de prei, de kool; de modder ("het slijk")'),
+    'l.fieldbody': L('A', 'A', 'nakijken: de kniebeschermers, de blaar, afwisselen'),
+    'l.season': L('A', 'B', 'stukloon en minimumloon → het barema van PC 145, en seizoenswerk als gelegenheidsarbeid; nakijken: het busje, de huisvesting'),
+  } },
   // Tegels, stuc en verf (20 November 2026): how the work is done, the same in Belgium. The tips
   // name no rule, right or amount. Flemish words to check, by a Flemish NT2 teacher.
   'u.afbouw': { kind: 'A', lessons: {

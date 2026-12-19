@@ -437,6 +437,11 @@ const t: CultureTranslation = {
     'c.nextweek.a.why': "Te preguntan si trabajas la semana que viene: sí, y qué días.", // nieuw, nalezen
     'c.compare.a.why': "Te preguntan qué escalera: la grande, y por qué.", // nieuw, nalezen
     'c.prefer.a.why': "Te preguntan qué turno: lo que prefieres, y por qué.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'c.fruitpick.a.why': "Te preguntan cómo recoger: con cuidado, girándola, sin tirar.", // nieuw, nalezen
+    'c.vegetables.a.why': "Te preguntan cuánto: el número, y por qué va despacio.", // nieuw, nalezen
+    'c.fieldbody.a.why': "Te proponen turnaros: sí, y por qué ayuda.", // nieuw, nalezen
+    'c.season.a.why': "Te preguntan cómo llegar: la furgoneta, la hora y el sitio.", // nieuw, nalezen
   },
 };
 

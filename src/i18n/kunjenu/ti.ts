@@ -231,6 +231,9 @@ const t: CultureTranslation = {
     // "Straks en morgen" (u.future, 19 December 2026).
     'kjn.u.future.1': "ደሓር እንታይ ከም ዝገብር ክነግር እኽእል እየ።", // nieuw, nalezen
     'kjn.u.future.2': "እንታይ ክገብር ከም ዝመርጽ ክነግር እኽእል እየ።", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'kjn.u.field.1': "ነቲ ፍሩታ ከመይ ገይረ ክቕጥፎ ከም ዘለኒ ክሓትት እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.field.2': "ብብዝሒ ዝኽፈል ደሞዝ ወይ ናይ ሰዓት ደሞዝ ከም ዝረክብ ክሓትት እኽእል እየ።", // nieuw, nalezen
   },
 };
 

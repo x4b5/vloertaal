@@ -29,6 +29,7 @@ import { be as society } from './units/society';
 import { be as online } from './units/online';
 import { be as uitzend } from './units/uitzend';
 import { be as evbike } from './units/evbike';
+import { be as field } from './units/field';
 
 /**
  * The Belgian lessons and tips: a file of their own, loaded only for a learner in Belgium
@@ -43,7 +44,7 @@ export const BY_NL: Record<string, BeTaal | undefined> = {
   'u.house': house, 'u.social': social, 'u.sayings': sayings, 'u.rights': rights, 'u.leave': leave, 'u.sick': sick, 'u.exploit': exploit,
   'u.grow': grow, 'u.health': health, 'u.money': money, 'u.travel': travel, 'u.lost': lost, 'u.shop': shop,
   'u.ai': ai, 'u.kas': kas, 'u.stage': stage, 'u.society': society, 'u.online': online,
-  'u.uitzend': uitzend, 'u.evbike': evbike,
+  'u.uitzend': uitzend, 'u.evbike': evbike, 'u.field': field,
 };
 
 /** Where this file was loaded from (saved with the app for offline use). */

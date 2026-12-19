@@ -6288,6 +6288,88 @@ const t: CultureTranslation = {
     'c.prefer.o2': "Dizes \"Alles is goed\", e depois queixas-te.", // nieuw, nalezen
     'c.prefer.o3': "Não dizes nada, e esperas ter turnos da manhã.", // nieuw, nalezen
     'c.prefer.w': "O planeador pergunta porque quer saber. Se disseres, pode ter isso em conta, e tu podes organizar a tua vida.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'u.field': "No campo", // nieuw, nalezen
+    'l.fruitpick': "Apanhar fruta", // nieuw, nalezen
+    'w.aardbei': "o morango", // nieuw, nalezen
+    'w.appel': "a maçã", // nieuw, nalezen
+    'w.boomgaard': "o pomar (um campo com árvores de fruto)", // nieuw, nalezen
+    'w.plukken': "apanhar, colher (fruta, à mão)", // nieuw, nalezen
+    'w.kist': "a caixa (uma caixa de madeira ou de plástico para fruta)", // nieuw, nalezen
+    'w.rot': "podre (estragado, não se pode comer)", // nieuw, nalezen
+    's.fruitpick.1': "Apanha só os morangos vermelhos.", // nieuw, nalezen
+    's.fruitpick.2': "Esta maçã está podre. Não vai para a caixa.", // nieuw, nalezen
+    's.fruitpick.3': "A minha caixa está cheia. Onde a ponho?", // nieuw, nalezen
+    'l.vegetables': "Legumes do campo", // nieuw, nalezen
+    'w.asperge': "o espargo (um legume branco ou verde que cresce na terra)", // nieuw, nalezen
+    'w.steken': "cortar (espargos, com uma faca comprida)", // nieuw, nalezen
+    'w.prei': "o alho-francês", // nieuw, nalezen
+    'w.kool': "a couve", // nieuw, nalezen
+    'w.aardappel': "a batata", // nieuw, nalezen
+    'w.modder': "a lama", // nieuw, nalezen
+    's.vegetables.1': "Corto os espargos com uma faca comprida.", // nieuw, nalezen
+    's.vegetables.2': "Corta a couve e põe-na na caixa.", // nieuw, nalezen
+    's.vegetables.3': "Tenho muita lama nas botas.", // nieuw, nalezen
+    'l.fieldbody': "De joelhos, de cócoras, alongar", // nieuw, nalezen
+    'w.knielen': "ajoelhar-se", // nieuw, nalezen
+    'w.kniebeschermer': "as joelheiras", // nieuw, nalezen
+    'w.hurken': "pôr-se de cócoras (ficar em baixo, sobre os pés)", // nieuw, nalezen
+    'w.blaar': "a bolha (pele levantada pela fricção)", // nieuw, nalezen
+    'w.uitrekken': "alongar, esticar (as costas, os braços)", // nieuw, nalezen
+    'w.afwisselen': "revezar-se, trocar (de uma tarefa para outra)", // nieuw, nalezen
+    's.fieldbody.1': "Estou de joelhos em cima das minhas joelheiras.", // nieuw, nalezen
+    's.fieldbody.2': "Tenho uma bolha na mão.", // nieuw, nalezen
+    's.fieldbody.3': "Estou só a alongar as costas. Estão rígidas.", // nieuw, nalezen
+    'l.season': "A época", // nieuw, nalezen
+    'w.seizoen': "a época (as semanas com muito trabalho no campo)", // nieuw, nalezen
+    'w.seizoenswerker': "o trabalhador sazonal (trabalha só nas semanas de muito trabalho)", // nieuw, nalezen
+    'w.stukloon': "o pagamento à peça (por caixa, por quilo ou por fila)", // nieuw, nalezen
+    'w.bijhouden': "registar, apontar (escrever todos os dias)", // nieuw, nalezen
+    'w.ploegbaas': "o chefe de equipa (dirige um grupo de apanhadores no campo)", // nieuw, nalezen
+    'w.rustdag': "o dia de descanso (o dia da semana sem trabalho)", // nieuw, nalezen
+    's.season.1': "A época dura oito semanas.", // nieuw, nalezen
+    's.season.2': "Recebo à peça ou à hora?", // nieuw, nalezen
+    's.season.3': "Todos os dias aponto quantas caixas apanho.", // nieuw, nalezen
+    'c.fruitpick.q': "Como apanho as maçãs?", // nieuw, nalezen
+    'c.fruitpick.a': "Roda a maçã com cuidado para a tirar do ramo. Não puxes.", // nieuw, nalezen
+    'c.vegetables.q': "Quantos espargos já cortaste?", // nieuw, nalezen
+    'c.vegetables.a': "Duas caixas. Está a ir devagar, a terra está dura.", // nieuw, nalezen
+    'c.fieldbody.q': "Revezamo-nos? Tu carregas as caixas, eu apanho.", // nieuw, nalezen
+    'c.fieldbody.a': "Sim, por favor. Doem-me os joelhos de tanto me ajoelhar.", // nieuw, nalezen
+    'c.season.q': "Como chego amanhã ao campo?", // nieuw, nalezen
+    'c.season.a': "A carrinha vai buscar-te às seis ao alojamento.", // nieuw, nalezen
+    'c.fruitpick': "Apanha como te mostram", // nieuw, nalezen
+    'c.fruitpick.b': "Cada quinta tem a sua maneira de apanhar: só fruta madura, com ou sem o pé, com cuidado para dentro da caixa. Vê como faz um colega com experiência, e pergunta quando tiveres dúvidas. A fruta podre ou estragada vai muitas vezes para uma caixa à parte. A fruta apertada ou que caiu não se pode vender. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.fruitpick.p': "O pé tem de ficar?", // nieuw, nalezen
+    'c.fruitpick.s': "É o teu primeiro dia a apanhar morangos. Não sabes se também deves apanhar os mais claros. O que fazes?", // nieuw, nalezen
+    'c.fruitpick.o1': "Perguntas ao chefe quais deves apanhar.", // nieuw, nalezen
+    'c.fruitpick.o2': "Apanhas todos, para ires mais depressa.", // nieuw, nalezen
+    'c.fruitpick.o3': "Saltas essa fila e não dizes nada.", // nieuw, nalezen
+    'c.fruitpick.w': "Cada quinta quer uma coisa diferente. Perguntar leva um momento; apanhar a fruta errada custa dinheiro à quinta, e a ti custa tempo.", // nieuw, nalezen
+    'c.vegetables': "Uma faca afiada tem o seu lugar", // nieuw, nalezen
+    'c.vegetables.b': "No campo trabalhas muitas vezes com uma faca afiada: para couves, alface ou espargos. Corta sempre para longe do teu corpo e da tua outra mão. Leva a faca com a ponta para baixo, ou na bainha. Quando paras, põe-na na bainha ou no sítio que o chefe te mostrou, nunca no chão nem no bolso. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.vegetables.p': "Onde deixo a faca durante a pausa?", // nieuw, nalezen
+    'c.vegetables.s': "Estás a cortar couves. Precisas das duas mãos para levantar uma caixa cheia. Onde fica a tua faca?", // nieuw, nalezen
+    'c.vegetables.o1': "Na bainha ou no seu sítio.", // nieuw, nalezen
+    'c.vegetables.o2': "No bolso, para estar perto.", // nieuw, nalezen
+    'c.vegetables.o3': "No chão, ao lado da caixa.", // nieuw, nalezen
+    'c.vegetables.w': "Uma faca no bolso ou no chão pode cortar-te a ti ou a um colega. No seu sítio está segura, e voltas a encontrá-la.", // nieuw, nalezen
+    'c.fieldbody': "Muda de posição muitas vezes", // nieuw, nalezen
+    'c.fieldbody.b': "O trabalho no campo é duro para as costas e para os joelhos: dobras-te, ajoelhas-te e pões-te de cócoras durante horas. Muda de posição muitas vezes: de joelhos nas joelheiras, depois de cócoras, depois de pé um bocadinho. Alonga as costas nas pausas curtas. A dor não passa? Diz ao teu chefe: talvez possas fazer outra tarefa durante algum tempo. As regras são diferentes em cada empresa: pergunta ao teu chefe quais são as regras onde trabalhas.", // nieuw, nalezen
+    'c.fieldbody.p': "Doem-me as costas. Posso fazer outra coisa durante um bocado?", // nieuw, nalezen
+    'c.fieldbody.s': "Passaste a manhã toda de joelhos nos morangos. As costas e os joelhos doem-te muito. O que fazes?", // nieuw, nalezen
+    'c.fieldbody.o1': "Dizes ao chefe, e pedes outro trabalho.", // nieuw, nalezen
+    'c.fieldbody.o2': "Continuas e não dizes nada.", // nieuw, nalezen
+    'c.fieldbody.o3': "Vais para casa sem dizer a ninguém.", // nieuw, nalezen
+    'c.fieldbody.w': "A dor que ignoras pode piorar, e depois já não consegues trabalhar. Uma pequena mudança de tarefa ajuda muitas vezes, e o teu chefe só a pode organizar se lhe disseres.", // nieuw, nalezen
+    'c.season': "Pagamento à peça: faz a tua própria contagem", // nieuw, nalezen
+    'c.season.b': "Na época, muitas quintas pagam por caixa, por quilo ou por fila: é o pagamento à peça (stukloon). Mesmo com pagamento à peça, tens de ganhar pelo menos o salário mínimo por cada hora que trabalhas. Aponta todos os dias quando começas, quando paras e quantas caixas encheste. Compara a tua lista com o teu recibo de vencimento. O empregador também trata do teu alojamento ou do transporte? Pergunta quanto te custa. Informação geral. Para a tua situação: pergunta ao sindicato, ao Juridisch Loket ou à FairWork.", // nieuw, nalezen
+    'c.season.p': "Quantas caixas estão no meu número?", // nieuw, nalezen
+    'c.season.s': "Pagam-te por caixa. O teu recibo de vencimento mostra menos caixas do que as que apontaste. O que fazes?", // nieuw, nalezen
+    'c.season.o1': "Mostras a tua lista e pedes para a verificarem.", // nieuw, nalezen
+    'c.season.o2': "Não dizes nada: a quinta conta bem.", // nieuw, nalezen
+    'c.season.o3': "Deixas de apontar: não serve de nada.", // nieuw, nalezen
+    'c.season.w': "A tua própria lista mostra o que fizeste. Há enganos, e com a tua lista podes pedir que sejam corrigidos. Se não for corrigido, pede ajuda.", // nieuw, nalezen
   },
 };
 

@@ -229,6 +229,9 @@ const t: CultureTranslation = {
     // "Straks en morgen" (u.future, 19 December 2026).
     'kjn.u.future.1': "Consigo dizer o que vou fazer daqui a pouco.", // nieuw, nalezen
     'kjn.u.future.2': "Consigo dizer o que prefiro fazer.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'kjn.u.field.1': "Consigo perguntar como tenho de apanhar a fruta.", // nieuw, nalezen
+    'kjn.u.field.2': "Consigo perguntar se recebo à peça ou à hora.", // nieuw, nalezen
   },
 };
 

@@ -6288,6 +6288,88 @@ const t: CultureTranslation = {
     'c.prefer.o2': "Dices “Alles is goed”, y después te quejas.", // nieuw, nalezen
     'c.prefer.o3': "No dices nada, y esperas que te toquen turnos de mañana.", // nieuw, nalezen
     'c.prefer.w': "El planificador pregunta porque quiere saberlo. Si lo dices, lo puede tener en cuenta, y tú puedes organizar tu vida.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'u.field': "En el campo", // nieuw, nalezen
+    'l.fruitpick': "Recoger fruta", // nieuw, nalezen
+    'w.aardbei': "la fresa", // nieuw, nalezen
+    'w.appel': "la manzana", // nieuw, nalezen
+    'w.boomgaard': "el huerto de frutales (un campo con árboles frutales)", // nieuw, nalezen
+    'w.plukken': "recoger (fruta, a mano)", // nieuw, nalezen
+    'w.kist': "la caja (una caja de madera o de plástico para la fruta)", // nieuw, nalezen
+    'w.rot': "podrido (malo, no se puede comer)", // nieuw, nalezen
+    's.fruitpick.1': "Recoge solo las fresas rojas.", // nieuw, nalezen
+    's.fruitpick.2': "Esta manzana está podrida. No va en la caja.", // nieuw, nalezen
+    's.fruitpick.3': "Mi caja está llena. ¿Dónde la dejo?", // nieuw, nalezen
+    'l.vegetables': "Verduras del campo", // nieuw, nalezen
+    'w.asperge': "el espárrago (una verdura blanca o verde que crece en la tierra)", // nieuw, nalezen
+    'w.steken': "cortar (espárragos, con un cuchillo largo)", // nieuw, nalezen
+    'w.prei': "el puerro", // nieuw, nalezen
+    'w.kool': "la col", // nieuw, nalezen
+    'w.aardappel': "la patata", // nieuw, nalezen
+    'w.modder': "el barro", // nieuw, nalezen
+    's.vegetables.1': "Corto los espárragos con un cuchillo largo.", // nieuw, nalezen
+    's.vegetables.2': "Corta la col y ponla en la caja.", // nieuw, nalezen
+    's.vegetables.3': "Tengo mucho barro en las botas.", // nieuw, nalezen
+    'l.fieldbody': "De rodillas, en cuclillas, estirarse", // nieuw, nalezen
+    'w.knielen': "arrodillarse", // nieuw, nalezen
+    'w.kniebeschermer': "las rodilleras", // nieuw, nalezen
+    'w.hurken': "ponerse en cuclillas (sentarse bajo sobre los pies)", // nieuw, nalezen
+    'w.blaar': "la ampolla (una burbuja en la piel por el roce)", // nieuw, nalezen
+    'w.uitrekken': "estirar (la espalda, los brazos)", // nieuw, nalezen
+    'w.afwisselen': "turnarse, cambiar (de una tarea a otra)", // nieuw, nalezen
+    's.fieldbody.1': "Estoy de rodillas sobre mis rodilleras.", // nieuw, nalezen
+    's.fieldbody.2': "Tengo una ampolla en la mano.", // nieuw, nalezen
+    's.fieldbody.3': "Estoy estirando un momento la espalda. La tengo rígida.", // nieuw, nalezen
+    'l.season': "La temporada", // nieuw, nalezen
+    'w.seizoen': "la temporada (las semanas con mucho trabajo en el campo)", // nieuw, nalezen
+    'w.seizoenswerker': "el temporero (trabaja solo en las semanas de mucho trabajo)", // nieuw, nalezen
+    'w.stukloon': "el pago por pieza (pago por caja, por kilo o por fila)", // nieuw, nalezen
+    'w.bijhouden': "llevar la cuenta (apuntarlo cada día)", // nieuw, nalezen
+    'w.ploegbaas': "el jefe de cuadrilla (dirige a un grupo de recolectores en el campo)", // nieuw, nalezen
+    'w.rustdag': "el día de descanso (el día de la semana sin trabajo)", // nieuw, nalezen
+    's.season.1': "La temporada dura ocho semanas.", // nieuw, nalezen
+    's.season.2': "¿Me pagan por pieza o por hora?", // nieuw, nalezen
+    's.season.3': "Cada día apunto cuántas cajas recojo.", // nieuw, nalezen
+    'c.fruitpick.q': "¿Cómo recojo las manzanas?", // nieuw, nalezen
+    'c.fruitpick.a': "Gira la manzana con cuidado para quitarla de la rama. No tires.", // nieuw, nalezen
+    'c.vegetables.q': "¿Cuántos espárragos has cortado?", // nieuw, nalezen
+    'c.vegetables.a': "Dos cajas. Va despacio, la tierra está dura.", // nieuw, nalezen
+    'c.fieldbody.q': "¿Nos turnamos? Tú llevas las cajas, yo recojo.", // nieuw, nalezen
+    'c.fieldbody.a': "Sí, por favor. Me duelen las rodillas de tanto arrodillarme.", // nieuw, nalezen
+    'c.season.q': "¿Cómo llego mañana al campo?", // nieuw, nalezen
+    'c.season.a': "La furgoneta te recoge a las seis en la vivienda.", // nieuw, nalezen
+    'c.fruitpick': "Recoge como te enseñan", // nieuw, nalezen
+    'c.fruitpick.b': "Cada finca tiene su propia forma de recoger: solo fruta madura, con o sin rabito, con cuidado en la caja. Mira cómo lo hace un compañero con experiencia, y pregunta si tienes dudas. La fruta podrida o dañada muchas veces va en una caja aparte. La fruta apretada o que se ha caído no se puede vender. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.fruitpick.p': "¿Hay que dejar el rabito?", // nieuw, nalezen
+    'c.fruitpick.s': "Es tu primer día recogiendo fresas. No sabes si también tienes que recoger las pálidas. ¿Qué haces?", // nieuw, nalezen
+    'c.fruitpick.o1': "Preguntas al encargado cuáles hay que recoger.", // nieuw, nalezen
+    'c.fruitpick.o2': "Las recoges todas, para ir más rápido.", // nieuw, nalezen
+    'c.fruitpick.o3': "Te saltas esa fila y no dices nada.", // nieuw, nalezen
+    'c.fruitpick.w': "Cada finca quiere algo diferente. Preguntar lleva un momento; recoger la fruta equivocada le cuesta dinero a la finca, y a ti tiempo.", // nieuw, nalezen
+    'c.vegetables': "Un cuchillo afilado tiene su sitio", // nieuw, nalezen
+    'c.vegetables.b': "En el campo muchas veces trabajas con un cuchillo afilado: para la col, la lechuga o los espárragos. Corta siempre en dirección contraria a tu cuerpo y a tu otra mano. Lleva el cuchillo con la punta hacia abajo, o en su funda. Cuando paras, déjalo en su funda o en el sitio que te enseñó el encargado, nunca en el suelo ni en el bolsillo. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.vegetables.p': "¿Dónde dejo el cuchillo en el descanso?", // nieuw, nalezen
+    'c.vegetables.s': "Estás cortando coles. Necesitas las dos manos para levantar una caja llena. ¿Dónde va tu cuchillo?", // nieuw, nalezen
+    'c.vegetables.o1': "En su funda o en su sitio.", // nieuw, nalezen
+    'c.vegetables.o2': "En el bolsillo, para tenerlo cerca.", // nieuw, nalezen
+    'c.vegetables.o3': "En el suelo, al lado de la caja.", // nieuw, nalezen
+    'c.vegetables.w': "Un cuchillo en el bolsillo o en el suelo te puede cortar a ti o a un compañero. En su sitio está seguro, y lo vuelves a encontrar.", // nieuw, nalezen
+    'c.fieldbody': "Cambia de postura a menudo", // nieuw, nalezen
+    'c.fieldbody.b': "El trabajo en el campo es duro para la espalda y las rodillas: te agachas, te arrodillas y te pones en cuclillas durante horas. Cambia de postura a menudo: de rodillas sobre las rodilleras, luego en cuclillas, luego de pie un momento. Estira la espalda en las pausas cortas. ¿No se te pasa el dolor? Díselo a tu encargado: a lo mejor puedes hacer otra tarea durante un tiempo. Las normas cambian de una empresa a otra: pregunta a tu encargado cuáles son las normas en tu trabajo.", // nieuw, nalezen
+    'c.fieldbody.p': "Me duele la espalda. ¿Puedo hacer otra cosa un rato?", // nieuw, nalezen
+    'c.fieldbody.s': "Llevas toda la mañana de rodillas entre las fresas. Te duelen mucho la espalda y las rodillas. ¿Qué haces?", // nieuw, nalezen
+    'c.fieldbody.o1': "Se lo dices al encargado, y pides otro trabajo.", // nieuw, nalezen
+    'c.fieldbody.o2': "Sigues y no dices nada.", // nieuw, nalezen
+    'c.fieldbody.o3': "Te vas a casa sin decírselo a nadie.", // nieuw, nalezen
+    'c.fieldbody.w': "El dolor que ignoras puede empeorar, y entonces ya no puedes trabajar. Un cambio corto de tarea muchas veces ayuda, y tu encargado solo lo puede organizar si se lo dices.", // nieuw, nalezen
+    'c.season': "Pago por pieza: lleva tu propia cuenta", // nieuw, nalezen
+    'c.season.b': "En la temporada muchas fincas pagan por caja, por kilo o por fila: es el pago por pieza (stukloon). Aunque cobres por pieza, tienes que ganar al menos el salario mínimo por cada hora que trabajas. Apunta cada día cuándo empiezas, cuándo terminas y cuántas cajas llenaste. Compara tu lista con tu nómina. ¿La empresa también te organiza la vivienda o el transporte? Pregunta cuánto te cuesta. Es información general. Para tu situación: pregunta al sindicato, al Juridisch Loket o a FairWork.", // nieuw, nalezen
+    'c.season.p': "¿Cuántas cajas hay en mi número?", // nieuw, nalezen
+    'c.season.s': "Te pagan por caja. Tu nómina muestra menos cajas de las que apuntaste. ¿Qué haces?", // nieuw, nalezen
+    'c.season.o1': "Enseñas tu lista y pides que la revisen.", // nieuw, nalezen
+    'c.season.o2': "No dices nada: la finca cuenta bien.", // nieuw, nalezen
+    'c.season.o3': "Dejas de apuntarlo: no sirve de nada.", // nieuw, nalezen
+    'c.season.w': "Tu propia lista muestra lo que hiciste. Los errores pasan, y con tu lista puedes pedir que los corrijan. Si no lo corrigen, pide ayuda.", // nieuw, nalezen
   },
 };
 

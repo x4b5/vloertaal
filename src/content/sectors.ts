@@ -69,7 +69,8 @@ export const sectors: Sector[] = [
     rules: { units: ['r.clean'], focus: ['r.veilig', 'r.tijd'] } },
   // Tuinbouw en kas (30 October 2026): heat, sprays and lifting (Safety), and piece rate (Pay).
   // "Kweken, sorteren en de kas" (u.kweek, 22 November 2026): the second own unit of Tuinbouw.
-  { id: 'horticulture', nl: 'Tuinbouw', key: 'sectorHorticulture', units: ['u.kas', 'u.kweek'], focus: ['u.safety', 'u.pay'],
+  // "Op het land" (u.field, 19 December 2026): the third (seasonal work in the open field).
+  { id: 'horticulture', nl: 'Tuinbouw', key: 'sectorHorticulture', units: ['u.kas', 'u.kweek', 'u.field'], focus: ['u.safety', 'u.pay'],
     rules: { units: ['r.kas'], focus: ['r.veilig', 'r.loon'] } },
   // Techniek (metaal, elektro, installatie) and the garage (mobiliteit), from the Entree rounds
   // (30 October 2026, docs/werkregels-curriculum.md deel 7): sparks, noise and power (Safety), and

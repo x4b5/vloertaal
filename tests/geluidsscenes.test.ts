@@ -42,10 +42,15 @@ describe('geluidsscènes (src/content/geluidsscenes.ts)', () => {
 
   it('places a scene after the sector topic or a topic in the second half of the path', () => {
     const ids = units.map((u) => u.id);
+    // "The path" here is the basis topics, without the sectors' own topics (19 December 2026): a new
+    // sector topic is appended at the end of the course and pushed "Je werk afronden" (u.finish) to
+    // just before the middle of all topics, while among the basis topics it stays far in the second half.
+    const sectorOwn = new Set(sectors.flatMap((x) => x.units));
+    const basis = ids.filter((id) => !sectorOwn.has(id));
     for (const s of geluidsscenes) {
       expect(ids, s.id).toContain(s.naUnit);
       const own = sectors.find((x) => x.id === s.sector)!.units;
-      expect(own.includes(s.naUnit) || ids.indexOf(s.naUnit) >= ids.length / 2, `${s.id}: ${s.naUnit}`).toBe(true);
+      expect(own.includes(s.naUnit) || basis.indexOf(s.naUnit) >= basis.length / 2, `${s.id}: ${s.naUnit}`).toBe(true);
     }
   });
 

@@ -28,7 +28,7 @@ const tip = (t: CultureTip, end = ADVICE_LINE): CultureTip => ({ ...t, body: end
 const SAID: Record<string, string> = { interview: 'Heb je nog vragen?', hours: 'Morgen begin je om half negen.', counting: 'Ga naar gang zevenenveertig.' };
 
 /** The heading of a situation that does not ask "What do you do?" (see SituationAsk). */
-const ASK: Record<string, SituationAsk> = { texting: 'which', diploma: 'which', hours: 'which', counting: 'which', measures: 'whatsay', dates: 'which', body: 'whatsay', mychoice: 'whatsay', email: 'which', council: 'which', voicemail: 'whatsay', thatswhy: 'whatsay' };
+const ASK: Record<string, SituationAsk> = { texting: 'which', diploma: 'which', hours: 'which', counting: 'which', measures: 'whatsay', dates: 'which', body: 'whatsay', mychoice: 'whatsay', email: 'which', council: 'which', voicemail: 'whatsay', thatswhy: 'whatsay', vegetables: 'which' };
 
 const tipFor = (
   slug: string,
@@ -5005,6 +5005,79 @@ const weatherTips: CultureTip[] = [
   ),
 ];
 
+/**
+ * The tips of "Op het land" (u.field, 19 December 2026, src/content/work.ts): pick the way the farm
+ * shows you, a sharp knife in its own place, change your position, and piece rate with your own count.
+ * The first three are the company's own way of working (HOUSE_LINE); the last has a rule of law (⚖️).
+ * "Here", not "in the Netherlands". Belgium: the tip of l.season has a Belgian version
+ * (src/content/taalBe/units/field.ts, the barema of paritair comité 145).
+ */
+const fieldTips: CultureTip[] = [
+  tipFor(
+    'fruitpick',
+    '🍓',
+    'Pick the way they show you',
+    'Every farm has its own way of picking: only ripe fruit, with or without the stalk, gently into the box. Watch how an experienced colleague does it, and ask when you are not sure. Rotten or damaged fruit often goes into a separate box. Fruit that is squeezed or dropped cannot be sold.',
+    ['Moet het steeltje eraan blijven?', 'Must the stalk stay on?'],
+    'It is your first day picking strawberries. You do not know if you should pick the pale ones too. What do you do?',
+    [
+      'Ask the supervisor which ones to pick.',
+      'Pick them all, so you are faster.',
+      'Skip that row and say nothing.',
+    ],
+    'Every farm wants something different. Asking takes a moment; picking the wrong fruit costs the farm money and you time.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'vegetables',
+    '🔪',
+    'A sharp knife has its own place',
+    'In the field you often work with a sharp knife: for cabbage, lettuce or asparagus. Always cut away from your body and your other hand. Carry the knife with the point down, or in its holder. When you stop, put it in its holder or in the place the supervisor showed you, never on the ground or in your pocket.',
+    ['Waar laat ik het mes in de pauze?', 'Where do I leave the knife during the break?'],
+    'You are cutting cabbages. You need both hands to lift a full box. Where does your knife go?',
+    [
+      'In its holder or its own place.',
+      'In your pocket, so it is close.',
+      'On the ground next to the box.',
+    ],
+    'A knife in your pocket or on the ground can cut you or a colleague. In its own place it is safe, and you find it again.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'fieldbody',
+    '🧎',
+    'Change your position often',
+    'Work in the field is hard on your back and your knees: you bend, kneel and squat for hours. Change your position often: kneel on knee pads, then squat, then stand up for a moment. Stretch your back in the short breaks. Does the pain not go away? Tell your supervisor: maybe you can do another task for a while.',
+    ['Mijn rug doet pijn. Kan ik even iets anders doen?', 'My back hurts. Can I do something else for a while?'],
+    'You have been kneeling in the strawberries all morning. Your back and knees hurt a lot. What do you do?',
+    [
+      'Tell the supervisor, ask for other work.',
+      'Keep going and say nothing.',
+      'Go home without telling anyone.',
+    ],
+    'Pain that you ignore can get worse, and then you cannot work at all. A short change of task often helps, and your supervisor can only arrange it when you say it.',
+    HOUSE_LINE,
+  ),
+  // ⚖️ check: With piece rate you must still earn at least the minimum wage for every hour you
+  // work ⚖️ (Wet minimumloon en minimumvakantiebijslag, art. 12 and the rules on piece rate; the
+  // same sentence as the tip of l.harvest in "In de kas"; amounts: rijksoverheid.nl, never in the text).
+  tipFor(
+    'season',
+    '🧮',
+    'Piece rate: keep your own count',
+    'In the season many farms pay per box, per kilo or per row: piece rate (stukloon). Even with piece rate, you must earn at least the minimum wage for every hour you work. Write down every day when you start, when you stop and how many boxes you filled. Compare your list with your payslip. Does the employer also arrange your housing or transport? Ask what it costs you.',
+    ['Hoeveel kisten staan er op mijn nummer?', 'How many boxes are on my number?'],
+    'You are paid per box. Your payslip shows fewer boxes than you wrote down. What do you do?',
+    [
+      'Show your list and ask to check it.',
+      'Say nothing: the farm counts right.',
+      'Stop writing it down: it is no use.',
+    ],
+    'Your own list shows what you did. Mistakes happen, and with your list you can ask for them to be fixed. If it is not fixed, ask for help.',
+    ABUSE_LINE,
+  ),
+];
+
 const lessonOrder = [doUnit, toolsUnit, dataUnit, ...workUnits].flatMap((u) => u.lessons.map((l) => l.id));
 
 /**
@@ -5676,7 +5749,7 @@ const foodintakeStockTips: CultureTip[] = [
 ];
 
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips].sort(
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

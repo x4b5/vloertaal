@@ -6288,6 +6288,88 @@ const t: CultureTranslation = {
     'c.prefer.o2': "Dheh “Alles is goed”, oo goor dambe ka caban.", // nieuw, nalezen
     'c.prefer.o3': "Waxba ha odhan, oo rajee shiftiyo hore.", // nieuw, nalezen
     'c.prefer.w': "Qorsheeyuhu wuxuu weydiiyaa sababtoo ah wuxuu doonayaa inuu ogaado. Markaad sheegto, wuu tixgelin karaa, adiguna waad qorsheyn kartaa noloshaada.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'u.field': "Beerta dhexdeeda", // nieuw, nalezen
+    'l.fruitpick': "Gurashada miraha", // nieuw, nalezen
+    'w.aardbei': "istaroberiga (miro yar oo cas)", // nieuw, nalezen
+    'w.appel': "tufaaxa", // nieuw, nalezen
+    'w.boomgaard': "beerta miraha (beer ay ku yaalliin geedo miro dhala)", // nieuw, nalezen
+    'w.plukken': "gurasho (miraha, gacanta lagu guro)", // nieuw, nalezen
+    'w.kist': "sanduuqa (sanduuq alwaax ama caag ah oo miraha loogu talagalay)", // nieuw, nalezen
+    'w.rot': "qudhmay (xun, lama cuni karo)", // nieuw, nalezen
+    's.fruitpick.1': "Istaroberiga cas oo keliya gur.", // nieuw, nalezen
+    's.fruitpick.2': "Tufaaxani wuu qudhmay. Sanduuqa ma galo.", // nieuw, nalezen
+    's.fruitpick.3': "Sanduuqaygu waa buuxaa. Xaggee baan dhigaa?", // nieuw, nalezen
+    'l.vegetables': "Khudaarta beerta", // nieuw, nalezen
+    'w.asperge': "asbaraagaska (khudaar cad ama cagaar ah oo dhulka ka baxda)", // nieuw, nalezen
+    'w.steken': "ka soo goyn (asbaraagaska, mindi dheer lagu goyo)", // nieuw, nalezen
+    'w.prei': "basasha dheer (khudaar u eg basal cagaaran oo weyn)", // nieuw, nalezen
+    'w.kool': "kaabajka", // nieuw, nalezen
+    'w.aardappel': "baradhada", // nieuw, nalezen
+    'w.modder': "dhoobada", // nieuw, nalezen
+    's.vegetables.1': "Asbaraagaska waxaan ku gooyaa mindi dheer.", // nieuw, nalezen
+    's.vegetables.2': "Kaabajka ka goo oo sanduuqa ku rid.", // nieuw, nalezen
+    's.vegetables.3': "Buudhkayga dhoobo badan baa ku dheggan.", // nieuw, nalezen
+    'l.fieldbody': "Jilba-dhigasho, fadhi hoose, kala-bixin", // nieuw, nalezen
+    'w.knielen': "jilba-dhigasho", // nieuw, nalezen
+    'w.kniebeschermer': "ilaaliyaha jilbaha (barkimo jilbaha lagu xidho)", // nieuw, nalezen
+    'w.hurken': "fadhi hoose (cagahaaga dushooda hoos ugu fadhiisasho)", // nieuw, nalezen
+    'w.blaar': "finka biyaha leh (maqaar bararay oo ka dhasha xoqid)", // nieuw, nalezen
+    'w.uitrekken': "kala bixin (dhabarkaaga, gacmahaaga)", // nieuw, nalezen
+    'w.afwisselen': "isweydaarsi, beddelid (hal hawl ka bax oo mid kale qabo)", // nieuw, nalezen
+    's.fieldbody.1': "Waxaan jilbaha dul dhigayaa ilaaliyaha jilbaha.", // nieuw, nalezen
+    's.fieldbody.2': "Fin biyo leh ayaa gacanta iiga soo baxay.", // nieuw, nalezen
+    's.fieldbody.3': "Wax yar ayaan dhabarkayga kala bixinayaa. Wuu adag yahay.", // nieuw, nalezen
+    'l.season': "Xilliga", // nieuw, nalezen
+    'w.seizoen': "xilliga (toddobaadyada shaqada badan ee beerta)", // nieuw, nalezen
+    'w.seizoenswerker': "shaqaalaha xilliyeedka (wuxuu shaqeeyaa toddobaadyada mashquulka ah oo keliya)", // nieuw, nalezen
+    'w.stukloon': "mushaharka xabbadkiiba (lacag sanduuq kasta, kiilo kasta ama saf kasta)", // nieuw, nalezen
+    'w.bijhouden': "diiwaangelin (maalin kasta qor)", // nieuw, nalezen
+    'w.ploegbaas': "madaxa kooxda (wuxuu hoggaamiyaa koox miro gurayaal ah oo beerta jooga)", // nieuw, nalezen
+    'w.rustdag': "maalinta nasashada (maalinta toddobaadka ee aan shaqo lahayn)", // nieuw, nalezen
+    's.season.1': "Xilligu wuxuu socdaa siddeed toddobaad.", // nieuw, nalezen
+    's.season.2': "Ma helayaa mushahar xabbadkiiba mise mushahar saacaddii?", // nieuw, nalezen
+    's.season.3': "Maalin kasta waxaan qoraa immisa sanduuq aan guray.", // nieuw, nalezen
+    'c.fruitpick.q': "Sideen u guraa tufaaxa?", // nieuw, nalezen
+    'c.fruitpick.a': "Tufaaxa si tartiib ah u marooji ilaa uu laanta ka go'o. Ha jiidin.", // nieuw, nalezen
+    'c.vegetables.q': "Immisa asbaraagas ah ayaad gooysay?", // nieuw, nalezen
+    'c.vegetables.a': "Laba sanduuq. Si tartiib ah ayay u socotaa, dhulku waa adag yahay.", // nieuw, nalezen
+    'c.fieldbody.q': "Ma is beddelnaa? Adigu sanduuqyada qaad, aniguna waan guranayaa.", // nieuw, nalezen
+    'c.fieldbody.a': "Haa, fadlan. Jilbahaygu waxay ka xanuunayaan jilba-dhigashada.", // nieuw, nalezen
+    'c.season.q': "Sideen berri u tagaa beerta?", // nieuw, nalezen
+    'c.season.a': "Baabuurka yar ayaa saacadda lixda kaa qaadaya hoyga.", // nieuw, nalezen
+    'c.fruitpick': "U gur sida laguu tuso", // nieuw, nalezen
+    'c.fruitpick.b': "Beer kasta waxay leedahay qaab u gaar ah oo wax loo guro: miro bisil oo keliya, jirid leh ama jirid la'aan, si tartiib ah sanduuqa loogu rido. Daawo sida saaxiib shaqo oo khibrad leh u sameeyo, oo weydii marka aadan hubin. Miraha qudhmay ama dhaawacmay badanaa waxay galaan sanduuq gooni ah. Miraha la tuujiyo ama dhulka ku dhaca lama iibin karo. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.fruitpick.p': "Jiridda ma inaan ku daayaa?", // nieuw, nalezen
+    'c.fruitpick.s': "Waa maalintaada ugu horreysa ee istaroberi gurashada. Ma garanaysid inaad gurto kuwa aan weli si fiican u casaan. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.fruitpick.o1': "Madaxaaga weydii kuwa aad gurayso.", // nieuw, nalezen
+    'c.fruitpick.o2': "Dhammaan gur, si aad u dhakhso badnaato.", // nieuw, nalezen
+    'c.fruitpick.o3': "Safkaas ka bood oo waxba ha odhan.", // nieuw, nalezen
+    'c.fruitpick.w': "Beer kasta waxay rabtaa wax ka duwan. Weydiintu waxay qaadataa daqiiqad; gurashada miro khaldan waxay beerta ka lumisaa lacag, adigana waqti.", // nieuw, nalezen
+    'c.vegetables': "Mindi af leh meel u gaar ah ayay leedahay", // nieuw, nalezen
+    'c.vegetables.b': "Beerta badanaa waxaad ku shaqaysaa mindi af leh: kaabajka, saladhka ama asbaraagaska. Mar walba u goo dhinaca ka fog jirkaaga iyo gacantaada kale. Mindida u qaad afka oo hoos u jeeda, ama galkeeda ku jirta. Marka aad joojiso, ku rid galkeeda ama meesha madaxaagu ku tusay, waligaa dhulka ama jeebkaaga ha ku ridin. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.vegetables.p': "Xaggee baan mindida dhigaa inta nasashadu socoto?", // nieuw, nalezen
+    'c.vegetables.s': "Waxaad gooynaysaa kaabaj. Labada gacmood ayaad u baahan tahay si aad u qaaddo sanduuq buuxa. Mindidaadu xaggee bay aadaysaa?", // nieuw, nalezen
+    'c.vegetables.o1': "Ku rid galkeeda ama meesheeda gaarka ah.", // nieuw, nalezen
+    'c.vegetables.o2': "Ku rid jeebkaaga, si ay kuugu dhawaato.", // nieuw, nalezen
+    'c.vegetables.o3': "Dhig dhulka, sanduuqa agtiisa.", // nieuw, nalezen
+    'c.vegetables.w': "Mindi jeebkaaga ku jirta ama dhulka taal waxay goyn kartaa adiga ama saaxiib shaqo. Meesheeda gaarka ah way ku ammaan tahay, waadna dib u helaysaa.", // nieuw, nalezen
+    'c.fieldbody': "Badanaa beddel qaabka jirkaaga", // nieuw, nalezen
+    'c.fieldbody.b': "Shaqada beertu way ku adag tahay dhabarkaaga iyo jilbahaaga: saacado ayaad foorarsataa, jilba dhigataa oo hoos u fadhiisataa. Badanaa beddel qaabka jirkaaga: jilbaha dhig ilaaliyaha jilbaha, kadib hoos u fadhiiso, kadib wax yar istaag. Nasashooyinka gaagaaban dhabarkaaga kala bixi. Xanuunku miyuusan tegin? U sheeg madaxaaga: waxaa laga yaabaa inaad muddo hawl kale qabato. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.fieldbody.p': "Dhabarkaa i xanuunaya. Wax kale ma qaban karaa muddo yar?", // nieuw, nalezen
+    'c.fieldbody.s': "Subaxa oo dhan waxaad jilba dhigatay istaroberiga dhexdiisa. Dhabarka iyo jilbahaagu aad bay kuu xanuunayaan. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.fieldbody.o1': "U sheeg madaxaaga, oo weydiiso shaqo kale.", // nieuw, nalezen
+    'c.fieldbody.o2': "Sii wad oo waxba ha odhan.", // nieuw, nalezen
+    'c.fieldbody.o3': "Guriga tag adigoon cidna u sheegin.", // nieuw, nalezen
+    'c.fieldbody.w': "Xanuunka aad iska indho tirto wuu sii xumaan karaa, markaas waxba ma shaqayn kartid. Beddelka hawsha oo gaaban badanaa wuu caawiyaa, madaxaaguna wuu diyaarin karaa oo keliya marka aad sheegto.", // nieuw, nalezen
+    'c.season': "Mushahar xabbadkiiba: adigu tiri", // nieuw, nalezen
+    'c.season.b': "Xilliga beero badan waxay lacag ku bixiyaan sanduuq kasta, kiilo kasta ama saf kasta: mushahar xabbadkiiba (stukloon). Xitaa mushahar xabbadkiiba, saacad kasta oo aad shaqayso waa inaad hesho ugu yaraan mushaharka ugu yar. Maalin kasta qor goorta aad bilowdo, goorta aad joojiso iyo immisa sanduuq aad buuxisay. Liiskaaga la barbar dhig warqadda mushaharkaaga. Loo-shaqeeyuhu miyuu sidoo kale kuu diyaariyaa hoyga ama gaadiidka? Weydii inta ay kaa qaadayso. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, Juridisch Loket ama FairWork.", // nieuw, nalezen
+    'c.season.p': "Immisa sanduuq ayaa ku qoran lambarkayga?", // nieuw, nalezen
+    'c.season.s': "Waxaa laguu bixiyaa sanduuq kasta. Warqadda mushaharkaaga waxaa ku qoran sanduuqyo ka yar intii aad qortay. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.season.o1': "Tus liiskaaga oo weydii in la hubiyo.", // nieuw, nalezen
+    'c.season.o2': "Waxba ha odhan: beertu si sax ah ayay u tirisaa.", // nieuw, nalezen
+    'c.season.o3': "Jooji qoritaanka: faa'iido ma leh.", // nieuw, nalezen
+    'c.season.w': "Liiskaagu wuxuu muujinayaa waxa aad qabatay. Khaladaad way dhacaan, liiskaagana waxaad ku codsan kartaa in la saxo. Haddii aan la saxin, caawimaad weydii.", // nieuw, nalezen
   },
 };
 

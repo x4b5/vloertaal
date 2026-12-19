@@ -114,6 +114,8 @@ export const unitIcons: Record<string, string> = {
   // Ontvangst, bakken en vlees and Voorraad, retouren en de koelcel (6 December 2026).
   'u.foodintake': 'w.oven',
   'u.stock': 'w.inventarisatie',
+  // Op het land (19 December 2026).
+  'u.field': 'w.aardbei',
   'u.animalcare': 'w.hond',
   // Veiligheid op het werk (23 November 2026; a placeholder drawing for now).
   'u.safework': 'w.hoogspanning',

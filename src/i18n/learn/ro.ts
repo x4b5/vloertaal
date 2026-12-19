@@ -439,6 +439,11 @@ const t: CultureTranslation = {
     'c.nextweek.a.why': "Te întreabă dacă lucrezi săptămâna viitoare: da, și în ce zile.", // nieuw, nalezen
     'c.compare.a.why': "Te întreabă ce scară: cea mare, și de ce.", // nieuw, nalezen
     'c.prefer.a.why': "Te întreabă ce tură: ce preferi, și de ce.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'c.fruitpick.a.why': "Te întreabă cum se culege: ușor, prin răsucire, fără să tragi.", // nieuw, nalezen
+    'c.vegetables.a.why': "Te întreabă cât: numărul, și de ce merge încet.", // nieuw, nalezen
+    'c.fieldbody.a.why': "Ți se propune să faceți cu schimbul: da, și de ce ajută.", // nieuw, nalezen
+    'c.season.a.why': "Te întreabă cum ajungi acolo: microbuzul, ora și locul.", // nieuw, nalezen
   },
 };
 

@@ -6289,6 +6289,88 @@ const t: CultureTranslation = {
     'c.prefer.o2': "“Alles is goed” der, sonra şikâyet edersin.", // nieuw, nalezen
     'c.prefer.o3': "Hiçbir şey söylemez, sabah vardiyalarını umarsın.", // nieuw, nalezen
     'c.prefer.w': "Planlamacı bilmek istediği için sorar. Söylediğinde bunu dikkate alabilir, sen de hayatını planlayabilirsin.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'u.field': "Tarlada", // nieuw, nalezen
+    'l.fruitpick': "Meyve toplamak", // nieuw, nalezen
+    'w.aardbei': "çilek", // nieuw, nalezen
+    'w.appel': "elma", // nieuw, nalezen
+    'w.boomgaard': "meyve bahçesi (meyve ağaçları olan bir arazi)", // nieuw, nalezen
+    'w.plukken': "toplamak (meyveyi, elle)", // nieuw, nalezen
+    'w.kist': "kasa (meyve için tahta ya da plastik bir kutu)", // nieuw, nalezen
+    'w.rot': "çürük (bozuk, yenmez)", // nieuw, nalezen
+    's.fruitpick.1': "Sadece kırmızı çilekleri topla.", // nieuw, nalezen
+    's.fruitpick.2': "Bu elma çürük. Kasaya girmez.", // nieuw, nalezen
+    's.fruitpick.3': "Kasam dolu. Onu nereye koyayım?", // nieuw, nalezen
+    'l.vegetables': "Tarladan sebzeler", // nieuw, nalezen
+    'w.asperge': "kuşkonmaz (toprakta yetişen beyaz ya da yeşil bir sebze)", // nieuw, nalezen
+    'w.steken': "kesip çıkarmak (kuşkonmazı, uzun bir bıçakla)", // nieuw, nalezen
+    'w.prei': "pırasa", // nieuw, nalezen
+    'w.kool': "lahana", // nieuw, nalezen
+    'w.aardappel': "patates", // nieuw, nalezen
+    'w.modder': "çamur", // nieuw, nalezen
+    's.vegetables.1': "Kuşkonmazları uzun bir bıçakla kesip çıkarıyorum.", // nieuw, nalezen
+    's.vegetables.2': "Lahanayı kesip ayır ve kasaya koy.", // nieuw, nalezen
+    's.vegetables.3': "Çizmelerimde çok çamur var.", // nieuw, nalezen
+    'l.fieldbody': "Diz çökmek, çömelmek, esnemek", // nieuw, nalezen
+    'w.knielen': "diz çökmek", // nieuw, nalezen
+    'w.kniebeschermer': "dizlikler", // nieuw, nalezen
+    'w.hurken': "çömelmek (ayaklarının üstünde alçakta oturmak)", // nieuw, nalezen
+    'w.blaar': "su kabarcığı (sürtünmeden deride çıkan bir kabarcık)", // nieuw, nalezen
+    'w.uitrekken': "esnetmek, germek (sırtını, kollarını)", // nieuw, nalezen
+    'w.afwisselen': "sırayla yapmak, değiştirmek (bir işten başka bir işe geçmek)", // nieuw, nalezen
+    's.fieldbody.1': "Dizliklerimin üstünde diz çöküyorum.", // nieuw, nalezen
+    's.fieldbody.2': "Elimde bir su kabarcığı var.", // nieuw, nalezen
+    's.fieldbody.3': "Sırtımı biraz esnetiyorum. Sırtım tutuldu.", // nieuw, nalezen
+    'l.season': "Sezon", // nieuw, nalezen
+    'w.seizoen': "sezon (tarlada çok iş olan haftalar)", // nieuw, nalezen
+    'w.seizoenswerker': "mevsimlik işçi (sadece yoğun haftalarda çalışır)", // nieuw, nalezen
+    'w.stukloon': "parça başı ücret (kasa, kilo ya da sıra başına ödeme)", // nieuw, nalezen
+    'w.bijhouden': "not tutmak, takip etmek (her gün yazmak)", // nieuw, nalezen
+    'w.ploegbaas': "ekip başı (tarlada bir grup toplayıcıyı yönetir)", // nieuw, nalezen
+    'w.rustdag': "dinlenme günü (haftada işin olmadığı gün)", // nieuw, nalezen
+    's.season.1': "Sezon sekiz hafta sürer.", // nieuw, nalezen
+    's.season.2': "Parça başı ücret mi alıyorum, saatlik ücret mi?", // nieuw, nalezen
+    's.season.3': "Her gün kaç kasa topladığımı not ediyorum.", // nieuw, nalezen
+    'c.fruitpick.q': "Elmaları nasıl toplayayım?", // nieuw, nalezen
+    'c.fruitpick.a': "Elmayı yavaşça çevirerek daldan kopar. Çekme.", // nieuw, nalezen
+    'c.vegetables.q': "Ne kadar kuşkonmaz kestin?", // nieuw, nalezen
+    'c.vegetables.a': "İki kasa. Yavaş gidiyor, toprak sert.", // nieuw, nalezen
+    'c.fieldbody.q': "Sırayla yapalım mı? Sen kasaları taşı, ben toplayayım.", // nieuw, nalezen
+    'c.fieldbody.a': "Evet, iyi olur. Diz çökmekten dizlerim ağrıyor.", // nieuw, nalezen
+    'c.season.q': "Yarın tarlaya nasıl giderim?", // nieuw, nalezen
+    'c.season.a': "Minibüs seni saat altıda kaldığın yerden alır.", // nieuw, nalezen
+    'c.fruitpick': "Sana gösterildiği gibi topla", // nieuw, nalezen
+    'c.fruitpick.b': "Her çiftliğin kendi toplama şekli vardır: sadece olgun meyve, saplı ya da sapsız, kasaya yavaşça. Deneyimli bir iş arkadaşının nasıl yaptığına bak ve emin olmadığında sor. Çürük ya da zarar görmüş meyve çoğu zaman ayrı bir kasaya gider. Ezilmiş ya da yere düşmüş meyve satılamaz. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.fruitpick.p': "Sap üstünde kalmalı mı?", // nieuw, nalezen
+    'c.fruitpick.s': "Bugün çilek toplamada ilk günün. Açık renkli olanları da toplaman gerekip gerekmediğini bilmiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.fruitpick.o1': "Hangilerini toplayacağını amirine sorarsın.", // nieuw, nalezen
+    'c.fruitpick.o2': "Daha hızlı olmak için hepsini toplarsın.", // nieuw, nalezen
+    'c.fruitpick.o3': "O sırayı atlar, bir şey söylemezsin.", // nieuw, nalezen
+    'c.fruitpick.w': "Her çiftlik farklı bir şey ister. Sormak bir an sürer; yanlış meyve toplamak ise çiftliğe para, sana da zaman kaybettirir.", // nieuw, nalezen
+    'c.vegetables': "Keskin bir bıçağın kendi yeri vardır", // nieuw, nalezen
+    'c.vegetables.b': "Tarlada çoğu zaman keskin bir bıçakla çalışırsın: lahana, marul ya da kuşkonmaz için. Her zaman vücudundan ve diğer elinden uzağa doğru kes. Bıçağı ucu aşağıda ya da kılıfında taşı. Durduğunda onu kılıfına ya da amirinin gösterdiği yere koy, asla yere ya da cebine koyma. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.vegetables.p': "Molada bıçağı nereye bırakayım?", // nieuw, nalezen
+    'c.vegetables.s': "Lahana kesiyorsun. Dolu bir kasayı kaldırmak için iki elin de lazım. Bıçağını nereye koyarsın?", // nieuw, nalezen
+    'c.vegetables.o1': "Kılıfına ya da kendi yerine koyarsın.", // nieuw, nalezen
+    'c.vegetables.o2': "Yakında olsun diye cebine koyarsın.", // nieuw, nalezen
+    'c.vegetables.o3': "Kasanın yanına, yere koyarsın.", // nieuw, nalezen
+    'c.vegetables.w': "Cebindeki ya da yerdeki bir bıçak seni ya da bir iş arkadaşını kesebilir. Kendi yerinde güvenlidir ve onu yine bulursun.", // nieuw, nalezen
+    'c.fieldbody': "Duruşunu sık sık değiştir", // nieuw, nalezen
+    'c.fieldbody.b': "Tarlada çalışmak sırtını ve dizlerini zorlar: saatlerce eğilir, diz çöker ve çömelirsin. Duruşunu sık sık değiştir: dizliklerle diz çök, sonra çömel, sonra bir an ayağa kalk. Kısa molalarda sırtını esnet. Ağrı geçmiyor mu? Amirine söyle: belki bir süre başka bir iş yapabilirsin. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.fieldbody.p': "Sırtım ağrıyor. Bir süre başka bir şey yapabilir miyim?", // nieuw, nalezen
+    'c.fieldbody.s': "Bütün sabah çileklerin arasında diz çöktün. Sırtın ve dizlerin çok ağrıyor. Ne yaparsın?", // nieuw, nalezen
+    'c.fieldbody.o1': "Amirine söyler, başka bir iş istersin.", // nieuw, nalezen
+    'c.fieldbody.o2': "Devam eder, bir şey söylemezsin.", // nieuw, nalezen
+    'c.fieldbody.o3': "Kimseye söylemeden eve gidersin.", // nieuw, nalezen
+    'c.fieldbody.w': "Görmezden geldiğin ağrı kötüleşebilir ve o zaman hiç çalışamazsın. Kısa bir iş değişikliği çoğu zaman yardım eder ve amirin bunu ancak sen söylersen ayarlayabilir.", // nieuw, nalezen
+    'c.season': "Parça başı ücret: kendi sayını tut", // nieuw, nalezen
+    'c.season.b': "Sezonda birçok çiftlik kasa, kilo ya da sıra başına öder: parça başı ücret (stukloon). Parça başı ücrette bile çalıştığın her saat için en az asgari ücreti kazanmalısın. Her gün ne zaman başladığını, ne zaman bitirdiğini ve kaç kasa doldurduğunu yaz. Listeni maaş bordronla karşılaştır. İşveren konaklamanı ya da ulaşımını da ayarlıyor mu? Bunun sana kaça mal olduğunu sor. Genel bilgi. Kendi durumun için sendikaya, Juridisch Loket’e veya FairWork’e sor.", // nieuw, nalezen
+    'c.season.p': "Numaramda kaç kasa var?", // nieuw, nalezen
+    'c.season.s': "Sana kasa başına ödeme yapılıyor. Maaş bordronda, kendi yazdığından daha az kasa var. Ne yaparsın?", // nieuw, nalezen
+    'c.season.o1': "Listeni gösterir, kontrol edilmesini istersin.", // nieuw, nalezen
+    'c.season.o2': "Bir şey söylemezsin: çiftlik doğru sayar.", // nieuw, nalezen
+    'c.season.o3': "Yazmayı bırakırsın: hiçbir işe yaramaz.", // nieuw, nalezen
+    'c.season.w': "Kendi listen ne yaptığını gösterir. Hatalar olur ve listenle bunların düzeltilmesini isteyebilirsin. Düzeltilmezse yardım iste.", // nieuw, nalezen
   },
 };
 

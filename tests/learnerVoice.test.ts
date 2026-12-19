@@ -343,6 +343,10 @@ const PENDING_RECORDING = new Set<string>([
   'Ja. Ik ben op maandag en dinsdag ingepland.',
   'De grote. Die is langer dan de kleine.',
   'Het liefst de vroege. Dan ben ik op tijd thuis.',
+  'Draai de appel zachtjes van de tak. Niet trekken.',  // "Op het land" (u.field, 19 December 2026):
+  'Twee kisten. Het gaat langzaam, de grond is hard.',
+  'Graag. Mijn knieën doen pijn van het knielen.',
+  'Het busje haalt je om zes uur op bij de huisvesting.',
 ]);
 
 

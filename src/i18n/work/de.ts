@@ -6288,6 +6288,88 @@ const t: CultureTranslation = {
     'c.prefer.o2': "Sag „Alles is goed“, und beschwer dich später.", // nieuw, nalezen
     'c.prefer.o3': "Sag nichts, und hoffe auf Frühschichten.", // nieuw, nalezen
     'c.prefer.w': "Der Planer fragt, weil er es wissen will. Wenn du es sagst, kann er es berücksichtigen, und du kannst dein Leben planen.", // nieuw, nalezen
+    // "Op het land" (u.field, 19 December 2026).
+    'u.field': "Auf dem Feld", // nieuw, nalezen
+    'l.fruitpick': "Obst pflücken", // nieuw, nalezen
+    'w.aardbei': "die Erdbeere", // nieuw, nalezen
+    'w.appel': "der Apfel", // nieuw, nalezen
+    'w.boomgaard': "der Obstgarten (ein Feld mit Obstbäumen)", // nieuw, nalezen
+    'w.plukken': "pflücken (Obst, mit der Hand)", // nieuw, nalezen
+    'w.kist': "die Kiste (eine Kiste aus Holz oder Plastik für Obst)", // nieuw, nalezen
+    'w.rot': "faul (schlecht, man kann es nicht essen)", // nieuw, nalezen
+    's.fruitpick.1': "Pflück nur die roten Erdbeeren.", // nieuw, nalezen
+    's.fruitpick.2': "Dieser Apfel ist faul. Er kommt nicht in die Kiste.", // nieuw, nalezen
+    's.fruitpick.3': "Meine Kiste ist voll. Wo stelle ich sie ab?", // nieuw, nalezen
+    'l.vegetables': "Gemüse vom Feld", // nieuw, nalezen
+    'w.asperge': "der Spargel (ein weißes oder grünes Gemüse, das in der Erde wächst)", // nieuw, nalezen
+    'w.steken': "stechen (Spargel, mit einem langen Messer)", // nieuw, nalezen
+    'w.prei': "der Lauch", // nieuw, nalezen
+    'w.kool': "der Kohl", // nieuw, nalezen
+    'w.aardappel': "die Kartoffel", // nieuw, nalezen
+    'w.modder': "der Schlamm", // nieuw, nalezen
+    's.vegetables.1': "Ich steche den Spargel mit einem langen Messer.", // nieuw, nalezen
+    's.vegetables.2': "Schneid den Kohl ab und leg ihn in die Kiste.", // nieuw, nalezen
+    's.vegetables.3': "An meinen Stiefeln ist viel Schlamm.", // nieuw, nalezen
+    'l.fieldbody': "Knien, hocken, dehnen", // nieuw, nalezen
+    'w.knielen': "knien", // nieuw, nalezen
+    'w.kniebeschermer': "die Knieschoner", // nieuw, nalezen
+    'w.hurken': "hocken (tief auf den Füßen sitzen)", // nieuw, nalezen
+    'w.blaar': "die Blase (eine Blase auf der Haut vom Reiben)", // nieuw, nalezen
+    'w.uitrekken': "dehnen, strecken (den Rücken, die Arme)", // nieuw, nalezen
+    'w.afwisselen': "sich abwechseln, wechseln (von einer Aufgabe zur anderen)", // nieuw, nalezen
+    's.fieldbody.1': "Ich knie auf meinen Knieschonern.", // nieuw, nalezen
+    's.fieldbody.2': "Ich habe eine Blase an der Hand.", // nieuw, nalezen
+    's.fieldbody.3': "Ich dehne nur kurz meinen Rücken. Er ist steif.", // nieuw, nalezen
+    'l.season': "Die Saison", // nieuw, nalezen
+    'w.seizoen': "die Saison (die Wochen mit viel Arbeit auf dem Feld)", // nieuw, nalezen
+    'w.seizoenswerker': "die Saisonkraft (arbeitet nur in den Wochen mit viel Arbeit)", // nieuw, nalezen
+    'w.stukloon': "der Stücklohn (Lohn pro Kiste, pro Kilo oder pro Reihe)", // nieuw, nalezen
+    'w.bijhouden': "mitzählen, festhalten (jeden Tag aufschreiben)", // nieuw, nalezen
+    'w.ploegbaas': "der Vorarbeiter (leitet eine Gruppe von Erntehelfern auf dem Feld)", // nieuw, nalezen
+    'w.rustdag': "der Ruhetag (der Tag in der Woche ohne Arbeit)", // nieuw, nalezen
+    's.season.1': "Die Saison dauert acht Wochen.", // nieuw, nalezen
+    's.season.2': "Bekomme ich Stücklohn oder Stundenlohn?", // nieuw, nalezen
+    's.season.3': "Ich schreibe jeden Tag auf, wie viele Kisten ich pflücke.", // nieuw, nalezen
+    'c.fruitpick.q': "Wie pflücke ich die Äpfel?", // nieuw, nalezen
+    'c.fruitpick.a': "Dreh den Apfel vorsichtig vom Ast. Nicht ziehen.", // nieuw, nalezen
+    'c.vegetables.q': "Wie viel Spargel hast du gestochen?", // nieuw, nalezen
+    'c.vegetables.a': "Zwei Kisten. Es geht langsam, der Boden ist hart.", // nieuw, nalezen
+    'c.fieldbody.q': "Sollen wir uns abwechseln? Du trägst die Kisten, ich pflücke.", // nieuw, nalezen
+    'c.fieldbody.a': "Ja, gern. Meine Knie tun vom Knien weh.", // nieuw, nalezen
+    'c.season.q': "Wie komme ich morgen zum Feld?", // nieuw, nalezen
+    'c.season.a': "Der Kleinbus holt dich um sechs Uhr an der Unterkunft ab.", // nieuw, nalezen
+    'c.fruitpick': "Pflück so, wie man es dir zeigt", // nieuw, nalezen
+    'c.fruitpick.b': "Jeder Betrieb hat seine eigene Art zu pflücken: nur reifes Obst, mit oder ohne Stiel, vorsichtig in die Kiste. Schau, wie ein erfahrener Kollege es macht, und frag, wenn du unsicher bist. Faules oder beschädigtes Obst kommt oft in eine eigene Kiste. Obst, das gedrückt wurde oder heruntergefallen ist, kann man nicht verkaufen. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.fruitpick.p': "Muss der Stiel dranbleiben?", // nieuw, nalezen
+    'c.fruitpick.s': "Es ist dein erster Tag beim Erdbeerpflücken. Du weißt nicht, ob du die blassen auch pflücken sollst. Was machst du?", // nieuw, nalezen
+    'c.fruitpick.o1': "Frag den Vorgesetzten, welche du pflücken sollst.", // nieuw, nalezen
+    'c.fruitpick.o2': "Pflück alle, dann bist du schneller.", // nieuw, nalezen
+    'c.fruitpick.o3': "Lass diese Reihe aus und sag nichts.", // nieuw, nalezen
+    'c.fruitpick.w': "Jeder Betrieb will etwas anderes. Fragen dauert nur kurz; falsches Obst pflücken kostet den Betrieb Geld und dich Zeit.", // nieuw, nalezen
+    'c.vegetables': "Ein scharfes Messer hat seinen festen Platz", // nieuw, nalezen
+    'c.vegetables.b': "Auf dem Feld arbeitest du oft mit einem scharfen Messer: für Kohl, Salat oder Spargel. Schneide immer weg von deinem Körper und deiner anderen Hand. Trag das Messer mit der Spitze nach unten oder in seiner Hülle. Wenn du aufhörst, steck es in seine Hülle oder leg es an den Platz, den dir der Vorgesetzte gezeigt hat, nie auf den Boden oder in deine Tasche. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.vegetables.p': "Wo lasse ich das Messer in der Pause?", // nieuw, nalezen
+    'c.vegetables.s': "Du schneidest Kohl. Du brauchst beide Hände, um eine volle Kiste zu heben. Wohin kommt dein Messer?", // nieuw, nalezen
+    'c.vegetables.o1': "In seine Hülle oder an seinen festen Platz.", // nieuw, nalezen
+    'c.vegetables.o2': "In deine Tasche, dann ist es nah.", // nieuw, nalezen
+    'c.vegetables.o3': "Auf den Boden neben die Kiste.", // nieuw, nalezen
+    'c.vegetables.w': "Ein Messer in der Tasche oder auf dem Boden kann dich oder einen Kollegen schneiden. An seinem festen Platz ist es sicher, und du findest es wieder.", // nieuw, nalezen
+    'c.fieldbody': "Wechsle oft deine Haltung", // nieuw, nalezen
+    'c.fieldbody.b': "Die Arbeit auf dem Feld ist schwer für deinen Rücken und deine Knie: Du bückst dich, kniest und hockst stundenlang. Wechsle oft deine Haltung: Knie auf Knieschonern, dann hock dich hin, dann steh kurz auf. Dehne deinen Rücken in den kurzen Pausen. Geht der Schmerz nicht weg? Sag es deinem Vorgesetzten: Vielleicht kannst du eine Zeit lang eine andere Aufgabe machen. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.fieldbody.p': "Mein Rücken tut weh. Kann ich kurz etwas anderes machen?", // nieuw, nalezen
+    'c.fieldbody.s': "Du kniest schon den ganzen Morgen in den Erdbeeren. Dein Rücken und deine Knie tun sehr weh. Was machst du?", // nieuw, nalezen
+    'c.fieldbody.o1': "Sag es dem Vorgesetzten, frag nach anderer Arbeit.", // nieuw, nalezen
+    'c.fieldbody.o2': "Mach weiter und sag nichts.", // nieuw, nalezen
+    'c.fieldbody.o3': "Geh nach Hause, ohne es jemandem zu sagen.", // nieuw, nalezen
+    'c.fieldbody.w': "Schmerzen, die du nicht beachtest, können schlimmer werden, und dann kannst du gar nicht mehr arbeiten. Ein kurzer Wechsel der Aufgabe hilft oft, und dein Vorgesetzter kann ihn nur organisieren, wenn du es sagst.", // nieuw, nalezen
+    'c.season': "Stücklohn: Zähl selbst mit", // nieuw, nalezen
+    'c.season.b': "In der Saison zahlen viele Betriebe pro Kiste, pro Kilo oder pro Reihe: Stücklohn (stukloon). Auch mit Stücklohn musst du für jede Stunde, die du arbeitest, mindestens den Mindestlohn verdienen. Schreib jeden Tag auf, wann du anfängst, wann du aufhörst und wie viele Kisten du gefüllt hast. Vergleiche deine Liste mit deiner Lohnabrechnung. Organisiert der Arbeitgeber auch deine Unterkunft oder deinen Transport? Frag, was es dich kostet. Allgemeine Informationen. Für deine Situation: Frag die Gewerkschaft, das Juridisch Loket oder FairWork.", // nieuw, nalezen
+    'c.season.p': "Wie viele Kisten stehen auf meiner Nummer?", // nieuw, nalezen
+    'c.season.s': "Du wirst pro Kiste bezahlt. Auf deiner Lohnabrechnung stehen weniger Kisten, als du aufgeschrieben hast. Was machst du?", // nieuw, nalezen
+    'c.season.o1': "Zeig deine Liste und bitte darum, sie zu prüfen.", // nieuw, nalezen
+    'c.season.o2': "Sag nichts: Der Betrieb zählt richtig.", // nieuw, nalezen
+    'c.season.o3': "Hör auf mit dem Aufschreiben: Es bringt nichts.", // nieuw, nalezen
+    'c.season.w': "Deine eigene Liste zeigt, was du gemacht hast. Fehler passieren, und mit deiner Liste kannst du darum bitten, sie zu korrigieren. Wird es nicht korrigiert, hol dir Hilfe.", // nieuw, nalezen
   },
 };
 

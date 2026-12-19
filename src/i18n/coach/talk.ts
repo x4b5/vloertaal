@@ -445,4 +445,9 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.nextweek.a.why': 'Gevraagd of je volgende week werkt: ja, en op welke dagen.',
   'c.compare.a.why': 'Gevraagd welke ladder: de grote, en waarom.',
   'c.prefer.a.why': 'Gevraagd welke dienst: wat je liever wilt, en waarom.',
+  // "Op het land" (u.field, 19 December 2026).
+  'c.fruitpick.a.why': 'Gevraagd hoe je plukt: voorzichtig draaien, niet trekken.',
+  'c.vegetables.a.why': 'Gevraagd hoeveel: het aantal, en waarom het langzaam gaat.',
+  'c.fieldbody.a.why': 'Gevraagd om af te wisselen: ja, en waarom het helpt.',
+  'c.season.a.why': 'Gevraagd hoe je er komt: het busje, de tijd en de plek.',
 };
