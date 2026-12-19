@@ -248,13 +248,28 @@ Het geluid is opgenomen als kleine mp3-bestanden, één per woord of zin.
 Een fragment dat al eens is afgespeeld, wordt op de telefoon bewaard. Opnieuw of langzaam
 luisteren kost dus geen extra data.
 
-- **Eerste keer openen:** de app zelf (programma, lettertypes, plaatjes, de gekozen hulptaal). Dat
-  is naar schatting **1 à 3 MB**, eenmalig. Daarom wifi op dag 1.
-- **Een week oefenen, 10 minuten per dag:** een of twee lessen per dag, dus ruim onder de **5 MB
-  per week**.
-- **„Lessen op deze telefoon”** bewaart een heel onderwerp vooraf: de eerste unit heeft 59
-  Nederlandse woorden en zinnen. Met één of twee stemmen is dat 59–118 × ~9–11 kB ≈ **0,5 à 1,3 MB**
-  per onderwerp.
+**Gemeten op 19 december 2026** (Pools als hulptaal, een goedkope Android-telefoon nagebootst:
+processor 4× trager, 1,6 Mbit/s, 150 ms vertraging; bestanden gecomprimeerd zoals de server ze
+stuurt):
+
+| Moment | Data | Tijd |
+|---|---|---|
+| Eerste keer openen: de app zelf (programma, lettertypes, plaatjes, Pools) | **ongeveer 1,8 MB** | eerste scherm na 3,8 s |
+| Daarna vanzelf, op de achtergrond: het eerste onderwerp in alle stemmen van de lessen (410 fragmenten) | **ongeveer 4,2 MB** | ruim 20 s op deze lijn |
+| Een les in een onderwerp dat al op de telefoon staat | **ongeveer 0,1 MB** | les open na 0,4 s |
+| De app een tweede keer openen | **minder dan 0,1 MB** | 1,0 s |
+
+- **Dag 1 kost dus ongeveer 6 MB.** Sinds 4 november 2026 staat **„Lessen op deze telefoon”**
+  standaard aan: 1,5 seconde na het thuisscherm haalt de app het onderwerp van nu op, in de stem
+  van de leerling én de stemmen van de collega's (anders zwijgen die zonder internet,
+  `src/lib/offline.ts`). Een onderwerp kost **1,2 à 4,9 MB, meestal ongeveer 2 MB**. Is het
+  onderwerp klaar, dan gaat het er weer af. Daarom wifi op dag 1.
+- **Een week oefenen, 10 minuten per dag:** de lessen zelf kosten dan bijna niets. Wat telt, is
+  hoe vaak de leerling aan een nieuw onderwerp begint: elk nieuw onderwerp kost weer ongeveer
+  2 MB (1,2 à 4,9 MB).
+- **Weinig data of een duur abonnement?** Zet „Lessen op deze telefoon” uit in Instellingen. Dan
+  haalt de app alleen het geluid dat de leerling echt hoort: **0,2 à 0,3 MB per les**. Staat de
+  databesparing van de telefoon aan (Android), dan haalt de app ook niets vooraf.
 
 ## Wanneer gaan we breder?
 
