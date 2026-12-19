@@ -33,6 +33,7 @@ export const UPDATES: Update[] = [
       'Tik je tijdens de toets "Wat ken je al?" op ✕ of terug? Dan vraagt de app eerst of je wilt stoppen. Na de eerste toets komt de tweede vanzelf op je startpagina, als het tijd is.',
       'Staat je telefoon in je eigen taal? Dan staat bij de start ook "Ik spreek al wat Nederlands".',
       'Tik je op de grijze knop "Verder" bij "Zeg het zo"? Dan hoor je de zin. Na een certificaat staat er een gele knop "Verder".',
+      'In de plaatjes is het kruisje nu donkergrijs, zoals bij "nee". Een rood kruisje betekent in de app alleen nog: dit antwoord is niet goed.',
     ],
   },
   {

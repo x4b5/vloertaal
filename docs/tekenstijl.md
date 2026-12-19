@@ -298,7 +298,7 @@ eyes, a blush, stick arms or pill legs. Use the blocks of `src/pictures/child.ts
 
 - **Actions (verbs)**: show the result or the movement of **one object**, plus a cue for the motion. Use `<Arrow>`/`<CurveArrow>` for direction (to lift: a box with an up arrow; to push: a hand behind a cart with an arrow), and `<Motion>` lines for shaking, ringing or waving. Use a **hand** for things done with the hands (to give, to hold, to point).
 - **Directions** (left, right, up, straight on): a big sky-blue arrow, maybe over a simple floor or shelf. The arrow is the subject.
-- **Yes / no / correct / forbidden**: `<Tick>` and `<Cross>` badges, or a red cross badge over a small object.
+- **Yes / no / correct / forbidden**: `<Tick>` (blue) and `<Cross>` (slate) badges, also a cross badge over a small object. Never green or red: in the app a green tick and a red cross mean "right" and "not quite", so in a picture they read as an answer before the learner chose one.
 - **Talk, ask, understand**: speech `<Bubble>` with `<Dots>` (talking), `<QuestionMark>` (question, don't understand) or a small object inside (what is talked about), next to a `<Bust>`.
 - **Time words**: `<Clock hour minute />` for times of day, `<Calendar mark>` for days, a sun or moon for morning, evening and night.
 - **Small scenes**: at most **two** subjects (for example a person and an object, or two people). Put the subject in the middle and anything extra small and to the side. Don't draw a background, room or horizon. A floor line or ground shadow is enough.

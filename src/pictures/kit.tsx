@@ -820,7 +820,9 @@ export function Tick({ x = 60, y = 60, r = 30, color = PAL.blue, shade = PAL.blu
 }
 
 /** Round badge with a cross (no / wrong / not allowed). */
-export function Cross({ x = 60, y = 60, r = 30, color = PAL.red, shade = PAL.redShade }: { x?: number; y?: number; r?: number; color?: string; shade?: string }) {
+// Slate, not red: the app's own "not quite" is a red badge with a cross, so in a picture ("nee" in
+// lesson 1, "gezakt", "defect") a red one read as "this answer is wrong" before any answer (UX report R3).
+export function Cross({ x = 60, y = 60, r = 30, color = PAL.slate, shade = PAL.slateDark }: { x?: number; y?: number; r?: number; color?: string; shade?: string }) {
   const k = r * 0.34;
   return (
     <g>
