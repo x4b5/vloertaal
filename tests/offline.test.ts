@@ -3,8 +3,8 @@ import { beforeAll, describe, expect, it, vi } from 'vitest';
 import { tipForLesson } from '../src/content/culture';
 import { units } from '../src/content/curriculum';
 import { clipUrl, setRecordedIndex } from '../src/lib/audio';
-import { OFFLINE_CACHE, autoOfflinePlan, clipPaths, currentVoices, formatBytes, offlineAuto, offlineChosen, phrasebookTexts, setOfflineAuto, unitTexts, voicesKey } from '../src/lib/offline';
-import { dataSaverOn } from '../src/lib/dataSaver';
+import { OFFLINE_CACHE, autoOfflinePlan, clipPaths, currentVoices, formatBytes, offlineAuto, offlineChosen, offlineWaitsForWifi, phrasebookTexts, setOfflineAuto, unitTexts, voicesKey } from '../src/lib/offline';
+import { dataSaverOn, onConnectionChange, onMobileData } from '../src/lib/dataSaver';
 
 const firstDay = units.find((u) => u.id === 'u.firstday')!;
 const elevenIndex = JSON.parse(readFileSync('public/audio-el/voices.json', 'utf8'));
@@ -171,6 +171,54 @@ describe('"Keep lessons on this phone" (automatic)', () => {
       expect(offlineChosen()).toBe(false);
     } finally {
       (globalThis as { localStorage?: unknown }).localStorage = before;
+      vi.unstubAllGlobals();
+    }
+  });
+
+  // Since 19 December 2026: day 1 cost about 6 MB on mobile data (4 MB the first topic in all voices).
+  it('lets the topic wait for wifi on mobile data, unless the learner turned the switch on', () => {
+    const store = new Map<string, string>();
+    const ls = { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v), removeItem: (k: string) => void store.delete(k) };
+    const before = (globalThis as { localStorage?: unknown }).localStorage;
+    (globalThis as { localStorage?: unknown }).localStorage = ls;
+    const connection = { type: 'wifi', saveData: false };
+    vi.stubGlobal('navigator', { connection });
+    try {
+      expect(onMobileData()).toBe(false);
+      expect(offlineWaitsForWifi()).toBe(false);
+      connection.type = 'cellular';
+      expect(onMobileData()).toBe(true);
+      expect(offlineWaitsForWifi()).toBe(true);
+      // The switch still reads On: the topic only waits.
+      expect(offlineAuto()).toBe(true);
+      // Turned on by hand: it comes on mobile data too.
+      setOfflineAuto(true);
+      expect(offlineWaitsForWifi()).toBe(false);
+      // Where the phone does not say (iOS): nothing waits.
+      store.clear();
+      vi.stubGlobal('navigator', {});
+      expect(onMobileData()).toBe(false);
+      expect(offlineWaitsForWifi()).toBe(false);
+    } finally {
+      (globalThis as { localStorage?: unknown }).localStorage = before;
+      vi.unstubAllGlobals();
+    }
+  });
+
+  it('hears the switch between wifi and mobile data where the browser says so', () => {
+    const target = new EventTarget();
+    vi.stubGlobal('navigator', { connection: target });
+    try {
+      const fn = vi.fn();
+      const off = onConnectionChange(fn);
+      target.dispatchEvent(new Event('change'));
+      expect(fn).toHaveBeenCalledTimes(1);
+      off();
+      target.dispatchEvent(new Event('change'));
+      expect(fn).toHaveBeenCalledTimes(1);
+      vi.stubGlobal('navigator', {});
+      expect(() => onConnectionChange(fn)()).not.toThrow();
+    } finally {
       vi.unstubAllGlobals();
     }
   });

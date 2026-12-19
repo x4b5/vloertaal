@@ -4,6 +4,7 @@ import { gloss, said, ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { type Access, unitAllowed } from '../lib/access';
 import { onRecordedVoices, preferredVoiceRef } from '../lib/audio';
+import { onConnectionChange } from '../lib/dataSaver';
 import {
   autoOfflinePlan,
   currentVoices,
@@ -11,6 +12,7 @@ import {
   formatBytes,
   offlineAuto,
   offlineSnapshot,
+  offlineWaitsForWifi,
   offlineState,
   offlineSupported,
   onOfflineChange,
@@ -110,12 +112,14 @@ export function useAutoOffline(progress: Progress, access: Access | null) {
   const voices = currentVoices(preferredVoiceRef());
   const vk = voicesKey(voices);
   const doneKey = Object.keys(progress.completed).length;
-  // Switched on (or a topic due) without a connection: try again when it comes back.
+  // Switched on (or a topic due) without a connection, or on mobile data: try again when the
+  // connection comes back or changes (to wifi).
   const [online, setOnline] = useState(0);
   useEffect(() => {
     const back = () => setOnline((n) => n + 1);
     window.addEventListener('online', back);
-    return () => window.removeEventListener('online', back);
+    const off = onConnectionChange(back);
+    return () => { window.removeEventListener('online', back); off(); };
   }, []);
   useEffect(() => {
     if (!on || !offlineSupported()) return;
@@ -132,7 +136,10 @@ export function useAutoOffline(progress: Progress, access: Access | null) {
         },
       });
       for (const id of plan.release) void removeUnitOffline(id);
-      if (plan.save && unit) void saveUnitOffline(unit, voices);
+      // On mobile data the topic waits for wifi (unless the learner turned the switch on).
+      if (plan.save && unit) {
+        if (!offlineWaitsForWifi()) void saveUnitOffline(unit, voices);
+      }
       // Topics already on the phone: the help languages' files join them (once).
       else if (!busy.length) void keepLanguagesOffline();
     }, 1500);
@@ -202,6 +209,18 @@ function OfflineStatus({ progress, lang, access }: { progress: Progress; lang?: 
   const state = unit ? offlineState(unit.id, voicesKey(currentVoices(preferredVoiceRef()))) : null;
   const title = unit ? gloss(unit.id, unit.title, lang) : null;
   if (!state || !title) return null;
+  if (state.status === 'none' && offlineWaitsForWifi()) {
+    // Not on the phone yet, and on mobile data: say it comes with wifi (the switch reads On).
+    return (
+      <p className="offline-status offline-wifi" role="status">
+        <span className="offline-status-icon" aria-hidden><DownloadIcon size={20} /></span>
+        <span className="offline-status-text">
+          <Bi className="offline-status-topic" text={title} />
+          <span className="offline-status-line"><Bi text={ui('offlineWaitWifi', lang)} /></span>
+        </span>
+      </p>
+    );
+  }
   return (
     <p className={`offline-status offline-${state.status}`} role="status">
       {state.status === 'error' ? (

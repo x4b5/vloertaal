@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: "Waa la kaydinayaa…", // nieuw, nalezen // nagelezen AI 28 nov
     savedOffline: "Waa la kaydiyay, internet la'aan ayuu shaqaynayaa", // nieuw, nalezen // nagelezen AI 28 nov
     offlineNoSpace: "Meel ku filan kuma jirto taleefankan. Ka saar mawduuc la kaydiyay ama meel bannee.", // nieuw, nalezen // nagelezen AI 28 nov
+    offlineWaitWifi: 'Mawduucan waxa lagu kaydin doonaa taleefanka marka aad wifi hesho.', // nieuw, nalezen
     offlineFailed: "Kaydintu ma shaqayn. Hubi internetkaaga oo mar kale isku day.", // nieuw, nalezen // nagelezen AI 28 nov
     pocketCard: "Kaarka jeebka", // nieuw, nalezen // nagelezen AI 28 nov
     pocketSave: "U kaydi sawir ahaan", // nieuw, nalezen // nagelezen AI 28 nov

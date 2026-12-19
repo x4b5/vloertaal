@@ -321,6 +321,7 @@ export const uiNl: Record<UiKey, UiText> = {
   savingOffline: 'Bezig met bewaren…',
   savedOffline: 'Staat op je telefoon',
   offlineNoSpace: 'Er is niet genoeg ruimte op deze telefoon. Haal een onderwerp weg of maak ruimte vrij.',
+  offlineWaitWifi: 'Dit onderwerp komt op de telefoon zodra je wifi hebt.',
   offlineFailed: 'Bewaren lukte niet. Kijk of je internet hebt en probeer het opnieuw.',
   pocketCard: 'Spiekkaartje',
   pocketSave: 'Bewaar als plaatje',

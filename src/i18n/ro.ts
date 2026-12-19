@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'Se salvează…',
     savedOffline: 'Salvat offline',
     offlineNoSpace: 'Nu este destul spațiu pe acest telefon. Șterge un subiect salvat sau eliberează spațiu.',
+    offlineWaitWifi: 'Acest subiect se salvează pe telefon imediat ce ai wifi.', // nieuw, nalezen
     offlineFailed: 'Salvarea nu a reușit. Verifică internetul și încearcă din nou.',
     pocketCard: 'Fișă de buzunar',
     pocketSave: 'Salvează ca imagine',

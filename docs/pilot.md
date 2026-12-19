@@ -259,17 +259,25 @@ stuurt):
 | Een les in een onderwerp dat al op de telefoon staat | **ongeveer 0,1 MB** | les open na 0,4 s |
 | De app een tweede keer openen | **minder dan 0,1 MB** | 1,0 s |
 
-- **Dag 1 kost dus ongeveer 6 MB.** Sinds 4 november 2026 staat **„Lessen op deze telefoon”**
+- **Dag 1 kost op wifi ongeveer 6 MB.** Sinds 4 november 2026 staat **„Lessen op deze telefoon”**
   standaard aan: 1,5 seconde na het thuisscherm haalt de app het onderwerp van nu op, in de stem
   van de leerling én de stemmen van de collega's (anders zwijgen die zonder internet,
   `src/lib/offline.ts`). Een onderwerp kost **1,2 à 4,9 MB, meestal ongeveer 2 MB**. Is het
   onderwerp klaar, dan gaat het er weer af. Daarom wifi op dag 1.
-- **Een week oefenen, 10 minuten per dag:** de lessen zelf kosten dan bijna niets. Wat telt, is
-  hoe vaak de leerling aan een nieuw onderwerp begint: elk nieuw onderwerp kost weer ongeveer
-  2 MB (1,2 à 4,9 MB).
-- **Weinig data of een duur abonnement?** Zet „Lessen op deze telefoon” uit in Instellingen. Dan
-  haalt de app alleen het geluid dat de leerling echt hoort: **0,2 à 0,3 MB per les**. Staat de
-  databesparing van de telefoon aan (Android), dan haalt de app ook niets vooraf.
+- **Op mobiele data wacht het onderwerp op wifi** (sinds 19 december 2026). Dat werkt op
+  Android (Chrome, Samsung Internet): de telefoon zegt daar of hij op wifi of mobiele data zit. In
+  Instellingen staat dan „Dit onderwerp komt op de telefoon zodra je wifi hebt.” Op mobiele data
+  kost dag 1 dan ongeveer 2 MB: de app zelf, plus het geluid dat de leerling echt hoort. Zet de
+  leerling de schakelaar zelf aan, dan komt het onderwerp ook via mobiele data. **Op een iPhone**
+  kan de app niet zien of er wifi is: daar haalt hij het onderwerp meteen op, zoals vóór 19
+  december.
+- **Een week oefenen, 10 minuten per dag:** wat telt, is hoe vaak de leerling aan een nieuw
+  onderwerp begint. Op wifi kost elk nieuw onderwerp ongeveer 2 MB (1,2 à 4,9 MB), en daarna kosten
+  de lessen bijna niets. Op mobiele data kost een les **0,2 à 0,3 MB**: alleen het geluid dat de
+  leerling hoort.
+- **Weinig data op een iPhone?** Zet „Lessen op deze telefoon” uit in Instellingen. Dan haalt de
+  app alleen het geluid dat de leerling echt hoort. Staat de databesparing van de telefoon aan
+  (Android), dan haalt de app ook niets vooraf.
 
 ## Wanneer gaan we breder?
 

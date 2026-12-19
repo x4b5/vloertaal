@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'Zapisywanie…',
     savedOffline: 'Zapisano offline',
     offlineNoSpace: 'Za mało miejsca w telefonie. Usuń zapisany temat lub zwolnij miejsce.',
+    offlineWaitWifi: 'Ten temat zapisze się w telefonie, gdy tylko będziesz mieć wifi.', // nieuw, nalezen
     offlineFailed: 'Nie udało się zapisać. Sprawdź internet i spróbuj ponownie.',
     pocketCard: 'Ściągawka',
     pocketSave: 'Zapisz jako obraz',

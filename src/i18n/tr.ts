@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'Kaydediliyor…',
     savedOffline: 'İnternetsiz kullanıma kaydedildi',
     offlineNoSpace: 'Bu telefonda yeterli yer yok. Kayıtlı bir konuyu sil veya yer aç.',
+    offlineWaitWifi: 'Bu konu, wifi olunca telefona kaydedilir.', // nieuw, nalezen
     offlineFailed: 'Kaydedilemedi. İnternetini kontrol et ve tekrar dene.',
     pocketCard: 'Cep kartı',
     pocketSave: 'Resim olarak kaydet',

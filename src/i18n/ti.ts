@@ -275,6 +275,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'ይዕቀብ ኣሎ…',
     savedOffline: 'ኣብዚ ተሌፎን ተዓቂቡ', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     offlineNoSpace: { m: 'ኣብዚ ተሌፎን እኹል ቦታ የለን። ዝተዓቀበ ኣርእስቲ ኣልግስ ወይ ቦታ ኣጽሪ።', f: 'ኣብዚ ተሌፎን እኹል ቦታ የለን። ዝተዓቀበ ኣርእስቲ ኣልግሲ ወይ ቦታ ኣጽርዪ።' },
+    offlineWaitWifi: { m: 'እዚ ኣርእስቲ ዋይፋይ ምስ ረኸብካ ኣብ ተሌፎን ክዕቀብ እዩ።', f: 'እዚ ኣርእስቲ ዋይፋይ ምስ ረኸብኪ ኣብ ተሌፎን ክዕቀብ እዩ።' }, // nieuw, nalezen
     offlineFailed: { m: 'ምዕቃብ ኣይሰለጠን። ኢንተርነትካ ኣረጋግጽ እሞ ደጊምካ ፈትን።', f: 'ምዕቃብ ኣይሰለጠን። ኢንተርነትኪ ኣረጋግጺ እሞ ደጊምኪ ፈትኒ።', x: 'ምዕቃብ ኣይሰለጠን። ኢንተርነትኩም ኣረጋግጹ እሞ ደጊምኩም ፈትኑ።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     pocketCard: 'ናይ ጁባ ካርድ',
     pocketSave: { m: 'ከም ስእሊ ዓቅብ', f: 'ከም ስእሊ ዓቅቢ', x: 'ከም ስእሊ ዓቅቡ' }, // x: nieuw, nalezen // nagelezen AI 28 nov

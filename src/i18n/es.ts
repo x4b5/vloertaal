@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'Guardando…',
     savedOffline: 'Guardado sin conexión',
     offlineNoSpace: 'No hay espacio suficiente en este teléfono. Quita un tema guardado o libera espacio.',
+    offlineWaitWifi: 'Este tema se guarda en el teléfono en cuanto tengas wifi.', // nieuw, nalezen
     offlineFailed: 'No se pudo guardar. Revisa tu internet e inténtalo otra vez.',
     pocketCard: 'Tarjeta de bolsillo',
     pocketSave: 'Guardar como imagen',

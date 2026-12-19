@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'Enregistrement…',
     savedOffline: 'Enregistré hors ligne',
     offlineNoSpace: 'Pas assez de place sur ce téléphone. Supprime un sujet enregistré ou libère de la place.',
+    offlineWaitWifi: 'Ce sujet sera enregistré sur le téléphone dès que tu auras du wifi.', // nieuw, nalezen
     offlineFailed: 'L’enregistrement n’a pas marché. Vérifie ton internet et réessaie.',
     pocketCard: 'Aide-mémoire', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     pocketSave: 'Enregistrer comme image',

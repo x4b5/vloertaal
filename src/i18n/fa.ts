@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'در حال ذخیره…',
     savedOffline: 'برای استفاده بدون اینترنت ذخیره شد',
     offlineNoSpace: 'جای کافی روی این گوشی نیست. یک موضوع ذخیره‌شده را پاک کنید یا جا باز کنید.',
+    offlineWaitWifi: 'این موضوع به محض اینکه وای‌فای داشته باشید روی گوشی ذخیره می‌شود.', // nieuw, nalezen
     offlineFailed: 'ذخیره نشد. اینترنت را بررسی کنید و دوباره امتحان کنید.',
     pocketCard: 'کارت جیبی',
     pocketSave: 'به شکل عکس ذخیره کنید',

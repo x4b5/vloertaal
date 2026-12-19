@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'Wird gespeichert…',
     savedOffline: 'Offline gespeichert',
     offlineNoSpace: 'Nicht genug Platz auf diesem Handy. Entferne ein gespeichertes Thema oder mach Platz frei.',
+    offlineWaitWifi: 'Dieses Thema kommt aufs Handy, sobald du WLAN hast.', // nieuw, nalezen
     offlineFailed: 'Speichern hat nicht geklappt. Prüfe dein Internet und versuch es noch einmal.',
     pocketCard: 'Spickzettel',
     pocketSave: 'Als Bild speichern',

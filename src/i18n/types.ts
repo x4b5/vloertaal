@@ -355,6 +355,7 @@ export const uiEn = {
   savingOffline: 'Saving…',
   savedOffline: 'Saved offline',
   offlineNoSpace: 'Not enough space on this phone. Remove a saved topic or free up space.',
+  offlineWaitWifi: 'This topic goes on the phone as soon as you have wifi.',
   offlineFailed: 'Saving did not work. Check your internet and try again.',
   pocketCard: 'Pocket card',
   pocketSave: 'Save as picture',

@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'Зберігаємо…',
     savedOffline: 'Збережено офлайн',
     offlineNoSpace: 'На телефоні замало місця. Видали збережену тему або звільни місце.',
+    offlineWaitWifi: 'Ця тема збережеться на телефоні, щойно буде wifi.', // nieuw, nalezen
     offlineFailed: 'Не вдалося зберегти. Перевір інтернет і спробуй ще раз.',
     pocketCard: 'Шпаргалка',
     pocketSave: 'Зберегти як зображення',

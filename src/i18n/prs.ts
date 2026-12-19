@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'ذخیره می‌شود…',
     savedOffline: 'در تیلفون شما ذخیره شد', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     offlineNoSpace: 'جای کافی در این تیلفون نیست. یک موضوع ذخیره‌شده را پاک کنید یا جای خالی کنید.',
+    offlineWaitWifi: 'این موضوع به مجرد اینکه وای‌فای داشته باشید در تیلفون ذخیره می‌شود.', // nieuw, nalezen
     offlineFailed: 'ذخیره نشد. انترنت را چک کنید و دوباره کوشش کنید.',
     pocketCard: 'کارت جیبی',
     pocketSave: 'منحیث عکس ذخیره کنید',

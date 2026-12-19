@@ -274,6 +274,7 @@ const lang: HelpLanguageSource = {
     savingOffline: 'Запазване…',
     savedOffline: 'Запазено офлайн',
     offlineNoSpace: 'Няма достатъчно място на телефона. Изтрий запазена тема или освободи място.',
+    offlineWaitWifi: 'Тази тема ще се запази на телефона, щом имаш wifi.', // nieuw, nalezen
     offlineFailed: 'Запазването не успя. Провери интернета и опитай пак.',
     pocketCard: 'Джобна карта',
     pocketSave: 'Запази като снимка',

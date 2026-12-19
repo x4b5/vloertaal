@@ -14,7 +14,7 @@ import { allMatches } from './matches';
 import { clipSrc, clipUrl, recordedIndexReady, voicesIndexUrl } from './audio';
 import { castVoices, type VoiceRef } from './voices';
 import { persistStorage } from './install';
-import { dataSaverOn } from './dataSaver';
+import { dataSaverOn, onMobileData } from './dataSaver';
 import { ensureRegionTexts, ensureWorkSectors, isRegionTextsLoaded, isWorkSectorsLoaded, LANG_CODES, loadedPackUrls } from '../i18n';
 import { anyRegionLoaded, loadedRegionUrls } from '../content/regio';
 import { loadedPicturesUrl } from '../pictures';
@@ -538,7 +538,8 @@ function offlineChoice(): boolean | null {
  * (median of the 40 topics; 1.2 MB to 4.9 MB; in one voice it would be about 0.5 MB), fetched
  * once, 1.5 s after the home shows (src/components/Offline.tsx useAutoOffline), and only online.
  * On the phone: the topic now and any topic started but not finished; a finished topic is removed
- * again (autoOfflinePlan), so it stays a few MB. By default only the topic: the files of every
+ * again (autoOfflinePlan), so it stays a few MB. On mobile data it waits for wifi
+ * (offlineWaitsForWifi). By default only the topic: the files of every
  * help language (about 40 kB each) and asking the browser to keep the storage (a prompt in
  * Firefox) come along only when the learner turns the switch on (offlineChosen). Data Saver on:
  * nothing is fetched ahead; the switch in Settings still turns it on by hand.
@@ -556,6 +557,16 @@ export function offlineAuto(): boolean {
  */
 export function offlineChosen(): boolean {
   return offlineChoice() === true;
+}
+
+/**
+ * The topic waits for wifi before it is kept on the phone: on mobile data, while the learner did
+ * not turn the switch on themself (19 December 2026: day 1 cost about 6 MB on mobile data, 4 MB of
+ * it the first topic in all voices). Turned on by hand in Settings: it comes on mobile data too.
+ * Where the phone does not say (iOS), nothing waits.
+ */
+export function offlineWaitsForWifi(): boolean {
+  return !offlineChosen() && onMobileData();
 }
 
 /** Turns the setting on or off (off removes every saved topic from this phone). */
