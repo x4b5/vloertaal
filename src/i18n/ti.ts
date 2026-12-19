@@ -502,6 +502,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'ሕጂ ብልቢ፡ ብሆላንድኛ እንታይ ነይሩ?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: { m: 'ቃላት ቅድሚ 2 ሰሙን ወይ ልዕሊኡ፡ ገና {n} ካብ {m} ትፈልጥ ኔርካ።', f: 'ቃላት ቅድሚ 2 ሰሙን ወይ ልዕሊኡ፡ ገና {n} ካብ {m} ትፈልጢ ኔርኪ።', x: 'ቃላት ቅድሚ 2 ሰሙን ወይ ልዕሊኡ፡ ገና {n} ካብ {m} ትፈልጡ ኔርኩም።' }, // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'ግሲ ኣብ ቦታ 2 እዩ።', // nieuw, nalezen // nagelezen AI 28 nov
+    verbPlaceGroup: 'ብሓባር ዝመጽኡ ቃላት ከም ሓደ ቦታ ይቑጸሩ።', // nieuw, nalezen
     pastRule: 'ተወዲኡ: heb ወይ ben ኣብ ቦታ 2፣ ግሲ ኣብ መወዳእታ።', // nieuw, nalezen // nagelezen AI 15 dec
     pastRuleBen: 'ben ምስ ምኻድ፡ ምምጻእን ምጅማርን (gaan, komen, beginnen)፡ ከምኡ እውን ናብ ካልእ ቦታ ምንቅስቓስ።', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'ነጥቢ', // nieuw, nalezen // nagelezen AI 28 nov

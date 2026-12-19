@@ -502,6 +502,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Maintenant de mémoire : c’était quoi en néerlandais ?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Mots d’il y a 2 semaines ou plus : tu en connaissais encore {n} sur {m}.', // nieuw, nalezen // nagelezen AI 28 nov
     verbSecond: 'Le verbe est en 2e position.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
+    verbPlaceGroup: 'Les mots qui vont ensemble comptent pour une seule position.', // nieuw, nalezen
     pastRule: 'Fait : heb ou ben en 2e position, le verbe à la fin.', // nieuw, nalezen // nagelezen AI 15 dec
     pastRuleBen: 'Ben avec aller, venir et commencer (gaan, komen, beginnen), et quand tu vas vers un autre endroit.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'Points', // nieuw, nalezen // nagelezen AI 28 nov

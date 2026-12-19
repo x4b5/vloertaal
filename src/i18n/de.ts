@@ -502,6 +502,7 @@ const lang: HelpLanguageSource = {
     speakFromMemory: 'Jetzt aus dem Kopf: Was hieß es auf Niederländisch?', // nieuw, nalezen // nagelezen AI 28 nov
     keptNofM: 'Wörter, die du vor 2 Wochen oder früher gelernt hast: Du wusstest noch {n} von {m}.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     verbSecond: 'Das Verb steht an Stelle 2.', // nieuw, nalezen // nagelezen AI 28 nov
+    verbPlaceGroup: 'Wörter, die zusammengehören, zählen als eine Stelle.', // nieuw, nalezen
     pastRule: 'Fertig: heb oder ben an Stelle 2, das Verb am Ende.', // nieuw, nalezen // nagelezen AI 15 dec
     pastRuleBen: 'Ben bei gehen, kommen und anfangen (gaan, komen, beginnen), und wenn du an einen anderen Ort gehst.', // nieuw, nalezen // nagelezen AI 15 dec
     playPoints: 'Punkte', // nieuw, nalezen // nagelezen AI 28 nov

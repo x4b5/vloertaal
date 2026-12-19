@@ -671,6 +671,7 @@ export const uiEn = {
   keptNofM: 'Words from 2 weeks ago or longer: you still knew {n} of {m}.',
   /* "Zet het vooraan" feedback (src/components/LessonPlayer.tsx): the verb boxed, and why. */
   verbSecond: 'The verb is in place 2.',
+  verbPlaceGroup: 'Words that belong together count as one place.',
   /* "Zeg dat het klaar is" feedback (src/components/LessonPlayer.tsx): the clamp boxed, and why. */
   pastRule: 'Done: heb or ben in place 2, the verb at the end.',
   /* Added when the done line has "ben" (gefietst, uitgestapt, begonnen). */
