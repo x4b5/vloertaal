@@ -84,10 +84,7 @@ import type { Face } from '../lib/feel';
  *  native name, and what the page is in before a language is chosen): Arabic, Bulgarian, Dari … */
 const PICKER_ORDER = [...languageMeta].sort((a, b) => a.name.localeCompare(b.name, 'en'));
 
-export function LanguagePicker({ current, onPick, showBeta = false, compact = false, lang, onMissing, none = false, onDutch }: {
-  /** First run: "Nederlands" on top of the list (the owner, 19 December 2026, C2 of the fresh-eyes
-   *  round): a tap asks "Hoe goed spreek je Nederlands?" (DutchLevel) before the work-rules track. */
-  onDutch?: () => void;
+export function LanguagePicker({ current, onPick, showBeta = false, compact = false, lang, onMissing, none = false }: {
   /** "Eén app" (src/lib/oneApp.ts, Settings): a last row "Geen: ik spreek Nederlands" ('nl'), the
    *  help language off, as one more choice of the same list instead of a question of its own. */
   none?: boolean;
@@ -136,17 +133,6 @@ export function LanguagePicker({ current, onPick, showBeta = false, compact = fa
   const ask = ui('chooseLanguage', lang);
   return (
     <div className={`lang-grid ${compact ? 'lang-grid-compact' : ''}`} role="group" aria-label={said(ask)}>
-      {onDutch && (
-        <button key="nl" type="button" className="lang-btn lang-btn-dutch" onClick={onDutch}>
-          {/* Letters, not a flag: the work-rules track is for Belgium too. */}
-          <span className="lang-mark" aria-hidden><span className="lang-sample" lang="nl">NL</span></span>
-          <span className="lang-names">
-            <span className="lang-native" lang="nl">Nederlands</span>
-            <span className="lang-en" lang="en">Dutch</span>
-          </span>
-          <ChevronIcon size={20} className="lang-check lang-go" />
-        </button>
-      )}
       {PICKER_ORDER.map((l) => option(l.code, l.nativeName, dutch ? null : l.name, l.dir, showBeta && !l.reviewed && !dutch))}
       {option(null, 'English', ui('englishOnly').en, 'ltr', false, lang?.ui.englishOnly)}
       {none && (
@@ -172,6 +158,9 @@ export function LanguagePicker({ current, onPick, showBeta = false, compact = fa
     </div>
   );
 }
+
+/** The card for the work-rules track, on the guess page and under the language list. */
+export const NL_SPEAK_SOME = 'Ik spreek al wat Nederlands';
 
 /** The answers of "Hoe goed spreek je Nederlands?" (DutchLevel). */
 export type DutchLevelId = 'not' | 'some' | 'good';
@@ -344,11 +333,25 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
         </div>
         <h2 className="onboarding-title" lang="en">{ui('chooseLanguage').en}</h2>
         {/* The languages in a framed box that scrolls inside, with a scroll bar that is always
-            there (the owner's request, 2 November 2026: a clear menu). "Nederlands" on top (19
-            December 2026), left out after "Nog niet". */}
+            there (the owner's request, 2 November 2026: a clear menu). */}
         <ScrollBox className="lang-box" moreLabel="More languages">
-          <LanguagePicker onPick={onDone} onMissing={() => setMissing(true)} onDutch={rulesTrackOn() && !notYet ? () => { levelFromGuess.current = false; setLevel(true); } : undefined} />
+          <LanguagePicker onPick={onDone} onMissing={() => setMissing(true)} />
         </ScrollBox>
+        {/* "Ik spreek al wat Nederlands" under the box, not in it: "Nederlands" on top of a list of
+            help languages was confusing (the owner, 19 December 2026; on top since that morning,
+            C2). The same words as the guess page's third card; left out after "Nog niet". */}
+        {rulesTrackOn() && !notYet && (
+          <div className="onb-nl-dock">
+            <button type="button" className="lang-btn lang-btn-dutch" onClick={() => { levelFromGuess.current = false; setLevel(true); }}>
+              <span className="lang-mark" aria-hidden><LevelBars n={2} /></span>
+              <span className="lang-names">
+                <span className="lang-native" lang="nl">{NL_SPEAK_SOME}</span>
+                <span className="lang-en" lang="en">{ui('langGuessDutch').en}</span>
+              </span>
+              <ChevronIcon size={20} className="lang-check lang-go" />
+            </button>
+          </div>
+        )}
         {/* For the coach or employer who opens vloertaal.nl first: where their page is, small and
             quiet under the choices (the fresh-eyes round, 19 December 2026: the start page had no
             link at all, and a coach could not tell whether it was for her). */}

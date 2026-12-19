@@ -42,7 +42,7 @@ De hulptaal bepaalt de cursus. Deze tabel is het antwoord van de app zelf: één
 
 |  | **Taal** | **Werkregels** | **Taal met "Eén app" aan** |
 | --- | --- | --- | --- |
-| Kiest bij de start | een hulptaal (of alleen Engels) | "Nederlands" (bovenaan), daarna "Een beetje" of "Goed" | een hulptaal, op een telefoon met ?nieuw=1 |
+| Kiest bij de start | een hulptaal (of alleen Engels) | "Ik spreek al wat Nederlands" (gokpagina of onder de lijst), daarna "Een beetje" of "Goed" | een hulptaal, op een telefoon met ?nieuw=1 |
 | Welke cursus (lespad, onderwerpen, voortgang) | Taal | Werkregels | Taal |
 | Leert Nederlands: woorden, zinnen, gesprekjes, met spreken, tempo en "Oefen samen" | ja | nee | ja |
 | De cursus is de werkregels: verhalen, regelkaarten, "wat doe je?" | nee | ja | nee |
@@ -132,7 +132,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 ### De start, één vraag per pagina
 
-1. Kies je taal. Een telefoon in een hulptaal vraagt eerst "Polski?": Ja, "Ik spreek al wat Nederlands" of Andere taal. In de lijst staat "Nederlands" bovenaan. Beide gaan naar "Hoe goed spreek je Nederlands?". "Een beetje" of "Goed" opent Werkregels, "Nog niet" gaat terug.
+1. Kies je taal. Een telefoon in een hulptaal vraagt eerst "Polski?": Ja, "Ik spreek al wat Nederlands" of Andere taal. Onder de lijst staat de kaart "Ik spreek al wat Nederlands". Beide gaan naar "Hoe goed spreek je Nederlands?". "Een beetje" of "Goed" opent Werkregels, "Nog niet" gaat terug.
 2. Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.
 3. Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen).
 4. De code. Staat uit zolang alles open is voor iedereen.

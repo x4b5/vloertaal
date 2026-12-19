@@ -21,15 +21,14 @@ describe('the first page: the language, with "Ik spreek al (een beetje) Nederlan
     expect(html(createElement(Onboarding, { onDone: () => {}, guess: null }))).not.toContain('lang-btn-dutch');
   });
 
-  it('"Nederlands" on top of the list while the track is on (C2, 19 December 2026)', () => {
+  it('"Ik spreek al wat Nederlands" under the list while the track is on (19 December 2026)', () => {
     setRulesTrack(true);
     const m = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
-    expect(m.indexOf('lang-btn-dutch')).toBeGreaterThan(0);
-    expect(m.indexOf('lang-btn-dutch')).toBeLessThan(m.indexOf('>English<'));
+    expect(m.indexOf('lang-btn-dutch')).toBeGreaterThan(m.indexOf('>English<'));
   });
 
   // The UX round, 19 December 2026: on a phone in Polish this page comes, not the list with
-  // "Nederlands" on top, so it has its own way to "Hoe goed spreek je Nederlands?".
+  // its card under it, so it has its own way to "Hoe goed spreek je Nederlands?".
   it('the guess page: yes, "I already speak some Dutch", other language (three, never more)', () => {
     setRulesTrack(true);
     const m = html(createElement(Onboarding, { onDone: () => {}, guess: 'pl' }));

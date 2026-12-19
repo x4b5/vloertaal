@@ -97,7 +97,7 @@ describe('the work-rules track renders in Dutch only', () => {
 describe('the language list', () => {
   const count = (m: string) => (m.match(/class="lang-btn/g) ?? []).length;
 
-  it('offers "Nederlands" only while RULES_TRACK is on, as the first row of the list (C2, 19 December 2026)', () => {
+  it('offers "Ik spreek al wat Nederlands" only while RULES_TRACK is on, under the list (19 December 2026)', () => {
     setRulesTrack(false);
     const off = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
     // 15 languages (Somali since 5 November 2026) and "Is your language missing?".
@@ -108,8 +108,8 @@ describe('the language list', () => {
     expect(count(html(createElement(LanguagePicker, { onPick: () => {} })))).toBe(15);
     const on = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
     expect(count(on)).toBe(17);
-    // On top, before Arabic: a tap asks "Hoe goed spreek je Nederlands?".
-    expect(on.indexOf('lang-btn-dutch')).toBeLessThan(on.indexOf('>Arabic<'));
+    // Under the languages, not among them: a tap asks "Hoe goed spreek je Nederlands?".
+    expect(on.indexOf('lang-btn-dutch')).toBeGreaterThan(on.indexOf('lang-btn-missing'));
   });
 
   it('shows flags as decoration (hidden from screen readers), never as an extra button', () => {
@@ -118,12 +118,12 @@ describe('the language list', () => {
     expect(m.match(/<button/g)).toHaveLength(17);
     // Drawn flags, no flag emoji: the emoji font for flags alone was 709 KB on the first screen.
     expect(m).not.toMatch(/[\u{1F1E6}-\u{1F1FF}]/u);
-    // Five flags; "Nederlands" has letters, not the Dutch flag (the work-rules track is for Belgium too).
+    // Five flags; "Ik spreek al wat Nederlands" has bars, not the Dutch flag (the work-rules track is for Belgium too).
     expect(m.match(/<svg class="lang-flag"[^>]*aria-hidden="true"/g)).toHaveLength(5);
     expect(m.match(/class="lang-mark" aria-hidden="true"/g)).toHaveLength(17);
     expect(m.match(/class="lang-flag"/g)).toHaveLength(5);
-    // A tile of letters for ar, ti, fa, prs, so, for es, pt, fr and de (spoken in many countries), and NL.
-    expect(m.match(/class="lang-sample"/g)).toHaveLength(11);
+    // A tile of letters for ar, ti, fa, prs, so, for es, pt, fr and de (spoken in many countries).
+    expect(m.match(/class="lang-sample"/g)).toHaveLength(10);
   });
 
   it('in Settings of the Dutch track: no English names under the languages', () => {

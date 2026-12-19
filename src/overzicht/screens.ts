@@ -26,7 +26,7 @@ export const TABS: Record<Tab, string> = {
 
 /** The first run, one question a page, in this order (src/lib/onboarding.ts). */
 export const START_STEPS: Record<OnbStep, string> = {
-  language: 'Kies je taal. Een telefoon in een hulptaal vraagt eerst "Polski?": Ja, "Ik spreek al wat Nederlands" of Andere taal. In de lijst staat "Nederlands" bovenaan. Beide gaan naar "Hoe goed spreek je Nederlands?". "Een beetje" of "Goed" opent Werkregels, "Nog niet" gaat terug.',
+  language: 'Kies je taal. Een telefoon in een hulptaal vraagt eerst "Polski?": Ja, "Ik spreek al wat Nederlands" of Andere taal. Onder de lijst staat de kaart "Ik spreek al wat Nederlands". Beide gaan naar "Hoe goed spreek je Nederlands?". "Een beetje" of "Goed" opent Werkregels, "Nog niet" gaat terug.',
   gender: 'Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.',
   read: 'Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen).',
   gate: 'De code. Staat uit zolang alles open is voor iedereen.',
