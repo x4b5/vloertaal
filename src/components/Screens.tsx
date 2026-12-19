@@ -405,8 +405,10 @@ function PrivacyLink({ lang }: { lang?: HelpLanguage }) {
   );
 }
 
-export function TopBar({ streak, words, lang, done = false, quiet = false, greeting }: {
+export function TopBar({ streak, words, lang, done = false, quiet = false, greeting, onWords }: {
   streak: number;
+  /** "Mijn woorden" (src/components/MyWords.tsx): the word count opens the list (language course). */
+  onWords?: () => void;
   /** Bram's one line beside the logo (HomeGreeting): the logo is his head, so he says it. */
   greeting?: React.ReactNode;
   /** "Without sound" is on: a small muted speaker beside the logo says so (not a button). */
@@ -449,11 +451,20 @@ export function TopBar({ streak, words, lang, done = false, quiet = false, greet
         <span className="stat-num">{streak}</span>
         {daysUnit.help && lang ? <HelpText className="stat-unit" text={daysUnit.help} lang={lang} /> : <span className="stat-unit" lang="en">{daysUnit.en}</span>}
       </span>
-      <span className="stat" role="img" aria-label={wordsLabel} title={wordsLabel}>
-        <CrateIcon size={20} />
-        <span className="stat-num">{words}</span>
-        {wordsUnit.help && lang ? <HelpText className="stat-unit" text={wordsUnit.help} lang={lang} /> : <span className="stat-unit" lang="en">{wordsUnit.en}</span>}
-      </span>
+      {/* "52 woorden" looked like something to tap and was not (the UX round, R7): with onWords it
+          opens "Mijn woorden", the words per topic with their sound. */}
+      {(() => {
+        const inner = (
+          <>
+            <CrateIcon size={20} />
+            <span className="stat-num">{words}</span>
+            {wordsUnit.help && lang ? <HelpText className="stat-unit" text={wordsUnit.help} lang={lang} /> : <span className="stat-unit" lang="en">{wordsUnit.en}</span>}
+          </>
+        );
+        return onWords && words > 0
+          ? <button type="button" className="stat stat-words-btn" onClick={onWords} aria-label={`${wordsLabel} · ${said(ui('myWordsTitle', lang))}`} title={said(ui('myWordsTitle', lang))}>{inner}</button>
+          : <span className="stat" role="img" aria-label={wordsLabel} title={wordsLabel}>{inner}</span>;
+      })()}
       {/* No language flag here: the help language is in Settings (it was a duplicate tap). No
           "today" chip either: the grey, unlit flame already says today still needs a lesson (the
           chip looked like a button and made the home busy). */}

@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'پیشرفت شما برگشت.',
     backupNothingNew: 'چیز تازه‌ای نبود: این از قبل روی گوشی شما بود.',
     cancel: 'لغو',
+    myWordsTitle: 'کلمه‌های من', // nieuw, nalezen
+    myWordsEmpty: 'بعد از اولین درس، کلمه‌های شما اینجا هستند.', // nieuw, nalezen
+    wordNew: 'تازه', // nieuw, nalezen
+    wordAlmost: 'تقریباً', // nieuw, nalezen
+    wordSure: 'مطمئن', // nieuw, nalezen
     remindTitle: 'هر روز به من یادآوری کنید',
     remindEvent: 'وقت تمرین هلندی (10 دقیقه)', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     remindHint: 'تقویم گوشی به شما یادآوری می‌کند. چیزی برای ما فرستاده نمی‌شود.',
@@ -550,6 +555,7 @@ const lang: HelpLanguageSource = {
     playPerfect: 'بدون اشتباه:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'هدف امروز', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'به هدف امروز رسیدید!', // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'یک درس یا مرور امروز', // nieuw, nalezen
     infoMore: 'توضیح بیشتر', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'دربارهٔ این نکته‌ها', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'هنوز یک متخصص این توضیح را بررسی نکرده است.', // nieuw, nalezen // nagelezen AI 28 nov

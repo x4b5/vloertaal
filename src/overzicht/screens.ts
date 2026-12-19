@@ -54,6 +54,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   streak: { groep: 'na de les', naam: 'Dagen op rij', wat: 'De reeks ging omhoog. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?".', via: 'Na de eerste les van de dag.' },
   keep: { groep: 'na de les', naam: 'Zo blijf je oefenen', wat: 'Het aanbod van een herinnering en de app op het beginscherm. Op Android eerst drie plaatjes voor de agenda: hij gaat open, tik op Opslaan, kom terug.', via: 'Eén keer, na een les.' },
 
+  mywords: { groep: 'leren', naam: 'Mijn woorden', wat: 'De woorden van je lessen per onderwerp: plaatje, betekenis, het woord met luidspreker, en een rondje voor nieuw, bijna of zeker (het vakje in Herhaal vandaag). Alleen lezen.', via: 'Een tik op "N woorden" bovenaan de startpagina (taalcursus).' },
   words: { groep: 'hulp', naam: 'Hulp', wat: 'Het begin van het tabblad Hulp. In Werkregels: "Wie bel je?".', via: 'Het tabblad Hulp.' },
   phrasebook: { groep: 'hulp', naam: 'Noodzinnen', wat: 'Zinnen voor als het misgaat.', via: 'Hulp, of de uitslag van de eerste les.' },
   tips: { groep: 'hulp', naam: 'Werkvloer-tips', wat: 'Hoe het hier gaat op het werk, en je rechten.', via: 'Hulp.' },
@@ -64,7 +65,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   gelukt: { groep: 'leren', naam: 'Gelukt?', wat: 'Heb je de zin van gisteren op je werk gezegd?', via: 'De regel onder de volgende les op Route, of een tik op "Herhaal vandaag" (eerst Gelukt?, dan de herhaling).' },
   'gelukt-done': { groep: 'leren', naam: 'Gelukt!', wat: 'Bram zegt hoeveel zinnen je al op je werk hebt gezegd.', via: 'Na "Ja, gelukt".' },
 
-  'toets-offer': { groep: 'toets', naam: 'Wat ken je al? (het aanbod)', wat: 'Doe de toets, of later.', via: 'De regel onder de volgende les op Route, of een tik op "Herhaal vandaag" (eerst Gelukt?, dan de herhaling).' },
+  'toets-offer': { groep: 'toets', naam: 'Wat ken je al? (het aanbod)', wat: 'Doe de toets, of later.', via: 'De regel onder de volgende les op Route, of na de uitslag van "Herhaal vandaag" (als één vraag).' },
   toets: { groep: 'toets', naam: 'Wat ken je al? (de toets)', wat: 'Ongeveer tien minuten. ✕ of terug opent eerst Pauze.', via: 'Het aanbod, of Instellingen.' },
   'toets-result': { groep: 'toets', naam: 'Uitslag van de toets', wat: 'Drie balken, voor en na.', via: 'Na de toets.' },
   'toets-page': { groep: 'toets', naam: 'De toets in Instellingen', wat: 'De uitslagen terugzien, of de toets doen. Tussen de eerste en de tweede toets: geen knop, de tweede komt later op de startpagina.', via: 'Instellingen.' },

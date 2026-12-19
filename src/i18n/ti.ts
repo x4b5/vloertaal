@@ -165,6 +165,11 @@ const lang: HelpLanguageSource = {
     backupBack: { m: 'ምዕባለኻ ተመሊሱ።', f: 'ምዕባለኺ ተመሊሱ።', x: 'ምዕባለኹም ተመሊሱ።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     backupNothingNew: { m: 'ሓድሽ ነገር የለን፡ እዚ ድሮ ኣብ ተሌፎንካ ነይሩ።', f: 'ሓድሽ ነገር የለን፡ እዚ ድሮ ኣብ ተሌፎንኪ ነይሩ።', x: 'ሓድሽ ነገር የለን፡ እዚ ድሮ ኣብ ተሌፎንኩም ነይሩ።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     cancel: { m: 'ሰርዝ', f: 'ሰርዚ', x: 'ሰርዙ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    myWordsTitle: 'ቃላተይ', // nieuw, nalezen
+    myWordsEmpty: 'ድሕሪ ቀዳማይ ትምህርቲ ቃላት ኣብዚ ይርከቡ።', // nieuw, nalezen
+    wordNew: 'ሓድሽ', // nieuw, nalezen
+    wordAlmost: 'ዳርጋ', // nieuw, nalezen
+    wordSure: 'ርግጸኛ', // nieuw, nalezen
     remindTitle: 'መዓልታዊ ኣዘኻኽረኒ',
     remindEvent: 'ግዜ ንሆላንድኛ (10 ደቓይቕ)',
     remindHint: { m: 'ካሌንደር ተሌፎንካ የዘኻኽረካ። ናባና ዝለኣኽ ነገር የለን።', f: 'ካሌንደር ተሌፎንኪ የዘኻኽረኪ። ናባና ዝለኣኽ ነገር የለን።', x: 'ካሌንደር ተሌፎንኩም የዘኻኽረኩም። ናባና ዝለኣኽ ነገር የለን።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
@@ -551,6 +556,7 @@ const lang: HelpLanguageSource = {
     playPerfect: 'ብዘይ ጌጋ:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'ናይ ሎሚ ዕላማ', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'ናይ ሎሚ ዕላማ ተበጺሑ!', // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'ሓደ ትምህርቲ ወይ ናይ ሎሚ ድግግም', // nieuw, nalezen
     infoMore: 'ተወሳኺ መብርሂ', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'ብዛዕባ እዞም ምኽርታት', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'እዚ መብርሂ ገና ብክኢላ ኣይተፈተሸን።', // nieuw, nalezen // nagelezen AI 28 nov

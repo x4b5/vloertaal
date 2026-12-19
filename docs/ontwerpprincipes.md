@@ -95,8 +95,12 @@ aangetoond. Daarom steunen ze de gewoonte, en nooit ten koste van rust of eerlij
 - **Een reeks met vrije dagen.** Na elke 7 geoefende dagen krijg je een vrije dag. Een gemiste
   dag is geen ramp.
 - **Rustige mijlpalen** (3, 7, 14 en 30 dagen), met een "Wist je dat?".
-- **Beloning is echte vaardigheid.** Een certificaat per onderwerp, met "Ik kan …"-zinnen. De
-  app houdt punten bij, maar laat ze niet zien.
+- **Beloning is echte vaardigheid.** Een certificaat per onderwerp, met "Ik kan …"-zinnen.
+- **Punten alleen in Spel.** In de stand Spel (de standaard, keuze van de eigenaar op 23
+  november 2026) zie je punten en een niveau. Kies je Kalm, dan zie je geen punten. Punten gaan
+  nooit omlaag.
+- **Een dagdoel dat voor iedereen hetzelfde is:** één les of de herhaling. Je telt dus wat je
+  gedaan hebt, niet je punten. Een les met fouten telt net zo goed.
 - **Nooit:** ranglijsten, hartjes of levens die op kunnen, punten die je kwijtraakt,
   meldingen die aandringen. Een herinnering zet je alleen zelf in je agenda.
 - Gebaseerd op de zelfdeterminatietheorie (Deci & Ryan): zelf kiezen, merken dat je het kunt,

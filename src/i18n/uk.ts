@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'Твій прогрес повернувся.',
     backupNothingNew: 'Нічого нового: це вже було на твоєму телефоні.',
     cancel: 'Скасувати',
+    myWordsTitle: 'Мої слова', // nieuw, nalezen
+    myWordsEmpty: 'Після першого уроку тут будуть твої слова.', // nieuw, nalezen
+    wordNew: 'Нові', // nieuw, nalezen
+    wordAlmost: 'Майже', // nieuw, nalezen
+    wordSure: 'Упевнено', // nieuw, nalezen
     remindTitle: 'Нагадуй мені щодня',
     remindEvent: 'Час для нідерландської (10 хвилин)',
     remindHint: 'Календар телефону нагадає тобі. Нам нічого не надсилається.',
@@ -551,6 +556,7 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Без помилок:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Мета на сьогодні', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Мету на сьогодні досягнуто!', // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'Один урок або повторення на сьогодні', // nieuw, nalezen
     infoMore: 'Більше пояснень', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Про ці поради', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Експерт ще не перевірив це пояснення.', // nieuw, nalezen // nagelezen AI 28 nov

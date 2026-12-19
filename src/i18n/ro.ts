@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'Progresul tău a fost recuperat.',
     backupNothingNew: 'Nimic nou: asta era deja pe telefonul tău.',
     cancel: 'Anulează',
+    myWordsTitle: 'Cuvintele mele', // nieuw, nalezen
+    myWordsEmpty: 'După prima lecție, cuvintele tale sunt aici.', // nieuw, nalezen
+    wordNew: 'Noi', // nieuw, nalezen
+    wordAlmost: 'Aproape', // nieuw, nalezen
+    wordSure: 'Sigure', // nieuw, nalezen
     remindTitle: 'Amintește-mi în fiecare zi',
     remindEvent: 'E timpul pentru olandeză (10 minute)',
     remindHint: 'Calendarul telefonului îți amintește. Nu ni se trimite nimic.',
@@ -551,6 +556,7 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Fără greșeli:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Ținta de azi', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Ținta de azi atinsă!', // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'O lecție sau recapitularea de azi', // nieuw, nalezen
     infoMore: 'Mai multe explicații', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Despre aceste sfaturi', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Un expert nu a verificat încă această explicație.', // nieuw, nalezen // nagelezen AI 28 nov

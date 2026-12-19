@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'Напредъкът ти е възстановен.',
     backupNothingNew: 'Нищо ново: това вече беше на телефона ти.',
     cancel: 'Отказ',
+    myWordsTitle: 'Моите думи', // nieuw, nalezen
+    myWordsEmpty: 'След първия урок думите ти са тук.', // nieuw, nalezen
+    wordNew: 'Нови', // nieuw, nalezen
+    wordAlmost: 'Почти', // nieuw, nalezen
+    wordSure: 'Сигурни', // nieuw, nalezen
     remindTitle: 'Напомняй ми всеки ден',
     remindEvent: 'Време за нидерландски (10 минути)',
     remindHint: 'Календарът на телефона ти напомня. Нищо не се изпраща до нас.',
@@ -551,6 +556,7 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Без грешки:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Цел за днес', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Целта за днес е постигната!', // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'Един урок или преговорът за днес', // nieuw, nalezen
     infoMore: 'Повече обяснения', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'За тези съвети', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Експерт още не е проверил това обяснение.', // nieuw, nalezen // nagelezen AI 28 nov

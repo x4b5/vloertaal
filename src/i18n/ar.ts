@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'عاد تقدمك.',
     backupNothingNew: 'لا شيء جديد: هذا كان موجوداً على هاتفك من قبل.',
     cancel: 'إلغاء',
+    myWordsTitle: 'كلماتي', // nieuw, nalezen
+    myWordsEmpty: 'بعد الدرس الأول تظهر الكلمات هنا.', // nieuw, nalezen
+    wordNew: 'جديدة', // nieuw, nalezen
+    wordAlmost: 'تقريبًا', // nieuw, nalezen
+    wordSure: 'أكيدة', // nieuw, nalezen
     remindTitle: 'ذكّرني كل يوم',
     remindEvent: 'وقت الهولندية (10 دقائق)',
     remindHint: 'تقويم هاتفك يذكّرك. لا يُرسل إلينا أي شيء.',
@@ -550,6 +555,7 @@ const lang: HelpLanguageSource = {
     playPerfect: 'بلا أخطاء:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'هدف اليوم', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'تحقّق هدف اليوم!', // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'درس واحد أو مراجعة اليوم', // nieuw, nalezen
     infoMore: 'مزيد من الشرح', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'عن هذه النصائح', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'لم يراجع خبيرٌ هذا الشرح بعد.', // nieuw, nalezen // nagelezen AI 28 nov

@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: 'Twoje postępy wróciły.',
     backupNothingNew: 'Nic nowego: to już było w twoim telefonie.',
     cancel: 'Anuluj',
+    myWordsTitle: 'Moje słowa', // nieuw, nalezen
+    myWordsEmpty: 'Po pierwszej lekcji tu będą twoje słowa.', // nieuw, nalezen
+    wordNew: 'Nowe', // nieuw, nalezen
+    wordAlmost: 'Prawie', // nieuw, nalezen
+    wordSure: 'Pewne', // nieuw, nalezen
     remindTitle: 'Przypominaj mi codziennie',
     remindEvent: 'Czas na niderlandzki (10 minut)',
     remindHint: 'Kalendarz w telefonie ci przypomni. Nic nie jest wysyłane do nas.',
@@ -551,6 +556,7 @@ const lang: HelpLanguageSource = {
     playPerfect: 'Bez błędów:', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: 'Cel na dziś', // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: 'Cel na dziś osiągnięty!', // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'Jedna lekcja albo powtórka na dziś', // nieuw, nalezen
     infoMore: 'Więcej wyjaśnień', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'O tych wskazówkach', // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: 'Ekspert jeszcze nie sprawdził tego wyjaśnienia.', // nieuw, nalezen // nagelezen AI 28 nov

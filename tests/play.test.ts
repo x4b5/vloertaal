@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { addPoints, comboOf, DAY_GOAL, SFEER, sfeerOf, withSfeer, dayPoints, finishPlayLesson, levelOf, levelShare, PERFECT_BONUS, playOn, pointsFor } from '../src/lib/play';
+import { addPoints, comboOf, DAY_GOAL_STEPS, dayGoalDone, SFEER, sfeerOf, withSfeer, dayPoints, finishPlayLesson, levelOf, levelShare, PERFECT_BONUS, playOn, pointsFor } from '../src/lib/play';
 
 /** "Spelmodus" (src/lib/play.ts): the owner's choice of 22 November 2026. */
 describe('the game mode', () => {
@@ -35,16 +35,32 @@ describe('the game mode: more game', () => {
 
   it('a finished lesson: a bonus without mistakes, today\'s points, the next tool, a new level', () => {
     const { next, outcome } = finishPlayLesson({ playPoints: 100, playDay: { day: '2026-11-23', points: 60 } }, 70, true, '2026-11-23');
-    expect(outcome).toMatchObject({ points: 120, perfect: true, all: 220, dayGoal: true });
+    // (A lesson was finished earlier that day: the day's goal was reached then, not now.)
+    expect(outcome).toMatchObject({ points: 120, perfect: true, all: 220, dayGoal: false });
     expect('tool' in outcome).toBe(false);
     expect(outcome.levelUp?.n).toBe(2);
     expect(next).toEqual({ playPoints: 220, playDay: { day: '2026-11-23', points: 180 }, playLessons: 1 });
     // Another day: today's points start again; the goal is reached once a day.
     const later = finishPlayLesson(next, 30, false, '2026-11-24');
-    expect(later.outcome).toMatchObject({ points: 30, perfect: false, dayGoal: false });
+    // The day's goal is one lesson or the review (19 December 2026), not points: the first of a new day reaches it.
+    expect(later.outcome).toMatchObject({ points: 30, perfect: false, dayGoal: true });
     expect(later.outcome.levelUp).toBeUndefined();
     expect(dayPoints(later.next, '2026-11-24')).toBe(30);
     expect(finishPlayLesson({ playDay: { day: '2026-11-24', points: 120 } }, 40, false, '2026-11-24').outcome.dayGoal).toBe(false);
+  });
+
+  it('the day\'s goal: one lesson or the review, the same in both tracks, whatever its points', () => {
+    expect(DAY_GOAL_STEPS).toBe(1);
+    // A 5-minute rules lesson (40 points) and a language lesson (300) both reach it.
+    expect(finishPlayLesson({}, 40, false, '2026-12-19').outcome.dayGoal).toBe(true);
+    expect(finishPlayLesson({}, 300, false, '2026-12-19').outcome.dayGoal).toBe(true);
+    // A lesson with only mistakes counts the same (a mistake stays safe).
+    const none = finishPlayLesson({}, 0, false, '2026-12-19');
+    expect(none.outcome.dayGoal).toBe(true);
+    expect(dayGoalDone(none.next, '2026-12-19')).toBe(true);
+    expect(dayGoalDone(none.next, '2026-12-20')).toBe(false);
+    // Reached once a day: the second lesson does not say it again.
+    expect(finishPlayLesson(none.next, 50, false, '2026-12-19').outcome.dayGoal).toBe(false);
   });
 
   it('puts no tool in a box any more (the owner, 12 December 2026: the toolbox is gone)', () => {

@@ -538,6 +538,26 @@ h2 { font-size: 1.25rem; }
 .stat .icon { color: var(--ink-3); }
 .stat-num { font-size: 1.05rem; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
 .stat-unit { font-size: 0.85rem; }
+/* "N woorden" opens "Mijn woorden" (src/components/MyWords.tsx): a pill, so it looks like something to tap. */
+.stat-words-btn { font: inherit; background: var(--card); border: 2px solid var(--line); border-radius: 999px; padding: 0 12px 0 10px; cursor: pointer; }
+.stat-words-btn:active { transform: translateY(1px); }
+@media (hover: hover) { .stat-words-btn:hover { border-color: var(--ink-3); } }
+/* "Mijn woorden": a legend of the three circles, then each topic's words as rows. */
+.mw-legend { list-style: none; margin: 4px 0 14px; padding: 10px 12px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; background: var(--card); border-radius: 12px; }
+.mw-legend li { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; min-width: 0; }
+.mw-legend-n { font-size: 1.25rem; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+.mw-legend-help { font-size: 0.85rem; font-weight: 600; }
+.mw-legend-nl { font-size: 0.75rem; color: var(--muted); }
+.mw-dot { display: inline-grid; place-items: center; color: var(--blue, #2f78b4); flex: none; }
+.mw-topic { margin-top: 18px; }
+.mw-topic-title { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 1.05rem; }
+.mw-topic-nl { font-size: 0.8rem; font-weight: 500; color: var(--muted); }
+.mw-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.mw-row { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto auto; align-items: center; gap: 10px; min-height: 56px; padding: 4px 8px; background: var(--card); border-radius: 10px; }
+.mw-pic { display: grid; place-items: center; width: 48px; height: 48px; }
+.mw-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+.mw-nl { font-size: 1.05rem; font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
+.mw-help { font-size: 0.88rem; color: var(--muted); }
 /* A 360-px phone keeps the units ("0 gün", "0 kelime"): a flame and a crate with a bare 0 tell a
    new learner nothing (the UX critic, 5 December 2026). Tighter gaps and a smaller unit instead. */
 @media (max-width: 400px) { .topbar { gap: 10px; padding-inline: 12px; } .stat { gap: 4px; } .stat-unit { font-size: 0.8rem; } }
@@ -6037,6 +6057,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 [dir="rtl"] .level-bar-fill { transform-origin: 100% 50%; }
 .day-goal .level-bar-fill { background: var(--green); }
 .day-goal-done .level-name { color: var(--right-ink, #1f6b3a); }
+.day-goal-what { font-weight: 500; }
 .play-result-all { display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .play-result-all .level-bar-wrap { width: min(260px, 80%); }
 .play-moments { list-style: none; margin: 8px 0 0; padding: 0; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 6px; }

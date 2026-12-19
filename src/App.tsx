@@ -79,6 +79,7 @@ import { applyTextSize } from './lib/textSize';
 import { applyCalm, calmOn } from './lib/calm';
 import { applyPlay, finishPlayLesson, playOn, withSfeer, type PlayOutcome } from './lib/play';
 import { PlayStrip } from './components/PlayStrip';
+import { MyWords } from './components/MyWords';
 import { applyEnglish, englishLangFor } from './lib/english';
 import { SocialMap, SocialMapLink } from './components/SocialMap';
 import { MoreDutch, MoreDutchLink } from './components/MoreDutch';
@@ -117,6 +118,8 @@ export type View =
   /** The reminder and home-screen offer, once, at the end of the first lesson with the code (G4 r5). */
   | { name: 'keep' }
   | { name: 'words' }
+  /** "Mijn woorden" (src/components/MyWords.tsx): from the word count at the top of the home. */
+  | { name: 'mywords' }
   /** The emergency phrases. after: opened from the first lesson's result, so the
    *  certificate or the streak milestone still follows. */
   | { name: 'phrasebook'; after?: AfterStep[] }
@@ -824,13 +827,20 @@ export default function App() {
    *  streak-1 milestone offers it on day 1, but a learner who tried lesson 1.1 first already has
    *  that day's streak: for them it comes at the end of the first lesson with the code. */
   const keepDue = useRef(false);
+  /** "Wat ken je al?" due when today's review ended: offered as one question after its result
+   *  (the UX round, 19 December 2026: on day 2 "Herhaal vandaag" filled the home, so the test's
+   *  line under the lesson had no room and the start test never came). */
+  const toetsAfterReview = useRef<ToetsMoment | null>(null);
   /** The last lesson was outside the current block: the screens after it end on the route.
    *  Left the screens after a lesson another way (Back, the keep offer): forgotten. */
   const toRoute = useRef(false);
   // Left the screens after a lesson another way (the phone's Back): offered after the next one.
-  useEffect(() => { if (['home', 'topic', 'all', 'settings', 'words', 'tips', 'about', 'socialmap', 'moredutch'].includes(view.name)) { keepDue.current = false; toRoute.current = false; } }, [view.name]);
+  useEffect(() => { if (['home', 'topic', 'all', 'settings', 'words', 'tips', 'about', 'socialmap', 'moredutch'].includes(view.name)) { keepDue.current = false; toRoute.current = false; toetsAfterReview.current = null; } }, [view.name]);
   /** The end of the screens after a lesson (result, certificate, milestone): home, or the offer. */
   const afterLesson = () => {
+    const toets = toetsAfterReview.current;
+    toetsAfterReview.current = null;
+    if (toets && stopped === null && toetsOffer(progress, new Date()) === toets) { replace({ name: 'toets-offer', moment: toets }); return; }
     if (keepDue.current && !keepOffered()) { keepDue.current = false; replace({ name: 'keep' }); return; }
     keepDue.current = false;
     const route = toRoute.current;
@@ -1038,6 +1048,7 @@ export default function App() {
         setProgress(played?.next ?? next);
         if (played && (played.outcome.levelUp || played.outcome.dayGoal)) playSounds.levelUp();
         keepDue.current = Boolean(access) && !keepOffered();
+        toetsAfterReview.current = daily ? toetsOffer(played?.next ?? next, now) : null;
         // The unit this lesson finished (its last open lesson): a certificate, shown after the result.
         const unitDone = daily ? undefined : unitJustDone(progress.completed, next.completed, view.lessonId, progress.certs);
         const minutes = clockMinutes(lessonClock.current);
@@ -1248,6 +1259,13 @@ export default function App() {
       return <SceneScreen id={view.id} url={view.url} lang={lang} onBack={back} onDone={back} />;
     case 'news':
       return <News onBack={back} lang={lang} />;
+    case 'mywords':
+      return (
+        <>
+          <MyWords completed={progress.completed} cards={progress.cards} lang={lang} onBack={back} />
+          <BottomNav current="route" onTab={tab} lang={lang} />
+        </>
+      );
     case 'samen': {
       // From a lesson's result: back and "Klaar" go on to the certificate or the streak milestone.
       const on = () => onward(view.after);
@@ -1483,6 +1501,7 @@ export default function App() {
       // vandaag" on the home there is often no room left (the UX round, 19 December 2026: on day 2
       // "Gelukt?" never came), so "Gelukt?" is also the first card of the review: a tap on
       // "Herhaal vandaag" asks it first, the review starts after the answer.
+      // "Wat ken je al?" likewise comes after the review's result, as one question (toetsAfterReview).
       const offered = stopped === null ? toetsOffer(progress, new Date()) : null;
       const gelukt = geluktDue(dayKey(new Date()));
       const lines = [
@@ -1517,6 +1536,7 @@ export default function App() {
             words={learnedItems(track, progress.completed)}
             lang={lang}
             quiet={Boolean(progress.quiet)}
+            onWords={track === 'taal' ? () => go({ name: 'mywords' }) : undefined}
           />
           {playOn(progress) && <PlayStrip progress={progress} today={dayKey(new Date())} lang={lang} />}
           <Route

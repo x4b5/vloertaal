@@ -164,6 +164,11 @@ const lang: HelpLanguageSource = {
     backupBack: "Horumarkaagii waa soo noqday.", // nieuw, nalezen // nagelezen AI 28 nov
     backupNothingNew: "Wax cusub ma jiraan: kani horey ayuu taleefankaaga ugu jiray.", // nieuw, nalezen // nagelezen AI 28 nov
     cancel: "Ka noqo", // nieuw, nalezen // nagelezen AI 28 nov
+    myWordsTitle: 'Ereyadayda', // nieuw, nalezen
+    myWordsEmpty: 'Casharka koowaad kadib, ereyadaadu halkan ayay joogaan.', // nieuw, nalezen
+    wordNew: 'Cusub', // nieuw, nalezen
+    wordAlmost: 'Ku dhowaad', // nieuw, nalezen
+    wordSure: 'Hubaal', // nieuw, nalezen
     remindTitle: "I xusuusi maalin kasta", // nieuw, nalezen // nagelezen AI 28 nov
     remindEvent: "Waa waqtigii Af-Holandiiskaaga (10 daqiiqo)", // nieuw, nalezen // nagelezen AI 28 nov
     remindHint: "Kalandarka taleefankaaga ayaa ku xusuusinaya. Waxba nalooma soo diro.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -551,6 +556,7 @@ const lang: HelpLanguageSource = {
     playPerfect: "Khalad la'aan:", // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoal: "Hadafka maanta", // nieuw, nalezen // nagelezen AI 28 nov
     playDayGoalDone: "Hadafka maanta waad gaartay!", // nieuw, nalezen // nagelezen AI 28 nov
+    playDayGoalWhat: 'Hal cashar ama ku celinta maanta', // nieuw, nalezen
     infoMore: "Sharax dheeraad ah", // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: "Ku saabsan talooyinkan", // nieuw, nalezen // nagelezen AI 28 nov
     tipsNotChecked: "Khabiir weli ma hubin sharraxaaddan.", // nieuw, nalezen // nagelezen AI 28 nov
