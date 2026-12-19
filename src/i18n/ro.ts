@@ -429,6 +429,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: 'Calm', // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: 'Normal', // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: 'Calm înseamnă încet și clar. Normal e cum vorbesc colegii. Alege „Normal” dacă înțelegi deja mult.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordFlow: 'Timp pentru cuvinte noi', // nieuw, nalezen
+    wordFlowHint: 'Cât timp vezi un cuvânt nou înainte să-l auzi și cât timp ai ca să-l spui singur înainte să-l auzi din nou.', // nieuw, nalezen
+    flowMuchMore: 'Mult mai mult timp', // nieuw, nalezen
+    flowMore: 'Mai mult timp', // nieuw, nalezen
+    flowLess: 'Mai puțin timp', // nieuw, nalezen
+    flowMuchLess: 'Mult mai puțin timp', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: 'Arată cum îți merge', // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: 'Acest card arată progresul tău. Arată-l profesorului, coach-ului sau șefului tău. Tu decizi.', // nieuw, nalezen // nagelezen AI 28 nov

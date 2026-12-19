@@ -491,6 +491,12 @@ export const uiNl: Record<UiKey, UiText> = {
   tempoCalm: 'Rustig',
   tempoNormal: 'Normaal',
   tempoHint: 'Rustig is langzaam en duidelijk. Normaal is zoals collega’s praten. Kies Normaal als je al veel verstaat.',
+  wordFlow: 'Tijd bij nieuwe woorden',
+  wordFlowHint: 'Hoe lang zie je een nieuw woord voor je het hoort? En hoeveel tijd krijg je om het zelf te zeggen?',
+  flowMuchMore: 'Veel meer tijd',
+  flowMore: 'Meer tijd',
+  flowLess: 'Minder tijd',
+  flowMuchLess: 'Veel minder tijd',
   // "Laat zien hoe het gaat": de begeleiderskaart (src/lib/kaart.ts)
   coachCard: 'Laat zien hoe het gaat',
   coachCardIntro: 'Deze kaart laat zien hoe het gaat. Laat hem zien aan je docent, coach of baas. Jij kiest.',

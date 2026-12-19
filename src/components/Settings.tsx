@@ -24,6 +24,8 @@ import {
 import { setSpeakingOn, speakingOn } from '../lib/speaking';
 import { installLocal, listenOn, localStatus, setListenOn, type LocalStatus } from '../lib/listen';
 import { tempoOf, TEMPOS, type Tempo } from '../lib/tempo';
+import { FLOW_WAITS, flowMs, flowStep, setFlowStep, WORD_AFTER_MEANING_MS, type FlowStep } from '../lib/wordFlow';
+import { ECHO_GAP_MS, turnMs } from '../lib/sayAloud';
 import { fasterOn } from '../lib/pace';
 import { TEXT_SIZES, type TextSize } from '../lib/textSize';
 import { SFEER, sfeerOf, type Sfeer } from '../lib/play';
@@ -46,7 +48,7 @@ import { GenderPicker, NeutralIcon } from './Gender';
 import {
   AlertIcon, AutoThemeIcon, BubblesIcon, CalendarIcon, CheckIcon, ChevronIcon, CloseIcon, CrateIcon, GlobeIcon, KeyboardIcon,
   LettersIcon, LockIcon, PencilIcon, RouteIcon, SpeakerIcon, SpeakerOffIcon,
-  PlayIcon, HelpVoiceIcon,
+  PlayIcon, HelpVoiceIcon, SayIcon, SlowIcon,
 } from './Icons';
 import { HelpSay } from './HelpSay';
 import { readEasyOptions } from './ReadEasy';
@@ -99,6 +101,42 @@ const TempoIcon = ({ size = 24, fast = false }: { size?: number; fast?: boolean 
     <circle cx="12" cy="17" r="1.8" fill="currentColor" />
   </svg>
 );
+/** "Tijd bij nieuwe woorden" (src/lib/wordFlow.ts): the value at each step, from the left. */
+const FLOW_KEYS = ['flowMuchMore', 'flowMore', 'tempoNormal', 'flowLess', 'flowMuchLess'] as const;
+/** The voice saying a word, for the picture of the card's steps (about a second; the voice's own pace is Tempo). */
+const FLOW_VOICE_MS = 1000;
+/** The word in the picture of the card's steps: two syllables, as many new words. */
+const FLOW_SAMPLE = 'het hesje';
+
+/** Seconds, rounded to a half: "1 s", "1,5 s" (a comma in every language: a number, not a sentence). */
+const seconds = (ms: number) => `${String(Math.round(ms / 500) / 2).replace('.', ',')} s`;
+
+/**
+ * The card's four steps as a strip, each as wide as its time at the chosen step: the word is seen
+ * (its letters), the voice says it, your turn (the lips), the voice says it again. So the learner
+ * sees what the slider changes, without reading (the owner prefers pictures). Not read aloud: the
+ * hint above says it in words.
+ */
+function FlowStrip({ step }: { step: FlowStep }) {
+  const wait = FLOW_WAITS[step];
+  const parts = [
+    { id: 'see', ms: flowMs(WORD_AFTER_MEANING_MS, wait), icon: <span className="flow-word" lang="nl">Aa</span>, time: true },
+    { id: 'hear', ms: FLOW_VOICE_MS, icon: <SpeakerIcon size={22} />, time: false },
+    { id: 'say', ms: turnMs(FLOW_SAMPLE, wait) + flowMs(ECHO_GAP_MS, wait), icon: <SayIcon size={24} />, time: true },
+    { id: 'again', ms: FLOW_VOICE_MS, icon: <SpeakerIcon size={22} />, time: false },
+  ];
+  return (
+    <div className="flow-strip" dir="ltr" aria-hidden>
+      {parts.map((p) => (
+        <span key={p.id} className={`flow-part flow-${p.id}`} style={{ flexGrow: p.ms }}>
+          {p.icon}
+          <span className="flow-time">{p.time ? seconds(p.ms) : ''}</span>
+        </span>
+      ))}
+    </div>
+  );
+}
+
 /** A card with lines, for "Laat zien hoe het gaat" (the coach card). */
 const CardIcon = ({ size = 24 }: { size?: number }) => (
   <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden focusable="false">
@@ -172,6 +210,7 @@ const ROWS: Record<SettingsPage, { nl: string; key: Parameters<typeof ui>[0]; ic
   reading: { nl: 'Voorlezen', key: 'readAloud', icon: <HelpVoiceIcon size={24} /> },
   voice: { nl: 'Stem', key: 'voice', icon: <MicIcon size={24} /> },
   tempo: { nl: 'Tempo', key: 'tempo', icon: <TempoIcon size={24} /> },
+  wordFlow: { nl: 'Tijd bij nieuwe woorden', key: 'wordFlow', icon: <SayIcon size={24} /> },
   speaking: { nl: 'Spreken oefenen', key: 'speakingPractice', icon: <MicIcon size={24} /> },
   writing: { nl: 'Schrijven', key: 'settingWriting', icon: <PencilIcon size={24} /> },
   text: { nl: 'Tekstgrootte', key: 'textSize', icon: <TextA size="normal" /> },
@@ -378,6 +417,7 @@ export function Settings({
       case 'sound': return <Value text={say(progress.quiet ? 'withoutSound' : 'soundOn')} />;
       case 'reading': return <Value text={say(readAloudOn(progress) ? 'settingOn' : 'settingOff')} />;
       case 'tempo': return <Value text={say(TEMPO_KEYS[tempoChoiceOf(progress)])} />;
+      case 'wordFlow': return <Value text={say(FLOW_KEYS[flowStep()])} />;
       case 'voice': return voice ? <Value text={say(voice === 'f' ? 'voiceWoman' : voice === 'm' ? 'voiceMan' : 'voiceAuto')} /> : null;
       case 'speaking': return <Value text={say(speakingOn() ? 'settingOn' : 'settingOff')} />;
       case 'listen': return <Value text={say(listenOn() && listenStatus === 'available' ? 'settingOn' : 'settingOff')} />;
@@ -655,6 +695,30 @@ export function Settings({
             <p className="max3-hint"><Bi text={say('tempoFasterHint')} /></p>
           </>
         );
+      case 'wordFlow': {
+        // One slider: the turtle (much more time) left, the speedometer (less time) right, in every
+        // language (a scale, like the speed slider of "Hoe zeg je het?"). It stays on its page:
+        // the learner slides, watches the strip, and goes back with the arrow.
+        const step = flowStep();
+        const now = say(FLOW_KEYS[step]);
+        return (
+          <>
+            <p className="max3-hint max3-hint-top"><Bi text={say('wordFlowHint')} /></p>
+            <label className="klank-slider flow-slider" dir="ltr">
+              <span className="sr-only"><Bi text={say('wordFlow')} /></span>
+              <SlowIcon size={30} />
+              <input
+                type="range" min={0} max={FLOW_WAITS.length - 1} step={1} value={step}
+                aria-valuetext={said(now)}
+                onChange={(e) => { setFlowStep(Number(e.currentTarget.value)); setTick((n) => n + 1); }}
+              />
+              <TempoIcon size={30} fast />
+            </label>
+            <p className="flow-now"><Bi text={now} /></p>
+            <FlowStrip step={step} />
+          </>
+        );
+      }
       case 'speaking':
         return (
           <>

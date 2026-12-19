@@ -429,6 +429,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: "Deggan", // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: "Caadi", // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: "Deggan waa tartiib oo cad. Caadi waa sida saaxiibbada shaqadu u hadlaan. Dooro “Caadi” marka aad horey wax badan u fahmayso.", // nieuw, nalezen // nagelezen AI 28 nov
+    wordFlow: 'Waqtiga erayada cusub', // nieuw, nalezen
+    wordFlowHint: 'Inta aad aragto eray cusub ka hor intaadan maqlin, iyo inta waqti ah ee aad haysato si aad adigu u tidhaahdo ka hor intaadan mar kale maqlin.', // nieuw, nalezen
+    flowMuchMore: 'Waqti aad u dheer', // nieuw, nalezen
+    flowMore: 'Waqti dheer', // nieuw, nalezen
+    flowLess: 'Waqti gaaban', // nieuw, nalezen
+    flowMuchLess: 'Waqti aad u gaaban', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: "Tus sida ay u socoto", // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: "Kaarkan wuxuu muujinayaa horumarkaaga. Tus macallinkaaga, la-taliyahaaga ama madaxaaga. Adiga ayaa go'aansanaya.", // nieuw, nalezen // nagelezen AI 28 nov

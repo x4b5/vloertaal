@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-19',
     items: [
+      'Nieuw bij Instellingen, Lessen: "Tijd bij nieuwe woorden". Met een schuifknop kies je hoeveel tijd je krijgt bij een nieuw woord: hoe lang je het woord ziet voor je het hoort, hoe lang je het zelf kunt zeggen en hoe lang het duurt voor je het nog een keer hoort. Hoe snel de stem praat, kies je nog steeds bij "Tempo".',
       '"Gelukt?" komt nu ook als eerste vraag als je op "Herhaal vandaag" tikt. Zo mis je de vraag niet op de dag na je les.',
       'Staat "Voorlezen" aan? Dan leest de app ook buiten de les voor: bij "Waar werk je?", "In welk land?", de herinnering, "Gelukt?" en "Probeer het vandaag op je werk". Elk antwoord heeft een eigen voorleesknop.',
       'Kom je terug na een pauze? Dan zegt Bram "Welkom terug!" en zie je hoeveel woorden je al geleerd hebt. Eerder stond er "Je reeks is gestopt".',

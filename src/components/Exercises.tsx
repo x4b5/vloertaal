@@ -6,6 +6,7 @@ import type { HelpLanguage, UiKey } from '../i18n/types';
 import { checkTyped, nextTileOrder, orderLine, sentenceOrders, tokenize, typoMarks, wordMarks } from '../lib/answers';
 import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
+import { flowMs, WORD_AFTER_MEANING_MS } from '../lib/wordFlow';
 import { dutchUi } from '../lib/track';
 import { allTiles, buildSteps, endMark, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/random';
@@ -241,12 +242,9 @@ function Prompt({ text, quiet = false, kind }: { text: Bilingual; quiet?: boolea
   return say ? <div className="prompt-say">{heading}<HelpSay text={text.help} lang={text.lang} /></div> : heading;
 }
 
-/**
- * The Dutch word comes this long after the card (the owner, 14 December 2026: "eerst het woord in
- * de hulptaal, dan het Nederlandse woord met de uitspraak"): first the picture and the meaning, then
- * the Dutch word appears under them and is said. Its place is kept meanwhile, so nothing moves.
- */
-export const WORD_AFTER_MEANING_MS = 1000;
+// How long the meaning is seen before the Dutch word comes: in src/lib/wordFlow.ts since
+// "Tijd bij nieuwe woorden" (19 December 2026), so Settings needs no lesson code for it.
+export { WORD_AFTER_MEANING_MS } from '../lib/wordFlow';
 
 export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Props<'intro'> & {
   /** "Zonder geluid" (or "Ik kan nu niet luisteren"): the say-it line asks to say it softly, at once. */
@@ -269,7 +267,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: P
   useEffect(() => { onAnswer({ correct: true }); }, [word, onAnswer]);
   useEffect(() => {
     setNlShown(false);
-    const t = window.setTimeout(() => setNlShown(true), WORD_AFTER_MEANING_MS);
+    const t = window.setTimeout(() => setNlShown(true), flowMs(WORD_AFTER_MEANING_MS));
     return () => window.clearTimeout(t);
   }, [word]);
   // The word is said when it appears, by the say-it line (IntroSayLine), right after it starts to

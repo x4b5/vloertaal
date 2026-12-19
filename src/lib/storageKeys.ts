@@ -18,6 +18,7 @@ export const KEYS = {
   // The learner's choices.
   certName: 'vloertaal:cert-name',
   speaking: 'vloertaal:speaking',
+  wordFlow: 'vloertaal:word-flow',
   listen: 'vloertaal:listen',
   learnWriting: 'vloertaal:learn-writing',
   writingInput: 'vloertaal:writing-input',

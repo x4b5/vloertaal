@@ -10,7 +10,7 @@ Vijf lijsten, in gewone taal:
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
 3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 18 momenten
 4. [Alle schermen](#4-alle-schermen): 34 schermen
-5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 50 plekken
+5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 51 plekken
 
 ## 1. Wat staat aan en uit
 
@@ -209,7 +209,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 Alles blijft op de telefoon. Er gaat niets naar een server.
 
-**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 49 plekken gaan niet mee naar een nieuwe telefoon.
+**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 50 plekken gaan niet mee naar een nieuwe telefoon.
 
 ### De voortgang (1)
 
@@ -217,12 +217,13 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | --- | --- | --- | --- |
 | Alles van de leerling in één bestand: hulptaal, sector, land, lessen die af zijn, woorden om te herhalen, dagen op rij, certificaten, de toets, en de meeste instellingen (kleur, lettergrootte, stem, tempo, rustig scherm). | blijft staan | `vloertaal:v1` | `src/lib/progress.ts` |
 
-### Keuzes van de leerling (14)
+### Keuzes van de leerling (15)
 
 | Wat de telefoon onthoudt | Hoe lang | Sleutel | Waar |
 | --- | --- | --- | --- |
 | De naam op het certificaat. | blijft staan | `vloertaal:cert-name` | `src/lib/certificate.ts` |
 | Spreken oefenen aan of uit. | blijft staan | `vloertaal:speaking` | `src/lib/speaking.ts` |
+| "Tijd bij nieuwe woorden": hoeveel tijd een nieuw woord krijgt (vijf standen). | blijft staan | `vloertaal:word-flow` | `src/lib/wordFlow.ts` |
 | "Laat de telefoon luisteren (proef)" aan of uit. | blijft staan | `vloertaal:listen` | `src/lib/listen.ts` |
 | "Ik wil ook leren schrijven" aan of uit. | blijft staan | `vloertaal:learn-writing` | `src/lib/writing.ts` |
 | Schrijven met lettertegels of met het toetsenbord. | blijft staan | `vloertaal:writing-input` | `src/lib/writing.ts` |

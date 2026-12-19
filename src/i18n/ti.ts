@@ -430,6 +430,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: 'ህዱእ', // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: 'ንቡር', // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: { m: 'ህዱእ ቀስ ዝበለን ንጹርን እዩ። ንቡር ከም ዘረባ ብጾት ስራሕ እዩ። ብዙሕ ትርዳእ እንተኾንካ ንቡር ምረጽ።', f: 'ህዱእ ቀስ ዝበለን ንጹርን እዩ። ንቡር ከም ዘረባ ብጾት ስራሕ እዩ። ብዙሕ ትርድኢ እንተኾንኪ ንቡር ምረጺ።', x: 'ህዱእ ቀስ ዝበለን ንጹርን እዩ። ንቡር ከም ዘረባ ብጾት ስራሕ እዩ። ብዙሕ ትርድኡ እንተኾንኩም ንቡር ምረጹ።' }, // nieuw, nalezen // nagelezen AI 28 nov
+    wordFlow: 'ግዜ ንሓደሽቲ ቃላት', // nieuw, nalezen
+    wordFlowHint: 'ሓዳስ ቃል ቅድሚ ምስማዑ ክንደይ ግዜ ይርአ፡ ድሕሪኡ ድማ ንምድጋሙ ክንደይ ግዜ ኣሎ፡ ቅድሚ እንደገና ምስማዑ።', // nieuw, nalezen
+    flowMuchMore: 'ብዙሕ ዝያዳ ግዜ', // nieuw, nalezen
+    flowMore: 'ዝያዳ ግዜ', // nieuw, nalezen
+    flowLess: 'ውሑድ ግዜ', // nieuw, nalezen
+    flowMuchLess: 'ኣዝዩ ውሑድ ግዜ', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: { m: 'ከመይ ከም ዝኸይድ ኣርኢ', f: 'ከመይ ከም ዝኸይድ ኣርእዪ', x: 'ከመይ ከም ዝኸይድ ኣርእዩ' }, // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: { m: 'እዛ ካርድ ምዕባለኻ ተርኢ። ንመምህርካ፡ ንኣሰልጣኒኻ ወይ ንሓላፊኻ ኣርእዮ። ንስኻ ኢኻ ትውስን።', f: 'እዛ ካርድ ምዕባለኺ ተርኢ። ንመምህርኪ፡ ንኣሰልጣኒኺ ወይ ንሓላፊኺ ኣርእይዮ። ንስኺ ኢኺ ትውስኒ።', x: 'እዛ ካርድ ምዕባለኹም ተርኢ። ንመምህርኹም፡ ንኣሰልጣኒኹም ወይ ንሓላፊኹም ኣርእዩዎ። ንስኹም ኢኹም ትውስኑ።' }, // nieuw, nalezen // nagelezen AI 28 nov

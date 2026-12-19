@@ -1,5 +1,6 @@
 import { autoSpeakAgain, onSoundNeedsInternet, onSpeech, onSpeechLength } from './audio';
 import type { MeasuredPairs } from './wordLight';
+import { flowMs, flowWait } from './wordFlow';
 
 /**
  * "Zeg het hardop" on a new word's card (the owner's request, 5 November 2026): saying a word
@@ -63,10 +64,11 @@ export function voiceStillMs(clipSeconds: number, rate: number, measured?: Measu
  * lights up and a thin bar under it fills in about the time it takes to say it again, a little
  * slower than the voice. Continue stays where it is all the time: the bar only invites.
  * Counted in syllables (groups of vowels), about 0.3 s each, plus a moment to start; 1.6 to 6 s.
+ * Times `wait`: the learner's "Tijd bij nieuwe woorden" (src/lib/wordFlow.ts; 1 = as here).
  */
-export function turnMs(text: string): number {
+export function turnMs(text: string, wait = flowWait()): number {
   const syllables = (text.toLowerCase().match(/[aeiouyáéíóúëïöü]+/g) ?? []).length;
-  return Math.round(Math.min(6000, Math.max(1600, 800 + syllables * 300)));
+  return flowMs(Math.min(6000, Math.max(1600, 800 + syllables * 300)), wait);
 }
 
 /**
@@ -86,9 +88,9 @@ export const ECHO_GAP_MS = 200;
 /** The bar's own delay in styles.css (.say-aloud-bar: say-bar ... 0s; 0.15 s until 12 December 2026). */
 export const TURN_BAR_DELAY_MS = 0;
 
-/** When the echo comes, counted from the "your turn" sign. */
-export function echoAfterMs(text: string): number {
-  return TURN_BAR_DELAY_MS + turnMs(text) + ECHO_GAP_MS;
+/** When the echo comes, counted from the "your turn" sign (its pause follows "Tijd bij nieuwe woorden"). */
+export function echoAfterMs(text: string, wait = flowWait()): number {
+  return TURN_BAR_DELAY_MS + turnMs(text, wait) + flowMs(ECHO_GAP_MS, wait);
 }
 
 /** What a learner taps to act: a button, a link, a field. A touch anywhere else is not an act. */

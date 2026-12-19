@@ -1,6 +1,7 @@
 import { dutchUi } from './track';
 import type { HelpLanguage } from '../i18n/types';
 import type { Exercise } from './exercises';
+import { flowWait } from './wordFlow';
 
 /**
  * Continue comes a little later on a card that asks to say something out loud (the owner,
@@ -21,7 +22,8 @@ import type { Exercise } from './exercises';
 export const GO_DELAY_MS = 500;
 /**
  * The longest wait: the line shows by itself after a sound that never ends (SAY_FALLBACK_MS, 8 s),
- * and its bar takes at most 6 s (turnMs): Continue is there by then in any case.
+ * and its bar takes at most 6 s (turnMs): Continue is there by then in any case. With more time on
+ * "Tijd bij nieuwe woorden" (src/lib/wordFlow.ts) the bar takes longer, and so may this; never shorter.
  */
 export const GO_HOLD_MAX_MS = 15_000;
 
@@ -62,7 +64,7 @@ export function startGoHold(id: string, onOpen: () => void): GoHold {
     opened.add(id);
     onOpen();
   };
-  const longest = setTimeout(open, GO_HOLD_MAX_MS);
+  const longest = setTimeout(open, GO_HOLD_MAX_MS * Math.max(1, flowWait()));
   return {
     done: () => {
       if (over || afterLine !== undefined) return;

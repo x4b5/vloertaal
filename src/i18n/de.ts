@@ -429,6 +429,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: 'Ruhig', // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: 'Normal', // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: 'Ruhig ist langsam und deutlich. Normal ist so, wie Kollegen sprechen. Wähle „Normal“, wenn du schon viel verstehst.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordFlow: 'Zeit für neue Wörter', // nieuw, nalezen
+    wordFlowHint: 'Wie lange du ein neues Wort siehst, bevor du es hörst, und wie viel Zeit du hast, es selbst zu sagen, bevor du es noch einmal hörst.', // nieuw, nalezen
+    flowMuchMore: 'Viel mehr Zeit', // nieuw, nalezen
+    flowMore: 'Mehr Zeit', // nieuw, nalezen
+    flowLess: 'Weniger Zeit', // nieuw, nalezen
+    flowMuchLess: 'Viel weniger Zeit', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: 'Zeig, wie es läuft', // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: 'Diese Karte zeigt deinen Fortschritt. Zeig sie deiner Lehrkraft, deinem Coach oder deinem Chef. Du entscheidest.', // nieuw, nalezen // nagelezen AI 28 nov

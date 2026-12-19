@@ -429,6 +429,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: 'Despacio', // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: 'Normal', // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: 'Despacio es lento y claro. Normal es como hablan los compañeros. Elige «Normal» si ya entiendes mucho.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordFlow: 'Tiempo para palabras nuevas', // nieuw, nalezen
+    wordFlowHint: 'Cuánto tiempo ves una palabra nueva antes de oírla, y cuánto tiempo tienes para decirla tú antes de oírla otra vez.', // nieuw, nalezen
+    flowMuchMore: 'Mucho más tiempo', // nieuw, nalezen
+    flowMore: 'Más tiempo', // nieuw, nalezen
+    flowLess: 'Menos tiempo', // nieuw, nalezen
+    flowMuchLess: 'Mucho menos tiempo', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: 'Muestra cómo te va', // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: 'Esta tarjeta muestra tu progreso. Enséñasela a tu profesor, orientador o jefe. Tú decides.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov

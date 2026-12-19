@@ -57,6 +57,7 @@ const KEY_LINES: Record<KeyName, Line> = {
   progress: { store: 'telefoon', kind: 'voortgang', file: 'src/lib/progress.ts', wat: 'Alles van de leerling in één bestand: hulptaal, sector, land, lessen die af zijn, woorden om te herhalen, dagen op rij, certificaten, de toets, en de meeste instellingen (kleur, lettergrootte, stem, tempo, rustig scherm).' },
   certName: { store: 'telefoon', kind: 'keuze', file: 'src/lib/certificate.ts', wat: 'De naam op het certificaat.' },
   speaking: { store: 'telefoon', kind: 'keuze', file: 'src/lib/speaking.ts', wat: 'Spreken oefenen aan of uit.' },
+  wordFlow: { store: 'telefoon', kind: 'keuze', file: 'src/lib/wordFlow.ts', wat: '"Tijd bij nieuwe woorden": hoeveel tijd een nieuw woord krijgt (vijf standen).' },
   listen: { store: 'telefoon', kind: 'keuze', file: 'src/lib/listen.ts', wat: '"Laat de telefoon luisteren (proef)" aan of uit.' },
   learnWriting: { store: 'telefoon', kind: 'keuze', file: 'src/lib/writing.ts', wat: '"Ik wil ook leren schrijven" aan of uit.' },
   writingInput: { store: 'telefoon', kind: 'keuze', file: 'src/lib/writing.ts', wat: 'Schrijven met lettertegels of met het toetsenbord.' },

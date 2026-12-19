@@ -97,6 +97,7 @@ describe('what the phone remembers', () => {
         "KEYS.topicsOrder": "vloertaal:topicsOrder",
         "KEYS.updateFor": "vloertaal:update-for",
         "KEYS.updateReload": "vloertaal:update-reload",
+        "KEYS.wordFlow": "vloertaal:word-flow",
         "KEYS.workTry": "vloertaal:work-try",
         "KEYS.workTryAsk": "vloertaal:work-try-ask",
         "KEYS.writingInput": "vloertaal:writing-input",

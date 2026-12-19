@@ -429,6 +429,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: 'آرام', // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: 'عادی', // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: 'آرام یعنی آهسته و واضح. عادی مثل گپ زدن همکاران است. اگر بسیار چیزها را می‌فهمید، «عادی» را انتخاب کنید.', // nieuw, nalezen // nagelezen AI 31 okt
+    wordFlow: 'وقت برای کلمه‌های نو', // nieuw, nalezen
+    wordFlowHint: 'چقدر وقت یک کلمهٔ نو را می‌بینید پیش از آنکه آن را بشنوید، و چقدر وقت دارید که خود تان آن را بگویید پیش از آنکه دوباره آن را بشنوید.', // nieuw, nalezen
+    flowMuchMore: 'وقت بسیار بیشتر', // nieuw, nalezen
+    flowMore: 'وقت بیشتر', // nieuw, nalezen
+    flowLess: 'وقت کمتر', // nieuw, nalezen
+    flowMuchLess: 'وقت بسیار کمتر', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: 'نشان بدهید که چطور پیش می‌رود', // nieuw, nalezen // nagelezen AI 31 okt
     coachCardIntro: 'این کارت پیشرفت شما را نشان می‌دهد. آن را به معلم، مربی یا آمر تان نشان بدهید. خود تان تصمیم می‌گیرید.', // nieuw, nalezen // nagelezen AI 31 okt

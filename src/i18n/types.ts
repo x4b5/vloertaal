@@ -558,6 +558,13 @@ export const uiEn = {
   tempoCalm: 'Calm',
   tempoNormal: 'Normal',
   tempoHint: 'Calm is slow and clear. Normal is how colleagues talk. Choose Normal when you already understand a lot.',
+  /* "Tijd bij nieuwe woorden" in Settings (src/lib/wordFlow.ts): the waits of a new word's card. */
+  wordFlow: 'Time for new words',
+  wordFlowHint: 'How long you see a new word before you hear it, and how much time you get to say it yourself before you hear it again.',
+  flowMuchMore: 'Much more time',
+  flowMore: 'More time',
+  flowLess: 'Less time',
+  flowMuchLess: 'Much less time',
   /* "Laat zien hoe het gaat": the coach card, made on this phone (src/lib/kaart.ts, Settings › Taal en ik). */
   coachCard: 'Show how it is going',
   coachCardIntro: 'This card shows your progress. Show it to your teacher, coach or boss. You decide.',

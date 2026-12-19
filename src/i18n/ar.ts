@@ -429,6 +429,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: 'هادئ', // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: 'عادي', // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: { m: 'الهادئ بطيء وواضح. العادي مثل كلام الزملاء. اختر «عادي» إذا كنت تفهم الكثير.', f: 'الهادئ بطيء وواضح. العادي مثل كلام الزملاء. اختاري «عادي» إذا كنتِ تفهمين الكثير.', x: 'الهادئ بطيء وواضح. العادي مثل كلام الزملاء. «عادي» مناسب لمن يفهم الكثير.' }, // nieuw, nalezen // nagelezen AI 28 nov
+    wordFlow: 'وقت للكلمات الجديدة', // nieuw, nalezen
+    wordFlowHint: 'مدة ظهور الكلمة الجديدة قبل سماعها، والوقت المتاح لنطقها قبل سماعها مرة أخرى.', // nieuw, nalezen
+    flowMuchMore: 'وقت أطول بكثير', // nieuw, nalezen
+    flowMore: 'وقت أطول', // nieuw, nalezen
+    flowLess: 'وقت أقصر', // nieuw, nalezen
+    flowMuchLess: 'وقت أقصر بكثير', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: { m: 'أظهر كيف تسير الأمور', f: 'أظهري كيف تسير الأمور', x: 'عرض سير التعلّم' }, // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: { m: 'هذه البطاقة تُظهر تقدّمك. أرِها لمعلّمك أو مدرّبك أو مديرك. أنت تقرّر.', f: 'هذه البطاقة تُظهر تقدّمكِ. أريها لمعلّمكِ أو مدرّبكِ أو مديركِ. أنتِ تقرّرين.', x: 'هذه البطاقة تُظهر التقدّم في التعلّم. يمكن عرضها على المعلّم أو المدرّب أو المدير. القرار لصاحب البطاقة.' }, // nieuw, nalezen // nagelezen AI 28 nov

@@ -429,6 +429,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: 'Devagar', // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: 'Normal', // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: '«Devagar» é uma fala lenta e clara. «Normal» é como falam os colegas. Escolhe «Normal» se já percebes muito.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
+    wordFlow: 'Tempo para palavras novas', // nieuw, nalezen
+    wordFlowHint: 'Quanto tempo vês uma palavra nova antes de a ouvir, e quanto tempo tens para a dizer antes de a ouvir outra vez.', // nieuw, nalezen
+    flowMuchMore: 'Muito mais tempo', // nieuw, nalezen
+    flowMore: 'Mais tempo', // nieuw, nalezen
+    flowLess: 'Menos tempo', // nieuw, nalezen
+    flowMuchLess: 'Muito menos tempo', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: 'Mostra como te está a correr', // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: 'Este cartão mostra o teu progresso. Mostra-o ao teu professor, coach ou chefe. Tu decides.', // nieuw, nalezen // nagelezen AI 28 nov

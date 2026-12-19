@@ -429,6 +429,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: 'Spokojnie', // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: 'Normalnie', // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: 'Spokojnie to wolno i wyraźnie. Normalnie to tak, jak mówią koledzy. Wybierz „Normalnie”, jeśli już dużo rozumiesz.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordFlow: 'Czas na nowe słowa', // nieuw, nalezen
+    wordFlowHint: 'Jak długo widzisz nowe słowo, zanim je usłyszysz, i ile masz czasu, żeby powiedzieć je samemu, zanim usłyszysz je jeszcze raz.', // nieuw, nalezen
+    flowMuchMore: 'Dużo więcej czasu', // nieuw, nalezen
+    flowMore: 'Więcej czasu', // nieuw, nalezen
+    flowLess: 'Mniej czasu', // nieuw, nalezen
+    flowMuchLess: 'Dużo mniej czasu', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: 'Pokaż, jak ci idzie', // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: 'Ta karta pokazuje twoje postępy. Pokaż ją nauczycielowi, opiekunowi albo szefowi. Ty decydujesz.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov

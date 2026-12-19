@@ -429,6 +429,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: 'Sakin', // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: 'Normal', // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: 'Sakin: yavaş ve net. Normal: iş arkadaşlarının konuştuğu gibi. Çok şey anlıyorsan “Normal”i seç.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordFlow: 'Yeni kelimeler için süre', // nieuw, nalezen
+    wordFlowHint: 'Yeni bir kelimeyi duymadan önce ne kadar süre gördüğün ve tekrar duymadan önce kendin söylemek için ne kadar zamanın olduğu.', // nieuw, nalezen
+    flowMuchMore: 'Çok daha fazla zaman', // nieuw, nalezen
+    flowMore: 'Daha fazla zaman', // nieuw, nalezen
+    flowLess: 'Daha az zaman', // nieuw, nalezen
+    flowMuchLess: 'Çok daha az zaman', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: 'Nasıl gittiğini göster', // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: 'Bu kart ilerlemeni gösterir. Öğretmenine, koçuna ya da amirine göster. Sen karar verirsin.', // nieuw, nalezen // nagelezen AI 28 nov

@@ -429,6 +429,12 @@ const lang: HelpLanguageSource = {
     tempoCalm: 'Спокійно', // nieuw, nalezen // nagelezen AI 28 nov
     tempoNormal: 'Нормально', // nieuw, nalezen // nagelezen AI 28 nov
     tempoHint: 'Спокійно — повільно і чітко. Нормально — як говорять колеги. Вибирай «Нормально», якщо вже багато розумієш.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordFlow: 'Час для нових слів', // nieuw, nalezen
+    wordFlowHint: 'Скільки часу ти бачиш нове слово, перш ніж його почути, і скільки часу маєш, щоб сказати його самостійно, перш ніж почути ще раз.', // nieuw, nalezen
+    flowMuchMore: 'Набагато більше часу', // nieuw, nalezen
+    flowMore: 'Більше часу', // nieuw, nalezen
+    flowLess: 'Менше часу', // nieuw, nalezen
+    flowMuchLess: 'Набагато менше часу', // nieuw, nalezen
     /* "Laat zien hoe het gaat" (src/lib/kaart.ts) */
     coachCard: 'Покажи, як справи', // nieuw, nalezen // nagelezen AI 28 nov
     coachCardIntro: 'Ця картка показує твій прогрес. Покажи її вчителю, коучу або керівнику. Вирішуєш ти.', // nieuw, nalezen // nagelezen AI 28 nov
